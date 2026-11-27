@@ -20,6 +20,12 @@ dates for the seventh voyage are the one dated itinerary.
 from pipeline.map_stories.layout import Story, ent, route, when
 
 # ── ports (lon, lat) ─────────────────────────────────────────────────────────
+CHRONICLE = "ming-china-treasure-fleets-the-forbidden-city-and-the-fall-of-beijing-c-13991644"
+CHRONICLE_ENTRIES = {
+    "first-leaves": 12, "kotte": 18, "fourth-voyage": 19, "fifth-voyage": 21, "sixth-voyage": 25,
+    "garrison": 28, "seventh-out": 30, "seventh-home": 33,
+}
+
 NANJING = (118.77889, 32.06083)      # P625
 TAICANG = (121.10435, 31.45152)      # P625; Liujiagang lay on the lower Yangtze here
 CHANGLE = (119.50611, 25.96253)      # P625 (Changle district, Fuzhou)
@@ -432,7 +438,12 @@ def build() -> dict:
         lane("hong-bao-mecca", "Hong Bao's men to Mecca", _sea(CALICUT_ADEN, ADEN_JEDDAH)),
     ]
 
+    for step in st.steps:
+        if step["id"] in CHRONICLE_ENTRIES:
+            step["entry"] = CHRONICLE_ENTRIES[step["id"]]
+
     return st.doc(
+        chronicle={"slug": CHRONICLE},
         schema=3,
         slug="treasure-voyages-of-zheng-he",
         kind="exploration",

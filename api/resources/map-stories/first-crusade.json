@@ -1,0 +1,5763 @@
+{
+ "schema": 3,
+ "slug": "first-crusade",
+ "kind": "campaign",
+ "entity": {
+  "name": "First Crusade",
+  "wikidata": "Q51649"
+ },
+ "title": "The First Crusade, 1095–1099",
+ "date_label": "1095–1099",
+ "year": 1095,
+ "period": {
+  "start": {
+   "year": 1095,
+   "month": 11
+  },
+  "end": {
+   "year": 1099,
+   "month": 8
+  }
+ },
+ "camera": {
+  "center": [
+   24.0,
+   40.5
+  ],
+  "zoom": 4.0
+ },
+ "intro": "The First Crusade was the armed pilgrimage to Jerusalem that Pope Urban II called at the Council of Clermont in November 1095, after the Byzantine emperor Alexios asked the West for soldiers against the Seljuk Turks. A wave of poor pilgrims under Peter the Hermit went first and was destroyed in Asia Minor in 1096. The princes' four armies followed by different roads to Constantinople, took Nicaea with the Byzantines, beat the Turks at Dorylaeum, crossed Anatolia and starved through the siege of Antioch before routing Kerbogha's relief army. Baldwin carved out the County of Edessa on the way and Bohemond kept Antioch. A greatly reduced army marched down the coast and stormed Jerusalem on 15 July 1099, then beat a Fatimid army at Ascalon. This map follows the marches in twelve steps; the routes and shaded states are reconstructions.",
+ "outcome": "The crusaders took Jerusalem and founded the crusader states of Edessa, Antioch and Jerusalem, returning only Nicaea and part of western Anatolia to Byzantium.",
+ "uncertainty": "Every march line is a reconstruction through towns the sources name; they do not trace roads. The German and Balkan legs of Peter's and Godfrey's marches, Raymond's road through Italy, the sea crossing of Bohemond from the Italian coast and the starting points of Godfrey and Bohemond are conjectural, as are Kerbogha's route from Mosul, the roads from the Cilician Gates to Antioch and the coastal stops between Tyre and Jaffa. The shaded crusader states are hulls drawn around named towns, not borders; the real edges were ragged and many towns inside them held out. Sources disagree on dates and numbers: the article gives 18 June for Nicaea's surrender while Wikidata gives 19 June, and gives both 9 August and 12 August for Ascalon. The site of the battle of Ascalon is approximate, and Wikidata's point for the siege of Nicaea does not lie on the city, so the city's own point is used. No account of Urban's speech predates Jerusalem's fall, and army sizes are loose estimates.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Crusader march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#0f766e",
+   "label": "Muslim march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Crusader state (schematic)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "First Crusade — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Crusade",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Antioch — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Antioch",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Jerusalem (1099) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "crusaders",
+   "name": "Crusaders",
+   "color": "#b91c1c",
+   "commanders": [
+    {
+     "name": "Godfrey of Bouillon",
+     "wikidata": "Q76721",
+     "role": "Duke of Lower Lorraine"
+    },
+    {
+     "name": "Raymond IV, Count of Toulouse",
+     "wikidata": "Q299612",
+     "role": "leader of the Provençals"
+    },
+    {
+     "name": "Bohemond I of Antioch",
+     "wikidata": "Q220806",
+     "role": "Norman leader; Prince of Antioch"
+    },
+    {
+     "name": "Baldwin I of Jerusalem",
+     "wikidata": "Q51717",
+     "role": "Count of Edessa"
+    },
+    {
+     "name": "Adhemar of Le Puy",
+     "wikidata": "Q49967",
+     "role": "papal legate"
+    }
+   ]
+  },
+  {
+   "id": "byzantines",
+   "name": "Byzantine Empire",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Byzantine Empire",
+    "wikidata": "Q12544"
+   },
+   "commanders": [
+    {
+     "name": "Alexios I Komnenos",
+     "wikidata": "Q41600",
+     "role": "emperor"
+    }
+   ]
+  },
+  {
+   "id": "turks",
+   "name": "Seljuk and Turkish powers",
+   "color": "#0f766e",
+   "polity": {
+    "name": "Seljuk Empire",
+    "wikidata": "Q3708094"
+   },
+   "commanders": [
+    {
+     "name": "Kilij Arslan I",
+     "wikidata": "Q345544",
+     "role": "Sultan of Rum"
+    },
+    {
+     "name": "Kerbogha",
+     "wikidata": "Q365543",
+     "role": "ruler of Mosul"
+    },
+    {
+     "name": "Yaghi-Siyan",
+     "wikidata": "Q943749",
+     "role": "governor of Antioch"
+    }
+   ]
+  },
+  {
+   "id": "fatimids",
+   "name": "Fatimid Caliphate",
+   "color": "#15803d",
+   "polity": {
+    "name": "Fatimid Caliphate",
+    "wikidata": "Q160307"
+   },
+   "commanders": [
+    {
+     "name": "al-Afdal Shahanshah",
+     "wikidata": "Q551601",
+     "role": "vizier"
+    },
+    {
+     "name": "Iftikhar ad-Daula",
+     "wikidata": "Q2604029",
+     "role": "governor of Jerusalem"
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "peter",
+   "side": "crusaders",
+   "kind": "army",
+   "label": "Peter the Hermit's host"
+  },
+  {
+   "id": "godfrey",
+   "side": "crusaders",
+   "kind": "army",
+   "label": "Godfrey of Bouillon's army"
+  },
+  {
+   "id": "raymond",
+   "side": "crusaders",
+   "kind": "army",
+   "label": "Raymond of Toulouse's army"
+  },
+  {
+   "id": "bohemond",
+   "side": "crusaders",
+   "kind": "army",
+   "label": "Bohemond's Normans"
+  },
+  {
+   "id": "host",
+   "side": "crusaders",
+   "kind": "army",
+   "label": "The united crusader army"
+  },
+  {
+   "id": "baldwin",
+   "side": "crusaders",
+   "kind": "group",
+   "label": "Baldwin's company"
+  },
+  {
+   "id": "tancred",
+   "side": "crusaders",
+   "kind": "group",
+   "label": "Tancred's company"
+  },
+  {
+   "id": "kilij",
+   "side": "turks",
+   "kind": "army",
+   "label": "Kilij Arslan's army"
+  },
+  {
+   "id": "kerbogha",
+   "side": "turks",
+   "kind": "army",
+   "label": "Kerbogha's relief army"
+  },
+  {
+   "id": "afdal",
+   "side": "fatimids",
+   "kind": "army",
+   "label": "Al-Afdal's Fatimid army"
+  }
+ ],
+ "features": [
+  {
+   "id": "clermont",
+   "kind": "city",
+   "label": "Clermont",
+   "at": [
+    3.08694,
+    45.77972
+   ],
+   "side": "crusaders",
+   "active": false,
+   "entity": {
+    "name": "Clermont-Ferrand",
+    "wikidata": "Q42168"
+   }
+  },
+  {
+   "id": "constantinople",
+   "kind": "city",
+   "label": "Constantinople",
+   "at": [
+    28.97602,
+    41.01224
+   ],
+   "side": "byzantines",
+   "active": false,
+   "entity": {
+    "name": "Constantinople",
+    "wikidata": "Q16869"
+   }
+  },
+  {
+   "id": "belgrade",
+   "kind": "city",
+   "label": "Belgrade",
+   "at": [
+    20.45694,
+    44.81778
+   ],
+   "side": "byzantines",
+   "active": false
+  },
+  {
+   "id": "nicaea",
+   "kind": "city",
+   "label": "Nicaea",
+   "at": [
+    29.7195,
+    40.429
+   ],
+   "side": "turks",
+   "active": false,
+   "entity": {
+    "name": "Nicaea",
+    "wikidata": "Q739037"
+   }
+  },
+  {
+   "id": "tarsus",
+   "kind": "city",
+   "label": "Tarsus",
+   "at": [
+    34.9,
+    36.91667
+   ],
+   "side": "turks",
+   "active": false,
+   "entity": {
+    "name": "Tarsus",
+    "wikidata": "Q134287"
+   }
+  },
+  {
+   "id": "edessa",
+   "kind": "city",
+   "label": "Edessa",
+   "at": [
+    38.79167,
+    37.15833
+   ],
+   "side": "turks",
+   "active": false,
+   "entity": {
+    "name": "Şanlıurfa",
+    "wikidata": "Q133118"
+   }
+  },
+  {
+   "id": "antioch",
+   "kind": "city",
+   "label": "Antioch",
+   "at": [
+    36.16139,
+    36.20222
+   ],
+   "side": "turks",
+   "active": false,
+   "entity": {
+    "name": "Antioch",
+    "wikidata": "Q200441"
+   }
+  },
+  {
+   "id": "latakia",
+   "kind": "city",
+   "label": "Latakia",
+   "at": [
+    35.77806,
+    35.52
+   ],
+   "side": "crusaders",
+   "active": false,
+   "entity": {
+    "name": "Latakia",
+    "wikidata": "Q200030"
+   }
+  },
+  {
+   "id": "maarra",
+   "kind": "city",
+   "label": "Ma'arrat al-Numan",
+   "at": [
+    36.66833,
+    35.64333
+   ],
+   "side": "turks",
+   "active": false
+  },
+  {
+   "id": "arqa",
+   "kind": "city",
+   "label": "Arqa",
+   "at": [
+    36.04,
+    34.52972
+   ],
+   "side": "turks",
+   "active": false
+  },
+  {
+   "id": "tripoli",
+   "kind": "city",
+   "label": "Tripoli",
+   "at": [
+    35.83444,
+    34.43667
+   ],
+   "side": "fatimids",
+   "active": false,
+   "entity": {
+    "name": "Tripoli, Lebanon",
+    "wikidata": "Q168954"
+   }
+  },
+  {
+   "id": "ramla",
+   "kind": "city",
+   "label": "Ramla",
+   "at": [
+    34.8625,
+    31.9275
+   ],
+   "side": "fatimids",
+   "active": false,
+   "entity": {
+    "name": "Ramla",
+    "wikidata": "Q221447"
+   }
+  },
+  {
+   "id": "jerusalem",
+   "kind": "city",
+   "label": "Jerusalem",
+   "at": [
+    35.2167,
+    31.7833
+   ],
+   "side": "fatimids",
+   "active": false,
+   "entity": {
+    "name": "Jerusalem",
+    "wikidata": "Q1218"
+   }
+  },
+  {
+   "id": "ascalon",
+   "kind": "city",
+   "label": "Ascalon",
+   "at": [
+    34.55806,
+    31.67056
+   ],
+   "side": "fatimids",
+   "active": false,
+   "entity": {
+    "name": "Ashkelon",
+    "wikidata": "Q60956"
+   }
+  },
+  {
+   "id": "civetot",
+   "kind": "site",
+   "label": "Civetot, 21 October 1096",
+   "at": [
+    29.15611,
+    40.43167
+   ],
+   "entity": {
+    "name": "Battle of Civetot",
+    "wikidata": "Q978823"
+   },
+   "active": false
+  },
+  {
+   "id": "dorylaeum",
+   "kind": "site",
+   "label": "Dorylaeum, 1 July 1097",
+   "at": [
+    30.5206,
+    39.7767
+   ],
+   "entity": {
+    "name": "Battle of Dorylaeum",
+    "wikidata": "Q12428"
+   },
+   "active": false
+  },
+  {
+   "id": "ascalon-battle",
+   "kind": "site",
+   "label": "Ascalon, August 1099 (site approximate)",
+   "at": [
+    34.58976,
+    31.679553
+   ],
+   "entity": {
+    "name": "Battle of Ascalon (1099)",
+    "wikidata": "Q827472"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "edessa-county",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "County of Edessa, from March 1098",
+   "side": "crusaders",
+   "area": [
+    [
+     37.5823,
+     36.6809
+    ],
+    [
+     37.4381,
+     36.699
+    ],
+    [
+     37.3118,
+     36.8154
+    ],
+    [
+     37.3281,
+     36.9691
+    ],
+    [
+     37.4318,
+     37.0518
+    ],
+    [
+     38.7719,
+     37.3556
+    ],
+    [
+     38.9091,
+     37.3327
+    ],
+    [
+     39.0088,
+     37.2545
+    ],
+    [
+     39.0394,
+     37.1458
+    ],
+    [
+     38.9915,
+     37.0411
+    ],
+    [
+     38.5559,
+     36.8074
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "antioch-principality",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Principality of Antioch, from 1098",
+   "side": "crusaders",
+   "area": [
+    [
+     35.8934,
+     36.5925
+    ],
+    [
+     35.9441,
+     36.7165
+    ],
+    [
+     36.1255,
+     36.8087
+    ],
+    [
+     36.2872,
+     36.7927
+    ],
+    [
+     36.4103,
+     36.7072
+    ],
+    [
+     36.4532,
+     36.5813
+    ],
+    [
+     36.4399,
+     36.1963
+    ],
+    [
+     36.4158,
+     36.1108
+    ],
+    [
+     36.31,
+     36.0121
+    ],
+    [
+     36.1004,
+     35.9829
+    ],
+    [
+     35.9263,
+     36.0818
+    ],
+    [
+     35.8828,
+     36.2075
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "jerusalem-kingdom",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Kingdom of Jerusalem, from July 1099",
+   "side": "crusaders",
+   "area": [
+    [
+     35.3951,
+     31.6859
+    ],
+    [
+     35.3528,
+     31.6014
+    ],
+    [
+     35.2633,
+     31.5501
+    ],
+    [
+     35.1554,
+     31.5484
+    ],
+    [
+     35.0905,
+     31.5759
+    ],
+    [
+     34.7096,
+     31.8308
+    ],
+    [
+     34.5676,
+     32.0137
+    ],
+    [
+     34.5914,
+     32.1386
+    ],
+    [
+     34.7141,
+     32.2107
+    ],
+    [
+     34.8606,
+     32.186
+    ],
+    [
+     35.3511,
+     31.8981
+    ],
+    [
+     35.4014,
+     31.8228
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "peters-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Peter the Hermit's road, 1096",
+   "side": "crusaders",
+   "line": [
+    [
+     6.9578,
+     50.9422
+    ],
+    [
+     7.2917,
+     50.7079
+    ],
+    [
+     7.6223,
+     50.4727
+    ],
+    [
+     7.9495,
+     50.2365
+    ],
+    [
+     8.2736,
+     49.9994
+    ],
+    [
+     8.7581,
+     49.8835
+    ],
+    [
+     9.2403,
+     49.7655
+    ],
+    [
+     9.7202,
+     49.6456
+    ],
+    [
+     10.1976,
+     49.5237
+    ],
+    [
+     10.6727,
+     49.3998
+    ],
+    [
+     11.1453,
+     49.274
+    ],
+    [
+     11.6155,
+     49.1463
+    ],
+    [
+     12.0833,
+     49.0167
+    ],
+    [
+     12.5666,
+     48.9348
+    ],
+    [
+     13.0482,
+     48.8509
+    ],
+    [
+     13.5282,
+     48.765
+    ],
+    [
+     14.0065,
+     48.6771
+    ],
+    [
+     14.4832,
+     48.5872
+    ],
+    [
+     14.9582,
+     48.4954
+    ],
+    [
+     15.4314,
+     48.4016
+    ],
+    [
+     15.9028,
+     48.3059
+    ],
+    [
+     16.3725,
+     48.2083
+    ],
+    [
+     16.8491,
+     48.1277
+    ],
+    [
+     17.3243,
+     48.0451
+    ],
+    [
+     17.7978,
+     47.9605
+    ],
+    [
+     18.2699,
+     47.874
+    ],
+    [
+     18.7403,
+     47.7856
+    ],
+    [
+     19.04,
+     47.5
+    ],
+    [
+     19.0097,
+     47.2
+    ],
+    [
+     18.9797,
+     46.9
+    ],
+    [
+     18.95,
+     46.6
+    ],
+    [
+     19.0255,
+     46.25
+    ],
+    [
+     19.1,
+     45.9
+    ],
+    [
+     19.2681,
+     45.6669
+    ],
+    [
+     19.4347,
+     45.4336
+    ],
+    [
+     19.6,
+     45.2
+    ],
+    [
+     19.9506,
+     45.1005
+    ],
+    [
+     20.3,
+     45.0
+    ],
+    [
+     20.4569,
+     44.8178
+    ],
+    [
+     20.7019,
+     44.5693
+    ],
+    [
+     20.9448,
+     44.3203
+    ],
+    [
+     21.1856,
+     44.0707
+    ],
+    [
+     21.4244,
+     43.8207
+    ],
+    [
+     21.6613,
+     43.5702
+    ],
+    [
+     21.8961,
+     43.3192
+    ],
+    [
+     22.2552,
+     43.1655
+    ],
+    [
+     22.6125,
+     43.0107
+    ],
+    [
+     22.968,
+     42.8549
+    ],
+    [
+     23.3217,
+     42.6979
+    ],
+    [
+     23.679,
+     42.5606
+    ],
+    [
+     24.0347,
+     42.4222
+    ],
+    [
+     24.3889,
+     42.2827
+    ],
+    [
+     24.7415,
+     42.1421
+    ],
+    [
+     25.11,
+     42.0506
+    ],
+    [
+     25.4775,
+     41.958
+    ],
+    [
+     25.844,
+     41.8642
+    ],
+    [
+     26.2093,
+     41.7692
+    ],
+    [
+     26.5736,
+     41.673
+    ],
+    [
+     26.8841,
+     41.4995
+    ],
+    [
+     27.1929,
+     41.3252
+    ],
+    [
+     27.5,
+     41.15
+    ],
+    [
+     27.8696,
+     41.1173
+    ],
+    [
+     28.2388,
+     41.0835
+    ],
+    [
+     28.6076,
+     41.0484
+    ],
+    [
+     28.976,
+     41.0122
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "godfrey-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Godfrey's road, 1096",
+   "side": "crusaders",
+   "line": [
+    [
+     5.1,
+     49.8
+    ],
+    [
+     5.627,
+     49.8392
+    ],
+    [
+     6.1549,
+     49.8761
+    ],
+    [
+     6.6835,
+     49.9105
+    ],
+    [
+     7.2129,
+     49.9426
+    ],
+    [
+     7.7429,
+     49.9722
+    ],
+    [
+     8.2736,
+     49.9994
+    ],
+    [
+     8.7581,
+     49.8835
+    ],
+    [
+     9.2403,
+     49.7655
+    ],
+    [
+     9.7202,
+     49.6456
+    ],
+    [
+     10.1976,
+     49.5237
+    ],
+    [
+     10.6727,
+     49.3998
+    ],
+    [
+     11.1453,
+     49.274
+    ],
+    [
+     11.6155,
+     49.1463
+    ],
+    [
+     12.0833,
+     49.0167
+    ],
+    [
+     12.5666,
+     48.9348
+    ],
+    [
+     13.0482,
+     48.8509
+    ],
+    [
+     13.5282,
+     48.765
+    ],
+    [
+     14.0065,
+     48.6771
+    ],
+    [
+     14.4832,
+     48.5872
+    ],
+    [
+     14.9582,
+     48.4954
+    ],
+    [
+     15.4314,
+     48.4016
+    ],
+    [
+     15.9028,
+     48.3059
+    ],
+    [
+     16.3725,
+     48.2083
+    ],
+    [
+     16.8491,
+     48.1277
+    ],
+    [
+     17.3243,
+     48.0451
+    ],
+    [
+     17.7978,
+     47.9605
+    ],
+    [
+     18.2699,
+     47.874
+    ],
+    [
+     18.7403,
+     47.7856
+    ],
+    [
+     19.04,
+     47.5
+    ],
+    [
+     19.0097,
+     47.2
+    ],
+    [
+     18.9797,
+     46.9
+    ],
+    [
+     18.95,
+     46.6
+    ],
+    [
+     19.0255,
+     46.25
+    ],
+    [
+     19.1,
+     45.9
+    ],
+    [
+     19.2681,
+     45.6669
+    ],
+    [
+     19.4347,
+     45.4336
+    ],
+    [
+     19.6,
+     45.2
+    ],
+    [
+     19.9506,
+     45.1005
+    ],
+    [
+     20.3,
+     45.0
+    ],
+    [
+     20.4569,
+     44.8178
+    ],
+    [
+     20.7019,
+     44.5693
+    ],
+    [
+     20.9448,
+     44.3203
+    ],
+    [
+     21.1856,
+     44.0707
+    ],
+    [
+     21.4244,
+     43.8207
+    ],
+    [
+     21.6613,
+     43.5702
+    ],
+    [
+     21.8961,
+     43.3192
+    ],
+    [
+     22.2552,
+     43.1655
+    ],
+    [
+     22.6125,
+     43.0107
+    ],
+    [
+     22.968,
+     42.8549
+    ],
+    [
+     23.3217,
+     42.6979
+    ],
+    [
+     23.679,
+     42.5606
+    ],
+    [
+     24.0347,
+     42.4222
+    ],
+    [
+     24.3889,
+     42.2827
+    ],
+    [
+     24.7415,
+     42.1421
+    ],
+    [
+     25.11,
+     42.0506
+    ],
+    [
+     25.4775,
+     41.958
+    ],
+    [
+     25.844,
+     41.8642
+    ],
+    [
+     26.2093,
+     41.7692
+    ],
+    [
+     26.5736,
+     41.673
+    ],
+    [
+     26.8841,
+     41.4995
+    ],
+    [
+     27.1929,
+     41.3252
+    ],
+    [
+     27.5,
+     41.15
+    ],
+    [
+     27.8696,
+     41.1173
+    ],
+    [
+     28.2388,
+     41.0835
+    ],
+    [
+     28.6076,
+     41.0484
+    ],
+    [
+     28.976,
+     41.0122
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "raymond-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Raymond's road by Dalmatia, 1096",
+   "side": "crusaders",
+   "line": [
+    [
+     1.4433,
+     43.6044
+    ],
+    [
+     1.9393,
+     43.5864
+    ],
+    [
+     2.4349,
+     43.5661
+    ],
+    [
+     2.9301,
+     43.5438
+    ],
+    [
+     3.425,
+     43.5193
+    ],
+    [
+     3.9195,
+     43.4926
+    ],
+    [
+     4.4135,
+     43.4639
+    ],
+    [
+     4.907,
+     43.433
+    ],
+    [
+     5.4,
+     43.4
+    ],
+    [
+     5.8183,
+     43.4631
+    ],
+    [
+     6.2375,
+     43.5246
+    ],
+    [
+     6.6575,
+     43.5846
+    ],
+    [
+     7.0783,
+     43.6431
+    ],
+    [
+     7.5,
+     43.7
+    ],
+    [
+     7.8553,
+     43.8785
+    ],
+    [
+     8.2127,
+     44.0559
+    ],
+    [
+     8.5722,
+     44.2321
+    ],
+    [
+     8.9339,
+     44.4072
+    ],
+    [
+     9.1874,
+     44.622
+    ],
+    [
+     9.4427,
+     44.8363
+    ],
+    [
+     9.7,
+     45.05
+    ],
+    [
+     10.1532,
+     45.146
+    ],
+    [
+     10.6079,
+     45.2401
+    ],
+    [
+     11.064,
+     45.3325
+    ],
+    [
+     11.5217,
+     45.423
+    ],
+    [
+     11.9808,
+     45.5117
+    ],
+    [
+     12.4414,
+     45.5985
+    ],
+    [
+     12.9033,
+     45.6835
+    ],
+    [
+     13.3667,
+     45.7667
+    ],
+    [
+     13.6799,
+     45.5786
+    ],
+    [
+     13.991,
+     45.3897
+    ],
+    [
+     14.3,
+     45.2
+    ],
+    [
+     14.6134,
+     44.9611
+    ],
+    [
+     14.9241,
+     44.7213
+    ],
+    [
+     15.2323,
+     44.4806
+    ],
+    [
+     15.5379,
+     44.2392
+    ],
+    [
+     15.8411,
+     43.9969
+    ],
+    [
+     16.1418,
+     43.7538
+    ],
+    [
+     16.44,
+     43.51
+    ],
+    [
+     16.8292,
+     43.3146
+    ],
+    [
+     17.2158,
+     43.118
+    ],
+    [
+     17.6,
+     42.92
+    ],
+    [
+     17.8455,
+     42.7853
+    ],
+    [
+     18.09,
+     42.65
+    ],
+    [
+     18.4286,
+     42.4677
+    ],
+    [
+     18.7653,
+     42.2843
+    ],
+    [
+     19.1,
+     42.1
+    ],
+    [
+     19.5121,
+     42.0681
+    ],
+    [
+     19.4899,
+     41.8165
+    ],
+    [
+     19.4678,
+     41.5649
+    ],
+    [
+     19.4458,
+     41.3133
+    ],
+    [
+     19.7634,
+     41.2121
+    ],
+    [
+     20.08,
+     41.11
+    ],
+    [
+     20.44,
+     41.1156
+    ],
+    [
+     20.8,
+     41.12
+    ],
+    [
+     21.0702,
+     41.0753
+    ],
+    [
+     21.34,
+     41.03
+    ],
+    [
+     21.7406,
+     40.9346
+    ],
+    [
+     22.1401,
+     40.8379
+    ],
+    [
+     22.5384,
+     40.7398
+    ],
+    [
+     22.9356,
+     40.6403
+    ],
+    [
+     23.3004,
+     40.7169
+    ],
+    [
+     23.6661,
+     40.7925
+    ],
+    [
+     24.0327,
+     40.8668
+    ],
+    [
+     24.4,
+     40.94
+    ],
+    [
+     24.7679,
+     40.9193
+    ],
+    [
+     25.1355,
+     40.8973
+    ],
+    [
+     25.5029,
+     40.8742
+    ],
+    [
+     25.87,
+     40.85
+    ],
+    [
+     26.2769,
+     40.8847
+    ],
+    [
+     26.6842,
+     40.9179
+    ],
+    [
+     27.0919,
+     40.9497
+    ],
+    [
+     27.5,
+     40.98
+    ],
+    [
+     27.8689,
+     40.9898
+    ],
+    [
+     28.2378,
+     40.9985
+    ],
+    [
+     28.6069,
+     41.0059
+    ],
+    [
+     28.976,
+     41.0122
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "bohemond-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Bohemond's crossing and road, 1096",
+   "side": "crusaders",
+   "line": [
+    [
+     17.2431,
+     40.4711
+    ],
+    [
+     17.594,
+     40.5553
+    ],
+    [
+     17.9458,
+     40.6383
+    ],
+    [
+     18.3719,
+     40.795
+    ],
+    [
+     18.8,
+     40.95
+    ],
+    [
+     19.122,
+     41.1321
+    ],
+    [
+     19.4458,
+     41.3133
+    ],
+    [
+     19.7634,
+     41.2121
+    ],
+    [
+     20.08,
+     41.11
+    ],
+    [
+     20.44,
+     41.1156
+    ],
+    [
+     20.8,
+     41.12
+    ],
+    [
+     21.0702,
+     41.0753
+    ],
+    [
+     21.34,
+     41.03
+    ],
+    [
+     21.7406,
+     40.9346
+    ],
+    [
+     22.1401,
+     40.8379
+    ],
+    [
+     22.5384,
+     40.7398
+    ],
+    [
+     22.9356,
+     40.6403
+    ],
+    [
+     23.3004,
+     40.7169
+    ],
+    [
+     23.6661,
+     40.7925
+    ],
+    [
+     24.0327,
+     40.8668
+    ],
+    [
+     24.4,
+     40.94
+    ],
+    [
+     24.7679,
+     40.9193
+    ],
+    [
+     25.1355,
+     40.8973
+    ],
+    [
+     25.5029,
+     40.8742
+    ],
+    [
+     25.87,
+     40.85
+    ],
+    [
+     26.2769,
+     40.8847
+    ],
+    [
+     26.6842,
+     40.9179
+    ],
+    [
+     27.0919,
+     40.9497
+    ],
+    [
+     27.5,
+     40.98
+    ],
+    [
+     27.8689,
+     40.9898
+    ],
+    [
+     28.2378,
+     40.9985
+    ],
+    [
+     28.6069,
+     41.0059
+    ],
+    [
+     28.976,
+     41.0122
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "crusader-road-1097",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "The march through Anatolia, 1097",
+   "side": "crusaders",
+   "line": [
+    [
+     28.976,
+     41.0122
+    ],
+    [
+     29.2,
+     40.93
+    ],
+    [
+     29.43,
+     40.82
+    ],
+    [
+     29.6751,
+     40.8003
+    ],
+    [
+     29.92,
+     40.78
+    ],
+    [
+     29.85,
+     40.58
+    ],
+    [
+     29.7195,
+     40.429
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "baldwin-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Baldwin to Edessa, 1097–98",
+   "side": "crusaders",
+   "line": [
+    [
+     34.0517,
+     37.5058
+    ],
+    [
+     34.4194,
+     37.3961
+    ],
+    [
+     34.7861,
+     37.2853
+    ],
+    [
+     34.8432,
+     37.101
+    ],
+    [
+     34.9,
+     36.9167
+    ],
+    [
+     35.2596,
+     36.9378
+    ],
+    [
+     35.6195,
+     36.9578
+    ],
+    [
+     35.9489,
+     37.1166
+    ],
+    [
+     36.2796,
+     37.2745
+    ],
+    [
+     36.6117,
+     37.4315
+    ],
+    [
+     36.9453,
+     37.5875
+    ],
+    [
+     37.1471,
+     37.3509
+    ],
+    [
+     37.3476,
+     37.114
+    ],
+    [
+     37.5469,
+     36.8767
+    ],
+    [
+     37.9854,
+     36.9266
+    ],
+    [
+     38.4244,
+     36.975
+    ],
+    [
+     38.7917,
+     37.1583
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kerbogha-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Kerbogha's march, 1098",
+   "side": "turks",
+   "line": [
+    [
+     43.1292,
+     36.3417
+    ],
+    [
+     42.7051,
+     36.4264
+    ],
+    [
+     42.2802,
+     36.5095
+    ],
+    [
+     41.8544,
+     36.5912
+    ],
+    [
+     41.4276,
+     36.6714
+    ],
+    [
+     41.0,
+     36.75
+    ],
+    [
+     40.6343,
+     36.8511
+    ],
+    [
+     40.2676,
+     36.9511
+    ],
+    [
+     39.9,
+     37.05
+    ],
+    [
+     39.5309,
+     37.0873
+    ],
+    [
+     39.1615,
+     37.1234
+    ],
+    [
+     38.7917,
+     37.1583
+    ],
+    [
+     38.4938,
+     37.073
+    ],
+    [
+     38.1965,
+     36.9869
+    ],
+    [
+     37.9,
+     36.9
+    ],
+    [
+     37.5292,
+     36.7256
+    ],
+    [
+     37.16,
+     36.55
+    ],
+    [
+     36.8797,
+     36.4753
+    ],
+    [
+     36.6,
+     36.4
+    ],
+    [
+     36.3804,
+     36.3013
+    ],
+    [
+     36.1614,
+     36.2022
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "coast-route-1099",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Raymond's march down the coast, 1099",
+   "side": "crusaders",
+   "line": [
+    [
+     36.1614,
+     36.2022
+    ],
+    [
+     36.4158,
+     35.923
+    ],
+    [
+     36.6683,
+     35.6433
+    ],
+    [
+     36.5838,
+     35.3217
+    ],
+    [
+     36.5,
+     35.0
+    ],
+    [
+     36.2693,
+     34.7651
+    ],
+    [
+     36.04,
+     34.5297
+    ],
+    [
+     35.8344,
+     34.4367
+    ],
+    [
+     35.6732,
+     34.1619
+    ],
+    [
+     35.5131,
+     33.8869
+    ],
+    [
+     35.3758,
+     33.5606
+    ],
+    [
+     35.2,
+     33.2667
+    ],
+    [
+     35.0839,
+     32.9261
+    ],
+    [
+     34.9917,
+     32.7131
+    ],
+    [
+     34.9,
+     32.5
+    ],
+    [
+     34.8263,
+     32.2761
+    ],
+    [
+     34.7531,
+     32.0522
+    ],
+    [
+     34.8625,
+     31.9275
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "godfrey-route-1099",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Godfrey by Latakia, 1099",
+   "side": "crusaders",
+   "line": [
+    [
+     36.1614,
+     36.2022
+    ],
+    [
+     36.0329,
+     35.9749
+    ],
+    [
+     35.9051,
+     35.7475
+    ],
+    [
+     35.7781,
+     35.52
+    ],
+    [
+     35.8393,
+     35.185
+    ],
+    [
+     35.9,
+     34.85
+    ],
+    [
+     36.04,
+     34.5297
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ascalon-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "To Ascalon, August 1099",
+   "side": "crusaders",
+   "line": [
+    [
+     35.2167,
+     31.7833
+    ],
+    [
+     34.95,
+     31.7
+    ],
+    [
+     34.5581,
+     31.6706
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "clermont",
+   "title": "Urban II preaches at Clermont",
+   "time": "November 1095 – spring 1096",
+   "narrative": "The Byzantine emperor Alexios, pressed by the Seljuk Turks, sent envoys to the pope at Piacenza in March 1095 and asked for soldiers. Urban II turned to his native France, and on 27 November, at the end of a ten-day council at Clermont, he called a crowd of nobles and clergy to an armed pilgrimage to Jerusalem, with forgiveness of sins for those who died on the way. No account of the speech was written down before Jerusalem fell, so what he said is partly later reconstruction. Adhemar of Le Puy took the cross first, Raymond of Toulouse soon after, and through the winter preachers carried the call over France, Germany and Italy. The departure was set for 15 August 1096.",
+   "notes": [
+    {
+     "at": [
+      3.989589,
+      46.274346
+     ],
+     "text": "27 Nov 1095: the call to crusade",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1095,
+    "month": 11,
+    "day": 27,
+    "end": {
+     "year": 1096,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     5.0,
+     45.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Council of Clermont",
+     "wikidata": "Q49964",
+     "role": "27 November 1095"
+    },
+    {
+     "name": "Pope Urban II",
+     "wikidata": "Q30578",
+     "role": "preached the crusade"
+    },
+    {
+     "name": "Adhemar of Le Puy",
+     "wikidata": "Q49967",
+     "role": "first to take the cross"
+    },
+    {
+     "name": "Raymond IV, Count of Toulouse",
+     "wikidata": "Q299612",
+     "role": "an early backer"
+    },
+    {
+     "name": "Alexios I Komnenos",
+     "wikidata": "Q41600",
+     "role": "asked the West for help"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    },
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    }
+   ],
+   "features": {
+    "clermont": {
+     "active": true
+    },
+    "constantinople": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "peoples-crusade",
+   "title": "Peter the Hermit's host",
+   "time": "April – October 1096",
+   "narrative": "Months before the princes were ready, bands of poor pilgrims and a few knights set out under Peter the Hermit and his lieutenant Walter Sans Avoir. They had little discipline: they plundered around Belgrade and clashed with the Hungarians, and Byzantine troops had to restrain them at Niš. In the Rhineland, crusaders under Emicho and others attacked the Jewish communities of Speyer, Worms and Mainz in May. Peter reached Constantinople in August and Alexios ferried the unruly crowd across the Bosporus within a week. In Asia Minor the host split and plundered, and on 21 October Turkish archers destroyed it at Civetot. Walter was killed; Peter, who was in Constantinople, lived to join the later armies.",
+   "positions": {
+    "peter": {
+     "at": [
+      28.880673,
+      41.084186
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "peter",
+     "type": "march",
+     "path": [
+      [
+       6.843599,
+       50.897254
+      ],
+      [
+       8.27361,
+       49.99944
+      ],
+      [
+       12.08333,
+       49.01667
+      ],
+      [
+       16.3725,
+       48.20833
+      ],
+      [
+       18.74028,
+       47.78556
+      ],
+      [
+       19.04,
+       47.5
+      ],
+      [
+       18.95,
+       46.6
+      ],
+      [
+       19.1,
+       45.9
+      ],
+      [
+       19.6,
+       45.2
+      ],
+      [
+       20.3,
+       45.0
+      ],
+      [
+       20.45694,
+       44.81778
+      ],
+      [
+       21.89611,
+       43.31917
+      ],
+      [
+       23.32173,
+       42.69789
+      ],
+      [
+       24.74145,
+       42.14209
+      ],
+      [
+       26.57361,
+       41.67304
+      ],
+      [
+       27.5,
+       41.15
+      ],
+      [
+       28.880673,
+       41.084186
+      ]
+     ],
+     "label": "by Hungary and Niš; in Constantinople in August",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      7.434163,
+      49.54978
+     ],
+     "text": "May 1096: attacks on the Jews of Speyer, Worms, Mainz",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1096,
+    "month": 4,
+    "end": {
+     "year": 1096,
+     "month": 10,
+     "day": 21
+    }
+   },
+   "camera": {
+    "center": [
+     19.0,
+     45.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "People's Crusade",
+     "wikidata": "Q51650",
+     "role": "April–October 1096"
+    },
+    {
+     "name": "Peter the Hermit",
+     "wikidata": "Q311845",
+     "role": "led the host"
+    },
+    {
+     "name": "Battle of Civetot",
+     "wikidata": "Q978823",
+     "role": "host destroyed, 21 October 1096"
+    },
+    {
+     "name": "Alexios I Komnenos",
+     "wikidata": "Q41600",
+     "role": "ferried them across"
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    },
+    {
+     "name": "Sultanate of Rum",
+     "wikidata": "Q975405",
+     "show": true
+    }
+   ],
+   "features": {
+    "peters-route": {
+     "active": true,
+     "line": [
+      [
+       6.9578,
+       50.9422
+      ],
+      [
+       7.2917,
+       50.7079
+      ],
+      [
+       7.6223,
+       50.4727
+      ],
+      [
+       7.9495,
+       50.2365
+      ],
+      [
+       8.2736,
+       49.9994
+      ],
+      [
+       8.7581,
+       49.8835
+      ],
+      [
+       9.2403,
+       49.7655
+      ],
+      [
+       9.7202,
+       49.6456
+      ],
+      [
+       10.1976,
+       49.5237
+      ],
+      [
+       10.6727,
+       49.3998
+      ],
+      [
+       11.1453,
+       49.274
+      ],
+      [
+       11.6155,
+       49.1463
+      ],
+      [
+       12.0833,
+       49.0167
+      ],
+      [
+       12.5666,
+       48.9348
+      ],
+      [
+       13.0482,
+       48.8509
+      ],
+      [
+       13.5282,
+       48.765
+      ],
+      [
+       14.0065,
+       48.6771
+      ],
+      [
+       14.4832,
+       48.5872
+      ],
+      [
+       14.9582,
+       48.4954
+      ],
+      [
+       15.4314,
+       48.4016
+      ],
+      [
+       15.9028,
+       48.3059
+      ],
+      [
+       16.3725,
+       48.2083
+      ],
+      [
+       16.8491,
+       48.1277
+      ],
+      [
+       17.3243,
+       48.0451
+      ],
+      [
+       17.7978,
+       47.9605
+      ],
+      [
+       18.2699,
+       47.874
+      ],
+      [
+       18.7403,
+       47.7856
+      ],
+      [
+       19.04,
+       47.5
+      ],
+      [
+       19.0097,
+       47.2
+      ],
+      [
+       18.9797,
+       46.9
+      ],
+      [
+       18.95,
+       46.6
+      ],
+      [
+       19.0255,
+       46.25
+      ],
+      [
+       19.1,
+       45.9
+      ],
+      [
+       19.2681,
+       45.6669
+      ],
+      [
+       19.4347,
+       45.4336
+      ],
+      [
+       19.6,
+       45.2
+      ],
+      [
+       19.9506,
+       45.1005
+      ],
+      [
+       20.3,
+       45.0
+      ],
+      [
+       20.4569,
+       44.8178
+      ],
+      [
+       20.7019,
+       44.5693
+      ],
+      [
+       20.9448,
+       44.3203
+      ],
+      [
+       21.1856,
+       44.0707
+      ],
+      [
+       21.4244,
+       43.8207
+      ],
+      [
+       21.6613,
+       43.5702
+      ],
+      [
+       21.8961,
+       43.3192
+      ],
+      [
+       22.2552,
+       43.1655
+      ],
+      [
+       22.6125,
+       43.0107
+      ],
+      [
+       22.968,
+       42.8549
+      ],
+      [
+       23.3217,
+       42.6979
+      ],
+      [
+       23.679,
+       42.5606
+      ],
+      [
+       24.0347,
+       42.4222
+      ],
+      [
+       24.3889,
+       42.2827
+      ],
+      [
+       24.7415,
+       42.1421
+      ],
+      [
+       25.11,
+       42.0506
+      ],
+      [
+       25.4775,
+       41.958
+      ],
+      [
+       25.844,
+       41.8642
+      ],
+      [
+       26.2093,
+       41.7692
+      ],
+      [
+       26.5736,
+       41.673
+      ],
+      [
+       26.8841,
+       41.4995
+      ],
+      [
+       27.1929,
+       41.3252
+      ],
+      [
+       27.5,
+       41.15
+      ],
+      [
+       27.8696,
+       41.1173
+      ],
+      [
+       28.2388,
+       41.0835
+      ],
+      [
+       28.6076,
+       41.0484
+      ],
+      [
+       28.976,
+       41.0122
+      ]
+     ]
+    },
+    "civetot": {
+     "active": true,
+     "state": "contested"
+    },
+    "belgrade": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "princes-road",
+   "title": "Four armies to Constantinople",
+   "time": "August 1096 – April 1097",
+   "narrative": "The main armies left around the appointed time and took different roads. Godfrey of Bouillon crossed Hungary once his brother Baldwin was given as hostage for his men's conduct. Raymond of Toulouse led the Provençals down the Dalmatian coast, through a hostile country and the realm of Duklja, to Durrës and east. Bohemond and Tancred took their Normans by sea to Durrës and on by land. Hugh of Vermandois came first, then Godfrey, Raymond and Bohemond; the other princes of northern France arrived over the winter. Alexios wanted them over the Bosporus fast, and asked each leader for an oath of fealty and a promise to return reconquered land. Godfrey swore first. Raymond only promised to do the empire no harm.",
+   "positions": {
+    "peter": {
+     "state": "hidden"
+    },
+    "godfrey": {
+     "at": [
+      28.642307,
+      41.066199
+     ]
+    },
+    "raymond": {
+     "at": [
+      28.76149,
+      41.138145
+     ]
+    },
+    "bohemond": {
+     "at": [
+      28.868755,
+      41.183111
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "godfrey",
+     "type": "march",
+     "path": [
+      [
+       5.1,
+       49.8
+      ],
+      [
+       8.27361,
+       49.99944
+      ],
+      [
+       12.08333,
+       49.01667
+      ],
+      [
+       16.3725,
+       48.20833
+      ],
+      [
+       18.74028,
+       47.78556
+      ],
+      [
+       19.04,
+       47.5
+      ],
+      [
+       18.95,
+       46.6
+      ],
+      [
+       19.1,
+       45.9
+      ],
+      [
+       19.6,
+       45.2
+      ],
+      [
+       20.3,
+       45.0
+      ],
+      [
+       20.45694,
+       44.81778
+      ],
+      [
+       21.89611,
+       43.31917
+      ],
+      [
+       23.32173,
+       42.69789
+      ],
+      [
+       24.74145,
+       42.14209
+      ],
+      [
+       26.57361,
+       41.67304
+      ],
+      [
+       27.5,
+       41.15
+      ],
+      [
+       28.642307,
+       41.066199
+      ]
+     ],
+     "label": "Hungary and the Balkans",
+     "conjectural": true
+    },
+    {
+     "unit": "raymond",
+     "type": "march",
+     "path": [
+      [
+       1.368813,
+       43.640413
+      ],
+      [
+       5.4,
+       43.4
+      ],
+      [
+       7.5,
+       43.7
+      ],
+      [
+       8.93389,
+       44.40722
+      ],
+      [
+       9.7,
+       45.05
+      ],
+      [
+       13.36667,
+       45.76667
+      ],
+      [
+       14.3,
+       45.2
+      ],
+      [
+       16.44,
+       43.51
+      ],
+      [
+       17.6,
+       42.92
+      ],
+      [
+       18.09,
+       42.65
+      ],
+      [
+       19.1,
+       42.1
+      ],
+      [
+       19.51214,
+       42.06813
+      ],
+      [
+       19.44583,
+       41.31333
+      ],
+      [
+       20.08,
+       41.11
+      ],
+      [
+       20.8,
+       41.12
+      ],
+      [
+       21.34,
+       41.03
+      ],
+      [
+       22.93556,
+       40.64028
+      ],
+      [
+       24.4,
+       40.94
+      ],
+      [
+       25.87,
+       40.85
+      ],
+      [
+       27.5,
+       40.98
+      ],
+      [
+       28.76149,
+       41.138145
+      ]
+     ],
+     "label": "Dalmatia and Durrës",
+     "conjectural": true
+    },
+    {
+     "unit": "bohemond",
+     "type": "march",
+     "path": [
+      [
+       17.183951,
+       40.49809
+      ],
+      [
+       17.94583,
+       40.63833
+      ],
+      [
+       18.8,
+       40.95
+      ],
+      [
+       19.44583,
+       41.31333
+      ],
+      [
+       20.08,
+       41.11
+      ],
+      [
+       20.8,
+       41.12
+      ],
+      [
+       21.34,
+       41.03
+      ],
+      [
+       22.93556,
+       40.64028
+      ],
+      [
+       24.4,
+       40.94
+      ],
+      [
+       25.87,
+       40.85
+      ],
+      [
+       27.5,
+       40.98
+      ],
+      [
+       28.868755,
+       41.183111
+      ]
+     ],
+     "label": "by sea to Durrës",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1096,
+    "month": 8,
+    "end": {
+     "year": 1097,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     16.0,
+     43.8
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Godfrey of Bouillon",
+     "wikidata": "Q76721",
+     "role": "through Hungary and the Balkans"
+    },
+    {
+     "name": "Raymond IV, Count of Toulouse",
+     "wikidata": "Q299612",
+     "role": "by Dalmatia; sworn no harm only"
+    },
+    {
+     "name": "Bohemond I of Antioch",
+     "wikidata": "Q220806",
+     "role": "by sea to Durrës"
+    },
+    {
+     "name": "Tancred, Prince of Galilee",
+     "wikidata": "Q51720",
+     "role": "Bohemond's nephew"
+    },
+    {
+     "name": "Hugh I, Count of Vermandois",
+     "wikidata": "Q328755",
+     "role": "first to arrive"
+    },
+    {
+     "name": "Robert Curthose",
+     "wikidata": "Q220994",
+     "role": "Duke of Normandy"
+    },
+    {
+     "name": "Robert II",
+     "wikidata": "Q333306",
+     "role": "Count of Flanders"
+    },
+    {
+     "name": "Stephen of Blois",
+     "wikidata": "Q316006",
+     "role": "Count of Blois"
+    },
+    {
+     "name": "Durrës",
+     "wikidata": "Q83285",
+     "role": "Durrës, landing for two armies"
+    },
+    {
+     "name": "Alexios I Komnenos",
+     "wikidata": "Q41600",
+     "role": "took their oaths"
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    }
+   ],
+   "features": {
+    "godfrey-route": {
+     "active": true,
+     "line": [
+      [
+       5.1,
+       49.8
+      ],
+      [
+       5.627,
+       49.8392
+      ],
+      [
+       6.1549,
+       49.8761
+      ],
+      [
+       6.6835,
+       49.9105
+      ],
+      [
+       7.2129,
+       49.9426
+      ],
+      [
+       7.7429,
+       49.9722
+      ],
+      [
+       8.2736,
+       49.9994
+      ],
+      [
+       8.7581,
+       49.8835
+      ],
+      [
+       9.2403,
+       49.7655
+      ],
+      [
+       9.7202,
+       49.6456
+      ],
+      [
+       10.1976,
+       49.5237
+      ],
+      [
+       10.6727,
+       49.3998
+      ],
+      [
+       11.1453,
+       49.274
+      ],
+      [
+       11.6155,
+       49.1463
+      ],
+      [
+       12.0833,
+       49.0167
+      ],
+      [
+       12.5666,
+       48.9348
+      ],
+      [
+       13.0482,
+       48.8509
+      ],
+      [
+       13.5282,
+       48.765
+      ],
+      [
+       14.0065,
+       48.6771
+      ],
+      [
+       14.4832,
+       48.5872
+      ],
+      [
+       14.9582,
+       48.4954
+      ],
+      [
+       15.4314,
+       48.4016
+      ],
+      [
+       15.9028,
+       48.3059
+      ],
+      [
+       16.3725,
+       48.2083
+      ],
+      [
+       16.8491,
+       48.1277
+      ],
+      [
+       17.3243,
+       48.0451
+      ],
+      [
+       17.7978,
+       47.9605
+      ],
+      [
+       18.2699,
+       47.874
+      ],
+      [
+       18.7403,
+       47.7856
+      ],
+      [
+       19.04,
+       47.5
+      ],
+      [
+       19.0097,
+       47.2
+      ],
+      [
+       18.9797,
+       46.9
+      ],
+      [
+       18.95,
+       46.6
+      ],
+      [
+       19.0255,
+       46.25
+      ],
+      [
+       19.1,
+       45.9
+      ],
+      [
+       19.2681,
+       45.6669
+      ],
+      [
+       19.4347,
+       45.4336
+      ],
+      [
+       19.6,
+       45.2
+      ],
+      [
+       19.9506,
+       45.1005
+      ],
+      [
+       20.3,
+       45.0
+      ],
+      [
+       20.4569,
+       44.8178
+      ],
+      [
+       20.7019,
+       44.5693
+      ],
+      [
+       20.9448,
+       44.3203
+      ],
+      [
+       21.1856,
+       44.0707
+      ],
+      [
+       21.4244,
+       43.8207
+      ],
+      [
+       21.6613,
+       43.5702
+      ],
+      [
+       21.8961,
+       43.3192
+      ],
+      [
+       22.2552,
+       43.1655
+      ],
+      [
+       22.6125,
+       43.0107
+      ],
+      [
+       22.968,
+       42.8549
+      ],
+      [
+       23.3217,
+       42.6979
+      ],
+      [
+       23.679,
+       42.5606
+      ],
+      [
+       24.0347,
+       42.4222
+      ],
+      [
+       24.3889,
+       42.2827
+      ],
+      [
+       24.7415,
+       42.1421
+      ],
+      [
+       25.11,
+       42.0506
+      ],
+      [
+       25.4775,
+       41.958
+      ],
+      [
+       25.844,
+       41.8642
+      ],
+      [
+       26.2093,
+       41.7692
+      ],
+      [
+       26.5736,
+       41.673
+      ],
+      [
+       26.8841,
+       41.4995
+      ],
+      [
+       27.1929,
+       41.3252
+      ],
+      [
+       27.5,
+       41.15
+      ],
+      [
+       27.8696,
+       41.1173
+      ],
+      [
+       28.2388,
+       41.0835
+      ],
+      [
+       28.6076,
+       41.0484
+      ],
+      [
+       28.976,
+       41.0122
+      ]
+     ]
+    },
+    "raymond-route": {
+     "active": true,
+     "line": [
+      [
+       1.4433,
+       43.6044
+      ],
+      [
+       1.9393,
+       43.5864
+      ],
+      [
+       2.4349,
+       43.5661
+      ],
+      [
+       2.9301,
+       43.5438
+      ],
+      [
+       3.425,
+       43.5193
+      ],
+      [
+       3.9195,
+       43.4926
+      ],
+      [
+       4.4135,
+       43.4639
+      ],
+      [
+       4.907,
+       43.433
+      ],
+      [
+       5.4,
+       43.4
+      ],
+      [
+       5.8183,
+       43.4631
+      ],
+      [
+       6.2375,
+       43.5246
+      ],
+      [
+       6.6575,
+       43.5846
+      ],
+      [
+       7.0783,
+       43.6431
+      ],
+      [
+       7.5,
+       43.7
+      ],
+      [
+       7.8553,
+       43.8785
+      ],
+      [
+       8.2127,
+       44.0559
+      ],
+      [
+       8.5722,
+       44.2321
+      ],
+      [
+       8.9339,
+       44.4072
+      ],
+      [
+       9.1874,
+       44.622
+      ],
+      [
+       9.4427,
+       44.8363
+      ],
+      [
+       9.7,
+       45.05
+      ],
+      [
+       10.1532,
+       45.146
+      ],
+      [
+       10.6079,
+       45.2401
+      ],
+      [
+       11.064,
+       45.3325
+      ],
+      [
+       11.5217,
+       45.423
+      ],
+      [
+       11.9808,
+       45.5117
+      ],
+      [
+       12.4414,
+       45.5985
+      ],
+      [
+       12.9033,
+       45.6835
+      ],
+      [
+       13.3667,
+       45.7667
+      ],
+      [
+       13.6799,
+       45.5786
+      ],
+      [
+       13.991,
+       45.3897
+      ],
+      [
+       14.3,
+       45.2
+      ],
+      [
+       14.6134,
+       44.9611
+      ],
+      [
+       14.9241,
+       44.7213
+      ],
+      [
+       15.2323,
+       44.4806
+      ],
+      [
+       15.5379,
+       44.2392
+      ],
+      [
+       15.8411,
+       43.9969
+      ],
+      [
+       16.1418,
+       43.7538
+      ],
+      [
+       16.44,
+       43.51
+      ],
+      [
+       16.8292,
+       43.3146
+      ],
+      [
+       17.2158,
+       43.118
+      ],
+      [
+       17.6,
+       42.92
+      ],
+      [
+       17.8455,
+       42.7853
+      ],
+      [
+       18.09,
+       42.65
+      ],
+      [
+       18.4286,
+       42.4677
+      ],
+      [
+       18.7653,
+       42.2843
+      ],
+      [
+       19.1,
+       42.1
+      ],
+      [
+       19.5121,
+       42.0681
+      ],
+      [
+       19.4899,
+       41.8165
+      ],
+      [
+       19.4678,
+       41.5649
+      ],
+      [
+       19.4458,
+       41.3133
+      ],
+      [
+       19.7634,
+       41.2121
+      ],
+      [
+       20.08,
+       41.11
+      ],
+      [
+       20.44,
+       41.1156
+      ],
+      [
+       20.8,
+       41.12
+      ],
+      [
+       21.0702,
+       41.0753
+      ],
+      [
+       21.34,
+       41.03
+      ],
+      [
+       21.7406,
+       40.9346
+      ],
+      [
+       22.1401,
+       40.8379
+      ],
+      [
+       22.5384,
+       40.7398
+      ],
+      [
+       22.9356,
+       40.6403
+      ],
+      [
+       23.3004,
+       40.7169
+      ],
+      [
+       23.6661,
+       40.7925
+      ],
+      [
+       24.0327,
+       40.8668
+      ],
+      [
+       24.4,
+       40.94
+      ],
+      [
+       24.7679,
+       40.9193
+      ],
+      [
+       25.1355,
+       40.8973
+      ],
+      [
+       25.5029,
+       40.8742
+      ],
+      [
+       25.87,
+       40.85
+      ],
+      [
+       26.2769,
+       40.8847
+      ],
+      [
+       26.6842,
+       40.9179
+      ],
+      [
+       27.0919,
+       40.9497
+      ],
+      [
+       27.5,
+       40.98
+      ],
+      [
+       27.8689,
+       40.9898
+      ],
+      [
+       28.2378,
+       40.9985
+      ],
+      [
+       28.6069,
+       41.0059
+      ],
+      [
+       28.976,
+       41.0122
+      ]
+     ]
+    },
+    "bohemond-route": {
+     "active": true,
+     "line": [
+      [
+       17.2431,
+       40.4711
+      ],
+      [
+       17.594,
+       40.5553
+      ],
+      [
+       17.9458,
+       40.6383
+      ],
+      [
+       18.3719,
+       40.795
+      ],
+      [
+       18.8,
+       40.95
+      ],
+      [
+       19.122,
+       41.1321
+      ],
+      [
+       19.4458,
+       41.3133
+      ],
+      [
+       19.7634,
+       41.2121
+      ],
+      [
+       20.08,
+       41.11
+      ],
+      [
+       20.44,
+       41.1156
+      ],
+      [
+       20.8,
+       41.12
+      ],
+      [
+       21.0702,
+       41.0753
+      ],
+      [
+       21.34,
+       41.03
+      ],
+      [
+       21.7406,
+       40.9346
+      ],
+      [
+       22.1401,
+       40.8379
+      ],
+      [
+       22.5384,
+       40.7398
+      ],
+      [
+       22.9356,
+       40.6403
+      ],
+      [
+       23.3004,
+       40.7169
+      ],
+      [
+       23.6661,
+       40.7925
+      ],
+      [
+       24.0327,
+       40.8668
+      ],
+      [
+       24.4,
+       40.94
+      ],
+      [
+       24.7679,
+       40.9193
+      ],
+      [
+       25.1355,
+       40.8973
+      ],
+      [
+       25.5029,
+       40.8742
+      ],
+      [
+       25.87,
+       40.85
+      ],
+      [
+       26.2769,
+       40.8847
+      ],
+      [
+       26.6842,
+       40.9179
+      ],
+      [
+       27.0919,
+       40.9497
+      ],
+      [
+       27.5,
+       40.98
+      ],
+      [
+       27.8689,
+       40.9898
+      ],
+      [
+       28.2378,
+       40.9985
+      ],
+      [
+       28.6069,
+       41.0059
+      ],
+      [
+       28.976,
+       41.0122
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "nicaea",
+   "title": "Nicaea",
+   "time": "14 May – 18 June 1097",
+   "narrative": "In the first half of 1097 the crusaders crossed into Asia, and Alexios sent two generals, Manuel Boutoumites and Tatikios, with them. Their first target was Nicaea, capital of the Seljuk Sultanate of Rum, which Kilij Arslan had left lightly held while he fought the Danishmends. The siege began on 14 May. Arslan hurried back and attacked on 16 May but was driven off with heavy losses. The crusaders could not close Lake Iznik, which fed the city, until Alexios had boats hauled overland on logs; the garrison then surrendered to the Byzantines on 18 June, and the crusaders were paid, not allowed to loot. It is remembered as a rare case of Greek and Frankish cooperation.",
+   "positions": {
+    "godfrey": {
+     "state": "hidden"
+    },
+    "raymond": {
+     "state": "hidden"
+    },
+    "bohemond": {
+     "state": "hidden"
+    },
+    "host": {
+     "at": [
+      29.613171,
+      40.464973
+     ]
+    },
+    "kilij": {
+     "at": [
+      29.955787,
+      40.384034
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "host",
+     "type": "march",
+     "path": [
+      [
+       28.76149,
+       41.120158
+      ],
+      [
+       29.2,
+       40.93
+      ],
+      [
+       29.43,
+       40.82
+      ],
+      [
+       29.92,
+       40.78
+      ],
+      [
+       29.85,
+       40.58
+      ],
+      [
+       29.613171,
+       40.464973
+      ]
+     ],
+     "label": "crossing in spring 1097",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1097,
+    "month": 5,
+    "day": 14,
+    "end": {
+     "year": 1097,
+     "month": 6,
+     "day": 18
+    }
+   },
+   "camera": {
+    "center": [
+     30.2,
+     40.4
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Siege of Nicaea",
+     "wikidata": "Q642117",
+     "role": "14 May – June 1097"
+    },
+    {
+     "name": "Kilij Arslan I",
+     "wikidata": "Q345544",
+     "role": "sultan of Rum"
+    },
+    {
+     "name": "Alexios I Komnenos",
+     "wikidata": "Q41600",
+     "role": "took the city"
+    },
+    {
+     "name": "Nicaea",
+     "wikidata": "Q739037",
+     "role": "Seljuk capital"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    },
+    {
+     "name": "Sultanate of Rum",
+     "wikidata": "Q975405",
+     "show": true
+    }
+   ],
+   "features": {
+    "nicaea": {
+     "active": true,
+     "state": "contested"
+    },
+    "civetot": {
+     "state": null
+    },
+    "peters-route": {
+     "active": false
+    },
+    "godfrey-route": {
+     "active": false
+    },
+    "raymond-route": {
+     "active": false
+    },
+    "bohemond-route": {
+     "active": false
+    },
+    "crusader-road-1097": {
+     "active": true,
+     "line": [
+      [
+       28.976,
+       41.0122
+      ],
+      [
+       29.2,
+       40.93
+      ],
+      [
+       29.43,
+       40.82
+      ],
+      [
+       29.6751,
+       40.8003
+      ],
+      [
+       29.92,
+       40.78
+      ],
+      [
+       29.85,
+       40.58
+      ],
+      [
+       29.7195,
+       40.429
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "dorylaeum",
+   "title": "Dorylaeum and the Anatolian plateau",
+   "time": "1 July – September 1097",
+   "narrative": "Late in June the crusaders marched on in two columns, a Norman one ahead and a French one behind. On 1 July Kilij Arslan, with a larger army than before, caught the Normans at Dorylaeum and surrounded them with horse archers; they drew into a tight defensive mass around their baggage and camp followers and sent for help. When the French came up, Godfrey broke through and the legate Adhemar swung round to the rear, and the Turks fled. The march across the plateau was then unopposed but wretched: Arslan had burned the country, it was midsummer, and men and horses died of thirst. The army went by Konya and Heraclea to the Cilician Gates.",
+   "positions": {
+    "host": {
+     "at": [
+      34.673077,
+      37.31226
+     ]
+    },
+    "kilij": {
+     "at": [
+      30.661019,
+      39.830659
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "host",
+     "type": "march",
+     "path": [
+      [
+       29.613171,
+       40.464973
+      ],
+      [
+       30.05,
+       40.2
+      ],
+      [
+       30.3,
+       39.95
+      ],
+      [
+       30.5206,
+       39.7767
+      ],
+      [
+       31.4,
+       38.36
+      ],
+      [
+       32.49214,
+       37.87277
+      ],
+      [
+       34.05167,
+       37.50583
+      ],
+      [
+       34.673077,
+       37.31226
+      ]
+     ],
+     "label": "Dorylaeum, Konya, Heraclea",
+     "conjectural": true
+    },
+    {
+     "unit": "kilij",
+     "type": "march",
+     "path": [
+      [
+       29.955787,
+       40.384034
+      ],
+      [
+       30.1,
+       40.1
+      ],
+      [
+       30.661019,
+       39.830659
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1097,
+    "month": 7,
+    "day": 1,
+    "end": {
+     "year": 1097,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     32.5,
+     39.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Battle of Dorylaeum",
+     "wikidata": "Q12428",
+     "role": "1 July 1097"
+    },
+    {
+     "name": "Kilij Arslan I",
+     "wikidata": "Q345544",
+     "role": "beaten at Dorylaeum"
+    },
+    {
+     "name": "Adhemar of Le Puy",
+     "wikidata": "Q49967",
+     "role": "outflanked the Turks"
+    },
+    {
+     "name": "Godfrey of Bouillon",
+     "wikidata": "Q76721",
+     "role": "broke the Turkish line"
+    },
+    {
+     "name": "Cilician Gates",
+     "wikidata": "Q128884",
+     "role": "pass into Cilicia"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    },
+    {
+     "name": "Sultanate of Rum",
+     "wikidata": "Q975405",
+     "show": true
+    }
+   ],
+   "features": {
+    "nicaea": {
+     "state": "captured",
+     "held_by": "byzantines",
+     "label": "Nicaea (to the Empire, June 1097)"
+    },
+    "crusader-road-1097": {
+     "line": [
+      [
+       28.976,
+       41.0122
+      ],
+      [
+       29.2,
+       40.93
+      ],
+      [
+       29.43,
+       40.82
+      ],
+      [
+       29.6751,
+       40.8003
+      ],
+      [
+       29.92,
+       40.78
+      ],
+      [
+       29.85,
+       40.58
+      ],
+      [
+       29.7195,
+       40.429
+      ],
+      [
+       30.05,
+       40.2
+      ],
+      [
+       30.3,
+       39.95
+      ],
+      [
+       30.5206,
+       39.7767
+      ],
+      [
+       30.6993,
+       39.4939
+      ],
+      [
+       30.8766,
+       39.2108
+      ],
+      [
+       31.0525,
+       38.9275
+      ],
+      [
+       31.2269,
+       38.6439
+      ],
+      [
+       31.4,
+       38.36
+      ],
+      [
+       31.7657,
+       38.1987
+      ],
+      [
+       32.1297,
+       38.0363
+      ],
+      [
+       32.4921,
+       37.8728
+      ],
+      [
+       32.8835,
+       37.783
+      ],
+      [
+       33.2738,
+       37.6919
+      ],
+      [
+       33.6632,
+       37.5995
+      ],
+      [
+       34.0517,
+       37.5058
+      ],
+      [
+       34.4194,
+       37.3961
+      ],
+      [
+       34.7861,
+       37.2853
+      ]
+     ]
+    },
+    "dorylaeum": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "edessa",
+   "title": "Baldwin takes Edessa",
+   "time": "15 September 1097 – 10 March 1098",
+   "narrative": "After the Cilician Gates Baldwin of Boulogne and Tancred left the main body for the Armenian lands. Baldwin wanted a lordship of his own and could count on local Armenians. Both men took Tarsus and Mamistra by turns and quarrelled over them. Baldwin parted from the army at Marash in October and with Armenian help took the fortresses of Ravendel and Turbessel. Early in 1098 Thoros of Edessa asked for help against the Turks and adopted him as son and co-regent. When rioters murdered Thoros on 9 March, Baldwin did nothing; the next day he was acclaimed count of Edessa, the first crusader state. Its grain and fortresses on the Euphrates then fed the army at Antioch.",
+   "positions": {
+    "kilij": {
+     "state": "hidden"
+    },
+    "host": {
+     "at": [
+      36.877186,
+      37.551527
+     ]
+    },
+    "baldwin": {
+     "at": [
+      38.723964,
+      37.122357
+     ]
+    },
+    "tancred": {
+     "at": [
+      35.574462,
+      36.98476
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "host",
+     "type": "march",
+     "path": [
+      [
+       34.673077,
+       37.31226
+      ],
+      [
+       35.3,
+       37.15
+      ],
+      [
+       35.9,
+       37.35
+      ],
+      [
+       36.4,
+       37.45
+      ],
+      [
+       36.877186,
+       37.551527
+      ]
+     ],
+     "label": "to Marash",
+     "conjectural": true
+    },
+    {
+     "unit": "baldwin",
+     "type": "march",
+     "path": [
+      [
+       34.165036,
+       37.469857
+      ],
+      [
+       34.78611,
+       37.28528
+      ],
+      [
+       34.9,
+       36.91667
+      ],
+      [
+       35.61948,
+       36.95778
+      ],
+      [
+       36.94528,
+       37.5875
+      ],
+      [
+       37.54694,
+       36.87667
+      ],
+      [
+       38.42444,
+       36.975
+      ],
+      [
+       38.723964,
+       37.122357
+      ]
+     ],
+     "label": "Tarsus, Marash, Turbessel, Edessa",
+     "conjectural": true
+    },
+    {
+     "unit": "tancred",
+     "type": "march",
+     "path": [
+      [
+       34.82002,
+       37.2583
+      ],
+      [
+       34.9,
+       36.91667
+      ],
+      [
+       35.574462,
+       36.98476
+      ]
+     ],
+     "label": "Tarsus, Mamistra",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      36.207595,
+      37.947228
+     ],
+     "text": "Oct 1097: Baldwin leaves the army",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1097,
+    "month": 9,
+    "day": 15,
+    "end": {
+     "year": 1098,
+     "month": 3,
+     "day": 10
+    }
+   },
+   "camera": {
+    "center": [
+     36.8,
+     37.2
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Baldwin I of Jerusalem",
+     "wikidata": "Q51717",
+     "role": "took Edessa, March 1098"
+    },
+    {
+     "name": "Tancred, Prince of Galilee",
+     "wikidata": "Q51720",
+     "role": "took Mamistra"
+    },
+    {
+     "name": "County of Edessa",
+     "wikidata": "Q232806",
+     "role": "first crusader state"
+    },
+    {
+     "name": "Şanlıurfa",
+     "wikidata": "Q133118",
+     "role": "Edessa"
+    },
+    {
+     "name": "Tarsus",
+     "wikidata": "Q134287",
+     "role": "taken by Baldwin and Tancred"
+    },
+    {
+     "name": "Sultanate of Rum",
+     "wikidata": "Q975405",
+     "show": true
+    },
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    }
+   ],
+   "features": {
+    "dorylaeum": {
+     "state": null
+    },
+    "tarsus": {
+     "active": true
+    },
+    "edessa": {
+     "active": true,
+     "state": "captured",
+     "held_by": "crusaders",
+     "label": "Edessa (Baldwin, March 1098)"
+    },
+    "baldwin-route": {
+     "active": true,
+     "line": [
+      [
+       34.0517,
+       37.5058
+      ],
+      [
+       34.4194,
+       37.3961
+      ],
+      [
+       34.7861,
+       37.2853
+      ],
+      [
+       34.8432,
+       37.101
+      ],
+      [
+       34.9,
+       36.9167
+      ],
+      [
+       35.2596,
+       36.9378
+      ],
+      [
+       35.6195,
+       36.9578
+      ],
+      [
+       35.9489,
+       37.1166
+      ],
+      [
+       36.2796,
+       37.2745
+      ],
+      [
+       36.6117,
+       37.4315
+      ],
+      [
+       36.9453,
+       37.5875
+      ],
+      [
+       37.1471,
+       37.3509
+      ],
+      [
+       37.3476,
+       37.114
+      ],
+      [
+       37.5469,
+       36.8767
+      ],
+      [
+       37.9854,
+       36.9266
+      ],
+      [
+       38.4244,
+       36.975
+      ],
+      [
+       38.7917,
+       37.1583
+      ]
+     ]
+    },
+    "crusader-road-1097": {
+     "line": [
+      [
+       28.976,
+       41.0122
+      ],
+      [
+       29.2,
+       40.93
+      ],
+      [
+       29.43,
+       40.82
+      ],
+      [
+       29.6751,
+       40.8003
+      ],
+      [
+       29.92,
+       40.78
+      ],
+      [
+       29.85,
+       40.58
+      ],
+      [
+       29.7195,
+       40.429
+      ],
+      [
+       30.05,
+       40.2
+      ],
+      [
+       30.3,
+       39.95
+      ],
+      [
+       30.5206,
+       39.7767
+      ],
+      [
+       30.6993,
+       39.4939
+      ],
+      [
+       30.8766,
+       39.2108
+      ],
+      [
+       31.0525,
+       38.9275
+      ],
+      [
+       31.2269,
+       38.6439
+      ],
+      [
+       31.4,
+       38.36
+      ],
+      [
+       31.7657,
+       38.1987
+      ],
+      [
+       32.1297,
+       38.0363
+      ],
+      [
+       32.4921,
+       37.8728
+      ],
+      [
+       32.8835,
+       37.783
+      ],
+      [
+       33.2738,
+       37.6919
+      ],
+      [
+       33.6632,
+       37.5995
+      ],
+      [
+       34.0517,
+       37.5058
+      ],
+      [
+       34.4194,
+       37.3961
+      ],
+      [
+       34.7861,
+       37.2853
+      ],
+      [
+       35.0433,
+       37.2179
+      ],
+      [
+       35.3,
+       37.15
+      ],
+      [
+       35.5996,
+       37.2504
+      ],
+      [
+       35.9,
+       37.35
+      ],
+      [
+       36.1498,
+       37.4003
+      ],
+      [
+       36.4,
+       37.45
+      ],
+      [
+       36.6724,
+       37.5191
+      ],
+      [
+       36.9453,
+       37.5875
+      ]
+     ]
+    },
+    "edessa-county": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "antioch-siege",
+   "title": "The siege of Antioch",
+   "time": "20 October 1097 – 2 June 1098",
+   "narrative": "The main army came down to Antioch, a city so large and strong that the crusaders had too few men to surround it, so it kept part of its supplies. The siege began on 20 October 1097 and dragged through the winter. By January hundreds, perhaps thousands, were dying of hunger, and many deserted, Stephen of Blois among them. Food reached the camp from Cilicia and Edessa and through the ports of Latakia and St Symeon, and in March an English squadron arrived with supplies. Separate relief armies from Damascus and Aleppo came in December and February and were beaten off, because the Muslim princes would not combine. Bohemond meanwhile bargained with an Armenian officer on the walls.",
+   "positions": {
+    "tancred": {
+     "state": "hidden"
+    },
+    "host": {
+     "at": [
+      36.072231,
+      36.292152
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "host",
+     "type": "march",
+     "path": [
+      [
+       36.877186,
+       37.551527
+      ],
+      [
+       36.55,
+       37.1
+      ],
+      [
+       36.4,
+       36.7
+      ],
+      [
+       36.3,
+       36.4
+      ],
+      [
+       36.072231,
+       36.292152
+      ]
+     ],
+     "label": "siege lines from 20 October",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.492698,
+      35.797526
+     ],
+     "text": "Winter 1097–98: famine and desertions",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1097,
+    "month": 10,
+    "day": 20,
+    "end": {
+     "year": 1098,
+     "month": 6,
+     "day": 2
+    }
+   },
+   "camera": {
+    "center": [
+     37.0,
+     36.8
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Siege of Antioch",
+     "wikidata": "Q741098",
+     "role": "October 1097 – June 1098"
+    },
+    {
+     "name": "Antioch",
+     "wikidata": "Q200441",
+     "role": "besieged"
+    },
+    {
+     "name": "Yaghi-Siyan",
+     "wikidata": "Q943749",
+     "role": "Seljuk governor of Antioch"
+    },
+    {
+     "name": "Adhemar of Le Puy",
+     "wikidata": "Q49967",
+     "role": "papal legate"
+    },
+    {
+     "name": "Bohemond I of Antioch",
+     "wikidata": "Q220806",
+     "role": "arranged the betrayal"
+    },
+    {
+     "name": "Stephen of Blois",
+     "wikidata": "Q316006",
+     "role": "deserted in January"
+    },
+    {
+     "name": "Latakia",
+     "wikidata": "Q200030",
+     "role": "port that eased supply"
+    },
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    }
+   ],
+   "features": {
+    "antioch": {
+     "active": true,
+     "state": "contested"
+    },
+    "crusader-road-1097": {
+     "line": [
+      [
+       28.976,
+       41.0122
+      ],
+      [
+       29.2,
+       40.93
+      ],
+      [
+       29.43,
+       40.82
+      ],
+      [
+       29.6751,
+       40.8003
+      ],
+      [
+       29.92,
+       40.78
+      ],
+      [
+       29.85,
+       40.58
+      ],
+      [
+       29.7195,
+       40.429
+      ],
+      [
+       30.05,
+       40.2
+      ],
+      [
+       30.3,
+       39.95
+      ],
+      [
+       30.5206,
+       39.7767
+      ],
+      [
+       30.6993,
+       39.4939
+      ],
+      [
+       30.8766,
+       39.2108
+      ],
+      [
+       31.0525,
+       38.9275
+      ],
+      [
+       31.2269,
+       38.6439
+      ],
+      [
+       31.4,
+       38.36
+      ],
+      [
+       31.7657,
+       38.1987
+      ],
+      [
+       32.1297,
+       38.0363
+      ],
+      [
+       32.4921,
+       37.8728
+      ],
+      [
+       32.8835,
+       37.783
+      ],
+      [
+       33.2738,
+       37.6919
+      ],
+      [
+       33.6632,
+       37.5995
+      ],
+      [
+       34.0517,
+       37.5058
+      ],
+      [
+       34.4194,
+       37.3961
+      ],
+      [
+       34.7861,
+       37.2853
+      ],
+      [
+       35.0433,
+       37.2179
+      ],
+      [
+       35.3,
+       37.15
+      ],
+      [
+       35.5996,
+       37.2504
+      ],
+      [
+       35.9,
+       37.35
+      ],
+      [
+       36.1498,
+       37.4003
+      ],
+      [
+       36.4,
+       37.45
+      ],
+      [
+       36.6724,
+       37.5191
+      ],
+      [
+       36.9453,
+       37.5875
+      ],
+      [
+       36.747,
+       37.3439
+      ],
+      [
+       36.55,
+       37.1
+      ],
+      [
+       36.4748,
+       36.9
+      ],
+      [
+       36.4,
+       36.7
+      ],
+      [
+       36.3,
+       36.4
+      ],
+      [
+       36.1614,
+       36.2022
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kerbogha",
+   "title": "Kerbogha and the sortie",
+   "time": "2 – 28 June 1098",
+   "narrative": "Kerbogha of Mosul raised an army from southern Syria, northern Iraq and Anatolia, but lost three weeks at Edessa, a delay that proved decisive. On 2 June the Armenian Firouz let Bohemond and a few men into Antioch and opened a gate; the crusaders entered and killed most of the Muslims and many Christians in the confusion. Two days later Kerbogha's vanguard besieged them within the walls. Stephen of Blois had by then convinced Alexios that all was lost, and the emperor turned back. After a failed assault and a discovery of the Holy Lance by Peter Bartholomew, the Franks marched out on 28 June in four bodies. The disorganised Muslim army broke and fled almost without a fight.",
+   "positions": {
+    "host": {
+     "at": [
+      36.144673,
+      36.211213
+     ]
+    },
+    "kerbogha": {
+     "at": [
+      36.317418,
+      36.274166
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "kerbogha",
+     "type": "march",
+     "path": [
+      [
+       43.12917,
+       36.36865
+      ],
+      [
+       41.0,
+       36.75
+      ],
+      [
+       39.9,
+       37.05
+      ],
+      [
+       38.79167,
+       37.15833
+      ],
+      [
+       37.9,
+       36.9
+      ],
+      [
+       37.16,
+       36.55
+      ],
+      [
+       36.6,
+       36.4
+      ],
+      [
+       36.317418,
+       36.274166
+      ]
+     ],
+     "label": "three weeks lost at Edessa",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.715596,
+      36.472016
+     ],
+     "text": "28 June: Kerbogha's army breaks",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1098,
+    "month": 6,
+    "day": 2,
+    "end": {
+     "year": 1098,
+     "month": 6,
+     "day": 28
+    }
+   },
+   "camera": {
+    "center": [
+     39.0,
+     36.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Kerbogha",
+     "wikidata": "Q365543",
+     "role": "atabeg of Mosul"
+    },
+    {
+     "name": "Bohemond I of Antioch",
+     "wikidata": "Q220806",
+     "role": "took the city with Firouz"
+    },
+    {
+     "name": "Alexios I Komnenos",
+     "wikidata": "Q41600",
+     "role": "turned back at Philomelium"
+    },
+    {
+     "name": "Antioch",
+     "wikidata": "Q200441",
+     "role": "taken 2 June 1098"
+    },
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    }
+   ],
+   "features": {
+    "antioch": {
+     "state": "captured",
+     "held_by": "crusaders",
+     "label": "Antioch (taken 2 June 1098)"
+    },
+    "kerbogha-route": {
+     "active": true,
+     "line": [
+      [
+       43.1292,
+       36.3417
+      ],
+      [
+       42.7051,
+       36.4264
+      ],
+      [
+       42.2802,
+       36.5095
+      ],
+      [
+       41.8544,
+       36.5912
+      ],
+      [
+       41.4276,
+       36.6714
+      ],
+      [
+       41.0,
+       36.75
+      ],
+      [
+       40.6343,
+       36.8511
+      ],
+      [
+       40.2676,
+       36.9511
+      ],
+      [
+       39.9,
+       37.05
+      ],
+      [
+       39.5309,
+       37.0873
+      ],
+      [
+       39.1615,
+       37.1234
+      ],
+      [
+       38.7917,
+       37.1583
+      ],
+      [
+       38.4938,
+       37.073
+      ],
+      [
+       38.1965,
+       36.9869
+      ],
+      [
+       37.9,
+       36.9
+      ],
+      [
+       37.5292,
+       36.7256
+      ],
+      [
+       37.16,
+       36.55
+      ],
+      [
+       36.8797,
+       36.4753
+      ],
+      [
+       36.6,
+       36.4
+      ],
+      [
+       36.3804,
+       36.3013
+      ],
+      [
+       36.1614,
+       36.2022
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "dispute",
+   "title": "A winter of quarrels",
+   "time": "July 1098 – January 1099",
+   "narrative": "The crusade now stalled for the rest of the year. Plague killed many, including the legate Adhemar on 1 August, and horses and food ran short. Bohemond claimed Antioch for himself, arguing that Alexios had abandoned the army and so released the leaders from their oaths; Raymond of Toulouse refused to agree. In December, after the siege of Ma'arrat al-Numan, some chroniclers record cannibalism among the starving crusaders, though no Muslim source mentions it. The rank and file grew restless and threatened to go on without their quarrelling lords. At the start of 1099 the march resumed and Bohemond stayed behind as first Prince of Antioch.",
+   "positions": {
+    "host": {
+     "state": "hidden"
+    },
+    "kerbogha": {
+     "state": "hidden"
+    },
+    "bohemond": {
+     "at": [
+      36.1391,
+      36.21571
+     ],
+     "state": "ready"
+    },
+    "godfrey": {
+     "at": [
+      36.261694,
+      36.166247
+     ],
+     "state": "ready"
+    },
+    "raymond": {
+     "at": [
+      36.601932,
+      35.67031
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "raymond",
+     "type": "march",
+     "path": [
+      [
+       36.049941,
+       36.20222
+      ],
+      [
+       36.4,
+       36.0
+      ],
+      [
+       36.601932,
+       35.67031
+      ]
+     ],
+     "label": "December: Ma'arrat al-Numan",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.659871,
+      35.97739
+     ],
+     "text": "1 Aug 1098: Adhemar dies of plague",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1098,
+    "month": 7,
+    "end": {
+     "year": 1099,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     36.5,
+     36.0
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Principality of Antioch",
+     "wikidata": "Q235030",
+     "role": "Bohemond's, from 1098",
+     "show": true
+    },
+    {
+     "name": "County of Edessa",
+     "wikidata": "Q232806",
+     "role": "Baldwin's",
+     "show": true
+    },
+    {
+     "name": "Bohemond I of Antioch",
+     "wikidata": "Q220806",
+     "role": "first Prince of Antioch"
+    },
+    {
+     "name": "Raymond IV, Count of Toulouse",
+     "wikidata": "Q299612",
+     "role": "opposed Bohemond"
+    },
+    {
+     "name": "Adhemar of Le Puy",
+     "wikidata": "Q49967",
+     "role": "died of plague, 1 August"
+    },
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Fatimid Caliphate",
+     "wikidata": "Q160307",
+     "show": true
+    }
+   ],
+   "features": {
+    "kerbogha-route": {
+     "active": false
+    },
+    "antioch-principality": {
+     "active": true
+    },
+    "maarra": {
+     "active": true,
+     "state": "captured",
+     "held_by": "crusaders",
+     "label": "Ma'arrat al-Numan (December 1098)"
+    }
+   }
+  },
+  {
+   "id": "coast-march",
+   "title": "Down the coast to Jerusalem",
+   "time": "January – 6 June 1099",
+   "narrative": "Raymond left Ma'arra in January, barefoot like a pilgrim, followed by Robert Curthose and Tancred as his vassals. He besieged Arqa from 14 February, hoping for a state at Tripoli; Godfrey, Robert of Flanders and Tancred, who had refused or quit his service, joined from Latakia in March. The siege failed on 13 May and the discredited Holy Lance weakened Raymond. Coastal emirs preferred to supply the army, and it passed Beirut on 19 May and Tyre on 23 May, turned inland at Jaffa and reached empty Ramla on 3 June. The Fatimids, who had retaken Jerusalem from the Seljuks, expelled its Christians and fouled the wells. Tancred and Gaston of Béarn seized Bethlehem on 6 June.",
+   "positions": {
+    "baldwin": {
+     "state": "hidden"
+    },
+    "raymond": {
+     "at": [
+      34.820115,
+      31.972466
+     ]
+    },
+    "godfrey": {
+     "at": [
+      34.926077,
+      31.90052
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "raymond",
+     "type": "march",
+     "path": [
+      [
+       36.601932,
+       35.67031
+      ],
+      [
+       36.5,
+       35.0
+      ],
+      [
+       36.04,
+       34.52972
+      ],
+      [
+       35.83444,
+       34.43667
+      ],
+      [
+       35.51306,
+       33.88694
+      ],
+      [
+       35.37583,
+       33.56056
+      ],
+      [
+       35.2,
+       33.26667
+      ],
+      [
+       35.08389,
+       32.92611
+      ],
+      [
+       34.9,
+       32.5
+      ],
+      [
+       34.75306,
+       32.05222
+      ],
+      [
+       34.820115,
+       31.972466
+      ]
+     ],
+     "label": "Arqa, Tripoli, Beirut, Tyre, Jaffa, Ramla",
+     "conjectural": true
+    },
+    {
+     "unit": "godfrey",
+     "type": "march",
+     "path": [
+      [
+       36.261694,
+       36.166247
+      ],
+      [
+       35.77806,
+       35.52
+      ],
+      [
+       35.9,
+       34.85
+      ],
+      [
+       36.04,
+       34.52972
+      ],
+      [
+       35.83444,
+       34.43667
+      ],
+      [
+       35.51306,
+       33.88694
+      ],
+      [
+       35.2,
+       33.26667
+      ],
+      [
+       34.75306,
+       32.05222
+      ],
+      [
+       34.926077,
+       31.90052
+      ]
+     ],
+     "label": "by Latakia to Arqa, then the same road",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.73043,
+      31.299746
+     ],
+     "text": "6 Jun: Tancred takes Bethlehem",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1099,
+    "month": 1,
+    "end": {
+     "year": 1099,
+     "month": 6,
+     "day": 6
+    }
+   },
+   "camera": {
+    "center": [
+     35.6,
+     33.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Raymond IV, Count of Toulouse",
+     "wikidata": "Q299612",
+     "role": "led the march south"
+    },
+    {
+     "name": "Godfrey of Bouillon",
+     "wikidata": "Q76721",
+     "role": "came by Latakia"
+    },
+    {
+     "name": "Tancred, Prince of Galilee",
+     "wikidata": "Q51720",
+     "role": "left Raymond for Godfrey"
+    },
+    {
+     "name": "Robert Curthose",
+     "wikidata": "Q220994",
+     "role": "vassal of Raymond"
+    },
+    {
+     "name": "Robert II",
+     "wikidata": "Q333306",
+     "role": "refused Raymond's lordship"
+    },
+    {
+     "name": "Tripoli, Lebanon",
+     "wikidata": "Q168954",
+     "role": "supplied the army"
+    },
+    {
+     "name": "Ramla",
+     "wikidata": "Q221447",
+     "role": "reached 3 June"
+    },
+    {
+     "name": "Iftikhar ad-Daula",
+     "wikidata": "Q2604029",
+     "role": "Fatimid governor of Jerusalem"
+    },
+    {
+     "name": "Fatimid Caliphate",
+     "wikidata": "Q160307",
+     "show": true
+    },
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    }
+   ],
+   "features": {
+    "maarra": {
+     "state": null
+    },
+    "arqa": {
+     "active": true,
+     "state": "contested",
+     "label": "Arqa (siege failed, 13 May)"
+    },
+    "latakia": {
+     "active": true
+    },
+    "tripoli": {
+     "active": true
+    },
+    "ramla": {
+     "active": true
+    },
+    "raymond-route": {
+     "active": false
+    },
+    "coast-route-1099": {
+     "active": true,
+     "line": [
+      [
+       36.1614,
+       36.2022
+      ],
+      [
+       36.4158,
+       35.923
+      ],
+      [
+       36.6683,
+       35.6433
+      ],
+      [
+       36.5838,
+       35.3217
+      ],
+      [
+       36.5,
+       35.0
+      ],
+      [
+       36.2693,
+       34.7651
+      ],
+      [
+       36.04,
+       34.5297
+      ],
+      [
+       35.8344,
+       34.4367
+      ],
+      [
+       35.6732,
+       34.1619
+      ],
+      [
+       35.5131,
+       33.8869
+      ],
+      [
+       35.3758,
+       33.5606
+      ],
+      [
+       35.2,
+       33.2667
+      ],
+      [
+       35.0839,
+       32.9261
+      ],
+      [
+       34.9917,
+       32.7131
+      ],
+      [
+       34.9,
+       32.5
+      ],
+      [
+       34.8263,
+       32.2761
+      ],
+      [
+       34.7531,
+       32.0522
+      ],
+      [
+       34.8625,
+       31.9275
+      ]
+     ]
+    },
+    "godfrey-route-1099": {
+     "active": true,
+     "line": [
+      [
+       36.1614,
+       36.2022
+      ],
+      [
+       36.0329,
+       35.9749
+      ],
+      [
+       35.9051,
+       35.7475
+      ],
+      [
+       35.7781,
+       35.52
+      ],
+      [
+       35.8393,
+       35.185
+      ],
+      [
+       35.9,
+       34.85
+      ],
+      [
+       36.04,
+       34.5297
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "jerusalem",
+   "title": "The siege and fall of Jerusalem",
+   "time": "7 June – 15 July 1099",
+   "narrative": "The crusaders reached Jerusalem on 7 June after three years on the road, no more than about 12,000 men including 1,500 horse. They could not blockade the city and had to storm it. Godfrey and Tancred camped to the north and Raymond to the south. A first assault on 13 June crossed the outer wall but failed on the inner one. Genoese sailors under Guglielmo Embriaco reached Jaffa on 17 June and gave them engineers and timber for siege towers. After a barefoot procession on 8 July, the assault began on 13 July, and on 15 July the northern inner wall fell. The defenders fled, and a massacre of the Muslims and Jews of the city followed; the governor surrendered the citadel to Raymond and was let go.",
+   "positions": {
+    "bohemond": {
+     "state": "hidden"
+    },
+    "raymond": {
+     "at": [
+      35.200831,
+      31.749126
+     ],
+     "state": "engaged"
+    },
+    "godfrey": {
+     "at": [
+      35.200831,
+      31.817474
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "raymond",
+     "type": "march",
+     "path": [
+      [
+       34.820115,
+       31.972466
+      ],
+      [
+       35.200831,
+       31.749126
+      ]
+     ],
+     "label": "south of the city"
+    },
+    {
+     "unit": "godfrey",
+     "type": "march",
+     "path": [
+      [
+       34.926077,
+       31.90052
+      ],
+      [
+       35.200831,
+       31.817474
+      ]
+     ],
+     "label": "north of the city"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.018326,
+      31.782424
+     ],
+     "text": "17 Jun: Genoese ships' timber at Jaffa",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1099,
+    "month": 6,
+    "day": 7,
+    "end": {
+     "year": 1099,
+     "month": 7,
+     "day": 15
+    }
+   },
+   "camera": {
+    "center": [
+     35.1,
+     32.0
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Siege of Jerusalem (1099)",
+     "wikidata": "Q456993",
+     "role": "7 June – 15 July 1099"
+    },
+    {
+     "name": "Jerusalem",
+     "wikidata": "Q1218",
+     "role": "taken 15 July"
+    },
+    {
+     "name": "Godfrey of Bouillon",
+     "wikidata": "Q76721",
+     "role": "attacked the north wall"
+    },
+    {
+     "name": "Raymond IV, Count of Toulouse",
+     "wikidata": "Q299612",
+     "role": "attacked the south"
+    },
+    {
+     "name": "Tancred, Prince of Galilee",
+     "wikidata": "Q51720",
+     "role": "entered the Temple Mount"
+    },
+    {
+     "name": "Iftikhar ad-Daula",
+     "wikidata": "Q2604029",
+     "role": "surrendered the citadel"
+    },
+    {
+     "name": "Fatimid Caliphate",
+     "wikidata": "Q160307",
+     "show": true
+    }
+   ],
+   "features": {
+    "jerusalem": {
+     "active": true,
+     "state": "contested"
+    },
+    "coast-route-1099": {
+     "line": [
+      [
+       36.1614,
+       36.2022
+      ],
+      [
+       36.4158,
+       35.923
+      ],
+      [
+       36.6683,
+       35.6433
+      ],
+      [
+       36.5838,
+       35.3217
+      ],
+      [
+       36.5,
+       35.0
+      ],
+      [
+       36.2693,
+       34.7651
+      ],
+      [
+       36.04,
+       34.5297
+      ],
+      [
+       35.8344,
+       34.4367
+      ],
+      [
+       35.6732,
+       34.1619
+      ],
+      [
+       35.5131,
+       33.8869
+      ],
+      [
+       35.3758,
+       33.5606
+      ],
+      [
+       35.2,
+       33.2667
+      ],
+      [
+       35.0839,
+       32.9261
+      ],
+      [
+       34.9917,
+       32.7131
+      ],
+      [
+       34.9,
+       32.5
+      ],
+      [
+       34.8263,
+       32.2761
+      ],
+      [
+       34.7531,
+       32.0522
+      ],
+      [
+       34.8625,
+       31.9275
+      ],
+      [
+       35.05,
+       31.85
+      ],
+      [
+       35.2167,
+       31.7833
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ascalon",
+   "title": "The kingdom and Ascalon",
+   "time": "22 July – August 1099",
+   "narrative": "On 22 July a council in the Church of the Holy Sepulchre chose a ruler. Raymond, the senior leader, piously refused a crown; Godfrey of Bouillon, backed by the large Lorraine army, became Defender of the Holy Sepulchre. Raymond tried to seize the Tower of David and left. Urban II died on 29 July, before the news reached Rome. In August the Fatimid vizier al-Afdal landed some 20,000 men at Ascalon. The Franks, only about 10,000, marched out and struck at dawn, routing them, but quarrels between Raymond and Godfrey let the city's offer of surrender slip, and Ascalon stayed a danger to the new kingdom.",
+   "positions": {
+    "godfrey": {
+     "at": [
+      34.705995,
+      31.69754
+     ]
+    },
+    "raymond": {
+     "at": [
+      34.684862,
+      31.625594
+     ]
+    },
+    "afdal": {
+     "at": [
+      34.58976,
+      31.679553
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "godfrey",
+     "type": "march",
+     "path": [
+      [
+       35.200831,
+       31.817474
+      ],
+      [
+       34.95,
+       31.7
+      ],
+      [
+       34.705995,
+       31.69754
+      ]
+     ],
+     "label": "dawn attack",
+     "conjectural": true
+    },
+    {
+     "unit": "raymond",
+     "type": "march",
+     "path": [
+      [
+       35.200831,
+       31.749126
+      ],
+      [
+       34.95,
+       31.68
+      ],
+      [
+       34.684862,
+       31.625594
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.29389,
+      31.89539
+     ],
+     "text": "Ascalon: garrison's surrender lost to quarrels",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1099,
+    "month": 7,
+    "day": 22,
+    "end": {
+     "year": 1099,
+     "month": 8,
+     "day": 12
+    }
+   },
+   "camera": {
+    "center": [
+     35.0,
+     32.0
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Jerusalem",
+     "wikidata": "Q55502",
+     "role": "from 15 July 1099",
+     "show": true
+    },
+    {
+     "name": "Battle of Ascalon (1099)",
+     "wikidata": "Q827472",
+     "role": "August 1099"
+    },
+    {
+     "name": "al-Afdal Shahanshah",
+     "wikidata": "Q551601",
+     "role": "Fatimid vizier"
+    },
+    {
+     "name": "Godfrey of Bouillon",
+     "wikidata": "Q76721",
+     "role": "Defender of the Holy Sepulchre"
+    },
+    {
+     "name": "Raymond IV, Count of Toulouse",
+     "wikidata": "Q299612",
+     "role": "refused the crown"
+    },
+    {
+     "name": "Pope Urban II",
+     "wikidata": "Q30578",
+     "role": "died 29 July"
+    },
+    {
+     "name": "Ashkelon",
+     "wikidata": "Q60956",
+     "role": "Ascalon, still Fatimid"
+    },
+    {
+     "name": "Fatimid Caliphate",
+     "wikidata": "Q160307",
+     "show": true
+    },
+    {
+     "name": "Principality of Antioch",
+     "wikidata": "Q235030",
+     "role": "Bohemond's",
+     "show": true
+    },
+    {
+     "name": "County of Edessa",
+     "wikidata": "Q232806",
+     "role": "Baldwin's",
+     "show": true
+    }
+   ],
+   "features": {
+    "jerusalem": {
+     "state": "captured",
+     "held_by": "crusaders",
+     "label": "Jerusalem (taken 15 July 1099)"
+    },
+    "jerusalem-kingdom": {
+     "active": true
+    },
+    "ascalon": {
+     "active": true,
+     "state": "held",
+     "held_by": "fatimids"
+    },
+    "ascalon-battle": {
+     "active": true,
+     "state": "contested"
+    },
+    "ascalon-march": {
+     "active": true,
+     "line": [
+      [
+       35.2167,
+       31.7833
+      ],
+      [
+       34.95,
+       31.7
+      ],
+      [
+       34.5581,
+       31.6706
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

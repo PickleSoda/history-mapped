@@ -1,0 +1,1142 @@
+{
+ "schema": 3,
+ "slug": "battle-of-ipsus",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Ipsus",
+  "wikidata": "Q319124"
+ },
+ "title": "Battle of Ipsus",
+ "date_label": "301 BC",
+ "year": -301,
+ "intro": "In 301 BC the successors of Alexander the Great fought for the last time over the whole of his empire. Antigonus the One-Eyed, who held most of Asia, and his son Demetrius faced a coalition of Lysimachus of Thrace and Seleucus, the lord of Babylonia and the eastern provinces, with help sent by Cassander of Macedon. They met on a wide plain in Phrygia, near the village of Ipsus. Antigonus counted on his cavalry, while the allies relied on a great herd of Indian elephants that Seleucus had brought west. The replay follows the reconstruction of the battle from Plutarch and Diodorus. Every position is approximate, since neither the site nor the deployment is firmly known.",
+ "outcome": "The coalition won; Antigonus was killed and his empire broken up, ending hopes of reuniting Alexander's realm.",
+ "uncertainty": "The exact battlefield, the deployments, the size of each force and the timing of the phases are not recorded. All positions are reconstructions, and the army numbers come from Plutarch. Which wing held which cavalry, how many elephants were kept in reserve and how the elephant wall was formed are all debated. The two armies' sides of the field are chosen by convention.",
+ "sources": [
+  {
+   "title": "Battle of Ipsus — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ipsus",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ant",
+   "name": "Antigonid army",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Antigonid dynasty",
+    "wikidata": "Q237325"
+   },
+   "commanders": [
+    {
+     "name": "Antigonus I Monophthalmus",
+     "wikidata": "Q200401",
+     "role": "king"
+    },
+    {
+     "name": "Demetrius I",
+     "wikidata": "Q59734",
+     "role": "cavalry on the right"
+    },
+    {
+     "name": "Pyrrhus of Epirus",
+     "wikidata": "Q172353",
+     "role": "officer"
+    }
+   ],
+   "strength": "70,000 foot, 10,000 horse, 75 elephants (Plutarch)",
+   "losses": "all but 5,000 foot and 4,000 horse (Plutarch)"
+  },
+  {
+   "id": "all",
+   "name": "Allied coalition",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Seleucid Empire",
+    "wikidata": "Q93180"
+   },
+   "commanders": [
+    {
+     "name": "Seleucus I Nicator",
+     "wikidata": "Q184176",
+     "role": "king"
+    },
+    {
+     "name": "Lysimachus",
+     "wikidata": "Q32133",
+     "role": "king of Thrace"
+    },
+    {
+     "name": "Antiochus I Soter",
+     "wikidata": "Q211488",
+     "role": "cavalry on the left"
+    }
+   ],
+   "strength": "64,000 foot, c. 10,500-15,000 horse, 400-500 elephants, 120 chariots",
+   "losses": "unknown"
+  }
+ ],
+ "units": [
+  {
+   "id": "ant-army",
+   "side": "ant",
+   "kind": "army",
+   "label": "Antigonid army"
+  },
+  {
+   "id": "all-army",
+   "side": "all",
+   "kind": "army",
+   "label": "Lysimachus' army"
+  },
+  {
+   "id": "seleucus-host",
+   "side": "all",
+   "kind": "army",
+   "label": "Seleucus' eastern army"
+  },
+  {
+   "id": "ant-phalanx",
+   "side": "ant",
+   "kind": "heavy_infantry",
+   "label": "Antigonid phalanx",
+   "strength": "c. 40,000",
+   "strength_n": 40000
+  },
+  {
+   "id": "ant-light",
+   "side": "ant",
+   "kind": "light_infantry",
+   "label": "Antigonid light troops",
+   "strength": "c. 30,000",
+   "strength_n": 30000
+  },
+  {
+   "id": "ant-dem-horse",
+   "side": "ant",
+   "kind": "heavy_cavalry",
+   "label": "Demetrius' cavalry",
+   "strength": "several thousand"
+  },
+  {
+   "id": "ant-left-horse",
+   "side": "ant",
+   "kind": "cavalry",
+   "label": "Antigonid left horse"
+  },
+  {
+   "id": "ant-elephants",
+   "side": "ant",
+   "kind": "elephants",
+   "label": "Antigonid elephants",
+   "strength": "75",
+   "strength_n": 75
+  },
+  {
+   "id": "antigonus",
+   "side": "ant",
+   "kind": "commander",
+   "label": "Antigonus"
+  },
+  {
+   "id": "all-phalanx",
+   "side": "all",
+   "kind": "heavy_infantry",
+   "label": "Allied phalanx",
+   "strength": "c. 30,000-40,000"
+  },
+  {
+   "id": "all-light",
+   "side": "all",
+   "kind": "light_infantry",
+   "label": "Allied light troops"
+  },
+  {
+   "id": "all-left-horse",
+   "side": "all",
+   "kind": "cavalry",
+   "label": "Antiochus' horse"
+  },
+  {
+   "id": "all-right-horse",
+   "side": "all",
+   "kind": "cavalry",
+   "label": "Allied right horse"
+  },
+  {
+   "id": "all-elephants",
+   "side": "all",
+   "kind": "elephants",
+   "label": "Allied front elephants"
+  },
+  {
+   "id": "elephant-reserve",
+   "side": "all",
+   "kind": "elephants",
+   "label": "Reserve elephants",
+   "strength": "c. 300"
+  },
+  {
+   "id": "horse-archers",
+   "side": "all",
+   "kind": "horse_archers",
+   "label": "Seleucus' horse-archers"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "plain",
+   "kind": "field",
+   "label": "Open plain",
+   "area": [
+    [
+     31.03163,
+     38.95
+    ],
+    [
+     31.030212,
+     38.955586
+    ],
+    [
+     31.026053,
+     38.960792
+    ],
+    [
+     31.019437,
+     38.965262
+    ],
+    [
+     31.010815,
+     38.968692
+    ],
+    [
+     31.000775,
+     38.970848
+    ],
+    [
+     30.99,
+     38.971584
+    ],
+    [
+     30.979225,
+     38.970848
+    ],
+    [
+     30.969185,
+     38.968692
+    ],
+    [
+     30.960563,
+     38.965262
+    ],
+    [
+     30.953947,
+     38.960792
+    ],
+    [
+     30.949788,
+     38.955586
+    ],
+    [
+     30.94837,
+     38.95
+    ],
+    [
+     30.949788,
+     38.944414
+    ],
+    [
+     30.953947,
+     38.939208
+    ],
+    [
+     30.960563,
+     38.934738
+    ],
+    [
+     30.969185,
+     38.931308
+    ],
+    [
+     30.979225,
+     38.929152
+    ],
+    [
+     30.99,
+     38.928416
+    ],
+    [
+     31.000775,
+     38.929152
+    ],
+    [
+     31.010815,
+     38.931308
+    ],
+    [
+     31.019437,
+     38.934738
+    ],
+    [
+     31.026053,
+     38.939208
+    ],
+    [
+     31.030212,
+     38.944414
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "ipsus",
+   "kind": "village",
+   "label": "Ipsus (site uncertain)",
+   "at": [
+    30.99,
+    38.95
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "hills-n",
+   "kind": "hill",
+   "label": "Northern hills",
+   "area": [
+    [
+     31.01314,
+     38.979678
+    ],
+    [
+     31.012154,
+     38.980842
+    ],
+    [
+     31.009265,
+     38.981926
+    ],
+    [
+     31.004669,
+     38.982858
+    ],
+    [
+     30.998679,
+     38.983572
+    ],
+    [
+     30.991704,
+     38.984021
+    ],
+    [
+     30.984218,
+     38.984175
+    ],
+    [
+     30.976732,
+     38.984021
+    ],
+    [
+     30.969757,
+     38.983572
+    ],
+    [
+     30.963767,
+     38.982858
+    ],
+    [
+     30.959171,
+     38.981926
+    ],
+    [
+     30.956282,
+     38.980842
+    ],
+    [
+     30.955296,
+     38.979678
+    ],
+    [
+     30.956282,
+     38.978514
+    ],
+    [
+     30.959171,
+     38.97743
+    ],
+    [
+     30.963767,
+     38.976498
+    ],
+    [
+     30.969757,
+     38.975784
+    ],
+    [
+     30.976732,
+     38.975335
+    ],
+    [
+     30.984218,
+     38.975181
+    ],
+    [
+     30.991704,
+     38.975335
+    ],
+    [
+     30.998679,
+     38.975784
+    ],
+    [
+     31.004669,
+     38.976498
+    ],
+    [
+     31.009265,
+     38.97743
+    ],
+    [
+     31.012154,
+     38.978514
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "hills-s",
+   "kind": "hill",
+   "label": "Southern hills",
+   "area": [
+    [
+     31.02468,
+     38.920322
+    ],
+    [
+     31.023695,
+     38.921486
+    ],
+    [
+     31.020808,
+     38.92257
+    ],
+    [
+     31.016216,
+     38.923502
+    ],
+    [
+     31.010231,
+     38.924216
+    ],
+    [
+     31.003261,
+     38.924665
+    ],
+    [
+     30.995782,
+     38.924819
+    ],
+    [
+     30.988303,
+     38.924665
+    ],
+    [
+     30.981333,
+     38.924216
+    ],
+    [
+     30.975348,
+     38.923502
+    ],
+    [
+     30.970756,
+     38.92257
+    ],
+    [
+     30.967869,
+     38.921486
+    ],
+    [
+     30.966884,
+     38.920322
+    ],
+    [
+     30.967869,
+     38.919158
+    ],
+    [
+     30.970756,
+     38.918074
+    ],
+    [
+     30.975348,
+     38.917142
+    ],
+    [
+     30.981333,
+     38.916428
+    ],
+    [
+     30.988303,
+     38.915979
+    ],
+    [
+     30.995782,
+     38.915825
+    ],
+    [
+     31.003261,
+     38.915979
+    ],
+    [
+     31.010231,
+     38.916428
+    ],
+    [
+     31.016216,
+     38.917142
+    ],
+    [
+     31.020808,
+     38.918074
+    ],
+    [
+     31.023695,
+     38.919158
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "road",
+   "kind": "road",
+   "label": "Road from Synnada",
+   "line": [
+    [
+     30.943744,
+     38.927517
+    ],
+    [
+     30.972654,
+     38.93651
+    ],
+    [
+     30.99,
+     38.948201
+    ],
+    [
+     31.007346,
+     38.957195
+    ],
+    [
+     31.036256,
+     38.967986
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "armies-gather",
+   "title": "Two armies converge on Phrygia",
+   "time": "Summer 301 BC",
+   "narrative": "After a winter of failed pursuit, the coalition finally had its forces together. Lysimachus had wintered near Heraclea, Seleucus had brought his eastern army, with its great elephant herd, into Cappadocia, and Demetrius had crossed from Greece to join his father. Antigonus, anxious not to be cut off from Syria, moved to meet them. The sources do not give the manoeuvres of 301, so the approach shown here is only a schematic one toward an open plain near the village of Ipsus.",
+   "positions": {
+    "ant-army": {
+     "at": [
+      30.955308,
+      38.928416
+     ],
+     "facing": 45,
+     "width": 500,
+     "depth": 200,
+     "state": "ready",
+     "frame": true,
+     "conjectural": true
+    },
+    "all-army": {
+     "at": [
+      31.020066,
+      38.973382
+     ],
+     "facing": 225,
+     "width": 500,
+     "depth": 200,
+     "state": "ready",
+     "frame": true,
+     "conjectural": true
+    },
+    "seleucus-host": {
+     "at": [
+      31.028161,
+      38.967087
+     ],
+     "facing": 250,
+     "width": 400,
+     "depth": 200,
+     "state": "ready",
+     "frame": true,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "deployment",
+   "title": "The lines are drawn up",
+   "time": "Morning",
+   "narrative": "Both sides used the usual Macedonian order: phalanx in the middle, light troops in front and on the flanks, cavalry on both wings. Antigonus stood behind his phalanx with his guard, while Demetrius led the best Antigonid horse on the right. His 75 elephants stood forward of the line with their guards. The allied order is less clear: Antiochus held the left wing opposite Demetrius, and a large share of the allied elephants may have been kept back.",
+   "positions": {
+    "ant-army": {
+     "state": "hidden"
+    },
+    "all-army": {
+     "state": "hidden"
+    },
+    "seleucus-host": {
+     "state": "hidden"
+    },
+    "ant-phalanx": {
+     "at": [
+      30.985705,
+      38.94357
+     ],
+     "facing": 0,
+     "width": 1857,
+     "depth": 30
+    },
+    "ant-light": {
+     "at": [
+      31.000738,
+      38.94357
+     ],
+     "facing": 0,
+     "width": 743,
+     "depth": 30
+    },
+    "ant-dem-horse": {
+     "at": [
+      31.011971,
+      38.943435
+     ],
+     "facing": 0,
+     "width": 1200,
+     "depth": 60
+    },
+    "ant-left-horse": {
+     "at": [
+      30.970342,
+      38.943435
+     ],
+     "facing": 0,
+     "width": 800,
+     "depth": 60
+    },
+    "ant-elephants": {
+     "at": [
+      30.99,
+      38.945953
+     ],
+     "facing": 0,
+     "width": 400,
+     "depth": 40,
+     "conjectural": true
+    },
+    "antigonus": {
+     "at": [
+      30.99,
+      38.941906
+     ],
+     "facing": 0,
+     "conjectural": true
+    },
+    "all-light": {
+     "at": [
+      31.000738,
+      38.95643
+     ],
+     "facing": 180,
+     "width": 743,
+     "depth": 30
+    },
+    "all-phalanx": {
+     "at": [
+      30.985705,
+      38.95643
+     ],
+     "facing": 180,
+     "width": 1857,
+     "depth": 30
+    },
+    "all-left-horse": {
+     "at": [
+      31.010237,
+      38.956565
+     ],
+     "facing": 180,
+     "width": 900,
+     "depth": 60
+    },
+    "all-right-horse": {
+     "at": [
+      30.968028,
+      38.956565
+     ],
+     "facing": 180,
+     "width": 1200,
+     "depth": 60
+    },
+    "all-elephants": {
+     "at": [
+      30.988844,
+      38.954047
+     ],
+     "facing": 180,
+     "width": 700,
+     "depth": 50,
+     "conjectural": true
+    },
+    "elephant-reserve": {
+     "at": [
+      30.993469,
+      38.96349
+     ],
+     "facing": 180,
+     "width": 1800,
+     "depth": 70,
+     "conjectural": true
+    },
+    "horse-archers": {
+     "at": [
+      31.003877,
+      38.961242
+     ],
+     "facing": 180,
+     "width": 700,
+     "depth": 50,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "elephants",
+   "title": "The elephants meet",
+   "time": "Opening clash",
+   "narrative": "The fight opened with the two elephant lines driving into each other. Diodorus says the beasts of the two kings seemed matched in courage and strength, which hints that the allies fronted a number similar to the Antigonid 75 while holding the rest in reserve. The screens of light infantry skirmished in the gaps, and the phalanxes were still marching up behind them.",
+   "positions": {
+    "ant-elephants": {
+     "at": [
+      30.99,
+      38.948651
+     ],
+     "state": "engaged"
+    },
+    "all-elephants": {
+     "at": [
+      30.99,
+      38.950899
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ant-elephants",
+     "type": "advance",
+     "path": [
+      [
+       30.99,
+       38.945953
+      ],
+      [
+       30.99,
+       38.948651
+      ]
+     ]
+    },
+    {
+     "unit": "all-elephants",
+     "type": "advance",
+     "path": [
+      [
+       30.988844,
+       38.954047
+      ],
+      [
+       30.99,
+       38.950899
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demetrius-charge",
+   "title": "Demetrius charges",
+   "time": "Early in the battle",
+   "narrative": "Demetrius led his cavalry round the fighting elephants and fell on Antiochus and the allied horse on the left. Plutarch says he fought brilliantly and put them to flight. It was the standard Successor plan, a decisive blow with the right-wing cavalry, and for a time it seemed to be working.",
+   "positions": {
+    "ant-dem-horse": {
+     "at": [
+      31.016019,
+      38.954497
+     ],
+     "facing": 10,
+     "state": "engaged"
+    },
+    "all-left-horse": {
+     "at": [
+      31.016019,
+      38.956295
+     ],
+     "state": "engaged"
+    },
+    "ant-phalanx": {
+     "at": [
+      30.988844,
+      38.944604
+     ],
+     "state": "engaged"
+    },
+    "all-phalanx": {
+     "at": [
+      30.988844,
+      38.955396
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ant-dem-horse",
+     "type": "charge",
+     "path": [
+      [
+       31.011971,
+       38.943435
+      ],
+      [
+       31.016019,
+       38.954497
+      ]
+     ]
+    },
+    {
+     "unit": "ant-phalanx",
+     "type": "advance",
+     "path": [
+      [
+       30.985705,
+       38.94357
+      ],
+      [
+       30.988844,
+       38.944604
+      ]
+     ]
+    },
+    {
+     "unit": "all-phalanx",
+     "type": "advance",
+     "path": [
+      [
+       30.985705,
+       38.95643
+      ],
+      [
+       30.988844,
+       38.955396
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      31.016597,
+      38.955846
+     ],
+     "text": "Allied left wing broken",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "pursuit",
+   "title": "The pursuit runs too far",
+   "time": "Soon after",
+   "narrative": "The allied horse broke and Demetrius pressed after them, carrying his squadrons far from the field. By the usual plan he should have wheeled back against the rear of the allied phalanx or returned to guard his own phalanx's flank, but the pursuit took him out of the picture. The Antigonid right was now bare of cavalry, with the main armies still locked in the centre.",
+   "positions": {
+    "all-left-horse": {
+     "at": [
+      31.028161,
+      38.967986
+     ],
+     "state": "routed"
+    },
+    "ant-dem-horse": {
+     "at": [
+      31.024692,
+      38.96349
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "all-left-horse",
+     "type": "rout",
+     "path": [
+      [
+       31.016019,
+       38.956295
+      ],
+      [
+       31.028161,
+       38.967986
+      ]
+     ]
+    },
+    {
+     "unit": "ant-dem-horse",
+     "type": "pursuit",
+     "path": [
+      [
+       31.016019,
+       38.954497
+      ],
+      [
+       31.024692,
+       38.96349
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elephant-wall",
+   "title": "The elephant wall",
+   "time": "Mid-battle",
+   "narrative": "When Demetrius turned back, the allied elephants had been thrown across his path. Plutarch gives no more than that, but later accounts count around 300 beasts, and horses will not face the smell and noise of elephants. Seleucus is the likely author of the move, since he alone had real experience of handling them. Cut off, Demetrius could not rejoin the battle.",
+   "positions": {
+    "elephant-reserve": {
+     "at": [
+      31.015441,
+      38.959443
+     ],
+     "facing": 100,
+     "width": 1700,
+     "state": "ready"
+    },
+    "ant-dem-horse": {
+     "at": [
+      31.023535,
+      38.96304
+     ],
+     "facing": 180,
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "elephant-reserve",
+     "type": "march",
+     "path": [
+      [
+       30.993469,
+       38.96349
+      ],
+      [
+       31.015441,
+       38.959443
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      31.01891,
+      38.959893
+     ],
+     "text": "Elephants bar Demetrius' return",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "seleucus-flank",
+   "title": "Seleucus rides round the exposed flank",
+   "time": "Midday",
+   "narrative": "With the Antigonid right unguarded, Seleucus sent cavalry, probably including his horse-archers, to circle the phalanx without closing. Plutarch says he kept the men in fear of a charge and gave them time to come over to him. Missiles from the saddle could be shot into packed ranks that had no horse to answer them.",
+   "positions": {
+    "horse-archers": {
+     "at": [
+      31.011971,
+      38.945953
+     ],
+     "facing": 270,
+     "state": "engaged"
+    },
+    "ant-phalanx": {
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "horse-archers",
+     "type": "flank",
+     "path": [
+      [
+       31.003877,
+       38.961242
+      ],
+      [
+       31.011971,
+       38.955396
+      ],
+      [
+       31.011971,
+       38.945953
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phalanx-breaks",
+   "title": "The Antigonid phalanx gives way",
+   "time": "Afternoon",
+   "narrative": "The two phalanxes fought a hard, confused fight in the centre. Under the arrows and the threat of the cavalry, the morale of the Antigonid heavy infantry collapsed. Some are said to have gone over to the allies, others simply fled. Antigonus, behind the centre, kept trying to rally his men, still hoping to see Demetrius return.",
+   "positions": {
+    "ant-phalanx": {
+     "at": [
+      30.988844,
+      38.943255
+     ],
+     "state": "routed"
+    },
+    "ant-light": {
+     "state": "routed"
+    },
+    "ant-elephants": {
+     "state": "routed"
+    },
+    "all-phalanx": {
+     "at": [
+      30.988844,
+      38.945953
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ant-phalanx",
+     "type": "retreat",
+     "path": [
+      [
+       30.988844,
+       38.944604
+      ],
+      [
+       30.988844,
+       38.943255
+      ]
+     ]
+    },
+    {
+     "unit": "all-phalanx",
+     "type": "advance",
+     "path": [
+      [
+       30.988844,
+       38.955396
+      ],
+      [
+       30.988844,
+       38.945953
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antigonus-dies",
+   "title": "Antigonus falls",
+   "time": "Late afternoon",
+   "narrative": "Allied infantry closed round Antigonus, who was about eighty years old, and a volley of javelins from skirmishers killed him. With their king dead, the Antigonid line dissolved, and the battle was effectively over.",
+   "positions": {
+    "antigonus": {
+     "state": "killed"
+    },
+    "ant-left-horse": {
+     "at": [
+      30.962247,
+      38.939208
+     ],
+     "facing": 180,
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ant-left-horse",
+     "type": "retreat",
+     "path": [
+      [
+       30.970342,
+       38.943435
+      ],
+      [
+       30.962247,
+       38.939208
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      30.99,
+      38.941906
+     ],
+     "text": "Antigonus killed by javelins",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "flight",
+   "title": "Demetrius escapes",
+   "time": "After the battle",
+   "narrative": "Demetrius gathered about 5,000 foot and 4,000 horse, according to Plutarch all that remained of the army, and reached Ephesos. He sailed on to Greece but found Athens closed to him and many of his garrisons expelled. The victors then divided the realm of Antigonus among themselves.",
+   "positions": {
+    "ant-dem-horse": {
+     "at": [
+      30.949526,
+      38.92302
+     ],
+     "facing": 225,
+     "state": "ready",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "ant-dem-horse",
+     "type": "retreat",
+     "path": [
+      [
+       31.023535,
+       38.96304
+      ],
+      [
+       30.949526,
+       38.92302
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3180 @@
+{
+ "schema": 3,
+ "slug": "battle-of-midway",
+ "kind": "campaign",
+ "entity": {
+  "name": "Battle of Midway",
+  "wikidata": "Q173034"
+ },
+ "title": "The Battle of Midway, 3–7 June 1942",
+ "date_label": "3-7 June 1942",
+ "year": 1942,
+ "period": {
+  "start": {
+   "year": 1942,
+   "month": 5
+  },
+  "end": {
+   "year": 1942,
+   "month": 6,
+   "day": 14
+  }
+ },
+ "camera": {
+  "center": [
+   -178.0,
+   30.0
+  ],
+  "zoom": 5.5
+ },
+ "intro": "In June 1942, six months after Pearl Harbor, the Japanese Combined Fleet under Admiral Yamamoto set out to capture Midway Atoll and destroy the American carriers that would come to its defence. His plan scattered his ships into groups too far apart to support one another, and sent a diversion to the Aleutians. Unknown to him, American codebreakers had read the plan, and Nimitz had his three carriers waiting northeast of the island. On 4 June Nagumo's carriers raided Midway, and while they were rearming and refuelling, American bombers from three carriers, arriving piecemeal, sank Akagi, Kaga and Soryu in minutes. Hiryu struck back and crippled Yorktown, then was destroyed in her turn. This map follows the battle in twelve steps, with the strikes as lines and the carrier forces as fleets.",
+ "outcome": "A decisive American victory. Japan lost four fleet carriers, a heavy cruiser and 3,057 men; the United States lost Yorktown, a destroyer and 307 men. The strategic initiative in the Pacific passed to the Allies.",
+ "uncertainty": "Every fleet position is conjectural: the ships manoeuvred constantly, so the carriers' fixed points are the places they were hit or sank (the Wikidata coordinates of each ship), not where they stood at each hour, and the American carriers are placed from the stated distances of about 155 nautical miles from the Japanese at launch and 100 nautical miles northeast of Midway on the night of the 5th. All strike lines, the Hornet group's lost course, Hiryu's two waves and the approach and return voyages are schematic, and the shaded battle area is a hull around those points, not a border. The Occupation Force, the Kakuta carriers, Kiska, Attu, Hashirajima and the Mikuma wreck are points only, since much lies west of the antimeridian. Sources differ on whether the Aleutian operation was a decoy or a parallel attack, and on whether Dutch Harbor was struck on 3 June (the article) or 4 June (the Wikidata date); Yamaguchi's Wikidata death date, 4 June, is a day before Hiryu sank. Times are local.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Japanese forces and strikes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "American forces and strikes (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Midway - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Dutch Harbor - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Dutch_Harbor",
+   "kind": "web"
+  },
+  {
+   "title": "Aleutian Islands campaign - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aleutian_Islands_campaign",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "us",
+   "name": "United States Pacific Fleet",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   },
+   "commanders": [
+    {
+     "name": "Chester Nimitz",
+     "wikidata": "Q217645",
+     "role": "Commander in Chief, Pacific"
+    },
+    {
+     "name": "Frank Jack Fletcher",
+     "wikidata": "Q314868",
+     "role": "tactical commander at sea"
+    },
+    {
+     "name": "Raymond Spruance",
+     "wikidata": "Q316471",
+     "role": "Task Force 16"
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "name": "Imperial Japanese Navy",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Empire of Japan",
+    "wikidata": "Q188712"
+   },
+   "commanders": [
+    {
+     "name": "Isoroku Yamamoto",
+     "wikidata": "Q152325",
+     "role": "Combined Fleet"
+    },
+    {
+     "name": "Chuichi Nagumo",
+     "wikidata": "Q295839",
+     "role": "carrier striking force"
+    },
+    {
+     "name": "Nobutake Kondo",
+     "wikidata": "Q922241",
+     "role": "Midway Invasion Force"
+    },
+    {
+     "name": "Tamon Yamaguchi",
+     "wikidata": "Q697785",
+     "role": "Carrier Division 2; died with Hiryu"
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "tf16",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Task Force 16 (Enterprise, Hornet)"
+  },
+  {
+   "id": "tf17",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Task Force 17 (Yorktown)"
+  },
+  {
+   "id": "midway-air",
+   "side": "us",
+   "kind": "group",
+   "label": "Midway air groups and garrison"
+  },
+  {
+   "id": "yorktown",
+   "side": "us",
+   "kind": "ship",
+   "label": "Yorktown, abandoned"
+  },
+  {
+   "id": "i-168",
+   "side": "japan",
+   "kind": "ship",
+   "label": "Submarine I-168"
+  },
+  {
+   "id": "kido-butai",
+   "side": "japan",
+   "kind": "fleet",
+   "label": "Kido Butai (Nagumo)"
+  },
+  {
+   "id": "main-body",
+   "side": "japan",
+   "kind": "fleet",
+   "label": "Main Body (Yamamoto)"
+  },
+  {
+   "id": "kakuta",
+   "side": "japan",
+   "kind": "fleet",
+   "label": "Kakuta's carriers"
+  },
+  {
+   "id": "occupation",
+   "side": "japan",
+   "kind": "fleet",
+   "label": "Occupation Force"
+  },
+  {
+   "id": "hiryu",
+   "side": "japan",
+   "kind": "fleet",
+   "label": "Hiryu and escorts"
+  },
+  {
+   "id": "jp-cruisers",
+   "side": "japan",
+   "kind": "fleet",
+   "label": "Mogami group"
+  }
+ ],
+ "features": [
+  {
+   "id": "pearl-harbor",
+   "kind": "port",
+   "label": "Pearl Harbor",
+   "at": [
+    -157.95361,
+    21.36194
+   ],
+   "side": "us",
+   "active": false,
+   "entity": {
+    "name": "Pearl Harbor",
+    "wikidata": "Q127091"
+   }
+  },
+  {
+   "id": "hashirajima",
+   "kind": "port",
+   "label": "Hashirajima anchorage (west of 180)",
+   "at": [
+    132.41194,
+    34.02
+   ],
+   "side": "japan",
+   "active": false,
+   "entity": {
+    "name": "Hashira Island",
+    "wikidata": "Q2407298"
+   }
+  },
+  {
+   "id": "midway",
+   "kind": "site",
+   "label": "Midway Atoll",
+   "at": [
+    -177.35,
+    28.2075
+   ],
+   "active": false,
+   "side": "us",
+   "entity": {
+    "name": "Midway Atoll",
+    "wikidata": "Q47863"
+   }
+  },
+  {
+   "id": "dutch-harbor",
+   "kind": "site",
+   "label": "Dutch Harbor",
+   "at": [
+    -166.54222,
+    53.8875
+   ],
+   "active": false,
+   "side": "us",
+   "entity": {
+    "name": "Battle of Dutch Harbor",
+    "wikidata": "Q543075"
+   }
+  },
+  {
+   "id": "kiska",
+   "kind": "site",
+   "label": "Kiska",
+   "at": [
+    177.46,
+    51.96417
+   ],
+   "active": false,
+   "side": "japan"
+  },
+  {
+   "id": "attu",
+   "kind": "site",
+   "label": "Attu",
+   "at": [
+    172.90944,
+    52.9025
+   ],
+   "active": false,
+   "side": "japan"
+  },
+  {
+   "id": "akagi",
+   "kind": "site",
+   "label": "Akagi",
+   "at": [
+    -178.66667,
+    30.5
+   ],
+   "active": false,
+   "side": "japan",
+   "conjectural": true,
+   "entity": {
+    "name": "Akagi",
+    "wikidata": "Q320967"
+   }
+  },
+  {
+   "id": "kaga",
+   "kind": "site",
+   "label": "Kaga",
+   "at": [
+    -179.28389,
+    30.38417
+   ],
+   "active": false,
+   "side": "japan",
+   "conjectural": true,
+   "entity": {
+    "name": "Kaga",
+    "wikidata": "Q726146"
+   }
+  },
+  {
+   "id": "soryu",
+   "kind": "site",
+   "label": "Soryu",
+   "at": [
+    -179.21667,
+    30.63333
+   ],
+   "active": false,
+   "side": "japan",
+   "conjectural": true,
+   "entity": {
+    "name": "Japanese aircraft carrier Sōryū",
+    "wikidata": "Q749453"
+   }
+  },
+  {
+   "id": "hiryu-site",
+   "kind": "site",
+   "label": "Hiryu",
+   "at": [
+    -179.38472,
+    31.45139
+   ],
+   "active": false,
+   "side": "japan",
+   "conjectural": true,
+   "entity": {
+    "name": "Hiryū",
+    "wikidata": "Q570007"
+   }
+  },
+  {
+   "id": "mikuma",
+   "kind": "site",
+   "label": "Mikuma (west of 180)",
+   "at": [
+    173.5,
+    29.33333
+   ],
+   "active": false,
+   "side": "japan",
+   "conjectural": true,
+   "entity": {
+    "name": "Japanese cruiser Mikuma",
+    "wikidata": "Q1536875"
+   }
+  },
+  {
+   "id": "yorktown-site",
+   "kind": "site",
+   "label": "Yorktown sank",
+   "at": [
+    -176.56778,
+    30.59972
+   ],
+   "active": false,
+   "side": "us",
+   "conjectural": true,
+   "entity": {
+    "name": "USS Yorktown",
+    "wikidata": "Q311245"
+   }
+  },
+  {
+   "id": "battle-area",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "The waters of the battle, 4-7 June",
+   "area": [
+    [
+     -177.1065,
+     28.076
+    ],
+    [
+     -177.2286,
+     27.9796
+    ],
+    [
+     -177.3354,
+     27.956
+    ],
+    [
+     -177.5392,
+     28.019
+    ],
+    [
+     -179.5436,
+     30.2695
+    ],
+    [
+     -179.6788,
+     31.4306
+    ],
+    [
+     -179.646,
+     31.5689
+    ],
+    [
+     -179.5308,
+     31.6703
+    ],
+    [
+     -179.3695,
+     31.7028
+    ],
+    [
+     -175.1737,
+     31.4507
+    ],
+    [
+     -175.0091,
+     31.3918
+    ],
+    [
+     -174.9355,
+     31.3109
+    ],
+    [
+     -174.9094,
+     31.1601
+    ],
+    [
+     -174.9522,
+     31.0644
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "aleutian-area",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Waters off Dutch Harbor, 3 June",
+   "area": [
+    [
+     -168.9519,
+     51.5396
+    ],
+    [
+     -169.3823,
+     51.3776
+    ],
+    [
+     -170.0381,
+     51.4338
+    ],
+    [
+     -170.4436,
+     51.761
+    ],
+    [
+     -170.3588,
+     52.1706
+    ],
+    [
+     -167.0683,
+     54.3302
+    ],
+    [
+     -166.5568,
+     54.427
+    ],
+    [
+     -166.0402,
+     54.3398
+    ],
+    [
+     -165.6449,
+     53.9978
+    ],
+    [
+     -165.7784,
+     53.5925
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "us-approach",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "American carriers to the waiting station",
+   "side": "us",
+   "line": [
+    [
+     -157.9536,
+     21.3619
+    ],
+    [
+     -158.7305,
+     21.8218
+    ],
+    [
+     -159.5123,
+     22.2779
+    ],
+    [
+     -160.2992,
+     22.7303
+    ],
+    [
+     -161.0914,
+     23.1788
+    ],
+    [
+     -161.8888,
+     23.6234
+    ],
+    [
+     -162.6917,
+     24.0638
+    ],
+    [
+     -163.5,
+     24.5
+    ],
+    [
+     -164.2958,
+     24.8655
+    ],
+    [
+     -165.0962,
+     25.2268
+    ],
+    [
+     -165.9014,
+     25.5837
+    ],
+    [
+     -166.7114,
+     25.9363
+    ],
+    [
+     -167.5262,
+     26.2842
+    ],
+    [
+     -168.3459,
+     26.6276
+    ],
+    [
+     -169.1705,
+     26.9662
+    ],
+    [
+     -170.0,
+     27.3
+    ],
+    [
+     -170.8041,
+     27.8292
+    ],
+    [
+     -171.6161,
+     28.3536
+    ],
+    [
+     -172.4362,
+     28.8733
+    ],
+    [
+     -173.2644,
+     29.3879
+    ],
+    [
+     -174.101,
+     29.8973
+    ],
+    [
+     -174.9461,
+     30.4014
+    ],
+    [
+     -175.8,
+     30.9
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kakuta-strike",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Kakuta's strike on Dutch Harbor",
+   "side": "japan",
+   "line": [
+    [
+     -169.6,
+     51.9
+    ],
+    [
+     -169.2068,
+     52.152
+    ],
+    [
+     -168.8091,
+     52.4027
+    ],
+    [
+     -168.4068,
+     52.652
+    ],
+    [
+     -168.0,
+     52.9
+    ],
+    [
+     -167.6419,
+     53.1485
+    ],
+    [
+     -167.2796,
+     53.396
+    ],
+    [
+     -166.913,
+     53.6423
+    ],
+    [
+     -166.5422,
+     53.8875
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "jp-midway-strike",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese strike on Midway",
+   "side": "japan",
+   "line": [
+    [
+     -179.7,
+     31.0
+    ],
+    [
+     -179.4776,
+     30.7407
+    ],
+    [
+     -179.2565,
+     30.4811
+    ],
+    [
+     -179.0365,
+     30.2211
+    ],
+    [
+     -178.8177,
+     29.9607
+    ],
+    [
+     -178.6,
+     29.7
+    ],
+    [
+     -178.3891,
+     29.4521
+    ],
+    [
+     -178.1793,
+     29.2038
+    ],
+    [
+     -177.9705,
+     28.9552
+    ],
+    [
+     -177.7627,
+     28.7063
+    ],
+    [
+     -177.5559,
+     28.457
+    ],
+    [
+     -177.35,
+     28.2075
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "midway-counter",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Midway-based bombers",
+   "side": "us",
+   "line": [
+    [
+     -177.35,
+     28.2075
+    ],
+    [
+     -177.4587,
+     28.5062
+    ],
+    [
+     -177.5681,
+     28.8048
+    ],
+    [
+     -177.6781,
+     29.1033
+    ],
+    [
+     -177.7887,
+     29.4017
+    ],
+    [
+     -177.9,
+     29.7
+    ],
+    [
+     -178.1579,
+     29.901
+    ],
+    [
+     -178.4168,
+     30.1015
+    ],
+    [
+     -178.6768,
+     30.3015
+    ],
+    [
+     -178.9379,
+     30.501
+    ],
+    [
+     -179.2,
+     30.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "us-torpedo",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "American torpedo squadrons",
+   "side": "us",
+   "line": [
+    [
+     -176.6,
+     29.7
+    ],
+    [
+     -176.9185,
+     29.8215
+    ],
+    [
+     -177.2377,
+     29.9423
+    ],
+    [
+     -177.5577,
+     30.0623
+    ],
+    [
+     -177.8785,
+     30.1816
+    ],
+    [
+     -178.2,
+     30.3
+    ],
+    [
+     -178.5324,
+     30.4342
+    ],
+    [
+     -178.8658,
+     30.5675
+    ],
+    [
+     -179.2,
+     30.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hornet-nowhere",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Hornet's lost air group",
+   "side": "us",
+   "line": [
+    [
+     -176.6,
+     29.7
+    ],
+    [
+     -177.0006,
+     29.6518
+    ],
+    [
+     -177.4008,
+     29.6024
+    ],
+    [
+     -177.8006,
+     29.5518
+    ],
+    [
+     -178.2,
+     29.5
+    ],
+    [
+     -178.6009,
+     29.4268
+    ],
+    [
+     -179.0012,
+     29.3524
+    ],
+    [
+     -179.4009,
+     29.2768
+    ],
+    [
+     -179.8,
+     29.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "us-dive-ent",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Enterprise dive bombers",
+   "side": "us",
+   "line": [
+    [
+     -176.6,
+     29.7
+    ],
+    [
+     -176.9352,
+     29.5854
+    ],
+    [
+     -177.2697,
+     29.47
+    ],
+    [
+     -177.6034,
+     29.3537
+    ],
+    [
+     -177.9364,
+     29.2366
+    ],
+    [
+     -178.2686,
+     29.1187
+    ],
+    [
+     -178.6,
+     29.0
+    ],
+    [
+     -178.7385,
+     29.2803
+    ],
+    [
+     -178.8777,
+     29.5604
+    ],
+    [
+     -179.0177,
+     29.8404
+    ],
+    [
+     -179.1584,
+     30.1203
+    ],
+    [
+     -179.3,
+     30.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "us-dive-york",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Yorktown dive bombers",
+   "side": "us",
+   "line": [
+    [
+     -175.6,
+     30.6
+    ],
+    [
+     -175.9145,
+     30.7353
+    ],
+    [
+     -176.2298,
+     30.8697
+    ],
+    [
+     -176.546,
+     31.0035
+    ],
+    [
+     -176.8631,
+     31.1364
+    ],
+    [
+     -177.1811,
+     31.2686
+    ],
+    [
+     -177.5,
+     31.4
+    ],
+    [
+     -177.8014,
+     31.251
+    ],
+    [
+     -178.1019,
+     31.1014
+    ],
+    [
+     -178.4014,
+     30.951
+    ],
+    [
+     -178.7,
+     30.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hiryu-strikes",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Hiryu's two waves",
+   "side": "japan",
+   "line": [
+    [
+     -179.3847,
+     31.4514
+    ],
+    [
+     -179.0267,
+     31.3831
+    ],
+    [
+     -178.6692,
+     31.3138
+    ],
+    [
+     -178.3123,
+     31.2435
+    ],
+    [
+     -177.9559,
+     31.1722
+    ],
+    [
+     -177.6,
+     31.1
+    ],
+    [
+     -177.1983,
+     31.0025
+    ],
+    [
+     -176.7975,
+     30.9037
+    ],
+    [
+     -176.3975,
+     30.8037
+    ],
+    [
+     -175.9983,
+     30.7025
+    ],
+    [
+     -175.6,
+     30.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "us-strike-hiryu",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Strike on Hiryu",
+   "side": "us",
+   "line": [
+    [
+     -176.6,
+     29.7
+    ],
+    [
+     -176.8971,
+     29.9414
+    ],
+    [
+     -177.1956,
+     30.182
+    ],
+    [
+     -177.4956,
+     30.4221
+    ],
+    [
+     -177.797,
+     30.6614
+    ],
+    [
+     -178.1,
+     30.9
+    ],
+    [
+     -178.4198,
+     31.039
+    ],
+    [
+     -178.7405,
+     31.1773
+    ],
+    [
+     -179.0621,
+     31.3147
+    ],
+    [
+     -179.3847,
+     31.4514
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "tf-return",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "American carriers return to Pearl Harbor",
+   "side": "us",
+   "line": [
+    [
+     -176.0,
+     29.4
+    ],
+    [
+     -175.1478,
+     28.9295
+    ],
+    [
+     -174.3033,
+     28.4536
+    ],
+    [
+     -173.4664,
+     27.9726
+    ],
+    [
+     -172.637,
+     27.4866
+    ],
+    [
+     -171.8149,
+     26.9956
+    ],
+    [
+     -171.0,
+     26.5
+    ],
+    [
+     -170.1276,
+     26.158
+    ],
+    [
+     -169.2604,
+     25.8107
+    ],
+    [
+     -168.3983,
+     25.4584
+    ],
+    [
+     -167.5412,
+     25.101
+    ],
+    [
+     -166.6892,
+     24.7388
+    ],
+    [
+     -165.8421,
+     24.3717
+    ],
+    [
+     -165.0,
+     24.0
+    ],
+    [
+     -164.1043,
+     23.6875
+    ],
+    [
+     -163.2128,
+     23.3698
+    ],
+    [
+     -162.3257,
+     23.0472
+    ],
+    [
+     -161.4429,
+     22.7196
+    ],
+    [
+     -160.5643,
+     22.3871
+    ],
+    [
+     -159.6899,
+     22.05
+    ],
+    [
+     -158.8197,
+     21.7082
+    ],
+    [
+     -157.9536,
+     21.3619
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "plan",
+   "title": "Operation MI",
+   "time": "Late May 1942",
+   "narrative": "Six months after Pearl Harbor and a month after the Coral Sea, Admiral Yamamoto meant to seize Midway and so force the American carriers into a fight he expected to win. His plan was intricate: Nagumo's carriers would strike first, battleships and cruisers would follow hundreds of miles behind, and a northern force would attack the Aleutians. He thought only two American carriers were left, believing Yorktown lost. In fact she had been patched up at Pearl Harbor in 72 hours. Japan itself came short: Shokaku was in dock and Zuikaku had lost half her air group, so Nagumo sailed with four of the six carriers he might have had.",
+   "positions": {
+    "kido-butai": {
+     "at": [
+      132.379389,
+      34.037986
+     ]
+    },
+    "main-body": {
+     "at": [
+      132.444491,
+      33.984027
+     ]
+    },
+    "tf16": {
+     "at": [
+      -157.89567,
+      21.33496
+     ]
+    },
+    "tf17": {
+     "at": [
+      -158.01155,
+      21.316974
+     ]
+    },
+    "midway-air": {
+     "at": [
+      -177.35,
+      28.2075
+     ]
+    }
+   },
+   "date": {
+    "year": 1942,
+    "month": 5,
+    "end": {
+     "year": 1942,
+     "month": 6,
+     "day": 2
+    }
+   },
+   "camera": {
+    "center": [
+     178.0,
+     31.0
+    ],
+    "zoom": 2.1
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "three carriers at Pearl Harbor",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "Combined Fleet at Hashirajima",
+     "show": true
+    },
+    {
+     "name": "Isoroku Yamamoto",
+     "wikidata": "Q152325",
+     "role": "Combined Fleet commander"
+    },
+    {
+     "name": "Chuichi Nagumo",
+     "wikidata": "Q295839",
+     "role": "led the carrier force"
+    },
+    {
+     "name": "Battle of the Coral Sea",
+     "wikidata": "Q207165",
+     "role": "May 1942: Shokaku damaged, Yorktown hurt"
+    },
+    {
+     "name": "Midway Atoll",
+     "wikidata": "Q47863",
+     "role": "the objective"
+    }
+   ],
+   "features": {
+    "pearl-harbor": {
+     "active": true
+    },
+    "hashirajima": {
+     "active": true
+    },
+    "midway": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "codebreakers",
+   "title": "The codebreakers and the ambush",
+   "time": "Late May – 2 June 1942",
+   "narrative": "American cryptanalysts had partly broken the Japanese naval code and had been reading of an operation at \"AF\". Commander Rochefort's Station HYPO confirmed that AF was Midway when a false radio report that the island's water plant had failed was soon repeated in a Japanese message, and it gave the date as 4 or 5 June. Nimitz sent Fletcher's Yorktown group and Spruance's Enterprise and Hornet, with the ailing Halsey replaced, to wait northeast of Midway before the enemy came. Midway itself was packed with 122 aircraft, among them 31 flying boats for scouting.",
+   "positions": {
+    "kido-butai": {
+     "state": "hidden"
+    },
+    "main-body": {
+     "state": "hidden"
+    },
+    "tf16": {
+     "at": [
+      -175.8,
+      30.9
+     ]
+    },
+    "tf17": {
+     "at": [
+      -175.2,
+      31.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tf16",
+     "type": "sail",
+     "path": [
+      [
+       -157.89567,
+       21.33496
+      ],
+      [
+       -158.7305,
+       21.8218
+      ],
+      [
+       -159.5123,
+       22.2779
+      ],
+      [
+       -160.2992,
+       22.7303
+      ],
+      [
+       -161.0914,
+       23.1788
+      ],
+      [
+       -161.8888,
+       23.6234
+      ],
+      [
+       -162.6917,
+       24.0638
+      ],
+      [
+       -163.5,
+       24.5
+      ],
+      [
+       -164.2958,
+       24.8655
+      ],
+      [
+       -165.0962,
+       25.2268
+      ],
+      [
+       -165.9014,
+       25.5837
+      ],
+      [
+       -166.7114,
+       25.9363
+      ],
+      [
+       -167.5262,
+       26.2842
+      ],
+      [
+       -168.3459,
+       26.6276
+      ],
+      [
+       -169.1705,
+       26.9662
+      ],
+      [
+       -170.0,
+       27.3
+      ],
+      [
+       -170.8041,
+       27.8292
+      ],
+      [
+       -171.6161,
+       28.3536
+      ],
+      [
+       -172.4362,
+       28.8733
+      ],
+      [
+       -173.2644,
+       29.3879
+      ],
+      [
+       -174.101,
+       29.8973
+      ],
+      [
+       -174.9461,
+       30.4014
+      ],
+      [
+       -175.8,
+       30.9
+      ]
+     ],
+     "label": "to the waiting station",
+     "conjectural": true
+    },
+    {
+     "unit": "tf17",
+     "type": "sail",
+     "path": [
+      [
+       -158.01155,
+       21.316974
+      ],
+      [
+       -164.0,
+       24.8
+      ],
+      [
+       -170.5,
+       27.6
+      ],
+      [
+       -175.2,
+       31.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -158.146743,
+      25.408882
+     ],
+     "text": "Midway told to broadcast: water plant broken",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 5,
+    "end": {
+     "year": 1942,
+     "month": 6,
+     "day": 2
+    }
+   },
+   "camera": {
+    "center": [
+     -168.0,
+     26.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Station HYPO",
+     "wikidata": "Q7604244",
+     "role": "broke the date and place"
+    },
+    {
+     "name": "Joseph Rochefort",
+     "wikidata": "Q187113",
+     "role": "led the codebreakers"
+    },
+    {
+     "name": "Chester Nimitz",
+     "wikidata": "Q217645",
+     "role": "Pacific Fleet commander"
+    },
+    {
+     "name": "Frank Jack Fletcher",
+     "wikidata": "Q314868",
+     "role": "commanded at sea"
+    },
+    {
+     "name": "Raymond Spruance",
+     "wikidata": "Q316471",
+     "role": "replaced the sick Halsey"
+    },
+    {
+     "name": "USS Hornet",
+     "wikidata": "Q838125",
+     "role": "with Enterprise in Task Force 16"
+    }
+   ],
+   "features": {
+    "us-approach": {
+     "active": true,
+     "line": [
+      [
+       -157.9536,
+       21.3619
+      ],
+      [
+       -158.7305,
+       21.8218
+      ],
+      [
+       -159.5123,
+       22.2779
+      ],
+      [
+       -160.2992,
+       22.7303
+      ],
+      [
+       -161.0914,
+       23.1788
+      ],
+      [
+       -161.8888,
+       23.6234
+      ],
+      [
+       -162.6917,
+       24.0638
+      ],
+      [
+       -163.5,
+       24.5
+      ],
+      [
+       -164.2958,
+       24.8655
+      ],
+      [
+       -165.0962,
+       25.2268
+      ],
+      [
+       -165.9014,
+       25.5837
+      ],
+      [
+       -166.7114,
+       25.9363
+      ],
+      [
+       -167.5262,
+       26.2842
+      ],
+      [
+       -168.3459,
+       26.6276
+      ],
+      [
+       -169.1705,
+       26.9662
+      ],
+      [
+       -170.0,
+       27.3
+      ],
+      [
+       -170.8041,
+       27.8292
+      ],
+      [
+       -171.6161,
+       28.3536
+      ],
+      [
+       -172.4362,
+       28.8733
+      ],
+      [
+       -173.2644,
+       29.3879
+      ],
+      [
+       -174.101,
+       29.8973
+      ],
+      [
+       -174.9461,
+       30.4014
+      ],
+      [
+       -175.8,
+       30.9
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "aleutians",
+   "title": "3 June: Dutch Harbor and the first sighting",
+   "time": "3 June 1942",
+   "narrative": "The first blows fell far apart. Two small carriers under Rear Admiral Kakuta launched a morning raid on Dutch Harbor, in Alaska, hitting the radio station and oil tanks, as the first step in occupying the western Aleutians; Japanese troops took Kiska and Attu that June. Many historians read the northern thrust as a decoy, but the original plan meant it to run alongside the Midway attack. Around nine in the morning a patrol flying boat spotted the Japanese Occupation Force some 500 nautical miles west-southwest of Midway, and that afternoon nine B-17s bombed its transports without a hit.",
+   "positions": {
+    "kakuta": {
+     "at": [
+      -169.6,
+      51.9
+     ]
+    },
+    "occupation": {
+     "at": [
+      174.0,
+      25.0
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      174.0,
+      22.302039
+     ],
+     "text": "Occupation Force sighted 500 nmi WSW of Midway",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 6,
+    "day": 3
+   },
+   "camera": {
+    "center": [
+     -180.0,
+     38.0
+    ],
+    "zoom": 3.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Battle of Dutch Harbor",
+     "wikidata": "Q543075",
+     "role": "3-4 June 1942"
+    },
+    {
+     "name": "Aleutian Islands campaign",
+     "wikidata": "Q249708",
+     "role": "3 June 1942 - 15 August 1943"
+    },
+    {
+     "name": "Kakuji Kakuta",
+     "wikidata": "Q717390",
+     "role": "commanded the two carriers"
+    }
+   ],
+   "features": {
+    "us-approach": {
+     "active": false
+    },
+    "aleutian-area": {
+     "active": true
+    },
+    "kakuta-strike": {
+     "active": true,
+     "line": [
+      [
+       -169.6,
+       51.9
+      ],
+      [
+       -169.2068,
+       52.152
+      ],
+      [
+       -168.8091,
+       52.4027
+      ],
+      [
+       -168.4068,
+       52.652
+      ],
+      [
+       -168.0,
+       52.9
+      ],
+      [
+       -167.6419,
+       53.1485
+      ],
+      [
+       -167.2796,
+       53.396
+      ],
+      [
+       -166.913,
+       53.6423
+      ],
+      [
+       -166.5422,
+       53.8875
+      ]
+     ]
+    },
+    "dutch-harbor": {
+     "active": true,
+     "state": "contested"
+    },
+    "kiska": {
+     "active": true,
+     "label": "Kiska (occupied June 1942)"
+    },
+    "attu": {
+     "active": true,
+     "label": "Attu (occupied June 1942)"
+    }
+   }
+  },
+  {
+   "id": "midway-strike",
+   "title": "4 June: the strike on Midway",
+   "time": "4 June 1942, 04:30-07:00",
+   "narrative": "At 04:30 Nagumo sent 108 aircraft against Midway and seven scouts to search for the American fleet. A flying boat reported two carriers at 05:34 and radar picked up the incoming raid at 05:53. Marine fighters rose to meet it and were cut down, and from 06:34 the Japanese bombed the base, but the airfield stayed usable and most of its defences survived. The raid's leader told Nagumo a second one was needed. The carrier fleet was on the move and the 140 aircraft still on its decks had not yet taken off.",
+   "positions": {
+    "kakuta": {
+     "state": "hidden"
+    },
+    "occupation": {
+     "state": "hidden"
+    },
+    "kido-butai": {
+     "at": [
+      -179.7,
+      31.0
+     ]
+    },
+    "midway-air": {
+     "state": "engaged"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -177.35,
+      27.892738
+     ],
+     "text": "Marine fighters lose heavily, 06:20",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 6,
+    "day": 4
+   },
+   "camera": {
+    "center": [
+     -178.0,
+     30.2
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "Midway garrison and carrier air groups",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "Kido Butai strikes the atoll",
+     "show": true
+    },
+    {
+     "name": "Midway Atoll",
+     "wikidata": "Q47863",
+     "role": "bombed 06:34 onward"
+    }
+   ],
+   "features": {
+    "kakuta-strike": {
+     "active": false
+    },
+    "aleutian-area": {
+     "active": false
+    },
+    "jp-midway-strike": {
+     "active": true,
+     "line": [
+      [
+       -179.7,
+       31.0
+      ],
+      [
+       -179.4776,
+       30.7407
+      ],
+      [
+       -179.2565,
+       30.4811
+      ],
+      [
+       -179.0365,
+       30.2211
+      ],
+      [
+       -178.8177,
+       29.9607
+      ],
+      [
+       -178.6,
+       29.7
+      ],
+      [
+       -178.3891,
+       29.4521
+      ],
+      [
+       -178.1793,
+       29.2038
+      ],
+      [
+       -177.9705,
+       28.9552
+      ],
+      [
+       -177.7627,
+       28.7063
+      ],
+      [
+       -177.5559,
+       28.457
+      ],
+      [
+       -177.35,
+       28.2075
+      ]
+     ]
+    },
+    "midway": {
+     "state": "contested"
+    },
+    "battle-area": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "nagumo-dilemma",
+   "title": "Midway's bombers and Nagumo's dilemma",
+   "time": "4 June 1942, about 07:00-09:00",
+   "narrative": "Midway's own bombers, Avengers, Marine dive bombers and army B-26s, found the Japanese carriers before the main attack, but fighters broke up each wave and none hit. One B-26 narrowly missed Akagi's bridge. At 07:15 Nagumo ordered his reserve rearmed with bombs for a second strike on the island; a scout's report of American ships then made him reverse the order, and Yamaguchi urged an immediate strike with the aircraft at hand. With his raid returning and low on fuel, Nagumo chose to land them first and rearm.",
+   "positions": {
+    "kido-butai": {
+     "at": [
+      -179.5,
+      30.9
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "kido-butai",
+     "type": "advance",
+     "path": [
+      [
+       -179.7,
+       31.0
+      ],
+      [
+       -179.6,
+       30.9
+      ],
+      [
+       -179.5,
+       30.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -178.866888,
+      29.979476
+     ],
+     "text": "Rearm for Midway, then for ships: time lost",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 6,
+    "day": 4
+   },
+   "camera": {
+    "center": [
+     -178.0,
+     30.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Tamon Yamaguchi",
+     "wikidata": "Q697785",
+     "role": "urged an immediate strike"
+    },
+    {
+     "name": "Chuichi Nagumo",
+     "wikidata": "Q295839",
+     "role": "reversed the rearming order"
+    }
+   ],
+   "features": {
+    "jp-midway-strike": {
+     "active": false
+    },
+    "midway-counter": {
+     "active": true,
+     "line": [
+      [
+       -177.35,
+       28.2075
+      ],
+      [
+       -177.4587,
+       28.5062
+      ],
+      [
+       -177.5681,
+       28.8048
+      ],
+      [
+       -177.6781,
+       29.1033
+      ],
+      [
+       -177.7887,
+       29.4017
+      ],
+      [
+       -177.9,
+       29.7
+      ],
+      [
+       -178.1579,
+       29.901
+      ],
+      [
+       -178.4168,
+       30.1015
+      ],
+      [
+       -178.6768,
+       30.3015
+      ],
+      [
+       -178.9379,
+       30.501
+      ],
+      [
+       -179.2,
+       30.7
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "us-launch",
+   "title": "The American carriers launch",
+   "time": "4 June 1942, 07:00-10:10",
+   "narrative": "Spruance judged the range extreme but launched at 07:00, sending his squadrons off piecemeal rather than wait to gather them; Fletcher followed from Yorktown an hour later. Hornet's dive bombers took a wrong heading and never found the enemy, the flight later known as the Flight to Nowhere. Hornet's Torpedo Squadron 8 found the carriers on its own and was shot down, one man surviving, and Enterprise's and Yorktown's torpedo squadrons suffered the same. No torpedo hit, but the Zeros were drawn down onto the water.",
+   "positions": {
+    "tf16": {
+     "at": [
+      -176.6,
+      29.7
+     ]
+    },
+    "tf17": {
+     "at": [
+      -175.6,
+      30.6
+     ]
+    },
+    "midway-air": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "tf16",
+     "type": "advance",
+     "path": [
+      [
+       -175.8,
+       30.9
+      ],
+      [
+       -176.6,
+       29.7
+      ]
+     ],
+     "label": "launching into the wind",
+     "conjectural": true
+    },
+    {
+     "unit": "tf17",
+     "type": "advance",
+     "path": [
+      [
+       -175.2,
+       31.2
+      ],
+      [
+       -175.6,
+       30.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -179.490928,
+      28.75034
+     ],
+     "text": "Hornet's dive bombers miss the enemy",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 6,
+    "day": 4
+   },
+   "camera": {
+    "center": [
+     -178.0,
+     30.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "USS Hornet",
+     "wikidata": "Q838125",
+     "role": "Torpedo Squadron 8 and the lost air group"
+    },
+    {
+     "name": "Raymond Spruance",
+     "wikidata": "Q316471",
+     "role": "ordered the launch"
+    },
+    {
+     "name": "Frank Jack Fletcher",
+     "wikidata": "Q314868",
+     "role": "overall commander in Yorktown"
+    }
+   ],
+   "features": {
+    "midway-counter": {
+     "active": false
+    },
+    "us-torpedo": {
+     "active": true,
+     "line": [
+      [
+       -176.6,
+       29.7
+      ],
+      [
+       -176.9185,
+       29.8215
+      ],
+      [
+       -177.2377,
+       29.9423
+      ],
+      [
+       -177.5577,
+       30.0623
+      ],
+      [
+       -177.8785,
+       30.1816
+      ],
+      [
+       -178.2,
+       30.3
+      ],
+      [
+       -178.5324,
+       30.4342
+      ],
+      [
+       -178.8658,
+       30.5675
+      ],
+      [
+       -179.2,
+       30.7
+      ]
+     ]
+    },
+    "hornet-nowhere": {
+     "active": true,
+     "line": [
+      [
+       -176.6,
+       29.7
+      ],
+      [
+       -177.0006,
+       29.6518
+      ],
+      [
+       -177.4008,
+       29.6024
+      ],
+      [
+       -177.8006,
+       29.5518
+      ],
+      [
+       -178.2,
+       29.5
+      ],
+      [
+       -178.6009,
+       29.4268
+      ],
+      [
+       -179.0012,
+       29.3524
+      ],
+      [
+       -179.4009,
+       29.2768
+      ],
+      [
+       -179.8,
+       29.2
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "three-carriers",
+   "title": "Akagi, Kaga and Soryu",
+   "time": "4 June 1942, from 10:22",
+   "narrative": "While the Zeros were still low, dive bombers from Enterprise and Yorktown arrived almost together, having found the enemy by luck when McClusky followed a destroyer's wake. Kaga took several hits, one on her bridge. A single bomb on Akagi burst among armed and fuelled aircraft in the hangar, and Yorktown's squadron hit Soryu three times. Within minutes all three were burning from end to end, though none was holed below the waterline; Nagumo moved to a cruiser at 10:46. All three were later abandoned and scuttled.",
+   "positions": {
+    "kido-butai": {
+     "at": [
+      -179.2,
+      30.2
+     ],
+     "state": "burning"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -179.336015,
+      29.754646
+     ],
+     "text": "Dive bombers arrive together, 10:22",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 6,
+    "day": 4
+   },
+   "camera": {
+    "center": [
+     -178.4,
+     30.2
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Akagi",
+     "wikidata": "Q320967",
+     "role": "one bomb in the hangar"
+    },
+    {
+     "name": "Kaga",
+     "wikidata": "Q726146",
+     "role": "captain killed"
+    },
+    {
+     "name": "Japanese aircraft carrier Sōryū",
+     "wikidata": "Q749453",
+     "role": "hit by Yorktown's bombers"
+    }
+   ],
+   "features": {
+    "us-torpedo": {
+     "active": false
+    },
+    "hornet-nowhere": {
+     "active": false
+    },
+    "us-dive-ent": {
+     "active": true,
+     "line": [
+      [
+       -176.6,
+       29.7
+      ],
+      [
+       -176.9352,
+       29.5854
+      ],
+      [
+       -177.2697,
+       29.47
+      ],
+      [
+       -177.6034,
+       29.3537
+      ],
+      [
+       -177.9364,
+       29.2366
+      ],
+      [
+       -178.2686,
+       29.1187
+      ],
+      [
+       -178.6,
+       29.0
+      ],
+      [
+       -178.7385,
+       29.2803
+      ],
+      [
+       -178.8777,
+       29.5604
+      ],
+      [
+       -179.0177,
+       29.8404
+      ],
+      [
+       -179.1584,
+       30.1203
+      ],
+      [
+       -179.3,
+       30.4
+      ]
+     ]
+    },
+    "us-dive-york": {
+     "active": true,
+     "line": [
+      [
+       -175.6,
+       30.6
+      ],
+      [
+       -175.9145,
+       30.7353
+      ],
+      [
+       -176.2298,
+       30.8697
+      ],
+      [
+       -176.546,
+       31.0035
+      ],
+      [
+       -176.8631,
+       31.1364
+      ],
+      [
+       -177.1811,
+       31.2686
+      ],
+      [
+       -177.5,
+       31.4
+      ],
+      [
+       -177.8014,
+       31.251
+      ],
+      [
+       -178.1019,
+       31.1014
+      ],
+      [
+       -178.4014,
+       30.951
+      ],
+      [
+       -178.7,
+       30.8
+      ]
+     ]
+    },
+    "akagi": {
+     "active": true,
+     "state": "burning"
+    },
+    "kaga": {
+     "active": true,
+     "state": "burning"
+    },
+    "soryu": {
+     "active": true,
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "hiryu-strikes",
+   "title": "Hiryu strikes back",
+   "time": "4 June 1942, midday to afternoon",
+   "narrative": "Hiryu, untouched, struck back at once. Her first wave of dive bombers followed the retreating American aircraft, found Yorktown and hit her with three bombs, forcing Fletcher to shift to the cruiser Astoria. Within an hour crews had patched the deck and restored power, and the second wave, ten torpedo aircraft, took her for a fresh carrier and crippled her with two torpedoes. She lost power and listed 23 degrees. Japanese pilots reported two American carriers sunk, and the morale of the fleet rose.",
+   "positions": {
+    "kido-butai": {
+     "state": "hidden"
+    },
+    "hiryu": {
+     "at": [
+      -179.38472,
+      31.45139
+     ]
+    },
+    "tf17": {
+     "state": "wounded"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -175.391036,
+      30.285238
+     ],
+     "text": "Two waves hit Yorktown",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 6,
+    "day": 4
+   },
+   "camera": {
+    "center": [
+     -177.8,
+     30.3
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Hiryū",
+     "wikidata": "Q570007",
+     "role": "the last Japanese carrier in action"
+    },
+    {
+     "name": "USS Yorktown",
+     "wikidata": "Q311245",
+     "role": "hit by bombs, then torpedoes"
+    }
+   ],
+   "features": {
+    "us-dive-ent": {
+     "active": false
+    },
+    "us-dive-york": {
+     "active": false
+    },
+    "hiryu-strikes": {
+     "active": true,
+     "line": [
+      [
+       -179.3847,
+       31.4514
+      ],
+      [
+       -179.0267,
+       31.3831
+      ],
+      [
+       -178.6692,
+       31.3138
+      ],
+      [
+       -178.3123,
+       31.2435
+      ],
+      [
+       -177.9559,
+       31.1722
+      ],
+      [
+       -177.6,
+       31.1
+      ],
+      [
+       -177.1983,
+       31.0025
+      ],
+      [
+       -176.7975,
+       30.9037
+      ],
+      [
+       -176.3975,
+       30.8037
+      ],
+      [
+       -175.9983,
+       30.7025
+      ],
+      [
+       -175.6,
+       30.6
+      ]
+     ]
+    },
+    "hiryu-site": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "hiryu-found",
+   "title": "Hiryu is found",
+   "time": "4 June 1942, late afternoon",
+   "narrative": "Late in the afternoon a scout from Yorktown located Hiryu. Enterprise launched 24 dive bombers, including Yorktown's own aircraft, and despite a dozen Zeros overhead four bombs, perhaps five, struck her, one on the bow, and she was left blazing and unable to fly. Hornet's strike, sent late because of a communications mistake, struck at the escorts and hit nothing. Most of Hiryu's crew were taken off, and her admiral Yamaguchi and her captain chose to stay with the ship.",
+   "positions": {
+    "hiryu": {
+     "state": "burning"
+    },
+    "tf16": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "tf16",
+     "type": "advance",
+     "path": [
+      [
+       -176.6,
+       29.7
+      ],
+      [
+       -176.6,
+       29.7
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -178.91033,
+      31.67622
+     ],
+     "text": "Four bombs, perhaps five, hit Hiryu",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 6,
+    "day": 4
+   },
+   "camera": {
+    "center": [
+     -177.8,
+     30.3
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Hiryū",
+     "wikidata": "Q570007",
+     "role": "crippled by four bombs"
+    },
+    {
+     "name": "Tamon Yamaguchi",
+     "wikidata": "Q697785",
+     "role": "stayed aboard"
+    }
+   ],
+   "features": {
+    "hiryu-strikes": {
+     "active": false
+    },
+    "us-strike-hiryu": {
+     "active": true,
+     "line": [
+      [
+       -176.6,
+       29.7
+      ],
+      [
+       -176.8971,
+       29.9414
+      ],
+      [
+       -177.1956,
+       30.182
+      ],
+      [
+       -177.4956,
+       30.4221
+      ],
+      [
+       -177.797,
+       30.6614
+      ],
+      [
+       -178.1,
+       30.9
+      ],
+      [
+       -178.4198,
+       31.039
+      ],
+      [
+       -178.7405,
+       31.1773
+      ],
+      [
+       -179.0621,
+       31.3147
+      ],
+      [
+       -179.3847,
+       31.4514
+      ]
+     ]
+    },
+    "hiryu-site": {
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "night-retreat",
+   "title": "Night: the Japanese turn back",
+   "time": "Night of 4-5 June 1942",
+   "narrative": "Fletcher, forced off his carrier, passed command to Spruance, who chose not to chase through the dark for an enemy whose battleships he could not locate. A submarine's vague report of four large ships made him hold about 100 nautical miles northeast of Midway. Those ships were Yamamoto's bombardment cruisers, ordered back at 02:55 on the 5th; two of them, Mogami and Mikuma, collided while avoiding the submarine. Early on the 5th Hiryu was seen again and then sank, with Yamaguchi on board. The other three carriers were scuttled.",
+   "positions": {
+    "hiryu": {
+     "state": "sunk"
+    },
+    "tf16": {
+     "at": [
+      -176.0,
+      29.4
+     ]
+    },
+    "tf17": {
+     "at": [
+      -174.9,
+      30.3
+     ],
+     "state": "ready"
+    },
+    "yorktown": {
+     "at": [
+      -176.2,
+      30.4
+     ],
+     "state": "wounded"
+    },
+    "jp-cruisers": {
+     "at": [
+      -179.0,
+      28.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tf16",
+     "type": "retreat",
+     "path": [
+      [
+       -176.6,
+       29.7
+      ],
+      [
+       -176.0,
+       29.4
+      ]
+     ],
+     "label": "100 nmi NE of Midway",
+     "conjectural": true
+    },
+    {
+     "unit": "tf17",
+     "type": "retreat",
+     "path": [
+      [
+       -175.6,
+       30.6
+      ],
+      [
+       -174.9,
+       30.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -179.051167,
+      28.095306
+     ],
+     "text": "Mogami and Mikuma collide",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 6,
+    "day": 4,
+    "end": {
+     "year": 1942,
+     "month": 6,
+     "day": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -178.0,
+     29.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Hiryū",
+     "wikidata": "Q570007",
+     "role": "sank early on 5 June"
+    },
+    {
+     "name": "Akagi",
+     "wikidata": "Q320967",
+     "role": "scuttled"
+    },
+    {
+     "name": "Kaga",
+     "wikidata": "Q726146",
+     "role": "sunk by a destroyer"
+    },
+    {
+     "name": "Japanese aircraft carrier Sōryū",
+     "wikidata": "Q749453",
+     "role": "scuttled"
+    },
+    {
+     "name": "Raymond Spruance",
+     "wikidata": "Q316471",
+     "role": "took command from Fletcher"
+    },
+    {
+     "name": "Japanese cruiser Mikuma",
+     "wikidata": "Q1536875",
+     "role": "collided with Mogami"
+    }
+   ],
+   "features": {
+    "us-strike-hiryu": {
+     "active": false
+    },
+    "akagi": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "kaga": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "soryu": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "hiryu-site": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "mikuma-yorktown",
+   "title": "Mikuma and Yorktown",
+   "time": "5-7 June 1942",
+   "narrative": "The damaged Mogami and Mikuma limped west at 12 knots and were bombed over the next two days: Mikuma sank, Mogami survived, and Captain Fleming of the Marines died on his bomb run. Aboard the derelict Yorktown, salvage went well and a tug took her under tow, but late on 6 June the submarine I-168 slipped through the screen and put two torpedoes into her and a third into the destroyer Hammann, which broke in two. Yorktown rolled over and sank at 07:01 on 7 June. Japan occupied Attu and Kiska that month.",
+   "positions": {
+    "jp-cruisers": {
+     "state": "hidden"
+    },
+    "yorktown": {
+     "at": [
+      -176.56778,
+      30.59972
+     ],
+     "state": "sunk"
+    },
+    "i-168": {
+     "at": [
+      -176.8,
+      30.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "yorktown",
+     "type": "sail",
+     "path": [
+      [
+       -176.2,
+       30.4
+      ],
+      [
+       -176.56778,
+       30.59972
+      ]
+     ],
+     "label": "under tow, torpedoed, sank 7 June",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      173.5,
+      27.984349
+     ],
+     "text": "Mikuma sunk (point west of 180)",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 6,
+    "day": 5,
+    "end": {
+     "year": 1942,
+     "month": 6,
+     "day": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -180.0,
+     29.6
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Japanese cruiser Mikuma",
+     "wikidata": "Q1536875",
+     "role": "sunk by dive bombers"
+    },
+    {
+     "name": "Japanese submarine I-168",
+     "wikidata": "Q2342404",
+     "role": "sank Yorktown and Hammann"
+    },
+    {
+     "name": "USS Yorktown",
+     "wikidata": "Q311245",
+     "role": "capsized 7 June"
+    }
+   ],
+   "features": {
+    "mikuma": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "yorktown-site": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "The balance changes",
+   "time": "8-14 June 1942",
+   "narrative": "Spruance did not pursue the retreating fleet near Wake Island; his destroyers were short of fuel and his torpedo squadrons gone. Fletcher took command again from Saratoga and the carriers returned to Pearl Harbor after 10 June. The Japanese fleet reached Hashirajima on 14 June and the wounded were quarantined to hide the defeat. Japan lost four carriers, a cruiser and 3,057 men; the United States lost Yorktown, a destroyer and 307 men. Within months the Americans were landing on Guadalcanal.",
+   "positions": {
+    "i-168": {
+     "state": "hidden"
+    },
+    "yorktown": {
+     "state": "hidden"
+    },
+    "hiryu": {
+     "state": "hidden"
+    },
+    "tf16": {
+     "at": [
+      -157.760477,
+      21.38892
+     ]
+    },
+    "tf17": {
+     "at": [
+      -157.80876,
+      21.254022
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tf16",
+     "type": "sail",
+     "path": [
+      [
+       -176.0,
+       29.4
+      ],
+      [
+       -175.1478,
+       28.9295
+      ],
+      [
+       -174.3033,
+       28.4536
+      ],
+      [
+       -173.4664,
+       27.9726
+      ],
+      [
+       -172.637,
+       27.4866
+      ],
+      [
+       -171.8149,
+       26.9956
+      ],
+      [
+       -171.0,
+       26.5
+      ],
+      [
+       -170.1276,
+       26.158
+      ],
+      [
+       -169.2604,
+       25.8107
+      ],
+      [
+       -168.3983,
+       25.4584
+      ],
+      [
+       -167.5412,
+       25.101
+      ],
+      [
+       -166.6892,
+       24.7388
+      ],
+      [
+       -165.8421,
+       24.3717
+      ],
+      [
+       -165.0,
+       24.0
+      ],
+      [
+       -164.1043,
+       23.6875
+      ],
+      [
+       -163.2128,
+       23.3698
+      ],
+      [
+       -162.3257,
+       23.0472
+      ],
+      [
+       -161.4429,
+       22.7196
+      ],
+      [
+       -160.5643,
+       22.3871
+      ],
+      [
+       -159.6899,
+       22.05
+      ],
+      [
+       -158.8197,
+       21.7082
+      ],
+      [
+       -157.760477,
+       21.38892
+      ]
+     ],
+     "label": "back to Pearl Harbor"
+    },
+    {
+     "unit": "tf17",
+     "type": "sail",
+     "path": [
+      [
+       -174.9,
+       30.3
+      ],
+      [
+       -170.0,
+       27.0
+      ],
+      [
+       -164.0,
+       24.0
+      ],
+      [
+       -157.80876,
+       21.254022
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -177.35,
+      28.837024
+     ],
+     "text": "Japanese fleet home at Hashirajima, 14 June",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 6,
+    "day": 8,
+    "end": {
+     "year": 1942,
+     "month": 6,
+     "day": 14
+    }
+   },
+   "camera": {
+    "center": [
+     -167.0,
+     26.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "victory; Yorktown and Hammann lost",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "four fleet carriers lost",
+     "show": true
+    },
+    {
+     "name": "Chester Nimitz",
+     "wikidata": "Q217645",
+     "role": "the result"
+    },
+    {
+     "name": "Midway Atoll",
+     "wikidata": "Q47863",
+     "role": "held"
+    }
+   ],
+   "features": {
+    "battle-area": {
+     "active": false
+    },
+    "mikuma": {
+     "active": false
+    },
+    "yorktown-site": {
+     "active": false
+    },
+    "midway": {
+     "state": "held"
+    },
+    "tf-return": {
+     "active": true,
+     "line": [
+      [
+       -176.0,
+       29.4
+      ],
+      [
+       -175.1478,
+       28.9295
+      ],
+      [
+       -174.3033,
+       28.4536
+      ],
+      [
+       -173.4664,
+       27.9726
+      ],
+      [
+       -172.637,
+       27.4866
+      ],
+      [
+       -171.8149,
+       26.9956
+      ],
+      [
+       -171.0,
+       26.5
+      ],
+      [
+       -170.1276,
+       26.158
+      ],
+      [
+       -169.2604,
+       25.8107
+      ],
+      [
+       -168.3983,
+       25.4584
+      ],
+      [
+       -167.5412,
+       25.101
+      ],
+      [
+       -166.6892,
+       24.7388
+      ],
+      [
+       -165.8421,
+       24.3717
+      ],
+      [
+       -165.0,
+       24.0
+      ],
+      [
+       -164.1043,
+       23.6875
+      ],
+      [
+       -163.2128,
+       23.3698
+      ],
+      [
+       -162.3257,
+       23.0472
+      ],
+      [
+       -161.4429,
+       22.7196
+      ],
+      [
+       -160.5643,
+       22.3871
+      ],
+      [
+       -159.6899,
+       22.05
+      ],
+      [
+       -158.8197,
+       21.7082
+      ],
+      [
+       -157.9536,
+       21.3619
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

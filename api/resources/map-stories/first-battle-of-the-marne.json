@@ -1,0 +1,3011 @@
+{
+ "schema": 3,
+ "slug": "first-battle-of-the-marne",
+ "kind": "campaign",
+ "entity": {
+  "name": "First Battle of the Marne",
+  "wikidata": "Q190712"
+ },
+ "title": "The First Battle of the Marne, 1914",
+ "date_label": "August - November 1914",
+ "year": 1914,
+ "period": {
+  "start": {
+   "year": 1914,
+   "month": 8,
+   "day": 3
+  },
+  "end": {
+   "year": 1914,
+   "month": 11,
+   "day": 22
+  }
+ },
+ "camera": {
+  "center": [
+   3.6,
+   49.6
+  ],
+  "zoom": 6.6
+ },
+ "intro": "In August 1914 the German right wing swept through Belgium and northern France on the Schlieffen Plan, a campaign meant to take Paris and destroy the French army within weeks. The French and British fell back some 300 km, but kept their order and their railways. In the first days of September Kluck turned his First Army south-east of Paris, away from the plan, and exposed his flank. Joffre, Gallieni and Franchet d'Espèrey seized the chance. From 5 to 12 September the French Sixth Army struck at the Ourcq, the Fifth Army and the British advanced into a 50 km gap between the German First and Second Armies, and Hausen and Foch fought in the Saint-Gond marshes. On 9 September the Germans began a retreat to the Aisne. This map follows the story in eleven steps, from the invasion to the Race to the Sea. Army positions, routes and fronts are schematic.",
+ "outcome": "Entente victory. The German armies fell back about 65 km to the Aisne, the plan to defeat France quickly failed, and the Race to the Sea ended in four years of trench warfare.",
+ "uncertainty": "The sources give distances, dates and rivers but no daily order of battle, so every army position, the marching routes of the First Army and the BEF, Hentsch's tour, the successive front lines and the shaded gap and marsh areas are schematic reconstructions. August positions of the German armies and of the French Fifth Army are placed only roughly. The figures vary: the article gives 1,080,000 Entente troops in the infobox, but 980,000 French and 100,000 British on the eve of battle. The effect of the Paris taxis is disputed; Gallieni himself thought it exaggerated and some historians call it militarily insignificant. The Wikidata point for the battle is an approximate centre. Hentsch's authority is reported as verbal and apparent.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Entente (France, Britain)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#52525b",
+   "label": "German Empire",
+   "style": "fill"
+  },
+  {
+   "swatch": "#d97706",
+   "label": "Front or route (schematic)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "First Battle of the Marne - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne",
+   "kind": "web"
+  },
+  {
+   "title": "First Battle of the Aisne - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Battle_of_the_Aisne",
+   "kind": "web"
+  },
+  {
+   "title": "Race to the Sea - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Race_to_the_Sea",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "entente",
+   "name": "France and Britain",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "French Third Republic",
+    "wikidata": "Q70802"
+   },
+   "commanders": [
+    {
+     "name": "Joseph Joffre",
+     "wikidata": "Q207958",
+     "role": "French commander-in-chief"
+    },
+    {
+     "name": "Joseph Gallieni",
+     "wikidata": "Q17577",
+     "role": "military governor of Paris"
+    },
+    {
+     "name": "Michel-Joseph Maunoury",
+     "wikidata": "Q81042",
+     "role": "Sixth Army"
+    },
+    {
+     "name": "Louis Franchet d'Espèrey",
+     "wikidata": "Q360859",
+     "role": "Fifth Army"
+    },
+    {
+     "name": "Ferdinand Foch",
+     "wikidata": "Q192615",
+     "role": "Ninth Army"
+    },
+    {
+     "name": "John French, 1st Earl of Ypres",
+     "wikidata": "Q335059",
+     "role": "BEF"
+    }
+   ]
+  },
+  {
+   "id": "germany",
+   "name": "German Empire",
+   "color": "#52525b",
+   "polity": {
+    "name": "German Empire",
+    "wikidata": "Q43287"
+   },
+   "commanders": [
+    {
+     "name": "Helmuth von Moltke the Younger",
+     "wikidata": "Q57130",
+     "role": "chief of the General Staff"
+    },
+    {
+     "name": "Alexander von Kluck",
+     "wikidata": "Q60252",
+     "role": "First Army"
+    },
+    {
+     "name": "Karl von Bülow",
+     "wikidata": "Q61030",
+     "role": "Second Army"
+    },
+    {
+     "name": "Max von Hausen",
+     "wikidata": "Q67160",
+     "role": "Third Army"
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "g1",
+   "side": "germany",
+   "kind": "army",
+   "label": "German First Army (Kluck)"
+  },
+  {
+   "id": "g2",
+   "side": "germany",
+   "kind": "army",
+   "label": "German Second Army (Bülow)"
+  },
+  {
+   "id": "g3",
+   "side": "germany",
+   "kind": "army",
+   "label": "German Third Army (Hausen)"
+  },
+  {
+   "id": "g45",
+   "side": "germany",
+   "kind": "army",
+   "label": "German Fourth and Fifth Armies"
+  },
+  {
+   "id": "g6",
+   "side": "germany",
+   "kind": "army",
+   "label": "German Sixth Army"
+  },
+  {
+   "id": "g4",
+   "side": "germany",
+   "kind": "army",
+   "label": "New German Fourth Army"
+  },
+  {
+   "id": "gronau",
+   "side": "germany",
+   "kind": "group",
+   "label": "Gronau's IV Reserve Corps"
+  },
+  {
+   "id": "hentsch",
+   "side": "germany",
+   "kind": "commander",
+   "label": "Lt Col Hentsch"
+  },
+  {
+   "id": "f6",
+   "side": "entente",
+   "kind": "army",
+   "label": "French Sixth Army (Maunoury)"
+  },
+  {
+   "id": "f5",
+   "side": "entente",
+   "kind": "army",
+   "label": "French Fifth Army"
+  },
+  {
+   "id": "f9",
+   "side": "entente",
+   "kind": "army",
+   "label": "French Ninth Army (Foch)"
+  },
+  {
+   "id": "f43",
+   "side": "entente",
+   "kind": "army",
+   "label": "French Fourth and Third Armies"
+  },
+  {
+   "id": "f-east",
+   "side": "entente",
+   "kind": "army",
+   "label": "French First and Second Armies"
+  },
+  {
+   "id": "bef",
+   "side": "entente",
+   "kind": "army",
+   "label": "British Expeditionary Force"
+  },
+  {
+   "id": "taxis",
+   "side": "entente",
+   "kind": "group",
+   "label": "Paris taxis, c. 6,000 men"
+  }
+ ],
+ "features": [
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.34839,
+    48.8535
+   ],
+   "active": false,
+   "side": "entente",
+   "entity": {
+    "name": "Paris",
+    "wikidata": "Q90"
+   }
+  },
+  {
+   "id": "brussels",
+   "kind": "city",
+   "label": "Brussels",
+   "at": [
+    4.35249,
+    50.84674
+   ],
+   "active": false
+  },
+  {
+   "id": "luxembourg",
+   "kind": "city",
+   "label": "Luxembourg (Moltke's headquarters)",
+   "at": [
+    6.12968,
+    49.61128
+   ],
+   "active": false,
+   "side": "germany"
+  },
+  {
+   "id": "antwerp",
+   "kind": "city",
+   "label": "Antwerp",
+   "at": [
+    4.39971,
+    51.22111
+   ],
+   "active": false
+  },
+  {
+   "id": "meaux",
+   "kind": "city",
+   "label": "Meaux",
+   "at": [
+    2.87735,
+    48.95827
+   ],
+   "active": false
+  },
+  {
+   "id": "nanteuil",
+   "kind": "city",
+   "label": "Nanteuil-le-Haudouin",
+   "at": [
+    2.80893,
+    49.14119
+   ],
+   "active": false,
+   "side": "entente"
+  },
+  {
+   "id": "sezanne",
+   "kind": "city",
+   "label": "Sézanne",
+   "at": [
+    3.72234,
+    48.72409
+   ],
+   "active": false
+  },
+  {
+   "id": "lille",
+   "kind": "city",
+   "label": "Lille",
+   "at": [
+    3.06353,
+    50.63657
+   ],
+   "active": false
+  },
+  {
+   "id": "arras",
+   "kind": "city",
+   "label": "Arras",
+   "at": [
+    2.77722,
+    50.29105
+   ],
+   "active": false
+  },
+  {
+   "id": "ypres",
+   "kind": "city",
+   "label": "Ypres",
+   "at": [
+    2.8846,
+    50.85219
+   ],
+   "active": false
+  },
+  {
+   "id": "dunkirk",
+   "kind": "city",
+   "label": "Dunkirk",
+   "at": [
+    2.37725,
+    51.03477
+   ],
+   "active": false
+  },
+  {
+   "id": "mons",
+   "kind": "site",
+   "label": "Mons, 23 Aug",
+   "at": [
+    3.95011,
+    50.47889
+   ],
+   "entity": {
+    "name": "Battle of Mons",
+    "wikidata": "Q1417205"
+   },
+   "active": false
+  },
+  {
+   "id": "le-cateau",
+   "kind": "site",
+   "label": "Le Cateau, 26 Aug",
+   "at": [
+    3.54444,
+    50.1042
+   ],
+   "entity": {
+    "name": "Battle of Le Cateau",
+    "wikidata": "Q2003949"
+   },
+   "active": false
+  },
+  {
+   "id": "guise",
+   "kind": "site",
+   "label": "Guise, 29-30 Aug",
+   "at": [
+    3.62833,
+    49.90083
+   ],
+   "entity": {
+    "name": "Battle of St. Quentin",
+    "wikidata": "Q1539453"
+   },
+   "active": false
+  },
+  {
+   "id": "marne-site",
+   "kind": "site",
+   "label": "The Marne battle (Wikidata point)",
+   "at": [
+    3.38333,
+    49.01667
+   ],
+   "entity": {
+    "name": "First Battle of the Marne",
+    "wikidata": "Q190712"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "aisne",
+   "kind": "site",
+   "label": "The Aisne, 13-28 Sept",
+   "at": [
+    3.66667,
+    49.43333
+   ],
+   "entity": {
+    "name": "First Battle of the Aisne",
+    "wikidata": "Q2337526"
+   },
+   "active": false
+  },
+  {
+   "id": "gap",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "The gap between First and Second Armies",
+   "area": [
+    [
+     3.8477,
+     48.8157
+    ],
+    [
+     3.5039,
+     48.7838
+    ],
+    [
+     3.4321,
+     48.8142
+    ],
+    [
+     3.2806,
+     49.0048
+    ],
+    [
+     3.2722,
+     49.0735
+    ],
+    [
+     3.3177,
+     49.1164
+    ],
+    [
+     3.3656,
+     49.1323
+    ],
+    [
+     3.6633,
+     49.1867
+    ],
+    [
+     3.7408,
+     49.1859
+    ],
+    [
+     3.7867,
+     49.1698
+    ],
+    [
+     3.8306,
+     49.128
+    ],
+    [
+     3.9301,
+     48.9279
+    ],
+    [
+     3.9322,
+     48.877
+    ],
+    [
+     3.9096,
+     48.8462
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "gond",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Marshes of Saint-Gond",
+   "area": [
+    [
+     3.9882,
+     48.696
+    ],
+    [
+     3.9382,
+     48.6623
+    ],
+    [
+     3.9027,
+     48.6571
+    ],
+    [
+     3.8504,
+     48.6662
+    ],
+    [
+     3.7133,
+     48.7536
+    ],
+    [
+     3.7045,
+     48.7779
+    ],
+    [
+     3.7195,
+     48.8139
+    ],
+    [
+     3.7809,
+     48.8417
+    ],
+    [
+     3.9498,
+     48.863
+    ],
+    [
+     4.003,
+     48.8524
+    ],
+    [
+     4.0294,
+     48.835
+    ],
+    [
+     4.0456,
+     48.8001
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "front",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "The front (schematic)",
+   "line": [
+    [
+     2.4,
+     49.05
+    ],
+    [
+     2.8774,
+     48.9583
+    ],
+    [
+     3.3,
+     48.75
+    ],
+    [
+     3.72,
+     48.65
+    ],
+    [
+     4.0098,
+     48.6854
+    ],
+    [
+     4.3,
+     48.72
+    ],
+    [
+     4.5851,
+     48.7262
+    ],
+    [
+     5.0,
+     48.95
+    ],
+    [
+     5.3867,
+     49.1589
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "german-advance",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Kluck's advance, August-September",
+   "line": [
+    [
+     4.3525,
+     50.8467
+    ],
+    [
+     4.15,
+     50.65
+    ],
+    [
+     3.9501,
+     50.4789
+    ],
+    [
+     3.75,
+     50.2
+    ],
+    [
+     3.7,
+     49.95
+    ],
+    [
+     3.4,
+     49.75
+    ],
+    [
+     3.2,
+     49.6
+    ],
+    [
+     2.8263,
+     49.4179
+    ],
+    [
+     2.95,
+     49.25
+    ],
+    [
+     3.0,
+     49.1
+    ],
+    [
+     3.1297,
+     48.9502
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "germany"
+  },
+  {
+   "id": "bef-retreat",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "The BEF's retreat",
+   "line": [
+    [
+     3.9501,
+     50.4789
+    ],
+    [
+     3.7465,
+     50.2917
+    ],
+    [
+     3.5444,
+     50.1042
+    ],
+    [
+     3.3214,
+     49.9273
+    ],
+    [
+     3.1,
+     49.75
+    ],
+    [
+     3.0,
+     49.5806
+    ],
+    [
+     2.8263,
+     49.4179
+    ],
+    [
+     2.7629,
+     49.234
+    ],
+    [
+     2.7,
+     49.05
+    ],
+    [
+     2.75,
+     48.8
+    ],
+    [
+     3.0844,
+     48.8121
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "entente"
+  },
+  {
+   "id": "bef-advance",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "The BEF into the gap",
+   "line": [
+    [
+     3.0844,
+     48.8121
+    ],
+    [
+     3.1,
+     48.9
+    ],
+    [
+     3.1297,
+     48.9502
+    ],
+    [
+     3.25,
+     49.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "entente"
+  },
+  {
+   "id": "hentsch-tour",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Hentsch's staff tour, 8-9 Sept",
+   "line": [
+    [
+     6.1297,
+     49.6113
+    ],
+    [
+     5.7641,
+     49.5062
+    ],
+    [
+     5.4,
+     49.4
+    ],
+    [
+     5.149,
+     49.2003
+    ],
+    [
+     4.9,
+     49.0
+    ],
+    [
+     4.3629,
+     48.9566
+    ],
+    [
+     3.9529,
+     49.0426
+    ],
+    [
+     3.7,
+     49.15
+    ],
+    [
+     3.3497,
+     49.1055
+    ],
+    [
+     3.0,
+     49.06
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "germany"
+  }
+ ],
+ "steps": [
+  {
+   "id": "invasion",
+   "title": "The German sweep through Belgium",
+   "time": "3 – 22 August 1914",
+   "narrative": "Germany declared war on France on 3 August. Its plan, the Schlieffen Plan as Moltke had revised it, was a great counter-clockwise wheel through Belgium and northern France to take Paris and destroy the French army east of the city within about six weeks, before turning on Russia. The three armies on the right wing, Kluck's First, Bulow's Second and Hausen's Third, were the strongest. Britain entered the war over the violation of Belgian neutrality and sent its Expeditionary Force across the Channel. Joffre meanwhile held to Plan XVII and threw the French First and Second Armies at Alsace-Lorraine, where they failed.",
+   "positions": {
+    "g1": {
+     "at": [
+      4.13884,
+      50.738822
+     ]
+    },
+    "g2": {
+     "at": [
+      4.77979,
+      50.442046
+     ]
+    },
+    "g3": {
+     "at": [
+      5.135874,
+      50.082318
+     ]
+    },
+    "f5": {
+     "at": [
+      4.466853,
+      49.873876
+     ]
+    },
+    "f-east": {
+     "at": [
+      6.7,
+      48.75
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      6.631802,
+      49.109728
+     ],
+     "text": "French offensives in Alsace-Lorraine fail",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 8,
+    "day": 3,
+    "end": {
+     "year": 1914,
+     "month": 8,
+     "day": 22
+    }
+   },
+   "camera": {
+    "center": [
+     4.6,
+     49.9
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "Battle of the Frontiers",
+     "wikidata": "Q687572",
+     "role": "August 1914 opening battles"
+    },
+    {
+     "name": "Helmuth von Moltke the Younger",
+     "wikidata": "Q57130",
+     "role": "German chief of staff"
+    },
+    {
+     "name": "Joseph Joffre",
+     "wikidata": "Q207958",
+     "role": "French commander-in-chief"
+    },
+    {
+     "name": "Alexander von Kluck",
+     "wikidata": "Q60252",
+     "role": "First Army"
+    },
+    {
+     "name": "Karl von Bülow",
+     "wikidata": "Q61030",
+     "role": "Second Army"
+    },
+    {
+     "name": "Max von Hausen",
+     "wikidata": "Q67160",
+     "role": "Third Army"
+    }
+   ],
+   "features": {
+    "paris": {
+     "active": true
+    },
+    "brussels": {
+     "active": true
+    },
+    "luxembourg": {
+     "active": true
+    },
+    "antwerp": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "great-retreat",
+   "title": "Mons, Le Cateau and the Great Retreat",
+   "time": "23 August – 1 September 1914",
+   "narrative": "The British made their stand at Mons on 23 August and again at Le Cateau on 26 August. On the 29th and 30th the French Fifth Army turned on its pursuers at Guise, a French victory that changed little. The Allies retreated some 300 km in the heat of the summer, mostly walking, and the Germans, who had marched 500 km in a month, pursued them south-east. Joffre kept his armies in order, created a Sixth Army under Maunoury at Paris, with Gallieni as the city's military governor, and a Ninth under Foch, and began moving men by rail from the east. Moltke, seeing few prisoners, grew uneasy and drew off two corps for the Eastern Front and two to besiege Antwerp and Maubeuge.",
+   "positions": {
+    "g1": {
+     "at": [
+      2.936914,
+      49.471909
+     ]
+    },
+    "g2": {
+     "at": [
+      3.925737,
+      49.519694
+     ]
+    },
+    "g3": {
+     "at": [
+      4.279959,
+      49.383695
+     ]
+    },
+    "bef": {
+     "at": [
+      3.002441,
+      48.722198
+     ]
+    },
+    "f5": {
+     "at": [
+      3.66781,
+      48.634158
+     ]
+    },
+    "f6": {
+     "at": [
+      2.34839,
+      48.961418
+     ]
+    },
+    "f9": {
+     "at": [
+      4.253322,
+      48.75877
+     ]
+    },
+    "f43": {
+     "at": [
+      4.946671,
+      49.051012
+     ]
+    },
+    "g45": {
+     "at": [
+      5.221708,
+      49.320808
+     ]
+    },
+    "f-east": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "g1",
+     "type": "march",
+     "path": [
+      [
+       4.13884,
+       50.738822
+      ],
+      [
+       3.95011,
+       50.47889
+      ],
+      [
+       3.75,
+       50.2
+      ],
+      [
+       3.7,
+       49.95
+      ],
+      [
+       3.4,
+       49.75
+      ],
+      [
+       3.2,
+       49.6
+      ],
+      [
+       2.82632,
+       49.41795
+      ],
+      [
+       2.936914,
+       49.471909
+      ]
+     ],
+     "label": "Kluck's pursuit",
+     "conjectural": true
+    },
+    {
+     "unit": "g2",
+     "type": "march",
+     "path": [
+      [
+       4.77979,
+       50.442046
+      ],
+      [
+       4.2,
+       50.1
+      ],
+      [
+       3.62833,
+       49.90083
+      ],
+      [
+       3.925737,
+       49.519694
+      ]
+     ],
+     "label": "Bülow follows",
+     "conjectural": true
+    },
+    {
+     "unit": "g3",
+     "type": "march",
+     "path": [
+      [
+       5.135874,
+       50.082318
+      ],
+      [
+       4.7,
+       49.8
+      ],
+      [
+       4.279959,
+       49.383695
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "bef",
+     "type": "march",
+     "path": [
+      [
+       3.95011,
+       50.47889
+      ],
+      [
+       3.95011,
+       50.47889
+      ],
+      [
+       3.54444,
+       50.1042
+      ],
+      [
+       3.1,
+       49.75
+      ],
+      [
+       3.00003,
+       49.58056
+      ],
+      [
+       2.82632,
+       49.41795
+      ],
+      [
+       2.7,
+       49.05
+      ],
+      [
+       2.75,
+       48.8
+      ],
+      [
+       3.002441,
+       48.722198
+      ]
+     ],
+     "label": "the BEF falls back",
+     "conjectural": true
+    },
+    {
+     "unit": "f5",
+     "type": "march",
+     "path": [
+      [
+       4.466853,
+       49.873876
+      ],
+      [
+       3.62833,
+       49.90083
+      ],
+      [
+       3.62069,
+       49.56466
+      ],
+      [
+       3.9,
+       49.2
+      ],
+      [
+       3.9,
+       48.95
+      ],
+      [
+       3.66781,
+       48.634158
+      ]
+     ],
+     "label": "Fifth Army retreats",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      3.796824,
+      50.032254
+     ],
+     "text": "Guise: the French turn on their pursuers",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 8,
+    "day": 23,
+    "end": {
+     "year": 1914,
+     "month": 9,
+     "day": 1
+    }
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "Expeditionary Force, 130,000 men",
+     "show": true
+    },
+    {
+     "name": "Battle of Mons",
+     "wikidata": "Q1417205",
+     "role": "23 August"
+    },
+    {
+     "name": "Battle of Le Cateau",
+     "wikidata": "Q2003949",
+     "role": "26 August"
+    },
+    {
+     "name": "Battle of St. Quentin",
+     "wikidata": "Q1539453",
+     "role": "Guise, 29-30 August"
+    },
+    {
+     "name": "Joseph Gallieni",
+     "wikidata": "Q17577",
+     "role": "military governor of Paris"
+    },
+    {
+     "name": "Michel-Joseph Maunoury",
+     "wikidata": "Q81042",
+     "role": "commands the new Sixth Army"
+    },
+    {
+     "name": "Ferdinand Foch",
+     "wikidata": "Q192615",
+     "role": "commands the new Ninth Army"
+    }
+   ],
+   "features": {
+    "mons": {
+     "active": true
+    },
+    "le-cateau": {
+     "active": true
+    },
+    "guise": {
+     "active": true
+    },
+    "brussels": {
+     "active": true
+    },
+    "german-advance": {
+     "active": true,
+     "line": [
+      [
+       4.3525,
+       50.8467
+      ],
+      [
+       4.15,
+       50.65
+      ],
+      [
+       3.9501,
+       50.4789
+      ],
+      [
+       3.75,
+       50.2
+      ],
+      [
+       3.7,
+       49.95
+      ],
+      [
+       3.4,
+       49.75
+      ],
+      [
+       3.2,
+       49.6
+      ]
+     ]
+    },
+    "bef-retreat": {
+     "active": true,
+     "line": [
+      [
+       3.9501,
+       50.4789
+      ],
+      [
+       3.7465,
+       50.2917
+      ],
+      [
+       3.5444,
+       50.1042
+      ],
+      [
+       3.3214,
+       49.9273
+      ],
+      [
+       3.1,
+       49.75
+      ],
+      [
+       3.0,
+       49.5806
+      ],
+      [
+       2.8263,
+       49.4179
+      ],
+      [
+       2.7629,
+       49.234
+      ],
+      [
+       2.7,
+       49.05
+      ],
+      [
+       2.75,
+       48.8
+      ],
+      [
+       3.0844,
+       48.8121
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kluck-turns",
+   "title": "Kluck turns south-east",
+   "time": "2 – 4 September 1914",
+   "narrative": "By 2 September Moltke saw he could not wrap the right wing round Paris. His Grand Directive ordered that Paris be bypassed and the French trapped between the capital and Verdun, with Bulow's Second Army leading and Kluck's First following in echelon. Kluck, bold where Bulow was cautious, read the order broadly, turned south-east, and on 3 September crossed the Marne some 60 km east of Paris, chasing the French Fifth Army. He did not know of Gallieni's new army, and he discounted the British. The French government left Paris on 2 September. On the 3rd Joffre replaced Lanrezac at the Fifth Army with Franchet d'Espèrey.",
+   "positions": {
+    "g1": {
+     "at": [
+      3.239234,
+      48.986203
+     ]
+    },
+    "g2": {
+     "at": [
+      3.843113,
+      49.006587
+     ]
+    },
+    "g3": {
+     "at": [
+      4.36289,
+      49.028566
+     ]
+    },
+    "f6": {
+     "at": [
+      2.416729,
+      48.961418
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g1",
+     "type": "march",
+     "path": [
+      [
+       2.936914,
+       49.471909
+      ],
+      [
+       2.95,
+       49.25
+      ],
+      [
+       3.0,
+       49.1
+      ],
+      [
+       3.239234,
+       48.986203
+      ]
+     ],
+     "label": "across the Marne, 3 Sept",
+     "conjectural": true
+    },
+    {
+     "unit": "g2",
+     "type": "march",
+     "path": [
+      [
+       3.925737,
+       49.519694
+      ],
+      [
+       3.7,
+       49.35
+      ],
+      [
+       3.843113,
+       49.006587
+      ]
+     ],
+     "label": "Second Army leads",
+     "conjectural": true
+    },
+    {
+     "unit": "g3",
+     "type": "march",
+     "path": [
+      [
+       4.279959,
+       49.383695
+      ],
+      [
+       4.35,
+       49.3
+      ],
+      [
+       4.36289,
+       49.028566
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      1.870018,
+      48.745582
+     ],
+     "text": "2 Sept: the French government leaves Paris",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 9,
+    "day": 2,
+    "end": {
+     "year": 1914,
+     "month": 9,
+     "day": 4
+    }
+   },
+   "camera": {
+    "center": [
+     3.4,
+     49.2
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "Expeditionary Force",
+     "show": true
+    },
+    {
+     "name": "Alexander von Kluck",
+     "wikidata": "Q60252",
+     "role": "crosses the Marne, 3 September"
+    },
+    {
+     "name": "Louis Franchet d'Espèrey",
+     "wikidata": "Q360859",
+     "role": "takes over the Fifth Army, 3 September"
+    }
+   ],
+   "features": {
+    "german-advance": {
+     "line": [
+      [
+       4.3525,
+       50.8467
+      ],
+      [
+       4.15,
+       50.65
+      ],
+      [
+       3.9501,
+       50.4789
+      ],
+      [
+       3.75,
+       50.2
+      ],
+      [
+       3.7,
+       49.95
+      ],
+      [
+       3.4,
+       49.75
+      ],
+      [
+       3.2,
+       49.6
+      ],
+      [
+       2.8263,
+       49.4179
+      ],
+      [
+       2.95,
+       49.25
+      ],
+      [
+       3.0,
+       49.1
+      ],
+      [
+       3.1297,
+       48.9502
+      ]
+     ]
+    },
+    "paris": {
+     "state": null
+    }
+   }
+  },
+  {
+   "id": "joffre-decides",
+   "title": "Joffre orders the counter-attack",
+   "time": "4 – 5 September 1914",
+   "narrative": "Gallieni saw the German right flank was open and sent Maunoury's Sixth Army east from Paris to find it. Franchet d'Espèrey proposed to Wilson that the Fifth Army strike from the south, the British from the west and the Sixth Army at the Ourcq. On the night of 4 September Joffre ordered the retreat to stop, with the offensive to begin on the 6th. French, the British commander, wavered, and Joffre went to his headquarters on the 5th and appealed to the honour of England; the BEF agreed. That day the Sixth Army ran into Gronau's IV Reserve Corps on the Ourcq, and Gronau held it for a day.",
+   "positions": {
+    "f6": {
+     "at": [
+      2.671461,
+      49.069244
+     ]
+    },
+    "gronau": {
+     "at": [
+      2.835306,
+      49.077986
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "f6",
+     "type": "march",
+     "path": [
+      [
+       2.416729,
+       48.961418
+      ],
+      [
+       2.55,
+       49.05
+      ],
+      [
+       2.671461,
+       49.069244
+      ]
+     ],
+     "label": "to find the German flank",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.946399,
+      49.249108
+     ],
+     "text": "5 Sept: 24,000 Germans hold 150,000 French for a day",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 9,
+    "day": 4,
+    "end": {
+     "year": 1914,
+     "month": 9,
+     "day": 5
+    }
+   },
+   "camera": {
+    "center": [
+     3.8,
+     49.0
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "Expeditionary Force",
+     "show": true
+    },
+    {
+     "name": "Joseph Joffre",
+     "wikidata": "Q207958",
+     "role": "orders the counter-offensive"
+    },
+    {
+     "name": "Joseph Gallieni",
+     "wikidata": "Q17577",
+     "role": "sends the Sixth Army east"
+    },
+    {
+     "name": "Michel-Joseph Maunoury",
+     "wikidata": "Q81042",
+     "role": "Sixth Army"
+    },
+    {
+     "name": "John French, 1st Earl of Ypres",
+     "wikidata": "Q335059",
+     "role": "BEF commander"
+    }
+   ],
+   "features": {
+    "front": {
+     "active": true,
+     "line": [
+      [
+       2.4,
+       49.05
+      ],
+      [
+       2.8774,
+       48.9583
+      ],
+      [
+       3.3,
+       48.75
+      ],
+      [
+       3.72,
+       48.65
+      ],
+      [
+       4.0098,
+       48.6854
+      ],
+      [
+       4.3,
+       48.72
+      ],
+      [
+       4.5851,
+       48.7262
+      ],
+      [
+       5.0,
+       48.95
+      ],
+      [
+       5.3867,
+       49.1589
+      ]
+     ]
+    },
+    "german-advance": {
+     "active": false
+    },
+    "meaux": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ourcq",
+   "title": "The Ourcq and the taxis of the Marne",
+   "time": "6 – 9 September 1914",
+   "narrative": "Warned by Gronau, Kluck turned his army about to face west, marching some 130 km in two days to meet the Sixth Army at the Ourcq, and threw back its attacks on the 6th and 7th. The Sixth Army needed help. On the night of 7-8 September Gallieni took about 600 Paris taxis, meters running, and carried some 6,000 men to Nanteuil-le-Haudouin. The effect on morale was great, though historians now call the military effect small. Kluck told Moltke that a flank attack under von Quast would decide the day, and on the 9th Quast broke through the Sixth Army, with Paris only 50 km away.",
+   "positions": {
+    "gronau": {
+     "state": "hidden"
+    },
+    "g1": {
+     "at": [
+      3.109796,
+      49.024027
+     ]
+    },
+    "f6": {
+     "at": [
+      2.807858,
+      49.113959
+     ],
+     "state": "engaged"
+    },
+    "taxis": {
+     "at": [
+      2.753942,
+      49.14119
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g1",
+     "type": "march",
+     "path": [
+      [
+       3.239234,
+       48.986203
+      ],
+      [
+       3.05,
+       49.05
+      ],
+      [
+       3.109796,
+       49.024027
+      ]
+     ],
+     "label": "130 km in two days",
+     "conjectural": true
+    },
+    {
+     "unit": "f6",
+     "type": "march",
+     "path": [
+      [
+       2.671461,
+       49.069244
+      ],
+      [
+       2.7,
+       49.15
+      ],
+      [
+       2.807858,
+       49.113959
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "taxis",
+     "type": "march",
+     "path": [
+      [
+       2.34839,
+       48.8535
+      ],
+      [
+       2.5,
+       49.0
+      ],
+      [
+       2.753942,
+       49.14119
+      ]
+     ],
+     "label": "about 600 taxis, 6,000 men",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.649081,
+      48.727595
+     ],
+     "text": "Taxis carry about 6,000 men, night of 7-8 Sept",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 9,
+    "day": 6,
+    "end": {
+     "year": 1914,
+     "month": 9,
+     "day": 9
+    }
+   },
+   "camera": {
+    "center": [
+     3.7,
+     49.0
+    ],
+    "zoom": 7.3
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "Alexander von Kluck",
+     "wikidata": "Q60252",
+     "role": "turns his army to meet the Sixth"
+    },
+    {
+     "name": "Michel-Joseph Maunoury",
+     "wikidata": "Q81042",
+     "role": "Sixth Army"
+    }
+   ],
+   "features": {
+    "front": {
+     "line": [
+      [
+       2.7,
+       49.2
+      ],
+      [
+       3.0,
+       49.06
+      ],
+      [
+       3.4027,
+       49.0457
+      ],
+      [
+       3.65,
+       48.95
+      ],
+      [
+       3.85,
+       48.78
+      ],
+      [
+       4.1248,
+       48.8153
+      ],
+      [
+       4.4,
+       48.85
+      ],
+      [
+       4.6,
+       48.92
+      ],
+      [
+       4.9924,
+       49.0401
+      ],
+      [
+       5.3867,
+       49.1589
+      ]
+     ]
+    },
+    "nanteuil": {
+     "active": true
+    },
+    "marne-site": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "the-gap",
+   "title": "The gap between the German armies",
+   "time": "6 – 9 September 1914",
+   "narrative": "Kluck's westward turn tore a gap of some 50 km between his left and Bulow's right, and French aircraft spotted it. Joffre sent the BEF north-west toward Kluck and the Fifth Army north-east toward Bulow, into the opening. The Fifth Army attacked on 6 September in the Battle of the Two Morins and crossed the Petit Morin by the 8th; Bulow drew back his right wing. The British, ten to one in the gap, moved cautiously, 40 km in three days, which angered Franchet d'Espèrey. They took the Marne bridges and held a bridgehead 8 km deep. By the 9th the Fifth Army was over the Marne, and the German Second Army fell back again.",
+   "positions": {
+    "bef": {
+     "at": [
+      3.239234,
+      48.986203
+     ]
+    },
+    "f5": {
+     "at": [
+      3.64758,
+      48.906853
+     ]
+    },
+    "g2": {
+     "at": [
+      3.838995,
+      48.978798
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "bef",
+     "type": "march",
+     "path": [
+      [
+       3.002441,
+       48.722198
+      ],
+      [
+       3.1,
+       48.9
+      ],
+      [
+       3.12968,
+       48.95023
+      ],
+      [
+       3.239234,
+       48.986203
+      ]
+     ],
+     "label": "12 km behind on day one",
+     "conjectural": true
+    },
+    {
+     "unit": "f5",
+     "type": "march",
+     "path": [
+      [
+       3.66781,
+       48.634158
+      ],
+      [
+       3.6,
+       48.75
+      ],
+      [
+       3.64758,
+       48.906853
+      ]
+     ],
+     "label": "Two Morins, 6-8 Sept",
+     "conjectural": true
+    },
+    {
+     "unit": "g2",
+     "type": "march",
+     "path": [
+      [
+       3.843113,
+       49.006587
+      ],
+      [
+       3.8,
+       49.0
+      ],
+      [
+       3.838995,
+       48.978798
+      ]
+     ],
+     "label": "right wing back 15 km",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 9,
+    "day": 6,
+    "end": {
+     "year": 1914,
+     "month": 9,
+     "day": 9
+    }
+   },
+   "camera": {
+    "center": [
+     3.8,
+     49.0
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "advance into the gap",
+     "show": true
+    },
+    {
+     "name": "Louis Franchet d'Espèrey",
+     "wikidata": "Q360859",
+     "role": "Fifth Army"
+    },
+    {
+     "name": "Karl von Bülow",
+     "wikidata": "Q61030",
+     "role": "Second Army: right wing withdrawn"
+    }
+   ],
+   "features": {
+    "gap": {
+     "active": true
+    },
+    "bef-retreat": {
+     "active": false
+    },
+    "bef-advance": {
+     "active": true,
+     "line": [
+      [
+       3.0844,
+       48.8121
+      ],
+      [
+       3.1,
+       48.9
+      ],
+      [
+       3.1297,
+       48.9502
+      ],
+      [
+       3.25,
+       49.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "st-gond",
+   "title": "Foch and Hausen at the marshes",
+   "time": "8 – 9 September 1914",
+   "narrative": "On Bulow's left, Hausen's Third Army, 82,000 strong, attacked Foch's Ninth Army in the marshes of Saint-Gond near Sézanne on 8 September, at night and without a preparatory bombardment, taking batteries with the bayonet. It drove Foch back about 13 km but lost some 11,000 men and ran out of strength. East of it the Fourth and Third French Armies under Langle de Cary and Sarrail held the line toward Verdun. With the Germans pressed on both flanks and the centre ending in a gap, the Entente line was bending and not breaking.",
+   "positions": {
+    "g3": {
+     "at": [
+      4.041068,
+      48.869932
+     ],
+     "state": "engaged"
+    },
+    "f9": {
+     "at": [
+      3.795409,
+      48.726041
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "g3",
+     "type": "march",
+     "path": [
+      [
+       4.36289,
+       49.028566
+      ],
+      [
+       4.2,
+       49.0
+      ],
+      [
+       4.041068,
+       48.869932
+      ]
+     ],
+     "label": "night attack, 8 Sept",
+     "conjectural": true
+    },
+    {
+     "unit": "f9",
+     "type": "march",
+     "path": [
+      [
+       4.253322,
+       48.75877
+      ],
+      [
+       4.1,
+       48.78
+      ],
+      [
+       3.795409,
+       48.726041
+      ]
+     ],
+     "label": "pushed back 13 km",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 9,
+    "day": 8,
+    "end": {
+     "year": 1914,
+     "month": 9,
+     "day": 9
+    }
+   },
+   "camera": {
+    "center": [
+     3.6,
+     49.0
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "Max von Hausen",
+     "wikidata": "Q67160",
+     "role": "Third Army"
+    },
+    {
+     "name": "Ferdinand Foch",
+     "wikidata": "Q192615",
+     "role": "Ninth Army"
+    },
+    {
+     "name": "Fernand de Langle de Cary",
+     "wikidata": "Q1224806",
+     "role": "Fourth Army"
+    },
+    {
+     "name": "Maurice Sarrail",
+     "wikidata": "Q176522",
+     "role": "Third Army"
+    }
+   ],
+   "features": {
+    "gond": {
+     "active": true
+    },
+    "sezanne": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "hentsch",
+   "title": "Hentsch's staff tour",
+   "time": "8 – 9 September 1914",
+   "narrative": "Moltke stayed in Luxembourg and sent orders by messenger. On 8 September he sent Lieutenant Colonel Hentsch, with verbal authority, it appears, to order a retreat if needed, to the armies. Hentsch found the Fifth, Fourth and Third in good order, but at 6:45 that evening Bulow told him his army was cinders and his right at the point of collapse. They agreed that Kluck must disengage, or the Second Army would retreat beyond the Marne. Hentsch reached Kluck's headquarters at 11:30 on the 9th and told Kuhl that a general retreat was needed. Kluck, with Paris within reach, obeyed.",
+   "positions": {
+    "hentsch": {
+     "at": [
+      3.137245,
+      49.131946
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hentsch",
+     "type": "march",
+     "path": [
+      [
+       6.12968,
+       49.61128
+      ],
+      [
+       5.4,
+       49.4
+      ],
+      [
+       4.9,
+       49.0
+      ],
+      [
+       4.36289,
+       48.95662
+      ],
+      [
+       3.95287,
+       49.04256
+      ],
+      [
+       3.7,
+       49.15
+      ],
+      [
+       3.137245,
+       49.131946
+      ]
+     ],
+     "label": "by car from Luxembourg",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      3.884272,
+      49.087526
+     ],
+     "text": "6:45 pm, 8 Sept: Bülow tells Hentsch his army is 'cinders'",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 9,
+    "day": 8,
+    "end": {
+     "year": 1914,
+     "month": 9,
+     "day": 9
+    }
+   },
+   "camera": {
+    "center": [
+     4.3,
+     49.2
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "Helmuth von Moltke the Younger",
+     "wikidata": "Q57130",
+     "role": "at Luxembourg, out of touch"
+    },
+    {
+     "name": "Karl von Bülow",
+     "wikidata": "Q61030",
+     "role": "calls his army cinders"
+    },
+    {
+     "name": "Alexander von Kluck",
+     "wikidata": "Q60252",
+     "role": "ordered to break off"
+    }
+   ],
+   "features": {
+    "hentsch-tour": {
+     "active": true,
+     "line": [
+      [
+       6.1297,
+       49.6113
+      ],
+      [
+       5.7641,
+       49.5062
+      ],
+      [
+       5.4,
+       49.4
+      ],
+      [
+       5.149,
+       49.2003
+      ],
+      [
+       4.9,
+       49.0
+      ],
+      [
+       4.3629,
+       48.9566
+      ],
+      [
+       3.9529,
+       49.0426
+      ],
+      [
+       3.7,
+       49.15
+      ],
+      [
+       3.3497,
+       49.1055
+      ],
+      [
+       3.0,
+       49.06
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "retreat",
+   "title": "The German retreat to the Aisne",
+   "time": "9 – 12 September 1914",
+   "narrative": "From 9 September Bulow and then Kluck withdrew, and on the 11th Moltke himself ordered the Third, Fourth and Fifth Armies back too, to the Aisne, to regroup for another offensive. Joffre ordered a general pursuit on the 10th, but the exhausted Allies, against rearguards, made about 19 km a day and took mostly stragglers and wounded. The Germans stopped after some 65 km on the heights north of the Aisne and began to dig in. Both sides lost heavily: estimated casualties of 250,000 French, 12,733 British and 298,000 Germans. The plan to beat France in weeks had failed.",
+   "positions": {
+    "taxis": {
+     "state": "hidden"
+    },
+    "hentsch": {
+     "state": "hidden"
+    },
+    "g1": {
+     "at": [
+      3.161834,
+      49.455706
+     ]
+    },
+    "g2": {
+     "at": [
+      3.852567,
+      49.401746
+     ]
+    },
+    "g3": {
+     "at": [
+      4.197283,
+      49.311749
+     ],
+     "state": "ready"
+    },
+    "g45": {
+     "at": [
+      4.92759,
+      49.25779
+     ]
+    },
+    "f6": {
+     "at": [
+      2.881617,
+      49.256072
+     ],
+     "state": "ready"
+    },
+    "bef": {
+     "at": [
+      3.244722,
+      49.239869
+     ]
+    },
+    "f5": {
+     "at": [
+      3.866577,
+      49.131885
+     ]
+    },
+    "f9": {
+     "at": [
+      4.279959,
+      49.05994
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "g1",
+     "type": "retreat",
+     "path": [
+      [
+       3.109796,
+       49.024027
+      ],
+      [
+       3.1,
+       49.25
+      ],
+      [
+       3.161834,
+       49.455706
+      ]
+     ],
+     "label": "retreat",
+     "conjectural": true
+    },
+    {
+     "unit": "g2",
+     "type": "retreat",
+     "path": [
+      [
+       3.838995,
+       48.978798
+      ],
+      [
+       3.7,
+       49.2
+      ],
+      [
+       3.852567,
+       49.401746
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "g3",
+     "type": "retreat",
+     "path": [
+      [
+       4.041068,
+       48.869932
+      ],
+      [
+       4.2,
+       49.1
+      ],
+      [
+       4.197283,
+       49.311749
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "g45",
+     "type": "retreat",
+     "path": [
+      [
+       5.221708,
+       49.320808
+      ],
+      [
+       5.0,
+       49.0
+      ],
+      [
+       4.92759,
+       49.25779
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "f6",
+     "type": "pursuit",
+     "path": [
+      [
+       2.807858,
+       49.113959
+      ],
+      [
+       2.85,
+       49.2
+      ],
+      [
+       2.881617,
+       49.256072
+      ]
+     ],
+     "label": "pursuit",
+     "conjectural": true
+    },
+    {
+     "unit": "bef",
+     "type": "pursuit",
+     "path": [
+      [
+       3.239234,
+       48.986203
+      ],
+      [
+       3.2,
+       49.05
+      ],
+      [
+       3.244722,
+       49.239869
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "f5",
+     "type": "pursuit",
+     "path": [
+      [
+       3.64758,
+       48.906853
+      ],
+      [
+       3.7,
+       49.0
+      ],
+      [
+       3.866577,
+       49.131885
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "f9",
+     "type": "pursuit",
+     "path": [
+      [
+       3.795409,
+       48.726041
+      ],
+      [
+       4.2,
+       48.9
+      ],
+      [
+       4.279959,
+       49.05994
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 9,
+    "day": 9,
+    "end": {
+     "year": 1914,
+     "month": 9,
+     "day": 12
+    }
+   },
+   "camera": {
+    "center": [
+     3.7,
+     49.2
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "pursues, 19 km a day",
+     "show": true
+    },
+    {
+     "name": "First Battle of the Marne",
+     "wikidata": "Q190712",
+     "role": "5-12 September"
+    }
+   ],
+   "features": {
+    "front": {
+     "line": [
+      [
+       2.9,
+       49.45
+      ],
+      [
+       3.3276,
+       49.3838
+      ],
+      [
+       3.7,
+       49.42
+      ],
+      [
+       4.05,
+       49.35
+      ],
+      [
+       4.3752,
+       49.3255
+      ],
+      [
+       4.7,
+       49.3
+      ],
+      [
+       5.0401,
+       49.2905
+      ],
+      [
+       5.38,
+       49.28
+      ]
+     ]
+    },
+    "gap": {
+     "active": false
+    },
+    "gond": {
+     "active": false
+    },
+    "hentsch-tour": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "aisne",
+   "title": "The First Battle of the Aisne",
+   "time": "13 – 28 September 1914",
+   "narrative": "The Germans ended their retirement on 14 September on high ground on the north bank of the Aisne and dug in. The Allied frontal attacks of the Ninth, Fifth and Sixth Armies on 15 and 16 September were repulsed. Joffre then began moving the French Second Army, brought by rail from Lorraine, to the left of the Sixth, so as to turn the German right. On the 17th the Sixth Army attacked from Soissons toward Noyon but was stopped near Carlepont and Noyon on the 18th. By 28 September the front had settled, and on the night of 1-2 October the British began to withdraw to the north.",
+   "positions": {
+    "f-east": {
+     "at": [
+      2.750365,
+      49.310764
+     ]
+    },
+    "f6": {
+     "at": [
+      2.944549,
+      49.472642
+     ],
+     "state": "engaged"
+    },
+    "bef": {
+     "at": [
+      3.390097,
+      49.388364
+     ]
+    },
+    "f5": {
+     "at": [
+      3.735813,
+      49.325412
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-east",
+     "type": "march",
+     "path": [
+      [
+       6.7,
+       48.75
+      ],
+      [
+       5.0,
+       48.7
+      ],
+      [
+       3.8,
+       48.4
+      ],
+      [
+       2.750365,
+       49.310764
+      ]
+     ],
+     "label": "Second Army by rail",
+     "conjectural": true
+    },
+    {
+     "unit": "f6",
+     "type": "attack",
+     "path": [
+      [
+       2.881617,
+       49.256072
+      ],
+      [
+       2.944549,
+       49.472642
+      ]
+     ],
+     "label": "17 Sept: Soissons toward Noyon",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.583921,
+      49.508614
+     ],
+     "text": "18 Sept: French attack stopped at Carlepont and Noyon",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 9,
+    "day": 13,
+    "end": {
+     "year": 1914,
+     "month": 9,
+     "day": 28
+    }
+   },
+   "camera": {
+    "center": [
+     3.5,
+     49.45
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "holds the Aisne heights",
+     "show": true
+    },
+    {
+     "name": "First Battle of the Aisne",
+     "wikidata": "Q2337526",
+     "role": "13-28 September"
+    }
+   ],
+   "features": {
+    "front": {
+     "line": [
+      [
+       3.0,
+       49.5806
+      ],
+      [
+       3.15,
+       49.5
+      ],
+      [
+       3.3276,
+       49.3838
+      ],
+      [
+       3.7,
+       49.43
+      ],
+      [
+       4.05,
+       49.35
+      ],
+      [
+       4.3752,
+       49.3255
+      ],
+      [
+       4.7,
+       49.3
+      ],
+      [
+       5.0401,
+       49.2905
+      ],
+      [
+       5.38,
+       49.28
+      ]
+     ]
+    },
+    "aisne": {
+     "active": true,
+     "state": "contested"
+    },
+    "german-advance": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "race-to-the-sea",
+   "title": "The Race to the Sea",
+   "time": "17 September – 22 November 1914",
+   "narrative": "With the Aisne stalled, each side tried to turn the other's northern flank. The French Second Army moved north of the Sixth; Falkenhayn, who replaced Moltke on 14 September, ordered the German Sixth Army to the northern flank on the 17th. Each found an enemy there, not an open flank, at Picardy, Albert and Arras. The BEF began moving from the Aisne to Flanders on 5 October. A new German Fourth Army formed from siege troops freed at Antwerp, and the fighting at La Bassée, Messines, Armentières, the Yser and First Ypres brought the line to the sea, a fixed trench front for four years.",
+   "positions": {
+    "f-east": {
+     "at": [
+      2.538072,
+      49.910068
+     ]
+    },
+    "g6": {
+     "at": [
+      2.974289,
+      50.255077
+     ]
+    },
+    "bef": {
+     "at": [
+      2.808298,
+      50.564624
+     ]
+    },
+    "g4": {
+     "at": [
+      3.14101,
+      50.798231
+     ]
+    },
+    "f6": {
+     "state": "hidden"
+    },
+    "f9": {
+     "state": "hidden"
+    },
+    "f43": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-east",
+     "type": "march",
+     "path": [
+      [
+       2.750365,
+       49.310764
+      ],
+      [
+       3.0,
+       49.5
+      ],
+      [
+       2.538072,
+       49.910068
+      ]
+     ],
+     "label": "Second Army north of the Sixth",
+     "conjectural": true
+    },
+    {
+     "unit": "g6",
+     "type": "march",
+     "path": [
+      [
+       6.7,
+       48.75
+      ],
+      [
+       6.0,
+       49.5
+      ],
+      [
+       4.8,
+       49.6
+      ],
+      [
+       3.9,
+       49.9
+      ],
+      [
+       2.974289,
+       50.255077
+      ]
+     ],
+     "label": "Sixth Army to the flank",
+     "conjectural": true
+    },
+    {
+     "unit": "bef",
+     "type": "march",
+     "path": [
+      [
+       3.390097,
+       49.388364
+      ],
+      [
+       2.9,
+       49.8
+      ],
+      [
+       2.808298,
+       50.564624
+      ]
+     ],
+     "label": "BEF to Flanders, from 5 Oct",
+     "conjectural": true
+    },
+    {
+     "unit": "g4",
+     "type": "march",
+     "path": [
+      [
+       4.39971,
+       51.22111
+      ],
+      [
+       3.5,
+       51.0
+      ],
+      [
+       3.14101,
+       50.798231
+      ]
+     ],
+     "label": "new Fourth Army from Antwerp",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.8846,
+      50.65434
+     ],
+     "text": "Battles of Yser and First Ypres end the open flank",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 9,
+    "day": 17,
+    "end": {
+     "year": 1914,
+     "month": 11,
+     "day": 22
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     50.4
+    ],
+    "zoom": 6.9
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "moves to Flanders from 5 October",
+     "show": true
+    },
+    {
+     "name": "Race to the Sea",
+     "wikidata": "Q250747",
+     "role": "September-November 1914"
+    }
+   ],
+   "features": {
+    "front": {
+     "line": [
+      [
+       3.0,
+       49.5806
+      ],
+      [
+       2.85,
+       49.6
+      ],
+      [
+       2.7504,
+       49.8
+      ],
+      [
+       2.65,
+       50.0
+      ],
+      [
+       2.7772,
+       50.291
+      ],
+      [
+       2.9199,
+       50.4639
+      ],
+      [
+       3.0635,
+       50.6366
+      ],
+      [
+       2.8846,
+       50.8522
+      ],
+      [
+       2.75,
+       51.1
+      ]
+     ]
+    },
+    "aisne": {
+     "state": null
+    },
+    "lille": {
+     "active": true
+    },
+    "arras": {
+     "active": true
+    },
+    "ypres": {
+     "active": true
+    },
+    "dunkirk": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

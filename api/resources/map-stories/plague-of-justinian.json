@@ -1,0 +1,6760 @@
+{
+ "schema": 3,
+ "chronicle": {
+  "slug": "justinian-heraclius-and-the-lombards-c-518-643-ce"
+ },
+ "slug": "plague-of-justinian",
+ "kind": "epidemic",
+ "entity": {
+  "name": "Plague of Justinian",
+  "wikidata": "Q821711"
+ },
+ "title": "The Plague of Justinian, 541–549",
+ "date_label": "541-549 (with later waves)",
+ "year": 541,
+ "period": {
+  "start": {
+   "year": 541
+  },
+  "end": {
+   "year": 664
+  }
+ },
+ "camera": {
+  "center": [
+   28.0,
+   38.0
+  ],
+  "zoom": 3.6
+ },
+ "intro": "The plague of Justinian was the first recorded outbreak of plague caused by Yersinia pestis, and began the first plague pandemic. It reached Egypt in 541, spread round the Mediterranean until 544, and lingered in northern Europe and Arabia until 549. It is named for the emperor Justinian I, who according to his historian Procopius caught the disease in 542 and recovered, while in his capital it killed perhaps a fifth of the population. This map follows the outbreak from its African origins through Egypt, Constantinople, Syria, Palestine, Arabia, Persia, Italy, Gaul and Britain, and on to the later waves recorded by Gregory of Tours and Bede.",
+ "outcome": "Mortality remains hotly debated: from about a fifth of Constantinople to a quarter of the eastern Mediterranean, against revisionist claims of limited demographic effect.",
+ "uncertainty": "Origins are disputed: Jacob of Edessa, Evagrius and John of Ephesus point to Nubia and Himyar, Procopius to Pelusium, and ancient DNA to the Tian Shan. Death tolls are uncertain. Procopius' 10,000 a day is modelled on Thucydides and doubted; the 15 to 100 million for the whole pandemic is disputed, and Mordechai and Eisenberg argue the effects were overstated. All routes are reconstructed, as are the order of arrival in Syria, Persia, Italy and North Africa, the points for Aksum, Ctesiphon, Carthage, Rome, Germany, Rhos, Viviers and Ireland, and every shaded region (hulls around outbreak places, not true extents). Welsh sources on Maelgwn are late.",
+ "alt_sites": [
+  {
+   "at": [
+    80.0,
+    42.0
+   ],
+   "label": "Tian Shan",
+   "note": "DNA points to the ancestral strain here"
+  }
+ ],
+ "legend": [
+  {
+   "swatch": "#7f1d1d",
+   "label": "Plague had reached (schematic)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#c2410c",
+   "label": "Newly struck this period",
+   "style": "fill"
+  },
+  {
+   "swatch": "#991b1b",
+   "label": "Place with a recorded outbreak",
+   "style": "dot"
+  },
+  {
+   "swatch": "#78350f",
+   "label": "Reconstructed route",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Plague of Justinian - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plague_of_Justinian",
+   "kind": "web"
+  },
+  {
+   "title": "First plague pandemic - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_plague_pandemic",
+   "kind": "web"
+  }
+ ],
+ "sides": [],
+ "units": [
+  {
+   "id": "ship-red-sea",
+   "kind": "merchant_ship",
+   "label": "Ship from the Red Sea"
+  },
+  {
+   "id": "grain-ship",
+   "kind": "merchant_ship",
+   "label": "Grain ships"
+  },
+  {
+   "id": "caravan-levant",
+   "kind": "caravan",
+   "label": "Travellers to Syria"
+  },
+  {
+   "id": "west-ship",
+   "kind": "merchant_ship",
+   "label": "Ship to the west"
+  }
+ ],
+ "features": [
+  {
+   "id": "reached",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Plague had reached",
+   "area": [
+    [
+     [
+      34.0276,
+      31.0421
+     ],
+     [
+      33.6004,
+      30.1813
+     ],
+     [
+      32.6,
+      29.8269
+     ],
+     [
+      31.5996,
+      30.1813
+     ],
+     [
+      31.1724,
+      31.0421
+     ],
+     [
+      31.5812,
+      31.9108
+     ],
+     [
+      32.6,
+      32.2731
+     ],
+     [
+      33.6188,
+      31.9108
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "raging",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Newly struck",
+   "area": [
+    [
+     [
+      33.6077,
+      31.0461
+     ],
+     [
+      33.3081,
+      30.4376
+     ],
+     [
+      32.6,
+      30.1867
+     ],
+     [
+      31.8919,
+      30.4376
+     ],
+     [
+      31.5923,
+      31.0461
+     ],
+     [
+      31.8828,
+      31.6585
+     ],
+     [
+      32.6,
+      31.9133
+     ],
+     [
+      33.3172,
+      31.6585
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-origin",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Red Sea route (African tradition)",
+   "line": [
+    [
+     38.72,
+     14.13
+    ],
+    [
+     39.1089,
+     14.7653
+    ],
+    [
+     39.5,
+     15.4
+    ],
+    [
+     39.2439,
+     16.1206
+    ],
+    [
+     38.986,
+     16.841
+    ],
+    [
+     38.7261,
+     17.561
+    ],
+    [
+     38.4642,
+     18.2807
+    ],
+    [
+     38.2,
+     19.0
+    ],
+    [
+     37.8391,
+     19.7167
+    ],
+    [
+     37.475,
+     20.4326
+    ],
+    [
+     37.1075,
+     21.1477
+    ],
+    [
+     36.7364,
+     21.8621
+    ],
+    [
+     36.3615,
+     22.5756
+    ],
+    [
+     35.9828,
+     23.2883
+    ],
+    [
+     35.6,
+     24.0
+    ],
+    [
+     35.2098,
+     24.7421
+    ],
+    [
+     34.8149,
+     25.4833
+    ],
+    [
+     34.4151,
+     26.2233
+    ],
+    [
+     34.0102,
+     26.9622
+    ],
+    [
+     33.6,
+     27.7
+    ],
+    [
+     33.255,
+     28.4509
+    ],
+    [
+     32.9051,
+     29.2009
+    ],
+    [
+     32.55,
+     29.95
+    ],
+    [
+     32.5749,
+     30.5
+    ],
+    [
+     32.6,
+     31.05
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-sea",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Grain lane to the capital",
+   "line": [
+    [
+     29.8925,
+     31.1975
+    ],
+    [
+     29.622,
+     31.9328
+    ],
+    [
+     29.3471,
+     32.6675
+    ],
+    [
+     29.0677,
+     33.4016
+    ],
+    [
+     28.7835,
+     34.1351
+    ],
+    [
+     28.4944,
+     34.8679
+    ],
+    [
+     28.2,
+     35.6
+    ],
+    [
+     27.4041,
+     36.0027
+    ],
+    [
+     26.6,
+     36.4
+    ],
+    [
+     26.3376,
+     37.0006
+    ],
+    [
+     26.0709,
+     37.6006
+    ],
+    [
+     25.8,
+     38.2
+    ],
+    [
+     25.9311,
+     38.8002
+    ],
+    [
+     26.0644,
+     39.4002
+    ],
+    [
+     26.2,
+     40.0
+    ],
+    [
+     26.8471,
+     40.3018
+    ],
+    [
+     27.5,
+     40.6
+    ],
+    [
+     28.2357,
+     40.8084
+    ],
+    [
+     28.976,
+     41.012
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-east",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Egypt to Syria",
+   "line": [
+    [
+     32.6,
+     31.05
+    ],
+    [
+     32.9702,
+     31.1447
+    ],
+    [
+     33.341,
+     31.2384
+    ],
+    [
+     33.7127,
+     31.331
+    ],
+    [
+     34.085,
+     31.4225
+    ],
+    [
+     34.4581,
+     31.5129
+    ],
+    [
+     34.7446,
+     31.6656
+    ],
+    [
+     35.032,
+     31.8177
+    ],
+    [
+     35.3204,
+     31.9691
+    ],
+    [
+     35.6097,
+     32.1199
+    ],
+    [
+     35.9,
+     32.27
+    ],
+    [
+     35.9246,
+     32.6277
+    ],
+    [
+     35.9493,
+     32.9854
+    ],
+    [
+     35.9743,
+     33.3432
+    ],
+    [
+     35.9994,
+     33.7009
+    ],
+    [
+     36.0248,
+     34.0586
+    ],
+    [
+     36.0504,
+     34.4163
+    ],
+    [
+     36.0762,
+     34.774
+    ],
+    [
+     36.1022,
+     35.1317
+    ],
+    [
+     36.1285,
+     35.4893
+    ],
+    [
+     36.155,
+     35.847
+    ],
+    [
+     36.1817,
+     36.2047
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-persia",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Syria to Persia",
+   "line": [
+    [
+     36.1817,
+     36.2047
+    ],
+    [
+     36.5461,
+     36.166
+    ],
+    [
+     36.9102,
+     36.1261
+    ],
+    [
+     37.2738,
+     36.0852
+    ],
+    [
+     37.6371,
+     36.0431
+    ],
+    [
+     38.0,
+     36.0
+    ],
+    [
+     38.4028,
+     35.8627
+    ],
+    [
+     38.8042,
+     35.724
+    ],
+    [
+     39.2042,
+     35.584
+    ],
+    [
+     39.6028,
+     35.4426
+    ],
+    [
+     40.0,
+     35.3
+    ],
+    [
+     40.3609,
+     35.1603
+    ],
+    [
+     40.7205,
+     35.0195
+    ],
+    [
+     41.0789,
+     34.8777
+    ],
+    [
+     41.436,
+     34.7348
+    ],
+    [
+     41.7919,
+     34.5909
+    ],
+    [
+     42.1466,
+     34.446
+    ],
+    [
+     42.5,
+     34.3
+    ],
+    [
+     42.8509,
+     34.1014
+    ],
+    [
+     43.2001,
+     33.9018
+    ],
+    [
+     43.5477,
+     33.7012
+    ],
+    [
+     43.8937,
+     33.4996
+    ],
+    [
+     44.238,
+     33.2971
+    ],
+    [
+     44.5808,
+     33.0936
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-west",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Sea route west",
+   "line": [
+    [
+     28.976,
+     41.012
+    ],
+    [
+     28.2357,
+     40.8084
+    ],
+    [
+     27.5,
+     40.6
+    ],
+    [
+     26.9484,
+     40.4013
+    ],
+    [
+     26.4,
+     40.2
+    ],
+    [
+     25.9977,
+     39.8007
+    ],
+    [
+     25.6,
+     39.4
+    ],
+    [
+     25.0558,
+     38.6691
+    ],
+    [
+     24.5226,
+     37.9357
+    ],
+    [
+     24.0,
+     37.2
+    ],
+    [
+     23.6618,
+     36.6343
+    ],
+    [
+     23.3285,
+     36.0676
+    ],
+    [
+     23.0,
+     35.5
+    ],
+    [
+     22.0134,
+     35.7765
+    ],
+    [
+     21.02,
+     36.0449
+    ],
+    [
+     20.0199,
+     36.305
+    ],
+    [
+     19.0132,
+     36.5568
+    ],
+    [
+     18.0,
+     36.8
+    ],
+    [
+     17.0069,
+     36.9209
+    ],
+    [
+     16.0108,
+     37.0335
+    ],
+    [
+     15.0119,
+     37.1378
+    ],
+    [
+     14.0103,
+     37.2337
+    ],
+    [
+     13.0063,
+     37.3211
+    ],
+    [
+     12.0,
+     37.4
+    ],
+    [
+     11.0,
+     37.1
+    ],
+    [
+     10.3235,
+     36.8526
+    ],
+    [
+     9.6682,
+     37.5781
+    ],
+    [
+     9.0,
+     38.3
+    ],
+    [
+     8.6083,
+     39.0347
+    ],
+    [
+     8.2085,
+     39.768
+    ],
+    [
+     7.8,
+     40.5
+    ],
+    [
+     7.8,
+     41.1667
+    ],
+    [
+     7.8,
+     41.8333
+    ],
+    [
+     7.8,
+     42.5
+    ],
+    [
+     6.6546,
+     42.7558
+    ],
+    [
+     5.5,
+     43.0
+    ],
+    [
+     4.63,
+     43.55
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "o-pelusium",
+   "kind": "outbreak",
+   "label": "Pelusium",
+   "at": [
+    32.6,
+    31.05
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pelusium",
+    "wikidata": "Q1145715"
+   }
+  },
+  {
+   "id": "o-alexandria",
+   "kind": "outbreak",
+   "label": "Alexandria",
+   "at": [
+    29.8925,
+    31.1975
+   ],
+   "active": false,
+   "entity": {
+    "name": "Alexandria",
+    "wikidata": "Q87"
+   }
+  },
+  {
+   "id": "o-constantinople",
+   "kind": "outbreak",
+   "label": "Constantinople",
+   "at": [
+    28.976,
+    41.012
+   ],
+   "active": false,
+   "entity": {
+    "name": "Constantinople",
+    "wikidata": "Q16869"
+   }
+  },
+  {
+   "id": "o-antioch",
+   "kind": "outbreak",
+   "label": "Antioch",
+   "at": [
+    36.1817,
+    36.2047
+   ],
+   "active": false,
+   "entity": {
+    "name": "Antioch",
+    "wikidata": "Q200441"
+   }
+  },
+  {
+   "id": "o-gaza",
+   "kind": "outbreak",
+   "label": "Gaza",
+   "at": [
+    34.4581,
+    31.5129
+   ],
+   "active": false
+  },
+  {
+   "id": "o-jerash",
+   "kind": "outbreak",
+   "label": "Jerash",
+   "at": [
+    35.8914,
+    32.2723
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jerash",
+    "wikidata": "Q31565"
+   }
+  },
+  {
+   "id": "o-marib",
+   "kind": "outbreak",
+   "label": "Ma'rib",
+   "at": [
+    45.323,
+    15.458
+   ],
+   "active": false
+  },
+  {
+   "id": "o-aksum",
+   "kind": "outbreak",
+   "label": "Aksum",
+   "at": [
+    38.7173,
+    14.1284
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "o-ctesiphon",
+   "kind": "outbreak",
+   "label": "Ctesiphon",
+   "at": [
+    44.5808,
+    33.0936
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ctesiphon",
+    "wikidata": "Q192541"
+   },
+   "conjectural": true
+  },
+  {
+   "id": "o-carthage",
+   "kind": "outbreak",
+   "label": "Carthage",
+   "at": [
+    10.3235,
+    36.8526
+   ],
+   "active": false,
+   "entity": {
+    "name": "Carthage",
+    "wikidata": "Q6343"
+   },
+   "conjectural": true
+  },
+  {
+   "id": "o-rome",
+   "kind": "outbreak",
+   "label": "Rome",
+   "at": [
+    12.4828,
+    41.8931
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rome",
+    "wikidata": "Q220"
+   },
+   "conjectural": true
+  },
+  {
+   "id": "o-arles",
+   "kind": "outbreak",
+   "label": "Arles",
+   "at": [
+    4.6286,
+    43.6769
+   ],
+   "active": false,
+   "entity": {
+    "name": "Arles",
+    "wikidata": "Q48292"
+   }
+  },
+  {
+   "id": "o-bavaria",
+   "kind": "outbreak",
+   "label": "Southern Germany (graves)",
+   "at": [
+    11.5754,
+    48.1371
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "o-edix",
+   "kind": "outbreak",
+   "label": "Edix Hill, Cambridgeshire",
+   "at": [
+    0.0371,
+    52.1277
+   ],
+   "active": false
+  },
+  {
+   "id": "o-rhos",
+   "kind": "outbreak",
+   "label": "Gwynedd (Rhos)",
+   "at": [
+    -3.83,
+    53.28
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "o-clermont",
+   "kind": "outbreak",
+   "label": "Auvergne",
+   "at": [
+    3.0819,
+    45.7775
+   ],
+   "active": false
+  },
+  {
+   "id": "o-dijon",
+   "kind": "outbreak",
+   "label": "Dijon",
+   "at": [
+    5.0415,
+    47.3216
+   ],
+   "active": false
+  },
+  {
+   "id": "o-bourges",
+   "kind": "outbreak",
+   "label": "Bourges",
+   "at": [
+    2.3991,
+    47.0812
+   ],
+   "active": false
+  },
+  {
+   "id": "o-chalon",
+   "kind": "outbreak",
+   "label": "Chalon-sur-Saone",
+   "at": [
+    4.8534,
+    46.7831
+   ],
+   "active": false
+  },
+  {
+   "id": "o-lyon",
+   "kind": "outbreak",
+   "label": "Lyon",
+   "at": [
+    4.832,
+    45.7578
+   ],
+   "active": false
+  },
+  {
+   "id": "o-narbonne",
+   "kind": "outbreak",
+   "label": "Narbonne",
+   "at": [
+    3.0042,
+    43.1838
+   ],
+   "active": false
+  },
+  {
+   "id": "o-albi",
+   "kind": "outbreak",
+   "label": "Albi",
+   "at": [
+    2.1479,
+    43.9278
+   ],
+   "active": false
+  },
+  {
+   "id": "o-marseille",
+   "kind": "outbreak",
+   "label": "Marseille",
+   "at": [
+    5.3764,
+    43.2967
+   ],
+   "active": false,
+   "entity": {
+    "name": "Marseille",
+    "wikidata": "Q23482"
+   }
+  },
+  {
+   "id": "o-viviers",
+   "kind": "outbreak",
+   "label": "Viviers",
+   "at": [
+    4.6898,
+    44.483
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "o-avignon",
+   "kind": "outbreak",
+   "label": "Avignon",
+   "at": [
+    4.8059,
+    43.9493
+   ],
+   "active": false
+  },
+  {
+   "id": "o-dublin",
+   "kind": "outbreak",
+   "label": "Ireland (Dublin)",
+   "at": [
+    -6.2606,
+    53.3494
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "origins",
+   "title": "Where the plague came from",
+   "time": "541",
+   "narrative": "Several sixth-century writers put the origin of the great plague in Africa. Jacob of Edessa says it began in Kush, south of Egypt, in 541-542, and Evagrius and John of Ephesus place it on Egypt's southern border and in Himyar in Yemen. Procopius, by contrast, saw it first at Pelusium. Ancient DNA instead points to the Tian Shan far to the east. The map follows the African tradition, with a Red Sea sea-lane to Egypt, where an alliance between Aksum and the Romans linked the two shores.",
+   "positions": {
+    "ship-red-sea": {
+     "at": [
+      38.2,
+      19.0
+     ]
+    }
+   },
+   "date": {
+    "year": 541
+   },
+   "camera": {
+    "center": [
+     38.0,
+     24.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Plague of Justinian",
+     "wikidata": "Q821711",
+     "role": "the first outbreak of the pandemic"
+    },
+    {
+     "name": "Kingdom of Aksum",
+     "wikidata": "Q139377",
+     "role": "allied with Rome; hit by the plague",
+     "show": true
+    },
+    {
+     "name": "Evagrius Scholasticus",
+     "wikidata": "Q365678",
+     "role": "places it in Nubia"
+    }
+   ],
+   "features": {
+    "r-origin": {
+     "active": true,
+     "line": [
+      [
+       38.72,
+       14.13
+      ],
+      [
+       39.1089,
+       14.7653
+      ],
+      [
+       39.5,
+       15.4
+      ],
+      [
+       39.2439,
+       16.1206
+      ]
+     ]
+    },
+    "o-aksum": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        39.9785,
+        14.1251
+       ],
+       [
+        39.6058,
+        13.262
+       ],
+       [
+        38.7173,
+        12.9053
+       ],
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ]
+      ]
+     ],
+     "intensity": 0.3
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        39.6076,
+        14.1268
+       ],
+       [
+        39.3452,
+        13.5171
+       ],
+       [
+        38.7173,
+        13.2651
+       ],
+       [
+        38.0894,
+        13.5171
+       ],
+       [
+        37.827,
+        14.1268
+       ],
+       [
+        38.0861,
+        14.738
+       ],
+       [
+        38.7173,
+        14.9917
+       ],
+       [
+        39.3485,
+        14.738
+       ]
+      ]
+     ],
+     "intensity": 0.4
+    }
+   }
+  },
+  {
+   "id": "pelusium",
+   "title": "Pelusium, 541",
+   "time": "541",
+   "narrative": "Procopius, the Byzantine historian who lived through the plague, says it first showed itself at Pelusium, a frontier city on the eastern edge of the Nile delta, and from there ran west to Alexandria and east into Palestine. His account, cast in the manner of Thucydides on the plague of Athens, describes fevers, swellings in the groin, armpits and behind the ears, delirium and coma. The Egyptian dating fits the epitaphs of Palestine, which also point to 541.",
+   "positions": {
+    "ship-red-sea": {
+     "at": [
+      32.55,
+      29.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ship-red-sea",
+     "type": "spread",
+     "path": [
+      [
+       38.2,
+       19.0
+      ],
+      [
+       35.6,
+       24.0
+      ],
+      [
+       33.6,
+       27.7
+      ],
+      [
+       32.55,
+       29.95
+      ]
+     ],
+     "label": "conjectural Red Sea route",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 541
+   },
+   "camera": {
+    "center": [
+     33.5,
+     30.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Pelusium",
+     "wikidata": "Q1145715",
+     "role": "outbreak"
+    },
+    {
+     "name": "Procopius of Caesarea",
+     "wikidata": "Q186153",
+     "role": "eyewitness historian"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-origin": {
+     "line": [
+      [
+       38.72,
+       14.13
+      ],
+      [
+       39.1089,
+       14.7653
+      ],
+      [
+       39.5,
+       15.4
+      ],
+      [
+       39.2439,
+       16.1206
+      ],
+      [
+       38.986,
+       16.841
+      ],
+      [
+       38.7261,
+       17.561
+      ],
+      [
+       38.4642,
+       18.2807
+      ],
+      [
+       38.2,
+       19.0
+      ],
+      [
+       37.8391,
+       19.7167
+      ],
+      [
+       37.475,
+       20.4326
+      ],
+      [
+       37.1075,
+       21.1477
+      ],
+      [
+       36.7364,
+       21.8621
+      ],
+      [
+       36.3615,
+       22.5756
+      ],
+      [
+       35.9828,
+       23.2883
+      ],
+      [
+       35.6,
+       24.0
+      ],
+      [
+       35.2098,
+       24.7421
+      ],
+      [
+       34.8149,
+       25.4833
+      ],
+      [
+       34.4151,
+       26.2233
+      ],
+      [
+       34.0102,
+       26.9622
+      ],
+      [
+       33.6,
+       27.7
+      ],
+      [
+       33.255,
+       28.4509
+      ],
+      [
+       32.9051,
+       29.2009
+      ],
+      [
+       32.55,
+       29.95
+      ],
+      [
+       32.5749,
+       30.5
+      ],
+      [
+       32.6,
+       31.05
+      ]
+     ]
+    },
+    "o-pelusium": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        39.6058,
+        13.262
+       ],
+       [
+        38.7173,
+        12.9053
+       ],
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ]
+      ],
+      [
+       [
+        33.6004,
+        30.1813
+       ],
+       [
+        32.6,
+        29.8269
+       ],
+       [
+        31.5996,
+        30.1813
+       ],
+       [
+        31.1724,
+        31.0421
+       ],
+       [
+        31.5812,
+        31.9108
+       ],
+       [
+        32.6,
+        32.2731
+       ],
+       [
+        33.6188,
+        31.9108
+       ],
+       [
+        34.0276,
+        31.0421
+       ]
+      ]
+     ],
+     "intensity": 0.45
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        33.6077,
+        31.0461
+       ],
+       [
+        33.3081,
+        30.4376
+       ],
+       [
+        32.6,
+        30.1867
+       ],
+       [
+        31.8919,
+        30.4376
+       ],
+       [
+        31.5923,
+        31.0461
+       ],
+       [
+        31.8828,
+        31.6585
+       ],
+       [
+        32.6,
+        31.9133
+       ],
+       [
+        33.3172,
+        31.6585
+       ]
+      ]
+     ],
+     "intensity": 0.55
+    }
+   },
+   "entry": 50
+  },
+  {
+   "id": "alexandria",
+   "title": "Alexandria and the grain ships",
+   "time": "541",
+   "narrative": "From Pelusium the plague passed to Alexandria, the great port from which Egypt's grain went to the capital. Contemporaries believed that infected rats on the grain ships carried it to Constantinople, and the sea lane drawn here follows that account, though the route itself is inferred. Egypt was the empire's granary, so a plague in its ports was also a plague in the supply line of the city that Justinian ruled from.",
+   "positions": {
+    "ship-red-sea": {
+     "state": "hidden"
+    },
+    "grain-ship": {
+     "at": [
+      27.5,
+      40.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "grain-ship",
+     "type": "spread",
+     "path": [
+      [
+       29.9,
+       31.5
+      ],
+      [
+       28.2,
+       35.6
+      ],
+      [
+       26.6,
+       36.4
+      ],
+      [
+       25.8,
+       38.2
+      ],
+      [
+       26.2,
+       40.0
+      ],
+      [
+       27.5,
+       40.6
+      ]
+     ],
+     "label": "grain ships (conjectural track)",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 541
+   },
+   "camera": {
+    "center": [
+     30.0,
+     35.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Alexandria",
+     "wikidata": "Q87",
+     "role": "outbreak"
+    },
+    {
+     "name": "Justinian I",
+     "wikidata": "Q41866",
+     "role": "emperor, 527-565"
+    }
+   ],
+   "features": {
+    "r-sea": {
+     "active": true,
+     "line": [
+      [
+       29.8925,
+       31.1975
+      ],
+      [
+       29.622,
+       31.9328
+      ],
+      [
+       29.3471,
+       32.6675
+      ],
+      [
+       29.0677,
+       33.4016
+      ],
+      [
+       28.7835,
+       34.1351
+      ],
+      [
+       28.4944,
+       34.8679
+      ],
+      [
+       28.2,
+       35.6
+      ],
+      [
+       27.4041,
+       36.0027
+      ],
+      [
+       26.6,
+       36.4
+      ],
+      [
+       26.3376,
+       37.0006
+      ],
+      [
+       26.0709,
+       37.6006
+      ],
+      [
+       25.8,
+       38.2
+      ],
+      [
+       25.9311,
+       38.8002
+      ],
+      [
+       26.0644,
+       39.4002
+      ],
+      [
+       26.2,
+       40.0
+      ],
+      [
+       26.8471,
+       40.3018
+      ],
+      [
+       27.5,
+       40.6
+      ],
+      [
+       28.2357,
+       40.8084
+      ],
+      [
+       28.976,
+       41.012
+      ]
+     ]
+    },
+    "o-alexandria": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-aksum": {
+     "state": "recovered"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        39.6058,
+        13.262
+       ],
+       [
+        38.7173,
+        12.9053
+       ],
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ]
+      ],
+      [
+       [
+        28.8379,
+        29.9675
+       ],
+       [
+        28.1282,
+        30.9646
+       ],
+       [
+        28.2672,
+        31.8439
+       ],
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        33.4178,
+        32.4114
+       ],
+       [
+        34.167,
+        31.7911
+       ],
+       [
+        34.3114,
+        30.6279
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ]
+      ]
+     ],
+     "intensity": 0.55
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        30.9018,
+        31.1936
+       ],
+       [
+        30.6016,
+        30.5851
+       ],
+       [
+        29.8925,
+        30.3342
+       ],
+       [
+        29.1834,
+        30.5851
+       ],
+       [
+        28.8832,
+        31.1936
+       ],
+       [
+        29.1742,
+        31.806
+       ],
+       [
+        29.8925,
+        32.0608
+       ],
+       [
+        30.6108,
+        31.806
+       ]
+      ]
+     ],
+     "intensity": 0.65
+    }
+   }
+  },
+  {
+   "id": "constantinople",
+   "title": "Constantinople, 542",
+   "time": "542",
+   "narrative": "By 542 the plague had reached Constantinople, the capital, which received so much grain from Egypt. Procopius wrote that at its worst 10,000 people died in a day, a figure he borrowed in form from Thucydides and which is doubted; some modern writers use 5,000. Bodies were piled unburied, funerals were neglected, and the whole city smelled of the dead. Later estimates put the loss at about a fifth of the city's people, or up to two-fifths on another view.",
+   "positions": {
+    "grain-ship": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      28.4,
+      41.4
+     ],
+     "text": "Procopius: 10,000 dead a day",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 542
+   },
+   "camera": {
+    "center": [
+     29.0,
+     41.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Constantinople",
+     "wikidata": "Q16869",
+     "role": "capital; about a fifth died"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    }
+   ],
+   "features": {
+    "o-constantinople": {
+     "active": true,
+     "state": "peak",
+     "value_label": "Procopius: 10,000 a day at the peak; some moderns say 5,000"
+    },
+    "o-pelusium": {
+     "state": "recovered"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        39.6058,
+        13.262
+       ],
+       [
+        38.7173,
+        12.9053
+       ],
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ]
+      ],
+      [
+       [
+        28.1282,
+        30.9646
+       ],
+       [
+        28.2672,
+        31.8439
+       ],
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        33.4178,
+        32.4114
+       ],
+       [
+        34.167,
+        31.7911
+       ],
+       [
+        34.3114,
+        30.6279
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ],
+       [
+        28.8379,
+        29.9675
+       ]
+      ],
+      [
+       [
+        28.976,
+        39.7889
+       ],
+       [
+        27.8447,
+        40.1416
+       ],
+       [
+        27.3553,
+        41.0006
+       ],
+       [
+        27.8146,
+        41.8711
+       ],
+       [
+        28.976,
+        42.2351
+       ],
+       [
+        30.1374,
+        41.8711
+       ],
+       [
+        30.5967,
+        41.0006
+       ],
+       [
+        30.1073,
+        40.1416
+       ]
+      ]
+     ],
+     "intensity": 0.85
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        30.1201,
+        41.0063
+       ],
+       [
+        29.7776,
+        40.3987
+       ],
+       [
+        28.976,
+        40.1487
+       ],
+       [
+        28.1744,
+        40.3987
+       ],
+       [
+        27.8319,
+        41.0063
+       ],
+       [
+        28.1594,
+        41.6196
+       ],
+       [
+        28.976,
+        41.8753
+       ],
+       [
+        29.7926,
+        41.6196
+       ]
+      ]
+     ],
+     "intensity": 0.95
+    }
+   },
+   "entry": 51
+  },
+  {
+   "id": "justinian-ill",
+   "title": "The emperor falls ill",
+   "time": "542",
+   "narrative": "Procopius records that Justinian himself caught the plague in 542, at the height of the epidemic, and recovered. His recovery did not spare the empire the rest of the toll. In the Secret History Procopius accuses the emperor of keeping up tax demands on the dead farmers' neighbours, while the shortage of workers pushed up wages, by as much as 150 per cent in Egyptian papyri. Justinian issued laws on intestate inheritance and on moneylenders, and had corpses disposed of.",
+   "date": {
+    "year": 542
+   },
+   "camera": {
+    "center": [
+     29.0,
+     41.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Justinian I",
+     "wikidata": "Q41866",
+     "role": "caught the plague and recovered"
+    },
+    {
+     "name": "Procopius of Caesarea",
+     "wikidata": "Q186153",
+     "role": "Secret History"
+    }
+   ],
+   "features": {
+    "o-alexandria": {
+     "state": "recovered"
+    },
+    "o-constantinople": {
+     "state": "peak",
+     "value_label": "about a fifth of the city (up to 40% on one view)"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        39.6058,
+        13.262
+       ],
+       [
+        38.7173,
+        12.9053
+       ],
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ]
+      ],
+      [
+       [
+        28.1282,
+        30.9646
+       ],
+       [
+        28.2672,
+        31.8439
+       ],
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        33.4178,
+        32.4114
+       ],
+       [
+        34.167,
+        31.7911
+       ],
+       [
+        34.3114,
+        30.6279
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ],
+       [
+        28.8379,
+        29.9675
+       ]
+      ],
+      [
+       [
+        28.976,
+        39.7889
+       ],
+       [
+        27.8447,
+        40.1416
+       ],
+       [
+        27.3553,
+        41.0006
+       ],
+       [
+        27.8146,
+        41.8711
+       ],
+       [
+        28.976,
+        42.2351
+       ],
+       [
+        30.1374,
+        41.8711
+       ],
+       [
+        30.5967,
+        41.0006
+       ],
+       [
+        30.1073,
+        40.1416
+       ]
+      ]
+     ],
+     "intensity": 0.95
+    },
+    "raging": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "syria",
+   "title": "Syria and Antioch",
+   "time": "542",
+   "narrative": "The plague soon filled Syria. Evagrius Scholasticus, a child in Antioch at the time, caught it and had the buboes, but lived; over the following outbreaks of his life he lost his wife, a daughter and her child, other children, most of his servants and people of his country estate. John of Ephesus, writing in Syriac, is the other eyewitness of its ravages. The track from Egypt up the Levantine coast is reconstructed.",
+   "positions": {
+    "caravan-levant": {
+     "at": [
+      36.18,
+      36.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caravan-levant",
+     "type": "spread",
+     "path": [
+      [
+       34.0,
+       31.3
+      ],
+      [
+       34.4581,
+       31.5129
+      ],
+      [
+       35.9,
+       32.27
+      ],
+      [
+       36.18,
+       36.2
+      ]
+     ],
+     "label": "conjectural track",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 542
+   },
+   "camera": {
+    "center": [
+     35.5,
+     34.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Antioch",
+     "wikidata": "Q200441",
+     "role": "Evagrius' city"
+    },
+    {
+     "name": "Evagrius Scholasticus",
+     "wikidata": "Q365678",
+     "role": "caught it as a child"
+    },
+    {
+     "name": "John of Ephesus",
+     "wikidata": "Q718607",
+     "role": "eyewitness"
+    }
+   ],
+   "features": {
+    "r-east": {
+     "active": true,
+     "line": [
+      [
+       32.6,
+       31.05
+      ],
+      [
+       32.9702,
+       31.1447
+      ],
+      [
+       33.341,
+       31.2384
+      ],
+      [
+       33.7127,
+       31.331
+      ],
+      [
+       34.085,
+       31.4225
+      ],
+      [
+       34.4581,
+       31.5129
+      ],
+      [
+       34.7446,
+       31.6656
+      ],
+      [
+       35.032,
+       31.8177
+      ],
+      [
+       35.3204,
+       31.9691
+      ],
+      [
+       35.6097,
+       32.1199
+      ],
+      [
+       35.9,
+       32.27
+      ],
+      [
+       35.9246,
+       32.6277
+      ],
+      [
+       35.9493,
+       32.9854
+      ],
+      [
+       35.9743,
+       33.3432
+      ],
+      [
+       35.9994,
+       33.7009
+      ],
+      [
+       36.0248,
+       34.0586
+      ],
+      [
+       36.0504,
+       34.4163
+      ],
+      [
+       36.0762,
+       34.774
+      ],
+      [
+       36.1022,
+       35.1317
+      ],
+      [
+       36.1285,
+       35.4893
+      ],
+      [
+       36.155,
+       35.847
+      ],
+      [
+       36.1817,
+       36.2047
+      ]
+     ]
+    },
+    "o-antioch": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-constantinople": {
+     "state": "recovered"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        38.7173,
+        12.9053
+       ],
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ],
+       [
+        39.6058,
+        13.262
+       ]
+      ],
+      [
+       [
+        28.1282,
+        30.9646
+       ],
+       [
+        28.2672,
+        31.8439
+       ],
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        33.4178,
+        32.4114
+       ],
+       [
+        34.167,
+        31.7911
+       ],
+       [
+        34.3114,
+        30.6279
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ],
+       [
+        28.8379,
+        29.9675
+       ]
+      ],
+      [
+       [
+        36.1817,
+        34.9816
+       ],
+       [
+        35.1216,
+        35.3352
+       ],
+       [
+        34.6661,
+        36.1951
+       ],
+       [
+        35.0979,
+        37.0647
+       ],
+       [
+        36.1817,
+        37.4278
+       ],
+       [
+        37.2655,
+        37.0647
+       ],
+       [
+        37.6973,
+        36.1951
+       ],
+       [
+        37.2418,
+        35.3352
+       ]
+      ],
+      [
+       [
+        28.976,
+        39.7889
+       ],
+       [
+        27.8447,
+        40.1416
+       ],
+       [
+        27.3553,
+        41.0006
+       ],
+       [
+        27.8146,
+        41.8711
+       ],
+       [
+        28.976,
+        42.2351
+       ],
+       [
+        30.1374,
+        41.8711
+       ],
+       [
+        30.5967,
+        41.0006
+       ],
+       [
+        30.1073,
+        40.1416
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        37.2516,
+        36.1999
+       ],
+       [
+        36.9324,
+        35.5919
+       ],
+       [
+        36.1817,
+        35.3414
+       ],
+       [
+        35.431,
+        35.5919
+       ],
+       [
+        35.1118,
+        36.1999
+       ],
+       [
+        35.4192,
+        36.8128
+       ],
+       [
+        36.1817,
+        37.068
+       ],
+       [
+        36.9442,
+        36.8128
+       ]
+      ]
+     ],
+     "intensity": 0.9
+    }
+   }
+  },
+  {
+   "id": "palestine",
+   "title": "Palestine, Jerash and Gaza",
+   "time": "542",
+   "narrative": "Greek epitaphs from Byzantine Palestine and Arabia support the traditional dating of the first outbreak to 541, and one scholar notes a rise in Christian epitaphs in the 540s, especially around Gaza and the Negev. At Jerash, in what is now Jordan, archaeologists have found a mass grave of plague victims. The evidence of graves and inscriptions is firmer than any chronicle account of how the disease crossed this country.",
+   "positions": {
+    "caravan-levant": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 542
+   },
+   "camera": {
+    "center": [
+     35.2,
+     31.8
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Jerash",
+     "wikidata": "Q31565",
+     "role": "mass grave of victims"
+    }
+   ],
+   "features": {
+    "o-gaza": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-jerash": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        38.7173,
+        12.9053
+       ],
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ],
+       [
+        39.6058,
+        13.262
+       ]
+      ],
+      [
+       [
+        28.1282,
+        30.9646
+       ],
+       [
+        28.2672,
+        31.8439
+       ],
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        32.9762,
+        32.5172
+       ],
+       [
+        34.5025,
+        36.9235
+       ],
+       [
+        35.27,
+        37.5481
+       ],
+       [
+        36.3495,
+        37.7276
+       ],
+       [
+        37.6354,
+        37.1938
+       ],
+       [
+        38.0639,
+        36.3902
+       ],
+       [
+        37.6943,
+        32.1684
+       ],
+       [
+        37.0998,
+        31.1407
+       ],
+       [
+        35.404,
+        30.2177
+       ],
+       [
+        34.3849,
+        29.9854
+       ],
+       [
+        33.8629,
+        30.1446
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ],
+       [
+        28.8379,
+        29.9675
+       ]
+      ],
+      [
+       [
+        28.976,
+        39.7889
+       ],
+       [
+        27.8447,
+        40.1416
+       ],
+       [
+        27.3553,
+        41.0006
+       ],
+       [
+        27.8146,
+        41.8711
+       ],
+       [
+        28.976,
+        42.2351
+       ],
+       [
+        30.1374,
+        41.8711
+       ],
+       [
+        30.5967,
+        41.0006
+       ],
+       [
+        30.1073,
+        40.1416
+       ]
+      ]
+     ],
+     "intensity": 0.75
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        35.2161,
+        33.1898
+       ],
+       [
+        35.9403,
+        33.3507
+       ],
+       [
+        36.6475,
+        33.144
+       ],
+       [
+        37.154,
+        32.4365
+       ],
+       [
+        37.0456,
+        31.8168
+       ],
+       [
+        36.5533,
+        31.3513
+       ],
+       [
+        34.9087,
+        30.5052
+       ],
+       [
+        33.9503,
+        30.5253
+       ],
+       [
+        33.282,
+        31.1191
+       ],
+       [
+        33.2954,
+        31.9449
+       ],
+       [
+        33.7741,
+        32.4228
+       ]
+      ]
+     ],
+     "intensity": 0.85
+    }
+   }
+  },
+  {
+   "id": "himyar",
+   "title": "Southern Arabia",
+   "time": "543",
+   "narrative": "The plague also touched the Arabian peninsula. A Sabaic inscription of 543 tells how Abraha, the Ethiopian ruler of Himyar, repaired the Ma'rib dam after sickness and death had struck the local community, and the plague may be documented there. The dam text does not name the disease, so Ma'rib is a probable rather than certain outbreak. Aksum is also recorded as hit, in the Chronicle of Seert.",
+   "date": {
+    "year": 543
+   },
+   "camera": {
+    "center": [
+     43.0,
+     17.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Himyarite Kingdom",
+     "wikidata": "Q289577",
+     "role": "Abraha repaired the Ma'rib dam"
+    },
+    {
+     "name": "Kingdom of Aksum",
+     "wikidata": "Q139377",
+     "role": "also struck"
+    }
+   ],
+   "features": {
+    "o-marib": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-antioch": {
+     "state": "recovered"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        38.7173,
+        12.9053
+       ],
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ],
+       [
+        39.6058,
+        13.262
+       ]
+      ],
+      [
+       [
+        45.323,
+        14.2349
+       ],
+       [
+        44.4294,
+        14.5914
+       ],
+       [
+        44.054,
+        15.4544
+       ],
+       [
+        44.4219,
+        16.321
+       ],
+       [
+        45.323,
+        16.6811
+       ],
+       [
+        46.2241,
+        16.321
+       ],
+       [
+        46.592,
+        15.4544
+       ],
+       [
+        46.2166,
+        14.5914
+       ]
+      ],
+      [
+       [
+        28.1282,
+        30.9646
+       ],
+       [
+        28.2672,
+        31.8439
+       ],
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        32.9762,
+        32.5172
+       ],
+       [
+        34.5025,
+        36.9235
+       ],
+       [
+        35.27,
+        37.5481
+       ],
+       [
+        36.3495,
+        37.7276
+       ],
+       [
+        37.6354,
+        37.1938
+       ],
+       [
+        38.0639,
+        36.3902
+       ],
+       [
+        37.6943,
+        32.1684
+       ],
+       [
+        37.0998,
+        31.1407
+       ],
+       [
+        35.404,
+        30.2177
+       ],
+       [
+        34.3849,
+        29.9854
+       ],
+       [
+        33.8629,
+        30.1446
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ],
+       [
+        28.8379,
+        29.9675
+       ]
+      ],
+      [
+       [
+        27.8447,
+        40.1416
+       ],
+       [
+        27.3553,
+        41.0006
+       ],
+       [
+        27.8146,
+        41.8711
+       ],
+       [
+        28.976,
+        42.2351
+       ],
+       [
+        30.1374,
+        41.8711
+       ],
+       [
+        30.5967,
+        41.0006
+       ],
+       [
+        30.1073,
+        40.1416
+       ],
+       [
+        28.976,
+        39.7889
+       ]
+      ]
+     ],
+     "intensity": 0.6
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        46.2187,
+        15.4562
+       ],
+       [
+        45.9546,
+        14.8466
+       ],
+       [
+        45.323,
+        14.5947
+       ],
+       [
+        44.6914,
+        14.8466
+       ],
+       [
+        44.4273,
+        15.4562
+       ],
+       [
+        44.6877,
+        16.0676
+       ],
+       [
+        45.323,
+        16.3213
+       ],
+       [
+        45.9583,
+        16.0676
+       ]
+      ]
+     ],
+     "intensity": 0.7
+    }
+   }
+  },
+  {
+   "id": "persia",
+   "title": "The Sasanian Empire",
+   "time": "543",
+   "narrative": "The Sasanian Empire, Rome's rival, was also devastated, though its outbreak seems to have come later than the Roman one, in spite of Persia's closer trade with Central Asia and India. That sequence is one of the arguments for an African, not Asian, entry into the Mediterranean. The sources used here give no dates for individual Persian cities, so Ctesiphon is placed schematically; Khosrow I was shah.",
+   "date": {
+    "year": 543
+   },
+   "camera": {
+    "center": [
+     42.0,
+     34.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Sasanian Empire",
+     "wikidata": "Q83891",
+     "role": "struck later than Rome",
+     "show": true
+    },
+    {
+     "name": "Khosrow I",
+     "wikidata": "Q207381",
+     "role": "shah"
+    },
+    {
+     "name": "Ctesiphon",
+     "wikidata": "Q192541",
+     "role": "outbreak"
+    }
+   ],
+   "features": {
+    "r-persia": {
+     "active": true,
+     "line": [
+      [
+       36.1817,
+       36.2047
+      ],
+      [
+       36.5461,
+       36.166
+      ],
+      [
+       36.9102,
+       36.1261
+      ],
+      [
+       37.2738,
+       36.0852
+      ],
+      [
+       37.6371,
+       36.0431
+      ],
+      [
+       38.0,
+       36.0
+      ],
+      [
+       38.4028,
+       35.8627
+      ],
+      [
+       38.8042,
+       35.724
+      ],
+      [
+       39.2042,
+       35.584
+      ],
+      [
+       39.6028,
+       35.4426
+      ],
+      [
+       40.0,
+       35.3
+      ],
+      [
+       40.3609,
+       35.1603
+      ],
+      [
+       40.7205,
+       35.0195
+      ],
+      [
+       41.0789,
+       34.8777
+      ],
+      [
+       41.436,
+       34.7348
+      ],
+      [
+       41.7919,
+       34.5909
+      ],
+      [
+       42.1466,
+       34.446
+      ],
+      [
+       42.5,
+       34.3
+      ],
+      [
+       42.8509,
+       34.1014
+      ],
+      [
+       43.2001,
+       33.9018
+      ],
+      [
+       43.5477,
+       33.7012
+      ],
+      [
+       43.8937,
+       33.4996
+      ],
+      [
+       44.238,
+       33.2971
+      ],
+      [
+       44.5808,
+       33.0936
+      ]
+     ]
+    },
+    "o-ctesiphon": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-gaza": {
+     "state": "recovered"
+    },
+    "o-jerash": {
+     "state": "recovered"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        38.7173,
+        12.9053
+       ],
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ],
+       [
+        39.6058,
+        13.262
+       ]
+      ],
+      [
+       [
+        44.4294,
+        14.5914
+       ],
+       [
+        44.054,
+        15.4544
+       ],
+       [
+        44.4219,
+        16.321
+       ],
+       [
+        45.323,
+        16.6811
+       ],
+       [
+        46.2241,
+        16.321
+       ],
+       [
+        46.592,
+        15.4544
+       ],
+       [
+        46.2166,
+        14.5914
+       ],
+       [
+        45.323,
+        14.2349
+       ]
+      ],
+      [
+       [
+        28.2672,
+        31.8439
+       ],
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        32.9762,
+        32.5172
+       ],
+       [
+        34.5025,
+        36.9235
+       ],
+       [
+        35.27,
+        37.5481
+       ],
+       [
+        36.3495,
+        37.7276
+       ],
+       [
+        37.6354,
+        37.1938
+       ],
+       [
+        38.0639,
+        36.3902
+       ],
+       [
+        37.6943,
+        32.1684
+       ],
+       [
+        37.0998,
+        31.1407
+       ],
+       [
+        35.404,
+        30.2177
+       ],
+       [
+        34.3849,
+        29.9854
+       ],
+       [
+        33.8629,
+        30.1446
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ],
+       [
+        28.8379,
+        29.9675
+       ],
+       [
+        28.1282,
+        30.9646
+       ]
+      ],
+      [
+       [
+        44.5808,
+        31.8705
+       ],
+       [
+        43.5585,
+        32.2246
+       ],
+       [
+        43.121,
+        33.0851
+       ],
+       [
+        43.5382,
+        33.9541
+       ],
+       [
+        44.5808,
+        34.3167
+       ],
+       [
+        45.6234,
+        33.9541
+       ],
+       [
+        46.0406,
+        33.0851
+       ],
+       [
+        45.6031,
+        32.2246
+       ]
+      ],
+      [
+       [
+        27.8447,
+        40.1416
+       ],
+       [
+        27.3553,
+        41.0006
+       ],
+       [
+        27.8146,
+        41.8711
+       ],
+       [
+        28.976,
+        42.2351
+       ],
+       [
+        30.1374,
+        41.8711
+       ],
+       [
+        30.5967,
+        41.0006
+       ],
+       [
+        30.1073,
+        40.1416
+       ],
+       [
+        28.976,
+        39.7889
+       ]
+      ]
+     ],
+     "intensity": 0.6
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        45.6113,
+        33.0894
+       ],
+       [
+        45.3045,
+        32.481
+       ],
+       [
+        44.5808,
+        32.2303
+       ],
+       [
+        43.8571,
+        32.481
+       ],
+       [
+        43.5503,
+        33.0894
+       ],
+       [
+        43.847,
+        33.7019
+       ],
+       [
+        44.5808,
+        33.9569
+       ],
+       [
+        45.3146,
+        33.7019
+       ]
+      ]
+     ],
+     "intensity": 0.7
+    }
+   }
+  },
+  {
+   "id": "west",
+   "title": "Africa and Italy",
+   "time": "543",
+   "narrative": "By 543 the plague had spread to every corner of Justinian's empire and, with the Mediterranean sea-lanes, reached the western provinces. The war of reconquest was at its height, and the Ostrogoths, who held Italy and had been struggling, were given a new lease of life. The Byzantines, who had nearly retaken Italy and the western coast, were weakened at a critical moment. Carthage and Rome are marked conjecturally.",
+   "positions": {
+    "west-ship": {
+     "at": [
+      10.5,
+      37.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "west-ship",
+     "type": "spread",
+     "path": [
+      [
+       26.4,
+       40.2
+      ],
+      [
+       24.0,
+       37.2
+      ],
+      [
+       18.0,
+       36.8
+      ],
+      [
+       11.0,
+       37.1
+      ],
+      [
+       10.5,
+       37.2
+      ]
+     ],
+     "label": "conjectural sea route",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 543
+   },
+   "camera": {
+    "center": [
+     14.0,
+     38.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Carthage",
+     "wikidata": "Q6343",
+     "role": "outbreak"
+    },
+    {
+     "name": "Rome",
+     "wikidata": "Q220",
+     "role": "outbreak"
+    },
+    {
+     "name": "Ostrogothic Kingdom",
+     "wikidata": "Q583038",
+     "role": "revived by the plague",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-west": {
+     "active": true,
+     "line": [
+      [
+       28.976,
+       41.012
+      ],
+      [
+       28.2357,
+       40.8084
+      ],
+      [
+       27.5,
+       40.6
+      ],
+      [
+       26.9484,
+       40.4013
+      ],
+      [
+       26.4,
+       40.2
+      ],
+      [
+       25.9977,
+       39.8007
+      ],
+      [
+       25.6,
+       39.4
+      ],
+      [
+       25.0558,
+       38.6691
+      ],
+      [
+       24.5226,
+       37.9357
+      ],
+      [
+       24.0,
+       37.2
+      ]
+     ]
+    },
+    "o-carthage": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-rome": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-marib": {
+     "state": "recovered"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ],
+       [
+        39.6058,
+        13.262
+       ],
+       [
+        38.7173,
+        12.9053
+       ]
+      ],
+      [
+       [
+        44.4294,
+        14.5914
+       ],
+       [
+        44.054,
+        15.4544
+       ],
+       [
+        44.4219,
+        16.321
+       ],
+       [
+        45.323,
+        16.6811
+       ],
+       [
+        46.2241,
+        16.321
+       ],
+       [
+        46.592,
+        15.4544
+       ],
+       [
+        46.2166,
+        14.5914
+       ],
+       [
+        45.323,
+        14.2349
+       ]
+      ],
+      [
+       [
+        28.2672,
+        31.8439
+       ],
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        32.9762,
+        32.5172
+       ],
+       [
+        34.5025,
+        36.9235
+       ],
+       [
+        35.27,
+        37.5481
+       ],
+       [
+        36.3495,
+        37.7276
+       ],
+       [
+        37.6354,
+        37.1938
+       ],
+       [
+        38.0639,
+        36.3902
+       ],
+       [
+        37.6943,
+        32.1684
+       ],
+       [
+        37.0998,
+        31.1407
+       ],
+       [
+        35.404,
+        30.2177
+       ],
+       [
+        34.3849,
+        29.9854
+       ],
+       [
+        33.8629,
+        30.1446
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ],
+       [
+        28.8379,
+        29.9675
+       ],
+       [
+        28.1282,
+        30.9646
+       ]
+      ],
+      [
+       [
+        43.5585,
+        32.2246
+       ],
+       [
+        43.121,
+        33.0851
+       ],
+       [
+        43.5382,
+        33.9541
+       ],
+       [
+        44.5808,
+        34.3167
+       ],
+       [
+        45.6234,
+        33.9541
+       ],
+       [
+        46.0406,
+        33.0851
+       ],
+       [
+        45.6031,
+        32.2246
+       ],
+       [
+        44.5808,
+        31.8705
+       ]
+      ],
+      [
+       [
+        9.2547,
+        35.983
+       ],
+       [
+        8.7951,
+        36.8428
+       ],
+       [
+        9.2303,
+        37.7125
+       ],
+       [
+        10.3235,
+        38.0757
+       ],
+       [
+        11.4167,
+        37.7125
+       ],
+       [
+        11.8519,
+        36.8428
+       ],
+       [
+        11.3923,
+        35.983
+       ],
+       [
+        10.3235,
+        35.6295
+       ]
+      ],
+      [
+       [
+        27.8447,
+        40.1416
+       ],
+       [
+        27.3553,
+        41.0006
+       ],
+       [
+        27.8146,
+        41.8711
+       ],
+       [
+        28.976,
+        42.2351
+       ],
+       [
+        30.1374,
+        41.8711
+       ],
+       [
+        30.5967,
+        41.0006
+       ],
+       [
+        30.1073,
+        40.1416
+       ],
+       [
+        28.976,
+        39.7889
+       ]
+      ],
+      [
+       [
+        11.3365,
+        41.0225
+       ],
+       [
+        10.8399,
+        41.8814
+       ],
+       [
+        11.305,
+        42.752
+       ],
+       [
+        12.4828,
+        43.1162
+       ],
+       [
+        13.6606,
+        42.752
+       ],
+       [
+        14.1257,
+        41.8814
+       ],
+       [
+        13.6291,
+        41.0225
+       ],
+       [
+        12.4828,
+        40.67
+       ]
+      ]
+     ],
+     "intensity": 0.7
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        11.0804,
+        36.2397
+       ],
+       [
+        10.3235,
+        35.9893
+       ],
+       [
+        9.5666,
+        36.2397
+       ],
+       [
+        9.2446,
+        36.8477
+       ],
+       [
+        9.5544,
+        37.4606
+       ],
+       [
+        10.3235,
+        37.7159
+       ],
+       [
+        11.0926,
+        37.4606
+       ],
+       [
+        11.4024,
+        36.8477
+       ]
+      ],
+      [
+       [
+        13.2951,
+        41.2797
+       ],
+       [
+        12.4828,
+        41.0298
+       ],
+       [
+        11.6705,
+        41.2797
+       ],
+       [
+        11.3231,
+        41.8873
+       ],
+       [
+        11.6548,
+        42.5006
+       ],
+       [
+        12.4828,
+        42.7564
+       ],
+       [
+        13.3108,
+        42.5006
+       ],
+       [
+        13.6425,
+        41.8873
+       ]
+      ]
+     ],
+     "intensity": 0.7999999999999999
+    }
+   }
+  },
+  {
+   "id": "gaul",
+   "title": "Gaul and southern Germany",
+   "time": "547-549",
+   "narrative": "Gregory of Tours records that Arles and the country around it were struck in the late 540s, and the Franks suffered a number of further epidemics after that. Plague victims have also been found in German graves, and from their genomes scientists traced the Justinianic strain to the Tian Shan. The Provence outbreak probably came by sea from the east; the place for Germany is only the broad region of the sampled skeletons.",
+   "positions": {
+    "west-ship": {
+     "state": "hidden",
+     "at": [
+      4.9,
+      43.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "west-ship",
+     "type": "spread",
+     "path": [
+      [
+       10.5,
+       37.2
+      ],
+      [
+       9.0,
+       38.3
+      ],
+      [
+       7.8,
+       40.5
+      ],
+      [
+       7.8,
+       42.5
+      ],
+      [
+       5.5,
+       43.0
+      ],
+      [
+       4.9,
+       43.4
+      ]
+     ],
+     "label": "conjectural",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 547,
+    "end": {
+     "year": 549
+    }
+   },
+   "camera": {
+    "center": [
+     6.0,
+     46.0
+    ],
+    "zoom": 4.5
+   },
+   "entities": [
+    {
+     "name": "Arles",
+     "wikidata": "Q48292",
+     "role": "outbreak"
+    },
+    {
+     "name": "Gregory of Tours",
+     "wikidata": "Q67841",
+     "role": "chronicler of the Frankish epidemics"
+    },
+    {
+     "name": "Francia",
+     "wikidata": "Q146246",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-west": {
+     "line": [
+      [
+       28.976,
+       41.012
+      ],
+      [
+       28.2357,
+       40.8084
+      ],
+      [
+       27.5,
+       40.6
+      ],
+      [
+       26.9484,
+       40.4013
+      ],
+      [
+       26.4,
+       40.2
+      ],
+      [
+       25.9977,
+       39.8007
+      ],
+      [
+       25.6,
+       39.4
+      ],
+      [
+       25.0558,
+       38.6691
+      ],
+      [
+       24.5226,
+       37.9357
+      ],
+      [
+       24.0,
+       37.2
+      ],
+      [
+       23.6618,
+       36.6343
+      ],
+      [
+       23.3285,
+       36.0676
+      ],
+      [
+       23.0,
+       35.5
+      ],
+      [
+       22.0134,
+       35.7765
+      ],
+      [
+       21.02,
+       36.0449
+      ],
+      [
+       20.0199,
+       36.305
+      ],
+      [
+       19.0132,
+       36.5568
+      ],
+      [
+       18.0,
+       36.8
+      ],
+      [
+       17.0069,
+       36.9209
+      ],
+      [
+       16.0108,
+       37.0335
+      ],
+      [
+       15.0119,
+       37.1378
+      ],
+      [
+       14.0103,
+       37.2337
+      ],
+      [
+       13.0063,
+       37.3211
+      ],
+      [
+       12.0,
+       37.4
+      ],
+      [
+       11.0,
+       37.1
+      ],
+      [
+       10.3235,
+       36.8526
+      ],
+      [
+       9.6682,
+       37.5781
+      ],
+      [
+       9.0,
+       38.3
+      ],
+      [
+       8.6083,
+       39.0347
+      ],
+      [
+       8.2085,
+       39.768
+      ],
+      [
+       7.8,
+       40.5
+      ],
+      [
+       7.8,
+       41.1667
+      ],
+      [
+       7.8,
+       41.8333
+      ],
+      [
+       7.8,
+       42.5
+      ],
+      [
+       6.6546,
+       42.7558
+      ],
+      [
+       5.5,
+       43.0
+      ],
+      [
+       4.63,
+       43.55
+      ]
+     ]
+    },
+    "o-arles": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-bavaria": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-ctesiphon": {
+     "state": "recovered"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ],
+       [
+        39.6058,
+        13.262
+       ],
+       [
+        38.7173,
+        12.9053
+       ]
+      ],
+      [
+       [
+        44.4294,
+        14.5914
+       ],
+       [
+        44.054,
+        15.4544
+       ],
+       [
+        44.4219,
+        16.321
+       ],
+       [
+        45.323,
+        16.6811
+       ],
+       [
+        46.2241,
+        16.321
+       ],
+       [
+        46.592,
+        15.4544
+       ],
+       [
+        46.2166,
+        14.5914
+       ],
+       [
+        45.323,
+        14.2349
+       ]
+      ],
+      [
+       [
+        28.2672,
+        31.8439
+       ],
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        32.9762,
+        32.5172
+       ],
+       [
+        34.5025,
+        36.9235
+       ],
+       [
+        35.27,
+        37.5481
+       ],
+       [
+        36.3495,
+        37.7276
+       ],
+       [
+        37.6354,
+        37.1938
+       ],
+       [
+        38.0639,
+        36.3902
+       ],
+       [
+        37.6943,
+        32.1684
+       ],
+       [
+        37.0998,
+        31.1407
+       ],
+       [
+        35.404,
+        30.2177
+       ],
+       [
+        34.3849,
+        29.9854
+       ],
+       [
+        33.8629,
+        30.1446
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ],
+       [
+        28.8379,
+        29.9675
+       ],
+       [
+        28.1282,
+        30.9646
+       ]
+      ],
+      [
+       [
+        43.121,
+        33.0851
+       ],
+       [
+        43.5382,
+        33.9541
+       ],
+       [
+        44.5808,
+        34.3167
+       ],
+       [
+        45.6234,
+        33.9541
+       ],
+       [
+        46.0406,
+        33.0851
+       ],
+       [
+        45.6031,
+        32.2246
+       ],
+       [
+        44.5808,
+        31.8705
+       ],
+       [
+        43.5585,
+        32.2246
+       ]
+      ],
+      [
+       [
+        9.2547,
+        35.983
+       ],
+       [
+        8.7951,
+        36.8428
+       ],
+       [
+        9.2303,
+        37.7125
+       ],
+       [
+        10.3235,
+        38.0757
+       ],
+       [
+        11.4167,
+        37.7125
+       ],
+       [
+        11.8519,
+        36.8428
+       ],
+       [
+        11.3923,
+        35.983
+       ],
+       [
+        10.3235,
+        35.6295
+       ]
+      ],
+      [
+       [
+        27.8447,
+        40.1416
+       ],
+       [
+        27.3553,
+        41.0006
+       ],
+       [
+        27.8146,
+        41.8711
+       ],
+       [
+        28.976,
+        42.2351
+       ],
+       [
+        30.1374,
+        41.8711
+       ],
+       [
+        30.5967,
+        41.0006
+       ],
+       [
+        30.1073,
+        40.1416
+       ],
+       [
+        28.976,
+        39.7889
+       ]
+      ],
+      [
+       [
+        11.3365,
+        41.0225
+       ],
+       [
+        10.8399,
+        41.8814
+       ],
+       [
+        11.305,
+        42.752
+       ],
+       [
+        12.4828,
+        43.1162
+       ],
+       [
+        13.6606,
+        42.752
+       ],
+       [
+        14.1257,
+        41.8814
+       ],
+       [
+        13.6291,
+        41.0225
+       ],
+       [
+        12.4828,
+        40.67
+       ]
+      ],
+      [
+       [
+        2.9377,
+        43.6644
+       ],
+       [
+        3.4153,
+        44.5354
+       ],
+       [
+        4.6286,
+        44.9
+       ],
+       [
+        5.8419,
+        44.5354
+       ],
+       [
+        6.3195,
+        43.6644
+       ],
+       [
+        5.8074,
+        42.8059
+       ],
+       [
+        4.6286,
+        42.4538
+       ],
+       [
+        3.4498,
+        42.8059
+       ]
+      ],
+      [
+       [
+        9.743,
+        48.1225
+       ],
+       [
+        10.2573,
+        48.9945
+       ],
+       [
+        11.5754,
+        49.3602
+       ],
+       [
+        12.8935,
+        48.9945
+       ],
+       [
+        13.4078,
+        48.1225
+       ],
+       [
+        12.8498,
+        47.2651
+       ],
+       [
+        11.5754,
+        46.914
+       ],
+       [
+        10.301,
+        47.2651
+       ]
+      ]
+     ],
+     "intensity": 0.55
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        5.4642,
+        43.0634
+       ],
+       [
+        4.6286,
+        42.8136
+       ],
+       [
+        3.793,
+        43.0634
+       ],
+       [
+        3.435,
+        43.6707
+       ],
+       [
+        3.7758,
+        44.2842
+       ],
+       [
+        4.6286,
+        44.5402
+       ],
+       [
+        5.4814,
+        44.2842
+       ],
+       [
+        5.8222,
+        43.6707
+       ]
+      ],
+      [
+       [
+        12.4794,
+        47.523
+       ],
+       [
+        11.5754,
+        47.2738
+       ],
+       [
+        10.6714,
+        47.523
+       ],
+       [
+        10.2818,
+        48.1298
+       ],
+       [
+        10.6496,
+        48.7439
+       ],
+       [
+        11.5754,
+        49.0004
+       ],
+       [
+        12.5012,
+        48.7439
+       ],
+       [
+        12.869,
+        48.1298
+       ]
+      ]
+     ],
+     "intensity": 0.65
+    }
+   }
+  },
+  {
+   "id": "britain",
+   "title": "Britain, 547",
+   "time": "547",
+   "narrative": "The plague reached Britain. Victims buried at the early Anglo-Saxon cemetery of Edix Hill, near Cambridge, show it, and Welsh tradition remembers the Yellow Plague of Rhos, which killed King Maelgwn of Gwynedd, who is said to have died in 547. The Welsh accounts are late and the cemetery is undated within the period, so both places are a reconstruction of where the disease touched down.",
+   "date": {
+    "year": 547
+   },
+   "camera": {
+    "center": [
+     -2.5,
+     52.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Maelgwn Gwynedd",
+     "wikidata": "Q886399",
+     "role": "king, died of the Yellow Plague"
+    }
+   ],
+   "features": {
+    "o-edix": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-rhos": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-carthage": {
+     "state": "recovered"
+    },
+    "o-rome": {
+     "state": "recovered"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        9.2547,
+        35.983
+       ],
+       [
+        8.7951,
+        36.8428
+       ],
+       [
+        9.2303,
+        37.7125
+       ],
+       [
+        10.3235,
+        38.0757
+       ],
+       [
+        11.4167,
+        37.7125
+       ],
+       [
+        11.8519,
+        36.8428
+       ],
+       [
+        11.3923,
+        35.983
+       ],
+       [
+        10.3235,
+        35.6295
+       ]
+      ],
+      [
+       [
+        10.8399,
+        41.8814
+       ],
+       [
+        11.305,
+        42.752
+       ],
+       [
+        12.4828,
+        43.1162
+       ],
+       [
+        13.6606,
+        42.752
+       ],
+       [
+        14.1257,
+        41.8814
+       ],
+       [
+        13.6291,
+        41.0225
+       ],
+       [
+        12.4828,
+        40.67
+       ],
+       [
+        11.3365,
+        41.0225
+       ]
+      ],
+      [
+       [
+        2.9377,
+        43.6644
+       ],
+       [
+        3.4153,
+        44.5354
+       ],
+       [
+        4.6286,
+        44.9
+       ],
+       [
+        5.8419,
+        44.5354
+       ],
+       [
+        6.3195,
+        43.6644
+       ],
+       [
+        5.8074,
+        42.8059
+       ],
+       [
+        4.6286,
+        42.4538
+       ],
+       [
+        3.4498,
+        42.8059
+       ]
+      ],
+      [
+       [
+        10.301,
+        47.2651
+       ],
+       [
+        9.743,
+        48.1225
+       ],
+       [
+        10.2573,
+        48.9945
+       ],
+       [
+        11.5754,
+        49.3602
+       ],
+       [
+        12.8935,
+        48.9945
+       ],
+       [
+        13.4078,
+        48.1225
+       ],
+       [
+        12.8498,
+        47.2651
+       ],
+       [
+        11.5754,
+        46.914
+       ]
+      ],
+      [
+       [
+        -1.9547,
+        52.1109
+       ],
+       [
+        -1.3995,
+        52.984
+       ],
+       [
+        0.0371,
+        53.3508
+       ],
+       [
+        1.4737,
+        52.984
+       ],
+       [
+        2.0289,
+        52.1109
+       ],
+       [
+        1.419,
+        51.2547
+       ],
+       [
+        0.0371,
+        50.9046
+       ],
+       [
+        -1.3448,
+        51.2547
+       ]
+      ],
+      [
+       [
+        -5.875,
+        53.2625
+       ],
+       [
+        -5.3062,
+        54.1359
+       ],
+       [
+        -3.83,
+        54.5031
+       ],
+       [
+        -2.3538,
+        54.1359
+       ],
+       [
+        -1.785,
+        53.2625
+       ],
+       [
+        -2.4123,
+        52.4066
+       ],
+       [
+        -3.83,
+        52.0569
+       ],
+       [
+        -5.2477,
+        52.4066
+       ]
+      ],
+      [
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ],
+       [
+        39.6058,
+        13.262
+       ],
+       [
+        38.7173,
+        12.9053
+       ]
+      ],
+      [
+       [
+        44.054,
+        15.4544
+       ],
+       [
+        44.4219,
+        16.321
+       ],
+       [
+        45.323,
+        16.6811
+       ],
+       [
+        46.2241,
+        16.321
+       ],
+       [
+        46.592,
+        15.4544
+       ],
+       [
+        46.2166,
+        14.5914
+       ],
+       [
+        45.323,
+        14.2349
+       ],
+       [
+        44.4294,
+        14.5914
+       ]
+      ],
+      [
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        32.9762,
+        32.5172
+       ],
+       [
+        34.5025,
+        36.9235
+       ],
+       [
+        35.27,
+        37.5481
+       ],
+       [
+        36.3495,
+        37.7276
+       ],
+       [
+        37.6354,
+        37.1938
+       ],
+       [
+        38.0639,
+        36.3902
+       ],
+       [
+        37.6943,
+        32.1684
+       ],
+       [
+        37.0998,
+        31.1407
+       ],
+       [
+        35.404,
+        30.2177
+       ],
+       [
+        34.3849,
+        29.9854
+       ],
+       [
+        33.8629,
+        30.1446
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ],
+       [
+        28.8379,
+        29.9675
+       ],
+       [
+        28.1282,
+        30.9646
+       ],
+       [
+        28.2672,
+        31.8439
+       ]
+      ],
+      [
+       [
+        43.5585,
+        32.2246
+       ],
+       [
+        43.121,
+        33.0851
+       ],
+       [
+        43.5382,
+        33.9541
+       ],
+       [
+        44.5808,
+        34.3167
+       ],
+       [
+        45.6234,
+        33.9541
+       ],
+       [
+        46.0406,
+        33.0851
+       ],
+       [
+        45.6031,
+        32.2246
+       ],
+       [
+        44.5808,
+        31.8705
+       ]
+      ],
+      [
+       [
+        27.3553,
+        41.0006
+       ],
+       [
+        27.8146,
+        41.8711
+       ],
+       [
+        28.976,
+        42.2351
+       ],
+       [
+        30.1374,
+        41.8711
+       ],
+       [
+        30.5967,
+        41.0006
+       ],
+       [
+        30.1073,
+        40.1416
+       ],
+       [
+        28.976,
+        39.7889
+       ],
+       [
+        27.8447,
+        40.1416
+       ]
+      ]
+     ],
+     "intensity": 0.5
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        1.0181,
+        51.5131
+       ],
+       [
+        0.0371,
+        51.2644
+       ],
+       [
+        -0.9439,
+        51.5131
+       ],
+       [
+        -1.369,
+        52.1193
+       ],
+       [
+        -0.9711,
+        52.7339
+       ],
+       [
+        0.0371,
+        52.991
+       ],
+       [
+        1.0453,
+        52.7339
+       ],
+       [
+        1.4432,
+        52.1193
+       ]
+      ],
+      [
+       [
+        -2.8234,
+        52.6652
+       ],
+       [
+        -3.83,
+        52.4167
+       ],
+       [
+        -4.8366,
+        52.6652
+       ],
+       [
+        -5.2738,
+        53.2713
+       ],
+       [
+        -4.8658,
+        53.886
+       ],
+       [
+        -3.83,
+        54.1433
+       ],
+       [
+        -2.7942,
+        53.886
+       ],
+       [
+        -2.3862,
+        53.2713
+       ]
+      ]
+     ],
+     "intensity": 0.6
+    }
+   }
+  },
+  {
+   "id": "wane",
+   "title": "549 and after",
+   "time": "549",
+   "narrative": "The sources end the first great outbreak in 549, with the plague lingering in northern Europe and Arabia. The pandemic was not over: it returned several times in Evagrius' lifetime, and the first plague pandemic is counted at fifteen to eighteen waves, running to about 750. Estimates of the total dead range from 15 to 100 million over two centuries, and revisionists argue that the destruction was exaggerated.",
+   "date": {
+    "year": 549
+   },
+   "camera": {
+    "center": [
+     15.0,
+     42.0
+    ],
+    "zoom": 3.2
+   },
+   "entities": [
+    {
+     "name": "First plague pandemic",
+     "wikidata": "Q96377989",
+     "role": "the long series of waves"
+    }
+   ],
+   "features": {
+    "o-arles": {
+     "state": "recovered"
+    },
+    "o-bavaria": {
+     "state": "recovered"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        9.2547,
+        35.983
+       ],
+       [
+        8.7951,
+        36.8428
+       ],
+       [
+        9.2303,
+        37.7125
+       ],
+       [
+        10.3235,
+        38.0757
+       ],
+       [
+        11.4167,
+        37.7125
+       ],
+       [
+        11.8519,
+        36.8428
+       ],
+       [
+        11.3923,
+        35.983
+       ],
+       [
+        10.3235,
+        35.6295
+       ]
+      ],
+      [
+       [
+        10.8399,
+        41.8814
+       ],
+       [
+        11.305,
+        42.752
+       ],
+       [
+        12.4828,
+        43.1162
+       ],
+       [
+        13.6606,
+        42.752
+       ],
+       [
+        14.1257,
+        41.8814
+       ],
+       [
+        13.6291,
+        41.0225
+       ],
+       [
+        12.4828,
+        40.67
+       ],
+       [
+        11.3365,
+        41.0225
+       ]
+      ],
+      [
+       [
+        2.9377,
+        43.6644
+       ],
+       [
+        3.4153,
+        44.5354
+       ],
+       [
+        4.6286,
+        44.9
+       ],
+       [
+        5.8419,
+        44.5354
+       ],
+       [
+        6.3195,
+        43.6644
+       ],
+       [
+        5.8074,
+        42.8059
+       ],
+       [
+        4.6286,
+        42.4538
+       ],
+       [
+        3.4498,
+        42.8059
+       ]
+      ],
+      [
+       [
+        10.301,
+        47.2651
+       ],
+       [
+        9.743,
+        48.1225
+       ],
+       [
+        10.2573,
+        48.9945
+       ],
+       [
+        11.5754,
+        49.3602
+       ],
+       [
+        12.8935,
+        48.9945
+       ],
+       [
+        13.4078,
+        48.1225
+       ],
+       [
+        12.8498,
+        47.2651
+       ],
+       [
+        11.5754,
+        46.914
+       ]
+      ],
+      [
+       [
+        -1.9547,
+        52.1109
+       ],
+       [
+        -1.3995,
+        52.984
+       ],
+       [
+        0.0371,
+        53.3508
+       ],
+       [
+        1.4737,
+        52.984
+       ],
+       [
+        2.0289,
+        52.1109
+       ],
+       [
+        1.419,
+        51.2547
+       ],
+       [
+        0.0371,
+        50.9046
+       ],
+       [
+        -1.3448,
+        51.2547
+       ]
+      ],
+      [
+       [
+        -5.875,
+        53.2625
+       ],
+       [
+        -5.3062,
+        54.1359
+       ],
+       [
+        -3.83,
+        54.5031
+       ],
+       [
+        -2.3538,
+        54.1359
+       ],
+       [
+        -1.785,
+        53.2625
+       ],
+       [
+        -2.4123,
+        52.4066
+       ],
+       [
+        -3.83,
+        52.0569
+       ],
+       [
+        -5.2477,
+        52.4066
+       ]
+      ],
+      [
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ],
+       [
+        39.6058,
+        13.262
+       ],
+       [
+        38.7173,
+        12.9053
+       ]
+      ],
+      [
+       [
+        44.054,
+        15.4544
+       ],
+       [
+        44.4219,
+        16.321
+       ],
+       [
+        45.323,
+        16.6811
+       ],
+       [
+        46.2241,
+        16.321
+       ],
+       [
+        46.592,
+        15.4544
+       ],
+       [
+        46.2166,
+        14.5914
+       ],
+       [
+        45.323,
+        14.2349
+       ],
+       [
+        44.4294,
+        14.5914
+       ]
+      ],
+      [
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        32.9762,
+        32.5172
+       ],
+       [
+        34.5025,
+        36.9235
+       ],
+       [
+        35.27,
+        37.5481
+       ],
+       [
+        36.3495,
+        37.7276
+       ],
+       [
+        37.6354,
+        37.1938
+       ],
+       [
+        38.0639,
+        36.3902
+       ],
+       [
+        37.6943,
+        32.1684
+       ],
+       [
+        37.0998,
+        31.1407
+       ],
+       [
+        35.404,
+        30.2177
+       ],
+       [
+        34.3849,
+        29.9854
+       ],
+       [
+        33.8629,
+        30.1446
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ],
+       [
+        28.8379,
+        29.9675
+       ],
+       [
+        28.1282,
+        30.9646
+       ],
+       [
+        28.2672,
+        31.8439
+       ]
+      ],
+      [
+       [
+        43.5585,
+        32.2246
+       ],
+       [
+        43.121,
+        33.0851
+       ],
+       [
+        43.5382,
+        33.9541
+       ],
+       [
+        44.5808,
+        34.3167
+       ],
+       [
+        45.6234,
+        33.9541
+       ],
+       [
+        46.0406,
+        33.0851
+       ],
+       [
+        45.6031,
+        32.2246
+       ],
+       [
+        44.5808,
+        31.8705
+       ]
+      ],
+      [
+       [
+        27.3553,
+        41.0006
+       ],
+       [
+        27.8146,
+        41.8711
+       ],
+       [
+        28.976,
+        42.2351
+       ],
+       [
+        30.1374,
+        41.8711
+       ],
+       [
+        30.5967,
+        41.0006
+       ],
+       [
+        30.1073,
+        40.1416
+       ],
+       [
+        28.976,
+        39.7889
+       ],
+       [
+        27.8447,
+        40.1416
+       ]
+      ]
+     ],
+     "intensity": 0.35
+    },
+    "raging": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "recurrences",
+   "title": "The plague returns to Gaul",
+   "time": "571-590",
+   "narrative": "Gregory of Tours tells of epidemics in the Frankish kingdom: in 571 the Auvergne, Dijon, Bourges, Chalon-sur-Saone and Lyon, Narbonne in 582, Albi in 584, Marseille in 588, and in 590 Viviers and Avignon. He blames a ship from Spain for Marseille, and describes the swellings as snakebite-like wounds. In 590 the plague also broke out in Rome under Pope Pelagius II. The 571-590 Frankish places are all marked on the map at once.",
+   "date": {
+    "year": 571,
+    "end": {
+     "year": 590
+    }
+   },
+   "camera": {
+    "center": [
+     4.5,
+     45.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Gregory of Tours",
+     "wikidata": "Q67841",
+     "role": "source for each outbreak"
+    },
+    {
+     "name": "Marseille",
+     "wikidata": "Q23482",
+     "role": "ship from Spain, 588"
+    },
+    {
+     "name": "Francia",
+     "wikidata": "Q146246",
+     "show": true
+    }
+   ],
+   "features": {
+    "o-clermont": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-dijon": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-bourges": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-chalon": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-lyon": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-narbonne": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-albi": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-marseille": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-viviers": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-avignon": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-edix": {
+     "state": "recovered"
+    },
+    "o-rhos": {
+     "state": "recovered"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        9.2547,
+        35.983
+       ],
+       [
+        8.7951,
+        36.8428
+       ],
+       [
+        9.2303,
+        37.7125
+       ],
+       [
+        10.3235,
+        38.0757
+       ],
+       [
+        11.4167,
+        37.7125
+       ],
+       [
+        11.8519,
+        36.8428
+       ],
+       [
+        11.3923,
+        35.983
+       ],
+       [
+        10.3235,
+        35.6295
+       ]
+      ],
+      [
+       [
+        10.8399,
+        41.8814
+       ],
+       [
+        11.305,
+        42.752
+       ],
+       [
+        12.4828,
+        43.1162
+       ],
+       [
+        13.6606,
+        42.752
+       ],
+       [
+        14.1257,
+        41.8814
+       ],
+       [
+        13.6291,
+        41.0225
+       ],
+       [
+        12.4828,
+        40.67
+       ],
+       [
+        11.3365,
+        41.0225
+       ]
+      ],
+      [
+       [
+        0.8622,
+        48.2061
+       ],
+       [
+        1.6193,
+        48.5175
+       ],
+       [
+        5.7055,
+        48.7846
+       ],
+       [
+        6.5216,
+        48.4847
+       ],
+       [
+        7.2342,
+        47.6998
+       ],
+       [
+        7.3414,
+        42.7731
+       ],
+       [
+        6.9133,
+        42.2647
+       ],
+       [
+        5.8799,
+        41.8135
+       ],
+       [
+        3.1665,
+        41.6597
+       ],
+       [
+        1.6971,
+        41.9958
+       ],
+       [
+        0.1517,
+        43.4249
+       ],
+       [
+        0.2102,
+        47.4421
+       ]
+      ],
+      [
+       [
+        10.301,
+        47.2651
+       ],
+       [
+        9.743,
+        48.1225
+       ],
+       [
+        10.2573,
+        48.9945
+       ],
+       [
+        11.5754,
+        49.3602
+       ],
+       [
+        12.8935,
+        48.9945
+       ],
+       [
+        13.4078,
+        48.1225
+       ],
+       [
+        12.8498,
+        47.2651
+       ],
+       [
+        11.5754,
+        46.914
+       ]
+      ],
+      [
+       [
+        -1.9547,
+        52.1109
+       ],
+       [
+        -1.3995,
+        52.984
+       ],
+       [
+        0.0371,
+        53.3508
+       ],
+       [
+        1.4737,
+        52.984
+       ],
+       [
+        2.0289,
+        52.1109
+       ],
+       [
+        1.419,
+        51.2547
+       ],
+       [
+        0.0371,
+        50.9046
+       ],
+       [
+        -1.3448,
+        51.2547
+       ]
+      ],
+      [
+       [
+        -5.875,
+        53.2625
+       ],
+       [
+        -5.3062,
+        54.1359
+       ],
+       [
+        -3.83,
+        54.5031
+       ],
+       [
+        -2.3538,
+        54.1359
+       ],
+       [
+        -1.785,
+        53.2625
+       ],
+       [
+        -2.4123,
+        52.4066
+       ],
+       [
+        -3.83,
+        52.0569
+       ],
+       [
+        -5.2477,
+        52.4066
+       ]
+      ],
+      [
+       [
+        37.8288,
+        13.262
+       ],
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ],
+       [
+        39.6058,
+        13.262
+       ],
+       [
+        38.7173,
+        12.9053
+       ]
+      ],
+      [
+       [
+        44.054,
+        15.4544
+       ],
+       [
+        44.4219,
+        16.321
+       ],
+       [
+        45.323,
+        16.6811
+       ],
+       [
+        46.2241,
+        16.321
+       ],
+       [
+        46.592,
+        15.4544
+       ],
+       [
+        46.2166,
+        14.5914
+       ],
+       [
+        45.323,
+        14.2349
+       ],
+       [
+        44.4294,
+        14.5914
+       ]
+      ],
+      [
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        32.9762,
+        32.5172
+       ],
+       [
+        34.5025,
+        36.9235
+       ],
+       [
+        35.27,
+        37.5481
+       ],
+       [
+        36.3495,
+        37.7276
+       ],
+       [
+        37.6354,
+        37.1938
+       ],
+       [
+        38.0639,
+        36.3902
+       ],
+       [
+        37.6943,
+        32.1684
+       ],
+       [
+        37.0998,
+        31.1407
+       ],
+       [
+        35.404,
+        30.2177
+       ],
+       [
+        34.3849,
+        29.9854
+       ],
+       [
+        33.8629,
+        30.1446
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ],
+       [
+        28.8379,
+        29.9675
+       ],
+       [
+        28.1282,
+        30.9646
+       ],
+       [
+        28.2672,
+        31.8439
+       ]
+      ],
+      [
+       [
+        43.5585,
+        32.2246
+       ],
+       [
+        43.121,
+        33.0851
+       ],
+       [
+        43.5382,
+        33.9541
+       ],
+       [
+        44.5808,
+        34.3167
+       ],
+       [
+        45.6234,
+        33.9541
+       ],
+       [
+        46.0406,
+        33.0851
+       ],
+       [
+        45.6031,
+        32.2246
+       ],
+       [
+        44.5808,
+        31.8705
+       ]
+      ],
+      [
+       [
+        27.3553,
+        41.0006
+       ],
+       [
+        27.8146,
+        41.8711
+       ],
+       [
+        28.976,
+        42.2351
+       ],
+       [
+        30.1374,
+        41.8711
+       ],
+       [
+        30.5967,
+        41.0006
+       ],
+       [
+        30.1073,
+        40.1416
+       ],
+       [
+        28.976,
+        39.7889
+       ],
+       [
+        27.8447,
+        40.1416
+       ]
+      ]
+     ],
+     "intensity": 0.35
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        3.1197,
+        42.108
+       ],
+       [
+        2.0764,
+        42.3468
+       ],
+       [
+        0.7353,
+        43.5764
+       ],
+       [
+        0.857,
+        47.3402
+       ],
+       [
+        1.1142,
+        47.7201
+       ],
+       [
+        1.8532,
+        48.0956
+       ],
+       [
+        5.5063,
+        48.3547
+       ],
+       [
+        6.3046,
+        47.9854
+       ],
+       [
+        6.5861,
+        47.5928
+       ],
+       [
+        6.767,
+        42.9306
+       ],
+       [
+        6.4665,
+        42.5704
+       ],
+       [
+        5.7342,
+        42.25
+       ]
+      ]
+     ],
+     "intensity": 0.44999999999999996
+    }
+   }
+  },
+  {
+   "id": "664",
+   "title": "Britain and Ireland, 664",
+   "time": "664",
+   "narrative": "A plague in 664, recorded by Bede and coinciding with a solar eclipse, afflicted both Great Britain and Ireland and continued intermittently for several decades. It belongs to the same long pandemic, though the sources used here do not tie it to the Justinianic strain by name. The 664 plague falls long after the Justinianic waves that Evagrius lived through. The Irish and British points are schematic, and the shaded areas only mark where the sources place it.",
+   "date": {
+    "year": 664
+   },
+   "camera": {
+    "center": [
+     -3.5,
+     53.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "First plague pandemic",
+     "wikidata": "Q96377989",
+     "role": "a late wave"
+    }
+   ],
+   "features": {
+    "o-dublin": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        9.2547,
+        35.983
+       ],
+       [
+        8.7951,
+        36.8428
+       ],
+       [
+        9.2303,
+        37.7125
+       ],
+       [
+        10.3235,
+        38.0757
+       ],
+       [
+        11.4167,
+        37.7125
+       ],
+       [
+        11.8519,
+        36.8428
+       ],
+       [
+        11.3923,
+        35.983
+       ],
+       [
+        10.3235,
+        35.6295
+       ]
+      ],
+      [
+       [
+        10.8399,
+        41.8814
+       ],
+       [
+        11.305,
+        42.752
+       ],
+       [
+        12.4828,
+        43.1162
+       ],
+       [
+        13.6606,
+        42.752
+       ],
+       [
+        14.1257,
+        41.8814
+       ],
+       [
+        13.6291,
+        41.0225
+       ],
+       [
+        12.4828,
+        40.67
+       ],
+       [
+        11.3365,
+        41.0225
+       ]
+      ],
+      [
+       [
+        0.8622,
+        48.2061
+       ],
+       [
+        1.6193,
+        48.5175
+       ],
+       [
+        5.7055,
+        48.7846
+       ],
+       [
+        6.5216,
+        48.4847
+       ],
+       [
+        7.2342,
+        47.6998
+       ],
+       [
+        7.3414,
+        42.7731
+       ],
+       [
+        6.9133,
+        42.2647
+       ],
+       [
+        5.8799,
+        41.8135
+       ],
+       [
+        3.1665,
+        41.6597
+       ],
+       [
+        1.6971,
+        41.9958
+       ],
+       [
+        0.1517,
+        43.4249
+       ],
+       [
+        0.2102,
+        47.4421
+       ]
+      ],
+      [
+       [
+        10.301,
+        47.2651
+       ],
+       [
+        9.743,
+        48.1225
+       ],
+       [
+        10.2573,
+        48.9945
+       ],
+       [
+        11.5754,
+        49.3602
+       ],
+       [
+        12.8935,
+        48.9945
+       ],
+       [
+        13.4078,
+        48.1225
+       ],
+       [
+        12.8498,
+        47.2651
+       ],
+       [
+        11.5754,
+        46.914
+       ]
+      ],
+      [
+       [
+        -1.9547,
+        52.1109
+       ],
+       [
+        -1.3995,
+        52.984
+       ],
+       [
+        0.0371,
+        53.3508
+       ],
+       [
+        1.4737,
+        52.984
+       ],
+       [
+        2.0289,
+        52.1109
+       ],
+       [
+        1.419,
+        51.2547
+       ],
+       [
+        0.0371,
+        50.9046
+       ],
+       [
+        -1.3448,
+        51.2547
+       ]
+      ],
+      [
+       [
+        -3.83,
+        54.5031
+       ],
+       [
+        -2.3538,
+        54.1359
+       ],
+       [
+        -1.785,
+        53.2625
+       ],
+       [
+        -2.4123,
+        52.4066
+       ],
+       [
+        -3.83,
+        52.0569
+       ],
+       [
+        -5.1851,
+        52.3912
+       ],
+       [
+        -6.2606,
+        52.1263
+       ],
+       [
+        -7.6805,
+        52.476
+       ],
+       [
+        -8.309,
+        53.3319
+       ],
+       [
+        -7.7393,
+        54.2053
+       ],
+       [
+        -6.2606,
+        54.5725
+       ],
+       [
+        -4.9047,
+        54.2358
+       ]
+      ],
+      [
+       [
+        37.4561,
+        14.1251
+       ],
+       [
+        37.822,
+        14.9916
+       ],
+       [
+        38.7173,
+        15.3515
+       ],
+       [
+        39.6126,
+        14.9916
+       ],
+       [
+        39.9785,
+        14.1251
+       ],
+       [
+        39.6058,
+        13.262
+       ],
+       [
+        38.7173,
+        12.9053
+       ],
+       [
+        37.8288,
+        13.262
+       ]
+      ],
+      [
+       [
+        44.054,
+        15.4544
+       ],
+       [
+        44.4219,
+        16.321
+       ],
+       [
+        45.323,
+        16.6811
+       ],
+       [
+        46.2241,
+        16.321
+       ],
+       [
+        46.592,
+        15.4544
+       ],
+       [
+        46.2166,
+        14.5914
+       ],
+       [
+        45.323,
+        14.2349
+       ],
+       [
+        44.4294,
+        14.5914
+       ]
+      ],
+      [
+       [
+        28.9638,
+        32.5071
+       ],
+       [
+        29.9854,
+        32.7242
+       ],
+       [
+        32.7376,
+        32.5743
+       ],
+       [
+        32.9762,
+        32.5172
+       ],
+       [
+        34.5025,
+        36.9235
+       ],
+       [
+        35.27,
+        37.5481
+       ],
+       [
+        36.3495,
+        37.7276
+       ],
+       [
+        37.6354,
+        37.1938
+       ],
+       [
+        38.0639,
+        36.3902
+       ],
+       [
+        37.6943,
+        32.1684
+       ],
+       [
+        37.0998,
+        31.1407
+       ],
+       [
+        35.404,
+        30.2177
+       ],
+       [
+        34.3849,
+        29.9854
+       ],
+       [
+        33.8629,
+        30.1446
+       ],
+       [
+        33.4646,
+        29.7155
+       ],
+       [
+        32.4674,
+        29.5256
+       ],
+       [
+        29.8019,
+        29.6708
+       ],
+       [
+        28.8379,
+        29.9675
+       ],
+       [
+        28.1282,
+        30.9646
+       ],
+       [
+        28.2672,
+        31.8439
+       ]
+      ],
+      [
+       [
+        43.121,
+        33.0851
+       ],
+       [
+        43.5382,
+        33.9541
+       ],
+       [
+        44.5808,
+        34.3167
+       ],
+       [
+        45.6234,
+        33.9541
+       ],
+       [
+        46.0406,
+        33.0851
+       ],
+       [
+        45.6031,
+        32.2246
+       ],
+       [
+        44.5808,
+        31.8705
+       ],
+       [
+        43.5585,
+        32.2246
+       ]
+      ],
+      [
+       [
+        27.3553,
+        41.0006
+       ],
+       [
+        27.8146,
+        41.8711
+       ],
+       [
+        28.976,
+        42.2351
+       ],
+       [
+        30.1374,
+        41.8711
+       ],
+       [
+        30.5967,
+        41.0006
+       ],
+       [
+        30.1073,
+        40.1416
+       ],
+       [
+        28.976,
+        39.7889
+       ],
+       [
+        27.8447,
+        40.1416
+       ]
+      ]
+     ],
+     "intensity": 0.3
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        -4.8145,
+        53.3407
+       ],
+       [
+        -5.2524,
+        52.7346
+       ],
+       [
+        -6.2606,
+        52.4861
+       ],
+       [
+        -7.2688,
+        52.7346
+       ],
+       [
+        -7.7067,
+        53.3407
+       ],
+       [
+        -7.2981,
+        53.9554
+       ],
+       [
+        -6.2606,
+        54.2127
+       ],
+       [
+        -5.2231,
+        53.9554
+       ]
+      ]
+     ],
+     "intensity": 0.4
+    }
+   }
+  }
+ ]
+}

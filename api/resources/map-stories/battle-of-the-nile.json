@@ -1,0 +1,2509 @@
+{
+ "schema": 3,
+ "slug": "battle-of-the-nile",
+ "kind": "naval_battle",
+ "entity": {
+  "name": "Battle of the Nile",
+  "wikidata": "Q243979"
+ },
+ "title": "Battle of the Nile",
+ "date_label": "1-3 August 1798",
+ "year": 1798,
+ "intro": "In the summer of 1798 Napoleon Bonaparte landed an army in Egypt, and Rear-Admiral Horatio Nelson was\n        sent to hunt down the French fleet that had carried it. After weeks of searching he found Vice-Admiral\n        Brueys with thirteen ships of the line moored in a long line inside Aboukir Bay, east of Alexandria. Nelson\n        attacked at once, in the evening. His captains used a gap between the head of the line and the shoals, so that\n        the French van was caught between two fire lines on a side where its guns were not ready. By dawn Brueys was\n        dead, his flagship had blown up, and only two French ships of the line escaped.",
+ "outcome": "British victory: nine French ships of the line captured, two destroyed, two escaped; Britain gained command of the Mediterranean and Bonaparte's army was cut off in Egypt.",
+ "uncertainty": "The sources fix the line's head, its length and order, but not each ship's exact anchorage or\n        drift, so the positions of ships after the first broadsides are reconstructed from the narrative and marked as\n        approximate. The shoals are an approximate outline, as is the position of Culloden's grounding. Exact times\n        of surrenders vary between accounts, and casualty totals for France are ranges, not counts.",
+ "sources": [
+  {
+   "title": "Battle of the Nile - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Nile",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "gb",
+   "name": "Royal Navy",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of Great Britain",
+    "wikidata": "Q161885"
+   },
+   "commanders": [
+    {
+     "name": "Horatio Nelson",
+     "wikidata": "Q83235",
+     "role": "rear-admiral"
+    }
+   ],
+   "strength": "14 ships, 13 of the line",
+   "losses": "218 killed, 677 wounded"
+  },
+  {
+   "id": "fr",
+   "name": "French Mediterranean fleet",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "French First Republic",
+    "wikidata": "Q58296"
+   },
+   "commanders": [
+    {
+     "name": "Francois-Paul Brueys d'Aigalliers",
+     "wikidata": "Q714627",
+     "role": "vice-admiral, killed"
+    }
+   ],
+   "strength": "13 ships of the line, 4 frigates",
+   "losses": "11 ships of the line lost; thousands killed or captured"
+  }
+ ],
+ "units": [
+  {
+   "id": "guerrier",
+   "side": "fr",
+   "kind": "ship",
+   "label": "Guerrier"
+  },
+  {
+   "id": "conquerant",
+   "side": "fr",
+   "kind": "ship",
+   "label": "Conquerant"
+  },
+  {
+   "id": "spartiate",
+   "side": "fr",
+   "kind": "ship",
+   "label": "Spartiate"
+  },
+  {
+   "id": "aquilon",
+   "side": "fr",
+   "kind": "ship",
+   "label": "Aquilon"
+  },
+  {
+   "id": "peuple-souverain",
+   "side": "fr",
+   "kind": "ship",
+   "label": "Peuple Souverain"
+  },
+  {
+   "id": "franklin",
+   "side": "fr",
+   "kind": "ship",
+   "label": "Franklin (Blanquet)"
+  },
+  {
+   "id": "orient",
+   "side": "fr",
+   "kind": "ship",
+   "label": "L'Orient (Brueys)",
+   "strength": "120 guns"
+  },
+  {
+   "id": "tonnant",
+   "side": "fr",
+   "kind": "ship",
+   "label": "Tonnant"
+  },
+  {
+   "id": "heureux-mercure",
+   "side": "fr",
+   "kind": "ship",
+   "label": "Heureux and Mercure"
+  },
+  {
+   "id": "guillaume-tell",
+   "side": "fr",
+   "kind": "ship",
+   "label": "Guillaume Tell and Genereux"
+  },
+  {
+   "id": "timoleon",
+   "side": "fr",
+   "kind": "ship",
+   "label": "Timoleon"
+  },
+  {
+   "id": "frigates",
+   "side": "fr",
+   "kind": "ship",
+   "label": "Inshore frigates"
+  },
+  {
+   "id": "escape-frigates",
+   "side": "fr",
+   "kind": "ship",
+   "label": "Justice and Diane"
+  },
+  {
+   "id": "goliath",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Goliath (Foley)"
+  },
+  {
+   "id": "zealous",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Zealous (Hood)"
+  },
+  {
+   "id": "orion",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Orion (Saumarez)"
+  },
+  {
+   "id": "audacious",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Audacious"
+  },
+  {
+   "id": "theseus",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Theseus"
+  },
+  {
+   "id": "vanguard",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Vanguard (Nelson)"
+  },
+  {
+   "id": "minotaur",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Minotaur"
+  },
+  {
+   "id": "defence",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Defence"
+  },
+  {
+   "id": "bellerophon",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Bellerophon"
+  },
+  {
+   "id": "majestic",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Majestic"
+  },
+  {
+   "id": "culloden",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Culloden"
+  },
+  {
+   "id": "leander",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Leander (50 guns)"
+  },
+  {
+   "id": "swiftsure",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Swiftsure"
+  },
+  {
+   "id": "alexander",
+   "side": "gb",
+   "kind": "ship",
+   "label": "Alexander"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "aboukir-island",
+   "kind": "island",
+   "label": "Aboukir island",
+   "area": [
+    [
+     30.108828,
+     31.35806
+    ],
+    [
+     30.108735,
+     31.358526
+    ],
+    [
+     30.108461,
+     31.358959
+    ],
+    [
+     30.108026,
+     31.359332
+    ],
+    [
+     30.107459,
+     31.359618
+    ],
+    [
+     30.106799,
+     31.359797
+    ],
+    [
+     30.10609,
+     31.359859
+    ],
+    [
+     30.105381,
+     31.359797
+    ],
+    [
+     30.104721,
+     31.359618
+    ],
+    [
+     30.104154,
+     31.359332
+    ],
+    [
+     30.103719,
+     31.358959
+    ],
+    [
+     30.103445,
+     31.358526
+    ],
+    [
+     30.103352,
+     31.35806
+    ],
+    [
+     30.103445,
+     31.357594
+    ],
+    [
+     30.103719,
+     31.357161
+    ],
+    [
+     30.104154,
+     31.356788
+    ],
+    [
+     30.104721,
+     31.356502
+    ],
+    [
+     30.105381,
+     31.356323
+    ],
+    [
+     30.10609,
+     31.356261
+    ],
+    [
+     30.106799,
+     31.356323
+    ],
+    [
+     30.107459,
+     31.356502
+    ],
+    [
+     30.108026,
+     31.356788
+    ],
+    [
+     30.108461,
+     31.357161
+    ],
+    [
+     30.108735,
+     31.357594
+    ]
+   ]
+  },
+  {
+   "id": "fort",
+   "kind": "fortification",
+   "label": "French fort",
+   "area": [
+    [
+     30.106933,
+     31.35806
+    ],
+    [
+     30.106904,
+     31.358223
+    ],
+    [
+     30.10682,
+     31.358375
+    ],
+    [
+     30.106686,
+     31.358505
+    ],
+    [
+     30.106511,
+     31.358605
+    ],
+    [
+     30.106308,
+     31.358668
+    ],
+    [
+     30.10609,
+     31.35869
+    ],
+    [
+     30.105872,
+     31.358668
+    ],
+    [
+     30.105669,
+     31.358605
+    ],
+    [
+     30.105494,
+     31.358505
+    ],
+    [
+     30.10536,
+     31.358375
+    ],
+    [
+     30.105276,
+     31.358223
+    ],
+    [
+     30.105247,
+     31.35806
+    ],
+    [
+     30.105276,
+     31.357897
+    ],
+    [
+     30.10536,
+     31.357745
+    ],
+    [
+     30.105494,
+     31.357615
+    ],
+    [
+     30.105669,
+     31.357515
+    ],
+    [
+     30.105872,
+     31.357452
+    ],
+    [
+     30.10609,
+     31.35743
+    ],
+    [
+     30.106308,
+     31.357452
+    ],
+    [
+     30.106511,
+     31.357515
+    ],
+    [
+     30.106686,
+     31.357615
+    ],
+    [
+     30.10682,
+     31.357745
+    ],
+    [
+     30.106904,
+     31.357897
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "shoals",
+   "kind": "mask",
+   "label": "Shoals",
+   "conjectural": true,
+   "area": [
+    [
+     30.106604,
+     31.332302
+    ],
+    [
+     30.108644,
+     31.335094
+    ],
+    [
+     30.109721,
+     31.338286
+    ],
+    [
+     30.109761,
+     31.341662
+    ],
+    [
+     30.108761,
+     31.34499
+    ],
+    [
+     30.106789,
+     31.348045
+    ],
+    [
+     30.103981,
+     31.350618
+    ],
+    [
+     30.100526,
+     31.352533
+    ],
+    [
+     30.096662,
+     31.353661
+    ],
+    [
+     30.09265,
+     31.353924
+    ],
+    [
+     30.088765,
+     31.353305
+    ],
+    [
+     30.085271,
+     31.351845
+    ],
+    [
+     30.082406,
+     31.349644
+    ],
+    [
+     30.080366,
+     31.346852
+    ],
+    [
+     30.079289,
+     31.34366
+    ],
+    [
+     30.079249,
+     31.340284
+    ],
+    [
+     30.080249,
+     31.336956
+    ],
+    [
+     30.082221,
+     31.333901
+    ],
+    [
+     30.085029,
+     31.331328
+    ],
+    [
+     30.088484,
+     31.329413
+    ],
+    [
+     30.092348,
+     31.328285
+    ],
+    [
+     30.09636,
+     31.328022
+    ],
+    [
+     30.100245,
+     31.328641
+    ],
+    [
+     30.103739,
+     31.330101
+    ]
+   ]
+  },
+  {
+   "id": "abu-qir",
+   "kind": "town",
+   "label": "Abu Qir",
+   "at": [
+    30.0642,
+    31.3203
+   ]
+  },
+  {
+   "id": "bay-label",
+   "kind": "label",
+   "label": "Aboukir Bay",
+   "at": [
+    30.135578,
+    31.368852
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "anchorage",
+   "title": "The French line at anchor",
+   "time": "14:00, 1 August",
+   "narrative": "Brueys has anchored thirteen ships of the line in a shallow bay, in a gently bowed line that runs south-east from Aboukir island. He trusts the shoals to cover his landward side, so only the guns facing the sea are cleared, and about a third of his sailors are ashore hunting water and food. At two in the afternoon lookouts on both sides sight each other. Nelson's fleet is still some nine nautical miles out, Swiftsure and Alexander trailing to the west and Culloden towing a prize.",
+   "positions": {
+    "guerrier": {
+     "at": [
+      30.122519,
+      31.344031
+     ],
+     "facing": 330
+    },
+    "conquerant": {
+     "at": [
+      30.123667,
+      31.342333
+     ],
+     "facing": 330
+    },
+    "spartiate": {
+     "at": [
+      30.124814,
+      31.340635
+     ],
+     "facing": 330
+    },
+    "aquilon": {
+     "at": [
+      30.125962,
+      31.338937
+     ],
+     "facing": 330
+    },
+    "peuple-souverain": {
+     "at": [
+      30.12711,
+      31.337239
+     ],
+     "facing": 330
+    },
+    "franklin": {
+     "at": [
+      30.128257,
+      31.335542
+     ],
+     "facing": 330
+    },
+    "orient": {
+     "at": [
+      30.129405,
+      31.333844
+     ],
+     "facing": 330
+    },
+    "tonnant": {
+     "at": [
+      30.130552,
+      31.332146
+     ],
+     "facing": 330
+    },
+    "heureux-mercure": {
+     "at": [
+      30.132274,
+      31.329599
+     ],
+     "facing": 330
+    },
+    "guillaume-tell": {
+     "at": [
+      30.134568,
+      31.326203
+     ],
+     "facing": 330
+    },
+    "timoleon": {
+     "at": [
+      30.136289,
+      31.323656
+     ],
+     "facing": 330
+    },
+    "frigates": {
+     "at": [
+      30.122771,
+      31.337363
+     ],
+     "facing": 330
+    },
+    "escape-frigates": {
+     "at": [
+      30.129656,
+      31.327176
+     ],
+     "facing": 330
+    },
+    "goliath": {
+     "at": [
+      30.040795,
+      31.432704
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "zealous": {
+     "at": [
+      30.03816,
+      31.436598
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "orion": {
+     "at": [
+      30.035525,
+      31.440492
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "audacious": {
+     "at": [
+      30.032889,
+      31.444386
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "theseus": {
+     "at": [
+      30.030253,
+      31.44828
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "vanguard": {
+     "at": [
+      30.027617,
+      31.452174
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "minotaur": {
+     "at": [
+      30.024981,
+      31.456068
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "defence": {
+     "at": [
+      30.022345,
+      31.459962
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "bellerophon": {
+     "at": [
+      30.019708,
+      31.463856
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "majestic": {
+     "at": [
+      30.017071,
+      31.467749
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "culloden": {
+     "at": [
+      30.008104,
+      31.480988
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "leander": {
+     "at": [
+      30.031308,
+      31.446723
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "swiftsure": {
+     "at": [
+      29.982674,
+      31.423946
+     ],
+     "facing": 140,
+     "frame": false
+    },
+    "alexander": {
+     "at": [
+      29.983361,
+      31.414851
+     ],
+     "facing": 140,
+     "frame": false
+    }
+   },
+   "light": "day"
+  },
+  {
+   "id": "approach",
+   "title": "Nelson presses in",
+   "time": "16:00-18:00",
+   "narrative": "Brueys briefly orders his line to sail, then sees the British slow down and cancels it, expecting a fight only next day. Nelson is in fact shortening sail only to rig springs on his anchor cables. Sailing on again, Hood's Zealous takes soundings from the front, with only poor charts for the bay. Goliath, Zealous and Theseus form the van. The French brig Alerte tries to lure the leaders over the shoals and gets no takers.",
+   "positions": {
+    "goliath": {
+     "at": [
+      30.111356,
+      31.393133
+     ],
+     "facing": 150
+    },
+    "zealous": {
+     "at": [
+      30.107142,
+      31.399364
+     ],
+     "facing": 150
+    },
+    "theseus": {
+     "at": [
+      30.102927,
+      31.405594
+     ],
+     "facing": 150
+    },
+    "orion": {
+     "at": [
+      30.098711,
+      31.411824
+     ],
+     "facing": 150
+    },
+    "audacious": {
+     "at": [
+      30.094495,
+      31.418055
+     ],
+     "facing": 150
+    },
+    "vanguard": {
+     "at": [
+      30.090278,
+      31.424285
+     ],
+     "facing": 150
+    },
+    "minotaur": {
+     "at": [
+      30.086061,
+      31.430515
+     ],
+     "facing": 150
+    },
+    "defence": {
+     "at": [
+      30.081843,
+      31.436744
+     ],
+     "facing": 150
+    },
+    "bellerophon": {
+     "at": [
+      30.077625,
+      31.442974
+     ],
+     "facing": 150
+    },
+    "majestic": {
+     "at": [
+      30.073406,
+      31.449203
+     ],
+     "facing": 150
+    },
+    "culloden": {
+     "at": [
+      30.063911,
+      31.463219
+     ],
+     "facing": 150
+    },
+    "leander": {
+     "at": [
+      30.05969,
+      31.469448
+     ],
+     "facing": 150
+    },
+    "swiftsure": {
+     "at": [
+      30.036803,
+      31.468893
+     ],
+     "facing": 150
+    },
+    "alexander": {
+     "at": [
+      30.031376,
+      31.474401
+     ],
+     "facing": 150
+    }
+   },
+   "moves": [
+    {
+     "unit": "goliath",
+     "type": "sail",
+     "path": [
+      [
+       30.040795,
+       31.432704
+      ],
+      [
+       30.111356,
+       31.393133
+      ]
+     ]
+    },
+    {
+     "unit": "zealous",
+     "type": "sail",
+     "path": [
+      [
+       30.03816,
+       31.436598
+      ],
+      [
+       30.107142,
+       31.399364
+      ]
+     ]
+    },
+    {
+     "unit": "theseus",
+     "type": "sail",
+     "path": [
+      [
+       30.030253,
+       31.44828
+      ],
+      [
+       30.102927,
+       31.405594
+      ]
+     ]
+    },
+    {
+     "unit": "orion",
+     "type": "sail",
+     "path": [
+      [
+       30.035525,
+       31.440492
+      ],
+      [
+       30.098711,
+       31.411824
+      ]
+     ]
+    },
+    {
+     "unit": "audacious",
+     "type": "sail",
+     "path": [
+      [
+       30.032889,
+       31.444386
+      ],
+      [
+       30.094495,
+       31.418055
+      ]
+     ]
+    },
+    {
+     "unit": "vanguard",
+     "type": "sail",
+     "path": [
+      [
+       30.027617,
+       31.452174
+      ],
+      [
+       30.090278,
+       31.424285
+      ]
+     ]
+    },
+    {
+     "unit": "minotaur",
+     "type": "sail",
+     "path": [
+      [
+       30.024981,
+       31.456068
+      ],
+      [
+       30.086061,
+       31.430515
+      ]
+     ]
+    },
+    {
+     "unit": "defence",
+     "type": "sail",
+     "path": [
+      [
+       30.022345,
+       31.459962
+      ],
+      [
+       30.081843,
+       31.436744
+      ]
+     ]
+    },
+    {
+     "unit": "bellerophon",
+     "type": "sail",
+     "path": [
+      [
+       30.019708,
+       31.463856
+      ],
+      [
+       30.077625,
+       31.442974
+      ]
+     ]
+    },
+    {
+     "unit": "majestic",
+     "type": "sail",
+     "path": [
+      [
+       30.017071,
+       31.467749
+      ],
+      [
+       30.073406,
+       31.449203
+      ]
+     ]
+    },
+    {
+     "unit": "culloden",
+     "type": "sail",
+     "path": [
+      [
+       30.008104,
+       31.480988
+      ],
+      [
+       30.063911,
+       31.463219
+      ]
+     ]
+    },
+    {
+     "unit": "leander",
+     "type": "sail",
+     "path": [
+      [
+       30.031308,
+       31.446723
+      ],
+      [
+       30.05969,
+       31.469448
+      ]
+     ]
+    },
+    {
+     "unit": "swiftsure",
+     "type": "sail",
+     "path": [
+      [
+       29.982674,
+       31.423946
+      ],
+      [
+       30.036803,
+       31.468893
+      ]
+     ]
+    },
+    {
+     "unit": "alexander",
+     "type": "sail",
+     "path": [
+      [
+       29.983361,
+       31.414851
+      ],
+      [
+       30.031376,
+       31.474401
+      ]
+     ]
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "goliath",
+   "title": "Goliath cuts across the head",
+   "time": "18:20-18:30",
+   "narrative": "At 18:20 the French van opens fire. Captain Foley of Goliath sees water between Guerrier and the shoals and, on his own initiative, steers through it. His double-shotted broadside rakes Guerrier's unprepared landward side, but his anchor is slow to drop and he overshoots, stopping by Conquerant's bow. Zealous follows into the space Foley had meant to use and dismasts Guerrier's foremast within five minutes.",
+   "positions": {
+    "goliath": {
+     "at": [
+      30.122414,
+      31.341489
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "zealous": {
+     "at": [
+      30.12106,
+      31.343312
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "theseus": {
+     "at": [
+      30.115568,
+      31.378744
+     ]
+    },
+    "orion": {
+     "at": [
+      30.113198,
+      31.382249
+     ]
+    },
+    "audacious": {
+     "at": [
+      30.110827,
+      31.385753
+     ]
+    },
+    "vanguard": {
+     "at": [
+      30.108457,
+      31.389258
+     ]
+    },
+    "minotaur": {
+     "at": [
+      30.106086,
+      31.392763
+     ]
+    },
+    "defence": {
+     "at": [
+      30.103715,
+      31.396267
+     ]
+    },
+    "bellerophon": {
+     "at": [
+      30.101344,
+      31.399772
+     ]
+    },
+    "majestic": {
+     "at": [
+      30.098973,
+      31.403276
+     ]
+    },
+    "culloden": {
+     "at": [
+      30.098182,
+      31.404444
+     ]
+    },
+    "leander": {
+     "at": [
+      30.095547,
+      31.408338
+     ]
+    },
+    "swiftsure": {
+     "at": [
+      30.080345,
+      31.414563
+     ]
+    },
+    "alexander": {
+     "at": [
+      30.077635,
+      31.417318
+     ]
+    },
+    "guerrier": {
+     "state": "engaged"
+    },
+    "conquerant": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "goliath",
+     "type": "attack",
+     "path": [
+      [
+       30.111356,
+       31.393133
+      ],
+      [
+       30.120239,
+       31.342907
+      ],
+      [
+       30.121384,
+       31.342113
+      ],
+      [
+       30.122414,
+       31.341489
+      ]
+     ]
+    },
+    {
+     "unit": "zealous",
+     "type": "attack",
+     "path": [
+      [
+       30.107142,
+       31.399364
+      ],
+      [
+       30.123313,
+       31.345554
+      ],
+      [
+       30.12106,
+       31.343312
+      ]
+     ]
+    },
+    {
+     "unit": "theseus",
+     "type": "sail",
+     "path": [
+      [
+       30.102927,
+       31.405594
+      ],
+      [
+       30.115568,
+       31.378744
+      ]
+     ]
+    },
+    {
+     "unit": "orion",
+     "type": "sail",
+     "path": [
+      [
+       30.098711,
+       31.411824
+      ],
+      [
+       30.113198,
+       31.382249
+      ]
+     ]
+    },
+    {
+     "unit": "audacious",
+     "type": "sail",
+     "path": [
+      [
+       30.094495,
+       31.418055
+      ],
+      [
+       30.110827,
+       31.385753
+      ]
+     ]
+    },
+    {
+     "unit": "vanguard",
+     "type": "sail",
+     "path": [
+      [
+       30.090278,
+       31.424285
+      ],
+      [
+       30.108457,
+       31.389258
+      ]
+     ]
+    },
+    {
+     "unit": "minotaur",
+     "type": "sail",
+     "path": [
+      [
+       30.086061,
+       31.430515
+      ],
+      [
+       30.106086,
+       31.392763
+      ]
+     ]
+    },
+    {
+     "unit": "defence",
+     "type": "sail",
+     "path": [
+      [
+       30.081843,
+       31.436744
+      ],
+      [
+       30.103715,
+       31.396267
+      ]
+     ]
+    },
+    {
+     "unit": "bellerophon",
+     "type": "sail",
+     "path": [
+      [
+       30.077625,
+       31.442974
+      ],
+      [
+       30.101344,
+       31.399772
+      ]
+     ]
+    },
+    {
+     "unit": "majestic",
+     "type": "sail",
+     "path": [
+      [
+       30.073406,
+       31.449203
+      ],
+      [
+       30.098973,
+       31.403276
+      ]
+     ]
+    },
+    {
+     "unit": "culloden",
+     "type": "sail",
+     "path": [
+      [
+       30.063911,
+       31.463219
+      ],
+      [
+       30.098182,
+       31.404444
+      ]
+     ]
+    },
+    {
+     "unit": "leander",
+     "type": "sail",
+     "path": [
+      [
+       30.05969,
+       31.469448
+      ],
+      [
+       30.095547,
+       31.408338
+      ]
+     ]
+    },
+    {
+     "unit": "swiftsure",
+     "type": "sail",
+     "path": [
+      [
+       30.036803,
+       31.468893
+      ],
+      [
+       30.080345,
+       31.414563
+      ]
+     ]
+    },
+    {
+     "unit": "alexander",
+     "type": "sail",
+     "path": [
+      [
+       30.031376,
+       31.474401
+      ],
+      [
+       30.077635,
+       31.417318
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      30.126511,
+      31.345321
+     ],
+     "text": "Gap between Guerrier and shoal",
+     "kind": "label",
+     "conjectural": true
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "inside",
+   "title": "Four ships take the inside",
+   "time": "18:30-18:50",
+   "narrative": "Orion circles the head and passes between the French line and the inshore frigates, wrecking Serieuse with a single broadside after the frigate fires first. Audacious anchors between Guerrier and Conquerant, raking both. Theseus, disguised as a larger ship, follows Foley's track to anchor alongside Spartiate on the landward side. The French captains, still conferring aboard Orient when firing began, are rushing back in their boats.",
+   "positions": {
+    "audacious": {
+     "at": [
+      30.12209,
+      31.342687
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "theseus": {
+     "at": [
+      30.123446,
+      31.339961
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "orion": {
+     "at": [
+      30.125952,
+      31.335537
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "frigates": {
+     "state": "wavering"
+    },
+    "spartiate": {
+     "state": "engaged"
+    },
+    "vanguard": {
+     "at": [
+      30.116622,
+      31.368852
+     ]
+    },
+    "minotaur": {
+     "at": [
+      30.115042,
+      31.371188
+     ]
+    },
+    "defence": {
+     "at": [
+      30.113462,
+      31.373525
+     ]
+    },
+    "bellerophon": {
+     "at": [
+      30.111882,
+      31.375861
+     ]
+    },
+    "majestic": {
+     "at": [
+      30.110302,
+      31.378198
+     ]
+    },
+    "culloden": {
+     "at": [
+      30.104507,
+      31.386765
+     ]
+    },
+    "leander": {
+     "at": [
+      30.101873,
+      31.390659
+     ]
+    },
+    "swiftsure": {
+     "at": [
+      30.088178,
+      31.397783
+     ]
+    },
+    "alexander": {
+     "at": [
+      30.085468,
+      31.400539
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "audacious",
+     "type": "attack",
+     "path": [
+      [
+       30.110827,
+       31.385753
+      ],
+      [
+       30.119439,
+       31.343191
+      ],
+      [
+       30.12209,
+       31.342687
+      ]
+     ]
+    },
+    {
+     "unit": "theseus",
+     "type": "attack",
+     "path": [
+      [
+       30.115568,
+       31.378744
+      ],
+      [
+       30.11974,
+       31.342207
+      ],
+      [
+       30.123446,
+       31.339961
+      ]
+     ]
+    },
+    {
+     "unit": "orion",
+     "type": "attack",
+     "path": [
+      [
+       30.113198,
+       31.382249
+      ],
+      [
+       30.117956,
+       31.342686
+      ],
+      [
+       30.125952,
+       31.335537
+      ]
+     ]
+    },
+    {
+     "unit": "vanguard",
+     "type": "sail",
+     "path": [
+      [
+       30.108457,
+       31.389258
+      ],
+      [
+       30.116622,
+       31.368852
+      ]
+     ]
+    },
+    {
+     "unit": "minotaur",
+     "type": "sail",
+     "path": [
+      [
+       30.106086,
+       31.392763
+      ],
+      [
+       30.115042,
+       31.371188
+      ]
+     ]
+    },
+    {
+     "unit": "defence",
+     "type": "sail",
+     "path": [
+      [
+       30.103715,
+       31.396267
+      ],
+      [
+       30.113462,
+       31.373525
+      ]
+     ]
+    },
+    {
+     "unit": "bellerophon",
+     "type": "sail",
+     "path": [
+      [
+       30.101344,
+       31.399772
+      ],
+      [
+       30.111882,
+       31.375861
+      ]
+     ]
+    },
+    {
+     "unit": "majestic",
+     "type": "sail",
+     "path": [
+      [
+       30.098973,
+       31.403276
+      ],
+      [
+       30.110302,
+       31.378198
+      ]
+     ]
+    },
+    {
+     "unit": "culloden",
+     "type": "sail",
+     "path": [
+      [
+       30.098182,
+       31.404444
+      ],
+      [
+       30.104507,
+       31.386765
+      ]
+     ]
+    },
+    {
+     "unit": "leander",
+     "type": "sail",
+     "path": [
+      [
+       30.095547,
+       31.408338
+      ],
+      [
+       30.101873,
+       31.390659
+      ]
+     ]
+    },
+    {
+     "unit": "swiftsure",
+     "type": "sail",
+     "path": [
+      [
+       30.080345,
+       31.414563
+      ],
+      [
+       30.088178,
+       31.397783
+      ]
+     ]
+    },
+    {
+     "unit": "alexander",
+     "type": "sail",
+     "path": [
+      [
+       30.077635,
+       31.417318
+      ],
+      [
+       30.085468,
+       31.400539
+      ]
+     ]
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "outer",
+   "title": "Vanguard and the centre",
+   "time": "18:40-19:30",
+   "narrative": "Vanguard, Minotaur and Defence keep line of battle and anchor on the seaward side at 18:40, taking on Spartiate, Aquilon and Peuple Souverain. Bellerophon and Majestic sail on to the untouched French centre and each miss their stations. Bellerophon ends under Orient's main battery, Majestic fouls Tonnant. Culloden, last in line, runs hard onto the shoal off the island and cannot be freed.",
+   "positions": {
+    "vanguard": {
+     "at": [
+      30.126364,
+      31.341399
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "minotaur": {
+     "at": [
+      30.127512,
+      31.339701
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "defence": {
+     "at": [
+      30.12866,
+      31.338003
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "bellerophon": {
+     "at": [
+      30.130773,
+      31.334518
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "majestic": {
+     "at": [
+      30.132379,
+      31.332141
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "culloden": {
+     "at": [
+      30.108723,
+      31.350416
+     ],
+     "state": "aground",
+     "frame": true
+    },
+    "leander": {
+     "at": [
+      30.102931,
+      31.351765
+     ],
+     "frame": true
+    },
+    "aquilon": {
+     "state": "engaged"
+    },
+    "peuple-souverain": {
+     "state": "engaged"
+    },
+    "franklin": {
+     "state": "engaged"
+    },
+    "orient": {
+     "state": "engaged"
+    },
+    "tonnant": {
+     "state": "engaged"
+    },
+    "heureux-mercure": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "vanguard",
+     "type": "attack",
+     "path": [
+      [
+       30.116622,
+       31.368852
+      ],
+      [
+       30.126364,
+       31.341399
+      ]
+     ]
+    },
+    {
+     "unit": "minotaur",
+     "type": "attack",
+     "path": [
+      [
+       30.115042,
+       31.371188
+      ],
+      [
+       30.127512,
+       31.339701
+      ]
+     ]
+    },
+    {
+     "unit": "defence",
+     "type": "attack",
+     "path": [
+      [
+       30.113462,
+       31.373525
+      ],
+      [
+       30.12866,
+       31.338003
+      ]
+     ]
+    },
+    {
+     "unit": "bellerophon",
+     "type": "attack",
+     "path": [
+      [
+       30.111882,
+       31.375861
+      ],
+      [
+       30.130773,
+       31.334518
+      ]
+     ]
+    },
+    {
+     "unit": "majestic",
+     "type": "attack",
+     "path": [
+      [
+       30.110302,
+       31.378198
+      ],
+      [
+       30.132379,
+       31.332141
+      ]
+     ]
+    },
+    {
+     "unit": "culloden",
+     "type": "sail",
+     "path": [
+      [
+       30.104507,
+       31.386765
+      ],
+      [
+       30.108723,
+       31.350416
+      ]
+     ]
+    },
+    {
+     "unit": "leander",
+     "type": "sail",
+     "path": [
+      [
+       30.101873,
+       31.390659
+      ],
+      [
+       30.102931,
+       31.351765
+      ]
+     ]
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "night",
+   "title": "The French van is beaten",
+   "time": "19:00-21:30",
+   "narrative": "By nightfall the French van is breaking. Guerrier, dismasted, holds out until a boarding party reaches her at 21:00. Conquerant falls earlier, and Spartiate strikes at 21:00. Nelson is wounded in the forehead at about 20:30 and goes below, later returning. Aquilon surrenders after Minotaur's fire. Peuple Souverain cuts her cable and drifts south. Bellerophon, shattered by Orient, cuts her own cable at 20:20 and drifts out of the fight.",
+   "positions": {
+    "guerrier": {
+     "state": "captured",
+     "by": "gb"
+    },
+    "conquerant": {
+     "state": "captured",
+     "by": "gb"
+    },
+    "spartiate": {
+     "state": "captured",
+     "by": "gb"
+    },
+    "aquilon": {
+     "state": "captured",
+     "by": "gb"
+    },
+    "peuple-souverain": {
+     "at": [
+      30.126892,
+      31.333963
+     ],
+     "state": "wavering"
+    },
+    "bellerophon": {
+     "at": [
+      30.13853,
+      31.336532
+     ],
+     "state": "wavering"
+    },
+    "goliath": {
+     "state": "ready"
+    },
+    "zealous": {
+     "state": "ready"
+    },
+    "audacious": {
+     "state": "ready"
+    },
+    "theseus": {
+     "state": "ready"
+    },
+    "frigates": {
+     "state": "sunk"
+    }
+   },
+   "moves": [
+    {
+     "unit": "peuple-souverain",
+     "type": "back_water",
+     "path": [
+      [
+       30.12711,
+       31.337239
+      ],
+      [
+       30.126892,
+       31.333963
+      ]
+     ]
+    },
+    {
+     "unit": "bellerophon",
+     "type": "retreat",
+     "path": [
+      [
+       30.130773,
+       31.334518
+      ],
+      [
+       30.13853,
+       31.336532
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      30.129948,
+      31.342034
+     ],
+     "text": "Nelson wounded, c. 20:30",
+     "kind": "event"
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "centre",
+   "title": "The fight shifts to the centre",
+   "time": "20:00-21:00",
+   "narrative": "Swiftsure and Alexander, the last ships to arrive, steer by the gun flashes. Swiftsure nearly fires on the drifting Bellerophon before hearing her hail, and anchors between Orient and Franklin. Alexander comes up beside Tonnant. Leander, giving up on Culloden, enters the gap left by Peuple Souverain and rakes Franklin and Orient. Blanquet is badly wounded in Franklin, and Brueys has been killed on Orient.",
+   "positions": {
+    "swiftsure": {
+     "at": [
+      30.130405,
+      31.335242
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "alexander": {
+     "at": [
+      30.132308,
+      31.332785
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "leander": {
+     "at": [
+      30.129146,
+      31.336206
+     ],
+     "state": "engaged"
+    },
+    "minotaur": {
+     "at": [
+      30.130037,
+      31.335966
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "swiftsure",
+     "type": "attack",
+     "path": [
+      [
+       30.088178,
+       31.397783
+      ],
+      [
+       30.130405,
+       31.335242
+      ]
+     ]
+    },
+    {
+     "unit": "alexander",
+     "type": "attack",
+     "path": [
+      [
+       30.085468,
+       31.400539
+      ],
+      [
+       30.132308,
+       31.332785
+      ]
+     ]
+    },
+    {
+     "unit": "leander",
+     "type": "attack",
+     "path": [
+      [
+       30.102931,
+       31.351765
+      ],
+      [
+       30.129146,
+       31.336206
+      ]
+     ]
+    },
+    {
+     "unit": "minotaur",
+     "type": "attack",
+     "path": [
+      [
+       30.127512,
+       31.339701
+      ],
+      [
+       30.130037,
+       31.335966
+      ]
+     ]
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "orient",
+   "title": "L'Orient explodes",
+   "time": "21:00-22:00",
+   "narrative": "At nine a fire is seen on the flagship's lower decks. Hallowell orders Swiftsure's guns turned into the blaze, and the flames climb the rigging. Nearby British ships stop firing, close their ports and edge away, wetting their sails. Tonnant, Heureux and Mercure cut their cables and drift south. At about ten the fire reaches the magazines and the 120-gun ship blows up, the concussion ripping the seams of the ships beside her.",
+   "positions": {
+    "orient": {
+     "state": "burning"
+    },
+    "tonnant": {
+     "at": [
+      30.130332,
+      31.329774
+     ],
+     "state": "wavering"
+    },
+    "heureux-mercure": {
+     "at": [
+      30.129659,
+      31.326272
+     ],
+     "state": "wavering"
+    },
+    "swiftsure": {
+     "at": [
+      30.131955,
+      31.336007
+     ]
+    },
+    "alexander": {
+     "at": [
+      30.133767,
+      31.333505
+     ]
+    },
+    "orion": {
+     "at": [
+      30.125752,
+      31.333853
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tonnant",
+     "type": "back_water",
+     "path": [
+      [
+       30.130552,
+       31.332146
+      ],
+      [
+       30.130332,
+       31.329774
+      ]
+     ]
+    },
+    {
+     "unit": "heureux-mercure",
+     "type": "back_water",
+     "path": [
+      [
+       30.132274,
+       31.329599
+      ],
+      [
+       30.129659,
+       31.326272
+      ]
+     ]
+    },
+    {
+     "unit": "swiftsure",
+     "type": "back_water",
+     "path": [
+      [
+       30.130405,
+       31.335242
+      ],
+      [
+       30.131955,
+       31.336007
+      ]
+     ]
+    },
+    {
+     "unit": "alexander",
+     "type": "back_water",
+     "path": [
+      [
+       30.132308,
+       31.332785
+      ],
+      [
+       30.133767,
+       31.333505
+      ]
+     ]
+    },
+    {
+     "unit": "orion",
+     "type": "back_water",
+     "path": [
+      [
+       30.125952,
+       31.335537
+      ],
+      [
+       30.125752,
+       31.333853
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      30.129861,
+      31.334069
+     ],
+     "text": "L'Orient blows up c. 22:00",
+     "kind": "death"
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "morning",
+   "title": "Dawn: the southern French fight on",
+   "time": "04:00-06:00, 2 August",
+   "narrative": "After a lull, firing resumes at about four as the sun rises. The French southern division of Guillaume Tell, Tonnant, Genereux and Timoleon engages the battered Alexander and Majestic, soon helped by Goliath and Theseus. The frigate Artemise, firing on Theseus, is abandoned and blown up by her captain. At six the surviving French ships of the line pull away eastward from the shore.",
+   "positions": {
+    "orient": {
+     "state": "destroyed"
+    },
+    "tonnant": {
+     "at": [
+      30.129424,
+      31.32842
+     ],
+     "state": "engaged"
+    },
+    "guillaume-tell": {
+     "state": "engaged"
+    },
+    "timoleon": {
+     "state": "engaged"
+    },
+    "alexander": {
+     "at": [
+      30.134576,
+      31.330508
+     ]
+    },
+    "majestic": {
+     "at": [
+      30.133979,
+      31.331572
+     ]
+    },
+    "goliath": {
+     "at": [
+      30.136712,
+      31.333825
+     ],
+     "state": "engaged"
+    },
+    "theseus": {
+     "at": [
+      30.139001,
+      31.332236
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "alexander",
+     "type": "attack",
+     "path": [
+      [
+       30.133767,
+       31.333505
+      ],
+      [
+       30.134576,
+       31.330508
+      ]
+     ]
+    },
+    {
+     "unit": "goliath",
+     "type": "sail",
+     "path": [
+      [
+       30.122414,
+       31.341489
+      ],
+      [
+       30.136712,
+       31.333825
+      ]
+     ]
+    },
+    {
+     "unit": "theseus",
+     "type": "sail",
+     "path": [
+      [
+       30.123446,
+       31.339961
+      ],
+      [
+       30.139001,
+       31.332236
+      ]
+     ]
+    }
+   ],
+   "light": "dawn"
+  },
+  {
+   "id": "escape",
+   "title": "Villeneuve breaks out",
+   "time": "06:00-11:00, 2 August",
+   "narrative": "Heureux and Mercure have drifted onto the shoal in confusion, and Alexander, Goliath, Theseus and Leander force both to surrender within minutes. Their sacrifice and that of the frigate Justice buys time. By 11:00 Villeneuve brings Guillaume Tell and Genereux out to the mouth of the bay with the frigates Justice and Diane, pursued but not caught by Zealous. Tonnant is dismasted and driven ashore. Timoleon, too far south, grounds.",
+   "positions": {
+    "heureux-mercure": {
+     "at": [
+      30.126924,
+      31.324923
+     ],
+     "state": "captured",
+     "by": "gb"
+    },
+    "tonnant": {
+     "at": [
+      30.124406,
+      31.326851
+     ],
+     "state": "aground"
+    },
+    "timoleon": {
+     "at": [
+      30.132416,
+      31.321292
+     ],
+     "state": "aground"
+    },
+    "guillaume-tell": {
+     "at": [
+      30.151944,
+      31.351903
+     ],
+     "facing": 20,
+     "state": "ready"
+    },
+    "escape-frigates": {
+     "at": [
+      30.152688,
+      31.348302
+     ],
+     "facing": 20
+    },
+    "zealous": {
+     "at": [
+      30.141938,
+      31.337106
+     ],
+     "facing": 20
+    },
+    "alexander": {
+     "at": [
+      30.134989,
+      31.330258
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "heureux-mercure",
+     "type": "rout",
+     "path": [
+      [
+       30.129659,
+       31.326272
+      ],
+      [
+       30.126924,
+       31.324923
+      ]
+     ]
+    },
+    {
+     "unit": "tonnant",
+     "type": "rout",
+     "path": [
+      [
+       30.129424,
+       31.32842
+      ],
+      [
+       30.124406,
+       31.326851
+      ]
+     ]
+    },
+    {
+     "unit": "timoleon",
+     "type": "rout",
+     "path": [
+      [
+       30.136289,
+       31.323656
+      ],
+      [
+       30.132416,
+       31.321292
+      ]
+     ]
+    },
+    {
+     "unit": "guillaume-tell",
+     "type": "retreat",
+     "path": [
+      [
+       30.134568,
+       31.326203
+      ],
+      [
+       30.151944,
+       31.351903
+      ]
+     ]
+    },
+    {
+     "unit": "escape-frigates",
+     "type": "retreat",
+     "path": [
+      [
+       30.129656,
+       31.327176
+      ],
+      [
+       30.152688,
+       31.348302
+      ]
+     ]
+    },
+    {
+     "unit": "zealous",
+     "type": "pursuit",
+     "path": [
+      [
+       30.12106,
+       31.343312
+      ],
+      [
+       30.141938,
+       31.337106
+      ]
+     ]
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "aftermath",
+   "title": "Prizes taken, Timoleon burned",
+   "time": "3 August",
+   "narrative": "The rest of 2 August goes to repairs and consolidating prizes. Culloden is finally towed free at 02:00 but has lost her rudder and is leaking. On the morning of the third Nelson sends Theseus and Leander against the grounded French ships. Tonnant, crowded with 1,600 survivors from other vessels, surrenders. Timoleon is set afire by her crew, who take to boats, and explodes after noon. Eleven French ships of the line are lost; only Guillaume Tell and Genereux get away.",
+   "positions": {
+    "tonnant": {
+     "state": "captured",
+     "by": "gb"
+    },
+    "timoleon": {
+     "state": "burning"
+    },
+    "theseus": {
+     "at": [
+      30.130686,
+      31.326552
+     ]
+    },
+    "leander": {
+     "at": [
+      30.131833,
+      31.324854
+     ]
+    },
+    "culloden": {
+     "state": "ready"
+    },
+    "guillaume-tell": {
+     "frame": false
+    },
+    "escape-frigates": {
+     "frame": false
+    },
+    "zealous": {
+     "at": [
+      30.125255,
+      31.34538
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "theseus",
+     "type": "attack",
+     "path": [
+      [
+       30.139001,
+       31.332236
+      ],
+      [
+       30.130686,
+       31.326552
+      ]
+     ]
+    },
+    {
+     "unit": "leander",
+     "type": "attack",
+     "path": [
+      [
+       30.129146,
+       31.336206
+      ],
+      [
+       30.131833,
+       31.324854
+      ]
+     ]
+    },
+    {
+     "unit": "zealous",
+     "type": "back_water",
+     "path": [
+      [
+       30.141938,
+       31.337106
+      ],
+      [
+       30.125255,
+       31.34538
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      30.132186,
+      31.321632
+     ],
+     "text": "Timoleon blows up after noon",
+     "kind": "death"
+    }
+   ],
+   "light": "day"
+  }
+ ]
+}

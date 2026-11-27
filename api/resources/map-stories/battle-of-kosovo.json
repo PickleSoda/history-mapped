@@ -1,0 +1,1390 @@
+{
+ "schema": 2,
+ "slug": "battle-of-kosovo",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Kosovo",
+  "wikidata": "Q179288"
+ },
+ "title": "Battle of Kosovo",
+ "date_label": "15 June (28 June Gregorian) 1389",
+ "year": 1389,
+ "intro": "On the Kosovo Field north-west of modern Pristina, the Serbian prince Lazar Hrebeljanovic and an\n        invading Ottoman army under Sultan Murad I fought one of the largest battles of the late Middle Ages. Lazar\n        led his own Moravian Serbs, a contingent of his son-in-law Vuk Brankovic and a force from King Tvrtko of\n        Bosnia under Vlatko Vukovic, with some foreign contingents. Murad led Anatolian and Rumelian troops with his\n        sons Yakub and Bayezid and the Janissary core. Sources are scarce, late and partisan, so the reconstruction\n        here follows the mainstream sequence: archers, a Serbian knightly charge that breaks the Ottoman left, an\n        Ottoman counterattack, and a hard day that ends with the coalition giving up the field.",
+ "outcome": "Inconclusive in the sources: both Lazar and Murad died, the armies were broken, and Serbia fell under Ottoman vassalage.",
+ "uncertainty": "The sources are unreliable and disagree on almost everything. Army sizes are estimates (15,000 to\n        20,000 Serbs against 27,000 to 30,000 Ottomans; higher guesses 25,000 and 40,000). Every position, distance and\n        time on this map is reconstructed, as are the camel screen, the Ottoman reserves and archer placement. The\n        timing and manner of Murad's death, Milos Obilic's role, Brankovic's withdrawal and who captured Lazar are all\n        disputed. The date is 15 June in the Julian calendar, 28 June Gregorian; the battlefield is placed at the\n        traditional Gazimestan site.",
+ "sources": [
+  {
+   "title": "Battle of Kosovo — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kosovo",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "serb",
+   "name": "Lazar's coalition",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Moravian Serbia",
+    "wikidata": "Q2273304"
+   },
+   "commanders": [
+    {
+     "name": "Lazar Hrebeljanovic",
+     "wikidata": "Q310197",
+     "role": "Prince, centre"
+    },
+    {
+     "name": "Vuk Brankovic",
+     "wikidata": "Q376360",
+     "role": "right wing"
+    },
+    {
+     "name": "Vlatko Vukovic",
+     "wikidata": "Q2790626",
+     "role": "left wing, Bosnians"
+    }
+   ],
+   "strength": "12,000–20,000 (up to 25,000)",
+   "losses": "Very heavy; Lazar killed"
+  },
+  {
+   "id": "ottoman",
+   "name": "Ottoman Empire",
+   "color": "#15803d",
+   "polity": {
+    "name": "Ottoman Empire",
+    "wikidata": "Q12560"
+   },
+   "commanders": [
+    {
+     "name": "Murad I",
+     "wikidata": "Q96261",
+     "role": "Sultan, centre"
+    },
+    {
+     "name": "Bayezid",
+     "wikidata": "Q128358",
+     "role": "right wing"
+    },
+    {
+     "name": "Yakub Celebi",
+     "wikidata": "Q3571371",
+     "role": "left wing"
+    }
+   ],
+   "strength": "27,000–30,000 (up to 40,000)",
+   "losses": "Very heavy; Murad killed"
+  }
+ ],
+ "units": [
+  {
+   "id": "sr-right",
+   "side": "serb",
+   "kind": "infantry",
+   "label": "Brankovic's right wing"
+  },
+  {
+   "id": "sr-centre",
+   "side": "serb",
+   "kind": "heavy_infantry",
+   "label": "Lazar's centre"
+  },
+  {
+   "id": "sr-left",
+   "side": "serb",
+   "kind": "infantry",
+   "label": "Bosnians and allies"
+  },
+  {
+   "id": "sr-knights",
+   "side": "serb",
+   "kind": "heavy_cavalry",
+   "label": "Serbian knights"
+  },
+  {
+   "id": "sr-horse-w",
+   "side": "serb",
+   "kind": "light_cavalry",
+   "label": "Horse archers (west)"
+  },
+  {
+   "id": "sr-horse-e",
+   "side": "serb",
+   "kind": "light_cavalry",
+   "label": "Horse archers (east)"
+  },
+  {
+   "id": "lazar",
+   "side": "serb",
+   "kind": "commander",
+   "label": "Lazar"
+  },
+  {
+   "id": "vuk",
+   "side": "serb",
+   "kind": "commander",
+   "label": "Vuk Brankovic"
+  },
+  {
+   "id": "vlatko",
+   "side": "serb",
+   "kind": "commander",
+   "label": "Vlatko Vukovic"
+  },
+  {
+   "id": "ot-left",
+   "side": "ottoman",
+   "kind": "infantry",
+   "label": "Anatolians under Yakub"
+  },
+  {
+   "id": "ot-janissaries",
+   "side": "ottoman",
+   "kind": "heavy_infantry",
+   "label": "Janissaries",
+   "strength": "up to 2,000",
+   "strength_n": 2000
+  },
+  {
+   "id": "ot-right",
+   "side": "ottoman",
+   "kind": "infantry",
+   "label": "Rumelians under Bayezid"
+  },
+  {
+   "id": "ot-archers-w",
+   "side": "ottoman",
+   "kind": "archers",
+   "label": "Archers (west)",
+   "strength": "c. 500"
+  },
+  {
+   "id": "ot-archers-e",
+   "side": "ottoman",
+   "kind": "archers",
+   "label": "Archers (east)",
+   "strength": "c. 500"
+  },
+  {
+   "id": "ot-camels",
+   "side": "ottoman",
+   "kind": "camels",
+   "label": "Camel screen"
+  },
+  {
+   "id": "ot-guard",
+   "side": "ottoman",
+   "kind": "cavalry",
+   "label": "Sultan's guard"
+  },
+  {
+   "id": "ot-cav-w",
+   "side": "ottoman",
+   "kind": "light_cavalry",
+   "label": "Light horse (west)"
+  },
+  {
+   "id": "ot-cav-e",
+   "side": "ottoman",
+   "kind": "light_cavalry",
+   "label": "Light horse (east)"
+  },
+  {
+   "id": "murad",
+   "side": "ottoman",
+   "kind": "commander",
+   "label": "Murad I"
+  },
+  {
+   "id": "yakub",
+   "side": "ottoman",
+   "kind": "commander",
+   "label": "Yakub"
+  },
+  {
+   "id": "bayezid",
+   "side": "ottoman",
+   "kind": "commander",
+   "label": "Bayezid"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "sitnica",
+   "kind": "river",
+   "label": "Sitnica",
+   "line": [
+    [
+     21.04223,
+     42.69761
+    ],
+    [
+     21.04081,
+     42.69093
+    ],
+    [
+     21.07312,
+     42.67272
+    ],
+    [
+     21.07781,
+     42.66558
+    ],
+    [
+     21.07452,
+     42.64771
+    ],
+    [
+     21.06637,
+     42.64281
+    ],
+    [
+     21.06799,
+     42.63693
+    ],
+    [
+     21.07209,
+     42.63432
+    ],
+    [
+     21.07257,
+     42.62665
+    ]
+   ]
+  },
+  {
+   "id": "field",
+   "kind": "field",
+   "label": "Kosovo Field",
+   "area": [
+    [
+     21.150667,
+     42.69056
+    ],
+    [
+     21.14975,
+     42.693819
+    ],
+    [
+     21.147061,
+     42.696855
+    ],
+    [
+     21.142784,
+     42.699463
+    ],
+    [
+     21.137209,
+     42.701464
+    ],
+    [
+     21.130717,
+     42.702721
+    ],
+    [
+     21.12375,
+     42.70315
+    ],
+    [
+     21.116783,
+     42.702721
+    ],
+    [
+     21.110291,
+     42.701464
+    ],
+    [
+     21.104716,
+     42.699463
+    ],
+    [
+     21.100439,
+     42.696855
+    ],
+    [
+     21.09775,
+     42.693819
+    ],
+    [
+     21.096833,
+     42.69056
+    ],
+    [
+     21.09775,
+     42.687301
+    ],
+    [
+     21.100439,
+     42.684265
+    ],
+    [
+     21.104716,
+     42.681657
+    ],
+    [
+     21.110291,
+     42.679656
+    ],
+    [
+     21.116783,
+     42.678399
+    ],
+    [
+     21.12375,
+     42.67797
+    ],
+    [
+     21.130717,
+     42.678399
+    ],
+    [
+     21.137209,
+     42.679656
+    ],
+    [
+     21.142784,
+     42.681657
+    ],
+    [
+     21.147061,
+     42.684265
+    ],
+    [
+     21.14975,
+     42.687301
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "gazimestan",
+   "kind": "building",
+   "label": "Gazimestan monument",
+   "at": [
+    21.12375,
+    42.69056
+   ]
+  },
+  {
+   "id": "pristina",
+   "kind": "town",
+   "label": "Pristina",
+   "at": [
+    21.16408,
+    42.66388
+   ]
+  },
+  {
+   "id": "obilic",
+   "kind": "town",
+   "label": "Obilic",
+   "at": [
+    21.06886,
+    42.68643
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "deployment",
+   "title": "Two armies on the Kosovo Field",
+   "time": "Morning, 15 June",
+   "narrative": "The Serbian coalition has come down from the north and the Ottoman host up from the south, and they meet on the open plain a few kilometres north-west of Pristina. Lazar holds the centre, Vuk Brankovic the right and the Bosnian Vlatko Vukovic the left, with the heavy horse massed in front. Murad faces them with the Anatolian troops under Yakub on his left, the Rumelian troops under Bayezid on his right, archers on both wings and the Janissaries in the middle. The numbers are uncertain: the leading estimate is 15,000 to 20,000 for Lazar and 27,000 to 30,000 for Murad.",
+   "positions": {
+    "sr-right": {
+     "at": [
+      21.114574,
+      42.696406
+     ],
+     "facing": 180,
+     "width": 800,
+     "depth": 45,
+     "state": "ready"
+    },
+    "sr-centre": {
+     "at": [
+      21.124362,
+      42.696406
+     ],
+     "facing": 180,
+     "width": 700,
+     "depth": 50,
+     "state": "ready"
+    },
+    "sr-left": {
+     "at": [
+      21.133538,
+      42.696406
+     ],
+     "facing": 180,
+     "width": 800,
+     "depth": 45,
+     "state": "ready"
+    },
+    "sr-knights": {
+     "at": [
+      21.122526,
+      42.694427
+     ],
+     "facing": 180,
+     "width": 800,
+     "depth": 30,
+     "state": "ready"
+    },
+    "sr-horse-w": {
+     "at": [
+      21.107232,
+      42.696406
+     ],
+     "facing": 180,
+     "width": 350,
+     "depth": 30,
+     "state": "ready"
+    },
+    "sr-horse-e": {
+     "at": [
+      21.140268,
+      42.696406
+     ],
+     "facing": 180,
+     "width": 350,
+     "depth": 30,
+     "state": "ready"
+    },
+    "ot-left": {
+     "at": [
+      21.114574,
+      42.684714
+     ],
+     "facing": 0,
+     "width": 800,
+     "depth": 45,
+     "state": "ready"
+    },
+    "ot-janissaries": {
+     "at": [
+      21.124362,
+      42.684714
+     ],
+     "facing": 0,
+     "width": 450,
+     "depth": 45,
+     "state": "ready"
+    },
+    "ot-right": {
+     "at": [
+      21.133538,
+      42.684714
+     ],
+     "facing": 0,
+     "width": 800,
+     "depth": 45,
+     "state": "ready"
+    },
+    "ot-archers-w": {
+     "at": [
+      21.114574,
+      42.686063
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 15,
+     "state": "ready",
+     "conjectural": true
+    },
+    "ot-archers-e": {
+     "at": [
+      21.133538,
+      42.686063
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 15,
+     "state": "ready",
+     "conjectural": true
+    },
+    "ot-camels": {
+     "at": [
+      21.124362,
+      42.686243
+     ],
+     "facing": 0,
+     "width": 350,
+     "depth": 15,
+     "state": "ready",
+     "conjectural": true
+    },
+    "ot-guard": {
+     "at": [
+      21.124362,
+      42.682016
+     ],
+     "facing": 0,
+     "width": 450,
+     "depth": 30,
+     "state": "ready",
+     "conjectural": true
+    },
+    "ot-cav-w": {
+     "at": [
+      21.108456,
+      42.683365
+     ],
+     "facing": 0,
+     "width": 450,
+     "depth": 30,
+     "state": "ready",
+     "conjectural": true
+    },
+    "ot-cav-e": {
+     "at": [
+      21.140268,
+      42.683365
+     ],
+     "facing": 0,
+     "width": 450,
+     "depth": 30,
+     "state": "ready",
+     "conjectural": true
+    },
+    "lazar": {
+     "with": "sr-centre"
+    },
+    "vuk": {
+     "with": "sr-right"
+    },
+    "vlatko": {
+     "with": "sr-left"
+    },
+    "murad": {
+     "with": "ot-guard"
+    },
+    "yakub": {
+     "with": "ot-left"
+    },
+    "bayezid": {
+     "with": "ot-right"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      21.124362,
+      42.69056
+     ],
+     "text": "Ground between the lines",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "archers",
+   "title": "Archers open the fight",
+   "time": "Early morning",
+   "narrative": "The fighting opens with Ottoman archers shooting at the Serbian horse, whose knights then make ready to charge. In the Ottoman account Murad has set camels in front of his line to frighten the enemy horses, and a Florentine letter later speaks of a circle of chained camels around the sultan's tent. The detail is reported, not proven, so the camel screen here is a reconstruction. The Serbian knights form up in a wedge and aim at the Ottoman left, where Yakub's Anatolians stand.",
+   "positions": {
+    "ot-archers-w": {
+     "at": [
+      21.114574,
+      42.687862
+     ],
+     "state": "engaged"
+    },
+    "ot-archers-e": {
+     "at": [
+      21.133538,
+      42.687862
+     ]
+    },
+    "sr-knights": {
+     "at": [
+      21.120691,
+      42.693528
+     ],
+     "shape": "wedge",
+     "width": 700,
+     "depth": 60
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-archers-w",
+     "type": "advance",
+     "path": [
+      [
+       21.114574,
+       42.686063
+      ],
+      [
+       21.114574,
+       42.687862
+      ]
+     ]
+    },
+    {
+     "unit": "ot-archers-e",
+     "type": "advance",
+     "path": [
+      [
+       21.133538,
+       42.686063
+      ],
+      [
+       21.133538,
+       42.687862
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      21.114574,
+      42.689211
+     ],
+     "text": "Arrow volleys on the knights",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "charge",
+   "title": "The knights' charge",
+   "time": "Mid-morning",
+   "narrative": "The Serbian heavy horse drives into the Ottoman left and breaks through it. This is the best moment of the day for the coalition: the wing commanded by Yakub Celebi is badly hurt. Against the centre and the right the charge does less, because the Janissaries and Bayezid's Rumelians stand firm. The knights, deep in the enemy position, have spent their momentum and are now exposed.",
+   "positions": {
+    "ot-archers-w": {
+     "at": [
+      21.113962,
+      42.685884
+     ],
+     "state": "wavering"
+    },
+    "sr-knights": {
+     "at": [
+      21.115185,
+      42.686243
+     ],
+     "facing": 360,
+     "width": 600,
+     "state": "engaged"
+    },
+    "ot-left": {
+     "at": [
+      21.114574,
+      42.683815
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-archers-w",
+     "type": "retreat",
+     "path": [
+      [
+       21.114574,
+       42.687862
+      ],
+      [
+       21.113962,
+       42.685884
+      ]
+     ]
+    },
+    {
+     "unit": "sr-knights",
+     "type": "charge",
+     "path": [
+      [
+       21.120691,
+       42.693528
+      ],
+      [
+       21.115185,
+       42.686243
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      21.114941,
+      42.684984
+     ],
+     "text": "Yakub's wing broken",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "counter",
+   "title": "Light horse hit back",
+   "time": "Late morning",
+   "narrative": "When the charge runs out of strength, light Ottoman cavalry and light infantry counterattack the knights. What was an advantage a few minutes earlier, heavy armour and heavy horses, now works against the Serbs in the churning melee. The knights are worn down and pushed back, and the Ottoman left closes up again. The Serbian charge has hurt the enemy without ending the battle.",
+   "positions": {
+    "ot-cav-w": {
+     "at": [
+      21.108456,
+      42.686783
+     ],
+     "state": "engaged",
+     "width": 400
+    },
+    "ot-left": {
+     "at": [
+      21.114574,
+      42.684714
+     ],
+     "state": "engaged"
+    },
+    "sr-knights": {
+     "at": [
+      21.115797,
+      42.687412
+     ],
+     "facing": 180,
+     "state": "wavering"
+    },
+    "sr-right": {
+     "at": [
+      21.114574,
+      42.694157
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-cav-w",
+     "type": "charge",
+     "path": [
+      [
+       21.108456,
+       42.683365
+      ],
+      [
+       21.108456,
+       42.686783
+      ]
+     ]
+    },
+    {
+     "unit": "sr-knights",
+     "type": "retreat",
+     "path": [
+      [
+       21.115185,
+       42.686243
+      ],
+      [
+       21.115797,
+       42.687412
+      ]
+     ]
+    },
+    {
+     "unit": "sr-right",
+     "type": "advance",
+     "path": [
+      [
+       21.114574,
+       42.696406
+      ],
+      [
+       21.114574,
+       42.694157
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "centre",
+   "title": "The centre and the Bosnians",
+   "time": "Midday",
+   "narrative": "In the centre the Serbian foot under Lazar drives the Ottoman line back. On the other wing Vlatko Vukovic's Bosnians meet Bayezid's wing and barely let it advance, inflicting losses far heavier than their own. Murad stands behind the Janissaries with his cavalry guard while the issue hangs. Both flanks still hold, and the Bosnians begin to drift toward the centre to cover the losses of the Serbian infantry.",
+   "positions": {
+    "sr-centre": {
+     "at": [
+      21.124362,
+      42.691459
+     ],
+     "state": "engaged"
+    },
+    "ot-janissaries": {
+     "at": [
+      21.124362,
+      42.689211
+     ],
+     "state": "engaged"
+    },
+    "sr-left": {
+     "at": [
+      21.133538,
+      42.69056
+     ],
+     "state": "engaged"
+    },
+    "ot-right": {
+     "at": [
+      21.133538,
+      42.689211
+     ],
+     "state": "engaged"
+    },
+    "ot-cav-w": {
+     "at": [
+      21.112127,
+      42.687862
+     ]
+    },
+    "sr-horse-e": {
+     "at": [
+      21.140268,
+      42.691459
+     ],
+     "state": "engaged"
+    },
+    "ot-cav-e": {
+     "at": [
+      21.142103,
+      42.689211
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sr-centre",
+     "type": "advance",
+     "path": [
+      [
+       21.124362,
+       42.696406
+      ],
+      [
+       21.124362,
+       42.691459
+      ]
+     ]
+    },
+    {
+     "unit": "ot-janissaries",
+     "type": "retreat",
+     "path": [
+      [
+       21.124362,
+       42.684714
+      ],
+      [
+       21.124362,
+       42.689211
+      ]
+     ]
+    },
+    {
+     "unit": "sr-left",
+     "type": "advance",
+     "path": [
+      [
+       21.133538,
+       42.696406
+      ],
+      [
+       21.133538,
+       42.69056
+      ]
+     ]
+    },
+    {
+     "unit": "ot-right",
+     "type": "retreat",
+     "path": [
+      [
+       21.133538,
+       42.684714
+      ],
+      [
+       21.133538,
+       42.689211
+      ]
+     ]
+    },
+    {
+     "unit": "sr-horse-e",
+     "type": "advance",
+     "path": [
+      [
+       21.140268,
+       42.696406
+      ],
+      [
+       21.140268,
+       42.691459
+      ]
+     ]
+    },
+    {
+     "unit": "ot-cav-e",
+     "type": "advance",
+     "path": [
+      [
+       21.140268,
+       42.683365
+      ],
+      [
+       21.142103,
+       42.689211
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "murad",
+   "title": "The sultan is killed",
+   "time": "Time disputed",
+   "narrative": "Murad dies on the field, the only Ottoman sultan ever killed in battle. Serbian tradition names Milos Obilic, who pretended to desert and stabbed Murad when brought before him. A Florentine letter of 1389 speaks of twelve lords cutting their way to the tent. Accounts disagree on who did it and even when: early, mid-battle or after the fight turned. The marker shows only the area; the sequence of events is uncertain.",
+   "positions": {
+    "murad": {
+     "at": [
+      21.124362,
+      42.683365
+     ],
+     "state": "killed",
+     "conjectural": true
+    },
+    "ot-guard": {
+     "at": [
+      21.124362,
+      42.683365
+     ],
+     "state": "engaged"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      21.124362,
+      42.682916
+     ],
+     "text": "Murad I killed",
+     "kind": "death",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "bayezid",
+   "title": "Bayezid turns the day",
+   "time": "Afternoon",
+   "narrative": "With his father dead, Bayezid leads a fierce counterattack on the Ottoman right. The Serbs, already thinned by hours of hand-to-hand fighting, are pushed back, and later in the day the Ottoman line prevails and breaks the Serbian infantry. The Bosnians, drawn toward the middle, keep the flanks from collapsing, but the centre is lost.",
+   "positions": {
+    "ot-right": {
+     "at": [
+      21.133538,
+      42.691909
+     ]
+    },
+    "ot-janissaries": {
+     "at": [
+      21.124362,
+      42.692359
+     ]
+    },
+    "sr-centre": {
+     "at": [
+      21.124362,
+      42.693708
+     ],
+     "state": "wavering"
+    },
+    "sr-left": {
+     "at": [
+      21.130479,
+      42.692808
+     ]
+    },
+    "ot-cav-e": {
+     "at": [
+      21.139044,
+      42.693258
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-right",
+     "type": "charge",
+     "path": [
+      [
+       21.133538,
+       42.689211
+      ],
+      [
+       21.133538,
+       42.691909
+      ]
+     ]
+    },
+    {
+     "unit": "ot-janissaries",
+     "type": "advance",
+     "path": [
+      [
+       21.124362,
+       42.689211
+      ],
+      [
+       21.124362,
+       42.692359
+      ]
+     ]
+    },
+    {
+     "unit": "sr-centre",
+     "type": "retreat",
+     "path": [
+      [
+       21.124362,
+       42.691459
+      ],
+      [
+       21.124362,
+       42.693708
+      ]
+     ]
+    },
+    {
+     "unit": "sr-left",
+     "type": "retreat",
+     "path": [
+      [
+       21.133538,
+       42.69056
+      ],
+      [
+       21.130479,
+       42.692808
+      ]
+     ]
+    },
+    {
+     "unit": "ot-cav-e",
+     "type": "flank",
+     "path": [
+      [
+       21.142103,
+       42.689211
+      ],
+      [
+       21.139044,
+       42.693258
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vuk",
+   "title": "Brankovic leaves the field",
+   "time": "Late afternoon",
+   "narrative": "Vuk Brankovic sees the day is lost once Lazar is taken, and withdraws with as many men as he can save. A later Serbian tradition, first written down by Mavro Orbini in 1601, makes this a betrayal of Lazar, but the claim is largely rejected as unfounded. His departure uncovers the Serbian right, and the remaining Bosnian and Serbian forces conclude that victory is out of reach.",
+   "positions": {
+    "sr-right": {
+     "at": [
+      21.111515,
+      42.698654
+     ],
+     "state": "ready"
+    },
+    "sr-horse-w": {
+     "at": [
+      21.107232,
+      42.699104
+     ]
+    },
+    "ot-left": {
+     "at": [
+      21.114574,
+      42.691459
+     ]
+    },
+    "lazar": {
+     "at": [
+      21.124362,
+      42.695057
+     ],
+     "state": "captured",
+     "by": "ottoman"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sr-right",
+     "type": "retreat",
+     "path": [
+      [
+       21.114574,
+       42.694157
+      ],
+      [
+       21.111515,
+       42.698654
+      ]
+     ]
+    },
+    {
+     "unit": "sr-horse-w",
+     "type": "retreat",
+     "path": [
+      [
+       21.107232,
+       42.696406
+      ],
+      [
+       21.107232,
+       42.699104
+      ]
+     ]
+    },
+    {
+     "unit": "ot-left",
+     "type": "advance",
+     "path": [
+      [
+       21.114574,
+       42.684714
+      ],
+      [
+       21.114574,
+       42.691459
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      21.124362,
+      42.695596
+     ],
+     "text": "Lazar captured",
+     "kind": "capture",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "rout",
+   "title": "The coalition yields the field",
+   "time": "Evening",
+   "narrative": "The remnants of Lazar's army give up the ground. Most of the Serbian infantry is routed, the Bosnian contingent withdraws and the Ottomans keep the field. Both armies are shattered. Lazar is dead, Murad is dead and the casualty figures are described only as very heavy, with no reliable count. Neither side's report is neutral, so the sense of who won is itself disputed.",
+   "positions": {
+    "sr-centre": {
+     "at": [
+      21.124362,
+      42.697755
+     ],
+     "state": "routed"
+    },
+    "sr-left": {
+     "at": [
+      21.132315,
+      42.697755
+     ],
+     "state": "wavering"
+    },
+    "sr-knights": {
+     "at": [
+      21.115797,
+      42.696855
+     ],
+     "state": "routed"
+    },
+    "sr-horse-e": {
+     "at": [
+      21.140268,
+      42.697755
+     ],
+     "state": "wavering"
+    },
+    "ot-janissaries": {
+     "at": [
+      21.124362,
+      42.694157
+     ],
+     "state": "ready"
+    },
+    "ot-right": {
+     "at": [
+      21.133538,
+      42.693708
+     ],
+     "state": "ready"
+    },
+    "ot-left": {
+     "at": [
+      21.114574,
+      42.693258
+     ],
+     "state": "ready"
+    },
+    "ot-cav-w": {
+     "at": [
+      21.112127,
+      42.694607
+     ]
+    },
+    "ot-cav-e": {
+     "at": [
+      21.139044,
+      42.695506
+     ]
+    },
+    "lazar": {
+     "state": "killed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sr-centre",
+     "type": "rout",
+     "path": [
+      [
+       21.124362,
+       42.693708
+      ],
+      [
+       21.124362,
+       42.697755
+      ]
+     ]
+    },
+    {
+     "unit": "sr-left",
+     "type": "retreat",
+     "path": [
+      [
+       21.130479,
+       42.692808
+      ],
+      [
+       21.132315,
+       42.697755
+      ]
+     ]
+    },
+    {
+     "unit": "sr-knights",
+     "type": "rout",
+     "path": [
+      [
+       21.115797,
+       42.687412
+      ],
+      [
+       21.115797,
+       42.696855
+      ]
+     ]
+    },
+    {
+     "unit": "sr-horse-e",
+     "type": "retreat",
+     "path": [
+      [
+       21.140268,
+       42.691459
+      ],
+      [
+       21.140268,
+       42.697755
+      ]
+     ]
+    },
+    {
+     "unit": "ot-cav-w",
+     "type": "pursuit",
+     "path": [
+      [
+       21.112127,
+       42.687862
+      ],
+      [
+       21.112127,
+       42.694607
+      ]
+     ]
+    },
+    {
+     "unit": "ot-cav-e",
+     "type": "pursuit",
+     "path": [
+      [
+       21.139044,
+       42.693258
+      ],
+      [
+       21.139044,
+       42.695506
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "What the field left",
+   "time": "Evening and after",
+   "narrative": "The Ottoman army holds the plain and the Serbian army has gone. Moravian Serbia can never again field a large force, while the Ottomans draw new reserves from Anatolia. The Serbian principalities not already vassals become so in the following years. In Europe the report that Murad had died was taken as proof of a Christian victory: King Tvrtko wrote to Trogir and Florence claiming exactly that. The battle later became the centre of the Kosovo Myth, remembered each year on Vidovdan.",
+   "positions": {
+    "ot-janissaries": {
+     "at": [
+      21.124362,
+      42.694607
+     ]
+    },
+    "ot-guard": {
+     "at": [
+      21.124362,
+      42.691459
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-guard",
+     "type": "advance",
+     "path": [
+      [
+       21.124362,
+       42.683365
+      ],
+      [
+       21.124362,
+       42.691459
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      21.124362,
+      42.692808
+     ],
+     "text": "Field held by the Ottomans",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  }
+ ]
+}

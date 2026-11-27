@@ -1,0 +1,7570 @@
+{
+ "schema": 3,
+ "slug": "seven-years-war",
+ "kind": "war",
+ "entity": {
+  "name": "Seven Years' War",
+  "wikidata": "Q33143"
+ },
+ "chronicle": {
+  "slug": "seven-years-war-1756-1763-c-1755-1764-ce"
+ },
+ "title": "The Seven Years' War, 1756–1763",
+ "date_label": "1756–1763",
+ "year": 1756,
+ "period": {
+  "start": {
+   "year": 1756
+  },
+  "end": {
+   "year": 1763
+  }
+ },
+ "camera": {
+  "center": [
+   10.0,
+   49.5
+  ],
+  "zoom": 4.3
+ },
+ "intro": "The Seven Years' War, fought from 1756 to 1763, was the first conflict to span the globe. It grew out of a reversal of alliances: Britain joined Prussia, while France and Austria, enemies for centuries, joined forces with Russia against Frederick II, who held Silesia. In Europe Frederick fought off Austrians, Russians, French and Swedes from Saxony to the Baltic, winning at Rossbach and Leuthen and nearly losing everything at Kunersdorf. Overseas Britain, under Pitt, used its navy to take Louisbourg and Quebec and to destroy French fleets at Lagos and Quiberon Bay, while Clive and Coote broke French power in India. Spain joined France in 1762 and lost Havana and Manila. This map follows the war theatre by theatre in seventeen steps. The marches, sea passages and shaded areas are reconstructions.",
+ "outcome": "The Anglo-Prussian side won. Britain gained New France and Florida, France kept its sugar islands, and Prussia kept Silesia.",
+ "uncertainty": "Every march and sea passage is a reconstruction through the towns the sources name: the lines for Frederick's columns in Saxony and Bohemia, the routes to Rossbach, Leuthen, Olmütz, Zorndorf and Hochkirch, the Russian advance from Königsberg, Ferdinand's march from Emden, the French advance on Hastenbeck, the Hanoverian retreat, the voyages to Minorca, Lagos, Quiberon Bay, Louisbourg, Quebec, Havana and Manila, and the routes to Oswego, Fort William Henry, Plassey and Wandiwash. The sources give no departure port for the Manila expedition, only India; Madras is assumed. The site of Lagos has no Wikidata point and is placed east of the town; the Minorca point sits off the coast. The shaded areas (Saxony, East Prussia, Bengal, New France) are hulls around named places, not borders. The assault at Fort Duquesne is dated 13 or 14 September in different sources; the fort itself was burned by the French on 24 November 1758. Units' positions, dates given only as a year (Oswego, Plassey, Pondicherry) and the Hochkirch, Kolín, Maxen and Liegnitz points are approximate.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Britain, Prussia and allies",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "France, Austria, Russia, Spain",
+   "style": "fill"
+  },
+  {
+   "swatch": "#475569",
+   "label": "March or voyage (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Seven Years' War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Seven_Years%27_War",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Minorca (1756) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Minorca_(1756)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Lagos — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Lagos",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Louisbourg (1758) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Louisbourg_(1758)",
+   "kind": "web"
+  },
+  {
+   "title": "Fort Duquesne — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fort_Duquesne",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Havana — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Havana",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Manila (1762) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1762)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "alliance",
+   "name": "Britain, Prussia and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Kingdom of Great Britain",
+    "wikidata": "Q161885"
+   },
+   "commanders": [
+    {
+     "name": "Frederick II of Prussia",
+     "wikidata": "Q33550",
+     "role": "king of Prussia"
+    },
+    {
+     "name": "William Pitt",
+     "wikidata": "Q208663",
+     "role": "British minister"
+    },
+    {
+     "name": "James Wolfe",
+     "wikidata": "Q379812",
+     "role": "Louisbourg and Quebec"
+    },
+    {
+     "name": "Robert Clive",
+     "wikidata": "Q162296",
+     "role": "Plassey"
+    },
+    {
+     "name": "Edward Hawke",
+     "wikidata": "Q333560",
+     "role": "Quiberon Bay"
+    },
+    {
+     "name": "Duke Ferdinand of Brunswick-Wolfenbüttel",
+     "wikidata": "Q215480",
+     "role": "allied army in the west"
+    }
+   ]
+  },
+  {
+   "id": "coalition",
+   "name": "France, Austria, Russia, Spain and allies",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of France",
+    "wikidata": "Q70972"
+   },
+   "commanders": [
+    {
+     "name": "Maria Theresa",
+     "wikidata": "Q131706",
+     "role": "ruler of Austria"
+    },
+    {
+     "name": "Leopold Joseph von Daun",
+     "wikidata": "Q93365",
+     "role": "Austrian marshal"
+    },
+    {
+     "name": "Louis-Joseph de Montcalm",
+     "wikidata": "Q453589",
+     "role": "New France"
+    },
+    {
+     "name": "Charles, Prince of Soubise",
+     "wikidata": "Q658916",
+     "role": "Rossbach"
+    },
+    {
+     "name": "Pyotr Saltykov",
+     "wikidata": "Q663376",
+     "role": "Russian commander"
+    },
+    {
+     "name": "Charles III of Spain",
+     "wikidata": "Q36234",
+     "role": "entered the war 1762"
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "byng",
+   "side": "alliance",
+   "kind": "fleet",
+   "label": "Byng's squadron"
+  },
+  {
+   "id": "fr-toulon",
+   "side": "coalition",
+   "kind": "fleet",
+   "label": "French fleet from Toulon"
+  },
+  {
+   "id": "frederick",
+   "side": "alliance",
+   "kind": "army",
+   "label": "Frederick's army"
+  },
+  {
+   "id": "browne",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Browne's Austrians"
+  },
+  {
+   "id": "saxons",
+   "side": "coalition",
+   "kind": "army",
+   "label": "The Saxon army"
+  },
+  {
+   "id": "montcalm",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Montcalm's army"
+  },
+  {
+   "id": "clive",
+   "side": "alliance",
+   "kind": "army",
+   "label": "Clive's army"
+  },
+  {
+   "id": "siraj",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Siraj ud-Daulah's host"
+  },
+  {
+   "id": "daun",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Daun's Austrians"
+  },
+  {
+   "id": "french-west",
+   "side": "coalition",
+   "kind": "army",
+   "label": "French army in Westphalia"
+  },
+  {
+   "id": "hanover-army",
+   "side": "alliance",
+   "kind": "army",
+   "label": "Hanoverian army (Cumberland)"
+  },
+  {
+   "id": "soubise",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Soubise's French and Imperial army"
+  },
+  {
+   "id": "russians",
+   "side": "coalition",
+   "kind": "army",
+   "label": "The Russian army"
+  },
+  {
+   "id": "ferdinand",
+   "side": "alliance",
+   "kind": "army",
+   "label": "Ferdinand of Brunswick's army"
+  },
+  {
+   "id": "boscawen-1758",
+   "side": "alliance",
+   "kind": "fleet",
+   "label": "Boscawen's fleet and Amherst's army"
+  },
+  {
+   "id": "forbes",
+   "side": "alliance",
+   "kind": "army",
+   "label": "British army before Fort Duquesne"
+  },
+  {
+   "id": "wolfe",
+   "side": "alliance",
+   "kind": "army",
+   "label": "Wolfe's army"
+  },
+  {
+   "id": "amherst-1760",
+   "side": "alliance",
+   "kind": "army",
+   "label": "British army to Montreal"
+  },
+  {
+   "id": "la-clue",
+   "side": "coalition",
+   "kind": "fleet",
+   "label": "La Clue's fleet"
+  },
+  {
+   "id": "boscawen",
+   "side": "alliance",
+   "kind": "fleet",
+   "label": "Boscawen's fleet"
+  },
+  {
+   "id": "conflans",
+   "side": "coalition",
+   "kind": "fleet",
+   "label": "Conflans' fleet"
+  },
+  {
+   "id": "hawke",
+   "side": "alliance",
+   "kind": "fleet",
+   "label": "Hawke's fleet"
+  },
+  {
+   "id": "coote",
+   "side": "alliance",
+   "kind": "army",
+   "label": "Coote's army"
+  },
+  {
+   "id": "lally",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Lally's army"
+  },
+  {
+   "id": "austrians",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Austrians at Schweidnitz"
+  },
+  {
+   "id": "havana-fleet",
+   "side": "alliance",
+   "kind": "fleet",
+   "label": "Havana expedition"
+  },
+  {
+   "id": "manila-fleet",
+   "side": "alliance",
+   "kind": "fleet",
+   "label": "Manila expedition"
+  }
+ ],
+ "features": [
+  {
+   "id": "london",
+   "kind": "city",
+   "label": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ],
+   "active": false,
+   "side": "alliance"
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ],
+   "active": false,
+   "side": "coalition"
+  },
+  {
+   "id": "vienna",
+   "kind": "city",
+   "label": "Vienna",
+   "at": [
+    16.3738,
+    48.2082
+   ],
+   "active": false,
+   "side": "coalition"
+  },
+  {
+   "id": "berlin",
+   "kind": "city",
+   "label": "Berlin",
+   "at": [
+    13.39513,
+    52.51739
+   ],
+   "active": false,
+   "side": "alliance",
+   "entity": {
+    "name": "Berlin",
+    "wikidata": "Q64"
+   }
+  },
+  {
+   "id": "dresden",
+   "kind": "city",
+   "label": "Dresden",
+   "at": [
+    13.73814,
+    51.04933
+   ],
+   "active": false,
+   "side": "alliance",
+   "entity": {
+    "name": "Dresden",
+    "wikidata": "Q1731"
+   }
+  },
+  {
+   "id": "pirna",
+   "kind": "city",
+   "label": "Pirna",
+   "at": [
+    13.94028,
+    50.96222
+   ],
+   "active": false,
+   "side": "alliance"
+  },
+  {
+   "id": "prague",
+   "kind": "city",
+   "label": "Prague",
+   "at": [
+    14.42125,
+    50.08747
+   ],
+   "active": false,
+   "side": "coalition",
+   "entity": {
+    "name": "Prague",
+    "wikidata": "Q1085"
+   }
+  },
+  {
+   "id": "olmutz",
+   "kind": "city",
+   "label": "Olmütz",
+   "at": [
+    17.25114,
+    49.59406
+   ],
+   "active": false,
+   "side": "coalition"
+  },
+  {
+   "id": "kolberg",
+   "kind": "city",
+   "label": "Kolberg",
+   "at": [
+    15.57655,
+    54.17607
+   ],
+   "active": false,
+   "side": "alliance"
+  },
+  {
+   "id": "schweidnitz",
+   "kind": "city",
+   "label": "Schweidnitz",
+   "at": [
+    16.48705,
+    50.84248
+   ],
+   "active": false,
+   "side": "alliance"
+  },
+  {
+   "id": "konigsberg",
+   "kind": "city",
+   "label": "Königsberg",
+   "at": [
+    20.51058,
+    54.71013
+   ],
+   "active": false,
+   "side": "alliance"
+  },
+  {
+   "id": "gibraltar",
+   "kind": "city",
+   "label": "Gibraltar",
+   "at": [
+    -5.34748,
+    36.12859
+   ],
+   "active": false,
+   "side": "alliance"
+  },
+  {
+   "id": "toulon",
+   "kind": "city",
+   "label": "Toulon",
+   "at": [
+    5.93049,
+    43.12573
+   ],
+   "active": false,
+   "side": "coalition"
+  },
+  {
+   "id": "mahon",
+   "kind": "city",
+   "label": "Mahón (Fort St Philip)",
+   "at": [
+    4.26621,
+    39.88949
+   ],
+   "active": false,
+   "side": "alliance"
+  },
+  {
+   "id": "lagos-port",
+   "kind": "city",
+   "label": "Lagos",
+   "at": [
+    -8.67287,
+    37.1028
+   ],
+   "active": false
+  },
+  {
+   "id": "brest",
+   "kind": "city",
+   "label": "Brest",
+   "at": [
+    -4.48511,
+    48.39123
+   ],
+   "active": false,
+   "side": "coalition"
+  },
+  {
+   "id": "montreal",
+   "kind": "city",
+   "label": "Montreal",
+   "at": [
+    -73.567,
+    45.5
+   ],
+   "active": false,
+   "side": "coalition",
+   "entity": {
+    "name": "Montreal",
+    "wikidata": "Q340"
+   }
+  },
+  {
+   "id": "quebec",
+   "kind": "city",
+   "label": "Quebec",
+   "at": [
+    -71.20841,
+    46.81374
+   ],
+   "active": false,
+   "side": "coalition",
+   "entity": {
+    "name": "Quebec",
+    "wikidata": "Q2145"
+   }
+  },
+  {
+   "id": "halifax",
+   "kind": "city",
+   "label": "Halifax",
+   "at": [
+    -63.58595,
+    44.64862
+   ],
+   "active": false,
+   "side": "alliance"
+  },
+  {
+   "id": "louisbourg",
+   "kind": "city",
+   "label": "Louisbourg",
+   "at": [
+    -59.97028,
+    45.92139
+   ],
+   "active": false,
+   "side": "coalition"
+  },
+  {
+   "id": "oswego",
+   "kind": "city",
+   "label": "Fort Oswego",
+   "at": [
+    -76.50689,
+    43.46568
+   ],
+   "active": false,
+   "side": "alliance"
+  },
+  {
+   "id": "frontenac",
+   "kind": "city",
+   "label": "Fort Frontenac",
+   "at": [
+    -76.47785,
+    44.23338
+   ],
+   "active": false,
+   "side": "coalition"
+  },
+  {
+   "id": "ticonderoga",
+   "kind": "city",
+   "label": "Carillon (Ticonderoga)",
+   "at": [
+    -73.39,
+    43.84
+   ],
+   "active": false,
+   "side": "coalition"
+  },
+  {
+   "id": "duquesne",
+   "kind": "city",
+   "label": "Fort Duquesne",
+   "at": [
+    -80.01094,
+    40.44163
+   ],
+   "active": false,
+   "side": "coalition",
+   "entity": {
+    "name": "Fort Duquesne",
+    "wikidata": "Q209679"
+   }
+  },
+  {
+   "id": "calcutta",
+   "kind": "city",
+   "label": "Calcutta",
+   "at": [
+    88.363,
+    22.572
+   ],
+   "active": false,
+   "side": "coalition",
+   "entity": {
+    "name": "Calcutta",
+    "wikidata": "Q1348"
+   }
+  },
+  {
+   "id": "chandernagar",
+   "kind": "city",
+   "label": "Chandernagar",
+   "at": [
+    88.37035,
+    22.86392
+   ],
+   "active": false,
+   "side": "coalition"
+  },
+  {
+   "id": "murshidabad",
+   "kind": "city",
+   "label": "Murshidabad",
+   "at": [
+    88.27213,
+    24.1746
+   ],
+   "active": false,
+   "side": "coalition"
+  },
+  {
+   "id": "madras",
+   "kind": "city",
+   "label": "Madras",
+   "at": [
+    80.2808,
+    13.08009
+   ],
+   "active": false,
+   "side": "alliance"
+  },
+  {
+   "id": "pondicherry",
+   "kind": "city",
+   "label": "Pondicherry",
+   "at": [
+    79.83064,
+    11.93406
+   ],
+   "active": false,
+   "side": "coalition"
+  },
+  {
+   "id": "barbados",
+   "kind": "city",
+   "label": "Barbados",
+   "at": [
+    -59.61842,
+    13.09778
+   ],
+   "active": false,
+   "side": "alliance"
+  },
+  {
+   "id": "manila",
+   "kind": "city",
+   "label": "Manila",
+   "at": [
+    120.9775,
+    14.58
+   ],
+   "active": false,
+   "side": "coalition",
+   "entity": {
+    "name": "Manila",
+    "wikidata": "Q1461"
+   }
+  },
+  {
+   "id": "havana",
+   "kind": "city",
+   "label": "Havana",
+   "at": [
+    -82.3598,
+    23.1368
+   ],
+   "active": false,
+   "side": "coalition",
+   "entity": {
+    "name": "Havana",
+    "wikidata": "Q1563"
+   }
+  },
+  {
+   "id": "lobositz",
+   "kind": "site",
+   "label": "Lobositz, 1756",
+   "at": [
+    14.03333,
+    50.51278
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Lobositz",
+    "wikidata": "Q694478"
+   }
+  },
+  {
+   "id": "prague-battle",
+   "kind": "site",
+   "label": "Prague, 1757",
+   "at": [
+    14.557,
+    50.076
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Prague",
+    "wikidata": "Q223622"
+   }
+  },
+  {
+   "id": "kolin",
+   "kind": "site",
+   "label": "Kolín, 1757",
+   "at": [
+    15.20116,
+    50.02889
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hastenbeck",
+   "kind": "site",
+   "label": "Hastenbeck, 1757",
+   "at": [
+    9.41694,
+    52.08061
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Hastenbeck",
+    "wikidata": "Q677959"
+   }
+  },
+  {
+   "id": "rossbach",
+   "kind": "site",
+   "label": "Rossbach, 1757",
+   "at": [
+    11.89444,
+    51.26944
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Rossbach",
+    "wikidata": "Q573972"
+   }
+  },
+  {
+   "id": "leuthen",
+   "kind": "site",
+   "label": "Leuthen, 1757",
+   "at": [
+    16.75253,
+    51.15211
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Leuthen",
+    "wikidata": "Q313435"
+   }
+  },
+  {
+   "id": "domstadtl",
+   "kind": "site",
+   "label": "Domstadtl, 1758",
+   "at": [
+    17.44333,
+    49.73833
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Domstadtl",
+    "wikidata": "Q331725"
+   }
+  },
+  {
+   "id": "zorndorf",
+   "kind": "site",
+   "label": "Zorndorf, 1758",
+   "at": [
+    14.65444,
+    52.67194
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Zorndorf",
+    "wikidata": "Q663405"
+   }
+  },
+  {
+   "id": "krefeld",
+   "kind": "site",
+   "label": "Krefeld, 1758",
+   "at": [
+    6.5109,
+    51.3028
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Krefeld",
+    "wikidata": "Q663450"
+   }
+  },
+  {
+   "id": "hochkirch",
+   "kind": "site",
+   "label": "Hochkirch, 1758",
+   "at": [
+    14.56896,
+    51.14901
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kunersdorf",
+   "kind": "site",
+   "label": "Kunersdorf, 1759",
+   "at": [
+    14.61278,
+    52.35306
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Kunersdorf",
+    "wikidata": "Q170400"
+   }
+  },
+  {
+   "id": "maxen",
+   "kind": "site",
+   "label": "Maxen, 1759",
+   "at": [
+    13.80161,
+    50.92512
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "legnica",
+   "kind": "site",
+   "label": "Liegnitz, 1760",
+   "at": [
+    16.16032,
+    51.20816
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "torgau",
+   "kind": "site",
+   "label": "Torgau, 1760",
+   "at": [
+    12.9146,
+    51.5733
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Torgau",
+    "wikidata": "Q688802"
+   }
+  },
+  {
+   "id": "freiberg",
+   "kind": "site",
+   "label": "Freiberg, 1762",
+   "at": [
+    13.34289,
+    50.91694
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hubertusburg",
+   "kind": "site",
+   "label": "Hubertusburg, 1763",
+   "at": [
+    12.9398,
+    51.2774
+   ],
+   "active": false,
+   "entity": {
+    "name": "Peace of Hubertusburg",
+    "wikidata": "Q698686"
+   }
+  },
+  {
+   "id": "minorca-battle",
+   "kind": "site",
+   "label": "Minorca, 1756",
+   "at": [
+    4.35,
+    39.89
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Battle of Minorca",
+    "wikidata": "Q1196554"
+   }
+  },
+  {
+   "id": "lagos-battle",
+   "kind": "site",
+   "label": "Lagos, 1759 (approximate)",
+   "at": [
+    -8.5,
+    36.97
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Battle of Lagos",
+    "wikidata": "Q464226"
+   }
+  },
+  {
+   "id": "quiberon",
+   "kind": "site",
+   "label": "Quiberon Bay, 1759",
+   "at": [
+    -3.0,
+    47.51667
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Quiberon Bay",
+    "wikidata": "Q450318"
+   }
+  },
+  {
+   "id": "wm-henry",
+   "kind": "site",
+   "label": "Fort William Henry, 1757",
+   "at": [
+    -73.71111,
+    43.42028
+   ],
+   "active": false,
+   "entity": {
+    "name": "Siege of Fort William Henry",
+    "wikidata": "Q2080325"
+   }
+  },
+  {
+   "id": "plains",
+   "kind": "site",
+   "label": "Plains of Abraham, 1759",
+   "at": [
+    -71.22,
+    46.80167
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of the Plains of Abraham",
+    "wikidata": "Q311726"
+   }
+  },
+  {
+   "id": "plassey",
+   "kind": "site",
+   "label": "Plassey, 1757",
+   "at": [
+    88.245007,
+    23.784142
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Plassey",
+    "wikidata": "Q203233"
+   }
+  },
+  {
+   "id": "wandiwash",
+   "kind": "site",
+   "label": "Wandiwash, 1760",
+   "at": [
+    79.62,
+    12.5
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Wandiwash",
+    "wikidata": "Q658845"
+   }
+  },
+  {
+   "id": "saxony-occupied",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Saxony under Prussian occupation",
+   "side": "alliance",
+   "area": [
+    [
+     12.9769,
+     50.6563
+    ],
+    [
+     12.8115,
+     50.6658
+    ],
+    [
+     12.6825,
+     50.7323
+    ],
+    [
+     12.1369,
+     51.2395
+    ],
+    [
+     12.0868,
+     51.3382
+    ],
+    [
+     12.1322,
+     51.4378
+    ],
+    [
+     12.2095,
+     51.4881
+    ],
+    [
+     12.7503,
+     51.7215
+    ],
+    [
+     12.9086,
+     51.7531
+    ],
+    [
+     13.1133,
+     51.7043
+    ],
+    [
+     14.1392,
+     51.0914
+    ],
+    [
+     14.2258,
+     50.9636
+    ],
+    [
+     14.1778,
+     50.8626
+    ],
+    [
+     14.0486,
+     50.7958
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "east-prussia-russian",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "East Prussia under Russian occupation",
+   "side": "coalition",
+   "area": [
+    [
+     20.1393,
+     53.8906
+    ],
+    [
+     19.9218,
+     53.8799
+    ],
+    [
+     19.7295,
+     53.9409
+    ],
+    [
+     19.6249,
+     54.0539
+    ],
+    [
+     19.6427,
+     54.1821
+    ],
+    [
+     20.802,
+     55.8371
+    ],
+    [
+     21.0554,
+     55.9331
+    ],
+    [
+     21.2865,
+     55.9208
+    ],
+    [
+     21.4663,
+     55.8386
+    ],
+    [
+     22.2079,
+     55.2068
+    ],
+    [
+     22.5652,
+     54.6564
+    ],
+    [
+     22.5761,
+     54.5255
+    ],
+    [
+     22.5109,
+     54.4459
+    ],
+    [
+     22.3296,
+     54.3682
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "bengal-company",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Company power in Bengal",
+   "side": "alliance",
+   "area": [
+    [
+     88.6064,
+     22.5666
+    ],
+    [
+     88.5597,
+     22.4396
+    ],
+    [
+     88.3954,
+     22.3492
+    ],
+    [
+     88.2112,
+     22.3963
+    ],
+    [
+     88.1205,
+     22.5519
+    ],
+    [
+     87.9998,
+     23.7982
+    ],
+    [
+     88.0341,
+     24.2331
+    ],
+    [
+     88.1122,
+     24.3458
+    ],
+    [
+     88.2467,
+     24.3982
+    ],
+    [
+     88.431,
+     24.3466
+    ],
+    [
+     88.5098,
+     24.2343
+    ],
+    [
+     88.6138,
+     22.8791
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "new-france-french",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "French Canada and its posts",
+   "side": "coalition",
+   "area": [
+    [
+     [
+      -79.8331,
+      40.6751
+     ],
+     [
+      -79.7596,
+      40.6321
+     ],
+     [
+      -79.7033,
+      40.5761
+     ],
+     [
+      -79.6682,
+      40.511
+     ],
+     [
+      -79.6564,
+      40.4411
+     ],
+     [
+      -79.6689,
+      40.3713
+     ],
+     [
+      -79.7046,
+      40.3063
+     ],
+     [
+      -79.761,
+      40.2506
+     ],
+     [
+      -79.8343,
+      40.2078
+     ],
+     [
+      -79.9195,
+      40.181
+     ],
+     [
+      -80.0109,
+      40.1718
+     ],
+     [
+      -80.1023,
+      40.181
+     ],
+     [
+      -80.1876,
+      40.2078
+     ],
+     [
+      -80.2609,
+      40.2506
+     ],
+     [
+      -80.3173,
+      40.3063
+     ],
+     [
+      -80.353,
+      40.3713
+     ],
+     [
+      -80.3654,
+      40.4411
+     ],
+     [
+      -80.3537,
+      40.511
+     ],
+     [
+      -80.3186,
+      40.5761
+     ],
+     [
+      -80.2623,
+      40.6321
+     ],
+     [
+      -80.1888,
+      40.6751
+     ],
+     [
+      -80.103,
+      40.7022
+     ],
+     [
+      -80.0109,
+      40.7114
+     ],
+     [
+      -79.9188,
+      40.7022
+     ]
+    ],
+    [
+     [
+      -76.8198,
+      43.3204
+     ],
+     [
+      -76.8785,
+      43.4724
+     ],
+     [
+      -76.846,
+      44.2907
+     ],
+     [
+      -76.7456,
+      44.4234
+     ],
+     [
+      -76.5608,
+      44.4966
+     ],
+     [
+      -73.3175,
+      44.1047
+     ],
+     [
+      -73.1223,
+      44.0287
+     ],
+     [
+      -73.0214,
+      43.8866
+     ],
+     [
+      -73.0874,
+      43.6818
+     ],
+     [
+      -73.2638,
+      43.5861
+     ],
+     [
+      -76.4395,
+      43.2004
+     ],
+     [
+      -76.7186,
+      43.2441
+     ]
+    ],
+    [
+     [
+      -59.7755,
+      46.1549
+     ],
+     [
+      -59.6951,
+      46.1118
+     ],
+     [
+      -59.6336,
+      46.0558
+     ],
+     [
+      -59.5952,
+      45.9906
+     ],
+     [
+      -59.5824,
+      45.9207
+     ],
+     [
+      -59.5961,
+      45.851
+     ],
+     [
+      -59.6352,
+      45.786
+     ],
+     [
+      -59.697,
+      45.7303
+     ],
+     [
+      -59.7772,
+      45.6876
+     ],
+     [
+      -59.8704,
+      45.6607
+     ],
+     [
+      -59.9703,
+      45.6516
+     ],
+     [
+      -60.0702,
+      45.6607
+     ],
+     [
+      -60.1634,
+      45.6876
+     ],
+     [
+      -60.2436,
+      45.7303
+     ],
+     [
+      -60.3053,
+      45.786
+     ],
+     [
+      -60.3444,
+      45.851
+     ],
+     [
+      -60.3581,
+      45.9207
+     ],
+     [
+      -60.3454,
+      45.9906
+     ],
+     [
+      -60.307,
+      46.0558
+     ],
+     [
+      -60.2455,
+      46.1118
+     ],
+     [
+      -60.165,
+      46.1549
+     ],
+     [
+      -60.0711,
+      46.1819
+     ],
+     [
+      -59.9703,
+      46.1912
+     ],
+     [
+      -59.8694,
+      46.1819
+     ]
+    ],
+    [
+     [
+      -70.8198,
+      47.1194
+     ],
+     [
+      -70.6184,
+      46.8419
+     ],
+     [
+      -70.763,
+      46.5485
+     ],
+     [
+      -73.2942,
+      45.1437
+     ],
+     [
+      -73.6205,
+      45.0971
+     ],
+     [
+      -73.9291,
+      45.1854
+     ],
+     [
+      -74.1409,
+      45.4569
+     ],
+     [
+      -74.0171,
+      45.7543
+     ],
+     [
+      -71.5742,
+      47.1323
+     ],
+     [
+      -71.252,
+      47.2173
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "new-france-british",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Lands taken by Britain, 1758-1763",
+   "side": "alliance",
+   "area": [
+    [
+     [
+      -79.8331,
+      40.6751
+     ],
+     [
+      -79.7596,
+      40.6321
+     ],
+     [
+      -79.7033,
+      40.5761
+     ],
+     [
+      -79.6682,
+      40.511
+     ],
+     [
+      -79.6564,
+      40.4411
+     ],
+     [
+      -79.6689,
+      40.3713
+     ],
+     [
+      -79.7046,
+      40.3063
+     ],
+     [
+      -79.761,
+      40.2506
+     ],
+     [
+      -79.8343,
+      40.2078
+     ],
+     [
+      -79.9195,
+      40.181
+     ],
+     [
+      -80.0109,
+      40.1718
+     ],
+     [
+      -80.1023,
+      40.181
+     ],
+     [
+      -80.1876,
+      40.2078
+     ],
+     [
+      -80.2609,
+      40.2506
+     ],
+     [
+      -80.3173,
+      40.3063
+     ],
+     [
+      -80.353,
+      40.3713
+     ],
+     [
+      -80.3654,
+      40.4411
+     ],
+     [
+      -80.3537,
+      40.511
+     ],
+     [
+      -80.3186,
+      40.5761
+     ],
+     [
+      -80.2623,
+      40.6321
+     ],
+     [
+      -80.1888,
+      40.6751
+     ],
+     [
+      -80.103,
+      40.7022
+     ],
+     [
+      -80.0109,
+      40.7114
+     ],
+     [
+      -79.9188,
+      40.7022
+     ]
+    ],
+    [
+     [
+      -76.8198,
+      43.3204
+     ],
+     [
+      -76.8785,
+      43.4724
+     ],
+     [
+      -76.846,
+      44.2907
+     ],
+     [
+      -76.7456,
+      44.4234
+     ],
+     [
+      -76.5608,
+      44.4966
+     ],
+     [
+      -73.3175,
+      44.1047
+     ],
+     [
+      -73.1223,
+      44.0287
+     ],
+     [
+      -73.0214,
+      43.8866
+     ],
+     [
+      -73.0874,
+      43.6818
+     ],
+     [
+      -73.2638,
+      43.5861
+     ],
+     [
+      -76.4395,
+      43.2004
+     ],
+     [
+      -76.7186,
+      43.2441
+     ]
+    ],
+    [
+     [
+      -59.7755,
+      46.1549
+     ],
+     [
+      -59.6951,
+      46.1118
+     ],
+     [
+      -59.6336,
+      46.0558
+     ],
+     [
+      -59.5952,
+      45.9906
+     ],
+     [
+      -59.5824,
+      45.9207
+     ],
+     [
+      -59.5961,
+      45.851
+     ],
+     [
+      -59.6352,
+      45.786
+     ],
+     [
+      -59.697,
+      45.7303
+     ],
+     [
+      -59.7772,
+      45.6876
+     ],
+     [
+      -59.8704,
+      45.6607
+     ],
+     [
+      -59.9703,
+      45.6516
+     ],
+     [
+      -60.0702,
+      45.6607
+     ],
+     [
+      -60.1634,
+      45.6876
+     ],
+     [
+      -60.2436,
+      45.7303
+     ],
+     [
+      -60.3053,
+      45.786
+     ],
+     [
+      -60.3444,
+      45.851
+     ],
+     [
+      -60.3581,
+      45.9207
+     ],
+     [
+      -60.3454,
+      45.9906
+     ],
+     [
+      -60.307,
+      46.0558
+     ],
+     [
+      -60.2455,
+      46.1118
+     ],
+     [
+      -60.165,
+      46.1549
+     ],
+     [
+      -60.0711,
+      46.1819
+     ],
+     [
+      -59.9703,
+      46.1912
+     ],
+     [
+      -59.8694,
+      46.1819
+     ]
+    ],
+    [
+     [
+      -70.8198,
+      47.1194
+     ],
+     [
+      -70.6184,
+      46.8419
+     ],
+     [
+      -70.763,
+      46.5485
+     ],
+     [
+      -73.2942,
+      45.1437
+     ],
+     [
+      -73.6205,
+      45.0971
+     ],
+     [
+      -73.9291,
+      45.1854
+     ],
+     [
+      -74.1409,
+      45.4569
+     ],
+     [
+      -74.0171,
+      45.7543
+     ],
+     [
+      -71.5742,
+      47.1323
+     ],
+     [
+      -71.252,
+      47.2173
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "byng-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Byng to Minorca, 1756",
+   "side": "alliance",
+   "line": [
+    [
+     -5.3475,
+     36.1286
+    ],
+    [
+     -4.7,
+     36.1
+    ],
+    [
+     -3.6014,
+     36.205
+    ],
+    [
+     -2.5,
+     36.3
+    ],
+    [
+     -1.7649,
+     36.807
+    ],
+    [
+     -1.02,
+     37.3095
+    ],
+    [
+     -0.2651,
+     37.8072
+    ],
+    [
+     0.5,
+     38.3
+    ],
+    [
+     1.2,
+     38.3
+    ],
+    [
+     2.0464,
+     38.6031
+    ],
+    [
+     2.9,
+     38.9
+    ],
+    [
+     3.4477,
+     39.2013
+    ],
+    [
+     4.0,
+     39.5
+    ],
+    [
+     4.35,
+     39.55
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "toulon-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "The French fleet to Minorca",
+   "side": "coalition",
+   "line": [
+    [
+     5.9305,
+     43.1257
+    ],
+    [
+     5.7,
+     42.9
+    ],
+    [
+     5.5991,
+     42.35
+    ],
+    [
+     5.5,
+     41.8
+    ],
+    [
+     5.1972,
+     41.2004
+    ],
+    [
+     4.9,
+     40.6
+    ],
+    [
+     4.55,
+     40.0
+    ],
+    [
+     4.5,
+     39.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "saxon-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Frederick into Saxony, 1756",
+   "side": "alliance",
+   "line": [
+    [
+     13.3951,
+     52.5174
+    ],
+    [
+     13.4227,
+     52.2587
+    ],
+    [
+     13.45,
+     52.0
+    ],
+    [
+     13.5254,
+     51.75
+    ],
+    [
+     13.6,
+     51.5
+    ],
+    [
+     13.7,
+     51.25
+    ],
+    [
+     13.7381,
+     51.0493
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "oswego-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Montcalm to Oswego, 1756",
+   "side": "coalition",
+   "line": [
+    [
+     -73.567,
+     45.5
+    ],
+    [
+     -73.9469,
+     45.3346
+    ],
+    [
+     -74.3245,
+     45.1679
+    ],
+    [
+     -74.7,
+     45.0
+    ],
+    [
+     -75.0349,
+     44.8676
+    ],
+    [
+     -75.3682,
+     44.7343
+    ],
+    [
+     -75.7,
+     44.6
+    ],
+    [
+     -76.0901,
+     44.4173
+    ],
+    [
+     -76.4779,
+     44.2334
+    ],
+    [
+     -76.4639,
+     43.9917
+    ],
+    [
+     -76.45,
+     43.75
+    ],
+    [
+     -76.5069,
+     43.4657
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "wm-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Montcalm to Fort William Henry, 1757",
+   "side": "coalition",
+   "line": [
+    [
+     -73.567,
+     45.5
+    ],
+    [
+     -73.26,
+     45.31
+    ],
+    [
+     -73.3052,
+     45.055
+    ],
+    [
+     -73.35,
+     44.8
+    ],
+    [
+     -73.3751,
+     44.525
+    ],
+    [
+     -73.4,
+     44.25
+    ],
+    [
+     -73.395,
+     44.045
+    ],
+    [
+     -73.39,
+     43.84
+    ],
+    [
+     -73.55,
+     43.6
+    ],
+    [
+     -73.7111,
+     43.4203
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "plassey-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Clive to Plassey, 1757",
+   "side": "alliance",
+   "line": [
+    [
+     88.363,
+     22.572
+    ],
+    [
+     88.3704,
+     22.8639
+    ],
+    [
+     88.3352,
+     23.082
+    ],
+    [
+     88.3,
+     23.3
+    ],
+    [
+     88.2151,
+     23.475
+    ],
+    [
+     88.13,
+     23.65
+    ],
+    [
+     88.245,
+     23.7841
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "bohemia-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Frederick into Bohemia, 1757",
+   "side": "alliance",
+   "line": [
+    [
+     13.7381,
+     51.0493
+    ],
+    [
+     13.9403,
+     50.9622
+    ],
+    [
+     14.05,
+     50.72
+    ],
+    [
+     14.0333,
+     50.5128
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "leuthen-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Frederick to Rossbach and Leuthen, 1757",
+   "side": "alliance",
+   "line": [
+    [
+     15.2012,
+     50.0289
+    ],
+    [
+     14.9366,
+     50.2532
+    ],
+    [
+     14.6696,
+     50.4769
+    ],
+    [
+     14.4,
+     50.7
+    ],
+    [
+     14.0703,
+     50.8751
+    ],
+    [
+     13.7381,
+     51.0493
+    ],
+    [
+     13.2856,
+     51.1482
+    ],
+    [
+     12.8311,
+     51.2453
+    ],
+    [
+     12.3747,
+     51.3406
+    ],
+    [
+     11.8944,
+     51.2694
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "frederick-1758",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Frederick's marches, 1758",
+   "side": "alliance",
+   "line": [
+    [
+     16.7525,
+     51.1521
+    ],
+    [
+     16.9469,
+     50.9251
+    ],
+    [
+     17.1394,
+     50.6977
+    ],
+    [
+     17.33,
+     50.47
+    ],
+    [
+     17.3034,
+     50.178
+    ],
+    [
+     17.2771,
+     49.886
+    ],
+    [
+     17.2511,
+     49.5941
+    ],
+    [
+     17.2771,
+     49.886
+    ],
+    [
+     17.3034,
+     50.178
+    ],
+    [
+     17.33,
+     50.47
+    ],
+    [
+     17.181,
+     50.7901
+    ],
+    [
+     17.03,
+     51.11
+    ],
+    [
+     16.6771,
+     51.3091
+    ],
+    [
+     16.3212,
+     51.5072
+    ],
+    [
+     15.9622,
+     51.7041
+    ],
+    [
+     15.6,
+     51.9
+    ],
+    [
+     15.2885,
+     52.1581
+    ],
+    [
+     14.9733,
+     52.4155
+    ],
+    [
+     14.6544,
+     52.6719
+    ],
+    [
+     14.4759,
+     52.3361
+    ],
+    [
+     14.3,
+     52.0
+    ],
+    [
+     14.3503,
+     51.7
+    ],
+    [
+     14.4,
+     51.4
+    ],
+    [
+     14.569,
+     51.149
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "russian-1758",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Fermor's advance, 1758",
+   "side": "coalition",
+   "line": [
+    [
+     20.5106,
+     54.7101
+    ],
+    [
+     20.1379,
+     54.5746
+    ],
+    [
+     19.7677,
+     54.4378
+    ],
+    [
+     19.4,
+     54.3
+    ],
+    [
+     19.164,
+     54.0671
+    ],
+    [
+     18.9307,
+     53.8338
+    ],
+    [
+     18.7,
+     53.6
+    ],
+    [
+     18.2445,
+     53.4276
+    ],
+    [
+     17.7926,
+     53.2534
+    ],
+    [
+     17.3445,
+     53.0775
+    ],
+    [
+     16.9,
+     52.9
+    ],
+    [
+     16.3364,
+     52.847
+    ],
+    [
+     15.7743,
+     52.7913
+    ],
+    [
+     15.2136,
+     52.7329
+    ],
+    [
+     14.6544,
+     52.6719
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ferdinand-1758",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Ferdinand's advance, 1758",
+   "side": "alliance",
+   "line": [
+    [
+     7.2058,
+     53.367
+    ],
+    [
+     7.2545,
+     53.0947
+    ],
+    [
+     7.3025,
+     52.8224
+    ],
+    [
+     7.35,
+     52.55
+    ],
+    [
+     7.4758,
+     52.2501
+    ],
+    [
+     7.6,
+     51.95
+    ],
+    [
+     7.0984,
+     51.8061
+    ],
+    [
+     6.6,
+     51.66
+    ],
+    [
+     6.5553,
+     51.4814
+    ],
+    [
+     6.5109,
+     51.3028
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "louisbourg-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "The British fleet, 1758-59",
+   "side": "alliance",
+   "line": [
+    [
+     -63.5859,
+     44.6486
+    ],
+    [
+     -62.6903,
+     44.4778
+    ],
+    [
+     -61.8,
+     44.3
+    ],
+    [
+     -61.1539,
+     44.6518
+    ],
+    [
+     -60.5,
+     45.0
+    ],
+    [
+     -59.9,
+     45.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "laclue-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "La Clue's flight, 1759",
+   "side": "coalition",
+   "line": [
+    [
+     5.9305,
+     43.1257
+    ],
+    [
+     5.2759,
+     42.5874
+    ],
+    [
+     4.6325,
+     42.0455
+    ],
+    [
+     4.0,
+     41.5
+    ],
+    [
+     3.32,
+     40.8372
+    ],
+    [
+     2.6535,
+     40.1705
+    ],
+    [
+     2.0,
+     39.5
+    ],
+    [
+     1.3625,
+     39.03
+    ],
+    [
+     0.7335,
+     38.5566
+    ],
+    [
+     0.1127,
+     38.0799
+    ],
+    [
+     -0.5,
+     37.6
+    ],
+    [
+     -1.1743,
+     37.1704
+    ],
+    [
+     -1.8409,
+     36.737
+    ],
+    [
+     -2.5,
+     36.3
+    ],
+    [
+     -3.5022,
+     36.1292
+    ],
+    [
+     -4.5,
+     35.95
+    ],
+    [
+     -5.4984,
+     36.0792
+    ],
+    [
+     -6.5,
+     36.2
+    ],
+    [
+     -7.4,
+     36.5
+    ],
+    [
+     -7.9483,
+     36.7363
+    ],
+    [
+     -8.5,
+     36.97
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "conflans-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Conflans to Quiberon, 1759",
+   "side": "coalition",
+   "line": [
+    [
+     -4.4851,
+     48.3912
+    ],
+    [
+     -4.9,
+     48.1
+    ],
+    [
+     -4.9,
+     47.7
+    ],
+    [
+     -4.2469,
+     47.4518
+    ],
+    [
+     -3.6,
+     47.2
+    ],
+    [
+     -3.0,
+     47.5167
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "frederick-1759",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Frederick, 1759-60",
+   "side": "alliance",
+   "line": [
+    [
+     15.9,
+     52.1
+    ],
+    [
+     15.6003,
+     52.1504
+    ],
+    [
+     15.3,
+     52.2
+    ],
+    [
+     14.957,
+     52.277
+    ],
+    [
+     14.6128,
+     52.3531
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "carnatic-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Coote in the Carnatic, 1760",
+   "side": "alliance",
+   "line": [
+    [
+     80.2808,
+     13.0801
+    ],
+    [
+     80.1403,
+     12.9401
+    ],
+    [
+     80.0,
+     12.8
+    ],
+    [
+     79.8099,
+     12.6501
+    ],
+    [
+     79.62,
+     12.5
+    ],
+    [
+     79.7,
+     12.2
+    ],
+    [
+     79.8306,
+     11.9341
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "havana-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "The expedition to Havana, 1762",
+   "side": "alliance",
+   "line": [
+    [
+     -59.6184,
+     13.0978
+    ],
+    [
+     -60.4249,
+     13.5049
+    ],
+    [
+     -61.2341,
+     13.9095
+    ],
+    [
+     -62.0462,
+     14.3113
+    ],
+    [
+     -62.8611,
+     14.7104
+    ],
+    [
+     -63.679,
+     15.1067
+    ],
+    [
+     -64.5,
+     15.5
+    ],
+    [
+     -64.9093,
+     16.1688
+    ],
+    [
+     -65.3213,
+     16.8368
+    ],
+    [
+     -65.7362,
+     17.5039
+    ],
+    [
+     -66.1542,
+     18.1702
+    ],
+    [
+     -66.5754,
+     18.8356
+    ],
+    [
+     -67.0,
+     19.5
+    ],
+    [
+     -67.7415,
+     19.8579
+    ],
+    [
+     -68.4863,
+     20.2128
+    ],
+    [
+     -69.2345,
+     20.5645
+    ],
+    [
+     -69.9862,
+     20.913
+    ],
+    [
+     -70.7413,
+     21.2582
+    ],
+    [
+     -71.5,
+     21.6
+    ],
+    [
+     -72.3524,
+     21.7419
+    ],
+    [
+     -73.2064,
+     21.8794
+    ],
+    [
+     -74.062,
+     22.0125
+    ],
+    [
+     -74.9193,
+     22.1411
+    ],
+    [
+     -75.778,
+     22.2653
+    ],
+    [
+     -76.6383,
+     22.3849
+    ],
+    [
+     -77.5,
+     22.5
+    ],
+    [
+     -78.2467,
+     22.7053
+    ],
+    [
+     -78.9956,
+     22.907
+    ],
+    [
+     -79.7467,
+     23.1053
+    ],
+    [
+     -80.5,
+     23.3
+    ],
+    [
+     -81.35,
+     23.3023
+    ],
+    [
+     -82.2,
+     23.3
+    ],
+    [
+     -82.3747,
+     23.0964
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "manila-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "The expedition to Manila, 1762",
+   "side": "alliance",
+   "line": [
+    [
+     80.2808,
+     13.0801
+    ],
+    [
+     80.4368,
+     12.4102
+    ],
+    [
+     80.5919,
+     11.7402
+    ],
+    [
+     80.7463,
+     11.0701
+    ],
+    [
+     80.9,
+     10.4
+    ],
+    [
+     81.0179,
+     9.5834
+    ],
+    [
+     81.1353,
+     8.7668
+    ],
+    [
+     81.2521,
+     7.9501
+    ],
+    [
+     81.3685,
+     7.1335
+    ],
+    [
+     81.4844,
+     6.3167
+    ],
+    [
+     81.6,
+     5.5
+    ],
+    [
+     82.3999,
+     5.5163
+    ],
+    [
+     83.1998,
+     5.5314
+    ],
+    [
+     83.9997,
+     5.5456
+    ],
+    [
+     84.7997,
+     5.5586
+    ],
+    [
+     85.5998,
+     5.5706
+    ],
+    [
+     86.3998,
+     5.5815
+    ],
+    [
+     87.1999,
+     5.5913
+    ],
+    [
+     88.0,
+     5.6
+    ],
+    [
+     88.8559,
+     5.7325
+    ],
+    [
+     89.7123,
+     5.8638
+    ],
+    [
+     90.569,
+     5.9938
+    ],
+    [
+     91.4261,
+     6.1224
+    ],
+    [
+     92.2837,
+     6.2497
+    ],
+    [
+     93.1416,
+     6.3755
+    ],
+    [
+     94.0,
+     6.5
+    ],
+    [
+     94.7522,
+     6.1691
+    ],
+    [
+     95.5034,
+     5.8372
+    ],
+    [
+     96.2538,
+     5.5042
+    ],
+    [
+     97.0033,
+     5.1703
+    ],
+    [
+     97.752,
+     4.8356
+    ],
+    [
+     98.5,
+     4.5
+    ],
+    [
+     99.2015,
+     4.001
+    ],
+    [
+     99.9021,
+     3.5015
+    ],
+    [
+     100.602,
+     3.0014
+    ],
+    [
+     101.3013,
+     2.5009
+    ],
+    [
+     102.0,
+     2.0
+    ],
+    [
+     102.7335,
+     1.7669
+    ],
+    [
+     103.4668,
+     1.5336
+    ],
+    [
+     104.2,
+     1.3
+    ],
+    [
+     104.6588,
+     2.0404
+    ],
+    [
+     105.1181,
+     2.7806
+    ],
+    [
+     105.578,
+     3.5206
+    ],
+    [
+     106.0385,
+     4.2605
+    ],
+    [
+     106.5,
+     5.0
+    ],
+    [
+     107.1054,
+     5.5586
+    ],
+    [
+     107.712,
+     6.1166
+    ],
+    [
+     108.3198,
+     6.674
+    ],
+    [
+     108.929,
+     7.2306
+    ],
+    [
+     109.5397,
+     7.7863
+    ],
+    [
+     110.1521,
+     8.3412
+    ],
+    [
+     110.7661,
+     8.8952
+    ],
+    [
+     111.3821,
+     9.4481
+    ],
+    [
+     112.0,
+     10.0
+    ],
+    [
+     112.7407,
+     10.5067
+    ],
+    [
+     113.4838,
+     11.0116
+    ],
+    [
+     114.2294,
+     11.5148
+    ],
+    [
+     114.9777,
+     12.016
+    ],
+    [
+     115.7288,
+     12.5152
+    ],
+    [
+     116.4828,
+     13.0124
+    ],
+    [
+     117.2398,
+     13.5073
+    ],
+    [
+     118.0,
+     14.0
+    ],
+    [
+     118.8655,
+     14.1531
+    ],
+    [
+     119.7322,
+     14.3031
+    ],
+    [
+     120.6,
+     14.45
+    ],
+    [
+     120.9775,
+     14.58
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "diplomatic-revolution",
+   "title": "The Diplomatic Revolution",
+   "time": "January–May 1756",
+   "narrative": "The Treaty of Aix-la-Chapelle of 1748 satisfied nobody. Maria Theresa wanted Silesia back from Frederick II of Prussia and prepared for war; in April 1756 Austria and Russia agreed in secret to restore Silesia and Glatz to the Habsburgs and to give East Prussia to Russia. Britain, which had fought beside Austria and feared for Hanover, turned to Prussia, while France, long the enemy of the Habsburgs, drew close to Vienna. Fighting over the Ohio Country had been going on since 1754, and Britain declared war on France on 17 May 1756.",
+   "date": {
+    "year": 1756,
+    "month": 1,
+    "end": {
+     "year": 1756,
+     "month": 5,
+     "day": 17
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     49.5
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "allied with Prussia; declared war 17 May",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "Frederick II, holder of Silesia",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "turned from Prussia to Austria",
+     "show": true
+    },
+    {
+     "name": "Habsburg monarchy",
+     "wikidata": "Q153136",
+     "role": "bent on recovering Silesia",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "secret pact with Austria, April 1756",
+     "show": true
+    },
+    {
+     "name": "Diplomatic Revolution",
+     "wikidata": "Q7934777",
+     "role": "the reversal of alliances"
+    },
+    {
+     "name": "Frederick II of Prussia",
+     "wikidata": "Q33550",
+     "role": "king of Prussia"
+    },
+    {
+     "name": "Maria Theresa",
+     "wikidata": "Q131706",
+     "role": "ruler of the Habsburg lands"
+    }
+   ],
+   "features": {
+    "london": {
+     "active": true
+    },
+    "paris": {
+     "active": true
+    },
+    "vienna": {
+     "active": true
+    },
+    "berlin": {
+     "active": true
+    }
+   },
+   "entry": 3
+  },
+  {
+   "id": "minorca",
+   "title": "Minorca and the Mediterranean",
+   "time": "April–June 1756",
+   "narrative": "The war opened at sea. A large French force gathered at Toulon and attacked Minorca, a British naval base since 1713. Admiral John Byng sailed from Gibraltar to relieve the garrison in Fort St Philip, and the fleets met off the island on 20 May. The action was indecisive in its blows but a French strategic victory: Byng drew off to Gibraltar, and the island fell on 28 June. Byng was court-martialled for failing to do his utmost and shot in March 1757, a verdict that stunned the navy.",
+   "positions": {
+    "byng": {
+     "at": [
+      4.314837,
+      39.548258
+     ]
+    },
+    "fr-toulon": {
+     "at": [
+      4.560977,
+      39.818054
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "byng",
+     "type": "sail",
+     "path": [
+      [
+       -5.34748,
+       36.12859
+      ],
+      [
+       -4.7,
+       36.1
+      ],
+      [
+       -2.5,
+       36.3
+      ],
+      [
+       0.5,
+       38.3
+      ],
+      [
+       1.2,
+       38.3
+      ],
+      [
+       2.9,
+       38.9
+      ],
+      [
+       4.0,
+       39.5
+      ],
+      [
+       4.314837,
+       39.548258
+      ]
+     ],
+     "label": "from Gibraltar",
+     "conjectural": true
+    },
+    {
+     "unit": "fr-toulon",
+     "type": "sail",
+     "path": [
+      [
+       5.93049,
+       43.12573
+      ],
+      [
+       5.7,
+       42.9
+      ],
+      [
+       5.5,
+       41.8
+      ],
+      [
+       4.9,
+       40.6
+      ],
+      [
+       4.55,
+       40.0
+      ],
+      [
+       4.560977,
+       39.818054
+      ]
+     ],
+     "label": "from Toulon",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1756,
+    "month": 4,
+    "end": {
+     "year": 1756,
+     "month": 6,
+     "day": 28
+    }
+   },
+   "camera": {
+    "center": [
+     0.3,
+     40.3
+    ],
+    "zoom": 5.1
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "lost Minorca",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "took the island",
+     "show": true
+    },
+    {
+     "name": "Battle of Minorca",
+     "wikidata": "Q1196554",
+     "role": "20 May 1756"
+    },
+    {
+     "name": "John Byng",
+     "wikidata": "Q130261",
+     "role": "admiral, executed 1757"
+    }
+   ],
+   "features": {
+    "gibraltar": {
+     "active": true
+    },
+    "toulon": {
+     "active": true
+    },
+    "mahon": {
+     "active": true,
+     "state": "captured",
+     "by": "coalition"
+    },
+    "minorca-battle": {
+     "active": true,
+     "state": "contested"
+    },
+    "byng-route": {
+     "active": true,
+     "line": [
+      [
+       -5.3475,
+       36.1286
+      ],
+      [
+       -4.7,
+       36.1
+      ],
+      [
+       -3.6014,
+       36.205
+      ],
+      [
+       -2.5,
+       36.3
+      ],
+      [
+       -1.7649,
+       36.807
+      ],
+      [
+       -1.02,
+       37.3095
+      ],
+      [
+       -0.2651,
+       37.8072
+      ],
+      [
+       0.5,
+       38.3
+      ],
+      [
+       1.2,
+       38.3
+      ],
+      [
+       2.0464,
+       38.6031
+      ],
+      [
+       2.9,
+       38.9
+      ],
+      [
+       3.4477,
+       39.2013
+      ],
+      [
+       4.0,
+       39.5
+      ],
+      [
+       4.35,
+       39.55
+      ]
+     ]
+    },
+    "toulon-route": {
+     "active": true,
+     "line": [
+      [
+       5.9305,
+       43.1257
+      ],
+      [
+       5.7,
+       42.9
+      ],
+      [
+       5.5991,
+       42.35
+      ],
+      [
+       5.5,
+       41.8
+      ],
+      [
+       5.1972,
+       41.2004
+      ],
+      [
+       4.9,
+       40.6
+      ],
+      [
+       4.55,
+       40.0
+      ],
+      [
+       4.5,
+       39.8
+      ]
+     ]
+    }
+   },
+   "entry": 5
+  },
+  {
+   "id": "saxony",
+   "title": "Frederick strikes Saxony",
+   "time": "August–October 1756",
+   "narrative": "Expecting an Austro-French attack on Silesia, Frederick struck first. On 29 August he crossed into Saxony, a state allied to Austria, with three columns, and took Dresden almost unopposed. The Saxon army withdrew to the fortress at Pirna. On 1 October he met an Austrian army under Browne at Lobositz, blundered and left the field, yet the Prussians held it and he called it a victory. The Saxons at Pirna surrendered that month and were forced into the Prussian army. The seizure of neutral-seeming Saxony outraged Europe and hardened the coalition against him.",
+   "positions": {
+    "byng": {
+     "state": "hidden"
+    },
+    "fr-toulon": {
+     "state": "hidden"
+    },
+    "frederick": {
+     "at": [
+      13.976761,
+      50.584726
+     ]
+    },
+    "browne": {
+     "at": [
+      14.118184,
+      50.458821
+     ],
+     "state": "ready"
+    },
+    "saxons": {
+     "at": [
+      13.968837,
+      50.944234
+     ],
+     "state": "captured",
+     "by": "alliance"
+    }
+   },
+   "moves": [
+    {
+     "unit": "frederick",
+     "type": "march",
+     "path": [
+      [
+       13.1,
+       52.4
+      ],
+      [
+       13.45,
+       52.0
+      ],
+      [
+       13.6,
+       51.5
+      ],
+      [
+       13.7,
+       51.25
+      ],
+      [
+       13.73814,
+       51.04933
+      ],
+      [
+       13.94028,
+       50.96222
+      ],
+      [
+       14.05,
+       50.72
+      ],
+      [
+       13.976761,
+       50.584726
+      ]
+     ],
+     "label": "three columns into Saxony",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.140182,
+      51.016179
+     ],
+     "text": "Saxon army surrenders at Pirna",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1756,
+    "month": 8,
+    "end": {
+     "year": 1756,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     13.8,
+     51.5
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "invaded Saxony, 29 August",
+     "show": true
+    },
+    {
+     "name": "Habsburg monarchy",
+     "wikidata": "Q153136",
+     "role": "Browne's army at Lobositz",
+     "show": true
+    },
+    {
+     "name": "Battle of Lobositz",
+     "wikidata": "Q694478",
+     "role": "1 October 1756"
+    },
+    {
+     "name": "Dresden",
+     "wikidata": "Q1731",
+     "role": "occupied"
+    },
+    {
+     "name": "Frederick II of Prussia",
+     "wikidata": "Q33550",
+     "role": "led the central column"
+    }
+   ],
+   "features": {
+    "dresden": {
+     "active": true
+    },
+    "pirna": {
+     "active": true
+    },
+    "lobositz": {
+     "active": true,
+     "state": "contested"
+    },
+    "saxon-route": {
+     "active": true,
+     "line": [
+      [
+       13.3951,
+       52.5174
+      ],
+      [
+       13.4227,
+       52.2587
+      ],
+      [
+       13.45,
+       52.0
+      ],
+      [
+       13.5254,
+       51.75
+      ],
+      [
+       13.6,
+       51.5
+      ],
+      [
+       13.7,
+       51.25
+      ],
+      [
+       13.7381,
+       51.0493
+      ],
+      [
+       13.9403,
+       50.9622
+      ],
+      [
+       14.05,
+       50.72
+      ],
+      [
+       14.0333,
+       50.5128
+      ]
+     ]
+    },
+    "saxony-occupied": {
+     "active": true
+    }
+   },
+   "entry": 8
+  },
+  {
+   "id": "north-america-1756",
+   "title": "Oswego and Fort William Henry",
+   "time": "August 1756 – August 1757",
+   "narrative": "In North America the French held the initiative. Under the Marquis de Montcalm they took Fort Oswego on Lake Ontario in 1756, and in August 1757 besieged Fort William Henry at the head of Lake George. Its garrison surrendered, but the French-allied warriors broke the terms of capitulation and attacked the column marching out, killing many and taking captives. French naval deployments in 1757 also saved Louisbourg, the fortress that guarded the sea road to Quebec. In these years the Six Nations stood with the British, and the Algonquin, Abenaki and Huron with the French.",
+   "positions": {
+    "browne": {
+     "state": "hidden"
+    },
+    "frederick": {
+     "state": "hidden"
+    },
+    "saxons": {
+     "state": "hidden"
+    },
+    "montcalm": {
+     "at": [
+      -73.649202,
+      43.3933
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "montcalm",
+     "type": "march",
+     "path": [
+      [
+       -73.567,
+       45.482014
+      ],
+      [
+       -73.26,
+       45.31
+      ],
+      [
+       -73.35,
+       44.8
+      ],
+      [
+       -73.4,
+       44.25
+      ],
+      [
+       -73.39,
+       43.84
+      ],
+      [
+       -73.55,
+       43.6
+      ],
+      [
+       -73.649202,
+       43.3933
+      ]
+     ],
+     "label": "to Lake George",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -74.08256,
+      43.105518
+     ],
+     "text": "Oswego taken in 1756",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1756,
+    "month": 8,
+    "end": {
+     "year": 1757,
+     "month": 8,
+     "day": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -74.6,
+     44.4
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "lost Oswego and Fort William Henry",
+     "show": true
+    },
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "role": "Canada under Montcalm",
+     "show": true
+    },
+    {
+     "name": "Siege of Fort William Henry",
+     "wikidata": "Q2080325",
+     "role": "3-9 August 1757"
+    },
+    {
+     "name": "Louis-Joseph de Montcalm",
+     "wikidata": "Q453589",
+     "role": "French commander in Canada"
+    }
+   ],
+   "features": {
+    "montreal": {
+     "active": true
+    },
+    "oswego": {
+     "active": true,
+     "state": "captured",
+     "by": "coalition"
+    },
+    "wm-henry": {
+     "active": true,
+     "state": "captured",
+     "by": "coalition"
+    },
+    "new-france-french": {
+     "active": true
+    },
+    "oswego-route": {
+     "active": true,
+     "line": [
+      [
+       -73.567,
+       45.5
+      ],
+      [
+       -73.9469,
+       45.3346
+      ],
+      [
+       -74.3245,
+       45.1679
+      ],
+      [
+       -74.7,
+       45.0
+      ],
+      [
+       -75.0349,
+       44.8676
+      ],
+      [
+       -75.3682,
+       44.7343
+      ],
+      [
+       -75.7,
+       44.6
+      ],
+      [
+       -76.0901,
+       44.4173
+      ],
+      [
+       -76.4779,
+       44.2334
+      ],
+      [
+       -76.4639,
+       43.9917
+      ],
+      [
+       -76.45,
+       43.75
+      ],
+      [
+       -76.5069,
+       43.4657
+      ]
+     ]
+    },
+    "wm-route": {
+     "active": true,
+     "line": [
+      [
+       -73.567,
+       45.5
+      ],
+      [
+       -73.26,
+       45.31
+      ],
+      [
+       -73.3052,
+       45.055
+      ],
+      [
+       -73.35,
+       44.8
+      ],
+      [
+       -73.3751,
+       44.525
+      ],
+      [
+       -73.4,
+       44.25
+      ],
+      [
+       -73.395,
+       44.045
+      ],
+      [
+       -73.39,
+       43.84
+      ],
+      [
+       -73.55,
+       43.6
+      ],
+      [
+       -73.7111,
+       43.4203
+      ]
+     ]
+    }
+   },
+   "entry": 21
+  },
+  {
+   "id": "plassey",
+   "title": "Plassey and Bengal",
+   "time": "1757",
+   "narrative": "The war reached India through Bengal. Siraj ud-Daulah, Nawab of Bengal and a French ally, had taken Calcutta from the British; Robert Clive recaptured it and, in the same year, seized the French settlement of Chandernagar. He then marched up the Hooghly and the Bhagirathi with about 3,000 men and on 23 June faced the Nawab's far larger host at Plassey. A conspiracy of the Nawab's own commanders decided the day, and Siraj ud-Daulah was ousted. Bengal's revenue passed into the hands of the East India Company.",
+   "positions": {
+    "montcalm": {
+     "state": "hidden"
+    },
+    "clive": {
+     "at": [
+      88.205696,
+      23.770652
+     ]
+    },
+    "siraj": {
+     "at": [
+      88.294146,
+      23.811122
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "clive",
+     "type": "march",
+     "path": [
+      [
+       88.363,
+       22.572
+      ],
+      [
+       88.37035,
+       22.86392
+      ],
+      [
+       88.3,
+       23.3
+      ],
+      [
+       88.13,
+       23.65
+      ],
+      [
+       88.205696,
+       23.770652
+      ]
+     ],
+     "label": "up the Hooghly",
+     "conjectural": true
+    },
+    {
+     "unit": "siraj",
+     "type": "march",
+     "path": [
+      [
+       88.27213,
+       24.1746
+      ],
+      [
+       88.26,
+       24.0
+      ],
+      [
+       88.294146,
+       23.811122
+      ]
+     ],
+     "label": "the Nawab's host",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1757,
+    "end": {
+     "year": 1757,
+     "month": 6,
+     "day": 23
+    }
+   },
+   "camera": {
+    "center": [
+     88.4,
+     23.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Bengal Subah",
+     "wikidata": "Q4083684",
+     "role": "Siraj ud-Daulah, ousted",
+     "show": true
+    },
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "role": "Clive's army",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Battle of Plassey",
+     "wikidata": "Q203233",
+     "role": "23 June 1757"
+    },
+    {
+     "name": "Robert Clive",
+     "wikidata": "Q162296",
+     "role": "British commander"
+    },
+    {
+     "name": "Siraj ud-Daulah",
+     "wikidata": "Q1998495",
+     "role": "Nawab of Bengal"
+    },
+    {
+     "name": "Calcutta",
+     "wikidata": "Q1348",
+     "role": "recaptured by Clive"
+    }
+   ],
+   "features": {
+    "calcutta": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "chandernagar": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "murshidabad": {
+     "active": true
+    },
+    "plassey": {
+     "active": true,
+     "state": "contested"
+    },
+    "plassey-route": {
+     "active": true,
+     "line": [
+      [
+       88.363,
+       22.572
+      ],
+      [
+       88.3704,
+       22.8639
+      ],
+      [
+       88.3352,
+       23.082
+      ],
+      [
+       88.3,
+       23.3
+      ],
+      [
+       88.2151,
+       23.475
+      ],
+      [
+       88.13,
+       23.65
+      ],
+      [
+       88.245,
+       23.7841
+      ]
+     ]
+    },
+    "bengal-company": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "bohemia",
+   "title": "Prague and Kolín",
+   "time": "April–June 1757",
+   "narrative": "On 18 April 1757 Frederick marched into Bohemia to seek a decisive battle. He won the bloody Battle of Prague on 6 May and shut the Austrians inside the city, but Leopold von Daun gathered about 30,000 men and moved to relieve it. Frederick, too weak to besiege and screen at once, had to attack Daun's prepared position at Kolín, and met the first sharp defeat of his career. He lifted the siege and withdrew from Bohemia altogether, abandoning his hope of ending the war in a single campaign.",
+   "positions": {
+    "clive": {
+     "state": "hidden"
+    },
+    "siraj": {
+     "state": "hidden"
+    },
+    "frederick": {
+     "at": [
+      15.033168,
+      50.046876
+     ]
+    },
+    "daun": {
+     "at": [
+      15.285156,
+      49.992917
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "frederick",
+     "type": "march",
+     "path": [
+      [
+       14.03333,
+       50.51278
+      ],
+      [
+       14.2,
+       50.3
+      ],
+      [
+       14.4,
+       50.15
+      ],
+      [
+       14.557,
+       50.076
+      ],
+      [
+       14.9,
+       50.05
+      ],
+      [
+       15.033168,
+       50.046876
+      ]
+     ],
+     "label": "Prague, then Kolín",
+     "conjectural": true
+    },
+    {
+     "unit": "daun",
+     "type": "advance",
+     "path": [
+      [
+       16.2,
+       49.8
+      ],
+      [
+       15.7,
+       49.9
+      ],
+      [
+       15.285156,
+       49.992917
+      ]
+     ],
+     "label": "to relieve Prague",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      15.20116,
+      49.83104
+     ],
+     "text": "Frederick's first defeat; Bohemia abandoned",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1757,
+    "month": 4,
+    "end": {
+     "year": 1757,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     14.5,
+     50.6
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "invaded Bohemia",
+     "show": true
+    },
+    {
+     "name": "Habsburg monarchy",
+     "wikidata": "Q153136",
+     "role": "Daun's relief army",
+     "show": true
+    },
+    {
+     "name": "Battle of Prague",
+     "wikidata": "Q223622",
+     "role": "6 May 1757"
+    },
+    {
+     "name": "Prague",
+     "wikidata": "Q1085",
+     "role": "besieged"
+    },
+    {
+     "name": "Leopold Joseph von Daun",
+     "wikidata": "Q93365",
+     "role": "Austrian commander at Kolín"
+    }
+   ],
+   "features": {
+    "prague": {
+     "active": true
+    },
+    "prague-battle": {
+     "active": true,
+     "state": "contested"
+    },
+    "kolin": {
+     "active": true,
+     "state": "contested"
+    },
+    "bohemia-route": {
+     "active": true,
+     "line": [
+      [
+       13.7381,
+       51.0493
+      ],
+      [
+       13.9403,
+       50.9622
+      ],
+      [
+       14.05,
+       50.72
+      ],
+      [
+       14.0333,
+       50.5128
+      ],
+      [
+       14.2,
+       50.3
+      ],
+      [
+       14.4,
+       50.15
+      ],
+      [
+       14.557,
+       50.076
+      ],
+      [
+       14.9,
+       50.05
+      ],
+      [
+       15.2012,
+       50.0289
+      ]
+     ]
+    }
+   },
+   "entry": 17
+  },
+  {
+   "id": "rossbach-leuthen",
+   "title": "Hastenbeck, Rossbach and Leuthen",
+   "time": "July–December 1757",
+   "narrative": "The summer brought disaster. A French army beat the Hanoverian army under the Duke of Cumberland at Hastenbeck on 26 July and forced it to surrender at Klosterzeven; Russia took Memel and Sweden invaded Pomerania. Then Frederick turned the war around. On 5 November at Rossbach he broke a French and Imperial army under Soubise, losing about 550 men to some 10,000 of his enemies, and on 5 December at Leuthen he routed a much larger Austrian army, which he always called his greatest victory. Austria still refused to treat.",
+   "positions": {
+    "daun": {
+     "state": "hidden"
+    },
+    "french-west": {
+     "at": [
+      9.29987,
+      52.05363
+     ]
+    },
+    "hanover-army": {
+     "at": [
+      9.28,
+      53.236041
+     ],
+     "state": "ready"
+    },
+    "soubise": {
+     "at": [
+      11.808196,
+      51.24246
+     ],
+     "state": "routed"
+    },
+    "frederick": {
+     "at": [
+      16.666506,
+      51.15211
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "french-west",
+     "type": "advance",
+     "path": [
+      [
+       8.6,
+       51.8
+      ],
+      [
+       9.0,
+       51.9
+      ],
+      [
+       9.29987,
+       52.05363
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "hanover-army",
+     "type": "retreat",
+     "path": [
+      [
+       9.504743,
+       52.098596
+      ],
+      [
+       9.45,
+       52.7
+      ],
+      [
+       9.28,
+       53.236041
+      ]
+     ],
+     "label": "to Klosterzeven",
+     "conjectural": true
+    },
+    {
+     "unit": "soubise",
+     "type": "advance",
+     "path": [
+      [
+       11.03,
+       50.98
+      ],
+      [
+       11.4,
+       51.1
+      ],
+      [
+       11.808196,
+       51.24246
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "frederick",
+     "type": "march",
+     "path": [
+      [
+       15.033168,
+       50.046876
+      ],
+      [
+       14.4,
+       50.7
+      ],
+      [
+       13.73814,
+       51.04933
+      ],
+      [
+       12.37473,
+       51.34063
+      ],
+      [
+       11.89444,
+       51.26944
+      ],
+      [
+       12.37473,
+       51.34063
+      ],
+      [
+       13.73814,
+       51.04933
+      ],
+      [
+       14.4276,
+       51.18091
+      ],
+      [
+       14.99102,
+       51.15632
+      ],
+      [
+       16.16032,
+       51.20816
+      ],
+      [
+       16.666506,
+       51.15211
+      ]
+     ],
+     "label": "Rossbach, then to Silesia",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      11.89444,
+      50.999644
+     ],
+     "text": "Only c. 550 Prussians killed at Rossbach",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1757,
+    "month": 7,
+    "end": {
+     "year": 1757,
+     "month": 12,
+     "day": 5
+    }
+   },
+   "camera": {
+    "center": [
+     13.0,
+     51.9
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "Rossbach and Leuthen",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Habsburg monarchy",
+     "wikidata": "Q153136",
+     "show": true
+    },
+    {
+     "name": "Electorate of Hanover",
+     "wikidata": "Q706018",
+     "role": "overrun after Hastenbeck",
+     "show": true
+    },
+    {
+     "name": "Battle of Hastenbeck",
+     "wikidata": "Q677959",
+     "role": "26 July 1757"
+    },
+    {
+     "name": "Battle of Rossbach",
+     "wikidata": "Q573972",
+     "role": "5 November 1757"
+    },
+    {
+     "name": "Battle of Leuthen",
+     "wikidata": "Q313435",
+     "role": "5 December 1757"
+    },
+    {
+     "name": "Charles, Prince of Soubise",
+     "wikidata": "Q658916",
+     "role": "Franco-Imperial commander"
+    }
+   ],
+   "features": {
+    "hastenbeck": {
+     "active": true,
+     "state": "contested"
+    },
+    "rossbach": {
+     "active": true,
+     "state": "contested"
+    },
+    "leuthen": {
+     "active": true,
+     "state": "contested"
+    },
+    "bohemia-route": {
+     "active": false
+    },
+    "leuthen-route": {
+     "active": true,
+     "line": [
+      [
+       15.2012,
+       50.0289
+      ],
+      [
+       14.9366,
+       50.2532
+      ],
+      [
+       14.6696,
+       50.4769
+      ],
+      [
+       14.4,
+       50.7
+      ],
+      [
+       14.0703,
+       50.8751
+      ],
+      [
+       13.7381,
+       51.0493
+      ],
+      [
+       13.2856,
+       51.1482
+      ],
+      [
+       12.8311,
+       51.2453
+      ],
+      [
+       12.3747,
+       51.3406
+      ],
+      [
+       11.8944,
+       51.2694
+      ],
+      [
+       12.3747,
+       51.3406
+      ],
+      [
+       12.8311,
+       51.2453
+      ],
+      [
+       13.2856,
+       51.1482
+      ],
+      [
+       13.7381,
+       51.0493
+      ],
+      [
+       14.0824,
+       51.1156
+      ],
+      [
+       14.4276,
+       51.1809
+      ],
+      [
+       14.991,
+       51.1563
+      ],
+      [
+       15.3805,
+       51.1749
+      ],
+      [
+       15.7703,
+       51.1922
+      ],
+      [
+       16.1603,
+       51.2082
+      ],
+      [
+       16.4566,
+       51.1805
+      ],
+      [
+       16.7525,
+       51.1521
+      ]
+     ]
+    }
+   },
+   "entry": 24
+  },
+  {
+   "id": "europe-1758",
+   "title": "Olmütz, Krefeld, Zorndorf and Hochkirch",
+   "time": "January–October 1758",
+   "narrative": "In 1758 Frederick tried Moravia and laid siege to Olmütz, but an Austrian victory at Domstadtl on 30 June destroyed his supply convoy, and he gave up his last great invasion of Austria. Russian troops had overrun East Prussia in January; on 25 August he fought Fermor's army at Zorndorf, an exhausting draw that he claimed. In the west Ferdinand of Brunswick drove the French from Hanover and beat them at Krefeld. On 14 October Daun's Austrians surprised Frederick at Hochkirch and took much of his artillery, but made little of it.",
+   "positions": {
+    "french-west": {
+     "state": "hidden"
+    },
+    "hanover-army": {
+     "state": "hidden"
+    },
+    "soubise": {
+     "state": "hidden"
+    },
+    "frederick": {
+     "at": [
+      14.482941,
+      51.131024
+     ]
+    },
+    "russians": {
+     "at": [
+      14.862074,
+      52.64496
+     ]
+    },
+    "daun": {
+     "at": [
+      14.683651,
+      51.104044
+     ]
+    },
+    "ferdinand": {
+     "at": [
+      6.5109,
+      51.248841
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "frederick",
+     "type": "march",
+     "path": [
+      [
+       16.666506,
+       51.15211
+      ],
+      [
+       17.33,
+       50.47
+      ],
+      [
+       17.25114,
+       49.59406
+      ],
+      [
+       17.33,
+       50.47
+      ],
+      [
+       17.03,
+       51.11
+      ],
+      [
+       15.6,
+       51.9
+      ],
+      [
+       14.65444,
+       52.67194
+      ],
+      [
+       14.3,
+       52.0
+      ],
+      [
+       14.4,
+       51.4
+      ],
+      [
+       14.482941,
+       51.131024
+      ]
+     ],
+     "label": "Olmütz, Zorndorf, Hochkirch",
+     "conjectural": true
+    },
+    {
+     "unit": "russians",
+     "type": "march",
+     "path": [
+      [
+       20.51058,
+       54.71013
+      ],
+      [
+       19.4,
+       54.3
+      ],
+      [
+       18.7,
+       53.6
+      ],
+      [
+       16.9,
+       52.9
+      ],
+      [
+       14.862074,
+       52.64496
+      ]
+     ],
+     "label": "Fermor from East Prussia",
+     "conjectural": true
+    },
+    {
+     "unit": "daun",
+     "type": "advance",
+     "path": [
+      [
+       15.0,
+       50.3
+      ],
+      [
+       14.8,
+       50.7
+      ],
+      [
+       14.683651,
+       51.104044
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ferdinand",
+     "type": "march",
+     "path": [
+      [
+       7.20583,
+       53.36705
+      ],
+      [
+       7.35,
+       52.55
+      ],
+      [
+       7.6,
+       51.95
+      ],
+      [
+       6.6,
+       51.66
+      ],
+      [
+       6.5109,
+       51.248841
+      ]
+     ],
+     "label": "Emden to the Rhine",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1758,
+    "month": 1,
+    "end": {
+     "year": 1758,
+     "month": 10,
+     "day": 14
+    }
+   },
+   "camera": {
+    "center": [
+     13.8,
+     52.1
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "show": true
+    },
+    {
+     "name": "Habsburg monarchy",
+     "wikidata": "Q153136",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "held East Prussia from January",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Electorate of Hanover",
+     "wikidata": "Q706018",
+     "role": "Ferdinand of Brunswick's army",
+     "show": true
+    },
+    {
+     "name": "Battle of Domstadtl",
+     "wikidata": "Q331725",
+     "role": "30 June 1758"
+    },
+    {
+     "name": "Battle of Zorndorf",
+     "wikidata": "Q663405",
+     "role": "25 August 1758"
+    },
+    {
+     "name": "Battle of Krefeld",
+     "wikidata": "Q663450",
+     "role": "23 June 1758"
+    },
+    {
+     "name": "Duke Ferdinand of Brunswick-Wolfenbüttel",
+     "wikidata": "Q215480",
+     "role": "allied commander in the west"
+    }
+   ],
+   "features": {
+    "olmutz": {
+     "active": true
+    },
+    "domstadtl": {
+     "active": true,
+     "state": "contested"
+    },
+    "zorndorf": {
+     "active": true,
+     "state": "contested"
+    },
+    "krefeld": {
+     "active": true,
+     "state": "contested"
+    },
+    "hochkirch": {
+     "active": true
+    },
+    "east-prussia-russian": {
+     "active": true
+    },
+    "leuthen-route": {
+     "active": false
+    },
+    "frederick-1758": {
+     "active": true,
+     "line": [
+      [
+       16.7525,
+       51.1521
+      ],
+      [
+       16.9469,
+       50.9251
+      ],
+      [
+       17.1394,
+       50.6977
+      ],
+      [
+       17.33,
+       50.47
+      ],
+      [
+       17.3034,
+       50.178
+      ],
+      [
+       17.2771,
+       49.886
+      ],
+      [
+       17.2511,
+       49.5941
+      ],
+      [
+       17.2771,
+       49.886
+      ],
+      [
+       17.3034,
+       50.178
+      ],
+      [
+       17.33,
+       50.47
+      ],
+      [
+       17.181,
+       50.7901
+      ],
+      [
+       17.03,
+       51.11
+      ],
+      [
+       16.6771,
+       51.3091
+      ],
+      [
+       16.3212,
+       51.5072
+      ],
+      [
+       15.9622,
+       51.7041
+      ],
+      [
+       15.6,
+       51.9
+      ],
+      [
+       15.2885,
+       52.1581
+      ],
+      [
+       14.9733,
+       52.4155
+      ],
+      [
+       14.6544,
+       52.6719
+      ],
+      [
+       14.4759,
+       52.3361
+      ],
+      [
+       14.3,
+       52.0
+      ],
+      [
+       14.3503,
+       51.7
+      ],
+      [
+       14.4,
+       51.4
+      ],
+      [
+       14.569,
+       51.149
+      ]
+     ]
+    },
+    "russian-1758": {
+     "active": true,
+     "line": [
+      [
+       20.5106,
+       54.7101
+      ],
+      [
+       20.1379,
+       54.5746
+      ],
+      [
+       19.7677,
+       54.4378
+      ],
+      [
+       19.4,
+       54.3
+      ],
+      [
+       19.164,
+       54.0671
+      ],
+      [
+       18.9307,
+       53.8338
+      ],
+      [
+       18.7,
+       53.6
+      ],
+      [
+       18.2445,
+       53.4276
+      ],
+      [
+       17.7926,
+       53.2534
+      ],
+      [
+       17.3445,
+       53.0775
+      ],
+      [
+       16.9,
+       52.9
+      ],
+      [
+       16.3364,
+       52.847
+      ],
+      [
+       15.7743,
+       52.7913
+      ],
+      [
+       15.2136,
+       52.7329
+      ],
+      [
+       14.6544,
+       52.6719
+      ]
+     ]
+    },
+    "ferdinand-1758": {
+     "active": true,
+     "line": [
+      [
+       7.2058,
+       53.367
+      ],
+      [
+       7.2545,
+       53.0947
+      ],
+      [
+       7.3025,
+       52.8224
+      ],
+      [
+       7.35,
+       52.55
+      ],
+      [
+       7.4758,
+       52.2501
+      ],
+      [
+       7.6,
+       51.95
+      ],
+      [
+       7.0984,
+       51.8061
+      ],
+      [
+       6.6,
+       51.66
+      ],
+      [
+       6.5553,
+       51.4814
+      ],
+      [
+       6.5109,
+       51.3028
+      ]
+     ]
+    }
+   },
+   "entry": 32
+  },
+  {
+   "id": "louisbourg",
+   "title": "Louisbourg and the Ohio",
+   "time": "June–November 1758",
+   "narrative": "Pitt put the war overseas first. In late May a fleet under Boscawen left Halifax carrying an army under Amherst, and on 8 June Wolfe's division forced a landing near Louisbourg, the gate of the St Lawrence. The fortress fell on 26 July, and the French ships in its harbour were burned or taken. Fort Frontenac also fell to the British. On the Ohio a British probe was beaten off near Fort Duquesne on 14 September, but the French could not hold the fort against the main army and burned it on 24 November. The only reverse was at Carillon (Ticonderoga), where 4,000 French beat 16,000 British.",
+   "positions": {
+    "ferdinand": {
+     "state": "hidden"
+    },
+    "russians": {
+     "state": "hidden"
+    },
+    "boscawen-1758": {
+     "at": [
+      -60.021991,
+      45.840451
+     ]
+    },
+    "forbes": {
+     "at": [
+      -80.105473,
+      40.44163
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "boscawen-1758",
+     "type": "sail",
+     "path": [
+      [
+       -63.58595,
+       44.64862
+      ],
+      [
+       -61.8,
+       44.3
+      ],
+      [
+       -60.5,
+       45.0
+      ],
+      [
+       -60.021991,
+       45.840451
+      ]
+     ],
+     "label": "Halifax to Gabarus Bay",
+     "conjectural": true
+    },
+    {
+     "unit": "forbes",
+     "type": "advance",
+     "path": [
+      [
+       -78.0,
+       40.2
+      ],
+      [
+       -79.23,
+       40.25
+      ],
+      [
+       -80.105473,
+       40.44163
+      ]
+     ],
+     "label": "the main British army",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -76.47785,
+      44.395258
+     ],
+     "text": "Fort Frontenac falls",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      -73.165568,
+      43.768054
+     ],
+     "text": "Carillon: 16,000 British repulsed",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1758,
+    "month": 6,
+    "end": {
+     "year": 1758,
+     "month": 11,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     -69.5,
+     43.2
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "Pitt's offensive",
+     "show": true
+    },
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "role": "lost Louisbourg and Fort Duquesne",
+     "show": true
+    },
+    {
+     "name": "Siege of Louisbourg",
+     "wikidata": "Q3050672",
+     "role": "8 June - 26 July 1758"
+    },
+    {
+     "name": "Battle of Fort Duquesne",
+     "wikidata": "Q2391801",
+     "role": "the assault of 14 September"
+    },
+    {
+     "name": "Jeffery Amherst",
+     "wikidata": "Q335063",
+     "role": "commanded the landing army"
+    },
+    {
+     "name": "Edward Boscawen",
+     "wikidata": "Q695276",
+     "role": "commanded the fleet"
+    },
+    {
+     "name": "James Wolfe",
+     "wikidata": "Q379812",
+     "role": "led the first landing"
+    }
+   ],
+   "features": {
+    "louisbourg": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "duquesne": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "halifax": {
+     "active": true
+    },
+    "frontenac": {
+     "active": true
+    },
+    "ticonderoga": {
+     "active": true
+    },
+    "louisbourg-route": {
+     "active": true,
+     "line": [
+      [
+       -63.5859,
+       44.6486
+      ],
+      [
+       -62.6903,
+       44.4778
+      ],
+      [
+       -61.8,
+       44.3
+      ],
+      [
+       -61.1539,
+       44.6518
+      ],
+      [
+       -60.5,
+       45.0
+      ],
+      [
+       -59.9,
+       45.7
+      ]
+     ]
+    },
+    "oswego-route": {
+     "active": false
+    },
+    "wm-route": {
+     "active": false
+    },
+    "new-france-french": {
+     "active": true,
+     "area": [
+      [
+       [
+        -79.8331,
+        40.6751
+       ],
+       [
+        -79.7596,
+        40.6321
+       ],
+       [
+        -79.7033,
+        40.5761
+       ],
+       [
+        -79.6682,
+        40.511
+       ],
+       [
+        -79.6564,
+        40.4411
+       ],
+       [
+        -79.6689,
+        40.3713
+       ],
+       [
+        -79.7046,
+        40.3063
+       ],
+       [
+        -79.761,
+        40.2506
+       ],
+       [
+        -79.8343,
+        40.2078
+       ],
+       [
+        -79.9195,
+        40.181
+       ],
+       [
+        -80.0109,
+        40.1718
+       ],
+       [
+        -80.1023,
+        40.181
+       ],
+       [
+        -80.1876,
+        40.2078
+       ],
+       [
+        -80.2609,
+        40.2506
+       ],
+       [
+        -80.3173,
+        40.3063
+       ],
+       [
+        -80.353,
+        40.3713
+       ],
+       [
+        -80.3654,
+        40.4411
+       ],
+       [
+        -80.3537,
+        40.511
+       ],
+       [
+        -80.3186,
+        40.5761
+       ],
+       [
+        -80.2623,
+        40.6321
+       ],
+       [
+        -80.1888,
+        40.6751
+       ],
+       [
+        -80.103,
+        40.7022
+       ],
+       [
+        -80.0109,
+        40.7114
+       ],
+       [
+        -79.9188,
+        40.7022
+       ]
+      ],
+      [
+       [
+        -76.8198,
+        43.3204
+       ],
+       [
+        -76.8785,
+        43.4724
+       ],
+       [
+        -76.846,
+        44.2907
+       ],
+       [
+        -76.7456,
+        44.4234
+       ],
+       [
+        -76.5608,
+        44.4966
+       ],
+       [
+        -73.3175,
+        44.1047
+       ],
+       [
+        -73.1223,
+        44.0287
+       ],
+       [
+        -73.0214,
+        43.8866
+       ],
+       [
+        -73.0874,
+        43.6818
+       ],
+       [
+        -73.2638,
+        43.5861
+       ],
+       [
+        -76.4395,
+        43.2004
+       ],
+       [
+        -76.7186,
+        43.2441
+       ]
+      ],
+      [
+       [
+        -59.7755,
+        46.1549
+       ],
+       [
+        -59.6951,
+        46.1118
+       ],
+       [
+        -59.6336,
+        46.0558
+       ],
+       [
+        -59.5952,
+        45.9906
+       ],
+       [
+        -59.5824,
+        45.9207
+       ],
+       [
+        -59.5961,
+        45.851
+       ],
+       [
+        -59.6352,
+        45.786
+       ],
+       [
+        -59.697,
+        45.7303
+       ],
+       [
+        -59.7772,
+        45.6876
+       ],
+       [
+        -59.8704,
+        45.6607
+       ],
+       [
+        -59.9703,
+        45.6516
+       ],
+       [
+        -60.0702,
+        45.6607
+       ],
+       [
+        -60.1634,
+        45.6876
+       ],
+       [
+        -60.2436,
+        45.7303
+       ],
+       [
+        -60.3053,
+        45.786
+       ],
+       [
+        -60.3444,
+        45.851
+       ],
+       [
+        -60.3581,
+        45.9207
+       ],
+       [
+        -60.3454,
+        45.9906
+       ],
+       [
+        -60.307,
+        46.0558
+       ],
+       [
+        -60.2455,
+        46.1118
+       ],
+       [
+        -60.165,
+        46.1549
+       ],
+       [
+        -60.0711,
+        46.1819
+       ],
+       [
+        -59.9703,
+        46.1912
+       ],
+       [
+        -59.8694,
+        46.1819
+       ]
+      ],
+      [
+       [
+        -70.8198,
+        47.1194
+       ],
+       [
+        -70.6184,
+        46.8419
+       ],
+       [
+        -70.763,
+        46.5485
+       ],
+       [
+        -73.2942,
+        45.1437
+       ],
+       [
+        -73.6205,
+        45.0971
+       ],
+       [
+        -73.9291,
+        45.1854
+       ],
+       [
+        -74.1409,
+        45.4569
+       ],
+       [
+        -74.0171,
+        45.7543
+       ],
+       [
+        -71.5742,
+        47.1323
+       ],
+       [
+        -71.252,
+        47.2173
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 30
+  },
+  {
+   "id": "quebec",
+   "title": "Quebec and Montreal",
+   "time": "June 1759 – September 1760",
+   "narrative": "In 1759 every British campaign against New France succeeded. Niagara and Carillon fell in July. From June Wolfe's army camped on the Île d'Orléans below Quebec and besieged it for three months, and on 13 September he led 5,000 men up a goat path onto the Plains of Abraham. Montcalm attacked at once and was broken by the British volleys; both generals were mortally wounded. Lévis won at Sainte-Foy in 1760 but could not retake the city, and after a two-month campaign by overwhelming forces Montreal surrendered on 8 September 1760.",
+   "positions": {
+    "forbes": {
+     "state": "hidden"
+    },
+    "boscawen-1758": {
+     "at": [
+      -70.918909,
+      46.903734
+     ]
+    },
+    "wolfe": {
+     "at": [
+      -71.239707,
+      46.797173
+     ],
+     "state": "engaged"
+    },
+    "montcalm": {
+     "at": [
+      -71.200293,
+      46.806167
+     ],
+     "state": "routed"
+    },
+    "amherst-1760": {
+     "at": [
+      -73.669646,
+      45.47302
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "boscawen-1758",
+     "type": "sail",
+     "path": [
+      [
+       -60.021991,
+       45.840451
+      ],
+      [
+       -59.4,
+       46.4
+      ],
+      [
+       -60.2,
+       47.5
+      ],
+      [
+       -62.0,
+       48.3
+      ],
+      [
+       -64.0,
+       49.15
+      ],
+      [
+       -65.7,
+       49.5
+      ],
+      [
+       -68.0,
+       48.85
+      ],
+      [
+       -69.3,
+       48.25
+      ],
+      [
+       -70.2,
+       47.52
+      ],
+      [
+       -70.7,
+       47.05
+      ],
+      [
+       -70.918909,
+       46.903734
+      ]
+     ],
+     "label": "Louisbourg to the St Lawrence",
+     "conjectural": true
+    },
+    {
+     "unit": "wolfe",
+     "type": "landing",
+     "path": [
+      [
+       -70.94525,
+       46.93521
+      ],
+      [
+       -71.239707,
+       46.797173
+      ]
+     ],
+     "label": "up the goat path",
+     "conjectural": true
+    },
+    {
+     "unit": "montcalm",
+     "type": "attack",
+     "path": [
+      [
+       -71.19,
+       46.86
+      ],
+      [
+       -71.200293,
+       46.806167
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "amherst-1760",
+     "type": "advance",
+     "path": [
+      [
+       -76.50689,
+       43.46568
+      ],
+      [
+       -75.5,
+       44.5
+      ],
+      [
+       -74.5,
+       45.0
+      ],
+      [
+       -73.669646,
+       45.47302
+      ]
+     ],
+     "label": "down the St Lawrence, 1760",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.548446,
+      46.909588
+     ],
+     "text": "Wolfe and Montcalm both die",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1759,
+    "month": 6,
+    "end": {
+     "year": 1760,
+     "month": 9,
+     "day": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -66.8,
+     47.0
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "took Canada",
+     "show": true
+    },
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "role": "fell with Montreal, 1760",
+     "show": true
+    },
+    {
+     "name": "Battle of the Plains of Abraham",
+     "wikidata": "Q311726",
+     "role": "13 September 1759"
+    },
+    {
+     "name": "James Wolfe",
+     "wikidata": "Q379812",
+     "role": "killed on the field"
+    },
+    {
+     "name": "Louis-Joseph de Montcalm",
+     "wikidata": "Q453589",
+     "role": "died of his wounds"
+    },
+    {
+     "name": "Quebec",
+     "wikidata": "Q2145",
+     "role": "taken 1759"
+    },
+    {
+     "name": "Montreal",
+     "wikidata": "Q340",
+     "role": "surrendered 8 September 1760"
+    }
+   ],
+   "features": {
+    "quebec": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "plains": {
+     "active": true,
+     "state": "contested"
+    },
+    "montreal": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "louisbourg-route": {
+     "line": [
+      [
+       -63.5859,
+       44.6486
+      ],
+      [
+       -62.6903,
+       44.4778
+      ],
+      [
+       -61.8,
+       44.3
+      ],
+      [
+       -61.1539,
+       44.6518
+      ],
+      [
+       -60.5,
+       45.0
+      ],
+      [
+       -59.9,
+       45.7
+      ],
+      [
+       -59.4,
+       46.4
+      ],
+      [
+       -59.7959,
+       46.9507
+      ],
+      [
+       -60.2,
+       47.5
+      ],
+      [
+       -61.093,
+       47.9035
+      ],
+      [
+       -62.0,
+       48.3
+      ],
+      [
+       -62.9915,
+       48.7293
+      ],
+      [
+       -64.0,
+       49.15
+      ],
+      [
+       -64.847,
+       49.3281
+      ],
+      [
+       -65.7,
+       49.5
+      ],
+      [
+       -66.8576,
+       49.1807
+      ],
+      [
+       -68.0,
+       48.85
+      ],
+      [
+       -68.6539,
+       48.5518
+      ],
+      [
+       -69.3,
+       48.25
+      ],
+      [
+       -69.7532,
+       47.8859
+      ],
+      [
+       -70.2,
+       47.52
+      ],
+      [
+       -70.7,
+       47.05
+      ],
+      [
+       -70.85,
+       46.92
+      ]
+     ]
+    },
+    "new-france-french": {
+     "active": false
+    },
+    "new-france-british": {
+     "active": true
+    }
+   },
+   "entry": 45
+  },
+  {
+   "id": "naval-1759",
+   "title": "Lagos and Quiberon Bay",
+   "time": "August–November 1759",
+   "narrative": "France meant to invade Britain in 1759, gathering troops near the Loire and joining its Brest and Toulon fleets. In August La Clue's Mediterranean fleet slipped through the Strait of Gibraltar, but Boscawen, refitting at Gibraltar, caught it on 18 and 19 August: two French ships escaped, and the rest were captured or destroyed off Lagos. On 20 November Hawke, with 23 ships of the line, caught Conflans' 21 near Quiberon Bay in a gale, and sank, captured or drove aground much of the French fleet. The invasion was never launched.",
+   "positions": {
+    "amherst-1760": {
+     "state": "hidden"
+    },
+    "boscawen-1758": {
+     "state": "hidden"
+    },
+    "montcalm": {
+     "state": "hidden"
+    },
+    "wolfe": {
+     "state": "hidden"
+    },
+    "la-clue": {
+     "at": [
+      -8.466231,
+      36.94302
+     ],
+     "state": "destroyed"
+    },
+    "boscawen": {
+     "at": [
+      -8.556281,
+      36.99698
+     ]
+    },
+    "hawke": {
+     "at": [
+      -2.960052,
+      47.390765
+     ]
+    },
+    "conflans": {
+     "at": [
+      -3.026632,
+      47.498684
+     ],
+     "state": "aground"
+    }
+   },
+   "moves": [
+    {
+     "unit": "la-clue",
+     "type": "sail",
+     "path": [
+      [
+       5.93049,
+       43.12573
+      ],
+      [
+       4.0,
+       41.5
+      ],
+      [
+       2.0,
+       39.5
+      ],
+      [
+       -0.5,
+       37.6
+      ],
+      [
+       -2.5,
+       36.3
+      ],
+      [
+       -4.5,
+       35.95
+      ],
+      [
+       -6.5,
+       36.2
+      ],
+      [
+       -7.4,
+       36.5
+      ],
+      [
+       -8.466231,
+       36.94302
+      ]
+     ],
+     "label": "through the Strait",
+     "conjectural": true
+    },
+    {
+     "unit": "boscawen",
+     "type": "pursuit",
+     "path": [
+      [
+       -5.34748,
+       36.12859
+      ],
+      [
+       -5.8,
+       35.95
+      ],
+      [
+       -7.0,
+       36.3
+      ],
+      [
+       -8.556281,
+       36.99698
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "hawke",
+     "type": "blockade",
+     "path": [
+      [
+       -5.2,
+       48.2
+      ],
+      [
+       -5.0,
+       47.5
+      ],
+      [
+       -3.9,
+       47.1
+      ],
+      [
+       -2.960052,
+       47.390765
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "conflans",
+     "type": "sail",
+     "path": [
+      [
+       -4.48511,
+       48.39123
+      ],
+      [
+       -4.9,
+       48.1
+      ],
+      [
+       -4.9,
+       47.7
+      ],
+      [
+       -3.6,
+       47.2
+      ],
+      [
+       -3.026632,
+       47.498684
+      ]
+     ],
+     "label": "from Brest",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1759,
+    "month": 8,
+    "end": {
+     "year": 1759,
+     "month": 11,
+     "day": 21
+    }
+   },
+   "camera": {
+    "center": [
+     -1.8,
+     42.4
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "mastery of the seas",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "invasion plans ended",
+     "show": true
+    },
+    {
+     "name": "Battle of Lagos",
+     "wikidata": "Q464226",
+     "role": "18-19 August 1759"
+    },
+    {
+     "name": "Battle of Quiberon Bay",
+     "wikidata": "Q450318",
+     "role": "20 November 1759"
+    },
+    {
+     "name": "Edward Boscawen",
+     "wikidata": "Q695276",
+     "role": "victor at Lagos"
+    },
+    {
+     "name": "Edward Hawke",
+     "wikidata": "Q333560",
+     "role": "victor at Quiberon Bay"
+    }
+   ],
+   "features": {
+    "toulon": {
+     "active": true
+    },
+    "gibraltar": {
+     "active": true
+    },
+    "lagos-port": {
+     "active": true
+    },
+    "brest": {
+     "active": true
+    },
+    "quiberon": {
+     "active": true,
+     "state": "contested"
+    },
+    "lagos-battle": {
+     "active": true,
+     "state": "contested"
+    },
+    "byng-route": {
+     "active": false
+    },
+    "toulon-route": {
+     "active": false
+    },
+    "laclue-route": {
+     "active": true,
+     "line": [
+      [
+       5.9305,
+       43.1257
+      ],
+      [
+       5.2759,
+       42.5874
+      ],
+      [
+       4.6325,
+       42.0455
+      ],
+      [
+       4.0,
+       41.5
+      ],
+      [
+       3.32,
+       40.8372
+      ],
+      [
+       2.6535,
+       40.1705
+      ],
+      [
+       2.0,
+       39.5
+      ],
+      [
+       1.3625,
+       39.03
+      ],
+      [
+       0.7335,
+       38.5566
+      ],
+      [
+       0.1127,
+       38.0799
+      ],
+      [
+       -0.5,
+       37.6
+      ],
+      [
+       -1.1743,
+       37.1704
+      ],
+      [
+       -1.8409,
+       36.737
+      ],
+      [
+       -2.5,
+       36.3
+      ],
+      [
+       -3.5022,
+       36.1292
+      ],
+      [
+       -4.5,
+       35.95
+      ],
+      [
+       -5.4984,
+       36.0792
+      ],
+      [
+       -6.5,
+       36.2
+      ],
+      [
+       -7.4,
+       36.5
+      ],
+      [
+       -7.9483,
+       36.7363
+      ],
+      [
+       -8.5,
+       36.97
+      ]
+     ]
+    },
+    "conflans-route": {
+     "active": true,
+     "line": [
+      [
+       -4.4851,
+       48.3912
+      ],
+      [
+       -4.9,
+       48.1
+      ],
+      [
+       -4.9,
+       47.7
+      ],
+      [
+       -4.2469,
+       47.4518
+      ],
+      [
+       -3.6,
+       47.2
+      ],
+      [
+       -3.0,
+       47.5167
+      ]
+     ]
+    }
+   },
+   "entry": 43
+  },
+  {
+   "id": "kunersdorf-torgau",
+   "title": "Kunersdorf, Berlin and Torgau",
+   "time": "August 1759 – November 1760",
+   "narrative": "Prussia suffered its worst blows in 1759. At Kunersdorf on 12 August, Frederick lost half his army to the Russians and Austrians, his worst defeat, and thoughts of abdication crossed his mind; the Russians withdrew for want of supplies. Daun forced a whole Prussian corps of 13,000 to surrender at Maxen. In 1760 Frederick won at Liegnitz, though outnumbered three to one; in October Russians and Austrians briefly occupied Berlin. On 3 November he beat Daun at Torgau at heavy cost. In the west Ferdinand's allies beat the French at Minden and Warburg.",
+   "positions": {
+    "boscawen": {
+     "state": "hidden"
+    },
+    "conflans": {
+     "state": "hidden"
+    },
+    "hawke": {
+     "state": "hidden"
+    },
+    "la-clue": {
+     "state": "hidden"
+    },
+    "frederick": {
+     "at": [
+      12.856721,
+      51.54632
+     ]
+    },
+    "russians": {
+     "at": [
+      14.686399,
+      52.35306
+     ]
+    },
+    "daun": {
+     "at": [
+      12.95801,
+      51.528334
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "frederick",
+     "type": "march",
+     "path": [
+      [
+       15.9,
+       52.1
+      ],
+      [
+       15.3,
+       52.2
+      ],
+      [
+       14.61278,
+       52.35306
+      ],
+      [
+       14.2,
+       51.8
+      ],
+      [
+       16.16032,
+       51.20816
+      ],
+      [
+       14.6,
+       51.5
+      ],
+      [
+       12.856721,
+       51.54632
+      ]
+     ],
+     "label": "Kunersdorf, Liegnitz, Torgau",
+     "conjectural": true
+    },
+    {
+     "unit": "russians",
+     "type": "advance",
+     "path": [
+      [
+       17.5,
+       52.3
+      ],
+      [
+       16.2,
+       52.3
+      ],
+      [
+       14.686399,
+       52.35306
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "daun",
+     "type": "march",
+     "path": [
+      [
+       14.2,
+       51.0
+      ],
+      [
+       13.80161,
+       50.92512
+      ],
+      [
+       13.2,
+       51.2
+      ],
+      [
+       12.95801,
+       51.528334
+      ]
+     ],
+     "label": "Maxen, then Torgau",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      13.39513,
+      52.301553
+     ],
+     "text": "Berlin held briefly, October 1760",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1759,
+    "month": 8,
+    "end": {
+     "year": 1760,
+     "month": 11,
+     "day": 3
+    }
+   },
+   "camera": {
+    "center": [
+     14.3,
+     51.9
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "survived Kunersdorf",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "Saltykov at Kunersdorf",
+     "show": true
+    },
+    {
+     "name": "Habsburg monarchy",
+     "wikidata": "Q153136",
+     "role": "Maxen, Landeshut, Torgau",
+     "show": true
+    },
+    {
+     "name": "Battle of Kunersdorf",
+     "wikidata": "Q170400",
+     "role": "12 August 1759"
+    },
+    {
+     "name": "Battle of Torgau",
+     "wikidata": "Q688802",
+     "role": "3 November 1760"
+    },
+    {
+     "name": "Pyotr Saltykov",
+     "wikidata": "Q663376",
+     "role": "Russian commander"
+    },
+    {
+     "name": "Berlin",
+     "wikidata": "Q64",
+     "role": "briefly occupied, October 1760"
+    },
+    {
+     "name": "Battle of Minden",
+     "wikidata": "Q683044",
+     "role": "1 August 1759, in the west"
+    }
+   ],
+   "features": {
+    "kunersdorf": {
+     "active": true,
+     "state": "contested"
+    },
+    "torgau": {
+     "active": true,
+     "state": "contested"
+    },
+    "maxen": {
+     "active": true
+    },
+    "legnica": {
+     "active": true
+    },
+    "frederick-1758": {
+     "active": false
+    },
+    "russian-1758": {
+     "active": false
+    },
+    "ferdinand-1758": {
+     "active": false
+    },
+    "frederick-1759": {
+     "active": true,
+     "line": [
+      [
+       15.9,
+       52.1
+      ],
+      [
+       15.6003,
+       52.1504
+      ],
+      [
+       15.3,
+       52.2
+      ],
+      [
+       14.957,
+       52.277
+      ],
+      [
+       14.6128,
+       52.3531
+      ],
+      [
+       14.4051,
+       52.0767
+      ],
+      [
+       14.2,
+       51.8
+      ],
+      [
+       14.6949,
+       51.6551
+      ],
+      [
+       15.1865,
+       51.5082
+      ],
+      [
+       15.675,
+       51.3592
+      ],
+      [
+       16.1603,
+       51.2082
+      ],
+      [
+       15.6424,
+       51.3077
+      ],
+      [
+       15.1223,
+       51.405
+      ],
+      [
+       14.6,
+       51.5
+      ],
+      [
+       14.0388,
+       51.5271
+      ],
+      [
+       13.477,
+       51.5516
+      ],
+      [
+       12.9146,
+       51.5733
+      ]
+     ]
+    },
+    "berlin": {
+     "state": "captured",
+     "by": "coalition"
+    }
+   },
+   "entry": 42
+  },
+  {
+   "id": "carnatic",
+   "title": "Wandiwash and Pondicherry",
+   "time": "January 1760 – 1761",
+   "narrative": "In the south the French and British companies fought on. The French had taken Cuddalore, but their siege of Madras failed. On 22 January 1760 Eyre Coote decisively beat the Comte de Lally at Wandiwash and overran the Northern Circars, and Pondicherry, the French capital in India, fell to the British in 1761, with the smaller posts of Karikal and Mahé. French power in India was effectively ended, though the Treaty of Paris later returned the trading ports on condition that their fortifications be razed.",
+   "positions": {
+    "coote": {
+     "at": [
+      79.775489,
+      11.988019
+     ]
+    },
+    "lally": {
+     "at": [
+      79.647635,
+      12.47302
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "coote",
+     "type": "march",
+     "path": [
+      [
+       80.2808,
+       13.08009
+      ],
+      [
+       80.0,
+       12.8
+      ],
+      [
+       79.62,
+       12.5
+      ],
+      [
+       79.7,
+       12.2
+      ],
+      [
+       79.775489,
+       11.988019
+      ]
+     ],
+     "label": "Madras to Pondicherry",
+     "conjectural": true
+    },
+    {
+     "unit": "lally",
+     "type": "advance",
+     "path": [
+      [
+       79.83064,
+       11.93406
+      ],
+      [
+       79.7,
+       12.2
+      ],
+      [
+       79.647635,
+       12.47302
+      ]
+     ],
+     "label": "Lally's army",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1760,
+    "month": 1,
+    "end": {
+     "year": 1761
+    }
+   },
+   "camera": {
+    "center": [
+     79.95,
+     12.45
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "Coote's army",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "Lally's army",
+     "show": true
+    },
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "show": true
+    },
+    {
+     "name": "Battle of Wandiwash",
+     "wikidata": "Q658845",
+     "role": "22 January 1760"
+    },
+    {
+     "name": "Thomas Arthur de Lally",
+     "wikidata": "Q1374634",
+     "role": "French commander in India"
+    }
+   ],
+   "features": {
+    "madras": {
+     "active": true
+    },
+    "wandiwash": {
+     "active": true,
+     "state": "contested"
+    },
+    "pondicherry": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "plassey-route": {
+     "active": false
+    },
+    "carnatic-route": {
+     "active": true,
+     "line": [
+      [
+       80.2808,
+       13.0801
+      ],
+      [
+       80.1403,
+       12.9401
+      ],
+      [
+       80.0,
+       12.8
+      ],
+      [
+       79.8099,
+       12.6501
+      ],
+      [
+       79.62,
+       12.5
+      ],
+      [
+       79.7,
+       12.2
+      ],
+      [
+       79.8306,
+       11.9341
+      ]
+     ]
+    }
+   },
+   "entry": 48
+  },
+  {
+   "id": "prussia-1761",
+   "title": "Kolberg, Schweidnitz and the miracle",
+   "time": "1761 – October 1762",
+   "narrative": "By 1761 Prussia had about 100,000 men and no allies on the field but Hanover. At year's end the Russians stormed Kolberg, Prussia's last Baltic port, and the Austrians took Schweidnitz. Britain threatened to cut its subsidies, and Frederick's army had shrunk to some 60,000. Then on 5 January 1762 Empress Elizabeth died. Peter III ended the Russian occupation of East Prussia and Pomerania and lent Frederick a corps. Frederick recovered Schweidnitz and most of Silesia, and his brother Henry won at Freiberg on 29 October 1762.",
+   "positions": {
+    "coote": {
+     "state": "hidden"
+    },
+    "lally": {
+     "state": "hidden"
+    },
+    "russians": {
+     "at": [
+      15.622646,
+      54.14909
+     ]
+    },
+    "frederick": {
+     "at": [
+      16.373114,
+      50.896439
+     ]
+    },
+    "austrians": {
+     "at": [
+      16.544018,
+      50.8155
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "russians",
+     "type": "advance",
+     "path": [
+      [
+       18.0,
+       54.0
+      ],
+      [
+       16.8,
+       54.1
+      ],
+      [
+       15.622646,
+       54.14909
+      ]
+     ],
+     "label": "Kolberg stormed",
+     "conjectural": true
+    },
+    {
+     "unit": "frederick",
+     "type": "march",
+     "path": [
+      [
+       12.856721,
+       51.54632
+      ],
+      [
+       14.5,
+       51.5
+      ],
+      [
+       15.8,
+       51.2
+      ],
+      [
+       16.373114,
+       50.896439
+      ]
+     ],
+     "label": "Bunzelwitz camp, then Silesia",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.51058,
+      54.494293
+     ],
+     "text": "Russians leave East Prussia, 1762",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1761,
+    "end": {
+     "year": 1762,
+     "month": 10,
+     "day": 29
+    }
+   },
+   "camera": {
+    "center": [
+     16.2,
+     52.6
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "Peter III reversed course, 1762",
+     "show": true
+    },
+    {
+     "name": "Habsburg monarchy",
+     "wikidata": "Q153136",
+     "role": "took Schweidnitz, lost Silesia again",
+     "show": true
+    }
+   ],
+   "features": {
+    "kolberg": {
+     "active": true,
+     "state": "captured",
+     "by": "coalition"
+    },
+    "schweidnitz": {
+     "active": true,
+     "state": "captured",
+     "by": "coalition"
+    },
+    "freiberg": {
+     "active": true
+    },
+    "konigsberg": {
+     "active": true
+    },
+    "frederick-1759": {
+     "active": false
+    },
+    "east-prussia-russian": {
+     "active": false
+    },
+    "saxony-occupied": {
+     "active": true
+    }
+   },
+   "entry": 62
+  },
+  {
+   "id": "havana",
+   "title": "Spain enters: Havana",
+   "time": "January–August 1762",
+   "narrative": "Spain, allied with France by the Family Compact, joined the war in January 1762; Britain had declared war on it on the 4th. Spain invaded Portugal but was stopped on the heights before Abrantes and driven back. In the Caribbean, a British expeditionary force of 42 warships and 31,000 troops and sailors left in March, gathered at Barbados in April and reached Havana on 6 June. It took the hill above Morro Castle, bombarded the fortress and, after Morro fell, the city surrendered in August 1762 as fever thinned the besiegers.",
+   "positions": {
+    "austrians": {
+     "state": "hidden"
+    },
+    "havana-fleet": {
+     "at": [
+      -82.433381,
+      23.06941
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "havana-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -59.61842,
+       13.09778
+      ],
+      [
+       -64.5,
+       15.5
+      ],
+      [
+       -67.0,
+       19.5
+      ],
+      [
+       -71.5,
+       21.6
+      ],
+      [
+       -77.5,
+       22.5
+      ],
+      [
+       -80.5,
+       23.3
+      ],
+      [
+       -82.2,
+       23.3
+      ],
+      [
+       -82.433381,
+       23.06941
+      ]
+     ],
+     "label": "42 ships, 31,000 men",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -82.413827,
+      23.456118
+     ],
+     "text": "Morro Castle falls; Havana surrenders",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1762,
+    "month": 1,
+    "end": {
+     "year": 1762,
+     "month": 8,
+     "day": 13
+    }
+   },
+   "camera": {
+    "center": [
+     -71.0,
+     18.3
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "joined France, January 1762",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "invaded by Spain",
+     "show": true
+    },
+    {
+     "name": "Siege of Havana",
+     "wikidata": "Q562277",
+     "role": "6 June - 13 August 1762"
+    },
+    {
+     "name": "Charles III of Spain",
+     "wikidata": "Q36234",
+     "role": "entered the war"
+    }
+   ],
+   "features": {
+    "barbados": {
+     "active": true
+    },
+    "havana": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "havana-route": {
+     "active": true,
+     "line": [
+      [
+       -59.6184,
+       13.0978
+      ],
+      [
+       -60.4249,
+       13.5049
+      ],
+      [
+       -61.2341,
+       13.9095
+      ],
+      [
+       -62.0462,
+       14.3113
+      ],
+      [
+       -62.8611,
+       14.7104
+      ],
+      [
+       -63.679,
+       15.1067
+      ],
+      [
+       -64.5,
+       15.5
+      ],
+      [
+       -64.9093,
+       16.1688
+      ],
+      [
+       -65.3213,
+       16.8368
+      ],
+      [
+       -65.7362,
+       17.5039
+      ],
+      [
+       -66.1542,
+       18.1702
+      ],
+      [
+       -66.5754,
+       18.8356
+      ],
+      [
+       -67.0,
+       19.5
+      ],
+      [
+       -67.7415,
+       19.8579
+      ],
+      [
+       -68.4863,
+       20.2128
+      ],
+      [
+       -69.2345,
+       20.5645
+      ],
+      [
+       -69.9862,
+       20.913
+      ],
+      [
+       -70.7413,
+       21.2582
+      ],
+      [
+       -71.5,
+       21.6
+      ],
+      [
+       -72.3524,
+       21.7419
+      ],
+      [
+       -73.2064,
+       21.8794
+      ],
+      [
+       -74.062,
+       22.0125
+      ],
+      [
+       -74.9193,
+       22.1411
+      ],
+      [
+       -75.778,
+       22.2653
+      ],
+      [
+       -76.6383,
+       22.3849
+      ],
+      [
+       -77.5,
+       22.5
+      ],
+      [
+       -78.2467,
+       22.7053
+      ],
+      [
+       -78.9956,
+       22.907
+      ],
+      [
+       -79.7467,
+       23.1053
+      ],
+      [
+       -80.5,
+       23.3
+      ],
+      [
+       -81.35,
+       23.3023
+      ],
+      [
+       -82.2,
+       23.3
+      ],
+      [
+       -82.3747,
+       23.0964
+      ]
+     ]
+    },
+    "carnatic-route": {
+     "active": false
+    }
+   },
+   "entry": 66
+  },
+  {
+   "id": "manila",
+   "title": "Manila",
+   "time": "July–October 1762",
+   "narrative": "A second blow fell on the Spanish empire in the Pacific. A British invasion fleet sailed from India on 21 July and 1 August under Commodore Tiddeman and Vice-Admiral Cornish, carrying about 6,800 regulars, sailors and marines under Brigadier-General Draper. Twelve ships anchored in Manila Bay on 23 September, the landing came south of the city, and Fort Polverina fell on 25 September. Manila's defences proved unfinished, and the city was taken by 6 October, beginning an occupation that lasted eighteen months.",
+   "positions": {
+    "havana-fleet": {
+     "state": "hidden"
+    },
+    "manila-fleet": {
+     "at": [
+      120.94033,
+      14.55302
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "manila-fleet",
+     "type": "sail",
+     "path": [
+      [
+       80.2808,
+       13.08009
+      ],
+      [
+       80.9,
+       10.4
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       88.0,
+       5.6
+      ],
+      [
+       94.0,
+       6.5
+      ],
+      [
+       98.5,
+       4.5
+      ],
+      [
+       102.0,
+       2.0
+      ],
+      [
+       104.2,
+       1.3
+      ],
+      [
+       106.5,
+       5.0
+      ],
+      [
+       112.0,
+       10.0
+      ],
+      [
+       118.0,
+       14.0
+      ],
+      [
+       120.6,
+       14.45
+      ],
+      [
+       120.94033,
+       14.55302
+      ]
+     ],
+     "label": "from India, July-August",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1762,
+    "month": 7,
+    "end": {
+     "year": 1762,
+     "month": 10,
+     "day": 6
+    }
+   },
+   "camera": {
+    "center": [
+     101.0,
+     9.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "occupied Manila",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "lost Manila",
+     "show": true
+    },
+    {
+     "name": "Battle of Manila",
+     "wikidata": "Q2617813",
+     "role": "24 September - 6 October 1762"
+    },
+    {
+     "name": "Manila",
+     "wikidata": "Q1461",
+     "role": "captured"
+    }
+   ],
+   "features": {
+    "manila": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "madras": {
+     "active": true
+    },
+    "manila-route": {
+     "active": true,
+     "line": [
+      [
+       80.2808,
+       13.0801
+      ],
+      [
+       80.4368,
+       12.4102
+      ],
+      [
+       80.5919,
+       11.7402
+      ],
+      [
+       80.7463,
+       11.0701
+      ],
+      [
+       80.9,
+       10.4
+      ],
+      [
+       81.0179,
+       9.5834
+      ],
+      [
+       81.1353,
+       8.7668
+      ],
+      [
+       81.2521,
+       7.9501
+      ],
+      [
+       81.3685,
+       7.1335
+      ],
+      [
+       81.4844,
+       6.3167
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       82.3999,
+       5.5163
+      ],
+      [
+       83.1998,
+       5.5314
+      ],
+      [
+       83.9997,
+       5.5456
+      ],
+      [
+       84.7997,
+       5.5586
+      ],
+      [
+       85.5998,
+       5.5706
+      ],
+      [
+       86.3998,
+       5.5815
+      ],
+      [
+       87.1999,
+       5.5913
+      ],
+      [
+       88.0,
+       5.6
+      ],
+      [
+       88.8559,
+       5.7325
+      ],
+      [
+       89.7123,
+       5.8638
+      ],
+      [
+       90.569,
+       5.9938
+      ],
+      [
+       91.4261,
+       6.1224
+      ],
+      [
+       92.2837,
+       6.2497
+      ],
+      [
+       93.1416,
+       6.3755
+      ],
+      [
+       94.0,
+       6.5
+      ],
+      [
+       94.7522,
+       6.1691
+      ],
+      [
+       95.5034,
+       5.8372
+      ],
+      [
+       96.2538,
+       5.5042
+      ],
+      [
+       97.0033,
+       5.1703
+      ],
+      [
+       97.752,
+       4.8356
+      ],
+      [
+       98.5,
+       4.5
+      ],
+      [
+       99.2015,
+       4.001
+      ],
+      [
+       99.9021,
+       3.5015
+      ],
+      [
+       100.602,
+       3.0014
+      ],
+      [
+       101.3013,
+       2.5009
+      ],
+      [
+       102.0,
+       2.0
+      ],
+      [
+       102.7335,
+       1.7669
+      ],
+      [
+       103.4668,
+       1.5336
+      ],
+      [
+       104.2,
+       1.3
+      ],
+      [
+       104.6588,
+       2.0404
+      ],
+      [
+       105.1181,
+       2.7806
+      ],
+      [
+       105.578,
+       3.5206
+      ],
+      [
+       106.0385,
+       4.2605
+      ],
+      [
+       106.5,
+       5.0
+      ],
+      [
+       107.1054,
+       5.5586
+      ],
+      [
+       107.712,
+       6.1166
+      ],
+      [
+       108.3198,
+       6.674
+      ],
+      [
+       108.929,
+       7.2306
+      ],
+      [
+       109.5397,
+       7.7863
+      ],
+      [
+       110.1521,
+       8.3412
+      ],
+      [
+       110.7661,
+       8.8952
+      ],
+      [
+       111.3821,
+       9.4481
+      ],
+      [
+       112.0,
+       10.0
+      ],
+      [
+       112.7407,
+       10.5067
+      ],
+      [
+       113.4838,
+       11.0116
+      ],
+      [
+       114.2294,
+       11.5148
+      ],
+      [
+       114.9777,
+       12.016
+      ],
+      [
+       115.7288,
+       12.5152
+      ],
+      [
+       116.4828,
+       13.0124
+      ],
+      [
+       117.2398,
+       13.5073
+      ],
+      [
+       118.0,
+       14.0
+      ],
+      [
+       118.8655,
+       14.1531
+      ],
+      [
+       119.7322,
+       14.3031
+      ],
+      [
+       120.6,
+       14.45
+      ],
+      [
+       120.9775,
+       14.58
+      ]
+     ]
+    },
+    "havana-route": {
+     "active": false
+    }
+   },
+   "entry": 69
+  },
+  {
+   "id": "peace",
+   "title": "Hubertusburg and Paris",
+   "time": "November 1762 – February 1763",
+   "narrative": "Weary and bankrupt, the powers made peace. France evacuated Prussia's Rhineland, and Russia had withdrawn. On 10 February 1763 the Treaty of Paris ended the war between Britain, France, Spain and Portugal: France ceded Canada and all its lands east of the Mississippi to Britain and Louisiana to Spain, Spain gave Florida to Britain, and Havana and Manila were returned. Five days later at Hubertusburg Austria gave Prussia back Glatz in return for Prussia leaving Saxony, confirming Frederick's hold on Silesia.",
+   "positions": {
+    "manila-fleet": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1762,
+    "month": 11,
+    "end": {
+     "year": 1763,
+     "month": 2,
+     "day": 15
+    }
+   },
+   "camera": {
+    "center": [
+     -32.0,
+     42.0
+    ],
+    "zoom": 3.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "gained Canada and Florida",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "lost New France",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "gained Louisiana",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "kept Silesia",
+     "show": true
+    },
+    {
+     "name": "Habsburg monarchy",
+     "wikidata": "Q153136",
+     "role": "gave up Silesia",
+     "show": true
+    },
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "show": true
+    },
+    {
+     "name": "Treaty of Paris (1763)",
+     "wikidata": "Q156211",
+     "role": "10 February 1763"
+    },
+    {
+     "name": "Peace of Hubertusburg",
+     "wikidata": "Q698686",
+     "role": "15 February 1763"
+    }
+   ],
+   "features": {
+    "hubertusburg": {
+     "active": true
+    },
+    "new-france-british": {
+     "active": true
+    },
+    "manila-route": {
+     "active": false
+    },
+    "manila": {
+     "state": null
+    },
+    "saxony-occupied": {
+     "active": false
+    },
+    "havana": {
+     "state": null
+    }
+   },
+   "entry": 72
+  }
+ ]
+}

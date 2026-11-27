@@ -1,0 +1,2353 @@
+{
+ "schema": 2,
+ "slug": "battle-of-wagram",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Wagram",
+  "wikidata": "Q467777"
+ },
+ "title": "Battle of Wagram",
+ "date_label": "5-6 July 1809",
+ "year": 1809,
+ "intro": "In the summer of 1809 Napoleon, who had failed to cross the Danube at Aspern and Essling in May, tried again\n        at a different spot. On the night of 4 July he moved some 170,000 men from Lobau island across the river below\n        the Austrian defences and into the Marchfeld, the broad plain north-east of Vienna. Archduke Charles, with about\n        136,000, held the Wagram plateau above the Russbach stream and meant to let the French come to him while his\n        flank corps closed in. The first day ended with a failed French night assault. On the second, an Austrian dawn\n        attack on Davout, a fight for Aderklaa and a late Austrian flank march all came to nothing decisive, and Napoleon\n        won by turning the Austrian left with Davout while MacDonald's heavy column held the centre.",
+ "outcome": "French victory; Charles retreated north in order and signed the Armistice of Znaim days later.",
+ "uncertainty": "Start positions of corps are placed from the prose and the named villages; most frontages and depths\n        are estimates from the strengths given. The places marked conjectural are Baumersdorf's exact spot, the plateau\n        edge, Bernadotte's night position, the Grand Battery, Masséna's change of front, the Austrian refused flank and\n        Archduke John's arrival point. Times are those of the main secondary narrative and vary between accounts, and the\n        figures for strengths and losses are ranges.",
+ "sources": [
+  {
+   "title": "Battle of Wagram - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Wagram",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "fr",
+   "name": "French Empire and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "First French Empire"
+   },
+   "commanders": [
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "Emperor and commander"
+    },
+    {
+     "name": "Louis-Nicolas Davout",
+     "wikidata": "Q158778",
+     "role": "III Corps"
+    },
+    {
+     "name": "André Masséna",
+     "wikidata": "Q242609",
+     "role": "IV Corps"
+    },
+    {
+     "name": "Nicolas Oudinot",
+     "wikidata": "Q156373",
+     "role": "II Corps"
+    },
+    {
+     "name": "Jacques MacDonald",
+     "wikidata": "Q298784",
+     "role": "V Corps"
+    },
+    {
+     "name": "Charles XIV John",
+     "wikidata": "Q52927",
+     "role": "Saxon IX Corps (Bernadotte)"
+    }
+   ],
+   "strength": "171,939; 584-617 guns",
+   "losses": "about 35,060; 21 guns"
+  },
+  {
+   "id": "au",
+   "name": "Austrian Empire",
+   "color": "#b45309",
+   "polity": {
+    "name": "Austrian Empire"
+   },
+   "commanders": [
+    {
+     "name": "Archduke Charles",
+     "wikidata": "Q84201",
+     "role": "commander in chief"
+    },
+    {
+     "name": "Franz Seraph of Orsini-Rosenberg",
+     "wikidata": "Q85376",
+     "role": "IV Korps"
+    },
+    {
+     "name": "Heinrich von Bellegarde",
+     "wikidata": "Q698430",
+     "role": "I Korps"
+    },
+    {
+     "name": "Friedrich Franz Xaver of Hohenzollern-Hechingen",
+     "wikidata": "Q474448",
+     "role": "II Korps"
+    },
+    {
+     "name": "Johann Kollowrat",
+     "wikidata": "Q2142581",
+     "role": "III Korps"
+    },
+    {
+     "name": "Johann von Klenau",
+     "wikidata": "Q695306",
+     "role": "VI Korps"
+    },
+    {
+     "name": "Armand von Nordmann",
+     "wikidata": "Q343502",
+     "role": "Advance Guard"
+    }
+   ],
+   "strength": "136,000; 388-414 guns",
+   "losses": "about 38,870; 20 guns"
+  }
+ ],
+ "units": [
+  {
+   "id": "fr-oudinot",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "II Corps (Oudinot)"
+  },
+  {
+   "id": "fr-massena",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "IV Corps (Masséna)"
+  },
+  {
+   "id": "fr-gudin",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "III Corps: Gudin, Puthod"
+  },
+  {
+   "id": "fr-friant",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "III Corps: Friant, Morand"
+  },
+  {
+   "id": "fr-grouchy",
+   "side": "fr",
+   "kind": "cavalry",
+   "label": "Grouchy, Montbrun"
+  },
+  {
+   "id": "fr-nansouty",
+   "side": "fr",
+   "kind": "heavy_cavalry",
+   "label": "Nansouty, heavy cavalry"
+  },
+  {
+   "id": "fr-macdonald",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "V Corps (MacDonald)",
+   "strength": "c. 8,000"
+  },
+  {
+   "id": "fr-bernadotte",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "Saxon IX Corps",
+   "strength": "c. 6,000"
+  },
+  {
+   "id": "fr-marmont",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "XI Corps (Marmont)"
+  },
+  {
+   "id": "fr-boudet",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "Boudet's division",
+   "strength": "c. 4,600"
+  },
+  {
+   "id": "fr-guns-lobau",
+   "side": "fr",
+   "kind": "artillery",
+   "label": "Batteries on Lobau"
+  },
+  {
+   "id": "fr-grandbattery",
+   "side": "fr",
+   "kind": "artillery",
+   "label": "Grand Battery (remnant)"
+  },
+  {
+   "id": "fr-guardcav",
+   "side": "fr",
+   "kind": "heavy_cavalry",
+   "label": "Guard cavalry (Walther)"
+  },
+  {
+   "id": "fr-napoleon",
+   "side": "fr",
+   "kind": "commander",
+   "label": "Napoleon"
+  },
+  {
+   "id": "au-nordmann",
+   "side": "au",
+   "kind": "infantry",
+   "label": "Advance Guard (Nordmann)",
+   "strength": "12,000 at first"
+  },
+  {
+   "id": "au-vi",
+   "side": "au",
+   "kind": "infantry",
+   "label": "VI Korps (Klenau)",
+   "strength": "c. 14,000"
+  },
+  {
+   "id": "au-i",
+   "side": "au",
+   "kind": "infantry",
+   "label": "I Korps (Bellegarde)",
+   "strength": "c. 22,000"
+  },
+  {
+   "id": "au-ii",
+   "side": "au",
+   "kind": "infantry",
+   "label": "II Korps (Hohenzollern)"
+  },
+  {
+   "id": "au-iv",
+   "side": "au",
+   "kind": "infantry",
+   "label": "IV Korps (Rosenberg)",
+   "strength": "18,140"
+  },
+  {
+   "id": "au-iii",
+   "side": "au",
+   "kind": "infantry",
+   "label": "III Korps (Kollowrat)"
+  },
+  {
+   "id": "au-res",
+   "side": "au",
+   "kind": "heavy_infantry",
+   "label": "Grenadiers, Liechtenstein"
+  },
+  {
+   "id": "au-john",
+   "side": "au",
+   "kind": "infantry",
+   "label": "Archduke John's army",
+   "strength": "c. 13,000"
+  },
+  {
+   "id": "au-charles",
+   "side": "au",
+   "kind": "commander",
+   "label": "Archduke Charles"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "russbach",
+   "kind": "stream",
+   "label": "Russbach",
+   "line": [
+    [
+     16.55036,
+     48.30259
+    ],
+    [
+     16.55259,
+     48.29615
+    ],
+    [
+     16.57291,
+     48.28316
+    ],
+    [
+     16.58293,
+     48.28184
+    ],
+    [
+     16.60012,
+     48.27621
+    ],
+    [
+     16.61099,
+     48.27626
+    ],
+    [
+     16.62096,
+     48.26573
+    ],
+    [
+     16.62652,
+     48.26836
+    ],
+    [
+     16.62895,
+     48.26773
+    ],
+    [
+     16.63243,
+     48.26404
+    ],
+    [
+     16.63258,
+     48.25953
+    ],
+    [
+     16.63721,
+     48.25835
+    ],
+    [
+     16.6419,
+     48.26034
+    ],
+    [
+     16.65112,
+     48.25979
+    ],
+    [
+     16.65003,
+     48.25249
+    ],
+    [
+     16.65769,
+     48.25178
+    ],
+    [
+     16.66355,
+     48.24537
+    ],
+    [
+     16.67807,
+     48.25083
+    ]
+   ]
+  },
+  {
+   "id": "plateau",
+   "kind": "ridge",
+   "label": "Wagram plateau",
+   "line": [
+    [
+     16.55259,
+     48.29935
+    ],
+    [
+     16.57291,
+     48.28636
+    ],
+    [
+     16.58293,
+     48.28504
+    ],
+    [
+     16.60012,
+     48.27941
+    ],
+    [
+     16.61099,
+     48.27946
+    ],
+    [
+     16.62096,
+     48.26893
+    ],
+    [
+     16.62652,
+     48.27156
+    ],
+    [
+     16.62895,
+     48.27093
+    ],
+    [
+     16.63243,
+     48.26724
+    ],
+    [
+     16.63258,
+     48.26273
+    ],
+    [
+     16.63721,
+     48.26155
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "aderklaa",
+   "kind": "village",
+   "label": "Aderklaa",
+   "at": [
+    16.53586,
+    48.28466
+   ]
+  },
+  {
+   "id": "markgrafneusiedl",
+   "kind": "village",
+   "label": "Markgrafneusiedl",
+   "at": [
+    16.63333,
+    48.26667
+   ]
+  },
+  {
+   "id": "grosshofen",
+   "kind": "village",
+   "label": "Grosshofen",
+   "at": [
+    16.62001,
+    48.25874
+   ]
+  },
+  {
+   "id": "glinzendorf",
+   "kind": "village",
+   "label": "Glinzendorf",
+   "at": [
+    16.64055,
+    48.24647
+   ]
+  },
+  {
+   "id": "raasdorf",
+   "kind": "village",
+   "label": "Raasdorf",
+   "at": [
+    16.56987,
+    48.24317
+   ]
+  },
+  {
+   "id": "aspern",
+   "kind": "village",
+   "label": "Aspern",
+   "at": [
+    16.48475,
+    48.21819
+   ]
+  },
+  {
+   "id": "essling",
+   "kind": "village",
+   "label": "Essling",
+   "at": [
+    16.52298,
+    48.21469
+   ]
+  },
+  {
+   "id": "gross-enzersdorf",
+   "kind": "village",
+   "label": "Gross-Enzersdorf",
+   "at": [
+    16.55196,
+    48.2018
+   ]
+  },
+  {
+   "id": "susenbrunn",
+   "kind": "village",
+   "label": "Süßenbrunn",
+   "at": [
+    16.49496,
+    48.27779
+   ]
+  },
+  {
+   "id": "breitenlee",
+   "kind": "village",
+   "label": "Breitenlee",
+   "at": [
+    16.49758,
+    48.25128
+   ]
+  },
+  {
+   "id": "deutsch-wagram",
+   "kind": "village",
+   "label": "Deutsch-Wagram",
+   "at": [
+    16.55685,
+    48.29599
+   ]
+  },
+  {
+   "id": "baumersdorf",
+   "kind": "village",
+   "label": "Baumersdorf",
+   "at": [
+    16.5729,
+    48.2832
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "crossing",
+   "title": "Across the Danube under the storm",
+   "time": "Night 4-5 July, to about 10:00",
+   "narrative": "Under cover of a violent thunderstorm, Napoleon's army left Lobau island and crossed the Danube east of it, not at Aspern and Essling as in May. Oudinot's II Corps went first, then Masséna, then Davout from about 02:00, while the heavy guns on Lobau suppressed the northern bank. Nordmann's Austrian advance guard could only leave small garrisons behind and fall back; Gross-Enzersdorf burned under about a thousand shells and was stormed. By 10:00 the bridgehead was secure, and Archduke Charles's main army stood well to the north, out of reach.",
+   "positions": {
+    "fr-guns-lobau": {
+     "at": [
+      16.55685,
+      48.179078
+     ],
+     "facing": 0,
+     "width": 1400,
+     "depth": 60,
+     "shape": "line",
+     "frame": true
+    },
+    "fr-oudinot": {
+     "at": [
+      16.582534,
+      48.18987
+     ],
+     "facing": 0,
+     "width": 900,
+     "depth": 250
+    },
+    "fr-massena": {
+     "at": [
+      16.544684,
+      48.194367
+     ],
+     "facing": 0,
+     "width": 900,
+     "depth": 250
+    },
+    "fr-gudin": {
+     "at": [
+      16.597404,
+      48.187172
+     ],
+     "facing": 0,
+     "width": 700,
+     "depth": 250
+    },
+    "fr-friant": {
+     "at": [
+      16.613625,
+      48.188072
+     ],
+     "facing": 0,
+     "width": 700,
+     "depth": 250
+    },
+    "au-nordmann": {
+     "at": [
+      16.552795,
+      48.206058
+     ],
+     "facing": 180,
+     "width": 700,
+     "depth": 200,
+     "state": "engaged"
+    },
+    "au-vi": {
+     "at": [
+      16.502779,
+      48.21685
+     ],
+     "facing": 180,
+     "width": 900,
+     "depth": 250
+    },
+    "au-i": {
+     "at": [
+      16.554146,
+      48.302285
+     ],
+     "facing": 180,
+     "width": 1500,
+     "depth": 200,
+     "frame": false
+    },
+    "au-ii": {
+     "at": [
+      16.587941,
+      48.286997
+     ],
+     "facing": 180,
+     "width": 1500,
+     "depth": 200,
+     "frame": false
+    },
+    "au-iv": {
+     "at": [
+      16.627143,
+      48.270809
+     ],
+     "facing": 180,
+     "width": 1500,
+     "depth": 200,
+     "frame": false
+    },
+    "au-res": {
+     "at": [
+      16.521704,
+      48.301386
+     ],
+     "facing": 180,
+     "width": 1200,
+     "depth": 250,
+     "frame": false
+    },
+    "au-iii": {
+     "at": [
+      16.470336,
+      48.298688
+     ],
+     "facing": 180,
+     "width": 1000,
+     "depth": 200,
+     "frame": false
+    },
+    "au-charles": {
+     "at": [
+      16.564961,
+      48.30858
+     ],
+     "frame": false
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      16.552795,
+      48.197964
+     ],
+     "text": "Gross-Enzersdorf shelled and stormed",
+     "kind": "event"
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "marchfeld",
+   "title": "Onto the Marchfeld",
+   "time": "5 July, 10:00 to evening",
+   "narrative": "With the bridgehead secure, the French advanced in battalion columns: Masséna on the left, Oudinot in the centre, Davout on the right, each corps with its cavalry on the flanks. Charles had no wish to fight on the flat Marchfeld, where French cavalry counted for most, and told Nordmann and Klenau to withdraw. Nordmann's compact infantry masses suffered badly from French guns on the way back, and a cavalry sortie by Liechtenstein came to nothing. By evening Napoleon had the ground to deploy and could see the Austrians on the plateau across the Russbach.",
+   "positions": {
+    "fr-oudinot": {
+     "at": [
+      16.573071,
+      48.239333
+     ]
+    },
+    "fr-massena": {
+     "at": [
+      16.519,
+      48.236635
+     ]
+    },
+    "fr-gudin": {
+     "at": [
+      16.616329,
+      48.249225
+     ]
+    },
+    "fr-friant": {
+     "at": [
+      16.63255,
+      48.245628
+     ]
+    },
+    "fr-grouchy": {
+     "at": [
+      16.656882,
+      48.242031
+     ],
+     "facing": 0,
+     "width": 800,
+     "depth": 100,
+     "frame": true
+    },
+    "fr-nansouty": {
+     "at": [
+      16.591996,
+      48.225843
+     ],
+     "facing": 0,
+     "width": 900,
+     "depth": 100
+    },
+    "au-nordmann": {
+     "at": [
+      16.608218,
+      48.263614
+     ],
+     "state": "wavering"
+    },
+    "au-vi": {
+     "at": [
+      16.471687,
+      48.261816
+     ]
+    },
+    "au-i": {
+     "frame": true
+    },
+    "au-ii": {
+     "frame": true
+    },
+    "au-iv": {
+     "frame": true
+    },
+    "au-res": {
+     "frame": true
+    },
+    "au-iii": {
+     "frame": true
+    },
+    "au-charles": {
+     "frame": true
+    },
+    "fr-napoleon": {
+     "at": [
+      16.567664,
+      48.234836
+     ],
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-oudinot",
+     "type": "advance",
+     "path": [
+      [
+       16.582534,
+       48.18987
+      ],
+      [
+       16.573071,
+       48.239333
+      ]
+     ]
+    },
+    {
+     "unit": "fr-massena",
+     "type": "advance",
+     "path": [
+      [
+       16.544684,
+       48.194367
+      ],
+      [
+       16.519,
+       48.236635
+      ]
+     ]
+    },
+    {
+     "unit": "fr-gudin",
+     "type": "advance",
+     "path": [
+      [
+       16.597404,
+       48.187172
+      ],
+      [
+       16.616329,
+       48.249225
+      ]
+     ]
+    },
+    {
+     "unit": "fr-friant",
+     "type": "advance",
+     "path": [
+      [
+       16.613625,
+       48.188072
+      ],
+      [
+       16.63255,
+       48.245628
+      ]
+     ]
+    },
+    {
+     "unit": "au-nordmann",
+     "type": "retreat",
+     "path": [
+      [
+       16.552795,
+       48.206058
+      ],
+      [
+       16.608218,
+       48.263614
+      ]
+     ]
+    },
+    {
+     "unit": "au-vi",
+     "type": "retreat",
+     "path": [
+      [
+       16.502779,
+       48.21685
+      ],
+      [
+       16.471687,
+       48.261816
+      ]
+     ]
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "evening",
+   "title": "The evening assaults",
+   "time": "5 July, about 19:00 to 21:30",
+   "narrative": "Napoleon wanted the Austrian centre broken before Charles could slip away or reinforce it, and ordered an immediate attack. Oudinot crossed the Russbach and ran into Hohenzollern's II Korps at Baumersdorf, where the burning village and 68 guns stopped him; the 10th Light broke under cavalry and artillery fire. MacDonald and Dupas pushed into the gap between I and II Korps, but smoke hid friend from foe and Saxon troops, in white coats, were fired on by the French. Bernadotte's Saxons entered Deutsch-Wagram around 21:00 and were stopped at the church. Charles personally rallied his men and the French fell back.",
+   "positions": {
+    "fr-oudinot": {
+     "at": [
+      16.574423,
+      48.276205
+     ],
+     "width": 1100,
+     "state": "engaged"
+    },
+    "au-ii": {
+     "state": "engaged"
+    },
+    "fr-macdonald": {
+     "at": [
+      16.564961,
+      48.281601
+     ],
+     "facing": 0,
+     "width": 900,
+     "depth": 250,
+     "strength_n": 8000,
+     "frame": true,
+     "state": "engaged"
+    },
+    "au-i": {
+     "state": "engaged"
+    },
+    "fr-bernadotte": {
+     "at": [
+      16.543332,
+      48.286997
+     ],
+     "facing": 0,
+     "width": 800,
+     "depth": 250,
+     "strength_n": 6000,
+     "frame": true,
+     "state": "engaged"
+    },
+    "fr-gudin": {
+     "at": [
+      16.621736,
+      48.252823
+     ]
+    },
+    "fr-friant": {
+     "at": [
+      16.636605,
+      48.248326
+     ]
+    },
+    "au-charles": {
+     "at": [
+      16.570368,
+      48.286097
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-oudinot",
+     "type": "attack",
+     "path": [
+      [
+       16.573071,
+       48.239333
+      ],
+      [
+       16.574423,
+       48.276205
+      ]
+     ]
+    },
+    {
+     "unit": "fr-macdonald",
+     "type": "attack",
+     "path": [
+      [
+       16.559554,
+       48.254621
+      ],
+      [
+       16.564961,
+       48.281601
+      ]
+     ]
+    },
+    {
+     "unit": "fr-bernadotte",
+     "type": "attack",
+     "path": [
+      [
+       16.53387,
+       48.252823
+      ],
+      [
+       16.543332,
+       48.286997
+      ]
+     ]
+    },
+    {
+     "unit": "au-charles",
+     "type": "march",
+     "path": [
+      [
+       16.564961,
+       48.30858
+      ],
+      [
+       16.570368,
+       48.286097
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      16.574423,
+      48.28295
+     ],
+     "text": "Baumersdorf in flames",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      16.552795,
+      48.291493
+     ],
+     "text": "Saxons stopped at the church",
+     "kind": "clash"
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "night",
+   "title": "The night: Aderklaa given up",
+   "time": "Night 5-6 July",
+   "narrative": "The French attacks failed with heavy losses, and both armies spent a restless night close together. Bernadotte judged his battered Saxons, now about 6,000 infantry, too exposed and without permission pulled back almost a kilometre from Aderklaa, leaving the French left uncovered. Bellegarde's I Korps found the village empty after 03:00 and occupied it. Charles ordered a double envelopment: Rosenberg on his left to pin Davout, while Klenau and Kollowrat marched across the night to fall on the French left.",
+   "positions": {
+    "fr-oudinot": {
+     "at": [
+      16.570368,
+      48.251024
+     ],
+     "state": "wavering"
+    },
+    "fr-macdonald": {
+     "at": [
+      16.560905,
+      48.255521
+     ],
+     "state": "wavering"
+    },
+    "au-ii": {
+     "state": "ready"
+    },
+    "au-i": {
+     "at": [
+      16.537925,
+      48.287896
+     ],
+     "state": "ready"
+    },
+    "fr-bernadotte": {
+     "at": [
+      16.550091,
+      48.272608
+     ],
+     "state": "wavering",
+     "conjectural": true
+    },
+    "au-res": {
+     "at": [
+      16.516296,
+      48.290594
+     ]
+    },
+    "fr-napoleon": {
+     "at": [
+      16.569016,
+      48.24293
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-oudinot",
+     "type": "retreat",
+     "path": [
+      [
+       16.574423,
+       48.276205
+      ],
+      [
+       16.570368,
+       48.251024
+      ]
+     ]
+    },
+    {
+     "unit": "fr-macdonald",
+     "type": "retreat",
+     "path": [
+      [
+       16.564961,
+       48.281601
+      ],
+      [
+       16.560905,
+       48.255521
+      ]
+     ]
+    },
+    {
+     "unit": "au-i",
+     "type": "advance",
+     "path": [
+      [
+       16.554146,
+       48.302285
+      ],
+      [
+       16.537925,
+       48.287896
+      ]
+     ]
+    },
+    {
+     "unit": "fr-bernadotte",
+     "type": "retreat",
+     "path": [
+      [
+       16.543332,
+       48.286997
+      ],
+      [
+       16.550091,
+       48.272608
+      ]
+     ]
+    },
+    {
+     "unit": "au-res",
+     "type": "advance",
+     "path": [
+      [
+       16.521704,
+       48.301386
+      ],
+      [
+       16.516296,
+       48.290594
+      ]
+     ]
+    },
+    {
+     "unit": "fr-napoleon",
+     "type": "march",
+     "path": [
+      [
+       16.567664,
+       48.234836
+      ],
+      [
+       16.569016,
+       48.24293
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      16.535221,
+      48.284748
+     ],
+     "text": "Aderklaa taken by Bellegarde",
+     "kind": "event"
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "rosenberg",
+   "title": "Rosenberg strikes at Davout",
+   "time": "6 July, 04:00 to 06:00",
+   "narrative": "In the grey of dawn Rosenberg's IV Korps came down from Markgrafneusiedl in three columns toward Grosshofen and Glinzendorf, preceded by Radetzky's advance guard, and the noisy advance cost him surprise. Davout's III Corps held, with Puthod, Gudin and Friant in the villages and the cavalry on the right. Hearing the guns, Napoleon thought Archduke John had arrived and sent Nansouty and the Guard that way. Charles, seeing no support on either side, called Rosenberg back; by 06:00 he was home again at a cost of about 1,100 men.",
+   "positions": {
+    "au-iv": {
+     "at": [
+      16.628495,
+      48.258219
+     ],
+     "facing": 165,
+     "width": 1700,
+     "depth": 250,
+     "state": "engaged",
+     "strength_n": 18140
+    },
+    "au-nordmann": {
+     "at": [
+      16.613625,
+      48.264514
+     ],
+     "width": 600,
+     "state": "ready"
+    },
+    "fr-gudin": {
+     "at": [
+      16.620384,
+      48.251923
+     ],
+     "width": 900,
+     "state": "engaged"
+    },
+    "fr-friant": {
+     "at": [
+      16.637957,
+      48.249225
+     ],
+     "width": 900,
+     "state": "engaged"
+    },
+    "fr-grouchy": {
+     "at": [
+      16.656882,
+      48.245628
+     ],
+     "facing": 330,
+     "state": "engaged"
+    },
+    "fr-nansouty": {
+     "at": [
+      16.621736,
+      48.237534
+     ]
+    },
+    "fr-napoleon": {
+     "at": [
+      16.619032,
+      48.238433
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "au-iv",
+     "type": "attack",
+     "path": [
+      [
+       16.627143,
+       48.270809
+      ],
+      [
+       16.628495,
+       48.258219
+      ]
+     ]
+    },
+    {
+     "unit": "fr-grouchy",
+     "type": "advance",
+     "path": [
+      [
+       16.656882,
+       48.242031
+      ],
+      [
+       16.656882,
+       48.245628
+      ]
+     ]
+    },
+    {
+     "unit": "fr-nansouty",
+     "type": "advance",
+     "path": [
+      [
+       16.591996,
+       48.225843
+      ],
+      [
+       16.621736,
+       48.237534
+      ]
+     ]
+    },
+    {
+     "unit": "fr-napoleon",
+     "type": "march",
+     "path": [
+      [
+       16.569016,
+       48.24293
+      ],
+      [
+       16.619032,
+       48.238433
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      16.624439,
+      48.255521
+     ],
+     "text": "Radetzky pushes into Grosshofen",
+     "kind": "clash"
+    }
+   ],
+   "light": "dawn"
+  },
+  {
+   "id": "aderklaa",
+   "title": "The fight for Aderklaa",
+   "time": "6 July, 04:00 to about 09:00",
+   "narrative": "On the western side Bernadotte's Saxon guns opened on Aderklaa and lost 15 pieces to the Austrian batteries at Deutsch-Wagram. Masséna, wounded and driving in a white phaeton, brought two divisions to the spot about 07:30, and Napoleon ordered the village retaken. Carra Saint-Cyr's men, with the Hessian Guard, did take it, but could not go on beyond it. Bellegarde, bound by orders to wait for III Korps, did not exploit the moment; Charles then led a counterattack of grenadiers and Erbach's regiment that threw the French and Saxons back out of the village.",
+   "positions": {
+    "au-i": {
+     "at": [
+      16.539277,
+      48.288795
+     ],
+     "width": 1400,
+     "state": "engaged"
+    },
+    "fr-massena": {
+     "at": [
+      16.535221,
+      48.276205
+     ],
+     "width": 1000,
+     "state": "engaged"
+    },
+    "fr-bernadotte": {
+     "at": [
+      16.551443,
+      48.275306
+     ],
+     "state": "engaged"
+    },
+    "au-res": {
+     "at": [
+      16.517648,
+      48.290594
+     ],
+     "state": "engaged"
+    },
+    "au-charles": {
+     "at": [
+      16.547387,
+      48.289695
+     ]
+    },
+    "fr-napoleon": {
+     "at": [
+      16.543332,
+      48.26901
+     ]
+    },
+    "au-iv": {
+     "at": [
+      16.631198,
+      48.268111
+     ],
+     "facing": 180,
+     "state": "ready"
+    },
+    "fr-gudin": {
+     "state": "ready"
+    },
+    "fr-friant": {
+     "state": "ready"
+    },
+    "fr-grouchy": {
+     "state": "ready",
+     "facing": 0
+    },
+    "fr-nansouty": {
+     "at": [
+      16.602811,
+      48.238433
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-massena",
+     "type": "attack",
+     "path": [
+      [
+       16.519,
+       48.236635
+      ],
+      [
+       16.535221,
+       48.276205
+      ]
+     ]
+    },
+    {
+     "unit": "au-charles",
+     "type": "march",
+     "path": [
+      [
+       16.570368,
+       48.286097
+      ],
+      [
+       16.547387,
+       48.289695
+      ]
+     ]
+    },
+    {
+     "unit": "fr-napoleon",
+     "type": "march",
+     "path": [
+      [
+       16.619032,
+       48.238433
+      ],
+      [
+       16.543332,
+       48.26901
+      ]
+     ]
+    },
+    {
+     "unit": "au-iv",
+     "type": "retreat",
+     "path": [
+      [
+       16.628495,
+       48.258219
+      ],
+      [
+       16.631198,
+       48.268111
+      ]
+     ]
+    },
+    {
+     "unit": "fr-nansouty",
+     "type": "march",
+     "path": [
+      [
+       16.621736,
+       48.237534
+      ],
+      [
+       16.602811,
+       48.238433
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      16.535762,
+      48.2825
+     ],
+     "text": "Aderklaa changes hands",
+     "kind": "clash"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "flank",
+   "title": "Klenau and Kollowrat reach the French rear",
+   "time": "6 July, 07:30 to 10:00",
+   "narrative": "The night march had cost the Austrian right three hours. Klenau's VI Korps, about 14,000 men, drove at last on Aspern, where Boudet's lone division of 4,600 held the French rear. Austrian hussars took ten French guns, Aspern fell, and Boudet gave up Essling about 10:00 and fell back toward the bridges. Klenau then stopped, short of the Lobau crossing and on guard against the fire of the heavy batteries. Kollowrat, slow and cautious, deployed only between Süßenbrunn and Breitenlee, and Napoleon's left held.",
+   "positions": {
+    "au-vi": {
+     "at": [
+      16.489261,
+      48.225843
+     ],
+     "facing": 190,
+     "width": 1100,
+     "state": "engaged",
+     "strength_n": 14000
+    },
+    "fr-boudet": {
+     "at": [
+      16.520352,
+      48.211454
+     ],
+     "facing": 0,
+     "width": 700,
+     "depth": 200,
+     "strength_n": 4600,
+     "frame": true,
+     "state": "wavering"
+    },
+    "au-iii": {
+     "at": [
+      16.493316,
+      48.261816
+     ],
+     "facing": 135,
+     "width": 1300,
+     "depth": 250
+    },
+    "fr-massena": {
+     "at": [
+      16.524407,
+      48.265413
+     ],
+     "facing": 270,
+     "width": 900,
+     "conjectural": true
+    },
+    "au-i": {
+     "state": "ready"
+    },
+    "au-res": {
+     "state": "ready"
+    },
+    "fr-bernadotte": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "au-vi",
+     "type": "advance",
+     "path": [
+      [
+       16.471687,
+       48.261816
+      ],
+      [
+       16.489261,
+       48.225843
+      ]
+     ]
+    },
+    {
+     "unit": "fr-boudet",
+     "type": "retreat",
+     "path": [
+      [
+       16.486557,
+       48.21595
+      ],
+      [
+       16.520352,
+       48.211454
+      ]
+     ]
+    },
+    {
+     "unit": "au-iii",
+     "type": "advance",
+     "path": [
+      [
+       16.470336,
+       48.298688
+      ],
+      [
+       16.493316,
+       48.261816
+      ]
+     ]
+    },
+    {
+     "unit": "fr-massena",
+     "type": "flank",
+     "path": [
+      [
+       16.535221,
+       48.276205
+      ],
+      [
+       16.524407,
+       48.265413
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      16.485205,
+      48.220447
+     ],
+     "text": "Austrian hussars capture ten guns at Aspern",
+     "kind": "capture"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "davout",
+   "title": "Davout turns the Austrian left",
+   "time": "6 July, 09:30 to about 13:00",
+   "narrative": "Napoleon, having studied Markgrafneusiedl himself, replaced a frontal assault with a flank blow. Gudin and Puthod would pin Rosenberg from Grosshofen while Friant and Morand, with Grouchy and Montbrun, bridged the Russbach to the east and climbed the gentle slope on the Austrian left. After two hours the French guns, firing in a crossfire with II Corps, had beaten the Austrian batteries and fired the village. Rosenberg wheeled his reserves, drawn from the wrecked advance guard, into a new flank facing east, but by 13:00 Napoleon saw through his glass that Davout's smoke had moved beyond the village tower.",
+   "positions": {
+    "au-iv": {
+     "at": [
+      16.631198,
+      48.26901
+     ],
+     "width": 1500,
+     "state": "engaged"
+    },
+    "au-nordmann": {
+     "at": [
+      16.643364,
+      48.274406
+     ],
+     "facing": 90,
+     "width": 700,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "fr-gudin": {
+     "at": [
+      16.623088,
+      48.259118
+     ],
+     "state": "engaged"
+    },
+    "fr-friant": {
+     "at": [
+      16.652827,
+      48.266312
+     ],
+     "facing": 300,
+     "width": 1000,
+     "state": "engaged"
+    },
+    "fr-grouchy": {
+     "at": [
+      16.675807,
+      48.262715
+     ],
+     "facing": 310,
+     "width": 900,
+     "state": "engaged"
+    },
+    "fr-napoleon": {
+     "at": [
+      16.621736,
+      48.243829
+     ]
+    },
+    "fr-massena": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "au-nordmann",
+     "type": "flank",
+     "path": [
+      [
+       16.613625,
+       48.264514
+      ],
+      [
+       16.643364,
+       48.274406
+      ]
+     ]
+    },
+    {
+     "unit": "fr-gudin",
+     "type": "attack",
+     "path": [
+      [
+       16.620384,
+       48.251923
+      ],
+      [
+       16.623088,
+       48.259118
+      ]
+     ]
+    },
+    {
+     "unit": "fr-friant",
+     "type": "flank",
+     "path": [
+      [
+       16.637957,
+       48.249225
+      ],
+      [
+       16.652827,
+       48.266312
+      ]
+     ]
+    },
+    {
+     "unit": "fr-grouchy",
+     "type": "flank",
+     "path": [
+      [
+       16.656882,
+       48.245628
+      ],
+      [
+       16.675807,
+       48.262715
+      ]
+     ]
+    },
+    {
+     "unit": "fr-napoleon",
+     "type": "march",
+     "path": [
+      [
+       16.543332,
+       48.26901
+      ],
+      [
+       16.621736,
+       48.243829
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      16.633902,
+      48.266312
+     ],
+     "text": "Markgrafneusiedl burning; tower in sight",
+     "kind": "event"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "macdonald",
+   "title": "MacDonald's column",
+   "time": "6 July, about 13:00 to 14:00",
+   "narrative": "With his left steadied, Napoleon ordered a general attack. In the centre MacDonald, with about 8,000 men left, formed an unusual mass about 800 metres wide and 550 deep, eight battalions in line in front and fifteen in column behind, to drive at Süßenbrunn and split Charles's Grenadiers from III Korps. Austrian guns disabled 15 of his supporting cannon, and flanking fire raked the column. Nansouty's cuirassiers came too late and the Guard cavalry stood still for lack of orders. The attack stalled, but it kept Charles from helping his left.",
+   "positions": {
+    "fr-macdonald": {
+     "at": [
+      16.525759,
+      48.278903
+     ],
+     "facing": 300,
+     "width": 800,
+     "depth": 550,
+     "state": "engaged",
+     "shape": "block"
+    },
+    "fr-grandbattery": {
+     "at": [
+      16.544684,
+      48.271708
+     ],
+     "facing": 300,
+     "width": 500,
+     "depth": 60,
+     "shape": "line",
+     "frame": true,
+     "conjectural": true
+    },
+    "fr-guardcav": {
+     "at": [
+      16.529814,
+      48.286997
+     ],
+     "facing": 300,
+     "width": 700,
+     "depth": 150,
+     "frame": true
+    },
+    "fr-nansouty": {
+     "at": [
+      16.513593,
+      48.26901
+     ],
+     "facing": 300,
+     "state": "engaged"
+    },
+    "au-res": {
+     "at": [
+      16.508186,
+      48.2834
+     ],
+     "facing": 120,
+     "width": 1000,
+     "state": "engaged"
+    },
+    "au-iii": {
+     "at": [
+      16.491964,
+      48.267212
+     ],
+     "facing": 100,
+     "width": 1100,
+     "state": "engaged"
+    },
+    "au-i": {
+     "at": [
+      16.550091,
+      48.290594
+     ]
+    },
+    "fr-napoleon": {
+     "at": [
+      16.548739,
+      48.265413
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-macdonald",
+     "type": "attack",
+     "path": [
+      [
+       16.560905,
+       48.255521
+      ],
+      [
+       16.525759,
+       48.278903
+      ]
+     ]
+    },
+    {
+     "unit": "fr-nansouty",
+     "type": "charge",
+     "path": [
+      [
+       16.602811,
+       48.238433
+      ],
+      [
+       16.513593,
+       48.26901
+      ]
+     ]
+    },
+    {
+     "unit": "au-res",
+     "type": "advance",
+     "path": [
+      [
+       16.517648,
+       48.290594
+      ],
+      [
+       16.508186,
+       48.2834
+      ]
+     ]
+    },
+    {
+     "unit": "au-i",
+     "type": "march",
+     "path": [
+      [
+       16.539277,
+       48.288795
+      ],
+      [
+       16.550091,
+       48.290594
+      ]
+     ]
+    },
+    {
+     "unit": "fr-napoleon",
+     "type": "march",
+     "path": [
+      [
+       16.621736,
+       48.243829
+      ],
+      [
+       16.548739,
+       48.265413
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      16.502779,
+      48.290594
+     ],
+     "text": "Austrian refused flanks fire into column",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      16.539277,
+      48.278903
+     ],
+     "text": "Guard cavalry stays still",
+     "kind": "event"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "breakthrough",
+   "title": "The plateau falls and Charles orders retreat",
+   "time": "6 July, about 13:00 to 17:00",
+   "narrative": "Charles had already decided on an orderly retreat after about ten hours of combat on the plateau. Marmont's fresh XI Corps filled the gap against I Korps. Oudinot, tired of waiting for orders, advanced against Hohenzollern about 13:00; with Davout looming on his flank, Hohenzollern fell back to a new line to the north. Markgrafneusiedl and the Austrian left were lost. Archduke John, with some 13,000 men, only neared the field about 17:00, too late to matter.",
+   "positions": {
+    "fr-oudinot": {
+     "at": [
+      16.582534,
+      48.293292
+     ],
+     "width": 1200,
+     "state": "engaged"
+    },
+    "au-ii": {
+     "at": [
+      16.589293,
+      48.304983
+     ],
+     "width": 1300,
+     "state": "wavering"
+    },
+    "fr-marmont": {
+     "at": [
+      16.562257,
+      48.286097
+     ],
+     "facing": 0,
+     "width": 900,
+     "depth": 250,
+     "state": "engaged",
+     "frame": true
+    },
+    "au-i": {
+     "at": [
+      16.548739,
+      48.301386
+     ],
+     "state": "wavering"
+    },
+    "fr-gudin": {
+     "at": [
+      16.631198,
+      48.26901
+     ]
+    },
+    "au-iv": {
+     "at": [
+      16.624439,
+      48.286997
+     ],
+     "facing": 0,
+     "state": "wavering"
+    },
+    "fr-friant": {
+     "at": [
+      16.643364,
+      48.275306
+     ],
+     "facing": 310
+    },
+    "fr-grouchy": {
+     "at": [
+      16.667697,
+      48.278004
+     ]
+    },
+    "au-john": {
+     "at": [
+      16.732582,
+      48.26901
+     ],
+     "facing": 270,
+     "width": 700,
+     "depth": 200,
+     "strength_n": 13000,
+     "frame": false
+    },
+    "fr-macdonald": {
+     "state": "ready"
+    },
+    "au-res": {
+     "state": "wavering"
+    },
+    "au-iii": {
+     "state": "wavering"
+    },
+    "au-nordmann": {
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-oudinot",
+     "type": "attack",
+     "path": [
+      [
+       16.570368,
+       48.251024
+      ],
+      [
+       16.582534,
+       48.293292
+      ]
+     ]
+    },
+    {
+     "unit": "au-ii",
+     "type": "retreat",
+     "path": [
+      [
+       16.587941,
+       48.286997
+      ],
+      [
+       16.589293,
+       48.304983
+      ]
+     ]
+    },
+    {
+     "unit": "au-i",
+     "type": "retreat",
+     "path": [
+      [
+       16.550091,
+       48.290594
+      ],
+      [
+       16.548739,
+       48.301386
+      ]
+     ]
+    },
+    {
+     "unit": "fr-gudin",
+     "type": "attack",
+     "path": [
+      [
+       16.623088,
+       48.259118
+      ],
+      [
+       16.631198,
+       48.26901
+      ]
+     ]
+    },
+    {
+     "unit": "au-iv",
+     "type": "retreat",
+     "path": [
+      [
+       16.631198,
+       48.26901
+      ],
+      [
+       16.624439,
+       48.286997
+      ]
+     ]
+    },
+    {
+     "unit": "fr-friant",
+     "type": "advance",
+     "path": [
+      [
+       16.652827,
+       48.266312
+      ],
+      [
+       16.643364,
+       48.275306
+      ]
+     ]
+    },
+    {
+     "unit": "fr-grouchy",
+     "type": "pursuit",
+     "path": [
+      [
+       16.675807,
+       48.262715
+      ],
+      [
+       16.667697,
+       48.278004
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      16.567664,
+      48.289695
+     ],
+     "text": "Oudinot advances without orders",
+     "kind": "event"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "retreat",
+   "title": "The Austrian army marches north",
+   "time": "6 July, afternoon, and after",
+   "narrative": "Charles's corps left the field in good order, each on its own road, and the French pursuit was too tired and too disorganised to cut them off. Napoleon's army had taken the field but not destroyed its enemy: the French lost about 35,000 men to the Austrians' roughly 38,900, and 21 guns to 20. Pursuit continued toward Znaim, where an armistice ended the Austrian campaign days later. Nordmann was killed during the fighting, as was the French cavalry general Lasalle, and Charles was wounded.",
+   "positions": {
+    "au-i": {
+     "at": [
+      16.546036,
+      48.324768
+     ],
+     "facing": 0
+    },
+    "au-ii": {
+     "at": [
+      16.586589,
+      48.326567
+     ],
+     "facing": 0
+    },
+    "au-iv": {
+     "at": [
+      16.61768,
+      48.316674
+     ]
+    },
+    "au-iii": {
+     "at": [
+      16.491964,
+      48.29599
+     ],
+     "facing": 0
+    },
+    "au-res": {
+     "at": [
+      16.513593,
+      48.312178
+     ],
+     "facing": 0
+    },
+    "au-charles": {
+     "at": [
+      16.563609,
+      48.317574
+     ]
+    },
+    "au-vi": {
+     "at": [
+      16.500075,
+      48.252823
+     ],
+     "state": "wavering",
+     "facing": 0
+    },
+    "au-john": {
+     "at": [
+      16.705547,
+      48.286997
+     ]
+    },
+    "fr-oudinot": {
+     "at": [
+      16.581182,
+      48.306782
+     ],
+     "state": "ready"
+    },
+    "fr-marmont": {
+     "at": [
+      16.558202,
+      48.299587
+     ],
+     "state": "ready"
+    },
+    "fr-gudin": {
+     "at": [
+      16.627143,
+      48.288795
+     ]
+    },
+    "fr-friant": {
+     "at": [
+      16.648772,
+      48.293292
+     ]
+    },
+    "fr-grouchy": {
+     "at": [
+      16.6704,
+      48.296889
+     ]
+    },
+    "fr-napoleon": {
+     "at": [
+      16.578479,
+      48.286997
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "au-i",
+     "type": "retreat",
+     "path": [
+      [
+       16.548739,
+       48.301386
+      ],
+      [
+       16.546036,
+       48.324768
+      ]
+     ]
+    },
+    {
+     "unit": "au-ii",
+     "type": "retreat",
+     "path": [
+      [
+       16.589293,
+       48.304983
+      ],
+      [
+       16.586589,
+       48.326567
+      ]
+     ]
+    },
+    {
+     "unit": "au-iv",
+     "type": "retreat",
+     "path": [
+      [
+       16.624439,
+       48.286997
+      ],
+      [
+       16.61768,
+       48.316674
+      ]
+     ]
+    },
+    {
+     "unit": "au-iii",
+     "type": "retreat",
+     "path": [
+      [
+       16.491964,
+       48.267212
+      ],
+      [
+       16.491964,
+       48.29599
+      ]
+     ]
+    },
+    {
+     "unit": "au-res",
+     "type": "retreat",
+     "path": [
+      [
+       16.508186,
+       48.2834
+      ],
+      [
+       16.513593,
+       48.312178
+      ]
+     ]
+    },
+    {
+     "unit": "au-charles",
+     "type": "march",
+     "path": [
+      [
+       16.547387,
+       48.289695
+      ],
+      [
+       16.563609,
+       48.317574
+      ]
+     ]
+    },
+    {
+     "unit": "au-vi",
+     "type": "retreat",
+     "path": [
+      [
+       16.489261,
+       48.225843
+      ],
+      [
+       16.500075,
+       48.252823
+      ]
+     ]
+    },
+    {
+     "unit": "au-john",
+     "type": "retreat",
+     "path": [
+      [
+       16.732582,
+       48.26901
+      ],
+      [
+       16.705547,
+       48.286997
+      ]
+     ]
+    },
+    {
+     "unit": "fr-oudinot",
+     "type": "pursuit",
+     "path": [
+      [
+       16.582534,
+       48.293292
+      ],
+      [
+       16.581182,
+       48.306782
+      ]
+     ]
+    },
+    {
+     "unit": "fr-marmont",
+     "type": "pursuit",
+     "path": [
+      [
+       16.562257,
+       48.286097
+      ],
+      [
+       16.558202,
+       48.299587
+      ]
+     ]
+    },
+    {
+     "unit": "fr-gudin",
+     "type": "pursuit",
+     "path": [
+      [
+       16.631198,
+       48.26901
+      ],
+      [
+       16.627143,
+       48.288795
+      ]
+     ]
+    },
+    {
+     "unit": "fr-friant",
+     "type": "pursuit",
+     "path": [
+      [
+       16.643364,
+       48.275306
+      ],
+      [
+       16.648772,
+       48.293292
+      ]
+     ]
+    },
+    {
+     "unit": "fr-grouchy",
+     "type": "pursuit",
+     "path": [
+      [
+       16.667697,
+       48.278004
+      ],
+      [
+       16.6704,
+       48.296889
+      ]
+     ]
+    },
+    {
+     "unit": "fr-napoleon",
+     "type": "march",
+     "path": [
+      [
+       16.548739,
+       48.265413
+      ],
+      [
+       16.578479,
+       48.286997
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      16.570368,
+      48.345453
+     ],
+     "text": "Retreat toward Znaim",
+     "kind": "label"
+    }
+   ],
+   "light": "dusk"
+  }
+ ]
+}

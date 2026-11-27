@@ -1,0 +1,3169 @@
+{
+ "schema": 3,
+ "slug": "battle-of-kursk",
+ "kind": "campaign",
+ "entity": {
+  "name": "Battle of Kursk",
+  "wikidata": "Q130861"
+ },
+ "title": "The Battle of Kursk, July–August 1943",
+ "date_label": "July-August 1943",
+ "year": 1943,
+ "period": {
+  "start": {
+   "year": 1943,
+   "month": 3
+  },
+  "end": {
+   "year": 1943,
+   "month": 8,
+   "day": 23
+  }
+ },
+ "camera": {
+  "center": [
+   36.0,
+   51.5
+  ],
+  "zoom": 5.8
+ },
+ "intro": "In the summer of 1943 the Germans tried to cut off the Kursk salient, a bulge in the Eastern Front left by the winter fighting. Operation Citadel opened on 5 July, with Model's 9th Army attacking from the north and Hoth's 4th Panzer Army from the south. The Soviets, forewarned, had built deep belts of trenches, mines and anti-tank guns and held back strong reserves. The northern thrust was halted within a week, in the south the tank battle at Prokhorovka stopped the II SS Panzer Corps on 12 July, and Hitler called off the offensive soon after as the Allies landed in Sicily. The Red Army then went over to the attack in Operation Kutuzov against Orel and in Operation Rumyantsev against Belgorod and Kharkov. This map follows the build-up, the two pincers, the counter-offensives and the passing of the strategic initiative. Routes and shaded areas are reconstructions.",
+ "outcome": "Soviet victory. Citadel failed after gains of 8-12 km in the north and 35 km in the south; Orel, Belgorod and Kharkov were retaken, and the Red Army kept the initiative.",
+ "uncertainty": "The routes are reconstructions drawn through the towns the sources name: the German jump-off lines, the approach lines of the 5th Guards Tank Army, and the Soviet axes towards Orel, Karachev, Belgorod and Kharkov are schematic. The shaded areas are hulls around named places, not front lines, and the fronts moved daily. Olkhovatka, Akhtyrka and the Hagen line are approximate points because no coordinates were found; the positions of the unit markers are conjectural. Casualty and tank figures differ widely between Soviet, German and modern Western sources, as do accounts of how much armour was lost at Prokhorovka, and this story gives no totals for the clash.",
+ "legend": [
+  {
+   "swatch": "#475569",
+   "label": "Offensive axis (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Ground held or retaken (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Kursk - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kursk",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Prokhorovka - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Prokhorovka",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Kutuzov - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Kutuzov",
+   "kind": "web"
+  },
+  {
+   "title": "Belgorod-Kharkov offensive operation - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Belgorod%E2%80%93Kharkov_offensive_operation",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "germany",
+   "name": "Germany",
+   "color": "#475569",
+   "polity": {
+    "name": "Nazi Germany",
+    "wikidata": "Q7318"
+   },
+   "commanders": [
+    {
+     "name": "Erich von Manstein",
+     "wikidata": "Q57135",
+     "role": "Army Group South"
+    },
+    {
+     "name": "Walter Model",
+     "wikidata": "Q70536",
+     "role": "9th Army; the Orel area"
+    },
+    {
+     "name": "Hermann Hoth",
+     "wikidata": "Q57150",
+     "role": "4th Panzer Army"
+    },
+    {
+     "name": "Günther von Kluge",
+     "wikidata": "Q57141",
+     "role": "Army Group Centre"
+    }
+   ]
+  },
+  {
+   "id": "ussr",
+   "name": "Soviet Union",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Soviet Union",
+    "wikidata": "Q15180"
+   },
+   "commanders": [
+    {
+     "name": "Georgy Zhukov",
+     "wikidata": "Q124617",
+     "role": "Stavka coordinator"
+    },
+    {
+     "name": "Konstantin Rokossovsky",
+     "wikidata": "Q40482",
+     "role": "Central Front"
+    },
+    {
+     "name": "Nikolai Vatutin",
+     "wikidata": "Q299364",
+     "role": "Voronezh Front"
+    },
+    {
+     "name": "Ivan Konev",
+     "wikidata": "Q185024",
+     "role": "Steppe Front"
+    },
+    {
+     "name": "Pavel Rotmistrov",
+     "wikidata": "Q776856",
+     "role": "5th Guards Tank Army"
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "g-9army",
+   "side": "germany",
+   "kind": "army",
+   "label": "9th Army (Model)"
+  },
+  {
+   "id": "g-4pz",
+   "side": "germany",
+   "kind": "army",
+   "label": "4th Panzer Army, XLVIII Corps"
+  },
+  {
+   "id": "g-ss",
+   "side": "germany",
+   "kind": "army",
+   "label": "II SS Panzer Corps"
+  },
+  {
+   "id": "g-2pz",
+   "side": "germany",
+   "kind": "army",
+   "label": "2nd Panzer Army"
+  },
+  {
+   "id": "s-central",
+   "side": "ussr",
+   "kind": "army",
+   "label": "Central Front (Rokossovsky)"
+  },
+  {
+   "id": "s-voronezh",
+   "side": "ussr",
+   "kind": "army",
+   "label": "Voronezh Front (Vatutin)"
+  },
+  {
+   "id": "s-5gta",
+   "side": "ussr",
+   "kind": "army",
+   "label": "5th Guards Tank Army"
+  },
+  {
+   "id": "s-west",
+   "side": "ussr",
+   "kind": "army",
+   "label": "Western Front (Sokolovsky)"
+  },
+  {
+   "id": "s-bryansk",
+   "side": "ussr",
+   "kind": "army",
+   "label": "Bryansk Front (Popov)"
+  },
+  {
+   "id": "s-steppe",
+   "side": "ussr",
+   "kind": "army",
+   "label": "Steppe Front (Konev)"
+  }
+ ],
+ "features": [
+  {
+   "id": "kursk",
+   "kind": "city",
+   "label": "Kursk",
+   "at": [
+    36.18722,
+    51.73722
+   ],
+   "side": "ussr",
+   "active": false,
+   "entity": {
+    "name": "Kursk",
+    "wikidata": "Q3159"
+   }
+  },
+  {
+   "id": "orel",
+   "kind": "city",
+   "label": "Oryol (Orel)",
+   "at": [
+    36.06944,
+    52.96861
+   ],
+   "side": "germany",
+   "active": false,
+   "entity": {
+    "name": "Oryol",
+    "wikidata": "Q3118"
+   }
+  },
+  {
+   "id": "belgorod",
+   "kind": "city",
+   "label": "Belgorod",
+   "at": [
+    36.58734,
+    50.59556
+   ],
+   "side": "germany",
+   "active": false,
+   "entity": {
+    "name": "Belgorod",
+    "wikidata": "Q3323"
+   }
+  },
+  {
+   "id": "kharkiv",
+   "kind": "city",
+   "label": "Kharkiv (Kharkov)",
+   "at": [
+    36.23101,
+    49.99232
+   ],
+   "side": "germany",
+   "active": false,
+   "entity": {
+    "name": "Kharkiv",
+    "wikidata": "Q42308"
+   }
+  },
+  {
+   "id": "oboyan",
+   "kind": "city",
+   "label": "Oboyan",
+   "at": [
+    36.26371,
+    51.20885
+   ],
+   "side": "ussr",
+   "active": false,
+   "entity": {
+    "name": "Oboyan",
+    "wikidata": "Q72656"
+   }
+  },
+  {
+   "id": "prokhorovka",
+   "kind": "city",
+   "label": "Prokhorovka",
+   "at": [
+    36.73333,
+    51.03333
+   ],
+   "side": "ussr",
+   "active": false,
+   "entity": {
+    "name": "Prokhorovka, Belgorod Oblast",
+    "wikidata": "Q258359"
+   }
+  },
+  {
+   "id": "ponyri",
+   "kind": "city",
+   "label": "Ponyri",
+   "at": [
+    36.30209,
+    52.31922
+   ],
+   "side": "ussr",
+   "active": false
+  },
+  {
+   "id": "olkhovatka",
+   "kind": "city",
+   "label": "Olkhovatka (site approximate)",
+   "at": [
+    36.55,
+    52.27
+   ],
+   "side": "ussr",
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "yakovlevo",
+   "kind": "city",
+   "label": "Yakovlevo",
+   "at": [
+    36.45261,
+    50.85338
+   ],
+   "side": "ussr",
+   "active": false
+  },
+  {
+   "id": "bolkhov",
+   "kind": "city",
+   "label": "Bolkhov",
+   "at": [
+    36.00223,
+    53.44899
+   ],
+   "side": "germany",
+   "active": false
+  },
+  {
+   "id": "karachev",
+   "kind": "city",
+   "label": "Karachev",
+   "at": [
+    34.98259,
+    53.12218
+   ],
+   "side": "germany",
+   "active": false
+  },
+  {
+   "id": "bryansk",
+   "kind": "city",
+   "label": "Bryansk",
+   "at": [
+    34.36683,
+    53.24238
+   ],
+   "side": "germany",
+   "active": false
+  },
+  {
+   "id": "tomarovka",
+   "kind": "city",
+   "label": "Tomarovka",
+   "at": [
+    36.23224,
+    50.68302
+   ],
+   "side": "germany",
+   "active": false
+  },
+  {
+   "id": "bogodukhov",
+   "kind": "city",
+   "label": "Bogodukhov",
+   "at": [
+    35.51639,
+    50.16083
+   ],
+   "side": "ussr",
+   "active": false
+  },
+  {
+   "id": "prokhorovka-field",
+   "kind": "site",
+   "label": "Prokhorovka, 12 July",
+   "at": [
+    36.675,
+    51.017
+   ],
+   "entity": {
+    "name": "Battle of Prokhorovka",
+    "wikidata": "Q541506"
+   },
+   "active": false
+  },
+  {
+   "id": "kursk-salient",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "The Kursk salient",
+   "side": "ussr",
+   "area": [
+    [
+     36.7491,
+     50.5624
+    ],
+    [
+     36.6631,
+     50.499
+    ],
+    [
+     36.5317,
+     50.4936
+    ],
+    [
+     35.3466,
+     50.7475
+    ],
+    [
+     35.247,
+     50.802
+    ],
+    [
+     34.6268,
+     51.5916
+    ],
+    [
+     35.0322,
+     52.3838
+    ],
+    [
+     35.1129,
+     52.4439
+    ],
+    [
+     35.2067,
+     52.4578
+    ],
+    [
+     36.3756,
+     52.4174
+    ],
+    [
+     36.9495,
+     52.0564
+    ],
+    [
+     37.1218,
+     51.2899
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "orel-salient",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "German Orel salient",
+   "side": "germany",
+   "area": [
+    [
+     35.1933,
+     52.3777
+    ],
+    [
+     35.0269,
+     52.3956
+    ],
+    [
+     34.9431,
+     52.4549
+    ],
+    [
+     34.3946,
+     53.1945
+    ],
+    [
+     34.3773,
+     53.2714
+    ],
+    [
+     34.4338,
+     53.3413
+    ],
+    [
+     34.5455,
+     53.3809
+    ],
+    [
+     36.0069,
+     53.5839
+    ],
+    [
+     36.962,
+     53.4297
+    ],
+    [
+     37.0721,
+     53.3874
+    ],
+    [
+     37.1242,
+     53.3158
+    ],
+    [
+     37.1011,
+     53.2389
+    ],
+    [
+     36.5237,
+     52.568
+    ],
+    [
+     36.4171,
+     52.535
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "german-north",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "German gains, northern face",
+   "side": "germany",
+   "area": [
+    [
+     36.6057,
+     52.2585
+    ],
+    [
+     36.586,
+     52.2416
+    ],
+    [
+     36.5429,
+     52.2343
+    ],
+    [
+     36.2749,
+     52.2873
+    ],
+    [
+     36.0501,
+     52.4308
+    ],
+    [
+     36.041,
+     52.4506
+    ],
+    [
+     36.0512,
+     52.4703
+    ],
+    [
+     36.0674,
+     52.48
+    ],
+    [
+     36.0998,
+     52.486
+    ],
+    [
+     36.6502,
+     52.486
+    ],
+    [
+     36.682,
+     52.4802
+    ],
+    [
+     36.7037,
+     52.465
+    ],
+    [
+     36.7085,
+     52.445
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "german-south",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "German gains, southern face",
+   "side": "germany",
+   "area": [
+    [
+     36.2004,
+     50.5481
+    ],
+    [
+     36.1175,
+     50.5706
+    ],
+    [
+     36.0868,
+     50.6245
+    ],
+    [
+     36.1989,
+     50.8832
+    ],
+    [
+     36.2293,
+     50.9064
+    ],
+    [
+     36.2721,
+     50.9198
+    ],
+    [
+     36.4487,
+     50.9253
+    ],
+    [
+     36.5145,
+     50.9138
+    ],
+    [
+     36.8048,
+     50.6475
+    ],
+    [
+     36.8112,
+     50.6058
+    ],
+    [
+     36.7941,
+     50.5799
+    ],
+    [
+     36.743,
+     50.5534
+    ],
+    [
+     36.6996,
+     50.5481
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "soviet-orel",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Ground retaken from the Orel salient",
+   "side": "ussr",
+   "area": [
+    [
+     35.2302,
+     52.4437
+    ],
+    [
+     35.1018,
+     52.4602
+    ],
+    [
+     35.0271,
+     52.5259
+    ],
+    [
+     34.8075,
+     53.0977
+    ],
+    [
+     34.8123,
+     53.157
+    ],
+    [
+     34.8686,
+     53.2057
+    ],
+    [
+     35.9806,
+     53.5561
+    ],
+    [
+     36.0777,
+     53.5471
+    ],
+    [
+     36.9771,
+     53.2976
+    ],
+    [
+     37.0516,
+     53.2584
+    ],
+    [
+     37.0801,
+     53.2016
+    ],
+    [
+     37.0542,
+     53.1443
+    ],
+    [
+     36.5261,
+     52.6122
+    ],
+    [
+     36.4727,
+     52.5778
+    ],
+    [
+     36.4005,
+     52.5605
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "soviet-south",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Ground retaken, Belgorod to Kharkov",
+   "side": "ussr",
+   "area": [
+    [
+     36.5865,
+     50.279
+    ],
+    [
+     36.2346,
+     50.1128
+    ],
+    [
+     36.1767,
+     50.1113
+    ],
+    [
+     35.7492,
+     50.2161
+    ],
+    [
+     35.6834,
+     50.2496
+    ],
+    [
+     35.6592,
+     50.3011
+    ],
+    [
+     35.6853,
+     50.3522
+    ],
+    [
+     36.1171,
+     50.7356
+    ],
+    [
+     36.1792,
+     50.7664
+    ],
+    [
+     36.2312,
+     50.773
+    ],
+    [
+     36.6646,
+     50.671
+    ],
+    [
+     36.7053,
+     50.6455
+    ],
+    [
+     36.729,
+     50.5937
+    ],
+    [
+     36.6267,
+     50.3107
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "citadel-north",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Citadel: 9th Army, from 5 July",
+   "side": "germany",
+   "line": [
+    [
+     36.3,
+     52.52
+    ],
+    [
+     36.33,
+     52.42
+    ],
+    [
+     36.3021,
+     52.3192
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "citadel-ss",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Citadel: II SS Panzer Corps, from 5 July",
+   "side": "germany",
+   "line": [
+    [
+     36.4,
+     50.62
+    ],
+    [
+     36.4526,
+     50.8534
+    ],
+    [
+     36.5,
+     50.95
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "citadel-xlviii",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Citadel: XLVIII Panzer Corps, from 5 July",
+   "side": "germany",
+   "line": [
+    [
+     36.2,
+     50.65
+    ],
+    [
+     36.2,
+     50.85
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kutuzov-north",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Kutuzov, from the north",
+   "side": "ussr",
+   "line": [
+    [
+     35.6,
+     53.85
+    ],
+    [
+     35.8,
+     53.65
+    ],
+    [
+     36.0022,
+     53.449
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kutuzov-east",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Kutuzov, from the east",
+   "side": "ussr",
+   "line": [
+    [
+     37.15,
+     53.15
+    ],
+    [
+     36.7,
+     53.05
+    ],
+    [
+     36.3844,
+     53.0097
+    ],
+    [
+     36.0694,
+     52.9686
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kutuzov-karachev",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Kutuzov: towards Karachev and the Hagen line",
+   "side": "ussr",
+   "line": [
+    [
+     35.6,
+     53.85
+    ],
+    [
+     35.4,
+     53.55
+    ],
+    [
+     35.2,
+     53.3
+    ],
+    [
+     34.9826,
+     53.1222
+    ],
+    [
+     34.7,
+     53.22
+    ],
+    [
+     34.6,
+     53.25
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rumyantsev-west",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Rumyantsev: Voronezh Front",
+   "side": "ussr",
+   "line": [
+    [
+     36.3,
+     50.92
+    ],
+    [
+     36.2322,
+     50.683
+    ],
+    [
+     35.95,
+     50.45
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rumyantsev-east",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Rumyantsev: Steppe Front",
+   "side": "ussr",
+   "line": [
+    [
+     36.5873,
+     50.5956
+    ],
+    [
+     36.6,
+     50.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "salient",
+   "title": "A salient and two plans",
+   "time": "March – June 1943",
+   "narrative": "When the thaw ended the Soviet winter offensive, it left a great bulge in the front around Kursk, with the German Orel salient to its north and the ground around Kharkov to its south. Manstein proposed in March to pinch it off, and on 15 April Hitler ordered the operation, called Citadel: Model's 9th Army would drive south from the north face, Hoth's 4th Panzer Army and Army Detachment Kempf north from the south. Moscow knew the plan through its spy networks. Zhukov urged letting the Germans attack first, and the Stavka agreed in April. Belts of trenches, mines and anti-tank guns went up in depth, with a strong reserve held behind.",
+   "positions": {
+    "g-9army": {
+     "at": [
+      36.313752,
+      52.649184
+     ]
+    },
+    "g-4pz": {
+     "at": [
+      36.417334,
+      50.631533
+     ]
+    },
+    "g-ss": {
+     "at": [
+      36.615674,
+      50.649519
+     ]
+    },
+    "s-central": {
+     "at": [
+      36.041997,
+      51.93507
+     ]
+    },
+    "s-voronezh": {
+     "at": [
+      36.32113,
+      51.190864
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      35.533717,
+      51.692254
+     ],
+     "text": "Soviet belts of trenches and mines, built April-July",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 3,
+    "end": {
+     "year": 1943,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     36.0,
+     51.8
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "planned the offensive",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "chose to defend first",
+     "show": true
+    },
+    {
+     "name": "Battle of Kursk",
+     "wikidata": "Q130861",
+     "role": "July-August 1943"
+    },
+    {
+     "name": "Operation Citadel",
+     "wikidata": "Q12136088",
+     "role": "the German plan"
+    },
+    {
+     "name": "Kursk",
+     "wikidata": "Q3159",
+     "role": "centre of the salient"
+    },
+    {
+     "name": "Erich von Manstein",
+     "wikidata": "Q57135",
+     "role": "proposed the pincer"
+    },
+    {
+     "name": "Georgy Zhukov",
+     "wikidata": "Q124617",
+     "role": "urged a defence in depth"
+    },
+    {
+     "name": "Stavka",
+     "wikidata": "Q540951",
+     "role": "chose to defend first"
+    },
+    {
+     "name": "Lucy spy ring",
+     "wikidata": "Q48995547",
+     "role": "warned Moscow of the plan"
+    }
+   ],
+   "features": {
+    "kursk": {
+     "active": true
+    },
+    "orel": {
+     "active": true
+    },
+    "belgorod": {
+     "active": true
+    },
+    "kharkiv": {
+     "active": true
+    },
+    "kursk-salient": {
+     "active": true
+    },
+    "orel-salient": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "north",
+   "title": "5 July: the northern pincer",
+   "time": "5–6 July 1943",
+   "narrative": "At 05:30 on 5 July Model's 9th Army attacked the Central Front under Rokossovsky with nine infantry divisions and one panzer division, keeping most of its armour back to exploit a breach. Minefields, entrenched riflemen and artillery that had been trained on the German start lines slowed the infantry and Tigers. A three-hour tank battle cost the Soviets 42 tanks and the Germans seven, yet the reserves of the 13th Army sealed the opening. By 6 July the attack frontage had shrunk from 45 to 40 kilometres, and the day's gain was counted in single kilometres.",
+   "positions": {
+    "g-9army": {
+     "at": [
+      36.30209,
+      52.328213
+     ]
+    },
+    "s-central": {
+     "at": [
+      36.287377,
+      52.193315
+     ],
+     "state": "engaged"
+    },
+    "g-4pz": {
+     "state": "hidden"
+    },
+    "g-ss": {
+     "state": "hidden"
+    },
+    "s-voronezh": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-9army",
+     "type": "attack",
+     "path": [
+      [
+       36.313752,
+       52.649184
+      ],
+      [
+       36.33,
+       52.42
+      ],
+      [
+       36.30209,
+       52.328213
+      ]
+     ],
+     "label": "Citadel, north face",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 7,
+    "day": 5,
+    "end": {
+     "year": 1943,
+     "month": 7,
+     "day": 6
+    }
+   },
+   "camera": {
+    "center": [
+     36.3,
+     52.3
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Walter Model",
+     "wikidata": "Q70536",
+     "role": "9th Army, northern pincer"
+    },
+    {
+     "name": "Konstantin Rokossovsky",
+     "wikidata": "Q40482",
+     "role": "Central Front"
+    },
+    {
+     "name": "Central Front",
+     "wikidata": "Q190500",
+     "role": "held the north face"
+    },
+    {
+     "name": "Army Group Centre",
+     "wikidata": "Q158260",
+     "role": "supplied the northern pincer"
+    }
+   ],
+   "features": {
+    "citadel-north": {
+     "active": true,
+     "line": [
+      [
+       36.3,
+       52.52
+      ],
+      [
+       36.33,
+       52.42
+      ],
+      [
+       36.3021,
+       52.3192
+      ]
+     ]
+    },
+    "german-north": {
+     "active": true,
+     "area": [
+      [
+       36.6057,
+       52.2585
+      ],
+      [
+       36.586,
+       52.2416
+      ],
+      [
+       36.5429,
+       52.2343
+      ],
+      [
+       36.2749,
+       52.2873
+      ],
+      [
+       36.0501,
+       52.4308
+      ],
+      [
+       36.041,
+       52.4506
+      ],
+      [
+       36.0512,
+       52.4703
+      ],
+      [
+       36.0674,
+       52.48
+      ],
+      [
+       36.0998,
+       52.486
+      ],
+      [
+       36.6502,
+       52.486
+      ],
+      [
+       36.682,
+       52.4802
+      ],
+      [
+       36.7037,
+       52.465
+      ],
+      [
+       36.7085,
+       52.445
+      ]
+     ]
+    },
+    "ponyri": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "south",
+   "title": "5 July: the southern pincer",
+   "time": "5–6 July 1943",
+   "narrative": "On the south face the main blow fell on Hoth's 4th Panzer Army. The II SS Panzer Corps opened its attack at dawn with 494 tanks and assault guns, 42 of them Tigers, on a twelve-kilometre front and broke the first Soviet belt by 09:00. The XLVIII Panzer Corps, with Grossdeutschland, was held up by minefields and marshy ground. By evening both had driven a wedge into the 6th Guards Army, but the 1st SS Division had lost about 30 tanks and Totenkopf made little ground. Vatutin's Voronezh Front, drawing in tank reserves, held the second belt into 6 July.",
+   "positions": {
+    "g-9army": {
+     "state": "hidden"
+    },
+    "s-central": {
+     "state": "hidden"
+    },
+    "g-ss": {
+     "at": [
+      36.481101,
+      50.88036
+     ]
+    },
+    "g-4pz": {
+     "at": [
+      36.235,
+      50.975027
+     ]
+    },
+    "s-voronezh": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-ss",
+     "type": "attack",
+     "path": [
+      [
+       36.615674,
+       50.649519
+      ],
+      [
+       36.45261,
+       50.85338
+      ],
+      [
+       36.5,
+       50.95
+      ],
+      [
+       36.481101,
+       50.88036
+      ]
+     ],
+     "label": "II SS Panzer Corps",
+     "conjectural": true
+    },
+    {
+     "unit": "g-4pz",
+     "type": "attack",
+     "path": [
+      [
+       36.417334,
+       50.631533
+      ],
+      [
+       36.2,
+       50.85
+      ],
+      [
+       36.235,
+       50.975027
+      ]
+     ],
+     "label": "XLVIII Panzer Corps",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 7,
+    "day": 5,
+    "end": {
+     "year": 1943,
+     "month": 7,
+     "day": 6
+    }
+   },
+   "camera": {
+    "center": [
+     36.4,
+     50.9
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Hermann Hoth",
+     "wikidata": "Q57150",
+     "role": "4th Panzer Army"
+    },
+    {
+     "name": "Paul Hausser",
+     "wikidata": "Q57181",
+     "role": "II SS Panzer Corps"
+    },
+    {
+     "name": "Nikolai Vatutin",
+     "wikidata": "Q299364",
+     "role": "Voronezh Front"
+    },
+    {
+     "name": "Army Group South",
+     "wikidata": "Q266893",
+     "role": "supplied the southern pincer"
+    },
+    {
+     "name": "Belgorod",
+     "wikidata": "Q3323",
+     "role": "start of the southern thrust"
+    }
+   ],
+   "features": {
+    "citadel-ss": {
+     "active": true,
+     "line": [
+      [
+       36.4,
+       50.62
+      ],
+      [
+       36.4526,
+       50.8534
+      ],
+      [
+       36.5,
+       50.95
+      ]
+     ]
+    },
+    "citadel-xlviii": {
+     "active": true,
+     "line": [
+      [
+       36.2,
+       50.65
+      ],
+      [
+       36.2,
+       50.85
+      ]
+     ]
+    },
+    "german-south": {
+     "active": true,
+     "area": [
+      [
+       36.2004,
+       50.5481
+      ],
+      [
+       36.1175,
+       50.5706
+      ],
+      [
+       36.0868,
+       50.6245
+      ],
+      [
+       36.1989,
+       50.8832
+      ],
+      [
+       36.2293,
+       50.9064
+      ],
+      [
+       36.2721,
+       50.9198
+      ],
+      [
+       36.4487,
+       50.9253
+      ],
+      [
+       36.5145,
+       50.9138
+      ],
+      [
+       36.8048,
+       50.6475
+      ],
+      [
+       36.8112,
+       50.6058
+      ],
+      [
+       36.7941,
+       50.5799
+      ],
+      [
+       36.743,
+       50.5534
+      ],
+      [
+       36.6996,
+       50.5481
+      ]
+     ]
+    },
+    "yakovlevo": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "ponyri-oboyan",
+   "title": "Ponyri, Olkhovatka and the road to Prokhorovka",
+   "time": "7–11 July 1943",
+   "narrative": "In the north Model piled his effort onto Ponyri and the heights near Olkhovatka. Ponyri changed hands several times in house-to-house fighting that the troops called a small Stalingrad, and a concerted attack by about 300 tanks and assault guns on 10 July failed to take Olkhovatka. By then the German advance there had been halted. In the south Stalin's Stavka sent its reserves forward, among them Rotmistrov's 5th Guards Tank Army, which began moving to Prokhorovka on 7 July, while the II SS Panzer Corps pushed on to within three kilometres of the village on 11 July.",
+   "positions": {
+    "g-9army": {
+     "at": [
+      36.505911,
+      52.332952
+     ]
+    },
+    "g-ss": {
+     "at": [
+      36.618925,
+      51.00635
+     ]
+    },
+    "g-4pz": {
+     "at": [
+      36.249355,
+      51.100932
+     ]
+    },
+    "s-5gta": {
+     "at": [
+      36.876336,
+      51.03333
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-9army",
+     "type": "attack",
+     "path": [
+      [
+       36.30209,
+       52.328213
+      ],
+      [
+       36.30209,
+       52.31922
+      ],
+      [
+       36.505911,
+       52.332952
+      ]
+     ],
+     "label": "Ponyri and Olkhovatka"
+    },
+    {
+     "unit": "g-ss",
+     "type": "attack",
+     "path": [
+      [
+       36.481101,
+       50.88036
+      ],
+      [
+       36.5,
+       50.95
+      ],
+      [
+       36.618925,
+       51.00635
+      ]
+     ]
+    },
+    {
+     "unit": "g-4pz",
+     "type": "attack",
+     "path": [
+      [
+       36.235,
+       50.975027
+      ],
+      [
+       36.249355,
+       51.100932
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "s-5gta",
+     "type": "march",
+     "path": [
+      [
+       38.449404,
+       50.961384
+      ],
+      [
+       37.8,
+       51.0
+      ],
+      [
+       36.876336,
+       51.03333
+      ]
+     ],
+     "label": "to Prokhorovka",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 7,
+    "day": 7,
+    "end": {
+     "year": 1943,
+     "month": 7,
+     "day": 11
+    }
+   },
+   "camera": {
+    "center": [
+     36.4,
+     51.7
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Pavel Rotmistrov",
+     "wikidata": "Q776856",
+     "role": "5th Guards Tank Army"
+    },
+    {
+     "name": "Oboyan",
+     "wikidata": "Q72656",
+     "role": "axis of the XLVIII Panzer Corps"
+    },
+    {
+     "name": "Steppe Front",
+     "wikidata": "Q1347332",
+     "role": "strategic reserve"
+    }
+   ],
+   "features": {
+    "citadel-north": {
+     "line": [
+      [
+       36.3,
+       52.52
+      ],
+      [
+       36.33,
+       52.42
+      ],
+      [
+       36.3021,
+       52.3192
+      ],
+      [
+       36.45,
+       52.3
+      ],
+      [
+       36.55,
+       52.27
+      ]
+     ]
+    },
+    "citadel-ss": {
+     "line": [
+      [
+       36.4,
+       50.62
+      ],
+      [
+       36.4526,
+       50.8534
+      ],
+      [
+       36.5,
+       50.95
+      ],
+      [
+       36.62,
+       51.0
+      ]
+     ]
+    },
+    "citadel-xlviii": {
+     "line": [
+      [
+       36.2,
+       50.65
+      ],
+      [
+       36.2,
+       50.85
+      ],
+      [
+       36.22,
+       51.0
+      ]
+     ]
+    },
+    "german-north": {
+     "area": [
+      [
+       36.3306,
+       52.1591
+      ],
+      [
+       36.2886,
+       52.1556
+      ],
+      [
+       36.2408,
+       52.1735
+      ],
+      [
+       35.9406,
+       52.4233
+      ],
+      [
+       35.9263,
+       52.4484
+      ],
+      [
+       35.9377,
+       52.4741
+      ],
+      [
+       35.9709,
+       52.4913
+      ],
+      [
+       35.9996,
+       52.495
+      ],
+      [
+       36.7004,
+       52.495
+      ],
+      [
+       36.7427,
+       52.4867
+      ],
+      [
+       36.7695,
+       52.4651
+      ],
+      [
+       36.7711,
+       52.4381
+      ],
+      [
+       36.6064,
+       52.2412
+      ],
+      [
+       36.5804,
+       52.2291
+      ]
+     ]
+    },
+    "german-south": {
+     "area": [
+      [
+       36.1006,
+       50.5281
+      ],
+      [
+       36.0235,
+       50.5469
+      ],
+      [
+       35.987,
+       50.5941
+      ],
+      [
+       36.0365,
+       50.9075
+      ],
+      [
+       36.0669,
+       50.9493
+      ],
+      [
+       36.2169,
+       51.0494
+      ],
+      [
+       36.2668,
+       51.0688
+      ],
+      [
+       36.6867,
+       51.1015
+      ],
+      [
+       36.7343,
+       51.0986
+      ],
+      [
+       36.7758,
+       51.0839
+      ],
+      [
+       36.8117,
+       51.0455
+      ],
+      [
+       36.9608,
+       50.6154
+      ],
+      [
+       36.9447,
+       50.5605
+      ],
+      [
+       36.9132,
+       50.5403
+      ],
+      [
+       36.8494,
+       50.5281
+      ]
+     ]
+    },
+    "ponyri": {
+     "state": "contested"
+    },
+    "olkhovatka": {
+     "active": true,
+     "state": "held",
+     "held_by": "ussr"
+    },
+    "oboyan": {
+     "active": true
+    },
+    "prokhorovka": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "prokhorovka",
+   "title": "Prokhorovka",
+   "time": "12 July 1943",
+   "narrative": "At dawn on 12 July the Germans meant to storm the village of Prokhorovka, while Rotmistrov's tank army, hidden in an assembly area behind it, was ordered forward at 08:30. Massed Soviet armour came down the slopes toward the II SS Panzer Corps, and 3rd SS Panzer Division, on the German right, met the 33rd Guards Rifle Corps in a hard fight and lost about half its armour. Elsewhere the Soviet attacks were thrown back by Leibstandarte and Das Reich. Both sides lost heavily. The SS corps did not take the village, and the German drive north stopped there.",
+   "positions": {
+    "g-ss": {
+     "at": [
+      36.639261,
+      51.00351
+     ],
+     "state": "engaged"
+    },
+    "s-5gta": {
+     "at": [
+      36.710739,
+      51.03049
+     ],
+     "state": "engaged"
+    },
+    "g-4pz": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-ss",
+     "type": "attack",
+     "path": [
+      [
+       36.618925,
+       51.00635
+      ],
+      [
+       36.639261,
+       51.00351
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "s-5gta",
+     "type": "attack",
+     "path": [
+      [
+       36.876336,
+       51.03333
+      ],
+      [
+       36.710739,
+       51.03049
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      36.789365,
+      50.909082
+     ],
+     "text": "Armour battle that stopped the German drive",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 7,
+    "day": 12
+   },
+   "camera": {
+    "center": [
+     36.7,
+     51.0
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Battle of Prokhorovka",
+     "wikidata": "Q541506",
+     "role": "12 July"
+    },
+    {
+     "name": "Prokhorovka",
+     "wikidata": "Q258359",
+     "role": "the village"
+    },
+    {
+     "name": "Paul Hausser",
+     "wikidata": "Q57181",
+     "role": "II SS Panzer Corps"
+    },
+    {
+     "name": "Pavel Rotmistrov",
+     "wikidata": "Q776856",
+     "role": "5th Guards Tank Army"
+    }
+   ],
+   "features": {
+    "prokhorovka-field": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "halt-kutuzov",
+   "title": "Citadel halted, Kutuzov launched",
+   "time": "12–17 July 1943",
+   "narrative": "On 12 July, with the northern thrust halted, the Soviets attacked the Orel salient behind Model's army. Operation Kutuzov hit it from the north and east, with Bagramyan's 11th Guards Army leading the Western Front. On 13 July Hitler summoned Kluge and Manstein: the Western Allies had landed in Sicily two days earlier, and he ordered the offensive stopped. Manstein pressed on in the south on 14 July with Operation Roland, but on 17 July the II SS Panzer Corps was ordered to withdraw, and on 18 July the 9th Army was back where it had started.",
+   "positions": {
+    "s-west": {
+     "at": [
+      35.821018,
+      53.583888
+     ]
+    },
+    "s-bryansk": {
+     "at": [
+      36.965397,
+      52.986596
+     ]
+    },
+    "g-2pz": {
+     "at": [
+      35.432167,
+      53.104194
+     ]
+    },
+    "g-ss": {
+     "at": [
+      36.445668,
+      50.649519
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "s-west",
+     "type": "attack",
+     "path": [
+      [
+       35.624706,
+       53.853684
+      ],
+      [
+       35.8,
+       53.65
+      ],
+      [
+       35.821018,
+       53.583888
+      ]
+     ],
+     "label": "Western Front: 11th Guards Army",
+     "conjectural": true
+    },
+    {
+     "unit": "s-bryansk",
+     "type": "attack",
+     "path": [
+      [
+       37.562701,
+       53.103508
+      ],
+      [
+       36.8,
+       53.1
+      ],
+      [
+       36.965397,
+       52.986596
+      ]
+     ],
+     "label": "Bryansk Front",
+     "conjectural": true
+    },
+    {
+     "unit": "g-ss",
+     "type": "retreat",
+     "path": [
+      [
+       36.639261,
+       51.00351
+      ],
+      [
+       36.55,
+       50.9
+      ],
+      [
+       36.445668,
+       50.649519
+      ]
+     ],
+     "label": "withdraws 17 July",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 7,
+    "day": 12,
+    "end": {
+     "year": 1943,
+     "month": 7,
+     "day": 17
+    }
+   },
+   "camera": {
+    "center": [
+     36.1,
+     52.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "called off Citadel",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "began the counter-offensive",
+     "show": true
+    },
+    {
+     "name": "Operation Kutuzov",
+     "wikidata": "Q672571",
+     "role": "against the Orel salient, from 12 July"
+    },
+    {
+     "name": "Allied invasion of Sicily",
+     "wikidata": "Q217981",
+     "role": "landed 9-10 July"
+    },
+    {
+     "name": "Operation Roland",
+     "wikidata": "Q30638281",
+     "role": "14-17 July, southern face"
+    },
+    {
+     "name": "Günther von Kluge",
+     "wikidata": "Q57141",
+     "role": "Army Group Centre"
+    },
+    {
+     "name": "Bryansk Front",
+     "wikidata": "Q921618",
+     "role": "east face of the Orel salient"
+    },
+    {
+     "name": "Western Front",
+     "wikidata": "Q848492",
+     "role": "north face of the Orel salient"
+    }
+   ],
+   "features": {
+    "citadel-north": {
+     "active": false
+    },
+    "citadel-xlviii": {
+     "active": false
+    },
+    "citadel-ss": {
+     "active": false
+    },
+    "german-north": {
+     "active": false
+    },
+    "kutuzov-north": {
+     "active": true,
+     "line": [
+      [
+       35.6,
+       53.85
+      ],
+      [
+       35.8,
+       53.65
+      ],
+      [
+       36.0022,
+       53.449
+      ]
+     ]
+    },
+    "kutuzov-east": {
+     "active": true,
+     "line": [
+      [
+       37.15,
+       53.15
+      ],
+      [
+       36.7,
+       53.05
+      ],
+      [
+       36.3844,
+       53.0097
+      ],
+      [
+       36.0694,
+       52.9686
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "orel",
+   "title": "Orel and the Hagen line",
+   "time": "18 July – 18 August 1943",
+   "narrative": "Within three days the Soviets committed their reserve tank armies, and 3rd Guards Tank Army drove for Orel while the 4th Tank Army pushed through the northern breach. Model sent most of his panzers to shore up the 2nd Panzer Army, and Hitler forbade retreat. By 26 July the Germans began to fall back to the Hagen position east of Bryansk. Bolkhov was liberated on 29 July, the battle for Orel began on 4 August and the city fell after one day of fighting. By 18 August the Soviets reached the Hagen line, and the counter-offensive was growing into a general advance.",
+   "positions": {
+    "g-4pz": {
+     "state": "hidden"
+    },
+    "g-ss": {
+     "state": "hidden"
+    },
+    "s-voronezh": {
+     "state": "hidden"
+    },
+    "s-5gta": {
+     "state": "hidden"
+    },
+    "s-west": {
+     "at": [
+      34.810429,
+      53.22302
+     ]
+    },
+    "s-bryansk": {
+     "at": [
+      36.00971,
+      52.94163
+     ]
+    },
+    "g-2pz": {
+     "at": [
+      34.276662,
+      53.206407
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "s-west",
+     "type": "attack",
+     "path": [
+      [
+       35.821018,
+       53.583888
+      ],
+      [
+       35.4,
+       53.55
+      ],
+      [
+       35.2,
+       53.3
+      ],
+      [
+       34.98259,
+       53.12218
+      ],
+      [
+       34.7,
+       53.22
+      ],
+      [
+       34.810429,
+       53.22302
+      ]
+     ],
+     "label": "to the Hagen line",
+     "conjectural": true
+    },
+    {
+     "unit": "s-bryansk",
+     "type": "attack",
+     "path": [
+      [
+       36.965397,
+       52.986596
+      ],
+      [
+       36.7,
+       53.05
+      ],
+      [
+       36.00971,
+       52.94163
+      ]
+     ],
+     "label": "Orel, 5 Aug"
+    },
+    {
+     "unit": "g-2pz",
+     "type": "retreat",
+     "path": [
+      [
+       35.432167,
+       53.104194
+      ],
+      [
+       34.98259,
+       53.086207
+      ],
+      [
+       34.276662,
+       53.206407
+      ]
+     ],
+     "label": "back to the Hagen line",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 7,
+    "day": 18,
+    "end": {
+     "year": 1943,
+     "month": 8,
+     "day": 18
+    }
+   },
+   "camera": {
+    "center": [
+     35.5,
+     53.2
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "evacuated the Orel salient",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "liberated Orel, 5 August",
+     "show": true
+    },
+    {
+     "name": "Oryol",
+     "wikidata": "Q3118",
+     "role": "liberated 5 August"
+    },
+    {
+     "name": "Operation Kutuzov",
+     "wikidata": "Q672571",
+     "role": "12 July - 18 August"
+    },
+    {
+     "name": "Markian Popov",
+     "wikidata": "Q462301",
+     "role": "Bryansk Front"
+    },
+    {
+     "name": "Vasily Sokolovsky",
+     "wikidata": "Q48032",
+     "role": "Western Front"
+    }
+   ],
+   "features": {
+    "kutuzov-north": {
+     "line": [
+      [
+       35.6,
+       53.85
+      ],
+      [
+       35.8,
+       53.65
+      ],
+      [
+       36.0022,
+       53.449
+      ],
+      [
+       36.05,
+       53.22
+      ],
+      [
+       36.0694,
+       52.9686
+      ]
+     ]
+    },
+    "kutuzov-karachev": {
+     "active": true,
+     "line": [
+      [
+       35.6,
+       53.85
+      ],
+      [
+       35.4,
+       53.55
+      ],
+      [
+       35.2,
+       53.3
+      ],
+      [
+       34.9826,
+       53.1222
+      ],
+      [
+       34.7,
+       53.22
+      ],
+      [
+       34.6,
+       53.25
+      ]
+     ]
+    },
+    "kutuzov-east": {
+     "line": [
+      [
+       37.15,
+       53.15
+      ],
+      [
+       36.7,
+       53.05
+      ],
+      [
+       36.3844,
+       53.0097
+      ],
+      [
+       36.0694,
+       52.9686
+      ]
+     ]
+    },
+    "orel-salient": {
+     "active": false
+    },
+    "kursk-salient": {
+     "active": false
+    },
+    "soviet-orel": {
+     "active": true,
+     "area": [
+      [
+       35.2302,
+       52.4437
+      ],
+      [
+       35.1018,
+       52.4602
+      ],
+      [
+       35.0271,
+       52.5259
+      ],
+      [
+       34.8075,
+       53.0977
+      ],
+      [
+       34.8123,
+       53.157
+      ],
+      [
+       34.8686,
+       53.2057
+      ],
+      [
+       35.9806,
+       53.5561
+      ],
+      [
+       36.0777,
+       53.5471
+      ],
+      [
+       36.9771,
+       53.2976
+      ],
+      [
+       37.0516,
+       53.2584
+      ],
+      [
+       37.0801,
+       53.2016
+      ],
+      [
+       37.0542,
+       53.1443
+      ],
+      [
+       36.5261,
+       52.6122
+      ],
+      [
+       36.4727,
+       52.5778
+      ],
+      [
+       36.4005,
+       52.5605
+      ]
+     ]
+    },
+    "orel": {
+     "state": "captured",
+     "held_by": "ussr",
+     "label": "Oryol (liberated 5 Aug)"
+    },
+    "bolkhov": {
+     "active": true,
+     "state": "captured",
+     "held_by": "ussr",
+     "label": "Bolkhov (29 Jul)"
+    },
+    "karachev": {
+     "active": true
+    },
+    "bryansk": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "rumyantsev",
+   "title": "Rumyantsev: Belgorod",
+   "time": "3–7 August 1943",
+   "narrative": "On 3 August the Voronezh and Steppe Fronts opened Operation Polkovodets Rumyantsev against the southern wing of Army Group South, a blow Moscow regarded as its main offensive of 1943. After the losses of Citadel the start had been delayed for refitting. Two tank armies broke through between the 4th Panzer Army and Army Detachment Kempf near Tomarovka and Belgorod, and Belgorod was liberated on 5 August. By 7 August the Soviets had advanced about 60 kilometres to the Akhtyrka-Bogodukhov line on the Merla and formed a deep bulge in the German front.",
+   "positions": {
+    "s-voronezh": {
+     "at": [
+      35.95,
+      50.485973
+     ],
+     "state": "engaged"
+    },
+    "s-steppe": {
+     "at": [
+      36.6,
+      50.389932
+     ]
+    },
+    "s-west": {
+     "state": "hidden"
+    },
+    "s-bryansk": {
+     "state": "hidden"
+    },
+    "g-2pz": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "s-voronezh",
+     "type": "attack",
+     "path": [
+      [
+       36.32113,
+       51.190864
+      ],
+      [
+       36.23224,
+       50.68302
+      ],
+      [
+       35.95,
+       50.485973
+      ]
+     ],
+     "label": "Voronezh Front",
+     "conjectural": true
+    },
+    {
+     "unit": "s-steppe",
+     "type": "attack",
+     "path": [
+      [
+       36.94152,
+       50.730458
+      ],
+      [
+       36.58734,
+       50.59556
+      ],
+      [
+       36.6,
+       50.389932
+      ]
+     ],
+     "label": "Steppe Front",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.806432,
+      50.575102
+     ],
+     "text": "Front broken between Tomarovka and Belgorod",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 8,
+    "day": 3,
+    "end": {
+     "year": 1943,
+     "month": 8,
+     "day": 7
+    }
+   },
+   "camera": {
+    "center": [
+     36.1,
+     50.5
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "rebuilt its southern defence",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "second phase of the counter-offensive",
+     "show": true
+    },
+    {
+     "name": "Belgorod-Kharkov offensive operation",
+     "wikidata": "Q709484",
+     "role": "Operation Polkovodets Rumyantsev"
+    },
+    {
+     "name": "Belgorod",
+     "wikidata": "Q3323",
+     "role": "liberated 5 August"
+    },
+    {
+     "name": "Ivan Konev",
+     "wikidata": "Q185024",
+     "role": "Steppe Front"
+    },
+    {
+     "name": "Nikolai Vatutin",
+     "wikidata": "Q299364",
+     "role": "Voronezh Front"
+    }
+   ],
+   "features": {
+    "kutuzov-karachev": {
+     "active": true
+    },
+    "german-south": {
+     "active": false
+    },
+    "belgorod": {
+     "state": "captured",
+     "held_by": "ussr",
+     "label": "Belgorod (liberated 5 Aug)"
+    },
+    "rumyantsev-west": {
+     "active": true,
+     "line": [
+      [
+       36.3,
+       50.92
+      ],
+      [
+       36.2322,
+       50.683
+      ],
+      [
+       35.95,
+       50.45
+      ]
+     ]
+    },
+    "rumyantsev-east": {
+     "active": true,
+     "line": [
+      [
+       36.5873,
+       50.5956
+      ],
+      [
+       36.6,
+       50.3
+      ]
+     ]
+    },
+    "soviet-south": {
+     "active": true,
+     "area": [
+      [
+       36.5865,
+       50.279
+      ],
+      [
+       36.2346,
+       50.1128
+      ],
+      [
+       36.1767,
+       50.1113
+      ],
+      [
+       35.7492,
+       50.2161
+      ],
+      [
+       35.6834,
+       50.2496
+      ],
+      [
+       35.6592,
+       50.3011
+      ],
+      [
+       35.6853,
+       50.3522
+      ],
+      [
+       36.1171,
+       50.7356
+      ],
+      [
+       36.1792,
+       50.7664
+      ],
+      [
+       36.2312,
+       50.773
+      ],
+      [
+       36.6646,
+       50.671
+      ],
+      [
+       36.7053,
+       50.6455
+      ],
+      [
+       36.729,
+       50.5937
+      ],
+      [
+       36.6267,
+       50.3107
+      ]
+     ]
+    },
+    "tomarovka": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "bogodukhov",
+   "title": "Bogodukhov and Akhtyrka",
+   "time": "7–20 August 1943",
+   "narrative": "The Germans rushed reserves south from Orel and north from the Donbas. Seven panzer and motorised divisions made up the III Panzer Corps, and Grossdeutschland delayed the 40th Army by a day, but these could not stop the advance. After nine days the Das Reich and Totenkopf SS divisions arrived and counter-attacked near Bogodukhov, northwest of Kharkov, destroying many Soviet tanks. The 5th Guards Tank Army was committed too, and the tank armies lost over 800 of their 1,112 tanks. A German counter-thrust on 18-20 August trapped parts of two Soviet armies near Akhtyrka, though many broke out at heavy cost.",
+   "positions": {
+    "s-voronezh": {
+     "at": [
+      35.600618,
+      50.214789
+     ]
+    },
+    "s-steppe": {
+     "at": [
+      36.428052,
+      50.173959
+     ]
+    },
+    "g-ss": {
+     "at": [
+      35.474276,
+      50.088884
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "s-voronezh",
+     "type": "attack",
+     "path": [
+      [
+       35.95,
+       50.485973
+      ],
+      [
+       35.8,
+       50.3
+      ],
+      [
+       35.600618,
+       50.214789
+      ]
+     ],
+     "label": "tank armies near Bogodukhov",
+     "conjectural": true
+    },
+    {
+     "unit": "s-steppe",
+     "type": "advance",
+     "path": [
+      [
+       36.6,
+       50.389932
+      ],
+      [
+       36.6,
+       50.3
+      ],
+      [
+       36.428052,
+       50.173959
+      ]
+     ]
+    },
+    {
+     "unit": "g-ss",
+     "type": "march",
+     "path": [
+      [
+       36.445668,
+       50.649519
+      ],
+      [
+       35.9,
+       50.25
+      ],
+      [
+       35.474276,
+       50.088884
+      ]
+     ],
+     "label": "Das Reich and Totenkopf",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 8,
+    "day": 7,
+    "end": {
+     "year": 1943,
+     "month": 8,
+     "day": 20
+    }
+   },
+   "camera": {
+    "center": [
+     35.8,
+     50.3
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Erich von Manstein",
+     "wikidata": "Q57135",
+     "role": "Army Group South"
+    },
+    {
+     "name": "Hermann Hoth",
+     "wikidata": "Q57150",
+     "role": "4th Panzer Army"
+    },
+    {
+     "name": "Werner Kempf",
+     "wikidata": "Q60896",
+     "role": "Army Detachment Kempf"
+    }
+   ],
+   "features": {
+    "rumyantsev-west": {
+     "line": [
+      [
+       36.3,
+       50.92
+      ],
+      [
+       36.2322,
+       50.683
+      ],
+      [
+       35.95,
+       50.45
+      ],
+      [
+       35.7325,
+       50.3056
+      ],
+      [
+       35.5164,
+       50.1608
+      ]
+     ]
+    },
+    "rumyantsev-east": {
+     "line": [
+      [
+       36.5873,
+       50.5956
+      ],
+      [
+       36.6,
+       50.3
+      ],
+      [
+       36.4,
+       50.12
+      ]
+     ]
+    },
+    "soviet-south": {
+     "area": [
+      [
+       35.5321,
+       50.0534
+      ],
+      [
+       35.4477,
+       50.0623
+      ],
+      [
+       34.8943,
+       50.2211
+      ],
+      [
+       34.8247,
+       50.2876
+      ],
+      [
+       34.8459,
+       50.3665
+      ],
+      [
+       34.9164,
+       50.4072
+      ],
+      [
+       36.1929,
+       50.788
+      ],
+      [
+       36.2937,
+       50.7837
+      ],
+      [
+       36.6494,
+       50.696
+      ],
+      [
+       36.7267,
+       50.6575
+      ],
+      [
+       36.7573,
+       50.5982
+      ],
+      [
+       36.7311,
+       50.5381
+      ],
+      [
+       36.3009,
+       50.1136
+      ],
+      [
+       36.2142,
+       50.0925
+      ]
+     ]
+    },
+    "bogodukhov": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "kharkov",
+   "title": "Kharkov and the turn of the war",
+   "time": "23 August 1943",
+   "narrative": "After the setback west of Kharkov the Red Army turned on the city. The Soviets call the operation the Belgorod-Kharkov offensive; to the Germans it was the Fourth Battle of Kharkov. After heavy fighting Kharkov was liberated on 23 August. In seven weeks the maximum German advance had been 8-12 kilometres in the north and 35 in the south, the Wehrmacht had lost much of its armour and its reserves, and the Red Army, which had won the whole summer, held the strategic initiative until the end of the war.",
+   "positions": {
+    "g-ss": {
+     "state": "hidden"
+    },
+    "s-steppe": {
+     "at": [
+      36.203033,
+      50.0193
+     ]
+    },
+    "s-voronezh": {
+     "at": [
+      35.347935,
+      50.124857
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "s-steppe",
+     "type": "attack",
+     "path": [
+      [
+       36.428052,
+       50.173959
+      ],
+      [
+       36.4,
+       50.12
+      ],
+      [
+       36.203033,
+       50.0193
+      ]
+     ],
+     "label": "Steppe Front"
+    },
+    {
+     "unit": "s-voronezh",
+     "type": "march",
+     "path": [
+      [
+       35.600618,
+       50.214789
+      ],
+      [
+       35.347935,
+       50.124857
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 8,
+    "day": 23
+   },
+   "camera": {
+    "center": [
+     36.0,
+     51.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "never again launched a major eastern offensive",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "kept the strategic initiative",
+     "show": true
+    },
+    {
+     "name": "Kharkiv",
+     "wikidata": "Q42308",
+     "role": "liberated 23 August"
+    },
+    {
+     "name": "Battle of Kursk",
+     "wikidata": "Q130861",
+     "role": "the largest battle of the war"
+    }
+   ],
+   "features": {
+    "rumyantsev-east": {
+     "line": [
+      [
+       36.5873,
+       50.5956
+      ],
+      [
+       36.6,
+       50.3
+      ],
+      [
+       36.4,
+       50.12
+      ],
+      [
+       36.231,
+       49.9923
+      ]
+     ]
+    },
+    "soviet-south": {
+     "area": [
+      [
+       36.3881,
+       49.9544
+      ],
+      [
+       36.3289,
+       49.9047
+      ],
+      [
+       36.2042,
+       49.8858
+      ],
+      [
+       35.4592,
+       50.0593
+      ],
+      [
+       34.8943,
+       50.2211
+      ],
+      [
+       34.8247,
+       50.2876
+      ],
+      [
+       34.8318,
+       50.3481
+      ],
+      [
+       34.9164,
+       50.4072
+      ],
+      [
+       36.1929,
+       50.788
+      ],
+      [
+       36.2937,
+       50.7837
+      ],
+      [
+       36.6494,
+       50.696
+      ],
+      [
+       36.7266,
+       50.6575
+      ],
+      [
+       36.7549,
+       50.5774
+      ]
+     ]
+    },
+    "bogodukhov": {
+     "state": null
+    },
+    "kharkiv": {
+     "state": "captured",
+     "held_by": "ussr",
+     "label": "Kharkiv (liberated 23 Aug)"
+    }
+   }
+  }
+ ]
+}

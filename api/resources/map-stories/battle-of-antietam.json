@@ -1,0 +1,1990 @@
+{
+ "schema": 2,
+ "slug": "battle-of-antietam",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Antietam",
+  "wikidata": "Q719252"
+ },
+ "title": "Battle of Antietam",
+ "date_label": "17 September 1862",
+ "year": 1862,
+ "intro": "On 17 September 1862 George McClellan's Army of the Potomac, about 53,600 engaged, attacked Robert E.\n            Lee's Army of Northern Virginia, about 30,600 engaged, along Antietam Creek beside Sharpsburg, Maryland.\n            Lee had invaded the North and then divided his army; McClellan, who had read his orders, still delayed a day\n            and then fought three separate battles: Hooker and the Cornfield in the morning, the Sunken Road at midday,\n            and Burnside's Bridge in the afternoon. Lee used interior lines to shift troops to each threat, and the\n            arrival of A. P. Hill from Harpers Ferry saved his right. It was the costliest single day of the war.",
+ "outcome": "Tactical stalemate; strategic Union victory as Lee retreated into Virginia.",
+ "uncertainty": "Unit positions are reconstructed from the narrative and the known landmarks. The Cornfield, North\n            Woods, the turnpike line, the Sunken Road line, the middle bridge and Snavely's Ford are approximate, as are the\n            placements of Walker, McLaws, Jones, Anderson and the reserve corps, and brigade-level detail is merged\n            into divisions. Strengths are the engaged figures in the sources and a few divisional figures. Timings are\n            approximate and the order of the afternoon moves is debated.",
+ "sources": [
+  {
+   "title": "Battle of Antietam - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Antietam",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "u",
+   "name": "Union",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Union (American Civil War)",
+    "wikidata": "Q214102"
+   },
+   "commanders": [
+    {
+     "name": "George B. McClellan",
+     "wikidata": "Q310192",
+     "role": "Army of the Potomac"
+    }
+   ],
+   "strength": "53,632 engaged; 275 guns",
+   "losses": "12,410 (2,108 killed)"
+  },
+  {
+   "id": "c",
+   "name": "Confederate",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Confederate States of America",
+    "wikidata": "Q81931"
+   },
+   "commanders": [
+    {
+     "name": "Robert E. Lee",
+     "wikidata": "Q165557",
+     "role": "Army of Northern Virginia"
+    }
+   ],
+   "strength": "30,646 engaged; 194 guns",
+   "losses": "10,316 (1,546 killed)"
+  }
+ ],
+ "units": [
+  {
+   "id": "c-jackson",
+   "side": "c",
+   "kind": "infantry",
+   "label": "Jackson: Lawton, Jones",
+   "strength": "7,700"
+  },
+  {
+   "id": "c-hood",
+   "side": "c",
+   "kind": "infantry",
+   "label": "Hood's division",
+   "strength": "2,300"
+  },
+  {
+   "id": "c-lee-arty",
+   "side": "c",
+   "kind": "artillery",
+   "label": "S. D. Lee's batteries"
+  },
+  {
+   "id": "c-stuart",
+   "side": "c",
+   "kind": "artillery",
+   "label": "Stuart's horse artillery"
+  },
+  {
+   "id": "c-dh-hill",
+   "side": "c",
+   "kind": "infantry",
+   "label": "D. H. Hill, Sunken Road",
+   "strength": "2,500"
+  },
+  {
+   "id": "c-anderson",
+   "side": "c",
+   "kind": "infantry",
+   "label": "R. H. Anderson",
+   "strength": "3,400"
+  },
+  {
+   "id": "c-walker",
+   "side": "c",
+   "kind": "infantry",
+   "label": "Walker's division"
+  },
+  {
+   "id": "c-mclaws",
+   "side": "c",
+   "kind": "infantry",
+   "label": "McLaws's division"
+  },
+  {
+   "id": "c-jones",
+   "side": "c",
+   "kind": "infantry",
+   "label": "D. R. Jones, Cemetery Hill",
+   "strength": "c. 3,000"
+  },
+  {
+   "id": "c-toombs",
+   "side": "c",
+   "kind": "infantry",
+   "label": "Toombs at the bridge",
+   "strength": "c. 400"
+  },
+  {
+   "id": "c-aphill",
+   "side": "c",
+   "kind": "infantry",
+   "label": "A. P. Hill's Light Div.",
+   "strength": "c. 3,000"
+  },
+  {
+   "id": "u-i-corps",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Hooker's I Corps",
+   "strength": "c. 8,600"
+  },
+  {
+   "id": "u-arty-north",
+   "side": "u",
+   "kind": "artillery",
+   "label": "Union guns, North Woods ridge"
+  },
+  {
+   "id": "u-xii",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Mansfield's XII Corps",
+   "strength": "7,200"
+  },
+  {
+   "id": "u-greene",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Greene's division"
+  },
+  {
+   "id": "u-sedgwick",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Sedgwick's division",
+   "strength": "5,400"
+  },
+  {
+   "id": "u-french",
+   "side": "u",
+   "kind": "infantry",
+   "label": "French's division",
+   "strength": "5,700"
+  },
+  {
+   "id": "u-richardson",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Richardson's division",
+   "strength": "4,000"
+  },
+  {
+   "id": "u-reserve",
+   "side": "u",
+   "kind": "infantry",
+   "label": "V and VI Corps (reserve)",
+   "strength": "c. 22,000"
+  },
+  {
+   "id": "u-crook",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Crook, Kanawha Division"
+  },
+  {
+   "id": "u-sturgis",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Sturgis's division"
+  },
+  {
+   "id": "u-rodman",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Rodman's division"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "creek",
+   "kind": "river",
+   "label": "Antietam Creek",
+   "line": [
+    [
+     -77.72014,
+     39.4813
+    ],
+    [
+     -77.71576,
+     39.47806
+    ],
+    [
+     -77.7254,
+     39.47632
+    ],
+    [
+     -77.72276,
+     39.47187
+    ],
+    [
+     -77.73319,
+     39.45306
+    ],
+    [
+     -77.72787,
+     39.44861
+    ],
+    [
+     -77.731,
+     39.44732
+    ],
+    [
+     -77.728,
+     39.44168
+    ],
+    [
+     -77.74135,
+     39.43782
+    ],
+    [
+     -77.73062,
+     39.43722
+    ],
+    [
+     -77.73509,
+     39.42614
+    ],
+    [
+     -77.73162,
+     39.42198
+    ],
+    [
+     -77.73547,
+     39.41659
+    ],
+    [
+     -77.74749,
+     39.4169
+    ]
+   ]
+  },
+  {
+   "id": "pike",
+   "kind": "road",
+   "label": "Hagerstown Pike",
+   "line": [
+    [
+     -77.748315,
+     39.458283
+    ],
+    [
+     -77.7468,
+     39.47537
+    ],
+    [
+     -77.747499,
+     39.484363
+    ],
+    [
+     -77.748897,
+     39.497853
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "lane",
+   "kind": "road",
+   "label": "Sunken Road",
+   "line": [
+    [
+     -77.743887,
+     39.472402
+    ],
+    [
+     -77.739577,
+     39.471053
+    ],
+    [
+     -77.735149,
+     39.469075
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "cornfield",
+   "kind": "field",
+   "label": "Miller's Cornfield",
+   "area": [
+    [
+     -77.743188,
+     39.485712
+    ],
+    [
+     -77.743263,
+     39.485991
+    ],
+    [
+     -77.743485,
+     39.486252
+    ],
+    [
+     -77.743836,
+     39.486475
+    ],
+    [
+     -77.744295,
+     39.486647
+    ],
+    [
+     -77.744829,
+     39.486754
+    ],
+    [
+     -77.745402,
+     39.486791
+    ],
+    [
+     -77.745975,
+     39.486754
+    ],
+    [
+     -77.746509,
+     39.486647
+    ],
+    [
+     -77.746968,
+     39.486475
+    ],
+    [
+     -77.747319,
+     39.486252
+    ],
+    [
+     -77.747541,
+     39.485991
+    ],
+    [
+     -77.747616,
+     39.485712
+    ],
+    [
+     -77.747541,
+     39.485433
+    ],
+    [
+     -77.747319,
+     39.485172
+    ],
+    [
+     -77.746968,
+     39.484949
+    ],
+    [
+     -77.746509,
+     39.484777
+    ],
+    [
+     -77.745975,
+     39.48467
+    ],
+    [
+     -77.745402,
+     39.484633
+    ],
+    [
+     -77.744829,
+     39.48467
+    ],
+    [
+     -77.744295,
+     39.484777
+    ],
+    [
+     -77.743836,
+     39.484949
+    ],
+    [
+     -77.743485,
+     39.485172
+    ],
+    [
+     -77.743263,
+     39.485433
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "east-woods",
+   "kind": "woods",
+   "label": "East Woods",
+   "area": [
+    [
+     -77.739693,
+     39.483014
+    ],
+    [
+     -77.739756,
+     39.483619
+    ],
+    [
+     -77.739942,
+     39.484183
+    ],
+    [
+     -77.740239,
+     39.484667
+    ],
+    [
+     -77.740625,
+     39.485039
+    ],
+    [
+     -77.741074,
+     39.485273
+    ],
+    [
+     -77.741557,
+     39.485352
+    ],
+    [
+     -77.74204,
+     39.485273
+    ],
+    [
+     -77.742489,
+     39.485039
+    ],
+    [
+     -77.742875,
+     39.484667
+    ],
+    [
+     -77.743172,
+     39.484183
+    ],
+    [
+     -77.743358,
+     39.483619
+    ],
+    [
+     -77.743421,
+     39.483014
+    ],
+    [
+     -77.743358,
+     39.482409
+    ],
+    [
+     -77.743172,
+     39.481845
+    ],
+    [
+     -77.742875,
+     39.481361
+    ],
+    [
+     -77.742489,
+     39.480989
+    ],
+    [
+     -77.74204,
+     39.480755
+    ],
+    [
+     -77.741557,
+     39.480676
+    ],
+    [
+     -77.741074,
+     39.480755
+    ],
+    [
+     -77.740625,
+     39.480989
+    ],
+    [
+     -77.740239,
+     39.481361
+    ],
+    [
+     -77.739942,
+     39.481845
+    ],
+    [
+     -77.739756,
+     39.482409
+    ]
+   ]
+  },
+  {
+   "id": "west-woods",
+   "kind": "woods",
+   "label": "West Woods",
+   "area": [
+    [
+     -77.748547,
+     39.478518
+    ],
+    [
+     -77.748639,
+     39.479798
+    ],
+    [
+     -77.748906,
+     39.480991
+    ],
+    [
+     -77.749332,
+     39.482016
+    ],
+    [
+     -77.749887,
+     39.482802
+    ],
+    [
+     -77.750533,
+     39.483296
+    ],
+    [
+     -77.751227,
+     39.483464
+    ],
+    [
+     -77.751921,
+     39.483296
+    ],
+    [
+     -77.752567,
+     39.482802
+    ],
+    [
+     -77.753122,
+     39.482016
+    ],
+    [
+     -77.753548,
+     39.480991
+    ],
+    [
+     -77.753815,
+     39.479798
+    ],
+    [
+     -77.753907,
+     39.478518
+    ],
+    [
+     -77.753815,
+     39.477238
+    ],
+    [
+     -77.753548,
+     39.476045
+    ],
+    [
+     -77.753122,
+     39.47502
+    ],
+    [
+     -77.752567,
+     39.474234
+    ],
+    [
+     -77.751921,
+     39.47374
+    ],
+    [
+     -77.751227,
+     39.473572
+    ],
+    [
+     -77.750533,
+     39.47374
+    ],
+    [
+     -77.749887,
+     39.474234
+    ],
+    [
+     -77.749332,
+     39.47502
+    ],
+    [
+     -77.748906,
+     39.476045
+    ],
+    [
+     -77.748639,
+     39.477238
+    ]
+   ]
+  },
+  {
+   "id": "north-woods",
+   "kind": "woods",
+   "label": "North Woods",
+   "area": [
+    [
+     -77.740391,
+     39.492907
+    ],
+    [
+     -77.74051,
+     39.493256
+    ],
+    [
+     -77.740859,
+     39.493581
+    ],
+    [
+     -77.741415,
+     39.493861
+    ],
+    [
+     -77.742139,
+     39.494075
+    ],
+    [
+     -77.742982,
+     39.49421
+    ],
+    [
+     -77.743887,
+     39.494256
+    ],
+    [
+     -77.744792,
+     39.49421
+    ],
+    [
+     -77.745635,
+     39.494075
+    ],
+    [
+     -77.746359,
+     39.493861
+    ],
+    [
+     -77.746915,
+     39.493581
+    ],
+    [
+     -77.747264,
+     39.493256
+    ],
+    [
+     -77.747383,
+     39.492907
+    ],
+    [
+     -77.747264,
+     39.492558
+    ],
+    [
+     -77.746915,
+     39.492233
+    ],
+    [
+     -77.746359,
+     39.491953
+    ],
+    [
+     -77.745635,
+     39.491739
+    ],
+    [
+     -77.744792,
+     39.491604
+    ],
+    [
+     -77.743887,
+     39.491558
+    ],
+    [
+     -77.742982,
+     39.491604
+    ],
+    [
+     -77.742139,
+     39.491739
+    ],
+    [
+     -77.741415,
+     39.491953
+    ],
+    [
+     -77.740859,
+     39.492233
+    ],
+    [
+     -77.74051,
+     39.492558
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "sharpsburg",
+   "kind": "town",
+   "label": "Sharpsburg",
+   "at": [
+    -77.748781,
+    39.458193
+   ]
+  },
+  {
+   "id": "dunker",
+   "kind": "building",
+   "label": "Dunker Church",
+   "at": [
+    -77.7468,
+    39.47537
+   ]
+  },
+  {
+   "id": "bridge",
+   "kind": "bridge",
+   "label": "Burnside Bridge",
+   "at": [
+    -77.731771,
+    39.450549
+   ]
+  },
+  {
+   "id": "pry",
+   "kind": "building",
+   "label": "Pry House (McClellan)",
+   "at": [
+    -77.713991,
+    39.475982
+   ]
+  },
+  {
+   "id": "ford",
+   "kind": "label",
+   "label": "Boteler's Ford",
+   "at": [
+    -77.778257,
+    39.429685
+   ]
+  },
+  {
+   "id": "snavely",
+   "kind": "label",
+   "label": "Snavely's Ford (approx.)",
+   "at": [
+    -77.735149,
+    39.431303
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "eve",
+   "title": "The armies face each other",
+   "time": "16 September, evening",
+   "narrative": "Lee has drawn his army up behind Antietam Creek on the low ridge east of Sharpsburg, with the Potomac at his back and only Boteler's Ford for retreat. Jackson holds the left around the West Woods and the turnpike, Longstreet's wing the ridge to the south, and D. H. Hill's men lie in a worn farm lane. McClellan, who has delayed a day, masses more than twice as many men east of the creek. That evening Hooker's I Corps crosses at the upper end and skirmishes with Hood near the East Woods, telling Lee where the blow will fall.",
+   "positions": {
+    "c-jackson": {
+     "at": [
+      -77.747965,
+      39.482565
+     ],
+     "facing": 0,
+     "width": 700,
+     "depth": 45,
+     "state": "ready",
+     "strength_n": 7700
+    },
+    "c-hood": {
+     "at": [
+      -77.750295,
+      39.477618
+     ],
+     "facing": 0,
+     "width": 350,
+     "depth": 40,
+     "state": "ready",
+     "strength_n": 2300
+    },
+    "c-lee-arty": {
+     "at": [
+      -77.746101,
+      39.47591
+     ],
+     "facing": 0,
+     "width": 200,
+     "depth": 25,
+     "state": "ready"
+    },
+    "c-stuart": {
+     "at": [
+      -77.755538,
+      39.481665
+     ],
+     "facing": 0,
+     "width": 180,
+     "depth": 20,
+     "state": "ready",
+     "conjectural": true
+    },
+    "c-dh-hill": {
+     "at": [
+      -77.739577,
+      39.471053
+     ],
+     "facing": 20,
+     "width": 450,
+     "depth": 25,
+     "state": "ready",
+     "strength_n": 2500
+    },
+    "c-jones": {
+     "at": [
+      -77.743305,
+      39.457384
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 40,
+     "state": "ready",
+     "strength_n": 3000,
+     "conjectural": true
+    },
+    "c-walker": {
+     "at": [
+      -77.737479,
+      39.455135
+     ],
+     "facing": 90,
+     "width": 400,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "c-toombs": {
+     "at": [
+      -77.735149,
+      39.450369
+     ],
+     "facing": 90,
+     "width": 180,
+     "depth": 20,
+     "state": "ready",
+     "strength_n": 400
+    },
+    "u-i-corps": {
+     "at": [
+      -77.743887,
+      39.493806
+     ],
+     "facing": 180,
+     "width": 700,
+     "depth": 50,
+     "state": "ready",
+     "strength_n": 8600
+    },
+    "u-arty-north": {
+     "at": [
+      -77.740975,
+      39.497403
+     ],
+     "facing": 180,
+     "width": 300,
+     "depth": 20,
+     "state": "ready"
+    },
+    "u-xii": {
+     "at": [
+      -77.729324,
+      39.499652
+     ],
+     "facing": 180,
+     "width": 500,
+     "depth": 60,
+     "state": "ready",
+     "strength_n": 7200,
+     "frame": false
+    },
+    "u-sedgwick": {
+     "at": [
+      -77.716508,
+      39.490658
+     ],
+     "facing": 270,
+     "width": 400,
+     "depth": 60,
+     "state": "ready",
+     "strength_n": 5400,
+     "frame": false
+    },
+    "u-french": {
+     "at": [
+      -77.717673,
+      39.480766
+     ],
+     "facing": 270,
+     "width": 400,
+     "depth": 60,
+     "state": "ready",
+     "strength_n": 5700,
+     "frame": false
+    },
+    "u-richardson": {
+     "at": [
+      -77.715343,
+      39.472672
+     ],
+     "facing": 270,
+     "width": 350,
+     "depth": 60,
+     "state": "ready",
+     "strength_n": 4000,
+     "frame": false
+    },
+    "u-reserve": {
+     "at": [
+      -77.715343,
+      39.467276
+     ],
+     "facing": 270,
+     "width": 600,
+     "depth": 70,
+     "state": "ready",
+     "frame": false,
+     "conjectural": true
+    },
+    "u-crook": {
+     "at": [
+      -77.725246,
+      39.453786
+     ],
+     "facing": 270,
+     "width": 250,
+     "depth": 40,
+     "state": "ready",
+     "frame": false
+    },
+    "u-sturgis": {
+     "at": [
+      -77.724664,
+      39.449739
+     ],
+     "facing": 270,
+     "width": 300,
+     "depth": 40,
+     "state": "ready",
+     "frame": false
+    },
+    "u-rodman": {
+     "at": [
+      -77.718838,
+      39.445692
+     ],
+     "facing": 270,
+     "width": 300,
+     "depth": 40,
+     "state": "ready",
+     "frame": false
+    }
+   }
+  },
+  {
+   "id": "dawn",
+   "title": "Hooker strikes down the turnpike",
+   "time": "c. 5:30",
+   "narrative": "At first light Hooker's I Corps, about 8,600 strong, moves south astride the Hagerstown Turnpike toward the plateau of the Dunker Church. Jackson's 7,700 men stand from the West Woods across the pike to the southern edge of Miller's Cornfield. Jeb Stuart's horse artillery and Stephen Lee's guns by the church open on the advancing lines while Union batteries behind the North Woods and long-range Parrott rifles across the creek answer, so the duel is already deadly before the infantry close.",
+   "positions": {
+    "c-toombs": {
+     "frame": false
+    },
+    "c-jones": {
+     "frame": false
+    },
+    "u-i-corps": {
+     "at": [
+      -77.745285,
+      39.48841
+     ],
+     "state": "engaged"
+    },
+    "c-jackson": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-i-corps",
+     "type": "advance",
+     "path": [
+      [
+       -77.743887,
+       39.493806
+      ],
+      [
+       -77.745285,
+       39.48841
+      ]
+     ]
+    },
+    {
+     "unit": "u-arty-north",
+     "type": "fire",
+     "path": [
+      [
+       -77.740975,
+       39.497403
+      ],
+      [
+       -77.745635,
+       39.484363
+      ]
+     ],
+     "label": "shell"
+    },
+    {
+     "unit": "c-lee-arty",
+     "type": "fire",
+     "path": [
+      [
+       -77.746101,
+       39.47591
+      ],
+      [
+       -77.745285,
+       39.487061
+      ]
+     ],
+     "label": "artillery"
+    },
+    {
+     "unit": "c-stuart",
+     "type": "fire",
+     "path": [
+      [
+       -77.755538,
+       39.481665
+      ],
+      [
+       -77.745285,
+       39.487061
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cornfield",
+   "title": "The Cornfield changes hands",
+   "time": "c. 6:00-7:30",
+   "narrative": "Hooker's divisions enter the corn and meet volleys at close range. Union batteries fire canister over the heads of their own men; the Louisiana Tigers charge and lose 323 of 500 men. Gibbon's Iron Brigade fights along the turnpike and breaks Starke's brigade, and Jackson's line nearly gives way. About 7:00 Hood's 2,300 men counterattack from the West Woods with help from D. H. Hill's brigades and Early, and drive the I Corps back through the field, which changes hands many times.",
+   "positions": {
+    "c-hood": {
+     "at": [
+      -77.7468,
+      39.484813
+     ],
+     "state": "engaged"
+    },
+    "u-i-corps": {
+     "at": [
+      -77.745402,
+      39.489939
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-hood",
+     "type": "attack",
+     "path": [
+      [
+       -77.750295,
+       39.477618
+      ],
+      [
+       -77.7468,
+       39.484813
+      ]
+     ]
+    },
+    {
+     "unit": "u-i-corps",
+     "type": "retreat",
+     "path": [
+      [
+       -77.745285,
+       39.48841
+      ],
+      [
+       -77.745402,
+       39.489939
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -77.745635,
+      39.485982
+     ],
+     "text": "The Cornfield: 15 changes of hands",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "xii",
+   "title": "Mansfield's XII Corps and Greene",
+   "time": "c. 7:30-9:00",
+   "narrative": "Mansfield's 7,200 men, half of them raw recruits, march into the East Woods in a dense column and are shelled; Mansfield is mortally wounded. Hooker is shot through the foot and Meade takes the I Corps. Yet George Greene's division breaks through McRae's brigade, throws Hood back into the West Woods and reaches the Dunker Church, driving Stephen Lee's guns off. Roughly 2,500 men of I Corps are casualties by now.",
+   "positions": {
+    "u-xii": {
+     "at": [
+      -77.744237,
+      39.48868
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "u-greene": {
+     "at": [
+      -77.744703,
+      39.477618
+     ],
+     "facing": 225,
+     "state": "engaged",
+     "width": 350,
+     "depth": 45
+    },
+    "c-hood": {
+     "at": [
+      -77.750878,
+      39.478518
+     ],
+     "facing": 90,
+     "state": "wavering"
+    },
+    "c-lee-arty": {
+     "at": [
+      -77.750295,
+      39.469974
+     ],
+     "state": "wavering"
+    },
+    "u-i-corps": {
+     "at": [
+      -77.745052,
+      39.491108
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-xii",
+     "type": "advance",
+     "path": [
+      [
+       -77.729324,
+       39.499652
+      ],
+      [
+       -77.744237,
+       39.48868
+      ]
+     ]
+    },
+    {
+     "unit": "u-greene",
+     "type": "charge",
+     "path": [
+      [
+       -77.741557,
+       39.483464
+      ],
+      [
+       -77.744703,
+       39.477618
+      ]
+     ]
+    },
+    {
+     "unit": "c-hood",
+     "type": "retreat",
+     "path": [
+      [
+       -77.7468,
+       39.484813
+      ],
+      [
+       -77.750878,
+       39.478518
+      ]
+     ]
+    },
+    {
+     "unit": "c-lee-arty",
+     "type": "retreat",
+     "path": [
+      [
+       -77.746101,
+       39.47591
+      ],
+      [
+       -77.750295,
+       39.469974
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "west-woods",
+   "title": "Sedgwick's division is flanked",
+   "time": "c. 9:00-9:30",
+   "narrative": "Sumner leads Sedgwick's 5,400 men across the creek and into the West Woods in three close lines, only 50 to 70 yards apart. French's division has lost touch and gone elsewhere. Confederate guns open, then Early's brigade, Walker's division and McLaws's division strike from three sides. In less than half an hour the Union lines are rolled up and driven out with over 2,200 casualties, Sedgwick among them wounded.",
+   "positions": {
+    "u-sedgwick": {
+     "at": [
+      -77.749713,
+      39.479687
+     ],
+     "state": "engaged",
+     "width": 350,
+     "depth": 130,
+     "frame": true
+    },
+    "c-walker": {
+     "at": [
+      -77.747383,
+      39.474021
+     ],
+     "facing": 315,
+     "state": "engaged",
+     "width": 350
+    },
+    "c-mclaws": {
+     "at": [
+      -77.754956,
+      39.476089
+     ],
+     "facing": 45,
+     "state": "engaged",
+     "width": 350,
+     "depth": 40,
+     "conjectural": true
+    },
+    "c-jackson": {
+     "at": [
+      -77.750295,
+      39.484363
+     ],
+     "facing": 90,
+     "width": 400
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-sedgwick",
+     "type": "advance",
+     "path": [
+      [
+       -77.716508,
+       39.490658
+      ],
+      [
+       -77.749713,
+       39.479687
+      ]
+     ]
+    },
+    {
+     "unit": "c-walker",
+     "type": "attack",
+     "path": [
+      [
+       -77.737479,
+       39.455135
+      ],
+      [
+       -77.747383,
+       39.474021
+      ]
+     ]
+    },
+    {
+     "unit": "c-mclaws",
+     "type": "attack",
+     "path": [
+      [
+       -77.766606,
+       39.471773
+      ],
+      [
+       -77.754956,
+       39.476089
+      ]
+     ]
+    },
+    {
+     "unit": "c-jackson",
+     "type": "flank",
+     "path": [
+      [
+       -77.747965,
+       39.482565
+      ],
+      [
+       -77.750295,
+       39.484363
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sunken",
+   "title": "French and Richardson meet the Sunken Road",
+   "time": "c. 9:30-12:00",
+   "narrative": "Sumner's other divisions reach the centre. D. H. Hill's 2,500 men, less than half of French's number, lie in a farm lane worn into a natural trench. French's brigades go in one after another and are cut down; the Irish Brigade loses 540. Lee sends in his last reserve, Anderson's 3,400 men, while Richardson's 4,000 arrive on French's left. Sedgwick's survivors fall back and Union batteries edge forward.",
+   "positions": {
+    "u-sedgwick": {
+     "at": [
+      -77.736314,
+      39.484363
+     ],
+     "facing": 90,
+     "state": "routed"
+    },
+    "c-mclaws": {
+     "state": "ready",
+     "at": [
+      -77.752625,
+      39.47582
+     ],
+     "facing": 0
+    },
+    "c-walker": {
+     "at": [
+      -77.749713,
+      39.476269
+     ],
+     "facing": 0,
+     "state": "ready"
+    },
+    "u-french": {
+     "at": [
+      -77.732237,
+      39.476719
+     ],
+     "facing": 225,
+     "state": "engaged",
+     "width": 500,
+     "frame": true
+    },
+    "c-dh-hill": {
+     "state": "engaged"
+    },
+    "c-anderson": {
+     "at": [
+      -77.745635,
+      39.467276
+     ],
+     "facing": 20,
+     "width": 400,
+     "depth": 35,
+     "state": "engaged",
+     "strength_n": 3400
+    },
+    "u-richardson": {
+     "at": [
+      -77.729324,
+      39.473122
+     ],
+     "facing": 215,
+     "state": "engaged",
+     "width": 420,
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-sedgwick",
+     "type": "retreat",
+     "path": [
+      [
+       -77.749713,
+       39.479687
+      ],
+      [
+       -77.736314,
+       39.484363
+      ]
+     ]
+    },
+    {
+     "unit": "u-french",
+     "type": "attack",
+     "path": [
+      [
+       -77.717673,
+       39.480766
+      ],
+      [
+       -77.732237,
+       39.476719
+      ]
+     ]
+    },
+    {
+     "unit": "c-anderson",
+     "type": "march",
+     "path": [
+      [
+       -77.760781,
+       39.465477
+      ],
+      [
+       -77.745635,
+       39.467276
+      ]
+     ]
+    },
+    {
+     "unit": "u-richardson",
+     "type": "attack",
+     "path": [
+      [
+       -77.715343,
+       39.472672
+      ],
+      [
+       -77.729324,
+       39.473122
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -77.739227,
+      39.470694
+     ],
+     "text": "Bloody Lane: c. 5,600 casualties by 1:00",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "collapse",
+   "title": "The lane is turned",
+   "time": "c. 12:00-13:00",
+   "narrative": "Caldwell's brigade pushes round the Confederate right and Barlow's two New York regiments enfilade the lane. In the confusion an order meant for one regiment is taken by the whole Alabama brigade as a retreat, and the centre dissolves toward Sharpsburg. Longstreet masses artillery and Hill's small counterattack halts Richardson, who is mortally wounded. A gap now lies open, but McClellan and Sumner hold back the fresh VI Corps and the V Corps, and the chance to cut Lee in two is lost.",
+   "positions": {
+    "c-dh-hill": {
+     "at": [
+      -77.745052,
+      39.463679
+     ],
+     "facing": 200,
+     "state": "routed"
+    },
+    "c-anderson": {
+     "at": [
+      -77.747965,
+      39.46188
+     ],
+     "facing": 200,
+     "state": "wavering"
+    },
+    "u-richardson": {
+     "at": [
+      -77.73981,
+      39.471773
+     ]
+    },
+    "u-french": {
+     "at": [
+      -77.736314,
+      39.476269
+     ]
+    },
+    "u-reserve": {
+     "at": [
+      -77.724664,
+      39.466377
+     ],
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-dh-hill",
+     "type": "retreat",
+     "path": [
+      [
+       -77.739577,
+       39.471053
+      ],
+      [
+       -77.745052,
+       39.463679
+      ]
+     ]
+    },
+    {
+     "unit": "c-anderson",
+     "type": "retreat",
+     "path": [
+      [
+       -77.745635,
+       39.467276
+      ],
+      [
+       -77.747965,
+       39.46188
+      ]
+     ]
+    },
+    {
+     "unit": "u-richardson",
+     "type": "pursuit",
+     "path": [
+      [
+       -77.729324,
+       39.473122
+      ],
+      [
+       -77.73981,
+       39.471773
+      ]
+     ]
+    },
+    {
+     "unit": "u-reserve",
+     "type": "march",
+     "path": [
+      [
+       -77.715343,
+       39.467276
+      ],
+      [
+       -77.724664,
+       39.466377
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bridge",
+   "title": "Burnside's Bridge",
+   "time": "10:00-13:00",
+   "narrative": "In the south Burnside's IX Corps, 12,500 men and 50 guns, has orders only at 10:00. Toombs holds the stone bridge on a steep west-bank bluff with about 400 men and two batteries. Crook's brigade strikes the creek too far upstream, and the 11th Connecticut loses a third of its men at the bridge. The second attempt fails at noon. Ferrero's brigade finally storms across at 12:30, while Rodman's division works down toward Snavely's Ford to turn the flank.",
+   "positions": {
+    "u-i-corps": {
+     "frame": false
+    },
+    "u-xii": {
+     "frame": false
+    },
+    "u-greene": {
+     "frame": false
+    },
+    "u-sedgwick": {
+     "frame": false
+    },
+    "u-french": {
+     "frame": false
+    },
+    "u-richardson": {
+     "frame": false
+    },
+    "u-reserve": {
+     "frame": false
+    },
+    "c-hood": {
+     "frame": false
+    },
+    "c-jackson": {
+     "frame": false
+    },
+    "c-lee-arty": {
+     "frame": false
+    },
+    "c-stuart": {
+     "frame": false
+    },
+    "c-mclaws": {
+     "frame": false
+    },
+    "c-walker": {
+     "frame": false
+    },
+    "c-dh-hill": {
+     "frame": false
+    },
+    "c-anderson": {
+     "frame": false
+    },
+    "u-crook": {
+     "at": [
+      -77.728741,
+      39.454236
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "u-sturgis": {
+     "at": [
+      -77.726994,
+      39.450189
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "c-toombs": {
+     "state": "engaged",
+     "frame": true
+    },
+    "u-rodman": {
+     "at": [
+      -77.729324,
+      39.432203
+     ],
+     "frame": true,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-crook",
+     "type": "attack",
+     "path": [
+      [
+       -77.725246,
+       39.453786
+      ],
+      [
+       -77.728741,
+       39.454236
+      ]
+     ]
+    },
+    {
+     "unit": "u-sturgis",
+     "type": "attack",
+     "path": [
+      [
+       -77.724664,
+       39.449739
+      ],
+      [
+       -77.726994,
+       39.450189
+      ]
+     ]
+    },
+    {
+     "unit": "u-rodman",
+     "type": "flank",
+     "path": [
+      [
+       -77.718838,
+       39.445692
+      ],
+      [
+       -77.729324,
+       39.432203
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crossed",
+   "title": "The bridge falls, and the pause",
+   "time": "c. 13:00-15:00",
+   "narrative": "With ammunition low and Rodman's men splashing across on his flank, Toombs withdraws about 1:00 after costing the Federals more than 500 casualties for under 160 of his own. Burnside then loses two hours because the ammunition has not been brought forward and the bridge is a bottleneck. Lee uses the time to mass guns and to wait for A. P. Hill's Light Division, which has marched 17 miles from Harpers Ferry and reaches Boteler's Ford about 2:00.",
+   "positions": {
+    "c-toombs": {
+     "at": [
+      -77.738062,
+      39.450639
+     ],
+     "state": "wavering",
+     "width": 150
+    },
+    "u-sturgis": {
+     "at": [
+      -77.733402,
+      39.450189
+     ],
+     "state": "ready"
+    },
+    "u-crook": {
+     "at": [
+      -77.735149,
+      39.452437
+     ],
+     "state": "ready"
+    },
+    "u-rodman": {
+     "at": [
+      -77.733984,
+      39.442545
+     ]
+    },
+    "c-aphill": {
+     "at": [
+      -77.777092,
+      39.430404
+     ],
+     "facing": 45,
+     "state": "ready",
+     "width": 300,
+     "depth": 40,
+     "strength_n": 3000,
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-toombs",
+     "type": "retreat",
+     "path": [
+      [
+       -77.735149,
+       39.450369
+      ],
+      [
+       -77.738062,
+       39.450639
+      ]
+     ]
+    },
+    {
+     "unit": "u-sturgis",
+     "type": "advance",
+     "path": [
+      [
+       -77.726994,
+       39.450189
+      ],
+      [
+       -77.733402,
+       39.450189
+      ]
+     ]
+    },
+    {
+     "unit": "u-crook",
+     "type": "advance",
+     "path": [
+      [
+       -77.728741,
+       39.454236
+      ],
+      [
+       -77.735149,
+       39.452437
+      ]
+     ]
+    },
+    {
+     "unit": "u-rodman",
+     "type": "advance",
+     "path": [
+      [
+       -77.729324,
+       39.432203
+      ],
+      [
+       -77.733984,
+       39.442545
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hill",
+   "title": "A. P. Hill's counterattack",
+   "time": "c. 15:00-17:00",
+   "narrative": "At 3:00 Burnside advances with over 8,000 men toward Sharpsburg. Jones's thin division is thrown back past Cemetery Hill to within 200 yards of the town, and the streets fill with fugitives. At 3:30 Hill's division arrives, and Gregg's brigade hits Rodman's exposed left in the cornfield of the Otto farm. The 16th Connecticut, three weeks in service, breaks. The IX Corps retires to the west bank of the creek and stays there.",
+   "positions": {
+    "c-jones": {
+     "at": [
+      -77.7468,
+      39.459632
+     ],
+     "state": "wavering",
+     "width": 400,
+     "frame": true
+    },
+    "u-crook": {
+     "at": [
+      -77.740975,
+      39.456035
+     ],
+     "facing": 290,
+     "state": "engaged"
+    },
+    "u-rodman": {
+     "at": [
+      -77.743305,
+      39.450639
+     ],
+     "facing": 315,
+     "state": "engaged"
+    },
+    "c-aphill": {
+     "at": [
+      -77.749713,
+      39.447041
+     ],
+     "facing": 60,
+     "state": "engaged",
+     "width": 550
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-jones",
+     "type": "retreat",
+     "path": [
+      [
+       -77.743305,
+       39.457384
+      ],
+      [
+       -77.7468,
+       39.459632
+      ]
+     ]
+    },
+    {
+     "unit": "u-crook",
+     "type": "advance",
+     "path": [
+      [
+       -77.735149,
+       39.452437
+      ],
+      [
+       -77.740975,
+       39.456035
+      ]
+     ]
+    },
+    {
+     "unit": "u-rodman",
+     "type": "advance",
+     "path": [
+      [
+       -77.733984,
+       39.442545
+      ],
+      [
+       -77.743305,
+       39.450639
+      ]
+     ]
+    },
+    {
+     "unit": "c-aphill",
+     "type": "attack",
+     "path": [
+      [
+       -77.777092,
+       39.430404
+      ],
+      [
+       -77.749713,
+       39.447041
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -77.747965,
+      39.445692
+     ],
+     "text": "Hill arrives c. 3:30 pm",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "title": "The bloodiest day",
+   "time": "17-19 September",
+   "narrative": "The day ends with about 12,400 Union and 10,300 Confederate casualties; it remains the bloodiest single day of American arms. Burnside's men spend the evening guarding the bridge they paid for. McClellan, believing Lee stronger than he was, does not renew the attack on the 18th, and that night Lee withdraws across Boteler's Ford into Virginia. The Union claims the field, and Lincoln uses the result as a platform for the Emancipation Proclamation.",
+   "positions": {
+    "u-rodman": {
+     "at": [
+      -77.731071,
+      39.444343
+     ],
+     "facing": 270,
+     "state": "wavering"
+    },
+    "u-crook": {
+     "at": [
+      -77.734567,
+      39.451538
+     ],
+     "facing": 270,
+     "state": "ready"
+    },
+    "c-aphill": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-rodman",
+     "type": "retreat",
+     "path": [
+      [
+       -77.743305,
+       39.450639
+      ],
+      [
+       -77.731071,
+       39.444343
+      ]
+     ]
+    },
+    {
+     "side": "c",
+     "type": "retreat",
+     "path": [
+      [
+       -77.750295,
+       39.460981
+      ],
+      [
+       -77.766606,
+       39.442994
+      ],
+      [
+       -77.777675,
+       39.430404
+      ]
+     ],
+     "label": "Lee withdraws, night of 18th"
+    }
+   ]
+  }
+ ]
+}

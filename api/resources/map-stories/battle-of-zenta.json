@@ -1,0 +1,1230 @@
+{
+ "schema": 3,
+ "slug": "battle-of-zenta",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Zenta",
+  "wikidata": "Q517486"
+ },
+ "title": "Battle of Zenta",
+ "date_label": "11 September 1697",
+ "year": 1697,
+ "intro": "On 11 September 1697 an Imperial army under Prince Eugene of Savoy caught the Ottoman army of Sultan Mustafa II as it was\n        crossing the Tisza near Zenta, in Hungary and now Senta in Serbia. The sultan had marched north from Belgrade to retake Hungary and was\n        shifting across the river by a single bridge. Eugene, outnumbered by the Ottomans on most counts but well supplied with guns, made a ten-hour\n        forced march round through the marshes to strike the entrenched camp from behind two hours before sunset. The fight lasted into\n        the night: the bridge collapsed, the grand vizier died, and the sultan fled.",
+ "outcome": "A crushing Holy League victory. The Ottoman army was scattered and its treasury, guns and state seal captured; the Imperials\n        lost 429 killed and 1,598 wounded. The defeat led to the Treaty of Karlowitz in 1699.",
+ "uncertainty": "The sources give the date, the sequence and the losses, but the exact placing of units on the field is reconstructed.\n        The Tisza line, the bridge and the camp trench are hand-drawn from the narrative and the battle's coordinates, because no river\n        geometry was found for that stretch. The side from which Eugene approached, the width of each formation and the positions of the Ottoman\n        guns and cavalry on the east bank are conjectural. Casualty figures vary widely: modern estimates of Ottoman losses reach\n        30,000, while some Ottoman chronicles give 7,000 to 8,000.",
+ "sources": [
+  {
+   "title": "Battle of Zenta - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Zenta",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "i",
+   "name": "Holy League (Habsburg army)",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Habsburg monarchy",
+    "wikidata": "Q153136"
+   },
+   "commanders": [
+    {
+     "name": "Prince Eugene of Savoy",
+     "wikidata": "Q152428",
+     "role": "Commander-in-chief"
+    },
+    {
+     "name": "Guido Starhemberg",
+     "wikidata": "Q695284",
+     "role": "Left wing"
+    },
+    {
+     "name": "Sigbert Heister",
+     "wikidata": "Q113226",
+     "role": "Right wing"
+    },
+    {
+     "name": "Charles Thomas of Vaudemont",
+     "wikidata": "Q473543",
+     "role": "Centre"
+    },
+    {
+     "name": "Jovan Popovic Tekelija",
+     "wikidata": "Q16082543",
+     "role": "Serbian Militia"
+    }
+   ],
+   "strength": "c. 50,000 (34,000 foot, 16,000 horse, 60 guns)",
+   "losses": "429 killed, 1,598 wounded"
+  },
+  {
+   "id": "o",
+   "name": "Ottoman Empire",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ottoman Empire",
+    "wikidata": "Q12560"
+   },
+   "commanders": [
+    {
+     "name": "Mustafa II",
+     "wikidata": "Q199659",
+     "role": "Sultan"
+    },
+    {
+     "name": "Elmas Mehmed Pasha",
+     "wikidata": "Q3820141",
+     "role": "Grand vizier, killed"
+    },
+    {
+     "name": "Imre Thokoly",
+     "wikidata": "Q357151",
+     "role": "Kuruc cavalry"
+    }
+   ],
+   "strength": "50,000-100,000, about 200 guns",
+   "losses": "7,000-30,000 by differing estimates"
+  }
+ ],
+ "units": [
+  {
+   "id": "i-army",
+   "side": "i",
+   "kind": "army",
+   "label": "Imperial army",
+   "strength": "c. 50,000"
+  },
+  {
+   "id": "i-eugene",
+   "side": "i",
+   "kind": "commander",
+   "label": "Prince Eugene"
+  },
+  {
+   "id": "i-left",
+   "side": "i",
+   "kind": "cavalry",
+   "label": "Left: Starhemberg",
+   "strength": "cavalry and dragoons"
+  },
+  {
+   "id": "i-centre",
+   "side": "i",
+   "kind": "infantry",
+   "label": "Centre: Vaudemont",
+   "strength": "infantry"
+  },
+  {
+   "id": "i-right",
+   "side": "i",
+   "kind": "cavalry",
+   "label": "Right: Heister",
+   "strength": "cavalry"
+  },
+  {
+   "id": "i-guns",
+   "side": "i",
+   "kind": "artillery",
+   "label": "Imperial guns",
+   "strength": "60 guns"
+  },
+  {
+   "id": "i-serbs",
+   "side": "i",
+   "kind": "light_cavalry",
+   "label": "Serbian Militia",
+   "strength": "c. 10,000 in all"
+  },
+  {
+   "id": "o-army",
+   "side": "o",
+   "kind": "army",
+   "label": "Ottoman army",
+   "strength": "50,000-100,000"
+  },
+  {
+   "id": "o-trench",
+   "side": "o",
+   "kind": "infantry",
+   "label": "Infantry in the camp"
+  },
+  {
+   "id": "o-vizier",
+   "side": "o",
+   "kind": "commander",
+   "label": "Grand vizier"
+  },
+  {
+   "id": "o-guns",
+   "side": "o",
+   "kind": "artillery",
+   "label": "Ottoman guns",
+   "strength": "87 lost"
+  },
+  {
+   "id": "o-cav",
+   "side": "o",
+   "kind": "cavalry",
+   "label": "Kuruc and horse"
+  },
+  {
+   "id": "o-sultan",
+   "side": "o",
+   "kind": "commander",
+   "label": "Sultan Mustafa II"
+  },
+  {
+   "id": "o-bridge",
+   "side": "o",
+   "kind": "baggage",
+   "label": "Bridge, crowded"
+  },
+  {
+   "id": "o-baggage",
+   "side": "o",
+   "kind": "baggage",
+   "label": "Baggage and treasure"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "tisza",
+   "kind": "river",
+   "label": "Tisza",
+   "line": [
+    [
+     20.10524,
+     45.89902
+    ],
+    [
+     20.104723,
+     45.909812
+    ],
+    [
+     20.104077,
+     45.919705
+    ],
+    [
+     20.103818,
+     45.927799
+    ],
+    [
+     20.104077,
+     45.934094
+    ],
+    [
+     20.104723,
+     45.943087
+    ],
+    [
+     20.105757,
+     45.95298
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "trench",
+   "kind": "wall",
+   "label": "Ottoman trench line",
+   "line": [
+    [
+     20.091794,
+     45.917906
+    ],
+    [
+     20.092441,
+     45.923302
+    ],
+    [
+     20.09257,
+     45.929597
+    ],
+    [
+     20.093475,
+     45.934094
+    ],
+    [
+     20.099939,
+     45.935443
+    ],
+    [
+     20.10343,
+     45.934993
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "marsh",
+   "kind": "marsh",
+   "label": "Marshes",
+   "area": [
+    [
+     20.064385,
+     45.931396
+    ],
+    [
+     20.072142,
+     45.93859
+    ],
+    [
+     20.082485,
+     45.941288
+    ],
+    [
+     20.087657,
+     45.93859
+    ],
+    [
+     20.082485,
+     45.933195
+    ],
+    [
+     20.073435,
+     45.927799
+    ],
+    [
+     20.066971,
+     45.926
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "approach",
+   "kind": "road",
+   "label": "Approach road",
+   "line": [
+    [
+     20.059213,
+     45.900819
+    ],
+    [
+     20.072142,
+     45.908913
+    ],
+    [
+     20.086364,
+     45.915208
+    ],
+    [
+     20.092182,
+     45.920604
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "senta",
+   "kind": "village",
+   "label": "Zenta (Senta)",
+   "at": [
+    20.090631,
+    45.931126
+   ]
+  },
+  {
+   "id": "bridge",
+   "kind": "bridge",
+   "label": "Tisza bridge",
+   "at": [
+    20.103947,
+    45.930497
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "march-north",
+   "title": "The sultan marches up the Tisza",
+   "time": "Early September 1697",
+   "narrative": "After crossing the Danube and razing the empty castle of Titel, Mustafa II led his host north along the right bank of the Tisza, the last big river barrier before Transylvania. He ignored the advice to strike at Habsburg Petrovaradin instead. By the morning of 11 September the vanguard stood at the village of Zenta, where a bridge was to carry the army over to the far bank.",
+   "positions": {
+    "o-army": {
+     "at": [
+      20.094121,
+      45.91251
+     ],
+     "facing": 0,
+     "label": "Ottoman army"
+    },
+    "i-army": {
+     "at": [
+      20.052749,
+      45.891826
+     ],
+     "facing": 45,
+     "label": "Imperial army",
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "i-army",
+     "type": "march",
+     "path": [
+      [
+       20.043698,
+       45.885531
+      ],
+      [
+       20.052749,
+       45.891826
+      ]
+     ]
+    },
+    {
+     "unit": "o-army",
+     "type": "march",
+     "path": [
+      [
+       20.099293,
+       45.897222
+      ],
+      [
+       20.094121,
+       45.91251
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.090243,
+      45.908913
+     ],
+     "text": "Ottoman column reaches Zenta",
+     "kind": "label"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "eugene-follows",
+   "title": "Eugene shadows the Ottomans",
+   "time": "Morning to afternoon, 11 September",
+   "narrative": "Prince Eugene, named commander-in-chief in July, had gathered about fifty thousand men at Petrovaradin and then marched them south, crossed the Tisza and moved upriver on the opposite side to the sultan. The Ottomans had no idea where he was. Serbian militia under Jovan Popovic Tekelija watched them and reported that the crossing had begun; a captured pasha confirmed it.",
+   "positions": {
+    "i-serbs": {
+     "at": [
+      20.061799,
+      45.909812
+     ],
+     "facing": 60,
+     "width": 500,
+     "depth": 60,
+     "shape": "block",
+     "state": "ready"
+    },
+    "i-army": {
+     "at": [
+      20.059213,
+      45.896322
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "i-army",
+     "type": "march",
+     "path": [
+      [
+       20.052749,
+       45.891826
+      ],
+      [
+       20.059213,
+       45.896322
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.061799,
+      45.91251
+     ],
+     "text": "Serb horse scout the crossing",
+     "kind": "label",
+     "conjectural": true
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "decision",
+   "title": "A courier, and Eugene's choice",
+   "time": "Afternoon",
+   "narrative": "A courier from Vienna brought the emperor's order to act with extreme caution and avoid a general battle. Eugene knew that if he waited, the Ottomans would be across the river by nightfall and out of reach. He chose to attack. Tekelija led the army over swamp and bog to the rear of the Ottoman camp, after a forced march of about ten hours.",
+   "positions": {
+    "i-eugene": {
+     "at": [
+      20.059213,
+      45.911611
+     ],
+     "facing": 70,
+     "conjectural": true
+    },
+    "i-army": {
+     "at": [
+      20.066971,
+      45.923302
+     ],
+     "facing": 80,
+     "conjectural": true
+    },
+    "i-serbs": {
+     "at": [
+      20.069556,
+      45.928698
+     ],
+     "facing": 80,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "i-army",
+     "type": "march",
+     "path": [
+      [
+       20.059213,
+       45.896322
+      ],
+      [
+       20.066971,
+       45.923302
+      ]
+     ]
+    },
+    {
+     "unit": "i-serbs",
+     "type": "march",
+     "path": [
+      [
+       20.061799,
+       45.909812
+      ],
+      [
+       20.069556,
+       45.928698
+      ]
+     ]
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "camp-on-the-bank",
+   "title": "The Ottomans split by the river",
+   "time": "About two hours before sunset",
+   "narrative": "The sultan, his baggage and the heavy guns had already gone over to the eastern bank. Most of the infantry, with the grand vizier Elmas Mehmed Pasha, was still on the western side, sheltering behind a ditch and trench line around the camp, with the crowded bridge at their backs. Imre Thokoly's Kuruc cavalry and other horse stayed near the sultan. The arrival of the Imperial army on their rear, far sooner than anyone expected, stunned the camp.",
+   "positions": {
+    "i-army": {
+     "state": "hidden"
+    },
+    "o-trench": {
+     "at": [
+      20.094768,
+      45.926
+     ],
+     "facing": 270,
+     "width": 1500,
+     "depth": 90,
+     "shape": "block",
+     "state": "ready",
+     "conjectural": true
+    },
+    "o-vizier": {
+     "with": "o-trench"
+    },
+    "o-guns": {
+     "at": [
+      20.109636,
+      45.923302
+     ],
+     "facing": 270,
+     "width": 400,
+     "depth": 40,
+     "shape": "line",
+     "state": "ready",
+     "conjectural": true
+    },
+    "o-cav": {
+     "at": [
+      20.112222,
+      45.931396
+     ],
+     "facing": 270,
+     "width": 700,
+     "depth": 100,
+     "shape": "block",
+     "state": "ready",
+     "conjectural": true
+    },
+    "o-sultan": {
+     "at": [
+      20.117393,
+      45.926899
+     ],
+     "facing": 270,
+     "conjectural": true
+    },
+    "o-bridge": {
+     "at": [
+      20.103947,
+      45.930497
+     ],
+     "facing": 90,
+     "width": 140,
+     "depth": 30,
+     "shape": "block",
+     "state": "ready",
+     "conjectural": true
+    },
+    "o-army": {
+     "at": [
+      20.094768,
+      45.926
+     ],
+     "frame": false,
+     "state": "hidden"
+    },
+    "i-left": {
+     "at": [
+      20.068263,
+      45.935893
+     ],
+     "facing": 90,
+     "width": 900,
+     "depth": 90,
+     "shape": "block",
+     "state": "ready",
+     "conjectural": true
+    },
+    "i-centre": {
+     "at": [
+      20.066971,
+      45.926
+     ],
+     "facing": 90,
+     "width": 1300,
+     "depth": 120,
+     "shape": "block",
+     "state": "ready",
+     "conjectural": true
+    },
+    "i-right": {
+     "at": [
+      20.068263,
+      45.916107
+     ],
+     "facing": 90,
+     "width": 900,
+     "depth": 90,
+     "shape": "block",
+     "state": "ready",
+     "conjectural": true
+    },
+    "i-guns": {
+     "at": [
+      20.069556,
+      45.926899
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 40,
+     "shape": "line",
+     "state": "ready",
+     "conjectural": true
+    },
+    "i-serbs": {
+     "at": [
+      20.065678,
+      45.942188
+     ],
+     "facing": 90,
+     "width": 450,
+     "depth": 50
+    },
+    "i-eugene": {
+     "with": "i-centre"
+    }
+   },
+   "moves": [
+    {
+     "unit": "i-serbs",
+     "type": "march",
+     "path": [
+      [
+       20.069556,
+       45.928698
+      ],
+      [
+       20.065678,
+       45.942188
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.066971,
+      45.939939
+     ],
+     "text": "Marsh crossed in the final approach",
+     "kind": "label",
+     "conjectural": true
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "crescent",
+   "title": "The crescent forms",
+   "time": "Late afternoon",
+   "narrative": "With cavalry on both flanks and the infantry between them, the Imperial army shook out into a crescent and came on against the Ottoman defences from behind. Charles Thomas of Vaudemont led the attack on the front of the camp, Guido Starhemberg commanded the left wing, and Sigbert Heister the right. The Ottoman infantry, caught half over a river with their back to it, had no time to form any other front.",
+   "positions": {
+    "i-left": {
+     "at": [
+      20.078607,
+      45.935893
+     ],
+     "facing": 100
+    },
+    "i-centre": {
+     "at": [
+      20.078607,
+      45.926
+     ]
+    },
+    "i-right": {
+     "at": [
+      20.078607,
+      45.916107
+     ],
+     "facing": 80
+    },
+    "i-guns": {
+     "at": [
+      20.079899,
+      45.927799
+     ]
+    },
+    "i-serbs": {
+     "at": [
+      20.076021,
+      45.941288
+     ],
+     "facing": 100
+    },
+    "o-trench": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "i-left",
+     "type": "advance",
+     "path": [
+      [
+       20.068263,
+       45.935893
+      ],
+      [
+       20.078607,
+       45.935893
+      ]
+     ]
+    },
+    {
+     "unit": "i-centre",
+     "type": "advance",
+     "path": [
+      [
+       20.066971,
+       45.926
+      ],
+      [
+       20.078607,
+       45.926
+      ]
+     ]
+    },
+    {
+     "unit": "i-right",
+     "type": "advance",
+     "path": [
+      [
+       20.068263,
+       45.916107
+      ],
+      [
+       20.078607,
+       45.916107
+      ]
+     ]
+    },
+    {
+     "unit": "i-guns",
+     "type": "advance",
+     "path": [
+      [
+       20.069556,
+       45.926899
+      ],
+      [
+       20.079899,
+       45.927799
+      ]
+     ]
+    },
+    {
+     "unit": "i-serbs",
+     "type": "advance",
+     "path": [
+      [
+       20.065678,
+       45.942188
+      ],
+      [
+       20.076021,
+       45.941288
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.086364,
+      45.926899
+     ],
+     "text": "Ottoman camp wakes to the attack",
+     "kind": "event"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "assault",
+   "title": "Vaudemont storms the trenches",
+   "time": "Early evening",
+   "narrative": "The Imperial centre closed with the camp and fought through the ditch in hand-to-hand combat. Eugene's guns, which were better served than those of the Ottomans, tore into the defenders at close range. The trench line was broken in front of the centre. The Ottomans had never expected to fight in the open with the river at their back.",
+   "positions": {
+    "i-centre": {
+     "at": [
+      20.093372,
+      45.926
+     ],
+     "state": "engaged"
+    },
+    "i-guns": {
+     "at": [
+      20.087657,
+      45.927799
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "i-centre",
+     "type": "attack",
+     "path": [
+      [
+       20.078607,
+       45.926
+      ],
+      [
+       20.093372,
+       45.926
+      ]
+     ]
+    },
+    {
+     "unit": "i-guns",
+     "type": "fire",
+     "path": [
+      [
+       20.079899,
+       45.927799
+      ],
+      [
+       20.087657,
+       45.927799
+      ]
+     ]
+    },
+    {
+     "unit": "i-guns",
+     "type": "fire",
+     "path": [
+      [
+       20.087657,
+       45.927799
+      ],
+      [
+       20.094768,
+       45.926
+      ]
+     ],
+     "label": "close-range fire"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.09257,
+      45.92645
+     ],
+     "text": "Ditch and trench broken",
+     "kind": "clash"
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "starhemberg",
+   "title": "Starhemberg reaches the bridge",
+   "time": "Dusk",
+   "narrative": "On the left wing Starhemberg's dragoons dismounted at the moat and, with the cavalry pushing on around the camp's flank, got between the Ottoman left and the bridge. The garrison was pressed back onto the river with the only way across blocked, and the wing on the right pushed along the southern side of the camp.",
+   "positions": {
+    "i-left": {
+     "at": [
+      20.094768,
+      45.935443
+     ],
+     "facing": 110,
+     "state": "engaged"
+    },
+    "i-right": {
+     "at": [
+      20.094121,
+      45.917906
+     ],
+     "facing": 70,
+     "state": "engaged"
+    },
+    "o-trench": {
+     "at": [
+      20.096449,
+      45.926
+     ],
+     "width": 1300,
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "i-left",
+     "type": "flank",
+     "path": [
+      [
+       20.078607,
+       45.935893
+      ],
+      [
+       20.094768,
+       45.935443
+      ]
+     ]
+    },
+    {
+     "unit": "i-right",
+     "type": "flank",
+     "path": [
+      [
+       20.078607,
+       45.916107
+      ],
+      [
+       20.094121,
+       45.917906
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.099939,
+      45.933195
+     ],
+     "text": "Dragoons dismount and cut off the bridge",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "bridge",
+   "title": "Panic on the bridge",
+   "time": "Dusk",
+   "narrative": "Behind the broken trenches the Ottoman troops fled in confusion toward the single bridge. It was overcrowded and under fire from the Imperial guns, and it collapsed. Thousands of men fell into the Tisza and drowned, and the artillery kept firing into those trying to escape along the bank. Mutinous janissaries killed the grand vizier on the field.",
+   "positions": {
+    "o-trench": {
+     "at": [
+      20.101879,
+      45.930047
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 200,
+     "state": "routed"
+    },
+    "o-bridge": {
+     "state": "destroyed"
+    },
+    "o-vizier": {
+     "state": "killed"
+    },
+    "i-centre": {
+     "at": [
+      20.096061,
+      45.926899
+     ]
+    },
+    "i-left": {
+     "at": [
+      20.101232,
+      45.933195
+     ],
+     "facing": 100
+    },
+    "i-right": {
+     "at": [
+      20.099939,
+      45.919705
+     ],
+     "facing": 80
+    }
+   },
+   "moves": [
+    {
+     "unit": "o-trench",
+     "type": "rout",
+     "path": [
+      [
+       20.096449,
+       45.926
+      ],
+      [
+       20.101879,
+       45.930047
+      ]
+     ]
+    },
+    {
+     "unit": "i-centre",
+     "type": "pursuit",
+     "path": [
+      [
+       20.093372,
+       45.926
+      ],
+      [
+       20.096061,
+       45.926899
+      ]
+     ]
+    },
+    {
+     "unit": "i-left",
+     "type": "attack",
+     "path": [
+      [
+       20.094768,
+       45.935443
+      ],
+      [
+       20.101232,
+       45.933195
+      ]
+     ]
+    },
+    {
+     "unit": "i-right",
+     "type": "attack",
+     "path": [
+      [
+       20.094121,
+       45.917906
+      ],
+      [
+       20.099939,
+       45.919705
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.104077,
+      45.930676
+     ],
+     "text": "Bridge collapses under the press",
+     "kind": "death"
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "sultan-flees",
+   "title": "The sultan rides away",
+   "time": "Night",
+   "narrative": "From the eastern bank, Mustafa II watched his army die. After ordering the rest of the troops to hold the bridge he gave up the field and rode for Temesvar with a small cavalry escort and the Sheikh-ul-Islam Feyzullah Efendi, taking only what the horses could carry. The Ottoman army broke up. Some modern estimates put the dead, wounded and drowned as high as 30,000, while some Ottoman chronicles speak of 7,000 to 8,000.",
+   "positions": {
+    "o-sultan": {
+     "at": [
+      20.131615,
+      45.947584
+     ],
+     "facing": 45
+    },
+    "o-cav": {
+     "at": [
+      20.127737,
+      45.943986
+     ],
+     "facing": 45,
+     "state": "wavering"
+    },
+    "o-guns": {
+     "state": "captured",
+     "by": "i"
+    },
+    "i-left": {
+     "at": [
+      20.103818,
+      45.934094
+     ],
+     "state": "ready"
+    },
+    "i-centre": {
+     "state": "ready"
+    },
+    "i-right": {
+     "at": [
+      20.101879,
+      45.921503
+     ],
+     "state": "ready"
+    },
+    "o-trench": {
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "o-sultan",
+     "type": "retreat",
+     "path": [
+      [
+       20.117393,
+       45.926899
+      ],
+      [
+       20.131615,
+       45.947584
+      ]
+     ]
+    },
+    {
+     "unit": "o-cav",
+     "type": "retreat",
+     "path": [
+      [
+       20.112222,
+       45.931396
+      ],
+      [
+       20.127737,
+       45.943986
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.121272,
+      45.93859
+     ],
+     "text": "Escape toward Temesvar",
+     "kind": "event"
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "spoils",
+   "title": "The camp and the seal",
+   "time": "12 September and after",
+   "narrative": "Crossing to the far bank, the Imperial troops found that the sultan had abandoned 87 cannon, some 9,000 baggage carts, 6,000 camels and 15,000 oxen. They also took the treasury chest, said to hold three million piastres, and the state seal of the sultan, the first time an enemy had ever seized it. The Holy League reported only 429 killed and 1,598 wounded. Eugene brought the trophies to the emperor in person.",
+   "positions": {
+    "o-baggage": {
+     "at": [
+      20.114808,
+      45.926899
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 80,
+     "shape": "block",
+     "state": "captured",
+     "by": "i",
+     "conjectural": true
+    },
+    "i-centre": {
+     "at": [
+      20.110929,
+      45.927349
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "i-centre",
+     "type": "advance",
+     "path": [
+      [
+       20.096061,
+       45.926899
+      ],
+      [
+       20.110929,
+       45.927349
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.114808,
+      45.929148
+     ],
+     "text": "Treasury and state seal captured",
+     "kind": "capture"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "aftermath",
+   "title": "Karlowitz and the road to peace",
+   "time": "October 1697 - January 1699",
+   "narrative": "Eugene used his freedom of action to raid Ottoman Bosnia: on 22 October Sarajevo was taken after its people killed the messengers sent to ask for surrender, then looted and burned. The defeat was one of the worst the Ottomans suffered and it pushed both sides to negotiate at Sremski Karlovci. By the Treaty of Karlowitz, signed on 26 January 1699, the Habsburgs gained Hungary except the Banat of Temesvar, with Transylvania, Croatia and most of Slavonia. The Sava became the Ottoman northern limit.",
+   "light": "day"
+  }
+ ]
+}

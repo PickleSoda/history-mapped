@@ -1,0 +1,1221 @@
+{
+ "schema": 3,
+ "slug": "battle-of-actium",
+ "kind": "naval_battle",
+ "entity": {
+  "name": "Battle of Actium",
+  "wikidata": "Q160387"
+ },
+ "title": "Battle of Actium",
+ "date_label": "2 September 31 BC",
+ "year": -31,
+ "intro": "On 2 September 31 BC the fleet of Mark Antony and Cleopatra came out of the narrow mouth of the Gulf of Ambracia on the Ionian coast of Greece and fought the navy of Octavian under his admiral Marcus Agrippa. The two sides were the last great rivals of the Roman civil wars. Antony's heavy galleys, towers full of marines and archers, were poorly rowed after months of fever and desertion, while Octavian's lighter, better-trained ships could dart in and out. The fight went on through the afternoon without a clear result until Cleopatra's squadron sailed for the open sea and Antony followed, leaving his fleet and army to be taken. It decided the war and cleared Octavian's road to sole power at Rome.",
+ "outcome": "Octavian won: Antony's fleet was destroyed or captured, his army surrendered, and Octavian became master of Rome.",
+ "uncertainty": "Ancient sources give no coordinates, so the lines, distances and camp positions are reconstructions (marked conjectural). Fleet sizes vary widely (Antony 140 to 500 ships, Octavian 260 to 400). Scholars disagree whether Antony meant to break out with the treasure or to win, whether Cleopatra's departure was planned, and how the escape route lay; J. M. Carter proposes a horseshoe near the shore with a deliberate gap, which this story does not follow.",
+ "sources": [
+  {
+   "title": "Battle of Actium - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Actium",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "Antony and Cleopatra",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ptolemaic Kingdom",
+    "wikidata": "Q2320005"
+   },
+   "commanders": [
+    {
+     "name": "Mark Antony",
+     "wikidata": "Q51673",
+     "role": "Triumvir, commander of the right wing"
+    },
+    {
+     "name": "Gaius Sosius",
+     "wikidata": "Q705416",
+     "role": "Left wing"
+    },
+    {
+     "name": "Lucius Gellius Poplicola",
+     "wikidata": "Q1283545",
+     "role": "Right wing"
+    },
+    {
+     "name": "Cleopatra",
+     "wikidata": "Q635",
+     "role": "Queen of Egypt, rear squadron"
+    }
+   ],
+   "strength": "c. 140 to 500 ships; 20,000 to 70,000 troops aboard",
+   "losses": "Over 5,000 killed; 250 ships sunk or captured"
+  },
+  {
+   "id": "o",
+   "name": "Octavian",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Octavian's forces"
+   },
+   "commanders": [
+    {
+     "name": "Marcus Vipsanius Agrippa",
+     "wikidata": "Q48174",
+     "role": "Admiral, left wing"
+    },
+    {
+     "name": "Lucius Arruntius",
+     "wikidata": "Q727792",
+     "role": "Centre"
+    },
+    {
+     "name": "Marcus Lurius",
+     "wikidata": "Q1558039",
+     "role": "Right wing"
+    },
+    {
+     "name": "Octavian",
+     "wikidata": "Q1405",
+     "role": "Triumvir"
+    }
+   ],
+   "strength": "c. 260 to 400 ships; 16,000 infantry aboard",
+   "losses": "About 2,500 killed"
+  }
+ ],
+ "units": [
+  {
+   "id": "a-fleet",
+   "side": "a",
+   "kind": "fleet",
+   "label": "Antony's fleet in the gulf"
+  },
+  {
+   "id": "a-right",
+   "side": "a",
+   "kind": "warship",
+   "label": "Right wing: Antony, Poplicola"
+  },
+  {
+   "id": "a-centre",
+   "side": "a",
+   "kind": "warship",
+   "label": "Centre: Octavius, Insteius"
+  },
+  {
+   "id": "a-left",
+   "side": "a",
+   "kind": "warship",
+   "label": "Left wing: Sosius"
+  },
+  {
+   "id": "a-cleo",
+   "side": "a",
+   "kind": "fleet",
+   "label": "Cleopatra's squadron"
+  },
+  {
+   "id": "a-antony",
+   "side": "a",
+   "kind": "commander",
+   "label": "Mark Antony"
+  },
+  {
+   "id": "a-camp",
+   "side": "a",
+   "kind": "camp",
+   "label": "Antony's camp"
+  },
+  {
+   "id": "a-army",
+   "side": "a",
+   "kind": "army",
+   "label": "Antony's land army (Canidius)"
+  },
+  {
+   "id": "o-fleet",
+   "side": "o",
+   "kind": "fleet",
+   "label": "Octavian's fleet"
+  },
+  {
+   "id": "o-left",
+   "side": "o",
+   "kind": "warship",
+   "label": "Left wing: Agrippa"
+  },
+  {
+   "id": "o-centre",
+   "side": "o",
+   "kind": "warship",
+   "label": "Centre: Arruntius"
+  },
+  {
+   "id": "o-right",
+   "side": "o",
+   "kind": "warship",
+   "label": "Right wing: Lurius"
+  },
+  {
+   "id": "o-agrippa",
+   "side": "o",
+   "kind": "commander",
+   "label": "Agrippa"
+  },
+  {
+   "id": "o-army",
+   "side": "o",
+   "kind": "army",
+   "label": "Octavian's army (Statilius Taurus)"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "actium",
+   "kind": "site",
+   "label": "Actium",
+   "at": [
+    20.76108,
+    38.94548
+   ]
+  },
+  {
+   "id": "preveza",
+   "kind": "town",
+   "label": "Preveza",
+   "at": [
+    20.75162,
+    38.95717
+   ]
+  },
+  {
+   "id": "punta",
+   "kind": "label",
+   "label": "Punta (north shore of the mouth)",
+   "at": [
+    20.768,
+    38.953
+   ]
+  },
+  {
+   "id": "lefkada",
+   "kind": "label",
+   "label": "Lefkada island, south",
+   "at": [
+    20.7097,
+    38.8353
+   ]
+  },
+  {
+   "id": "nikopolis",
+   "kind": "site",
+   "label": "Site of Nikopolis (founded after the war)",
+   "at": [
+    20.73367,
+    39.02646
+   ]
+  },
+  {
+   "id": "octavian-camp",
+   "kind": "camp",
+   "label": "Octavian's camp, north shore",
+   "conjectural": true,
+   "area": [
+    [
+     20.750467,
+     38.970584
+    ],
+    [
+     20.762031,
+     38.970584
+    ],
+    [
+     20.762031,
+     38.965188
+    ],
+    [
+     20.750467,
+     38.965188
+    ]
+   ]
+  },
+  {
+   "id": "antony-camp",
+   "kind": "camp",
+   "label": "Antony's camp, Actium headland",
+   "conjectural": true,
+   "area": [
+    [
+     20.7655,
+     38.938208
+    ],
+    [
+     20.774751,
+     38.938208
+    ],
+    [
+     20.774751,
+     38.932812
+    ],
+    [
+     20.7655,
+     38.932812
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "blockade",
+   "title": "Antony bottled up in the gulf",
+   "time": "Summer 31 BC",
+   "narrative": "Antony's fleet lies inside the Gulf of Ambracia, its camp on the Actium headland to the south of the narrow mouth. Octavian's navy under Agrippa has crossed the Adriatic, taken Patrae and Corinth and cut the sea road to Egypt, and now holds the open sea west of the straits while Statilius Taurus's army sits on the northern shore. Disease and desertion have thinned Antony's rowing crews, and the Roman army ashore is blockaded as firmly as the ships.",
+   "positions": {
+    "a-fleet": {
+     "at": [
+      20.805973,
+      38.942705
+     ],
+     "facing": 250,
+     "width": 1800,
+     "depth": 500,
+     "shape": "block",
+     "frame": false,
+     "conjectural": true
+    },
+    "a-camp": {
+     "at": [
+      20.768969,
+      38.93551
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 300,
+     "conjectural": true
+    },
+    "a-army": {
+     "at": [
+      20.771282,
+      38.931913
+     ],
+     "facing": 0,
+     "width": 700,
+     "depth": 250,
+     "conjectural": true
+    },
+    "o-army": {
+     "at": [
+      20.757405,
+      38.967886
+     ],
+     "facing": 180,
+     "width": 700,
+     "depth": 250,
+     "conjectural": true
+    },
+    "o-fleet": {
+     "at": [
+      20.715776,
+      38.949899
+     ],
+     "facing": 90,
+     "width": 3000,
+     "depth": 300,
+     "shape": "line",
+     "conjectural": true
+    },
+    "a-antony": {
+     "at": [
+      20.80366,
+      38.942705
+     ]
+    },
+    "a-cleo": {
+     "at": [
+      20.810599,
+      38.940906
+     ]
+    }
+   },
+   "light": "day"
+  },
+  {
+   "id": "decision",
+   "title": "Breakout, not a fight to the finish",
+   "time": "Late August 31 BC",
+   "narrative": "Antony cannot feed or man the whole armada, so he burns the surplus ships and crowds marines, archers and siege engines onto about 140 of the heavier galleys. The sources disagree on his intent: a clean escape to Egypt with the treasure, or a fighting victory. The defection of his officer Quintus Dellius to Octavian carries his plans across the lines, and Octavian's staff prepare to meet whatever emerges.",
+   "positions": {
+    "a-fleet": {
+     "at": [
+      20.79094,
+      38.945403
+     ],
+     "width": 1600,
+     "depth": 400,
+     "state": "ready",
+     "frame": true
+    },
+    "a-cleo": {
+     "at": [
+      20.795566,
+      38.944503
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      20.775907,
+      38.951248
+     ],
+     "text": "Gulf mouth: the narrow straits",
+     "kind": "label"
+    },
+    {
+     "at": [
+      20.762031,
+      38.945403
+     ],
+     "text": "Actium: temple and headland",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "emerging",
+   "title": "The fleet emerges through the straits",
+   "time": "Morning, 2 September 31 BC",
+   "narrative": "Early on 2 September Antony's galleys row out of the gulf in column, with towers manned and sails stowed for battle, though some ships keep their sails aboard. Antony himself leads, with Cleopatra's squadron and the treasure ships behind. Octavian's fleet, in three divisions under Agrippa, Arruntius and Lurius, waits well out in the open water beyond the entrance, refusing to be drawn into the narrow channel.",
+   "positions": {
+    "a-fleet": {
+     "at": [
+      20.762031,
+      38.946302
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 1200
+    },
+    "a-cleo": {
+     "at": [
+      20.774751,
+      38.946302
+     ],
+     "facing": 270
+    },
+    "a-antony": {
+     "at": [
+      20.762031,
+      38.946302
+     ]
+    },
+    "o-left": {
+     "at": [
+      20.715776,
+      38.939782
+     ],
+     "facing": 90,
+     "width": 1000,
+     "depth": 200,
+     "conjectural": true
+    },
+    "o-centre": {
+     "at": [
+      20.715776,
+      38.92908
+     ],
+     "facing": 90,
+     "width": 1000,
+     "depth": 200,
+     "conjectural": true
+    },
+    "o-right": {
+     "at": [
+      20.715776,
+      38.917614
+     ],
+     "facing": 90,
+     "width": 1000,
+     "depth": 200,
+     "conjectural": true
+    },
+    "o-fleet": {
+     "state": "hidden"
+    },
+    "o-agrippa": {
+     "with": "o-left"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-fleet",
+     "type": "advance",
+     "path": [
+      [
+       20.79094,
+       38.945403
+      ],
+      [
+       20.762031,
+       38.946302
+      ]
+     ]
+    },
+    {
+     "unit": "a-cleo",
+     "type": "advance",
+     "path": [
+      [
+       20.795566,
+       38.944503
+      ],
+      [
+       20.774751,
+       38.946302
+      ]
+     ]
+    },
+    {
+     "unit": "a-antony",
+     "type": "advance",
+     "path": [
+      [
+       20.80366,
+       38.942705
+      ],
+      [
+       20.762031,
+       38.946302
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lines",
+   "title": "The lines form off the mouth",
+   "time": "Late morning",
+   "narrative": "Antony deploys his ships in a long line facing west, a short way beyond the shore. Antony and Lucius Gellius Poplicola hold the right wing to the north, Marcus Octavius and Marcus Insteius the centre, and Gaius Sosius the left to the south. Cleopatra's squadron stays in the rear, tight behind the centre. Octavian's three divisions halt a little way out, close enough to see but outside the range of the big ships' catapults.",
+   "positions": {
+    "a-right": {
+     "at": [
+      20.751045,
+      38.938253
+     ],
+     "facing": 270,
+     "width": 1100,
+     "depth": 140,
+     "conjectural": true
+    },
+    "a-centre": {
+     "at": [
+      20.751045,
+      38.928316
+     ],
+     "facing": 270,
+     "width": 1300,
+     "depth": 140,
+     "conjectural": true
+    },
+    "a-left": {
+     "at": [
+      20.751045,
+      38.918378
+     ],
+     "facing": 270,
+     "width": 1100,
+     "depth": 140,
+     "conjectural": true
+    },
+    "a-fleet": {
+     "state": "hidden"
+    },
+    "a-antony": {
+     "with": "a-right"
+    },
+    "a-cleo": {
+     "at": [
+      20.760874,
+      38.92908
+     ],
+     "width": 500,
+     "depth": 150
+    },
+    "o-left": {
+     "at": [
+      20.728496,
+      38.939782
+     ]
+    },
+    "o-centre": {
+     "at": [
+      20.728496,
+      38.92908
+     ]
+    },
+    "o-right": {
+     "at": [
+      20.728496,
+      38.917614
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-cleo",
+     "type": "advance",
+     "path": [
+      [
+       20.774751,
+       38.946302
+      ],
+      [
+       20.760874,
+       38.92908
+      ]
+     ]
+    },
+    {
+     "unit": "o-left",
+     "type": "advance",
+     "path": [
+      [
+       20.715776,
+       38.939782
+      ],
+      [
+       20.728496,
+       38.939782
+      ]
+     ]
+    },
+    {
+     "unit": "o-centre",
+     "type": "advance",
+     "path": [
+      [
+       20.715776,
+       38.92908
+      ],
+      [
+       20.728496,
+       38.92908
+      ]
+     ]
+    },
+    {
+     "unit": "o-right",
+     "type": "advance",
+     "path": [
+      [
+       20.715776,
+       38.917614
+      ],
+      [
+       20.728496,
+       38.917614
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.74006,
+      38.911498
+     ],
+     "text": "Out of catapult range",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "standoff",
+   "title": "Octavian will not come in",
+   "time": "Around noon",
+   "narrative": "Antony hopes his heavy right wing can hammer Agrippa's northern division back against open water, but Octavian, forewarned by Dellius, backs his whole fleet away to sea rather than fight beside the shore. Antony's line is dragged farther from the protection of the coast. By about noon the fleets face each other in formation and Octavian still declines to close, so Antony must advance to attack or give up the plan.",
+   "positions": {
+    "a-right": {
+     "at": [
+      20.743529,
+      38.938253
+     ]
+    },
+    "a-centre": {
+     "at": [
+      20.743529,
+      38.928316
+     ]
+    },
+    "a-left": {
+     "at": [
+      20.743529,
+      38.918378
+     ]
+    },
+    "o-left": {
+     "at": [
+      20.720401,
+      38.939782
+     ]
+    },
+    "o-centre": {
+     "at": [
+      20.720401,
+      38.92908
+     ]
+    },
+    "o-right": {
+     "at": [
+      20.720401,
+      38.917614
+     ]
+    },
+    "a-cleo": {
+     "at": [
+      20.757405,
+      38.92908
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-right",
+     "type": "advance",
+     "path": [
+      [
+       20.751045,
+       38.938253
+      ],
+      [
+       20.743529,
+       38.938253
+      ]
+     ]
+    },
+    {
+     "unit": "a-centre",
+     "type": "advance",
+     "path": [
+      [
+       20.751045,
+       38.928316
+      ],
+      [
+       20.743529,
+       38.928316
+      ]
+     ]
+    },
+    {
+     "unit": "a-left",
+     "type": "advance",
+     "path": [
+      [
+       20.751045,
+       38.918378
+      ],
+      [
+       20.743529,
+       38.918378
+      ]
+     ]
+    },
+    {
+     "unit": "o-left",
+     "type": "back_water",
+     "path": [
+      [
+       20.728496,
+       38.939782
+      ],
+      [
+       20.720401,
+       38.939782
+      ]
+     ]
+    },
+    {
+     "unit": "o-centre",
+     "type": "back_water",
+     "path": [
+      [
+       20.728496,
+       38.92908
+      ],
+      [
+       20.720401,
+       38.92908
+      ]
+     ]
+    },
+    {
+     "unit": "o-right",
+     "type": "back_water",
+     "path": [
+      [
+       20.728496,
+       38.917614
+      ],
+      [
+       20.720401,
+       38.917614
+      ]
+     ]
+    },
+    {
+     "unit": "a-cleo",
+     "type": "advance",
+     "path": [
+      [
+       20.760874,
+       38.92908
+      ],
+      [
+       20.757405,
+       38.92908
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wings",
+   "title": "The wings clash",
+   "time": "Early afternoon",
+   "narrative": "The fight opens on the wings, where the two former consuls commanded for Antony. Octavian's smaller, handier liburnian-type ships dart in, shoot at the crowded decks with arrows and ballista bolts, and slip away before the big galleys can ram or board. Agrippa pulls his northern squadron out to the left to outflank Antony's right, forcing Antony to stretch his own wing and open gaps in his line.",
+   "positions": {
+    "a-right": {
+     "at": [
+      20.738903,
+      38.939782
+     ],
+     "state": "engaged"
+    },
+    "o-left": {
+     "at": [
+      20.730809,
+      38.941311
+     ],
+     "state": "engaged"
+    },
+    "a-centre": {
+     "at": [
+      20.742372,
+      38.928316
+     ]
+    },
+    "o-centre": {
+     "at": [
+      20.725027,
+      38.92908
+     ]
+    },
+    "a-left": {
+     "at": [
+      20.74006,
+      38.918378
+     ],
+     "state": "engaged"
+    },
+    "o-right": {
+     "at": [
+      20.72734,
+      38.917614
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-right",
+     "type": "attack",
+     "path": [
+      [
+       20.743529,
+       38.938253
+      ],
+      [
+       20.738903,
+       38.939782
+      ]
+     ]
+    },
+    {
+     "unit": "o-left",
+     "type": "attack",
+     "path": [
+      [
+       20.720401,
+       38.939782
+      ],
+      [
+       20.730809,
+       38.941311
+      ]
+     ]
+    },
+    {
+     "unit": "o-centre",
+     "type": "advance",
+     "path": [
+      [
+       20.720401,
+       38.92908
+      ],
+      [
+       20.725027,
+       38.92908
+      ]
+     ]
+    },
+    {
+     "unit": "a-left",
+     "type": "attack",
+     "path": [
+      [
+       20.743529,
+       38.918378
+      ],
+      [
+       20.74006,
+       38.918378
+      ]
+     ]
+    },
+    {
+     "unit": "o-right",
+     "type": "attack",
+     "path": [
+      [
+       20.720401,
+       38.917614
+      ],
+      [
+       20.72734,
+       38.917614
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.734856,
+      38.940546
+     ],
+     "text": "Agrippa stretches north",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "grapple",
+   "title": "Rams, bolts and grappling hooks",
+   "time": "Afternoon",
+   "narrative": "The struggle becomes a thousand small fights. Antony's armoured bows and tall sides make rams almost useless against him, so Octavian's captains aim at his oars, immobilise single galleys and gather around them. Agrippa's grapnel, the harpax, helps pull isolated ships alongside for boarding. Antony's marines and archers rain missiles on the lower hulls, and without enough rowers his heavy ships cannot come back to rescue their own.",
+   "positions": {
+    "a-centre": {
+     "at": [
+      20.739482,
+      38.928316
+     ],
+     "state": "engaged"
+    },
+    "o-centre": {
+     "at": [
+      20.729074,
+      38.92908
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-centre",
+     "type": "attack",
+     "path": [
+      [
+       20.742372,
+       38.928316
+      ],
+      [
+       20.739482,
+       38.928316
+      ]
+     ]
+    },
+    {
+     "unit": "o-centre",
+     "type": "attack",
+     "path": [
+      [
+       20.725027,
+       38.92908
+      ],
+      [
+       20.729074,
+       38.92908
+      ]
+     ]
+    },
+    {
+     "unit": "o-centre",
+     "type": "fire",
+     "path": [
+      [
+       20.729074,
+       38.92908
+      ],
+      [
+       20.738325,
+       38.928316
+      ]
+     ],
+     "label": "bolts"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.7337,
+      38.933667
+     ],
+     "text": "Oars smashed; ships isolated",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "cleopatra",
+   "title": "Cleopatra's squadron sails for the open sea",
+   "time": "Mid-afternoon",
+   "narrative": "In the rear Cleopatra's squadron hoists sail. A breeze rising from the right quarter fills the canvas, and the Egyptian ships stand through the fighting, apparently through a gap in the line, and run for open water to the south without engaging. Whether this was a prearranged flight with the treasure or a panic is debated, but its effect on the battle is not: Antony's reserve and his ablest escape route go with it.",
+   "positions": {
+    "a-cleo": {
+     "at": [
+      20.733121,
+      38.904933
+     ],
+     "facing": 200,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-cleo",
+     "type": "sail",
+     "path": [
+      [
+       20.757405,
+       38.92908
+      ],
+      [
+       20.748154,
+       38.926787
+      ],
+      [
+       20.736591,
+       38.925258
+      ],
+      [
+       20.733121,
+       38.904933
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.733121,
+      38.906732
+     ],
+     "text": "Cleopatra's ships run for the open sea",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "antony-flees",
+   "title": "Antony slips away",
+   "time": "Late afternoon",
+   "narrative": "Antony takes the flight for panic, or follows it by design. He drops from his great flagship into a smaller, faster vessel and, with a handful of escorts, breaks through Octavian's line after the Egyptian squadron. Many of his captains never see the signal. His right wing and centre fight on without a commander, towers and heavy fighting gear are thrown overboard, and the ships that stay are gradually hemmed in.",
+   "positions": {
+    "a-antony": {
+     "at": [
+      20.72734,
+      38.904034
+     ],
+     "facing": 200,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-antony",
+     "type": "sail",
+     "path": [
+      [
+       20.738903,
+       38.939782
+      ],
+      [
+       20.741216,
+       38.936724
+      ],
+      [
+       20.733121,
+       38.925258
+      ],
+      [
+       20.72734,
+       38.904034
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "title": "Fire and surrender after dark",
+   "time": "Evening and night",
+   "narrative": "Left leaderless, Antony's remaining ships clump together. Octavian's men throw firebrands, and many galleys burn well into the night; others yield or are rammed and sunk. Sources count over 5,000 Antonian dead, 250 ships sunk or taken and about 2,500 men lost on Octavian's side. Antony's ships that still can run for the shore.",
+   "positions": {
+    "a-right": {
+     "at": [
+      20.735434,
+      38.941311
+     ],
+     "state": "burning"
+    },
+    "a-centre": {
+     "state": "burning"
+    },
+    "a-left": {
+     "state": "sunk"
+    },
+    "o-left": {
+     "state": "ready"
+    },
+    "o-centre": {
+     "state": "ready"
+    },
+    "o-right": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-right",
+     "type": "rout",
+     "path": [
+      [
+       20.738903,
+       38.939782
+      ],
+      [
+       20.735434,
+       38.941311
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.738903,
+      38.930609
+     ],
+     "text": "Ships blaze long after dark",
+     "kind": "death"
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "aftermath",
+   "title": "The army has no one left to fight for",
+   "time": "3 September 31 BC and after",
+   "narrative": "Antony's army, equal in size to Octavian's, holds the Actium camp but has lost its general and its fleet. Under cover of darkness nineteen legions and twelve thousand cavalry slip away. Pursued into Macedonia and offered terms, they submit within days, and Antony's camp is taken, ending the campaign in Greece. Antony and Cleopatra reach Egypt, and Octavian follows to Alexandria the next summer.",
+   "positions": {
+    "a-army": {
+     "state": "wavering"
+    },
+    "o-army": {
+     "at": [
+      20.762031,
+      38.956195
+     ]
+    },
+    "a-right": {
+     "state": "destroyed"
+    },
+    "a-centre": {
+     "state": "destroyed"
+    },
+    "a-left": {
+     "state": "hidden"
+    },
+    "o-left": {
+     "at": [
+      20.743529,
+      38.937309
+     ],
+     "facing": 270
+    },
+    "o-centre": {
+     "at": [
+      20.743529,
+      38.928316
+     ]
+    },
+    "o-right": {
+     "at": [
+      20.743529,
+      38.918423
+     ]
+    },
+    "o-agrippa": {
+     "at": [
+      20.743529,
+      38.937309
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "o-army",
+     "type": "advance",
+     "path": [
+      [
+       20.757405,
+       38.967886
+      ],
+      [
+       20.762031,
+       38.956195
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.761,
+      38.9455
+     ],
+     "text": "Camp occupied; the war is over",
+     "kind": "capture"
+    }
+   ],
+   "light": "day"
+  }
+ ]
+}

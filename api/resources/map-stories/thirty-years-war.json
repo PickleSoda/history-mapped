@@ -1,0 +1,6244 @@
+{
+ "schema": 3,
+ "chronicle": {
+  "slug": "thirty-years-war-campaigns-commanders-and-consequences-c-1608-1652-ce"
+ },
+ "slug": "thirty-years-war",
+ "kind": "war",
+ "entity": {
+  "name": "Thirty Years' War",
+  "wikidata": "Q2487"
+ },
+ "title": "The Thirty Years' War, 1618–1648",
+ "date_label": "1618-1648",
+ "year": 1618,
+ "period": {
+  "start": {
+   "year": 1618
+  },
+  "end": {
+   "year": 1648
+  }
+ },
+ "camera": {
+  "center": [
+   10.5,
+   51.0
+  ],
+  "zoom": 4.7
+ },
+ "intro": "The Thirty Years' War, fought mainly in the Holy Roman Empire between 1618 and 1648, grew out of a religious and constitutional quarrel after the Reformation. It began when Protestant nobles threw two Catholic officials from a window in Prague, and the Bohemian crown passed briefly to Frederick V of the Palatinate. Imperial and Bavarian armies crushed him at White Mountain and overran the Palatinate. Denmark, then Sweden under Gustavus Adolphus, then France intervened in turn, each backed by foreign money, while Spain fought the Dutch and supplied the Habsburgs. Armies lived off the land and carried plague, so towns and countryside were stripped; the Empire probably lost about two-fifths of its people. This map follows the war in seventeen steps, from the Bohemian revolt to the Peace of Westphalia. The routes and shaded areas are reconstructions.",
+ "outcome": "The Peace of Westphalia of 24 October 1648 confirmed the autonomy of the Empire's states, gave Sweden and France lands and money, recognised Dutch independence and left Germany devastated.",
+ "uncertainty": "Every march line is a reconstruction through towns the sources name: the road of Thurn's army to Vienna, the Imperial and League advance to Prague, the Spanish march into the Palatinate, Mansfeld's retreat, Arnim's march to Stralsund, the crossing of Gustavus Adolphus, his marches through Brandenburg, Saxony and the south, Wallenstein's march to Fürth and Lützen, the Cardinal-Infante's route over the Alps, and the marches of Banér, Torstensson, Wrangel and Königsmarck. The landing on Usedom is the traditional account, not a point fixed by the sources. Army positions between battles are schematic, and units are single markers for forces that were often several columns. The shaded areas are hulls around named towns, not borders. Casualty estimates vary widely: the total of civilian and military dead is given as 4.5 to 8 million, and the German population decline as about 40 per cent, with large regional variation. Whether Lützen was a Swedish victory is still disputed.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Anti-Habsburg march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Habsburg march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Campaign area (schematic)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Thirty Years' War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thirty_Years'_War",
+   "kind": "web"
+  },
+  {
+   "title": "Peace of Westphalia - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Breitenfeld (1631) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Breitenfeld_(1631)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Lützen (1632) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Nördlingen (1634) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_N%C3%B6rdlingen_(1634)",
+   "kind": "web"
+  },
+  {
+   "title": "Sack of Magdeburg - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Magdeburg",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "habsburg",
+   "name": "Habsburgs, Spain and the Catholic League",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Holy Roman Empire",
+    "wikidata": "Q12548"
+   },
+   "commanders": [
+    {
+     "name": "Ferdinand II, Holy Roman Emperor",
+     "wikidata": "Q150599",
+     "role": "Emperor 1619-37"
+    },
+    {
+     "name": "Albrecht von Wallenstein",
+     "wikidata": "Q153545",
+     "role": "Imperial generalissimo; murdered 1634"
+    },
+    {
+     "name": "Johann Tserclaes, Count of Tilly",
+     "wikidata": "Q155534",
+     "role": "Catholic League commander; died 1632"
+    },
+    {
+     "name": "Maximilian I, Elector of Bavaria",
+     "wikidata": "Q57206",
+     "role": "head of the Catholic League"
+    },
+    {
+     "name": "Ferdinand III, Holy Roman Emperor",
+     "wikidata": "Q150575",
+     "role": "Emperor 1637-57"
+    }
+   ]
+  },
+  {
+   "id": "anti",
+   "name": "Bohemians, Danes, Swedes, France and their German allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Swedish Empire",
+    "wikidata": "Q215443"
+   },
+   "commanders": [
+    {
+     "name": "Gustavus Adolphus",
+     "wikidata": "Q52938",
+     "role": "king of Sweden; killed at Lützen, 1632"
+    },
+    {
+     "name": "Christian IV of Denmark",
+     "wikidata": "Q153586",
+     "role": "intervened 1625"
+    },
+    {
+     "name": "Axel Oxenstierna",
+     "wikidata": "Q155127",
+     "role": "Swedish chancellor"
+    },
+    {
+     "name": "Lennart Torstensson",
+     "wikidata": "Q316816",
+     "role": "Swedish field marshal"
+    },
+    {
+     "name": "Louis, Grand Condé",
+     "wikidata": "Q310837",
+     "role": "French victor at Rocroi"
+    },
+    {
+     "name": "Henri de la Tour d'Auvergne, Vicomte de Turenne",
+     "wikidata": "Q303216",
+     "role": "French marshal"
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "bohemian-army",
+   "side": "anti",
+   "kind": "army",
+   "label": "Bohemian rebel army"
+  },
+  {
+   "id": "mansfeld",
+   "side": "anti",
+   "kind": "army",
+   "label": "Mansfeld's mercenaries"
+  },
+  {
+   "id": "christian-iv",
+   "side": "anti",
+   "kind": "army",
+   "label": "Christian IV's Danes"
+  },
+  {
+   "id": "stralsund-garrison",
+   "side": "anti",
+   "kind": "army",
+   "label": "Stralsund garrison (Leslie's Scots)"
+  },
+  {
+   "id": "gustavus",
+   "side": "anti",
+   "kind": "army",
+   "label": "Gustavus Adolphus' army"
+  },
+  {
+   "id": "horn-bernard",
+   "side": "anti",
+   "kind": "army",
+   "label": "Horn and Bernard's army"
+  },
+  {
+   "id": "baner",
+   "side": "anti",
+   "kind": "army",
+   "label": "Banér's Swedes"
+  },
+  {
+   "id": "bernard",
+   "side": "anti",
+   "kind": "army",
+   "label": "Bernard of Saxe-Weimar's army"
+  },
+  {
+   "id": "torstensson",
+   "side": "anti",
+   "kind": "army",
+   "label": "Torstensson's Swedes"
+  },
+  {
+   "id": "conde",
+   "side": "anti",
+   "kind": "army",
+   "label": "French army under Condé"
+  },
+  {
+   "id": "wrangel-turenne",
+   "side": "anti",
+   "kind": "army",
+   "label": "Wrangel and Turenne"
+  },
+  {
+   "id": "konigsmarck",
+   "side": "anti",
+   "kind": "army",
+   "label": "Königsmarck's Swedes"
+  },
+  {
+   "id": "league-1620",
+   "side": "habsburg",
+   "kind": "army",
+   "label": "Imperial and League army"
+  },
+  {
+   "id": "cordoba",
+   "side": "habsburg",
+   "kind": "army",
+   "label": "Córdoba's Spanish army"
+  },
+  {
+   "id": "tilly",
+   "side": "habsburg",
+   "kind": "army",
+   "label": "Tilly's League army"
+  },
+  {
+   "id": "wallenstein",
+   "side": "habsburg",
+   "kind": "army",
+   "label": "Wallenstein's army"
+  },
+  {
+   "id": "arnim",
+   "side": "habsburg",
+   "kind": "army",
+   "label": "Arnim's besiegers of Stralsund"
+  },
+  {
+   "id": "infante",
+   "side": "habsburg",
+   "kind": "army",
+   "label": "Cardinal-Infante's Spanish army"
+  },
+  {
+   "id": "imperial-saxon",
+   "side": "habsburg",
+   "kind": "army",
+   "label": "Imperial-Saxon army"
+  },
+  {
+   "id": "leopold-1642",
+   "side": "habsburg",
+   "kind": "army",
+   "label": "Leopold Wilhelm's Imperial army"
+  },
+  {
+   "id": "flanders-army",
+   "side": "habsburg",
+   "kind": "army",
+   "label": "Spanish Army of Flanders"
+  },
+  {
+   "id": "hatzfeldt",
+   "side": "habsburg",
+   "kind": "army",
+   "label": "Hatzfeldt's Imperial army"
+  },
+  {
+   "id": "bavarian-army",
+   "side": "habsburg",
+   "kind": "army",
+   "label": "Imperial-Bavarian army"
+  }
+ ],
+ "features": [
+  {
+   "id": "prague",
+   "kind": "city",
+   "label": "Prague",
+   "at": [
+    14.42125,
+    50.08747
+   ],
+   "side": "anti",
+   "active": false,
+   "entity": {
+    "name": "Prague",
+    "wikidata": "Q1085"
+   }
+  },
+  {
+   "id": "vienna",
+   "kind": "city",
+   "label": "Vienna",
+   "at": [
+    16.3725,
+    48.20835
+   ],
+   "side": "habsburg",
+   "active": false,
+   "entity": {
+    "name": "Vienna",
+    "wikidata": "Q1741"
+   }
+  },
+  {
+   "id": "heidelberg",
+   "kind": "city",
+   "label": "Heidelberg",
+   "at": [
+    8.69472,
+    49.40936
+   ],
+   "side": "anti",
+   "active": false,
+   "entity": {
+    "name": "Heidelberg",
+    "wikidata": "Q2966"
+   }
+  },
+  {
+   "id": "stralsund",
+   "kind": "city",
+   "label": "Stralsund",
+   "at": [
+    13.08208,
+    54.30963
+   ],
+   "side": "anti",
+   "active": false
+  },
+  {
+   "id": "lubeck",
+   "kind": "city",
+   "label": "Lübeck (peace, 1629)",
+   "at": [
+    10.68474,
+    53.86644
+   ],
+   "side": "habsburg",
+   "active": false
+  },
+  {
+   "id": "stettin",
+   "kind": "city",
+   "label": "Stettin",
+   "at": [
+    14.55096,
+    53.43018
+   ],
+   "side": "anti",
+   "active": false
+  },
+  {
+   "id": "berlin",
+   "kind": "city",
+   "label": "Berlin",
+   "at": [
+    13.39513,
+    52.51739
+   ],
+   "side": "anti",
+   "active": false
+  },
+  {
+   "id": "magdeburg",
+   "kind": "city",
+   "label": "Magdeburg",
+   "at": [
+    11.64008,
+    52.13148
+   ],
+   "side": "anti",
+   "active": false,
+   "entity": {
+    "name": "Magdeburg",
+    "wikidata": "Q1733"
+   }
+  },
+  {
+   "id": "leipzig",
+   "kind": "city",
+   "label": "Leipzig",
+   "at": [
+    12.37473,
+    51.34063
+   ],
+   "side": "habsburg",
+   "active": false,
+   "entity": {
+    "name": "Leipzig",
+    "wikidata": "Q2079"
+   }
+  },
+  {
+   "id": "nuremberg",
+   "kind": "city",
+   "label": "Nuremberg",
+   "at": [
+    11.0773,
+    49.45387
+   ],
+   "side": "anti",
+   "active": false,
+   "entity": {
+    "name": "Nuremberg",
+    "wikidata": "Q2090"
+   }
+  },
+  {
+   "id": "heilbronn",
+   "kind": "city",
+   "label": "Heilbronn (League, 1633)",
+   "at": [
+    9.21866,
+    49.14229
+   ],
+   "side": "anti",
+   "active": false
+  },
+  {
+   "id": "breisach",
+   "kind": "city",
+   "label": "Breisach",
+   "at": [
+    7.58949,
+    48.02687
+   ],
+   "side": "habsburg",
+   "active": false
+  },
+  {
+   "id": "munster-osnabruck",
+   "kind": "city",
+   "label": "Münster (and Osnabrück)",
+   "at": [
+    7.62806,
+    51.96222
+   ],
+   "side": "habsburg",
+   "active": false
+  },
+  {
+   "id": "white-mountain",
+   "kind": "site",
+   "label": "White Mountain, 1620",
+   "at": [
+    14.31944,
+    50.07833
+   ],
+   "entity": {
+    "name": "Battle of White Mountain",
+    "wikidata": "Q4373"
+   },
+   "active": false
+  },
+  {
+   "id": "wimpfen",
+   "kind": "site",
+   "label": "Wimpfen, 1622",
+   "at": [
+    9.17222,
+    49.1972
+   ],
+   "entity": {
+    "name": "Battle of Wimpfen",
+    "wikidata": "Q661764"
+   },
+   "active": false
+  },
+  {
+   "id": "hochst",
+   "kind": "site",
+   "label": "Höchst, 1622",
+   "at": [
+    8.54667,
+    50.09889
+   ],
+   "entity": {
+    "name": "Battle of Höchst",
+    "wikidata": "Q661686"
+   },
+   "active": false
+  },
+  {
+   "id": "stadtlohn",
+   "kind": "site",
+   "label": "Stadtlohn, 1623",
+   "at": [
+    6.94669,
+    52.0198
+   ],
+   "entity": {
+    "name": "Battle of Stadtlohn",
+    "wikidata": "Q708574"
+   },
+   "active": false
+  },
+  {
+   "id": "dessau",
+   "kind": "site",
+   "label": "Dessau Bridge, 1626",
+   "at": [
+    12.23667,
+    51.88361
+   ],
+   "entity": {
+    "name": "Battle of Dessau Bridge",
+    "wikidata": "Q677121"
+   },
+   "active": false
+  },
+  {
+   "id": "lutter",
+   "kind": "site",
+   "label": "Lutter, 1626",
+   "at": [
+    10.2386,
+    51.9669
+   ],
+   "entity": {
+    "name": "Battle of Lutter am Barenberge",
+    "wikidata": "Q629302"
+   },
+   "active": false
+  },
+  {
+   "id": "breitenfeld",
+   "kind": "site",
+   "label": "Breitenfeld, 1631",
+   "at": [
+    12.33333,
+    51.4
+   ],
+   "entity": {
+    "name": "Battle of Breitenfeld",
+    "wikidata": "Q205379"
+   },
+   "active": false
+  },
+  {
+   "id": "rain",
+   "kind": "site",
+   "label": "Rain, 1632",
+   "at": [
+    10.9125,
+    48.6775
+   ],
+   "entity": {
+    "name": "Battle of Rain",
+    "wikidata": "Q703436"
+   },
+   "active": false
+  },
+  {
+   "id": "alte-veste",
+   "kind": "site",
+   "label": "Alte Veste, 1632",
+   "at": [
+    10.96528,
+    49.45278
+   ],
+   "entity": {
+    "name": "Battle of the Alte Veste",
+    "wikidata": "Q2002331"
+   },
+   "active": false
+  },
+  {
+   "id": "lutzen",
+   "kind": "site",
+   "label": "Lützen, 1632",
+   "at": [
+    12.15667,
+    51.26778
+   ],
+   "entity": {
+    "name": "Battle of Lützen",
+    "wikidata": "Q167259"
+   },
+   "active": false
+  },
+  {
+   "id": "nordlingen",
+   "kind": "site",
+   "label": "Nördlingen, 1634",
+   "at": [
+    10.48583,
+    48.80556
+   ],
+   "entity": {
+    "name": "Battle of Nördlingen",
+    "wikidata": "Q312212"
+   },
+   "active": false
+  },
+  {
+   "id": "wittstock",
+   "kind": "site",
+   "label": "Wittstock, 1636",
+   "at": [
+    12.4855,
+    53.1636
+   ],
+   "entity": {
+    "name": "Battle of Wittstock",
+    "wikidata": "Q428972"
+   },
+   "active": false
+  },
+  {
+   "id": "breitenfeld-1642",
+   "kind": "site",
+   "label": "Breitenfeld, 1642",
+   "at": [
+    12.3748,
+    51.3403
+   ],
+   "entity": {
+    "name": "Battle of Breitenfeld (1642)",
+    "wikidata": "Q1754785"
+   },
+   "active": false
+  },
+  {
+   "id": "rocroi",
+   "kind": "site",
+   "label": "Rocroi, 1643",
+   "at": [
+    4.52778,
+    49.91944
+   ],
+   "entity": {
+    "name": "Battle of Rocroi",
+    "wikidata": "Q728480"
+   },
+   "active": false
+  },
+  {
+   "id": "jankau",
+   "kind": "site",
+   "label": "Jankau, 1645",
+   "at": [
+    14.7294,
+    49.6503
+   ],
+   "entity": {
+    "name": "Battle of Jankau",
+    "wikidata": "Q1415925"
+   },
+   "active": false
+  },
+  {
+   "id": "zusmarshausen",
+   "kind": "site",
+   "label": "Zusmarshausen, 1648",
+   "at": [
+    10.5967,
+    48.4002
+   ],
+   "entity": {
+    "name": "Battle of Zusmarshausen",
+    "wikidata": "Q519818"
+   },
+   "active": false
+  },
+  {
+   "id": "westphalia",
+   "kind": "site",
+   "label": "Westphalia, 1648",
+   "at": [
+    7.62806,
+    51.96222
+   ],
+   "entity": {
+    "name": "Peace of Westphalia",
+    "wikidata": "Q150995"
+   },
+   "active": false
+  },
+  {
+   "id": "bohemian-revolt",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Bohemian revolt, 1618-19 (schematic)",
+   "area": [
+    [
+     16.9502,
+     49.3468
+    ],
+    [
+     17.0195,
+     49.1524
+    ],
+    [
+     16.9223,
+     49.0152
+    ],
+    [
+     16.7282,
+     48.9336
+    ],
+    [
+     16.4979,
+     48.9329
+    ],
+    [
+     13.1859,
+     49.5082
+    ],
+    [
+     12.1119,
+     49.8669
+    ],
+    [
+     11.9702,
+     49.9973
+    ],
+    [
+     11.9671,
+     50.1564
+    ],
+    [
+     12.1049,
+     50.2889
+    ],
+    [
+     12.3361,
+     50.3482
+    ],
+    [
+     15.6469,
+     50.453
+    ],
+    [
+     15.8425,
+     50.3578
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "anti"
+  },
+  {
+   "id": "palatinate-region",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "The Palatinate campaign (schematic)",
+   "area": [
+    [
+     9.4526,
+     49.3278
+    ],
+    [
+     9.5162,
+     49.2014
+    ],
+    [
+     9.4912,
+     49.1134
+    ],
+    [
+     9.3024,
+     48.9892
+    ],
+    [
+     8.2007,
+     48.9752
+    ],
+    [
+     8.0036,
+     49.0155
+    ],
+    [
+     7.9079,
+     49.0816
+    ],
+    [
+     7.8564,
+     49.2128
+    ],
+    [
+     7.9244,
+     50.0125
+    ],
+    [
+     7.9991,
+     50.1392
+    ],
+    [
+     8.2445,
+     50.2236
+    ],
+    [
+     8.5085,
+     50.1664
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "habsburg"
+  },
+  {
+   "id": "north-1628",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Wallenstein's north, 1627-28 (schematic)",
+   "area": [
+    [
+     [
+      11.2917,
+      52.9144
+     ],
+     [
+      11.1425,
+      52.9252
+     ],
+     [
+      10.922,
+      53.0431
+     ],
+     [
+      10.3157,
+      53.8106
+     ],
+     [
+      10.3556,
+      53.9804
+     ],
+     [
+      10.5181,
+      54.0688
+     ],
+     [
+      11.5875,
+      54.1039
+     ],
+     [
+      11.7613,
+      54.0328
+     ],
+     [
+      12.3358,
+      53.6036
+     ],
+     [
+      12.3756,
+      53.4756
+     ],
+     [
+      12.2896,
+      53.3559
+     ],
+     [
+      11.4989,
+      52.965
+     ]
+    ],
+    [
+     [
+      15.4474,
+      54.3193
+     ],
+     [
+      15.6054,
+      54.3371
+     ],
+     [
+      15.7086,
+      54.3184
+     ],
+     [
+      15.8418,
+      54.2222
+     ],
+     [
+      15.8197,
+      54.0992
+     ],
+     [
+      14.8656,
+      53.404
+     ],
+     [
+      14.8546,
+      53.3505
+     ],
+     [
+      14.6711,
+      53.2458
+     ],
+     [
+      14.4795,
+      53.237
+     ],
+     [
+      13.2125,
+      53.736
+     ],
+     [
+      13.0946,
+      53.8181
+     ],
+     [
+      12.7743,
+      54.2269
+     ],
+     [
+      12.7432,
+      54.3029
+     ],
+     [
+      12.7948,
+      54.4151
+     ],
+     [
+      13.0107,
+      54.5031
+     ],
+     [
+      13.2698,
+      54.4746
+     ],
+     [
+      14.5271,
+      53.7245
+     ],
+     [
+      14.825,
+      54.0249
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "habsburg"
+  },
+  {
+   "id": "pomerania-1630",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Swedish bridgehead in Pomerania (schematic)",
+   "area": [
+    [
+     14.7957,
+     53.5357
+    ],
+    [
+     14.8524,
+     53.4402
+    ],
+    [
+     14.8135,
+     53.3417
+    ],
+    [
+     14.6918,
+     53.2712
+    ],
+    [
+     14.4698,
+     53.257
+    ],
+    [
+     13.3186,
+     53.7555
+    ],
+    [
+     12.793,
+     54.2474
+    ],
+    [
+     12.781,
+     54.3487
+    ],
+    [
+     12.8274,
+     54.4113
+    ],
+    [
+     12.9627,
+     54.4755
+    ],
+    [
+     13.1931,
+     54.4775
+    ],
+    [
+     13.9411,
+     54.2052
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "anti"
+  },
+  {
+   "id": "sweden-south",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "South Germany under Swedish arms (schematic)",
+   "area": [
+    [
+     11.4896,
+     49.4237
+    ],
+    [
+     11.2558,
+     48.242
+    ],
+    [
+     11.0957,
+     48.1336
+    ],
+    [
+     10.8736,
+     48.0997
+    ],
+    [
+     10.7253,
+     48.125
+    ],
+    [
+     9.6574,
+     48.8512
+    ],
+    [
+     9.5893,
+     48.9866
+    ],
+    [
+     9.5263,
+     49.7645
+    ],
+    [
+     9.5885,
+     49.9209
+    ],
+    [
+     9.7047,
+     49.9997
+    ],
+    [
+     9.9446,
+     50.0478
+    ],
+    [
+     10.1101,
+     50.0256
+    ],
+    [
+     11.2486,
+     49.6998
+    ],
+    [
+     11.4386,
+     49.5872
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "anti"
+  },
+  {
+   "id": "swedish-gains",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Swedish gains, 1648 (schematic)",
+   "area": [
+    [
+     [
+      9.4587,
+      52.9275
+     ],
+     [
+      9.4092,
+      52.8552
+     ],
+     [
+      9.342,
+      52.8218
+     ],
+     [
+      9.2151,
+      52.8062
+     ],
+     [
+      8.6332,
+      52.9907
+     ],
+     [
+      8.5832,
+      53.0664
+     ],
+     [
+      8.5953,
+      53.1207
+     ],
+     [
+      8.7867,
+      53.4452
+     ],
+     [
+      8.8626,
+      53.5072
+     ],
+     [
+      9.0266,
+      53.534
+     ],
+     [
+      9.1756,
+      53.4852
+     ]
+    ],
+    [
+     [
+      14.8524,
+      53.4402
+     ],
+     [
+      14.8135,
+      53.3417
+     ],
+     [
+      14.6918,
+      53.2712
+     ],
+     [
+      14.4698,
+      53.257
+     ],
+     [
+      13.3186,
+      53.7555
+     ],
+     [
+      12.793,
+      54.2474
+     ],
+     [
+      12.781,
+      54.3487
+     ],
+     [
+      12.8274,
+      54.4113
+     ],
+     [
+      12.9627,
+      54.4755
+     ],
+     [
+      13.1931,
+      54.4775
+     ],
+     [
+      13.9411,
+      54.2052
+     ],
+     [
+      14.7957,
+      53.5357
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "anti"
+  },
+  {
+   "id": "french-alsace",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "French gains in Alsace, 1648 (schematic)",
+   "area": [
+    [
+     7.5446,
+     48.0265
+    ],
+    [
+     7.4312,
+     47.9521
+    ],
+    [
+     7.2726,
+     47.9555
+    ],
+    [
+     7.1835,
+     48.01
+    ],
+    [
+     7.164,
+     48.1155
+    ],
+    [
+     7.3179,
+     48.4599
+    ],
+    [
+     7.6485,
+     48.8992
+    ],
+    [
+     7.7638,
+     48.966
+    ],
+    [
+     7.8803,
+     48.9698
+    ],
+    [
+     8.0052,
+     48.9108
+    ],
+    [
+     8.0325,
+     48.8114
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "anti"
+  },
+  {
+   "id": "devast-north",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Mecklenburg and Pomerania: heaviest losses (schematic)",
+   "area": [
+    [
+     11.3241,
+     52.9169
+    ],
+    [
+     11.0535,
+     52.9514
+    ],
+    [
+     10.9181,
+     53.0481
+    ],
+    [
+     10.8864,
+     53.1308
+    ],
+    [
+     11.1395,
+     54.0088
+    ],
+    [
+     11.306,
+     54.0955
+    ],
+    [
+     13.0027,
+     54.5297
+    ],
+    [
+     13.2283,
+     54.5177
+    ],
+    [
+     13.3549,
+     54.4687
+    ],
+    [
+     14.8235,
+     53.586
+    ],
+    [
+     14.9236,
+     53.4662
+    ],
+    [
+     14.8916,
+     53.3339
+    ],
+    [
+     14.671,
+     53.2171
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "devast-wurttemberg",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Württemberg: heaviest losses (schematic)",
+   "area": [
+    [
+     8.9806,
+     47.841
+    ],
+    [
+     8.8313,
+     47.8048
+    ],
+    [
+     8.6775,
+     47.8315
+    ],
+    [
+     8.573,
+     47.9118
+    ],
+    [
+     8.55,
+     47.9819
+    ],
+    [
+     8.9019,
+     49.2313
+    ],
+    [
+     8.9783,
+     49.325
+    ],
+    [
+     9.1226,
+     49.3741
+    ],
+    [
+     9.2843,
+     49.3615
+    ],
+    [
+     10.6847,
+     48.929
+    ],
+    [
+     10.7589,
+     48.8055
+    ],
+    [
+     10.6843,
+     48.6822
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "thurn-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Thurn to Vienna, 1619",
+   "side": "anti",
+   "line": [
+    [
+     14.4213,
+     50.0875
+    ],
+    [
+     14.7842,
+     49.8594
+    ],
+    [
+     15.1438,
+     49.6303
+    ],
+    [
+     15.5,
+     49.4
+    ],
+    [
+     15.8715,
+     49.3319
+    ],
+    [
+     16.2419,
+     49.2627
+    ],
+    [
+     16.6113,
+     49.1922
+    ],
+    [
+     16.5553,
+     48.8961
+    ],
+    [
+     16.5,
+     48.6
+    ],
+    [
+     16.436,
+     48.4042
+    ],
+    [
+     16.3725,
+     48.2084
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "league-1620",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Imperial-League advance, 1620",
+   "side": "habsburg",
+   "line": [
+    [
+     11.5754,
+     48.1371
+    ],
+    [
+     12.0492,
+     48.1934
+    ],
+    [
+     12.5241,
+     48.2477
+    ],
+    [
+     13.0,
+     48.3
+    ],
+    [
+     13.4287,
+     48.3036
+    ],
+    [
+     13.8574,
+     48.3055
+    ],
+    [
+     14.2862,
+     48.3059
+    ],
+    [
+     14.1937,
+     48.653
+    ],
+    [
+     14.1,
+     49.0
+    ],
+    [
+     13.9008,
+     49.2002
+    ],
+    [
+     13.7,
+     49.4
+    ],
+    [
+     13.5393,
+     49.574
+    ],
+    [
+     13.3775,
+     49.7477
+    ],
+    [
+     13.6881,
+     49.8493
+    ],
+    [
+     14.0,
+     49.95
+    ],
+    [
+     14.3194,
+     50.0783
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "cordoba-1619",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Spanish army into the Palatinate, 1620",
+   "side": "habsburg",
+   "line": [
+    [
+     4.3525,
+     50.8467
+    ],
+    [
+     4.7446,
+     50.637
+    ],
+    [
+     5.1332,
+     50.4259
+    ],
+    [
+     5.5183,
+     50.2136
+    ],
+    [
+     5.9,
+     50.0
+    ],
+    [
+     6.2677,
+     49.9345
+    ],
+    [
+     6.6343,
+     49.8678
+    ],
+    [
+     7.0,
+     49.8
+    ],
+    [
+     7.4234,
+     49.8681
+    ],
+    [
+     7.8479,
+     49.9346
+    ],
+    [
+     8.2736,
+     49.9995
+    ],
+    [
+     8.3141,
+     49.7674
+    ],
+    [
+     8.3541,
+     49.5354
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "mansfeld-1622",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Mansfeld to the Netherlands, 1622",
+   "side": "anti",
+   "line": [
+    [
+     8.5467,
+     50.0989
+    ],
+    [
+     8.4972,
+     49.8326
+    ],
+    [
+     8.4484,
+     49.5663
+    ],
+    [
+     8.4,
+     49.3
+    ],
+    [
+     8.1146,
+     49.0697
+    ],
+    [
+     7.8318,
+     48.8387
+    ],
+    [
+     7.3912,
+     49.0275
+    ],
+    [
+     6.9473,
+     49.2146
+    ],
+    [
+     6.5,
+     49.4
+    ],
+    [
+     6.1027,
+     49.568
+    ],
+    [
+     5.7027,
+     49.7347
+    ],
+    [
+     5.3,
+     49.9
+    ],
+    [
+     5.0519,
+     50.0948
+    ],
+    [
+     4.8018,
+     50.2892
+    ],
+    [
+     4.5497,
+     50.4829
+    ],
+    [
+     4.4255,
+     50.7415
+    ],
+    [
+     4.3,
+     51.0
+    ],
+    [
+     4.2936,
+     51.2472
+    ],
+    [
+     4.2871,
+     51.4945
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "christian-1626",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Christian IV down the Weser, 1626",
+   "side": "anti",
+   "line": [
+    [
+     9.0,
+     53.2
+    ],
+    [
+     9.236,
+     52.9405
+    ],
+    [
+     9.1173,
+     52.6703
+    ],
+    [
+     9.0,
+     52.4
+    ],
+    [
+     9.2007,
+     52.2502
+    ],
+    [
+     9.4,
+     52.1
+    ],
+    [
+     9.8199,
+     52.0342
+    ],
+    [
+     10.2386,
+     51.9669
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "wallenstein-baltic",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Imperial advance to Stralsund, 1627-28",
+   "side": "habsburg",
+   "line": [
+    [
+     11.6401,
+     52.1315
+    ],
+    [
+     11.521,
+     52.4658
+    ],
+    [
+     11.4,
+     52.8
+    ],
+    [
+     11.2609,
+     53.1385
+    ],
+    [
+     11.5785,
+     53.3947
+    ],
+    [
+     11.9,
+     53.65
+    ],
+    [
+     12.0989,
+     53.8752
+    ],
+    [
+     12.3,
+     54.1
+    ],
+    [
+     12.69,
+     54.2054
+    ],
+    [
+     13.0821,
+     54.3096
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "gustavus-sea",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Gustavus Adolphus' crossing, 1630",
+   "side": "anti",
+   "line": [
+    [
+     18.0711,
+     59.3251
+    ],
+    [
+     18.3391,
+     58.8628
+    ],
+    [
+     18.6,
+     58.4
+    ],
+    [
+     18.0924,
+     57.851
+    ],
+    [
+     17.6,
+     57.3
+    ],
+    [
+     17.1921,
+     56.5506
+    ],
+    [
+     16.8,
+     55.8
+    ],
+    [
+     15.9889,
+     55.2526
+    ],
+    [
+     15.2,
+     54.7
+    ],
+    [
+     14.3,
+     54.5
+    ],
+    [
+     13.9,
+     54.25
+    ],
+    [
+     13.773,
+     54.1356
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "gustavus-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Gustavus' march, 1630-32",
+   "side": "anti",
+   "line": [
+    [
+     13.773,
+     54.1356
+    ],
+    [
+     13.7758,
+     54.0537
+    ],
+    [
+     14.0,
+     53.8
+    ],
+    [
+     14.2767,
+     53.6154
+    ],
+    [
+     14.551,
+     53.4302
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "wallenstein-1632",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Wallenstein, 1632",
+   "side": "habsburg",
+   "line": [
+    [
+     13.3775,
+     49.7477
+    ],
+    [
+     12.9187,
+     49.767
+    ],
+    [
+     12.4595,
+     49.7844
+    ],
+    [
+     12.0,
+     49.8
+    ],
+    [
+     11.6994,
+     49.7004
+    ],
+    [
+     11.4,
+     49.6
+    ],
+    [
+     10.9653,
+     49.4528
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "infante-1634",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "The Cardinal-Infante from Italy, 1634",
+   "side": "habsburg",
+   "line": [
+    [
+     9.1896,
+     45.4642
+    ],
+    [
+     9.5565,
+     45.7107
+    ],
+    [
+     9.9266,
+     45.9559
+    ],
+    [
+     10.3,
+     46.2
+    ],
+    [
+     10.4475,
+     46.5003
+    ],
+    [
+     10.5967,
+     46.8004
+    ],
+    [
+     10.7475,
+     47.1003
+    ],
+    [
+     10.9,
+     47.4
+    ],
+    [
+     10.8005,
+     47.65
+    ],
+    [
+     10.7,
+     47.9
+    ],
+    [
+     10.7985,
+     48.1346
+    ],
+    [
+     10.8979,
+     48.369
+    ],
+    [
+     10.7807,
+     48.718
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "baner-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Banér, 1636-39",
+   "side": "anti",
+   "line": [
+    [
+     14.551,
+     53.4302
+    ],
+    [
+     14.1018,
+     53.4885
+    ],
+    [
+     13.6515,
+     53.5451
+    ],
+    [
+     13.2,
+     53.6
+    ],
+    [
+     12.8409,
+     53.3823
+    ],
+    [
+     12.4855,
+     53.1636
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "bernard-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Bernard of Saxe-Weimar, 1638",
+   "side": "anti",
+   "line": [
+    [
+     7.7923,
+     47.5544
+    ],
+    [
+     7.65,
+     47.75
+    ],
+    [
+     7.5895,
+     48.0269
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "flanders-1643",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Army of Flanders to Rocroi, 1643",
+   "side": "habsburg",
+   "line": [
+    [
+     4.3525,
+     50.8467
+    ],
+    [
+     4.4266,
+     50.6234
+    ],
+    [
+     4.5,
+     50.4
+    ],
+    [
+     4.514,
+     50.1597
+    ],
+    [
+     4.5278,
+     49.9194
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "torstensson-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Torstensson, 1644-45",
+   "side": "anti",
+   "line": [
+    [
+     9.6,
+     56.0
+    ],
+    [
+     9.6618,
+     55.7001
+    ],
+    [
+     9.7227,
+     55.4001
+    ],
+    [
+     9.7827,
+     55.1001
+    ],
+    [
+     9.8418,
+     54.8001
+    ],
+    [
+     9.9,
+     54.5
+    ],
+    [
+     9.9343,
+     54.1834
+    ],
+    [
+     9.9681,
+     53.8668
+    ],
+    [
+     10.0013,
+     53.5502
+    ],
+    [
+     10.3444,
+     53.2942
+    ],
+    [
+     10.6835,
+     53.0372
+    ],
+    [
+     11.0185,
+     52.7793
+    ],
+    [
+     11.3495,
+     52.5204
+    ],
+    [
+     11.6767,
+     52.2607
+    ],
+    [
+     12.0,
+     52.0
+    ],
+    [
+     12.3058,
+     51.7815
+    ],
+    [
+     12.6087,
+     51.5623
+    ],
+    [
+     12.9087,
+     51.3423
+    ],
+    [
+     13.2057,
+     51.1215
+    ],
+    [
+     13.5,
+     50.9
+    ],
+    [
+     13.7511,
+     50.6511
+    ],
+    [
+     13.9995,
+     50.4017
+    ],
+    [
+     14.2454,
+     50.1517
+    ],
+    [
+     14.4886,
+     49.9013
+    ],
+    [
+     14.7294,
+     49.6503
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "wrangel-1646",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Wrangel and Turenne, 1646-48",
+   "side": "anti",
+   "line": [
+    [
+     9.5,
+     50.8
+    ],
+    [
+     9.65,
+     50.4595
+    ],
+    [
+     9.7978,
+     50.1189
+    ],
+    [
+     9.9435,
+     49.778
+    ],
+    [
+     10.1731,
+     49.4892
+    ],
+    [
+     10.4,
+     49.2
+    ],
+    [
+     10.4663,
+     48.9334
+    ],
+    [
+     10.5318,
+     48.6668
+    ],
+    [
+     10.5967,
+     48.4002
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "konigsmarck-1648",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Königsmarck to Prague, 1648",
+   "side": "anti",
+   "line": [
+    [
+     12.3704,
+     50.0794
+    ],
+    [
+     12.7076,
+     49.9698
+    ],
+    [
+     13.0433,
+     49.8592
+    ],
+    [
+     13.3775,
+     49.7477
+    ],
+    [
+     13.7238,
+     49.862
+    ],
+    [
+     14.0717,
+     49.9753
+    ],
+    [
+     14.4213,
+     50.0875
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "defenestration",
+   "title": "The Defenestration of Prague",
+   "time": "May 1618 - June 1619",
+   "narrative": "In May 1618 Protestant nobles led by Count Thurn confronted two of Ferdinand's Catholic governors in Prague Castle and threw them, with their secretary, out of a window. All three survived the fall. Thurn then set up a Protestant-dominated government, and the unrest spread to Silesia and to Upper and Lower Austria. For the Habsburgs the stakes were high: Bohemia carried an electoral vote and was among the richest lands of the Empire, yet the dynasty was short of money and dependent on Bavaria and Spain. By mid-June 1619 an army under Thurn stood outside Vienna.",
+   "positions": {
+    "bohemian-army": {
+     "at": [
+      16.426479,
+      48.289289
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bohemian-army",
+     "type": "march",
+     "path": [
+      [
+       14.365184,
+       50.105456
+      ],
+      [
+       15.5,
+       49.4
+      ],
+      [
+       16.61134,
+       49.19224
+      ],
+      [
+       16.5,
+       48.6
+      ],
+      [
+       16.426479,
+       48.289289
+      ]
+     ],
+     "label": "Thurn before Vienna, June 1619",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      13.790509,
+      50.357266
+     ],
+     "text": "23 May 1618: the Third Defenestration",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1618,
+    "month": 5,
+    "day": 23,
+    "end": {
+     "year": 1619,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     14.0,
+     49.6
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "wikidata": "Q42585",
+     "show": true
+    },
+    {
+     "name": "Defenestrations of Prague",
+     "wikidata": "Q374696",
+     "role": "23 May 1618"
+    },
+    {
+     "name": "Heinrich Matthias von Thurn",
+     "wikidata": "Q708618",
+     "role": "led the Bohemian revolt"
+    },
+    {
+     "name": "Ferdinand II, Holy Roman Emperor",
+     "wikidata": "Q150599",
+     "role": "king of Bohemia; the rebels' target"
+    }
+   ],
+   "features": {
+    "prague": {
+     "active": true
+    },
+    "vienna": {
+     "active": true
+    },
+    "bohemian-revolt": {
+     "active": true
+    },
+    "thurn-march": {
+     "active": true,
+     "line": [
+      [
+       14.4213,
+       50.0875
+      ],
+      [
+       14.7842,
+       49.8594
+      ],
+      [
+       15.1438,
+       49.6303
+      ],
+      [
+       15.5,
+       49.4
+      ],
+      [
+       15.8715,
+       49.3319
+      ],
+      [
+       16.2419,
+       49.2627
+      ],
+      [
+       16.6113,
+       49.1922
+      ],
+      [
+       16.5553,
+       48.8961
+      ],
+      [
+       16.5,
+       48.6
+      ],
+      [
+       16.436,
+       48.4042
+      ],
+      [
+       16.3725,
+       48.2084
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "white-mountain",
+   "title": "The Winter King and White Mountain",
+   "time": "August 1619 - November 1620",
+   "narrative": "In August 1619 the Bohemian Estates deposed Ferdinand and offered the crown to Frederick V of the Palatinate; days later Ferdinand was elected Emperor. Frederick entered Prague in October but lost support month by month. Saxony backed the Emperor, the Protestant Union declared its neutrality, and Maximilian of Bavaria paid for a combined Imperial and Catholic League army under Tilly and Bucquoy, which cleared Upper and Lower Austria, took western Bohemia and marched on Prague. On 8 November 1620 it routed the Bohemian army at White Mountain, and Frederick fled.",
+   "positions": {
+    "bohemian-army": {
+     "at": [
+      14.368488,
+      50.10531
+     ],
+     "state": "routed"
+    },
+    "league-1620": {
+     "at": [
+      14.270392,
+      50.05135
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "bohemian-army",
+     "type": "retreat",
+     "path": [
+      [
+       16.426479,
+       48.289289
+      ],
+      [
+       16.5,
+       48.6
+      ],
+      [
+       16.61134,
+       49.19224
+      ],
+      [
+       15.5,
+       49.4
+      ],
+      [
+       14.368488,
+       50.10531
+      ]
+     ],
+     "label": "back to Prague",
+     "conjectural": true
+    },
+    {
+     "unit": "league-1620",
+     "type": "march",
+     "path": [
+      [
+       11.64276,
+       48.182076
+      ],
+      [
+       13.0,
+       48.3
+      ],
+      [
+       14.2862,
+       48.30591
+      ],
+      [
+       14.1,
+       49.0
+      ],
+      [
+       13.7,
+       49.4
+      ],
+      [
+       13.37752,
+       49.74774
+      ],
+      [
+       14.0,
+       49.95
+      ],
+      [
+       14.270392,
+       50.05135
+      ]
+     ],
+     "label": "Tilly and Bucquoy",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      13.478613,
+      49.718602
+     ],
+     "text": "Austria cleared, western Bohemia occupied",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1619,
+    "month": 8,
+    "end": {
+     "year": 1620,
+     "month": 11,
+     "day": 9
+    }
+   },
+   "camera": {
+    "center": [
+     14.0,
+     49.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Bohemia",
+     "wikidata": "Q42585",
+     "show": true
+    },
+    {
+     "name": "Battle of White Mountain",
+     "wikidata": "Q4373",
+     "role": "Catholic victory, 8 November 1620"
+    },
+    {
+     "name": "Frederick V of the Palatinate",
+     "wikidata": "Q57195",
+     "role": "the Winter King"
+    },
+    {
+     "name": "Johann Tserclaes, Count of Tilly",
+     "wikidata": "Q155534",
+     "role": "Catholic League commander"
+    },
+    {
+     "name": "Maximilian I, Elector of Bavaria",
+     "wikidata": "Q57206",
+     "role": "funded the League army"
+    },
+    {
+     "name": "Catholic League",
+     "wikidata": "Q731814",
+     "role": "Bavarian-led alliance"
+    }
+   ],
+   "features": {
+    "thurn-march": {
+     "active": false
+    },
+    "white-mountain": {
+     "active": true,
+     "state": "contested"
+    },
+    "league-1620": {
+     "active": true,
+     "line": [
+      [
+       11.5754,
+       48.1371
+      ],
+      [
+       12.0492,
+       48.1934
+      ],
+      [
+       12.5241,
+       48.2477
+      ],
+      [
+       13.0,
+       48.3
+      ],
+      [
+       13.4287,
+       48.3036
+      ],
+      [
+       13.8574,
+       48.3055
+      ],
+      [
+       14.2862,
+       48.3059
+      ],
+      [
+       14.1937,
+       48.653
+      ],
+      [
+       14.1,
+       49.0
+      ],
+      [
+       13.9008,
+       49.2002
+      ],
+      [
+       13.7,
+       49.4
+      ],
+      [
+       13.5393,
+       49.574
+      ],
+      [
+       13.3775,
+       49.7477
+      ],
+      [
+       13.6881,
+       49.8493
+      ],
+      [
+       14.0,
+       49.95
+      ],
+      [
+       14.3194,
+       50.0783
+      ]
+     ]
+    },
+    "prague": {
+     "state": "captured",
+     "held_by": "habsburg",
+     "label": "Prague (taken 9 November 1620)"
+    }
+   },
+   "entry": 12
+  },
+  {
+   "id": "palatinate",
+   "title": "The Palatinate overrun",
+   "time": "October 1619 - August 1623",
+   "narrative": "Ferdinand gave Frederick's electoral vote and the Upper Palatinate to Maximilian, while a Spanish army under Córdoba occupied the Lower Palatinate in 1620 to guard the Spanish Road. Frederick's allies, mercenaries under Mansfeld and Christian of Brunswick and the Margrave of Baden, were beaten separately at Wimpfen in May 1622 and at Höchst in June. Mansfeld and Christian withdrew towards the Netherlands. Only Frankenthal, held by an English garrison, resisted until March 1623, and in August Tilly crushed Christian at Stadtlohn. The Palatinate was lost and the war had acquired Spanish and Dutch participants.",
+   "positions": {
+    "league-1620": {
+     "state": "hidden"
+    },
+    "bohemian-army": {
+     "state": "hidden"
+    },
+    "cordoba": {
+     "at": [
+      8.611789,
+      49.463319
+     ]
+    },
+    "mansfeld": {
+     "at": [
+      4.28715,
+      51.440521
+     ]
+    },
+    "tilly": {
+     "at": [
+      6.902848,
+      52.037786
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cordoba",
+     "type": "march",
+     "path": [
+      [
+       4.295517,
+       50.81976
+      ],
+      [
+       5.9,
+       50.0
+      ],
+      [
+       7.0,
+       49.8
+      ],
+      [
+       8.27363,
+       49.99952
+      ],
+      [
+       8.611789,
+       49.463319
+      ]
+     ],
+     "label": "Spanish army, 1620",
+     "conjectural": true
+    },
+    {
+     "unit": "mansfeld",
+     "type": "retreat",
+     "path": [
+      [
+       8.57471,
+       50.116876
+      ],
+      [
+       8.4,
+       49.3
+      ],
+      [
+       7.83182,
+       48.83874
+      ],
+      [
+       6.5,
+       49.4
+      ],
+      [
+       5.3,
+       49.9
+      ],
+      [
+       4.5497,
+       50.48294
+      ],
+      [
+       4.3,
+       51.0
+      ],
+      [
+       4.28715,
+       51.440521
+      ]
+     ],
+     "label": "to the Netherlands, 1622",
+     "conjectural": true
+    },
+    {
+     "unit": "tilly",
+     "type": "march",
+     "path": [
+      [
+       9.199745,
+       49.22418
+      ],
+      [
+       8.54667,
+       50.09889
+      ],
+      [
+       8.0,
+       51.0
+      ],
+      [
+       6.902848,
+       52.037786
+      ]
+     ],
+     "label": "Wimpfen, Höchst, Stadtlohn",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1619,
+    "month": 10,
+    "end": {
+     "year": 1623,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     7.8,
+     50.3
+    ],
+    "zoom": 5.7
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Electoral Palatinate",
+     "wikidata": "Q22880",
+     "show": true
+    },
+    {
+     "name": "Battle of Wimpfen",
+     "wikidata": "Q661764",
+     "role": "Tilly beats Baden, May 1622"
+    },
+    {
+     "name": "Battle of Höchst",
+     "wikidata": "Q661686",
+     "role": "Christian of Brunswick beaten, June 1622"
+    },
+    {
+     "name": "Battle of Stadtlohn",
+     "wikidata": "Q708574",
+     "role": "Christian beaten, August 1623"
+    },
+    {
+     "name": "Ernst von Mansfeld",
+     "wikidata": "Q441405",
+     "role": "mercenary commander for Frederick"
+    },
+    {
+     "name": "Christian of Brunswick",
+     "wikidata": "Q77229",
+     "role": "Protestant commander"
+    },
+    {
+     "name": "Heidelberg",
+     "wikidata": "Q2966",
+     "role": "Palatine capital"
+    }
+   ],
+   "features": {
+    "white-mountain": {
+     "state": null
+    },
+    "league-1620": {
+     "active": false
+    },
+    "bohemian-revolt": {
+     "active": false
+    },
+    "prague": {
+     "active": false
+    },
+    "vienna": {
+     "active": false
+    },
+    "heidelberg": {
+     "active": true,
+     "state": "captured",
+     "held_by": "habsburg",
+     "label": "Heidelberg (Imperial and Spanish, 1622)"
+    },
+    "wimpfen": {
+     "active": true
+    },
+    "hochst": {
+     "active": true
+    },
+    "stadtlohn": {
+     "active": true
+    },
+    "palatinate-region": {
+     "active": true
+    },
+    "cordoba-1619": {
+     "active": true,
+     "line": [
+      [
+       4.3525,
+       50.8467
+      ],
+      [
+       4.7446,
+       50.637
+      ],
+      [
+       5.1332,
+       50.4259
+      ],
+      [
+       5.5183,
+       50.2136
+      ],
+      [
+       5.9,
+       50.0
+      ],
+      [
+       6.2677,
+       49.9345
+      ],
+      [
+       6.6343,
+       49.8678
+      ],
+      [
+       7.0,
+       49.8
+      ],
+      [
+       7.4234,
+       49.8681
+      ],
+      [
+       7.8479,
+       49.9346
+      ],
+      [
+       8.2736,
+       49.9995
+      ],
+      [
+       8.3141,
+       49.7674
+      ],
+      [
+       8.3541,
+       49.5354
+      ]
+     ]
+    },
+    "mansfeld-1622": {
+     "active": true,
+     "line": [
+      [
+       8.5467,
+       50.0989
+      ],
+      [
+       8.4972,
+       49.8326
+      ],
+      [
+       8.4484,
+       49.5663
+      ],
+      [
+       8.4,
+       49.3
+      ],
+      [
+       8.1146,
+       49.0697
+      ],
+      [
+       7.8318,
+       48.8387
+      ],
+      [
+       7.3912,
+       49.0275
+      ],
+      [
+       6.9473,
+       49.2146
+      ],
+      [
+       6.5,
+       49.4
+      ],
+      [
+       6.1027,
+       49.568
+      ],
+      [
+       5.7027,
+       49.7347
+      ],
+      [
+       5.3,
+       49.9
+      ],
+      [
+       5.0519,
+       50.0948
+      ],
+      [
+       4.8018,
+       50.2892
+      ],
+      [
+       4.5497,
+       50.4829
+      ],
+      [
+       4.4255,
+       50.7415
+      ],
+      [
+       4.3,
+       51.0
+      ],
+      [
+       4.2936,
+       51.2472
+      ],
+      [
+       4.2871,
+       51.4945
+      ]
+     ]
+    }
+   },
+   "entry": 15
+  },
+  {
+   "id": "danes",
+   "title": "Christian IV comes in",
+   "time": "1625 - August 1626",
+   "narrative": "Christian IV of Denmark, Duke of Holstein and a prince of the Lower Saxon Circle, was chosen its war leader in May 1625, with Dutch and English money promised. Ferdinand answered by hiring Albrecht von Wallenstein to raise an army on the terms of conquest and plunder. Christian's plan was a three-pronged advance: he would come down the Weser while Mansfeld struck Wallenstein at Magdeburg. Mansfeld was beaten at Dessau Bridge in April 1626, and in August Tilly crushed the Danes at Lutter. Few of the promised subsidies arrived, and Mansfeld's army broke up after his death in November.",
+   "positions": {
+    "cordoba": {
+     "state": "hidden"
+    },
+    "mansfeld": {
+     "at": [
+      12.105544,
+      51.85663
+     ],
+     "state": "routed"
+    },
+    "wallenstein": {
+     "at": [
+      12.338657,
+      51.91059
+     ]
+    },
+    "christian-iv": {
+     "at": [
+      10.296986,
+      51.99388
+     ],
+     "state": "routed"
+    },
+    "tilly": {
+     "at": [
+      10.165617,
+      51.93992
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "mansfeld",
+     "type": "march",
+     "path": [
+      [
+       4.28715,
+       51.440521
+      ],
+      [
+       6.5,
+       51.8
+      ],
+      [
+       9.0,
+       52.3
+      ],
+      [
+       12.105544,
+       51.85663
+      ]
+     ],
+     "label": "recruiting anew, 1626",
+     "conjectural": true
+    },
+    {
+     "unit": "christian-iv",
+     "type": "march",
+     "path": [
+      [
+       9.84995,
+       53.478224
+      ],
+      [
+       9.23598,
+       52.94052
+      ],
+      [
+       9.0,
+       52.4
+      ],
+      [
+       9.4,
+       52.1
+      ],
+      [
+       10.296986,
+       51.99388
+      ]
+     ],
+     "label": "down the Weser",
+     "conjectural": true
+    },
+    {
+     "unit": "tilly",
+     "type": "march",
+     "path": [
+      [
+       6.902848,
+       52.037786
+      ],
+      [
+       8.5,
+       52.0
+      ],
+      [
+       9.4,
+       52.0
+      ],
+      [
+       10.165617,
+       51.93992
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1625,
+    "month": 5,
+    "end": {
+     "year": 1626,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     10.9,
+     52.4
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Denmark-Norway",
+     "wikidata": "Q62651",
+     "show": true
+    },
+    {
+     "name": "Christian IV of Denmark",
+     "wikidata": "Q153586",
+     "role": "war leader of the Lower Saxon Circle"
+    },
+    {
+     "name": "Albrecht von Wallenstein",
+     "wikidata": "Q153545",
+     "role": "raised the Emperor's own army"
+    },
+    {
+     "name": "Battle of Dessau Bridge",
+     "wikidata": "Q677121",
+     "role": "Mansfeld beaten, April 1626"
+    },
+    {
+     "name": "Battle of Lutter am Barenberge",
+     "wikidata": "Q629302",
+     "role": "Danes beaten, August 1626"
+    },
+    {
+     "name": "Ernst von Mansfeld",
+     "wikidata": "Q441405",
+     "role": "beaten at Dessau Bridge"
+    }
+   ],
+   "features": {
+    "dessau": {
+     "active": true,
+     "state": "contested"
+    },
+    "lutter": {
+     "active": true,
+     "state": "contested"
+    },
+    "stadtlohn": {
+     "active": false
+    },
+    "hochst": {
+     "active": false
+    },
+    "wimpfen": {
+     "active": false
+    },
+    "palatinate-region": {
+     "active": false
+    },
+    "heidelberg": {
+     "active": false
+    },
+    "cordoba-1619": {
+     "active": false
+    },
+    "mansfeld-1622": {
+     "active": false
+    },
+    "christian-1626": {
+     "active": true,
+     "line": [
+      [
+       9.0,
+       53.2
+      ],
+      [
+       9.236,
+       52.9405
+      ],
+      [
+       9.1173,
+       52.6703
+      ],
+      [
+       9.0,
+       52.4
+      ],
+      [
+       9.2007,
+       52.2502
+      ],
+      [
+       9.4,
+       52.1
+      ],
+      [
+       9.8199,
+       52.0342
+      ],
+      [
+       10.2386,
+       51.9669
+      ]
+     ]
+    }
+   },
+   "entry": 20
+  },
+  {
+   "id": "baltic-edict",
+   "title": "Wallenstein on the Baltic, and the Edict",
+   "time": "1627 - June 1629",
+   "narrative": "By the end of 1627 Wallenstein held Mecklenburg and Pomerania as well as Jutland, and meant to build a fleet on the Baltic. In 1628 Ferdinand made him Duke of Mecklenburg, which alarmed every German prince. His deputy Arnim besieged Stralsund from May but gave up on 4 August after Scots sent by Gustavus Adolphus arrived under Alexander Leslie. Peace came at Lübeck in June 1629: Christian kept Schleswig and Holstein but gave up Bremen and Verden. In March 1629 the Emperor had issued the Edict of Restitution, which would have redrawn nearly every boundary in north and central Germany.",
+   "positions": {
+    "mansfeld": {
+     "state": "hidden"
+    },
+    "christian-iv": {
+     "state": "hidden"
+    },
+    "tilly": {
+     "state": "hidden"
+    },
+    "wallenstein": {
+     "at": [
+      11.7,
+      53.7
+     ]
+    },
+    "arnim": {
+     "at": [
+      12.92793,
+      54.264664
+     ]
+    },
+    "stralsund-garrison": {
+     "at": [
+      13.105203,
+      54.318623
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "wallenstein",
+     "type": "march",
+     "path": [
+      [
+       12.338657,
+       51.91059
+      ],
+      [
+       11.4,
+       52.8
+      ],
+      [
+       11.26093,
+       53.13849
+      ],
+      [
+       11.7,
+       53.7
+      ]
+     ],
+     "label": "Duke of Mecklenburg, 1628",
+     "conjectural": true
+    },
+    {
+     "unit": "arnim",
+     "type": "march",
+     "path": [
+      [
+       11.290913,
+       53.16547
+      ],
+      [
+       11.26093,
+       53.13849
+      ],
+      [
+       11.9,
+       53.65
+      ],
+      [
+       12.3,
+       54.1
+      ],
+      [
+       12.92793,
+       54.264664
+      ]
+     ],
+     "label": "siege of Stralsund, 1628",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      11.2,
+      51.45
+     ],
+     "text": "March 1629: Edict of Restitution",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1627,
+    "month": 1,
+    "end": {
+     "year": 1629,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     11.6,
+     53.2
+    ],
+    "zoom": 5.9
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Denmark-Norway",
+     "wikidata": "Q62651",
+     "show": true
+    },
+    {
+     "name": "Siege of Stralsund",
+     "wikidata": "Q2612839",
+     "role": "abandoned 4 August 1628"
+    },
+    {
+     "name": "Edict of Restitution",
+     "wikidata": "Q703097",
+     "role": "6 March 1629"
+    },
+    {
+     "name": "Albrecht von Wallenstein",
+     "wikidata": "Q153545",
+     "role": "Duke of Mecklenburg from 1628"
+    },
+    {
+     "name": "Christian IV of Denmark",
+     "wikidata": "Q153586",
+     "role": "made peace at Lübeck, June 1629"
+    },
+    {
+     "name": "Gustavus Adolphus",
+     "wikidata": "Q52938",
+     "role": "sent Scots to Stralsund"
+    }
+   ],
+   "features": {
+    "dessau": {
+     "active": false
+    },
+    "lutter": {
+     "active": false
+    },
+    "christian-1626": {
+     "active": false
+    },
+    "stralsund": {
+     "active": true,
+     "state": "held",
+     "held_by": "anti",
+     "label": "Stralsund (held out, 1628)"
+    },
+    "lubeck": {
+     "active": true
+    },
+    "north-1628": {
+     "active": true
+    },
+    "wallenstein-baltic": {
+     "active": true,
+     "line": [
+      [
+       11.6401,
+       52.1315
+      ],
+      [
+       11.521,
+       52.4658
+      ],
+      [
+       11.4,
+       52.8
+      ],
+      [
+       11.2609,
+       53.1385
+      ],
+      [
+       11.5785,
+       53.3947
+      ],
+      [
+       11.9,
+       53.65
+      ],
+      [
+       12.0989,
+       53.8752
+      ],
+      [
+       12.3,
+       54.1
+      ],
+      [
+       12.69,
+       54.2054
+      ],
+      [
+       13.0821,
+       54.3096
+      ]
+     ]
+    }
+   },
+   "entry": 31
+  },
+  {
+   "id": "landing",
+   "title": "Gustavus Adolphus lands in Pomerania",
+   "time": "June - July 1630",
+   "narrative": "Sweden's King Gustavus Adolphus, freed by the Truce of Altmark in September 1629 from his war with Poland-Lithuania and encouraged by Cardinal Richelieu, crossed the Baltic in June 1630 with nearly 18,000 men and landed in Pomerania. The traditional landing place is on Usedom, off the mouth of the Oder. He then used Stralsund as his bridgehead and marched up the Oder towards Stettin, and forced the Duke of Pomerania into an alliance. The Swedes found little German support: Saxony and Brandenburg both held back, and the only ally of 1630 was the Administrator of Magdeburg.",
+   "positions": {
+    "wallenstein": {
+     "state": "hidden"
+    },
+    "arnim": {
+     "state": "hidden"
+    },
+    "gustavus": {
+     "at": [
+      13.726999,
+      54.16257
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gustavus",
+     "type": "sail",
+     "path": [
+      [
+       17.965322,
+       59.271161
+      ],
+      [
+       18.6,
+       58.4
+      ],
+      [
+       17.6,
+       57.3
+      ],
+      [
+       16.8,
+       55.8
+      ],
+      [
+       15.2,
+       54.7
+      ],
+      [
+       14.3,
+       54.5
+      ],
+      [
+       13.9,
+       54.25
+      ],
+      [
+       13.726999,
+       54.16257
+      ]
+     ],
+     "label": "c. 18,000 men",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.172155,
+      54.297468
+     ],
+     "text": "June 1630: the Swedes land (Usedom, traditional)",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1630,
+    "month": 6,
+    "end": {
+     "year": 1630,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     14.5,
+     55.6
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "show": true
+    },
+    {
+     "name": "Gustavus Adolphus",
+     "wikidata": "Q52938",
+     "role": "landed in Pomerania, June 1630"
+    },
+    {
+     "name": "Cardinal Richelieu",
+     "wikidata": "Q26702",
+     "role": "helped end the Polish war"
+    },
+    {
+     "name": "Axel Oxenstierna",
+     "wikidata": "Q155127",
+     "role": "Swedish chancellor"
+    }
+   ],
+   "features": {
+    "north-1628": {
+     "active": false
+    },
+    "lubeck": {
+     "active": false
+    },
+    "wallenstein-baltic": {
+     "active": false
+    },
+    "pomerania-1630": {
+     "active": true
+    },
+    "gustavus-sea": {
+     "active": true,
+     "line": [
+      [
+       18.0711,
+       59.3251
+      ],
+      [
+       18.3391,
+       58.8628
+      ],
+      [
+       18.6,
+       58.4
+      ],
+      [
+       18.0924,
+       57.851
+      ],
+      [
+       17.6,
+       57.3
+      ],
+      [
+       17.1921,
+       56.5506
+      ],
+      [
+       16.8,
+       55.8
+      ],
+      [
+       15.9889,
+       55.2526
+      ],
+      [
+       15.2,
+       54.7
+      ],
+      [
+       14.3,
+       54.5
+      ],
+      [
+       13.9,
+       54.25
+      ],
+      [
+       13.773,
+       54.1356
+      ]
+     ]
+    },
+    "stralsund": {
+     "state": "held",
+     "held_by": "anti",
+     "label": "Stralsund (Swedish bridgehead)"
+    },
+    "stettin": {
+     "active": true
+    }
+   },
+   "entry": 37
+  },
+  {
+   "id": "magdeburg",
+   "title": "Brandenburg, Bärwalde and Magdeburg",
+   "time": "July 1630 - May 1631",
+   "narrative": "Gustavus took Stettin and pushed up the Oder, storming Küstrin and Frankfurt an der Oder and training his guns on Berlin to force the Elector of Brandenburg to side with him. Under the Treaty of Bärwalde in 1631 France agreed to pay the Swedes 400,000 thalers a year, enough for 36,000 men. Meanwhile Tilly besieged Magdeburg, and on 20 May 1631 his army stormed it. The city burned; about 20,000 people died, the worst massacre of the war, and the Protestant princes drew the lesson that Imperial victory could mean this.",
+   "positions": {
+    "gustavus": {
+     "at": [
+      13.602033,
+      52.481417
+     ]
+    },
+    "tilly": {
+     "at": [
+      11.537527,
+      52.095507
+     ],
+     "state": "engaged"
+    },
+    "stralsund-garrison": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "gustavus",
+     "type": "march",
+     "path": [
+      [
+       13.726999,
+       54.16257
+      ],
+      [
+       13.77578,
+       54.05365
+      ],
+      [
+       14.0,
+       53.8
+      ],
+      [
+       14.55096,
+       53.43018
+      ],
+      [
+       14.6,
+       53.0
+      ],
+      [
+       14.65363,
+       52.58987
+      ],
+      [
+       14.54945,
+       52.34123
+      ],
+      [
+       13.602033,
+       52.481417
+      ]
+     ],
+     "label": "Stettin, Küstrin, Berlin",
+     "conjectural": true
+    },
+    {
+     "unit": "tilly",
+     "type": "march",
+     "path": [
+      [
+       10.267793,
+       51.99388
+      ],
+      [
+       10.9,
+       52.0
+      ],
+      [
+       11.537527,
+       52.095507
+      ]
+     ],
+     "label": "siege and sack",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.226098,
+      52.32933
+     ],
+     "text": "About 20,000 dead in the sack",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1630,
+    "month": 7,
+    "end": {
+     "year": 1631,
+     "month": 5,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     12.9,
+     52.7
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "show": true
+    },
+    {
+     "name": "Sack of Magdeburg",
+     "wikidata": "Q698045",
+     "role": "20-24 May 1631"
+    },
+    {
+     "name": "Johann Tserclaes, Count of Tilly",
+     "wikidata": "Q155534",
+     "role": "stormed Magdeburg"
+    },
+    {
+     "name": "Gustavus Adolphus",
+     "wikidata": "Q52938",
+     "role": "advanced up the Oder"
+    },
+    {
+     "name": "Brandenburg-Prussia",
+     "wikidata": "Q157367",
+     "role": "coerced to the Swedish side"
+    },
+    {
+     "name": "Magdeburg",
+     "wikidata": "Q1733",
+     "role": "burned and sacked"
+    }
+   ],
+   "features": {
+    "gustavus-sea": {
+     "active": false
+    },
+    "gustavus-march": {
+     "active": true,
+     "line": [
+      [
+       13.773,
+       54.1356
+      ],
+      [
+       13.7758,
+       54.0537
+      ],
+      [
+       14.0,
+       53.8
+      ],
+      [
+       14.2767,
+       53.6154
+      ],
+      [
+       14.551,
+       53.4302
+      ],
+      [
+       14.5756,
+       53.2151
+      ],
+      [
+       14.6,
+       53.0
+      ],
+      [
+       14.6269,
+       52.7949
+      ],
+      [
+       14.6536,
+       52.5899
+      ],
+      [
+       14.5495,
+       52.3412
+      ],
+      [
+       14.1657,
+       52.4012
+      ],
+      [
+       13.7809,
+       52.4599
+      ],
+      [
+       13.3951,
+       52.5174
+      ]
+     ]
+    },
+    "magdeburg": {
+     "active": true,
+     "state": "burning",
+     "label": "Magdeburg (sacked 20 May 1631)"
+    },
+    "berlin": {
+     "active": true
+    }
+   },
+   "entry": 43
+  },
+  {
+   "id": "breitenfeld",
+   "title": "Breitenfeld",
+   "time": "17 September 1631",
+   "narrative": "After Magdeburg the Elector of Saxony joined Gustavus, and Tilly's army, based at Leipzig, faced the combined Swedish and Saxon force outside Breitenfeld. Tilly's horsemen routed the Saxons and then tried to envelop the Swedes, but the Swedish army regrouped and counter-attacked until Tilly's army broke, with heavy losses. It was the Protestant side's first great victory, and it opened the road to southern Germany. Saxony, Hesse-Kassel and Brandenburg now made common cause with the Swedes, backed by French money.",
+   "positions": {
+    "tilly": {
+     "at": [
+      12.39099,
+      51.417986
+     ],
+     "state": "routed"
+    },
+    "gustavus": {
+     "at": [
+      12.27567,
+      51.37302
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "tilly",
+     "type": "march",
+     "path": [
+      [
+       11.537527,
+       52.095507
+      ],
+      [
+       11.9,
+       51.8
+      ],
+      [
+       12.39099,
+       51.417986
+      ]
+     ],
+     "label": "from Magdeburg",
+     "conjectural": true
+    },
+    {
+     "unit": "gustavus",
+     "type": "march",
+     "path": [
+      [
+       13.602033,
+       52.481417
+      ],
+      [
+       12.64303,
+       51.86641
+      ],
+      [
+       12.45,
+       51.6
+      ],
+      [
+       12.27567,
+       51.37302
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1631,
+    "month": 9,
+    "day": 17
+   },
+   "camera": {
+    "center": [
+     12.4,
+     51.9
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "show": true
+    },
+    {
+     "name": "Electorate of Saxony",
+     "wikidata": "Q156199",
+     "show": true
+    },
+    {
+     "name": "Battle of Breitenfeld",
+     "wikidata": "Q205379",
+     "role": "Swedish-Saxon victory"
+    },
+    {
+     "name": "Gustavus Adolphus",
+     "wikidata": "Q52938",
+     "role": "victor"
+    },
+    {
+     "name": "Johann Tserclaes, Count of Tilly",
+     "wikidata": "Q155534",
+     "role": "beaten"
+    },
+    {
+     "name": "Leipzig",
+     "wikidata": "Q2079",
+     "role": "Tilly's base"
+    }
+   ],
+   "features": {
+    "magdeburg": {
+     "state": "destroyed",
+     "label": "Magdeburg (destroyed, May 1631)"
+    },
+    "berlin": {
+     "active": false
+    },
+    "stettin": {
+     "active": false
+    },
+    "stralsund": {
+     "active": false
+    },
+    "pomerania-1630": {
+     "active": false
+    },
+    "breitenfeld": {
+     "active": true,
+     "state": "contested"
+    },
+    "leipzig": {
+     "active": true
+    },
+    "gustavus-march": {
+     "line": [
+      [
+       13.773,
+       54.1356
+      ],
+      [
+       13.7758,
+       54.0537
+      ],
+      [
+       14.0,
+       53.8
+      ],
+      [
+       14.2767,
+       53.6154
+      ],
+      [
+       14.551,
+       53.4302
+      ],
+      [
+       14.5756,
+       53.2151
+      ],
+      [
+       14.6,
+       53.0
+      ],
+      [
+       14.6269,
+       52.7949
+      ],
+      [
+       14.6536,
+       52.5899
+      ],
+      [
+       14.5495,
+       52.3412
+      ],
+      [
+       14.1657,
+       52.4012
+      ],
+      [
+       13.7809,
+       52.4599
+      ],
+      [
+       13.3951,
+       52.5174
+      ],
+      [
+       13.142,
+       52.3009
+      ],
+      [
+       12.8913,
+       52.0839
+      ],
+      [
+       12.643,
+       51.8664
+      ],
+      [
+       12.45,
+       51.6
+      ],
+      [
+       12.3333,
+       51.4
+      ]
+     ]
+    }
+   },
+   "entry": 45
+  },
+  {
+   "id": "lech-nuremberg",
+   "title": "Rain and the Alte Veste",
+   "time": "October 1631 - September 1632",
+   "narrative": "Gustavus turned south into the German heartland. On 15 April 1632 he forced the Lech at Rain against Tilly, who died of his wounds, and Bavaria lay open. But his army was now far from its Baltic bases. Wallenstein, recalled by the Emperor, joined Maximilian and set up at Fürth, across the Swedish supply lines, so that Gustavus found himself bottled up in Nuremberg. On 3 September, in the biggest assault of the war, the Swedes attacked the Imperial camp near the Alte Veste and were bloodily repulsed, perhaps the greatest blunder of Gustavus' career.",
+   "positions": {
+    "gustavus": {
+     "at": [
+      11.008128,
+      49.471856
+     ],
+     "state": "ready"
+    },
+    "tilly": {
+     "at": [
+      10.85802,
+      48.65052
+     ],
+     "state": "destroyed"
+    },
+    "wallenstein": {
+     "at": [
+      11.034451,
+      49.4258
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "gustavus",
+     "type": "march",
+     "path": [
+      [
+       12.27567,
+       51.37302
+      ],
+      [
+       11.02874,
+       50.9778
+      ],
+      [
+       9.94348,
+       49.77804
+      ],
+      [
+       10.4,
+       49.2
+      ],
+      [
+       10.78073,
+       48.71804
+      ],
+      [
+       10.9125,
+       48.6775
+      ],
+      [
+       10.9,
+       49.0
+      ],
+      [
+       11.008128,
+       49.471856
+      ]
+     ],
+     "label": "Rain, then Nuremberg",
+     "conjectural": true
+    },
+    {
+     "unit": "tilly",
+     "type": "march",
+     "path": [
+      [
+       12.39099,
+       51.417986
+      ],
+      [
+       11.0,
+       50.8
+      ],
+      [
+       11.2,
+       49.6
+      ],
+      [
+       10.85802,
+       48.65052
+      ]
+     ],
+     "label": "Tilly mortally wounded at Rain",
+     "conjectural": true
+    },
+    {
+     "unit": "wallenstein",
+     "type": "march",
+     "path": [
+      [
+       13.419274,
+       49.77472
+      ],
+      [
+       12.0,
+       49.8
+      ],
+      [
+       11.4,
+       49.6
+      ],
+      [
+       11.034451,
+       49.4258
+      ]
+     ],
+     "label": "Wallenstein at Fürth",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1631,
+    "month": 10,
+    "end": {
+     "year": 1632,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     11.4,
+     49.9
+    ],
+    "zoom": 6.1
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "show": true
+    },
+    {
+     "name": "Electorate of Bavaria",
+     "wikidata": "Q256961",
+     "show": true
+    },
+    {
+     "name": "Battle of Rain",
+     "wikidata": "Q703436",
+     "role": "Lech crossed, April 1632"
+    },
+    {
+     "name": "Battle of the Alte Veste",
+     "wikidata": "Q2002331",
+     "role": "Swedish assault repulsed, September 1632"
+    },
+    {
+     "name": "Albrecht von Wallenstein",
+     "wikidata": "Q153545",
+     "role": "Imperial generalissimo"
+    },
+    {
+     "name": "Maximilian I, Elector of Bavaria",
+     "wikidata": "Q57206",
+     "role": "retreated from the Lech"
+    },
+    {
+     "name": "Nuremberg",
+     "wikidata": "Q2090",
+     "role": "Swedish base"
+    }
+   ],
+   "features": {
+    "breitenfeld": {
+     "state": null
+    },
+    "leipzig": {
+     "active": false
+    },
+    "rain": {
+     "active": true
+    },
+    "alte-veste": {
+     "active": true
+    },
+    "nuremberg": {
+     "active": true
+    },
+    "sweden-south": {
+     "active": true
+    },
+    "gustavus-march": {
+     "line": [
+      [
+       13.773,
+       54.1356
+      ],
+      [
+       13.7758,
+       54.0537
+      ],
+      [
+       14.0,
+       53.8
+      ],
+      [
+       14.2767,
+       53.6154
+      ],
+      [
+       14.551,
+       53.4302
+      ],
+      [
+       14.5756,
+       53.2151
+      ],
+      [
+       14.6,
+       53.0
+      ],
+      [
+       14.6269,
+       52.7949
+      ],
+      [
+       14.6536,
+       52.5899
+      ],
+      [
+       14.5495,
+       52.3412
+      ],
+      [
+       14.1657,
+       52.4012
+      ],
+      [
+       13.7809,
+       52.4599
+      ],
+      [
+       13.3951,
+       52.5174
+      ],
+      [
+       13.142,
+       52.3009
+      ],
+      [
+       12.8913,
+       52.0839
+      ],
+      [
+       12.643,
+       51.8664
+      ],
+      [
+       12.45,
+       51.6
+      ],
+      [
+       12.3333,
+       51.4
+      ],
+      [
+       11.8958,
+       51.2609
+      ],
+      [
+       11.4609,
+       51.1201
+      ],
+      [
+       11.0287,
+       50.9778
+      ],
+      [
+       10.7522,
+       50.6788
+      ],
+      [
+       10.4792,
+       50.3792
+      ],
+      [
+       10.2097,
+       50.0789
+      ],
+      [
+       9.9435,
+       49.778
+      ],
+      [
+       10.1731,
+       49.4892
+      ],
+      [
+       10.4,
+       49.2
+      ],
+      [
+       10.5913,
+       48.9592
+      ],
+      [
+       10.7807,
+       48.718
+      ],
+      [
+       10.9125,
+       48.6775
+      ],
+      [
+       10.9,
+       49.0
+      ],
+      [
+       10.9882,
+       49.227
+      ],
+      [
+       11.0773,
+       49.4539
+      ]
+     ]
+    },
+    "wallenstein-1632": {
+     "active": true,
+     "line": [
+      [
+       13.3775,
+       49.7477
+      ],
+      [
+       12.9187,
+       49.767
+      ],
+      [
+       12.4595,
+       49.7844
+      ],
+      [
+       12.0,
+       49.8
+      ],
+      [
+       11.6994,
+       49.7004
+      ],
+      [
+       11.4,
+       49.6
+      ],
+      [
+       10.9653,
+       49.4528
+      ]
+     ]
+    }
+   },
+   "entry": 48
+  },
+  {
+   "id": "lutzen",
+   "title": "Lützen and the loss of the king",
+   "time": "November 1632 - February 1634",
+   "narrative": "Both armies marched north into Saxony, and on 16 November 1632 they clashed at Lützen. Swedish infantry were thrown back by Pappenheim's horse, and Gustavus was killed as they fell back, but his officers re-formed and carried the Imperial centre before nightfall. Wallenstein left the field, abandoning his wounded and many guns. Most judge it a Swedish victory, though a costly one. Chancellor Oxenstierna took over the Swedish cause, the Heilbronn League was formed in April 1633, and in February 1634, suspected of treating with the enemy, Wallenstein was murdered at Cheb.",
+   "positions": {
+    "tilly": {
+     "state": "hidden"
+    },
+    "gustavus": {
+     "at": [
+      12.099176,
+      51.2408
+     ],
+     "state": "engaged"
+    },
+    "wallenstein": {
+     "at": [
+      12.214164,
+      51.29476
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "gustavus",
+     "type": "march",
+     "path": [
+      [
+       11.008128,
+       49.471856
+      ],
+      [
+       11.0,
+       50.0
+      ],
+      [
+       11.02874,
+       50.9778
+      ],
+      [
+       11.8,
+       51.0
+      ],
+      [
+       12.099176,
+       51.2408
+      ]
+     ],
+     "label": "Gustavus falls at Lützen",
+     "conjectural": true
+    },
+    {
+     "unit": "wallenstein",
+     "type": "march",
+     "path": [
+      [
+       11.034451,
+       49.4258
+      ],
+      [
+       11.6,
+       50.2
+      ],
+      [
+       12.0,
+       50.8
+      ],
+      [
+       12.214164,
+       51.29476
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.37035,
+      50.07936
+     ],
+     "text": "Wallenstein murdered here, 25 February 1634",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1632,
+    "month": 11,
+    "day": 16,
+    "end": {
+     "year": 1634,
+     "month": 2,
+     "day": 25
+    }
+   },
+   "camera": {
+    "center": [
+     11.8,
+     50.6
+    ],
+    "zoom": 5.9
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "show": true
+    },
+    {
+     "name": "Electorate of Saxony",
+     "wikidata": "Q156199",
+     "show": true
+    },
+    {
+     "name": "Battle of Lützen",
+     "wikidata": "Q167259",
+     "role": "16 November 1632"
+    },
+    {
+     "name": "Gustavus Adolphus",
+     "wikidata": "Q52938",
+     "role": "killed"
+    },
+    {
+     "name": "Albrecht von Wallenstein",
+     "wikidata": "Q153545",
+     "role": "killed at Cheb, 25 February 1634"
+    },
+    {
+     "name": "Axel Oxenstierna",
+     "wikidata": "Q155127",
+     "role": "took over the Swedish cause"
+    },
+    {
+     "name": "Heilbronn League",
+     "wikidata": "Q523454",
+     "role": "April 1633"
+    }
+   ],
+   "features": {
+    "rain": {
+     "active": false
+    },
+    "alte-veste": {
+     "active": false
+    },
+    "wallenstein-1632": {
+     "line": [
+      [
+       13.3775,
+       49.7477
+      ],
+      [
+       12.9187,
+       49.767
+      ],
+      [
+       12.4595,
+       49.7844
+      ],
+      [
+       12.0,
+       49.8
+      ],
+      [
+       11.6994,
+       49.7004
+      ],
+      [
+       11.4,
+       49.6
+      ],
+      [
+       10.9653,
+       49.4528
+      ],
+      [
+       11.1747,
+       49.7022
+      ],
+      [
+       11.3862,
+       49.9513
+      ],
+      [
+       11.6,
+       50.2
+      ],
+      [
+       11.7987,
+       50.5002
+      ],
+      [
+       12.0,
+       50.8
+      ],
+      [
+       12.0779,
+       51.0339
+      ],
+      [
+       12.1567,
+       51.2678
+      ]
+     ]
+    },
+    "gustavus-march": {
+     "line": [
+      [
+       13.773,
+       54.1356
+      ],
+      [
+       13.7758,
+       54.0537
+      ],
+      [
+       14.0,
+       53.8
+      ],
+      [
+       14.2767,
+       53.6154
+      ],
+      [
+       14.551,
+       53.4302
+      ],
+      [
+       14.5756,
+       53.2151
+      ],
+      [
+       14.6,
+       53.0
+      ],
+      [
+       14.6269,
+       52.7949
+      ],
+      [
+       14.6536,
+       52.5899
+      ],
+      [
+       14.5495,
+       52.3412
+      ],
+      [
+       14.1657,
+       52.4012
+      ],
+      [
+       13.7809,
+       52.4599
+      ],
+      [
+       13.3951,
+       52.5174
+      ],
+      [
+       13.142,
+       52.3009
+      ],
+      [
+       12.8913,
+       52.0839
+      ],
+      [
+       12.643,
+       51.8664
+      ],
+      [
+       12.45,
+       51.6
+      ],
+      [
+       12.3333,
+       51.4
+      ],
+      [
+       11.8958,
+       51.2609
+      ],
+      [
+       11.4609,
+       51.1201
+      ],
+      [
+       11.0287,
+       50.9778
+      ],
+      [
+       10.7522,
+       50.6788
+      ],
+      [
+       10.4792,
+       50.3792
+      ],
+      [
+       10.2097,
+       50.0789
+      ],
+      [
+       9.9435,
+       49.778
+      ],
+      [
+       10.1731,
+       49.4892
+      ],
+      [
+       10.4,
+       49.2
+      ],
+      [
+       10.5913,
+       48.9592
+      ],
+      [
+       10.7807,
+       48.718
+      ],
+      [
+       10.9125,
+       48.6775
+      ],
+      [
+       10.9,
+       49.0
+      ],
+      [
+       10.9882,
+       49.227
+      ],
+      [
+       11.0773,
+       49.4539
+      ],
+      [
+       11.0389,
+       49.7269
+      ],
+      [
+       11.0,
+       50.0
+      ],
+      [
+       11.0094,
+       50.3259
+      ],
+      [
+       11.019,
+       50.6519
+      ],
+      [
+       11.0287,
+       50.9778
+      ],
+      [
+       11.4143,
+       50.9895
+      ],
+      [
+       11.8,
+       51.0
+      ],
+      [
+       12.1567,
+       51.2678
+      ]
+     ]
+    },
+    "lutzen": {
+     "active": true,
+     "state": "contested"
+    },
+    "heilbronn": {
+     "active": true
+    },
+    "magdeburg": {
+     "active": false
+    }
+   },
+   "entry": 55
+  },
+  {
+   "id": "nordlingen",
+   "title": "Nördlingen: the Swedes driven out",
+   "time": "5-6 September 1634",
+   "narrative": "With Wallenstein gone, Spain took the lead in the south. The Cardinal-Infante Ferdinand raised some 18,000 men in Italy and marched north to join 15,000 Imperial troops at Donauwörth on 2 September 1634. Four days later, with the Swedish garrison of Nördlingen under siege, Horn and Bernard of Saxe-Weimar marched to its relief, underestimating the odds. After a day of fighting their assaults failed, and their retreat became a rout. Horn was captured, and Sweden lost southern Germany. Spain also regained the road to Flanders.",
+   "positions": {
+    "gustavus": {
+     "state": "hidden"
+    },
+    "wallenstein": {
+     "state": "hidden"
+    },
+    "infante": {
+     "at": [
+      10.567758,
+      48.769587
+     ],
+     "state": "engaged"
+    },
+    "horn-bernard": {
+     "at": [
+      10.376592,
+      48.850526
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "infante",
+     "type": "march",
+     "path": [
+      [
+       9.228098,
+       45.500163
+      ],
+      [
+       10.3,
+       46.2
+      ],
+      [
+       10.9,
+       47.4
+      ],
+      [
+       10.7,
+       47.9
+      ],
+      [
+       10.89795,
+       48.36903
+      ],
+      [
+       10.78073,
+       48.71804
+      ],
+      [
+       10.567758,
+       48.769587
+      ]
+     ],
+     "label": "18,000 from Italy",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1634,
+    "month": 9,
+    "day": 2,
+    "end": {
+     "year": 1634,
+     "month": 9,
+     "day": 6
+    }
+   },
+   "camera": {
+    "center": [
+     10.6,
+     47.9
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "show": true
+    },
+    {
+     "name": "Electorate of Bavaria",
+     "wikidata": "Q256961",
+     "show": true
+    },
+    {
+     "name": "Battle of Nördlingen",
+     "wikidata": "Q312212",
+     "role": "Imperial-Spanish victory"
+    },
+    {
+     "name": "Cardinal-Infante Ferdinand",
+     "wikidata": "Q559041",
+     "role": "brought a Spanish army from Italy"
+    },
+    {
+     "name": "Bernard of Saxe-Weimar",
+     "wikidata": "Q61118",
+     "role": "Swedish-German commander"
+    },
+    {
+     "name": "Ferdinand III, Holy Roman Emperor",
+     "wikidata": "Q150575",
+     "role": "King of Hungary; Imperial commander"
+    }
+   ],
+   "features": {
+    "lutzen": {
+     "state": null
+    },
+    "heilbronn": {
+     "active": false
+    },
+    "nordlingen": {
+     "active": true,
+     "state": "contested"
+    },
+    "infante-1634": {
+     "active": true,
+     "line": [
+      [
+       9.1896,
+       45.4642
+      ],
+      [
+       9.5565,
+       45.7107
+      ],
+      [
+       9.9266,
+       45.9559
+      ],
+      [
+       10.3,
+       46.2
+      ],
+      [
+       10.4475,
+       46.5003
+      ],
+      [
+       10.5967,
+       46.8004
+      ],
+      [
+       10.7475,
+       47.1003
+      ],
+      [
+       10.9,
+       47.4
+      ],
+      [
+       10.8005,
+       47.65
+      ],
+      [
+       10.7,
+       47.9
+      ],
+      [
+       10.7985,
+       48.1346
+      ],
+      [
+       10.8979,
+       48.369
+      ],
+      [
+       10.7807,
+       48.718
+      ]
+     ]
+    },
+    "sweden-south": {
+     "active": false
+    },
+    "gustavus-march": {
+     "active": false
+    },
+    "wallenstein-1632": {
+     "active": false
+    },
+    "nuremberg": {
+     "active": false
+    }
+   },
+   "entry": 56
+  },
+  {
+   "id": "french-entry",
+   "title": "France enters the war",
+   "time": "May 1635 - October 1636",
+   "narrative": "Nördlingen did not end the war but widened it. Richelieu paid Sweden, hired Bernard of Saxe-Weimar and in May 1635 began the Franco-Spanish War. A few days later the Peace of Prague had Ferdinand II withdraw the Edict of Restitution and brought most German states to his side, so the conflict stopped being a civil war inside the Empire. France invaded the Spanish Netherlands and failed, and in 1636 a Spanish thrust frightened Paris. In October the Swedes under Banér crushed the Imperial-Saxon army at Wittstock, restoring their hold on the north-east.",
+   "positions": {
+    "infante": {
+     "state": "hidden"
+    },
+    "horn-bernard": {
+     "state": "hidden"
+    },
+    "baner": {
+     "at": [
+      12.440499,
+      53.127627
+     ],
+     "state": "engaged"
+    },
+    "imperial-saxon": {
+     "at": [
+      12.545501,
+      53.19058
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "baner",
+     "type": "march",
+     "path": [
+      [
+       14.490583,
+       53.4032
+      ],
+      [
+       13.2,
+       53.6
+      ],
+      [
+       12.440499,
+       53.127627
+      ]
+     ],
+     "label": "Banér to Wittstock",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      3.640323,
+      50.576944
+     ],
+     "text": "May 1635: French invasion of the Spanish Netherlands fails",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1635,
+    "month": 5,
+    "end": {
+     "year": 1636,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     9.0,
+     51.5
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "show": true
+    },
+    {
+     "name": "Peace of Prague",
+     "wikidata": "Q1455240",
+     "role": "30 May 1635"
+    },
+    {
+     "name": "Battle of Wittstock",
+     "wikidata": "Q428972",
+     "role": "Swedish victory, 4 October 1636"
+    },
+    {
+     "name": "Cardinal Richelieu",
+     "wikidata": "Q26702",
+     "role": "brought France in"
+    },
+    {
+     "name": "Catholic League",
+     "wikidata": "Q731814",
+     "role": "dissolved by the peace"
+    }
+   ],
+   "features": {
+    "nordlingen": {
+     "state": null
+    },
+    "infante-1634": {
+     "active": false
+    },
+    "wittstock": {
+     "active": true,
+     "state": "contested"
+    },
+    "baner-march": {
+     "active": true,
+     "line": [
+      [
+       14.551,
+       53.4302
+      ],
+      [
+       14.1018,
+       53.4885
+      ],
+      [
+       13.6515,
+       53.5451
+      ],
+      [
+       13.2,
+       53.6
+      ],
+      [
+       12.8409,
+       53.3823
+      ],
+      [
+       12.4855,
+       53.1636
+      ]
+     ]
+    }
+   },
+   "entry": 59
+  },
+  {
+   "id": "rhine-saxony",
+   "title": "The Rhine, Bohemia and Saxony",
+   "time": "March 1638 - December 1642",
+   "narrative": "Bernard of Saxe-Weimar, in French pay, destroyed an Imperial army at Rheinfelden in March 1638 and took Breisach in December, cutting the Spanish Road. After his death in 1639 his troops joined the Swedes under Banér, who beat the Saxons at Chemnitz in April 1639 and invaded Bohemia in May. In January 1641 the Swedes made a surprise strike on the Imperial Diet at Regensburg. Torstensson, who succeeded Banér, defeated the Imperial army of Archduke Leopold Wilhelm at the second Breitenfeld on 23 October 1642 and took Leipzig in December.",
+   "positions": {
+    "imperial-saxon": {
+     "state": "hidden"
+    },
+    "bernard": {
+     "at": [
+      7.508807,
+      47.99989
+     ]
+    },
+    "baner": {
+     "at": [
+      14.140921,
+      49.772708
+     ],
+     "state": "ready"
+    },
+    "torstensson": {
+     "at": [
+      12.331611,
+      51.31332
+     ],
+     "state": "engaged"
+    },
+    "leopold-1642": {
+     "at": [
+      12.446781,
+      51.376273
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "bernard",
+     "type": "march",
+     "path": [
+      [
+       7.738988,
+       47.58137
+      ],
+      [
+       7.65,
+       47.75
+      ],
+      [
+       7.508807,
+       47.99989
+      ]
+     ],
+     "label": "Rheinfelden, then Breisach",
+     "conjectural": true
+    },
+    {
+     "unit": "baner",
+     "type": "march",
+     "path": [
+      [
+       12.440499,
+       53.127627
+      ],
+      [
+       13.0,
+       52.0
+      ],
+      [
+       12.92,
+       50.83
+      ],
+      [
+       14.140921,
+       49.772708
+      ]
+     ],
+     "label": "1639: into Bohemia",
+     "conjectural": true
+    },
+    {
+     "unit": "torstensson",
+     "type": "march",
+     "path": [
+      [
+       12.950647,
+       51.520164
+      ],
+      [
+       14.5,
+       51.6
+      ],
+      [
+       13.4,
+       51.6
+      ],
+      [
+       12.331611,
+       51.31332
+      ]
+     ],
+     "label": "Breitenfeld, 1642",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.09749,
+      49.01953
+     ],
+     "text": "January 1641: Swedes strike the Diet at Regensburg",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1638,
+    "month": 3,
+    "end": {
+     "year": 1642,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     10.5,
+     50.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "show": true
+    },
+    {
+     "name": "Battle of Breitenfeld (1642)",
+     "wikidata": "Q1754785",
+     "role": "Swedish victory, October 1642"
+    },
+    {
+     "name": "Bernard of Saxe-Weimar",
+     "wikidata": "Q61118",
+     "role": "took Breisach, December 1638"
+    },
+    {
+     "name": "Lennart Torstensson",
+     "wikidata": "Q316816",
+     "role": "Swedish commander from 1641"
+    },
+    {
+     "name": "Archduke Leopold Wilhelm of Austria",
+     "wikidata": "Q437295",
+     "role": "Imperial commander, beaten at Breitenfeld"
+    },
+    {
+     "name": "Leipzig",
+     "wikidata": "Q2079",
+     "role": "taken December 1642"
+    }
+   ],
+   "features": {
+    "wittstock": {
+     "state": null
+    },
+    "baner-march": {
+     "line": [
+      [
+       14.551,
+       53.4302
+      ],
+      [
+       14.1018,
+       53.4885
+      ],
+      [
+       13.6515,
+       53.5451
+      ],
+      [
+       13.2,
+       53.6
+      ],
+      [
+       12.8409,
+       53.3823
+      ],
+      [
+       12.4855,
+       53.1636
+      ],
+      [
+       12.6167,
+       52.8729
+      ],
+      [
+       12.7462,
+       52.5821
+      ],
+      [
+       12.8739,
+       52.2911
+      ],
+      [
+       13.0,
+       52.0
+      ],
+      [
+       12.9796,
+       51.7075
+      ],
+      [
+       12.9595,
+       51.415
+      ],
+      [
+       12.9396,
+       51.1225
+      ],
+      [
+       12.92,
+       50.83
+      ],
+      [
+       13.2817,
+       50.7211
+      ],
+      [
+       13.6417,
+       50.6111
+      ],
+      [
+       14.0,
+       50.5
+      ]
+     ]
+    },
+    "breisach": {
+     "active": true,
+     "state": "captured",
+     "held_by": "anti",
+     "label": "Breisach (taken by Bernard, December 1638)"
+    },
+    "breitenfeld-1642": {
+     "active": true
+    },
+    "leipzig": {
+     "active": true,
+     "state": "captured",
+     "held_by": "anti",
+     "label": "Leipzig (Swedish, December 1642)"
+    },
+    "bernard-march": {
+     "active": true,
+     "line": [
+      [
+       7.7923,
+       47.5544
+      ],
+      [
+       7.65,
+       47.75
+      ],
+      [
+       7.5895,
+       48.0269
+      ]
+     ]
+    }
+   },
+   "entry": 66
+  },
+  {
+   "id": "rocroi",
+   "title": "Rocroi",
+   "time": "19 May 1643",
+   "narrative": "The deaths of Richelieu in December 1642 and of Louis XIII in May 1643 left France with a boy king, but Cardinal Mazarin kept the policy. In 1643 the Spanish Army of Flanders marched into northern France and met the Duke of Enghien, the future Prince of Condé, at Rocroi on 19 May, where it was decisively beaten. The defeat ended any hope of reopening the Spanish Road and Madrid at last accepted Dutch independence. Condé could not exploit it: after 25 years of war armies spent more time foraging than fighting, and the French army in Germany was shattered at Tuttlingen that November.",
+   "positions": {
+    "bernard": {
+     "state": "hidden"
+    },
+    "baner": {
+     "state": "hidden"
+    },
+    "torstensson": {
+     "state": "hidden"
+    },
+    "leopold-1642": {
+     "state": "hidden"
+    },
+    "flanders-army": {
+     "at": [
+      4.485877,
+      49.964406
+     ],
+     "state": "routed"
+    },
+    "conde": {
+     "at": [
+      4.569683,
+      49.874474
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "flanders-army",
+     "type": "march",
+     "path": [
+      [
+       4.30976,
+       50.810767
+      ],
+      [
+       4.5,
+       50.4
+      ],
+      [
+       4.485877,
+       49.964406
+      ]
+     ],
+     "label": "Army of Flanders",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      8.81866,
+      48.164294
+     ],
+     "text": "November 1643: French army broken at Tuttlingen",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1643,
+    "month": 5,
+    "day": 19
+   },
+   "camera": {
+    "center": [
+     5.0,
+     49.9
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Battle of Rocroi",
+     "wikidata": "Q728480",
+     "role": "French victory"
+    },
+    {
+     "name": "Louis, Grand Condé",
+     "wikidata": "Q310837",
+     "role": "French commander"
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "Army of Flanders beaten"
+    },
+    {
+     "name": "Dutch Republic",
+     "wikidata": "Q170072",
+     "role": "independence accepted"
+    }
+   ],
+   "features": {
+    "breisach": {
+     "active": false
+    },
+    "breitenfeld-1642": {
+     "active": false
+    },
+    "leipzig": {
+     "active": false
+    },
+    "bernard-march": {
+     "active": false
+    },
+    "baner-march": {
+     "active": false
+    },
+    "rocroi": {
+     "active": true,
+     "state": "contested"
+    },
+    "flanders-1643": {
+     "active": true,
+     "line": [
+      [
+       4.3525,
+       50.8467
+      ],
+      [
+       4.4266,
+       50.6234
+      ],
+      [
+       4.5,
+       50.4
+      ],
+      [
+       4.514,
+       50.1597
+      ],
+      [
+       4.5278,
+       49.9194
+      ]
+     ]
+    }
+   },
+   "entry": 77
+  },
+  {
+   "id": "torstensson",
+   "title": "Torstensson and Jankau",
+   "time": "December 1643 - March 1645",
+   "narrative": "When Denmark blockaded Hamburg and raised Baltic tolls, Sweden attacked it in December 1643 with Dutch naval help. Torstensson invaded Jutland and Gustav Horn Scania, and an Imperial army under Gallas that came to the Danes' aid failed to hold him when Torstensson marched back into Germany in May 1644. The Danes sued for peace after Fehmarn in October. In August the French and Bavarians fought a three-day, bloody battle at Freiburg. On 6 March 1645 Torstensson destroyed Hatzfeldt's army at Jankau in Bohemia, and it brought the Emperor to negotiate.",
+   "positions": {
+    "flanders-army": {
+     "state": "hidden"
+    },
+    "conde": {
+     "state": "hidden"
+    },
+    "torstensson": {
+     "at": [
+      14.673839,
+      49.67728
+     ],
+     "state": "engaged"
+    },
+    "hatzfeldt": {
+     "at": [
+      14.798851,
+      49.62332
+     ],
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "torstensson",
+     "type": "march",
+     "path": [
+      [
+       9.551753,
+       55.97302
+      ],
+      [
+       9.9,
+       54.5
+      ],
+      [
+       10.00132,
+       53.55017
+      ],
+      [
+       12.0,
+       52.0
+      ],
+      [
+       13.5,
+       50.9
+      ],
+      [
+       14.673839,
+       49.67728
+      ]
+     ],
+     "label": "from Jutland to Bohemia",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      11.13425,
+      54.46852
+     ],
+     "text": "October 1644: the Danes beaten off Fehmarn",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      7.85,
+      47.99
+     ],
+     "text": "August 1644: three days' battle at Freiburg",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1643,
+    "month": 12,
+    "end": {
+     "year": 1645,
+     "month": 3,
+     "day": 6
+    }
+   },
+   "camera": {
+    "center": [
+     11.5,
+     52.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "show": true
+    },
+    {
+     "name": "Denmark-Norway",
+     "wikidata": "Q62651",
+     "show": true
+    },
+    {
+     "name": "Battle of Jankau",
+     "wikidata": "Q1415925",
+     "role": "Swedish victory, 6 March 1645"
+    },
+    {
+     "name": "Lennart Torstensson",
+     "wikidata": "Q316816",
+     "role": "invaded Jutland, then Bohemia"
+    },
+    {
+     "name": "Melchior von Hatzfeldt",
+     "wikidata": "Q78305",
+     "role": "beaten at Jankau"
+    },
+    {
+     "name": "Matthias Gallas",
+     "wikidata": "Q553849",
+     "role": "led the Imperial army sent against the Swedes"
+    }
+   ],
+   "features": {
+    "rocroi": {
+     "active": false
+    },
+    "flanders-1643": {
+     "active": false
+    },
+    "jankau": {
+     "active": true,
+     "state": "contested"
+    },
+    "torstensson-march": {
+     "active": true,
+     "line": [
+      [
+       9.6,
+       56.0
+      ],
+      [
+       9.6618,
+       55.7001
+      ],
+      [
+       9.7227,
+       55.4001
+      ],
+      [
+       9.7827,
+       55.1001
+      ],
+      [
+       9.8418,
+       54.8001
+      ],
+      [
+       9.9,
+       54.5
+      ],
+      [
+       9.9343,
+       54.1834
+      ],
+      [
+       9.9681,
+       53.8668
+      ],
+      [
+       10.0013,
+       53.5502
+      ],
+      [
+       10.3444,
+       53.2942
+      ],
+      [
+       10.6835,
+       53.0372
+      ],
+      [
+       11.0185,
+       52.7793
+      ],
+      [
+       11.3495,
+       52.5204
+      ],
+      [
+       11.6767,
+       52.2607
+      ],
+      [
+       12.0,
+       52.0
+      ],
+      [
+       12.3058,
+       51.7815
+      ],
+      [
+       12.6087,
+       51.5623
+      ],
+      [
+       12.9087,
+       51.3423
+      ],
+      [
+       13.2057,
+       51.1215
+      ],
+      [
+       13.5,
+       50.9
+      ],
+      [
+       13.7511,
+       50.6511
+      ],
+      [
+       13.9995,
+       50.4017
+      ],
+      [
+       14.2454,
+       50.1517
+      ],
+      [
+       14.4886,
+       49.9013
+      ],
+      [
+       14.7294,
+       49.6503
+      ]
+     ]
+    }
+   },
+   "entry": 80
+  },
+  {
+   "id": "last-campaigns",
+   "title": "Bavaria and Prague",
+   "time": "Summer 1646 - July 1648",
+   "narrative": "In the summer of 1646 Turenne and Wrangel invaded Bavaria, each with his own army. Maximilian, who had done much to start the war, was desperate for peace; in March 1647 he and others signed the Truce of Ulm, though his general Johann von Werth ignored it. On 17 May 1648 the Franco-Swedish army caught the Imperial-Bavarian army at Zusmarshausen, and the Imperial commander Holzappel was killed. In July a second Swedish force under Königsmarck seized Prague Castle and the Malá Strana, looting the Codex Gigas, but did not take the Old Town.",
+   "positions": {
+    "torstensson": {
+     "state": "hidden"
+    },
+    "hatzfeldt": {
+     "state": "hidden"
+    },
+    "wrangel-turenne": {
+     "at": [
+      10.528972,
+      48.445166
+     ],
+     "state": "engaged"
+    },
+    "bavarian-army": {
+     "at": [
+      10.664428,
+      48.364227
+     ],
+     "state": "routed"
+    },
+    "konigsmarck": {
+     "at": [
+      14.351168,
+      50.078477
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "wrangel-turenne",
+     "type": "march",
+     "path": [
+      [
+       9.457313,
+       50.82698
+      ],
+      [
+       9.94348,
+       49.77804
+      ],
+      [
+       10.4,
+       49.2
+      ],
+      [
+       10.528972,
+       48.445166
+      ]
+     ],
+     "label": "Wrangel and Turenne",
+     "conjectural": true
+    },
+    {
+     "unit": "konigsmarck",
+     "type": "march",
+     "path": [
+      [
+       12.328308,
+       50.061374
+      ],
+      [
+       13.37752,
+       49.74774
+      ],
+      [
+       14.351168,
+       50.078477
+      ]
+     ],
+     "label": "Königsmarck to Prague",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      9.99,
+      48.4
+     ],
+     "text": "March 1647: Truce of Ulm",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1646,
+    "month": 6,
+    "end": {
+     "year": 1648,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     11.8,
+     49.4
+    ],
+    "zoom": 5.7
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "show": true
+    },
+    {
+     "name": "Battle of Zusmarshausen",
+     "wikidata": "Q519818",
+     "role": "17 May 1648"
+    },
+    {
+     "name": "Henri de la Tour d'Auvergne, Vicomte de Turenne",
+     "wikidata": "Q303216",
+     "role": "French commander"
+    },
+    {
+     "name": "Carl Gustaf Wrangel",
+     "wikidata": "Q439909",
+     "role": "Swedish commander"
+    },
+    {
+     "name": "Maximilian I, Elector of Bavaria",
+     "wikidata": "Q57206",
+     "role": "sought peace"
+    }
+   ],
+   "features": {
+    "jankau": {
+     "state": null
+    },
+    "torstensson-march": {
+     "active": false
+    },
+    "zusmarshausen": {
+     "active": true,
+     "state": "contested"
+    },
+    "wrangel-1646": {
+     "active": true,
+     "line": [
+      [
+       9.5,
+       50.8
+      ],
+      [
+       9.65,
+       50.4595
+      ],
+      [
+       9.7978,
+       50.1189
+      ],
+      [
+       9.9435,
+       49.778
+      ],
+      [
+       10.1731,
+       49.4892
+      ],
+      [
+       10.4,
+       49.2
+      ],
+      [
+       10.4663,
+       48.9334
+      ],
+      [
+       10.5318,
+       48.6668
+      ],
+      [
+       10.5967,
+       48.4002
+      ]
+     ]
+    },
+    "konigsmarck-1648": {
+     "active": true,
+     "line": [
+      [
+       12.3704,
+       50.0794
+      ],
+      [
+       12.7076,
+       49.9698
+      ],
+      [
+       13.0433,
+       49.8592
+      ],
+      [
+       13.3775,
+       49.7477
+      ],
+      [
+       13.7238,
+       49.862
+      ],
+      [
+       14.0717,
+       49.9753
+      ],
+      [
+       14.4213,
+       50.0875
+      ]
+     ]
+    },
+    "prague": {
+     "active": true,
+     "state": "contested",
+     "label": "Prague (Malá Strana taken, July 1648)"
+    }
+   },
+   "entry": 86
+  },
+  {
+   "id": "westphalia",
+   "title": "The Peace of Westphalia",
+   "time": "January - October 1648",
+   "narrative": "Talks had begun in Münster and Osnabrück in 1642. Spain and the Dutch Republic signed first, on 30 January 1648, and on 24 October, with the Swedes at the gates of Prague, Ferdinand III signed treaties with France and Sweden. France received Alsace places including the Décapole, Sweden a large indemnity, Swedish Pomerania and Bremen-Verden, and Brandenburg Farther Pomerania. Calvinism was recognised, 1624 was fixed as the year to decide each state's religion, and the Palatinate was divided. The war had cost Germany roughly 40 per cent of its people; Mecklenburg, Pomerania and Württemberg lost nearly half.",
+   "positions": {
+    "wrangel-turenne": {
+     "state": "hidden"
+    },
+    "bavarian-army": {
+     "state": "hidden"
+    },
+    "konigsmarck": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      14.006982,
+      54.579426
+     ],
+     "text": "Mecklenburg and Pomerania: population down nearly half",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1648,
+    "month": 1,
+    "day": 30,
+    "end": {
+     "year": 1648,
+     "month": 10,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     9.5,
+     50.8
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Peace of Westphalia",
+     "wikidata": "Q150995",
+     "role": "24 October 1648"
+    },
+    {
+     "name": "Ferdinand III, Holy Roman Emperor",
+     "wikidata": "Q150575",
+     "role": "signed the treaties"
+    },
+    {
+     "name": "Brandenburg-Prussia",
+     "wikidata": "Q157367",
+     "role": "gained Farther Pomerania"
+    },
+    {
+     "name": "Dutch Republic",
+     "wikidata": "Q170072",
+     "role": "independence confirmed"
+    }
+   ],
+   "features": {
+    "zusmarshausen": {
+     "active": false
+    },
+    "wrangel-1646": {
+     "active": false
+    },
+    "konigsmarck-1648": {
+     "active": false
+    },
+    "prague": {
+     "active": false
+    },
+    "pomerania-1630": {
+     "active": false
+    },
+    "stettin": {
+     "active": false
+    },
+    "stralsund": {
+     "active": false
+    },
+    "berlin": {
+     "active": false
+    },
+    "magdeburg": {
+     "active": false
+    },
+    "nuremberg": {
+     "active": false
+    },
+    "gustavus-march": {
+     "active": false
+    },
+    "wallenstein-1632": {
+     "active": false
+    },
+    "westphalia": {
+     "active": true
+    },
+    "swedish-gains": {
+     "active": true
+    },
+    "french-alsace": {
+     "active": true
+    },
+    "devast-north": {
+     "active": true
+    },
+    "devast-wurttemberg": {
+     "active": true
+    },
+    "munster-osnabruck": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

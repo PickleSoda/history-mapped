@@ -1,0 +1,1530 @@
+{
+ "schema": 2,
+ "slug": "battle-of-the-kalka-river",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of the Kalka River",
+  "wikidata": "Q570204"
+ },
+ "title": "Battle of the Kalka River",
+ "date_label": "31 May 1223",
+ "year": 1223,
+ "intro": "In the spring of 1223 a Mongol reconnaissance army under Jebe and Subutai, which had crossed the\n        Caucasus and broken the Cumans, met the combined host of several Rus' princes and their Cuman allies on a\n        river in the steppe north of the Sea of Azov. The princes had agreed to fight, but no one commanded them. The\n        Mongols retreated for days, drew them out and split them, then turned and destroyed them in a single\n        afternoon, taking Mstislav of Kiev prisoner and killing Mstislav of Chernigov. It was the first clash\n        between Rus' and Mongol armies and a warning that went largely unheeded for fourteen years.",
+ "outcome": "Decisive Mongol victory; most of the Rus' coalition army was lost and the Mongols rode away east.",
+ "uncertainty": "The river's identity is unknown; the Kalchik near Mariupol is only the usual guess. No primary\n        source gives the size of the armies and modern estimates run from about 8,000 to 80,000 Rus' and Cumans against\n        roughly 20,000 Mongols. The chronicles give little tactical detail, so all unit positions, the wings and the\n        location of the Kiev camp's hill are reconstructed and marked conjectural.",
+ "sources": [
+  {
+   "title": "Battle of the Kalka River - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Kalka_River",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "mongol",
+   "name": "Mongol Empire",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Mongol Empire",
+    "wikidata": "Q12557"
+   },
+   "commanders": [
+    {
+     "name": "Jebe",
+     "wikidata": "Q1346632",
+     "role": "general"
+    },
+    {
+     "name": "Subutai",
+     "wikidata": "Q162217",
+     "role": "general"
+    }
+   ],
+   "strength": "c. 20,000 (modern estimates)",
+   "losses": "minor"
+  },
+  {
+   "id": "rus",
+   "name": "Rus' princes and Cumans",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Principality of Kyiv",
+    "wikidata": "Q1483430"
+   },
+   "commanders": [
+    {
+     "name": "Mstislav Mstislavich",
+     "wikidata": "Q2534903",
+     "role": "Galician prince"
+    },
+    {
+     "name": "Mstislav III of Kyiv",
+     "wikidata": "Q497107",
+     "role": "senior prince"
+    },
+    {
+     "name": "Köten",
+     "wikidata": "Q2995122",
+     "role": "Cuman khan"
+    }
+   ],
+   "strength": "estimates 8,000 to 80,000",
+   "losses": "most of the army; chronicles: one in ten returned"
+  }
+ ],
+ "units": [
+  {
+   "id": "mongol-main",
+   "side": "mongol",
+   "kind": "horse_archers",
+   "label": "Mongol main army",
+   "strength": "c. 15,000"
+  },
+  {
+   "id": "mongol-rear",
+   "side": "mongol",
+   "kind": "light_cavalry",
+   "label": "Hamabek's rearguard",
+   "strength": "1,000"
+  },
+  {
+   "id": "mongol-archers",
+   "side": "mongol",
+   "kind": "horse_archers",
+   "label": "Horse-archer screen"
+  },
+  {
+   "id": "mongol-heavy",
+   "side": "mongol",
+   "kind": "heavy_cavalry",
+   "label": "Mongol heavy cavalry"
+  },
+  {
+   "id": "mongol-wing-n",
+   "side": "mongol",
+   "kind": "cavalry",
+   "label": "Northern wing"
+  },
+  {
+   "id": "mongol-wing-s",
+   "side": "mongol",
+   "kind": "cavalry",
+   "label": "Southern wing"
+  },
+  {
+   "id": "cumans",
+   "side": "rus",
+   "kind": "light_cavalry",
+   "label": "Cumans of Koten"
+  },
+  {
+   "id": "galicia",
+   "side": "rus",
+   "kind": "cavalry",
+   "label": "Galicia-Volhynia"
+  },
+  {
+   "id": "kursk",
+   "side": "rus",
+   "kind": "infantry",
+   "label": "Kursk contingent"
+  },
+  {
+   "id": "chernigov",
+   "side": "rus",
+   "kind": "infantry",
+   "label": "Chernigov host"
+  },
+  {
+   "id": "kiev",
+   "side": "rus",
+   "kind": "infantry",
+   "label": "Kiev host",
+   "strength": "c. 10,000 (chronicle)"
+  },
+  {
+   "id": "kiev-camp",
+   "side": "rus",
+   "kind": "camp",
+   "label": "Stockaded camp of Kiev"
+  },
+  {
+   "id": "mstislav-bold",
+   "side": "rus",
+   "kind": "commander",
+   "label": "Mstislav the Bold"
+  },
+  {
+   "id": "koten",
+   "side": "rus",
+   "kind": "commander",
+   "label": "Khan Koten"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "kalka",
+   "kind": "river",
+   "label": "Kalka (Kalchik?)",
+   "line": [
+    [
+     37.48966,
+     47.32281
+    ],
+    [
+     37.49874,
+     47.32012
+    ],
+    [
+     37.4949,
+     47.2994
+    ],
+    [
+     37.4783,
+     47.27565
+    ],
+    [
+     37.46772,
+     47.26981
+    ],
+    [
+     37.4811,
+     47.25445
+    ],
+    [
+     37.49132,
+     47.25237
+    ],
+    [
+     37.49152,
+     47.23028
+    ],
+    [
+     37.50332,
+     47.22358
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "kiev-hill",
+   "kind": "hill",
+   "label": "Hill of the Kiev camp",
+   "area": [
+    [
+     37.449303,
+     47.271537
+    ],
+    [
+     37.449077,
+     47.272468
+    ],
+    [
+     37.448415,
+     47.273336
+    ],
+    [
+     37.447362,
+     47.274081
+    ],
+    [
+     37.44599,
+     47.274652
+    ],
+    [
+     37.444391,
+     47.275012
+    ],
+    [
+     37.442676,
+     47.275134
+    ],
+    [
+     37.440961,
+     47.275012
+    ],
+    [
+     37.439362,
+     47.274652
+    ],
+    [
+     37.43799,
+     47.274081
+    ],
+    [
+     37.436937,
+     47.273336
+    ],
+    [
+     37.436275,
+     47.272468
+    ],
+    [
+     37.436049,
+     47.271537
+    ],
+    [
+     37.436275,
+     47.270606
+    ],
+    [
+     37.436937,
+     47.269738
+    ],
+    [
+     37.43799,
+     47.268993
+    ],
+    [
+     37.439362,
+     47.268422
+    ],
+    [
+     37.440961,
+     47.268062
+    ],
+    [
+     37.442676,
+     47.26794
+    ],
+    [
+     37.444391,
+     47.268062
+    ],
+    [
+     37.44599,
+     47.268422
+    ],
+    [
+     37.447362,
+     47.268993
+    ],
+    [
+     37.448415,
+     47.269738
+    ],
+    [
+     37.449077,
+     47.270606
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "west-steppe",
+   "kind": "field",
+   "label": "Steppe toward the Dnieper",
+   "area": [
+    [
+     37.432076,
+     47.25445
+    ],
+    [
+     37.431398,
+     47.257941
+    ],
+    [
+     37.429413,
+     47.261195
+    ],
+    [
+     37.426255,
+     47.263989
+    ],
+    [
+     37.422138,
+     47.266133
+    ],
+    [
+     37.417345,
+     47.26748
+    ],
+    [
+     37.412201,
+     47.26794
+    ],
+    [
+     37.407057,
+     47.26748
+    ],
+    [
+     37.402264,
+     47.266133
+    ],
+    [
+     37.398147,
+     47.263989
+    ],
+    [
+     37.394989,
+     47.261195
+    ],
+    [
+     37.393004,
+     47.257941
+    ],
+    [
+     37.392326,
+     47.25445
+    ],
+    [
+     37.393004,
+     47.250959
+    ],
+    [
+     37.394989,
+     47.247705
+    ],
+    [
+     37.398147,
+     47.244911
+    ],
+    [
+     37.402264,
+     47.242767
+    ],
+    [
+     37.407057,
+     47.24142
+    ],
+    [
+     37.412201,
+     47.24096
+    ],
+    [
+     37.417345,
+     47.24142
+    ],
+    [
+     37.422138,
+     47.242767
+    ],
+    [
+     37.426255,
+     47.244911
+    ],
+    [
+     37.429413,
+     47.247705
+    ],
+    [
+     37.431398,
+     47.250959
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "east-steppe",
+   "kind": "field",
+   "label": "Mongol steppe",
+   "area": [
+    [
+     37.556625,
+     47.258047
+    ],
+    [
+     37.555948,
+     47.261538
+    ],
+    [
+     37.553962,
+     47.264792
+    ],
+    [
+     37.550803,
+     47.267586
+    ],
+    [
+     37.546687,
+     47.26973
+    ],
+    [
+     37.541893,
+     47.271077
+    ],
+    [
+     37.536749,
+     47.271537
+    ],
+    [
+     37.531605,
+     47.271077
+    ],
+    [
+     37.526811,
+     47.26973
+    ],
+    [
+     37.522695,
+     47.267586
+    ],
+    [
+     37.519536,
+     47.264792
+    ],
+    [
+     37.51755,
+     47.261538
+    ],
+    [
+     37.516873,
+     47.258047
+    ],
+    [
+     37.51755,
+     47.254556
+    ],
+    [
+     37.519536,
+     47.251302
+    ],
+    [
+     37.522695,
+     47.248508
+    ],
+    [
+     37.526811,
+     47.246364
+    ],
+    [
+     37.531605,
+     47.245017
+    ],
+    [
+     37.536749,
+     47.244557
+    ],
+    [
+     37.541893,
+     47.245017
+    ],
+    [
+     37.546687,
+     47.246364
+    ],
+    [
+     37.550803,
+     47.248508
+    ],
+    [
+     37.553962,
+     47.251302
+    ],
+    [
+     37.555948,
+     47.254556
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "route",
+   "kind": "road",
+   "label": "Line of the pursuit",
+   "line": [
+    [
+     37.394976,
+     47.25445
+    ],
+    [
+     37.4546,
+     47.255349
+    ],
+    [
+     37.514224,
+     47.256249
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "bait",
+   "title": "The Mongols draw the princes east",
+   "time": "Late May 1223",
+   "narrative": "Jebe and Subutai learn that the Rus' princes are marching on them and pull back east, the only way open, leaving a rearguard of 1,000 under Hamabek to watch the enemy and act as bait. Behind it the coalition comes up from the Dnieper: the Galicians and Volhynians, the Kievans, the Chernigovians, men from Kursk, and the Cumans of Khan Koten. No prince holds supreme command, so each acts on his own.",
+   "positions": {
+    "mongol-main": {
+     "at": [
+      37.549999,
+      47.256249
+     ],
+     "facing": 270,
+     "width": 2400,
+     "depth": 250,
+     "state": "ready"
+    },
+    "mongol-rear": {
+     "at": [
+      37.487725,
+      47.25445
+     ],
+     "facing": 270,
+     "width": 300,
+     "depth": 40,
+     "state": "ready"
+    },
+    "cumans": {
+     "at": [
+      37.425451,
+      47.258947
+     ],
+     "facing": 90,
+     "width": 900,
+     "depth": 100,
+     "frame": false
+    },
+    "galicia": {
+     "at": [
+      37.412201,
+      47.250853
+     ],
+     "facing": 90,
+     "width": 800,
+     "depth": 90,
+     "frame": false
+    },
+    "kiev": {
+     "at": [
+      37.398951,
+      47.262544
+     ],
+     "facing": 90,
+     "width": 900,
+     "depth": 100,
+     "frame": false
+    },
+    "chernigov": {
+     "at": [
+      37.396301,
+      47.246356
+     ],
+     "facing": 90,
+     "width": 800,
+     "depth": 90,
+     "frame": false
+    },
+    "kursk": {
+     "at": [
+      37.406901,
+      47.256249
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 70,
+     "frame": false
+    }
+   }
+  },
+  {
+   "id": "rearguard",
+   "title": "Mstislav the Bold crosses and cuts down the rearguard",
+   "time": "Late May 1223",
+   "narrative": "Mstislav Mstislavich reaches the river opposite the rearguard and crosses under heavy arrow fire. Once the Rus' land on the far bank their weight of numbers is too great, and Hamabek's thousand are killed to the last man. The easy win encourages the princes, who press on after the retreating Mongol army.",
+   "positions": {
+    "galicia": {
+     "at": [
+      37.497,
+      47.251752
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "cumans": {
+     "at": [
+      37.493025,
+      47.258047
+     ],
+     "frame": true
+    },
+    "mongol-rear": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "galicia",
+     "type": "attack",
+     "path": [
+      [
+       37.412201,
+       47.250853
+      ],
+      [
+       37.497,
+       47.251752
+      ]
+     ]
+    },
+    {
+     "unit": "cumans",
+     "type": "advance",
+     "path": [
+      [
+       37.425451,
+       47.258947
+      ],
+      [
+       37.493025,
+       47.258047
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      37.487062,
+      47.25445
+     ],
+     "text": "Rearguard of 1,000 annihilated",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "pursuit",
+   "title": "Nine days of feigned retreat",
+   "time": "Late May 1223",
+   "narrative": "For nine days the Mongol army falls back, drawing the strung-out Rus' columns after it across the steppe, far from their supplies and their cities. The Cumans and the Galician-Volhynian host lead, while the Kievans and Chernigovians trail behind. Then the Mongols turn about on the east bank of the Kalka and wait for the enemy to cross.",
+   "positions": {
+    "mongol-rear": {
+     "state": "hidden"
+    },
+    "mongol-main": {
+     "at": [
+      37.512899,
+      47.256249
+     ],
+     "width": 2800
+    },
+    "cumans": {
+     "at": [
+      37.4705,
+      47.258047
+     ]
+    },
+    "galicia": {
+     "at": [
+      37.4758,
+      47.250853
+     ],
+     "state": "ready"
+    },
+    "kursk": {
+     "at": [
+      37.45195,
+      47.255349
+     ],
+     "frame": true
+    },
+    "chernigov": {
+     "at": [
+      37.430751,
+      47.247255
+     ],
+     "frame": true
+    },
+    "kiev": {
+     "at": [
+      37.436051,
+      47.269738
+     ],
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "mongol-main",
+     "type": "advance",
+     "path": [
+      [
+       37.549999,
+       47.256249
+      ],
+      [
+       37.512899,
+       47.256249
+      ]
+     ]
+    },
+    {
+     "unit": "cumans",
+     "type": "advance",
+     "path": [
+      [
+       37.493025,
+       47.258047
+      ],
+      [
+       37.4705,
+       47.258047
+      ]
+     ]
+    },
+    {
+     "unit": "galicia",
+     "type": "advance",
+     "path": [
+      [
+       37.497,
+       47.251752
+      ],
+      [
+       37.4758,
+       47.250853
+      ]
+     ]
+    },
+    {
+     "unit": "kursk",
+     "type": "advance",
+     "path": [
+      [
+       37.406901,
+       47.256249
+      ],
+      [
+       37.45195,
+       47.255349
+      ]
+     ]
+    },
+    {
+     "unit": "chernigov",
+     "type": "advance",
+     "path": [
+      [
+       37.396301,
+       47.246356
+      ],
+      [
+       37.430751,
+       47.247255
+      ]
+     ]
+    },
+    {
+     "unit": "kiev",
+     "type": "advance",
+     "path": [
+      [
+       37.398951,
+       47.262544
+      ],
+      [
+       37.436051,
+       47.269738
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deploy",
+   "title": "The coalition crosses piecemeal",
+   "time": "31 May 1223",
+   "narrative": "The Rus' army is strung out and partly over the river. Mstislav of Kiev halts with his large contingent at a camp on a hill on the west bank, which he fortifies with a stockade. The Cumans, Galicians and Volhynians and the men of Kursk cross in front; the Chernigov prince is still coming up and does not know the fight has begun. The Mongols form lines of horse archers behind a screen.",
+   "positions": {
+    "kiev": {
+     "at": [
+      37.446651,
+      47.26794
+     ]
+    },
+    "kiev-camp": {
+     "at": [
+      37.442676,
+      47.271537
+     ],
+     "shape": "circle",
+     "width": 500,
+     "depth": 500,
+     "conjectural": true
+    },
+    "cumans": {
+     "at": [
+      37.493025,
+      47.260745
+     ]
+    },
+    "galicia": {
+     "at": [
+      37.490375,
+      47.251752
+     ]
+    },
+    "kursk": {
+     "at": [
+      37.485075,
+      47.257148
+     ],
+     "state": "ready"
+    },
+    "chernigov": {
+     "at": [
+      37.450626,
+      47.248155
+     ]
+    },
+    "mongol-archers": {
+     "at": [
+      37.506275,
+      47.257148
+     ],
+     "facing": 270,
+     "width": 2600,
+     "depth": 80,
+     "state": "ready"
+    },
+    "mongol-main": {
+     "at": [
+      37.516874,
+      47.257148
+     ],
+     "depth": 200
+    },
+    "mstislav-bold": {
+     "with": "galicia"
+    },
+    "koten": {
+     "with": "cumans"
+    }
+   },
+   "moves": [
+    {
+     "unit": "cumans",
+     "type": "advance",
+     "path": [
+      [
+       37.4705,
+       47.258047
+      ],
+      [
+       37.493025,
+       47.260745
+      ]
+     ]
+    },
+    {
+     "unit": "galicia",
+     "type": "advance",
+     "path": [
+      [
+       37.4758,
+       47.250853
+      ],
+      [
+       37.490375,
+       47.251752
+      ]
+     ]
+    },
+    {
+     "unit": "kursk",
+     "type": "advance",
+     "path": [
+      [
+       37.45195,
+       47.255349
+      ],
+      [
+       37.485075,
+       47.257148
+      ]
+     ]
+    },
+    {
+     "unit": "chernigov",
+     "type": "advance",
+     "path": [
+      [
+       37.430751,
+       47.247255
+      ],
+      [
+       37.450626,
+       47.248155
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "volleys",
+   "title": "Arrow storm and sudden charge",
+   "time": "31 May 1223",
+   "narrative": "Once most of the coalition is over the river the Mongol horse archers loose volley after volley and then switch with unusual speed into charges by massed heavy cavalry. The speed catches the princes off guard: their front is dissolving before the rear has even reached the field. The Cumans, the first in the line, take the shock and give way.",
+   "positions": {
+    "mongol-archers": {
+     "at": [
+      37.495675,
+      47.259846
+     ],
+     "state": "engaged"
+    },
+    "mongol-heavy": {
+     "at": [
+      37.503625,
+      47.257148
+     ],
+     "facing": 270,
+     "width": 1400,
+     "depth": 120,
+     "state": "ready"
+    },
+    "mongol-main": {
+     "at": [
+      37.512899,
+      47.257148
+     ]
+    },
+    "cumans": {
+     "at": [
+      37.491037,
+      47.260745
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "mongol-archers",
+     "type": "attack",
+     "path": [
+      [
+       37.506275,
+       47.257148
+      ],
+      [
+       37.495675,
+       47.259846
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      37.49435,
+      47.260745
+     ],
+     "text": "Cumans give way",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "flight",
+   "title": "The Cumans flee through the Rus' lines",
+   "time": "31 May 1223",
+   "narrative": "According to the chronicles the Cumans break without really fighting, and their flight tears through the Rus' ranks. The Volhynians and men of Kursk open a gap for them, but the Mongol heavy horse charges through that same gap and wraps round them. The Chernigov host, unaware of the battle, marches into the fleeing Cumans head-on, and smoke and confusion let the Mongols break it as well.",
+   "positions": {
+    "cumans": {
+     "at": [
+      37.4758,
+      47.258947
+     ],
+     "state": "routed"
+    },
+    "mongol-heavy": {
+     "at": [
+      37.479775,
+      47.255349
+     ],
+     "state": "engaged"
+    },
+    "galicia": {
+     "at": [
+      37.482425,
+      47.249953
+     ],
+     "state": "engaged"
+    },
+    "kursk": {
+     "at": [
+      37.47845,
+      47.257148
+     ],
+     "state": "engaged"
+    },
+    "chernigov": {
+     "at": [
+      37.461225,
+      47.249054
+     ],
+     "state": "engaged"
+    },
+    "mongol-wing-n": {
+     "at": [
+      37.493025,
+      47.26794
+     ],
+     "facing": 250,
+     "width": 1200,
+     "depth": 100,
+     "frame": true
+    },
+    "mongol-wing-s": {
+     "at": [
+      37.493025,
+      47.24096
+     ],
+     "facing": 290,
+     "width": 1200,
+     "depth": 100,
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "cumans",
+     "type": "rout",
+     "path": [
+      [
+       37.491037,
+       47.260745
+      ],
+      [
+       37.4758,
+       47.258947
+      ]
+     ]
+    },
+    {
+     "unit": "mongol-heavy",
+     "type": "charge",
+     "path": [
+      [
+       37.503625,
+       47.257148
+      ],
+      [
+       37.479775,
+       47.255349
+      ]
+     ]
+    },
+    {
+     "unit": "chernigov",
+     "type": "advance",
+     "path": [
+      [
+       37.450626,
+       47.248155
+      ],
+      [
+       37.461225,
+       47.249054
+      ]
+     ]
+    },
+    {
+     "unit": "mongol-wing-n",
+     "type": "flank",
+     "path": [
+      [
+       37.514224,
+       47.271537
+      ],
+      [
+       37.493025,
+       47.26794
+      ]
+     ]
+    },
+    {
+     "unit": "mongol-wing-s",
+     "type": "flank",
+     "path": [
+      [
+       37.514224,
+       47.237363
+      ],
+      [
+       37.493025,
+       47.24096
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      37.461225,
+      47.250853
+     ],
+     "text": "Mstislav of Chernigov killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "envelop",
+   "title": "The wings close the ring",
+   "time": "31 May 1223",
+   "narrative": "While the centre collapses, the Mongol wings sweep round both flanks and shut the ring behind the Rus' army, with their backs to the river. Volleys fall on the trapped men, and cavalry charges go in wherever the formation weakens. Mstislav the Bold, with part of his army, cuts his way through the encirclement and escapes, and Daniel of Galicia gets away wounded.",
+   "positions": {
+    "mongol-wing-n": {
+     "at": [
+      37.469175,
+      47.264343
+     ],
+     "facing": 200,
+     "state": "engaged"
+    },
+    "mongol-wing-s": {
+     "at": [
+      37.469175,
+      47.242759
+     ],
+     "facing": 340,
+     "state": "engaged"
+    },
+    "mongol-heavy": {
+     "at": [
+      37.471825,
+      47.253551
+     ]
+    },
+    "chernigov": {
+     "state": "destroyed"
+    },
+    "kursk": {
+     "state": "wavering"
+    },
+    "galicia": {
+     "at": [
+      37.455925,
+      47.249054
+     ],
+     "facing": 270,
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "mongol-wing-n",
+     "type": "flank",
+     "path": [
+      [
+       37.493025,
+       47.26794
+      ],
+      [
+       37.469175,
+       47.264343
+      ]
+     ]
+    },
+    {
+     "unit": "mongol-wing-s",
+     "type": "flank",
+     "path": [
+      [
+       37.493025,
+       47.24096
+      ],
+      [
+       37.469175,
+       47.242759
+      ]
+     ]
+    },
+    {
+     "unit": "mongol-heavy",
+     "type": "attack",
+     "path": [
+      [
+       37.479775,
+       47.255349
+      ],
+      [
+       37.471825,
+       47.253551
+      ]
+     ]
+    },
+    {
+     "unit": "galicia",
+     "type": "retreat",
+     "path": [
+      [
+       37.482425,
+       47.249953
+      ],
+      [
+       37.455925,
+       47.249054
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      37.455925,
+      47.251752
+     ],
+     "text": "Mstislav the Bold breaks out",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "siege",
+   "title": "The camp of Mstislav of Kiev besieged",
+   "time": "31 May - c. 3 June 1223",
+   "narrative": "Mstislav of Kiev, who had reached the field to find only fugitives, falls back with his men into the stockaded camp. The Mongols ride after him and surround it, wearing down the garrison. They later promise to spare the princes for ransom, but then seize Mstislav and his nobles, and the men of the camp meet their end.",
+   "positions": {
+    "mongol-wing-n": {
+     "at": [
+      37.447976,
+      47.276933
+     ]
+    },
+    "mongol-wing-s": {
+     "at": [
+      37.436051,
+      47.263443
+     ],
+     "facing": 45
+    },
+    "mongol-heavy": {
+     "at": [
+      37.434726,
+      47.277832
+     ],
+     "facing": 300
+    },
+    "kiev": {
+     "at": [
+      37.442676,
+      47.271537
+     ],
+     "state": "engaged"
+    },
+    "kiev-camp": {
+     "state": "engaged"
+    },
+    "galicia": {
+     "at": [
+      37.414851,
+      47.249054
+     ],
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "mongol-wing-n",
+     "type": "pursuit",
+     "path": [
+      [
+       37.469175,
+       47.264343
+      ],
+      [
+       37.447976,
+       47.276933
+      ]
+     ]
+    },
+    {
+     "unit": "mongol-wing-s",
+     "type": "pursuit",
+     "path": [
+      [
+       37.469175,
+       47.242759
+      ],
+      [
+       37.436051,
+       47.263443
+      ]
+     ]
+    },
+    {
+     "unit": "mongol-heavy",
+     "type": "pursuit",
+     "path": [
+      [
+       37.471825,
+       47.253551
+      ],
+      [
+       37.434726,
+       47.277832
+      ]
+     ]
+    },
+    {
+     "unit": "galicia",
+     "type": "retreat",
+     "path": [
+      [
+       37.455925,
+       47.249054
+      ],
+      [
+       37.414851,
+       47.249054
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      37.442676,
+      47.276034
+     ],
+     "text": "Camp under siege",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "A raid that ends in the east",
+   "time": "June 1223",
+   "narrative": "The coalition is wrecked: the Novgorod chronicle says only one man in ten came home, while later sources give far higher death tolls. Mstislav of Kiev and his nobles are put to death without the shedding of blood. Mstislav the Bold reaches the far side of the Dnieper and destroys the boats to stop pursuit. The Mongols raid a few southern towns, then ride away east to rejoin Genghis Khan.",
+   "positions": {
+    "kiev": {
+     "state": "destroyed"
+    },
+    "kiev-camp": {
+     "state": "captured",
+     "by": "mongol"
+    },
+    "mongol-main": {
+     "at": [
+      37.567224,
+      47.257148
+     ],
+     "facing": 90,
+     "frame": false
+    },
+    "mongol-heavy": {
+     "at": [
+      37.553974,
+      47.257148
+     ],
+     "facing": 90,
+     "state": "ready",
+     "frame": false
+    },
+    "mongol-wing-n": {
+     "at": [
+      37.547349,
+      47.263443
+     ],
+     "facing": 90,
+     "state": "ready",
+     "frame": false
+    },
+    "mongol-wing-s": {
+     "at": [
+      37.547349,
+      47.250853
+     ],
+     "facing": 90,
+     "state": "ready",
+     "frame": false
+    },
+    "mongol-archers": {
+     "at": [
+      37.555299,
+      47.259846
+     ],
+     "facing": 90,
+     "state": "ready",
+     "frame": false
+    },
+    "cumans": {
+     "frame": false
+    },
+    "chernigov": {
+     "frame": false
+    },
+    "kursk": {
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "mongol-main",
+     "type": "march",
+     "path": [
+      [
+       37.512899,
+       47.257148
+      ],
+      [
+       37.567224,
+       47.257148
+      ]
+     ]
+    },
+    {
+     "unit": "mongol-heavy",
+     "type": "march",
+     "path": [
+      [
+       37.434726,
+       47.277832
+      ],
+      [
+       37.553974,
+       47.257148
+      ]
+     ]
+    },
+    {
+     "unit": "mongol-wing-n",
+     "type": "march",
+     "path": [
+      [
+       37.447976,
+       47.276933
+      ],
+      [
+       37.547349,
+       47.263443
+      ]
+     ]
+    },
+    {
+     "unit": "mongol-wing-s",
+     "type": "march",
+     "path": [
+      [
+       37.436051,
+       47.263443
+      ],
+      [
+       37.547349,
+       47.250853
+      ]
+     ]
+    },
+    {
+     "unit": "mongol-archers",
+     "type": "march",
+     "path": [
+      [
+       37.495675,
+       47.259846
+      ],
+      [
+       37.555299,
+       47.259846
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

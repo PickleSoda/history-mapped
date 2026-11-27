@@ -1,0 +1,6933 @@
+{
+ "schema": 3,
+ "slug": "american-civil-war",
+ "kind": "war",
+ "entity": {
+  "name": "American Civil War",
+  "wikidata": "Q8676"
+ },
+ "chronicle": {
+  "slug": "us-civil-war-and-reconstruction-c-1860-1890-ce"
+ },
+ "title": "The American Civil War, 1861–1865",
+ "date_label": "1861-1865",
+ "year": 1861,
+ "period": {
+  "start": {
+   "year": 1861,
+   "month": 2
+  },
+  "end": {
+   "year": 1865,
+   "month": 6
+  }
+ },
+ "camera": {
+  "center": [
+   -84.0,
+   35.5
+  ],
+  "zoom": 4.4
+ },
+ "intro": "The American Civil War began in April 1861, when Confederate guns opened on Fort Sumter, and ended in the spring of 1865, after Lee's surrender at Appomattox. Eleven Southern states had left the Union to defend a society built on slavery and had formed the Confederate States of America; the Union fought to bring them back, and from 1863 also to end slavery. Strategy was a mix of blockade, river war and set-piece battles. The Union closed the ports, took the Mississippi, split the Confederacy at Chattanooga and Atlanta, and under Grant wore down Lee in Virginia. This map follows the war in seventeen steps: the armies' marches, the great battles, the blockade, and the Union-held ground spreading across the South. Roughly 620,000 men died on both sides, the bloodiest war in American history. The routes and shaded areas are reconstructions.",
+ "outcome": "The Union won. The Confederacy dissolved, slavery was ended and the seceded states returned to the United States; about 620,000 soldiers died.",
+ "uncertainty": "Army routes are reconstructions: waypoints between named places (Chesapeake, Potomac, the Valley, Georgia and Carolina roads, Hood's march to Tennessee) are schematic, as are the blockade cordon and the water routes of Farragut and McClellan. The shaded Union-held ground is a hull drawn round named towns, not a border; in practice the line was ragged, guerrilla war continued in Missouri and Kentucky, and raiders ranged beyond it. Sherman's and Sheridan's swaths are likewise hulls. The Seven Days, Wilderness and the Valley battles have no single point and are shown by routes only. Casualty and strength figures vary by source: the article gives 698,000 Union troops at peak and 2,200,000 in all, against 360,000 at peak and 750,000-1,000,000 in all for the Confederacy. Unit positions are placed by the narrative, not by order of battle. Wikidata's date for Appomattox as the end differs from the 26 May surrender that many historians cite.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Union route or force",
+   "style": "line"
+  },
+  {
+   "swatch": "#6b7280",
+   "label": "Confederate route or force",
+   "style": "line"
+  },
+  {
+   "swatch": "#93c5fd",
+   "label": "Union-held ground (schematic)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "American Civil War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/American_Civil_War",
+   "kind": "web"
+  },
+  {
+   "title": "Union blockade - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Union_blockade",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Vicksburg - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Vicksburg",
+   "kind": "web"
+  },
+  {
+   "title": "Gettysburg campaign - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gettysburg_campaign",
+   "kind": "web"
+  },
+  {
+   "title": "Atlanta campaign - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Atlanta_campaign",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Petersburg - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Petersburg",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "union",
+   "name": "The Union",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Union",
+    "wikidata": "Q214102"
+   },
+   "commanders": [
+    {
+     "name": "Abraham Lincoln",
+     "wikidata": "Q91",
+     "role": "president"
+    },
+    {
+     "name": "Ulysses S. Grant",
+     "wikidata": "Q34836",
+     "role": "general-in-chief, 1864"
+    },
+    {
+     "name": "William Tecumseh Sherman",
+     "wikidata": "Q188936",
+     "role": "western armies"
+    },
+    {
+     "name": "George Meade",
+     "wikidata": "Q297121",
+     "role": "Army of the Potomac"
+    }
+   ]
+  },
+  {
+   "id": "csa",
+   "name": "The Confederacy",
+   "color": "#6b7280",
+   "polity": {
+    "name": "Confederate States of America",
+    "wikidata": "Q81931"
+   },
+   "commanders": [
+    {
+     "name": "Jefferson Davis",
+     "wikidata": "Q162269",
+     "role": "president"
+    },
+    {
+     "name": "Robert E. Lee",
+     "wikidata": "Q165557",
+     "role": "Army of Northern Virginia"
+    },
+    {
+     "name": "Stonewall Jackson",
+     "wikidata": "Q216124",
+     "role": "corps commander; died 1863"
+    },
+    {
+     "name": "John Bell Hood",
+     "wikidata": "Q553533",
+     "role": "Army of Tennessee"
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "army-potomac",
+   "side": "union",
+   "kind": "army",
+   "label": "Army of the Potomac"
+  },
+  {
+   "id": "union-west",
+   "side": "union",
+   "kind": "army",
+   "label": "Grant's, then Sherman's armies"
+  },
+  {
+   "id": "army-cumberland",
+   "side": "union",
+   "kind": "army",
+   "label": "Army of the Cumberland"
+  },
+  {
+   "id": "farragut",
+   "side": "union",
+   "kind": "fleet",
+   "label": "Farragut's squadron"
+  },
+  {
+   "id": "blockade-atl",
+   "side": "union",
+   "kind": "fleet",
+   "label": "Atlantic Blockading Squadron"
+  },
+  {
+   "id": "blockade-gulf",
+   "side": "union",
+   "kind": "fleet",
+   "label": "Gulf Blockading Squadron"
+  },
+  {
+   "id": "sheridan",
+   "side": "union",
+   "kind": "army",
+   "label": "Sheridan's Valley army"
+  },
+  {
+   "id": "confed-va",
+   "side": "csa",
+   "kind": "army",
+   "label": "Army of Northern Virginia"
+  },
+  {
+   "id": "confed-west",
+   "side": "csa",
+   "kind": "army",
+   "label": "Confederate army in the West"
+  },
+  {
+   "id": "pemberton",
+   "side": "csa",
+   "kind": "army",
+   "label": "Pemberton's garrison"
+  },
+  {
+   "id": "early",
+   "side": "csa",
+   "kind": "army",
+   "label": "Early's Valley army"
+  },
+  {
+   "id": "johnston-1865",
+   "side": "csa",
+   "kind": "army",
+   "label": "Johnston's army in North Carolina"
+  }
+ ],
+ "features": [
+  {
+   "id": "charleston",
+   "kind": "city",
+   "label": "Charleston",
+   "at": [
+    -79.93194,
+    32.78333
+   ],
+   "side": "csa",
+   "active": false,
+   "entity": {
+    "name": "Charleston",
+    "wikidata": "Q47716"
+   }
+  },
+  {
+   "id": "montgomery",
+   "kind": "city",
+   "label": "Montgomery",
+   "at": [
+    -86.3,
+    32.3675
+   ],
+   "side": "csa",
+   "active": false,
+   "entity": {
+    "name": "Montgomery",
+    "wikidata": "Q29364"
+   }
+  },
+  {
+   "id": "richmond",
+   "kind": "city",
+   "label": "Richmond (Confederate capital)",
+   "at": [
+    -77.43667,
+    37.54083
+   ],
+   "side": "csa",
+   "active": false,
+   "entity": {
+    "name": "Richmond",
+    "wikidata": "Q43421"
+   }
+  },
+  {
+   "id": "washington",
+   "kind": "city",
+   "label": "Washington",
+   "at": [
+    -77.03667,
+    38.895
+   ],
+   "side": "union",
+   "active": false,
+   "entity": {
+    "name": "Washington, D.C.",
+    "wikidata": "Q61"
+   }
+  },
+  {
+   "id": "nashville",
+   "kind": "city",
+   "label": "Nashville",
+   "at": [
+    -86.77444,
+    36.16222
+   ],
+   "side": "csa",
+   "active": false,
+   "entity": {
+    "name": "Nashville",
+    "wikidata": "Q23197"
+   }
+  },
+  {
+   "id": "new-orleans",
+   "kind": "city",
+   "label": "New Orleans",
+   "at": [
+    -90.06306,
+    29.9575
+   ],
+   "side": "csa",
+   "active": false,
+   "entity": {
+    "name": "New Orleans",
+    "wikidata": "Q34404"
+   }
+  },
+  {
+   "id": "memphis",
+   "kind": "city",
+   "label": "Memphis",
+   "at": [
+    -90.05194,
+    35.14611
+   ],
+   "side": "csa",
+   "active": false,
+   "entity": {
+    "name": "Memphis",
+    "wikidata": "Q16563"
+   }
+  },
+  {
+   "id": "vicksburg",
+   "kind": "city",
+   "label": "Vicksburg",
+   "at": [
+    -90.85111,
+    32.34361
+   ],
+   "side": "csa",
+   "active": false,
+   "entity": {
+    "name": "Vicksburg",
+    "wikidata": "Q493787"
+   }
+  },
+  {
+   "id": "chattanooga",
+   "kind": "city",
+   "label": "Chattanooga",
+   "at": [
+    -85.26722,
+    35.04556
+   ],
+   "side": "csa",
+   "active": false,
+   "entity": {
+    "name": "Chattanooga",
+    "wikidata": "Q186702"
+   }
+  },
+  {
+   "id": "atlanta",
+   "kind": "city",
+   "label": "Atlanta",
+   "at": [
+    -84.38972,
+    33.75444
+   ],
+   "side": "csa",
+   "active": false,
+   "entity": {
+    "name": "Atlanta",
+    "wikidata": "Q23556"
+   }
+  },
+  {
+   "id": "savannah",
+   "kind": "city",
+   "label": "Savannah",
+   "at": [
+    -81.10389,
+    32.05083
+   ],
+   "side": "csa",
+   "active": false,
+   "entity": {
+    "name": "Savannah",
+    "wikidata": "Q83813"
+   }
+  },
+  {
+   "id": "petersburg",
+   "kind": "city",
+   "label": "Petersburg",
+   "at": [
+    -77.40042,
+    37.21295
+   ],
+   "side": "csa",
+   "active": false,
+   "entity": {
+    "name": "Petersburg",
+    "wikidata": "Q511964"
+   }
+  },
+  {
+   "id": "raleigh",
+   "kind": "city",
+   "label": "Raleigh",
+   "at": [
+    -78.64,
+    35.78
+   ],
+   "side": "csa",
+   "active": false
+  },
+  {
+   "id": "sumter",
+   "kind": "site",
+   "label": "Fort Sumter, 12 April 1861",
+   "at": [
+    -79.87496,
+    32.75241
+   ],
+   "entity": {
+    "name": "Battle of Fort Sumter",
+    "wikidata": "Q543165"
+   },
+   "active": false
+  },
+  {
+   "id": "bull-run",
+   "kind": "site",
+   "label": "First Bull Run, 21 July 1861",
+   "at": [
+    -77.5225,
+    38.815
+   ],
+   "entity": {
+    "name": "First Battle of Bull Run",
+    "wikidata": "Q221469"
+   },
+   "active": false
+  },
+  {
+   "id": "wilsons-creek",
+   "kind": "site",
+   "label": "Wilson's Creek, 10 August 1861",
+   "at": [
+    -93.4075,
+    37.1
+   ],
+   "entity": {
+    "name": "Battle of Wilson's Creek",
+    "wikidata": "Q180659"
+   },
+   "active": false
+  },
+  {
+   "id": "fort-henry",
+   "kind": "site",
+   "label": "Fort Henry, 6 February 1862",
+   "at": [
+    -88.0391,
+    36.5186
+   ],
+   "entity": {
+    "name": "Battle of Fort Henry",
+    "wikidata": "Q1366089"
+   },
+   "active": false
+  },
+  {
+   "id": "fort-donelson",
+   "kind": "site",
+   "label": "Fort Donelson, 1862",
+   "at": [
+    -87.85611,
+    36.49306
+   ],
+   "entity": {
+    "name": "Battle of Fort Donelson",
+    "wikidata": "Q601359"
+   },
+   "active": false
+  },
+  {
+   "id": "shiloh",
+   "kind": "site",
+   "label": "Shiloh, 6-7 April 1862",
+   "at": [
+    -88.32183,
+    35.15068
+   ],
+   "entity": {
+    "name": "Battle of Shiloh",
+    "wikidata": "Q943277"
+   },
+   "active": false
+  },
+  {
+   "id": "second-bull-run",
+   "kind": "site",
+   "label": "Second Bull Run, August 1862",
+   "at": [
+    -77.52131,
+    38.81246
+   ],
+   "entity": {
+    "name": "Second Battle of Bull Run",
+    "wikidata": "Q233343"
+   },
+   "active": false
+  },
+  {
+   "id": "antietam",
+   "kind": "site",
+   "label": "Antietam, 17 September 1862",
+   "at": [
+    -77.74472,
+    39.47333
+   ],
+   "entity": {
+    "name": "Battle of Antietam",
+    "wikidata": "Q719252"
+   },
+   "active": false
+  },
+  {
+   "id": "perryville",
+   "kind": "site",
+   "label": "Perryville, 8 October 1862",
+   "at": [
+    -84.9711,
+    37.6752
+   ],
+   "entity": {
+    "name": "Battle of Perryville",
+    "wikidata": "Q1631029"
+   },
+   "active": false
+  },
+  {
+   "id": "stones-river",
+   "kind": "site",
+   "label": "Stones River, 1862-63",
+   "at": [
+    -86.43056,
+    35.86847
+   ],
+   "entity": {
+    "name": "Battle of Stones River",
+    "wikidata": "Q1272132"
+   },
+   "active": false
+  },
+  {
+   "id": "fredericksburg",
+   "kind": "site",
+   "label": "Fredericksburg, 13 December 1862",
+   "at": [
+    -77.47,
+    38.295
+   ],
+   "entity": {
+    "name": "Battle of Fredericksburg",
+    "wikidata": "Q751186"
+   },
+   "active": false
+  },
+  {
+   "id": "chancellorsville",
+   "kind": "site",
+   "label": "Chancellorsville, May 1863",
+   "at": [
+    -77.6484,
+    38.3105
+   ],
+   "entity": {
+    "name": "Battle of Chancellorsville",
+    "wikidata": "Q745979"
+   },
+   "active": false
+  },
+  {
+   "id": "vicksburg-siege",
+   "kind": "site",
+   "label": "Siege of Vicksburg",
+   "at": [
+    -90.85111,
+    32.34361
+   ],
+   "entity": {
+    "name": "Siege of Vicksburg",
+    "wikidata": "Q1066253"
+   },
+   "active": false
+  },
+  {
+   "id": "gettysburg",
+   "kind": "site",
+   "label": "Gettysburg, 1-3 July 1863",
+   "at": [
+    -77.22583,
+    39.81139
+   ],
+   "entity": {
+    "name": "Battle of Gettysburg",
+    "wikidata": "Q33132"
+   },
+   "active": false
+  },
+  {
+   "id": "chickamauga",
+   "kind": "site",
+   "label": "Chickamauga, 19-20 September 1863",
+   "at": [
+    -85.26056,
+    34.91778
+   ],
+   "entity": {
+    "name": "Battle of Chickamauga",
+    "wikidata": "Q1327790"
+   },
+   "active": false
+  },
+  {
+   "id": "spotsylvania",
+   "kind": "site",
+   "label": "Spotsylvania, May 1864",
+   "at": [
+    -77.59806,
+    38.22417
+   ],
+   "entity": {
+    "name": "Battle of Spotsylvania Court House",
+    "wikidata": "Q1538874"
+   },
+   "active": false
+  },
+  {
+   "id": "cold-harbor",
+   "kind": "site",
+   "label": "Cold Harbor, June 1864",
+   "at": [
+    -77.285,
+    37.59
+   ],
+   "entity": {
+    "name": "Battle of Cold Harbor",
+    "wikidata": "Q497797"
+   },
+   "active": false
+  },
+  {
+   "id": "opequon",
+   "kind": "site",
+   "label": "Third Winchester, 19 September 1864",
+   "at": [
+    -78.1325,
+    39.1956
+   ],
+   "entity": {
+    "name": "Battle of Opequon",
+    "wikidata": "Q1626179"
+   },
+   "active": false
+  },
+  {
+   "id": "nashville-battle",
+   "kind": "site",
+   "label": "Nashville, 15-16 December 1864",
+   "at": [
+    -86.8098,
+    36.0881
+   ],
+   "entity": {
+    "name": "Battle of Nashville",
+    "wikidata": "Q1752689"
+   },
+   "active": false
+  },
+  {
+   "id": "appomattox",
+   "kind": "site",
+   "label": "Appomattox Court House, 9 April 1865",
+   "at": [
+    -78.79611,
+    37.3775
+   ],
+   "entity": {
+    "name": "Battle of Appomattox Court House",
+    "wikidata": "Q1355391"
+   },
+   "active": false
+  },
+  {
+   "id": "union-held",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Union-held ground in the Confederacy (schematic)",
+   "side": "union",
+   "area": [
+    [
+     -86.6537,
+     36.4138
+    ],
+    [
+     -86.4701,
+     36.274
+    ],
+    [
+     -86.4603,
+     36.0706
+    ],
+    [
+     -86.5739,
+     35.9466
+    ],
+    [
+     -86.8169,
+     35.8946
+    ],
+    [
+     -89.201,
+     36.5023
+    ],
+    [
+     -89.3614,
+     36.5877
+    ],
+    [
+     -89.4385,
+     36.782
+    ],
+    [
+     -89.3239,
+     36.964
+    ],
+    [
+     -89.0823,
+     37.0296
+    ],
+    [
+     -87.7671,
+     36.7532
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "peninsula-front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "McClellan's advance up the peninsula",
+   "side": "union",
+   "area": [
+    [
+     -76.1965,
+     37.0653
+    ],
+    [
+     -76.1724,
+     37.0048
+    ],
+    [
+     -76.195,
+     36.9439
+    ],
+    [
+     -76.2565,
+     36.9037
+    ],
+    [
+     -76.3611,
+     36.9046
+    ],
+    [
+     -77.3265,
+     37.4308
+    ],
+    [
+     -77.3766,
+     37.4805
+    ],
+    [
+     -77.3741,
+     37.5643
+    ],
+    [
+     -77.3211,
+     37.612
+    ],
+    [
+     -77.2165,
+     37.6246
+    ],
+    [
+     -76.4499,
+     37.3313
+    ],
+    [
+     -76.3986,
+     37.2962
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "petersburg-lines",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Trench lines at Petersburg",
+   "side": "union",
+   "area": [
+    [
+     -77.3859,
+     37.1511
+    ],
+    [
+     -77.4328,
+     37.1555
+    ],
+    [
+     -77.4586,
+     37.1704
+    ],
+    [
+     -77.475,
+     37.1921
+    ],
+    [
+     -77.4766,
+     37.2298
+    ],
+    [
+     -77.3706,
+     37.5287
+    ],
+    [
+     -77.3374,
+     37.5555
+    ],
+    [
+     -77.2909,
+     37.5625
+    ],
+    [
+     -77.2606,
+     37.5547
+    ],
+    [
+     -77.2284,
+     37.5271
+    ],
+    [
+     -77.0786,
+     37.277
+    ],
+    [
+     -77.072,
+     37.2395
+    ],
+    [
+     -77.0836,
+     37.2158
+    ],
+    [
+     -77.1202,
+     37.1917
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "valley",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Sheridan's Valley campaign",
+   "side": "union",
+   "area": [
+    [
+     -78.7198,
+     38.0892
+    ],
+    [
+     -78.8756,
+     38.0212
+    ],
+    [
+     -79.0083,
+     38.0416
+    ],
+    [
+     -79.1032,
+     38.1174
+    ],
+    [
+     -79.1171,
+     38.2572
+    ],
+    [
+     -78.339,
+     39.2989
+    ],
+    [
+     -78.2195,
+     39.3535
+    ],
+    [
+     -78.081,
+     39.3455
+    ],
+    [
+     -77.9514,
+     39.2456
+    ],
+    [
+     -77.9554,
+     39.1042
+    ],
+    [
+     -78.2901,
+     38.5265
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "swath-georgia",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Sherman's march across Georgia",
+   "side": "union",
+   "area": [
+    [
+     -80.8722,
+     32.236
+    ],
+    [
+     -80.7909,
+     32.1002
+    ],
+    [
+     -80.8375,
+     31.9034
+    ],
+    [
+     -81.0311,
+     31.7882
+    ],
+    [
+     -81.2647,
+     31.8181
+    ],
+    [
+     -83.3871,
+     32.8446
+    ],
+    [
+     -84.5732,
+     33.5321
+    ],
+    [
+     -84.7089,
+     33.7065
+    ],
+    [
+     -84.687,
+     33.863
+    ],
+    [
+     -84.5058,
+     34.0064
+    ],
+    [
+     -84.3161,
+     34.0172
+    ],
+    [
+     -81.8102,
+     33.0429
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "swath-carolinas",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Sherman's march through the Carolinas",
+   "side": "union",
+   "area": [
+    [
+     -80.8318,
+     31.9112
+    ],
+    [
+     -80.967,
+     31.8074
+    ],
+    [
+     -81.147,
+     31.7835
+    ],
+    [
+     -81.3128,
+     31.8475
+    ],
+    [
+     -81.4103,
+     31.9783
+    ],
+    [
+     -81.521,
+     33.0786
+    ],
+    [
+     -81.3478,
+     34.098
+    ],
+    [
+     -81.2655,
+     34.1985
+    ],
+    [
+     -78.8603,
+     35.9822
+    ],
+    [
+     -78.684,
+     36.0474
+    ],
+    [
+     -78.4926,
+     36.0219
+    ],
+    [
+     -78.3515,
+     35.9145
+    ],
+    [
+     -78.3083,
+     35.7617
+    ],
+    [
+     -78.5785,
+     34.9415
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "blockade-atlantic",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Atlantic blockade (schematic)",
+   "side": "union",
+   "line": [
+    [
+     -75.9,
+     36.85
+    ],
+    [
+     -75.3,
+     36.1
+    ],
+    [
+     -75.2497,
+     35.65
+    ],
+    [
+     -75.2,
+     35.2
+    ],
+    [
+     -75.7527,
+     34.8012
+    ],
+    [
+     -76.3,
+     34.4
+    ],
+    [
+     -76.9534,
+     33.9517
+    ],
+    [
+     -77.6,
+     33.5
+    ],
+    [
+     -78.2045,
+     33.1695
+    ],
+    [
+     -78.8045,
+     32.8362
+    ],
+    [
+     -79.4,
+     32.5
+    ],
+    [
+     -79.9521,
+     32.1512
+    ],
+    [
+     -80.5,
+     31.8
+    ],
+    [
+     -80.7015,
+     31.1002
+    ],
+    [
+     -80.9,
+     30.4
+    ],
+    [
+     -80.6298,
+     29.7339
+    ],
+    [
+     -80.3632,
+     29.0672
+    ],
+    [
+     -80.1,
+     28.4
+    ],
+    [
+     -79.9488,
+     27.5501
+    ],
+    [
+     -79.8,
+     26.7
+    ],
+    [
+     -79.8503,
+     26.0
+    ],
+    [
+     -79.9,
+     25.3
+    ],
+    [
+     -80.1508,
+     24.9002
+    ],
+    [
+     -80.4,
+     24.5
+    ],
+    [
+     -81.1006,
+     24.4016
+    ],
+    [
+     -81.8,
+     24.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "blockade-gulf",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Gulf blockade (schematic)",
+   "side": "union",
+   "line": [
+    [
+     -82.9,
+     24.4
+    ],
+    [
+     -83.0318,
+     25.1001
+    ],
+    [
+     -83.1651,
+     25.8001
+    ],
+    [
+     -83.3,
+     26.5
+    ],
+    [
+     -83.3497,
+     27.25
+    ],
+    [
+     -83.4,
+     28.0
+    ],
+    [
+     -83.5491,
+     28.6001
+    ],
+    [
+     -83.7,
+     29.2
+    ],
+    [
+     -84.5996,
+     29.253
+    ],
+    [
+     -85.5,
+     29.3
+    ],
+    [
+     -86.347,
+     29.6527
+    ],
+    [
+     -87.2,
+     30.0
+    ],
+    [
+     -88.1,
+     30.0
+    ],
+    [
+     -88.6538,
+     29.3011
+    ],
+    [
+     -89.2,
+     28.6
+    ],
+    [
+     -90.0996,
+     28.653
+    ],
+    [
+     -91.0,
+     28.7
+    ],
+    [
+     -91.8731,
+     28.7835
+    ],
+    [
+     -92.7475,
+     28.8613
+    ],
+    [
+     -93.6232,
+     28.9335
+    ],
+    [
+     -94.5,
+     29.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "grant-1862",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Grant in Tennessee, 1862",
+   "side": "union",
+   "line": [
+    [
+     -89.1803,
+     37.0131
+    ],
+    [
+     -88.7983,
+     36.8495
+    ],
+    [
+     -88.4179,
+     36.6846
+    ],
+    [
+     -88.0391,
+     36.5186
+    ],
+    [
+     -87.8561,
+     36.4931
+    ],
+    [
+     -87.9784,
+     36.2466
+    ],
+    [
+     -88.1,
+     36.0
+    ],
+    [
+     -88.1745,
+     35.7169
+    ],
+    [
+     -88.2484,
+     35.4338
+    ],
+    [
+     -88.3218,
+     35.1507
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "farragut-1862",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Farragut to New Orleans, 1862",
+   "side": "union",
+   "line": [
+    [
+     -89.1,
+     28.6
+    ],
+    [
+     -89.4,
+     28.95
+    ],
+    [
+     -89.25,
+     29.15
+    ],
+    [
+     -89.45,
+     29.36
+    ],
+    [
+     -89.7,
+     29.7
+    ],
+    [
+     -90.0631,
+     29.9575
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "army-potomac-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "McClellan to Richmond, 1862",
+   "side": "union",
+   "line": [
+    [
+     -77.04,
+     38.8
+    ],
+    [
+     -77.09,
+     38.7
+    ],
+    [
+     -77.28,
+     38.5
+    ],
+    [
+     -76.98,
+     38.25
+    ],
+    [
+     -76.7396,
+     38.1252
+    ],
+    [
+     -76.5,
+     38.0
+    ],
+    [
+     -76.3496,
+     37.8001
+    ],
+    [
+     -76.2,
+     37.6
+    ],
+    [
+     -76.2251,
+     37.4
+    ],
+    [
+     -76.25,
+     37.2
+    ],
+    [
+     -76.3075,
+     37.0036
+    ],
+    [
+     -76.5097,
+     37.2344
+    ],
+    [
+     -76.7545,
+     37.3425
+    ],
+    [
+     -77.0,
+     37.45
+    ],
+    [
+     -77.25,
+     37.52
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lee-1862",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Lee into Maryland, 1862",
+   "side": "csa",
+   "line": [
+    [
+     -77.5213,
+     38.8125
+    ],
+    [
+     -77.55,
+     39.1
+    ],
+    [
+     -77.41,
+     39.41
+    ],
+    [
+     -77.62,
+     39.45
+    ],
+    [
+     -77.7447,
+     39.4733
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "grant-vicksburg",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Grant to Vicksburg, 1863",
+   "side": "union",
+   "line": [
+    [
+     -90.0519,
+     35.1461
+    ],
+    [
+     -90.2322,
+     34.941
+    ],
+    [
+     -90.4115,
+     34.7356
+    ],
+    [
+     -90.59,
+     34.53
+    ],
+    [
+     -90.7087,
+     34.2502
+    ],
+    [
+     -90.8265,
+     33.9702
+    ],
+    [
+     -90.9437,
+     33.6902
+    ],
+    [
+     -91.06,
+     33.41
+    ],
+    [
+     -91.0073,
+     33.1434
+    ],
+    [
+     -90.9549,
+     32.8768
+    ],
+    [
+     -90.9029,
+     32.6102
+    ],
+    [
+     -90.8511,
+     32.3436
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lee-1863",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Lee's second invasion, 1863",
+   "side": "csa",
+   "line": [
+    [
+     -77.47,
+     38.295
+    ],
+    [
+     -77.7297,
+     38.3828
+    ],
+    [
+     -77.99,
+     38.47
+    ],
+    [
+     -78.0897,
+     38.695
+    ],
+    [
+     -78.19,
+     38.92
+    ],
+    [
+     -78.1667,
+     39.1783
+    ],
+    [
+     -77.9939,
+     39.3893
+    ],
+    [
+     -77.82,
+     39.6
+    ],
+    [
+     -77.7402,
+     39.77
+    ],
+    [
+     -77.66,
+     39.94
+    ],
+    [
+     -77.2258,
+     39.8114
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "meade-1863",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Meade to Gettysburg, 1863",
+   "side": "union",
+   "line": [
+    [
+     -77.41,
+     39.41
+    ],
+    [
+     -77.2,
+     39.6
+    ],
+    [
+     -77.2258,
+     39.8114
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "overland-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Grant's Overland campaign, 1864",
+   "side": "union",
+   "line": [
+    [
+     -77.99,
+     38.47
+    ],
+    [
+     -77.75,
+     38.33
+    ],
+    [
+     -77.5981,
+     38.2242
+    ],
+    [
+     -77.5,
+     37.95
+    ],
+    [
+     -77.3922,
+     37.77
+    ],
+    [
+     -77.285,
+     37.59
+    ],
+    [
+     -77.3,
+     37.3
+    ],
+    [
+     -77.4004,
+     37.2129
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sherman-atlanta",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Sherman to Atlanta, 1864",
+   "side": "union",
+   "line": [
+    [
+     -85.2672,
+     35.0456
+    ],
+    [
+     -85.1184,
+     34.9079
+    ],
+    [
+     -84.97,
+     34.77
+    ],
+    [
+     -84.95,
+     34.57
+    ],
+    [
+     -84.8748,
+     34.37
+    ],
+    [
+     -84.8,
+     34.17
+    ],
+    [
+     -84.55,
+     33.95
+    ],
+    [
+     -84.3897,
+     33.7544
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "march-sea",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Sherman's march, 1864-65",
+   "side": "union",
+   "line": [
+    [
+     -84.3897,
+     33.7544
+    ],
+    [
+     -84.0981,
+     33.5868
+    ],
+    [
+     -83.8076,
+     33.4186
+    ],
+    [
+     -83.5182,
+     33.2496
+    ],
+    [
+     -83.23,
+     33.08
+    ],
+    [
+     -82.9092,
+     33.0112
+    ],
+    [
+     -82.589,
+     32.9416
+    ],
+    [
+     -82.2692,
+     32.8712
+    ],
+    [
+     -81.95,
+     32.8
+    ],
+    [
+     -81.6664,
+     32.5509
+    ],
+    [
+     -81.3844,
+     32.3012
+    ],
+    [
+     -81.1039,
+     32.0508
+    ],
+    [
+     -81.1357,
+     32.4006
+    ],
+    [
+     -81.1677,
+     32.7503
+    ],
+    [
+     -81.2,
+     33.1
+    ],
+    [
+     -81.1484,
+     33.4002
+    ],
+    [
+     -81.0965,
+     33.7004
+    ],
+    [
+     -81.0442,
+     34.0006
+    ],
+    [
+     -80.7599,
+     34.1764
+    ],
+    [
+     -80.4745,
+     34.3516
+    ],
+    [
+     -80.1878,
+     34.5261
+    ],
+    [
+     -79.9,
+     34.7
+    ],
+    [
+     -79.561,
+     34.8176
+    ],
+    [
+     -79.221,
+     34.9343
+    ],
+    [
+     -78.88,
+     35.05
+    ],
+    [
+     -78.8005,
+     35.2934
+    ],
+    [
+     -78.7205,
+     35.5367
+    ],
+    [
+     -78.64,
+     35.78
+    ],
+    [
+     -78.8986,
+     35.9942
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hood-tn",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Hood into Tennessee, 1864",
+   "side": "csa",
+   "line": [
+    [
+     -84.3897,
+     33.7544
+    ],
+    [
+     -84.6918,
+     33.937
+    ],
+    [
+     -84.9953,
+     34.1189
+    ],
+    [
+     -85.3,
+     34.3
+    ],
+    [
+     -85.699,
+     34.4013
+    ],
+    [
+     -86.099,
+     34.5013
+    ],
+    [
+     -86.5,
+     34.6
+    ],
+    [
+     -86.8927,
+     34.6679
+    ],
+    [
+     -87.286,
+     34.7346
+    ],
+    [
+     -87.68,
+     34.8
+    ],
+    [
+     -87.5872,
+     35.0334
+    ],
+    [
+     -87.4939,
+     35.2667
+    ],
+    [
+     -87.4,
+     35.5
+    ],
+    [
+     -87.1295,
+     35.7149
+    ],
+    [
+     -86.8575,
+     35.9292
+    ],
+    [
+     -86.8098,
+     36.0881
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lee-retreat",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Lee's retreat, April 1865",
+   "side": "csa",
+   "line": [
+    [
+     -77.4004,
+     37.2129
+    ],
+    [
+     -77.69,
+     37.2768
+    ],
+    [
+     -77.98,
+     37.34
+    ],
+    [
+     -78.39,
+     37.3
+    ],
+    [
+     -78.7961,
+     37.3775
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "sumter",
+   "title": "Secession and Fort Sumter",
+   "time": "February – April 1861",
+   "narrative": "South Carolina left the Union on 20 December 1860, and six cotton states followed in January and February. On 4 February 1861 they formed the Confederate States of America and began seizing federal forts. Fort Sumter in Charleston harbour, held by Major Robert Anderson's garrison, was the test. Lincoln chose to send food and no ammunition, and Jefferson Davis ordered Beauregard to take the fort first. The first of some 4,000 shells fell at 4:30 on 12 April, and the fort surrendered the next day. Lincoln called for 75,000 militia on 15 April; four slave-holding border states stayed in the Union.",
+   "notes": [
+    {
+     "at": [
+      -79.233365,
+      32.437648
+     ],
+     "text": "4,000 shells; the fort falls on 13 April",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1861,
+    "month": 2,
+    "end": {
+     "year": 1861,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -84.0,
+     34.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "role": "blockade and mobilisation to follow",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "role": "formed 4 February 1861 at Montgomery",
+     "show": true
+    },
+    {
+     "name": "Battle of Fort Sumter",
+     "wikidata": "Q543165",
+     "role": "12-13 April 1861"
+    },
+    {
+     "name": "Abraham Lincoln",
+     "wikidata": "Q91",
+     "role": "president, from March 1861"
+    },
+    {
+     "name": "Jefferson Davis",
+     "wikidata": "Q162269",
+     "role": "president of the Confederacy"
+    },
+    {
+     "name": "P. G. T. Beauregard",
+     "wikidata": "Q313976",
+     "role": "ordered to take the fort"
+    },
+    {
+     "name": "Montgomery",
+     "wikidata": "Q29364",
+     "role": "first Confederate capital"
+    }
+   ],
+   "features": {
+    "charleston": {
+     "active": true
+    },
+    "montgomery": {
+     "active": true
+    },
+    "richmond": {
+     "active": true
+    },
+    "washington": {
+     "active": true
+    },
+    "sumter": {
+     "active": true,
+     "state": "contested"
+    }
+   },
+   "entry": 3
+  },
+  {
+   "id": "blockade",
+   "title": "The Anaconda Plan and the blockade",
+   "time": "April 1861 onward",
+   "narrative": "General Winfield Scott's Anaconda Plan proposed to smother the South by blockade. Lincoln took up parts of it and in April 1861 announced a blockade of every Southern port, which made ordinary shipping uninsurable. By June warships stood off the main ports, and a year on nearly 300 ships were in service. The South had already embargoed its own cotton, and the blockade closed the ten seaports with railheads that carried most of it, so that less than a tenth of the crop could be sold abroad. Runners slipped through with foreign arms, but the grip tightened steadily until the end of the war.",
+   "positions": {
+    "blockade-atl": {
+     "at": [
+      -79.290122,
+      32.513534
+     ]
+    },
+    "blockade-gulf": {
+     "at": [
+      -88.1,
+      29.820136
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -79.0,
+      29.5
+     ],
+     "text": "By June 1861 warships off the main ports",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1861,
+    "month": 4,
+    "end": {
+     "year": 1862,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -82.0,
+     29.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Anaconda Plan",
+     "wikidata": "Q761085",
+     "role": "Winfield Scott's strategy"
+    },
+    {
+     "name": "Union blockade",
+     "wikidata": "Q2493703",
+     "role": "all Southern ports, from April 1861"
+    }
+   ],
+   "features": {
+    "blockade-atlantic": {
+     "active": true,
+     "line": [
+      [
+       -75.9,
+       36.85
+      ],
+      [
+       -75.3,
+       36.1
+      ],
+      [
+       -75.2497,
+       35.65
+      ],
+      [
+       -75.2,
+       35.2
+      ],
+      [
+       -75.7527,
+       34.8012
+      ],
+      [
+       -76.3,
+       34.4
+      ],
+      [
+       -76.9534,
+       33.9517
+      ],
+      [
+       -77.6,
+       33.5
+      ],
+      [
+       -78.2045,
+       33.1695
+      ],
+      [
+       -78.8045,
+       32.8362
+      ],
+      [
+       -79.4,
+       32.5
+      ],
+      [
+       -79.9521,
+       32.1512
+      ],
+      [
+       -80.5,
+       31.8
+      ],
+      [
+       -80.7015,
+       31.1002
+      ],
+      [
+       -80.9,
+       30.4
+      ],
+      [
+       -80.6298,
+       29.7339
+      ],
+      [
+       -80.3632,
+       29.0672
+      ],
+      [
+       -80.1,
+       28.4
+      ],
+      [
+       -79.9488,
+       27.5501
+      ],
+      [
+       -79.8,
+       26.7
+      ],
+      [
+       -79.8503,
+       26.0
+      ],
+      [
+       -79.9,
+       25.3
+      ],
+      [
+       -80.1508,
+       24.9002
+      ],
+      [
+       -80.4,
+       24.5
+      ],
+      [
+       -81.1006,
+       24.4016
+      ],
+      [
+       -81.8,
+       24.3
+      ]
+     ]
+    },
+    "blockade-gulf": {
+     "active": true,
+     "line": [
+      [
+       -82.9,
+       24.4
+      ],
+      [
+       -83.0318,
+       25.1001
+      ],
+      [
+       -83.1651,
+       25.8001
+      ],
+      [
+       -83.3,
+       26.5
+      ],
+      [
+       -83.3497,
+       27.25
+      ],
+      [
+       -83.4,
+       28.0
+      ],
+      [
+       -83.5491,
+       28.6001
+      ],
+      [
+       -83.7,
+       29.2
+      ],
+      [
+       -84.5996,
+       29.253
+      ],
+      [
+       -85.5,
+       29.3
+      ],
+      [
+       -86.347,
+       29.6527
+      ],
+      [
+       -87.2,
+       30.0
+      ],
+      [
+       -88.1,
+       30.0
+      ],
+      [
+       -88.6538,
+       29.3011
+      ],
+      [
+       -89.2,
+       28.6
+      ],
+      [
+       -90.0996,
+       28.653
+      ],
+      [
+       -91.0,
+       28.7
+      ],
+      [
+       -91.8731,
+       28.7835
+      ],
+      [
+       -92.7475,
+       28.8613
+      ],
+      [
+       -93.6232,
+       28.9335
+      ],
+      [
+       -94.5,
+       29.0
+      ]
+     ]
+    }
+   },
+   "entry": 4
+  },
+  {
+   "id": "bull-run",
+   "title": "First Bull Run",
+   "time": "July – August 1861",
+   "narrative": "In the first big clash, on 21 July, Irvin McDowell's Union army marched out of Washington against Beauregard's Confederates near Bull Run. The Union seemed to be winning until Joseph Johnston's men arrived from the Shenandoah Valley by railway and a Virginia brigade under Thomas Jackson stood firm, earning him the name Stonewall. The Union army fled back to the capital. In the border states Maryland was held by martial law, and west of the Mississippi the first major battle came at Wilson's Creek in Missouri in August. Lincoln pressed for more offensives; the war would not be short.",
+   "positions": {
+    "blockade-atl": {
+     "state": "hidden"
+    },
+    "blockade-gulf": {
+     "state": "hidden"
+    },
+    "army-potomac": {
+     "at": [
+      -77.568668,
+      38.832986
+     ]
+    },
+    "confed-va": {
+     "at": [
+      -77.453248,
+      38.770034
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army-potomac",
+     "type": "advance",
+     "path": [
+      [
+       -77.094445,
+       38.86802
+      ],
+      [
+       -77.3,
+       38.85
+      ],
+      [
+       -77.568668,
+       38.832986
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "confed-va",
+     "type": "march",
+     "path": [
+      [
+       -78.108693,
+       39.124341
+      ],
+      [
+       -77.9,
+       39.0
+      ],
+      [
+       -77.7,
+       38.9
+      ],
+      [
+       -77.453248,
+       38.770034
+      ]
+     ],
+     "label": "Johnston by rail from the Valley",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -77.868759,
+      39.174728
+     ],
+     "text": "Union rout back to Washington",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1861,
+    "month": 7,
+    "end": {
+     "year": 1861,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -80.0,
+     38.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "First Battle of Bull Run",
+     "wikidata": "Q221469",
+     "role": "Confederate victory, 21 July 1861"
+    },
+    {
+     "name": "Irvin McDowell",
+     "wikidata": "Q707558",
+     "role": "Union commander"
+    },
+    {
+     "name": "P. G. T. Beauregard",
+     "wikidata": "Q313976",
+     "role": "Confederate commander"
+    },
+    {
+     "name": "Joseph E. Johnston",
+     "wikidata": "Q439669",
+     "role": "brought the Valley army by rail"
+    },
+    {
+     "name": "Stonewall Jackson",
+     "wikidata": "Q216124",
+     "role": "held the line"
+    },
+    {
+     "name": "Battle of Wilson's Creek",
+     "wikidata": "Q180659",
+     "role": "Missouri, 10 August 1861"
+    }
+   ],
+   "features": {
+    "bull-run": {
+     "active": true,
+     "state": "contested"
+    },
+    "wilsons-creek": {
+     "active": true
+    },
+    "blockade-atlantic": {
+     "active": false
+    },
+    "blockade-gulf": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "tennessee",
+   "title": "Forts Henry and Donelson, and Shiloh",
+   "time": "February – April 1862",
+   "narrative": "Ulysses Grant and the river gunboats opened the war in the West. Fort Henry on the Tennessee fell on 6 February 1862 and Fort Donelson on the Cumberland between 11 and 16 February, earning Grant the name Unconditional Surrender. Nashville and central Tennessee fell to the Union and the Confederates gave up Columbus, Kentucky, the Gibraltar of the West. On 6 April Albert Sidney Johnston surprised Grant's camp near Shiloh and drove him back to the river; reinforced overnight, Grant counterattacked and won. Johnston was killed, and the bloodshed shocked both sides.",
+   "positions": {
+    "army-potomac": {
+     "state": "hidden"
+    },
+    "confed-va": {
+     "state": "hidden"
+    },
+    "union-west": {
+     "at": [
+      -88.387824,
+      35.17766
+     ]
+    },
+    "confed-west": {
+     "at": [
+      -88.471399,
+      34.901247
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "union-west",
+     "type": "advance",
+     "path": [
+      [
+       -89.225331,
+       36.98608
+      ],
+      [
+       -88.0391,
+       36.5186
+      ],
+      [
+       -87.85611,
+       36.49306
+      ],
+      [
+       -88.1,
+       36.0
+      ],
+      [
+       -88.387824,
+       35.17766
+      ]
+     ],
+     "label": "Cairo, Fort Henry, Donelson, Shiloh",
+     "conjectural": true
+    },
+    {
+     "unit": "confed-west",
+     "type": "retreat",
+     "path": [
+      [
+       -89.057898,
+       36.796273
+      ],
+      [
+       -88.8,
+       36.0
+      ],
+      [
+       -88.471399,
+       34.901247
+      ]
+     ],
+     "label": "to Corinth, then Shiloh",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -87.408647,
+      36.897754
+     ],
+     "text": "Donelson: 'Unconditional Surrender' Grant",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1862,
+    "month": 2,
+    "end": {
+     "year": 1862,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -88.0,
+     36.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Ulysses S. Grant",
+     "wikidata": "Q34836",
+     "role": "Union commander in the West"
+    },
+    {
+     "name": "Battle of Fort Henry",
+     "wikidata": "Q1366089",
+     "role": "6 February 1862"
+    },
+    {
+     "name": "Battle of Fort Donelson",
+     "wikidata": "Q601359",
+     "role": "11-16 February 1862"
+    },
+    {
+     "name": "Battle of Shiloh",
+     "wikidata": "Q943277",
+     "role": "6-7 April 1862"
+    },
+    {
+     "name": "Albert Sidney Johnston",
+     "wikidata": "Q361140",
+     "role": "Confederate commander; killed at Shiloh"
+    }
+   ],
+   "features": {
+    "fort-henry": {
+     "active": true,
+     "state": "captured",
+     "held_by": "union"
+    },
+    "fort-donelson": {
+     "active": true,
+     "state": "captured",
+     "held_by": "union"
+    },
+    "shiloh": {
+     "active": true,
+     "state": "contested"
+    },
+    "nashville": {
+     "active": true,
+     "state": "captured",
+     "held_by": "union",
+     "label": "Nashville (fell to the Union, February 1862)"
+    },
+    "bull-run": {
+     "state": null
+    },
+    "wilsons-creek": {
+     "state": null
+    },
+    "grant-1862": {
+     "active": true,
+     "line": [
+      [
+       -89.1803,
+       37.0131
+      ],
+      [
+       -88.7983,
+       36.8495
+      ],
+      [
+       -88.4179,
+       36.6846
+      ],
+      [
+       -88.0391,
+       36.5186
+      ],
+      [
+       -87.8561,
+       36.4931
+      ],
+      [
+       -87.9784,
+       36.2466
+      ],
+      [
+       -88.1,
+       36.0
+      ],
+      [
+       -88.1745,
+       35.7169
+      ],
+      [
+       -88.2484,
+       35.4338
+      ],
+      [
+       -88.3218,
+       35.1507
+      ]
+     ]
+    },
+    "union-held": {
+     "active": true,
+     "area": [
+      [
+       -86.6537,
+       36.4138
+      ],
+      [
+       -86.4701,
+       36.274
+      ],
+      [
+       -86.4603,
+       36.0706
+      ],
+      [
+       -86.5739,
+       35.9466
+      ],
+      [
+       -86.8169,
+       35.8946
+      ],
+      [
+       -89.201,
+       36.5023
+      ],
+      [
+       -89.3614,
+       36.5877
+      ],
+      [
+       -89.4385,
+       36.782
+      ],
+      [
+       -89.3239,
+       36.964
+      ],
+      [
+       -89.0823,
+       37.0296
+      ],
+      [
+       -87.7671,
+       36.7532
+      ]
+     ]
+    }
+   },
+   "entry": 11
+  },
+  {
+   "id": "peninsula",
+   "title": "The Peninsula campaign",
+   "time": "March – July 1862",
+   "narrative": "In March 1862 McClellan shipped the Army of the Potomac down the Chesapeake to Fort Monroe and moved up the peninsula against Richmond. Johnston withdrew from Yorktown and halted him at Seven Pines, where he was wounded and Robert E. Lee took command. Meanwhile Stonewall Jackson's Valley campaign marched 646 miles in 48 days and kept three Union armies away from Richmond. In the Seven Days Battles, from 25 June to 1 July, Lee and his subordinates drove McClellan back from the gates of the Confederate capital, ending the first great Union offensive in Virginia.",
+   "positions": {
+    "union-west": {
+     "state": "hidden"
+    },
+    "confed-west": {
+     "state": "hidden"
+    },
+    "army-potomac": {
+     "at": [
+      -77.232516,
+      37.504857
+     ]
+    },
+    "confed-va": {
+     "at": [
+      -77.482038,
+      37.558816
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army-potomac",
+     "type": "sail",
+     "path": [
+      [
+       -77.071335,
+       38.841041
+      ],
+      [
+       -77.09,
+       38.7
+      ],
+      [
+       -77.28,
+       38.5
+      ],
+      [
+       -76.98,
+       38.25
+      ],
+      [
+       -76.5,
+       38.0
+      ],
+      [
+       -76.2,
+       37.6
+      ],
+      [
+       -76.25,
+       37.2
+      ],
+      [
+       -76.375067,
+       37.057569
+      ]
+     ],
+     "label": "by water to Fort Monroe",
+     "conjectural": true
+    },
+    {
+     "unit": "army-potomac",
+     "type": "advance",
+     "path": [
+      [
+       -76.375067,
+       37.057569
+      ],
+      [
+       -76.5097,
+       37.2344
+      ],
+      [
+       -77.0,
+       37.45
+      ],
+      [
+       -77.232516,
+       37.504857
+      ]
+     ],
+     "label": "up the peninsula",
+     "conjectural": true
+    },
+    {
+     "unit": "confed-va",
+     "type": "march",
+     "path": [
+      [
+       -77.534058,
+       38.75142
+      ],
+      [
+       -77.5,
+       38.1
+      ],
+      [
+       -77.482038,
+       37.558816
+      ]
+     ],
+     "label": "Johnston, then Lee",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -78.117183,
+      38.080422
+     ],
+     "text": "Jackson's Valley campaign: 646 miles in 48 days",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1862,
+    "month": 3,
+    "end": {
+     "year": 1862,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -77.2,
+     37.9
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Peninsula campaign",
+     "wikidata": "Q1154050",
+     "role": "March to July 1862"
+    },
+    {
+     "name": "Seven Days Battles",
+     "wikidata": "Q492324",
+     "role": "25 June - 1 July 1862"
+    },
+    {
+     "name": "George B. McClellan",
+     "wikidata": "Q310192",
+     "role": "Union commander"
+    },
+    {
+     "name": "Robert E. Lee",
+     "wikidata": "Q165557",
+     "role": "took command, June 1862"
+    },
+    {
+     "name": "Stonewall Jackson",
+     "wikidata": "Q216124",
+     "role": "Valley campaign"
+    },
+    {
+     "name": "Fort Monroe",
+     "wikidata": "Q1438639",
+     "role": "Union landing, March 1862"
+    }
+   ],
+   "features": {
+    "peninsula-front": {
+     "active": true,
+     "area": [
+      [
+       -76.1965,
+       37.0653
+      ],
+      [
+       -76.1724,
+       37.0048
+      ],
+      [
+       -76.195,
+       36.9439
+      ],
+      [
+       -76.2565,
+       36.9037
+      ],
+      [
+       -76.3611,
+       36.9046
+      ],
+      [
+       -77.3265,
+       37.4308
+      ],
+      [
+       -77.3766,
+       37.4805
+      ],
+      [
+       -77.3741,
+       37.5643
+      ],
+      [
+       -77.3211,
+       37.612
+      ],
+      [
+       -77.2165,
+       37.6246
+      ],
+      [
+       -76.4499,
+       37.3313
+      ],
+      [
+       -76.3986,
+       37.2962
+      ]
+     ]
+    },
+    "army-potomac-route": {
+     "active": true,
+     "line": [
+      [
+       -77.04,
+       38.8
+      ],
+      [
+       -77.09,
+       38.7
+      ],
+      [
+       -77.28,
+       38.5
+      ],
+      [
+       -76.98,
+       38.25
+      ],
+      [
+       -76.7396,
+       38.1252
+      ],
+      [
+       -76.5,
+       38.0
+      ],
+      [
+       -76.3496,
+       37.8001
+      ],
+      [
+       -76.2,
+       37.6
+      ],
+      [
+       -76.2251,
+       37.4
+      ],
+      [
+       -76.25,
+       37.2
+      ],
+      [
+       -76.3075,
+       37.0036
+      ],
+      [
+       -76.5097,
+       37.2344
+      ],
+      [
+       -76.7545,
+       37.3425
+      ],
+      [
+       -77.0,
+       37.45
+      ],
+      [
+       -77.25,
+       37.52
+      ]
+     ]
+    }
+   },
+   "entry": 20
+  },
+  {
+   "id": "new-orleans",
+   "title": "New Orleans and the Mississippi",
+   "time": "April – June 1862",
+   "narrative": "The Anaconda Plan needed the Mississippi. Between 25 April and 1 May 1862 David Farragut's squadron fought past Forts Jackson and St Philip below New Orleans, and the Confederates abandoned the South's largest city, which had expected an attack from the north. Upriver the Union took Island No. 10 and New Madrid, and Memphis fell on 6 June. By summer the river was open from Cairo to the Tennessee line and from the Gulf to Baton Rouge. Only the fortress city of Vicksburg, Mississippi, stood between the two Union holds.",
+   "positions": {
+    "farragut": {
+     "at": [
+      -90.12534,
+      29.912534
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farragut",
+     "type": "sail",
+     "path": [
+      [
+       -89.1,
+       28.528054
+      ],
+      [
+       -89.4,
+       28.95
+      ],
+      [
+       -89.25,
+       29.15
+      ],
+      [
+       -89.45,
+       29.36
+      ],
+      [
+       -89.7,
+       29.7
+      ],
+      [
+       -90.12534,
+       29.912534
+      ]
+     ],
+     "label": "past the forts, 25 April",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -89.612006,
+      34.876314
+     ],
+     "text": "Memphis falls to Union forces, 6 June",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1862,
+    "month": 4,
+    "end": {
+     "year": 1862,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -90.0,
+     32.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Capture of New Orleans",
+     "wikidata": "Q2700708",
+     "role": "25 April - 1 May 1862"
+    },
+    {
+     "name": "David Farragut",
+     "wikidata": "Q315607",
+     "role": "Union admiral"
+    },
+    {
+     "name": "New Orleans",
+     "wikidata": "Q34404",
+     "role": "largest Confederate city"
+    },
+    {
+     "name": "Memphis",
+     "wikidata": "Q16563",
+     "role": "fell 6 June 1862"
+    }
+   ],
+   "features": {
+    "farragut-1862": {
+     "active": true,
+     "line": [
+      [
+       -89.1,
+       28.6
+      ],
+      [
+       -89.4,
+       28.95
+      ],
+      [
+       -89.25,
+       29.15
+      ],
+      [
+       -89.45,
+       29.36
+      ],
+      [
+       -89.7,
+       29.7
+      ],
+      [
+       -90.0631,
+       29.9575
+      ]
+     ]
+    },
+    "new-orleans": {
+     "active": true,
+     "state": "captured",
+     "held_by": "union"
+    },
+    "memphis": {
+     "active": true,
+     "state": "captured",
+     "held_by": "union"
+    },
+    "fort-henry": {
+     "state": null
+    },
+    "fort-donelson": {
+     "state": null
+    },
+    "shiloh": {
+     "state": null
+    },
+    "peninsula-front": {
+     "active": false
+    },
+    "army-potomac-route": {
+     "active": false
+    },
+    "union-held": {
+     "area": [
+      [
+       [
+        -91.4323,
+        30.3229
+       ],
+       [
+        -91.4604,
+        30.5141
+       ],
+       [
+        -91.3232,
+        30.6664
+       ],
+       [
+        -91.1008,
+        30.6902
+       ],
+       [
+        -89.8819,
+        30.1545
+       ],
+       [
+        -89.7861,
+        30.0341
+       ],
+       [
+        -89.7838,
+        29.8879
+       ],
+       [
+        -89.9223,
+        29.7373
+       ],
+       [
+        -90.1428,
+        29.7154
+       ],
+       [
+        -91.3094,
+        30.2224
+       ]
+      ],
+      [
+       [
+        -90.1311,
+        34.8842
+       ],
+       [
+        -90.3341,
+        35.0065
+       ],
+       [
+        -90.3724,
+        35.2106
+       ],
+       [
+        -89.3724,
+        36.9223
+       ],
+       [
+        -89.3372,
+        36.9429
+       ],
+       [
+        -89.3239,
+        36.964
+       ],
+       [
+        -89.2816,
+        36.9755
+       ],
+       [
+        -89.2143,
+        37.0149
+       ],
+       [
+        -89.1254,
+        37.0179
+       ],
+       [
+        -89.0823,
+        37.0296
+       ],
+       [
+        -89.0402,
+        37.0208
+       ],
+       [
+        -89.0183,
+        37.0215
+       ],
+       [
+        -89.0047,
+        37.0133
+       ],
+       [
+        -87.7671,
+        36.7532
+       ],
+       [
+        -86.6537,
+        36.4138
+       ],
+       [
+        -86.4701,
+        36.274
+       ],
+       [
+        -86.4603,
+        36.0706
+       ],
+       [
+        -86.5739,
+        35.9466
+       ],
+       [
+        -86.8169,
+        35.8946
+       ],
+       [
+        -88.9295,
+        36.4331
+       ],
+       [
+        -89.7538,
+        35.031
+       ],
+       [
+        -89.8821,
+        34.9149
+       ]
+      ]
+     ]
+    },
+    "grant-1862": {
+     "active": false
+    }
+   },
+   "entry": 15
+  },
+  {
+   "id": "antietam",
+   "title": "Second Bull Run and Antietam",
+   "time": "August – September 1862",
+   "narrative": "Lee beat John Pope's Union Army of Virginia at the Second Battle of Bull Run on 28-30 August, and on 5 September he led about 45,000 men across the Potomac into Maryland, the first Confederate invasion of the North. Lincoln gave McClellan back the command. On 17 September the two armies fought at Antietam Creek near Sharpsburg, the bloodiest single day in American history, with 22,726 dead, wounded or missing. Lee's army held the field but retreated to Virginia, and McClellan did not pursue it. The halt gave Lincoln the victory he needed to issue his Emancipation Proclamation.",
+   "positions": {
+    "farragut": {
+     "state": "hidden"
+    },
+    "confed-va": {
+     "at": [
+      -77.837923,
+      39.437357
+     ]
+    },
+    "army-potomac": {
+     "at": [
+      -77.604915,
+      39.527289
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "confed-va",
+     "type": "march",
+     "path": [
+      [
+       -77.482038,
+       37.558816
+      ],
+      [
+       -77.6,
+       38.2
+      ],
+      [
+       -77.52131,
+       38.81246
+      ],
+      [
+       -77.55,
+       39.1
+      ],
+      [
+       -77.41,
+       39.41
+      ],
+      [
+       -77.62,
+       39.45
+      ],
+      [
+       -77.837923,
+       39.437357
+      ]
+     ],
+     "label": "across the Potomac into Maryland",
+     "conjectural": true
+    },
+    {
+     "unit": "army-potomac",
+     "type": "advance",
+     "path": [
+      [
+       -77.071335,
+       38.841041
+      ],
+      [
+       -77.1,
+       39.2
+      ],
+      [
+       -77.41,
+       39.41
+      ],
+      [
+       -77.604915,
+       39.527289
+      ]
+     ],
+     "label": "McClellan restored to command",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -78.152485,
+      39.743126
+     ],
+     "text": "17 September: 22,726 dead, wounded or missing",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1862,
+    "month": 8,
+    "end": {
+     "year": 1862,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -77.6,
+     39.0
+    ],
+    "zoom": 6.7
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Second Battle of Bull Run",
+     "wikidata": "Q233343",
+     "role": "28-30 August 1862"
+    },
+    {
+     "name": "Maryland campaign",
+     "wikidata": "Q2342042",
+     "role": "4-20 September 1862"
+    },
+    {
+     "name": "Battle of Antietam",
+     "wikidata": "Q719252",
+     "role": "17 September 1862"
+    },
+    {
+     "name": "Robert E. Lee",
+     "wikidata": "Q165557",
+     "role": "invaded Maryland"
+    },
+    {
+     "name": "George B. McClellan",
+     "wikidata": "Q310192",
+     "role": "Union commander at Antietam"
+    }
+   ],
+   "features": {
+    "second-bull-run": {
+     "active": true
+    },
+    "antietam": {
+     "active": true,
+     "state": "contested"
+    },
+    "lee-1862": {
+     "active": true,
+     "line": [
+      [
+       -77.5213,
+       38.8125
+      ],
+      [
+       -77.55,
+       39.1
+      ],
+      [
+       -77.41,
+       39.41
+      ],
+      [
+       -77.62,
+       39.45
+      ],
+      [
+       -77.7447,
+       39.4733
+      ]
+     ]
+    },
+    "union-held": {
+     "area": [
+      [
+       [
+        -91.4323,
+        30.3229
+       ],
+       [
+        -91.4604,
+        30.5141
+       ],
+       [
+        -91.3232,
+        30.6664
+       ],
+       [
+        -91.1008,
+        30.6902
+       ],
+       [
+        -89.8819,
+        30.1545
+       ],
+       [
+        -89.7861,
+        30.0341
+       ],
+       [
+        -89.7838,
+        29.8879
+       ],
+       [
+        -89.9223,
+        29.7373
+       ],
+       [
+        -90.1428,
+        29.7154
+       ],
+       [
+        -91.3094,
+        30.2224
+       ]
+      ],
+      [
+       [
+        -90.1311,
+        34.8842
+       ],
+       [
+        -90.3341,
+        35.0065
+       ],
+       [
+        -90.3724,
+        35.2106
+       ],
+       [
+        -89.3724,
+        36.9223
+       ],
+       [
+        -89.3372,
+        36.9429
+       ],
+       [
+        -89.3239,
+        36.964
+       ],
+       [
+        -89.2816,
+        36.9755
+       ],
+       [
+        -89.2143,
+        37.0149
+       ],
+       [
+        -89.1254,
+        37.0179
+       ],
+       [
+        -89.0823,
+        37.0296
+       ],
+       [
+        -89.0402,
+        37.0208
+       ],
+       [
+        -89.0183,
+        37.0215
+       ],
+       [
+        -89.0047,
+        37.0133
+       ],
+       [
+        -87.7671,
+        36.7532
+       ],
+       [
+        -86.6537,
+        36.4138
+       ],
+       [
+        -86.4701,
+        36.274
+       ],
+       [
+        -86.4603,
+        36.0706
+       ],
+       [
+        -86.5739,
+        35.9466
+       ],
+       [
+        -86.8169,
+        35.8946
+       ],
+       [
+        -88.9295,
+        36.4331
+       ],
+       [
+        -89.7538,
+        35.031
+       ],
+       [
+        -89.8821,
+        34.9149
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 24
+  },
+  {
+   "id": "emancipation",
+   "title": "Emancipation, Perryville and Fredericksburg",
+   "time": "September 1862 – January 1863",
+   "narrative": "Five days after Antietam Lincoln issued the preliminary Emancipation Proclamation, and it took effect on 1 January 1863, making the war a war against slavery. In the West, Braxton Bragg's second invasion of Kentucky took Frankfort and ended at Perryville on 8 October, and he was narrowly beaten at Stones River over the new year. In Virginia Ambrose Burnside, who replaced McClellan, lost over 12,000 men in hopeless frontal assaults on Marye's Heights at Fredericksburg on 13 December. Joseph Hooker took over the Army of the Potomac.",
+   "positions": {
+    "army-potomac": {
+     "at": [
+      -77.355412,
+      38.402918
+     ]
+    },
+    "confed-va": {
+     "at": [
+      -77.584588,
+      38.241041
+     ]
+    },
+    "confed-west": {
+     "at": [
+      -86.397267,
+      35.832497
+     ]
+    },
+    "army-cumberland": {
+     "at": [
+      -86.663048,
+      36.108261
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army-potomac",
+     "type": "march",
+     "path": [
+      [
+       -77.604915,
+       39.527289
+      ],
+      [
+       -77.5,
+       39.0
+      ],
+      [
+       -77.4,
+       38.6
+      ],
+      [
+       -77.355412,
+       38.402918
+      ]
+     ],
+     "label": "Burnside on the Rappahannock",
+     "conjectural": true
+    },
+    {
+     "unit": "confed-va",
+     "type": "march",
+     "path": [
+      [
+       -77.837923,
+       39.437357
+      ],
+      [
+       -77.8,
+       38.6
+      ],
+      [
+       -77.584588,
+       38.241041
+      ]
+     ],
+     "label": "Lee on Marye's Heights",
+     "conjectural": true
+    },
+    {
+     "unit": "confed-west",
+     "type": "march",
+     "path": [
+      [
+       -85.300174,
+       35.07254
+      ],
+      [
+       -85.2,
+       36.0
+      ],
+      [
+       -84.863,
+       38.197
+      ],
+      [
+       -84.9711,
+       37.6752
+      ],
+      [
+       -85.0,
+       36.6
+      ],
+      [
+       -86.397267,
+       35.832497
+      ]
+     ],
+     "label": "Bragg: Kentucky, then Stones River",
+     "conjectural": true
+    },
+    {
+     "unit": "army-cumberland",
+     "type": "march",
+     "path": [
+      [
+       -85.75139,
+       38.211144
+      ],
+      [
+       -85.6,
+       37.4
+      ],
+      [
+       -84.9711,
+       37.6752
+      ],
+      [
+       -86.663048,
+       36.108261
+      ]
+     ],
+     "label": "Buell, then Rosecrans",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -76.782473,
+      38.564796
+     ],
+     "text": "Over 12,000 Union casualties at Marye's Heights",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1862,
+    "month": 9,
+    "end": {
+     "year": 1863,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -82.0,
+     37.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Emancipation Proclamation",
+     "wikidata": "Q391358",
+     "role": "22 September 1862; in force 1 January 1863"
+    },
+    {
+     "name": "Battle of Perryville",
+     "wikidata": "Q1631029",
+     "role": "8 October 1862"
+    },
+    {
+     "name": "Battle of Stones River",
+     "wikidata": "Q1272132",
+     "role": "31 December 1862 - 2 January 1863"
+    },
+    {
+     "name": "Battle of Fredericksburg",
+     "wikidata": "Q751186",
+     "role": "13 December 1862"
+    },
+    {
+     "name": "Ambrose Burnside",
+     "wikidata": "Q355444",
+     "role": "replaced McClellan"
+    },
+    {
+     "name": "Braxton Bragg",
+     "wikidata": "Q380562",
+     "role": "invaded Kentucky"
+    }
+   ],
+   "features": {
+    "antietam": {
+     "state": null
+    },
+    "second-bull-run": {
+     "state": null
+    },
+    "lee-1862": {
+     "active": false
+    },
+    "perryville": {
+     "active": true
+    },
+    "stones-river": {
+     "active": true
+    },
+    "fredericksburg": {
+     "active": true,
+     "state": "contested"
+    }
+   },
+   "entry": 25
+  },
+  {
+   "id": "chancellorsville",
+   "title": "Chancellorsville",
+   "time": "30 April – 6 May 1863",
+   "narrative": "Joseph Hooker, with more than twice Lee's strength, crossed the Rappahannock in the spring of 1863 but was outfought at Chancellorsville. Lee took the risk of dividing his army, and Stonewall Jackson's flank march fell on the Union right. On 3 May the fiercest fighting, the second bloodiest day of the war, forced the Union back. Jackson was shot by his own men and died of pneumonia; Lee said that he had lost his right arm. John Sedgwick took Marye's Heights in the Second Battle of Fredericksburg but was delayed at Salem Church. Lee's reputation, and his army's confidence, stood at their height.",
+   "positions": {
+    "army-potomac": {
+     "at": [
+      -77.579633,
+      38.328486
+     ],
+     "state": "engaged"
+    },
+    "confed-va": {
+     "at": [
+      -77.717167,
+      38.28352
+     ],
+     "state": "engaged"
+    },
+    "army-cumberland": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "army-potomac",
+     "type": "advance",
+     "path": [
+      [
+       -77.355412,
+       38.402918
+      ],
+      [
+       -77.3,
+       38.2
+      ],
+      [
+       -77.579633,
+       38.328486
+      ]
+     ]
+    },
+    {
+     "unit": "confed-va",
+     "type": "march",
+     "path": [
+      [
+       -77.584588,
+       38.241041
+      ],
+      [
+       -77.5,
+       38.2
+      ],
+      [
+       -77.717167,
+       38.28352
+      ]
+     ],
+     "label": "Lee divides his army"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -77.854702,
+      38.50835
+     ],
+     "text": "Jackson shot by his own men; dies 10 May",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1863,
+    "month": 4,
+    "day": 30,
+    "end": {
+     "year": 1863,
+     "month": 5,
+     "day": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -77.5,
+     38.3
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Battle of Chancellorsville",
+     "wikidata": "Q745979",
+     "role": "30 April - 6 May 1863"
+    },
+    {
+     "name": "Joseph Hooker",
+     "wikidata": "Q315597",
+     "role": "Union commander"
+    },
+    {
+     "name": "Stonewall Jackson",
+     "wikidata": "Q216124",
+     "role": "mortally wounded by friendly fire"
+    },
+    {
+     "name": "Robert E. Lee",
+     "wikidata": "Q165557",
+     "role": "divided his army and won"
+    }
+   ],
+   "features": {
+    "fredericksburg": {
+     "state": null
+    },
+    "perryville": {
+     "state": null
+    },
+    "stones-river": {
+     "state": null
+    },
+    "chancellorsville": {
+     "active": true,
+     "state": "contested"
+    }
+   },
+   "entry": 31
+  },
+  {
+   "id": "vicksburg",
+   "title": "Vicksburg and the Mississippi",
+   "time": "May – July 1863",
+   "narrative": "Grant crossed the Mississippi below Vicksburg and drove John Pemberton's army into the city's lines. Assaults on 19 and 22 May failed with heavy losses, so Grant began a siege on 25 May. After more than forty days, with supplies nearly gone, Pemberton surrendered on 4 July. Port Hudson, downriver, gave up to Nathaniel Banks on 9 July. The Union now held the whole Mississippi for the rest of the war, completing a main part of the Anaconda Plan, and Jefferson Davis told the commander west of the river that he could expect no further help from the East.",
+   "positions": {
+    "army-potomac": {
+     "state": "hidden"
+    },
+    "confed-va": {
+     "state": "hidden"
+    },
+    "union-west": {
+     "at": [
+      -90.787242,
+      32.307637
+     ]
+    },
+    "pemberton": {
+     "at": [
+      -90.883044,
+      32.37059
+     ],
+     "state": "captured",
+     "by": "union"
+    }
+   },
+   "moves": [
+    {
+     "unit": "union-west",
+     "type": "advance",
+     "path": [
+      [
+       -90.05194,
+       35.092151
+      ],
+      [
+       -90.59,
+       34.53
+      ],
+      [
+       -91.06,
+       33.41
+      ],
+      [
+       -90.787242,
+       32.307637
+      ]
+     ],
+     "label": "Grant to Vicksburg",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -91.33012,
+      31.983882
+     ],
+     "text": "Port Hudson surrenders, 9 July",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1863,
+    "month": 5,
+    "end": {
+     "year": 1863,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -90.5,
+     33.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Siege of Vicksburg",
+     "wikidata": "Q1066253",
+     "role": "18 May - 4 July 1863"
+    },
+    {
+     "name": "Ulysses S. Grant",
+     "wikidata": "Q34836",
+     "role": "Union commander"
+    },
+    {
+     "name": "John C. Pemberton",
+     "wikidata": "Q731456",
+     "role": "surrendered 4 July"
+    },
+    {
+     "name": "Vicksburg",
+     "wikidata": "Q493787",
+     "role": "last Confederate fortress on the river"
+    }
+   ],
+   "features": {
+    "chancellorsville": {
+     "state": null
+    },
+    "vicksburg": {
+     "active": true,
+     "state": "captured",
+     "held_by": "union",
+     "label": "Vicksburg (surrendered 4 July 1863)"
+    },
+    "vicksburg-siege": {
+     "active": true,
+     "state": "contested"
+    },
+    "union-held": {
+     "area": [
+      [
+       [
+        -91.5396,
+        30.6344
+       ],
+       [
+        -91.6626,
+        31.5826
+       ],
+       [
+        -91.1141,
+        32.4072
+       ],
+       [
+        -91.3257,
+        33.4471
+       ],
+       [
+        -90.8126,
+        34.6603
+       ],
+       [
+        -90.3645,
+        35.1687
+       ],
+       [
+        -90.3724,
+        35.2106
+       ],
+       [
+        -89.3724,
+        36.9223
+       ],
+       [
+        -89.3372,
+        36.9429
+       ],
+       [
+        -89.3239,
+        36.964
+       ],
+       [
+        -89.2816,
+        36.9755
+       ],
+       [
+        -89.2143,
+        37.0149
+       ],
+       [
+        -89.1254,
+        37.0179
+       ],
+       [
+        -89.0823,
+        37.0296
+       ],
+       [
+        -89.0402,
+        37.0208
+       ],
+       [
+        -89.0183,
+        37.0215
+       ],
+       [
+        -89.0047,
+        37.0133
+       ],
+       [
+        -87.7671,
+        36.7532
+       ],
+       [
+        -86.6537,
+        36.4138
+       ],
+       [
+        -86.4701,
+        36.274
+       ],
+       [
+        -86.4603,
+        36.0706
+       ],
+       [
+        -86.5739,
+        35.9466
+       ],
+       [
+        -86.8169,
+        35.8946
+       ],
+       [
+        -88.9295,
+        36.4331
+       ],
+       [
+        -89.7538,
+        35.031
+       ],
+       [
+        -89.82,
+        34.9711
+       ],
+       [
+        -90.5921,
+        32.2923
+       ],
+       [
+        -90.5973,
+        32.2847
+       ],
+       [
+        -90.8891,
+        30.5971
+       ],
+       [
+        -89.8819,
+        30.1545
+       ],
+       [
+        -89.7861,
+        30.0341
+       ],
+       [
+        -89.7838,
+        29.8879
+       ],
+       [
+        -89.9223,
+        29.7373
+       ],
+       [
+        -90.1428,
+        29.7154
+       ],
+       [
+        -91.3094,
+        30.2224
+       ],
+       [
+        -91.4323,
+        30.3229
+       ],
+       [
+        -91.4495,
+        30.4398
+       ]
+      ]
+     ]
+    },
+    "grant-vicksburg": {
+     "active": true,
+     "line": [
+      [
+       -90.0519,
+       35.1461
+      ],
+      [
+       -90.2322,
+       34.941
+      ],
+      [
+       -90.4115,
+       34.7356
+      ],
+      [
+       -90.59,
+       34.53
+      ],
+      [
+       -90.7087,
+       34.2502
+      ],
+      [
+       -90.8265,
+       33.9702
+      ],
+      [
+       -90.9437,
+       33.6902
+      ],
+      [
+       -91.06,
+       33.41
+      ],
+      [
+       -91.0073,
+       33.1434
+      ],
+      [
+       -90.9549,
+       32.8768
+      ],
+      [
+       -90.9029,
+       32.6102
+      ],
+      [
+       -90.8511,
+       32.3436
+      ]
+     ]
+    }
+   },
+   "entry": 33
+  },
+  {
+   "id": "gettysburg",
+   "title": "Gettysburg",
+   "time": "June – July 1863",
+   "narrative": "After Chancellorsville Lee slipped away from Fredericksburg on 3 June and marched north up the Shenandoah Valley, beat the Union garrison at Winchester, crossed the Potomac and reached the Susquehanna. It was the Confederacy's second invasion of the North. George Meade replaced Hooker on 28 June, and the two armies met at Gettysburg on 1-3 July. Pickett's Charge on the third day failed, and the battle cost about 28,000 Confederate and 23,000 Union casualties. Lee retreated into Virginia with most of his army, but the high-water mark of the Confederacy had passed.",
+   "positions": {
+    "confed-va": {
+     "at": [
+      -77.296075,
+      39.847363
+     ],
+     "state": "engaged"
+    },
+    "army-potomac": {
+     "at": [
+      -77.167292,
+      39.766424
+     ],
+     "state": "engaged"
+    },
+    "pemberton": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "confed-va",
+     "type": "march",
+     "path": [
+      [
+       -77.527294,
+       38.26802
+      ],
+      [
+       -77.99,
+       38.47
+      ],
+      [
+       -78.19,
+       38.92
+      ],
+      [
+       -78.1667,
+       39.1783
+      ],
+      [
+       -77.82,
+       39.6
+      ],
+      [
+       -77.66,
+       39.94
+      ],
+      [
+       -77.296075,
+       39.847363
+      ]
+     ],
+     "label": "Lee's second invasion",
+     "conjectural": true
+    },
+    {
+     "unit": "army-potomac",
+     "type": "march",
+     "path": [
+      [
+       -77.37833,
+       38.348959
+      ],
+      [
+       -77.4,
+       38.9
+      ],
+      [
+       -77.41,
+       39.41
+      ],
+      [
+       -77.2,
+       39.6
+      ],
+      [
+       -77.167292,
+       39.766424
+      ]
+     ],
+     "label": "Hooker, then Meade",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -76.757529,
+      39.991254
+     ],
+     "text": "Pickett's Charge fails, 3 July",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1863,
+    "month": 6,
+    "day": 3,
+    "end": {
+     "year": 1863,
+     "month": 7,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     -77.7,
+     39.2
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Gettysburg campaign",
+     "wikidata": "Q1377639",
+     "role": "3 June - 24 July 1863"
+    },
+    {
+     "name": "Battle of Gettysburg",
+     "wikidata": "Q33132",
+     "role": "1-3 July 1863"
+    },
+    {
+     "name": "George Meade",
+     "wikidata": "Q297121",
+     "role": "Union commander from 28 June"
+    },
+    {
+     "name": "Robert E. Lee",
+     "wikidata": "Q165557",
+     "role": "second invasion of the North"
+    }
+   ],
+   "features": {
+    "vicksburg-siege": {
+     "state": null
+    },
+    "grant-vicksburg": {
+     "active": false
+    },
+    "gettysburg": {
+     "active": true,
+     "state": "contested"
+    },
+    "lee-1863": {
+     "active": true,
+     "line": [
+      [
+       -77.47,
+       38.295
+      ],
+      [
+       -77.7297,
+       38.3828
+      ],
+      [
+       -77.99,
+       38.47
+      ],
+      [
+       -78.0897,
+       38.695
+      ],
+      [
+       -78.19,
+       38.92
+      ],
+      [
+       -78.1667,
+       39.1783
+      ],
+      [
+       -77.9939,
+       39.3893
+      ],
+      [
+       -77.82,
+       39.6
+      ],
+      [
+       -77.7402,
+       39.77
+      ],
+      [
+       -77.66,
+       39.94
+      ],
+      [
+       -77.2258,
+       39.8114
+      ]
+     ]
+    },
+    "meade-1863": {
+     "active": true,
+     "line": [
+      [
+       -77.41,
+       39.41
+      ],
+      [
+       -77.2,
+       39.6
+      ],
+      [
+       -77.2258,
+       39.8114
+      ]
+     ]
+    }
+   },
+   "entry": 35
+  },
+  {
+   "id": "chattanooga",
+   "title": "Chickamauga and Chattanooga",
+   "time": "September – November 1863",
+   "narrative": "William Rosecrans manoeuvred Bragg out of Chattanooga in early September, but at Chickamauga on 19-20 September the Confederates won the biggest Union defeat in the West and besieged the army in the town. Grant was given the whole western command, replaced Rosecrans with George Thomas and opened a supply line, and reinforcements came east from Mississippi and west from Virginia. On 23 November the Army of the Cumberland seized Orchard Knob while Sherman's troops moved against Missionary Ridge. By 25 November Bragg's army had been driven from the heights above Chattanooga.",
+   "positions": {
+    "army-potomac": {
+     "state": "hidden"
+    },
+    "confed-va": {
+     "state": "hidden"
+    },
+    "army-cumberland": {
+     "at": [
+      -85.333129,
+      35.063546
+     ]
+    },
+    "confed-west": {
+     "at": [
+      -85.157372,
+      34.991601
+     ]
+    },
+    "union-west": {
+     "at": [
+      -85.26722,
+      34.937642
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army-cumberland",
+     "type": "advance",
+     "path": [
+      [
+       -86.20943,
+       35.397993
+      ],
+      [
+       -85.7,
+       35.15
+      ],
+      [
+       -85.333129,
+       35.063546
+      ]
+     ],
+     "label": "Rosecrans, then Thomas",
+     "conjectural": true
+    },
+    {
+     "unit": "confed-west",
+     "type": "advance",
+     "path": [
+      [
+       -85.172819,
+       34.845834
+      ],
+      [
+       -85.0,
+       34.8
+      ],
+      [
+       -85.157372,
+       34.991601
+      ]
+     ],
+     "label": "Bragg on the heights",
+     "conjectural": true
+    },
+    {
+     "unit": "union-west",
+     "type": "march",
+     "path": [
+      [
+       -90.787242,
+       32.307637
+      ],
+      [
+       -90.05194,
+       35.14611
+      ],
+      [
+       -88.51528,
+       34.93722
+      ],
+      [
+       -86.0,
+       35.1
+      ],
+      [
+       -85.26722,
+       34.937642
+      ]
+     ],
+     "label": "Grant and Sherman from the Mississippi",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1863,
+    "month": 9,
+    "end": {
+     "year": 1863,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -86.0,
+     35.2
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Battle of Chickamauga",
+     "wikidata": "Q1327790",
+     "role": "19-20 September 1863"
+    },
+    {
+     "name": "Chattanooga campaign",
+     "wikidata": "Q1477050",
+     "role": "October - 25 November 1863"
+    },
+    {
+     "name": "Ulysses S. Grant",
+     "wikidata": "Q34836",
+     "role": "given command in the West"
+    },
+    {
+     "name": "Chattanooga",
+     "wikidata": "Q186702",
+     "role": "besieged and relieved"
+    },
+    {
+     "name": "Braxton Bragg",
+     "wikidata": "Q380562",
+     "role": "Confederate commander"
+    }
+   ],
+   "features": {
+    "gettysburg": {
+     "state": null
+    },
+    "lee-1863": {
+     "active": false
+    },
+    "meade-1863": {
+     "active": false
+    },
+    "vicksburg": {
+     "state": null
+    },
+    "chickamauga": {
+     "active": true,
+     "state": "contested"
+    },
+    "chattanooga": {
+     "active": true,
+     "state": "captured",
+     "held_by": "union"
+    },
+    "union-held": {
+     "area": [
+      [
+       [
+        -91.6626,
+        31.5826
+       ],
+       [
+        -91.1141,
+        32.4072
+       ],
+       [
+        -91.3257,
+        33.4471
+       ],
+       [
+        -90.8126,
+        34.6603
+       ],
+       [
+        -90.3645,
+        35.1687
+       ],
+       [
+        -90.3724,
+        35.2106
+       ],
+       [
+        -89.3724,
+        36.9223
+       ],
+       [
+        -89.3372,
+        36.9429
+       ],
+       [
+        -89.3239,
+        36.964
+       ],
+       [
+        -89.2816,
+        36.9755
+       ],
+       [
+        -89.2143,
+        37.0149
+       ],
+       [
+        -89.1254,
+        37.0179
+       ],
+       [
+        -89.0823,
+        37.0296
+       ],
+       [
+        -89.0402,
+        37.0208
+       ],
+       [
+        -89.0183,
+        37.0215
+       ],
+       [
+        -89.0047,
+        37.0133
+       ],
+       [
+        -87.7671,
+        36.7532
+       ],
+       [
+        -86.6537,
+        36.4138
+       ],
+       [
+        -86.6326,
+        36.3977
+       ],
+       [
+        -86.6052,
+        36.3949
+       ],
+       [
+        -85.0429,
+        35.2434
+       ],
+       [
+        -84.9459,
+        35.1057
+       ],
+       [
+        -84.9605,
+        34.9473
+       ],
+       [
+        -85.0812,
+        34.823
+       ],
+       [
+        -85.266,
+        34.7758
+       ],
+       [
+        -86.3979,
+        35.1404
+       ],
+       [
+        -86.4965,
+        35.2282
+       ],
+       [
+        -87.003,
+        35.942
+       ],
+       [
+        -88.9295,
+        36.4331
+       ],
+       [
+        -89.7538,
+        35.031
+       ],
+       [
+        -89.82,
+        34.9711
+       ],
+       [
+        -90.5921,
+        32.2923
+       ],
+       [
+        -90.5973,
+        32.2847
+       ],
+       [
+        -90.8891,
+        30.5971
+       ],
+       [
+        -89.8819,
+        30.1545
+       ],
+       [
+        -89.7861,
+        30.0341
+       ],
+       [
+        -89.7838,
+        29.8879
+       ],
+       [
+        -89.9223,
+        29.7373
+       ],
+       [
+        -90.1428,
+        29.7154
+       ],
+       [
+        -91.3094,
+        30.2224
+       ],
+       [
+        -91.4323,
+        30.3229
+       ],
+       [
+        -91.4495,
+        30.4398
+       ],
+       [
+        -91.5396,
+        30.6344
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 39
+  },
+  {
+   "id": "overland",
+   "title": "Grant's Overland campaign",
+   "time": "May – June 1864",
+   "narrative": "At the start of 1864 Lincoln made Grant general-in-chief, and Grant planned a coordinated strike from every direction: Meade and Butler against Lee near Richmond, Sigel in the Shenandoah Valley, Sherman on Atlanta. With the Army of the Potomac he crossed the Rapidan in May and fought Lee at the Wilderness, Spotsylvania and Cold Harbor, with heavy losses on both sides. Unlike earlier Union commanders he did not retreat after each battle but slid around Lee's flank. In mid-June he turned south over the James River and aimed at Petersburg, the railway hub that fed Richmond.",
+   "positions": {
+    "army-potomac": {
+     "at": [
+      -77.264911,
+      37.266909
+     ]
+    },
+    "confed-va": {
+     "at": [
+      -77.468174,
+      37.266909
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army-potomac",
+     "type": "advance",
+     "path": [
+      [
+       -77.99,
+       38.47
+      ],
+      [
+       -77.75,
+       38.33
+      ],
+      [
+       -77.59806,
+       38.22417
+      ],
+      [
+       -77.5,
+       37.95
+      ],
+      [
+       -77.285,
+       37.59
+      ],
+      [
+       -77.3,
+       37.3
+      ],
+      [
+       -77.264911,
+       37.266909
+      ]
+     ],
+     "label": "Grant: Wilderness to the James",
+     "conjectural": true
+    },
+    {
+     "unit": "confed-va",
+     "type": "march",
+     "path": [
+      [
+       -77.934379,
+       38.3
+      ],
+      [
+       -77.7,
+       38.0
+      ],
+      [
+       -77.55,
+       37.8
+      ],
+      [
+       -77.4,
+       37.6
+      ],
+      [
+       -77.468174,
+       37.266909
+      ]
+     ],
+     "label": "Lee keeps between Grant and Richmond",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -76.944519,
+      37.724898
+     ],
+     "text": "Wilderness, Spotsylvania, Cold Harbor: heavy losses",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1864,
+    "month": 5,
+    "day": 4,
+    "end": {
+     "year": 1864,
+     "month": 6,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     -77.5,
+     37.9
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Overland Campaign",
+     "wikidata": "Q739644",
+     "role": "May - June 1864"
+    },
+    {
+     "name": "Battle of Spotsylvania Court House",
+     "wikidata": "Q1538874",
+     "role": "May 1864"
+    },
+    {
+     "name": "Battle of Cold Harbor",
+     "wikidata": "Q497797",
+     "role": "31 May - 12 June 1864"
+    },
+    {
+     "name": "Ulysses S. Grant",
+     "wikidata": "Q34836",
+     "role": "general-in-chief from 1864"
+    },
+    {
+     "name": "Robert E. Lee",
+     "wikidata": "Q165557",
+     "role": "Confederate commander"
+    }
+   ],
+   "features": {
+    "chickamauga": {
+     "state": null
+    },
+    "overland-route": {
+     "active": true,
+     "line": [
+      [
+       -77.99,
+       38.47
+      ],
+      [
+       -77.75,
+       38.33
+      ],
+      [
+       -77.5981,
+       38.2242
+      ],
+      [
+       -77.5,
+       37.95
+      ],
+      [
+       -77.3922,
+       37.77
+      ],
+      [
+       -77.285,
+       37.59
+      ],
+      [
+       -77.3,
+       37.3
+      ],
+      [
+       -77.4004,
+       37.2129
+      ]
+     ]
+    },
+    "spotsylvania": {
+     "active": true
+    },
+    "cold-harbor": {
+     "active": true
+    },
+    "blockade-atlantic": {
+     "active": false
+    }
+   },
+   "entry": 45
+  },
+  {
+   "id": "atlanta",
+   "title": "Sherman takes Atlanta",
+   "time": "May – September 1864",
+   "narrative": "Sherman set out from Chattanooga in May with Grant's blessing to destroy the Confederate army in Georgia. Joseph Johnston fell back toward Atlanta before successive flanking moves, and in July Jefferson Davis, impatient, replaced him with the more aggressive John Bell Hood. Hood attacked Sherman's army several times in costly frontal assaults, and was eventually besieged in Atlanta, which fell on 2 September 1864. The victory, coming when the Union cause looked grim, helped assure Lincoln's re-election in November.",
+   "positions": {
+    "union-west": {
+     "at": [
+      -84.476253,
+      33.790413
+     ]
+    },
+    "confed-west": {
+     "at": [
+      -84.32482,
+      33.700481
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "union-west",
+     "type": "advance",
+     "path": [
+      [
+       -85.26722,
+       34.937642
+      ],
+      [
+       -84.97,
+       34.77
+      ],
+      [
+       -84.95,
+       34.57
+      ],
+      [
+       -84.8,
+       34.17
+      ],
+      [
+       -84.55,
+       33.95
+      ],
+      [
+       -84.476253,
+       33.790413
+      ]
+     ],
+     "label": "Sherman: Chattanooga to Atlanta",
+     "conjectural": true
+    },
+    {
+     "unit": "confed-west",
+     "type": "retreat",
+     "path": [
+      [
+       -85.157372,
+       34.991601
+      ],
+      [
+       -85.0,
+       34.8
+      ],
+      [
+       -84.9,
+       34.4
+      ],
+      [
+       -84.6,
+       34.0
+      ],
+      [
+       -84.32482,
+       33.700481
+      ]
+     ],
+     "label": "Johnston, then Hood",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -83.902973,
+      34.024236
+     ],
+     "text": "Johnston replaced by Hood in July",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1864,
+    "month": 5,
+    "day": 7,
+    "end": {
+     "year": 1864,
+     "month": 9,
+     "day": 2
+    }
+   },
+   "camera": {
+    "center": [
+     -84.8,
+     34.3
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Atlanta campaign",
+     "wikidata": "Q756118",
+     "role": "7 May - 2 September 1864"
+    },
+    {
+     "name": "William Tecumseh Sherman",
+     "wikidata": "Q188936",
+     "role": "Union commander"
+    },
+    {
+     "name": "Joseph E. Johnston",
+     "wikidata": "Q439669",
+     "role": "replaced in July"
+    },
+    {
+     "name": "John Bell Hood",
+     "wikidata": "Q553533",
+     "role": "Confederate commander at Atlanta"
+    },
+    {
+     "name": "Atlanta",
+     "wikidata": "Q23556",
+     "role": "fell 2 September 1864"
+    }
+   ],
+   "features": {
+    "overland-route": {
+     "active": false
+    },
+    "spotsylvania": {
+     "state": null
+    },
+    "cold-harbor": {
+     "state": null
+    },
+    "atlanta": {
+     "active": true,
+     "state": "captured",
+     "held_by": "union",
+     "label": "Atlanta (fell 2 September 1864)"
+    },
+    "sherman-atlanta": {
+     "active": true,
+     "line": [
+      [
+       -85.2672,
+       35.0456
+      ],
+      [
+       -85.1184,
+       34.9079
+      ],
+      [
+       -84.97,
+       34.77
+      ],
+      [
+       -84.95,
+       34.57
+      ],
+      [
+       -84.8748,
+       34.37
+      ],
+      [
+       -84.8,
+       34.17
+      ],
+      [
+       -84.55,
+       33.95
+      ],
+      [
+       -84.3897,
+       33.7544
+      ]
+     ]
+    },
+    "union-held": {
+     "area": [
+      [
+       [
+        -91.1141,
+        32.4072
+       ],
+       [
+        -91.3257,
+        33.4471
+       ],
+       [
+        -90.8126,
+        34.6603
+       ],
+       [
+        -90.3645,
+        35.1687
+       ],
+       [
+        -90.3724,
+        35.2106
+       ],
+       [
+        -89.3724,
+        36.9223
+       ],
+       [
+        -89.3372,
+        36.9429
+       ],
+       [
+        -89.3239,
+        36.964
+       ],
+       [
+        -89.2816,
+        36.9755
+       ],
+       [
+        -89.2143,
+        37.0149
+       ],
+       [
+        -89.1254,
+        37.0179
+       ],
+       [
+        -89.0823,
+        37.0296
+       ],
+       [
+        -89.0402,
+        37.0208
+       ],
+       [
+        -89.0183,
+        37.0215
+       ],
+       [
+        -89.0047,
+        37.0133
+       ],
+       [
+        -87.7671,
+        36.7532
+       ],
+       [
+        -86.6537,
+        36.4138
+       ],
+       [
+        -86.6326,
+        36.3977
+       ],
+       [
+        -86.6052,
+        36.3949
+       ],
+       [
+        -85.1714,
+        35.3381
+       ],
+       [
+        -85.0972,
+        35.328
+       ],
+       [
+        -84.6819,
+        34.9779
+       ],
+       [
+        -84.0464,
+        33.8876
+       ],
+       [
+        -84.0161,
+        33.7043
+       ],
+       [
+        -84.1713,
+        33.4975
+       ],
+       [
+        -84.4567,
+        33.4447
+       ],
+       [
+        -84.6539,
+        33.5293
+       ],
+       [
+        -84.884,
+        33.8011
+       ],
+       [
+        -85.5869,
+        34.8792
+       ],
+       [
+        -86.3979,
+        35.1404
+       ],
+       [
+        -86.4965,
+        35.2282
+       ],
+       [
+        -87.003,
+        35.942
+       ],
+       [
+        -88.9295,
+        36.4331
+       ],
+       [
+        -89.7538,
+        35.031
+       ],
+       [
+        -89.82,
+        34.9711
+       ],
+       [
+        -90.5921,
+        32.2923
+       ],
+       [
+        -90.5973,
+        32.2847
+       ],
+       [
+        -90.8891,
+        30.5971
+       ],
+       [
+        -89.8819,
+        30.1545
+       ],
+       [
+        -89.7861,
+        30.0341
+       ],
+       [
+        -89.7838,
+        29.8879
+       ],
+       [
+        -89.9223,
+        29.7373
+       ],
+       [
+        -90.1428,
+        29.7154
+       ],
+       [
+        -91.3094,
+        30.2224
+       ],
+       [
+        -91.4323,
+        30.3229
+       ],
+       [
+        -91.4495,
+        30.4398
+       ],
+       [
+        -91.5396,
+        30.6344
+       ],
+       [
+        -91.6626,
+        31.5826
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 53
+  },
+  {
+   "id": "petersburg",
+   "title": "Petersburg and the Valley",
+   "time": "June 1864 – March 1865",
+   "narrative": "Grant crossed the James and besieged Petersburg from 9 June, and for nine months the armies faced one another across trenches that grew to over thirty miles, from the east of Richmond round to the south of Petersburg. It foreshadowed the First World War. Meanwhile in the Shenandoah Valley, Franz Sigel was beaten at New Market in May, then Philip Sheridan beat Jubal Early at Winchester on 19 September and again at Cedar Creek, and destroyed the Valley's farms that winter. Lee's supply lines and his army shrank, while Grant's grew.",
+   "positions": {
+    "army-potomac": {
+     "state": "engaged"
+    },
+    "confed-va": {
+     "state": "engaged"
+    },
+    "sheridan": {
+     "at": [
+      -78.1667,
+      39.250246
+     ]
+    },
+    "early": {
+     "at": [
+      -78.189903,
+      39.106354
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sheridan",
+     "type": "advance",
+     "path": [
+      [
+       -77.383319,
+       38.895
+      ],
+      [
+       -77.7,
+       39.0
+      ],
+      [
+       -78.1667,
+       39.250246
+      ]
+     ],
+     "label": "Sheridan in the Valley",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -77.610309,
+      39.42043
+     ],
+     "text": "Cedar Creek ends the Valley campaign",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1864,
+    "month": 6,
+    "day": 9,
+    "end": {
+     "year": 1865,
+     "month": 3,
+     "day": 25
+    }
+   },
+   "camera": {
+    "center": [
+     -77.8,
+     38.3
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Siege of Petersburg",
+     "wikidata": "Q815195",
+     "role": "9 June 1864 - 25 March 1865"
+    },
+    {
+     "name": "Petersburg",
+     "wikidata": "Q511964",
+     "role": "rail hub supplying Richmond"
+    },
+    {
+     "name": "Philip Sheridan",
+     "wikidata": "Q355452",
+     "role": "Valley campaign"
+    },
+    {
+     "name": "Battle of Opequon",
+     "wikidata": "Q1626179",
+     "role": "Third Winchester, 19 September 1864"
+    }
+   ],
+   "features": {
+    "petersburg": {
+     "active": true,
+     "state": "contested"
+    },
+    "petersburg-lines": {
+     "active": true,
+     "area": [
+      [
+       -77.3859,
+       37.1511
+      ],
+      [
+       -77.4328,
+       37.1555
+      ],
+      [
+       -77.4586,
+       37.1704
+      ],
+      [
+       -77.475,
+       37.1921
+      ],
+      [
+       -77.4766,
+       37.2298
+      ],
+      [
+       -77.3706,
+       37.5287
+      ],
+      [
+       -77.3374,
+       37.5555
+      ],
+      [
+       -77.2909,
+       37.5625
+      ],
+      [
+       -77.2606,
+       37.5547
+      ],
+      [
+       -77.2284,
+       37.5271
+      ],
+      [
+       -77.0786,
+       37.277
+      ],
+      [
+       -77.072,
+       37.2395
+      ],
+      [
+       -77.0836,
+       37.2158
+      ],
+      [
+       -77.1202,
+       37.1917
+      ]
+     ]
+    },
+    "valley": {
+     "active": true,
+     "area": [
+      [
+       -78.7198,
+       38.0892
+      ],
+      [
+       -78.8756,
+       38.0212
+      ],
+      [
+       -79.0083,
+       38.0416
+      ],
+      [
+       -79.1032,
+       38.1174
+      ],
+      [
+       -79.1171,
+       38.2572
+      ],
+      [
+       -78.339,
+       39.2989
+      ],
+      [
+       -78.2195,
+       39.3535
+      ],
+      [
+       -78.081,
+       39.3455
+      ],
+      [
+       -77.9514,
+       39.2456
+      ],
+      [
+       -77.9554,
+       39.1042
+      ],
+      [
+       -78.2901,
+       38.5265
+      ]
+     ]
+    },
+    "opequon": {
+     "active": true
+    },
+    "atlanta": {
+     "state": null
+    },
+    "sherman-atlanta": {
+     "active": false
+    }
+   },
+   "entry": 48
+  },
+  {
+   "id": "march-to-sea",
+   "title": "The March to the Sea and the Carolinas",
+   "time": "November 1864 – April 1865",
+   "narrative": "Sherman left Atlanta and his own supply line on 15 November and marched toward the Atlantic, laying waste about a fifth of Georgia's farms and meeting no major battle; thousands of freed slaves followed him. He reached Savannah in December, then turned north through the Carolinas. Meanwhile Hood marched into Tennessee, was beaten by John Schofield at Franklin and wrecked by George Thomas at Nashville on 15-16 December. The Union now held all of the Confederacy's heartland: Lee in Virginia was cut off from the rest of the South.",
+   "positions": {
+    "sheridan": {
+     "state": "hidden"
+    },
+    "early": {
+     "state": "hidden"
+    },
+    "union-west": {
+     "at": [
+      -78.728683,
+      35.726041
+     ]
+    },
+    "confed-west": {
+     "at": [
+      -86.876572,
+      36.043134
+     ],
+     "state": "destroyed"
+    },
+    "army-cumberland": {
+     "at": [
+      -86.707605,
+      36.207186
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "union-west",
+     "type": "march",
+     "path": [
+      [
+       -84.476253,
+       33.790413
+      ],
+      [
+       -83.23,
+       33.08
+      ],
+      [
+       -81.95,
+       32.8
+      ],
+      [
+       -81.2,
+       33.1
+      ],
+      [
+       -81.04417,
+       34.00056
+      ],
+      [
+       -79.9,
+       34.7
+      ],
+      [
+       -78.88,
+       35.05
+      ],
+      [
+       -78.728683,
+       35.726041
+      ]
+     ],
+     "label": "to Savannah, then the Carolinas",
+     "conjectural": true
+    },
+    {
+     "unit": "confed-west",
+     "type": "march",
+     "path": [
+      [
+       -84.32482,
+       33.700481
+      ],
+      [
+       -85.3,
+       34.3
+      ],
+      [
+       -86.5,
+       34.6
+      ],
+      [
+       -87.68,
+       34.8
+      ],
+      [
+       -87.4,
+       35.5
+      ],
+      [
+       -86.8575,
+       35.92917
+      ],
+      [
+       -86.876572,
+       36.043134
+      ]
+     ],
+     "label": "Hood into Tennessee",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -80.361157,
+      32.410558
+     ],
+     "text": "No major battle on the march",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1864,
+    "month": 11,
+    "day": 15,
+    "end": {
+     "year": 1865,
+     "month": 4,
+     "day": 26
+    }
+   },
+   "camera": {
+    "center": [
+     -83.0,
+     34.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "show": true
+    },
+    {
+     "name": "Sherman's March to the Sea",
+     "wikidata": "Q1052780",
+     "role": "15 November - 21 December 1864"
+    },
+    {
+     "name": "Carolinas Campaign",
+     "wikidata": "Q886842",
+     "role": "January - April 1865"
+    },
+    {
+     "name": "Battle of Nashville",
+     "wikidata": "Q1752689",
+     "role": "15-16 December 1864"
+    },
+    {
+     "name": "Savannah",
+     "wikidata": "Q83813",
+     "role": "reached December 1864"
+    },
+    {
+     "name": "William Tecumseh Sherman",
+     "wikidata": "Q188936",
+     "role": "Union commander"
+    }
+   ],
+   "features": {
+    "petersburg": {
+     "state": null
+    },
+    "opequon": {
+     "state": null
+    },
+    "savannah": {
+     "active": true,
+     "state": "captured",
+     "held_by": "union",
+     "label": "Savannah (December 1864)"
+    },
+    "nashville-battle": {
+     "active": true,
+     "state": "contested"
+    },
+    "swath-georgia": {
+     "active": true,
+     "area": [
+      [
+       -80.8722,
+       32.236
+      ],
+      [
+       -80.7909,
+       32.1002
+      ],
+      [
+       -80.8375,
+       31.9034
+      ],
+      [
+       -81.0311,
+       31.7882
+      ],
+      [
+       -81.2647,
+       31.8181
+      ],
+      [
+       -83.3871,
+       32.8446
+      ],
+      [
+       -84.5732,
+       33.5321
+      ],
+      [
+       -84.7089,
+       33.7065
+      ],
+      [
+       -84.687,
+       33.863
+      ],
+      [
+       -84.5058,
+       34.0064
+      ],
+      [
+       -84.3161,
+       34.0172
+      ],
+      [
+       -81.8102,
+       33.0429
+      ]
+     ]
+    },
+    "swath-carolinas": {
+     "active": true,
+     "area": [
+      [
+       -80.8318,
+       31.9112
+      ],
+      [
+       -80.967,
+       31.8074
+      ],
+      [
+       -81.147,
+       31.7835
+      ],
+      [
+       -81.3128,
+       31.8475
+      ],
+      [
+       -81.4103,
+       31.9783
+      ],
+      [
+       -81.521,
+       33.0786
+      ],
+      [
+       -81.3478,
+       34.098
+      ],
+      [
+       -81.2655,
+       34.1985
+      ],
+      [
+       -78.8603,
+       35.9822
+      ],
+      [
+       -78.684,
+       36.0474
+      ],
+      [
+       -78.4926,
+       36.0219
+      ],
+      [
+       -78.3515,
+       35.9145
+      ],
+      [
+       -78.3083,
+       35.7617
+      ],
+      [
+       -78.5785,
+       34.9415
+      ]
+     ]
+    },
+    "march-sea": {
+     "active": true,
+     "line": [
+      [
+       -84.3897,
+       33.7544
+      ],
+      [
+       -84.0981,
+       33.5868
+      ],
+      [
+       -83.8076,
+       33.4186
+      ],
+      [
+       -83.5182,
+       33.2496
+      ],
+      [
+       -83.23,
+       33.08
+      ],
+      [
+       -82.9092,
+       33.0112
+      ],
+      [
+       -82.589,
+       32.9416
+      ],
+      [
+       -82.2692,
+       32.8712
+      ],
+      [
+       -81.95,
+       32.8
+      ],
+      [
+       -81.6664,
+       32.5509
+      ],
+      [
+       -81.3844,
+       32.3012
+      ],
+      [
+       -81.1039,
+       32.0508
+      ],
+      [
+       -81.1357,
+       32.4006
+      ],
+      [
+       -81.1677,
+       32.7503
+      ],
+      [
+       -81.2,
+       33.1
+      ],
+      [
+       -81.1484,
+       33.4002
+      ],
+      [
+       -81.0965,
+       33.7004
+      ],
+      [
+       -81.0442,
+       34.0006
+      ],
+      [
+       -80.7599,
+       34.1764
+      ],
+      [
+       -80.4745,
+       34.3516
+      ],
+      [
+       -80.1878,
+       34.5261
+      ],
+      [
+       -79.9,
+       34.7
+      ],
+      [
+       -79.561,
+       34.8176
+      ],
+      [
+       -79.221,
+       34.9343
+      ],
+      [
+       -78.88,
+       35.05
+      ],
+      [
+       -78.8005,
+       35.2934
+      ],
+      [
+       -78.7205,
+       35.5367
+      ],
+      [
+       -78.64,
+       35.78
+      ],
+      [
+       -78.8986,
+       35.9942
+      ]
+     ]
+    },
+    "hood-tn": {
+     "active": true,
+     "line": [
+      [
+       -84.3897,
+       33.7544
+      ],
+      [
+       -84.6918,
+       33.937
+      ],
+      [
+       -84.9953,
+       34.1189
+      ],
+      [
+       -85.3,
+       34.3
+      ],
+      [
+       -85.699,
+       34.4013
+      ],
+      [
+       -86.099,
+       34.5013
+      ],
+      [
+       -86.5,
+       34.6
+      ],
+      [
+       -86.8927,
+       34.6679
+      ],
+      [
+       -87.286,
+       34.7346
+      ],
+      [
+       -87.68,
+       34.8
+      ],
+      [
+       -87.5872,
+       35.0334
+      ],
+      [
+       -87.4939,
+       35.2667
+      ],
+      [
+       -87.4,
+       35.5
+      ],
+      [
+       -87.1295,
+       35.7149
+      ],
+      [
+       -86.8575,
+       35.9292
+      ],
+      [
+       -86.8098,
+       36.0881
+      ]
+     ]
+    },
+    "union-held": {
+     "area": [
+      [
+       [
+        -81.1573,
+        32.5467
+       ],
+       [
+        -80.9881,
+        32.5976
+       ],
+       [
+        -80.8599,
+        32.5586
+       ],
+       [
+        -80.7791,
+        32.4662
+       ],
+       [
+        -80.7729,
+        32.3514
+       ],
+       [
+        -80.8776,
+        32.0024
+       ],
+       [
+        -80.9475,
+        31.904
+       ],
+       [
+        -81.0256,
+        31.8645
+       ],
+       [
+        -81.2036,
+        31.872
+       ],
+       [
+        -81.3236,
+        31.9841
+       ],
+       [
+        -81.3304,
+        32.0988
+       ],
+       [
+        -81.2273,
+        32.4482
+       ]
+      ],
+      [
+       [
+        -91.3257,
+        33.4471
+       ],
+       [
+        -90.8126,
+        34.6603
+       ],
+       [
+        -90.3645,
+        35.1687
+       ],
+       [
+        -90.3724,
+        35.2106
+       ],
+       [
+        -89.3724,
+        36.9223
+       ],
+       [
+        -89.3372,
+        36.9429
+       ],
+       [
+        -89.3239,
+        36.964
+       ],
+       [
+        -89.2816,
+        36.9755
+       ],
+       [
+        -89.2143,
+        37.0149
+       ],
+       [
+        -89.1254,
+        37.0179
+       ],
+       [
+        -89.0823,
+        37.0296
+       ],
+       [
+        -89.0402,
+        37.0208
+       ],
+       [
+        -89.0183,
+        37.0215
+       ],
+       [
+        -89.0047,
+        37.0133
+       ],
+       [
+        -87.7671,
+        36.7532
+       ],
+       [
+        -86.6537,
+        36.4138
+       ],
+       [
+        -86.6326,
+        36.3977
+       ],
+       [
+        -86.6052,
+        36.3949
+       ],
+       [
+        -85.1714,
+        35.3381
+       ],
+       [
+        -85.0972,
+        35.328
+       ],
+       [
+        -84.6819,
+        34.9779
+       ],
+       [
+        -84.0464,
+        33.8876
+       ],
+       [
+        -84.0161,
+        33.7043
+       ],
+       [
+        -84.1713,
+        33.4975
+       ],
+       [
+        -84.4567,
+        33.4447
+       ],
+       [
+        -84.6539,
+        33.5293
+       ],
+       [
+        -84.884,
+        33.8011
+       ],
+       [
+        -85.5869,
+        34.8792
+       ],
+       [
+        -86.3979,
+        35.1404
+       ],
+       [
+        -86.4965,
+        35.2282
+       ],
+       [
+        -87.003,
+        35.942
+       ],
+       [
+        -88.9295,
+        36.4331
+       ],
+       [
+        -89.7538,
+        35.031
+       ],
+       [
+        -89.82,
+        34.9711
+       ],
+       [
+        -90.5921,
+        32.2923
+       ],
+       [
+        -90.5973,
+        32.2847
+       ],
+       [
+        -90.8891,
+        30.5971
+       ],
+       [
+        -89.8819,
+        30.1545
+       ],
+       [
+        -89.7861,
+        30.0341
+       ],
+       [
+        -89.7838,
+        29.8879
+       ],
+       [
+        -89.9223,
+        29.7373
+       ],
+       [
+        -90.1428,
+        29.7154
+       ],
+       [
+        -91.3094,
+        30.2224
+       ],
+       [
+        -91.4323,
+        30.3229
+       ],
+       [
+        -91.4495,
+        30.4398
+       ],
+       [
+        -91.5396,
+        30.6344
+       ],
+       [
+        -91.6626,
+        31.5826
+       ],
+       [
+        -91.1141,
+        32.4072
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 57
+  },
+  {
+   "id": "appomattox",
+   "title": "Appomattox and the end of the war",
+   "time": "April – June 1865",
+   "narrative": "The Union broke the last Confederate lines at Five Forks on 1 April, and Lee left Petersburg and Richmond and tried to reach supplies at Appomattox Station. Grant got in front of him, and on 9 April Lee surrendered the Army of Northern Virginia at the McLean House. Lincoln was shot on 14 April and died next morning. On 26 April Johnston surrendered nearly 90,000 men near Durham, the war's largest surrender, and the Trans-Mississippi command gave up on 26 May, which is often cited as the effective end. Davis was captured on 10 May; the last land battle was fought in Texas on 13 May.",
+   "positions": {
+    "army-cumberland": {
+     "state": "hidden"
+    },
+    "confed-west": {
+     "state": "hidden"
+    },
+    "confed-va": {
+     "at": [
+      -78.852696,
+      37.35052
+     ],
+     "state": "captured",
+     "by": "union"
+    },
+    "army-potomac": {
+     "at": [
+      -78.705573,
+      37.323541
+     ],
+     "state": "ready"
+    },
+    "johnston-1865": {
+     "at": [
+      -78.931956,
+      36.02115
+     ],
+     "state": "captured",
+     "by": "union"
+    }
+   },
+   "moves": [
+    {
+     "unit": "confed-va",
+     "type": "retreat",
+     "path": [
+      [
+       -77.468174,
+       37.266909
+      ],
+      [
+       -77.98,
+       37.34
+      ],
+      [
+       -78.39,
+       37.3
+      ],
+      [
+       -78.852696,
+       37.35052
+      ]
+     ],
+     "label": "Lee's retreat, 2-9 April",
+     "conjectural": true
+    },
+    {
+     "unit": "army-potomac",
+     "type": "pursuit",
+     "path": [
+      [
+       -77.264911,
+       37.266909
+      ],
+      [
+       -77.7,
+       37.2
+      ],
+      [
+       -78.2,
+       37.2
+      ],
+      [
+       -78.6,
+       37.3
+      ],
+      [
+       -78.705573,
+       37.323541
+      ]
+     ],
+     "label": "Grant in pursuit",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -78.343424,
+      37.737228
+     ],
+     "text": "9 April: Lee surrenders at McLean House",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1865,
+    "month": 4,
+    "day": 1,
+    "end": {
+     "year": 1865,
+     "month": 6,
+     "day": 23
+    }
+   },
+   "camera": {
+    "center": [
+     -80.0,
+     35.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Union",
+     "wikidata": "Q214102",
+     "role": "victorious; slavery ended, reintegration of the South",
+     "show": true
+    },
+    {
+     "name": "Confederate States of America",
+     "wikidata": "Q81931",
+     "role": "dissolved; armies surrendered April - June 1865",
+     "show": true
+    },
+    {
+     "name": "Battle of Appomattox Court House",
+     "wikidata": "Q1355391",
+     "role": "Lee surrendered 9 April 1865"
+    },
+    {
+     "name": "Robert E. Lee",
+     "wikidata": "Q165557",
+     "role": "surrendered the Army of Northern Virginia"
+    },
+    {
+     "name": "Ulysses S. Grant",
+     "wikidata": "Q34836",
+     "role": "accepted the surrender"
+    },
+    {
+     "name": "Joseph E. Johnston",
+     "wikidata": "Q439669",
+     "role": "surrendered 26 April"
+    },
+    {
+     "name": "Abraham Lincoln",
+     "wikidata": "Q91",
+     "role": "assassinated 14 April 1865"
+    },
+    {
+     "name": "Appomattox",
+     "wikidata": "Q1375723",
+     "role": "where the war's end began"
+    }
+   ],
+   "features": {
+    "nashville-battle": {
+     "state": null
+    },
+    "swath-georgia": {
+     "active": false
+    },
+    "swath-carolinas": {
+     "active": false
+    },
+    "march-sea": {
+     "active": false
+    },
+    "hood-tn": {
+     "active": false
+    },
+    "petersburg-lines": {
+     "active": false
+    },
+    "valley": {
+     "active": false
+    },
+    "union-held": {
+     "area": [
+      [
+       [
+        -90.3645,
+        35.1687
+       ],
+       [
+        -90.3724,
+        35.2106
+       ],
+       [
+        -89.3724,
+        36.9223
+       ],
+       [
+        -89.3372,
+        36.9429
+       ],
+       [
+        -89.3239,
+        36.964
+       ],
+       [
+        -89.2816,
+        36.9755
+       ],
+       [
+        -89.2143,
+        37.0149
+       ],
+       [
+        -89.1254,
+        37.0179
+       ],
+       [
+        -89.0823,
+        37.0296
+       ],
+       [
+        -89.0402,
+        37.0208
+       ],
+       [
+        -89.0183,
+        37.0215
+       ],
+       [
+        -89.0047,
+        37.0133
+       ],
+       [
+        -87.7671,
+        36.7532
+       ],
+       [
+        -86.6537,
+        36.4138
+       ],
+       [
+        -86.6326,
+        36.3977
+       ],
+       [
+        -86.6052,
+        36.3949
+       ],
+       [
+        -85.1714,
+        35.3381
+       ],
+       [
+        -85.0972,
+        35.328
+       ],
+       [
+        -84.6819,
+        34.9779
+       ],
+       [
+        -84.0464,
+        33.8876
+       ],
+       [
+        -84.0161,
+        33.7043
+       ],
+       [
+        -84.1713,
+        33.4975
+       ],
+       [
+        -84.4567,
+        33.4447
+       ],
+       [
+        -84.6539,
+        33.5293
+       ],
+       [
+        -84.884,
+        33.8011
+       ],
+       [
+        -85.5869,
+        34.8792
+       ],
+       [
+        -86.3979,
+        35.1404
+       ],
+       [
+        -86.4965,
+        35.2282
+       ],
+       [
+        -87.003,
+        35.942
+       ],
+       [
+        -88.9295,
+        36.4331
+       ],
+       [
+        -89.7538,
+        35.031
+       ],
+       [
+        -89.82,
+        34.9711
+       ],
+       [
+        -90.5921,
+        32.2923
+       ],
+       [
+        -90.5973,
+        32.2847
+       ],
+       [
+        -90.8891,
+        30.5971
+       ],
+       [
+        -89.8819,
+        30.1545
+       ],
+       [
+        -89.7861,
+        30.0341
+       ],
+       [
+        -89.7838,
+        29.8879
+       ],
+       [
+        -89.9223,
+        29.7373
+       ],
+       [
+        -90.1428,
+        29.7154
+       ],
+       [
+        -91.3094,
+        30.2224
+       ],
+       [
+        -91.4323,
+        30.3229
+       ],
+       [
+        -91.4495,
+        30.4398
+       ],
+       [
+        -91.5396,
+        30.6344
+       ],
+       [
+        -91.6626,
+        31.5826
+       ],
+       [
+        -91.1141,
+        32.4072
+       ],
+       [
+        -91.3257,
+        33.4471
+       ],
+       [
+        -90.8126,
+        34.6603
+       ]
+      ],
+      [
+       [
+        -81.1714,
+        31.7413
+       ],
+       [
+        -81.3667,
+        31.8287
+       ],
+       [
+        -81.4692,
+        31.995
+       ],
+       [
+        -81.3905,
+        34.1299
+       ],
+       [
+        -78.8971,
+        36.0159
+       ],
+       [
+        -78.6913,
+        36.092
+       ],
+       [
+        -78.468,
+        36.0623
+       ],
+       [
+        -78.3033,
+        35.9369
+       ],
+       [
+        -78.253,
+        35.7585
+       ],
+       [
+        -78.5283,
+        34.9233
+       ],
+       [
+        -80.7866,
+        31.8879
+       ],
+       [
+        -80.9522,
+        31.7637
+       ]
+      ]
+     ]
+    },
+    "appomattox": {
+     "active": true,
+     "state": "captured",
+     "held_by": "union"
+    },
+    "lee-retreat": {
+     "active": true,
+     "line": [
+      [
+       -77.4004,
+       37.2129
+      ],
+      [
+       -77.69,
+       37.2768
+      ],
+      [
+       -77.98,
+       37.34
+      ],
+      [
+       -78.39,
+       37.3
+      ],
+      [
+       -78.7961,
+       37.3775
+      ]
+     ]
+    },
+    "raleigh": {
+     "active": true
+    }
+   },
+   "entry": 65
+  }
+ ]
+}

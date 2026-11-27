@@ -1,0 +1,1204 @@
+{
+ "schema": 3,
+ "slug": "battle-of-valmy",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Valmy",
+  "wikidata": "Q4411"
+ },
+ "title": "Battle of Valmy",
+ "date_label": "20 September 1792",
+ "year": 1792,
+ "intro": "The Battle of Valmy, fought in the rain of Champagne on 20 September 1792, was the first great success of\n            revolutionary France in the War of the First Coalition. The Duke of Brunswick, leading a Prussian and\n            allied army toward Paris, found Kellermann's army on a ridge by the village of Valmy and Dumouriez's army\n            close behind. What followed was an artillery duel more than a battle: casualties were only a few hundred a side, yet the\n            invaders broke off and, ten days later, left France. The French line faced west with the old royal artillery in front,\n            the Prussians faced east with Paris at their backs. The result gave the new Convention the confidence to proclaim the Republic.",
+ "outcome": "French victory: Brunswick broke off the attack, withdrew on 30 September, and the Republic was proclaimed the next day.",
+ "uncertainty": "The sources give the main features: Kellermann's arc from the Chalons road through the windmill to Mont Yron, the battery near\n            La Lune, and the council at La Lune. Exact line positions, unit frontages, the siting of Mont Yron and every Prussian formation\n            are reconstructed and marked conjectural. Why Brunswick withdrew is still debated: caution, sickness, Poland, and unproven stories of\n            bribery or a plea from Louis XVI are all suggested.",
+ "sources": [
+  {
+   "title": "Battle of Valmy - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Valmy",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "French Republic armies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Kingdom of France (1791-92)",
+    "wikidata": "Q69323"
+   },
+   "commanders": [
+    {
+     "name": "Francois Christophe de Kellermann",
+     "wikidata": "Q356933",
+     "role": "Army of the Centre"
+    },
+    {
+     "name": "Charles Francois Dumouriez",
+     "wikidata": "Q378572",
+     "role": "Army of the North"
+    }
+   ],
+   "strength": "36,000 with Kellermann (c. 54,000 in both armies)",
+   "losses": "c. 300"
+  },
+  {
+   "id": "b",
+   "name": "Coalition army",
+   "color": "#4b5563",
+   "polity": {
+    "name": "Kingdom of Prussia",
+    "wikidata": "Q27306"
+   },
+   "commanders": [
+    {
+     "name": "Duke of Brunswick",
+     "wikidata": "Q58773",
+     "role": "Commander"
+    }
+   ],
+   "strength": "c. 34,000 engaged",
+   "losses": "c. 200"
+  }
+ ],
+ "units": [
+  {
+   "id": "fr-left",
+   "side": "a",
+   "kind": "infantry",
+   "label": "French left (Chalons road)"
+  },
+  {
+   "id": "fr-centre",
+   "side": "a",
+   "kind": "infantry",
+   "label": "French centre at windmill"
+  },
+  {
+   "id": "fr-right",
+   "side": "a",
+   "kind": "infantry",
+   "label": "French right (Mont Yron)"
+  },
+  {
+   "id": "fr-guns",
+   "side": "a",
+   "kind": "artillery",
+   "label": "French artillery",
+   "strength": "c. 40 guns"
+  },
+  {
+   "id": "fr-cav",
+   "side": "a",
+   "kind": "cavalry",
+   "label": "French cavalry"
+  },
+  {
+   "id": "fr-reserve",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Beurononville's reserve"
+  },
+  {
+   "id": "fr-kellermann",
+   "side": "a",
+   "kind": "commander",
+   "label": "Kellermann"
+  },
+  {
+   "id": "fr-dumouriez",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Dumouriez's army"
+  },
+  {
+   "id": "fr-dillon",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Dillon at Les Islettes"
+  },
+  {
+   "id": "pr-inf-n",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Prussian infantry, north"
+  },
+  {
+   "id": "pr-inf-s",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Prussian infantry, south"
+  },
+  {
+   "id": "pr-guns",
+   "side": "b",
+   "kind": "artillery",
+   "label": "Prussian artillery",
+   "strength": "c. 54 guns"
+  },
+  {
+   "id": "pr-cav",
+   "side": "b",
+   "kind": "cavalry",
+   "label": "Prussian cavalry"
+  },
+  {
+   "id": "pr-emigres",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Emigres and allies"
+  },
+  {
+   "id": "pr-brunswick",
+   "side": "b",
+   "kind": "commander",
+   "label": "Duke of Brunswick"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "ridge",
+   "kind": "ridge",
+   "label": "Valmy ridge",
+   "line": [
+    [
+     4.770832,
+     49.0662
+    ],
+    [
+     4.768773,
+     49.073395
+    ],
+    [
+     4.7674,
+     49.07969
+    ],
+    [
+     4.769459,
+     49.086885
+    ],
+    [
+     4.772205,
+     49.09318
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "road",
+   "kind": "road",
+   "label": "Chalons road",
+   "line": [
+    [
+     4.72621,
+     49.060355
+    ],
+    [
+     4.746805,
+     49.062153
+    ],
+    [
+     4.7674,
+     49.064402
+    ],
+    [
+     4.792114,
+     49.0662
+    ],
+    [
+     4.811336,
+     49.067549
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "woods",
+   "kind": "woods",
+   "label": "Woods of the approach",
+   "area": [
+    [
+     4.722091,
+     49.09318
+    ],
+    [
+     4.734448,
+     49.096777
+    ],
+    [
+     4.746805,
+     49.100374
+    ],
+    [
+     4.755043,
+     49.10667
+    ],
+    [
+     4.737194,
+     49.111166
+    ],
+    [
+     4.720718,
+     49.10577
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "mill",
+   "kind": "building",
+   "label": "Valmy windmill",
+   "at": [
+    4.7674,
+    49.07969
+   ]
+  },
+  {
+   "id": "valmy",
+   "kind": "village",
+   "label": "Valmy",
+   "at": [
+    4.77398,
+    49.08497
+   ]
+  },
+  {
+   "id": "lalune",
+   "kind": "building",
+   "label": "Inn of La Lune",
+   "at": [
+    4.75504,
+    49.06295
+   ]
+  },
+  {
+   "id": "hans",
+   "kind": "village",
+   "label": "Hans",
+   "at": [
+    4.74672,
+    49.11017
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "march",
+   "title": "Two armies, back to back",
+   "time": "Morning, 19-20 September",
+   "narrative": "Brunswick's coalition army had taken Longwy and Verdun and pushed through the Argonne defiles toward Paris. Dumouriez turned back from the Netherlands to strike its rear, and Kellermann marched from Metz to join him at Sainte-Menehould on 19 September. The result was odd: the French stood east of the invaders, between them and Germany, while the Prussians had Paris at their backs. Brunswick, worried about his supply line, turned back to fight. Heavy rain soaked the roads as his columns emerged from the woods to the north-west.",
+   "positions": {
+    "pr-inf-n": {
+     "at": [
+      4.735821,
+      49.09318
+     ],
+     "facing": 135,
+     "width": 500,
+     "depth": 60,
+     "state": "ready"
+    },
+    "pr-inf-s": {
+     "at": [
+      4.733075,
+      49.089583
+     ],
+     "facing": 135,
+     "width": 500,
+     "depth": 60,
+     "state": "ready"
+    },
+    "pr-guns": {
+     "at": [
+      4.731016,
+      49.094978
+     ],
+     "facing": 135,
+     "width": 250,
+     "depth": 40,
+     "state": "ready"
+    },
+    "pr-cav": {
+     "at": [
+      4.728956,
+      49.091381
+     ],
+     "facing": 135,
+     "width": 400,
+     "depth": 40,
+     "state": "ready"
+    },
+    "pr-emigres": {
+     "at": [
+      4.727583,
+      49.096777
+     ],
+     "facing": 135,
+     "width": 300,
+     "depth": 40,
+     "state": "ready"
+    },
+    "pr-brunswick": {
+     "with": "pr-inf-n"
+    },
+    "fr-left": {
+     "at": [
+      4.766027,
+      49.071596
+     ],
+     "facing": 270,
+     "width": 650,
+     "depth": 50,
+     "state": "ready",
+     "conjectural": true
+    },
+    "fr-centre": {
+     "at": [
+      4.7674,
+      49.07969
+     ],
+     "facing": 270,
+     "width": 800,
+     "depth": 50,
+     "state": "ready",
+     "conjectural": true
+    },
+    "fr-right": {
+     "at": [
+      4.769459,
+      49.087784
+     ],
+     "facing": 270,
+     "width": 650,
+     "depth": 50,
+     "state": "ready",
+     "conjectural": true
+    },
+    "fr-guns": {
+     "at": [
+      4.766302,
+      49.078341
+     ],
+     "facing": 270,
+     "width": 250,
+     "depth": 30,
+     "state": "ready",
+     "conjectural": true
+    },
+    "fr-cav": {
+     "at": [
+      4.773578,
+      49.074294
+     ],
+     "facing": 270,
+     "width": 450,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "fr-reserve": {
+     "at": [
+      4.778384,
+      49.082388
+     ],
+     "facing": 270,
+     "width": 600,
+     "depth": 50,
+     "state": "ready",
+     "conjectural": true
+    },
+    "fr-kellermann": {
+     "with": "fr-centre"
+    },
+    "fr-dumouriez": {
+     "at": [
+      4.842914,
+      49.057207
+     ],
+     "facing": 270,
+     "width": 800,
+     "depth": 60,
+     "frame": false,
+     "conjectural": true
+    },
+    "fr-dillon": {
+     "at": [
+      4.959619,
+      49.10667
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 50,
+     "frame": false,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "side": "b",
+     "type": "march",
+     "path": [
+      [
+       4.720718,
+       49.101274
+      ],
+      [
+       4.731702,
+       49.094978
+      ]
+     ],
+     "label": "Prussians out of the woods"
+    }
+   ]
+  },
+  {
+   "id": "deploy",
+   "title": "Kellermann takes the ridge",
+   "time": "Early morning, 20 September",
+   "narrative": "As Brunswick's march was nearly complete, Kellermann pushed his left wing forward to the slopes between Sainte-Menehould and Valmy. He built his line in a broad arc, with the left on the Chalons road, the centre on the hill by Valmy's windmill and the right anchored on Mont Yron. The windmill was razed so that enemy gunners could not use it as an aiming mark. His veteran artillery took the ridge. The Prussians now faced Kellermann, not Dumouriez's volunteers.",
+   "positions": {
+    "fr-guns": {
+     "at": [
+      4.766027,
+      49.078341
+     ],
+     "width": 300,
+     "depth": 40
+    },
+    "pr-inf-n": {
+     "at": [
+      4.743373,
+      49.084187
+     ],
+     "facing": 90,
+     "width": 700,
+     "conjectural": true
+    },
+    "pr-inf-s": {
+     "at": [
+      4.742686,
+      49.076093
+     ],
+     "facing": 90,
+     "width": 700,
+     "conjectural": true
+    },
+    "pr-guns": {
+     "at": [
+      4.746805,
+      49.08014
+     ],
+     "facing": 90,
+     "width": 350,
+     "conjectural": true
+    },
+    "pr-cav": {
+     "at": [
+      4.741313,
+      49.069348
+     ],
+     "facing": 90,
+     "width": 500,
+     "conjectural": true
+    },
+    "pr-emigres": {
+     "at": [
+      4.740627,
+      49.090932
+     ],
+     "facing": 90,
+     "width": 350,
+     "conjectural": true
+    },
+    "fr-dumouriez": {
+     "at": [
+      4.838795,
+      49.059006
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-guns",
+     "type": "advance",
+     "path": [
+      [
+       4.766302,
+       49.078341
+      ],
+      [
+       4.766027,
+       49.078341
+      ]
+     ]
+    },
+    {
+     "unit": "pr-inf-n",
+     "type": "advance",
+     "path": [
+      [
+       4.735821,
+       49.09318
+      ],
+      [
+       4.743373,
+       49.084187
+      ]
+     ]
+    },
+    {
+     "unit": "pr-inf-s",
+     "type": "advance",
+     "path": [
+      [
+       4.733075,
+       49.089583
+      ],
+      [
+       4.742686,
+       49.076093
+      ]
+     ]
+    },
+    {
+     "unit": "pr-guns",
+     "type": "advance",
+     "path": [
+      [
+       4.731016,
+       49.094978
+      ],
+      [
+       4.746805,
+       49.08014
+      ]
+     ]
+    },
+    {
+     "unit": "pr-cav",
+     "type": "advance",
+     "path": [
+      [
+       4.728956,
+       49.091381
+      ],
+      [
+       4.741313,
+       49.069348
+      ]
+     ]
+    },
+    {
+     "unit": "pr-emigres",
+     "type": "advance",
+     "path": [
+      [
+       4.727583,
+       49.096777
+      ],
+      [
+       4.740627,
+       49.090932
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cannonade",
+   "title": "The cannonade opens",
+   "time": "Morning, c. 7:00-10:00",
+   "narrative": "Fog and rain covered the opening shots, but the French batteries soon proved the better. Kellermann had about 36,000 men and 40 guns; Brunswick brought roughly 34,000 men and 54 guns. A French battery near the inn of La Lune stopped the Prussian horse from advancing. More guns joined the ridge. For hours the two sides fired across open ground, with the French gunners, the best trained in Europe, getting the upper hand.",
+   "positions": {
+    "fr-guns": {
+     "state": "engaged"
+    },
+    "pr-guns": {
+     "state": "engaged"
+    },
+    "pr-cav": {
+     "at": [
+      4.746805,
+      49.068898
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "pr-cav",
+     "type": "advance",
+     "path": [
+      [
+       4.741313,
+       49.069348
+      ],
+      [
+       4.746805,
+       49.068898
+      ]
+     ]
+    },
+    {
+     "unit": "fr-guns",
+     "type": "fire",
+     "path": [
+      [
+       4.766027,
+       49.078341
+      ],
+      [
+       4.746805,
+       49.08014
+      ]
+     ],
+     "label": "French counter-battery"
+    },
+    {
+     "unit": "pr-guns",
+     "type": "fire",
+     "path": [
+      [
+       4.746805,
+       49.08014
+      ],
+      [
+       4.766027,
+       49.078341
+      ]
+     ],
+     "label": "Prussian guns"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.75504,
+      49.06295
+     ],
+     "text": "Inn of La Lune",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "wagons",
+   "title": "Ammunition wagons blow up",
+   "time": "Late morning",
+   "narrative": "Prussian shot struck three French ammunition wagons behind the centre and they exploded, throwing the infantry there into confusion. Kellermann brought up fresh artillery to steady them and kept the line from breaking. His whole force fought largely alone: Dumouriez's army sat south-east of Sainte-Menehould, Beurononville's troops stayed behind Kellermann, and Dillon at Les Islettes held back Hohenlohe, so no coalition reinforcements arrived.",
+   "positions": {
+    "fr-centre": {
+     "state": "ready"
+    },
+    "fr-reserve": {
+     "at": [
+      4.770832,
+      49.081039
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-reserve",
+     "type": "advance",
+     "path": [
+      [
+       4.778384,
+       49.082388
+      ],
+      [
+       4.770832,
+       49.081039
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.774265,
+      49.081039
+     ],
+     "text": "Three wagons explode",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "advance",
+   "title": "Prussian infantry advance",
+   "time": "Around noon",
+   "narrative": "The Prussian infantry formed columns and began to move up the slope, but crossed only about two hundred yards of open ground before they halted again and again under the French guns. The French infantry stepped forward only a few hundred feet. Neither side pressed home an assault, and the French line, helped by the reserves behind it, held its arc.",
+   "positions": {
+    "pr-inf-n": {
+     "at": [
+      4.749551,
+      49.084187
+     ],
+     "state": "engaged"
+    },
+    "pr-inf-s": {
+     "at": [
+      4.749551,
+      49.076093
+     ],
+     "state": "engaged"
+    },
+    "fr-centre": {
+     "state": "engaged"
+    },
+    "fr-right": {
+     "state": "engaged"
+    },
+    "fr-left": {
+     "state": "engaged"
+    },
+    "fr-guns": {
+     "at": [
+      4.766576,
+      49.078341
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pr-inf-n",
+     "type": "advance",
+     "path": [
+      [
+       4.743373,
+       49.084187
+      ],
+      [
+       4.749551,
+       49.084187
+      ]
+     ]
+    },
+    {
+     "unit": "pr-inf-s",
+     "type": "advance",
+     "path": [
+      [
+       4.742686,
+       49.076093
+      ],
+      [
+       4.749551,
+       49.076093
+      ]
+     ]
+    },
+    {
+     "unit": "fr-guns",
+     "type": "advance",
+     "path": [
+      [
+       4.766027,
+       49.078341
+      ],
+      [
+       4.766576,
+       49.078341
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cry",
+   "title": "Vive la Nation",
+   "time": "Early afternoon",
+   "narrative": "As the Prussians faltered under fire, Kellermann raised his hat on his sword and called out 'Vive la Nation'. The cry ran along the line and the soldiers took up La Marseillaise and Ca ira. Contemporaries and later writers made this the heart of the day, though the cannonade, and not a charge, did the real work. The sight of an unbroken, singing army shook Prussian confidence.",
+   "positions": {
+    "pr-inf-n": {
+     "at": [
+      4.744746,
+      49.084187
+     ],
+     "state": "wavering"
+    },
+    "pr-inf-s": {
+     "at": [
+      4.744059,
+      49.076093
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "pr-inf-n",
+     "type": "retreat",
+     "path": [
+      [
+       4.749551,
+       49.084187
+      ],
+      [
+       4.744746,
+       49.084187
+      ]
+     ]
+    },
+    {
+     "unit": "pr-inf-s",
+     "type": "retreat",
+     "path": [
+      [
+       4.749551,
+       49.076093
+      ],
+      [
+       4.744059,
+       49.076093
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.768224,
+      49.08023
+     ],
+     "text": "Kellermann: Vive la Nation",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "council",
+   "title": "Brunswick breaks off",
+   "time": "Late afternoon",
+   "narrative": "Brunswick, King Frederick William II and their officers met near the inn of La Lune. Brunswick reportedly told them, 'Here we will not strike', judging that the battle could not be carried on. The Prussians drew back and made no further attack. Losses were light, about 300 French and 200 Prussians killed or wounded, and the French line stood where it had been at dawn.",
+   "positions": {
+    "pr-brunswick": {
+     "at": [
+      4.75504,
+      49.06295
+     ],
+     "conjectural": true
+    },
+    "pr-guns": {
+     "state": "ready"
+    },
+    "fr-guns": {
+     "state": "ready"
+    },
+    "fr-centre": {
+     "state": "ready"
+    },
+    "fr-left": {
+     "state": "ready"
+    },
+    "fr-right": {
+     "state": "ready"
+    },
+    "pr-inf-n": {
+     "state": "ready"
+    },
+    "pr-inf-s": {
+     "state": "ready"
+    },
+    "pr-cav": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "pr-brunswick",
+     "type": "march",
+     "path": [
+      [
+       4.744746,
+       49.084187
+      ],
+      [
+       4.75504,
+       49.06295
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.75504,
+      49.06295
+     ],
+     "text": "Council: 'Here we will not strike'",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "withdraw",
+   "title": "The Prussians pull back",
+   "time": "Evening, 20 September",
+   "narrative": "As night fell the Prussians rounded the French positions at a wide distance and began to fall back east toward the Argonne and the frontier, in rain and sickness. The French did not pursue. Kellermann later shifted his troops south of the Chalons road, leaving the retreat route clear, and Dumouriez, who took command of both armies, opened talks with Brunswick.",
+   "positions": {
+    "pr-inf-n": {
+     "at": [
+      4.735821,
+      49.086885
+     ],
+     "facing": 135
+    },
+    "pr-inf-s": {
+     "at": [
+      4.734448,
+      49.078791
+     ],
+     "facing": 135
+    },
+    "pr-guns": {
+     "at": [
+      4.737194,
+      49.082388
+     ],
+     "facing": 135
+    },
+    "pr-cav": {
+     "at": [
+      4.733075,
+      49.071596
+     ],
+     "facing": 135
+    },
+    "pr-emigres": {
+     "at": [
+      4.731702,
+      49.091381
+     ],
+     "facing": 135
+    },
+    "pr-brunswick": {
+     "at": [
+      4.733075,
+      49.080589
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pr-inf-n",
+     "type": "retreat",
+     "path": [
+      [
+       4.744746,
+       49.084187
+      ],
+      [
+       4.735821,
+       49.086885
+      ]
+     ]
+    },
+    {
+     "unit": "pr-inf-s",
+     "type": "retreat",
+     "path": [
+      [
+       4.744059,
+       49.076093
+      ],
+      [
+       4.734448,
+       49.078791
+      ]
+     ]
+    },
+    {
+     "unit": "pr-guns",
+     "type": "retreat",
+     "path": [
+      [
+       4.746805,
+       49.08014
+      ],
+      [
+       4.737194,
+       49.082388
+      ]
+     ]
+    },
+    {
+     "unit": "pr-cav",
+     "type": "retreat",
+     "path": [
+      [
+       4.746805,
+       49.068898
+      ],
+      [
+       4.733075,
+       49.071596
+      ]
+     ]
+    },
+    {
+     "unit": "pr-emigres",
+     "type": "retreat",
+     "path": [
+      [
+       4.740627,
+       49.090932
+      ],
+      [
+       4.731702,
+       49.091381
+      ]
+     ]
+    },
+    {
+     "unit": "pr-brunswick",
+     "type": "retreat",
+     "path": [
+      [
+       4.75504,
+       49.06295
+      ],
+      [
+       4.733075,
+       49.080589
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "title": "A Republic, and a retreat",
+   "time": "21-30 September 1792",
+   "narrative": "The new National Convention, which took over from the Legislative Assembly on the day of the battle, abolished the monarchy and proclaimed the Republic within two days. Brunswick, with the army sick and short of food, left France on 30 September without being attacked. French troops took Mainz in October and won at Jemappes in November. Goethe, present with the Prussians, said a new epoch in world history had begun.",
+   "positions": {
+    "pr-inf-n": {
+     "at": [
+      4.722091,
+      49.085086
+     ]
+    },
+    "pr-inf-s": {
+     "at": [
+      4.720718,
+      49.077891
+     ]
+    },
+    "pr-guns": {
+     "at": [
+      4.723464,
+      49.081489
+     ]
+    },
+    "pr-cav": {
+     "at": [
+      4.719345,
+      49.072495
+     ]
+    },
+    "pr-emigres": {
+     "at": [
+      4.720718,
+      49.089583
+     ]
+    },
+    "pr-brunswick": {
+     "at": [
+      4.720718,
+      49.080589
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pr-inf-n",
+     "type": "retreat",
+     "path": [
+      [
+       4.735821,
+       49.086885
+      ],
+      [
+       4.722091,
+       49.085086
+      ]
+     ]
+    },
+    {
+     "unit": "pr-inf-s",
+     "type": "retreat",
+     "path": [
+      [
+       4.734448,
+       49.078791
+      ],
+      [
+       4.720718,
+       49.077891
+      ]
+     ]
+    },
+    {
+     "unit": "pr-guns",
+     "type": "retreat",
+     "path": [
+      [
+       4.737194,
+       49.082388
+      ],
+      [
+       4.723464,
+       49.081489
+      ]
+     ]
+    },
+    {
+     "unit": "pr-cav",
+     "type": "retreat",
+     "path": [
+      [
+       4.733075,
+       49.071596
+      ],
+      [
+       4.719345,
+       49.072495
+      ]
+     ]
+    },
+    {
+     "unit": "pr-emigres",
+     "type": "retreat",
+     "path": [
+      [
+       4.731702,
+       49.091381
+      ],
+      [
+       4.720718,
+       49.089583
+      ]
+     ]
+    },
+    {
+     "unit": "pr-brunswick",
+     "type": "retreat",
+     "path": [
+      [
+       4.733075,
+       49.080589
+      ],
+      [
+       4.720718,
+       49.080589
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

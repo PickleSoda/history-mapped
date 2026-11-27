@@ -205,6 +205,13 @@ def polities(*extra: tuple) -> list[dict]:
     return [ent(*MONGOL_EMPIRE, show=True)] + [ent(n, q, role=r, show=True) for n, q, r in extra]
 
 
+CHRONICLE = "genghis-khan-and-the-mongol-conquests-to-1260-c-1162-1260-ce"
+CHRONICLE_ENTRIES = {
+    "khan": 11, "xia": 19, "jin": 22, "qara-khitai": 29, "otrar-bukhara": 34, "khorasan": 39,
+    "caspian": 48, "xia-jin-end": 55, "rus-1237": 73, "kiev": 76, "poland-hungary": 79, "khanates": 102,
+}
+
+
 def build() -> dict:
     st = Story()
     out: set[str] = set()  # units currently hidden or never placed
@@ -773,10 +780,15 @@ def build() -> dict:
         march("r-yuan-fleet", "The Yuan fleet to Yamen, 1279", "mongol", _sea(R_YUAN_FLEET), kind="voyage"),
     ]
 
+    for step in st.steps:
+        if step["id"] in CHRONICLE_ENTRIES:
+            step["entry"] = CHRONICLE_ENTRIES[step["id"]]
+
     return st.doc(
         schema=3,
         slug="mongol-conquests",
         kind="expansion",
+        chronicle={"slug": CHRONICLE},
         entity={"name": "Mongol invasions and conquests", "wikidata": "Q2092093"},
         title="The Mongol Conquests, 1206–1279",
         date_label="1206–1279",

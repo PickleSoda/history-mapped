@@ -1,0 +1,9966 @@
+{
+ "schema": 3,
+ "slug": "migration-period",
+ "kind": "migration",
+ "entity": {
+  "name": "Migration Period",
+  "wikidata": "Q131192"
+ },
+ "title": "The Migration Period, 375–568",
+ "date_label": "375–568",
+ "year": 375,
+ "period": {
+  "start": {
+   "year": 375
+  },
+  "end": {
+   "year": 569
+  }
+ },
+ "camera": {
+  "center": [
+   14.0,
+   45.0
+  ],
+  "zoom": 3.9
+ },
+ "intro": "The Migration Period is the age, conventionally from about 375 to 568, when whole peoples moved across Europe and the Western Roman Empire gave way to kingdoms ruled by their leaders. It opens with the Huns, who drove the Goths onto the Danube in 376, and closes with the Lombards entering Italy in 568. In between the Goths broke a Roman army at Adrianople and sacked Rome; Vandals, Alans and Suebi crossed the Rhine and reached Africa; Burgundians, Franks, Angles and Saxons took lands from Gaul to Britain; Attila was stopped in Gaul and Italy; and in 476 the last Western emperor was deposed. This map follows each people's route in sixteen steps and shades the lands they settled.",
+ "outcome": "By 568 the Western Empire had given way to Gothic, Frankish, Burgundian, Suebic and Vandal kingdoms, and Justinian's reconquests had left Italy half Lombard.",
+ "uncertainty": "Every route and shaded area is a reconstruction through towns and rivers the sources name; none traces a road. The Hunnic route west of the Volga, Alaric's marches, the Visigoths' road to Toulouse and Hispania, the Vandal road across Gaul and Spain, the Moroccan coast and the Mediterranean sea lanes, the Burgundian road to Sapaudia and the Saxon voyage, Attila's marches, Theodoric's approach and Belisarius' march are conjectural, as are the hulls for Gothic Moesia, Vandal Spain, Visigothic Aquitaine, Africa, Kent and Wessex, Franks and Lombards. The Rhine crossing is dated 31 December 406 here; the Vandals article says 405, and the Visigothic article 407–409. The crossing's place, the Willows, the Isonzo, the Adda and Nedao are uncertain, and the Catalaunian Plains point is the battle story's Montgueux crest, 90 km from Wikidata's. Anglo-Saxon dates and numbers are disputed. No `ambient`: the settled lands overlap in time.",
+ "legend": [
+  {
+   "swatch": "#475569",
+   "label": "Roman Empire, East and West",
+   "style": "dot"
+  },
+  {
+   "swatch": "#ca8a04",
+   "label": "Goths and Visigoths",
+   "style": "line"
+  },
+  {
+   "swatch": "#0ea5e9",
+   "label": "Vandals, Alans and Suebi",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Huns",
+   "style": "line"
+  },
+  {
+   "swatch": "#16a34a",
+   "label": "Franks and Burgundians",
+   "style": "line"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Ostrogoths and Lombards",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Migration Period — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Migration_Period",
+   "kind": "web"
+  },
+  {
+   "title": "Gothic War (376–382) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gothic_War_(376%E2%80%93382)",
+   "kind": "web"
+  },
+  {
+   "title": "Vandals — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vandals",
+   "kind": "web"
+  },
+  {
+   "title": "Visigothic Kingdom — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Visigothic_Kingdom",
+   "kind": "web"
+  },
+  {
+   "title": "Attila — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Attila",
+   "kind": "web"
+  },
+  {
+   "title": "Odoacer — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Odoacer",
+   "kind": "web"
+  },
+  {
+   "title": "Lombards — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lombards",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "romans",
+   "name": "Roman Empire",
+   "color": "#475569",
+   "polity": {
+    "name": "Western Roman Empire",
+    "wikidata": "Q42834"
+   }
+  },
+  {
+   "id": "huns",
+   "name": "Huns",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Hunnic Empire",
+    "wikidata": "Q10295972"
+   },
+   "commanders": [
+    {
+     "name": "Attila",
+     "wikidata": "Q36724",
+     "role": "king of the Huns"
+    }
+   ]
+  },
+  {
+   "id": "goths",
+   "name": "Goths",
+   "color": "#ca8a04",
+   "polity": {
+    "name": "Goths",
+    "wikidata": "Q42193"
+   },
+   "commanders": [
+    {
+     "name": "Fritigern",
+     "wikidata": "Q159712",
+     "role": "Therving leader"
+    }
+   ]
+  },
+  {
+   "id": "visigoths",
+   "name": "Visigoths",
+   "color": "#a16207",
+   "polity": {
+    "name": "Visigothic Kingdom",
+    "wikidata": "Q126936"
+   },
+   "commanders": [
+    {
+     "name": "Alaric I",
+     "wikidata": "Q102371",
+     "role": "king, 395–410"
+    }
+   ]
+  },
+  {
+   "id": "vandals",
+   "name": "Vandals and Alans",
+   "color": "#0ea5e9",
+   "polity": {
+    "name": "Vandal Kingdom",
+    "wikidata": "Q10416611"
+   },
+   "commanders": [
+    {
+     "name": "Gaiseric",
+     "wikidata": "Q152127",
+     "role": "king from 428"
+    }
+   ]
+  },
+  {
+   "id": "suebi",
+   "name": "Suebi",
+   "color": "#0891b2",
+   "polity": {
+    "name": "Kingdom of the Suebi",
+    "wikidata": "Q1048918"
+   }
+  },
+  {
+   "id": "burgundians",
+   "name": "Burgundians",
+   "color": "#15803d",
+   "polity": {
+    "name": "Kingdom of the Burgundians",
+    "wikidata": "Q13590051"
+   }
+  },
+  {
+   "id": "anglosaxons",
+   "name": "Angles, Saxons and Jutes",
+   "color": "#be185d"
+  },
+  {
+   "id": "franks",
+   "name": "Franks",
+   "color": "#16a34a",
+   "polity": {
+    "name": "Frankish kingdom",
+    "wikidata": "Q146246"
+   },
+   "commanders": [
+    {
+     "name": "Clovis I",
+     "wikidata": "Q82339",
+     "role": "king of the Franks"
+    }
+   ]
+  },
+  {
+   "id": "ostrogoths",
+   "name": "Ostrogoths and Odoacer",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Ostrogothic Kingdom",
+    "wikidata": "Q583038"
+   },
+   "commanders": [
+    {
+     "name": "Theodoric the Great",
+     "wikidata": "Q105105",
+     "role": "king"
+    },
+    {
+     "name": "Odoacer",
+     "wikidata": "Q103333",
+     "role": "king in Italy, 476–493"
+    }
+   ]
+  },
+  {
+   "id": "lombards",
+   "name": "Lombards",
+   "color": "#c026d3",
+   "polity": {
+    "name": "Lombards",
+    "wikidata": "Q130900"
+   },
+   "commanders": [
+    {
+     "name": "Alboin",
+     "wikidata": "Q152877",
+     "role": "king"
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "huns",
+   "side": "huns",
+   "kind": "army",
+   "label": "The Huns"
+  },
+  {
+   "id": "goths",
+   "side": "goths",
+   "kind": "group",
+   "label": "Thervings and Greuthungi"
+  },
+  {
+   "id": "valens",
+   "side": "romans",
+   "kind": "army",
+   "label": "Valens' army"
+  },
+  {
+   "id": "alaric",
+   "side": "visigoths",
+   "kind": "army",
+   "label": "Alaric's Goths"
+  },
+  {
+   "id": "vandals",
+   "side": "vandals",
+   "kind": "group",
+   "label": "Vandals"
+  },
+  {
+   "id": "suebi",
+   "side": "suebi",
+   "kind": "group",
+   "label": "Suebi"
+  },
+  {
+   "id": "alans",
+   "side": "vandals",
+   "kind": "group",
+   "label": "Alans"
+  },
+  {
+   "id": "burgundians",
+   "side": "burgundians",
+   "kind": "group",
+   "label": "Burgundians"
+  },
+  {
+   "id": "anglosaxons",
+   "side": "anglosaxons",
+   "kind": "fleet",
+   "label": "Angles, Saxons, Jutes"
+  },
+  {
+   "id": "aetius",
+   "side": "romans",
+   "kind": "army",
+   "label": "Aetius' Romans and allies"
+  },
+  {
+   "id": "visigoths",
+   "side": "visigoths",
+   "kind": "army",
+   "label": "Visigoths of Toulouse"
+  },
+  {
+   "id": "vandal-fleet",
+   "side": "vandals",
+   "kind": "fleet",
+   "label": "Vandal fleet"
+  },
+  {
+   "id": "orestes",
+   "side": "romans",
+   "kind": "army",
+   "label": "Orestes' army"
+  },
+  {
+   "id": "odoacer",
+   "side": "ostrogoths",
+   "kind": "army",
+   "label": "Odoacer's army"
+  },
+  {
+   "id": "franks",
+   "side": "franks",
+   "kind": "army",
+   "label": "Clovis' Franks"
+  },
+  {
+   "id": "ostrogoths",
+   "side": "ostrogoths",
+   "kind": "army",
+   "label": "Theodoric's Ostrogoths"
+  },
+  {
+   "id": "byz-fleet",
+   "side": "romans",
+   "kind": "fleet",
+   "label": "Byzantine fleet"
+  },
+  {
+   "id": "belisarius",
+   "side": "romans",
+   "kind": "army",
+   "label": "Belisarius' army"
+  },
+  {
+   "id": "lombards",
+   "side": "lombards",
+   "kind": "group",
+   "label": "Lombards"
+  }
+ ],
+ "features": [
+  {
+   "id": "constantinople",
+   "kind": "city",
+   "label": "Constantinople",
+   "at": [
+    28.97602,
+    41.01224
+   ],
+   "active": false,
+   "side": "romans",
+   "entity": {
+    "name": "Constantinople",
+    "wikidata": "Q16869"
+   }
+  },
+  {
+   "id": "durostorum",
+   "kind": "city",
+   "label": "Durostorum",
+   "at": [
+    27.26,
+    44.11831
+   ],
+   "active": false
+  },
+  {
+   "id": "marcianopolis",
+   "kind": "city",
+   "label": "Marcianopolis",
+   "at": [
+    27.55649,
+    43.21842
+   ],
+   "active": false
+  },
+  {
+   "id": "aquileia",
+   "kind": "city",
+   "label": "Aquileia",
+   "at": [
+    13.36667,
+    45.76667
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aquileia",
+    "wikidata": "Q53216"
+   }
+  },
+  {
+   "id": "milan",
+   "kind": "city",
+   "label": "Milan",
+   "at": [
+    9.18963,
+    45.46419
+   ],
+   "active": false
+  },
+  {
+   "id": "verona",
+   "kind": "city",
+   "label": "Verona",
+   "at": [
+    10.98574,
+    45.4425
+   ],
+   "active": false
+  },
+  {
+   "id": "pavia",
+   "kind": "city",
+   "label": "Ticinum (Pavia)",
+   "at": [
+    9.15464,
+    45.186
+   ],
+   "active": false
+  },
+  {
+   "id": "ravenna",
+   "kind": "city",
+   "label": "Ravenna",
+   "at": [
+    12.20167,
+    44.41611
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ravenna",
+    "wikidata": "Q13364"
+   }
+  },
+  {
+   "id": "rome",
+   "kind": "city",
+   "label": "Rome",
+   "at": [
+    12.48293,
+    41.89332
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rome",
+    "wikidata": "Q220"
+   }
+  },
+  {
+   "id": "piacenza",
+   "kind": "city",
+   "label": "Placentia (Piacenza)",
+   "at": [
+    9.69475,
+    45.05348
+   ],
+   "active": false
+  },
+  {
+   "id": "consentia",
+   "kind": "city",
+   "label": "Consentia",
+   "at": [
+    16.25019,
+    39.30999
+   ],
+   "active": false
+  },
+  {
+   "id": "toulouse",
+   "kind": "city",
+   "label": "Toulouse",
+   "at": [
+    1.44424,
+    43.60446
+   ],
+   "active": false
+  },
+  {
+   "id": "narbonne",
+   "kind": "city",
+   "label": "Narbonne",
+   "at": [
+    3.00419,
+    43.18378
+   ],
+   "active": false
+  },
+  {
+   "id": "seville",
+   "kind": "city",
+   "label": "Seville",
+   "at": [
+    -5.99534,
+    37.38863
+   ],
+   "active": false
+  },
+  {
+   "id": "merida",
+   "kind": "city",
+   "label": "Mérida",
+   "at": [
+    -6.3444,
+    38.91747
+   ],
+   "active": false
+  },
+  {
+   "id": "braga",
+   "kind": "city",
+   "label": "Bracara (Braga)",
+   "at": [
+    -8.42833,
+    41.55111
+   ],
+   "active": false
+  },
+  {
+   "id": "mainz",
+   "kind": "city",
+   "label": "Rhine crossing (site conjectural)",
+   "at": [
+    8.27363,
+    49.99952
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hippo",
+   "kind": "city",
+   "label": "Hippo Regius",
+   "at": [
+    7.75,
+    36.8825
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hippo Regius",
+    "wikidata": "Q858024"
+   }
+  },
+  {
+   "id": "carthage",
+   "kind": "city",
+   "label": "Carthage",
+   "at": [
+    10.33099,
+    36.85481
+   ],
+   "active": false,
+   "entity": {
+    "name": "Carthage",
+    "wikidata": "Q6343"
+   }
+  },
+  {
+   "id": "geneva",
+   "kind": "city",
+   "label": "Geneva",
+   "at": [
+    6.1466,
+    46.20176
+   ],
+   "active": false
+  },
+  {
+   "id": "metz",
+   "kind": "city",
+   "label": "Metz",
+   "at": [
+    6.17636,
+    49.1197
+   ],
+   "active": false
+  },
+  {
+   "id": "strasbourg",
+   "kind": "city",
+   "label": "Strasbourg",
+   "at": [
+    7.75071,
+    48.58461
+   ],
+   "active": false
+  },
+  {
+   "id": "reims",
+   "kind": "city",
+   "label": "Reims",
+   "at": [
+    4.03193,
+    49.25779
+   ],
+   "active": false
+  },
+  {
+   "id": "troyes",
+   "kind": "city",
+   "label": "Troyes",
+   "at": [
+    4.07463,
+    48.29716
+   ],
+   "active": false
+  },
+  {
+   "id": "orleans",
+   "kind": "city",
+   "label": "Orléans",
+   "at": [
+    1.90861,
+    47.90273
+   ],
+   "active": false
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.34839,
+    48.8535
+   ],
+   "active": false
+  },
+  {
+   "id": "tournai",
+   "kind": "city",
+   "label": "Tournai",
+   "at": [
+    3.38782,
+    50.60565
+   ],
+   "active": false
+  },
+  {
+   "id": "cividale",
+   "kind": "city",
+   "label": "Forum Iulii (Cividale)",
+   "at": [
+    13.43033,
+    46.09362
+   ],
+   "active": false
+  },
+  {
+   "id": "adrianople-site",
+   "kind": "site",
+   "label": "Adrianople, 378",
+   "at": [
+    26.61632,
+    41.80459
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Adrianople",
+    "wikidata": "Q192473"
+   }
+  },
+  {
+   "id": "willows",
+   "kind": "site",
+   "label": "The Willows, 377 (site uncertain)",
+   "at": [
+    27.58333,
+    43.21667
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Battle of the Willows",
+    "wikidata": "Q2154977"
+   }
+  },
+  {
+   "id": "pollentia",
+   "kind": "site",
+   "label": "Pollentia, 402",
+   "at": [
+    7.85,
+    44.7
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Pollentia",
+    "wikidata": "Q762717"
+   }
+  },
+  {
+   "id": "rhine-crossing",
+   "kind": "site",
+   "label": "Rhine, 31 December 406 (place unknown)",
+   "at": [
+    8.27363,
+    49.99952
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Crossing of the Rhine",
+    "wikidata": "Q684915"
+   }
+  },
+  {
+   "id": "catalaunian-site",
+   "kind": "site",
+   "label": "Catalaunian Plains, 451",
+   "at": [
+    3.95752,
+    48.30533
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Battle of the Catalaunian Plains",
+    "wikidata": "Q139808"
+   }
+  },
+  {
+   "id": "mincio",
+   "kind": "site",
+   "label": "Attila meets Leo I, 452",
+   "at": [
+    10.79,
+    45.157
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "nedao",
+   "kind": "site",
+   "label": "Nedao, c. 454 (site uncertain)",
+   "at": [
+    19.01667,
+    44.93333
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Battle of Nedao",
+    "wikidata": "Q841211"
+   }
+  },
+  {
+   "id": "soissons",
+   "kind": "site",
+   "label": "Soissons, 486",
+   "at": [
+    3.32361,
+    49.38167
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Soissons",
+    "wikidata": "Q39154"
+   }
+  },
+  {
+   "id": "vouille",
+   "kind": "site",
+   "label": "Vouillé, 507",
+   "at": [
+    0.33333,
+    46.58333
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Vouillé",
+    "wikidata": "Q851504"
+   }
+  },
+  {
+   "id": "isonzo",
+   "kind": "site",
+   "label": "Isonzo, 28 August 489 (site conjectural)",
+   "at": [
+    13.5,
+    45.76
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "adda",
+   "kind": "site",
+   "label": "Adda, 11 August 490 (site conjectural)",
+   "at": [
+    9.52149,
+    45.52633
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ad-decimum",
+   "kind": "site",
+   "label": "Ad Decimum, 533",
+   "at": [
+    10.225,
+    36.765
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Ad Decimum",
+    "wikidata": "Q1127353"
+   }
+  },
+  {
+   "id": "tricamarum",
+   "kind": "site",
+   "label": "Tricamarum, 533",
+   "at": [
+    10.31667,
+    36.85
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Tricamarum",
+    "wikidata": "Q598261"
+   }
+  },
+  {
+   "id": "moesia-382",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Gothic federate lands, 382",
+   "side": "goths",
+   "area": [
+    [
+     27.857,
+     43.2698
+    ],
+    [
+     27.8469,
+     43.1429
+    ],
+    [
+     27.7873,
+     43.0695
+    ],
+    [
+     27.64,
+     43.002
+    ],
+    [
+     27.4662,
+     43.0035
+    ],
+    [
+     23.9215,
+     43.7325
+    ],
+    [
+     23.729,
+     43.8386
+    ],
+    [
+     23.6997,
+     44.0121
+    ],
+    [
+     23.8005,
+     44.1232
+    ],
+    [
+     23.9714,
+     44.1739
+    ],
+    [
+     27.3661,
+     44.3299
+    ],
+    [
+     27.4719,
+     44.284
+    ],
+    [
+     27.5648,
+     44.1704
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "vandals-spain-409",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Vandals and Alans in Hispania, 409",
+   "side": "vandals",
+   "area": [
+    [
+     [
+      -6.144,
+      37.1974
+     ],
+     [
+      -6.2506,
+      37.2919
+     ],
+     [
+      -6.2761,
+      37.4173
+     ],
+     [
+      -6.2118,
+      37.5336
+     ],
+     [
+      -4.7974,
+      38.1144
+     ],
+     [
+      -4.6288,
+      38.0806
+     ],
+     [
+      -3.6473,
+      37.5894
+     ],
+     [
+      -3.523,
+      37.4463
+     ],
+     [
+      -3.5643,
+      37.2758
+     ],
+     [
+      -3.7458,
+      37.1793
+     ],
+     [
+      -5.9902,
+      37.1638
+     ]
+    ],
+    [
+     [
+      -1.9828,
+      38.5734
+     ],
+     [
+      -1.7723,
+      38.6238
+     ],
+     [
+      -1.6179,
+      38.5739
+     ],
+     [
+      -0.7359,
+      37.7198
+     ],
+     [
+      -0.7053,
+      37.5915
+     ],
+     [
+      -0.7698,
+      37.4714
+     ],
+     [
+      -0.9618,
+      37.3916
+     ],
+     [
+      -1.1687,
+      37.4426
+     ],
+     [
+      -2.021,
+      38.2569
+     ],
+     [
+      -2.0856,
+      38.4213
+     ]
+    ],
+    [
+     [
+      -7.822,
+      39.4038
+     ],
+     [
+      -7.6326,
+      39.5496
+     ],
+     [
+      -7.4303,
+      39.5644
+     ],
+     [
+      -6.1463,
+      39.1391
+     ],
+     [
+      -6.0214,
+      39.016
+     ],
+     [
+      -6.0058,
+      38.8599
+     ],
+     [
+      -6.1572,
+      38.6905
+     ],
+     [
+      -6.4175,
+      38.6538
+     ],
+     [
+      -7.6343,
+      39.0511
+     ],
+     [
+      -7.8222,
+      39.1974
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "suebi-gallaecia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Suebi in Gallaecia",
+   "side": "suebi",
+   "area": [
+    [
+     -8.2511,
+     41.3697
+    ],
+    [
+     -8.4146,
+     41.3265
+    ],
+    [
+     -8.5827,
+     41.3583
+    ],
+    [
+     -8.6692,
+     41.417
+    ],
+    [
+     -8.7283,
+     41.5394
+    ],
+    [
+     -8.8024,
+     42.632
+    ],
+    [
+     -8.7277,
+     42.7501
+    ],
+    [
+     -8.5169,
+     42.8245
+    ],
+    [
+     -8.2962,
+     42.7676
+    ],
+    [
+     -7.3957,
+     42.166
+    ],
+    [
+     -7.2977,
+     42.0089
+    ],
+    [
+     -7.3791,
+     41.8466
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "aquitaine-418",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Visigothic Aquitaine, 418",
+   "side": "visigoths",
+   "area": [
+    [
+     1.6653,
+     43.3875
+    ],
+    [
+     1.4654,
+     43.3351
+    ],
+    [
+     1.2585,
+     43.3707
+    ],
+    [
+     -0.8222,
+     44.6322
+    ],
+    [
+     -0.9583,
+     44.8116
+    ],
+    [
+     -0.8788,
+     45.0074
+    ],
+    [
+     -0.6998,
+     45.0961
+    ],
+    [
+     -0.4119,
+     45.0821
+    ],
+    [
+     2.239,
+     44.1079
+    ],
+    [
+     2.3609,
+     43.9725
+    ],
+    [
+     2.3214,
+     43.762
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "visigoth-476",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Visigothic gains by 476",
+   "side": "visigoths",
+   "area": [
+    [
+     [
+      -6.4285,
+      38.564
+     ],
+     [
+      -6.7237,
+      38.7124
+     ],
+     [
+      -6.8065,
+      38.91
+     ],
+     [
+      -6.6791,
+      39.1657
+     ],
+     [
+      -1.0383,
+      41.9898
+     ],
+     [
+      -0.8323,
+      42.008
+     ],
+     [
+      2.2415,
+      41.739
+     ],
+     [
+      2.4252,
+      41.6906
+     ],
+     [
+      2.616,
+      41.5281
+     ],
+     [
+      2.6186,
+      41.2433
+     ],
+     [
+      2.3457,
+      41.0461
+     ],
+     [
+      1.4037,
+      40.7747
+     ],
+     [
+      -6.164,
+      38.5868
+     ]
+    ],
+    [
+     [
+      2.8728,
+      42.9317
+     ],
+     [
+      1.1891,
+      43.4082
+     ],
+     [
+      -1.5253,
+      46.0885
+     ],
+     [
+      -1.5232,
+      46.2378
+     ],
+     [
+      -1.4064,
+      46.3634
+     ],
+     [
+      1.7988,
+      48.1623
+     ],
+     [
+      2.0388,
+      48.1581
+     ],
+     [
+      2.2735,
+      48.0169
+     ],
+     [
+      4.9954,
+      43.7349
+     ],
+     [
+      4.9747,
+      43.5773
+     ],
+     [
+      4.8357,
+      43.4551
+     ],
+     [
+      3.1504,
+      42.936
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "vandals-africa-435",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Vandal Africa, 435–439",
+   "side": "vandals",
+   "area": [
+    [
+     [
+      2.9744,
+      37.0273
+     ],
+     [
+      2.9939,
+      37.0377
+     ],
+     [
+      5.0725,
+      37.0209
+     ],
+     [
+      5.0845,
+      37.0167
+     ],
+     [
+      7.7341,
+      37.152
+     ],
+     [
+      7.9777,
+      37.0818
+     ],
+     [
+      8.0776,
+      36.947
+     ],
+     [
+      8.0384,
+      36.743
+     ],
+     [
+      7.831,
+      36.6206
+     ],
+     [
+      5.0895,
+      36.4822
+     ],
+     [
+      5.0754,
+      36.4859
+     ],
+     [
+      3.1305,
+      36.507
+     ],
+     [
+      -0.533,
+      35.4521
+     ],
+     [
+      -0.7864,
+      35.4584
+     ],
+     [
+      -0.9606,
+      35.6085
+     ],
+     [
+      -0.9536,
+      35.8149
+     ],
+     [
+      -0.7684,
+      35.9567
+     ],
+     [
+      2.9513,
+      37.0286
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sapaudia-443",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Sapaudia, 443",
+   "side": "burgundians",
+   "area": [
+    [
+     6.6573,
+     47.1169
+    ],
+    [
+     6.8072,
+     47.1985
+    ],
+    [
+     7.0604,
+     47.1959
+    ],
+    [
+     7.2361,
+     47.0721
+    ],
+    [
+     7.2313,
+     46.9001
+    ],
+    [
+     6.3745,
+     46.0418
+    ],
+    [
+     6.2081,
+     45.981
+    ],
+    [
+     6.0213,
+     45.9944
+    ],
+    [
+     5.8463,
+     46.1164
+    ],
+    [
+     5.8466,
+     46.2884
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "anglo-saxon-lands",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Kent, Sussex, Essex and Wessex, as Bede tells it",
+   "side": "anglosaxons",
+   "area": [
+    [
+     -1.2709,
+     50.6164
+    ],
+    [
+     -1.4283,
+     50.6423
+    ],
+    [
+     -1.5012,
+     50.7055
+    ],
+    [
+     -1.6131,
+     51.181
+    ],
+    [
+     -1.597,
+     51.2545
+    ],
+    [
+     -1.552,
+     51.2956
+    ],
+    [
+     0.2258,
+     52.0269
+    ],
+    [
+     0.3242,
+     52.0341
+    ],
+    [
+     1.0262,
+     51.9839
+    ],
+    [
+     1.1142,
+     51.965
+    ],
+    [
+     1.1814,
+     51.9253
+    ],
+    [
+     1.551,
+     51.3491
+    ],
+    [
+     1.559,
+     51.2666
+    ],
+    [
+     1.4885,
+     51.1967
+    ],
+    [
+     0.739,
+     50.7975
+    ],
+    [
+     0.6237,
+     50.7659
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "franks-480",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Frankish lands, 480 and 507",
+   "side": "franks",
+   "area": [
+    [
+     2.4792,
+     49.6563
+    ],
+    [
+     2.2367,
+     49.6333
+    ],
+    [
+     1.9608,
+     49.7423
+    ],
+    [
+     1.8813,
+     49.8925
+    ],
+    [
+     1.9467,
+     50.0455
+    ],
+    [
+     3.1516,
+     50.8302
+    ],
+    [
+     3.3927,
+     50.8754
+    ],
+    [
+     3.6321,
+     50.8267
+    ],
+    [
+     3.7858,
+     50.7011
+    ],
+    [
+     3.8126,
+     50.5957
+    ],
+    [
+     3.578,
+     50.0285
+    ],
+    [
+     3.4055,
+     49.9349
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "italy-front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Italy contested, 489–493",
+   "side": "ostrogoths",
+   "area": [
+    [
+     12.4626,
+     44.2906
+    ],
+    [
+     12.2683,
+     44.1964
+    ],
+    [
+     12.091,
+     44.2057
+    ],
+    [
+     8.9983,
+     44.9901
+    ],
+    [
+     8.9062,
+     45.0452
+    ],
+    [
+     8.8375,
+     45.1625
+    ],
+    [
+     8.9042,
+     45.5669
+    ],
+    [
+     9.0319,
+     45.66
+    ],
+    [
+     9.1496,
+     45.6873
+    ],
+    [
+     13.4771,
+     45.9842
+    ],
+    [
+     13.6669,
+     45.9524
+    ],
+    [
+     13.8154,
+     45.8066
+    ],
+    [
+     13.7961,
+     45.6716
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lombards-569",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Lombard conquests, 569",
+   "side": "lombards",
+   "area": [
+    [
+     11.0676,
+     45.2252
+    ],
+    [
+     9.1264,
+     45.2438
+    ],
+    [
+     8.9253,
+     45.3373
+    ],
+    [
+     8.8737,
+     45.5029
+    ],
+    [
+     8.9555,
+     45.618
+    ],
+    [
+     9.1144,
+     45.6827
+    ],
+    [
+     13.3711,
+     46.3146
+    ],
+    [
+     13.5586,
+     46.3002
+    ],
+    [
+     13.7317,
+     46.1769
+    ],
+    [
+     13.7281,
+     46.0051
+    ],
+    [
+     13.5513,
+     45.8851
+    ],
+    [
+     11.6743,
+     45.339
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "huns-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Huns west of the Volga",
+   "side": "huns",
+   "line": [
+    [
+     47.0,
+     48.7
+    ],
+    [
+     46.4941,
+     48.6642
+    ],
+    [
+     45.989,
+     48.6262
+    ],
+    [
+     45.4847,
+     48.5859
+    ],
+    [
+     44.9811,
+     48.5435
+    ],
+    [
+     44.4785,
+     48.4989
+    ],
+    [
+     43.9767,
+     48.4521
+    ],
+    [
+     43.4759,
+     48.4031
+    ],
+    [
+     42.9761,
+     48.352
+    ],
+    [
+     42.4773,
+     48.2987
+    ],
+    [
+     41.9796,
+     48.2432
+    ],
+    [
+     41.4829,
+     48.1856
+    ],
+    [
+     40.9874,
+     48.1258
+    ],
+    [
+     40.4931,
+     48.064
+    ],
+    [
+     40.0,
+     48.0
+    ],
+    [
+     39.4987,
+     47.9999
+    ],
+    [
+     38.9975,
+     47.9975
+    ],
+    [
+     38.4964,
+     47.993
+    ],
+    [
+     37.9953,
+     47.9863
+    ],
+    [
+     37.4944,
+     47.9775
+    ],
+    [
+     36.9937,
+     47.9664
+    ],
+    [
+     36.4932,
+     47.9532
+    ],
+    [
+     35.993,
+     47.9378
+    ],
+    [
+     35.4932,
+     47.9203
+    ],
+    [
+     34.9936,
+     47.9005
+    ],
+    [
+     34.4945,
+     47.8786
+    ],
+    [
+     33.9959,
+     47.8546
+    ],
+    [
+     33.4977,
+     47.8284
+    ],
+    [
+     33.0,
+     47.8
+    ],
+    [
+     32.4936,
+     47.6923
+    ],
+    [
+     31.9892,
+     47.5823
+    ],
+    [
+     31.487,
+     47.4702
+    ],
+    [
+     30.987,
+     47.3559
+    ],
+    [
+     30.4891,
+     47.2394
+    ],
+    [
+     29.9934,
+     47.1208
+    ],
+    [
+     29.5,
+     47.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "goths-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Goths to the Danube and Adrianople",
+   "side": "goths",
+   "line": [
+    [
+     30.0,
+     47.2
+    ],
+    [
+     29.6938,
+     46.9216
+    ],
+    [
+     29.3907,
+     46.6424
+    ],
+    [
+     29.0908,
+     46.3623
+    ],
+    [
+     28.7939,
+     46.0816
+    ],
+    [
+     28.5,
+     45.8
+    ],
+    [
+     28.276,
+     45.5409
+    ],
+    [
+     28.054,
+     45.2813
+    ],
+    [
+     27.834,
+     45.0213
+    ],
+    [
+     27.616,
+     44.7608
+    ],
+    [
+     27.4,
+     44.5
+    ],
+    [
+     27.3298,
+     44.3092
+    ],
+    [
+     27.26,
+     44.1183
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "alaric-402",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Alaric's first invasion of Italy, 402",
+   "side": "goths",
+   "line": [
+    [
+     26.5,
+     43.4
+    ],
+    [
+     26.0402,
+     43.4083
+    ],
+    [
+     25.5802,
+     43.4148
+    ],
+    [
+     25.1202,
+     43.4194
+    ],
+    [
+     24.6601,
+     43.4221
+    ],
+    [
+     24.2,
+     43.4231
+    ],
+    [
+     23.7399,
+     43.4221
+    ],
+    [
+     23.2798,
+     43.4194
+    ],
+    [
+     22.8198,
+     43.4148
+    ],
+    [
+     22.3598,
+     43.4083
+    ],
+    [
+     21.9,
+     43.4
+    ],
+    [
+     21.4832,
+     43.568
+    ],
+    [
+     21.064,
+     43.7344
+    ],
+    [
+     20.6425,
+     43.8993
+    ],
+    [
+     20.2187,
+     44.0626
+    ],
+    [
+     19.7925,
+     44.2244
+    ],
+    [
+     19.364,
+     44.3845
+    ],
+    [
+     18.9332,
+     44.5431
+    ],
+    [
+     18.5,
+     44.7
+    ],
+    [
+     18.0559,
+     44.8544
+    ],
+    [
+     17.6095,
+     45.007
+    ],
+    [
+     17.1607,
+     45.158
+    ],
+    [
+     16.7095,
+     45.3071
+    ],
+    [
+     16.2559,
+     45.4544
+    ],
+    [
+     15.8,
+     45.6
+    ],
+    [
+     15.3145,
+     45.6375
+    ],
+    [
+     14.8284,
+     45.6729
+    ],
+    [
+     14.3417,
+     45.7062
+    ],
+    [
+     13.8545,
+     45.7375
+    ],
+    [
+     13.3667,
+     45.7667
+    ],
+    [
+     12.8883,
+     45.7058
+    ],
+    [
+     12.411,
+     45.6429
+    ],
+    [
+     11.9348,
+     45.5781
+    ],
+    [
+     11.4597,
+     45.5113
+    ],
+    [
+     10.9857,
+     45.4425
+    ],
+    [
+     10.5369,
+     45.4506
+    ],
+    [
+     10.0879,
+     45.4569
+    ],
+    [
+     9.6388,
+     45.4614
+    ],
+    [
+     9.1896,
+     45.4642
+    ],
+    [
+     8.8514,
+     45.2746
+    ],
+    [
+     8.5153,
+     45.0841
+    ],
+    [
+     8.1816,
+     44.8925
+    ],
+    [
+     7.85,
+     44.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "alaric-410",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Alaric to Rome, 408–410",
+   "side": "visigoths",
+   "line": [
+    [
+     14.5,
+     47.0
+    ],
+    [
+     14.2692,
+     46.7542
+    ],
+    [
+     14.0405,
+     46.508
+    ],
+    [
+     13.8139,
+     46.2613
+    ],
+    [
+     13.5893,
+     46.0142
+    ],
+    [
+     13.3667,
+     45.7667
+    ],
+    [
+     12.9982,
+     45.6768
+    ],
+    [
+     12.6309,
+     45.5857
+    ],
+    [
+     12.2649,
+     45.4934
+    ],
+    [
+     11.9,
+     45.4
+    ],
+    [
+     11.7593,
+     45.1201
+    ],
+    [
+     11.62,
+     44.84
+    ],
+    [
+     11.9119,
+     44.6284
+    ],
+    [
+     12.2017,
+     44.4161
+    ],
+    [
+     12.3856,
+     44.2379
+    ],
+    [
+     12.5683,
+     44.0594
+    ],
+    [
+     12.612,
+     43.7296
+    ],
+    [
+     12.6551,
+     43.3998
+    ],
+    [
+     12.6978,
+     43.0699
+    ],
+    [
+     12.74,
+     42.74
+    ],
+    [
+     12.6535,
+     42.4578
+    ],
+    [
+     12.5679,
+     42.1756
+    ],
+    [
+     12.4829,
+     41.8933
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "visigoth-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Visigoths to Toulouse, 411–413",
+   "side": "visigoths",
+   "line": [
+    [
+     12.4829,
+     41.8933
+    ],
+    [
+     12.8653,
+     41.7219
+    ],
+    [
+     13.2455,
+     41.5492
+    ],
+    [
+     13.6238,
+     41.3752
+    ],
+    [
+     14.0,
+     41.2
+    ],
+    [
+     14.2638,
+     40.9612
+    ],
+    [
+     14.5256,
+     40.7218
+    ],
+    [
+     14.7856,
+     40.4817
+    ],
+    [
+     15.0437,
+     40.2412
+    ],
+    [
+     15.3,
+     40.0
+    ],
+    [
+     15.6188,
+     39.7709
+    ],
+    [
+     15.9356,
+     39.5409
+    ],
+    [
+     16.2502,
+     39.31
+    ],
+    [
+     15.9356,
+     39.5409
+    ],
+    [
+     15.6188,
+     39.7709
+    ],
+    [
+     15.3,
+     40.0
+    ],
+    [
+     15.0437,
+     40.2412
+    ],
+    [
+     14.7856,
+     40.4817
+    ],
+    [
+     14.5256,
+     40.7218
+    ],
+    [
+     14.2638,
+     40.9612
+    ],
+    [
+     14.0,
+     41.2
+    ],
+    [
+     13.6238,
+     41.3752
+    ],
+    [
+     13.2455,
+     41.5492
+    ],
+    [
+     12.8653,
+     41.7219
+    ],
+    [
+     12.4829,
+     41.8933
+    ],
+    [
+     12.2702,
+     42.1755
+    ],
+    [
+     12.0556,
+     42.4572
+    ],
+    [
+     11.8391,
+     42.7386
+    ],
+    [
+     11.6205,
+     43.0195
+    ],
+    [
+     11.4,
+     43.3
+    ],
+    [
+     11.0682,
+     43.4399
+    ],
+    [
+     10.7349,
+     43.5787
+    ],
+    [
+     10.4,
+     43.7167
+    ],
+    [
+     10.0367,
+     43.8911
+    ],
+    [
+     9.6712,
+     44.0643
+    ],
+    [
+     9.3036,
+     44.2364
+    ],
+    [
+     8.9339,
+     44.4073
+    ],
+    [
+     8.5729,
+     44.2696
+    ],
+    [
+     8.2135,
+     44.1309
+    ],
+    [
+     7.8559,
+     43.991
+    ],
+    [
+     7.5,
+     43.85
+    ],
+    [
+     7.0981,
+     43.7828
+    ],
+    [
+     6.6972,
+     43.7142
+    ],
+    [
+     6.2972,
+     43.6442
+    ],
+    [
+     5.8981,
+     43.5728
+    ],
+    [
+     5.5,
+     43.5
+    ],
+    [
+     5.1337,
+     43.5345
+    ],
+    [
+     4.7671,
+     43.5678
+    ],
+    [
+     4.4,
+     43.6
+    ],
+    [
+     4.0493,
+     43.4975
+    ],
+    [
+     3.6997,
+     43.394
+    ],
+    [
+     3.3513,
+     43.2894
+    ],
+    [
+     3.0042,
+     43.1838
+    ],
+    [
+     2.6162,
+     43.2909
+    ],
+    [
+     2.2269,
+     43.3968
+    ],
+    [
+     1.8363,
+     43.5013
+    ],
+    [
+     1.4442,
+     43.6045
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "visigoth-hispania",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Visigoths in Hispania, 415–418",
+   "side": "visigoths",
+   "line": [
+    [
+     3.0042,
+     43.1838
+    ],
+    [
+     2.9355,
+     42.8892
+    ],
+    [
+     2.8674,
+     42.5946
+    ],
+    [
+     2.8,
+     42.3
+    ],
+    [
+     2.5904,
+     41.9946
+    ],
+    [
+     2.3827,
+     41.6888
+    ],
+    [
+     2.1771,
+     41.3826
+    ],
+    [
+     1.869,
+     41.2947
+    ],
+    [
+     1.5617,
+     41.206
+    ],
+    [
+     1.2552,
+     41.1165
+    ],
+    [
+     0.831,
+     41.2263
+    ],
+    [
+     0.4053,
+     41.3346
+    ],
+    [
+     -0.0217,
+     41.4413
+    ],
+    [
+     -0.4502,
+     41.5465
+    ],
+    [
+     -0.88,
+     41.65
+    ],
+    [
+     -1.2378,
+     41.4549
+    ],
+    [
+     -1.5935,
+     41.2588
+    ],
+    [
+     -1.947,
+     41.0615
+    ],
+    [
+     -2.2984,
+     40.8632
+    ],
+    [
+     -2.6477,
+     40.6638
+    ],
+    [
+     -2.995,
+     40.4633
+    ],
+    [
+     -3.3401,
+     40.2619
+    ],
+    [
+     -3.6832,
+     40.0594
+    ],
+    [
+     -4.0243,
+     39.8559
+    ],
+    [
+     -4.4153,
+     39.7027
+    ],
+    [
+     -4.8046,
+     39.5482
+    ],
+    [
+     -5.1921,
+     39.3924
+    ],
+    [
+     -5.5779,
+     39.2354
+    ],
+    [
+     -5.962,
+     39.0771
+    ],
+    [
+     -6.3444,
+     38.9175
+    ],
+    [
+     -6.2734,
+     38.6118
+    ],
+    [
+     -6.203,
+     38.3061
+    ],
+    [
+     -6.1332,
+     38.0003
+    ],
+    [
+     -6.064,
+     37.6945
+    ],
+    [
+     -5.9953,
+     37.3886
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "vandal-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Vandals, Alans and Suebi, 406–409",
+   "side": "vandals",
+   "line": [
+    [
+     18.5,
+     47.0
+    ],
+    [
+     18.0601,
+     47.1378
+    ],
+    [
+     17.618,
+     47.2739
+    ],
+    [
+     17.1736,
+     47.4084
+    ],
+    [
+     16.7269,
+     47.541
+    ],
+    [
+     16.278,
+     47.672
+    ],
+    [
+     15.8269,
+     47.8012
+    ],
+    [
+     15.3735,
+     47.9286
+    ],
+    [
+     14.9179,
+     48.0542
+    ],
+    [
+     14.46,
+     48.178
+    ],
+    [
+     14.0,
+     48.3
+    ],
+    [
+     13.5025,
+     48.3554
+    ],
+    [
+     13.004,
+     48.4087
+    ],
+    [
+     12.5044,
+     48.4597
+    ],
+    [
+     12.0039,
+     48.5087
+    ],
+    [
+     11.5024,
+     48.5554
+    ],
+    [
+     11.0,
+     48.6
+    ],
+    [
+     10.6295,
+     48.8018
+    ],
+    [
+     10.256,
+     49.0024
+    ],
+    [
+     9.8795,
+     49.2018
+    ],
+    [
+     9.5,
+     49.4
+    ],
+    [
+     9.0946,
+     49.6013
+    ],
+    [
+     8.6858,
+     49.8011
+    ],
+    [
+     8.2736,
+     49.9995
+    ],
+    [
+     7.8282,
+     49.9272
+    ],
+    [
+     7.3841,
+     49.8531
+    ],
+    [
+     6.9413,
+     49.7774
+    ],
+    [
+     6.5,
+     49.7
+    ],
+    [
+     5.9943,
+     49.5643
+    ],
+    [
+     5.4915,
+     49.4265
+    ],
+    [
+     4.9915,
+     49.2865
+    ],
+    [
+     4.4943,
+     49.1443
+    ],
+    [
+     4.0,
+     49.0
+    ],
+    [
+     3.6934,
+     48.7216
+    ],
+    [
+     3.3901,
+     48.4423
+    ],
+    [
+     3.0902,
+     48.1623
+    ],
+    [
+     2.7935,
+     47.8815
+    ],
+    [
+     2.5,
+     47.6
+    ],
+    [
+     2.1941,
+     47.3416
+    ],
+    [
+     1.8912,
+     47.0824
+    ],
+    [
+     1.5913,
+     46.8223
+    ],
+    [
+     1.2942,
+     46.5616
+    ],
+    [
+     1.0,
+     46.3
+    ],
+    [
+     0.674,
+     46.0418
+    ],
+    [
+     0.3511,
+     45.7827
+    ],
+    [
+     0.0311,
+     45.5227
+    ],
+    [
+     -0.2859,
+     45.2618
+    ],
+    [
+     -0.6,
+     45.0
+    ],
+    [
+     -0.7963,
+     44.7175
+    ],
+    [
+     -0.9907,
+     44.4346
+    ],
+    [
+     -1.1833,
+     44.1514
+    ],
+    [
+     -1.374,
+     43.8679
+    ],
+    [
+     -1.5629,
+     43.5841
+    ],
+    [
+     -1.75,
+     43.3
+    ],
+    [
+     -2.1448,
+     43.1127
+    ],
+    [
+     -2.5372,
+     42.924
+    ],
+    [
+     -2.9272,
+     42.734
+    ],
+    [
+     -3.3148,
+     42.5426
+    ],
+    [
+     -3.7,
+     42.35
+    ],
+    [
+     -3.7513,
+     42.0084
+    ],
+    [
+     -3.8021,
+     41.6668
+    ],
+    [
+     -3.8524,
+     41.3251
+    ],
+    [
+     -3.9021,
+     40.9834
+    ],
+    [
+     -3.9513,
+     40.6417
+    ],
+    [
+     -4.0,
+     40.3
+    ],
+    [
+     -4.061,
+     40.0001
+    ],
+    [
+     -4.1216,
+     39.7001
+    ],
+    [
+     -4.1816,
+     39.4001
+    ],
+    [
+     -4.241,
+     39.1001
+    ],
+    [
+     -4.3,
+     38.8
+    ],
+    [
+     -4.5871,
+     38.5665
+    ],
+    [
+     -4.8724,
+     38.3323
+    ],
+    [
+     -5.1559,
+     38.0974
+    ],
+    [
+     -5.4375,
+     37.8618
+    ],
+    [
+     -5.7173,
+     37.6255
+    ],
+    [
+     -5.9953,
+     37.3886
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "suebi-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Suebi to Gallaecia, 409",
+   "side": "suebi",
+   "line": [
+    [
+     -1.75,
+     43.3
+    ],
+    [
+     -2.2041,
+     43.1635
+    ],
+    [
+     -2.6561,
+     43.0253
+    ],
+    [
+     -3.1061,
+     42.8853
+    ],
+    [
+     -3.5541,
+     42.7435
+    ],
+    [
+     -4.0,
+     42.6
+    ],
+    [
+     -4.4015,
+     42.5428
+    ],
+    [
+     -4.8023,
+     42.4842
+    ],
+    [
+     -5.2023,
+     42.4242
+    ],
+    [
+     -5.6015,
+     42.3628
+    ],
+    [
+     -6.0,
+     42.3
+    ],
+    [
+     -6.4511,
+     42.2526
+    ],
+    [
+     -6.9014,
+     42.2035
+    ],
+    [
+     -7.3511,
+     42.1526
+    ],
+    [
+     -7.8,
+     42.1
+    ],
+    [
+     -8.0106,
+     41.9174
+    ],
+    [
+     -8.2201,
+     41.7345
+    ],
+    [
+     -8.4283,
+     41.5511
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "vandal-africa",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Vandals to Africa, 429–439",
+   "side": "vandals",
+   "line": [
+    [
+     -5.9953,
+     37.3886
+    ],
+    [
+     -5.8964,
+     37.0448
+    ],
+    [
+     -5.7984,
+     36.7009
+    ],
+    [
+     -5.7013,
+     36.357
+    ],
+    [
+     -5.605,
+     36.0129
+    ],
+    [
+     -5.45,
+     35.93
+    ],
+    [
+     -5.085,
+     35.7491
+    ],
+    [
+     -4.7217,
+     35.5672
+    ],
+    [
+     -4.36,
+     35.3841
+    ],
+    [
+     -4.0,
+     35.2
+    ],
+    [
+     -3.6397,
+     35.1821
+    ],
+    [
+     -3.2795,
+     35.1632
+    ],
+    [
+     -2.9195,
+     35.1432
+    ],
+    [
+     -2.5596,
+     35.1221
+    ],
+    [
+     -2.2,
+     35.1
+    ],
+    [
+     -1.8148,
+     35.253
+    ],
+    [
+     -1.4281,
+     35.4047
+    ],
+    [
+     -1.0399,
+     35.5552
+    ],
+    [
+     -0.6503,
+     35.7044
+    ],
+    [
+     -0.2432,
+     35.8288
+    ],
+    [
+     0.1652,
+     35.9517
+    ],
+    [
+     0.5748,
+     36.0733
+    ],
+    [
+     0.9857,
+     36.1934
+    ],
+    [
+     1.3978,
+     36.3122
+    ],
+    [
+     1.8112,
+     36.4295
+    ],
+    [
+     2.2259,
+     36.5454
+    ],
+    [
+     2.6417,
+     36.6599
+    ],
+    [
+     3.0588,
+     36.7729
+    ],
+    [
+     3.46,
+     36.7713
+    ],
+    [
+     3.8612,
+     36.7683
+    ],
+    [
+     4.2623,
+     36.7639
+    ],
+    [
+     4.6634,
+     36.7582
+    ],
+    [
+     5.0644,
+     36.7512
+    ],
+    [
+     5.5113,
+     36.7773
+    ],
+    [
+     5.9585,
+     36.8017
+    ],
+    [
+     6.406,
+     36.8244
+    ],
+    [
+     6.8538,
+     36.8454
+    ],
+    [
+     7.3018,
+     36.8648
+    ],
+    [
+     7.75,
+     36.8825
+    ],
+    [
+     8.1338,
+     36.8396
+    ],
+    [
+     8.5171,
+     36.7954
+    ],
+    [
+     8.9,
+     36.75
+    ],
+    [
+     9.2001,
+     36.7341
+    ],
+    [
+     9.5001,
+     36.7174
+    ],
+    [
+     9.8,
+     36.7
+    ],
+    [
+     10.0652,
+     36.7777
+    ],
+    [
+     10.331,
+     36.8548
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "vandal-rome-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Vandal fleet to Rome, 455",
+   "side": "vandals",
+   "line": [
+    [
+     10.331,
+     36.8548
+    ],
+    [
+     10.7482,
+     37.3714
+    ],
+    [
+     11.1711,
+     37.8865
+    ],
+    [
+     11.6,
+     38.4
+    ],
+    [
+     11.7977,
+     39.2002
+    ],
+    [
+     12.0,
+     40.0
+    ],
+    [
+     12.141,
+     40.8769
+    ],
+    [
+     12.2857,
+     41.7536
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "burgundian-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Burgundians to Sapaudia, 443",
+   "side": "burgundians",
+   "line": [
+    [
+     8.1,
+     49.6
+    ],
+    [
+     7.9311,
+     49.2669
+    ],
+    [
+     7.7644,
+     48.9336
+    ],
+    [
+     7.6,
+     48.6
+    ],
+    [
+     7.473,
+     48.3252
+    ],
+    [
+     7.3473,
+     48.0503
+    ],
+    [
+     7.223,
+     47.7752
+    ],
+    [
+     7.1,
+     47.5
+    ],
+    [
+     7.0327,
+     47.2334
+    ],
+    [
+     6.966,
+     46.9667
+    ],
+    [
+     6.9,
+     46.7
+    ],
+    [
+     6.6473,
+     46.5345
+    ],
+    [
+     6.3962,
+     46.3684
+    ],
+    [
+     6.1466,
+     46.2018
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "saxon-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Angles, Saxons and Jutes",
+   "side": "anglosaxons",
+   "line": [
+    [
+     8.7,
+     54.0
+    ],
+    [
+     7.604,
+     54.155
+    ],
+    [
+     6.5,
+     54.3
+    ],
+    [
+     5.2395,
+     53.9565
+    ],
+    [
+     4.0,
+     53.6
+    ],
+    [
+     3.1898,
+     53.0527
+    ],
+    [
+     2.4,
+     52.5
+    ],
+    [
+     2.0469,
+     52.1005
+    ],
+    [
+     1.7,
+     51.7
+    ],
+    [
+     1.3,
+     51.45
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "attila-gaul",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Attila in Gaul, 451",
+   "side": "huns",
+   "line": [
+    [
+     19.5,
+     47.2
+    ],
+    [
+     19.0644,
+     47.3479
+    ],
+    [
+     18.6264,
+     47.4942
+    ],
+    [
+     18.186,
+     47.6388
+    ],
+    [
+     17.7431,
+     47.7817
+    ],
+    [
+     17.2978,
+     47.9229
+    ],
+    [
+     16.8501,
+     48.0623
+    ],
+    [
+     16.4,
+     48.2
+    ],
+    [
+     15.9168,
+     48.249
+    ],
+    [
+     15.4327,
+     48.2959
+    ],
+    [
+     14.9478,
+     48.3408
+    ],
+    [
+     14.462,
+     48.3837
+    ],
+    [
+     13.9754,
+     48.4245
+    ],
+    [
+     13.4881,
+     48.4633
+    ],
+    [
+     13.0,
+     48.5
+    ],
+    [
+     12.5009,
+     48.5221
+    ],
+    [
+     12.0014,
+     48.542
+    ],
+    [
+     11.5015,
+     48.5597
+    ],
+    [
+     11.0013,
+     48.5753
+    ],
+    [
+     10.5008,
+     48.5888
+    ],
+    [
+     10.0,
+     48.6
+    ],
+    [
+     9.6018,
+     48.6771
+    ],
+    [
+     9.2024,
+     48.7528
+    ],
+    [
+     8.8018,
+     48.8271
+    ],
+    [
+     8.4,
+     48.9
+    ],
+    [
+     8.0743,
+     48.7428
+    ],
+    [
+     7.7507,
+     48.5846
+    ],
+    [
+     7.3603,
+     48.7204
+    ],
+    [
+     6.9677,
+     48.8548
+    ],
+    [
+     6.5731,
+     48.9879
+    ],
+    [
+     6.1764,
+     49.1197
+    ],
+    [
+     5.6414,
+     49.1579
+    ],
+    [
+     5.1056,
+     49.1937
+    ],
+    [
+     4.5691,
+     49.227
+    ],
+    [
+     4.0319,
+     49.2578
+    ],
+    [
+     3.7453,
+     49.0444
+    ],
+    [
+     3.4611,
+     48.8303
+    ],
+    [
+     3.1794,
+     48.6155
+    ],
+    [
+     2.9,
+     48.4
+    ],
+    [
+     2.5674,
+     48.2352
+    ],
+    [
+     2.2369,
+     48.0694
+    ],
+    [
+     1.9086,
+     47.9027
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "attila-italy-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Attila in Italy, 452",
+   "side": "huns",
+   "line": [
+    [
+     19.5,
+     47.2
+    ],
+    [
+     19.0569,
+     47.1059
+    ],
+    [
+     18.6153,
+     47.0101
+    ],
+    [
+     18.1753,
+     46.9125
+    ],
+    [
+     17.737,
+     46.8133
+    ],
+    [
+     17.3003,
+     46.7125
+    ],
+    [
+     16.8652,
+     46.61
+    ],
+    [
+     16.4318,
+     46.5058
+    ],
+    [
+     16.0,
+     46.4
+    ],
+    [
+     15.623,
+     46.3018
+    ],
+    [
+     15.2473,
+     46.2025
+    ],
+    [
+     14.8729,
+     46.1018
+    ],
+    [
+     14.5,
+     46.0
+    ],
+    [
+     14.1212,
+     45.9235
+    ],
+    [
+     13.7434,
+     45.8457
+    ],
+    [
+     13.3667,
+     45.7667
+    ],
+    [
+     12.9982,
+     45.6768
+    ],
+    [
+     12.6309,
+     45.5857
+    ],
+    [
+     12.2649,
+     45.4934
+    ],
+    [
+     11.9,
+     45.4
+    ],
+    [
+     11.5289,
+     45.3202
+    ],
+    [
+     11.1589,
+     45.2392
+    ],
+    [
+     10.79,
+     45.157
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "odoacer-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Odoacer to Ravenna, 476",
+   "side": "ostrogoths",
+   "line": [
+    [
+     9.6948,
+     45.0535
+    ],
+    [
+     10.1084,
+     44.9205
+    ],
+    [
+     10.5202,
+     44.786
+    ],
+    [
+     10.93,
+     44.65
+    ],
+    [
+     11.34,
+     44.49
+    ],
+    [
+     11.7711,
+     44.4539
+    ],
+    [
+     12.2017,
+     44.4161
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "franks-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Clovis, 486–507",
+   "side": "franks",
+   "line": [
+    [
+     3.3878,
+     50.6056
+    ],
+    [
+     3.1927,
+     50.303
+    ],
+    [
+     3.0,
+     50.0
+    ],
+    [
+     3.1628,
+     49.6909
+    ],
+    [
+     3.3236,
+     49.3817
+    ],
+    [
+     3.111,
+     49.191
+    ],
+    [
+     2.9,
+     49.0
+    ],
+    [
+     2.6238,
+     48.9271
+    ],
+    [
+     2.3484,
+     48.8535
+    ],
+    [
+     2.1971,
+     48.5359
+    ],
+    [
+     2.0476,
+     48.218
+    ],
+    [
+     1.9,
+     47.9
+    ],
+    [
+     1.6468,
+     47.6758
+    ],
+    [
+     1.3957,
+     47.4511
+    ],
+    [
+     1.1468,
+     47.2258
+    ],
+    [
+     0.9,
+     47.0
+    ],
+    [
+     0.6156,
+     46.792
+    ],
+    [
+     0.3333,
+     46.5833
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ostrogoth-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Theodoric into Italy, 489–490",
+   "side": "ostrogoths",
+   "line": [
+    [
+     20.4457,
+     44.8153
+    ],
+    [
+     19.9585,
+     44.8764
+    ],
+    [
+     19.4703,
+     44.9355
+    ],
+    [
+     18.9812,
+     44.9924
+    ],
+    [
+     18.491,
+     45.0473
+    ],
+    [
+     18.0,
+     45.1
+    ],
+    [
+     17.6028,
+     45.2028
+    ],
+    [
+     17.2042,
+     45.3042
+    ],
+    [
+     16.8042,
+     45.4042
+    ],
+    [
+     16.4028,
+     45.5028
+    ],
+    [
+     16.0,
+     45.6
+    ],
+    [
+     15.6273,
+     45.7143
+    ],
+    [
+     15.253,
+     45.8275
+    ],
+    [
+     14.8773,
+     45.9393
+    ],
+    [
+     14.5,
+     46.05
+    ],
+    [
+     14.1996,
+     45.9754
+    ],
+    [
+     13.9,
+     45.9
+    ],
+    [
+     13.5,
+     45.76
+    ],
+    [
+     12.9949,
+     45.7009
+    ],
+    [
+     12.4909,
+     45.6396
+    ],
+    [
+     11.988,
+     45.5761
+    ],
+    [
+     11.4863,
+     45.5104
+    ],
+    [
+     10.9857,
+     45.4425
+    ],
+    [
+     10.5369,
+     45.4506
+    ],
+    [
+     10.0879,
+     45.4569
+    ],
+    [
+     9.6388,
+     45.4614
+    ],
+    [
+     9.1896,
+     45.4642
+    ],
+    [
+     9.1546,
+     45.186
+    ],
+    [
+     9.3375,
+     45.3563
+    ],
+    [
+     9.5215,
+     45.5263
+    ],
+    [
+     9.8777,
+     45.3089
+    ],
+    [
+     10.2311,
+     45.0903
+    ],
+    [
+     10.5819,
+     44.8707
+    ],
+    [
+     10.93,
+     44.65
+    ],
+    [
+     11.34,
+     44.49
+    ],
+    [
+     11.7711,
+     44.4539
+    ],
+    [
+     12.2017,
+     44.4161
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "byz-fleet-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Belisarius' fleet to Africa, 533",
+   "side": "romans",
+   "line": [
+    [
+     28.976,
+     41.0122
+    ],
+    [
+     28.2363,
+     40.8585
+    ],
+    [
+     27.5,
+     40.7
+    ],
+    [
+     26.948,
+     40.4513
+    ],
+    [
+     26.4,
+     40.2
+    ],
+    [
+     25.5942,
+     39.7027
+    ],
+    [
+     24.8,
+     39.2
+    ],
+    [
+     24.3958,
+     38.4507
+    ],
+    [
+     24.0,
+     37.7
+    ],
+    [
+     23.5963,
+     37.0007
+    ],
+    [
+     23.2,
+     36.3
+    ],
+    [
+     22.4,
+     36.2
+    ],
+    [
+     21.5484,
+     36.159
+    ],
+    [
+     20.6978,
+     36.112
+    ],
+    [
+     19.8483,
+     36.059
+    ],
+    [
+     19.0,
+     36.0
+    ],
+    [
+     17.9987,
+     35.9041
+    ],
+    [
+     17.0,
+     35.8
+    ],
+    [
+     15.9963,
+     35.7124
+    ],
+    [
+     14.995,
+     35.6165
+    ],
+    [
+     13.9962,
+     35.5124
+    ],
+    [
+     13.0,
+     35.4
+    ],
+    [
+     12.3764,
+     36.0033
+    ],
+    [
+     11.7431,
+     36.6034
+    ],
+    [
+     11.1,
+     37.2
+    ],
+    [
+     10.5,
+     36.95
+    ],
+    [
+     10.225,
+     36.765
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "belisarius-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Belisarius in Italy, 535–540",
+   "side": "romans",
+   "line": [
+    [
+     15.2833,
+     37.0833
+    ],
+    [
+     15.1919,
+     37.2917
+    ],
+    [
+     15.1,
+     37.5
+    ],
+    [
+     15.2491,
+     37.7302
+    ],
+    [
+     15.3991,
+     37.9602
+    ],
+    [
+     15.55,
+     38.19
+    ],
+    [
+     15.65,
+     38.11
+    ],
+    [
+     15.7988,
+     38.4069
+    ],
+    [
+     15.9488,
+     38.7035
+    ],
+    [
+     16.1,
+     39.0
+    ],
+    [
+     16.001,
+     39.3334
+    ],
+    [
+     15.901,
+     39.6668
+    ],
+    [
+     15.8,
+     40.0
+    ],
+    [
+     15.568,
+     40.2005
+    ],
+    [
+     15.3347,
+     40.4005
+    ],
+    [
+     15.1,
+     40.6
+    ],
+    [
+     14.6751,
+     40.7187
+    ],
+    [
+     14.2488,
+     40.8359
+    ],
+    [
+     13.9002,
+     41.0495
+    ],
+    [
+     13.5493,
+     41.2621
+    ],
+    [
+     13.1962,
+     41.4736
+    ],
+    [
+     12.8407,
+     41.684
+    ],
+    [
+     12.4829,
+     41.8933
+    ],
+    [
+     12.5679,
+     42.1756
+    ],
+    [
+     12.6535,
+     42.4578
+    ],
+    [
+     12.74,
+     42.74
+    ],
+    [
+     12.6937,
+     42.9934
+    ],
+    [
+     12.6471,
+     43.2467
+    ],
+    [
+     12.6,
+     43.5
+    ],
+    [
+     12.5842,
+     43.7797
+    ],
+    [
+     12.5683,
+     44.0594
+    ],
+    [
+     12.3856,
+     44.2379
+    ],
+    [
+     12.2017,
+     44.4161
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lombard-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Lombards into Italy, 568–569",
+   "side": "lombards",
+   "line": [
+    [
+     17.8,
+     46.5
+    ],
+    [
+     17.3488,
+     46.4527
+    ],
+    [
+     16.8984,
+     46.4035
+    ],
+    [
+     16.4487,
+     46.3526
+    ],
+    [
+     16.0,
+     46.3
+    ],
+    [
+     15.4985,
+     46.2188
+    ],
+    [
+     14.9985,
+     46.1355
+    ],
+    [
+     14.5,
+     46.05
+    ],
+    [
+     14.1436,
+     46.0656
+    ],
+    [
+     13.7871,
+     46.0802
+    ],
+    [
+     13.4303,
+     46.0936
+    ],
+    [
+     13.0849,
+     45.9301
+    ],
+    [
+     12.7414,
+     45.7656
+    ],
+    [
+     12.4,
+     45.6
+    ],
+    [
+     11.9735,
+     45.5735
+    ],
+    [
+     11.5475,
+     45.5455
+    ],
+    [
+     11.2664,
+     45.4943
+    ],
+    [
+     10.9857,
+     45.4425
+    ],
+    [
+     10.6032,
+     45.4918
+    ],
+    [
+     10.22,
+     45.5398
+    ],
+    [
+     9.8763,
+     45.5156
+    ],
+    [
+     9.5328,
+     45.4904
+    ],
+    [
+     9.1896,
+     45.4642
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "huns-and-goths",
+   "title": "The Huns and the Danube",
+   "time": "375–376",
+   "narrative": "By about 370 the Huns, a nomadic people from east of the Volga, had reached that river and begun to push the Alans and Goths of the Pontic steppe westward. In the summer of 376 two Gothic peoples stood on the lower Danube asking Rome for refuge: the Thervings of Fritigern and Alavivus, and the Greuthungi of Alatheus and Saphrax. Estimates of their number run from some 90,000 to 200,000 people. Valens, who was far away in Antioch preparing a Persian campaign, let the Thervings in and settled them in Thrace; Roman boats and troops barred the Greuthungi and the elder chief Athanaric. Many of the crossing Thervings drowned.",
+   "positions": {
+    "huns": {
+     "at": [
+      29.420881,
+      47.017986
+     ]
+    },
+    "goths": {
+     "at": [
+      27.26,
+      44.064351
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "migrate",
+     "path": [
+      [
+       45.0,
+       48.6
+      ],
+      [
+       40.0,
+       48.0
+      ],
+      [
+       33.0,
+       47.8
+      ],
+      [
+       29.5,
+       47.0
+      ],
+      [
+       29.420881,
+       47.017986
+      ]
+     ],
+     "label": "west of the Volga by c. 370",
+     "conjectural": true
+    },
+    {
+     "unit": "goths",
+     "type": "migrate",
+     "path": [
+      [
+       30.0,
+       47.2
+      ],
+      [
+       28.5,
+       45.8
+      ],
+      [
+       27.4,
+       44.5
+      ],
+      [
+       27.26,
+       44.064351
+      ]
+     ],
+     "label": "Thervings ferried over, 376",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.011622,
+      44.028378
+     ],
+     "text": "Many drown in the crossing; weapons largely kept",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 375,
+    "end": {
+     "year": 376,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     37.0,
+     46.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "role": "pressed the Goths and Alans from the east",
+     "show": true
+    },
+    {
+     "name": "Thervingi",
+     "wikidata": "Q1290818",
+     "role": "Fritigern's Goths, admitted in 376"
+    },
+    {
+     "name": "Greuthungi",
+     "wikidata": "Q1400317",
+     "role": "refused entry"
+    },
+    {
+     "name": "Alans",
+     "wikidata": "Q178054",
+     "role": "driven west by the Huns"
+    },
+    {
+     "name": "Valens",
+     "wikidata": "Q172471",
+     "role": "eastern emperor"
+    },
+    {
+     "name": "Fritigern",
+     "wikidata": "Q159712",
+     "role": "Therving leader"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "Roman East",
+     "show": true
+    }
+   ],
+   "features": {
+    "huns-route": {
+     "active": true,
+     "line": [
+      [
+       47.0,
+       48.7
+      ],
+      [
+       46.4941,
+       48.6642
+      ],
+      [
+       45.989,
+       48.6262
+      ],
+      [
+       45.4847,
+       48.5859
+      ],
+      [
+       44.9811,
+       48.5435
+      ],
+      [
+       44.4785,
+       48.4989
+      ],
+      [
+       43.9767,
+       48.4521
+      ],
+      [
+       43.4759,
+       48.4031
+      ],
+      [
+       42.9761,
+       48.352
+      ],
+      [
+       42.4773,
+       48.2987
+      ],
+      [
+       41.9796,
+       48.2432
+      ],
+      [
+       41.4829,
+       48.1856
+      ],
+      [
+       40.9874,
+       48.1258
+      ],
+      [
+       40.4931,
+       48.064
+      ],
+      [
+       40.0,
+       48.0
+      ],
+      [
+       39.4987,
+       47.9999
+      ],
+      [
+       38.9975,
+       47.9975
+      ],
+      [
+       38.4964,
+       47.993
+      ],
+      [
+       37.9953,
+       47.9863
+      ],
+      [
+       37.4944,
+       47.9775
+      ],
+      [
+       36.9937,
+       47.9664
+      ],
+      [
+       36.4932,
+       47.9532
+      ],
+      [
+       35.993,
+       47.9378
+      ],
+      [
+       35.4932,
+       47.9203
+      ],
+      [
+       34.9936,
+       47.9005
+      ],
+      [
+       34.4945,
+       47.8786
+      ],
+      [
+       33.9959,
+       47.8546
+      ],
+      [
+       33.4977,
+       47.8284
+      ],
+      [
+       33.0,
+       47.8
+      ],
+      [
+       32.4936,
+       47.6923
+      ],
+      [
+       31.9892,
+       47.5823
+      ],
+      [
+       31.487,
+       47.4702
+      ],
+      [
+       30.987,
+       47.3559
+      ],
+      [
+       30.4891,
+       47.2394
+      ],
+      [
+       29.9934,
+       47.1208
+      ],
+      [
+       29.5,
+       47.0
+      ]
+     ]
+    },
+    "goths-route": {
+     "active": true,
+     "line": [
+      [
+       30.0,
+       47.2
+      ],
+      [
+       29.6938,
+       46.9216
+      ],
+      [
+       29.3907,
+       46.6424
+      ],
+      [
+       29.0908,
+       46.3623
+      ],
+      [
+       28.7939,
+       46.0816
+      ],
+      [
+       28.5,
+       45.8
+      ],
+      [
+       28.276,
+       45.5409
+      ],
+      [
+       28.054,
+       45.2813
+      ],
+      [
+       27.834,
+       45.0213
+      ],
+      [
+       27.616,
+       44.7608
+      ],
+      [
+       27.4,
+       44.5
+      ],
+      [
+       27.3298,
+       44.3092
+      ],
+      [
+       27.26,
+       44.1183
+      ]
+     ]
+    },
+    "constantinople": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "revolt",
+   "title": "Marcianopolis and the Willows",
+   "time": "376–377",
+   "narrative": "The refugees were left hungry on the south bank, and at Marcianopolis the Roman commander Lupicinus had the escort of Fritigern killed at a banquet. The Thervings rose in revolt, and the Greuthungi, whom the Romans no longer held back, crossed the Danube to join them, along with some Alans and Huns. In 377 the Goths fought the Romans to a bloody draw at the Willows, near the Black Sea, and spread over Thrace plundering. Valens, held in the east by an Arab revolt, blamed his commander Traianus and replaced him.",
+   "positions": {
+    "huns": {
+     "state": "hidden"
+    },
+    "goths": {
+     "at": [
+      27.509288,
+      43.180697
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "goths",
+     "type": "march",
+     "path": [
+      [
+       27.26,
+       44.064351
+      ],
+      [
+       27.509288,
+       43.180697
+      ]
+     ],
+     "label": "revolt in Thrace"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      27.186272,
+      43.380298
+     ],
+     "text": "Fritigern's escort killed at Marcianopolis",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 376,
+    "month": 9,
+    "end": {
+     "year": 377,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     27.5,
+     43.2
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Gothic War (376–382)",
+     "wikidata": "Q1366196",
+     "role": "the revolt of the Goths"
+    },
+    {
+     "name": "Battle of the Willows",
+     "wikidata": "Q2154977",
+     "role": "bloody draw, 377"
+    },
+    {
+     "name": "Thervingi",
+     "wikidata": "Q1290818",
+     "role": "rose in revolt"
+    },
+    {
+     "name": "Greuthungi",
+     "wikidata": "Q1400317",
+     "role": "crossed the Danube"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "Roman East",
+     "show": true
+    }
+   ],
+   "features": {
+    "marcianopolis": {
+     "active": true
+    },
+    "willows": {
+     "active": true
+    },
+    "durostorum": {
+     "active": true
+    },
+    "goths-route": {
+     "line": [
+      [
+       30.0,
+       47.2
+      ],
+      [
+       29.6938,
+       46.9216
+      ],
+      [
+       29.3907,
+       46.6424
+      ],
+      [
+       29.0908,
+       46.3623
+      ],
+      [
+       28.7939,
+       46.0816
+      ],
+      [
+       28.5,
+       45.8
+      ],
+      [
+       28.276,
+       45.5409
+      ],
+      [
+       28.054,
+       45.2813
+      ],
+      [
+       27.834,
+       45.0213
+      ],
+      [
+       27.616,
+       44.7608
+      ],
+      [
+       27.4,
+       44.5
+      ],
+      [
+       27.3298,
+       44.3092
+      ],
+      [
+       27.26,
+       44.1183
+      ],
+      [
+       27.3598,
+       43.8184
+      ],
+      [
+       27.4586,
+       43.5185
+      ],
+      [
+       27.5565,
+       43.2184
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "adrianople",
+   "title": "Adrianople and the peace of 382",
+   "time": "9 August 378 – 3 October 382",
+   "narrative": "In the summer of 378 Valens came back from the east and marched out of Constantinople to destroy the Goths. On 9 August the Roman army met Fritigern's Goths and their Alan allies near Adrianople and was cut to pieces; perhaps two thirds of some 15,000 Romans fell, and Valens died with them. Theodosius, made emperor in January 379, wore the Goths down, and on 3 October 382 a treaty let them settle as federates in Scythia and Moesia under their own leaders, the first barbarian people to hold land inside the Empire unbroken.",
+   "positions": {
+    "goths": {
+     "at": [
+      26.568062,
+      41.840563
+     ],
+     "state": "engaged"
+    },
+    "valens": {
+     "at": [
+      26.676643,
+      41.77761
+     ],
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "goths",
+     "type": "march",
+     "path": [
+      [
+       27.509288,
+       43.180697
+      ],
+      [
+       27.3,
+       42.5
+      ],
+      [
+       26.9,
+       42.1
+      ],
+      [
+       26.568062,
+       41.840563
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "valens",
+     "type": "march",
+     "path": [
+      [
+       28.97602,
+       41.01224
+      ],
+      [
+       28.1,
+       41.2
+      ],
+      [
+       27.4,
+       41.35
+      ],
+      [
+       26.9,
+       41.6
+      ],
+      [
+       26.676643,
+       41.77761
+      ]
+     ],
+     "label": "Valens killed"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      26.833482,
+      41.930495
+     ],
+     "text": "About two thirds of the Roman army lost",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 378,
+    "month": 8,
+    "day": 9,
+    "end": {
+     "year": 382,
+     "month": 10,
+     "day": 3
+    }
+   },
+   "camera": {
+    "center": [
+     26.5,
+     42.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Adrianople",
+     "wikidata": "Q192473",
+     "role": "Gothic and Alan victory, 9 August 378"
+    },
+    {
+     "name": "Valens",
+     "wikidata": "Q172471",
+     "role": "killed in the battle"
+    },
+    {
+     "name": "Theodosius I",
+     "wikidata": "Q46696",
+     "role": "made the peace of 382"
+    },
+    {
+     "name": "Fritigern",
+     "wikidata": "Q159712",
+     "role": "Gothic leader at Adrianople"
+    },
+    {
+     "name": "Gothic War (376–382)",
+     "wikidata": "Q1366196",
+     "role": "Gothic victory"
+    },
+    {
+     "name": "Constantinople",
+     "wikidata": "Q16869",
+     "role": "Valens' base"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "Roman East",
+     "show": true
+    }
+   ],
+   "features": {
+    "adrianople-site": {
+     "active": true
+    },
+    "moesia-382": {
+     "active": true
+    },
+    "goths-route": {
+     "line": [
+      [
+       30.0,
+       47.2
+      ],
+      [
+       29.6938,
+       46.9216
+      ],
+      [
+       29.3907,
+       46.6424
+      ],
+      [
+       29.0908,
+       46.3623
+      ],
+      [
+       28.7939,
+       46.0816
+      ],
+      [
+       28.5,
+       45.8
+      ],
+      [
+       28.276,
+       45.5409
+      ],
+      [
+       28.054,
+       45.2813
+      ],
+      [
+       27.834,
+       45.0213
+      ],
+      [
+       27.616,
+       44.7608
+      ],
+      [
+       27.4,
+       44.5
+      ],
+      [
+       27.3298,
+       44.3092
+      ],
+      [
+       27.26,
+       44.1183
+      ],
+      [
+       27.3598,
+       43.8184
+      ],
+      [
+       27.4586,
+       43.5185
+      ],
+      [
+       27.5565,
+       43.2184
+      ],
+      [
+       27.4703,
+       42.979
+      ],
+      [
+       27.3848,
+       42.7395
+      ],
+      [
+       27.3,
+       42.5
+      ],
+      [
+       27.0994,
+       42.3002
+      ],
+      [
+       26.9,
+       42.1
+      ],
+      [
+       26.7578,
+       41.9524
+      ],
+      [
+       26.6163,
+       41.8046
+      ]
+     ]
+    },
+    "willows": {
+     "state": null
+    }
+   }
+  },
+  {
+   "id": "alaric-italy",
+   "title": "Alaric invades Italy",
+   "time": "c. 401–403",
+   "narrative": "Alaric, king of the Goths who held Moesia since Theodosius' day, had served in the Roman army and then left it, disappointed, after losing many men for little reward. Eastern and Western courts played him against each other, and in the spring of 402, probably desperate for provisions, he led his people into Italy. The Western general Stilicho fought him at Pollentia in the north-west that April, and the Goths returned across the Alps. The Western court moved to Ravenna, safe behind marsh and sea.",
+   "positions": {
+    "goths": {
+     "state": "hidden"
+    },
+    "valens": {
+     "state": "hidden"
+    },
+    "alaric": {
+     "at": [
+      7.925913,
+      44.735973
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "alaric",
+     "type": "march",
+     "path": [
+      [
+       26.5,
+       43.4
+      ],
+      [
+       21.9,
+       43.4
+      ],
+      [
+       18.5,
+       44.7
+      ],
+      [
+       15.8,
+       45.6
+      ],
+      [
+       13.36667,
+       45.76667
+      ],
+      [
+       10.98574,
+       45.4425
+      ],
+      [
+       9.18963,
+       45.46419
+      ],
+      [
+       7.925913,
+       44.735973
+      ]
+     ],
+     "label": "Italy, spring 402",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      7.596955,
+      44.969796
+     ],
+     "text": "Pollentia, April 402",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 401,
+    "end": {
+     "year": 403
+    }
+   },
+   "camera": {
+    "center": [
+     17.0,
+     44.2
+    ],
+    "zoom": 4.5
+   },
+   "entities": [
+    {
+     "name": "Alaric I",
+     "wikidata": "Q102371",
+     "role": "king of the Goths"
+    },
+    {
+     "name": "Battle of Pollentia",
+     "wikidata": "Q762717",
+     "role": "fought 402"
+    },
+    {
+     "name": "Goths",
+     "wikidata": "Q42193",
+     "role": "Alaric's following"
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "role": "Honorius' court",
+     "show": true
+    },
+    {
+     "name": "Honorius",
+     "wikidata": "Q159798",
+     "role": "Western emperor"
+    }
+   ],
+   "features": {
+    "pollentia": {
+     "active": true
+    },
+    "aquileia": {
+     "active": true
+    },
+    "milan": {
+     "active": true
+    },
+    "ravenna": {
+     "active": true
+    },
+    "alaric-402": {
+     "active": true,
+     "line": [
+      [
+       26.5,
+       43.4
+      ],
+      [
+       26.0402,
+       43.4083
+      ],
+      [
+       25.5802,
+       43.4148
+      ],
+      [
+       25.1202,
+       43.4194
+      ],
+      [
+       24.6601,
+       43.4221
+      ],
+      [
+       24.2,
+       43.4231
+      ],
+      [
+       23.7399,
+       43.4221
+      ],
+      [
+       23.2798,
+       43.4194
+      ],
+      [
+       22.8198,
+       43.4148
+      ],
+      [
+       22.3598,
+       43.4083
+      ],
+      [
+       21.9,
+       43.4
+      ],
+      [
+       21.4832,
+       43.568
+      ],
+      [
+       21.064,
+       43.7344
+      ],
+      [
+       20.6425,
+       43.8993
+      ],
+      [
+       20.2187,
+       44.0626
+      ],
+      [
+       19.7925,
+       44.2244
+      ],
+      [
+       19.364,
+       44.3845
+      ],
+      [
+       18.9332,
+       44.5431
+      ],
+      [
+       18.5,
+       44.7
+      ],
+      [
+       18.0559,
+       44.8544
+      ],
+      [
+       17.6095,
+       45.007
+      ],
+      [
+       17.1607,
+       45.158
+      ],
+      [
+       16.7095,
+       45.3071
+      ],
+      [
+       16.2559,
+       45.4544
+      ],
+      [
+       15.8,
+       45.6
+      ],
+      [
+       15.3145,
+       45.6375
+      ],
+      [
+       14.8284,
+       45.6729
+      ],
+      [
+       14.3417,
+       45.7062
+      ],
+      [
+       13.8545,
+       45.7375
+      ],
+      [
+       13.3667,
+       45.7667
+      ],
+      [
+       12.8883,
+       45.7058
+      ],
+      [
+       12.411,
+       45.6429
+      ],
+      [
+       11.9348,
+       45.5781
+      ],
+      [
+       11.4597,
+       45.5113
+      ],
+      [
+       10.9857,
+       45.4425
+      ],
+      [
+       10.5369,
+       45.4506
+      ],
+      [
+       10.0879,
+       45.4569
+      ],
+      [
+       9.6388,
+       45.4614
+      ],
+      [
+       9.1896,
+       45.4642
+      ],
+      [
+       8.8514,
+       45.2746
+      ],
+      [
+       8.5153,
+       45.0841
+      ],
+      [
+       8.1816,
+       44.8925
+      ],
+      [
+       7.85,
+       44.7
+      ]
+     ]
+    },
+    "goths-route": {
+     "active": false
+    },
+    "adrianople-site": {
+     "state": null
+    },
+    "huns-route": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "rhine",
+   "title": "Over the frozen Rhine",
+   "time": "31 December 406 – 409",
+   "narrative": "While the West fought Alaric, the Rhine frontier gave way. On the last day of 406, perhaps over the ice, Vandals of the Hasdingi and Silingi, Alans and Suebi crossed into Gaul in a coalition estimated at up to 200,000 people. Franks fought them first and the Hasdingi king Godigisel fell; the invaders then plundered Gaul from end to end, and on 13 October 409 crossed the Pyrenees. In Hispania the Hasdingi and part of the Suebi took Gallaecia in the north-west, the Silingi Baetica, and the Alans the middle and east.",
+   "positions": {
+    "alaric": {
+     "state": "hidden"
+    },
+    "vandals": {
+     "at": [
+      -5.836876,
+      37.478562
+     ]
+    },
+    "suebi": {
+     "at": [
+      -8.284124,
+      41.623056
+     ]
+    },
+    "alans": {
+     "at": [
+      -6.275048,
+      38.863511
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vandals",
+     "type": "migrate",
+     "path": [
+      [
+       18.5,
+       47.0
+      ],
+      [
+       14.0,
+       48.3
+      ],
+      [
+       11.0,
+       48.6
+      ],
+      [
+       9.5,
+       49.4
+      ],
+      [
+       8.27363,
+       49.99952
+      ],
+      [
+       6.5,
+       49.7
+      ],
+      [
+       4.0,
+       49.0
+      ],
+      [
+       2.5,
+       47.6
+      ],
+      [
+       1.0,
+       46.3
+      ],
+      [
+       -0.6,
+       45.0
+      ],
+      [
+       -1.75,
+       43.3
+      ],
+      [
+       -3.7,
+       42.35
+      ],
+      [
+       -4.0,
+       40.3
+      ],
+      [
+       -4.3,
+       38.8
+      ],
+      [
+       -5.836876,
+       37.478562
+      ]
+     ],
+     "label": "Rhine, Gaul, Pyrenees, Baetica",
+     "conjectural": true
+    },
+    {
+     "unit": "suebi",
+     "type": "migrate",
+     "path": [
+      [
+       8.329593,
+       49.97254
+      ],
+      [
+       6.5,
+       49.7
+      ],
+      [
+       4.0,
+       49.0
+      ],
+      [
+       2.5,
+       47.6
+      ],
+      [
+       1.0,
+       46.3
+      ],
+      [
+       -0.6,
+       45.0
+      ],
+      [
+       -1.75,
+       43.3
+      ],
+      [
+       -4.0,
+       42.6
+      ],
+      [
+       -6.0,
+       42.3
+      ],
+      [
+       -7.8,
+       42.1
+      ],
+      [
+       -8.284124,
+       41.623056
+      ]
+     ],
+     "label": "to Gallaecia",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      8.903216,
+      49.729724
+     ],
+     "text": "Franks beaten; ~20,000 Vandals fall, Godigisel with them",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 406,
+    "month": 12,
+    "day": 31,
+    "end": {
+     "year": 409,
+     "month": 10,
+     "day": 13
+    }
+   },
+   "camera": {
+    "center": [
+     6.0,
+     45.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Crossing of the Rhine",
+     "wikidata": "Q684915",
+     "role": "31 December 406 (or 405)"
+    },
+    {
+     "name": "Vandals",
+     "wikidata": "Q42211",
+     "role": "Hasdingi and Silingi"
+    },
+    {
+     "name": "Alans",
+     "wikidata": "Q178054",
+     "role": "settled in Lusitania and the south-east"
+    },
+    {
+     "name": "Suebi",
+     "wikidata": "Q155085",
+     "role": "took Gallaecia"
+    },
+    {
+     "name": "Godigisel",
+     "wikidata": "Q313064",
+     "role": "Hasdingi king, died at the Rhine"
+    },
+    {
+     "name": "Gunderic",
+     "wikidata": "Q52995",
+     "role": "Godigisel's son and successor"
+    },
+    {
+     "name": "Hasdingi",
+     "wikidata": "Q499830",
+     "role": "Vandal tribe"
+    },
+    {
+     "name": "Silingi",
+     "wikidata": "Q509437",
+     "role": "Vandal tribe"
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "role": "Rhine frontier collapsed",
+     "show": true
+    }
+   ],
+   "features": {
+    "rhine-crossing": {
+     "active": true
+    },
+    "vandal-route": {
+     "active": true,
+     "line": [
+      [
+       18.5,
+       47.0
+      ],
+      [
+       18.0601,
+       47.1378
+      ],
+      [
+       17.618,
+       47.2739
+      ],
+      [
+       17.1736,
+       47.4084
+      ],
+      [
+       16.7269,
+       47.541
+      ],
+      [
+       16.278,
+       47.672
+      ],
+      [
+       15.8269,
+       47.8012
+      ],
+      [
+       15.3735,
+       47.9286
+      ],
+      [
+       14.9179,
+       48.0542
+      ],
+      [
+       14.46,
+       48.178
+      ],
+      [
+       14.0,
+       48.3
+      ],
+      [
+       13.5025,
+       48.3554
+      ],
+      [
+       13.004,
+       48.4087
+      ],
+      [
+       12.5044,
+       48.4597
+      ],
+      [
+       12.0039,
+       48.5087
+      ],
+      [
+       11.5024,
+       48.5554
+      ],
+      [
+       11.0,
+       48.6
+      ],
+      [
+       10.6295,
+       48.8018
+      ],
+      [
+       10.256,
+       49.0024
+      ],
+      [
+       9.8795,
+       49.2018
+      ],
+      [
+       9.5,
+       49.4
+      ],
+      [
+       9.0946,
+       49.6013
+      ],
+      [
+       8.6858,
+       49.8011
+      ],
+      [
+       8.2736,
+       49.9995
+      ],
+      [
+       7.8282,
+       49.9272
+      ],
+      [
+       7.3841,
+       49.8531
+      ],
+      [
+       6.9413,
+       49.7774
+      ],
+      [
+       6.5,
+       49.7
+      ],
+      [
+       5.9943,
+       49.5643
+      ],
+      [
+       5.4915,
+       49.4265
+      ],
+      [
+       4.9915,
+       49.2865
+      ],
+      [
+       4.4943,
+       49.1443
+      ],
+      [
+       4.0,
+       49.0
+      ],
+      [
+       3.6934,
+       48.7216
+      ],
+      [
+       3.3901,
+       48.4423
+      ],
+      [
+       3.0902,
+       48.1623
+      ],
+      [
+       2.7935,
+       47.8815
+      ],
+      [
+       2.5,
+       47.6
+      ],
+      [
+       2.1941,
+       47.3416
+      ],
+      [
+       1.8912,
+       47.0824
+      ],
+      [
+       1.5913,
+       46.8223
+      ],
+      [
+       1.2942,
+       46.5616
+      ],
+      [
+       1.0,
+       46.3
+      ],
+      [
+       0.674,
+       46.0418
+      ],
+      [
+       0.3511,
+       45.7827
+      ],
+      [
+       0.0311,
+       45.5227
+      ],
+      [
+       -0.2859,
+       45.2618
+      ],
+      [
+       -0.6,
+       45.0
+      ],
+      [
+       -0.7963,
+       44.7175
+      ],
+      [
+       -0.9907,
+       44.4346
+      ],
+      [
+       -1.1833,
+       44.1514
+      ],
+      [
+       -1.374,
+       43.8679
+      ],
+      [
+       -1.5629,
+       43.5841
+      ],
+      [
+       -1.75,
+       43.3
+      ],
+      [
+       -2.1448,
+       43.1127
+      ],
+      [
+       -2.5372,
+       42.924
+      ],
+      [
+       -2.9272,
+       42.734
+      ],
+      [
+       -3.3148,
+       42.5426
+      ],
+      [
+       -3.7,
+       42.35
+      ],
+      [
+       -3.7513,
+       42.0084
+      ],
+      [
+       -3.8021,
+       41.6668
+      ],
+      [
+       -3.8524,
+       41.3251
+      ],
+      [
+       -3.9021,
+       40.9834
+      ],
+      [
+       -3.9513,
+       40.6417
+      ],
+      [
+       -4.0,
+       40.3
+      ],
+      [
+       -4.061,
+       40.0001
+      ],
+      [
+       -4.1216,
+       39.7001
+      ],
+      [
+       -4.1816,
+       39.4001
+      ],
+      [
+       -4.241,
+       39.1001
+      ],
+      [
+       -4.3,
+       38.8
+      ],
+      [
+       -4.5871,
+       38.5665
+      ],
+      [
+       -4.8724,
+       38.3323
+      ],
+      [
+       -5.1559,
+       38.0974
+      ],
+      [
+       -5.4375,
+       37.8618
+      ],
+      [
+       -5.7173,
+       37.6255
+      ],
+      [
+       -5.9953,
+       37.3886
+      ]
+     ]
+    },
+    "suebi-route": {
+     "active": true,
+     "line": [
+      [
+       -1.75,
+       43.3
+      ],
+      [
+       -2.2041,
+       43.1635
+      ],
+      [
+       -2.6561,
+       43.0253
+      ],
+      [
+       -3.1061,
+       42.8853
+      ],
+      [
+       -3.5541,
+       42.7435
+      ],
+      [
+       -4.0,
+       42.6
+      ],
+      [
+       -4.4015,
+       42.5428
+      ],
+      [
+       -4.8023,
+       42.4842
+      ],
+      [
+       -5.2023,
+       42.4242
+      ],
+      [
+       -5.6015,
+       42.3628
+      ],
+      [
+       -6.0,
+       42.3
+      ],
+      [
+       -6.4511,
+       42.2526
+      ],
+      [
+       -6.9014,
+       42.2035
+      ],
+      [
+       -7.3511,
+       42.1526
+      ],
+      [
+       -7.8,
+       42.1
+      ],
+      [
+       -8.0106,
+       41.9174
+      ],
+      [
+       -8.2201,
+       41.7345
+      ],
+      [
+       -8.4283,
+       41.5511
+      ]
+     ]
+    },
+    "vandals-spain-409": {
+     "active": true
+    },
+    "suebi-gallaecia": {
+     "active": true
+    },
+    "seville": {
+     "active": true
+    },
+    "braga": {
+     "active": true
+    },
+    "merida": {
+     "active": true
+    },
+    "alaric-402": {
+     "active": false
+    },
+    "pollentia": {
+     "state": null
+    }
+   }
+  },
+  {
+   "id": "sack-of-rome",
+   "title": "Three days in Rome",
+   "time": "407 – 27 August 410",
+   "narrative": "In 407 Alaric stood in Noricum and bought off a new invasion with 4,000 pounds of Roman gold, a bargain that ruined Stilicho at court. When the Gothic commander Sarus attacked his camp in 408 Alaric took it for Ravenna's bad faith and marched on Rome for the third time. On 24 August 410 his Goths entered the city and plundered it for three days; the emperor Honorius was safe in Ravenna. Alaric spared those who took shelter in churches. He was probably after food and pay rather than loot, but the shock rang through the Empire.",
+   "positions": {
+    "vandals": {
+     "state": "hidden"
+    },
+    "suebi": {
+     "state": "hidden"
+    },
+    "alans": {
+     "state": "hidden"
+    },
+    "alaric": {
+     "at": [
+      12.422523,
+      41.938286
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "alaric",
+     "type": "march",
+     "path": [
+      [
+       14.5,
+       47.0
+      ],
+      [
+       13.36667,
+       45.76667
+      ],
+      [
+       11.9,
+       45.4
+      ],
+      [
+       11.62,
+       44.84
+      ],
+      [
+       12.20167,
+       44.41611
+      ],
+      [
+       12.56833,
+       44.05944
+      ],
+      [
+       12.74,
+       42.74
+      ],
+      [
+       12.422523,
+       41.938286
+      ]
+     ],
+     "label": "408–410, third march on Rome",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      13.026589,
+      42.055198
+     ],
+     "text": "24–27 August 410: three days of plunder",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 407,
+    "end": {
+     "year": 410,
+     "month": 8,
+     "day": 27
+    }
+   },
+   "camera": {
+    "center": [
+     13.5,
+     44.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Sack of Rome (410)",
+     "wikidata": "Q1463845",
+     "role": "24–27 August 410"
+    },
+    {
+     "name": "Alaric I",
+     "wikidata": "Q102371",
+     "role": "king of the Visigoths"
+    },
+    {
+     "name": "Honorius",
+     "wikidata": "Q159798",
+     "role": "in Ravenna"
+    },
+    {
+     "name": "Visigoths",
+     "wikidata": "Q23693",
+     "role": "Alaric's people"
+    },
+    {
+     "name": "Rome",
+     "wikidata": "Q220",
+     "role": "sacked"
+    },
+    {
+     "name": "Ravenna",
+     "wikidata": "Q13364",
+     "role": "imperial court"
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "role": "Italy",
+     "show": true
+    }
+   ],
+   "features": {
+    "rome": {
+     "active": true,
+     "state": "captured",
+     "by": "visigoths",
+     "label": "Rome (sacked, August 410)"
+    },
+    "alaric-410": {
+     "active": true,
+     "line": [
+      [
+       14.5,
+       47.0
+      ],
+      [
+       14.2692,
+       46.7542
+      ],
+      [
+       14.0405,
+       46.508
+      ],
+      [
+       13.8139,
+       46.2613
+      ],
+      [
+       13.5893,
+       46.0142
+      ],
+      [
+       13.3667,
+       45.7667
+      ],
+      [
+       12.9982,
+       45.6768
+      ],
+      [
+       12.6309,
+       45.5857
+      ],
+      [
+       12.2649,
+       45.4934
+      ],
+      [
+       11.9,
+       45.4
+      ],
+      [
+       11.7593,
+       45.1201
+      ],
+      [
+       11.62,
+       44.84
+      ],
+      [
+       11.9119,
+       44.6284
+      ],
+      [
+       12.2017,
+       44.4161
+      ],
+      [
+       12.3856,
+       44.2379
+      ],
+      [
+       12.5683,
+       44.0594
+      ],
+      [
+       12.612,
+       43.7296
+      ],
+      [
+       12.6551,
+       43.3998
+      ],
+      [
+       12.6978,
+       43.0699
+      ],
+      [
+       12.74,
+       42.74
+      ],
+      [
+       12.6535,
+       42.4578
+      ],
+      [
+       12.5679,
+       42.1756
+      ],
+      [
+       12.4829,
+       41.8933
+      ]
+     ]
+    },
+    "rhine-crossing": {
+     "state": null
+    },
+    "moesia-382": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "visigoths-aquitaine",
+   "title": "From Consentia to the Garonne",
+   "time": "410–418",
+   "narrative": "Three days after the sack Alaric marched south to cross to Sicily, but a storm wrecked his ships. He died of fever in early 411 at Consentia and, the story goes, was buried in the bed of the Busento. His brother-in-law Athaulf led the Visigoths out of Italy into Gaul, took Narbonne and Toulouse in 413 and married the emperor's sister Galla Placidia. Rome then used the Visigoths against the Vandals, Alans and Suebi: in 418 Wallia was given land in the Garonne valley and the Goths settled around Toulouse, a kingdom in all but name.",
+   "positions": {
+    "vandals": {
+     "state": "ready"
+    },
+    "alaric": {
+     "at": [
+      1.369723,
+      43.559494
+     ]
+    },
+    "alans": {
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "alaric",
+     "type": "march",
+     "path": [
+      [
+       12.422523,
+       41.938286
+      ],
+      [
+       14.0,
+       41.2
+      ],
+      [
+       15.3,
+       40.0
+      ],
+      [
+       16.25019,
+       39.30999
+      ],
+      [
+       15.3,
+       40.0
+      ],
+      [
+       14.0,
+       41.2
+      ],
+      [
+       12.48293,
+       41.89332
+      ],
+      [
+       11.4,
+       43.3
+      ],
+      [
+       10.4,
+       43.71667
+      ],
+      [
+       8.93386,
+       44.40726
+      ],
+      [
+       7.5,
+       43.85
+      ],
+      [
+       5.5,
+       43.5
+      ],
+      [
+       4.4,
+       43.6
+      ],
+      [
+       3.00419,
+       43.18378
+      ],
+      [
+       1.369723,
+       43.559494
+      ]
+     ],
+     "label": "out of Italy to Narbonne and Toulouse; 418 the Garonne",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      15.552799,
+      39.669718
+     ],
+     "text": "Alaric dies of fever, early 411",
+     "kind": "death"
+    },
+    {
+     "at": [
+      -5.316211,
+      38.018154
+     ],
+     "text": "417–418: Visigoths crush the Silingi and the Alans",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 410,
+    "month": 8,
+    "day": 28,
+    "end": {
+     "year": 418
+    }
+   },
+   "camera": {
+    "center": [
+     5.0,
+     40.8
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Visigoths",
+     "wikidata": "Q23693",
+     "role": "Alaric's people",
+     "show": true
+    },
+    {
+     "name": "Alaric I",
+     "wikidata": "Q102371",
+     "role": "died at Consentia, 411"
+    },
+    {
+     "name": "Ataulf",
+     "wikidata": "Q159716",
+     "role": "took Narbonne and Toulouse, 413"
+    },
+    {
+     "name": "Visigothic Kingdom",
+     "wikidata": "Q126936",
+     "role": "Kingdom of Toulouse",
+     "show": true
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "role": "federate employers",
+     "show": true
+    }
+   ],
+   "features": {
+    "consentia": {
+     "active": true
+    },
+    "visigoth-route": {
+     "active": true,
+     "line": [
+      [
+       12.4829,
+       41.8933
+      ],
+      [
+       12.8653,
+       41.7219
+      ],
+      [
+       13.2455,
+       41.5492
+      ],
+      [
+       13.6238,
+       41.3752
+      ],
+      [
+       14.0,
+       41.2
+      ],
+      [
+       14.2638,
+       40.9612
+      ],
+      [
+       14.5256,
+       40.7218
+      ],
+      [
+       14.7856,
+       40.4817
+      ],
+      [
+       15.0437,
+       40.2412
+      ],
+      [
+       15.3,
+       40.0
+      ],
+      [
+       15.6188,
+       39.7709
+      ],
+      [
+       15.9356,
+       39.5409
+      ],
+      [
+       16.2502,
+       39.31
+      ],
+      [
+       15.9356,
+       39.5409
+      ],
+      [
+       15.6188,
+       39.7709
+      ],
+      [
+       15.3,
+       40.0
+      ],
+      [
+       15.0437,
+       40.2412
+      ],
+      [
+       14.7856,
+       40.4817
+      ],
+      [
+       14.5256,
+       40.7218
+      ],
+      [
+       14.2638,
+       40.9612
+      ],
+      [
+       14.0,
+       41.2
+      ],
+      [
+       13.6238,
+       41.3752
+      ],
+      [
+       13.2455,
+       41.5492
+      ],
+      [
+       12.8653,
+       41.7219
+      ],
+      [
+       12.4829,
+       41.8933
+      ],
+      [
+       12.2702,
+       42.1755
+      ],
+      [
+       12.0556,
+       42.4572
+      ],
+      [
+       11.8391,
+       42.7386
+      ],
+      [
+       11.6205,
+       43.0195
+      ],
+      [
+       11.4,
+       43.3
+      ],
+      [
+       11.0682,
+       43.4399
+      ],
+      [
+       10.7349,
+       43.5787
+      ],
+      [
+       10.4,
+       43.7167
+      ],
+      [
+       10.0367,
+       43.8911
+      ],
+      [
+       9.6712,
+       44.0643
+      ],
+      [
+       9.3036,
+       44.2364
+      ],
+      [
+       8.9339,
+       44.4073
+      ],
+      [
+       8.5729,
+       44.2696
+      ],
+      [
+       8.2135,
+       44.1309
+      ],
+      [
+       7.8559,
+       43.991
+      ],
+      [
+       7.5,
+       43.85
+      ],
+      [
+       7.0981,
+       43.7828
+      ],
+      [
+       6.6972,
+       43.7142
+      ],
+      [
+       6.2972,
+       43.6442
+      ],
+      [
+       5.8981,
+       43.5728
+      ],
+      [
+       5.5,
+       43.5
+      ],
+      [
+       5.1337,
+       43.5345
+      ],
+      [
+       4.7671,
+       43.5678
+      ],
+      [
+       4.4,
+       43.6
+      ],
+      [
+       4.0493,
+       43.4975
+      ],
+      [
+       3.6997,
+       43.394
+      ],
+      [
+       3.3513,
+       43.2894
+      ],
+      [
+       3.0042,
+       43.1838
+      ],
+      [
+       2.6162,
+       43.2909
+      ],
+      [
+       2.2269,
+       43.3968
+      ],
+      [
+       1.8363,
+       43.5013
+      ],
+      [
+       1.4442,
+       43.6045
+      ]
+     ]
+    },
+    "visigoth-hispania": {
+     "active": true,
+     "line": [
+      [
+       3.0042,
+       43.1838
+      ],
+      [
+       2.9355,
+       42.8892
+      ],
+      [
+       2.8674,
+       42.5946
+      ],
+      [
+       2.8,
+       42.3
+      ],
+      [
+       2.5904,
+       41.9946
+      ],
+      [
+       2.3827,
+       41.6888
+      ],
+      [
+       2.1771,
+       41.3826
+      ],
+      [
+       1.869,
+       41.2947
+      ],
+      [
+       1.5617,
+       41.206
+      ],
+      [
+       1.2552,
+       41.1165
+      ],
+      [
+       0.831,
+       41.2263
+      ],
+      [
+       0.4053,
+       41.3346
+      ],
+      [
+       -0.0217,
+       41.4413
+      ],
+      [
+       -0.4502,
+       41.5465
+      ],
+      [
+       -0.88,
+       41.65
+      ],
+      [
+       -1.2378,
+       41.4549
+      ],
+      [
+       -1.5935,
+       41.2588
+      ],
+      [
+       -1.947,
+       41.0615
+      ],
+      [
+       -2.2984,
+       40.8632
+      ],
+      [
+       -2.6477,
+       40.6638
+      ],
+      [
+       -2.995,
+       40.4633
+      ],
+      [
+       -3.3401,
+       40.2619
+      ],
+      [
+       -3.6832,
+       40.0594
+      ],
+      [
+       -4.0243,
+       39.8559
+      ],
+      [
+       -4.4153,
+       39.7027
+      ],
+      [
+       -4.8046,
+       39.5482
+      ],
+      [
+       -5.1921,
+       39.3924
+      ],
+      [
+       -5.5779,
+       39.2354
+      ],
+      [
+       -5.962,
+       39.0771
+      ],
+      [
+       -6.3444,
+       38.9175
+      ],
+      [
+       -6.2734,
+       38.6118
+      ],
+      [
+       -6.203,
+       38.3061
+      ],
+      [
+       -6.1332,
+       38.0003
+      ],
+      [
+       -6.064,
+       37.6945
+      ],
+      [
+       -5.9953,
+       37.3886
+      ]
+     ]
+    },
+    "aquitaine-418": {
+     "active": true
+    },
+    "toulouse": {
+     "active": true
+    },
+    "narbonne": {
+     "active": true
+    },
+    "alaric-410": {
+     "active": false
+    },
+    "rome": {
+     "state": null
+    },
+    "vandal-route": {
+     "active": false
+    },
+    "suebi-route": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "vandals-africa",
+   "title": "The Vandals reach Africa",
+   "time": "429 – 19 October 439",
+   "narrative": "In 429, under their new king Gaiseric, the Vandals and the Alans left Hispania for the Maghreb, some 80,000 people by Procopius' reckoning with an army of perhaps 15,000 to 20,000. They advanced eastward along the coast, beat the Roman general Bonifacius, and besieged Hippo Regius, where Saint Augustine died in August 430. A treaty of 435 gave them Mauretania and western Numidia. In 439 Gaiseric broke it, and on 19 October the Vandals entered Carthage unopposed while its people were at the races.",
+   "positions": {
+    "alaric": {
+     "state": "hidden"
+    },
+    "alans": {
+     "state": "hidden"
+    },
+    "vandals": {
+     "at": [
+      10.241076,
+      36.872796
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vandals",
+     "type": "migrate",
+     "path": [
+      [
+       -5.836876,
+       37.478562
+      ],
+      [
+       -5.60502,
+       36.01291
+      ],
+      [
+       -5.45,
+       35.93
+      ],
+      [
+       -4.0,
+       35.2
+      ],
+      [
+       -2.2,
+       35.1
+      ],
+      [
+       -0.6503,
+       35.70444
+      ],
+      [
+       3.05884,
+       36.77293
+      ],
+      [
+       5.06437,
+       36.75118
+      ],
+      [
+       7.75,
+       36.8825
+      ],
+      [
+       8.9,
+       36.75
+      ],
+      [
+       9.8,
+       36.7
+      ],
+      [
+       10.241076,
+       36.872796
+      ]
+     ],
+     "label": "429 to Africa; Hippo 430; Carthage 439",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      7.412699,
+      36.612704
+     ],
+     "text": "Augustine dies in the siege, 28 August 430",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 429,
+    "end": {
+     "year": 439,
+     "month": 10,
+     "day": 19
+    }
+   },
+   "camera": {
+    "center": [
+     2.5,
+     36.8
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Gaiseric",
+     "wikidata": "Q152127",
+     "role": "king of the Vandals and Alans"
+    },
+    {
+     "name": "Vandal Kingdom",
+     "wikidata": "Q10416611",
+     "role": "435–534",
+     "show": true
+    },
+    {
+     "name": "Hippo Regius",
+     "wikidata": "Q858024",
+     "role": "besieged 430–431; first capital"
+    },
+    {
+     "name": "Carthage",
+     "wikidata": "Q6343",
+     "role": "taken 19 October 439"
+    },
+    {
+     "name": "Vandals",
+     "wikidata": "Q42211",
+     "role": "crossed in 429"
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "role": "lost Africa",
+     "show": true
+    }
+   ],
+   "features": {
+    "vandal-africa": {
+     "active": true,
+     "line": [
+      [
+       -5.9953,
+       37.3886
+      ],
+      [
+       -5.8964,
+       37.0448
+      ],
+      [
+       -5.7984,
+       36.7009
+      ],
+      [
+       -5.7013,
+       36.357
+      ],
+      [
+       -5.605,
+       36.0129
+      ],
+      [
+       -5.45,
+       35.93
+      ],
+      [
+       -5.085,
+       35.7491
+      ],
+      [
+       -4.7217,
+       35.5672
+      ],
+      [
+       -4.36,
+       35.3841
+      ],
+      [
+       -4.0,
+       35.2
+      ],
+      [
+       -3.6397,
+       35.1821
+      ],
+      [
+       -3.2795,
+       35.1632
+      ],
+      [
+       -2.9195,
+       35.1432
+      ],
+      [
+       -2.5596,
+       35.1221
+      ],
+      [
+       -2.2,
+       35.1
+      ],
+      [
+       -1.8148,
+       35.253
+      ],
+      [
+       -1.4281,
+       35.4047
+      ],
+      [
+       -1.0399,
+       35.5552
+      ],
+      [
+       -0.6503,
+       35.7044
+      ],
+      [
+       -0.2432,
+       35.8288
+      ],
+      [
+       0.1652,
+       35.9517
+      ],
+      [
+       0.5748,
+       36.0733
+      ],
+      [
+       0.9857,
+       36.1934
+      ],
+      [
+       1.3978,
+       36.3122
+      ],
+      [
+       1.8112,
+       36.4295
+      ],
+      [
+       2.2259,
+       36.5454
+      ],
+      [
+       2.6417,
+       36.6599
+      ],
+      [
+       3.0588,
+       36.7729
+      ],
+      [
+       3.46,
+       36.7713
+      ],
+      [
+       3.8612,
+       36.7683
+      ],
+      [
+       4.2623,
+       36.7639
+      ],
+      [
+       4.6634,
+       36.7582
+      ],
+      [
+       5.0644,
+       36.7512
+      ],
+      [
+       5.5113,
+       36.7773
+      ],
+      [
+       5.9585,
+       36.8017
+      ],
+      [
+       6.406,
+       36.8244
+      ],
+      [
+       6.8538,
+       36.8454
+      ],
+      [
+       7.3018,
+       36.8648
+      ],
+      [
+       7.75,
+       36.8825
+      ],
+      [
+       8.1338,
+       36.8396
+      ],
+      [
+       8.5171,
+       36.7954
+      ],
+      [
+       8.9,
+       36.75
+      ],
+      [
+       9.2001,
+       36.7341
+      ],
+      [
+       9.5001,
+       36.7174
+      ],
+      [
+       9.8,
+       36.7
+      ],
+      [
+       10.0652,
+       36.7777
+      ],
+      [
+       10.331,
+       36.8548
+      ]
+     ]
+    },
+    "hippo": {
+     "active": true
+    },
+    "carthage": {
+     "active": true
+    },
+    "vandals-spain-409": {
+     "active": false
+    },
+    "visigoth-route": {
+     "active": false
+    },
+    "visigoth-hispania": {
+     "active": false
+    },
+    "consentia": {
+     "active": false
+    },
+    "vandals-africa-435": {
+     "active": true,
+     "area": [
+      [
+       [
+        2.9744,
+        37.0273
+       ],
+       [
+        2.9939,
+        37.0377
+       ],
+       [
+        5.0725,
+        37.0209
+       ],
+       [
+        5.0845,
+        37.0167
+       ],
+       [
+        7.7341,
+        37.152
+       ],
+       [
+        7.9777,
+        37.0818
+       ],
+       [
+        8.0776,
+        36.947
+       ],
+       [
+        8.0384,
+        36.743
+       ],
+       [
+        7.831,
+        36.6206
+       ],
+       [
+        5.0895,
+        36.4822
+       ],
+       [
+        5.0754,
+        36.4859
+       ],
+       [
+        3.1305,
+        36.507
+       ],
+       [
+        -0.533,
+        35.4521
+       ],
+       [
+        -0.7864,
+        35.4584
+       ],
+       [
+        -0.9606,
+        35.6085
+       ],
+       [
+        -0.9536,
+        35.8149
+       ],
+       [
+        -0.7684,
+        35.9567
+       ],
+       [
+        2.9513,
+        37.0286
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "burgundians-saxons",
+   "title": "Burgundians and Saxons",
+   "time": "443 – c. 450",
+   "narrative": "In the north-west two more peoples took ground. The Burgundians, who had crossed the Rhine before 409 and become Roman federates, were mauled by Romans and Huns in 436; in 443 the survivors were given Sapaudia, around Geneva and Neuchâtel, to share with its people. Across the North Sea, Roman Britain lacked a government and the Saxon soldiers it had long hired were joined by larger bands. Bede, writing three centuries later, tells of Hengist and Horsa and of Angles, Saxons and Jutes arriving from about 450.",
+   "positions": {
+    "vandals": {
+     "state": "hidden"
+    },
+    "burgundians": {
+     "at": [
+      6.081632,
+      46.273706
+     ]
+    },
+    "anglosaxons": {
+     "at": [
+      1.256708,
+      51.45
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "burgundians",
+     "type": "migrate",
+     "path": [
+      [
+       8.1,
+       49.6
+      ],
+      [
+       7.6,
+       48.6
+      ],
+      [
+       7.1,
+       47.5
+      ],
+      [
+       6.9,
+       46.7
+      ],
+      [
+       6.081632,
+       46.273706
+      ]
+     ],
+     "label": "to Sapaudia, 443",
+     "conjectural": true
+    },
+    {
+     "unit": "anglosaxons",
+     "type": "sail",
+     "path": [
+      [
+       8.7,
+       54.0
+      ],
+      [
+       6.5,
+       54.3
+      ],
+      [
+       4.0,
+       53.6
+      ],
+      [
+       2.4,
+       52.5
+      ],
+      [
+       1.7,
+       51.7
+      ],
+      [
+       1.256708,
+       51.45
+      ]
+     ],
+     "label": "Angles, Saxons and Jutes",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 443,
+    "end": {
+     "year": 450
+    }
+   },
+   "camera": {
+    "center": [
+     4.5,
+     51.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Kingdom of the Burgundians",
+     "wikidata": "Q13590051",
+     "role": "Sapaudia from 443",
+     "show": true
+    },
+    {
+     "name": "Anglo-Saxon settlement of Britain",
+     "wikidata": "Q3435247",
+     "role": "from the mid fifth century"
+    },
+    {
+     "name": "Gundobad",
+     "wikidata": "Q364245",
+     "role": "later Burgundian king"
+    }
+   ],
+   "features": {
+    "geneva": {
+     "active": true
+    },
+    "burgundian-route": {
+     "active": true,
+     "line": [
+      [
+       8.1,
+       49.6
+      ],
+      [
+       7.9311,
+       49.2669
+      ],
+      [
+       7.7644,
+       48.9336
+      ],
+      [
+       7.6,
+       48.6
+      ],
+      [
+       7.473,
+       48.3252
+      ],
+      [
+       7.3473,
+       48.0503
+      ],
+      [
+       7.223,
+       47.7752
+      ],
+      [
+       7.1,
+       47.5
+      ],
+      [
+       7.0327,
+       47.2334
+      ],
+      [
+       6.966,
+       46.9667
+      ],
+      [
+       6.9,
+       46.7
+      ],
+      [
+       6.6473,
+       46.5345
+      ],
+      [
+       6.3962,
+       46.3684
+      ],
+      [
+       6.1466,
+       46.2018
+      ]
+     ]
+    },
+    "sapaudia-443": {
+     "active": true
+    },
+    "saxon-route": {
+     "active": true,
+     "line": [
+      [
+       8.7,
+       54.0
+      ],
+      [
+       7.604,
+       54.155
+      ],
+      [
+       6.5,
+       54.3
+      ],
+      [
+       5.2395,
+       53.9565
+      ],
+      [
+       4.0,
+       53.6
+      ],
+      [
+       3.1898,
+       53.0527
+      ],
+      [
+       2.4,
+       52.5
+      ],
+      [
+       2.0469,
+       52.1005
+      ],
+      [
+       1.7,
+       51.7
+      ],
+      [
+       1.3,
+       51.45
+      ]
+     ]
+    },
+    "anglo-saxon-lands": {
+     "active": true
+    },
+    "vandals-africa-435": {
+     "area": [
+      [
+       [
+        2.9939,
+        37.0377
+       ],
+       [
+        5.0725,
+        37.0209
+       ],
+       [
+        5.0845,
+        37.0167
+       ],
+       [
+        7.7341,
+        37.152
+       ],
+       [
+        7.7422,
+        37.1497
+       ],
+       [
+        7.75,
+        37.1523
+       ],
+       [
+        10.3401,
+        37.1245
+       ],
+       [
+        10.5275,
+        37.0742
+       ],
+       [
+        10.6641,
+        36.8972
+       ],
+       [
+        10.6026,
+        36.6953
+       ],
+       [
+        10.4451,
+        36.601
+       ],
+       [
+        9.9156,
+        36.4467
+       ],
+       [
+        8.8784,
+        36.4808
+       ],
+       [
+        7.7102,
+        36.6145
+       ],
+       [
+        5.0895,
+        36.4822
+       ],
+       [
+        5.0754,
+        36.4859
+       ],
+       [
+        3.1305,
+        36.507
+       ],
+       [
+        -0.533,
+        35.4521
+       ],
+       [
+        -0.7864,
+        35.4584
+       ],
+       [
+        -0.9606,
+        35.6085
+       ],
+       [
+        -0.9536,
+        35.8149
+       ],
+       [
+        -0.7684,
+        35.9567
+       ],
+       [
+        2.9513,
+        37.0286
+       ],
+       [
+        2.9744,
+        37.0273
+       ]
+      ]
+     ]
+    },
+    "vandal-africa": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "catalaunian",
+   "title": "Attila in Gaul",
+   "time": "April – 20 June 451",
+   "narrative": "Attila's Hunnic empire had become the strongest power north of the Danube. In 450 he claimed Honoria, the emperor's sister, and half the West as her dowry, and in 451 he led Gepids, Ostrogoths, Rugians, Alans and other subjects into Gaul, taking Metz on 7 April and threatening Strasbourg, Reims, Troyes and Orléans. Aetius gathered Franks, Burgundians and Celts, and persuaded the Visigoth king Theodoric to join him. They reached Orléans first, then caught the Huns near Catalaunum. Theodoric fell in the fighting; the Romans and Visigoths held the field and Attila turned back.",
+   "positions": {
+    "anglosaxons": {
+     "state": "hidden"
+    },
+    "huns": {
+     "at": [
+      3.849357,
+      48.359289
+     ],
+     "state": "engaged"
+    },
+    "aetius": {
+     "at": [
+      4.065683,
+      48.260364
+     ],
+     "state": "engaged"
+    },
+    "visigoths": {
+     "at": [
+      4.092723,
+      48.359289
+     ],
+     "state": "engaged"
+    },
+    "burgundians": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "march",
+     "path": [
+      [
+       19.5,
+       47.2
+      ],
+      [
+       16.4,
+       48.2
+      ],
+      [
+       13.0,
+       48.5
+      ],
+      [
+       10.0,
+       48.6
+      ],
+      [
+       8.4,
+       48.9
+      ],
+      [
+       7.75071,
+       48.58461
+      ],
+      [
+       6.17636,
+       49.1197
+      ],
+      [
+       4.03193,
+       49.25779
+      ],
+      [
+       2.9,
+       48.4
+      ],
+      [
+       1.90861,
+       47.90273
+      ],
+      [
+       2.9,
+       48.2
+      ],
+      [
+       3.5,
+       48.3
+      ],
+      [
+       3.849357,
+       48.359289
+      ]
+     ],
+     "label": "Metz 7 April; Orléans; the Plains",
+     "conjectural": true
+    },
+    {
+     "unit": "aetius",
+     "type": "march",
+     "path": [
+      [
+       1.774461,
+       47.848771
+      ],
+      [
+       2.9,
+       48.0
+      ],
+      [
+       4.065683,
+       48.260364
+      ]
+     ],
+     "label": "Aetius and his allies",
+     "conjectural": true
+    },
+    {
+     "unit": "visigoths",
+     "type": "march",
+     "path": [
+      [
+       1.44424,
+       43.640433
+      ],
+      [
+       1.4,
+       45.0
+      ],
+      [
+       1.7,
+       46.5
+      ],
+      [
+       1.90861,
+       47.90273
+      ],
+      [
+       4.092723,
+       48.359289
+      ]
+     ],
+     "label": "Theodoric I killed",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      6.725999,
+      49.299564
+     ],
+     "text": "Metz taken 7 April 451",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 451,
+    "month": 4,
+    "end": {
+     "year": 451,
+     "month": 6,
+     "day": 20
+    }
+   },
+   "camera": {
+    "center": [
+     10.5,
+     47.6
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Battle of the Catalaunian Plains",
+     "wikidata": "Q139808",
+     "role": "20 June 451"
+    },
+    {
+     "name": "Attila",
+     "wikidata": "Q36724",
+     "role": "king of the Huns"
+    },
+    {
+     "name": "Aëtius",
+     "wikidata": "Q185476",
+     "role": "Roman commander"
+    },
+    {
+     "name": "Hunnic Empire",
+     "wikidata": "Q10295972",
+     "role": "Attila's realm",
+     "show": true
+    },
+    {
+     "name": "Visigothic Kingdom",
+     "wikidata": "Q126936",
+     "role": "Theodoric I joined Aetius",
+     "show": true
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "role": "Valentinian III's realm",
+     "show": true
+    },
+    {
+     "name": "Kingdom of the Burgundians",
+     "wikidata": "Q13590051",
+     "role": "fought with Aetius",
+     "show": true
+    }
+   ],
+   "features": {
+    "catalaunian-site": {
+     "active": true,
+     "state": "contested"
+    },
+    "metz": {
+     "active": true
+    },
+    "orleans": {
+     "active": true
+    },
+    "attila-gaul": {
+     "active": true,
+     "line": [
+      [
+       19.5,
+       47.2
+      ],
+      [
+       19.0644,
+       47.3479
+      ],
+      [
+       18.6264,
+       47.4942
+      ],
+      [
+       18.186,
+       47.6388
+      ],
+      [
+       17.7431,
+       47.7817
+      ],
+      [
+       17.2978,
+       47.9229
+      ],
+      [
+       16.8501,
+       48.0623
+      ],
+      [
+       16.4,
+       48.2
+      ],
+      [
+       15.9168,
+       48.249
+      ],
+      [
+       15.4327,
+       48.2959
+      ],
+      [
+       14.9478,
+       48.3408
+      ],
+      [
+       14.462,
+       48.3837
+      ],
+      [
+       13.9754,
+       48.4245
+      ],
+      [
+       13.4881,
+       48.4633
+      ],
+      [
+       13.0,
+       48.5
+      ],
+      [
+       12.5009,
+       48.5221
+      ],
+      [
+       12.0014,
+       48.542
+      ],
+      [
+       11.5015,
+       48.5597
+      ],
+      [
+       11.0013,
+       48.5753
+      ],
+      [
+       10.5008,
+       48.5888
+      ],
+      [
+       10.0,
+       48.6
+      ],
+      [
+       9.6018,
+       48.6771
+      ],
+      [
+       9.2024,
+       48.7528
+      ],
+      [
+       8.8018,
+       48.8271
+      ],
+      [
+       8.4,
+       48.9
+      ],
+      [
+       8.0743,
+       48.7428
+      ],
+      [
+       7.7507,
+       48.5846
+      ],
+      [
+       7.3603,
+       48.7204
+      ],
+      [
+       6.9677,
+       48.8548
+      ],
+      [
+       6.5731,
+       48.9879
+      ],
+      [
+       6.1764,
+       49.1197
+      ],
+      [
+       5.6414,
+       49.1579
+      ],
+      [
+       5.1056,
+       49.1937
+      ],
+      [
+       4.5691,
+       49.227
+      ],
+      [
+       4.0319,
+       49.2578
+      ],
+      [
+       3.7453,
+       49.0444
+      ],
+      [
+       3.4611,
+       48.8303
+      ],
+      [
+       3.1794,
+       48.6155
+      ],
+      [
+       2.9,
+       48.4
+      ],
+      [
+       2.5674,
+       48.2352
+      ],
+      [
+       2.2369,
+       48.0694
+      ],
+      [
+       1.9086,
+       47.9027
+      ],
+      [
+       2.2378,
+       48.0028
+      ],
+      [
+       2.5683,
+       48.1019
+      ],
+      [
+       2.9,
+       48.2
+      ],
+      [
+       3.1997,
+       48.2504
+      ],
+      [
+       3.5,
+       48.3
+      ],
+      [
+       3.9575,
+       48.3053
+      ]
+     ]
+    },
+    "strasbourg": {
+     "active": true
+    },
+    "reims": {
+     "active": true
+    },
+    "troyes": {
+     "active": true
+    },
+    "toulouse": {
+     "active": true
+    },
+    "anglo-saxon-lands": {
+     "active": true
+    },
+    "burgundian-route": {
+     "active": false
+    },
+    "saxon-route": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "attila-italy",
+   "title": "Attila in Italy",
+   "time": "452–454",
+   "narrative": "Attila came back the next year to press Honoria's claim, this time into Italy. He razed Aquileia so thoroughly that its site was hard to recognise afterwards, and refugees fleeing the Huns settled the lagoon islands that became Venice. Aetius, too weak to fight, harried the column. Disease and hunger may have hit the Hunnic camp. Pope Leo I and two imperial envoys met Attila near Mantua, on the Mincio, and he withdrew; he died in 453. Within a year the Huns lost their empire in a fight with their subjects, usually placed at the Nedao.",
+   "positions": {
+    "aetius": {
+     "state": "hidden"
+    },
+    "visigoths": {
+     "state": "hidden"
+    },
+    "huns": {
+     "at": [
+      10.687974,
+      45.210959
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "march",
+     "path": [
+      [
+       3.849357,
+       48.359289
+      ],
+      [
+       19.5,
+       47.2
+      ],
+      [
+       16.0,
+       46.4
+      ],
+      [
+       14.5,
+       46.0
+      ],
+      [
+       13.36667,
+       45.76667
+      ],
+      [
+       11.9,
+       45.4
+      ],
+      [
+       10.687974,
+       45.210959
+      ]
+     ],
+     "label": "Aquileia razed; halted at the Mincio",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      18.572046,
+      45.068228
+     ],
+     "text": "Nedao c. 454: Hunnic rule collapses",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 452,
+    "month": 4,
+    "end": {
+     "year": 454
+    }
+   },
+   "camera": {
+    "center": [
+     14.5,
+     46.3
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Attila",
+     "wikidata": "Q36724",
+     "role": "turned back in 452, died 453"
+    },
+    {
+     "name": "Hunnic Empire",
+     "wikidata": "Q10295972",
+     "role": "broke up after 454",
+     "show": true
+    },
+    {
+     "name": "Aquileia",
+     "wikidata": "Q53216",
+     "role": "razed"
+    },
+    {
+     "name": "Battle of Nedao",
+     "wikidata": "Q841211",
+     "role": "c. 454, Huns lose their empire"
+    },
+    {
+     "name": "Aëtius",
+     "wikidata": "Q185476",
+     "role": "harried the invaders"
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "role": "Italy",
+     "show": true
+    }
+   ],
+   "features": {
+    "aquileia": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "attila-italy-route": {
+     "active": true,
+     "line": [
+      [
+       19.5,
+       47.2
+      ],
+      [
+       19.0569,
+       47.1059
+      ],
+      [
+       18.6153,
+       47.0101
+      ],
+      [
+       18.1753,
+       46.9125
+      ],
+      [
+       17.737,
+       46.8133
+      ],
+      [
+       17.3003,
+       46.7125
+      ],
+      [
+       16.8652,
+       46.61
+      ],
+      [
+       16.4318,
+       46.5058
+      ],
+      [
+       16.0,
+       46.4
+      ],
+      [
+       15.623,
+       46.3018
+      ],
+      [
+       15.2473,
+       46.2025
+      ],
+      [
+       14.8729,
+       46.1018
+      ],
+      [
+       14.5,
+       46.0
+      ],
+      [
+       14.1212,
+       45.9235
+      ],
+      [
+       13.7434,
+       45.8457
+      ],
+      [
+       13.3667,
+       45.7667
+      ],
+      [
+       12.9982,
+       45.6768
+      ],
+      [
+       12.6309,
+       45.5857
+      ],
+      [
+       12.2649,
+       45.4934
+      ],
+      [
+       11.9,
+       45.4
+      ],
+      [
+       11.5289,
+       45.3202
+      ],
+      [
+       11.1589,
+       45.2392
+      ],
+      [
+       10.79,
+       45.157
+      ]
+     ]
+    },
+    "mincio": {
+     "active": true
+    },
+    "nedao": {
+     "active": true
+    },
+    "attila-gaul": {
+     "active": false
+    },
+    "catalaunian-site": {
+     "state": null
+    }
+   }
+  },
+  {
+   "id": "end-of-the-west",
+   "title": "The last emperor",
+   "time": "455 – 4 September 476",
+   "narrative": "In June 455 Vandal ships from Carthage took Rome and plundered it for two weeks; they occupied Sicily from 468 until they ceded it to Odoacer in 476. In Gaul and Hispania Euric of Toulouse took Mérida, then Tarraconensis, and by 476 held the land to the Loire and the Rhône. In 476 Odoacer, a soldier of the German federates, was proclaimed king after their request for land was refused by Orestes, who was killed at Piacenza. Odoacer took Ravenna and on 4 September deposed the boy emperor Romulus Augustulus; the Senate sent the Western regalia to Constantinople.",
+   "positions": {
+    "huns": {
+     "state": "hidden"
+    },
+    "vandals": {
+     "state": "ready"
+    },
+    "vandal-fleet": {
+     "at": [
+      12.21341,
+      41.717667
+     ]
+    },
+    "orestes": {
+     "at": [
+      9.618369,
+      45.08046
+     ],
+     "state": "destroyed"
+    },
+    "odoacer": {
+     "at": [
+      12.126126,
+      44.470069
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vandal-fleet",
+     "type": "sail",
+     "path": [
+      [
+       10.33099,
+       36.85481
+      ],
+      [
+       11.6,
+       38.4
+      ],
+      [
+       12.0,
+       40.0
+      ],
+      [
+       12.21341,
+       41.717667
+      ]
+     ],
+     "label": "June 455",
+     "conjectural": true
+    },
+    {
+     "unit": "odoacer",
+     "type": "march",
+     "path": [
+      [
+       9.796592,
+       45.035494
+      ],
+      [
+       10.93,
+       44.65
+      ],
+      [
+       11.34,
+       44.49
+      ],
+      [
+       12.126126,
+       44.470069
+      ]
+     ],
+     "label": "Ravenna, September 476"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      9.376495,
+      45.323276
+     ],
+     "text": "Orestes killed at Placentia",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 455,
+    "month": 6,
+    "end": {
+     "year": 476,
+     "month": 9,
+     "day": 4
+    }
+   },
+   "camera": {
+    "center": [
+     3.5,
+     41.8
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Sack of Rome (455)",
+     "wikidata": "Q1463832",
+     "role": "Vandals, 2–16 June 455"
+    },
+    {
+     "name": "Odoacer",
+     "wikidata": "Q103333",
+     "role": "king in Italy from 476"
+    },
+    {
+     "name": "Romulus Augustulus",
+     "wikidata": "Q130601",
+     "role": "last Western emperor, deposed 476"
+    },
+    {
+     "name": "Vandal Kingdom",
+     "wikidata": "Q10416611",
+     "role": "held Africa and the islands",
+     "show": true
+    },
+    {
+     "name": "Visigothic Kingdom",
+     "wikidata": "Q126936",
+     "role": "Euric's expansion",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Italy (476–493)",
+     "wikidata": "Q3755547",
+     "role": "Odoacer's realm",
+     "show": true
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "role": "ended 476",
+     "show": true
+    },
+    {
+     "name": "Kingdom of the Suebi",
+     "wikidata": "Q1048918",
+     "role": "Gallaecia",
+     "show": true
+    }
+   ],
+   "features": {
+    "piacenza": {
+     "active": true
+    },
+    "vandal-rome-route": {
+     "active": true,
+     "line": [
+      [
+       10.331,
+       36.8548
+      ],
+      [
+       10.7482,
+       37.3714
+      ],
+      [
+       11.1711,
+       37.8865
+      ],
+      [
+       11.6,
+       38.4
+      ],
+      [
+       11.7977,
+       39.2002
+      ],
+      [
+       12.0,
+       40.0
+      ],
+      [
+       12.141,
+       40.8769
+      ],
+      [
+       12.2857,
+       41.7536
+      ]
+     ]
+    },
+    "odoacer-route": {
+     "active": true,
+     "line": [
+      [
+       9.6948,
+       45.0535
+      ],
+      [
+       10.1084,
+       44.9205
+      ],
+      [
+       10.5202,
+       44.786
+      ],
+      [
+       10.93,
+       44.65
+      ],
+      [
+       11.34,
+       44.49
+      ],
+      [
+       11.7711,
+       44.4539
+      ],
+      [
+       12.2017,
+       44.4161
+      ]
+     ]
+    },
+    "visigoth-476": {
+     "active": true
+    },
+    "ravenna": {
+     "active": true
+    },
+    "rome": {
+     "active": true,
+     "state": "captured",
+     "by": "vandals",
+     "label": "Rome (sacked by the Vandals, 455)"
+    },
+    "attila-italy-route": {
+     "active": false
+    },
+    "nedao": {
+     "state": null
+    },
+    "mincio": {
+     "state": null
+    }
+   }
+  },
+  {
+   "id": "franks",
+   "title": "Clovis and the Franks",
+   "time": "486–507",
+   "narrative": "The Salian Franks had held lands on the lower Rhine with Roman permission since 358, and under Chlodio about 430 pushed to Tournai, Cambrai and the Somme. In 486 Clovis, who had succeeded his father Childeric five years earlier, beat the Roman commander Syagrius at Soissons and ended the last Roman rump state in Gaul; Paris held out for years, then became his capital. In 507 he marched against the Visigoths of Toulouse and won at Vouillé, where king Alaric II fell. Visigothic power in Gaul north of the Pyrenees was over, apart from the Mediterranean coast.",
+   "positions": {
+    "vandal-fleet": {
+     "state": "hidden"
+    },
+    "vandals": {
+     "state": "hidden"
+    },
+    "orestes": {
+     "state": "hidden"
+    },
+    "odoacer": {
+     "state": "hidden"
+    },
+    "franks": {
+     "at": [
+      0.254821,
+      46.637289
+     ],
+     "state": "engaged"
+    },
+    "visigoths": {
+     "at": [
+      0.411839,
+      46.529371
+     ],
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "franks",
+     "type": "march",
+     "path": [
+      [
+       3.38782,
+       50.60565
+      ],
+      [
+       3.0,
+       50.0
+      ],
+      [
+       3.32361,
+       49.38167
+      ],
+      [
+       2.9,
+       49.0
+      ],
+      [
+       2.34839,
+       48.8535
+      ],
+      [
+       1.9,
+       47.9
+      ],
+      [
+       0.9,
+       47.0
+      ],
+      [
+       0.254821,
+       46.637289
+      ]
+     ],
+     "label": "Soissons 486; Vouillé 507",
+     "conjectural": true
+    },
+    {
+     "unit": "visigoths",
+     "type": "march",
+     "path": [
+      [
+       1.44424,
+       43.640433
+      ],
+      [
+       0.9,
+       45.0
+      ],
+      [
+       0.411839,
+       46.529371
+      ]
+     ],
+     "label": "Alaric II killed",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 486,
+    "end": {
+     "year": 507
+    }
+   },
+   "camera": {
+    "center": [
+     1.5,
+     47.2
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Clovis I",
+     "wikidata": "Q82339",
+     "role": "king of the Franks"
+    },
+    {
+     "name": "Battle of Soissons",
+     "wikidata": "Q39154",
+     "role": "486"
+    },
+    {
+     "name": "Battle of Vouillé",
+     "wikidata": "Q851504",
+     "role": "507"
+    },
+    {
+     "name": "Frankish kingdom",
+     "wikidata": "Q146246",
+     "role": "Francia",
+     "show": true
+    },
+    {
+     "name": "Franks",
+     "wikidata": "Q43482",
+     "role": "Salian and Ripuarian"
+    },
+    {
+     "name": "Visigothic Kingdom",
+     "wikidata": "Q126936",
+     "role": "lost Gaul but not Septimania",
+     "show": true
+    }
+   ],
+   "features": {
+    "soissons": {
+     "active": true
+    },
+    "vouille": {
+     "active": true
+    },
+    "paris": {
+     "active": true
+    },
+    "tournai": {
+     "active": true
+    },
+    "franks-route": {
+     "active": true,
+     "line": [
+      [
+       3.3878,
+       50.6056
+      ],
+      [
+       3.1927,
+       50.303
+      ],
+      [
+       3.0,
+       50.0
+      ],
+      [
+       3.1628,
+       49.6909
+      ],
+      [
+       3.3236,
+       49.3817
+      ],
+      [
+       3.111,
+       49.191
+      ],
+      [
+       2.9,
+       49.0
+      ],
+      [
+       2.6238,
+       48.9271
+      ],
+      [
+       2.3484,
+       48.8535
+      ],
+      [
+       2.1971,
+       48.5359
+      ],
+      [
+       2.0476,
+       48.218
+      ],
+      [
+       1.9,
+       47.9
+      ],
+      [
+       1.6468,
+       47.6758
+      ],
+      [
+       1.3957,
+       47.4511
+      ],
+      [
+       1.1468,
+       47.2258
+      ],
+      [
+       0.9,
+       47.0
+      ],
+      [
+       0.6156,
+       46.792
+      ],
+      [
+       0.3333,
+       46.5833
+      ]
+     ]
+    },
+    "franks-480": {
+     "active": true,
+     "area": [
+      [
+       [
+        0.3726,
+        46.3149
+       ],
+       [
+        0.1465,
+        46.3462
+       ],
+       [
+        -0.0441,
+        46.5098
+       ],
+       [
+        -0.0071,
+        46.7181
+       ],
+       [
+        1.9982,
+        48.9943
+       ],
+       [
+        2.0016,
+        48.996
+       ],
+       [
+        2.9912,
+        50.7033
+       ],
+       [
+        3.1477,
+        50.8285
+       ],
+       [
+        3.4743,
+        50.8698
+       ],
+       [
+        3.6952,
+        50.7924
+       ],
+       [
+        3.8075,
+        50.6495
+       ],
+       [
+        3.725,
+        49.3152
+       ],
+       [
+        3.5846,
+        49.1724
+       ],
+       [
+        2.6935,
+        48.6912
+       ],
+       [
+        2.2622,
+        47.7744
+       ],
+       [
+        0.6398,
+        46.4152
+       ]
+      ]
+     ]
+    },
+    "toulouse": {
+     "active": true
+    },
+    "visigoth-476": {
+     "area": [
+      [
+       [
+        -6.4285,
+        38.564
+       ],
+       [
+        -6.7237,
+        38.7124
+       ],
+       [
+        -6.8065,
+        38.91
+       ],
+       [
+        -6.6791,
+        39.1657
+       ],
+       [
+        -1.0383,
+        41.9898
+       ],
+       [
+        -0.8323,
+        42.008
+       ],
+       [
+        2.2415,
+        41.739
+       ],
+       [
+        2.4252,
+        41.6906
+       ],
+       [
+        2.616,
+        41.5281
+       ],
+       [
+        2.6186,
+        41.2433
+       ],
+       [
+        2.3457,
+        41.0461
+       ],
+       [
+        1.4037,
+        40.7747
+       ],
+       [
+        -6.164,
+        38.5868
+       ]
+      ],
+      [
+       [
+        2.8728,
+        42.9317
+       ],
+       [
+        1.1891,
+        43.4082
+       ],
+       [
+        -1.5253,
+        46.0885
+       ],
+       [
+        -1.5232,
+        46.2378
+       ],
+       [
+        -1.4064,
+        46.3634
+       ],
+       [
+        1.7988,
+        48.1623
+       ],
+       [
+        2.0388,
+        48.1581
+       ],
+       [
+        2.2735,
+        48.0169
+       ],
+       [
+        4.9954,
+        43.7349
+       ],
+       [
+        4.9747,
+        43.5773
+       ],
+       [
+        4.8357,
+        43.4551
+       ],
+       [
+        3.1504,
+        42.936
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "theodoric",
+   "title": "Theodoric takes Italy",
+   "time": "28 August 489 – March 493",
+   "narrative": "Born in Pannonia, Theodoric the Amal spent his boyhood as a hostage at Constantinople and returned to lead the Ostrogoths, who now numbered perhaps 100,000 to 200,000. With the emperor Zeno promising him Italy, he led them across the Julian Alps in 489 and beat Odoacer on the Isonzo on 28 August and at Verona on 30 September, then again on the Adda on 11 August 490. Odoacer held out in Ravenna, under siege until 5 March 493; he died ten days later, and Theodoric became master of Italy.",
+   "positions": {
+    "franks": {
+     "state": "hidden"
+    },
+    "visigoths": {
+     "state": "hidden"
+    },
+    "ostrogoths": {
+     "at": [
+      12.088354,
+      44.497049
+     ],
+     "state": "engaged"
+    },
+    "odoacer": {
+     "at": [
+      11.062646,
+      45.41552
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ostrogoths",
+     "type": "march",
+     "path": [
+      [
+       20.44566,
+       44.81533
+      ],
+      [
+       18.0,
+       45.1
+      ],
+      [
+       16.0,
+       45.6
+      ],
+      [
+       14.5,
+       46.05
+      ],
+      [
+       13.9,
+       45.9
+      ],
+      [
+       13.5,
+       45.76
+      ],
+      [
+       10.98574,
+       45.4425
+      ],
+      [
+       9.18963,
+       45.46419
+      ],
+      [
+       9.15464,
+       45.186
+      ],
+      [
+       9.52149,
+       45.52633
+      ],
+      [
+       10.93,
+       44.65
+      ],
+      [
+       11.34,
+       44.49
+      ],
+      [
+       12.088354,
+       44.497049
+      ]
+     ],
+     "label": "Isonzo, Verona, Adda, Ravenna",
+     "conjectural": true
+    },
+    {
+     "unit": "odoacer",
+     "type": "retreat",
+     "path": [
+      [
+       13.396877,
+       45.76
+      ],
+      [
+       12.3,
+       45.6
+      ],
+      [
+       11.062646,
+       45.41552
+      ]
+     ],
+     "label": "beaten, falls back",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 489,
+    "month": 8,
+    "day": 28,
+    "end": {
+     "year": 493,
+     "month": 3,
+     "day": 15
+    }
+   },
+   "camera": {
+    "center": [
+     15.0,
+     45.2
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Theodoric the Great",
+     "wikidata": "Q105105",
+     "role": "king of the Ostrogoths"
+    },
+    {
+     "name": "Odoacer",
+     "wikidata": "Q103333",
+     "role": "beaten, besieged, died 493"
+    },
+    {
+     "name": "Battle of Verona (489)",
+     "wikidata": "Q368842",
+     "role": "30 September 489"
+    },
+    {
+     "name": "Siege of Ravenna (490–493)",
+     "wikidata": "Q354560",
+     "role": "ended 5 March 493"
+    },
+    {
+     "name": "Ostrogoths",
+     "wikidata": "Q103122",
+     "role": "Theodoric's people"
+    },
+    {
+     "name": "Kingdom of Italy (476–493)",
+     "wikidata": "Q3755547",
+     "role": "Odoacer's realm",
+     "show": true
+    },
+    {
+     "name": "Ostrogothic Kingdom",
+     "wikidata": "Q583038",
+     "role": "from 493",
+     "show": true
+    }
+   ],
+   "features": {
+    "verona": {
+     "active": true
+    },
+    "milan": {
+     "active": true
+    },
+    "pavia": {
+     "active": true
+    },
+    "isonzo": {
+     "active": true
+    },
+    "adda": {
+     "active": true
+    },
+    "ostrogoth-route": {
+     "active": true,
+     "line": [
+      [
+       20.4457,
+       44.8153
+      ],
+      [
+       19.9585,
+       44.8764
+      ],
+      [
+       19.4703,
+       44.9355
+      ],
+      [
+       18.9812,
+       44.9924
+      ],
+      [
+       18.491,
+       45.0473
+      ],
+      [
+       18.0,
+       45.1
+      ],
+      [
+       17.6028,
+       45.2028
+      ],
+      [
+       17.2042,
+       45.3042
+      ],
+      [
+       16.8042,
+       45.4042
+      ],
+      [
+       16.4028,
+       45.5028
+      ],
+      [
+       16.0,
+       45.6
+      ],
+      [
+       15.6273,
+       45.7143
+      ],
+      [
+       15.253,
+       45.8275
+      ],
+      [
+       14.8773,
+       45.9393
+      ],
+      [
+       14.5,
+       46.05
+      ],
+      [
+       14.1996,
+       45.9754
+      ],
+      [
+       13.9,
+       45.9
+      ],
+      [
+       13.5,
+       45.76
+      ],
+      [
+       12.9949,
+       45.7009
+      ],
+      [
+       12.4909,
+       45.6396
+      ],
+      [
+       11.988,
+       45.5761
+      ],
+      [
+       11.4863,
+       45.5104
+      ],
+      [
+       10.9857,
+       45.4425
+      ],
+      [
+       10.5369,
+       45.4506
+      ],
+      [
+       10.0879,
+       45.4569
+      ],
+      [
+       9.6388,
+       45.4614
+      ],
+      [
+       9.1896,
+       45.4642
+      ],
+      [
+       9.1546,
+       45.186
+      ],
+      [
+       9.3375,
+       45.3563
+      ],
+      [
+       9.5215,
+       45.5263
+      ],
+      [
+       9.8777,
+       45.3089
+      ],
+      [
+       10.2311,
+       45.0903
+      ],
+      [
+       10.5819,
+       44.8707
+      ],
+      [
+       10.93,
+       44.65
+      ],
+      [
+       11.34,
+       44.49
+      ],
+      [
+       11.7711,
+       44.4539
+      ],
+      [
+       12.2017,
+       44.4161
+      ]
+     ]
+    },
+    "italy-front": {
+     "active": true
+    },
+    "ravenna": {
+     "active": true,
+     "state": "contested",
+     "label": "Ravenna (besieged 490–493)"
+    },
+    "franks-route": {
+     "active": false
+    },
+    "franks-480": {
+     "active": false
+    },
+    "odoacer-route": {
+     "active": false
+    },
+    "vandal-rome-route": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "justinian",
+   "title": "Justinian's reconquest",
+   "time": "533–554",
+   "narrative": "From Constantinople Justinian set out to win back the West. In 533 Belisarius landed unopposed some sixteen kilometres from Carthage; the Vandals lost at Ad Decimum on 13 September and again at Tricamarum on 15 December, and their kingdom fell by March 534. The Gothic War followed from 535: Belisarius took Sicily, Naples, Rome and in 540 Ravenna, then Totila's Gothic revival was beaten down by Narses. When it ended in 554 Italy was devastated and some northern cities held out until 562, a victory for Constantinople that it could hardly afford.",
+   "positions": {
+    "odoacer": {
+     "state": "hidden"
+    },
+    "ostrogoths": {
+     "state": "hidden"
+    },
+    "vandals": {
+     "state": "destroyed"
+    },
+    "byz-fleet": {
+     "at": [
+      10.180096,
+      36.711041
+     ]
+    },
+    "belisarius": {
+     "at": [
+      12.100945,
+      44.362151
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "byz-fleet",
+     "type": "sail",
+     "path": [
+      [
+       28.97602,
+       41.01224
+      ],
+      [
+       27.5,
+       40.7
+      ],
+      [
+       26.4,
+       40.2
+      ],
+      [
+       24.8,
+       39.2
+      ],
+      [
+       24.0,
+       37.7
+      ],
+      [
+       23.2,
+       36.3
+      ],
+      [
+       22.4,
+       36.2
+      ],
+      [
+       19.0,
+       36.0
+      ],
+      [
+       17.0,
+       35.8
+      ],
+      [
+       13.0,
+       35.4
+      ],
+      [
+       11.1,
+       37.2
+      ],
+      [
+       10.5,
+       36.95
+      ],
+      [
+       10.180096,
+       36.711041
+      ]
+     ],
+     "label": "533: landing near Carthage",
+     "conjectural": true
+    },
+    {
+     "unit": "belisarius",
+     "type": "march",
+     "path": [
+      [
+       15.28333,
+       37.08333
+      ],
+      [
+       15.1,
+       37.5
+      ],
+      [
+       15.55,
+       38.19
+      ],
+      [
+       15.65,
+       38.11
+      ],
+      [
+       16.1,
+       39.0
+      ],
+      [
+       15.8,
+       40.0
+      ],
+      [
+       15.1,
+       40.6
+      ],
+      [
+       14.24877,
+       40.83588
+      ],
+      [
+       12.48293,
+       41.89332
+      ],
+      [
+       12.74,
+       42.74
+      ],
+      [
+       12.6,
+       43.5
+      ],
+      [
+       12.56833,
+       44.05944
+      ],
+      [
+       12.100945,
+       44.362151
+      ]
+     ],
+     "label": "535–540: Sicily to Ravenna",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      11.82395,
+      44.056382
+     ],
+     "text": "Ravenna falls, 540; Totila revives the war",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 533,
+    "end": {
+     "year": 554
+    }
+   },
+   "camera": {
+    "center": [
+     19.0,
+     39.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Justinian I",
+     "wikidata": "Q41866",
+     "role": "emperor"
+    },
+    {
+     "name": "Belisarius",
+     "wikidata": "Q174943",
+     "role": "took Africa and Italy"
+    },
+    {
+     "name": "Narses",
+     "wikidata": "Q294781",
+     "role": "beat Totila"
+    },
+    {
+     "name": "Vandalic War",
+     "wikidata": "Q1136575",
+     "role": "533–534"
+    },
+    {
+     "name": "Battle of Ad Decimum",
+     "wikidata": "Q1127353",
+     "role": "13 September 533"
+    },
+    {
+     "name": "Battle of Tricamarum",
+     "wikidata": "Q598261",
+     "role": "15 December 533"
+    },
+    {
+     "name": "Gothic War (535–554)",
+     "wikidata": "Q477973",
+     "role": "Byzantine victory"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "reconquered Africa and Italy",
+     "show": true
+    },
+    {
+     "name": "Vandal Kingdom",
+     "wikidata": "Q10416611",
+     "role": "ended 534",
+     "show": true
+    },
+    {
+     "name": "Ostrogothic Kingdom",
+     "wikidata": "Q583038",
+     "role": "ended 553–554",
+     "show": true
+    }
+   ],
+   "features": {
+    "ad-decimum": {
+     "active": true
+    },
+    "tricamarum": {
+     "active": true
+    },
+    "byz-fleet-route": {
+     "active": true,
+     "line": [
+      [
+       28.976,
+       41.0122
+      ],
+      [
+       28.2363,
+       40.8585
+      ],
+      [
+       27.5,
+       40.7
+      ],
+      [
+       26.948,
+       40.4513
+      ],
+      [
+       26.4,
+       40.2
+      ],
+      [
+       25.5942,
+       39.7027
+      ],
+      [
+       24.8,
+       39.2
+      ],
+      [
+       24.3958,
+       38.4507
+      ],
+      [
+       24.0,
+       37.7
+      ],
+      [
+       23.5963,
+       37.0007
+      ],
+      [
+       23.2,
+       36.3
+      ],
+      [
+       22.4,
+       36.2
+      ],
+      [
+       21.5484,
+       36.159
+      ],
+      [
+       20.6978,
+       36.112
+      ],
+      [
+       19.8483,
+       36.059
+      ],
+      [
+       19.0,
+       36.0
+      ],
+      [
+       17.9987,
+       35.9041
+      ],
+      [
+       17.0,
+       35.8
+      ],
+      [
+       15.9963,
+       35.7124
+      ],
+      [
+       14.995,
+       35.6165
+      ],
+      [
+       13.9962,
+       35.5124
+      ],
+      [
+       13.0,
+       35.4
+      ],
+      [
+       12.3764,
+       36.0033
+      ],
+      [
+       11.7431,
+       36.6034
+      ],
+      [
+       11.1,
+       37.2
+      ],
+      [
+       10.5,
+       36.95
+      ],
+      [
+       10.225,
+       36.765
+      ]
+     ]
+    },
+    "belisarius-route": {
+     "active": true,
+     "line": [
+      [
+       15.2833,
+       37.0833
+      ],
+      [
+       15.1919,
+       37.2917
+      ],
+      [
+       15.1,
+       37.5
+      ],
+      [
+       15.2491,
+       37.7302
+      ],
+      [
+       15.3991,
+       37.9602
+      ],
+      [
+       15.55,
+       38.19
+      ],
+      [
+       15.65,
+       38.11
+      ],
+      [
+       15.7988,
+       38.4069
+      ],
+      [
+       15.9488,
+       38.7035
+      ],
+      [
+       16.1,
+       39.0
+      ],
+      [
+       16.001,
+       39.3334
+      ],
+      [
+       15.901,
+       39.6668
+      ],
+      [
+       15.8,
+       40.0
+      ],
+      [
+       15.568,
+       40.2005
+      ],
+      [
+       15.3347,
+       40.4005
+      ],
+      [
+       15.1,
+       40.6
+      ],
+      [
+       14.6751,
+       40.7187
+      ],
+      [
+       14.2488,
+       40.8359
+      ],
+      [
+       13.9002,
+       41.0495
+      ],
+      [
+       13.5493,
+       41.2621
+      ],
+      [
+       13.1962,
+       41.4736
+      ],
+      [
+       12.8407,
+       41.684
+      ],
+      [
+       12.4829,
+       41.8933
+      ],
+      [
+       12.5679,
+       42.1756
+      ],
+      [
+       12.6535,
+       42.4578
+      ],
+      [
+       12.74,
+       42.74
+      ],
+      [
+       12.6937,
+       42.9934
+      ],
+      [
+       12.6471,
+       43.2467
+      ],
+      [
+       12.6,
+       43.5
+      ],
+      [
+       12.5842,
+       43.7797
+      ],
+      [
+       12.5683,
+       44.0594
+      ],
+      [
+       12.3856,
+       44.2379
+      ],
+      [
+       12.2017,
+       44.4161
+      ]
+     ]
+    },
+    "constantinople": {
+     "active": true
+    },
+    "italy-front": {
+     "active": false
+    },
+    "ostrogoth-route": {
+     "active": false
+    },
+    "vandals-africa-435": {
+     "active": false
+    },
+    "vandal-africa": {
+     "active": false
+    },
+    "ravenna": {
+     "state": null
+    }
+   }
+  },
+  {
+   "id": "lombards",
+   "title": "The Lombards enter Italy",
+   "time": "Spring 568 – 569",
+   "narrative": "The Lombards had left the Elbe for the middle Danube, entered Roman Pannonia in 546–547 and with the Avars broke the Gepids in 567. Fearing their Avar allies, Alboin led them into Italy in spring 568 with their families and peoples who joined them, among them at least 20,000 Saxon warriors; the total is estimated at some 150,000. Cividale fell first, in 569, and Alboin made it a duchy for his nephew Gisulf. Vicenza, Verona and Brescia followed, then Milan in summer. The exhausted Byzantine garrison held only coastal cities, and Italy was split.",
+   "positions": {
+    "byz-fleet": {
+     "state": "hidden"
+    },
+    "belisarius": {
+     "state": "hidden"
+    },
+    "vandals": {
+     "state": "hidden"
+    },
+    "lombards": {
+     "at": [
+      9.125517,
+      45.509156
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lombards",
+     "type": "migrate",
+     "path": [
+      [
+       17.8,
+       46.5
+      ],
+      [
+       16.0,
+       46.3
+      ],
+      [
+       14.5,
+       46.05
+      ],
+      [
+       13.43033,
+       46.09362
+      ],
+      [
+       12.4,
+       45.6
+      ],
+      [
+       11.5475,
+       45.5455
+      ],
+      [
+       10.98574,
+       45.4425
+      ],
+      [
+       10.22002,
+       45.5398
+      ],
+      [
+       9.125517,
+       45.509156
+      ]
+     ],
+     "label": "Pannonia to Milan, 568–569",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 568,
+    "month": 4,
+    "end": {
+     "year": 569
+    }
+   },
+   "camera": {
+    "center": [
+     13.8,
+     45.9
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Lombards",
+     "wikidata": "Q130900",
+     "role": "Alboin's people",
+     "show": true
+    },
+    {
+     "name": "Alboin",
+     "wikidata": "Q152877",
+     "role": "king of the Lombards"
+    },
+    {
+     "name": "Gepids",
+     "wikidata": "Q201706",
+     "role": "broken in 567"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "defended the coast",
+     "show": true
+    }
+   ],
+   "features": {
+    "cividale": {
+     "active": true
+    },
+    "lombard-route": {
+     "active": true,
+     "line": [
+      [
+       17.8,
+       46.5
+      ],
+      [
+       17.3488,
+       46.4527
+      ],
+      [
+       16.8984,
+       46.4035
+      ],
+      [
+       16.4487,
+       46.3526
+      ],
+      [
+       16.0,
+       46.3
+      ],
+      [
+       15.4985,
+       46.2188
+      ],
+      [
+       14.9985,
+       46.1355
+      ],
+      [
+       14.5,
+       46.05
+      ],
+      [
+       14.1436,
+       46.0656
+      ],
+      [
+       13.7871,
+       46.0802
+      ],
+      [
+       13.4303,
+       46.0936
+      ],
+      [
+       13.0849,
+       45.9301
+      ],
+      [
+       12.7414,
+       45.7656
+      ],
+      [
+       12.4,
+       45.6
+      ],
+      [
+       11.9735,
+       45.5735
+      ],
+      [
+       11.5475,
+       45.5455
+      ],
+      [
+       11.2664,
+       45.4943
+      ],
+      [
+       10.9857,
+       45.4425
+      ],
+      [
+       10.6032,
+       45.4918
+      ],
+      [
+       10.22,
+       45.5398
+      ],
+      [
+       9.8763,
+       45.5156
+      ],
+      [
+       9.5328,
+       45.4904
+      ],
+      [
+       9.1896,
+       45.4642
+      ]
+     ]
+    },
+    "lombards-569": {
+     "active": true
+    },
+    "milan": {
+     "active": true
+    },
+    "verona": {
+     "active": true
+    },
+    "byz-fleet-route": {
+     "active": false
+    },
+    "belisarius-route": {
+     "active": false
+    },
+    "ad-decimum": {
+     "state": null
+    },
+    "tricamarum": {
+     "state": null
+    }
+   }
+  }
+ ]
+}

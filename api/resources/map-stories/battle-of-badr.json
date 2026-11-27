@@ -1,0 +1,2039 @@
+{
+ "schema": 3,
+ "slug": "battle-of-badr",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Badr",
+  "wikidata": "Q486124"
+ },
+ "title": "Battle of Badr",
+ "date_label": "13 March 624 (17 Ramadan 2 AH)",
+ "year": 624,
+ "intro": "In March 624, about 313 men from Medina under Muhammad met a Meccan force of roughly a thousand in the valley of\n        Badr, in the Hejaz south-west of Medina. The Muslims had gone out to seize a caravan led by Abu Sufyan; the caravan\n        slipped past, but the Quraysh, urged on by Amr ibn Hisham, came up to defend their honour. Muhammad placed his men at\n        the well nearest the enemy and denied the Meccans the others. After duels between champions, a Meccan charge\n        failed and a Muslim counter-attack broke the Quraysh within a few hours. About seventy Meccans were killed and as many\n        captured, against fourteen Muslim dead. It was the first big victory of the new community of Medina.",
+ "outcome": "Muslim victory: about 70 Meccans killed and 70 captured against 14 Muslim dead; Muhammad's standing in Arabia rises.",
+ "uncertainty": "The sources describe the valley but give no coordinates for the lines, the wells, the dunes or the roads. All\n        placements, the line facing and spacing, the camp, the wells and the dunes are schematic and marked conjectural; only the\n        Wadi Badr course comes from OpenStreetMap. Numbers of the Quraysh vary (600 to 1,000 in the infobox, 1,300 at the start\n        of the march before Banu Zuhrah left); the split of the Meccan force into three infantry bodies is an assumption.\n        The accounts are late Muslim traditions with a religious frame, and the fate of Nadr and Uqba is disputed.",
+ "sources": [
+  {
+   "title": "Battle of Badr — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Badr",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "m",
+   "name": "Muslims of Medina",
+   "color": "#15803d",
+   "polity": {
+    "name": "First Islamic state",
+    "wikidata": "Q76821846"
+   },
+   "commanders": [
+    {
+     "name": "Muhammad",
+     "wikidata": "Q9458",
+     "role": "Leader"
+    },
+    {
+     "name": "Ali ibn Abi Talib",
+     "wikidata": "Q39619",
+     "role": "Standard-bearer of the Muhajirun"
+    },
+    {
+     "name": "Hamza ibn Abd al-Muttalib",
+     "wikidata": "Q770033",
+     "role": "Champion"
+    },
+    {
+     "name": "Sa'd ibn Mu'adh",
+     "wikidata": "Q2002479",
+     "role": "Standard-bearer of the Ansar"
+    }
+   ],
+   "strength": "313 men, 2 horses, 70 camels",
+   "losses": "14 killed"
+  },
+  {
+   "id": "q",
+   "name": "Quraysh of Mecca",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Quraysh",
+    "wikidata": "Q485732"
+   },
+   "commanders": [
+    {
+     "name": "Amr ibn Hisham",
+     "wikidata": "Q334995",
+     "role": "Leader, killed"
+    },
+    {
+     "name": "Utba ibn Rabi'a",
+     "wikidata": "Q3457432",
+     "role": "Champion, killed"
+    },
+    {
+     "name": "Shaybah ibn Rabi'ah",
+     "wikidata": "Q6807847",
+     "role": "Champion, killed"
+    }
+   ],
+   "strength": "600 to 1,000 men, 100 horses, 170 camels",
+   "losses": "c. 70 killed, c. 70 captured"
+  }
+ ],
+ "units": [
+  {
+   "id": "m-muhammad",
+   "side": "m",
+   "kind": "commander",
+   "label": "Muhammad"
+  },
+  {
+   "id": "m-muhajirun",
+   "side": "m",
+   "kind": "infantry",
+   "label": "Muhajirun",
+   "strength": "82"
+  },
+  {
+   "id": "m-aws",
+   "side": "m",
+   "kind": "infantry",
+   "label": "Aws",
+   "strength": "61"
+  },
+  {
+   "id": "m-khazraj",
+   "side": "m",
+   "kind": "infantry",
+   "label": "Khazraj",
+   "strength": "170"
+  },
+  {
+   "id": "m-zubayr",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Zubayr",
+   "strength": "1"
+  },
+  {
+   "id": "m-miqdad",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Miqdad",
+   "strength": "1"
+  },
+  {
+   "id": "m-camels",
+   "side": "m",
+   "kind": "baggage",
+   "label": "70 camels"
+  },
+  {
+   "id": "m-sa",
+   "side": "m",
+   "kind": "commander",
+   "label": "Sa'd ibn Mu'adh"
+  },
+  {
+   "id": "m-hamza",
+   "side": "m",
+   "kind": "infantry",
+   "label": "Hamza"
+  },
+  {
+   "id": "m-champions",
+   "side": "m",
+   "kind": "infantry",
+   "label": "Hamza, Ali, Ubayda"
+  },
+  {
+   "id": "q-centre",
+   "side": "q",
+   "kind": "infantry",
+   "label": "Quraysh centre"
+  },
+  {
+   "id": "q-left",
+   "side": "q",
+   "kind": "infantry",
+   "label": "Quraysh left"
+  },
+  {
+   "id": "q-right",
+   "side": "q",
+   "kind": "infantry",
+   "label": "Quraysh right"
+  },
+  {
+   "id": "q-horse",
+   "side": "q",
+   "kind": "cavalry",
+   "label": "100 horses",
+   "strength": "100"
+  },
+  {
+   "id": "q-amr",
+   "side": "q",
+   "kind": "commander",
+   "label": "Amr ibn Hisham"
+  },
+  {
+   "id": "q-aswad",
+   "side": "q",
+   "kind": "infantry",
+   "label": "al-Aswad"
+  },
+  {
+   "id": "q-champions",
+   "side": "q",
+   "kind": "infantry",
+   "label": "Utba, Shayba, al-Walid"
+  },
+  {
+   "id": "q-camp",
+   "side": "q",
+   "kind": "camp",
+   "label": "Quraysh camp"
+  },
+  {
+   "id": "q-prisoners",
+   "side": "q",
+   "kind": "group",
+   "label": "c. 70 prisoners"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "wadi",
+   "kind": "river",
+   "label": "Wadi Badr",
+   "line": [
+    [
+     38.78894,
+     23.75538
+    ],
+    [
+     38.79258,
+     23.74732
+    ],
+    [
+     38.79119,
+     23.74555
+    ],
+    [
+     38.77596,
+     23.74419
+    ],
+    [
+     38.77008,
+     23.74814
+    ],
+    [
+     38.76011,
+     23.74512
+    ],
+    [
+     38.75376,
+     23.74694
+    ],
+    [
+     38.74936,
+     23.75188
+    ],
+    [
+     38.74466,
+     23.75255
+    ]
+   ]
+  },
+  {
+   "id": "dune-near",
+   "kind": "hill",
+   "label": "al-Udwatud Dunya (dune)",
+   "area": [
+    [
+     38.775217,
+     23.736028
+    ],
+    [
+     38.775144,
+     23.736912
+    ],
+    [
+     38.774928,
+     23.737737
+    ],
+    [
+     38.774584,
+     23.738444
+    ],
+    [
+     38.774137,
+     23.738988
+    ],
+    [
+     38.773615,
+     23.739329
+    ],
+    [
+     38.773056,
+     23.739445
+    ],
+    [
+     38.772497,
+     23.739329
+    ],
+    [
+     38.771975,
+     23.738988
+    ],
+    [
+     38.771528,
+     23.738444
+    ],
+    [
+     38.771184,
+     23.737737
+    ],
+    [
+     38.770968,
+     23.736912
+    ],
+    [
+     38.770895,
+     23.736028
+    ],
+    [
+     38.770968,
+     23.735144
+    ],
+    [
+     38.771184,
+     23.734319
+    ],
+    [
+     38.771528,
+     23.733612
+    ],
+    [
+     38.771975,
+     23.733068
+    ],
+    [
+     38.772497,
+     23.732727
+    ],
+    [
+     38.773056,
+     23.732611
+    ],
+    [
+     38.773615,
+     23.732727
+    ],
+    [
+     38.774137,
+     23.733068
+    ],
+    [
+     38.774584,
+     23.733612
+    ],
+    [
+     38.774928,
+     23.734319
+    ],
+    [
+     38.775144,
+     23.735144
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "dune-far",
+   "kind": "hill",
+   "label": "al-Udwatul Quswa (dune)",
+   "area": [
+    [
+     38.775414,
+     23.729283
+    ],
+    [
+     38.775333,
+     23.730098
+    ],
+    [
+     38.775098,
+     23.730857
+    ],
+    [
+     38.774723,
+     23.731509
+    ],
+    [
+     38.774235,
+     23.732009
+    ],
+    [
+     38.773666,
+     23.732323
+    ],
+    [
+     38.773056,
+     23.732431
+    ],
+    [
+     38.772446,
+     23.732323
+    ],
+    [
+     38.771877,
+     23.732009
+    ],
+    [
+     38.771389,
+     23.731509
+    ],
+    [
+     38.771014,
+     23.730857
+    ],
+    [
+     38.770779,
+     23.730098
+    ],
+    [
+     38.770698,
+     23.729283
+    ],
+    [
+     38.770779,
+     23.728468
+    ],
+    [
+     38.771014,
+     23.727709
+    ],
+    [
+     38.771389,
+     23.727057
+    ],
+    [
+     38.771877,
+     23.726557
+    ],
+    [
+     38.772446,
+     23.726243
+    ],
+    [
+     38.773056,
+     23.726135
+    ],
+    [
+     38.773666,
+     23.726243
+    ],
+    [
+     38.774235,
+     23.726557
+    ],
+    [
+     38.774723,
+     23.727057
+    ],
+    [
+     38.775098,
+     23.727709
+    ],
+    [
+     38.775333,
+     23.728468
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "jabal",
+   "kind": "hill",
+   "label": "Jabal al-Asfal",
+   "area": [
+    [
+     38.760775,
+     23.73333
+    ],
+    [
+     38.760658,
+     23.735192
+    ],
+    [
+     38.760315,
+     23.736927
+    ],
+    [
+     38.759768,
+     23.738417
+    ],
+    [
+     38.759056,
+     23.739561
+    ],
+    [
+     38.758227,
+     23.740279
+    ],
+    [
+     38.757337,
+     23.740525
+    ],
+    [
+     38.756447,
+     23.740279
+    ],
+    [
+     38.755618,
+     23.739561
+    ],
+    [
+     38.754906,
+     23.738417
+    ],
+    [
+     38.754359,
+     23.736927
+    ],
+    [
+     38.754016,
+     23.735192
+    ],
+    [
+     38.753899,
+     23.73333
+    ],
+    [
+     38.754016,
+     23.731468
+    ],
+    [
+     38.754359,
+     23.729733
+    ],
+    [
+     38.754906,
+     23.728243
+    ],
+    [
+     38.755618,
+     23.727099
+    ],
+    [
+     38.756447,
+     23.726381
+    ],
+    [
+     38.757337,
+     23.726135
+    ],
+    [
+     38.758227,
+     23.726381
+    ],
+    [
+     38.759056,
+     23.727099
+    ],
+    [
+     38.759768,
+     23.728243
+    ],
+    [
+     38.760315,
+     23.729733
+    ],
+    [
+     38.760658,
+     23.731468
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "palms",
+   "kind": "woods",
+   "label": "Date palms",
+   "area": [
+    [
+     38.767456,
+     23.745021
+    ],
+    [
+     38.767396,
+     23.7453
+    ],
+    [
+     38.76722,
+     23.745561
+    ],
+    [
+     38.766939,
+     23.745784
+    ],
+    [
+     38.766572,
+     23.745956
+    ],
+    [
+     38.766146,
+     23.746063
+    ],
+    [
+     38.765688,
+     23.7461
+    ],
+    [
+     38.76523,
+     23.746063
+    ],
+    [
+     38.764804,
+     23.745956
+    ],
+    [
+     38.764437,
+     23.745784
+    ],
+    [
+     38.764156,
+     23.745561
+    ],
+    [
+     38.76398,
+     23.7453
+    ],
+    [
+     38.76392,
+     23.745021
+    ],
+    [
+     38.76398,
+     23.744742
+    ],
+    [
+     38.764156,
+     23.744481
+    ],
+    [
+     38.764437,
+     23.744258
+    ],
+    [
+     38.764804,
+     23.744086
+    ],
+    [
+     38.76523,
+     23.743979
+    ],
+    [
+     38.765688,
+     23.743942
+    ],
+    [
+     38.766146,
+     23.743979
+    ],
+    [
+     38.766572,
+     23.744086
+    ],
+    [
+     38.766939,
+     23.744258
+    ],
+    [
+     38.76722,
+     23.744481
+    ],
+    [
+     38.767396,
+     23.744742
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "road-medina",
+   "kind": "road",
+   "label": "Road to Medina",
+   "line": [
+    [
+     38.784353,
+     23.73279
+    ],
+    [
+     38.775512,
+     23.73297
+    ],
+    [
+     38.769617,
+     23.73369
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "road-mecca",
+   "kind": "road",
+   "label": "Road to Mecca",
+   "line": [
+    [
+     38.778459,
+     23.712646
+    ],
+    [
+     38.775512,
+     23.72074
+    ],
+    [
+     38.771091,
+     23.727035
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "well",
+   "kind": "site",
+   "label": "Well of Badr",
+   "at": [
+    38.767259,
+    23.734229
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "march",
+   "title": "The Muslims march down from the north",
+   "time": "Early March 624",
+   "narrative": "Muhammad leads about 313 men out of Medina, intending to intercept a Meccan caravan, with only two horses and seventy camels shared in turns. The Muhajirun and the Ansar march as two bodies behind their standard-bearers Ali and Sa'd ibn Mu'adh, with Zubayr commanding the right flank, Miqdad the left and Qays ibn Abi Sa'sa'a the rear. They reach the valley of Badr from the north, along the road from the Levant that the caravan was expected to use, and halt among the date palms at its upper end.",
+   "positions": {
+    "m-muhammad": {
+     "with": "m-muhajirun"
+    },
+    "m-muhajirun": {
+     "at": [
+      38.765688,
+      23.743942
+     ],
+     "facing": 180,
+     "width": 70,
+     "depth": 14,
+     "label": "Muhajirun",
+     "strength_n": 82,
+     "conjectural": true
+    },
+    "m-aws": {
+     "at": [
+      38.766572,
+      23.743942
+     ],
+     "facing": 180,
+     "width": 50,
+     "depth": 14,
+     "label": "Aws",
+     "strength_n": 61,
+     "conjectural": true
+    },
+    "m-khazraj": {
+     "at": [
+      38.767652,
+      23.743942
+     ],
+     "facing": 180,
+     "width": 110,
+     "depth": 14,
+     "label": "Khazraj",
+     "strength_n": 170,
+     "conjectural": true
+    },
+    "m-zubayr": {
+     "at": [
+      38.764803,
+      23.744122
+     ],
+     "facing": 180,
+     "width": 12,
+     "depth": 5,
+     "label": "Zubayr's horse",
+     "strength_n": 1,
+     "conjectural": true
+    },
+    "m-miqdad": {
+     "at": [
+      38.768733,
+      23.744122
+     ],
+     "facing": 180,
+     "width": 12,
+     "depth": 5,
+     "label": "Miqdad's horse",
+     "strength_n": 1,
+     "conjectural": true
+    },
+    "m-camels": {
+     "at": [
+      38.76667,
+      23.7461
+     ],
+     "label": "Camels",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "side": "m",
+     "type": "march",
+     "path": [
+      [
+       38.764214,
+       23.762108
+      ],
+      [
+       38.764902,
+       23.753115
+      ],
+      [
+       38.765688,
+       23.74592
+      ]
+     ],
+     "label": "Road from the north"
+    }
+   ]
+  },
+  {
+   "id": "quraysh-advance",
+   "title": "The Quraysh come up from Mecca",
+   "time": "Days before 13 March",
+   "narrative": "The Meccan army, about 1,300 strong at the outset with 100 horses, had hurried north to save the caravan. At al-Juhfah word came that the goods were safe, and Banu Zuhrah, some 300 men, turned for home. Amr ibn Hisham would not return: he wanted a feast at Badr to show the tribes who ruled the road. Banu Hashim were pressed to stay. The remaining army, roughly a thousand men, approaches along the Mecca road from the south-east.",
+   "positions": {
+    "q-centre": {
+     "at": [
+      38.777476,
+      23.713095
+     ],
+     "facing": 330,
+     "width": 150,
+     "depth": 25,
+     "label": "Quraysh centre",
+     "strength_n": 300,
+     "frame": false,
+     "conjectural": true
+    },
+    "q-left": {
+     "at": [
+      38.776003,
+      23.712646
+     ],
+     "facing": 330,
+     "width": 130,
+     "depth": 25,
+     "label": "Quraysh left",
+     "strength_n": 300,
+     "frame": false,
+     "conjectural": true
+    },
+    "q-right": {
+     "at": [
+      38.77895,
+      23.713545
+     ],
+     "facing": 330,
+     "width": 130,
+     "depth": 25,
+     "label": "Quraysh right",
+     "strength_n": 300,
+     "frame": false,
+     "conjectural": true
+    },
+    "q-horse": {
+     "at": [
+      38.776985,
+      23.714444
+     ],
+     "facing": 330,
+     "width": 90,
+     "depth": 18,
+     "label": "100 horses",
+     "strength_n": 100,
+     "frame": false,
+     "conjectural": true
+    },
+    "q-amr": {
+     "at": [
+      38.777476,
+      23.714264
+     ],
+     "label": "Amr ibn Hisham",
+     "frame": false,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "side": "q",
+     "type": "march",
+     "path": [
+      [
+       38.792212,
+       23.692861
+      ],
+      [
+       38.784353,
+       23.70635
+      ],
+      [
+       38.777476,
+       23.713095
+      ]
+     ],
+     "label": "Road from Mecca"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.776494,
+      23.715344
+     ],
+     "text": "Banu Zuhrah (c. 300) turn back at al-Juhfah",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "council",
+   "title": "A council of war among the palms",
+   "time": "11-12 March",
+   "narrative": "With the Quraysh near, Muhammad scouts for their camp with Abu Bakr and sends Ali, Zubayr and Sa'd ibn Abi Waqqas ahead; they seize two Meccan water-carriers at the wells, and learn that the main army, not the caravan, lies ahead. At the council Abu Bakr, Umar and Miqdad pledge support, but the Muhajirun are only a third of the men. Muhammad wants the Ansar, who had not sworn to fight beyond Medina, and Sa'd ibn Mu'adh answers for them that they will follow him wherever he leads.",
+   "positions": {
+    "m-sa": {
+     "at": [
+      38.767456,
+      23.744931
+     ],
+     "label": "Sa'd ibn Mu'adh",
+     "conjectural": true
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      38.765688,
+      23.745021
+     ],
+     "text": "Council of war: the Ansar commit",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "wells",
+   "title": "Hubab's plan: seize the nearest well",
+   "time": "Night of 12 March",
+   "narrative": "Marching on, Muhammad first stops at the first well he reaches. Al-Hubab ibn al-Mundhir asks whether this is a divine order or his own opinion; on hearing it is the latter he proposes camping at the well closest to the Quraysh and filling in the others. Muhammad agrees and the move is made at midnight, leaving the enemy without water. Muhammad orders that no one attack without his word, and spends the night praying near a tree.",
+   "positions": {
+    "m-muhajirun": {
+     "at": [
+      38.765884,
+      23.735578
+     ]
+    },
+    "m-aws": {
+     "at": [
+      38.766768,
+      23.735578
+     ]
+    },
+    "m-khazraj": {
+     "at": [
+      38.767849,
+      23.735578
+     ]
+    },
+    "m-zubayr": {
+     "at": [
+      38.765,
+      23.735713
+     ]
+    },
+    "m-miqdad": {
+     "at": [
+      38.76893,
+      23.735713
+     ]
+    },
+    "m-camels": {
+     "at": [
+      38.766965,
+      23.737107
+     ]
+    },
+    "m-sa": {
+     "at": [
+      38.766768,
+      23.736298
+     ]
+    },
+    "m-muhammad": {
+     "at": [
+      38.765688,
+      23.736747
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-muhajirun",
+     "type": "advance",
+     "path": [
+      [
+       38.765688,
+       23.743942
+      ],
+      [
+       38.765884,
+       23.735578
+      ]
+     ]
+    },
+    {
+     "unit": "m-aws",
+     "type": "advance",
+     "path": [
+      [
+       38.766572,
+       23.743942
+      ],
+      [
+       38.766768,
+       23.735578
+      ]
+     ]
+    },
+    {
+     "unit": "m-khazraj",
+     "type": "advance",
+     "path": [
+      [
+       38.767652,
+       23.743942
+      ],
+      [
+       38.767849,
+       23.735578
+      ]
+     ]
+    },
+    {
+     "unit": "m-zubayr",
+     "type": "advance",
+     "path": [
+      [
+       38.764803,
+       23.744122
+      ],
+      [
+       38.765,
+       23.735713
+      ]
+     ]
+    },
+    {
+     "unit": "m-miqdad",
+     "type": "advance",
+     "path": [
+      [
+       38.768733,
+       23.744122
+      ],
+      [
+       38.76893,
+       23.735713
+      ]
+     ]
+    },
+    {
+     "unit": "m-camels",
+     "type": "advance",
+     "path": [
+      [
+       38.76667,
+       23.7461
+      ],
+      [
+       38.766965,
+       23.737107
+      ]
+     ]
+    },
+    {
+     "unit": "m-sa",
+     "type": "advance",
+     "path": [
+      [
+       38.767456,
+       23.744931
+      ],
+      [
+       38.766768,
+       23.736298
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.767259,
+      23.734229
+     ],
+     "text": "The Badr well, held by the Muslims",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "quraysh-arrive",
+   "title": "The Quraysh enter the valley at midnight",
+   "time": "Night, 12-13 March",
+   "narrative": "Rain on the evening of 11 March has softened the slope on which the Meccans must advance. Some Meccans who go to the Muslim well are shot, except Hakim ibn Hizam. Near midnight the Quraysh break camp and enter the valley from the south-east. Umayr ibn Wahb scouts the Muslims, reports about 300 men resolved to die, and finds no reinforcement or ambush. Dissent runs through the Meccan leadership until Amr ibn Hisham appeals to honour and vengeance.",
+   "positions": {
+    "q-left": {
+     "at": [
+      38.765,
+      23.731082
+     ],
+     "facing": 0,
+     "frame": true
+    },
+    "q-centre": {
+     "at": [
+      38.76667,
+      23.731082
+     ],
+     "facing": 0,
+     "frame": true
+    },
+    "q-right": {
+     "at": [
+      38.76834,
+      23.731082
+     ],
+     "facing": 0,
+     "frame": true
+    },
+    "q-horse": {
+     "at": [
+      38.763723,
+      23.730812
+     ],
+     "facing": 0,
+     "frame": true
+    },
+    "q-amr": {
+     "with": "q-centre"
+    },
+    "m-camels": {
+     "state": "hidden"
+    },
+    "m-sa": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "q-left",
+     "type": "march",
+     "path": [
+      [
+       38.776003,
+       23.712646
+      ],
+      [
+       38.765,
+       23.731082
+      ]
+     ]
+    },
+    {
+     "unit": "q-centre",
+     "type": "march",
+     "path": [
+      [
+       38.777476,
+       23.713095
+      ],
+      [
+       38.76667,
+       23.731082
+      ]
+     ]
+    },
+    {
+     "unit": "q-right",
+     "type": "march",
+     "path": [
+      [
+       38.77895,
+       23.713545
+      ],
+      [
+       38.76834,
+       23.731082
+      ]
+     ]
+    },
+    {
+     "unit": "q-horse",
+     "type": "march",
+     "path": [
+      [
+       38.776985,
+       23.714444
+      ],
+      [
+       38.763723,
+       23.730812
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.766474,
+      23.734409
+     ],
+     "text": "Rain softens the ground",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "dawn",
+   "title": "Dawn on 13 March: two lines face each other",
+   "time": "Dawn, 13 March 624",
+   "narrative": "By first light the Muslims stand south of the palms, behind the well they control, facing south, with the dunes on their left and Jabal al-Asfal on their right. The Quraysh are drawn up to the south, uphill of the muddy ground, with their horse on the flank and their camp behind. Roughly 313 face about a thousand. Neither side moves, since Muhammad has forbidden any attack without his word.",
+   "positions": {
+    "q-camp": {
+     "at": [
+      38.771091,
+      23.727484
+     ],
+     "label": "Quraysh camp",
+     "frame": false,
+     "conjectural": true
+    },
+    "m-muhammad": {
+     "at": [
+      38.765589,
+      23.737107
+     ]
+    }
+   },
+   "light": "dawn"
+  },
+  {
+   "id": "aswad",
+   "title": "Al-Aswad and Hamza at the well",
+   "time": "Morning",
+   "narrative": "The fighting opens with a boast. Al-Aswad ibn Abd al-Asad, of Abu Jahl's clan Banu Makhzum, swears to drink from the Muslim well or destroy it or die. Hamza ibn Abd al-Muttalib steps out to meet him; Hamza cuts his leg, then strikes again and kills him close to the water.",
+   "positions": {
+    "q-aswad": {
+     "at": [
+      38.767063,
+      23.733465
+     ],
+     "facing": 0,
+     "width": 6,
+     "depth": 6,
+     "label": "al-Aswad",
+     "strength_n": 1,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "m-hamza": {
+     "at": [
+      38.767161,
+      23.7336
+     ],
+     "facing": 180,
+     "width": 6,
+     "depth": 6,
+     "label": "Hamza",
+     "strength_n": 1,
+     "conjectural": true,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "q-aswad",
+     "type": "advance",
+     "path": [
+      [
+       38.767063,
+       23.732611
+      ],
+      [
+       38.767063,
+       23.733465
+      ]
+     ]
+    },
+    {
+     "unit": "m-hamza",
+     "type": "advance",
+     "path": [
+      [
+       38.767161,
+       23.73351
+      ],
+      [
+       38.767161,
+       23.7336
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.767112,
+      23.733555
+     ],
+     "text": "Hamza kills al-Aswad",
+     "kind": "death",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "champions",
+   "title": "The champions' duels",
+   "time": "Morning",
+   "narrative": "Utba ibn Rabi'a, his brother Shayba and his son al-Walid come out in armour. They refuse three Ansar volunteers, wishing to fight their own tribesmen, so Hamza, Ubayda ibn al-Harith and Ali answer. Ali quickly kills al-Walid and Hamza kills Shayba; Ubayda is badly wounded by Utba, and Hamza and Ali finish Utba and carry Ubayda back, though he dies later. Further single combats mostly go to the Muslims.",
+   "positions": {
+    "q-aswad": {
+     "state": "destroyed"
+    },
+    "m-hamza": {
+     "state": "hidden"
+    },
+    "q-champions": {
+     "at": [
+      38.76667,
+      23.73333
+     ],
+     "facing": 0,
+     "width": 24,
+     "depth": 8,
+     "label": "Utba, Shayba, al-Walid",
+     "strength_n": 3,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "m-champions": {
+     "at": [
+      38.76667,
+      23.733438
+     ],
+     "facing": 180,
+     "width": 24,
+     "depth": 8,
+     "label": "Hamza, Ali, Ubayda",
+     "strength_n": 3,
+     "conjectural": true,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "q-champions",
+     "type": "advance",
+     "path": [
+      [
+       38.76667,
+       23.731801
+      ],
+      [
+       38.76667,
+       23.73333
+      ]
+     ]
+    },
+    {
+     "unit": "m-champions",
+     "type": "advance",
+     "path": [
+      [
+       38.76667,
+       23.734049
+      ],
+      [
+       38.76667,
+       23.733438
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.766965,
+      23.73324
+     ],
+     "text": "Ubayda wounded; Utba, Shayba, al-Walid slain",
+     "kind": "death",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "charge",
+   "title": "Arrows, then the Meccan charge",
+   "time": "Mid-morning",
+   "narrative": "Volleys of arrows pass between the lines, after which the Meccans take the offensive and charge up the slope on the soaked ground. Muhammad prays with his hands raised, his cloak slipping until Abu Bakr replaces it, while the Muslim line holds position under his order and meets the rush with its ranks intact.",
+   "positions": {
+    "q-champions": {
+     "state": "destroyed"
+    },
+    "m-champions": {
+     "state": "ready",
+     "at": [
+      38.766081,
+      23.735398
+     ]
+    },
+    "q-left": {
+     "at": [
+      38.765,
+      23.734049
+     ]
+    },
+    "q-centre": {
+     "at": [
+      38.76667,
+      23.734409
+     ]
+    },
+    "q-right": {
+     "at": [
+      38.76834,
+      23.734049
+     ]
+    },
+    "q-horse": {
+     "at": [
+      38.763723,
+      23.73387
+     ]
+    },
+    "q-amr": {
+     "at": [
+      38.76667,
+      23.73351
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "q-centre",
+     "type": "fire",
+     "path": [
+      [
+       38.76667,
+       23.731082
+      ],
+      [
+       38.76667,
+       23.735398
+      ]
+     ],
+     "label": "Arrows"
+    },
+    {
+     "unit": "m-aws",
+     "type": "fire",
+     "path": [
+      [
+       38.766768,
+       23.735578
+      ],
+      [
+       38.76667,
+       23.731981
+      ]
+     ],
+     "label": "Arrows"
+    },
+    {
+     "unit": "q-left",
+     "type": "charge",
+     "path": [
+      [
+       38.765,
+       23.731082
+      ],
+      [
+       38.765,
+       23.734049
+      ]
+     ]
+    },
+    {
+     "unit": "q-centre",
+     "type": "charge",
+     "path": [
+      [
+       38.76667,
+       23.731082
+      ],
+      [
+       38.76667,
+       23.734409
+      ]
+     ]
+    },
+    {
+     "unit": "q-right",
+     "type": "charge",
+     "path": [
+      [
+       38.76834,
+       23.731082
+      ],
+      [
+       38.76834,
+       23.734049
+      ]
+     ]
+    },
+    {
+     "unit": "q-horse",
+     "type": "charge",
+     "path": [
+      [
+       38.763723,
+       23.730812
+      ],
+      [
+       38.763723,
+       23.73387
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "counter",
+   "title": "Muhammad gives the order to counter-attack",
+   "time": "Late morning",
+   "narrative": "Muhammad throws a handful of pebbles toward the enemy and calls out against their faces. The Muslims answer with a cry for the victorious to strike, and spring forward. The two lines grapple around the well, but the Meccans, short of heart and short of water, give way almost at once.",
+   "positions": {
+    "q-aswad": {
+     "state": "hidden"
+    },
+    "q-champions": {
+     "state": "hidden"
+    },
+    "m-champions": {
+     "state": "hidden"
+    },
+    "q-left": {
+     "state": "engaged"
+    },
+    "q-centre": {
+     "state": "engaged"
+    },
+    "q-right": {
+     "state": "engaged"
+    },
+    "m-muhajirun": {
+     "at": [
+      38.764607,
+      23.734251
+     ],
+     "state": "engaged"
+    },
+    "m-aws": {
+     "at": [
+      38.76667,
+      23.734611
+     ],
+     "state": "engaged"
+    },
+    "m-khazraj": {
+     "at": [
+      38.76834,
+      23.734251
+     ],
+     "state": "engaged"
+    },
+    "m-zubayr": {
+     "at": [
+      38.763723,
+      23.734139
+     ],
+     "state": "engaged"
+    },
+    "m-miqdad": {
+     "at": [
+      38.769224,
+      23.734139
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-muhajirun",
+     "type": "attack",
+     "path": [
+      [
+       38.765884,
+       23.735578
+      ],
+      [
+       38.764607,
+       23.734251
+      ]
+     ]
+    },
+    {
+     "unit": "m-aws",
+     "type": "attack",
+     "path": [
+      [
+       38.766768,
+       23.735578
+      ],
+      [
+       38.76667,
+       23.734611
+      ]
+     ]
+    },
+    {
+     "unit": "m-khazraj",
+     "type": "attack",
+     "path": [
+      [
+       38.767849,
+       23.735578
+      ],
+      [
+       38.76834,
+       23.734251
+      ]
+     ]
+    },
+    {
+     "unit": "m-zubayr",
+     "type": "charge",
+     "path": [
+      [
+       38.765,
+       23.735713
+      ],
+      [
+       38.763723,
+       23.734139
+      ]
+     ]
+    },
+    {
+     "unit": "m-miqdad",
+     "type": "charge",
+     "path": [
+      [
+       38.76893,
+       23.735713
+      ],
+      [
+       38.769224,
+       23.734139
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.76667,
+      23.73396
+     ],
+     "text": "Muhammad throws the pebbles; counter-attack",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "rout",
+   "title": "The Meccans break and flee",
+   "time": "Midday-early afternoon",
+   "narrative": "The Quraysh line breaks and the army runs back toward the Mecca road. Amr ibn Hisham, Umayya ibn Khalaf and other leaders are killed and some seventy men are taken prisoner. Nadr ibn al-Harith and Uqba ibn Abi Mu'ayt also die, whether in the fighting or by execution as captives, as the sources differ. The whole fight lasts only a few hours and is over by the early afternoon.",
+   "positions": {
+    "q-left": {
+     "at": [
+      38.763723,
+      23.725236
+     ],
+     "state": "routed"
+    },
+    "q-centre": {
+     "at": [
+      38.767652,
+      23.724337
+     ],
+     "state": "routed"
+    },
+    "q-right": {
+     "at": [
+      38.771091,
+      23.724786
+     ],
+     "state": "routed"
+    },
+    "q-horse": {
+     "at": [
+      38.765688,
+      23.723437
+     ],
+     "state": "routed"
+    },
+    "q-amr": {
+     "at": [
+      38.76667,
+      23.73315
+     ],
+     "state": "killed"
+    },
+    "m-muhajirun": {
+     "at": [
+      38.764214,
+      23.730632
+     ],
+     "state": "ready"
+    },
+    "m-aws": {
+     "at": [
+      38.766179,
+      23.730812
+     ],
+     "state": "ready"
+    },
+    "m-khazraj": {
+     "at": [
+      38.768144,
+      23.730452
+     ],
+     "state": "ready"
+    },
+    "m-zubayr": {
+     "at": [
+      38.763232,
+      23.729733
+     ],
+     "state": "ready"
+    },
+    "m-miqdad": {
+     "at": [
+      38.769617,
+      23.729553
+     ],
+     "state": "ready"
+    },
+    "q-prisoners": {
+     "at": [
+      38.766179,
+      23.729283
+     ],
+     "label": "c. 70 prisoners",
+     "state": "captured",
+     "by": "m",
+     "strength_n": 70,
+     "conjectural": true
+    },
+    "q-camp": {
+     "state": "captured",
+     "by": "m"
+    }
+   },
+   "moves": [
+    {
+     "unit": "q-left",
+     "type": "rout",
+     "path": [
+      [
+       38.765,
+       23.734049
+      ],
+      [
+       38.763723,
+       23.725236
+      ]
+     ]
+    },
+    {
+     "unit": "q-centre",
+     "type": "rout",
+     "path": [
+      [
+       38.76667,
+       23.734409
+      ],
+      [
+       38.767652,
+       23.724337
+      ]
+     ]
+    },
+    {
+     "unit": "q-right",
+     "type": "rout",
+     "path": [
+      [
+       38.76834,
+       23.734049
+      ],
+      [
+       38.771091,
+       23.724786
+      ]
+     ]
+    },
+    {
+     "unit": "q-horse",
+     "type": "rout",
+     "path": [
+      [
+       38.763723,
+       23.73387
+      ],
+      [
+       38.765688,
+       23.723437
+      ]
+     ]
+    },
+    {
+     "unit": "m-muhajirun",
+     "type": "pursuit",
+     "path": [
+      [
+       38.764607,
+       23.734251
+      ],
+      [
+       38.764214,
+       23.730632
+      ]
+     ]
+    },
+    {
+     "unit": "m-aws",
+     "type": "pursuit",
+     "path": [
+      [
+       38.76667,
+       23.734611
+      ],
+      [
+       38.766179,
+       23.730812
+      ]
+     ]
+    },
+    {
+     "unit": "m-khazraj",
+     "type": "pursuit",
+     "path": [
+      [
+       38.76834,
+       23.734251
+      ],
+      [
+       38.768144,
+       23.730452
+      ]
+     ]
+    },
+    {
+     "unit": "m-zubayr",
+     "type": "pursuit",
+     "path": [
+      [
+       38.763723,
+       23.734139
+      ],
+      [
+       38.763232,
+       23.729733
+      ]
+     ]
+    },
+    {
+     "unit": "m-miqdad",
+     "type": "pursuit",
+     "path": [
+      [
+       38.769224,
+       23.734139
+      ],
+      [
+       38.769617,
+       23.729553
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.76667,
+      23.73306
+     ],
+     "text": "Amr ibn Hisham killed",
+     "kind": "death",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "The dead are buried and the prisoners taken",
+   "time": "14-16 March 624",
+   "narrative": "The Muslim dead number fourteen, six Muhajirun and eight Ansar. About seventy Meccans were killed, and their bodies were thrown into a well on the Mecca road. Three days after the battle Muhammad starts back for Medina with the captives, whom Abu Bakr's counsel saves from execution: most are ransomed, and literate ones may pay by teaching ten people to read and write. Badr makes Muhammad a leader to be reckoned with across Arabia.",
+   "positions": {
+    "m-muhajirun": {
+     "at": [
+      38.766081,
+      23.73387
+     ],
+     "facing": 0
+    },
+    "m-aws": {
+     "at": [
+      38.766965,
+      23.734049
+     ],
+     "facing": 0
+    },
+    "m-khazraj": {
+     "at": [
+      38.767849,
+      23.734229
+     ],
+     "facing": 0
+    },
+    "m-zubayr": {
+     "at": [
+      38.765098,
+      23.734139
+     ],
+     "facing": 0
+    },
+    "m-miqdad": {
+     "at": [
+      38.768831,
+      23.734319
+     ],
+     "facing": 0
+    },
+    "q-prisoners": {
+     "at": [
+      38.766965,
+      23.73369
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-muhajirun",
+     "type": "march",
+     "path": [
+      [
+       38.764214,
+       23.730632
+      ],
+      [
+       38.766081,
+       23.73387
+      ]
+     ]
+    },
+    {
+     "unit": "m-aws",
+     "type": "march",
+     "path": [
+      [
+       38.766179,
+       23.730812
+      ],
+      [
+       38.766965,
+       23.734049
+      ]
+     ]
+    },
+    {
+     "unit": "m-khazraj",
+     "type": "march",
+     "path": [
+      [
+       38.768144,
+       23.730452
+      ],
+      [
+       38.767849,
+       23.734229
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.76667,
+      23.727035
+     ],
+     "text": "Meccan dead thrown in a well",
+     "kind": "death",
+     "conjectural": true
+    },
+    {
+     "at": [
+      38.765196,
+      23.744122
+     ],
+     "text": "Return to Medina",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1778 @@
+{
+ "schema": 3,
+ "slug": "battle-of-friedland",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Friedland",
+  "wikidata": "Q241108"
+ },
+ "title": "Battle of Friedland",
+ "date_label": "14 June 1807",
+ "year": 1807,
+ "intro": "On 14 June 1807, near the East Prussian town of Friedland on the Alle (now Pravdinsk in the Kaliningrad\n        Oblast), Napoleon's army broke Bennigsen's Russians. Bennigsen thought Lannes's corps stood alone and sent\n        his army over the river to destroy it. Lannes held on all morning until Napoleon came up with the main\n        army. By the evening some 80,000 French faced about 50,000 Russians whose only way out was the bottleneck\n        of the town and its bridges. At five o'clock Ney attacked the Russian left in the river bends, Sénarmont's\n        massed guns shattered the Russian defence at case-shot range, and the army fled across the Alle in ruins.\n        The defeat drove Tsar Alexander to the talks at Tilsit.",
+ "outcome": "Decisive French victory. The Russian army was routed over the Alle, and the Tilsit settlements ended the War of the Fourth Coalition.",
+ "uncertainty": "Heinrichsdorf, Posthenen and the Posthenen mill-stream could not be located by the place\n        tools, so their positions and the line of the stream are reconstructed from the narrative and marked\n        conjectural. Unit frontages, the depths of the lines and the exact courses of the French reserve are\n        schematic: sources give corps names, not coordinates. Casualty figures vary widely, particularly for\n        the Russians (20,000 to 40,000), and the sources do not fix the timing of every phase.",
+ "sources": [
+  {
+   "title": "Battle of Friedland — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Friedland",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "French Empire and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "First French Empire",
+    "wikidata": "Q71084"
+   },
+   "contingents": [
+    {
+     "id": "saxony",
+     "name": "Kingdom of Saxony",
+     "wikidata": "Q153015"
+    }
+   ],
+   "commanders": [
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "Emperor"
+    },
+    {
+     "name": "Jean Lannes",
+     "wikidata": "Q273032",
+     "role": "Marshal"
+    },
+    {
+     "name": "Michel Ney",
+     "wikidata": "Q40756",
+     "role": "Marshal"
+    },
+    {
+     "name": "Édouard Mortier",
+     "wikidata": "Q273883",
+     "role": "Marshal"
+    },
+    {
+     "name": "Claude Victor-Perrin",
+     "wikidata": "Q372750",
+     "role": "Marshal"
+    },
+    {
+     "name": "Emmanuel de Grouchy",
+     "wikidata": "Q333821",
+     "role": "cavalry general"
+    },
+    {
+     "name": "Alexandre-Antoine Hureau de Sénarmont",
+     "wikidata": "Q2833336",
+     "role": "artillery general"
+    }
+   ],
+   "strength": "80,000 (65,000 engaged); 118 guns",
+   "losses": "8,000 to 10,000"
+  },
+  {
+   "id": "b",
+   "name": "Russian Empire",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Russian Empire",
+    "wikidata": "Q34266"
+   },
+   "commanders": [
+    {
+     "name": "Levin August von Bennigsen",
+     "wikidata": "Q57777",
+     "role": "commander"
+    },
+    {
+     "name": "Pyotr Bagration",
+     "wikidata": "Q239260",
+     "role": "general"
+    },
+    {
+     "name": "Andrei Gorchakov",
+     "wikidata": "Q1976235",
+     "role": "general"
+    },
+    {
+     "name": "Dmitry Golitsyn",
+     "wikidata": "Q606448",
+     "role": "cavalry general"
+    }
+   ],
+   "strength": "46,000 to 60,000; 120 guns",
+   "losses": "20,000 to 40,000; about 80 guns"
+  }
+ ],
+ "units": [
+  {
+   "id": "ru-advance",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Golitsyn's advance guard"
+  },
+  {
+   "id": "ru-main",
+   "side": "b",
+   "kind": "army",
+   "label": "Bennigsen's main body"
+  },
+  {
+   "id": "ru-bridges",
+   "side": "b",
+   "kind": "baggage",
+   "label": "Pontoon bridges"
+  },
+  {
+   "id": "ru-skirm",
+   "side": "b",
+   "kind": "light_infantry",
+   "label": "Russian skirmishers"
+  },
+  {
+   "id": "ru-left",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Russian left wing"
+  },
+  {
+   "id": "ru-centre",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Russian centre"
+  },
+  {
+   "id": "ru-right",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Russian right wing"
+  },
+  {
+   "id": "ru-cav-right",
+   "side": "b",
+   "kind": "cavalry",
+   "label": "Cavalry of the right"
+  },
+  {
+   "id": "ru-cossacks",
+   "side": "b",
+   "kind": "light_cavalry",
+   "label": "Cossacks"
+  },
+  {
+   "id": "ru-reserve-cav",
+   "side": "b",
+   "kind": "heavy_cavalry",
+   "label": "Russian reserve cavalry"
+  },
+  {
+   "id": "ru-batteries",
+   "side": "b",
+   "kind": "artillery",
+   "label": "Batteries beyond the Alle"
+  },
+  {
+   "id": "ru-bennigsen",
+   "side": "b",
+   "kind": "commander",
+   "label": "Bennigsen"
+  },
+  {
+   "id": "fr-lannes",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Lannes's corps"
+  },
+  {
+   "id": "fr-lannes-cav",
+   "side": "a",
+   "kind": "cavalry",
+   "label": "Lannes's cavalry"
+  },
+  {
+   "id": "fr-lannes-wood",
+   "side": "a",
+   "kind": "light_infantry",
+   "label": "Skirmishers in the wood"
+  },
+  {
+   "id": "fr-grouchy",
+   "side": "a",
+   "kind": "heavy_cavalry",
+   "label": "Grouchy and Nansouty"
+  },
+  {
+   "id": "fr-mortier",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Mortier's corps"
+  },
+  {
+   "id": "fr-ney",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Ney's corps"
+  },
+  {
+   "id": "fr-marchand",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Marchand's division"
+  },
+  {
+   "id": "fr-bisson",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Bisson's division"
+  },
+  {
+   "id": "fr-victor",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Victor's I Corps"
+  },
+  {
+   "id": "fr-guard",
+   "side": "a",
+   "kind": "heavy_infantry",
+   "label": "Imperial Guard"
+  },
+  {
+   "id": "fr-cav-reserve",
+   "side": "a",
+   "kind": "heavy_cavalry",
+   "label": "Cavalry reserve"
+  },
+  {
+   "id": "fr-guns",
+   "side": "a",
+   "kind": "artillery",
+   "label": "French grand battery"
+  },
+  {
+   "id": "fr-dragoons",
+   "side": "a",
+   "kind": "cavalry",
+   "label": "Latour-Maubourg's dragoons"
+  },
+  {
+   "id": "fr-dupont",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Dupont's division"
+  },
+  {
+   "id": "fr-senarmont",
+   "side": "a",
+   "kind": "artillery",
+   "label": "Sénarmont's guns"
+  },
+  {
+   "id": "fr-napoleon",
+   "side": "a",
+   "kind": "commander",
+   "label": "Napoleon"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "alle",
+   "kind": "river",
+   "label": "Alle",
+   "line": [
+    [
+     21.0018,
+     54.43906
+    ],
+    [
+     21.02905,
+     54.44635
+    ],
+    [
+     21.01739,
+     54.46274
+    ],
+    [
+     21.02987,
+     54.47265
+    ],
+    [
+     21.06068,
+     54.47269
+    ],
+    [
+     21.06476,
+     54.49086
+    ],
+    [
+     21.07536,
+     54.48826
+    ],
+    [
+     21.07472,
+     54.47586
+    ]
+   ]
+  },
+  {
+   "id": "alle-south",
+   "kind": "river",
+   "label": "Alle",
+   "line": [
+    [
+     21.01571,
+     54.33146
+    ],
+    [
+     21.02385,
+     54.33897
+    ],
+    [
+     21.01844,
+     54.3519
+    ],
+    [
+     21.03462,
+     54.36451
+    ],
+    [
+     21.02364,
+     54.37151
+    ],
+    [
+     21.02811,
+     54.37943
+    ],
+    [
+     21.01508,
+     54.38303
+    ],
+    [
+     21.02303,
+     54.39896
+    ],
+    [
+     21.00103,
+     54.40563
+    ],
+    [
+     21.01744,
+     54.4228
+    ],
+    [
+     21.01444,
+     54.43347
+    ],
+    [
+     21.0018,
+     54.43906
+    ]
+   ]
+  },
+  {
+   "id": "friedland",
+   "kind": "town",
+   "label": "Friedland",
+   "at": [
+    21.01834,
+    54.4463
+   ]
+  },
+  {
+   "id": "sortlack",
+   "kind": "woods",
+   "label": "Sortlack wood",
+   "area": [
+    [
+     21.012149,
+     54.426515
+    ],
+    [
+     21.011833,
+     54.428377
+    ],
+    [
+     21.010907,
+     54.430112
+    ],
+    [
+     21.009433,
+     54.431602
+    ],
+    [
+     21.007512,
+     54.432746
+    ],
+    [
+     21.005275,
+     54.433464
+    ],
+    [
+     21.002874,
+     54.43371
+    ],
+    [
+     21.000473,
+     54.433464
+    ],
+    [
+     20.998236,
+     54.432746
+    ],
+    [
+     20.996315,
+     54.431602
+    ],
+    [
+     20.994841,
+     54.430112
+    ],
+    [
+     20.993915,
+     54.428377
+    ],
+    [
+     20.993599,
+     54.426515
+    ],
+    [
+     20.993915,
+     54.424653
+    ],
+    [
+     20.994841,
+     54.422918
+    ],
+    [
+     20.996315,
+     54.421428
+    ],
+    [
+     20.998236,
+     54.420284
+    ],
+    [
+     21.000473,
+     54.419566
+    ],
+    [
+     21.002874,
+     54.41932
+    ],
+    [
+     21.005275,
+     54.419566
+    ],
+    [
+     21.007512,
+     54.420284
+    ],
+    [
+     21.009433,
+     54.421428
+    ],
+    [
+     21.010907,
+     54.422918
+    ],
+    [
+     21.011833,
+     54.424653
+    ]
+   ]
+  },
+  {
+   "id": "schwonau",
+   "kind": "village",
+   "label": "Schwonau",
+   "at": [
+    20.944565,
+    54.483082
+   ]
+  },
+  {
+   "id": "heinrichsdorf",
+   "kind": "village",
+   "label": "Heinrichsdorf",
+   "at": [
+    20.941008,
+    54.464286
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "posthenen",
+   "kind": "village",
+   "label": "Posthenen",
+   "at": [
+    20.964207,
+    54.435508
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "millstream",
+   "kind": "stream",
+   "label": "Posthenen mill-stream",
+   "line": [
+    [
+     20.964207,
+     54.435508
+    ],
+    [
+     20.981221,
+     54.438656
+    ],
+    [
+     20.99978,
+     54.442253
+    ],
+    [
+     21.0137,
+     54.444052
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "hr-road",
+   "kind": "road",
+   "label": "Heinrichsdorf road",
+   "line": [
+    [
+     20.941008,
+     54.464286
+    ],
+    [
+     20.971941,
+     54.454394
+    ],
+    [
+     20.99978,
+     54.448548
+    ],
+    [
+     21.01834,
+     54.4463
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "eve",
+   "title": "Lannes meets the Russians",
+   "time": "13 June, evening",
+   "narrative": "Bennigsen's army had marched north along the Alle toward Wehlau, but on the 13th he saw what looked like a small, isolated French force at Friedland and meant to crush it. General Golitsyn drove off the French cavalry outposts and the Russians began to occupy the town that night. Lannes's advance corps held the ground west of the town in front of the Sortlack wood, and his aides galloped off to find Napoleon, who was marching with the rest of the army on separate roads.",
+   "positions": {
+    "ru-advance": {
+     "at": [
+      21.010607,
+      54.444501
+     ],
+     "width": 500,
+     "depth": 50,
+     "facing": 231
+    },
+    "ru-main": {
+     "at": [
+      21.052366,
+      54.440904
+     ],
+     "facing": 270,
+     "width": 1400,
+     "depth": 300,
+     "frame": false
+    },
+    "fr-lannes": {
+     "at": [
+      20.967797,
+      54.431809
+     ],
+     "width": 1500,
+     "depth": 60,
+     "facing": 51
+    },
+    "fr-lannes-cav": {
+     "at": [
+      20.950515,
+      54.445652
+     ],
+     "width": 600,
+     "depth": 40,
+     "facing": 51
+    },
+    "ru-bridges": {
+     "at": [
+      21.022207,
+      54.444052
+     ],
+     "facing": 270,
+     "width": 200,
+     "depth": 60
+    }
+   }
+  },
+  {
+   "id": "sortlack",
+   "title": "Fighting in the Sortlack wood",
+   "time": "14 June, early hours",
+   "narrative": "In the first hours of the 14th the French and Russians clashed in the Sortlack wood and in front of Posthenen. Lannes had never more than about 26,000 men, yet he showed a bold front and moved his troops to wherever the Russians pressed, forcing Bennigsen to feed more and more men across the Alle to dislodge him. A heavy, indecisive skirmish fire raged among the trees.",
+   "positions": {
+    "fr-lannes-wood": {
+     "at": [
+      21.001327,
+      54.426515
+     ],
+     "width": 500,
+     "depth": 60,
+     "facing": 51,
+     "state": "engaged"
+    },
+    "ru-skirm": {
+     "at": [
+      21.008287,
+      54.427414
+     ],
+     "width": 500,
+     "depth": 30,
+     "facing": 231,
+     "state": "engaged"
+    },
+    "fr-lannes": {
+     "at": [
+      20.973806,
+      54.434638
+     ],
+     "width": 1200,
+     "state": "engaged"
+    },
+    "ru-advance": {
+     "at": [
+      20.99625,
+      54.435949
+     ],
+     "width": 900,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-lannes",
+     "type": "advance",
+     "path": [
+      [
+       20.967797,
+       54.431809
+      ],
+      [
+       20.973806,
+       54.434638
+      ]
+     ]
+    },
+    {
+     "unit": "ru-advance",
+     "type": "advance",
+     "path": [
+      [
+       21.010607,
+       54.444501
+      ],
+      [
+       20.99625,
+       54.435949
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      21.00442,
+      54.426515
+     ],
+     "text": "Sortlack wood: skirmish fire",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "russians-form",
+   "title": "The Russian army forms west of the river",
+   "time": "c. 6:00",
+   "narrative": "By six in the morning Bennigsen had close to 50,000 men over the Alle and drawn up west of Friedland. His infantry stood in two lines between the Heinrichsdorf road and the upper bends of the river, with the guns among them. Cavalry and Cossacks prolonged the right toward the wood north-east of Heinrichsdorf, and batteries on the far bank covered the left. Every pontoon bridge was at the bottleneck of Friedland itself, so the whole army had its back to a single crossing.",
+   "positions": {
+    "ru-left": {
+     "at": [
+      21.001589,
+      54.433257
+     ],
+     "width": 800,
+     "depth": 90,
+     "facing": 231
+    },
+    "ru-centre": {
+     "at": [
+      20.991374,
+      54.440594
+     ],
+     "width": 1300,
+     "depth": 90,
+     "facing": 231
+    },
+    "ru-right": {
+     "at": [
+      20.980187,
+      54.44863
+     ],
+     "width": 1000,
+     "depth": 90,
+     "facing": 231
+    },
+    "ru-cav-right": {
+     "at": [
+      20.965737,
+      54.456865
+     ],
+     "width": 1100,
+     "depth": 60,
+     "facing": 231
+    },
+    "ru-cossacks": {
+     "at": [
+      20.95372,
+      54.463354
+     ],
+     "width": 700,
+     "depth": 40,
+     "facing": 231
+    },
+    "ru-reserve-cav": {
+     "at": [
+      20.999329,
+      54.442025
+     ],
+     "width": 1000,
+     "depth": 60,
+     "facing": 231
+    },
+    "ru-batteries": {
+     "at": [
+      21.03226,
+      54.424716
+     ],
+     "width": 600,
+     "depth": 40,
+     "facing": 270
+    },
+    "ru-main": {
+     "state": "hidden"
+    },
+    "ru-advance": {
+     "state": "hidden"
+    },
+    "ru-skirm": {
+     "state": "hidden"
+    },
+    "ru-bennigsen": {
+     "with": "ru-centre"
+    }
+   }
+  },
+  {
+   "id": "heinrichsdorf",
+   "title": "The race for Heinrichsdorf",
+   "time": "Morning",
+   "narrative": "Both sides used their cavalry freely to cover the forming of their lines. At the north-western end of the field the French horse under Grouchy and Nansouty won the race for Heinrichsdorf, and the head of Mortier's corps, French and Poles, appeared there and drove the Cossacks out of Schwonau. Lannes held on in the centre. Bennigsen, with the river behind him, now had to fight.",
+   "positions": {
+    "fr-grouchy": {
+     "at": [
+      20.936368,
+      54.45979
+     ],
+     "width": 800,
+     "depth": 50,
+     "facing": 51
+    },
+    "fr-mortier": {
+     "at": [
+      20.939461,
+      54.466984
+     ],
+     "width": 1100,
+     "depth": 60,
+     "facing": 51,
+     "conjectural": true
+    },
+    "ru-cossacks": {
+     "at": [
+      20.951834,
+      54.482273
+     ],
+     "width": 500,
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-cossacks",
+     "type": "retreat",
+     "path": [
+      [
+       20.95372,
+       54.463354
+      ],
+      [
+       20.951834,
+       54.482273
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.944565,
+      54.483082
+     ],
+     "text": "Cossacks cleared from Schwonau",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "noon",
+   "title": "Napoleon arrives and gives his orders",
+   "time": "Noon",
+   "narrative": "About midday Napoleon came up with some 40,000 men. He put Ney between Posthenen and the Sortlack wood, Lannes closing up on his left to make the centre, and Mortier at Heinrichsdorf as the left wing. Victor's corps and the Imperial Guard waited in reserve behind Posthenen, with cavalry massed at Heinrichsdorf. He saw at once that the Russian left was cramped in the narrow tongue between the river and the Posthenen mill-stream, and chose it as the point of attack.",
+   "positions": {
+    "fr-ney": {
+     "at": [
+      20.982705,
+      54.426103
+     ],
+     "width": 1500,
+     "depth": 70,
+     "facing": 51
+    },
+    "fr-lannes": {
+     "at": [
+      20.961216,
+      54.437965
+     ],
+     "width": 1400,
+     "state": "ready"
+    },
+    "fr-victor": {
+     "at": [
+      20.944101,
+      54.437307
+     ],
+     "width": 900,
+     "depth": 80,
+     "facing": 51,
+     "conjectural": true
+    },
+    "fr-guard": {
+     "at": [
+      20.937915,
+      54.442703
+     ],
+     "width": 700,
+     "depth": 70,
+     "facing": 51,
+     "conjectural": true
+    },
+    "fr-cav-reserve": {
+     "at": [
+      20.931728,
+      54.463387
+     ],
+     "width": 900,
+     "depth": 60,
+     "facing": 51,
+     "conjectural": true
+    },
+    "fr-napoleon": {
+     "with": "fr-victor"
+    },
+    "fr-lannes-wood": {
+     "state": "ready"
+    },
+    "fr-grouchy": {
+     "at": [
+      20.941008,
+      54.465186
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-lannes",
+     "type": "advance",
+     "path": [
+      [
+       20.973806,
+       54.434638
+      ],
+      [
+       20.961216,
+       54.437965
+      ]
+     ]
+    },
+    {
+     "unit": "fr-grouchy",
+     "type": "advance",
+     "path": [
+      [
+       20.936368,
+       54.45979
+      ],
+      [
+       20.941008,
+       54.465186
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "afternoon",
+   "title": "A long afternoon of preparation",
+   "time": "Afternoon",
+   "narrative": "Napoleon spent the afternoon forming up the newly arrived columns, with an artillery bombardment covering the deployment. By now about 80,000 French were on the west bank against roughly 50,000 Russians, and Bennigsen, in poor health, took no step to pull his army back over the river. His guns and those of Lannes and Mortier traded fire while the Russians stayed pressed together in front of the town. Many French and Russian detachments were still away toward Königsberg.",
+   "positions": {
+    "fr-guns": {
+     "at": [
+      20.977783,
+      54.435353
+     ],
+     "width": 700,
+     "depth": 30,
+     "facing": 51
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-guns",
+     "type": "fire",
+     "path": [
+      [
+       20.977783,
+       54.435353
+      ],
+      [
+       20.991374,
+       54.440594
+      ]
+     ],
+     "label": "bombardment"
+    },
+    {
+     "unit": "ru-batteries",
+     "type": "fire",
+     "path": [
+      [
+       21.03226,
+       54.424716
+      ],
+      [
+       20.982705,
+       54.426103
+      ]
+     ],
+     "label": "fire"
+    }
+   ]
+  },
+  {
+   "id": "ney-attack",
+   "title": "Ney storms the Sortlack wood",
+   "time": "c. 17:00",
+   "narrative": "At five o'clock all was ready. Ney, preceded by heavy artillery fire, quickly carried the Sortlack wood and pushed on toward the Alle. Marchand's division on the right drove part of the Russian left into the river at Sortlack, while Bisson's division advanced on the left. The Russian left, jammed into the bends of the Alle, began to lose its shape.",
+   "positions": {
+    "fr-marchand": {
+     "at": [
+      21.003792,
+      54.430245
+     ],
+     "width": 700,
+     "depth": 60,
+     "facing": 51,
+     "state": "engaged"
+    },
+    "fr-bisson": {
+     "at": [
+      20.99601,
+      54.435836
+     ],
+     "width": 700,
+     "depth": 60,
+     "facing": 51,
+     "state": "engaged"
+    },
+    "fr-ney": {
+     "state": "hidden"
+    },
+    "ru-left": {
+     "state": "wavering",
+     "at": [
+      21.003878,
+      54.433756
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-marchand",
+     "type": "attack",
+     "path": [
+      [
+       20.996095,
+       54.427201
+      ],
+      [
+       21.003792,
+       54.430245
+      ]
+     ]
+    },
+    {
+     "unit": "fr-bisson",
+     "type": "attack",
+     "path": [
+      [
+       20.986625,
+       54.432575
+      ],
+      [
+       20.99601,
+       54.435836
+      ]
+     ]
+    },
+    {
+     "unit": "ru-left",
+     "type": "retreat",
+     "path": [
+      [
+       21.001589,
+       54.433257
+      ],
+      [
+       21.003878,
+       54.433756
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      21.0137,
+      54.428314
+     ],
+     "text": "Part of the Russian left driven into the river",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "cav-charge",
+   "title": "Russian cavalry charges the gap",
+   "time": "Evening",
+   "narrative": "A furious Russian cavalry charge struck into the gap between Marchand and Bisson. The dragoon division of Latour-Maubourg met and repulsed it. The Russians were by now huddled in the bends of the river, presenting a dense target for the guns of Ney and of the general reserve.",
+   "positions": {
+    "ru-reserve-cav": {
+     "at": [
+      20.996153,
+      54.433589
+     ],
+     "width": 800,
+     "state": "engaged"
+    },
+    "fr-dragoons": {
+     "at": [
+      20.99641,
+      54.431976
+     ],
+     "width": 700,
+     "depth": 50,
+     "facing": 51,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-reserve-cav",
+     "type": "charge",
+     "path": [
+      [
+       20.999329,
+       54.442025
+      ],
+      [
+       20.996153,
+       54.433589
+      ]
+     ]
+    },
+    {
+     "unit": "fr-dragoons",
+     "type": "attack",
+     "path": [
+      [
+       20.988599,
+       54.428299
+      ],
+      [
+       20.99641,
+       54.431976
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.996525,
+      54.432608
+     ],
+     "text": "Latour-Maubourg's dragoons hold the gap",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "counter",
+   "title": "Bennigsen's reserve cavalry drives Ney back",
+   "time": "Evening",
+   "narrative": "Ney's attack came to a halt, and Bennigsen's reserve cavalry then charged with great effect and drove his tired infantry back in disorder. As at Eylau, the coming of night seemed to rule out a clean decision, but on dry ground in June the old mobility of the French army counted for more.",
+   "positions": {
+    "ru-reserve-cav": {
+     "at": [
+      20.989028,
+      54.433706
+     ]
+    },
+    "fr-marchand": {
+     "at": [
+      20.996696,
+      54.427484
+     ],
+     "state": "wavering"
+    },
+    "fr-bisson": {
+     "at": [
+      20.987712,
+      54.432508
+     ],
+     "state": "wavering"
+    },
+    "fr-dragoons": {
+     "at": [
+      20.992204,
+      54.429996
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-reserve-cav",
+     "type": "advance",
+     "path": [
+      [
+       20.996153,
+       54.433589
+      ],
+      [
+       20.989028,
+       54.433706
+      ]
+     ]
+    },
+    {
+     "unit": "fr-marchand",
+     "type": "retreat",
+     "path": [
+      [
+       21.003792,
+       54.430245
+      ],
+      [
+       20.996696,
+       54.427484
+      ]
+     ]
+    },
+    {
+     "unit": "fr-bisson",
+     "type": "retreat",
+     "path": [
+      [
+       20.99601,
+       54.435836
+      ],
+      [
+       20.987712,
+       54.432508
+      ]
+     ]
+    },
+    {
+     "unit": "fr-dragoons",
+     "type": "retreat",
+     "path": [
+      [
+       20.99641,
+       54.431976
+      ],
+      [
+       20.992204,
+       54.429996
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.993749,
+      54.432458
+     ],
+     "text": "Ney thrown back in disorder",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "senarmont",
+   "title": "Sénarmont's guns at case-shot range",
+   "time": "c. 18:00–19:00",
+   "narrative": "Dupont's division advanced rapidly from Posthenen and the French cavalry divisions drove the Russian squadrons back into the congested infantry along the bank. Then the artillery general Sénarmont ran a mass of guns forward to case-shot range. The canister tore the Russian ranks apart and within minutes the defence of the left collapsed.",
+   "positions": {
+    "fr-dupont": {
+     "at": [
+      20.978098,
+      54.440128
+     ],
+     "width": 800,
+     "depth": 60,
+     "facing": 51,
+     "state": "engaged"
+    },
+    "fr-senarmont": {
+     "at": [
+      20.985966,
+      54.438048
+     ],
+     "width": 500,
+     "depth": 30,
+     "facing": 51,
+     "state": "engaged"
+    },
+    "fr-cav-reserve": {
+     "at": [
+      20.987082,
+      54.435103
+     ],
+     "state": "engaged"
+    },
+    "ru-reserve-cav": {
+     "state": "routed",
+     "at": [
+      21.004107,
+      54.43502
+     ]
+    },
+    "ru-left": {
+     "state": "routed",
+     "at": [
+      21.008456,
+      54.434754
+     ]
+    },
+    "fr-marchand": {
+     "state": "engaged",
+     "at": [
+      20.99993,
+      54.430162
+     ]
+    },
+    "fr-bisson": {
+     "state": "engaged",
+     "at": [
+      20.993005,
+      54.434421
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-dupont",
+     "type": "advance",
+     "path": [
+      [
+       20.964593,
+       54.438398
+      ],
+      [
+       20.978098,
+       54.440128
+      ]
+     ]
+    },
+    {
+     "unit": "fr-senarmont",
+     "type": "advance",
+     "path": [
+      [
+       20.981589,
+       54.429047
+      ],
+      [
+       20.985966,
+       54.438048
+      ]
+     ]
+    },
+    {
+     "unit": "fr-senarmont",
+     "type": "fire",
+     "path": [
+      [
+       20.985966,
+       54.438048
+      ],
+      [
+       21.003878,
+       54.433756
+      ]
+     ],
+     "label": "canister"
+    },
+    {
+     "unit": "fr-cav-reserve",
+     "type": "charge",
+     "path": [
+      [
+       20.931728,
+       54.463387
+      ],
+      [
+       20.987082,
+       54.435103
+      ]
+     ]
+    },
+    {
+     "unit": "ru-reserve-cav",
+     "type": "rout",
+     "path": [
+      [
+       20.989028,
+       54.433706
+      ],
+      [
+       21.004107,
+       54.43502
+      ]
+     ]
+    },
+    {
+     "unit": "ru-left",
+     "type": "rout",
+     "path": [
+      [
+       21.003878,
+       54.433756
+      ],
+      [
+       21.008456,
+       54.434754
+      ]
+     ]
+    },
+    {
+     "unit": "fr-marchand",
+     "type": "advance",
+     "path": [
+      [
+       20.996696,
+       54.427484
+      ],
+      [
+       20.99993,
+       54.430162
+      ]
+     ]
+    },
+    {
+     "unit": "fr-bisson",
+     "type": "advance",
+     "path": [
+      [
+       20.987712,
+       54.432508
+      ],
+      [
+       20.993005,
+       54.434421
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "friedland",
+   "title": "Friedland burns; the centre is attacked",
+   "time": "Evening",
+   "narrative": "Ney's exhausted infantry chased the broken Russian left into the streets of Friedland. Lannes and Mortier, who had held the Russian centre and right in place and mauled them with artillery, attacked as soon as the town was seen to be on fire. Dupont forded the mill-stream and struck the left flank of the Russian centre. It resisted stubbornly, but the French steadily forced it back.",
+   "positions": {
+    "fr-marchand": {
+     "at": [
+      21.014473,
+      54.443152
+     ]
+    },
+    "fr-bisson": {
+     "at": [
+      21.005967,
+      54.448548
+     ]
+    },
+    "fr-dupont": {
+     "at": [
+      20.98568,
+      54.44254
+     ]
+    },
+    "fr-lannes": {
+     "at": [
+      20.975179,
+      54.442224
+     ],
+     "state": "engaged"
+    },
+    "fr-mortier": {
+     "at": [
+      20.955494,
+      54.454935
+     ],
+     "state": "engaged"
+    },
+    "ru-centre": {
+     "state": "engaged",
+     "at": [
+      20.992576,
+      54.441159
+     ]
+    },
+    "ru-right": {
+     "state": "engaged",
+     "at": [
+      20.980902,
+      54.449545
+     ]
+    },
+    "ru-cav-right": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-marchand",
+     "type": "pursuit",
+     "path": [
+      [
+       20.99993,
+       54.430162
+      ],
+      [
+       21.014473,
+       54.443152
+      ]
+     ]
+    },
+    {
+     "unit": "fr-bisson",
+     "type": "pursuit",
+     "path": [
+      [
+       20.993005,
+       54.434421
+      ],
+      [
+       21.005967,
+       54.448548
+      ]
+     ]
+    },
+    {
+     "unit": "fr-dupont",
+     "type": "flank",
+     "path": [
+      [
+       20.978098,
+       54.440128
+      ],
+      [
+       20.98568,
+       54.44254
+      ]
+     ]
+    },
+    {
+     "unit": "fr-lannes",
+     "type": "attack",
+     "path": [
+      [
+       20.961216,
+       54.437965
+      ],
+      [
+       20.975179,
+       54.442224
+      ]
+     ]
+    },
+    {
+     "unit": "fr-mortier",
+     "type": "attack",
+     "path": [
+      [
+       20.939461,
+       54.466984
+      ],
+      [
+       20.955494,
+       54.454935
+      ]
+     ]
+    },
+    {
+     "unit": "ru-centre",
+     "type": "retreat",
+     "path": [
+      [
+       20.991374,
+       54.440594
+      ],
+      [
+       20.992576,
+       54.441159
+      ]
+     ]
+    },
+    {
+     "unit": "ru-right",
+     "type": "retreat",
+     "path": [
+      [
+       20.980187,
+       54.44863
+      ],
+      [
+       20.980902,
+       54.449545
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      21.01834,
+      54.4463
+     ],
+     "text": "Friedland on fire",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "rout",
+   "title": "The rout over the Alle",
+   "time": "Night",
+   "narrative": "The Russians were forced against the Alle and fled across it in confusion; many drowned. Farther north the unbroken right wing drew off along the Allenburg road, and the French cavalry of the left wing, though ordered to pursue, did nothing. The French lost about 10,000 and the Russians at least 20,000, by some estimates far more, together with about 80 guns.",
+   "positions": {
+    "ru-left": {
+     "state": "destroyed",
+     "at": [
+      21.02298,
+      54.441803
+     ]
+    },
+    "ru-centre": {
+     "state": "routed",
+     "at": [
+      21.026073,
+      54.449897
+     ]
+    },
+    "ru-reserve-cav": {
+     "at": [
+      21.026073,
+      54.437307
+     ]
+    },
+    "ru-right": {
+     "at": [
+      21.04154,
+      54.477776
+     ],
+     "state": "wavering",
+     "conjectural": true
+    },
+    "ru-cav-right": {
+     "at": [
+      21.057006,
+      54.486769
+     ],
+     "conjectural": true
+    },
+    "fr-lannes": {
+     "at": [
+      20.995437,
+      54.44482
+     ],
+     "state": "ready"
+    },
+    "fr-marchand": {
+     "state": "ready"
+    },
+    "fr-bisson": {
+     "state": "ready"
+    },
+    "fr-dupont": {
+     "state": "ready"
+    },
+    "fr-mortier": {
+     "at": [
+      20.968255,
+      54.458629
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-left",
+     "type": "rout",
+     "path": [
+      [
+       21.008456,
+       54.434754
+      ],
+      [
+       21.02298,
+       54.441803
+      ]
+     ]
+    },
+    {
+     "unit": "ru-centre",
+     "type": "rout",
+     "path": [
+      [
+       20.992576,
+       54.441159
+      ],
+      [
+       21.026073,
+       54.449897
+      ]
+     ]
+    },
+    {
+     "unit": "ru-reserve-cav",
+     "type": "rout",
+     "path": [
+      [
+       21.004107,
+       54.43502
+      ],
+      [
+       21.026073,
+       54.437307
+      ]
+     ]
+    },
+    {
+     "unit": "ru-right",
+     "type": "retreat",
+     "path": [
+      [
+       20.980902,
+       54.449545
+      ],
+      [
+       21.04154,
+       54.477776
+      ]
+     ]
+    },
+    {
+     "unit": "ru-cav-right",
+     "type": "retreat",
+     "path": [
+      [
+       20.965737,
+       54.456865
+      ],
+      [
+       21.057006,
+       54.486769
+      ]
+     ]
+    },
+    {
+     "unit": "fr-lannes",
+     "type": "pursuit",
+     "path": [
+      [
+       20.975179,
+       54.442224
+      ],
+      [
+       20.995437,
+       54.44482
+      ]
+     ]
+    },
+    {
+     "unit": "fr-mortier",
+     "type": "pursuit",
+     "path": [
+      [
+       20.955494,
+       54.454935
+      ],
+      [
+       20.968255,
+       54.458629
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      21.026073,
+      54.4463
+     ],
+     "text": "Many drown at the crossing",
+     "kind": "death"
+    }
+   ]
+  }
+ ]
+}

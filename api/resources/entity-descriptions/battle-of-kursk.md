@@ -1,0 +1,13 @@
+---
+wikidata: Q130861
+name: Battle of Kursk
+---
+The Battle of Kursk was fought on the Eastern Front in the summer of 1943, around a great bulge in the Soviet line centred on the city of Kursk in south-western Russia. It opened on 5 July with the German offensive Operation Citadel and ended in late August with the Soviet recapture of Orel, Belgorod and Kharkov. It is usually counted the largest battle in history and the deadliest armoured clash, and with Stalingrad it is the most cited turning point of the war in Europe.
+
+After the winter fighting of 1942 to 1943 left the salient jutting into German-held ground, Manstein proposed pinching it off, and in April Hitler ordered Citadel. The plan called for Model's 9th Army to drive south from the Orel side while Hoth's 4th Panzer Army and Army Detachment Kempf drove north from the Belgorod side, to meet east of Kursk. The offensive was delayed to wait for new tanks. The Soviet leadership, which had warned of the attack through several channels, decided in April to defend first, on Zhukov's advice, and then counter-attack. Belts of trenches, minefields and anti-tank guns went up in great depth, with large reserves held behind them.
+
+When the attack came on 5 July, the northern pincer, facing Rokossovsky's Central Front, was slowed by the defences and stopped within a week after fighting around Ponyri and Olkhovatka. In the south the 4th Panzer Army gained much more ground, up to about 35 kilometres, and the II SS Panzer Corps came close to Prokhorovka, where Rotmistrov's 5th Guards Tank Army met it on 12 July in one of the best-known tank battles of the war. The German advance stopped there. On the same day the Soviets opened Operation Kutuzov against the Orel salient, threatening Model's rear.
+
+Hitler halted Citadel on 12 July partly because the Western Allies had landed in Sicily, and the southern attack, Operation Roland, ended on 17 July. The Red Army then took the initiative. Kutuzov drove the Germans out of Orel, taken on 5 August, back to the Hagen line near Bryansk; Operation Polkovodets Rumyantsev, opened on 3 August, liberated Belgorod on 5 August and Kharkov on 23 August, despite a sharp German counter-attack near Bogodukhov and Akhtyrka.
+
+The result was a Soviet strategic victory bought at far higher cost in men and equipment than the Germans paid; Soviet industry and manpower could replace the losses and German reserves could not. Germany never again launched a major offensive in the east. Casualty and tank-loss figures are much disputed, differing widely between Soviet, German and modern Western estimates, and historians still debate how much armour was lost at Prokhorovka and whether Manstein was close to a breakthrough when Citadel was halted.

@@ -1,0 +1,5264 @@
+{
+ "schema": 3,
+ "chronicle": {
+  "slug": "the-french-revolution-1789-1799-c-1789-1799-ce"
+ },
+ "slug": "french-revolution",
+ "kind": "event",
+ "entity": {
+  "name": "French Revolution",
+  "wikidata": "Q6534"
+ },
+ "title": "The French Revolution, 1789–1799",
+ "date_label": "1789–1799",
+ "year": 1789,
+ "period": {
+  "start": {
+   "year": 1789,
+   "month": 5
+  },
+  "end": {
+   "year": 1799,
+   "month": 11
+  }
+ },
+ "camera": {
+  "center": [
+   2.5,
+   47.0
+  ],
+  "zoom": 5.0
+ },
+ "intro": "The French Revolution began with the Estates-General at Versailles in the spring of 1789 and ended, by the usual reckoning, with the coup of 18 Brumaire in November 1799. In ten years France lost its old kingdom, tried a constitutional monarchy, killed its king and became a republic, fought most of Europe, and handed power to a general. This map follows the Revolution in seventeen steps across the country and its borders: Versailles and Paris, the Great Fear in the villages, the march of the market women, the royal flight to Varennes, the war and the stand at Valmy, the risings of the Vendée and the federalist cities, the Terror, Fleurus, the Directory, and Bonaparte in Italy and Egypt. The shaded areas and most routes are reconstructions.",
+ "outcome": "On 9 November 1799 the Directory was replaced by a Consulate of three, Napoleon Bonaparte, Sieyès and Roger Ducos, and most historians end the Revolution there.",
+ "uncertainty": "Dates differ between sources: the article puts the Revolution's start at the Estates-General of 5 May 1789, while Wikidata gives 14 July; the Great Fear is 20 July in Wikidata and 22 July in the article; the flight to Varennes began on the night of 20-21 June; Campo Formio is 17 October in the article and 18 October in Wikidata; the landing in Egypt is 28 June or 1 July; and historians disagree on when the Terror began. The route of the return from Varennes, the Vendée's march to Granville, the Prussian and French march routes of 1792, Bonaparte's line through Italy, every sea voyage and his landfall in France are reconstructions that join the places the sources name. The shaded areas are hulls around named towns, not borders: the Great Fear, the Vendée militaire, the federalist cities and the Austrian Netherlands of 1792 had ragged edges. The sites of the Neerwinden battle and the Montenotte fighting are approximate. Casualty figures for the Bastille differ: 83 or 94 killed.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Revolution and Republic (reconstructed routes)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Crown and counter-revolution",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Coalition powers",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "French Revolution — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/French_Revolution",
+   "kind": "web"
+  },
+  {
+   "title": "Flight to Varennes — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Flight_to_Varennes",
+   "kind": "web"
+  },
+  {
+   "title": "Great Fear — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Fear",
+   "kind": "web"
+  },
+  {
+   "title": "War in the Vendée — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/War_in_the_Vend%C3%A9e",
+   "kind": "web"
+  },
+  {
+   "title": "Reign of Terror — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reign_of_Terror",
+   "kind": "web"
+  },
+  {
+   "title": "French invasion of Egypt and Syria — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/French_invasion_of_Egypt_and_Syria",
+   "kind": "web"
+  },
+  {
+   "title": "Coup of 18 Brumaire — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coup_of_18_Brumaire",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "france",
+   "name": "The Revolution and the Republic",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "French First Republic",
+    "wikidata": "Q58296"
+   },
+   "commanders": [
+    {
+     "name": "Maximilien Robespierre",
+     "wikidata": "Q44197",
+     "role": "Committee of Public Safety"
+    },
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "Italy, Egypt, Brumaire"
+    },
+    {
+     "name": "Jean-Baptiste Jourdan",
+     "wikidata": "Q250003",
+     "role": "victor at Fleurus"
+    }
+   ]
+  },
+  {
+   "id": "counter",
+   "name": "The crown and the counter-revolution",
+   "color": "#b45309",
+   "polity": {
+    "name": "Kingdom of France",
+    "wikidata": "Q70972"
+   },
+   "commanders": [
+    {
+     "name": "Louis XVI",
+     "wikidata": "Q7732",
+     "role": "king, executed 1793"
+    }
+   ]
+  },
+  {
+   "id": "coalition",
+   "name": "The coalition powers",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Habsburg monarchy",
+    "wikidata": "Q153136"
+   },
+   "commanders": []
+  }
+ ],
+ "units": [
+  {
+   "id": "louis",
+   "side": "counter",
+   "kind": "group",
+   "label": "Louis XVI and the royal family"
+  },
+  {
+   "id": "crowd",
+   "side": "france",
+   "kind": "group",
+   "label": "The women of Paris"
+  },
+  {
+   "id": "bouille",
+   "side": "counter",
+   "kind": "army",
+   "label": "Bouillé's troops at Montmédy"
+  },
+  {
+   "id": "prussians",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Brunswick's Prussians"
+  },
+  {
+   "id": "dumouriez",
+   "side": "france",
+   "kind": "army",
+   "label": "Dumouriez's army"
+  },
+  {
+   "id": "kellermann",
+   "side": "france",
+   "kind": "army",
+   "label": "Kellermann's army"
+  },
+  {
+   "id": "vendean",
+   "side": "counter",
+   "kind": "army",
+   "label": "Catholic and Royal Army"
+  },
+  {
+   "id": "lyon-siege",
+   "side": "france",
+   "kind": "army",
+   "label": "Republican army before Lyon"
+  },
+  {
+   "id": "toulon-siege",
+   "side": "france",
+   "kind": "army",
+   "label": "Republican army before Toulon"
+  },
+  {
+   "id": "allied-fleet",
+   "side": "coalition",
+   "kind": "fleet",
+   "label": "Anglo-Spanish fleet"
+  },
+  {
+   "id": "jourdan",
+   "side": "france",
+   "kind": "army",
+   "label": "Jourdan's army"
+  },
+  {
+   "id": "coburg",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Coburg's army"
+  },
+  {
+   "id": "bonaparte-italy",
+   "side": "france",
+   "kind": "army",
+   "label": "Army of Italy"
+  },
+  {
+   "id": "egypt-fleet",
+   "side": "france",
+   "kind": "fleet",
+   "label": "French fleet from Toulon"
+  },
+  {
+   "id": "egypt-army",
+   "side": "france",
+   "kind": "army",
+   "label": "Army of the Orient"
+  },
+  {
+   "id": "nelson",
+   "side": "coalition",
+   "kind": "fleet",
+   "label": "Nelson's fleet"
+  },
+  {
+   "id": "bonaparte-1799",
+   "side": "france",
+   "kind": "expedition",
+   "label": "Bonaparte sails home"
+  },
+  {
+   "id": "bonaparte-paris",
+   "side": "france",
+   "kind": "group",
+   "label": "Bonaparte's road to Paris"
+  }
+ ],
+ "features": [
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.34839,
+    48.8535
+   ],
+   "side": "france",
+   "active": false,
+   "entity": {
+    "name": "Paris",
+    "wikidata": "Q90"
+   }
+  },
+  {
+   "id": "versailles",
+   "kind": "city",
+   "label": "Versailles",
+   "at": [
+    2.12669,
+    48.80354
+   ],
+   "side": "counter",
+   "active": false,
+   "entity": {
+    "name": "Versailles",
+    "wikidata": "Q621"
+   }
+  },
+  {
+   "id": "tennis-court",
+   "kind": "site",
+   "label": "Tennis Court, 20 June 1789",
+   "at": [
+    2.12389,
+    48.801
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tennis Court Oath",
+    "wikidata": "Q60022"
+   }
+  },
+  {
+   "id": "bastille",
+   "kind": "site",
+   "label": "Bastille, 14 July 1789",
+   "at": [
+    2.36917,
+    48.85306
+   ],
+   "active": false,
+   "entity": {
+    "name": "Storming of the Bastille",
+    "wikidata": "Q6539"
+   }
+  },
+  {
+   "id": "tuileries",
+   "kind": "site",
+   "label": "Tuileries, 10 August 1792",
+   "at": [
+    2.33111,
+    48.86222
+   ],
+   "active": false,
+   "entity": {
+    "name": "Insurrection of 10 August",
+    "wikidata": "Q1154330"
+   }
+  },
+  {
+   "id": "varennes",
+   "kind": "city",
+   "label": "Varennes (the king stopped)",
+   "at": [
+    5.03617,
+    49.2269
+   ],
+   "side": "france",
+   "active": false,
+   "entity": {
+    "name": "Varennes-en-Argonne",
+    "wikidata": "Q59220"
+   }
+  },
+  {
+   "id": "montmedy",
+   "kind": "city",
+   "label": "Montmédy (the intended refuge)",
+   "at": [
+    5.36725,
+    49.51942
+   ],
+   "side": "counter",
+   "active": false,
+   "entity": {
+    "name": "Montmédy",
+    "wikidata": "Q229792"
+   }
+  },
+  {
+   "id": "sainte-menehould",
+   "kind": "city",
+   "label": "Sainte-Menehould",
+   "at": [
+    4.89676,
+    49.09042
+   ],
+   "side": "france",
+   "active": false,
+   "entity": {
+    "name": "Sainte-Menehould",
+    "wikidata": "Q213307"
+   }
+  },
+  {
+   "id": "chalons",
+   "kind": "city",
+   "label": "Châlons",
+   "at": [
+    4.36289,
+    48.95662
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "longwy",
+   "kind": "city",
+   "label": "Longwy (fell 23 Aug 1792)",
+   "at": [
+    5.76791,
+    49.51456
+   ],
+   "side": "coalition",
+   "active": false
+  },
+  {
+   "id": "verdun",
+   "kind": "city",
+   "label": "Verdun (fell 2 Sept 1792)",
+   "at": [
+    5.38673,
+    49.15893
+   ],
+   "side": "coalition",
+   "active": false
+  },
+  {
+   "id": "valmy",
+   "kind": "site",
+   "label": "Valmy, 20 Sept 1792",
+   "at": [
+    4.7674,
+    49.07969
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Valmy",
+    "wikidata": "Q4411"
+   }
+  },
+  {
+   "id": "jemappes",
+   "kind": "site",
+   "label": "Jemappes, 6 Nov 1792",
+   "at": [
+    3.8886,
+    50.4559
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Jemappes",
+    "wikidata": "Q855271"
+   }
+  },
+  {
+   "id": "neerwinden",
+   "kind": "site",
+   "label": "Neerwinden, 18 Mar 1793",
+   "at": [
+    5.03687,
+    50.76575
+   ],
+   "active": false
+  },
+  {
+   "id": "nantes",
+   "kind": "city",
+   "label": "Nantes",
+   "at": [
+    -1.55414,
+    47.21864
+   ],
+   "side": "france",
+   "active": false,
+   "entity": {
+    "name": "Nantes",
+    "wikidata": "Q12191"
+   }
+  },
+  {
+   "id": "cholet",
+   "kind": "city",
+   "label": "Cholet (Vendée's centre)",
+   "at": [
+    -0.88014,
+    47.06173
+   ],
+   "side": "counter",
+   "active": false,
+   "entity": {
+    "name": "Cholet",
+    "wikidata": "Q185066"
+   }
+  },
+  {
+   "id": "granville",
+   "kind": "city",
+   "label": "Granville",
+   "at": [
+    -1.59592,
+    48.83763
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "savenay",
+   "kind": "site",
+   "label": "Savenay, 23 Dec 1793",
+   "at": [
+    -1.94212,
+    47.35923
+   ],
+   "active": false
+  },
+  {
+   "id": "lyon",
+   "kind": "city",
+   "label": "Lyon",
+   "at": [
+    4.83201,
+    45.75781
+   ],
+   "side": "france",
+   "active": false,
+   "entity": {
+    "name": "Lyon",
+    "wikidata": "Q456"
+   }
+  },
+  {
+   "id": "marseille",
+   "kind": "city",
+   "label": "Marseille",
+   "at": [
+    5.37779,
+    43.2964
+   ],
+   "side": "france",
+   "active": false,
+   "entity": {
+    "name": "Marseille",
+    "wikidata": "Q23482"
+   }
+  },
+  {
+   "id": "toulon",
+   "kind": "city",
+   "label": "Toulon",
+   "at": [
+    5.93049,
+    43.12573
+   ],
+   "side": "coalition",
+   "active": false,
+   "entity": {
+    "name": "Toulon",
+    "wikidata": "Q44160"
+   }
+  },
+  {
+   "id": "bordeaux",
+   "kind": "city",
+   "label": "Bordeaux",
+   "at": [
+    -0.58004,
+    44.84123
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "caen",
+   "kind": "city",
+   "label": "Caen",
+   "at": [
+    -0.36356,
+    49.18134
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "fleurus",
+   "kind": "site",
+   "label": "Fleurus, 26 June 1794",
+   "at": [
+    4.53333,
+    50.48333
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Fleurus",
+    "wikidata": "Q678227"
+   }
+  },
+  {
+   "id": "basel",
+   "kind": "city",
+   "label": "Basel (peace with Prussia, 1795)",
+   "at": [
+    7.58783,
+    47.55811
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "milan",
+   "kind": "city",
+   "label": "Milan",
+   "at": [
+    9.18963,
+    45.46419
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "lodi",
+   "kind": "site",
+   "label": "Lodi, 10 May 1796",
+   "at": [
+    9.50889,
+    45.31917
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Lodi",
+    "wikidata": "Q900945"
+   }
+  },
+  {
+   "id": "arcole",
+   "kind": "site",
+   "label": "Arcole, Nov 1796",
+   "at": [
+    11.2775,
+    45.35722
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Arcole",
+    "wikidata": "Q776609"
+   }
+  },
+  {
+   "id": "rivoli",
+   "kind": "site",
+   "label": "Rivoli, Jan 1797",
+   "at": [
+    10.8167,
+    45.5667
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Rivoli",
+    "wikidata": "Q1069936"
+   }
+  },
+  {
+   "id": "campo-formio",
+   "kind": "city",
+   "label": "Campo Formio, Oct 1797",
+   "at": [
+    13.16667,
+    46.01667
+   ],
+   "side": "france",
+   "active": false,
+   "entity": {
+    "name": "Treaty of Campo Formio",
+    "wikidata": "Q206752"
+   }
+  },
+  {
+   "id": "valletta",
+   "kind": "city",
+   "label": "Malta",
+   "at": [
+    14.51366,
+    35.899
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "alexandria",
+   "kind": "city",
+   "label": "Alexandria",
+   "at": [
+    29.89517,
+    31.19918
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "cairo",
+   "kind": "city",
+   "label": "Cairo",
+   "at": [
+    31.23573,
+    30.04439
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "pyramids",
+   "kind": "site",
+   "label": "Pyramids, 21 July 1798",
+   "at": [
+    31.2,
+    30.08333
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of the Pyramids",
+    "wikidata": "Q332543"
+   }
+  },
+  {
+   "id": "nile",
+   "kind": "site",
+   "label": "Aboukir Bay, 1–3 Aug 1798",
+   "at": [
+    30.10609,
+    31.35806
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of the Nile",
+    "wikidata": "Q243979"
+   }
+  },
+  {
+   "id": "acre",
+   "kind": "city",
+   "label": "Acre (repelled the French, 1799)",
+   "at": [
+    35.07564,
+    32.92817
+   ],
+   "side": "coalition",
+   "active": false
+  },
+  {
+   "id": "fear-east",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "The Great Fear: Franche-Comté and the Rhône",
+   "side": "france",
+   "area": [
+    [
+     6.1801,
+     45.1568
+    ],
+    [
+     5.8227,
+     43.373
+    ],
+    [
+     5.6365,
+     43.247
+    ],
+    [
+     5.3023,
+     43.2333
+    ],
+    [
+     4.5151,
+     43.7144
+    ],
+    [
+     4.4067,
+     43.8215
+    ],
+    [
+     4.3809,
+     45.7602
+    ],
+    [
+     4.4348,
+     45.9077
+    ],
+    [
+     5.6196,
+     47.392
+    ],
+    [
+     5.8123,
+     47.5181
+    ],
+    [
+     6.0763,
+     47.5508
+    ],
+    [
+     6.3861,
+     47.4354
+    ],
+    [
+     6.4853,
+     47.206
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "fear-west",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "The Great Fear: Ruffec and the west",
+   "side": "france",
+   "area": [
+    [
+     0.5365,
+     43.1029
+    ],
+    [
+     0.3381,
+     43.0018
+    ],
+    [
+     0.0967,
+     42.9944
+    ],
+    [
+     -0.1126,
+     43.0829
+    ],
+    [
+     -0.2242,
+     43.2398
+    ],
+    [
+     -0.2539,
+     46.0277
+    ],
+    [
+     -0.0854,
+     46.6973
+    ],
+    [
+     0.0198,
+     46.8056
+    ],
+    [
+     0.1803,
+     46.8753
+    ],
+    [
+     2.2492,
+     47.379
+    ],
+    [
+     2.5151,
+     47.3859
+    ],
+    [
+     2.6762,
+     47.3334
+    ],
+    [
+     2.8341,
+     47.1885
+    ],
+    [
+     3.5079,
+     45.8823
+    ],
+    [
+     3.5138,
+     45.6869
+    ],
+    [
+     3.4228,
+     45.5717
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lowlands-1792",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Austrian Netherlands overrun, Nov 1792",
+   "side": "france",
+   "area": [
+    [
+     4.0844,
+     50.167
+    ],
+    [
+     3.7932,
+     50.1471
+    ],
+    [
+     3.6114,
+     50.1956
+    ],
+    [
+     3.4734,
+     50.2857
+    ],
+    [
+     3.3944,
+     50.4664
+    ],
+    [
+     3.4911,
+     50.6437
+    ],
+    [
+     4.0151,
+     51.079
+    ],
+    [
+     4.2591,
+     51.156
+    ],
+    [
+     4.4426,
+     51.1564
+    ],
+    [
+     5.1314,
+     51.0748
+    ],
+    [
+     5.3885,
+     50.989
+    ],
+    [
+     5.5345,
+     50.7659
+    ],
+    [
+     5.3879,
+     50.5432
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "vendee-militaire",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "The Vendée militaire",
+   "side": "counter",
+   "area": [
+    [
+     -0.0712,
+     46.9005
+    ],
+    [
+     -0.7143,
+     46.3574
+    ],
+    [
+     -0.8129,
+     46.3403
+    ],
+    [
+     -0.9359,
+     46.3773
+    ],
+    [
+     -1.4666,
+     46.9073
+    ],
+    [
+     -1.6311,
+     47.0943
+    ],
+    [
+     -1.6324,
+     47.1412
+    ],
+    [
+     -1.5877,
+     47.2042
+    ],
+    [
+     -1.0538,
+     47.4681
+    ],
+    [
+     -0.9777,
+     47.4695
+    ],
+    [
+     -0.9071,
+     47.4501
+    ],
+    [
+     -0.1109,
+     47.0828
+    ],
+    [
+     -0.0328,
+     46.9975
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "federalist-cities",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Federalist revolt, summer 1793",
+   "side": "france",
+   "area": [
+    [
+     [
+      6.0169,
+      43.2347
+     ],
+     [
+      6.0526,
+      43.2147
+     ],
+     [
+      6.08,
+      43.1886
+     ],
+     [
+      6.0972,
+      43.1582
+     ],
+     [
+      6.103,
+      43.1256
+     ],
+     [
+      6.097,
+      43.093
+     ],
+     [
+      6.0797,
+      43.0627
+     ],
+     [
+      6.0523,
+      43.0366
+     ],
+     [
+      6.0166,
+      43.0167
+     ],
+     [
+      5.975,
+      43.0041
+     ],
+     [
+      5.9305,
+      42.9998
+     ],
+     [
+      5.8859,
+      43.0041
+     ],
+     [
+      5.8444,
+      43.0167
+     ],
+     [
+      5.8087,
+      43.0366
+     ],
+     [
+      5.7812,
+      43.0627
+     ],
+     [
+      5.764,
+      43.093
+     ],
+     [
+      5.758,
+      43.1256
+     ],
+     [
+      5.7638,
+      43.1582
+     ],
+     [
+      5.7809,
+      43.1886
+     ],
+     [
+      5.8083,
+      43.2147
+     ],
+     [
+      5.8441,
+      43.2347
+     ],
+     [
+      5.8858,
+      43.2473
+     ],
+     [
+      5.9305,
+      43.2516
+     ],
+     [
+      5.9752,
+      43.2473
+     ]
+    ],
+    [
+     [
+      5.4706,
+      43.4132
+     ],
+     [
+      5.5091,
+      43.3917
+     ],
+     [
+      5.5385,
+      43.3637
+     ],
+     [
+      5.5569,
+      43.3312
+     ],
+     [
+      5.5631,
+      43.2963
+     ],
+     [
+      5.5567,
+      43.2613
+     ],
+     [
+      5.5381,
+      43.2288
+     ],
+     [
+      5.5086,
+      43.2009
+     ],
+     [
+      5.4703,
+      43.1795
+     ],
+     [
+      5.4257,
+      43.1661
+     ],
+     [
+      5.3778,
+      43.1615
+     ],
+     [
+      5.3299,
+      43.1661
+     ],
+     [
+      5.2853,
+      43.1795
+     ],
+     [
+      5.2469,
+      43.2009
+     ],
+     [
+      5.2175,
+      43.2288
+     ],
+     [
+      5.1989,
+      43.2613
+     ],
+     [
+      5.1924,
+      43.2963
+     ],
+     [
+      5.1987,
+      43.3312
+     ],
+     [
+      5.2171,
+      43.3637
+     ],
+     [
+      5.2465,
+      43.3917
+     ],
+     [
+      5.2849,
+      43.4132
+     ],
+     [
+      5.3297,
+      43.4267
+     ],
+     [
+      5.3778,
+      43.4313
+     ],
+     [
+      5.4259,
+      43.4267
+     ]
+    ],
+    [
+     [
+      -0.421,
+      45.0358
+     ],
+     [
+      -0.3552,
+      45.0
+     ],
+     [
+      -0.3049,
+      44.9533
+     ],
+     [
+      -0.2735,
+      44.899
+     ],
+     [
+      -0.263,
+      44.8408
+     ],
+     [
+      -0.2741,
+      44.7826
+     ],
+     [
+      -0.306,
+      44.7285
+     ],
+     [
+      -0.3564,
+      44.682
+     ],
+     [
+      -0.422,
+      44.6464
+     ],
+     [
+      -0.4983,
+      44.624
+     ],
+     [
+      -0.58,
+      44.6164
+     ],
+     [
+      -0.6618,
+      44.624
+     ],
+     [
+      -0.738,
+      44.6464
+     ],
+     [
+      -0.8036,
+      44.682
+     ],
+     [
+      -0.8541,
+      44.7285
+     ],
+     [
+      -0.886,
+      44.7826
+     ],
+     [
+      -0.8971,
+      44.8408
+     ],
+     [
+      -0.8866,
+      44.899
+     ],
+     [
+      -0.8552,
+      44.9533
+     ],
+     [
+      -0.8049,
+      45.0
+     ],
+     [
+      -0.7391,
+      45.0358
+     ],
+     [
+      -0.6624,
+      45.0584
+     ],
+     [
+      -0.58,
+      45.0661
+     ],
+     [
+      -0.4977,
+      45.0584
+     ]
+    ],
+    [
+     [
+      5.0605,
+      45.9166
+     ],
+     [
+      5.1116,
+      45.8699
+     ],
+     [
+      5.1436,
+      45.8156
+     ],
+     [
+      5.1543,
+      45.7574
+     ],
+     [
+      5.143,
+      45.6992
+     ],
+     [
+      5.1105,
+      45.6451
+     ],
+     [
+      5.0592,
+      45.5986
+     ],
+     [
+      4.9926,
+      45.563
+     ],
+     [
+      4.9151,
+      45.5406
+     ],
+     [
+      4.832,
+      45.533
+     ],
+     [
+      4.7489,
+      45.5406
+     ],
+     [
+      4.6714,
+      45.563
+     ],
+     [
+      4.6048,
+      45.5986
+     ],
+     [
+      4.5535,
+      45.6451
+     ],
+     [
+      4.5211,
+      45.6992
+     ],
+     [
+      4.5098,
+      45.7574
+     ],
+     [
+      4.5204,
+      45.8156
+     ],
+     [
+      4.5524,
+      45.8699
+     ],
+     [
+      4.6035,
+      45.9166
+     ],
+     [
+      4.6703,
+      45.9524
+     ],
+     [
+      4.7483,
+      45.9749
+     ],
+     [
+      4.832,
+      45.9826
+     ],
+     [
+      4.9157,
+      45.9749
+     ],
+     [
+      4.9937,
+      45.9524
+     ]
+    ],
+    [
+     [
+      -0.2174,
+      49.2766
+     ],
+     [
+      -0.1846,
+      49.2487
+     ],
+     [
+      -0.1641,
+      49.2161
+     ],
+     [
+      -0.1572,
+      49.1812
+     ],
+     [
+      -0.1644,
+      49.1463
+     ],
+     [
+      -0.1851,
+      49.1138
+     ],
+     [
+      -0.2179,
+      49.0859
+     ],
+     [
+      -0.2606,
+      49.0645
+     ],
+     [
+      -0.3103,
+      49.051
+     ],
+     [
+      -0.3636,
+      49.0464
+     ],
+     [
+      -0.4168,
+      49.051
+     ],
+     [
+      -0.4665,
+      49.0645
+     ],
+     [
+      -0.5092,
+      49.0859
+     ],
+     [
+      -0.542,
+      49.1138
+     ],
+     [
+      -0.5628,
+      49.1463
+     ],
+     [
+      -0.5699,
+      49.1812
+     ],
+     [
+      -0.563,
+      49.2161
+     ],
+     [
+      -0.5425,
+      49.2487
+     ],
+     [
+      -0.5098,
+      49.2766
+     ],
+     [
+      -0.467,
+      49.2981
+     ],
+     [
+      -0.4171,
+      49.3116
+     ],
+     [
+      -0.3636,
+      49.3162
+     ],
+     [
+      -0.31,
+      49.3116
+     ],
+     [
+      -0.2601,
+      49.2981
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "october-march",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "March on Versailles, 5–6 October 1789",
+   "side": "france",
+   "line": [
+    [
+     2.3484,
+     48.8535
+    ],
+    [
+     2.3,
+     48.84
+    ],
+    [
+     2.25,
+     48.825
+    ],
+    [
+     2.19,
+     48.815
+    ],
+    [
+     2.1267,
+     48.8035
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "flight-route",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "The royal flight, 20–21 June 1791",
+   "side": "counter",
+   "line": [
+    [
+     2.3311,
+     48.8622
+    ],
+    [
+     2.62,
+     48.93
+    ],
+    [
+     2.8774,
+     48.9583
+    ],
+    [
+     3.12,
+     48.95
+    ],
+    [
+     3.54,
+     48.87
+    ],
+    [
+     3.7086,
+     48.8918
+    ],
+    [
+     4.0968,
+     48.8935
+    ],
+    [
+     4.3629,
+     48.9566
+    ],
+    [
+     4.65,
+     49.02
+    ],
+    [
+     4.8968,
+     49.0904
+    ],
+    [
+     5.0712,
+     49.1068
+    ],
+    [
+     5.0362,
+     49.2269
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "flight-planned",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Intended road to Montmédy",
+   "side": "counter",
+   "line": [
+    [
+     5.0362,
+     49.2269
+    ],
+    [
+     5.15,
+     49.37
+    ],
+    [
+     5.3673,
+     49.5194
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "return-route",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Return to Paris, June 1791",
+   "side": "france",
+   "line": [
+    [
+     5.0362,
+     49.2269
+    ],
+    [
+     4.8968,
+     49.0904
+    ],
+    [
+     4.6295,
+     49.0238
+    ],
+    [
+     4.3629,
+     48.9566
+    ],
+    [
+     3.9529,
+     49.0426
+    ],
+    [
+     3.6763,
+     49.0216
+    ],
+    [
+     3.4,
+     49.0
+    ],
+    [
+     2.8774,
+     48.9583
+    ],
+    [
+     2.604,
+     48.9106
+    ],
+    [
+     2.3311,
+     48.8622
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "prussian-advance",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Brunswick's advance, 1792",
+   "side": "coalition",
+   "line": [
+    [
+     5.7679,
+     49.5146
+    ],
+    [
+     5.5766,
+     49.3369
+    ],
+    [
+     5.3867,
+     49.1589
+    ],
+    [
+     5.15,
+     49.1
+    ],
+    [
+     4.95,
+     49.08
+    ],
+    [
+     4.8,
+     49.04
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "vendee-raid",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "The Vendée's march to Granville and back, 1793",
+   "side": "counter",
+   "line": [
+    [
+     -0.8801,
+     47.0617
+    ],
+    [
+     -0.7165,
+     47.268
+    ],
+    [
+     -0.5516,
+     47.474
+    ],
+    [
+     -1.0108,
+     47.3456
+    ],
+    [
+     -0.9806,
+     47.6228
+    ],
+    [
+     -0.95,
+     47.9
+    ],
+    [
+     -0.7734,
+     48.0707
+    ],
+    [
+     -0.9858,
+     48.2855
+    ],
+    [
+     -1.2,
+     48.5
+    ],
+    [
+     -1.3973,
+     48.669
+    ],
+    [
+     -1.5959,
+     48.8376
+    ],
+    [
+     -1.4975,
+     48.6189
+    ],
+    [
+     -1.4,
+     48.4
+    ],
+    [
+     -1.5509,
+     48.1001
+    ],
+    [
+     -1.7,
+     47.8
+    ],
+    [
+     -1.8216,
+     47.5797
+    ],
+    [
+     -1.9421,
+     47.3592
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "italy-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Bonaparte in Italy, 1796–97",
+   "side": "france",
+   "line": [
+    [
+     8.35,
+     44.4
+    ],
+    [
+     8.6238,
+     44.6503
+    ],
+    [
+     8.9,
+     44.9
+    ],
+    [
+     9.2033,
+     45.11
+    ],
+    [
+     9.5089,
+     45.3192
+    ],
+    [
+     9.1896,
+     45.4642
+    ],
+    [
+     9.5602,
+     45.4273
+    ],
+    [
+     9.9304,
+     45.3893
+    ],
+    [
+     10.3,
+     45.35
+    ],
+    [
+     10.7887,
+     45.3547
+    ],
+    [
+     11.2775,
+     45.3572
+    ],
+    [
+     11.0475,
+     45.4622
+    ],
+    [
+     10.8167,
+     45.5667
+    ],
+    [
+     11.21,
+     45.6458
+    ],
+    [
+     11.6045,
+     45.7236
+    ],
+    [
+     12.0,
+     45.8
+    ],
+    [
+     12.3879,
+     45.8735
+    ],
+    [
+     12.7768,
+     45.9458
+    ],
+    [
+     13.1667,
+     46.0167
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "egypt-sea",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Toulon to Alexandria, 1798",
+   "side": "france",
+   "line": [
+    [
+     5.97,
+     43.07
+    ],
+    [
+     6.0,
+     42.6
+    ],
+    [
+     6.7077,
+     41.9021
+    ],
+    [
+     7.4,
+     41.2
+    ],
+    [
+     7.653,
+     40.4003
+    ],
+    [
+     7.9,
+     39.6
+    ],
+    [
+     8.1017,
+     39.0002
+    ],
+    [
+     8.3,
+     38.4
+    ],
+    [
+     9.403,
+     38.2051
+    ],
+    [
+     10.5,
+     38.0
+    ],
+    [
+     11.1524,
+     37.7268
+    ],
+    [
+     11.8,
+     37.45
+    ],
+    [
+     12.4037,
+     36.9765
+    ],
+    [
+     13.0,
+     36.5
+    ],
+    [
+     13.7597,
+     36.2019
+    ],
+    [
+     14.5137,
+     35.899
+    ],
+    [
+     15.5167,
+     35.7366
+    ],
+    [
+     16.5155,
+     35.5659
+    ],
+    [
+     17.51,
+     35.387
+    ],
+    [
+     18.5,
+     35.2
+    ],
+    [
+     19.4239,
+     35.084
+    ],
+    [
+     20.345,
+     34.9609
+    ],
+    [
+     21.2634,
+     34.8309
+    ],
+    [
+     22.1787,
+     34.6941
+    ],
+    [
+     23.091,
+     34.5504
+    ],
+    [
+     24.0,
+     34.4
+    ],
+    [
+     24.8827,
+     34.1593
+    ],
+    [
+     25.7603,
+     33.9124
+    ],
+    [
+     26.6327,
+     33.6592
+    ],
+    [
+     27.5,
+     33.4
+    ],
+    [
+     28.1759,
+     32.7869
+    ],
+    [
+     28.8424,
+     32.1702
+    ],
+    [
+     29.5,
+     31.55
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "egypt-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Alexandria to the Pyramids, 1798",
+   "side": "france",
+   "line": [
+    [
+     29.8952,
+     31.1992
+    ],
+    [
+     30.0975,
+     31.0331
+    ],
+    [
+     30.2991,
+     30.8667
+    ],
+    [
+     30.5,
+     30.7
+    ],
+    [
+     30.7756,
+     30.4753
+    ],
+    [
+     31.05,
+     30.25
+    ],
+    [
+     31.2,
+     30.0833
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "home-sea",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Return from Egypt, 1799",
+   "side": "france",
+   "line": [
+    [
+     29.5,
+     31.55
+    ],
+    [
+     28.8424,
+     32.1702
+    ],
+    [
+     28.1759,
+     32.7869
+    ],
+    [
+     27.5,
+     33.4
+    ],
+    [
+     26.6327,
+     33.6592
+    ],
+    [
+     25.7603,
+     33.9124
+    ],
+    [
+     24.8827,
+     34.1593
+    ],
+    [
+     24.0,
+     34.4
+    ],
+    [
+     23.091,
+     34.5504
+    ],
+    [
+     22.1787,
+     34.6941
+    ],
+    [
+     21.2634,
+     34.8309
+    ],
+    [
+     20.345,
+     34.9609
+    ],
+    [
+     19.4239,
+     35.084
+    ],
+    [
+     18.5,
+     35.2
+    ],
+    [
+     17.5361,
+     35.5117
+    ],
+    [
+     16.5647,
+     35.8157
+    ],
+    [
+     15.586,
+     36.1119
+    ],
+    [
+     14.6,
+     36.4
+    ],
+    [
+     13.801,
+     36.5027
+    ],
+    [
+     13.0,
+     36.6
+    ],
+    [
+     12.4034,
+     37.0265
+    ],
+    [
+     11.8,
+     37.45
+    ],
+    [
+     11.1524,
+     37.7268
+    ],
+    [
+     10.5,
+     38.0
+    ],
+    [
+     9.403,
+     38.2051
+    ],
+    [
+     8.3,
+     38.4
+    ],
+    [
+     8.1017,
+     39.0002
+    ],
+    [
+     7.9,
+     39.6
+    ],
+    [
+     7.653,
+     40.4003
+    ],
+    [
+     7.4,
+     41.2
+    ],
+    [
+     7.0044,
+     41.9007
+    ],
+    [
+     6.6,
+     42.6
+    ],
+    [
+     6.74,
+     43.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "to-paris",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "To Paris, 1799",
+   "side": "france",
+   "line": [
+    [
+     6.74,
+     43.4
+    ],
+    [
+     6.3971,
+     43.6221
+    ],
+    [
+     6.0517,
+     43.8432
+    ],
+    [
+     5.7037,
+     44.0632
+    ],
+    [
+     5.3532,
+     44.2821
+    ],
+    [
+     5.0,
+     44.5
+    ],
+    [
+     4.9587,
+     44.8145
+    ],
+    [
+     4.9169,
+     45.1289
+    ],
+    [
+     4.8747,
+     45.4434
+    ],
+    [
+     4.832,
+     45.7578
+    ],
+    [
+     4.8545,
+     46.0052
+    ],
+    [
+     4.8771,
+     46.2526
+    ],
+    [
+     4.9,
+     46.5
+    ],
+    [
+     4.7277,
+     46.7754
+    ],
+    [
+     4.5536,
+     47.0505
+    ],
+    [
+     4.3777,
+     47.3254
+    ],
+    [
+     4.2,
+     47.6
+    ],
+    [
+     3.9027,
+     47.8341
+    ],
+    [
+     3.6027,
+     48.0675
+    ],
+    [
+     3.3,
+     48.3
+    ],
+    [
+     2.9851,
+     48.4854
+    ],
+    [
+     2.6679,
+     48.6699
+    ],
+    [
+     2.3484,
+     48.8535
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "estates-general",
+   "title": "The Estates-General at Versailles",
+   "time": "May–June 1789",
+   "narrative": "Bankruptcy forced Louis XVI to summon the Estates-General, which met in May 1789 for the first time since 1614. Of the deputies, 303 spoke for the clergy, three quarters of them poor parish priests, 322 for the nobility and 610 for the Third Estate, most of them lawyers and officeholders. The Third Estate refused to sit as a separate order. In June it broke away and declared itself a National Assembly, and on 20 June, shut out of its hall, its deputies swore on a nearby tennis court not to part until France had a constitution. The old kingdom's order of privilege was already breaking.",
+   "positions": {
+    "louis": {
+     "at": [
+      2.136248,
+      48.806238
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      2.069276,
+      48.77402
+     ],
+     "text": "20 June: the oath of the Tennis Court",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1789,
+    "month": 5,
+    "day": 5,
+    "end": {
+     "year": 1789,
+     "month": 6,
+     "day": 27
+    }
+   },
+   "camera": {
+    "center": [
+     2.25,
+     48.84
+    ],
+    "zoom": 9.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "Kingdom of France",
+     "show": true
+    },
+    {
+     "name": "Versailles",
+     "wikidata": "Q621",
+     "role": "where the Estates met"
+    },
+    {
+     "name": "Tennis Court Oath",
+     "wikidata": "Q60022",
+     "role": "20 June 1789"
+    },
+    {
+     "name": "National Constituent Assembly",
+     "wikidata": "Q876424",
+     "role": "formed in June 1789"
+    },
+    {
+     "name": "Louis XVI",
+     "wikidata": "Q7732",
+     "role": "king"
+    }
+   ],
+   "features": {
+    "paris": {
+     "active": true
+    },
+    "versailles": {
+     "active": true
+    },
+    "tennis-court": {
+     "active": true
+    }
+   },
+   "entry": 2
+  },
+  {
+   "id": "bastille",
+   "title": "Paris takes the Bastille",
+   "time": "11–17 July 1789",
+   "narrative": "On 11 July the king dismissed his minister Necker, and the Assembly sat in non-stop session in fear of troops. Crowds filled the streets of Paris, and soldiers of the Gardes Françaises refused to disperse them. On 14 July many joined the attack on the Bastille, a royal fortress full of arms; its governor, de Launay, surrendered after hours of fighting that killed 83 of the attackers, and was killed himself. The fortress held only seven prisoners, but it stood for royal power. Louis appointed Lafayette to command the National Guard, and on 17 July came to Paris and accepted the tricolour cockade.",
+   "positions": {
+    "louis": {
+     "at": [
+      2.331989,
+      48.860695
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "louis",
+     "type": "march",
+     "path": [
+      [
+       2.136248,
+       48.806238
+      ],
+      [
+       2.24,
+       48.825
+      ],
+      [
+       2.331989,
+       48.860695
+      ]
+     ],
+     "label": "17 July: the king visits Paris",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.389671,
+      48.83957
+     ],
+     "text": "14 July: 83 attackers killed; seven prisoners freed",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1789,
+    "month": 7,
+    "day": 11,
+    "end": {
+     "year": 1789,
+     "month": 7,
+     "day": 17
+    }
+   },
+   "camera": {
+    "center": [
+     2.3,
+     48.85
+    ],
+    "zoom": 10.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "Kingdom of France",
+     "show": true
+    },
+    {
+     "name": "Storming of the Bastille",
+     "wikidata": "Q6539",
+     "role": "14 July 1789"
+    },
+    {
+     "name": "Marquis de Lafayette",
+     "wikidata": "Q186652",
+     "role": "commander of the National Guard"
+    },
+    {
+     "name": "Paris",
+     "wikidata": "Q90",
+     "role": "the capital in revolt"
+    }
+   ],
+   "features": {
+    "tennis-court": {
+     "active": false
+    },
+    "bastille": {
+     "active": true,
+     "state": "captured",
+     "held_by": "france"
+    }
+   },
+   "entry": 10
+  },
+  {
+   "id": "great-fear",
+   "title": "The Great Fear",
+   "time": "20 July – 6 August 1789",
+   "narrative": "While Paris was in arms, the countryside rose. After a spring of grain shortage, rumours of armed brigands and of aristocrats plotting to starve the people sent villagers to arms, ringing church bells. One panic started in Franche-Comté and ran south down the Rhône to Provence and east towards the Alps; another began almost at once at Ruffec, south of Poitiers, and spread towards the Pyrenees, Berry and the Auvergne. Peasants burned the documents that bound them to their lords and sometimes the manor houses with them. To calm the country the Assembly abolished the feudal regime in the August Decrees on 4 August.",
+   "positions": {
+    "louis": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -0.836776,
+      45.758914
+     ],
+     "text": "Ruffec: a second panic begins",
+     "kind": "event"
+    },
+    {
+     "at": [
+      6.289273,
+      47.327952
+     ],
+     "text": "Franche-Comté: panic runs down the Rhône",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1789,
+    "month": 7,
+    "day": 20,
+    "end": {
+     "year": 1789,
+     "month": 8,
+     "day": 6
+    }
+   },
+   "camera": {
+    "center": [
+     2.6,
+     46.6
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "Kingdom of France",
+     "show": true
+    },
+    {
+     "name": "Great Fear",
+     "wikidata": "Q370029",
+     "role": "the rural panic"
+    },
+    {
+     "name": "Versailles",
+     "wikidata": "Q621",
+     "role": "the August Decrees"
+    }
+   ],
+   "features": {
+    "paris": {
+     "active": true
+    },
+    "versailles": {
+     "active": false
+    },
+    "bastille": {
+     "active": false
+    },
+    "fear-east": {
+     "active": true
+    },
+    "fear-west": {
+     "active": true
+    }
+   },
+   "entry": 13
+  },
+  {
+   "id": "october-days",
+   "title": "The march on Versailles",
+   "time": "5–6 October 1789",
+   "narrative": "On the morning of 5 October the market women of Paris, angry at the price of bread, ransacked the city armoury and set out for Versailles, and thousands more joined them on the road. They besieged the palace and in a violent confrontation forced the king to accept their demands. The next day the crowd made Louis XVI and his family return with them to Paris, and in the following weeks most of the Assembly followed. The king was now living among the people of the capital, and the court had lost its independence.",
+   "positions": {
+    "crowd": {
+     "at": [
+      2.106209,
+      48.810735
+     ]
+    },
+    "louis": {
+     "at": [
+      2.136248,
+      48.806238
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "crowd",
+     "type": "march",
+     "path": [
+      [
+       2.34839,
+       48.8535
+      ],
+      [
+       2.3,
+       48.84
+      ],
+      [
+       2.25,
+       48.825
+      ],
+      [
+       2.19,
+       48.815
+      ],
+      [
+       2.106209,
+       48.810735
+      ]
+     ],
+     "label": "the women of Paris, 5 October",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.235923,
+      48.740588
+     ],
+     "text": "6 October: the royal family forced to Paris",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1789,
+    "month": 10,
+    "day": 5,
+    "end": {
+     "year": 1789,
+     "month": 10,
+     "day": 6
+    }
+   },
+   "camera": {
+    "center": [
+     2.25,
+     48.84
+    ],
+    "zoom": 10.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "Kingdom of France",
+     "show": true
+    },
+    {
+     "name": "Women's March on Versailles",
+     "wikidata": "Q1151917",
+     "role": "5–6 October 1789"
+    },
+    {
+     "name": "Louis XVI",
+     "wikidata": "Q7732",
+     "role": "brought to Paris"
+    },
+    {
+     "name": "Versailles",
+     "wikidata": "Q621",
+     "role": "palace besieged"
+    }
+   ],
+   "features": {
+    "fear-east": {
+     "active": false
+    },
+    "fear-west": {
+     "active": false
+    },
+    "versailles": {
+     "active": true
+    },
+    "paris": {
+     "active": true
+    },
+    "october-march": {
+     "active": true,
+     "line": [
+      [
+       2.3484,
+       48.8535
+      ],
+      [
+       2.3,
+       48.84
+      ],
+      [
+       2.25,
+       48.825
+      ],
+      [
+       2.19,
+       48.815
+      ],
+      [
+       2.1267,
+       48.8035
+      ]
+     ]
+    }
+   },
+   "entry": 14
+  },
+  {
+   "id": "varennes",
+   "title": "The flight to Varennes",
+   "time": "20–21 June 1791",
+   "narrative": "Held in the Tuileries, Louis XVI resolved to reach Montmédy, where General Bouillé had gathered some 10,000 loyal regulars. The royal family left Paris near midnight in one heavy coach, disguised as a Russian baroness and her household. Delays and a broken harness slowed them; the king chatted with peasants at Fromentières and the queen gave silver to an official at Chaintrix, and townspeople cheered at Châlons. At Sainte-Menehould the postmaster Drouet recognised the king, and they were stopped at Varennes, 50 km short of Montmédy. They were brought back under guard to the capital.",
+   "positions": {
+    "crowd": {
+     "state": "hidden"
+    },
+    "louis": {
+     "at": [
+      5.001743,
+      49.21341
+     ],
+     "state": "captured",
+     "by": "france"
+    },
+    "bouille": {
+     "at": [
+      5.311838,
+      49.49244
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "louis",
+     "type": "march",
+     "path": [
+      [
+       2.33111,
+       48.860421
+      ],
+      [
+       2.62,
+       48.93
+      ],
+      [
+       2.87735,
+       48.95827
+      ],
+      [
+       3.12,
+       48.95
+      ],
+      [
+       3.54,
+       48.87
+      ],
+      [
+       3.70863,
+       48.89182
+      ],
+      [
+       4.09685,
+       48.89354
+      ],
+      [
+       4.36289,
+       48.95662
+      ],
+      [
+       4.65,
+       49.02
+      ],
+      [
+       4.89676,
+       49.09042
+      ],
+      [
+       5.07115,
+       49.10683
+      ],
+      [
+       5.001743,
+       49.21341
+      ]
+     ],
+     "label": "night of 20 June",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.554193,
+      49.496696
+     ],
+     "text": "Seven cavalry detachments withdrawn or turned back",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1791,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     3.6,
+     49.0
+    ],
+    "zoom": 6.9
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "Kingdom of France",
+     "show": true
+    },
+    {
+     "name": "Flight to Varennes",
+     "wikidata": "Q1192894",
+     "role": "20–21 June 1791"
+    },
+    {
+     "name": "Louis XVI",
+     "wikidata": "Q7732",
+     "role": "stopped at Varennes"
+    },
+    {
+     "name": "Marie Antoinette",
+     "wikidata": "Q47365",
+     "role": "queen"
+    },
+    {
+     "name": "Varennes-en-Argonne",
+     "wikidata": "Q59220",
+     "role": "where the king was arrested"
+    },
+    {
+     "name": "Montmédy",
+     "wikidata": "Q229792",
+     "role": "the intended refuge"
+    },
+    {
+     "name": "Sainte-Menehould",
+     "wikidata": "Q213307",
+     "role": "the king recognised"
+    }
+   ],
+   "features": {
+    "versailles": {
+     "active": false
+    },
+    "paris": {
+     "active": true
+    },
+    "varennes": {
+     "active": true
+    },
+    "montmedy": {
+     "active": true
+    },
+    "sainte-menehould": {
+     "active": true
+    },
+    "chalons": {
+     "active": true
+    },
+    "october-march": {
+     "active": false
+    },
+    "flight-route": {
+     "active": true,
+     "line": [
+      [
+       2.3311,
+       48.8622
+      ],
+      [
+       2.62,
+       48.93
+      ],
+      [
+       2.8774,
+       48.9583
+      ],
+      [
+       3.12,
+       48.95
+      ],
+      [
+       3.54,
+       48.87
+      ],
+      [
+       3.7086,
+       48.8918
+      ],
+      [
+       4.0968,
+       48.8935
+      ],
+      [
+       4.3629,
+       48.9566
+      ],
+      [
+       4.65,
+       49.02
+      ],
+      [
+       4.8968,
+       49.0904
+      ],
+      [
+       5.0712,
+       49.1068
+      ],
+      [
+       5.0362,
+       49.2269
+      ]
+     ]
+    },
+    "flight-planned": {
+     "active": true
+    },
+    "return-route": {
+     "active": true
+    }
+   },
+   "entry": 32
+  },
+  {
+   "id": "war-and-tuileries",
+   "title": "War, and the fall of the king",
+   "time": "April–10 August 1792",
+   "narrative": "After Varennes republicans grew bolder, and in the Legislative Assembly the Brissotins pressed for war on Austria and Prussia, while the court hoped a French defeat would restore the king. War began on 20 April 1792 and opened with disasters. When the Brunswick Manifesto, threatening vengeance on Paris, reached the city on 1 August, anger boiled over. On 10 August Paris guardsmen and provincial fédérés stormed the Tuileries, killing many of the Swiss Guards. Louis took refuge with the Assembly, which voted to suspend the monarchy that morning.",
+   "positions": {
+    "louis": {
+     "state": "hidden"
+    },
+    "bouille": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      2.536162,
+      48.997118
+     ],
+     "text": "1 Aug: Brunswick Manifesto reaches Paris",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1792,
+    "month": 4,
+    "day": 20,
+    "end": {
+     "year": 1792,
+     "month": 8,
+     "day": 10
+    }
+   },
+   "camera": {
+    "center": [
+     3.2,
+     48.9
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "Kingdom of France",
+     "show": true
+    },
+    {
+     "name": "Insurrection of 10 August",
+     "wikidata": "Q1154330",
+     "role": "the Tuileries stormed"
+    },
+    {
+     "name": "Louis XVI",
+     "wikidata": "Q7732",
+     "role": "suspended 10 August"
+    },
+    {
+     "name": "Tuileries Palace",
+     "wikidata": "Q234364",
+     "role": "the royal residence"
+    }
+   ],
+   "features": {
+    "varennes": {
+     "active": false
+    },
+    "montmedy": {
+     "active": false
+    },
+    "sainte-menehould": {
+     "active": false
+    },
+    "chalons": {
+     "active": false
+    },
+    "flight-route": {
+     "active": false
+    },
+    "flight-planned": {
+     "active": false
+    },
+    "return-route": {
+     "active": false
+    },
+    "paris": {
+     "active": true
+    },
+    "tuileries": {
+     "active": true,
+     "state": "captured",
+     "held_by": "france"
+    }
+   },
+   "entry": 45
+  },
+  {
+   "id": "valmy",
+   "title": "The Prussians are stopped at Valmy",
+   "time": "23 August – 22 September 1792",
+   "narrative": "A Prussian army under the Duke of Brunswick crossed the frontier, took Longwy on 23 August and Verdun on 2 September, and moved on Paris through the Argonne. In Paris the news set off the September Massacres, in which between 1,100 and 1,600 prisoners were killed. Dumouriez turned back from the Netherlands and Kellermann came from Metz, joining him at Sainte-Menehould on 19 September. On the 20th the French stood their ground under the Prussian guns at Valmy, and Brunswick turned back. Two days later the Convention declared the First Republic.",
+   "positions": {
+    "prussians": {
+     "at": [
+      4.705615,
+      49.057207
+     ]
+    },
+    "dumouriez": {
+     "at": [
+      4.841829,
+      49.108406
+     ]
+    },
+    "kellermann": {
+     "at": [
+      4.801725,
+      49.088683
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "prussians",
+     "type": "march",
+     "path": [
+      [
+       5.934129,
+       49.568519
+      ],
+      [
+       5.38673,
+       49.15893
+      ],
+      [
+       5.15,
+       49.1
+      ],
+      [
+       4.95,
+       49.08
+      ],
+      [
+       4.705615,
+       49.057207
+      ]
+     ],
+     "label": "Brunswick: Longwy, Verdun, the Argonne",
+     "conjectural": true
+    },
+    {
+     "unit": "dumouriez",
+     "type": "march",
+     "path": [
+      [
+       4.4,
+       50.0
+      ],
+      [
+       4.7,
+       49.5
+      ],
+      [
+       4.841829,
+       49.108406
+      ]
+     ],
+     "label": "turned back from the north",
+     "conjectural": true
+    },
+    {
+     "unit": "kellermann",
+     "type": "march",
+     "path": [
+      [
+       6.121396,
+       49.1197
+      ],
+      [
+       5.4,
+       48.9
+      ],
+      [
+       4.801725,
+       49.088683
+      ]
+     ],
+     "label": "from Metz",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.974174,
+      48.70927
+     ],
+     "text": "22 Sept: the Convention proclaims the Republic",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1792,
+    "month": 8,
+    "day": 23,
+    "end": {
+     "year": 1792,
+     "month": 9,
+     "day": 22
+    }
+   },
+   "camera": {
+    "center": [
+     5.0,
+     49.2
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "the Republic",
+     "show": true
+    },
+    {
+     "name": "Battle of Valmy",
+     "wikidata": "Q4411",
+     "role": "20 September 1792"
+    },
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "Brunswick's army"
+    },
+    {
+     "name": "Charles François Dumouriez",
+     "wikidata": "Q378572",
+     "role": "turned back from the Netherlands"
+    },
+    {
+     "name": "François Christophe de Kellermann",
+     "wikidata": "Q356933",
+     "role": "came from Metz"
+    }
+   ],
+   "features": {
+    "tuileries": {
+     "active": false
+    },
+    "paris": {
+     "active": false
+    },
+    "longwy": {
+     "active": true
+    },
+    "verdun": {
+     "active": true
+    },
+    "valmy": {
+     "active": true
+    },
+    "sainte-menehould": {
+     "active": true
+    },
+    "prussian-advance": {
+     "active": true,
+     "line": [
+      [
+       5.7679,
+       49.5146
+      ],
+      [
+       5.5766,
+       49.3369
+      ],
+      [
+       5.3867,
+       49.1589
+      ],
+      [
+       5.15,
+       49.1
+      ],
+      [
+       4.95,
+       49.08
+      ],
+      [
+       4.8,
+       49.04
+      ]
+     ]
+    }
+   },
+   "entry": 47
+  },
+  {
+   "id": "republic-and-regicide",
+   "title": "Jemappes, and the king's death",
+   "time": "6 November 1792 – 18 March 1793",
+   "narrative": "Emboldened, the Convention ordered the Republic's armies forward. On 6 November Dumouriez's volunteers beat a smaller Austrian army at Jemappes and overran the Austrian Netherlands within a month. In Paris the Convention tried the former king; on 17 January 1793 it sentenced him to death by 361 votes to 288, and he was guillotined on 21 January on what is now the Place de la Concorde. Conservative Europe called for war, and in February France declared war on Britain and the Dutch Republic. On 18 March Dumouriez was beaten at Neerwinden and later went over to the Austrians.",
+   "positions": {
+    "prussians": {
+     "state": "hidden"
+    },
+    "kellermann": {
+     "state": "hidden"
+    },
+    "dumouriez": {
+     "at": [
+      4.951558,
+      50.720784
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "dumouriez",
+     "type": "march",
+     "path": [
+      [
+       4.841829,
+       49.108406
+      ],
+      [
+       4.3,
+       49.7
+      ],
+      [
+       3.8886,
+       50.4559
+      ],
+      [
+       4.35249,
+       50.84674
+      ],
+      [
+       4.951558,
+       50.720784
+      ]
+     ],
+     "label": "Jemappes, Brussels, Neerwinden",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.184377,
+      48.718602
+     ],
+     "text": "21 Jan 1793: Louis XVI guillotined",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1792,
+    "month": 11,
+    "day": 6,
+    "end": {
+     "year": 1793,
+     "month": 3,
+     "day": 18
+    }
+   },
+   "camera": {
+    "center": [
+     3.4,
+     49.8
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "the Republic",
+     "show": true
+    },
+    {
+     "name": "Battle of Jemappes",
+     "wikidata": "Q855271",
+     "role": "6 November 1792"
+    },
+    {
+     "name": "Execution of Louis XVI",
+     "wikidata": "Q3062714",
+     "role": "21 January 1793"
+    },
+    {
+     "name": "Charles François Dumouriez",
+     "wikidata": "Q378572",
+     "role": "victor, then defector"
+    },
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "at war from February 1793"
+    }
+   ],
+   "features": {
+    "longwy": {
+     "active": false
+    },
+    "verdun": {
+     "active": false
+    },
+    "valmy": {
+     "active": false
+    },
+    "sainte-menehould": {
+     "active": false
+    },
+    "prussian-advance": {
+     "active": false
+    },
+    "paris": {
+     "active": true
+    },
+    "jemappes": {
+     "active": true
+    },
+    "neerwinden": {
+     "active": true,
+     "state": "contested"
+    },
+    "lowlands-1792": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "vendee",
+   "title": "The Vendée rises",
+   "time": "March–December 1793",
+   "narrative": "The Convention's levy of men in February set off riots across France. South of the Loire, in the four departments called the Vendée militaire, with Cholet at its heart, rioting became an insurrection led by priests and local nobles, and a Catholic and Royal Army overran Thouars, Fontenay-le-Comte, Saumur and Angers before it was halted at Nantes. In October the Republicans, reinforced from Mainz, beat it at Cholet on 17 October. Some 25,000 rebels and many civilians crossed the Loire for Granville, hoping for a British fleet that never came, and were destroyed at Savenay on 23 December.",
+   "positions": {
+    "dumouriez": {
+     "state": "hidden"
+    },
+    "vendean": {
+     "at": [
+      -1.90893,
+      47.34574
+     ],
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "vendean",
+     "type": "march",
+     "path": [
+      [
+       -0.840535,
+       47.03475
+      ],
+      [
+       -0.55156,
+       47.47399
+      ],
+      [
+       -1.01081,
+       47.34559
+      ],
+      [
+       -0.95,
+       47.9
+      ],
+      [
+       -0.7734,
+       48.07067
+      ],
+      [
+       -1.2,
+       48.5
+      ],
+      [
+       -1.59592,
+       48.83763
+      ],
+      [
+       -1.4,
+       48.4
+      ],
+      [
+       -1.7,
+       47.8
+      ],
+      [
+       -1.90893,
+       47.34574
+      ]
+     ],
+     "label": "October: over the Loire to Granville, then Savenay",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -2.083773,
+      47.128708
+     ],
+     "text": "Rebels halted at Nantes, summer 1793",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1793,
+    "month": 3,
+    "day": 3,
+    "end": {
+     "year": 1793,
+     "month": 12,
+     "day": 23
+    }
+   },
+   "camera": {
+    "center": [
+     -1.2,
+     47.6
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "the Republic",
+     "show": true
+    },
+    {
+     "name": "War in the Vendée",
+     "wikidata": "Q8628",
+     "role": "1793–1796"
+    },
+    {
+     "name": "Cholet",
+     "wikidata": "Q185066",
+     "role": "heart of the revolt"
+    },
+    {
+     "name": "Nantes",
+     "wikidata": "Q12191",
+     "role": "the rebels halted here"
+    }
+   ],
+   "features": {
+    "lowlands-1792": {
+     "active": false
+    },
+    "neerwinden": {
+     "active": false
+    },
+    "jemappes": {
+     "active": false
+    },
+    "paris": {
+     "active": false
+    },
+    "vendee-militaire": {
+     "active": true
+    },
+    "nantes": {
+     "active": true
+    },
+    "cholet": {
+     "active": true
+    },
+    "granville": {
+     "active": true
+    },
+    "savenay": {
+     "active": true,
+     "state": "contested"
+    },
+    "vendee-raid": {
+     "active": true,
+     "line": [
+      [
+       -0.8801,
+       47.0617
+      ],
+      [
+       -0.7165,
+       47.268
+      ],
+      [
+       -0.5516,
+       47.474
+      ],
+      [
+       -1.0108,
+       47.3456
+      ],
+      [
+       -0.9806,
+       47.6228
+      ],
+      [
+       -0.95,
+       47.9
+      ],
+      [
+       -0.7734,
+       48.0707
+      ],
+      [
+       -0.9858,
+       48.2855
+      ],
+      [
+       -1.2,
+       48.5
+      ],
+      [
+       -1.3973,
+       48.669
+      ],
+      [
+       -1.5959,
+       48.8376
+      ],
+      [
+       -1.4975,
+       48.6189
+      ],
+      [
+       -1.4,
+       48.4
+      ],
+      [
+       -1.5509,
+       48.1001
+      ],
+      [
+       -1.7,
+       47.8
+      ],
+      [
+       -1.8216,
+       47.5797
+      ],
+      [
+       -1.9421,
+       47.3592
+      ]
+     ]
+    }
+   },
+   "entry": 51
+  },
+  {
+   "id": "federalist-revolts",
+   "title": "Lyon, Marseille, Toulon, Bordeaux and Caen",
+   "time": "June–December 1793",
+   "narrative": "After the Girondin deputies were arrested on 2 June, provincial cities that resented rule from Paris rose in the Federalist revolts: Bordeaux, Caen, Lyon, Marseille and Toulon. They were not coordinated. Republican troops besieged Lyon from 9 August to 9 October. At Toulon the rebels let in a British and Spanish fleet carrying 13,000 men on 28 August; the siege that followed was won by Republican gunners under a young artillery officer, Napoleon Bonaparte, and on 19 December the troops entered the town and shot up to 800 royalist prisoners. By mid-October Lyon, Marseille and Bordeaux had been retaken.",
+   "positions": {
+    "vendean": {
+     "state": "hidden"
+    },
+    "lyon-siege": {
+     "at": [
+      4.76756,
+      45.78479
+     ]
+    },
+    "toulon-siege": {
+     "at": [
+      5.819593,
+      43.179689
+     ]
+    },
+    "allied-fleet": {
+     "at": [
+      5.948973,
+      43.076267
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "allied-fleet",
+     "type": "sail",
+     "path": [
+      [
+       6.3,
+       42.3
+      ],
+      [
+       6.1,
+       42.8
+      ],
+      [
+       5.948973,
+       43.076267
+      ]
+     ],
+     "label": "28 August: Anglo-Spanish fleet",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      5.347607,
+      45.847742
+     ],
+     "text": "Lyon besieged 9 Aug – 9 Oct",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1793,
+    "month": 6,
+    "day": 2,
+    "end": {
+     "year": 1793,
+     "month": 12,
+     "day": 19
+    }
+   },
+   "camera": {
+    "center": [
+     2.2,
+     45.5
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "the Republic",
+     "show": true
+    },
+    {
+     "name": "Federalist revolts",
+     "wikidata": "Q2055515",
+     "role": "summer 1793"
+    },
+    {
+     "name": "Siege of Lyon",
+     "wikidata": "Q1136002",
+     "role": "9 August – 9 October"
+    },
+    {
+     "name": "Siege of Toulon",
+     "wikidata": "Q815228",
+     "role": "29 August – 19 December"
+    },
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "commanded the artillery at Toulon"
+    },
+    {
+     "name": "Lyon",
+     "wikidata": "Q456",
+     "role": "besieged and retaken"
+    },
+    {
+     "name": "Marseille",
+     "wikidata": "Q23482",
+     "role": "retaken in October"
+    },
+    {
+     "name": "Toulon",
+     "wikidata": "Q44160",
+     "role": "held by the allies"
+    }
+   ],
+   "features": {
+    "nantes": {
+     "active": false
+    },
+    "cholet": {
+     "active": false
+    },
+    "granville": {
+     "active": false
+    },
+    "savenay": {
+     "active": false
+    },
+    "vendee-militaire": {
+     "active": false
+    },
+    "vendee-raid": {
+     "active": false
+    },
+    "federalist-cities": {
+     "active": true
+    },
+    "lyon": {
+     "active": true,
+     "state": "contested"
+    },
+    "marseille": {
+     "active": true,
+     "state": "contested"
+    },
+    "toulon": {
+     "active": true,
+     "state": "contested"
+    },
+    "bordeaux": {
+     "active": true,
+     "state": "contested"
+    },
+    "caen": {
+     "active": true,
+     "state": "contested"
+    }
+   },
+   "entry": 55
+  },
+  {
+   "id": "terror",
+   "title": "The Terror",
+   "time": "September 1793 – July 1794",
+   "narrative": "Under the Committee of Public Safety, formed on 6 April and led by the Montagnards from 10 June, the Convention suspended the 1793 constitution and fought both the war and its enemies at home. Historians disagree on when the Terror began; the Law of Suspects of 17 September is a common marker. From June 1793 to July 1794 official sentences came to 16,594 deaths, 2,639 of them in Paris, and ten to twenty thousand more people were shot without trial or died in prison. The levée en masse of 17 August raised the armies. On 27 July 1794 Robespierre fell, and was guillotined the next day.",
+   "positions": {
+    "lyon-siege": {
+     "state": "hidden"
+    },
+    "toulon-siege": {
+     "state": "hidden"
+    },
+    "allied-fleet": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      2.553406,
+      48.673636
+     ],
+     "text": "Paris: 2,639 official death sentences",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1793,
+    "month": 9,
+    "day": 5,
+    "end": {
+     "year": 1794,
+     "month": 7,
+     "day": 28
+    }
+   },
+   "camera": {
+    "center": [
+     2.2,
+     47.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "the Republic",
+     "show": true
+    },
+    {
+     "name": "Reign of Terror",
+     "wikidata": "Q193547",
+     "role": "1793–1794"
+    },
+    {
+     "name": "Committee of Public Safety",
+     "wikidata": "Q724922",
+     "role": "the executive"
+    },
+    {
+     "name": "Maximilien Robespierre",
+     "wikidata": "Q44197",
+     "role": "fell 27 July 1794"
+    },
+    {
+     "name": "Paris",
+     "wikidata": "Q90",
+     "role": "2,639 sentences"
+    }
+   ],
+   "features": {
+    "federalist-cities": {
+     "active": false
+    },
+    "lyon": {
+     "active": true,
+     "state": "captured",
+     "held_by": "france",
+     "label": "Lyon (retaken 9 Oct 1793)"
+    },
+    "marseille": {
+     "active": true,
+     "state": "captured",
+     "held_by": "france",
+     "label": "Marseille (retaken Oct 1793)"
+    },
+    "toulon": {
+     "active": true,
+     "state": "captured",
+     "held_by": "france",
+     "label": "Toulon (retaken 19 Dec 1793)"
+    },
+    "bordeaux": {
+     "active": false
+    },
+    "caen": {
+     "active": false
+    },
+    "paris": {
+     "active": true
+    }
+   },
+   "entry": 75
+  },
+  {
+   "id": "fleurus",
+   "title": "Fleurus",
+   "time": "26 June 1794",
+   "narrative": "While the Terror raged in Paris, the republican armies were turning the war. On 26 June 1794, at Fleurus in the Low Countries, Jourdan's army concentrated its forces and beat the Austro-Dutch army of the Prince of Coburg, the largest battle of that theatre. The defeat cost the Allies the Austrian Netherlands for good and led to the dissolution of the Dutch Republic, and the victory set the French army on a course of success for the rest of the War of the First Coalition.",
+   "positions": {
+    "coburg": {
+     "at": [
+      4.618131,
+      50.528296
+     ],
+     "state": "wavering"
+    },
+    "jourdan": {
+     "at": [
+      4.462662,
+      50.45635
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "jourdan",
+     "type": "march",
+     "path": [
+      [
+       3.685318,
+       50.348432
+      ],
+      [
+       3.9,
+       50.3
+      ],
+      [
+       4.462662,
+       50.45635
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1794,
+    "month": 6,
+    "day": 26
+   },
+   "camera": {
+    "center": [
+     4.4,
+     50.3
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "the Republic",
+     "show": true
+    },
+    {
+     "name": "Battle of Fleurus",
+     "wikidata": "Q678227",
+     "role": "26 June 1794"
+    },
+    {
+     "name": "Jean-Baptiste Jourdan",
+     "wikidata": "Q250003",
+     "role": "French commander"
+    },
+    {
+     "name": "Habsburg monarchy",
+     "wikidata": "Q153136",
+     "role": "Coburg's army"
+    }
+   ],
+   "features": {
+    "lyon": {
+     "active": false
+    },
+    "marseille": {
+     "active": false
+    },
+    "toulon": {
+     "active": false
+    },
+    "paris": {
+     "active": false
+    },
+    "fleurus": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "thermidor-directory",
+   "title": "Thermidor and the Directory",
+   "time": "July 1794 – October 1795",
+   "narrative": "After Robespierre's fall the Convention turned on the Jacobins, though men who had served the Terror, Barras and Fouché among them, kept their places. In January 1795 French forces helped set up the Batavian Republic, in February the Treaty of La Jaunaye ended the first Vendée war, and in April the Peace of Basel ended the war with Prussia. A starving winter brought another rising in Paris. The Constitution of the Year III, approved on 23 September, set up two councils and five directors. On 5 October troops led by Napoleon put down a royalist rising, and the Directory took office.",
+   "positions": {
+    "coburg": {
+     "state": "hidden"
+    },
+    "jourdan": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      2.553406,
+      48.718602
+     ],
+     "text": "5 Oct 1795: royalist rising put down",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      7.25467,
+      47.288314
+     ],
+     "text": "April 1795: Peace of Basel with Prussia",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1794,
+    "month": 7,
+    "day": 27,
+    "end": {
+     "year": 1795,
+     "month": 10,
+     "day": 26
+    }
+   },
+   "camera": {
+    "center": [
+     3.5,
+     48.0
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "the Republic",
+     "show": true
+    },
+    {
+     "name": "Thermidorian Reaction",
+     "wikidata": "Q474757",
+     "role": "after Robespierre"
+    },
+    {
+     "name": "French Directory",
+     "wikidata": "Q219817",
+     "role": "from 26 October 1795"
+    },
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "put down the royalist rising, 5 October"
+    }
+   ],
+   "features": {
+    "fleurus": {
+     "active": false
+    },
+    "paris": {
+     "active": true
+    },
+    "basel": {
+     "active": true
+    }
+   },
+   "entry": 86
+  },
+  {
+   "id": "italy",
+   "title": "Bonaparte in Italy",
+   "time": "April 1796 – October 1797",
+   "narrative": "On 10 April 1796 the Army of Italy under Napoleon Bonaparte went on the offensive against Austria and its Italian ally Sardinia. His quick campaign in the hills above the Riviera knocked Sardinia out of the war, with peace on 15 May, and he turned on the Austrians, who were beaten at Lodi on 10 May, at Arcole in mid-November and at Rivoli in January 1797. The Peace of Leoben followed on 18 April. At Campo Formio he signed the treaty that ended the War of the First Coalition. Troops from his army, under Augereau, also served the Directory's coup of 4 September 1797.",
+   "positions": {
+    "bonaparte-italy": {
+     "at": [
+      13.088969,
+      45.998684
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bonaparte-italy",
+     "type": "march",
+     "path": [
+      [
+       8.312238,
+       44.4
+      ],
+      [
+       8.9,
+       44.9
+      ],
+      [
+       9.50889,
+       45.31917
+      ],
+      [
+       9.18963,
+       45.46419
+      ],
+      [
+       10.3,
+       45.35
+      ],
+      [
+       11.2775,
+       45.35722
+      ],
+      [
+       10.8167,
+       45.5667
+      ],
+      [
+       12.0,
+       45.8
+      ],
+      [
+       13.088969,
+       45.998684
+      ]
+     ],
+     "label": "Montenotte to Campo Formio",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1796,
+    "month": 4,
+    "day": 10,
+    "end": {
+     "year": 1797,
+     "month": 10,
+     "day": 18
+    }
+   },
+   "camera": {
+    "center": [
+     10.4,
+     45.3
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "the Republic",
+     "show": true
+    },
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "commander of the Army of Italy"
+    },
+    {
+     "name": "Battle of Lodi",
+     "wikidata": "Q900945",
+     "role": "10 May 1796"
+    },
+    {
+     "name": "Battle of Arcole",
+     "wikidata": "Q776609",
+     "role": "15–17 November 1796"
+    },
+    {
+     "name": "Battle of Rivoli",
+     "wikidata": "Q1069936",
+     "role": "14 January 1797"
+    },
+    {
+     "name": "Treaty of Campo Formio",
+     "wikidata": "Q206752",
+     "role": "17 October 1797"
+    },
+    {
+     "name": "Habsburg monarchy",
+     "wikidata": "Q153136",
+     "role": "the enemy"
+    }
+   ],
+   "features": {
+    "basel": {
+     "active": false
+    },
+    "paris": {
+     "active": false
+    },
+    "milan": {
+     "active": true
+    },
+    "lodi": {
+     "active": true
+    },
+    "arcole": {
+     "active": true
+    },
+    "rivoli": {
+     "active": true
+    },
+    "campo-formio": {
+     "active": true
+    },
+    "italy-route": {
+     "active": true,
+     "line": [
+      [
+       8.35,
+       44.4
+      ],
+      [
+       8.6238,
+       44.6503
+      ],
+      [
+       8.9,
+       44.9
+      ],
+      [
+       9.2033,
+       45.11
+      ],
+      [
+       9.5089,
+       45.3192
+      ],
+      [
+       9.1896,
+       45.4642
+      ],
+      [
+       9.5602,
+       45.4273
+      ],
+      [
+       9.9304,
+       45.3893
+      ],
+      [
+       10.3,
+       45.35
+      ],
+      [
+       10.7887,
+       45.3547
+      ],
+      [
+       11.2775,
+       45.3572
+      ],
+      [
+       11.0475,
+       45.4622
+      ],
+      [
+       10.8167,
+       45.5667
+      ],
+      [
+       11.21,
+       45.6458
+      ],
+      [
+       11.6045,
+       45.7236
+      ],
+      [
+       12.0,
+       45.8
+      ],
+      [
+       12.3879,
+       45.8735
+      ],
+      [
+       12.7768,
+       45.9458
+      ],
+      [
+       13.1667,
+       46.0167
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "egypt",
+   "title": "To Egypt: the Pyramids and the Nile",
+   "time": "May–August 1798",
+   "narrative": "In May 1798 the Directory sent Bonaparte and about 36,000 men from Toulon to take Egypt and strike at British trade. Rear-Admiral Nelson chased them for more than two months and missed them; Bonaparte took Malta on the way and landed at Alexandria on 28 June. He beat the Mamluks at the Battle of the Pyramids on 21 July and entered Cairo. The French fleet lay at anchor in Aboukir Bay; between 1 and 3 August Nelson destroyed it, cutting the army off from home. The Ottoman Empire, whose province Egypt was, was now an enemy.",
+   "positions": {
+    "bonaparte-italy": {
+     "state": "hidden"
+    },
+    "egypt-fleet": {
+     "at": [
+      30.127153,
+      31.38504
+     ],
+     "state": "destroyed"
+    },
+    "egypt-army": {
+     "at": [
+      31.116854,
+      30.119303
+     ]
+    },
+    "nelson": {
+     "at": [
+      30.063964,
+      31.412019
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "egypt-fleet",
+     "type": "sail",
+     "path": [
+      [
+       5.97,
+       43.07
+      ],
+      [
+       6.0,
+       42.6
+      ],
+      [
+       7.4,
+       41.2
+      ],
+      [
+       7.9,
+       39.6
+      ],
+      [
+       8.3,
+       38.4
+      ],
+      [
+       10.5,
+       38.0
+      ],
+      [
+       11.8,
+       37.45
+      ],
+      [
+       13.0,
+       36.5
+      ],
+      [
+       14.51366,
+       35.899
+      ],
+      [
+       18.5,
+       35.2
+      ],
+      [
+       24.0,
+       34.4
+      ],
+      [
+       27.5,
+       33.4
+      ],
+      [
+       29.5,
+       31.55
+      ],
+      [
+       30.127153,
+       31.38504
+      ]
+     ],
+     "label": "Toulon, Malta, Alexandria, Aboukir",
+     "conjectural": true
+    },
+    {
+     "unit": "egypt-army",
+     "type": "march",
+     "path": [
+      [
+       29.832087,
+       31.22616
+      ],
+      [
+       30.5,
+       30.7
+      ],
+      [
+       31.05,
+       30.25
+      ],
+      [
+       31.116854,
+       30.119303
+      ]
+     ],
+     "label": "Alexandria to the Pyramids",
+     "conjectural": true
+    },
+    {
+     "unit": "nelson",
+     "type": "sail",
+     "path": [
+      [
+       28.0,
+       32.6
+      ],
+      [
+       29.2,
+       31.9
+      ],
+      [
+       30.063964,
+       31.412019
+      ]
+     ],
+     "label": "Nelson",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.84672,
+      35.629204
+     ],
+     "text": "Malta taken on the way",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 5,
+    "end": {
+     "year": 1798,
+     "month": 8,
+     "day": 3
+    }
+   },
+   "camera": {
+    "center": [
+     19.0,
+     36.5
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "the Republic",
+     "show": true
+    },
+    {
+     "name": "French invasion of Egypt and Syria",
+     "wikidata": "Q253684",
+     "role": "1798–1801"
+    },
+    {
+     "name": "Battle of the Pyramids",
+     "wikidata": "Q332543",
+     "role": "21 July 1798"
+    },
+    {
+     "name": "Battle of the Nile",
+     "wikidata": "Q243979",
+     "role": "1–3 August 1798"
+    },
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "commander"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "Egypt's sovereign"
+    }
+   ],
+   "features": {
+    "milan": {
+     "active": false
+    },
+    "lodi": {
+     "active": false
+    },
+    "arcole": {
+     "active": false
+    },
+    "rivoli": {
+     "active": false
+    },
+    "campo-formio": {
+     "active": false
+    },
+    "italy-route": {
+     "active": false
+    },
+    "toulon": {
+     "active": true,
+     "state": null,
+     "label": "Toulon"
+    },
+    "valletta": {
+     "active": true
+    },
+    "alexandria": {
+     "active": true
+    },
+    "cairo": {
+     "active": true
+    },
+    "pyramids": {
+     "active": true
+    },
+    "nile": {
+     "active": true
+    },
+    "egypt-sea": {
+     "active": true,
+     "line": [
+      [
+       5.97,
+       43.07
+      ],
+      [
+       6.0,
+       42.6
+      ],
+      [
+       6.7077,
+       41.9021
+      ],
+      [
+       7.4,
+       41.2
+      ],
+      [
+       7.653,
+       40.4003
+      ],
+      [
+       7.9,
+       39.6
+      ],
+      [
+       8.1017,
+       39.0002
+      ],
+      [
+       8.3,
+       38.4
+      ],
+      [
+       9.403,
+       38.2051
+      ],
+      [
+       10.5,
+       38.0
+      ],
+      [
+       11.1524,
+       37.7268
+      ],
+      [
+       11.8,
+       37.45
+      ],
+      [
+       12.4037,
+       36.9765
+      ],
+      [
+       13.0,
+       36.5
+      ],
+      [
+       13.7597,
+       36.2019
+      ],
+      [
+       14.5137,
+       35.899
+      ],
+      [
+       15.5167,
+       35.7366
+      ],
+      [
+       16.5155,
+       35.5659
+      ],
+      [
+       17.51,
+       35.387
+      ],
+      [
+       18.5,
+       35.2
+      ],
+      [
+       19.4239,
+       35.084
+      ],
+      [
+       20.345,
+       34.9609
+      ],
+      [
+       21.2634,
+       34.8309
+      ],
+      [
+       22.1787,
+       34.6941
+      ],
+      [
+       23.091,
+       34.5504
+      ],
+      [
+       24.0,
+       34.4
+      ],
+      [
+       24.8827,
+       34.1593
+      ],
+      [
+       25.7603,
+       33.9124
+      ],
+      [
+       26.6327,
+       33.6592
+      ],
+      [
+       27.5,
+       33.4
+      ],
+      [
+       28.1759,
+       32.7869
+      ],
+      [
+       28.8424,
+       32.1702
+      ],
+      [
+       29.5,
+       31.55
+      ]
+     ]
+    },
+    "egypt-march": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "return-1799",
+   "title": "Bonaparte leaves Egypt",
+   "time": "August–October 1799",
+   "narrative": "Napoleon's invasion of Egypt confirmed European fears of French expansion, and in November 1798 the War of the Second Coalition began. In Syria his army was repelled at Acre by Anglo-Ottoman forces supported by the Royal Navy. In Paris the Directory, unable to call new elections, leaned on the army; the elections of 1798 brought a revival of the Jacobins, and the directors were widely held corrupt. In August 1799 Napoleon left Egypt for France, leaving Kléber in command. His ship made a landfall on the south coast of France.",
+   "positions": {
+    "egypt-fleet": {
+     "state": "hidden"
+    },
+    "egypt-army": {
+     "state": "hidden"
+    },
+    "nelson": {
+     "state": "hidden"
+    },
+    "bonaparte-1799": {
+     "at": [
+      6.74,
+      43.364027
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bonaparte-1799",
+     "type": "sail",
+     "path": [
+      [
+       29.89517,
+       31.361058
+      ],
+      [
+       27.5,
+       33.4
+      ],
+      [
+       24.0,
+       34.4
+      ],
+      [
+       18.5,
+       35.2
+      ],
+      [
+       14.6,
+       36.4
+      ],
+      [
+       13.0,
+       36.6
+      ],
+      [
+       11.8,
+       37.45
+      ],
+      [
+       10.5,
+       38.0
+      ],
+      [
+       8.3,
+       38.4
+      ],
+      [
+       7.9,
+       39.6
+      ],
+      [
+       7.4,
+       41.2
+      ],
+      [
+       6.6,
+       42.6
+      ],
+      [
+       6.74,
+       43.4
+      ],
+      [
+       6.74,
+       43.364027
+      ]
+     ],
+     "label": "August 1799: home from Egypt",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.754206,
+      32.568442
+     ],
+     "text": "Acre: the French assaults repelled",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1799,
+    "month": 8,
+    "end": {
+     "year": 1799,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     18.0,
+     38.5
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "the Republic",
+     "show": true
+    },
+    {
+     "name": "French Directory",
+     "wikidata": "Q219817",
+     "role": "unstable, reliant on the army"
+    },
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "left Egypt, August 1799"
+    }
+   ],
+   "features": {
+    "toulon": {
+     "active": false
+    },
+    "valletta": {
+     "active": false
+    },
+    "pyramids": {
+     "active": false
+    },
+    "nile": {
+     "active": false
+    },
+    "egypt-sea": {
+     "line": [
+      [
+       5.97,
+       43.07
+      ],
+      [
+       6.0,
+       42.6
+      ],
+      [
+       6.7077,
+       41.9021
+      ],
+      [
+       7.4,
+       41.2
+      ],
+      [
+       7.653,
+       40.4003
+      ],
+      [
+       7.9,
+       39.6
+      ],
+      [
+       8.1017,
+       39.0002
+      ],
+      [
+       8.3,
+       38.4
+      ],
+      [
+       9.403,
+       38.2051
+      ],
+      [
+       10.5,
+       38.0
+      ],
+      [
+       11.1524,
+       37.7268
+      ],
+      [
+       11.8,
+       37.45
+      ],
+      [
+       12.4037,
+       36.9765
+      ],
+      [
+       13.0,
+       36.5
+      ],
+      [
+       13.7597,
+       36.2019
+      ],
+      [
+       14.5137,
+       35.899
+      ],
+      [
+       15.5167,
+       35.7366
+      ],
+      [
+       16.5155,
+       35.5659
+      ],
+      [
+       17.51,
+       35.387
+      ],
+      [
+       18.5,
+       35.2
+      ],
+      [
+       19.4239,
+       35.084
+      ],
+      [
+       20.345,
+       34.9609
+      ],
+      [
+       21.2634,
+       34.8309
+      ],
+      [
+       22.1787,
+       34.6941
+      ],
+      [
+       23.091,
+       34.5504
+      ],
+      [
+       24.0,
+       34.4
+      ],
+      [
+       24.8827,
+       34.1593
+      ],
+      [
+       25.7603,
+       33.9124
+      ],
+      [
+       26.6327,
+       33.6592
+      ],
+      [
+       27.5,
+       33.4
+      ],
+      [
+       28.1759,
+       32.7869
+      ],
+      [
+       28.8424,
+       32.1702
+      ],
+      [
+       29.5,
+       31.55
+      ]
+     ]
+    },
+    "egypt-march": {
+     "active": false
+    },
+    "acre": {
+     "active": true,
+     "state": "held",
+     "held_by": "coalition"
+    },
+    "home-sea": {
+     "active": true,
+     "line": [
+      [
+       29.5,
+       31.55
+      ],
+      [
+       28.8424,
+       32.1702
+      ],
+      [
+       28.1759,
+       32.7869
+      ],
+      [
+       27.5,
+       33.4
+      ],
+      [
+       26.6327,
+       33.6592
+      ],
+      [
+       25.7603,
+       33.9124
+      ],
+      [
+       24.8827,
+       34.1593
+      ],
+      [
+       24.0,
+       34.4
+      ],
+      [
+       23.091,
+       34.5504
+      ],
+      [
+       22.1787,
+       34.6941
+      ],
+      [
+       21.2634,
+       34.8309
+      ],
+      [
+       20.345,
+       34.9609
+      ],
+      [
+       19.4239,
+       35.084
+      ],
+      [
+       18.5,
+       35.2
+      ],
+      [
+       17.5361,
+       35.5117
+      ],
+      [
+       16.5647,
+       35.8157
+      ],
+      [
+       15.586,
+       36.1119
+      ],
+      [
+       14.6,
+       36.4
+      ],
+      [
+       13.801,
+       36.5027
+      ],
+      [
+       13.0,
+       36.6
+      ],
+      [
+       12.4034,
+       37.0265
+      ],
+      [
+       11.8,
+       37.45
+      ],
+      [
+       11.1524,
+       37.7268
+      ],
+      [
+       10.5,
+       38.0
+      ],
+      [
+       9.403,
+       38.2051
+      ],
+      [
+       8.3,
+       38.4
+      ],
+      [
+       8.1017,
+       39.0002
+      ],
+      [
+       7.9,
+       39.6
+      ],
+      [
+       7.653,
+       40.4003
+      ],
+      [
+       7.4,
+       41.2
+      ],
+      [
+       7.0044,
+       41.9007
+      ],
+      [
+       6.6,
+       42.6
+      ],
+      [
+       6.74,
+       43.4
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "brumaire",
+   "title": "The coup of 18 Brumaire",
+   "time": "9–10 November 1799",
+   "narrative": "The architect of the Directory's end was the director Sieyès, who first removed Barras with the help of Talleyrand and Napoleon's brother Lucien, president of the Council of 500. On 9 November, 18 Brumaire in the Republican calendar, a bloodless coup replaced the five directors with a Consulate of three, Napoleon, Sieyès and Roger Ducos. Most historians end the Revolution here; ten years earlier the Estates-General had met, and the constitution, the republic and the Terror had all been tried before a general took the state.",
+   "positions": {
+    "bonaparte-1799": {
+     "state": "hidden"
+    },
+    "bonaparte-paris": {
+     "at": [
+      2.314221,
+      48.84001
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "bonaparte-paris",
+     "type": "march",
+     "path": [
+      [
+       6.74,
+       43.4
+      ],
+      [
+       5.0,
+       44.5
+      ],
+      [
+       4.83201,
+       45.75781
+      ],
+      [
+       4.9,
+       46.5
+      ],
+      [
+       4.2,
+       47.6
+      ],
+      [
+       3.3,
+       48.3
+      ],
+      [
+       2.314221,
+       48.84001
+      ]
+     ],
+     "label": "landfall to Paris",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.553406,
+      49.015378
+     ],
+     "text": "9 Nov: the Directory replaced by the Consulate",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1799,
+    "month": 11,
+    "day": 9,
+    "end": {
+     "year": 1799,
+     "month": 11,
+     "day": 10
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     47.0
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "the Republic",
+     "show": true
+    },
+    {
+     "name": "Coup of 18 Brumaire",
+     "wikidata": "Q620965",
+     "role": "9 November 1799"
+    },
+    {
+     "name": "French Directory",
+     "wikidata": "Q219817",
+     "role": "replaced by the Consulate"
+    },
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "First Consul"
+    }
+   ],
+   "features": {
+    "acre": {
+     "active": false
+    },
+    "egypt-sea": {
+     "active": false
+    },
+    "home-sea": {
+     "active": false
+    },
+    "paris": {
+     "active": true
+    },
+    "lyon": {
+     "active": true,
+     "state": null,
+     "label": "Lyon"
+    },
+    "to-paris": {
+     "active": true,
+     "line": [
+      [
+       6.74,
+       43.4
+      ],
+      [
+       6.3971,
+       43.6221
+      ],
+      [
+       6.0517,
+       43.8432
+      ],
+      [
+       5.7037,
+       44.0632
+      ],
+      [
+       5.3532,
+       44.2821
+      ],
+      [
+       5.0,
+       44.5
+      ],
+      [
+       4.9587,
+       44.8145
+      ],
+      [
+       4.9169,
+       45.1289
+      ],
+      [
+       4.8747,
+       45.4434
+      ],
+      [
+       4.832,
+       45.7578
+      ],
+      [
+       4.8545,
+       46.0052
+      ],
+      [
+       4.8771,
+       46.2526
+      ],
+      [
+       4.9,
+       46.5
+      ],
+      [
+       4.7277,
+       46.7754
+      ],
+      [
+       4.5536,
+       47.0505
+      ],
+      [
+       4.3777,
+       47.3254
+      ],
+      [
+       4.2,
+       47.6
+      ],
+      [
+       3.9027,
+       47.8341
+      ],
+      [
+       3.6027,
+       48.0675
+      ],
+      [
+       3.3,
+       48.3
+      ],
+      [
+       2.9851,
+       48.4854
+      ],
+      [
+       2.6679,
+       48.6699
+      ],
+      [
+       2.3484,
+       48.8535
+      ]
+     ]
+    }
+   },
+   "entry": 96
+  }
+ ]
+}

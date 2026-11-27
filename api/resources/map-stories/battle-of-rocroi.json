@@ -1,0 +1,1329 @@
+{
+ "schema": 3,
+ "slug": "battle-of-rocroi",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Rocroi",
+  "wikidata": "Q728480"
+ },
+ "title": "Battle of Rocroi",
+ "date_label": "19 May 1643",
+ "year": 1643,
+ "intro": "On 19 May 1643, five days after Louis XIV inherited the French throne, the 21-year-old Duke of Enghien\n        met the Spanish Army of Flanders under Francisco de Melo outside the fortress of Rocroi in the Ardennes. The\n        Spanish had been besieging the town; the French, about 23,000 strong, marched up through a defile the enemy\n        had failed to block and formed on a ridge above it. On the following morning cavalry on both sides won on\n        their right and lost on their left, until Enghien swept his victorious wing round behind the Spanish army and\n        destroyed the centre from the rear. The old tercios, the pike-and-shot squares that had dominated European\n        warfare for over a century, finally went down.",
+ "outcome": "French victory: the Spanish infantry was nearly destroyed, the siege lifted, and Enghien's name made.",
+ "uncertainty": "Exact line positions, the field axis, the woods, the marsh, the ridge and the approach road are\n        reconstructed (conjectural) from the general account; the sources do not fix coordinates. The path of\n        Enghien's sweep, the timing of phases and the wing allocation of units are approximate. Strength figures\n        vary: Spanish 23,000-26,000, losses 4,000-8,000 dead for the Spanish army; whether two battalions marched\n        off honourably is told only by some Spanish sources.",
+ "sources": [
+  {
+   "title": "Battle of Rocroi - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Rocroi",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "fr",
+   "name": "France",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Kingdom of France",
+    "wikidata": "Q70972"
+   },
+   "commanders": [
+    {
+     "name": "Duke of Enghien (Le Grand Conde)",
+     "wikidata": "Q310837",
+     "role": "commander"
+    },
+    {
+     "name": "Jean de Gassion",
+     "wikidata": "Q2345939",
+     "role": "right wing"
+    },
+    {
+     "name": "Duke of La Ferte-Senneterre",
+     "wikidata": "Q3132291",
+     "role": "left wing"
+    }
+   ],
+   "strength": "c. 23,000 (16,000 foot, 7,000 horse, 12 guns)",
+   "losses": "c. 4,000"
+  },
+  {
+   "id": "sp",
+   "name": "Spain",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Spanish Empire",
+    "wikidata": "Q80702"
+   },
+   "commanders": [
+    {
+     "name": "Francisco de Melo",
+     "wikidata": "Q252902",
+     "role": "commander"
+    },
+    {
+     "name": "Duke of Alburquerque",
+     "wikidata": "Q2540320",
+     "role": "cavalry"
+    },
+    {
+     "name": "Paul-Bernard de Fontaines",
+     "wikidata": "Q2588058",
+     "role": "infantry; killed"
+    }
+   ],
+   "strength": "23,000-26,000 (15,000-19,000 foot, 8,000 horse, 18 guns)",
+   "losses": "7,300-15,000, all guns"
+  }
+ ],
+ "units": [
+  {
+   "id": "fr-right",
+   "side": "fr",
+   "kind": "heavy_cavalry",
+   "label": "French right wing cavalry"
+  },
+  {
+   "id": "fr-left",
+   "side": "fr",
+   "kind": "heavy_cavalry",
+   "label": "French left wing cavalry"
+  },
+  {
+   "id": "fr-inf1",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "French first line foot",
+   "strength": "of 16,000 foot"
+  },
+  {
+   "id": "fr-inf2",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "French second line foot"
+  },
+  {
+   "id": "fr-guns",
+   "side": "fr",
+   "kind": "artillery",
+   "label": "French guns (12)",
+   "strength": "12 guns"
+  },
+  {
+   "id": "fr-reserve",
+   "side": "fr",
+   "kind": "cavalry",
+   "label": "French reserve"
+  },
+  {
+   "id": "fr-army",
+   "side": "fr",
+   "kind": "army",
+   "label": "French army on the march"
+  },
+  {
+   "id": "fr-enghien",
+   "side": "fr",
+   "kind": "commander",
+   "label": "Enghien"
+  },
+  {
+   "id": "fr-laferte",
+   "side": "fr",
+   "kind": "commander",
+   "label": "La Ferte"
+  },
+  {
+   "id": "sp-left",
+   "side": "sp",
+   "kind": "heavy_cavalry",
+   "label": "Spanish left cavalry"
+  },
+  {
+   "id": "sp-right",
+   "side": "sp",
+   "kind": "heavy_cavalry",
+   "label": "Spanish right cavalry"
+  },
+  {
+   "id": "sp-tercios",
+   "side": "sp",
+   "kind": "pikemen",
+   "label": "Spanish tercios",
+   "strength": "c. 7,000"
+  },
+  {
+   "id": "sp-merc",
+   "side": "sp",
+   "kind": "infantry",
+   "label": "German and Walloon foot"
+  },
+  {
+   "id": "sp-guns",
+   "side": "sp",
+   "kind": "artillery",
+   "label": "Spanish guns (18)",
+   "strength": "18 guns"
+  },
+  {
+   "id": "sp-siege",
+   "side": "sp",
+   "kind": "camp",
+   "label": "Siege lines at Rocroi"
+  },
+  {
+   "id": "sp-melo",
+   "side": "sp",
+   "kind": "commander",
+   "label": "de Melo"
+  },
+  {
+   "id": "sp-fontaines",
+   "side": "sp",
+   "kind": "commander",
+   "label": "Fontaines"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "rocroi",
+   "kind": "town",
+   "label": "Rocroi",
+   "at": [
+    4.52045,
+    49.92503
+   ]
+  },
+  {
+   "id": "rocroi-works",
+   "kind": "fortification",
+   "label": "Rocroi fortress",
+   "area": [
+    [
+     4.526736,
+     49.92503
+    ],
+    [
+     4.526522,
+     49.925914
+    ],
+    [
+     4.525894,
+     49.926739
+    ],
+    [
+     4.524895,
+     49.927446
+    ],
+    [
+     4.523593,
+     49.92799
+    ],
+    [
+     4.522077,
+     49.928331
+    ],
+    [
+     4.52045,
+     49.928447
+    ],
+    [
+     4.518823,
+     49.928331
+    ],
+    [
+     4.517307,
+     49.92799
+    ],
+    [
+     4.516005,
+     49.927446
+    ],
+    [
+     4.515006,
+     49.926739
+    ],
+    [
+     4.514378,
+     49.925914
+    ],
+    [
+     4.514164,
+     49.92503
+    ],
+    [
+     4.514378,
+     49.924146
+    ],
+    [
+     4.515006,
+     49.923321
+    ],
+    [
+     4.516005,
+     49.922614
+    ],
+    [
+     4.517307,
+     49.92207
+    ],
+    [
+     4.518823,
+     49.921729
+    ],
+    [
+     4.52045,
+     49.921613
+    ],
+    [
+     4.522077,
+     49.921729
+    ],
+    [
+     4.523593,
+     49.92207
+    ],
+    [
+     4.524895,
+     49.922614
+    ],
+    [
+     4.525894,
+     49.923321
+    ],
+    [
+     4.526522,
+     49.924146
+    ]
+   ]
+  },
+  {
+   "id": "ridge",
+   "kind": "ridge",
+   "label": "French ridge",
+   "conjectural": true,
+   "line": [
+    [
+     4.486096,
+     49.922458
+    ],
+    [
+     4.504287,
+     49.91263
+    ],
+    [
+     4.522478,
+     49.902803
+    ]
+   ]
+  },
+  {
+   "id": "woods",
+   "kind": "woods",
+   "label": "Woods of the defile",
+   "conjectural": true,
+   "area": [
+    [
+     4.495559,
+     49.915089
+    ],
+    [
+     4.495899,
+     49.916495
+    ],
+    [
+     4.49541,
+     49.917995
+    ],
+    [
+     4.494126,
+     49.919485
+    ],
+    [
+     4.492135,
+     49.920864
+    ],
+    [
+     4.489573,
+     49.922038
+    ],
+    [
+     4.486613,
+     49.922928
+    ],
+    [
+     4.483458,
+     49.923471
+    ],
+    [
+     4.480323,
+     49.923632
+    ],
+    [
+     4.477421,
+     49.9234
+    ],
+    [
+     4.47495,
+     49.92279
+    ],
+    [
+     4.473079,
+     49.921843
+    ],
+    [
+     4.471935,
+     49.920625
+    ],
+    [
+     4.471595,
+     49.919219
+    ],
+    [
+     4.472084,
+     49.917719
+    ],
+    [
+     4.473368,
+     49.916229
+    ],
+    [
+     4.475359,
+     49.91485
+    ],
+    [
+     4.477921,
+     49.913676
+    ],
+    [
+     4.480881,
+     49.912786
+    ],
+    [
+     4.484036,
+     49.912243
+    ],
+    [
+     4.487171,
+     49.912082
+    ],
+    [
+     4.490073,
+     49.912314
+    ],
+    [
+     4.492544,
+     49.912924
+    ],
+    [
+     4.494415,
+     49.913871
+    ]
+   ]
+  },
+  {
+   "id": "marsh",
+   "kind": "marsh",
+   "label": "Marsh",
+   "conjectural": true,
+   "area": [
+    [
+     4.526119,
+     49.899826
+    ],
+    [
+     4.525739,
+     49.90099
+    ],
+    [
+     4.524623,
+     49.902074
+    ],
+    [
+     4.522848,
+     49.903006
+    ],
+    [
+     4.520535,
+     49.90372
+    ],
+    [
+     4.517841,
+     49.904169
+    ],
+    [
+     4.51495,
+     49.904323
+    ],
+    [
+     4.512059,
+     49.904169
+    ],
+    [
+     4.509365,
+     49.90372
+    ],
+    [
+     4.507052,
+     49.903006
+    ],
+    [
+     4.505277,
+     49.902074
+    ],
+    [
+     4.504161,
+     49.90099
+    ],
+    [
+     4.503781,
+     49.899826
+    ],
+    [
+     4.504161,
+     49.898662
+    ],
+    [
+     4.505277,
+     49.897578
+    ],
+    [
+     4.507052,
+     49.896646
+    ],
+    [
+     4.509365,
+     49.895932
+    ],
+    [
+     4.512059,
+     49.895483
+    ],
+    [
+     4.51495,
+     49.895329
+    ],
+    [
+     4.517841,
+     49.895483
+    ],
+    [
+     4.520535,
+     49.895932
+    ],
+    [
+     4.522848,
+     49.896646
+    ],
+    [
+     4.524623,
+     49.897578
+    ],
+    [
+     4.525739,
+     49.898662
+    ]
+   ]
+  },
+  {
+   "id": "road",
+   "kind": "road",
+   "label": "Approach through the defile",
+   "conjectural": true,
+   "line": [
+    [
+     4.484323,
+     49.891718
+    ],
+    [
+     4.494926,
+     49.901252
+    ],
+    [
+     4.5023,
+     49.909008
+    ],
+    [
+     4.511471,
+     49.918141
+    ],
+    [
+     4.520001,
+     49.924686
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "approach",
+   "title": "Siege of Rocroi and the French approach",
+   "time": "17-18 May 1643",
+   "narrative": "Francisco de Melo's Army of Flanders had come through the Ardennes and laid siege to the fortress of Rocroi. The young Duke of Enghien, sent from Amiens with about 23,000 men, marched up the Meuse. On 17 May he learned that Louis XIII was dead and kept it from his army. Hearing that 6,000 Spanish reinforcements were coming, he hurried on against the advice of his older officers, and pushed his army through the one approach, a defile between woods and marsh that the Spanish had left unguarded.",
+   "positions": {
+    "sp-siege": {
+     "at": [
+      4.519275,
+      49.92273
+     ]
+    },
+    "fr-army": {
+     "at": [
+      4.484323,
+      49.891718
+     ],
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "side": "fr",
+     "type": "march",
+     "path": [
+      [
+       4.484323,
+       49.891718
+      ],
+      [
+       4.494926,
+       49.901252
+      ],
+      [
+       4.5023,
+       49.909008
+      ],
+      [
+       4.505185,
+       49.913319
+      ]
+     ],
+     "conjectural": true,
+     "label": "French march in"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.501249,
+      49.913097
+     ],
+     "text": "Defile left unblocked",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "deployment",
+   "title": "Both armies deploy",
+   "time": "Evening, 18 May",
+   "narrative": "The French took a ridge overlooking Rocroi. De Melo, judging his army the stronger, left the siege and drew up between the French and the town. Both formed in the usual way: infantry in the centre, cavalry on each wing, guns in front. The Spanish centre held its veterans in the old tercio squares with mercenary infantry behind; the French centre stood in two lines. Some gunfire passed that afternoon, but the real fight was left to morning.",
+   "positions": {
+    "fr-army": {
+     "state": "hidden"
+    },
+    "fr-right": {
+     "at": [
+      4.516525,
+      49.910128
+     ],
+     "facing": 40,
+     "width": 800,
+     "depth": 60,
+     "state": "ready"
+    },
+    "fr-left": {
+     "at": [
+      4.498335,
+      49.919955
+     ],
+     "facing": 40,
+     "width": 800,
+     "depth": 60,
+     "state": "ready"
+    },
+    "fr-inf1": {
+     "at": [
+      4.50743,
+      49.915041
+     ],
+     "facing": 40,
+     "width": 900,
+     "depth": 30,
+     "strength_n": 8000
+    },
+    "fr-inf2": {
+     "at": [
+      4.506083,
+      49.914008
+     ],
+     "facing": 40,
+     "width": 900,
+     "depth": 30
+    },
+    "fr-guns": {
+     "at": [
+      4.515014,
+      49.911766
+     ],
+     "facing": 40,
+     "width": 250,
+     "depth": 10
+    },
+    "fr-reserve": {
+     "at": [
+      4.499386,
+      49.915865
+     ],
+     "facing": 40,
+     "width": 300,
+     "depth": 40,
+     "conjectural": true
+    },
+    "sp-left": {
+     "at": [
+      4.523709,
+      49.915639
+     ],
+     "facing": 220,
+     "width": 800,
+     "depth": 60,
+     "state": "ready"
+    },
+    "sp-right": {
+     "at": [
+      4.505518,
+      49.925466
+     ],
+     "facing": 220,
+     "width": 800,
+     "depth": 60,
+     "state": "ready"
+    },
+    "sp-tercios": {
+     "at": [
+      4.514613,
+      49.920552
+     ],
+     "facing": 220,
+     "width": 500,
+     "depth": 60,
+     "strength_n": 7000
+    },
+    "sp-merc": {
+     "at": [
+      4.516409,
+      49.92193
+     ],
+     "facing": 220,
+     "width": 900,
+     "depth": 40,
+     "conjectural": true
+    },
+    "sp-guns": {
+     "at": [
+      4.515062,
+      49.920897
+     ],
+     "facing": 220,
+     "width": 300,
+     "depth": 10,
+     "conjectural": true
+    },
+    "sp-siege": {
+     "state": "hidden"
+    },
+    "fr-enghien": {
+     "with": "fr-right"
+    },
+    "fr-laferte": {
+     "with": "fr-left"
+    },
+    "sp-melo": {
+     "with": "sp-merc"
+    },
+    "sp-fontaines": {
+     "with": "sp-tercios"
+    }
+   }
+  },
+  {
+   "id": "right-charge",
+   "title": "The French right strikes",
+   "time": "Dawn, 19 May",
+   "narrative": "The battle opened in the morning on the open farmland before Rocroi. On the French right Jean de Gassion's cavalry drove back the Spanish horse facing them. Enghien followed up at once with a charge into the Spanish left flank, which was left exposed by the retreat of its neighbours.",
+   "positions": {
+    "fr-right": {
+     "at": [
+      4.523134,
+      49.915198
+     ],
+     "state": "engaged"
+    },
+    "sp-left": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-right",
+     "type": "charge",
+     "path": [
+      [
+       4.516525,
+       49.910128
+      ],
+      [
+       4.523134,
+       49.915198
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.523709,
+      49.915639
+     ],
+     "text": "Spanish left struck",
+     "kind": "clash"
+    }
+   ],
+   "light": "dawn"
+  },
+  {
+   "id": "spanish-left-routs",
+   "title": "The Spanish left is routed",
+   "time": "Early morning",
+   "narrative": "The Spanish cavalry on that wing broke and fled. With the flank open, Enghien turned his attention to the elite Spanish infantry in the centre, which had by now engaged the French foot and was getting the better of it. His wing was momentarily the master of its side of the field.",
+   "positions": {
+    "sp-left": {
+     "at": [
+      4.537743,
+      49.914514
+     ],
+     "state": "routed"
+    },
+    "fr-right": {
+     "at": [
+      4.52711,
+      49.916149
+     ],
+     "state": "ready",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "sp-left",
+     "type": "rout",
+     "path": [
+      [
+       4.523709,
+       49.915639
+      ],
+      [
+       4.537743,
+       49.914514
+      ]
+     ]
+    },
+    {
+     "unit": "fr-right",
+     "type": "pursuit",
+     "path": [
+      [
+       4.523134,
+       49.915198
+      ],
+      [
+       4.52711,
+       49.916149
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "centre-and-left",
+   "title": "The French centre and left in trouble",
+   "time": "Morning",
+   "narrative": "In the centre the tercios advanced against the first French line and began to push it back. On the French left the cavalry, against Enghien's orders, charged the Spanish right and were thrown back. The Spanish horse there then counter-attacked with great success until French reserves halted them. At this point the French left and centre were in distress, and the battle hung in the balance: each army winning on its right and bloodied on its left.",
+   "positions": {
+    "sp-tercios": {
+     "at": [
+      4.50787,
+      49.915379
+     ],
+     "state": "engaged"
+    },
+    "fr-inf1": {
+     "at": [
+      4.506981,
+      49.914697
+     ],
+     "state": "wavering"
+    },
+    "fr-inf2": {
+     "at": [
+      4.505903,
+      49.91387
+     ]
+    },
+    "fr-left": {
+     "at": [
+      4.504943,
+      49.925025
+     ],
+     "state": "engaged",
+     "conjectural": true
+    },
+    "sp-right": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sp-tercios",
+     "type": "advance",
+     "path": [
+      [
+       4.514613,
+       49.920552
+      ],
+      [
+       4.50787,
+       49.915379
+      ]
+     ]
+    },
+    {
+     "unit": "fr-inf1",
+     "type": "retreat",
+     "path": [
+      [
+       4.50743,
+       49.915041
+      ],
+      [
+       4.506981,
+       49.914697
+      ]
+     ]
+    },
+    {
+     "unit": "fr-inf2",
+     "type": "retreat",
+     "path": [
+      [
+       4.506083,
+       49.914008
+      ],
+      [
+       4.505903,
+       49.91387
+      ]
+     ]
+    },
+    {
+     "unit": "fr-left",
+     "type": "charge",
+     "path": [
+      [
+       4.498335,
+       49.919955
+      ],
+      [
+       4.504943,
+       49.925025
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.505518,
+      49.925466
+     ],
+     "text": "Left wing attacks against orders",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "counterattack",
+   "title": "Spanish counter-attack on the French left",
+   "time": "Morning",
+   "narrative": "Repulsed, the French left fell back in disorder and the Spanish right pressed on after it. The reserve behind the French line moved up and checked the advance, but Enghien's left and centre were bending under the pressure. He chose not to pull them back and instead to use the momentum on his right.",
+   "positions": {
+    "fr-left": {
+     "at": [
+      4.493605,
+      49.921923
+     ],
+     "state": "wavering"
+    },
+    "sp-right": {
+     "at": [
+      4.499958,
+      49.9226
+     ],
+     "conjectural": true
+    },
+    "fr-reserve": {
+     "at": [
+      4.497265,
+      49.920533
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-left",
+     "type": "retreat",
+     "path": [
+      [
+       4.504943,
+       49.925025
+      ],
+      [
+       4.493605,
+       49.921923
+      ]
+     ]
+    },
+    {
+     "unit": "sp-right",
+     "type": "advance",
+     "path": [
+      [
+       4.505518,
+       49.925466
+      ],
+      [
+       4.499958,
+       49.9226
+      ]
+     ]
+    },
+    {
+     "unit": "fr-reserve",
+     "type": "advance",
+     "path": [
+      [
+       4.499386,
+       49.915865
+      ],
+      [
+       4.497265,
+       49.920533
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "enghien-sweep",
+   "title": "Enghien's sweeping manoeuvre",
+   "time": "Late morning",
+   "narrative": "Enghien ordered his cavalry on the right to sweep round the whole Spanish army. Moving across the rear of the Spanish position, the squadrons got behind the lines of the enemy. The path taken is not recorded precisely; it is drawn here in a wide arc passing between the Spanish centre and the walls of Rocroi.",
+   "positions": {
+    "fr-right": {
+     "at": [
+      4.517756,
+      49.922963
+     ],
+     "facing": 220
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-right",
+     "type": "flank",
+     "path": [
+      [
+       4.52711,
+       49.916149
+      ],
+      [
+       4.535947,
+       49.913136
+      ],
+      [
+       4.53008,
+       49.919827
+      ],
+      [
+       4.517756,
+       49.922963
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rear-attack",
+   "title": "The attack from behind",
+   "time": "Late morning",
+   "narrative": "The French horse smashed into the rear of the Spanish infantry in the centre, then crashed into the back of the Spanish right-wing cavalry that was fighting the French reserve. It scattered. The Spanish artillery crews ran, the mercenary Germans and Walloons broke and deserted the field, and the veteran Spanish foot were left alone and enveloped.",
+   "positions": {
+    "sp-merc": {
+     "at": [
+      4.524558,
+      49.923985
+     ],
+     "state": "routed"
+    },
+    "sp-guns": {
+     "state": "captured",
+     "by": "fr"
+    },
+    "fr-right": {
+     "at": [
+      4.50184,
+      49.923344
+     ],
+     "state": "engaged"
+    },
+    "sp-right": {
+     "at": [
+      4.492554,
+      49.926013
+     ],
+     "state": "routed"
+    },
+    "fr-reserve": {
+     "state": "ready"
+    },
+    "fr-left": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sp-merc",
+     "type": "rout",
+     "path": [
+      [
+       4.516409,
+       49.92193
+      ],
+      [
+       4.524558,
+       49.923985
+      ]
+     ]
+    },
+    {
+     "unit": "fr-right",
+     "type": "attack",
+     "path": [
+      [
+       4.517756,
+       49.922963
+      ],
+      [
+       4.50184,
+       49.923344
+      ]
+     ]
+    },
+    {
+     "unit": "sp-right",
+     "type": "rout",
+     "path": [
+      [
+       4.499958,
+       49.9226
+      ],
+      [
+       4.492554,
+       49.926013
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tercios-stand",
+   "title": "The tercios stand alone",
+   "time": "Midday",
+   "narrative": "Surrounded on every side the Spanish infantry held its formations and beat off two French cavalry attacks. Enghien massed his own guns beside the captured Spanish pieces and hammered the squares. The Germans and Walloons were finished; only the Spanish veterans remained on the field with their commander.",
+   "positions": {
+    "fr-right": {
+     "at": [
+      4.509757,
+      49.915428
+     ],
+     "width": 500
+    },
+    "fr-guns": {
+     "at": [
+      4.512526,
+      49.914754
+     ],
+     "width": 400,
+     "depth": 12
+    },
+    "sp-guns": {
+     "at": [
+      4.506105,
+      49.918222
+     ],
+     "facing": 40,
+     "width": 250
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-right",
+     "type": "charge",
+     "path": [
+      [
+       4.50184,
+       49.923344
+      ],
+      [
+       4.509757,
+       49.915428
+      ]
+     ]
+    },
+    {
+     "unit": "fr-guns",
+     "type": "advance",
+     "path": [
+      [
+       4.515014,
+       49.911766
+      ],
+      [
+       4.512526,
+       49.914754
+      ]
+     ]
+    },
+    {
+     "unit": "fr-guns",
+     "type": "fire",
+     "path": [
+      [
+       4.512526,
+       49.914754
+      ],
+      [
+       4.50787,
+       49.915379
+      ]
+     ],
+     "label": "Massed guns"
+    }
+   ]
+  },
+  {
+   "id": "surrender",
+   "title": "Terms offered, then a last assault",
+   "time": "Midday-afternoon",
+   "narrative": "With their commander Fontaines dead and the guns still firing, the Spanish took more cavalry attacks without breaking. Impressed, Enghien offered terms like those given to a fortress garrison, and they were accepted. As he rode forward to take the surrender some Spanish apparently thought a charge had begun and fired on him. The French, enraged, attacked again without quarter.",
+   "positions": {
+    "sp-fontaines": {
+     "state": "killed"
+    },
+    "fr-left": {
+     "at": [
+      4.500389,
+      49.919432
+     ],
+     "facing": 130,
+     "width": 400,
+     "state": "engaged"
+    },
+    "fr-inf2": {
+     "at": [
+      4.509675,
+      49.916763
+     ],
+     "state": "engaged",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-left",
+     "type": "charge",
+     "path": [
+      [
+       4.493605,
+       49.921923
+      ],
+      [
+       4.500389,
+       49.919432
+      ]
+     ]
+    },
+    {
+     "unit": "fr-inf2",
+     "type": "advance",
+     "path": [
+      [
+       4.505903,
+       49.91387
+      ],
+      [
+       4.509675,
+       49.916763
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.508058,
+      49.915523
+     ],
+     "text": "Fontaines killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "The army of Flanders destroyed",
+   "time": "Afternoon, 19 May",
+   "narrative": "The Spanish foot was virtually destroyed. Of some 7,000 infantry only about 1,800 escaped; French losses were near 4,000. Some Spanish sources say two of the five battalions were allowed to march off with colours flying. The cavalry and gunners got away, but all the cannon were lost. The French lifted the siege of Rocroi, though they could not carry the war into Flanders.",
+   "positions": {
+    "sp-tercios": {
+     "state": "destroyed"
+    },
+    "fr-left": {
+     "state": "ready"
+    },
+    "fr-right": {
+     "state": "ready"
+    },
+    "fr-inf1": {
+     "state": "ready"
+    },
+    "fr-inf2": {
+     "state": "ready"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      4.508058,
+      49.915523
+     ],
+     "text": "Tercios broken",
+     "kind": "event"
+    }
+   ]
+  }
+ ]
+}

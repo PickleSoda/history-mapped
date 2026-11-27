@@ -1,0 +1,1377 @@
+{
+ "schema": 2,
+ "slug": "battle-of-pavia",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Pavia",
+  "wikidata": "Q63468"
+ },
+ "title": "Battle of Pavia",
+ "date_label": "24 February 1525",
+ "year": 1525,
+ "intro": "On the morning of 24 February 1525 an Imperial and Spanish army caught the French camp in the walled Visconti Park\n        outside Pavia by surprise. Francis I had besieged the city since October 1524. Lannoy, Pescara and Bourbon,\n        short of supplies and fearing they faced a larger army, broke into the park by night and attacked Mirabello castle.\n        In about four hours the French king's cavalry charge pulled him away from his infantry and artillery, the\n        landsknechts and arquebusiers of the Empire destroyed the French foot, and Francis himself was taken. The\n        victory made Charles V master of Italy and sent the king of France to a Madrid prison.",
+ "outcome": "Decisive Imperial victory: the French army destroyed, Francis I captured, French power in Italy broken.",
+ "uncertainty": "Unit positions are reconstructed: the sources give the park, Mirabello, the San Genesio breach and the\n        Repentita farm, but not where each formation stood. The park wall and woods are hand-drawn and conjectural, as\n        are the Imperial camp and the siege-line Swiss. Times follow Konstam as reported by Wikipedia. Strengths and\n        casualties vary by source; contingents are sized from the infobox. The identity of the man who took Francis's\n        surrender is disputed, and the flight of Montmorency's Swiss across the Ticino is a mainstream reading.",
+ "sources": [
+  {
+   "title": "Battle of Pavia - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Pavia",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "fr",
+   "name": "Kingdom of France",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Kingdom of France",
+    "wikidata": "Q70972"
+   },
+   "commanders": [
+    {
+     "name": "Francis I of France",
+     "wikidata": "Q129857",
+     "role": "king, captured"
+    },
+    {
+     "name": "Richard de la Pole",
+     "wikidata": "Q922704",
+     "role": "killed"
+    },
+    {
+     "name": "François de Lorraine",
+     "wikidata": "Q3750872",
+     "role": "Black Band, killed"
+    },
+    {
+     "name": "Anne de Montmorency",
+     "wikidata": "Q356952",
+     "role": "siege lines, captured"
+    },
+    {
+     "name": "Charles IV, Duke of Alençon",
+     "wikidata": "Q1347446",
+     "role": "rearguard"
+    }
+   ],
+   "strength": "c. 26,200",
+   "losses": "8,000 to 15,000"
+  },
+  {
+   "id": "imp",
+   "name": "Empire of Charles V",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Empire of Charles V",
+    "wikidata": "Q107723325"
+   },
+   "commanders": [
+    {
+     "name": "Charles de Lannoy",
+     "wikidata": "Q695489",
+     "role": "viceroy of Naples"
+    },
+    {
+     "name": "Fernando d'Avalos",
+     "wikidata": "Q699488",
+     "role": "marquis of Pescara"
+    },
+    {
+     "name": "Charles III, Duke of Bourbon",
+     "wikidata": "Q506466",
+     "role": "commander"
+    },
+    {
+     "name": "Georg von Frundsberg",
+     "wikidata": "Q44990",
+     "role": "landsknecht colonel"
+    },
+    {
+     "name": "Alfonso d'Avalos",
+     "wikidata": "Q670504",
+     "role": "marquis of Vasto"
+    },
+    {
+     "name": "Antonio de Leyva",
+     "wikidata": "Q606015",
+     "role": "Pavia garrison"
+    }
+   ],
+   "strength": "c. 28,300",
+   "losses": "1,000 to 1,500"
+  }
+ ],
+ "units": [
+  {
+   "id": "fr-gendarmes",
+   "side": "fr",
+   "kind": "heavy_cavalry",
+   "label": "French gendarmes",
+   "strength": "c. 2,000",
+   "strength_n": 2000
+  },
+  {
+   "id": "fr-swiss",
+   "side": "fr",
+   "kind": "pikemen",
+   "label": "Swiss of la Marck",
+   "strength": "thousands"
+  },
+  {
+   "id": "fr-blackband",
+   "side": "fr",
+   "kind": "pikemen",
+   "label": "Black Band landsknechts",
+   "strength": "4,000 to 5,000",
+   "strength_n": 4500
+  },
+  {
+   "id": "fr-guns",
+   "side": "fr",
+   "kind": "artillery",
+   "label": "French artillery"
+  },
+  {
+   "id": "fr-rear",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "Alençon's rearguard"
+  },
+  {
+   "id": "fr-siege-swiss",
+   "side": "fr",
+   "kind": "pikemen",
+   "label": "Montmorency's Swiss",
+   "strength": "c. 3,000",
+   "strength_n": 3000
+  },
+  {
+   "id": "fr-francis",
+   "side": "fr",
+   "kind": "commander",
+   "label": "Francis I"
+  },
+  {
+   "id": "imp-garrison",
+   "side": "imp",
+   "kind": "infantry",
+   "label": "Pavia garrison",
+   "strength": "c. 6,000"
+  },
+  {
+   "id": "imp-leyva",
+   "side": "imp",
+   "kind": "commander",
+   "label": "Leyva"
+  },
+  {
+   "id": "imp-vasto",
+   "side": "imp",
+   "kind": "musketeers",
+   "label": "Vasto's arquebusiers",
+   "strength": "c. 3,000",
+   "strength_n": 3000
+  },
+  {
+   "id": "imp-frundsberg",
+   "side": "imp",
+   "kind": "pikemen",
+   "label": "Frundsberg's landsknechts",
+   "strength": "c. 6,000",
+   "strength_n": 6000
+  },
+  {
+   "id": "imp-pescara",
+   "side": "imp",
+   "kind": "infantry",
+   "label": "Pescara's Spanish foot"
+  },
+  {
+   "id": "imp-lannoy",
+   "side": "imp",
+   "kind": "heavy_cavalry",
+   "label": "Lannoy's heavy horse"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "park-wall",
+   "kind": "wall",
+   "label": "Visconti Park wall",
+   "line": [
+    [
+     9.178884,
+     45.195893
+    ],
+    [
+     9.179522,
+     45.209382
+    ],
+    [
+     9.178246,
+     45.222872
+    ],
+    [
+     9.17697,
+     45.234114
+    ],
+    [
+     9.1674,
+     45.239959
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "park-woods",
+   "kind": "woods",
+   "label": "Visconti Park woods",
+   "area": [
+    [
+     9.173794,
+     45.228268
+    ],
+    [
+     9.173141,
+     45.231294
+    ],
+    [
+     9.171228,
+     45.234114
+    ],
+    [
+     9.168184,
+     45.236535
+    ],
+    [
+     9.164217,
+     45.238393
+    ],
+    [
+     9.159597,
+     45.239561
+    ],
+    [
+     9.15464,
+     45.239959
+    ],
+    [
+     9.149683,
+     45.239561
+    ],
+    [
+     9.145063,
+     45.238393
+    ],
+    [
+     9.141096,
+     45.236535
+    ],
+    [
+     9.138052,
+     45.234114
+    ],
+    [
+     9.136139,
+     45.231294
+    ],
+    [
+     9.135486,
+     45.228268
+    ],
+    [
+     9.136139,
+     45.225242
+    ],
+    [
+     9.138052,
+     45.222422
+    ],
+    [
+     9.141096,
+     45.220001
+    ],
+    [
+     9.145063,
+     45.218143
+    ],
+    [
+     9.149683,
+     45.216975
+    ],
+    [
+     9.15464,
+     45.216577
+    ],
+    [
+     9.159597,
+     45.216975
+    ],
+    [
+     9.164217,
+     45.218143
+    ],
+    [
+     9.168184,
+     45.220001
+    ],
+    [
+     9.171228,
+     45.222422
+    ],
+    [
+     9.173141,
+     45.225242
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "pavia",
+   "kind": "town",
+   "label": "Pavia",
+   "at": [
+    9.15464,
+    45.186
+   ]
+  },
+  {
+   "id": "mirabello",
+   "kind": "building",
+   "label": "Mirabello castle",
+   "at": [
+    9.16643,
+    45.2197
+   ]
+  },
+  {
+   "id": "san-genesio",
+   "kind": "village",
+   "label": "San Genesio",
+   "at": [
+    9.17683,
+    45.23589
+   ]
+  },
+  {
+   "id": "repentita",
+   "kind": "farm",
+   "label": "Cascina Repentita",
+   "at": [
+    9.15096,
+    45.23028
+   ]
+  },
+  {
+   "id": "vernavola",
+   "kind": "stream",
+   "label": "Roggia Vernavola",
+   "line": [
+    [
+     9.18506,
+     45.18153
+    ],
+    [
+     9.18515,
+     45.17957
+    ],
+    [
+     9.17801,
+     45.1754
+    ],
+    [
+     9.17867,
+     45.1747
+    ],
+    [
+     9.17996,
+     45.17452
+    ],
+    [
+     9.1803,
+     45.17377
+    ],
+    [
+     9.18149,
+     45.17389
+    ],
+    [
+     9.18155,
+     45.17221
+    ],
+    [
+     9.1826,
+     45.17179
+    ],
+    [
+     9.18237,
+     45.17115
+    ],
+    [
+     9.18327,
+     45.17121
+    ],
+    [
+     9.18291,
+     45.17059
+    ],
+    [
+     9.18419,
+     45.16858
+    ],
+    [
+     9.18706,
+     45.16954
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "siege",
+   "title": "The siege and the two camps",
+   "time": "Winter 1525",
+   "narrative": "Francis I has held Pavia under siege since late October 1524, with Antonio de Leyva and about nine thousand men inside. The king's main force sits in the walled Visconti Park of Mirabello north of the city, between the garrison and the relief army under Lannoy, Pescara and Bourbon. The Swiss under Montmorency hold the siege lines on the far side of the town. Lannoy's Imperial army, short of supplies, waits outside the park's east wall.",
+   "positions": {
+    "fr-gendarmes": {
+     "at": [
+      9.159106,
+      45.215678
+     ],
+     "facing": 60,
+     "width": 450,
+     "depth": 45,
+     "shape": "block",
+     "state": "ready"
+    },
+    "fr-swiss": {
+     "at": [
+      9.16421,
+      45.211181
+     ],
+     "facing": 60,
+     "width": 260,
+     "depth": 45,
+     "state": "ready",
+     "conjectural": true
+    },
+    "fr-blackband": {
+     "at": [
+      9.156554,
+      45.210282
+     ],
+     "facing": 60,
+     "width": 250,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "fr-guns": {
+     "at": [
+      9.152726,
+      45.219275
+     ],
+     "facing": 60,
+     "width": 90,
+     "depth": 25,
+     "state": "ready",
+     "conjectural": true
+    },
+    "fr-rear": {
+     "at": [
+      9.138052,
+      45.204886
+     ],
+     "facing": 60,
+     "width": 200,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true,
+     "frame": false
+    },
+    "fr-siege-swiss": {
+     "at": [
+      9.15145,
+      45.179705
+     ],
+     "facing": 180,
+     "width": 170,
+     "depth": 35,
+     "state": "ready",
+     "conjectural": true,
+     "frame": false
+    },
+    "imp-garrison": {
+     "at": [
+      9.15464,
+      45.188248
+     ],
+     "facing": 0,
+     "width": 180,
+     "depth": 40,
+     "state": "ready",
+     "frame": false
+    },
+    "imp-vasto": {
+     "at": [
+      9.199299,
+      45.208483
+     ],
+     "facing": 270,
+     "width": 200,
+     "depth": 30,
+     "state": "ready",
+     "conjectural": true
+    },
+    "imp-frundsberg": {
+     "at": [
+      9.198023,
+      45.21298
+     ],
+     "facing": 270,
+     "width": 260,
+     "depth": 55,
+     "state": "ready",
+     "conjectural": true
+    },
+    "imp-pescara": {
+     "at": [
+      9.197385,
+      45.203986
+     ],
+     "facing": 270,
+     "width": 200,
+     "depth": 45,
+     "state": "ready",
+     "conjectural": true
+    },
+    "imp-lannoy": {
+     "at": [
+      9.201851,
+      45.200389
+     ],
+     "facing": 270,
+     "width": 300,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "fr-francis": {
+     "with": "fr-gendarmes"
+    },
+    "imp-leyva": {
+     "with": "imp-garrison"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      9.16643,
+      45.2197
+     ],
+     "text": "Mirabello castle",
+     "kind": "label"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "march",
+   "title": "Night march along the park wall",
+   "time": "Evening 23 February",
+   "narrative": "Lannoy decides on a blow at Mirabello, where he believes the French headquarters lie. After dark the army marches north outside the east wall of the park. Konstam has the Imperial guns firing on the siege lines to cover the noise; the soldier Oznaya says the Imperials burned their tents to look as if they were retreating. Engineers meanwhile cut breaches in the wall near San Genesio.",
+   "positions": {
+    "imp-vasto": {
+     "at": [
+      9.18654,
+      45.230966
+     ],
+     "facing": 0
+    },
+    "imp-frundsberg": {
+     "at": [
+      9.18654,
+      45.227369
+     ],
+     "facing": 0
+    },
+    "imp-pescara": {
+     "at": [
+      9.18654,
+      45.222872
+     ],
+     "facing": 0
+    },
+    "imp-lannoy": {
+     "at": [
+      9.18654,
+      45.217476
+     ],
+     "facing": 0
+    }
+   },
+   "moves": [
+    {
+     "unit": "imp-vasto",
+     "type": "march",
+     "path": [
+      [
+       9.199299,
+       45.208483
+      ],
+      [
+       9.18654,
+       45.230966
+      ]
+     ]
+    },
+    {
+     "unit": "imp-frundsberg",
+     "type": "march",
+     "path": [
+      [
+       9.198023,
+       45.21298
+      ],
+      [
+       9.18654,
+       45.227369
+      ]
+     ]
+    },
+    {
+     "unit": "imp-pescara",
+     "type": "march",
+     "path": [
+      [
+       9.197385,
+       45.203986
+      ],
+      [
+       9.18654,
+       45.222872
+      ]
+     ]
+    },
+    {
+     "unit": "imp-lannoy",
+     "type": "march",
+     "path": [
+      [
+       9.201851,
+       45.200389
+      ],
+      [
+       9.18654,
+       45.217476
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      9.192919,
+      45.205785
+     ],
+     "text": "Imperial camp left burning",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "breach",
+   "title": "Through the breach at Porta Pescarina",
+   "time": "Before 5:00",
+   "narrative": "By five o'clock Alfonso d'Avalos, marquis of Vasto, has about three thousand arquebusiers through the breach by the village of San Genesio and moving on Mirabello castle. Imperial light cavalry fans out through the park to catch any French movement. Frundsberg's landsknechts and the horse and Spanish foot of Lannoy and Pescara follow through the gaps in the wall. The French camp, a few kilometres south, does not yet understand what is coming.",
+   "positions": {
+    "imp-vasto": {
+     "at": [
+      9.174418,
+      45.230966
+     ],
+     "facing": 225
+    },
+    "imp-frundsberg": {
+     "at": [
+      9.179522,
+      45.233664
+     ],
+     "facing": 270
+    },
+    "imp-pescara": {
+     "at": [
+      9.18016,
+      45.230067
+     ],
+     "facing": 270
+    },
+    "imp-lannoy": {
+     "at": [
+      9.181436,
+      45.226469
+     ],
+     "facing": 270
+    }
+   },
+   "moves": [
+    {
+     "unit": "imp-vasto",
+     "type": "advance",
+     "path": [
+      [
+       9.18654,
+       45.230966
+      ],
+      [
+       9.174418,
+       45.230966
+      ]
+     ]
+    },
+    {
+     "unit": "imp-frundsberg",
+     "type": "advance",
+     "path": [
+      [
+       9.18654,
+       45.227369
+      ],
+      [
+       9.179522,
+       45.233664
+      ]
+     ]
+    },
+    {
+     "unit": "imp-pescara",
+     "type": "advance",
+     "path": [
+      [
+       9.18654,
+       45.222872
+      ],
+      [
+       9.18016,
+       45.230067
+      ]
+     ]
+    },
+    {
+     "unit": "imp-lannoy",
+     "type": "advance",
+     "path": [
+      [
+       9.18654,
+       45.217476
+      ],
+      [
+       9.181436,
+       45.226469
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      9.176332,
+      45.234114
+     ],
+     "text": "Breach, Porta Pescarina",
+     "kind": "event"
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "mirabello",
+   "title": "Mirabello falls; the Swiss meet the landsknechts",
+   "time": "5:00 to 7:00",
+   "narrative": "Charles Tiercelin's French horse skirmish with the Imperial light cavalry, and the Swiss under Robert de la Marck advance to help, overrunning a Spanish battery. They miss Vasto's arquebusiers, who come out of the woods near the castle at about 6:30 and storm it. The Swiss instead run into six thousand of Frundsberg's landsknechts near the breach, and by seven a full infantry battle is under way.",
+   "positions": {
+    "imp-vasto": {
+     "at": [
+      9.167145,
+      45.221523
+     ],
+     "facing": 210
+    },
+    "fr-swiss": {
+     "at": [
+      9.171866,
+      45.229617
+     ],
+     "facing": 45,
+     "state": "engaged"
+    },
+    "imp-frundsberg": {
+     "at": [
+      9.175694,
+      45.231416
+     ],
+     "facing": 225,
+     "state": "engaged"
+    },
+    "imp-pescara": {
+     "at": [
+      9.166124,
+      45.230966
+     ],
+     "facing": 250
+    },
+    "imp-lannoy": {
+     "at": [
+      9.163572,
+      45.233664
+     ],
+     "facing": 250
+    }
+   },
+   "moves": [
+    {
+     "unit": "imp-vasto",
+     "type": "attack",
+     "path": [
+      [
+       9.174418,
+       45.230966
+      ],
+      [
+       9.167145,
+       45.221523
+      ]
+     ]
+    },
+    {
+     "unit": "fr-swiss",
+     "type": "advance",
+     "path": [
+      [
+       9.16421,
+       45.211181
+      ],
+      [
+       9.171866,
+       45.229617
+      ]
+     ]
+    },
+    {
+     "unit": "imp-frundsberg",
+     "type": "advance",
+     "path": [
+      [
+       9.179522,
+       45.233664
+      ],
+      [
+       9.175694,
+       45.231416
+      ]
+     ]
+    },
+    {
+     "unit": "imp-pescara",
+     "type": "march",
+     "path": [
+      [
+       9.18016,
+       45.230067
+      ],
+      [
+       9.166124,
+       45.230966
+      ]
+     ]
+    },
+    {
+     "unit": "imp-lannoy",
+     "type": "march",
+     "path": [
+      [
+       9.181436,
+       45.226469
+      ],
+      [
+       9.163572,
+       45.233664
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      9.174418,
+      45.230516
+     ],
+     "text": "Swiss meet landsknechts",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ],
+   "light": "dawn"
+  },
+  {
+   "id": "western-wood",
+   "title": "Pescara and Lannoy emerge in the west",
+   "time": "c. 7:20",
+   "narrative": "A third column, Lannoy's German and Spanish heavy cavalry and Pescara's Spanish foot, has gone through the woods to the west, nearer to Francis's tents. The French do not grasp the scale of the attack until about 7:20, when a French battery spots Pescara's men and opens fire. The cannonade alerts the king, who rides out to answer the threat.",
+   "positions": {
+    "imp-pescara": {
+     "at": [
+      9.15145,
+      45.22602
+     ],
+     "facing": 225
+    },
+    "imp-lannoy": {
+     "at": [
+      9.15783,
+      45.230067
+     ],
+     "facing": 200
+    },
+    "fr-gendarmes": {
+     "facing": 0
+    }
+   },
+   "moves": [
+    {
+     "unit": "imp-pescara",
+     "type": "advance",
+     "path": [
+      [
+       9.166124,
+       45.230966
+      ],
+      [
+       9.15145,
+       45.22602
+      ]
+     ]
+    },
+    {
+     "unit": "imp-lannoy",
+     "type": "advance",
+     "path": [
+      [
+       9.163572,
+       45.233664
+      ],
+      [
+       9.15783,
+       45.230067
+      ]
+     ]
+    },
+    {
+     "unit": "fr-guns",
+     "type": "fire",
+     "path": [
+      [
+       9.152726,
+       45.219275
+      ],
+      [
+       9.15145,
+       45.22602
+      ]
+     ],
+     "label": "French guns open fire"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "charge",
+   "title": "Francis charges the Imperial horse",
+   "time": "c. 7:40",
+   "narrative": "Francis leads the whole of the French gendarmes, some two thousand lances, at Lannoy's outnumbered cavalry and scatters it by 7:40. Lannoy follows his retreating horsemen. Pescara forms his Spaniards at the edge of the woods and sends to Bourbon, Frundsberg and Vasto for help. The charge has carried the king away from his own infantry under Richard de la Pole and François de Lorraine, and it masks the fire of his own artillery.",
+   "positions": {
+    "fr-gendarmes": {
+     "at": [
+      9.155661,
+      45.22512
+     ],
+     "state": "engaged"
+    },
+    "imp-lannoy": {
+     "at": [
+      9.140604,
+      45.232315
+     ],
+     "facing": 300,
+     "state": "routed"
+    },
+    "imp-pescara": {
+     "facing": 180
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-gendarmes",
+     "type": "charge",
+     "path": [
+      [
+       9.159106,
+       45.215678
+      ],
+      [
+       9.155661,
+       45.22512
+      ]
+     ]
+    },
+    {
+     "unit": "imp-lannoy",
+     "type": "rout",
+     "path": [
+      [
+       9.15783,
+       45.230067
+      ],
+      [
+       9.140604,
+       45.232315
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      9.153364,
+      45.226469
+     ],
+     "text": "Charge scatters Lannoy's horse",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "infantry-lost",
+   "title": "The French foot is left unsupported",
+   "time": "c. 7:40 to 8:00",
+   "narrative": "Away to the east Frundsberg's landsknechts maul the outnumbered Swiss. Tiercelin and the Seigneur de la Flourance cannot keep the pikemen together, and the French foot begins to run. Richard de la Pole and François de Lorraine, with the Black Band of renegade landsknechts of perhaps four or five thousand, push forward to follow the king, but the victorious landsknechts under Frundsberg are arriving across their path.",
+   "positions": {
+    "fr-swiss": {
+     "at": [
+      9.168038,
+      45.224671
+     ],
+     "facing": 225,
+     "state": "routed"
+    },
+    "imp-frundsberg": {
+     "at": [
+      9.1674,
+      45.22512
+     ]
+    },
+    "fr-blackband": {
+     "at": [
+      9.160382,
+      45.217476
+     ],
+     "facing": 0,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-swiss",
+     "type": "retreat",
+     "path": [
+      [
+       9.171866,
+       45.229617
+      ],
+      [
+       9.168038,
+       45.224671
+      ]
+     ]
+    },
+    {
+     "unit": "imp-frundsberg",
+     "type": "pursuit",
+     "path": [
+      [
+       9.175694,
+       45.231416
+      ],
+      [
+       9.1674,
+       45.22512
+      ]
+     ]
+    },
+    {
+     "unit": "fr-blackband",
+     "type": "advance",
+     "path": [
+      [
+       9.156554,
+       45.210282
+      ],
+      [
+       9.160382,
+       45.217476
+      ]
+     ]
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "encirclement",
+   "title": "The gendarmes are surrounded",
+   "time": "c. 8:00",
+   "narrative": "By eight o'clock Imperial pikemen and arquebusiers close in on the French cavalry from all sides. Hemmed in by the surrounding woods, the gendarmes have no room to manoeuvre and are cut down. Vasto's gunners, Pescara's Spaniards and Bourbon's men press from three directions. The French artillery, behind the horse, cannot fire without hitting its own side.",
+   "positions": {
+    "imp-pescara": {
+     "at": [
+      9.152088,
+      45.223322
+     ],
+     "state": "engaged"
+    },
+    "imp-vasto": {
+     "at": [
+      9.160382,
+      45.22557
+     ],
+     "facing": 300,
+     "state": "engaged"
+    },
+    "fr-gendarmes": {
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "imp-pescara",
+     "type": "attack",
+     "path": [
+      [
+       9.15145,
+       45.22602
+      ],
+      [
+       9.152088,
+       45.223322
+      ]
+     ]
+    },
+    {
+     "unit": "imp-vasto",
+     "type": "attack",
+     "path": [
+      [
+       9.167145,
+       45.221523
+      ],
+      [
+       9.160382,
+       45.22557
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      9.155661,
+      45.22512
+     ],
+     "text": "Gendarmes cut down in the woods",
+     "kind": "death",
+     "conjectural": true
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "black-band",
+   "title": "The Black Band is destroyed",
+   "time": "c. 8:00 to 8:30",
+   "narrative": "The French infantry is broken. Richard de la Pole and François de Lorraine are killed. In the bitterest fighting of the day, the Black Band of German freelance landsknechts in French pay is surrounded by Frundsberg's pikemen and wiped out where it stands. Imperial soldiers fight landsknecht against landsknecht with little quarter.",
+   "positions": {
+    "imp-frundsberg": {
+     "at": [
+      9.160382,
+      45.219725
+     ],
+     "facing": 240
+    },
+    "fr-blackband": {
+     "at": [
+      9.158851,
+      45.217926
+     ],
+     "facing": 60,
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "imp-frundsberg",
+     "type": "attack",
+     "path": [
+      [
+       9.1674,
+       45.22512
+      ],
+      [
+       9.160382,
+       45.219725
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      9.159489,
+      45.218376
+     ],
+     "text": "Black Band exterminated",
+     "kind": "death",
+     "conjectural": true
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "capture",
+   "title": "The king is taken",
+   "time": "c. 8:30",
+   "narrative": "Francis fights on after his horse is killed under him, reportedly by the condottiero Cesare Hercolani. Surrounded by Spanish arquebusiers and German landsknechts, he is taken prisoner and led from the field. Who exactly took his surrender is disputed: Lannoy, three Spanish soldiers, unnamed Germans, the count of Salm and Hercolani all have claimants. Tradition places his capture near the Repentita farm, which stands on the Cantone Tre Miglia road.",
+   "positions": {
+    "fr-gendarmes": {
+     "at": [
+      9.153109,
+      45.227818
+     ],
+     "state": "destroyed",
+     "conjectural": true
+    },
+    "fr-francis": {
+     "state": "captured",
+     "by": "imp",
+     "at": [
+      9.15094,
+      45.230067
+     ],
+     "conjectural": true
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      9.15094,
+      45.230247
+     ],
+     "text": "Francis captured (tradition)",
+     "kind": "capture"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "sortie",
+   "title": "Leyva's sortie and the rout",
+   "time": "c. 8:30 to 9:00",
+   "narrative": "Antonio de Leyva leads the garrison out of Pavia and overruns the 3,000 Swiss under Montmorency who hold the siege lines, driving the survivors toward the river, where many are killed. The Swiss of Montmorency and Flourance suffer heavy casualties as they flee. Alençon, commanding the French rearguard, has taken no part; seeing what has happened in the park, he begins to retreat toward Milan. By nine the battle is over.",
+   "positions": {
+    "imp-garrison": {
+     "at": [
+      9.152726,
+      45.181953
+     ],
+     "facing": 180,
+     "state": "engaged",
+     "frame": true
+    },
+    "fr-siege-swiss": {
+     "state": "routed",
+     "frame": true,
+     "at": [
+      9.150174,
+      45.17251
+     ]
+    },
+    "fr-rear": {
+     "at": [
+      9.116361,
+      45.215678
+     ],
+     "facing": 315
+    }
+   },
+   "moves": [
+    {
+     "unit": "imp-garrison",
+     "type": "attack",
+     "path": [
+      [
+       9.15464,
+       45.188248
+      ],
+      [
+       9.152726,
+       45.181953
+      ]
+     ]
+    },
+    {
+     "unit": "fr-siege-swiss",
+     "type": "rout",
+     "path": [
+      [
+       9.15145,
+       45.179705
+      ],
+      [
+       9.150174,
+       45.17251
+      ]
+     ]
+    },
+    {
+     "unit": "fr-rear",
+     "type": "retreat",
+     "path": [
+      [
+       9.138052,
+       45.204886
+      ],
+      [
+       9.116361,
+       45.215678
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      9.150812,
+      45.176107
+     ],
+     "text": "Swiss driven toward the river",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ],
+   "light": "day"
+  }
+ ]
+}

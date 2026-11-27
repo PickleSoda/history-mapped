@@ -1,0 +1,6126 @@
+{
+ "schema": 3,
+ "slug": "revolutions-of-1848",
+ "kind": "diffusion",
+ "entity": {
+  "name": "Revolutions of 1848",
+  "wikidata": "Q3588"
+ },
+ "title": "The Springtime of Peoples, 1848–1849",
+ "date_label": "January 1848 – October 1849",
+ "year": 1848,
+ "period": {
+  "start": {
+   "year": 1848,
+   "month": 1
+  },
+  "end": {
+   "year": 1849,
+   "month": 10
+  }
+ },
+ "camera": {
+  "center": [
+   12.0,
+   47.0
+  ],
+  "zoom": 3.8
+ },
+ "intro": "In 1848 a wave of revolutions swept across Europe, the widest in its history. It started in Palermo in January and took off with the fall of the French monarchy in February. Within weeks Vienna, Budapest, Berlin, Milan and Venice had risen, and governments that had held for decades gave way with little resistance. The demands were alike: a parliament, a free press, a national guard and, in many places, national self-rule. Then the movement divided over class and nationality. The June Days in Paris, the Habsburg army's victories at Prague, Custoza and Vienna, and Russia's entry into Hungary reversed it. This map follows the outbreaks as a shaded area that grows and the places where force put them down.",
+ "outcome": "By October 1849 every revolutionary regime had fallen; the monarchies kept power, but serfdom had ended in the Habsburg lands and ideas of nation and constitution had spread.",
+ "uncertainty": "The shaded regions are schematic hulls around the cities the sources name, not areas of control; large parts inside them did not rise at all. The news routes and all army routes except their endpoints are inferred, and the unit positions at Verona, Zagreb, Toulon and the Hungarian lines are conjectural. Sources differ on the end of Venice's republic (July, August or 28 August 1849) and on Russian and Hungarian troop numbers. Whether the Palermo rising or the Paris rising 'began' the wave depends on the definition.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Revolution had broken out (schematic)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Newly risen",
+   "style": "fill"
+  },
+  {
+   "swatch": "#334155",
+   "label": "Put down by force",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "City of revolution",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Revolutions of 1848 — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Revolutions_of_1848",
+   "kind": "web"
+  },
+  {
+   "title": "Revolutions of 1848 (Q3588) — Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q3588",
+   "kind": "web"
+  }
+ ],
+ "sides": [],
+ "units": [
+  {
+   "id": "radetzky",
+   "kind": "army",
+   "label": "Radetzky's army"
+  },
+  {
+   "id": "jelacic",
+   "kind": "army",
+   "label": "Jelačić's army"
+  },
+  {
+   "id": "french",
+   "kind": "army",
+   "label": "French expedition"
+  },
+  {
+   "id": "russians",
+   "kind": "army",
+   "label": "Russian army"
+  },
+  {
+   "id": "hungarians",
+   "kind": "army",
+   "label": "Hungarian army"
+  }
+ ],
+ "features": [
+  {
+   "id": "reached",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Revolution had broken out",
+   "area": [
+    [
+     [
+      14.55,
+      38.1097
+     ],
+     [
+      14.1944,
+      37.4514
+     ],
+     [
+      13.3613,
+      37.1804
+     ],
+     [
+      12.5282,
+      37.4514
+     ],
+     [
+      12.1726,
+      38.1097
+     ],
+     [
+      12.513,
+      38.774
+     ],
+     [
+      13.3613,
+      39.051
+     ],
+     [
+      14.2096,
+      38.774
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rising",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Newly risen",
+   "area": [
+    [
+     [
+      14.1843,
+      38.1128
+     ],
+     [
+      13.9396,
+      37.6564
+     ],
+     [
+      13.3613,
+      37.4682
+     ],
+     [
+      12.783,
+      37.6564
+     ],
+     [
+      12.5383,
+      38.1128
+     ],
+     [
+      12.7757,
+      38.5721
+     ],
+     [
+      13.3613,
+      38.7632
+     ],
+     [
+      13.9469,
+      38.5721
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "crushed",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Put down by force",
+   "area": [
+    [
+     [
+      15.2057,
+      50.0854
+     ],
+     [
+      14.9717,
+      49.7306
+     ],
+     [
+      14.4208,
+      49.5844
+     ],
+     [
+      13.8699,
+      49.7306
+     ],
+     [
+      13.6359,
+      50.0854
+     ],
+     [
+      13.8616,
+      50.4428
+     ],
+     [
+      14.4208,
+      50.5916
+     ],
+     [
+      14.98,
+      50.4428
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "news-paris-east",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "News from Paris",
+   "line": [
+    [
+     2.3522,
+     48.8566
+    ],
+    [
+     2.8547,
+     48.8812
+    ],
+    [
+     3.3577,
+     48.9036
+    ],
+    [
+     3.8611,
+     48.9238
+    ],
+    [
+     4.3648,
+     48.9419
+    ],
+    [
+     4.869,
+     48.9577
+    ],
+    [
+     5.3734,
+     48.9713
+    ],
+    [
+     5.8781,
+     48.9828
+    ],
+    [
+     6.383,
+     48.992
+    ],
+    [
+     6.888,
+     48.999
+    ],
+    [
+     7.3932,
+     49.0039
+    ],
+    [
+     7.8984,
+     49.0065
+    ],
+    [
+     8.4037,
+     49.0069
+    ],
+    [
+     8.8635,
+     48.8881
+    ],
+    [
+     9.321,
+     48.7674
+    ],
+    [
+     9.7764,
+     48.6449
+    ],
+    [
+     10.2295,
+     48.5207
+    ],
+    [
+     10.6804,
+     48.3947
+    ],
+    [
+     11.1291,
+     48.2669
+    ],
+    [
+     11.5755,
+     48.1374
+    ],
+    [
+     12.1078,
+     48.1551
+    ],
+    [
+     12.6403,
+     48.1704
+    ],
+    [
+     13.1732,
+     48.1832
+    ],
+    [
+     13.7064,
+     48.1935
+    ],
+    [
+     14.2397,
+     48.2014
+    ],
+    [
+     14.7731,
+     48.2068
+    ],
+    [
+     15.3067,
+     48.2097
+    ],
+    [
+     15.8402,
+     48.2102
+    ],
+    [
+     16.3738,
+     48.2082
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "news-vienna-pest",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "News to Pest",
+   "line": [
+    [
+     16.3738,
+     48.2082
+    ],
+    [
+     16.7507,
+     48.1067
+    ],
+    [
+     17.1261,
+     48.004
+    ],
+    [
+     17.5,
+     47.9
+    ],
+    [
+     17.8873,
+     47.8014
+    ],
+    [
+     18.2731,
+     47.7015
+    ],
+    [
+     18.6574,
+     47.6004
+    ],
+    [
+     19.0402,
+     47.4979
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "news-frankfurt-berlin",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "News to Berlin",
+   "line": [
+    [
+     8.6821,
+     50.1109
+    ],
+    [
+     8.8827,
+     50.4087
+    ],
+    [
+     9.0859,
+     50.7062
+    ],
+    [
+     9.2916,
+     51.0033
+    ],
+    [
+     9.5,
+     51.3
+    ],
+    [
+     9.9765,
+     51.4595
+    ],
+    [
+     10.4563,
+     51.617
+    ],
+    [
+     10.9395,
+     51.7726
+    ],
+    [
+     11.426,
+     51.9262
+    ],
+    [
+     11.9158,
+     52.0777
+    ],
+    [
+     12.4089,
+     52.2272
+    ],
+    [
+     12.9053,
+     52.3747
+    ],
+    [
+     13.405,
+     52.52
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "news-vienna-italy",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "News to Italy",
+   "line": [
+    [
+     16.3738,
+     48.2082
+    ],
+    [
+     16.0146,
+     47.9984
+    ],
+    [
+     15.6583,
+     47.7876
+    ],
+    [
+     15.3048,
+     47.5756
+    ],
+    [
+     14.9543,
+     47.3626
+    ],
+    [
+     14.6065,
+     47.1485
+    ],
+    [
+     14.2616,
+     46.9333
+    ],
+    [
+     13.9194,
+     46.7172
+    ],
+    [
+     13.58,
+     46.5
+    ],
+    [
+     13.2641,
+     46.2356
+    ],
+    [
+     12.9513,
+     45.9703
+    ],
+    [
+     12.6415,
+     45.7042
+    ],
+    [
+     12.3346,
+     45.4372
+    ],
+    [
+     11.8856,
+     45.4463
+    ],
+    [
+     11.4365,
+     45.4537
+    ],
+    [
+     10.9873,
+     45.4593
+    ],
+    [
+     10.538,
+     45.4632
+    ],
+    [
+     10.0887,
+     45.4653
+    ],
+    [
+     9.6393,
+     45.4656
+    ],
+    [
+     9.19,
+     45.4642
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "o-palermo",
+   "kind": "outbreak",
+   "label": "Palermo",
+   "at": [
+    13.3613,
+    38.1157
+   ],
+   "active": false,
+   "entity": {
+    "name": "Palermo",
+    "wikidata": "Q2656"
+   }
+  },
+  {
+   "id": "o-paris",
+   "kind": "outbreak",
+   "label": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ],
+   "active": false,
+   "entity": {
+    "name": "Paris",
+    "wikidata": "Q90"
+   }
+  },
+  {
+   "id": "o-karlsruhe",
+   "kind": "outbreak",
+   "label": "Baden (Karlsruhe)",
+   "at": [
+    8.4037,
+    49.0069
+   ],
+   "active": false
+  },
+  {
+   "id": "o-munich",
+   "kind": "outbreak",
+   "label": "Munich",
+   "at": [
+    11.5755,
+    48.1374
+   ],
+   "active": false
+  },
+  {
+   "id": "o-vienna",
+   "kind": "outbreak",
+   "label": "Vienna",
+   "at": [
+    16.3738,
+    48.2082
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vienna",
+    "wikidata": "Q1741"
+   }
+  },
+  {
+   "id": "o-budapest",
+   "kind": "outbreak",
+   "label": "Pest and Buda",
+   "at": [
+    19.0402,
+    47.4979
+   ],
+   "active": false,
+   "entity": {
+    "name": "Budapest",
+    "wikidata": "Q1781"
+   }
+  },
+  {
+   "id": "o-berlin",
+   "kind": "outbreak",
+   "label": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ],
+   "active": false,
+   "entity": {
+    "name": "Berlin",
+    "wikidata": "Q64"
+   }
+  },
+  {
+   "id": "o-milan",
+   "kind": "outbreak",
+   "label": "Milan",
+   "at": [
+    9.19,
+    45.4642
+   ],
+   "active": false,
+   "entity": {
+    "name": "Milan",
+    "wikidata": "Q490"
+   }
+  },
+  {
+   "id": "o-venice",
+   "kind": "outbreak",
+   "label": "Venice",
+   "at": [
+    12.3346,
+    45.4372
+   ],
+   "active": false,
+   "entity": {
+    "name": "Venice",
+    "wikidata": "Q641"
+   }
+  },
+  {
+   "id": "o-frankfurt",
+   "kind": "outbreak",
+   "label": "Frankfurt",
+   "at": [
+    8.6821,
+    50.1109
+   ],
+   "active": false,
+   "entity": {
+    "name": "Frankfurt",
+    "wikidata": "Q1794"
+   }
+  },
+  {
+   "id": "o-prague",
+   "kind": "outbreak",
+   "label": "Prague",
+   "at": [
+    14.4208,
+    50.088
+   ],
+   "active": false,
+   "entity": {
+    "name": "Prague",
+    "wikidata": "Q1085"
+   }
+  },
+  {
+   "id": "o-rome",
+   "kind": "outbreak",
+   "label": "Rome",
+   "at": [
+    12.4964,
+    41.9028
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rome",
+    "wikidata": "Q220"
+   }
+  },
+  {
+   "id": "o-komarom",
+   "kind": "outbreak",
+   "label": "Komárom",
+   "at": [
+    18.1218,
+    47.7417
+   ],
+   "active": false
+  }
+ ],
+ "steps": [
+  {
+   "id": "palermo",
+   "title": "Palermo rises",
+   "time": "12 January 1848",
+   "narrative": "The first revolution of 1848 broke out in Palermo, on 12 January, against Bourbon rule in the Kingdom of the Two Sicilies. Earlier revolts in Sicily had been put down, but this one produced an independent state with an unusually advanced liberal constitution and a plan for a confederation of Italian states. It would last about sixteen months before the Bourbons were restored. It came a month before the February days in France, though contemporaries found the Paris revolution far more significant.",
+   "date": {
+    "year": 1848,
+    "month": 1,
+    "day": 12,
+    "end": {
+     "year": 1848,
+     "month": 2,
+     "day": 20
+    }
+   },
+   "camera": {
+    "center": [
+     13.4,
+     38.1
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Revolutions of 1848",
+     "wikidata": "Q3588",
+     "role": "the wave begins"
+    },
+    {
+     "name": "Palermo",
+     "wikidata": "Q2656",
+     "role": "January rising"
+    },
+    {
+     "name": "Sicilian revolution of 1848",
+     "wikidata": "Q2708273",
+     "role": "the first revolution"
+    },
+    {
+     "name": "Kingdom of the Two Sicilies",
+     "wikidata": "Q180393",
+     "role": "Bourbon kingdom",
+     "show": true
+    }
+   ],
+   "features": {
+    "o-palermo": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        14.55,
+        38.1097
+       ],
+       [
+        14.1944,
+        37.4514
+       ],
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ]
+      ]
+     ],
+     "intensity": 0.3
+    },
+    "rising": {
+     "active": true,
+     "area": [
+      [
+       [
+        14.1843,
+        38.1128
+       ],
+       [
+        13.9396,
+        37.6564
+       ],
+       [
+        13.3613,
+        37.4682
+       ],
+       [
+        12.783,
+        37.6564
+       ],
+       [
+        12.5383,
+        38.1128
+       ],
+       [
+        12.7757,
+        38.5721
+       ],
+       [
+        13.3613,
+        38.7632
+       ],
+       [
+        13.9469,
+        38.5721
+       ]
+      ]
+     ],
+     "intensity": 0.4
+    }
+   }
+  },
+  {
+   "id": "paris",
+   "title": "Paris overthrows the king",
+   "time": "22–24 February 1848",
+   "narrative": "Protests in Paris began on 22 February, after the government banned the banquets that had been used to campaign for a wider franchise. They became a revolution when soldiers killed 65 demonstrators on the 23rd. On the 24th King Louis Philippe abdicated and fled, and a provisional government of moderate republicans and socialists proclaimed the Second Republic. It granted universal manhood suffrage and set up national workshops for the unemployed. Contemporaries judged Paris the signal for all Europe.",
+   "date": {
+    "year": 1848,
+    "month": 2,
+    "day": 22,
+    "end": {
+     "year": 1848,
+     "month": 2,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     4.0,
+     47.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "French Revolution of 1848",
+     "wikidata": "Q622774",
+     "role": "22–24 February"
+    },
+    {
+     "name": "Louis Philippe I",
+     "wikidata": "Q7771",
+     "role": "abdicated"
+    },
+    {
+     "name": "French Second Republic",
+     "wikidata": "Q58326",
+     "role": "proclaimed",
+     "show": true
+    },
+    {
+     "name": "Paris",
+     "wikidata": "Q90",
+     "role": "revolution"
+    }
+   ],
+   "features": {
+    "o-paris": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        14.1944,
+        37.4514
+       ],
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ]
+      ],
+      [
+       [
+        3.3443,
+        48.191
+       ],
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ]
+      ]
+     ],
+     "intensity": 0.45
+    },
+    "rising": {
+     "active": true,
+     "area": [
+      [
+       [
+        3.3363,
+        48.8524
+       ],
+       [
+        3.0418,
+        48.3967
+       ],
+       [
+        2.3522,
+        48.2091
+       ],
+       [
+        1.6626,
+        48.3967
+       ],
+       [
+        1.3681,
+        48.8524
+       ],
+       [
+        1.6499,
+        49.3123
+       ],
+       [
+        2.3522,
+        49.5041
+       ],
+       [
+        3.0545,
+        49.3123
+       ]
+      ]
+     ],
+     "intensity": 0.55
+    }
+   }
+  },
+  {
+   "id": "south-germany",
+   "title": "News crosses the Rhine",
+   "time": "27 February – mid-March 1848",
+   "narrative": "The news from Paris spread through the continent within about a week. Demonstrations began in Baden on 27 February, and the small and middle-sized German states followed, each presenting the same list of March demands, with a German national parliament at its head. Munich rose in the first half of March. In Vienna the news came, one account says, like a thunderbolt, and Tsar Nicholas I ordered a partial mobilisation against the republic in France.",
+   "date": {
+    "year": 1848,
+    "month": 2,
+    "day": 27,
+    "end": {
+     "year": 1848,
+     "month": 3,
+     "day": 12
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     49.5
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "Nicholas I mobilised"
+    }
+   ],
+   "features": {
+    "news-paris-east": {
+     "active": true,
+     "line": [
+      [
+       2.3522,
+       48.8566
+      ],
+      [
+       2.8547,
+       48.8812
+      ],
+      [
+       3.3577,
+       48.9036
+      ],
+      [
+       3.8611,
+       48.9238
+      ],
+      [
+       4.3648,
+       48.9419
+      ],
+      [
+       4.869,
+       48.9577
+      ],
+      [
+       5.3734,
+       48.9713
+      ],
+      [
+       5.8781,
+       48.9828
+      ],
+      [
+       6.383,
+       48.992
+      ],
+      [
+       6.888,
+       48.999
+      ],
+      [
+       7.3932,
+       49.0039
+      ],
+      [
+       7.8984,
+       49.0065
+      ],
+      [
+       8.4037,
+       49.0069
+      ],
+      [
+       8.8635,
+       48.8881
+      ],
+      [
+       9.321,
+       48.7674
+      ],
+      [
+       9.7764,
+       48.6449
+      ],
+      [
+       10.2295,
+       48.5207
+      ],
+      [
+       10.6804,
+       48.3947
+      ],
+      [
+       11.1291,
+       48.2669
+      ],
+      [
+       11.5755,
+       48.1374
+      ],
+      [
+       12.1078,
+       48.1551
+      ],
+      [
+       12.6403,
+       48.1704
+      ],
+      [
+       13.1732,
+       48.1832
+      ],
+      [
+       13.7064,
+       48.1935
+      ],
+      [
+       14.2397,
+       48.2014
+      ],
+      [
+       14.7731,
+       48.2068
+      ],
+      [
+       15.3067,
+       48.2097
+      ],
+      [
+       15.8402,
+       48.2102
+      ],
+      [
+       16.3738,
+       48.2082
+      ]
+     ]
+    },
+    "o-karlsruhe": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-munich": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        14.1944,
+        37.4514
+       ],
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ]
+      ],
+      [
+       [
+        13.2776,
+        47.8729
+       ],
+       [
+        12.5008,
+        47.1484
+       ],
+       [
+        11.5402,
+        46.9686
+       ],
+       [
+        7.4629,
+        48.0178
+       ],
+       [
+        6.787,
+        48.5259
+       ],
+       [
+        6.623,
+        48.969
+       ],
+       [
+        7.0963,
+        49.8089
+       ],
+       [
+        8.3655,
+        50.1757
+       ],
+       [
+        12.2946,
+        49.2057
+       ],
+       [
+        13.0703,
+        48.7569
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ]
+     ],
+     "intensity": 0.55
+    },
+    "rising": {
+     "active": true,
+     "area": [
+      [
+       [
+        12.07,
+        48.8775
+       ],
+       [
+        12.7119,
+        48.4259
+       ],
+       [
+        12.7558,
+        47.957
+       ],
+       [
+        12.4057,
+        47.5504
+       ],
+       [
+        11.5509,
+        47.3282
+       ],
+       [
+        7.7485,
+        48.3229
+       ],
+       [
+        7.4016,
+        48.5391
+       ],
+       [
+        7.1706,
+        48.9836
+       ],
+       [
+        7.5031,
+        49.5637
+       ],
+       [
+        8.3775,
+        49.8161
+       ]
+      ]
+     ],
+     "intensity": 0.65
+    }
+   }
+  },
+  {
+   "id": "vienna",
+   "title": "Metternich falls",
+   "time": "13–15 March 1848",
+   "narrative": "Fighting in Vienna from 13 to 15 March forced out the chancellor Klemens von Metternich, who had run Austrian policy for decades. On hearing the news from Paris he is said to have exclaimed that it was all over. Emperor Ferdinand I promised an imperial constitution; on 25 April the Pillersdorf constitution was issued for the whole monarchy except Hungary, and it set up a Reichstag. The court that governed many peoples had lost its minister in three days.",
+   "date": {
+    "year": 1848,
+    "month": 3,
+    "day": 13,
+    "end": {
+     "year": 1848,
+     "month": 3,
+     "day": 15
+    }
+   },
+   "camera": {
+    "center": [
+     16.0,
+     48.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Klemens von Metternich",
+     "wikidata": "Q45662",
+     "role": "forced to resign"
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "role": "Habsburg monarchy",
+     "show": true
+    },
+    {
+     "name": "Vienna",
+     "wikidata": "Q1741",
+     "role": "March days"
+    }
+   ],
+   "features": {
+    "o-vienna": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        14.1944,
+        37.4514
+       ],
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ]
+      ],
+      [
+       [
+        7.2036,
+        48.1491
+       ],
+       [
+        6.6263,
+        48.9329
+       ],
+       [
+        7.0343,
+        49.7632
+       ],
+       [
+        7.5699,
+        50.043
+       ],
+       [
+        8.5817,
+        50.1699
+       ],
+       [
+        16.7349,
+        49.3524
+       ],
+       [
+        17.3771,
+        49.1712
+       ],
+       [
+        18.0132,
+        48.636
+       ],
+       [
+        17.9749,
+        47.7414
+       ],
+       [
+        17.018,
+        47.1229
+       ],
+       [
+        11.6669,
+        46.9699
+       ],
+       [
+        10.8858,
+        47.0648
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ]
+     ],
+     "intensity": 0.65
+    },
+    "rising": {
+     "active": true,
+     "area": [
+      [
+       [
+        17.3454,
+        48.2041
+       ],
+       [
+        17.0547,
+        47.7483
+       ],
+       [
+        16.3738,
+        47.5607
+       ],
+       [
+        15.6929,
+        47.7483
+       ],
+       [
+        15.4022,
+        48.2041
+       ],
+       [
+        15.6806,
+        48.664
+       ],
+       [
+        16.3738,
+        48.8557
+       ],
+       [
+        17.067,
+        48.664
+       ]
+      ]
+     ],
+     "intensity": 0.75
+    }
+   }
+  },
+  {
+   "id": "budapest",
+   "title": "Pest and Buda: the Twelve Points",
+   "time": "15–18 March 1848",
+   "narrative": "On 15 March mass demonstrations in Pest and Buda, with the poet Sándor Petőfi reading the Twelve Points aloud, made the imperial governor accept demands for a free press, a Hungarian ministry responsible to an elected parliament, a national guard, civil equality and union with Transylvania. On 18 March Ferdinand agreed. The April laws then made Hungary a constitutional monarchy under the same crown, with equality before the law and an end to the old restrictions on land.",
+   "date": {
+    "year": 1848,
+    "month": 3,
+    "day": 15,
+    "end": {
+     "year": 1848,
+     "month": 3,
+     "day": 18
+    }
+   },
+   "camera": {
+    "center": [
+     18.5,
+     47.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Hungarian Revolution of 1848",
+     "wikidata": "Q473716",
+     "role": "begins 15 March"
+    },
+    {
+     "name": "Lajos Kossuth",
+     "wikidata": "Q157040",
+     "role": "leader of the Diet"
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "autonomy within the monarchy",
+     "show": true
+    },
+    {
+     "name": "Budapest",
+     "wikidata": "Q1781",
+     "role": "Pest and Buda"
+    }
+   ],
+   "features": {
+    "news-vienna-pest": {
+     "active": true,
+     "line": [
+      [
+       16.3738,
+       48.2082
+      ],
+      [
+       16.7507,
+       48.1067
+      ],
+      [
+       17.1261,
+       48.004
+      ],
+      [
+       17.5,
+       47.9
+      ],
+      [
+       17.8873,
+       47.8014
+      ],
+      [
+       18.2731,
+       47.7015
+      ],
+      [
+       18.6574,
+       47.6004
+      ],
+      [
+       19.0402,
+       47.4979
+      ]
+     ]
+    },
+    "o-budapest": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        14.1944,
+        37.4514
+       ],
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ]
+      ],
+      [
+       [
+        20.7329,
+        47.2672
+       ],
+       [
+        20.0059,
+        46.5322
+       ],
+       [
+        18.7461,
+        46.3469
+       ],
+       [
+        11.1578,
+        47.0029
+       ],
+       [
+        7.4704,
+        48.0154
+       ],
+       [
+        6.8027,
+        48.5047
+       ],
+       [
+        6.6263,
+        48.933
+       ],
+       [
+        7.0342,
+        49.763
+       ],
+       [
+        8.233,
+        50.17
+       ],
+       [
+        16.7346,
+        49.3527
+       ],
+       [
+        19.7207,
+        48.5741
+       ],
+       [
+        20.65,
+        47.9376
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ]
+     ],
+     "intensity": 0.7
+    },
+    "rising": {
+     "active": true,
+     "area": [
+      [
+       [
+        19.9986,
+        47.4939
+       ],
+       [
+        19.712,
+        47.0381
+       ],
+       [
+        19.0402,
+        46.8504
+       ],
+       [
+        18.3684,
+        47.0381
+       ],
+       [
+        18.0818,
+        47.4939
+       ],
+       [
+        18.3566,
+        47.9537
+       ],
+       [
+        19.0402,
+        48.1454
+       ],
+       [
+        19.7238,
+        47.9537
+       ]
+      ]
+     ],
+     "intensity": 0.7999999999999999
+    }
+   }
+  },
+  {
+   "id": "berlin",
+   "title": "Barricades in Berlin",
+   "time": "18–19 March 1848",
+   "narrative": "On 18 March a short but deadly spell of barricade fighting broke out in Berlin. King Frederick William IV ordered the army out of the city, appointed a liberal ministry and committed Prussia to the cause of German unification. With Vienna and Berlin both yielding, the two German great powers had given way within a week, and governments across the German states granted press freedom and promised a parliament. The king's liberalism proved to be a matter of tactics.",
+   "date": {
+    "year": 1848,
+    "month": 3,
+    "day": 18,
+    "end": {
+     "year": 1848,
+     "month": 3,
+     "day": 19
+    }
+   },
+   "camera": {
+    "center": [
+     12.0,
+     51.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Frederick William IV",
+     "wikidata": "Q57180",
+     "role": "withdrew his troops"
+    },
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "liberal ministry",
+     "show": true
+    },
+    {
+     "name": "Berlin",
+     "wikidata": "Q64",
+     "role": "March fighting"
+    }
+   ],
+   "features": {
+    "news-frankfurt-berlin": {
+     "active": true,
+     "line": [
+      [
+       8.6821,
+       50.1109
+      ],
+      [
+       8.8827,
+       50.4087
+      ],
+      [
+       9.0859,
+       50.7062
+      ],
+      [
+       9.2916,
+       51.0033
+      ],
+      [
+       9.5,
+       51.3
+      ],
+      [
+       9.9765,
+       51.4595
+      ],
+      [
+       10.4563,
+       51.617
+      ],
+      [
+       10.9395,
+       51.7726
+      ],
+      [
+       11.426,
+       51.9262
+      ],
+      [
+       11.9158,
+       52.0777
+      ],
+      [
+       12.4089,
+       52.2272
+      ],
+      [
+       12.9053,
+       52.3747
+      ],
+      [
+       13.405,
+       52.52
+      ]
+     ]
+    },
+    "o-berlin": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        14.1944,
+        37.4514
+       ],
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ],
+      [
+       [
+        20.4713,
+        46.8495
+       ],
+       [
+        19.7144,
+        46.4235
+       ],
+       [
+        18.746,
+        46.347
+       ],
+       [
+        11.1579,
+        47.0028
+       ],
+       [
+        7.4722,
+        48.0145
+       ],
+       [
+        6.9821,
+        48.3107
+       ],
+       [
+        6.6273,
+        48.924
+       ],
+       [
+        7.02,
+        49.7516
+       ],
+       [
+        11.996,
+        53.3228
+       ],
+       [
+        12.9491,
+        53.6566
+       ],
+       [
+        13.6943,
+        53.6761
+       ],
+       [
+        14.9441,
+        53.2292
+       ],
+       [
+        20.4973,
+        48.1366
+       ],
+       [
+        20.7702,
+        47.4899
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    },
+    "rising": {
+     "active": true,
+     "area": [
+      [
+       [
+        14.4691,
+        52.5152
+       ],
+       [
+        14.1497,
+        52.0598
+       ],
+       [
+        13.405,
+        51.8725
+       ],
+       [
+        12.6603,
+        52.0598
+       ],
+       [
+        12.3409,
+        52.5152
+       ],
+       [
+        12.6446,
+        52.9754
+       ],
+       [
+        13.405,
+        53.1675
+       ],
+       [
+        14.1654,
+        52.9754
+       ]
+      ]
+     ],
+     "intensity": 0.9
+    }
+   }
+  },
+  {
+   "id": "milan-venice",
+   "title": "Milan's Five Days and Venice",
+   "time": "18–22 March 1848",
+   "narrative": "When the Vienna news reached Austrian northern Italy a few days later, the people of Milan fought the garrison in the Five Days, 18 to 22 March, and revolutionary governments were declared in Milan and in Venice, where the Republic of San Marco was founded on 22 March. The Kingdom of Piedmont–Sardinia then declared war on Austria, opening the First Italian War of Independence. In Modena the duke left his city on 21 March rather than fight Bolognese volunteers.",
+   "date": {
+    "year": 1848,
+    "month": 3,
+    "day": 18,
+    "end": {
+     "year": 1848,
+     "month": 3,
+     "day": 22
+    }
+   },
+   "camera": {
+    "center": [
+     11.0,
+     45.2
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Five Days of Milan",
+     "wikidata": "Q623164",
+     "role": "18–22 March"
+    },
+    {
+     "name": "Republic of San Marco",
+     "wikidata": "Q2037576",
+     "role": "declared in Venice",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Sardinia",
+     "wikidata": "Q165154",
+     "role": "declares war on Austria",
+     "show": true
+    },
+    {
+     "name": "Milan",
+     "wikidata": "Q490",
+     "role": "Five Days"
+    },
+    {
+     "name": "Venice",
+     "wikidata": "Q641",
+     "role": "republic"
+    }
+   ],
+   "features": {
+    "news-vienna-italy": {
+     "active": true,
+     "line": [
+      [
+       16.3738,
+       48.2082
+      ],
+      [
+       16.0146,
+       47.9984
+      ],
+      [
+       15.6583,
+       47.7876
+      ],
+      [
+       15.3048,
+       47.5756
+      ],
+      [
+       14.9543,
+       47.3626
+      ],
+      [
+       14.6065,
+       47.1485
+      ],
+      [
+       14.2616,
+       46.9333
+      ],
+      [
+       13.9194,
+       46.7172
+      ],
+      [
+       13.58,
+       46.5
+      ],
+      [
+       13.2641,
+       46.2356
+      ],
+      [
+       12.9513,
+       45.9703
+      ],
+      [
+       12.6415,
+       45.7042
+      ],
+      [
+       12.3346,
+       45.4372
+      ],
+      [
+       11.8856,
+       45.4463
+      ],
+      [
+       11.4365,
+       45.4537
+      ],
+      [
+       10.9873,
+       45.4593
+      ],
+      [
+       10.538,
+       45.4632
+      ],
+      [
+       10.0887,
+       45.4653
+      ],
+      [
+       9.6393,
+       45.4656
+      ],
+      [
+       9.19,
+       45.4642
+      ]
+     ]
+    },
+    "o-milan": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-venice": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ],
+       [
+        14.1944,
+        37.4514
+       ]
+      ],
+      [
+       [
+        13.9836,
+        45.6168
+       ],
+       [
+        13.8399,
+        44.9458
+       ],
+       [
+        12.912,
+        44.342
+       ],
+       [
+        8.8828,
+        44.3156
+       ],
+       [
+        8.0369,
+        44.6257
+       ],
+       [
+        7.6671,
+        44.9988
+       ],
+       [
+        7.6333,
+        45.8931
+       ],
+       [
+        8.5279,
+        46.539
+       ],
+       [
+        12.3889,
+        46.6056
+       ],
+       [
+        13.5672,
+        46.2305
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ],
+      [
+       [
+        20.4713,
+        46.8495
+       ],
+       [
+        19.7144,
+        46.4235
+       ],
+       [
+        18.746,
+        46.347
+       ],
+       [
+        11.1579,
+        47.0028
+       ],
+       [
+        7.4722,
+        48.0145
+       ],
+       [
+        6.9821,
+        48.3107
+       ],
+       [
+        6.6273,
+        48.924
+       ],
+       [
+        7.02,
+        49.7516
+       ],
+       [
+        11.996,
+        53.3228
+       ],
+       [
+        12.9491,
+        53.6566
+       ],
+       [
+        13.6943,
+        53.6761
+       ],
+       [
+        14.9441,
+        53.2292
+       ],
+       [
+        20.4973,
+        48.1366
+       ],
+       [
+        20.7702,
+        47.4899
+       ]
+      ]
+     ],
+     "intensity": 0.9
+    },
+    "rising": {
+     "active": true,
+     "area": [
+      [
+       [
+        12.3719,
+        46.2461
+       ],
+       [
+        13.1841,
+        45.9878
+       ],
+       [
+        13.4751,
+        45.5641
+       ],
+       [
+        13.3795,
+        45.0991
+       ],
+       [
+        12.7366,
+        44.6793
+       ],
+       [
+        8.9761,
+        44.6691
+       ],
+       [
+        8.3881,
+        44.8849
+       ],
+       [
+        8.133,
+        45.1441
+       ],
+       [
+        8.1148,
+        45.7634
+       ],
+       [
+        8.7344,
+        46.2087
+       ]
+      ]
+     ],
+     "intensity": 1.0
+    }
+   }
+  },
+  {
+   "id": "frankfurt",
+   "title": "Elections and the Frankfurt Assembly",
+   "time": "April–May 1848",
+   "narrative": "Spring brought elections under wide franchises: the French Constituent Assembly (23 April), the Austrian Reichstag, the Hungarian Diet and, for the first time, a parliament for all Germany. The Frankfurt National Assembly met on 18 May and named Archduke John of Austria as head of a provisional central power that had no army or revenue of its own. The republican Hecker uprising in Baden in April, put down by state troops, showed from the first how far liberals and radicals were apart.",
+   "date": {
+    "year": 1848,
+    "month": 4,
+    "day": 1,
+    "end": {
+     "year": 1848,
+     "month": 5,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     49.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Frankfurt Parliament",
+     "wikidata": "Q157638",
+     "role": "met 18 May"
+    },
+    {
+     "name": "Frankfurt",
+     "wikidata": "Q1794",
+     "role": "seat of the Assembly"
+    }
+   ],
+   "features": {
+    "o-frankfurt": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ],
+       [
+        14.1944,
+        37.4514
+       ]
+      ],
+      [
+       [
+        13.9836,
+        45.6168
+       ],
+       [
+        13.8399,
+        44.9458
+       ],
+       [
+        12.912,
+        44.342
+       ],
+       [
+        8.8828,
+        44.3156
+       ],
+       [
+        8.0369,
+        44.6257
+       ],
+       [
+        7.6671,
+        44.9988
+       ],
+       [
+        7.6333,
+        45.8931
+       ],
+       [
+        8.5279,
+        46.539
+       ],
+       [
+        12.3889,
+        46.6056
+       ],
+       [
+        13.5672,
+        46.2305
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ],
+      [
+       [
+        20.4714,
+        46.8496
+       ],
+       [
+        19.7146,
+        46.4237
+       ],
+       [
+        18.7463,
+        46.3472
+       ],
+       [
+        11.1582,
+        47.0027
+       ],
+       [
+        7.466,
+        48.0168
+       ],
+       [
+        6.7935,
+        48.5169
+       ],
+       [
+        6.6242,
+        48.9537
+       ],
+       [
+        6.8766,
+        50.2876
+       ],
+       [
+        7.245,
+        50.8391
+       ],
+       [
+        12.2141,
+        53.4431
+       ],
+       [
+        13.6572,
+        53.6793
+       ],
+       [
+        14.9446,
+        53.229
+       ],
+       [
+        20.4971,
+        48.1365
+       ],
+       [
+        20.7702,
+        47.4899
+       ]
+      ]
+     ],
+     "intensity": 0.9
+    },
+    "rising": {
+     "active": true,
+     "area": [
+      [
+       [
+        9.6917,
+        50.1065
+       ],
+       [
+        9.3893,
+        49.6509
+       ],
+       [
+        8.6821,
+        49.4634
+       ],
+       [
+        7.9749,
+        49.6509
+       ],
+       [
+        7.6725,
+        50.1065
+       ],
+       [
+        7.9613,
+        50.5665
+       ],
+       [
+        8.6821,
+        50.7584
+       ],
+       [
+        9.4029,
+        50.5665
+       ]
+      ]
+     ],
+     "intensity": 1.0
+    }
+   }
+  },
+  {
+   "id": "prague",
+   "title": "Prague bombarded",
+   "time": "12–17 June 1848",
+   "narrative": "Czech liberals had drawn up their demands at the St. Wenceslas Spa in March, and Austroslavism, promoted by František Palacký, sought greater autonomy within the monarchy rather than union with a Germany that included Bohemia. The June uprising in Prague was provoked by Prince Windisch-Grätz, the commander, and put down with artillery fire on the city, despite the liberal ministry's efforts at conciliation. It was the first victory of the Habsburg army over the revolution.",
+   "date": {
+    "year": 1848,
+    "month": 6,
+    "day": 12,
+    "end": {
+     "year": 1848,
+     "month": 6,
+     "day": 17
+    }
+   },
+   "camera": {
+    "center": [
+     15.0,
+     49.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Whitsuntide events in Prague",
+     "wikidata": "Q686474",
+     "role": "12–17 June"
+    },
+    {
+     "name": "Prague",
+     "wikidata": "Q1085",
+     "role": "bombarded"
+    }
+   ],
+   "features": {
+    "o-prague": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ],
+       [
+        14.1944,
+        37.4514
+       ]
+      ],
+      [
+       [
+        13.9836,
+        45.6168
+       ],
+       [
+        13.8399,
+        44.9458
+       ],
+       [
+        12.912,
+        44.342
+       ],
+       [
+        8.8828,
+        44.3156
+       ],
+       [
+        8.0369,
+        44.6257
+       ],
+       [
+        7.6671,
+        44.9988
+       ],
+       [
+        7.6333,
+        45.8931
+       ],
+       [
+        8.5279,
+        46.539
+       ],
+       [
+        12.3889,
+        46.6056
+       ],
+       [
+        13.5672,
+        46.2305
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ],
+      [
+       [
+        20.4713,
+        46.8495
+       ],
+       [
+        19.7145,
+        46.4236
+       ],
+       [
+        18.7462,
+        46.3472
+       ],
+       [
+        11.1581,
+        47.0027
+       ],
+       [
+        7.466,
+        48.0168
+       ],
+       [
+        6.9687,
+        48.3225
+       ],
+       [
+        6.6242,
+        48.9537
+       ],
+       [
+        6.8766,
+        50.2875
+       ],
+       [
+        7.2449,
+        50.839
+       ],
+       [
+        12.214,
+        53.4431
+       ],
+       [
+        13.657,
+        53.6793
+       ],
+       [
+        14.9445,
+        53.229
+       ],
+       [
+        20.4972,
+        48.1364
+       ],
+       [
+        20.7701,
+        47.4898
+       ]
+      ]
+     ],
+     "intensity": 0.85
+    },
+    "rising": {
+     "active": true,
+     "area": [
+      [
+       [
+        15.4299,
+        50.0836
+       ],
+       [
+        15.1277,
+        49.628
+       ],
+       [
+        14.4208,
+        49.4405
+       ],
+       [
+        13.7139,
+        49.628
+       ],
+       [
+        13.4117,
+        50.0836
+       ],
+       [
+        13.7003,
+        50.5436
+       ],
+       [
+        14.4208,
+        50.7355
+       ],
+       [
+        15.1413,
+        50.5436
+       ]
+      ]
+     ],
+     "intensity": 0.95
+    },
+    "crushed": {
+     "active": true,
+     "area": [
+      [
+       [
+        15.2057,
+        50.0854
+       ],
+       [
+        14.9717,
+        49.7306
+       ],
+       [
+        14.4208,
+        49.5844
+       ],
+       [
+        13.8699,
+        49.7306
+       ],
+       [
+        13.6359,
+        50.0854
+       ],
+       [
+        13.8616,
+        50.4428
+       ],
+       [
+        14.4208,
+        50.5916
+       ],
+       [
+        14.98,
+        50.4428
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    }
+   }
+  },
+  {
+   "id": "june-days",
+   "title": "The June Days in Paris",
+   "time": "22–26 June 1848",
+   "narrative": "After conservatives won the April elections and a radical attempt on the Assembly failed on 15 May, the French government moved against the left and, on 21 June, closed the national workshops. Workers rose in the June Days. The Assembly gave General Cavaignac dictatorial powers, and he suppressed the insurrection with great bloodshed, afterwards turning on the wider left. Moderate republicans had crushed the workers who put them in power, and conservatives began to look for order.",
+   "date": {
+    "year": 1848,
+    "month": 6,
+    "day": 22,
+    "end": {
+     "year": 1848,
+     "month": 6,
+     "day": 26
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     48.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "June Days Uprising",
+     "wikidata": "Q671542",
+     "role": "22–26 June"
+    },
+    {
+     "name": "French Second Republic",
+     "wikidata": "Q58326",
+     "role": "Cavaignac's dictatorship",
+     "show": true
+    }
+   ],
+   "features": {
+    "o-paris": {
+     "state": "destroyed"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ],
+       [
+        14.1944,
+        37.4514
+       ]
+      ],
+      [
+       [
+        13.9836,
+        45.6168
+       ],
+       [
+        13.8399,
+        44.9458
+       ],
+       [
+        12.912,
+        44.342
+       ],
+       [
+        8.8828,
+        44.3156
+       ],
+       [
+        8.0369,
+        44.6257
+       ],
+       [
+        7.6671,
+        44.9988
+       ],
+       [
+        7.6333,
+        45.8931
+       ],
+       [
+        8.5279,
+        46.539
+       ],
+       [
+        12.3889,
+        46.6056
+       ],
+       [
+        13.5672,
+        46.2305
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ],
+      [
+       [
+        20.4713,
+        46.8495
+       ],
+       [
+        19.7145,
+        46.4236
+       ],
+       [
+        18.7462,
+        46.3472
+       ],
+       [
+        11.1581,
+        47.0027
+       ],
+       [
+        7.466,
+        48.0168
+       ],
+       [
+        6.9687,
+        48.3225
+       ],
+       [
+        6.6242,
+        48.9537
+       ],
+       [
+        6.8766,
+        50.2875
+       ],
+       [
+        7.2449,
+        50.839
+       ],
+       [
+        12.214,
+        53.4431
+       ],
+       [
+        13.657,
+        53.6793
+       ],
+       [
+        14.9445,
+        53.229
+       ],
+       [
+        20.4972,
+        48.1364
+       ],
+       [
+        20.7701,
+        47.4898
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    },
+    "rising": {
+     "active": false
+    },
+    "crushed": {
+     "active": true,
+     "area": [
+      [
+       [
+        2.8896,
+        48.4992
+       ],
+       [
+        2.3522,
+        48.353
+       ],
+       [
+        1.8148,
+        48.4992
+       ],
+       [
+        1.5868,
+        48.8541
+       ],
+       [
+        1.8071,
+        49.2114
+       ],
+       [
+        2.3522,
+        49.3602
+       ],
+       [
+        2.8973,
+        49.2114
+       ],
+       [
+        3.1176,
+        48.8541
+       ]
+      ],
+      [
+       [
+        14.9717,
+        49.7306
+       ],
+       [
+        14.4208,
+        49.5844
+       ],
+       [
+        13.8699,
+        49.7306
+       ],
+       [
+        13.6359,
+        50.0854
+       ],
+       [
+        13.8616,
+        50.4428
+       ],
+       [
+        14.4208,
+        50.5916
+       ],
+       [
+        14.98,
+        50.4428
+       ],
+       [
+        15.2057,
+        50.0854
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    }
+   }
+  },
+  {
+   "id": "custoza",
+   "title": "Radetzky wins at Custoza",
+   "time": "22–27 July 1848",
+   "narrative": "In northern Italy the Austrian army under Field Marshal Radetzky, defeated the Piedmontese army at Custoza, near Verona, in late July. Austria regained near-total control of its Italian provinces, and Milan fell back under Habsburg rule. Venice, however, stayed independent. The victory was a model for the Habsburg court: an army still loyal to the dynasty could undo what mobs and parliaments had won.",
+   "positions": {
+    "radetzky": {
+     "at": [
+      10.7959,
+      45.3789
+     ],
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "radetzky",
+     "type": "attack",
+     "path": [
+      [
+       10.9916,
+       45.4384
+      ],
+      [
+       10.7959,
+       45.3789
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1848,
+    "month": 7,
+    "day": 22,
+    "end": {
+     "year": 1848,
+     "month": 7,
+     "day": 27
+    }
+   },
+   "camera": {
+    "center": [
+     10.5,
+     45.3
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Custoza 1848",
+     "wikidata": "Q48202",
+     "role": "Austrian victory"
+    },
+    {
+     "name": "Joseph Radetzky",
+     "wikidata": "Q153500",
+     "role": "Austrian commander"
+    },
+    {
+     "name": "Kingdom of Sardinia",
+     "wikidata": "Q165154",
+     "role": "beaten",
+     "show": true
+    }
+   ],
+   "features": {
+    "o-milan": {
+     "state": "destroyed"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ],
+       [
+        14.1944,
+        37.4514
+       ]
+      ],
+      [
+       [
+        13.9836,
+        45.6168
+       ],
+       [
+        13.8399,
+        44.9458
+       ],
+       [
+        12.912,
+        44.342
+       ],
+       [
+        8.8828,
+        44.3156
+       ],
+       [
+        8.0369,
+        44.6257
+       ],
+       [
+        7.6671,
+        44.9988
+       ],
+       [
+        7.6333,
+        45.8931
+       ],
+       [
+        8.5279,
+        46.539
+       ],
+       [
+        12.3889,
+        46.6056
+       ],
+       [
+        13.5672,
+        46.2305
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ],
+      [
+       [
+        20.4713,
+        46.8495
+       ],
+       [
+        19.7145,
+        46.4236
+       ],
+       [
+        18.7462,
+        46.3472
+       ],
+       [
+        11.1581,
+        47.0027
+       ],
+       [
+        7.466,
+        48.0168
+       ],
+       [
+        6.9687,
+        48.3225
+       ],
+       [
+        6.6242,
+        48.9537
+       ],
+       [
+        6.8766,
+        50.2875
+       ],
+       [
+        7.2449,
+        50.839
+       ],
+       [
+        12.214,
+        53.4431
+       ],
+       [
+        13.657,
+        53.6793
+       ],
+       [
+        14.9445,
+        53.229
+       ],
+       [
+        20.4972,
+        48.1364
+       ],
+       [
+        20.7701,
+        47.4898
+       ]
+      ]
+     ],
+     "intensity": 0.7
+    },
+    "rising": {
+     "active": false
+    },
+    "crushed": {
+     "active": true,
+     "area": [
+      [
+       [
+        9.6946,
+        45.107
+       ],
+       [
+        9.19,
+        44.9606
+       ],
+       [
+        8.6854,
+        45.107
+       ],
+       [
+        8.472,
+        45.462
+       ],
+       [
+        8.679,
+        45.8192
+       ],
+       [
+        9.19,
+        45.9678
+       ],
+       [
+        9.701,
+        45.8192
+       ],
+       [
+        9.908,
+        45.462
+       ]
+      ],
+      [
+       [
+        2.3522,
+        48.353
+       ],
+       [
+        1.8148,
+        48.4992
+       ],
+       [
+        1.5868,
+        48.8541
+       ],
+       [
+        1.8071,
+        49.2114
+       ],
+       [
+        2.3522,
+        49.3602
+       ],
+       [
+        2.8973,
+        49.2114
+       ],
+       [
+        3.1176,
+        48.8541
+       ],
+       [
+        2.8896,
+        48.4992
+       ]
+      ],
+      [
+       [
+        14.4208,
+        49.5844
+       ],
+       [
+        13.8699,
+        49.7306
+       ],
+       [
+        13.6359,
+        50.0854
+       ],
+       [
+        13.8616,
+        50.4428
+       ],
+       [
+        14.4208,
+        50.5916
+       ],
+       [
+        14.98,
+        50.4428
+       ],
+       [
+        15.2057,
+        50.0854
+       ],
+       [
+        14.9717,
+        49.7306
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    }
+   }
+  },
+  {
+   "id": "vienna-october",
+   "title": "Jelačić invades; Vienna taken",
+   "time": "September–October 1848",
+   "narrative": "Conservatives at the Habsburg court sent Josip Jelačić, Ban of Croatia, into Hungary, and the war of independence began on 11 September. In October the radicals of Vienna rose again and held the city for three weeks, until Jelačić and Windisch-Grätz crushed them on 31 October. The Reichstag moved to Kroměříž in Moravia. Robert Blum, a deputy of the Frankfurt Assembly who had taken part in the fighting, was executed in Vienna, which shook that Assembly's claim to speak for all Germany.",
+   "positions": {
+    "radetzky": {
+     "state": "hidden"
+    },
+    "jelacic": {
+     "at": [
+      16.3738,
+      48.2082
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jelacic",
+     "type": "march",
+     "path": [
+      [
+       15.9819,
+       45.815
+      ],
+      [
+       16.8,
+       46.9
+      ],
+      [
+       18.3,
+       47.4
+      ],
+      [
+       17.2,
+       47.8
+      ],
+      [
+       16.3738,
+       48.2082
+      ]
+     ],
+     "label": "to Vienna",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1848,
+    "month": 9,
+    "day": 11,
+    "end": {
+     "year": 1848,
+     "month": 10,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     17.0,
+     47.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Vienna Uprising",
+     "wikidata": "Q19021",
+     "role": "crushed 31 October"
+    },
+    {
+     "name": "Josip Jelačić",
+     "wikidata": "Q154418",
+     "role": "Ban of Croatia"
+    },
+    {
+     "name": "Robert Blum",
+     "wikidata": "Q214977",
+     "role": "executed in Vienna"
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "invaded",
+     "show": true
+    }
+   ],
+   "features": {
+    "o-vienna": {
+     "state": "destroyed"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ],
+       [
+        14.1944,
+        37.4514
+       ]
+      ],
+      [
+       [
+        13.9836,
+        45.6168
+       ],
+       [
+        13.8399,
+        44.9458
+       ],
+       [
+        12.912,
+        44.342
+       ],
+       [
+        8.8828,
+        44.3156
+       ],
+       [
+        8.0369,
+        44.6257
+       ],
+       [
+        7.6671,
+        44.9988
+       ],
+       [
+        7.6333,
+        45.8931
+       ],
+       [
+        8.5279,
+        46.539
+       ],
+       [
+        12.3889,
+        46.6056
+       ],
+       [
+        13.5672,
+        46.2305
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ],
+      [
+       [
+        20.4713,
+        46.8495
+       ],
+       [
+        19.7145,
+        46.4236
+       ],
+       [
+        18.7462,
+        46.3472
+       ],
+       [
+        11.1581,
+        47.0027
+       ],
+       [
+        7.466,
+        48.0168
+       ],
+       [
+        6.9687,
+        48.3225
+       ],
+       [
+        6.6242,
+        48.9537
+       ],
+       [
+        6.8766,
+        50.2875
+       ],
+       [
+        7.2449,
+        50.839
+       ],
+       [
+        12.214,
+        53.4431
+       ],
+       [
+        13.657,
+        53.6793
+       ],
+       [
+        14.9445,
+        53.229
+       ],
+       [
+        20.4972,
+        48.1364
+       ],
+       [
+        20.7701,
+        47.4898
+       ]
+      ]
+     ],
+     "intensity": 0.65
+    },
+    "rising": {
+     "active": false
+    },
+    "crushed": {
+     "active": true,
+     "area": [
+      [
+       [
+        9.6946,
+        45.107
+       ],
+       [
+        9.19,
+        44.9606
+       ],
+       [
+        8.6854,
+        45.107
+       ],
+       [
+        8.472,
+        45.462
+       ],
+       [
+        8.679,
+        45.8192
+       ],
+       [
+        9.19,
+        45.9678
+       ],
+       [
+        9.701,
+        45.8192
+       ],
+       [
+        9.908,
+        45.462
+       ]
+      ],
+      [
+       [
+        2.3522,
+        48.353
+       ],
+       [
+        1.8148,
+        48.4992
+       ],
+       [
+        1.5868,
+        48.8541
+       ],
+       [
+        1.8071,
+        49.2114
+       ],
+       [
+        2.3522,
+        49.3602
+       ],
+       [
+        2.8973,
+        49.2114
+       ],
+       [
+        3.1176,
+        48.8541
+       ],
+       [
+        2.8896,
+        48.4992
+       ]
+      ],
+      [
+       [
+        17.0326,
+        47.7589
+       ],
+       [
+        16.3692,
+        47.5787
+       ],
+       [
+        15.7084,
+        47.7633
+       ],
+       [
+        13.5271,
+        49.8317
+       ],
+       [
+        13.4526,
+        50.194
+       ],
+       [
+        13.7063,
+        50.5216
+       ],
+       [
+        14.4001,
+        50.7174
+       ],
+       [
+        15.1064,
+        50.5403
+       ],
+       [
+        17.1672,
+        48.5526
+       ],
+       [
+        17.3183,
+        48.2011
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    }
+   }
+  },
+  {
+   "id": "december",
+   "title": "Counter-revolution wins",
+   "time": "November–December 1848",
+   "narrative": "By the end of 1848 the springtime of peoples was effectively over. In Prussia Frederick William IV, backed by the army, dismissed his liberal ministers and imposed a conservative constitution. In Austria Ferdinand I was made to abdicate in favour of his nephew Franz Joseph, who owed nothing to the spring's promises. In France, Louis Napoleon Bonaparte was elected president with conservative backing. The big capitals were quiet where they had begun, but provincial radicals were organising.",
+   "positions": {
+    "jelacic": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1848,
+    "month": 11,
+    "day": 1,
+    "end": {
+     "year": 1848,
+     "month": 12,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     49.5
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "king's coup",
+     "show": true
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "role": "Franz Joseph",
+     "show": true
+    },
+    {
+     "name": "French Second Republic",
+     "wikidata": "Q58326",
+     "role": "Bonaparte elected",
+     "show": true
+    }
+   ],
+   "features": {
+    "o-berlin": {
+     "state": "destroyed"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ],
+       [
+        14.1944,
+        37.4514
+       ]
+      ],
+      [
+       [
+        13.9836,
+        45.6168
+       ],
+       [
+        13.8399,
+        44.9458
+       ],
+       [
+        12.912,
+        44.342
+       ],
+       [
+        8.8828,
+        44.3156
+       ],
+       [
+        8.0369,
+        44.6257
+       ],
+       [
+        7.6671,
+        44.9988
+       ],
+       [
+        7.6333,
+        45.8931
+       ],
+       [
+        8.5279,
+        46.539
+       ],
+       [
+        12.3889,
+        46.6056
+       ],
+       [
+        13.5672,
+        46.2305
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ],
+      [
+       [
+        20.4713,
+        46.8495
+       ],
+       [
+        19.7145,
+        46.4236
+       ],
+       [
+        18.7462,
+        46.3472
+       ],
+       [
+        11.1581,
+        47.0027
+       ],
+       [
+        7.466,
+        48.0168
+       ],
+       [
+        6.9687,
+        48.3225
+       ],
+       [
+        6.6242,
+        48.9537
+       ],
+       [
+        6.8766,
+        50.2875
+       ],
+       [
+        7.2449,
+        50.839
+       ],
+       [
+        12.214,
+        53.4431
+       ],
+       [
+        13.657,
+        53.6793
+       ],
+       [
+        14.9445,
+        53.229
+       ],
+       [
+        20.4972,
+        48.1364
+       ],
+       [
+        20.7701,
+        47.4898
+       ]
+      ]
+     ],
+     "intensity": 0.55
+    },
+    "rising": {
+     "active": false
+    },
+    "crushed": {
+     "active": true,
+     "area": [
+      [
+       [
+        9.6946,
+        45.107
+       ],
+       [
+        9.19,
+        44.9606
+       ],
+       [
+        8.6854,
+        45.107
+       ],
+       [
+        8.472,
+        45.462
+       ],
+       [
+        8.679,
+        45.8192
+       ],
+       [
+        9.19,
+        45.9678
+       ],
+       [
+        9.701,
+        45.8192
+       ],
+       [
+        9.908,
+        45.462
+       ]
+      ],
+      [
+       [
+        2.3522,
+        48.353
+       ],
+       [
+        1.8148,
+        48.4992
+       ],
+       [
+        1.5868,
+        48.8541
+       ],
+       [
+        1.8071,
+        49.2114
+       ],
+       [
+        2.3522,
+        49.3602
+       ],
+       [
+        2.8973,
+        49.2114
+       ],
+       [
+        3.1176,
+        48.8541
+       ],
+       [
+        2.8896,
+        48.4992
+       ]
+      ],
+      [
+       [
+        16.892,
+        47.683
+       ],
+       [
+        16.3713,
+        47.5787
+       ],
+       [
+        15.8514,
+        47.6851
+       ],
+       [
+        13.6226,
+        49.7247
+       ],
+       [
+        12.3738,
+        52.4752
+       ],
+       [
+        12.4225,
+        52.721
+       ],
+       [
+        12.7758,
+        53.0214
+       ],
+       [
+        13.5583,
+        53.1426
+       ],
+       [
+        14.2465,
+        52.8889
+       ],
+       [
+        17.2499,
+        48.4465
+       ],
+       [
+        17.2978,
+        48.0816
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    }
+   }
+  },
+  {
+   "id": "rome-novara",
+   "title": "Rome's republic; Piedmont beaten again",
+   "time": "February–March 1849",
+   "narrative": "The revolutions revived where they had been weakest. On 9 February 1849, after Pope Pius IX left for Gaeta, a Roman Republic was declared, led by a triumvirate of Armellini, Mazzini and Saffi, with a constitution that abolished the death penalty and guaranteed religious freedom. Piedmont–Sardinia then resumed the war, but on 23 March the Austrians decisively beat it at Novara, and King Charles Albert abdicated. On 7 March Austria had dissolved the Reichstag and issued the March Constitution.",
+   "positions": {
+    "radetzky": {
+     "at": [
+      8.7162,
+      45.4313
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "radetzky",
+     "type": "march",
+     "path": [
+      [
+       10.9916,
+       45.4384
+      ],
+      [
+       9.9,
+       45.4
+      ],
+      [
+       8.7162,
+       45.4313
+      ]
+     ],
+     "label": "Radetzky's army",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1849,
+    "month": 2,
+    "day": 9,
+    "end": {
+     "year": 1849,
+     "month": 3,
+     "day": 23
+    }
+   },
+   "camera": {
+    "center": [
+     11.0,
+     44.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Roman Republic (1849)",
+     "wikidata": "Q1072140",
+     "role": "declared 9 February",
+     "show": true
+    },
+    {
+     "name": "Battle of Novara 1849",
+     "wikidata": "Q837787",
+     "role": "Austrian victory"
+    },
+    {
+     "name": "Papal States",
+     "wikidata": "Q170174",
+     "role": "Pius IX in exile"
+    },
+    {
+     "name": "Rome",
+     "wikidata": "Q220",
+     "role": "Republic"
+    }
+   ],
+   "features": {
+    "o-rome": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ],
+       [
+        14.1944,
+        37.4514
+       ]
+      ],
+      [
+       [
+        13.1007,
+        40.8252
+       ],
+       [
+        12.1923,
+        40.7563
+       ],
+       [
+        11.3853,
+        41.0821
+       ],
+       [
+        7.6766,
+        44.9844
+       ],
+       [
+        7.5441,
+        45.6612
+       ],
+       [
+        7.9788,
+        46.2739
+       ],
+       [
+        9.1774,
+        46.6331
+       ],
+       [
+        12.7055,
+        46.5776
+       ],
+       [
+        13.5288,
+        46.2587
+       ],
+       [
+        14.0006,
+        45.4649
+       ],
+       [
+        14.0667,
+        41.9294
+       ],
+       [
+        13.8069,
+        41.2658
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ],
+      [
+       [
+        20.4713,
+        46.8495
+       ],
+       [
+        19.7145,
+        46.4236
+       ],
+       [
+        18.7462,
+        46.3472
+       ],
+       [
+        11.1581,
+        47.0027
+       ],
+       [
+        7.466,
+        48.0168
+       ],
+       [
+        6.9687,
+        48.3225
+       ],
+       [
+        6.6242,
+        48.9537
+       ],
+       [
+        6.8766,
+        50.2875
+       ],
+       [
+        7.2449,
+        50.839
+       ],
+       [
+        12.214,
+        53.4431
+       ],
+       [
+        13.657,
+        53.6793
+       ],
+       [
+        14.9445,
+        53.229
+       ],
+       [
+        20.4972,
+        48.1364
+       ],
+       [
+        20.7701,
+        47.4898
+       ]
+      ]
+     ],
+     "intensity": 0.6
+    },
+    "rising": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3664,
+        41.8995
+       ],
+       [
+        13.1072,
+        41.4433
+       ],
+       [
+        12.4964,
+        41.2553
+       ],
+       [
+        11.8856,
+        41.4433
+       ],
+       [
+        11.6264,
+        41.8995
+       ],
+       [
+        11.8768,
+        42.359
+       ],
+       [
+        12.4964,
+        42.5503
+       ],
+       [
+        13.116,
+        42.359
+       ]
+      ]
+     ],
+     "intensity": 0.7
+    },
+    "crushed": {
+     "active": true,
+     "area": [
+      [
+       [
+        9.6946,
+        45.107
+       ],
+       [
+        9.19,
+        44.9606
+       ],
+       [
+        8.6854,
+        45.107
+       ],
+       [
+        8.472,
+        45.462
+       ],
+       [
+        8.679,
+        45.8192
+       ],
+       [
+        9.19,
+        45.9678
+       ],
+       [
+        9.701,
+        45.8192
+       ],
+       [
+        9.908,
+        45.462
+       ]
+      ],
+      [
+       [
+        2.3522,
+        48.353
+       ],
+       [
+        1.8148,
+        48.4992
+       ],
+       [
+        1.5868,
+        48.8541
+       ],
+       [
+        1.8071,
+        49.2114
+       ],
+       [
+        2.3522,
+        49.3602
+       ],
+       [
+        2.8973,
+        49.2114
+       ],
+       [
+        3.1176,
+        48.8541
+       ],
+       [
+        2.8896,
+        48.4992
+       ]
+      ],
+      [
+       [
+        16.892,
+        47.683
+       ],
+       [
+        16.3713,
+        47.5787
+       ],
+       [
+        15.8514,
+        47.6851
+       ],
+       [
+        13.6226,
+        49.7247
+       ],
+       [
+        12.3738,
+        52.4752
+       ],
+       [
+        12.4225,
+        52.721
+       ],
+       [
+        12.7758,
+        53.0214
+       ],
+       [
+        13.5583,
+        53.1426
+       ],
+       [
+        14.2465,
+        52.8889
+       ],
+       [
+        17.2499,
+        48.4465
+       ],
+       [
+        17.2978,
+        48.0816
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    }
+   }
+  },
+  {
+   "id": "second-wave",
+   "title": "Independence in Hungary; the crown refused",
+   "time": "March–July 1849",
+   "narrative": "The March Constitution ended Hungary's autonomy, so Hungary declared full independence and dethroned Franz Joseph as its king. In the spring it recovered almost all its territory. In March the Frankfurt Assembly offered the imperial crown to Frederick William IV, who refused it. Risings to enforce the Frankfurt Constitution followed from May to July and were beaten by regular armies; Baden, where many soldiers joined the rebels, held out longest and capitulated on 23 July.",
+   "date": {
+    "year": 1849,
+    "month": 3,
+    "day": 24,
+    "end": {
+     "year": 1849,
+     "month": 7,
+     "day": 23
+    }
+   },
+   "camera": {
+    "center": [
+     13.0,
+     48.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Frankfurt Parliament",
+     "wikidata": "Q157638",
+     "role": "offers the crown"
+    },
+    {
+     "name": "Frederick William IV",
+     "wikidata": "Q57180",
+     "role": "refuses it"
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "declares independence",
+     "show": true
+    }
+   ],
+   "features": {
+    "o-karlsruhe": {
+     "state": "destroyed"
+    },
+    "o-palermo": {
+     "state": "destroyed"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ],
+       [
+        14.1944,
+        37.4514
+       ]
+      ],
+      [
+       [
+        13.1007,
+        40.8252
+       ],
+       [
+        12.1923,
+        40.7563
+       ],
+       [
+        11.3853,
+        41.0821
+       ],
+       [
+        7.6766,
+        44.9844
+       ],
+       [
+        7.5441,
+        45.6612
+       ],
+       [
+        7.9788,
+        46.2739
+       ],
+       [
+        9.1774,
+        46.6331
+       ],
+       [
+        12.7055,
+        46.5776
+       ],
+       [
+        13.5288,
+        46.2587
+       ],
+       [
+        14.0006,
+        45.4649
+       ],
+       [
+        14.0667,
+        41.9294
+       ],
+       [
+        13.8069,
+        41.2658
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ],
+      [
+       [
+        20.4713,
+        46.8495
+       ],
+       [
+        19.7145,
+        46.4236
+       ],
+       [
+        18.7462,
+        46.3472
+       ],
+       [
+        11.1581,
+        47.0027
+       ],
+       [
+        7.466,
+        48.0168
+       ],
+       [
+        6.9687,
+        48.3225
+       ],
+       [
+        6.6242,
+        48.9537
+       ],
+       [
+        6.8766,
+        50.2875
+       ],
+       [
+        7.2449,
+        50.839
+       ],
+       [
+        12.214,
+        53.4431
+       ],
+       [
+        13.657,
+        53.6793
+       ],
+       [
+        14.9445,
+        53.229
+       ],
+       [
+        20.4972,
+        48.1364
+       ],
+       [
+        20.7701,
+        47.4898
+       ]
+      ]
+     ],
+     "intensity": 0.6
+    },
+    "rising": {
+     "active": false
+    },
+    "crushed": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.6121
+       ],
+       [
+        12.9109,
+        37.7587
+       ],
+       [
+        12.7212,
+        38.114
+       ],
+       [
+        12.9065,
+        38.4709
+       ],
+       [
+        13.3613,
+        38.6193
+       ],
+       [
+        13.8161,
+        38.4709
+       ],
+       [
+        14.0014,
+        38.114
+       ],
+       [
+        13.8117,
+        37.7587
+       ]
+      ],
+      [
+       [
+        9.19,
+        44.9606
+       ],
+       [
+        8.6854,
+        45.107
+       ],
+       [
+        8.472,
+        45.462
+       ],
+       [
+        8.679,
+        45.8192
+       ],
+       [
+        9.19,
+        45.9678
+       ],
+       [
+        9.701,
+        45.8192
+       ],
+       [
+        9.908,
+        45.462
+       ],
+       [
+        9.6946,
+        45.107
+       ]
+      ],
+      [
+       [
+        2.3522,
+        48.353
+       ],
+       [
+        1.8148,
+        48.4992
+       ],
+       [
+        1.5868,
+        48.8541
+       ],
+       [
+        1.8071,
+        49.2114
+       ],
+       [
+        2.3522,
+        49.3602
+       ],
+       [
+        2.8973,
+        49.2114
+       ],
+       [
+        3.1176,
+        48.8541
+       ],
+       [
+        2.8896,
+        48.4992
+       ]
+      ],
+      [
+       [
+        17.1528,
+        47.8547
+       ],
+       [
+        16.7277,
+        47.6251
+       ],
+       [
+        16.186,
+        47.5916
+       ],
+       [
+        8.1277,
+        48.4045
+       ],
+       [
+        7.5598,
+        48.7102
+       ],
+       [
+        7.4484,
+        49.0703
+       ],
+       [
+        7.6638,
+        49.4098
+       ],
+       [
+        12.6528,
+        52.9544
+       ],
+       [
+        13.1744,
+        53.1339
+       ],
+       [
+        13.5789,
+        53.1407
+       ],
+       [
+        14.1166,
+        52.979
+       ],
+       [
+        14.3491,
+        52.7808
+       ],
+       [
+        17.3182,
+        48.2043
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    }
+   }
+  },
+  {
+   "id": "rome-venice",
+   "title": "Rome and Venice fall",
+   "time": "July–August 1849",
+   "narrative": "By the summer only Rome, Venice and Hungary still stood. French troops intervened against the Roman Republic, which was defeated in July. Venice, isolated for more than a year, was besieged and surrendered in August; the Republic of San Marco is recorded as ending in July or August, depending on whether one counts the capitulation or the final entry of the Austrians, on 28 August.",
+   "positions": {
+    "french": {
+     "at": [
+      12.4964,
+      41.9028
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "french",
+     "type": "sail",
+     "path": [
+      [
+       5.93,
+       43.12
+      ],
+      [
+       8.5,
+       42.3
+      ],
+      [
+       11.79,
+       42.09
+      ],
+      [
+       12.4964,
+       41.9028
+      ]
+     ],
+     "label": "Toulon to Rome",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1849,
+    "month": 7,
+    "day": 1,
+    "end": {
+     "year": 1849,
+     "month": 8,
+     "day": 28
+    }
+   },
+   "camera": {
+    "center": [
+     12.3,
+     43.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Roman Republic (1849)",
+     "wikidata": "Q1072140",
+     "role": "falls to France",
+     "show": true
+    },
+    {
+     "name": "Republic of San Marco",
+     "wikidata": "Q2037576",
+     "role": "surrendered",
+     "show": true
+    }
+   ],
+   "features": {
+    "o-rome": {
+     "state": "destroyed"
+    },
+    "o-venice": {
+     "state": "destroyed"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ],
+       [
+        14.1944,
+        37.4514
+       ]
+      ],
+      [
+       [
+        13.1007,
+        40.8252
+       ],
+       [
+        12.1923,
+        40.7563
+       ],
+       [
+        11.3853,
+        41.0821
+       ],
+       [
+        7.6766,
+        44.9844
+       ],
+       [
+        7.5441,
+        45.6612
+       ],
+       [
+        7.9788,
+        46.2739
+       ],
+       [
+        9.1774,
+        46.6331
+       ],
+       [
+        12.7055,
+        46.5776
+       ],
+       [
+        13.5288,
+        46.2587
+       ],
+       [
+        14.0006,
+        45.4649
+       ],
+       [
+        14.0667,
+        41.9294
+       ],
+       [
+        13.8069,
+        41.2658
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ],
+      [
+       [
+        20.4713,
+        46.8495
+       ],
+       [
+        19.7145,
+        46.4236
+       ],
+       [
+        18.7462,
+        46.3472
+       ],
+       [
+        11.1581,
+        47.0027
+       ],
+       [
+        7.466,
+        48.0168
+       ],
+       [
+        6.9687,
+        48.3225
+       ],
+       [
+        6.6242,
+        48.9537
+       ],
+       [
+        6.8766,
+        50.2875
+       ],
+       [
+        7.2449,
+        50.839
+       ],
+       [
+        12.214,
+        53.4431
+       ],
+       [
+        13.657,
+        53.6793
+       ],
+       [
+        14.9445,
+        53.229
+       ],
+       [
+        20.4972,
+        48.1364
+       ],
+       [
+        20.7701,
+        47.4898
+       ]
+      ]
+     ],
+     "intensity": 0.45
+    },
+    "rising": {
+     "active": false
+    },
+    "crushed": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.6121
+       ],
+       [
+        12.9109,
+        37.7587
+       ],
+       [
+        12.7212,
+        38.114
+       ],
+       [
+        12.9065,
+        38.4709
+       ],
+       [
+        13.3613,
+        38.6193
+       ],
+       [
+        13.8161,
+        38.4709
+       ],
+       [
+        14.0014,
+        38.114
+       ],
+       [
+        13.8117,
+        37.7587
+       ]
+      ],
+      [
+       [
+        12.8243,
+        41.323
+       ],
+       [
+        12.3313,
+        41.2856
+       ],
+       [
+        11.8945,
+        41.4623
+       ],
+       [
+        8.3719,
+        45.2083
+       ],
+       [
+        8.3051,
+        45.5732
+       ],
+       [
+        8.5422,
+        45.9018
+       ],
+       [
+        9.1833,
+        46.0936
+       ],
+       [
+        12.3633,
+        46.0664
+       ],
+       [
+        12.9733,
+        45.8811
+       ],
+       [
+        13.2315,
+        45.4551
+       ],
+       [
+        13.3418,
+        41.9199
+       ],
+       [
+        13.2053,
+        41.5617
+       ]
+      ],
+      [
+       [
+        2.3522,
+        48.353
+       ],
+       [
+        1.8148,
+        48.4992
+       ],
+       [
+        1.5868,
+        48.8541
+       ],
+       [
+        1.8071,
+        49.2114
+       ],
+       [
+        2.3522,
+        49.3602
+       ],
+       [
+        2.8973,
+        49.2114
+       ],
+       [
+        3.1176,
+        48.8541
+       ],
+       [
+        2.8896,
+        48.4992
+       ]
+      ],
+      [
+       [
+        17.1528,
+        47.8547
+       ],
+       [
+        16.7277,
+        47.6251
+       ],
+       [
+        16.186,
+        47.5916
+       ],
+       [
+        8.1277,
+        48.4045
+       ],
+       [
+        7.5598,
+        48.7102
+       ],
+       [
+        7.4484,
+        49.0703
+       ],
+       [
+        7.6638,
+        49.4098
+       ],
+       [
+        12.6528,
+        52.9544
+       ],
+       [
+        13.1744,
+        53.1339
+       ],
+       [
+        13.5789,
+        53.1407
+       ],
+       [
+        14.1166,
+        52.979
+       ],
+       [
+        14.3491,
+        52.7808
+       ],
+       [
+        17.3182,
+        48.2043
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    }
+   }
+  },
+  {
+   "id": "vilagos",
+   "title": "Russia enters; Világos",
+   "time": "June–October 1849",
+   "narrative": "The Habsburgs asked Russia for help against anarchy, and Tsar Nicholas I sent his troops into Hungary, about 200,000 by one count, together with 175,000 Austrians against some 170,000 Hungarians who were short of equipment and tired. Numerous defeats followed from late June to August. On 13 August General Görgei surrendered the Hungarian army to a Russian general at Világos, and Haynau then took over to crush the country by martial law. The fortress of Komárom held out until 2–5 October.",
+   "positions": {
+    "french": {
+     "state": "hidden"
+    },
+    "russians": {
+     "at": [
+      21.95,
+      46.4
+     ]
+    },
+    "hungarians": {
+     "at": [
+      21.45,
+      46.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "russians",
+     "type": "march",
+     "path": [
+      [
+       21.7,
+       49.4
+      ],
+      [
+       20.6,
+       48.4
+      ],
+      [
+       20.0,
+       47.6
+      ],
+      [
+       21.95,
+       46.4
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "hungarians",
+     "type": "retreat",
+     "path": [
+      [
+       20.1,
+       47.3
+      ],
+      [
+       20.8,
+       46.9
+      ],
+      [
+       21.45,
+       46.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1849,
+    "month": 7,
+    "day": 1,
+    "end": {
+     "year": 1849,
+     "month": 10,
+     "day": 5
+    }
+   },
+   "camera": {
+    "center": [
+     20.0,
+     47.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Surrender at Világos",
+     "wikidata": "Q1414361",
+     "role": "13 August 1849"
+    },
+    {
+     "name": "Artúr Görgei",
+     "wikidata": "Q716001",
+     "role": "surrendered the army"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "intervened",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "defeated",
+     "show": true
+    }
+   ],
+   "features": {
+    "o-budapest": {
+     "state": "destroyed"
+    },
+    "o-komarom": {
+     "state": "destroyed"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.1804
+       ],
+       [
+        12.5282,
+        37.4514
+       ],
+       [
+        12.1726,
+        38.1097
+       ],
+       [
+        12.513,
+        38.774
+       ],
+       [
+        13.3613,
+        39.051
+       ],
+       [
+        14.2096,
+        38.774
+       ],
+       [
+        14.55,
+        38.1097
+       ],
+       [
+        14.1944,
+        37.4514
+       ]
+      ],
+      [
+       [
+        13.1007,
+        40.8252
+       ],
+       [
+        12.1923,
+        40.7563
+       ],
+       [
+        11.3853,
+        41.0821
+       ],
+       [
+        7.6766,
+        44.9844
+       ],
+       [
+        7.5441,
+        45.6612
+       ],
+       [
+        7.9788,
+        46.2739
+       ],
+       [
+        9.1774,
+        46.6331
+       ],
+       [
+        12.7055,
+        46.5776
+       ],
+       [
+        13.5288,
+        46.2587
+       ],
+       [
+        14.0006,
+        45.4649
+       ],
+       [
+        14.0667,
+        41.9294
+       ],
+       [
+        13.8069,
+        41.2658
+       ]
+      ],
+      [
+       [
+        2.3522,
+        47.9213
+       ],
+       [
+        1.3601,
+        48.191
+       ],
+       [
+        0.9308,
+        48.8479
+       ],
+       [
+        1.3336,
+        49.5135
+       ],
+       [
+        2.3522,
+        49.7919
+       ],
+       [
+        3.3708,
+        49.5135
+       ],
+       [
+        3.7736,
+        48.8479
+       ],
+       [
+        3.3443,
+        48.191
+       ]
+      ],
+      [
+       [
+        20.4713,
+        46.8495
+       ],
+       [
+        19.7145,
+        46.4236
+       ],
+       [
+        18.7462,
+        46.3472
+       ],
+       [
+        11.1581,
+        47.0027
+       ],
+       [
+        7.466,
+        48.0168
+       ],
+       [
+        6.9687,
+        48.3225
+       ],
+       [
+        6.6242,
+        48.9537
+       ],
+       [
+        6.8766,
+        50.2875
+       ],
+       [
+        7.2449,
+        50.839
+       ],
+       [
+        12.214,
+        53.4431
+       ],
+       [
+        13.657,
+        53.6793
+       ],
+       [
+        14.9445,
+        53.229
+       ],
+       [
+        20.4972,
+        48.1364
+       ],
+       [
+        20.7701,
+        47.4898
+       ]
+      ]
+     ],
+     "intensity": 0.3
+    },
+    "rising": {
+     "active": false
+    },
+    "crushed": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.3613,
+        37.6121
+       ],
+       [
+        12.9109,
+        37.7587
+       ],
+       [
+        12.7212,
+        38.114
+       ],
+       [
+        12.9065,
+        38.4709
+       ],
+       [
+        13.3613,
+        38.6193
+       ],
+       [
+        13.8161,
+        38.4709
+       ],
+       [
+        14.0014,
+        38.114
+       ],
+       [
+        13.8117,
+        37.7587
+       ]
+      ],
+      [
+       [
+        12.8243,
+        41.323
+       ],
+       [
+        12.3313,
+        41.2856
+       ],
+       [
+        11.8945,
+        41.4623
+       ],
+       [
+        8.3719,
+        45.2083
+       ],
+       [
+        8.3051,
+        45.5732
+       ],
+       [
+        8.5422,
+        45.9018
+       ],
+       [
+        9.1833,
+        46.0936
+       ],
+       [
+        12.3633,
+        46.0664
+       ],
+       [
+        12.9733,
+        45.8811
+       ],
+       [
+        13.2315,
+        45.4551
+       ],
+       [
+        13.3418,
+        41.9199
+       ],
+       [
+        13.2053,
+        41.5617
+       ]
+      ],
+      [
+       [
+        2.3522,
+        48.353
+       ],
+       [
+        1.8148,
+        48.4992
+       ],
+       [
+        1.5868,
+        48.8541
+       ],
+       [
+        1.8071,
+        49.2114
+       ],
+       [
+        2.3522,
+        49.3602
+       ],
+       [
+        2.8973,
+        49.2114
+       ],
+       [
+        3.1176,
+        48.8541
+       ],
+       [
+        2.8896,
+        48.4992
+       ]
+      ],
+      [
+       [
+        19.7873,
+        47.1241
+       ],
+       [
+        19.3393,
+        46.9022
+       ],
+       [
+        18.7867,
+        46.8927
+       ],
+       [
+        8.2716,
+        48.384
+       ],
+       [
+        7.6489,
+        48.6208
+       ],
+       [
+        7.4494,
+        49.0777
+       ],
+       [
+        7.664,
+        49.4099
+       ],
+       [
+        12.6524,
+        52.9542
+       ],
+       [
+        13.162,
+        53.1322
+       ],
+       [
+        13.5584,
+        53.1426
+       ],
+       [
+        14.2273,
+        52.9044
+       ],
+       [
+        19.8204,
+        47.8442
+       ],
+       [
+        19.9713,
+        47.4805
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,5674 @@
+{
+ "schema": 3,
+ "slug": "hundred-years-war",
+ "chronicle": {
+  "slug": "hundred-years-war-hussites-and-late-medieval-europe-c-1350-1456-ce"
+ },
+ "kind": "war",
+ "entity": {
+  "name": "Hundred Years' War",
+  "wikidata": "Q12551"
+ },
+ "title": "The Hundred Years' War, 1337–1453",
+ "date_label": "1337-1453",
+ "year": 1337,
+ "period": {
+  "start": {
+   "year": 1337
+  },
+  "end": {
+   "year": 1453
+  }
+ },
+ "camera": {
+  "center": [
+   1.0,
+   47.5
+  ],
+  "zoom": 4.6
+ },
+ "intro": "The Hundred Years' War was a series of wars between the English Plantagenet kings and the French Valois kings, fought mostly on French soil from 1337 to 1453, with long truces between the campaigns. It began as a quarrel over Gascony and over Edward III's claim to the French crown. In its Edwardian phase the English longbow won at Crécy and Poitiers, and the Treaty of Brétigny gave England a large Aquitaine. Under Charles V and Du Guesclin the French avoided pitched battle and won most of it back. After a long lull, Henry V revived the war, won at Agincourt, conquered Normandy and was named heir to France at Troyes. Joan of Arc, the coronation at Reims, Burgundy's change of sides and the new French artillery then undid it all, ending at Formigny and Castillon. This map follows the war in eighteen steps, with English-held France shaded as it grew and shrank. The routes and shaded areas are reconstructions.",
+ "outcome": "France won. England lost every continental possession except Calais, which it held until 1558, and the Valois kings emerged with a stronger state, a standing army and the best artillery in Europe.",
+ "uncertainty": "Every route is a reconstruction: the chroniclers name only a few towns, so the lines for Edward's 1346 march, the two Black Prince raids, the 1359 invasion, Gaunt's 1373 march across France, Henry's 1415 march and Joan's road to Reims run through the places the sources mention and are schematic between them. The shaded English-held area is a set of hulls drawn around towns, not a border; the extent of the Brétigny gains, of the 1372 remnant and of the Lancastrian conquest of 1420 had ragged and changing edges, and many towns inside them held for the other side. The sources disagree on some figures and dates: the siege of Orléans is dated 12 October 1428 - 8 May 1429 in its article and 21 October 1428 - 17 May 1429 on Wikidata (the map follows the article), Sluys is dated 24 June 1340 in the database while the war article has the fleet sailing on 22 June, and Baugé is 21 or 22 March 1421. The site of La Rochelle is the sea off the port. Troop numbers are estimates.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "English-held France (schematic)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "English march or voyage (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "French march (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hundred Years' War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hundred_Years%27_War",
+   "kind": "web"
+  },
+  {
+   "title": "Black Prince's chevauchee of 1356 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_Prince%27s_chevauch%C3%A9e_of_1356",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Agincourt - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Orleans (1428-1429) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans_(1428%E2%80%931429)",
+   "kind": "web"
+  },
+  {
+   "title": "Bertrand du Guesclin - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bertrand_du_Guesclin",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "england",
+   "name": "England and its allies",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of England",
+    "wikidata": "Q179876"
+   },
+   "commanders": [
+    {
+     "name": "Edward III of England",
+     "wikidata": "Q129247",
+     "role": "king 1327-1377"
+    },
+    {
+     "name": "Edward the Black Prince",
+     "wikidata": "Q184854",
+     "role": "Anglo-Gascon commander"
+    },
+    {
+     "name": "Henry V of England",
+     "wikidata": "Q131581",
+     "role": "king 1413-1422"
+    },
+    {
+     "name": "John of Lancaster, Duke of Bedford",
+     "wikidata": "Q348441",
+     "role": "regent of English France"
+    },
+    {
+     "name": "John Talbot, 1st Earl of Shrewsbury",
+     "wikidata": "Q561173",
+     "role": "killed at Castillon"
+    }
+   ]
+  },
+  {
+   "id": "france",
+   "name": "France and its allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Kingdom of France",
+    "wikidata": "Q70972"
+   },
+   "commanders": [
+    {
+     "name": "Philip VI of France",
+     "wikidata": "Q170586",
+     "role": "king 1328-1350"
+    },
+    {
+     "name": "John II of France",
+     "wikidata": "Q169992",
+     "role": "captured at Poitiers"
+    },
+    {
+     "name": "Charles V of France",
+     "wikidata": "Q167782",
+     "role": "king 1364-1380"
+    },
+    {
+     "name": "Bertrand du Guesclin",
+     "wikidata": "Q314905",
+     "role": "Constable of France"
+    },
+    {
+     "name": "Joan of Arc",
+     "wikidata": "Q7226",
+     "role": "relieved Orléans"
+    },
+    {
+     "name": "Charles VII of France",
+     "wikidata": "Q133372",
+     "role": "king 1422-1461"
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "english-fleet",
+   "side": "england",
+   "kind": "fleet",
+   "label": "English fleet, 1340"
+  },
+  {
+   "id": "edward",
+   "side": "england",
+   "kind": "army",
+   "label": "Edward III's army"
+  },
+  {
+   "id": "black-prince",
+   "side": "england",
+   "kind": "army",
+   "label": "The Black Prince's army"
+  },
+  {
+   "id": "gaunt",
+   "side": "england",
+   "kind": "army",
+   "label": "John of Gaunt's army"
+  },
+  {
+   "id": "henry-v",
+   "side": "england",
+   "kind": "army",
+   "label": "Henry V's army"
+  },
+  {
+   "id": "bedford",
+   "side": "england",
+   "kind": "army",
+   "label": "Bedford's army"
+  },
+  {
+   "id": "english-besiegers",
+   "side": "england",
+   "kind": "army",
+   "label": "English siege army at Orléans"
+  },
+  {
+   "id": "english-loire",
+   "side": "england",
+   "kind": "army",
+   "label": "English army on the Loire"
+  },
+  {
+   "id": "english-relief",
+   "side": "england",
+   "kind": "army",
+   "label": "English relief army"
+  },
+  {
+   "id": "talbot",
+   "side": "england",
+   "kind": "army",
+   "label": "Talbot's army"
+  },
+  {
+   "id": "philip-vi",
+   "side": "france",
+   "kind": "army",
+   "label": "Philip VI's army"
+  },
+  {
+   "id": "john-ii",
+   "side": "france",
+   "kind": "army",
+   "label": "John II's army"
+  },
+  {
+   "id": "du-guesclin",
+   "side": "france",
+   "kind": "army",
+   "label": "Du Guesclin's army"
+  },
+  {
+   "id": "french-shadow",
+   "side": "france",
+   "kind": "army",
+   "label": "French shadowing forces"
+  },
+  {
+   "id": "french-1415",
+   "side": "france",
+   "kind": "army",
+   "label": "French army at Agincourt"
+  },
+  {
+   "id": "joan",
+   "side": "france",
+   "kind": "army",
+   "label": "Joan of Arc and the royal army"
+  },
+  {
+   "id": "french-clermont",
+   "side": "france",
+   "kind": "army",
+   "label": "Clermont's army"
+  },
+  {
+   "id": "french-1451",
+   "side": "france",
+   "kind": "army",
+   "label": "Charles VII's army in Gascony"
+  },
+  {
+   "id": "french-camp",
+   "side": "france",
+   "kind": "camp",
+   "label": "French camp at Castillon"
+  }
+ ],
+ "features": [
+  {
+   "id": "bordeaux",
+   "kind": "city",
+   "label": "Bordeaux",
+   "at": [
+    -0.58004,
+    44.84123
+   ],
+   "side": "england",
+   "active": false
+  },
+  {
+   "id": "calais",
+   "kind": "city",
+   "label": "Calais",
+   "at": [
+    1.85384,
+    50.95248
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.32004,
+    48.85889
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "rouen",
+   "kind": "city",
+   "label": "Rouen",
+   "at": [
+    1.09397,
+    49.44046
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "reims",
+   "kind": "city",
+   "label": "Reims",
+   "at": [
+    4.03193,
+    49.25779
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "troyes",
+   "kind": "city",
+   "label": "Troyes",
+   "at": [
+    4.07463,
+    48.29716
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "harfleur",
+   "kind": "city",
+   "label": "Harfleur",
+   "at": [
+    0.14,
+    49.494
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "compiegne",
+   "kind": "city",
+   "label": "Compiègne",
+   "at": [
+    2.82222,
+    49.41417
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "vannes",
+   "kind": "city",
+   "label": "Vannes",
+   "at": [
+    -2.75991,
+    47.65868
+   ],
+   "side": "france",
+   "active": false
+  },
+  {
+   "id": "sluys",
+   "kind": "site",
+   "label": "Sluys, 1340",
+   "at": [
+    3.375,
+    51.35
+   ],
+   "entity": {
+    "name": "Battle of Sluys",
+    "wikidata": "Q871366"
+   },
+   "active": false
+  },
+  {
+   "id": "crecy",
+   "kind": "site",
+   "label": "Crécy, 1346",
+   "at": [
+    1.88778,
+    50.25639
+   ],
+   "entity": {
+    "name": "Battle of Crécy",
+    "wikidata": "Q27759"
+   },
+   "active": false
+  },
+  {
+   "id": "poitiers",
+   "kind": "site",
+   "label": "Poitiers, 1356",
+   "at": [
+    0.40333,
+    46.52222
+   ],
+   "entity": {
+    "name": "Battle of Poitiers",
+    "wikidata": "Q201692"
+   },
+   "active": false
+  },
+  {
+   "id": "bretigny",
+   "kind": "site",
+   "label": "Brétigny, 1360",
+   "at": [
+    1.57116,
+    48.42086
+   ],
+   "entity": {
+    "name": "Treaty of Brétigny",
+    "wikidata": "Q1334924"
+   },
+   "active": false
+  },
+  {
+   "id": "cocherel",
+   "kind": "site",
+   "label": "Cocherel, 1364",
+   "at": [
+    1.342,
+    49.059
+   ],
+   "entity": {
+    "name": "Battle of Cocherel",
+    "wikidata": "Q2602904"
+   },
+   "active": false
+  },
+  {
+   "id": "auray",
+   "kind": "site",
+   "label": "Auray, 1364",
+   "at": [
+    -2.98139,
+    47.6686
+   ],
+   "entity": {
+    "name": "Battle of Auray",
+    "wikidata": "Q1062615"
+   },
+   "active": false
+  },
+  {
+   "id": "najera",
+   "kind": "site",
+   "label": "Nájera, 1367",
+   "at": [
+    -2.7,
+    42.4275
+   ],
+   "entity": {
+    "name": "Battle of Nájera",
+    "wikidata": "Q1631158"
+   },
+   "active": false
+  },
+  {
+   "id": "pontvallain",
+   "kind": "site",
+   "label": "Pontvallain, 1370",
+   "at": [
+    0.20694,
+    47.76889
+   ],
+   "entity": {
+    "name": "Battle of Pontvallain",
+    "wikidata": "Q2889660"
+   },
+   "active": false
+  },
+  {
+   "id": "la-rochelle",
+   "kind": "site",
+   "label": "La Rochelle, 1372",
+   "at": [
+    -1.15,
+    46.1667
+   ],
+   "entity": {
+    "name": "Battle of La Rochelle",
+    "wikidata": "Q518005"
+   },
+   "active": false
+  },
+  {
+   "id": "agincourt",
+   "kind": "site",
+   "label": "Agincourt, 1415",
+   "at": [
+    2.14139,
+    50.46333
+   ],
+   "entity": {
+    "name": "Battle of Agincourt",
+    "wikidata": "Q188495"
+   },
+   "active": false
+  },
+  {
+   "id": "bauge",
+   "kind": "site",
+   "label": "Baugé, 1421",
+   "at": [
+    -0.105,
+    47.541
+   ],
+   "entity": {
+    "name": "Battle of Baugé",
+    "wikidata": "Q1785755"
+   },
+   "active": false
+  },
+  {
+   "id": "verneuil",
+   "kind": "site",
+   "label": "Verneuil, 1424",
+   "at": [
+    0.94,
+    48.755
+   ],
+   "entity": {
+    "name": "Battle of Verneuil",
+    "wikidata": "Q425617"
+   },
+   "active": false
+  },
+  {
+   "id": "orleans",
+   "kind": "site",
+   "label": "Orléans, 1428-29",
+   "at": [
+    1.90889,
+    47.9025
+   ],
+   "entity": {
+    "name": "Siege of Orléans",
+    "wikidata": "Q392213"
+   },
+   "active": false
+  },
+  {
+   "id": "patay",
+   "kind": "site",
+   "label": "Patay, 1429",
+   "at": [
+    1.69583,
+    48.0483
+   ],
+   "entity": {
+    "name": "Battle of Patay",
+    "wikidata": "Q648535"
+   },
+   "active": false
+  },
+  {
+   "id": "formigny",
+   "kind": "site",
+   "label": "Formigny, 1450",
+   "at": [
+    -0.89778,
+    49.33722
+   ],
+   "entity": {
+    "name": "Battle of Formigny",
+    "wikidata": "Q1140646"
+   },
+   "active": false
+  },
+  {
+   "id": "castillon",
+   "kind": "site",
+   "label": "Castillon, 1453",
+   "at": [
+    -0.01889,
+    44.85167
+   ],
+   "entity": {
+    "name": "Battle of Castillon",
+    "wikidata": "Q932613"
+   },
+   "active": false
+  },
+  {
+   "id": "english-france",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "English-held France",
+   "side": "england",
+   "area": [
+    [
+     0.8837,
+     44.1493
+    ],
+    [
+     -0.233,
+     43.1243
+    ],
+    [
+     -0.3837,
+     43.0982
+    ],
+    [
+     -1.5372,
+     43.3021
+    ],
+    [
+     -1.7063,
+     43.3914
+    ],
+    [
+     -1.7387,
+     43.5416
+    ],
+    [
+     -0.7717,
+     44.9852
+    ],
+    [
+     -0.5864,
+     45.039
+    ],
+    [
+     0.542,
+     45.0475
+    ],
+    [
+     0.6906,
+     44.9894
+    ],
+    [
+     0.7502,
+     44.9206
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sluys-fleet",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "English fleet to the Zwin, 1340",
+   "side": "england",
+   "line": [
+    [
+     1.45,
+     51.85
+    ],
+    [
+     2.4,
+     51.75
+    ],
+    [
+     3.0,
+     51.5
+    ],
+    [
+     3.375,
+     51.35
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "edward-1346",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Edward III's march, 1346",
+   "side": "england",
+   "line": [
+    [
+     -1.2662,
+     49.5877
+    ],
+    [
+     -0.9,
+     49.4
+    ],
+    [
+     -0.6312,
+     49.291
+    ],
+    [
+     -0.3636,
+     49.1813
+    ],
+    [
+     -0.0818,
+     49.191
+    ],
+    [
+     0.2,
+     49.2
+    ],
+    [
+     0.4997,
+     49.2504
+    ],
+    [
+     0.8,
+     49.3
+    ],
+    [
+     1.15,
+     49.3
+    ],
+    [
+     1.6,
+     49.1
+    ],
+    [
+     2.0426,
+     48.9274
+    ],
+    [
+     1.9966,
+     49.2387
+    ],
+    [
+     1.95,
+     49.55
+    ],
+    [
+     1.8504,
+     49.75
+    ],
+    [
+     1.75,
+     49.95
+    ],
+    [
+     1.6833,
+     50.1667
+    ],
+    [
+     1.8878,
+     50.2564
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "bp-1355",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Black Prince's raid, 1355",
+   "side": "england",
+   "line": [
+    [
+     -0.58,
+     44.8412
+    ],
+    [
+     -0.1779,
+     44.6294
+    ],
+    [
+     0.2213,
+     44.4162
+    ],
+    [
+     0.6176,
+     44.2016
+    ],
+    [
+     0.895,
+     44.0032
+    ],
+    [
+     1.1705,
+     43.8042
+    ],
+    [
+     1.4442,
+     43.6045
+    ],
+    [
+     1.7878,
+     43.3639
+    ],
+    [
+     1.9534,
+     43.3192
+    ],
+    [
+     2.3491,
+     43.213
+    ],
+    [
+     2.6767,
+     43.1989
+    ],
+    [
+     3.0042,
+     43.1838
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "bp-1356",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Black Prince's raid, 1356",
+   "side": "england",
+   "line": [
+    [
+     0.4875,
+     44.8535
+    ],
+    [
+     0.6015,
+     45.0188
+    ],
+    [
+     0.716,
+     45.184
+    ],
+    [
+     0.8974,
+     45.4014
+    ],
+    [
+     1.0803,
+     45.6186
+    ],
+    [
+     1.2645,
+     45.8354
+    ],
+    [
+     1.4746,
+     46.0573
+    ],
+    [
+     1.6864,
+     46.2789
+    ],
+    [
+     1.9,
+     46.5
+    ],
+    [
+     2.1482,
+     46.7909
+    ],
+    [
+     2.3991,
+     47.0812
+    ],
+    [
+     2.0691,
+     47.2218
+    ],
+    [
+     1.6838,
+     47.1115
+    ],
+    [
+     1.3,
+     47.0
+    ],
+    [
+     0.9,
+     46.8
+    ],
+    [
+     0.651,
+     46.6614
+    ],
+    [
+     0.4033,
+     46.5222
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "edward-1359",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Edward III's last invasion, 1359-60",
+   "side": "england",
+   "line": [
+    [
+     1.8538,
+     50.9525
+    ],
+    [
+     2.1645,
+     50.7328
+    ],
+    [
+     2.4723,
+     50.5123
+    ],
+    [
+     2.7772,
+     50.291
+    ],
+    [
+     2.9897,
+     50.0457
+    ],
+    [
+     3.2,
+     49.8
+    ],
+    [
+     3.4794,
+     49.6199
+    ],
+    [
+     3.7567,
+     49.4392
+    ],
+    [
+     4.0319,
+     49.2578
+    ],
+    [
+     3.6149,
+     49.1296
+    ],
+    [
+     3.2,
+     49.0
+    ],
+    [
+     2.7594,
+     48.9303
+    ],
+    [
+     2.32,
+     48.8589
+    ],
+    [
+     1.9024,
+     48.6521
+    ],
+    [
+     1.4881,
+     48.4439
+    ],
+    [
+     1.5712,
+     48.4209
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "castile-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Black Prince into Castile, 1367",
+   "side": "england",
+   "line": [
+    [
+     -0.58,
+     44.8412
+    ],
+    [
+     -0.7621,
+     44.5724
+    ],
+    [
+     -0.9424,
+     44.3034
+    ],
+    [
+     -1.1211,
+     44.034
+    ],
+    [
+     -1.2982,
+     43.7644
+    ],
+    [
+     -1.4737,
+     43.4945
+    ],
+    [
+     -1.7,
+     43.25
+    ],
+    [
+     -1.9507,
+     43.0753
+    ],
+    [
+     -2.2,
+     42.9
+    ],
+    [
+     -2.451,
+     42.664
+    ],
+    [
+     -2.7,
+     42.4275
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "gaunt-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "John of Gaunt's chevauchée, 1373",
+   "side": "england",
+   "line": [
+    [
+     1.8538,
+     50.9525
+    ],
+    [
+     1.9709,
+     50.6018
+    ],
+    [
+     2.0863,
+     50.2509
+    ],
+    [
+     2.2,
+     49.9
+    ],
+    [
+     2.4699,
+     49.6006
+    ],
+    [
+     2.7366,
+     49.3006
+    ],
+    [
+     3.0,
+     49.0
+    ],
+    [
+     3.1013,
+     48.6668
+    ],
+    [
+     3.2013,
+     48.3334
+    ],
+    [
+     3.3,
+     48.0
+    ],
+    [
+     3.3338,
+     47.6667
+    ],
+    [
+     3.3671,
+     47.3333
+    ],
+    [
+     3.4,
+     47.0
+    ],
+    [
+     3.3665,
+     46.783
+    ],
+    [
+     3.3332,
+     46.566
+    ],
+    [
+     3.1656,
+     46.2331
+    ],
+    [
+     3.0,
+     45.9
+    ],
+    [
+     2.6651,
+     45.7676
+    ],
+    [
+     2.3317,
+     45.6343
+    ],
+    [
+     2.0,
+     45.5
+    ],
+    [
+     1.7498,
+     45.4503
+    ],
+    [
+     1.5,
+     45.4
+    ],
+    [
+     1.1073,
+     45.2927
+    ],
+    [
+     0.716,
+     45.184
+    ],
+    [
+     0.2823,
+     45.0714
+    ],
+    [
+     -0.1497,
+     44.9571
+    ],
+    [
+     -0.58,
+     44.8412
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "henry-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Henry V's march, 1415",
+   "side": "england",
+   "line": [
+    [
+     0.14,
+     49.494
+    ],
+    [
+     0.3694,
+     49.6222
+    ],
+    [
+     0.6,
+     49.75
+    ],
+    [
+     1.0075,
+     49.9003
+    ],
+    [
+     1.4176,
+     50.0492
+    ],
+    [
+     1.8,
+     49.85
+    ],
+    [
+     2.1002,
+     49.8254
+    ],
+    [
+     2.4,
+     49.8
+    ],
+    [
+     2.682,
+     49.7983
+    ],
+    [
+     2.9639,
+     49.7959
+    ],
+    [
+     2.8823,
+     49.973
+    ],
+    [
+     2.8,
+     50.15
+    ],
+    [
+     2.5505,
+     50.2503
+    ],
+    [
+     2.3,
+     50.35
+    ],
+    [
+     2.1414,
+     50.4633
+    ],
+    [
+     1.95,
+     50.75
+    ],
+    [
+     1.8538,
+     50.9525
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "joan-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Patay and the coronation march, 1429",
+   "side": "france",
+   "line": [
+    [
+     1.9089,
+     47.9025
+    ],
+    [
+     1.6958,
+     48.0483
+    ],
+    [
+     1.9985,
+     47.9495
+    ],
+    [
+     2.3,
+     47.85
+    ],
+    [
+     2.7238,
+     47.8336
+    ],
+    [
+     3.1474,
+     47.8156
+    ],
+    [
+     3.5706,
+     47.7961
+    ],
+    [
+     3.8214,
+     48.0469
+    ],
+    [
+     4.0746,
+     48.2972
+    ],
+    [
+     4.0606,
+     48.6174
+    ],
+    [
+     4.0463,
+     48.9376
+    ],
+    [
+     4.0319,
+     49.2578
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "castillon-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Talbot to Castillon, 1453",
+   "side": "england",
+   "line": [
+    [
+     -0.58,
+     44.8412
+    ],
+    [
+     -0.3,
+     44.85
+    ],
+    [
+     -0.0189,
+     44.8517
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "homage-ends",
+   "title": "Gascony confiscated, a crown claimed",
+   "time": "May 1337 - early 1340",
+   "narrative": "The war grew out of a feudal quarrel. Edward III of England held Gascony, the last scrap of the old Aquitaine, as a vassal of the French crown, and in May 1337 Philip VI's council declared the duchy forfeit because Edward had sheltered Philip's enemy Robert d'Artois. Edward answered by challenging Philip's right to the throne itself, which he claimed through his mother Isabella, daughter of Philip IV. In January 1340 the great Flemish towns of Ghent, Ypres and Bruges proclaimed him king of France, and he took the title and the arms. Flanders mattered because its weavers depended on English wool, and the English wool tax paid for much of the war.",
+   "notes": [
+    {
+     "at": [
+      -2.102026,
+      45.245924
+     ],
+     "text": "Gascony taken into the French king's hands, May 1337",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1337,
+    "month": 5,
+    "end": {
+     "year": 1340,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     1.0,
+     47.6
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "claims the French crown, 1340",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "confiscates Gascony, 1337",
+     "show": true
+    },
+    {
+     "name": "Edward III of England",
+     "wikidata": "Q129247",
+     "role": "claimant through his mother"
+    },
+    {
+     "name": "Philip VI of France",
+     "wikidata": "Q170586",
+     "role": "first Valois king"
+    },
+    {
+     "name": "House of Valois",
+     "wikidata": "Q182135",
+     "role": "the French dynasty"
+    },
+    {
+     "name": "House of Plantagenet",
+     "wikidata": "Q106151",
+     "role": "the English dynasty"
+    }
+   ],
+   "features": {
+    "english-france": {
+     "active": true,
+     "area": [
+      [
+       0.8837,
+       44.1493
+      ],
+      [
+       -0.233,
+       43.1243
+      ],
+      [
+       -0.3837,
+       43.0982
+      ],
+      [
+       -1.5372,
+       43.3021
+      ],
+      [
+       -1.7063,
+       43.3914
+      ],
+      [
+       -1.7387,
+       43.5416
+      ],
+      [
+       -0.7717,
+       44.9852
+      ],
+      [
+       -0.5864,
+       45.039
+      ],
+      [
+       0.542,
+       45.0475
+      ],
+      [
+       0.6906,
+       44.9894
+      ],
+      [
+       0.7502,
+       44.9206
+      ]
+     ]
+    },
+    "bordeaux": {
+     "active": true
+    },
+    "calais": {
+     "active": true
+    },
+    "paris": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sluys",
+   "title": "Sluys and the Breton succession",
+   "time": "June 1340 - 1345",
+   "narrative": "On 22 June 1340 Edward sailed for the Flemish coast and lay off the Zwin estuary next day, where the French fleet had drawn up in a defensive formation off Sluis. The English pretended to withdraw, then, when the wind turned in the late afternoon, attacked with wind and sun behind them and all but destroyed the French. From then on England ruled the Channel and France could not invade. Edward's money soon ran out, but in 1341 the death of the Duke of Brittany set his half-brother John of Montfort against Charles of Blois, and the two kings took sides. Vannes changed hands several times, and the English-backed Montfort did not win the duchy until 1364.",
+   "positions": {
+    "english-fleet": {
+     "at": [
+      3.245407,
+      51.296041
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "english-fleet",
+     "type": "sail",
+     "path": [
+      [
+       1.45,
+       51.85
+      ],
+      [
+       2.4,
+       51.75
+      ],
+      [
+       3.0,
+       51.5
+      ],
+      [
+       3.245407,
+       51.296041
+      ]
+     ],
+     "label": "22-23 June 1340",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -2.225829,
+      47.88351
+     ],
+     "text": "Vannes changes hands several times",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1340,
+    "month": 6,
+    "end": {
+     "year": 1345
+    }
+   },
+   "camera": {
+    "center": [
+     0.5,
+     49.6
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Battle of Sluys",
+     "wikidata": "Q871366",
+     "role": "French fleet destroyed, June 1340"
+    },
+    {
+     "name": "Duchy of Brittany",
+     "wikidata": "Q71747",
+     "role": "succession war from 1341",
+     "show": true
+    }
+   ],
+   "features": {
+    "sluys": {
+     "active": true,
+     "state": "contested"
+    },
+    "vannes": {
+     "active": true,
+     "state": "contested"
+    },
+    "sluys-fleet": {
+     "active": true,
+     "line": [
+      [
+       1.45,
+       51.85
+      ],
+      [
+       2.4,
+       51.75
+      ],
+      [
+       3.0,
+       51.5
+      ],
+      [
+       3.375,
+       51.35
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "crecy",
+   "title": "Across Normandy to Crécy",
+   "time": "July - 26 August 1346",
+   "narrative": "In July 1346 Edward landed on the Cotentin at St Vaast and took Caen in a single day. Philip raised a great army, and Edward marched north, pillaging, until he found the Seine crossings broken. He went south towards Paris, almost to the gates, until at Poissy his carpenters mended a half-wrecked bridge. He then turned for Flanders and crossed the Somme by the tidal ford at Blanchetaque, leaving Philip stranded behind him. Unable to shake off the French, he made a stand, and at Crécy on 26 August his longbowmen broke an assault that Philip had let loose before his army was ready. The defeat was a disaster for France.",
+   "positions": {
+    "english-fleet": {
+     "state": "hidden"
+    },
+    "edward": {
+     "at": [
+      1.831516,
+      50.274376
+     ],
+     "state": "engaged"
+    },
+    "philip-vi": {
+     "at": [
+      1.972177,
+      50.220417
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "edward",
+     "type": "march",
+     "path": [
+      [
+       -1.293965,
+       49.56072
+      ],
+      [
+       -0.9,
+       49.4
+      ],
+      [
+       -0.36356,
+       49.18134
+      ],
+      [
+       0.2,
+       49.2
+      ],
+      [
+       0.8,
+       49.3
+      ],
+      [
+       1.15,
+       49.3
+      ],
+      [
+       1.6,
+       49.1
+      ],
+      [
+       2.04263,
+       48.92742
+      ],
+      [
+       1.95,
+       49.55
+      ],
+      [
+       1.75,
+       49.95
+      ],
+      [
+       1.68333,
+       50.16667
+      ],
+      [
+       1.831516,
+       50.274376
+      ]
+     ],
+     "label": "St Vaast to the Somme",
+     "conjectural": true
+    },
+    {
+     "unit": "philip-vi",
+     "type": "advance",
+     "path": [
+      [
+       2.32004,
+       48.930836
+      ],
+      [
+       2.1,
+       49.6
+      ],
+      [
+       1.9,
+       50.0
+      ],
+      [
+       1.972177,
+       50.220417
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      1.084471,
+      49.017352
+     ],
+     "text": "Seine bridges broken; Poissy bridge mended",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1346,
+    "month": 7,
+    "end": {
+     "year": 1346,
+     "month": 8,
+     "day": 26
+    }
+   },
+   "camera": {
+    "center": [
+     0.8,
+     49.7
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Battle of Crécy",
+     "wikidata": "Q27759",
+     "role": "English victory, 26 August 1346"
+    },
+    {
+     "name": "Battle of Caen (1346)",
+     "wikidata": "Q2076444",
+     "role": "taken in one day"
+    },
+    {
+     "name": "Battle of Blanchetaque",
+     "wikidata": "Q611827",
+     "role": "Somme ford crossed, 24 August"
+    }
+   ],
+   "features": {
+    "sluys-fleet": {
+     "active": false
+    },
+    "sluys": {
+     "state": null
+    },
+    "vannes": {
+     "active": false
+    },
+    "edward-1346": {
+     "active": true,
+     "line": [
+      [
+       -1.2662,
+       49.5877
+      ],
+      [
+       -0.9,
+       49.4
+      ],
+      [
+       -0.6312,
+       49.291
+      ],
+      [
+       -0.3636,
+       49.1813
+      ],
+      [
+       -0.0818,
+       49.191
+      ],
+      [
+       0.2,
+       49.2
+      ],
+      [
+       0.4997,
+       49.2504
+      ],
+      [
+       0.8,
+       49.3
+      ],
+      [
+       1.15,
+       49.3
+      ],
+      [
+       1.6,
+       49.1
+      ],
+      [
+       2.0426,
+       48.9274
+      ],
+      [
+       1.9966,
+       49.2387
+      ],
+      [
+       1.95,
+       49.55
+      ],
+      [
+       1.8504,
+       49.75
+      ],
+      [
+       1.75,
+       49.95
+      ],
+      [
+       1.6833,
+       50.1667
+      ],
+      [
+       1.8878,
+       50.2564
+      ]
+     ]
+    },
+    "crecy": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "calais",
+   "title": "Calais and Neville's Cross",
+   "time": "September 1346 - August 1347",
+   "narrative": "Philip appealed to his Scottish allies, and David II invaded northern England, but he was beaten and taken prisoner at Neville's Cross on 17 October 1346, which ended the Scottish threat for a time. In France Edward moved north unopposed to the Channel and laid siege to Calais, which fell in 1347 after a year of blockade. The town became the most useful prize of the war: a safe landing place where English troops could gather in northern France. It stayed in English hands long after the rest of the conquests were lost, until 1558. Behind the lines the Black Death reached Paris in 1348 and ended the fighting for years.",
+   "positions": {
+    "philip-vi": {
+     "state": "hidden"
+    },
+    "edward": {
+     "at": [
+      1.739634,
+      50.898521
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "edward",
+     "type": "march",
+     "path": [
+      [
+       1.831516,
+       50.274376
+      ],
+      [
+       1.8,
+       50.5
+      ],
+      [
+       1.7,
+       50.78
+      ],
+      [
+       1.739634,
+       50.898521
+      ]
+     ],
+     "label": "siege of Calais"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.710384,
+      51.357174
+     ],
+     "text": "Neville's Cross (Durham): David II taken, 17 Oct 1346",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1346,
+    "month": 9,
+    "end": {
+     "year": 1347,
+     "month": 8,
+     "day": 3
+    }
+   },
+   "camera": {
+    "center": [
+     2.2,
+     50.6
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "holds Calais from 1347",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Siege of Calais",
+     "wikidata": "Q676340",
+     "role": "4 September 1346 - 3 August 1347"
+    },
+    {
+     "name": "Battle of Neville's Cross",
+     "wikidata": "Q2204399",
+     "role": "David II of Scotland captured"
+    }
+   ],
+   "features": {
+    "crecy": {
+     "state": null
+    },
+    "edward-1346": {
+     "line": [
+      [
+       -1.2662,
+       49.5877
+      ],
+      [
+       -0.9,
+       49.4
+      ],
+      [
+       -0.6312,
+       49.291
+      ],
+      [
+       -0.3636,
+       49.1813
+      ],
+      [
+       -0.0818,
+       49.191
+      ],
+      [
+       0.2,
+       49.2
+      ],
+      [
+       0.4997,
+       49.2504
+      ],
+      [
+       0.8,
+       49.3
+      ],
+      [
+       1.15,
+       49.3
+      ],
+      [
+       1.6,
+       49.1
+      ],
+      [
+       2.0426,
+       48.9274
+      ],
+      [
+       1.9966,
+       49.2387
+      ],
+      [
+       1.95,
+       49.55
+      ],
+      [
+       1.8504,
+       49.75
+      ],
+      [
+       1.75,
+       49.95
+      ],
+      [
+       1.6833,
+       50.1667
+      ],
+      [
+       1.8878,
+       50.2564
+      ],
+      [
+       1.8,
+       50.5
+      ],
+      [
+       1.7,
+       50.78
+      ],
+      [
+       1.8538,
+       50.9525
+      ]
+     ]
+    },
+    "calais": {
+     "state": "captured",
+     "held_by": "england",
+     "label": "Calais (English from 1347)"
+    },
+    "english-france": {
+     "area": [
+      [
+       [
+        -0.233,
+        43.1243
+       ],
+       [
+        -0.3837,
+        43.0982
+       ],
+       [
+        -1.5372,
+        43.3021
+       ],
+       [
+        -1.7063,
+        43.3914
+       ],
+       [
+        -1.7387,
+        43.5416
+       ],
+       [
+        -0.7717,
+        44.9852
+       ],
+       [
+        -0.5864,
+        45.039
+       ],
+       [
+        0.542,
+        45.0475
+       ],
+       [
+        0.6906,
+        44.9894
+       ],
+       [
+        0.7502,
+        44.9206
+       ],
+       [
+        0.8837,
+        44.1493
+       ]
+      ],
+      [
+       [
+        2.0487,
+        50.7052
+       ],
+       [
+        1.9714,
+        50.7011
+       ],
+       [
+        1.7409,
+        50.8075
+       ],
+       [
+        1.7218,
+        50.8518
+       ],
+       [
+        1.7285,
+        50.9702
+       ],
+       [
+        1.7859,
+        51.0212
+       ],
+       [
+        1.8334,
+        51.0324
+       ],
+       [
+        1.9081,
+        51.0259
+       ],
+       [
+        2.1546,
+        50.9533
+       ],
+       [
+        2.2083,
+        50.9234
+       ],
+       [
+        2.226,
+        50.8952
+       ],
+       [
+        2.2193,
+        50.8503
+       ],
+       [
+        2.1082,
+        50.7368
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "black-prince",
+   "title": "The Black Prince's raids and Poitiers",
+   "time": "Autumn 1355 - 19 September 1356",
+   "narrative": "In 1355 Edward's son, the Black Prince, rode out of Gascony and plundered Avignonet, Castelnaudary, Carcassonne and Narbonne, a round trip of some 1,086 kilometres. In August 1356 he set out again from Bergerac with about 6,000 men, hoping to meet two other English forces on the Loire, and ravaged Auvergne, Limousin and Berry but could not take Bourges. By September he faced King John II's much larger army alone. At Poitiers on 19 September the French attacked in four waves and each was beaten off; a mounted flank attack under the captal de Buch trapped the last, and John and one of his sons were taken. About 5,800 Frenchmen died and 2,000 to 3,000 men-at-arms were captured.",
+   "positions": {
+    "edward": {
+     "state": "hidden"
+    },
+    "black-prince": {
+     "at": [
+      0.44254,
+      46.49524
+     ],
+     "state": "engaged"
+    },
+    "john-ii": {
+     "at": [
+      0.324909,
+      46.576179
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "black-prince",
+     "type": "march",
+     "path": [
+      [
+       0.449472,
+       44.871446
+      ],
+      [
+       0.71604,
+       45.18402
+      ],
+      [
+       1.26448,
+       45.83542
+      ],
+      [
+       1.9,
+       46.5
+      ],
+      [
+       2.39913,
+       47.08117
+      ],
+      [
+       2.06914,
+       47.22175
+      ],
+      [
+       1.3,
+       47.0
+      ],
+      [
+       0.9,
+       46.8
+      ],
+      [
+       0.44254,
+       46.49524
+      ]
+     ],
+     "label": "1356: towards Bourges, then Poitiers",
+     "conjectural": true
+    },
+    {
+     "unit": "john-ii",
+     "type": "advance",
+     "path": [
+      [
+       1.909963,
+       48.589094
+      ],
+      [
+       1.5,
+       47.3
+      ],
+      [
+       0.8,
+       47.0
+      ],
+      [
+       0.324909,
+       46.576179
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1355,
+    "month": 10,
+    "end": {
+     "year": 1356,
+     "month": 9,
+     "day": 19
+    }
+   },
+   "camera": {
+    "center": [
+     1.5,
+     45.6
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Edward the Black Prince",
+     "wikidata": "Q184854",
+     "role": "Anglo-Gascon commander"
+    },
+    {
+     "name": "Black Prince's chevauchée of 1356",
+     "wikidata": "Q2963045",
+     "role": "4 August - 2 October 1356"
+    },
+    {
+     "name": "Battle of Poitiers",
+     "wikidata": "Q201692",
+     "role": "King John II captured"
+    },
+    {
+     "name": "John II of France",
+     "wikidata": "Q169992",
+     "role": "captured at Poitiers"
+    }
+   ],
+   "features": {
+    "calais": {
+     "state": "held",
+     "held_by": "england",
+     "label": "Calais"
+    },
+    "bp-1355": {
+     "active": true,
+     "line": [
+      [
+       -0.58,
+       44.8412
+      ],
+      [
+       -0.1779,
+       44.6294
+      ],
+      [
+       0.2213,
+       44.4162
+      ],
+      [
+       0.6176,
+       44.2016
+      ],
+      [
+       0.895,
+       44.0032
+      ],
+      [
+       1.1705,
+       43.8042
+      ],
+      [
+       1.4442,
+       43.6045
+      ],
+      [
+       1.7878,
+       43.3639
+      ],
+      [
+       1.9534,
+       43.3192
+      ],
+      [
+       2.3491,
+       43.213
+      ],
+      [
+       2.6767,
+       43.1989
+      ],
+      [
+       3.0042,
+       43.1838
+      ]
+     ]
+    },
+    "bp-1356": {
+     "active": true,
+     "line": [
+      [
+       0.4875,
+       44.8535
+      ],
+      [
+       0.6015,
+       45.0188
+      ],
+      [
+       0.716,
+       45.184
+      ],
+      [
+       0.8974,
+       45.4014
+      ],
+      [
+       1.0803,
+       45.6186
+      ],
+      [
+       1.2645,
+       45.8354
+      ],
+      [
+       1.4746,
+       46.0573
+      ],
+      [
+       1.6864,
+       46.2789
+      ],
+      [
+       1.9,
+       46.5
+      ],
+      [
+       2.1482,
+       46.7909
+      ],
+      [
+       2.3991,
+       47.0812
+      ],
+      [
+       2.0691,
+       47.2218
+      ],
+      [
+       1.6838,
+       47.1115
+      ],
+      [
+       1.3,
+       47.0
+      ],
+      [
+       0.9,
+       46.8
+      ],
+      [
+       0.651,
+       46.6614
+      ],
+      [
+       0.4033,
+       46.5222
+      ]
+     ]
+    },
+    "poitiers": {
+     "active": true,
+     "state": "contested"
+    }
+   },
+   "entry": 5
+  },
+  {
+   "id": "bretigny",
+   "title": "Reims, Black Monday and Brétigny",
+   "time": "1359 - October 1360",
+   "narrative": "With John a prisoner, Edward invaded for the third and last time hoping for the crown. The regent, the Dauphin, refused to fight in the field. Edward chose Reims for his coronation, but the townsmen had strengthened their walls and held out through five weeks of siege. He moved on Paris, withdrew after skirmishes in the suburbs, and went on towards Chartres. At Easter 1360 a freak hailstorm on the camp killed over 1,000 of his men, and he agreed to talk. The Treaty of Brétigny, drawn up on 8 May and ratified at Calais in October, gave him a larger Aquitaine and dropped his claim to the crown; he gave up Normandy, Touraine, Anjou and Maine. John's ransom was three million crowns.",
+   "positions": {
+    "black-prince": {
+     "state": "hidden"
+    },
+    "john-ii": {
+     "state": "hidden"
+    },
+    "edward": {
+     "at": [
+      1.489854,
+      48.456833
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "edward",
+     "type": "march",
+     "path": [
+      [
+       1.739634,
+       50.898521
+      ],
+      [
+       2.77722,
+       50.29105
+      ],
+      [
+       3.2,
+       49.8
+      ],
+      [
+       4.03193,
+       49.25779
+      ],
+      [
+       3.2,
+       49.0
+      ],
+      [
+       2.32004,
+       48.85889
+      ],
+      [
+       1.48814,
+       48.44386
+      ],
+      [
+       1.489854,
+       48.456833
+      ]
+     ],
+     "label": "Reims, Paris, Chartres",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.583105,
+      49.48262
+     ],
+     "text": "Reims holds for five weeks: no coronation",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1359,
+    "end": {
+     "year": 1360,
+     "month": 10,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     2.2,
+     47.4
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "peak of the Edwardian gains",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "John II a prisoner in England",
+     "show": true
+    },
+    {
+     "name": "Treaty of Brétigny",
+     "wikidata": "Q1334924",
+     "role": "8 May 1360"
+    },
+    {
+     "name": "Edward III of England",
+     "wikidata": "Q129247",
+     "role": "third invasion; renounced the crown"
+    },
+    {
+     "name": "John II of France",
+     "wikidata": "Q169992",
+     "role": "ransom of three million crowns"
+    }
+   ],
+   "features": {
+    "poitiers": {
+     "state": null
+    },
+    "bp-1355": {
+     "active": false
+    },
+    "bp-1356": {
+     "active": false
+    },
+    "edward-1359": {
+     "active": true,
+     "line": [
+      [
+       1.8538,
+       50.9525
+      ],
+      [
+       2.1645,
+       50.7328
+      ],
+      [
+       2.4723,
+       50.5123
+      ],
+      [
+       2.7772,
+       50.291
+      ],
+      [
+       2.9897,
+       50.0457
+      ],
+      [
+       3.2,
+       49.8
+      ],
+      [
+       3.4794,
+       49.6199
+      ],
+      [
+       3.7567,
+       49.4392
+      ],
+      [
+       4.0319,
+       49.2578
+      ],
+      [
+       3.6149,
+       49.1296
+      ],
+      [
+       3.2,
+       49.0
+      ],
+      [
+       2.7594,
+       48.9303
+      ],
+      [
+       2.32,
+       48.8589
+      ],
+      [
+       1.9024,
+       48.6521
+      ],
+      [
+       1.4881,
+       48.4439
+      ],
+      [
+       1.5712,
+       48.4209
+      ]
+     ]
+    },
+    "bretigny": {
+     "active": true,
+     "state": "contested"
+    },
+    "reims": {
+     "active": true,
+     "state": "held"
+    },
+    "english-france": {
+     "area": [
+      [
+       [
+        -0.3837,
+        43.0982
+       ],
+       [
+        -1.5372,
+        43.3021
+       ],
+       [
+        -1.7063,
+        43.3914
+       ],
+       [
+        -1.7387,
+        43.5416
+       ],
+       [
+        -0.8705,
+        44.8377
+       ],
+       [
+        -1.4243,
+        46.1012
+       ],
+       [
+        -1.4219,
+        46.224
+       ],
+       [
+        -1.3605,
+        46.2948
+       ],
+       [
+        -1.2625,
+        46.3421
+       ],
+       [
+        0.2335,
+        46.7641
+       ],
+       [
+        0.4084,
+        46.7725
+       ],
+       [
+        0.558,
+        46.7098
+       ],
+       [
+        1.4815,
+        45.9632
+       ],
+       [
+        1.5362,
+        45.8933
+       ],
+       [
+        1.5346,
+        45.7748
+       ],
+       [
+        1.085,
+        45.2053
+       ],
+       [
+        1.8959,
+        44.6403
+       ],
+       [
+        1.9774,
+        44.4976
+       ],
+       [
+        1.9541,
+        44.4209
+       ],
+       [
+        1.8472,
+        44.3324
+       ],
+       [
+        0.7495,
+        44.0261
+       ],
+       [
+        -0.233,
+        43.1243
+       ]
+      ],
+      [
+       [
+        1.674,
+        50.033
+       ],
+       [
+        1.6376,
+        50.1005
+       ],
+       [
+        1.7643,
+        50.6444
+       ],
+       [
+        1.837,
+        50.7632
+       ],
+       [
+        1.7409,
+        50.8075
+       ],
+       [
+        1.7218,
+        50.8518
+       ],
+       [
+        1.7285,
+        50.9702
+       ],
+       [
+        1.7859,
+        51.0212
+       ],
+       [
+        1.8334,
+        51.0324
+       ],
+       [
+        1.9081,
+        51.0259
+       ],
+       [
+        2.0844,
+        50.974
+       ],
+       [
+        2.0989,
+        50.9759
+       ],
+       [
+        2.2427,
+        50.938
+       ],
+       [
+        2.2993,
+        50.8466
+       ],
+       [
+        2.0251,
+        50.0782
+       ],
+       [
+        1.9413,
+        50.0008
+       ],
+       [
+        1.7976,
+        49.9823
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 13
+  },
+  {
+   "id": "breton-castile",
+   "title": "Cocherel, Auray and Nájera",
+   "time": "1364 - 1367",
+   "narrative": "John II died in London in 1364 and Charles V succeeded him. Days before the coronation, on 16 May, his forces crushed the Navarrese, who had tried to exploit the king's captivity, at Cocherel, and later that year the Breton war ended with John of Montfort in the duchy. In 1366 Castile's civil war drew in both crowns: Charles lent Henry of Trastámara 12,000 men under Bertrand du Guesclin, while the Black Prince, now ruling Aquitaine, led an Anglo-Gascon army over the Pyrenees and restored Peter at Nájera. Castile never paid. To cover his debts the prince put a hearth tax on Aquitaine, and the Gascon lords began to appeal to Paris.",
+   "positions": {
+    "black-prince": {
+     "at": [
+      -2.760919,
+      42.45448
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "black-prince",
+     "type": "march",
+     "path": [
+      [
+       -0.529307,
+       44.86821
+      ],
+      [
+       -1.47367,
+       43.49451
+      ],
+      [
+       -1.7,
+       43.25
+      ],
+      [
+       -2.2,
+       42.9
+      ],
+      [
+       -2.760919,
+       42.45448
+      ]
+     ],
+     "label": "1367: over the Pyrenees",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1364,
+    "month": 5,
+    "end": {
+     "year": 1367,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -1.0,
+     45.4
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Charles V of France",
+     "wikidata": "Q167782",
+     "role": "king from 1364"
+    },
+    {
+     "name": "Bertrand du Guesclin",
+     "wikidata": "Q314905",
+     "role": "led the force for Trastámara"
+    },
+    {
+     "name": "Battle of Cocherel",
+     "wikidata": "Q2602904",
+     "role": "16 May 1364"
+    },
+    {
+     "name": "Battle of Auray",
+     "wikidata": "Q1062615",
+     "role": "29 September 1364"
+    },
+    {
+     "name": "Battle of Nájera",
+     "wikidata": "Q1631158",
+     "role": "3 April 1367"
+    },
+    {
+     "name": "Duchy of Brittany",
+     "wikidata": "Q71747",
+     "role": "Montfort wins the duchy",
+     "show": true
+    }
+   ],
+   "features": {
+    "reims": {
+     "state": null
+    },
+    "bretigny": {
+     "state": null
+    },
+    "edward-1359": {
+     "active": false
+    },
+    "cocherel": {
+     "active": true
+    },
+    "auray": {
+     "active": true
+    },
+    "najera": {
+     "active": true,
+     "state": "contested"
+    },
+    "castile-march": {
+     "active": true,
+     "line": [
+      [
+       -0.58,
+       44.8412
+      ],
+      [
+       -0.7621,
+       44.5724
+      ],
+      [
+       -0.9424,
+       44.3034
+      ],
+      [
+       -1.1211,
+       44.034
+      ],
+      [
+       -1.2982,
+       43.7644
+      ],
+      [
+       -1.4737,
+       43.4945
+      ],
+      [
+       -1.7,
+       43.25
+      ],
+      [
+       -1.9507,
+       43.0753
+      ],
+      [
+       -2.2,
+       42.9
+      ],
+      [
+       -2.451,
+       42.664
+      ],
+      [
+       -2.7,
+       42.4275
+      ]
+     ]
+    }
+   },
+   "entry": 20
+  },
+  {
+   "id": "war-resumes",
+   "title": "The war resumes: Du Guesclin's recovery",
+   "time": "1369 - June 1372",
+   "narrative": "When the Gascon lords appealed, the Black Prince answered that he would come to Paris with sixty thousand men, and war broke out again. Charles V declared the English fiefs forfeit, and by the end of 1369 Aquitaine was in revolt. Du Guesclin, recalled from Castile and made Constable on 2 October 1370, shattered the remnant of Robert Knolles' army at Pontvallain that December and then reconquered Poitou and Saintonge, and the sick Black Prince went home in January 1371. In June 1372 a Franco-Castilian fleet destroyed the English fleet off La Rochelle, taking more than 400 knights and 8,000 soldiers. Du Guesclin's strategy was to avoid pitched battle and strike weak columns.",
+   "positions": {
+    "du-guesclin": {
+     "at": [
+      -0.891925,
+      46.321608
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "du-guesclin",
+     "type": "advance",
+     "path": [
+      [
+       0.099898,
+       47.723924
+      ],
+      [
+       -0.4,
+       46.6
+      ],
+      [
+       -0.891925,
+       46.321608
+      ]
+     ],
+     "label": "Poitou and Saintonge",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -2.318686,
+      46.301598
+     ],
+     "text": "1372: 400 knights and 8,000 men taken at sea",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1369,
+    "end": {
+     "year": 1372,
+     "month": 6,
+     "day": 23
+    }
+   },
+   "camera": {
+    "center": [
+     0.0,
+     46.4
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "loses Aquitaine piecemeal",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "Charles V's reconquest",
+     "show": true
+    },
+    {
+     "name": "Bertrand du Guesclin",
+     "wikidata": "Q314905",
+     "role": "Constable of France, 2 October 1370"
+    },
+    {
+     "name": "Battle of Pontvallain",
+     "wikidata": "Q2889660",
+     "role": "4 December 1370"
+    },
+    {
+     "name": "Battle of La Rochelle",
+     "wikidata": "Q518005",
+     "role": "Castilian-French naval victory, 1372"
+    },
+    {
+     "name": "Edward the Black Prince",
+     "wikidata": "Q184854",
+     "role": "returned to England, January 1371"
+    }
+   ],
+   "features": {
+    "cocherel": {
+     "state": null
+    },
+    "auray": {
+     "state": null
+    },
+    "najera": {
+     "state": null
+    },
+    "castile-march": {
+     "active": false
+    },
+    "pontvallain": {
+     "active": true
+    },
+    "la-rochelle": {
+     "active": true,
+     "state": "contested"
+    },
+    "english-france": {
+     "area": [
+      [
+       [
+        -0.233,
+        43.1243
+       ],
+       [
+        -0.3837,
+        43.0982
+       ],
+       [
+        -1.5372,
+        43.3021
+       ],
+       [
+        -1.7063,
+        43.3914
+       ],
+       [
+        -1.7387,
+        43.5416
+       ],
+       [
+        -0.7717,
+        44.9852
+       ],
+       [
+        -0.7019,
+        45.0055
+       ],
+       [
+        -0.0084,
+        45.7624
+       ],
+       [
+        0.1172,
+        45.808
+       ],
+       [
+        0.2575,
+        45.7941
+       ],
+       [
+        0.9347,
+        45.2338
+       ],
+       [
+        0.922,
+        45.1126
+       ],
+       [
+        0.7579,
+        44.8763
+       ],
+       [
+        0.8837,
+        44.1493
+       ]
+      ],
+      [
+       [
+        1.9714,
+        50.7011
+       ],
+       [
+        1.7409,
+        50.8075
+       ],
+       [
+        1.7218,
+        50.8518
+       ],
+       [
+        1.7285,
+        50.9702
+       ],
+       [
+        1.7859,
+        51.0212
+       ],
+       [
+        1.8334,
+        51.0324
+       ],
+       [
+        1.9081,
+        51.0259
+       ],
+       [
+        2.1546,
+        50.9533
+       ],
+       [
+        2.2083,
+        50.9234
+       ],
+       [
+        2.226,
+        50.8952
+       ],
+       [
+        2.2193,
+        50.8503
+       ],
+       [
+        2.1082,
+        50.7368
+       ],
+       [
+        2.0487,
+        50.7052
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 23
+  },
+  {
+   "id": "gaunt",
+   "title": "John of Gaunt's march across France",
+   "time": "August - December 1373",
+   "narrative": "In August 1373 John of Gaunt left Calais with about 9,000 men and 30,000 horses, together with the Duke of Brittany, on a raid that carried him through the heart of France. Charles V forbade his commanders to give battle: instead they shadowed the column and fell on detachments that went out to forage. In October the English were pinned against the Allier by four French forces and escaped over the bridge at Moulins, losing all their baggage and loot. The crossing of the Limousin plateau in worsening weather killed men and horses in numbers, and many soldiers threw away their armour. The survivors reached Bordeaux in December, starving, with less than half of their horses. The march was a feat of endurance and a military failure.",
+   "positions": {
+    "du-guesclin": {
+     "state": "hidden"
+    },
+    "gaunt": {
+     "at": [
+      -0.516624,
+      44.895189
+     ]
+    },
+    "french-shadow": {
+     "at": [
+      1.587177,
+      45.907366
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gaunt",
+     "type": "march",
+     "path": [
+      [
+       1.768186,
+       50.880534
+      ],
+      [
+       2.2,
+       49.9
+      ],
+      [
+       3.0,
+       49.0
+      ],
+      [
+       3.3,
+       48.0
+      ],
+      [
+       3.4,
+       47.0
+      ],
+      [
+       3.33317,
+       46.56605
+      ],
+      [
+       3.0,
+       45.9
+      ],
+      [
+       2.0,
+       45.5
+      ],
+      [
+       1.5,
+       45.4
+      ],
+      [
+       0.71604,
+       45.18402
+      ],
+      [
+       -0.516624,
+       44.895189
+      ]
+     ],
+     "label": "Calais to Bordeaux, five months",
+     "conjectural": true
+    },
+    {
+     "unit": "french-shadow",
+     "type": "march",
+     "path": [
+      [
+       3.13696,
+       46.700948
+      ],
+      [
+       3.0,
+       46.2
+      ],
+      [
+       2.2,
+       45.7
+      ],
+      [
+       1.587177,
+       45.907366
+      ]
+     ],
+     "label": "shadows, never fights",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.94075,
+      46.296254
+     ],
+     "text": "Allier crossing at Moulins: baggage lost",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1373,
+    "month": 8,
+    "end": {
+     "year": 1373,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     2.0,
+     47.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Charles V of France",
+     "wikidata": "Q167782",
+     "role": "refused pitched battle"
+    }
+   ],
+   "features": {
+    "pontvallain": {
+     "state": null
+    },
+    "la-rochelle": {
+     "state": null
+    },
+    "gaunt-march": {
+     "active": true,
+     "line": [
+      [
+       1.8538,
+       50.9525
+      ],
+      [
+       1.9709,
+       50.6018
+      ],
+      [
+       2.0863,
+       50.2509
+      ],
+      [
+       2.2,
+       49.9
+      ],
+      [
+       2.4699,
+       49.6006
+      ],
+      [
+       2.7366,
+       49.3006
+      ],
+      [
+       3.0,
+       49.0
+      ],
+      [
+       3.1013,
+       48.6668
+      ],
+      [
+       3.2013,
+       48.3334
+      ],
+      [
+       3.3,
+       48.0
+      ],
+      [
+       3.3338,
+       47.6667
+      ],
+      [
+       3.3671,
+       47.3333
+      ],
+      [
+       3.4,
+       47.0
+      ],
+      [
+       3.3665,
+       46.783
+      ],
+      [
+       3.3332,
+       46.566
+      ],
+      [
+       3.1656,
+       46.2331
+      ],
+      [
+       3.0,
+       45.9
+      ],
+      [
+       2.6651,
+       45.7676
+      ],
+      [
+       2.3317,
+       45.6343
+      ],
+      [
+       2.0,
+       45.5
+      ],
+      [
+       1.7498,
+       45.4503
+      ],
+      [
+       1.5,
+       45.4
+      ],
+      [
+       1.1073,
+       45.2927
+      ],
+      [
+       0.716,
+       45.184
+      ],
+      [
+       0.2823,
+       45.0714
+      ],
+      [
+       -0.1497,
+       44.9571
+      ],
+      [
+       -0.58,
+       44.8412
+      ]
+     ]
+    }
+   },
+   "entry": 27
+  },
+  {
+   "id": "truces",
+   "title": "Truces, madness and civil war",
+   "time": "1380 - 1414",
+   "narrative": "By 1378 Du Guesclin and Charles V had won back most of what Brétigny had given away, leaving the English few cities. Both died in 1380 and the throne passed to Charles VI, aged eleven. Taxes brought revolts, and in 1386 a huge invasion fleet gathered at Sluis never sailed. England too tired of the cost, and on 18 June 1389 the Truce of Leulinghem began a long lull. In 1392 Charles VI went mad, and the Duke of Burgundy and the Duke of Orléans fought for the regency; Orléans was murdered and by 1410 Armagnacs and Burgundians were each seeking English help. In England Richard II was deposed in 1399 and Henry IV faced Owain Glyndŵr in Wales.",
+   "positions": {
+    "gaunt": {
+     "state": "hidden"
+    },
+    "french-shadow": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1380,
+    "end": {
+     "year": 1414
+    }
+   },
+   "camera": {
+    "center": [
+     1.5,
+     48.6
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "a few holdings and a long truce",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "civil war between Armagnacs and Burgundians",
+     "show": true
+    },
+    {
+     "name": "Charles V of France",
+     "wikidata": "Q167782",
+     "role": "died 1380"
+    },
+    {
+     "name": "Duchy of Burgundy",
+     "wikidata": "Q4712",
+     "role": "rival of the Orléans party"
+    }
+   ],
+   "features": {
+    "gaunt-march": {
+     "active": false
+    },
+    "english-france": {
+     "area": [
+      [
+       [
+        -1.4715,
+        43.2967
+       ],
+       [
+        -1.6266,
+        43.3308
+       ],
+       [
+        -1.7278,
+        43.423
+       ],
+       [
+        -1.739,
+        43.5407
+       ],
+       [
+        -0.8317,
+        44.927
+       ],
+       [
+        -0.6695,
+        45.0287
+       ],
+       [
+        -0.5049,
+        45.0318
+       ],
+       [
+        -0.3352,
+        44.9364
+       ],
+       [
+        -0.3023,
+        44.8224
+       ],
+       [
+        -0.7896,
+        43.6521
+       ],
+       [
+        -0.8959,
+        43.546
+       ],
+       [
+        -1.3171,
+        43.3326
+       ]
+      ],
+      [
+       [
+        2.0487,
+        50.7052
+       ],
+       [
+        1.9714,
+        50.7011
+       ],
+       [
+        1.7409,
+        50.8075
+       ],
+       [
+        1.7218,
+        50.8518
+       ],
+       [
+        1.7285,
+        50.9702
+       ],
+       [
+        1.7859,
+        51.0212
+       ],
+       [
+        1.8334,
+        51.0324
+       ],
+       [
+        1.9081,
+        51.0259
+       ],
+       [
+        2.1546,
+        50.9533
+       ],
+       [
+        2.2083,
+        50.9234
+       ],
+       [
+        2.226,
+        50.8952
+       ],
+       [
+        2.2193,
+        50.8503
+       ],
+       [
+        2.1082,
+        50.7368
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 47
+  },
+  {
+   "id": "agincourt",
+   "title": "Harfleur and Agincourt",
+   "time": "August - 25 October 1415",
+   "narrative": "Henry V, who had put his claim to Charles VI and been mocked, landed near the Seine in August 1415 and spent more than five weeks taking Harfleur, which surrendered on 22 September. With the season nearly gone he led some 9,000 of his survivors north-east towards Calais, a march that was also a defiance. The French held the Somme and forced him south to the fords at Béthencourt and Voyennes, and he covered some 420 kilometres in two and a half weeks, hungry and sick. At Agincourt on 25 October his archers and dismounted men-at-arms beat a French army several times larger, which cost France roughly 6,000 dead, many of them great nobles.",
+   "positions": {
+    "henry-v": {
+     "at": [
+      2.099007,
+      50.445344
+     ],
+     "state": "engaged"
+    },
+    "french-1415": {
+     "at": [
+      2.212028,
+      50.508296
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "henry-v",
+     "type": "march",
+     "path": [
+      [
+       0.001542,
+       49.440041
+      ],
+      [
+       0.6,
+       49.75
+      ],
+      [
+       1.41757,
+       50.04917
+      ],
+      [
+       1.8,
+       49.85
+      ],
+      [
+       2.4,
+       49.8
+      ],
+      [
+       2.9639,
+       49.79589
+      ],
+      [
+       2.8,
+       50.15
+      ],
+      [
+       2.3,
+       50.35
+      ],
+      [
+       2.14139,
+       50.46333
+      ],
+      [
+       1.95,
+       50.75
+      ],
+      [
+       2.099007,
+       50.445344
+      ]
+     ],
+     "label": "8 Oct: march for Calais",
+     "conjectural": true
+    },
+    {
+     "unit": "french-1415",
+     "type": "advance",
+     "path": [
+      [
+       1.09397,
+       49.494419
+      ],
+      [
+       1.9,
+       49.9
+      ],
+      [
+       2.5,
+       50.1
+      ],
+      [
+       2.212028,
+       50.508296
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.706492,
+      50.68816
+     ],
+     "text": "About 6,000 French dead; 40% of the nobility",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1415,
+    "month": 8,
+    "end": {
+     "year": 1415,
+     "month": 10,
+     "day": 25
+    }
+   },
+   "camera": {
+    "center": [
+     1.5,
+     49.9
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "Henry V invades",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "Armagnac nobility destroyed",
+     "show": true
+    },
+    {
+     "name": "Battle of Agincourt",
+     "wikidata": "Q188495",
+     "role": "English victory, 25 October 1415"
+    },
+    {
+     "name": "Siege of Harfleur",
+     "wikidata": "Q815148",
+     "role": "22 September 1415"
+    },
+    {
+     "name": "Henry V of England",
+     "wikidata": "Q131581",
+     "role": "leads the army"
+    }
+   ],
+   "features": {
+    "agincourt": {
+     "active": true,
+     "state": "contested"
+    },
+    "harfleur": {
+     "active": true,
+     "state": "captured",
+     "held_by": "england",
+     "label": "Harfleur (taken 22 Sept 1415)"
+    },
+    "henry-march": {
+     "active": true,
+     "line": [
+      [
+       0.14,
+       49.494
+      ],
+      [
+       0.3694,
+       49.6222
+      ],
+      [
+       0.6,
+       49.75
+      ],
+      [
+       1.0075,
+       49.9003
+      ],
+      [
+       1.4176,
+       50.0492
+      ],
+      [
+       1.8,
+       49.85
+      ],
+      [
+       2.1002,
+       49.8254
+      ],
+      [
+       2.4,
+       49.8
+      ],
+      [
+       2.682,
+       49.7983
+      ],
+      [
+       2.9639,
+       49.7959
+      ],
+      [
+       2.8823,
+       49.973
+      ],
+      [
+       2.8,
+       50.15
+      ],
+      [
+       2.5505,
+       50.2503
+      ],
+      [
+       2.3,
+       50.35
+      ],
+      [
+       2.1414,
+       50.4633
+      ],
+      [
+       1.95,
+       50.75
+      ],
+      [
+       1.8538,
+       50.9525
+      ]
+     ]
+    },
+    "english-france": {
+     "area": [
+      [
+       [
+        -1.6266,
+        43.3308
+       ],
+       [
+        -1.7278,
+        43.423
+       ],
+       [
+        -1.739,
+        43.5407
+       ],
+       [
+        -0.8317,
+        44.927
+       ],
+       [
+        -0.6695,
+        45.0287
+       ],
+       [
+        -0.5049,
+        45.0318
+       ],
+       [
+        -0.3352,
+        44.9364
+       ],
+       [
+        -0.3023,
+        44.8224
+       ],
+       [
+        -0.7896,
+        43.6521
+       ],
+       [
+        -0.8959,
+        43.546
+       ],
+       [
+        -1.3171,
+        43.3326
+       ],
+       [
+        -1.4715,
+        43.2967
+       ]
+      ],
+      [
+       [
+        0.2232,
+        49.5874
+       ],
+       [
+        0.2577,
+        49.5703
+       ],
+       [
+        0.284,
+        49.5479
+       ],
+       [
+        0.3006,
+        49.5218
+       ],
+       [
+        0.3061,
+        49.4939
+       ],
+       [
+        0.3004,
+        49.466
+       ],
+       [
+        0.2837,
+        49.44
+       ],
+       [
+        0.2573,
+        49.4176
+       ],
+       [
+        0.2229,
+        49.4005
+       ],
+       [
+        0.1829,
+        49.3898
+       ],
+       [
+        0.14,
+        49.3861
+       ],
+       [
+        0.0971,
+        49.3898
+       ],
+       [
+        0.0571,
+        49.4005
+       ],
+       [
+        0.0227,
+        49.4176
+       ],
+       [
+        -0.0037,
+        49.44
+       ],
+       [
+        -0.0204,
+        49.466
+       ],
+       [
+        -0.0261,
+        49.4939
+       ],
+       [
+        -0.0206,
+        49.5218
+       ],
+       [
+        -0.004,
+        49.5479
+       ],
+       [
+        0.0223,
+        49.5703
+       ],
+       [
+        0.0568,
+        49.5874
+       ],
+       [
+        0.0969,
+        49.5982
+       ],
+       [
+        0.14,
+        49.6019
+       ],
+       [
+        0.1831,
+        49.5982
+       ]
+      ],
+      [
+       [
+        1.7409,
+        50.8075
+       ],
+       [
+        1.7218,
+        50.8518
+       ],
+       [
+        1.7285,
+        50.9702
+       ],
+       [
+        1.7859,
+        51.0212
+       ],
+       [
+        1.8334,
+        51.0324
+       ],
+       [
+        1.9081,
+        51.0259
+       ],
+       [
+        2.1546,
+        50.9533
+       ],
+       [
+        2.2083,
+        50.9234
+       ],
+       [
+        2.226,
+        50.8952
+       ],
+       [
+        2.2193,
+        50.8503
+       ],
+       [
+        2.1082,
+        50.7368
+       ],
+       [
+        2.0487,
+        50.7052
+       ],
+       [
+        1.9714,
+        50.7011
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 70
+  },
+  {
+   "id": "troyes",
+   "title": "Normandy conquered; the Treaty of Troyes",
+   "time": "1417 - 1422",
+   "narrative": "Henry took Caen in 1417 and, after a siege from July 1418, Rouen on 19 January 1419, making Normandy English for the first time in two centuries. Burgundy, which had taken Paris in 1418, became his ally after Duke John the Fearless was murdered in 1419. By the Treaty of Troyes of May 1420 Henry married Catherine, Charles VI's daughter, and was made heir to the French throne, the Dauphin being declared illegitimate. In March 1421 the Duke of Clarence was killed at Baugé by a Franco-Scottish force. Henry took Meaux after seven months, but died of illness on 31 August 1422, followed by Charles VI in October, leaving an infant, Henry VI.",
+   "positions": {
+    "henry-v": {
+     "state": "hidden",
+     "at": [
+      3.912412,
+      48.369106
+     ]
+    },
+    "french-1415": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "henry-v",
+     "type": "march",
+     "path": [
+      [
+       -0.638722,
+       49.136374
+      ],
+      [
+       0.2,
+       49.2
+      ],
+      [
+       1.09397,
+       49.44046
+      ],
+      [
+       2.32004,
+       48.85889
+      ],
+      [
+       3.912412,
+       48.369106
+      ]
+     ],
+     "label": "1417-20: Caen, Rouen, Paris, Troyes",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1417,
+    "end": {
+     "year": 1422,
+     "month": 10,
+     "day": 21
+    }
+   },
+   "camera": {
+    "center": [
+     1.8,
+     48.6
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "Normandy and Paris held",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "the Dauphin's rump kingdom south of the Loire",
+     "show": true
+    },
+    {
+     "name": "Treaty of Troyes",
+     "wikidata": "Q1134125",
+     "role": "21 May 1420"
+    },
+    {
+     "name": "Siege of Rouen",
+     "wikidata": "Q815203",
+     "role": "fell 19 January 1419"
+    },
+    {
+     "name": "Battle of Baugé",
+     "wikidata": "Q1785755",
+     "role": "Clarence killed, March 1421"
+    },
+    {
+     "name": "Henry V of England",
+     "wikidata": "Q131581",
+     "role": "heir to France; died 1422"
+    },
+    {
+     "name": "Henry VI of England",
+     "wikidata": "Q160337",
+     "role": "infant king of both realms"
+    },
+    {
+     "name": "Duchy of Burgundy",
+     "wikidata": "Q4712",
+     "role": "English ally",
+     "show": true
+    }
+   ],
+   "features": {
+    "agincourt": {
+     "state": null
+    },
+    "henry-march": {
+     "active": false
+    },
+    "harfleur": {
+     "state": "held",
+     "held_by": "england",
+     "label": "Harfleur"
+    },
+    "rouen": {
+     "active": true,
+     "state": "captured",
+     "held_by": "england",
+     "label": "Rouen (taken 1419)"
+    },
+    "paris": {
+     "state": "captured",
+     "held_by": "england",
+     "label": "Paris (English-Burgundian from 1418-20)"
+    },
+    "troyes": {
+     "active": true,
+     "state": "held",
+     "held_by": "england",
+     "label": "Troyes (treaty, 1420)"
+    },
+    "bauge": {
+     "active": true,
+     "state": "contested"
+    },
+    "english-france": {
+     "area": [
+      [
+       [
+        -0.3837,
+        43.0982
+       ],
+       [
+        -1.5372,
+        43.3021
+       ],
+       [
+        -1.7063,
+        43.3914
+       ],
+       [
+        -1.7387,
+        43.5416
+       ],
+       [
+        -0.7717,
+        44.9852
+       ],
+       [
+        -0.5864,
+        45.039
+       ],
+       [
+        0.542,
+        45.0475
+       ],
+       [
+        0.6906,
+        44.9894
+       ],
+       [
+        0.7502,
+        44.9206
+       ],
+       [
+        0.8837,
+        44.1493
+       ],
+       [
+        -0.233,
+        43.1243
+       ]
+      ],
+      [
+       [
+        1.3241,
+        48.2472
+       ],
+       [
+        0.7789,
+        48.5507
+       ],
+       [
+        -0.3344,
+        48.6898
+       ],
+       [
+        -0.4584,
+        48.7495
+       ],
+       [
+        -0.9356,
+        49.1143
+       ],
+       [
+        -1.2596,
+        49.0677
+       ],
+       [
+        -1.3745,
+        49.0742
+       ],
+       [
+        -1.4662,
+        49.1201
+       ],
+       [
+        -1.8125,
+        49.584
+       ],
+       [
+        -1.8215,
+        49.6874
+       ],
+       [
+        -1.7145,
+        49.7644
+       ],
+       [
+        -1.6352,
+        49.7773
+       ],
+       [
+        -1.5172,
+        49.758
+       ],
+       [
+        -0.8163,
+        49.4796
+       ],
+       [
+        -0.7546,
+        49.4987
+       ],
+       [
+        0.0214,
+        49.5696
+       ],
+       [
+        0.0223,
+        49.5703
+       ],
+       [
+        0.0568,
+        49.5874
+       ],
+       [
+        0.0969,
+        49.5982
+       ],
+       [
+        0.14,
+        49.6019
+       ],
+       [
+        0.1831,
+        49.5982
+       ],
+       [
+        0.2215,
+        49.5878
+       ],
+       [
+        1.0499,
+        49.6635
+       ],
+       [
+        1.1309,
+        49.6539
+       ],
+       [
+        1.2229,
+        49.6491
+       ],
+       [
+        3.0125,
+        49.1649
+       ],
+       [
+        3.199,
+        49.0357
+       ],
+       [
+        3.2082,
+        48.9009
+       ],
+       [
+        3.0986,
+        48.7869
+       ],
+       [
+        1.656,
+        48.2487
+       ],
+       [
+        1.4557,
+        48.2201
+       ]
+      ],
+      [
+       [
+        1.9714,
+        50.7011
+       ],
+       [
+        1.7409,
+        50.8075
+       ],
+       [
+        1.7218,
+        50.8518
+       ],
+       [
+        1.7285,
+        50.9702
+       ],
+       [
+        1.7859,
+        51.0212
+       ],
+       [
+        1.8334,
+        51.0324
+       ],
+       [
+        1.9081,
+        51.0259
+       ],
+       [
+        2.1546,
+        50.9533
+       ],
+       [
+        2.2083,
+        50.9234
+       ],
+       [
+        2.226,
+        50.8952
+       ],
+       [
+        2.2193,
+        50.8503
+       ],
+       [
+        2.1082,
+        50.7368
+       ],
+       [
+        2.0487,
+        50.7052
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 81
+  },
+  {
+   "id": "orleans",
+   "title": "Verneuil and the siege of Orléans",
+   "time": "August 1424 - May 1429",
+   "narrative": "The Duke of Bedford ruled English France for the infant Henry VI. At Verneuil on 17 August 1424 his archers fought to deadly effect and virtually wiped out the Dauphin's field army and its Scots. In October 1428 the English and Burgundians laid siege to Orléans, key to the Loire; contemporaries thought its fall would complete Henry V's dream of conquering France. Food ran short, and the city seemed doomed. In April 1429 Joan of Arc, who said that visions had told her to drive out the English, persuaded the Dauphin to let her go to its relief and entered the city on 29 April. Within days the French stormed the English redoubts and the siege collapsed on 8 May.",
+   "positions": {
+    "bedford": {
+     "at": [
+      0.830872,
+      48.808959
+     ],
+     "state": "ready"
+    },
+    "english-besiegers": {
+     "at": [
+      1.93572,
+      47.92948
+     ],
+     "state": "engaged"
+    },
+    "joan": {
+     "at": [
+      1.88206,
+      47.884514
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "joan",
+     "type": "advance",
+     "path": [
+      [
+       1.506446,
+       47.776595
+      ],
+      [
+       1.5,
+       47.78
+      ],
+      [
+       1.88206,
+       47.884514
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1424,
+    "month": 8,
+    "end": {
+     "year": 1429,
+     "month": 5,
+     "day": 8
+    }
+   },
+   "camera": {
+    "center": [
+     1.5,
+     48.2
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "at its Lancastrian height",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "the Dauphin besieged south of the Loire",
+     "show": true
+    },
+    {
+     "name": "Battle of Verneuil",
+     "wikidata": "Q425617",
+     "role": "English victory, 17 August 1424"
+    },
+    {
+     "name": "Siege of Orléans",
+     "wikidata": "Q392213",
+     "role": "October 1428 - May 1429"
+    },
+    {
+     "name": "John of Lancaster, Duke of Bedford",
+     "wikidata": "Q348441",
+     "role": "regent of English France"
+    },
+    {
+     "name": "Joan of Arc",
+     "wikidata": "Q7226",
+     "role": "relieves Orléans, 1429"
+    }
+   ],
+   "features": {
+    "bauge": {
+     "state": null
+    },
+    "verneuil": {
+     "active": true
+    },
+    "orleans": {
+     "active": true,
+     "state": "contested"
+    }
+   },
+   "entry": 92
+  },
+  {
+   "id": "reims-coronation",
+   "title": "Patay and the road to Reims",
+   "time": "June - September 1429",
+   "narrative": "Inspired by Joan, the French took the English strongholds along the Loire. The English fell back pursued by a French army, and near Patay the French cavalry broke through a unit of longbowmen sent to block the road and rode down the retreating army, killing 2,200 men and capturing the commander, John Talbot. The way to Reims was open, and the Dauphin was crowned Charles VII there on 16 July 1429. The momentum did not last: an attempt on Paris was beaten off on 8 September and Charles withdrew behind the Loire. Henry VI was crowned king of England on 5 November.",
+   "positions": {
+    "bedford": {
+     "state": "hidden"
+    },
+    "english-besiegers": {
+     "state": "hidden"
+    },
+    "english-loire": {
+     "at": [
+      1.628566,
+      48.02132
+     ],
+     "state": "routed"
+    },
+    "joan": {
+     "at": [
+      3.921695,
+      49.212824
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "english-loire",
+     "type": "retreat",
+     "path": [
+      [
+       1.841816,
+       47.992432
+      ],
+      [
+       1.8,
+       47.95
+      ],
+      [
+       1.628566,
+       48.02132
+      ]
+     ]
+    },
+    {
+     "unit": "joan",
+     "type": "march",
+     "path": [
+      [
+       1.88206,
+       47.884514
+      ],
+      [
+       1.69583,
+       48.0483
+      ],
+      [
+       2.3,
+       47.85
+      ],
+      [
+       3.57058,
+       47.79613
+      ],
+      [
+       4.07463,
+       48.29716
+      ],
+      [
+       3.921695,
+       49.212824
+      ]
+     ],
+     "label": "to Reims for the coronation",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      1.773271,
+      49.128686
+     ],
+     "text": "Attempt on Paris repulsed, 8 September",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1429,
+    "month": 6,
+    "end": {
+     "year": 1429,
+     "month": 9,
+     "day": 8
+    }
+   },
+   "camera": {
+    "center": [
+     2.8,
+     48.5
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Battle of Patay",
+     "wikidata": "Q648535",
+     "role": "27 June 1429"
+    },
+    {
+     "name": "Charles VII of France",
+     "wikidata": "Q133372",
+     "role": "crowned at Reims, 16 July"
+    },
+    {
+     "name": "John Talbot, 1st Earl of Shrewsbury",
+     "wikidata": "Q561173",
+     "role": "captured at Patay"
+    },
+    {
+     "name": "Joan of Arc",
+     "wikidata": "Q7226",
+     "role": "at the coronation"
+    }
+   ],
+   "features": {
+    "orleans": {
+     "state": "held",
+     "held_by": "france",
+     "label": "Orléans (relieved)"
+    },
+    "patay": {
+     "active": true,
+     "state": "contested"
+    },
+    "reims": {
+     "active": true,
+     "state": "held",
+     "held_by": "france",
+     "label": "Reims (coronation, 16 July 1429)"
+    },
+    "joan-march": {
+     "active": true,
+     "line": [
+      [
+       1.9089,
+       47.9025
+      ],
+      [
+       1.6958,
+       48.0483
+      ],
+      [
+       1.9985,
+       47.9495
+      ],
+      [
+       2.3,
+       47.85
+      ],
+      [
+       2.7238,
+       47.8336
+      ],
+      [
+       3.1474,
+       47.8156
+      ],
+      [
+       3.5706,
+       47.7961
+      ],
+      [
+       3.8214,
+       48.0469
+      ],
+      [
+       4.0746,
+       48.2972
+      ],
+      [
+       4.0606,
+       48.6174
+      ],
+      [
+       4.0463,
+       48.9376
+      ],
+      [
+       4.0319,
+       49.2578
+      ]
+     ]
+    }
+   },
+   "entry": 96
+  },
+  {
+   "id": "burgundy-turns",
+   "title": "Joan taken; Burgundy changes sides",
+   "time": "May 1430 - September 1435",
+   "narrative": "Joan was captured by the Burgundians at the siege of Compiègne on 23 May 1430 and sold to the English, who tried her at Rouen under Bishop Pierre Cauchon; she was burned on 30 May 1431. The English crowned Henry VI king of France at Notre-Dame on 16 December 1431, but their fortunes now turned. Their council could not agree whether to defend Normandy, Calais or to make peace, and their demands at the congress of Arras in 1435 were unrealistic. A few days after it closed, Philip the Good, Duke of Burgundy, made peace with Charles VII, returning Paris to him. Bedford had died on 14 September 1435, and the Duke of York replaced him.",
+   "positions": {
+    "english-loire": {
+     "state": "hidden"
+    },
+    "joan": {
+     "at": [
+      2.739281,
+      49.378197
+     ],
+     "state": "captured",
+     "by": "england"
+    }
+   },
+   "moves": [
+    {
+     "unit": "joan",
+     "type": "march",
+     "path": [
+      [
+       3.921695,
+       49.212824
+      ],
+      [
+       3.0,
+       49.2
+      ],
+      [
+       2.739281,
+       49.378197
+      ]
+     ],
+     "label": "captured, 23 May 1430",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      0.333285,
+      49.66529
+     ],
+     "text": "Joan burned at Rouen, 30 May 1431",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1430,
+    "month": 5,
+    "end": {
+     "year": 1435,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     2.5,
+     49.0
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "Paris lost",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "regains Paris through Arras",
+     "show": true
+    },
+    {
+     "name": "Siege of Compiègne",
+     "wikidata": "Q668577",
+     "role": "Joan captured, 23 May 1430"
+    },
+    {
+     "name": "Congress of Arras",
+     "wikidata": "Q2092225",
+     "role": "September 1435"
+    },
+    {
+     "name": "Philip the Good",
+     "wikidata": "Q239337",
+     "role": "deserts to Charles VII"
+    },
+    {
+     "name": "Duchy of Burgundy",
+     "wikidata": "Q4712",
+     "role": "changes sides"
+    },
+    {
+     "name": "Joan of Arc",
+     "wikidata": "Q7226",
+     "role": "burned at Rouen, 1431"
+    }
+   ],
+   "features": {
+    "patay": {
+     "state": null
+    },
+    "joan-march": {
+     "active": false
+    },
+    "compiegne": {
+     "active": true,
+     "state": "captured",
+     "held_by": "england",
+     "label": "Compiègne (Joan taken, 1430)"
+    },
+    "paris": {
+     "state": "captured",
+     "held_by": "france",
+     "label": "Paris (French again, 1436)"
+    },
+    "english-france": {
+     "area": [
+      [
+       [
+        -0.233,
+        43.1243
+       ],
+       [
+        -0.3837,
+        43.0982
+       ],
+       [
+        -1.5372,
+        43.3021
+       ],
+       [
+        -1.7063,
+        43.3914
+       ],
+       [
+        -1.7387,
+        43.5416
+       ],
+       [
+        -0.7717,
+        44.9852
+       ],
+       [
+        -0.5864,
+        45.039
+       ],
+       [
+        0.542,
+        45.0475
+       ],
+       [
+        0.6906,
+        44.9894
+       ],
+       [
+        0.7502,
+        44.9206
+       ],
+       [
+        0.8837,
+        44.1493
+       ]
+      ],
+      [
+       [
+        -0.3344,
+        48.6898
+       ],
+       [
+        -0.4584,
+        48.7495
+       ],
+       [
+        -0.9356,
+        49.1143
+       ],
+       [
+        -1.2596,
+        49.0677
+       ],
+       [
+        -1.3745,
+        49.0742
+       ],
+       [
+        -1.4662,
+        49.1201
+       ],
+       [
+        -1.8125,
+        49.584
+       ],
+       [
+        -1.8215,
+        49.6874
+       ],
+       [
+        -1.7145,
+        49.7644
+       ],
+       [
+        -1.6352,
+        49.7773
+       ],
+       [
+        -1.5172,
+        49.758
+       ],
+       [
+        -0.8163,
+        49.4796
+       ],
+       [
+        -0.7546,
+        49.4987
+       ],
+       [
+        0.0214,
+        49.5696
+       ],
+       [
+        0.0223,
+        49.5703
+       ],
+       [
+        0.0568,
+        49.5874
+       ],
+       [
+        0.0969,
+        49.5982
+       ],
+       [
+        0.14,
+        49.6019
+       ],
+       [
+        0.1831,
+        49.5982
+       ],
+       [
+        0.2215,
+        49.5878
+       ],
+       [
+        1.0499,
+        49.6635
+       ],
+       [
+        1.2567,
+        49.639
+       ],
+       [
+        1.3651,
+        49.5803
+       ],
+       [
+        1.4392,
+        49.453
+       ],
+       [
+        1.2772,
+        48.722
+       ],
+       [
+        1.1363,
+        48.5713
+       ],
+       [
+        0.9429,
+        48.5302
+       ]
+      ],
+      [
+       [
+        1.9714,
+        50.7011
+       ],
+       [
+        1.7409,
+        50.8075
+       ],
+       [
+        1.7218,
+        50.8518
+       ],
+       [
+        1.7285,
+        50.9702
+       ],
+       [
+        1.7859,
+        51.0212
+       ],
+       [
+        1.8334,
+        51.0324
+       ],
+       [
+        1.9081,
+        51.0259
+       ],
+       [
+        2.1546,
+        50.9533
+       ],
+       [
+        2.2083,
+        50.9234
+       ],
+       [
+        2.226,
+        50.8952
+       ],
+       [
+        2.2193,
+        50.8503
+       ],
+       [
+        2.1082,
+        50.7368
+       ],
+       [
+        2.0487,
+        50.7052
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 105
+  },
+  {
+   "id": "normandy-lost",
+   "title": "Normandy lost: Formigny",
+   "time": "1449 - 1450",
+   "narrative": "Truces gave Charles VII time to build a professional army and the finest artillery in the world, and a castle that once needed a long siege could now fall in days. By 1449 the French had retaken Rouen. On 15 April 1450 an English army sent to relieve Caen was caught at Formigny by the Count of Clermont's French army and was close to winning when Arthur de Richemont's force fell on its flank and rear and routed it. Normandy, the last of the Lancastrian conquests in the north, was lost, and Charles VII turned his efforts to Gascony, the last province still in English hands.",
+   "positions": {
+    "joan": {
+     "state": "hidden"
+    },
+    "english-relief": {
+     "at": [
+      -0.939185,
+      49.355206
+     ],
+     "state": "routed"
+    },
+    "french-clermont": {
+     "at": [
+      -0.81497,
+      49.319234
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "english-relief",
+     "type": "march",
+     "path": [
+      [
+       -1.62496,
+       49.570584
+      ],
+      [
+       -1.3,
+       49.5
+      ],
+      [
+       -0.939185,
+       49.355206
+      ]
+     ],
+     "label": "relief of Caen",
+     "conjectural": true
+    },
+    {
+     "unit": "french-clermont",
+     "type": "advance",
+     "path": [
+      [
+       -0.638722,
+       49.091408
+      ],
+      [
+       -0.6,
+       49.25
+      ],
+      [
+       -0.81497,
+       49.319234
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1449,
+    "end": {
+     "year": 1450,
+     "month": 4,
+     "day": 15
+    }
+   },
+   "camera": {
+    "center": [
+     0.0,
+     48.9
+    ],
+    "zoom": 5.7
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "Normandy lost",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "reconquers Normandy",
+     "show": true
+    },
+    {
+     "name": "Battle of Formigny",
+     "wikidata": "Q1140646",
+     "role": "French victory, 15 April 1450"
+    },
+    {
+     "name": "Charles VII of France",
+     "wikidata": "Q133372",
+     "role": "reorganised army and artillery"
+    }
+   ],
+   "features": {
+    "compiegne": {
+     "state": null
+    },
+    "verneuil": {
+     "state": null
+    },
+    "rouen": {
+     "state": "captured",
+     "held_by": "france",
+     "label": "Rouen (French again, 1449)"
+    },
+    "formigny": {
+     "active": true,
+     "state": "contested"
+    },
+    "english-france": {
+     "area": [
+      [
+       [
+        -0.233,
+        43.1243
+       ],
+       [
+        -0.3837,
+        43.0982
+       ],
+       [
+        -1.5372,
+        43.3021
+       ],
+       [
+        -1.7063,
+        43.3914
+       ],
+       [
+        -1.7387,
+        43.5416
+       ],
+       [
+        -0.7717,
+        44.9852
+       ],
+       [
+        -0.5864,
+        45.039
+       ],
+       [
+        0.542,
+        45.0475
+       ],
+       [
+        0.6906,
+        44.9894
+       ],
+       [
+        0.7502,
+        44.9206
+       ],
+       [
+        0.8837,
+        44.1493
+       ]
+      ],
+      [
+       [
+        2.0487,
+        50.7052
+       ],
+       [
+        1.9714,
+        50.7011
+       ],
+       [
+        1.7409,
+        50.8075
+       ],
+       [
+        1.7218,
+        50.8518
+       ],
+       [
+        1.7285,
+        50.9702
+       ],
+       [
+        1.7859,
+        51.0212
+       ],
+       [
+        1.8334,
+        51.0324
+       ],
+       [
+        1.9081,
+        51.0259
+       ],
+       [
+        2.1546,
+        50.9533
+       ],
+       [
+        2.2083,
+        50.9234
+       ],
+       [
+        2.226,
+        50.8952
+       ],
+       [
+        2.2193,
+        50.8503
+       ],
+       [
+        2.1082,
+        50.7368
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 115
+  },
+  {
+   "id": "bordeaux",
+   "title": "Bordeaux falls twice",
+   "time": "June 1451 - October 1452",
+   "narrative": "With Normandy secured, Charles turned to Gascony, the last English province. Bordeaux, its capital, surrendered to the French on 30 June 1451. The Gascons, who had little love for French rule, still felt English, and on 23 October 1452 John Talbot, the old commander of Patay and Orléans, returned with an army and took Bordeaux back. The French then marched on the province again.",
+   "positions": {
+    "english-relief": {
+     "state": "hidden"
+    },
+    "french-clermont": {
+     "state": "hidden"
+    },
+    "french-1451": {
+     "at": [
+      -0.503941,
+      44.859216
+     ],
+     "state": "engaged"
+    },
+    "talbot": {
+     "at": [
+      -0.643456,
+      44.81425
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "french-1451",
+     "type": "advance",
+     "path": [
+      [
+       -0.072711,
+       44.886196
+      ],
+      [
+       0.1,
+       44.9
+      ],
+      [
+       -0.503941,
+       44.859216
+      ]
+     ],
+     "label": "Bordeaux surrenders, 30 June 1451",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1451,
+    "month": 6,
+    "end": {
+     "year": 1452,
+     "month": 10,
+     "day": 23
+    }
+   },
+   "camera": {
+    "center": [
+     0.8,
+     47.6
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "Gascony lost, then briefly regained",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "takes Bordeaux, 30 June 1451",
+     "show": true
+    },
+    {
+     "name": "John Talbot, 1st Earl of Shrewsbury",
+     "wikidata": "Q561173",
+     "role": "retakes Bordeaux, 23 October 1452"
+    },
+    {
+     "name": "Charles VII of France",
+     "wikidata": "Q133372",
+     "role": "conquers Gascony"
+    }
+   ],
+   "features": {
+    "formigny": {
+     "state": null
+    },
+    "bordeaux": {
+     "state": "captured",
+     "held_by": "france",
+     "label": "Bordeaux (French 1451; Talbot, 1452)"
+    },
+    "english-france": {
+     "area": [
+      [
+       2.1082,
+       50.7368
+      ],
+      [
+       2.0487,
+       50.7052
+      ],
+      [
+       1.9714,
+       50.7011
+      ],
+      [
+       1.7409,
+       50.8075
+      ],
+      [
+       1.7218,
+       50.8518
+      ],
+      [
+       1.7285,
+       50.9702
+      ],
+      [
+       1.7859,
+       51.0212
+      ],
+      [
+       1.8334,
+       51.0324
+      ],
+      [
+       1.9081,
+       51.0259
+      ],
+      [
+       2.1546,
+       50.9533
+      ],
+      [
+       2.2083,
+       50.9234
+      ],
+      [
+       2.226,
+       50.8952
+      ],
+      [
+       2.2193,
+       50.8503
+      ]
+     ]
+    }
+   },
+   "entry": 117
+  },
+  {
+   "id": "castillon",
+   "title": "Castillon and the end",
+   "time": "October 1452 - October 1453",
+   "narrative": "Talbot was persuaded to attack the French at Castillon, near Bordeaux, on 17 July 1453. The French seemed to retreat to their camp, which Charles VII's ordnance officer Jean Bureau had laid out with care, and when the guns opened fire the English suffered terrible losses; Talbot and his son were killed. Bordeaux surrendered for the last time on 19 October. England and France remained formally at war for another twenty years, but no more fighting took place. Of all the English conquests only Calais remained, until 1558.",
+   "positions": {
+    "french-1451": {
+     "state": "hidden"
+    },
+    "talbot": {
+     "at": [
+      -0.069632,
+      44.833684
+     ],
+     "state": "destroyed"
+    },
+    "french-camp": {
+     "at": [
+      0.019167,
+      44.860663
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "talbot",
+     "type": "march",
+     "path": [
+      [
+       -0.643456,
+       44.81425
+      ],
+      [
+       -0.3,
+       44.85
+      ],
+      [
+       -0.069632,
+       44.833684
+      ]
+     ],
+     "label": "17 July 1453",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      0.854539,
+      50.682684
+     ],
+     "text": "Calais stays English until 1558",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1452,
+    "month": 10,
+    "end": {
+     "year": 1453,
+     "month": 10,
+     "day": 19
+    }
+   },
+   "camera": {
+    "center": [
+     -0.3,
+     45.4
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "keeps only the Pale of Calais",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "victorious",
+     "show": true
+    },
+    {
+     "name": "Battle of Castillon",
+     "wikidata": "Q932613",
+     "role": "French victory, 17 July 1453"
+    },
+    {
+     "name": "John Talbot, 1st Earl of Shrewsbury",
+     "wikidata": "Q561173",
+     "role": "killed at Castillon"
+    },
+    {
+     "name": "Charles VII of France",
+     "wikidata": "Q133372",
+     "role": "victor"
+    }
+   ],
+   "features": {
+    "castillon": {
+     "active": true,
+     "state": "contested"
+    },
+    "castillon-route": {
+     "active": true,
+     "line": [
+      [
+       -0.58,
+       44.8412
+      ],
+      [
+       -0.3,
+       44.85
+      ],
+      [
+       -0.0189,
+       44.8517
+      ]
+     ]
+    },
+    "bordeaux": {
+     "state": "captured",
+     "held_by": "france",
+     "label": "Bordeaux (French, 19 Oct 1453)"
+    },
+    "english-france": {
+     "area": [
+      [
+       [
+        -1.4715,
+        43.2967
+       ],
+       [
+        -1.6266,
+        43.3308
+       ],
+       [
+        -1.7278,
+        43.423
+       ],
+       [
+        -1.739,
+        43.5407
+       ],
+       [
+        -0.8317,
+        44.927
+       ],
+       [
+        -0.6695,
+        45.0287
+       ],
+       [
+        -0.5049,
+        45.0318
+       ],
+       [
+        -0.3352,
+        44.9364
+       ],
+       [
+        -0.3023,
+        44.8224
+       ],
+       [
+        -0.7896,
+        43.6521
+       ],
+       [
+        -0.8959,
+        43.546
+       ],
+       [
+        -1.3171,
+        43.3326
+       ]
+      ],
+      [
+       [
+        2.0487,
+        50.7052
+       ],
+       [
+        1.9714,
+        50.7011
+       ],
+       [
+        1.7409,
+        50.8075
+       ],
+       [
+        1.7218,
+        50.8518
+       ],
+       [
+        1.7285,
+        50.9702
+       ],
+       [
+        1.7859,
+        51.0212
+       ],
+       [
+        1.8334,
+        51.0324
+       ],
+       [
+        1.9081,
+        51.0259
+       ],
+       [
+        2.1546,
+        50.9533
+       ],
+       [
+        2.2083,
+        50.9234
+       ],
+       [
+        2.226,
+        50.8952
+       ],
+       [
+        2.2193,
+        50.8503
+       ],
+       [
+        2.1082,
+        50.7368
+       ]
+      ]
+     ]
+    }
+   },
+   "entry": 118
+  }
+ ]
+}

@@ -1,0 +1,1195 @@
+{
+ "schema": 3,
+ "slug": "attack-on-pearl-harbor",
+ "kind": "naval_battle",
+ "entity": {
+  "name": "Attack on Pearl Harbor",
+  "wikidata": "Q52418"
+ },
+ "title": "Attack on Pearl Harbor",
+ "date_label": "7 December 1941",
+ "year": 1941,
+ "intro": "On the morning of 7 December 1941 the United States and Japan were not at war, and the US Pacific Fleet lay at its moorings in Pearl Harbor on Oahu. Admiral Isoroku Yamamoto had planned a pre-emptive strike to keep that fleet from interfering with Japan's planned advance into Southeast Asia, and Vice Admiral Chuichi Nagumo's six carriers launched it in two waves, 353 aircraft in all, together with five midget submarines. In about ninety minutes four battleships were sunk and every other one damaged, but the carriers, the oil tanks and the repair yards survived. The map follows the raid from the midget submarines off the harbor mouth to the withdrawal.",
+ "outcome": "Japanese tactical victory: four battleships sunk and 2,403 Americans killed, but carriers and shore facilities were spared; the US entered the war.",
+ "uncertainty": "Berth positions of individual ships, the flight routes of each group, the exact timings of phases not given in the sources, and the position of the carrier force are reconstructed from the general mainstream account and marked conjectural. The sources also disagree on whether Fuchida and Genda urged a third strike, and Fuchida's postwar claims are disputed.",
+ "sources": [
+  {
+   "title": "Attack on Pearl Harbor — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "j",
+   "name": "Empire of Japan",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Empire of Japan",
+    "wikidata": "Q188712"
+   },
+   "commanders": [
+    {
+     "name": "Isoroku Yamamoto",
+     "wikidata": "Q152325",
+     "role": "Combined Fleet"
+    },
+    {
+     "name": "Chūichi Nagumo",
+     "wikidata": "Q295839",
+     "role": "Carrier striking force"
+    },
+    {
+     "name": "Mitsuo Fuchida",
+     "wikidata": "Q116351",
+     "role": "First wave leader"
+    }
+   ],
+   "strength": "6 carriers, 414 aircraft (353 in the raid), 5 midget submarines",
+   "losses": "29 aircraft, 5 midget submarines, 129 killed"
+  },
+  {
+   "id": "u",
+   "name": "United States",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   },
+   "commanders": [
+    {
+     "name": "Husband E. Kimmel",
+     "wikidata": "Q353110",
+     "role": "Pacific Fleet"
+    },
+    {
+     "name": "Walter Short",
+     "wikidata": "Q954591",
+     "role": "Army, Hawaii"
+    }
+   ],
+   "strength": "8 battleships, 390 aircraft",
+   "losses": "2,403 killed, 4 battleships sunk, 188 aircraft destroyed"
+  }
+ ],
+ "units": [
+  {
+   "id": "j-carriers",
+   "side": "j",
+   "kind": "fleet",
+   "label": "Kido Butai: six carriers",
+   "strength": "6 carriers, 2 battleships, 2 heavy cruisers"
+  },
+  {
+   "id": "j-subs",
+   "side": "j",
+   "kind": "fleet",
+   "label": "Submarines with midgets",
+   "strength": "5 carrier I-boats, 5 midgets"
+  },
+  {
+   "id": "j-midgets",
+   "side": "j",
+   "kind": "ship",
+   "label": "Midget submarines",
+   "strength": "5 midget submarines",
+   "strength_n": 5
+  },
+  {
+   "id": "j-w1-zero",
+   "side": "j",
+   "kind": "group",
+   "label": "Zeros, first wave",
+   "strength": "43",
+   "strength_n": 43
+  },
+  {
+   "id": "j-w1-level",
+   "side": "j",
+   "kind": "group",
+   "label": "Level bombers",
+   "strength": "49",
+   "strength_n": 49
+  },
+  {
+   "id": "j-w1-torp",
+   "side": "j",
+   "kind": "group",
+   "label": "Torpedo bombers",
+   "strength": "40",
+   "strength_n": 40
+  },
+  {
+   "id": "j-w1-dive",
+   "side": "j",
+   "kind": "group",
+   "label": "Dive bombers, first wave",
+   "strength": "51",
+   "strength_n": 51
+  },
+  {
+   "id": "j-fuchida",
+   "side": "j",
+   "kind": "commander",
+   "label": "Fuchida"
+  },
+  {
+   "id": "j-w2-level",
+   "side": "j",
+   "kind": "group",
+   "label": "Level bombers, 2nd wave",
+   "strength": "54",
+   "strength_n": 54
+  },
+  {
+   "id": "j-w2-dive",
+   "side": "j",
+   "kind": "group",
+   "label": "Dive bombers, 2nd wave",
+   "strength": "81",
+   "strength_n": 81
+  },
+  {
+   "id": "j-w2-zero",
+   "side": "j",
+   "kind": "group",
+   "label": "Zeros, 2nd wave",
+   "strength": "36",
+   "strength_n": 36
+  },
+  {
+   "id": "u-ward",
+   "side": "u",
+   "kind": "warship",
+   "label": "USS Ward"
+  },
+  {
+   "id": "u-monaghan",
+   "side": "u",
+   "kind": "warship",
+   "label": "USS Monaghan"
+  },
+  {
+   "id": "u-row",
+   "side": "u",
+   "kind": "fleet",
+   "label": "Battleship Row",
+   "strength": "Arizona, West Virginia, Oklahoma, Tennessee, Maryland"
+  },
+  {
+   "id": "u-nevada",
+   "side": "u",
+   "kind": "warship",
+   "label": "USS Nevada"
+  },
+  {
+   "id": "u-california",
+   "side": "u",
+   "kind": "warship",
+   "label": "USS California"
+  },
+  {
+   "id": "u-utah",
+   "side": "u",
+   "kind": "ship",
+   "label": "Target ship Utah"
+  },
+  {
+   "id": "u-yard",
+   "side": "u",
+   "kind": "fleet",
+   "label": "Navy Yard: cruisers, dry dock",
+   "strength": "Helena, Raleigh, Cassin, Downes"
+  },
+  {
+   "id": "u-ford-air",
+   "side": "u",
+   "kind": "group",
+   "label": "Ford Island air station"
+  },
+  {
+   "id": "u-hickam",
+   "side": "u",
+   "kind": "group",
+   "label": "Hickam Field"
+  },
+  {
+   "id": "u-wheeler",
+   "side": "u",
+   "kind": "group",
+   "label": "Wheeler Field"
+  },
+  {
+   "id": "u-kaneohe",
+   "side": "u",
+   "kind": "group",
+   "label": "Kaneohe air station"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "ford",
+   "kind": "island",
+   "label": "Ford Island",
+   "area": [
+    [
+     -157.954298,
+     21.365303
+    ],
+    [
+     -157.955626,
+     21.368073
+    ],
+    [
+     -157.957296,
+     21.370508
+    ],
+    [
+     -157.959194,
+     21.372441
+    ],
+    [
+     -157.961192,
+     21.373741
+    ],
+    [
+     -157.963153,
+     21.374319
+    ],
+    [
+     -157.964944,
+     21.374136
+    ],
+    [
+     -157.966441,
+     21.373204
+    ],
+    [
+     -157.967544,
+     21.371588
+    ],
+    [
+     -157.968178,
+     21.369396
+    ],
+    [
+     -157.968298,
+     21.366778
+    ],
+    [
+     -157.967897,
+     21.363914
+    ],
+    [
+     -157.967002,
+     21.360997
+    ],
+    [
+     -157.965674,
+     21.358227
+    ],
+    [
+     -157.964004,
+     21.355792
+    ],
+    [
+     -157.962106,
+     21.353859
+    ],
+    [
+     -157.960108,
+     21.352559
+    ],
+    [
+     -157.958147,
+     21.351981
+    ],
+    [
+     -157.956356,
+     21.352164
+    ],
+    [
+     -157.954859,
+     21.353096
+    ],
+    [
+     -157.953756,
+     21.354712
+    ],
+    [
+     -157.953122,
+     21.356904
+    ],
+    [
+     -157.953002,
+     21.359522
+    ],
+    [
+     -157.953403,
+     21.362386
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "row",
+   "kind": "label",
+   "label": "Battleship Row",
+   "at": [
+    -157.953118,
+    21.361801
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "entrance",
+   "kind": "label",
+   "label": "Harbor entrance channel",
+   "at": [
+    -157.968897,
+    21.325352
+   ]
+  },
+  {
+   "id": "navy-yard",
+   "kind": "site",
+   "label": "Navy Yard",
+   "at": [
+    -157.943944,
+    21.3493
+   ]
+  },
+  {
+   "id": "hickam",
+   "kind": "site",
+   "label": "Hickam Field",
+   "at": [
+    -157.952857,
+    21.326278
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "midgets",
+   "title": "Midget submarines off the entrance",
+   "time": "01:00–06:37",
+   "narrative": "Five fleet submarines that had left Kure on 25 November reached the waters off Oahu and, about one in the morning of 7 December, released their midget submarines a few miles from the harbor mouth. At 03:42 the minesweeper Condor saw a periscope near the entrance buoy and passed the warning to the destroyer Ward. Ward sank another midget at 06:37, the first American shots of the Pacific war, but nothing in the fleet was stirred to alert. Far to the north the carrier force was already turning into its launch position.",
+   "positions": {
+    "j-carriers": {
+     "at": [
+      -157.98962,
+      21.902742
+     ],
+     "facing": 180,
+     "width": 2000,
+     "depth": 800,
+     "state": "ready",
+     "frame": false,
+     "conjectural": true
+    },
+    "j-subs": {
+     "at": [
+      -157.985757,
+      21.264225
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 200,
+     "state": "hidden",
+     "frame": true
+    },
+    "j-midgets": {
+     "at": [
+      -157.969341,
+      21.32358
+     ],
+     "facing": 20,
+     "width": 120,
+     "depth": 60,
+     "state": "ready",
+     "frame": true,
+     "conjectural": true
+    },
+    "u-ward": {
+     "at": [
+      -157.973204,
+      21.321781
+     ],
+     "facing": 200,
+     "width": 60,
+     "depth": 40,
+     "state": "ready"
+    },
+    "u-row": {
+     "at": [
+      -157.954373,
+      21.361801
+     ],
+     "facing": 345,
+     "width": 90,
+     "depth": 800,
+     "conjectural": true
+    },
+    "u-nevada": {
+     "at": [
+      -157.954856,
+      21.368996
+     ],
+     "facing": 345,
+     "width": 60,
+     "depth": 190,
+     "conjectural": true
+    },
+    "u-california": {
+     "at": [
+      -157.955242,
+      21.354606
+     ],
+     "facing": 345,
+     "width": 60,
+     "depth": 190,
+     "conjectural": true
+    },
+    "u-utah": {
+     "at": [
+      -157.966927,
+      21.367197
+     ],
+     "facing": 345,
+     "width": 60,
+     "depth": 180,
+     "conjectural": true
+    },
+    "u-yard": {
+     "at": [
+      -157.943944,
+      21.3493
+     ],
+     "facing": 0,
+     "width": 200,
+     "depth": 120,
+     "conjectural": true
+    },
+    "u-ford-air": {
+     "at": [
+      -157.961133,
+      21.365848
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 200,
+     "conjectural": true
+    },
+    "u-hickam": {
+     "at": [
+      -157.952857,
+      21.327717
+     ],
+     "facing": 0,
+     "width": 600,
+     "depth": 300,
+     "conjectural": true
+    },
+    "u-wheeler": {
+     "at": [
+      -158.03462,
+      21.46927
+     ],
+     "facing": 0,
+     "width": 600,
+     "depth": 250,
+     "frame": false,
+     "conjectural": true,
+     "state": "hidden"
+    },
+    "u-kaneohe": {
+     "at": [
+      -157.769447,
+      21.444988
+     ],
+     "facing": 0,
+     "width": 600,
+     "depth": 250,
+     "frame": false,
+     "conjectural": true,
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-midgets",
+     "type": "advance",
+     "path": [
+      [
+       -157.975135,
+       21.298399
+      ],
+      [
+       -157.969341,
+       21.32358
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -157.973204,
+      21.318184
+     ],
+     "text": "Ward sinks a midget, 06:37",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "approach",
+   "title": "The first wave comes in",
+   "time": "Before 07:48",
+   "narrative": "The first wave of 183 aircraft, led by Commander Mitsuo Fuchida, took off from six carriers north of Oahu; six failed to leave the decks. It held 49 high-level bombers with armor-piercing bombs, 40 torpedo bombers, 51 dive bombers and 43 Zero fighters. Army radar at the north end of the island picked the formation up, but a newly posted officer took it for six B-17s due from California. Small civilian aircraft met on the way were shot down. Nothing reached the ships in time.",
+   "positions": {
+    "j-carriers": {
+     "at": [
+      -157.98962,
+      21.857776
+     ]
+    },
+    "j-w1-zero": {
+     "at": [
+      -157.999277,
+      21.516034
+     ],
+     "facing": 180,
+     "width": 900,
+     "depth": 200,
+     "state": "ready",
+     "frame": true,
+     "conjectural": true
+    },
+    "j-w1-level": {
+     "at": [
+      -158.001208,
+      21.502545
+     ],
+     "facing": 180,
+     "width": 800,
+     "depth": 250,
+     "state": "ready",
+     "frame": true,
+     "conjectural": true
+    },
+    "j-w1-torp": {
+     "at": [
+      -157.995414,
+      21.493551
+     ],
+     "facing": 180,
+     "width": 700,
+     "depth": 250,
+     "state": "ready",
+     "frame": true,
+     "conjectural": true
+    },
+    "j-w1-dive": {
+     "at": [
+      -157.98962,
+      21.511538
+     ],
+     "facing": 180,
+     "width": 800,
+     "depth": 250,
+     "state": "ready",
+     "frame": true,
+     "conjectural": true
+    },
+    "j-fuchida": {
+     "with": "j-w1-level"
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-carriers",
+     "type": "advance",
+     "path": [
+      [
+       -157.98962,
+       21.902742
+      ],
+      [
+       -157.98962,
+       21.857776
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -157.984792,
+      21.475565
+     ],
+     "text": "Radar contact taken for friendly B-17s",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "opening",
+   "title": "07:48: the airfields go first",
+   "time": "07:48",
+   "narrative": "The attack opened at 07:48 with Kaneohe, and the dive bombers and fighters then fell on the air bases, Hickam Field, the largest, and Wheeler Field, the main Army fighter base. American aircraft stood in rows on the ramps, packed wingtip to wingtip as a guard against sabotage. Almost none could take off. Eight Army pilots eventually got airborne during the raid, and six were credited with kills.",
+   "positions": {
+    "j-w1-dive": {
+     "at": [
+      -158.026316,
+      21.463874
+     ],
+     "state": "engaged"
+    },
+    "j-w1-zero": {
+     "at": [
+      -157.772344,
+      21.448585
+     ],
+     "state": "engaged",
+     "frame": false
+    },
+    "u-wheeler": {
+     "state": "engaged",
+     "frame": true
+    },
+    "u-kaneohe": {
+     "state": "engaged",
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-w1-dive",
+     "type": "attack",
+     "path": [
+      [
+       -157.98962,
+       21.511538
+      ],
+      [
+       -158.026316,
+       21.463874
+      ]
+     ]
+    },
+    {
+     "unit": "j-w1-zero",
+     "type": "attack",
+     "path": [
+      [
+       -157.999277,
+       21.516034
+      ],
+      [
+       -157.772344,
+       21.448585
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -158.03462,
+      21.46927
+     ],
+     "text": "Wheeler Field struck",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      -157.769447,
+      21.444988
+     ],
+     "text": "Kaneohe struck first, 07:48",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "torpedoes",
+   "title": "Torpedoes into Battleship Row",
+   "time": "c. 07:55",
+   "narrative": "Slow torpedo bombers led the assault on the harbor itself, using the first minutes of surprise to hit the battleships moored off Ford Island. Of 40 torpedoes dropped, 13 struck battleships and four struck other ships. West Virginia took seven, with the last tearing away her rudder, and Oklahoma four, the last two above her armor belt, so she capsized. California took two torpedoes and two bombs, and the target ship Utah was holed twice. The light cruiser Helena was torpedoed, and the shock capsized the minelayer Oglala moored by her.",
+   "positions": {
+    "u-wheeler": {
+     "state": "hidden"
+    },
+    "u-kaneohe": {
+     "state": "hidden"
+    },
+    "j-w1-zero": {
+     "at": [
+      -157.963547,
+      21.357754
+     ],
+     "frame": true
+    },
+    "j-w1-level": {
+     "at": [
+      -157.975135,
+      21.403619
+     ]
+    },
+    "j-w1-torp": {
+     "at": [
+      -157.949062,
+      21.347862
+     ],
+     "facing": 315,
+     "state": "engaged"
+    },
+    "u-row": {
+     "state": "engaged"
+    },
+    "u-california": {
+     "state": "engaged"
+    },
+    "u-utah": {
+     "state": "engaged"
+    },
+    "u-yard": {
+     "state": "engaged"
+    },
+    "j-w1-dive": {
+     "at": [
+      -157.963547,
+      21.370345
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-w1-zero",
+     "type": "attack",
+     "path": [
+      [
+       -157.772344,
+       21.448585
+      ],
+      [
+       -157.963547,
+       21.357754
+      ]
+     ]
+    },
+    {
+     "unit": "j-w1-level",
+     "type": "advance",
+     "path": [
+      [
+       -158.001208,
+       21.502545
+      ],
+      [
+       -157.975135,
+       21.403619
+      ]
+     ]
+    },
+    {
+     "unit": "j-w1-torp",
+     "type": "attack",
+     "path": [
+      [
+       -157.995414,
+       21.493551
+      ],
+      [
+       -157.949062,
+       21.347862
+      ]
+     ]
+    },
+    {
+     "unit": "j-w1-dive",
+     "type": "attack",
+     "path": [
+      [
+       -158.026316,
+       21.463874
+      ],
+      [
+       -157.963547,
+       21.370345
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -157.959201,
+      21.360902
+     ],
+     "text": "Oklahoma capsizes",
+     "kind": "death",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "bombs",
+   "title": "Armor-piercing bombs and Arizona",
+   "time": "Soon after",
+   "narrative": "The level bombers followed with 800 kg armor-piercing bombs. About eight of the 49 hit their battleship targets; some broke up on impact, one detonated on an unarmored deck and one was a dud. One bomb modified from a naval shell reached the forward magazine of Arizona. The explosion killed nearly half of all Americans lost in the raid. Maryland was hit by two such shells without grave damage. Men woke to alarms and ran to stations while ammunition lockers stayed locked and few guns were manned.",
+   "positions": {
+    "j-w1-level": {
+     "at": [
+      -157.955822,
+      21.360452
+     ],
+     "facing": 0,
+     "state": "engaged"
+    },
+    "u-row": {
+     "state": "burning"
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-w1-level",
+     "type": "attack",
+     "path": [
+      [
+       -157.975135,
+       21.403619
+      ],
+      [
+       -157.955822,
+       21.360452
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -157.95389,
+      21.365398
+     ],
+     "text": "Arizona magazine explodes",
+     "kind": "death",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "harbor",
+   "title": "Fire, flooding and a ship under way",
+   "time": "Until about 09:10",
+   "narrative": "Nevada, already torpedoed and burning, got under way and tried to leave. Bombers followed her and hit her with 250 lb bombs, so she was beached at 09:10 to keep the channel from being blocked. In the dry dock at the yard the destroyers Cassin and Downes were gutted when bombs reached their fuel; burning oil rose as the dock was flooded, and Cassin rolled against Downes. Shaw's forward magazine went up after two bombs. The repair ship Vestal and the cruiser Raleigh were also hit.",
+   "positions": {
+    "u-nevada": {
+     "at": [
+      -157.96403,
+      21.333472
+     ],
+     "facing": 200,
+     "state": "burning"
+    },
+    "u-yard": {
+     "state": "burning"
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-nevada",
+     "type": "retreat",
+     "path": [
+      [
+       -157.954856,
+       21.368996
+      ],
+      [
+       -157.96403,
+       21.333472
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -157.965478,
+      21.331674
+     ],
+     "text": "Nevada beached, 09:10",
+     "kind": "event",
+     "conjectural": true
+    },
+    {
+     "at": [
+      -157.943944,
+      21.3493
+     ],
+     "text": "Cassin and Downes burned out",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "second-wave",
+   "title": "The second wave",
+   "time": "From about 08:40",
+   "narrative": "The second wave of 171 aircraft, under Lieutenant-Commander Shigekazu Shimazaki, held 54 high-level bombers, 81 dive bombers and 36 fighters; four failed to launch. It split into three groups that arrived almost together from several directions, one against Kaneohe and the rest at Pearl Harbor proper. Half the bombers went for Kaneohe, Ford Island and Barbers Point and half for Hickam; the dive bombers hunted for carriers and cruisers. American anti-aircraft fire was by now far stronger, and two-thirds of Japan's losses came in this wave.",
+   "positions": {
+    "j-w2-level": {
+     "at": [
+      -157.952857,
+      21.327717
+     ],
+     "facing": 180,
+     "width": 800,
+     "depth": 250,
+     "state": "engaged",
+     "frame": true,
+     "conjectural": true
+    },
+    "j-w2-dive": {
+     "at": [
+      -157.963064,
+      21.353257
+     ],
+     "facing": 90,
+     "width": 800,
+     "depth": 250,
+     "state": "engaged",
+     "frame": true,
+     "conjectural": true
+    },
+    "j-w2-zero": {
+     "at": [
+      -157.957753,
+      21.341566
+     ],
+     "facing": 90,
+     "width": 800,
+     "depth": 200,
+     "state": "engaged",
+     "frame": true,
+     "conjectural": true
+    },
+    "u-hickam": {
+     "state": "burning"
+    },
+    "u-ford-air": {
+     "state": "burning"
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-w2-level",
+     "type": "attack",
+     "path": [
+      [
+       -157.941337,
+       21.426102
+      ],
+      [
+       -157.952857,
+       21.327717
+      ]
+     ]
+    },
+    {
+     "unit": "j-w2-dive",
+     "type": "attack",
+     "path": [
+      [
+       -158.01859,
+       21.381136
+      ],
+      [
+       -157.963064,
+       21.353257
+      ]
+     ]
+    },
+    {
+     "unit": "j-w2-zero",
+     "type": "attack",
+     "path": [
+      [
+       -158.008934,
+       21.33617
+      ],
+      [
+       -157.957753,
+       21.341566
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "midget-end",
+   "title": "Monaghan and the last midgets",
+   "time": "08:43",
+   "narrative": "A midget submarine inside the harbor, on the north side of Ford Island, missed the tender Curtiss with its first torpedo and the destroyer Monaghan with its second before Monaghan sank it at 08:43. Another, Ha-19, grounded twice, and its officer, Ensign Kazuo Sakamaki, swam ashore and was taken prisoner the next day, the first Japanese captured. A fourth was damaged by depth charges and abandoned; it was found outside the harbor only in 1960.",
+   "positions": {
+    "j-midgets": {
+     "at": [
+      -157.962581,
+      21.377539
+     ],
+     "facing": 0,
+     "state": "sunk"
+    },
+    "u-monaghan": {
+     "at": [
+      -157.959684,
+      21.381136
+     ],
+     "facing": 180,
+     "width": 60,
+     "depth": 40,
+     "state": "engaged",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-midgets",
+     "type": "advance",
+     "path": [
+      [
+       -157.969341,
+       21.32358
+      ],
+      [
+       -157.962581,
+       21.377539
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -157.962581,
+      21.378438
+     ],
+     "text": "Midget sunk by Monaghan, 08:43",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "withdraw",
+   "title": "Ninety minutes, then Nagumo turns away",
+   "time": "After 09:00",
+   "narrative": "About ninety minutes after it began, the attack was over. Nagumo recovered his aircraft and withdrew. Fuchida and others are said to have urged a third strike on the dock yards and oil tanks, though Genda denied asking and historians doubt Fuchida's later account. The five other carrier captains reported they could do it, but Nagumo weighed the stronger anti-aircraft fire, the unknown whereabouts of the three American carriers, the risk of American land-based bombers, and night landings. So the oil and the repair shops were spared.",
+   "positions": {
+    "j-w1-level": {
+     "at": [
+      -157.98962,
+      21.632946
+     ],
+     "state": "ready",
+     "frame": false
+    },
+    "j-w2-level": {
+     "at": [
+      -157.98962,
+      21.650933
+     ],
+     "facing": 0,
+     "state": "ready",
+     "frame": false
+    },
+    "j-carriers": {
+     "at": [
+      -157.98962,
+      21.920729
+     ],
+     "facing": 0
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-w1-level",
+     "type": "retreat",
+     "path": [
+      [
+       -157.955822,
+       21.360452
+      ],
+      [
+       -157.98962,
+       21.632946
+      ]
+     ]
+    },
+    {
+     "unit": "j-w2-level",
+     "type": "retreat",
+     "path": [
+      [
+       -157.952857,
+       21.327717
+      ],
+      [
+       -157.98962,
+       21.650933
+      ]
+     ]
+    },
+    {
+     "unit": "j-carriers",
+     "type": "retreat",
+     "path": [
+      [
+       -157.98962,
+       21.857776
+      ],
+      [
+       -157.98962,
+       21.920729
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -157.949062,
+      21.355955
+     ],
+     "text": "Yard and oil tanks left untouched",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "toll",
+   "title": "The harbor after the raid",
+   "time": "Evening",
+   "narrative": "Of the eight battleships present, all were damaged and four were sunk: Arizona, Oklahoma, California and West Virginia. Utah, the target ship, was lost too. All but Arizona and Utah were later refloated, and six battleships returned to service. In all 2,403 Americans were killed and 1,178 wounded. Of 402 American aircraft on Hawaii 188 were destroyed. Japan lost 29 aircraft, five midget submarines and 129 men killed. The three American carriers were at sea, and the war the raid began was now fully joined.",
+   "positions": {
+    "u-row": {
+     "state": "destroyed"
+    },
+    "u-california": {
+     "state": "sunk"
+    },
+    "u-utah": {
+     "state": "sunk"
+    },
+    "u-nevada": {
+     "state": "aground"
+    }
+   }
+  }
+ ]
+}

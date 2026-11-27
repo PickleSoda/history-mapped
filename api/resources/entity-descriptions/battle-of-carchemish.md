@@ -1,0 +1,11 @@
+---
+wikidata: Q633560
+name: Battle of Carchemish
+---
+The Battle of Carchemish was fought around 605 BCE at Carchemish, a trading city on the west bank of the Euphrates, on the modern border between Syria and Turkey. An Egyptian army led by Necho II, standing beside the last remnant of the Assyrian state, faced a Babylonian and Median force commanded by Nebuchadnezzar II. The Babylonians won decisively. The defeat ended Egyptian influence in the Levant and left Babylon free to extend its rule to the borders of Egypt.
+
+The background is the collapse of Assyria. Nineveh fell to Babylon and the Medes in 612 BCE, and the Assyrians withdrew to Harran, which was taken in 609 BCE. Ashur-Uballit II then fled to Carchemish and appealed to Egypt. Necho II, king since about 610 or 609 BCE, had been rebuilding Egyptian influence over the Levant and now saw Assyria as a useful buffer. On his march north he defeated and killed Josiah of Judah at Megiddo and installed Jehoiakim as an Egyptian vassal. The attempt to retake Harran then failed, and Necho returned to Egypt before coming back to defend Carchemish.
+
+What is known of the fighting is very little. The Nebuchadnezzar Chronicle says the prince crossed the river to attack the Egyptian army at Carchemish, that the Egyptians withdrew before him and were decisively defeated, and that the rest of them were overtaken at Hamath, where Nebuchadnezzar took the whole district. The Book of Jeremiah also records the defeat on the banks of the Euphrates. Nabopolassar was still king, so Nebuchadnezzar acted as field commander. No Egyptian texts or images survive, and no source gives the size of either army or the order of battle. The map story therefore draws the crossing, the clash, the Egyptian collapse, the fall of the city and the pursuit, with every position marked as reconstructed.
+
+Historians treat the Chronicle's claim that not a single Egyptian escaped with caution, since Necho himself got home and Egypt remained a power. Josephus suggested that Necho meant to profit from the Assyrian collapse rather than rescue Assyria. Biblical dates also vary, depending on whether the accession year is counted. The consequences were large: Carchemish and Syria passed to Babylon, Judah came under Babylonian pressure, and the Assyrian state vanished from history.

@@ -1,0 +1,5193 @@
+{
+ "schema": 3,
+ "chronicle": {
+  "slug": "the-columbian-exchange-1492-1750-c-1350-1750-ce"
+ },
+ "slug": "smallpox-in-the-americas",
+ "kind": "epidemic",
+ "entity": {
+  "name": "Smallpox",
+  "wikidata": "Q12214"
+ },
+ "title": "Smallpox in the Americas, 1518–1650",
+ "date_label": "1518–1650",
+ "year": 1518,
+ "period": {
+  "start": {
+   "year": 1518
+  },
+  "end": {
+   "year": 1650
+  }
+ },
+ "camera": {
+  "center": [
+   -80.0,
+   18.0
+  ],
+  "zoom": 2.8
+ },
+ "intro": "Before 1492 the peoples of the Americas had never met smallpox, measles, influenza or typhus. The first well-documented smallpox epidemic began on Hispaniola in late 1518, crossed to Mexico in 1520, where it struck Tenochtitlan in the middle of Cortes's campaign, and in the following decades passed down the Andes and, in the 1630s, to the Mohawk and Huron of the north-east. This map follows those outbreaks as far as the sources date them. Other diseases and violence acted alongside smallpox, and the story shows where it is the known cause and where it is only one of several. The shaded areas are schematic outlines drawn around named places, not measured extents.",
+ "outcome": "By 1650 most of the Native peoples of the Americas had died; estimates of the loss run from about 80 to 95 percent in the worst-hit regions.",
+ "uncertainty": "No census exists for 1492, so all totals are estimates: hemisphere figures range from 8 to 112 million, and Mexico's pre-conquest figure from 17 to 30 million. Records often cannot tell smallpox from measles or typhus, and several epidemics here (the 1545 cocoliztli, the New England Great Dying) are not securely smallpox. Whether smallpox killed Huayna Capac, and whether it reached the Inca before Pizarro, is disputed. The tale of one infected man at Cempoala comes from Spanish sources. Scholars also differ on the share of deaths owed to disease versus slavery, war and hunger. Every route and shaded region, the Central American approach to Quito, the Chile voyage, the path to the Mohawk and the Huron trade route, and the Brazilian coast hull, is reconstructed, since the sources give dates and numbers only.",
+ "legend": [
+  {
+   "swatch": "#7f1d1d",
+   "label": "Smallpox had reached (schematic)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#c2410c",
+   "label": "Newly struck this period",
+   "style": "fill"
+  },
+  {
+   "swatch": "#991b1b",
+   "label": "Place with a dated outbreak",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Native American disease and epidemics — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Native_American_disease_and_epidemics",
+   "kind": "web"
+  },
+  {
+   "title": "Population history of the Indigenous peoples of the Americas — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Population_history_of_the_Indigenous_peoples_of_the_Americas",
+   "kind": "web"
+  },
+  {
+   "title": "Fall of Tenochtitlan — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+   "kind": "web"
+  },
+  {
+   "title": "Smallpox (Q12214) — Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q12214",
+   "kind": "web"
+  }
+ ],
+ "sides": [],
+ "units": [
+  {
+   "id": "carrier",
+   "kind": "group",
+   "label": "Infected man (Spanish account)"
+  },
+  {
+   "id": "cortes-army",
+   "kind": "army",
+   "label": "Cortes and his allies"
+  },
+  {
+   "id": "huascar",
+   "kind": "army",
+   "label": "Huascar's army"
+  },
+  {
+   "id": "atahualpa",
+   "kind": "army",
+   "label": "Atahualpa's army"
+  },
+  {
+   "id": "villagra-ship",
+   "kind": "merchant_ship",
+   "label": "Ship to La Serena"
+  },
+  {
+   "id": "traders",
+   "kind": "caravan",
+   "label": "French traders"
+  }
+ ],
+ "features": [
+  {
+   "id": "reached",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Smallpox had reached (schematic)",
+   "area": [
+    [
+     [
+      -71.2675,
+      17.6966
+     ],
+     [
+      -71.3279,
+      17.6954
+     ],
+     [
+      -74.3262,
+      18.395
+     ],
+     [
+      -74.398,
+      18.4451
+     ],
+     [
+      -74.4096,
+      18.5289
+     ],
+     [
+      -74.354,
+      18.595
+     ],
+     [
+      -71.753,
+      19.8957
+     ],
+     [
+      -71.707,
+      19.9077
+     ],
+     [
+      -71.6598,
+      19.9011
+     ],
+     [
+      -68.3581,
+      18.7003
+     ],
+     [
+      -68.3073,
+      18.6626
+     ],
+     [
+      -68.2893,
+      18.6252
+     ],
+     [
+      -68.3018,
+      18.5454
+     ],
+     [
+      -68.3691,
+      18.4962
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "raging",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Newly struck (schematic)",
+   "area": [
+    [
+     [
+      -71.2675,
+      17.6966
+     ],
+     [
+      -71.3279,
+      17.6954
+     ],
+     [
+      -74.3262,
+      18.395
+     ],
+     [
+      -74.398,
+      18.4451
+     ],
+     [
+      -74.4096,
+      18.5289
+     ],
+     [
+      -74.354,
+      18.595
+     ],
+     [
+      -71.753,
+      19.8957
+     ],
+     [
+      -71.707,
+      19.9077
+     ],
+     [
+      -71.6598,
+      19.9011
+     ],
+     [
+      -68.3581,
+      18.7003
+     ],
+     [
+      -68.3073,
+      18.6626
+     ],
+     [
+      -68.2893,
+      18.6252
+     ],
+     [
+      -68.3018,
+      18.5454
+     ],
+     [
+      -68.3691,
+      18.4962
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-mexico",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Path inland from the Gulf coast",
+   "line": [
+    [
+     -96.4041,
+     19.4471
+    ],
+    [
+     -96.7045,
+     19.3523
+    ],
+    [
+     -97.0045,
+     19.257
+    ],
+    [
+     -97.3042,
+     19.1612
+    ],
+    [
+     -97.6035,
+     19.0649
+    ],
+    [
+     -97.9025,
+     18.9681
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-andes",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "From Central America towards Quito",
+   "line": [
+    [
+     -80.0,
+     9.0
+    ],
+    [
+     -79.9419,
+     8.6454
+    ],
+    [
+     -79.8839,
+     8.2909
+    ],
+    [
+     -79.8259,
+     7.9363
+    ],
+    [
+     -79.7681,
+     7.5817
+    ],
+    [
+     -79.7104,
+     7.2272
+    ],
+    [
+     -79.6528,
+     6.8726
+    ],
+    [
+     -79.5952,
+     6.518
+    ],
+    [
+     -79.5378,
+     6.1634
+    ],
+    [
+     -79.4804,
+     5.8088
+    ],
+    [
+     -79.4231,
+     5.4541
+    ],
+    [
+     -79.3658,
+     5.0995
+    ],
+    [
+     -79.3087,
+     4.7449
+    ],
+    [
+     -79.2515,
+     4.3903
+    ],
+    [
+     -79.1945,
+     4.0356
+    ],
+    [
+     -79.1375,
+     3.681
+    ],
+    [
+     -79.0805,
+     3.3264
+    ],
+    [
+     -79.0236,
+     2.9717
+    ],
+    [
+     -78.9667,
+     2.6171
+    ],
+    [
+     -78.9098,
+     2.2624
+    ],
+    [
+     -78.853,
+     1.9078
+    ],
+    [
+     -78.7962,
+     1.5531
+    ],
+    [
+     -78.7394,
+     1.1984
+    ],
+    [
+     -78.6826,
+     0.8438
+    ],
+    [
+     -78.6258,
+     0.4891
+    ],
+    [
+     -78.5691,
+     0.1345
+    ],
+    [
+     -78.5123,
+     -0.2202
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-chile",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "By sea to La Serena",
+   "line": [
+    [
+     -77.5,
+     -12.5
+    ],
+    [
+     -77.2309,
+     -13.3331
+    ],
+    [
+     -76.9599,
+     -14.1659
+    ],
+    [
+     -76.687,
+     -14.9984
+    ],
+    [
+     -76.4119,
+     -15.8305
+    ],
+    [
+     -76.1345,
+     -16.6623
+    ],
+    [
+     -75.8548,
+     -17.4938
+    ],
+    [
+     -75.5724,
+     -18.3248
+    ],
+    [
+     -75.2873,
+     -19.1554
+    ],
+    [
+     -74.9994,
+     -19.9856
+    ],
+    [
+     -74.7083,
+     -20.8153
+    ],
+    [
+     -74.4141,
+     -21.6445
+    ],
+    [
+     -74.1165,
+     -22.4732
+    ],
+    [
+     -73.8153,
+     -23.3014
+    ],
+    [
+     -73.5103,
+     -24.1289
+    ],
+    [
+     -73.2013,
+     -24.9559
+    ],
+    [
+     -72.8882,
+     -25.7822
+    ],
+    [
+     -72.5707,
+     -26.6078
+    ],
+    [
+     -72.2485,
+     -27.4327
+    ],
+    [
+     -71.9215,
+     -28.2568
+    ],
+    [
+     -71.5894,
+     -29.0802
+    ],
+    [
+     -71.252,
+     -29.9027
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-ne",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "From Plymouth to the Mohawk and Lake Ontario",
+   "line": [
+    [
+     -70.6625,
+     41.9575
+    ],
+    [
+     -71.0898,
+     42.0771
+    ],
+    [
+     -71.5188,
+     42.1951
+    ],
+    [
+     -71.9493,
+     42.3115
+    ],
+    [
+     -72.3814,
+     42.4263
+    ],
+    [
+     -72.8151,
+     42.5395
+    ],
+    [
+     -73.2503,
+     42.651
+    ],
+    [
+     -73.6871,
+     42.7609
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-huron",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "French traders to Huron country",
+   "line": [
+    [
+     -71.2242,
+     46.8161
+    ],
+    [
+     -71.7288,
+     46.7166
+    ],
+    [
+     -72.2314,
+     46.6148
+    ],
+    [
+     -72.7322,
+     46.5109
+    ],
+    [
+     -73.2311,
+     46.4047
+    ],
+    [
+     -73.728,
+     46.2965
+    ],
+    [
+     -74.2229,
+     46.186
+    ],
+    [
+     -74.7158,
+     46.0735
+    ],
+    [
+     -75.2066,
+     45.9588
+    ],
+    [
+     -75.6955,
+     45.8421
+    ],
+    [
+     -76.1822,
+     45.7232
+    ],
+    [
+     -76.6669,
+     45.6024
+    ],
+    [
+     -77.1495,
+     45.4794
+    ],
+    [
+     -77.63,
+     45.3545
+    ],
+    [
+     -78.1083,
+     45.2275
+    ],
+    [
+     -78.5845,
+     45.0986
+    ],
+    [
+     -79.0585,
+     44.9677
+    ],
+    [
+     -79.5303,
+     44.8348
+    ],
+    [
+     -80.0,
+     44.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "o-santo-domingo",
+   "kind": "outbreak",
+   "label": "Santo Domingo",
+   "at": [
+    -69.8918,
+    18.4714
+   ],
+   "active": false,
+   "entity": {
+    "name": "Santo Domingo",
+    "wikidata": "Q34820"
+   }
+  },
+  {
+   "id": "o-cempoala",
+   "kind": "outbreak",
+   "label": "Cempoala",
+   "at": [
+    -96.4041,
+    19.4471
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cempoala",
+    "wikidata": "Q1053364"
+   }
+  },
+  {
+   "id": "o-tepeaca",
+   "kind": "outbreak",
+   "label": "Tepeaca",
+   "at": [
+    -97.9025,
+    18.9681
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tepeaca",
+    "wikidata": "Q942512"
+   }
+  },
+  {
+   "id": "o-tlaxcala",
+   "kind": "outbreak",
+   "label": "Tlaxcala",
+   "at": [
+    -98.2386,
+    19.3167
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tlaxcala",
+    "wikidata": "Q614072"
+   }
+  },
+  {
+   "id": "o-tenochtitlan",
+   "kind": "outbreak",
+   "label": "Tenochtitlan",
+   "at": [
+    -99.1314,
+    19.435
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tenochtitlan",
+    "wikidata": "Q13695"
+   }
+  },
+  {
+   "id": "o-chalco",
+   "kind": "outbreak",
+   "label": "Chalco",
+   "at": [
+    -98.8189,
+    19.2384
+   ],
+   "active": false
+  },
+  {
+   "id": "o-quito",
+   "kind": "outbreak",
+   "label": "Quito",
+   "at": [
+    -78.5123,
+    -0.2202
+   ],
+   "active": false,
+   "entity": {
+    "name": "Quito",
+    "wikidata": "Q2900"
+   }
+  },
+  {
+   "id": "o-cusco",
+   "kind": "outbreak",
+   "label": "Cusco",
+   "at": [
+    -71.9786,
+    -13.5169
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cusco",
+    "wikidata": "Q5582862"
+   }
+  },
+  {
+   "id": "o-la-serena",
+   "kind": "outbreak",
+   "label": "La Serena",
+   "at": [
+    -71.252,
+    -29.9027
+   ],
+   "active": false,
+   "entity": {
+    "name": "La Serena",
+    "wikidata": "Q14467"
+   }
+  },
+  {
+   "id": "o-plymouth",
+   "kind": "outbreak",
+   "label": "Plymouth",
+   "at": [
+    -70.6625,
+    41.9575
+   ],
+   "active": false,
+   "entity": {
+    "name": "Plymouth Colony",
+    "wikidata": "Q126195"
+   }
+  },
+  {
+   "id": "o-salem",
+   "kind": "outbreak",
+   "label": "Naumkeag (Salem)",
+   "at": [
+    -70.8957,
+    42.5214
+   ],
+   "active": false
+  },
+  {
+   "id": "o-mohawk-valley",
+   "kind": "outbreak",
+   "label": "Mohawk country",
+   "at": [
+    -73.6871,
+    42.7609
+   ],
+   "active": false
+  },
+  {
+   "id": "o-quebec",
+   "kind": "outbreak",
+   "label": "Quebec",
+   "at": [
+    -71.2242,
+    46.8161
+   ],
+   "active": false,
+   "entity": {
+    "name": "Quebec City",
+    "wikidata": "Q2145"
+   }
+  },
+  {
+   "id": "o-huronia",
+   "kind": "outbreak",
+   "label": "Huron country",
+   "at": [
+    -80.0,
+    44.7
+   ],
+   "active": false
+  }
+ ],
+ "steps": [
+  {
+   "id": "hispaniola",
+   "title": "Hispaniola, 1518",
+   "time": "Late 1518",
+   "narrative": "The first well-documented smallpox epidemic in the Americas began on Hispaniola in late 1518. The Taino there had already suffered: an influenza epidemic struck the settlement of La Isabela after Columbus's second voyage in 1493, and forced labour in the mines was killing them fast. Historians argue over how much smallpox itself added. Andres Resendez notes that the Spanish record no smallpox in the New World before 1519 and points to slavery as the main killer, while others rank epidemic disease first. One estimate has more than 500,000 people on the island in 1492 and fewer than 500 by 1526.",
+   "date": {
+    "year": 1518,
+    "month": 10,
+    "end": {
+     "year": 1518,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -71.0,
+     19.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Hispaniola",
+     "wikidata": "Q25277",
+     "role": "first well-documented epidemic"
+    },
+    {
+     "name": "Santo Domingo",
+     "wikidata": "Q34820",
+     "role": "Spanish capital"
+    },
+    {
+     "name": "Taino people",
+     "wikidata": "Q210623",
+     "role": "Indigenous population"
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "show": true
+    }
+   ],
+   "features": {
+    "o-santo-domingo": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        -71.2675,
+        17.6966
+       ],
+       [
+        -71.3279,
+        17.6954
+       ],
+       [
+        -74.3262,
+        18.395
+       ],
+       [
+        -74.398,
+        18.4451
+       ],
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ]
+      ]
+     ],
+     "intensity": 0.5
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        -71.2675,
+        17.6966
+       ],
+       [
+        -71.3279,
+        17.6954
+       ],
+       [
+        -74.3262,
+        18.395
+       ],
+       [
+        -74.398,
+        18.4451
+       ],
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ]
+      ]
+     ],
+     "intensity": 0.6
+    }
+   },
+   "entry": 14
+  },
+  {
+   "id": "mexico-1520",
+   "title": "From the Gulf coast to Tlaxcala",
+   "time": "May-September 1520",
+   "narrative": "Smallpox reached the mainland in 1520. Spanish sources blamed an enslaved African man, Francisco de Eguia, of the force Panfilo de Narvaez had brought, who fell ill at Cempoala on the Gulf coast. The tale is disputed. What the record shows is a slow spread from May to September through Tepeaca and Tlaxcala, the allied city where Cortes was sheltering after being driven out of Tenochtitlan on the Noche Triste and planning his return. Maxixcatl, a Tlaxcalan chieftain, died of it.",
+   "positions": {
+    "carrier": {
+     "at": [
+      -97.9025,
+      18.9681
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "carrier",
+     "type": "spread",
+     "path": [
+      [
+       -96.4041,
+       19.4471
+      ],
+      [
+       -97.0,
+       19.2
+      ],
+      [
+       -97.9025,
+       18.9681
+      ]
+     ],
+     "label": "the disease moves inland",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1520,
+    "month": 5,
+    "end": {
+     "year": 1520,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -97.8,
+     19.2
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Hernan Cortes",
+     "wikidata": "Q7326",
+     "role": "rebuilding his alliances"
+    },
+    {
+     "name": "Tlaxcala",
+     "wikidata": "Q614072",
+     "role": "Spanish ally; outbreak",
+     "show": true
+    },
+    {
+     "name": "Tepeaca",
+     "wikidata": "Q942512",
+     "role": "outbreak"
+    },
+    {
+     "name": "Cempoala",
+     "wikidata": "Q1053364",
+     "role": "first outbreak"
+    }
+   ],
+   "features": {
+    "route-mexico": {
+     "active": true,
+     "line": [
+      [
+       -96.4041,
+       19.4471
+      ],
+      [
+       -96.7023,
+       19.3238
+      ],
+      [
+       -97.0,
+       19.2
+      ],
+      [
+       -97.3011,
+       19.1232
+      ],
+      [
+       -97.6019,
+       19.0459
+      ],
+      [
+       -97.9025,
+       18.9681
+      ],
+      [
+       -98.0704,
+       19.1425
+      ],
+      [
+       -98.2386,
+       19.3167
+      ]
+     ]
+    },
+    "o-cempoala": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-tepeaca": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-tlaxcala": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        -71.3279,
+        17.6954
+       ],
+       [
+        -74.3262,
+        18.395
+       ],
+       [
+        -74.398,
+        18.4451
+       ],
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ],
+       [
+        -71.2675,
+        17.6966
+       ]
+      ],
+      [
+       [
+        -98.0023,
+        18.6679
+       ],
+       [
+        -99.0038,
+        18.9766
+       ],
+       [
+        -99.408,
+        19.259
+       ],
+       [
+        -99.4652,
+        19.4328
+       ],
+       [
+        -99.4108,
+        19.6074
+       ],
+       [
+        -99.32,
+        19.6948
+       ],
+       [
+        -99.1356,
+        19.7497
+       ],
+       [
+        -96.403,
+        19.7618
+       ],
+       [
+        -96.2722,
+        19.7362
+       ],
+       [
+        -96.1213,
+        19.6145
+       ],
+       [
+        -96.0802,
+        19.3711
+       ],
+       [
+        -96.2376,
+        19.1744
+       ],
+       [
+        -97.7946,
+        18.6704
+       ]
+      ]
+     ],
+     "intensity": 0.6
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        -97.7946,
+        18.6704
+       ],
+       [
+        -98.0023,
+        18.6679
+       ],
+       [
+        -99.0038,
+        18.9766
+       ],
+       [
+        -99.408,
+        19.259
+       ],
+       [
+        -99.4652,
+        19.4328
+       ],
+       [
+        -99.4108,
+        19.6074
+       ],
+       [
+        -99.32,
+        19.6948
+       ],
+       [
+        -99.1356,
+        19.7497
+       ],
+       [
+        -96.403,
+        19.7618
+       ],
+       [
+        -96.2722,
+        19.7362
+       ],
+       [
+        -96.1213,
+        19.6145
+       ],
+       [
+        -96.0802,
+        19.3711
+       ],
+       [
+        -96.2376,
+        19.1744
+       ]
+      ]
+     ],
+     "intensity": 0.7
+    }
+   }
+  },
+  {
+   "id": "tenochtitlan-1520",
+   "title": "Smallpox in Tenochtitlan",
+   "time": "October-December 1520",
+   "narrative": "The epidemic broke out in Tenochtitlan in late October 1520 and ran for about sixty days, ending in early December. The tlatoani Cuitlahuac, who had succeeded Moctezuma, died of it after ruling eighty days. The Mexica called it the great rash. The Florentine Codex records that many died of hunger because the sick could not search for food. The Spanish had learned of the disease at Tepeaca and told their allies to avoid bathhouses and not to scratch the sores. Estimates run from about forty percent of the 200,000 people in the capital to half the Aztec population dead.",
+   "positions": {
+    "carrier": {
+     "at": [
+      -99.1314,
+      19.435
+     ]
+    },
+    "cortes-army": {
+     "at": [
+      -98.267189,
+      19.28972
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "carrier",
+     "type": "spread",
+     "path": [
+      [
+       -97.9025,
+       18.9681
+      ],
+      [
+       -98.3,
+       19.4
+      ],
+      [
+       -99.1314,
+       19.435
+      ]
+     ],
+     "label": "Valley of Mexico",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1520,
+    "month": 10,
+    "end": {
+     "year": 1520,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -98.7,
+     19.3
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Tenochtitlan",
+     "wikidata": "Q13695",
+     "role": "capital struck"
+    },
+    {
+     "name": "Cuitlahuac",
+     "wikidata": "Q315628",
+     "role": "tlatoani; died of smallpox"
+    },
+    {
+     "name": "Aztec Empire",
+     "wikidata": "Q2608489",
+     "role": "devastated",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-mexico": {
+     "line": [
+      [
+       -96.4041,
+       19.4471
+      ],
+      [
+       -96.7023,
+       19.3238
+      ],
+      [
+       -97.0,
+       19.2
+      ],
+      [
+       -97.3011,
+       19.1232
+      ],
+      [
+       -97.6019,
+       19.0459
+      ],
+      [
+       -97.9025,
+       18.9681
+      ],
+      [
+       -98.0704,
+       19.1425
+      ],
+      [
+       -98.2386,
+       19.3167
+      ],
+      [
+       -98.4692,
+       19.3585
+      ],
+      [
+       -98.7,
+       19.4
+      ],
+      [
+       -98.9157,
+       19.4176
+      ],
+      [
+       -99.1314,
+       19.435
+      ]
+     ]
+    },
+    "o-tenochtitlan": {
+     "active": true,
+     "state": "peak",
+     "value_label": "≈40% of ≈200,000 died (estimate)"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        -71.3279,
+        17.6954
+       ],
+       [
+        -74.3262,
+        18.395
+       ],
+       [
+        -74.398,
+        18.4451
+       ],
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ],
+       [
+        -71.2675,
+        17.6966
+       ]
+      ],
+      [
+       [
+        -98.0023,
+        18.6679
+       ],
+       [
+        -99.0038,
+        18.9766
+       ],
+       [
+        -99.408,
+        19.259
+       ],
+       [
+        -99.4652,
+        19.4328
+       ],
+       [
+        -99.4108,
+        19.6074
+       ],
+       [
+        -99.32,
+        19.6948
+       ],
+       [
+        -99.1356,
+        19.7497
+       ],
+       [
+        -96.403,
+        19.7618
+       ],
+       [
+        -96.2722,
+        19.7362
+       ],
+       [
+        -96.1213,
+        19.6145
+       ],
+       [
+        -96.0802,
+        19.3711
+       ],
+       [
+        -96.2376,
+        19.1744
+       ],
+       [
+        -97.7946,
+        18.6704
+       ]
+      ]
+     ],
+     "intensity": 0.85
+    },
+    "raging": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "siege-1521",
+   "title": "The siege and the fall",
+   "time": "May-August 1521",
+   "narrative": "When Cortes returned in 1521 with Spanish troops, brigantines and Native allies, the city that faced him had already been hollowed out. The disease also passed to Chalco, on the south-eastern shore of Lake Texcoco, which had changed sides to the Spanish. Some accounts rank smallpox among the main causes of the Spanish success, though modern writers add the allies' numbers and the siege itself. After the surrender on 13 August the dead in the canals were counted in tens of thousands, and estimates of killed in the whole campaign run from 100,000 to 240,000.",
+   "positions": {
+    "carrier": {
+     "state": "hidden"
+    },
+    "cortes-army": {
+     "at": [
+      -99.245839,
+      19.399027
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cortes-army",
+     "type": "march",
+     "path": [
+      [
+       -98.267189,
+       19.28972
+      ],
+      [
+       -98.7,
+       19.4
+      ],
+      [
+       -99.245839,
+       19.399027
+      ]
+     ],
+     "label": "Cortes and allies",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1521,
+    "month": 5,
+    "end": {
+     "year": 1521,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -98.9,
+     19.35
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Siege of Tenochtitlan",
+     "wikidata": "Q593267",
+     "role": "Spanish and Tlaxcalan victory",
+     "show": true
+    },
+    {
+     "name": "Hernan Cortes",
+     "wikidata": "Q7326",
+     "role": "commander"
+    },
+    {
+     "name": "Aztec Empire",
+     "wikidata": "Q2608489",
+     "show": true
+    }
+   ],
+   "features": {
+    "o-chalco": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        -71.3279,
+        17.6954
+       ],
+       [
+        -74.3262,
+        18.395
+       ],
+       [
+        -74.398,
+        18.4451
+       ],
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ],
+       [
+        -71.2675,
+        17.6966
+       ]
+      ],
+      [
+       [
+        -98.0023,
+        18.6679
+       ],
+       [
+        -99.0038,
+        18.9766
+       ],
+       [
+        -99.408,
+        19.259
+       ],
+       [
+        -99.4652,
+        19.4328
+       ],
+       [
+        -99.4108,
+        19.6074
+       ],
+       [
+        -99.32,
+        19.6948
+       ],
+       [
+        -99.1356,
+        19.7497
+       ],
+       [
+        -96.403,
+        19.7618
+       ],
+       [
+        -96.2722,
+        19.7362
+       ],
+       [
+        -96.1213,
+        19.6145
+       ],
+       [
+        -96.0802,
+        19.3711
+       ],
+       [
+        -96.2376,
+        19.1744
+       ],
+       [
+        -97.7946,
+        18.6704
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    },
+    "raging": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "huayna-capac",
+   "title": "An epidemic before Pizarro",
+   "time": "c. 1527",
+   "narrative": "Some years before Pizarro's landing, an epidemic, possibly smallpox, is thought to have run from Central America into the Inca realm. Huayna Capac, the thirteenth Inca, died in 1527 at Quito after a fever caught while campaigning in what is now Colombia. Some historians link it to smallpox or measles and to the deaths of his brother and his heir, Ninan Cuyochi. Others dispute this: the earliest accounts of his illness are vague and none of the descriptions of his mummy mentions pockmarks.",
+   "positions": {
+    "cortes-army": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1527
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     -6.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Huayna Capac",
+     "wikidata": "Q311433",
+     "role": "emperor; died of an unnamed illness"
+    },
+    {
+     "name": "Quito",
+     "wikidata": "Q2900",
+     "role": "northern capital"
+    },
+    {
+     "name": "Inca Empire",
+     "wikidata": "Q28573",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-andes": {
+     "active": true,
+     "line": [
+      [
+       -80.0,
+       9.0
+      ],
+      [
+       -79.9326,
+       8.6667
+      ],
+      [
+       -79.8654,
+       8.3335
+      ],
+      [
+       -79.7983,
+       8.0002
+      ],
+      [
+       -79.7313,
+       7.6669
+      ],
+      [
+       -79.6644,
+       7.3336
+      ],
+      [
+       -79.5975,
+       7.0002
+      ],
+      [
+       -79.5308,
+       6.6669
+      ],
+      [
+       -79.4642,
+       6.3336
+      ],
+      [
+       -79.3977,
+       6.0002
+      ],
+      [
+       -79.3312,
+       5.6669
+      ],
+      [
+       -79.2648,
+       5.3335
+      ],
+      [
+       -79.1985,
+       5.0001
+      ],
+      [
+       -79.1323,
+       4.6668
+      ],
+      [
+       -79.0661,
+       4.3334
+      ],
+      [
+       -79.0,
+       4.0
+      ],
+      [
+       -78.9443,
+       3.6667
+      ],
+      [
+       -78.8887,
+       3.3334
+      ],
+      [
+       -78.8331,
+       3.0
+      ],
+      [
+       -78.7775,
+       2.6667
+      ],
+      [
+       -78.7219,
+       2.3334
+      ],
+      [
+       -78.6664,
+       2.0
+      ],
+      [
+       -78.6109,
+       1.6667
+      ],
+      [
+       -78.5555,
+       1.3333
+      ],
+      [
+       -78.5,
+       1.0
+      ],
+      [
+       -78.5031,
+       0.695
+      ],
+      [
+       -78.5062,
+       0.3899
+      ],
+      [
+       -78.5092,
+       0.0849
+      ],
+      [
+       -78.5123,
+       -0.2202
+      ]
+     ]
+    },
+    "o-quito": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-cusco": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        -71.0637,
+        -13.6398
+       ],
+       [
+        -71.4297,
+        -14.2414
+       ],
+       [
+        -71.9464,
+        -14.4149
+       ],
+       [
+        -72.4746,
+        -14.2737
+       ],
+       [
+        -79.2547,
+        -7.6987
+       ],
+       [
+        -79.4065,
+        -7.1994
+       ],
+       [
+        -79.4095,
+        -0.2212
+       ],
+       [
+        -79.2652,
+        0.2699
+       ],
+       [
+        -78.8767,
+        0.602
+       ],
+       [
+        -78.203,
+        0.6233
+       ],
+       [
+        -77.7038,
+        0.1685
+       ],
+       [
+        -71.1545,
+        -13.1159
+       ]
+      ],
+      [
+       [
+        -74.3262,
+        18.395
+       ],
+       [
+        -74.398,
+        18.4451
+       ],
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ],
+       [
+        -71.2675,
+        17.6966
+       ],
+       [
+        -71.3279,
+        17.6954
+       ]
+      ],
+      [
+       [
+        -99.0038,
+        18.9766
+       ],
+       [
+        -99.408,
+        19.259
+       ],
+       [
+        -99.4652,
+        19.4328
+       ],
+       [
+        -99.4108,
+        19.6074
+       ],
+       [
+        -99.32,
+        19.6948
+       ],
+       [
+        -99.1356,
+        19.7497
+       ],
+       [
+        -96.403,
+        19.7618
+       ],
+       [
+        -96.2722,
+        19.7362
+       ],
+       [
+        -96.1213,
+        19.6145
+       ],
+       [
+        -96.0802,
+        19.3711
+       ],
+       [
+        -96.2376,
+        19.1744
+       ],
+       [
+        -97.7946,
+        18.6704
+       ],
+       [
+        -98.0023,
+        18.6679
+       ]
+      ]
+     ],
+     "intensity": 0.75
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        -71.1545,
+        -13.1159
+       ],
+       [
+        -71.0637,
+        -13.6398
+       ],
+       [
+        -71.4297,
+        -14.2414
+       ],
+       [
+        -71.9464,
+        -14.4149
+       ],
+       [
+        -72.4746,
+        -14.2737
+       ],
+       [
+        -79.2547,
+        -7.6987
+       ],
+       [
+        -79.4065,
+        -7.1994
+       ],
+       [
+        -79.4095,
+        -0.2212
+       ],
+       [
+        -79.2652,
+        0.2699
+       ],
+       [
+        -78.8767,
+        0.602
+       ],
+       [
+        -78.203,
+        0.6233
+       ],
+       [
+        -77.7038,
+        0.1685
+       ]
+      ]
+     ],
+     "intensity": 0.85
+    }
+   }
+  },
+  {
+   "id": "inca-civil-war",
+   "title": "The Inca civil war",
+   "time": "1529-1532",
+   "narrative": "Huayna Capac's sons Huascar and Atahualpa were left with the divided realm, and the sources differ over who began the war that followed. Atahualpa, with the generals Chalcuchima and Quizquiz, won, and Tumebamba was destroyed. How much the epidemic weakened the empire, and with it the contest, is not measured: estimates put war deaths at 60,000 to over a million, and one figure gives at least 200,000 smallpox dead. Atahualpa was returning towards Cusco when Pizarro's men climbed into the Andes and, at Cajamarca, took him prisoner.",
+   "positions": {
+    "huascar": {
+     "at": [
+      -71.969351,
+      -13.498914
+     ]
+    },
+    "atahualpa": {
+     "at": [
+      -72.209835,
+      -13.382002
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "atahualpa",
+     "type": "march",
+     "path": [
+      [
+       -78.503307,
+       -0.202214
+      ],
+      [
+       -78.5,
+       -7.2
+      ],
+      [
+       -75.5,
+       -10.5
+      ],
+      [
+       -72.209835,
+       -13.382002
+      ]
+     ],
+     "label": "Atahualpa's generals",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1529,
+    "month": 1,
+    "end": {
+     "year": 1532,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     -7.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Inca civil war",
+     "wikidata": "Q1763918",
+     "role": "succession war",
+     "show": true
+    },
+    {
+     "name": "Huascar",
+     "wikidata": "Q213749",
+     "role": "Cusco claimant"
+    },
+    {
+     "name": "Atahualpa",
+     "wikidata": "Q179577",
+     "role": "Quito claimant, victor"
+    },
+    {
+     "name": "Cusco",
+     "wikidata": "Q5582862",
+     "role": "southern capital"
+    }
+   ],
+   "features": {
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        -71.0637,
+        -13.6398
+       ],
+       [
+        -71.4297,
+        -14.2414
+       ],
+       [
+        -71.9464,
+        -14.4149
+       ],
+       [
+        -72.4746,
+        -14.2737
+       ],
+       [
+        -79.2547,
+        -7.6987
+       ],
+       [
+        -79.4065,
+        -7.1994
+       ],
+       [
+        -79.4095,
+        -0.2212
+       ],
+       [
+        -79.2652,
+        0.2699
+       ],
+       [
+        -78.8767,
+        0.602
+       ],
+       [
+        -78.203,
+        0.6233
+       ],
+       [
+        -77.7038,
+        0.1685
+       ],
+       [
+        -71.1545,
+        -13.1159
+       ]
+      ],
+      [
+       [
+        -74.3262,
+        18.395
+       ],
+       [
+        -74.398,
+        18.4451
+       ],
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ],
+       [
+        -71.2675,
+        17.6966
+       ],
+       [
+        -71.3279,
+        17.6954
+       ]
+      ],
+      [
+       [
+        -99.0038,
+        18.9766
+       ],
+       [
+        -99.408,
+        19.259
+       ],
+       [
+        -99.4652,
+        19.4328
+       ],
+       [
+        -99.4108,
+        19.6074
+       ],
+       [
+        -99.32,
+        19.6948
+       ],
+       [
+        -99.1356,
+        19.7497
+       ],
+       [
+        -96.403,
+        19.7618
+       ],
+       [
+        -96.2722,
+        19.7362
+       ],
+       [
+        -96.1213,
+        19.6145
+       ],
+       [
+        -96.0802,
+        19.3711
+       ],
+       [
+        -96.2376,
+        19.1744
+       ],
+       [
+        -97.7946,
+        18.6704
+       ],
+       [
+        -98.0023,
+        18.6679
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    },
+    "raging": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "cocoliztli",
+   "title": "Waves in New Spain",
+   "time": "1545-1548",
+   "narrative": "One list gives smallpox epidemics across the Americas in 1525, 1558 and 1589, typhus in 1546 and measles in 1618. The huge epidemic of 1545-1548, the cocoliztli, was probably not smallpox. It struck the central highlands around Puebla, and about 800,000 died in the Valley of Mexico alone. Contemporaries gave huge shares: one encomendero wrote that three of every four Indians died, and the missionary Motolinia estimated 60-90 percent of New Spain's people. Drought, forced resettlement and crowding with Old World livestock are all offered as causes. In the last decades of the century central Mexico fell to about a million people.",
+   "positions": {
+    "huascar": {
+     "state": "hidden"
+    },
+    "atahualpa": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1545,
+    "end": {
+     "year": 1548
+    }
+   },
+   "camera": {
+    "center": [
+     -98.6,
+     19.2
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Cocoliztli epidemic",
+     "wikidata": "Q63472138",
+     "role": "highland epidemic, cause disputed"
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "show": true
+    }
+   ],
+   "features": {
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        -71.4297,
+        -14.2414
+       ],
+       [
+        -71.9464,
+        -14.4149
+       ],
+       [
+        -72.4746,
+        -14.2737
+       ],
+       [
+        -79.2547,
+        -7.6987
+       ],
+       [
+        -79.4065,
+        -7.1994
+       ],
+       [
+        -79.4095,
+        -0.2212
+       ],
+       [
+        -79.2652,
+        0.2699
+       ],
+       [
+        -78.8767,
+        0.602
+       ],
+       [
+        -78.203,
+        0.6233
+       ],
+       [
+        -77.7038,
+        0.1685
+       ],
+       [
+        -71.1545,
+        -13.1159
+       ],
+       [
+        -71.0637,
+        -13.6398
+       ]
+      ],
+      [
+       [
+        -74.3262,
+        18.395
+       ],
+       [
+        -74.398,
+        18.4451
+       ],
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ],
+       [
+        -71.2675,
+        17.6966
+       ],
+       [
+        -71.3279,
+        17.6954
+       ]
+      ],
+      [
+       [
+        -97.3196,
+        18.3763
+       ],
+       [
+        -97.7593,
+        18.1702
+       ],
+       [
+        -99.6852,
+        18.2099
+       ],
+       [
+        -99.9984,
+        18.3426
+       ],
+       [
+        -100.306,
+        18.7291
+       ],
+       [
+        -100.2644,
+        19.3658
+       ],
+       [
+        -99.6789,
+        20.0591
+       ],
+       [
+        -99.3663,
+        20.2136
+       ],
+       [
+        -97.9721,
+        20.0862
+       ],
+       [
+        -97.5679,
+        19.7566
+       ],
+       [
+        -96.403,
+        19.7618
+       ],
+       [
+        -96.2722,
+        19.7362
+       ],
+       [
+        -96.1213,
+        19.6145
+       ],
+       [
+        -96.0802,
+        19.3711
+       ],
+       [
+        -96.2376,
+        19.1744
+       ],
+       [
+        -97.065,
+        18.9066
+       ],
+       [
+        -97.0711,
+        18.7779
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        -97.2671,
+        19.5114
+       ],
+       [
+        -97.0562,
+        19.0905
+       ],
+       [
+        -97.0711,
+        18.7779
+       ],
+       [
+        -97.3196,
+        18.3763
+       ],
+       [
+        -97.7593,
+        18.1702
+       ],
+       [
+        -99.6852,
+        18.2099
+       ],
+       [
+        -99.9984,
+        18.3426
+       ],
+       [
+        -100.306,
+        18.7291
+       ],
+       [
+        -100.2644,
+        19.3658
+       ],
+       [
+        -99.6789,
+        20.0591
+       ],
+       [
+        -99.3663,
+        20.2136
+       ],
+       [
+        -97.9721,
+        20.0862
+       ]
+      ]
+     ],
+     "intensity": 0.9
+    }
+   },
+   "entry": 30
+  },
+  {
+   "id": "chile-1561",
+   "title": "By sea to Chile",
+   "time": "1561-1562",
+   "narrative": "Chile had been shielded from Peru by the Atacama Desert and the Andes. At the end of 1561 smallpox came by sea: it reached La Serena on a ship carrying the new governor, Francisco de Villagra, and ravaged the Native people in the winter of 1562. Modern estimates put losses at 20 to 25 percent. The Spanish historian Marmolejo wrote that the gold mines had to close when all their Indian labourers died. In the same decades smallpox reached Colombia and Peru from Mexico, but the sources give few dates and no figures for them.",
+   "positions": {
+    "villagra-ship": {
+     "at": [
+      -71.334994,
+      -29.9027
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "villagra-ship",
+     "type": "sail",
+     "path": [
+      [
+       -77.5,
+       -12.5
+      ],
+      [
+       -75.5,
+       -18.0
+      ],
+      [
+       -71.5,
+       -24.0
+      ],
+      [
+       -71.334994,
+       -29.9027
+      ]
+     ],
+     "label": "Villagra's ship",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1561,
+    "month": 10,
+    "end": {
+     "year": 1562,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -72.0,
+     -26.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "La Serena",
+     "wikidata": "Q14467",
+     "role": "landing of the disease"
+    },
+    {
+     "name": "Francisco de Villagra",
+     "wikidata": "Q1442314",
+     "role": "governor, arrived by sea"
+    }
+   ],
+   "features": {
+    "route-chile": {
+     "active": true,
+     "line": [
+      [
+       -77.5,
+       -12.5
+      ],
+      [
+       -77.2204,
+       -13.2867
+      ],
+      [
+       -76.9389,
+       -14.0732
+      ],
+      [
+       -76.6556,
+       -14.8593
+      ],
+      [
+       -76.3701,
+       -15.645
+      ],
+      [
+       -76.0824,
+       -16.4304
+      ],
+      [
+       -75.7925,
+       -17.2154
+      ],
+      [
+       -75.5,
+       -18.0
+      ],
+      [
+       -75.0168,
+       -18.7549
+      ],
+      [
+       -74.5293,
+       -19.5085
+      ],
+      [
+       -74.0371,
+       -20.2608
+      ],
+      [
+       -73.5403,
+       -21.0117
+      ],
+      [
+       -73.0383,
+       -21.7611
+      ],
+      [
+       -72.5312,
+       -22.5091
+      ],
+      [
+       -72.0185,
+       -23.2554
+      ],
+      [
+       -71.5,
+       -24.0
+      ],
+      [
+       -71.5273,
+       -24.8429
+      ],
+      [
+       -71.5551,
+       -25.6857
+      ],
+      [
+       -71.5832,
+       -26.5286
+      ],
+      [
+       -71.6117,
+       -27.3715
+      ],
+      [
+       -71.6407,
+       -28.2143
+      ],
+      [
+       -71.6701,
+       -29.0572
+      ],
+      [
+       -71.7,
+       -29.9
+      ],
+      [
+       -71.252,
+       -29.9027
+      ]
+     ]
+    },
+    "o-la-serena": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        -70.7272,
+        -30.9277
+       ],
+       [
+        -70.8878,
+        -30.9596
+       ],
+       [
+        -71.1243,
+        -30.9037
+       ],
+       [
+        -71.2834,
+        -30.7437
+       ],
+       [
+        -71.6567,
+        -29.9828
+       ],
+       [
+        -71.6627,
+        -29.8516
+       ],
+       [
+        -71.571,
+        -29.673
+       ],
+       [
+        -70.9658,
+        -29.2248
+       ],
+       [
+        -70.7387,
+        -29.1419
+       ],
+       [
+        -70.4298,
+        -29.228
+       ],
+       [
+        -70.2872,
+        -29.4824
+       ],
+       [
+        -70.5436,
+        -30.7884
+       ]
+      ],
+      [
+       [
+        -71.4297,
+        -14.2414
+       ],
+       [
+        -71.9464,
+        -14.4149
+       ],
+       [
+        -72.4746,
+        -14.2737
+       ],
+       [
+        -79.2547,
+        -7.6987
+       ],
+       [
+        -79.4065,
+        -7.1994
+       ],
+       [
+        -79.4095,
+        -0.2212
+       ],
+       [
+        -79.2652,
+        0.2699
+       ],
+       [
+        -78.8767,
+        0.602
+       ],
+       [
+        -78.203,
+        0.6233
+       ],
+       [
+        -77.7038,
+        0.1685
+       ],
+       [
+        -71.1545,
+        -13.1159
+       ],
+       [
+        -71.0637,
+        -13.6398
+       ]
+      ],
+      [
+       [
+        -74.3262,
+        18.395
+       ],
+       [
+        -74.398,
+        18.4451
+       ],
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ],
+       [
+        -71.2675,
+        17.6966
+       ],
+       [
+        -71.3279,
+        17.6954
+       ]
+      ],
+      [
+       [
+        -97.7593,
+        18.1702
+       ],
+       [
+        -99.6852,
+        18.2099
+       ],
+       [
+        -99.9984,
+        18.3426
+       ],
+       [
+        -100.306,
+        18.7291
+       ],
+       [
+        -100.2644,
+        19.3658
+       ],
+       [
+        -99.6789,
+        20.0591
+       ],
+       [
+        -99.3663,
+        20.2136
+       ],
+       [
+        -97.9721,
+        20.0862
+       ],
+       [
+        -97.5679,
+        19.7566
+       ],
+       [
+        -96.403,
+        19.7618
+       ],
+       [
+        -96.2722,
+        19.7362
+       ],
+       [
+        -96.1213,
+        19.6145
+       ],
+       [
+        -96.0802,
+        19.3711
+       ],
+       [
+        -96.2376,
+        19.1744
+       ],
+       [
+        -97.065,
+        18.9066
+       ],
+       [
+        -97.0711,
+        18.7779
+       ],
+       [
+        -97.3196,
+        18.3763
+       ]
+      ]
+     ],
+     "intensity": 0.6
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        -70.2872,
+        -29.4824
+       ],
+       [
+        -70.5436,
+        -30.7884
+       ],
+       [
+        -70.7272,
+        -30.9277
+       ],
+       [
+        -70.8878,
+        -30.9596
+       ],
+       [
+        -71.1243,
+        -30.9037
+       ],
+       [
+        -71.2834,
+        -30.7437
+       ],
+       [
+        -71.6567,
+        -29.9828
+       ],
+       [
+        -71.6627,
+        -29.8516
+       ],
+       [
+        -71.571,
+        -29.673
+       ],
+       [
+        -70.9658,
+        -29.2248
+       ],
+       [
+        -70.7387,
+        -29.1419
+       ],
+       [
+        -70.4298,
+        -29.228
+       ]
+      ]
+     ],
+     "intensity": 0.7
+    }
+   }
+  },
+  {
+   "id": "new-england",
+   "title": "The Great Dying in New England",
+   "time": "1616-1619",
+   "narrative": "In 1616-1619 an epidemic wiped out much of the coastal peoples of New England before the Pilgrims arrived at Plymouth. It is called the Great Dying, but it is no clear smallpox story: a long list of diseases is named, and leptospirosis is suspected for the Merrimack valley. Among the Pennacook, coastal groups such as the Naumkeag lost 80 to 90 percent and inland ones 50 to 75 percent. Villages were left empty and the English settled the cleared ground. Estimates of total loss go as high as 95 percent.",
+   "positions": {
+    "villagra-ship": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1616,
+    "end": {
+     "year": 1619
+    }
+   },
+   "camera": {
+    "center": [
+     -71.0,
+     42.2
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Plymouth Colony",
+     "wikidata": "Q126195",
+     "role": "settled the emptied coast"
+    }
+   ],
+   "features": {
+    "o-plymouth": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-salem": {
+     "active": true,
+     "state": "infected"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        -70.7272,
+        -30.9277
+       ],
+       [
+        -70.8878,
+        -30.9596
+       ],
+       [
+        -71.1243,
+        -30.9037
+       ],
+       [
+        -71.2834,
+        -30.7437
+       ],
+       [
+        -71.6567,
+        -29.9828
+       ],
+       [
+        -71.6627,
+        -29.8516
+       ],
+       [
+        -71.571,
+        -29.673
+       ],
+       [
+        -70.9658,
+        -29.2248
+       ],
+       [
+        -70.7387,
+        -29.1419
+       ],
+       [
+        -70.4298,
+        -29.228
+       ],
+       [
+        -70.2872,
+        -29.4824
+       ],
+       [
+        -70.5436,
+        -30.7884
+       ]
+      ],
+      [
+       [
+        -71.9464,
+        -14.4149
+       ],
+       [
+        -72.4746,
+        -14.2737
+       ],
+       [
+        -79.2547,
+        -7.6987
+       ],
+       [
+        -79.4065,
+        -7.1994
+       ],
+       [
+        -79.4095,
+        -0.2212
+       ],
+       [
+        -79.2652,
+        0.2699
+       ],
+       [
+        -78.8767,
+        0.602
+       ],
+       [
+        -78.203,
+        0.6233
+       ],
+       [
+        -77.7038,
+        0.1685
+       ],
+       [
+        -71.1545,
+        -13.1159
+       ],
+       [
+        -71.0637,
+        -13.6398
+       ],
+       [
+        -71.4297,
+        -14.2414
+       ]
+      ],
+      [
+       [
+        -74.398,
+        18.4451
+       ],
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ],
+       [
+        -71.2675,
+        17.6966
+       ],
+       [
+        -71.3279,
+        17.6954
+       ],
+       [
+        -74.3262,
+        18.395
+       ]
+      ],
+      [
+       [
+        -97.3196,
+        18.3763
+       ],
+       [
+        -97.7593,
+        18.1702
+       ],
+       [
+        -99.6852,
+        18.2099
+       ],
+       [
+        -99.9984,
+        18.3426
+       ],
+       [
+        -100.306,
+        18.7291
+       ],
+       [
+        -100.2644,
+        19.3658
+       ],
+       [
+        -99.6789,
+        20.0591
+       ],
+       [
+        -99.3663,
+        20.2136
+       ],
+       [
+        -97.9721,
+        20.0862
+       ],
+       [
+        -97.5679,
+        19.7566
+       ],
+       [
+        -96.403,
+        19.7618
+       ],
+       [
+        -96.2722,
+        19.7362
+       ],
+       [
+        -96.1213,
+        19.6145
+       ],
+       [
+        -96.0802,
+        19.3711
+       ],
+       [
+        -96.2376,
+        19.1744
+       ],
+       [
+        -97.065,
+        18.9066
+       ],
+       [
+        -97.0711,
+        18.7779
+       ]
+      ],
+      [
+       [
+        -70.741,
+        41.7404
+       ],
+       [
+        -70.888,
+        41.808
+       ],
+       [
+        -71.588,
+        42.6741
+       ],
+       [
+        -71.597,
+        42.8051
+       ],
+       [
+        -71.5045,
+        42.9175
+       ],
+       [
+        -71.3419,
+        42.9727
+       ],
+       [
+        -71.1649,
+        42.9518
+       ],
+       [
+        -70.6635,
+        42.6674
+       ],
+       [
+        -70.373,
+        42.0227
+       ],
+       [
+        -70.3727,
+        41.8939
+       ],
+       [
+        -70.5151,
+        41.7613
+       ]
+      ]
+     ],
+     "intensity": 0.8
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        -70.373,
+        42.0227
+       ],
+       [
+        -70.3727,
+        41.8939
+       ],
+       [
+        -70.5151,
+        41.7613
+       ],
+       [
+        -70.741,
+        41.7404
+       ],
+       [
+        -70.888,
+        41.808
+       ],
+       [
+        -71.588,
+        42.6741
+       ],
+       [
+        -71.597,
+        42.8051
+       ],
+       [
+        -71.5045,
+        42.9175
+       ],
+       [
+        -71.3419,
+        42.9727
+       ],
+       [
+        -71.1649,
+        42.9518
+       ],
+       [
+        -70.6635,
+        42.6674
+       ]
+      ]
+     ],
+     "intensity": 0.9
+    }
+   }
+  },
+  {
+   "id": "mohawk",
+   "title": "Smallpox reaches the Mohawk",
+   "time": "1633-1636",
+   "narrative": "In 1633 smallpox came to eastern North America with colonists at Plymouth in Massachusetts and soon struck local Native communities. It reached the Mohawk in 1634 and the Lake Ontario country by 1636. By one count the Mohawk fell from 7,740 to 2,830 people, a loss of 63 percent, and the whole tribe was down at once, too weak to tend the sick or bury the dead. The Iroquois in Quebec went through twenty-four epidemics, nearly all smallpox, between 1613 and 1690. The route inland is inferred from these dates.",
+   "date": {
+    "year": 1633,
+    "end": {
+     "year": 1636
+    }
+   },
+   "camera": {
+    "center": [
+     -74.0,
+     43.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Mohawk",
+     "wikidata": "Q116971",
+     "role": "struck 1634"
+    },
+    {
+     "name": "Plymouth Colony",
+     "wikidata": "Q126195",
+     "role": "point of arrival"
+    }
+   ],
+   "features": {
+    "route-ne": {
+     "active": true,
+     "line": [
+      [
+       -70.6625,
+       41.9575
+      ],
+      [
+       -70.9734,
+       42.1225
+      ],
+      [
+       -71.2859,
+       42.2867
+      ],
+      [
+       -71.6,
+       42.45
+      ],
+      [
+       -71.9324,
+       42.5343
+      ],
+      [
+       -72.2658,
+       42.6176
+      ],
+      [
+       -72.6,
+       42.7
+      ],
+      [
+       -72.9621,
+       42.7214
+      ],
+      [
+       -73.3245,
+       42.7417
+      ],
+      [
+       -73.6871,
+       42.7609
+      ],
+      [
+       -74.1384,
+       42.8484
+      ],
+      [
+       -74.5911,
+       42.934
+      ],
+      [
+       -75.0449,
+       43.0179
+      ],
+      [
+       -75.5,
+       43.1
+      ],
+      [
+       -75.8743,
+       43.1393
+      ],
+      [
+       -76.2491,
+       43.1774
+      ],
+      [
+       -76.6243,
+       43.2143
+      ],
+      [
+       -77.0,
+       43.25
+      ]
+     ]
+    },
+    "o-mohawk-valley": {
+     "active": true,
+     "state": "peak",
+     "value_label": "7,740 → 2,830 (-63%)"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        -70.7272,
+        -30.9277
+       ],
+       [
+        -70.8878,
+        -30.9596
+       ],
+       [
+        -71.1243,
+        -30.9037
+       ],
+       [
+        -71.2834,
+        -30.7437
+       ],
+       [
+        -71.6567,
+        -29.9828
+       ],
+       [
+        -71.6627,
+        -29.8516
+       ],
+       [
+        -71.571,
+        -29.673
+       ],
+       [
+        -70.9658,
+        -29.2248
+       ],
+       [
+        -70.7387,
+        -29.1419
+       ],
+       [
+        -70.4298,
+        -29.228
+       ],
+       [
+        -70.2872,
+        -29.4824
+       ],
+       [
+        -70.5436,
+        -30.7884
+       ]
+      ],
+      [
+       [
+        -71.9464,
+        -14.4149
+       ],
+       [
+        -72.4746,
+        -14.2737
+       ],
+       [
+        -79.2547,
+        -7.6987
+       ],
+       [
+        -79.4065,
+        -7.1994
+       ],
+       [
+        -79.4095,
+        -0.2212
+       ],
+       [
+        -79.2652,
+        0.2699
+       ],
+       [
+        -78.8767,
+        0.602
+       ],
+       [
+        -78.203,
+        0.6233
+       ],
+       [
+        -77.7038,
+        0.1685
+       ],
+       [
+        -71.1545,
+        -13.1159
+       ],
+       [
+        -71.0637,
+        -13.6398
+       ],
+       [
+        -71.4297,
+        -14.2414
+       ]
+      ],
+      [
+       [
+        -74.398,
+        18.4451
+       ],
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ],
+       [
+        -71.2675,
+        17.6966
+       ],
+       [
+        -71.3279,
+        17.6954
+       ],
+       [
+        -74.3262,
+        18.395
+       ]
+      ],
+      [
+       [
+        -97.7593,
+        18.1702
+       ],
+       [
+        -99.6852,
+        18.2099
+       ],
+       [
+        -99.9984,
+        18.3426
+       ],
+       [
+        -100.306,
+        18.7291
+       ],
+       [
+        -100.2644,
+        19.3658
+       ],
+       [
+        -99.6789,
+        20.0591
+       ],
+       [
+        -99.3663,
+        20.2136
+       ],
+       [
+        -97.9721,
+        20.0862
+       ],
+       [
+        -97.5679,
+        19.7566
+       ],
+       [
+        -96.403,
+        19.7618
+       ],
+       [
+        -96.2722,
+        19.7362
+       ],
+       [
+        -96.1213,
+        19.6145
+       ],
+       [
+        -96.0802,
+        19.3711
+       ],
+       [
+        -96.2376,
+        19.1744
+       ],
+       [
+        -97.065,
+        18.9066
+       ],
+       [
+        -97.0711,
+        18.7779
+       ],
+       [
+        -97.3196,
+        18.3763
+       ]
+      ],
+      [
+       [
+        -70.741,
+        41.7404
+       ],
+       [
+        -70.888,
+        41.808
+       ],
+       [
+        -71.588,
+        42.6741
+       ],
+       [
+        -71.597,
+        42.8051
+       ],
+       [
+        -71.5045,
+        42.9175
+       ],
+       [
+        -71.3419,
+        42.9727
+       ],
+       [
+        -71.1649,
+        42.9518
+       ],
+       [
+        -70.6635,
+        42.6674
+       ],
+       [
+        -70.373,
+        42.0227
+       ],
+       [
+        -70.3727,
+        41.8939
+       ],
+       [
+        -70.5151,
+        41.7613
+       ]
+      ],
+      [
+       [
+        -77.2827,
+        43.5453
+       ],
+       [
+        -77.0084,
+        43.6096
+       ],
+       [
+        -73.5801,
+        43.112
+       ],
+       [
+        -73.3315,
+        43.0089
+       ],
+       [
+        -73.1973,
+        42.7517
+       ],
+       [
+        -73.3499,
+        42.5004
+       ],
+       [
+        -73.698,
+        42.4013
+       ],
+       [
+        -77.0876,
+        42.896
+       ],
+       [
+        -77.4046,
+        43.0444
+       ],
+       [
+        -77.4865,
+        43.3132
+       ]
+      ]
+     ],
+     "intensity": 0.75
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        -77.0876,
+        42.896
+       ],
+       [
+        -77.4046,
+        43.0444
+       ],
+       [
+        -77.4865,
+        43.3132
+       ],
+       [
+        -77.2827,
+        43.5453
+       ],
+       [
+        -77.0084,
+        43.6096
+       ],
+       [
+        -73.5801,
+        43.112
+       ],
+       [
+        -73.3315,
+        43.0089
+       ],
+       [
+        -73.1973,
+        42.7517
+       ],
+       [
+        -73.3499,
+        42.5004
+       ],
+       [
+        -73.698,
+        42.4013
+       ]
+      ]
+     ],
+     "intensity": 0.85
+    }
+   }
+  },
+  {
+   "id": "huron-1639",
+   "title": "Huron country, 1639",
+   "time": "Summer 1639",
+   "narrative": "In the summer of 1639 smallpox struck the Huron, the Wendat peoples of the Georgian Bay country who controlled the western fur trade of New France. It came with French traders from Quebec who had wintered among them. By the end the Huron numbered roughly 9,000, about half of their strength before 1634. Another scholar says that smallpox killed more than half of the Wyandot in the late 1630s. The lines of the trade carried the disease farther than the settlers themselves went.",
+   "positions": {
+    "traders": {
+     "at": [
+      -80.0,
+      44.744966
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "traders",
+     "type": "spread",
+     "path": [
+      [
+       -71.2242,
+       46.834086
+      ],
+      [
+       -73.5,
+       45.5
+      ],
+      [
+       -75.7,
+       45.4
+      ],
+      [
+       -78.5,
+       46.3
+      ],
+      [
+       -80.0,
+       44.744966
+      ]
+     ],
+     "label": "French traders (inferred route)",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1639,
+    "month": 6,
+    "end": {
+     "year": 1639,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -76.5,
+     45.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Wyandot people",
+     "wikidata": "Q213396",
+     "role": "Huron; lost about half"
+    },
+    {
+     "name": "Quebec City",
+     "wikidata": "Q2145",
+     "role": "French trading base"
+    }
+   ],
+   "features": {
+    "route-huron": {
+     "active": true,
+     "line": [
+      [
+       -71.2242,
+       46.8161
+      ],
+      [
+       -71.6111,
+       46.5999
+      ],
+      [
+       -71.9949,
+       46.3824
+      ],
+      [
+       -72.3757,
+       46.1637
+      ],
+      [
+       -72.7535,
+       45.9437
+      ],
+      [
+       -73.1282,
+       45.7225
+      ],
+      [
+       -73.5,
+       45.5
+      ],
+      [
+       -73.9406,
+       45.4834
+      ],
+      [
+       -74.3809,
+       45.4651
+      ],
+      [
+       -74.8209,
+       45.4451
+      ],
+      [
+       -75.2607,
+       45.4234
+      ],
+      [
+       -75.7,
+       45.4
+      ],
+      [
+       -76.1604,
+       45.5547
+      ],
+      [
+       -76.6233,
+       45.7076
+      ],
+      [
+       -77.0887,
+       45.8585
+      ],
+      [
+       -77.5566,
+       46.0076
+      ],
+      [
+       -78.027,
+       46.1548
+      ],
+      [
+       -78.5,
+       46.3
+      ],
+      [
+       -78.756,
+       46.0347
+      ],
+      [
+       -79.0095,
+       45.7689
+      ],
+      [
+       -79.2607,
+       45.5025
+      ],
+      [
+       -79.5094,
+       45.2355
+      ],
+      [
+       -79.7559,
+       44.968
+      ],
+      [
+       -80.0,
+       44.7
+      ]
+     ]
+    },
+    "o-quebec": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-huronia": {
+     "active": true,
+     "state": "peak",
+     "value_label": "≈half of the Huron died"
+    },
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        -70.8878,
+        -30.9596
+       ],
+       [
+        -71.1243,
+        -30.9037
+       ],
+       [
+        -71.2834,
+        -30.7437
+       ],
+       [
+        -71.6567,
+        -29.9828
+       ],
+       [
+        -71.6627,
+        -29.8516
+       ],
+       [
+        -71.571,
+        -29.673
+       ],
+       [
+        -70.9658,
+        -29.2248
+       ],
+       [
+        -70.7387,
+        -29.1419
+       ],
+       [
+        -70.4298,
+        -29.228
+       ],
+       [
+        -70.2872,
+        -29.4824
+       ],
+       [
+        -70.5436,
+        -30.7884
+       ],
+       [
+        -70.7272,
+        -30.9277
+       ]
+      ],
+      [
+       [
+        -71.9464,
+        -14.4149
+       ],
+       [
+        -72.4746,
+        -14.2737
+       ],
+       [
+        -79.2547,
+        -7.6987
+       ],
+       [
+        -79.4065,
+        -7.1994
+       ],
+       [
+        -79.4095,
+        -0.2212
+       ],
+       [
+        -79.2652,
+        0.2699
+       ],
+       [
+        -78.8767,
+        0.602
+       ],
+       [
+        -78.203,
+        0.6233
+       ],
+       [
+        -77.7038,
+        0.1685
+       ],
+       [
+        -71.1545,
+        -13.1159
+       ],
+       [
+        -71.0637,
+        -13.6398
+       ],
+       [
+        -71.4297,
+        -14.2414
+       ]
+      ],
+      [
+       [
+        -74.398,
+        18.4451
+       ],
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ],
+       [
+        -71.2675,
+        17.6966
+       ],
+       [
+        -71.3279,
+        17.6954
+       ],
+       [
+        -74.3262,
+        18.395
+       ]
+      ],
+      [
+       [
+        -97.3196,
+        18.3763
+       ],
+       [
+        -97.7593,
+        18.1702
+       ],
+       [
+        -99.6852,
+        18.2099
+       ],
+       [
+        -99.9984,
+        18.3426
+       ],
+       [
+        -100.306,
+        18.7291
+       ],
+       [
+        -100.2644,
+        19.3658
+       ],
+       [
+        -99.6789,
+        20.0591
+       ],
+       [
+        -99.3663,
+        20.2136
+       ],
+       [
+        -97.9721,
+        20.0862
+       ],
+       [
+        -97.5679,
+        19.7566
+       ],
+       [
+        -96.403,
+        19.7618
+       ],
+       [
+        -96.2722,
+        19.7362
+       ],
+       [
+        -96.1213,
+        19.6145
+       ],
+       [
+        -96.0802,
+        19.3711
+       ],
+       [
+        -96.2376,
+        19.1744
+       ],
+       [
+        -97.065,
+        18.9066
+       ],
+       [
+        -97.0711,
+        18.7779
+       ]
+      ],
+      [
+       [
+        -70.741,
+        41.7404
+       ],
+       [
+        -70.888,
+        41.808
+       ],
+       [
+        -71.588,
+        42.6741
+       ],
+       [
+        -71.597,
+        42.8051
+       ],
+       [
+        -71.5045,
+        42.9175
+       ],
+       [
+        -71.3419,
+        42.9727
+       ],
+       [
+        -71.1649,
+        42.9518
+       ],
+       [
+        -70.6635,
+        42.6674
+       ],
+       [
+        -70.373,
+        42.0227
+       ],
+       [
+        -70.3727,
+        41.8939
+       ],
+       [
+        -70.5151,
+        41.7613
+       ]
+      ],
+      [
+       [
+        -77.2827,
+        43.5453
+       ],
+       [
+        -77.0084,
+        43.6096
+       ],
+       [
+        -73.5801,
+        43.112
+       ],
+       [
+        -73.3315,
+        43.0089
+       ],
+       [
+        -73.1973,
+        42.7517
+       ],
+       [
+        -73.3499,
+        42.5004
+       ],
+       [
+        -73.698,
+        42.4013
+       ],
+       [
+        -77.0876,
+        42.896
+       ],
+       [
+        -77.4046,
+        43.0444
+       ],
+       [
+        -77.4865,
+        43.3132
+       ]
+      ],
+      [
+       [
+        -78.9439,
+        44.5445
+       ],
+       [
+        -79.2028,
+        44.447
+       ],
+       [
+        -79.9968,
+        44.3403
+       ],
+       [
+        -80.354,
+        44.4435
+       ],
+       [
+        -80.5061,
+        44.6966
+       ],
+       [
+        -80.3617,
+        44.9521
+       ],
+       [
+        -80.1026,
+        45.0523
+       ],
+       [
+        -79.3984,
+        45.1529
+       ],
+       [
+        -79.1039,
+        45.1319
+       ],
+       [
+        -78.8764,
+        44.9984
+       ],
+       [
+        -78.8036,
+        44.728
+       ]
+      ],
+      [
+       [
+        -71.5922,
+        46.8155
+       ],
+       [
+        -71.4852,
+        46.9939
+       ],
+       [
+        -71.2242,
+        47.0679
+       ],
+       [
+        -70.9631,
+        46.9939
+       ],
+       [
+        -70.8562,
+        46.8155
+       ],
+       [
+        -70.9649,
+        46.6377
+       ],
+       [
+        -71.2242,
+        46.5643
+       ],
+       [
+        -71.4835,
+        46.6377
+       ]
+      ]
+     ],
+     "intensity": 0.75
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        -79.1039,
+        45.1319
+       ],
+       [
+        -78.8764,
+        44.9984
+       ],
+       [
+        -78.8036,
+        44.728
+       ],
+       [
+        -78.9439,
+        44.5445
+       ],
+       [
+        -79.2028,
+        44.447
+       ],
+       [
+        -79.9968,
+        44.3403
+       ],
+       [
+        -80.354,
+        44.4435
+       ],
+       [
+        -80.5061,
+        44.6966
+       ],
+       [
+        -80.3617,
+        44.9521
+       ],
+       [
+        -80.1026,
+        45.0523
+       ],
+       [
+        -79.3984,
+        45.1529
+       ]
+      ],
+      [
+       [
+        -70.9649,
+        46.6377
+       ],
+       [
+        -71.2242,
+        46.5643
+       ],
+       [
+        -71.4835,
+        46.6377
+       ],
+       [
+        -71.5922,
+        46.8155
+       ],
+       [
+        -71.4852,
+        46.9939
+       ],
+       [
+        -71.2242,
+        47.0679
+       ],
+       [
+        -70.9631,
+        46.9939
+       ],
+       [
+        -70.8562,
+        46.8155
+       ]
+      ]
+     ],
+     "intensity": 0.85
+    }
+   }
+  },
+  {
+   "id": "collapse",
+   "title": "The collapse, as the sources count it",
+   "time": "By 1650",
+   "narrative": "One estimate puts Mexico at 25 to 30 million before 1519, about 3 million fifty years later and perhaps 1.2 million in 1620. Peru is given as 9 million falling to 600,000 by 1620, and Brazil's coast as 4 million to about 300,000. Pre-1492 totals for the hemisphere run from 8 to 112 million, with newer estimates between 45 and 60 million. A study counts 6 million left by 1600. Scholars still argue whether epidemics, or slavery, war and famine acting with them, did the greater harm.",
+   "positions": {
+    "traders": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1650
+   },
+   "camera": {
+    "center": [
+     -68.0,
+     -2.0
+    ],
+    "zoom": 2.3
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "show": true
+    }
+   ],
+   "features": {
+    "reached": {
+     "active": true,
+     "area": [
+      [
+       [
+        -70.8878,
+        -30.9596
+       ],
+       [
+        -71.1243,
+        -30.9037
+       ],
+       [
+        -71.2834,
+        -30.7437
+       ],
+       [
+        -71.6567,
+        -29.9828
+       ],
+       [
+        -71.6627,
+        -29.8516
+       ],
+       [
+        -71.571,
+        -29.673
+       ],
+       [
+        -70.9658,
+        -29.2248
+       ],
+       [
+        -70.7387,
+        -29.1419
+       ],
+       [
+        -70.4298,
+        -29.228
+       ],
+       [
+        -70.2872,
+        -29.4824
+       ],
+       [
+        -70.5436,
+        -30.7884
+       ],
+       [
+        -70.7272,
+        -30.9277
+       ]
+      ],
+      [
+       [
+        -42.9896,
+        -21.6918
+       ],
+       [
+        -42.9916,
+        -21.3161
+       ],
+       [
+        -37.968,
+        -8.8267
+       ],
+       [
+        -37.7118,
+        -8.5524
+       ],
+       [
+        -37.3353,
+        -8.5329
+       ],
+       [
+        -37.0524,
+        -8.7795
+       ],
+       [
+        -37.0242,
+        -9.1518
+       ],
+       [
+        -38.5166,
+        -13.6544
+       ],
+       [
+        -42.0121,
+        -21.6938
+       ],
+       [
+        -42.3,
+        -21.9577
+       ],
+       [
+        -42.7041,
+        -21.9568
+       ]
+      ],
+      [
+       [
+        -71.9464,
+        -14.4149
+       ],
+       [
+        -72.4746,
+        -14.2737
+       ],
+       [
+        -79.2547,
+        -7.6987
+       ],
+       [
+        -79.4065,
+        -7.1994
+       ],
+       [
+        -79.4095,
+        -0.2212
+       ],
+       [
+        -79.2652,
+        0.2699
+       ],
+       [
+        -78.8767,
+        0.602
+       ],
+       [
+        -78.203,
+        0.6233
+       ],
+       [
+        -77.7038,
+        0.1685
+       ],
+       [
+        -71.1545,
+        -13.1159
+       ],
+       [
+        -71.0637,
+        -13.6398
+       ],
+       [
+        -71.4297,
+        -14.2414
+       ]
+      ],
+      [
+       [
+        -74.4096,
+        18.5289
+       ],
+       [
+        -74.354,
+        18.595
+       ],
+       [
+        -71.753,
+        19.8957
+       ],
+       [
+        -71.707,
+        19.9077
+       ],
+       [
+        -71.6598,
+        19.9011
+       ],
+       [
+        -68.3581,
+        18.7003
+       ],
+       [
+        -68.3073,
+        18.6626
+       ],
+       [
+        -68.2893,
+        18.6252
+       ],
+       [
+        -68.3018,
+        18.5454
+       ],
+       [
+        -68.3691,
+        18.4962
+       ],
+       [
+        -71.2675,
+        17.6966
+       ],
+       [
+        -71.3279,
+        17.6954
+       ],
+       [
+        -74.3262,
+        18.395
+       ],
+       [
+        -74.398,
+        18.4451
+       ]
+      ],
+      [
+       [
+        -97.7593,
+        18.1702
+       ],
+       [
+        -99.6852,
+        18.2099
+       ],
+       [
+        -99.9984,
+        18.3426
+       ],
+       [
+        -100.306,
+        18.7291
+       ],
+       [
+        -100.2644,
+        19.3658
+       ],
+       [
+        -99.6789,
+        20.0591
+       ],
+       [
+        -99.3663,
+        20.2136
+       ],
+       [
+        -97.9721,
+        20.0862
+       ],
+       [
+        -97.5679,
+        19.7566
+       ],
+       [
+        -96.403,
+        19.7618
+       ],
+       [
+        -96.2722,
+        19.7362
+       ],
+       [
+        -96.1213,
+        19.6145
+       ],
+       [
+        -96.0802,
+        19.3711
+       ],
+       [
+        -96.2376,
+        19.1744
+       ],
+       [
+        -97.065,
+        18.9066
+       ],
+       [
+        -97.0711,
+        18.7779
+       ],
+       [
+        -97.3196,
+        18.3763
+       ]
+      ],
+      [
+       [
+        -70.741,
+        41.7404
+       ],
+       [
+        -70.888,
+        41.808
+       ],
+       [
+        -71.588,
+        42.6741
+       ],
+       [
+        -71.597,
+        42.8051
+       ],
+       [
+        -71.5045,
+        42.9175
+       ],
+       [
+        -71.3419,
+        42.9727
+       ],
+       [
+        -71.1649,
+        42.9518
+       ],
+       [
+        -70.6635,
+        42.6674
+       ],
+       [
+        -70.373,
+        42.0227
+       ],
+       [
+        -70.3727,
+        41.8939
+       ],
+       [
+        -70.5151,
+        41.7613
+       ]
+      ],
+      [
+       [
+        -77.2827,
+        43.5453
+       ],
+       [
+        -77.0084,
+        43.6096
+       ],
+       [
+        -73.5801,
+        43.112
+       ],
+       [
+        -73.3315,
+        43.0089
+       ],
+       [
+        -73.1973,
+        42.7517
+       ],
+       [
+        -73.3499,
+        42.5004
+       ],
+       [
+        -73.698,
+        42.4013
+       ],
+       [
+        -77.0876,
+        42.896
+       ],
+       [
+        -77.4046,
+        43.0444
+       ],
+       [
+        -77.4865,
+        43.3132
+       ]
+      ],
+      [
+       [
+        -78.9439,
+        44.5445
+       ],
+       [
+        -79.2028,
+        44.447
+       ],
+       [
+        -79.9968,
+        44.3403
+       ],
+       [
+        -80.354,
+        44.4435
+       ],
+       [
+        -80.5061,
+        44.6966
+       ],
+       [
+        -80.3617,
+        44.9521
+       ],
+       [
+        -80.1026,
+        45.0523
+       ],
+       [
+        -79.3984,
+        45.1529
+       ],
+       [
+        -79.1039,
+        45.1319
+       ],
+       [
+        -78.8764,
+        44.9984
+       ],
+       [
+        -78.8036,
+        44.728
+       ]
+      ],
+      [
+       [
+        -71.5922,
+        46.8155
+       ],
+       [
+        -71.4852,
+        46.9939
+       ],
+       [
+        -71.2242,
+        47.0679
+       ],
+       [
+        -70.9631,
+        46.9939
+       ],
+       [
+        -70.8562,
+        46.8155
+       ],
+       [
+        -70.9649,
+        46.6377
+       ],
+       [
+        -71.2242,
+        46.5643
+       ],
+       [
+        -71.4835,
+        46.6377
+       ]
+      ]
+     ],
+     "intensity": 0.7
+    },
+    "raging": {
+     "active": true,
+     "area": [
+      [
+       [
+        -42.0121,
+        -21.6938
+       ],
+       [
+        -42.3,
+        -21.9577
+       ],
+       [
+        -42.7041,
+        -21.9568
+       ],
+       [
+        -42.9896,
+        -21.6918
+       ],
+       [
+        -42.9916,
+        -21.3161
+       ],
+       [
+        -37.968,
+        -8.8267
+       ],
+       [
+        -37.7118,
+        -8.5524
+       ],
+       [
+        -37.3353,
+        -8.5329
+       ],
+       [
+        -37.0524,
+        -8.7795
+       ],
+       [
+        -37.0242,
+        -9.1518
+       ],
+       [
+        -38.5166,
+        -13.6544
+       ]
+      ]
+     ],
+     "intensity": 0.7999999999999999
+    }
+   }
+  }
+ ]
+}

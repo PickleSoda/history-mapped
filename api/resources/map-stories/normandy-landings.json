@@ -1,0 +1,4349 @@
+{
+ "schema": 3,
+ "slug": "normandy-landings",
+ "kind": "campaign",
+ "entity": {
+  "name": "Normandy landings",
+  "wikidata": "Q16470"
+ },
+ "title": "D-Day and the Normandy lodgement, June–July 1944",
+ "date_label": "6 June – 31 July 1944",
+ "year": 1944,
+ "period": {
+  "start": {
+   "year": 1944,
+   "month": 5
+  },
+  "end": {
+   "year": 1944,
+   "month": 7,
+   "day": 31
+  }
+ },
+ "camera": {
+  "center": [
+   -0.9,
+   49.6
+  ],
+  "zoom": 7.6
+ },
+ "intro": "The Normandy landings of 6 June 1944 were the largest seaborne invasion in history. Under Eisenhower, Montgomery and Admiral Ramsay, nearly 5,000 landing and assault craft crossed the Channel to open the liberation of France and a second front against Germany. After a night of airborne drops on both flanks and a naval and air bombardment, American, British and Canadian troops landed on five beaches, Utah, Omaha, Gold, Juno and Sword, and took Pointe du Hoc in between. This map follows the day beach by beach, then the seven weeks of fighting that turned the footholds into a lodgement: the link-up of the beachheads, the Mulberry harbours, the capture of Cherbourg, the long struggle for Caen and the American breakout of Operation Cobra. Routes, drop zones and the shaded areas are reconstructions.",
+ "outcome": "Allied victory: five beachheads on the first day, joined by 12 June. Cherbourg fell on 26 June and Caen on 21 July, and Cobra broke the German line at Avranches.",
+ "uncertainty": "The sea lanes, the assembly areas off the Isle of Wight, the air corridors and the tows of the Mulberry harbours are schematic: the sources give times and places but not tracks. The drop zones are hulls around villages the sources name, not the zones themselves, since many paratroopers landed far from them. The beach strips, the night-of-D-Day beachheads and the 12 June front use the widths and depths the article gives, drawn around named places. The advances to Cherbourg, Villers-Bocage, Epsom, Charnwood, Goodwood and Cobra are straight lines through towns the sources name. The Wikidata point for Operation Epsom lies near Sword Beach, so the site is moved to Cheux. Sources vary slightly on the Mulberry A storm date: the Mulberry article says 19 June, and another section dates storms from 17 to 23 June. Casualties are minimum figures and the German estimate is a wide range.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Allied route or advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Allied-held area (schematic)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#4b5563",
+   "label": "German-held ground",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Normandy landings — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Normandy_landings",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Overlord — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Overlord",
+   "kind": "web"
+  },
+  {
+   "title": "Mulberry harbours — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mulberry_harbours",
+   "kind": "web"
+  },
+  {
+   "title": "Battle for Caen — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_for_Caen",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Cherbourg — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Cherbourg",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Cobra — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Cobra",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "allies",
+   "name": "Allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United Kingdom",
+    "wikidata": "Q145"
+   },
+   "commanders": [
+    {
+     "name": "Dwight D. Eisenhower",
+     "wikidata": "Q9916",
+     "role": "Supreme Commander"
+    },
+    {
+     "name": "Bernard Montgomery",
+     "wikidata": "Q152025",
+     "role": "21st Army Group"
+    },
+    {
+     "name": "Omar Bradley",
+     "wikidata": "Q207955",
+     "role": "US First Army"
+    },
+    {
+     "name": "Miles Dempsey",
+     "wikidata": "Q540593",
+     "role": "British Second Army"
+    },
+    {
+     "name": "Bertram Ramsay",
+     "wikidata": "Q710439",
+     "role": "naval commander"
+    }
+   ],
+   "strength": "156,115 landed on 6 June; ~5,000 landing craft",
+   "losses": "10,000+ on D-Day, 4,414 confirmed dead"
+  },
+  {
+   "id": "germany",
+   "name": "Germany",
+   "color": "#4b5563",
+   "polity": {
+    "name": "Nazi Germany",
+    "wikidata": "Q7318"
+   },
+   "commanders": [
+    {
+     "name": "Gerd von Rundstedt",
+     "wikidata": "Q70527",
+     "role": "OB West; dismissed 1 July"
+    },
+    {
+     "name": "Erwin Rommel",
+     "wikidata": "Q14060",
+     "role": "Army Group B"
+    },
+    {
+     "name": "Günther von Kluge",
+     "wikidata": "Q57141",
+     "role": "OB West from 1 July"
+    }
+   ],
+   "strength": "50,350+ on the coast on 6 June",
+   "losses": "4,000–9,000 on D-Day"
+  }
+ ],
+ "units": [
+  {
+   "id": "fusag",
+   "side": "allies",
+   "kind": "group",
+   "label": "Phantom First US Army Group"
+  },
+  {
+   "id": "fleet-west",
+   "side": "allies",
+   "kind": "fleet",
+   "label": "Western Naval Task Force"
+  },
+  {
+   "id": "fleet-east",
+   "side": "allies",
+   "kind": "fleet",
+   "label": "Eastern Naval Task Force"
+  },
+  {
+   "id": "us-101",
+   "side": "allies",
+   "kind": "army",
+   "label": "101st Airborne Division"
+  },
+  {
+   "id": "us-82",
+   "side": "allies",
+   "kind": "army",
+   "label": "82nd Airborne Division"
+  },
+  {
+   "id": "uk-6ab",
+   "side": "allies",
+   "kind": "army",
+   "label": "British 6th Airborne Division"
+  },
+  {
+   "id": "us-4th",
+   "side": "allies",
+   "kind": "army",
+   "label": "US 4th Infantry Division"
+  },
+  {
+   "id": "rangers",
+   "side": "allies",
+   "kind": "group",
+   "label": "2nd Ranger Battalion"
+  },
+  {
+   "id": "us-omaha",
+   "side": "allies",
+   "kind": "army",
+   "label": "US 1st and 29th Divisions"
+  },
+  {
+   "id": "uk-gold",
+   "side": "allies",
+   "kind": "army",
+   "label": "British landing force, Gold"
+  },
+  {
+   "id": "ca-juno",
+   "side": "allies",
+   "kind": "army",
+   "label": "Canadian landing force, Juno"
+  },
+  {
+   "id": "uk-sword",
+   "side": "allies",
+   "kind": "army",
+   "label": "British 3rd Division, Sword"
+  },
+  {
+   "id": "mulberry-convoy-a",
+   "side": "allies",
+   "kind": "fleet",
+   "label": "Mulberry A tow"
+  },
+  {
+   "id": "mulberry-convoy-b",
+   "side": "allies",
+   "kind": "fleet",
+   "label": "Mulberry B tow"
+  },
+  {
+   "id": "us-vii",
+   "side": "allies",
+   "kind": "army",
+   "label": "US VII Corps"
+  },
+  {
+   "id": "uk-xxx",
+   "side": "allies",
+   "kind": "army",
+   "label": "British XXX Corps"
+  },
+  {
+   "id": "uk-charnwood",
+   "side": "allies",
+   "kind": "army",
+   "label": "British and Canadian I Corps, Charnwood"
+  },
+  {
+   "id": "uk-viii",
+   "side": "allies",
+   "kind": "army",
+   "label": "British VIII Corps"
+  },
+  {
+   "id": "uk-goodwood",
+   "side": "allies",
+   "kind": "army",
+   "label": "British armour, Goodwood"
+  },
+  {
+   "id": "us-first",
+   "side": "allies",
+   "kind": "army",
+   "label": "US First Army"
+  },
+  {
+   "id": "g-919",
+   "side": "germany",
+   "kind": "army",
+   "label": "919th Grenadier Regiment"
+  },
+  {
+   "id": "g-352",
+   "side": "germany",
+   "kind": "army",
+   "label": "352nd Infantry Division"
+  },
+  {
+   "id": "g-21pz",
+   "side": "germany",
+   "kind": "army",
+   "label": "21st Panzer Division"
+  },
+  {
+   "id": "g-12ss",
+   "side": "germany",
+   "kind": "army",
+   "label": "12th SS Panzer Division"
+  },
+  {
+   "id": "g-cherbourg",
+   "side": "germany",
+   "kind": "army",
+   "label": "Cherbourg garrison"
+  },
+  {
+   "id": "g-seventh",
+   "side": "germany",
+   "kind": "army",
+   "label": "German forces west of Saint-Lô"
+  }
+ ],
+ "features": [
+  {
+   "id": "sainte-mere",
+   "kind": "city",
+   "label": "Sainte-Mère-Église",
+   "at": [
+    -1.31778,
+    49.40889
+   ],
+   "side": "germany",
+   "active": false,
+   "entity": {
+    "name": "Sainte-Mère-Église",
+    "wikidata": "Q28464386"
+   }
+  },
+  {
+   "id": "carentan",
+   "kind": "city",
+   "label": "Carentan",
+   "at": [
+    -1.24944,
+    49.305
+   ],
+   "side": "germany",
+   "active": false,
+   "entity": {
+    "name": "Carentan"
+   }
+  },
+  {
+   "id": "bayeux",
+   "kind": "city",
+   "label": "Bayeux",
+   "at": [
+    -0.70247,
+    49.27646
+   ],
+   "side": "germany",
+   "active": false,
+   "entity": {
+    "name": "Bayeux"
+   }
+  },
+  {
+   "id": "caen",
+   "kind": "city",
+   "label": "Caen",
+   "at": [
+    -0.36356,
+    49.18134
+   ],
+   "side": "germany",
+   "active": false,
+   "entity": {
+    "name": "Caen"
+   }
+  },
+  {
+   "id": "cherbourg",
+   "kind": "city",
+   "label": "Cherbourg",
+   "at": [
+    -1.62496,
+    49.64253
+   ],
+   "side": "germany",
+   "active": false,
+   "entity": {
+    "name": "Cherbourg"
+   }
+  },
+  {
+   "id": "saint-lo",
+   "kind": "city",
+   "label": "Saint-Lô",
+   "at": [
+    -1.09,
+    49.12
+   ],
+   "side": "germany",
+   "active": false,
+   "entity": {
+    "name": "Saint-Lô"
+   }
+  },
+  {
+   "id": "avranches",
+   "kind": "city",
+   "label": "Avranches",
+   "at": [
+    -1.35795,
+    48.68621
+   ],
+   "side": "germany",
+   "active": false,
+   "entity": {
+    "name": "Avranches"
+   }
+  },
+  {
+   "id": "port-en-bessin",
+   "kind": "port",
+   "label": "Port-en-Bessin",
+   "at": [
+    -0.75266,
+    49.34585
+   ],
+   "side": "germany",
+   "entity": {
+    "name": "Port-en-Bessin"
+   },
+   "active": false
+  },
+  {
+   "id": "mulberry-b",
+   "kind": "port",
+   "label": "Mulberry B, Arromanches",
+   "at": [
+    -0.62213,
+    49.33696
+   ],
+   "side": "allies",
+   "entity": {
+    "name": "Mulberry harbour",
+    "wikidata": "Q426875"
+   },
+   "active": false
+  },
+  {
+   "id": "mulberry-a",
+   "kind": "port",
+   "label": "Mulberry A, Omaha",
+   "at": [
+    -0.92,
+    49.385
+   ],
+   "side": "allies",
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "utah",
+   "kind": "site",
+   "label": "Utah Beach",
+   "at": [
+    -1.17474,
+    49.41583
+   ],
+   "entity": {
+    "name": "Utah Beach",
+    "wikidata": "Q757273"
+   },
+   "active": false
+  },
+  {
+   "id": "omaha",
+   "kind": "site",
+   "label": "Omaha Beach",
+   "at": [
+    -0.86861,
+    49.36889
+   ],
+   "entity": {
+    "name": "Omaha Beach",
+    "wikidata": "Q464257"
+   },
+   "active": false
+  },
+  {
+   "id": "gold",
+   "kind": "site",
+   "label": "Gold Beach",
+   "at": [
+    -0.56736,
+    49.34344
+   ],
+   "entity": {
+    "name": "Gold Beach",
+    "wikidata": "Q745883"
+   },
+   "active": false
+  },
+  {
+   "id": "juno",
+   "kind": "site",
+   "label": "Juno Beach",
+   "at": [
+    -0.45251,
+    49.33583
+   ],
+   "entity": {
+    "name": "Juno Beach",
+    "wikidata": "Q832409"
+   },
+   "active": false
+  },
+  {
+   "id": "sword",
+   "kind": "site",
+   "label": "Sword Beach",
+   "at": [
+    -0.32111,
+    49.30639
+   ],
+   "entity": {
+    "name": "Sword Beach",
+    "wikidata": "Q1138519"
+   },
+   "active": false
+  },
+  {
+   "id": "pointe-du-hoc",
+   "kind": "site",
+   "label": "Pointe du Hoc",
+   "at": [
+    -0.98939,
+    49.39786
+   ],
+   "entity": {
+    "name": "Pointe du Hoc",
+    "wikidata": "Q284649"
+   },
+   "active": false
+  },
+  {
+   "id": "pegasus",
+   "kind": "site",
+   "label": "Pegasus Bridge",
+   "at": [
+    -0.27419,
+    49.24239
+   ],
+   "entity": {
+    "name": "Pegasus Bridge",
+    "wikidata": "Q594779"
+   },
+   "active": false
+  },
+  {
+   "id": "merville",
+   "kind": "site",
+   "label": "Merville battery",
+   "at": [
+    -0.19639,
+    49.27
+   ],
+   "entity": {
+    "name": "Battle of Merville Gun Battery",
+    "wikidata": "Q4871715"
+   },
+   "active": false
+  },
+  {
+   "id": "longues",
+   "kind": "site",
+   "label": "Longues-sur-Mer battery",
+   "at": [
+    -0.69423,
+    49.3434
+   ],
+   "entity": {
+    "name": "Longues-sur-Mer battery"
+   },
+   "active": false
+  },
+  {
+   "id": "carentan-battle",
+   "kind": "site",
+   "label": "Carentan, 10–14 June",
+   "at": [
+    -1.24944,
+    49.305
+   ],
+   "entity": {
+    "name": "Battle of Carentan",
+    "wikidata": "Q576774"
+   },
+   "active": false
+  },
+  {
+   "id": "villers-bocage",
+   "kind": "site",
+   "label": "Villers-Bocage, 13 June",
+   "at": [
+    -0.65611,
+    49.08056
+   ],
+   "entity": {
+    "name": "Battle of Villers-Bocage",
+    "wikidata": "Q700710"
+   },
+   "active": false
+  },
+  {
+   "id": "epsom",
+   "kind": "site",
+   "label": "Epsom, 26–30 June (site approximate)",
+   "at": [
+    -0.52439,
+    49.16606
+   ],
+   "entity": {
+    "name": "Operation Epsom",
+    "wikidata": "Q2348027"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "dz-101",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "101st Airborne drop zones (approximate)",
+   "side": "allies",
+   "area": [
+    [
+     -1.2916,
+     49.2944
+    ],
+    [
+     -1.3332,
+     49.3013
+    ],
+    [
+     -1.3523,
+     49.3184
+    ],
+    [
+     -1.3551,
+     49.3326
+    ],
+    [
+     -1.3194,
+     49.4161
+    ],
+    [
+     -1.2978,
+     49.4311
+    ],
+    [
+     -1.2671,
+     49.4359
+    ],
+    [
+     -1.2374,
+     49.4291
+    ],
+    [
+     -1.1793,
+     49.3986
+    ],
+    [
+     -1.1492,
+     49.3541
+    ],
+    [
+     -1.1459,
+     49.3327
+    ],
+    [
+     -1.162,
+     49.3139
+    ],
+    [
+     -1.1809,
+     49.3063
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "dz-82",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "82nd Airborne drop zones (approximate)",
+   "side": "allies",
+   "area": [
+    [
+     -1.3684,
+     49.3164
+    ],
+    [
+     -1.4055,
+     49.3041
+    ],
+    [
+     -1.4266,
+     49.3057
+    ],
+    [
+     -1.4527,
+     49.3172
+    ],
+    [
+     -1.465,
+     49.3432
+    ],
+    [
+     -1.4452,
+     49.3901
+    ],
+    [
+     -1.4336,
+     49.4038
+    ],
+    [
+     -1.3891,
+     49.4327
+    ],
+    [
+     -1.3325,
+     49.4436
+    ],
+    [
+     -1.3003,
+     49.443
+    ],
+    [
+     -1.2683,
+     49.4249
+    ],
+    [
+     -1.2654,
+     49.3974
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "dz-6ab",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "British 6th Airborne landing zones",
+   "side": "allies",
+   "area": [
+    [
+     -0.1485,
+     49.1772
+    ],
+    [
+     -0.1581,
+     49.1658
+    ],
+    [
+     -0.1693,
+     49.1611
+    ],
+    [
+     -0.189,
+     49.1599
+    ],
+    [
+     -0.2013,
+     49.1633
+    ],
+    [
+     -0.303,
+     49.2301
+    ],
+    [
+     -0.3086,
+     49.2433
+    ],
+    [
+     -0.3014,
+     49.2562
+    ],
+    [
+     -0.201,
+     49.2923
+    ],
+    [
+     -0.1827,
+     49.2906
+    ],
+    [
+     -0.1391,
+     49.2721
+    ],
+    [
+     -0.1295,
+     49.2658
+    ],
+    [
+     -0.1238,
+     49.253
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "beach-utah",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Utah",
+   "side": "allies",
+   "area": [
+    [
+     -1.1948,
+     49.4517
+    ],
+    [
+     -1.1891,
+     49.4604
+    ],
+    [
+     -1.1722,
+     49.4661
+    ],
+    [
+     -1.154,
+     49.4624
+    ],
+    [
+     -1.1452,
+     49.4514
+    ],
+    [
+     -1.1563,
+     49.3851
+    ],
+    [
+     -1.1644,
+     49.3774
+    ],
+    [
+     -1.1778,
+     49.3739
+    ],
+    [
+     -1.196,
+     49.3776
+    ],
+    [
+     -1.2048,
+     49.3886
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "beach-omaha",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Omaha",
+   "side": "allies",
+   "area": [
+    [
+     -0.7954,
+     49.3682
+    ],
+    [
+     -0.7849,
+     49.3643
+    ],
+    [
+     -0.7793,
+     49.3546
+    ],
+    [
+     -0.7858,
+     49.3452
+    ],
+    [
+     -0.8006,
+     49.3415
+    ],
+    [
+     -0.9434,
+     49.3627
+    ],
+    [
+     -0.9525,
+     49.3678
+    ],
+    [
+     -0.9557,
+     49.3754
+    ],
+    [
+     -0.9493,
+     49.3848
+    ],
+    [
+     -0.9345,
+     49.3885
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "beach-gold",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Gold",
+   "side": "allies",
+   "area": [
+    [
+     -0.5085,
+     49.3535
+    ],
+    [
+     -0.4944,
+     49.3488
+    ],
+    [
+     -0.4893,
+     49.3391
+    ],
+    [
+     -0.4964,
+     49.3298
+    ],
+    [
+     -0.5074,
+     49.3266
+    ],
+    [
+     -0.6254,
+     49.332
+    ],
+    [
+     -0.6356,
+     49.3361
+    ],
+    [
+     -0.6405,
+     49.3433
+    ],
+    [
+     -0.6364,
+     49.3532
+    ],
+    [
+     -0.6226,
+     49.3584
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "beach-juno",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Juno",
+   "side": "allies",
+   "area": [
+    [
+     -0.3836,
+     49.3435
+    ],
+    [
+     -0.3694,
+     49.3389
+    ],
+    [
+     -0.3645,
+     49.3317
+    ],
+    [
+     -0.3686,
+     49.3218
+    ],
+    [
+     -0.3823,
+     49.3166
+    ],
+    [
+     -0.5054,
+     49.322
+    ],
+    [
+     -0.5156,
+     49.3261
+    ],
+    [
+     -0.5205,
+     49.3332
+    ],
+    [
+     -0.5164,
+     49.3432
+    ],
+    [
+     -0.5027,
+     49.3484
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "beach-sword",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Sword",
+   "side": "allies",
+   "area": [
+    [
+     -0.2419,
+     49.2974
+    ],
+    [
+     -0.2327,
+     49.2924
+    ],
+    [
+     -0.2298,
+     49.2822
+    ],
+    [
+     -0.2387,
+     49.2737
+    ],
+    [
+     -0.2542,
+     49.2718
+    ],
+    [
+     -0.3517,
+     49.2989
+    ],
+    [
+     -0.3592,
+     49.305
+    ],
+    [
+     -0.3603,
+     49.3128
+    ],
+    [
+     -0.3513,
+     49.3213
+    ],
+    [
+     -0.3358,
+     49.3232
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hold-utah",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Utah beachhead, night of 6 June",
+   "side": "allies",
+   "area": [
+    [
+     -1.1333,
+     49.4074
+    ],
+    [
+     -1.2508,
+     49.3161
+    ],
+    [
+     -1.2753,
+     49.3132
+    ],
+    [
+     -1.3035,
+     49.3242
+    ],
+    [
+     -1.3581,
+     49.4026
+    ],
+    [
+     -1.3539,
+     49.4222
+    ],
+    [
+     -1.3374,
+     49.4327
+    ],
+    [
+     -1.3226,
+     49.4357
+    ],
+    [
+     -1.1747,
+     49.4468
+    ],
+    [
+     -1.1509,
+     49.444
+    ],
+    [
+     -1.1304,
+     49.428
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hold-omaha",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Omaha foothold, night of 6 June",
+   "side": "allies",
+   "area": [
+    [
+     -0.8681,
+     49.3138
+    ],
+    [
+     -0.8836,
+     49.3122
+    ],
+    [
+     -0.8979,
+     49.3163
+    ],
+    [
+     -0.9566,
+     49.3638
+    ],
+    [
+     -0.9625,
+     49.3765
+    ],
+    [
+     -0.9569,
+     49.386
+    ],
+    [
+     -0.9491,
+     49.3905
+    ],
+    [
+     -0.9289,
+     49.3925
+    ],
+    [
+     -0.7938,
+     49.3725
+    ],
+    [
+     -0.777,
+     49.3649
+    ],
+    [
+     -0.7728,
+     49.3519
+    ],
+    [
+     -0.7836,
+     49.3405
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hold-goldjuno",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Gold and Juno beachhead: 19 by 10 km",
+   "side": "allies",
+   "area": [
+    [
+     -0.45,
+     49.232
+    ],
+    [
+     -0.5314,
+     49.2336
+    ],
+    [
+     -0.5408,
+     49.2382
+    ],
+    [
+     -0.6608,
+     49.3282
+    ],
+    [
+     -0.6675,
+     49.3412
+    ],
+    [
+     -0.6583,
+     49.3535
+    ],
+    [
+     -0.6385,
+     49.358
+    ],
+    [
+     -0.3684,
+     49.348
+    ],
+    [
+     -0.3498,
+     49.3423
+    ],
+    [
+     -0.3429,
+     49.3332
+    ],
+    [
+     -0.3445,
+     49.3232
+    ],
+    [
+     -0.4303,
+     49.2374
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hold-sword",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Sword and the Orne bridgehead",
+   "side": "allies",
+   "area": [
+    [
+     -0.2221,
+     49.233
+    ],
+    [
+     -0.228,
+     49.2198
+    ],
+    [
+     -0.2381,
+     49.2133
+    ],
+    [
+     -0.2514,
+     49.2101
+    ],
+    [
+     -0.309,
+     49.2183
+    ],
+    [
+     -0.3255,
+     49.2249
+    ],
+    [
+     -0.374,
+     49.3063
+    ],
+    [
+     -0.3737,
+     49.3149
+    ],
+    [
+     -0.3642,
+     49.326
+    ],
+    [
+     -0.3469,
+     49.332
+    ],
+    [
+     -0.3274,
+     49.3309
+    ],
+    [
+     -0.2347,
+     49.2924
+    ],
+    [
+     -0.2249,
+     49.2811
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lodgement-12jun",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Linked front, 12 June (about 97 by 24 km)",
+   "side": "allies",
+   "area": [
+    [
+     -0.6223,
+     49.149
+    ],
+    [
+     -1.2699,
+     49.2816
+    ],
+    [
+     -1.2875,
+     49.2944
+    ],
+    [
+     -1.3559,
+     49.3982
+    ],
+    [
+     -1.3592,
+     49.4091
+    ],
+    [
+     -1.3556,
+     49.4199
+    ],
+    [
+     -1.3456,
+     49.4289
+    ],
+    [
+     -1.3226,
+     49.4357
+    ],
+    [
+     -1.1614,
+     49.4464
+    ],
+    [
+     -0.5887,
+     49.3659
+    ],
+    [
+     -0.247,
+     49.302
+    ],
+    [
+     -0.2318,
+     49.2967
+    ],
+    [
+     -0.2212,
+     49.2878
+    ],
+    [
+     -0.2158,
+     49.2276
+    ],
+    [
+     -0.2338,
+     49.2098
+    ],
+    [
+     -0.4326,
+     49.1578
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "cotentin-pocket",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Cherbourg pocket",
+   "side": "germany",
+   "area": [
+    [
+     -1.7248,
+     49.3404
+    ],
+    [
+     -1.7635,
+     49.3371
+    ],
+    [
+     -1.7882,
+     49.3429
+    ],
+    [
+     -1.8147,
+     49.3616
+    ],
+    [
+     -1.8214,
+     49.3867
+    ],
+    [
+     -1.6911,
+     49.6562
+    ],
+    [
+     -1.6687,
+     49.6775
+    ],
+    [
+     -1.6451,
+     49.6856
+    ],
+    [
+     -1.6053,
+     49.6857
+    ],
+    [
+     -1.2801,
+     49.6231
+    ],
+    [
+     -1.2448,
+     49.6073
+    ],
+    [
+     -1.2307,
+     49.581
+    ],
+    [
+     -1.2283,
+     49.5131
+    ],
+    [
+     -1.2331,
+     49.4957
+    ],
+    [
+     -1.258,
+     49.4752
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "breakout",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "The Cobra breakout area",
+   "side": "allies",
+   "area": [
+    [
+     -1.2696,
+     48.6626
+    ],
+    [
+     -1.3052,
+     48.6338
+    ],
+    [
+     -1.3592,
+     48.6233
+    ],
+    [
+     -1.4128,
+     48.6347
+    ],
+    [
+     -1.4472,
+     48.6642
+    ],
+    [
+     -1.539,
+     49.0621
+    ],
+    [
+     -1.5237,
+     49.0843
+    ],
+    [
+     -1.48,
+     49.1065
+    ],
+    [
+     -1.2625,
+     49.1603
+    ],
+    [
+     -1.0722,
+     49.1819
+    ],
+    [
+     -1.0104,
+     49.1554
+    ],
+    [
+     -0.9956,
+     49.108
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-utah",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Lane to Utah",
+   "side": "allies",
+   "line": [
+    [
+     -2.0,
+     50.45
+    ],
+    [
+     -1.6,
+     50.1
+    ],
+    [
+     -1.2,
+     49.9
+    ],
+    [
+     -1.0,
+     49.7
+    ],
+    [
+     -1.05,
+     49.52
+    ],
+    [
+     -1.12,
+     49.46
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-omaha",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Lane to Omaha",
+   "side": "allies",
+   "line": [
+    [
+     -1.7,
+     50.4
+    ],
+    [
+     -1.2,
+     50.0
+    ],
+    [
+     -1.0,
+     49.7
+    ],
+    [
+     -0.92,
+     49.45
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-gold",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Lane to Gold",
+   "side": "allies",
+   "line": [
+    [
+     -0.95,
+     50.6
+    ],
+    [
+     -0.75,
+     50.1
+    ],
+    [
+     -0.65,
+     49.7
+    ],
+    [
+     -0.6,
+     49.42
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-juno",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Lane to Juno",
+   "side": "allies",
+   "line": [
+    [
+     -0.85,
+     50.6
+    ],
+    [
+     -0.6,
+     50.1
+    ],
+    [
+     -0.5,
+     49.7
+    ],
+    [
+     -0.46,
+     49.42
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-sword",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Lane to Sword",
+   "side": "allies",
+   "line": [
+    [
+     -0.8,
+     50.62
+    ],
+    [
+     -0.4,
+     50.1
+    ],
+    [
+     -0.35,
+     49.7
+    ],
+    [
+     -0.3,
+     49.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "air-us",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "US troop-carrier stream",
+   "side": "allies",
+   "line": [
+    [
+     -3.0,
+     49.3
+    ],
+    [
+     -2.6002,
+     49.3257
+    ],
+    [
+     -2.2,
+     49.35
+    ],
+    [
+     -1.7528,
+     49.3815
+    ],
+    [
+     -1.3921,
+     49.38
+    ],
+    [
+     -1.3178,
+     49.4089
+    ],
+    [
+     -1.2,
+     49.42
+    ],
+    [
+     -1.0,
+     49.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "air-uk",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "British glider and paratroop approach",
+   "side": "allies",
+   "line": [
+    [
+     -0.5,
+     49.75
+    ],
+    [
+     -0.3,
+     49.45
+    ],
+    [
+     -0.27,
+     49.3
+    ],
+    [
+     -0.2742,
+     49.2424
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "tow-a",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Tow of Mulberry A",
+   "side": "allies",
+   "line": [
+    [
+     -1.0,
+     50.6
+    ],
+    [
+     -0.95,
+     50.1
+    ],
+    [
+     -0.95,
+     49.6
+    ],
+    [
+     -0.92,
+     49.43
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "tow-b",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Tow of Mulberry B",
+   "side": "allies",
+   "line": [
+    [
+     -0.9,
+     50.6
+    ],
+    [
+     -0.7,
+     50.1
+    ],
+    [
+     -0.65,
+     49.7
+    ],
+    [
+     -0.63,
+     49.39
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "us-cotentin",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "VII Corps across and up the Cotentin",
+   "side": "allies",
+   "line": [
+    [
+     -1.1747,
+     49.4158
+    ],
+    [
+     -1.3178,
+     49.4089
+    ],
+    [
+     -1.3921,
+     49.38
+    ],
+    [
+     -1.55,
+     49.37
+    ],
+    [
+     -1.7528,
+     49.3815
+    ],
+    [
+     -1.7,
+     49.45
+    ],
+    [
+     -1.72,
+     49.55
+    ],
+    [
+     -1.65,
+     49.6
+    ],
+    [
+     -1.625,
+     49.6425
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "perch",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Perch",
+   "side": "allies",
+   "line": [
+    [
+     -0.7025,
+     49.2765
+    ],
+    [
+     -0.66,
+     49.22
+    ],
+    [
+     -0.6251,
+     49.1759
+    ],
+    [
+     -0.66,
+     49.12
+    ],
+    [
+     -0.6561,
+     49.0806
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "epsom-line",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Epsom",
+   "side": "allies",
+   "line": [
+    [
+     -0.55,
+     49.24
+    ],
+    [
+     -0.5244,
+     49.1661
+    ],
+    [
+     -0.5,
+     49.13
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "charnwood-line",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Charnwood",
+   "side": "allies",
+   "line": [
+    [
+     -0.3144,
+     49.287
+    ],
+    [
+     -0.33,
+     49.24
+    ],
+    [
+     -0.3636,
+     49.1813
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "goodwood-line",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Goodwood",
+   "side": "allies",
+   "line": [
+    [
+     -0.2565,
+     49.2323
+    ],
+    [
+     -0.25,
+     49.19
+    ],
+    [
+     -0.28,
+     49.14
+    ],
+    [
+     -0.3334,
+     49.1101
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "cobra-line",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Cobra",
+   "side": "allies",
+   "line": [
+    [
+     -1.2,
+     49.13
+    ],
+    [
+     -1.2424,
+     49.0988
+    ],
+    [
+     -1.4455,
+     49.0478
+    ],
+    [
+     -1.45,
+     48.9
+    ],
+    [
+     -1.4,
+     48.78
+    ],
+    [
+     -1.3579,
+     48.6862
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "assembly",
+   "title": "Deception and the sailing",
+   "time": "May – 5 June 1944",
+   "narrative": "Planning for the landings had begun in 1943, and the months before them were given to deceiving the Germans about the place and the date. Operation Fortitude South invented a First United States Army Group under Patton in Kent and Sussex, fed by false radio traffic, to suggest that the blow would fall at Calais; Patton stayed in England until 6 July. Allied bombers wrecked the radar stations and the rail and road links behind the coast. Eisenhower's first choice of day was put off twenty-four hours by bad weather, since the tides and the moon allowed only a few days in each month. The fleet then weighed anchor from the ports of southern England.",
+   "positions": {
+    "fusag": {
+     "at": [
+      0.9,
+      51.15
+     ]
+    },
+    "fleet-west": {
+     "at": [
+      -2.0,
+      50.45
+     ]
+    },
+    "fleet-east": {
+     "at": [
+      -0.9,
+      50.6
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      1.043367,
+      50.790272
+     ],
+     "text": "Fortitude South: a phantom army aimed at Calais",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 5,
+    "end": {
+     "year": 1944,
+     "month": 6,
+     "day": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -0.4,
+     50.4
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "Britain: the base of the assault",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "American First Army"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "occupied France: the Atlantic Wall",
+     "show": true
+    },
+    {
+     "name": "Operation Overlord",
+     "wikidata": "Q8641370",
+     "role": "the campaign in Normandy"
+    },
+    {
+     "name": "Dwight D. Eisenhower",
+     "wikidata": "Q9916",
+     "role": "Supreme Commander"
+    },
+    {
+     "name": "Bernard Montgomery",
+     "wikidata": "Q152025",
+     "role": "21st Army Group"
+    },
+    {
+     "name": "Bertram Ramsay",
+     "wikidata": "Q710439",
+     "role": "naval commander"
+    },
+    {
+     "name": "Erwin Rommel",
+     "wikidata": "Q14060",
+     "role": "commanded the coast defences"
+    }
+   ]
+  },
+  {
+   "id": "airborne-us",
+   "title": "The American paratroopers",
+   "time": "6 June 1944, from 00:15",
+   "narrative": "The invasion began in the dark with the airborne landings on both flanks. The US 82nd and 101st Airborne Divisions, over 13,000 men in C-47s, came in from the west across the Cotentin, with pathfinders going down at 00:15; they were to take the causeways behind Utah Beach, the bridges over the Merderet and the Douve, and the crossroads at Sainte-Mère-Église. Cloud and flak scattered the planes, and only one of five drop zones was marked accurately. Many men fell in flooded fields; after a day only a third of the force was under its own divisions' command. The scatter confused the Germans, and within two hours of landing the 82nd had taken Sainte-Mère-Église, the first town liberated.",
+   "positions": {
+    "us-101": {
+     "at": [
+      -1.239293,
+      49.35186
+     ]
+    },
+    "us-82": {
+     "at": [
+      -1.359245,
+      49.3954
+     ]
+    },
+    "fusag": {
+     "state": "hidden"
+    },
+    "fleet-west": {
+     "state": "hidden"
+    },
+    "fleet-east": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-101",
+     "type": "landing",
+     "path": [
+      [
+       -2.4,
+       49.33
+      ],
+      [
+       -1.75,
+       49.36
+      ],
+      [
+       -1.239293,
+       49.35186
+      ]
+     ],
+     "label": "from 01:30",
+     "conjectural": true
+    },
+    {
+     "unit": "us-82",
+     "type": "landing",
+     "path": [
+      [
+       -2.4,
+       49.33
+      ],
+      [
+       -1.75,
+       49.36
+      ],
+      [
+       -1.359245,
+       49.3954
+      ]
+     ],
+     "label": "from 02:30",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -1.502659,
+      49.344077
+     ],
+     "text": "West of the Merderet only 4% landed on target",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 6
+   },
+   "camera": {
+    "center": [
+     -1.3,
+     49.43
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "91st Division and static units on the Cotentin",
+     "show": true
+    },
+    {
+     "name": "Operation Tonga",
+     "wikidata": "Q1756029",
+     "role": "airborne assault, 5–7 June"
+    },
+    {
+     "name": "Sainte-Mère-Église",
+     "wikidata": "Q28464386",
+     "role": "first town liberated"
+    }
+   ],
+   "features": {
+    "air-us": {
+     "active": true,
+     "line": [
+      [
+       -3.0,
+       49.3
+      ],
+      [
+       -2.6002,
+       49.3257
+      ],
+      [
+       -2.2,
+       49.35
+      ],
+      [
+       -1.7528,
+       49.3815
+      ],
+      [
+       -1.3921,
+       49.38
+      ],
+      [
+       -1.3178,
+       49.4089
+      ],
+      [
+       -1.2,
+       49.42
+      ],
+      [
+       -1.0,
+       49.5
+      ]
+     ]
+    },
+    "dz-101": {
+     "active": true
+    },
+    "dz-82": {
+     "active": true
+    },
+    "sainte-mere": {
+     "active": true,
+     "state": "captured",
+     "by": "allies"
+    }
+   }
+  },
+  {
+   "id": "airborne-uk",
+   "title": "Pegasus Bridge and the Merville battery",
+   "time": "6 June 1944, from 00:16",
+   "narrative": "On the eastern flank the first Allied action of D-Day was a glider landing at 00:16 on the bridges over the Caen canal and the Orne, taken intact by men of the Oxfordshire and Buckinghamshire Light Infantry; they were later called Pegasus Bridge and Horsa Bridge. The 3rd Parachute Brigade blew the five bridges over the Dives. Pathfinders and many paratroopers were blown too far east. Of 600 men meant for the Merville battery, 160 reached the rendezvous, but Lieutenant Colonel Otway attacked anyway and silenced the guns for 75 casualties, finding 75 mm pieces where heavy coast guns were expected. The 6th Airborne Division now covered the flank of Sword Beach.",
+   "positions": {
+    "uk-6ab": {
+     "at": [
+      -0.277188,
+      49.250326
+     ]
+    },
+    "us-101": {
+     "state": "hidden"
+    },
+    "us-82": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "uk-6ab",
+     "type": "landing",
+     "path": [
+      [
+       -0.4,
+       49.5
+      ],
+      [
+       -0.3,
+       49.4
+      ],
+      [
+       -0.277188,
+       49.250326
+      ]
+     ],
+     "label": "gliders and paratroops",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.155042,
+      49.29698
+     ],
+     "text": "Merville battery: 75 mm guns, not heavy ones",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 6
+   },
+   "camera": {
+    "center": [
+     -0.25,
+     49.27
+    ],
+    "zoom": 10.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "716th Division; 21st Panzer in reserve",
+     "show": true
+    },
+    {
+     "name": "Pegasus Bridge",
+     "wikidata": "Q594779",
+     "role": "captured intact, 00:16"
+    },
+    {
+     "name": "Battle of Merville Gun Battery",
+     "wikidata": "Q4871715",
+     "role": "guns disabled before 06:00"
+    }
+   ],
+   "features": {
+    "air-uk": {
+     "active": true,
+     "line": [
+      [
+       -0.5,
+       49.75
+      ],
+      [
+       -0.3,
+       49.45
+      ],
+      [
+       -0.27,
+       49.3
+      ],
+      [
+       -0.2742,
+       49.2424
+      ]
+     ]
+    },
+    "dz-6ab": {
+     "active": true
+    },
+    "pegasus": {
+     "active": true,
+     "state": "captured",
+     "by": "allies"
+    },
+    "merville": {
+     "active": true,
+     "state": "captured",
+     "by": "allies"
+    }
+   }
+  },
+  {
+   "id": "bombardment",
+   "title": "Bombardment and the assault fleets",
+   "time": "6 June 1944, 05:00–06:30",
+   "narrative": "About 2,200 bombers had hit the coast since midnight, though low cloud made them ineffective at Omaha. Minesweepers swept channels through the night, and the invasion fleet of 6,939 vessels, drawn from eight navies, arrived off the beaches: the Western Task Force under Kirk for the American beaches and the Eastern Task Force under Vian for the British and Canadian ones. Naval bombardment began at 05:45. At 05:10 German torpedo boats sank the Norwegian destroyer Svenner off Sword, and mines took two more American ships. The Americans, due ashore at 06:30, got only about forty minutes of fire.",
+   "positions": {
+    "fleet-west": {
+     "at": [
+      -1.0,
+      49.52
+     ]
+    },
+    "fleet-east": {
+     "at": [
+      -0.5,
+      49.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-west",
+     "type": "sail",
+     "path": [
+      [
+       -2.0,
+       50.45
+      ],
+      [
+       -1.6,
+       50.1
+      ],
+      [
+       -1.2,
+       49.9
+      ],
+      [
+       -1.0,
+       49.7
+      ],
+      [
+       -1.05,
+       49.52
+      ],
+      [
+       -1.0,
+       49.52
+      ]
+     ],
+     "label": "Western Task Force: Utah and Omaha",
+     "conjectural": true
+    },
+    {
+     "unit": "fleet-east",
+     "type": "sail",
+     "path": [
+      [
+       -0.9,
+       50.6
+      ],
+      [
+       -0.7,
+       50.1
+      ],
+      [
+       -0.6,
+       49.8
+      ],
+      [
+       -0.5,
+       49.6
+      ]
+     ],
+     "label": "Eastern Task Force: Gold, Juno, Sword",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.28,
+      49.42
+     ],
+     "text": "05:10: destroyer Svenner torpedoed",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 6
+   },
+   "camera": {
+    "center": [
+     -0.8,
+     49.7
+    ],
+    "zoom": 7.9
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "Eastern Naval Task Force",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "Western Naval Task Force"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "570 aircraft in Normandy and the Low Countries",
+     "show": true
+    },
+    {
+     "name": "Normandy landings",
+     "wikidata": "Q16470",
+     "role": "Operation Neptune, 6 June"
+    },
+    {
+     "name": "Bertram Ramsay",
+     "wikidata": "Q710439",
+     "role": "Allied Naval Commander"
+    }
+   ],
+   "features": {
+    "lane-utah": {
+     "active": true,
+     "line": [
+      [
+       -2.0,
+       50.45
+      ],
+      [
+       -1.6,
+       50.1
+      ],
+      [
+       -1.2,
+       49.9
+      ],
+      [
+       -1.0,
+       49.7
+      ],
+      [
+       -1.05,
+       49.52
+      ],
+      [
+       -1.12,
+       49.46
+      ]
+     ]
+    },
+    "lane-omaha": {
+     "active": true,
+     "line": [
+      [
+       -1.7,
+       50.4
+      ],
+      [
+       -1.2,
+       50.0
+      ],
+      [
+       -1.0,
+       49.7
+      ],
+      [
+       -0.92,
+       49.45
+      ]
+     ]
+    },
+    "lane-gold": {
+     "active": true,
+     "line": [
+      [
+       -0.95,
+       50.6
+      ],
+      [
+       -0.75,
+       50.1
+      ],
+      [
+       -0.65,
+       49.7
+      ],
+      [
+       -0.6,
+       49.42
+      ]
+     ]
+    },
+    "lane-juno": {
+     "active": true,
+     "line": [
+      [
+       -0.85,
+       50.6
+      ],
+      [
+       -0.6,
+       50.1
+      ],
+      [
+       -0.5,
+       49.7
+      ],
+      [
+       -0.46,
+       49.42
+      ]
+     ]
+    },
+    "lane-sword": {
+     "active": true,
+     "line": [
+      [
+       -0.8,
+       50.62
+      ],
+      [
+       -0.4,
+       50.1
+      ],
+      [
+       -0.35,
+       49.7
+      ],
+      [
+       -0.3,
+       49.4
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "utah",
+   "title": "Utah Beach and Pointe du Hoc",
+   "time": "6 June 1944, 06:30–noon",
+   "narrative": "The 8th Infantry Regiment of the US 4th Division came ashore at Utah at 06:30, pushed by the current about 1,800 metres south of the planned place, where there was one strongpoint, not two, and the bombers had hit hard. Brigadier General Theodore Roosevelt Jr. ordered everything to land there. By noon the main strongpoints were out and troops waded through flooded fields to meet the paratroopers; 21,000 men landed for 197 casualties. Between Utah and Omaha, about 200 men of the 2nd Ranger Battalion climbed the 30-metre cliffs of Pointe du Hoc, only to find the guns gone. They found and wrecked them in an orchard, and held out until relieved on 8 June.",
+   "positions": {
+    "us-4th": {
+     "at": [
+      -1.188564,
+      49.399642
+     ]
+    },
+    "rangers": {
+     "at": [
+      -0.98939,
+      49.395162
+     ]
+    },
+    "g-919": {
+     "at": [
+      -1.257682,
+      49.38885
+     ]
+    },
+    "uk-6ab": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-4th",
+     "type": "landing",
+     "path": [
+      [
+       -1.077974,
+       49.424823
+      ],
+      [
+       -1.188564,
+       49.399642
+      ]
+     ],
+     "label": "06:30, 1,800 m south of plan",
+     "conjectural": true
+    },
+    {
+     "unit": "rangers",
+     "type": "landing",
+     "path": [
+      [
+       -0.982481,
+       49.429336
+      ],
+      [
+       -0.98939,
+       49.395162
+      ]
+     ],
+     "label": "2nd Ranger Battalion",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -1.113758,
+      49.361887
+     ],
+     "text": "Pointe du Hoc: guns found in an orchard",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 6
+   },
+   "camera": {
+    "center": [
+     -1.12,
+     49.4
+    ],
+    "zoom": 9.4
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "4th Infantry Division; Rangers"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "919th Grenadier Regiment",
+     "show": true
+    },
+    {
+     "name": "Utah Beach",
+     "wikidata": "Q757273",
+     "role": "code name, western beach"
+    },
+    {
+     "name": "Pointe du Hoc",
+     "wikidata": "Q284649",
+     "role": "cliffs scaled by Rangers"
+    }
+   ],
+   "features": {
+    "beach-utah": {
+     "active": true,
+     "state": "contested"
+    },
+    "pointe-du-hoc": {
+     "active": true,
+     "state": "contested"
+    },
+    "utah": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "omaha",
+   "title": "Omaha Beach",
+   "time": "6 June 1944, from 06:30",
+   "narrative": "Omaha was the hardest beach. The US 1st and 29th Divisions, ashore under the high cliffs, met the 352nd Division where the planners expected a single regiment. Most of the bombing fell inland, so the obstacles were untouched, landing craft grounded on sandbars and men waded in to their necks. Of 32 amphibious tanks launched far from shore, 27 sank. Casualties reached about 2,000, and by late morning barely 600 men were on the heights; the beachmaster halted vehicle landings at 08:30 until destroyers came in to fire. By noon the defenders were running low on ammunition, lanes were opening on the beach and the gullies were being cleared; the D-Day objectives here were not met until 9 June.",
+   "positions": {
+    "us-omaha": {
+     "at": [
+      -0.861705,
+      49.366192
+     ],
+     "state": "engaged"
+    },
+    "g-352": {
+     "at": [
+      -0.8548,
+      49.337414
+     ],
+     "state": "engaged"
+    },
+    "fleet-west": {
+     "at": [
+      -0.896231,
+      49.440836
+     ]
+    },
+    "g-919": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-omaha",
+     "type": "landing",
+     "path": [
+      [
+       -0.896231,
+       49.431842
+      ],
+      [
+       -0.861705,
+       49.366192
+      ]
+     ],
+     "label": "~2,000 casualties",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.910041,
+      49.413856
+     ],
+     "text": "27 of 32 amphibious tanks sank",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 6
+   },
+   "camera": {
+    "center": [
+     -0.9,
+     49.4
+    ],
+    "zoom": 10.1
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "1st and 29th Infantry Divisions"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "352nd Infantry Division",
+     "show": true
+    },
+    {
+     "name": "Omaha Beach",
+     "wikidata": "Q464257",
+     "role": "code name, the costliest beach"
+    }
+   ],
+   "features": {
+    "beach-omaha": {
+     "active": true,
+     "state": "contested"
+    },
+    "omaha": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "gold-juno",
+   "title": "Gold and Juno",
+   "time": "6 June 1944, 07:25–evening",
+   "narrative": "The British landed at Gold from 07:25, a little later than the Americans because of the tide. In high winds the amphibious tanks were let go near the shore. Cruisers Ajax and Argonaut silenced three of the four guns at Longues-sur-Mer, and the strongpoint at Le Hamel fell at 16:00 to a demolition tank. No. 47 Royal Marine Commando moved on Port-en-Bessin and Hampshire men took Arromanches. At Juno, delayed by choppy seas, Canadian infantry landed ahead of their armour and took many casualties clearing Courseulles, Bernières and Saint-Aubin house by house. By dark the two beachheads had joined into one 19 kilometres wide and 10 deep, short of Bayeux and of Carpiquet airfield.",
+   "positions": {
+    "uk-gold": {
+     "at": [
+      -0.581163,
+      49.320957
+     ]
+    },
+    "ca-juno": {
+     "at": [
+      -0.445609,
+      49.30885
+     ]
+    },
+    "fleet-east": {
+     "at": [
+      -0.456933,
+      49.415386
+     ]
+    },
+    "us-4th": {
+     "state": "hidden"
+    },
+    "rangers": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "uk-gold",
+     "type": "landing",
+     "path": [
+      [
+       -0.56736,
+       49.415386
+      ],
+      [
+       -0.581163,
+       49.320957
+      ]
+     ],
+     "label": "from 07:25",
+     "conjectural": true
+    },
+    {
+     "unit": "ca-juno",
+     "type": "landing",
+     "path": [
+      [
+       -0.45251,
+       49.407776
+      ],
+      [
+       -0.445609,
+       49.30885
+      ]
+     ],
+     "label": "delayed by the sea",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.81846,
+      49.397359
+     ],
+     "text": "Longues battery: three of four guns hit by cruisers",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 6
+   },
+   "camera": {
+    "center": [
+     -0.55,
+     49.33
+    ],
+    "zoom": 10.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "British 50th Division at Gold",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30"
+    },
+    {
+     "name": "Dominion of Canada",
+     "wikidata": "Q16",
+     "role": "3rd Canadian Division at Juno"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Gold Beach",
+     "wikidata": "Q745883",
+     "role": "British beach"
+    },
+    {
+     "name": "Juno Beach",
+     "wikidata": "Q832409",
+     "role": "Canadian beach"
+    },
+    {
+     "name": "Miles Dempsey",
+     "wikidata": "Q540593",
+     "role": "British Second Army"
+    }
+   ],
+   "features": {
+    "beach-gold": {
+     "active": true,
+     "state": "contested"
+    },
+    "beach-juno": {
+     "active": true,
+     "state": "contested"
+    },
+    "gold": {
+     "active": true,
+     "state": "contested"
+    },
+    "juno": {
+     "active": true,
+     "state": "contested"
+    },
+    "longues": {
+     "active": true,
+     "state": "captured",
+     "by": "allies"
+    }
+   }
+  },
+  {
+   "id": "sword",
+   "title": "Sword Beach and the panzer counter-attack",
+   "time": "6 June 1944, 07:30–evening",
+   "narrative": "At Sword, 21 of the 25 amphibious tanks of the first wave reached the shore and the infantry of the British 3rd Division began to land at 07:30. The beach was mined, jammed with vehicles and swept by a quick-rising tide. Lord Lovat's commandos came ashore in the second wave, piped in by their piper; French troops under Kieffer took the casino strongpoint at Riva Bella. The Hillman strongpoint held until 20:15. An attempt on Caen failed, and at 16:00 the 21st Panzer Division counter-attacked between Sword and Juno, nearly reaching the sea before it ran into the 3rd Division and was pulled back. Caen was not taken.",
+   "positions": {
+    "uk-sword": {
+     "at": [
+      -0.328006,
+      49.288404
+     ]
+    },
+    "g-21pz": {
+     "at": [
+      -0.377318,
+      49.235299
+     ]
+    },
+    "us-omaha": {
+     "state": "hidden"
+    },
+    "g-352": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "uk-sword",
+     "type": "landing",
+     "path": [
+      [
+       -0.314214,
+       49.378336
+      ],
+      [
+       -0.328006,
+       49.288404
+      ]
+     ],
+     "label": "3rd Division, 07:30",
+     "conjectural": true
+    },
+    {
+     "unit": "g-21pz",
+     "type": "attack",
+     "path": [
+      [
+       -0.308528,
+       49.127381
+      ],
+      [
+       -0.3,
+       49.24
+      ],
+      [
+       -0.377318,
+       49.235299
+      ]
+     ],
+     "label": "16:00: counter-attack towards the sea",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.322286,
+      49.361204
+     ],
+     "text": "Panzers stopped short of the sea",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 6
+   },
+   "camera": {
+    "center": [
+     -0.32,
+     49.27
+    ],
+    "zoom": 10.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "British 3rd Division at Sword",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "21st Panzer Division",
+     "show": true
+    },
+    {
+     "name": "Sword Beach",
+     "wikidata": "Q1138519",
+     "role": "British beach, easternmost"
+    }
+   ],
+   "features": {
+    "beach-sword": {
+     "active": true,
+     "state": "contested"
+    },
+    "sword": {
+     "active": true,
+     "state": "contested"
+    },
+    "caen": {
+     "active": true,
+     "state": "held",
+     "held_by": "germany"
+    }
+   }
+  },
+  {
+   "id": "nightfall",
+   "title": "The first night",
+   "time": "6 June 1944, night",
+   "narrative": "By nightfall the Allies were ashore at all five beaches, with some 156,000 men across the Channel in the first day. Utah had linked up with the paratroopers; Omaha was a thin foothold; Gold and Juno formed one beachhead; Sword was joined to the airborne bridgehead on the Orne. But none of the first-day aims had been met: Carentan, Saint-Lô, Bayeux and Caen were all in German hands, and only Gold and Juno were linked. Allied casualties were at least 10,000, 4,414 of them confirmed dead; German losses are put at 4,000 to 9,000. Civilian deaths on D-Day and the day after are estimated at 3,000.",
+   "positions": {
+    "g-21pz": {
+     "at": [
+      -0.391076,
+      49.226306
+     ],
+     "state": "ready"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -0.43235,
+      49.289258
+     ],
+     "text": "Caen still German at nightfall",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 6
+   },
+   "camera": {
+    "center": [
+     -0.7,
+     49.4
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "no counter-stroke: the beachheads held",
+     "show": true
+    },
+    {
+     "name": "Normandy landings",
+     "wikidata": "Q16470",
+     "role": "five beachheads in one day"
+    },
+    {
+     "name": "Omar Bradley",
+     "wikidata": "Q207955",
+     "role": "US First Army"
+    }
+   ],
+   "features": {
+    "beach-utah": {
+     "active": false
+    },
+    "beach-omaha": {
+     "active": false
+    },
+    "beach-gold": {
+     "active": false
+    },
+    "beach-juno": {
+     "active": false
+    },
+    "beach-sword": {
+     "active": false
+    },
+    "dz-101": {
+     "active": false
+    },
+    "dz-82": {
+     "active": false
+    },
+    "dz-6ab": {
+     "active": false
+    },
+    "lane-utah": {
+     "active": false
+    },
+    "lane-omaha": {
+     "active": false
+    },
+    "lane-gold": {
+     "active": false
+    },
+    "lane-juno": {
+     "active": false
+    },
+    "lane-sword": {
+     "active": false
+    },
+    "air-us": {
+     "active": false
+    },
+    "air-uk": {
+     "active": false
+    },
+    "utah": {
+     "state": "held"
+    },
+    "omaha": {
+     "state": "held"
+    },
+    "gold": {
+     "state": "held"
+    },
+    "juno": {
+     "state": "held"
+    },
+    "sword": {
+     "state": "held"
+    },
+    "hold-utah": {
+     "active": true
+    },
+    "hold-omaha": {
+     "active": true
+    },
+    "hold-goldjuno": {
+     "active": true
+    },
+    "hold-sword": {
+     "active": true
+    },
+    "bayeux": {
+     "active": true,
+     "state": "held",
+     "held_by": "germany"
+    },
+    "carentan": {
+     "active": true,
+     "state": "held",
+     "held_by": "germany"
+    }
+   }
+  },
+  {
+   "id": "link-up",
+   "title": "Linking the beachheads",
+   "time": "7–14 June 1944",
+   "narrative": "The days after D-Day went to joining the five footholds into one front. Port-en-Bessin fell to the commandos on 7 June, Longues-sur-Mer's last gun surrendered the same day, and the surviving Rangers on Pointe du Hoc were relieved on 8 June. The Americans fought the Battle of Carentan from 10 to 14 June, to join Utah to Omaha. By 12 June the five beachheads were continuous, a front of about 97 kilometres, 24 deep. The plan to hold the Avranches–Falaise line within three weeks had slipped.",
+   "positions": {
+    "us-82": {
+     "at": [
+      -1.180477,
+      49.376946
+     ]
+    },
+    "us-omaha": {
+     "at": [
+      -1.154391,
+      49.27849
+     ]
+    },
+    "uk-gold": {
+     "state": "hidden"
+    },
+    "ca-juno": {
+     "state": "hidden"
+    },
+    "uk-sword": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-82",
+     "type": "advance",
+     "path": [
+      [
+       -1.359245,
+       49.3954
+      ],
+      [
+       -1.180477,
+       49.376946
+      ]
+     ],
+     "label": "to join Utah and Omaha"
+    },
+    {
+     "unit": "us-omaha",
+     "type": "advance",
+     "path": [
+      [
+       -0.861705,
+       49.366192
+      ],
+      [
+       -1.154391,
+       49.27849
+      ]
+     ],
+     "label": "Omaha troops towards Carentan",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.835484,
+      49.399809
+     ],
+     "text": "7 June: Port-en-Bessin taken by 47 Commando",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 7,
+    "end": {
+     "year": 1944,
+     "month": 6,
+     "day": 14
+    }
+   },
+   "camera": {
+    "center": [
+     -0.9,
+     49.33
+    ],
+    "zoom": 8.7
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "V and VII Corps"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "352nd Division, falling back",
+     "show": true
+    },
+    {
+     "name": "Battle of Carentan",
+     "wikidata": "Q576774",
+     "role": "10–14 June, joined Utah to Omaha"
+    },
+    {
+     "name": "Operation Perch",
+     "wikidata": "Q2643015",
+     "role": "7–14 June: flanking move on Caen"
+    }
+   ],
+   "features": {
+    "hold-utah": {
+     "active": false
+    },
+    "hold-omaha": {
+     "active": false
+    },
+    "hold-goldjuno": {
+     "active": false
+    },
+    "hold-sword": {
+     "active": false
+    },
+    "lodgement-12jun": {
+     "active": true
+    },
+    "carentan": {
+     "state": "captured",
+     "held_by": "allies",
+     "label": "Carentan (taken 10–14 June)"
+    },
+    "carentan-battle": {
+     "active": true
+    },
+    "port-en-bessin": {
+     "active": true,
+     "state": "captured",
+     "by": "allies",
+     "held_by": "allies"
+    }
+   }
+  },
+  {
+   "id": "mulberry",
+   "title": "The Mulberry harbours",
+   "time": "From 7 June 1944, storm 19–22 June",
+   "narrative": "With no port in hand, the Allies had brought their own: two portable Mulberry harbours, designed in 1942 and built in secret in under a year, of floating breakwaters, pontoons, piers and roadways, sheltered by old ships sunk as breakwaters. Within hours of the first landings, sections were towed across the Channel to Omaha (Mulberry A) and Gold (Mulberry B, at Arromanches). On 19 June a violent storm from the north-east struck before the pontoons of the American harbour were firmly anchored; after three days it was found too damaged to repair, and the Americans fell back on the open beaches. The British harbour at Arromanches was used for ten months and landed two million men, four million tons of supplies and half a million vehicles.",
+   "positions": {
+    "mulberry-convoy-a": {
+     "at": [
+      -0.92,
+      49.42
+     ]
+    },
+    "mulberry-convoy-b": {
+     "at": [
+      -0.63,
+      49.39
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mulberry-convoy-a",
+     "type": "sail",
+     "path": [
+      [
+       -1.0,
+       50.6
+      ],
+      [
+       -0.95,
+       50.1
+      ],
+      [
+       -0.95,
+       49.6
+      ],
+      [
+       -0.92,
+       49.42
+      ]
+     ],
+     "label": "Mulberry A to Omaha",
+     "conjectural": true
+    },
+    {
+     "unit": "mulberry-convoy-b",
+     "type": "sail",
+     "path": [
+      [
+       -0.9,
+       50.6
+      ],
+      [
+       -0.7,
+       50.1
+      ],
+      [
+       -0.65,
+       49.7
+      ],
+      [
+       -0.63,
+       49.39
+      ]
+     ],
+     "label": "Mulberry B to Arromanches",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.9,
+      49.47
+     ],
+     "text": "19 June: storm wrecks Mulberry A",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 7,
+    "end": {
+     "year": 1944,
+     "month": 6,
+     "day": 23
+    }
+   },
+   "camera": {
+    "center": [
+     -0.85,
+     49.6
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "Mulberry B at Arromanches",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "Mulberry A at Omaha"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Mulberry harbour",
+     "wikidata": "Q426875",
+     "role": "two portable harbours"
+    }
+   ],
+   "features": {
+    "lodgement-12jun": {
+     "active": false
+    },
+    "tow-a": {
+     "active": true,
+     "line": [
+      [
+       -1.0,
+       50.6
+      ],
+      [
+       -0.95,
+       50.1
+      ],
+      [
+       -0.95,
+       49.6
+      ],
+      [
+       -0.92,
+       49.43
+      ]
+     ]
+    },
+    "tow-b": {
+     "active": true,
+     "line": [
+      [
+       -0.9,
+       50.6
+      ],
+      [
+       -0.7,
+       50.1
+      ],
+      [
+       -0.65,
+       49.7
+      ],
+      [
+       -0.63,
+       49.39
+      ]
+     ]
+    },
+    "mulberry-b": {
+     "active": true,
+     "state": "founded"
+    },
+    "mulberry-a": {
+     "active": true,
+     "state": "destroyed",
+     "label": "Mulberry A (wrecked by the storm, 19–22 June)"
+    }
+   }
+  },
+  {
+   "id": "cherbourg",
+   "title": "Cutting off the Cotentin; Cherbourg",
+   "time": "9–26 June 1944",
+   "narrative": "The Americans wanted Cherbourg for a deep-water harbour. By the third day it was clear it would not fall quickly, so they chose to seal the peninsula first. After failures by the green 90th Division, General Collins gave the task to the veteran 9th, which reached the west coast on 17 June and cut Cherbourg off. With the 4th and 79th Divisions it then swept the peninsula in hard fighting through the hedgerows from 19 June, and the port was captured on 26 June. The Germans had wrecked its facilities so thoroughly that they were not fully working again until September.",
+   "positions": {
+    "us-vii": {
+     "at": [
+      -1.652736,
+      49.597564
+     ]
+    },
+    "g-21pz": {
+     "state": "hidden"
+    },
+    "mulberry-convoy-b": {
+     "state": "hidden"
+    },
+    "mulberry-convoy-a": {
+     "state": "hidden"
+    },
+    "g-cherbourg": {
+     "at": [
+      -1.645792,
+      49.611054
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-vii",
+     "type": "advance",
+     "path": [
+      [
+       -1.243858,
+       49.406837
+      ],
+      [
+       -1.31778,
+       49.40889
+      ],
+      [
+       -1.39215,
+       49.38005
+      ],
+      [
+       -1.55,
+       49.37
+      ],
+      [
+       -1.75283,
+       49.38153
+      ],
+      [
+       -1.7,
+       49.45
+      ],
+      [
+       -1.72,
+       49.55
+      ],
+      [
+       -1.65,
+       49.6
+      ],
+      [
+       -1.652736,
+       49.597564
+      ]
+     ],
+     "label": "17 June to the west coast; 19–26 June north",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -1.918599,
+      49.435489
+     ],
+     "text": "17 June: 9th Division reaches the west coast",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 9,
+    "end": {
+     "year": 1944,
+     "month": 6,
+     "day": 26
+    }
+   },
+   "camera": {
+    "center": [
+     -1.45,
+     49.5
+    ],
+    "zoom": 8.9
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "VII Corps under Collins"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "91st Division and static divisions",
+     "show": true
+    },
+    {
+     "name": "Battle of Cherbourg",
+     "wikidata": "Q516202",
+     "role": "port taken 26 June"
+    }
+   ],
+   "features": {
+    "tow-a": {
+     "active": false
+    },
+    "tow-b": {
+     "active": false
+    },
+    "cotentin-pocket": {
+     "active": true
+    },
+    "us-cotentin": {
+     "active": true,
+     "line": [
+      [
+       -1.1747,
+       49.4158
+      ],
+      [
+       -1.3178,
+       49.4089
+      ],
+      [
+       -1.3921,
+       49.38
+      ],
+      [
+       -1.55,
+       49.37
+      ],
+      [
+       -1.7528,
+       49.3815
+      ],
+      [
+       -1.7,
+       49.45
+      ],
+      [
+       -1.72,
+       49.55
+      ],
+      [
+       -1.65,
+       49.6
+      ],
+      [
+       -1.625,
+       49.6425
+      ]
+     ]
+    },
+    "cherbourg": {
+     "active": true,
+     "state": "captured",
+     "by": "allies",
+     "held_by": "allies",
+     "label": "Cherbourg (taken 26 June, port wrecked)"
+    }
+   }
+  },
+  {
+   "id": "caen-june",
+   "title": "Stalemate before Caen: Perch and Epsom",
+   "time": "June 1944",
+   "narrative": "Montgomery's plan to take Caen quickly had failed on D-Day, and the fighting against the 21st Panzer, the 12th SS Hitlerjugend and other panzer units hardened into stalemate. In Operation Perch (7–14 June) XXX Corps tried to encircle the city from the west, briefly entering Villers-Bocage, where an ambush sent it back to Tilly-sur-Seulles. After storms from 17 to 23 June, Operation Epsom began on 26 June: VIII Corps swung out south-west of Caen to cross the Odon. It missed its goals, but the Germans lost many tanks committing every panzer unit they had. Rundstedt was dismissed on 1 July, replaced by Kluge.",
+   "positions": {
+    "uk-xxx": {
+     "at": [
+      -0.61492,
+      49.10754
+     ]
+    },
+    "uk-viii": {
+     "at": [
+      -0.52439,
+      49.112101
+     ]
+    },
+    "g-12ss": {
+     "at": [
+      -0.418592,
+      49.172347
+     ],
+     "state": "engaged"
+    },
+    "us-vii": {
+     "state": "hidden"
+    },
+    "g-cherbourg": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "uk-xxx",
+     "type": "advance",
+     "path": [
+      [
+       -0.674901,
+       49.267467
+      ],
+      [
+       -0.66,
+       49.22
+      ],
+      [
+       -0.62512,
+       49.17594
+      ],
+      [
+       -0.66,
+       49.12
+      ],
+      [
+       -0.61492,
+       49.10754
+      ]
+     ],
+     "label": "Perch, withdrawn to Tilly",
+     "conjectural": true
+    },
+    {
+     "unit": "uk-viii",
+     "type": "advance",
+     "path": [
+      [
+       -0.483129,
+       49.246999
+      ],
+      [
+       -0.52439,
+       49.16606
+      ],
+      [
+       -0.52439,
+       49.112101
+      ]
+     ],
+     "label": "Epsom, 26 June",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.689436,
+      49.13908
+     ],
+     "text": "Villers-Bocage: advance ambushed, 13 June",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 12,
+    "end": {
+     "year": 1944,
+     "month": 6,
+     "day": 30
+    }
+   },
+   "camera": {
+    "center": [
+     -0.5,
+     49.2
+    ],
+    "zoom": 9.2
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "XXX and VIII Corps",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30"
+    },
+    {
+     "name": "Dominion of Canada",
+     "wikidata": "Q16",
+     "role": "3rd Canadian Division at Carpiquet"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "Panzer Group West",
+     "show": true
+    },
+    {
+     "name": "Operation Perch",
+     "wikidata": "Q2643015",
+     "role": "7–14 June, failed to encircle Caen"
+    },
+    {
+     "name": "Battle of Villers-Bocage",
+     "wikidata": "Q700710",
+     "role": "13 June, British ambushed"
+    },
+    {
+     "name": "Operation Epsom",
+     "wikidata": "Q2348027",
+     "role": "26–30 June, Odon crossing"
+    },
+    {
+     "name": "Gerd von Rundstedt",
+     "wikidata": "Q70527",
+     "role": "dismissed 1 July"
+    },
+    {
+     "name": "Günther von Kluge",
+     "wikidata": "Q57141",
+     "role": "replaced him as OB West"
+    }
+   ],
+   "features": {
+    "cotentin-pocket": {
+     "active": false
+    },
+    "villers-bocage": {
+     "active": true,
+     "state": "contested"
+    },
+    "epsom": {
+     "active": true,
+     "state": "contested"
+    },
+    "perch": {
+     "active": true,
+     "line": [
+      [
+       -0.7025,
+       49.2765
+      ],
+      [
+       -0.66,
+       49.22
+      ],
+      [
+       -0.6251,
+       49.1759
+      ],
+      [
+       -0.66,
+       49.12
+      ],
+      [
+       -0.6561,
+       49.0806
+      ]
+     ]
+    },
+    "epsom-line": {
+     "active": true,
+     "line": [
+      [
+       -0.55,
+       49.24
+      ],
+      [
+       -0.5244,
+       49.1661
+      ],
+      [
+       -0.5,
+       49.13
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "caen-july",
+   "title": "Caen taken: Charnwood, Atlantic and Goodwood",
+   "time": "8–21 July 1944",
+   "narrative": "The northern suburbs of Caen were bombed on the evening of 7 July and cleared as far as the Orne in Operation Charnwood on 8 and 9 July. Operations Atlantic and Goodwood, 18 to 21 July, took the rest of the city and the high ground to the south, by which time Caen was almost destroyed. The Anglo-Canadian attacks drew most of the German armour into the east while the Americans prepared in the west, and the fighting cost Germany the means to reinforce there. The First Army took Saint-Lô on 19 July; and on the 20th Hitler survived an assassination attempt.",
+   "positions": {
+    "uk-xxx": {
+     "state": "hidden"
+    },
+    "uk-charnwood": {
+     "at": [
+      -0.404834,
+      49.226306
+     ]
+    },
+    "uk-viii": {
+     "state": "hidden"
+    },
+    "uk-goodwood": {
+     "at": [
+      -0.360857,
+      49.128046
+     ]
+    },
+    "g-12ss": {
+     "at": [
+      -0.319642,
+      49.065094
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "uk-charnwood",
+     "type": "advance",
+     "path": [
+      [
+       -0.31435,
+       49.278027
+      ],
+      [
+       -0.33,
+       49.24
+      ],
+      [
+       -0.404834,
+       49.226306
+      ]
+     ],
+     "label": "Charnwood, 8–9 July",
+     "conjectural": true
+    },
+    {
+     "unit": "uk-goodwood",
+     "type": "advance",
+     "path": [
+      [
+       -0.25653,
+       49.241333
+      ],
+      [
+       -0.25,
+       49.19
+      ],
+      [
+       -0.28,
+       49.14
+      ],
+      [
+       -0.360857,
+       49.128046
+      ]
+     ],
+     "label": "Goodwood, 18–20 July",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.391076,
+      49.100401
+     ],
+     "text": "20 July: Hitler survives the bomb plot",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 7,
+    "day": 8,
+    "end": {
+     "year": 1944,
+     "month": 7,
+     "day": 21
+    }
+   },
+   "camera": {
+    "center": [
+     -0.5,
+     49.18
+    ],
+    "zoom": 9.2
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "British Second Army",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30"
+    },
+    {
+     "name": "Dominion of Canada",
+     "wikidata": "Q16",
+     "role": "II Canadian Corps"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "Panzer Group West",
+     "show": true
+    },
+    {
+     "name": "Operation Charnwood",
+     "wikidata": "Q579936",
+     "role": "8–9 July, Caen north of the Orne"
+    },
+    {
+     "name": "Operation Atlantic",
+     "wikidata": "Q2165196",
+     "role": "18–21 July, Caen south of the Orne"
+    },
+    {
+     "name": "Operation Goodwood",
+     "wikidata": "Q2427503",
+     "role": "18–20 July, high ground south"
+    },
+    {
+     "name": "Battle for Caen",
+     "wikidata": "Q696823",
+     "role": "June–August"
+    },
+    {
+     "name": "Battle of Saint-Lô",
+     "wikidata": "Q2237217",
+     "role": "Saint-Lô taken 19 July"
+    }
+   ],
+   "features": {
+    "villers-bocage": {
+     "state": null
+    },
+    "epsom": {
+     "state": null
+    },
+    "perch": {
+     "active": false
+    },
+    "epsom-line": {
+     "active": false
+    },
+    "caen": {
+     "state": "captured",
+     "held_by": "allies",
+     "label": "Caen (north 8–9 July; all by 21 July)"
+    },
+    "charnwood-line": {
+     "active": true,
+     "line": [
+      [
+       -0.3144,
+       49.287
+      ],
+      [
+       -0.33,
+       49.24
+      ],
+      [
+       -0.3636,
+       49.1813
+      ]
+     ]
+    },
+    "goodwood-line": {
+     "active": true,
+     "line": [
+      [
+       -0.2565,
+       49.2323
+      ],
+      [
+       -0.25,
+       49.19
+      ],
+      [
+       -0.28,
+       49.14
+      ],
+      [
+       -0.3334,
+       49.1101
+      ]
+     ]
+    },
+    "saint-lo": {
+     "active": true,
+     "state": "captured",
+     "by": "allies",
+     "held_by": "allies",
+     "label": "Saint-Lô (19 July)"
+    }
+   }
+  },
+  {
+   "id": "cobra",
+   "title": "Operation Cobra: the breakout",
+   "time": "25–31 July 1944",
+   "narrative": "Seven weeks after D-Day the First US Army struck. Cobra opened on 25 July with a huge bombardment from the air that killed some of the Americans too, among them Lieutenant General McNair. Progress was slow on the first day. But the German armour was fixed around Caen, there were no second lines, and once the crust broke resistance crumbled. By 27 July the organised defence was largely overcome and VII and VIII Corps were isolating the Cotentin, and by 31 July XIX Corps had destroyed the last opposition and entered Avranches. The Americans were now out of the bocage and into Brittany and the open country, and Patton's Third Army was activated on 1 August.",
+   "positions": {
+    "us-first": {
+     "at": [
+      -1.35795,
+      48.740169
+     ]
+    },
+    "g-seventh": {
+     "at": [
+      -1.201214,
+      49.089787
+     ],
+     "state": "routed"
+    },
+    "uk-goodwood": {
+     "state": "hidden"
+    },
+    "g-12ss": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-first",
+     "type": "advance",
+     "path": [
+      [
+       -1.158705,
+       49.155973
+      ],
+      [
+       -1.24242,
+       49.09878
+      ],
+      [
+       -1.44549,
+       49.04779
+      ],
+      [
+       -1.45,
+       48.9
+      ],
+      [
+       -1.4,
+       48.78
+      ],
+      [
+       -1.35795,
+       48.740169
+      ]
+     ],
+     "label": "Cobra: 25–31 July",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -1.007554,
+      49.066041
+     ],
+     "text": "25 July: bombers strike, some bombs fall on US troops",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 7,
+    "day": 25,
+    "end": {
+     "year": 1944,
+     "month": 7,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     -1.0,
+     48.95
+    ],
+    "zoom": 8.3
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "First Army under Bradley"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "German forces west of Saint-Lô",
+     "show": true
+    },
+    {
+     "name": "Operation Cobra",
+     "wikidata": "Q700674",
+     "role": "US breakout, from 25 July"
+    },
+    {
+     "name": "Omar Bradley",
+     "wikidata": "Q207955",
+     "role": "First Army"
+    },
+    {
+     "name": "Operation Overlord",
+     "wikidata": "Q8641370",
+     "role": "Allied victory in Normandy"
+    }
+   ],
+   "features": {
+    "charnwood-line": {
+     "active": false
+    },
+    "goodwood-line": {
+     "active": false
+    },
+    "breakout": {
+     "active": true
+    },
+    "cobra-line": {
+     "active": true,
+     "line": [
+      [
+       -1.2,
+       49.13
+      ],
+      [
+       -1.2424,
+       49.0988
+      ],
+      [
+       -1.4455,
+       49.0478
+      ],
+      [
+       -1.45,
+       48.9
+      ],
+      [
+       -1.4,
+       48.78
+      ],
+      [
+       -1.3579,
+       48.6862
+      ]
+     ]
+    },
+    "avranches": {
+     "active": true,
+     "state": "captured",
+     "by": "allies",
+     "held_by": "allies",
+     "label": "Avranches (31 July)"
+    }
+   }
+  }
+ ]
+}

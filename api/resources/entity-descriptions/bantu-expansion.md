@@ -1,0 +1,13 @@
+---
+wikidata: Q130251
+name: Bantu expansion
+---
+The Bantu expansion is the name given to a series of migrations, stretching over several thousand years, in which speakers of the Proto-Bantu language and their descendants spread from West-Central Africa across the equatorial forest, to the Great Lakes, down the East African coast and into southern Africa. The linguistic core of the family is placed in north-western Cameroon and southern Nigeria, and the Mambilla highlands on the border are read as a remnant of the people who stayed behind. The expansion is usually dated between about 4000 BC and AD 500, though the figures vary by author.
+
+The Proto-Bantu speakers lived in villages, grew oil palm, nuts, grains and perhaps yams, kept goats and guinea fowl, fished from boats and used stone tools. The oldest pottery found in a Bantu-speaking region, at Shum Laka in Cameroon, dates to about 5000 BC. Older models tied the whole movement to farming, pottery and iron, but definite archaeological evidence for iron appears only as late as about 400 BC, so iron cannot explain the earliest movement.
+
+Linguists describe two broad currents. The Western Stream moved slowly, reaching central Cameroon about 1500 BC and the southern fringe of the rainforest about 500 BC, apparently along the coast and the rivers of the Congo system, aided by a retreat of the forest. The Eastern Stream went along the northern edge of the forest or up the Ubangi River and reached west of Lake Victoria by about 500 BC, where Urewe pottery marks one of the oldest iron-smelting centres in Africa. From there one branch turned west to meet the Western Stream in the Congo basin and Angola, and another went south. Bantu-speaking communities settled the coast at Kwale in Kenya and Misasa in Tanzania between about 100 BC and AD 300, pioneer groups reached KwaZulu-Natal by about AD 300 and Limpopo Province by about AD 500.
+
+Throughout, the newcomers met Pygmy foragers, Khoisan hunter-gatherers, and Cushitic and Nilo-Saharan herders. They absorbed, displaced and married into these groups, borrowed livestock keeping, and left traces in click sounds in southern Bantu languages. Genetic studies show a large movement from central Africa with varying admixture from local peoples.
+
+Much remains debated. The cause and the direction of the movements are unclear, and some scholars think the process began by accident. Critics argue that the archaeological record in the central forest is thin and that earlier work wrongly equated the first pottery of a region with the first Bantu speakers. The paths, dates and even the number of dispersals shown on the accompanying map are reconstructions, not recorded routes.

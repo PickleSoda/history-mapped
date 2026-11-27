@@ -1,0 +1,1298 @@
+{
+ "schema": 2,
+ "slug": "battle-of-narva",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Narva (1700)",
+  "wikidata": "Q155726"
+ },
+ "title": "Battle of Narva (1700)",
+ "date_label": "30 November 1700",
+ "year": 1700,
+ "intro": "In the late autumn of 1700 a Swedish relief force of about 10,500 men under the eighteen-year-old Charles XII\n        marched to the Estonian town of Narva, which a Russian army of some 34,000 to 37,000 men was besieging. The Russians\n        had ringed the town with a long entrenchment, and their tsar Peter had left the camp only a day earlier, leaving\n        command to a foreign officer who had never led Russian troops. Charles pressed on without waiting for rest. In a\n        driving snowstorm he stormed the camp in two columns, broke into the lines within minutes and rolled them up from the\n        middle. Panic, a collapsed bridge and the loss of the commanders turned a strong position into a disaster for Russia.",
+ "outcome": "Decisive Swedish victory: the Russian army surrendered its guns and many generals, and Russia lost the field.",
+ "uncertainty": "The sources give the camp's length (about 6.4 km), the widths between ramparts and which divisions stood\n        where, but not exact coordinates. The line of ramparts, the divisions' positions, the Goldenhof hill, the Kamperholm\n        bridge site, the Swedish approach march and Sheremetev's route are placed from the general description and marked\n        conjectural where noted. The river between the OSM segments is joined by a conjectural link. Swedish battalion\n        strengths are rounded from the stated totals; the Russian strength is given as a range of 33,384 to 37,000 (or up to\n        40,000 in some accounts). Dates differ between old style, Swedish calendar and new style.",
+ "sources": [
+  {
+   "title": "Battle of Narva (1700) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Narva_(1700)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "se",
+   "name": "Swedish Empire",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Swedish Empire",
+    "wikidata": "Q215443"
+   },
+   "commanders": [
+    {
+     "name": "Charles XII",
+     "wikidata": "Q52934",
+     "role": "King and commander"
+    },
+    {
+     "name": "Carl Gustav Rehnskiold",
+     "wikidata": "Q434380",
+     "role": "Left wing"
+    },
+    {
+     "name": "Otto Vellingk",
+     "wikidata": "Q3735504",
+     "role": "Right wing"
+    }
+   ],
+   "strength": "10,500 relief force, 1,800 garrison",
+   "losses": "667 killed, 1,247 wounded"
+  },
+  {
+   "id": "ru",
+   "name": "Tsardom of Russia",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Tsardom of Russia",
+    "wikidata": "Q186096"
+   },
+   "commanders": [
+    {
+     "name": "Charles Eugene de Croy",
+     "wikidata": "Q696637",
+     "role": "Commander-in-chief"
+    },
+    {
+     "name": "Avtonom Golovin",
+     "wikidata": "Q3740297",
+     "role": "Division commander"
+    },
+    {
+     "name": "Ivan Trubetskoy",
+     "wikidata": "Q3740644",
+     "role": "Division commander"
+    },
+    {
+     "name": "Adam Veyde",
+     "wikidata": "Q3740597",
+     "role": "Division commander"
+    },
+    {
+     "name": "Boris Sheremetev",
+     "wikidata": "Q312536",
+     "role": "Cavalry"
+    }
+   ],
+   "strength": "33,384 to 37,000 men, 195 guns",
+   "losses": "8,000 to 9,000 killed, wounded or drowned; about 20,000 surrendered"
+  }
+ ],
+ "units": [
+  {
+   "id": "sw-right",
+   "side": "se",
+   "kind": "infantry",
+   "label": "Vellingk, 11 battalions",
+   "strength": "11 battalions"
+  },
+  {
+   "id": "sw-left",
+   "side": "se",
+   "kind": "infantry",
+   "label": "Rehnskiold, 8 battalions",
+   "strength": "8 battalions"
+  },
+  {
+   "id": "sw-stenbock",
+   "side": "se",
+   "kind": "infantry",
+   "label": "Stenbock's column",
+   "strength": "2 battalions"
+  },
+  {
+   "id": "sw-guns",
+   "side": "se",
+   "kind": "artillery",
+   "label": "Swedish field guns (37)",
+   "strength": "37 guns"
+  },
+  {
+   "id": "sw-charles",
+   "side": "se",
+   "kind": "commander",
+   "label": "Charles XII"
+  },
+  {
+   "id": "narva-garrison",
+   "side": "se",
+   "kind": "infantry",
+   "label": "Narva garrison",
+   "strength": "1,800"
+  },
+  {
+   "id": "ru-weide",
+   "side": "ru",
+   "kind": "infantry",
+   "label": "Weide's division (left)"
+  },
+  {
+   "id": "ru-trubetskoy",
+   "side": "ru",
+   "kind": "infantry",
+   "label": "Trubetskoy's division"
+  },
+  {
+   "id": "ru-golovin",
+   "side": "ru",
+   "kind": "infantry",
+   "label": "Golovin's division (right)"
+  },
+  {
+   "id": "ru-guards",
+   "side": "ru",
+   "kind": "heavy_infantry",
+   "label": "Preobrazhensky, Semyonovsky"
+  },
+  {
+   "id": "ru-guns",
+   "side": "ru",
+   "kind": "artillery",
+   "label": "Goldenhof hill guns"
+  },
+  {
+   "id": "ru-horse",
+   "side": "ru",
+   "kind": "cavalry",
+   "label": "Sheremetev's cavalry"
+  },
+  {
+   "id": "ru-croy",
+   "side": "ru",
+   "kind": "commander",
+   "label": "De Croy"
+  },
+  {
+   "id": "ru-peter",
+   "side": "ru",
+   "kind": "commander",
+   "label": "Peter (gone the day before)"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "narva",
+   "kind": "town",
+   "label": "Narva",
+   "at": [
+    28.19193,
+    59.37675
+   ]
+  },
+  {
+   "id": "hermann",
+   "kind": "building",
+   "label": "Hermann Castle",
+   "at": [
+    28.206054,
+    59.375671
+   ]
+  },
+  {
+   "id": "ivangorod",
+   "kind": "town",
+   "label": "Ivangorod",
+   "at": [
+    28.225474,
+    59.374502
+   ]
+  },
+  {
+   "id": "goldenhof",
+   "kind": "hill",
+   "label": "Goldenhof hill",
+   "area": [
+    [
+     28.154855,
+     59.378998
+    ],
+    [
+     28.154705,
+     59.37958
+    ],
+    [
+     28.154264,
+     59.380122
+    ],
+    [
+     28.153562,
+     59.380588
+    ],
+    [
+     28.152648,
+     59.380945
+    ],
+    [
+     28.151583,
+     59.38117
+    ],
+    [
+     28.150441,
+     59.381246
+    ],
+    [
+     28.149299,
+     59.38117
+    ],
+    [
+     28.148234,
+     59.380945
+    ],
+    [
+     28.14732,
+     59.380588
+    ],
+    [
+     28.146618,
+     59.380122
+    ],
+    [
+     28.146177,
+     59.37958
+    ],
+    [
+     28.146027,
+     59.378998
+    ],
+    [
+     28.146177,
+     59.378416
+    ],
+    [
+     28.146618,
+     59.377874
+    ],
+    [
+     28.14732,
+     59.377408
+    ],
+    [
+     28.148234,
+     59.377051
+    ],
+    [
+     28.149299,
+     59.376826
+    ],
+    [
+     28.150441,
+     59.37675
+    ],
+    [
+     28.151583,
+     59.376826
+    ],
+    [
+     28.152648,
+     59.377051
+    ],
+    [
+     28.153562,
+     59.377408
+    ],
+    [
+     28.154264,
+     59.377874
+    ],
+    [
+     28.154705,
+     59.378416
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "wall-out",
+   "kind": "wall",
+   "label": "Outer rampart",
+   "line": [
+    [
+     28.181337,
+     59.353368
+    ],
+    [
+     28.165448,
+     59.359663
+    ],
+    [
+     28.147793,
+     59.369555
+    ],
+    [
+     28.14691,
+     59.383945
+    ],
+    [
+     28.153089,
+     59.397434
+    ],
+    [
+     28.165448,
+     59.406428
+    ],
+    [
+     28.174275,
+     59.410924
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "wall-in",
+   "kind": "wall",
+   "label": "Inner rampart",
+   "line": [
+    [
+     28.183103,
+     59.355166
+    ],
+    [
+     28.17251,
+     59.361462
+    ],
+    [
+     28.158386,
+     59.370455
+    ],
+    [
+     28.157503,
+     59.383945
+    ],
+    [
+     28.161917,
+     59.396535
+    ],
+    [
+     28.17251,
+     59.405528
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "kamperholm",
+   "kind": "bridge",
+   "label": "Kamperholm bridge",
+   "at": [
+    28.174275,
+    59.410924
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "approach",
+   "title": "The relief force marches on Narva",
+   "time": "Afternoon, 29 Nov (O.S. 18 Nov)",
+   "narrative": "Charles XII has shipped part of his army across the Baltic and now closes on Narva from the west. By the afternoon of 18 November (old style) he reaches the village of Lagena, about seven miles out, and reviews his men. To learn whether the town still holds, he has a recognition signal fired from his guns, and the fortress answers. The Russian camp hears the signal as well and is warned. Only about 10,500 Swedes are present, facing a besieging host several times larger.",
+   "positions": {
+    "sw-right": {
+     "at": [
+      27.987134,
+      59.381247
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 90,
+     "state": "ready",
+     "label": "Vellingk, 11 battalions",
+     "strength_n": 5000
+    },
+    "sw-left": {
+     "at": [
+      27.987134,
+      59.39024
+     ],
+     "facing": 90,
+     "width": 400,
+     "depth": 90,
+     "state": "ready",
+     "label": "Rehnskiold, 8 battalions",
+     "strength_n": 4000
+    },
+    "sw-stenbock": {
+     "at": [
+      27.987134,
+      59.396535
+     ],
+     "facing": 90,
+     "width": 180,
+     "depth": 90,
+     "state": "ready",
+     "label": "Stenbock's column",
+     "strength_n": 1000
+    },
+    "sw-guns": {
+     "at": [
+      27.978307,
+      59.388441
+     ],
+     "facing": 90,
+     "width": 300,
+     "depth": 150,
+     "state": "ready",
+     "frame": false,
+     "label": "Swedish field guns (37)"
+    },
+    "sw-charles": {
+     "with": "sw-stenbock"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      27.990665,
+      59.39024
+     ],
+     "text": "Lagena (Laagna?), conjectural spot",
+     "kind": "label",
+     "conjectural": true
+    }
+   ],
+   "camera": {
+    "center": [
+     28.033037,
+     59.387542
+    ],
+    "zoom": 10.6
+   }
+  },
+  {
+   "id": "camp",
+   "title": "The Russian siege lines",
+   "time": "Night, 29–30 Nov",
+   "narrative": "The Russians have invested the town on the west bank in a long entrenchment curving from the river in the south to the river in the north, sandwiched between two rows of ramparts. The ground between them is cramped, about 1,200 m wide on the right, 250 m in the centre and only 60 to 100 m on the left, and full of soldiers' barracks. Goldenhof hill at the middle bristles with stakes. Peter has already left, taking the nominal commander with him, and the foreign officer de Croy took over only on the eve. Sheremetev's horse is stationed to the south.",
+   "positions": {
+    "ru-weide": {
+     "at": [
+      28.167213,
+      59.360562
+     ],
+     "facing": 250,
+     "width": 1400,
+     "depth": 160,
+     "state": "ready",
+     "label": "Weide's division (left)"
+    },
+    "ru-trubetskoy": {
+     "at": [
+      28.152207,
+      59.368656
+     ],
+     "facing": 270,
+     "width": 1700,
+     "depth": 160,
+     "state": "ready",
+     "label": "Trubetskoy's division",
+     "conjectural": true
+    },
+    "ru-golovin": {
+     "at": [
+      28.152207,
+      59.38934
+     ],
+     "facing": 275,
+     "width": 1700,
+     "depth": 160,
+     "state": "ready",
+     "label": "Golovin's division (right)",
+     "conjectural": true
+    },
+    "ru-guards": {
+     "at": [
+      28.166331,
+      59.404179
+     ],
+     "facing": 290,
+     "width": 500,
+     "depth": 120,
+     "state": "ready",
+     "label": "Preobrazhensky, Semyonovsky",
+     "conjectural": true
+    },
+    "ru-guns": {
+     "at": [
+      28.150441,
+      59.378998
+     ],
+     "facing": 270,
+     "width": 250,
+     "depth": 100,
+     "state": "ready",
+     "label": "Goldenhof hill guns",
+     "conjectural": true
+    },
+    "ru-horse": {
+     "at": [
+      28.146027,
+      59.354267
+     ],
+     "facing": 270,
+     "width": 600,
+     "depth": 120,
+     "state": "ready",
+     "label": "Sheremetev's cavalry",
+     "conjectural": true
+    },
+    "ru-croy": {
+     "with": "ru-guns"
+    },
+    "ru-peter": {
+     "at": [
+      28.306686,
+      59.36326
+     ],
+     "frame": false,
+     "conjectural": true
+    },
+    "narva-garrison": {
+     "at": [
+      28.194578,
+      59.377829
+     ],
+     "facing": 270,
+     "width": 250,
+     "depth": 120,
+     "state": "ready",
+     "label": "Narva garrison",
+     "strength_n": 1800,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "arrival",
+   "title": "The Swedes appear before the camp",
+   "time": "c. 10:00, 30 Nov",
+   "narrative": "The Swedes close to the camp by about ten in the morning and spend hours preparing. Charles and his generals ride out to study the ramparts while the grenadiers stack the fascines they will throw into the ditches. De Croy fears this small force is only a vanguard. Sheremetev urges leading the army out to fight in the open, but the other generals reject it and the army stays stretched along the lines. The Swedish plan is to split the infantry north and south of the central hill.",
+   "positions": {
+    "sw-right": {
+     "at": [
+      28.10189,
+      59.370455
+     ],
+     "frame": true,
+     "width": 1000,
+     "depth": 80
+    },
+    "sw-left": {
+     "at": [
+      28.10189,
+      59.384844
+     ],
+     "frame": true,
+     "width": 800,
+     "depth": 80
+    },
+    "sw-stenbock": {
+     "at": [
+      28.10189,
+      59.393837
+     ],
+     "frame": true,
+     "width": 300,
+     "depth": 70
+    },
+    "sw-guns": {
+     "at": [
+      28.096594,
+      59.380797
+     ],
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-right",
+     "type": "march",
+     "path": [
+      [
+       27.987134,
+       59.381247
+      ],
+      [
+       28.10189,
+       59.370455
+      ]
+     ]
+    },
+    {
+     "unit": "sw-left",
+     "type": "march",
+     "path": [
+      [
+       27.987134,
+       59.39024
+      ],
+      [
+       28.10189,
+       59.384844
+      ]
+     ]
+    },
+    {
+     "unit": "sw-stenbock",
+     "type": "march",
+     "path": [
+      [
+       27.987134,
+       59.396535
+      ],
+      [
+       28.10189,
+       59.393837
+      ]
+     ]
+    },
+    {
+     "unit": "sw-guns",
+     "type": "march",
+     "path": [
+      [
+       27.978307,
+       59.388441
+      ],
+      [
+       28.096594,
+       59.380797
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.11778,
+      59.378549
+     ],
+     "text": "Swedes look over the ramparts",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "storm",
+   "title": "A snowstorm turns against the Russians",
+   "time": "c. 14:00",
+   "narrative": "At about two in the afternoon the weather turns colder and the wind shifts, and a snowstorm blows straight into the Russian faces. Some Swedish officers ask Charles to wait it out, but he sees his chance and orders the advance under its cover. Two dense assault groups, led by grenadiers with fascines, move forward. Russian orders forbid firing before the enemy is within twenty or thirty paces, so the blinded defenders see little until the Swedes are almost on the ditch.",
+   "positions": {
+    "sw-right": {
+     "at": [
+      28.133669,
+      59.370455
+     ]
+    },
+    "sw-left": {
+     "at": [
+      28.133669,
+      59.384844
+     ]
+    },
+    "sw-stenbock": {
+     "at": [
+      28.133669,
+      59.393837
+     ]
+    },
+    "sw-guns": {
+     "at": [
+      28.12749,
+      59.380797
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-right",
+     "type": "advance",
+     "path": [
+      [
+       28.10189,
+       59.370455
+      ],
+      [
+       28.133669,
+       59.370455
+      ]
+     ]
+    },
+    {
+     "unit": "sw-left",
+     "type": "advance",
+     "path": [
+      [
+       28.10189,
+       59.384844
+      ],
+      [
+       28.133669,
+       59.384844
+      ]
+     ]
+    },
+    {
+     "unit": "sw-stenbock",
+     "type": "advance",
+     "path": [
+      [
+       28.10189,
+       59.393837
+      ],
+      [
+       28.133669,
+       59.393837
+      ]
+     ]
+    },
+    {
+     "unit": "sw-guns",
+     "type": "advance",
+     "path": [
+      [
+       28.096594,
+       59.380797
+      ],
+      [
+       28.12749,
+       59.380797
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.140731,
+      59.399233
+     ],
+     "text": "Snow driven into Russian eyes",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "assault",
+   "title": "Volley, fascines and steel",
+   "time": "c. 14:30",
+   "narrative": "The Swedes fire a single volley at close range and then throw their fascines into the ditches. The Russians reply with heavy fire at first and bring down many Swedes, but within about fifteen minutes the ditches are bridged and the attackers pour over the ramparts with bayonets and swords. On the two sides of Goldenhof hill the raw regiments are shattered one after another, and a massacre begins in the narrow space between the barracks.",
+   "positions": {
+    "sw-right": {
+     "at": [
+      28.14744,
+      59.369555
+     ],
+     "width": 900,
+     "depth": 70,
+     "state": "engaged"
+    },
+    "sw-left": {
+     "at": [
+      28.145674,
+      59.385294
+     ],
+     "width": 700,
+     "depth": 70,
+     "state": "engaged"
+    },
+    "sw-stenbock": {
+     "at": [
+      28.147263,
+      59.393837
+     ],
+     "state": "engaged"
+    },
+    "ru-trubetskoy": {
+     "state": "engaged"
+    },
+    "ru-golovin": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-right",
+     "type": "attack",
+     "path": [
+      [
+       28.133669,
+       59.370455
+      ],
+      [
+       28.14744,
+       59.369555
+      ]
+     ]
+    },
+    {
+     "unit": "sw-left",
+     "type": "attack",
+     "path": [
+      [
+       28.133669,
+       59.384844
+      ],
+      [
+       28.145674,
+       59.385294
+      ]
+     ]
+    },
+    {
+     "unit": "sw-stenbock",
+     "type": "attack",
+     "path": [
+      [
+       28.133669,
+       59.393837
+      ],
+      [
+       28.147263,
+       59.393837
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.148676,
+      59.375851
+     ],
+     "text": "One volley, then fascines",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "rollup",
+   "title": "Rolling up the line north and south",
+   "time": "c. 15:00",
+   "narrative": "Once inside, the Swedes carry out the plan: the right wing under Vellingk turns south and the left under Rehnskiold and Charles turns north, each rolling up the entrenchment along its length. The Russian regiments, many of them new and led by foreign officers they distrust, are caught one by one. Panic spreads, soldiers turn on their foreign commanders, and de Croy and his staff hurry to surrender to the Swedes rather than fight on.",
+   "positions": {
+    "sw-right": {
+     "at": [
+      28.158386,
+      59.365059
+     ],
+     "facing": 140
+    },
+    "sw-left": {
+     "at": [
+      28.154855,
+      59.392038
+     ],
+     "facing": 20
+    },
+    "sw-stenbock": {
+     "at": [
+      28.161034,
+      59.398334
+     ],
+     "facing": 40
+    },
+    "ru-trubetskoy": {
+     "state": "routed",
+     "at": [
+      28.161917,
+      59.374052
+     ]
+    },
+    "ru-golovin": {
+     "state": "wavering",
+     "at": [
+      28.163682,
+      59.393837
+     ],
+     "facing": 300
+    },
+    "ru-croy": {
+     "state": "captured",
+     "by": "se"
+    },
+    "ru-guns": {
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-right",
+     "type": "attack",
+     "path": [
+      [
+       28.14744,
+       59.369555
+      ],
+      [
+       28.158386,
+       59.365059
+      ]
+     ]
+    },
+    {
+     "unit": "sw-left",
+     "type": "attack",
+     "path": [
+      [
+       28.145674,
+       59.385294
+      ],
+      [
+       28.154855,
+       59.392038
+      ]
+     ]
+    },
+    {
+     "unit": "sw-stenbock",
+     "type": "attack",
+     "path": [
+      [
+       28.147263,
+       59.393837
+      ],
+      [
+       28.161034,
+       59.398334
+      ]
+     ]
+    },
+    {
+     "unit": "ru-golovin",
+     "type": "retreat",
+     "path": [
+      [
+       28.152207,
+       59.38934
+      ],
+      [
+       28.163682,
+       59.393837
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.153089,
+      59.381247
+     ],
+     "text": "De Croy gives himself up",
+     "kind": "capture"
+    }
+   ]
+  },
+  {
+   "id": "bridge",
+   "title": "Panic at the Kamperholm bridge",
+   "time": "c. 15:30",
+   "narrative": "Masses of fleeing Russians stream toward the one bridge over the Narva river, the Kamperholm bridge at the northern end of the line. Under their weight it gives way, and many drown or are trampled in the crush. The collapse cuts off the main line of retreat for most of the army and makes the rout general. Soldiers who cannot cross are left to the Swedes or to the freezing river, and many deserters die of cold in the following night.",
+   "positions": {
+    "ru-trubetskoy": {
+     "at": [
+      28.179572,
+      59.401032
+     ],
+     "width": 900
+    },
+    "ru-golovin": {
+     "at": [
+      28.177806,
+      59.408226
+     ],
+     "state": "routed",
+     "width": 900
+    },
+    "ru-weide": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-trubetskoy",
+     "type": "rout",
+     "path": [
+      [
+       28.161917,
+       59.374052
+      ],
+      [
+       28.179572,
+       59.401032
+      ]
+     ]
+    },
+    {
+     "unit": "ru-golovin",
+     "type": "rout",
+     "path": [
+      [
+       28.163682,
+       59.393837
+      ],
+      [
+       28.177806,
+       59.408226
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.174275,
+      59.410924
+     ],
+     "text": "Bridge collapses",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "guards",
+   "title": "The Guards hold a square",
+   "time": "c. 16:00",
+   "narrative": "Only the Preobrazhensky and Semyonovsky regiments keep their order. They form a square, throw up barricades of wagons and are joined by fugitives, among them most of the senior commanders including Golovin and Trubetskoy. Charles leads attack after attack on this knot, urging his men on, and has his horse shot under him, but the assaults are thrown back. As dusk comes, neither side can finish the other.",
+   "positions": {
+    "ru-guards": {
+     "at": [
+      28.168979,
+      59.40373
+     ],
+     "facing": 250,
+     "width": 450,
+     "depth": 250,
+     "shape": "square",
+     "state": "engaged",
+     "conjectural": false
+    },
+    "sw-stenbock": {
+     "at": [
+      28.161034,
+      59.40283
+     ]
+    },
+    "sw-left": {
+     "at": [
+      28.158386,
+      59.397434
+     ],
+     "facing": 45
+    },
+    "ru-golovin": {
+     "at": [
+      28.179572,
+      59.406428
+     ],
+     "width": 600
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-stenbock",
+     "type": "attack",
+     "path": [
+      [
+       28.161034,
+       59.398334
+      ],
+      [
+       28.161034,
+       59.40283
+      ]
+     ]
+    },
+    {
+     "unit": "sw-left",
+     "type": "attack",
+     "path": [
+      [
+       28.154855,
+       59.392038
+      ],
+      [
+       28.158386,
+       59.397434
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.170744,
+      59.40283
+     ],
+     "text": "Charles's horse killed under him",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "weide",
+   "title": "Weide's division fights on in the south",
+   "time": "c. 16:00–dusk",
+   "narrative": "In the south Weide's division, whose commander was badly wounded early on, does not break. Most of it keeps its order and even counterattacks, but it is cut off from the rest of the army and cannot rejoin it. The Swedish right wing, exhausted after hours of fighting and snow, presses it without being able to destroy it. Both parts of the field are now locked in stalemate as darkness falls.",
+   "positions": {
+    "ru-weide": {
+     "at": [
+      28.169861,
+      59.360562
+     ]
+    },
+    "sw-right": {
+     "at": [
+      28.161917,
+      59.36371
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-right",
+     "type": "attack",
+     "path": [
+      [
+       28.158386,
+       59.365059
+      ],
+      [
+       28.161917,
+       59.36371
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.17251,
+      59.361462
+     ],
+     "text": "Weide's counterattack",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "capitulation",
+   "title": "The Russian command capitulates",
+   "time": "Evening, 30 Nov",
+   "narrative": "With the generals demoralised, the Russian high command agrees to terms. The right wing, with the Guards, is allowed to march out with weapons and colours, while Weide's division, capitulating later, must give them up. All the artillery and baggage fall to the Swedes. Both armies repair the bridge so the surrendered troops can cross to the east bank. The senior commanders stay as hostages and are afterwards held as prisoners, because the army treasury was not handed over.",
+   "positions": {
+    "ru-guards": {
+     "state": "ready",
+     "at": [
+      28.173392,
+      59.406877
+     ],
+     "shape": "block",
+     "facing": 30
+    },
+    "ru-weide": {
+     "state": "captured",
+     "by": "se",
+     "at": [
+      28.167213,
+      59.360562
+     ]
+    },
+    "ru-trubetskoy": {
+     "state": "captured",
+     "by": "se"
+    },
+    "ru-golovin": {
+     "state": "captured",
+     "by": "se"
+    },
+    "sw-right": {
+     "state": "ready",
+     "facing": 90
+    },
+    "sw-left": {
+     "state": "ready"
+    },
+    "sw-stenbock": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-guards",
+     "type": "march",
+     "path": [
+      [
+       28.168979,
+       59.40373
+      ],
+      [
+       28.173392,
+       59.406877
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.165448,
+      59.383045
+     ],
+     "text": "Guns and 177 pieces taken",
+     "kind": "capture"
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "Sheremetev escapes; the army is broken",
+   "time": "1 Dec and after",
+   "narrative": "Sheremetev, who held no rank in the regular army, takes his cavalry south along the left bank of the river, crosses at Syrensk and so avoids capture. For the Swedes the cost is about 667 killed and 1,247 wounded. Russian losses are given as about 8,000 to 9,000 dead, wounded or drowned, with some 20,000 surrendered and 700 captured. Weapons are taken in large numbers, and Charles then turns toward Poland and Saxony rather than pursuing deep into Russia.",
+   "positions": {
+    "ru-horse": {
+     "at": [
+      28.135435,
+      59.327287
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-horse",
+     "type": "march",
+     "path": [
+      [
+       28.146027,
+       59.354267
+      ],
+      [
+       28.135435,
+       59.327287
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.135435,
+      59.329086
+     ],
+     "text": "Sheremetev slips away south (route conjectural)",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  }
+ ]
+}

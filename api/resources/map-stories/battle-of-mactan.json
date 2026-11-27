@@ -1,0 +1,1011 @@
+{
+ "schema": 3,
+ "slug": "battle-of-mactan",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Mactan",
+  "wikidata": "Q2091449"
+ },
+ "title": "Battle of Mactan",
+ "date_label": "27 April 1521",
+ "year": 1521,
+ "intro": "On the morning of 27 April 1521, Ferdinand Magellan, the Portuguese captain-general of a Spanish expedition seeking the Spice Islands, led a small landing party onto the beach of Mactan island to force the chief Lapulapu to submit to his ally Rajah Humabon of Cebu and to the Spanish crown. Sixty Europeans, with Cebuan allies watching from boats, faced a far larger native force that attacked from front and both flanks, as Pigafetta, the expedition's chronicler and only eyewitness, describes it. Heavily armoured but badly outnumbered, and unable to get fire support through the reef, the Spaniards were overwhelmed and Magellan was killed. The expedition went on without him to circle the globe.",
+ "outcome": "Mactan victory: Magellan and about a dozen of his men were killed, and the Spaniards withdrew to Cebu.",
+ "uncertainty": "Pigafetta's journal is the only eyewitness source and he was himself in the fight, so all numbers are approximate: his 1,500 Mactan warriors is one estimate (up to 3,000 elsewhere). The exact beach on Mactan, the line of the reef, the three-body deployment's precise geometry and the position of the houses and boats are conjectural, reconstructed from the traditional site near the Mactan Shrine; the sea is placed to the north.",
+ "sources": [
+  {
+   "title": "Battle of Mactan, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Mactan",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "Spanish expedition and Cebu",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Spanish Empire",
+    "wikidata": "Q80702"
+   },
+   "commanders": [
+    {
+     "name": "Ferdinand Magellan",
+     "wikidata": "Q1496",
+     "role": "captain-general, killed"
+    },
+    {
+     "name": "Rajah Humabon",
+     "wikidata": "Q7285632",
+     "role": "ally of Cebu, watched from afar"
+    }
+   ],
+   "strength": "60 Europeans (49 ashore) plus Cebuan allies",
+   "losses": "about 12 dead"
+  },
+  {
+   "id": "b",
+   "name": "Mactan",
+   "color": "#15803d",
+   "polity": {
+    "name": "Kedatuan of Mactan"
+   },
+   "commanders": [
+    {
+     "name": "Lapulapu",
+     "wikidata": "Q216275",
+     "role": "chieftain of Mactan"
+    }
+   ],
+   "strength": "1,500 (Pigafetta) to 3,000",
+   "losses": "about 15 dead"
+  }
+ ],
+ "units": [
+  {
+   "id": "fleet",
+   "side": "a",
+   "kind": "fleet",
+   "label": "Magellan's ships at Cebu",
+   "strength": "3 ships"
+  },
+  {
+   "id": "humabon",
+   "side": "a",
+   "kind": "commander",
+   "label": "Rajah Humabon"
+  },
+  {
+   "id": "allies",
+   "side": "a",
+   "kind": "fleet",
+   "label": "Cebuan allied boats"
+  },
+  {
+   "id": "boats",
+   "side": "a",
+   "kind": "ship",
+   "label": "Boats with guns",
+   "strength": "11 men"
+  },
+  {
+   "id": "spanish",
+   "side": "a",
+   "kind": "heavy_infantry",
+   "label": "Magellan's landing party",
+   "strength": "49",
+   "strength_n": 49
+  },
+  {
+   "id": "magellan",
+   "side": "a",
+   "kind": "commander",
+   "label": "Ferdinand Magellan"
+  },
+  {
+   "id": "mactan-left",
+   "side": "b",
+   "kind": "light_infantry",
+   "label": "Mactan left body",
+   "strength_n": 500
+  },
+  {
+   "id": "mactan-centre",
+   "side": "b",
+   "kind": "light_infantry",
+   "label": "Mactan centre body",
+   "strength_n": 500
+  },
+  {
+   "id": "mactan-right",
+   "side": "b",
+   "kind": "light_infantry",
+   "label": "Mactan right body",
+   "strength_n": 500
+  },
+  {
+   "id": "lapulapu",
+   "side": "b",
+   "kind": "commander",
+   "label": "Lapulapu"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "mactan",
+   "kind": "island",
+   "label": "Mactan island",
+   "area": [
+    [
+     123.92292,
+     10.29502
+    ],
+    [
+     123.9377,
+     10.28959
+    ],
+    [
+     123.92424,
+     10.28018
+    ],
+    [
+     123.94036,
+     10.26182
+    ],
+    [
+     123.93245,
+     10.25143
+    ],
+    [
+     123.94692,
+     10.24229
+    ],
+    [
+     123.96694,
+     10.25793
+    ],
+    [
+     123.96587,
+     10.26217
+    ],
+    [
+     123.97184,
+     10.25392
+    ],
+    [
+     123.98226,
+     10.25678
+    ],
+    [
+     123.99246,
+     10.27132
+    ],
+    [
+     123.9888,
+     10.27741
+    ],
+    [
+     124.00765,
+     10.28716
+    ],
+    [
+     124.04568,
+     10.33332
+    ],
+    [
+     124.01233,
+     10.31122
+    ],
+    [
+     123.99576,
+     10.31952
+    ],
+    [
+     123.98576,
+     10.33399
+    ],
+    [
+     123.94316,
+     10.31105
+    ],
+    [
+     123.93938,
+     10.30282
+    ],
+    [
+     123.93703,
+     10.30538
+    ],
+    [
+     123.93611,
+     10.30452
+    ],
+    [
+     123.93574,
+     10.30489
+    ],
+    [
+     123.93527,
+     10.30445
+    ],
+    [
+     123.93893,
+     10.29599
+    ],
+    [
+     123.93417,
+     10.29255
+    ],
+    [
+     123.92292,
+     10.29502
+    ]
+   ]
+  },
+  {
+   "id": "reef",
+   "kind": "field",
+   "label": "reef flat",
+   "area": [
+    [
+     124.011301,
+     10.314387
+    ],
+    [
+     124.018979,
+     10.314387
+    ],
+    [
+     124.018979,
+     10.314927
+    ],
+    [
+     124.011301,
+     10.314927
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "shrine",
+   "kind": "site",
+   "label": "Mactan Shrine",
+   "at": [
+    124.01514,
+    10.31097
+   ]
+  },
+  {
+   "id": "houses",
+   "kind": "village",
+   "label": "Mactan houses",
+   "at": [
+    124.015688,
+    10.309891
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "cebu",
+   "kind": "port",
+   "label": "Cebu",
+   "at": [
+    123.90182,
+    10.29349
+   ]
+  },
+  {
+   "id": "beach",
+   "kind": "label",
+   "label": "beach (conjectural)",
+   "at": [
+    124.014043,
+    10.31097
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "channel",
+   "kind": "label",
+   "label": "Mactan Channel",
+   "at": [
+    123.987718,
+    10.330755
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "cebu",
+   "title": "Humabon's offer",
+   "time": "Late April 1521",
+   "narrative": "Magellan's three ships lie at Cebu, where Rajah Humabon and his queen have taken baptism and a pact of friendship is sworn. Humabon had ordered neighbouring chiefs to feed the ships and accept the new faith. Most obeyed, but Lapulapu of nearby Mactan refused, and Humabon and Zula suggested that Magellan help bring him to heel. Magellan saw a chance to strengthen his standing with the most powerful ruler of the Visayas, and agreed to go.",
+   "positions": {
+    "fleet": {
+     "at": [
+      123.899078,
+      10.297087
+     ],
+     "facing": 90,
+     "state": "ready"
+    },
+    "humabon": {
+     "at": [
+      123.907304,
+      10.294389
+     ],
+     "facing": 270
+    },
+    "allies": {
+     "at": [
+      123.910046,
+      10.297987
+     ],
+     "facing": 90,
+     "state": "ready"
+    },
+    "lapulapu": {
+     "at": [
+      124.01514,
+      10.302876
+     ],
+     "facing": 0,
+     "frame": false,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "crossing",
+   "title": "Crossing the channel",
+   "time": "Night of 26-27 April",
+   "narrative": "Magellan chooses a small landing party rather than the whole fleet: sixty men in armour, with the crossbowmen and musketeers, carried in boats towards Mactan about twelve kilometres east. Allied Cebuan boats follow. Pigafetta says Magellan told Humabon and his people to watch from a distance and see how Europeans fought. The ships themselves stay behind, since the shallows off Mactan will not take them close inshore.",
+   "positions": {
+    "boats": {
+     "at": [
+      124.012398,
+      10.317265
+     ],
+     "facing": 135,
+     "conjectural": true
+    },
+    "allies": {
+     "at": [
+      124.01971,
+      10.32446
+     ],
+     "facing": 135,
+     "frame": false,
+     "conjectural": true
+    },
+    "humabon": {
+     "at": [
+      124.019253,
+      10.316816
+     ],
+     "facing": 225,
+     "conjectural": true
+    },
+    "fleet": {
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "boats",
+     "type": "sail",
+     "path": [
+      [
+       123.960295,
+       10.33795
+      ],
+      [
+       124.012398,
+       10.317265
+      ]
+     ]
+    },
+    {
+     "unit": "allies",
+     "type": "sail",
+     "path": [
+      [
+       123.910046,
+       10.297987
+      ],
+      [
+       124.01971,
+       10.32446
+      ]
+     ]
+    },
+    {
+     "unit": "humabon",
+     "type": "sail",
+     "path": [
+      [
+       123.907304,
+       10.294389
+      ],
+      [
+       124.019253,
+       10.316816
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reef",
+   "title": "Stopped by the reef",
+   "time": "Dawn, 27 April",
+   "narrative": "At first light the boats find a reef or shallow flat off the beach that keeps them a long way from shore. Magellan leaves the crossbowmen and musketeers in the boats and wades in with forty-nine men, the water reaching their thighs, while the guns cannot reach the target. Waiting for him on land are Lapulapu's warriors, who Pigafetta numbers at around 1,500, though other estimates run higher. They have drawn up in three bodies, one ahead and one on each flank.",
+   "positions": {
+    "boats": {
+     "at": [
+      124.01514,
+      10.315646
+     ],
+     "facing": 180,
+     "state": "ready"
+    },
+    "spanish": {
+     "at": [
+      124.01514,
+      10.313938
+     ],
+     "facing": 180,
+     "width": 34,
+     "depth": 7,
+     "state": "ready",
+     "conjectural": true
+    },
+    "magellan": {
+     "with": "spanish"
+    },
+    "mactan-left": {
+     "at": [
+      124.013403,
+      10.309351
+     ],
+     "facing": 20,
+     "width": 130,
+     "depth": 26,
+     "state": "ready",
+     "conjectural": true
+    },
+    "mactan-centre": {
+     "at": [
+      124.01514,
+      10.308902
+     ],
+     "facing": 0,
+     "width": 130,
+     "depth": 26,
+     "state": "ready",
+     "conjectural": true
+    },
+    "mactan-right": {
+     "at": [
+      124.016877,
+      10.309351
+     ],
+     "facing": 340,
+     "width": 130,
+     "depth": 26,
+     "state": "ready",
+     "conjectural": true
+    },
+    "lapulapu": {
+     "at": [
+      124.01514,
+      10.307912
+     ],
+     "frame": true
+    }
+   },
+   "camera": {
+    "center": [
+     124.01514,
+     10.312319
+    ],
+    "zoom": 15.2
+   }
+  },
+  {
+   "id": "landing",
+   "title": "Wading ashore",
+   "time": "Early morning",
+   "narrative": "The Spaniards struggle through the surf and onto the sand, already in range of a storm of missiles. The Mactan warriors throw bamboo and rattan spears, shoot arrows, hurl fire-hardened sticks and stones, and begin to close on the front and both flanks. Steel helmets and armour turn most of the shots, so few men fall, but the continuous barrage wears at their nerve. The boats fire from a very long range, and their shots fall short or are easily avoided.",
+   "positions": {
+    "spanish": {
+     "at": [
+      124.01514,
+      10.31151
+     ],
+     "state": "engaged"
+    },
+    "mactan-left": {
+     "at": [
+      124.01386,
+      10.31097
+     ],
+     "facing": 45,
+     "state": "engaged"
+    },
+    "mactan-centre": {
+     "at": [
+      124.01514,
+      10.31061
+     ],
+     "state": "engaged"
+    },
+    "mactan-right": {
+     "at": [
+      124.01642,
+      10.31097
+     ],
+     "facing": 315,
+     "state": "engaged"
+    },
+    "boats": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "spanish",
+     "type": "advance",
+     "path": [
+      [
+       124.01514,
+       10.313938
+      ],
+      [
+       124.01514,
+       10.31151
+      ]
+     ]
+    },
+    {
+     "unit": "mactan-left",
+     "type": "attack",
+     "path": [
+      [
+       124.013403,
+       10.309351
+      ],
+      [
+       124.01386,
+       10.31097
+      ]
+     ]
+    },
+    {
+     "unit": "mactan-centre",
+     "type": "attack",
+     "path": [
+      [
+       124.01514,
+       10.308902
+      ],
+      [
+       124.01514,
+       10.31061
+      ]
+     ]
+    },
+    {
+     "unit": "mactan-right",
+     "type": "attack",
+     "path": [
+      [
+       124.016877,
+       10.309351
+      ],
+      [
+       124.01642,
+       10.31097
+      ]
+     ]
+    },
+    {
+     "unit": "boats",
+     "type": "fire",
+     "path": [
+      [
+       124.01514,
+       10.315646
+      ],
+      [
+       124.01514,
+       10.31097
+      ]
+     ],
+     "label": "futile fire from afar"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      124.01514,
+      10.315287
+     ],
+     "text": "Boats held back by reef",
+     "kind": "label",
+     "conjectural": true
+    }
+   ],
+   "camera": {
+    "center": [
+     124.01514,
+     10.312319
+    ],
+    "zoom": 15.2
+   }
+  },
+  {
+   "id": "houses",
+   "title": "Burning the houses",
+   "time": "Mid-morning",
+   "narrative": "Hoping to ease the pressure on his men, Magellan sends a few of them to set fire to the nearby houses. It backfires: the flames enrage the Mactans rather than frightening them. The boats keep up fire for about half an hour until their ammunition is spent, and from that distance Magellan cannot signal them to stop and save powder. The fight on the beach has now lasted a long while with the Spaniards still holding together in a tight group.",
+   "positions": {
+    "mactan-centre": {
+     "at": [
+      124.01514,
+      10.31079
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mactan-centre",
+     "type": "advance",
+     "path": [
+      [
+       124.01514,
+       10.31061
+      ],
+      [
+       124.01514,
+       10.31079
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      124.015688,
+      10.310071
+     ],
+     "text": "Houses set alight",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "camera": {
+    "center": [
+     124.01514,
+     10.312319
+    ],
+    "zoom": 15.2
+   }
+  },
+  {
+   "id": "arrow",
+   "title": "The poisoned arrow",
+   "time": "Around two hours into the fight",
+   "narrative": "Mactan warriors aim low at the unarmoured legs. Pigafetta reports that Magellan took a poisoned arrow in the right leg and ordered a slow retreat. Many of his men ignored him and fought on, and only a handful stayed near him. Seeing the defence weaken, the Mactans charged in close combat with spears, swords and kampilan, and many went specifically for the captain-general.",
+   "positions": {
+    "mactan-left": {
+     "at": [
+      124.014226,
+      10.31124
+     ],
+     "facing": 90
+    },
+    "mactan-right": {
+     "at": [
+      124.016054,
+      10.31124
+     ],
+     "facing": 270
+    },
+    "spanish": {
+     "at": [
+      124.01514,
+      10.311689
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "mactan-left",
+     "type": "charge",
+     "path": [
+      [
+       124.01386,
+       10.31097
+      ],
+      [
+       124.014226,
+       10.31124
+      ]
+     ]
+    },
+    {
+     "unit": "mactan-right",
+     "type": "charge",
+     "path": [
+      [
+       124.01642,
+       10.31097
+      ],
+      [
+       124.016054,
+       10.31124
+      ]
+     ]
+    },
+    {
+     "unit": "spanish",
+     "type": "retreat",
+     "path": [
+      [
+       124.01514,
+       10.31151
+      ],
+      [
+       124.01514,
+       10.311689
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      124.01514,
+      10.311959
+     ],
+     "text": "Magellan wounded in the leg",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "camera": {
+    "center": [
+     124.01514,
+     10.312319
+    ],
+    "zoom": 15.2
+   }
+  },
+  {
+   "id": "death",
+   "title": "Magellan falls",
+   "time": "Late morning",
+   "narrative": "Wounded in the arm by a spear and then cut on the left leg by a sword, Magellan collapses face down in the shallows. Those beside him are overpowered, and men who come to help him are cut down. Pigafetta, who fought alongside him and was himself wounded, wrote that the Mactans surged over their commander and killed him. Native Christian allies who had joined the fight were struck down too.",
+   "positions": {
+    "spanish": {
+     "at": [
+      124.01514,
+      10.312049
+     ],
+     "state": "routed"
+    },
+    "magellan": {
+     "state": "killed"
+    },
+    "mactan-centre": {
+     "at": [
+      124.01514,
+      10.311869
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "spanish",
+     "type": "retreat",
+     "path": [
+      [
+       124.01514,
+       10.311689
+      ],
+      [
+       124.01514,
+       10.312049
+      ]
+     ]
+    },
+    {
+     "unit": "mactan-centre",
+     "type": "pursuit",
+     "path": [
+      [
+       124.01514,
+       10.31079
+      ],
+      [
+       124.01514,
+       10.311869
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      124.01514,
+      10.312319
+     ],
+     "text": "Magellan killed",
+     "kind": "death",
+     "conjectural": true
+    }
+   ],
+   "camera": {
+    "center": [
+     124.01514,
+     10.312319
+    ],
+    "zoom": 15.2
+   }
+  },
+  {
+   "id": "escape",
+   "title": "Survivors reach the boats",
+   "time": "Late morning",
+   "narrative": "Pigafetta and a few others reach the boats and are carried off. Humabon and Zula, as ordered, had stood well off and watched without taking part. The Spanish dead are put at about a dozen against some fifteen Mactan dead, though counts differ. Lapulapu's men recover Magellan's body; the Europeans never get it back.",
+   "positions": {
+    "boats": {
+     "at": [
+      124.01514,
+      10.316816
+     ],
+     "facing": 0,
+     "state": "ready"
+    },
+    "spanish": {
+     "at": [
+      124.01514,
+      10.315467
+     ]
+    },
+    "mactan-centre": {
+     "at": [
+      124.01514,
+      10.31115
+     ],
+     "state": "ready"
+    },
+    "mactan-left": {
+     "at": [
+      124.01386,
+      10.31115
+     ],
+     "state": "ready"
+    },
+    "mactan-right": {
+     "at": [
+      124.01642,
+      10.31115
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "boats",
+     "type": "retreat",
+     "path": [
+      [
+       124.01514,
+       10.315646
+      ],
+      [
+       124.01514,
+       10.316816
+      ]
+     ]
+    },
+    {
+     "unit": "spanish",
+     "type": "retreat",
+     "path": [
+      [
+       124.01514,
+       10.312049
+      ],
+      [
+       124.01514,
+       10.315467
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "center": [
+     124.01514,
+     10.312319
+    ],
+    "zoom": 15.2
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Betrayal at Cebu",
+   "time": "Following days",
+   "narrative": "Humabon offers goods for the return of the dead, but Lapulapu refuses. Survivors who come ashore at Cebu are poisoned at a feast Humabon gives, and the ships hurry out. Juan Sebastian Elcano takes command, and the expedition sails on to complete the first voyage around the world in 1522. The Spanish would not return to the islands in force until Legazpi in 1565.",
+   "positions": {
+    "boats": {
+     "at": [
+      123.899078,
+      10.297087
+     ],
+     "frame": false
+    },
+    "humabon": {
+     "at": [
+      123.907304,
+      10.294389
+     ]
+    },
+    "fleet": {
+     "at": [
+      123.924671,
+      10.28
+     ],
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "boats",
+     "type": "sail",
+     "path": [
+      [
+       124.01514,
+       10.316816
+      ],
+      [
+       123.899078,
+       10.297087
+      ]
+     ]
+    },
+    {
+     "unit": "humabon",
+     "type": "sail",
+     "path": [
+      [
+       124.019253,
+       10.316816
+      ],
+      [
+       123.907304,
+       10.294389
+      ]
+     ]
+    },
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       123.899078,
+       10.297087
+      ],
+      [
+       123.924671,
+       10.28
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10685 @@
+{
+ "schema": 3,
+ "slug": "world-war-i",
+ "chronicle": {
+  "slug": "world-war-i-campaigns-c-1914-1918-ce"
+ },
+ "kind": "war",
+ "entity": {
+  "name": "World War I",
+  "wikidata": "Q361"
+ },
+ "title": "The First World War, 1914–1918",
+ "date_label": "1914–1918",
+ "year": 1914,
+ "period": {
+  "start": {
+   "year": 1914,
+   "month": 6
+  },
+  "end": {
+   "year": 1918,
+   "month": 11
+  }
+ },
+ "camera": {
+  "center": [
+   15.0,
+   47.0
+  ],
+  "zoom": 3.8
+ },
+ "intro": "The First World War began in the summer of 1914, when Austria-Hungary's war on Serbia drew in Russia, Germany, France and Britain, and ended on 11 November 1918 with the armistice with Germany. It was fought across Europe and the Middle East. In the west a German sweep through Belgium was stopped at the Marne, and the armies dug in along a front from the Channel to Switzerland that moved little until 1918. In the east the Germans won great victories and Russia collapsed in revolution; at Gallipoli, in Mesopotamia and in Palestine the Ottoman Empire was fought; Italy joined the Allies in 1915, Romania in 1916 and the United States in 1917. This map follows the war in eighteen steps, from front to front. The routes, army positions and shaded areas are reconstructions.",
+ "outcome": "The Allies won. Germany asked for an armistice on 11 November 1918, after Bulgaria, the Ottoman Empire and Austria-Hungary had already given up, and the Habsburg monarchy disintegrated.",
+ "uncertainty": "Every route, army position and shaded area is a reconstruction drawn through towns the sources name: the German advance through Belgium, the retreat to the Aisne, the Race to the Sea, the Russian and German movements in East Prussia, Galicia and at Gorlice, the Tigris, Sinai and Palestine marches, the Arab army's path to Damascus, and the American crossing, whose port is not given in the sources used. The front lines are bands through named places, not surveyed trenches, and the regions of ground held or lost are schematic. The sources differ on dates: the Marne is 5–12 September in its article and 8–12 in Wikidata; Tannenberg is 26–30 August in the article and 23–30 in Wikidata; the Brusilov offensive began on 4 June by the article and 22 May by Wikidata. The Anzac landing point is conjectural.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Allied route, army or ground (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Central Powers route, army or ground (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "World War I — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/World_War_I",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Tannenberg — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tannenberg",
+   "kind": "web"
+  },
+  {
+   "title": "First Battle of the Marne — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne",
+   "kind": "web"
+  },
+  {
+   "title": "Gallipoli campaign — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gallipoli_campaign",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Jutland — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Jutland",
+   "kind": "web"
+  },
+  {
+   "title": "Brusilov offensive — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Brusilov_offensive",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Caporetto — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Caporetto",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Kut — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Kut",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Megiddo (1918) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Vittorio Veneto — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Vittorio_Veneto",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "allies",
+   "name": "The Allies",
+   "color": "#1d4ed8",
+   "commanders": [
+    {
+     "name": "Joseph Joffre",
+     "role": "French commander-in-chief, 1914"
+    },
+    {
+     "name": "John Jellicoe",
+     "role": "Grand Fleet at Jutland"
+    },
+    {
+     "name": "Aleksei Brusilov",
+     "role": "Russian Southwestern Front"
+    },
+    {
+     "name": "Luigi Cadorna",
+     "role": "Italian commander"
+    },
+    {
+     "name": "Edmund Allenby",
+     "role": "Palestine, 1917–18"
+    },
+    {
+     "name": "John J. Pershing",
+     "role": "American Expeditionary Forces"
+    }
+   ]
+  },
+  {
+   "id": "central",
+   "name": "The Central Powers",
+   "color": "#b91c1c",
+   "commanders": [
+    {
+     "name": "Helmuth von Moltke",
+     "role": "German chief of staff, 1914"
+    },
+    {
+     "name": "Paul von Hindenburg",
+     "role": "Eighth Army; later supreme command"
+    },
+    {
+     "name": "Erich Ludendorff",
+     "role": "Tannenberg; the 1918 offensives"
+    },
+    {
+     "name": "Reinhard Scheer",
+     "role": "High Seas Fleet at Jutland"
+    },
+    {
+     "name": "Enver Pasha",
+     "role": "Ottoman supreme commander"
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "de-right",
+   "side": "central",
+   "kind": "army",
+   "label": "German right wing"
+  },
+  {
+   "id": "de-north",
+   "side": "central",
+   "kind": "army",
+   "label": "German northern armies"
+  },
+  {
+   "id": "fr-lorraine",
+   "side": "allies",
+   "kind": "army",
+   "label": "French in Lorraine"
+  },
+  {
+   "id": "fr-west",
+   "side": "allies",
+   "kind": "army",
+   "label": "French armies"
+  },
+  {
+   "id": "bef",
+   "side": "allies",
+   "kind": "army",
+   "label": "British Expeditionary Force"
+  },
+  {
+   "id": "ru-1st",
+   "side": "allies",
+   "kind": "army",
+   "label": "Russian First Army"
+  },
+  {
+   "id": "ru-2nd",
+   "side": "allies",
+   "kind": "army",
+   "label": "Russian Second Army"
+  },
+  {
+   "id": "de-8th",
+   "side": "central",
+   "kind": "army",
+   "label": "German Eighth Army"
+  },
+  {
+   "id": "ru-galicia",
+   "side": "allies",
+   "kind": "army",
+   "label": "Russians in Galicia"
+  },
+  {
+   "id": "ah-galicia",
+   "side": "central",
+   "kind": "army",
+   "label": "Austro-Hungarians"
+  },
+  {
+   "id": "cp-gorlice",
+   "side": "central",
+   "kind": "army",
+   "label": "Central Powers at Gorlice"
+  },
+  {
+   "id": "tr-3rd",
+   "side": "central",
+   "kind": "army",
+   "label": "Ottoman Third Army"
+  },
+  {
+   "id": "ru-caucasus",
+   "side": "allies",
+   "kind": "army",
+   "label": "Russian Caucasus army"
+  },
+  {
+   "id": "ind-force",
+   "side": "allies",
+   "kind": "army",
+   "label": "British Indian force"
+  },
+  {
+   "id": "allied-fleet",
+   "side": "allies",
+   "kind": "fleet",
+   "label": "Allied fleet"
+  },
+  {
+   "id": "anzac",
+   "side": "allies",
+   "kind": "army",
+   "label": "Anzac landing"
+  },
+  {
+   "id": "helles",
+   "side": "allies",
+   "kind": "army",
+   "label": "British and French at Helles"
+  },
+  {
+   "id": "tr-gallipoli",
+   "side": "central",
+   "kind": "army",
+   "label": "Ottoman defenders"
+  },
+  {
+   "id": "it-army",
+   "side": "allies",
+   "kind": "army",
+   "label": "Italian army"
+  },
+  {
+   "id": "ah-italy",
+   "side": "central",
+   "kind": "army",
+   "label": "Austro-Hungarians on the Isonzo"
+  },
+  {
+   "id": "ah-asiago",
+   "side": "central",
+   "kind": "army",
+   "label": "Austrian attack at Asiago"
+  },
+  {
+   "id": "tr-iraq",
+   "side": "central",
+   "kind": "army",
+   "label": "Ottoman besiegers"
+  },
+  {
+   "id": "arab-army",
+   "side": "allies",
+   "kind": "army",
+   "label": "Arab forces of the Hejaz"
+  },
+  {
+   "id": "egy-force",
+   "side": "allies",
+   "kind": "army",
+   "label": "Egyptian Expeditionary Force"
+  },
+  {
+   "id": "tr-sinai",
+   "side": "central",
+   "kind": "army",
+   "label": "German-Ottoman force"
+  },
+  {
+   "id": "de-verdun",
+   "side": "central",
+   "kind": "army",
+   "label": "German attack at Verdun"
+  },
+  {
+   "id": "fr-verdun",
+   "side": "allies",
+   "kind": "army",
+   "label": "French at Verdun"
+  },
+  {
+   "id": "bef-somme",
+   "side": "allies",
+   "kind": "army",
+   "label": "British on the Somme"
+  },
+  {
+   "id": "grand-fleet",
+   "side": "allies",
+   "kind": "fleet",
+   "label": "British Grand Fleet"
+  },
+  {
+   "id": "hsf",
+   "side": "central",
+   "kind": "fleet",
+   "label": "German High Seas Fleet"
+  },
+  {
+   "id": "ru-sw-n",
+   "side": "allies",
+   "kind": "army",
+   "label": "Brusilov, Lutsk"
+  },
+  {
+   "id": "ru-sw-s",
+   "side": "allies",
+   "kind": "army",
+   "label": "Brusilov, Bukovina"
+  },
+  {
+   "id": "ro-army",
+   "side": "allies",
+   "kind": "army",
+   "label": "Romanian army"
+  },
+  {
+   "id": "de-9th",
+   "side": "central",
+   "kind": "army",
+   "label": "German Ninth Army"
+  },
+  {
+   "id": "aef-convoy",
+   "side": "allies",
+   "kind": "fleet",
+   "label": "American troop convoys"
+  },
+  {
+   "id": "mesopotamia-force",
+   "side": "allies",
+   "kind": "army",
+   "label": "Mesopotamian force"
+  },
+  {
+   "id": "tr-palestine",
+   "side": "central",
+   "kind": "army",
+   "label": "Ottoman armies in Palestine"
+  },
+  {
+   "id": "de-ah-caporetto",
+   "side": "central",
+   "kind": "army",
+   "label": "Austro-German army"
+  },
+  {
+   "id": "de-west",
+   "side": "central",
+   "kind": "army",
+   "label": "German offensive, March"
+  },
+  {
+   "id": "de-marne",
+   "side": "central",
+   "kind": "army",
+   "label": "German attack on the Marne"
+  },
+  {
+   "id": "de-georgette",
+   "side": "central",
+   "kind": "army",
+   "label": "German attack, Flanders"
+  },
+  {
+   "id": "allies-west",
+   "side": "allies",
+   "kind": "army",
+   "label": "British, French and Dominion armies"
+  },
+  {
+   "id": "aef-west",
+   "side": "allies",
+   "kind": "army",
+   "label": "American First Army"
+  },
+  {
+   "id": "salonica-army",
+   "side": "allies",
+   "kind": "army",
+   "label": "Allied army from Salonica"
+  },
+  {
+   "id": "it-final",
+   "side": "allies",
+   "kind": "army",
+   "label": "Italian offensive"
+  }
+ ],
+ "features": [
+  {
+   "id": "sarajevo",
+   "kind": "site",
+   "label": "Sarajevo, June 1914",
+   "at": [
+    18.42886,
+    43.85792
+   ],
+   "entity": {
+    "name": "Assassination of Archduke Franz Ferdinand",
+    "wikidata": "Q192050"
+   },
+   "active": false
+  },
+  {
+   "id": "belgrade",
+   "kind": "city",
+   "label": "Belgrade",
+   "at": [
+    20.44566,
+    44.81533
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "vienna",
+   "kind": "city",
+   "label": "Vienna",
+   "at": [
+    16.3725,
+    48.20835
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "berlin",
+   "kind": "city",
+   "label": "Berlin",
+   "at": [
+    13.39513,
+    52.51739
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.32004,
+    48.85889
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "london",
+   "kind": "city",
+   "label": "London",
+   "at": [
+    -0.12777,
+    51.50745
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "petrograd",
+   "kind": "city",
+   "label": "Petrograd",
+   "at": [
+    30.31623,
+    59.94
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "liege",
+   "kind": "city",
+   "label": "Liège",
+   "at": [
+    5.57361,
+    50.64509
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "brussels",
+   "kind": "city",
+   "label": "Brussels",
+   "at": [
+    4.35249,
+    50.84674
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "mons",
+   "kind": "city",
+   "label": "Mons",
+   "at": [
+    3.95196,
+    50.45496
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "nancy",
+   "kind": "city",
+   "label": "Nancy",
+   "at": [
+    6.18341,
+    48.69372
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "reims",
+   "kind": "city",
+   "label": "Reims",
+   "at": [
+    4.03193,
+    49.25779
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "ypres",
+   "kind": "city",
+   "label": "Ypres",
+   "at": [
+    2.8846,
+    50.85219
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "amiens",
+   "kind": "city",
+   "label": "Amiens",
+   "at": [
+    2.2957,
+    49.89417
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "cambrai",
+   "kind": "city",
+   "label": "Cambrai",
+   "at": [
+    3.23461,
+    50.17575
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "saint-quentin",
+   "kind": "city",
+   "label": "Saint-Quentin",
+   "at": [
+    3.28768,
+    49.84653
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "calais",
+   "kind": "city",
+   "label": "Calais",
+   "at": [
+    1.85384,
+    50.95248
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "warsaw",
+   "kind": "city",
+   "label": "Warsaw",
+   "at": [
+    21.00672,
+    52.23196
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "lviv",
+   "kind": "city",
+   "label": "Lemberg (Lviv)",
+   "at": [
+    24.03159,
+    49.84195
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "przemysl",
+   "kind": "city",
+   "label": "Przemyśl",
+   "at": [
+    22.77389,
+    49.78611
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "lutsk",
+   "kind": "city",
+   "label": "Lutsk",
+   "at": [
+    25.32008,
+    50.74507
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "chernivtsi",
+   "kind": "city",
+   "label": "Chernivtsi",
+   "at": [
+    25.93765,
+    48.28647
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "bucharest",
+   "kind": "city",
+   "label": "Bucharest",
+   "at": [
+    26.10268,
+    44.43614
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "brest-litovsk",
+   "kind": "city",
+   "label": "Brest-Litovsk, 3 March 1918",
+   "at": [
+    23.6569,
+    52.0847
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "erzurum",
+   "kind": "city",
+   "label": "Erzurum",
+   "at": [
+    41.27277,
+    39.90632
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "basra",
+   "kind": "city",
+   "label": "Basra",
+   "at": [
+    47.8091,
+    30.49524
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "suez",
+   "kind": "city",
+   "label": "Suez",
+   "at": [
+    32.53709,
+    29.9745
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "constantinople",
+   "kind": "city",
+   "label": "Constantinople",
+   "at": [
+    28.97587,
+    41.00638
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "canakkale",
+   "kind": "city",
+   "label": "Çanakkale",
+   "at": [
+    26.40289,
+    40.14627
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "kut",
+   "kind": "city",
+   "label": "Kut",
+   "at": [
+    45.82472,
+    32.50556
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "baghdad",
+   "kind": "city",
+   "label": "Baghdad",
+   "at": [
+    44.38722,
+    33.30617
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "mecca",
+   "kind": "city",
+   "label": "Mecca",
+   "at": [
+    39.82687,
+    21.42085
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "gaza",
+   "kind": "city",
+   "label": "Gaza",
+   "at": [
+    34.45814,
+    31.51287
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "beersheba",
+   "kind": "city",
+   "label": "Beersheba",
+   "at": [
+    34.79971,
+    31.24977
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "jerusalem",
+   "kind": "city",
+   "label": "Jerusalem",
+   "at": [
+    35.22579,
+    31.77885
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "damascus",
+   "kind": "city",
+   "label": "Damascus",
+   "at": [
+    36.30958,
+    33.51307
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "udine",
+   "kind": "city",
+   "label": "Udine",
+   "at": [
+    13.23584,
+    46.06346
+   ],
+   "side": "allies",
+   "active": false
+  },
+  {
+   "id": "gorizia",
+   "kind": "city",
+   "label": "Gorizia",
+   "at": [
+    13.62523,
+    45.94413
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "trento",
+   "kind": "city",
+   "label": "Trento",
+   "at": [
+    11.12974,
+    46.10295
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "trieste",
+   "kind": "city",
+   "label": "Trieste",
+   "at": [
+    13.77728,
+    45.64965
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "skopje",
+   "kind": "city",
+   "label": "Skopje",
+   "at": [
+    21.4317,
+    41.99609
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "kiel",
+   "kind": "city",
+   "label": "Kiel",
+   "at": [
+    10.13556,
+    54.32271
+   ],
+   "side": "central",
+   "active": false
+  },
+  {
+   "id": "tannenberg",
+   "kind": "site",
+   "label": "Tannenberg, August 1914",
+   "at": [
+    20.5,
+    53.75
+   ],
+   "entity": {
+    "name": "Battle of Tannenberg",
+    "wikidata": "Q153858"
+   },
+   "active": false
+  },
+  {
+   "id": "marne",
+   "kind": "site",
+   "label": "Marne, September 1914",
+   "at": [
+    3.38333,
+    49.01667
+   ],
+   "entity": {
+    "name": "First Battle of the Marne",
+    "wikidata": "Q190712"
+   },
+   "active": false
+  },
+  {
+   "id": "sarikamish",
+   "kind": "site",
+   "label": "Sarikamish",
+   "at": [
+    42.573,
+    40.3381
+   ],
+   "entity": {
+    "name": "Battle of Sarikamish",
+    "wikidata": "Q250652"
+   },
+   "active": false
+  },
+  {
+   "id": "gallipoli-site",
+   "kind": "site",
+   "label": "Gallipoli peninsula",
+   "at": [
+    26.2775,
+    40.2375
+   ],
+   "entity": {
+    "name": "Gallipoli campaign",
+    "wikidata": "Q164983"
+   },
+   "active": false
+  },
+  {
+   "id": "romani",
+   "kind": "site",
+   "label": "Romani, August 1916",
+   "at": [
+    32.648,
+    30.992
+   ],
+   "entity": {
+    "name": "Battle of Romani",
+    "wikidata": "Q2722527"
+   },
+   "active": false
+  },
+  {
+   "id": "verdun",
+   "kind": "site",
+   "label": "Verdun, 1916",
+   "at": [
+    5.42194,
+    49.20806
+   ],
+   "entity": {
+    "name": "Battle of Verdun",
+    "wikidata": "Q130847"
+   },
+   "active": false
+  },
+  {
+   "id": "somme",
+   "kind": "site",
+   "label": "The Somme, 1916",
+   "at": [
+    2.6975,
+    50.01556
+   ],
+   "entity": {
+    "name": "Battle of the Somme",
+    "wikidata": "Q132568"
+   },
+   "active": false
+  },
+  {
+   "id": "jutland-site",
+   "kind": "site",
+   "label": "Jutland, 31 May 1916",
+   "at": [
+    5.9,
+    56.7
+   ],
+   "entity": {
+    "name": "Battle of Jutland",
+    "wikidata": "Q156554"
+   },
+   "active": false
+  },
+  {
+   "id": "caporetto-site",
+   "kind": "site",
+   "label": "Caporetto (Kobarid), October 1917",
+   "at": [
+    13.6425,
+    46.21444
+   ],
+   "entity": {
+    "name": "Battle of Caporetto",
+    "wikidata": "Q242644"
+   },
+   "active": false
+  },
+  {
+   "id": "michael-site",
+   "kind": "site",
+   "label": "Operation Michael, March 1918",
+   "at": [
+    3.28333,
+    49.85
+   ],
+   "entity": {
+    "name": "Operation Michael",
+    "wikidata": "Q152008"
+   },
+   "active": false
+  },
+  {
+   "id": "marne-1918-site",
+   "kind": "site",
+   "label": "Second Marne, July 1918",
+   "at": [
+    3.66667,
+    49.08333
+   ],
+   "entity": {
+    "name": "Second Battle of the Marne",
+    "wikidata": "Q876417"
+   },
+   "active": false
+  },
+  {
+   "id": "meuse-argonne-site",
+   "kind": "site",
+   "label": "Meuse-Argonne, September 1918",
+   "at": [
+    5.14194,
+    49.2725
+   ],
+   "entity": {
+    "name": "Meuse-Argonne offensive",
+    "wikidata": "Q1926157"
+   },
+   "active": false
+  },
+  {
+   "id": "megiddo-site",
+   "kind": "site",
+   "label": "Megiddo, September 1918",
+   "at": [
+    34.883,
+    32.4
+   ],
+   "entity": {
+    "name": "Battle of Megiddo",
+    "wikidata": "Q199371"
+   },
+   "active": false
+  },
+  {
+   "id": "vittorio-site",
+   "kind": "site",
+   "label": "Vittorio Veneto, October 1918",
+   "at": [
+    12.34694,
+    45.95583
+   ],
+   "entity": {
+    "name": "Battle of Vittorio Veneto",
+    "wikidata": "Q662961"
+   },
+   "active": false
+  },
+  {
+   "id": "dobro-site",
+   "kind": "site",
+   "label": "Dobro Pole, 15 September 1918",
+   "at": [
+    21.885,
+    41.035
+   ],
+   "entity": {
+    "name": "Battle of Dobro Pole",
+    "wikidata": "Q506916"
+   },
+   "active": false
+  },
+  {
+   "id": "compiegne-site",
+   "kind": "site",
+   "label": "Armistice, 11 November 1918",
+   "at": [
+    2.90611,
+    49.4275
+   ],
+   "entity": {
+    "name": "Armistice of 11 November 1918",
+    "wikidata": "Q253224"
+   },
+   "active": false
+  },
+  {
+   "id": "german-held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Ground held by Germany in the west",
+   "side": "central",
+   "area": [
+    [
+     5.7851,
+     50.6305
+    ],
+    [
+     5.5804,
+     49.5329
+    ],
+    [
+     5.5235,
+     49.4915
+    ],
+    [
+     5.4457,
+     49.4684
+    ],
+    [
+     5.3603,
+     49.4676
+    ],
+    [
+     3.1744,
+     49.7332
+    ],
+    [
+     3.0819,
+     49.8225
+    ],
+    [
+     2.8544,
+     50.6121
+    ],
+    [
+     2.8865,
+     50.7114
+    ],
+    [
+     3.5688,
+     51.1458
+    ],
+    [
+     3.7101,
+     51.1848
+    ],
+    [
+     5.6825,
+     50.761
+    ],
+    [
+     5.7641,
+     50.7053
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "front-1914",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Western Front line, 1914–17",
+   "side": "central",
+   "area": [
+    [
+     [
+      3.9896,
+      49.2465
+     ],
+     [
+      3.2744,
+      49.3987
+     ],
+     [
+      3.2711,
+      49.4002
+     ],
+     [
+      3.268,
+      49.4002
+     ],
+     [
+      2.9627,
+      49.5331
+     ],
+     [
+      2.96,
+      49.5333
+     ],
+     [
+      2.951,
+      49.5382
+     ],
+     [
+      2.9413,
+      49.5424
+     ],
+     [
+      2.9397,
+      49.5443
+     ],
+     [
+      2.7151,
+      49.6661
+     ],
+     [
+      2.7109,
+      49.6728
+     ],
+     [
+      2.7055,
+      49.6758
+     ],
+     [
+      2.6978,
+      49.6938
+     ],
+     [
+      2.6969,
+      49.6952
+     ],
+     [
+      2.697,
+      49.6956
+     ],
+     [
+      2.5672,
+      49.9978
+     ],
+     [
+      2.5704,
+      50.007
+     ],
+     [
+      2.5687,
+      50.0128
+     ],
+     [
+      2.5764,
+      50.0244
+     ],
+     [
+      2.5778,
+      50.0284
+     ],
+     [
+      2.58,
+      50.0297
+     ],
+     [
+      2.7686,
+      50.313
+     ],
+     [
+      2.8157,
+      50.6465
+     ],
+     [
+      2.815,
+      50.6478
+     ],
+     [
+      2.8172,
+      50.6565
+     ],
+     [
+      2.8184,
+      50.6653
+     ],
+     [
+      2.8196,
+      50.6665
+     ],
+     [
+      2.8633,
+      50.8426
+     ],
+     [
+      2.6679,
+      51.1174
+     ],
+     [
+      2.6713,
+      51.1486
+     ],
+     [
+      2.7018,
+      51.1734
+     ],
+     [
+      2.766,
+      51.1826
+     ],
+     [
+      2.8218,
+      51.1607
+     ],
+     [
+      3.0281,
+      50.8719
+     ],
+     [
+      3.0307,
+      50.8585
+     ],
+     [
+      3.0354,
+      50.8521
+     ],
+     [
+      3.0335,
+      50.8443
+     ],
+     [
+      3.0342,
+      50.8408
+     ],
+     [
+      3.0321,
+      50.8387
+     ],
+     [
+      2.984,
+      50.6416
+     ],
+     [
+      2.9824,
+      50.64
+     ],
+     [
+      2.9341,
+      50.2951
+     ],
+     [
+      2.9316,
+      50.2921
+     ],
+     [
+      2.9326,
+      50.2888
+     ],
+     [
+      2.7386,
+      49.9965
+     ],
+     [
+      2.8541,
+      49.729
+     ],
+     [
+      3.0536,
+      49.6218
+     ],
+     [
+      3.0549,
+      49.6205
+     ],
+     [
+      3.3418,
+      49.4968
+     ],
+     [
+      4.0131,
+      49.354
+     ],
+     [
+      5.0005,
+      49.354
+     ],
+     [
+      5.0089,
+      49.3517
+     ],
+     [
+      5.0176,
+      49.3527
+     ],
+     [
+      5.3833,
+      49.2494
+     ],
+     [
+      5.3996,
+      49.2382
+     ],
+     [
+      5.4188,
+      49.2298
+     ],
+     [
+      5.424,
+      49.2216
+     ],
+     [
+      5.427,
+      49.2195
+     ],
+     [
+      5.4269,
+      49.2169
+     ],
+     [
+      5.6003,
+      48.9413
+     ],
+     [
+      6.0331,
+      49.0028
+     ],
+     [
+      6.0352,
+      49.0025
+     ],
+     [
+      6.0371,
+      49.0033
+     ],
+     [
+      6.0662,
+      48.9987
+     ],
+     [
+      6.095,
+      48.9952
+     ],
+     [
+      6.0966,
+      48.994
+     ],
+     [
+      6.0983,
+      48.9937
+     ],
+     [
+      6.4596,
+      48.737
+     ],
+     [
+      7.0578,
+      48.3379
+     ],
+     [
+      7.0654,
+      48.3254
+     ],
+     [
+      7.0779,
+      48.315
+     ],
+     [
+      7.3716,
+      47.6274
+     ],
+     [
+      7.5477,
+      47.5433
+     ],
+     [
+      7.579,
+      47.5079
+     ],
+     [
+      7.5721,
+      47.4769
+     ],
+     [
+      7.541,
+      47.4537
+     ],
+     [
+      7.4806,
+      47.4477
+     ],
+     [
+      7.2638,
+      47.5526
+     ],
+     [
+      7.2611,
+      47.5528
+     ],
+     [
+      7.2582,
+      47.5553
+     ],
+     [
+      7.2408,
+      47.5637
+     ],
+     [
+      7.2295,
+      47.5797
+     ],
+     [
+      7.2231,
+      47.5852
+     ],
+     [
+      6.9278,
+      48.2718
+     ],
+     [
+      6.3423,
+      48.6618
+     ],
+     [
+      6.3407,
+      48.6644
+     ],
+     [
+      6.0217,
+      48.8919
+     ],
+     [
+      5.5514,
+      48.826
+     ],
+     [
+      5.5407,
+      48.828
+     ],
+     [
+      5.5336,
+      48.8271
+     ],
+     [
+      5.5249,
+      48.831
+     ],
+     [
+      5.5056,
+      48.8346
+     ],
+     [
+      5.4907,
+      48.8462
+     ],
+     [
+      5.4816,
+      48.8502
+     ],
+     [
+      5.4779,
+      48.8561
+     ],
+     [
+      5.4748,
+      48.8585
+     ],
+     [
+      5.4747,
+      48.8612
+     ],
+     [
+      5.2875,
+      49.16
+     ],
+     [
+      4.9868,
+      49.246
+     ],
+     [
+      4.0005,
+      49.246
+     ],
+     [
+      3.995,
+      49.2475
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "front-1918",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Western Front line, July 1918",
+   "side": "central",
+   "area": [
+    [
+     [
+      3.426,
+      48.994
+     ],
+     [
+      3.3782,
+      48.9942
+     ],
+     [
+      3.374,
+      48.9965
+     ],
+     [
+      3.3688,
+      48.9966
+     ],
+     [
+      3.3506,
+      49.0093
+     ],
+     [
+      3.3298,
+      49.0207
+     ],
+     [
+      3.3293,
+      49.0242
+     ],
+     [
+      3.3257,
+      49.0267
+     ],
+     [
+      3.2247,
+      49.4155
+     ],
+     [
+      2.9673,
+      49.5013
+     ],
+     [
+      2.5284,
+      49.5993
+     ],
+     [
+      2.5276,
+      49.5998
+     ],
+     [
+      2.5269,
+      49.5999
+     ],
+     [
+      2.5246,
+      49.6019
+     ],
+     [
+      2.4954,
+      49.6222
+     ],
+     [
+      2.4936,
+      49.6294
+     ],
+     [
+      2.4893,
+      49.6332
+     ],
+     [
+      2.4881,
+      49.6512
+     ],
+     [
+      2.4876,
+      49.6531
+     ],
+     [
+      2.4879,
+      49.6535
+     ],
+     [
+      2.4671,
+      49.9582
+     ],
+     [
+      2.4675,
+      49.9587
+     ],
+     [
+      2.4673,
+      49.9591
+     ],
+     [
+      2.6196,
+      50.2136
+     ],
+     [
+      2.716,
+      50.6085
+     ],
+     [
+      2.7162,
+      50.6087
+     ],
+     [
+      2.7161,
+      50.6089
+     ],
+     [
+      2.8593,
+      50.8482
+     ],
+     [
+      2.6679,
+      51.1174
+     ],
+     [
+      2.6713,
+      51.1486
+     ],
+     [
+      2.7018,
+      51.1734
+     ],
+     [
+      2.766,
+      51.1826
+     ],
+     [
+      2.8218,
+      51.1607
+     ],
+     [
+      3.0281,
+      50.8719
+     ],
+     [
+      3.034,
+      50.8418
+     ],
+     [
+      3.0343,
+      50.841
+     ],
+     [
+      3.0342,
+      50.8408
+     ],
+     [
+      3.0342,
+      50.8408
+     ],
+     [
+      3.0342,
+      50.8408
+     ],
+     [
+      2.88,
+      50.5817
+     ],
+     [
+      2.7832,
+      50.1915
+     ],
+     [
+      2.7829,
+      50.1911
+     ],
+     [
+      2.783,
+      50.1907
+     ],
+     [
+      2.6332,
+      49.9388
+     ],
+     [
+      2.651,
+      49.6841
+     ],
+     [
+      3.0274,
+      49.601
+     ],
+     [
+      3.03,
+      49.5995
+     ],
+     [
+      3.3381,
+      49.498
+     ],
+     [
+      3.3571,
+      49.4833
+     ],
+     [
+      3.3777,
+      49.4691
+     ],
+     [
+      3.3782,
+      49.4671
+     ],
+     [
+      3.3791,
+      49.4664
+     ],
+     [
+      3.3789,
+      49.4646
+     ],
+     [
+      3.4688,
+      49.1136
+     ],
+     [
+      3.9272,
+      49.2019
+     ],
+     [
+      3.9302,
+      49.2019
+     ],
+     [
+      3.9318,
+      49.2026
+     ],
+     [
+      4.9829,
+      49.3528
+     ],
+     [
+      5.0003,
+      49.3507
+     ],
+     [
+      5.0176,
+      49.3527
+     ],
+     [
+      5.0434,
+      49.3454
+     ],
+     [
+      5.0452,
+      49.3452
+     ],
+     [
+      5.0456,
+      49.3448
+     ],
+     [
+      5.3833,
+      49.2494
+     ],
+     [
+      5.3996,
+      49.2382
+     ],
+     [
+      5.4188,
+      49.2298
+     ],
+     [
+      5.424,
+      49.2216
+     ],
+     [
+      5.427,
+      49.2195
+     ],
+     [
+      5.4269,
+      49.2169
+     ],
+     [
+      5.6003,
+      48.9413
+     ],
+     [
+      6.0331,
+      49.0028
+     ],
+     [
+      6.0352,
+      49.0025
+     ],
+     [
+      6.0371,
+      49.0033
+     ],
+     [
+      6.0662,
+      48.9987
+     ],
+     [
+      6.095,
+      48.9952
+     ],
+     [
+      6.0966,
+      48.994
+     ],
+     [
+      6.0983,
+      48.9937
+     ],
+     [
+      6.4596,
+      48.737
+     ],
+     [
+      7.0578,
+      48.3379
+     ],
+     [
+      7.0654,
+      48.3254
+     ],
+     [
+      7.0779,
+      48.315
+     ],
+     [
+      7.3716,
+      47.6274
+     ],
+     [
+      7.5477,
+      47.5433
+     ],
+     [
+      7.579,
+      47.5079
+     ],
+     [
+      7.5721,
+      47.4769
+     ],
+     [
+      7.541,
+      47.4537
+     ],
+     [
+      7.4806,
+      47.4477
+     ],
+     [
+      7.2638,
+      47.5526
+     ],
+     [
+      7.2611,
+      47.5528
+     ],
+     [
+      7.2582,
+      47.5553
+     ],
+     [
+      7.2408,
+      47.5637
+     ],
+     [
+      7.2295,
+      47.5797
+     ],
+     [
+      7.2231,
+      47.5852
+     ],
+     [
+      6.9278,
+      48.2718
+     ],
+     [
+      6.3423,
+      48.6618
+     ],
+     [
+      6.3407,
+      48.6644
+     ],
+     [
+      6.0217,
+      48.8919
+     ],
+     [
+      5.5514,
+      48.826
+     ],
+     [
+      5.5407,
+      48.828
+     ],
+     [
+      5.5336,
+      48.8271
+     ],
+     [
+      5.5249,
+      48.831
+     ],
+     [
+      5.5056,
+      48.8346
+     ],
+     [
+      5.4907,
+      48.8462
+     ],
+     [
+      5.4816,
+      48.8502
+     ],
+     [
+      5.4779,
+      48.8561
+     ],
+     [
+      5.4748,
+      48.8585
+     ],
+     [
+      5.4747,
+      48.8612
+     ],
+     [
+      5.2875,
+      49.16
+     ],
+     [
+      4.9941,
+      49.2439
+     ],
+     [
+      3.9682,
+      49.0974
+     ],
+     [
+      3.9655,
+      49.0977
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "front-hindenburg",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Hindenburg Line, autumn 1918",
+   "side": "central",
+   "area": [
+    [
+     [
+      4.1003,
+      49.346
+     ],
+     [
+      3.697,
+      49.3965
+     ],
+     [
+      3.6953,
+      49.3961
+     ],
+     [
+      3.6807,
+      49.3985
+     ],
+     [
+      3.669,
+      49.4
+     ],
+     [
+      3.6676,
+      49.4007
+     ],
+     [
+      3.3783,
+      49.4489
+     ],
+     [
+      3.3726,
+      49.4491
+     ],
+     [
+      3.3707,
+      49.4502
+     ],
+     [
+      3.3642,
+      49.4513
+     ],
+     [
+      3.3286,
+      49.4724
+     ],
+     [
+      3.3276,
+      49.4751
+     ],
+     [
+      3.3252,
+      49.4765
+     ],
+     [
+      3.221,
+      49.736
+     ],
+     [
+      3.1256,
+      49.926
+     ],
+     [
+      3.1244,
+      49.9267
+     ],
+     [
+      3.1211,
+      49.935
+     ],
+     [
+      3.1167,
+      49.9437
+     ],
+     [
+      3.1171,
+      49.945
+     ],
+     [
+      3.0233,
+      50.1782
+     ],
+     [
+      3.0226,
+      50.1787
+     ],
+     [
+      3.0198,
+      50.187
+     ],
+     [
+      3.0158,
+      50.197
+     ],
+     [
+      3.0162,
+      50.1979
+     ],
+     [
+      2.9206,
+      50.4831
+     ],
+     [
+      2.9186,
+      50.4847
+     ],
+     [
+      2.9175,
+      50.4924
+     ],
+     [
+      2.9152,
+      50.4992
+     ],
+     [
+      2.9162,
+      50.5014
+     ],
+     [
+      2.8678,
+      50.8362
+     ],
+     [
+      2.6679,
+      51.1174
+     ],
+     [
+      2.6713,
+      51.1486
+     ],
+     [
+      2.7018,
+      51.1734
+     ],
+     [
+      2.766,
+      51.1826
+     ],
+     [
+      2.8218,
+      51.1607
+     ],
+     [
+      3.0281,
+      50.8719
+     ],
+     [
+      3.0289,
+      50.8676
+     ],
+     [
+      3.032,
+      50.8652
+     ],
+     [
+      3.0845,
+      50.5048
+     ],
+     [
+      3.084,
+      50.5032
+     ],
+     [
+      3.1825,
+      50.2112
+     ],
+     [
+      3.1821,
+      50.2083
+     ],
+     [
+      3.2813,
+      49.9634
+     ],
+     [
+      3.2811,
+      49.9608
+     ],
+     [
+      3.3795,
+      49.7665
+     ],
+     [
+      3.3796,
+      49.7626
+     ],
+     [
+      3.4684,
+      49.5434
+     ],
+     [
+      3.7208,
+      49.5022
+     ],
+     [
+      3.7231,
+      49.5011
+     ],
+     [
+      4.1077,
+      49.454
+     ],
+     [
+      5.1006,
+      49.454
+     ],
+     [
+      5.127,
+      49.4467
+     ],
+     [
+      5.1528,
+      49.4416
+     ],
+     [
+      5.1566,
+      49.4386
+     ],
+     [
+      5.1591,
+      49.4379
+     ],
+     [
+      5.1607,
+      49.4353
+     ],
+     [
+      5.4141,
+      49.234
+     ],
+     [
+      5.4159,
+      49.2311
+     ],
+     [
+      5.4188,
+      49.2298
+     ],
+     [
+      5.6003,
+      48.9413
+     ],
+     [
+      6.0331,
+      49.0028
+     ],
+     [
+      6.0352,
+      49.0025
+     ],
+     [
+      6.0371,
+      49.0033
+     ],
+     [
+      6.0662,
+      48.9987
+     ],
+     [
+      6.095,
+      48.9952
+     ],
+     [
+      6.0966,
+      48.994
+     ],
+     [
+      6.0983,
+      48.9937
+     ],
+     [
+      6.4596,
+      48.737
+     ],
+     [
+      7.0578,
+      48.3379
+     ],
+     [
+      7.0654,
+      48.3254
+     ],
+     [
+      7.0779,
+      48.315
+     ],
+     [
+      7.3716,
+      47.6274
+     ],
+     [
+      7.5477,
+      47.5433
+     ],
+     [
+      7.579,
+      47.5079
+     ],
+     [
+      7.5721,
+      47.4769
+     ],
+     [
+      7.541,
+      47.4537
+     ],
+     [
+      7.4806,
+      47.4477
+     ],
+     [
+      7.2638,
+      47.5526
+     ],
+     [
+      7.2611,
+      47.5528
+     ],
+     [
+      7.2582,
+      47.5553
+     ],
+     [
+      7.2408,
+      47.5637
+     ],
+     [
+      7.2295,
+      47.5797
+     ],
+     [
+      7.2231,
+      47.5852
+     ],
+     [
+      6.9278,
+      48.2718
+     ],
+     [
+      6.3423,
+      48.6618
+     ],
+     [
+      6.3407,
+      48.6644
+     ],
+     [
+      6.0217,
+      48.8919
+     ],
+     [
+      5.5514,
+      48.826
+     ],
+     [
+      5.5407,
+      48.828
+     ],
+     [
+      5.5336,
+      48.8271
+     ],
+     [
+      5.5249,
+      48.831
+     ],
+     [
+      5.5056,
+      48.8346
+     ],
+     [
+      5.4907,
+      48.8462
+     ],
+     [
+      5.4816,
+      48.8502
+     ],
+     [
+      5.4779,
+      48.8561
+     ],
+     [
+      5.4748,
+      48.8585
+     ],
+     [
+      5.4747,
+      48.8612
+     ],
+     [
+      5.2798,
+      49.1724
+     ],
+     [
+      5.0626,
+      49.346
+     ],
+     [
+      4.1005,
+      49.346
+     ],
+     [
+      4.1004,
+      49.346
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "gains-1918",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Ground won by the German offensives",
+   "side": "central",
+   "area": [
+    [
+     [
+      3.3387,
+      48.9463
+     ],
+     [
+      3.2481,
+      49.0087
+     ],
+     [
+      3.162,
+      49.3894
+     ],
+     [
+      3.2174,
+      49.4644
+     ],
+     [
+      3.2737,
+      49.4858
+     ],
+     [
+      3.3708,
+      49.488
+     ],
+     [
+      4.0765,
+      49.3617
+     ],
+     [
+      4.1599,
+      49.3262
+     ],
+     [
+      4.1959,
+      49.244
+     ],
+     [
+      4.129,
+      49.1705
+     ],
+     [
+      3.7341,
+      48.9849
+     ],
+     [
+      3.4379,
+      48.9403
+     ]
+    ],
+    [
+     [
+      3.0592,
+      49.4797
+     ],
+     [
+      2.9616,
+      49.4756
+     ],
+     [
+      2.5326,
+      49.5409
+     ],
+     [
+      2.4327,
+      49.5851
+     ],
+     [
+      2.4052,
+      49.6615
+     ],
+     [
+      2.4848,
+      50.0174
+     ],
+     [
+      2.5515,
+      50.0888
+     ],
+     [
+      2.6115,
+      50.1067
+     ],
+     [
+      2.7098,
+      50.1029
+     ],
+     [
+      3.3477,
+      49.9473
+     ],
+     [
+      3.4261,
+      49.9073
+     ],
+     [
+      3.455,
+      49.8457
+     ],
+     [
+      3.441,
+      49.8034
+     ],
+     [
+      3.1364,
+      49.5188
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "recovered-1918",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Ground retaken from 8 August",
+   "side": "allies",
+   "area": [
+    [
+     2.637,
+     49.5472
+    ],
+    [
+     2.5417,
+     49.5397
+    ],
+    [
+     2.4559,
+     49.5675
+    ],
+    [
+     2.1597,
+     49.8312
+    ],
+    [
+     2.1291,
+     49.9058
+    ],
+    [
+     2.163,
+     49.9601
+    ],
+    [
+     2.6441,
+     50.3575
+    ],
+    [
+     2.7179,
+     50.3921
+    ],
+    [
+     2.8091,
+     50.397
+    ],
+    [
+     3.297,
+     50.276
+    ],
+    [
+     3.3691,
+     50.2408
+    ],
+    [
+     3.4023,
+     50.1868
+    ],
+    [
+     3.454,
+     49.8347
+    ],
+    [
+     3.4317,
+     49.7917
+    ],
+    [
+     3.3532,
+     49.7473
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "east-1915",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Poland and Galicia, overrun in 1915",
+   "side": "central",
+   "area": [
+    [
+     22.8006,
+     49.5619
+    ],
+    [
+     22.5821,
+     49.5986
+    ],
+    [
+     21.1116,
+     50.2101
+    ],
+    [
+     20.9847,
+     50.2997
+    ],
+    [
+     20.6418,
+     52.2086
+    ],
+    [
+     20.7158,
+     52.3694
+    ],
+    [
+     20.8838,
+     52.4439
+    ],
+    [
+     21.0913,
+     52.4508
+    ],
+    [
+     21.2716,
+     52.3879
+    ],
+    [
+     22.8189,
+     51.3707
+    ],
+    [
+     24.3535,
+     49.9286
+    ],
+    [
+     24.3746,
+     49.8024
+    ],
+    [
+     24.3269,
+     49.7229
+    ],
+    [
+     24.1179,
+     49.6242
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "brusilov-gains",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Ground won by Brusilov",
+   "side": "allies",
+   "area": [
+    [
+     25.6708,
+     50.7816
+    ],
+    [
+     26.2665,
+     48.2354
+    ],
+    [
+     26.1713,
+     48.1243
+    ],
+    [
+     26.0631,
+     48.0778
+    ],
+    [
+     25.8725,
+     48.0659
+    ],
+    [
+     24.8558,
+     48.3364
+    ],
+    [
+     24.7075,
+     48.4751
+    ],
+    [
+     24.6555,
+     49.2922
+    ],
+    [
+     24.7957,
+     50.1095
+    ],
+    [
+     24.9883,
+     50.8259
+    ],
+    [
+     25.1188,
+     50.9305
+    ],
+    [
+     25.2496,
+     50.9655
+    ],
+    [
+     25.5224,
+     50.9301
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "romania-1916",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Romania overrun, 1916",
+   "side": "central",
+   "area": [
+    [
+     28.7699,
+     43.9209
+    ],
+    [
+     25.8851,
+     43.6327
+    ],
+    [
+     25.7018,
+     43.705
+    ],
+    [
+     24.6882,
+     44.7455
+    ],
+    [
+     24.6195,
+     44.8889
+    ],
+    [
+     24.6404,
+     44.9895
+    ],
+    [
+     24.8263,
+     45.1402
+    ],
+    [
+     25.8978,
+     45.36
+    ],
+    [
+     26.0994,
+     45.3606
+    ],
+    [
+     28.8223,
+     44.4169
+    ],
+    [
+     29.0087,
+     44.2603
+    ],
+    [
+     28.9863,
+     44.0553
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ceded-1918",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Lands given up at Brest-Litovsk (schematic)",
+   "side": "central",
+   "area": [
+    [
+     30.7331,
+     50.4288
+    ],
+    [
+     30.644,
+     50.3389
+    ],
+    [
+     30.5232,
+     50.3152
+    ],
+    [
+     30.4399,
+     50.3264
+    ],
+    [
+     23.5891,
+     51.9564
+    ],
+    [
+     23.4656,
+     52.0188
+    ],
+    [
+     23.4377,
+     52.0913
+    ],
+    [
+     23.8582,
+     56.9567
+    ],
+    [
+     24.491,
+     59.4558
+    ],
+    [
+     24.5534,
+     59.5256
+    ],
+    [
+     24.6333,
+     59.5573
+    ],
+    [
+     24.7821,
+     59.5711
+    ],
+    [
+     24.9215,
+     59.5414
+    ],
+    [
+     30.1712,
+     57.0976
+    ],
+    [
+     30.2324,
+     57.0468
+    ],
+    [
+     31.2191,
+     52.3154
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "isonzo-front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Isonzo front",
+   "side": "allies",
+   "area": [
+    [
+     [
+      13.5785,
+      45.6797
+     ],
+     [
+      13.5293,
+      45.6774
+     ],
+     [
+      13.4989,
+      45.6926
+     ],
+     [
+      13.4356,
+      45.847
+     ],
+     [
+      13.4367,
+      45.8532
+     ],
+     [
+      13.4359,
+      45.8552
+     ],
+     [
+      13.4379,
+      45.8595
+     ],
+     [
+      13.4388,
+      45.8644
+     ],
+     [
+      13.4413,
+      45.8669
+     ],
+     [
+      13.5068,
+      46.0076
+     ],
+     [
+      13.5165,
+      46.2576
+     ],
+     [
+      13.5162,
+      46.2587
+     ],
+     [
+      13.5166,
+      46.2593
+     ],
+     [
+      13.5166,
+      46.26
+     ],
+     [
+      13.518,
+      46.2617
+     ],
+     [
+      13.6457,
+      46.475
+     ],
+     [
+      13.675,
+      46.4916
+     ],
+     [
+      13.7128,
+      46.4941
+     ],
+     [
+      13.7543,
+      46.4749
+     ],
+     [
+      13.764,
+      46.4412
+     ],
+     [
+      13.6434,
+      46.2384
+     ],
+     [
+      13.6347,
+      45.9987
+     ],
+     [
+      13.6335,
+      45.9968
+     ],
+     [
+      13.6343,
+      45.9947
+     ],
+     [
+      13.5651,
+      45.8442
+     ],
+     [
+      13.6122,
+      45.7316
+     ],
+     [
+      13.611,
+      45.7055
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "piave-front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Piave line, from November 1917",
+   "side": "allies",
+   "area": [
+    [
+     [
+      12.7521,
+      45.5437
+     ],
+     [
+      12.7102,
+      45.5256
+     ],
+     [
+      12.6624,
+      45.5335
+     ],
+     [
+      12.4603,
+      45.685
+     ],
+     [
+      12.2754,
+      45.759
+     ],
+     [
+      12.0205,
+      45.81
+     ],
+     [
+      12.0177,
+      45.8119
+     ],
+     [
+      11.8244,
+      45.8387
+     ],
+     [
+      11.8189,
+      45.8419
+     ],
+     [
+      11.8141,
+      45.8426
+     ],
+     [
+      11.8093,
+      45.8476
+     ],
+     [
+      11.7958,
+      45.8556
+     ],
+     [
+      11.7872,
+      45.8707
+     ],
+     [
+      11.7867,
+      45.8712
+     ],
+     [
+      11.7867,
+      45.8716
+     ],
+     [
+      11.7865,
+      45.8719
+     ],
+     [
+      11.7867,
+      45.8725
+     ],
+     [
+      11.7864,
+      46.1088
+     ],
+     [
+      11.8041,
+      46.1318
+     ],
+     [
+      11.8373,
+      46.1441
+     ],
+     [
+      11.8861,
+      46.1374
+     ],
+     [
+      11.9136,
+      46.1088
+     ],
+     [
+      11.9145,
+      45.914
+     ],
+     [
+      12.0637,
+      45.8939
+     ],
+     [
+      12.0663,
+      45.8926
+     ],
+     [
+      12.3179,
+      45.8432
+     ],
+     [
+      12.3194,
+      45.8425
+     ],
+     [
+      12.3205,
+      45.8426
+     ],
+     [
+      12.5321,
+      45.759
+     ],
+     [
+      12.5342,
+      45.7571
+     ],
+     [
+      12.5376,
+      45.7565
+     ],
+     [
+      12.7471,
+      45.6006
+     ],
+     [
+      12.7642,
+      45.5683
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "italy-lost",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Ground lost at Caporetto",
+   "side": "central",
+   "area": [
+    [
+     12.4867,
+     45.6452
+    ],
+    [
+     12.3947,
+     45.6492
+    ],
+    [
+     12.3424,
+     45.6725
+    ],
+    [
+     12.3074,
+     45.7083
+    ],
+    [
+     12.2987,
+     45.7725
+    ],
+    [
+     12.5767,
+     46.0475
+    ],
+    [
+     13.6178,
+     46.321
+    ],
+    [
+     13.708,
+     46.3124
+    ],
+    [
+     13.7758,
+     46.2705
+    ],
+    [
+     13.7983,
+     46.2095
+    ],
+    [
+     13.7803,
+     45.9393
+    ],
+    [
+     13.7671,
+     45.9004
+    ],
+    [
+     13.7124,
+     45.8549
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-schlieffen",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "German right wing, August 1914",
+   "side": "central",
+   "line": [
+    [
+     5.5736,
+     50.6451
+    ],
+    [
+     5.1677,
+     50.7137
+    ],
+    [
+     4.7607,
+     50.7809
+    ],
+    [
+     4.3525,
+     50.8467
+    ],
+    [
+     4.1514,
+     50.651
+    ],
+    [
+     3.952,
+     50.455
+    ],
+    [
+     3.7251,
+     50.2777
+    ],
+    [
+     3.5,
+     50.1
+    ],
+    [
+     3.2877,
+     49.8465
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-ru1",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Russian First Army",
+   "side": "allies",
+   "line": [
+    [
+     22.72,
+     54.62
+    ],
+    [
+     22.2015,
+     54.5922
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-ru2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Russian Second Army",
+   "side": "allies",
+   "line": [
+    [
+     21.5748,
+     53.078
+    ],
+    [
+     21.2878,
+     53.1393
+    ],
+    [
+     21.0,
+     53.2
+    ],
+    [
+     20.7143,
+     53.281
+    ],
+    [
+     20.4276,
+     53.3614
+    ],
+    [
+     20.6,
+     53.62
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-galicia",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Russian advance in Galicia",
+   "side": "allies",
+   "line": [
+    [
+     25.3201,
+     50.7451
+    ],
+    [
+     25.0086,
+     50.5229
+    ],
+    [
+     24.7,
+     50.3
+    ],
+    [
+     24.3642,
+     50.0715
+    ],
+    [
+     24.0316,
+     49.8419
+    ],
+    [
+     23.7157,
+     49.8214
+    ],
+    [
+     23.4,
+     49.8
+    ],
+    [
+     23.0869,
+     49.7935
+    ],
+    [
+     22.7739,
+     49.7861
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-gorlice",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Gorlice–Tarnów, May 1915",
+   "side": "central",
+   "line": [
+    [
+     21.1594,
+     49.6583
+    ],
+    [
+     21.3782,
+     49.9794
+    ],
+    [
+     21.6,
+     50.3
+    ],
+    [
+     21.8487,
+     50.5503
+    ],
+    [
+     22.1,
+     50.8
+    ],
+    [
+     22.3263,
+     51.0093
+    ],
+    [
+     22.5547,
+     51.2182
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-race",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Race to the Sea",
+   "side": "central",
+   "line": [
+    [
+     3.45,
+     49.45
+    ],
+    [
+     3.0,
+     49.5806
+    ],
+    [
+     2.9502,
+     49.7903
+    ],
+    [
+     2.9,
+     50.0
+    ],
+    [
+     2.7772,
+     50.291
+    ],
+    [
+     2.95,
+     50.55
+    ],
+    [
+     2.8846,
+     50.8522
+    ],
+    [
+     2.7517,
+     51.1294
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-sarikamish",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Enver's winter attack",
+   "side": "central",
+   "line": [
+    [
+     41.2728,
+     39.9063
+    ],
+    [
+     41.6356,
+     40.0537
+    ],
+    [
+     42.0,
+     40.2
+    ],
+    [
+     42.2862,
+     40.2694
+    ],
+    [
+     42.573,
+     40.3381
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-basra",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Landing at Basra",
+   "side": "allies",
+   "line": [
+    [
+     49.3,
+     29.6
+    ],
+    [
+     48.7,
+     29.95
+    ],
+    [
+     48.2558,
+     30.2234
+    ],
+    [
+     47.8091,
+     30.4952
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-dardanelles",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Allied fleet, March 1915",
+   "side": "allies",
+   "line": [
+    [
+     25.27,
+     39.87
+    ],
+    [
+     25.9,
+     39.95
+    ],
+    [
+     26.1889,
+     40.0447
+    ],
+    [
+     26.29,
+     40.09
+    ],
+    [
+     26.4029,
+     40.1463
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-kut",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Advance on Kut",
+   "side": "allies",
+   "line": [
+    [
+     47.8091,
+     30.4952
+    ],
+    [
+     47.6051,
+     30.7478
+    ],
+    [
+     47.4,
+     31.0
+    ],
+    [
+     47.3172,
+     31.2801
+    ],
+    [
+     47.2338,
+     31.5601
+    ],
+    [
+     47.15,
+     31.84
+    ],
+    [
+     46.9257,
+     32.1202
+    ],
+    [
+     46.7,
+     32.4
+    ],
+    [
+     46.4085,
+     32.4359
+    ],
+    [
+     46.1167,
+     32.471
+    ],
+    [
+     45.8247,
+     32.5056
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-sinai",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Across Sinai",
+   "side": "allies",
+   "line": [
+    [
+     32.5371,
+     29.9745
+    ],
+    [
+     32.5738,
+     30.3137
+    ],
+    [
+     32.6108,
+     30.6528
+    ],
+    [
+     32.648,
+     30.992
+    ],
+    [
+     33.0442,
+     31.0678
+    ],
+    [
+     33.4409,
+     31.1423
+    ],
+    [
+     33.8383,
+     31.2156
+    ],
+    [
+     34.2364,
+     31.2877
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-gf",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Grand Fleet",
+   "side": "allies",
+   "line": [
+    [
+     -3.0758,
+     58.895
+    ],
+    [
+     -2.0247,
+     58.4517
+    ],
+    [
+     -1.0,
+     58.0
+    ],
+    [
+     0.1816,
+     57.7774
+    ],
+    [
+     1.3484,
+     57.544
+    ],
+    [
+     2.5,
+     57.3
+    ],
+    [
+     3.6455,
+     57.1103
+    ],
+    [
+     4.7789,
+     56.9102
+    ],
+    [
+     5.9,
+     56.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-hsf",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "High Seas Fleet",
+   "side": "central",
+   "line": [
+    [
+     8.1063,
+     53.5279
+    ],
+    [
+     7.6,
+     54.0
+    ],
+    [
+     7.3037,
+     54.5004
+    ],
+    [
+     7.0,
+     55.0
+    ],
+    [
+     6.7038,
+     55.5004
+    ],
+    [
+     6.4,
+     56.0
+    ],
+    [
+     5.9,
+     56.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-brusilov-n",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Brusilov, north",
+   "side": "allies",
+   "line": [
+    [
+     26.4,
+     50.6
+    ],
+    [
+     25.8609,
+     50.6738
+    ],
+    [
+     25.3201,
+     50.7451
+    ],
+    [
+     25.2313,
+     50.4142
+    ],
+    [
+     25.1438,
+     50.0833
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-brusilov-s",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Brusilov, south",
+   "side": "allies",
+   "line": [
+    [
+     26.5,
+     48.2
+    ],
+    [
+     26.2191,
+     48.2436
+    ],
+    [
+     25.9377,
+     48.2865
+    ],
+    [
+     25.4889,
+     48.4071
+    ],
+    [
+     25.0381,
+     48.5259
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-romania",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Romania into Transylvania",
+   "side": "allies",
+   "line": [
+    [
+     25.4,
+     45.3
+    ],
+    [
+     25.505,
+     45.4763
+    ],
+    [
+     25.6106,
+     45.6525
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-aef",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "American troops to France",
+   "side": "allies",
+   "line": [
+    [
+     -74.0,
+     40.6
+    ],
+    [
+     -72.8599,
+     40.7807
+    ],
+    [
+     -71.7137,
+     40.9501
+    ],
+    [
+     -70.5618,
+     41.1082
+    ],
+    [
+     -69.4046,
+     41.2547
+    ],
+    [
+     -68.2424,
+     41.3895
+    ],
+    [
+     -67.0755,
+     41.5126
+    ],
+    [
+     -65.9044,
+     41.6239
+    ],
+    [
+     -64.7295,
+     41.7233
+    ],
+    [
+     -63.5512,
+     41.8106
+    ],
+    [
+     -62.3699,
+     41.8859
+    ],
+    [
+     -61.186,
+     41.949
+    ],
+    [
+     -60.0,
+     42.0
+    ],
+    [
+     -58.8862,
+     42.2702
+    ],
+    [
+     -57.7629,
+     42.5296
+    ],
+    [
+     -56.6305,
+     42.7779
+    ],
+    [
+     -55.4892,
+     43.015
+    ],
+    [
+     -54.3392,
+     43.2406
+    ],
+    [
+     -53.181,
+     43.4546
+    ],
+    [
+     -52.0147,
+     43.6569
+    ],
+    [
+     -50.8408,
+     43.8472
+    ],
+    [
+     -49.6596,
+     44.0254
+    ],
+    [
+     -48.4715,
+     44.1914
+    ],
+    [
+     -47.2769,
+     44.345
+    ],
+    [
+     -46.0764,
+     44.4861
+    ],
+    [
+     -44.8703,
+     44.6146
+    ],
+    [
+     -43.6591,
+     44.7303
+    ],
+    [
+     -42.4433,
+     44.8332
+    ],
+    [
+     -41.2234,
+     44.9231
+    ],
+    [
+     -40.0,
+     45.0
+    ],
+    [
+     -38.8127,
+     45.2558
+    ],
+    [
+     -37.615,
+     45.4993
+    ],
+    [
+     -36.4071,
+     45.7301
+    ],
+    [
+     -35.1894,
+     45.948
+    ],
+    [
+     -33.9625,
+     46.153
+    ],
+    [
+     -32.7266,
+     46.3447
+    ],
+    [
+     -31.4824,
+     46.523
+    ],
+    [
+     -30.2303,
+     46.6878
+    ],
+    [
+     -28.9708,
+     46.8388
+    ],
+    [
+     -27.7046,
+     46.9759
+    ],
+    [
+     -26.4322,
+     47.0989
+    ],
+    [
+     -25.1543,
+     47.2079
+    ],
+    [
+     -23.8714,
+     47.3025
+    ],
+    [
+     -22.5843,
+     47.3828
+    ],
+    [
+     -21.2936,
+     47.4487
+    ],
+    [
+     -20.0,
+     47.5
+    ],
+    [
+     -18.7993,
+     47.5365
+    ],
+    [
+     -17.5973,
+     47.5604
+    ],
+    [
+     -16.3944,
+     47.5718
+    ],
+    [
+     -15.1913,
+     47.5706
+    ],
+    [
+     -13.9886,
+     47.5568
+    ],
+    [
+     -12.7867,
+     47.5304
+    ],
+    [
+     -11.5864,
+     47.4915
+    ],
+    [
+     -10.3881,
+     47.4401
+    ],
+    [
+     -9.1925,
+     47.3763
+    ],
+    [
+     -8.0,
+     47.3
+    ],
+    [
+     -6.8771,
+     47.2819
+    ],
+    [
+     -5.7552,
+     47.2528
+    ],
+    [
+     -4.6347,
+     47.2127
+    ],
+    [
+     -3.5162,
+     47.1618
+    ],
+    [
+     -2.4,
+     47.1
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-kut-baghdad",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Kut to Baghdad, 1917",
+   "side": "allies",
+   "line": [
+    [
+     45.8247,
+     32.5056
+    ],
+    [
+     45.5506,
+     32.6376
+    ],
+    [
+     45.2757,
+     32.7691
+    ],
+    [
+     45.0,
+     32.9
+    ],
+    [
+     44.6943,
+     33.1035
+    ],
+    [
+     44.3872,
+     33.3062
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-palestine",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Gaza to Jerusalem",
+   "side": "allies",
+   "line": [
+    [
+     34.2364,
+     31.2877
+    ],
+    [
+     34.4581,
+     31.5129
+    ],
+    [
+     34.6292,
+     31.3814
+    ],
+    [
+     34.7997,
+     31.2498
+    ],
+    [
+     34.95,
+     31.55
+    ],
+    [
+     35.2258,
+     31.7788
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-salonica",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Vardar offensive",
+   "side": "allies",
+   "line": [
+    [
+     22.9353,
+     40.6403
+    ],
+    [
+     22.5866,
+     40.7729
+    ],
+    [
+     22.2365,
+     40.9045
+    ],
+    [
+     21.885,
+     41.035
+    ],
+    [
+     21.7354,
+     41.3556
+    ],
+    [
+     21.5843,
+     41.6759
+    ],
+    [
+     21.4317,
+     41.9961
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-megiddo",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Allenby to Damascus",
+   "side": "allies",
+   "line": [
+    [
+     35.2258,
+     31.7788
+    ],
+    [
+     35.1133,
+     32.0895
+    ],
+    [
+     35.0,
+     32.4
+    ],
+    [
+     34.883,
+     32.4
+    ],
+    [
+     35.0912,
+     32.5502
+    ],
+    [
+     35.3,
+     32.7
+    ],
+    [
+     35.5506,
+     32.904
+    ],
+    [
+     35.8025,
+     33.1076
+    ],
+    [
+     36.0554,
+     33.3106
+    ],
+    [
+     36.3096,
+     33.5131
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-arab",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Arab army northward",
+   "side": "allies",
+   "line": [
+    [
+     39.8269,
+     21.4209
+    ],
+    [
+     39.7656,
+     21.7589
+    ],
+    [
+     39.704,
+     22.0969
+    ],
+    [
+     39.6421,
+     22.4349
+    ],
+    [
+     39.5799,
+     22.7728
+    ],
+    [
+     39.5174,
+     23.1107
+    ],
+    [
+     39.4546,
+     23.4486
+    ],
+    [
+     39.3914,
+     23.7865
+    ],
+    [
+     39.328,
+     24.1244
+    ],
+    [
+     39.2641,
+     24.4622
+    ],
+    [
+     39.2,
+     24.8
+    ],
+    [
+     39.0313,
+     25.1149
+    ],
+    [
+     38.8617,
+     25.4296
+    ],
+    [
+     38.6912,
+     25.7441
+    ],
+    [
+     38.5198,
+     26.0584
+    ],
+    [
+     38.3475,
+     26.3724
+    ],
+    [
+     38.1742,
+     26.6863
+    ],
+    [
+     38.0,
+     27.0
+    ],
+    [
+     37.8285,
+     27.3133
+    ],
+    [
+     37.6561,
+     27.6263
+    ],
+    [
+     37.4826,
+     27.9392
+    ],
+    [
+     37.3082,
+     28.2518
+    ],
+    [
+     37.1327,
+     28.5642
+    ],
+    [
+     36.9562,
+     28.8764
+    ],
+    [
+     36.7787,
+     29.1883
+    ],
+    [
+     36.6,
+     29.5
+    ],
+    [
+     36.558,
+     29.8286
+    ],
+    [
+     36.5157,
+     30.1572
+    ],
+    [
+     36.4732,
+     30.4858
+    ],
+    [
+     36.4303,
+     30.8144
+    ],
+    [
+     36.3872,
+     31.1429
+    ],
+    [
+     36.3437,
+     31.4715
+    ],
+    [
+     36.3,
+     31.8
+    ],
+    [
+     36.3019,
+     32.1426
+    ],
+    [
+     36.3038,
+     32.4852
+    ],
+    [
+     36.3057,
+     32.8278
+    ],
+    [
+     36.3076,
+     33.1705
+    ],
+    [
+     36.3096,
+     33.5131
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-italy-final",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Italian advance, October 1918",
+   "side": "allies",
+   "line": [
+    [
+     12.3,
+     45.8
+    ],
+    [
+     12.3469,
+     45.9558
+    ],
+    [
+     12.791,
+     46.0105
+    ],
+    [
+     13.2358,
+     46.0635
+    ],
+    [
+     13.5076,
+     45.8569
+    ],
+    [
+     13.7773,
+     45.6497
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "july-crisis",
+   "title": "From Sarajevo to general war",
+   "time": "June–4 August 1914",
+   "narrative": "A political murder at Sarajevo at the end of June 1914 set off a month of diplomacy that ended in war. Believing that Serbian intelligence had helped plan the killing of Archduke Franz Ferdinand, Austrian officials sent Serbia a ten-point ultimatum on 23 July, drafted so that it could not be wholly accepted. Serbia yielded on almost everything, but Austria-Hungary broke off relations and declared war on 28 July, shelling Belgrade. Russia mobilised for Serbia on 30 July, and Germany, which had always planned for two fronts, mobilised the next day and was at war with Russia on 1 August. It declared war on France on 3 August, invaded Belgium on the 4th, and Britain was at war with Germany by midnight.",
+   "notes": [
+    {
+     "at": [
+      18.990109,
+      43.723022
+     ],
+     "text": "Franz Ferdinand killed at Sarajevo",
+     "kind": "death"
+    },
+    {
+     "at": [
+      19.431459,
+      45.175058
+     ],
+     "text": "28 July: Belgrade shelled",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 6,
+    "end": {
+     "year": 1914,
+     "month": 8,
+     "day": 4
+    }
+   },
+   "camera": {
+    "center": [
+     12.0,
+     49.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "mobilised 31 July",
+     "show": true
+    },
+    {
+     "name": "Austria-Hungary",
+     "wikidata": "Q28513",
+     "role": "declared war on Serbia, 28 July",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Serbia",
+     "wikidata": "Q241748",
+     "role": "ultimatum, 23 July",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "mobilised 30 July",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "role": "mobilised, 1 August",
+     "show": true
+    },
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "role": "war on Germany, 4 August",
+     "show": true
+    },
+    {
+     "name": "Assassination of Archduke Franz Ferdinand",
+     "wikidata": "Q192050",
+     "role": "Sarajevo, end of June 1914"
+    }
+   ],
+   "features": {
+    "sarajevo": {
+     "active": true
+    },
+    "belgrade": {
+     "active": true
+    },
+    "vienna": {
+     "active": true
+    },
+    "berlin": {
+     "active": true
+    },
+    "paris": {
+     "active": true
+    },
+    "london": {
+     "active": true
+    },
+    "petrograd": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "frontiers",
+   "title": "The Schlieffen sweep and the Battle of the Frontiers",
+   "time": "4–31 August 1914",
+   "narrative": "Under the Schlieffen Plan about 80 per cent of the German army stood in the west, its right wing swinging through Belgium to wheel round Paris and pin the French against the Swiss border. Helmuth von Moltke had weakened the scheme by shifting strength to his left and by dropping the march through the Netherlands, so any delay in Belgium threatened it. French Plan XVII meanwhile threw offensives into Alsace-Lorraine, which failed disastrously, with over 260,000 French casualties. By the end of August the Allied left, the British Expeditionary Force among it, was in full retreat from the frontier battles.",
+   "positions": {
+    "de-right": {
+     "at": [
+      3.28768,
+      49.84653
+     ]
+    },
+    "bef": {
+     "at": [
+      3.86721,
+      50.383014
+     ]
+    },
+    "fr-lorraine": {
+     "at": [
+      6.796505,
+      48.855598
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "de-right",
+     "type": "march",
+     "path": [
+      [
+       5.460153,
+       50.699049
+      ],
+      [
+       4.35249,
+       50.84674
+      ],
+      [
+       3.95196,
+       50.45496
+      ],
+      [
+       3.5,
+       50.1
+      ],
+      [
+       3.28768,
+       49.84653
+      ]
+     ],
+     "label": "through Belgium",
+     "conjectural": true
+    },
+    {
+     "unit": "bef",
+     "type": "advance",
+     "path": [
+      [
+       2.82632,
+       50.497134
+      ],
+      [
+       3.8,
+       50.2
+      ],
+      [
+       3.86721,
+       50.383014
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-lorraine",
+     "type": "attack",
+     "path": [
+      [
+       6.047167,
+       48.621774
+      ],
+      [
+       6.55,
+       48.8
+      ],
+      [
+       6.796505,
+       48.855598
+      ]
+     ],
+     "label": "Alsace-Lorraine offensive",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 8,
+    "day": 4,
+    "end": {
+     "year": 1914,
+     "month": 8,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     4.8,
+     49.6
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "right wing through Belgium",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "role": "Plan XVII offensive",
+     "show": true
+    },
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "role": "expeditionary force in retreat",
+     "show": true
+    },
+    {
+     "name": "Battle of the Frontiers",
+     "wikidata": "Q687572",
+     "role": "August 1914"
+    }
+   ],
+   "features": {
+    "liege": {
+     "active": true
+    },
+    "brussels": {
+     "active": true
+    },
+    "mons": {
+     "active": true
+    },
+    "nancy": {
+     "active": true
+    },
+    "r-schlieffen": {
+     "active": true,
+     "line": [
+      [
+       5.5736,
+       50.6451
+      ],
+      [
+       5.1677,
+       50.7137
+      ],
+      [
+       4.7607,
+       50.7809
+      ],
+      [
+       4.3525,
+       50.8467
+      ],
+      [
+       4.1514,
+       50.651
+      ],
+      [
+       3.952,
+       50.455
+      ],
+      [
+       3.7251,
+       50.2777
+      ],
+      [
+       3.5,
+       50.1
+      ],
+      [
+       3.2877,
+       49.8465
+      ]
+     ]
+    },
+    "german-held": {
+     "active": true,
+     "area": [
+      [
+       5.7851,
+       50.6305
+      ],
+      [
+       5.5804,
+       49.5329
+      ],
+      [
+       5.5235,
+       49.4915
+      ],
+      [
+       5.4457,
+       49.4684
+      ],
+      [
+       5.3603,
+       49.4676
+      ],
+      [
+       3.1744,
+       49.7332
+      ],
+      [
+       3.0819,
+       49.8225
+      ],
+      [
+       2.8544,
+       50.6121
+      ],
+      [
+       2.8865,
+       50.7114
+      ],
+      [
+       3.5688,
+       51.1458
+      ],
+      [
+       3.7101,
+       51.1848
+      ],
+      [
+       5.6825,
+       50.761
+      ],
+      [
+       5.7641,
+       50.7053
+      ]
+     ]
+    }
+   },
+   "entry": 0
+  },
+  {
+   "id": "eastern-front",
+   "title": "Tannenberg, Galicia and the Gorlice breakthrough",
+   "time": "August 1914 – May 1915",
+   "narrative": "Russia kept a promise to France by sending two armies into East Prussia from 17 August, hurried forward without much of their supply. The German Eighth Army, shifted fast by rail, beat the Russian First Army at Gumbinnen, then surrounded and destroyed the Second at Tannenberg on 26–30 August; its commander, Samsonov, killed himself. Russia did better against Austria-Hungary in Galicia and besieged Przemyśl, but by spring 1915 was driven out, and the May offensive at Gorlice and Tarnów let the Central Powers invade Russian Poland.",
+   "positions": {
+    "ru-1st": {
+     "at": [
+      22.20148,
+      54.59217
+     ]
+    },
+    "ru-2nd": {
+     "at": [
+      20.6,
+      53.62
+     ],
+     "state": "destroyed"
+    },
+    "de-8th": {
+     "at": [
+      20.65209,
+      53.642082
+     ],
+     "state": "engaged"
+    },
+    "ru-galicia": {
+     "at": [
+      22.77389,
+      49.78611
+     ]
+    },
+    "ah-galicia": {
+     "at": [
+      23.055429,
+      49.752018
+     ]
+    },
+    "cp-gorlice": {
+     "at": [
+      22.55468,
+      51.21819
+     ]
+    },
+    "de-right": {
+     "state": "hidden"
+    },
+    "bef": {
+     "state": "hidden"
+    },
+    "fr-lorraine": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-1st",
+     "type": "march",
+     "path": [
+      [
+       22.72,
+       54.62
+      ],
+      [
+       22.20148,
+       54.59217
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ru-2nd",
+     "type": "march",
+     "path": [
+      [
+       21.57484,
+       52.988028
+      ],
+      [
+       21.0,
+       53.2
+      ],
+      [
+       20.42757,
+       53.36138
+      ],
+      [
+       20.6,
+       53.62
+      ]
+     ],
+     "label": "encircled at Tannenberg",
+     "conjectural": true
+    },
+    {
+     "unit": "de-8th",
+     "type": "march",
+     "path": [
+      [
+       22.3,
+       54.4
+      ],
+      [
+       21.4,
+       54.0
+      ],
+      [
+       20.65209,
+       53.642082
+      ]
+     ],
+     "label": "by rail",
+     "conjectural": true
+    },
+    {
+     "unit": "ru-galicia",
+     "type": "march",
+     "path": [
+      [
+       25.604328,
+       50.74507
+      ],
+      [
+       24.7,
+       50.3
+      ],
+      [
+       24.03159,
+       49.84195
+      ],
+      [
+       23.4,
+       49.8
+      ],
+      [
+       22.77389,
+       49.78611
+      ]
+     ],
+     "label": "Galicia, 1914",
+     "conjectural": true
+    },
+    {
+     "unit": "cp-gorlice",
+     "type": "march",
+     "path": [
+      [
+       21.076025,
+       49.622317
+      ],
+      [
+       21.6,
+       50.3
+      ],
+      [
+       22.1,
+       50.8
+      ],
+      [
+       22.55468,
+       51.21819
+      ]
+     ],
+     "label": "May 1915: into Poland",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      19.511418,
+      54.109728
+     ],
+     "text": "Samsonov's army destroyed; he took his own life",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 8,
+    "day": 17,
+    "end": {
+     "year": 1915,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     22.0,
+     52.2
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "Eighth Army: Hindenburg and Ludendorff",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Austria-Hungary",
+     "wikidata": "Q28513",
+     "show": true
+    },
+    {
+     "name": "Battle of Tannenberg",
+     "wikidata": "Q153858",
+     "role": "Second Army destroyed, 26–30 August 1914"
+    },
+    {
+     "name": "Battle of Galicia",
+     "wikidata": "Q659246",
+     "role": "Russian advance, from 23 August"
+    },
+    {
+     "name": "Siege of Przemyśl",
+     "wikidata": "Q698828",
+     "role": "from September 1914"
+    }
+   ],
+   "features": {
+    "warsaw": {
+     "active": true
+    },
+    "lviv": {
+     "active": true
+    },
+    "przemysl": {
+     "active": true
+    },
+    "tannenberg": {
+     "active": true,
+     "state": "contested"
+    },
+    "r-ru1": {
+     "active": true,
+     "line": [
+      [
+       22.72,
+       54.62
+      ],
+      [
+       22.2015,
+       54.5922
+      ]
+     ]
+    },
+    "r-ru2": {
+     "active": true,
+     "line": [
+      [
+       21.5748,
+       53.078
+      ],
+      [
+       21.2878,
+       53.1393
+      ],
+      [
+       21.0,
+       53.2
+      ],
+      [
+       20.7143,
+       53.281
+      ],
+      [
+       20.4276,
+       53.3614
+      ],
+      [
+       20.6,
+       53.62
+      ]
+     ]
+    },
+    "r-galicia": {
+     "active": true,
+     "line": [
+      [
+       25.3201,
+       50.7451
+      ],
+      [
+       25.0086,
+       50.5229
+      ],
+      [
+       24.7,
+       50.3
+      ],
+      [
+       24.3642,
+       50.0715
+      ],
+      [
+       24.0316,
+       49.8419
+      ],
+      [
+       23.7157,
+       49.8214
+      ],
+      [
+       23.4,
+       49.8
+      ],
+      [
+       23.0869,
+       49.7935
+      ],
+      [
+       22.7739,
+       49.7861
+      ]
+     ]
+    },
+    "r-gorlice": {
+     "active": true,
+     "line": [
+      [
+       21.1594,
+       49.6583
+      ],
+      [
+       21.3782,
+       49.9794
+      ],
+      [
+       21.6,
+       50.3
+      ],
+      [
+       21.8487,
+       50.5503
+      ],
+      [
+       22.1,
+       50.8
+      ],
+      [
+       22.3263,
+       51.0093
+      ],
+      [
+       22.5547,
+       51.2182
+      ]
+     ]
+    },
+    "east-1915": {
+     "active": true
+    }
+   },
+   "entry": 5
+  },
+  {
+   "id": "marne",
+   "title": "The First Battle of the Marne",
+   "time": "5–12 September 1914",
+   "narrative": "The Germans pursued the Allies more than 250 kilometres south and stood 40 kilometres from Paris, but they were exhausted and had outrun their supplies. Joffre kept the French army in order and reinforced it from his eastern flank, and Gallieni, military governor of Paris, saw that the German right was exposed. On 4 September Joffre ordered a counter-offensive. Kluck, who had disobeyed orders, opened a gap between the German armies, and the French and the British expeditionary force drove into it, pushing the Germans back 40 to 80 kilometres to the Aisne. Neither side had strength left to finish it.",
+   "positions": {
+    "ru-1st": {
+     "state": "hidden"
+    },
+    "ru-2nd": {
+     "state": "hidden"
+    },
+    "de-8th": {
+     "state": "hidden"
+    },
+    "ru-galicia": {
+     "state": "hidden"
+    },
+    "ah-galicia": {
+     "state": "hidden"
+    },
+    "cp-gorlice": {
+     "state": "hidden"
+    },
+    "de-right": {
+     "at": [
+      3.1,
+      49.0
+     ],
+     "state": "engaged"
+    },
+    "bef": {
+     "at": [
+      3.355905,
+      48.746874
+     ],
+     "state": "engaged"
+    },
+    "fr-west": {
+     "at": [
+      3.630155,
+      48.782847
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "de-right",
+     "type": "march",
+     "path": [
+      [
+       3.28768,
+       49.900489
+      ],
+      [
+       2.82632,
+       49.41795
+      ],
+      [
+       3.05,
+       49.2
+      ],
+      [
+       3.1,
+       49.0
+      ]
+     ],
+     "label": "the high-water mark",
+     "conjectural": true
+    },
+    {
+     "unit": "bef",
+     "type": "advance",
+     "path": [
+      [
+       2.549834,
+       49.777678
+      ],
+      [
+       3.3,
+       49.5
+      ],
+      [
+       3.355905,
+       48.746874
+      ]
+     ],
+     "label": "into the gap",
+     "conjectural": true
+    },
+    {
+     "unit": "fr-west",
+     "type": "attack",
+     "path": [
+      [
+       1.909963,
+       48.813924
+      ],
+      [
+       2.5,
+       48.7
+      ],
+      [
+       3.630155,
+       48.782847
+      ]
+     ],
+     "label": "the counter-offensive",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 9,
+    "day": 5,
+    "end": {
+     "year": 1914,
+     "month": 9,
+     "day": 12
+    }
+   },
+   "camera": {
+    "center": [
+     3.4,
+     49.2
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "Kluck's army disobeyed orders",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "role": "Joffre and Gallieni",
+     "show": true
+    },
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "role": "expeditionary force in the gap",
+     "show": true
+    },
+    {
+     "name": "First Battle of the Marne",
+     "wikidata": "Q190712",
+     "role": "the German advance halted"
+    }
+   ],
+   "features": {
+    "marne": {
+     "active": true,
+     "state": "contested"
+    },
+    "paris": {
+     "active": true
+    },
+    "reims": {
+     "active": true
+    },
+    "r-schlieffen": {
+     "line": [
+      [
+       5.5736,
+       50.6451
+      ],
+      [
+       5.1677,
+       50.7137
+      ],
+      [
+       4.7607,
+       50.7809
+      ],
+      [
+       4.3525,
+       50.8467
+      ],
+      [
+       4.1514,
+       50.651
+      ],
+      [
+       3.952,
+       50.455
+      ],
+      [
+       3.7251,
+       50.2777
+      ],
+      [
+       3.5,
+       50.1
+      ],
+      [
+       3.2877,
+       49.8465
+      ],
+      [
+       3.056,
+       49.6325
+      ],
+      [
+       2.8263,
+       49.4179
+      ],
+      [
+       3.05,
+       49.2
+      ],
+      [
+       3.1,
+       49.0
+      ]
+     ]
+    },
+    "german-held": {
+     "area": [
+      [
+       4.0749,
+       48.8244
+      ],
+      [
+       3.9823,
+       48.8156
+      ],
+      [
+       3.0349,
+       48.8655
+      ],
+      [
+       2.9219,
+       48.8945
+      ],
+      [
+       2.0886,
+       49.8745
+      ],
+      [
+       2.1202,
+       49.9679
+      ],
+      [
+       2.8864,
+       50.7114
+      ],
+      [
+       3.5688,
+       51.1458
+      ],
+      [
+       3.7101,
+       51.1848
+      ],
+      [
+       5.6459,
+       50.772
+      ],
+      [
+       5.7414,
+       50.7281
+      ],
+      [
+       5.7853,
+       50.6588
+      ],
+      [
+       5.5852,
+       49.24
+      ],
+      [
+       5.4718,
+       49.1735
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "race-to-the-sea",
+   "title": "The Race to the Sea",
+   "time": "13 September – 30 November 1914",
+   "narrative": "After the Marne each side tried to turn the other's open flank, and every move north drew a matching move, so that the armies stretched the line towards the Channel in what was later called the Race to the Sea. In October and November the First Battle of Ypres in Flanders stopped the last German bid for the ports. By the end of 1914 a continuous line of trenches ran from the Channel to the Swiss frontier. The Germans, who usually chose where to stand, held the better ground and most of France's coalfields; they had inflicted 230,000 more casualties than they suffered but had lost the quick victory they needed.",
+   "positions": {
+    "de-right": {
+     "at": [
+      3.45,
+      49.45
+     ],
+     "state": "hidden"
+    },
+    "de-north": {
+     "at": [
+      3.14101,
+      50.762258
+     ]
+    },
+    "bef": {
+     "at": [
+      2.82762,
+      50.798231
+     ]
+    },
+    "fr-west": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "de-right",
+     "type": "retreat",
+     "path": [
+      [
+       3.1,
+       49.0
+      ],
+      [
+       3.3,
+       49.2
+      ],
+      [
+       3.45,
+       49.45
+      ]
+     ],
+     "label": "back to the Aisne",
+     "conjectural": true
+    },
+    {
+     "unit": "de-north",
+     "type": "march",
+     "path": [
+      [
+       3.55,
+       49.4
+      ],
+      [
+       3.00003,
+       49.58056
+      ],
+      [
+       2.95,
+       50.3
+      ],
+      [
+       3.14101,
+       50.762258
+      ]
+     ],
+     "label": "outflanking north",
+     "conjectural": true
+    },
+    {
+     "unit": "bef",
+     "type": "march",
+     "path": [
+      [
+       3.355905,
+       48.746874
+      ],
+      [
+       3.4,
+       49.5
+      ],
+      [
+       2.95,
+       50.1
+      ],
+      [
+       2.82762,
+       50.798231
+      ]
+     ],
+     "label": "to Flanders",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.386025,
+      51.07702
+     ],
+     "text": "Ypres: the last bid for the Channel ports",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 9,
+    "day": 13,
+    "end": {
+     "year": 1914,
+     "month": 11,
+     "day": 30
+    }
+   },
+   "camera": {
+    "center": [
+     3.6,
+     49.8
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "Race to the Sea",
+     "wikidata": "Q250747",
+     "role": "September–November 1914"
+    },
+    {
+     "name": "First Battle of Ypres",
+     "wikidata": "Q853976",
+     "role": "October–November 1914"
+    }
+   ],
+   "features": {
+    "ypres": {
+     "active": true
+    },
+    "r-race": {
+     "active": true,
+     "line": [
+      [
+       3.45,
+       49.45
+      ],
+      [
+       3.0,
+       49.5806
+      ],
+      [
+       2.9502,
+       49.7903
+      ],
+      [
+       2.9,
+       50.0
+      ],
+      [
+       2.7772,
+       50.291
+      ],
+      [
+       2.95,
+       50.55
+      ],
+      [
+       2.8846,
+       50.8522
+      ],
+      [
+       2.7517,
+       51.1294
+      ]
+     ]
+    },
+    "front-1914": {
+     "active": true,
+     "area": [
+      [
+       [
+        3.9896,
+        49.2465
+       ],
+       [
+        3.2744,
+        49.3987
+       ],
+       [
+        3.2711,
+        49.4002
+       ],
+       [
+        3.268,
+        49.4002
+       ],
+       [
+        2.9627,
+        49.5331
+       ],
+       [
+        2.96,
+        49.5333
+       ],
+       [
+        2.951,
+        49.5382
+       ],
+       [
+        2.9413,
+        49.5424
+       ],
+       [
+        2.9397,
+        49.5443
+       ],
+       [
+        2.7151,
+        49.6661
+       ],
+       [
+        2.7109,
+        49.6728
+       ],
+       [
+        2.7055,
+        49.6758
+       ],
+       [
+        2.6978,
+        49.6938
+       ],
+       [
+        2.6969,
+        49.6952
+       ],
+       [
+        2.697,
+        49.6956
+       ],
+       [
+        2.5672,
+        49.9978
+       ],
+       [
+        2.5704,
+        50.007
+       ],
+       [
+        2.5687,
+        50.0128
+       ],
+       [
+        2.5764,
+        50.0244
+       ],
+       [
+        2.5778,
+        50.0284
+       ],
+       [
+        2.58,
+        50.0297
+       ],
+       [
+        2.7686,
+        50.313
+       ],
+       [
+        2.8157,
+        50.6465
+       ],
+       [
+        2.815,
+        50.6478
+       ],
+       [
+        2.8172,
+        50.6565
+       ],
+       [
+        2.8184,
+        50.6653
+       ],
+       [
+        2.8196,
+        50.6665
+       ],
+       [
+        2.8633,
+        50.8426
+       ],
+       [
+        2.6679,
+        51.1174
+       ],
+       [
+        2.6713,
+        51.1486
+       ],
+       [
+        2.7018,
+        51.1734
+       ],
+       [
+        2.766,
+        51.1826
+       ],
+       [
+        2.8218,
+        51.1607
+       ],
+       [
+        3.0281,
+        50.8719
+       ],
+       [
+        3.0307,
+        50.8585
+       ],
+       [
+        3.0354,
+        50.8521
+       ],
+       [
+        3.0335,
+        50.8443
+       ],
+       [
+        3.0342,
+        50.8408
+       ],
+       [
+        3.0321,
+        50.8387
+       ],
+       [
+        2.984,
+        50.6416
+       ],
+       [
+        2.9824,
+        50.64
+       ],
+       [
+        2.9341,
+        50.2951
+       ],
+       [
+        2.9316,
+        50.2921
+       ],
+       [
+        2.9326,
+        50.2888
+       ],
+       [
+        2.7386,
+        49.9965
+       ],
+       [
+        2.8541,
+        49.729
+       ],
+       [
+        3.0536,
+        49.6218
+       ],
+       [
+        3.0549,
+        49.6205
+       ],
+       [
+        3.3418,
+        49.4968
+       ],
+       [
+        4.0131,
+        49.354
+       ],
+       [
+        5.0005,
+        49.354
+       ],
+       [
+        5.0089,
+        49.3517
+       ],
+       [
+        5.0176,
+        49.3527
+       ],
+       [
+        5.3833,
+        49.2494
+       ],
+       [
+        5.3996,
+        49.2382
+       ],
+       [
+        5.4188,
+        49.2298
+       ],
+       [
+        5.424,
+        49.2216
+       ],
+       [
+        5.427,
+        49.2195
+       ],
+       [
+        5.4269,
+        49.2169
+       ],
+       [
+        5.6003,
+        48.9413
+       ],
+       [
+        6.0331,
+        49.0028
+       ],
+       [
+        6.0352,
+        49.0025
+       ],
+       [
+        6.0371,
+        49.0033
+       ],
+       [
+        6.0662,
+        48.9987
+       ],
+       [
+        6.095,
+        48.9952
+       ],
+       [
+        6.0966,
+        48.994
+       ],
+       [
+        6.0983,
+        48.9937
+       ],
+       [
+        6.4596,
+        48.737
+       ],
+       [
+        7.0578,
+        48.3379
+       ],
+       [
+        7.0654,
+        48.3254
+       ],
+       [
+        7.0779,
+        48.315
+       ],
+       [
+        7.3716,
+        47.6274
+       ],
+       [
+        7.5477,
+        47.5433
+       ],
+       [
+        7.579,
+        47.5079
+       ],
+       [
+        7.5721,
+        47.4769
+       ],
+       [
+        7.541,
+        47.4537
+       ],
+       [
+        7.4806,
+        47.4477
+       ],
+       [
+        7.2638,
+        47.5526
+       ],
+       [
+        7.2611,
+        47.5528
+       ],
+       [
+        7.2582,
+        47.5553
+       ],
+       [
+        7.2408,
+        47.5637
+       ],
+       [
+        7.2295,
+        47.5797
+       ],
+       [
+        7.2231,
+        47.5852
+       ],
+       [
+        6.9278,
+        48.2718
+       ],
+       [
+        6.3423,
+        48.6618
+       ],
+       [
+        6.3407,
+        48.6644
+       ],
+       [
+        6.0217,
+        48.8919
+       ],
+       [
+        5.5514,
+        48.826
+       ],
+       [
+        5.5407,
+        48.828
+       ],
+       [
+        5.5336,
+        48.8271
+       ],
+       [
+        5.5249,
+        48.831
+       ],
+       [
+        5.5056,
+        48.8346
+       ],
+       [
+        5.4907,
+        48.8462
+       ],
+       [
+        5.4816,
+        48.8502
+       ],
+       [
+        5.4779,
+        48.8561
+       ],
+       [
+        5.4748,
+        48.8585
+       ],
+       [
+        5.4747,
+        48.8612
+       ],
+       [
+        5.2875,
+        49.16
+       ],
+       [
+        4.9868,
+        49.246
+       ],
+       [
+        4.0005,
+        49.246
+       ],
+       [
+        3.995,
+        49.2475
+       ]
+      ]
+     ]
+    },
+    "german-held": {
+     "active": true,
+     "area": [
+      [
+       4.1018,
+       49.1651
+      ],
+      [
+       3.2556,
+       49.2573
+      ],
+      [
+       2.8594,
+       49.4812
+      ],
+      [
+       2.7939,
+       49.5626
+      ],
+      [
+       2.6408,
+       50.2817
+      ],
+      [
+       2.6539,
+       50.3502
+      ],
+      [
+       2.8858,
+       50.7108
+      ],
+      [
+       3.5688,
+       51.1458
+      ],
+      [
+       3.7101,
+       51.1848
+      ],
+      [
+       5.6459,
+       50.772
+      ],
+      [
+       5.7414,
+       50.7281
+      ],
+      [
+       5.7853,
+       50.6588
+      ],
+      [
+       5.6061,
+       49.2888
+      ],
+      [
+       5.5653,
+       49.219
+      ],
+      [
+       5.5084,
+       49.1852
+      ],
+      [
+       5.3982,
+       49.1651
+      ]
+     ]
+    },
+    "marne": {
+     "state": null
+    },
+    "r-schlieffen": {
+     "active": false
+    }
+   },
+   "entry": 12
+  },
+  {
+   "id": "ottoman-fronts",
+   "title": "The Ottoman Empire joins in",
+   "time": "November 1914 – January 1915",
+   "narrative": "The Ottoman Empire threatened Russia's Caucasus provinces and Britain's route to India through the Suez Canal. In December 1914 Enver Pasha attacked the Russians in the mountains in winter, with 100,000 men, and lost 86 per cent of them at Sarikamish. In Mesopotamia the British opened a campaign in November 1914 at the head of the Gulf. The Ottomans and Germans also invaded Persia in December, to cut Russian and British access to the oil at Baku, and the Canal was defended in 1915 and 1916.",
+   "positions": {
+    "tr-3rd": {
+     "at": [
+      42.573,
+      40.3381
+     ],
+     "state": "destroyed"
+    },
+    "ru-caucasus": {
+     "at": [
+      42.690984,
+      40.392059
+     ]
+    },
+    "ind-force": {
+     "at": [
+      47.777789,
+      30.441281
+     ]
+    },
+    "de-north": {
+     "state": "hidden"
+    },
+    "bef": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "tr-3rd",
+     "type": "march",
+     "path": [
+      [
+       41.202428,
+       39.870347
+      ],
+      [
+       42.0,
+       40.2
+      ],
+      [
+       42.573,
+       40.3381
+      ]
+     ],
+     "label": "Enver's winter attack",
+     "conjectural": true
+    },
+    {
+     "unit": "ind-force",
+     "type": "sail",
+     "path": [
+      [
+       49.3,
+       29.6
+      ],
+      [
+       48.7,
+       29.95
+      ],
+      [
+       47.777789,
+       30.441281
+      ]
+     ],
+     "label": "Basra",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      33.004271,
+      30.334228
+     ],
+     "text": "Suez Canal defended, 1915–16",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 11,
+    "end": {
+     "year": 1915,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     43.0,
+     35.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "Enver Pasha, supreme commander",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "Caucasus front",
+     "show": true
+    },
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "role": "Mesopotamia and Suez",
+     "show": true
+    },
+    {
+     "name": "Battle of Sarikamish",
+     "wikidata": "Q250652",
+     "role": "December 1914 – January 1915"
+    }
+   ],
+   "features": {
+    "erzurum": {
+     "active": true
+    },
+    "sarikamish": {
+     "active": true,
+     "state": "contested"
+    },
+    "basra": {
+     "active": true
+    },
+    "suez": {
+     "active": true
+    },
+    "constantinople": {
+     "active": true
+    },
+    "r-sarikamish": {
+     "active": true,
+     "line": [
+      [
+       41.2728,
+       39.9063
+      ],
+      [
+       41.6356,
+       40.0537
+      ],
+      [
+       42.0,
+       40.2
+      ],
+      [
+       42.2862,
+       40.2694
+      ],
+      [
+       42.573,
+       40.3381
+      ]
+     ]
+    },
+    "r-basra": {
+     "active": true,
+     "line": [
+      [
+       49.3,
+       29.6
+      ],
+      [
+       48.7,
+       29.95
+      ],
+      [
+       48.2558,
+       30.2234
+      ],
+      [
+       47.8091,
+       30.4952
+      ]
+     ]
+    }
+   },
+   "entry": 14
+  },
+  {
+   "id": "gallipoli",
+   "title": "Gallipoli",
+   "time": "19 February 1915 – 9 January 1916",
+   "narrative": "Britain, France and Russia tried to knock the Ottoman Empire out of the war by taking the Turkish straits and exposing Constantinople to bombardment. In March 1915 the Allied fleet failed to force the Dardanelles, and on 25 April troops landed on the Gallipoli peninsula, the Australians and New Zealanders on the Aegean coast and British and French at the tip. After eight months and about 250,000 casualties on each side the land campaign was abandoned in January 1916. It made Mustafa Kemal's name and has a place in Turkish and Anzac memory.",
+   "positions": {
+    "allied-fleet": {
+     "at": [
+      26.40289,
+      40.14627
+     ]
+    },
+    "anzac": {
+     "at": [
+      26.274,
+      40.247
+     ]
+    },
+    "helles": {
+     "at": [
+      26.171299,
+      40.049167
+     ]
+    },
+    "tr-gallipoli": {
+     "at": [
+      26.442432,
+      40.165554
+     ]
+    },
+    "ru-caucasus": {
+     "state": "hidden"
+    },
+    "tr-3rd": {
+     "state": "hidden"
+    },
+    "ind-force": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "allied-fleet",
+     "type": "sail",
+     "path": [
+      [
+       25.17626,
+       39.89698
+      ],
+      [
+       25.9,
+       39.95
+      ],
+      [
+       26.18892,
+       40.04467
+      ],
+      [
+       26.29,
+       40.09
+      ],
+      [
+       26.40289,
+       40.14627
+      ]
+     ],
+     "label": "March 1915: the narrows",
+     "conjectural": true
+    },
+    {
+     "unit": "anzac",
+     "type": "landing",
+     "path": [
+      [
+       25.293435,
+       39.834027
+      ],
+      [
+       26.097262,
+       40.175054
+      ],
+      [
+       26.274,
+       40.247
+      ]
+     ],
+     "label": "25 April: landing",
+     "conjectural": true
+    },
+    {
+     "unit": "helles",
+     "type": "landing",
+     "path": [
+      [
+       25.293435,
+       39.905973
+      ],
+      [
+       26.04795,
+       39.990711
+      ],
+      [
+       26.171299,
+       40.049167
+      ]
+     ],
+     "label": "landing at the tip",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 2,
+    "day": 19,
+    "end": {
+     "year": 1916,
+     "month": 1,
+     "day": 9
+    }
+   },
+   "camera": {
+    "center": [
+     26.4,
+     40.2
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "defenders of the straits",
+     "show": true
+    },
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "role": "naval and land attack",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "Gallipoli campaign",
+     "wikidata": "Q164983",
+     "role": "Ottoman victory"
+    }
+   ],
+   "features": {
+    "gallipoli-site": {
+     "active": true
+    },
+    "r-dardanelles": {
+     "active": true,
+     "line": [
+      [
+       25.27,
+       39.87
+      ],
+      [
+       25.9,
+       39.95
+      ],
+      [
+       26.1889,
+       40.0447
+      ],
+      [
+       26.29,
+       40.09
+      ],
+      [
+       26.4029,
+       40.1463
+      ]
+     ]
+    },
+    "canakkale": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "italian-front",
+   "title": "Italy and the Isonzo",
+   "time": "23 May 1915 – August 1916",
+   "narrative": "Italy, long tied to the Triple Alliance on paper, bargained with both sides, and in the secret Treaty of London of April 1915 the Allies promised it Austrian territory. On 23 May it declared war on Austria-Hungary. Luigi Cadorna then launched one frontal assault after another on the Isonzo, in high mountain country where supply was hard, and made little progress at heavy cost. In spring 1916 the Austrians struck from Trentino at Asiago in the Strafexpedition and were thrown back, and in August the Italians took Gorizia.",
+   "positions": {
+    "it-army": {
+     "at": [
+      13.472252,
+      46.014027
+     ]
+    },
+    "ah-italy": {
+     "at": [
+      13.806294,
+      45.998089
+     ]
+    },
+    "ah-asiago": {
+     "at": [
+      11.50252,
+      45.91331
+     ]
+    },
+    "allied-fleet": {
+     "state": "hidden"
+    },
+    "anzac": {
+     "state": "hidden"
+    },
+    "helles": {
+     "state": "hidden"
+    },
+    "tr-gallipoli": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "it-army",
+     "type": "advance",
+     "path": [
+      [
+       12.458174,
+       46.06346
+      ],
+      [
+       13.0,
+       46.0
+      ],
+      [
+       13.472252,
+       46.014027
+      ]
+     ],
+     "label": "the Isonzo battles",
+     "conjectural": true
+    },
+    {
+     "unit": "ah-asiago",
+     "type": "attack",
+     "path": [
+      [
+       11.12974,
+       46.10295
+      ],
+      [
+       11.50252,
+       45.91331
+      ]
+     ],
+     "label": "1916: Strafexpedition",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 5,
+    "day": 23,
+    "end": {
+     "year": 1916,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     12.6,
+     46.0
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Italy",
+     "wikidata": "Q172579",
+     "role": "entered the war, 23 May 1915",
+     "show": true
+    },
+    {
+     "name": "Austria-Hungary",
+     "wikidata": "Q28513",
+     "role": "Alpine and Isonzo front",
+     "show": true
+    },
+    {
+     "name": "Battles of the Isonzo",
+     "wikidata": "Q681517",
+     "role": "1915–1917"
+    }
+   ],
+   "features": {
+    "udine": {
+     "active": true
+    },
+    "gorizia": {
+     "active": true,
+     "state": "captured",
+     "by": "allies",
+     "label": "Gorizia (taken by Italy, August 1916)"
+    },
+    "trento": {
+     "active": true
+    },
+    "isonzo-front": {
+     "active": true,
+     "area": [
+      [
+       [
+        13.5785,
+        45.6797
+       ],
+       [
+        13.5293,
+        45.6774
+       ],
+       [
+        13.4989,
+        45.6926
+       ],
+       [
+        13.4356,
+        45.847
+       ],
+       [
+        13.4367,
+        45.8532
+       ],
+       [
+        13.4359,
+        45.8552
+       ],
+       [
+        13.4379,
+        45.8595
+       ],
+       [
+        13.4388,
+        45.8644
+       ],
+       [
+        13.4413,
+        45.8669
+       ],
+       [
+        13.5068,
+        46.0076
+       ],
+       [
+        13.5165,
+        46.2576
+       ],
+       [
+        13.5162,
+        46.2587
+       ],
+       [
+        13.5166,
+        46.2593
+       ],
+       [
+        13.5166,
+        46.26
+       ],
+       [
+        13.518,
+        46.2617
+       ],
+       [
+        13.6457,
+        46.475
+       ],
+       [
+        13.675,
+        46.4916
+       ],
+       [
+        13.7128,
+        46.4941
+       ],
+       [
+        13.7543,
+        46.4749
+       ],
+       [
+        13.764,
+        46.4412
+       ],
+       [
+        13.6434,
+        46.2384
+       ],
+       [
+        13.6347,
+        45.9987
+       ],
+       [
+        13.6335,
+        45.9968
+       ],
+       [
+        13.6343,
+        45.9947
+       ],
+       [
+        13.5651,
+        45.8442
+       ],
+       [
+        13.6122,
+        45.7316
+       ],
+       [
+        13.611,
+        45.7055
+       ]
+      ]
+     ]
+    },
+    "gallipoli-site": {
+     "active": false
+    },
+    "r-dardanelles": {
+     "active": false
+    }
+   },
+   "entry": 22
+  },
+  {
+   "id": "kut-hejaz",
+   "title": "Kut, the Hejaz and Romani",
+   "time": "December 1915 – August 1916",
+   "narrative": "In Mesopotamia a British Indian force advancing up the Tigris was besieged at Kut, 160 kilometres south of Baghdad, from 7 December 1915. About 13,000 men surrendered on 29 April 1916, and the survivors were marched to camps in Anatolia, with many dying on the way; it has been called the Allies' worst defeat of the war. In June 1916 Sharif Hussein began the Arab Revolt with the Battle of Mecca and declared the Kingdom of the Hejaz. In August a German and Ottoman force that tried to approach the Suez Canal was beaten at Romani, and the British advanced across Sinai.",
+   "positions": {
+    "ind-force": {
+     "at": [
+      45.82472,
+      32.50556
+     ],
+     "state": "captured",
+     "by": "central"
+    },
+    "tr-iraq": {
+     "at": [
+      45.91003,
+      32.559519
+     ],
+     "state": "engaged"
+    },
+    "arab-army": {
+     "at": [
+      39.778567,
+      21.492796
+     ],
+     "state": "engaged"
+    },
+    "egy-force": {
+     "at": [
+      32.616527,
+      31.01898
+     ]
+    },
+    "tr-sinai": {
+     "at": [
+      32.731927,
+      31.045959
+     ],
+     "state": "routed"
+    },
+    "it-army": {
+     "state": "hidden"
+    },
+    "ah-italy": {
+     "state": "hidden"
+    },
+    "ah-asiago": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ind-force",
+     "type": "march",
+     "path": [
+      [
+       47.777789,
+       30.441281
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.15,
+       31.84
+      ],
+      [
+       46.7,
+       32.4
+      ],
+      [
+       45.82472,
+       32.50556
+      ]
+     ],
+     "label": "Tigris advance; surrender 29 April",
+     "conjectural": true
+    },
+    {
+     "unit": "egy-force",
+     "type": "march",
+     "path": [
+      [
+       32.53709,
+       30.046446
+      ],
+      [
+       32.585055,
+       30.956027
+      ],
+      [
+       32.616527,
+       31.01898
+      ]
+     ],
+     "label": "Romani",
+     "conjectural": true
+    },
+    {
+     "unit": "tr-sinai",
+     "type": "march",
+     "path": [
+      [
+       34.23636,
+       31.377642
+      ],
+      [
+       33.067636,
+       30.938041
+      ],
+      [
+       32.731927,
+       31.045959
+      ]
+     ],
+     "label": "beaten at Romani",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 12,
+    "day": 7,
+    "end": {
+     "year": 1916,
+     "month": 8,
+     "day": 5
+    }
+   },
+   "camera": {
+    "center": [
+     41.0,
+     28.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "role": "Mesopotamia and Egypt",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "besiegers at Kut",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Hejaz",
+     "wikidata": "Q956357",
+     "role": "declared June 1916",
+     "show": true
+    },
+    {
+     "name": "Siege of Kut",
+     "wikidata": "Q815166",
+     "role": "7 December 1915 – 29 April 1916"
+    },
+    {
+     "name": "Arab Revolt",
+     "wikidata": "Q239060",
+     "role": "from June 1916"
+    },
+    {
+     "name": "Battle of Mecca (1916)",
+     "wikidata": "Q2089020",
+     "role": "10 June – 4 July 1916"
+    },
+    {
+     "name": "Battle of Romani",
+     "wikidata": "Q2722527",
+     "role": "3–5 August 1916"
+    }
+   ],
+   "features": {
+    "kut": {
+     "active": true,
+     "state": "captured",
+     "by": "central",
+     "label": "Kut (surrendered, April 1916)"
+    },
+    "baghdad": {
+     "active": true
+    },
+    "mecca": {
+     "active": true
+    },
+    "romani": {
+     "active": true,
+     "state": "contested"
+    },
+    "r-kut": {
+     "active": true,
+     "line": [
+      [
+       47.8091,
+       30.4952
+      ],
+      [
+       47.6051,
+       30.7478
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.3172,
+       31.2801
+      ],
+      [
+       47.2338,
+       31.5601
+      ],
+      [
+       47.15,
+       31.84
+      ],
+      [
+       46.9257,
+       32.1202
+      ],
+      [
+       46.7,
+       32.4
+      ],
+      [
+       46.4085,
+       32.4359
+      ],
+      [
+       46.1167,
+       32.471
+      ],
+      [
+       45.8247,
+       32.5056
+      ]
+     ]
+    },
+    "r-sinai": {
+     "active": true,
+     "line": [
+      [
+       32.5371,
+       29.9745
+      ],
+      [
+       32.5738,
+       30.3137
+      ],
+      [
+       32.6108,
+       30.6528
+      ],
+      [
+       32.648,
+       30.992
+      ],
+      [
+       33.0442,
+       31.0678
+      ],
+      [
+       33.4409,
+       31.1423
+      ],
+      [
+       33.8383,
+       31.2156
+      ],
+      [
+       34.2364,
+       31.2877
+      ]
+     ]
+    },
+    "basra": {
+     "active": true
+    },
+    "suez": {
+     "active": true
+    }
+   },
+   "entry": 30
+  },
+  {
+   "id": "verdun-somme",
+   "title": "Verdun and the Somme",
+   "time": "21 February – 18 December 1916",
+   "narrative": "In February 1916 Germany attacked the French at Verdun, and the battle lasted until December. It cost between 700,000 and 975,000 casualties on the two sides, more of them French, and became the symbol of French endurance. On 1 July the British and French opened the Somme offensive further west, and on its first day the British army suffered 57,500 casualties, 19,200 of them dead, its worst day. By November the Somme had cost about 420,000 British, 200,000 French and 500,000 German casualties. The front scarcely moved.",
+   "positions": {
+    "de-verdun": {
+     "at": [
+      5.504533,
+      49.226046
+     ],
+     "state": "engaged"
+    },
+    "fr-verdun": {
+     "at": [
+      5.311816,
+      49.18108
+     ],
+     "state": "engaged"
+    },
+    "bef-somme": {
+     "at": [
+      2.641518,
+      50.01556
+     ],
+     "state": "engaged"
+    },
+    "ind-force": {
+     "state": "hidden"
+    },
+    "tr-iraq": {
+     "state": "hidden"
+    },
+    "arab-army": {
+     "state": "hidden"
+    },
+    "egy-force": {
+     "state": "hidden"
+    },
+    "tr-sinai": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "de-verdun",
+     "type": "attack",
+     "path": [
+      [
+       5.724781,
+       49.297992
+      ],
+      [
+       5.504533,
+       49.226046
+      ]
+     ],
+     "label": "February: the German attack",
+     "conjectural": true
+    },
+    {
+     "unit": "bef-somme",
+     "type": "attack",
+     "path": [
+      [
+       2.347613,
+       49.997574
+      ],
+      [
+       2.641518,
+       50.01556
+      ]
+     ],
+     "label": "1 July: the Somme",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      1.857772,
+      49.655832
+     ],
+     "text": "1 July: 19,200 British dead in a day",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 2,
+    "day": 21,
+    "end": {
+     "year": 1916,
+     "month": 12,
+     "day": 18
+    }
+   },
+   "camera": {
+    "center": [
+     3.9,
+     49.7
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "attacked at Verdun",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "role": "defended Verdun",
+     "show": true
+    },
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "role": "the Somme offensive",
+     "show": true
+    },
+    {
+     "name": "Battle of Verdun",
+     "wikidata": "Q130847",
+     "role": "21 February – 18 December 1916"
+    },
+    {
+     "name": "Battle of the Somme",
+     "wikidata": "Q132568",
+     "role": "1 July – 17 November 1916"
+    }
+   ],
+   "features": {
+    "verdun": {
+     "active": true,
+     "state": "contested"
+    },
+    "somme": {
+     "active": true,
+     "state": "contested"
+    },
+    "front-1914": {
+     "active": true
+    },
+    "kut": {
+     "state": null
+    },
+    "r-kut": {
+     "active": false
+    },
+    "r-sinai": {
+     "active": false
+    }
+   },
+   "entry": 31
+  },
+  {
+   "id": "jutland",
+   "title": "Jutland",
+   "time": "31 May – 1 June 1916",
+   "narrative": "The German High Seas Fleet put to sea hoping to lure part of the British Grand Fleet into a trap, using Franz Hipper's battlecruisers as bait and submarines laid across the likely approaches. British signal intelligence gave the plan away, and Admiral Jellicoe sailed with the whole Grand Fleet to meet Beatty. Off Denmark's Jutland coast the two fleets fought three engagements amid much manoeuvring. It was the biggest naval battle of the war and the only full clash of battleships. The Germans inflicted more damage than they took, but the High Seas Fleet was afterwards confined to port.",
+   "positions": {
+    "grand-fleet": {
+     "at": [
+      5.9,
+      56.7
+     ]
+    },
+    "hsf": {
+     "at": [
+      5.9,
+      56.7
+     ]
+    },
+    "de-verdun": {
+     "state": "hidden"
+    },
+    "fr-verdun": {
+     "state": "hidden"
+    },
+    "bef-somme": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "grand-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -3.249862,
+       58.931013
+      ],
+      [
+       -1.0,
+       58.0
+      ],
+      [
+       2.5,
+       57.3
+      ],
+      [
+       5.9,
+       56.7
+      ]
+     ],
+     "label": "Jellicoe from the north",
+     "conjectural": true
+    },
+    {
+     "unit": "hsf",
+     "type": "sail",
+     "path": [
+      [
+       7.955009,
+       53.617812
+      ],
+      [
+       7.6,
+       54.0
+      ],
+      [
+       7.0,
+       55.0
+      ],
+      [
+       6.4,
+       56.0
+      ],
+      [
+       5.9,
+       56.7
+      ]
+     ],
+     "label": "Scheer from the Jade",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 5,
+    "day": 31,
+    "end": {
+     "year": 1916,
+     "month": 6,
+     "day": 1
+    }
+   },
+   "camera": {
+    "center": [
+     3.5,
+     56.4
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "role": "Grand Fleet under Jellicoe",
+     "show": true
+    },
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "High Seas Fleet under Scheer",
+     "show": true
+    },
+    {
+     "name": "Battle of Jutland",
+     "wikidata": "Q156554",
+     "role": "the only full battleship clash"
+    }
+   ],
+   "features": {
+    "jutland-site": {
+     "active": true
+    },
+    "r-gf": {
+     "active": true,
+     "line": [
+      [
+       -3.0758,
+       58.895
+      ],
+      [
+       -2.0247,
+       58.4517
+      ],
+      [
+       -1.0,
+       58.0
+      ],
+      [
+       0.1816,
+       57.7774
+      ],
+      [
+       1.3484,
+       57.544
+      ],
+      [
+       2.5,
+       57.3
+      ],
+      [
+       3.6455,
+       57.1103
+      ],
+      [
+       4.7789,
+       56.9102
+      ],
+      [
+       5.9,
+       56.7
+      ]
+     ]
+    },
+    "r-hsf": {
+     "active": true,
+     "line": [
+      [
+       8.1063,
+       53.5279
+      ],
+      [
+       7.6,
+       54.0
+      ],
+      [
+       7.3037,
+       54.5004
+      ],
+      [
+       7.0,
+       55.0
+      ],
+      [
+       6.7038,
+       55.5004
+      ],
+      [
+       6.4,
+       56.0
+      ],
+      [
+       5.9,
+       56.7
+      ]
+     ]
+    },
+    "verdun": {
+     "state": null
+    },
+    "somme": {
+     "state": null
+    }
+   },
+   "entry": 35
+  },
+  {
+   "id": "brusilov-romania",
+   "title": "The Brusilov offensive and Romania",
+   "time": "June – December 1916",
+   "narrative": "On 4 June Brusilov's armies attacked the Austro-Hungarians in eastern Galicia, took Lutsk, Brody, Kolomyia and Chernivtsi and reached the Carpathian foothills. The offensive eased pressure on Verdun and on the Italians, and wrecked the Austro-Hungarian army and the Russian army alike. It also drew Romania into the war: on 27 August the Romanians invaded Transylvania, but the new German Ninth Army under Falkenhayn drove them back, while Germans, Bulgarians and Turks overran Dobruja and Giurgiu. Bucharest surrendered on 6 December.",
+   "positions": {
+    "ru-sw-n": {
+     "at": [
+      25.14379,
+      50.0833
+     ]
+    },
+    "ru-sw-s": {
+     "at": [
+      25.03805,
+      48.52592
+     ]
+    },
+    "ro-army": {
+     "at": [
+      25.61057,
+      45.65251
+     ]
+    },
+    "de-9th": {
+     "at": [
+      25.850781,
+      44.571038
+     ]
+    },
+    "grand-fleet": {
+     "state": "hidden"
+    },
+    "hsf": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-sw-n",
+     "type": "march",
+     "path": [
+      [
+       26.4,
+       50.6
+      ],
+      [
+       25.32008,
+       50.74507
+      ],
+      [
+       25.14379,
+       50.0833
+      ]
+     ],
+     "label": "Lutsk and Brody",
+     "conjectural": true
+    },
+    {
+     "unit": "ru-sw-s",
+     "type": "march",
+     "path": [
+      [
+       26.5,
+       48.2
+      ],
+      [
+       25.93765,
+       48.28647
+      ],
+      [
+       25.03805,
+       48.52592
+      ]
+     ],
+     "label": "Chernivtsi and Kolomyia",
+     "conjectural": true
+    },
+    {
+     "unit": "ro-army",
+     "type": "advance",
+     "path": [
+      [
+       25.4,
+       45.3
+      ],
+      [
+       25.61057,
+       45.65251
+      ]
+     ],
+     "label": "27 August: into Transylvania",
+     "conjectural": true
+    },
+    {
+     "unit": "de-9th",
+     "type": "march",
+     "path": [
+      [
+       25.481913,
+       45.706469
+      ],
+      [
+       25.3,
+       45.0
+      ],
+      [
+       25.850781,
+       44.571038
+      ]
+     ],
+     "label": "the Ninth Army",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 6,
+    "day": 4,
+    "end": {
+     "year": 1916,
+     "month": 12,
+     "day": 6
+    }
+   },
+   "camera": {
+    "center": [
+     25.8,
+     47.4
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "Brusilov's Southwestern Front",
+     "show": true
+    },
+    {
+     "name": "Austria-Hungary",
+     "wikidata": "Q28513",
+     "role": "badly weakened",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Romania",
+     "wikidata": "Q203493",
+     "role": "entered the war, 27 August",
+     "show": true
+    },
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "Ninth Army",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Bulgaria",
+     "wikidata": "Q147909",
+     "role": "overran Dobruja",
+     "show": true
+    },
+    {
+     "name": "Brusilov Offensive",
+     "wikidata": "Q221967",
+     "role": "June–September 1916"
+    }
+   ],
+   "features": {
+    "lutsk": {
+     "active": true
+    },
+    "chernivtsi": {
+     "active": true
+    },
+    "bucharest": {
+     "active": true
+    },
+    "r-brusilov-n": {
+     "active": true,
+     "line": [
+      [
+       26.4,
+       50.6
+      ],
+      [
+       25.8609,
+       50.6738
+      ],
+      [
+       25.3201,
+       50.7451
+      ],
+      [
+       25.2313,
+       50.4142
+      ],
+      [
+       25.1438,
+       50.0833
+      ]
+     ]
+    },
+    "r-brusilov-s": {
+     "active": true,
+     "line": [
+      [
+       26.5,
+       48.2
+      ],
+      [
+       26.2191,
+       48.2436
+      ],
+      [
+       25.9377,
+       48.2865
+      ],
+      [
+       25.4889,
+       48.4071
+      ],
+      [
+       25.0381,
+       48.5259
+      ]
+     ]
+    },
+    "r-romania": {
+     "active": true,
+     "line": [
+      [
+       25.4,
+       45.3
+      ],
+      [
+       25.505,
+       45.4763
+      ],
+      [
+       25.6106,
+       45.6525
+      ]
+     ]
+    },
+    "brusilov-gains": {
+     "active": true,
+     "area": [
+      [
+       25.6708,
+       50.7816
+      ],
+      [
+       26.2665,
+       48.2354
+      ],
+      [
+       26.1713,
+       48.1243
+      ],
+      [
+       26.0631,
+       48.0778
+      ],
+      [
+       25.8725,
+       48.0659
+      ],
+      [
+       24.8558,
+       48.3364
+      ],
+      [
+       24.7075,
+       48.4751
+      ],
+      [
+       24.6555,
+       49.2922
+      ],
+      [
+       24.7957,
+       50.1095
+      ],
+      [
+       24.9883,
+       50.8259
+      ],
+      [
+       25.1188,
+       50.9305
+      ],
+      [
+       25.2496,
+       50.9655
+      ],
+      [
+       25.5224,
+       50.9301
+      ]
+     ]
+    },
+    "romania-1916": {
+     "active": true,
+     "area": [
+      [
+       28.7699,
+       43.9209
+      ],
+      [
+       25.8851,
+       43.6327
+      ],
+      [
+       25.7018,
+       43.705
+      ],
+      [
+       24.6882,
+       44.7455
+      ],
+      [
+       24.6195,
+       44.8889
+      ],
+      [
+       24.6404,
+       44.9895
+      ],
+      [
+       24.8263,
+       45.1402
+      ],
+      [
+       25.8978,
+       45.36
+      ],
+      [
+       26.0994,
+       45.3606
+      ],
+      [
+       28.8223,
+       44.4169
+      ],
+      [
+       29.0087,
+       44.2603
+      ],
+      [
+       28.9863,
+       44.0553
+      ]
+     ]
+    },
+    "jutland-site": {
+     "active": false
+    },
+    "r-gf": {
+     "active": false
+    },
+    "r-hsf": {
+     "active": false
+    }
+   },
+   "entry": 36
+  },
+  {
+   "id": "revolution-us",
+   "title": "Revolution in Russia, America in the war",
+   "time": "January 1917 – March 1918",
+   "narrative": "Germany's unrestricted submarine campaign in early 1917 cost American lives and ships, and on 6 April the United States declared war as an Associated Power. It had under 300,000 men then, but 667,000 reached France by June 1918 and 2 million by November, held back by Pershing until they could fight as their own army. In Russia the Tsar abdicated in March 1917, the Bolsheviks took power in November and arranged an armistice in December. When German troops marched on across Ukraine, they accepted the Treaty of Brest-Litovsk on 3 March 1918, which gave up vast lands in the west.",
+   "positions": {
+    "ru-sw-n": {
+     "state": "hidden"
+    },
+    "ru-sw-s": {
+     "state": "hidden"
+    },
+    "ro-army": {
+     "state": "hidden"
+    },
+    "de-9th": {
+     "state": "hidden"
+    },
+    "aef-convoy": {
+     "at": [
+      -2.4,
+      47.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "aef-convoy",
+     "type": "sail",
+     "path": [
+      [
+       -73.881555,
+       40.6
+      ],
+      [
+       -60.0,
+       42.0
+      ],
+      [
+       -40.0,
+       45.0
+      ],
+      [
+       -20.0,
+       47.5
+      ],
+      [
+       -8.0,
+       47.3
+      ],
+      [
+       -2.4,
+       47.1
+      ]
+     ],
+     "label": "1917–18: to France",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      27.623152,
+      59.400408
+     ],
+     "text": "March 1917: troops refuse to fire; the Tsar abdicates",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1917,
+    "month": 1,
+    "end": {
+     "year": 1918,
+     "month": 3,
+     "day": 3
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     50.0
+    ],
+    "zoom": 3.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "declared war 6 April 1917",
+     "show": true
+    },
+    {
+     "name": "Russian Republic",
+     "wikidata": "Q139319",
+     "role": "March–November 1917",
+     "show": true
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "role": "Bolshevik government",
+     "show": true
+    },
+    {
+     "name": "Treaty of Brest-Litovsk",
+     "wikidata": "Q122371",
+     "role": "3 March 1918"
+    }
+   ],
+   "features": {
+    "brest-litovsk": {
+     "active": true
+    },
+    "r-aef": {
+     "active": true,
+     "line": [
+      [
+       -74.0,
+       40.6
+      ],
+      [
+       -72.8599,
+       40.7807
+      ],
+      [
+       -71.7137,
+       40.9501
+      ],
+      [
+       -70.5618,
+       41.1082
+      ],
+      [
+       -69.4046,
+       41.2547
+      ],
+      [
+       -68.2424,
+       41.3895
+      ],
+      [
+       -67.0755,
+       41.5126
+      ],
+      [
+       -65.9044,
+       41.6239
+      ],
+      [
+       -64.7295,
+       41.7233
+      ],
+      [
+       -63.5512,
+       41.8106
+      ],
+      [
+       -62.3699,
+       41.8859
+      ],
+      [
+       -61.186,
+       41.949
+      ],
+      [
+       -60.0,
+       42.0
+      ],
+      [
+       -58.8862,
+       42.2702
+      ],
+      [
+       -57.7629,
+       42.5296
+      ],
+      [
+       -56.6305,
+       42.7779
+      ],
+      [
+       -55.4892,
+       43.015
+      ],
+      [
+       -54.3392,
+       43.2406
+      ],
+      [
+       -53.181,
+       43.4546
+      ],
+      [
+       -52.0147,
+       43.6569
+      ],
+      [
+       -50.8408,
+       43.8472
+      ],
+      [
+       -49.6596,
+       44.0254
+      ],
+      [
+       -48.4715,
+       44.1914
+      ],
+      [
+       -47.2769,
+       44.345
+      ],
+      [
+       -46.0764,
+       44.4861
+      ],
+      [
+       -44.8703,
+       44.6146
+      ],
+      [
+       -43.6591,
+       44.7303
+      ],
+      [
+       -42.4433,
+       44.8332
+      ],
+      [
+       -41.2234,
+       44.9231
+      ],
+      [
+       -40.0,
+       45.0
+      ],
+      [
+       -38.8127,
+       45.2558
+      ],
+      [
+       -37.615,
+       45.4993
+      ],
+      [
+       -36.4071,
+       45.7301
+      ],
+      [
+       -35.1894,
+       45.948
+      ],
+      [
+       -33.9625,
+       46.153
+      ],
+      [
+       -32.7266,
+       46.3447
+      ],
+      [
+       -31.4824,
+       46.523
+      ],
+      [
+       -30.2303,
+       46.6878
+      ],
+      [
+       -28.9708,
+       46.8388
+      ],
+      [
+       -27.7046,
+       46.9759
+      ],
+      [
+       -26.4322,
+       47.0989
+      ],
+      [
+       -25.1543,
+       47.2079
+      ],
+      [
+       -23.8714,
+       47.3025
+      ],
+      [
+       -22.5843,
+       47.3828
+      ],
+      [
+       -21.2936,
+       47.4487
+      ],
+      [
+       -20.0,
+       47.5
+      ],
+      [
+       -18.7993,
+       47.5365
+      ],
+      [
+       -17.5973,
+       47.5604
+      ],
+      [
+       -16.3944,
+       47.5718
+      ],
+      [
+       -15.1913,
+       47.5706
+      ],
+      [
+       -13.9886,
+       47.5568
+      ],
+      [
+       -12.7867,
+       47.5304
+      ],
+      [
+       -11.5864,
+       47.4915
+      ],
+      [
+       -10.3881,
+       47.4401
+      ],
+      [
+       -9.1925,
+       47.3763
+      ],
+      [
+       -8.0,
+       47.3
+      ],
+      [
+       -6.8771,
+       47.2819
+      ],
+      [
+       -5.7552,
+       47.2528
+      ],
+      [
+       -4.6347,
+       47.2127
+      ],
+      [
+       -3.5162,
+       47.1618
+      ],
+      [
+       -2.4,
+       47.1
+      ]
+     ]
+    },
+    "ceded-1918": {
+     "active": true,
+     "area": [
+      [
+       30.7331,
+       50.4288
+      ],
+      [
+       30.644,
+       50.3389
+      ],
+      [
+       30.5232,
+       50.3152
+      ],
+      [
+       30.4399,
+       50.3264
+      ],
+      [
+       23.5891,
+       51.9564
+      ],
+      [
+       23.4656,
+       52.0188
+      ],
+      [
+       23.4377,
+       52.0913
+      ],
+      [
+       23.8582,
+       56.9567
+      ],
+      [
+       24.491,
+       59.4558
+      ],
+      [
+       24.5534,
+       59.5256
+      ],
+      [
+       24.6333,
+       59.5573
+      ],
+      [
+       24.7821,
+       59.5711
+      ],
+      [
+       24.9215,
+       59.5414
+      ],
+      [
+       30.1712,
+       57.0976
+      ],
+      [
+       30.2324,
+       57.0468
+      ],
+      [
+       31.2191,
+       52.3154
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "palestine-baghdad",
+   "title": "Baghdad and Jerusalem",
+   "time": "March – December 1917",
+   "narrative": "Reorganised after Kut, British imperial forces took Baghdad on 11 March 1917. Further west the Egyptian Expeditionary Force, which had crossed Sinai after Romani, was halted at Gaza in March and April by German and Ottoman troops. At the end of October General Allenby won at Beersheba, defeated two Ottoman armies within weeks at Mughar Ridge, and took Jerusalem early in December. The Ottoman command was reshuffled, Falkenhayn giving way to Liman von Sanders.",
+   "positions": {
+    "mesopotamia-force": {
+     "at": [
+      44.301135,
+      33.252211
+     ]
+    },
+    "egy-force": {
+     "at": [
+      35.162315,
+      31.742877
+     ]
+    },
+    "tr-palestine": {
+     "at": [
+      34.648021,
+      31.51287
+     ],
+     "state": "engaged"
+    },
+    "aef-convoy": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "mesopotamia-force",
+     "type": "march",
+     "path": [
+      [
+       45.82472,
+       32.50556
+      ],
+      [
+       45.0,
+       32.9
+      ],
+      [
+       44.301135,
+       33.252211
+      ]
+     ],
+     "label": "March: Baghdad",
+     "conjectural": true
+    },
+    {
+     "unit": "egy-force",
+     "type": "march",
+     "path": [
+      [
+       32.616527,
+       31.01898
+      ],
+      [
+       34.23636,
+       31.28771
+      ],
+      [
+       34.45814,
+       31.51287
+      ],
+      [
+       34.79971,
+       31.24977
+      ],
+      [
+       34.95,
+       31.55
+      ],
+      [
+       35.162315,
+       31.742877
+      ]
+     ],
+     "label": "Gaza, Beersheba, Jerusalem",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1917,
+    "month": 3,
+    "end": {
+     "year": 1917,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     40.5,
+     32.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "role": "Allenby; Mesopotamia",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "Yildirim Army Group",
+     "show": true
+    },
+    {
+     "name": "Capture of Baghdad (1917)",
+     "wikidata": "Q2665637",
+     "role": "8–11 March 1917"
+    },
+    {
+     "name": "Battle of Beersheba",
+     "wikidata": "Q2665626",
+     "role": "31 October 1917"
+    }
+   ],
+   "features": {
+    "jerusalem": {
+     "active": true,
+     "state": "captured",
+     "by": "allies",
+     "label": "Jerusalem (taken December 1917)"
+    },
+    "gaza": {
+     "active": true
+    },
+    "beersheba": {
+     "active": true
+    },
+    "baghdad": {
+     "active": true,
+     "state": "captured",
+     "by": "allies",
+     "label": "Baghdad (taken March 1917)"
+    },
+    "r-kut-baghdad": {
+     "active": true,
+     "line": [
+      [
+       45.8247,
+       32.5056
+      ],
+      [
+       45.5506,
+       32.6376
+      ],
+      [
+       45.2757,
+       32.7691
+      ],
+      [
+       45.0,
+       32.9
+      ],
+      [
+       44.6943,
+       33.1035
+      ],
+      [
+       44.3872,
+       33.3062
+      ]
+     ]
+    },
+    "r-palestine": {
+     "active": true,
+     "line": [
+      [
+       34.2364,
+       31.2877
+      ],
+      [
+       34.4581,
+       31.5129
+      ],
+      [
+       34.6292,
+       31.3814
+      ],
+      [
+       34.7997,
+       31.2498
+      ],
+      [
+       34.95,
+       31.55
+      ],
+      [
+       35.2258,
+       31.7788
+      ]
+     ]
+    },
+    "kut": {
+     "active": true
+    },
+    "brest-litovsk": {
+     "active": false
+    },
+    "r-aef": {
+     "active": false
+    }
+   },
+   "entry": 52
+  },
+  {
+   "id": "caporetto",
+   "title": "Caporetto",
+   "time": "24 October – 19 November 1917",
+   "narrative": "Near Kobarid, Austro-Hungarian forces reinforced by German units broke into the Italian line on the Isonzo, using stormtrooper infiltration and poison gas, and routed the Italian Second Army. The rest of the Italian army fell back 150 kilometres to the Piave. Its strength dropped from 1,800,000 men to 1,000,000, and Prime Minister Boselli's government fell. On the Piave the Italians, helped by Allied divisions, held the line for the winter.",
+   "positions": {
+    "de-ah-caporetto": {
+     "at": [
+      12.5,
+      45.85
+     ]
+    },
+    "it-army": {
+     "at": [
+      12.196803,
+      45.746041
+     ]
+    },
+    "mesopotamia-force": {
+     "state": "hidden"
+    },
+    "tr-palestine": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "de-ah-caporetto",
+     "type": "attack",
+     "path": [
+      [
+       13.60351,
+       46.24142
+      ],
+      [
+       13.23584,
+       46.06346
+      ],
+      [
+       12.65972,
+       45.95625
+      ],
+      [
+       12.5,
+       45.85
+      ]
+     ],
+     "label": "breakthrough and pursuit",
+     "conjectural": true
+    },
+    {
+     "unit": "it-army",
+     "type": "retreat",
+     "path": [
+      [
+       13.573497,
+       45.908157
+      ],
+      [
+       13.2,
+       45.9
+      ],
+      [
+       12.8,
+       45.8
+      ],
+      [
+       12.196803,
+       45.746041
+      ]
+     ],
+     "label": "150 km to the Piave",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1917,
+    "month": 10,
+    "day": 24,
+    "end": {
+     "year": 1917,
+     "month": 11,
+     "day": 19
+    }
+   },
+   "camera": {
+    "center": [
+     12.9,
+     46.0
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Italy",
+     "wikidata": "Q172579",
+     "role": "the Second Army routed",
+     "show": true
+    },
+    {
+     "name": "Austria-Hungary",
+     "wikidata": "Q28513",
+     "role": "with German units",
+     "show": true
+    },
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "stormtroopers and gas",
+     "show": true
+    },
+    {
+     "name": "Battle of Caporetto",
+     "wikidata": "Q242644",
+     "role": "the Twelfth Battle of the Isonzo"
+    }
+   ],
+   "features": {
+    "caporetto-site": {
+     "active": true
+    },
+    "udine": {
+     "active": true
+    },
+    "isonzo-front": {
+     "active": false
+    },
+    "piave-front": {
+     "active": true,
+     "area": [
+      [
+       [
+        12.7521,
+        45.5437
+       ],
+       [
+        12.7102,
+        45.5256
+       ],
+       [
+        12.6624,
+        45.5335
+       ],
+       [
+        12.4603,
+        45.685
+       ],
+       [
+        12.2754,
+        45.759
+       ],
+       [
+        12.0205,
+        45.81
+       ],
+       [
+        12.0177,
+        45.8119
+       ],
+       [
+        11.8244,
+        45.8387
+       ],
+       [
+        11.8189,
+        45.8419
+       ],
+       [
+        11.8141,
+        45.8426
+       ],
+       [
+        11.8093,
+        45.8476
+       ],
+       [
+        11.7958,
+        45.8556
+       ],
+       [
+        11.7872,
+        45.8707
+       ],
+       [
+        11.7867,
+        45.8712
+       ],
+       [
+        11.7867,
+        45.8716
+       ],
+       [
+        11.7865,
+        45.8719
+       ],
+       [
+        11.7867,
+        45.8725
+       ],
+       [
+        11.7864,
+        46.1088
+       ],
+       [
+        11.8041,
+        46.1318
+       ],
+       [
+        11.8373,
+        46.1441
+       ],
+       [
+        11.8861,
+        46.1374
+       ],
+       [
+        11.9136,
+        46.1088
+       ],
+       [
+        11.9145,
+        45.914
+       ],
+       [
+        12.0637,
+        45.8939
+       ],
+       [
+        12.0663,
+        45.8926
+       ],
+       [
+        12.3179,
+        45.8432
+       ],
+       [
+        12.3194,
+        45.8425
+       ],
+       [
+        12.3205,
+        45.8426
+       ],
+       [
+        12.5321,
+        45.759
+       ],
+       [
+        12.5342,
+        45.7571
+       ],
+       [
+        12.5376,
+        45.7565
+       ],
+       [
+        12.7471,
+        45.6006
+       ],
+       [
+        12.7642,
+        45.5683
+       ]
+      ]
+     ]
+    },
+    "italy-lost": {
+     "active": true,
+     "area": [
+      [
+       12.4867,
+       45.6452
+      ],
+      [
+       12.3947,
+       45.6492
+      ],
+      [
+       12.3424,
+       45.6725
+      ],
+      [
+       12.3074,
+       45.7083
+      ],
+      [
+       12.2987,
+       45.7725
+      ],
+      [
+       12.5767,
+       46.0475
+      ],
+      [
+       13.6178,
+       46.321
+      ],
+      [
+       13.708,
+       46.3124
+      ],
+      [
+       13.7758,
+       46.2705
+      ],
+      [
+       13.7983,
+       46.2095
+      ],
+      [
+       13.7803,
+       45.9393
+      ],
+      [
+       13.7671,
+       45.9004
+      ],
+      [
+       13.7124,
+       45.8549
+      ]
+     ]
+    },
+    "trieste": {
+     "active": true
+    },
+    "gorizia": {
+     "state": "captured",
+     "by": "central",
+     "label": "Gorizia (lost, October 1917)"
+    },
+    "r-kut-baghdad": {
+     "active": false
+    },
+    "r-palestine": {
+     "active": false
+    }
+   },
+   "entry": 63
+  },
+  {
+   "id": "spring-offensive",
+   "title": "The German spring offensive",
+   "time": "21 March – 18 July 1918",
+   "narrative": "With Russia out of the war, Ludendorff gambled on a final blow in the west before American strength arrived. Operation Michael opened on 21 March 1918 against the British near Saint-Quentin and advanced 60 kilometres, an unprecedented distance, before running out of supplies across shell-torn ground, for Germany had no tanks or motor transport to follow up. Operation Georgette then aimed at the Channel ports, and Blücher and Yorck pressed towards Paris. On 15 July Germany attacked on the Marne to encircle Reims, and the counter-attack that answered it started the Allied victory.",
+   "positions": {
+    "de-west": {
+     "at": [
+      2.714507,
+      49.89417
+     ]
+    },
+    "de-marne": {
+     "at": [
+      3.598015,
+      49.05635
+     ]
+    },
+    "de-georgette": {
+     "at": [
+      2.496248,
+      50.637718
+     ]
+    },
+    "de-ah-caporetto": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "de-west",
+     "type": "attack",
+     "path": [
+      [
+       3.538716,
+       49.864516
+      ],
+      [
+       3.2,
+       49.85
+      ],
+      [
+       2.714507,
+       49.89417
+      ]
+     ],
+     "label": "Michael: 60 km in a fortnight",
+     "conjectural": true
+    },
+    {
+     "unit": "de-marne",
+     "type": "attack",
+     "path": [
+      [
+       3.53483,
+       49.419733
+      ],
+      [
+       3.55,
+       49.2
+      ],
+      [
+       3.598015,
+       49.05635
+      ]
+     ],
+     "label": "15 July: Reims",
+     "conjectural": true
+    },
+    {
+     "unit": "de-georgette",
+     "type": "attack",
+     "path": [
+      [
+       2.978453,
+       50.63657
+      ],
+      [
+       2.8,
+       50.55
+      ],
+      [
+       2.496248,
+       50.637718
+      ]
+     ],
+     "label": "Georgette: the Channel ports",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1918,
+    "month": 3,
+    "day": 21,
+    "end": {
+     "year": 1918,
+     "month": 7,
+     "day": 18
+    }
+   },
+   "camera": {
+    "center": [
+     3.4,
+     49.9
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "Ludendorff's offensives",
+     "show": true
+    },
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "role": "struck first at Saint-Quentin",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "role": "Second Marne",
+     "show": true
+    },
+    {
+     "name": "Operation Michael",
+     "wikidata": "Q152008",
+     "role": "21 March – 5 April 1918"
+    },
+    {
+     "name": "Second Battle of the Marne",
+     "wikidata": "Q876417",
+     "role": "the last German offensive"
+    }
+   ],
+   "features": {
+    "michael-site": {
+     "active": true
+    },
+    "marne-1918-site": {
+     "active": true
+    },
+    "amiens": {
+     "active": true
+    },
+    "saint-quentin": {
+     "active": true
+    },
+    "gains-1918": {
+     "active": true,
+     "area": [
+      [
+       [
+        3.3387,
+        48.9463
+       ],
+       [
+        3.2481,
+        49.0087
+       ],
+       [
+        3.162,
+        49.3894
+       ],
+       [
+        3.2174,
+        49.4644
+       ],
+       [
+        3.2737,
+        49.4858
+       ],
+       [
+        3.3708,
+        49.488
+       ],
+       [
+        4.0765,
+        49.3617
+       ],
+       [
+        4.1599,
+        49.3262
+       ],
+       [
+        4.1959,
+        49.244
+       ],
+       [
+        4.129,
+        49.1705
+       ],
+       [
+        3.7341,
+        48.9849
+       ],
+       [
+        3.4379,
+        48.9403
+       ]
+      ],
+      [
+       [
+        3.0592,
+        49.4797
+       ],
+       [
+        2.9616,
+        49.4756
+       ],
+       [
+        2.5326,
+        49.5409
+       ],
+       [
+        2.4327,
+        49.5851
+       ],
+       [
+        2.4052,
+        49.6615
+       ],
+       [
+        2.4848,
+        50.0174
+       ],
+       [
+        2.5515,
+        50.0888
+       ],
+       [
+        2.6115,
+        50.1067
+       ],
+       [
+        2.7098,
+        50.1029
+       ],
+       [
+        3.3477,
+        49.9473
+       ],
+       [
+        3.4261,
+        49.9073
+       ],
+       [
+        3.455,
+        49.8457
+       ],
+       [
+        3.441,
+        49.8034
+       ],
+       [
+        3.1364,
+        49.5188
+       ]
+      ]
+     ]
+    },
+    "front-1918": {
+     "active": true,
+     "area": [
+      [
+       [
+        3.426,
+        48.994
+       ],
+       [
+        3.3782,
+        48.9942
+       ],
+       [
+        3.374,
+        48.9965
+       ],
+       [
+        3.3688,
+        48.9966
+       ],
+       [
+        3.3506,
+        49.0093
+       ],
+       [
+        3.3298,
+        49.0207
+       ],
+       [
+        3.3293,
+        49.0242
+       ],
+       [
+        3.3257,
+        49.0267
+       ],
+       [
+        3.2247,
+        49.4155
+       ],
+       [
+        2.9673,
+        49.5013
+       ],
+       [
+        2.5284,
+        49.5993
+       ],
+       [
+        2.5276,
+        49.5998
+       ],
+       [
+        2.5269,
+        49.5999
+       ],
+       [
+        2.5246,
+        49.6019
+       ],
+       [
+        2.4954,
+        49.6222
+       ],
+       [
+        2.4936,
+        49.6294
+       ],
+       [
+        2.4893,
+        49.6332
+       ],
+       [
+        2.4881,
+        49.6512
+       ],
+       [
+        2.4876,
+        49.6531
+       ],
+       [
+        2.4879,
+        49.6535
+       ],
+       [
+        2.4671,
+        49.9582
+       ],
+       [
+        2.4675,
+        49.9587
+       ],
+       [
+        2.4673,
+        49.9591
+       ],
+       [
+        2.6196,
+        50.2136
+       ],
+       [
+        2.716,
+        50.6085
+       ],
+       [
+        2.7162,
+        50.6087
+       ],
+       [
+        2.7161,
+        50.6089
+       ],
+       [
+        2.8593,
+        50.8482
+       ],
+       [
+        2.6679,
+        51.1174
+       ],
+       [
+        2.6713,
+        51.1486
+       ],
+       [
+        2.7018,
+        51.1734
+       ],
+       [
+        2.766,
+        51.1826
+       ],
+       [
+        2.8218,
+        51.1607
+       ],
+       [
+        3.0281,
+        50.8719
+       ],
+       [
+        3.034,
+        50.8418
+       ],
+       [
+        3.0343,
+        50.841
+       ],
+       [
+        3.0342,
+        50.8408
+       ],
+       [
+        3.0342,
+        50.8408
+       ],
+       [
+        3.0342,
+        50.8408
+       ],
+       [
+        2.88,
+        50.5817
+       ],
+       [
+        2.7832,
+        50.1915
+       ],
+       [
+        2.7829,
+        50.1911
+       ],
+       [
+        2.783,
+        50.1907
+       ],
+       [
+        2.6332,
+        49.9388
+       ],
+       [
+        2.651,
+        49.6841
+       ],
+       [
+        3.0274,
+        49.601
+       ],
+       [
+        3.03,
+        49.5995
+       ],
+       [
+        3.3381,
+        49.498
+       ],
+       [
+        3.3571,
+        49.4833
+       ],
+       [
+        3.3777,
+        49.4691
+       ],
+       [
+        3.3782,
+        49.4671
+       ],
+       [
+        3.3791,
+        49.4664
+       ],
+       [
+        3.3789,
+        49.4646
+       ],
+       [
+        3.4688,
+        49.1136
+       ],
+       [
+        3.9272,
+        49.2019
+       ],
+       [
+        3.9302,
+        49.2019
+       ],
+       [
+        3.9318,
+        49.2026
+       ],
+       [
+        4.9829,
+        49.3528
+       ],
+       [
+        5.0003,
+        49.3507
+       ],
+       [
+        5.0176,
+        49.3527
+       ],
+       [
+        5.0434,
+        49.3454
+       ],
+       [
+        5.0452,
+        49.3452
+       ],
+       [
+        5.0456,
+        49.3448
+       ],
+       [
+        5.3833,
+        49.2494
+       ],
+       [
+        5.3996,
+        49.2382
+       ],
+       [
+        5.4188,
+        49.2298
+       ],
+       [
+        5.424,
+        49.2216
+       ],
+       [
+        5.427,
+        49.2195
+       ],
+       [
+        5.4269,
+        49.2169
+       ],
+       [
+        5.6003,
+        48.9413
+       ],
+       [
+        6.0331,
+        49.0028
+       ],
+       [
+        6.0352,
+        49.0025
+       ],
+       [
+        6.0371,
+        49.0033
+       ],
+       [
+        6.0662,
+        48.9987
+       ],
+       [
+        6.095,
+        48.9952
+       ],
+       [
+        6.0966,
+        48.994
+       ],
+       [
+        6.0983,
+        48.9937
+       ],
+       [
+        6.4596,
+        48.737
+       ],
+       [
+        7.0578,
+        48.3379
+       ],
+       [
+        7.0654,
+        48.3254
+       ],
+       [
+        7.0779,
+        48.315
+       ],
+       [
+        7.3716,
+        47.6274
+       ],
+       [
+        7.5477,
+        47.5433
+       ],
+       [
+        7.579,
+        47.5079
+       ],
+       [
+        7.5721,
+        47.4769
+       ],
+       [
+        7.541,
+        47.4537
+       ],
+       [
+        7.4806,
+        47.4477
+       ],
+       [
+        7.2638,
+        47.5526
+       ],
+       [
+        7.2611,
+        47.5528
+       ],
+       [
+        7.2582,
+        47.5553
+       ],
+       [
+        7.2408,
+        47.5637
+       ],
+       [
+        7.2295,
+        47.5797
+       ],
+       [
+        7.2231,
+        47.5852
+       ],
+       [
+        6.9278,
+        48.2718
+       ],
+       [
+        6.3423,
+        48.6618
+       ],
+       [
+        6.3407,
+        48.6644
+       ],
+       [
+        6.0217,
+        48.8919
+       ],
+       [
+        5.5514,
+        48.826
+       ],
+       [
+        5.5407,
+        48.828
+       ],
+       [
+        5.5336,
+        48.8271
+       ],
+       [
+        5.5249,
+        48.831
+       ],
+       [
+        5.5056,
+        48.8346
+       ],
+       [
+        5.4907,
+        48.8462
+       ],
+       [
+        5.4816,
+        48.8502
+       ],
+       [
+        5.4779,
+        48.8561
+       ],
+       [
+        5.4748,
+        48.8585
+       ],
+       [
+        5.4747,
+        48.8612
+       ],
+       [
+        5.2875,
+        49.16
+       ],
+       [
+        4.9941,
+        49.2439
+       ],
+       [
+        3.9682,
+        49.0974
+       ],
+       [
+        3.9655,
+        49.0977
+       ]
+      ]
+     ]
+    },
+    "calais": {
+     "active": true
+    },
+    "front-1914": {
+     "active": false
+    },
+    "german-held": {
+     "active": false
+    },
+    "piave-front": {
+     "active": false
+    },
+    "italy-lost": {
+     "active": false
+    },
+    "ceded-1918": {
+     "active": false
+    }
+   },
+   "entry": 67
+  },
+  {
+   "id": "hundred-days",
+   "title": "The Hundred Days",
+   "time": "8 August – 8 October 1918",
+   "narrative": "The Allied counter-attack at Amiens on 8 August began what is called the Hundred Days Offensive, and German morale collapsed. By September the Germans had fallen back to the Hindenburg Line, and on 24 September the supreme command told Berlin that armistice talks were unavoidable. The final assault began with the Meuse-Argonne attack of American and French troops on 26 September, followed by the Belgian, French and British attacks at Ypres and St Quentin, and on 8 October British and Dominion troops pierced the Hindenburg Line at the Second Battle of Cambrai.",
+   "positions": {
+    "allies-west": {
+     "at": [
+      3.122271,
+      50.049845
+     ]
+    },
+    "aef-west": {
+     "at": [
+      5.14194,
+      49.344446
+     ]
+    },
+    "de-west": {
+     "state": "hidden"
+    },
+    "de-marne": {
+     "state": "hidden"
+    },
+    "de-georgette": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "allies-west",
+     "type": "advance",
+     "path": [
+      [
+       2.463223,
+       49.876184
+      ],
+      [
+       2.9,
+       49.9
+      ],
+      [
+       3.122271,
+       50.049845
+      ]
+     ],
+     "label": "8 August: Amiens, then the Hindenburg Line",
+     "conjectural": true
+    },
+    {
+     "unit": "aef-west",
+     "type": "attack",
+     "path": [
+      [
+       4.976538,
+       48.867806
+      ],
+      [
+       5.086806,
+       49.002704
+      ],
+      [
+       5.14194,
+       49.344446
+      ]
+     ],
+     "label": "26 September: Meuse-Argonne",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1918,
+    "month": 8,
+    "day": 8,
+    "end": {
+     "year": 1918,
+     "month": 10,
+     "day": 8
+    }
+   },
+   "camera": {
+    "center": [
+     3.9,
+     49.8
+    ],
+    "zoom": 6.7
+   },
+   "entities": [
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "role": "with Dominion troops",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "Meuse-Argonne, from 26 September",
+     "show": true
+    },
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "falling back",
+     "show": true
+    },
+    {
+     "name": "Hundred Days Offensive",
+     "wikidata": "Q1130507",
+     "role": "8 August – 11 November 1918"
+    },
+    {
+     "name": "Battle of Amiens (1918)",
+     "wikidata": "Q911448",
+     "role": "8 August"
+    },
+    {
+     "name": "Meuse-Argonne offensive",
+     "wikidata": "Q1926157",
+     "role": "from 26 September"
+    }
+   ],
+   "features": {
+    "amiens": {
+     "active": true
+    },
+    "cambrai": {
+     "active": true
+    },
+    "meuse-argonne-site": {
+     "active": true
+    },
+    "front-hindenburg": {
+     "active": true,
+     "area": [
+      [
+       [
+        4.1003,
+        49.346
+       ],
+       [
+        3.697,
+        49.3965
+       ],
+       [
+        3.6953,
+        49.3961
+       ],
+       [
+        3.6807,
+        49.3985
+       ],
+       [
+        3.669,
+        49.4
+       ],
+       [
+        3.6676,
+        49.4007
+       ],
+       [
+        3.3783,
+        49.4489
+       ],
+       [
+        3.3726,
+        49.4491
+       ],
+       [
+        3.3707,
+        49.4502
+       ],
+       [
+        3.3642,
+        49.4513
+       ],
+       [
+        3.3286,
+        49.4724
+       ],
+       [
+        3.3276,
+        49.4751
+       ],
+       [
+        3.3252,
+        49.4765
+       ],
+       [
+        3.221,
+        49.736
+       ],
+       [
+        3.1256,
+        49.926
+       ],
+       [
+        3.1244,
+        49.9267
+       ],
+       [
+        3.1211,
+        49.935
+       ],
+       [
+        3.1167,
+        49.9437
+       ],
+       [
+        3.1171,
+        49.945
+       ],
+       [
+        3.0233,
+        50.1782
+       ],
+       [
+        3.0226,
+        50.1787
+       ],
+       [
+        3.0198,
+        50.187
+       ],
+       [
+        3.0158,
+        50.197
+       ],
+       [
+        3.0162,
+        50.1979
+       ],
+       [
+        2.9206,
+        50.4831
+       ],
+       [
+        2.9186,
+        50.4847
+       ],
+       [
+        2.9175,
+        50.4924
+       ],
+       [
+        2.9152,
+        50.4992
+       ],
+       [
+        2.9162,
+        50.5014
+       ],
+       [
+        2.8678,
+        50.8362
+       ],
+       [
+        2.6679,
+        51.1174
+       ],
+       [
+        2.6713,
+        51.1486
+       ],
+       [
+        2.7018,
+        51.1734
+       ],
+       [
+        2.766,
+        51.1826
+       ],
+       [
+        2.8218,
+        51.1607
+       ],
+       [
+        3.0281,
+        50.8719
+       ],
+       [
+        3.0289,
+        50.8676
+       ],
+       [
+        3.032,
+        50.8652
+       ],
+       [
+        3.0845,
+        50.5048
+       ],
+       [
+        3.084,
+        50.5032
+       ],
+       [
+        3.1825,
+        50.2112
+       ],
+       [
+        3.1821,
+        50.2083
+       ],
+       [
+        3.2813,
+        49.9634
+       ],
+       [
+        3.2811,
+        49.9608
+       ],
+       [
+        3.3795,
+        49.7665
+       ],
+       [
+        3.3796,
+        49.7626
+       ],
+       [
+        3.4684,
+        49.5434
+       ],
+       [
+        3.7208,
+        49.5022
+       ],
+       [
+        3.7231,
+        49.5011
+       ],
+       [
+        4.1077,
+        49.454
+       ],
+       [
+        5.1006,
+        49.454
+       ],
+       [
+        5.127,
+        49.4467
+       ],
+       [
+        5.1528,
+        49.4416
+       ],
+       [
+        5.1566,
+        49.4386
+       ],
+       [
+        5.1591,
+        49.4379
+       ],
+       [
+        5.1607,
+        49.4353
+       ],
+       [
+        5.4141,
+        49.234
+       ],
+       [
+        5.4159,
+        49.2311
+       ],
+       [
+        5.4188,
+        49.2298
+       ],
+       [
+        5.6003,
+        48.9413
+       ],
+       [
+        6.0331,
+        49.0028
+       ],
+       [
+        6.0352,
+        49.0025
+       ],
+       [
+        6.0371,
+        49.0033
+       ],
+       [
+        6.0662,
+        48.9987
+       ],
+       [
+        6.095,
+        48.9952
+       ],
+       [
+        6.0966,
+        48.994
+       ],
+       [
+        6.0983,
+        48.9937
+       ],
+       [
+        6.4596,
+        48.737
+       ],
+       [
+        7.0578,
+        48.3379
+       ],
+       [
+        7.0654,
+        48.3254
+       ],
+       [
+        7.0779,
+        48.315
+       ],
+       [
+        7.3716,
+        47.6274
+       ],
+       [
+        7.5477,
+        47.5433
+       ],
+       [
+        7.579,
+        47.5079
+       ],
+       [
+        7.5721,
+        47.4769
+       ],
+       [
+        7.541,
+        47.4537
+       ],
+       [
+        7.4806,
+        47.4477
+       ],
+       [
+        7.2638,
+        47.5526
+       ],
+       [
+        7.2611,
+        47.5528
+       ],
+       [
+        7.2582,
+        47.5553
+       ],
+       [
+        7.2408,
+        47.5637
+       ],
+       [
+        7.2295,
+        47.5797
+       ],
+       [
+        7.2231,
+        47.5852
+       ],
+       [
+        6.9278,
+        48.2718
+       ],
+       [
+        6.3423,
+        48.6618
+       ],
+       [
+        6.3407,
+        48.6644
+       ],
+       [
+        6.0217,
+        48.8919
+       ],
+       [
+        5.5514,
+        48.826
+       ],
+       [
+        5.5407,
+        48.828
+       ],
+       [
+        5.5336,
+        48.8271
+       ],
+       [
+        5.5249,
+        48.831
+       ],
+       [
+        5.5056,
+        48.8346
+       ],
+       [
+        5.4907,
+        48.8462
+       ],
+       [
+        5.4816,
+        48.8502
+       ],
+       [
+        5.4779,
+        48.8561
+       ],
+       [
+        5.4748,
+        48.8585
+       ],
+       [
+        5.4747,
+        48.8612
+       ],
+       [
+        5.2798,
+        49.1724
+       ],
+       [
+        5.0626,
+        49.346
+       ],
+       [
+        4.1005,
+        49.346
+       ],
+       [
+        4.1004,
+        49.346
+       ]
+      ]
+     ]
+    },
+    "recovered-1918": {
+     "active": true,
+     "area": [
+      [
+       2.637,
+       49.5472
+      ],
+      [
+       2.5417,
+       49.5397
+      ],
+      [
+       2.4559,
+       49.5675
+      ],
+      [
+       2.1597,
+       49.8312
+      ],
+      [
+       2.1291,
+       49.9058
+      ],
+      [
+       2.163,
+       49.9601
+      ],
+      [
+       2.6441,
+       50.3575
+      ],
+      [
+       2.7179,
+       50.3921
+      ],
+      [
+       2.8091,
+       50.397
+      ],
+      [
+       3.297,
+       50.276
+      ],
+      [
+       3.3691,
+       50.2408
+      ],
+      [
+       3.4023,
+       50.1868
+      ],
+      [
+       3.454,
+       49.8347
+      ],
+      [
+       3.4317,
+       49.7917
+      ],
+      [
+       3.3532,
+       49.7473
+      ]
+     ]
+    },
+    "front-1918": {
+     "active": false
+    },
+    "gains-1918": {
+     "active": false
+    }
+   },
+   "entry": 76
+  },
+  {
+   "id": "collapse-armistice",
+   "title": "The collapse of the Central Powers",
+   "time": "15 September – 11 November 1918",
+   "narrative": "The Macedonian front broke first: after the Vardar offensive and the victory at Dobro Pole from 15 September, French, Serbian and Greek armies reached Skopje, and Bulgaria signed at Salonica on 29-30 September. In Palestine Allenby's victory at Megiddo from 19 September opened the way to Damascus, to which the Arab forces came too, and the Ottomans signed at Mudros on 30 October. At Vittorio Veneto the Italians shattered the Austro-Hungarian army from 24 October, and an armistice followed at Villa Giusti on 3 November. In Germany the sailors' revolt at Kiel spread, a republic was proclaimed on 9 November and the armistice was signed on 11 November.",
+   "positions": {
+    "salonica-army": {
+     "at": [
+      21.4317,
+      41.99609
+     ]
+    },
+    "egy-force": {
+     "at": [
+      36.244862,
+      33.441124
+     ]
+    },
+    "arab-army": {
+     "at": [
+      36.277221,
+      33.405152
+     ]
+    },
+    "it-final": {
+     "at": [
+      13.67436,
+      45.703609
+     ]
+    },
+    "allies-west": {
+     "state": "hidden"
+    },
+    "aef-west": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "salonica-army",
+     "type": "attack",
+     "path": [
+      [
+       22.899715,
+       40.694279
+      ],
+      [
+       21.885,
+       41.035
+      ],
+      [
+       21.4317,
+       41.99609
+      ]
+     ],
+     "label": "Vardar offensive",
+     "conjectural": true
+    },
+    {
+     "unit": "egy-force",
+     "type": "march",
+     "path": [
+      [
+       35.162315,
+       31.742877
+      ],
+      [
+       35.0,
+       32.4
+      ],
+      [
+       34.883,
+       32.4
+      ],
+      [
+       35.3,
+       32.7
+      ],
+      [
+       36.244862,
+       33.441124
+      ]
+     ],
+     "label": "Megiddo and the road to Damascus",
+     "conjectural": true
+    },
+    {
+     "unit": "arab-army",
+     "type": "march",
+     "path": [
+      [
+       39.778567,
+       21.492796
+      ],
+      [
+       39.2,
+       24.8
+      ],
+      [
+       38.0,
+       27.0
+      ],
+      [
+       36.6,
+       29.5
+      ],
+      [
+       36.3,
+       31.8
+      ],
+      [
+       36.277221,
+       33.405152
+      ]
+     ],
+     "label": "the northern Arab army",
+     "conjectural": true
+    },
+    {
+     "unit": "it-final",
+     "type": "advance",
+     "path": [
+      [
+       12.3,
+       45.78
+      ],
+      [
+       12.34694,
+       45.95583
+      ],
+      [
+       13.23584,
+       46.06346
+      ],
+      [
+       13.67436,
+       45.703609
+      ]
+     ],
+     "label": "Vittorio Veneto",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.90611,
+      49.4275
+     ],
+     "text": "11 November: armistice signed",
+     "kind": "event"
+    },
+    {
+     "at": [
+      7.359972,
+      54.32271
+     ],
+     "text": "End of October: sailors' revolt at Kiel",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1918,
+    "month": 9,
+    "day": 15,
+    "end": {
+     "year": 1918,
+     "month": 11,
+     "day": 11
+    }
+   },
+   "camera": {
+    "center": [
+     20.0,
+     43.5
+    ],
+    "zoom": 4.1
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Bulgaria",
+     "wikidata": "Q147909",
+     "role": "armistice, 29 September",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "armistice, 30 October",
+     "show": true
+    },
+    {
+     "name": "Austria-Hungary",
+     "wikidata": "Q28513",
+     "role": "armistice, 3 November",
+     "show": true
+    },
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "armistice, 11 November",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Italy",
+     "wikidata": "Q172579",
+     "role": "Vittorio Veneto",
+     "show": true
+    },
+    {
+     "name": "Battle of Dobro Pole",
+     "wikidata": "Q506916",
+     "role": "15 September"
+    },
+    {
+     "name": "Battle of Megiddo",
+     "wikidata": "Q199371",
+     "role": "19–25 September"
+    },
+    {
+     "name": "Battle of Vittorio Veneto",
+     "wikidata": "Q662961",
+     "role": "24 October – 4 November"
+    },
+    {
+     "name": "Armistice of Salonika",
+     "wikidata": "Q2540011",
+     "role": "29 September"
+    },
+    {
+     "name": "Armistice of Mudros",
+     "wikidata": "Q328499",
+     "role": "30 October"
+    },
+    {
+     "name": "Armistice of Villa Giusti",
+     "wikidata": "Q701518",
+     "role": "3 November"
+    },
+    {
+     "name": "Armistice of 11 November 1918",
+     "wikidata": "Q253224",
+     "role": "Compiègne"
+    }
+   ],
+   "features": {
+    "skopje": {
+     "active": true
+    },
+    "megiddo-site": {
+     "active": true
+    },
+    "damascus": {
+     "active": true,
+     "state": "captured",
+     "by": "allies",
+     "label": "Damascus (October 1918)"
+    },
+    "vittorio-site": {
+     "active": true
+    },
+    "compiegne-site": {
+     "active": true
+    },
+    "kiel": {
+     "active": true
+    },
+    "berlin": {
+     "active": true
+    },
+    "dobro-site": {
+     "active": true
+    },
+    "r-salonica": {
+     "active": true,
+     "line": [
+      [
+       22.9353,
+       40.6403
+      ],
+      [
+       22.5866,
+       40.7729
+      ],
+      [
+       22.2365,
+       40.9045
+      ],
+      [
+       21.885,
+       41.035
+      ],
+      [
+       21.7354,
+       41.3556
+      ],
+      [
+       21.5843,
+       41.6759
+      ],
+      [
+       21.4317,
+       41.9961
+      ]
+     ]
+    },
+    "r-megiddo": {
+     "active": true,
+     "line": [
+      [
+       35.2258,
+       31.7788
+      ],
+      [
+       35.1133,
+       32.0895
+      ],
+      [
+       35.0,
+       32.4
+      ],
+      [
+       34.883,
+       32.4
+      ],
+      [
+       35.0912,
+       32.5502
+      ],
+      [
+       35.3,
+       32.7
+      ],
+      [
+       35.5506,
+       32.904
+      ],
+      [
+       35.8025,
+       33.1076
+      ],
+      [
+       36.0554,
+       33.3106
+      ],
+      [
+       36.3096,
+       33.5131
+      ]
+     ]
+    },
+    "r-arab": {
+     "active": true,
+     "line": [
+      [
+       39.8269,
+       21.4209
+      ],
+      [
+       39.7656,
+       21.7589
+      ],
+      [
+       39.704,
+       22.0969
+      ],
+      [
+       39.6421,
+       22.4349
+      ],
+      [
+       39.5799,
+       22.7728
+      ],
+      [
+       39.5174,
+       23.1107
+      ],
+      [
+       39.4546,
+       23.4486
+      ],
+      [
+       39.3914,
+       23.7865
+      ],
+      [
+       39.328,
+       24.1244
+      ],
+      [
+       39.2641,
+       24.4622
+      ],
+      [
+       39.2,
+       24.8
+      ],
+      [
+       39.0313,
+       25.1149
+      ],
+      [
+       38.8617,
+       25.4296
+      ],
+      [
+       38.6912,
+       25.7441
+      ],
+      [
+       38.5198,
+       26.0584
+      ],
+      [
+       38.3475,
+       26.3724
+      ],
+      [
+       38.1742,
+       26.6863
+      ],
+      [
+       38.0,
+       27.0
+      ],
+      [
+       37.8285,
+       27.3133
+      ],
+      [
+       37.6561,
+       27.6263
+      ],
+      [
+       37.4826,
+       27.9392
+      ],
+      [
+       37.3082,
+       28.2518
+      ],
+      [
+       37.1327,
+       28.5642
+      ],
+      [
+       36.9562,
+       28.8764
+      ],
+      [
+       36.7787,
+       29.1883
+      ],
+      [
+       36.6,
+       29.5
+      ],
+      [
+       36.558,
+       29.8286
+      ],
+      [
+       36.5157,
+       30.1572
+      ],
+      [
+       36.4732,
+       30.4858
+      ],
+      [
+       36.4303,
+       30.8144
+      ],
+      [
+       36.3872,
+       31.1429
+      ],
+      [
+       36.3437,
+       31.4715
+      ],
+      [
+       36.3,
+       31.8
+      ],
+      [
+       36.3019,
+       32.1426
+      ],
+      [
+       36.3038,
+       32.4852
+      ],
+      [
+       36.3057,
+       32.8278
+      ],
+      [
+       36.3076,
+       33.1705
+      ],
+      [
+       36.3096,
+       33.5131
+      ]
+     ]
+    },
+    "r-italy-final": {
+     "active": true,
+     "line": [
+      [
+       12.3,
+       45.8
+      ],
+      [
+       12.3469,
+       45.9558
+      ],
+      [
+       12.791,
+       46.0105
+      ],
+      [
+       13.2358,
+       46.0635
+      ],
+      [
+       13.5076,
+       45.8569
+      ],
+      [
+       13.7773,
+       45.6497
+      ]
+     ]
+    },
+    "udine": {
+     "active": true
+    },
+    "trieste": {
+     "active": true
+    },
+    "front-hindenburg": {
+     "active": false
+    },
+    "recovered-1918": {
+     "active": false
+    },
+    "jerusalem": {
+     "state": null
+    }
+   },
+   "entry": 79
+  }
+ ]
+}
