@@ -11,7 +11,9 @@ use Illuminate\Validation\Rule;
 /**
  * GET /api/v1/chronicles?search=bronze&tags[]=medieval&tags[]=europe&sort=chronological
  *
- * `tags` may also be comma-separated (tags=medieval,europe).
+ * `tags` may also be comma-separated (tags=medieval,europe). `search` also
+ * matches the text of the steps; `sort=relevance` (the default with a search)
+ * ranks by it. See ListChroniclesAction.
  */
 class ListChroniclesRequest extends FormRequest
 {
@@ -39,7 +41,7 @@ class ListChroniclesRequest extends FormRequest
             'tags.*' => ['string', 'max:100'],
             'from' => ['sometimes', 'integer'],
             'to' => ['sometimes', 'integer'],
-            'sort' => ['sometimes', 'string', Rule::in(['recent', 'chronological', 'title', 'impact'])],
+            'sort' => ['sometimes', 'string', Rule::in(['recent', 'chronological', 'title', 'impact', 'relevance'])],
             'per_page' => ['sometimes', 'integer', 'min:1', 'max:100'],
             'page' => ['sometimes', 'integer', 'min:1'],
         ];

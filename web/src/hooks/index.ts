@@ -27,6 +27,7 @@ export { useFocusSet, useFocusTarget } from './useFocusSet';
 export { useEntity, useEntityConnections } from './useEntity';
 export { useEntityGeometries } from './useEntityGeometries';
 export { useEntitySearch } from './useEntitySearch';
+export { STORY_SEARCH_MIN, useStorySearch } from './useStorySearch';
 export { useChronicle } from './useChronicle';
 export { useChroniclePlaces } from './useChroniclePlaces';
 export { useOnThisDay, useMeanwhile, useDailyQuest, useForYou } from './useDiscover';

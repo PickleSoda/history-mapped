@@ -13,7 +13,9 @@ use Illuminate\Validation\Rule;
  * GET /api/v1/map-stories?kind=battle&sort=year&per_page=20&page=1
  *
  * `kind` may list several kinds (kind=battle,naval_battle,siege or kind[]=…).
- * `sort` is `year` (oldest first, undated last; the default) or `title`.
+ * `search` matches the title, the subject's name and what the story tells.
+ * `sort` is `year` (oldest first, undated last; the default), `title`, or
+ * `relevance` (the default with a search). See ListMapStoriesAction.
  */
 class ListMapStoriesRequest extends FormRequest
 {
@@ -37,7 +39,8 @@ class ListMapStoriesRequest extends FormRequest
         return [
             'kind' => ['sometimes', 'array', 'max:20'],
             'kind.*' => ['string', Rule::in(MapStoryVocabulary::STORY_KINDS)],
-            'sort' => ['sometimes', 'string', Rule::in(['year', 'title'])],
+            'search' => ['sometimes', 'nullable', 'string', 'max:255'],
+            'sort' => ['sometimes', 'string', Rule::in(['year', 'title', 'relevance'])],
             'per_page' => ['sometimes', 'integer', 'min:1', 'max:100'],
             'page' => ['sometimes', 'integer', 'min:1'],
         ];

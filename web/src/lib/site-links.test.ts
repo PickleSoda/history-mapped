@@ -10,6 +10,7 @@ import {
   isEntityId,
   parseStepParam,
   searchAtlasHref,
+  searchPagePath,
   storiesPath,
 } from './site-links';
 
@@ -88,6 +89,14 @@ describe('atlasHref', () => {
 
   it('encodes values', () => {
     expect(atlasHref({ chron: 'a&b' })).toBe('/app?chron=a%26b');
+  });
+});
+
+describe('searchPagePath', () => {
+  it('carries the word as `q`, encoded, and is the bare page for a blank word', () => {
+    expect(searchPagePath(' napoleon ')).toBe('/search?q=napoleon');
+    expect(new URLSearchParams(searchPagePath('a&b c').split('?')[1]).get('q')).toBe('a&b c');
+    expect(searchPagePath('   ')).toBe('/search');
   });
 });
 

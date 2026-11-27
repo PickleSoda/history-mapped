@@ -54,6 +54,12 @@ export function facetPath(facet: string, tag: string): string {
   return `/browse/${seg(facet)}/${seg(tag)}`;
 }
 
+/** The site's search page for a word (the bare page for a blank one). */
+export function searchPagePath(word: string): string {
+  const q = word.trim();
+  return q ? `/search?${new URLSearchParams({ q }).toString()}` : '/search';
+}
+
 /** The battle maps (map stories) list. */
 export function storiesPath(): string {
   return '/browse/stories';

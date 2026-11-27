@@ -33,6 +33,17 @@ class ChronicleResource extends JsonResource
             // The chronicle's map layer (a map story attached to it), or null.
             'map_story' => $this->mapStory(),
             'entry_count' => $this->whenCounted('entries'),
+            // Listed by a search: how many steps tell of the term, and the first
+            // of them (0-based), so a result can open the chronicle there.
+            'search_match' => $this->when(
+                array_key_exists('search_steps', $this->resource->getAttributes()),
+                fn () => [
+                    'steps' => (int) $this->resource->getAttribute('search_steps'),
+                    'first_step' => $this->resource->getAttribute('search_first_step') === null
+                        ? null
+                        : (int) $this->resource->getAttribute('search_first_step'),
+                ],
+            ),
             // Tag slugs (with ancestors); names/facets come from GET /tags.
             'tags' => $this->whenLoaded('tags', fn () => $this->tags->pluck('slug')->values()->all()),
             'entries' => $this->when(

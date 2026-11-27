@@ -1,19 +1,29 @@
-import { CornerDownLeft, Filter, MapPin, Search, X } from 'lucide-react';
+import { BookOpen, CornerDownLeft, Filter, MapPin, Search, X } from 'lucide-react';
+import { useQueryStates } from 'nuqs';
 import { useEffect, useRef, useState } from 'react';
-import type {KeyboardEvent as ReactKeyboardEvent} from 'react';
+import type { KeyboardEvent as ReactKeyboardEvent, ReactNode } from 'react';
 import { GroupBadge, GroupDot } from '@/components/atlas/GroupBadge';
+import { StoryKindIcon, storyKindLabel } from '@/components/atlas/StoryCard';
 import {
   SEARCH_FILTER_MIN,
   useCommandPalette,
   useEntitySearch,
   useSearchFilter,
   useSelection,
+  useStoryNav,
+  useStorySearch,
 } from '@/hooks';
 import { formatYear } from '@/lib/format';
 import { GROUPS, GROUP_ORDER } from '@/lib/groups';
+import type { ChronicleSummary } from '@/lib/schemas/chronicle';
 import type { EntitySummary } from '@/lib/schemas/entity';
+import type { MapStoryListItem } from '@/lib/schemas/map-story-list';
+import { parseAsChronicle, parseAsStep, parseAsStory, parseAsStoryStep } from '@/lib/url/params';
 import { cn } from '@/lib/utils';
 import type { EntityGroup } from '@/types/atlas';
+
+/** Map stories and chronicles listed above the entities (only with "All" groups). */
+const NARRATIVES = 3;
 
 /** Debounce a value by `ms`. */
 function useDebounced<T>(value: T, ms: number): T {
@@ -42,6 +52,72 @@ function spanLabel(e: EntitySummary): string | null {
   const end = fmt(e.temporal_end);
   if (s && end) return `${s} – ${end}`;
   return s ?? end ?? null;
+}
+
+/** One row of the result list, in keyboard order. */
+type PaletteRow =
+  | { kind: 'story'; key: string; story: MapStoryListItem }
+  | { kind: 'chronicle'; key: string; chronicle: ChronicleSummary }
+  | { kind: 'entity'; key: string; entity: EntitySummary };
+
+function yearSpan(start: number | null, end: number | null): string | null {
+  if (start == null) return null;
+  return end != null && end !== start ? `${formatYear(start)} – ${formatYear(end)}` : formatYear(start);
+}
+
+function SectionLabel({ children }: { children: ReactNode }) {
+  return (
+    <p className="px-3 pt-2.5 pb-1 text-[10.5px] font-semibold tracking-wide text-muted-foreground uppercase">
+      {children}
+    </p>
+  );
+}
+
+/** A story or chronicle row: icon, title, a line of context, a year. */
+function NarrativeRow({
+  icon,
+  title,
+  detail,
+  year,
+  active,
+  onPick,
+  onHover,
+}: {
+  icon: ReactNode;
+  title: string;
+  detail: string;
+  year: string | null;
+  active: boolean;
+  onPick: () => void;
+  onHover: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onPick}
+      onMouseMove={onHover}
+      className={cn(
+        'flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-left',
+        active ? 'bg-muted' : 'hover:bg-muted/50',
+      )}
+    >
+      <span className="grid size-6 flex-none place-items-center rounded-md bg-primary/10 text-primary">
+        {icon}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block truncate text-sm font-medium">{title}</span>
+        <span className="block truncate text-[11px] text-muted-foreground">{detail}</span>
+      </span>
+      {year && <span className="font-mono text-[11px] text-muted-foreground">{year}</span>}
+    </button>
+  );
+}
+
+/** "Chronicle · 12 steps mention it", or its length when only the title matched. */
+function chronicleDetail(c: ChronicleSummary): string {
+  const steps = c.search_match?.steps ?? 0;
+  if (steps > 0) return `Chronicle · ${steps === 1 ? 'one step mentions' : `${steps} steps mention`} it`;
+  return c.entry_count != null ? `Chronicle · ${c.entry_count} steps` : 'Chronicle';
 }
 
 function ResultRow({
@@ -105,6 +181,29 @@ export function CommandPalette() {
   const debounced = useDebounced(query.trim(), 200);
   const { data, isFetching } = useEntitySearch(debounced, groups);
   const results = data?.data ?? [];
+  // Stories and chronicles have no entity group: they show under "All" only.
+  const narratives = useStorySearch(groups.length === 0 ? debounced : '', {
+    stories: NARRATIVES,
+    chronicles: NARRATIVES,
+  });
+  const storyNav = useStoryNav();
+  // Entering a chronicle at a step: what useChronicleNav().enter does, plus the step.
+  const [, setTour] = useQueryStates(
+    { chron: parseAsChronicle, step: parseAsStep, story: parseAsStory, sstep: parseAsStoryStep },
+    { history: 'push' },
+  );
+  const rows: PaletteRow[] =
+    debounced.length === 0
+      ? []
+      : [
+          ...narratives.stories.map((story) => ({ kind: 'story' as const, key: `s:${story.slug}`, story })),
+          ...narratives.chronicles.map((chronicle) => ({
+            kind: 'chronicle' as const,
+            key: `c:${chronicle.slug}`,
+            chronicle,
+          })),
+          ...results.map((entity) => ({ kind: 'entity' as const, key: `e:${entity.id}`, entity })),
+        ];
 
   // Global ⌘K toggle + Esc close.
   useEffect(() => {
@@ -161,8 +260,17 @@ export function CommandPalette() {
   if (!open) return null;
 
   const close = () => setOpen(false);
-  const pick = (e: EntitySummary) => {
-    select(e.id);
+  const pick = (row: PaletteRow) => {
+    if (row.kind === 'entity') {
+      select(row.entity.id);
+    } else if (row.kind === 'story') {
+      storyNav.enter(row.story.slug);
+    } else {
+      // Open at the first step that tells of the word (step 0 is the default).
+      const at = row.chronicle.search_match?.first_step ?? 0;
+      void clearSelection();
+      void setTour({ chron: row.chronicle.slug, step: at > 0 ? at : null, story: null, sstep: null });
+    }
     close();
   };
 
@@ -185,13 +293,13 @@ export function CommandPalette() {
   const onInputKey = (e: ReactKeyboardEvent) => {
     if (e.key === 'ArrowDown') {
       e.preventDefault();
-      setActive((a) => Math.min(a + 1, results.length - 1));
+      setActive((a) => Math.min(a + 1, rows.length - 1));
     } else if (e.key === 'ArrowUp') {
       e.preventDefault();
       setActive((a) => Math.max(a - 1, FILTER_ROW));
     } else if (e.key === 'Enter') {
       e.preventDefault();
-      if (active !== FILTER_ROW && results[active]) pick(results[active]);
+      if (active !== FILTER_ROW && rows[active]) pick(rows[active]);
       else applyFilter();
     }
   };
@@ -214,7 +322,7 @@ export function CommandPalette() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={onInputKey}
-            placeholder="Search places, polities, events…"
+            placeholder="Search places, people, events, stories…"
             // Focused in the tap's own render, so phones raise the keyboard;
             // 16px on phones, or iOS zooms the page on focus.
             autoFocus
@@ -273,7 +381,7 @@ export function CommandPalette() {
             <p className="px-3 py-8 text-center text-sm text-muted-foreground">
               Type to search History Mapped…
             </p>
-          ) : results.length === 0 && !isFetching ? (
+          ) : rows.length === 0 && !isFetching && !narratives.isFetching ? (
             <p className="px-3 py-6 text-center text-sm text-muted-foreground">
               No results for “{debounced}”.
             </p>
@@ -295,16 +403,47 @@ export function CommandPalette() {
               <Kbd>↵</Kbd>
             </button>
           )}
-          {debounced.length > 0 &&
-            results.map((e, i) => (
-              <ResultRow
-                key={e.id}
-                e={e}
-                active={i === active}
-                onPick={() => pick(e)}
-                onHover={() => setActive(i)}
-              />
-            ))}
+          {rows.map((row, i) => {
+            const prev = rows[i - 1];
+            // A heading where a kind starts, once stories or chronicles are listed.
+            const heading =
+              prev?.kind === row.kind || (row.kind === 'entity' && i === 0)
+                ? null
+                : row.kind === 'story'
+                  ? 'Map stories'
+                  : row.kind === 'chronicle'
+                    ? 'Chronicles'
+                    : 'Places, people and events';
+            const common = { active: i === active, onPick: () => pick(row), onHover: () => setActive(i) };
+            return (
+              <div key={row.key}>
+                {heading && <SectionLabel>{heading}</SectionLabel>}
+                {row.kind === 'entity' ? (
+                  <ResultRow e={row.entity} {...common} />
+                ) : row.kind === 'story' ? (
+                  <NarrativeRow
+                    icon={<StoryKindIcon kind={row.story.kind} size={14} />}
+                    title={row.story.title}
+                    detail={
+                      row.story.step_count != null
+                        ? `${storyKindLabel(row.story.kind)} · ${row.story.step_count} steps`
+                        : storyKindLabel(row.story.kind)
+                    }
+                    year={row.story.year != null ? formatYear(row.story.year) : null}
+                    {...common}
+                  />
+                ) : (
+                  <NarrativeRow
+                    icon={<BookOpen size={14} />}
+                    title={row.chronicle.title}
+                    detail={chronicleDetail(row.chronicle)}
+                    year={yearSpan(row.chronicle.start_year, row.chronicle.end_year)}
+                    {...common}
+                  />
+                )}
+              </div>
+            );
+          })}
         </div>
 
         {/* Footer */}

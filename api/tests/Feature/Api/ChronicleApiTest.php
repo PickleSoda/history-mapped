@@ -374,4 +374,52 @@ class ChronicleApiTest extends TestCase
 
         $this->assertSame(['Across', 'Within'], $titles);
     }
+
+    public function test_search_finds_chronicles_whose_steps_tell_of_the_term(): void
+    {
+        $wars = Chronicle::factory()->create(['title' => 'Wars of the Coalitions', 'impact_score' => 90]);
+        foreach (['A peace was signed at Amiens.', 'Napoleon crowned himself emperor.', 'The army of Napoleon marched east.'] as $i => $text) {
+            ChronicleEntry::factory()->create(['chronicle_id' => $wars->chronicle_id, 'sequence_order' => $i, 'narrative_text' => $text]);
+        }
+        $titled = Chronicle::factory()->create(['title' => 'Napoleon and his Empire', 'impact_score' => 10]);
+        ChronicleEntry::factory()->create(['chronicle_id' => $titled->chronicle_id, 'narrative_text' => 'A consulate became an empire.']);
+        Chronicle::factory()->create(['title' => 'Bronze Age Collapse']);
+
+        $res = $this->getJson('/api/v1/chronicles?search=napoleon')->assertOk();
+
+        // A title match first, then the chronicle that tells most of it.
+        $res->assertJsonPath('data.*.title', ['Napoleon and his Empire', 'Wars of the Coalitions'])
+            ->assertJsonPath('data.0.search_match', ['steps' => 0, 'first_step' => null])
+            ->assertJsonPath('data.1.search_match', ['steps' => 2, 'first_step' => 1])
+            ->assertJsonPath('meta.total', 2);
+
+        // Stemmed: "marching" finds "marched"; an explicit sort keeps the filter.
+        $this->getJson('/api/v1/chronicles?search=marching&sort=title')
+            ->assertOk()
+            ->assertJsonPath('data.*.title', ['Wars of the Coalitions']);
+
+        // Without a search a row says nothing of matches.
+        $this->getJson('/api/v1/chronicles')->assertOk()->assertJsonMissingPath('data.0.search_match');
+    }
+
+    public function test_search_position_counts_steps_not_sequence_numbers(): void
+    {
+        $chronicle = Chronicle::factory()->create(['title' => 'Gaps']);
+        foreach ([10 => 'The river froze.', 20 => 'The river flooded.', 30 => 'Stalingrad held.'] as $order => $text) {
+            ChronicleEntry::factory()->create(['chronicle_id' => $chronicle->chronicle_id, 'sequence_order' => $order, 'narrative_text' => $text]);
+        }
+
+        $this->getJson('/api/v1/chronicles?search=stalingrad')
+            ->assertOk()
+            ->assertJsonPath('data.0.search_match', ['steps' => 1, 'first_step' => 2]);
+    }
+
+    public function test_search_treats_like_wildcards_as_text(): void
+    {
+        Chronicle::factory()->create(['title' => 'Anything at all']);
+
+        $this->getJson('/api/v1/chronicles?search=%25')->assertOk()->assertJsonPath('meta.total', 0);
+        $this->getJson('/api/v1/chronicles?search=_')->assertOk()->assertJsonPath('meta.total', 0);
+        $this->getJson('/api/v1/chronicles?sort=relevance')->assertOk()->assertJsonPath('meta.total', 1);
+    }
 }

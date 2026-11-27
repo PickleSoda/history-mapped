@@ -14,26 +14,29 @@ import type {
 import { api } from './client';
 
 export interface ChronicleListParams {
-  /** Matches titles and tag names. */
+  /** Matches titles, descriptions, tag names and the text of the steps. */
   search?: string;
   /** Tag slugs: AND across facets, OR within a facet. */
   tags?: string[];
   /** Years (BCE negative): only chronicles whose span overlaps the window. */
   from?: number;
   to?: number;
-  sort?: 'chronological' | 'recent' | 'title' | 'impact';
+  /** `relevance` needs a search: title matches, then the most matching steps. */
+  sort?: 'chronological' | 'recent' | 'title' | 'impact' | 'relevance';
+  /** At most 100 (the API's cap); 50 by default. */
+  perPage?: number;
   page?: number;
 }
 
 /** GET /chronicles — paginated, filterable listing for the Chronicles tab. */
 export async function chronicleList(
-  { search, tags = [], from, to, sort = 'chronological', page = 1 }: ChronicleListParams = {},
+  { search, tags = [], from, to, sort = 'chronological', perPage = 50, page = 1 }: ChronicleListParams = {},
   signal?: AbortSignal,
 ): Promise<ChronicleList> {
   const { data } = await api.get('/api/v1/chronicles', {
     signal,
     params: {
-      per_page: 50,
+      per_page: Math.min(perPage, 100),
       page,
       sort,
       ...(search ? { search } : {}),

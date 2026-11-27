@@ -5,7 +5,8 @@
 # they can be read without running JavaScript. For structured access (a JSON
 # API and an MCP server, both public), see /llms.txt.
 #
-# The paths below are sign-in and account pages with nothing to index.
+# The paths below are sign-in and account pages with nothing to index, and
+# the search page, whose results are the pages above.
 
 User-agent: *
 Allow: /
@@ -14,5 +15,6 @@ Disallow: /register
 Disallow: /saved
 Disallow: /contributions
 Disallow: /talk
+Disallow: /search
 
 Sitemap: https://historymapped.org/sitemap.xml

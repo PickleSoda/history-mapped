@@ -50,7 +50,7 @@ export function TopBar() {
       {/* Center: omni-search */}
       <div className="flex flex-1 items-center justify-center gap-3.5">
         <SearchBarButton
-          placeholder="Search places, polities, events…"
+          placeholder="Search places, people, events, stories…"
           shortcut
           className="mx-auto h-[38px] w-full max-w-[520px]"
         />

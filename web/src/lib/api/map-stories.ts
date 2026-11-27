@@ -32,7 +32,10 @@ export async function ambientStories(
 export interface MapStoryListParams {
   /** One story kind (`battle`, `siege`, `naval_battle`, `epidemic`…); omit for all. */
   kind?: string;
-  sort?: 'year' | 'title';
+  /** Matches titles, the subject's name and what the story tells. */
+  search?: string;
+  /** `relevance` needs a search: title or subject matches first. */
+  sort?: 'year' | 'title' | 'relevance';
   /** At most 100 (the API's cap). */
   perPage?: number;
   page?: number;
@@ -40,12 +43,18 @@ export interface MapStoryListParams {
 
 /** GET /map-stories — the paginated story index for the browse pages. */
 export async function mapStoryList(
-  { kind, sort = 'year', perPage = 48, page = 1 }: MapStoryListParams = {},
+  { kind, search, sort = 'year', perPage = 48, page = 1 }: MapStoryListParams = {},
   signal?: AbortSignal,
 ): Promise<MapStoryList> {
   const { data } = await api.get('/api/v1/map-stories', {
     signal,
-    params: { sort, per_page: Math.min(perPage, 100), page, ...(kind ? { kind } : {}) },
+    params: {
+      sort,
+      per_page: Math.min(perPage, 100),
+      page,
+      ...(kind ? { kind } : {}),
+      ...(search ? { search } : {}),
+    },
   });
   return MapStoryListSchema.parse(data);
 }

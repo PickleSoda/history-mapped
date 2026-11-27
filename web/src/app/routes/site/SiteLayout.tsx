@@ -1,11 +1,11 @@
-import { Compass, Globe, Menu, X } from 'lucide-react';
+import { Compass, Globe, Menu, Search, X } from 'lucide-react';
 import { Suspense, useEffect, useState } from 'react';
-import type { ReactNode } from 'react';
-import { Link, NavLink, Outlet, useLocation, useNavigationType } from 'react-router-dom';
+import type { FormEvent, ReactNode } from 'react';
+import { Link, NavLink, Outlet, useLocation, useNavigate, useNavigationType } from 'react-router-dom';
 import { UserMenu } from '@/components/account/UserMenu';
 import { ThemeToggle } from '@/components/atlas/ThemeToggle';
 import { useMe } from '@/hooks';
-import { ATLAS_PATH, GITHUB_URL, storiesPath } from '@/lib/site-links';
+import { ATLAS_PATH, GITHUB_URL, searchPagePath, storiesPath } from '@/lib/site-links';
 import { cn } from '@/lib/utils';
 
 /** Light placeholder while a site page's chunk loads. */
@@ -47,6 +47,35 @@ const NAV = [
 const GLOBE_BUTTON =
   'inline-flex h-8 items-center gap-1.5 rounded-lg bg-primary px-3 text-[13px] font-medium text-primary-foreground shadow-xs transition-colors hover:bg-primary/85';
 
+/** The header's search box: a GET form to /search, routed in the app. */
+function HeaderSearch() {
+  const navigate = useNavigate();
+  const [word, setWord] = useState('');
+  const submit = (e: FormEvent) => {
+    e.preventDefault();
+    if (!word.trim()) return;
+    void navigate(searchPagePath(word));
+    setWord('');
+  };
+  return (
+    <form role="search" action="/search" method="get" onSubmit={submit} className="hidden md:block">
+      <label className="flex h-8 w-44 items-center gap-1.5 rounded-lg border bg-muted/40 px-2.5 text-muted-foreground focus-within:w-60 focus-within:bg-background focus-within:ring-2 focus-within:ring-ring/40 lg:w-56 motion-safe:transition-[width]">
+        <Search size={14} className="flex-none" aria-hidden />
+        <span className="sr-only">Search stories, chronicles and the atlas</span>
+        <input
+          name="q"
+          type="search"
+          value={word}
+          onChange={(e) => setWord(e.target.value)}
+          placeholder="Search stories, people…"
+          enterKeyHint="search"
+          className="h-full min-w-0 flex-1 bg-transparent text-[13px] text-foreground outline-none placeholder:text-muted-foreground"
+        />
+      </label>
+    </form>
+  );
+}
+
 function SiteHeader() {
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
@@ -79,6 +108,16 @@ function SiteHeader() {
           ))}
         </nav>
         <div className="ml-auto flex items-center gap-1.5">
+          {pathname !== '/search' && <HeaderSearch />}
+          {pathname !== '/search' && (
+            <Link
+              to={searchPagePath('')}
+              aria-label="Search"
+              className="grid size-9 place-items-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground md:hidden"
+            >
+              <Search size={18} />
+            </Link>
+          )}
           <ThemeToggle className="hidden sm:grid" />
           <UserMenu />
           <Link to={ATLAS_PATH} className={cn(GLOBE_BUTTON, 'hidden md:inline-flex')}>

@@ -18,7 +18,7 @@ use Laravel\Mcp\Server\Tool;
 use Laravel\Mcp\Server\Tools\Annotations\IsIdempotent;
 use Laravel\Mcp\Server\Tools\Annotations\IsReadOnly;
 
-#[Description('Find chronicles: the atlas\'s curated, step-by-step narratives of a period, war, dynasty or theme (for example "The Human Story" chapters or a campaign). Search by words in the title or tag names, and/or filter by tag slugs (an era such as "medieval", a region such as "europe", a theme). Give a query, tags, or both. Open one with get_chronicle.')]
+#[Description('Find chronicles: the atlas\'s curated, step-by-step narratives of a period, war, dynasty or theme (for example "The Human Story" chapters or a campaign). Search by words in the title, the tag names or the text of the steps (the chronicles that tell most of it first), and/or filter by tag slugs (an era such as "medieval", a region such as "europe", a theme). Give a query, tags, or both. Open one with get_chronicle.')]
 #[IsReadOnly]
 #[IsIdempotent]
 class FindChronicles extends Tool
@@ -64,7 +64,7 @@ class FindChronicles extends Tool
         $page = $list([
             'search' => $input['query'] ?? null,
             'tags' => $input['tags'] ?? null,
-            'sort' => 'impact',
+            'sort' => 'relevance',
             'per_page' => (int) ($input['limit'] ?? 10),
         ]);
 

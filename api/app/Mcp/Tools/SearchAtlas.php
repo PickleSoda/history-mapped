@@ -23,7 +23,7 @@ use Laravel\Mcp\Server\Tool;
 use Laravel\Mcp\Server\Tools\Annotations\IsIdempotent;
 use Laravel\Mcp\Server\Tools\Annotations\IsReadOnly;
 
-#[Description('Search the atlas by name: entities (people, places, battles, polities, works and more), the most historically important close match first (an exact or whole-word name match, then by impact score; so "hastings" lists the Battle of Hastings before small towns of that name, and a misspelling still finds the famous name), plus matching chronicles (curated narratives). Use it first to find an entity id, then call get_entity, get_connections or what_was_happening. Optionally restrict to entity types or to entities that existed in a given year (negative = BC).')]
+#[Description('Search the atlas by name: entities (people, places, battles, polities, works and more), the most historically important close match first (an exact or whole-word name match, then by impact score; so "hastings" lists the Battle of Hastings before small towns of that name, and a misspelling still finds the famous name), plus matching chronicles (curated narratives, found by title, tags or the text of their steps). Use it first to find an entity id, then call get_entity, get_connections or what_was_happening. Optionally restrict to entity types or to entities that existed in a given year (negative = BC).')]
 #[IsReadOnly]
 #[IsIdempotent]
 /**
@@ -76,7 +76,7 @@ class SearchAtlas extends Tool
         $cards = EntityCards::summaries($found['items']);
         $capped = $found['capped'];
 
-        $matches = $chronicles(['search' => $input['query'], 'sort' => 'impact', 'per_page' => self::CHRONICLES])->items();
+        $matches = $chronicles(['search' => $input['query'], 'sort' => 'relevance', 'per_page' => self::CHRONICLES])->items();
         $chronicleRows = array_map(fn (Chronicle $c): array => [
             'slug' => $c->slug,
             'title' => $c->title,

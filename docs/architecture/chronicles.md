@@ -188,6 +188,7 @@ sequenceDiagram
 | **Atlas player** (`/app?chron=<slug>&step=<n>`) | The left rail on desktop, a sheet on mobile. Prev, Next and step dots, with no autoplay. A "Map layer" badge appears when the chronicle has a map story. Expand opens the full page. The map draws each step (see below) |
 | **Chronicle page** (`/chronicles/<slug>`) | The whole chronicle as a page, with a relationship graph of its steps (`GET /chronicles/{slug}/graph`) and an "Open on the globe" link |
 | **Lists** | The atlas "Chronicles" tab (search, tag filter), the landing page and `/browse` (by impact), and the chronicle chips on each entity |
+| **Search** | Titles, descriptions, tag names and the text of every step (a full-text index on `chronicle_entries`), so "stalingrad" finds the chronicles that tell of it; ⌘K and `/search` open a result at the first step that mentions the word |
 
 ### The step on the map
 

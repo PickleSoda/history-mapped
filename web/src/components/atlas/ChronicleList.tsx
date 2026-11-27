@@ -169,8 +169,9 @@ function ChronicleRow({
   );
 }
 
-/** Chronicles tab: search (titles and tag names), tag filters by facet, and
- *  the matching chronicles in chronological order. Tags live in the URL (`ct`). */
+/** Chronicles tab: search (titles, tag names and the text of the steps), tag
+ *  filters by facet, and the matching chronicles in chronological order (the
+ *  best matches first while searching). Tags live in the URL (`ct`). */
 export function ChronicleList() {
   const { tags: selected, setTags } = useChronicleTags();
   const { tags, index } = useTags();
@@ -188,7 +189,7 @@ export function ChronicleList() {
     search: search || undefined,
     tags: selected,
     ...(allEras ? {} : { from: era.start, to: era.end }),
-    sort: 'chronological',
+    sort: search ? 'relevance' : 'chronological',
   });
   const rows = data?.pages.flatMap((p) => p.data) ?? [];
   const total = data?.pages[0]?.meta.total;

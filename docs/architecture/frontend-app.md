@@ -47,6 +47,7 @@ flowchart TB
 | `/` | `LandingPage` | Collections, top chronicles, three map stories, tags |
 | `/browse` | `BrowseIndexPage` | Curated sets, era, region and theme grids, chronicles and battle-map strips |
 | `/browse/stories` | `StoriesPage` | Every map story, filterable by kind, sorted by year or title |
+| `/search?q=` | `SearchPage` | Map stories, chronicles (with the step that first mentions the word) and entities matching a word; not crawled (`robots.txt`) |
 | `/browse/collections/:slug` | `CollectionPage` | Cards for the set's entities, chronicles, stories and tags |
 | `/browse/:facet/:tag` | `BrowseFacetPage` | Chronicles and entities with a tag; a wrong facet redirects to the right one |
 | `/entities/:id` | `EntityRoute` → `EntityPage` | A non-UUID id, or an API 404, shows "not found" |
@@ -152,7 +153,11 @@ ambient stories.
 - **Map-story player** (`StoryPlayer.tsx` with `map/StoryOverlay.tsx`): step-by-step playback with
   animated units, routes and regions. See [Map stories](map-stories.md).
 - **Search** (`CommandPalette.tsx`, ⌘K or Ctrl-K): global name search through
-  `GET /entities?search=…&sort=relevance`. The Chronicles tab has its own server-side search.
+  `GET /entities?search=…&sort=relevance`. Above the entities it lists up to three map stories and
+  three chronicles that tell of the word (`useStorySearch`: `GET /map-stories` and
+  `GET /chronicles` with `search` and `sort=relevance`); a chronicle opens at the first step that
+  mentions it. The Chronicles tab uses the same chronicle search, best matches first. The site has
+  a search box in its header and a `/search?q=` page (stories, chronicles, entities).
 
 ### Era themes
 
@@ -283,7 +288,8 @@ stories never go stale (`staleTime: Infinity`), because historical records chang
 |---|---|---|
 | `useEntitiesInView` | `GET /entities/map` (twice) | Map pins, REST mode only |
 | `useEntityList` | `GET /entities?exists_at=…&sort=impact` | The sidebar's "notable here" list |
-| `useEntitySearch` | `GET /entities?search=…` | ⌘K search |
+| `useEntitySearch` | `GET /entities?search=…` | ⌘K search, `/search` |
+| `useStorySearch` | `GET /map-stories?search=…`, `GET /chronicles?search=…` (`sort=relevance`) | ⌘K search, `/search` |
 | `useEntity`, `usePrefetchEntity` | `GET /entities/{id}` | Detail panel, pages, chronicle framing |
 | `useEntityConnections`, `useEntityChronicles`, `useEntityTimeline` | `GET /entities/{id}/relationships`, `…/chronicles`, `…/timeline` | Detail panel, entity page |
 | `useEntityGraph`, `useFetchNeighbourhood` | `GET /entities/{id}/graph` | Relation graph, "expand node" |

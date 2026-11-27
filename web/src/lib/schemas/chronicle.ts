@@ -96,8 +96,15 @@ export const ChronicleSummarySchema = z.object({
   impact_score: z.number().nullable().default(null),
   entry_count: z.number().nullable().default(null),
   status: z.string().nullable().default(null),
+  description: z.string().nullable().default(null),
   /** Tag slugs, ancestors included (resolve via GET /tags). */
   tags: z.array(z.string()).default([]),
+  /** Listed by a search: how many steps tell of the term, and the first of
+   *  them (0-based; null when only the title, a tag or the description match). */
+  search_match: z
+    .object({ steps: z.number(), first_step: z.number().nullable() })
+    .nullable()
+    .default(null),
 });
 export type ChronicleSummary = z.infer<typeof ChronicleSummarySchema>;
 

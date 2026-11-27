@@ -15,7 +15,7 @@ use Illuminate\Http\Resources\Json\AnonymousResourceCollection;
 class MapStoryController extends Controller
 {
     /**
-     * GET /api/v1/map-stories?kind=battle,siege&sort=year|title&per_page=20&page=1
+     * GET /api/v1/map-stories?kind=battle,siege&search=napoleon&sort=year|title|relevance&per_page=20&page=1
      *
      * Every map story as a summary (no document) with the entity and the
      * chronicle it belongs to, paginated (`meta`, `links`).

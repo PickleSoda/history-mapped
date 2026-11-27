@@ -38,6 +38,7 @@ const CollectionPage = lazy(() =>
   import('./routes/browse/CollectionPage').then((m) => ({ default: m.CollectionPage })),
 );
 const StoriesPage = lazy(() => import('./routes/browse/StoriesPage').then((m) => ({ default: m.StoriesPage })));
+const SearchPage = lazy(() => import('./routes/site/SearchPage').then((m) => ({ default: m.SearchPage })));
 
 // Docs (track C)
 const DocsLayout = lazy(() => import('./routes/docs/DocsLayout').then((m) => ({ default: m.DocsLayout })));
@@ -89,6 +90,7 @@ export function AppRoutes() {
         <Route index element={<IndexRoute />} />
         <Route path="/browse" element={<BrowseIndexPage />} />
         <Route path="/browse/stories" element={<StoriesPage />} />
+        <Route path="/search" element={<SearchPage />} />
         <Route path="/browse/collections/:slug" element={<CollectionPage />} />
         <Route path="/browse/:facet/:tag" element={<BrowseFacetPage />} />
         <Route path="/entities/:id" element={<EntityRoute />} />

@@ -91,7 +91,7 @@ The public web app uses vector tiles instead of `entities/map` on the hosted sit
 
 | Endpoint | Purpose |
 |---|---|
-| `GET /chronicles` | Paginated list. `search` (titles, slugs, tag names), `status`, `tags[]`, `sort` = `recent`, `chronological`, `title` or `impact` |
+| `GET /chronicles` | Paginated list. `search` (titles, slugs, descriptions, tag names, and the text of the steps, full text), `status`, `tags[]`, `from`/`to`, `per_page` (≤ 100), `sort` = `recent`, `chronological`, `title`, `impact` or `relevance` (the default with a search: title matches, then the most matching steps, then impact). With a search each row carries `search_match`: `steps` (how many steps match) and `first_step` (0-based, null when none does) |
 | `GET /chronicles/{slug}` | The chronicle with its ordered entries, each entry's primary relationship and entities, and its map story if it has one |
 | `GET /chronicles/{slug}/graph` | The chronicle as a graph, with per-step membership. `external`, `external_limit` (≤ 100), `relationship_types` |
 | `GET /chronicles/{slug}/places` | Where the chronicle's entities sit on the map, for the player's step layer: each entity's `group`, its point `at` ([lng, lat]) and its OpenHistoricalMap `borders` (signed `osm_id`, the years each stands for, `primary`). A thing that spreads (a disease, a religion, a crop) also lists `reaches`: the chronicle's entities it is recorded as reaching (`spread_to` targets, the sources of `adopted` links to it, the places it is `located_at`), each with the `year` the link starts. Entities with none of the three are left out |
@@ -104,7 +104,7 @@ Drafts are listed like published chronicles.
 
 | Endpoint | Purpose |
 |---|---|
-| `GET /map-stories` | Story summaries. `kind[]` (battle, siege, epidemic, trade_route…), `sort` = `year` or `title`, paginated |
+| `GET /map-stories` | Story summaries. `kind[]` (battle, siege, epidemic, trade_route…), `search` (title, slug, the subject's name, and full text over the intro, outcome, sides and step titles and narratives), `sort` = `year`, `title` or `relevance` (the default with a search: title or subject matches first), paginated |
 | `GET /map-stories/{slug}` | One story with its full document |
 | `GET /map-stories/ambient` | Faint background stories active in a year. `year` (required), `bbox=w,s,e,n` |
 | `GET /collections`, `GET /collections/{slug}` | Published curated sets, with their items resolved to current records |

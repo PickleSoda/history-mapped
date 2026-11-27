@@ -1,6 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { collectionDetailPayload, collectionListPayload, mapStoryListPayload } from '@/lib/schemas/collection.fixtures';
 import { entitiesByTags } from './browse';
+import { chronicleList } from './chronicles';
 import { api } from './client';
 import { collection, collectionList } from './collections';
 import { mapStoryList } from './map-stories';
@@ -34,6 +35,25 @@ describe('browse endpoints', () => {
     expect(get.mock.calls[0][1]?.params).not.toHaveProperty('kind');
     await mapStoryList({ kind: 'siege', sort: 'title', page: 2 });
     expect(get.mock.calls[1][1]).toMatchObject({ params: { kind: 'siege', sort: 'title', page: 2 } });
+    expect(get.mock.calls[1][1]?.params).not.toHaveProperty('search');
+    await mapStoryList({ search: 'napoleon', sort: 'relevance', perPage: 3 });
+    expect(get.mock.calls[2][1]).toMatchObject({ params: { search: 'napoleon', sort: 'relevance', per_page: 3 } });
+  });
+
+  it('searches chronicles with a page size and reads where the word comes up', async () => {
+    const get = stubGet({
+      data: [
+        { chronicle_id: 'c1', title: 'Wars', slug: 'wars', search_match: { steps: 3, first_step: 7 } },
+        { chronicle_id: 'c2', title: 'Napoleon', slug: 'napoleon' },
+      ],
+      meta: { current_page: 1, last_page: 1, per_page: 4, total: 2 },
+    });
+    const list = await chronicleList({ search: 'napoleon', sort: 'relevance', perPage: 4 });
+    expect(get.mock.calls[0][1]?.params).toMatchObject({ search: 'napoleon', sort: 'relevance', per_page: 4 });
+    expect(list.data[0].search_match).toEqual({ steps: 3, first_step: 7 });
+    expect(list.data[1].search_match).toBeNull();
+    await chronicleList({ perPage: 500 });
+    expect(get.mock.calls[1][1]?.params).toMatchObject({ per_page: 100, sort: 'chronological' });
   });
 
   it('lists entities by tag, impact first, without map scope', async () => {

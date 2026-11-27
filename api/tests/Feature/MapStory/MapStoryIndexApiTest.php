@@ -162,4 +162,39 @@ class MapStoryIndexApiTest extends TestCase
 
         $this->getJson('/api/v1/map-stories/ambient?year=1000')->assertOk();
     }
+
+    public function test_search_matches_the_title_the_subject_and_what_the_story_tells(): void
+    {
+        $emperor = Entity::factory()->ofType(EntityType::EventBattle)->create(['name' => 'Battle of the Three Emperors']);
+        $this->story('austerlitz', 'battle', 'Austerlitz', 1805, ['entity_id' => $emperor->entity_id]);
+        $this->story('waterloo', 'battle', 'Waterloo', 1815, ['document' => (object) [
+            'slug' => 'waterloo',
+            'intro' => 'The last battle of the emperors.',
+            'steps' => [['id' => 'a', 'title' => 'Morning', 'narrative' => 'Napoleon waited for the ground to dry.']],
+        ]]);
+        $this->story('napoleon-in-egypt', 'campaign', 'Napoleon in Egypt', 1798);
+        $this->story('cannae', 'battle', 'Cannae', -216);
+
+        // Title match first, then the stories that tell of him, oldest first among equals.
+        $this->getJson('/api/v1/map-stories?search=napoleon')
+            ->assertOk()
+            ->assertJsonPath('data.*.slug', ['napoleon-in-egypt', 'waterloo']);
+
+        // The subject's name, and a stemmed word of the intro.
+        $this->getJson('/api/v1/map-stories?search=emperors&sort=year')
+            ->assertOk()
+            ->assertJsonPath('data.*.slug', ['austerlitz', 'waterloo']);
+
+        $this->getJson('/api/v1/map-stories?search=%25')->assertOk()->assertJsonPath('meta.total', 0);
+    }
+
+    public function test_relevance_without_a_search_is_the_year_order(): void
+    {
+        $this->story('late', 'battle', 'Bravo', 1805);
+        $this->story('early', 'battle', 'Charlie', -490);
+
+        $this->getJson('/api/v1/map-stories?sort=relevance')
+            ->assertOk()
+            ->assertJsonPath('data.*.slug', ['early', 'late']);
+    }
 }
