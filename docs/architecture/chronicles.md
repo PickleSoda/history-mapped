@@ -94,6 +94,7 @@ among its entities.
 | **Admin** | An editor with `chronicles.write` | Create and edit pages, including entries and their entities | set by the editor |
 | **AI assistant** | `ChronicleCreatorAgent` ("Create with AI") or `ChronicleEditorAgent` on a chronicle page | A proposal that the editor applies part by part | `draft` |
 | **Storyteller chapters** (*The Human Story*) | A `chapter-author` agent writes 16–24 narrative scenes per chapter; a `chapter-reviewer` fact-checks them | Files in `api/resources/chronicles/<slug>/chronicle.json`, checked by `pipeline.campaign chronicle-check`, then `chronicles:import resources/chronicles --all` | `draft` |
+| **Story chronicles** (one big event) | A `chronicle-author` agent writes 16–24 scenes with at least two placed entities each; a `chronicle-reviewer` fact-checks them | The same files and import; `metadata.series` is `stories` | `draft` |
 
 The campaign's editorial rules: every fact belongs to the chronicle's era, a fact from another era
 goes to "spillover" and is never re-dated, and every fact is grounded in a cached Wikipedia lookup.
@@ -115,6 +116,21 @@ atlas's existing entities and their battles, many of which open as battle maps, 
 | Check a chapter file (schema, 14–30 steps, plain prose, quotations, years, links) | `pipeline.campaign chronicle-check <file>` |
 | Write and review | `.claude/agents/chapter-author.md`, `chapter-reviewer.md` |
 | Load | `chronicles:import resources/chronicles --all` (add `--force` to replace edited entries) |
+
+### Story chronicles
+
+Short storyteller chronicles of one big event (the French Revolution, Alexander's campaigns, the
+Mongol storm, the race to the Moon), written for a newcomer to read start to finish in about ten
+minutes. They sit beside the long survey chronicle on the same subject, which the author is told
+not to retell. Every step links at least two entities that have a map point, so the map always
+has something to frame, and a step about a battle with a map story links that battle so the
+reader can open its map.
+
+| Step | Tool |
+|---|---|
+| Write and review | `.claude/agents/chronicle-author.md`, `chronicle-reviewer.md` (notes and review in `output/stories/<slug>/`) |
+| Check | `pipeline.campaign chronicle-check <file>`, plus the placement query in the agent file |
+| Load | `chronicles:import resources/chronicles/<slug>/chronicle.json`, then `tags:sync` |
 
 ### Importing a chronicle file
 

@@ -35,10 +35,25 @@ flowchart TB
 
 ## What exists
 
-There are 12 stories. 8 are battles, two of them naval: Blenheim, Cannae, Carrhae, Gaugamela,
-Hastings, Navarino, Salamis and Waterloo. The other 4 are wide stories: the Black Death, the 1918
-influenza pandemic, the Hanseatic League and the Indian Ocean dhow trade. The 4 wide stories are
-also ambient, and the dhow-trade story is the map layer of a chronicle.
+There are 107 stories (2026-11-28). 71 are battlefield maps: 59 battles, 8 naval battles and 4
+sieges, from Megiddo to Dien Bien Phu. The other 36 are wide stories:
+
+| Kind | Stories |
+|---|---|
+| `war` | the Greco-Persian Wars, the Second Punic War, the Hundred Years', Thirty Years' and Seven Years' Wars, the Napoleonic Wars, the American Civil War, both world wars (the second in Europe and Africa) |
+| `campaign` | Alexander's wars, the First Crusade, and the battles too big for one field: the Marne (1914), Midway, Stalingrad, Kursk, Normandy |
+| `expansion` | the early Muslim conquests, the Mongol conquests, the Scramble for Africa |
+| `exploration` | Zheng He's treasure voyages, Columbus, Vasco da Gama, Magellan and Elcano |
+| `migration` | the Bantu expansion, the Migration Period, the Atlantic slave trade |
+| `trade_route` | the Silk Road, the Indian Ocean dhow trade, the Hanseatic League |
+| `diffusion`, `event` | the revolutions of 1848 and 1989; the French Revolution |
+| `epidemic` | the Plague of Justinian, the Black Death, smallpox in the Americas, the 1918 influenza |
+
+Four are ambient: the Black Death, the 1918 influenza, the Hanseatic League and the dhow trade.
+20 stories are a
+chronicle's map layer, among them the dhow trade, the Punic, Napoleonic and world wars and the
+Mongol conquests; each keys only the steps that match an entry. The curated sets
+`wars-and-conquests`, `voyages-trade-and-migration`, `revolutions` and `great-battles` list them.
 
 | Kind | Scale | Since schema |
 |---|---|---|

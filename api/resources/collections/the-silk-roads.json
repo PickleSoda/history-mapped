@@ -8,6 +8,11 @@
     "items": [
         { "kind": "entity", "ref": "Q36288" },
         {
+            "kind": "story",
+            "ref": "silk-road",
+            "note": "The whole network, period by period, on one map."
+        },
+        {
             "kind": "entity",
             "ref": "Q197276",
             "note": "The Han envoy whose missions west opened the routes."
@@ -35,11 +40,13 @@
             "ref": "indian-ocean-dhow-trade",
             "note": "The maritime routes, carried by the monsoon."
         },
+        { "kind": "story", "ref": "mongol-conquests" },
         {
             "kind": "chronicle",
             "ref": "pax-mongolica-travellers-and-trade-c-1000-1350-ce"
         },
         { "kind": "entity", "ref": "Q6101" },
+        { "kind": "story", "ref": "treasure-voyages-of-zheng-he" },
         { "kind": "tag", "ref": "silk-roads" }
     ]
 }

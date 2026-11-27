@@ -324,8 +324,9 @@ says what moves and why it matters, in 2–6 sentences. Give `time` where known.
 
 Set `"schema": 3`. Schema 1 and 2 documents stay valid; a v1/v2 document that uses
 anything below is rejected with "bump schema to 3". Samples:
-`stories/black_death.py`, `hanseatic_league.py`, `influenza_1918.py` and the
-chronicle layer `indian_ocean_dhow_trade.py`. `CLI cheatsheet` ends with a
+`stories/black_death.py`, `hanseatic_league.py`, `influenza_1918.py`, the
+chronicle layer `indian_ocean_dhow_trade.py`, the war `second_punic_war.py`, the
+expansion `mongol_conquests.py` and the voyages `treasure_voyages_of_zheng_he.py`. `CLI cheatsheet` ends with a
 one-screen summary.
 
 **Kinds and scale.** The validator's spread (km from the centre) and teleport
@@ -435,6 +436,22 @@ docker compose -f docker/docker-compose.yml exec -T db psql -U history-mapped hi
   "select e.sequence_order, e.start_year, left(e.narrative_text, 120) from chronicle_entries e
    join chronicles c using (chronicle_id) where c.slug = '<slug>' order by 1"
 ```
+
+A story can have its own entity and still be a chronicle's layer: `second_punic_war.py`
+keeps a `CHRONICLE_ENTRIES` dict (step id → entry) and sets `step["entry"]` from it just
+before `st.doc(…, chronicle={"slug": CHRONICLE})`. Key a step only to the entry it really
+shows; leaving a step unkeyed is better than a loose match. War, campaign, expansion and event
+stories stay off `ambient`, even when they are a chronicle's layer.
+
+**Wide stories in bulk.** The `wide-story-author` and `wide-story-reviewer` agents
+(`.claude/agents/`) are the wide-kind siblings of the battle agents. The author gets `slug`,
+`qid`, `kind`, `span`, a `scope` paragraph naming the must-cover moments, `links` (related
+stories to link) and `description: yes|no` (write the long description only when the story's
+subject is the entity). It writes 10–18 steps of 350–800 characters. A battle that spans more than
+about 30 km (Stalingrad, Normandy, Midway, the Marne, Kursk) goes to this author as a `campaign`.
+Chronicle layers are a separate pass after review, using the dict above. Measured on 2026-11-28: a
+Sonnet wide author took 8–17 minutes and 3–7M billed tokens (peak context 160–245k); the Opus pilot
+took 26 minutes and 9.6M.
 
 **Ambient mode.** `ambient: true` (default false) shows the story faintly on
 the plain atlas: at year Y, the state of the last step whose date starts at or

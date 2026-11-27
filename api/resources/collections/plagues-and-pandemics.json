@@ -8,7 +8,11 @@
     "items": [
         { "kind": "entity", "ref": "Q758173" },
         { "kind": "entity", "ref": "Q599141" },
-        { "kind": "entity", "ref": "Q821711" },
+        {
+            "kind": "story",
+            "ref": "plague-of-justinian",
+            "note": "The first plague pandemic reaches Constantinople in 542."
+        },
         {
             "kind": "story",
             "ref": "black-death",
@@ -23,6 +27,7 @@
             "ref": "plague-recurrences-after-the-black-death-c-1350-1750-ce"
         },
         { "kind": "entity", "ref": "Q12214" },
+        { "kind": "story", "ref": "smallpox-in-the-americas" },
         {
             "kind": "chronicle",
             "ref": "the-columbian-exchange-1492-1750-c-1350-1750-ce"
