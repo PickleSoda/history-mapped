@@ -1,0 +1,2573 @@
+{
+ "schema": 2,
+ "slug": "battle-of-the-yarmuk",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of the Yarmuk",
+  "wikidata": "Q194226"
+ },
+ "title": "Battle of the Yarmuk",
+ "date_label": "15-20 August 636",
+ "year": 636,
+ "intro": "For six days in August 636 the Rashidun Caliphate and the Byzantine Empire fought on the plain of the Hauran, east of\n        Wadi Raqqad and north of the Yarmuk river, in what is now the border country of Jordan and Syria. Heraclius had sent a large\n        army under the Armenian general Vahan to retake Syria, with Ghassanid and other Arab allies. Khalid ibn al-Walid, who had\n        taken command of the Muslim force, answered with a defensive stand and a mobile reserve, then a sweeping cavalry attack on\n        the sixth day that drove the Byzantines into the ravines. Armies of this size cannot be firmly counted, and the sources\n        disagree widely.",
+ "outcome": "Decisive Rashidun victory; Byzantine Syria was lost and the conquest of the Levant and Egypt followed.",
+ "uncertainty": "Our knowledge comes mostly from Arab accounts written long after, and the one early Byzantine source,\n        Theophanes, wrote a century later. Army sizes vary from about 15,000 to over 100,000 depending on the author, and whether\n        the fighting lasted one day or six is itself disputed. The placing of units, the positions of the camps, Tel al-Jumm'a, the Jabiya\n        road and the Ayn Dhakar bridge are reconstructions on the plain; the frontages of 12-13 km come from the article. Unit strengths shown\n        are even shares of modern estimates, not recorded figures.",
+ "sources": [
+  {
+   "title": "Battle of the Yarmuk - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "m",
+   "name": "Rashidun Caliphate",
+   "color": "#15803d",
+   "polity": {
+    "name": "Rashidun Caliphate",
+    "wikidata": "Q12490507"
+   },
+   "commanders": [
+    {
+     "name": "Khalid ibn al-Walid",
+     "wikidata": "Q26918",
+     "role": "overall commander"
+    },
+    {
+     "name": "Abu Ubayda ibn al-Jarrah",
+     "wikidata": "Q747731",
+     "role": "left centre"
+    },
+    {
+     "name": "Amr ibn al-As",
+     "wikidata": "Q314781",
+     "role": "right wing"
+    },
+    {
+     "name": "Yazid ibn Abi Sufyan",
+     "wikidata": "Q2632960",
+     "role": "left wing"
+    },
+    {
+     "name": "Shurahbil ibn Hasana",
+     "wikidata": "Q3299394",
+     "role": "right centre"
+    }
+   ],
+   "strength": "c. 15,000-40,000",
+   "losses": "2,500-17,000 (modern estimates range)"
+  },
+  {
+   "id": "b",
+   "name": "Byzantine Empire and allies",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Byzantine Empire",
+    "wikidata": "Q12544"
+   },
+   "commanders": [
+    {
+     "name": "Vahan",
+     "wikidata": "Q13054920",
+     "role": "commander in chief"
+    },
+    {
+     "name": "Theodore Trithyrius",
+     "wikidata": "Q862177",
+     "role": "general, killed"
+    },
+    {
+     "name": "Jabalah ibn al-Aiham",
+     "wikidata": "Q2083483",
+     "role": "Ghassanid ruler"
+    }
+   ],
+   "strength": "c. 20,000-40,000 (modern); far higher in sources",
+   "losses": "30,000+ killed (modern estimates)"
+  }
+ ],
+ "units": [
+  {
+   "id": "m-left",
+   "side": "m",
+   "kind": "heavy_infantry",
+   "label": "Yazid: left wing",
+   "strength": "c. 7,000"
+  },
+  {
+   "id": "m-lcentre",
+   "side": "m",
+   "kind": "infantry",
+   "label": "Abu Ubayda: left centre"
+  },
+  {
+   "id": "m-rcentre",
+   "side": "m",
+   "kind": "infantry",
+   "label": "Shurahbil: right centre"
+  },
+  {
+   "id": "m-right",
+   "side": "m",
+   "kind": "infantry",
+   "label": "Amr: right wing"
+  },
+  {
+   "id": "m-mobile",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Khalid's mobile guard"
+  },
+  {
+   "id": "m-cavr",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Right-wing cavalry"
+  },
+  {
+   "id": "m-ikrima",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Ikrima's 400 horse",
+   "strength": "400"
+  },
+  {
+   "id": "m-cav",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Massed cavalry (day 6)",
+   "strength": "c. 8,000"
+  },
+  {
+   "id": "m-dirar",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Dirar's 500 horse",
+   "strength": "500"
+  },
+  {
+   "id": "m-camp",
+   "side": "m",
+   "kind": "camp",
+   "label": "Muslim camp"
+  },
+  {
+   "id": "khalid",
+   "side": "m",
+   "kind": "commander",
+   "label": "Khalid ibn al-Walid"
+  },
+  {
+   "id": "b-left",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Qanatir: Slavs"
+  },
+  {
+   "id": "b-lcentre",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Dairjan: left centre"
+  },
+  {
+   "id": "b-rcentre",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Vahan's Armenians"
+  },
+  {
+   "id": "b-right",
+   "side": "b",
+   "kind": "heavy_infantry",
+   "label": "Gregory: right wing"
+  },
+  {
+   "id": "b-cav",
+   "side": "b",
+   "kind": "heavy_cavalry",
+   "label": "Byzantine cavalry"
+  },
+  {
+   "id": "b-arab",
+   "side": "b",
+   "kind": "light_cavalry",
+   "label": "Jabalah's Ghassanids"
+  },
+  {
+   "id": "b-camp",
+   "side": "b",
+   "kind": "camp",
+   "label": "Byzantine camp"
+  },
+  {
+   "id": "b-pavilion",
+   "side": "b",
+   "kind": "camp",
+   "label": "Vahan's pavilion"
+  },
+  {
+   "id": "vahan",
+   "side": "b",
+   "kind": "commander",
+   "label": "Vahan"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "yarmuk",
+   "kind": "river",
+   "label": "Yarmuk River",
+   "line": [
+    [
+     35.9727,
+     32.68013
+    ],
+    [
+     35.96437,
+     32.69328
+    ],
+    [
+     35.95422,
+     32.69411
+    ],
+    [
+     35.95002,
+     32.69232
+    ],
+    [
+     35.94519,
+     32.69659
+    ],
+    [
+     35.94044,
+     32.69682
+    ],
+    [
+     35.94013,
+     32.69973
+    ],
+    [
+     35.9376,
+     32.69967
+    ],
+    [
+     35.93999,
+     32.70839
+    ],
+    [
+     35.93457,
+     32.72089
+    ],
+    [
+     35.93182,
+     32.71998
+    ],
+    [
+     35.92508,
+     32.72255
+    ],
+    [
+     35.92267,
+     32.72052
+    ],
+    [
+     35.91966,
+     32.7223
+    ],
+    [
+     35.91967,
+     32.71917
+    ],
+    [
+     35.91806,
+     32.71863
+    ],
+    [
+     35.91188,
+     32.72347
+    ],
+    [
+     35.90478,
+     32.71941
+    ],
+    [
+     35.90502,
+     32.72415
+    ],
+    [
+     35.89984,
+     32.71838
+    ],
+    [
+     35.88859,
+     32.718
+    ],
+    [
+     35.87448,
+     32.73368
+    ],
+    [
+     35.86669,
+     32.73417
+    ],
+    [
+     35.85793,
+     32.73129
+    ],
+    [
+     35.85366,
+     32.73234
+    ],
+    [
+     35.85291,
+     32.72881
+    ],
+    [
+     35.85659,
+     32.72637
+    ],
+    [
+     35.85476,
+     32.72478
+    ],
+    [
+     35.84468,
+     32.73188
+    ],
+    [
+     35.84101,
+     32.72829
+    ],
+    [
+     35.83522,
+     32.7268
+    ],
+    [
+     35.82553,
+     32.73413
+    ]
+   ]
+  },
+  {
+   "id": "raqqad",
+   "kind": "river",
+   "label": "Wadi Raqqad (ravine)",
+   "line": [
+    [
+     35.89463,
+     32.87136
+    ],
+    [
+     35.89063,
+     32.8683
+    ],
+    [
+     35.88967,
+     32.86428
+    ],
+    [
+     35.88766,
+     32.86196
+    ],
+    [
+     35.8763,
+     32.8581
+    ],
+    [
+     35.8736,
+     32.85577
+    ],
+    [
+     35.86957,
+     32.85554
+    ],
+    [
+     35.86581,
+     32.85255
+    ],
+    [
+     35.86461,
+     32.84954
+    ],
+    [
+     35.85019,
+     32.84356
+    ],
+    [
+     35.85015,
+     32.84119
+    ],
+    [
+     35.84659,
+     32.83521
+    ],
+    [
+     35.84793,
+     32.83271
+    ],
+    [
+     35.84755,
+     32.82708
+    ],
+    [
+     35.84858,
+     32.82517
+    ],
+    [
+     35.84474,
+     32.81715
+    ],
+    [
+     35.84262,
+     32.81514
+    ],
+    [
+     35.84086,
+     32.81507
+    ],
+    [
+     35.8404,
+     32.81311
+    ],
+    [
+     35.83374,
+     32.8096
+    ],
+    [
+     35.83062,
+     32.80574
+    ],
+    [
+     35.83047,
+     32.80235
+    ],
+    [
+     35.82704,
+     32.80307
+    ],
+    [
+     35.82627,
+     32.80027
+    ],
+    [
+     35.82277,
+     32.79787
+    ],
+    [
+     35.82413,
+     32.79603
+    ],
+    [
+     35.82219,
+     32.79593
+    ],
+    [
+     35.82112,
+     32.79393
+    ],
+    [
+     35.8176,
+     32.79341
+    ],
+    [
+     35.81591,
+     32.79139
+    ],
+    [
+     35.8098,
+     32.78916
+    ],
+    [
+     35.8076,
+     32.78379
+    ],
+    [
+     35.80392,
+     32.78372
+    ],
+    [
+     35.80148,
+     32.78134
+    ],
+    [
+     35.79901,
+     32.78142
+    ]
+   ]
+  },
+  {
+   "id": "bridge",
+   "kind": "bridge",
+   "label": "Ayn Dhakar bridge",
+   "at": [
+    35.8404,
+    32.81311
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "tel",
+   "kind": "hill",
+   "label": "Tel al-Jumm'a",
+   "area": [
+    [
+     35.953166,
+     32.836765
+    ],
+    [
+     35.952983,
+     32.838394
+    ],
+    [
+     35.952449,
+     32.839913
+    ],
+    [
+     35.951598,
+     32.841216
+    ],
+    [
+     35.95049,
+     32.842217
+    ],
+    [
+     35.949199,
+     32.842846
+    ],
+    [
+     35.947814,
+     32.84306
+    ],
+    [
+     35.946429,
+     32.842846
+    ],
+    [
+     35.945138,
+     32.842217
+    ],
+    [
+     35.94403,
+     32.841216
+    ],
+    [
+     35.943179,
+     32.839913
+    ],
+    [
+     35.942645,
+     32.838394
+    ],
+    [
+     35.942462,
+     32.836765
+    ],
+    [
+     35.942645,
+     32.835136
+    ],
+    [
+     35.943179,
+     32.833617
+    ],
+    [
+     35.94403,
+     32.832314
+    ],
+    [
+     35.945138,
+     32.831313
+    ],
+    [
+     35.946429,
+     32.830684
+    ],
+    [
+     35.947814,
+     32.83047
+    ],
+    [
+     35.949199,
+     32.830684
+    ],
+    [
+     35.95049,
+     32.831313
+    ],
+    [
+     35.951598,
+     32.832314
+    ],
+    [
+     35.952449,
+     32.833617
+    ],
+    [
+     35.952983,
+     32.835136
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "road",
+   "kind": "road",
+   "label": "Jabiya road",
+   "line": [
+    [
+     35.855813,
+     32.872737
+    ],
+    [
+     35.92,
+     32.881731
+    ],
+    [
+     35.984187,
+     32.893422
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "bcamp",
+   "kind": "camp",
+   "label": "Byzantine fortified camp",
+   "area": [
+    [
+     35.881487,
+     32.77651
+    ],
+    [
+     35.881232,
+     32.777674
+    ],
+    [
+     35.880484,
+     32.778758
+    ],
+    [
+     35.879294,
+     32.77969
+    ],
+    [
+     35.877744,
+     32.780404
+    ],
+    [
+     35.875938,
+     32.780853
+    ],
+    [
+     35.874,
+     32.781007
+    ],
+    [
+     35.872062,
+     32.780853
+    ],
+    [
+     35.870256,
+     32.780404
+    ],
+    [
+     35.868706,
+     32.77969
+    ],
+    [
+     35.867516,
+     32.778758
+    ],
+    [
+     35.866768,
+     32.777674
+    ],
+    [
+     35.866513,
+     32.77651
+    ],
+    [
+     35.866768,
+     32.775346
+    ],
+    [
+     35.867516,
+     32.774262
+    ],
+    [
+     35.868706,
+     32.77333
+    ],
+    [
+     35.870256,
+     32.772616
+    ],
+    [
+     35.872062,
+     32.772167
+    ],
+    [
+     35.874,
+     32.772013
+    ],
+    [
+     35.875938,
+     32.772167
+    ],
+    [
+     35.877744,
+     32.772616
+    ],
+    [
+     35.879294,
+     32.77333
+    ],
+    [
+     35.880484,
+     32.774262
+    ],
+    [
+     35.881232,
+     32.775346
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "mcamp",
+   "kind": "camp",
+   "label": "Muslim camp",
+   "area": [
+    [
+     35.972419,
+     32.79
+    ],
+    [
+     35.972164,
+     32.791164
+    ],
+    [
+     35.971416,
+     32.792248
+    ],
+    [
+     35.970226,
+     32.79318
+    ],
+    [
+     35.968675,
+     32.793894
+    ],
+    [
+     35.966869,
+     32.794343
+    ],
+    [
+     35.964931,
+     32.794497
+    ],
+    [
+     35.962993,
+     32.794343
+    ],
+    [
+     35.961187,
+     32.793894
+    ],
+    [
+     35.959636,
+     32.79318
+    ],
+    [
+     35.958446,
+     32.792248
+    ],
+    [
+     35.957698,
+     32.791164
+    ],
+    [
+     35.957443,
+     32.79
+    ],
+    [
+     35.957698,
+     32.788836
+    ],
+    [
+     35.958446,
+     32.787752
+    ],
+    [
+     35.959636,
+     32.78682
+    ],
+    [
+     35.961187,
+     32.786106
+    ],
+    [
+     35.962993,
+     32.785657
+    ],
+    [
+     35.964931,
+     32.785503
+    ],
+    [
+     35.966869,
+     32.785657
+    ],
+    [
+     35.968675,
+     32.786106
+    ],
+    [
+     35.970226,
+     32.78682
+    ],
+    [
+     35.971416,
+     32.787752
+    ],
+    [
+     35.972164,
+     32.788836
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "camps",
+   "title": "Two armies on the Hauran plain",
+   "time": "Late July to 14 August 636",
+   "narrative": "After a Ghassanid probe in late July was thrown back by Khalid's mounted guard, the armies sat a month on the plain east of Wadi Raqqad. The Muslims camped around the only rise, Tel al-Jumm'a. Vahan then led the imperial army forward, screened by Jabalah's light Arab troops, into fortified camps north of the wadi. Behind the Byzantines lay the deep ravines; the Yarmuk gorge closed the south, and the Jabiya road ran along the north.",
+   "positions": {
+    "m-camp": {
+     "at": [
+      35.964931,
+      32.79
+     ],
+     "conjectural": true
+    },
+    "b-camp": {
+     "at": [
+      35.874,
+      32.77651
+     ],
+     "conjectural": true
+    },
+    "b-arab": {
+     "at": [
+      35.887907,
+      32.821476
+     ],
+     "width": 1200,
+     "depth": 500,
+     "facing": 90,
+     "conjectural": true
+    },
+    "m-mobile": {
+     "at": [
+      35.949954,
+      32.79
+     ],
+     "width": 1400,
+     "depth": 300,
+     "facing": 270
+    }
+   }
+  },
+  {
+   "id": "deploy",
+   "title": "The lines form",
+   "time": "Dawn, 15 August",
+   "narrative": "Khalid had taken command from Abu Ubayda and drawn the army into 36 infantry regiments and four cavalry regiments in a tight defensive order. Thin divisions stretched about 12 km, with gaps, to match the longer Byzantine line. Yazid held the left, Abu Ubayda and Shurahbil the centre, Amr the right on the road side; the mobile guard waited behind the middle. Vahan faced them with Gregory on his right, the Armenians and Dairjan in the centre, and Qanatir's Slavs on the left.",
+   "positions": {
+    "m-left": {
+     "at": [
+      35.933158,
+      32.748688
+     ],
+     "facing": 270,
+     "width": 2812,
+     "depth": 60,
+     "strength_n": 7000
+    },
+    "m-lcentre": {
+     "at": [
+      35.933158,
+      32.776229
+     ],
+     "facing": 270,
+     "width": 2812,
+     "depth": 60,
+     "strength_n": 8000
+    },
+    "m-rcentre": {
+     "at": [
+      35.933158,
+      32.80377
+     ],
+     "facing": 270,
+     "width": 2812,
+     "depth": 60,
+     "strength_n": 8000
+    },
+    "m-right": {
+     "at": [
+      35.933158,
+      32.831312
+     ],
+     "facing": 270,
+     "width": 2812,
+     "depth": 60,
+     "strength_n": 8000
+    },
+    "b-left": {
+     "at": [
+      35.906842,
+      32.834685
+     ],
+     "facing": 90,
+     "width": 3063,
+     "depth": 60,
+     "strength_n": 8000
+    },
+    "b-lcentre": {
+     "at": [
+      35.906842,
+      32.804895
+     ],
+     "facing": 90,
+     "width": 3063,
+     "depth": 60,
+     "strength_n": 8000
+    },
+    "b-rcentre": {
+     "at": [
+      35.906842,
+      32.775105
+     ],
+     "facing": 90,
+     "width": 3063,
+     "depth": 60,
+     "strength_n": 8000
+    },
+    "b-right": {
+     "at": [
+      35.906842,
+      32.745315
+     ],
+     "facing": 90,
+     "width": 3063,
+     "depth": 60,
+     "strength_n": 8000
+    },
+    "b-cav": {
+     "at": [
+      35.892186,
+      32.830469
+     ],
+     "width": 1800,
+     "depth": 300,
+     "facing": 90,
+     "conjectural": true
+    },
+    "m-cavr": {
+     "at": [
+      35.945675,
+      32.827771
+     ],
+     "width": 1200,
+     "depth": 200,
+     "facing": 270,
+     "conjectural": true
+    },
+    "m-mobile": {
+     "at": [
+      35.948884,
+      32.79
+     ]
+    },
+    "khalid": {
+     "with": "m-mobile"
+    },
+    "vahan": {
+     "with": "b-rcentre"
+    },
+    "b-pavilion": {
+     "at": [
+      35.887907,
+      32.751329
+     ],
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "day1",
+   "title": "Day 1: duels and a probe",
+   "time": "15 August",
+   "narrative": "The day opened with single combats: Byzantine champions rode out and the Arab mubarizun, trained lancers and swordsmen, answered them. Muslim chronicles add that George, a Byzantine commander, crossed the lines to join Islam and fell that day fighting for it. At midday Vahan, after losing officers in the duels, sent a third of his infantry forward to feel for a weak spot. The push lacked heart, and at sunset both sides drew back to their camps with the rest held in reserve.",
+   "positions": {
+    "b-rcentre": {
+     "at": [
+      35.914651,
+      32.77651
+     ],
+     "width": 1800,
+     "state": "engaged"
+    },
+    "m-lcentre": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-rcentre",
+     "type": "advance",
+     "path": [
+      [
+       35.906842,
+       32.775105
+      ],
+      [
+       35.914651,
+       32.77651
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.92107,
+      32.77651
+     ],
+     "text": "Champions and mubarizun duel",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "day2a",
+   "title": "Day 2: the dawn attack",
+   "time": "16 August, before dawn",
+   "narrative": "Vahan tried to catch the Muslims at morning prayer. Khalid's night outposts gave warning. In the centre the Byzantines only pinned their opponents, but on the wings they pushed hard. Qanatir's Slavs drove back Amr's infantry on the north, and Gregory's army, advancing in close testudo order, overran Yazid's men on the south. Both Muslim wings fell back toward their camps, and for a time Vahan's plan seemed to work.",
+   "positions": {
+    "b-left": {
+     "at": [
+      35.909302,
+      32.832268
+     ],
+     "state": "engaged"
+    },
+    "m-right": {
+     "at": [
+      35.949954,
+      32.832268
+     ],
+     "state": "wavering"
+    },
+    "b-right": {
+     "at": [
+      35.912512,
+      32.751329
+     ],
+     "state": "engaged"
+    },
+    "m-left": {
+     "at": [
+      35.951024,
+      32.751329
+     ],
+     "state": "wavering"
+    },
+    "b-lcentre": {
+     "state": "engaged"
+    },
+    "b-rcentre": {
+     "at": [
+      35.907163,
+      32.77651
+     ]
+    },
+    "m-rcentre": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-left",
+     "type": "attack",
+     "path": [
+      [
+       35.906842,
+       32.834685
+      ],
+      [
+       35.909302,
+       32.832268
+      ]
+     ]
+    },
+    {
+     "unit": "m-right",
+     "type": "retreat",
+     "path": [
+      [
+       35.933158,
+       32.831312
+      ],
+      [
+       35.949954,
+       32.832268
+      ]
+     ]
+    },
+    {
+     "unit": "b-right",
+     "type": "attack",
+     "path": [
+      [
+       35.906842,
+       32.745315
+      ],
+      [
+       35.912512,
+       32.751329
+      ]
+     ]
+    },
+    {
+     "unit": "m-left",
+     "type": "retreat",
+     "path": [
+      [
+       35.933158,
+       32.748688
+      ],
+      [
+       35.951024,
+       32.751329
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "day2b",
+   "title": "Day 2: Khalid's counterattacks",
+   "time": "16 August, morning to sunset",
+   "narrative": "Khalid struck on the north first. His mobile guard and Amr's cavalry hit the Slavs from two flanks while the infantry came back at their front, and the Byzantine left gave up its gains. Camp women, led by Hind, stopped the fleeing on the south with tent poles. Then Khalid shifted the mounted reserve south, sent Dirar at Dairjan's front, and attacked Gregory's flank. Dairjan fell; at dusk the lines were back where they had stood at dawn.",
+   "positions": {
+    "m-cavr": {
+     "at": [
+      35.884697,
+      32.84306
+     ],
+     "state": "engaged"
+    },
+    "b-left": {
+     "at": [
+      35.907163,
+      32.832268
+     ],
+     "state": "wavering"
+    },
+    "m-right": {
+     "at": [
+      35.932837,
+      32.832268
+     ],
+     "state": "engaged"
+    },
+    "m-mobile": {
+     "at": [
+      35.901814,
+      32.760322
+     ],
+     "state": "engaged"
+    },
+    "m-left": {
+     "at": [
+      35.932837,
+      32.751329
+     ],
+     "state": "engaged"
+    },
+    "b-right": {
+     "at": [
+      35.907163,
+      32.751329
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-cavr",
+     "type": "flank",
+     "path": [
+      [
+       35.945675,
+       32.827771
+      ],
+      [
+       35.884697,
+       32.84306
+      ]
+     ]
+    },
+    {
+     "unit": "b-left",
+     "type": "retreat",
+     "path": [
+      [
+       35.909302,
+       32.832268
+      ],
+      [
+       35.907163,
+       32.832268
+      ]
+     ]
+    },
+    {
+     "unit": "m-right",
+     "type": "advance",
+     "path": [
+      [
+       35.949954,
+       32.832268
+      ],
+      [
+       35.932837,
+       32.832268
+      ]
+     ]
+    },
+    {
+     "unit": "m-mobile",
+     "type": "flank",
+     "path": [
+      [
+       35.948884,
+       32.79
+      ],
+      [
+       35.91786,
+       32.828671
+      ],
+      [
+       35.936047,
+       32.79
+      ],
+      [
+       35.901814,
+       32.760322
+      ]
+     ]
+    },
+    {
+     "unit": "m-left",
+     "type": "advance",
+     "path": [
+      [
+       35.951024,
+       32.751329
+      ],
+      [
+       35.932837,
+       32.751329
+      ]
+     ]
+    },
+    {
+     "unit": "b-right",
+     "type": "retreat",
+     "path": [
+      [
+       35.912512,
+       32.751329
+      ],
+      [
+       35.907163,
+       32.751329
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.909302,
+      32.77651
+     ],
+     "text": "Dairjan killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "day3",
+   "title": "Day 3: the Byzantine blow on the north",
+   "time": "17 August",
+   "narrative": "Vahan now aimed at the junction between Amr's wing and the right centre, where his horse had room to move and Qanatir's Slavs stood opposite. The Muslim right wing gave ground, and the right centre followed, till both rallied short of the camp. Khalid answered as before. His mobile guard fell on the right flank of the Byzantine left centre, the right-centre cavalry on its other flank, and the right-wing cavalry on the left wing. By dusk the Byzantines were back at their starting line.",
+   "positions": {
+    "b-left": {
+     "at": [
+      35.916791,
+      32.830469
+     ],
+     "state": "engaged"
+    },
+    "b-lcentre": {
+     "at": [
+      35.912512,
+      32.806188
+     ]
+    },
+    "m-right": {
+     "at": [
+      35.951024,
+      32.830469
+     ],
+     "state": "wavering"
+    },
+    "m-rcentre": {
+     "at": [
+      35.951024,
+      32.806188
+     ],
+     "state": "wavering"
+    },
+    "m-mobile": {
+     "at": [
+      35.903953,
+      32.815181
+     ]
+    },
+    "m-cavr": {
+     "at": [
+      35.891116,
+      32.838563
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-left",
+     "type": "attack",
+     "path": [
+      [
+       35.907163,
+       32.832268
+      ],
+      [
+       35.916791,
+       32.830469
+      ]
+     ]
+    },
+    {
+     "unit": "b-lcentre",
+     "type": "attack",
+     "path": [
+      [
+       35.906842,
+       32.804895
+      ],
+      [
+       35.912512,
+       32.806188
+      ]
+     ]
+    },
+    {
+     "unit": "m-right",
+     "type": "retreat",
+     "path": [
+      [
+       35.932837,
+       32.832268
+      ],
+      [
+       35.951024,
+       32.830469
+      ]
+     ]
+    },
+    {
+     "unit": "m-rcentre",
+     "type": "retreat",
+     "path": [
+      [
+       35.933158,
+       32.80377
+      ],
+      [
+       35.951024,
+       32.806188
+      ]
+     ]
+    },
+    {
+     "unit": "m-mobile",
+     "type": "flank",
+     "path": [
+      [
+       35.901814,
+       32.760322
+      ],
+      [
+       35.936047,
+       32.79
+      ],
+      [
+       35.903953,
+       32.815181
+      ]
+     ]
+    },
+    {
+     "unit": "m-cavr",
+     "type": "flank",
+     "path": [
+      [
+       35.884697,
+       32.84306
+      ],
+      [
+       35.891116,
+       32.838563
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.909302,
+      32.819678
+     ],
+     "text": "A bloody afternoon on the north",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "day4a",
+   "title": "Day 4: the Day of Lost Eyes begins",
+   "time": "18 August, morning",
+   "narrative": "Vahan repeated the plan. Qanatir's two Slav armies, helped by the Armenians and Jabalah's Arabs, hit the Muslim right wing and right centre again, and again they fell back. Khalid feared a general advance on a broad front. He ordered Abu Ubayda and Yazid to attack on the left to keep the Byzantine centre and right busy, and went north with the mobile guard, which he split to take the Byzantine left centre in both flanks.",
+   "positions": {
+    "b-left": {
+     "at": [
+      35.92,
+      32.830469
+     ]
+    },
+    "b-arab": {
+     "at": [
+      35.900744,
+      32.819678
+     ],
+     "state": "engaged"
+    },
+    "m-lcentre": {
+     "at": [
+      35.927488,
+      32.77651
+     ]
+    },
+    "m-left": {
+     "at": [
+      35.927488,
+      32.751329
+     ]
+    },
+    "m-mobile": {
+     "at": [
+      35.911442,
+      32.821476
+     ]
+    },
+    "m-ikrima": {
+     "at": [
+      35.933907,
+      32.76392
+     ],
+     "width": 300,
+     "depth": 100,
+     "facing": 270,
+     "state": "ready",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-left",
+     "type": "attack",
+     "path": [
+      [
+       35.916791,
+       32.830469
+      ],
+      [
+       35.92,
+       32.830469
+      ]
+     ]
+    },
+    {
+     "unit": "b-arab",
+     "type": "advance",
+     "path": [
+      [
+       35.887907,
+       32.821476
+      ],
+      [
+       35.900744,
+       32.819678
+      ]
+     ]
+    },
+    {
+     "unit": "m-right",
+     "type": "retreat",
+     "path": [
+      [
+       35.951024,
+       32.830469
+      ],
+      [
+       35.951024,
+       32.830469
+      ]
+     ]
+    },
+    {
+     "unit": "m-rcentre",
+     "type": "retreat",
+     "path": [
+      [
+       35.951024,
+       32.806188
+      ],
+      [
+       35.951024,
+       32.806188
+      ]
+     ]
+    },
+    {
+     "unit": "m-lcentre",
+     "type": "attack",
+     "path": [
+      [
+       35.933158,
+       32.776229
+      ],
+      [
+       35.927488,
+       32.77651
+      ]
+     ]
+    },
+    {
+     "unit": "m-left",
+     "type": "attack",
+     "path": [
+      [
+       35.932837,
+       32.751329
+      ],
+      [
+       35.927488,
+       32.751329
+      ]
+     ]
+    },
+    {
+     "unit": "m-mobile",
+     "type": "flank",
+     "path": [
+      [
+       35.903953,
+       32.815181
+      ],
+      [
+       35.936047,
+       32.79
+      ],
+      [
+       35.911442,
+       32.821476
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "day4b",
+   "title": "Day 4: arrows and Ikrima's stand",
+   "time": "18 August, afternoon",
+   "narrative": "While Khalid worked on the north, Byzantine horse archers wore down Abu Ubayda's and Yazid's troops with such volleys that many Muslims lost an eye; the day is remembered as the Day of Lost Eyes. The left fell back, and only Ikrima's 400 horsemen, on Abu Ubayda's left, charged the Byzantine front and covered the retreat. Nearly all were killed or wounded, and Ikrima died of his wounds that evening. Elsewhere the Byzantine left gave ground.",
+   "positions": {
+    "b-left": {
+     "at": [
+      35.907163,
+      32.830469
+     ],
+     "state": "wavering"
+    },
+    "b-lcentre": {
+     "at": [
+      35.910372,
+      32.806188
+     ],
+     "state": "wavering"
+    },
+    "m-lcentre": {
+     "at": [
+      35.943535,
+      32.77651
+     ],
+     "state": "wavering"
+    },
+    "m-left": {
+     "at": [
+      35.943535,
+      32.751329
+     ],
+     "state": "wavering"
+    },
+    "m-ikrima": {
+     "at": [
+      35.926419,
+      32.76392
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-left",
+     "type": "retreat",
+     "path": [
+      [
+       35.92,
+       32.830469
+      ],
+      [
+       35.907163,
+       32.830469
+      ]
+     ]
+    },
+    {
+     "unit": "m-lcentre",
+     "type": "retreat",
+     "path": [
+      [
+       35.927488,
+       32.77651
+      ],
+      [
+       35.943535,
+       32.77651
+      ]
+     ]
+    },
+    {
+     "unit": "m-left",
+     "type": "retreat",
+     "path": [
+      [
+       35.927488,
+       32.751329
+      ],
+      [
+       35.943535,
+       32.751329
+      ]
+     ]
+    },
+    {
+     "unit": "m-ikrima",
+     "type": "charge",
+     "path": [
+      [
+       35.933907,
+       32.76392
+      ],
+      [
+       35.926419,
+       32.76392
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.916791,
+      32.76392
+     ],
+     "text": "Ikrima's 400 horse cover the retreat",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "day5",
+   "title": "Day 5: the cavalry gathers",
+   "time": "19 August",
+   "narrative": "Vahan asked for a truce to talk, but Khalid saw victory near and refused. His army had fought defensively; now he turned it. All cavalry was grouped into one force of about 8,000 with the mobile guard as its core. He studied the ground. Three ravines, Wadi Raqqad west, the Yarmuk south and Wadi al-Allan east, could be a trap if the north were shut by horse. At night Dirar rode round the Byzantine north flank with 500 horsemen and seized the Ayn Dhakar bridge, the main crossing of the wadi.",
+   "positions": {
+    "m-mobile": {
+     "state": "hidden"
+    },
+    "m-cavr": {
+     "state": "hidden"
+    },
+    "m-ikrima": {
+     "state": "hidden"
+    },
+    "m-cav": {
+     "at": [
+      35.947814,
+      32.80349
+     ],
+     "width": 2500,
+     "depth": 300,
+     "facing": 270,
+     "strength_n": 8000,
+     "state": "ready"
+    },
+    "m-dirar": {
+     "at": [
+      35.841906,
+      32.814282
+     ],
+     "width": 300,
+     "depth": 60,
+     "facing": 270,
+     "state": "ready",
+     "conjectural": true
+    },
+    "b-left": {
+     "state": "ready"
+    },
+    "b-lcentre": {
+     "at": [
+      35.907163,
+      32.806188
+     ],
+     "state": "ready"
+    },
+    "b-rcentre": {
+     "state": "ready"
+    },
+    "b-right": {
+     "state": "ready"
+    },
+    "m-left": {
+     "at": [
+      35.932837,
+      32.751329
+     ],
+     "state": "ready"
+    },
+    "m-lcentre": {
+     "at": [
+      35.932837,
+      32.77651
+     ],
+     "state": "ready"
+    },
+    "m-rcentre": {
+     "at": [
+      35.932837,
+      32.806188
+     ],
+     "state": "ready"
+    },
+    "m-right": {
+     "at": [
+      35.932837,
+      32.832268
+     ],
+     "state": "ready"
+    },
+    "b-arab": {
+     "at": [
+      35.887907,
+      32.821476
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-dirar",
+     "type": "march",
+     "path": [
+      [
+       35.934977,
+       32.845758
+      ],
+      [
+       35.909302,
+       32.861946
+      ],
+      [
+       35.855813,
+       32.848456
+      ],
+      [
+       35.841906,
+       32.814282
+      ]
+     ]
+    },
+    {
+     "unit": "m-left",
+     "type": "retreat",
+     "path": [
+      [
+       35.943535,
+       32.751329
+      ],
+      [
+       35.932837,
+       32.751329
+      ]
+     ]
+    },
+    {
+     "unit": "m-lcentre",
+     "type": "retreat",
+     "path": [
+      [
+       35.943535,
+       32.77651
+      ],
+      [
+       35.932837,
+       32.77651
+      ]
+     ]
+    },
+    {
+     "unit": "m-rcentre",
+     "type": "retreat",
+     "path": [
+      [
+       35.951024,
+       32.806188
+      ],
+      [
+       35.932837,
+       32.806188
+      ]
+     ]
+    },
+    {
+     "unit": "m-right",
+     "type": "retreat",
+     "path": [
+      [
+       35.951024,
+       32.830469
+      ],
+      [
+       35.932837,
+       32.832268
+      ]
+     ]
+    },
+    {
+     "unit": "b-arab",
+     "type": "retreat",
+     "path": [
+      [
+       35.900744,
+       32.819678
+      ],
+      [
+       35.887907,
+       32.821476
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "day6a",
+   "title": "Day 6: the left wing collapses",
+   "time": "20 August, morning",
+   "narrative": "Khalid ordered a general advance. He took the massed cavalry round the Byzantine left, part hitting the left-wing horse and part riding at the rear of its infantry, while Amr's infantry pressed the front. Caught from both sides, the left wing broke and fell back onto the left centre, throwing it into confusion. A dust wind off the desert blew into Byzantine faces.",
+   "positions": {
+    "m-cav": {
+     "at": [
+      35.882558,
+      32.851154
+     ],
+     "state": "engaged"
+    },
+    "m-right": {
+     "at": [
+      35.92,
+      32.832268
+     ],
+     "state": "engaged"
+    },
+    "m-rcentre": {
+     "at": [
+      35.927488,
+      32.806188
+     ],
+     "state": "engaged"
+    },
+    "b-left": {
+     "at": [
+      35.912512,
+      32.830469
+     ],
+     "state": "wavering"
+    },
+    "b-cav": {
+     "state": "engaged"
+    },
+    "m-lcentre": {
+     "at": [
+      35.929628,
+      32.77651
+     ],
+     "state": "engaged"
+    },
+    "m-left": {
+     "at": [
+      35.929628,
+      32.751329
+     ],
+     "state": "engaged"
+    },
+    "b-rcentre": {
+     "state": "engaged"
+    },
+    "b-right": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-cav",
+     "type": "flank",
+     "path": [
+      [
+       35.947814,
+       32.80349
+      ],
+      [
+       35.92,
+       32.848456
+      ],
+      [
+       35.882558,
+       32.851154
+      ]
+     ]
+    },
+    {
+     "unit": "m-right",
+     "type": "attack",
+     "path": [
+      [
+       35.932837,
+       32.832268
+      ],
+      [
+       35.92,
+       32.832268
+      ]
+     ]
+    },
+    {
+     "unit": "m-rcentre",
+     "type": "attack",
+     "path": [
+      [
+       35.932837,
+       32.806188
+      ],
+      [
+       35.927488,
+       32.806188
+      ]
+     ]
+    },
+    {
+     "unit": "b-left",
+     "type": "retreat",
+     "path": [
+      [
+       35.907163,
+       32.830469
+      ],
+      [
+       35.912512,
+       32.830469
+      ]
+     ]
+    },
+    {
+     "unit": "m-lcentre",
+     "type": "attack",
+     "path": [
+      [
+       35.932837,
+       32.77651
+      ],
+      [
+       35.929628,
+       32.77651
+      ]
+     ]
+    },
+    {
+     "unit": "m-left",
+     "type": "attack",
+     "path": [
+      [
+       35.932837,
+       32.751329
+      ],
+      [
+       35.929628,
+       32.751329
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "day6b",
+   "title": "Day 6: the Byzantine cavalry is routed",
+   "time": "20 August, midday",
+   "narrative": "Vahan saw the ride and ordered his horse to assemble, but too slowly. Khalid wheeled the cavalry back and charged the squadrons front and flank while they were still forming. The heavy cavalry broke and fled north, leaving the infantry without mounted cover. At the same time the Muslim right centre and Amr's right-wing infantry attacked the Byzantine left centre from the front and its flank.",
+   "positions": {
+    "m-cav": {
+     "at": [
+      35.893256,
+      32.833167
+     ]
+    },
+    "b-cav": {
+     "at": [
+      35.890046,
+      32.878133
+     ],
+     "state": "routed"
+    },
+    "b-left": {
+     "at": [
+      35.898604,
+      32.830469
+     ],
+     "state": "routed"
+    },
+    "b-lcentre": {
+     "at": [
+      35.900744,
+      32.806188
+     ],
+     "state": "wavering"
+    },
+    "m-rcentre": {
+     "at": [
+      35.916791,
+      32.806188
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-cav",
+     "type": "charge",
+     "path": [
+      [
+       35.882558,
+       32.851154
+      ],
+      [
+       35.893256,
+       32.833167
+      ]
+     ]
+    },
+    {
+     "unit": "b-cav",
+     "type": "rout",
+     "path": [
+      [
+       35.892186,
+       32.830469
+      ],
+      [
+       35.890046,
+       32.878133
+      ]
+     ]
+    },
+    {
+     "unit": "b-left",
+     "type": "rout",
+     "path": [
+      [
+       35.912512,
+       32.830469
+      ],
+      [
+       35.898604,
+       32.830469
+      ]
+     ]
+    },
+    {
+     "unit": "m-rcentre",
+     "type": "attack",
+     "path": [
+      [
+       35.927488,
+       32.806188
+      ],
+      [
+       35.916791,
+       32.806188
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "day6c",
+   "title": "Day 6: the centre is broken",
+   "time": "20 August, afternoon",
+   "narrative": "With the horse gone, Khalid turned on the Byzantine left centre, which was already engaged by infantry on two sides. His cavalry struck its rear and it broke. A general retreat began. The Byzantines fell back west toward the Wadi Raqqad and the bridge at Ayn Dhakar. Khalid swung his horse north to shut the northern road, and Dirar's 500 already held the bridge. The right wing and right centre, pressed by Abu Ubayda and Yazid, were driven the same way.",
+   "positions": {
+    "m-cav": {
+     "at": [
+      35.883628,
+      32.81698
+     ]
+    },
+    "b-lcentre": {
+     "at": [
+      35.879348,
+      32.806188
+     ],
+     "state": "routed"
+    },
+    "b-rcentre": {
+     "at": [
+      35.882558,
+      32.77651
+     ],
+     "state": "wavering"
+    },
+    "b-right": {
+     "at": [
+      35.882558,
+      32.751329
+     ],
+     "state": "wavering"
+    },
+    "m-left": {
+     "at": [
+      35.903953,
+      32.751329
+     ]
+    },
+    "m-lcentre": {
+     "at": [
+      35.903953,
+      32.77651
+     ]
+    },
+    "m-rcentre": {
+     "at": [
+      35.895395,
+      32.806188
+     ]
+    },
+    "m-right": {
+     "at": [
+      35.896465,
+      32.832268
+     ]
+    },
+    "m-dirar": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-cav",
+     "type": "attack",
+     "path": [
+      [
+       35.893256,
+       32.833167
+      ],
+      [
+       35.883628,
+       32.81698
+      ]
+     ]
+    },
+    {
+     "unit": "b-lcentre",
+     "type": "rout",
+     "path": [
+      [
+       35.900744,
+       32.806188
+      ],
+      [
+       35.879348,
+       32.806188
+      ]
+     ]
+    },
+    {
+     "unit": "b-rcentre",
+     "type": "retreat",
+     "path": [
+      [
+       35.907163,
+       32.77651
+      ],
+      [
+       35.882558,
+       32.77651
+      ]
+     ]
+    },
+    {
+     "unit": "b-right",
+     "type": "retreat",
+     "path": [
+      [
+       35.907163,
+       32.751329
+      ],
+      [
+       35.882558,
+       32.751329
+      ]
+     ]
+    },
+    {
+     "unit": "m-left",
+     "type": "attack",
+     "path": [
+      [
+       35.929628,
+       32.751329
+      ],
+      [
+       35.903953,
+       32.751329
+      ]
+     ]
+    },
+    {
+     "unit": "m-lcentre",
+     "type": "attack",
+     "path": [
+      [
+       35.929628,
+       32.77651
+      ],
+      [
+       35.903953,
+       32.77651
+      ]
+     ]
+    },
+    {
+     "unit": "m-rcentre",
+     "type": "attack",
+     "path": [
+      [
+       35.916791,
+       32.806188
+      ],
+      [
+       35.895395,
+       32.806188
+      ]
+     ]
+    },
+    {
+     "unit": "m-right",
+     "type": "attack",
+     "path": [
+      [
+       35.92,
+       32.832268
+      ],
+      [
+       35.896465,
+       32.832268
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "day6d",
+   "title": "Day 6: the ravine",
+   "time": "20 August, evening",
+   "narrative": "Hemmed in on three sides, the Byzantines poured toward the wadi. Many went over the steep slopes or were smashed on the rocks below; others were cut down in flight. Theodore Trithyrius fell on the field. Niketas reached Emesa, and Jabalah escaped. The Muslims reportedly took no prisoners in the battle itself. Numbers of the dead are very uncertain: Arab sources give tens of thousands, modern writers at least 30,000 Byzantine dead.",
+   "positions": {
+    "b-lcentre": {
+     "at": [
+      35.860092,
+      32.811584
+     ],
+     "state": "destroyed"
+    },
+    "b-rcentre": {
+     "at": [
+      35.864372,
+      32.787302
+     ],
+     "state": "destroyed"
+    },
+    "b-right": {
+     "at": [
+      35.866511,
+      32.761222
+     ],
+     "state": "destroyed"
+    },
+    "b-left": {
+     "at": [
+      35.861162,
+      32.830469
+     ],
+     "state": "destroyed"
+    },
+    "m-cav": {
+     "at": [
+      35.868651,
+      32.819678
+     ]
+    },
+    "m-left": {
+     "at": [
+      35.884697,
+      32.751329
+     ]
+    },
+    "m-lcentre": {
+     "at": [
+      35.885767,
+      32.77651
+     ]
+    },
+    "m-rcentre": {
+     "at": [
+      35.880418,
+      32.806188
+     ]
+    },
+    "m-right": {
+     "at": [
+      35.882558,
+      32.832268
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-lcentre",
+     "type": "rout",
+     "path": [
+      [
+       35.879348,
+       32.806188
+      ],
+      [
+       35.860092,
+       32.811584
+      ]
+     ]
+    },
+    {
+     "unit": "b-rcentre",
+     "type": "rout",
+     "path": [
+      [
+       35.882558,
+       32.77651
+      ],
+      [
+       35.864372,
+       32.787302
+      ]
+     ]
+    },
+    {
+     "unit": "b-right",
+     "type": "rout",
+     "path": [
+      [
+       35.882558,
+       32.751329
+      ],
+      [
+       35.866511,
+       32.761222
+      ]
+     ]
+    },
+    {
+     "unit": "b-left",
+     "type": "rout",
+     "path": [
+      [
+       35.898604,
+       32.830469
+      ],
+      [
+       35.861162,
+       32.830469
+      ]
+     ]
+    },
+    {
+     "unit": "m-cav",
+     "type": "pursuit",
+     "path": [
+      [
+       35.883628,
+       32.81698
+      ],
+      [
+       35.868651,
+       32.819678
+      ]
+     ]
+    },
+    {
+     "unit": "m-left",
+     "type": "pursuit",
+     "path": [
+      [
+       35.903953,
+       32.751329
+      ],
+      [
+       35.884697,
+       32.751329
+      ]
+     ]
+    },
+    {
+     "unit": "m-lcentre",
+     "type": "pursuit",
+     "path": [
+      [
+       35.903953,
+       32.77651
+      ],
+      [
+       35.885767,
+       32.77651
+      ]
+     ]
+    },
+    {
+     "unit": "m-rcentre",
+     "type": "pursuit",
+     "path": [
+      [
+       35.895395,
+       32.806188
+      ],
+      [
+       35.880418,
+       32.806188
+      ]
+     ]
+    },
+    {
+     "unit": "m-right",
+     "type": "pursuit",
+     "path": [
+      [
+       35.896465,
+       32.832268
+      ],
+      [
+       35.882558,
+       32.832268
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.850464,
+      32.811584
+     ],
+     "text": "Byzantines driven into the Raqqad gorge",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "title": "Aftermath: Syria is lost",
+   "time": "Late August 636 and after",
+   "narrative": "Khalid and the mobile guard went north after the survivors, catching a force near Damascus. Vahan was probably killed in that fighting, and Khalid entered Damascus. At Antioch Heraclius, told of the disaster, accepted that Syria could not be held; he left by sea for Constantinople carrying the True Cross, and focused on Anatolia and Egypt. Amr ibn al-As, who had led the Muslim right at Yarmuk, took Egypt in 639-642.",
+   "positions": {
+    "m-cav": {
+     "at": [
+      35.903953,
+      32.875435
+     ],
+     "state": "ready",
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-cav",
+     "type": "pursuit",
+     "path": [
+      [
+       35.868651,
+       32.819678
+      ],
+      [
+       35.903953,
+       32.875435
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

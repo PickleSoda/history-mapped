@@ -1,0 +1,7095 @@
+{
+ "schema": 3,
+ "slug": "second-punic-war",
+ "kind": "war",
+ "entity": {
+  "name": "Second Punic War",
+  "wikidata": "Q6271"
+ },
+ "chronicle": {
+  "slug": "punic-wars-carthage-against-rome-c-264146-bce"
+ },
+ "title": "The Second Punic War, 218–201 BC",
+ "date_label": "218–201 BC",
+ "year": -218,
+ "period": {
+  "start": {
+   "year": -218
+  },
+  "end": {
+   "year": -201
+  }
+ },
+ "camera": {
+  "center": [
+   7.0,
+   40.0
+  ],
+  "zoom": 4.2
+ },
+ "intro": "The Second Punic War was the second and greatest of Rome's three wars with Carthage, fought from 218 to 201 BC across Iberia, Gaul, Italy, Sicily and North Africa. It began when Hannibal, who ruled Carthage's new domain in Iberia, took the Roman-allied town of Saguntum and then, instead of waiting to be attacked, marched an army overland from New Carthage across the Ebro, the Pyrenees, the Rhône and the Alps into Italy. There he destroyed three Roman armies in three years, at the Trebia, Lake Trasimene and Cannae, and drew much of the south away from Rome, yet he could neither take the city nor force a peace. Rome raised legion after legion, wore down his Italian allies and carried the war into Iberia, which Scipio conquered, and at last into Africa, where Scipio beat Hannibal at Zama. This map follows the war in sixteen steps: the marches, the armies, the battles and the shifting ground each side held. The routes and shaded areas are reconstructions.",
+ "outcome": "Rome won. Carthage gave up Iberia and every land outside Africa, its elephants and nearly all its fleet, owed 10,000 talents over fifty years, and could make war only with Rome's leave.",
+ "uncertainty": "The march routes are reconstructions: the ancient writers name few places, so the lines through the tribes north of the Ebro, across southern Gaul, over the Apennines and down the Adriatic run through towns the sources mention and are otherwise schematic, as are Hasdrubal's route through Gaul in 208–207, Nero's march north and every sea passage. Hannibal's pass over the Alps is unknown. The line follows the Col de la Traversette, favoured by de Beer and Seibert and by recent sediment studies; the Little St Bernard, the Col de Clapier, Montgenèvre and Mont Cenis have also been argued and are shown as alternatives. The sources disagree on the timing and on numbers: the war article has Hannibal at the Rhône in late September and in Italy in November with 20,000 foot and 6,000 horse, while the article on the crossing has the mountains behind him by late September with fewer than 35,000 men; this map follows the first. The shaded areas are hulls drawn around towns the sources name, not borders: Carthaginian Iberia, the Roman lodgement, the Gallic allies and the defected south all had ragged, shifting edges, and many towns inside them held for the other side. The sites of the Rhône crossing, the Upper Baetis and the Great Plains are uncertain. For the years after Cannae the main surviving source is Livy, often unreliable.",
+ "alt_sites": [
+  {
+   "at": [
+    6.88294,
+    45.67925
+   ],
+   "label": "Little St Bernard Pass",
+   "note": "argued by Dodge (19th century)"
+  },
+  {
+   "at": [
+    6.92318,
+    45.16818
+   ],
+   "label": "Col de Clapier",
+   "note": "Lazenby's choice"
+  },
+  {
+   "at": [
+    6.72571,
+    44.93127
+   ],
+   "label": "Col de Montgenèvre",
+   "note": "proposed route"
+  },
+  {
+   "at": [
+    6.90088,
+    45.25983
+   ],
+   "label": "Mont Cenis",
+   "note": "proposed route"
+  }
+ ],
+ "legend": [
+  {
+   "swatch": "#6d28d9",
+   "label": "Campaign route (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Second Punic War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Punic_War",
+   "kind": "web"
+  },
+  {
+   "title": "Hannibal's crossing of the Alps — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hannibal%27s_crossing_of_the_Alps",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Rhône Crossing — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Rh%C3%B4ne_Crossing",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Metaurus — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Metaurus",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Zama — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Zama",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of New Carthage — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_New_Carthage",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Ilipa — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ilipa",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "rome",
+   "name": "Rome and its allies",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Roman Republic",
+    "wikidata": "Q17167"
+   },
+   "commanders": [
+    {
+     "name": "Scipio Africanus",
+     "wikidata": "Q2253",
+     "role": "commander in Iberia and Africa"
+    },
+    {
+     "name": "Quintus Fabius Maximus",
+     "wikidata": "Q274545",
+     "role": "dictator, 217"
+    },
+    {
+     "name": "Publius Cornelius Scipio",
+     "wikidata": "Q3293507",
+     "role": "consul, 218; killed 211"
+    },
+    {
+     "name": "Gaius Claudius Nero",
+     "wikidata": "Q441191",
+     "role": "consul, 207"
+    },
+    {
+     "name": "Marcus Claudius Marcellus",
+     "wikidata": "Q312306",
+     "role": "took Syracuse, 212"
+    }
+   ]
+  },
+  {
+   "id": "carthage",
+   "name": "Carthage and its allies",
+   "color": "#6d28d9",
+   "polity": {
+    "name": "Ancient Carthage",
+    "wikidata": "Q2429397"
+   },
+   "commanders": [
+    {
+     "name": "Hannibal",
+     "wikidata": "Q36456",
+     "role": "commander-in-chief"
+    },
+    {
+     "name": "Hasdrubal Barca",
+     "wikidata": "Q311702",
+     "role": "Iberia; killed 207"
+    },
+    {
+     "name": "Mago Barca",
+     "wikidata": "Q335604",
+     "role": "Iberia and Liguria; died 203"
+    },
+    {
+     "name": "Hasdrubal Gisco",
+     "wikidata": "Q452048",
+     "role": "Iberia and Africa"
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "hannibal",
+   "side": "carthage",
+   "kind": "army",
+   "label": "Hannibal's army"
+  },
+  {
+   "id": "hasdrubal",
+   "side": "carthage",
+   "kind": "army",
+   "label": "Hasdrubal Barca's army"
+  },
+  {
+   "id": "gisco",
+   "side": "carthage",
+   "kind": "army",
+   "label": "Hasdrubal Gisco and Mago"
+  },
+  {
+   "id": "mago",
+   "side": "carthage",
+   "kind": "army",
+   "label": "Mago's army"
+  },
+  {
+   "id": "syphax",
+   "side": "carthage",
+   "kind": "group",
+   "label": "Syphax's Numidians"
+  },
+  {
+   "id": "consul-218",
+   "side": "rome",
+   "kind": "army",
+   "label": "Publius Scipio's army"
+  },
+  {
+   "id": "roman-fleet",
+   "side": "rome",
+   "kind": "fleet",
+   "label": "Roman fleet"
+  },
+  {
+   "id": "sempronius",
+   "side": "rome",
+   "kind": "army",
+   "label": "Sempronius Longus' army"
+  },
+  {
+   "id": "flaminius",
+   "side": "rome",
+   "kind": "army",
+   "label": "Flaminius' army"
+  },
+  {
+   "id": "fabius",
+   "side": "rome",
+   "kind": "army",
+   "label": "Fabius Maximus' army"
+  },
+  {
+   "id": "consuls-216",
+   "side": "rome",
+   "kind": "army",
+   "label": "Varro and Paullus"
+  },
+  {
+   "id": "marcellus",
+   "side": "rome",
+   "kind": "army",
+   "label": "Marcellus before Syracuse"
+  },
+  {
+   "id": "capua-siege",
+   "side": "rome",
+   "kind": "army",
+   "label": "Roman siege army at Capua"
+  },
+  {
+   "id": "rome-spain",
+   "side": "rome",
+   "kind": "army",
+   "label": "The Scipios' army in Iberia"
+  },
+  {
+   "id": "scipio",
+   "side": "rome",
+   "kind": "army",
+   "label": "Scipio's army"
+  },
+  {
+   "id": "scipio-africa",
+   "side": "rome",
+   "kind": "army",
+   "label": "Scipio's army in Africa"
+  },
+  {
+   "id": "nero",
+   "side": "rome",
+   "kind": "army",
+   "label": "Claudius Nero's column"
+  },
+  {
+   "id": "livius",
+   "side": "rome",
+   "kind": "army",
+   "label": "Livius Salinator's army"
+  },
+  {
+   "id": "masinissa",
+   "side": "rome",
+   "kind": "group",
+   "label": "Masinissa's Numidians"
+  }
+ ],
+ "features": [
+  {
+   "id": "new-carthage",
+   "kind": "city",
+   "label": "New Carthage",
+   "at": [
+    -0.98333,
+    37.6
+   ],
+   "side": "carthage",
+   "active": false,
+   "entity": {
+    "name": "New Carthage",
+    "wikidata": "Q2727884"
+   }
+  },
+  {
+   "id": "saguntum",
+   "kind": "city",
+   "label": "Saguntum (sacked 219)",
+   "at": [
+    -0.27833,
+    39.68
+   ],
+   "side": "rome",
+   "active": false,
+   "entity": {
+    "name": "Sagunto",
+    "wikidata": "Q47483"
+   }
+  },
+  {
+   "id": "gades",
+   "kind": "city",
+   "label": "Gades",
+   "at": [
+    -6.2975,
+    36.535
+   ],
+   "side": "carthage",
+   "active": false,
+   "entity": {
+    "name": "Cádiz",
+    "wikidata": "Q15682"
+   }
+  },
+  {
+   "id": "tarraco",
+   "kind": "city",
+   "label": "Tarraco (Roman base)",
+   "at": [
+    1.25523,
+    41.11648
+   ],
+   "side": "rome",
+   "active": false,
+   "entity": {
+    "name": "Tarraco",
+    "wikidata": "Q1501940"
+   }
+  },
+  {
+   "id": "massalia",
+   "kind": "city",
+   "label": "Massalia (Roman ally)",
+   "at": [
+    5.36989,
+    43.29635
+   ],
+   "side": "rome",
+   "active": false,
+   "entity": {
+    "name": "Massalia",
+    "wikidata": "Q2566850"
+   }
+  },
+  {
+   "id": "rome",
+   "kind": "city",
+   "label": "Rome",
+   "at": [
+    12.48293,
+    41.89332
+   ],
+   "side": "rome",
+   "active": false,
+   "entity": {
+    "name": "Rome",
+    "wikidata": "Q220"
+   }
+  },
+  {
+   "id": "capua",
+   "kind": "city",
+   "label": "Capua",
+   "at": [
+    14.25,
+    41.08333
+   ],
+   "side": "rome",
+   "active": false
+  },
+  {
+   "id": "tarentum",
+   "kind": "city",
+   "label": "Tarentum",
+   "at": [
+    17.24306,
+    40.47111
+   ],
+   "side": "rome",
+   "active": false,
+   "entity": {
+    "name": "Taranto",
+    "wikidata": "Q13498"
+   }
+  },
+  {
+   "id": "locri",
+   "kind": "city",
+   "label": "Locri",
+   "at": [
+    16.23677,
+    38.20779
+   ],
+   "side": "carthage",
+   "active": false,
+   "entity": {
+    "name": "Locri",
+    "wikidata": "Q3836325"
+   }
+  },
+  {
+   "id": "syracuse",
+   "kind": "city",
+   "label": "Syracuse",
+   "at": [
+    15.28333,
+    37.08333
+   ],
+   "side": "rome",
+   "active": false,
+   "entity": {
+    "name": "Syracuse",
+    "wikidata": "Q13670"
+   }
+  },
+  {
+   "id": "agrigentum",
+   "kind": "city",
+   "label": "Agrigentum (Roman from 210)",
+   "at": [
+    13.57465,
+    37.3123
+   ],
+   "side": "rome",
+   "active": false,
+   "entity": {
+    "name": "Agrigento",
+    "wikidata": "Q13678"
+   }
+  },
+  {
+   "id": "carthage",
+   "kind": "city",
+   "label": "Carthage",
+   "at": [
+    10.32645,
+    36.84392
+   ],
+   "side": "carthage",
+   "active": false,
+   "entity": {
+    "name": "Carthage",
+    "wikidata": "Q6343"
+   }
+  },
+  {
+   "id": "utica",
+   "kind": "city",
+   "label": "Utica",
+   "at": [
+    10.06226,
+    37.05653
+   ],
+   "side": "carthage",
+   "active": false,
+   "entity": {
+    "name": "Utica",
+    "wikidata": "Q166523"
+   }
+  },
+  {
+   "id": "rhone-crossing",
+   "kind": "site",
+   "label": "Rhône crossing, 218",
+   "at": [
+    4.80972,
+    44.13833
+   ],
+   "entity": {
+    "name": "Battle of the Rhône Crossing",
+    "wikidata": "Q870783"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ticinus",
+   "kind": "site",
+   "label": "Ticinus, 218",
+   "at": [
+    8.86667,
+    45.25
+   ],
+   "entity": {
+    "name": "Battle of Ticinus",
+    "wikidata": "Q378957"
+   },
+   "active": false
+  },
+  {
+   "id": "trebia",
+   "kind": "site",
+   "label": "Trebia, 218",
+   "at": [
+    9.5675,
+    44.9875
+   ],
+   "entity": {
+    "name": "Battle of the Trebia",
+    "wikidata": "Q271873"
+   },
+   "active": false
+  },
+  {
+   "id": "trasimene",
+   "kind": "site",
+   "label": "Lake Trasimene, 217",
+   "at": [
+    12.085,
+    43.1975
+   ],
+   "entity": {
+    "name": "Battle of Lake Trasimene",
+    "wikidata": "Q207250"
+   },
+   "active": false
+  },
+  {
+   "id": "cannae",
+   "kind": "site",
+   "label": "Cannae, 216",
+   "at": [
+    16.143275,
+    41.307738
+   ],
+   "entity": {
+    "name": "Battle of Cannae",
+    "wikidata": "Q179591"
+   },
+   "active": false
+  },
+  {
+   "id": "dertosa",
+   "kind": "site",
+   "label": "Dertosa, 215",
+   "at": [
+    0.51667,
+    40.8
+   ],
+   "entity": {
+    "name": "Battle of Dertosa",
+    "wikidata": "Q1788933"
+   },
+   "active": false
+  },
+  {
+   "id": "upper-baetis",
+   "kind": "site",
+   "label": "Upper Baetis, 211",
+   "at": [
+    -3.62386,
+    38.03618
+   ],
+   "entity": {
+    "name": "Battle of the Upper Baetis",
+    "wikidata": "Q1458235"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "herdonia",
+   "kind": "site",
+   "label": "Herdonia, 210",
+   "at": [
+    15.63333,
+    41.31667
+   ],
+   "entity": {
+    "name": "Battle of Herdonia",
+    "wikidata": "Q233386"
+   },
+   "active": false
+  },
+  {
+   "id": "baecula",
+   "kind": "site",
+   "label": "Baecula, 208",
+   "at": [
+    -3.1,
+    38.01667
+   ],
+   "entity": {
+    "name": "Battle of Baecula",
+    "wikidata": "Q728550"
+   },
+   "active": false
+  },
+  {
+   "id": "metaurus",
+   "kind": "site",
+   "label": "Metaurus, 207",
+   "at": [
+    13.01451,
+    43.78237
+   ],
+   "entity": {
+    "name": "Battle of the Metaurus",
+    "wikidata": "Q848056"
+   },
+   "active": false
+  },
+  {
+   "id": "ilipa",
+   "kind": "site",
+   "label": "Ilipa, 206",
+   "at": [
+    -5.93633,
+    37.54883
+   ],
+   "entity": {
+    "name": "Battle of Ilipa",
+    "wikidata": "Q1055755"
+   },
+   "active": false
+  },
+  {
+   "id": "great-plains",
+   "kind": "site",
+   "label": "Great Plains, 203 (site approximate)",
+   "at": [
+    9.0,
+    36.6
+   ],
+   "entity": {
+    "name": "Battle of the Great Plains",
+    "wikidata": "Q1353773"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "zama",
+   "kind": "site",
+   "label": "Zama, 202",
+   "at": [
+    9.44917,
+    36.29889
+   ],
+   "entity": {
+    "name": "Battle of Zama",
+    "wikidata": "Q200056"
+   },
+   "active": false
+  },
+  {
+   "id": "barcid-iberia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Carthaginian Iberia",
+   "side": "carthage",
+   "area": [
+    [
+     -6.177,
+     36.1888
+    ],
+    [
+     -6.5068,
+     36.2172
+    ],
+    [
+     -6.6386,
+     36.3024
+    ],
+    [
+     -6.7411,
+     36.4877
+    ],
+    [
+     -6.4177,
+     37.6081
+    ],
+    [
+     -6.2993,
+     37.7728
+    ],
+    [
+     0.2071,
+     41.0291
+    ],
+    [
+     0.5546,
+     41.0709
+    ],
+    [
+     0.8444,
+     40.9208
+    ],
+    [
+     0.9244,
+     40.729
+    ],
+    [
+     0.8948,
+     40.5958
+    ],
+    [
+     -0.555,
+     37.4813
+    ],
+    [
+     -0.7186,
+     37.3081
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "roman-ebro",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Roman lodgement north of the Ebro",
+   "side": "rome",
+   "area": [
+    [
+     0.7546,
+     40.6369
+    ],
+    [
+     0.5456,
+     40.6134
+    ],
+    [
+     0.4123,
+     40.6507
+    ],
+    [
+     0.3087,
+     40.7245
+    ],
+    [
+     0.2432,
+     40.877
+    ],
+    [
+     0.6669,
+     41.7041
+    ],
+    [
+     0.7712,
+     41.8088
+    ],
+    [
+     1.8918,
+     42.4577
+    ],
+    [
+     3.1516,
+     42.4035
+    ],
+    [
+     3.4057,
+     42.3027
+    ],
+    [
+     3.4807,
+     42.0969
+    ],
+    [
+     3.3312,
+     41.9149
+    ],
+    [
+     1.4688,
+     40.9001
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "roman-iberia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Roman Iberia, from 206",
+   "side": "rome",
+   "area": [
+    [
+     [
+      -6.2228,
+      36.1348
+     ],
+     [
+      -6.512,
+      36.169
+     ],
+     [
+      -6.6701,
+      36.2633
+     ],
+     [
+      -6.7957,
+      36.4764
+     ],
+     [
+      -6.4727,
+      37.6194
+     ],
+     [
+      -6.3071,
+      37.8283
+     ],
+     [
+      -3.6791,
+      38.4385
+     ],
+     [
+      -2.9729,
+      38.4088
+     ],
+     [
+      -2.8091,
+      38.3302
+     ],
+     [
+      -1.2353,
+      38.0203
+     ],
+     [
+      -1.1883,
+      38.2463
+     ],
+     [
+      -0.9262,
+      38.8403
+     ],
+     [
+      -0.9153,
+      38.852
+     ],
+     [
+      -0.6119,
+      39.7403
+     ],
+     [
+      -0.6142,
+      39.7578
+     ],
+     [
+      -0.5981,
+      39.7806
+     ],
+     [
+      -0.5904,
+      39.8033
+     ],
+     [
+      -0.5717,
+      39.8182
+     ],
+     [
+      0.2532,
+      40.9908
+     ],
+     [
+      0.3282,
+      41.0429
+     ],
+     [
+      0.6669,
+      41.7041
+     ],
+     [
+      0.7712,
+      41.8088
+     ],
+     [
+      1.8918,
+      42.4577
+     ],
+     [
+      3.1516,
+      42.4035
+     ],
+     [
+      3.4057,
+      42.3027
+     ],
+     [
+      3.4807,
+      42.0969
+     ],
+     [
+      3.3312,
+      41.9149
+     ],
+     [
+      1.4688,
+      40.9001
+     ],
+     [
+      0.8481,
+      40.6714
+     ],
+     [
+      0.0371,
+      39.5617
+     ],
+     [
+      -0.266,
+      38.6801
+     ],
+     [
+      -0.2763,
+      38.6672
+     ],
+     [
+      -0.5913,
+      37.7206
+     ],
+     [
+      -0.5298,
+      37.5834
+     ],
+     [
+      -0.6748,
+      37.3365
+     ],
+     [
+      -0.9951,
+      37.2404
+     ],
+     [
+      -3.05,
+      37.5801
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "gallic-allies",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Gallic tribes allied to Hannibal",
+   "side": "carthage",
+   "area": [
+    [
+     11.0998,
+     44.4064
+    ],
+    [
+     10.9502,
+     44.3767
+    ],
+    [
+     10.7964,
+     44.3923
+    ],
+    [
+     9.3879,
+     44.7496
+    ],
+    [
+     8.5763,
+     45.0743
+    ],
+    [
+     8.4873,
+     45.2124
+    ],
+    [
+     8.518,
+     45.3625
+    ],
+    [
+     8.9252,
+     45.6605
+    ],
+    [
+     9.186,
+     45.734
+    ],
+    [
+     10.9155,
+     45.5073
+    ],
+    [
+     12.1499,
+     45.2041
+    ],
+    [
+     12.2806,
+     45.0195
+    ],
+    [
+     12.1883,
+     44.8236
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "south-italy",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Italian towns and peoples with Hannibal",
+   "side": "carthage",
+   "area": [
+    [
+     17.4062,
+     39.0207
+    ],
+    [
+     16.3745,
+     38.0108
+    ],
+    [
+     16.2097,
+     37.984
+    ],
+    [
+     16.1014,
+     38.0098
+    ],
+    [
+     15.9831,
+     38.1041
+    ],
+    [
+     13.965,
+     41.0174
+    ],
+    [
+     13.9662,
+     41.1529
+    ],
+    [
+     14.0708,
+     41.2632
+    ],
+    [
+     15.5414,
+     41.7717
+    ],
+    [
+     15.7099,
+     41.7654
+    ],
+    [
+     15.808,
+     41.7231
+    ],
+    [
+     17.4407,
+     40.6385
+    ],
+    [
+     17.5367,
+     40.4969
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hannibal-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Hannibal's march, 218–216",
+   "side": "carthage",
+   "line": [
+    [
+     -0.9833,
+     37.6
+    ],
+    [
+     -0.8671,
+     37.9001
+    ],
+    [
+     -0.75,
+     38.2
+    ],
+    [
+     -0.6838,
+     38.45
+    ],
+    [
+     -0.6171,
+     38.7
+    ],
+    [
+     -0.55,
+     38.95
+    ],
+    [
+     -0.4601,
+     39.1934
+    ],
+    [
+     -0.3695,
+     39.4367
+    ],
+    [
+     -0.2783,
+     39.68
+    ],
+    [
+     -0.1148,
+     39.9651
+    ],
+    [
+     0.05,
+     40.25
+    ],
+    [
+     0.2846,
+     40.5315
+    ],
+    [
+     0.5211,
+     40.8125
+    ],
+    [
+     0.8873,
+     40.9651
+    ],
+    [
+     1.2552,
+     41.1165
+    ],
+    [
+     1.5617,
+     41.206
+    ],
+    [
+     1.869,
+     41.2947
+    ],
+    [
+     2.1771,
+     41.3826
+    ],
+    [
+     2.3889,
+     41.5832
+    ],
+    [
+     2.6021,
+     41.7835
+    ],
+    [
+     2.8167,
+     41.9833
+    ],
+    [
+     3.1206,
+     42.1347
+    ],
+    [
+     2.9906,
+     42.2974
+    ],
+    [
+     2.86,
+     42.46
+    ],
+    [
+     2.97,
+     42.6017
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "fleet-218",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Roman fleet, 218",
+   "side": "rome",
+   "line": [
+    [
+     10.4,
+     43.7167
+    ],
+    [
+     9.7,
+     43.9
+    ],
+    [
+     8.6,
+     43.85
+    ],
+    [
+     7.5,
+     43.6
+    ],
+    [
+     6.9977,
+     43.3261
+    ],
+    [
+     6.5,
+     43.05
+    ],
+    [
+     5.6,
+     43.1
+    ],
+    [
+     5.3699,
+     43.2963
+    ],
+    [
+     4.83,
+     43.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "scipio-spain",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Scipio in Iberia, 209–206",
+   "side": "rome",
+   "line": [
+    [
+     1.2552,
+     41.1165
+    ],
+    [
+     0.8873,
+     40.9651
+    ],
+    [
+     0.5211,
+     40.8125
+    ],
+    [
+     0.3187,
+     40.5299
+    ],
+    [
+     0.118,
+     40.2469
+    ],
+    [
+     -0.081,
+     39.9636
+    ],
+    [
+     -0.2783,
+     39.68
+    ],
+    [
+     -0.3494,
+     39.49
+    ],
+    [
+     -0.42,
+     39.3
+    ],
+    [
+     -0.5104,
+     39.025
+    ],
+    [
+     -0.6,
+     38.75
+    ],
+    [
+     -0.7255,
+     38.4751
+    ],
+    [
+     -0.85,
+     38.2
+    ],
+    [
+     -0.9169,
+     37.9
+    ],
+    [
+     -0.9833,
+     37.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hasdrubal-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Hasdrubal's march, 208–207",
+   "side": "carthage",
+   "line": [
+    [
+     -3.1,
+     38.0167
+    ],
+    [
+     -3.1247,
+     38.3125
+    ],
+    [
+     -3.1496,
+     38.6083
+    ],
+    [
+     -3.1747,
+     38.9042
+    ],
+    [
+     -3.2,
+     39.2
+    ],
+    [
+     -3.0819,
+     39.4802
+    ],
+    [
+     -2.9629,
+     39.7604
+    ],
+    [
+     -2.843,
+     40.0404
+    ],
+    [
+     -2.722,
+     40.3202
+    ],
+    [
+     -2.6,
+     40.6
+    ],
+    [
+     -2.452,
+     40.9003
+    ],
+    [
+     -2.3028,
+     41.2004
+    ],
+    [
+     -2.1521,
+     41.5003
+    ],
+    [
+     -2.0,
+     41.8
+    ],
+    [
+     -1.8681,
+     42.1335
+    ],
+    [
+     -1.7348,
+     42.4668
+    ],
+    [
+     -1.6,
+     42.8
+    ],
+    [
+     -1.32,
+     43.01
+    ],
+    [
+     -1.0484,
+     43.2073
+    ],
+    [
+     -0.7751,
+     43.404
+    ],
+    [
+     -0.5,
+     43.6
+    ],
+    [
+     -0.0274,
+     43.7029
+    ],
+    [
+     0.4468,
+     43.8039
+    ],
+    [
+     0.9226,
+     43.903
+    ],
+    [
+     1.4,
+     44.0
+    ],
+    [
+     1.798,
+     44.1021
+    ],
+    [
+     2.1973,
+     44.2028
+    ],
+    [
+     2.598,
+     44.3021
+    ],
+    [
+     3.0,
+     44.4
+    ],
+    [
+     3.4352,
+     44.5025
+    ],
+    [
+     3.872,
+     44.6033
+    ],
+    [
+     4.3102,
+     44.7025
+    ],
+    [
+     4.75,
+     44.8
+    ],
+    [
+     5.0656,
+     44.9009
+    ],
+    [
+     5.3822,
+     45.0009
+    ],
+    [
+     5.7,
+     45.1
+    ],
+    [
+     6.1492,
+     45.2009
+    ],
+    [
+     6.6,
+     45.3
+    ],
+    [
+     6.9506,
+     45.2005
+    ],
+    [
+     7.3,
+     45.1
+    ],
+    [
+     7.6761,
+     45.0792
+    ],
+    [
+     8.0171,
+     45.1038
+    ],
+    [
+     8.3584,
+     45.1274
+    ],
+    [
+     8.7,
+     45.15
+    ],
+    [
+     9.1978,
+     45.1028
+    ],
+    [
+     9.6947,
+     45.0535
+    ],
+    [
+     10.0981,
+     44.9371
+    ],
+    [
+     10.4999,
+     44.8192
+    ],
+    [
+     10.9,
+     44.7
+    ],
+    [
+     11.2012,
+     44.5841
+    ],
+    [
+     11.5012,
+     44.4675
+    ],
+    [
+     11.8,
+     44.35
+    ],
+    [
+     12.1851,
+     44.2054
+    ],
+    [
+     12.5683,
+     44.0594
+    ],
+    [
+     12.7919,
+     43.9211
+    ],
+    [
+     13.0145,
+     43.7824
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "nero-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Nero's forced march, 207",
+   "side": "rome",
+   "line": [
+    [
+     15.9061,
+     40.2839
+    ],
+    [
+     15.8533,
+     40.592
+    ],
+    [
+     15.8,
+     40.9
+    ],
+    [
+     15.6755,
+     41.1751
+    ],
+    [
+     15.55,
+     41.45
+    ],
+    [
+     15.2512,
+     41.7004
+    ],
+    [
+     14.95,
+     41.95
+    ],
+    [
+     14.626,
+     42.1505
+    ],
+    [
+     14.3,
+     42.35
+    ],
+    [
+     14.0511,
+     42.6253
+    ],
+    [
+     13.8,
+     42.9
+    ],
+    [
+     13.6506,
+     43.1501
+    ],
+    [
+     13.5,
+     43.4
+    ],
+    [
+     13.3595,
+     43.5566
+    ],
+    [
+     13.2183,
+     43.7131
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "mago-205",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Mago to Genua, 205",
+   "side": "carthage",
+   "line": [
+    [
+     -0.9833,
+     37.6
+    ],
+    [
+     -0.3,
+     37.75
+    ],
+    [
+     0.3471,
+     38.0768
+    ],
+    [
+     1.0,
+     38.4
+    ],
+    [
+     1.4983,
+     38.6511
+    ],
+    [
+     2.0,
+     38.9
+    ],
+    [
+     2.0,
+     39.3
+    ],
+    [
+     2.7429,
+     39.9524
+    ],
+    [
+     3.5,
+     40.6
+    ],
+    [
+     4.1544,
+     41.2038
+    ],
+    [
+     4.8209,
+     41.8039
+    ],
+    [
+     5.5,
+     42.4
+    ],
+    [
+     6.1917,
+     42.7709
+    ],
+    [
+     6.8916,
+     43.1376
+    ],
+    [
+     7.6,
+     43.5
+    ],
+    [
+     8.2618,
+     43.9556
+    ],
+    [
+     8.9339,
+     44.4073
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "scipio-africa",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Scipio to Africa, 204",
+   "side": "rome",
+   "line": [
+    [
+     12.4342,
+     37.7981
+    ],
+    [
+     11.6,
+     37.55
+    ],
+    [
+     10.9378,
+     37.3668
+    ],
+    [
+     10.2788,
+     37.1799
+    ],
+    [
+     10.15,
+     37.1
+    ],
+    [
+     10.0623,
+     37.0565
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hannibal-recall",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Hannibal recalled, 203–202",
+   "side": "carthage",
+   "line": [
+    [
+     17.1272,
+     39.0806
+    ],
+    [
+     16.9,
+     38.6
+    ],
+    [
+     16.3,
+     37.85
+    ],
+    [
+     15.8463,
+     37.2259
+    ],
+    [
+     15.4,
+     36.6
+    ],
+    [
+     14.4482,
+     36.4538
+    ],
+    [
+     13.5,
+     36.3
+    ],
+    [
+     12.8992,
+     36.2015
+    ],
+    [
+     12.3,
+     36.1
+    ],
+    [
+     11.3,
+     35.75
+    ],
+    [
+     10.8972,
+     35.6667
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "war-declared",
+   "title": "Saguntum and the Ebro",
+   "time": "Spring 218 BC",
+   "narrative": "Stripped of Sicily, Sardinia and Corsica after the first war, Carthage rebuilt its strength in Iberia. Hamilcar Barca, then his son-in-law Hasdrubal and from 221 BC his son Hannibal governed an almost royal domain in the south and east, rich in silver and soldiers, from the new harbour city of New Carthage. A treaty of 226 BC had made the Ebro the northern limit of Carthaginian power, but Rome later took up the cause of Saguntum, well to the south of the river. Hannibal besieged the town in 219 and took it after eight months. A Roman embassy led by Quintus Fabius Maximus put its demands to the Carthaginian senate and was refused, and in the spring of 218 Rome declared war.",
+   "positions": {
+    "hannibal": {
+     "at": [
+      -0.98333,
+      37.761878
+     ]
+    },
+    "sempronius": {
+     "at": [
+      12.718702,
+      37.753094
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      0.422783,
+      39.769932
+     ],
+     "text": "Saguntum taken after an eight-month siege, 219",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": -218,
+    "month": 3,
+    "end": {
+     "year": -218,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     5.0,
+     39.5
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "role": "declared war, spring 218",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "role": "Barcid domain in Iberia",
+     "show": true
+    },
+    {
+     "name": "Hannibal",
+     "wikidata": "Q36456",
+     "role": "commander in Iberia from 221"
+    },
+    {
+     "name": "Siege of Saguntum",
+     "wikidata": "Q815210",
+     "role": "219 BC, eight months"
+    },
+    {
+     "name": "Ebro Treaty",
+     "wikidata": "Q188322",
+     "role": "226 BC: the Ebro as boundary"
+    },
+    {
+     "name": "Quintus Fabius Maximus",
+     "wikidata": "Q274545",
+     "role": "led the embassy to Carthage"
+    },
+    {
+     "name": "New Carthage",
+     "wikidata": "Q2727884",
+     "role": "Barcid capital in Iberia"
+    }
+   ],
+   "features": {
+    "barcid-iberia": {
+     "active": true
+    },
+    "new-carthage": {
+     "active": true
+    },
+    "gades": {
+     "active": true
+    },
+    "massalia": {
+     "active": true
+    },
+    "rome": {
+     "active": true
+    },
+    "carthage": {
+     "active": true
+    },
+    "saguntum": {
+     "active": true,
+     "state": "destroyed"
+    }
+   },
+   "entry": 33
+  },
+  {
+   "id": "ebro-pyrenees",
+   "title": "Across the Ebro to the Pyrenees",
+   "time": "May–August 218 BC",
+   "narrative": "Hannibal wintered at New Carthage and marched north in May or June with troops from Africa and Iberia, leaving his brother Hasdrubal to hold the peninsula. At the Ebro he divided his army into three columns, which crossed at different points and forced their way through the tribes between the river and the Pyrenees, storming their towns; his own column, with the cavalry, the baggage and the war chest, followed the coast by Tarraco and Emporiae. The two months of fighting cost about 13,000 men. He left an officer named Hanno with 10,000 foot and 1,000 horse to hold the new ground, sent as many men home again, and went on with some 50,000 infantry and 9,000 cavalry.",
+   "positions": {
+    "hannibal": {
+     "at": [
+      2.872258,
+      42.646686
+     ]
+    },
+    "hasdrubal": {
+     "at": [
+      -1.153594,
+      37.689932
+     ]
+    },
+    "sempronius": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "hannibal",
+     "type": "march",
+     "path": [
+      [
+       -0.98333,
+       37.761878
+      ],
+      [
+       -0.75,
+       38.2
+      ],
+      [
+       -0.55,
+       38.95
+      ],
+      [
+       -0.27833,
+       39.68
+      ],
+      [
+       0.05,
+       40.25
+      ],
+      [
+       0.52111,
+       40.8125
+      ],
+      [
+       1.25523,
+       41.11648
+      ],
+      [
+       2.17707,
+       41.38258
+      ],
+      [
+       2.81667,
+       41.98333
+      ],
+      [
+       3.12056,
+       42.13472
+      ],
+      [
+       2.86,
+       42.46
+      ],
+      [
+       2.872258,
+       42.646686
+      ]
+     ],
+     "label": "three columns over the Ebro"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      1.493975,
+      41.611106
+     ],
+     "text": "Hanno left with 11,000 men north of the Ebro",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": -218,
+    "month": 5,
+    "end": {
+     "year": -218,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     1.0,
+     40.2
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Hannibal's crossing of the Alps",
+     "wikidata": "Q1337302",
+     "role": "the march, 218 BC"
+    },
+    {
+     "name": "Hasdrubal Barca",
+     "wikidata": "Q311702",
+     "role": "left to hold Iberia"
+    },
+    {
+     "name": "Tarraco",
+     "wikidata": "Q1501940",
+     "role": "on the coastal column's road"
+    },
+    {
+     "name": "Empúries",
+     "wikidata": "Q1229367",
+     "role": "Emporiae"
+    }
+   ],
+   "features": {
+    "hannibal-march": {
+     "active": true,
+     "line": [
+      [
+       -0.9833,
+       37.6
+      ],
+      [
+       -0.8671,
+       37.9001
+      ],
+      [
+       -0.75,
+       38.2
+      ],
+      [
+       -0.6838,
+       38.45
+      ],
+      [
+       -0.6171,
+       38.7
+      ],
+      [
+       -0.55,
+       38.95
+      ],
+      [
+       -0.4601,
+       39.1934
+      ],
+      [
+       -0.3695,
+       39.4367
+      ],
+      [
+       -0.2783,
+       39.68
+      ],
+      [
+       -0.1148,
+       39.9651
+      ],
+      [
+       0.05,
+       40.25
+      ],
+      [
+       0.2846,
+       40.5315
+      ],
+      [
+       0.5211,
+       40.8125
+      ],
+      [
+       0.8873,
+       40.9651
+      ],
+      [
+       1.2552,
+       41.1165
+      ],
+      [
+       1.5617,
+       41.206
+      ],
+      [
+       1.869,
+       41.2947
+      ],
+      [
+       2.1771,
+       41.3826
+      ],
+      [
+       2.3889,
+       41.5832
+      ],
+      [
+       2.6021,
+       41.7835
+      ],
+      [
+       2.8167,
+       41.9833
+      ],
+      [
+       3.1206,
+       42.1347
+      ],
+      [
+       2.9906,
+       42.2974
+      ],
+      [
+       2.86,
+       42.46
+      ],
+      [
+       2.97,
+       42.6017
+      ]
+     ]
+    }
+   },
+   "entry": 36
+  },
+  {
+   "id": "rhone",
+   "title": "The Rhône crossing",
+   "time": "September 218 BC",
+   "narrative": "Beyond the Pyrenees Hannibal kept inland, clear of Rome's allies on the coast, and reached the Rhône about four days' march from the sea. Gauls of the Volcae gathered on the far bank to stop him. He sent Hanno, son of Bomilcar, upstream to cross out of sight and come down behind them, and when the main army began to cross, Hanno fell on the Gauls' rear and routed them. Meanwhile the consul Publius Cornelius Scipio, bound for Iberia, had shipped his army from Pisae and landed at the mouth of the Rhône near Massalia, believing Hannibal still far away. His scouting horsemen met and beat 500 Numidian riders, but when the consul marched up the river the Carthaginian camp was empty.",
+   "positions": {
+    "hannibal": {
+     "at": [
+      4.90997,
+      44.174303
+     ]
+    },
+    "roman-fleet": {
+     "at": [
+      4.87951,
+      43.292082
+     ]
+    },
+    "consul-218": {
+     "at": [
+      4.904265,
+      43.471946
+     ]
+    },
+    "hasdrubal": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "hannibal",
+     "type": "march",
+     "path": [
+      [
+       2.872258,
+       42.646686
+      ],
+      [
+       3.00419,
+       43.18378
+      ],
+      [
+       3.6,
+       43.5
+      ],
+      [
+       4.36,
+       43.84
+      ],
+      [
+       4.90997,
+       44.174303
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "roman-fleet",
+     "type": "sail",
+     "path": [
+      [
+       10.250687,
+       43.662711
+      ],
+      [
+       9.7,
+       43.9
+      ],
+      [
+       8.6,
+       43.85
+      ],
+      [
+       7.5,
+       43.6
+      ],
+      [
+       6.5,
+       43.05
+      ],
+      [
+       5.6,
+       43.1
+      ],
+      [
+       5.36989,
+       43.29635
+      ],
+      [
+       4.87951,
+       43.292082
+      ]
+     ],
+     "label": "from Pisae"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.371125,
+      43.868534
+     ],
+     "text": "Numidian scouts beaten by Roman horse",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": -218,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     4.2,
+     43.6
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Battle of the Rhône Crossing",
+     "wikidata": "Q870783",
+     "role": "Volcae routed"
+    },
+    {
+     "name": "Hanno, son of Bomilcar",
+     "wikidata": "Q2525841",
+     "role": "crossed upstream"
+    },
+    {
+     "name": "Publius Cornelius Scipio",
+     "wikidata": "Q3293507",
+     "role": "consul, 218"
+    },
+    {
+     "name": "Massalia",
+     "wikidata": "Q2566850",
+     "role": "Greek city allied to Rome"
+    }
+   ],
+   "features": {
+    "hannibal-march": {
+     "line": [
+      [
+       -0.9833,
+       37.6
+      ],
+      [
+       -0.8671,
+       37.9001
+      ],
+      [
+       -0.75,
+       38.2
+      ],
+      [
+       -0.6838,
+       38.45
+      ],
+      [
+       -0.6171,
+       38.7
+      ],
+      [
+       -0.55,
+       38.95
+      ],
+      [
+       -0.4601,
+       39.1934
+      ],
+      [
+       -0.3695,
+       39.4367
+      ],
+      [
+       -0.2783,
+       39.68
+      ],
+      [
+       -0.1148,
+       39.9651
+      ],
+      [
+       0.05,
+       40.25
+      ],
+      [
+       0.2846,
+       40.5315
+      ],
+      [
+       0.5211,
+       40.8125
+      ],
+      [
+       0.8873,
+       40.9651
+      ],
+      [
+       1.2552,
+       41.1165
+      ],
+      [
+       1.5617,
+       41.206
+      ],
+      [
+       1.869,
+       41.2947
+      ],
+      [
+       2.1771,
+       41.3826
+      ],
+      [
+       2.3889,
+       41.5832
+      ],
+      [
+       2.6021,
+       41.7835
+      ],
+      [
+       2.8167,
+       41.9833
+      ],
+      [
+       3.1206,
+       42.1347
+      ],
+      [
+       2.9906,
+       42.2974
+      ],
+      [
+       2.86,
+       42.46
+      ],
+      [
+       2.97,
+       42.6017
+      ],
+      [
+       2.987,
+       42.8928
+      ],
+      [
+       3.0042,
+       43.1838
+      ],
+      [
+       3.3013,
+       43.3423
+      ],
+      [
+       3.6,
+       43.5
+      ],
+      [
+       3.9789,
+       43.6706
+      ],
+      [
+       4.36,
+       43.84
+      ],
+      [
+       4.5843,
+       43.9894
+      ],
+      [
+       4.8097,
+       44.1383
+      ]
+     ]
+    },
+    "rhone-crossing": {
+     "active": true,
+     "state": "contested"
+    },
+    "fleet-218": {
+     "active": true,
+     "line": [
+      [
+       10.4,
+       43.7167
+      ],
+      [
+       9.7,
+       43.9
+      ],
+      [
+       8.6,
+       43.85
+      ],
+      [
+       7.5,
+       43.6
+      ],
+      [
+       6.9977,
+       43.3261
+      ],
+      [
+       6.5,
+       43.05
+      ],
+      [
+       5.6,
+       43.1
+      ],
+      [
+       5.3699,
+       43.2963
+      ],
+      [
+       4.83,
+       43.4
+      ]
+     ]
+    }
+   },
+   "entry": 35
+  },
+  {
+   "id": "alps",
+   "title": "Over the Alps",
+   "time": "Autumn 218 BC",
+   "narrative": "Hannibal would not fight the consul. He turned north up the Rhône to a district the sources call the Island, where he settled a quarrel between two rival chiefs in favour of the elder, Brancus, and was given supplies for the mountains. He reached the foot of the Alps by late autumn, and the crossing took fifteen days of cold, hunger and ambush by the mountain peoples. On the descent a landslide had carried away the track, and the troops rebuilt it before the horses, the mules and at last the starving elephants could pass. He came down into Italy in November with about 20,000 infantry and 6,000 cavalry. Scipio sent most of his army on to Iberia under his brother Gnaeus and sailed back to meet the invader in Italy.",
+   "positions": {
+    "hannibal": {
+     "at": [
+      7.548751,
+      44.971252
+     ]
+    },
+    "roman-fleet": {
+     "at": [
+      3.266087,
+      42.098747
+     ]
+    },
+    "rome-spain": {
+     "at": [
+      2.975033,
+      42.080761
+     ]
+    },
+    "consul-218": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "hannibal",
+     "type": "march",
+     "path": [
+      [
+       4.90997,
+       44.174303
+      ],
+      [
+       4.75,
+       44.55
+      ],
+      [
+       4.87,
+       44.98
+      ],
+      [
+       5.37,
+       44.75
+      ],
+      [
+       5.75,
+       44.5
+      ],
+      [
+       6.08,
+       44.56
+      ],
+      [
+       6.49582,
+       44.56418
+      ],
+      [
+       6.64939,
+       44.65978
+      ],
+      [
+       6.92791,
+       44.79406
+      ],
+      [
+       7.06635,
+       44.71089
+      ],
+      [
+       7.1197,
+       44.70306
+      ],
+      [
+       7.49,
+       44.64
+      ],
+      [
+       7.548751,
+       44.971252
+      ]
+     ],
+     "label": "pass uncertain",
+     "conjectural": true
+    },
+    {
+     "unit": "roman-fleet",
+     "type": "sail",
+     "path": [
+      [
+       4.87951,
+       43.292082
+      ],
+      [
+       4.4,
+       43.2
+      ],
+      [
+       3.6,
+       42.9
+      ],
+      [
+       3.4,
+       42.35
+      ],
+      [
+       3.266087,
+       42.098747
+      ]
+     ],
+     "label": "Gnaeus Scipio to Iberia"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      6.876531,
+      44.48606
+     ],
+     "text": "Landslide on the descent: the path rebuilt",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": -218,
+    "month": 10,
+    "end": {
+     "year": -218,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     5.3,
+     43.9
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Hannibal's crossing of the Alps",
+     "wikidata": "Q1337302",
+     "role": "fifteen days over the mountains"
+    },
+    {
+     "name": "Gnaeus Cornelius Scipio Calvus",
+     "wikidata": "Q316475",
+     "role": "led the army on to Iberia"
+    }
+   ],
+   "features": {
+    "rhone-crossing": {
+     "state": null
+    },
+    "hannibal-march": {
+     "line": [
+      [
+       -0.9833,
+       37.6
+      ],
+      [
+       -0.8671,
+       37.9001
+      ],
+      [
+       -0.75,
+       38.2
+      ],
+      [
+       -0.6838,
+       38.45
+      ],
+      [
+       -0.6171,
+       38.7
+      ],
+      [
+       -0.55,
+       38.95
+      ],
+      [
+       -0.4601,
+       39.1934
+      ],
+      [
+       -0.3695,
+       39.4367
+      ],
+      [
+       -0.2783,
+       39.68
+      ],
+      [
+       -0.1148,
+       39.9651
+      ],
+      [
+       0.05,
+       40.25
+      ],
+      [
+       0.2846,
+       40.5315
+      ],
+      [
+       0.5211,
+       40.8125
+      ],
+      [
+       0.8873,
+       40.9651
+      ],
+      [
+       1.2552,
+       41.1165
+      ],
+      [
+       1.5617,
+       41.206
+      ],
+      [
+       1.869,
+       41.2947
+      ],
+      [
+       2.1771,
+       41.3826
+      ],
+      [
+       2.3889,
+       41.5832
+      ],
+      [
+       2.6021,
+       41.7835
+      ],
+      [
+       2.8167,
+       41.9833
+      ],
+      [
+       3.1206,
+       42.1347
+      ],
+      [
+       2.9906,
+       42.2974
+      ],
+      [
+       2.86,
+       42.46
+      ],
+      [
+       2.97,
+       42.6017
+      ],
+      [
+       2.987,
+       42.8928
+      ],
+      [
+       3.0042,
+       43.1838
+      ],
+      [
+       3.3013,
+       43.3423
+      ],
+      [
+       3.6,
+       43.5
+      ],
+      [
+       3.9789,
+       43.6706
+      ],
+      [
+       4.36,
+       43.84
+      ],
+      [
+       4.5843,
+       43.9894
+      ],
+      [
+       4.8097,
+       44.1383
+      ],
+      [
+       4.78,
+       44.3442
+      ],
+      [
+       4.75,
+       44.55
+      ],
+      [
+       4.8098,
+       44.765
+      ],
+      [
+       4.87,
+       44.98
+      ],
+      [
+       5.1205,
+       44.8653
+      ],
+      [
+       5.37,
+       44.75
+      ],
+      [
+       5.5604,
+       44.6252
+      ],
+      [
+       5.75,
+       44.5
+      ],
+      [
+       6.08,
+       44.56
+      ],
+      [
+       6.4958,
+       44.5642
+      ],
+      [
+       6.6494,
+       44.6598
+      ],
+      [
+       6.9279,
+       44.7941
+      ],
+      [
+       7.0663,
+       44.7109
+      ],
+      [
+       7.1197,
+       44.7031
+      ],
+      [
+       7.49,
+       44.64
+      ],
+      [
+       7.5827,
+       44.8596
+      ],
+      [
+       7.6761,
+       45.0792
+      ]
+     ]
+    },
+    "fleet-218": {
+     "line": [
+      [
+       10.4,
+       43.7167
+      ],
+      [
+       9.7,
+       43.9
+      ],
+      [
+       8.6,
+       43.85
+      ],
+      [
+       7.5,
+       43.6
+      ],
+      [
+       6.9977,
+       43.3261
+      ],
+      [
+       6.5,
+       43.05
+      ],
+      [
+       5.6,
+       43.1
+      ],
+      [
+       5.3699,
+       43.2963
+      ],
+      [
+       4.83,
+       43.4
+      ],
+      [
+       4.4,
+       43.2
+      ],
+      [
+       3.6,
+       42.9
+      ],
+      [
+       3.4,
+       42.35
+      ],
+      [
+       3.1206,
+       42.1347
+      ]
+     ]
+    }
+   },
+   "entry": 37
+  },
+  {
+   "id": "trebia",
+   "title": "The Ticinus and the Trebia",
+   "time": "November–December 218 BC",
+   "narrative": "Hannibal's first act in Italy was to take the chief town of the hostile Taurini and its stores of food. Late in November his cavalry routed Scipio's horsemen and light troops by the Ticinus, and most of the Gallic tribes of the Po valley declared for Carthage. The Senate called the second consul, Tiberius Sempronius Longus, north from Sicily, giving up the planned landing in Africa. In December Hannibal drew the combined Roman army into battle at the Trebia on ground of his own choosing and closed round it; only about 10,000 of 40,000 men cut their way out. He wintered among the Gauls, whose recruits lifted his army to more than 40,000. In north-east Iberia Gnaeus Scipio won over the local tribes and threw back a Carthaginian attack at Cissa.",
+   "positions": {
+    "hannibal": {
+     "at": [
+      9.491207,
+      44.897568
+     ]
+    },
+    "consul-218": {
+     "at": [
+      9.669224,
+      45.059446
+     ],
+     "state": "routed"
+    },
+    "sempronius": {
+     "at": [
+      9.745518,
+      45.005486
+     ]
+    },
+    "rome-spain": {
+     "at": [
+      1.159732,
+      41.242385
+     ]
+    },
+    "roman-fleet": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "hannibal",
+     "type": "march",
+     "path": [
+      [
+       7.548751,
+       44.971252
+      ],
+      [
+       8.3,
+       45.2
+      ],
+      [
+       8.86667,
+       45.25
+      ],
+      [
+       9.3,
+       45.1
+      ],
+      [
+       9.491207,
+       44.897568
+      ]
+     ]
+    },
+    {
+     "unit": "consul-218",
+     "type": "retreat",
+     "path": [
+      [
+       8.994412,
+       45.178054
+      ],
+      [
+       9.3,
+       45.12
+      ],
+      [
+       9.669224,
+       45.059446
+      ]
+     ]
+    },
+    {
+     "unit": "sempronius",
+     "type": "march",
+     "path": [
+      [
+       12.718702,
+       37.753094
+      ],
+      [
+       13.6,
+       40.0
+      ],
+      [
+       12.6,
+       43.2
+      ],
+      [
+       11.2,
+       44.6
+      ],
+      [
+       9.745518,
+       45.005486
+      ]
+     ],
+     "label": "recalled from Sicily",
+     "conjectural": true
+    },
+    {
+     "unit": "rome-spain",
+     "type": "march",
+     "path": [
+      [
+       2.975033,
+       42.080761
+      ],
+      [
+       2.4,
+       41.6
+      ],
+      [
+       1.159732,
+       41.242385
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      0.897113,
+      41.476208
+     ],
+     "text": "Cissa: Carthaginian attack repelled",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": -218,
+    "month": 11,
+    "end": {
+     "year": -218,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     6.2,
+     43.4
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Battle of Ticinus",
+     "wikidata": "Q378957",
+     "role": "cavalry victory, November 218"
+    },
+    {
+     "name": "Battle of the Trebia",
+     "wikidata": "Q271873",
+     "role": "Carthaginian victory, December 218"
+    },
+    {
+     "name": "Tiberius Sempronius Longus",
+     "wikidata": "Q382276",
+     "role": "consul; beaten at the Trebia"
+    },
+    {
+     "name": "Publius Cornelius Scipio",
+     "wikidata": "Q3293507",
+     "role": "beaten at the Ticinus"
+    },
+    {
+     "name": "Battle of Cissa",
+     "wikidata": "Q1500211",
+     "role": "first Roman victory in Iberia"
+    }
+   ],
+   "features": {
+    "hannibal-march": {
+     "line": [
+      [
+       -0.9833,
+       37.6
+      ],
+      [
+       -0.8671,
+       37.9001
+      ],
+      [
+       -0.75,
+       38.2
+      ],
+      [
+       -0.6838,
+       38.45
+      ],
+      [
+       -0.6171,
+       38.7
+      ],
+      [
+       -0.55,
+       38.95
+      ],
+      [
+       -0.4601,
+       39.1934
+      ],
+      [
+       -0.3695,
+       39.4367
+      ],
+      [
+       -0.2783,
+       39.68
+      ],
+      [
+       -0.1148,
+       39.9651
+      ],
+      [
+       0.05,
+       40.25
+      ],
+      [
+       0.2846,
+       40.5315
+      ],
+      [
+       0.5211,
+       40.8125
+      ],
+      [
+       0.8873,
+       40.9651
+      ],
+      [
+       1.2552,
+       41.1165
+      ],
+      [
+       1.5617,
+       41.206
+      ],
+      [
+       1.869,
+       41.2947
+      ],
+      [
+       2.1771,
+       41.3826
+      ],
+      [
+       2.3889,
+       41.5832
+      ],
+      [
+       2.6021,
+       41.7835
+      ],
+      [
+       2.8167,
+       41.9833
+      ],
+      [
+       3.1206,
+       42.1347
+      ],
+      [
+       2.9906,
+       42.2974
+      ],
+      [
+       2.86,
+       42.46
+      ],
+      [
+       2.97,
+       42.6017
+      ],
+      [
+       2.987,
+       42.8928
+      ],
+      [
+       3.0042,
+       43.1838
+      ],
+      [
+       3.3013,
+       43.3423
+      ],
+      [
+       3.6,
+       43.5
+      ],
+      [
+       3.9789,
+       43.6706
+      ],
+      [
+       4.36,
+       43.84
+      ],
+      [
+       4.5843,
+       43.9894
+      ],
+      [
+       4.8097,
+       44.1383
+      ],
+      [
+       4.78,
+       44.3442
+      ],
+      [
+       4.75,
+       44.55
+      ],
+      [
+       4.8098,
+       44.765
+      ],
+      [
+       4.87,
+       44.98
+      ],
+      [
+       5.1205,
+       44.8653
+      ],
+      [
+       5.37,
+       44.75
+      ],
+      [
+       5.5604,
+       44.6252
+      ],
+      [
+       5.75,
+       44.5
+      ],
+      [
+       6.08,
+       44.56
+      ],
+      [
+       6.4958,
+       44.5642
+      ],
+      [
+       6.6494,
+       44.6598
+      ],
+      [
+       6.9279,
+       44.7941
+      ],
+      [
+       7.0663,
+       44.7109
+      ],
+      [
+       7.1197,
+       44.7031
+      ],
+      [
+       7.49,
+       44.64
+      ],
+      [
+       7.5827,
+       44.8596
+      ],
+      [
+       7.6761,
+       45.0792
+      ],
+      [
+       7.9877,
+       45.14
+      ],
+      [
+       8.3,
+       45.2
+      ],
+      [
+       8.5832,
+       45.2254
+      ],
+      [
+       8.8667,
+       45.25
+      ],
+      [
+       9.3,
+       45.1
+      ],
+      [
+       9.5675,
+       44.9875
+      ]
+     ]
+    },
+    "fleet-218": {
+     "active": false
+    },
+    "gallic-allies": {
+     "active": true
+    },
+    "roman-ebro": {
+     "active": true
+    },
+    "tarraco": {
+     "active": true
+    },
+    "ticinus": {
+     "active": true
+    },
+    "trebia": {
+     "active": true,
+     "state": "contested"
+    }
+   },
+   "entry": 39
+  },
+  {
+   "id": "trasimene",
+   "title": "Lake Trasimene",
+   "time": "Spring – 21 June 217 BC",
+   "narrative": "For 217 BC Rome posted two armies to bar the roads south, one at Arretium and one on the Adriatic coast. Early in the spring Hannibal crossed the Apennines by a hard route that nobody was guarding and began to burn the country Gaius Flaminius had been sent to protect, and the consul hurried after him. On 21 June Hannibal caught the Roman column in an ambush beside Lake Trasimene and destroyed it: about 15,000 Romans died, Flaminius among them, and some 10,000 were taken. A force of 4,000 cavalry from the other consular army was then caught and wiped out. Hannibal kept his Roman prisoners in hard captivity but sent many of the Latin and Italian allies home, hoping they would speak well of him.",
+   "positions": {
+    "consul-218": {
+     "state": "hidden"
+    },
+    "rome-spain": {
+     "state": "hidden"
+    },
+    "hannibal": {
+     "at": [
+      12.035654,
+      43.269446
+     ]
+    },
+    "flaminius": {
+     "at": [
+      11.973973,
+      43.206493
+     ],
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "hannibal",
+     "type": "march",
+     "path": [
+      [
+       9.491207,
+       44.897568
+      ],
+      [
+       10.1,
+       44.75
+      ],
+      [
+       10.6,
+       44.45
+      ],
+      [
+       10.95,
+       43.95
+      ],
+      [
+       11.3,
+       43.75
+      ],
+      [
+       11.75,
+       43.55
+      ],
+      [
+       11.98506,
+       43.2753
+      ],
+      [
+       12.035654,
+       43.269446
+      ]
+     ],
+     "label": "over the Apennines",
+     "conjectural": true
+    },
+    {
+     "unit": "flaminius",
+     "type": "pursuit",
+     "path": [
+      [
+       11.952403,
+       43.517019
+      ],
+      [
+       11.95,
+       43.32
+      ],
+      [
+       11.973973,
+       43.206493
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.159018,
+      43.017636
+     ],
+     "text": "15,000 Romans killed, Flaminius among them",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": -217,
+    "month": 3,
+    "end": {
+     "year": -217,
+     "month": 6,
+     "day": 21
+    }
+   },
+   "camera": {
+    "center": [
+     11.3,
+     43.9
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Battle of Lake Trasimene",
+     "wikidata": "Q207250",
+     "role": "ambush, 21 June 217"
+    },
+    {
+     "name": "Gaius Flaminius",
+     "wikidata": "Q318879",
+     "role": "consul; killed"
+    },
+    {
+     "name": "Arezzo",
+     "wikidata": "Q13378",
+     "role": "Arretium, Roman base"
+    }
+   ],
+   "features": {
+    "trebia": {
+     "state": null
+    },
+    "trasimene": {
+     "active": true,
+     "state": "contested"
+    },
+    "hannibal-march": {
+     "line": [
+      [
+       -0.9833,
+       37.6
+      ],
+      [
+       -0.8671,
+       37.9001
+      ],
+      [
+       -0.75,
+       38.2
+      ],
+      [
+       -0.6838,
+       38.45
+      ],
+      [
+       -0.6171,
+       38.7
+      ],
+      [
+       -0.55,
+       38.95
+      ],
+      [
+       -0.4601,
+       39.1934
+      ],
+      [
+       -0.3695,
+       39.4367
+      ],
+      [
+       -0.2783,
+       39.68
+      ],
+      [
+       -0.1148,
+       39.9651
+      ],
+      [
+       0.05,
+       40.25
+      ],
+      [
+       0.2846,
+       40.5315
+      ],
+      [
+       0.5211,
+       40.8125
+      ],
+      [
+       0.8873,
+       40.9651
+      ],
+      [
+       1.2552,
+       41.1165
+      ],
+      [
+       1.5617,
+       41.206
+      ],
+      [
+       1.869,
+       41.2947
+      ],
+      [
+       2.1771,
+       41.3826
+      ],
+      [
+       2.3889,
+       41.5832
+      ],
+      [
+       2.6021,
+       41.7835
+      ],
+      [
+       2.8167,
+       41.9833
+      ],
+      [
+       3.1206,
+       42.1347
+      ],
+      [
+       2.9906,
+       42.2974
+      ],
+      [
+       2.86,
+       42.46
+      ],
+      [
+       2.97,
+       42.6017
+      ],
+      [
+       2.987,
+       42.8928
+      ],
+      [
+       3.0042,
+       43.1838
+      ],
+      [
+       3.3013,
+       43.3423
+      ],
+      [
+       3.6,
+       43.5
+      ],
+      [
+       3.9789,
+       43.6706
+      ],
+      [
+       4.36,
+       43.84
+      ],
+      [
+       4.5843,
+       43.9894
+      ],
+      [
+       4.8097,
+       44.1383
+      ],
+      [
+       4.78,
+       44.3442
+      ],
+      [
+       4.75,
+       44.55
+      ],
+      [
+       4.8098,
+       44.765
+      ],
+      [
+       4.87,
+       44.98
+      ],
+      [
+       5.1205,
+       44.8653
+      ],
+      [
+       5.37,
+       44.75
+      ],
+      [
+       5.5604,
+       44.6252
+      ],
+      [
+       5.75,
+       44.5
+      ],
+      [
+       6.08,
+       44.56
+      ],
+      [
+       6.4958,
+       44.5642
+      ],
+      [
+       6.6494,
+       44.6598
+      ],
+      [
+       6.9279,
+       44.7941
+      ],
+      [
+       7.0663,
+       44.7109
+      ],
+      [
+       7.1197,
+       44.7031
+      ],
+      [
+       7.49,
+       44.64
+      ],
+      [
+       7.5827,
+       44.8596
+      ],
+      [
+       7.6761,
+       45.0792
+      ],
+      [
+       7.9877,
+       45.14
+      ],
+      [
+       8.3,
+       45.2
+      ],
+      [
+       8.5832,
+       45.2254
+      ],
+      [
+       8.8667,
+       45.25
+      ],
+      [
+       9.3,
+       45.1
+      ],
+      [
+       9.5675,
+       44.9875
+      ],
+      [
+       9.8343,
+       44.8691
+      ],
+      [
+       10.1,
+       44.75
+      ],
+      [
+       10.3506,
+       44.6003
+      ],
+      [
+       10.6,
+       44.45
+      ],
+      [
+       10.7757,
+       44.2001
+      ],
+      [
+       10.95,
+       43.95
+      ],
+      [
+       11.3,
+       43.75
+      ],
+      [
+       11.5254,
+       43.6502
+      ],
+      [
+       11.75,
+       43.55
+      ],
+      [
+       11.9851,
+       43.2753
+      ],
+      [
+       12.085,
+       43.1975
+      ]
+     ]
+    }
+   },
+   "entry": 41
+  },
+  {
+   "id": "fabius",
+   "title": "Fabius the Delayer",
+   "time": "Summer 217 – spring 216 BC",
+   "narrative": "From Trasimene Hannibal marched through Umbria to the Adriatic and turned south into Apulia, hoping to win over the Greek and Italian cities of the south. In Rome the assembly made Quintus Fabius Maximus dictator. Fabius would not risk another pitched battle: he shadowed the invaders, harassed them and waited for Rome to rebuild its legions, while Hannibal laid waste some of the richest land in Italy to goad him into fighting. Many Romans despised the caution and called him Cunctator, the Delayer. For 216 they elected two new consuls, Gaius Terentius Varro, who wanted to attack, and Lucius Aemilius Paullus, who stood somewhere between the two views.",
+   "positions": {
+    "flaminius": {
+     "state": "hidden"
+    },
+    "hannibal": {
+     "at": [
+      15.539175,
+      41.427125
+     ]
+    },
+    "fabius": {
+     "at": [
+      15.070492,
+      41.463098
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hannibal",
+     "type": "march",
+     "path": [
+      [
+       12.035654,
+       43.269446
+      ],
+      [
+       12.70348,
+       42.95597
+      ],
+      [
+       13.2,
+       43.05
+      ],
+      [
+       13.71822,
+       43.16159
+      ],
+      [
+       14.2,
+       42.45
+      ],
+      [
+       14.75,
+       42.0
+      ],
+      [
+       15.3,
+       41.7
+      ],
+      [
+       15.539175,
+       41.427125
+      ]
+     ],
+     "label": "to the Adriatic and Apulia",
+     "conjectural": true
+    },
+    {
+     "unit": "fabius",
+     "type": "march",
+     "path": [
+      [
+       12.66415,
+       41.965266
+      ],
+      [
+       13.6,
+       41.6
+      ],
+      [
+       14.6,
+       41.6
+      ],
+      [
+       15.070492,
+       41.463098
+      ]
+     ],
+     "label": "shadowing, never fighting",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -217,
+    "month": 7,
+    "end": {
+     "year": -216,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     14.0,
+     42.3
+    ],
+    "zoom": 6.1
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Quintus Fabius Maximus",
+     "wikidata": "Q274545",
+     "role": "dictator, 217"
+    },
+    {
+     "name": "Fabian strategy",
+     "wikidata": "Q1376011",
+     "role": "avoid battle, wear him down"
+    },
+    {
+     "name": "Gaius Terentius Varro",
+     "wikidata": "Q315274",
+     "role": "consul, 216"
+    },
+    {
+     "name": "Lucius Aemilius Paullus",
+     "wikidata": "Q432244",
+     "role": "consul, 216"
+    }
+   ],
+   "features": {
+    "trasimene": {
+     "state": null
+    },
+    "hannibal-march": {
+     "line": [
+      [
+       -0.9833,
+       37.6
+      ],
+      [
+       -0.8671,
+       37.9001
+      ],
+      [
+       -0.75,
+       38.2
+      ],
+      [
+       -0.6838,
+       38.45
+      ],
+      [
+       -0.6171,
+       38.7
+      ],
+      [
+       -0.55,
+       38.95
+      ],
+      [
+       -0.4601,
+       39.1934
+      ],
+      [
+       -0.3695,
+       39.4367
+      ],
+      [
+       -0.2783,
+       39.68
+      ],
+      [
+       -0.1148,
+       39.9651
+      ],
+      [
+       0.05,
+       40.25
+      ],
+      [
+       0.2846,
+       40.5315
+      ],
+      [
+       0.5211,
+       40.8125
+      ],
+      [
+       0.8873,
+       40.9651
+      ],
+      [
+       1.2552,
+       41.1165
+      ],
+      [
+       1.5617,
+       41.206
+      ],
+      [
+       1.869,
+       41.2947
+      ],
+      [
+       2.1771,
+       41.3826
+      ],
+      [
+       2.3889,
+       41.5832
+      ],
+      [
+       2.6021,
+       41.7835
+      ],
+      [
+       2.8167,
+       41.9833
+      ],
+      [
+       3.1206,
+       42.1347
+      ],
+      [
+       2.9906,
+       42.2974
+      ],
+      [
+       2.86,
+       42.46
+      ],
+      [
+       2.97,
+       42.6017
+      ],
+      [
+       2.987,
+       42.8928
+      ],
+      [
+       3.0042,
+       43.1838
+      ],
+      [
+       3.3013,
+       43.3423
+      ],
+      [
+       3.6,
+       43.5
+      ],
+      [
+       3.9789,
+       43.6706
+      ],
+      [
+       4.36,
+       43.84
+      ],
+      [
+       4.5843,
+       43.9894
+      ],
+      [
+       4.8097,
+       44.1383
+      ],
+      [
+       4.78,
+       44.3442
+      ],
+      [
+       4.75,
+       44.55
+      ],
+      [
+       4.8098,
+       44.765
+      ],
+      [
+       4.87,
+       44.98
+      ],
+      [
+       5.1205,
+       44.8653
+      ],
+      [
+       5.37,
+       44.75
+      ],
+      [
+       5.5604,
+       44.6252
+      ],
+      [
+       5.75,
+       44.5
+      ],
+      [
+       6.08,
+       44.56
+      ],
+      [
+       6.4958,
+       44.5642
+      ],
+      [
+       6.6494,
+       44.6598
+      ],
+      [
+       6.9279,
+       44.7941
+      ],
+      [
+       7.0663,
+       44.7109
+      ],
+      [
+       7.1197,
+       44.7031
+      ],
+      [
+       7.49,
+       44.64
+      ],
+      [
+       7.5827,
+       44.8596
+      ],
+      [
+       7.6761,
+       45.0792
+      ],
+      [
+       7.9877,
+       45.14
+      ],
+      [
+       8.3,
+       45.2
+      ],
+      [
+       8.5832,
+       45.2254
+      ],
+      [
+       8.8667,
+       45.25
+      ],
+      [
+       9.3,
+       45.1
+      ],
+      [
+       9.5675,
+       44.9875
+      ],
+      [
+       9.8343,
+       44.8691
+      ],
+      [
+       10.1,
+       44.75
+      ],
+      [
+       10.3506,
+       44.6003
+      ],
+      [
+       10.6,
+       44.45
+      ],
+      [
+       10.7757,
+       44.2001
+      ],
+      [
+       10.95,
+       43.95
+      ],
+      [
+       11.3,
+       43.75
+      ],
+      [
+       11.5254,
+       43.6502
+      ],
+      [
+       11.75,
+       43.55
+      ],
+      [
+       11.9851,
+       43.2753
+      ],
+      [
+       12.085,
+       43.1975
+      ],
+      [
+       12.3948,
+       43.0772
+      ],
+      [
+       12.7035,
+       42.956
+      ],
+      [
+       12.9516,
+       43.0033
+      ],
+      [
+       13.2,
+       43.05
+      ],
+      [
+       13.4589,
+       43.1061
+      ],
+      [
+       13.7182,
+       43.1616
+      ],
+      [
+       13.88,
+       42.9246
+      ],
+      [
+       14.0406,
+       42.6874
+      ],
+      [
+       14.2,
+       42.45
+      ],
+      [
+       14.476,
+       42.2253
+      ],
+      [
+       14.75,
+       42.0
+      ],
+      [
+       15.0256,
+       41.8503
+      ],
+      [
+       15.3,
+       41.7
+      ],
+      [
+       15.6113,
+       41.553
+      ]
+     ]
+    }
+   },
+   "entry": 42
+  },
+  {
+   "id": "cannae",
+   "title": "Cannae",
+   "time": "2 August 216 BC",
+   "narrative": "In the spring of 216 Hannibal seized the Roman supply depot at Cannae on the Apulian plain. The Senate gave the consuls a doubled army of about 86,000 men, the largest Rome had ever put in the field, and they camped some ten kilometres from him. On 2 August the legions pushed deep into the deliberately thin Carthaginian centre while the Libyan infantry on the wings turned in on their flanks, and Hannibal's cavalry, having driven off the Roman horse, came round behind them. Surrounded, at least 67,500 Romans were killed or captured, Paullus among the dead. Within weeks a second army of 25,000 was ambushed and destroyed by the Boii in Cisalpine Gaul.",
+   "positions": {
+    "fabius": {
+     "state": "hidden"
+    },
+    "hannibal": {
+     "at": [
+      16.107358,
+      41.361697
+     ],
+     "state": "engaged"
+    },
+    "consuls-216": {
+     "at": [
+      16.191164,
+      41.253779
+     ],
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "hannibal",
+     "type": "march",
+     "path": [
+      [
+       15.539175,
+       41.427125
+      ],
+      [
+       15.9,
+       41.42
+      ],
+      [
+       16.107358,
+       41.361697
+      ]
+     ]
+    },
+    {
+     "unit": "consuls-216",
+     "type": "advance",
+     "path": [
+      [
+       15.82756,
+       41.171704
+      ],
+      [
+       16.06667,
+       41.252643
+      ],
+      [
+       16.191164,
+       41.253779
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      16.286941,
+      41.109888
+     ],
+     "text": "At least 67,500 Romans killed or captured",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": -216,
+    "month": 8,
+    "day": 2
+   },
+   "camera": {
+    "center": [
+     15.4,
+     41.6
+    ],
+    "zoom": 6.7
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Battle of Cannae",
+     "wikidata": "Q179591",
+     "role": "Carthaginian victory, 2 August 216"
+    },
+    {
+     "name": "Lucius Aemilius Paullus",
+     "wikidata": "Q432244",
+     "role": "consul; killed"
+    },
+    {
+     "name": "Gaius Terentius Varro",
+     "wikidata": "Q315274",
+     "role": "consul, 216"
+    }
+   ],
+   "features": {
+    "hannibal-march": {
+     "line": [
+      [
+       -0.9833,
+       37.6
+      ],
+      [
+       -0.8671,
+       37.9001
+      ],
+      [
+       -0.75,
+       38.2
+      ],
+      [
+       -0.6838,
+       38.45
+      ],
+      [
+       -0.6171,
+       38.7
+      ],
+      [
+       -0.55,
+       38.95
+      ],
+      [
+       -0.4601,
+       39.1934
+      ],
+      [
+       -0.3695,
+       39.4367
+      ],
+      [
+       -0.2783,
+       39.68
+      ],
+      [
+       -0.1148,
+       39.9651
+      ],
+      [
+       0.05,
+       40.25
+      ],
+      [
+       0.2846,
+       40.5315
+      ],
+      [
+       0.5211,
+       40.8125
+      ],
+      [
+       0.8873,
+       40.9651
+      ],
+      [
+       1.2552,
+       41.1165
+      ],
+      [
+       1.5617,
+       41.206
+      ],
+      [
+       1.869,
+       41.2947
+      ],
+      [
+       2.1771,
+       41.3826
+      ],
+      [
+       2.3889,
+       41.5832
+      ],
+      [
+       2.6021,
+       41.7835
+      ],
+      [
+       2.8167,
+       41.9833
+      ],
+      [
+       3.1206,
+       42.1347
+      ],
+      [
+       2.9906,
+       42.2974
+      ],
+      [
+       2.86,
+       42.46
+      ],
+      [
+       2.97,
+       42.6017
+      ],
+      [
+       2.987,
+       42.8928
+      ],
+      [
+       3.0042,
+       43.1838
+      ],
+      [
+       3.3013,
+       43.3423
+      ],
+      [
+       3.6,
+       43.5
+      ],
+      [
+       3.9789,
+       43.6706
+      ],
+      [
+       4.36,
+       43.84
+      ],
+      [
+       4.5843,
+       43.9894
+      ],
+      [
+       4.8097,
+       44.1383
+      ],
+      [
+       4.78,
+       44.3442
+      ],
+      [
+       4.75,
+       44.55
+      ],
+      [
+       4.8098,
+       44.765
+      ],
+      [
+       4.87,
+       44.98
+      ],
+      [
+       5.1205,
+       44.8653
+      ],
+      [
+       5.37,
+       44.75
+      ],
+      [
+       5.5604,
+       44.6252
+      ],
+      [
+       5.75,
+       44.5
+      ],
+      [
+       6.08,
+       44.56
+      ],
+      [
+       6.4958,
+       44.5642
+      ],
+      [
+       6.6494,
+       44.6598
+      ],
+      [
+       6.9279,
+       44.7941
+      ],
+      [
+       7.0663,
+       44.7109
+      ],
+      [
+       7.1197,
+       44.7031
+      ],
+      [
+       7.49,
+       44.64
+      ],
+      [
+       7.5827,
+       44.8596
+      ],
+      [
+       7.6761,
+       45.0792
+      ],
+      [
+       7.9877,
+       45.14
+      ],
+      [
+       8.3,
+       45.2
+      ],
+      [
+       8.5832,
+       45.2254
+      ],
+      [
+       8.8667,
+       45.25
+      ],
+      [
+       9.3,
+       45.1
+      ],
+      [
+       9.5675,
+       44.9875
+      ],
+      [
+       9.8343,
+       44.8691
+      ],
+      [
+       10.1,
+       44.75
+      ],
+      [
+       10.3506,
+       44.6003
+      ],
+      [
+       10.6,
+       44.45
+      ],
+      [
+       10.7757,
+       44.2001
+      ],
+      [
+       10.95,
+       43.95
+      ],
+      [
+       11.3,
+       43.75
+      ],
+      [
+       11.5254,
+       43.6502
+      ],
+      [
+       11.75,
+       43.55
+      ],
+      [
+       11.9851,
+       43.2753
+      ],
+      [
+       12.085,
+       43.1975
+      ],
+      [
+       12.3948,
+       43.0772
+      ],
+      [
+       12.7035,
+       42.956
+      ],
+      [
+       12.9516,
+       43.0033
+      ],
+      [
+       13.2,
+       43.05
+      ],
+      [
+       13.4589,
+       43.1061
+      ],
+      [
+       13.7182,
+       43.1616
+      ],
+      [
+       13.88,
+       42.9246
+      ],
+      [
+       14.0406,
+       42.6874
+      ],
+      [
+       14.2,
+       42.45
+      ],
+      [
+       14.476,
+       42.2253
+      ],
+      [
+       14.75,
+       42.0
+      ],
+      [
+       15.0256,
+       41.8503
+      ],
+      [
+       15.3,
+       41.7
+      ],
+      [
+       15.6113,
+       41.553
+      ],
+      [
+       15.9,
+       41.42
+      ],
+      [
+       16.1433,
+       41.3077
+      ]
+     ]
+    },
+    "cannae": {
+     "active": true,
+     "state": "contested"
+    }
+   },
+   "entry": 44
+  },
+  {
+   "id": "defections",
+   "title": "The south goes over",
+   "time": "216–212 BC",
+   "narrative": "Cannae shook Rome's alliance in the south. Capua, the second city of Italy, came over to Hannibal in 216, two of the great Samnite tribes joined him, and Tarentum and other towns were opened to him by factions inside. Philip V of Macedon promised his support in 215, and after the death of Rome's old ally Hiero II, Syracuse changed sides too. Yet the new allies sent few soldiers, and every town that joined was one more for Hannibal to defend. Rome enrolled slaves, criminals and the poor until it had 22 legions under arms by 213. Only once, through Locri, did Carthage send reinforcements from home. In Sicily Claudius Marcellus besieged Syracuse, despite the war machines of Archimedes, and took it in the autumn of 212.",
+   "positions": {
+    "consuls-216": {
+     "state": "hidden"
+    },
+    "hannibal": {
+     "state": "ready",
+     "at": [
+      14.512487,
+      41.137289
+     ]
+    },
+    "marcellus": {
+     "at": [
+      15.148053,
+      37.155276
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hannibal",
+     "type": "march",
+     "path": [
+      [
+       16.107358,
+       41.361697
+      ],
+      [
+       15.2,
+       41.25
+      ],
+      [
+       14.512487,
+       41.137289
+      ]
+     ],
+     "label": "into Campania"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      15.621522,
+      36.813534
+     ],
+     "text": "Archimedes killed as the city falls",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": -216,
+    "month": 9,
+    "end": {
+     "year": -212,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     15.2,
+     39.6
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Taranto",
+     "wikidata": "Q13498",
+     "role": "Tarentum, opened to Hannibal"
+    },
+    {
+     "name": "Locri",
+     "wikidata": "Q3836325",
+     "role": "reinforcements landed, 215"
+    },
+    {
+     "name": "Philip V of Macedon",
+     "wikidata": "Q237248",
+     "role": "allied with Hannibal, 215"
+    },
+    {
+     "name": "First Macedonian War",
+     "wikidata": "Q75626",
+     "role": "214–205 BC"
+    },
+    {
+     "name": "Siege of Syracuse",
+     "wikidata": "Q533090",
+     "role": "taken autumn 212"
+    },
+    {
+     "name": "Marcus Claudius Marcellus",
+     "wikidata": "Q312306",
+     "role": "took Syracuse"
+    },
+    {
+     "name": "Archimedes",
+     "wikidata": "Q8739",
+     "role": "defended Syracuse; killed"
+    }
+   ],
+   "features": {
+    "cannae": {
+     "state": null
+    },
+    "hannibal-march": {
+     "active": false
+    },
+    "south-italy": {
+     "active": true,
+     "area": [
+      [
+       17.4062,
+       39.0207
+      ],
+      [
+       16.3745,
+       38.0108
+      ],
+      [
+       16.2097,
+       37.984
+      ],
+      [
+       16.1014,
+       38.0098
+      ],
+      [
+       15.9831,
+       38.1041
+      ],
+      [
+       13.965,
+       41.0174
+      ],
+      [
+       13.9662,
+       41.1529
+      ],
+      [
+       14.0708,
+       41.2632
+      ],
+      [
+       15.5414,
+       41.7717
+      ],
+      [
+       15.7099,
+       41.7654
+      ],
+      [
+       15.808,
+       41.7231
+      ],
+      [
+       17.4407,
+       40.6385
+      ],
+      [
+       17.5367,
+       40.4969
+      ]
+     ]
+    },
+    "capua": {
+     "active": true,
+     "state": "held",
+     "held_by": "carthage",
+     "label": "Capua (with Hannibal, 216)"
+    },
+    "tarentum": {
+     "active": true,
+     "state": "held",
+     "held_by": "carthage",
+     "label": "Tarentum (with Hannibal)"
+    },
+    "locri": {
+     "active": true,
+     "state": "held",
+     "held_by": "carthage"
+    },
+    "syracuse": {
+     "active": true,
+     "state": "captured",
+     "held_by": "rome",
+     "label": "Syracuse (taken by Rome, 212)"
+    }
+   },
+   "entry": 45
+  },
+  {
+   "id": "scipios-in-iberia",
+   "title": "The Scipios in Iberia",
+   "time": "215–211 BC",
+   "narrative": "In Iberia the Scipio brothers held their ground north of the Ebro and then pushed south. In 217 a smaller Roman and Massaliot squadron had beaten a Carthaginian fleet off the river mouth, sinking or taking 29 ships. In 215 Hasdrubal, under orders to march to his brother, was beaten at Dertosa when the Romans broke his centre, and no help for Hannibal could now come from Iberia. Celtiberian tribes changed sides, and in 212 the Romans retook Saguntum. In 211 they hired 20,000 Celtiberian mercenaries and divided their army to strike three Carthaginian forces at once, but Hasdrubal bribed the mercenaries to leave. In two battles on the upper Baetis both brothers were defeated and killed, and the survivors fell back behind the Ebro.",
+   "positions": {
+    "hannibal": {
+     "state": "hidden"
+    },
+    "marcellus": {
+     "state": "hidden"
+    },
+    "rome-spain": {
+     "at": [
+      -3.532515,
+      38.144098
+     ],
+     "state": "destroyed"
+    },
+    "hasdrubal": {
+     "at": [
+      -3.738042,
+      37.982221
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "rome-spain",
+     "type": "march",
+     "path": [
+      [
+       1.159732,
+       41.242385
+      ],
+      [
+       0.52111,
+       40.8125
+      ],
+      [
+       -0.27833,
+       39.68
+      ],
+      [
+       -1.2,
+       39.0
+      ],
+      [
+       -2.8,
+       38.3
+      ],
+      [
+       -3.532515,
+       38.144098
+      ]
+     ],
+     "label": "211: the army divided and beaten",
+     "conjectural": true
+    },
+    {
+     "unit": "hasdrubal",
+     "type": "march",
+     "path": [
+      [
+       -1.153594,
+       37.689932
+      ],
+      [
+       -1.5,
+       38.2
+      ],
+      [
+       -3.738042,
+       37.982221
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.077337,
+      40.57517
+     ],
+     "text": "Dertosa 215: Hasdrubal's centre broken",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": -215,
+    "end": {
+     "year": -211
+    }
+   },
+   "camera": {
+    "center": [
+     -1.2,
+     39.4
+    ],
+    "zoom": 5.7
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Battle of the Ebro River",
+     "wikidata": "Q2286942",
+     "role": "naval victory, 217"
+    },
+    {
+     "name": "Battle of Dertosa",
+     "wikidata": "Q1788933",
+     "role": "Roman victory, 215"
+    },
+    {
+     "name": "Battle of the Upper Baetis",
+     "wikidata": "Q1458235",
+     "role": "both Scipios killed, 211"
+    },
+    {
+     "name": "Gnaeus Cornelius Scipio Calvus",
+     "wikidata": "Q316475",
+     "role": "killed 211"
+    },
+    {
+     "name": "Publius Cornelius Scipio",
+     "wikidata": "Q3293507",
+     "role": "killed 211"
+    },
+    {
+     "name": "Hasdrubal Barca",
+     "wikidata": "Q311702",
+     "role": "won on the upper Baetis"
+    },
+    {
+     "name": "Sagunto",
+     "wikidata": "Q47483",
+     "role": "Saguntum, retaken 212"
+    }
+   ],
+   "features": {
+    "dertosa": {
+     "active": true
+    },
+    "upper-baetis": {
+     "active": true,
+     "state": "contested"
+    },
+    "barcid-iberia": {
+     "area": [
+      [
+       -6.177,
+       36.1887
+      ],
+      [
+       -6.5068,
+       36.2172
+      ],
+      [
+       -6.6386,
+       36.3025
+      ],
+      [
+       -6.7412,
+       36.4877
+      ],
+      [
+       -6.4177,
+       37.6082
+      ],
+      [
+       -6.2611,
+       37.7998
+      ],
+      [
+       -1.1823,
+       39.6309
+      ],
+      [
+       -0.9126,
+       39.6533
+      ],
+      [
+       -0.6144,
+       39.5016
+      ],
+      [
+       -0.5352,
+       39.3019
+      ],
+      [
+       -0.5293,
+       37.602
+      ],
+      [
+       -0.5626,
+       37.4655
+      ],
+      [
+       -0.7255,
+       37.3042
+      ]
+     ]
+    },
+    "saguntum": {
+     "state": "captured",
+     "held_by": "rome",
+     "label": "Saguntum (retaken by Rome, 212)"
+    }
+   },
+   "entry": 49
+  },
+  {
+   "id": "capua",
+   "title": "Capua falls",
+   "time": "211–209 BC",
+   "narrative": "Rome now turned its armies on Capua. Hannibal destroyed Roman forces on the Silarus and at Herdonia in 212 and twice attacked the siege lines without breaking through. In 211 he marched on Rome itself, hoping to pull the besiegers away, but they held their ground, and Capua surrendered and lost its self-government. In 210 he caught another Roman army off guard at Herdonia and cut it to pieces, and in 209 he fought a hard battle at Canusium; meanwhile a second Roman army took Tarentum by treachery. In Sicily, Agrigentum, the main Carthaginian stronghold, was betrayed to the Romans in 210, and the island's grain flowed to Rome again.",
+   "positions": {
+    "capua-siege": {
+     "at": [
+      14.178413,
+      40.975412
+     ]
+    },
+    "hannibal": {
+     "at": [
+      15.947115,
+      41.324588
+     ]
+    },
+    "rome-spain": {
+     "state": "hidden"
+    },
+    "hasdrubal": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "hannibal",
+     "type": "march",
+     "path": [
+      [
+       14.512487,
+       41.137289
+      ],
+      [
+       12.652068,
+       41.947279
+      ],
+      [
+       14.6,
+       41.6
+      ],
+      [
+       15.947115,
+       41.324588
+      ]
+     ],
+     "label": "211: march on Rome, then Apulia"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.966183,
+      42.163116
+     ],
+     "text": "211: Hannibal before Rome; the siege holds",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": -211,
+    "end": {
+     "year": -209
+    }
+   },
+   "camera": {
+    "center": [
+     14.5,
+     40.4
+    ],
+    "zoom": 5.7
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Battle of Capua",
+     "wikidata": "Q233373",
+     "role": "Capua taken, 211"
+    },
+    {
+     "name": "Battle of Herdonia",
+     "wikidata": "Q233386",
+     "role": "Roman army destroyed, 210"
+    },
+    {
+     "name": "Taranto",
+     "wikidata": "Q13498",
+     "role": "retaken by Rome, 209"
+    },
+    {
+     "name": "Agrigento",
+     "wikidata": "Q13678",
+     "role": "Agrigentum, betrayed to Rome 210"
+    }
+   ],
+   "features": {
+    "upper-baetis": {
+     "state": null
+    },
+    "herdonia": {
+     "active": true
+    },
+    "south-italy": {
+     "area": [
+      [
+       16.461,
+       38.0683
+      ],
+      [
+       16.3282,
+       37.9948
+      ],
+      [
+       16.2201,
+       37.9833
+      ],
+      [
+       16.0266,
+       38.0554
+      ],
+      [
+       15.7147,
+       38.6691
+      ],
+      [
+       15.3057,
+       40.868
+      ],
+      [
+       15.3578,
+       41.0307
+      ],
+      [
+       15.5448,
+       41.1209
+      ],
+      [
+       15.7627,
+       41.0883
+      ],
+      [
+       16.7643,
+       40.5869
+      ],
+      [
+       16.8554,
+       40.513
+      ],
+      [
+       17.4046,
+       39.1457
+      ],
+      [
+       17.4155,
+       39.0592
+      ],
+      [
+       17.3524,
+       38.9394
+      ]
+     ]
+    },
+    "capua": {
+     "state": "captured",
+     "held_by": "rome",
+     "label": "Capua (retaken by Rome, 211)"
+    },
+    "tarentum": {
+     "state": "captured",
+     "held_by": "rome",
+     "label": "Tarentum (retaken by Rome, 209)"
+    },
+    "agrigentum": {
+     "active": true,
+     "state": "captured",
+     "held_by": "rome"
+    },
+    "syracuse": {
+     "state": null
+    }
+   },
+   "entry": 56
+  },
+  {
+   "id": "new-carthage",
+   "title": "Scipio takes New Carthage",
+   "time": "Early 209 BC",
+   "narrative": "In 210 Claudius Nero brought reinforcements that steadied the Roman hold north of the Ebro, and later that year a new commander arrived with more: the younger Publius Cornelius Scipio, the future Africanus. Early in 209 he struck at New Carthage, the centre of their power in the peninsula, with his army and 35 galleys. The city was lightly held, and a carefully planned assault took it. Scipio seized a vast haul of gold, silver and siege engines, let the townspeople go and sent home the Iberian hostages the Carthaginians had kept there, a gesture meant to win their tribes to Rome.",
+   "positions": {
+    "capua-siege": {
+     "state": "hidden"
+    },
+    "scipio": {
+     "at": [
+      -1.119541,
+      37.689932
+     ]
+    },
+    "roman-fleet": {
+     "at": [
+      -0.915225,
+      37.510068
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "scipio",
+     "type": "march",
+     "path": [
+      [
+       1.159732,
+       41.242385
+      ],
+      [
+       0.52111,
+       40.8125
+      ],
+      [
+       -0.27833,
+       39.68
+      ],
+      [
+       -0.42,
+       39.3
+      ],
+      [
+       -0.6,
+       38.75
+      ],
+      [
+       -0.85,
+       38.2
+      ],
+      [
+       -1.119541,
+       37.689932
+      ]
+     ]
+    },
+    {
+     "unit": "roman-fleet",
+     "type": "sail",
+     "path": [
+      [
+       1.374602,
+       40.936616
+      ],
+      [
+       1.0,
+       40.6
+      ],
+      [
+       0.4,
+       39.8
+      ],
+      [
+       0.5,
+       38.9
+      ],
+      [
+       -0.2,
+       38.0
+      ],
+      [
+       -0.915225,
+       37.510068
+      ]
+     ],
+     "label": "35 galleys"
+    }
+   ],
+   "date": {
+    "year": -209
+   },
+   "camera": {
+    "center": [
+     -0.3,
+     39.2
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Scipio Africanus",
+     "wikidata": "Q2253",
+     "role": "took command in Iberia, 210"
+    },
+    {
+     "name": "Battle of New Carthage",
+     "wikidata": "Q1591145",
+     "role": "city stormed, 209"
+    },
+    {
+     "name": "New Carthage",
+     "wikidata": "Q2727884",
+     "role": "taken by Rome"
+    },
+    {
+     "name": "Gaius Claudius Nero",
+     "wikidata": "Q441191",
+     "role": "brought reinforcements, 210"
+    }
+   ],
+   "features": {
+    "herdonia": {
+     "state": null
+    },
+    "new-carthage": {
+     "state": "captured",
+     "held_by": "rome",
+     "label": "New Carthage (Roman from 209)"
+    },
+    "barcid-iberia": {
+     "area": [
+      [
+       -2.767,
+       37.709
+      ],
+      [
+       -6.2228,
+       36.1348
+      ],
+      [
+       -6.512,
+       36.169
+      ],
+      [
+       -6.6701,
+       36.2633
+      ],
+      [
+       -6.7957,
+       36.4764
+      ],
+      [
+       -6.4727,
+       37.6194
+      ],
+      [
+       -6.3071,
+       37.8283
+      ],
+      [
+       -3.6791,
+       38.4385
+      ],
+      [
+       -2.9729,
+       38.4088
+      ],
+      [
+       -2.7146,
+       38.2848
+      ],
+      [
+       -2.5877,
+       37.9882
+      ]
+     ]
+    },
+    "roman-ebro": {
+     "area": [
+      [
+       [
+        -0.9909,
+        37.3303
+       ],
+       [
+        -1.224,
+        37.4093
+       ],
+       [
+        -1.3238,
+        37.5945
+       ],
+       [
+        -1.1883,
+        38.2463
+       ],
+       [
+        -0.9262,
+        38.8403
+       ],
+       [
+        -0.9153,
+        38.852
+       ],
+       [
+        -0.6119,
+        39.7403
+       ],
+       [
+        -0.6142,
+        39.7578
+       ],
+       [
+        -0.5981,
+        39.7806
+       ],
+       [
+        -0.5904,
+        39.8033
+       ],
+       [
+        -0.5717,
+        39.8182
+       ],
+       [
+        0.2532,
+        40.9908
+       ],
+       [
+        0.3282,
+        41.0429
+       ],
+       [
+        0.6669,
+        41.7041
+       ],
+       [
+        0.7712,
+        41.8088
+       ],
+       [
+        1.8918,
+        42.4577
+       ],
+       [
+        3.1516,
+        42.4035
+       ],
+       [
+        3.4057,
+        42.3027
+       ],
+       [
+        3.4807,
+        42.0969
+       ],
+       [
+        3.3312,
+        41.9149
+       ],
+       [
+        1.4688,
+        40.9001
+       ],
+       [
+        0.8481,
+        40.6714
+       ],
+       [
+        0.0371,
+        39.5617
+       ],
+       [
+        -0.266,
+        38.6801
+       ],
+       [
+        -0.2763,
+        38.6672
+       ],
+       [
+        -0.6541,
+        37.5317
+       ],
+       [
+        -0.7536,
+        37.401
+       ]
+      ]
+     ]
+    },
+    "scipio-spain": {
+     "active": true,
+     "line": [
+      [
+       1.2552,
+       41.1165
+      ],
+      [
+       0.8873,
+       40.9651
+      ],
+      [
+       0.5211,
+       40.8125
+      ],
+      [
+       0.3187,
+       40.5299
+      ],
+      [
+       0.118,
+       40.2469
+      ],
+      [
+       -0.081,
+       39.9636
+      ],
+      [
+       -0.2783,
+       39.68
+      ],
+      [
+       -0.3494,
+       39.49
+      ],
+      [
+       -0.42,
+       39.3
+      ],
+      [
+       -0.5104,
+       39.025
+      ],
+      [
+       -0.6,
+       38.75
+      ],
+      [
+       -0.7255,
+       38.4751
+      ],
+      [
+       -0.85,
+       38.2
+      ],
+      [
+       -0.9169,
+       37.9
+      ],
+      [
+       -0.9833,
+       37.6
+      ]
+     ]
+    }
+   },
+   "entry": 60
+  },
+  {
+   "id": "metaurus",
+   "title": "Hasdrubal's march and the Metaurus",
+   "time": "208–207 BC",
+   "narrative": "In the spring of 208 Scipio beat Hasdrubal at Baecula, but the Carthaginian saved most of his army and slipped away over the western passes of the Pyrenees. After recruiting in Gaul he crossed the Alps in 207, as his brother had done, and came into Italy with some 35,000 men. His messengers to Hannibal were caught, and the consul Claudius Nero, who faced Hannibal in the south, left his camp manned and hurried north with 7,000 picked men to join his colleague Livius Salinator at Sena. Outnumbered, betrayed by his guides and caught on the banks of the Metaurus, Hasdrubal had to fight and was killed with much of his army. Hannibal, who had known nothing of his brother's coming, fell back into Bruttium.",
+   "positions": {
+    "scipio": {
+     "at": [
+      -2.963018,
+      37.926738
+     ]
+    },
+    "hasdrubal": {
+     "at": [
+      12.939771,
+      43.818343
+     ],
+     "state": "destroyed"
+    },
+    "nero": {
+     "at": [
+      13.168562,
+      43.659101
+     ]
+    },
+    "livius": {
+     "at": [
+      13.09391,
+      43.749033
+     ]
+    },
+    "hannibal": {
+     "at": [
+      16.895494,
+      39.152566
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "scipio",
+     "type": "march",
+     "path": [
+      [
+       -1.119541,
+       37.689932
+      ],
+      [
+       -2.0,
+       37.9
+      ],
+      [
+       -2.8,
+       38.0
+      ],
+      [
+       -2.963018,
+       37.926738
+      ]
+     ]
+    },
+    {
+     "unit": "hasdrubal",
+     "type": "march",
+     "path": [
+      [
+       -3.168491,
+       38.106602
+      ],
+      [
+       -3.2,
+       39.2
+      ],
+      [
+       -2.6,
+       40.6
+      ],
+      [
+       -2.0,
+       41.8
+      ],
+      [
+       -1.6,
+       42.8
+      ],
+      [
+       -1.32,
+       43.01
+      ],
+      [
+       -0.5,
+       43.6
+      ],
+      [
+       1.4,
+       44.0
+      ],
+      [
+       3.0,
+       44.4
+      ],
+      [
+       4.75,
+       44.8
+      ],
+      [
+       5.7,
+       45.1
+      ],
+      [
+       6.6,
+       45.3
+      ],
+      [
+       7.3,
+       45.1
+      ],
+      [
+       7.67611,
+       45.07917
+      ],
+      [
+       8.7,
+       45.15
+      ],
+      [
+       9.69475,
+       45.05348
+      ],
+      [
+       10.9,
+       44.7
+      ],
+      [
+       11.8,
+       44.35
+      ],
+      [
+       12.56833,
+       44.05944
+      ],
+      [
+       12.939771,
+       43.818343
+      ]
+     ],
+     "label": "over the Pyrenees and the Alps",
+     "conjectural": true
+    },
+    {
+     "unit": "nero",
+     "type": "march",
+     "path": [
+      [
+       16.000422,
+       40.355836
+      ],
+      [
+       15.8,
+       40.9
+      ],
+      [
+       15.55,
+       41.45
+      ],
+      [
+       14.95,
+       41.95
+      ],
+      [
+       14.3,
+       42.35
+      ],
+      [
+       13.8,
+       42.9
+      ],
+      [
+       13.5,
+       43.4
+      ],
+      [
+       13.168562,
+       43.659101
+      ]
+     ],
+     "label": "7,000 picked men",
+     "conjectural": true
+    },
+    {
+     "unit": "hannibal",
+     "type": "retreat",
+     "path": [
+      [
+       15.947115,
+       41.324588
+      ],
+      [
+       15.78822,
+       40.28389
+      ],
+      [
+       16.3,
+       39.5
+      ],
+      [
+       16.895494,
+       39.152566
+      ]
+     ],
+     "label": "back into Bruttium"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.516253,
+      44.052166
+     ],
+     "text": "Hasdrubal killed, 24 June 207",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": -208,
+    "end": {
+     "year": -207,
+     "month": 6,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     5.0,
+     41.6
+    ],
+    "zoom": 4.5
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Battle of Baecula",
+     "wikidata": "Q728550",
+     "role": "Roman victory, 208"
+    },
+    {
+     "name": "Battle of the Metaurus",
+     "wikidata": "Q848056",
+     "role": "Hasdrubal killed, 207"
+    },
+    {
+     "name": "Hasdrubal Barca",
+     "wikidata": "Q311702",
+     "role": "crossed the Alps; killed"
+    },
+    {
+     "name": "Gaius Claudius Nero",
+     "wikidata": "Q441191",
+     "role": "forced march north"
+    },
+    {
+     "name": "Marcus Livius Salinator",
+     "wikidata": "Q703448",
+     "role": "consul at Sena"
+    },
+    {
+     "name": "Grumentum",
+     "wikidata": "Q1550380",
+     "role": "where Nero faced Hannibal"
+    },
+    {
+     "name": "Senigallia",
+     "wikidata": "Q124925",
+     "role": "Sena, the Roman camp"
+    }
+   ],
+   "features": {
+    "baecula": {
+     "active": true
+    },
+    "metaurus": {
+     "active": true,
+     "state": "contested"
+    },
+    "barcid-iberia": {
+     "area": [
+      [
+       -5.9215,
+       36.2663
+      ],
+      [
+       -6.1616,
+       36.1454
+      ],
+      [
+       -6.3508,
+       36.1326
+      ],
+      [
+       -6.6124,
+       36.2196
+      ],
+      [
+       -6.7748,
+       36.4067
+      ],
+      [
+       -6.7859,
+       36.6348
+      ],
+      [
+       -6.4401,
+       37.6913
+      ],
+      [
+       -6.1641,
+       37.8954
+      ],
+      [
+       -4.9606,
+       38.2589
+      ],
+      [
+       -4.768,
+       38.2846
+      ],
+      [
+       -4.4912,
+       38.2148
+      ],
+      [
+       -4.2783,
+       37.9645
+      ],
+      [
+       -4.344,
+       37.6679
+      ]
+     ]
+    },
+    "south-italy": {
+     "area": [
+      [
+       16.4162,
+       38.0963
+      ],
+      [
+       16.2673,
+       38.0295
+      ],
+      [
+       16.1389,
+       38.0452
+      ],
+      [
+       16.0686,
+       38.0859
+      ],
+      [
+       15.7718,
+       38.675
+      ],
+      [
+       15.876,
+       39.6508
+      ],
+      [
+       15.9531,
+       39.7399
+      ],
+      [
+       16.0824,
+       39.7794
+      ],
+      [
+       16.6307,
+       39.7283
+      ],
+      [
+       16.7456,
+       39.6906
+      ],
+      [
+       17.3028,
+       39.1981
+      ],
+      [
+       17.3574,
+       39.1013
+      ],
+      [
+       17.3074,
+       38.9677
+      ]
+     ],
+     "label": "Bruttium, Hannibal's last ground"
+    },
+    "scipio-spain": {
+     "line": [
+      [
+       1.2552,
+       41.1165
+      ],
+      [
+       0.8873,
+       40.9651
+      ],
+      [
+       0.5211,
+       40.8125
+      ],
+      [
+       0.3187,
+       40.5299
+      ],
+      [
+       0.118,
+       40.2469
+      ],
+      [
+       -0.081,
+       39.9636
+      ],
+      [
+       -0.2783,
+       39.68
+      ],
+      [
+       -0.3494,
+       39.49
+      ],
+      [
+       -0.42,
+       39.3
+      ],
+      [
+       -0.5104,
+       39.025
+      ],
+      [
+       -0.6,
+       38.75
+      ],
+      [
+       -0.7255,
+       38.4751
+      ],
+      [
+       -0.85,
+       38.2
+      ],
+      [
+       -0.9169,
+       37.9
+      ],
+      [
+       -0.9833,
+       37.6
+      ],
+      [
+       -1.3213,
+       37.701
+      ],
+      [
+       -1.6602,
+       37.801
+      ],
+      [
+       -2.0,
+       37.9
+      ],
+      [
+       -2.3997,
+       37.9507
+      ],
+      [
+       -2.8,
+       38.0
+      ],
+      [
+       -3.1,
+       38.0167
+      ]
+     ]
+    },
+    "hasdrubal-march": {
+     "active": true
+    },
+    "nero-march": {
+     "active": true
+    }
+   },
+   "entry": 64
+  },
+  {
+   "id": "ilipa",
+   "title": "Ilipa: Iberia lost to Carthage",
+   "time": "206–205 BC",
+   "narrative": "In 206 Scipio, with about 48,000 men, half of them Iberians, met the last great Carthaginian army in the peninsula near Ilipa: some 54,500 men and 32 elephants under Hasdrubal Gisco and Mago. He destroyed it, and Gades, the last city Carthage held in Iberia, went over to Rome. Scipio then had to put down a mutiny in his own army and a rising of Iberian chiefs who had hoped the Romans would leave with the Carthaginians. In 205 Mago tried and failed to retake New Carthage, then sailed with what was left of his forces to Genua in north-west Italy, where Gauls and Ligurians joined him.",
+   "positions": {
+    "hasdrubal": {
+     "state": "hidden"
+    },
+    "nero": {
+     "state": "hidden"
+    },
+    "livius": {
+     "state": "hidden"
+    },
+    "scipio": {
+     "at": [
+      -5.822899,
+      37.638762
+     ],
+     "state": "engaged"
+    },
+    "gisco": {
+     "at": [
+      -6.027075,
+      37.494871
+     ],
+     "state": "destroyed"
+    },
+    "mago": {
+     "at": [
+      8.93386,
+      44.281355
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "scipio",
+     "type": "march",
+     "path": [
+      [
+       -2.963018,
+       37.926738
+      ],
+      [
+       -4.0,
+       37.9
+      ],
+      [
+       -4.78,
+       37.88
+      ],
+      [
+       -5.822899,
+       37.638762
+      ]
+     ]
+    },
+    {
+     "unit": "mago",
+     "type": "sail",
+     "path": [
+      [
+       -0.869821,
+       37.474095
+      ],
+      [
+       -0.3,
+       37.75
+      ],
+      [
+       1.0,
+       38.4
+      ],
+      [
+       2.0,
+       38.9
+      ],
+      [
+       2.0,
+       39.3
+      ],
+      [
+       3.5,
+       40.6
+      ],
+      [
+       5.5,
+       42.4
+      ],
+      [
+       7.6,
+       43.5
+      ],
+      [
+       8.93386,
+       44.281355
+      ]
+     ],
+     "label": "205: to Genua",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -206,
+    "end": {
+     "year": -205
+    }
+   },
+   "camera": {
+    "center": [
+     0.5,
+     39.6
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Battle of Ilipa",
+     "wikidata": "Q1055755",
+     "role": "Roman victory, 206"
+    },
+    {
+     "name": "Hasdrubal Gisco",
+     "wikidata": "Q452048",
+     "role": "beaten at Ilipa"
+    },
+    {
+     "name": "Mago Barca",
+     "wikidata": "Q335604",
+     "role": "sailed to Genua, 205"
+    },
+    {
+     "name": "Cádiz",
+     "wikidata": "Q15682",
+     "role": "Gades, went over to Rome"
+    },
+    {
+     "name": "Genoa",
+     "wikidata": "Q1449",
+     "role": "Genua, where Mago landed"
+    }
+   ],
+   "features": {
+    "metaurus": {
+     "state": null
+    },
+    "ilipa": {
+     "active": true,
+     "state": "contested"
+    },
+    "barcid-iberia": {
+     "active": false
+    },
+    "roman-ebro": {
+     "active": false
+    },
+    "roman-iberia": {
+     "active": true
+    },
+    "gades": {
+     "state": "captured",
+     "held_by": "rome",
+     "label": "Gades (went over to Rome, 206)"
+    },
+    "scipio-spain": {
+     "line": [
+      [
+       1.2552,
+       41.1165
+      ],
+      [
+       0.8873,
+       40.9651
+      ],
+      [
+       0.5211,
+       40.8125
+      ],
+      [
+       0.3187,
+       40.5299
+      ],
+      [
+       0.118,
+       40.2469
+      ],
+      [
+       -0.081,
+       39.9636
+      ],
+      [
+       -0.2783,
+       39.68
+      ],
+      [
+       -0.3494,
+       39.49
+      ],
+      [
+       -0.42,
+       39.3
+      ],
+      [
+       -0.5104,
+       39.025
+      ],
+      [
+       -0.6,
+       38.75
+      ],
+      [
+       -0.7255,
+       38.4751
+      ],
+      [
+       -0.85,
+       38.2
+      ],
+      [
+       -0.9169,
+       37.9
+      ],
+      [
+       -0.9833,
+       37.6
+      ],
+      [
+       -1.3213,
+       37.701
+      ],
+      [
+       -1.6602,
+       37.801
+      ],
+      [
+       -2.0,
+       37.9
+      ],
+      [
+       -2.3997,
+       37.9507
+      ],
+      [
+       -2.8,
+       38.0
+      ],
+      [
+       -3.1,
+       38.0167
+      ],
+      [
+       -3.5504,
+       37.9592
+      ],
+      [
+       -4.0,
+       37.9
+      ],
+      [
+       -4.3901,
+       37.8906
+      ],
+      [
+       -4.78,
+       37.88
+      ],
+      [
+       -5.1666,
+       37.7709
+      ],
+      [
+       -5.552,
+       37.6605
+      ],
+      [
+       -5.9363,
+       37.5488
+      ]
+     ]
+    },
+    "hasdrubal-march": {
+     "active": false
+    },
+    "nero-march": {
+     "active": false
+    },
+    "mago-205": {
+     "active": true
+    }
+   },
+   "entry": 66
+  },
+  {
+   "id": "africa",
+   "title": "Scipio in Africa",
+   "time": "204–203 BC",
+   "narrative": "Given command in Sicily and leave to raise volunteers, Scipio crossed to Africa in the summer of 204 and landed at Cape Farina, north of Utica, where the Numidian prince Masinissa, driven out by his rival Syphax, joined him. Utica held out, and in the spring of 203 Scipio set fire to the camps of Syphax and Hasdrubal Gisco by night and scattered both armies; a month or two later he beat their rebuilt force on the Great Plains by the Bagradas. Syphax was run down and captured, and Cirta, his capital, surrendered to Masinissa, who took most of his kingdom. Carthage opened talks and recalled its generals from Italy. Mago died of his wounds at sea; Hannibal sailed from Croton to Leptis Minor with 15,000 to 20,000 veterans.",
+   "positions": {
+    "mago": {
+     "state": "hidden"
+    },
+    "gisco": {
+     "state": "hidden"
+    },
+    "scipio": {
+     "state": "hidden"
+    },
+    "scipio-africa": {
+     "at": [
+      9.156829,
+      36.653959
+     ],
+     "state": "ready"
+    },
+    "masinissa": {
+     "at": [
+      6.745962,
+      36.457432
+     ]
+    },
+    "syphax": {
+     "at": [
+      6.544929,
+      36.295554
+     ],
+     "state": "captured",
+     "by": "rome"
+    },
+    "hannibal": {
+     "at": [
+      10.830802,
+      35.738616
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "scipio-africa",
+     "type": "sail",
+     "path": [
+      [
+       12.661795,
+       37.762087
+      ],
+      [
+       11.6,
+       37.55
+      ],
+      [
+       10.2788,
+       37.1799
+      ],
+      [
+       10.15,
+       37.1
+      ],
+      [
+       10.06226,
+       37.05653
+      ],
+      [
+       9.6,
+       36.85
+      ],
+      [
+       9.156829,
+       36.653959
+      ]
+     ],
+     "label": "204: to Cape Farina; 203: the Great Plains"
+    },
+    {
+     "unit": "masinissa",
+     "type": "pursuit",
+     "path": [
+      [
+       10.120775,
+       37.107954
+      ],
+      [
+       9.6,
+       36.85
+      ],
+      [
+       9.0,
+       36.6
+      ],
+      [
+       7.8,
+       36.45
+      ],
+      [
+       6.745962,
+       36.457432
+      ]
+     ],
+     "label": "pursues Syphax to Cirta",
+     "conjectural": true
+    },
+    {
+     "unit": "hannibal",
+     "type": "sail",
+     "path": [
+      [
+       16.895494,
+       39.152566
+      ],
+      [
+       16.9,
+       38.6
+      ],
+      [
+       16.3,
+       37.85
+      ],
+      [
+       15.4,
+       36.6
+      ],
+      [
+       13.5,
+       36.3
+      ],
+      [
+       12.3,
+       36.1
+      ],
+      [
+       11.3,
+       35.75
+      ],
+      [
+       10.830802,
+       35.738616
+      ]
+     ],
+     "label": "recalled, 203"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      10.174951,
+      36.8317
+     ],
+     "text": "Night attack: the camps burned, spring 203",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": -204,
+    "month": 6,
+    "end": {
+     "year": -203
+    }
+   },
+   "camera": {
+    "center": [
+     11.5,
+     37.6
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "show": true
+    },
+    {
+     "name": "Massylii",
+     "wikidata": "Q603588",
+     "role": "Masinissa's people",
+     "show": true
+    },
+    {
+     "name": "Masaesyli",
+     "wikidata": "Q1288728",
+     "role": "Syphax's kingdom",
+     "show": true
+    },
+    {
+     "name": "Masinissa",
+     "wikidata": "Q314685",
+     "role": "joined Scipio"
+    },
+    {
+     "name": "Syphax",
+     "wikidata": "Q353141",
+     "role": "captured, 203"
+    },
+    {
+     "name": "Battle of Utica",
+     "wikidata": "Q2888065",
+     "role": "camps burned, spring 203"
+    },
+    {
+     "name": "Battle of the Great Plains",
+     "wikidata": "Q1353773",
+     "role": "Roman victory, 203"
+    },
+    {
+     "name": "Battle of Cirta",
+     "wikidata": "Q1660792",
+     "role": "Syphax taken"
+    },
+    {
+     "name": "Utica",
+     "wikidata": "Q166523",
+     "role": "besieged, held out"
+    },
+    {
+     "name": "Leptis Parva",
+     "wikidata": "Q1820152",
+     "role": "Leptis Minor, where Hannibal landed"
+    }
+   ],
+   "features": {
+    "ilipa": {
+     "state": null
+    },
+    "great-plains": {
+     "active": true,
+     "state": "contested"
+    },
+    "utica": {
+     "active": true,
+     "state": "contested"
+    },
+    "south-italy": {
+     "active": false
+    },
+    "gallic-allies": {
+     "active": false
+    },
+    "scipio-spain": {
+     "active": false
+    },
+    "mago-205": {
+     "active": false
+    },
+    "scipio-africa": {
+     "active": true
+    },
+    "hannibal-recall": {
+     "active": true,
+     "line": [
+      [
+       17.1272,
+       39.0806
+      ],
+      [
+       16.9,
+       38.6
+      ],
+      [
+       16.3,
+       37.85
+      ],
+      [
+       15.8463,
+       37.2259
+      ],
+      [
+       15.4,
+       36.6
+      ],
+      [
+       14.4482,
+       36.4538
+      ],
+      [
+       13.5,
+       36.3
+      ],
+      [
+       12.8992,
+       36.2015
+      ],
+      [
+       12.3,
+       36.1
+      ],
+      [
+       11.3,
+       35.75
+      ],
+      [
+       10.8972,
+       35.6667
+      ]
+     ]
+    }
+   },
+   "entry": 69
+  },
+  {
+   "id": "zama",
+   "title": "Zama and the peace",
+   "time": "October 202 – 201 BC",
+   "narrative": "With Hannibal home, Carthage rejected the draft peace, and Scipio began storming the towns of its hinterland and selling their people. Hannibal, reinforced at Hadrumetum by 2,000 Numidian horsemen, marched inland for five days and camped near Zama, close to the Romans, whom Masinissa had just joined with 10,000 Numidians. In October 202 his 80 elephants failed to break the Roman lines, the Roman and Numidian cavalry drove his horsemen off and returned to fall on the rear of his infantry, and his army was destroyed; Hannibal himself escaped. By the peace accepted in 201 Carthage gave up every territory outside Africa and some within it, surrendered its elephants and all but ten warships, and agreed to pay 10,000 talents over fifty years.",
+   "positions": {
+    "syphax": {
+     "state": "hidden"
+    },
+    "hannibal": {
+     "at": [
+      9.516122,
+      36.226944
+     ],
+     "state": "routed"
+    },
+    "scipio-africa": {
+     "at": [
+      9.382218,
+      36.370836
+     ],
+     "state": "engaged"
+    },
+    "masinissa": {
+     "at": [
+      9.292949,
+      36.29889
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hannibal",
+     "type": "march",
+     "path": [
+      [
+       10.830802,
+       35.738616
+      ],
+      [
+       10.63889,
+       35.82444
+      ],
+      [
+       10.0,
+       36.05
+      ],
+      [
+       9.516122,
+       36.226944
+      ]
+     ]
+    },
+    {
+     "unit": "scipio-africa",
+     "type": "march",
+     "path": [
+      [
+       9.156829,
+       36.653959
+      ],
+      [
+       9.25,
+       36.45
+      ],
+      [
+       9.382218,
+       36.370836
+      ]
+     ]
+    },
+    {
+     "unit": "masinissa",
+     "type": "march",
+     "path": [
+      [
+       6.745962,
+       36.457432
+      ],
+      [
+       8.0,
+       36.35
+      ],
+      [
+       9.292949,
+       36.29889
+      ]
+     ],
+     "label": "10,000 Numidians"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      9.672343,
+      36.568686
+     ],
+     "text": "Hannibal's last battle: his army destroyed",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": -202,
+    "month": 10,
+    "end": {
+     "year": -201
+    }
+   },
+   "camera": {
+    "center": [
+     7.0,
+     39.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "role": "victor; Iberia gained",
+     "show": true
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "role": "confined to Africa",
+     "show": true
+    },
+    {
+     "name": "Battle of Zama",
+     "wikidata": "Q200056",
+     "role": "Roman victory, October 202"
+    },
+    {
+     "name": "Hannibal",
+     "wikidata": "Q36456",
+     "role": "escaped the field; backed the peace"
+    },
+    {
+     "name": "Scipio Africanus",
+     "wikidata": "Q2253",
+     "role": "victor; awarded the name Africanus"
+    },
+    {
+     "name": "Masinissa",
+     "wikidata": "Q314685",
+     "role": "brought 10,000 Numidians"
+    },
+    {
+     "name": "Hadrumetum",
+     "wikidata": "Q2736539",
+     "role": "Hannibal's base"
+    },
+    {
+     "name": "Zama Regia",
+     "wikidata": "Q1892445",
+     "role": "town near the battlefield"
+    }
+   ],
+   "features": {
+    "great-plains": {
+     "state": null
+    },
+    "utica": {
+     "state": null
+    },
+    "zama": {
+     "active": true,
+     "state": "contested"
+    },
+    "hannibal-recall": {
+     "line": [
+      [
+       17.1272,
+       39.0806
+      ],
+      [
+       17.0132,
+       38.8404
+      ],
+      [
+       16.9,
+       38.6
+      ],
+      [
+       16.6986,
+       38.3503
+      ],
+      [
+       16.4986,
+       38.1003
+      ],
+      [
+       16.3,
+       37.85
+      ],
+      [
+       16.1176,
+       37.6005
+      ],
+      [
+       15.9364,
+       37.3508
+      ],
+      [
+       15.7564,
+       37.1008
+      ],
+      [
+       15.5776,
+       36.8505
+      ],
+      [
+       15.4,
+       36.6
+      ],
+      [
+       15.0188,
+       36.5424
+      ],
+      [
+       14.6382,
+       36.4836
+      ],
+      [
+       14.2582,
+       36.4236
+      ],
+      [
+       13.8788,
+       36.3624
+      ],
+      [
+       13.5,
+       36.3
+      ],
+      [
+       13.0993,
+       36.2347
+      ],
+      [
+       12.6993,
+       36.168
+      ],
+      [
+       12.3,
+       36.1
+      ],
+      [
+       11.9657,
+       35.9843
+      ],
+      [
+       11.6323,
+       35.8676
+      ],
+      [
+       11.3,
+       35.75
+      ],
+      [
+       10.8972,
+       35.6667
+      ],
+      [
+       10.6389,
+       35.8244
+      ],
+      [
+       10.3199,
+       35.9376
+      ],
+      [
+       10.0,
+       36.05
+      ],
+      [
+       9.725,
+       36.1748
+      ],
+      [
+       9.4492,
+       36.2989
+      ]
+     ]
+    }
+   },
+   "entry": 74
+  }
+ ]
+}

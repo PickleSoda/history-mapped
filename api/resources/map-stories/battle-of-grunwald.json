@@ -1,0 +1,1131 @@
+{
+ "schema": 3,
+ "slug": "battle-of-grunwald",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Grunwald",
+  "wikidata": "Q33570"
+ },
+ "title": "Battle of Grunwald",
+ "date_label": "15 July 1410",
+ "year": 1410,
+ "intro": "On 15 July 1410 the combined army of the Kingdom of Poland and the Grand Duchy of Lithuania met the army of the Teutonic Order in open country between the villages of Grunwald, Tannenberg and Ludwigsdorf in Prussia. The allies, led by King Jagiello with Grand Duke Vytautas commanding in the field, had crossed the Vistula, swung east round the Drewenz line and marched on the Order's capital at Marienburg. Grand Master Ulrich von Jungingen blocked the way. After a day of hard fighting the Order's leadership was destroyed and its army routed, one of the largest battles of medieval Europe.",
+ "outcome": "Decisive Polish-Lithuanian victory; the Grand Master and most of the Order's leaders were killed.",
+ "uncertainty": "No source gives reliable troop numbers; estimates range from 16,000-39,000 for the allies and 11,000-27,000 for the Order. Exact line positions, unit widths, the camp location and the timings are reconstructed from the mainstream account and marked conjectural. Whether the Lithuanian retreat was a planned feint or a real rout is disputed. The woods and open-ground outlines are schematic.",
+ "sources": [
+  {
+   "title": "Battle of Grunwald - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Grunwald",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "pl",
+   "name": "Poland and Lithuania",
+   "color": "#dc2626",
+   "polity": {
+    "name": "Crown of the Kingdom of Poland",
+    "wikidata": "Q171348"
+   },
+   "commanders": [
+    {
+     "name": "Wladyslaw II Jagiello",
+     "wikidata": "Q54049",
+     "role": "King, supreme commander"
+    },
+    {
+     "name": "Vytautas",
+     "wikidata": "Q218186",
+     "role": "Grand Duke of Lithuania"
+    }
+   ],
+   "strength": "16,000-39,000 (estimates)",
+   "losses": "Unknown; Polish losses described as small"
+  },
+  {
+   "id": "tt",
+   "name": "Teutonic Order",
+   "color": "#111827",
+   "polity": {
+    "name": "State of the Teutonic Order",
+    "wikidata": "Q156020"
+   },
+   "commanders": [
+    {
+     "name": "Ulrich von Jungingen",
+     "wikidata": "Q330895",
+     "role": "Grand Master, killed"
+    }
+   ],
+   "strength": "11,000-27,000 (estimates)",
+   "losses": "203-211 of 270 brothers killed; thousands captured"
+  }
+ ],
+ "units": [
+  {
+   "id": "pl-left",
+   "side": "pl",
+   "kind": "heavy_cavalry",
+   "label": "Polish heavy cavalry"
+  },
+  {
+   "id": "pl-centre",
+   "side": "pl",
+   "kind": "heavy_cavalry",
+   "label": "Mercenaries and Polish centre"
+  },
+  {
+   "id": "smolensk",
+   "side": "pl",
+   "kind": "heavy_cavalry",
+   "label": "Smolensk banners"
+  },
+  {
+   "id": "lt-horse",
+   "side": "pl",
+   "kind": "light_cavalry",
+   "label": "Lithuanian light cavalry"
+  },
+  {
+   "id": "tatars",
+   "side": "pl",
+   "kind": "horse_archers",
+   "label": "Tatars under Jalal al-Din"
+  },
+  {
+   "id": "pl-second",
+   "side": "pl",
+   "kind": "heavy_cavalry",
+   "label": "Polish second line"
+  },
+  {
+   "id": "pl-third",
+   "side": "pl",
+   "kind": "heavy_cavalry",
+   "label": "Polish third line"
+  },
+  {
+   "id": "jagiello",
+   "side": "pl",
+   "kind": "commander",
+   "label": "Jagiello"
+  },
+  {
+   "id": "vytautas",
+   "side": "pl",
+   "kind": "commander",
+   "label": "Vytautas"
+  },
+  {
+   "id": "tt-left",
+   "side": "tt",
+   "kind": "heavy_cavalry",
+   "label": "Wallenrode's left wing"
+  },
+  {
+   "id": "tt-centre",
+   "side": "tt",
+   "kind": "heavy_cavalry",
+   "label": "Lichtenstein's centre"
+  },
+  {
+   "id": "tt-right",
+   "side": "tt",
+   "kind": "heavy_cavalry",
+   "label": "Teutonic right"
+  },
+  {
+   "id": "tt-reserve",
+   "side": "tt",
+   "kind": "heavy_cavalry",
+   "label": "Grand Master's 16 banners"
+  },
+  {
+   "id": "tt-mercs",
+   "side": "tt",
+   "kind": "heavy_infantry",
+   "label": "Mercenaries and guest crusaders"
+  },
+  {
+   "id": "tt-guns",
+   "side": "tt",
+   "kind": "artillery",
+   "label": "Bombards"
+  },
+  {
+   "id": "tt-camp",
+   "side": "tt",
+   "kind": "camp",
+   "label": "Teutonic camp and wagons"
+  },
+  {
+   "id": "jungingen",
+   "side": "tt",
+   "kind": "commander",
+   "label": "von Jungingen"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "grunwald",
+   "kind": "village",
+   "label": "Grunwald",
+   "at": [
+    20.09153,
+    53.48527
+   ]
+  },
+  {
+   "id": "stebark",
+   "kind": "village",
+   "label": "Tannenberg (Stebark)",
+   "at": [
+    20.13355,
+    53.49537
+   ]
+  },
+  {
+   "id": "lodwigowo",
+   "kind": "village",
+   "label": "Ludwigsdorf (Lodwigowo)",
+   "at": [
+    20.11929,
+    53.46961
+   ]
+  },
+  {
+   "id": "faulen",
+   "kind": "label",
+   "label": "Faulen See",
+   "at": [
+    20.17921,
+    53.47613
+   ]
+  },
+  {
+   "id": "forest",
+   "kind": "woods",
+   "label": "Forest",
+   "area": [
+    [
+     20.097057,
+     53.476478
+    ],
+    [
+     20.097283,
+     53.477296
+    ],
+    [
+     20.09701,
+     53.478163
+    ],
+    [
+     20.096257,
+     53.47902
+    ],
+    [
+     20.095074,
+     53.479809
+    ],
+    [
+     20.093542,
+     53.480475
+    ],
+    [
+     20.091766,
+     53.480974
+    ],
+    [
+     20.089867,
+     53.481271
+    ],
+    [
+     20.087974,
+     53.481346
+    ],
+    [
+     20.086216,
+     53.481195
+    ],
+    [
+     20.084713,
+     53.480827
+    ],
+    [
+     20.083567,
+     53.480267
+    ],
+    [
+     20.082857,
+     53.479554
+    ],
+    [
+     20.082631,
+     53.478736
+    ],
+    [
+     20.082904,
+     53.477869
+    ],
+    [
+     20.083657,
+     53.477012
+    ],
+    [
+     20.08484,
+     53.476223
+    ],
+    [
+     20.086372,
+     53.475557
+    ],
+    [
+     20.088148,
+     53.475058
+    ],
+    [
+     20.090047,
+     53.474761
+    ],
+    [
+     20.09194,
+     53.474686
+    ],
+    [
+     20.093698,
+     53.474837
+    ],
+    [
+     20.095201,
+     53.475205
+    ],
+    [
+     20.096347,
+     53.475765
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "deploy",
+   "title": "The armies form on the field",
+   "time": "Morning, 15 July",
+   "narrative": "After days of marching, the Polish-Lithuanian host, which had swung east to avoid the fortified Drewenz crossing, met the Teutonic army in the open ground among Grunwald, Tannenberg and Ludwigsdorf. The Poles and Lithuanians stood in three lines, Polish heavy cavalry on the left, mercenaries in the middle and Vytautas's Lithuanian light horse on the right. The Order had formed first and set its best heavy cavalry under the Grand Marshal against the Lithuanians. The exact line is reconstructed.",
+   "positions": {
+    "pl-left": {
+     "at": [
+      20.130547,
+      53.475218
+     ],
+     "facing": 289,
+     "width": 635,
+     "depth": 70,
+     "conjectural": true
+    },
+    "pl-centre": {
+     "at": [
+      20.133381,
+      53.480164
+     ],
+     "facing": 289,
+     "width": 508,
+     "depth": 70,
+     "conjectural": true
+    },
+    "smolensk": {
+     "at": [
+      20.135286,
+      53.483491
+     ],
+     "facing": 289,
+     "width": 254,
+     "depth": 70,
+     "conjectural": true
+    },
+    "lt-horse": {
+     "at": [
+      20.137501,
+      53.487357
+     ],
+     "facing": 289,
+     "width": 634,
+     "depth": 70,
+     "conjectural": true
+    },
+    "tatars": {
+     "at": [
+      20.139716,
+      53.491222
+     ],
+     "facing": 289,
+     "width": 254,
+     "depth": 70,
+     "conjectural": true
+    },
+    "pl-second": {
+     "facing": 289,
+     "width": 1100,
+     "depth": 60,
+     "at": [
+      20.136453,
+      53.479534
+     ],
+     "conjectural": true
+    },
+    "pl-third": {
+     "facing": 289,
+     "width": 700,
+     "depth": 60,
+     "at": [
+      20.139454,
+      53.478919
+     ],
+     "conjectural": true
+    },
+    "tt-left": {
+     "at": [
+      20.127035,
+      53.490518
+     ],
+     "facing": 109,
+     "width": 922,
+     "depth": 70,
+     "conjectural": true
+    },
+    "tt-centre": {
+     "at": [
+      20.122865,
+      53.483241
+     ],
+     "facing": 109,
+     "width": 768,
+     "depth": 70,
+     "conjectural": true
+    },
+    "tt-right": {
+     "at": [
+      20.119446,
+      53.477272
+     ],
+     "facing": 109,
+     "width": 615,
+     "depth": 70,
+     "conjectural": true
+    },
+    "tt-guns": {
+     "facing": 109,
+     "width": 400,
+     "shape": "line",
+     "depth": 10,
+     "at": [
+      20.124294,
+      53.482948
+     ],
+     "conjectural": true
+    },
+    "tt-mercs": {
+     "facing": 109,
+     "width": 900,
+     "depth": 60,
+     "at": [
+      20.119936,
+      53.483841
+     ],
+     "conjectural": true
+    },
+    "tt-camp": {
+     "at": [
+      20.096003,
+      53.483862
+     ],
+     "facing": 110,
+     "width": 250,
+     "depth": 120,
+     "conjectural": true
+    },
+    "jagiello": {
+     "with": "pl-third"
+    },
+    "vytautas": {
+     "with": "lt-horse"
+    },
+    "jungingen": {
+     "with": "tt-centre"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      20.107339,
+      53.483412
+     ],
+     "text": "Teuton line stands in full armour",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "title": "Waiting in the sun",
+   "time": "Late morning",
+   "narrative": "The Order hoped to provoke its enemies into attacking first, and its armoured men stood for hours in the summer heat. One chronicle says pits were dug in front of them, though this is uncertain. The Teutonic bombards got off only two shots before light rain dampened the powder. While the Polish king delayed, the Grand Master sent heralds with two swords to the Polish and Lithuanian leaders, a taunt that became the famous Grunwald Swords. The gesture stung and pushed the allies to commit.",
+   "positions": {
+    "tt-guns": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "tt-guns",
+     "type": "fire",
+     "path": [
+      [
+       20.124294,
+       53.482948
+      ],
+      [
+       20.133381,
+       53.480164
+      ]
+     ],
+     "label": "two shots"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.120186,
+      53.483862
+     ],
+     "text": "Heralds bring the two swords",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "lt-attack",
+   "title": "Vytautas attacks the Teutonic left",
+   "time": "Midday",
+   "narrative": "Vytautas, backed by Polish banners, led the Lithuanian and Tatar horse against the Teutonic left, where Wallenrode's heavy cavalry stood. The fighting lasted more than an hour and the light horse took heavy punishment from the armoured knights.",
+   "positions": {
+    "lt-horse": {
+     "at": [
+      20.129323,
+      53.492427
+     ],
+     "state": "engaged"
+    },
+    "tatars": {
+     "at": [
+      20.125879,
+      53.486475
+     ],
+     "state": "engaged"
+    },
+    "tt-left": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "lt-horse",
+     "type": "attack",
+     "path": [
+      [
+       20.137501,
+       53.487357
+      ],
+      [
+       20.129323,
+       53.492427
+      ]
+     ]
+    },
+    {
+     "unit": "tatars",
+     "type": "attack",
+     "path": [
+      [
+       20.139716,
+       53.491222
+      ],
+      [
+       20.125879,
+       53.486475
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.128179,
+      53.491473
+     ],
+     "text": "Lithuanians hit the Order's left",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "retreat",
+   "title": "The Lithuanian retreat",
+   "time": "Early afternoon",
+   "narrative": "The Lithuanian light cavalry broke away in a general retreat. Dlugosz called it a rout, but many historians now see a planned feigned retreat in the steppe manner, an idea supported by a German letter warning a later Grand Master of such tricks. Turnbull doubts it, since the Lithuanians returned so late. Much of the Teutonic left broke formation and chased them, plundering as they went. Six banners did not follow but turned against the Poles.",
+   "positions": {
+    "lt-horse": {
+     "at": [
+      20.150486,
+      53.498722
+     ],
+     "state": "wavering",
+     "facing": 70
+    },
+    "tatars": {
+     "at": [
+      20.147039,
+      53.495468
+     ],
+     "state": "wavering",
+     "facing": 70
+    },
+    "tt-left": {
+     "at": [
+      20.157267,
+      53.502209
+     ],
+     "state": "ready",
+     "facing": 70,
+     "width": 700
+    }
+   },
+   "moves": [
+    {
+     "unit": "lt-horse",
+     "type": "retreat",
+     "path": [
+      [
+       20.129323,
+       53.492427
+      ],
+      [
+       20.150486,
+       53.498722
+      ]
+     ]
+    },
+    {
+     "unit": "tatars",
+     "type": "retreat",
+     "path": [
+      [
+       20.125879,
+       53.486475
+      ],
+      [
+       20.147039,
+       53.495468
+      ]
+     ]
+    },
+    {
+     "unit": "tt-left",
+     "type": "pursuit",
+     "path": [
+      [
+       20.127035,
+       53.490518
+      ],
+      [
+       20.157267,
+       53.502209
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.151926,
+      53.4996
+     ],
+     "text": "Pursuit of the retreating horse",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "poles-clash",
+   "title": "Teutons hit the Polish right",
+   "time": "Afternoon",
+   "narrative": "Under Grand Komtur Kuno von Lichtenstein the Teutonic centre pressed the Polish line. The Order seemed to gain ground, and the royal banner of Krakow was lost, though it was soon recaptured. Jagiello committed his second line.",
+   "positions": {
+    "tt-centre": {
+     "at": [
+      20.132324,
+      53.480381
+     ],
+     "state": "engaged"
+    },
+    "pl-centre": {
+     "state": "engaged"
+    },
+    "pl-left": {
+     "state": "engaged"
+    },
+    "tt-right": {
+     "at": [
+      20.12826,
+      53.473309
+     ],
+     "state": "engaged"
+    },
+    "pl-second": {
+     "at": [
+      20.136825,
+      53.479459
+     ],
+     "width": 700
+    }
+   },
+   "moves": [
+    {
+     "unit": "tt-centre",
+     "type": "attack",
+     "path": [
+      [
+       20.122865,
+       53.483241
+      ],
+      [
+       20.132324,
+       53.480381
+      ]
+     ]
+    },
+    {
+     "unit": "tt-right",
+     "type": "attack",
+     "path": [
+      [
+       20.119446,
+       53.477272
+      ],
+      [
+       20.12826,
+       53.473309
+      ]
+     ]
+    },
+    {
+     "unit": "pl-second",
+     "type": "advance",
+     "path": [
+      [
+       20.136453,
+       53.479534
+      ],
+      [
+       20.136825,
+       53.479459
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.133381,
+      53.480164
+     ],
+     "text": "Krakow banner lost, then retaken",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "jungingen",
+   "title": "The Grand Master commits his reserve",
+   "time": "Mid-afternoon",
+   "narrative": "Ulrich von Jungingen himself led sixteen banners, nearly a third of the Teutonic strength, against the Polish right. Jagiello answered by committing his last reserve, the third line. The melee reached the royal command, where a Teutonic knight charged at the king and Zbigniew Olesnicki saved him. For the Order this was the last chance to win.",
+   "positions": {
+    "tt-reserve": {
+     "at": [
+      20.135911,
+      53.479646
+     ],
+     "width": 600,
+     "depth": 60,
+     "facing": 109,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "pl-third": {
+     "at": [
+      20.140269,
+      53.485411
+     ],
+     "width": 450,
+     "state": "engaged"
+    },
+    "pl-second": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "tt-reserve",
+     "type": "attack",
+     "path": [
+      [
+       20.12779,
+       53.480381
+      ],
+      [
+       20.135911,
+       53.479646
+      ]
+     ]
+    },
+    {
+     "unit": "pl-third",
+     "type": "attack",
+     "path": [
+      [
+       20.139454,
+       53.478919
+      ],
+      [
+       20.140269,
+       53.485411
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.140269,
+      53.485411
+     ],
+     "text": "Knight charges the king",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "return",
+   "title": "The Lithuanians return",
+   "time": "Late afternoon",
+   "narrative": "The Lithuanians had regrouped and came back, striking the Order's rear and flank. The Teutonic knights, by then outnumbered by the mass of Polish horse and fresh Lithuanian riders, were being pressed together. Jungingen tried to break through but was surrounded.",
+   "positions": {
+    "lt-horse": {
+     "at": [
+      20.129111,
+      53.483693
+     ],
+     "state": "engaged",
+     "facing": 110
+    },
+    "tatars": {
+     "at": [
+      20.130622,
+      53.48819
+     ],
+     "state": "engaged",
+     "facing": 110
+    },
+    "tt-left": {
+     "at": [
+      20.143659,
+      53.497712
+     ],
+     "state": "engaged",
+     "facing": 250
+    },
+    "smolensk": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "lt-horse",
+     "type": "charge",
+     "path": [
+      [
+       20.150486,
+       53.498722
+      ],
+      [
+       20.129111,
+       53.483693
+      ]
+     ]
+    },
+    {
+     "unit": "tatars",
+     "type": "charge",
+     "path": [
+      [
+       20.147039,
+       53.495468
+      ],
+      [
+       20.130622,
+       53.48819
+      ]
+     ]
+    },
+    {
+     "unit": "tt-left",
+     "type": "retreat",
+     "path": [
+      [
+       20.157267,
+       53.502209
+      ],
+      [
+       20.143659,
+       53.497712
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.129866,
+      53.483243
+     ],
+     "text": "Lithuanian horse in the rear",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "title": "Death of the Grand Master",
+   "time": "Late afternoon",
+   "narrative": "Von Jungingen was killed in the press, struck by a lance according to the Cronica conflictus, though Dlugosz names a different killer. Wallenrode and Lichtenstein fell too. With the leaders gone and the ring closing, the Teutonic formations dissolved and men ran for the camp.",
+   "positions": {
+    "tt-reserve": {
+     "state": "destroyed"
+    },
+    "jungingen": {
+     "state": "killed"
+    },
+    "tt-centre": {
+     "at": [
+      20.126279,
+      53.479032
+     ],
+     "state": "routed",
+     "facing": 250
+    },
+    "tt-right": {
+     "at": [
+      20.122216,
+      53.47196
+     ],
+     "state": "routed",
+     "facing": 250
+    },
+    "tt-mercs": {
+     "state": "routed",
+     "at": [
+      20.110868,
+      53.482942
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tt-centre",
+     "type": "rout",
+     "path": [
+      [
+       20.132324,
+       53.480381
+      ],
+      [
+       20.126279,
+       53.479032
+      ]
+     ]
+    },
+    {
+     "unit": "tt-right",
+     "type": "rout",
+     "path": [
+      [
+       20.12826,
+       53.473309
+      ],
+      [
+       20.122216,
+       53.47196
+      ]
+     ]
+    },
+    {
+     "unit": "tt-mercs",
+     "type": "rout",
+     "path": [
+      [
+       20.119936,
+       53.483841
+      ],
+      [
+       20.110868,
+       53.482942
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.135911,
+      53.479646
+     ],
+     "text": "Ulrich von Jungingen is killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "camp",
+   "title": "The wagon fort falls",
+   "time": "Evening",
+   "narrative": "Routed units fell back to the camp near Grunwald. The camp followers turned on their masters and joined the hunt. The knights tried a wagon fort, but it was broken quickly, and according to the Cronica conflictus more knights died there than on the field. In all the battle lasted about ten hours.",
+   "positions": {
+    "tt-camp": {
+     "state": "burning"
+    },
+    "pl-second": {
+     "at": [
+      20.105071,
+      53.485211
+     ],
+     "facing": 250
+    },
+    "pl-left": {
+     "at": [
+      20.105071,
+      53.480714
+     ],
+     "facing": 250
+    },
+    "tt-centre": {
+     "at": [
+      20.09827,
+      53.485211
+     ],
+     "state": "destroyed"
+    },
+    "tt-right": {
+     "at": [
+      20.099026,
+      53.481614
+     ],
+     "state": "destroyed"
+    },
+    "tt-mercs": {
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "pl-second",
+     "type": "pursuit",
+     "path": [
+      [
+       20.136825,
+       53.479459
+      ],
+      [
+       20.105071,
+       53.485211
+      ]
+     ]
+    },
+    {
+     "unit": "pl-left",
+     "type": "pursuit",
+     "path": [
+      [
+       20.130547,
+       53.475218
+      ],
+      [
+       20.105071,
+       53.480714
+      ]
+     ]
+    },
+    {
+     "unit": "tt-centre",
+     "type": "rout",
+     "path": [
+      [
+       20.126279,
+       53.479032
+      ],
+      [
+       20.09827,
+       53.485211
+      ]
+     ]
+    },
+    {
+     "unit": "tt-right",
+     "type": "rout",
+     "path": [
+      [
+       20.122216,
+       53.47196
+      ],
+      [
+       20.099026,
+       53.481614
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.096003,
+      53.483862
+     ],
+     "text": "Wagon fort overrun",
+     "kind": "capture"
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "title": "The field after the battle",
+   "time": "16 July onward",
+   "narrative": "Of about 270 brothers of the Order who fought, 203 to 211 died, including the Grand Master, Grand Marshal and Grand Komtur. Several thousand captives were taken; most commoners and mercenaries were released on condition of reporting to Krakow on 11 November. Only 1,427 men reported back to Marienburg for pay. The bodies of Jungingen and the senior men went to Marienburg and the rest were buried at Tannenberg or in mass graves. Polish losses were described as small.",
+   "positions": {
+    "tt-left": {
+     "state": "destroyed"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      20.126987,
+      53.487009
+     ],
+     "text": "Jungingen's body taken to Marienburg 19 July",
+     "kind": "event"
+    }
+   ]
+  }
+ ]
+}

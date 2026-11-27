@@ -1,0 +1,1912 @@
+{
+ "schema": 3,
+ "slug": "battle-of-borodino",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Borodino",
+  "wikidata": "Q184320"
+ },
+ "title": "Battle of Borodino",
+ "date_label": "7 September 1812",
+ "year": 1812,
+ "intro": "Borodino was the bloodiest single day of the Napoleonic Wars. On 7 September 1812, about 110 km\n            west of Moscow, Napoleon's Grande Armee met Kutuzov's Russians who had at last turned to defend the\n            road to the capital. The Russians held an arc behind the Kolocha stream, with earthworks at the\n            Raevsky redoubt and the three flèches. Napoleon broke the left and took the centre by afternoon\n            but could not destroy the army, and he would not risk his Guard. Both sides lost tens of thousands.",
+ "outcome": "Tactical French gain of the field at huge cost; Russians retreated intact and Moscow fell a week later.",
+ "uncertainty": "Strengths and losses are disputed; the infobox gives ranges. Positions of the Raevsky redoubt,\n            the flèches, Utitsa and the unit lines are reconstructed from the article's description and are marked\n            conjectural where the sources do not fix them. Times vary between accounts and the Cossack raid's timing\n            is approximate. Whether Shevardino's redoubt had a real function is debated.",
+ "sources": [
+  {
+   "title": "Battle of Borodino - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Borodino",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "f",
+   "name": "French Empire and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Duchy of Warsaw",
+    "wikidata": "Q152115"
+   },
+   "commanders": [
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "Emperor"
+    },
+    {
+     "name": "Louis-Nicolas Davout",
+     "wikidata": "Q158778",
+     "role": "I Corps"
+    },
+    {
+     "name": "Michel Ney",
+     "wikidata": "Q40756",
+     "role": "III Corps"
+    },
+    {
+     "name": "Joachim Murat",
+     "wikidata": "Q151173",
+     "role": "cavalry"
+    },
+    {
+     "name": "Eugene de Beauharnais",
+     "wikidata": "Q155545",
+     "role": "IV Corps"
+    },
+    {
+     "name": "Jozef Poniatowski",
+     "wikidata": "Q154382",
+     "role": "V Corps"
+    }
+   ],
+   "strength": "103,000-135,000",
+   "losses": "30,000-42,000 killed, wounded or missing"
+  },
+  {
+   "id": "r",
+   "name": "Russian Empire",
+   "color": "#15803d",
+   "polity": {
+    "name": "Russian Empire",
+    "wikidata": "Q34266"
+   },
+   "commanders": [
+    {
+     "name": "Mikhail Kutuzov",
+     "wikidata": "Q185801",
+     "role": "commander-in-chief"
+    },
+    {
+     "name": "Barclay de Tolly",
+     "wikidata": "Q157632",
+     "role": "1st Army"
+    },
+    {
+     "name": "Pyotr Bagration",
+     "wikidata": "Q239260",
+     "role": "2nd Army"
+    },
+    {
+     "name": "Matvei Platov",
+     "wikidata": "Q963749",
+     "role": "Cossacks"
+    },
+    {
+     "name": "Nikolay Tuchkov",
+     "wikidata": "Q2634365",
+     "role": "III Corps"
+    }
+   ],
+   "strength": "125,000-160,000",
+   "losses": "40,000-53,000 killed, wounded or missing"
+  }
+ ],
+ "units": [
+  {
+   "id": "r-rear",
+   "side": "r",
+   "kind": "infantry",
+   "label": "Konovnitsyn's rearguard",
+   "strength": "unknown"
+  },
+  {
+   "id": "r-jagers",
+   "side": "r",
+   "kind": "light_infantry",
+   "label": "Guard Jagers, Borodino"
+  },
+  {
+   "id": "r-right",
+   "side": "r",
+   "kind": "infantry",
+   "label": "1st Army right (Barclay)",
+   "strength": "c. 80,000 with centre"
+  },
+  {
+   "id": "r-redoubt",
+   "side": "r",
+   "kind": "artillery",
+   "label": "Raevsky redoubt, 19 guns"
+  },
+  {
+   "id": "r-centre",
+   "side": "r",
+   "kind": "infantry",
+   "label": "Raevsky's centre, 24th Div."
+  },
+  {
+   "id": "r-fleches",
+   "side": "r",
+   "kind": "infantry",
+   "label": "Flèches: Vorontsov, Neverovsky"
+  },
+  {
+   "id": "r-left",
+   "side": "r",
+   "kind": "infantry",
+   "label": "2nd Army (Bagration)",
+   "strength": "c. 34,000"
+  },
+  {
+   "id": "r-cav",
+   "side": "r",
+   "kind": "heavy_cavalry",
+   "label": "Duka's cuirassiers"
+  },
+  {
+   "id": "r-tuchkov",
+   "side": "r",
+   "kind": "infantry",
+   "label": "Tuchkov, Utitsa",
+   "strength": "c. 23,000"
+  },
+  {
+   "id": "r-guard",
+   "side": "r",
+   "kind": "infantry",
+   "label": "Guard and grenadier reserve"
+  },
+  {
+   "id": "r-guardcav",
+   "side": "r",
+   "kind": "heavy_cavalry",
+   "label": "Russian Guard cavalry"
+  },
+  {
+   "id": "r-cossacks",
+   "side": "r",
+   "kind": "cavalry",
+   "label": "Platov and Uvarov",
+   "strength": "c. 8,000"
+  },
+  {
+   "id": "r-kutuzov",
+   "side": "r",
+   "kind": "commander",
+   "label": "Kutuzov at Gorki"
+  },
+  {
+   "id": "f-eugene",
+   "side": "f",
+   "kind": "infantry",
+   "label": "IV Corps (Eugene)"
+  },
+  {
+   "id": "f-battery",
+   "side": "f",
+   "kind": "artillery",
+   "label": "Grand battery, 102 guns"
+  },
+  {
+   "id": "f-davout",
+   "side": "f",
+   "kind": "infantry",
+   "label": "I Corps (Davout)"
+  },
+  {
+   "id": "f-ney",
+   "side": "f",
+   "kind": "infantry",
+   "label": "III Corps (Ney)"
+  },
+  {
+   "id": "f-junot",
+   "side": "f",
+   "kind": "infantry",
+   "label": "VIII Corps (Junot)"
+  },
+  {
+   "id": "f-murat",
+   "side": "f",
+   "kind": "heavy_cavalry",
+   "label": "Murat's cavalry"
+  },
+  {
+   "id": "f-cav",
+   "side": "f",
+   "kind": "heavy_cavalry",
+   "label": "Watier, Thielmann, Chastel"
+  },
+  {
+   "id": "f-pon",
+   "side": "f",
+   "kind": "infantry",
+   "label": "V Corps (Poniatowski)",
+   "strength": "c. 10,000"
+  },
+  {
+   "id": "f-guard",
+   "side": "f",
+   "kind": "infantry",
+   "label": "Imperial Guard"
+  },
+  {
+   "id": "f-napoleon",
+   "side": "f",
+   "kind": "commander",
+   "label": "Napoleon"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "kolocha",
+   "kind": "stream",
+   "label": "Kolocha",
+   "line": [
+    [
+     35.74255,
+     55.49515
+    ],
+    [
+     35.76311,
+     55.50831
+    ],
+    [
+     35.77484,
+     55.50973
+    ],
+    [
+     35.77334,
+     55.51298
+    ],
+    [
+     35.79359,
+     55.51389
+    ],
+    [
+     35.80817,
+     55.5225
+    ],
+    [
+     35.8174,
+     55.52184
+    ],
+    [
+     35.83223,
+     55.53448
+    ],
+    [
+     35.84034,
+     55.53226
+    ],
+    [
+     35.83774,
+     55.53821
+    ],
+    [
+     35.8458,
+     55.5354
+    ],
+    [
+     35.85244,
+     55.5466
+    ],
+    [
+     35.86046,
+     55.54088
+    ],
+    [
+     35.86323,
+     55.54864
+    ],
+    [
+     35.85758,
+     55.55432
+    ],
+    [
+     35.86806,
+     55.56614
+    ]
+   ]
+  },
+  {
+   "id": "borodino",
+   "kind": "village",
+   "label": "Borodino",
+   "at": [
+    35.81989,
+    55.52803
+   ]
+  },
+  {
+   "id": "semy",
+   "kind": "village",
+   "label": "Semyonovskoye",
+   "at": [
+    35.83278,
+    55.50833
+   ]
+  },
+  {
+   "id": "gorki",
+   "kind": "village",
+   "label": "Gorki",
+   "at": [
+    35.84807,
+    55.53103
+   ]
+  },
+  {
+   "id": "shev",
+   "kind": "fortification",
+   "label": "Shevardino redoubt",
+   "area": [
+    [
+     35.797682,
+     55.5047
+    ],
+    [
+     35.797601,
+     55.504979
+    ],
+    [
+     35.797363,
+     55.50524
+    ],
+    [
+     35.796984,
+     55.505463
+    ],
+    [
+     35.796491,
+     55.505635
+    ],
+    [
+     35.795916,
+     55.505742
+    ],
+    [
+     35.7953,
+     55.505779
+    ],
+    [
+     35.794684,
+     55.505742
+    ],
+    [
+     35.794109,
+     55.505635
+    ],
+    [
+     35.793616,
+     55.505463
+    ],
+    [
+     35.793237,
+     55.50524
+    ],
+    [
+     35.792999,
+     55.504979
+    ],
+    [
+     35.792918,
+     55.5047
+    ],
+    [
+     35.792999,
+     55.504421
+    ],
+    [
+     35.793237,
+     55.50416
+    ],
+    [
+     35.793616,
+     55.503937
+    ],
+    [
+     35.794109,
+     55.503765
+    ],
+    [
+     35.794684,
+     55.503658
+    ],
+    [
+     35.7953,
+     55.503621
+    ],
+    [
+     35.795916,
+     55.503658
+    ],
+    [
+     35.796491,
+     55.503765
+    ],
+    [
+     35.796984,
+     55.503937
+    ],
+    [
+     35.797363,
+     55.50416
+    ],
+    [
+     35.797601,
+     55.504421
+    ]
+   ]
+  },
+  {
+   "id": "raevsky",
+   "kind": "fortification",
+   "label": "Raevsky redoubt",
+   "area": [
+    [
+     35.825769,
+     55.518587
+    ],
+    [
+     35.82572,
+     55.51875
+    ],
+    [
+     35.825577,
+     55.518902
+    ],
+    [
+     35.82535,
+     55.519032
+    ],
+    [
+     35.825054,
+     55.519132
+    ],
+    [
+     35.824709,
+     55.519195
+    ],
+    [
+     35.824339,
+     55.519217
+    ],
+    [
+     35.823969,
+     55.519195
+    ],
+    [
+     35.823624,
+     55.519132
+    ],
+    [
+     35.823328,
+     55.519032
+    ],
+    [
+     35.823101,
+     55.518902
+    ],
+    [
+     35.822958,
+     55.51875
+    ],
+    [
+     35.822909,
+     55.518587
+    ],
+    [
+     35.822958,
+     55.518424
+    ],
+    [
+     35.823101,
+     55.518272
+    ],
+    [
+     35.823328,
+     55.518142
+    ],
+    [
+     35.823624,
+     55.518042
+    ],
+    [
+     35.823969,
+     55.517979
+    ],
+    [
+     35.824339,
+     55.517957
+    ],
+    [
+     35.824709,
+     55.517979
+    ],
+    [
+     35.825054,
+     55.518042
+    ],
+    [
+     35.82535,
+     55.518142
+    ],
+    [
+     35.825577,
+     55.518272
+    ],
+    [
+     35.82572,
+     55.518424
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "fleches",
+   "kind": "fortification",
+   "label": "Bagration flèches",
+   "area": [
+    [
+     35.821714,
+     55.509724
+    ],
+    [
+     35.82177,
+     55.510035
+    ],
+    [
+     35.821567,
+     55.510376
+    ],
+    [
+     35.821121,
+     55.510726
+    ],
+    [
+     35.82046,
+     55.51106
+    ],
+    [
+     35.819631,
+     55.511355
+    ],
+    [
+     35.818689,
+     55.511592
+    ],
+    [
+     35.817699,
+     55.511753
+    ],
+    [
+     35.816729,
+     55.511829
+    ],
+    [
+     35.815844,
+     55.511814
+    ],
+    [
+     35.815105,
+     55.511708
+    ],
+    [
+     35.814562,
+     55.51152
+    ],
+    [
+     35.814252,
+     55.511262
+    ],
+    [
+     35.814196,
+     55.510951
+    ],
+    [
+     35.814399,
+     55.51061
+    ],
+    [
+     35.814845,
+     55.51026
+    ],
+    [
+     35.815506,
+     55.509926
+    ],
+    [
+     35.816335,
+     55.509631
+    ],
+    [
+     35.817277,
+     55.509394
+    ],
+    [
+     35.818267,
+     55.509233
+    ],
+    [
+     35.819237,
+     55.509157
+    ],
+    [
+     35.820122,
+     55.509172
+    ],
+    [
+     35.820861,
+     55.509278
+    ],
+    [
+     35.821404,
+     55.509466
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "utitsa",
+   "kind": "village",
+   "label": "Utitsa (mound)",
+   "at": [
+    35.817507,
+    55.489809
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "utitsa-wood",
+   "kind": "woods",
+   "label": "Utitsa woods",
+   "area": [
+    [
+     35.815115,
+     55.492057
+    ],
+    [
+     35.81479,
+     55.492872
+    ],
+    [
+     35.813839,
+     55.493631
+    ],
+    [
+     35.812325,
+     55.494283
+    ],
+    [
+     35.810352,
+     55.494783
+    ],
+    [
+     35.808055,
+     55.495097
+    ],
+    [
+     35.80559,
+     55.495205
+    ],
+    [
+     35.803125,
+     55.495097
+    ],
+    [
+     35.800828,
+     55.494783
+    ],
+    [
+     35.798855,
+     55.494283
+    ],
+    [
+     35.797341,
+     55.493631
+    ],
+    [
+     35.79639,
+     55.492872
+    ],
+    [
+     35.796065,
+     55.492057
+    ],
+    [
+     35.79639,
+     55.491242
+    ],
+    [
+     35.797341,
+     55.490483
+    ],
+    [
+     35.798855,
+     55.489831
+    ],
+    [
+     35.800828,
+     55.489331
+    ],
+    [
+     35.803125,
+     55.489017
+    ],
+    [
+     35.80559,
+     55.488909
+    ],
+    [
+     35.808055,
+     55.489017
+    ],
+    [
+     35.810352,
+     55.489331
+    ],
+    [
+     35.812325,
+     55.489831
+    ],
+    [
+     35.813839,
+     55.490483
+    ],
+    [
+     35.81479,
+     55.491242
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "road",
+   "kind": "road",
+   "label": "New Smolensk road",
+   "line": [
+    [
+     35.772223,
+     55.529829
+    ],
+    [
+     35.807179,
+     55.52848
+    ],
+    [
+     35.850079,
+     55.525782
+    ],
+    [
+     35.875501,
+     55.524433
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "shevardino",
+   "title": "Shevardino redoubt, 5-6 September",
+   "time": "5-6 Sept",
+   "narrative": "Two days before the main battle the French advance guard ran into Russian rearguards on the Moscow road. Murat's cavalry pushed Konovnitsyn's men back, and on the 6th Eugene's corps threatened their flank. The Russians fell back on the Shevardino redoubt, where Compans's division, Murat's cavalry and Poniatowski's Poles stormed it from the west and south. Kutuzov himself had to order the garrison out. The redoubt fell at a cost of thousands, but the Russian left was left unanchored and had to be redrawn further east, around Utitsa and the flèches.",
+   "positions": {
+    "r-rear": {
+     "at": [
+      35.795262,
+      55.504738
+     ],
+     "facing": 270,
+     "width": 260,
+     "depth": 40,
+     "state": "engaged"
+    },
+    "f-murat": {
+     "at": [
+      35.787318,
+      55.505997
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 40,
+     "state": "engaged"
+    },
+    "f-davout": {
+     "at": [
+      35.786523,
+      55.502399
+     ],
+     "facing": 60,
+     "width": 350,
+     "depth": 40,
+     "state": "engaged"
+    },
+    "f-pon": {
+     "at": [
+      35.796057,
+      55.496554
+     ],
+     "facing": 20,
+     "width": 400,
+     "depth": 40,
+     "state": "engaged"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      35.795262,
+      55.504738
+     ],
+     "text": "Shevardino redoubt stormed",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 9,
+    "day": 5
+   }
+  },
+  {
+   "id": "dispositions",
+   "title": "The armies take position",
+   "time": "Night 6-7 Sept",
+   "narrative": "Kutuzov drew the army into an arc about eight kilometres long behind the Kolocha, with the stronger 1st Army under Barclay on the right by Borodino, Gorki and the Kurgan heights, and Bagration's 2nd Army on the left at the flèches and Semyonovskoye. Further south Tuchkov's corps held the Utitsa mound guarding the Old Smolensk road. Napoleon, with a cold, set his corps in front of the Shevardino ridge: Eugene on the north, Davout, Ney and Junot opposite the flèches, Poniatowski on the south, the Guard behind.",
+   "positions": {
+    "r-rear": {
+     "state": "hidden"
+    },
+    "f-murat": {
+     "at": [
+      35.807179,
+      55.504198
+     ],
+     "state": "ready"
+    },
+    "f-davout": {
+     "at": [
+      35.804001,
+      55.510493
+     ],
+     "facing": 80,
+     "width": 500,
+     "state": "ready"
+    },
+    "f-pon": {
+     "at": [
+      35.792879,
+      55.492957
+     ],
+     "facing": 70,
+     "width": 450,
+     "state": "ready"
+    },
+    "f-eugene": {
+     "at": [
+      35.807179,
+      55.528929
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 40
+    },
+    "f-battery": {
+     "at": [
+      35.80559,
+      55.517688
+     ],
+     "facing": 90,
+     "width": 320,
+     "depth": 30
+    },
+    "f-ney": {
+     "at": [
+      35.804001,
+      55.507346
+     ],
+     "facing": 80,
+     "width": 400,
+     "depth": 40
+    },
+    "f-junot": {
+     "at": [
+      35.796851,
+      55.502849
+     ],
+     "facing": 80,
+     "width": 350,
+     "depth": 40
+    },
+    "f-guard": {
+     "at": [
+      35.786523,
+      55.509594
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 60
+    },
+    "f-napoleon": {
+     "at": [
+      35.793673,
+      55.505547
+     ],
+     "facing": 90,
+     "width": 60,
+     "depth": 40
+    },
+    "r-jagers": {
+     "at": [
+      35.819413,
+      55.526951
+     ],
+     "facing": 270,
+     "width": 180,
+     "depth": 30
+    },
+    "r-right": {
+     "at": [
+      35.827834,
+      55.525332
+     ],
+     "facing": 270,
+     "width": 700,
+     "depth": 50
+    },
+    "r-redoubt": {
+     "at": [
+      35.824339,
+      55.518587
+     ],
+     "facing": 270,
+     "width": 120,
+     "depth": 50,
+     "conjectural": true
+    },
+    "r-centre": {
+     "at": [
+      35.828152,
+      55.518587
+     ],
+     "facing": 270,
+     "width": 350,
+     "depth": 50
+    },
+    "r-fleches": {
+     "at": [
+      35.817983,
+      55.510493
+     ],
+     "facing": 270,
+     "width": 450,
+     "depth": 40,
+     "conjectural": true
+    },
+    "r-left": {
+     "at": [
+      35.828788,
+      55.508245
+     ],
+     "facing": 270,
+     "width": 550,
+     "depth": 50
+    },
+    "r-tuchkov": {
+     "at": [
+      35.823862,
+      55.491158
+     ],
+     "facing": 250,
+     "width": 700,
+     "depth": 50,
+     "conjectural": true
+    },
+    "r-guard": {
+     "at": [
+      35.843723,
+      55.516339
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 60,
+     "conjectural": true
+    },
+    "r-cav": {
+     "at": [
+      35.831807,
+      55.512292
+     ],
+     "facing": 270,
+     "width": 350,
+     "depth": 30,
+     "conjectural": true
+    },
+    "r-cossacks": {
+     "at": [
+      35.843723,
+      55.54062
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 40,
+     "frame": false,
+     "conjectural": true
+    },
+    "r-kutuzov": {
+     "at": [
+      35.846901,
+      55.528929
+     ],
+     "facing": 270,
+     "width": 60,
+     "depth": 40
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-murat",
+     "type": "march",
+     "path": [
+      [
+       35.787318,
+       55.505997
+      ],
+      [
+       35.807179,
+       55.504198
+      ]
+     ]
+    },
+    {
+     "unit": "f-davout",
+     "type": "march",
+     "path": [
+      [
+       35.786523,
+       55.502399
+      ],
+      [
+       35.804001,
+       55.510493
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 9,
+    "day": 7
+   },
+   "light": "night"
+  },
+  {
+   "id": "opening",
+   "title": "Cannonade and the fight for Borodino",
+   "time": "06:00-07:00",
+   "narrative": "The battle opened at six with the fire of the French grand battery of 102 guns against the Russian centre. On the northern flank Eugene's corps rushed Borodino village and took it from the Guard Jagers, but its columns lost cohesion beyond the village and were thrown back, so Delzons was left to hold Borodino. Eugene then pushed Morand's division north of the Semyonovka and the rest across three bridges over the Kolocha, putting them on the same bank as the Russians and facing the Raevsky redoubt.",
+   "positions": {
+    "f-eugene": {
+     "at": [
+      35.817983,
+      55.52785
+     ],
+     "state": "engaged"
+    },
+    "r-jagers": {
+     "at": [
+      35.822273,
+      55.526951
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-eugene",
+     "type": "attack",
+     "path": [
+      [
+       35.807179,
+       55.528929
+      ],
+      [
+       35.817983,
+       55.52785
+      ]
+     ]
+    },
+    {
+     "unit": "r-jagers",
+     "type": "retreat",
+     "path": [
+      [
+       35.819413,
+       55.526951
+      ],
+      [
+       35.822273,
+       55.526951
+      ]
+     ]
+    },
+    {
+     "unit": "f-battery",
+     "type": "fire",
+     "path": [
+      [
+       35.80559,
+       55.517688
+      ],
+      [
+       35.824339,
+       55.518587
+      ]
+     ],
+     "label": "102-gun battery"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.81989,
+      55.52803
+     ],
+     "text": "Borodino village taken",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 9,
+    "day": 7
+   },
+   "light": "day"
+  },
+  {
+   "id": "fleches",
+   "title": "The flèches change hands",
+   "time": "06:30-09:00",
+   "narrative": "Davout sent Compans's division at the southernmost flèche with Dessaix echeloned to its left, against Vorontsov's and Neverovsky's divisions. Compans and Dessaix were wounded, Davout had his horse shot under him, and Rapp was hit for the twenty-second time of his career. By about half past seven the three flèches were French, but Bagration counterattacked and threw them out, until Ney's 24th Regiment retook them. Bagration asked Barclay for help and guard regiments, grenadiers and twenty-four heavy guns were rushed to Semyonovskoye.",
+   "positions": {
+    "f-davout": {
+     "at": [
+      35.813217,
+      55.510403
+     ],
+     "state": "engaged"
+    },
+    "r-fleches": {
+     "state": "engaged"
+    },
+    "f-ney": {
+     "at": [
+      35.809562,
+      55.507346
+     ],
+     "state": "engaged"
+    },
+    "r-left": {
+     "state": "engaged"
+    },
+    "r-guard": {
+     "at": [
+      35.833396,
+      55.509594
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-davout",
+     "type": "attack",
+     "path": [
+      [
+       35.804001,
+       55.510493
+      ],
+      [
+       35.813217,
+       55.510403
+      ]
+     ]
+    },
+    {
+     "unit": "f-ney",
+     "type": "attack",
+     "path": [
+      [
+       35.804001,
+       55.507346
+      ],
+      [
+       35.809562,
+       55.507346
+      ]
+     ]
+    },
+    {
+     "unit": "r-guard",
+     "type": "march",
+     "path": [
+      [
+       35.843723,
+       55.516339
+      ],
+      [
+       35.833396,
+       55.509594
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.817983,
+      55.510493
+     ],
+     "text": "Flèches taken and retaken",
+     "kind": "clash"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "utitsa",
+   "title": "Fighting at Utitsa",
+   "time": "c. 07:00-08:00",
+   "narrative": "On the far left, Poniatowski's 10,000 Poles could not drive through the dense, marshy woods that Russian jagers held, so they swung back toward Yelnya and came round by the Old Smolensk road. They took Utitsa village and its mound at the first try. Nikolay Tuchkov, who had some 23,000 men, half of them untrained militia, threw them out by eight and was mortally wounded in the counterattack. Junot's Westphalians came to help and the village was retaken and burned. Afterwards the fight sank into skirmish and cannonade, and Baggovut took over the Russian wing.",
+   "positions": {
+    "f-pon": {
+     "at": [
+      35.813534,
+      55.492057
+     ],
+     "state": "engaged"
+    },
+    "r-tuchkov": {
+     "at": [
+      35.822273,
+      55.491608
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-pon",
+     "type": "attack",
+     "path": [
+      [
+       35.792879,
+       55.492957
+      ],
+      [
+       35.813534,
+       55.492057
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.817507,
+      55.489809
+     ],
+     "text": "Utitsa mound: Tuchkov mortally wounded",
+     "kind": "death"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "fleches-fall",
+   "title": "Bagration falls; the flèches are lost",
+   "time": "09:00-11:30",
+   "narrative": "The French made seven assaults on the flèches and each was beaten back in close fighting through thick smoke. Murat's cavalry swung round the flèches and met Duka's cuirassiers backed by Neverovsky, and was driven to shelter among the Wurttemberg infantry. About eleven Bagration was hit in the leg by splinters, and word of his fall spread through the 2nd Army. Barclay's reinforcements were torn up by French guns, and by 11:30 Friant's division held the position. Dokhturov took over the left.",
+   "positions": {
+    "f-murat": {
+     "at": [
+      35.814329,
+      55.508695
+     ],
+     "state": "engaged"
+    },
+    "r-cav": {
+     "at": [
+      35.822273,
+      55.507346
+     ],
+     "facing": 250,
+     "state": "engaged"
+    },
+    "r-fleches": {
+     "state": "routed",
+     "at": [
+      35.825451,
+      55.512292
+     ]
+    },
+    "f-davout": {
+     "at": [
+      35.818301,
+      55.510493
+     ]
+    },
+    "r-left": {
+     "at": [
+      35.831807,
+      55.507346
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-murat",
+     "type": "charge",
+     "path": [
+      [
+       35.807179,
+       55.504198
+      ],
+      [
+       35.814329,
+       55.508695
+      ]
+     ]
+    },
+    {
+     "unit": "r-cav",
+     "type": "charge",
+     "path": [
+      [
+       35.831807,
+       55.512292
+      ],
+      [
+       35.822273,
+       55.507346
+      ]
+     ]
+    },
+    {
+     "unit": "r-fleches",
+     "type": "retreat",
+     "path": [
+      [
+       35.817983,
+       55.510493
+      ],
+      [
+       35.825451,
+       55.512292
+      ]
+     ]
+    },
+    {
+     "unit": "f-davout",
+     "type": "advance",
+     "path": [
+      [
+       35.813217,
+       55.510403
+      ],
+      [
+       35.818301,
+       55.510493
+      ]
+     ]
+    },
+    {
+     "unit": "r-left",
+     "type": "retreat",
+     "path": [
+      [
+       35.828788,
+       55.508245
+      ],
+      [
+       35.831807,
+       55.507346
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.821479,
+      55.509594
+     ],
+     "text": "Bagration wounded c. 11:00",
+     "kind": "death"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "cossacks",
+   "title": "The Cossack raid on the French left",
+   "time": "07:30-noon",
+   "narrative": "Early on Platov's Cossacks found a ford over the Kolocha on the far Russian right, and on Toll's suggestion Uvarov's 1st Cavalry Corps joined the venture. Kutuzov agreed casually: both men took it for a feint, and about 8,000 horse and 12 guns went round without infantry. Near midday they came out behind Eugene's IV Corps, just as it was ordered to attack the redoubt again. The panic near the baggage and the imperial headquarters made Eugene pull his corps back west. The raid achieved little in combat, but it bought the Russians about two hours.",
+   "positions": {
+    "r-cossacks": {
+     "at": [
+      35.800823,
+      55.525782
+     ],
+     "facing": 250,
+     "state": "engaged",
+     "frame": true
+    },
+    "f-eugene": {
+     "at": [
+      35.80559,
+      55.526681
+     ],
+     "facing": 300
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-cossacks",
+     "type": "flank",
+     "path": [
+      [
+       35.843723,
+       55.54062
+      ],
+      [
+       35.826246,
+       55.536124
+      ],
+      [
+       35.808768,
+       55.532077
+      ],
+      [
+       35.800823,
+       55.525782
+      ]
+     ]
+    },
+    {
+     "unit": "f-eugene",
+     "type": "retreat",
+     "path": [
+      [
+       35.817983,
+       55.52785
+      ],
+      [
+       35.80559,
+       55.526681
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.800823,
+      55.525782
+     ],
+     "text": "Eugene recalls his corps",
+     "kind": "event"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "redoubt-first",
+   "title": "Attacks on the Raevsky redoubt",
+   "time": "10:00-13:00",
+   "narrative": "The redoubt, a big open-backed earthwork with nineteen 12-pounders, stood in the centre. Broussier and Morand attacked behind heavy fire and Bonnamy's brigade broke in, but Yermolov brought three horse batteries and the Ufa battalion with two jager regiments, and the bayonet restored the redoubt to Russia. Sorbier massed 36 guard guns and 49 horse guns in a huge barrage while Ney and Davout crossed fire from the Semyonovskaya heights. Barclay called the fight around the redoubt a walk into hell.",
+   "positions": {
+    "f-eugene": {
+     "at": [
+      35.813852,
+      55.521735
+     ],
+     "facing": 90
+    },
+    "r-redoubt": {
+     "state": "engaged"
+    },
+    "r-centre": {
+     "state": "engaged"
+    },
+    "r-cossacks": {
+     "at": [
+      35.837368,
+      55.527131
+     ],
+     "facing": 270,
+     "state": "ready"
+    },
+    "f-battery": {
+     "at": [
+      35.807973,
+      55.516788
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-eugene",
+     "type": "attack",
+     "path": [
+      [
+       35.80559,
+       55.526681
+      ],
+      [
+       35.813852,
+       55.521735
+      ]
+     ]
+    },
+    {
+     "unit": "r-cossacks",
+     "type": "retreat",
+     "path": [
+      [
+       35.800823,
+       55.525782
+      ],
+      [
+       35.837368,
+       55.527131
+      ]
+     ]
+    },
+    {
+     "unit": "f-battery",
+     "type": "advance",
+     "path": [
+      [
+       35.80559,
+       55.517688
+      ],
+      [
+       35.807973,
+       55.516788
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.824339,
+      55.518587
+     ],
+     "text": "Redoubt changes hands",
+     "kind": "clash"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "redoubt-fall",
+   "title": "The final attack, 14:00-15:30",
+   "time": "14:00-15:30",
+   "narrative": "At two Napoleon renewed the assault with Broussier, Morand and Gerard, with Chastel's light horse on the left and the II Reserve Cavalry Corps on the right. Likhachyov's 24th Division held on, shouting that Moscow lay behind them. Caulaincourt led Watier's cuirassiers at the open rear of the work and was killed, then Thielmann's Saxons and Poles forced their horses through the embrasures. At 15:30 the redoubt fell and Likhachyov was captured, but the Russian Guard cavalry beat off the breakthrough.",
+   "positions": {
+    "f-eugene": {
+     "at": [
+      35.821479,
+      55.519936
+     ]
+    },
+    "f-cav": {
+     "at": [
+      35.815918,
+      55.521285
+     ],
+     "facing": 100,
+     "width": 500,
+     "depth": 40,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "r-redoubt": {
+     "state": "destroyed"
+    },
+    "r-centre": {
+     "at": [
+      35.830059,
+      55.518587
+     ],
+     "state": "wavering"
+    },
+    "r-guardcav": {
+     "at": [
+      35.83419,
+      55.519936
+     ],
+     "facing": 270,
+     "width": 400,
+     "depth": 30,
+     "state": "engaged",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-eugene",
+     "type": "attack",
+     "path": [
+      [
+       35.813852,
+       55.521735
+      ],
+      [
+       35.821479,
+       55.519936
+      ]
+     ]
+    },
+    {
+     "unit": "r-centre",
+     "type": "retreat",
+     "path": [
+      [
+       35.828152,
+       55.518587
+      ],
+      [
+       35.830059,
+       55.518587
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.824339,
+      55.518587
+     ],
+     "text": "Raevsky redoubt falls, 15:30",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      35.817507,
+      55.522184
+     ],
+     "text": "Caulaincourt killed",
+     "kind": "death"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "guard",
+   "title": "Napoleon keeps the Guard back",
+   "time": "c. 15:00-18:00",
+   "narrative": "By three the French were spent and the Russian line was in grave trouble. Murat's staff chief Belliard rode to the Emperor and, as Segur tells it, urged that one push would settle the war, and Berthier and Daru agreed. Bessieres alone advised against it. Napoleon refused Rapp and then Ney: he would not risk the last reserve so far from France. He ordered Mortier to hold his ground and had about 400 guns keep up the cannonade. The Russians fell back to a second line and fighting died out at nightfall.",
+   "positions": {
+    "f-guard": {
+     "at": [
+      35.79129,
+      55.510044
+     ],
+     "state": "ready"
+    },
+    "f-napoleon": {
+     "at": [
+      35.793673,
+      55.507346
+     ]
+    },
+    "r-guard": {
+     "at": [
+      35.834985,
+      55.51454
+     ],
+     "state": "ready"
+    },
+    "r-right": {
+     "at": [
+      35.83419,
+      55.525332
+     ],
+     "state": "ready"
+    },
+    "r-left": {
+     "at": [
+      35.835779,
+      55.507346
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-right",
+     "type": "retreat",
+     "path": [
+      [
+       35.827834,
+       55.525332
+      ],
+      [
+       35.83419,
+       55.525332
+      ]
+     ]
+    },
+    {
+     "unit": "r-left",
+     "type": "retreat",
+     "path": [
+      [
+       35.831807,
+       55.507346
+      ],
+      [
+       35.835779,
+       55.507346
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.79129,
+      55.510044
+     ],
+     "text": "Imperial Guard stays in reserve",
+     "kind": "label"
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "aftermath",
+   "title": "The Russians withdraw",
+   "time": "8 September",
+   "narrative": "Both armies stood exhausted. Kutuzov decided on the night to give up the field rather than lose the army, and the Russians marched off toward Mozhaysk the next day. Casualties were enormous on both sides, with figures of 30,000 to 42,000 French and 40,000 to 53,000 Russian killed, wounded or missing, and dozens of generals. Moscow fell a week later. The French were left in possession of a battlefield and an empty capital, while the Russian army survived to fight on.",
+   "positions": {
+    "r-right": {
+     "at": [
+      35.850079,
+      55.525332
+     ]
+    },
+    "r-centre": {
+     "at": [
+      35.850079,
+      55.518587
+     ]
+    },
+    "r-left": {
+     "at": [
+      35.851668,
+      55.507346
+     ]
+    },
+    "r-guard": {
+     "at": [
+      35.852462,
+      55.51454
+     ]
+    },
+    "r-tuchkov": {
+     "at": [
+      35.843723,
+      55.495654
+     ],
+     "state": "ready"
+    },
+    "f-davout": {
+     "state": "ready"
+    },
+    "f-pon": {
+     "at": [
+      35.815123,
+      55.492057
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-right",
+     "type": "retreat",
+     "path": [
+      [
+       35.83419,
+       55.525332
+      ],
+      [
+       35.850079,
+       55.525332
+      ]
+     ]
+    },
+    {
+     "unit": "r-centre",
+     "type": "retreat",
+     "path": [
+      [
+       35.830059,
+       55.518587
+      ],
+      [
+       35.850079,
+       55.518587
+      ]
+     ]
+    },
+    {
+     "unit": "r-left",
+     "type": "retreat",
+     "path": [
+      [
+       35.835779,
+       55.507346
+      ],
+      [
+       35.851668,
+       55.507346
+      ]
+     ]
+    },
+    {
+     "unit": "r-guard",
+     "type": "retreat",
+     "path": [
+      [
+       35.834985,
+       55.51454
+      ],
+      [
+       35.852462,
+       55.51454
+      ]
+     ]
+    },
+    {
+     "unit": "r-tuchkov",
+     "type": "retreat",
+     "path": [
+      [
+       35.822273,
+       55.491608
+      ],
+      [
+       35.843723,
+       55.495654
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 9,
+    "day": 8
+   },
+   "light": "day"
+  }
+ ]
+}

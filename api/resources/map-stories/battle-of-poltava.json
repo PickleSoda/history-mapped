@@ -1,0 +1,1486 @@
+{
+ "schema": 2,
+ "slug": "battle-of-poltava",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Poltava",
+  "wikidata": "Q152486"
+ },
+ "title": "Battle of Poltava",
+ "date_label": "8 July 1709 (27 June Old Style)",
+ "year": 1709,
+ "intro": "In the summer of 1709 Charles XII's Swedish army, thinned by a brutal winter and cut off from reinforcement, besieged the fortress of Poltava in Ukraine. Peter the Great came to its relief with some 80,000 men and fortified a camp on the Vorskla four kilometres to the north, closing the corridor between two woods with a T-shaped system of ten redoubts. A bullet wound kept Charles on a litter, so Field Marshal Rehnskiold led the dawn assault. It stalled among the redoubts, a third of the infantry was lost, and the remaining Swedes were beaten in an open-field fight against a larger, steadier army.",
+ "outcome": "Decisive Russian victory; the Swedish army was destroyed and Charles fled to the Ottoman Empire.",
+ "uncertainty": "The positions of the ten redoubts, the woods and the Vorskla bank, and the exact order of the Swedish columns, are reconstructions: the sources give the layout in general terms only. Dates differ by calendar (27 June Old Style, 28 June Swedish, 8 July Gregorian). Strengths vary: Wikipedia gives c. 16,500 Swedes and 42,660 Russians in the battle, and losses of 9,700 to 12,211 Swedes and 4,635 to 5,953 Russians. Unit sizes and the final-line geometry are conjectural.",
+ "sources": [
+  {
+   "title": "Battle of Poltava - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Poltava",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "sw",
+   "name": "Swedish Empire and Mazepa's Cossacks",
+   "color": "#2563eb",
+   "polity": {
+    "name": "Swedish Empire",
+    "wikidata": "Q215443"
+   },
+   "commanders": [
+    {
+     "name": "Charles XII",
+     "wikidata": "Q52934",
+     "role": "king, wounded"
+    },
+    {
+     "name": "Carl Gustav Rehnskiold",
+     "wikidata": "Q434380",
+     "role": "field marshal"
+    },
+    {
+     "name": "Adam Ludwig Lewenhaupt",
+     "wikidata": "Q350346",
+     "role": "general"
+    },
+    {
+     "name": "Carl Gustaf Roos",
+     "wikidata": "Q142798",
+     "role": "general"
+    },
+    {
+     "name": "Carl Gustaf Creutz",
+     "wikidata": "Q481580",
+     "role": "cavalry general"
+    }
+   ],
+   "strength": "c. 16,500 in battle",
+   "losses": "9,700 to 12,211"
+  },
+  {
+   "id": "ru",
+   "name": "Tsardom of Russia and allies",
+   "color": "#15803d",
+   "polity": {
+    "name": "Tsardom of Russia",
+    "wikidata": "Q186096"
+   },
+   "commanders": [
+    {
+     "name": "Peter the Great",
+     "wikidata": "Q8479",
+     "role": "tsar"
+    },
+    {
+     "name": "Alexander Menshikov",
+     "wikidata": "Q156026",
+     "role": "cavalry commander"
+    },
+    {
+     "name": "Ivan Skoropadsky",
+     "wikidata": "Q1349123",
+     "role": "Cossack hetman"
+    }
+   ],
+   "strength": "c. 42,660 in battle",
+   "losses": "4,635 to 5,953"
+  }
+ ],
+ "units": [
+  {
+   "id": "ru-camp",
+   "side": "ru",
+   "kind": "camp",
+   "label": "Russian camp"
+  },
+  {
+   "id": "ru-redoubts",
+   "side": "ru",
+   "kind": "infantry",
+   "label": "Redoubt garrisons",
+   "strength": "c. 4,000",
+   "strength_n": 4000
+  },
+  {
+   "id": "ru-menshikov",
+   "side": "ru",
+   "kind": "cavalry",
+   "label": "Menshikov's cavalry",
+   "strength": "c. 10,000",
+   "strength_n": 10000
+  },
+  {
+   "id": "ru-inf",
+   "side": "ru",
+   "kind": "infantry",
+   "label": "Russian infantry, 42 bns",
+   "strength": "c. 22,000",
+   "strength_n": 22000
+  },
+  {
+   "id": "ru-bauer",
+   "side": "ru",
+   "kind": "cavalry",
+   "label": "Bauer's dragoons"
+  },
+  {
+   "id": "ru-cossacks",
+   "side": "ru",
+   "kind": "light_cavalry",
+   "label": "Skoropadsky's Cossacks"
+  },
+  {
+   "id": "ru-kalmyk",
+   "side": "ru",
+   "kind": "light_cavalry",
+   "label": "Kalmyk auxiliaries",
+   "strength": "c. 3,000",
+   "strength_n": 3000
+  },
+  {
+   "id": "ru-garrison",
+   "side": "ru",
+   "kind": "infantry",
+   "label": "Poltava garrison"
+  },
+  {
+   "id": "sw-roos",
+   "side": "sw",
+   "kind": "infantry",
+   "label": "Roos's column",
+   "strength": "2,600",
+   "strength_n": 2600
+  },
+  {
+   "id": "sw-lewen",
+   "side": "sw",
+   "kind": "infantry",
+   "label": "Lewenhaupt, 10 bns"
+  },
+  {
+   "id": "sw-ham",
+   "side": "sw",
+   "kind": "cavalry",
+   "label": "Hamilton's cavalry"
+  },
+  {
+   "id": "sw-creutz",
+   "side": "sw",
+   "kind": "cavalry",
+   "label": "Creutz's cavalry"
+  },
+  {
+   "id": "sw-line",
+   "side": "sw",
+   "kind": "infantry",
+   "label": "Swedish line, 10 bns",
+   "strength": "c. 4,000",
+   "strength_n": 4000
+  },
+  {
+   "id": "sw-charles",
+   "side": "sw",
+   "kind": "commander",
+   "label": "Charles XII"
+  },
+  {
+   "id": "sw-siege",
+   "side": "sw",
+   "kind": "infantry",
+   "label": "Siege lines"
+  },
+  {
+   "id": "sw-baggage",
+   "side": "sw",
+   "kind": "baggage",
+   "label": "Baggage, Pushkaryovka"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "poltava",
+   "kind": "town",
+   "label": "Poltava",
+   "at": [
+    34.550794,
+    49.589742
+   ]
+  },
+  {
+   "id": "vorskla",
+   "kind": "river",
+   "label": "Vorskla (approx.)",
+   "conjectural": true,
+   "line": [
+    [
+     34.590269,
+     49.581927
+    ],
+    [
+     34.593046,
+     49.599914
+    ],
+    [
+     34.590963,
+     49.6179
+    ],
+    [
+     34.594434,
+     49.635887
+    ],
+    [
+     34.599988,
+     49.649376
+    ]
+   ]
+  },
+  {
+   "id": "yakovetski",
+   "kind": "woods",
+   "label": "Yakovetski wood",
+   "conjectural": true,
+   "area": [
+    [
+     34.5861,
+     49.615202
+    ],
+    [
+     34.585769,
+     49.617297
+    ],
+    [
+     34.584798,
+     49.619249
+    ],
+    [
+     34.583254,
+     49.620925
+    ],
+    [
+     34.581242,
+     49.622212
+    ],
+    [
+     34.578899,
+     49.62302
+    ],
+    [
+     34.576384,
+     49.623296
+    ],
+    [
+     34.573869,
+     49.62302
+    ],
+    [
+     34.571526,
+     49.622212
+    ],
+    [
+     34.569514,
+     49.620925
+    ],
+    [
+     34.56797,
+     49.619249
+    ],
+    [
+     34.566999,
+     49.617297
+    ],
+    [
+     34.566668,
+     49.615202
+    ],
+    [
+     34.566999,
+     49.613107
+    ],
+    [
+     34.56797,
+     49.611155
+    ],
+    [
+     34.569514,
+     49.609479
+    ],
+    [
+     34.571526,
+     49.608192
+    ],
+    [
+     34.573869,
+     49.607384
+    ],
+    [
+     34.576384,
+     49.607108
+    ],
+    [
+     34.578899,
+     49.607384
+    ],
+    [
+     34.581242,
+     49.608192
+    ],
+    [
+     34.583254,
+     49.609479
+    ],
+    [
+     34.584798,
+     49.611155
+    ],
+    [
+     34.585769,
+     49.613107
+    ]
+   ]
+  },
+  {
+   "id": "budyschenski",
+   "kind": "woods",
+   "label": "Budyschenski wood",
+   "conjectural": true,
+   "area": [
+    [
+     34.535443,
+     49.606446
+    ],
+    [
+     34.536193,
+     49.608499
+    ],
+    [
+     34.536181,
+     49.610579
+    ],
+    [
+     34.535408,
+     49.612545
+    ],
+    [
+     34.533926,
+     49.614263
+    ],
+    [
+     34.531837,
+     49.615617
+    ],
+    [
+     34.529282,
+     49.616513
+    ],
+    [
+     34.526436,
+     49.61689
+    ],
+    [
+     34.523493,
+     49.616724
+    ],
+    [
+     34.520653,
+     49.616025
+    ],
+    [
+     34.518111,
+     49.614841
+    ],
+    [
+     34.516038,
+     49.613252
+    ],
+    [
+     34.514577,
+     49.611368
+    ],
+    [
+     34.513827,
+     49.609315
+    ],
+    [
+     34.513839,
+     49.607235
+    ],
+    [
+     34.514612,
+     49.605269
+    ],
+    [
+     34.516094,
+     49.603551
+    ],
+    [
+     34.518183,
+     49.602197
+    ],
+    [
+     34.520738,
+     49.601301
+    ],
+    [
+     34.523584,
+     49.600924
+    ],
+    [
+     34.526527,
+     49.60109
+    ],
+    [
+     34.529367,
+     49.601789
+    ],
+    [
+     34.531909,
+     49.602973
+    ],
+    [
+     34.533982,
+     49.604562
+    ]
+   ]
+  },
+  {
+   "id": "redoubt-cross",
+   "kind": "fortification",
+   "label": "Six redoubts",
+   "conjectural": true,
+   "area": [
+    [
+     34.545838,
+     49.615742
+    ],
+    [
+     34.561111,
+     49.615742
+    ],
+    [
+     34.561111,
+     49.616461
+    ],
+    [
+     34.545838,
+     49.616461
+    ]
+   ]
+  },
+  {
+   "id": "redoubt-stem",
+   "kind": "fortification",
+   "label": "Four redoubts",
+   "conjectural": true,
+   "area": [
+    [
+     34.552919,
+     49.616461
+    ],
+    [
+     34.55403,
+     49.616461
+    ],
+    [
+     34.55403,
+     49.625095
+    ],
+    [
+     34.552919,
+     49.625095
+    ]
+   ]
+  },
+  {
+   "id": "camp-area",
+   "kind": "camp",
+   "label": "Russian camp",
+   "conjectural": true,
+   "area": [
+    [
+     34.559028,
+     49.63139
+    ],
+    [
+     34.558815,
+     49.632205
+    ],
+    [
+     34.558191,
+     49.632964
+    ],
+    [
+     34.557198,
+     49.633616
+    ],
+    [
+     34.555904,
+     49.634116
+    ],
+    [
+     34.554397,
+     49.63443
+    ],
+    [
+     34.55278,
+     49.634538
+    ],
+    [
+     34.551163,
+     49.63443
+    ],
+    [
+     34.549656,
+     49.634116
+    ],
+    [
+     34.548362,
+     49.633616
+    ],
+    [
+     34.547369,
+     49.632964
+    ],
+    [
+     34.546745,
+     49.632205
+    ],
+    [
+     34.546532,
+     49.63139
+    ],
+    [
+     34.546745,
+     49.630575
+    ],
+    [
+     34.547369,
+     49.629816
+    ],
+    [
+     34.548362,
+     49.629164
+    ],
+    [
+     34.549656,
+     49.628664
+    ],
+    [
+     34.551163,
+     49.62835
+    ],
+    [
+     34.55278,
+     49.628242
+    ],
+    [
+     34.554397,
+     49.62835
+    ],
+    [
+     34.555904,
+     49.628664
+    ],
+    [
+     34.557198,
+     49.629164
+    ],
+    [
+     34.558191,
+     49.629816
+    ],
+    [
+     34.558815,
+     49.630575
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "siege",
+   "title": "The siege and the fortified camp",
+   "time": "May to June 1709",
+   "narrative": "Charles XII's army, weakened by a savage winter, besieged Poltava from early May. Peter the Great marched to relieve it and dug a fortified camp on the Vorskla about four kilometres north of the town. Between the camp and the Swedes, the Yakovetski and Budyschenski woods narrowed the approach into a corridor. Peter closed it with six redoubts across the gap and four more running back toward the camp, so that any attacker would be raked from the side. Eight of the ten were manned by some 4,000 men, with Menshikov's 10,000 horse behind.",
+   "positions": {
+    "ru-camp": {
+     "at": [
+      34.55278,
+      49.63139
+     ],
+     "facing": 180,
+     "label": "Russian camp",
+     "frame": true
+    },
+    "ru-redoubts": {
+     "at": [
+      34.553474,
+      49.616102
+     ],
+     "facing": 180,
+     "width": 1100,
+     "depth": 30,
+     "state": "ready",
+     "conjectural": true
+    },
+    "ru-menshikov": {
+     "at": [
+      34.553474,
+      49.621048
+     ],
+     "facing": 180,
+     "width": 900,
+     "depth": 60,
+     "conjectural": true
+    },
+    "sw-siege": {
+     "at": [
+      34.550794,
+      49.589742
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 50,
+     "conjectural": true
+    },
+    "sw-baggage": {
+     "at": [
+      34.495852,
+      49.580129
+     ],
+     "frame": false,
+     "conjectural": true
+    },
+    "ru-garrison": {
+     "at": [
+      34.552363,
+      49.592719
+     ],
+     "facing": 180,
+     "width": 300,
+     "depth": 40,
+     "frame": true,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "night",
+   "title": "The Swedes form in the dark",
+   "time": "Night, c. 2:30 to 4:00",
+   "narrative": "Wounded in the foot, Charles handed command to Field Marshal Rehnskiold. Four infantry columns and six cavalry columns were to assemble some 600 metres south of the redoubts and strike before dawn. The infantry stood ready by 2:30, but the horse lost their way and came late. Russian working parties at the two nearest redoubts were seen, a scouting party under Schlippenbach was spotted and a pistol shot raised the alarm. Surprise was gone and the guns too few to batter forts, yet Rehnskiold decided to go in, nearly 4:00 and already growing light.",
+   "positions": {
+    "sw-lewen": {
+     "at": [
+      34.546532,
+      49.610706
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "sw-roos": {
+     "at": [
+      34.553474,
+      49.610706
+     ],
+     "facing": 0,
+     "width": 400,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "sw-ham": {
+     "at": [
+      34.538895,
+      49.610256
+     ],
+     "facing": 0,
+     "width": 400,
+     "depth": 50,
+     "state": "ready",
+     "conjectural": true
+    },
+    "sw-creutz": {
+     "at": [
+      34.559028,
+      49.610256
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 50,
+     "state": "ready",
+     "conjectural": true
+    },
+    "sw-charles": {
+     "with": "sw-roos"
+    }
+   },
+   "light": "night"
+  },
+  {
+   "id": "redoubts",
+   "title": "Roos storms the first redoubts",
+   "time": "c. 4:00 to 4:30",
+   "narrative": "The Swedes advanced at about four. Roos's column overran the first two redoubts and killed every defender, but by half past four the attack on the third stalled against fire from the neighbouring forts. Roos's orders had been unclear on whether to pass the redoubts or take them in turn, and this uncertainty began to split the Swedish infantry.",
+   "positions": {
+    "sw-roos": {
+     "at": [
+      34.553474,
+      49.615715
+     ],
+     "state": "engaged"
+    },
+    "ru-redoubts": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-roos",
+     "type": "attack",
+     "path": [
+      [
+       34.553474,
+       49.610706
+      ],
+      [
+       34.553474,
+       49.615715
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.553474,
+      49.615562
+     ],
+     "text": "First two redoubts taken, garrisons killed",
+     "kind": "clash"
+    }
+   ],
+   "light": "dawn"
+  },
+  {
+   "id": "bypass",
+   "title": "The wings pass the redoubts",
+   "time": "c. 4:30 to 5:00",
+   "narrative": "Lewenhaupt's ten battalions on one side and Hamilton's cavalry with an infantry regiment on the other slipped around the redoubt line and attacked what lay behind. Two of Roos's rear battalions followed Lewenhaupt. By five the Swedish wings were beyond the last redoubts and Menshikov's cavalry fell back toward the camp. Which wing passed on which side of the forts is not clearly recorded, so the placement is a reconstruction.",
+   "positions": {
+    "sw-lewen": {
+     "at": [
+      34.543755,
+      49.622397
+     ],
+     "facing": 20,
+     "state": "engaged"
+    },
+    "sw-ham": {
+     "at": [
+      34.538201,
+      49.621947
+     ],
+     "facing": 20,
+     "state": "engaged"
+    },
+    "sw-creutz": {
+     "at": [
+      34.559028,
+      49.614303
+     ]
+    },
+    "sw-charles": {
+     "at": [
+      34.543061,
+      49.613404
+     ]
+    },
+    "ru-menshikov": {
+     "at": [
+      34.556251,
+      49.629142
+     ],
+     "state": "wavering"
+    },
+    "ru-cossacks": {
+     "at": [
+      34.543061,
+      49.638585
+     ],
+     "facing": 180,
+     "width": 600,
+     "depth": 60,
+     "conjectural": true
+    },
+    "ru-garrison": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-lewen",
+     "type": "advance",
+     "path": [
+      [
+       34.546532,
+       49.610706
+      ],
+      [
+       34.543755,
+       49.622397
+      ]
+     ]
+    },
+    {
+     "unit": "sw-ham",
+     "type": "charge",
+     "path": [
+      [
+       34.538895,
+       49.610256
+      ],
+      [
+       34.538201,
+       49.621947
+      ]
+     ]
+    },
+    {
+     "unit": "sw-creutz",
+     "type": "advance",
+     "path": [
+      [
+       34.559028,
+       49.610256
+      ],
+      [
+       34.559028,
+       49.614303
+      ]
+     ]
+    },
+    {
+     "unit": "sw-charles",
+     "type": "advance",
+     "path": [
+      [
+       34.553474,
+       49.615715
+      ],
+      [
+       34.543061,
+       49.613404
+      ]
+     ]
+    },
+    {
+     "unit": "ru-menshikov",
+     "type": "retreat",
+     "path": [
+      [
+       34.553474,
+       49.621048
+      ],
+      [
+       34.556251,
+       49.629142
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "halt",
+   "title": "The Swedes halt and wait",
+   "time": "c. 5:00 to 6:00",
+   "narrative": "Rehnskiold now ordered the cavalry to stop chasing and called Lewenhaupt, already heading for the camp, back to the west. The two wings waited for Roos for two hours. Meanwhile the Russians gathered: Menshikov's cavalry and Skoropadsky's Cossacks to the north, with thirteen infantry battalions drawn up north of the camp and ten south of it. The pause gave the Russians the time to organise, and it later looked like the moment the battle was lost.",
+   "positions": {
+    "sw-lewen": {
+     "at": [
+      34.539589,
+      49.623296
+     ],
+     "facing": 62,
+     "state": "ready"
+    },
+    "sw-ham": {
+     "at": [
+      34.534036,
+      49.622846
+     ],
+     "facing": 62,
+     "state": "ready"
+    },
+    "ru-inf": {
+     "at": [
+      34.551392,
+      49.630041
+     ],
+     "facing": 180,
+     "width": 1100,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "ru-menshikov": {
+     "at": [
+      34.556251,
+      49.632739
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-lewen",
+     "type": "retreat",
+     "path": [
+      [
+       34.543755,
+       49.622397
+      ],
+      [
+       34.539589,
+       49.623296
+      ]
+     ]
+    },
+    {
+     "unit": "sw-ham",
+     "type": "retreat",
+     "path": [
+      [
+       34.538201,
+       49.621947
+      ],
+      [
+       34.534036,
+       49.622846
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roos",
+   "title": "Roos is cut off and surrenders",
+   "time": "c. 6:00 to 9:30",
+   "narrative": "Six battalions, a third of the Swedish infantry, were stuck at the third redoubt. After repeated failed assaults Roos led his remaining 1,500 men (of 2,600) into the Yakovetski wood at six. The Russians retook the first two redoubts, and around seven ten regiments attacked from two sides. Pushed back toward Poltava, he could not reach the Swedish siege works and took refuge in an abandoned fort. He surrendered at 9:30, which left the main body waiting for men who no longer existed.",
+   "positions": {
+    "ru-redoubts": {
+     "state": "ready"
+    },
+    "sw-roos": {
+     "at": [
+      34.55764,
+      49.60441
+     ],
+     "facing": 180,
+     "state": "captured",
+     "by": "ru",
+     "width": 250
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-roos",
+     "type": "retreat",
+     "path": [
+      [
+       34.553474,
+       49.615715
+      ],
+      [
+       34.569442,
+       49.615652
+      ],
+      [
+       34.55764,
+       49.60441
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.55764,
+      49.605759
+     ],
+     "text": "Roos surrenders, c. 9:30",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      34.573607,
+      49.616551
+     ],
+     "text": "Yakovetski wood",
+     "kind": "label"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "russian-advance",
+   "title": "Peter leads the army out",
+   "time": "c. 9:30",
+   "narrative": "With the Swedes still waiting, Peter marched 42 battalions, some 22,000 men, out of the camp with 55 three-pounders and 32 guns on the ramparts. Ten dragoon regiments under Bauer formed on the Russian right and six under Menshikov on the left. Facing them just west of the camp stood about 4,000 Swedish infantry in ten battalions with four small guns, and Creutz's cavalry behind. It was hot and humid, with smoke hanging over the field.",
+   "positions": {
+    "ru-inf": {
+     "at": [
+      34.549309,
+      49.627343
+     ],
+     "facing": 242,
+     "width": 1500
+    },
+    "ru-bauer": {
+     "at": [
+      34.542783,
+      49.635257
+     ],
+     "facing": 242,
+     "width": 500,
+     "depth": 50,
+     "conjectural": true
+    },
+    "ru-menshikov": {
+     "at": [
+      34.555835,
+      49.619429
+     ],
+     "facing": 242,
+     "width": 500,
+     "depth": 50
+    },
+    "ru-cossacks": {
+     "at": [
+      34.540284,
+      49.641283
+     ],
+     "facing": 200
+    },
+    "sw-line": {
+     "at": [
+      34.537507,
+      49.623296
+     ],
+     "facing": 62,
+     "width": 700,
+     "depth": 30,
+     "conjectural": true
+    },
+    "sw-lewen": {
+     "state": "hidden"
+    },
+    "sw-ham": {
+     "at": [
+      34.528482,
+      49.6188
+     ],
+     "width": 450
+    },
+    "sw-creutz": {
+     "at": [
+      34.531953,
+      49.621228
+     ],
+     "facing": 62
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-inf",
+     "type": "advance",
+     "path": [
+      [
+       34.551392,
+       49.630041
+      ],
+      [
+       34.549309,
+       49.627343
+      ]
+     ]
+    },
+    {
+     "unit": "ru-menshikov",
+     "type": "march",
+     "path": [
+      [
+       34.556251,
+       49.632739
+      ],
+      [
+       34.555835,
+       49.619429
+      ]
+     ]
+    },
+    {
+     "unit": "sw-creutz",
+     "type": "march",
+     "path": [
+      [
+       34.559028,
+       49.614303
+      ],
+      [
+       34.531953,
+       49.621228
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "advance",
+   "title": "The Swedish line goes forward",
+   "time": "9:45",
+   "narrative": "At about 9:45 Rehnskiold ordered the line forward. The Russian guns opened at 500 metres and the Russian infantry fired from all four ranks at about 50 metres. The Swedes closed to roughly 30 metres, fired one volley and attacked with musket and pike. The Russian first line gave way toward its second, and for a moment a breakthrough seemed near. It needed Creutz's horse, which could not reform in time.",
+   "positions": {
+    "sw-line": {
+     "at": [
+      34.548806,
+      49.62717
+     ],
+     "state": "engaged"
+    },
+    "ru-inf": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-line",
+     "type": "advance",
+     "path": [
+      [
+       34.537507,
+       49.623296
+      ],
+      [
+       34.548806,
+       49.62717
+      ]
+     ]
+    },
+    {
+     "unit": "ru-inf",
+     "type": "fire",
+     "path": [
+      [
+       34.549309,
+       49.627343
+      ],
+      [
+       34.548806,
+       49.62717
+      ]
+     ],
+     "label": "guns at 500 m"
+    }
+   ]
+  },
+  {
+   "id": "collapse",
+   "title": "The left gives way and the gap opens",
+   "time": "c. 10:00",
+   "narrative": "The Russian line was longer than the Swedish one. On the Swedish left the infantry lagged behind the right, then threw down their weapons and ran. As the right still pressed on, a gap opened that the Russians filled, and the fight turned into a Cannae-like envelopment. Creutz tried to charge on the right but the Russian battalions formed hollow squares, while Menshikov's horse rode round the Swedes and struck them from behind.",
+   "positions": {
+    "sw-line": {
+     "state": "routed"
+    },
+    "sw-creutz": {
+     "at": [
+      34.54366,
+      49.63049
+     ],
+     "state": "engaged"
+    },
+    "ru-menshikov": {
+     "at": [
+      34.52987,
+      49.6179
+     ],
+     "facing": 350,
+     "state": "engaged"
+    },
+    "ru-bauer": {
+     "at": [
+      34.536118,
+      49.633189
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-creutz",
+     "type": "charge",
+     "path": [
+      [
+       34.531953,
+       49.621228
+      ],
+      [
+       34.54366,
+       49.63049
+      ]
+     ]
+    },
+    {
+     "unit": "ru-menshikov",
+     "type": "flank",
+     "path": [
+      [
+       34.555835,
+       49.619429
+      ],
+      [
+       34.52987,
+       49.6179
+      ]
+     ]
+    },
+    {
+     "unit": "ru-bauer",
+     "type": "advance",
+     "path": [
+      [
+       34.542783,
+       49.635257
+      ],
+      [
+       34.536118,
+       49.633189
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rout",
+   "title": "Rout and retreat into the wood",
+   "time": "c. 10:30 to noon",
+   "narrative": "Nothing organised remained of the Swedish assault. Small groups slipped south through the Budyschenski wood, and many more were ridden down or captured. Charles, his litter smashed, gathered what he could, among them Creutz's remnants, and withdrew to the wood. The Russians halted at its edge and their guns fell silent. Only Cossacks and Kalmyks ranged the open ground beyond.",
+   "positions": {
+    "sw-line": {
+     "at": [
+      34.527787,
+      49.614753
+     ],
+     "facing": 200,
+     "state": "destroyed"
+    },
+    "sw-creutz": {
+     "at": [
+      34.526399,
+      49.611155
+     ],
+     "facing": 200,
+     "state": "wavering"
+    },
+    "sw-charles": {
+     "at": [
+      34.525705,
+      49.610256
+     ],
+     "facing": 200
+    },
+    "ru-menshikov": {
+     "at": [
+      34.531953,
+      49.614303
+     ],
+     "facing": 200,
+     "state": "ready"
+    },
+    "sw-ham": {
+     "at": [
+      34.520845,
+      49.617001
+     ],
+     "facing": 200,
+     "state": "routed"
+    },
+    "ru-inf": {
+     "at": [
+      34.535424,
+      49.624195
+     ],
+     "state": "ready"
+    },
+    "ru-kalmyk": {
+     "at": [
+      34.518068,
+      49.613404
+     ],
+     "facing": 200,
+     "width": 500,
+     "depth": 50,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-line",
+     "type": "rout",
+     "path": [
+      [
+       34.548806,
+       49.62717
+      ],
+      [
+       34.527787,
+       49.614753
+      ]
+     ]
+    },
+    {
+     "unit": "sw-creutz",
+     "type": "retreat",
+     "path": [
+      [
+       34.54366,
+       49.63049
+      ],
+      [
+       34.526399,
+       49.611155
+      ]
+     ]
+    },
+    {
+     "unit": "sw-charles",
+     "type": "retreat",
+     "path": [
+      [
+       34.543061,
+       49.613404
+      ],
+      [
+       34.538895,
+       49.619699
+      ],
+      [
+       34.525705,
+       49.610256
+      ]
+     ]
+    },
+    {
+     "unit": "ru-menshikov",
+     "type": "pursuit",
+     "path": [
+      [
+       34.52987,
+       49.6179
+      ],
+      [
+       34.531953,
+       49.614303
+      ]
+     ]
+    },
+    {
+     "unit": "sw-ham",
+     "type": "rout",
+     "path": [
+      [
+       34.528482,
+       49.6188
+      ],
+      [
+       34.520845,
+       49.617001
+      ]
+     ]
+    },
+    {
+     "unit": "ru-inf",
+     "type": "advance",
+     "path": [
+      [
+       34.549309,
+       49.627343
+      ],
+      [
+       34.535424,
+       49.624195
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.526399,
+      49.613404
+     ],
+     "text": "Budyschenski wood",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "exit",
+   "title": "Charles escapes; the army surrenders",
+   "time": "Noon to 11 July",
+   "narrative": "Charles came out of the wood around noon on horseback, shielded by a square of a couple of thousand men, and reached the baggage at Pushkaryovka after one o'clock. He left that evening around seven, abandoning the siege. Lewenhaupt took the survivors toward the Dnieper but, chased by Russian cavalry and 3,000 Kalmyks, surrendered at Perevolochna on 11 July. Charles and Mazepa reached Bendery with about 1,500 men.",
+   "positions": {
+    "sw-charles": {
+     "at": [
+      34.501406,
+      49.584625
+     ],
+     "frame": false
+    },
+    "ru-kalmyk": {
+     "at": [
+      34.511126,
+      49.599014
+     ],
+     "frame": false
+    },
+    "sw-siege": {
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-charles",
+     "type": "retreat",
+     "path": [
+      [
+       34.525705,
+       49.610256
+      ],
+      [
+       34.501406,
+       49.584625
+      ]
+     ]
+    },
+    {
+     "unit": "ru-kalmyk",
+     "type": "pursuit",
+     "path": [
+      [
+       34.518068,
+       49.613404
+      ],
+      [
+       34.511126,
+       49.599014
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

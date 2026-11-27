@@ -1,0 +1,9934 @@
+{
+ "schema": 3,
+ "slug": "treasure-voyages-of-zheng-he",
+ "kind": "exploration",
+ "entity": {
+  "name": "Treasure voyages",
+  "wikidata": "Q699127"
+ },
+ "title": "The Ming treasure voyages, 1405–1433",
+ "date_label": "1405–1433",
+ "year": 1403,
+ "period": {
+  "start": {
+   "year": 1403
+  },
+  "end": {
+   "year": 1477
+  }
+ },
+ "camera": {
+  "center": [
+   85.0,
+   14.0
+  ],
+  "zoom": 2.9
+ },
+ "intro": "Between 1405 and 1433 the Ming court sent a great fleet seven times from Nanjing into what it called the Western Ocean, under the eunuch admiral Zheng He. The first three voyages reached Calicut on India's Malabar coast, the fourth went on to Hormuz at the mouth of the Persian Gulf, and the last three reached Arabia and the coast of East Africa. The ships carried silks, porcelain, soldiers and interpreters, and brought home envoys, rare animals and tribute. The fleet fought three times: a pirate chief at Palembang, a Sinhalese king in Ceylon and a usurper in Sumatra. This map draws each voyage's route as it sails, port by port, and closes with the court's turn away from the sea and the loss of the records.",
+ "outcome": "The seventh voyage was the last. The ships were broken up or put to river work, and no later Ming fleet sailed the Indian Ocean.",
+ "uncertainty": "The routes are reconstructions: the sources give the order of ports, so the lanes are drawn through the straits and capes between them, and the legs between ports are not dated except on the seventh voyage. Lambri and the place of Liujiagang are approximate. Whether Zheng He sailed on the second voyage, which ports he reached himself, the number and size of the ships (the nine-masted giants of the 1597 novel are doubted, and one scholar puts the largest at about 70 m) and the fifth voyage's fleet are all disputed. Several detached squadrons are placed only schematically. The tale of the burned records is unproven.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Voyage route, switched on as it sails",
+   "style": "line"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Port of call",
+   "style": "dot"
+  },
+  {
+   "swatch": "#475569",
+   "label": "Opponents of the fleet",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Ming treasure voyages — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ming_treasure_voyages",
+   "kind": "web"
+  },
+  {
+   "title": "Zheng He — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zheng_He",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ming",
+   "name": "Ming China",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ming dynasty",
+    "wikidata": "Q9903"
+   },
+   "commanders": [
+    {
+     "name": "Zheng He",
+     "wikidata": "Q7333",
+     "role": "admiral of the treasure fleet"
+    }
+   ]
+  },
+  {
+   "id": "foes",
+   "name": "Opponents",
+   "color": "#475569"
+  }
+ ],
+ "units": [
+  {
+   "id": "fleet-1",
+   "side": "ming",
+   "kind": "fleet",
+   "label": "First fleet: 317 ships"
+  },
+  {
+   "id": "fleet-2",
+   "side": "ming",
+   "kind": "fleet",
+   "label": "Second fleet"
+  },
+  {
+   "id": "fleet-3",
+   "side": "ming",
+   "kind": "fleet",
+   "label": "Third fleet"
+  },
+  {
+   "id": "fleet-4",
+   "side": "ming",
+   "kind": "fleet",
+   "label": "Fourth fleet"
+  },
+  {
+   "id": "fleet-5",
+   "side": "ming",
+   "kind": "fleet",
+   "label": "Fifth fleet"
+  },
+  {
+   "id": "fleet-6",
+   "side": "ming",
+   "kind": "fleet",
+   "label": "Sixth fleet, main body"
+  },
+  {
+   "id": "fleet-garrison",
+   "side": "ming",
+   "kind": "fleet",
+   "label": "Fleet at Nanjing"
+  },
+  {
+   "id": "fleet-7",
+   "side": "ming",
+   "kind": "fleet",
+   "label": "Seventh fleet"
+  },
+  {
+   "id": "chen-zuyi",
+   "side": "foes",
+   "kind": "fleet",
+   "label": "Chen Zuyi's pirates"
+  },
+  {
+   "id": "kotte-army",
+   "side": "foes",
+   "kind": "army",
+   "label": "Alakeshvara's army"
+  },
+  {
+   "id": "zheng-troops",
+   "side": "ming",
+   "kind": "army",
+   "label": "Zheng He's 2,000"
+  },
+  {
+   "id": "sekandar",
+   "side": "foes",
+   "kind": "army",
+   "label": "Sekandar's men"
+  },
+  {
+   "id": "sq-hormuz",
+   "side": "ming",
+   "kind": "fleet",
+   "label": "Squadron to Hormuz"
+  },
+  {
+   "id": "sq-aden",
+   "side": "ming",
+   "kind": "fleet",
+   "label": "Squadron to Aden"
+  },
+  {
+   "id": "sq-africa",
+   "side": "ming",
+   "kind": "fleet",
+   "label": "Squadron to Mogadishu"
+  },
+  {
+   "id": "hong-squadron",
+   "side": "ming",
+   "kind": "ship",
+   "label": "Ship to Mecca"
+  }
+ ],
+ "features": [
+  {
+   "id": "nanjing",
+   "kind": "city",
+   "label": "Nanjing",
+   "at": [
+    118.77889,
+    32.06083
+   ],
+   "entity": {
+    "name": "Nanjing",
+    "wikidata": "Q16666"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "taicang",
+   "kind": "port",
+   "label": "Liujiagang",
+   "at": [
+    121.10435,
+    31.45152
+   ],
+   "entity": {
+    "name": "Taicang",
+    "wikidata": "Q61985"
+   },
+   "side": "ming",
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "changle",
+   "kind": "port",
+   "label": "Changle",
+   "at": [
+    119.50611,
+    25.96253
+   ],
+   "entity": {
+    "name": "Changle",
+    "wikidata": "Q766619"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "vijaya",
+   "kind": "port",
+   "label": "Vijaya, Champa",
+   "at": [
+    109.23168,
+    13.76986
+   ],
+   "entity": {
+    "name": "Champa",
+    "wikidata": "Q216786"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "surabaya",
+   "kind": "port",
+   "label": "Java (Surabaya)",
+   "at": [
+    112.73777,
+    -7.24628
+   ],
+   "entity": {
+    "name": "Surabaya",
+    "wikidata": "Q11462"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "palembang",
+   "kind": "port",
+   "label": "Palembang",
+   "at": [
+    104.76444,
+    -2.98333
+   ],
+   "entity": {
+    "name": "Palembang",
+    "wikidata": "Q8131"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "malacca",
+   "kind": "port",
+   "label": "Malacca",
+   "at": [
+    102.25111,
+    2.18889
+   ],
+   "entity": {
+    "name": "Malacca",
+    "wikidata": "Q61089"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "semudera",
+   "kind": "port",
+   "label": "Semudera",
+   "at": [
+    97.20056,
+    5.13406
+   ],
+   "entity": {
+    "name": "Pasai",
+    "wikidata": "Q3284315"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "lambri",
+   "kind": "port",
+   "label": "Lambri",
+   "at": [
+    95.3,
+    5.58
+   ],
+   "side": "ming",
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "galle",
+   "kind": "port",
+   "label": "Galle",
+   "at": [
+    80.21556,
+    6.03278
+   ],
+   "entity": {
+    "name": "Galle",
+    "wikidata": "Q319366"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "beruwala",
+   "kind": "port",
+   "label": "Beruwala",
+   "at": [
+    79.98333,
+    6.46667
+   ],
+   "entity": {
+    "name": "Beruwala",
+    "wikidata": "Q829211"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "colombo",
+   "kind": "port",
+   "label": "Colombo",
+   "at": [
+    79.86056,
+    6.92667
+   ],
+   "entity": {
+    "name": "Colombo",
+    "wikidata": "Q35381"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "kotte",
+   "kind": "city",
+   "label": "Kotte",
+   "at": [
+    79.91639,
+    6.9
+   ],
+   "entity": {
+    "name": "Sri Jayawardenepura Kotte",
+    "wikidata": "Q41963"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "cochin",
+   "kind": "port",
+   "label": "Cochin",
+   "at": [
+    76.28333,
+    9.96667
+   ],
+   "entity": {
+    "name": "Cochin",
+    "wikidata": "Q1800"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "calicut",
+   "kind": "port",
+   "label": "Calicut",
+   "at": [
+    75.78028,
+    11.24778
+   ],
+   "entity": {
+    "name": "Calicut",
+    "wikidata": "Q28729"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "hormuz",
+   "kind": "port",
+   "label": "Hormuz",
+   "at": [
+    56.46,
+    27.0675
+   ],
+   "entity": {
+    "name": "Kingdom of Hormuz",
+    "wikidata": "Q2478280"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "aden",
+   "kind": "port",
+   "label": "Aden",
+   "at": [
+    45.03333,
+    12.8
+   ],
+   "entity": {
+    "name": "Aden",
+    "wikidata": "Q131694"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "mogadishu",
+   "kind": "port",
+   "label": "Mogadishu",
+   "at": [
+    45.34194,
+    2.03917
+   ],
+   "entity": {
+    "name": "Mogadishu",
+    "wikidata": "Q2449"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "malindi",
+   "kind": "port",
+   "label": "Malindi",
+   "at": [
+    40.11667,
+    -3.21944
+   ],
+   "entity": {
+    "name": "Malindi",
+    "wikidata": "Q271411"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "jeddah",
+   "kind": "port",
+   "label": "Jeddah (port of Mecca)",
+   "at": [
+    39.16111,
+    21.52917
+   ],
+   "entity": {
+    "name": "Jeddah",
+    "wikidata": "Q374365"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "mecca",
+   "kind": "city",
+   "label": "Mecca",
+   "at": [
+    39.82611,
+    21.4225
+   ],
+   "entity": {
+    "name": "Mecca",
+    "wikidata": "Q5806"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "beijing",
+   "kind": "city",
+   "label": "Beijing",
+   "at": [
+    116.40753,
+    39.90403
+   ],
+   "entity": {
+    "name": "Beijing",
+    "wikidata": "Q956"
+   },
+   "side": "ming",
+   "active": false
+  },
+  {
+   "id": "voyage-1",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "First voyage, 1405–1407",
+   "line": [
+    [
+     118.7789,
+     32.0608
+    ],
+    [
+     119.4,
+     32.2
+    ],
+    [
+     120.3,
+     31.95
+    ],
+    [
+     121.0,
+     31.75
+    ],
+    [
+     121.1043,
+     31.4515
+    ],
+    [
+     121.9,
+     31.3
+    ],
+    [
+     122.1013,
+     30.6502
+    ],
+    [
+     122.3,
+     30.0
+    ],
+    [
+     122.1988,
+     29.4001
+    ],
+    [
+     122.0988,
+     28.8001
+    ],
+    [
+     122.0,
+     28.2
+    ],
+    [
+     121.4968,
+     27.5009
+    ],
+    [
+     121.0,
+     26.8
+    ],
+    [
+     120.4488,
+     26.5511
+    ],
+    [
+     119.9,
+     26.3
+    ],
+    [
+     119.5061,
+     25.9625
+    ]
+   ],
+   "side": "ming",
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "voyage-2",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Second voyage, 1407–1409",
+   "line": [
+    [
+     118.7789,
+     32.0608
+    ],
+    [
+     119.4,
+     32.2
+    ],
+    [
+     120.3,
+     31.95
+    ],
+    [
+     121.0,
+     31.75
+    ],
+    [
+     121.1043,
+     31.4515
+    ],
+    [
+     121.9,
+     31.3
+    ],
+    [
+     122.1013,
+     30.6502
+    ],
+    [
+     122.3,
+     30.0
+    ],
+    [
+     122.1988,
+     29.4001
+    ],
+    [
+     122.0988,
+     28.8001
+    ],
+    [
+     122.0,
+     28.2
+    ],
+    [
+     121.4968,
+     27.5009
+    ],
+    [
+     121.0,
+     26.8
+    ],
+    [
+     120.4488,
+     26.5511
+    ],
+    [
+     119.9,
+     26.3
+    ],
+    [
+     119.5061,
+     25.9625
+    ]
+   ],
+   "side": "ming",
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "voyage-3",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Third voyage, 1409–1411",
+   "line": [
+    [
+     118.7789,
+     32.0608
+    ],
+    [
+     119.4,
+     32.2
+    ],
+    [
+     120.3,
+     31.95
+    ],
+    [
+     121.0,
+     31.75
+    ],
+    [
+     121.1043,
+     31.4515
+    ],
+    [
+     121.9,
+     31.3
+    ],
+    [
+     122.1013,
+     30.6502
+    ],
+    [
+     122.3,
+     30.0
+    ],
+    [
+     122.1988,
+     29.4001
+    ],
+    [
+     122.0988,
+     28.8001
+    ],
+    [
+     122.0,
+     28.2
+    ],
+    [
+     121.4968,
+     27.5009
+    ],
+    [
+     121.0,
+     26.8
+    ],
+    [
+     120.4488,
+     26.5511
+    ],
+    [
+     119.9,
+     26.3
+    ],
+    [
+     119.5061,
+     25.9625
+    ]
+   ],
+   "side": "ming",
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "voyage-4",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Fourth voyage, 1413–1415",
+   "line": [
+    [
+     118.7789,
+     32.0608
+    ],
+    [
+     119.4,
+     32.2
+    ],
+    [
+     120.3,
+     31.95
+    ],
+    [
+     121.0,
+     31.75
+    ],
+    [
+     121.1043,
+     31.4515
+    ],
+    [
+     121.9,
+     31.3
+    ],
+    [
+     122.1013,
+     30.6502
+    ],
+    [
+     122.3,
+     30.0
+    ],
+    [
+     122.1988,
+     29.4001
+    ],
+    [
+     122.0988,
+     28.8001
+    ],
+    [
+     122.0,
+     28.2
+    ],
+    [
+     121.4968,
+     27.5009
+    ],
+    [
+     121.0,
+     26.8
+    ],
+    [
+     120.4488,
+     26.5511
+    ],
+    [
+     119.9,
+     26.3
+    ],
+    [
+     119.5061,
+     25.9625
+    ]
+   ],
+   "side": "ming",
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "voyage-5",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Fifth voyage, 1417–1419",
+   "line": [
+    [
+     118.7789,
+     32.0608
+    ],
+    [
+     119.4,
+     32.2
+    ],
+    [
+     120.3,
+     31.95
+    ],
+    [
+     121.0,
+     31.75
+    ],
+    [
+     121.1043,
+     31.4515
+    ],
+    [
+     121.9,
+     31.3
+    ],
+    [
+     122.1013,
+     30.6502
+    ],
+    [
+     122.3,
+     30.0
+    ],
+    [
+     122.1988,
+     29.4001
+    ],
+    [
+     122.0988,
+     28.8001
+    ],
+    [
+     122.0,
+     28.2
+    ],
+    [
+     121.4968,
+     27.5009
+    ],
+    [
+     121.0,
+     26.8
+    ],
+    [
+     120.4488,
+     26.5511
+    ],
+    [
+     119.9,
+     26.3
+    ],
+    [
+     119.5061,
+     25.9625
+    ]
+   ],
+   "side": "ming",
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "voyage-6",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Sixth voyage, 1421–1422",
+   "line": [
+    [
+     118.7789,
+     32.0608
+    ],
+    [
+     119.4,
+     32.2
+    ],
+    [
+     120.3,
+     31.95
+    ],
+    [
+     121.0,
+     31.75
+    ],
+    [
+     121.1043,
+     31.4515
+    ],
+    [
+     121.9,
+     31.3
+    ],
+    [
+     122.1013,
+     30.6502
+    ],
+    [
+     122.3,
+     30.0
+    ],
+    [
+     122.1988,
+     29.4001
+    ],
+    [
+     122.0988,
+     28.8001
+    ],
+    [
+     122.0,
+     28.2
+    ],
+    [
+     121.4968,
+     27.5009
+    ],
+    [
+     121.0,
+     26.8
+    ],
+    [
+     120.4488,
+     26.5511
+    ],
+    [
+     119.9,
+     26.3
+    ],
+    [
+     119.5061,
+     25.9625
+    ]
+   ],
+   "side": "ming",
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "voyage-7",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Seventh voyage, 1431–1433",
+   "line": [
+    [
+     118.7789,
+     32.0608
+    ],
+    [
+     119.4,
+     32.2
+    ],
+    [
+     120.3,
+     31.95
+    ],
+    [
+     121.0,
+     31.75
+    ],
+    [
+     121.1043,
+     31.4515
+    ],
+    [
+     121.9,
+     31.3
+    ],
+    [
+     122.1013,
+     30.6502
+    ],
+    [
+     122.3,
+     30.0
+    ],
+    [
+     122.1988,
+     29.4001
+    ],
+    [
+     122.0988,
+     28.8001
+    ],
+    [
+     122.0,
+     28.2
+    ],
+    [
+     121.4968,
+     27.5009
+    ],
+    [
+     121.0,
+     26.8
+    ],
+    [
+     120.4488,
+     26.5511
+    ],
+    [
+     119.9,
+     26.3
+    ],
+    [
+     119.5061,
+     25.9625
+    ]
+   ],
+   "side": "ming",
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hong-bao-mecca",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Hong Bao's men to Mecca",
+   "line": [
+    [
+     75.7803,
+     11.2478
+    ],
+    [
+     75.0216,
+     11.5005
+    ],
+    [
+     74.2615,
+     11.7513
+    ],
+    [
+     73.5,
+     12.0
+    ],
+    [
+     72.7156,
+     12.0781
+    ],
+    [
+     71.9307,
+     12.154
+    ],
+    [
+     71.1454,
+     12.2277
+    ],
+    [
+     70.3597,
+     12.2991
+    ],
+    [
+     69.5735,
+     12.3684
+    ],
+    [
+     68.787,
+     12.4353
+    ],
+    [
+     68.0,
+     12.5
+    ],
+    [
+     67.1097,
+     12.456
+    ],
+    [
+     66.2197,
+     12.409
+    ],
+    [
+     65.33,
+     12.3592
+    ],
+    [
+     64.4407,
+     12.3065
+    ],
+    [
+     63.5518,
+     12.2508
+    ],
+    [
+     62.6632,
+     12.1924
+    ],
+    [
+     61.7751,
+     12.1311
+    ],
+    [
+     60.8873,
+     12.0669
+    ],
+    [
+     60.0,
+     12.0
+    ],
+    [
+     59.1127,
+     12.0669
+    ],
+    [
+     58.2249,
+     12.1311
+    ],
+    [
+     57.3368,
+     12.1924
+    ],
+    [
+     56.4482,
+     12.2508
+    ],
+    [
+     55.5593,
+     12.3065
+    ],
+    [
+     54.67,
+     12.3592
+    ],
+    [
+     53.7803,
+     12.409
+    ],
+    [
+     52.8903,
+     12.456
+    ],
+    [
+     52.0,
+     12.5
+    ],
+    [
+     51.0997,
+     12.486
+    ],
+    [
+     50.1996,
+     12.4689
+    ],
+    [
+     49.2996,
+     12.4489
+    ],
+    [
+     48.3997,
+     12.426
+    ],
+    [
+     47.5,
+     12.4
+    ],
+    [
+     46.6786,
+     12.5358
+    ],
+    [
+     45.8564,
+     12.6692
+    ],
+    [
+     45.0333,
+     12.8
+    ],
+    [
+     44.2413,
+     12.6762
+    ],
+    [
+     43.45,
+     12.55
+    ],
+    [
+     42.9408,
+     13.064
+    ],
+    [
+     42.4294,
+     13.5771
+    ],
+    [
+     41.9159,
+     14.0891
+    ],
+    [
+     41.4,
+     14.6
+    ],
+    [
+     41.0843,
+     15.2809
+    ],
+    [
+     40.7666,
+     15.9614
+    ],
+    [
+     40.4467,
+     16.6415
+    ],
+    [
+     40.1246,
+     17.321
+    ],
+    [
+     39.8,
+     18.0
+    ],
+    [
+     39.5292,
+     18.8256
+    ],
+    [
+     39.2557,
+     19.6508
+    ],
+    [
+     38.9793,
+     20.4756
+    ],
+    [
+     38.7,
+     21.3
+    ],
+    [
+     39.1611,
+     21.5292
+    ]
+   ],
+   "side": "ming",
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "fleet-built",
+   "title": "A fleet for the Western Ocean",
+   "time": "1403–1405",
+   "narrative": "In 1403 the Yongle Emperor, on the throne since the year before, ordered the provinces of Fujian, Jiangxi, Zhejiang and Huguang and the garrisons of Nanjing and Suzhou to build ships. The Longjiang shipyard on the Qinhuai River, where it meets the Yangtze at Nanjing, made the treasure ships, and some older hulls were converted. The emperor gave the command to the eunuch Zheng He, a Grand Director of the Directorate of Palace Servants, and handed him blank scrolls stamped with the imperial seal for orders at sea. Wang Jinghong, Hou Xian and other court eunuchs were his deputies, and the crews were mostly soldiers recruited in Fujian.",
+   "positions": {
+    "fleet-1": {
+     "at": [
+      118.9,
+      32.04
+     ],
+     "state": "ready"
+    }
+   },
+   "date": {
+    "year": 1403,
+    "end": {
+     "year": 1405
+    }
+   },
+   "camera": {
+    "center": [
+     112.0,
+     30.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Ming dynasty",
+     "wikidata": "Q9903",
+     "role": "the empire that built the fleet",
+     "show": true
+    },
+    {
+     "name": "Yongle Emperor",
+     "wikidata": "Q9965",
+     "role": "ordered the fleet, 1403"
+    },
+    {
+     "name": "Zheng He",
+     "wikidata": "Q7333",
+     "role": "admiral of the fleet"
+    },
+    {
+     "name": "Nanjing",
+     "wikidata": "Q16666",
+     "role": "capital; Longjiang shipyard"
+    }
+   ],
+   "features": {
+    "nanjing": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "first-leaves",
+   "title": "The first fleet puts to sea",
+   "time": "July–December 1405",
+   "narrative": "An imperial edict of 11 July 1405 sent Zheng He, Wang Jinghong and others to the countries of the Western Ocean, with letters and gifts of gold brocade and silks for their kings. The emperor feasted the crews, and prayers and sacrifices were made to Tianfei, the sailors' goddess. By autumn the fleet had gathered at Nanjing; it called at Liujiagang on the lower Yangtze, where it was formed into squadrons, and then went down the coast to Changle in Fujian to wait for the northeast monsoon. The sources give 317 ships, among them 62 treasure ships, and about 27,800 men.",
+   "positions": {
+    "fleet-1": {
+     "at": [
+      119.9,
+      26.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-1",
+     "type": "sail",
+     "path": [
+      [
+       118.9,
+       32.04
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.10435,
+       31.45152
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.9,
+       26.3
+      ]
+     ],
+     "label": "first voyage: 317 ships",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1405,
+    "month": 7,
+    "end": {
+     "year": 1405,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     115.0,
+     29.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Zheng He",
+     "wikidata": "Q7333",
+     "role": "commander"
+    },
+    {
+     "name": "Yongle Emperor",
+     "wikidata": "Q9965",
+     "role": "issued the edict of 11 July 1405"
+    }
+   ],
+   "features": {
+    "voyage-1": {
+     "active": true,
+     "line": [
+      [
+       118.7789,
+       32.0608
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.1043,
+       31.4515
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.1013,
+       30.6502
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.1988,
+       29.4001
+      ],
+      [
+       122.0988,
+       28.8001
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.4968,
+       27.5009
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       120.4488,
+       26.5511
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.5061,
+       25.9625
+      ]
+     ]
+    },
+    "taicang": {
+     "active": true
+    },
+    "changle": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "first-voyage",
+   "title": "Champa, Java, Sumatra and Calicut",
+   "time": "1406–1407",
+   "narrative": "From Fujian the fleet crossed the South China Sea to Champa and went on to Java, Malacca, Aru and Semudera, and to Lambri at the tip of Sumatra. From Lambri it struck straight across the Indian Ocean, sighted the mountains of Ceylon some nine days later and anchored off the island's west coast, where King Alakeshvara met it with hostility. It sailed on to Calicut on the Malabar coast, where one account has it staying about four months from December, and rounded Cape Comorin to turn for home. The ports are the sources' order; the lanes are drawn by us.",
+   "positions": {
+    "fleet-1": {
+     "at": [
+      75.5,
+      11.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-1",
+     "type": "sail",
+     "path": [
+      [
+       119.9,
+       26.3
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.23168,
+       13.76986
+      ],
+      [
+       109.7,
+       11.5
+      ],
+      [
+       109.4,
+       9.0
+      ],
+      [
+       108.4,
+       6.0
+      ],
+      [
+       108.6,
+       2.5
+      ],
+      [
+       108.2,
+       -1.9
+      ],
+      [
+       110.5,
+       -4.9
+      ],
+      [
+       112.0,
+       -6.3
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.73777,
+       -7.24628
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       106.4,
+       -3.6
+      ],
+      [
+       105.5,
+       -2.5
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       104.76444,
+       -2.98333
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       104.9,
+       1.15
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.25111,
+       2.18889
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.20056,
+       5.13406
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       80.21556,
+       6.03278
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       77.6,
+       7.2
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.28333,
+       9.96667
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.5,
+       11.15
+      ]
+     ],
+     "label": "Calicut, early 1407",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1406,
+    "end": {
+     "year": 1407,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     95.0,
+     10.0
+    ],
+    "zoom": 3.1
+   },
+   "entities": [
+    {
+     "name": "Calicut",
+     "wikidata": "Q28729",
+     "role": "westernmost port of the first voyage"
+    },
+    {
+     "name": "Malacca",
+     "wikidata": "Q61089",
+     "role": "where the Ming set up a depot"
+    },
+    {
+     "name": "Champa",
+     "wikidata": "Q216786",
+     "role": "first port of call",
+     "show": true
+    }
+   ],
+   "features": {
+    "voyage-1": {
+     "line": [
+      [
+       118.7789,
+       32.0608
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.1043,
+       31.4515
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.1013,
+       30.6502
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.1988,
+       29.4001
+      ],
+      [
+       122.0988,
+       28.8001
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.4968,
+       27.5009
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       120.4488,
+       26.5511
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.5061,
+       25.9625
+      ],
+      [
+       119.9053,
+       25.2818
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       119.7284,
+       24.0354
+      ],
+      [
+       119.1618,
+       23.4687
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       117.896,
+       22.503
+      ],
+      [
+       117.196,
+       22.103
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       115.9118,
+       21.1639
+      ],
+      [
+       115.3278,
+       20.6258
+      ],
+      [
+       114.7479,
+       20.0857
+      ],
+      [
+       114.172,
+       19.5438
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       113.145,
+       18.3516
+      ],
+      [
+       112.6935,
+       17.702
+      ],
+      [
+       112.2452,
+       17.0515
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       111.1961,
+       15.735
+      ],
+      [
+       110.5962,
+       15.0683
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.6153,
+       14.0852
+      ],
+      [
+       109.2317,
+       13.7699
+      ],
+      [
+       109.3887,
+       13.0133
+      ],
+      [
+       109.5448,
+       12.2567
+      ],
+      [
+       109.7,
+       11.5
+      ],
+      [
+       109.5995,
+       10.6667
+      ],
+      [
+       109.4995,
+       9.8334
+      ],
+      [
+       109.4,
+       9.0
+      ],
+      [
+       109.1487,
+       8.2502
+      ],
+      [
+       108.8983,
+       7.5003
+      ],
+      [
+       108.6488,
+       6.7502
+      ],
+      [
+       108.4,
+       6.0
+      ],
+      [
+       108.4502,
+       5.125
+      ],
+      [
+       108.5002,
+       4.25
+      ],
+      [
+       108.5502,
+       3.375
+      ],
+      [
+       108.6,
+       2.5
+      ],
+      [
+       108.5199,
+       1.62
+      ],
+      [
+       108.4399,
+       0.74
+      ],
+      [
+       108.36,
+       -0.14
+      ],
+      [
+       108.28,
+       -1.02
+      ],
+      [
+       108.2,
+       -1.9
+      ],
+      [
+       108.659,
+       -2.5004
+      ],
+      [
+       109.1183,
+       -3.1006
+      ],
+      [
+       109.5782,
+       -3.7007
+      ],
+      [
+       110.0388,
+       -4.3005
+      ],
+      [
+       110.5,
+       -4.9
+      ],
+      [
+       110.9992,
+       -5.3671
+      ],
+      [
+       111.4992,
+       -5.8338
+      ],
+      [
+       112.0,
+       -6.3
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.7378,
+       -7.2463
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       111.8322,
+       -6.3011
+      ],
+      [
+       111.0655,
+       -5.9011
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       109.499,
+       -5.101
+      ],
+      [
+       108.6991,
+       -4.7009
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       107.1497,
+       -3.9503
+      ],
+      [
+       106.4,
+       -3.6
+      ],
+      [
+       105.9498,
+       -3.0501
+      ],
+      [
+       105.5,
+       -2.5
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       104.7644,
+       -2.9833
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       105.1,
+       -1.65
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.35,
+       -0.3
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       105.2,
+       0.775
+      ],
+      [
+       104.9,
+       1.15
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       103.1,
+       1.35
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.2511,
+       2.1889
+      ],
+      [
+       101.7257,
+       2.4445
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.7002,
+       3.1001
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.7004,
+       4.1002
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.6003,
+       5.0503
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.2006,
+       5.1341
+      ],
+      [
+       96.8004,
+       5.3672
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.9502,
+       5.8901
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       93.7746,
+       6.1669
+      ],
+      [
+       92.9493,
+       6.1325
+      ],
+      [
+       92.1241,
+       6.0969
+      ],
+      [
+       91.2991,
+       6.06
+      ],
+      [
+       90.4741,
+       6.0218
+      ],
+      [
+       89.6493,
+       5.9824
+      ],
+      [
+       88.8246,
+       5.9418
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       87.1996,
+       5.8222
+      ],
+      [
+       86.3993,
+       5.7433
+      ],
+      [
+       85.5993,
+       5.6633
+      ],
+      [
+       84.7996,
+       5.5822
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       83.2,
+       5.5011
+      ],
+      [
+       82.4,
+       5.5011
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       80.9001,
+       5.6004
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       80.2156,
+       6.0328
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       79.0343,
+       6.5344
+      ],
+      [
+       78.3177,
+       6.8677
+      ],
+      [
+       77.6,
+       7.2
+      ],
+      [
+       77.1344,
+       7.6672
+      ],
+      [
+       76.6677,
+       8.1339
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       76.0003,
+       9.2001
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.2833,
+       9.9667
+      ],
+      [
+       75.992,
+       10.3335
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.7803,
+       11.2478
+      ]
+     ]
+    },
+    "vijaya": {
+     "active": true
+    },
+    "surabaya": {
+     "active": true
+    },
+    "malacca": {
+     "active": true
+    },
+    "semudera": {
+     "active": true
+    },
+    "lambri": {
+     "active": true
+    },
+    "galle": {
+     "active": true
+    },
+    "cochin": {
+     "active": true
+    },
+    "calicut": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "palembang",
+   "title": "Chen Zuyi's pirates at Palembang",
+   "time": "1407",
+   "narrative": "On the way home the fleet reached Palembang, where the pirate chief Chen Zuyi had seized the port and was dominating the sea lane of the Strait of Malacca. The Chinese fought and destroyed his fleet. Chen and his lieutenants were executed at Nanjing when the fleet came back on 2 October 1407. The court named Shi Jinqing Pacification Superintendent of Palembang, which gave it a friend at the port, and envoys from Calicut, Quilon, Semudera, Aru, Malacca and other lands came to court with the fleet to pay homage and present local goods.",
+   "positions": {
+    "chen-zuyi": {
+     "at": [
+      104.95,
+      -2.45
+     ],
+     "state": "engaged"
+    },
+    "fleet-1": {
+     "at": [
+      105.2,
+      -2.2
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-1",
+     "type": "attack",
+     "path": [
+      [
+       75.5,
+       11.15
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       76.28333,
+       9.96667
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       77.6,
+       7.2
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       97.20056,
+       5.13406
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       102.25111,
+       2.18889
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       104.9,
+       1.15
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       105.2,
+       -2.2
+      ]
+     ],
+     "label": "homeward, the fleet engages the pirates",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      105.4,
+      -1.5
+     ],
+     "text": "Chen Zuyi's fleet destroyed",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1407,
+    "end": {
+     "year": 1407,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     104.0,
+     0.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Chen Zuyi",
+     "wikidata": "Q5091011",
+     "role": "pirate chief, executed 1407"
+    },
+    {
+     "name": "Palembang",
+     "wikidata": "Q8131",
+     "role": "battle site, 1407"
+    }
+   ],
+   "features": {
+    "voyage-1": {
+     "active": false
+    },
+    "palembang": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "second-voyage",
+   "title": "The second voyage, to Calicut",
+   "time": "October 1407–1409",
+   "narrative": "An order of October 1407, within days of the first fleet's return, sent Zheng He, Wang Jinghong and Hou Xian out again; the record shows 249 ships converted for it. A squadron went ahead to Champa, and the main fleet followed by Liujiagang and Changle to Champa, Java, Malacca, Semudera, Cochin and Calicut, skipping Ceylon. In Java the Chinese settled the quarrel over the 170 Ming men whom the king of West Java had killed, for which he owed 60,000 liang of gold. At Calicut the fleet invested Mana Vikraan as king and raised a tablet. It was home in summer 1409.",
+   "positions": {
+    "chen-zuyi": {
+     "state": "hidden"
+    },
+    "fleet-1": {
+     "state": "hidden"
+    },
+    "fleet-2": {
+     "at": [
+      75.5,
+      11.15
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-2",
+     "type": "sail",
+     "path": [
+      [
+       118.77889,
+       32.06083
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.10435,
+       31.45152
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.50611,
+       25.96253
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.23168,
+       13.76986
+      ],
+      [
+       109.7,
+       11.5
+      ],
+      [
+       109.4,
+       9.0
+      ],
+      [
+       108.4,
+       6.0
+      ],
+      [
+       108.6,
+       2.5
+      ],
+      [
+       108.2,
+       -1.9
+      ],
+      [
+       110.5,
+       -4.9
+      ],
+      [
+       112.0,
+       -6.3
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.73777,
+       -7.24628
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       106.4,
+       -3.6
+      ],
+      [
+       105.5,
+       -2.5
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       104.76444,
+       -2.98333
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       104.9,
+       1.15
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.25111,
+       2.18889
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.20056,
+       5.13406
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       88.0,
+       6.0
+      ],
+      [
+       80.8,
+       5.5
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       77.6,
+       7.2
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.28333,
+       9.96667
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.5,
+       11.15
+      ]
+     ],
+     "label": "second voyage: 249 ships",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1407,
+    "month": 10,
+    "end": {
+     "year": 1409,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     95.0,
+     10.0
+    ],
+    "zoom": 3.1
+   },
+   "entities": [
+    {
+     "name": "Zheng He",
+     "wikidata": "Q7333",
+     "role": "commander, though some doubt he sailed"
+    },
+    {
+     "name": "Surabaya",
+     "wikidata": "Q11462",
+     "role": "Java, where the dispute was settled"
+    }
+   ],
+   "features": {
+    "palembang": {
+     "state": null
+    },
+    "voyage-2": {
+     "active": true,
+     "line": [
+      [
+       118.7789,
+       32.0608
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.1043,
+       31.4515
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.1013,
+       30.6502
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.1988,
+       29.4001
+      ],
+      [
+       122.0988,
+       28.8001
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.4968,
+       27.5009
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       120.4488,
+       26.5511
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.5061,
+       25.9625
+      ],
+      [
+       119.9053,
+       25.2818
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       119.7284,
+       24.0354
+      ],
+      [
+       119.1618,
+       23.4687
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       117.896,
+       22.503
+      ],
+      [
+       117.196,
+       22.103
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       115.9118,
+       21.1639
+      ],
+      [
+       115.3278,
+       20.6258
+      ],
+      [
+       114.7479,
+       20.0857
+      ],
+      [
+       114.172,
+       19.5438
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       113.145,
+       18.3516
+      ],
+      [
+       112.6935,
+       17.702
+      ],
+      [
+       112.2452,
+       17.0515
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       111.1961,
+       15.735
+      ],
+      [
+       110.5962,
+       15.0683
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.6153,
+       14.0852
+      ],
+      [
+       109.2317,
+       13.7699
+      ],
+      [
+       109.3887,
+       13.0133
+      ],
+      [
+       109.5448,
+       12.2567
+      ],
+      [
+       109.7,
+       11.5
+      ],
+      [
+       109.5995,
+       10.6667
+      ],
+      [
+       109.4995,
+       9.8334
+      ],
+      [
+       109.4,
+       9.0
+      ],
+      [
+       109.1487,
+       8.2502
+      ],
+      [
+       108.8983,
+       7.5003
+      ],
+      [
+       108.6488,
+       6.7502
+      ],
+      [
+       108.4,
+       6.0
+      ],
+      [
+       108.4502,
+       5.125
+      ],
+      [
+       108.5002,
+       4.25
+      ],
+      [
+       108.5502,
+       3.375
+      ],
+      [
+       108.6,
+       2.5
+      ],
+      [
+       108.5199,
+       1.62
+      ],
+      [
+       108.4399,
+       0.74
+      ],
+      [
+       108.36,
+       -0.14
+      ],
+      [
+       108.28,
+       -1.02
+      ],
+      [
+       108.2,
+       -1.9
+      ],
+      [
+       108.659,
+       -2.5004
+      ],
+      [
+       109.1183,
+       -3.1006
+      ],
+      [
+       109.5782,
+       -3.7007
+      ],
+      [
+       110.0388,
+       -4.3005
+      ],
+      [
+       110.5,
+       -4.9
+      ],
+      [
+       110.9992,
+       -5.3671
+      ],
+      [
+       111.4992,
+       -5.8338
+      ],
+      [
+       112.0,
+       -6.3
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.7378,
+       -7.2463
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       111.8322,
+       -6.3011
+      ],
+      [
+       111.0655,
+       -5.9011
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       109.499,
+       -5.101
+      ],
+      [
+       108.6991,
+       -4.7009
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       107.1497,
+       -3.9503
+      ],
+      [
+       106.4,
+       -3.6
+      ],
+      [
+       105.9498,
+       -3.0501
+      ],
+      [
+       105.5,
+       -2.5
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       104.7644,
+       -2.9833
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       105.1,
+       -1.65
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.35,
+       -0.3
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       105.2,
+       0.775
+      ],
+      [
+       104.9,
+       1.15
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       103.1,
+       1.35
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.2511,
+       2.1889
+      ],
+      [
+       101.7257,
+       2.4445
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.7002,
+       3.1001
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.7004,
+       4.1002
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.6003,
+       5.0503
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.2006,
+       5.1341
+      ],
+      [
+       96.8004,
+       5.3672
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.4894,
+       5.6312
+      ],
+      [
+       93.6787,
+       5.6814
+      ],
+      [
+       92.8679,
+       5.7303
+      ],
+      [
+       92.0569,
+       5.7782
+      ],
+      [
+       91.2458,
+       5.8249
+      ],
+      [
+       90.4345,
+       5.8704
+      ],
+      [
+       89.6231,
+       5.9148
+      ],
+      [
+       88.8116,
+       5.958
+      ],
+      [
+       88.0,
+       6.0
+      ],
+      [
+       87.0993,
+       5.9425
+      ],
+      [
+       86.1988,
+       5.8835
+      ],
+      [
+       85.2985,
+       5.8231
+      ],
+      [
+       84.3984,
+       5.7613
+      ],
+      [
+       83.4985,
+       5.698
+      ],
+      [
+       82.5988,
+       5.6334
+      ],
+      [
+       81.6993,
+       5.5674
+      ],
+      [
+       80.8,
+       5.5
+      ],
+      [
+       80.2753,
+       5.8502
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       79.0343,
+       6.5344
+      ],
+      [
+       78.3177,
+       6.8677
+      ],
+      [
+       77.6,
+       7.2
+      ],
+      [
+       77.1344,
+       7.6672
+      ],
+      [
+       76.6677,
+       8.1339
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       76.0003,
+       9.2001
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.2833,
+       9.9667
+      ],
+      [
+       75.992,
+       10.3335
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.7803,
+       11.2478
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "third-voyage",
+   "title": "The third voyage reaches Ceylon",
+   "time": "October 1409–1410",
+   "narrative": "The third voyage left Liujiagang in October 1409 and, after the winter wait at Changle, passed the Wuhumen at the mouth of the Min in early 1410. It called at Champa, Java, Malacca, Semudera, then Ceylon, Quilon, Cochin and Calicut; Wang Jinghong and Hou Xian made short detours to Siam and other ports. A record counts 48 treasure ships and over 27,000 men, with an unnamed array of support ships. The fleet landed at Galle in 1410. The Ming chronicle runs the second and third voyages into one; the Liujiagang and Changle inscriptions keep them apart.",
+   "positions": {
+    "fleet-2": {
+     "state": "hidden"
+    },
+    "fleet-3": {
+     "at": [
+      80.2,
+      5.75
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-3",
+     "type": "sail",
+     "path": [
+      [
+       118.77889,
+       32.06083
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.10435,
+       31.45152
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.50611,
+       25.96253
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.23168,
+       13.76986
+      ],
+      [
+       109.7,
+       11.5
+      ],
+      [
+       109.4,
+       9.0
+      ],
+      [
+       108.4,
+       6.0
+      ],
+      [
+       108.6,
+       2.5
+      ],
+      [
+       108.2,
+       -1.9
+      ],
+      [
+       110.5,
+       -4.9
+      ],
+      [
+       112.0,
+       -6.3
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.73777,
+       -7.24628
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       106.4,
+       -3.6
+      ],
+      [
+       105.5,
+       -2.5
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       104.76444,
+       -2.98333
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       104.9,
+       1.15
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.25111,
+       2.18889
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.20056,
+       5.13406
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       80.2,
+       5.75
+      ]
+     ],
+     "label": "third voyage: 48 treasure ships",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1409,
+    "month": 10,
+    "end": {
+     "year": 1410,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     95.0,
+     10.0
+    ],
+    "zoom": 3.1
+   },
+   "entities": [
+    {
+     "name": "Galle",
+     "wikidata": "Q319366",
+     "role": "landing in Ceylon, 1410"
+    },
+    {
+     "name": "Zheng He",
+     "wikidata": "Q7333",
+     "role": "commander"
+    }
+   ],
+   "features": {
+    "voyage-2": {
+     "active": false
+    },
+    "voyage-3": {
+     "active": true,
+     "line": [
+      [
+       118.7789,
+       32.0608
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.1043,
+       31.4515
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.1013,
+       30.6502
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.1988,
+       29.4001
+      ],
+      [
+       122.0988,
+       28.8001
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.4968,
+       27.5009
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       120.4488,
+       26.5511
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.5061,
+       25.9625
+      ],
+      [
+       119.9053,
+       25.2818
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       119.7284,
+       24.0354
+      ],
+      [
+       119.1618,
+       23.4687
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       117.896,
+       22.503
+      ],
+      [
+       117.196,
+       22.103
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       115.9118,
+       21.1639
+      ],
+      [
+       115.3278,
+       20.6258
+      ],
+      [
+       114.7479,
+       20.0857
+      ],
+      [
+       114.172,
+       19.5438
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       113.145,
+       18.3516
+      ],
+      [
+       112.6935,
+       17.702
+      ],
+      [
+       112.2452,
+       17.0515
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       111.1961,
+       15.735
+      ],
+      [
+       110.5962,
+       15.0683
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.6153,
+       14.0852
+      ],
+      [
+       109.2317,
+       13.7699
+      ],
+      [
+       109.3887,
+       13.0133
+      ],
+      [
+       109.5448,
+       12.2567
+      ],
+      [
+       109.7,
+       11.5
+      ],
+      [
+       109.5995,
+       10.6667
+      ],
+      [
+       109.4995,
+       9.8334
+      ],
+      [
+       109.4,
+       9.0
+      ],
+      [
+       109.1487,
+       8.2502
+      ],
+      [
+       108.8983,
+       7.5003
+      ],
+      [
+       108.6488,
+       6.7502
+      ],
+      [
+       108.4,
+       6.0
+      ],
+      [
+       108.4502,
+       5.125
+      ],
+      [
+       108.5002,
+       4.25
+      ],
+      [
+       108.5502,
+       3.375
+      ],
+      [
+       108.6,
+       2.5
+      ],
+      [
+       108.5199,
+       1.62
+      ],
+      [
+       108.4399,
+       0.74
+      ],
+      [
+       108.36,
+       -0.14
+      ],
+      [
+       108.28,
+       -1.02
+      ],
+      [
+       108.2,
+       -1.9
+      ],
+      [
+       108.659,
+       -2.5004
+      ],
+      [
+       109.1183,
+       -3.1006
+      ],
+      [
+       109.5782,
+       -3.7007
+      ],
+      [
+       110.0388,
+       -4.3005
+      ],
+      [
+       110.5,
+       -4.9
+      ],
+      [
+       110.9992,
+       -5.3671
+      ],
+      [
+       111.4992,
+       -5.8338
+      ],
+      [
+       112.0,
+       -6.3
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.7378,
+       -7.2463
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       111.8322,
+       -6.3011
+      ],
+      [
+       111.0655,
+       -5.9011
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       109.499,
+       -5.101
+      ],
+      [
+       108.6991,
+       -4.7009
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       107.1497,
+       -3.9503
+      ],
+      [
+       106.4,
+       -3.6
+      ],
+      [
+       105.9498,
+       -3.0501
+      ],
+      [
+       105.5,
+       -2.5
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       104.7644,
+       -2.9833
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       105.1,
+       -1.65
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.35,
+       -0.3
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       105.2,
+       0.775
+      ],
+      [
+       104.9,
+       1.15
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       103.1,
+       1.35
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.2511,
+       2.1889
+      ],
+      [
+       101.7257,
+       2.4445
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.7002,
+       3.1001
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.7004,
+       4.1002
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.6003,
+       5.0503
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.2006,
+       5.1341
+      ],
+      [
+       96.8004,
+       5.3672
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.9502,
+       5.8901
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       93.7746,
+       6.1669
+      ],
+      [
+       92.9493,
+       6.1325
+      ],
+      [
+       92.1241,
+       6.0969
+      ],
+      [
+       91.2991,
+       6.06
+      ],
+      [
+       90.4741,
+       6.0218
+      ],
+      [
+       89.6493,
+       5.9824
+      ],
+      [
+       88.8246,
+       5.9418
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       87.1996,
+       5.8222
+      ],
+      [
+       86.3993,
+       5.7433
+      ],
+      [
+       85.5993,
+       5.6633
+      ],
+      [
+       84.7996,
+       5.5822
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       83.2,
+       5.5011
+      ],
+      [
+       82.4,
+       5.5011
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       80.9001,
+       5.6004
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       80.2156,
+       6.0328
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       79.8,
+       6.45
+      ],
+      [
+       79.7,
+       6.9
+      ],
+      [
+       79.8606,
+       6.9267
+      ],
+      [
+       79.1806,
+       7.1138
+      ],
+      [
+       78.5,
+       7.3
+      ],
+      [
+       77.7349,
+       7.7347
+      ],
+      [
+       76.9683,
+       8.1681
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       76.0003,
+       9.2001
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.2833,
+       9.9667
+      ],
+      [
+       75.992,
+       10.3335
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.7803,
+       11.2478
+      ]
+     ]
+    },
+    "colombo": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "kotte",
+   "title": "Kotte falls, Alakeshvara is taken",
+   "time": "1411",
+   "narrative": "On the way home in 1411 the fleet met King Alakeshvara of Ceylon, whom the Ming blamed for threatening the island's waters and the shipping of southern India. The Chinese thought the Sinhalese rude and hostile. Zheng He with 2,000 troops went overland to Kotte; the king cut him off from the fleet at Colombo and planned an attack on it. Zheng instead took the capital. A Sinhalese army recorded as over 50,000 came back, was beaten several times and the king, his family and his officials were captured. Zheng reached Nanjing on 6 July 1411; the emperor freed the captives and set Parakramabahu VI on the throne.",
+   "positions": {
+    "fleet-3": {
+     "at": [
+      79.55,
+      6.95
+     ],
+     "state": "engaged"
+    },
+    "kotte-army": {
+     "at": [
+      80.15,
+      6.85
+     ],
+     "state": "engaged"
+    },
+    "zheng-troops": {
+     "at": [
+      79.91639,
+      6.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-3",
+     "type": "sail",
+     "path": [
+      [
+       80.2,
+       5.75
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       79.6,
+       6.5
+      ],
+      [
+       79.55,
+       6.95
+      ]
+     ],
+     "label": "the fleet at Colombo",
+     "conjectural": true
+    },
+    {
+     "unit": "zheng-troops",
+     "type": "attack",
+     "path": [
+      [
+       79.75,
+       6.93
+      ],
+      [
+       79.85,
+       6.92
+      ],
+      [
+       79.91639,
+       6.9
+      ]
+     ],
+     "label": "2,000 troops overland to Kotte",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      80.3,
+      7.15
+     ],
+     "text": "Sinhalese army of 50,000+ beaten",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1411,
+    "end": {
+     "year": 1411,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     80.0,
+     7.5
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Parakramabahu VI",
+     "wikidata": "Q7134858",
+     "role": "put on the throne by the Ming"
+    },
+    {
+     "name": "Sri Jayawardenepura Kotte",
+     "wikidata": "Q41963",
+     "role": "captured capital"
+    },
+    {
+     "name": "Colombo",
+     "wikidata": "Q35381",
+     "role": "where the fleet lay"
+    }
+   ],
+   "features": {
+    "kotte": {
+     "active": true,
+     "state": "captured",
+     "held_by": "ming"
+    }
+   }
+  },
+  {
+   "id": "fourth-voyage",
+   "title": "The fourth voyage reaches Hormuz",
+   "time": "December 1413–1415",
+   "narrative": "The fourth voyage was ordered on 18 December 1412. The interpreter Ma Huan joined it, and Hasan, an Arabic speaker Zheng found at Xi'an, went for the Muslim lands ahead. The fleet left Fujian around late December 1413. It called at Champa, Kelantan, Pahang, Malacca, Palembang, Java, Lambri and Semudera, then at Ceylon, Cochin and Calicut, and for the first time sailed beyond Calicut, by the Maldives to Hormuz at the mouth of the Persian Gulf. The record counts 63 treasure ships and about 28,000 men; the stop dates are not recorded.",
+   "positions": {
+    "fleet-3": {
+     "state": "hidden"
+    },
+    "kotte-army": {
+     "state": "hidden"
+    },
+    "zheng-troops": {
+     "state": "hidden"
+    },
+    "fleet-4": {
+     "at": [
+      56.7,
+      26.6
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-4",
+     "type": "sail",
+     "path": [
+      [
+       118.77889,
+       32.06083
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.10435,
+       31.45152
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.50611,
+       25.96253
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.23168,
+       13.76986
+      ],
+      [
+       108.6,
+       8.9
+      ],
+      [
+       105.8,
+       5.8
+      ],
+      [
+       104.8,
+       3.6
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.25111,
+       2.18889
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.20056,
+       5.13406
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       80.21556,
+       6.03278
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       79.8,
+       6.45
+      ],
+      [
+       79.7,
+       6.9
+      ],
+      [
+       79.86056,
+       6.92667
+      ],
+      [
+       78.5,
+       7.3
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.28333,
+       9.96667
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.78028,
+       11.24778
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       71.0,
+       13.5
+      ],
+      [
+       66.0,
+       18.0
+      ],
+      [
+       62.0,
+       21.6
+      ],
+      [
+       60.3,
+       22.9
+      ],
+      [
+       59.3,
+       24.3
+      ],
+      [
+       57.8,
+       25.2
+      ],
+      [
+       56.8,
+       26.0
+      ],
+      [
+       56.6,
+       26.7
+      ],
+      [
+       56.7,
+       26.6
+      ]
+     ],
+     "label": "fourth voyage: 63 treasure ships",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1413,
+    "month": 12,
+    "end": {
+     "year": 1415,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     80.0,
+     14.0
+    ],
+    "zoom": 2.9
+   },
+   "entities": [
+    {
+     "name": "Ma Huan",
+     "wikidata": "Q702918",
+     "role": "interpreter, joined the fleet"
+    },
+    {
+     "name": "Kingdom of Hormuz",
+     "wikidata": "Q2478280",
+     "role": "farthest port, 1414"
+    },
+    {
+     "name": "Kozhikode",
+     "wikidata": "Q28729",
+     "role": "last port of earlier voyages"
+    }
+   ],
+   "features": {
+    "voyage-3": {
+     "active": false
+    },
+    "voyage-4": {
+     "active": true,
+     "line": [
+      [
+       118.7789,
+       32.0608
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.1043,
+       31.4515
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.1013,
+       30.6502
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.1988,
+       29.4001
+      ],
+      [
+       122.0988,
+       28.8001
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.4968,
+       27.5009
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       120.4488,
+       26.5511
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.5061,
+       25.9625
+      ],
+      [
+       119.9053,
+       25.2818
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       119.7284,
+       24.0354
+      ],
+      [
+       119.1618,
+       23.4687
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       117.896,
+       22.503
+      ],
+      [
+       117.196,
+       22.103
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       115.9118,
+       21.1639
+      ],
+      [
+       115.3278,
+       20.6258
+      ],
+      [
+       114.7479,
+       20.0857
+      ],
+      [
+       114.172,
+       19.5438
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       113.145,
+       18.3516
+      ],
+      [
+       112.6935,
+       17.702
+      ],
+      [
+       112.2452,
+       17.0515
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       111.1961,
+       15.735
+      ],
+      [
+       110.5962,
+       15.0683
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.6153,
+       14.0852
+      ],
+      [
+       109.2317,
+       13.7699
+      ],
+      [
+       109.1248,
+       12.9583
+      ],
+      [
+       109.0187,
+       12.1467
+      ],
+      [
+       108.9131,
+       11.3351
+      ],
+      [
+       108.8082,
+       10.5234
+      ],
+      [
+       108.7039,
+       9.7117
+      ],
+      [
+       108.6,
+       8.9
+      ],
+      [
+       108.0367,
+       8.2815
+      ],
+      [
+       107.4752,
+       7.6621
+      ],
+      [
+       106.9154,
+       7.0421
+      ],
+      [
+       106.357,
+       6.4213
+      ],
+      [
+       105.8,
+       5.8
+      ],
+      [
+       105.4659,
+       5.0668
+      ],
+      [
+       105.1327,
+       4.3335
+      ],
+      [
+       104.8,
+       3.6
+      ],
+      [
+       104.5997,
+       2.7834
+      ],
+      [
+       104.3998,
+       1.9667
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       103.1,
+       1.35
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.2511,
+       2.1889
+      ],
+      [
+       101.7257,
+       2.4445
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.7002,
+       3.1001
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.7004,
+       4.1002
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.6003,
+       5.0503
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.2006,
+       5.1341
+      ],
+      [
+       96.8004,
+       5.3672
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.9502,
+       5.8901
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       93.7746,
+       6.1669
+      ],
+      [
+       92.9493,
+       6.1325
+      ],
+      [
+       92.1241,
+       6.0969
+      ],
+      [
+       91.2991,
+       6.06
+      ],
+      [
+       90.4741,
+       6.0218
+      ],
+      [
+       89.6493,
+       5.9824
+      ],
+      [
+       88.8246,
+       5.9418
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       87.1996,
+       5.8222
+      ],
+      [
+       86.3993,
+       5.7433
+      ],
+      [
+       85.5993,
+       5.6633
+      ],
+      [
+       84.7996,
+       5.5822
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       83.2,
+       5.5011
+      ],
+      [
+       82.4,
+       5.5011
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       80.9001,
+       5.6004
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       80.2156,
+       6.0328
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       79.8,
+       6.45
+      ],
+      [
+       79.7,
+       6.9
+      ],
+      [
+       79.8606,
+       6.9267
+      ],
+      [
+       79.1806,
+       7.1138
+      ],
+      [
+       78.5,
+       7.3
+      ],
+      [
+       77.7349,
+       7.7347
+      ],
+      [
+       76.9683,
+       8.1681
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       76.0003,
+       9.2001
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.2833,
+       9.9667
+      ],
+      [
+       75.992,
+       10.3335
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.7803,
+       11.2478
+      ],
+      [
+       75.0216,
+       11.5005
+      ],
+      [
+       74.2615,
+       11.7513
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       72.8778,
+       12.3772
+      ],
+      [
+       72.2537,
+       12.7529
+      ],
+      [
+       71.6278,
+       13.1272
+      ],
+      [
+       71.0,
+       13.5
+      ],
+      [
+       70.3866,
+       14.0685
+      ],
+      [
+       69.7702,
+       14.6354
+      ],
+      [
+       69.1506,
+       15.2007
+      ],
+      [
+       68.5277,
+       15.7643
+      ],
+      [
+       67.9013,
+       16.3261
+      ],
+      [
+       67.2713,
+       16.886
+      ],
+      [
+       66.6376,
+       17.444
+      ],
+      [
+       66.0,
+       18.0
+      ],
+      [
+       65.3456,
+       18.606
+      ],
+      [
+       64.6865,
+       19.2098
+      ],
+      [
+       64.0226,
+       19.8111
+      ],
+      [
+       63.3537,
+       20.41
+      ],
+      [
+       62.6795,
+       21.0064
+      ],
+      [
+       62.0,
+       21.6
+      ],
+      [
+       61.4368,
+       22.0353
+      ],
+      [
+       60.8702,
+       22.4686
+      ],
+      [
+       60.3,
+       22.9
+      ],
+      [
+       59.8027,
+       23.6008
+      ],
+      [
+       59.3,
+       24.3
+      ],
+      [
+       58.5527,
+       24.7519
+      ],
+      [
+       57.8,
+       25.2
+      ],
+      [
+       57.3017,
+       25.6009
+      ],
+      [
+       56.8,
+       26.0
+      ],
+      [
+       56.6,
+       26.7
+      ],
+      [
+       56.46,
+       27.0675
+      ]
+     ]
+    },
+    "hormuz": {
+     "active": true
+    },
+    "kotte": {
+     "state": null
+    }
+   }
+  },
+  {
+   "id": "semudera",
+   "title": "Sekandar is chased to Lambri",
+   "time": "1415",
+   "narrative": "On the voyage home in 1415 the fleet stopped in northern Sumatra. Sekandar, a claimant who had seized the throne of Semudera from Zain al-Abidin, the king the Ming recognised, had not been acknowledged by China, and Zheng He was ordered to punish him. Sekandar's men, said to be tens of thousands, attacked the Chinese and lost; they were pursued to Lambri, where Sekandar, his wife and his child were taken. He was shown to the Yongle Emperor at the palace gate and later put to death. The fleet reached Nanjing on 12 August 1415, and Zain al-Abidin later sent a mission to thank the court.",
+   "positions": {
+    "fleet-4": {
+     "at": [
+      96.5,
+      5.6
+     ],
+     "state": "engaged"
+    },
+    "sekandar": {
+     "at": [
+      95.45,
+      5.5
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-4",
+     "type": "attack",
+     "path": [
+      [
+       56.7,
+       26.6
+      ],
+      [
+       56.6,
+       26.7
+      ],
+      [
+       56.8,
+       26.0
+      ],
+      [
+       57.8,
+       25.2
+      ],
+      [
+       59.3,
+       24.3
+      ],
+      [
+       60.3,
+       22.9
+      ],
+      [
+       62.0,
+       21.6
+      ],
+      [
+       66.0,
+       18.0
+      ],
+      [
+       71.0,
+       13.5
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       75.78028,
+       11.24778
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       76.28333,
+       9.96667
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       77.6,
+       7.2
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       96.5,
+       5.6
+      ]
+     ],
+     "label": "homeward, the fleet at Semudera",
+     "conjectural": true
+    },
+    {
+     "unit": "sekandar",
+     "type": "retreat",
+     "path": [
+      [
+       96.9,
+       5.1
+      ],
+      [
+       96.2,
+       5.35
+      ],
+      [
+       95.45,
+       5.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      96.3,
+      4.8
+     ],
+     "text": "Sekandar taken at Lambri",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1415,
+    "end": {
+     "year": 1415,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     96.8,
+     5.5
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Samudera Pasai Sultanate",
+     "wikidata": "Q3284315",
+     "role": "Semudera, ruled by Zain al-Abidin",
+     "show": true
+    },
+    {
+     "name": "Zheng He",
+     "wikidata": "Q7333",
+     "role": "ordered to punish the usurper"
+    }
+   ],
+   "features": {
+    "voyage-4": {
+     "active": false
+    },
+    "semudera": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "fifth-voyage",
+   "title": "The fifth voyage rounds Arabia to Africa",
+   "time": "1417–1419",
+   "narrative": "The emperor, back in Nanjing in November 1416, ordered on 28 December the fifth voyage, to take the envoys of 18 countries home. Zheng may have left in autumn 1417 after loading porcelain at Quanzhou, where a tablet records his prayers on 31 May 1417. The fleet went past Champa, Java, Palembang, Malacca, Semudera, Ceylon, Cochin and Calicut to Hormuz, then Lasa and Aden, and down the Somali coast to Mogadishu, Brava and Malindi. At Cochin the king got a seal and a patent. A Yemeni chronicle puts Chinese ships at Aden in January 1419. The fleet was home on 8 August 1419 with lions, leopards, zebras, ostriches and giraffes from the envoys.",
+   "positions": {
+    "fleet-4": {
+     "state": "hidden"
+    },
+    "sekandar": {
+     "state": "hidden"
+    },
+    "fleet-5": {
+     "at": [
+      40.5,
+      -3.15
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-5",
+     "type": "sail",
+     "path": [
+      [
+       118.77889,
+       32.06083
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.10435,
+       31.45152
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.50611,
+       25.96253
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.23168,
+       13.76986
+      ],
+      [
+       109.7,
+       11.5
+      ],
+      [
+       109.4,
+       9.0
+      ],
+      [
+       108.4,
+       6.0
+      ],
+      [
+       108.6,
+       2.5
+      ],
+      [
+       108.2,
+       -1.9
+      ],
+      [
+       110.5,
+       -4.9
+      ],
+      [
+       112.0,
+       -6.3
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.73777,
+       -7.24628
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       106.4,
+       -3.6
+      ],
+      [
+       105.5,
+       -2.5
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       104.76444,
+       -2.98333
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       104.9,
+       1.15
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.25111,
+       2.18889
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.20056,
+       5.13406
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       80.21556,
+       6.03278
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       79.8,
+       6.45
+      ],
+      [
+       79.7,
+       6.9
+      ],
+      [
+       79.86056,
+       6.92667
+      ],
+      [
+       78.5,
+       7.3
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.28333,
+       9.96667
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.78028,
+       11.24778
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       71.0,
+       13.5
+      ],
+      [
+       66.0,
+       18.0
+      ],
+      [
+       62.0,
+       21.6
+      ],
+      [
+       60.3,
+       22.9
+      ],
+      [
+       59.3,
+       24.3
+      ],
+      [
+       57.8,
+       25.2
+      ],
+      [
+       56.8,
+       26.0
+      ],
+      [
+       56.6,
+       26.7
+      ],
+      [
+       56.46,
+       27.0675
+      ],
+      [
+       56.6,
+       26.7
+      ],
+      [
+       56.8,
+       26.0
+      ],
+      [
+       57.8,
+       25.2
+      ],
+      [
+       59.3,
+       24.3
+      ],
+      [
+       60.3,
+       22.9
+      ],
+      [
+       60.0,
+       21.0
+      ],
+      [
+       59.9,
+       20.0
+      ],
+      [
+       58.8,
+       17.9
+      ],
+      [
+       55.0,
+       15.8
+      ],
+      [
+       50.5,
+       13.8
+      ],
+      [
+       47.0,
+       12.4
+      ],
+      [
+       45.03333,
+       12.8
+      ],
+      [
+       47.5,
+       12.2
+      ],
+      [
+       52.6,
+       11.3
+      ],
+      [
+       51.9,
+       9.0
+      ],
+      [
+       50.5,
+       6.0
+      ],
+      [
+       47.5,
+       3.0
+      ],
+      [
+       45.34194,
+       2.03917
+      ],
+      [
+       44.7,
+       0.7
+      ],
+      [
+       43.0,
+       -1.0
+      ],
+      [
+       41.5,
+       -2.8
+      ],
+      [
+       40.4,
+       -3.2
+      ],
+      [
+       40.5,
+       -3.15
+      ]
+     ],
+     "label": "fifth voyage: to Malindi",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1417,
+    "end": {
+     "year": 1419,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     62.0,
+     12.0
+    ],
+    "zoom": 2.6
+   },
+   "entities": [
+    {
+     "name": "Aden",
+     "wikidata": "Q131694",
+     "role": "Chinese ships there, January 1419"
+    },
+    {
+     "name": "Mogadishu",
+     "wikidata": "Q2449",
+     "role": "East African port"
+    },
+    {
+     "name": "Malindi",
+     "wikidata": "Q271411",
+     "role": "easternmost African port, farthest south"
+    },
+    {
+     "name": "Kochi",
+     "wikidata": "Q1800",
+     "role": "king given a seal"
+    }
+   ],
+   "features": {
+    "voyage-5": {
+     "active": true,
+     "line": [
+      [
+       118.7789,
+       32.0608
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.1043,
+       31.4515
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.1013,
+       30.6502
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.1988,
+       29.4001
+      ],
+      [
+       122.0988,
+       28.8001
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.4968,
+       27.5009
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       120.4488,
+       26.5511
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.5061,
+       25.9625
+      ],
+      [
+       119.9053,
+       25.2818
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       119.7284,
+       24.0354
+      ],
+      [
+       119.1618,
+       23.4687
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       117.896,
+       22.503
+      ],
+      [
+       117.196,
+       22.103
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       115.9118,
+       21.1639
+      ],
+      [
+       115.3278,
+       20.6258
+      ],
+      [
+       114.7479,
+       20.0857
+      ],
+      [
+       114.172,
+       19.5438
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       113.145,
+       18.3516
+      ],
+      [
+       112.6935,
+       17.702
+      ],
+      [
+       112.2452,
+       17.0515
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       111.1961,
+       15.735
+      ],
+      [
+       110.5962,
+       15.0683
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.6153,
+       14.0852
+      ],
+      [
+       109.2317,
+       13.7699
+      ],
+      [
+       109.3887,
+       13.0133
+      ],
+      [
+       109.5448,
+       12.2567
+      ],
+      [
+       109.7,
+       11.5
+      ],
+      [
+       109.5995,
+       10.6667
+      ],
+      [
+       109.4995,
+       9.8334
+      ],
+      [
+       109.4,
+       9.0
+      ],
+      [
+       109.1487,
+       8.2502
+      ],
+      [
+       108.8983,
+       7.5003
+      ],
+      [
+       108.6488,
+       6.7502
+      ],
+      [
+       108.4,
+       6.0
+      ],
+      [
+       108.4502,
+       5.125
+      ],
+      [
+       108.5002,
+       4.25
+      ],
+      [
+       108.5502,
+       3.375
+      ],
+      [
+       108.6,
+       2.5
+      ],
+      [
+       108.5199,
+       1.62
+      ],
+      [
+       108.4399,
+       0.74
+      ],
+      [
+       108.36,
+       -0.14
+      ],
+      [
+       108.28,
+       -1.02
+      ],
+      [
+       108.2,
+       -1.9
+      ],
+      [
+       108.659,
+       -2.5004
+      ],
+      [
+       109.1183,
+       -3.1006
+      ],
+      [
+       109.5782,
+       -3.7007
+      ],
+      [
+       110.0388,
+       -4.3005
+      ],
+      [
+       110.5,
+       -4.9
+      ],
+      [
+       110.9992,
+       -5.3671
+      ],
+      [
+       111.4992,
+       -5.8338
+      ],
+      [
+       112.0,
+       -6.3
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.7378,
+       -7.2463
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       111.8322,
+       -6.3011
+      ],
+      [
+       111.0655,
+       -5.9011
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       109.499,
+       -5.101
+      ],
+      [
+       108.6991,
+       -4.7009
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       107.1497,
+       -3.9503
+      ],
+      [
+       106.4,
+       -3.6
+      ],
+      [
+       105.9498,
+       -3.0501
+      ],
+      [
+       105.5,
+       -2.5
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       104.7644,
+       -2.9833
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       105.1,
+       -1.65
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.35,
+       -0.3
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       105.2,
+       0.775
+      ],
+      [
+       104.9,
+       1.15
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       103.1,
+       1.35
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.2511,
+       2.1889
+      ],
+      [
+       101.7257,
+       2.4445
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.7002,
+       3.1001
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.7004,
+       4.1002
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.6003,
+       5.0503
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.2006,
+       5.1341
+      ],
+      [
+       96.8004,
+       5.3672
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.9502,
+       5.8901
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       93.7746,
+       6.1669
+      ],
+      [
+       92.9493,
+       6.1325
+      ],
+      [
+       92.1241,
+       6.0969
+      ],
+      [
+       91.2991,
+       6.06
+      ],
+      [
+       90.4741,
+       6.0218
+      ],
+      [
+       89.6493,
+       5.9824
+      ],
+      [
+       88.8246,
+       5.9418
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       87.1996,
+       5.8222
+      ],
+      [
+       86.3993,
+       5.7433
+      ],
+      [
+       85.5993,
+       5.6633
+      ],
+      [
+       84.7996,
+       5.5822
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       83.2,
+       5.5011
+      ],
+      [
+       82.4,
+       5.5011
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       80.9001,
+       5.6004
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       80.2156,
+       6.0328
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       79.8,
+       6.45
+      ],
+      [
+       79.7,
+       6.9
+      ],
+      [
+       79.8606,
+       6.9267
+      ],
+      [
+       79.1806,
+       7.1138
+      ],
+      [
+       78.5,
+       7.3
+      ],
+      [
+       77.7349,
+       7.7347
+      ],
+      [
+       76.9683,
+       8.1681
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       76.0003,
+       9.2001
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.2833,
+       9.9667
+      ],
+      [
+       75.992,
+       10.3335
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.7803,
+       11.2478
+      ],
+      [
+       75.0216,
+       11.5005
+      ],
+      [
+       74.2615,
+       11.7513
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       72.8778,
+       12.3772
+      ],
+      [
+       72.2537,
+       12.7529
+      ],
+      [
+       71.6278,
+       13.1272
+      ],
+      [
+       71.0,
+       13.5
+      ],
+      [
+       70.3866,
+       14.0685
+      ],
+      [
+       69.7702,
+       14.6354
+      ],
+      [
+       69.1506,
+       15.2007
+      ],
+      [
+       68.5277,
+       15.7643
+      ],
+      [
+       67.9013,
+       16.3261
+      ],
+      [
+       67.2713,
+       16.886
+      ],
+      [
+       66.6376,
+       17.444
+      ],
+      [
+       66.0,
+       18.0
+      ],
+      [
+       65.3456,
+       18.606
+      ],
+      [
+       64.6865,
+       19.2098
+      ],
+      [
+       64.0226,
+       19.8111
+      ],
+      [
+       63.3537,
+       20.41
+      ],
+      [
+       62.6795,
+       21.0064
+      ],
+      [
+       62.0,
+       21.6
+      ],
+      [
+       61.4368,
+       22.0353
+      ],
+      [
+       60.8702,
+       22.4686
+      ],
+      [
+       60.3,
+       22.9
+      ],
+      [
+       59.8027,
+       23.6008
+      ],
+      [
+       59.3,
+       24.3
+      ],
+      [
+       58.5527,
+       24.7519
+      ],
+      [
+       57.8,
+       25.2
+      ],
+      [
+       57.3017,
+       25.6009
+      ],
+      [
+       56.8,
+       26.0
+      ],
+      [
+       56.6,
+       26.7
+      ],
+      [
+       56.46,
+       27.0675
+      ],
+      [
+       56.6,
+       26.7
+      ],
+      [
+       56.8,
+       26.0
+      ],
+      [
+       57.3017,
+       25.6009
+      ],
+      [
+       57.8,
+       25.2
+      ],
+      [
+       58.5527,
+       24.7519
+      ],
+      [
+       59.3,
+       24.3
+      ],
+      [
+       59.8027,
+       23.6008
+      ],
+      [
+       60.3,
+       22.9
+      ],
+      [
+       60.1991,
+       22.2667
+      ],
+      [
+       60.0991,
+       21.6334
+      ],
+      [
+       60.0,
+       21.0
+      ],
+      [
+       59.9498,
+       20.5
+      ],
+      [
+       59.9,
+       20.0
+      ],
+      [
+       59.5302,
+       19.3007
+      ],
+      [
+       59.1636,
+       18.6007
+      ],
+      [
+       58.8,
+       17.9
+      ],
+      [
+       58.0332,
+       17.4857
+      ],
+      [
+       57.2698,
+       17.0684
+      ],
+      [
+       56.5099,
+       16.6484
+      ],
+      [
+       55.7533,
+       16.2255
+      ],
+      [
+       55.0,
+       15.8
+      ],
+      [
+       54.2442,
+       15.4728
+      ],
+      [
+       53.4907,
+       15.1431
+      ],
+      [
+       52.7396,
+       14.8109
+      ],
+      [
+       51.9908,
+       14.4763
+      ],
+      [
+       51.2443,
+       14.1393
+      ],
+      [
+       50.5,
+       13.8
+      ],
+      [
+       49.7968,
+       13.5238
+      ],
+      [
+       49.0952,
+       13.2457
+      ],
+      [
+       48.3952,
+       12.9656
+      ],
+      [
+       47.6968,
+       12.6837
+      ],
+      [
+       47.0,
+       12.4
+      ],
+      [
+       46.3451,
+       12.5349
+      ],
+      [
+       45.6896,
+       12.6683
+      ],
+      [
+       45.0333,
+       12.8
+      ],
+      [
+       45.8568,
+       12.6025
+      ],
+      [
+       46.679,
+       12.4025
+      ],
+      [
+       47.5,
+       12.2
+      ],
+      [
+       48.3523,
+       12.0563
+      ],
+      [
+       49.2037,
+       11.9101
+      ],
+      [
+       50.0542,
+       11.7613
+      ],
+      [
+       50.9037,
+       11.61
+      ],
+      [
+       51.7523,
+       11.4562
+      ],
+      [
+       52.6,
+       11.3
+      ],
+      [
+       52.3655,
+       10.5335
+      ],
+      [
+       52.1322,
+       9.7668
+      ],
+      [
+       51.9,
+       9.0
+      ],
+      [
+       51.5481,
+       8.2504
+      ],
+      [
+       51.1976,
+       7.5006
+      ],
+      [
+       50.8483,
+       6.7504
+      ],
+      [
+       50.5,
+       6.0
+      ],
+      [
+       49.8979,
+       5.401
+      ],
+      [
+       49.297,
+       4.8015
+      ],
+      [
+       48.6971,
+       4.2014
+      ],
+      [
+       48.0982,
+       3.6009
+      ],
+      [
+       47.5,
+       3.0
+      ],
+      [
+       46.7803,
+       2.6801
+      ],
+      [
+       46.0609,
+       2.3598
+      ],
+      [
+       45.3419,
+       2.0392
+      ],
+      [
+       45.0209,
+       1.3696
+      ],
+      [
+       44.7,
+       0.7
+      ],
+      [
+       44.1333,
+       0.1333
+      ],
+      [
+       43.5667,
+       -0.4334
+      ],
+      [
+       43.0,
+       -1.0
+      ],
+      [
+       42.5003,
+       -1.6001
+      ],
+      [
+       42.0004,
+       -2.2002
+      ],
+      [
+       41.5,
+       -2.8
+      ],
+      [
+       40.9501,
+       -3.0001
+      ],
+      [
+       40.4,
+       -3.2
+      ],
+      [
+       40.1167,
+       -3.2194
+      ]
+     ]
+    },
+    "aden": {
+     "active": true
+    },
+    "mogadishu": {
+     "active": true
+    },
+    "malindi": {
+     "active": true
+    },
+    "semudera": {
+     "state": null
+    }
+   }
+  },
+  {
+   "id": "sixth-voyage",
+   "title": "The sixth voyage, in squadrons",
+   "time": "March 1421–1422",
+   "narrative": "A decree of 3 March 1421 gave gifts to the envoys of sixteen countries, Hormuz among them, whom the fleet was to take home. At Semudera it divided into squadrons; all went on to Ceylon and then parted for southern India, the Maldives, Hormuz, Dhofar, Lasa, Aden, and the African ports of Mogadishu and Brava. The eunuch Zhou, probably Zhou Man, led a squadron to Aden. Zheng is reported in person only at Ganbali. The squadrons met again at Calicut and Semudera, and the fleet was home on 3 September 1422 with envoys from Siam, Semudera, Aden and other lands. No figure for the ships or men is recorded.",
+   "positions": {
+    "fleet-5": {
+     "state": "hidden"
+    },
+    "fleet-6": {
+     "at": [
+      75.8,
+      9.8
+     ],
+     "state": "ready"
+    },
+    "sq-hormuz": {
+     "at": [
+      56.7,
+      26.6
+     ]
+    },
+    "sq-aden": {
+     "at": [
+      46.5,
+      12.3
+     ]
+    },
+    "sq-africa": {
+     "at": [
+      46.9,
+      2.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-6",
+     "type": "sail",
+     "path": [
+      [
+       118.77889,
+       32.06083
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.10435,
+       31.45152
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.50611,
+       25.96253
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.23168,
+       13.76986
+      ],
+      [
+       108.6,
+       8.9
+      ],
+      [
+       105.8,
+       5.8
+      ],
+      [
+       104.8,
+       3.6
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.25111,
+       2.18889
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.20056,
+       5.13406
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       80.21556,
+       6.03278
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       79.8,
+       6.45
+      ],
+      [
+       79.7,
+       6.9
+      ],
+      [
+       79.86056,
+       6.92667
+      ],
+      [
+       78.5,
+       7.3
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       75.8,
+       9.8
+      ]
+     ],
+     "label": "main body to Calicut",
+     "conjectural": true
+    },
+    {
+     "unit": "sq-hormuz",
+     "type": "sail",
+     "path": [
+      [
+       76.28333,
+       9.96667
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.78028,
+       11.24778
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       71.0,
+       13.5
+      ],
+      [
+       66.0,
+       18.0
+      ],
+      [
+       62.0,
+       21.6
+      ],
+      [
+       60.3,
+       22.9
+      ],
+      [
+       59.3,
+       24.3
+      ],
+      [
+       57.8,
+       25.2
+      ],
+      [
+       56.8,
+       26.0
+      ],
+      [
+       56.6,
+       26.7
+      ],
+      [
+       56.7,
+       26.6
+      ]
+     ],
+     "label": "squadron to Hormuz",
+     "conjectural": true
+    },
+    {
+     "unit": "sq-aden",
+     "type": "sail",
+     "path": [
+      [
+       76.28333,
+       9.96667
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.78028,
+       11.24778
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       68.0,
+       12.5
+      ],
+      [
+       60.0,
+       12.0
+      ],
+      [
+       52.0,
+       12.5
+      ],
+      [
+       47.5,
+       12.4
+      ],
+      [
+       46.5,
+       12.3
+      ]
+     ],
+     "label": "squadron to Aden (Zhou)",
+     "conjectural": true
+    },
+    {
+     "unit": "sq-africa",
+     "type": "sail",
+     "path": [
+      [
+       76.28333,
+       9.96667
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.78028,
+       11.24778
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       68.0,
+       12.5
+      ],
+      [
+       60.0,
+       12.0
+      ],
+      [
+       55.0,
+       8.0
+      ],
+      [
+       50.0,
+       5.0
+      ],
+      [
+       47.5,
+       3.0
+      ],
+      [
+       46.9,
+       2.9
+      ]
+     ],
+     "label": "squadron to Mogadishu",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1421,
+    "month": 3,
+    "end": {
+     "year": 1422,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     70.0,
+     14.0
+    ],
+    "zoom": 2.7
+   },
+   "entities": [
+    {
+     "name": "Hong Bao",
+     "wikidata": "Q2087245",
+     "role": "escorted the envoys of sixteen states"
+    },
+    {
+     "name": "Zheng He",
+     "wikidata": "Q7333",
+     "role": "commander"
+    }
+   ],
+   "features": {
+    "voyage-5": {
+     "active": false
+    },
+    "voyage-6": {
+     "active": true,
+     "line": [
+      [
+       118.7789,
+       32.0608
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.1043,
+       31.4515
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.1013,
+       30.6502
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.1988,
+       29.4001
+      ],
+      [
+       122.0988,
+       28.8001
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.4968,
+       27.5009
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       120.4488,
+       26.5511
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.5061,
+       25.9625
+      ],
+      [
+       119.9053,
+       25.2818
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       119.7284,
+       24.0354
+      ],
+      [
+       119.1618,
+       23.4687
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       117.896,
+       22.503
+      ],
+      [
+       117.196,
+       22.103
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       115.9118,
+       21.1639
+      ],
+      [
+       115.3278,
+       20.6258
+      ],
+      [
+       114.7479,
+       20.0857
+      ],
+      [
+       114.172,
+       19.5438
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       113.145,
+       18.3516
+      ],
+      [
+       112.6935,
+       17.702
+      ],
+      [
+       112.2452,
+       17.0515
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       111.1961,
+       15.735
+      ],
+      [
+       110.5962,
+       15.0683
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.6153,
+       14.0852
+      ],
+      [
+       109.2317,
+       13.7699
+      ],
+      [
+       109.1248,
+       12.9583
+      ],
+      [
+       109.0187,
+       12.1467
+      ],
+      [
+       108.9131,
+       11.3351
+      ],
+      [
+       108.8082,
+       10.5234
+      ],
+      [
+       108.7039,
+       9.7117
+      ],
+      [
+       108.6,
+       8.9
+      ],
+      [
+       108.0367,
+       8.2815
+      ],
+      [
+       107.4752,
+       7.6621
+      ],
+      [
+       106.9154,
+       7.0421
+      ],
+      [
+       106.357,
+       6.4213
+      ],
+      [
+       105.8,
+       5.8
+      ],
+      [
+       105.4659,
+       5.0668
+      ],
+      [
+       105.1327,
+       4.3335
+      ],
+      [
+       104.8,
+       3.6
+      ],
+      [
+       104.5997,
+       2.7834
+      ],
+      [
+       104.3998,
+       1.9667
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       103.1,
+       1.35
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.2511,
+       2.1889
+      ],
+      [
+       101.7257,
+       2.4445
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.7002,
+       3.1001
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.7004,
+       4.1002
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.6003,
+       5.0503
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.2006,
+       5.1341
+      ],
+      [
+       96.8004,
+       5.3672
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.9502,
+       5.8901
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       93.7746,
+       6.1669
+      ],
+      [
+       92.9493,
+       6.1325
+      ],
+      [
+       92.1241,
+       6.0969
+      ],
+      [
+       91.2991,
+       6.06
+      ],
+      [
+       90.4741,
+       6.0218
+      ],
+      [
+       89.6493,
+       5.9824
+      ],
+      [
+       88.8246,
+       5.9418
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       87.1996,
+       5.8222
+      ],
+      [
+       86.3993,
+       5.7433
+      ],
+      [
+       85.5993,
+       5.6633
+      ],
+      [
+       84.7996,
+       5.5822
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       83.2,
+       5.5011
+      ],
+      [
+       82.4,
+       5.5011
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       80.9001,
+       5.6004
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       80.2156,
+       6.0328
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       79.8,
+       6.45
+      ],
+      [
+       79.7,
+       6.9
+      ],
+      [
+       79.8606,
+       6.9267
+      ],
+      [
+       79.1806,
+       7.1138
+      ],
+      [
+       78.5,
+       7.3
+      ],
+      [
+       77.7349,
+       7.7347
+      ],
+      [
+       76.9683,
+       8.1681
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       76.0003,
+       9.2001
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.2833,
+       9.9667
+      ],
+      [
+       75.992,
+       10.3335
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.7803,
+       11.2478
+      ],
+      [
+       75.0216,
+       11.5005
+      ],
+      [
+       74.2615,
+       11.7513
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       72.8778,
+       12.3772
+      ],
+      [
+       72.2537,
+       12.7529
+      ],
+      [
+       71.6278,
+       13.1272
+      ],
+      [
+       71.0,
+       13.5
+      ],
+      [
+       70.3866,
+       14.0685
+      ],
+      [
+       69.7702,
+       14.6354
+      ],
+      [
+       69.1506,
+       15.2007
+      ],
+      [
+       68.5277,
+       15.7643
+      ],
+      [
+       67.9013,
+       16.3261
+      ],
+      [
+       67.2713,
+       16.886
+      ],
+      [
+       66.6376,
+       17.444
+      ],
+      [
+       66.0,
+       18.0
+      ],
+      [
+       65.3456,
+       18.606
+      ],
+      [
+       64.6865,
+       19.2098
+      ],
+      [
+       64.0226,
+       19.8111
+      ],
+      [
+       63.3537,
+       20.41
+      ],
+      [
+       62.6795,
+       21.0064
+      ],
+      [
+       62.0,
+       21.6
+      ],
+      [
+       61.4368,
+       22.0353
+      ],
+      [
+       60.8702,
+       22.4686
+      ],
+      [
+       60.3,
+       22.9
+      ],
+      [
+       59.8027,
+       23.6008
+      ],
+      [
+       59.3,
+       24.3
+      ],
+      [
+       58.5527,
+       24.7519
+      ],
+      [
+       57.8,
+       25.2
+      ],
+      [
+       57.3017,
+       25.6009
+      ],
+      [
+       56.8,
+       26.0
+      ],
+      [
+       56.6,
+       26.7
+      ],
+      [
+       56.46,
+       27.0675
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "garrison",
+   "title": "The fleet becomes a garrison",
+   "time": "1422–1430",
+   "narrative": "The voyages were suspended on 14 May 1421, while the emperor's campaigns against the Mongols took money and attention, and from 1422 to 1431 the fleet lay at Nanjing as part of the city's garrison. In 1424 Zheng He went on a mission to Palembang. The Yongle Emperor died on 12 August 1424, and on the day he came to the throne, 7 September, his son the Hongxi Emperor ended any further voyages. He made Zheng defender of Nanjing in February 1425. The Xuande Emperor, who followed him in May 1425, left the arrangement alone.",
+   "positions": {
+    "fleet-6": {
+     "state": "hidden"
+    },
+    "sq-hormuz": {
+     "state": "hidden"
+    },
+    "sq-aden": {
+     "state": "hidden"
+    },
+    "sq-africa": {
+     "state": "hidden"
+    },
+    "fleet-garrison": {
+     "at": [
+      118.9,
+      32.04
+     ],
+     "state": "ready"
+    }
+   },
+   "date": {
+    "year": 1422,
+    "end": {
+     "year": 1430
+    }
+   },
+   "camera": {
+    "center": [
+     112.0,
+     30.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Hongxi Emperor",
+     "wikidata": "Q9972",
+     "role": "ended the voyages, 7 September 1424"
+    },
+    {
+     "name": "Xuande Emperor",
+     "wikidata": "Q9977",
+     "role": "kept the fleet at Nanjing"
+    },
+    {
+     "name": "Beijing",
+     "wikidata": "Q956",
+     "role": "the new capital"
+    }
+   ],
+   "features": {
+    "voyage-6": {
+     "active": false
+    },
+    "beijing": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "seventh-out",
+   "title": "The seventh voyage sets out",
+   "time": "January 1431–November 1432",
+   "narrative": "On 29 June 1430 the Xuande Emperor ordered a seventh voyage, to revive the tributary ties of the Yongle years. A dated itinerary, the Xia Xiyang, has the fleet leave Nanjing on 19 January 1431, reach Liujiagang on 3 February and Changle on 8 April; it passed the Wuhumen on 12 January 1432. It was at Vijaya on 27 January, Surabaya from 7 March to 13 July, Palembang from 24 to 27 July, Malacca from 3 August to 2 September and Semudera from 12 September to 2 November, and anchored three days at the Nicobars on 14 November. The inscriptions speak of over a hundred large ships and 27,550 men.",
+   "positions": {
+    "fleet-garrison": {
+     "state": "hidden"
+    },
+    "fleet-7": {
+     "at": [
+      96.4,
+      5.6
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-7",
+     "type": "sail",
+     "path": [
+      [
+       118.77889,
+       32.06083
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.10435,
+       31.45152
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.50611,
+       25.96253
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.23168,
+       13.76986
+      ],
+      [
+       109.7,
+       11.5
+      ],
+      [
+       109.4,
+       9.0
+      ],
+      [
+       108.4,
+       6.0
+      ],
+      [
+       108.6,
+       2.5
+      ],
+      [
+       108.2,
+       -1.9
+      ],
+      [
+       110.5,
+       -4.9
+      ],
+      [
+       112.0,
+       -6.3
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.73777,
+       -7.24628
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       106.4,
+       -3.6
+      ],
+      [
+       105.5,
+       -2.5
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       104.76444,
+       -2.98333
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       104.9,
+       1.15
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.25111,
+       2.18889
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.20056,
+       5.13406
+      ],
+      [
+       96.4,
+       5.6
+      ]
+     ],
+     "label": "seventh voyage: 100+ large ships",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1431,
+    "month": 1,
+    "day": 19,
+    "end": {
+     "year": 1432,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     105.0,
+     8.0
+    ],
+    "zoom": 3.1
+   },
+   "entities": [
+    {
+     "name": "Xuande Emperor",
+     "wikidata": "Q9977",
+     "role": "ordered the seventh voyage, 29 June 1430"
+    },
+    {
+     "name": "Zheng He",
+     "wikidata": "Q7333",
+     "role": "commander"
+    },
+    {
+     "name": "Surabaya",
+     "wikidata": "Q11462",
+     "role": "four months in port, 1432"
+    }
+   ],
+   "features": {
+    "voyage-7": {
+     "active": true,
+     "line": [
+      [
+       118.7789,
+       32.0608
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.1043,
+       31.4515
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.1013,
+       30.6502
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.1988,
+       29.4001
+      ],
+      [
+       122.0988,
+       28.8001
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.4968,
+       27.5009
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       120.4488,
+       26.5511
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.5061,
+       25.9625
+      ],
+      [
+       119.9053,
+       25.2818
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       119.7284,
+       24.0354
+      ],
+      [
+       119.1618,
+       23.4687
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       117.896,
+       22.503
+      ],
+      [
+       117.196,
+       22.103
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       115.9118,
+       21.1639
+      ],
+      [
+       115.3278,
+       20.6258
+      ],
+      [
+       114.7479,
+       20.0857
+      ],
+      [
+       114.172,
+       19.5438
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       113.145,
+       18.3516
+      ],
+      [
+       112.6935,
+       17.702
+      ],
+      [
+       112.2452,
+       17.0515
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       111.1961,
+       15.735
+      ],
+      [
+       110.5962,
+       15.0683
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.6153,
+       14.0852
+      ],
+      [
+       109.2317,
+       13.7699
+      ],
+      [
+       109.3887,
+       13.0133
+      ],
+      [
+       109.5448,
+       12.2567
+      ],
+      [
+       109.7,
+       11.5
+      ],
+      [
+       109.5995,
+       10.6667
+      ],
+      [
+       109.4995,
+       9.8334
+      ],
+      [
+       109.4,
+       9.0
+      ],
+      [
+       109.1487,
+       8.2502
+      ],
+      [
+       108.8983,
+       7.5003
+      ],
+      [
+       108.6488,
+       6.7502
+      ],
+      [
+       108.4,
+       6.0
+      ],
+      [
+       108.4502,
+       5.125
+      ],
+      [
+       108.5002,
+       4.25
+      ],
+      [
+       108.5502,
+       3.375
+      ],
+      [
+       108.6,
+       2.5
+      ],
+      [
+       108.5199,
+       1.62
+      ],
+      [
+       108.4399,
+       0.74
+      ],
+      [
+       108.36,
+       -0.14
+      ],
+      [
+       108.28,
+       -1.02
+      ],
+      [
+       108.2,
+       -1.9
+      ],
+      [
+       108.659,
+       -2.5004
+      ],
+      [
+       109.1183,
+       -3.1006
+      ],
+      [
+       109.5782,
+       -3.7007
+      ],
+      [
+       110.0388,
+       -4.3005
+      ],
+      [
+       110.5,
+       -4.9
+      ],
+      [
+       110.9992,
+       -5.3671
+      ],
+      [
+       111.4992,
+       -5.8338
+      ],
+      [
+       112.0,
+       -6.3
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.7378,
+       -7.2463
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       111.8322,
+       -6.3011
+      ],
+      [
+       111.0655,
+       -5.9011
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       109.499,
+       -5.101
+      ],
+      [
+       108.6991,
+       -4.7009
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       107.1497,
+       -3.9503
+      ],
+      [
+       106.4,
+       -3.6
+      ],
+      [
+       105.9498,
+       -3.0501
+      ],
+      [
+       105.5,
+       -2.5
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       104.7644,
+       -2.9833
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       105.1,
+       -1.65
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.35,
+       -0.3
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       105.2,
+       0.775
+      ],
+      [
+       104.9,
+       1.15
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       103.1,
+       1.35
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.2511,
+       2.1889
+      ],
+      [
+       101.7257,
+       2.4445
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.7002,
+       3.1001
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.7004,
+       4.1002
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.6003,
+       5.0503
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.2006,
+       5.1341
+      ]
+     ]
+    },
+    "beijing": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "seventh-home",
+   "title": "Hormuz, Mecca and home",
+   "time": "November 1432–September 1433",
+   "narrative": "The fleet reached Beruwala in Ceylon on 28 November 1432, Calicut on 10 December and Hormuz on 17 January 1433, the farthest port the itinerary names. Other ports were reached by detached ships; the official history adds Aden, Dhofar, Lasa, Mogadishu and Brava. Hong Bao's squadron went to Bengal and then Calicut, whence seven men went in a ship to Mecca, a trip of a year, and brought back giraffes, lions and ostriches. The fleet left Hormuz on 9 March, was at Calicut on 31 March and Malacca on 9 May, Taicang on 7 July and Beijing on 22 July. Envoys of 11 countries, Mecca among them, came to court.",
+   "positions": {
+    "fleet-7": {
+     "at": [
+      56.7,
+      26.6
+     ]
+    },
+    "hong-squadron": {
+     "at": [
+      38.8,
+      21.25
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet-7",
+     "type": "sail",
+     "path": [
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       77.6,
+       7.2
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.28333,
+       9.96667
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.78028,
+       11.24778
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       71.0,
+       13.5
+      ],
+      [
+       66.0,
+       18.0
+      ],
+      [
+       62.0,
+       21.6
+      ],
+      [
+       60.3,
+       22.9
+      ],
+      [
+       59.3,
+       24.3
+      ],
+      [
+       57.8,
+       25.2
+      ],
+      [
+       56.8,
+       26.0
+      ],
+      [
+       56.6,
+       26.7
+      ],
+      [
+       56.7,
+       26.6
+      ]
+     ],
+     "label": "Hormuz, January–March 1433",
+     "conjectural": true
+    },
+    {
+     "unit": "hong-squadron",
+     "type": "sail",
+     "path": [
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.78028,
+       11.24778
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       68.0,
+       12.5
+      ],
+      [
+       60.0,
+       12.0
+      ],
+      [
+       52.0,
+       12.5
+      ],
+      [
+       47.5,
+       12.4
+      ],
+      [
+       45.03333,
+       12.8
+      ],
+      [
+       43.45,
+       12.55
+      ],
+      [
+       41.4,
+       14.6
+      ],
+      [
+       39.8,
+       18.0
+      ],
+      [
+       38.7,
+       21.3
+      ],
+      [
+       38.8,
+       21.25
+      ]
+     ],
+     "label": "seven men by ship to Mecca",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1432,
+    "month": 11,
+    "day": 28,
+    "end": {
+     "year": 1433,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     75.0,
+     14.0
+    ],
+    "zoom": 2.9
+   },
+   "entities": [
+    {
+     "name": "Hong Bao",
+     "wikidata": "Q2087245",
+     "role": "led the squadron to Bengal and Mecca"
+    },
+    {
+     "name": "Mecca",
+     "wikidata": "Q5806",
+     "role": "reached by seven men from Calicut"
+    },
+    {
+     "name": "Jeddah",
+     "wikidata": "Q374365",
+     "role": "Red Sea port of Mecca"
+    },
+    {
+     "name": "Ma Huan",
+     "wikidata": "Q702918",
+     "role": "probably among those who went"
+    }
+   ],
+   "features": {
+    "voyage-7": {
+     "line": [
+      [
+       118.7789,
+       32.0608
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       120.3,
+       31.95
+      ],
+      [
+       121.0,
+       31.75
+      ],
+      [
+       121.1043,
+       31.4515
+      ],
+      [
+       121.9,
+       31.3
+      ],
+      [
+       122.1013,
+       30.6502
+      ],
+      [
+       122.3,
+       30.0
+      ],
+      [
+       122.1988,
+       29.4001
+      ],
+      [
+       122.0988,
+       28.8001
+      ],
+      [
+       122.0,
+       28.2
+      ],
+      [
+       121.4968,
+       27.5009
+      ],
+      [
+       121.0,
+       26.8
+      ],
+      [
+       120.4488,
+       26.5511
+      ],
+      [
+       119.9,
+       26.3
+      ],
+      [
+       119.5061,
+       25.9625
+      ],
+      [
+       119.9053,
+       25.2818
+      ],
+      [
+       120.3,
+       24.6
+      ],
+      [
+       119.7284,
+       24.0354
+      ],
+      [
+       119.1618,
+       23.4687
+      ],
+      [
+       118.6,
+       22.9
+      ],
+      [
+       117.896,
+       22.503
+      ],
+      [
+       117.196,
+       22.103
+      ],
+      [
+       116.5,
+       21.7
+      ],
+      [
+       115.9118,
+       21.1639
+      ],
+      [
+       115.3278,
+       20.6258
+      ],
+      [
+       114.7479,
+       20.0857
+      ],
+      [
+       114.172,
+       19.5438
+      ],
+      [
+       113.6,
+       19.0
+      ],
+      [
+       113.145,
+       18.3516
+      ],
+      [
+       112.6935,
+       17.702
+      ],
+      [
+       112.2452,
+       17.0515
+      ],
+      [
+       111.8,
+       16.4
+      ],
+      [
+       111.1961,
+       15.735
+      ],
+      [
+       110.5962,
+       15.0683
+      ],
+      [
+       110.0,
+       14.4
+      ],
+      [
+       109.6153,
+       14.0852
+      ],
+      [
+       109.2317,
+       13.7699
+      ],
+      [
+       109.3887,
+       13.0133
+      ],
+      [
+       109.5448,
+       12.2567
+      ],
+      [
+       109.7,
+       11.5
+      ],
+      [
+       109.5995,
+       10.6667
+      ],
+      [
+       109.4995,
+       9.8334
+      ],
+      [
+       109.4,
+       9.0
+      ],
+      [
+       109.1487,
+       8.2502
+      ],
+      [
+       108.8983,
+       7.5003
+      ],
+      [
+       108.6488,
+       6.7502
+      ],
+      [
+       108.4,
+       6.0
+      ],
+      [
+       108.4502,
+       5.125
+      ],
+      [
+       108.5002,
+       4.25
+      ],
+      [
+       108.5502,
+       3.375
+      ],
+      [
+       108.6,
+       2.5
+      ],
+      [
+       108.5199,
+       1.62
+      ],
+      [
+       108.4399,
+       0.74
+      ],
+      [
+       108.36,
+       -0.14
+      ],
+      [
+       108.28,
+       -1.02
+      ],
+      [
+       108.2,
+       -1.9
+      ],
+      [
+       108.659,
+       -2.5004
+      ],
+      [
+       109.1183,
+       -3.1006
+      ],
+      [
+       109.5782,
+       -3.7007
+      ],
+      [
+       110.0388,
+       -4.3005
+      ],
+      [
+       110.5,
+       -4.9
+      ],
+      [
+       110.9992,
+       -5.3671
+      ],
+      [
+       111.4992,
+       -5.8338
+      ],
+      [
+       112.0,
+       -6.3
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.7378,
+       -7.2463
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       111.8322,
+       -6.3011
+      ],
+      [
+       111.0655,
+       -5.9011
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       109.499,
+       -5.101
+      ],
+      [
+       108.6991,
+       -4.7009
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       107.1497,
+       -3.9503
+      ],
+      [
+       106.4,
+       -3.6
+      ],
+      [
+       105.9498,
+       -3.0501
+      ],
+      [
+       105.5,
+       -2.5
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       104.7644,
+       -2.9833
+      ],
+      [
+       105.0,
+       -2.3
+      ],
+      [
+       105.1,
+       -1.65
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.35,
+       -0.3
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       105.2,
+       0.775
+      ],
+      [
+       104.9,
+       1.15
+      ],
+      [
+       104.2,
+       1.15
+      ],
+      [
+       103.5,
+       1.1
+      ],
+      [
+       103.1,
+       1.35
+      ],
+      [
+       102.7,
+       1.6
+      ],
+      [
+       102.2511,
+       2.1889
+      ],
+      [
+       101.7257,
+       2.4445
+      ],
+      [
+       101.2,
+       2.7
+      ],
+      [
+       100.7002,
+       3.1001
+      ],
+      [
+       100.2,
+       3.5
+      ],
+      [
+       99.7004,
+       4.1002
+      ],
+      [
+       99.2,
+       4.7
+      ],
+      [
+       98.6003,
+       5.0503
+      ],
+      [
+       98.0,
+       5.4
+      ],
+      [
+       97.4,
+       5.35
+      ],
+      [
+       97.2006,
+       5.1341
+      ],
+      [
+       96.8004,
+       5.3672
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.6,
+       5.85
+      ],
+      [
+       95.3,
+       5.58
+      ],
+      [
+       94.9502,
+       5.8901
+      ],
+      [
+       94.6,
+       6.2
+      ],
+      [
+       93.7746,
+       6.1669
+      ],
+      [
+       92.9493,
+       6.1325
+      ],
+      [
+       92.1241,
+       6.0969
+      ],
+      [
+       91.2991,
+       6.06
+      ],
+      [
+       90.4741,
+       6.0218
+      ],
+      [
+       89.6493,
+       5.9824
+      ],
+      [
+       88.8246,
+       5.9418
+      ],
+      [
+       88.0,
+       5.9
+      ],
+      [
+       87.1996,
+       5.8222
+      ],
+      [
+       86.3993,
+       5.7433
+      ],
+      [
+       85.5993,
+       5.6633
+      ],
+      [
+       84.7996,
+       5.5822
+      ],
+      [
+       84.0,
+       5.5
+      ],
+      [
+       83.2,
+       5.5011
+      ],
+      [
+       82.4,
+       5.5011
+      ],
+      [
+       81.6,
+       5.5
+      ],
+      [
+       80.9001,
+       5.6004
+      ],
+      [
+       80.2,
+       5.7
+      ],
+      [
+       80.2156,
+       6.0328
+      ],
+      [
+       79.75,
+       6.2
+      ],
+      [
+       79.0343,
+       6.5344
+      ],
+      [
+       78.3177,
+       6.8677
+      ],
+      [
+       77.6,
+       7.2
+      ],
+      [
+       77.1344,
+       7.6672
+      ],
+      [
+       76.6677,
+       8.1339
+      ],
+      [
+       76.2,
+       8.6
+      ],
+      [
+       76.0003,
+       9.2001
+      ],
+      [
+       75.8,
+       9.8
+      ],
+      [
+       76.2833,
+       9.9667
+      ],
+      [
+       75.992,
+       10.3335
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.7803,
+       11.2478
+      ],
+      [
+       75.0216,
+       11.5005
+      ],
+      [
+       74.2615,
+       11.7513
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       72.8778,
+       12.3772
+      ],
+      [
+       72.2537,
+       12.7529
+      ],
+      [
+       71.6278,
+       13.1272
+      ],
+      [
+       71.0,
+       13.5
+      ],
+      [
+       70.3866,
+       14.0685
+      ],
+      [
+       69.7702,
+       14.6354
+      ],
+      [
+       69.1506,
+       15.2007
+      ],
+      [
+       68.5277,
+       15.7643
+      ],
+      [
+       67.9013,
+       16.3261
+      ],
+      [
+       67.2713,
+       16.886
+      ],
+      [
+       66.6376,
+       17.444
+      ],
+      [
+       66.0,
+       18.0
+      ],
+      [
+       65.3456,
+       18.606
+      ],
+      [
+       64.6865,
+       19.2098
+      ],
+      [
+       64.0226,
+       19.8111
+      ],
+      [
+       63.3537,
+       20.41
+      ],
+      [
+       62.6795,
+       21.0064
+      ],
+      [
+       62.0,
+       21.6
+      ],
+      [
+       61.4368,
+       22.0353
+      ],
+      [
+       60.8702,
+       22.4686
+      ],
+      [
+       60.3,
+       22.9
+      ],
+      [
+       59.8027,
+       23.6008
+      ],
+      [
+       59.3,
+       24.3
+      ],
+      [
+       58.5527,
+       24.7519
+      ],
+      [
+       57.8,
+       25.2
+      ],
+      [
+       57.3017,
+       25.6009
+      ],
+      [
+       56.8,
+       26.0
+      ],
+      [
+       56.6,
+       26.7
+      ],
+      [
+       56.46,
+       27.0675
+      ]
+     ]
+    },
+    "hong-bao-mecca": {
+     "active": true,
+     "line": [
+      [
+       75.7803,
+       11.2478
+      ],
+      [
+       75.0216,
+       11.5005
+      ],
+      [
+       74.2615,
+       11.7513
+      ],
+      [
+       73.5,
+       12.0
+      ],
+      [
+       72.7156,
+       12.0781
+      ],
+      [
+       71.9307,
+       12.154
+      ],
+      [
+       71.1454,
+       12.2277
+      ],
+      [
+       70.3597,
+       12.2991
+      ],
+      [
+       69.5735,
+       12.3684
+      ],
+      [
+       68.787,
+       12.4353
+      ],
+      [
+       68.0,
+       12.5
+      ],
+      [
+       67.1097,
+       12.456
+      ],
+      [
+       66.2197,
+       12.409
+      ],
+      [
+       65.33,
+       12.3592
+      ],
+      [
+       64.4407,
+       12.3065
+      ],
+      [
+       63.5518,
+       12.2508
+      ],
+      [
+       62.6632,
+       12.1924
+      ],
+      [
+       61.7751,
+       12.1311
+      ],
+      [
+       60.8873,
+       12.0669
+      ],
+      [
+       60.0,
+       12.0
+      ],
+      [
+       59.1127,
+       12.0669
+      ],
+      [
+       58.2249,
+       12.1311
+      ],
+      [
+       57.3368,
+       12.1924
+      ],
+      [
+       56.4482,
+       12.2508
+      ],
+      [
+       55.5593,
+       12.3065
+      ],
+      [
+       54.67,
+       12.3592
+      ],
+      [
+       53.7803,
+       12.409
+      ],
+      [
+       52.8903,
+       12.456
+      ],
+      [
+       52.0,
+       12.5
+      ],
+      [
+       51.0997,
+       12.486
+      ],
+      [
+       50.1996,
+       12.4689
+      ],
+      [
+       49.2996,
+       12.4489
+      ],
+      [
+       48.3997,
+       12.426
+      ],
+      [
+       47.5,
+       12.4
+      ],
+      [
+       46.6786,
+       12.5358
+      ],
+      [
+       45.8564,
+       12.6692
+      ],
+      [
+       45.0333,
+       12.8
+      ],
+      [
+       44.2413,
+       12.6762
+      ],
+      [
+       43.45,
+       12.55
+      ],
+      [
+       42.9408,
+       13.064
+      ],
+      [
+       42.4294,
+       13.5771
+      ],
+      [
+       41.9159,
+       14.0891
+      ],
+      [
+       41.4,
+       14.6
+      ],
+      [
+       41.0843,
+       15.2809
+      ],
+      [
+       40.7666,
+       15.9614
+      ],
+      [
+       40.4467,
+       16.6415
+      ],
+      [
+       40.1246,
+       17.321
+      ],
+      [
+       39.8,
+       18.0
+      ],
+      [
+       39.5292,
+       18.8256
+      ],
+      [
+       39.2557,
+       19.6508
+      ],
+      [
+       38.9793,
+       20.4756
+      ],
+      [
+       38.7,
+       21.3
+      ],
+      [
+       39.1611,
+       21.5292
+      ]
+     ]
+    },
+    "beruwala": {
+     "active": true
+    },
+    "hormuz": {
+     "active": true
+    },
+    "jeddah": {
+     "active": true
+    },
+    "mecca": {
+     "active": true
+    },
+    "beijing": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "The voyages end, the records go",
+   "time": "1433–c. 1477",
+   "narrative": "No fleet sailed again. The reason is argued: cost, the rivalry of the civil officials with the eunuchs, and merchants who wanted to break the state's grip on foreign trade have each been blamed, and several modern writers deny that expense alone was the cause. After the Xuande Emperor died in 1435, officials closed the offices for seagoing ships, had the ships broken up or changed for river work, stopped the court's export manufacture and tightened the rules for foreign missions. Zheng He died in 1433 or 1435. Under the Chenghua Emperor an order to fetch the voyage records came to nothing; the story says an official hid and burned them, which is doubted.",
+   "positions": {
+    "fleet-7": {
+     "state": "hidden"
+    },
+    "hong-squadron": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1433,
+    "month": 9,
+    "end": {
+     "year": 1477
+    }
+   },
+   "camera": {
+    "center": [
+     105.0,
+     28.0
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Zheng He",
+     "wikidata": "Q7333",
+     "role": "died 1433 or 1435"
+    },
+    {
+     "name": "Beijing",
+     "wikidata": "Q956",
+     "role": "the court that turned away from the sea"
+    }
+   ],
+   "features": {
+    "voyage-7": {
+     "active": false
+    },
+    "hong-bao-mecca": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

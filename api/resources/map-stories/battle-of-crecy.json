@@ -1,0 +1,1345 @@
+{
+ "schema": 3,
+ "slug": "battle-of-crecy",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Crecy",
+  "wikidata": "Q27759"
+ },
+ "title": "Battle of Crecy",
+ "date_label": "26 August 1346",
+ "year": 1346,
+ "intro": "In late August 1346, after weeks of marching through Normandy and Picardy, Edward III of England turned at bay on a hillside near Crecy-en-Ponthieu and waited for Philip VI of France. Edward placed three battles of dismounted men-at-arms between longbowmen above the Maye valley, with pits dug in front, and invited the French to attack uphill. The French, larger in number and disorderly after a long march, advanced late in the day, lost their Genoese crossbowmen to the English archers and spent the evening throwing wave after wave of mounted men-at-arms against the slope. Few reached the English line in good order and none broke it.",
+ "outcome": "English victory: the French lost the flower of their nobility, and Edward went on to take Calais.",
+ "uncertainty": "Positions of the English battles, the pits, copses and the French lines are reconstructed from the descriptions of the sources rather than surveyed, and are marked conjectural. How many times the French charged, whether the Genoese shot at all, why Philip left, and the English dead (about forty, or perhaps 300) are disputed. French strength is given as a wide range.",
+ "sources": [
+  {
+   "title": "Battle of Crecy - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "en",
+   "name": "England",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of England",
+    "wikidata": "Q179876"
+   },
+   "commanders": [
+    {
+     "name": "Edward III",
+     "wikidata": "Q129247",
+     "role": "King, reserve battle"
+    },
+    {
+     "name": "Edward the Black Prince",
+     "wikidata": "Q184854",
+     "role": "Vanguard battle"
+    },
+    {
+     "name": "Earl of Northampton",
+     "wikidata": "Q3120286",
+     "role": "Constable"
+    },
+    {
+     "name": "Earl of Warwick",
+     "wikidata": "Q923162",
+     "role": "Marshal"
+    },
+    {
+     "name": "Earl of Arundel",
+     "wikidata": "Q3934800",
+     "role": "Left battle"
+    }
+   ],
+   "strength": "7,000-15,000",
+   "losses": "100-300 killed"
+  },
+  {
+   "id": "fr",
+   "name": "France and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Kingdom of France",
+    "wikidata": "Q70972"
+   },
+   "commanders": [
+    {
+     "name": "Philip VI",
+     "wikidata": "Q170586",
+     "role": "King, rearguard"
+    },
+    {
+     "name": "Count of Alencon",
+     "wikidata": "Q1384129",
+     "role": "Mounted vanguard"
+    },
+    {
+     "name": "Duke of Lorraine",
+     "wikidata": "Q571559",
+     "role": "Battle"
+    },
+    {
+     "name": "Count of Blois",
+     "wikidata": "Q330697",
+     "role": "Battle"
+    },
+    {
+     "name": "John of Bohemia",
+     "wikidata": "Q155167",
+     "role": "With Alencon"
+    },
+    {
+     "name": "Antonio Doria",
+     "wikidata": "Q2857258",
+     "role": "Crossbowmen"
+    }
+   ],
+   "strength": "20,000-30,000",
+   "losses": "1,542-4,000 men-at-arms killed, infantry heavy"
+  }
+ ],
+ "units": [
+  {
+   "id": "eng-army",
+   "side": "en",
+   "kind": "army",
+   "label": "English army"
+  },
+  {
+   "id": "fr-army",
+   "side": "fr",
+   "kind": "army",
+   "label": "French army"
+  },
+  {
+   "id": "prince-archers-r",
+   "side": "en",
+   "kind": "archers",
+   "label": "Prince's archers (right)"
+  },
+  {
+   "id": "prince-men",
+   "side": "en",
+   "kind": "heavy_infantry",
+   "label": "Prince's battle, on foot",
+   "strength": "800 men-at-arms, 1,000 foot"
+  },
+  {
+   "id": "prince-archers-l",
+   "side": "en",
+   "kind": "archers",
+   "label": "Prince's archers (left)",
+   "strength": "c. 2,000 archers in all"
+  },
+  {
+   "id": "arundel-archers-r",
+   "side": "en",
+   "kind": "archers",
+   "label": "Arundel's archers (right)"
+  },
+  {
+   "id": "arundel-men",
+   "side": "en",
+   "kind": "heavy_infantry",
+   "label": "Arundel's battle, on foot",
+   "strength": "800 men-at-arms"
+  },
+  {
+   "id": "arundel-archers-l",
+   "side": "en",
+   "kind": "archers",
+   "label": "Arundel's archers (left)",
+   "strength": "1,200 archers"
+  },
+  {
+   "id": "king-men",
+   "side": "en",
+   "kind": "heavy_infantry",
+   "label": "King's reserve battle",
+   "strength": "700 men-at-arms"
+  },
+  {
+   "id": "king-archers",
+   "side": "en",
+   "kind": "archers",
+   "label": "King's archers",
+   "strength": "2,000 archers"
+  },
+  {
+   "id": "bombards",
+   "side": "en",
+   "kind": "artillery",
+   "label": "Bombards"
+  },
+  {
+   "id": "baggage",
+   "side": "en",
+   "kind": "baggage",
+   "label": "Baggage park"
+  },
+  {
+   "id": "edward",
+   "side": "en",
+   "kind": "commander",
+   "label": "Edward III"
+  },
+  {
+   "id": "black-prince",
+   "side": "en",
+   "kind": "commander",
+   "label": "Prince of Wales"
+  },
+  {
+   "id": "genoese",
+   "side": "fr",
+   "kind": "crossbowmen",
+   "label": "Genoese crossbowmen",
+   "strength": "2,000-6,000"
+  },
+  {
+   "id": "alencon",
+   "side": "fr",
+   "kind": "heavy_cavalry",
+   "label": "Alencon's mounted battle"
+  },
+  {
+   "id": "bohemia",
+   "side": "fr",
+   "kind": "commander",
+   "label": "John of Bohemia"
+  },
+  {
+   "id": "lorraine-blois",
+   "side": "fr",
+   "kind": "heavy_cavalry",
+   "label": "Lorraine and Blois battle"
+  },
+  {
+   "id": "philip",
+   "side": "fr",
+   "kind": "heavy_cavalry",
+   "label": "Philip VI's rearguard"
+  },
+  {
+   "id": "levies",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "French infantry levies"
+  },
+  {
+   "id": "rear-levies",
+   "side": "fr",
+   "kind": "heavy_cavalry",
+   "label": "Late French arrivals"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "maye",
+   "kind": "river",
+   "label": "La Maye",
+   "line": [
+    [
+     1.92871,
+     50.23593
+    ],
+    [
+     1.91749,
+     50.23879
+    ],
+    [
+     1.91313,
+     50.24161
+    ],
+    [
+     1.90071,
+     50.24632
+    ],
+    [
+     1.89485,
+     50.25062
+    ],
+    [
+     1.88849,
+     50.24985
+    ],
+    [
+     1.87935,
+     50.25062
+    ],
+    [
+     1.87598,
+     50.25223
+    ],
+    [
+     1.87623,
+     50.25429
+    ],
+    [
+     1.8735,
+     50.25595
+    ],
+    [
+     1.84497,
+     50.262
+    ]
+   ]
+  },
+  {
+   "id": "crecy",
+   "kind": "village",
+   "label": "Crecy-en-Ponthieu",
+   "at": [
+    1.88407,
+    50.25215
+   ]
+  },
+  {
+   "id": "wadicourt",
+   "kind": "village",
+   "label": "Wadicourt",
+   "at": [
+    1.90514,
+    50.2681
+   ]
+  },
+  {
+   "id": "estrees",
+   "kind": "village",
+   "label": "Estrees-les-Crecy",
+   "at": [
+    1.92762,
+    50.25338
+   ]
+  },
+  {
+   "id": "fontaine",
+   "kind": "village",
+   "label": "Fontaine-sur-Maye",
+   "at": [
+    1.92521,
+    50.23565
+   ]
+  },
+  {
+   "id": "ridge",
+   "kind": "ridge",
+   "label": "English hillside",
+   "conjectural": true,
+   "line": [
+    [
+     1.88618,
+     50.25161
+    ],
+    [
+     1.895322,
+     50.258445
+    ],
+    [
+     1.905871,
+     50.266989
+    ]
+   ]
+  },
+  {
+   "id": "pits",
+   "kind": "fortification",
+   "label": "Pits",
+   "conjectural": true,
+   "area": [
+    [
+     1.890118,
+     50.249632
+    ],
+    [
+     1.902354,
+     50.259794
+    ],
+    [
+     1.903761,
+     50.259345
+    ],
+    [
+     1.891665,
+     50.249002
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "approach",
+   "title": "Blanchetaque and the choice of ground",
+   "time": "24-26 August 1346",
+   "narrative": "After slipping across the tidal ford of Blanchetaque on 24 August, Edward III had broken free of the French pursuit and found a land that had not been stripped of food. News came that the Flemings had gone home and the fleet was nowhere off Crotoy, so he chose to fight with what he had. He picked the ground at Crecy-en-Ponthieu, which he knew through his mother's inheritance. Philip VI, who had crossed the Somme at Abbeville, set off after him again.",
+   "positions": {
+    "eng-army": {
+     "at": [
+      1.891102,
+      50.258445
+     ],
+     "facing": 130,
+     "frame": true
+    },
+    "fr-army": {
+     "at": [
+      1.771551,
+      50.147379
+     ],
+     "facing": 40,
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "eng-army",
+     "type": "march",
+     "path": [
+      [
+       1.753267,
+       50.183802
+      ],
+      [
+       1.891102,
+       50.258445
+      ]
+     ]
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "english-deploy",
+   "title": "Edward's army takes the hill",
+   "time": "Dawn, 26 August",
+   "narrative": "The English were in position from dawn, rested and fed. Three battles stood on the slope above the Maye, facing south-east: the Prince of Wales with the earls of Northampton and Warwick on the right towards Crecy, the Earl of Arundel on the left towards Wadicourt, and the King's reserve behind them. Men-at-arms fought on foot, with spearmen at their backs and archers on the flanks and out in front, some hidden in copses or lying in the wheat. Pits were dug before the line and a few bombards set up. The baggage was circled behind as a horse park and a rallying point.",
+   "positions": {
+    "eng-army": {
+     "state": "hidden"
+    },
+    "fr-army": {
+     "state": "hidden"
+    },
+    "prince-archers-l": {
+     "at": [
+      1.894146,
+      50.257256
+     ],
+     "facing": 127,
+     "width": 293,
+     "depth": 30,
+     "state": "ready"
+    },
+    "prince-men": {
+     "at": [
+      1.891761,
+      50.255267
+     ],
+     "facing": 127,
+     "width": 264,
+     "depth": 30,
+     "state": "ready"
+    },
+    "prince-archers-r": {
+     "at": [
+      1.889377,
+      50.253279
+     ],
+     "facing": 127,
+     "width": 293,
+     "depth": 30,
+     "state": "ready"
+    },
+    "arundel-archers-l": {
+     "at": [
+      1.903205,
+      50.264812
+     ],
+     "facing": 127,
+     "width": 255,
+     "depth": 30,
+     "state": "ready"
+    },
+    "arundel-men": {
+     "at": [
+      1.900657,
+      50.262686
+     ],
+     "facing": 127,
+     "width": 340,
+     "depth": 30,
+     "state": "ready"
+    },
+    "arundel-archers-r": {
+     "at": [
+      1.89811,
+      50.260562
+     ],
+     "facing": 127,
+     "width": 255,
+     "depth": 30,
+     "state": "ready"
+    },
+    "king-men": {
+     "at": [
+      1.892157,
+      50.261143
+     ],
+     "facing": 130,
+     "width": 420,
+     "depth": 40,
+     "state": "ready"
+    },
+    "king-archers": {
+     "at": [
+      1.889062,
+      50.263931
+     ],
+     "facing": 130,
+     "width": 380,
+     "depth": 40,
+     "state": "ready"
+    },
+    "bombards": {
+     "at": [
+      1.898233,
+      50.255208
+     ],
+     "facing": 130,
+     "width": 60,
+     "depth": 30,
+     "state": "ready"
+    },
+    "baggage": {
+     "at": [
+      1.880903,
+      50.266989
+     ],
+     "facing": 130,
+     "width": 250,
+     "depth": 120,
+     "state": "ready"
+    },
+    "edward": {
+     "with": "king-men"
+    },
+    "black-prince": {
+     "with": "prince-men"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      1.901468,
+      50.253499
+     ],
+     "text": "Pits dug before the line",
+     "kind": "label",
+     "conjectural": true
+    }
+   ],
+   "light": "dawn"
+  },
+  {
+   "id": "french-arrive",
+   "title": "The French column comes up from Abbeville",
+   "time": "Around noon",
+   "narrative": "Around midday French scouts marching north from Abbeville sighted the English. The Genoese crossbowmen under Antonio Doria and Carlo Grimaldi led the column, followed by Alencon's battle of mounted men-at-arms with the blind King John of Bohemia, then the battle of the Duke of Lorraine and the Count of Blois, and last Philip's own rearguard. As word spread that the English meant to fight, the knights pressed forward, jostling for the front and leaving their infantry and wagons behind. The Constable, who might have restored order, had been captured at Caen.",
+   "positions": {
+    "genoese": {
+     "at": [
+      1.926265,
+      50.241358
+     ],
+     "facing": 310,
+     "width": 140,
+     "depth": 500,
+     "shape": "column",
+     "state": "ready"
+    },
+    "alencon": {
+     "at": [
+      1.931187,
+      50.23866
+     ],
+     "facing": 310,
+     "width": 140,
+     "depth": 500,
+     "shape": "column",
+     "state": "ready"
+    },
+    "bohemia": {
+     "with": "alencon"
+    },
+    "lorraine-blois": {
+     "at": [
+      1.93611,
+      50.235962
+     ],
+     "facing": 310,
+     "width": 140,
+     "depth": 500,
+     "shape": "column",
+     "state": "ready"
+    },
+    "philip": {
+     "at": [
+      1.941736,
+      50.232815
+     ],
+     "facing": 310,
+     "width": 160,
+     "depth": 500,
+     "shape": "column",
+     "state": "ready"
+    },
+    "levies": {
+     "at": [
+      1.947362,
+      50.229667
+     ],
+     "facing": 310,
+     "width": 160,
+     "depth": 500,
+     "shape": "column",
+     "state": "ready",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "side": "fr",
+     "type": "march",
+     "path": [
+      [
+       1.934703,
+       50.223372
+      ],
+      [
+       1.927671,
+       50.23866
+      ]
+     ],
+     "label": "From Abbeville"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "french-advance",
+   "title": "The oriflamme is raised",
+   "time": "Late afternoon",
+   "narrative": "A council of French leaders, sure of victory, advised waiting until the next day, but the column kept coming and the army moved forward late in the afternoon, the sacred oriflamme unfurled to signal that no prisoners would be taken. As they advanced a sudden rainstorm broke. The English archers unstrung their bows to keep the cords dry. The Genoese, without their pavises or reserve bolts, which were still with the baggage, halted a few hundred metres from the English front.",
+   "positions": {
+    "genoese": {
+     "at": [
+      1.909668,
+      50.25197
+     ],
+     "width": 700,
+     "depth": 60,
+     "shape": "block"
+    },
+    "alencon": {
+     "at": [
+      1.914309,
+      50.249632
+     ],
+     "width": 520,
+     "depth": 110,
+     "shape": "block"
+    },
+    "lorraine-blois": {
+     "at": [
+      1.917826,
+      50.247833
+     ],
+     "width": 560,
+     "depth": 110,
+     "shape": "block"
+    },
+    "philip": {
+     "at": [
+      1.922748,
+      50.245225
+     ],
+     "width": 560,
+     "depth": 120,
+     "shape": "block"
+    },
+    "levies": {
+     "at": [
+      1.927671,
+      50.242707
+     ],
+     "width": 600,
+     "depth": 100,
+     "shape": "block"
+    }
+   },
+   "moves": [
+    {
+     "unit": "genoese",
+     "type": "advance",
+     "path": [
+      [
+       1.926265,
+       50.241358
+      ],
+      [
+       1.909668,
+       50.25197
+      ]
+     ]
+    },
+    {
+     "unit": "alencon",
+     "type": "advance",
+     "path": [
+      [
+       1.931187,
+       50.23866
+      ],
+      [
+       1.914309,
+       50.249632
+      ]
+     ]
+    },
+    {
+     "unit": "lorraine-blois",
+     "type": "advance",
+     "path": [
+      [
+       1.93611,
+       50.235962
+      ],
+      [
+       1.917826,
+       50.247833
+      ]
+     ]
+    },
+    {
+     "unit": "philip",
+     "type": "advance",
+     "path": [
+      [
+       1.941736,
+       50.232815
+      ],
+      [
+       1.922748,
+       50.245225
+      ]
+     ]
+    },
+    {
+     "unit": "levies",
+     "type": "advance",
+     "path": [
+      [
+       1.947362,
+       50.229667
+      ],
+      [
+       1.927671,
+       50.242707
+      ]
+     ]
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "archery-duel",
+   "title": "The Genoese and the longbows",
+   "time": "Evening",
+   "narrative": "The Genoese opened the fight and were outranged by archers who shot more than three times as fast. In the mud they struggled to span their crossbows, and without pavises they had no cover. Accounts differ on whether they got off two volleys or none; they were soon in flight. English bombards added to the noise and confusion, though how much harm they did is disputed. The longbowmen kept shooting into the massed troops now pressing up behind the broken crossbowmen.",
+   "positions": {
+    "genoese": {
+     "at": [
+      1.905871,
+      50.249812
+     ],
+     "state": "engaged"
+    },
+    "prince-archers-r": {
+     "state": "engaged"
+    },
+    "prince-archers-l": {
+     "state": "engaged"
+    },
+    "arundel-archers-r": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "genoese",
+     "type": "advance",
+     "path": [
+      [
+       1.909668,
+       50.25197
+      ],
+      [
+       1.905871,
+       50.249812
+      ]
+     ]
+    },
+    {
+     "unit": "prince-archers-r",
+     "type": "fire",
+     "path": [
+      [
+       1.889377,
+       50.253279
+      ],
+      [
+       1.905871,
+       50.249812
+      ]
+     ],
+     "label": "Longbow volleys"
+    },
+    {
+     "unit": "bombards",
+     "type": "fire",
+     "path": [
+      [
+       1.898233,
+       50.255208
+      ],
+      [
+       1.905871,
+       50.249812
+      ]
+     ],
+     "label": "Bombards"
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "alencon-charge",
+   "title": "Alencon's charge breaks up in the mud",
+   "time": "Early evening",
+   "narrative": "The Genoese fell back through Alencon's battle, and the knights, angered by their retreat, cut at them as they passed. The leading division was thrown into disorder. Alencon then ordered a charge that had to force a way through the fleeing mercenaries, climb a wet slope and cross the pits. Archers held fire until about eighty metres, then killed or maimed the unarmoured horses in numbers. Fallen animals tripped the ranks behind. What reached the dismounted men-at-arms had lost its weight, and Alencon was among the dead.",
+   "positions": {
+    "genoese": {
+     "at": [
+      1.903761,
+      50.247474
+     ],
+     "facing": 130,
+     "state": "routed"
+    },
+    "alencon": {
+     "at": [
+      1.898135,
+      50.25251
+     ],
+     "state": "wavering",
+     "width": 500,
+     "depth": 100
+    },
+    "prince-men": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "genoese",
+     "type": "rout",
+     "path": [
+      [
+       1.905871,
+       50.249812
+      ],
+      [
+       1.903761,
+       50.247474
+      ]
+     ]
+    },
+    {
+     "unit": "alencon",
+     "type": "charge",
+     "path": [
+      [
+       1.914309,
+       50.249632
+      ],
+      [
+       1.898135,
+       50.25251
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      1.900245,
+      50.250801
+     ],
+     "text": "Alencon killed",
+     "kind": "death"
+    },
+    {
+     "at": [
+      1.905167,
+      50.248373
+     ],
+     "text": "Genoese flee, hacked at by own side",
+     "kind": "clash"
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "prince-melee",
+   "title": "The Prince's battle holds",
+   "time": "Evening",
+   "narrative": "Fresh French squadrons formed at the foot of the hill and charged again, over ground now heaped with dead men and horses. They reached the English line but in such disorder they could not break it. A long melee followed in which the Prince of Wales was reported beaten to his knees and his standard-bearer is said to have stood on the banner to keep it from capture. Edward sent a detachment from the reserve to help, and the French were thrown back.",
+   "positions": {
+    "lorraine-blois": {
+     "at": [
+      1.896025,
+      50.253229
+     ],
+     "state": "engaged",
+     "width": 520
+    },
+    "alencon": {
+     "at": [
+      1.900948,
+      50.249902
+     ]
+    },
+    "king-men": {
+     "at": [
+      1.893915,
+      50.258086
+     ],
+     "state": "engaged",
+     "width": 300
+    }
+   },
+   "moves": [
+    {
+     "unit": "lorraine-blois",
+     "type": "charge",
+     "path": [
+      [
+       1.917826,
+       50.247833
+      ],
+      [
+       1.896025,
+       50.253229
+      ]
+     ]
+    },
+    {
+     "unit": "alencon",
+     "type": "retreat",
+     "path": [
+      [
+       1.898135,
+       50.25251
+      ],
+      [
+       1.900948,
+       50.249902
+      ]
+     ]
+    },
+    {
+     "unit": "king-men",
+     "type": "advance",
+     "path": [
+      [
+       1.892157,
+       50.261143
+      ],
+      [
+       1.893915,
+       50.258086
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      1.891806,
+      50.254398
+     ],
+     "text": "Prince beaten to his knees",
+     "kind": "clash"
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "repeated-charges",
+   "title": "Charge after charge into the dusk",
+   "time": "Dusk",
+   "narrative": "How many times the French charged is disputed, but the pattern held: fierce fighting, then retreat. At one point the Count of Blois dismounted his men and advanced on foot, and his body was found on the field. Blind John of Bohemia tied his bridle to those of his attendants and rode into the fight; all were dragged down and killed. Entire English battles sometimes stepped forward to clear broken charges, then returned to their places in good order. Dusk and then dark added to French disorder.",
+   "positions": {
+    "lorraine-blois": {
+     "at": [
+      1.893915,
+      50.253949
+     ],
+     "width": 440
+    },
+    "bohemia": {
+     "at": [
+      1.899541,
+      50.257546
+     ],
+     "state": "engaged"
+    },
+    "alencon": {
+     "at": [
+      1.910793,
+      50.247653
+     ]
+    },
+    "arundel-men": {
+     "state": "engaged"
+    },
+    "arundel-archers-l": {
+     "state": "engaged"
+    },
+    "genoese": {
+     "state": "hidden"
+    },
+    "philip": {
+     "at": [
+      1.907277,
+      50.249452
+     ],
+     "state": "engaged",
+     "width": 520
+    }
+   },
+   "moves": [
+    {
+     "unit": "lorraine-blois",
+     "type": "attack",
+     "path": [
+      [
+       1.896025,
+       50.253229
+      ],
+      [
+       1.893915,
+       50.253949
+      ]
+     ]
+    },
+    {
+     "unit": "bohemia",
+     "type": "charge",
+     "path": [
+      [
+       1.900948,
+       50.249902
+      ],
+      [
+       1.899541,
+       50.257546
+      ]
+     ]
+    },
+    {
+     "unit": "philip",
+     "type": "advance",
+     "path": [
+      [
+       1.922748,
+       50.245225
+      ],
+      [
+       1.907277,
+       50.249452
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      1.898135,
+      50.258445
+     ],
+     "text": "Bohemia and his followers killed",
+     "kind": "death"
+    },
+    {
+     "at": [
+      1.892509,
+      50.254668
+     ],
+     "text": "Blois dismounts; killed",
+     "kind": "death"
+    }
+   ],
+   "light": "dusk"
+  },
+  {
+   "id": "night",
+   "title": "Philip leaves the field",
+   "time": "Nearly midnight",
+   "narrative": "Philip was in the thick of it, had two horses killed under him and took an arrow in the jaw. The bearer of the oriflamme was a target for the archers; he fell but lived, and the banner was abandoned and captured. Finally the king left the field, though the sources do not agree on why. It was close to midnight and the fighting died away as the French army melted into the dark. The English lay down where they had fought.",
+   "positions": {
+    "philip": {
+     "at": [
+      1.915013,
+      50.244955
+     ],
+     "facing": 130,
+     "state": "routed"
+    },
+    "lorraine-blois": {
+     "at": [
+      1.90798,
+      50.248553
+     ],
+     "facing": 130,
+     "state": "routed"
+    },
+    "bohemia": {
+     "state": "killed"
+    },
+    "alencon": {
+     "at": [
+      1.916419,
+      50.244056
+     ],
+     "facing": 130,
+     "state": "routed"
+    },
+    "levies": {
+     "at": [
+      1.930484,
+      50.23866
+     ],
+     "facing": 130,
+     "state": "routed"
+    },
+    "prince-men": {
+     "state": "ready"
+    },
+    "king-men": {
+     "state": "ready"
+    },
+    "arundel-men": {
+     "state": "ready"
+    },
+    "prince-archers-r": {
+     "state": "ready"
+    },
+    "prince-archers-l": {
+     "state": "ready"
+    },
+    "arundel-archers-r": {
+     "state": "ready"
+    },
+    "arundel-archers-l": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "philip",
+     "type": "retreat",
+     "path": [
+      [
+       1.907277,
+       50.249452
+      ],
+      [
+       1.915013,
+       50.244955
+      ]
+     ]
+    },
+    {
+     "unit": "lorraine-blois",
+     "type": "rout",
+     "path": [
+      [
+       1.893915,
+       50.253949
+      ],
+      [
+       1.90798,
+       50.248553
+      ]
+     ]
+    },
+    {
+     "unit": "alencon",
+     "type": "retreat",
+     "path": [
+      [
+       1.910793,
+       50.247653
+      ],
+      [
+       1.916419,
+       50.244056
+      ]
+     ]
+    },
+    {
+     "unit": "levies",
+     "type": "retreat",
+     "path": [
+      [
+       1.927671,
+       50.242707
+      ],
+      [
+       1.930484,
+       50.23866
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      1.914309,
+      50.245855
+     ],
+     "text": "Oriflamme captured; Philip departs",
+     "kind": "capture"
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "morning",
+   "title": "The next morning: the second fight",
+   "time": "27 August",
+   "narrative": "Next morning substantial French forces were still arriving, unaware of the result. The English men-at-arms, now mounted, charged them, routed them and pursued them for miles. The dead on this second day alone were put at several thousand, including the Duke of Lorraine. Edward's own estimate was 4,000. Wounded and stunned Frenchmen were pulled from the heaps of dead and horses and taken prisoner.",
+   "positions": {
+    "rear-levies": {
+     "at": [
+      1.943142,
+      50.226969
+     ],
+     "facing": 310,
+     "width": 500,
+     "depth": 120,
+     "shape": "block",
+     "state": "ready",
+     "conjectural": true
+    },
+    "king-men": {
+     "at": [
+      1.915013,
+      50.248553
+     ],
+     "state": "engaged",
+     "width": 500,
+     "shape": "block"
+    },
+    "prince-men": {
+     "at": [
+      1.909387,
+      50.249452
+     ],
+     "facing": 130,
+     "state": "engaged",
+     "width": 500
+    }
+   },
+   "moves": [
+    {
+     "unit": "rear-levies",
+     "type": "advance",
+     "path": [
+      [
+       1.957207,
+       50.220674
+      ],
+      [
+       1.943142,
+       50.226969
+      ]
+     ]
+    },
+    {
+     "unit": "king-men",
+     "type": "pursuit",
+     "path": [
+      [
+       1.893915,
+       50.258086
+      ],
+      [
+       1.915013,
+       50.248553
+      ]
+     ]
+    },
+    {
+     "unit": "prince-men",
+     "type": "pursuit",
+     "path": [
+      [
+       1.891761,
+       50.255267
+      ],
+      [
+       1.909387,
+       50.249452
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      1.934703,
+      50.235962
+     ],
+     "text": "Lorraine killed in the pursuit",
+     "kind": "death",
+     "conjectural": true
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "aftermath",
+   "title": "The field counted",
+   "time": "After 27 August",
+   "narrative": "English heralds counted 1,542 noble French men-at-arms among the dead and over 2,200 coats of arms were taken from the field. The dead included a king, nine princes, ten counts, a duke, an archbishop and a bishop. English losses are given as about forty in a roll-call, though some modern historians suggest nearer 300. Edward went on to besiege Calais, which fell after eleven months and stayed English for two centuries.",
+   "positions": {
+    "lorraine-blois": {
+     "state": "hidden"
+    },
+    "king-men": {
+     "state": "ready"
+    },
+    "prince-men": {
+     "state": "ready"
+    }
+   },
+   "light": "day"
+  }
+ ]
+}

@@ -1,0 +1,2168 @@
+{
+ "schema": 3,
+ "slug": "battle-of-the-somme",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of the Somme",
+  "wikidata": "Q132568"
+ },
+ "title": "Battle of the Somme",
+ "date_label": "1 July - 18 November 1916",
+ "year": 1916,
+ "intro": "The Battle of the Somme was the Anglo-French offensive of 1916 on both sides of the upper Somme in\n        northern France. It was meant to hasten victory by joint attacks of the Allied armies against the Central\n        Powers. The French were to carry most of it, but the German assault on Verdun began in February and the\n        British Fourth Army became the main effort. The map follows the principal phases, from the opening\n        bombardment and the shattered attacks of 1 July north of the Albert-Bapaume road, through the fighting for\n        ridges, villages and woods in July to September, the first tank action at Flers-Courcelette, and the last\n        attacks in the mud of the Ancre. More than three million men fought, and over a million were killed or\n        wounded.",
+ "outcome": "Inconclusive: Allies advanced about 10 km but never took Peronne or Bapaume, and the Germans held through the winter.",
+ "uncertainty": "The front lines and unit blocks are schematic reconstructions: each block stands for many\n        divisions and the straight lines only approximate trench systems. All positions of units except the villages\n        and woods named by the sources are conjectural, as are the ridge lines, the course of the Ancre, and the\n        position of Peronne, which the place lookup did not find. Casualty totals vary widely between British and\n        German counts, and historians still dispute whether the battle was necessary or worthwhile.",
+ "sources": [
+  {
+   "title": "Battle of the Somme - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Somme",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "British Empire and France",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "British Empire",
+    "wikidata": "Q8680"
+   },
+   "commanders": [
+    {
+     "name": "Douglas Haig",
+     "wikidata": "Q312564",
+     "role": "British commander-in-chief"
+    },
+    {
+     "name": "Henry Rawlinson",
+     "wikidata": "Q958348",
+     "role": "Fourth Army"
+    },
+    {
+     "name": "Hubert Gough",
+     "wikidata": "Q1364768",
+     "role": "Reserve Army"
+    },
+    {
+     "name": "Joseph Joffre",
+     "wikidata": "Q207958",
+     "role": "French commander-in-chief"
+    }
+   ],
+   "strength": "1 July: 11 Fourth Army, 2 Third Army and 5 French divisions in the attack",
+   "losses": "c. 420,000 British and c. 200,000 French"
+  },
+  {
+   "id": "g",
+   "name": "German Empire",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "German Empire",
+    "wikidata": "Q43287"
+   },
+   "commanders": [
+    {
+     "name": "Erich von Falkenhayn",
+     "wikidata": "Q57153",
+     "role": "Chief of the General Staff"
+    },
+    {
+     "name": "Fritz von Below",
+     "wikidata": "Q77414",
+     "role": "Second Army"
+    },
+    {
+     "name": "Rupprecht of Bavaria",
+     "wikidata": "Q44893",
+     "role": "army group commander"
+    },
+    {
+     "name": "Max von Gallwitz",
+     "wikidata": "Q62428",
+     "role": "army commander"
+    }
+   ],
+   "strength": "German Second Army; about 50 divisions engaged July-November",
+   "losses": "237,159-429,209 by German counts; 440,000-600,000 by British counts"
+  }
+ ],
+ "units": [
+  {
+   "id": "a-4n",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Fourth Army, Serre-La Boisselle"
+  },
+  {
+   "id": "a-4s",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Fourth Army, right wing"
+  },
+  {
+   "id": "a-3rd",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Third Army, Gommecourt",
+   "strength": "2 divisions"
+  },
+  {
+   "id": "a-fr",
+   "side": "a",
+   "kind": "infantry",
+   "label": "French Sixth Army",
+   "strength": "5 divisions on 1 July"
+  },
+  {
+   "id": "a-arty",
+   "side": "a",
+   "kind": "artillery",
+   "label": "Fourth Army artillery"
+  },
+  {
+   "id": "a-cav",
+   "side": "a",
+   "kind": "cavalry",
+   "label": "Cavalry divisions in reserve",
+   "strength": "3 divisions"
+  },
+  {
+   "id": "a-sa",
+   "side": "a",
+   "kind": "infantry",
+   "label": "South African Brigade"
+  },
+  {
+   "id": "a-res",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Reserve (Fifth) Army"
+  },
+  {
+   "id": "a-aus",
+   "side": "a",
+   "kind": "infantry",
+   "label": "1st Australian Division"
+  },
+  {
+   "id": "a-16",
+   "side": "a",
+   "kind": "infantry",
+   "label": "16th Division"
+  },
+  {
+   "id": "a-can",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Canadian Corps"
+  },
+  {
+   "id": "a-nz",
+   "side": "a",
+   "kind": "infantry",
+   "label": "New Zealand Division"
+  },
+  {
+   "id": "a-tank",
+   "side": "a",
+   "kind": "group",
+   "label": "Tanks, Heavy Branch"
+  },
+  {
+   "id": "a-gough",
+   "side": "a",
+   "kind": "commander",
+   "label": "Gough"
+  },
+  {
+   "id": "g-n",
+   "side": "g",
+   "kind": "infantry",
+   "label": "German Second Army, north"
+  },
+  {
+   "id": "g-gom",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Gommecourt garrison"
+  },
+  {
+   "id": "g-s",
+   "side": "g",
+   "kind": "infantry",
+   "label": "German Second Army, south"
+  },
+  {
+   "id": "g-fr",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Germans facing the French"
+  },
+  {
+   "id": "g-wood",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Defenders of the woods"
+  },
+  {
+   "id": "g-poz",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Pozieres defenders"
+  },
+  {
+   "id": "g-3",
+   "side": "g",
+   "kind": "infantry",
+   "label": "German third position"
+  },
+  {
+   "id": "g-1a",
+   "side": "g",
+   "kind": "infantry",
+   "label": "German First Army"
+  },
+  {
+   "id": "g-reinf",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Fresh divisions, Marine Brigade"
+  },
+  {
+   "id": "g-anc",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Ancre valley defenders"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "somme",
+   "kind": "river",
+   "label": "River Somme",
+   "line": [
+    [
+     2.9207,
+     49.92227
+    ],
+    [
+     2.90098,
+     49.93752
+    ],
+    [
+     2.89073,
+     49.93899
+    ],
+    [
+     2.89398,
+     49.95377
+    ],
+    [
+     2.88533,
+     49.95439
+    ],
+    [
+     2.86902,
+     49.94864
+    ],
+    [
+     2.84727,
+     49.95209
+    ],
+    [
+     2.82157,
+     49.94919
+    ],
+    [
+     2.8179,
+     49.95243
+    ],
+    [
+     2.81825,
+     49.96026
+    ],
+    [
+     2.80313,
+     49.96698
+    ],
+    [
+     2.79341,
+     49.95879
+    ],
+    [
+     2.81037,
+     49.94349
+    ],
+    [
+     2.80587,
+     49.93672
+    ],
+    [
+     2.79525,
+     49.9365
+    ],
+    [
+     2.76681,
+     49.94561
+    ],
+    [
+     2.75762,
+     49.94136
+    ],
+    [
+     2.74834,
+     49.92535
+    ],
+    [
+     2.74005,
+     49.92448
+    ],
+    [
+     2.72545,
+     49.93471
+    ],
+    [
+     2.71587,
+     49.93744
+    ],
+    [
+     2.71175,
+     49.93192
+    ],
+    [
+     2.70954,
+     49.91629
+    ]
+   ]
+  },
+  {
+   "id": "ancre",
+   "kind": "river",
+   "label": "River Ancre",
+   "line": [
+    [
+     2.651,
+     50.003
+    ],
+    [
+     2.655,
+     50.03
+    ],
+    [
+     2.668,
+     50.052
+    ],
+    [
+     2.676,
+     50.07
+    ],
+    [
+     2.69,
+     50.079
+    ],
+    [
+     2.712,
+     50.085
+    ],
+    [
+     2.73,
+     50.092
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "road",
+   "kind": "road",
+   "label": "Albert-Bapaume road",
+   "line": [
+    [
+     2.65092,
+     50.0018
+    ],
+    [
+     2.69296,
+     50.02056
+    ],
+    [
+     2.72477,
+     50.04003
+    ],
+    [
+     2.78,
+     50.0725
+    ],
+    [
+     2.84937,
+     50.1036
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "baz-ridge",
+   "kind": "ridge",
+   "label": "Bazentin Ridge",
+   "line": [
+    [
+     2.72477,
+     50.04003
+    ],
+    [
+     2.78514,
+     50.03987
+    ],
+    [
+     2.80399,
+     50.02622
+    ],
+    [
+     2.83179,
+     50.02376
+    ],
+    [
+     2.8255,
+     50.01478
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "thi-ridge",
+   "kind": "ridge",
+   "label": "Thiepval Ridge",
+   "line": [
+    [
+     2.68889,
+     50.05423
+    ],
+    [
+     2.708,
+     50.052
+    ],
+    [
+     2.74766,
+     50.05873
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "delville",
+   "kind": "woods",
+   "label": "Delville Wood",
+   "area": [
+    [
+     2.81768,
+     50.02827
+    ],
+    [
+     2.817465,
+     50.029154
+    ],
+    [
+     2.816836,
+     50.029979
+    ],
+    [
+     2.815835,
+     50.030686
+    ],
+    [
+     2.81453,
+     50.03123
+    ],
+    [
+     2.81301,
+     50.031571
+    ],
+    [
+     2.81138,
+     50.031687
+    ],
+    [
+     2.80975,
+     50.031571
+    ],
+    [
+     2.80823,
+     50.03123
+    ],
+    [
+     2.806925,
+     50.030686
+    ],
+    [
+     2.805924,
+     50.029979
+    ],
+    [
+     2.805295,
+     50.029154
+    ],
+    [
+     2.80508,
+     50.02827
+    ],
+    [
+     2.805295,
+     50.027386
+    ],
+    [
+     2.805924,
+     50.026561
+    ],
+    [
+     2.806925,
+     50.025854
+    ],
+    [
+     2.80823,
+     50.02531
+    ],
+    [
+     2.80975,
+     50.024969
+    ],
+    [
+     2.81138,
+     50.024853
+    ],
+    [
+     2.81301,
+     50.024969
+    ],
+    [
+     2.81453,
+     50.02531
+    ],
+    [
+     2.815835,
+     50.025854
+    ],
+    [
+     2.816836,
+     50.026561
+    ],
+    [
+     2.817465,
+     50.027386
+    ]
+   ]
+  },
+  {
+   "id": "highwood",
+   "kind": "woods",
+   "label": "High Wood",
+   "area": [
+    [
+     2.791441,
+     50.03987
+    ],
+    [
+     2.791226,
+     50.040685
+    ],
+    [
+     2.790597,
+     50.041444
+    ],
+    [
+     2.789596,
+     50.042096
+    ],
+    [
+     2.788291,
+     50.042596
+    ],
+    [
+     2.786771,
+     50.04291
+    ],
+    [
+     2.78514,
+     50.043018
+    ],
+    [
+     2.783509,
+     50.04291
+    ],
+    [
+     2.781989,
+     50.042596
+    ],
+    [
+     2.780684,
+     50.042096
+    ],
+    [
+     2.779683,
+     50.041444
+    ],
+    [
+     2.779054,
+     50.040685
+    ],
+    [
+     2.778839,
+     50.03987
+    ],
+    [
+     2.779054,
+     50.039055
+    ],
+    [
+     2.779683,
+     50.038296
+    ],
+    [
+     2.780684,
+     50.037644
+    ],
+    [
+     2.781989,
+     50.037144
+    ],
+    [
+     2.783509,
+     50.03683
+    ],
+    [
+     2.78514,
+     50.036722
+    ],
+    [
+     2.786771,
+     50.03683
+    ],
+    [
+     2.788291,
+     50.037144
+    ],
+    [
+     2.789596,
+     50.037644
+    ],
+    [
+     2.790597,
+     50.038296
+    ],
+    [
+     2.791226,
+     50.039055
+    ]
+   ]
+  },
+  {
+   "id": "albert",
+   "kind": "town",
+   "label": "Albert",
+   "at": [
+    2.65092,
+    50.0018
+   ]
+  },
+  {
+   "id": "bapaume",
+   "kind": "town",
+   "label": "Bapaume",
+   "at": [
+    2.84937,
+    50.1036
+   ]
+  },
+  {
+   "id": "thiepval",
+   "kind": "village",
+   "label": "Thiepval",
+   "at": [
+    2.68889,
+    50.05423
+   ]
+  },
+  {
+   "id": "pozieres",
+   "kind": "village",
+   "label": "Pozieres",
+   "at": [
+    2.72477,
+    50.04003
+   ]
+  },
+  {
+   "id": "longueval",
+   "kind": "village",
+   "label": "Longueval",
+   "at": [
+    2.80399,
+    50.02622
+   ]
+  },
+  {
+   "id": "guillemont",
+   "kind": "village",
+   "label": "Guillemont",
+   "at": [
+    2.8255,
+    50.01478
+   ]
+  },
+  {
+   "id": "flers",
+   "kind": "village",
+   "label": "Flers",
+   "at": [
+    2.82257,
+    50.04926
+   ]
+  },
+  {
+   "id": "courcelette",
+   "kind": "village",
+   "label": "Courcelette",
+   "at": [
+    2.74766,
+    50.05873
+   ]
+  },
+  {
+   "id": "combles",
+   "kind": "village",
+   "label": "Combles",
+   "at": [
+    2.8649,
+    50.00989
+   ]
+  },
+  {
+   "id": "serre",
+   "kind": "village",
+   "label": "Serre",
+   "at": [
+    2.67085,
+    50.10467
+   ]
+  },
+  {
+   "id": "beaumont",
+   "kind": "village",
+   "label": "Beaumont-Hamel",
+   "at": [
+    2.65674,
+    50.08393
+   ]
+  },
+  {
+   "id": "fricourt",
+   "kind": "village",
+   "label": "Fricourt",
+   "at": [
+    2.71626,
+    49.99872
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "bombardment",
+   "title": "The great bombardment",
+   "time": "24-30 June 1916",
+   "narrative": "For a week British and French guns pound the German lines on the Somme. The Allied plan is a French-led attack with the British Fourth Army on its northern flank, but Verdun has drained French strength, so the British now carry the main weight. The British will strike from Serre to Maricourt, with a diversion at Gommecourt; the French hold the ground from Maricourt to the river and beyond. The Germans wait in deep dugouts on a chalk slope, their front trenches plainly visible. Three cavalry divisions stand far behind, ready to exploit a breakthrough.",
+   "positions": {
+    "a-4n": {
+     "at": [
+      2.658,
+      50.062
+     ],
+     "facing": 90,
+     "width": 8000,
+     "depth": 300,
+     "shape": "line",
+     "conjectural": true
+    },
+    "a-3rd": {
+     "at": [
+      2.627,
+      50.137
+     ],
+     "facing": 90,
+     "width": 2400,
+     "depth": 300,
+     "shape": "line",
+     "conjectural": true
+    },
+    "a-4s": {
+     "at": [
+      2.712,
+      49.997
+     ],
+     "facing": 50,
+     "width": 5200,
+     "depth": 300,
+     "shape": "line",
+     "conjectural": true
+    },
+    "a-fr": {
+     "at": [
+      2.777,
+      49.962
+     ],
+     "facing": 60,
+     "width": 3600,
+     "depth": 300,
+     "shape": "line",
+     "conjectural": true
+    },
+    "a-arty": {
+     "at": [
+      2.64,
+      50.062
+     ],
+     "facing": 90,
+     "width": 6000,
+     "depth": 200,
+     "shape": "line",
+     "conjectural": true
+    },
+    "a-cav": {
+     "at": [
+      2.585,
+      50.01
+     ],
+     "facing": 90,
+     "width": 1800,
+     "depth": 300,
+     "frame": false,
+     "conjectural": true
+    },
+    "g-n": {
+     "at": [
+      2.675511,
+      50.061999
+     ],
+     "facing": 270,
+     "depth": 400,
+     "width": 8000,
+     "conjectural": true
+    },
+    "g-gom": {
+     "at": [
+      2.644539,
+      50.136999
+     ],
+     "facing": 270,
+     "depth": 400,
+     "width": 2400,
+     "conjectural": true
+    },
+    "g-s": {
+     "at": [
+      2.725398,
+      50.004225
+     ],
+     "facing": 230,
+     "depth": 400,
+     "width": 5200,
+     "conjectural": true
+    },
+    "g-fr": {
+     "at": [
+      2.792135,
+      49.96762
+     ],
+     "facing": 240,
+     "depth": 400,
+     "width": 3600,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-arty",
+     "type": "fire",
+     "path": [
+      [
+       2.64,
+       50.062
+      ],
+      [
+       2.675511,
+       50.061999
+      ]
+     ],
+     "label": "bombardment"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.78499,
+      49.98104
+     ],
+     "text": "Army boundary: British and French meet",
+     "kind": "label"
+    },
+    {
+     "at": [
+      2.65092,
+      50.0018
+     ],
+     "text": "Albert: British jumping-off base",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 6,
+    "day": 24,
+    "end": {
+     "year": 1916,
+     "month": 6,
+     "day": 30
+    }
+   }
+  },
+  {
+   "id": "first-day-north",
+   "title": "1 July: disaster north of the road",
+   "time": "7:30 a.m., 1 July",
+   "narrative": "The mines go up and the waves climb out of their trenches. North of the Albert-Bapaume road, from La Boisselle to Serre, the Germans on the commanding ground have survived the bombardment and cut the advancing lines down. Here the German defence made its principal effort, and the British gain almost nothing. At Gommecourt the Third Army's two-division diversion is also stopped. The Fourth Army alone suffers 57,470 casualties on the day, 19,240 of them killed, the worst day in the history of the British Army.",
+   "positions": {
+    "a-4n": {
+     "at": [
+      2.670188,
+      50.061999
+     ],
+     "state": "engaged"
+    },
+    "g-n": {
+     "state": "engaged"
+    },
+    "a-3rd": {
+     "at": [
+      2.639207,
+      50.136999
+     ],
+     "state": "engaged"
+    },
+    "g-gom": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-4n",
+     "type": "attack",
+     "path": [
+      [
+       2.658,
+       50.062
+      ],
+      [
+       2.670188,
+       50.061999
+      ]
+     ]
+    },
+    {
+     "unit": "a-3rd",
+     "type": "attack",
+     "path": [
+      [
+       2.627,
+       50.137
+      ],
+      [
+       2.639207,
+       50.136999
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.67085,
+      50.10467
+     ],
+     "text": "Serre: attack fails",
+     "kind": "death"
+    },
+    {
+     "at": [
+      2.68889,
+      50.05423
+     ],
+     "text": "Thiepval: strongest German ground",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      2.64411,
+      50.14012
+     ],
+     "text": "Gommecourt diversion",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 7,
+    "day": 1
+   }
+  },
+  {
+   "id": "first-day-south",
+   "title": "1 July: success in the south",
+   "time": "1 July 1916",
+   "narrative": "South of the road the day goes the other way. From Maricourt the French Sixth Army and the British right wing break into the German first system with comparatively light loss: the French suffer about 1,590 casualties on the day. The German defence here largely collapses, and the garrison of Fricourt is ordered to abandon the village. The Second Army, under von Below, loses perhaps 10,000 to 12,000 men in all. A great opportunity opens in the south, while the main British force lies shattered in the north.",
+   "positions": {
+    "a-4s": {
+     "at": [
+      2.721325,
+      50.002028
+     ],
+     "state": "engaged"
+    },
+    "a-fr": {
+     "at": [
+      2.787534,
+      49.965911
+     ],
+     "state": "engaged"
+    },
+    "g-s": {
+     "state": "wavering"
+    },
+    "g-fr": {
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-4s",
+     "type": "attack",
+     "path": [
+      [
+       2.712,
+       49.997
+      ],
+      [
+       2.721325,
+       50.002028
+      ]
+     ]
+    },
+    {
+     "unit": "a-fr",
+     "type": "attack",
+     "path": [
+      [
+       2.777,
+       49.962
+      ],
+      [
+       2.787534,
+       49.965911
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.71626,
+      49.99872
+     ],
+     "text": "Fricourt ordered abandoned",
+     "kind": "event"
+    },
+    {
+     "at": [
+      2.77993,
+      50.007
+     ],
+     "text": "Montauban taken",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 7,
+    "day": 1
+   }
+  },
+  {
+   "id": "battle-of-albert",
+   "title": "2-13 July: the offensive shifts south",
+   "time": "2-13 July 1916",
+   "narrative": "Against Joffre's wishes Haig gives up the attack north of the road and reinforces the success in the south. The Germans fall back from the shattered first position, and the Anglo-French armies press forward towards the second line, which runs from Pozieres through Bazentin to Longueval and Guillemont. These two weeks of fighting are later called the Battle of Albert. The German defence has been given a breathing space, but it is under real strain.",
+   "positions": {
+    "a-4n": {
+     "state": "ready"
+    },
+    "g-n": {
+     "state": "ready"
+    },
+    "a-cav": {
+     "state": "hidden"
+    },
+    "a-3rd": {
+     "state": "hidden"
+    },
+    "g-gom": {
+     "state": "hidden"
+    },
+    "g-s": {
+     "at": [
+      2.783,
+      50.032
+     ],
+     "facing": 225,
+     "width": 5500,
+     "state": "ready"
+    },
+    "g-fr": {
+     "at": [
+      2.838,
+      49.985
+     ],
+     "width": 3200,
+     "state": "ready"
+    },
+    "a-4s": {
+     "at": [
+      2.774586,
+      50.026594
+     ],
+     "facing": 45,
+     "state": "ready"
+    },
+    "a-fr": {
+     "at": [
+      2.827705,
+      49.981177
+     ],
+     "state": "ready"
+    },
+    "a-arty": {
+     "at": [
+      2.705,
+      50.012
+     ],
+     "facing": 50,
+     "width": 4000
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-s",
+     "type": "retreat",
+     "path": [
+      [
+       2.725398,
+       50.004225
+      ],
+      [
+       2.783,
+       50.032
+      ]
+     ]
+    },
+    {
+     "unit": "g-fr",
+     "type": "retreat",
+     "path": [
+      [
+       2.792135,
+       49.96762
+      ],
+      [
+       2.838,
+       49.985
+      ]
+     ]
+    },
+    {
+     "unit": "a-4s",
+     "type": "pursuit",
+     "path": [
+      [
+       2.721325,
+       50.002028
+      ],
+      [
+       2.774586,
+       50.026594
+      ]
+     ]
+    },
+    {
+     "unit": "a-fr",
+     "type": "pursuit",
+     "path": [
+      [
+       2.787534,
+       49.965911
+      ],
+      [
+       2.827705,
+       49.981177
+      ]
+     ]
+    },
+    {
+     "unit": "a-arty",
+     "type": "advance",
+     "path": [
+      [
+       2.64,
+       50.062
+      ],
+      [
+       2.705,
+       50.012
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.73071,
+      50.02352
+     ],
+     "text": "Contalmaison: bitter fighting",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      2.69296,
+      50.02056
+     ],
+     "text": "North of the road: attack halted",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 7,
+    "day": 2,
+    "end": {
+     "year": 1916,
+     "month": 7,
+     "day": 13
+    }
+   }
+  },
+  {
+   "id": "bazentin-ridge",
+   "title": "14 July: the dawn attack on Bazentin Ridge",
+   "time": "3:25 a.m., 14 July",
+   "narrative": "Four British divisions attack the German second position on a front of about 5.5 km, after a five-minute hurricane bombardment instead of the usual week of shelling. Field guns lay down a creeping barrage and the waves have crept up close behind it in the dark, so they have little ground to cross when it lifts. Bazentin le Petit, Bazentin le Grand and Longueval fall, with High Wood on the ridge just beyond. The gain is not followed up, because of failed communications, casualties and disorganisation.",
+   "positions": {
+    "a-4s": {
+     "at": [
+      2.779238,
+      50.029583
+     ],
+     "state": "engaged"
+    },
+    "g-s": {
+     "state": "engaged"
+    },
+    "a-fr": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-4s",
+     "type": "attack",
+     "path": [
+      [
+       2.774586,
+       50.026594
+      ],
+      [
+       2.779238,
+       50.029583
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.76217,
+      50.03112
+     ],
+     "text": "Bazentin villages captured",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      2.80399,
+      50.02622
+     ],
+     "text": "Longueval taken",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      2.78514,
+      50.03987
+     ],
+     "text": "High Wood: not secured",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 7,
+    "day": 14,
+    "end": {
+     "year": 1916,
+     "month": 7,
+     "day": 17
+    }
+   }
+  },
+  {
+   "id": "delville-wood",
+   "title": "15-20 July: the South Africans in Delville Wood",
+   "time": "15-20 July 1916",
+   "narrative": "The offensive becomes a struggle for fortified villages, woods and the high ground that gives artillery observation. Delville Wood, beside Longueval, must be held to secure the British right flank while the centre goes for High Wood and Pozieres. The South African 1st Infantry Brigade, which includes a Southern Rhodesian contingent, makes its Western Front debut here and holds the wood from 15 to 20 July. It leaves with 2,536 men lost, as many as some brigades lost on 1 July.",
+   "positions": {
+    "a-sa": {
+     "at": [
+      2.797,
+      50.027
+     ],
+     "facing": 60,
+     "width": 500,
+     "depth": 350,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "g-wood": {
+     "at": [
+      2.801183,
+      50.028551
+     ],
+     "facing": 240,
+     "depth": 300,
+     "width": 800,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "a-4s": {
+     "state": "ready"
+    },
+    "g-s": {
+     "state": "ready"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      2.81138,
+      50.02827
+     ],
+     "text": "South Africans hold 15-20 July",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 7,
+    "day": 15,
+    "end": {
+     "year": 1916,
+     "month": 9,
+     "day": 15
+    }
+   }
+  },
+  {
+   "id": "pozieres",
+   "title": "23 July - 7 August: Pozieres and the plateau",
+   "time": "23 July - 7 August 1916",
+   "narrative": "On the night of 22/23 July a general attack with the French further south breaks down into separate actions, through communication failures, supply troubles and poor weather. The one British success is at Pozieres, where the 1st Australian Division of the Reserve Army takes the village on the Albert-Bapaume road. German shelling and counter-attacks go on until 7 August. By then the Reserve Army holds the plateau north and east of the village, from which it looks down on Thiepval from the rear.",
+   "positions": {
+    "a-res": {
+     "at": [
+      2.694,
+      50.034
+     ],
+     "facing": 45,
+     "width": 1800,
+     "depth": 300,
+     "conjectural": true
+    },
+    "g-poz": {
+     "at": [
+      2.742,
+      50.053
+     ],
+     "facing": 225,
+     "width": 2200,
+     "depth": 350,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "a-aus": {
+     "at": [
+      2.738484,
+      50.050742
+     ],
+     "facing": 45,
+     "width": 1200,
+     "depth": 300,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "a-gough": {
+     "with": "a-res"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-aus",
+     "type": "attack",
+     "path": [
+      [
+       2.705,
+       50.03
+      ],
+      [
+       2.738484,
+       50.050742
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.72477,
+      50.04003
+     ],
+     "text": "Pozieres captured 23 July",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      2.68889,
+      50.05423
+     ],
+     "text": "Thiepval now overlooked from rear",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 7,
+    "day": 23,
+    "end": {
+     "year": 1916,
+     "month": 8,
+     "day": 7
+    }
+   }
+  },
+  {
+   "id": "guillemont-ginchy",
+   "title": "3-9 September: Guillemont and Ginchy",
+   "time": "3-9 September 1916",
+   "narrative": "After weeks of costly local fighting the Fourth Army takes Guillemont on the first day of the battle, 3 September, at the boundary with the French Sixth Army. The village lay in a chain of mutually supporting German strongpoints from Combles to Delville Wood. Ginchy, a junction of six roads on a rise overlooking Combles, is taken by the 7th Division the same day, lost to a counter-attack, and finally captured by the 16th Division on 9 September. The British now have the observation they need over the German third position.",
+   "positions": {
+    "g-s": {
+     "at": [
+      2.852,
+      50.019
+     ],
+     "width": 4200,
+     "state": "engaged"
+    },
+    "a-4s": {
+     "at": [
+      2.848239,
+      50.016583
+     ],
+     "state": "engaged"
+    },
+    "a-16": {
+     "at": [
+      2.8205,
+      50.0235
+     ],
+     "facing": 60,
+     "width": 700,
+     "depth": 300,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "g-fr": {
+     "at": [
+      2.895,
+      49.99
+     ]
+    },
+    "a-fr": {
+     "at": [
+      2.884704,
+      49.986177
+     ],
+     "state": "ready"
+    },
+    "g-wood": {
+     "state": "hidden"
+    },
+    "a-sa": {
+     "state": "hidden"
+    },
+    "a-aus": {
+     "state": "hidden"
+    },
+    "g-poz": {
+     "state": "hidden"
+    },
+    "a-gough": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-s",
+     "type": "advance",
+     "path": [
+      [
+       2.783,
+       50.032
+      ],
+      [
+       2.852,
+       50.019
+      ]
+     ]
+    },
+    {
+     "unit": "a-4s",
+     "type": "attack",
+     "path": [
+      [
+       2.779238,
+       50.029583
+      ],
+      [
+       2.848239,
+       50.016583
+      ]
+     ]
+    },
+    {
+     "unit": "g-fr",
+     "type": "retreat",
+     "path": [
+      [
+       2.838,
+       49.985
+      ],
+      [
+       2.895,
+       49.99
+      ]
+     ]
+    },
+    {
+     "unit": "a-fr",
+     "type": "advance",
+     "path": [
+      [
+       2.827705,
+       49.981177
+      ],
+      [
+       2.884704,
+       49.986177
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.8255,
+      50.01478
+     ],
+     "text": "Guillemont taken 3 September",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      2.83179,
+      50.02376
+     ],
+     "text": "Ginchy captured 9 September",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      2.8649,
+      50.00989
+     ],
+     "text": "Combles still German",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 9,
+    "day": 3,
+    "end": {
+     "year": 1916,
+     "month": 9,
+     "day": 9
+    }
+   }
+  },
+  {
+   "id": "flers-courcelette",
+   "title": "15 September: tanks and the third position",
+   "time": "15-22 September 1916",
+   "narrative": "The third and last general British offensive aims to break through the German third position at Flers and Courcelette, while the French encircle Combles. Tanks of the Heavy Branch go into action for the first time anywhere, and the Canadian Corps and the New Zealand Division make their Somme debut. The front moves forward by 2,300 to 3,200 metres and many Germans are killed, but the breakthrough does not come.",
+   "positions": {
+    "g-3": {
+     "at": [
+      2.79,
+      50.06
+     ],
+     "facing": 200,
+     "width": 6000,
+     "depth": 400,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "a-can": {
+     "at": [
+      2.817133,
+      50.050019
+     ],
+     "facing": 20,
+     "width": 1300,
+     "depth": 300,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "a-nz": {
+     "at": [
+      2.763167,
+      50.06263
+     ],
+     "facing": 20,
+     "width": 1300,
+     "depth": 300,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "a-tank": {
+     "at": [
+      2.795,
+      50.055
+     ],
+     "facing": 15,
+     "width": 800,
+     "depth": 100,
+     "conjectural": true,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-can",
+     "type": "attack",
+     "path": [
+      [
+       2.744,
+       50.04
+      ],
+      [
+       2.817133,
+       50.050019
+      ]
+     ]
+    },
+    {
+     "unit": "a-nz",
+     "type": "attack",
+     "path": [
+      [
+       2.8205,
+       50.0345
+      ],
+      [
+       2.763167,
+       50.06263
+      ]
+     ]
+    },
+    {
+     "unit": "a-tank",
+     "type": "advance",
+     "path": [
+      [
+       2.775,
+       50.04
+      ],
+      [
+       2.795,
+       50.055
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.74766,
+      50.05873
+     ],
+     "text": "Courcelette: Canadians",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      2.82257,
+      50.04926
+     ],
+     "text": "Flers: New Zealanders, tanks",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 9,
+    "day": 15,
+    "end": {
+     "year": 1916,
+     "month": 9,
+     "day": 22
+    }
+   }
+  },
+  {
+   "id": "morval-thiepval",
+   "title": "25-28 September: Morval, Combles and Thiepval Ridge",
+   "time": "25-28 September 1916",
+   "narrative": "The Fourth Army attacks Morval, Lesboeufs and Gueudecourt, held by the German 1st Army, together with a French attack on Combles. All four are taken and a few tanks join in late in the day. It is the army's deepest advance since 14 July. Next day Gough's Reserve Army opens its first big offensive, the Battle of Thiepval Ridge, against the well fortified ridge, where the Germans fight hard and the British infantry and artillery lose touch among the trenches and shell-holes. The last objectives are not reached for weeks.",
+   "positions": {
+    "g-1a": {
+     "at": [
+      2.885,
+      50.045
+     ],
+     "facing": 235,
+     "width": 4500,
+     "depth": 400,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "a-4s": {
+     "at": [
+      2.880641,
+      50.04304
+     ],
+     "facing": 55
+    },
+    "a-nz": {
+     "state": "ready"
+    },
+    "g-n": {
+     "at": [
+      2.686,
+      50.057
+     ],
+     "facing": 225,
+     "width": 2600,
+     "depth": 350,
+     "state": "engaged"
+    },
+    "a-res": {
+     "at": [
+      2.682484,
+      50.054742
+     ],
+     "width": 2200,
+     "state": "engaged"
+    },
+    "a-fr": {
+     "state": "engaged"
+    },
+    "g-3": {
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-4s",
+     "type": "attack",
+     "path": [
+      [
+       2.848239,
+       50.016583
+      ],
+      [
+       2.880641,
+       50.04304
+      ]
+     ]
+    },
+    {
+     "unit": "g-n",
+     "type": "retreat",
+     "path": [
+      [
+       2.675511,
+       50.061999
+      ],
+      [
+       2.686,
+       50.057
+      ]
+     ]
+    },
+    {
+     "unit": "a-res",
+     "type": "attack",
+     "path": [
+      [
+       2.694,
+       50.034
+      ],
+      [
+       2.682484,
+       50.054742
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.8649,
+      50.00989
+     ],
+     "text": "Combles falls",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      2.873,
+      50.03014
+     ],
+     "text": "Morval taken",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      2.68889,
+      50.05423
+     ],
+     "text": "Thiepval Ridge battle",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 9,
+    "day": 25,
+    "end": {
+     "year": 1916,
+     "month": 9,
+     "day": 28
+    }
+   }
+  },
+  {
+   "id": "le-transloy-ancre-heights",
+   "title": "October-November: mud and the Ancre Heights",
+   "time": "1 Oct - 11 Nov 1916",
+   "narrative": "The weather breaks and the offensive loses its edge. At Le Transloy Le Sars falls on 7 October, but rain halts the attacks on 8-11 October and again for a methodical bombardment on 13-18 October. By then the German defence has recovered, helped by fresh divisions and the Marine Brigade from Flanders. On 17 October Haig scales the plans back. In the north the Reserve Army grinds on towards Regina and Stuff Trenches, and the British objectives on the Ancre Heights are not secured until 11 November.",
+   "positions": {
+    "g-reinf": {
+     "at": [
+      2.915,
+      50.062
+     ],
+     "facing": 250,
+     "width": 3500,
+     "depth": 300,
+     "frame": false,
+     "conjectural": true
+    },
+    "g-1a": {
+     "at": [
+      2.9,
+      50.06
+     ],
+     "facing": 250
+    },
+    "a-4s": {
+     "at": [
+      2.894998,
+      50.058831
+     ],
+     "facing": 70
+    },
+    "g-n": {
+     "at": [
+      2.718,
+      50.074
+     ],
+     "width": 2800
+    },
+    "a-res": {
+     "at": [
+      2.714483,
+      50.071742
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-1a",
+     "type": "advance",
+     "path": [
+      [
+       2.885,
+       50.045
+      ],
+      [
+       2.9,
+       50.06
+      ]
+     ]
+    },
+    {
+     "unit": "a-4s",
+     "type": "attack",
+     "path": [
+      [
+       2.880641,
+       50.04304
+      ],
+      [
+       2.894998,
+       50.058831
+      ]
+     ]
+    },
+    {
+     "unit": "g-n",
+     "type": "retreat",
+     "path": [
+      [
+       2.686,
+       50.057
+      ],
+      [
+       2.718,
+       50.074
+      ]
+     ]
+    },
+    {
+     "unit": "a-res",
+     "type": "attack",
+     "path": [
+      [
+       2.682484,
+       50.054742
+      ],
+      [
+       2.714483,
+       50.071742
+      ]
+     ]
+    },
+    {
+     "unit": "g-reinf",
+     "type": "march",
+     "path": [
+      [
+       2.925,
+       50.062
+      ],
+      [
+       2.915,
+       50.062
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.88963,
+      50.05806
+     ],
+     "text": "Le Transloy: advance stalls",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      2.73,
+      50.07
+     ],
+     "text": "Regina Trench / Stuff Redoubt",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 10,
+    "day": 1,
+    "end": {
+     "year": 1916,
+     "month": 11,
+     "day": 11
+    }
+   }
+  },
+  {
+   "id": "ancre",
+   "title": "13-18 November: the Battle of the Ancre",
+   "time": "13-18 November 1916",
+   "narrative": "The last big British operation of the year is made by the Fifth Army, as the Reserve Army is now called, in the Ancre valley. A mine is fired under Hawthorn Ridge Redoubt, and Beaumont-Hamel and Beaucourt are captured. At Serre, the village the 31st Division failed to take on the first day, the attack fails again. South of the river the Canadian 4th Division takes Regina Trench and then Desire Support Trench. The Allies are 10 km forward at most places but have not reached Peronne or Bapaume. Winter closes in.",
+   "positions": {
+    "g-anc": {
+     "at": [
+      2.683,
+      50.09
+     ],
+     "facing": 270,
+     "width": 3200,
+     "depth": 350,
+     "conjectural": true,
+     "state": "wavering"
+    },
+    "g-n": {
+     "state": "engaged"
+    },
+    "a-res": {
+     "at": [
+      2.678024,
+      50.09
+     ],
+     "facing": 90,
+     "width": 2800
+    },
+    "a-can": {
+     "at": [
+      2.738,
+      50.066
+     ],
+     "width": 1200
+    },
+    "a-4n": {
+     "at": [
+      2.658,
+      50.1
+     ],
+     "width": 1800,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-res",
+     "type": "attack",
+     "path": [
+      [
+       2.714483,
+       50.071742
+      ],
+      [
+       2.678024,
+       50.09
+      ]
+     ]
+    },
+    {
+     "unit": "a-can",
+     "type": "attack",
+     "path": [
+      [
+       2.817133,
+       50.050019
+      ],
+      [
+       2.738,
+       50.066
+      ]
+     ]
+    },
+    {
+     "unit": "a-4n",
+     "type": "advance",
+     "path": [
+      [
+       2.670188,
+       50.061999
+      ],
+      [
+       2.658,
+       50.1
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.65674,
+      50.08393
+     ],
+     "text": "Beaumont-Hamel captured",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      2.69945,
+      50.08071
+     ],
+     "text": "Beaucourt captured",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      2.67085,
+      50.10467
+     ],
+     "text": "Serre: attack fails again",
+     "kind": "death"
+    },
+    {
+     "at": [
+      2.84937,
+      50.1036
+     ],
+     "text": "Bapaume never reached",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 11,
+    "day": 13,
+    "end": {
+     "year": 1916,
+     "month": 11,
+     "day": 18
+    }
+   }
+  }
+ ]
+}

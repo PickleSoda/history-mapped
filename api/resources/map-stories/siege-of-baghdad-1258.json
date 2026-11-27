@@ -1,0 +1,1469 @@
+{
+ "schema": 3,
+ "slug": "siege-of-baghdad-1258",
+ "kind": "siege",
+ "entity": {
+  "name": "Siege of Baghdad (1258)",
+  "wikidata": "Q369560"
+ },
+ "title": "Siege of Baghdad (1258)",
+ "date_label": "29 January - 10 February 1258",
+ "year": 1258,
+ "intro": "In the winter of 1257-58 Hulegu, grandson of Genghis Khan, led a Mongol army, swelled by Georgian, Armenian and other vassals, against Baghdad,\n        the seat of the Abbasid caliph al-Musta'sim. Having broken the Assassins in 1256, he demanded submission from a caliph who answered with\n        scorn. Three columns closed on the city, a sortie was drowned by a broken canal dyke, and the capital was walled in with a palisade,\n        moat and pontoon bridges. Siege engines breached the weakened walls within days, the east wall fell on 4 February and the caliph\n        surrendered on 10 February. A week of sack followed. The fall ended the Abbasid caliphate in Iraq.",
+ "outcome": "Mongol victory: the city fell on 10 February, was sacked from 13 February, and the caliph was executed.",
+ "uncertainty": "The sources give no coordinates for camps, walls or units, so all positions, the palisade ring and the canal courses are\n        conjectural reconstructions around the known directions of attack (Hulegu east, Baiju north-west, Kitbuqa south). The Dujayl flood\n        happened far from the city and is shown nearer. Start of the assault is given as 29 or 30 January. Strengths are disputed (138,000 or\n        more Mongols and allies; at most 50,000 defenders before the sortie, c. 30,000 after) and casualty claims of 200,000 to 2,000,000 are\n        unreliable.",
+ "sources": [
+  {
+   "title": "Siege of Baghdad - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "m",
+   "name": "Mongol Ilkhanate and allies",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ilkhanate",
+    "wikidata": "Q178084"
+   },
+   "commanders": [
+    {
+     "name": "Hulegu Khan",
+     "wikidata": "Q177320",
+     "role": "supreme commander"
+    },
+    {
+     "name": "Baiju",
+     "wikidata": "Q561440",
+     "role": "northern army"
+    },
+    {
+     "name": "Kitbuqa",
+     "wikidata": "Q602993",
+     "role": "southern army"
+    }
+   ],
+   "strength": "138,000-300,000 incl. auxiliaries",
+   "losses": "not recorded"
+  },
+  {
+   "id": "a",
+   "name": "Abbasid Caliphate",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Abbasid Caliphate",
+    "wikidata": "Q12536"
+   },
+   "commanders": [
+    {
+     "name": "Al-Musta'sim",
+     "wikidata": "Q293454",
+     "role": "caliph"
+    }
+   ],
+   "strength": "c. 30,000-50,000",
+   "losses": "200,000 to 2,000,000 killed (disputed)"
+  }
+ ],
+ "units": [
+  {
+   "id": "hulegu-main",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Hulegu's main army",
+   "strength": "c. 100,000+"
+  },
+  {
+   "id": "hulegu-aux",
+   "side": "m",
+   "kind": "infantry",
+   "label": "Georgian, Armenian, Chinese "
+  },
+  {
+   "id": "engines",
+   "side": "m",
+   "kind": "siege_engine",
+   "label": "Mangonels and ballistae"
+  },
+  {
+   "id": "baiju",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Baiju's army (north-west)"
+  },
+  {
+   "id": "kitbuqa",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Kitbuqa (south)"
+  },
+  {
+   "id": "hulegu",
+   "side": "m",
+   "kind": "commander",
+   "label": "Hulegu"
+  },
+  {
+   "id": "garrison-e",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Garrison, east wall"
+  },
+  {
+   "id": "garrison-w",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Garrison, west bank"
+  },
+  {
+   "id": "dawatdar",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Dawatdar's field army",
+   "strength": "c. 20,000"
+  },
+  {
+   "id": "ships",
+   "side": "a",
+   "kind": "ship",
+   "label": "Dawatdar's ships"
+  },
+  {
+   "id": "caliph",
+   "side": "a",
+   "kind": "commander",
+   "label": "Al-Musta'sim"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "walls",
+   "kind": "fortification",
+   "label": "Baghdad's walls",
+   "area": [
+    [
+     44.397985,
+     33.33
+    ],
+    [
+     44.397448,
+     33.335614
+    ],
+    [
+     44.395855,
+     33.341013
+    ],
+    [
+     44.393269,
+     33.345988
+    ],
+    [
+     44.389789,
+     33.350349
+    ],
+    [
+     44.385548,
+     33.353928
+    ],
+    [
+     44.38071,
+     33.356588
+    ],
+    [
+     44.37546,
+     33.358225
+    ],
+    [
+     44.37,
+     33.358778
+    ],
+    [
+     44.36454,
+     33.358225
+    ],
+    [
+     44.35929,
+     33.356588
+    ],
+    [
+     44.354452,
+     33.353928
+    ],
+    [
+     44.350211,
+     33.350349
+    ],
+    [
+     44.346731,
+     33.345988
+    ],
+    [
+     44.344145,
+     33.341013
+    ],
+    [
+     44.342552,
+     33.335614
+    ],
+    [
+     44.342015,
+     33.33
+    ],
+    [
+     44.342552,
+     33.324386
+    ],
+    [
+     44.344145,
+     33.318987
+    ],
+    [
+     44.346731,
+     33.314012
+    ],
+    [
+     44.350211,
+     33.309651
+    ],
+    [
+     44.354452,
+     33.306072
+    ],
+    [
+     44.35929,
+     33.303412
+    ],
+    [
+     44.36454,
+     33.301775
+    ],
+    [
+     44.37,
+     33.301222
+    ],
+    [
+     44.37546,
+     33.301775
+    ],
+    [
+     44.38071,
+     33.303412
+    ],
+    [
+     44.385548,
+     33.306072
+    ],
+    [
+     44.389789,
+     33.309651
+    ],
+    [
+     44.393269,
+     33.314012
+    ],
+    [
+     44.395855,
+     33.318987
+    ],
+    [
+     44.397448,
+     33.324386
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "palisade",
+   "kind": "wall",
+   "label": "Mongol palisade and moat",
+   "line": [
+    [
+     44.404444,
+     33.33
+    ],
+    [
+     44.40392,
+     33.33609
+    ],
+    [
+     44.402366,
+     33.341996
+    ],
+    [
+     44.399829,
+     33.347537
+    ],
+    [
+     44.396385,
+     33.352545
+    ],
+    [
+     44.39214,
+     33.356868
+    ],
+    [
+     44.387222,
+     33.360375
+    ],
+    [
+     44.38178,
+     33.362958
+    ],
+    [
+     44.375981,
+     33.364541
+    ],
+    [
+     44.37,
+     33.365073
+    ],
+    [
+     44.364019,
+     33.364541
+    ],
+    [
+     44.35822,
+     33.362958
+    ],
+    [
+     44.352778,
+     33.360375
+    ],
+    [
+     44.34786,
+     33.356868
+    ],
+    [
+     44.343615,
+     33.352545
+    ],
+    [
+     44.340171,
+     33.347537
+    ],
+    [
+     44.337634,
+     33.341996
+    ],
+    [
+     44.33608,
+     33.33609
+    ],
+    [
+     44.335556,
+     33.33
+    ],
+    [
+     44.33608,
+     33.32391
+    ],
+    [
+     44.337634,
+     33.318004
+    ],
+    [
+     44.340171,
+     33.312463
+    ],
+    [
+     44.343615,
+     33.307455
+    ],
+    [
+     44.34786,
+     33.303132
+    ],
+    [
+     44.352778,
+     33.299625
+    ],
+    [
+     44.35822,
+     33.297042
+    ],
+    [
+     44.364019,
+     33.295459
+    ],
+    [
+     44.37,
+     33.294927
+    ],
+    [
+     44.375981,
+     33.295459
+    ],
+    [
+     44.38178,
+     33.297042
+    ],
+    [
+     44.387222,
+     33.299625
+    ],
+    [
+     44.39214,
+     33.303132
+    ],
+    [
+     44.396385,
+     33.307455
+    ],
+    [
+     44.399829,
+     33.312463
+    ],
+    [
+     44.402366,
+     33.318004
+    ],
+    [
+     44.40392,
+     33.32391
+    ],
+    [
+     44.404444,
+     33.33
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "nahr-isa",
+   "kind": "stream",
+   "label": "Nahr Isa canal",
+   "line": [
+    [
+     44.262364,
+     33.34349
+    ],
+    [
+     44.305418,
+     33.338094
+    ],
+    [
+     44.342015,
+     33.331799
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "dujayl",
+   "kind": "stream",
+   "label": "Dujayl canal",
+   "line": [
+    [
+     44.294655,
+     33.404644
+    ],
+    [
+     44.300037,
+     33.392053
+    ],
+    [
+     44.305418,
+     33.377664
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "pontoon-n",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Pontoon bridge (north)",
+   "line": [
+    [
+     44.364618,
+     33.362376
+    ],
+    [
+     44.375382,
+     33.363275
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "pontoon-s",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Pontoon bridge (south)",
+   "line": [
+    [
+     44.364618,
+     33.296725
+    ],
+    [
+     44.375382,
+     33.297624
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "camp",
+   "kind": "camp",
+   "label": "Hulegu's camp",
+   "area": [
+    [
+     44.418436,
+     33.321007
+    ],
+    [
+     44.418301,
+     33.321807
+    ],
+    [
+     44.417903,
+     33.322568
+    ],
+    [
+     44.417262,
+     33.32325
+    ],
+    [
+     44.41641,
+     33.323819
+    ],
+    [
+     44.415389,
+     33.324248
+    ],
+    [
+     44.414252,
+     33.324514
+    ],
+    [
+     44.413054,
+     33.324604
+    ],
+    [
+     44.411857,
+     33.324514
+    ],
+    [
+     44.410719,
+     33.324248
+    ],
+    [
+     44.409699,
+     33.323819
+    ],
+    [
+     44.408847,
+     33.32325
+    ],
+    [
+     44.408206,
+     33.322568
+    ],
+    [
+     44.407808,
+     33.321807
+    ],
+    [
+     44.407673,
+     33.321007
+    ],
+    [
+     44.407808,
+     33.320206
+    ],
+    [
+     44.408206,
+     33.319446
+    ],
+    [
+     44.408847,
+     33.318764
+    ],
+    [
+     44.409699,
+     33.318194
+    ],
+    [
+     44.410719,
+     33.317766
+    ],
+    [
+     44.411857,
+     33.3175
+    ],
+    [
+     44.413054,
+     33.31741
+    ],
+    [
+     44.414252,
+     33.3175
+    ],
+    [
+     44.415389,
+     33.317766
+    ],
+    [
+     44.41641,
+     33.318194
+    ],
+    [
+     44.417262,
+     33.318764
+    ],
+    [
+     44.417903,
+     33.319446
+    ],
+    [
+     44.418301,
+     33.320206
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "karkh",
+   "kind": "town",
+   "label": "Karkh",
+   "at": [
+    44.36589,
+    33.31638
+   ]
+  },
+  {
+   "id": "adhamiyah",
+   "kind": "town",
+   "label": "Adhamiyah",
+   "at": [
+    44.3652,
+    33.37
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "approach",
+   "title": "Three columns converge on the capital",
+   "time": "Dec 1257 - mid Jan 1258",
+   "narrative": "After the council of war in mid-December 1257 Hulegu's commanders split up. Hulegu led the main army down from Kermanshah, Kitbuqa came up on the left through Khuzistan, and Baiju, reinforced by Georgian and Armenian vassals, crossed the Tigris at Mosul with the help of its emir and marched south. The three columns closed on Baghdad from different sides, so that the caliph could neither gather allies nor escape. Positions on the map are schematic: only the directions of approach are recorded.",
+   "positions": {
+    "hulegu-main": {
+     "at": [
+      44.450727,
+      33.35698
+     ],
+     "facing": 250,
+     "width": 1200,
+     "depth": 70,
+     "state": "ready"
+    },
+    "hulegu-aux": {
+     "at": [
+      44.453956,
+      33.373167
+     ],
+     "facing": 250,
+     "width": 800,
+     "depth": 60,
+     "state": "ready"
+    },
+    "baiju": {
+     "at": [
+      44.300037,
+      33.398348
+     ],
+     "facing": 150,
+     "width": 1000,
+     "depth": 60,
+     "state": "ready"
+    },
+    "kitbuqa": {
+     "at": [
+      44.3108,
+      33.262551
+     ],
+     "facing": 30,
+     "width": 900,
+     "depth": 60,
+     "state": "ready"
+    },
+    "garrison-e": {
+     "at": [
+      44.390451,
+      33.33
+     ],
+     "facing": 90,
+     "width": 2600,
+     "depth": 40,
+     "state": "ready"
+    },
+    "garrison-w": {
+     "at": [
+      44.349549,
+      33.33
+     ],
+     "facing": 270,
+     "width": 2600,
+     "depth": 40,
+     "state": "ready"
+    },
+    "dawatdar": {
+     "at": [
+      44.353855,
+      33.333597
+     ],
+     "facing": 300,
+     "width": 500,
+     "depth": 40,
+     "state": "ready"
+    },
+    "caliph": {
+     "at": [
+      44.372153,
+      33.332698
+     ],
+     "facing": 90,
+     "state": "ready"
+    },
+    "hulegu": {
+     "with": "hulegu-main"
+    }
+   }
+  },
+  {
+   "id": "flood",
+   "title": "The Dujayl dykes are broken",
+   "time": "16-17 Jan 1258",
+   "narrative": "On 16 January the caliph's dawatdar sallied out with some 20,000 foot and drove back Sughunchaq, Baiju's deputy, whose advance party stood about 40 km from the city. The Abbasid army pursued and camped, celebrating. That night Baiju's men broke the dykes of the Dujayl canal and the water poured into the camp. Many drowned, and in the morning the Mongols fell on the survivors. Only a few, among them the dawatdar, got back inside Baghdad. The exact site of the flood is not known, so it is shown here conjecturally nearer the city.",
+   "positions": {
+    "baiju": {
+     "at": [
+      44.305418,
+      33.385758
+     ],
+     "state": "engaged",
+     "conjectural": true
+    },
+    "dawatdar": {
+     "at": [
+      44.311877,
+      33.374966
+     ],
+     "facing": 320,
+     "state": "wavering",
+     "width": 900,
+     "depth": 60,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "baiju",
+     "type": "advance",
+     "path": [
+      [
+       44.300037,
+       33.398348
+      ],
+      [
+       44.305418,
+       33.385758
+      ]
+     ]
+    },
+    {
+     "unit": "dawatdar",
+     "type": "attack",
+     "path": [
+      [
+       44.353855,
+       33.333597
+      ],
+      [
+       44.311877,
+       33.374966
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.302189,
+      33.380362
+     ],
+     "text": "Dykes broken, camp flooded",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "investment",
+   "title": "The city is walled in",
+   "time": "22-28 Jan 1258",
+   "narrative": "Kitbuqa crossed to the south and neared the Karkh suburbs, while Hulegu reached the eastern suburbs on 22 January and was welcomed by local Shi'ites. The Mongols then raised a palisade around the whole city and dug a moat inside it, finishing the work in about a day. Pontoon bridges were thrown across the Tigris above and below the town to stop any escape by water. Mounds were built for the stone throwers, and ammunition was hauled in, first from the ruined suburbs and later from the Jebel Hamrin, three days away.",
+   "positions": {
+    "hulegu-main": {
+     "at": [
+      44.408749,
+      33.324604
+     ],
+     "facing": 270,
+     "width": 1500,
+     "depth": 80
+    },
+    "hulegu-aux": {
+     "at": [
+      44.408749,
+      33.346188
+     ],
+     "facing": 270,
+     "width": 1100
+    },
+    "baiju": {
+     "at": [
+      44.332327,
+      33.346188
+     ],
+     "facing": 90,
+     "state": "ready",
+     "width": 1500,
+     "depth": 80
+    },
+    "kitbuqa": {
+     "at": [
+      44.357084,
+      33.295826
+     ],
+     "facing": 0,
+     "width": 1400,
+     "depth": 70
+    },
+    "dawatdar": {
+     "at": [
+      44.359236,
+      33.335396
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 40,
+     "state": "ready"
+    },
+    "engines": {
+     "at": [
+      44.402291,
+      33.321007
+     ],
+     "facing": 270,
+     "width": 800,
+     "depth": 60,
+     "state": "ready",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "hulegu-main",
+     "type": "advance",
+     "path": [
+      [
+       44.450727,
+       33.35698
+      ],
+      [
+       44.408749,
+       33.324604
+      ]
+     ]
+    },
+    {
+     "unit": "hulegu-aux",
+     "type": "advance",
+     "path": [
+      [
+       44.453956,
+       33.373167
+      ],
+      [
+       44.408749,
+       33.346188
+      ]
+     ]
+    },
+    {
+     "unit": "baiju",
+     "type": "advance",
+     "path": [
+      [
+       44.305418,
+       33.385758
+      ],
+      [
+       44.332327,
+       33.346188
+      ]
+     ]
+    },
+    {
+     "unit": "kitbuqa",
+     "type": "advance",
+     "path": [
+      [
+       44.3108,
+       33.262551
+      ],
+      [
+       44.357084,
+       33.295826
+      ]
+     ]
+    },
+    {
+     "unit": "dawatdar",
+     "type": "retreat",
+     "path": [
+      [
+       44.311877,
+       33.374966
+      ],
+      [
+       44.359236,
+       33.335396
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.411978,
+      33.314712
+     ],
+     "text": "Hulegu's camp",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "assault",
+   "title": "Bombardment begins",
+   "time": "29-30 Jan 1258",
+   "narrative": "The assault on the walls opened on 29 or 30 January, the sources differ. Mangonels and ballistae on their brick mounds, helped by naphtha, hammered the flood-weakened walls, which had never been properly repaired, while arrows carried promises of safety to Christians, learned men and anyone who did not fight. The defenders, partly untrained, could not answer the siege machines in kind and the east wall began to crumble.",
+   "positions": {
+    "engines": {
+     "at": [
+      44.400138,
+      33.321007
+     ],
+     "state": "engaged"
+    },
+    "garrison-e": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "engines",
+     "type": "fire",
+     "path": [
+      [
+       44.400138,
+       33.321007
+      ],
+      [
+       44.394756,
+       33.321007
+      ]
+     ],
+     "label": "Mangonels and ballistae"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.39368,
+      33.312913
+     ],
+     "text": "Ajami tower",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "breach",
+   "title": "First breach at the Ajami tower",
+   "time": "1-3 Feb 1258",
+   "narrative": "On 1 February the Mongols broke a gap in the south-eastern Ajami tower, near Hulegu's own camp. The defenders threw them back that day, but further breaches opened in the next two days and the attackers got a footing on the walls. The Abbasid garrison was stretched round a long circuit, and each reverse made the next harder to bear.",
+   "positions": {
+    "hulegu-main": {
+     "at": [
+      44.396909,
+      33.321007
+     ],
+     "state": "engaged"
+    },
+    "garrison-e": {
+     "at": [
+      44.391527,
+      33.321906
+     ],
+     "width": 1200,
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "hulegu-main",
+     "type": "attack",
+     "path": [
+      [
+       44.408749,
+       33.324604
+      ],
+      [
+       44.396909,
+       33.321007
+      ]
+     ]
+    },
+    {
+     "unit": "garrison-e",
+     "type": "retreat",
+     "path": [
+      [
+       44.390451,
+       33.33
+      ],
+      [
+       44.391527,
+       33.321906
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.394756,
+      33.318758
+     ],
+     "text": "Breach repulsed, then renewed",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "east-wall",
+   "title": "The eastern wall falls",
+   "time": "4 Feb 1258",
+   "narrative": "By 4 February the Mongols held the east battlements. Sensing defeat, the dawatdar tried to slip away down the Tigris with a few ships, but the pontoon barrier and the Mongol detachments forced him back, and three of his vessels were lost. The eastern half was now cut off from the rest of the city and the fight was in effect over.",
+   "positions": {
+    "hulegu-main": {
+     "at": [
+      44.390451,
+      33.326403
+     ]
+    },
+    "hulegu-aux": {
+     "at": [
+      44.390451,
+      33.34349
+     ],
+     "state": "engaged"
+    },
+    "garrison-e": {
+     "at": [
+      44.383993,
+      33.325503
+     ],
+     "width": 2000,
+     "state": "routed"
+    },
+    "ships": {
+     "at": [
+      44.367847,
+      33.309316
+     ],
+     "facing": 180,
+     "width": 300,
+     "depth": 60,
+     "state": "sunk",
+     "conjectural": true
+    },
+    "dawatdar": {
+     "at": [
+      44.366771,
+      33.321906
+     ],
+     "facing": 180,
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "hulegu-main",
+     "type": "attack",
+     "path": [
+      [
+       44.396909,
+       33.321007
+      ],
+      [
+       44.390451,
+       33.326403
+      ]
+     ]
+    },
+    {
+     "unit": "hulegu-aux",
+     "type": "attack",
+     "path": [
+      [
+       44.408749,
+       33.346188
+      ],
+      [
+       44.390451,
+       33.34349
+      ]
+     ]
+    },
+    {
+     "unit": "garrison-e",
+     "type": "rout",
+     "path": [
+      [
+       44.391527,
+       33.321906
+      ],
+      [
+       44.383993,
+       33.325503
+      ]
+     ]
+    },
+    {
+     "unit": "ships",
+     "type": "sail",
+     "path": [
+      [
+       44.37,
+       33.31741
+      ],
+      [
+       44.367847,
+       33.309316
+      ]
+     ]
+    },
+    {
+     "unit": "dawatdar",
+     "type": "retreat",
+     "path": [
+      [
+       44.359236,
+       33.335396
+      ],
+      [
+       44.366771,
+       33.321906
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.366771,
+      33.308416
+     ],
+     "text": "Dawatdar's three ships lost",
+     "kind": "death",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "parley",
+   "title": "Envoys and massacre",
+   "time": "5-9 Feb 1258",
+   "narrative": "The caliph sent out a stream of envoys, including the vizier al-Alqami and the Nestorian patriarch Makkikha II, but Hulegu would take nothing short of unconditional surrender, the more so after an arrow wounded one of his commanders during a parley. The dawatdar and the garrison commander were handed over and put to death. On 7 February a crowd of unarmed soldiers and townspeople came out hoping to be allowed to settle in Syria. They were split into groups and killed.",
+   "positions": {
+    "caliph": {
+     "at": [
+      44.366771,
+      33.332698
+     ]
+    },
+    "hulegu-main": {
+     "at": [
+      44.379687,
+      33.327302
+     ],
+     "state": "ready"
+    },
+    "garrison-w": {
+     "at": [
+      44.357084,
+      33.33
+     ],
+     "state": "wavering",
+     "width": 2000
+    }
+   },
+   "moves": [
+    {
+     "unit": "caliph",
+     "type": "march",
+     "path": [
+      [
+       44.372153,
+       33.332698
+      ],
+      [
+       44.366771,
+       33.332698
+      ]
+     ]
+    },
+    {
+     "unit": "hulegu-main",
+     "type": "advance",
+     "path": [
+      [
+       44.390451,
+       33.326403
+      ],
+      [
+       44.379687,
+       33.327302
+      ]
+     ]
+    },
+    {
+     "unit": "garrison-w",
+     "type": "retreat",
+     "path": [
+      [
+       44.349549,
+       33.33
+      ],
+      [
+       44.357084,
+       33.33
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.375382,
+      33.330899
+     ],
+     "text": "Unarmed crowd killed, 7 Feb",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "surrender",
+   "title": "The caliph gives himself up",
+   "time": "10 Feb 1258",
+   "narrative": "After his son Ahmed had won guarantees of safety for the family, al-Musta'sim came out on 10 February with his kin and about 3,000 dignitaries. Hulegu told him to order the people to lay down their arms and leave the city, and those who obeyed were slaughtered. The caliph and his family were lodged in Kitbuqa's camp near the southern gate.",
+   "positions": {
+    "caliph": {
+     "at": [
+      44.362465,
+      33.30392
+     ],
+     "facing": 180,
+     "state": "captured",
+     "by": "m"
+    },
+    "kitbuqa": {
+     "at": [
+      44.359236,
+      33.302121
+     ]
+    },
+    "garrison-w": {
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "caliph",
+     "type": "march",
+     "path": [
+      [
+       44.366771,
+       33.332698
+      ],
+      [
+       44.362465,
+       33.30392
+      ]
+     ]
+    },
+    {
+     "unit": "kitbuqa",
+     "type": "advance",
+     "path": [
+      [
+       44.357084,
+       33.295826
+      ],
+      [
+       44.359236,
+       33.302121
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.362465,
+      33.306618
+     ],
+     "text": "Caliph held near southern gate",
+     "kind": "capture"
+    }
+   ]
+  },
+  {
+   "id": "sack",
+   "title": "A week of looting",
+   "time": "13-20 Feb 1258",
+   "narrative": "The sack began on 13 February and went on for a week. It was a deliberate show of what defiance cost, not mindless ruin. Sayyids, scholars, merchants who dealt with the Mongols and the Christians for whom Hulegu's wife Doquz Khatun had interceded were told to mark their doors and were spared. The rest of the city was plundered and its people killed. Hulegu's own claim of two million dead is thought to be inflated, and Muslim writers gave 800,000 or more; the true toll is unknown.",
+   "positions": {
+    "hulegu-main": {
+     "at": [
+      44.367847,
+      33.335396
+     ],
+     "state": "engaged"
+    },
+    "hulegu-aux": {
+     "at": [
+      44.379687,
+      33.339893
+     ]
+    },
+    "baiju": {
+     "at": [
+      44.350626,
+      33.338993
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "hulegu-main",
+     "type": "advance",
+     "path": [
+      [
+       44.379687,
+       33.327302
+      ],
+      [
+       44.367847,
+       33.335396
+      ]
+     ]
+    },
+    {
+     "unit": "hulegu-aux",
+     "type": "advance",
+     "path": [
+      [
+       44.390451,
+       33.34349
+      ],
+      [
+       44.379687,
+       33.339893
+      ]
+     ]
+    },
+    {
+     "unit": "baiju",
+     "type": "advance",
+     "path": [
+      [
+       44.332327,
+       33.346188
+      ],
+      [
+       44.350626,
+       33.338993
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.37,
+      33.344389
+     ],
+     "text": "Sack, 13-20 Feb",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "fate",
+   "title": "The treasure and the caliph's death",
+   "time": "15-20 Feb 1258",
+   "narrative": "On 15 February Hulegu entered the caliphal palace and made al-Musta'sim reveal his treasures. Part was shared among commanders such as Guo Kan, but most went by wagon to Karakorum or to Shahi Island in Azerbaijan. The palace was given to Makkikha to become a church. After an amnesty ended the looting on 20 February, the caliph was put to death. The story of him starving among his gold is later legend. Baghdad survived under the Ilkhanate, though Tabriz outshone it.",
+   "positions": {
+    "caliph": {
+     "state": "killed"
+    },
+    "hulegu": {
+     "at": [
+      44.373229,
+      33.334497
+     ],
+     "facing": 0
+    }
+   },
+   "moves": [
+    {
+     "unit": "hulegu",
+     "type": "march",
+     "path": [
+      [
+       44.367847,
+       33.335396
+      ],
+      [
+       44.373229,
+       33.334497
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.373229,
+      33.338094
+     ],
+     "text": "Palace plundered, 15 Feb",
+     "kind": "event"
+    }
+   ]
+  }
+ ]
+}

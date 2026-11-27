@@ -1,0 +1,2299 @@
+{
+ "schema": 3,
+ "slug": "battle-of-plataea",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Plataea",
+  "wikidata": "Q204636"
+ },
+ "title": "Battle of Plataea",
+ "date_label": "27 or 28 August 479 BC",
+ "year": -479,
+ "intro": "The last land battle of the Persian invasion of Greece was fought in Boeotia in late summer\n        479 BC. A Greek allied army under the Spartan regent Pausanias, with Athenians under Aristides,\n        faced the Persian army of Mardonius on the plain south of the Asopos river, near the city of\n        Plataea. For almost two weeks the armies watched each other across the river while Persian cavalry\n        harassed the Greeks, lost their cavalry commander Masistius in a skirmish, and cut off\n        their water and supplies. A night retreat by the Greeks fell into confusion, and Mardonius,\n        believing they were fleeing, ordered a general pursuit. The Spartans and Tegeans held against the\n        Persian infantry, broke their shield wall, and killed Mardonius; the Persian army collapsed and\n        its camp was stormed.",
+ "outcome": "Decisive Greek victory: Mardonius killed, the Persian camp stormed, and the Persians lose Attica and Boeotia and leave Greece.",
+ "uncertainty": "The sources do not fix where the Greek lines stood. The second Greek position, the\n        island, the Gargaphian spring, the temples of Hera and Demeter and the final lines are\n        reconstructions from Herodotus' account as read by Burn, Konecny and others, and are marked\n        conjectural. Army sizes are disputed: Herodotus gives huge totals, modern estimates for the Greeks\n        run c. 75,000-85,000 including light troops and for the Persians 70,000-120,000. Block widths\n        follow the modern frontage estimates (11,500 Lacedaemonians and Tegeans on 1.3-1.45 km), but the\n        positions of the Persian contingents other than the Persians themselves, the Boeotians and the\n        cavalry are schematic. The date is 27 or 28 August.",
+ "sources": [
+  {
+   "title": "Battle of Plataea - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Plataea",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "g",
+   "name": "Greek allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Hellenic League under Sparta",
+    "wikidata": "Q5690"
+   },
+   "commanders": [
+    {
+     "name": "Pausanias",
+     "wikidata": "Q314518",
+     "role": "Spartan regent, supreme commander"
+    },
+    {
+     "name": "Aristides",
+     "wikidata": "Q294942",
+     "role": "Athenian general"
+    }
+   ],
+   "strength": "c. 75,000-85,000 (modern consensus)",
+   "losses": "159 (Herodotus), 1,360 (Plutarch)"
+  },
+  {
+   "id": "p",
+   "name": "Persian army",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Achaemenid Empire",
+    "wikidata": "Q389688"
+   },
+   "commanders": [
+    {
+     "name": "Mardonius",
+     "wikidata": "Q155063",
+     "role": "commander, killed"
+    },
+    {
+     "name": "Masistius",
+     "wikidata": "Q6783302",
+     "role": "cavalry commander, killed earlier"
+    },
+    {
+     "name": "Artabazos",
+     "wikidata": "Q347628",
+     "role": "commander of 40,000 who withdrew"
+    }
+   ],
+   "strength": "c. 70,000-120,000 (modern consensus)",
+   "losses": "50,000-90,000 (modern consensus)"
+  }
+ ],
+ "units": [
+  {
+   "id": "g-spartans",
+   "side": "g",
+   "kind": "heavy_infantry",
+   "label": "Spartans and perioeci",
+   "strength": "with Tegeans c. 11,500",
+   "strength_n": 8500
+  },
+  {
+   "id": "g-tegeans",
+   "side": "g",
+   "kind": "heavy_infantry",
+   "label": "Tegeans",
+   "strength": "with Spartans c. 11,500",
+   "strength_n": 3000
+  },
+  {
+   "id": "g-amompharetus",
+   "side": "g",
+   "kind": "heavy_infantry",
+   "label": "Amompharetus' lochos"
+  },
+  {
+   "id": "g-centre",
+   "side": "g",
+   "kind": "heavy_infantry",
+   "label": "Corinth, Sicyon and others",
+   "strength": "c. 3,500-4,000 in the centre"
+  },
+  {
+   "id": "g-megara",
+   "side": "g",
+   "kind": "heavy_infantry",
+   "label": "Megarians"
+  },
+  {
+   "id": "g-athens",
+   "side": "g",
+   "kind": "heavy_infantry",
+   "label": "Athenians and Plataeans",
+   "strength": "c. 11,600 with Megarians"
+  },
+  {
+   "id": "g-olympiodoros",
+   "side": "g",
+   "kind": "heavy_infantry",
+   "label": "300 Athenians and archers",
+   "strength": "300"
+  },
+  {
+   "id": "g-baggage",
+   "side": "g",
+   "kind": "baggage",
+   "label": "Supply convoy"
+  },
+  {
+   "id": "g-pausanias",
+   "side": "g",
+   "kind": "commander",
+   "label": "Pausanias"
+  },
+  {
+   "id": "p-persians",
+   "side": "p",
+   "kind": "infantry",
+   "label": "Persians, Mardonius' wing",
+   "strength": "c. 20,000-30,000"
+  },
+  {
+   "id": "p-medes",
+   "side": "p",
+   "kind": "infantry",
+   "label": "Medes",
+   "strength": "c. 12,000-18,000"
+  },
+  {
+   "id": "p-eastern",
+   "side": "p",
+   "kind": "infantry",
+   "label": "Bactrians, Indians, Sacae",
+   "strength": "c. 12,000-18,000"
+  },
+  {
+   "id": "p-boeotians",
+   "side": "p",
+   "kind": "heavy_infantry",
+   "label": "Thebans and Greek allies",
+   "strength": "c. 11,000-13,000"
+  },
+  {
+   "id": "p-cavalry",
+   "side": "p",
+   "kind": "cavalry",
+   "label": "Persian cavalry",
+   "strength": "c. 5,000-7,000"
+  },
+  {
+   "id": "p-theban-cav",
+   "side": "p",
+   "kind": "cavalry",
+   "label": "Theban cavalry",
+   "strength": "up to 1,000"
+  },
+  {
+   "id": "p-artabazos",
+   "side": "p",
+   "kind": "infantry",
+   "label": "Artabazos' 40,000",
+   "strength": "40,000"
+  },
+  {
+   "id": "p-camp",
+   "side": "p",
+   "kind": "camp",
+   "label": "Persian fortified camp"
+  },
+  {
+   "id": "p-mardonius",
+   "side": "p",
+   "kind": "commander",
+   "label": "Mardonius"
+  },
+  {
+   "id": "p-masistius",
+   "side": "p",
+   "kind": "commander",
+   "label": "Masistius"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "asopos",
+   "kind": "river",
+   "label": "Asopos",
+   "line": [
+    [
+     23.45078,
+     38.2644
+    ],
+    [
+     23.44697,
+     38.26627
+    ],
+    [
+     23.44157,
+     38.26482
+    ],
+    [
+     23.43353,
+     38.26891
+    ],
+    [
+     23.42702,
+     38.26809
+    ],
+    [
+     23.4252,
+     38.26564
+    ],
+    [
+     23.41915,
+     38.2683
+    ],
+    [
+     23.40222,
+     38.26507
+    ],
+    [
+     23.3834,
+     38.269
+    ],
+    [
+     23.37944,
+     38.26843
+    ],
+    [
+     23.37863,
+     38.26628
+    ],
+    [
+     23.36461,
+     38.26007
+    ],
+    [
+     23.36067,
+     38.25961
+    ],
+    [
+     23.35198,
+     38.26283
+    ],
+    [
+     23.34469,
+     38.26007
+    ],
+    [
+     23.33395,
+     38.26026
+    ],
+    [
+     23.33035,
+     38.26168
+    ],
+    [
+     23.32496,
+     38.26821
+    ],
+    [
+     23.31878,
+     38.27112
+    ],
+    [
+     23.30655,
+     38.26996
+    ],
+    [
+     23.27986,
+     38.25972
+    ],
+    [
+     23.25706,
+     38.25922
+    ],
+    [
+     23.24961,
+     38.25583
+    ],
+    [
+     23.2311,
+     38.25941
+    ],
+    [
+     23.22119,
+     38.25563
+    ],
+    [
+     23.20424,
+     38.26026
+    ],
+    [
+     23.1968,
+     38.25994
+    ],
+    [
+     23.18202,
+     38.26507
+    ],
+    [
+     23.17769,
+     38.26404
+    ],
+    [
+     23.16092,
+     38.2713
+    ],
+    [
+     23.15121,
+     38.27312
+    ],
+    [
+     23.14964,
+     38.27137
+    ],
+    [
+     23.1337,
+     38.28174
+    ]
+   ]
+  },
+  {
+   "id": "cithaeron",
+   "kind": "ridge",
+   "label": "Mount Cithaeron foothills",
+   "line": [
+    [
+     23.221224,
+     38.208524
+    ],
+    [
+     23.261299,
+     38.204927
+    ],
+    [
+     23.301375,
+     38.210322
+    ],
+    [
+     23.347175,
+     38.21302
+    ],
+    [
+     23.370075,
+     38.211222
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "plataea",
+   "kind": "town",
+   "label": "Plataea",
+   "at": [
+    23.27373,
+    38.22089
+   ]
+  },
+  {
+   "id": "erythrae",
+   "kind": "village",
+   "label": "Erythrae",
+   "at": [
+    23.32193,
+    38.21651
+   ]
+  },
+  {
+   "id": "hysiae",
+   "kind": "village",
+   "label": "Hysiae",
+   "at": [
+    23.34442,
+    38.21722
+   ]
+  },
+  {
+   "id": "camp",
+   "kind": "camp",
+   "label": "Persian camp",
+   "area": [
+    [
+     23.332301,
+     38.278671
+    ],
+    [
+     23.331637,
+     38.279509
+    ],
+    [
+     23.329691,
+     38.28029
+    ],
+    [
+     23.326596,
+     38.28096
+    ],
+    [
+     23.322563,
+     38.281475
+    ],
+    [
+     23.317866,
+     38.281798
+    ],
+    [
+     23.312825,
+     38.281909
+    ],
+    [
+     23.307784,
+     38.281798
+    ],
+    [
+     23.303087,
+     38.281475
+    ],
+    [
+     23.299054,
+     38.28096
+    ],
+    [
+     23.295959,
+     38.28029
+    ],
+    [
+     23.294013,
+     38.279509
+    ],
+    [
+     23.293349,
+     38.278671
+    ],
+    [
+     23.294013,
+     38.277833
+    ],
+    [
+     23.295959,
+     38.277052
+    ],
+    [
+     23.299054,
+     38.276382
+    ],
+    [
+     23.303087,
+     38.275867
+    ],
+    [
+     23.307784,
+     38.275544
+    ],
+    [
+     23.312825,
+     38.275433
+    ],
+    [
+     23.317866,
+     38.275544
+    ],
+    [
+     23.322563,
+     38.275867
+    ],
+    [
+     23.326596,
+     38.276382
+    ],
+    [
+     23.329691,
+     38.277052
+    ],
+    [
+     23.331637,
+     38.277833
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "island",
+   "kind": "field",
+   "label": "The 'island'",
+   "area": [
+    [
+     23.28878,
+     38.246295
+    ],
+    [
+     23.288429,
+     38.2469
+    ],
+    [
+     23.287399,
+     38.247464
+    ],
+    [
+     23.285761,
+     38.247948
+    ],
+    [
+     23.283627,
+     38.24832
+    ],
+    [
+     23.281141,
+     38.248554
+    ],
+    [
+     23.278474,
+     38.248633
+    ],
+    [
+     23.275807,
+     38.248554
+    ],
+    [
+     23.273321,
+     38.24832
+    ],
+    [
+     23.271187,
+     38.247948
+    ],
+    [
+     23.269549,
+     38.247464
+    ],
+    [
+     23.268519,
+     38.2469
+    ],
+    [
+     23.268168,
+     38.246295
+    ],
+    [
+     23.268519,
+     38.24569
+    ],
+    [
+     23.269549,
+     38.245126
+    ],
+    [
+     23.271187,
+     38.244642
+    ],
+    [
+     23.273321,
+     38.24427
+    ],
+    [
+     23.275807,
+     38.244036
+    ],
+    [
+     23.278474,
+     38.243957
+    ],
+    [
+     23.281141,
+     38.244036
+    ],
+    [
+     23.283627,
+     38.24427
+    ],
+    [
+     23.285761,
+     38.244642
+    ],
+    [
+     23.287399,
+     38.245126
+    ],
+    [
+     23.288429,
+     38.24569
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "spring",
+   "kind": "site",
+   "label": "Gargaphian spring",
+   "at": [
+    23.264734,
+    38.231906
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "hera",
+   "kind": "site",
+   "label": "Temple of Hera",
+   "at": [
+    23.263589,
+    38.222913
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "demeter",
+   "kind": "site",
+   "label": "Temple of Demeter",
+   "at": [
+    23.30939,
+    38.233705
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "arrival",
+   "title": "Two armies face the Asopos",
+   "time": "Mid-August 479 BC (approx.)",
+   "narrative": "Mardonius pulled out of ravaged Attica and fortified a camp on the north bank of the Asopos in Boeotia, on ground that suited his horsemen. The allied Greeks crossed Cithaeron by the passes and took up a line on the high foothills from Erythrae toward Hysiae, camped in the order in which they would stand in the phalanx: Athenians on the left, Spartans and Tegeans on the right. Four kilometres of plain and the river lay between them, and the Greeks refused to come down.",
+   "positions": {
+    "g-athens": {
+     "at": [
+      23.309582,
+      38.219181
+     ],
+     "facing": 0,
+     "width": 1034,
+     "depth": 30
+    },
+    "g-megara": {
+     "at": [
+      23.31688,
+      38.219181
+     ],
+     "facing": 0,
+     "width": 241,
+     "depth": 30
+    },
+    "g-centre": {
+     "at": [
+      23.326151,
+      38.219181
+     ],
+     "facing": 0,
+     "width": 1379,
+     "depth": 30
+    },
+    "g-tegeans": {
+     "at": [
+      23.336408,
+      38.219181
+     ],
+     "facing": 0,
+     "width": 414,
+     "depth": 30
+    },
+    "g-spartans": {
+     "at": [
+      23.344693,
+      38.219181
+     ],
+     "facing": 0,
+     "width": 1034,
+     "depth": 30
+    },
+    "g-pausanias": {
+     "with": "g-spartans"
+    },
+    "g-baggage": {
+     "at": [
+      23.32084,
+      38.206725
+     ],
+     "width": 500,
+     "depth": 60,
+     "facing": 0
+    },
+    "p-persians": {
+     "at": [
+      23.347609,
+      38.268059
+     ],
+     "facing": 180,
+     "width": 1723,
+     "depth": 40
+    },
+    "p-medes": {
+     "at": [
+      23.331159,
+      38.268059
+     ],
+     "facing": 180,
+     "width": 1149,
+     "depth": 40
+    },
+    "p-eastern": {
+     "at": [
+      23.317997,
+      38.268059
+     ],
+     "facing": 180,
+     "width": 1149,
+     "depth": 40
+    },
+    "p-boeotians": {
+     "at": [
+      23.305823,
+      38.268059
+     ],
+     "facing": 180,
+     "width": 977,
+     "depth": 40
+    },
+    "p-cavalry": {
+     "at": [
+      23.36206,
+      38.259785
+     ],
+     "facing": 180,
+     "width": 900,
+     "depth": 60
+    },
+    "p-theban-cav": {
+     "at": [
+      23.28649,
+      38.260684
+     ],
+     "facing": 180,
+     "width": 500,
+     "depth": 40
+    },
+    "p-artabazos": {
+     "at": [
+      23.32771,
+      38.275073
+     ],
+     "facing": 180,
+     "width": 900,
+     "depth": 70
+    },
+    "p-camp": {
+     "at": [
+      23.312825,
+      38.278671
+     ],
+     "facing": 180,
+     "width": 1000,
+     "depth": 200
+    },
+    "p-mardonius": {
+     "with": "p-persians"
+    },
+    "p-masistius": {
+     "with": "p-cavalry"
+    }
+   }
+  },
+  {
+   "id": "harassment",
+   "title": "Cavalry probe the Greek line",
+   "time": "Early in the stand-off",
+   "narrative": "Mardonius sent his cavalry across the river in hit-and-run waves. The Greeks held their high ground and stayed in formation, but a scouting party had found the weak spot: the Megarians, posted on open ground at the foot of a rise about a kilometre inside the western end, with only some 250 metres of their 400-metre front exposed. Masistius led horsemen in continuous waves against them, and the Megarians sent word that they would give way unless relieved.",
+   "positions": {
+    "p-cavalry": {
+     "at": [
+      23.317405,
+      38.22651
+     ],
+     "facing": 0,
+     "width": 700,
+     "state": "engaged"
+    },
+    "g-megara": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-cavalry",
+     "type": "attack",
+     "path": [
+      [
+       23.36206,
+       38.259785
+      ],
+      [
+       23.317405,
+       38.22651
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      23.31855,
+      38.223812
+     ],
+     "text": "Cavalry waves on the Megarians",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "masistius",
+   "title": "Masistius falls",
+   "time": "Early in the stand-off",
+   "narrative": "Three hundred Athenian hoplites under Olympiodoros, with archers behind them, took the Megarians' place. An arrow struck Masistius' horse and threw him among the Athenians. His scale armour shrugged off the first blows, until a spear went through his eye. The Persians tried to carry the body away and were beaten off as more Greek infantry came up, and the horsemen withdrew in mourning. The corpse was driven past the Greek lines on a cart, and the heartened army moved westward to better-watered ground nearer the river.",
+   "positions": {
+    "g-olympiodoros": {
+     "at": [
+      23.31855,
+      38.221564
+     ],
+     "facing": 0,
+     "width": 120,
+     "depth": 30,
+     "state": "engaged"
+    },
+    "p-cavalry": {
+     "at": [
+      23.31855,
+      38.22696
+     ],
+     "state": "wavering"
+    },
+    "g-megara": {
+     "at": [
+      23.315687,
+      38.216168
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-cavalry",
+     "type": "retreat",
+     "path": [
+      [
+       23.317405,
+       38.22651
+      ],
+      [
+       23.31855,
+       38.22696
+      ]
+     ]
+    },
+    {
+     "unit": "g-megara",
+     "type": "retreat",
+     "path": [
+      [
+       23.31688,
+       38.219181
+      ],
+      [
+       23.315687,
+       38.216168
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      23.31855,
+      38.225161
+     ],
+     "text": "Masistius killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "second-position",
+   "title": "The Greeks shift west; eight days of waiting",
+   "time": "After the skirmish, before day 9",
+   "narrative": "The Greeks marched about five kilometres west and set up on a firmer rise nearer the Asopos and the Gargaphian spring. Mardonius answered by drawing his army up along the north bank in a line some five kilometres long, Persians on his left against the Spartans and Tegeans, Boeotians and other Greek allies on the right. Both sides' seers promised victory only to whoever stayed on his own side of the river, so for eight days neither army crossed.",
+   "positions": {
+    "g-olympiodoros": {
+     "state": "hidden"
+    },
+    "g-athens": {
+     "at": [
+      23.24484,
+      38.239865
+     ],
+     "width": 1125,
+     "state": "ready"
+    },
+    "g-megara": {
+     "at": [
+      23.252569,
+      38.239865
+     ],
+     "width": 225
+    },
+    "g-centre": {
+     "at": [
+      23.261156,
+      38.239865
+     ],
+     "width": 1275,
+     "state": "ready"
+    },
+    "g-tegeans": {
+     "at": [
+      23.271032,
+      38.239865
+     ],
+     "width": 450,
+     "state": "ready"
+    },
+    "g-spartans": {
+     "at": [
+      23.280049,
+      38.239865
+     ],
+     "width": 1125,
+     "state": "ready"
+    },
+    "g-amompharetus": {
+     "at": [
+      23.28649,
+      38.241079
+     ],
+     "facing": 0,
+     "width": 100,
+     "depth": 30
+    },
+    "g-baggage": {
+     "at": [
+      23.278474,
+      38.206725
+     ]
+    },
+    "p-persians": {
+     "at": [
+      23.288069,
+      38.26626
+     ],
+     "width": 1724
+    },
+    "p-medes": {
+     "at": [
+      23.271617,
+      38.26626
+     ]
+    },
+    "p-eastern": {
+     "at": [
+      23.258457,
+      38.26626
+     ]
+    },
+    "p-boeotians": {
+     "at": [
+      23.246282,
+      38.26626
+     ]
+    },
+    "p-cavalry": {
+     "at": [
+      23.303665,
+      38.261584
+     ],
+     "facing": 180,
+     "width": 900,
+     "state": "ready"
+    },
+    "p-theban-cav": {
+     "at": [
+      23.234964,
+      38.264282
+     ],
+     "state": "ready"
+    },
+    "p-artabazos": {
+     "at": [
+      23.2842,
+      38.274174
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-athens",
+     "type": "march",
+     "path": [
+      [
+       23.309582,
+       38.219181
+      ],
+      [
+       23.24484,
+       38.239865
+      ]
+     ]
+    },
+    {
+     "unit": "g-megara",
+     "type": "march",
+     "path": [
+      [
+       23.315687,
+       38.216168
+      ],
+      [
+       23.252569,
+       38.239865
+      ]
+     ]
+    },
+    {
+     "unit": "g-centre",
+     "type": "march",
+     "path": [
+      [
+       23.326151,
+       38.219181
+      ],
+      [
+       23.261156,
+       38.239865
+      ]
+     ]
+    },
+    {
+     "unit": "g-tegeans",
+     "type": "march",
+     "path": [
+      [
+       23.336408,
+       38.219181
+      ],
+      [
+       23.271032,
+       38.239865
+      ]
+     ]
+    },
+    {
+     "unit": "g-spartans",
+     "type": "march",
+     "path": [
+      [
+       23.344693,
+       38.219181
+      ],
+      [
+       23.280049,
+       38.239865
+      ]
+     ]
+    },
+    {
+     "unit": "g-baggage",
+     "type": "march",
+     "path": [
+      [
+       23.32084,
+       38.206725
+      ],
+      [
+       23.278474,
+       38.206725
+      ]
+     ]
+    },
+    {
+     "unit": "p-persians",
+     "type": "march",
+     "path": [
+      [
+       23.347609,
+       38.268059
+      ],
+      [
+       23.288069,
+       38.26626
+      ]
+     ]
+    },
+    {
+     "unit": "p-medes",
+     "type": "march",
+     "path": [
+      [
+       23.331159,
+       38.268059
+      ],
+      [
+       23.271617,
+       38.26626
+      ]
+     ]
+    },
+    {
+     "unit": "p-eastern",
+     "type": "march",
+     "path": [
+      [
+       23.317997,
+       38.268059
+      ],
+      [
+       23.258457,
+       38.26626
+      ]
+     ]
+    },
+    {
+     "unit": "p-boeotians",
+     "type": "march",
+     "path": [
+      [
+       23.305823,
+       38.268059
+      ],
+      [
+       23.246282,
+       38.26626
+      ]
+     ]
+    },
+    {
+     "unit": "p-cavalry",
+     "type": "march",
+     "path": [
+      [
+       23.31855,
+       38.22696
+      ],
+      [
+       23.303665,
+       38.261584
+      ]
+     ]
+    },
+    {
+     "unit": "p-theban-cav",
+     "type": "march",
+     "path": [
+      [
+       23.28649,
+       38.260684
+      ],
+      [
+       23.234964,
+       38.264282
+      ]
+     ]
+    },
+    {
+     "unit": "p-artabazos",
+     "type": "march",
+     "path": [
+      [
+       23.32771,
+       38.275073
+      ],
+      [
+       23.2842,
+       38.274174
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raids",
+   "title": "The cavalry cut supplies and water",
+   "time": "Days 9-12",
+   "narrative": "Mardonius posted watchers on the Cithaeron passes and sent his horse out at night. They fell on a Greek supply convoy and shut the passes, and for two days they harried the army from the flanks. Then a larger raid swung round behind the Greek line and fouled the Gargaphian spring, the one source of water the army could use, since the river was within reach of Persian arrows. By the twelfth day the Greeks had little food and no clean water, and decided to pull back by night to a stretch of ground called the island.",
+   "positions": {
+    "p-cavalry": {
+     "at": [
+      23.264734,
+      38.231906
+     ],
+     "facing": 270,
+     "width": 700,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "g-baggage": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-cavalry",
+     "type": "flank",
+     "path": [
+      [
+       23.303665,
+       38.261584
+      ],
+      [
+       23.224659,
+       38.251691
+      ],
+      [
+       23.229239,
+       38.231906
+      ],
+      [
+       23.264734,
+       38.231906
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      23.264734,
+      38.231906
+     ],
+     "text": "Gargaphian spring fouled",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "night-retreat",
+   "title": "The night retreat goes wrong",
+   "time": "Night, day 13",
+   "narrative": "The plan was for the centre to shift to the island and for the Spartans, Tegeans and Athenians to come back toward the passes to meet the stranded convoys. The centre contingents moved off late and, not knowing the ground, overshot the island by nearly two kilometres and halted near the temple of Hera. Amompharetus, a Spartan commander, refused to leave his post, calling the order shameful, and the Spartan right stayed put. The Athenians were blocked behind the scattered centre and waited for fresh word from Pausanias.",
+   "positions": {
+    "g-centre": {
+     "at": [
+      23.263589,
+      38.222913
+     ],
+     "width": 1500,
+     "depth": 40,
+     "state": "wavering",
+     "conjectural": true
+    },
+    "g-megara": {
+     "at": [
+      23.253284,
+      38.222014
+     ],
+     "state": "wavering",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-centre",
+     "type": "retreat",
+     "path": [
+      [
+       23.261156,
+       38.239865
+      ],
+      [
+       23.263589,
+       38.222913
+      ]
+     ]
+    },
+    {
+     "unit": "g-megara",
+     "type": "retreat",
+     "path": [
+      [
+       23.252569,
+       38.239865
+      ],
+      [
+       23.253284,
+       38.222014
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      23.263589,
+      38.222913
+     ],
+     "text": "Centre overshoots to Hera temple",
+     "kind": "event",
+     "conjectural": true
+    },
+    {
+     "at": [
+      23.28649,
+      38.243597
+     ],
+     "text": "Amompharetus will not go",
+     "kind": "event"
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "dawn",
+   "title": "Dawn: Pausanias marches",
+   "time": "Dawn, day 14 (27/28 August)",
+   "narrative": "At first light the Persian horse found the Greek camp half empty, but with Amompharetus' men still on the ridge they did not charge at once. Pausanias finally marched the Spartans and Tegeans east toward the Demeter temple, Amompharetus' lochos following, and halted about three kilometres north of Erythrae. The Athenians, ordered to the passes, began moving only after sunrise. Mardonius hurried the Persians south from the river, and the scattered centre started to converge.",
+   "positions": {
+    "g-tegeans": {
+     "at": [
+      23.303665,
+      38.238201
+     ],
+     "width": 330,
+     "conjectural": true
+    },
+    "g-spartans": {
+     "at": [
+      23.311107,
+      38.238201
+     ],
+     "width": 980,
+     "conjectural": true
+    },
+    "g-amompharetus": {
+     "at": [
+      23.31855,
+      38.238651
+     ],
+     "conjectural": true
+    },
+    "g-athens": {
+     "at": [
+      23.277329,
+      38.233705
+     ],
+     "width": 1300,
+     "conjectural": true
+    },
+    "g-centre": {
+     "at": [
+      23.261299,
+      38.230107
+     ]
+    },
+    "g-megara": {
+     "at": [
+      23.250994,
+      38.229208
+     ]
+    },
+    "p-persians": {
+     "at": [
+      23.310535,
+      38.25349
+     ],
+     "width": 1500,
+     "depth": 60,
+     "conjectural": true
+    },
+    "p-cavalry": {
+     "at": [
+      23.29565,
+      38.243597
+     ],
+     "facing": 180,
+     "width": 1400
+    },
+    "p-medes": {
+     "at": [
+      23.289925,
+      38.261584
+     ]
+    },
+    "p-eastern": {
+     "at": [
+      23.269314,
+      38.261584
+     ]
+    },
+    "p-boeotians": {
+     "at": [
+      23.278474,
+      38.25259
+     ],
+     "width": 1700,
+     "depth": 50,
+     "conjectural": true
+    },
+    "p-theban-cav": {
+     "at": [
+      23.263589,
+      38.245396
+     ],
+     "width": 600,
+     "conjectural": true
+    },
+    "p-artabazos": {
+     "state": "hidden",
+     "at": [
+      23.2842,
+      38.272376
+     ],
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-tegeans",
+     "type": "march",
+     "path": [
+      [
+       23.271032,
+       38.239865
+      ],
+      [
+       23.303665,
+       38.238201
+      ]
+     ]
+    },
+    {
+     "unit": "g-spartans",
+     "type": "march",
+     "path": [
+      [
+       23.280049,
+       38.239865
+      ],
+      [
+       23.311107,
+       38.238201
+      ]
+     ]
+    },
+    {
+     "unit": "g-amompharetus",
+     "type": "march",
+     "path": [
+      [
+       23.28649,
+       38.241079
+      ],
+      [
+       23.31855,
+       38.238651
+      ]
+     ]
+    },
+    {
+     "unit": "g-athens",
+     "type": "march",
+     "path": [
+      [
+       23.24484,
+       38.239865
+      ],
+      [
+       23.277329,
+       38.233705
+      ]
+     ]
+    },
+    {
+     "unit": "g-centre",
+     "type": "march",
+     "path": [
+      [
+       23.263589,
+       38.222913
+      ],
+      [
+       23.261299,
+       38.230107
+      ]
+     ]
+    },
+    {
+     "unit": "g-megara",
+     "type": "march",
+     "path": [
+      [
+       23.253284,
+       38.222014
+      ],
+      [
+       23.250994,
+       38.229208
+      ]
+     ]
+    },
+    {
+     "unit": "p-persians",
+     "type": "march",
+     "path": [
+      [
+       23.288069,
+       38.26626
+      ],
+      [
+       23.310535,
+       38.25349
+      ]
+     ]
+    },
+    {
+     "unit": "p-cavalry",
+     "type": "attack",
+     "path": [
+      [
+       23.264734,
+       38.231906
+      ],
+      [
+       23.29565,
+       38.243597
+      ]
+     ]
+    },
+    {
+     "unit": "p-medes",
+     "type": "march",
+     "path": [
+      [
+       23.271617,
+       38.26626
+      ],
+      [
+       23.289925,
+       38.261584
+      ]
+     ]
+    },
+    {
+     "unit": "p-eastern",
+     "type": "march",
+     "path": [
+      [
+       23.258457,
+       38.26626
+      ],
+      [
+       23.269314,
+       38.261584
+      ]
+     ]
+    },
+    {
+     "unit": "p-boeotians",
+     "type": "march",
+     "path": [
+      [
+       23.246282,
+       38.26626
+      ],
+      [
+       23.278474,
+       38.25259
+      ]
+     ]
+    },
+    {
+     "unit": "p-theban-cav",
+     "type": "march",
+     "path": [
+      [
+       23.234964,
+       38.264282
+      ],
+      [
+       23.263589,
+       38.245396
+      ]
+     ]
+    },
+    {
+     "unit": "p-artabazos",
+     "type": "march",
+     "path": [
+      [
+       23.2842,
+       38.274174
+      ],
+      [
+       23.2842,
+       38.272376
+      ]
+     ]
+    }
+   ],
+   "light": "dawn"
+  },
+  {
+   "id": "shield-wall",
+   "title": "Arrows against the Spartan line",
+   "time": "Morning, day 14",
+   "narrative": "The Greeks planted their shields and took the cavalry attacks on them. When the Persian foot came up, the horsemen drew off to rest their mounts and refill their quivers. Persian shield-bearers set a wall of wicker and hide a hundred metres or so from the Greeks and shot over it, the men behind them ten files deep. Pausanias would not advance without good sacrifices, and arrows fell into the Spartan ranks until the Tegeans, unable to endure it, ran at the wall on their own.",
+   "positions": {
+    "p-persians": {
+     "at": [
+      23.307672,
+      38.240899
+     ],
+     "state": "ready"
+    },
+    "p-cavalry": {
+     "at": [
+      23.326565,
+      38.246295
+     ],
+     "width": 1000,
+     "state": "ready"
+    },
+    "g-athens": {
+     "at": [
+      23.287062,
+      38.238201
+     ],
+     "state": "engaged"
+    },
+    "p-boeotians": {
+     "at": [
+      23.287635,
+      38.242248
+     ],
+     "state": "engaged"
+    },
+    "g-amompharetus": {
+     "at": [
+      23.31855,
+      38.238201
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-persians",
+     "type": "advance",
+     "path": [
+      [
+       23.310535,
+       38.25349
+      ],
+      [
+       23.307672,
+       38.240899
+      ]
+     ]
+    },
+    {
+     "unit": "p-cavalry",
+     "type": "retreat",
+     "path": [
+      [
+       23.29565,
+       38.243597
+      ],
+      [
+       23.326565,
+       38.246295
+      ]
+     ]
+    },
+    {
+     "unit": "g-athens",
+     "type": "march",
+     "path": [
+      [
+       23.277329,
+       38.233705
+      ],
+      [
+       23.287062,
+       38.238201
+      ]
+     ]
+    },
+    {
+     "unit": "p-boeotians",
+     "type": "advance",
+     "path": [
+      [
+       23.278474,
+       38.25259
+      ],
+      [
+       23.287635,
+       38.242248
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      23.3071,
+      38.241349
+     ],
+     "text": "Persian shield wall",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "charge",
+   "title": "Tegeans and Spartans charge",
+   "time": "Midday, day 14",
+   "narrative": "The omens turned favourable and Pausanias ordered the Spartans forward behind the Tegeans. The Greeks thrust at the wall, some seizing and breaking shields, while the Persians tried to snatch the spears away and fought hand to hand with axes and short blades they were not equipped for. Packed shield to shield, the hoplites shoved the Persians back. To the west the Athenians were pinned by the Thebans and Mardonius' Greek allies and could not help. Rushing Greek centre contingents were caught in the open by the Theban cavalry.",
+   "positions": {
+    "g-tegeans": {
+     "at": [
+      23.303665,
+      38.239281
+     ],
+     "state": "engaged"
+    },
+    "g-spartans": {
+     "at": [
+      23.311107,
+      38.239281
+     ],
+     "state": "engaged"
+    },
+    "p-persians": {
+     "at": [
+      23.307672,
+      38.240719
+     ],
+     "depth": 70,
+     "state": "engaged"
+    },
+    "g-centre": {
+     "at": [
+      23.268169,
+      38.235503
+     ],
+     "state": "engaged"
+    },
+    "p-theban-cav": {
+     "at": [
+      23.264734,
+      38.239101
+     ],
+     "facing": 200,
+     "state": "engaged"
+    },
+    "p-cavalry": {
+     "at": [
+      23.32313,
+      38.241799
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-tegeans",
+     "type": "charge",
+     "path": [
+      [
+       23.303665,
+       38.238201
+      ],
+      [
+       23.303665,
+       38.239281
+      ]
+     ]
+    },
+    {
+     "unit": "g-spartans",
+     "type": "charge",
+     "path": [
+      [
+       23.311107,
+       38.238201
+      ],
+      [
+       23.311107,
+       38.239281
+      ]
+     ]
+    },
+    {
+     "unit": "g-centre",
+     "type": "march",
+     "path": [
+      [
+       23.261299,
+       38.230107
+      ],
+      [
+       23.268169,
+       38.235503
+      ]
+     ]
+    },
+    {
+     "unit": "p-theban-cav",
+     "type": "attack",
+     "path": [
+      [
+       23.263589,
+       38.245396
+      ],
+      [
+       23.264734,
+       38.239101
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      23.267024,
+      38.237752
+     ],
+     "text": "Theban horse hit the centre",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "mardonius",
+   "title": "Mardonius is killed",
+   "time": "Afternoon, day 14",
+   "narrative": "Mardonius fought among his guard, but the Spartans outnumbered the men around him. A stone thrown by a Spartan named Arimnestos killed him, and the guard broke. The rest of the Persian line followed. Artabazos, who had disliked the plan to attack, led his 40,000 men away in good order toward Phocis and the Hellespont, without ever engaging. The Athenians were still fighting the Thebans, who finally gave way. The Boeotian cavalry covered the retreat and stopped the Greeks from outflanking the fugitives.",
+   "positions": {
+    "p-persians": {
+     "at": [
+      23.307672,
+      38.248094
+     ],
+     "state": "routed",
+     "width": 1400
+    },
+    "p-mardonius": {
+     "state": "killed"
+    },
+    "g-spartans": {
+     "at": [
+      23.309962,
+      38.242248
+     ]
+    },
+    "g-tegeans": {
+     "at": [
+      23.30252,
+      38.242248
+     ]
+    },
+    "p-boeotians": {
+     "at": [
+      23.287635,
+      38.248094
+     ],
+     "state": "routed"
+    },
+    "g-athens": {
+     "at": [
+      23.287062,
+      38.244047
+     ]
+    },
+    "p-artabazos": {
+     "at": [
+      23.255574,
+      38.293959
+     ],
+     "facing": 270,
+     "state": "ready",
+     "frame": false
+    },
+    "p-medes": {
+     "at": [
+      23.29565,
+      38.26608
+     ],
+     "state": "wavering"
+    },
+    "p-eastern": {
+     "at": [
+      23.275039,
+      38.26608
+     ],
+     "state": "wavering"
+    },
+    "p-cavalry": {
+     "at": [
+      23.31855,
+      38.25349
+     ]
+    },
+    "p-theban-cav": {
+     "at": [
+      23.275039,
+      38.25349
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-persians",
+     "type": "rout",
+     "path": [
+      [
+       23.307672,
+       38.240719
+      ],
+      [
+       23.307672,
+       38.248094
+      ]
+     ]
+    },
+    {
+     "unit": "g-spartans",
+     "type": "pursuit",
+     "path": [
+      [
+       23.311107,
+       38.239281
+      ],
+      [
+       23.309962,
+       38.242248
+      ]
+     ]
+    },
+    {
+     "unit": "g-tegeans",
+     "type": "pursuit",
+     "path": [
+      [
+       23.303665,
+       38.239281
+      ],
+      [
+       23.30252,
+       38.242248
+      ]
+     ]
+    },
+    {
+     "unit": "p-boeotians",
+     "type": "rout",
+     "path": [
+      [
+       23.287635,
+       38.242248
+      ],
+      [
+       23.287635,
+       38.248094
+      ]
+     ]
+    },
+    {
+     "unit": "g-athens",
+     "type": "pursuit",
+     "path": [
+      [
+       23.287062,
+       38.238201
+      ],
+      [
+       23.287062,
+       38.244047
+      ]
+     ]
+    },
+    {
+     "unit": "p-artabazos",
+     "type": "retreat",
+     "path": [
+      [
+       23.2842,
+       38.272376
+      ],
+      [
+       23.255574,
+       38.293959
+      ]
+     ]
+    },
+    {
+     "unit": "p-medes",
+     "type": "retreat",
+     "path": [
+      [
+       23.289925,
+       38.261584
+      ],
+      [
+       23.29565,
+       38.26608
+      ]
+     ]
+    },
+    {
+     "unit": "p-eastern",
+     "type": "retreat",
+     "path": [
+      [
+       23.269314,
+       38.261584
+      ],
+      [
+       23.275039,
+       38.26608
+      ]
+     ]
+    },
+    {
+     "unit": "p-cavalry",
+     "type": "flank",
+     "path": [
+      [
+       23.32313,
+       38.241799
+      ],
+      [
+       23.31855,
+       38.25349
+      ]
+     ]
+    },
+    {
+     "unit": "p-theban-cav",
+     "type": "retreat",
+     "path": [
+      [
+       23.264734,
+       38.239101
+      ],
+      [
+       23.275039,
+       38.25349
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      23.308245,
+      38.24054
+     ],
+     "text": "Mardonius killed",
+     "kind": "death"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "camp",
+   "title": "The Greeks storm the Persian camp",
+   "time": "Late afternoon, day 14",
+   "narrative": "The Greeks chased the fugitives back across the Asopos to the stockade. The Spartans arrived first and could not take the walls, so they waited for the Athenians, who knew how to assault fortified positions. The Tegeans were first over the wall, and the Persians, unable to form up inside the crowded camp, were cut down. Herodotus left only 3,000 of them alive; one modern view is that this was the number of prisoners, while many others escaped unseen. The invasion of Greece was over.",
+   "positions": {
+    "g-spartans": {
+     "at": [
+      23.31626,
+      38.269678
+     ],
+     "width": 900
+    },
+    "g-tegeans": {
+     "at": [
+      23.303665,
+      38.269678
+     ]
+    },
+    "g-athens": {
+     "at": [
+      23.28878,
+      38.269678
+     ],
+     "width": 1200
+    },
+    "p-camp": {
+     "state": "burning"
+    },
+    "p-persians": {
+     "at": [
+      23.308245,
+      38.275973
+     ],
+     "state": "destroyed",
+     "width": 1000
+    },
+    "p-boeotians": {
+     "at": [
+      23.289925,
+      38.275973
+     ],
+     "width": 1000
+    },
+    "p-medes": {
+     "at": [
+      23.29565,
+      38.277771
+     ],
+     "state": "routed",
+     "width": 800
+    },
+    "p-eastern": {
+     "at": [
+      23.277329,
+      38.277771
+     ],
+     "state": "routed",
+     "width": 800
+    },
+    "p-theban-cav": {
+     "at": [
+      23.289925,
+      38.293959
+     ],
+     "frame": false
+    },
+    "p-cavalry": {
+     "at": [
+      23.31855,
+      38.293959
+     ],
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-spartans",
+     "type": "pursuit",
+     "path": [
+      [
+       23.309962,
+       38.242248
+      ],
+      [
+       23.31626,
+       38.269678
+      ]
+     ]
+    },
+    {
+     "unit": "g-tegeans",
+     "type": "pursuit",
+     "path": [
+      [
+       23.30252,
+       38.242248
+      ],
+      [
+       23.303665,
+       38.269678
+      ]
+     ]
+    },
+    {
+     "unit": "g-athens",
+     "type": "pursuit",
+     "path": [
+      [
+       23.287062,
+       38.244047
+      ],
+      [
+       23.28878,
+       38.269678
+      ]
+     ]
+    },
+    {
+     "unit": "p-persians",
+     "type": "rout",
+     "path": [
+      [
+       23.307672,
+       38.248094
+      ],
+      [
+       23.308245,
+       38.275973
+      ]
+     ]
+    },
+    {
+     "unit": "p-boeotians",
+     "type": "rout",
+     "path": [
+      [
+       23.287635,
+       38.248094
+      ],
+      [
+       23.289925,
+       38.275973
+      ]
+     ]
+    },
+    {
+     "unit": "p-medes",
+     "type": "rout",
+     "path": [
+      [
+       23.29565,
+       38.26608
+      ],
+      [
+       23.29565,
+       38.277771
+      ]
+     ]
+    },
+    {
+     "unit": "p-eastern",
+     "type": "rout",
+     "path": [
+      [
+       23.275039,
+       38.26608
+      ],
+      [
+       23.277329,
+       38.277771
+      ]
+     ]
+    },
+    {
+     "unit": "p-theban-cav",
+     "type": "retreat",
+     "path": [
+      [
+       23.275039,
+       38.25349
+      ],
+      [
+       23.289925,
+       38.293959
+      ]
+     ]
+    },
+    {
+     "unit": "p-cavalry",
+     "type": "retreat",
+     "path": [
+      [
+       23.31855,
+       38.25349
+      ],
+      [
+       23.31855,
+       38.293959
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      23.312825,
+      38.275073
+     ],
+     "text": "Camp stormed, Tegeans first",
+     "kind": "capture"
+    }
+   ]
+  }
+ ]
+}

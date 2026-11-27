@@ -1,0 +1,1294 @@
+{
+ "schema": 3,
+ "slug": "battle-of-the-catalaunian-plains",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of the Catalaunian Plains",
+  "wikidata": "Q139808"
+ },
+ "title": "Battle of the Catalaunian Plains",
+ "date_label": "20 June 451",
+ "year": 451,
+ "intro": "In June 451 a coalition of Romans and Germanic federates under the general Flavius Aetius, with the\n            Visigothic king Theodoric I, met Attila's Huns and their subject peoples in northern Gaul. The place is\n            called the Catalaunian Plains, perhaps near Troyes, and is disputed. The battle began late in the\n            afternoon over a ridge and went on into the night. Theodoric died, Attila retreated to a camp of wagons,\n            and both sides spent the night in confusion. The next day the Huns did not come out, and then they went\n            home. It is remembered as the high-water mark of Attila's western campaign.",
+ "outcome": "Indecisive but strategically favourable to Rome: Theodoric was killed and Attila left Gaul.",
+ "uncertainty": "The site is unknown; this map follows the Montgueux proposal near Troyes, with other suggestions\n            near Chalons and Mery-sur-Seine. Every formation position, the ridge outline, the timing of phases after\n            the ninth hour, the contact on the Roman wing, and the location of the camps (Attila's wagon camp is drawn nearer than Saint-Lye from step 8) are reconstructions from\n            Jordanes's brief account as summarised by modern authors. Army sizes are not given as numbers because\n            modern estimates differ widely.",
+ "sources": [
+  {
+   "title": "Battle of the Catalaunian Plains - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Catalaunian_Plains",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "rome",
+   "name": "Roman-Visigothic coalition",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Western Roman Empire",
+    "wikidata": "Q42834"
+   },
+   "commanders": [
+    {
+     "name": "Flavius Aetius",
+     "wikidata": "Q185476",
+     "role": "Roman commander"
+    },
+    {
+     "name": "Theodoric I",
+     "wikidata": "Q110892",
+     "role": "Visigothic king, killed"
+    },
+    {
+     "name": "Thorismund",
+     "wikidata": "Q313079",
+     "role": "Theodoric's son"
+    },
+    {
+     "name": "Sangiban",
+     "wikidata": "Q2855269",
+     "role": "king of the Alans"
+    }
+   ],
+   "strength": "uncertain; modern estimates vary",
+   "losses": "Theodoric killed; heavy"
+  },
+  {
+   "id": "huns",
+   "name": "Huns and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Hunnic Empire",
+    "wikidata": "Q10295972"
+   },
+   "commanders": [
+    {
+     "name": "Attila",
+     "wikidata": "Q36724",
+     "role": "king of the Huns"
+    },
+    {
+     "name": "Valamir",
+     "wikidata": "Q558533",
+     "role": "Amali Goth leader"
+    },
+    {
+     "name": "Ardaric",
+     "wikidata": "Q377507",
+     "role": "king of the Gepids"
+    }
+   ],
+   "strength": "uncertain; modern estimates vary",
+   "losses": "heavy"
+  }
+ ],
+ "units": [
+  {
+   "id": "rom-army",
+   "side": "rome",
+   "kind": "heavy_infantry",
+   "label": "Roman field army"
+  },
+  {
+   "id": "rom-aux",
+   "side": "rome",
+   "kind": "infantry",
+   "label": "Franks, Burgundians, auxiliaries"
+  },
+  {
+   "id": "alans",
+   "side": "rome",
+   "kind": "light_cavalry",
+   "label": "Alans of Sangiban"
+  },
+  {
+   "id": "vis-main",
+   "side": "rome",
+   "kind": "cavalry",
+   "label": "Visigoths of Theodoric"
+  },
+  {
+   "id": "vis-thor",
+   "side": "rome",
+   "kind": "cavalry",
+   "label": "Thorismund's Visigoths"
+  },
+  {
+   "id": "aetius",
+   "side": "rome",
+   "kind": "commander",
+   "label": "Aetius"
+  },
+  {
+   "id": "theodoric",
+   "side": "rome",
+   "kind": "commander",
+   "label": "Theodoric I"
+  },
+  {
+   "id": "rom-host",
+   "side": "rome",
+   "kind": "army",
+   "label": "Coalition army"
+  },
+  {
+   "id": "franks-skirm",
+   "side": "rome",
+   "kind": "infantry",
+   "label": "Allied Franks"
+  },
+  {
+   "id": "amali",
+   "side": "huns",
+   "kind": "cavalry",
+   "label": "Amali Goths"
+  },
+  {
+   "id": "hun-allies",
+   "side": "huns",
+   "kind": "infantry",
+   "label": "Rugii, Sciri, Thuringi"
+  },
+  {
+   "id": "hun-centre",
+   "side": "huns",
+   "kind": "horse_archers",
+   "label": "Attila's Huns"
+  },
+  {
+   "id": "gepids",
+   "side": "huns",
+   "kind": "infantry",
+   "label": "Gepids of Ardaric"
+  },
+  {
+   "id": "attila",
+   "side": "huns",
+   "kind": "commander",
+   "label": "Attila"
+  },
+  {
+   "id": "hun-camp",
+   "side": "huns",
+   "kind": "camp",
+   "label": "Wagon camp"
+  },
+  {
+   "id": "hun-host",
+   "side": "huns",
+   "kind": "army",
+   "label": "Hunnic host"
+  },
+  {
+   "id": "gepid-skirm",
+   "side": "huns",
+   "kind": "infantry",
+   "label": "Loyal Gepids"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "montgueux",
+   "kind": "hill",
+   "label": "Montgueux ridge",
+   "area": [
+    [
+     3.974729,
+     48.293884
+    ],
+    [
+     3.975379,
+     48.295096
+    ],
+    [
+     3.974813,
+     48.297007
+    ],
+    [
+     3.973068,
+     48.299484
+    ],
+    [
+     3.970264,
+     48.30236
+    ],
+    [
+     3.966591,
+     48.305439
+    ],
+    [
+     3.9623,
+     48.30851
+    ],
+    [
+     3.957683,
+     48.311364
+    ],
+    [
+     3.953055,
+     48.313807
+    ],
+    [
+     3.948732,
+     48.315672
+    ],
+    [
+     3.945007,
+     48.316833
+    ],
+    [
+     3.942135,
+     48.317209
+    ],
+    [
+     3.940311,
+     48.316776
+    ],
+    [
+     3.939661,
+     48.315564
+    ],
+    [
+     3.940227,
+     48.313653
+    ],
+    [
+     3.941972,
+     48.311176
+    ],
+    [
+     3.944776,
+     48.3083
+    ],
+    [
+     3.948449,
+     48.305221
+    ],
+    [
+     3.95274,
+     48.30215
+    ],
+    [
+     3.957357,
+     48.299296
+    ],
+    [
+     3.961985,
+     48.296853
+    ],
+    [
+     3.966308,
+     48.294988
+    ],
+    [
+     3.970033,
+     48.293827
+    ],
+    [
+     3.972905,
+     48.293451
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "crest",
+   "kind": "ridge",
+   "label": "Crest",
+   "line": [
+    [
+     3.941264,
+     48.316139
+    ],
+    [
+     3.95752,
+     48.30533
+    ],
+    [
+     3.973769,
+     48.294518
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "montgueux-v",
+   "kind": "village",
+   "label": "Montgueux",
+   "at": [
+    3.95752,
+    48.30533
+   ]
+  },
+  {
+   "id": "fontvannes",
+   "kind": "village",
+   "label": "Fontvannes (Roman camp)",
+   "at": [
+    3.87242,
+    48.27845
+   ]
+  },
+  {
+   "id": "saint-lye",
+   "kind": "village",
+   "label": "Saint-Lye (Hun camp)",
+   "at": [
+    4.00206,
+    48.36134
+   ]
+  },
+  {
+   "id": "troyes",
+   "kind": "town",
+   "label": "Troyes",
+   "at": [
+    4.07463,
+    48.29716
+   ]
+  },
+  {
+   "id": "mery",
+   "kind": "village",
+   "label": "Mery-sur-Seine",
+   "at": [
+    4.02969,
+    48.33926
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "pursuit",
+   "title": "Attila falls back, Aetius follows",
+   "time": "Mid-June 451",
+   "narrative": "Attila had reached Orleans before June, but the coalition Aetius and the Visigothic king Theodoric gathered came up to that city on 14 June, and the Hunnic king turned away to the north-east. Aetius followed, while Attila set up delaying actions on his route to keep the pursuer from catching him before he reached ground he liked. The two hosts finally met near Troyes on about 20 June. The ground here follows MacDowall's proposal, a ridge at Montgueux, with the Roman camp at Fontvannes and Attila's camp at Saint-Lye. The site is not certain.",
+   "positions": {
+    "rom-host": {
+     "at": [
+      3.87242,
+      48.27845
+     ],
+     "facing": 70,
+     "conjectural": true
+    },
+    "hun-host": {
+     "at": [
+      4.00206,
+      48.36134
+     ],
+     "facing": 235,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "skirmish",
+   "title": "The night skirmish",
+   "time": "Night before the battle",
+   "narrative": "According to Jordanes, the night before the main fight some Franks serving with the Romans ran into a band of Gepids loyal to Attila, and the two sides fought a hard small battle in the dark. Jordanes gives 15,000 dead on both sides together, a figure that cannot be checked and is probably inflated. Its place is not known; it is drawn between the two camps.",
+   "positions": {
+    "franks-skirm": {
+     "at": [
+      3.930646,
+      48.318462
+     ],
+     "facing": 70,
+     "width": 250,
+     "depth": 60,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "gepid-skirm": {
+     "at": [
+      3.943355,
+      48.321538
+     ],
+     "facing": 250,
+     "width": 250,
+     "depth": 60,
+     "state": "engaged",
+     "conjectural": true
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      3.937,
+      48.32
+     ],
+     "text": "Franks and Gepids clash in the dark",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "deployment",
+   "title": "Both sides deploy for the day",
+   "time": "Morning to c. 14:30",
+   "narrative": "Both armies spent the day forming up their patchwork of peoples. Jordanes describes a plain that rose by a sharp slope to a ridge dominating the field. The Romans took the left, the Visigoths the right, and Sangiban's Alans, whose loyalty was doubtful, were set in the middle where they could be watched. The Huns occupied the other side, Attila himself with his own Huns in the centre, Amali Goths under Valamir and his brothers facing the Visigoths, and Ardaric's Gepids on the other wing. Attila reportedly delayed until the ninth hour so that nightfall would cover a retreat.",
+   "positions": {
+    "rom-host": {
+     "state": "hidden"
+    },
+    "hun-host": {
+     "state": "hidden"
+    },
+    "franks-skirm": {
+     "state": "hidden"
+    },
+    "gepid-skirm": {
+     "state": "hidden"
+    },
+    "rom-army": {
+     "at": [
+      3.943369,
+      48.309653
+     ],
+     "facing": 45,
+     "width": 840,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "rom-aux": {
+     "at": [
+      3.949679,
+      48.305456
+     ],
+     "facing": 45,
+     "width": 480,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "alans": {
+     "at": [
+      3.954267,
+      48.302404
+     ],
+     "facing": 45,
+     "width": 480,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "vis-main": {
+     "at": [
+      3.960577,
+      48.298206
+     ],
+     "facing": 45,
+     "width": 840,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "vis-thor": {
+     "at": [
+      3.966312,
+      48.29439
+     ],
+     "facing": 45,
+     "width": 360,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "amali": {
+     "at": [
+      3.972097,
+      48.300718
+     ],
+     "facing": 225,
+     "width": 750,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "hun-allies": {
+     "at": [
+      3.964926,
+      48.305487
+     ],
+     "facing": 225,
+     "width": 750,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "hun-centre": {
+     "at": [
+      3.957158,
+      48.310654
+     ],
+     "facing": 225,
+     "width": 875,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "gepids": {
+     "at": [
+      3.949987,
+      48.315424
+     ],
+     "facing": 225,
+     "width": 625,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "aetius": {
+     "with": "rom-army"
+    },
+    "theodoric": {
+     "with": "vis-main"
+    },
+    "attila": {
+     "with": "hun-centre"
+    },
+    "hun-camp": {
+     "at": [
+      4.00206,
+      48.36134
+     ],
+     "facing": 225,
+     "frame": false,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "ridge",
+   "title": "The race for the crest",
+   "time": "c. 14:30",
+   "narrative": "The crest between the armies was empty. The Huns tried to take it but were outpaced: the Romans under Aetius on the left and the Visigoths under Theodoric's son Thorismund on the right climbed the slope first and held the high ground on both sides of the centre. Where each body stood on the hill is reconstruction; the sources say only that the ridge became the centre of the fighting.",
+   "positions": {
+    "rom-army": {
+     "at": [
+      3.949106,
+      48.31118
+     ]
+    },
+    "vis-thor": {
+     "at": [
+      3.96727,
+      48.299097
+     ]
+    },
+    "hun-centre": {
+     "at": [
+      3.95991,
+      48.30692
+     ]
+    },
+    "amali": {
+     "at": [
+      3.970234,
+      48.300433
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rom-army",
+     "type": "advance",
+     "path": [
+      [
+       3.943369,
+       48.309653
+      ],
+      [
+       3.949106,
+       48.31118
+      ]
+     ]
+    },
+    {
+     "unit": "vis-thor",
+     "type": "advance",
+     "path": [
+      [
+       3.966312,
+       48.29439
+      ],
+      [
+       3.96727,
+       48.299097
+      ]
+     ]
+    },
+    {
+     "unit": "hun-centre",
+     "type": "advance",
+     "path": [
+      [
+       3.957158,
+       48.310654
+      ],
+      [
+       3.95991,
+       48.30692
+      ]
+     ]
+    },
+    {
+     "unit": "amali",
+     "type": "advance",
+     "path": [
+      [
+       3.972097,
+       48.300718
+      ],
+      [
+       3.970234,
+       48.300433
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "centre",
+   "title": "Pressure on the Alans",
+   "time": "c. 15:00",
+   "narrative": "With the flanks of the allied line on the heights, the centre lay in the hollow below, held by Sangiban's Alans between Romans and Goths. Attila's own horsemen came down on them there. Jordanes places the Alans in the middle to keep them from deserting, and the ancient sources do not describe their fight in detail; the map shows the Alans pushed back and shaken while the wings keep their ground.",
+   "positions": {
+    "hun-centre": {
+     "at": [
+      3.954735,
+      48.302716
+     ],
+     "depth": 50,
+     "state": "engaged"
+    },
+    "alans": {
+     "state": "wavering",
+     "at": [
+      3.952931,
+      48.302278
+     ]
+    },
+    "hun-allies": {
+     "at": [
+      3.956086,
+      48.309464
+     ]
+    },
+    "gepids": {
+     "at": [
+      3.949392,
+      48.313915
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hun-centre",
+     "type": "attack",
+     "path": [
+      [
+       3.95991,
+       48.30692
+      ],
+      [
+       3.954735,
+       48.302716
+      ]
+     ]
+    },
+    {
+     "unit": "hun-allies",
+     "type": "advance",
+     "path": [
+      [
+       3.964926,
+       48.305487
+      ],
+      [
+       3.956086,
+       48.309464
+      ]
+     ]
+    },
+    {
+     "unit": "gepids",
+     "type": "advance",
+     "path": [
+      [
+       3.949987,
+       48.315424
+      ],
+      [
+       3.949392,
+       48.313915
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "theodoric",
+   "title": "Theodoric falls",
+   "time": "c. 16:00",
+   "narrative": "On the right the Visigoths met the Amali Goths, who were Ostrogothic kinsmen serving Attila. Theodoric was killed while leading his men forward. Jordanes gives two versions: he was thrown from his horse and trampled by his own advancing men, or he was speared by the Amali Andag, which was the story told in Andag's family. The Visigoths, according to Jordanes, did not notice at once.",
+   "positions": {
+    "vis-main": {
+     "at": [
+      3.969766,
+      48.300121
+     ],
+     "depth": 50,
+     "state": "engaged"
+    },
+    "amali": {
+     "state": "engaged"
+    },
+    "theodoric": {
+     "state": "killed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "vis-main",
+     "type": "attack",
+     "path": [
+      [
+       3.960577,
+       48.298206
+      ],
+      [
+       3.969766,
+       48.300121
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      3.967079,
+      48.300242
+     ],
+     "text": "Theodoric killed",
+     "kind": "death",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "romans-left",
+   "title": "Romans and Gepids on the left",
+   "time": "c. 16:30",
+   "narrative": "On the left Aetius's Romans and their auxiliaries held the upper slope against the Gepids and the Hunnic allies. The sources say little here beyond the fact that the Romans and Goths together beat the Huns to the high ground, so this contact is the natural result of both wings holding while the centre bent.",
+   "positions": {
+    "rom-army": {
+     "at": [
+      3.948971,
+      48.313635
+     ],
+     "state": "engaged"
+    },
+    "gepids": {
+     "state": "engaged"
+    },
+    "rom-aux": {
+     "at": [
+      3.955665,
+      48.309184
+     ],
+     "state": "engaged"
+    },
+    "hun-allies": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "rom-army",
+     "type": "attack",
+     "path": [
+      [
+       3.949106,
+       48.31118
+      ],
+      [
+       3.948971,
+       48.313635
+      ]
+     ]
+    },
+    {
+     "unit": "rom-aux",
+     "type": "attack",
+     "path": [
+      [
+       3.949679,
+       48.305456
+      ],
+      [
+       3.955665,
+       48.309184
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wheel",
+   "title": "The Goths wheel on Attila",
+   "time": "c. 17:30",
+   "narrative": "The Visigoths, driven by the news of their king's death or ignorant of it, out-ran the Alans beside them and turned on Attila's own household troops. The Hunnic king was forced to withdraw into his camp, which he had ringed with wagons. The Romano-Gothic pursuit rolled past and beyond that line.",
+   "positions": {
+    "vis-thor": {
+     "at": [
+      3.957711,
+      48.307705
+     ],
+     "facing": 0,
+     "state": "engaged"
+    },
+    "vis-main": {
+     "at": [
+      3.9623,
+      48.308509
+     ],
+     "facing": 330
+    },
+    "hun-centre": {
+     "at": [
+      3.971863,
+      48.314868
+     ],
+     "facing": 45,
+     "state": "routed"
+    },
+    "alans": {
+     "state": "ready",
+     "at": [
+      3.953887,
+      48.302913
+     ]
+    },
+    "hun-camp": {
+     "at": [
+      3.982385,
+      48.321861
+     ],
+     "frame": true,
+     "state": "ready"
+    },
+    "attila": {
+     "at": [
+      3.982385,
+      48.321861
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vis-thor",
+     "type": "flank",
+     "path": [
+      [
+       3.96727,
+       48.299097
+      ],
+      [
+       3.957711,
+       48.307705
+      ]
+     ]
+    },
+    {
+     "unit": "vis-main",
+     "type": "flank",
+     "path": [
+      [
+       3.969766,
+       48.300121
+      ],
+      [
+       3.9623,
+       48.308509
+      ]
+     ]
+    },
+    {
+     "unit": "hun-centre",
+     "type": "retreat",
+     "path": [
+      [
+       3.954735,
+       48.302716
+      ],
+      [
+       3.971863,
+       48.314868
+      ]
+     ]
+    },
+    {
+     "unit": "hun-camp",
+     "type": "march",
+     "path": [
+      [
+       4.00206,
+       48.36134
+      ],
+      [
+       3.982385,
+       48.321861
+      ]
+     ]
+    },
+    {
+     "unit": "attila",
+     "type": "retreat",
+     "path": [
+      [
+       3.971863,
+       48.314868
+      ],
+      [
+       3.982385,
+       48.321861
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "title": "Night: Thorismund wanders into the Hun camp",
+   "time": "Night",
+   "narrative": "When darkness fell Thorismund, returning toward friendly lines, mistook Attila's wagon circle for his own camp and blundered in. He was wounded in the scuffle before his followers got him out. Aetius also lost contact with his army and, fearing disaster, spent the night among the Goths.",
+   "positions": {
+    "vis-thor": {
+     "at": [
+      3.980446,
+      48.320019
+     ],
+     "facing": 45
+    },
+    "rom-army": {
+     "at": [
+      3.954652,
+      48.303422
+     ],
+     "state": "ready"
+    },
+    "rom-aux": {
+     "state": "ready"
+    },
+    "aetius": {
+     "at": [
+      3.965167,
+      48.296426
+     ]
+    },
+    "amali": {
+     "at": [
+      3.988241,
+      48.319613
+     ],
+     "facing": 45,
+     "state": "ready"
+    },
+    "hun-allies": {
+     "at": [
+      3.976666,
+      48.320477
+     ],
+     "facing": 45,
+     "state": "ready"
+    },
+    "gepids": {
+     "at": [
+      3.979004,
+      48.325755
+     ],
+     "facing": 45,
+     "state": "ready"
+    },
+    "hun-centre": {
+     "at": [
+      3.985732,
+      48.324087
+     ],
+     "facing": 225,
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "vis-thor",
+     "type": "pursuit",
+     "path": [
+      [
+       3.957711,
+       48.307705
+      ],
+      [
+       3.980446,
+       48.320019
+      ]
+     ]
+    },
+    {
+     "unit": "rom-army",
+     "type": "retreat",
+     "path": [
+      [
+       3.948971,
+       48.313635
+      ],
+      [
+       3.954652,
+       48.303422
+      ]
+     ]
+    },
+    {
+     "unit": "aetius",
+     "type": "march",
+     "path": [
+      [
+       3.954652,
+       48.303422
+      ],
+      [
+       3.965167,
+       48.296426
+      ]
+     ]
+    },
+    {
+     "unit": "amali",
+     "type": "retreat",
+     "path": [
+      [
+       3.970234,
+       48.300433
+      ],
+      [
+       3.988241,
+       48.319613
+      ]
+     ]
+    },
+    {
+     "unit": "hun-allies",
+     "type": "retreat",
+     "path": [
+      [
+       3.956086,
+       48.309464
+      ],
+      [
+       3.976666,
+       48.320477
+      ]
+     ]
+    },
+    {
+     "unit": "gepids",
+     "type": "retreat",
+     "path": [
+      [
+       3.949392,
+       48.313915
+      ],
+      [
+       3.979004,
+       48.325755
+      ]
+     ]
+    },
+    {
+     "unit": "hun-centre",
+     "type": "retreat",
+     "path": [
+      [
+       3.971863,
+       48.314868
+      ],
+      [
+       3.985732,
+       48.324087
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      3.979994,
+      48.320271
+     ],
+     "text": "Thorismund wounded in Hun camp",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "siege",
+   "title": "The morning after",
+   "time": "21 June",
+   "narrative": "At daylight the field was piled with bodies and the Huns did not come out. Short of food and harassed by arrows, Attila was shut in his wagon fort. The Goths and Romans discussed what to do and began to besiege the camp. Jordanes says that Attila piled up a pyre of saddles, ready to burn himself rather than be taken.",
+   "positions": {
+    "rom-army": {
+     "at": [
+      3.969955,
+      48.313593
+     ]
+    },
+    "vis-main": {
+     "at": [
+      3.969201,
+      48.309337
+     ],
+     "facing": 45
+    },
+    "vis-thor": {
+     "at": [
+      3.978894,
+      48.318546
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rom-army",
+     "type": "march",
+     "path": [
+      [
+       3.954652,
+       48.303422
+      ],
+      [
+       3.969955,
+       48.313593
+      ]
+     ]
+    },
+    {
+     "unit": "vis-main",
+     "type": "march",
+     "path": [
+      [
+       3.9623,
+       48.308509
+      ],
+      [
+       3.969201,
+       48.309337
+      ]
+     ]
+    },
+    {
+     "unit": "vis-thor",
+     "type": "march",
+     "path": [
+      [
+       3.980446,
+       48.320019
+      ],
+      [
+       3.978894,
+       48.318546
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      3.982385,
+      48.321861
+     ],
+     "text": "Attila's wagon fort; saddle pyre",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "Theodoric's body is found",
+   "time": "21 June onward",
+   "narrative": "The Visigoths searched for Theodoric and found him where the dead lay thickest; they carried his body away with songs in sight of the enemy. The Huns were allowed to leave. Thorismund went to claim the Visigothic throne. Historians still argue whether to call this a Roman victory or an indecisive result.",
+   "positions": {
+    "vis-main": {
+     "at": [
+      3.913062,
+      48.294556
+     ],
+     "facing": 225
+    },
+    "vis-thor": {
+     "at": [
+      3.916872,
+      48.29548
+     ],
+     "facing": 225
+    },
+    "hun-camp": {
+     "at": [
+      4.025445,
+      48.350469
+     ],
+     "facing": 45,
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "vis-main",
+     "type": "retreat",
+     "path": [
+      [
+       3.969201,
+       48.309337
+      ],
+      [
+       3.913062,
+       48.294556
+      ]
+     ]
+    },
+    {
+     "unit": "vis-thor",
+     "type": "retreat",
+     "path": [
+      [
+       3.978894,
+       48.318546
+      ],
+      [
+       3.916872,
+       48.29548
+      ]
+     ]
+    },
+    {
+     "unit": "hun-camp",
+     "type": "retreat",
+     "path": [
+      [
+       3.982385,
+       48.321861
+      ],
+      [
+       4.025445,
+       48.350469
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

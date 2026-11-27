@@ -1,0 +1,2821 @@
+{
+ "schema": 3,
+ "slug": "battle-of-leipzig",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Leipzig",
+  "wikidata": "Q151005"
+ },
+ "title": "Battle of Leipzig (Battle of the Nations)",
+ "date_label": "16-19 October 1813",
+ "year": 1813,
+ "intro": "In October 1813 Napoleon, weakened by the loss of the Grande Armée in Russia and by a summer of defeats at the hands of his enemies' marshals, concentrated about 200,000 men around Leipzig in Saxony. Converging on him came the Russian, Austrian, Prussian and Swedish armies of the Sixth Coalition, some 360,000 in all, more than he could beat. Over four days the two sides fought the largest battle of the Napoleonic wars: a drawn first day south and north of the city, a day of reinforcement and a refused armistice, a third day in which the Allies closed a ring on every side, and a final fight in the streets and at the Elster bridge. The French lost their grip on Germany.",
+ "outcome": "Coalition victory: Napoleon's army retreated west over the Rhine, the Confederation of the Rhine dissolved, and French control east of the Rhine ended.",
+ "uncertainty": "Casualty and strength figures vary widely between sources. The map places formations from the named villages as anchors; the exact lines, the position of the Galgenberg battery, the course of the Pleiße and Elster, and the retreat paths are reconstructed and marked conjectural where the sources do not fix them. Unit blocks are not to scale for the troop numbers in the sources.",
+ "sources": [
+  {
+   "title": "Battle of Leipzig - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "French Empire and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "First French Empire",
+    "wikidata": "Q71084"
+   },
+   "commanders": [
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "emperor"
+    },
+    {
+     "name": "Józef Poniatowski",
+     "wikidata": "Q154382",
+     "role": "VIII Corps; died 19 Oct"
+    },
+    {
+     "name": "Joachim Murat",
+     "wikidata": "Q151173",
+     "role": "cavalry"
+    },
+    {
+     "name": "Michel Ney",
+     "wikidata": "Q40756",
+     "role": "northern front"
+    }
+   ],
+   "strength": "c. 177,000 and 700 guns (16-17 Oct); c. 195,000 and 900 guns (18-19 Oct)",
+   "losses": "60,000-79,000 incl. 30,000-36,000 captured; 325 guns"
+  },
+  {
+   "id": "b",
+   "name": "Sixth Coalition",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Russian Empire",
+    "wikidata": "Q34266"
+   },
+   "commanders": [
+    {
+     "name": "Karl von Schwarzenberg",
+     "wikidata": "Q163755",
+     "role": "commander-in-chief"
+    },
+    {
+     "name": "Alexander I",
+     "wikidata": "Q15193",
+     "role": "Russian emperor"
+    },
+    {
+     "name": "Gebhard von Blücher",
+     "wikidata": "Q153522",
+     "role": "Army of Silesia"
+    },
+    {
+     "name": "Charles John",
+     "wikidata": "Q52927",
+     "role": "Army of the North"
+    },
+    {
+     "name": "Levin von Bennigsen",
+     "wikidata": "Q57777",
+     "role": "Army of Poland"
+    }
+   ],
+   "strength": "c. 257,000 and 1,145 guns (16-17 Oct); c. 359,000 and 1,500 guns (18-19 Oct)",
+   "losses": "54,000-80,000 (official Allied tally 53,804)"
+  }
+ ],
+ "units": [
+  {
+   "id": "fr-poniatowski",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Poniatowski, Augereau"
+  },
+  {
+   "id": "fr-centre",
+   "side": "a",
+   "kind": "infantry",
+   "label": "French centre (Wachau)"
+  },
+  {
+   "id": "fr-right",
+   "side": "a",
+   "kind": "infantry",
+   "label": "MacDonald, Lauriston",
+   "strength": "c. 18,000"
+  },
+  {
+   "id": "fr-guard",
+   "side": "a",
+   "kind": "heavy_infantry",
+   "label": "Young Guard, reserves"
+  },
+  {
+   "id": "fr-murat",
+   "side": "a",
+   "kind": "heavy_cavalry",
+   "label": "Murat's cavalry",
+   "strength": "c. 10,000"
+  },
+  {
+   "id": "fr-battery",
+   "side": "a",
+   "kind": "artillery",
+   "label": "Drouot's grand battery",
+   "strength": "c. 150 guns"
+  },
+  {
+   "id": "fr-marmont",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Marmont, VI Corps"
+  },
+  {
+   "id": "fr-bertrand",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Bertrand, IV Corps"
+  },
+  {
+   "id": "fr-reynier",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Reynier, VII Corps"
+  },
+  {
+   "id": "fr-rearguard",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Leipzig rearguard",
+   "strength": "c. 30,000"
+  },
+  {
+   "id": "napoleon",
+   "side": "a",
+   "kind": "commander",
+   "label": "Napoleon"
+  },
+  {
+   "id": "al-merveldt",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Merveldt, Austrian II Corps"
+  },
+  {
+   "id": "al-kleist",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Kleist's Prussians"
+  },
+  {
+   "id": "al-russian2",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Russian II Corps"
+  },
+  {
+   "id": "al-klenau",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Klenau, Austrian IV Corps",
+   "strength": "c. 24,500"
+  },
+  {
+   "id": "al-cavalry",
+   "side": "b",
+   "kind": "cavalry",
+   "label": "Allied cavalry"
+  },
+  {
+   "id": "al-reserve",
+   "side": "b",
+   "kind": "heavy_infantry",
+   "label": "Guards, grenadiers, cuirassiers"
+  },
+  {
+   "id": "al-wittgenstein",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Wittgenstein's column"
+  },
+  {
+   "id": "al-bennigsen",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Bennigsen, Army of Poland"
+  },
+  {
+   "id": "al-blucher",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Blücher's Prussians"
+  },
+  {
+   "id": "al-gyulay",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Gyulay, Austrian III Corps"
+  },
+  {
+   "id": "al-langeron",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Langeron's Russians"
+  },
+  {
+   "id": "al-north",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Army of the North"
+  },
+  {
+   "id": "sx-defectors",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Saxon defectors",
+   "strength": "c. 5,400"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "pleisse",
+   "kind": "river",
+   "label": "Pleiße",
+   "line": [
+    [
+     12.384143,
+     51.256857
+    ],
+    [
+     12.379828,
+     51.276642
+    ],
+    [
+     12.371196,
+     51.29283
+    ],
+    [
+     12.368319,
+     51.303622
+    ],
+    [
+     12.371196,
+     51.321608
+    ],
+    [
+     12.371196,
+     51.335998
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "elster",
+   "kind": "river",
+   "label": "White Elster",
+   "line": [
+    [
+     12.346741,
+     51.263153
+    ],
+    [
+     12.345303,
+     51.29283
+    ],
+    [
+     12.352495,
+     51.315313
+    ],
+    [
+     12.353934,
+     51.329702
+    ],
+    [
+     12.34818,
+     51.346789
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "parthe",
+   "kind": "river",
+   "label": "Parthe",
+   "line": [
+    [
+     12.49507,
+     51.38219
+    ],
+    [
+     12.48403,
+     51.39578
+    ],
+    [
+     12.47944,
+     51.39254
+    ],
+    [
+     12.45516,
+     51.39095
+    ],
+    [
+     12.43658,
+     51.38156
+    ],
+    [
+     12.42538,
+     51.38327
+    ],
+    [
+     12.4126,
+     51.36251
+    ],
+    [
+     12.39295,
+     51.35127
+    ],
+    [
+     12.37447,
+     51.34779
+    ],
+    [
+     12.35856,
+     51.35721
+    ],
+    [
+     12.34994,
+     51.35644
+    ]
+   ]
+  },
+  {
+   "id": "leipzig",
+   "kind": "city",
+   "label": "Leipzig",
+   "at": [
+    12.374735,
+    51.340629
+   ]
+  },
+  {
+   "id": "wachau",
+   "kind": "village",
+   "label": "Wachau",
+   "at": [
+    12.429774,
+    51.275779
+   ]
+  },
+  {
+   "id": "liebert",
+   "kind": "village",
+   "label": "Liebertwolkwitz",
+   "at": [
+    12.46394,
+    51.282641
+   ]
+  },
+  {
+   "id": "probst",
+   "kind": "village",
+   "label": "Probstheida",
+   "at": [
+    12.4273,
+    51.30632
+   ]
+  },
+  {
+   "id": "markkl",
+   "kind": "village",
+   "label": "Markkleeberg",
+   "at": [
+    12.395652,
+    51.277812
+   ]
+  },
+  {
+   "id": "dolitz",
+   "kind": "village",
+   "label": "Dölitz",
+   "at": [
+    12.391092,
+    51.288019
+   ]
+  },
+  {
+   "id": "mockern",
+   "kind": "village",
+   "label": "Möckern",
+   "at": [
+    12.352639,
+    51.371161
+   ]
+  },
+  {
+   "id": "lindenau",
+   "kind": "village",
+   "label": "Lindenau",
+   "at": [
+    12.333219,
+    51.33303
+   ]
+  },
+  {
+   "id": "paunsdorf",
+   "kind": "village",
+   "label": "Paunsdorf",
+   "at": [
+    12.468874,
+    51.352995
+   ]
+  },
+  {
+   "id": "schonefeld",
+   "kind": "village",
+   "label": "Schönefeld",
+   "at": [
+    12.408311,
+    51.360189
+   ]
+  },
+  {
+   "id": "galgenberg",
+   "kind": "hill",
+   "label": "Galgenberg",
+   "area": [
+    [
+     12.452932,
+     51.280465
+    ],
+    [
+     12.452761,
+     51.281047
+    ],
+    [
+     12.452258,
+     51.281589
+    ],
+    [
+     12.451458,
+     51.282055
+    ],
+    [
+     12.450416,
+     51.282412
+    ],
+    [
+     12.449202,
+     51.282637
+    ],
+    [
+     12.4479,
+     51.282713
+    ],
+    [
+     12.446598,
+     51.282637
+    ],
+    [
+     12.445384,
+     51.282412
+    ],
+    [
+     12.444342,
+     51.282055
+    ],
+    [
+     12.443542,
+     51.281589
+    ],
+    [
+     12.443039,
+     51.281047
+    ],
+    [
+     12.442868,
+     51.280465
+    ],
+    [
+     12.443039,
+     51.279883
+    ],
+    [
+     12.443542,
+     51.279341
+    ],
+    [
+     12.444342,
+     51.278875
+    ],
+    [
+     12.445384,
+     51.278518
+    ],
+    [
+     12.446598,
+     51.278293
+    ],
+    [
+     12.4479,
+     51.278217
+    ],
+    [
+     12.449202,
+     51.278293
+    ],
+    [
+     12.450416,
+     51.278518
+    ],
+    [
+     12.451458,
+     51.278875
+    ],
+    [
+     12.452258,
+     51.279341
+    ],
+    [
+     12.452761,
+     51.279883
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "elster-bridge",
+   "kind": "bridge",
+   "label": "Elster bridge",
+   "at": [
+    12.358249,
+    51.336897
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "dispositions",
+   "title": "A ring round Leipzig",
+   "time": "Dawn, 16 October",
+   "narrative": "Napoleon has gathered his army around Leipzig, with his command post at Stötteritz and his line running from Taucha round to the Pleiße. Marshals Ney and Marmont hold the north, Poniatowski and Augereau the Pleiße side, and MacDonald and Lauriston the heights at Liebertwolkwitz. The rivers that join at the city let him shift troops quickly. The Austrian-led Army of Bohemia comes up from the south in four columns; Blücher approaches from the north-west; the Allies are far stronger in number but have not yet all arrived.",
+   "positions": {
+    "fr-poniatowski": {
+     "at": [
+      12.385582,
+      51.282938
+     ],
+     "facing": 200,
+     "width": 1200,
+     "depth": 60,
+     "state": "ready"
+    },
+    "fr-centre": {
+     "at": [
+      12.429458,
+      51.276642
+     ],
+     "facing": 180,
+     "width": 1200,
+     "depth": 60,
+     "state": "ready"
+    },
+    "fr-right": {
+     "at": [
+      12.461825,
+      51.283837
+     ],
+     "facing": 135,
+     "width": 1400,
+     "depth": 60,
+     "state": "ready"
+    },
+    "fr-guard": {
+     "at": [
+      12.425861,
+      51.298226
+     ],
+     "facing": 180,
+     "width": 700,
+     "depth": 80,
+     "state": "ready"
+    },
+    "fr-murat": {
+     "at": [
+      12.438808,
+      51.291032
+     ],
+     "facing": 180,
+     "width": 600,
+     "depth": 80,
+     "state": "ready"
+    },
+    "fr-marmont": {
+     "at": [
+      12.355372,
+      51.367474
+     ],
+     "facing": 10,
+     "width": 1400,
+     "depth": 60,
+     "state": "ready"
+    },
+    "fr-bertrand": {
+     "at": [
+      12.339548,
+      51.331501
+     ],
+     "facing": 270,
+     "width": 900,
+     "depth": 60,
+     "state": "ready"
+    },
+    "al-merveldt": {
+     "at": [
+      12.385582,
+      51.267649
+     ],
+     "facing": 20,
+     "width": 1000,
+     "depth": 60,
+     "state": "ready"
+    },
+    "al-kleist": {
+     "at": [
+      12.404283,
+      51.262253
+     ],
+     "facing": 350,
+     "width": 900,
+     "depth": 60,
+     "state": "ready"
+    },
+    "al-russian2": {
+     "at": [
+      12.431616,
+      51.262253
+     ],
+     "facing": 5,
+     "width": 1200,
+     "depth": 60,
+     "state": "ready"
+    },
+    "al-klenau": {
+     "at": [
+      12.477649,
+      51.271247
+     ],
+     "facing": 320,
+     "width": 1600,
+     "depth": 60,
+     "state": "ready"
+    },
+    "al-cavalry": {
+     "at": [
+      12.453194,
+      51.258656
+     ],
+     "facing": 350,
+     "width": 900,
+     "depth": 60,
+     "state": "ready"
+    },
+    "al-reserve": {
+     "at": [
+      12.448878,
+      51.234374
+     ],
+     "facing": 0,
+     "width": 1200,
+     "depth": 80,
+     "state": "ready",
+     "frame": false
+    },
+    "al-blucher": {
+     "at": [
+      12.358249,
+      51.389057
+     ],
+     "facing": 190,
+     "width": 1800,
+     "depth": 60,
+     "state": "ready"
+    },
+    "al-gyulay": {
+     "at": [
+      12.312216,
+      51.328803
+     ],
+     "facing": 90,
+     "width": 900,
+     "depth": 60,
+     "state": "ready"
+    },
+    "napoleon": {
+     "with": "fr-guard"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      12.418093,
+      51.31981
+     ],
+     "text": "Stötteritz: Napoleon's command post",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "south-morning",
+   "title": "Attacks along the Pleiße and on the heights",
+   "time": "Morning, 16 October",
+   "narrative": "Around mid-morning the Allied columns advance into the French line. Merveldt's Austrian II Corps goes for Connewitz and Dölitz but finds the approaches covered by guns and skirmishers; Merveldt himself is wounded and captured. Kleist's Prussians fight over Markkleeberg. At Wachau the Russian II Corps and a Prussian brigade attack without realising that French troops wait on their flank, and are mauled. Klenau's Austrians take Liebertwolkwitz and are thrown out again by a counterattack.",
+   "positions": {
+    "fr-marmont": {
+     "frame": false
+    },
+    "fr-bertrand": {
+     "frame": false
+    },
+    "al-blucher": {
+     "frame": false
+    },
+    "al-gyulay": {
+     "frame": false
+    },
+    "al-merveldt": {
+     "at": [
+      12.385248,
+      51.282363
+     ],
+     "state": "engaged"
+    },
+    "fr-poniatowski": {
+     "state": "engaged"
+    },
+    "al-kleist": {
+     "at": [
+      12.392775,
+      51.274844
+     ],
+     "facing": 315,
+     "state": "engaged"
+    },
+    "al-russian2": {
+     "at": [
+      12.429458,
+      51.27603
+     ],
+     "facing": 0,
+     "state": "engaged"
+    },
+    "fr-centre": {
+     "state": "engaged"
+    },
+    "al-klenau": {
+     "at": [
+      12.462516,
+      51.283405
+     ],
+     "facing": 315,
+     "state": "engaged"
+    },
+    "fr-right": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-merveldt",
+     "type": "attack",
+     "path": [
+      [
+       12.385582,
+       51.267649
+      ],
+      [
+       12.385248,
+       51.282363
+      ]
+     ]
+    },
+    {
+     "unit": "al-kleist",
+     "type": "attack",
+     "path": [
+      [
+       12.404283,
+       51.262253
+      ],
+      [
+       12.392775,
+       51.274844
+      ]
+     ]
+    },
+    {
+     "unit": "al-russian2",
+     "type": "attack",
+     "path": [
+      [
+       12.431616,
+       51.262253
+      ],
+      [
+       12.429458,
+       51.27603
+      ]
+     ]
+    },
+    {
+     "unit": "al-klenau",
+     "type": "attack",
+     "path": [
+      [
+       12.477649,
+       51.271247
+      ],
+      [
+       12.462516,
+       51.283405
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.391336,
+      51.287434
+     ],
+     "text": "Dölitz: manor and mill burn",
+     "kind": "event"
+    },
+    {
+     "at": [
+      12.429746,
+      51.27934
+     ],
+     "text": "Wachau changes hands",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "grand-battery",
+   "title": "Drouot's grand battery and Murat's charge",
+   "time": "Midday, 16 October",
+   "narrative": "Napoleon sees his opening. Drouot masses about 150 guns on the Galgenberg, the Gallows Hill, and they batter the exposed Russian II Corps and drive the supporting Prussians to cover. Murat is then loosed with roughly 10,000 French, Italian and Saxon cavalry, but in heavy columns. Smaller, handier Russian, Prussian and Austrian cavalry units harass them back to their own guns, where the Guard Dragoons save the day.",
+   "positions": {
+    "fr-battery": {
+     "at": [
+      12.448159,
+      51.282038
+     ],
+     "facing": 160,
+     "width": 700,
+     "depth": 40,
+     "state": "engaged"
+    },
+    "fr-murat": {
+     "at": [
+      12.434493,
+      51.273045
+     ],
+     "facing": 185,
+     "state": "engaged"
+    },
+    "al-cavalry": {
+     "at": [
+      12.440247,
+      51.268549
+     ],
+     "facing": 0,
+     "state": "engaged"
+    },
+    "al-russian2": {
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-battery",
+     "type": "fire",
+     "path": [
+      [
+       12.448159,
+       51.282038
+      ],
+      [
+       12.429458,
+       51.27603
+      ]
+     ],
+     "label": "grand battery"
+    },
+    {
+     "unit": "fr-murat",
+     "type": "charge",
+     "path": [
+      [
+       12.438808,
+       51.291032
+      ],
+      [
+       12.434493,
+       51.273045
+      ]
+     ]
+    },
+    {
+     "unit": "al-cavalry",
+     "type": "attack",
+     "path": [
+      [
+       12.453194,
+       51.258656
+      ],
+      [
+       12.440247,
+       51.268549
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.448159,
+      51.285636
+     ],
+     "text": "Galgenberg: c. 150 guns",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "allied-counter",
+   "title": "The Allied reserves restore the line",
+   "time": "Afternoon, 16 October",
+   "narrative": "The Young Guard goes in and retakes both Liebertwolkwitz and Wachau, but the Allies answer with the Russian Guard and Austrian grenadiers backed by Russian cuirassiers. The elite infantry form squares that shoot French cavalry from their saddles, and the counterattack overruns French batteries. On the southern front Napoleon gains ground yet cannot break the Allied line, and the Pleiße fights end in repulse for the Austrians.",
+   "positions": {
+    "al-reserve": {
+     "at": [
+      12.434493,
+      51.264951
+     ],
+     "frame": true,
+     "state": "engaged"
+    },
+    "fr-guard": {
+     "at": [
+      12.430896,
+      51.282038
+     ],
+     "state": "engaged"
+    },
+    "fr-murat": {
+     "at": [
+      12.438808,
+      51.286535
+     ],
+     "facing": 0,
+     "state": "ready"
+    },
+    "al-russian2": {
+     "at": [
+      12.421546,
+      51.267649
+     ],
+     "state": "ready"
+    },
+    "fr-battery": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-reserve",
+     "type": "advance",
+     "path": [
+      [
+       12.448878,
+       51.234374
+      ],
+      [
+       12.434493,
+       51.264951
+      ]
+     ]
+    },
+    {
+     "unit": "fr-guard",
+     "type": "attack",
+     "path": [
+      [
+       12.425861,
+       51.298226
+      ],
+      [
+       12.430896,
+       51.282038
+      ]
+     ]
+    },
+    {
+     "unit": "fr-murat",
+     "type": "retreat",
+     "path": [
+      [
+       12.434493,
+       51.273045
+      ],
+      [
+       12.438808,
+       51.286535
+      ]
+     ]
+    },
+    {
+     "unit": "al-russian2",
+     "type": "retreat",
+     "path": [
+      [
+       12.429458,
+       51.27603
+      ],
+      [
+       12.421546,
+       51.267649
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "north",
+   "title": "Möckern and Lindenau",
+   "time": "Afternoon to night, 16 October",
+   "narrative": "In the north Blücher's Army of Silesia, with Langeron's Russians and Yorck's Prussians, storms Möckern against Marmont's VI Corps. Walls, a manor and a high dike turn the village into a fortress and the ground to the west is too wooded and swampy for guns. The fighting lasts into the night; Prussian hussars cause the decisive loss and the French lose about 2,000 prisoners. At Lindenau, Gyulay's Austrian III Corps makes a first success until Ney sends Bertrand's IV Corps to hold the suburb. The day ends as a draw.",
+   "positions": {
+    "fr-poniatowski": {
+     "frame": false
+    },
+    "fr-centre": {
+     "frame": false
+    },
+    "fr-right": {
+     "frame": false
+    },
+    "fr-guard": {
+     "frame": false
+    },
+    "fr-murat": {
+     "frame": false
+    },
+    "fr-battery": {
+     "frame": false
+    },
+    "al-merveldt": {
+     "frame": false
+    },
+    "al-kleist": {
+     "frame": false
+    },
+    "al-russian2": {
+     "frame": false
+    },
+    "al-klenau": {
+     "frame": false
+    },
+    "al-cavalry": {
+     "frame": false
+    },
+    "al-reserve": {
+     "frame": false
+    },
+    "napoleon": {
+     "frame": false
+    },
+    "fr-marmont": {
+     "frame": true,
+     "state": "engaged"
+    },
+    "fr-bertrand": {
+     "frame": true,
+     "state": "engaged"
+    },
+    "al-blucher": {
+     "frame": true,
+     "at": [
+      12.355542,
+      51.368076
+     ],
+     "state": "engaged"
+    },
+    "al-gyulay": {
+     "frame": true,
+     "at": [
+      12.338569,
+      51.331501
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-blucher",
+     "type": "attack",
+     "path": [
+      [
+       12.358249,
+       51.389057
+      ],
+      [
+       12.355542,
+       51.368076
+      ]
+     ]
+    },
+    {
+     "unit": "al-gyulay",
+     "type": "attack",
+     "path": [
+      [
+       12.312216,
+       51.328803
+      ],
+      [
+       12.338569,
+       51.331501
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.355372,
+      51.37287
+     ],
+     "text": "Möckern: loopholed walls and manor",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      12.336671,
+      51.331501
+     ],
+     "text": "Lindenau: Bertrand holds the road west",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "pause",
+   "title": "A pause, and an offer refused",
+   "time": "17 October",
+   "narrative": "The 17th is quiet but for small clashes at Gohlis and between cavalry. The French get only about 14,000 reinforcements; the Allies are joined by some 145,000 men, Bennigsen's Army of Poland and Charles John's Army of the North. Napoleon sees that he is being enclosed and sends the captured Merveldt back on parole with an offer: he will give up the Oder and Vistula fortresses if allowed to fall back behind the Saale. The three monarchs decline. He stays one more day.",
+   "positions": {
+    "fr-poniatowski": {
+     "frame": true,
+     "state": "ready",
+     "at": [
+      12.387021,
+      51.286535
+     ]
+    },
+    "fr-centre": {
+     "frame": true,
+     "state": "ready",
+     "at": [
+      12.4273,
+      51.283837
+     ]
+    },
+    "fr-right": {
+     "frame": true,
+     "state": "ready",
+     "at": [
+      12.456071,
+      51.288334
+     ]
+    },
+    "fr-guard": {
+     "frame": true,
+     "at": [
+      12.425861,
+      51.298226
+     ]
+    },
+    "fr-murat": {
+     "frame": true,
+     "at": [
+      12.43737,
+      51.29283
+     ],
+     "facing": 180
+    },
+    "al-merveldt": {
+     "frame": true,
+     "state": "ready",
+     "at": [
+      12.388459,
+      51.273944
+     ]
+    },
+    "al-kleist": {
+     "frame": true,
+     "state": "ready",
+     "at": [
+      12.405722,
+      51.268549
+     ],
+     "facing": 350
+    },
+    "al-russian2": {
+     "frame": true,
+     "at": [
+      12.428739,
+      51.270347
+     ]
+    },
+    "al-klenau": {
+     "frame": true,
+     "state": "ready",
+     "at": [
+      12.474772,
+      51.273045
+     ],
+     "facing": 320
+    },
+    "napoleon": {
+     "frame": true
+    },
+    "fr-battery": {
+     "state": "hidden"
+    },
+    "al-cavalry": {
+     "state": "hidden"
+    },
+    "al-reserve": {
+     "state": "hidden"
+    },
+    "al-bennigsen": {
+     "at": [
+      12.525122,
+      51.282938
+     ],
+     "facing": 300,
+     "width": 1400,
+     "depth": 60,
+     "state": "ready"
+    },
+    "al-north": {
+     "at": [
+      12.504982,
+      51.391755
+     ],
+     "facing": 220,
+     "width": 1400,
+     "depth": 60,
+     "state": "ready"
+    },
+    "fr-marmont": {
+     "state": "ready"
+    },
+    "al-blucher": {
+     "state": "ready"
+    },
+    "fr-bertrand": {
+     "state": "ready"
+    },
+    "al-gyulay": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-bennigsen",
+     "type": "march",
+     "path": [
+      [
+       12.55677,
+       51.270347
+      ],
+      [
+       12.525122,
+       51.282938
+      ]
+     ]
+    },
+    {
+     "unit": "al-north",
+     "type": "march",
+     "path": [
+      [
+       12.549577,
+       51.414238
+      ],
+      [
+       12.504982,
+       51.391755
+      ]
+     ]
+    },
+    {
+     "unit": "al-klenau",
+     "type": "retreat",
+     "path": [
+      [
+       12.462516,
+       51.283405
+      ],
+      [
+       12.474772,
+       51.273045
+      ]
+     ]
+    },
+    {
+     "unit": "al-merveldt",
+     "type": "retreat",
+     "path": [
+      [
+       12.385248,
+       51.282363
+      ],
+      [
+       12.388459,
+       51.273944
+      ]
+     ]
+    },
+    {
+     "unit": "al-kleist",
+     "type": "retreat",
+     "path": [
+      [
+       12.392775,
+       51.274844
+      ],
+      [
+       12.405722,
+       51.268549
+      ]
+     ]
+    },
+    {
+     "unit": "fr-guard",
+     "type": "retreat",
+     "path": [
+      [
+       12.430896,
+       51.282038
+      ],
+      [
+       12.425861,
+       51.298226
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.410037,
+      51.313515
+     ],
+     "text": "Napoleon's armistice offer",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "encirclement",
+   "title": "18 October: the ring closes",
+   "time": "Morning, 18 October",
+   "narrative": "Napoleon shortens his front to a tighter arc: Poniatowski on the Pleiße at Connewitz and Lößnig, the centre at Probstheida, MacDonald's wing east of it toward Stötteritz and Holzhausen, and Ney with Marmont and Reynier's Saxons on the north-east side. The Allies come from every side at once. Barclay's two columns head for Probstheida by Wachau and Liebertwolkwitz, Bennigsen from the east, and the Army of the North and Blücher's corps over the Parthe. The French have only about 20,000 rounds for their guns.",
+   "positions": {
+    "fr-poniatowski": {
+     "at": [
+      12.384143,
+      51.296427
+     ]
+    },
+    "fr-centre": {
+     "at": [
+      12.4273,
+      51.303622
+     ],
+     "facing": 190
+    },
+    "fr-right": {
+     "at": [
+      12.454632,
+      51.309018
+     ],
+     "facing": 110,
+     "width": 1600
+    },
+    "fr-murat": {
+     "at": [
+      12.431616,
+      51.309917
+     ]
+    },
+    "fr-guard": {
+     "at": [
+      12.41723,
+      51.318011
+     ]
+    },
+    "fr-marmont": {
+     "at": [
+      12.408599,
+      51.356682
+     ],
+     "facing": 20,
+     "width": 1200
+    },
+    "fr-reynier": {
+     "at": [
+      12.461825,
+      51.353085
+     ],
+     "facing": 60,
+     "width": 1000,
+     "depth": 60,
+     "state": "ready"
+    },
+    "al-merveldt": {
+     "at": [
+      12.385582,
+      51.285636
+     ]
+    },
+    "al-kleist": {
+     "at": [
+      12.422984,
+      51.27934
+     ],
+     "facing": 0
+    },
+    "al-wittgenstein": {
+     "at": [
+      12.464702,
+      51.283837
+     ],
+     "facing": 350,
+     "width": 1200,
+     "depth": 60,
+     "state": "ready"
+    },
+    "al-klenau": {
+     "at": [
+      12.489158,
+      51.294629
+     ],
+     "facing": 300
+    },
+    "al-bennigsen": {
+     "at": [
+      12.502105,
+      51.303622
+     ],
+     "facing": 290
+    },
+    "al-russian2": {
+     "at": [
+      12.425861,
+      51.272146
+     ]
+    },
+    "al-blucher": {
+     "at": [
+      12.381266,
+      51.380064
+     ],
+     "facing": 185,
+     "width": 1500
+    },
+    "al-north": {
+     "at": [
+      12.481965,
+      51.380964
+     ]
+    },
+    "al-langeron": {
+     "at": [
+      12.440247,
+      51.378266
+     ],
+     "facing": 200,
+     "width": 1000,
+     "depth": 60,
+     "state": "ready"
+    },
+    "al-gyulay": {
+     "frame": false
+    },
+    "fr-bertrand": {
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-poniatowski",
+     "type": "retreat",
+     "path": [
+      [
+       12.387021,
+       51.286535
+      ],
+      [
+       12.384143,
+       51.296427
+      ]
+     ]
+    },
+    {
+     "unit": "fr-centre",
+     "type": "retreat",
+     "path": [
+      [
+       12.4273,
+       51.283837
+      ],
+      [
+       12.4273,
+       51.303622
+      ]
+     ]
+    },
+    {
+     "unit": "fr-right",
+     "type": "retreat",
+     "path": [
+      [
+       12.456071,
+       51.288334
+      ],
+      [
+       12.454632,
+       51.309018
+      ]
+     ]
+    },
+    {
+     "unit": "fr-murat",
+     "type": "retreat",
+     "path": [
+      [
+       12.43737,
+       51.29283
+      ],
+      [
+       12.431616,
+       51.309917
+      ]
+     ]
+    },
+    {
+     "unit": "fr-guard",
+     "type": "march",
+     "path": [
+      [
+       12.425861,
+       51.298226
+      ],
+      [
+       12.41723,
+       51.318011
+      ]
+     ]
+    },
+    {
+     "unit": "fr-marmont",
+     "type": "march",
+     "path": [
+      [
+       12.355372,
+       51.367474
+      ],
+      [
+       12.408599,
+       51.356682
+      ]
+     ]
+    },
+    {
+     "unit": "al-merveldt",
+     "type": "advance",
+     "path": [
+      [
+       12.388459,
+       51.273944
+      ],
+      [
+       12.385582,
+       51.285636
+      ]
+     ]
+    },
+    {
+     "unit": "al-kleist",
+     "type": "advance",
+     "path": [
+      [
+       12.405722,
+       51.268549
+      ],
+      [
+       12.422984,
+       51.27934
+      ]
+     ]
+    },
+    {
+     "unit": "al-wittgenstein",
+     "type": "advance",
+     "path": [
+      [
+       12.464702,
+       51.263153
+      ],
+      [
+       12.464702,
+       51.283837
+      ]
+     ]
+    },
+    {
+     "unit": "al-klenau",
+     "type": "advance",
+     "path": [
+      [
+       12.474772,
+       51.273045
+      ],
+      [
+       12.489158,
+       51.294629
+      ]
+     ]
+    },
+    {
+     "unit": "al-bennigsen",
+     "type": "advance",
+     "path": [
+      [
+       12.525122,
+       51.282938
+      ],
+      [
+       12.502105,
+       51.303622
+      ]
+     ]
+    },
+    {
+     "unit": "al-russian2",
+     "type": "advance",
+     "path": [
+      [
+       12.428739,
+       51.270347
+      ],
+      [
+       12.425861,
+       51.272146
+      ]
+     ]
+    },
+    {
+     "unit": "al-blucher",
+     "type": "advance",
+     "path": [
+      [
+       12.355542,
+       51.368076
+      ],
+      [
+       12.381266,
+       51.380064
+      ]
+     ]
+    },
+    {
+     "unit": "al-north",
+     "type": "advance",
+     "path": [
+      [
+       12.504982,
+       51.391755
+      ],
+      [
+       12.481965,
+       51.380964
+      ]
+     ]
+    },
+    {
+     "unit": "al-langeron",
+     "type": "advance",
+     "path": [
+      [
+       12.405722,
+       51.400749
+      ],
+      [
+       12.440247,
+       51.378266
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.493473,
+      51.379794
+     ],
+     "text": "Taucha: Army of the North crosses the Parthe",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "probstheida",
+   "title": "Probstheida: the bloodiest village",
+   "time": "Day, 18 October",
+   "narrative": "About 60,000 men under Barclay push in two columns at Probstheida, a village behind high garden walls that the French have strengthened with guns and reserves. The Prussians go first, because the Russians suffered most on the 16th; their jägers are driven back, and French Guard artillery wins the duel. Murat's cuirassiers hit the weakened Prussians, and Russian horsemen drive them off. Raevsky's Russians reach the gardens in a third assault but fall to the arriving Guard. Alexander refuses to commit the Russian Guard.",
+   "positions": {
+    "al-blucher": {
+     "frame": false
+    },
+    "al-north": {
+     "frame": false
+    },
+    "al-langeron": {
+     "frame": false
+    },
+    "fr-reynier": {
+     "frame": false
+    },
+    "fr-marmont": {
+     "frame": false
+    },
+    "al-kleist": {
+     "at": [
+      12.42713,
+      51.30302
+     ],
+     "facing": 10,
+     "state": "engaged"
+    },
+    "fr-centre": {
+     "state": "engaged"
+    },
+    "al-wittgenstein": {
+     "at": [
+      12.451755,
+      51.300025
+     ],
+     "facing": 330,
+     "state": "engaged"
+    },
+    "fr-right": {
+     "state": "engaged"
+    },
+    "fr-murat": {
+     "at": [
+      12.425861,
+      51.300025
+     ],
+     "facing": 170,
+     "state": "engaged",
+     "width": 500
+    },
+    "al-russian2": {
+     "at": [
+      12.422984,
+      51.294629
+     ],
+     "state": "engaged"
+    },
+    "al-merveldt": {
+     "at": [
+      12.385582,
+      51.290132
+     ],
+     "state": "engaged"
+    },
+    "fr-poniatowski": {
+     "state": "engaged"
+    },
+    "al-bennigsen": {
+     "at": [
+      12.473334,
+      51.312615
+     ],
+     "state": "engaged"
+    },
+    "al-klenau": {
+     "at": [
+      12.484842,
+      51.300924
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-kleist",
+     "type": "attack",
+     "path": [
+      [
+       12.422984,
+       51.27934
+      ],
+      [
+       12.42713,
+       51.30302
+      ]
+     ]
+    },
+    {
+     "unit": "al-wittgenstein",
+     "type": "attack",
+     "path": [
+      [
+       12.464702,
+       51.283837
+      ],
+      [
+       12.451755,
+       51.300025
+      ]
+     ]
+    },
+    {
+     "unit": "fr-murat",
+     "type": "charge",
+     "path": [
+      [
+       12.431616,
+       51.309917
+      ],
+      [
+       12.425861,
+       51.300025
+      ]
+     ]
+    },
+    {
+     "unit": "al-russian2",
+     "type": "attack",
+     "path": [
+      [
+       12.425861,
+       51.272146
+      ],
+      [
+       12.422984,
+       51.294629
+      ]
+     ]
+    },
+    {
+     "unit": "al-bennigsen",
+     "type": "advance",
+     "path": [
+      [
+       12.502105,
+       51.303622
+      ],
+      [
+       12.473334,
+       51.312615
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.429774,
+      51.30632
+     ],
+     "text": "Probstheida: walls, guns, Guard reserve",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      12.382705,
+      51.298226
+     ],
+     "text": "Connewitz, Lößnig, Dölitz hold",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "north-east",
+   "title": "Paunsdorf and Schönefeld; the Saxons defect",
+   "time": "Afternoon, 18 October",
+   "narrative": "On the north-east side the Army of the North and Langeron's corps cross the Parthe by pontoon and flying bridges. Allied attacks on Paunsdorf are twice driven back until Captain Bogue's British Rocket Brigade rocks the Franco-Saxon defenders; Bogue is shot dead soon after. Schönefeld is stormed repeatedly and taken by Langeron's Russians, and both villages burn. About 5,400 Saxons of Reynier's VII Corps go over to the Coalition, joined by Württemberg cavalry, and the French line at Paunsdorf has to fall back.",
+   "positions": {
+    "al-merveldt": {
+     "frame": false
+    },
+    "al-kleist": {
+     "frame": false
+    },
+    "al-russian2": {
+     "frame": false
+    },
+    "al-wittgenstein": {
+     "frame": false
+    },
+    "al-klenau": {
+     "frame": false
+    },
+    "al-bennigsen": {
+     "frame": false
+    },
+    "fr-poniatowski": {
+     "frame": false
+    },
+    "fr-centre": {
+     "frame": false
+    },
+    "fr-right": {
+     "frame": false
+    },
+    "fr-murat": {
+     "frame": false
+    },
+    "fr-guard": {
+     "frame": false
+    },
+    "napoleon": {
+     "frame": false
+    },
+    "fr-reynier": {
+     "frame": true,
+     "state": "engaged",
+     "at": [
+      12.451755,
+      51.351286
+     ]
+    },
+    "fr-marmont": {
+     "frame": true,
+     "state": "engaged"
+    },
+    "al-north": {
+     "frame": true,
+     "at": [
+      12.471895,
+      51.368373
+     ],
+     "facing": 215,
+     "state": "engaged",
+     "width": 1500
+    },
+    "al-langeron": {
+     "frame": true,
+     "at": [
+      12.41723,
+      51.366574
+     ],
+     "facing": 190,
+     "state": "engaged"
+    },
+    "sx-defectors": {
+     "at": [
+      12.470457,
+      51.360279
+     ],
+     "facing": 230,
+     "width": 600,
+     "depth": 50,
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-langeron",
+     "type": "attack",
+     "path": [
+      [
+       12.440247,
+       51.378266
+      ],
+      [
+       12.41723,
+       51.366574
+      ]
+     ]
+    },
+    {
+     "unit": "al-north",
+     "type": "attack",
+     "path": [
+      [
+       12.481965,
+       51.380964
+      ],
+      [
+       12.471895,
+       51.368373
+      ]
+     ]
+    },
+    {
+     "unit": "sx-defectors",
+     "type": "march",
+     "path": [
+      [
+       12.458948,
+       51.353984
+      ],
+      [
+       12.470457,
+       51.360279
+      ]
+     ]
+    },
+    {
+     "unit": "fr-reynier",
+     "type": "retreat",
+     "path": [
+      [
+       12.461825,
+       51.353085
+      ],
+      [
+       12.451755,
+       51.351286
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.469018,
+      51.352995
+     ],
+     "text": "Paunsdorf: Congreve rockets",
+     "kind": "event"
+    },
+    {
+     "at": [
+      12.408311,
+      51.360189
+     ],
+     "text": "Schönefeld burns",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "night-retreat",
+   "title": "The night withdrawal",
+   "time": "Night, 18-19 October",
+   "narrative": "Napoleon treats the battle as lost. He makes Poniatowski a marshal of the Empire, the only foreigner so honoured, and orders a silent withdrawal from Connewitz, Probstheida, Stötteritz and Reudnitz through Leipzig and across the Elster, the single route west, with the troops at Lindenau marching for Weißenfels. Weak rearguards hold the villages; Reynier's, Poniatowski's and MacDonald's corps are to hold Leipzig for a day or more. The Allied outposts, probing in the dark, do not realise the French are leaving.",
+   "positions": {
+    "fr-poniatowski": {
+     "frame": true,
+     "at": [
+      12.374074,
+      51.328803
+     ],
+     "facing": 270,
+     "state": "ready",
+     "width": 900
+    },
+    "fr-centre": {
+     "frame": true,
+     "at": [
+      12.379828,
+      51.31981
+     ],
+     "facing": 270,
+     "state": "ready",
+     "width": 800
+    },
+    "fr-right": {
+     "frame": true,
+     "at": [
+      12.399968,
+      51.324306
+     ],
+     "facing": 270,
+     "state": "ready",
+     "width": 900
+    },
+    "fr-murat": {
+     "frame": true,
+     "at": [
+      12.388459,
+      51.3324
+     ],
+     "facing": 270,
+     "state": "ready"
+    },
+    "fr-guard": {
+     "frame": true,
+     "at": [
+      12.362565,
+      51.336897
+     ],
+     "facing": 270,
+     "state": "ready"
+    },
+    "napoleon": {
+     "frame": true
+    },
+    "al-kleist": {
+     "frame": true,
+     "at": [
+      12.422984,
+      51.295528
+     ],
+     "state": "ready"
+    },
+    "al-wittgenstein": {
+     "frame": true,
+     "at": [
+      12.448878,
+      51.304521
+     ],
+     "state": "ready"
+    },
+    "al-merveldt": {
+     "frame": true,
+     "at": [
+      12.385582,
+      51.29283
+     ],
+     "state": "ready"
+    },
+    "fr-marmont": {
+     "at": [
+      12.384143,
+      51.344091
+     ],
+     "facing": 270,
+     "state": "ready",
+     "width": 900
+    },
+    "fr-rearguard": {
+     "at": [
+      12.374735,
+      51.340629
+     ],
+     "facing": 90,
+     "width": 700,
+     "depth": 70,
+     "state": "ready"
+    },
+    "al-north": {
+     "at": [
+      12.470457,
+      51.364776
+     ],
+     "state": "ready"
+    },
+    "al-langeron": {
+     "at": [
+      12.418669,
+      51.364776
+     ],
+     "state": "ready"
+    },
+    "al-russian2": {
+     "state": "hidden"
+    },
+    "al-klenau": {
+     "state": "hidden"
+    },
+    "al-gyulay": {
+     "state": "hidden"
+    },
+    "fr-bertrand": {
+     "state": "hidden"
+    },
+    "fr-reynier": {
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-poniatowski",
+     "type": "retreat",
+     "path": [
+      [
+       12.384143,
+       51.296427
+      ],
+      [
+       12.374074,
+       51.328803
+      ]
+     ]
+    },
+    {
+     "unit": "fr-centre",
+     "type": "retreat",
+     "path": [
+      [
+       12.4273,
+       51.303622
+      ],
+      [
+       12.379828,
+       51.31981
+      ]
+     ]
+    },
+    {
+     "unit": "fr-right",
+     "type": "retreat",
+     "path": [
+      [
+       12.454632,
+       51.309018
+      ],
+      [
+       12.399968,
+       51.324306
+      ]
+     ]
+    },
+    {
+     "unit": "fr-murat",
+     "type": "retreat",
+     "path": [
+      [
+       12.425861,
+       51.300025
+      ],
+      [
+       12.388459,
+       51.3324
+      ]
+     ]
+    },
+    {
+     "unit": "fr-guard",
+     "type": "march",
+     "path": [
+      [
+       12.41723,
+       51.318011
+      ],
+      [
+       12.362565,
+       51.336897
+      ]
+     ]
+    },
+    {
+     "unit": "fr-marmont",
+     "type": "retreat",
+     "path": [
+      [
+       12.408599,
+       51.356682
+      ],
+      [
+       12.384143,
+       51.344091
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.380547,
+      51.341393
+     ],
+     "text": "Grimma Gate: walls loopholed",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "city-assault",
+   "title": "The assault on Leipzig",
+   "time": "Morning, 19 October",
+   "narrative": "The Allies learn of the evacuation only at about seven and, between eight and nine, assault from north, south and east. In the city Oudinot's roughly 30,000 men fight a hard rearguard from street to street, behind barricades and in houses, as Russians and Prussians break in through the Halle and Grimma gates. Charles John, at his officers' urging, sends in his Swedish light infantry, who capture 647 prisoners. Civilians shelter indoors while the fighting rages.",
+   "positions": {
+    "al-blucher": {
+     "frame": true,
+     "at": [
+      12.379828,
+      51.353984
+     ],
+     "facing": 190,
+     "state": "engaged",
+     "width": 1200
+    },
+    "al-bennigsen": {
+     "frame": true,
+     "at": [
+      12.412914,
+      51.338696
+     ],
+     "width": 900
+    },
+    "fr-reynier": {
+     "frame": true,
+     "at": [
+      12.385582,
+      51.348588
+     ],
+     "facing": 40,
+     "width": 700
+    },
+    "fr-rearguard": {
+     "state": "engaged"
+    },
+    "al-langeron": {
+     "at": [
+      12.394213,
+      51.350387
+     ],
+     "facing": 210,
+     "state": "engaged",
+     "width": 900
+    },
+    "al-north": {
+     "at": [
+      12.404283,
+      51.344991
+     ],
+     "facing": 230,
+     "state": "engaged",
+     "width": 900
+    },
+    "al-wittgenstein": {
+     "at": [
+      12.395652,
+      51.3333
+     ],
+     "facing": 320,
+     "state": "engaged",
+     "width": 900
+    },
+    "al-kleist": {
+     "at": [
+      12.389898,
+      51.327004
+     ],
+     "facing": 330,
+     "state": "engaged",
+     "width": 800
+    },
+    "fr-centre": {
+     "at": [
+      12.364004,
+      51.327904
+     ]
+    },
+    "fr-right": {
+     "at": [
+      12.351057,
+      51.322508
+     ]
+    },
+    "fr-poniatowski": {
+     "at": [
+      12.365442,
+      51.335098
+     ]
+    },
+    "fr-marmont": {
+     "at": [
+      12.346741,
+      51.339595
+     ]
+    },
+    "fr-murat": {
+     "at": [
+      12.345303,
+      51.329702
+     ]
+    },
+    "fr-guard": {
+     "at": [
+      12.333794,
+      51.335998
+     ]
+    },
+    "al-merveldt": {
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-blucher",
+     "type": "attack",
+     "path": [
+      [
+       12.381266,
+       51.380064
+      ],
+      [
+       12.379828,
+       51.353984
+      ]
+     ]
+    },
+    {
+     "unit": "al-langeron",
+     "type": "attack",
+     "path": [
+      [
+       12.418669,
+       51.364776
+      ],
+      [
+       12.394213,
+       51.350387
+      ]
+     ]
+    },
+    {
+     "unit": "al-north",
+     "type": "attack",
+     "path": [
+      [
+       12.470457,
+       51.364776
+      ],
+      [
+       12.404283,
+       51.344991
+      ]
+     ]
+    },
+    {
+     "unit": "al-wittgenstein",
+     "type": "attack",
+     "path": [
+      [
+       12.448878,
+       51.304521
+      ],
+      [
+       12.395652,
+       51.3333
+      ]
+     ]
+    },
+    {
+     "unit": "al-kleist",
+     "type": "attack",
+     "path": [
+      [
+       12.422984,
+       51.295528
+      ],
+      [
+       12.389898,
+       51.327004
+      ]
+     ]
+    },
+    {
+     "unit": "al-bennigsen",
+     "type": "attack",
+     "path": [
+      [
+       12.473334,
+       51.312615
+      ],
+      [
+       12.412914,
+       51.338696
+      ]
+     ]
+    },
+    {
+     "unit": "fr-reynier",
+     "type": "retreat",
+     "path": [
+      [
+       12.451755,
+       51.351286
+      ],
+      [
+       12.385582,
+       51.348588
+      ]
+     ]
+    },
+    {
+     "unit": "fr-centre",
+     "type": "retreat",
+     "path": [
+      [
+       12.379828,
+       51.31981
+      ],
+      [
+       12.364004,
+       51.327904
+      ]
+     ]
+    },
+    {
+     "unit": "fr-right",
+     "type": "retreat",
+     "path": [
+      [
+       12.399968,
+       51.324306
+      ],
+      [
+       12.351057,
+       51.322508
+      ]
+     ]
+    },
+    {
+     "unit": "fr-poniatowski",
+     "type": "retreat",
+     "path": [
+      [
+       12.374074,
+       51.328803
+      ],
+      [
+       12.365442,
+       51.335098
+      ]
+     ]
+    },
+    {
+     "unit": "fr-marmont",
+     "type": "retreat",
+     "path": [
+      [
+       12.384143,
+       51.344091
+      ],
+      [
+       12.346741,
+       51.339595
+      ]
+     ]
+    },
+    {
+     "unit": "fr-murat",
+     "type": "march",
+     "path": [
+      [
+       12.388459,
+       51.3324
+      ],
+      [
+       12.345303,
+       51.329702
+      ]
+     ]
+    },
+    {
+     "unit": "fr-guard",
+     "type": "march",
+     "path": [
+      [
+       12.362565,
+       51.336897
+      ],
+      [
+       12.333794,
+       51.335998
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.384143,
+      51.343192
+     ],
+     "text": "Halle and Grimma gates stormed",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "bridge",
+   "title": "The bridge is blown",
+   "time": "About 1 pm, 19 October",
+   "narrative": "Napoleon's army has only one bridge over the Elster, and the officer charged with destroying it hands the job down through a colonel to a corporal who knows nothing of the timetable. He lights the fuses at about one o'clock while the bridge is still crowded and Oudinot's rearguard is still in the city. The blast and panic send thousands into the river. Oudinot and MacDonald swim across; the wounded Poniatowski drowns. About 30,000 French are taken, and the Grande Armée's retreat becomes a flight to the Rhine.",
+   "positions": {
+    "fr-rearguard": {
+     "at": [
+      12.365442,
+      51.337796
+     ],
+     "facing": 270,
+     "state": "routed",
+     "width": 500
+    },
+    "fr-poniatowski": {
+     "at": [
+      12.358249,
+      51.338696
+     ],
+     "state": "routed",
+     "width": 500
+    },
+    "al-blucher": {
+     "at": [
+      12.376951,
+      51.344991
+     ],
+     "facing": 240
+    },
+    "al-langeron": {
+     "at": [
+      12.384143,
+      51.342293
+     ],
+     "facing": 250
+    },
+    "al-wittgenstein": {
+     "at": [
+      12.379828,
+      51.335098
+     ],
+     "facing": 270
+    },
+    "al-north": {
+     "at": [
+      12.389898,
+      51.339595
+     ],
+     "facing": 250
+    },
+    "al-kleist": {
+     "at": [
+      12.379828,
+      51.329702
+     ],
+     "facing": 300
+    },
+    "al-bennigsen": {
+     "at": [
+      12.39709,
+      51.336897
+     ],
+     "facing": 270
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-rearguard",
+     "type": "rout",
+     "path": [
+      [
+       12.374735,
+       51.340629
+      ],
+      [
+       12.365442,
+       51.337796
+      ]
+     ]
+    },
+    {
+     "unit": "al-blucher",
+     "type": "pursuit",
+     "path": [
+      [
+       12.379828,
+       51.353984
+      ],
+      [
+       12.376951,
+       51.344991
+      ]
+     ]
+    },
+    {
+     "unit": "al-langeron",
+     "type": "pursuit",
+     "path": [
+      [
+       12.394213,
+       51.350387
+      ],
+      [
+       12.384143,
+       51.342293
+      ]
+     ]
+    },
+    {
+     "unit": "al-wittgenstein",
+     "type": "pursuit",
+     "path": [
+      [
+       12.395652,
+       51.3333
+      ],
+      [
+       12.379828,
+       51.335098
+      ]
+     ]
+    },
+    {
+     "unit": "al-north",
+     "type": "pursuit",
+     "path": [
+      [
+       12.404283,
+       51.344991
+      ],
+      [
+       12.389898,
+       51.339595
+      ]
+     ]
+    },
+    {
+     "unit": "al-kleist",
+     "type": "pursuit",
+     "path": [
+      [
+       12.389898,
+       51.327004
+      ],
+      [
+       12.379828,
+       51.329702
+      ]
+     ]
+    },
+    {
+     "unit": "al-bennigsen",
+     "type": "pursuit",
+     "path": [
+      [
+       12.412914,
+       51.338696
+      ],
+      [
+       12.39709,
+       51.336897
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.358249,
+      51.336897
+     ],
+     "text": "Bridge fired early",
+     "kind": "death"
+    },
+    {
+     "at": [
+      12.349618,
+      51.327004
+     ],
+     "text": "Poniatowski drowns",
+     "kind": "death",
+     "conjectural": true
+    }
+   ],
+   "features": {
+    "elster-bridge": {
+     "state": "destroyed"
+    }
+   }
+  }
+ ]
+}
