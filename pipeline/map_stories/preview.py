@@ -131,7 +131,26 @@ function draw(idx) {
   document.getElementById('grid').appendChild(cell);
   const map = L.map(cell.querySelector('.map'), {zoomControl:false, attributionControl:false, zoomSnap:0, fadeAnimation:false, zoomAnimation:false});
   L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {maxZoom:17, subdomains:'abc'}).addTo(map);
-  const ll = p => [p[1], p[0]];
+  // Leaflet draws vectors in one copy of the world only: put every point on
+  // the copy nearest this cell's view, each line continuous point to point
+  // (Array.map passes the array), so voyages round the world and Pacific
+  // crossings show in every cell.
+  const near = (lon, ref) => { while (lon - ref > 180) lon -= 360; while (ref - lon > 180) lon += 360; return lon; };
+  let FOCUS = 0;
+  if (step.camera) FOCUS = step.camera.center[0];
+  else {
+    const lons = [];
+    for (const t of Object.values(FEATURES[idx] ?? {})) if (t.active !== false) for (const q of [t.at, t.line?.[0], rings(t.area)[0]?.[0]]) if (q) lons.push(q[0]);
+    for (const u of Object.values(snap ?? {})) if (u?.at) lons.push(u.at[0]);
+    for (const n of step.notes ?? []) if (n.at) lons.push(n.at[0]);
+    if (lons.length) { const u = lons.map(x => near(x, lons[0])).sort((x, y) => x - y); FOCUS = u[Math.floor(u.length / 2)]; }
+  }
+  let llArr = null, llPrev = 0;
+  const ll = (p, i, arr) => {
+    const lon = near(p[0], arr && i > 0 && arr === llArr ? llPrev : FOCUS);
+    llArr = arr ?? null; llPrev = lon;
+    return [p[1], lon];
+  };
   const pts = [], heads = [];
   for (const t of Object.values(FEATURES[idx] ?? {})) {
     if (t.active === false) continue;
