@@ -14,7 +14,8 @@ their step (the final frame is drawn); `conjectural` items are dashed and
 in each step's resolved state: routes (width by `value_n`, dashed when
 disrupted), regions (shaded by `intensity`), point features (circles sized by
 `value_n`); inactive features are left out, and `area_from_entity` (which needs
-the atlas DB) is not drawn.
+the atlas DB) is not drawn. A story over the 180° meridian is unwrapped first
+(antimeridian.py), so a Pacific crossing draws the short way.
 """
 
 from __future__ import annotations
@@ -25,6 +26,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
+from pipeline.map_stories.antimeridian import unwrap_doc
 from pipeline.map_stories.lint import VIEWPORT, flatten_beats
 from pipeline.map_stories.schema import POINT_UNIT_KINDS
 from pipeline.map_stories.validate import normalise, resolve_features, resolve_steps
@@ -237,7 +239,8 @@ def render(doc: dict, step: int | None = None, mode: str | None = None) -> Path:
     otherwise `mode` is 'contact' (default) or 'all'."""
     mode = "step" if step is not None else (mode or "contact")
     width, height, cols, small = MODES[mode]
-    flat = normalise(flatten_beats(doc))
+    # Pacific crossings draw over the date line, as in the atlas.
+    flat = unwrap_doc(normalise(flatten_beats(doc)))
     slug = flat.get("slug", "story")
     out_dir = OUT_DIR / slug
     out_dir.mkdir(parents=True, exist_ok=True)

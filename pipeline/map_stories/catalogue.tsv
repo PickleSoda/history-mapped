@@ -351,7 +351,7 @@ long-depression	Long Depression	Q1417847	event	disasters-epidemics-science	1873	
 4-2-kiloyear-event	4.2-kiloyear event	Q1291515	event	disasters-epidemics-science	-2200	-2000	B	n	26	67	0.97	weak:speculative, poorly datable	scout:scout-disasters-science-culture	Drought around 2200 BCE and collapse of Akkad, Old Kingdom Egypt, Indus cities
 great-northern-war-plague-outbreak	Great Northern War plague outbreak	Q5599700	epidemic	disasters-epidemics-science	1702	1713	B	y	18	81	0.97	weak:sparse sources, few stages	db:epidemic_disease	Plague through Baltic, Poland, Sweden, Denmark during Great Northern War
 poliomyelitis-eradication	Poliomyelitis eradication	Q7209788	epidemic	disasters-epidemics-science	1988	2020	B	n	17	188	0.97	weak:campaign abstract, thin stages	scout:scout-disasters-science-culture	Global vaccination campaign and last wild polio holdouts [article: Polio eradication]
-toba-catastrophe-theory	Toba catastrophe theory	Q65159662	event	disasters-epidemics-science	-72000	-70000	B	y	17	82	0.97	blocked:before-timeline	scout:scout-disasters-science-culture	Toba eruption ash cloud and human effects across Asia [article: Youngest Toba eruption]
+toba-catastrophe-theory	Toba catastrophe theory	Q65159662	event	disasters-epidemics-science	-72000	-70000	B	y	17	82	0.97	todo	scout:scout-disasters-science-culture	Toba eruption ash cloud and human effects across Asia [article: Youngest Toba eruption]
 history-of-paper	History of paper	Q1811550	diffusion	disasters-epidemics-science	105	1400	B	n	17	83	0.97	todo	scout:scout-disasters-science-culture	Papermaking from China to Samarkand, Baghdad, Spain, Italy
 1931-china-floods	1931 China floods	Q1150973	event	disasters-epidemics-science	1931	1931	C	y	46	22	0.97	weak:few datable stages	scout:scout-disasters-science-culture,db:event_natural_disaster	Yangtze, Huai and Yellow River floods, disease and famine across central China
 antonine-plague	Antonine Plague	Q599141	epidemic	disasters-epidemics-science	165	180	C	y	42	28	0.97	todo	scout:scout-disasters-science-culture,db:epidemic_disease	Spread from Seleucia through the Roman Empire with returning armies
@@ -1029,27 +1029,27 @@ iron-age	Iron Age	Q11764	diffusion	prehistory	-1200	-500	A	y	155	72	0.97	weak:wh
 polynesia	Polynesia	Q35942	migration	prehistory	-1000	1300	A	y	152	103	0.97	todo	scout:scout-prehistory	Settlement of Polynesia from Samoa to Hawaii, Easter Island, New Zealand
 micronesia	Micronesia	Q3359409	migration	prehistory	-1500	1000	A	n	152	77	0.97	weak:thin; overlaps Austronesian peoples	scout:scout-prehistory	Settlement of Micronesia
 stonehenge	Stonehenge	Q39671	diffusion	prehistory	-3000	-1500	A	y	136	156	0.97	dropped:single site	scout:scout-prehistory	Stonehenge stages and Britain's megalithic network
-neanderthal	Neanderthal	Q40171	migration	prehistory	-400000	-40000	A	n	122	164	0.97	blocked:before-timeline	scout:scout-prehistory	Neanderthal range, expansion and disappearance across Eurasia
+neanderthal	Neanderthal	Q40171	migration	prehistory	-400000	-40000	A	n	122	164	0.97	todo	scout:scout-prehistory	Neanderthal range, expansion and disappearance across Eurasia
 celts	Celts	Q35966	migration	prehistory	-800	-100	A	y	114	162	0.97	weak:vague; overlaps Gauls and La Tene	scout:scout-prehistory,scout:scout-migrations-and-pilgrimages	Celtic expansion across Europe and into Anatolia
 amber	Amber	Q25381	trade_route	prehistory	-2000	0	A	y	106	64	0.97	weak:overlaps Amber Road	scout:scout-prehistory	Baltic amber trade to Mycenae and Egypt
-homo-erectus	Homo erectus	Q101362	migration	prehistory	-1800000	-100000	A	n	101	78	0.97	blocked:before-timeline	scout:scout-prehistory	Erectus dispersal from Africa to Asia
+homo-erectus	Homo erectus	Q101362	migration	prehistory	-1800000	-100000	A	n	101	78	0.97	todo	scout:scout-prehistory	Erectus dispersal from Africa to Asia
 neolithic-revolution	Neolithic Revolution	Q180548	diffusion	prehistory	-10000	-3000	A	n	80	93	0.97	weak:overlaps Neolithic Europe	scout:scout-prehistory	Origins of agriculture in independent centres and spread
 megalith	Megalith	Q164240	diffusion	prehistory	-5000	-2000	A	y	74	76	0.97	weak:poorly datable stages	scout:scout-prehistory	Megalithic tomb building along Atlantic Europe, Mediterranean
 philistines	Philistines	Q193776	migration	prehistory	-1175	-1000	A	y	72	126	0.97	weak:overlaps Late Bronze Age collapse	scout:scout-prehistory	Settlement of Sea Peoples on the Levantine coast
-denisovans	Denisovans	Q151055	migration	prehistory	-200000	-40000	A	n	66	124	0.97	blocked:before-timeline	scout:scout-prehistory	Denisovan range from Altai to Southeast Asia [article: Denisovan]
-jomon-period	Jōmon period	Q52824	diffusion	prehistory	-14000	-300	A	y	64	81	0.97	blocked:before-timeline	scout:scout-prehistory,db:archaeological_culture	Hunter-gatherer Jōmon across Japanese islands
+denisovans	Denisovans	Q151055	migration	prehistory	-200000	-40000	A	n	66	124	0.97	todo	scout:scout-prehistory	Denisovan range from Altai to Southeast Asia [article: Denisovan]
+jomon-period	Jōmon period	Q52824	diffusion	prehistory	-14000	-300	A	y	64	81	0.97	todo	scout:scout-prehistory,db:archaeological_culture	Hunter-gatherer Jōmon across Japanese islands
 hyksos	Hyksos	Q192319	migration	prehistory	-1800	-1550	A	y	57	106	0.97	weak:few places	scout:scout-prehistory	Levantine rulers settling in the Nile Delta and conquest of Egypt
 la-tene-culture	La Tène culture	Q208247	expansion	prehistory	-450	-50	A	y	55	115	0.97	weak:overlaps Celts and Gauls	scout:scout-prehistory,db:archaeological_culture	Celtic La Tène culture across Europe
 austronesian-peoples	Austronesian peoples	Q861225	migration	prehistory	-3000	1200	A	y	55	304	0.97	todo	scout:scout-prehistory,scout:scout-migrations-and-pilgrimages	Taiwan to Philippines, Island Southeast Asia, Pacific, Madagascar
 hallstatt-culture	Hallstatt culture	Q202165	diffusion	prehistory	-1200	-500	A	y	53	87	0.97	weak:overlaps Celts	scout:scout-prehistory,db:archaeological_culture	Early Iron Age Celtic culture across Central Europe
 bell-beaker-culture	Bell Beaker culture	Q470867	diffusion	prehistory	-2800	-1800	A	y	47	202	0.97	todo	scout:scout-prehistory,db:archaeological_culture	Beaker network across Iberia to Britain and Central Europe
-early-human-migrations	Early human migrations	Q858288	migration	prehistory	-70000	-40000	A	n	46	120	0.97	blocked:before-timeline	scout:scout-prehistory	Homo sapiens out of Africa across Arabia, Levant, Eurasia
+early-human-migrations	Early human migrations	Q858288	migration	prehistory	-70000	-40000	A	n	46	120	0.97	todo	scout:scout-prehistory	Homo sapiens out of Africa across Arabia, Levant, Eurasia
 nebra-sky-disc	Nebra sky disc	Q157094	diffusion	prehistory	-1600	-1500	A	y	46	98	0.97	dropped:single artefact	scout:scout-prehistory	Bronze Age exchange networks across Europe
 urnfield-culture	Urnfield culture	Q223998	expansion	prehistory	-1300	-750	A	y	44	116	0.97	weak:poorly datable stages	scout:scout-prehistory,db:archaeological_culture	Urnfield cultures across Central Europe and spread
 cucutenitrypillia-culture	Cucuteni–Trypillia culture	Q1162419	expansion	prehistory	-5500	-2750	A	y	43	119	0.97	weak:regional, thin stages	scout:scout-prehistory,db:archaeological_culture	Large settlements spreading across Romania, Moldova and Ukraine
 mississippian-period-archaeology	Mississippian period (archaeology)	Q1052095	diffusion	prehistory	900	1600	A	y	40	101	0.97	weak:thin datable stages	db:archaeological_culture	Mississippian mound-centre culture spreading from Cahokia along the Mississippi and Ohio valleys
 uruk-period	Uruk period	Q731494	expansion	prehistory	-4000	-3100	A	y	40	123	0.97	weak:thin datable stages	db:archaeological_culture	Uruk colony and trade network spreading from Sumer up the Euphrates and Tigris
-settlement-of-the-americas	Settlement of the Americas	Q13925462	migration	prehistory	-25000	-12000	A	n	34	159	0.97	blocked:before-timeline	scout:scout-prehistory	Beringia, coastal and ice-free routes, spread to South America [article: Peopling of the Americas]
+settlement-of-the-americas	Settlement of the Americas	Q13925462	migration	prehistory	-25000	-12000	A	n	34	159	0.97	todo	scout:scout-prehistory	Beringia, coastal and ice-free routes, spread to South America [article: Peopling of the Americas]
 naqada-ii	Naqada II	Q906822	migration	prehistory	-3650	-3300	A	y	30	111	0.97	dropped:duplicate of Naqada culture	db:archaeological_culture	
 indo-aryan-migrations	Indo-Aryan migrations	Q269145	migration	prehistory	-1900	-1200	A	y	28	248	0.97	weak:overlaps Indo-European migrations	scout:scout-prehistory,db:migration	Indo-Aryan movement from Central Asia into South Asia
 unetice-culture	Únětice culture	Q773818	migration	prehistory	-2300	-1600	A	y	28	107	0.97	dropped:static local culture	db:archaeological_culture	
@@ -1061,31 +1061,31 @@ catalhoyuk	Çatalhöyük	Q192522	diffusion	prehistory	-7500	-5700	B	y	71	54	0.97
 chariot	Chariot	Q203788	diffusion	prehistory	-2000	-1000	B	y	63	27	0.97	todo	scout:scout-prehistory,scout:scout-trade-and-technology	Spoke-wheeled chariot spread from Sintashta across Eurasia
 yayoi-period	Yayoi period	Q207858	migration	prehistory	-1000	300	B	y	61	32	0.97	todo	scout:scout-prehistory,db:archaeological_culture	Yayoi rice farmers spreading from Kyushu across Japan
 gauls	Gauls	Q273854	campaign	prehistory	-400	-250	B	y	60	68	0.97	todo	scout:scout-prehistory	Gallic migrations into Italy, Balkans and Galatia
-upper-paleolithic	Upper Paleolithic	Q479505	diffusion	prehistory	-50000	-10000	B	n	57	45	0.97	blocked:before-timeline	scout:scout-prehistory	Spread of Upper Paleolithic tool and art traditions across Europe and Asia
-beringia	Beringia	Q190927	migration	prehistory	-30000	-12000	B	y	56	46	0.97	blocked:before-timeline	scout:scout-prehistory	Land bridge crossing and Beringian standstill before the Americas
+upper-paleolithic	Upper Paleolithic	Q479505	diffusion	prehistory	-50000	-10000	B	n	57	45	0.97	todo	scout:scout-prehistory	Spread of Upper Paleolithic tool and art traditions across Europe and Asia
+beringia	Beringia	Q190927	migration	prehistory	-30000	-12000	B	y	56	46	0.97	todo	scout:scout-prehistory	Land bridge crossing and Beringian standstill before the Americas
 greek-dark-ages	Greek Dark Ages	Q210443	migration	prehistory	-1100	-800	B	y	56	32	0.97	dropped:period, thin stages	db:archaeological_culture	
 mehrgarh	Mehrgarh	Q242148	diffusion	prehistory	-7000	-3000	B	y	55	55	0.97	dropped:site, no spread story	scout:scout-prehistory	Early farming spread from Baluchistan into Indus valley
 archaic-greece	Archaic Greece	Q271834	expansion	prehistory	-800	-480	B	y	55	65	0.97	weak:broad; Greek colonisation is the story	db:archaeological_culture	Greek colonisation from the Aegean to Sicily, Italy, Black Sea and North Africa
-acheulean	Acheulean	Q210774	migration	prehistory	-1760001	-148001	B	y	55	47	0.97	blocked:before-timeline	db:archaeological_culture	
+acheulean	Acheulean	Q210774	migration	prehistory	-1760001	-148001	B	y	55	47	0.97	todo	db:archaeological_culture	
 prehistoric-pile-dwellings-around-the-alps	Prehistoric pile dwellings around the Alps	Q4580	migration	prehistory			B	y	53	64	0.97	dropped:static local culture	db:archaeological_culture	
 moche-culture	Moche culture	Q208188	migration	prehistory	100	700	B	y	53	56	0.97	dropped:static local culture	db:archaeological_culture	
 nok-culture	Nok culture	Q927291	migration	prehistory	-1500	-1	B	y	50	50	0.97	dropped:static local culture	db:archaeological_culture	
 ubaid-period	Ubaid period	Q245156	migration	prehistory	-6500	-3800	B	y	48	71	0.97	dropped:static local culture	db:archaeological_culture	
-aurignacian	Aurignacian	Q221901	diffusion	prehistory	-43000	-26000	B	y	46	44	0.97	blocked:before-timeline	scout:scout-prehistory,db:archaeological_culture	Aurignacian culture spread from Levant/Danube across Europe
+aurignacian	Aurignacian	Q221901	diffusion	prehistory	-43000	-26000	B	y	46	44	0.97	todo	scout:scout-prehistory,db:archaeological_culture	Aurignacian culture spread from Levant/Danube across Europe
 late-bronze-age-collapse	Late Bronze Age collapse	Q1059758	event	prehistory	-1200	-1150	B	y	45	71	0.97	todo	scout:scout-prehistory,db:event_war	Sequence of destructions across Mediterranean, Anatolia and Levant
-natufian-culture	Natufian culture	Q733489	diffusion	prehistory	-12500	-9500	B	y	43	75	0.97	blocked:before-timeline	scout:scout-prehistory,db:archaeological_culture	Natufian settlements across the Levant and early cultivation
+natufian-culture	Natufian culture	Q733489	diffusion	prehistory	-12500	-9500	B	y	43	75	0.97	todo	scout:scout-prehistory,db:archaeological_culture	Natufian settlements across the Levant and early cultivation
 andronovo-culture	Andronovo culture	Q459376	expansion	prehistory	-2000	-900	B	y	43	69	0.97	weak:overlaps Indo-European migrations	scout:scout-prehistory,db:archaeological_culture	Andronovo spread across Central Asian steppe
 corded-ware-culture	Corded Ware culture	Q933996	migration	prehistory	-2900	-2350	B	y	42	86	0.97	weak:overlaps Indo-European migrations	scout:scout-prehistory,db:archaeological_culture	Corded Ware spread across northern and eastern Europe
 doggerland	Doggerland	Q1138308	event	prehistory	-10000	-6000	B	y	41	37	0.97	weak:thin stages	scout:scout-prehistory	Flooding of the North Sea plain and retreat of hunter-gatherer land
 chavin-culture	Chavín culture	Q13341477	migration	prehistory	-900	-250	B	y	41	49	0.97	dropped:static local culture	db:archaeological_culture	
 nazca-culture	Nazca culture	Q210570	migration	prehistory	-100	800	B	y	41	37	0.97	dropped:static local culture	db:archaeological_culture	
 ancestral-puebloans	Ancestral Puebloans	Q478805	migration	prehistory	-100	1300	B	y	41	53	0.97	dropped:static local culture	db:archaeological_culture	
-paleo-indians	Paleo-Indians	Q888099	migration	prehistory	-15000	-8000	B	y	40	64	0.97	blocked:before-timeline	scout:scout-prehistory,db:archaeological_culture	Spread of Paleo-Indian hunters across the Americas
+paleo-indians	Paleo-Indians	Q888099	migration	prehistory	-15000	-8000	B	y	40	64	0.97	todo	scout:scout-prehistory,db:archaeological_culture	Spread of Paleo-Indian hunters across the Americas
 bactriamargiana-archaeological-complex	Bactria–Margiana Archaeological Complex	Q1054850	diffusion	prehistory	-2300	-1700	B	y	40	66	0.97	dropped:static local culture	scout:scout-prehistory,db:archaeological_culture	Oxus civilisation contacts with Iran and the Indus
 norte-chico-civilization	Norte Chico civilization	Q153836	diffusion	prehistory	-3500	-1800	B	y	40	53	0.97	dropped:static local culture	scout:scout-prehistory,db:archaeological_culture	Early Andean civilisation on Peruvian coast [article: Caral–Supe civilization]
 naqada-iii	Naqada III	Q721840	migration	prehistory	-3300	-3100	B	y	39	45	0.97	dropped:duplicate of Naqada culture	db:archaeological_culture	
-clovis-culture	Clovis culture	Q3485378	diffusion	prehistory	-11500	-10800	B	y	38	73	0.97	blocked:before-timeline	scout:scout-prehistory,db:archaeological_culture	Clovis points spread across North America
-oldowan	Oldowan	Q746287	migration	prehistory	-2600001		B	y	38	68	0.97	blocked:before-timeline	db:archaeological_culture	
+clovis-culture	Clovis culture	Q3485378	diffusion	prehistory	-11500	-10800	B	y	38	73	0.97	todo	scout:scout-prehistory,db:archaeological_culture	Clovis points spread across North America
+oldowan	Oldowan	Q746287	migration	prehistory	-2600001		B	y	38	68	0.97	todo	db:archaeological_culture	
 yangshao-culture	Yangshao culture	Q854631	diffusion	prehistory	-5000	-3000	B	y	37	35	0.97	dropped:static local culture	scout:scout-prehistory,db:archaeological_culture	Millet farming along the Yellow River
 vinca-culture	Vinča culture	Q831336	diffusion	prehistory	-5700	-4500	B	y	37	37	0.97	dropped:static local culture	scout:scout-prehistory,db:archaeological_culture	Balkan copper working and settlement spread
 afanasievo-culture	Afanasievo culture	Q80974	migration	prehistory	-3300	-2500	B	y	37	65	0.97	dropped:overlaps Indo-European migrations	db:archaeological_culture	
@@ -1097,25 +1097,25 @@ badarian-culture	Badarian culture	Q798844	migration	prehistory	-5000	-4000	B	y	3
 funnelbeaker-culture	Funnelbeaker culture	Q875115	diffusion	prehistory	-4300	-2800	B	y	34	50	0.97	weak:overlaps Neolithic Europe	scout:scout-prehistory,db:archaeological_culture	Farming spread into Scandinavia and the North European Plain
 nuragic-civilization	Nuragic civilization	Q1421436	migration	prehistory	-1600	-400	B	y	34	85	0.97	dropped:static local culture	db:archaeological_culture	
 naqada-culture	Naqada culture	Q753391	expansion	prehistory			B	y	33	44	0.97	weak:poorly datable stages	db:archaeological_culture	Naqada culture spreading north from Upper Egypt toward the Delta and unification
-last-glacial-maximum	Last Glacial Maximum	Q1979625	event	prehistory	-26000	-11000	B	n	30	94	0.97	blocked:before-timeline	scout:scout-prehistory	Ice advance, refugia in Iberia, Italy, Balkans, Ukraine and later resettlement
+last-glacial-maximum	Last Glacial Maximum	Q1979625	event	prehistory	-26000	-11000	B	n	30	94	0.97	todo	scout:scout-prehistory	Ice advance, refugia in Iberia, Italy, Balkans, Ukraine and later resettlement
 uluburun-shipwreck	Uluburun shipwreck	Q573852	trade_route	prehistory	-1320	-1300	B	y	27	73	0.97	dropped:single shipwreck	scout:scout-prehistory	Late Bronze Age cargo route around eastern Mediterranean
 kuraaraxes-culture	Kura–Araxes culture	Q169349	migration	prehistory	-4000	-2000	B	y	27	49	0.97	weak:poorly datable stages	db:archaeological_culture	Kura-Araxes culture spreading from the Caucasus into Anatolia, Levant and Iran
 early-dynastic-period-mesopotamia	Early Dynastic Period (Mesopotamia)	Q716742	migration	prehistory	-2900	-2334	B	y	27	86	0.97	dropped:period, no spread	db:archaeological_culture	
 tarim-mummies	Tarim mummies	Q2002185	migration	prehistory			B	y	25	86	0.97	dropped:static local culture	db:archaeological_culture	
 domestication-of-the-horse	Domestication of the horse	Q468739	diffusion	prehistory	-3500	-1500	B	n	24	95	0.97	weak:poorly datable stages	scout:scout-prehistory,scout:scout-trade-and-technology	Horse domestication on Pontic steppe and spread across Eurasia
-peopling-of-australia	Peopling of Australia	Q2588711	migration	prehistory	-65000	-30000	B	n	17	67	0.97	blocked:before-timeline	scout:scout-prehistory	Sahul crossing from Sunda, spread around coasts and interior of Australia [article: Prehistory of Australia]
+peopling-of-australia	Peopling of Australia	Q2588711	migration	prehistory	-65000	-30000	B	n	17	67	0.97	todo	scout:scout-prehistory	Sahul crossing from Sunda, spread around coasts and interior of Australia [article: Prehistory of Australia]
 neolithic-europe	Neolithic Europe	Q1275904	diffusion	prehistory	-7000	-3000	B	n	17	68	0.97	todo	scout:scout-prehistory	Farming spread from Anatolia across the Balkans, Danube and Atlantic
 galatia	Galatia	Q26847	migration	prehistory	-280	-230	C	y	59	14	0.97	blocked:thin-article	scout:scout-prehistory	Celtic invasion of Anatolia and settlement
 amber-road	Amber Road	Q239574	trade_route	prehistory	-1600	200	C	y	52	16	0.97	todo	scout:scout-prehistory,scout:scout-trade-and-technology,db:trade_route	Baltic amber south along the Vistula and Oder to Carnuntum, Aquileia and the Mediterranean, Bronze Age to Roman times
-mousterian	Mousterian	Q259118	migration	prehistory	-313001	-31001	C	y	49	20	0.97	blocked:before-timeline	db:archaeological_culture	
+mousterian	Mousterian	Q259118	migration	prehistory	-313001	-31001	C	y	49	20	0.97	todo	db:archaeological_culture	
 cycladic-culture	Cycladic culture	Q318144	migration	prehistory	-3200	-1050	C	y	44	15	0.97	dropped:static local culture	db:archaeological_culture	
-magdalenian	Magdalenian	Q693549	diffusion	prehistory	-17000	-12000	C	n	42	29	0.97	blocked:before-timeline	scout:scout-prehistory	Recolonisation of northern Europe by Magdalenian hunters after the glacial maximum
+magdalenian	Magdalenian	Q693549	diffusion	prehistory	-17000	-12000	C	n	42	29	0.97	todo	scout:scout-prehistory	Recolonisation of northern Europe by Magdalenian hunters after the glacial maximum
 wari-culture	Wari culture	Q605340	expansion	prehistory	500	1000	C	y	37	19	0.97	weak:few datable stages	db:archaeological_culture	Wari expansion across the Peruvian highlands with road and colony sites
 liangzhu-culture	Liangzhu culture	Q1204909	migration	prehistory	-3400	-2300	C	y	35	26	0.97	dropped:static local culture	db:archaeological_culture	
-abbevillian	Abbevillian	Q306350	migration	prehistory	-600001	-400001	C	y	35	13	0.97	blocked:before-timeline	db:archaeological_culture	
-gravettian	Gravettian	Q756905	diffusion	prehistory	-33000	-22000	C	n	34	36	0.97	blocked:before-timeline	scout:scout-prehistory	Gravettian sites from Atlantic to Russian plain
+abbevillian	Abbevillian	Q306350	migration	prehistory	-600001	-400001	C	y	35	13	0.97	todo	db:archaeological_culture	
+gravettian	Gravettian	Q756905	diffusion	prehistory	-33000	-22000	C	n	34	36	0.97	todo	scout:scout-prehistory	Gravettian sites from Atlantic to Russian plain
 villanovan-culture	Villanovan culture	Q587309	migration	prehistory	-900	-720	C	y	34	24	0.97	dropped:static local culture	db:archaeological_culture	
-solutrean	Solutrean	Q1121344	diffusion	prehistory	-22000	-17000	C	y	33	16	0.97	blocked:before-timeline	scout:scout-prehistory,db:archaeological_culture	Solutrean culture in Franco-Cantabrian refugium
+solutrean	Solutrean	Q1121344	diffusion	prehistory	-22000	-17000	C	y	33	16	0.97	todo	scout:scout-prehistory,db:archaeological_culture	Solutrean culture in Franco-Cantabrian refugium
 chachapoya-culture	Chachapoya culture	Q752688	migration	prehistory	800	1470	C	y	33	26	0.97	dropped:static local culture	db:archaeological_culture	
 halaf-culture	Halaf culture	Q904998	migration	prehistory	-6100	-5100	C	y	33	13	0.97	blocked:thin-article	db:archaeological_culture	
 maykop-culture	Maykop culture	Q1257373	migration	prehistory	-3700	-3000	C	y	33	23	0.97	dropped:static local culture	db:archaeological_culture	
@@ -1139,11 +1139,11 @@ ong-son-culture	Đông Sơn culture	Q996912	migration	prehistory	-700	50	C	y	27	
 narva-culture	Narva culture	Q181459	migration	prehistory	-5300	-1750	C	y	27	11	0.97	blocked:thin-article	db:archaeological_culture	
 jemdet-nasr-period	Jemdet Nasr period	Q428101	migration	prehistory	-3100	-2900	C	y	27	16	0.97	dropped:static local culture	db:archaeological_culture	
 jastorf-culture	Jastorf culture	Q500099	migration	prehistory	-550	-1	C	y	27	9	0.97	blocked:thin-article	db:archaeological_culture	
-azilian	Azilian	Q793777	migration	prehistory	-12001	-8001	C	y	27	16	0.97	blocked:before-timeline	db:archaeological_culture	
+azilian	Azilian	Q793777	migration	prehistory	-12001	-8001	C	y	27	16	0.97	todo	db:archaeological_culture	
 maglemosian-culture	Maglemosian culture	Q928511	diffusion	prehistory	-9000	-6000	C	y	26	8	0.97	blocked:thin-article	scout:scout-prehistory,db:archaeological_culture	Mesolithic hunters of northern Europe and Doggerland
 karasuk-culture	Karasuk culture	Q129282	migration	prehistory	-1500	-800	C	y	26	36	0.97	dropped:static local culture	db:archaeological_culture	
 terramare-culture	Terramare culture	Q1410539	migration	prehistory	-1700	-1150	C	y	26	31	0.97	dropped:static local culture	db:archaeological_culture	
-chatelperronian	Châtelperronian	Q1090851	migration	prehistory	-36001	-31001	C	y	26	15	0.97	blocked:before-timeline	db:archaeological_culture	
+chatelperronian	Châtelperronian	Q1090851	migration	prehistory	-36001	-31001	C	y	26	15	0.97	todo	db:archaeological_culture	
 neo-hittite-states	Neo-Hittite states	Q770281	migration	prehistory	-1201	-701	C	y	26	27	0.97	dropped:static local culture	db:archaeological_culture	
 starcevo-culture	Starčevo culture	Q1483547	diffusion	prehistory	-6200	-5200	C	y	25	19	0.97	dropped:overlaps Neolithic Europe	scout:scout-prehistory,db:archaeological_culture	Early farmers in the Balkans and Danube
 botai-culture	Botai culture	Q279792	diffusion	prehistory	-3700	-3100	C	y	25	26	0.97	dropped:static local culture	scout:scout-prehistory,db:archaeological_culture	Early horse herders of Kazakhstan
@@ -1151,18 +1151,18 @@ dynasty-0	Dynasty 0	Q1484140	migration	prehistory	-3300	-3100	C	y	25	29	0.97	dro
 quimbaya	Quimbaya	Q958351	migration	prehistory	-100	1000	C	y	25	29	0.97	dropped:static local culture	db:archaeological_culture	
 globular-amphora-culture	Globular Amphora culture	Q218257	migration	prehistory	-3100	-2600	C	y	25	16	0.97	dropped:static local culture	db:archaeological_culture	
 przeworsk-culture	Przeworsk culture	Q1423912	migration	prehistory	-301	500	C	y	25	16	0.97	dropped:static local culture	db:archaeological_culture	
-monte-verde	Monte Verde	Q975775	migration	prehistory	-16000	-12000	C	n	24	38	0.97	blocked:before-timeline	scout:scout-prehistory	Early South American settlement and the southward spread of Paleo-Indians
+monte-verde	Monte Verde	Q975775	migration	prehistory	-16000	-12000	C	n	24	38	0.97	todo	scout:scout-prehistory	Early South American settlement and the southward spread of Paleo-Indians
 painted-grey-ware-culture	Painted Grey Ware culture	Q2525293	migration	prehistory	-1200	-700	C	y	24	19	0.97	dropped:static local culture	db:archaeological_culture	
-folsom-tradition	Folsom tradition	Q1257815	diffusion	prehistory	-10800	-10000	C	y	23	17	0.97	blocked:before-timeline	scout:scout-prehistory	Bison hunters of the Great Plains after Clovis
-ahrensburg-culture	Ahrensburg culture	Q402743	migration	prehistory	-12900	-11700	C	y	23	15	0.97	blocked:before-timeline	scout:scout-prehistory	Reindeer hunters spreading across the North European Plain
+folsom-tradition	Folsom tradition	Q1257815	diffusion	prehistory	-10800	-10000	C	y	23	17	0.97	todo	scout:scout-prehistory	Bison hunters of the Great Plains after Clovis
+ahrensburg-culture	Ahrensburg culture	Q402743	migration	prehistory	-12900	-11700	C	y	23	15	0.97	todo	scout:scout-prehistory	Reindeer hunters spreading across the North European Plain
 peiligang-culture	Peiligang culture	Q1193609	diffusion	prehistory	-7000	-5000	C	y	22	5	0.97	blocked:thin-article	scout:scout-prehistory	Early Chinese millet farming and Yangshao spread
-out-of-africa	Out of Africa	Q1756234	migration	prehistory	-70000	-40000	C	y	21	28	0.97	blocked:before-timeline	scout:scout-prehistory	Homo sapiens expansion from Africa
+out-of-africa	Out of Africa	Q1756234	migration	prehistory	-70000	-40000	C	y	21	28	0.97	dropped:QID is the Blixen novel; see early-human-migrations	scout:scout-prehistory	Homo sapiens expansion from Africa
 pre-pottery-neolithic	Pre-Pottery Neolithic	Q1190360	diffusion	prehistory	-10000	-6500	C	n	20	31	0.97	weak:overlaps Neolithic Europe	scout:scout-prehistory	Early farming villages across Levant and Anatolia
 paleo-eskimo	Paleo-Eskimo	Q2659059	migration	prehistory	-2500	1000	C	n	18	16	0.97	weak:overlaps Thule; thin stages	scout:scout-prehistory	Peopling of Arctic from Alaska to Greenland
 sahara-pump-theory	Sahara pump theory	Q2505359	migration	prehistory	-9000	-3000	C	n	17	15	0.97	weak:hypothesis, poorly datable	scout:scout-prehistory	Green Sahara and migrations out as it dried
 polynesian-navigation	Polynesian navigation	Q826781	exploration	prehistory	-1000	1300	C	n	15	61	0.97	dropped:duplicate of Polynesia	scout:scout-prehistory	Polynesian voyaging canoes settling Pacific islands
 archaic-period-in-the-americas	Archaic period in the Americas	Q632376	diffusion	prehistory	-8000	-1000	C	y	13	19	0.97	dropped:broad, no datable stages	scout:scout-prehistory	Archaic hunter-gatherer adaptation across the Americas [article: Archaic period (North America)]
-southern-dispersal	Southern dispersal	Q4455077	migration	prehistory	-70000	-50000	C	n	12	18	0.97	blocked:before-timeline	scout:scout-prehistory	Coastal route from Horn of Africa along Arabia, India to Southeast Asia
+southern-dispersal	Southern dispersal	Q4455077	migration	prehistory	-70000	-50000	C	n	12	18	0.97	todo	scout:scout-prehistory	Coastal route from Horn of Africa along Arabia, India to Southeast Asia
 pastoral-neolithic	Pastoral Neolithic	Q55780155	diffusion	prehistory	-3000	-1000	C	n	4	26	0.97	weak:poorly datable stages	scout:scout-prehistory	Herding spread through East Africa
 neolithic-british-isles	Neolithic British Isles	Q6993183	migration	prehistory	-4000	-2500	C	n	4	34	0.97	weak:few places	scout:scout-prehistory	Farmers arrive in Britain and Ireland
 islam	Islam	Q432	diffusion	religions-and-ideas	631		A	y	338	283	0.97	weak:very broad, overlaps Muslim conquests	db:religious_movement	Spread from Mecca across Arabia, Middle East, Africa, Asia
@@ -1173,7 +1173,7 @@ hinduism	Hinduism	Q9089	diffusion	religions-and-ideas			A	y	267	316	0.97	dropped
 judaism	Judaism	Q9268	diffusion	religions-and-ideas	-500		A	y	266	254	0.97	dropped:no clear spread arc	db:religious_movement	
 protestantism	Protestantism	Q23540	diffusion	religions-and-ideas	1517		A	y	183	281	0.97	todo	db:religious_movement	Reformation from Wittenberg to Switzerland, England, Scandinavia, Netherlands, 1517-1648
 taoism	Taoism	Q9598	diffusion	religions-and-ideas			A	y	176	217	0.97	dropped:no defined span	db:religious_movement	
-jainism	Jainism	Q9232	diffusion	religions-and-ideas	-84000000000		A	y	161	181	0.97	blocked:before-timeline	db:religious_movement	
+jainism	Jainism	Q9232	diffusion	religions-and-ideas	-84000000000		A	y	161	181	0.97	dropped:not a spread (mythic start date)	db:religious_movement	
 shia-islam	Shia Islam	Q9585	diffusion	religions-and-ideas	661		A	y	160	166	0.97	weak:thin, overlaps Islam	db:religious_movement	Early Shia split, Fatimids, Safavid conversion of Iran
 shinto	Shinto	Q812767	diffusion	religions-and-ideas			A	y	153	122	0.97	dropped:no spread, single country	db:religious_movement	
 bahai-faith	Baháʼí Faith	Q22679	diffusion	religions-and-ideas	1863		A	y	147	132	0.97	todo	db:religious_movement	Persia to Ottoman exile, Haifa, then missions to the West and world

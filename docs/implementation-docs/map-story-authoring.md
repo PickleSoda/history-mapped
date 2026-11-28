@@ -395,8 +395,11 @@ state="disrupted")`, `st.state("plague", area=hull_region(places, 160), intensit
 (name the capes and straits: there is no land avoidance) and densifies each leg
 along the great circle; `great_circle(a, b, n)`; `buffer_ring(pt, km)`;
 `hull_region(places, buffer_km)` (convex hull plus a buffer: a spread region
-grown from infected places); `merge_rings(...)`. Nothing may cross the
-antimeridian: show Pacific islands as points. Mark schematic hulls and inferred
+grown from infected places); `merge_rings(...)`. A route may cross the 180°
+meridian: longitudes stay in −180..180, so write the crossing as consecutive
+points either side (`[178, 20]` then `[-178, 21]`) and never bend a route the
+long way round the world. The helpers measure across the date line, and the
+player and the preview draw it the short way. Mark schematic hulls and inferred
 routes `conjectural`, and say in `uncertainty` that they are schematic.
 
 **Step entities.** `entities: [ent("Genoa", "Q1449", role="its galleys carried the plague", show=True)]`.

@@ -466,8 +466,13 @@ final class MapStoryWarnings
         }
         $local = function (array $q) use ($p): array {
             $lat = deg2rad((float) $p[1]);
+            // East the short way, so a line over the 180° meridian measures across it.
+            $dlon = (float) $q[0] - (float) $p[0];
+            if (abs($dlon) > 180) {
+                $dlon -= 360 * round($dlon / 360);
+            }
 
-            return [deg2rad($q[0] - $p[0]) * self::EARTH_R * cos($lat), deg2rad($q[1] - $p[1]) * self::EARTH_R];
+            return [deg2rad($dlon) * self::EARTH_R * cos($lat), deg2rad($q[1] - $p[1]) * self::EARTH_R];
         };
         $best = INF;
         for ($i = 0; $i + 1 < count($points); $i++) {

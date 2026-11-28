@@ -29,7 +29,7 @@ REPO = Path(__file__).resolve().parents[2]
 CATALOGUE = Path(__file__).resolve().parent / "catalogue.tsv"
 WORK = REPO / "output" / "map-stories" / "catalogue"
 STORIES = REPO / "api" / "resources" / "map-stories"
-TIMELINE_MIN = -10000  # web/src/lib/timeline/year.ts AXIS_MIN
+TIMELINE_MIN = -3_000_000  # web/src/lib/timeline/year.ts YEAR_MIN (logarithmic before -10,000)
 BATTLE_KINDS = ("battle", "naval_battle", "siege")
 #: Billed tokens (millions) per story, author + reviewer: wave 2 of 2026-11-28, and the pilot of the
 #: new tools (brief, cheatsheet --wide, strict gate; 4 wide stories). Battles were not piloted.
