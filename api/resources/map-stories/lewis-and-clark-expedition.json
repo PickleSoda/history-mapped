@@ -1,0 +1,6837 @@
+{
+ "schema": 3,
+ "slug": "lewis-and-clark-expedition",
+ "kind": "exploration",
+ "entity": {
+  "name": "Meriwether Lewis",
+  "wikidata": "Q313492"
+ },
+ "title": "The Lewis and Clark Expedition, 1804-1806",
+ "date_label": "1804-1806",
+ "year": 1804,
+ "period": {
+  "start": {
+   "year": 1804,
+   "month": 5
+  },
+  "end": {
+   "year": 1806,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   -103.0,
+   43.5
+  ],
+  "zoom": 3.7
+ },
+ "intro": "After the Louisiana Purchase of 1803, President Thomas Jefferson sent a small military party under\n        Captain Meriwether Lewis and Lieutenant William Clark to follow the Missouri to its source, cross the\n        mountains and find a practical route to the Pacific. The Corps of Discovery left Camp Dubois, Illinois,\n        on 14 May 1804, wintered with the Mandan, met the Shoshone on the far side of the Continental Divide,\n        came down the Columbia to the ocean and spent a second winter at Fort Clatsop. In 1806 they came back\n        by nearly the same road, divided to explore the Marias and Yellowstone rivers, and reached St. Louis\n        on 23 September. This map follows them step by step along the rivers and passes the sources name.",
+ "outcome": "The Corps returned with maps, specimens and knowledge of some two dozen peoples and gave the United States a claim to the Columbia country.",
+ "uncertainty": "Every river and trail line is reconstructed from named towns, passes and rivers on today's map, not\n        from the journals' day-by-day positions, so all routes are conjectural. The Two Medicine fight site, Dismal\n        Nitch, Camp Chopunnish, the Marias and Yellowstone junction points and all unit positions are approximate. The\n        two shaded areas are schematic, not borders. The sources vary on the size of the Corps (as many as 45\n        members), and place the reunion of Lewis and Clark near the Yellowstone's mouth on 11 August, with one\n        article putting it at Sanish, North Dakota. Sacagawea's illness is dated by the source to the Marias River\n        on 16 June, which sits oddly with the Great Falls date and is left loose. Dates of Lemhi Pass and the\n        Lolo crossing are given only as the sources round them.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Route west and home (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Return and 1806 split routes",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Area crossed (schematic)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#166534",
+   "label": "Camps, forts and passes",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Lewis and Clark Expedition - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lewis_and_Clark_Expedition",
+   "kind": "web"
+  },
+  {
+   "title": "Fort Mandan - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fort_Mandan",
+   "kind": "web"
+  },
+  {
+   "title": "Great Falls Portage - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Falls_Portage",
+   "kind": "web"
+  },
+  {
+   "title": "Lolo Pass - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lolo_Pass_(Idaho-Montana)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "us",
+   "name": "United States",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "corps",
+   "side": "us",
+   "kind": "expedition",
+   "label": "Corps of Discovery"
+  },
+  {
+   "id": "lewis",
+   "side": "us",
+   "kind": "group",
+   "label": "Lewis's party"
+  },
+  {
+   "id": "clark",
+   "side": "us",
+   "kind": "group",
+   "label": "Clark's party"
+  }
+ ],
+ "features": [
+  {
+   "id": "camp-dubois",
+   "kind": "site",
+   "label": "Camp Dubois",
+   "at": [
+    -90.10125,
+    38.80272
+   ],
+   "entity": {
+    "name": "Camp Dubois",
+    "wikidata": "Q2935211"
+   },
+   "active": false
+  },
+  {
+   "id": "st-charles",
+   "kind": "city",
+   "label": "St. Charles",
+   "at": [
+    -90.51167,
+    38.78861
+   ],
+   "active": false,
+   "side": "us",
+   "entity": {
+    "name": "St. Charles",
+    "wikidata": "Q773432"
+   }
+  },
+  {
+   "id": "st-louis",
+   "kind": "city",
+   "label": "St. Louis",
+   "at": [
+    -90.19944,
+    38.62639
+   ],
+   "active": false,
+   "side": "us",
+   "entity": {
+    "name": "St. Louis",
+    "wikidata": "Q38022"
+   }
+  },
+  {
+   "id": "floyd-bluff",
+   "kind": "site",
+   "label": "Floyd's Bluff: Sergeant Floyd buried",
+   "at": [
+    -96.40588,
+    42.49668
+   ],
+   "entity": {
+    "name": "Charles Floyd",
+    "wikidata": "Q1064378"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "fort-pierre",
+   "kind": "site",
+   "label": "Council with the Lakota (Bad River)",
+   "at": [
+    -100.37382,
+    44.35353
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "fort-mandan",
+   "kind": "site",
+   "label": "Fort Mandan",
+   "at": [
+    -101.28599,
+    47.29611
+   ],
+   "entity": {
+    "name": "Fort Mandan",
+    "wikidata": "Q1147514"
+   },
+   "active": false
+  },
+  {
+   "id": "great-falls",
+   "kind": "site",
+   "label": "Great Falls Portage",
+   "at": [
+    -111.15139,
+    47.53111
+   ],
+   "entity": {
+    "name": "Great Falls Portage",
+    "wikidata": "Q5599166"
+   },
+   "active": false
+  },
+  {
+   "id": "three-forks",
+   "kind": "site",
+   "label": "Three Forks",
+   "at": [
+    -111.55145,
+    45.89261
+   ],
+   "active": false
+  },
+  {
+   "id": "lemhi",
+   "kind": "pass",
+   "label": "Lemhi Pass",
+   "at": [
+    -113.445,
+    44.97417
+   ],
+   "active": false,
+   "side": "us",
+   "entity": {
+    "name": "Lemhi Pass",
+    "wikidata": "Q6521136"
+   }
+  },
+  {
+   "id": "travelers-rest",
+   "kind": "site",
+   "label": "Travelers' Rest",
+   "at": [
+    -114.08056,
+    46.73889
+   ],
+   "entity": {
+    "name": "Traveler's Rest",
+    "wikidata": "Q7835974"
+   },
+   "active": false
+  },
+  {
+   "id": "lolo-pass",
+   "kind": "pass",
+   "label": "Lolo Pass",
+   "at": [
+    -114.5803,
+    46.6354
+   ],
+   "active": false,
+   "side": "us",
+   "entity": {
+    "name": "Lolo Pass",
+    "wikidata": "Q452977"
+   }
+  },
+  {
+   "id": "dismal-nitch",
+   "kind": "site",
+   "label": "Dismal Nitch",
+   "at": [
+    -123.87,
+    46.25
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "cape-disappointment",
+   "kind": "site",
+   "label": "Cape Disappointment",
+   "at": [
+    -124.06221,
+    46.28869
+   ],
+   "active": false
+  },
+  {
+   "id": "fort-clatsop",
+   "kind": "site",
+   "label": "Fort Clatsop",
+   "at": [
+    -123.88028,
+    46.13361
+   ],
+   "entity": {
+    "name": "Fort Clatsop",
+    "wikidata": "Q1375324"
+   },
+   "active": false
+  },
+  {
+   "id": "camp-chopunnish",
+   "kind": "site",
+   "label": "Camp Chopunnish (approximate)",
+   "at": [
+    -116.03,
+    46.23
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "two-medicine",
+   "kind": "site",
+   "label": "Two Medicine fight (site approximate)",
+   "at": [
+    -112.3,
+    48.5
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "yellowstone-mouth",
+   "kind": "site",
+   "label": "Yellowstone-Missouri junction",
+   "at": [
+    -104.04,
+    47.99
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "outbound",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "The Corps' route west, 1804-05",
+   "line": [
+    [
+     -90.1012,
+     38.8027
+    ],
+    [
+     -90.12,
+     38.83
+    ],
+    [
+     -90.3,
+     38.82
+    ],
+    [
+     -90.5117,
+     38.7886
+    ],
+    [
+     -90.8213,
+     38.7632
+    ],
+    [
+     -91.1308,
+     38.737
+    ],
+    [
+     -91.44,
+     38.71
+    ],
+    [
+     -91.8054,
+     38.6406
+    ],
+    [
+     -92.17,
+     38.57
+    ],
+    [
+     -92.4542,
+     38.7703
+    ],
+    [
+     -92.74,
+     38.97
+    ],
+    [
+     -93.1989,
+     39.0052
+    ],
+    [
+     -93.6582,
+     39.0387
+    ],
+    [
+     -94.118,
+     39.0703
+    ],
+    [
+     -94.5781,
+     39.1001
+    ],
+    [
+     -94.7134,
+     39.4351
+    ],
+    [
+     -94.85,
+     39.77
+    ],
+    [
+     -95.0638,
+     40.0686
+    ],
+    [
+     -95.2796,
+     40.3667
+    ],
+    [
+     -95.4972,
+     40.6645
+    ],
+    [
+     -95.7168,
+     40.9618
+    ],
+    [
+     -95.9384,
+     41.2587
+    ],
+    [
+     -96.0536,
+     41.5684
+    ],
+    [
+     -96.1699,
+     41.878
+    ],
+    [
+     -96.2873,
+     42.1874
+    ],
+    [
+     -96.4059,
+     42.4967
+    ],
+    [
+     -96.7326,
+     42.6221
+    ],
+    [
+     -97.0606,
+     42.7465
+    ],
+    [
+     -97.39,
+     42.87
+    ],
+    [
+     -97.7732,
+     43.0606
+    ],
+    [
+     -98.1588,
+     43.2499
+    ],
+    [
+     -98.5468,
+     43.4379
+    ],
+    [
+     -98.9372,
+     43.6246
+    ],
+    [
+     -99.33,
+     43.81
+    ],
+    [
+     -99.6758,
+     43.9922
+    ],
+    [
+     -100.0237,
+     44.1734
+    ],
+    [
+     -100.3738,
+     44.3535
+    ],
+    [
+     -100.3876,
+     44.6502
+    ],
+    [
+     -100.4016,
+     44.9468
+    ],
+    [
+     -100.4157,
+     45.2434
+    ],
+    [
+     -100.43,
+     45.54
+    ],
+    [
+     -100.5191,
+     45.8267
+    ],
+    [
+     -100.6091,
+     46.1134
+    ],
+    [
+     -100.7,
+     46.4
+    ],
+    [
+     -100.7417,
+     46.6042
+    ],
+    [
+     -100.7837,
+     46.8083
+    ],
+    [
+     -101.0337,
+     47.0525
+    ],
+    [
+     -101.286,
+     47.2961
+    ],
+    [
+     -101.5424,
+     47.4233
+    ],
+    [
+     -101.8,
+     47.55
+    ],
+    [
+     -102.1662,
+     47.5845
+    ],
+    [
+     -102.5329,
+     47.6178
+    ],
+    [
+     -102.9,
+     47.65
+    ],
+    [
+     -103.2783,
+     47.7646
+    ],
+    [
+     -103.6583,
+     47.8779
+    ],
+    [
+     -104.04,
+     47.99
+    ],
+    [
+     -104.5119,
+     47.9959
+    ],
+    [
+     -104.9839,
+     47.9998
+    ],
+    [
+     -105.4559,
+     48.0018
+    ],
+    [
+     -105.928,
+     48.0019
+    ],
+    [
+     -106.4,
+     48.0
+    ],
+    [
+     -106.9019,
+     47.9543
+    ],
+    [
+     -107.4029,
+     47.9065
+    ],
+    [
+     -107.9029,
+     47.8565
+    ],
+    [
+     -108.402,
+     47.8043
+    ],
+    [
+     -108.9,
+     47.75
+    ],
+    [
+     -109.3046,
+     47.7696
+    ],
+    [
+     -109.7095,
+     47.7878
+    ],
+    [
+     -110.1146,
+     47.8046
+    ],
+    [
+     -110.52,
+     47.82
+    ],
+    [
+     -110.8366,
+     47.676
+    ],
+    [
+     -111.1514,
+     47.5311
+    ],
+    [
+     -111.3262,
+     47.3657
+    ],
+    [
+     -111.5,
+     47.2
+    ],
+    [
+     -111.7006,
+     47.0502
+    ],
+    [
+     -111.9,
+     46.9
+    ],
+    [
+     -111.8498,
+     46.65
+    ],
+    [
+     -111.8,
+     46.4
+    ],
+    [
+     -111.6752,
+     46.1464
+    ],
+    [
+     -111.5515,
+     45.8926
+    ],
+    [
+     -111.927,
+     45.6969
+    ],
+    [
+     -112.3,
+     45.5
+    ],
+    [
+     -112.4704,
+     45.3601
+    ],
+    [
+     -112.64,
+     45.22
+    ],
+    [
+     -112.85,
+     45.0
+    ],
+    [
+     -113.1476,
+     44.9875
+    ],
+    [
+     -113.445,
+     44.9742
+    ],
+    [
+     -113.7,
+     45.1
+    ],
+    [
+     -113.8243,
+     45.3951
+    ],
+    [
+     -113.95,
+     45.69
+    ],
+    [
+     -114.05,
+     46.0
+    ],
+    [
+     -114.15,
+     46.25
+    ],
+    [
+     -114.1154,
+     46.4945
+    ],
+    [
+     -114.0806,
+     46.7389
+    ],
+    [
+     -114.5803,
+     46.6354
+    ],
+    [
+     -114.9406,
+     46.5683
+    ],
+    [
+     -115.3,
+     46.5
+    ],
+    [
+     -115.6195,
+     46.4384
+    ],
+    [
+     -115.9382,
+     46.376
+    ],
+    [
+     -116.03,
+     46.23
+    ],
+    [
+     -116.2894,
+     46.3553
+    ],
+    [
+     -116.55,
+     46.48
+    ],
+    [
+     -117.0216,
+     46.4196
+    ],
+    [
+     -117.4,
+     46.2
+    ],
+    [
+     -117.9108,
+     46.1589
+    ],
+    [
+     -118.4208,
+     46.1156
+    ],
+    [
+     -118.93,
+     46.07
+    ],
+    [
+     -119.288,
+     45.9644
+    ],
+    [
+     -119.6447,
+     45.8578
+    ],
+    [
+     -120.0,
+     45.75
+    ],
+    [
+     -120.5004,
+     45.7011
+    ],
+    [
+     -121.0,
+     45.65
+    ],
+    [
+     -121.4498,
+     45.6759
+    ],
+    [
+     -121.9,
+     45.7
+    ],
+    [
+     -122.2855,
+     45.6256
+    ],
+    [
+     -122.67,
+     45.55
+    ],
+    [
+     -122.8093,
+     45.8451
+    ],
+    [
+     -122.95,
+     46.14
+    ],
+    [
+     -123.38,
+     46.2
+    ],
+    [
+     -123.87,
+     46.25
+    ],
+    [
+     -124.0622,
+     46.2887
+    ],
+    [
+     -123.8803,
+     46.1336
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "return-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Return to Travelers' Rest, 1806",
+   "line": [
+    [
+     -123.8803,
+     46.1336
+    ],
+    [
+     -123.38,
+     46.2
+    ],
+    [
+     -123.1415,
+     45.9838
+    ],
+    [
+     -122.9048,
+     45.7672
+    ],
+    [
+     -122.67,
+     45.55
+    ],
+    [
+     -122.2531,
+     45.5773
+    ],
+    [
+     -121.8357,
+     45.603
+    ],
+    [
+     -121.418,
+     45.6273
+    ],
+    [
+     -121.0,
+     45.65
+    ],
+    [
+     -120.6338,
+     45.6845
+    ],
+    [
+     -120.2671,
+     45.7178
+    ],
+    [
+     -119.9,
+     45.75
+    ],
+    [
+     -119.5779,
+     45.8576
+    ],
+    [
+     -119.2546,
+     45.9642
+    ],
+    [
+     -118.93,
+     46.07
+    ],
+    [
+     -118.4655,
+     46.1359
+    ],
+    [
+     -118.0,
+     46.2
+    ],
+    [
+     -117.5077,
+     46.2107
+    ],
+    [
+     -117.0153,
+     46.2192
+    ],
+    [
+     -116.5227,
+     46.2257
+    ],
+    [
+     -116.03,
+     46.23
+    ],
+    [
+     -115.9382,
+     46.376
+    ],
+    [
+     -115.6195,
+     46.4384
+    ],
+    [
+     -115.3,
+     46.5
+    ],
+    [
+     -114.9406,
+     46.5683
+    ],
+    [
+     -114.5803,
+     46.6354
+    ],
+    [
+     -114.0806,
+     46.7389
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "lewis-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Lewis: Great Falls and the Marias, 1806",
+   "line": [
+    [
+     -114.0806,
+     46.7389
+    ],
+    [
+     -113.6411,
+     46.8453
+    ],
+    [
+     -113.2,
+     46.95
+    ],
+    [
+     -112.8303,
+     46.9906
+    ],
+    [
+     -112.46,
+     47.03
+    ],
+    [
+     -112.0266,
+     47.1987
+    ],
+    [
+     -111.5903,
+     47.3657
+    ],
+    [
+     -111.1514,
+     47.5311
+    ],
+    [
+     -111.3249,
+     47.7657
+    ],
+    [
+     -111.5,
+     48.0
+    ],
+    [
+     -111.7493,
+     48.1503
+    ],
+    [
+     -112.0,
+     48.3
+    ],
+    [
+     -112.3,
+     48.5
+    ],
+    [
+     -112.0316,
+     48.334
+    ],
+    [
+     -111.7649,
+     48.1673
+    ],
+    [
+     -111.5,
+     48.0
+    ],
+    [
+     -111.0091,
+     47.911
+    ],
+    [
+     -110.52,
+     47.82
+    ],
+    [
+     -110.1146,
+     47.8046
+    ],
+    [
+     -109.7095,
+     47.7878
+    ],
+    [
+     -109.3046,
+     47.7696
+    ],
+    [
+     -108.9,
+     47.75
+    ],
+    [
+     -108.402,
+     47.8043
+    ],
+    [
+     -107.9029,
+     47.8565
+    ],
+    [
+     -107.4029,
+     47.9065
+    ],
+    [
+     -106.9019,
+     47.9543
+    ],
+    [
+     -106.4,
+     48.0
+    ],
+    [
+     -105.928,
+     48.0019
+    ],
+    [
+     -105.4559,
+     48.0018
+    ],
+    [
+     -104.9839,
+     47.9998
+    ],
+    [
+     -104.5119,
+     47.9959
+    ],
+    [
+     -104.04,
+     47.99
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "clark-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Clark: the Yellowstone, 1806",
+   "line": [
+    [
+     -114.0806,
+     46.7389
+    ],
+    [
+     -114.1154,
+     46.4945
+    ],
+    [
+     -114.15,
+     46.25
+    ],
+    [
+     -114.05,
+     46.0
+    ],
+    [
+     -113.95,
+     45.69
+    ],
+    [
+     -113.5109,
+     45.535
+    ],
+    [
+     -113.0742,
+     45.3783
+    ],
+    [
+     -112.64,
+     45.22
+    ],
+    [
+     -112.4704,
+     45.3601
+    ],
+    [
+     -112.3,
+     45.5
+    ],
+    [
+     -111.927,
+     45.6969
+    ],
+    [
+     -111.5515,
+     45.8926
+    ],
+    [
+     -111.2752,
+     45.7966
+    ],
+    [
+     -111.0,
+     45.7
+    ],
+    [
+     -110.56,
+     45.66
+    ],
+    [
+     -110.1487,
+     45.687
+    ],
+    [
+     -109.7371,
+     45.7124
+    ],
+    [
+     -109.3251,
+     45.7364
+    ],
+    [
+     -108.9127,
+     45.759
+    ],
+    [
+     -108.5,
+     45.78
+    ],
+    [
+     -108.2265,
+     45.886
+    ],
+    [
+     -107.952,
+     45.9914
+    ],
+    [
+     -107.5322,
+     46.0782
+    ],
+    [
+     -107.1111,
+     46.1635
+    ],
+    [
+     -106.6887,
+     46.2472
+    ],
+    [
+     -106.265,
+     46.3294
+    ],
+    [
+     -105.84,
+     46.41
+    ],
+    [
+     -105.4632,
+     46.6413
+    ],
+    [
+     -105.0832,
+     46.8713
+    ],
+    [
+     -104.7,
+     47.1
+    ],
+    [
+     -104.4825,
+     47.3971
+    ],
+    [
+     -104.2625,
+     47.6938
+    ],
+    [
+     -104.04,
+     47.99
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "home-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Down the Missouri to St. Louis, 1806",
+   "line": [
+    [
+     -104.04,
+     47.99
+    ],
+    [
+     -103.5759,
+     47.879
+    ],
+    [
+     -103.1139,
+     47.766
+    ],
+    [
+     -102.6538,
+     47.6513
+    ],
+    [
+     -102.1958,
+     47.5347
+    ],
+    [
+     -101.7399,
+     47.4163
+    ],
+    [
+     -101.286,
+     47.2961
+    ],
+    [
+     -101.0337,
+     47.0525
+    ],
+    [
+     -100.7837,
+     46.8083
+    ],
+    [
+     -100.7229,
+     46.4577
+    ],
+    [
+     -100.6629,
+     46.1071
+    ],
+    [
+     -100.6037,
+     45.7565
+    ],
+    [
+     -100.5451,
+     45.4058
+    ],
+    [
+     -100.4873,
+     45.055
+    ],
+    [
+     -100.4302,
+     44.7043
+    ],
+    [
+     -100.3738,
+     44.3535
+    ],
+    [
+     -99.966,
+     44.1741
+    ],
+    [
+     -99.5606,
+     43.9933
+    ],
+    [
+     -99.1578,
+     43.811
+    ],
+    [
+     -98.7574,
+     43.6273
+    ],
+    [
+     -98.3594,
+     43.4423
+    ],
+    [
+     -97.9639,
+     43.2558
+    ],
+    [
+     -97.5708,
+     43.068
+    ],
+    [
+     -97.1801,
+     42.8789
+    ],
+    [
+     -96.7918,
+     42.6884
+    ],
+    [
+     -96.4059,
+     42.4967
+    ],
+    [
+     -96.2873,
+     42.1874
+    ],
+    [
+     -96.1699,
+     41.878
+    ],
+    [
+     -96.0536,
+     41.5684
+    ],
+    [
+     -95.9384,
+     41.2587
+    ],
+    [
+     -95.7387,
+     40.9514
+    ],
+    [
+     -95.5408,
+     40.6436
+    ],
+    [
+     -95.3448,
+     40.3356
+    ],
+    [
+     -95.1505,
+     40.0272
+    ],
+    [
+     -94.958,
+     39.7185
+    ],
+    [
+     -94.7672,
+     39.4094
+    ],
+    [
+     -94.5781,
+     39.1001
+    ],
+    [
+     -94.1743,
+     39.0152
+    ],
+    [
+     -93.7715,
+     38.9289
+    ],
+    [
+     -93.3696,
+     38.8412
+    ],
+    [
+     -92.9687,
+     38.7522
+    ],
+    [
+     -92.5688,
+     38.6618
+    ],
+    [
+     -92.17,
+     38.57
+    ],
+    [
+     -91.7564,
+     38.6268
+    ],
+    [
+     -91.3421,
+     38.6822
+    ],
+    [
+     -90.9272,
+     38.7362
+    ],
+    [
+     -90.5117,
+     38.7886
+    ],
+    [
+     -90.1994,
+     38.6264
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "louisiana",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "The Missouri country (schematic)",
+   "area": [
+    [
+     -94.9326,
+     37.7535
+    ],
+    [
+     -95.2056,
+     37.7807
+    ],
+    [
+     -104.1554,
+     40.0667
+    ],
+    [
+     -104.5004,
+     40.2615
+    ],
+    [
+     -104.5912,
+     40.4999
+    ],
+    [
+     -104.6813,
+     48.7976
+    ],
+    [
+     -104.5698,
+     49.0489
+    ],
+    [
+     -104.3809,
+     49.1738
+    ],
+    [
+     -103.9973,
+     49.249
+    ],
+    [
+     -95.9277,
+     48.9471
+    ],
+    [
+     -95.6529,
+     48.8867
+    ],
+    [
+     -95.3729,
+     48.6719
+    ],
+    [
+     -90.9449,
+     40.3503
+    ],
+    [
+     -90.4261,
+     38.5114
+    ],
+    [
+     -90.5098,
+     38.2665
+    ],
+    [
+     -90.8505,
+     38.0662
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "far-west",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Country beyond the divide (schematic)",
+   "area": [
+    [
+     -113.6986,
+     46.8048
+    ],
+    [
+     -113.0685,
+     44.9318
+    ],
+    [
+     -113.1671,
+     44.7898
+    ],
+    [
+     -113.2893,
+     44.7281
+    ],
+    [
+     -113.5104,
+     44.7085
+    ],
+    [
+     -121.0304,
+     45.3811
+    ],
+    [
+     -123.9644,
+     45.8705
+    ],
+    [
+     -124.162,
+     45.9479
+    ],
+    [
+     -124.2694,
+     46.1421
+    ],
+    [
+     -124.1452,
+     46.3314
+    ],
+    [
+     -123.9391,
+     46.4001
+    ],
+    [
+     -114.0154,
+     47.0049
+    ],
+    [
+     -113.8131,
+     46.9371
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  }
+ ],
+ "steps": [
+  {
+   "id": "camp-dubois",
+   "title": "From Camp Dubois to St. Charles",
+   "time": "14-21 May 1804",
+   "narrative": "In 1803 Thomas Jefferson, newly the buyer of the Louisiana territory from France, commissioned an expedition to describe the new country, find a practical way across the continent and plant an American presence before European powers did. Captain Meriwether Lewis led it and invited his friend William Clark to share the command. The Corps of Discovery spent the winter at Camp Dubois on the Illinois side of the Mississippi. On 14 May 1804 Clark, with about thirty others, set off at four in the afternoon in a keelboat and two pirogues and went up the Missouri to St. Charles, where Lewis and ten more joined them six days later. On 21 May the whole company pushed off up the river.",
+   "positions": {
+    "corps": {
+     "at": [
+      -90.477057,
+      38.81559
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "corps",
+     "type": "explore",
+     "path": [
+      [
+       -90.10125,
+       38.80272
+      ],
+      [
+       -90.12,
+       38.83
+      ],
+      [
+       -90.3,
+       38.82
+      ],
+      [
+       -90.477057,
+       38.81559
+      ]
+     ],
+     "label": "keelboat and two pirogues",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -90.793649,
+      39.162448
+     ],
+     "text": "About 45 members at most",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1804,
+    "month": 5,
+    "day": 14,
+    "end": {
+     "year": 1804,
+     "month": 5,
+     "day": 21
+    }
+   },
+   "camera": {
+    "center": [
+     -91.0,
+     39.0
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "sponsor of the expedition",
+     "show": true
+    },
+    {
+     "name": "Louisiana Purchase",
+     "wikidata": "Q193155",
+     "role": "1803: the reason for the journey"
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "the company"
+    },
+    {
+     "name": "Thomas Jefferson",
+     "wikidata": "Q11812",
+     "role": "president; commissioned it"
+    },
+    {
+     "name": "Meriwether Lewis",
+     "wikidata": "Q313492",
+     "role": "captain"
+    },
+    {
+     "name": "William Clark",
+     "wikidata": "Q355348",
+     "role": "co-commander"
+    },
+    {
+     "name": "Camp Dubois",
+     "wikidata": "Q2935211",
+     "role": "winter camp, 1803-04"
+    },
+    {
+     "name": "St. Charles",
+     "wikidata": "Q773432",
+     "role": "Lewis joined, 20 May"
+    }
+   ],
+   "features": {
+    "outbound": {
+     "active": true,
+     "line": [
+      [
+       -90.1012,
+       38.8027
+      ],
+      [
+       -90.12,
+       38.83
+      ],
+      [
+       -90.3,
+       38.82
+      ],
+      [
+       -90.5117,
+       38.7886
+      ]
+     ]
+    },
+    "louisiana": {
+     "active": true
+    },
+    "camp-dubois": {
+     "active": true
+    },
+    "st-charles": {
+     "active": true
+    },
+    "st-louis": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "floyd",
+   "title": "Up the Missouri to the Great Plains",
+   "time": "May-August 1804",
+   "narrative": "From St. Charles the Corps worked the keelboat up the Missouri through what are now Kansas City and Omaha, making slow headway against the current. On 20 August Sergeant Charles Floyd died, apparently of a burst appendix, the only member lost on the whole journey. He was buried on a bluff by the river at what is now Sioux City, with a cedar post to mark the grave, and the Corps camped a mile upstream at a stream they named Floyd's River. In the last week of August they came to the edge of the Great Plains, a country of elk, deer, bison, pronghorn and beaver.",
+   "positions": {
+    "corps": {
+     "at": [
+      -96.479063,
+      42.460707
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "corps",
+     "type": "explore",
+     "path": [
+      [
+       -90.477057,
+       38.81559
+      ],
+      [
+       -91.44,
+       38.71
+      ],
+      [
+       -92.17,
+       38.57
+      ],
+      [
+       -92.74,
+       38.97
+      ],
+      [
+       -94.57814,
+       39.1001
+      ],
+      [
+       -94.85,
+       39.77
+      ],
+      [
+       -95.93838,
+       41.25875
+      ],
+      [
+       -96.479063,
+       42.460707
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -95.917992,
+      42.901374
+     ],
+     "text": "Floyd dies, 20 August: the only death",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1804,
+    "month": 5,
+    "day": 21,
+    "end": {
+     "year": 1804,
+     "month": 8,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     -94.0,
+     41.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Charles Floyd",
+     "wikidata": "Q1064378",
+     "role": "sergeant; died 20 August 1804"
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "working upriver"
+    },
+    {
+     "name": "Meriwether Lewis",
+     "wikidata": "Q313492",
+     "role": "captain"
+    },
+    {
+     "name": "William Clark",
+     "wikidata": "Q355348",
+     "role": "co-commander"
+    }
+   ],
+   "features": {
+    "outbound": {
+     "line": [
+      [
+       -90.1012,
+       38.8027
+      ],
+      [
+       -90.12,
+       38.83
+      ],
+      [
+       -90.3,
+       38.82
+      ],
+      [
+       -90.5117,
+       38.7886
+      ],
+      [
+       -90.8213,
+       38.7632
+      ],
+      [
+       -91.1308,
+       38.737
+      ],
+      [
+       -91.44,
+       38.71
+      ],
+      [
+       -91.8054,
+       38.6406
+      ],
+      [
+       -92.17,
+       38.57
+      ],
+      [
+       -92.4542,
+       38.7703
+      ],
+      [
+       -92.74,
+       38.97
+      ],
+      [
+       -93.1989,
+       39.0052
+      ],
+      [
+       -93.6582,
+       39.0387
+      ],
+      [
+       -94.118,
+       39.0703
+      ],
+      [
+       -94.5781,
+       39.1001
+      ],
+      [
+       -94.7134,
+       39.4351
+      ],
+      [
+       -94.85,
+       39.77
+      ],
+      [
+       -95.0638,
+       40.0686
+      ],
+      [
+       -95.2796,
+       40.3667
+      ],
+      [
+       -95.4972,
+       40.6645
+      ],
+      [
+       -95.7168,
+       40.9618
+      ],
+      [
+       -95.9384,
+       41.2587
+      ],
+      [
+       -96.0536,
+       41.5684
+      ],
+      [
+       -96.1699,
+       41.878
+      ],
+      [
+       -96.2873,
+       42.1874
+      ],
+      [
+       -96.4059,
+       42.4967
+      ]
+     ]
+    },
+    "floyd-bluff": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "lakota",
+   "title": "Tension with the Lakota",
+   "time": "September 1804",
+   "narrative": "Earlier travellers had warned that the Teton Sioux, the Lakota, meant to hold the Missouri against free trade. The Corps met them near the mouth of the Bad River, at today's Fort Pierre. When the Americans thought a horse had been stolen, the council went badly: chiefs including Black Buffalo and the Partisan asked for tribute, warriors seized the boat's oar, and on 25 September Clark drew his sword while Lewis had the men present arms. Black Buffalo ordered his warriors back and the captains bought passage with more gifts and tobacco. The Corps then pushed upriver to the Arikara villages.",
+   "positions": {
+    "corps": {
+     "at": [
+      -100.424129,
+      44.299571
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "corps",
+     "type": "explore",
+     "path": [
+      [
+       -96.479063,
+       42.460707
+      ],
+      [
+       -97.39,
+       42.87
+      ],
+      [
+       -99.33,
+       43.81
+      ],
+      [
+       -100.424129,
+       44.299571
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -101.254224,
+      44.713258
+     ],
+     "text": "Black Buffalo calms the warriors, 25 Sept",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1804,
+    "month": 9,
+    "day": 1,
+    "end": {
+     "year": 1804,
+     "month": 9,
+     "day": 28
+    }
+   },
+   "camera": {
+    "center": [
+     -99.0,
+     44.5
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "held the council"
+    },
+    {
+     "name": "Meriwether Lewis",
+     "wikidata": "Q313492",
+     "role": "gave the order to present arms"
+    },
+    {
+     "name": "William Clark",
+     "wikidata": "Q355348",
+     "role": "drew his sword"
+    }
+   ],
+   "features": {
+    "floyd-bluff": {
+     "state": null
+    },
+    "outbound": {
+     "line": [
+      [
+       -90.1012,
+       38.8027
+      ],
+      [
+       -90.12,
+       38.83
+      ],
+      [
+       -90.3,
+       38.82
+      ],
+      [
+       -90.5117,
+       38.7886
+      ],
+      [
+       -90.8213,
+       38.7632
+      ],
+      [
+       -91.1308,
+       38.737
+      ],
+      [
+       -91.44,
+       38.71
+      ],
+      [
+       -91.8054,
+       38.6406
+      ],
+      [
+       -92.17,
+       38.57
+      ],
+      [
+       -92.4542,
+       38.7703
+      ],
+      [
+       -92.74,
+       38.97
+      ],
+      [
+       -93.1989,
+       39.0052
+      ],
+      [
+       -93.6582,
+       39.0387
+      ],
+      [
+       -94.118,
+       39.0703
+      ],
+      [
+       -94.5781,
+       39.1001
+      ],
+      [
+       -94.7134,
+       39.4351
+      ],
+      [
+       -94.85,
+       39.77
+      ],
+      [
+       -95.0638,
+       40.0686
+      ],
+      [
+       -95.2796,
+       40.3667
+      ],
+      [
+       -95.4972,
+       40.6645
+      ],
+      [
+       -95.7168,
+       40.9618
+      ],
+      [
+       -95.9384,
+       41.2587
+      ],
+      [
+       -96.0536,
+       41.5684
+      ],
+      [
+       -96.1699,
+       41.878
+      ],
+      [
+       -96.2873,
+       42.1874
+      ],
+      [
+       -96.4059,
+       42.4967
+      ],
+      [
+       -96.7326,
+       42.6221
+      ],
+      [
+       -97.0606,
+       42.7465
+      ],
+      [
+       -97.39,
+       42.87
+      ],
+      [
+       -97.7732,
+       43.0606
+      ],
+      [
+       -98.1588,
+       43.2499
+      ],
+      [
+       -98.5468,
+       43.4379
+      ],
+      [
+       -98.9372,
+       43.6246
+      ],
+      [
+       -99.33,
+       43.81
+      ],
+      [
+       -99.6758,
+       43.9922
+      ],
+      [
+       -100.0237,
+       44.1734
+      ],
+      [
+       -100.3738,
+       44.3535
+      ]
+     ]
+    },
+    "fort-pierre": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "fort-mandan",
+   "title": "Winter at Fort Mandan",
+   "time": "Winter 1804 - April 1805",
+   "narrative": "The Corps built Fort Mandan for the winter near today's Washburn, North Dakota, in Mandan country. The Mandan chiefs came to council and peace was sealed with a ceremonial pipe. There the captains met the French-Canadian trader Toussaint Charbonneau and his young Shoshone wife Sacagawea, and Charbonneau became an interpreter. Sacagawea gave birth to Jean Baptiste on 11 February 1805, perhaps at the fort. The men repaired gear and dried meat, Clark drew a map from what the chief Sheheke told him, and before they left on 7 April the keelboat went back to St. Louis with specimens and a report on the peoples of the Missouri.",
+   "positions": {
+    "corps": {
+     "at": [
+      -101.325771,
+      47.26913
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "corps",
+     "type": "explore",
+     "path": [
+      [
+       -100.424129,
+       44.299571
+      ],
+      [
+       -100.43,
+       45.54
+      ],
+      [
+       -100.7,
+       46.4
+      ],
+      [
+       -100.78374,
+       46.80833
+      ],
+      [
+       -101.325771,
+       47.26913
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -102.479409,
+      46.756518
+     ],
+     "text": "Keelboat sent home with specimens, April 1805",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1804,
+    "month": 10,
+    "end": {
+     "year": 1805,
+     "month": 4,
+     "day": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -100.8,
+     47.0
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Fort Mandan",
+     "wikidata": "Q1147514",
+     "role": "winter quarters"
+    },
+    {
+     "name": "Sacagawea",
+     "wikidata": "Q238960",
+     "role": "joined with Charbonneau"
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "wintering"
+    }
+   ],
+   "features": {
+    "fort-pierre": {
+     "state": null
+    },
+    "outbound": {
+     "line": [
+      [
+       -90.1012,
+       38.8027
+      ],
+      [
+       -90.12,
+       38.83
+      ],
+      [
+       -90.3,
+       38.82
+      ],
+      [
+       -90.5117,
+       38.7886
+      ],
+      [
+       -90.8213,
+       38.7632
+      ],
+      [
+       -91.1308,
+       38.737
+      ],
+      [
+       -91.44,
+       38.71
+      ],
+      [
+       -91.8054,
+       38.6406
+      ],
+      [
+       -92.17,
+       38.57
+      ],
+      [
+       -92.4542,
+       38.7703
+      ],
+      [
+       -92.74,
+       38.97
+      ],
+      [
+       -93.1989,
+       39.0052
+      ],
+      [
+       -93.6582,
+       39.0387
+      ],
+      [
+       -94.118,
+       39.0703
+      ],
+      [
+       -94.5781,
+       39.1001
+      ],
+      [
+       -94.7134,
+       39.4351
+      ],
+      [
+       -94.85,
+       39.77
+      ],
+      [
+       -95.0638,
+       40.0686
+      ],
+      [
+       -95.2796,
+       40.3667
+      ],
+      [
+       -95.4972,
+       40.6645
+      ],
+      [
+       -95.7168,
+       40.9618
+      ],
+      [
+       -95.9384,
+       41.2587
+      ],
+      [
+       -96.0536,
+       41.5684
+      ],
+      [
+       -96.1699,
+       41.878
+      ],
+      [
+       -96.2873,
+       42.1874
+      ],
+      [
+       -96.4059,
+       42.4967
+      ],
+      [
+       -96.7326,
+       42.6221
+      ],
+      [
+       -97.0606,
+       42.7465
+      ],
+      [
+       -97.39,
+       42.87
+      ],
+      [
+       -97.7732,
+       43.0606
+      ],
+      [
+       -98.1588,
+       43.2499
+      ],
+      [
+       -98.5468,
+       43.4379
+      ],
+      [
+       -98.9372,
+       43.6246
+      ],
+      [
+       -99.33,
+       43.81
+      ],
+      [
+       -99.6758,
+       43.9922
+      ],
+      [
+       -100.0237,
+       44.1734
+      ],
+      [
+       -100.3738,
+       44.3535
+      ],
+      [
+       -100.3876,
+       44.6502
+      ],
+      [
+       -100.4016,
+       44.9468
+      ],
+      [
+       -100.4157,
+       45.2434
+      ],
+      [
+       -100.43,
+       45.54
+      ],
+      [
+       -100.5191,
+       45.8267
+      ],
+      [
+       -100.6091,
+       46.1134
+      ],
+      [
+       -100.7,
+       46.4
+      ],
+      [
+       -100.7417,
+       46.6042
+      ],
+      [
+       -100.7837,
+       46.8083
+      ],
+      [
+       -101.0337,
+       47.0525
+      ],
+      [
+       -101.286,
+       47.2961
+      ]
+     ]
+    },
+    "fort-mandan": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "great-falls",
+   "title": "The Great Falls portage",
+   "time": "April-July 1805",
+   "narrative": "From Fort Mandan the party went on westward in canoes and pirogues over water no American had documented. They reached the Great Falls of the Missouri on 13 June 1805; Hidatsa friends had warned of them, and Lewis went ahead to scout the cascades. Clark chose a portage route that began up Belt Creek, and the boats were hauled on crude wagons built on the spot. The carry was about eighteen miles and took thirty-one days. The party's large pirogue was left behind, two canoes were built to replace it, and the Corps went on upstream on 15 July. Around these weeks Sacagawea fell dangerously ill and recovered after drinking mineral water.",
+   "positions": {
+    "corps": {
+     "at": [
+      -111.191349,
+      47.50413
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "corps",
+     "type": "explore",
+     "path": [
+      [
+       -101.325771,
+       47.26913
+      ],
+      [
+       -101.8,
+       47.55
+      ],
+      [
+       -102.9,
+       47.65
+      ],
+      [
+       -104.04,
+       47.99
+      ],
+      [
+       -106.4,
+       48.0
+      ],
+      [
+       -108.9,
+       47.75
+      ],
+      [
+       -110.52,
+       47.82
+      ],
+      [
+       -111.191349,
+       47.50413
+      ]
+     ],
+     "label": "west of the known maps",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -113.282513,
+      46.721722
+     ],
+     "text": "Portage 13 June - 15 July",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1805,
+    "month": 4,
+    "day": 7,
+    "end": {
+     "year": 1805,
+     "month": 7,
+     "day": 15
+    }
+   },
+   "camera": {
+    "center": [
+     -107.0,
+     47.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Great Falls Portage",
+     "wikidata": "Q5599166",
+     "role": "18 miles in 31 days"
+    },
+    {
+     "name": "Sacagawea",
+     "wikidata": "Q238960",
+     "role": "interpreter; fell ill"
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "portaging"
+    }
+   ],
+   "features": {
+    "outbound": {
+     "line": [
+      [
+       -90.1012,
+       38.8027
+      ],
+      [
+       -90.12,
+       38.83
+      ],
+      [
+       -90.3,
+       38.82
+      ],
+      [
+       -90.5117,
+       38.7886
+      ],
+      [
+       -90.8213,
+       38.7632
+      ],
+      [
+       -91.1308,
+       38.737
+      ],
+      [
+       -91.44,
+       38.71
+      ],
+      [
+       -91.8054,
+       38.6406
+      ],
+      [
+       -92.17,
+       38.57
+      ],
+      [
+       -92.4542,
+       38.7703
+      ],
+      [
+       -92.74,
+       38.97
+      ],
+      [
+       -93.1989,
+       39.0052
+      ],
+      [
+       -93.6582,
+       39.0387
+      ],
+      [
+       -94.118,
+       39.0703
+      ],
+      [
+       -94.5781,
+       39.1001
+      ],
+      [
+       -94.7134,
+       39.4351
+      ],
+      [
+       -94.85,
+       39.77
+      ],
+      [
+       -95.0638,
+       40.0686
+      ],
+      [
+       -95.2796,
+       40.3667
+      ],
+      [
+       -95.4972,
+       40.6645
+      ],
+      [
+       -95.7168,
+       40.9618
+      ],
+      [
+       -95.9384,
+       41.2587
+      ],
+      [
+       -96.0536,
+       41.5684
+      ],
+      [
+       -96.1699,
+       41.878
+      ],
+      [
+       -96.2873,
+       42.1874
+      ],
+      [
+       -96.4059,
+       42.4967
+      ],
+      [
+       -96.7326,
+       42.6221
+      ],
+      [
+       -97.0606,
+       42.7465
+      ],
+      [
+       -97.39,
+       42.87
+      ],
+      [
+       -97.7732,
+       43.0606
+      ],
+      [
+       -98.1588,
+       43.2499
+      ],
+      [
+       -98.5468,
+       43.4379
+      ],
+      [
+       -98.9372,
+       43.6246
+      ],
+      [
+       -99.33,
+       43.81
+      ],
+      [
+       -99.6758,
+       43.9922
+      ],
+      [
+       -100.0237,
+       44.1734
+      ],
+      [
+       -100.3738,
+       44.3535
+      ],
+      [
+       -100.3876,
+       44.6502
+      ],
+      [
+       -100.4016,
+       44.9468
+      ],
+      [
+       -100.4157,
+       45.2434
+      ],
+      [
+       -100.43,
+       45.54
+      ],
+      [
+       -100.5191,
+       45.8267
+      ],
+      [
+       -100.6091,
+       46.1134
+      ],
+      [
+       -100.7,
+       46.4
+      ],
+      [
+       -100.7417,
+       46.6042
+      ],
+      [
+       -100.7837,
+       46.8083
+      ],
+      [
+       -101.0337,
+       47.0525
+      ],
+      [
+       -101.286,
+       47.2961
+      ],
+      [
+       -101.5424,
+       47.4233
+      ],
+      [
+       -101.8,
+       47.55
+      ],
+      [
+       -102.1662,
+       47.5845
+      ],
+      [
+       -102.5329,
+       47.6178
+      ],
+      [
+       -102.9,
+       47.65
+      ],
+      [
+       -103.2783,
+       47.7646
+      ],
+      [
+       -103.6583,
+       47.8779
+      ],
+      [
+       -104.04,
+       47.99
+      ],
+      [
+       -104.5119,
+       47.9959
+      ],
+      [
+       -104.9839,
+       47.9998
+      ],
+      [
+       -105.4559,
+       48.0018
+      ],
+      [
+       -105.928,
+       48.0019
+      ],
+      [
+       -106.4,
+       48.0
+      ],
+      [
+       -106.9019,
+       47.9543
+      ],
+      [
+       -107.4029,
+       47.9065
+      ],
+      [
+       -107.9029,
+       47.8565
+      ],
+      [
+       -108.402,
+       47.8043
+      ],
+      [
+       -108.9,
+       47.75
+      ],
+      [
+       -109.3046,
+       47.7696
+      ],
+      [
+       -109.7095,
+       47.7878
+      ],
+      [
+       -110.1146,
+       47.8046
+      ],
+      [
+       -110.52,
+       47.82
+      ],
+      [
+       -110.8366,
+       47.676
+      ],
+      [
+       -111.1514,
+       47.5311
+      ]
+     ]
+    },
+    "great-falls": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "lemhi",
+   "title": "Across the divide at Lemhi Pass",
+   "time": "July-August 1805",
+   "narrative": "Above the falls the river led south through the mountains to the Three Forks and then up the Beaverhead toward its headwaters. The Corps crossed the Continental Divide near Lemhi Pass, on the Montana-Idaho line at 2,247 metres, into the Shoshone country where Sacagawea had been born. Her presence, a woman with an infant, reassured the nations they met and she helped with diplomacy, though scholars stress she was an interpreter and not the expedition's guide. Beyond the pass the waters ran west toward the Columbia.",
+   "positions": {
+    "corps": {
+     "at": [
+      -113.508563,
+      45.00115
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "corps",
+     "type": "explore",
+     "path": [
+      [
+       -111.191349,
+       47.50413
+      ],
+      [
+       -111.5,
+       47.2
+      ],
+      [
+       -111.9,
+       46.9
+      ],
+      [
+       -111.8,
+       46.4
+      ],
+      [
+       -111.55145,
+       45.89261
+      ],
+      [
+       -112.3,
+       45.5
+      ],
+      [
+       -112.64,
+       45.22
+      ],
+      [
+       -112.85,
+       45.0
+      ],
+      [
+       -113.508563,
+       45.00115
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -112.555119,
+      44.704374
+     ],
+     "text": "Waters beyond the pass run west",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1805,
+    "month": 7,
+    "day": 16,
+    "end": {
+     "year": 1805,
+     "month": 8,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     -112.5,
+     45.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Lemhi Pass",
+     "wikidata": "Q6521136",
+     "role": "the Continental Divide crossed"
+    },
+    {
+     "name": "Shoshone",
+     "wikidata": "Q26774",
+     "role": "Sacagawea's people"
+    },
+    {
+     "name": "Sacagawea",
+     "wikidata": "Q238960",
+     "role": "interpreter"
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "crossing the divide"
+    }
+   ],
+   "features": {
+    "great-falls": {
+     "state": null
+    },
+    "outbound": {
+     "line": [
+      [
+       -90.1012,
+       38.8027
+      ],
+      [
+       -90.12,
+       38.83
+      ],
+      [
+       -90.3,
+       38.82
+      ],
+      [
+       -90.5117,
+       38.7886
+      ],
+      [
+       -90.8213,
+       38.7632
+      ],
+      [
+       -91.1308,
+       38.737
+      ],
+      [
+       -91.44,
+       38.71
+      ],
+      [
+       -91.8054,
+       38.6406
+      ],
+      [
+       -92.17,
+       38.57
+      ],
+      [
+       -92.4542,
+       38.7703
+      ],
+      [
+       -92.74,
+       38.97
+      ],
+      [
+       -93.1989,
+       39.0052
+      ],
+      [
+       -93.6582,
+       39.0387
+      ],
+      [
+       -94.118,
+       39.0703
+      ],
+      [
+       -94.5781,
+       39.1001
+      ],
+      [
+       -94.7134,
+       39.4351
+      ],
+      [
+       -94.85,
+       39.77
+      ],
+      [
+       -95.0638,
+       40.0686
+      ],
+      [
+       -95.2796,
+       40.3667
+      ],
+      [
+       -95.4972,
+       40.6645
+      ],
+      [
+       -95.7168,
+       40.9618
+      ],
+      [
+       -95.9384,
+       41.2587
+      ],
+      [
+       -96.0536,
+       41.5684
+      ],
+      [
+       -96.1699,
+       41.878
+      ],
+      [
+       -96.2873,
+       42.1874
+      ],
+      [
+       -96.4059,
+       42.4967
+      ],
+      [
+       -96.7326,
+       42.6221
+      ],
+      [
+       -97.0606,
+       42.7465
+      ],
+      [
+       -97.39,
+       42.87
+      ],
+      [
+       -97.7732,
+       43.0606
+      ],
+      [
+       -98.1588,
+       43.2499
+      ],
+      [
+       -98.5468,
+       43.4379
+      ],
+      [
+       -98.9372,
+       43.6246
+      ],
+      [
+       -99.33,
+       43.81
+      ],
+      [
+       -99.6758,
+       43.9922
+      ],
+      [
+       -100.0237,
+       44.1734
+      ],
+      [
+       -100.3738,
+       44.3535
+      ],
+      [
+       -100.3876,
+       44.6502
+      ],
+      [
+       -100.4016,
+       44.9468
+      ],
+      [
+       -100.4157,
+       45.2434
+      ],
+      [
+       -100.43,
+       45.54
+      ],
+      [
+       -100.5191,
+       45.8267
+      ],
+      [
+       -100.6091,
+       46.1134
+      ],
+      [
+       -100.7,
+       46.4
+      ],
+      [
+       -100.7417,
+       46.6042
+      ],
+      [
+       -100.7837,
+       46.8083
+      ],
+      [
+       -101.0337,
+       47.0525
+      ],
+      [
+       -101.286,
+       47.2961
+      ],
+      [
+       -101.5424,
+       47.4233
+      ],
+      [
+       -101.8,
+       47.55
+      ],
+      [
+       -102.1662,
+       47.5845
+      ],
+      [
+       -102.5329,
+       47.6178
+      ],
+      [
+       -102.9,
+       47.65
+      ],
+      [
+       -103.2783,
+       47.7646
+      ],
+      [
+       -103.6583,
+       47.8779
+      ],
+      [
+       -104.04,
+       47.99
+      ],
+      [
+       -104.5119,
+       47.9959
+      ],
+      [
+       -104.9839,
+       47.9998
+      ],
+      [
+       -105.4559,
+       48.0018
+      ],
+      [
+       -105.928,
+       48.0019
+      ],
+      [
+       -106.4,
+       48.0
+      ],
+      [
+       -106.9019,
+       47.9543
+      ],
+      [
+       -107.4029,
+       47.9065
+      ],
+      [
+       -107.9029,
+       47.8565
+      ],
+      [
+       -108.402,
+       47.8043
+      ],
+      [
+       -108.9,
+       47.75
+      ],
+      [
+       -109.3046,
+       47.7696
+      ],
+      [
+       -109.7095,
+       47.7878
+      ],
+      [
+       -110.1146,
+       47.8046
+      ],
+      [
+       -110.52,
+       47.82
+      ],
+      [
+       -110.8366,
+       47.676
+      ],
+      [
+       -111.1514,
+       47.5311
+      ],
+      [
+       -111.3262,
+       47.3657
+      ],
+      [
+       -111.5,
+       47.2
+      ],
+      [
+       -111.7006,
+       47.0502
+      ],
+      [
+       -111.9,
+       46.9
+      ],
+      [
+       -111.8498,
+       46.65
+      ],
+      [
+       -111.8,
+       46.4
+      ],
+      [
+       -111.6752,
+       46.1464
+      ],
+      [
+       -111.5515,
+       45.8926
+      ],
+      [
+       -111.927,
+       45.6969
+      ],
+      [
+       -112.3,
+       45.5
+      ],
+      [
+       -112.4704,
+       45.3601
+      ],
+      [
+       -112.64,
+       45.22
+      ],
+      [
+       -112.85,
+       45.0
+      ],
+      [
+       -113.1476,
+       44.9875
+      ],
+      [
+       -113.445,
+       44.9742
+      ]
+     ]
+    },
+    "lemhi": {
+     "active": true
+    },
+    "three-forks": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "lolo",
+   "title": "Over the Bitterroots by the Lolo Trail",
+   "time": "September 1805",
+   "narrative": "The Corps went north through the Bitterroot valley to Travelers' Rest, where they stopped from 9 to 11 September, then took the Lolo Trail over the Bitterroot Range. The trail, the old route of the Nez Perce between the Bitterroot valley and Weippe Prairie, was followed under the guidance of Old Toby of the Shoshone through early snow. Lolo Pass, at 1,595 metres, is its highest point. The crossing was made in snow, and the Corps came down on foot and then took to canoes on the Clearwater, the first of the river legs that would carry them to the sea.",
+   "positions": {
+    "corps": {
+     "at": [
+      -115.899085,
+      46.34903
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "corps",
+     "type": "explore",
+     "path": [
+      [
+       -113.508563,
+       45.00115
+      ],
+      [
+       -113.7,
+       45.1
+      ],
+      [
+       -113.95,
+       45.69
+      ],
+      [
+       -114.05,
+       46.0
+      ],
+      [
+       -114.15,
+       46.25
+      ],
+      [
+       -114.08056,
+       46.73889
+      ],
+      [
+       -114.5803,
+       46.6354
+      ],
+      [
+       -115.3,
+       46.5
+      ],
+      [
+       -115.899085,
+       46.34903
+      ]
+     ],
+     "label": "Old Toby of the Shoshone guides",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -114.318351,
+      46.275672
+     ],
+     "text": "Snowbound crossing on foot",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1805,
+    "month": 9,
+    "day": 9,
+    "end": {
+     "year": 1805,
+     "month": 10,
+     "day": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -115.5,
+     46.5
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Traveler's Rest",
+     "wikidata": "Q7835974",
+     "role": "9-11 September 1805"
+    },
+    {
+     "name": "Lolo Pass",
+     "wikidata": "Q452977",
+     "role": "highest point of the Lolo Trail"
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "crossing the Bitterroots"
+    }
+   ],
+   "features": {
+    "lemhi": {
+     "state": null
+    },
+    "three-forks": {
+     "state": null
+    },
+    "outbound": {
+     "line": [
+      [
+       -90.1012,
+       38.8027
+      ],
+      [
+       -90.12,
+       38.83
+      ],
+      [
+       -90.3,
+       38.82
+      ],
+      [
+       -90.5117,
+       38.7886
+      ],
+      [
+       -90.8213,
+       38.7632
+      ],
+      [
+       -91.1308,
+       38.737
+      ],
+      [
+       -91.44,
+       38.71
+      ],
+      [
+       -91.8054,
+       38.6406
+      ],
+      [
+       -92.17,
+       38.57
+      ],
+      [
+       -92.4542,
+       38.7703
+      ],
+      [
+       -92.74,
+       38.97
+      ],
+      [
+       -93.1989,
+       39.0052
+      ],
+      [
+       -93.6582,
+       39.0387
+      ],
+      [
+       -94.118,
+       39.0703
+      ],
+      [
+       -94.5781,
+       39.1001
+      ],
+      [
+       -94.7134,
+       39.4351
+      ],
+      [
+       -94.85,
+       39.77
+      ],
+      [
+       -95.0638,
+       40.0686
+      ],
+      [
+       -95.2796,
+       40.3667
+      ],
+      [
+       -95.4972,
+       40.6645
+      ],
+      [
+       -95.7168,
+       40.9618
+      ],
+      [
+       -95.9384,
+       41.2587
+      ],
+      [
+       -96.0536,
+       41.5684
+      ],
+      [
+       -96.1699,
+       41.878
+      ],
+      [
+       -96.2873,
+       42.1874
+      ],
+      [
+       -96.4059,
+       42.4967
+      ],
+      [
+       -96.7326,
+       42.6221
+      ],
+      [
+       -97.0606,
+       42.7465
+      ],
+      [
+       -97.39,
+       42.87
+      ],
+      [
+       -97.7732,
+       43.0606
+      ],
+      [
+       -98.1588,
+       43.2499
+      ],
+      [
+       -98.5468,
+       43.4379
+      ],
+      [
+       -98.9372,
+       43.6246
+      ],
+      [
+       -99.33,
+       43.81
+      ],
+      [
+       -99.6758,
+       43.9922
+      ],
+      [
+       -100.0237,
+       44.1734
+      ],
+      [
+       -100.3738,
+       44.3535
+      ],
+      [
+       -100.3876,
+       44.6502
+      ],
+      [
+       -100.4016,
+       44.9468
+      ],
+      [
+       -100.4157,
+       45.2434
+      ],
+      [
+       -100.43,
+       45.54
+      ],
+      [
+       -100.5191,
+       45.8267
+      ],
+      [
+       -100.6091,
+       46.1134
+      ],
+      [
+       -100.7,
+       46.4
+      ],
+      [
+       -100.7417,
+       46.6042
+      ],
+      [
+       -100.7837,
+       46.8083
+      ],
+      [
+       -101.0337,
+       47.0525
+      ],
+      [
+       -101.286,
+       47.2961
+      ],
+      [
+       -101.5424,
+       47.4233
+      ],
+      [
+       -101.8,
+       47.55
+      ],
+      [
+       -102.1662,
+       47.5845
+      ],
+      [
+       -102.5329,
+       47.6178
+      ],
+      [
+       -102.9,
+       47.65
+      ],
+      [
+       -103.2783,
+       47.7646
+      ],
+      [
+       -103.6583,
+       47.8779
+      ],
+      [
+       -104.04,
+       47.99
+      ],
+      [
+       -104.5119,
+       47.9959
+      ],
+      [
+       -104.9839,
+       47.9998
+      ],
+      [
+       -105.4559,
+       48.0018
+      ],
+      [
+       -105.928,
+       48.0019
+      ],
+      [
+       -106.4,
+       48.0
+      ],
+      [
+       -106.9019,
+       47.9543
+      ],
+      [
+       -107.4029,
+       47.9065
+      ],
+      [
+       -107.9029,
+       47.8565
+      ],
+      [
+       -108.402,
+       47.8043
+      ],
+      [
+       -108.9,
+       47.75
+      ],
+      [
+       -109.3046,
+       47.7696
+      ],
+      [
+       -109.7095,
+       47.7878
+      ],
+      [
+       -110.1146,
+       47.8046
+      ],
+      [
+       -110.52,
+       47.82
+      ],
+      [
+       -110.8366,
+       47.676
+      ],
+      [
+       -111.1514,
+       47.5311
+      ],
+      [
+       -111.3262,
+       47.3657
+      ],
+      [
+       -111.5,
+       47.2
+      ],
+      [
+       -111.7006,
+       47.0502
+      ],
+      [
+       -111.9,
+       46.9
+      ],
+      [
+       -111.8498,
+       46.65
+      ],
+      [
+       -111.8,
+       46.4
+      ],
+      [
+       -111.6752,
+       46.1464
+      ],
+      [
+       -111.5515,
+       45.8926
+      ],
+      [
+       -111.927,
+       45.6969
+      ],
+      [
+       -112.3,
+       45.5
+      ],
+      [
+       -112.4704,
+       45.3601
+      ],
+      [
+       -112.64,
+       45.22
+      ],
+      [
+       -112.85,
+       45.0
+      ],
+      [
+       -113.1476,
+       44.9875
+      ],
+      [
+       -113.445,
+       44.9742
+      ],
+      [
+       -113.7,
+       45.1
+      ],
+      [
+       -113.8243,
+       45.3951
+      ],
+      [
+       -113.95,
+       45.69
+      ],
+      [
+       -114.05,
+       46.0
+      ],
+      [
+       -114.15,
+       46.25
+      ],
+      [
+       -114.1154,
+       46.4945
+      ],
+      [
+       -114.0806,
+       46.7389
+      ],
+      [
+       -114.5803,
+       46.6354
+      ],
+      [
+       -114.9406,
+       46.5683
+      ],
+      [
+       -115.3,
+       46.5
+      ],
+      [
+       -115.6195,
+       46.4384
+      ],
+      [
+       -115.9382,
+       46.376
+      ]
+     ]
+    },
+    "travelers-rest": {
+     "active": true
+    },
+    "lolo-pass": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "columbia",
+   "title": "Down the Clearwater, Snake and Columbia",
+   "time": "October-November 1805",
+   "narrative": "In canoes the Corps ran down the Clearwater to the Snake and the Snake to the Columbia, past Celilo Falls and the confluence with the Willamette at today's Portland. On the lower river they used William Broughton's 1792 notes and maps to find their way, and the sight of Mount Hood and other volcanoes told them they were nearing the coast. On 7 November 1805 they sighted the Pacific Ocean for the first time and reached the shore about two weeks later.",
+   "positions": {
+    "corps": {
+     "at": [
+      -123.34102,
+      46.17302
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "corps",
+     "type": "explore",
+     "path": [
+      [
+       -115.899085,
+       46.34903
+      ],
+      [
+       -116.03,
+       46.23
+      ],
+      [
+       -116.55,
+       46.48
+      ],
+      [
+       -117.02161,
+       46.41959
+      ],
+      [
+       -117.4,
+       46.2
+      ],
+      [
+       -118.93,
+       46.07
+      ],
+      [
+       -120.0,
+       45.75
+      ],
+      [
+       -121.0,
+       45.65
+      ],
+      [
+       -121.9,
+       45.7
+      ],
+      [
+       -122.67,
+       45.55
+      ],
+      [
+       -122.95,
+       46.14
+      ],
+      [
+       -123.34102,
+       46.17302
+      ]
+     ],
+     "label": "Pacific sighted 7 Nov",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -121.899469,
+      44.920476
+     ],
+     "text": "Mount Hood in sight",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1805,
+    "month": 10,
+    "day": 8,
+    "end": {
+     "year": 1805,
+     "month": 11,
+     "day": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -120.5,
+     46.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "descending to the Pacific"
+    },
+    {
+     "name": "William Clark",
+     "wikidata": "Q355348",
+     "role": "mapped the river"
+    }
+   ],
+   "features": {
+    "travelers-rest": {
+     "state": null
+    },
+    "lolo-pass": {
+     "state": null
+    },
+    "outbound": {
+     "line": [
+      [
+       -90.1012,
+       38.8027
+      ],
+      [
+       -90.12,
+       38.83
+      ],
+      [
+       -90.3,
+       38.82
+      ],
+      [
+       -90.5117,
+       38.7886
+      ],
+      [
+       -90.8213,
+       38.7632
+      ],
+      [
+       -91.1308,
+       38.737
+      ],
+      [
+       -91.44,
+       38.71
+      ],
+      [
+       -91.8054,
+       38.6406
+      ],
+      [
+       -92.17,
+       38.57
+      ],
+      [
+       -92.4542,
+       38.7703
+      ],
+      [
+       -92.74,
+       38.97
+      ],
+      [
+       -93.1989,
+       39.0052
+      ],
+      [
+       -93.6582,
+       39.0387
+      ],
+      [
+       -94.118,
+       39.0703
+      ],
+      [
+       -94.5781,
+       39.1001
+      ],
+      [
+       -94.7134,
+       39.4351
+      ],
+      [
+       -94.85,
+       39.77
+      ],
+      [
+       -95.0638,
+       40.0686
+      ],
+      [
+       -95.2796,
+       40.3667
+      ],
+      [
+       -95.4972,
+       40.6645
+      ],
+      [
+       -95.7168,
+       40.9618
+      ],
+      [
+       -95.9384,
+       41.2587
+      ],
+      [
+       -96.0536,
+       41.5684
+      ],
+      [
+       -96.1699,
+       41.878
+      ],
+      [
+       -96.2873,
+       42.1874
+      ],
+      [
+       -96.4059,
+       42.4967
+      ],
+      [
+       -96.7326,
+       42.6221
+      ],
+      [
+       -97.0606,
+       42.7465
+      ],
+      [
+       -97.39,
+       42.87
+      ],
+      [
+       -97.7732,
+       43.0606
+      ],
+      [
+       -98.1588,
+       43.2499
+      ],
+      [
+       -98.5468,
+       43.4379
+      ],
+      [
+       -98.9372,
+       43.6246
+      ],
+      [
+       -99.33,
+       43.81
+      ],
+      [
+       -99.6758,
+       43.9922
+      ],
+      [
+       -100.0237,
+       44.1734
+      ],
+      [
+       -100.3738,
+       44.3535
+      ],
+      [
+       -100.3876,
+       44.6502
+      ],
+      [
+       -100.4016,
+       44.9468
+      ],
+      [
+       -100.4157,
+       45.2434
+      ],
+      [
+       -100.43,
+       45.54
+      ],
+      [
+       -100.5191,
+       45.8267
+      ],
+      [
+       -100.6091,
+       46.1134
+      ],
+      [
+       -100.7,
+       46.4
+      ],
+      [
+       -100.7417,
+       46.6042
+      ],
+      [
+       -100.7837,
+       46.8083
+      ],
+      [
+       -101.0337,
+       47.0525
+      ],
+      [
+       -101.286,
+       47.2961
+      ],
+      [
+       -101.5424,
+       47.4233
+      ],
+      [
+       -101.8,
+       47.55
+      ],
+      [
+       -102.1662,
+       47.5845
+      ],
+      [
+       -102.5329,
+       47.6178
+      ],
+      [
+       -102.9,
+       47.65
+      ],
+      [
+       -103.2783,
+       47.7646
+      ],
+      [
+       -103.6583,
+       47.8779
+      ],
+      [
+       -104.04,
+       47.99
+      ],
+      [
+       -104.5119,
+       47.9959
+      ],
+      [
+       -104.9839,
+       47.9998
+      ],
+      [
+       -105.4559,
+       48.0018
+      ],
+      [
+       -105.928,
+       48.0019
+      ],
+      [
+       -106.4,
+       48.0
+      ],
+      [
+       -106.9019,
+       47.9543
+      ],
+      [
+       -107.4029,
+       47.9065
+      ],
+      [
+       -107.9029,
+       47.8565
+      ],
+      [
+       -108.402,
+       47.8043
+      ],
+      [
+       -108.9,
+       47.75
+      ],
+      [
+       -109.3046,
+       47.7696
+      ],
+      [
+       -109.7095,
+       47.7878
+      ],
+      [
+       -110.1146,
+       47.8046
+      ],
+      [
+       -110.52,
+       47.82
+      ],
+      [
+       -110.8366,
+       47.676
+      ],
+      [
+       -111.1514,
+       47.5311
+      ],
+      [
+       -111.3262,
+       47.3657
+      ],
+      [
+       -111.5,
+       47.2
+      ],
+      [
+       -111.7006,
+       47.0502
+      ],
+      [
+       -111.9,
+       46.9
+      ],
+      [
+       -111.8498,
+       46.65
+      ],
+      [
+       -111.8,
+       46.4
+      ],
+      [
+       -111.6752,
+       46.1464
+      ],
+      [
+       -111.5515,
+       45.8926
+      ],
+      [
+       -111.927,
+       45.6969
+      ],
+      [
+       -112.3,
+       45.5
+      ],
+      [
+       -112.4704,
+       45.3601
+      ],
+      [
+       -112.64,
+       45.22
+      ],
+      [
+       -112.85,
+       45.0
+      ],
+      [
+       -113.1476,
+       44.9875
+      ],
+      [
+       -113.445,
+       44.9742
+      ],
+      [
+       -113.7,
+       45.1
+      ],
+      [
+       -113.8243,
+       45.3951
+      ],
+      [
+       -113.95,
+       45.69
+      ],
+      [
+       -114.05,
+       46.0
+      ],
+      [
+       -114.15,
+       46.25
+      ],
+      [
+       -114.1154,
+       46.4945
+      ],
+      [
+       -114.0806,
+       46.7389
+      ],
+      [
+       -114.5803,
+       46.6354
+      ],
+      [
+       -114.9406,
+       46.5683
+      ],
+      [
+       -115.3,
+       46.5
+      ],
+      [
+       -115.6195,
+       46.4384
+      ],
+      [
+       -115.9382,
+       46.376
+      ],
+      [
+       -116.03,
+       46.23
+      ],
+      [
+       -116.2894,
+       46.3553
+      ],
+      [
+       -116.55,
+       46.48
+      ],
+      [
+       -117.0216,
+       46.4196
+      ],
+      [
+       -117.4,
+       46.2
+      ],
+      [
+       -117.9108,
+       46.1589
+      ],
+      [
+       -118.4208,
+       46.1156
+      ],
+      [
+       -118.93,
+       46.07
+      ],
+      [
+       -119.288,
+       45.9644
+      ],
+      [
+       -119.6447,
+       45.8578
+      ],
+      [
+       -120.0,
+       45.75
+      ],
+      [
+       -120.5004,
+       45.7011
+      ],
+      [
+       -121.0,
+       45.65
+      ],
+      [
+       -121.4498,
+       45.6759
+      ],
+      [
+       -121.9,
+       45.7
+      ],
+      [
+       -122.2855,
+       45.6256
+      ],
+      [
+       -122.67,
+       45.55
+      ],
+      [
+       -122.8093,
+       45.8451
+      ],
+      [
+       -122.95,
+       46.14
+      ],
+      [
+       -123.38,
+       46.2
+      ]
+     ]
+    },
+    "far-west": {
+     "active": true,
+     "area": [
+      [
+       -113.6986,
+       46.8048
+      ],
+      [
+       -113.0685,
+       44.9318
+      ],
+      [
+       -113.1671,
+       44.7898
+      ],
+      [
+       -113.2893,
+       44.7281
+      ],
+      [
+       -113.5104,
+       44.7085
+      ],
+      [
+       -121.0304,
+       45.3811
+      ],
+      [
+       -123.9644,
+       45.8705
+      ],
+      [
+       -124.162,
+       45.9479
+      ],
+      [
+       -124.2694,
+       46.1421
+      ],
+      [
+       -124.1452,
+       46.3314
+      ],
+      [
+       -123.9391,
+       46.4001
+      ],
+      [
+       -114.0154,
+       47.0049
+      ],
+      [
+       -113.8131,
+       46.9371
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "clatsop",
+   "title": "Fort Clatsop",
+   "time": "November 1805 - March 1806",
+   "narrative": "The party faced a second bitter winter, camped on the north side of the Columbia in a storm-wracked place Clark called Dismal Nitch. Elk, their main food, had retreated and they could not buy enough from their neighbours. On 24 November a majority voted to move to the south side near today's Astoria, and Sacagawea and York, enslaved by Clark, took part in the vote. They built Fort Clatsop two miles up the Netul River, partly to claim an American presence. Lewis filled his journals with botany; the men suffered colds and influenza. Chinook told them of trading ships, among them Captain Samuel Hill's, but no direct contact was made.",
+   "positions": {
+    "corps": {
+     "at": [
+      -123.919213,
+      46.151596
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "corps",
+     "type": "explore",
+     "path": [
+      [
+       -123.34102,
+       46.17302
+      ],
+      [
+       -123.87,
+       46.25
+      ],
+      [
+       -124.06221,
+       46.28869
+      ],
+      [
+       -123.919213,
+       46.151596
+      ]
+     ],
+     "label": "north shore, then south",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -124.052072,
+      46.411878
+     ],
+     "text": "Vote to cross the river, 24 Nov",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1805,
+    "month": 11,
+    "day": 8,
+    "end": {
+     "year": 1806,
+     "month": 3,
+     "day": 22
+    }
+   },
+   "camera": {
+    "center": [
+     -123.6,
+     46.1
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Fort Clatsop",
+     "wikidata": "Q1375324",
+     "role": "winter quarters, 1805-06"
+    },
+    {
+     "name": "Sacagawea",
+     "wikidata": "Q238960",
+     "role": "voted on the site"
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "wintering"
+    }
+   ],
+   "features": {
+    "outbound": {
+     "line": [
+      [
+       -90.1012,
+       38.8027
+      ],
+      [
+       -90.12,
+       38.83
+      ],
+      [
+       -90.3,
+       38.82
+      ],
+      [
+       -90.5117,
+       38.7886
+      ],
+      [
+       -90.8213,
+       38.7632
+      ],
+      [
+       -91.1308,
+       38.737
+      ],
+      [
+       -91.44,
+       38.71
+      ],
+      [
+       -91.8054,
+       38.6406
+      ],
+      [
+       -92.17,
+       38.57
+      ],
+      [
+       -92.4542,
+       38.7703
+      ],
+      [
+       -92.74,
+       38.97
+      ],
+      [
+       -93.1989,
+       39.0052
+      ],
+      [
+       -93.6582,
+       39.0387
+      ],
+      [
+       -94.118,
+       39.0703
+      ],
+      [
+       -94.5781,
+       39.1001
+      ],
+      [
+       -94.7134,
+       39.4351
+      ],
+      [
+       -94.85,
+       39.77
+      ],
+      [
+       -95.0638,
+       40.0686
+      ],
+      [
+       -95.2796,
+       40.3667
+      ],
+      [
+       -95.4972,
+       40.6645
+      ],
+      [
+       -95.7168,
+       40.9618
+      ],
+      [
+       -95.9384,
+       41.2587
+      ],
+      [
+       -96.0536,
+       41.5684
+      ],
+      [
+       -96.1699,
+       41.878
+      ],
+      [
+       -96.2873,
+       42.1874
+      ],
+      [
+       -96.4059,
+       42.4967
+      ],
+      [
+       -96.7326,
+       42.6221
+      ],
+      [
+       -97.0606,
+       42.7465
+      ],
+      [
+       -97.39,
+       42.87
+      ],
+      [
+       -97.7732,
+       43.0606
+      ],
+      [
+       -98.1588,
+       43.2499
+      ],
+      [
+       -98.5468,
+       43.4379
+      ],
+      [
+       -98.9372,
+       43.6246
+      ],
+      [
+       -99.33,
+       43.81
+      ],
+      [
+       -99.6758,
+       43.9922
+      ],
+      [
+       -100.0237,
+       44.1734
+      ],
+      [
+       -100.3738,
+       44.3535
+      ],
+      [
+       -100.3876,
+       44.6502
+      ],
+      [
+       -100.4016,
+       44.9468
+      ],
+      [
+       -100.4157,
+       45.2434
+      ],
+      [
+       -100.43,
+       45.54
+      ],
+      [
+       -100.5191,
+       45.8267
+      ],
+      [
+       -100.6091,
+       46.1134
+      ],
+      [
+       -100.7,
+       46.4
+      ],
+      [
+       -100.7417,
+       46.6042
+      ],
+      [
+       -100.7837,
+       46.8083
+      ],
+      [
+       -101.0337,
+       47.0525
+      ],
+      [
+       -101.286,
+       47.2961
+      ],
+      [
+       -101.5424,
+       47.4233
+      ],
+      [
+       -101.8,
+       47.55
+      ],
+      [
+       -102.1662,
+       47.5845
+      ],
+      [
+       -102.5329,
+       47.6178
+      ],
+      [
+       -102.9,
+       47.65
+      ],
+      [
+       -103.2783,
+       47.7646
+      ],
+      [
+       -103.6583,
+       47.8779
+      ],
+      [
+       -104.04,
+       47.99
+      ],
+      [
+       -104.5119,
+       47.9959
+      ],
+      [
+       -104.9839,
+       47.9998
+      ],
+      [
+       -105.4559,
+       48.0018
+      ],
+      [
+       -105.928,
+       48.0019
+      ],
+      [
+       -106.4,
+       48.0
+      ],
+      [
+       -106.9019,
+       47.9543
+      ],
+      [
+       -107.4029,
+       47.9065
+      ],
+      [
+       -107.9029,
+       47.8565
+      ],
+      [
+       -108.402,
+       47.8043
+      ],
+      [
+       -108.9,
+       47.75
+      ],
+      [
+       -109.3046,
+       47.7696
+      ],
+      [
+       -109.7095,
+       47.7878
+      ],
+      [
+       -110.1146,
+       47.8046
+      ],
+      [
+       -110.52,
+       47.82
+      ],
+      [
+       -110.8366,
+       47.676
+      ],
+      [
+       -111.1514,
+       47.5311
+      ],
+      [
+       -111.3262,
+       47.3657
+      ],
+      [
+       -111.5,
+       47.2
+      ],
+      [
+       -111.7006,
+       47.0502
+      ],
+      [
+       -111.9,
+       46.9
+      ],
+      [
+       -111.8498,
+       46.65
+      ],
+      [
+       -111.8,
+       46.4
+      ],
+      [
+       -111.6752,
+       46.1464
+      ],
+      [
+       -111.5515,
+       45.8926
+      ],
+      [
+       -111.927,
+       45.6969
+      ],
+      [
+       -112.3,
+       45.5
+      ],
+      [
+       -112.4704,
+       45.3601
+      ],
+      [
+       -112.64,
+       45.22
+      ],
+      [
+       -112.85,
+       45.0
+      ],
+      [
+       -113.1476,
+       44.9875
+      ],
+      [
+       -113.445,
+       44.9742
+      ],
+      [
+       -113.7,
+       45.1
+      ],
+      [
+       -113.8243,
+       45.3951
+      ],
+      [
+       -113.95,
+       45.69
+      ],
+      [
+       -114.05,
+       46.0
+      ],
+      [
+       -114.15,
+       46.25
+      ],
+      [
+       -114.1154,
+       46.4945
+      ],
+      [
+       -114.0806,
+       46.7389
+      ],
+      [
+       -114.5803,
+       46.6354
+      ],
+      [
+       -114.9406,
+       46.5683
+      ],
+      [
+       -115.3,
+       46.5
+      ],
+      [
+       -115.6195,
+       46.4384
+      ],
+      [
+       -115.9382,
+       46.376
+      ],
+      [
+       -116.03,
+       46.23
+      ],
+      [
+       -116.2894,
+       46.3553
+      ],
+      [
+       -116.55,
+       46.48
+      ],
+      [
+       -117.0216,
+       46.4196
+      ],
+      [
+       -117.4,
+       46.2
+      ],
+      [
+       -117.9108,
+       46.1589
+      ],
+      [
+       -118.4208,
+       46.1156
+      ],
+      [
+       -118.93,
+       46.07
+      ],
+      [
+       -119.288,
+       45.9644
+      ],
+      [
+       -119.6447,
+       45.8578
+      ],
+      [
+       -120.0,
+       45.75
+      ],
+      [
+       -120.5004,
+       45.7011
+      ],
+      [
+       -121.0,
+       45.65
+      ],
+      [
+       -121.4498,
+       45.6759
+      ],
+      [
+       -121.9,
+       45.7
+      ],
+      [
+       -122.2855,
+       45.6256
+      ],
+      [
+       -122.67,
+       45.55
+      ],
+      [
+       -122.8093,
+       45.8451
+      ],
+      [
+       -122.95,
+       46.14
+      ],
+      [
+       -123.38,
+       46.2
+      ],
+      [
+       -123.87,
+       46.25
+      ],
+      [
+       -124.0622,
+       46.2887
+      ],
+      [
+       -123.8803,
+       46.1336
+      ]
+     ]
+    },
+    "fort-clatsop": {
+     "active": true,
+     "state": "founded"
+    },
+    "dismal-nitch": {
+     "active": true
+    },
+    "cape-disappointment": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "homeward",
+   "title": "Homeward up the Columbia",
+   "time": "23 March - June 1806",
+   "narrative": "On 23 March 1806, once the stormy weather had eased, the Corps left Fort Clatsop and began the journey home by canoe up the Columbia and then overland. Before leaving, Clark gave the Chinook a letter for the next ship's captain, the same Hill, who took it to Canton and had it forwarded, so that Jefferson received it before the explorers came back. At Camp Chopunnish on the north bank of the Clearwater in Idaho the men bought sixty-five horses, but snow still lay on the Bitterroots and blocked the crossing for weeks. On 11 April the Corps' dog Seaman was stolen and retrieved.",
+   "positions": {
+    "corps": {
+     "at": [
+      -116.069001,
+      46.25698
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "corps",
+     "type": "explore",
+     "path": [
+      [
+       -123.919213,
+       46.151596
+      ],
+      [
+       -123.38,
+       46.2
+      ],
+      [
+       -122.67,
+       45.55
+      ],
+      [
+       -121.0,
+       45.65
+      ],
+      [
+       -119.9,
+       45.75
+      ],
+      [
+       -118.93,
+       46.07
+      ],
+      [
+       -118.0,
+       46.2
+      ],
+      [
+       -116.069001,
+       46.25698
+      ]
+     ],
+     "label": "65 horses bought",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -117.460041,
+      45.78034
+     ],
+     "text": "Seaman stolen and recovered, 11 April",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 3,
+    "day": 23,
+    "end": {
+     "year": 1806,
+     "month": 6,
+     "day": 28
+    }
+   },
+   "camera": {
+    "center": [
+     -119.5,
+     46.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Fort Clatsop",
+     "wikidata": "Q1375324",
+     "role": "left 23 March 1806"
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "starting home"
+    },
+    {
+     "name": "Thomas Jefferson",
+     "wikidata": "Q11812",
+     "role": "got Clark's letter early"
+    }
+   ],
+   "features": {
+    "fort-clatsop": {
+     "state": null
+    },
+    "dismal-nitch": {
+     "state": null
+    },
+    "cape-disappointment": {
+     "state": null
+    },
+    "camp-chopunnish": {
+     "active": true
+    },
+    "return-route": {
+     "active": true,
+     "line": [
+      [
+       -123.8803,
+       46.1336
+      ],
+      [
+       -123.38,
+       46.2
+      ],
+      [
+       -123.1415,
+       45.9838
+      ],
+      [
+       -122.9048,
+       45.7672
+      ],
+      [
+       -122.67,
+       45.55
+      ],
+      [
+       -122.2531,
+       45.5773
+      ],
+      [
+       -121.8357,
+       45.603
+      ],
+      [
+       -121.418,
+       45.6273
+      ],
+      [
+       -121.0,
+       45.65
+      ],
+      [
+       -120.6338,
+       45.6845
+      ],
+      [
+       -120.2671,
+       45.7178
+      ],
+      [
+       -119.9,
+       45.75
+      ],
+      [
+       -119.5779,
+       45.8576
+      ],
+      [
+       -119.2546,
+       45.9642
+      ],
+      [
+       -118.93,
+       46.07
+      ],
+      [
+       -118.4655,
+       46.1359
+      ],
+      [
+       -118.0,
+       46.2
+      ],
+      [
+       -117.5077,
+       46.2107
+      ],
+      [
+       -117.0153,
+       46.2192
+      ],
+      [
+       -116.5227,
+       46.2257
+      ],
+      [
+       -116.03,
+       46.23
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "split",
+   "title": "The Corps divides at Travelers' Rest",
+   "time": "30 June - 3 July 1806",
+   "narrative": "Back over the Lolo Trail the Corps reached Travelers' Rest again from 30 June to 3 July. Here Lewis and Clark parted, planning to explore more of the country before meeting at the junction of the Yellowstone and the Missouri. Lewis went north to the Marias River, to study the country, with a few men. Clark turned south, retracing the route through the mountains toward the Three Forks, to reach the Yellowstone River and follow it down. The two parties kept apart until they reunited in August.",
+   "positions": {
+    "corps": {
+     "at": [
+      -114.08056,
+      46.702917
+     ],
+     "state": "hidden"
+    },
+    "lewis": {
+     "at": [
+      -111.217988,
+      47.50413
+     ]
+    },
+    "clark": {
+     "at": [
+      -111.590214,
+      45.91959
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "corps",
+     "type": "explore",
+     "path": [
+      [
+       -116.069001,
+       46.25698
+      ],
+      [
+       -115.93819,
+       46.37601
+      ],
+      [
+       -115.3,
+       46.5
+      ],
+      [
+       -114.5803,
+       46.6354
+      ],
+      [
+       -114.08056,
+       46.702917
+      ]
+     ],
+     "label": "over the Lolo Trail",
+     "conjectural": true
+    },
+    {
+     "unit": "lewis",
+     "type": "explore",
+     "path": [
+      [
+       -114.02807,
+       46.756876
+      ],
+      [
+       -113.2,
+       46.95
+      ],
+      [
+       -112.46,
+       47.03
+      ],
+      [
+       -111.217988,
+       47.50413
+      ]
+     ],
+     "label": "to the Great Falls",
+     "conjectural": true
+    },
+    {
+     "unit": "clark",
+     "type": "explore",
+     "path": [
+      [
+       -114.13305,
+       46.720904
+      ],
+      [
+       -114.15,
+       46.25
+      ],
+      [
+       -114.05,
+       46.0
+      ],
+      [
+       -113.95,
+       45.69
+      ],
+      [
+       -112.64,
+       45.22
+      ],
+      [
+       -112.3,
+       45.5
+      ],
+      [
+       -111.590214,
+       45.91959
+      ]
+     ],
+     "label": "south to the Three Forks",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -115.26159,
+      47.098618
+     ],
+     "text": "Lewis and Clark divide the Corps",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 6,
+    "day": 30,
+    "end": {
+     "year": 1806,
+     "month": 7,
+     "day": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -112.5,
+     46.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Traveler's Rest",
+     "wikidata": "Q7835974",
+     "role": "the Corps split here, 1806"
+    },
+    {
+     "name": "Meriwether Lewis",
+     "wikidata": "Q313492",
+     "role": "to the Marias River"
+    },
+    {
+     "name": "William Clark",
+     "wikidata": "Q355348",
+     "role": "to the Yellowstone"
+    }
+   ],
+   "features": {
+    "camp-chopunnish": {
+     "state": null
+    },
+    "far-west": {
+     "active": false
+    },
+    "travelers-rest": {
+     "active": true
+    },
+    "return-route": {
+     "line": [
+      [
+       -123.8803,
+       46.1336
+      ],
+      [
+       -123.38,
+       46.2
+      ],
+      [
+       -123.1415,
+       45.9838
+      ],
+      [
+       -122.9048,
+       45.7672
+      ],
+      [
+       -122.67,
+       45.55
+      ],
+      [
+       -122.2531,
+       45.5773
+      ],
+      [
+       -121.8357,
+       45.603
+      ],
+      [
+       -121.418,
+       45.6273
+      ],
+      [
+       -121.0,
+       45.65
+      ],
+      [
+       -120.6338,
+       45.6845
+      ],
+      [
+       -120.2671,
+       45.7178
+      ],
+      [
+       -119.9,
+       45.75
+      ],
+      [
+       -119.5779,
+       45.8576
+      ],
+      [
+       -119.2546,
+       45.9642
+      ],
+      [
+       -118.93,
+       46.07
+      ],
+      [
+       -118.4655,
+       46.1359
+      ],
+      [
+       -118.0,
+       46.2
+      ],
+      [
+       -117.5077,
+       46.2107
+      ],
+      [
+       -117.0153,
+       46.2192
+      ],
+      [
+       -116.5227,
+       46.2257
+      ],
+      [
+       -116.03,
+       46.23
+      ],
+      [
+       -115.9382,
+       46.376
+      ],
+      [
+       -115.6195,
+       46.4384
+      ],
+      [
+       -115.3,
+       46.5
+      ],
+      [
+       -114.9406,
+       46.5683
+      ],
+      [
+       -114.5803,
+       46.6354
+      ],
+      [
+       -114.0806,
+       46.7389
+      ]
+     ]
+    },
+    "lewis-route": {
+     "active": true,
+     "line": [
+      [
+       -114.0806,
+       46.7389
+      ],
+      [
+       -113.6411,
+       46.8453
+      ],
+      [
+       -113.2,
+       46.95
+      ],
+      [
+       -112.8303,
+       46.9906
+      ],
+      [
+       -112.46,
+       47.03
+      ],
+      [
+       -112.0266,
+       47.1987
+      ],
+      [
+       -111.5903,
+       47.3657
+      ],
+      [
+       -111.1514,
+       47.5311
+      ]
+     ]
+    },
+    "clark-route": {
+     "active": true,
+     "line": [
+      [
+       -114.0806,
+       46.7389
+      ],
+      [
+       -114.1154,
+       46.4945
+      ],
+      [
+       -114.15,
+       46.25
+      ],
+      [
+       -114.05,
+       46.0
+      ],
+      [
+       -113.95,
+       45.69
+      ],
+      [
+       -113.5109,
+       45.535
+      ],
+      [
+       -113.0742,
+       45.3783
+      ],
+      [
+       -112.64,
+       45.22
+      ],
+      [
+       -112.4704,
+       45.3601
+      ],
+      [
+       -112.3,
+       45.5
+      ],
+      [
+       -111.927,
+       45.6969
+      ],
+      [
+       -111.5515,
+       45.8926
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "marias",
+   "title": "Lewis on the Marias: the Two Medicine fight",
+   "time": "July 1806",
+   "narrative": "Lewis took a small party to explore the Marias River. In the Blackfeet country his group of four met some Blackfeet men, and in the night the Blackfeet tried to take the white men's weapons. In the struggle the soldiers killed two Blackfeet men. Lewis, George Drouillard and the two Field brothers fled more than a hundred miles in a day before camping again. Meanwhile Clark came down to the Yellowstone and into Crow country, where half his horses vanished one night without a Crow ever being seen.",
+   "positions": {
+    "lewis": {
+     "at": [
+      -112.340717,
+      48.464027
+     ],
+     "state": "engaged"
+    },
+    "clark": {
+     "at": [
+      -108.538685,
+      45.744027
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lewis",
+     "type": "explore",
+     "path": [
+      [
+       -111.217988,
+       47.50413
+      ],
+      [
+       -111.5,
+       48.0
+      ],
+      [
+       -112.0,
+       48.3
+      ],
+      [
+       -112.340717,
+       48.464027
+      ]
+     ],
+     "label": "Blackfeet attempt to steal arms",
+     "conjectural": true
+    },
+    {
+     "unit": "clark",
+     "type": "explore",
+     "path": [
+      [
+       -111.590214,
+       45.91959
+      ],
+      [
+       -111.0,
+       45.7
+      ],
+      [
+       -110.56,
+       45.66
+      ],
+      [
+       -108.538685,
+       45.744027
+      ]
+     ],
+     "label": "down the Yellowstone",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -111.214225,
+      48.994626
+     ],
+     "text": "Two Blackfeet men killed in the struggle",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 7,
+    "day": 4,
+    "end": {
+     "year": 1806,
+     "month": 7,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     -109.5,
+     47.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Meriwether Lewis",
+     "wikidata": "Q313492",
+     "role": "fought and fled"
+    },
+    {
+     "name": "William Clark",
+     "wikidata": "Q355348",
+     "role": "lost half his horses to theft"
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "divided into two parties"
+    }
+   ],
+   "features": {
+    "travelers-rest": {
+     "state": null
+    },
+    "two-medicine": {
+     "active": true,
+     "state": "contested"
+    },
+    "lewis-route": {
+     "line": [
+      [
+       -114.0806,
+       46.7389
+      ],
+      [
+       -113.6411,
+       46.8453
+      ],
+      [
+       -113.2,
+       46.95
+      ],
+      [
+       -112.8303,
+       46.9906
+      ],
+      [
+       -112.46,
+       47.03
+      ],
+      [
+       -112.0266,
+       47.1987
+      ],
+      [
+       -111.5903,
+       47.3657
+      ],
+      [
+       -111.1514,
+       47.5311
+      ],
+      [
+       -111.3249,
+       47.7657
+      ],
+      [
+       -111.5,
+       48.0
+      ],
+      [
+       -111.7493,
+       48.1503
+      ],
+      [
+       -112.0,
+       48.3
+      ],
+      [
+       -112.3,
+       48.5
+      ]
+     ]
+    },
+    "clark-route": {
+     "line": [
+      [
+       -114.0806,
+       46.7389
+      ],
+      [
+       -114.1154,
+       46.4945
+      ],
+      [
+       -114.15,
+       46.25
+      ],
+      [
+       -114.05,
+       46.0
+      ],
+      [
+       -113.95,
+       45.69
+      ],
+      [
+       -113.5109,
+       45.535
+      ],
+      [
+       -113.0742,
+       45.3783
+      ],
+      [
+       -112.64,
+       45.22
+      ],
+      [
+       -112.4704,
+       45.3601
+      ],
+      [
+       -112.3,
+       45.5
+      ],
+      [
+       -111.927,
+       45.6969
+      ],
+      [
+       -111.5515,
+       45.8926
+      ],
+      [
+       -111.2752,
+       45.7966
+      ],
+      [
+       -111.0,
+       45.7
+      ],
+      [
+       -110.56,
+       45.66
+      ],
+      [
+       -110.1487,
+       45.687
+      ],
+      [
+       -109.7371,
+       45.7124
+      ],
+      [
+       -109.3251,
+       45.7364
+      ],
+      [
+       -108.9127,
+       45.759
+      ],
+      [
+       -108.5,
+       45.78
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "reunion",
+   "title": "The reunion at the Yellowstone's mouth",
+   "time": "August 1806",
+   "narrative": "Lewis fled back to the Missouri and went down it; Clark followed the Yellowstone down to its mouth. The two parties came together about 11 August at the junction of the Yellowstone and the Missouri. In the reunion one of Clark's hunters, Pierre Cruzatte, took Lewis for an elk and shot him in the thigh. With the whole Corps together again, and the current in its favour, it was able to go home down the Missouri quickly.",
+   "positions": {
+    "lewis": {
+     "at": [
+      -104.107188,
+      48.01698
+     ],
+     "state": "wounded"
+    },
+    "clark": {
+     "at": [
+      -103.98625,
+      47.96302
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lewis",
+     "type": "explore",
+     "path": [
+      [
+       -112.340717,
+       48.464027
+      ],
+      [
+       -111.5,
+       48.0
+      ],
+      [
+       -110.52,
+       47.82
+      ],
+      [
+       -108.9,
+       47.75
+      ],
+      [
+       -106.4,
+       48.0
+      ],
+      [
+       -104.107188,
+       48.01698
+      ]
+     ],
+     "label": "down the Missouri",
+     "conjectural": true
+    },
+    {
+     "unit": "clark",
+     "type": "explore",
+     "path": [
+      [
+       -108.538685,
+       45.744027
+      ],
+      [
+       -107.95205,
+       45.99136
+      ],
+      [
+       -105.84,
+       46.41
+      ],
+      [
+       -104.7,
+       47.1
+      ],
+      [
+       -103.98625,
+       47.96302
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 8,
+    "day": 1,
+    "end": {
+     "year": 1806,
+     "month": 8,
+     "day": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -107.0,
+     47.2
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Meriwether Lewis",
+     "wikidata": "Q313492",
+     "role": "shot in the thigh by a hunter"
+    },
+    {
+     "name": "William Clark",
+     "wikidata": "Q355348",
+     "role": "came down the Yellowstone"
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "reunited"
+    }
+   ],
+   "features": {
+    "two-medicine": {
+     "state": null
+    },
+    "yellowstone-mouth": {
+     "active": true,
+     "state": "contested"
+    },
+    "lewis-route": {
+     "line": [
+      [
+       -114.0806,
+       46.7389
+      ],
+      [
+       -113.6411,
+       46.8453
+      ],
+      [
+       -113.2,
+       46.95
+      ],
+      [
+       -112.8303,
+       46.9906
+      ],
+      [
+       -112.46,
+       47.03
+      ],
+      [
+       -112.0266,
+       47.1987
+      ],
+      [
+       -111.5903,
+       47.3657
+      ],
+      [
+       -111.1514,
+       47.5311
+      ],
+      [
+       -111.3249,
+       47.7657
+      ],
+      [
+       -111.5,
+       48.0
+      ],
+      [
+       -111.7493,
+       48.1503
+      ],
+      [
+       -112.0,
+       48.3
+      ],
+      [
+       -112.3,
+       48.5
+      ],
+      [
+       -112.0316,
+       48.334
+      ],
+      [
+       -111.7649,
+       48.1673
+      ],
+      [
+       -111.5,
+       48.0
+      ],
+      [
+       -111.0091,
+       47.911
+      ],
+      [
+       -110.52,
+       47.82
+      ],
+      [
+       -110.1146,
+       47.8046
+      ],
+      [
+       -109.7095,
+       47.7878
+      ],
+      [
+       -109.3046,
+       47.7696
+      ],
+      [
+       -108.9,
+       47.75
+      ],
+      [
+       -108.402,
+       47.8043
+      ],
+      [
+       -107.9029,
+       47.8565
+      ],
+      [
+       -107.4029,
+       47.9065
+      ],
+      [
+       -106.9019,
+       47.9543
+      ],
+      [
+       -106.4,
+       48.0
+      ],
+      [
+       -105.928,
+       48.0019
+      ],
+      [
+       -105.4559,
+       48.0018
+      ],
+      [
+       -104.9839,
+       47.9998
+      ],
+      [
+       -104.5119,
+       47.9959
+      ],
+      [
+       -104.04,
+       47.99
+      ]
+     ]
+    },
+    "clark-route": {
+     "line": [
+      [
+       -114.0806,
+       46.7389
+      ],
+      [
+       -114.1154,
+       46.4945
+      ],
+      [
+       -114.15,
+       46.25
+      ],
+      [
+       -114.05,
+       46.0
+      ],
+      [
+       -113.95,
+       45.69
+      ],
+      [
+       -113.5109,
+       45.535
+      ],
+      [
+       -113.0742,
+       45.3783
+      ],
+      [
+       -112.64,
+       45.22
+      ],
+      [
+       -112.4704,
+       45.3601
+      ],
+      [
+       -112.3,
+       45.5
+      ],
+      [
+       -111.927,
+       45.6969
+      ],
+      [
+       -111.5515,
+       45.8926
+      ],
+      [
+       -111.2752,
+       45.7966
+      ],
+      [
+       -111.0,
+       45.7
+      ],
+      [
+       -110.56,
+       45.66
+      ],
+      [
+       -110.1487,
+       45.687
+      ],
+      [
+       -109.7371,
+       45.7124
+      ],
+      [
+       -109.3251,
+       45.7364
+      ],
+      [
+       -108.9127,
+       45.759
+      ],
+      [
+       -108.5,
+       45.78
+      ],
+      [
+       -108.2265,
+       45.886
+      ],
+      [
+       -107.952,
+       45.9914
+      ],
+      [
+       -107.5322,
+       46.0782
+      ],
+      [
+       -107.1111,
+       46.1635
+      ],
+      [
+       -106.6887,
+       46.2472
+      ],
+      [
+       -106.265,
+       46.3294
+      ],
+      [
+       -105.84,
+       46.41
+      ],
+      [
+       -105.4632,
+       46.6413
+      ],
+      [
+       -105.0832,
+       46.8713
+      ],
+      [
+       -104.7,
+       47.1
+      ],
+      [
+       -104.4825,
+       47.3971
+      ],
+      [
+       -104.2625,
+       47.6938
+      ],
+      [
+       -104.04,
+       47.99
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "st-louis",
+   "title": "Home to St. Louis",
+   "time": "12 August - 23 September 1806",
+   "narrative": "The reunited Corps went down the Missouri and reached St. Louis on 23 September 1806, six months after leaving the Pacific. They had made contact with some two dozen Native American nations and brought back maps, journals, plant and animal specimens and the Mandan chief Sheheke, whom they took east to visit the president. Jefferson told Congress only briefly of the success after two months. The journey made the new territory known, gave the United States a claim to the Columbia country and opened the Missouri and Pacific to later trade and exploration.",
+   "positions": {
+    "lewis": {
+     "state": "hidden"
+    },
+    "clark": {
+     "state": "hidden"
+    },
+    "corps": {
+     "at": [
+      -90.164905,
+      38.65337
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "corps",
+     "type": "explore",
+     "path": [
+      [
+       -104.04,
+       47.99
+      ],
+      [
+       -101.28599,
+       47.29611
+      ],
+      [
+       -100.78374,
+       46.80833
+      ],
+      [
+       -100.37382,
+       44.35353
+      ],
+      [
+       -96.40588,
+       42.49668
+      ],
+      [
+       -95.93838,
+       41.25875
+      ],
+      [
+       -94.57814,
+       39.1001
+      ],
+      [
+       -92.17,
+       38.57
+      ],
+      [
+       -90.51167,
+       38.78861
+      ],
+      [
+       -90.164905,
+       38.65337
+      ]
+     ],
+     "label": "arrived 23 Sept",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -91.23548,
+      38.086798
+     ],
+     "text": "23 September 1806: the Corps is home",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 8,
+    "day": 12,
+    "end": {
+     "year": 1806,
+     "month": 9,
+     "day": 23
+    }
+   },
+   "camera": {
+    "center": [
+     -97.0,
+     42.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "claimed the Columbia country",
+     "show": true
+    },
+    {
+     "name": "St. Louis",
+     "wikidata": "Q38022",
+     "role": "arrived 23 September 1806"
+    },
+    {
+     "name": "Corps of Discovery",
+     "wikidata": "Q5172576",
+     "role": "returned"
+    },
+    {
+     "name": "Thomas Jefferson",
+     "wikidata": "Q11812",
+     "role": "sponsor"
+    },
+    {
+     "name": "Louisiana Purchase",
+     "wikidata": "Q193155",
+     "role": "the land that was explored"
+    }
+   ],
+   "features": {
+    "yellowstone-mouth": {
+     "state": null
+    },
+    "far-west": {
+     "active": false
+    },
+    "return-route": {
+     "line": [
+      [
+       -123.8803,
+       46.1336
+      ],
+      [
+       -123.38,
+       46.2
+      ],
+      [
+       -123.1415,
+       45.9838
+      ],
+      [
+       -122.9048,
+       45.7672
+      ],
+      [
+       -122.67,
+       45.55
+      ],
+      [
+       -122.2531,
+       45.5773
+      ],
+      [
+       -121.8357,
+       45.603
+      ],
+      [
+       -121.418,
+       45.6273
+      ],
+      [
+       -121.0,
+       45.65
+      ],
+      [
+       -120.6338,
+       45.6845
+      ],
+      [
+       -120.2671,
+       45.7178
+      ],
+      [
+       -119.9,
+       45.75
+      ],
+      [
+       -119.5779,
+       45.8576
+      ],
+      [
+       -119.2546,
+       45.9642
+      ],
+      [
+       -118.93,
+       46.07
+      ],
+      [
+       -118.4655,
+       46.1359
+      ],
+      [
+       -118.0,
+       46.2
+      ],
+      [
+       -117.5077,
+       46.2107
+      ],
+      [
+       -117.0153,
+       46.2192
+      ],
+      [
+       -116.5227,
+       46.2257
+      ],
+      [
+       -116.03,
+       46.23
+      ],
+      [
+       -115.9382,
+       46.376
+      ],
+      [
+       -115.6195,
+       46.4384
+      ],
+      [
+       -115.3,
+       46.5
+      ],
+      [
+       -114.9406,
+       46.5683
+      ],
+      [
+       -114.5803,
+       46.6354
+      ],
+      [
+       -114.0806,
+       46.7389
+      ]
+     ]
+    },
+    "home-route": {
+     "active": true,
+     "line": [
+      [
+       -104.04,
+       47.99
+      ],
+      [
+       -103.5759,
+       47.879
+      ],
+      [
+       -103.1139,
+       47.766
+      ],
+      [
+       -102.6538,
+       47.6513
+      ],
+      [
+       -102.1958,
+       47.5347
+      ],
+      [
+       -101.7399,
+       47.4163
+      ],
+      [
+       -101.286,
+       47.2961
+      ],
+      [
+       -101.0337,
+       47.0525
+      ],
+      [
+       -100.7837,
+       46.8083
+      ],
+      [
+       -100.7229,
+       46.4577
+      ],
+      [
+       -100.6629,
+       46.1071
+      ],
+      [
+       -100.6037,
+       45.7565
+      ],
+      [
+       -100.5451,
+       45.4058
+      ],
+      [
+       -100.4873,
+       45.055
+      ],
+      [
+       -100.4302,
+       44.7043
+      ],
+      [
+       -100.3738,
+       44.3535
+      ],
+      [
+       -99.966,
+       44.1741
+      ],
+      [
+       -99.5606,
+       43.9933
+      ],
+      [
+       -99.1578,
+       43.811
+      ],
+      [
+       -98.7574,
+       43.6273
+      ],
+      [
+       -98.3594,
+       43.4423
+      ],
+      [
+       -97.9639,
+       43.2558
+      ],
+      [
+       -97.5708,
+       43.068
+      ],
+      [
+       -97.1801,
+       42.8789
+      ],
+      [
+       -96.7918,
+       42.6884
+      ],
+      [
+       -96.4059,
+       42.4967
+      ],
+      [
+       -96.2873,
+       42.1874
+      ],
+      [
+       -96.1699,
+       41.878
+      ],
+      [
+       -96.0536,
+       41.5684
+      ],
+      [
+       -95.9384,
+       41.2587
+      ],
+      [
+       -95.7387,
+       40.9514
+      ],
+      [
+       -95.5408,
+       40.6436
+      ],
+      [
+       -95.3448,
+       40.3356
+      ],
+      [
+       -95.1505,
+       40.0272
+      ],
+      [
+       -94.958,
+       39.7185
+      ],
+      [
+       -94.7672,
+       39.4094
+      ],
+      [
+       -94.5781,
+       39.1001
+      ],
+      [
+       -94.1743,
+       39.0152
+      ],
+      [
+       -93.7715,
+       38.9289
+      ],
+      [
+       -93.3696,
+       38.8412
+      ],
+      [
+       -92.9687,
+       38.7522
+      ],
+      [
+       -92.5688,
+       38.6618
+      ],
+      [
+       -92.17,
+       38.57
+      ],
+      [
+       -91.7564,
+       38.6268
+      ],
+      [
+       -91.3421,
+       38.6822
+      ],
+      [
+       -90.9272,
+       38.7362
+      ],
+      [
+       -90.5117,
+       38.7886
+      ],
+      [
+       -90.1994,
+       38.6264
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

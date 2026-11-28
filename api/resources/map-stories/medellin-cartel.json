@@ -1,0 +1,3149 @@
+{
+ "schema": 3,
+ "slug": "medellin-cartel",
+ "kind": "trade_route",
+ "entity": {
+  "name": "Pablo Escobar",
+  "wikidata": "Q187447"
+ },
+ "title": "The Medellín Cartel, 1976–1993",
+ "date_label": "1976–1993",
+ "year": 1976,
+ "period": {
+  "start": {
+   "year": 1976,
+   "month": 5
+  },
+  "end": {
+   "year": 1993,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   -76.0,
+   14.0
+  ],
+  "zoom": 3.3
+ },
+ "intro": "The Medellín Cartel was a loose confederation of Colombian traffickers based in Medellín, among them\n        Pablo Escobar, Carlos Lehder, Gonzalo Rodríguez Gacha and the Ochoa brothers, who scaled up the cocaine\n        trade to the United States in the late 1970s and 1980s. This story follows the supply and smuggling\n        lanes the sources describe, from Andean coca paste to Norman's Cay in the Bahamas and the Florida\n        coast, later through Panama and Nicaragua, and the war the cartel fought with the Colombian state\n        over extradition, from the killing of Rodrigo Lara Bonilla in 1984 to Escobar's death in Medellín\n        on 2 December 1993. It does not describe methods.",
+ "outcome": "With Escobar dead and others jailed or killed, the Medellín organisation dissolved by 1993; the trade passed to others.",
+ "uncertainty": "Every flight and sea lane is a reconstruction: the sources give only endpoints and stopovers (Norman's Cay,\n        Panama, Nicaragua, Florida), not tracks. The cartel heartland hull is drawn round named towns. La Catedral and the\n        Los Olivos hiding place are approximate points. Sources differ on whether Escobar or Lehder alone bought Norman's Cay,\n        on who ordered some killings, and on whether Escobar was shot or killed himself. Lehder's arrest date is not mapped.",
+ "legend": [
+  {
+   "swatch": "#7c3aed",
+   "label": "Smuggling lane (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Killing or bombing",
+   "style": "dot"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Cartel heartland (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Medellín Cartel — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Medell%C3%ADn_Cartel",
+   "kind": "web"
+  },
+  {
+   "title": "Pablo Escobar — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pablo_Escobar",
+   "kind": "web"
+  },
+  {
+   "title": "Carlos Lehder — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carlos_Lehder",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "cartel",
+   "name": "Medellín Cartel",
+   "color": "#7c3aed"
+  },
+  {
+   "id": "state",
+   "name": "Colombian state",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Colombia",
+    "wikidata": "Q739"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "paste",
+   "side": "cartel",
+   "kind": "caravan",
+   "label": "Coca paste"
+  },
+  {
+   "id": "flights",
+   "side": "cartel",
+   "kind": "caravan",
+   "label": "Cocaine flights"
+  },
+  {
+   "id": "flights2",
+   "side": "cartel",
+   "kind": "caravan",
+   "label": "Central American route"
+  },
+  {
+   "id": "escobar",
+   "side": "cartel",
+   "kind": "group",
+   "label": "Pablo Escobar"
+  },
+  {
+   "id": "searchbloc",
+   "side": "state",
+   "kind": "army",
+   "label": "Search Bloc"
+  }
+ ],
+ "features": [
+  {
+   "id": "medellin",
+   "kind": "city",
+   "label": "Medellín",
+   "at": [
+    -75.5676,
+    6.2502
+   ],
+   "active": false,
+   "entity": {
+    "name": "Medellín",
+    "wikidata": "Q48278"
+   }
+  },
+  {
+   "id": "bogota",
+   "kind": "city",
+   "label": "Bogotá",
+   "at": [
+    -74.0836,
+    4.6534
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bogotá"
+   }
+  },
+  {
+   "id": "cali",
+   "kind": "city",
+   "label": "Cali",
+   "at": [
+    -76.5325,
+    3.452
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cali"
+   }
+  },
+  {
+   "id": "miami",
+   "kind": "port",
+   "label": "Miami",
+   "at": [
+    -80.1936,
+    25.7742
+   ],
+   "active": false,
+   "entity": {
+    "name": "Miami",
+    "wikidata": "Q8652"
+   }
+  },
+  {
+   "id": "panama-city",
+   "kind": "port",
+   "label": "Panama City",
+   "at": [
+    -79.5342,
+    8.9715
+   ],
+   "active": false,
+   "entity": {
+    "name": "Panama City"
+   }
+  },
+  {
+   "id": "managua",
+   "kind": "city",
+   "label": "Managua",
+   "at": [
+    -86.25,
+    12.11
+   ],
+   "active": false,
+   "entity": {
+    "name": "Managua"
+   }
+  },
+  {
+   "id": "envigado",
+   "kind": "town",
+   "label": "Envigado",
+   "at": [
+    -75.5874,
+    6.1701
+   ],
+   "active": false,
+   "entity": {
+    "name": "Envigado"
+   }
+  },
+  {
+   "id": "puerto-boyaca",
+   "kind": "town",
+   "label": "Puerto Boyacá",
+   "at": [
+    -74.5883,
+    5.9756
+   ],
+   "active": false,
+   "entity": {
+    "name": "Puerto Boyacá"
+   }
+  },
+  {
+   "id": "puerto-triunfo",
+   "kind": "town",
+   "label": "Hacienda Nápoles area",
+   "at": [
+    -74.6408,
+    5.8689
+   ],
+   "active": false,
+   "entity": {
+    "name": "Puerto Triunfo"
+   }
+  },
+  {
+   "id": "soacha",
+   "kind": "town",
+   "label": "Soacha",
+   "at": [
+    -74.2118,
+    4.5827
+   ],
+   "active": false,
+   "entity": {
+    "name": "Soacha"
+   }
+  },
+  {
+   "id": "normans-cay",
+   "kind": "site",
+   "label": "Norman's Cay",
+   "at": [
+    -76.8167,
+    24.6167
+   ],
+   "entity": {
+    "name": "Norman's Cay",
+    "wikidata": "Q1999825"
+   },
+   "active": false
+  },
+  {
+   "id": "avianca-site",
+   "kind": "site",
+   "label": "Avianca 203 crash, 1989",
+   "at": [
+    -74.2626,
+    4.5583
+   ],
+   "entity": {
+    "name": "Avianca Flight 203",
+    "wikidata": "Q2697152"
+   },
+   "active": false
+  },
+  {
+   "id": "la-catedral",
+   "kind": "site",
+   "label": "La Catedral (site approximate)",
+   "at": [
+    -75.55,
+    6.16
+   ],
+   "entity": {
+    "name": "La Catedral"
+   },
+   "active": false
+  },
+  {
+   "id": "los-olivos",
+   "kind": "site",
+   "label": "Escobar's last hiding place (approximate)",
+   "at": [
+    -75.5882,
+    6.2541
+   ],
+   "entity": {
+    "name": "Los Olivos, Medellín"
+   },
+   "active": false
+  },
+  {
+   "id": "andes-lane",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Coca paste from the Andes (reconstructed)",
+   "line": [
+    [
+     -70.0,
+     -14.0
+    ],
+    [
+     -70.1471,
+     -13.6795
+    ],
+    [
+     -70.2937,
+     -13.3589
+    ],
+    [
+     -70.44,
+     -13.0382
+    ],
+    [
+     -70.5859,
+     -12.7174
+    ],
+    [
+     -70.7314,
+     -12.3966
+    ],
+    [
+     -70.8766,
+     -12.0756
+    ],
+    [
+     -71.0214,
+     -11.7546
+    ],
+    [
+     -71.1659,
+     -11.4336
+    ],
+    [
+     -71.3101,
+     -11.1124
+    ],
+    [
+     -71.4539,
+     -10.7912
+    ],
+    [
+     -71.5975,
+     -10.4699
+    ],
+    [
+     -71.7407,
+     -10.1486
+    ],
+    [
+     -71.8837,
+     -9.8272
+    ],
+    [
+     -72.0264,
+     -9.5057
+    ],
+    [
+     -72.1688,
+     -9.1842
+    ],
+    [
+     -72.3109,
+     -8.8626
+    ],
+    [
+     -72.4528,
+     -8.5409
+    ],
+    [
+     -72.5945,
+     -8.2193
+    ],
+    [
+     -72.7359,
+     -7.8975
+    ],
+    [
+     -72.8771,
+     -7.5757
+    ],
+    [
+     -73.0181,
+     -7.2539
+    ],
+    [
+     -73.1589,
+     -6.932
+    ],
+    [
+     -73.2995,
+     -6.6101
+    ],
+    [
+     -73.4399,
+     -6.2882
+    ],
+    [
+     -73.5802,
+     -5.9662
+    ],
+    [
+     -73.7203,
+     -5.6442
+    ],
+    [
+     -73.8602,
+     -5.3221
+    ],
+    [
+     -74.0,
+     -5.0
+    ],
+    [
+     -74.0899,
+     -4.658
+    ],
+    [
+     -74.1798,
+     -4.3159
+    ],
+    [
+     -74.2695,
+     -3.9738
+    ],
+    [
+     -74.3592,
+     -3.6318
+    ],
+    [
+     -74.4488,
+     -3.2897
+    ],
+    [
+     -74.5384,
+     -2.9476
+    ],
+    [
+     -74.6279,
+     -2.6055
+    ],
+    [
+     -74.7174,
+     -2.2634
+    ],
+    [
+     -74.8068,
+     -1.9213
+    ],
+    [
+     -74.8962,
+     -1.5791
+    ],
+    [
+     -74.9855,
+     -1.237
+    ],
+    [
+     -75.0748,
+     -0.8949
+    ],
+    [
+     -75.1641,
+     -0.5528
+    ],
+    [
+     -75.2534,
+     -0.2106
+    ],
+    [
+     -75.3427,
+     0.1315
+    ],
+    [
+     -75.432,
+     0.4736
+    ],
+    [
+     -75.5213,
+     0.8158
+    ],
+    [
+     -75.6107,
+     1.1579
+    ],
+    [
+     -75.7,
+     1.5
+    ],
+    [
+     -75.6906,
+     1.8393
+    ],
+    [
+     -75.6812,
+     2.1786
+    ],
+    [
+     -75.6717,
+     2.5179
+    ],
+    [
+     -75.6623,
+     2.8572
+    ],
+    [
+     -75.6529,
+     3.1965
+    ],
+    [
+     -75.6434,
+     3.5358
+    ],
+    [
+     -75.634,
+     3.8751
+    ],
+    [
+     -75.6245,
+     4.2144
+    ],
+    [
+     -75.6151,
+     4.5537
+    ],
+    [
+     -75.6056,
+     4.893
+    ],
+    [
+     -75.5961,
+     5.2323
+    ],
+    [
+     -75.5866,
+     5.5716
+    ],
+    [
+     -75.5771,
+     5.9109
+    ],
+    [
+     -75.5676,
+     6.2502
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "carib-lane",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Colombia to Norman's Cay, 1978–82 (reconstructed)",
+   "line": [
+    [
+     -75.5676,
+     6.2502
+    ],
+    [
+     -75.6149,
+     6.5716
+    ],
+    [
+     -75.6622,
+     6.893
+    ],
+    [
+     -75.7096,
+     7.2144
+    ],
+    [
+     -75.7571,
+     7.5358
+    ],
+    [
+     -75.8047,
+     7.8572
+    ],
+    [
+     -75.8523,
+     8.1786
+    ],
+    [
+     -75.9,
+     8.5
+    ],
+    [
+     -75.9,
+     8.8333
+    ],
+    [
+     -75.9,
+     9.1667
+    ],
+    [
+     -75.9,
+     9.5
+    ],
+    [
+     -75.9,
+     9.8333
+    ],
+    [
+     -75.9,
+     10.1667
+    ],
+    [
+     -75.9,
+     10.5
+    ],
+    [
+     -75.9,
+     10.8333
+    ],
+    [
+     -75.9,
+     11.1667
+    ],
+    [
+     -75.9,
+     11.5
+    ],
+    [
+     -75.8697,
+     11.8462
+    ],
+    [
+     -75.8394,
+     12.1923
+    ],
+    [
+     -75.809,
+     12.5385
+    ],
+    [
+     -75.7785,
+     12.8847
+    ],
+    [
+     -75.7479,
+     13.2308
+    ],
+    [
+     -75.7173,
+     13.577
+    ],
+    [
+     -75.6865,
+     13.9232
+    ],
+    [
+     -75.6557,
+     14.2693
+    ],
+    [
+     -75.6248,
+     14.6155
+    ],
+    [
+     -75.5937,
+     14.9616
+    ],
+    [
+     -75.5626,
+     15.3077
+    ],
+    [
+     -75.5313,
+     15.6539
+    ],
+    [
+     -75.5,
+     16.0
+    ],
+    [
+     -75.4259,
+     16.3251
+    ],
+    [
+     -75.3516,
+     16.6502
+    ],
+    [
+     -75.277,
+     16.9752
+    ],
+    [
+     -75.2021,
+     17.3002
+    ],
+    [
+     -75.127,
+     17.6252
+    ],
+    [
+     -75.0516,
+     17.9502
+    ],
+    [
+     -74.9759,
+     18.2751
+    ],
+    [
+     -74.9,
+     18.6
+    ],
+    [
+     -74.7181,
+     18.8505
+    ],
+    [
+     -74.5356,
+     19.1007
+    ],
+    [
+     -74.3525,
+     19.3508
+    ],
+    [
+     -74.1689,
+     19.6007
+    ],
+    [
+     -73.9848,
+     19.8505
+    ],
+    [
+     -73.8,
+     20.1
+    ],
+    [
+     -73.9129,
+     20.4002
+    ],
+    [
+     -74.0263,
+     20.7004
+    ],
+    [
+     -74.1401,
+     21.0005
+    ],
+    [
+     -74.2544,
+     21.3005
+    ],
+    [
+     -74.3691,
+     21.6004
+    ],
+    [
+     -74.4843,
+     21.9002
+    ],
+    [
+     -74.6,
+     22.2
+    ],
+    [
+     -74.8424,
+     22.47
+    ],
+    [
+     -75.0857,
+     22.7397
+    ],
+    [
+     -75.33,
+     23.009
+    ],
+    [
+     -75.5752,
+     23.2779
+    ],
+    [
+     -75.8215,
+     23.5465
+    ],
+    [
+     -76.0687,
+     23.8146
+    ],
+    [
+     -76.317,
+     24.0824
+    ],
+    [
+     -76.5663,
+     24.3498
+    ],
+    [
+     -76.8167,
+     24.6167
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "florida-lane",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Norman's Cay to Florida (reconstructed)",
+   "line": [
+    [
+     -76.8167,
+     24.6167
+    ],
+    [
+     -77.172,
+     24.7351
+    ],
+    [
+     -77.528,
+     24.8526
+    ],
+    [
+     -77.8847,
+     24.9692
+    ],
+    [
+     -78.242,
+     25.085
+    ],
+    [
+     -78.6,
+     25.2
+    ],
+    [
+     -78.9175,
+     25.3162
+    ],
+    [
+     -79.2356,
+     25.4317
+    ],
+    [
+     -79.5543,
+     25.5466
+    ],
+    [
+     -79.8737,
+     25.6607
+    ],
+    [
+     -80.1936,
+     25.7742
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "central-lane",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Via Panama to Nicaragua (reconstructed)",
+   "line": [
+    [
+     -75.5676,
+     6.2502
+    ],
+    [
+     -75.7391,
+     6.542
+    ],
+    [
+     -75.9109,
+     6.8337
+    ],
+    [
+     -76.0828,
+     7.1254
+    ],
+    [
+     -76.255,
+     7.417
+    ],
+    [
+     -76.4274,
+     7.7085
+    ],
+    [
+     -76.6,
+     8.0
+    ],
+    [
+     -76.9253,
+     8.109
+    ],
+    [
+     -77.2508,
+     8.2178
+    ],
+    [
+     -77.5764,
+     8.3263
+    ],
+    [
+     -77.9023,
+     8.4345
+    ],
+    [
+     -78.2283,
+     8.5424
+    ],
+    [
+     -78.5545,
+     8.6501
+    ],
+    [
+     -78.8809,
+     8.7575
+    ],
+    [
+     -79.2074,
+     8.8647
+    ],
+    [
+     -79.5342,
+     8.9715
+    ],
+    [
+     -79.821,
+     9.1836
+    ],
+    [
+     -80.1081,
+     9.3954
+    ],
+    [
+     -80.3956,
+     9.607
+    ],
+    [
+     -80.6834,
+     9.8183
+    ],
+    [
+     -80.9716,
+     10.0295
+    ],
+    [
+     -81.2602,
+     10.2403
+    ],
+    [
+     -81.5492,
+     10.4509
+    ],
+    [
+     -81.8385,
+     10.6613
+    ],
+    [
+     -82.1283,
+     10.8714
+    ],
+    [
+     -82.4184,
+     11.0812
+    ],
+    [
+     -82.709,
+     11.2907
+    ],
+    [
+     -83.0,
+     11.5
+    ],
+    [
+     -83.3243,
+     11.5626
+    ],
+    [
+     -83.6488,
+     11.6249
+    ],
+    [
+     -83.9735,
+     11.6869
+    ],
+    [
+     -84.2983,
+     11.7484
+    ],
+    [
+     -84.6232,
+     11.8096
+    ],
+    [
+     -84.9483,
+     11.8704
+    ],
+    [
+     -85.2735,
+     11.9309
+    ],
+    [
+     -85.5988,
+     11.991
+    ],
+    [
+     -85.9243,
+     12.0507
+    ],
+    [
+     -86.25,
+     12.11
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "central-north",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Central America to Florida (reconstructed)",
+   "line": [
+    [
+     -86.25,
+     12.11
+    ],
+    [
+     -86.2365,
+     12.465
+    ],
+    [
+     -86.2229,
+     12.82
+    ],
+    [
+     -86.2093,
+     13.175
+    ],
+    [
+     -86.1957,
+     13.53
+    ],
+    [
+     -86.182,
+     13.885
+    ],
+    [
+     -86.1683,
+     14.24
+    ],
+    [
+     -86.1546,
+     14.595
+    ],
+    [
+     -86.1408,
+     14.95
+    ],
+    [
+     -86.1269,
+     15.305
+    ],
+    [
+     -86.113,
+     15.66
+    ],
+    [
+     -86.0991,
+     16.015
+    ],
+    [
+     -86.0851,
+     16.37
+    ],
+    [
+     -86.071,
+     16.725
+    ],
+    [
+     -86.0569,
+     17.08
+    ],
+    [
+     -86.0428,
+     17.435
+    ],
+    [
+     -86.0286,
+     17.79
+    ],
+    [
+     -86.0143,
+     18.145
+    ],
+    [
+     -86.0,
+     18.5
+    ],
+    [
+     -85.9353,
+     18.8335
+    ],
+    [
+     -85.8704,
+     19.167
+    ],
+    [
+     -85.8052,
+     19.5005
+    ],
+    [
+     -85.7397,
+     19.8339
+    ],
+    [
+     -85.674,
+     20.1673
+    ],
+    [
+     -85.608,
+     20.5007
+    ],
+    [
+     -85.5416,
+     20.8341
+    ],
+    [
+     -85.475,
+     21.1674
+    ],
+    [
+     -85.4081,
+     21.5007
+    ],
+    [
+     -85.3409,
+     21.834
+    ],
+    [
+     -85.2734,
+     22.1673
+    ],
+    [
+     -85.2055,
+     22.5005
+    ],
+    [
+     -85.1374,
+     22.8337
+    ],
+    [
+     -85.0689,
+     23.1669
+    ],
+    [
+     -85.0,
+     23.5
+    ],
+    [
+     -84.7534,
+     23.7514
+    ],
+    [
+     -84.5059,
+     24.0024
+    ],
+    [
+     -84.2574,
+     24.2531
+    ],
+    [
+     -84.008,
+     24.5033
+    ],
+    [
+     -83.7575,
+     24.7531
+    ],
+    [
+     -83.506,
+     25.0025
+    ],
+    [
+     -83.2535,
+     25.2515
+    ],
+    [
+     -83.0,
+     25.5
+    ],
+    [
+     -82.6499,
+     25.5372
+    ],
+    [
+     -82.2996,
+     25.5736
+    ],
+    [
+     -81.9491,
+     25.6091
+    ],
+    [
+     -81.5984,
+     25.6438
+    ],
+    [
+     -81.2475,
+     25.6777
+    ],
+    [
+     -80.8964,
+     25.7107
+    ],
+    [
+     -80.5451,
+     25.7429
+    ],
+    [
+     -80.1936,
+     25.7742
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "heartland",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Cartel heartland around Medellín",
+   "area": [
+    [
+     -74.5434,
+     5.8215
+    ],
+    [
+     -74.6087,
+     5.7658
+    ],
+    [
+     -74.6739,
+     5.7661
+    ],
+    [
+     -75.6204,
+     6.0673
+    ],
+    [
+     -75.6705,
+     6.1007
+    ],
+    [
+     -75.695,
+     6.1556
+    ],
+    [
+     -75.6658,
+     6.2963
+    ],
+    [
+     -75.6223,
+     6.3434
+    ],
+    [
+     -75.5382,
+     6.3541
+    ],
+    [
+     -74.5391,
+     6.0718
+    ],
+    [
+     -74.494,
+     6.0289
+    ],
+    [
+     -74.48,
+     5.9684
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "cartel"
+  }
+ ],
+ "steps": [
+  {
+   "id": "paste",
+   "title": "From contraband to cocaine",
+   "time": "1976",
+   "narrative": "In the mid-1970s Colombian smugglers who had lived off cigarettes and marijuana turned to cocaine. Coca paste came north from Peru and Bolivia to be refined in Colombia, and after the 1973 coup in Chile its traffickers, driven out of their own country, looked to Colombia as well. In May 1976 the security service arrested Pablo Escobar, back from Ecuador, with 39 kilograms of cocaine in a spare tyre; he bribed his way out of the case. In Medellín a loose circle of traffickers began to cooperate.",
+   "positions": {
+    "paste": {
+     "at": [
+      -75.5676,
+      6.2502
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "paste",
+     "type": "trade",
+     "path": [
+      [
+       -70.0,
+       -14.0
+      ],
+      [
+       -74.0,
+       -5.0
+      ],
+      [
+       -75.7,
+       1.5
+      ],
+      [
+       -75.5676,
+       6.2502
+      ]
+     ],
+     "label": "coca paste north",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1976,
+    "month": 5,
+    "end": {
+     "year": 1977,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -72.0,
+     -2.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Colombia",
+     "wikidata": "Q739",
+     "role": "home of the trade",
+     "show": true
+    },
+    {
+     "name": "Pablo Escobar",
+     "wikidata": "Q187447",
+     "role": "arrested May 1976"
+    },
+    {
+     "name": "Medellín",
+     "wikidata": "Q48278",
+     "role": "base of the network"
+    }
+   ],
+   "features": {
+    "medellin": {
+     "active": true
+    },
+    "andes-lane": {
+     "active": true,
+     "line": [
+      [
+       -70.0,
+       -14.0
+      ],
+      [
+       -70.1471,
+       -13.6795
+      ],
+      [
+       -70.2937,
+       -13.3589
+      ],
+      [
+       -70.44,
+       -13.0382
+      ],
+      [
+       -70.5859,
+       -12.7174
+      ],
+      [
+       -70.7314,
+       -12.3966
+      ],
+      [
+       -70.8766,
+       -12.0756
+      ],
+      [
+       -71.0214,
+       -11.7546
+      ],
+      [
+       -71.1659,
+       -11.4336
+      ],
+      [
+       -71.3101,
+       -11.1124
+      ],
+      [
+       -71.4539,
+       -10.7912
+      ],
+      [
+       -71.5975,
+       -10.4699
+      ],
+      [
+       -71.7407,
+       -10.1486
+      ],
+      [
+       -71.8837,
+       -9.8272
+      ],
+      [
+       -72.0264,
+       -9.5057
+      ],
+      [
+       -72.1688,
+       -9.1842
+      ],
+      [
+       -72.3109,
+       -8.8626
+      ],
+      [
+       -72.4528,
+       -8.5409
+      ],
+      [
+       -72.5945,
+       -8.2193
+      ],
+      [
+       -72.7359,
+       -7.8975
+      ],
+      [
+       -72.8771,
+       -7.5757
+      ],
+      [
+       -73.0181,
+       -7.2539
+      ],
+      [
+       -73.1589,
+       -6.932
+      ],
+      [
+       -73.2995,
+       -6.6101
+      ],
+      [
+       -73.4399,
+       -6.2882
+      ],
+      [
+       -73.5802,
+       -5.9662
+      ],
+      [
+       -73.7203,
+       -5.6442
+      ],
+      [
+       -73.8602,
+       -5.3221
+      ],
+      [
+       -74.0,
+       -5.0
+      ],
+      [
+       -74.0899,
+       -4.658
+      ],
+      [
+       -74.1798,
+       -4.3159
+      ],
+      [
+       -74.2695,
+       -3.9738
+      ],
+      [
+       -74.3592,
+       -3.6318
+      ],
+      [
+       -74.4488,
+       -3.2897
+      ],
+      [
+       -74.5384,
+       -2.9476
+      ],
+      [
+       -74.6279,
+       -2.6055
+      ],
+      [
+       -74.7174,
+       -2.2634
+      ],
+      [
+       -74.8068,
+       -1.9213
+      ],
+      [
+       -74.8962,
+       -1.5791
+      ],
+      [
+       -74.9855,
+       -1.237
+      ],
+      [
+       -75.0748,
+       -0.8949
+      ],
+      [
+       -75.1641,
+       -0.5528
+      ],
+      [
+       -75.2534,
+       -0.2106
+      ],
+      [
+       -75.3427,
+       0.1315
+      ],
+      [
+       -75.432,
+       0.4736
+      ],
+      [
+       -75.5213,
+       0.8158
+      ],
+      [
+       -75.6107,
+       1.1579
+      ],
+      [
+       -75.7,
+       1.5
+      ],
+      [
+       -75.6906,
+       1.8393
+      ],
+      [
+       -75.6812,
+       2.1786
+      ],
+      [
+       -75.6717,
+       2.5179
+      ],
+      [
+       -75.6623,
+       2.8572
+      ],
+      [
+       -75.6529,
+       3.1965
+      ],
+      [
+       -75.6434,
+       3.5358
+      ],
+      [
+       -75.634,
+       3.8751
+      ],
+      [
+       -75.6245,
+       4.2144
+      ],
+      [
+       -75.6151,
+       4.5537
+      ],
+      [
+       -75.6056,
+       4.893
+      ],
+      [
+       -75.5961,
+       5.2323
+      ],
+      [
+       -75.5866,
+       5.5716
+      ],
+      [
+       -75.5771,
+       5.9109
+      ],
+      [
+       -75.5676,
+       6.2502
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "normans",
+   "title": "Norman's Cay",
+   "time": "1978–1982",
+   "narrative": "Carlos Lehder, who had met the pilot George Jung in a US prison, bought up land on Norman's Cay in the Bahamas from 1978 and made its airstrip a transhipment point. Aircraft flew cocaine in from Colombia, and smaller planes carried it on to Florida, Georgia and the Carolinas; Lehder was said to keep one kilo in four. Escobar's brother says the island was Lehder's alone. In July 1982, after a DEA and Bahamian police intervention, Lehder left the island.",
+   "positions": {
+    "paste": {
+     "state": "hidden"
+    },
+    "flights": {
+     "at": [
+      -76.8167,
+      24.6167
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "flights",
+     "type": "trade",
+     "path": [
+      [
+       -75.5676,
+       6.2502
+      ],
+      [
+       -75.9,
+       8.5
+      ],
+      [
+       -75.9,
+       11.5
+      ],
+      [
+       -75.5,
+       16.0
+      ],
+      [
+       -74.9,
+       18.6
+      ],
+      [
+       -73.8,
+       20.1
+      ],
+      [
+       -74.6,
+       22.2
+      ],
+      [
+       -76.8167,
+       24.6167
+      ]
+     ],
+     "label": "cocaine flights",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -79.784379,
+      23.177787
+     ],
+     "text": "Up to 300 kg a day at the peak",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1978,
+    "end": {
+     "year": 1982,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -77.0,
+     17.0
+    ],
+    "zoom": 3.7
+   },
+   "entities": [
+    {
+     "name": "Carlos Lehder",
+     "wikidata": "Q302061",
+     "role": "ran the Norman's Cay hub"
+    },
+    {
+     "name": "Norman's Cay",
+     "wikidata": "Q1999825",
+     "role": "transhipment island, 1978–82"
+    },
+    {
+     "name": "Miami",
+     "wikidata": "Q8652",
+     "role": "US landfall"
+    }
+   ],
+   "features": {
+    "normans-cay": {
+     "active": true
+    },
+    "miami": {
+     "active": true
+    },
+    "carib-lane": {
+     "active": true,
+     "line": [
+      [
+       -75.5676,
+       6.2502
+      ],
+      [
+       -75.6149,
+       6.5716
+      ],
+      [
+       -75.6622,
+       6.893
+      ],
+      [
+       -75.7096,
+       7.2144
+      ],
+      [
+       -75.7571,
+       7.5358
+      ],
+      [
+       -75.8047,
+       7.8572
+      ],
+      [
+       -75.8523,
+       8.1786
+      ],
+      [
+       -75.9,
+       8.5
+      ],
+      [
+       -75.9,
+       8.8333
+      ],
+      [
+       -75.9,
+       9.1667
+      ],
+      [
+       -75.9,
+       9.5
+      ],
+      [
+       -75.9,
+       9.8333
+      ],
+      [
+       -75.9,
+       10.1667
+      ],
+      [
+       -75.9,
+       10.5
+      ],
+      [
+       -75.9,
+       10.8333
+      ],
+      [
+       -75.9,
+       11.1667
+      ],
+      [
+       -75.9,
+       11.5
+      ],
+      [
+       -75.8697,
+       11.8462
+      ],
+      [
+       -75.8394,
+       12.1923
+      ],
+      [
+       -75.809,
+       12.5385
+      ],
+      [
+       -75.7785,
+       12.8847
+      ],
+      [
+       -75.7479,
+       13.2308
+      ],
+      [
+       -75.7173,
+       13.577
+      ],
+      [
+       -75.6865,
+       13.9232
+      ],
+      [
+       -75.6557,
+       14.2693
+      ],
+      [
+       -75.6248,
+       14.6155
+      ],
+      [
+       -75.5937,
+       14.9616
+      ],
+      [
+       -75.5626,
+       15.3077
+      ],
+      [
+       -75.5313,
+       15.6539
+      ],
+      [
+       -75.5,
+       16.0
+      ],
+      [
+       -75.4259,
+       16.3251
+      ],
+      [
+       -75.3516,
+       16.6502
+      ],
+      [
+       -75.277,
+       16.9752
+      ],
+      [
+       -75.2021,
+       17.3002
+      ],
+      [
+       -75.127,
+       17.6252
+      ],
+      [
+       -75.0516,
+       17.9502
+      ],
+      [
+       -74.9759,
+       18.2751
+      ],
+      [
+       -74.9,
+       18.6
+      ],
+      [
+       -74.7181,
+       18.8505
+      ],
+      [
+       -74.5356,
+       19.1007
+      ],
+      [
+       -74.3525,
+       19.3508
+      ],
+      [
+       -74.1689,
+       19.6007
+      ],
+      [
+       -73.9848,
+       19.8505
+      ],
+      [
+       -73.8,
+       20.1
+      ],
+      [
+       -73.9129,
+       20.4002
+      ],
+      [
+       -74.0263,
+       20.7004
+      ],
+      [
+       -74.1401,
+       21.0005
+      ],
+      [
+       -74.2544,
+       21.3005
+      ],
+      [
+       -74.3691,
+       21.6004
+      ],
+      [
+       -74.4843,
+       21.9002
+      ],
+      [
+       -74.6,
+       22.2
+      ],
+      [
+       -74.8424,
+       22.47
+      ],
+      [
+       -75.0857,
+       22.7397
+      ],
+      [
+       -75.33,
+       23.009
+      ],
+      [
+       -75.5752,
+       23.2779
+      ],
+      [
+       -75.8215,
+       23.5465
+      ],
+      [
+       -76.0687,
+       23.8146
+      ],
+      [
+       -76.317,
+       24.0824
+      ],
+      [
+       -76.5663,
+       24.3498
+      ],
+      [
+       -76.8167,
+       24.6167
+      ]
+     ]
+    },
+    "florida-lane": {
+     "active": true,
+     "line": [
+      [
+       -76.8167,
+       24.6167
+      ],
+      [
+       -77.172,
+       24.7351
+      ],
+      [
+       -77.528,
+       24.8526
+      ],
+      [
+       -77.8847,
+       24.9692
+      ],
+      [
+       -78.242,
+       25.085
+      ],
+      [
+       -78.6,
+       25.2
+      ],
+      [
+       -78.9175,
+       25.3162
+      ],
+      [
+       -79.2356,
+       25.4317
+      ],
+      [
+       -79.5543,
+       25.5466
+      ],
+      [
+       -79.8737,
+       25.6607
+      ],
+      [
+       -80.1936,
+       25.7742
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "heartland",
+   "title": "Money in Medellín",
+   "time": "1981–1982",
+   "narrative": "By 1982 cocaine had passed coffee as Colombia's chief export. Escobar spent on housing and stadiums in Medellín's poorer districts, bought land in Antioquia for the Hacienda Nápoles and in 1982 was elected an alternate member of Congress, which gave him immunity. After guerrillas kidnapped Lehder and an Ochoa sister, traffickers, ranchers and army officers formed Muerte a Secuestradores at Puerto Boyacá, a paramilitary group with hundreds of political killings by 1983.",
+   "positions": {
+    "flights": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -74.425538,
+      6.101505
+     ],
+     "text": "MAS founded here, 1981–82",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1981,
+    "end": {
+     "year": 1982,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -75.1,
+     6.1
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Colombia",
+     "wikidata": "Q739",
+     "show": true
+    },
+    {
+     "name": "Medellín",
+     "wikidata": "Q48278",
+     "role": "where the money was spent"
+    },
+    {
+     "name": "Pablo Escobar",
+     "wikidata": "Q187447",
+     "role": "elected alternate to Congress, 1982"
+    }
+   ],
+   "features": {
+    "heartland": {
+     "active": true
+    },
+    "envigado": {
+     "active": true
+    },
+    "puerto-boyaca": {
+     "active": true
+    },
+    "puerto-triunfo": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "central",
+   "title": "Through Panama and Nicaragua",
+   "time": "1982–1986",
+   "narrative": "With Norman's Cay closed, the sources say the cartel turned to Central America. Manuel Noriega is reported to have let Panama serve as a stopover and refuge in exchange for bribes. In 1985 the pilot Barry Seal, a DEA informant, photographed cartel airstrips in Nicaragua; he was murdered in February 1986, and on 16 March Ronald Reagan showed the photographs in a national address. The Sandinista government's role is described as protection by US investigators.",
+   "positions": {
+    "flights2": {
+     "at": [
+      -86.25,
+      12.11
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "flights2",
+     "type": "trade",
+     "path": [
+      [
+       -75.5676,
+       6.2502
+      ],
+      [
+       -76.6,
+       8.0
+      ],
+      [
+       -79.5342,
+       8.9715
+      ],
+      [
+       -83.0,
+       11.5
+      ],
+      [
+       -86.25,
+       12.11
+      ]
+     ],
+     "label": "routes via Panama and Nicaragua",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 8,
+    "end": {
+     "year": 1986,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -80.0,
+     14.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Panama",
+     "wikidata": "Q804",
+     "role": "stopover under Noriega",
+     "show": true
+    },
+    {
+     "name": "Manuel Noriega",
+     "wikidata": "Q192667",
+     "role": "reported to take bribes"
+    },
+    {
+     "name": "Barry Seals",
+     "wikidata": "Q326239",
+     "role": "DEA informant, killed Feb 1986"
+    },
+    {
+     "name": "Miami",
+     "wikidata": "Q8652",
+     "role": "US landfall"
+    }
+   ],
+   "features": {
+    "panama-city": {
+     "active": true
+    },
+    "managua": {
+     "active": true
+    },
+    "central-lane": {
+     "active": true,
+     "line": [
+      [
+       -75.5676,
+       6.2502
+      ],
+      [
+       -75.7391,
+       6.542
+      ],
+      [
+       -75.9109,
+       6.8337
+      ],
+      [
+       -76.0828,
+       7.1254
+      ],
+      [
+       -76.255,
+       7.417
+      ],
+      [
+       -76.4274,
+       7.7085
+      ],
+      [
+       -76.6,
+       8.0
+      ],
+      [
+       -76.9253,
+       8.109
+      ],
+      [
+       -77.2508,
+       8.2178
+      ],
+      [
+       -77.5764,
+       8.3263
+      ],
+      [
+       -77.9023,
+       8.4345
+      ],
+      [
+       -78.2283,
+       8.5424
+      ],
+      [
+       -78.5545,
+       8.6501
+      ],
+      [
+       -78.8809,
+       8.7575
+      ],
+      [
+       -79.2074,
+       8.8647
+      ],
+      [
+       -79.5342,
+       8.9715
+      ],
+      [
+       -79.821,
+       9.1836
+      ],
+      [
+       -80.1081,
+       9.3954
+      ],
+      [
+       -80.3956,
+       9.607
+      ],
+      [
+       -80.6834,
+       9.8183
+      ],
+      [
+       -80.9716,
+       10.0295
+      ],
+      [
+       -81.2602,
+       10.2403
+      ],
+      [
+       -81.5492,
+       10.4509
+      ],
+      [
+       -81.8385,
+       10.6613
+      ],
+      [
+       -82.1283,
+       10.8714
+      ],
+      [
+       -82.4184,
+       11.0812
+      ],
+      [
+       -82.709,
+       11.2907
+      ],
+      [
+       -83.0,
+       11.5
+      ],
+      [
+       -83.3243,
+       11.5626
+      ],
+      [
+       -83.6488,
+       11.6249
+      ],
+      [
+       -83.9735,
+       11.6869
+      ],
+      [
+       -84.2983,
+       11.7484
+      ],
+      [
+       -84.6232,
+       11.8096
+      ],
+      [
+       -84.9483,
+       11.8704
+      ],
+      [
+       -85.2735,
+       11.9309
+      ],
+      [
+       -85.5988,
+       11.991
+      ],
+      [
+       -85.9243,
+       12.0507
+      ],
+      [
+       -86.25,
+       12.11
+      ]
+     ]
+    },
+    "central-north": {
+     "active": true,
+     "line": [
+      [
+       -86.25,
+       12.11
+      ],
+      [
+       -86.2365,
+       12.465
+      ],
+      [
+       -86.2229,
+       12.82
+      ],
+      [
+       -86.2093,
+       13.175
+      ],
+      [
+       -86.1957,
+       13.53
+      ],
+      [
+       -86.182,
+       13.885
+      ],
+      [
+       -86.1683,
+       14.24
+      ],
+      [
+       -86.1546,
+       14.595
+      ],
+      [
+       -86.1408,
+       14.95
+      ],
+      [
+       -86.1269,
+       15.305
+      ],
+      [
+       -86.113,
+       15.66
+      ],
+      [
+       -86.0991,
+       16.015
+      ],
+      [
+       -86.0851,
+       16.37
+      ],
+      [
+       -86.071,
+       16.725
+      ],
+      [
+       -86.0569,
+       17.08
+      ],
+      [
+       -86.0428,
+       17.435
+      ],
+      [
+       -86.0286,
+       17.79
+      ],
+      [
+       -86.0143,
+       18.145
+      ],
+      [
+       -86.0,
+       18.5
+      ],
+      [
+       -85.9353,
+       18.8335
+      ],
+      [
+       -85.8704,
+       19.167
+      ],
+      [
+       -85.8052,
+       19.5005
+      ],
+      [
+       -85.7397,
+       19.8339
+      ],
+      [
+       -85.674,
+       20.1673
+      ],
+      [
+       -85.608,
+       20.5007
+      ],
+      [
+       -85.5416,
+       20.8341
+      ],
+      [
+       -85.475,
+       21.1674
+      ],
+      [
+       -85.4081,
+       21.5007
+      ],
+      [
+       -85.3409,
+       21.834
+      ],
+      [
+       -85.2734,
+       22.1673
+      ],
+      [
+       -85.2055,
+       22.5005
+      ],
+      [
+       -85.1374,
+       22.8337
+      ],
+      [
+       -85.0689,
+       23.1669
+      ],
+      [
+       -85.0,
+       23.5
+      ],
+      [
+       -84.7534,
+       23.7514
+      ],
+      [
+       -84.5059,
+       24.0024
+      ],
+      [
+       -84.2574,
+       24.2531
+      ],
+      [
+       -84.008,
+       24.5033
+      ],
+      [
+       -83.7575,
+       24.7531
+      ],
+      [
+       -83.506,
+       25.0025
+      ],
+      [
+       -83.2535,
+       25.2515
+      ],
+      [
+       -83.0,
+       25.5
+      ],
+      [
+       -82.6499,
+       25.5372
+      ],
+      [
+       -82.2996,
+       25.5736
+      ],
+      [
+       -81.9491,
+       25.6091
+      ],
+      [
+       -81.5984,
+       25.6438
+      ],
+      [
+       -81.2475,
+       25.6777
+      ],
+      [
+       -80.8964,
+       25.7107
+      ],
+      [
+       -80.5451,
+       25.7429
+      ],
+      [
+       -80.1936,
+       25.7742
+      ]
+     ]
+    },
+    "carib-lane": {
+     "state": "disrupted"
+    }
+   }
+  },
+  {
+   "id": "lara",
+   "title": "The Justice Minister is shot",
+   "time": "30 April 1984",
+   "narrative": "Rodrigo Lara Bonilla, justice minister under President Betancur, had denounced Escobar in Congress and pressed the case against the traffickers. On 30 April 1984 he was shot dead in his car on the north side of Bogotá by two men on a motorcycle, one of whom was killed by his bodyguards. Escobar and his family left for Panama within days. The government approved extradition at once, and Escobar was later indicted for the murder.",
+   "positions": {
+    "flights2": {
+     "state": "hidden"
+    },
+    "escobar": {
+     "at": [
+      -79.5342,
+      8.9715
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "escobar",
+     "type": "march",
+     "path": [
+      [
+       -75.5676,
+       6.2502
+      ],
+      [
+       -76.2,
+       7.4
+      ],
+      [
+       -79.5342,
+       8.9715
+      ]
+     ],
+     "label": "flees to Panama",
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -74.895665,
+      5.282924
+     ],
+     "text": "Lara Bonilla killed, 30 April 1984",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1984,
+    "month": 4,
+    "day": 30
+   },
+   "camera": {
+    "center": [
+     -77.0,
+     7.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Rodrigo Lara Bonilla",
+     "wikidata": "Q116059",
+     "role": "justice minister, shot 30 April 1984"
+    },
+    {
+     "name": "Pablo Escobar",
+     "wikidata": "Q187447",
+     "role": "ordered the killing"
+    },
+    {
+     "name": "Colombia",
+     "wikidata": "Q739",
+     "show": true
+    },
+    {
+     "name": "Panama",
+     "wikidata": "Q804",
+     "role": "Escobar's refuge",
+     "show": true
+    }
+   ],
+   "features": {
+    "heartland": {
+     "active": false
+    },
+    "bogota": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "extraditables",
+   "title": "The Extraditables",
+   "time": "1985–1986",
+   "narrative": "Extradition became the cartel's main fear. After the government rejected his offer of a surrender without extradition, Escobar founded and backed the Extraditables, a campaign of kidnapping and killing against judges and officials. In November 1985 guerrillas stormed the Palace of Justice in Bogotá, and 98 people died, nearly half the Supreme Court. In late 1986 the court voided the old treaty, but President Barco renewed it, and that year he formed the Search Bloc to hunt Escobar.",
+   "positions": {
+    "escobar": {
+     "at": [
+      -75.5676,
+      6.2502
+     ]
+    },
+    "searchbloc": {
+     "at": [
+      -75.621882,
+      6.286173
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "escobar",
+     "type": "march",
+     "path": [
+      [
+       -79.5342,
+       8.9715
+      ],
+      [
+       -76.6,
+       8.0
+      ],
+      [
+       -75.5676,
+       6.2502
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "searchbloc",
+     "type": "march",
+     "path": [
+      [
+       -74.0836,
+       4.6534
+      ],
+      [
+       -74.9,
+       5.4
+      ],
+      [
+       -75.621882,
+       6.286173
+      ]
+     ],
+     "label": "Search Bloc deploys",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1985,
+    "end": {
+     "year": 1986,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -74.8,
+     5.5
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Search Bloc",
+     "wikidata": "Q7441623",
+     "role": "police unit formed in 1986 to find Escobar"
+    },
+    {
+     "name": "Pablo Escobar",
+     "wikidata": "Q187447",
+     "role": "founded the Extraditables"
+    },
+    {
+     "name": "Colombia",
+     "wikidata": "Q739",
+     "show": true
+    }
+   ],
+   "features": {
+    "bogota": {
+     "active": true,
+     "state": "contested"
+    },
+    "medellin": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "galan",
+   "title": "Galán is shot at Soacha",
+   "time": "18 August 1989",
+   "narrative": "Luis Carlos Galán, founder of New Liberalism, had denounced Escobar, backed the extradition treaty and led the polls for the 1990 presidential election. On 18 August 1989 hired gunmen shot him dead at a campaign rally in Soacha, south of Bogotá. The government under Virgilio Barco answered with new measures against the cartels, and the investigation into those who ordered the killing remains unfinished in the sources.",
+   "positions": {
+    "searchbloc": {
+     "state": "hidden"
+    },
+    "escobar": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -74.338109,
+      4.690618
+     ],
+     "text": "Galán killed at a rally",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1989,
+    "month": 8,
+    "day": 18
+   },
+   "camera": {
+    "center": [
+     -74.15,
+     4.6
+    ],
+    "zoom": 9.5
+   },
+   "entities": [
+    {
+     "name": "Luis Carlos Galán",
+     "wikidata": "Q3046401",
+     "role": "presidential candidate, killed 18 August 1989"
+    },
+    {
+     "name": "Colombia",
+     "wikidata": "Q739",
+     "show": true
+    }
+   ],
+   "features": {
+    "soacha": {
+     "active": true
+    },
+    "bogota": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "avianca",
+   "title": "Avianca Flight 203",
+   "time": "27 November 1989",
+   "narrative": "On 27 November 1989 a bomb destroyed an Avianca Boeing 727 over Soacha minutes after it left Bogotá for Cali. All 107 people on board and three on the ground died. The bomb is said to have been aimed at César Gaviria, Galán's successor as candidate, who was not on the plane. Two Americans were among the dead, and the US government began to intervene directly. The bombing was ordered by the Medellín cartel.",
+   "notes": [
+    {
+     "at": [
+      -74.803904,
+      4.10864
+     ],
+     "text": "110 dead, 107 aboard",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1989,
+    "month": 11,
+    "day": 27
+   },
+   "camera": {
+    "center": [
+     -75.0,
+     4.2
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Avianca Flight 203",
+     "wikidata": "Q2697152",
+     "role": "airliner bombed 27 November 1989"
+    },
+    {
+     "name": "Colombia",
+     "wikidata": "Q739",
+     "show": true
+    }
+   ],
+   "features": {
+    "avianca-site": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "cali": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "catedral",
+   "title": "Surrender to La Catedral",
+   "time": "1991",
+   "narrative": "President Gaviria's government moved against the cartel and then negotiated. The new constitution of 1991 prohibited extraditing Colombians, a ban suspected to have been influenced by the traffickers. Escobar surrendered that year and was held in La Catedral, a private prison he was said to have built to his taste with a football pitch and a waterfall. Reports of his continued crimes from it soon reached the press.",
+   "positions": {
+    "escobar": {
+     "at": [
+      -75.55,
+      6.16
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "escobar",
+     "type": "march",
+     "path": [
+      [
+       -75.5676,
+       6.2502
+      ],
+      [
+       -75.55,
+       6.16
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1991
+   },
+   "camera": {
+    "center": [
+     -75.57,
+     6.2
+    ],
+    "zoom": 10.5
+   },
+   "entities": [
+    {
+     "name": "Pablo Escobar",
+     "wikidata": "Q187447",
+     "role": "surrendered in 1991"
+    },
+    {
+     "name": "Medellín",
+     "wikidata": "Q48278",
+     "role": "near the prison"
+    },
+    {
+     "name": "Colombia",
+     "wikidata": "Q739",
+     "show": true
+    }
+   ],
+   "features": {
+    "la-catedral": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "escape",
+   "title": "The escape",
+   "time": "22 July 1992",
+   "narrative": "On 22 July 1992 the government tried to move Escobar to an ordinary prison. He learned of the plan in advance and escaped, and spent the rest of his life evading the police. The Search Bloc, trained with US help and numbering over 600 officers selected to resist bribery, renewed its search around Medellín, where Escobar still commanded loyal men and the Oficina de Envigado collected his debts.",
+   "positions": {
+    "escobar": {
+     "at": [
+      -75.495727,
+      6.195973
+     ]
+    },
+    "searchbloc": {
+     "at": [
+      -75.594741,
+      6.268186
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "escobar",
+     "type": "march",
+     "path": [
+      [
+       -75.55,
+       6.16
+      ],
+      [
+       -75.495727,
+       6.195973
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "searchbloc",
+     "type": "march",
+     "path": [
+      [
+       -75.621882,
+       6.286173
+      ],
+      [
+       -75.594741,
+       6.268186
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1992,
+    "month": 7,
+    "day": 22
+   },
+   "camera": {
+    "center": [
+     -75.57,
+     6.2
+    ],
+    "zoom": 10.5
+   },
+   "entities": [
+    {
+     "name": "Search Bloc",
+     "wikidata": "Q7441623",
+     "role": "renewed the hunt"
+    },
+    {
+     "name": "Pablo Escobar",
+     "wikidata": "Q187447",
+     "role": "escaped 22 July 1992"
+    }
+   ],
+   "features": {
+    "la-catedral": {
+     "state": "abandoned"
+    }
+   }
+  },
+  {
+   "id": "pepes",
+   "title": "Los Pepes and the manhunt",
+   "time": "January–November 1993",
+   "narrative": "In 1993 a group calling itself Los Pepes, the persecuted by Pablo Escobar, began killing his associates and destroying his family's properties; it was financed by the Cali cartel and led by the Castaño brothers. Reports describe contacts between it and the Search Bloc, which the police director has acknowledged in part. Escobar's family tried to fly to Germany, was turned back and stayed in a Bogotá hotel under protection.",
+   "positions": {
+    "searchbloc": {
+     "at": [
+      -75.5676,
+      6.22322
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "searchbloc",
+     "type": "march",
+     "path": [
+      [
+       -75.594741,
+       6.268186
+      ],
+      [
+       -75.5676,
+       6.22322
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1993,
+    "month": 1,
+    "end": {
+     "year": 1993,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -75.2,
+     5.2
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Los Pepes",
+     "wikidata": "Q1758113",
+     "role": "anti-Escobar vigilantes, 1993"
+    },
+    {
+     "name": "Search Bloc",
+     "wikidata": "Q7441623",
+     "role": "police hunt"
+    },
+    {
+     "name": "Colombia",
+     "wikidata": "Q739",
+     "show": true
+    }
+   ],
+   "features": {
+    "cali": {
+     "active": true
+    },
+    "bogota": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "death",
+   "title": "Escobar is killed in Medellín",
+   "time": "2 December 1993",
+   "narrative": "On 1 December, his 44th birthday, Escobar phoned his family in Bogotá from a hiding place; the call let police trace him. On 2 December 1993 special forces found him in a house in the Los Olivos district of Medellín. A gunfight followed in which he and a bodyguard were killed on a rooftop; whether he was shot by the police or took his own life is still argued. Lehder, jailed in the US, later served decades there.",
+   "positions": {
+    "escobar": {
+     "at": [
+      -75.5882,
+      6.2541
+     ],
+     "state": "killed"
+    },
+    "searchbloc": {
+     "at": [
+      -75.601771,
+      6.245107
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "escobar",
+     "type": "march",
+     "path": [
+      [
+       -75.495727,
+       6.195973
+      ],
+      [
+       -75.5882,
+       6.2541
+      ]
+     ]
+    },
+    {
+     "unit": "searchbloc",
+     "type": "attack",
+     "path": [
+      [
+       -75.5676,
+       6.22322
+      ],
+      [
+       -75.601771,
+       6.245107
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1993,
+    "month": 12,
+    "day": 2
+   },
+   "camera": {
+    "center": [
+     -75.57,
+     6.25
+    ],
+    "zoom": 11.0
+   },
+   "entities": [
+    {
+     "name": "Pablo Escobar",
+     "wikidata": "Q187447",
+     "role": "killed 2 December 1993"
+    },
+    {
+     "name": "Search Bloc",
+     "wikidata": "Q7441623",
+     "role": "found him"
+    },
+    {
+     "name": "Medellín",
+     "wikidata": "Q48278",
+     "role": "where he died"
+    }
+   ],
+   "features": {
+    "los-olivos": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  }
+ ]
+}
