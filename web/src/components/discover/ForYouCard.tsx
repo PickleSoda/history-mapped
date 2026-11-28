@@ -260,7 +260,7 @@ function Suggestions({
         )}
         {stories.length > 0 && (
           <div className="min-w-0">
-            <p className={LABEL}>Battle maps</p>
+            <p className={LABEL}>Story maps</p>
             <ul>
               {stories.map((s) => (
                 <StoryRow key={s.id} story={s} act={actions.story(s.slug)} />

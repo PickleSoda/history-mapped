@@ -1,0 +1,10 @@
+{
+ "id": "story-subjects-migration",
+ "entity_type": "migration",
+ "description": "Map-story subjects of kind migration the atlas lacked (wave 3 batch B)",
+ "where": "VALUES ?item { wd:Q858288 wd:Q13925462 wd:Q129053 wd:Q862312 }",
+ "min_sitelinks": 0,
+ "require": [],
+ "priority": 1,
+ "notes": "early human migrations, peopling of the Americas, partition of India, Oregon Trail; hand-picked from catalogue.tsv"
+}

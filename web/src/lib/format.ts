@@ -2,6 +2,9 @@ import type { TimeState } from '@/types/atlas';
 
 /** Format a year for display: negative = BCE, positive = CE. */
 export function formatYear(year: number): string {
+  if (year <= -1_000_000) return `${+(-year / 1_000_000).toFixed(1)} million BCE`;
+  // Deep-past years read better grouped: 46,000 BCE, not 46000 BCE.
+  if (year <= -10_000) return `${(-year).toLocaleString('en-US')} BCE`;
   if (year < 0) return `${-year} BCE`;
   return `${year} CE`;
 }

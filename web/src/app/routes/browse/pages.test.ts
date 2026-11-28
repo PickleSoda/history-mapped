@@ -112,7 +112,7 @@ describe('browse pages', { timeout: 30_000 }, () => {
     stubApi(['/api/v1/collections', '/api/v1/map-stories']);
     renderAt('/browse', '/browse', BrowseIndexPage);
     expect(await screen.findByText('The first curated sets are on their way.')).toBeTruthy();
-    expect(await screen.findByText(/battle-map index is on its way/)).toBeTruthy();
+    expect(await screen.findByText(/story-map index is on its way/)).toBeTruthy();
     expect((await screen.findAllByRole('link', { name: /Classical Era/ })).length).toBeGreaterThan(0);
   });
 

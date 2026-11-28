@@ -159,6 +159,69 @@ final class MapStoryGeometry
     }
 
     /**
+     * Like `extent`, but cut at the widest empty band of longitude, so a story
+     * over the date line gets a box over the Pacific (east above 180: Manila
+     * 121 to Acapulco 260) instead of one round the whole world. Without such
+     * a band beyond ±180 it is `extent`'s box.
+     *
+     * @param  iterable<mixed>  $values
+     * @return array{0: float, 1: float, 2: float, 3: float}|null
+     */
+    public static function extentAcrossDateLine(iterable $values): ?array
+    {
+        $box = self::extent($values);
+        if ($box === null || $box[2] - $box[0] <= 180.0) {
+            return $box;
+        }
+        $lons = [];
+        $stack = [];
+        foreach ($values as $value) {
+            $stack[] = $value;
+        }
+        while ($stack !== []) {
+            $value = array_pop($stack);
+            if (MapStoryDocument::point($value)) {
+                $lons[] = (float) $value[0];
+            } elseif (is_array($value)) {
+                array_push($stack, ...array_values($value));
+            }
+        }
+        $lons = array_values(array_unique($lons, SORT_REGULAR));
+        sort($lons);
+        // The band from the easternmost point round the date line is the default cut.
+        $widest = $lons[0] + 360.0 - $lons[count($lons) - 1];
+        $cut = null;
+        for ($i = 1; $i < count($lons); $i++) {
+            if ($widest < $lons[$i] - $lons[$i - 1]) {
+                $widest = $lons[$i] - $lons[$i - 1];
+                $cut = $lons[$i];
+            }
+        }
+        if ($cut === null) {
+            return $box;
+        }
+        $shifted = array_map(fn (float $lon) => $lon < $cut ? $lon + 360.0 : $lon, $lons);
+
+        return [min($shifted), $box[1], max($shifted), $box[3]];
+    }
+
+    /**
+     * A [w, s, e, n] box as PostGIS SQL: one envelope, or two either side of
+     * the date line when the east edge runs past 180.
+     *
+     * @param  array{0: float, 1: float, 2: float, 3: float}  $box
+     */
+    public static function envelopeSql(array $box): string
+    {
+        [$w, $s, $e, $n] = $box;
+        if ($e <= 180.0) {
+            return vsprintf('ST_MakeEnvelope(%F, %F, %F, %F, 4326)', $box);
+        }
+
+        return vsprintf('ST_Multi(ST_Union(ST_MakeEnvelope(%F, %F, 180, %F, 4326), ST_MakeEnvelope(-180, %F, %F, %F, 4326)))', [$w, $s, $n, $s, $e - 360.0, $n]);
+    }
+
+    /**
      * @param  array{0: int|float, 1: int|float}  $p
      * @param  array{0: int|float, 1: int|float}  $a
      * @param  array{0: int|float, 1: int|float}  $b

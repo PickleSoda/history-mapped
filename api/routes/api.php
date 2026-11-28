@@ -14,6 +14,7 @@ use App\Http\Api\V1\Controllers\EntityTimelineController;
 use App\Http\Api\V1\Controllers\MapResolutionController;
 use App\Http\Api\V1\Controllers\MapStoryAmbientController;
 use App\Http\Api\V1\Controllers\MapStoryController;
+use App\Http\Api\V1\Controllers\MapStoryPinsController;
 use App\Http\Api\V1\Controllers\MeController;
 use App\Http\Api\V1\Controllers\PersonaConversationController;
 use App\Http\Api\V1\Controllers\ReferenceController;
@@ -104,10 +105,11 @@ Route::prefix('v1')->group(function () {
     Route::get('/chronicles/{slug}', [ChronicleController::class, 'show'])
         ->name('api.v1.chronicles.show');
 
-    // Map stories (step-by-step battle maps)
+    // Map stories (step-by-step story maps)
     Route::get('/map-stories', [MapStoryController::class, 'index'])
         ->name('api.v1.map-stories.index');
     Route::get('/map-stories/ambient', MapStoryAmbientController::class)->name('api.v1.map-stories.ambient');
+    Route::get('/map-stories/pins', MapStoryPinsController::class)->name('api.v1.map-stories.pins');
     Route::get('/map-stories/{slug}', [MapStoryController::class, 'show'])
         ->name('api.v1.map-stories.show');
 

@@ -24,10 +24,13 @@ from pipeline.map_stories.geo import hull_region, merge_rings, offset
 from pipeline.map_stories.layout import Story, ent, route, when
 
 # ── places (lon, lat) ────────────────────────────────────────────────────────
-CHRONICLE = "alexander-in-the-east-and-the-parthian-rise-c-33030-bce"
+# Layer of the story chronicle that tells this same campaign (13 of 16 steps keyed;
+# the survey chronicle it used to hang on matched 9).
+CHRONICLE = "alexander-to-the-ends-of-the-earth"
 CHRONICLE_ENTRIES = {
-    "persepolis": 0, "darius-death": 2, "east-bactria": 5, "sogdiana": 13, "cophen-aornos": 16,
-    "hydaspes-hyphasis": 19, "indus": 36, "gedrosia-nearchus": 38, "babylon-death": 23,
+    "balkans-thebes": 1, "granicus": 2, "issus": 4, "tyre-gaza": 5, "egypt": 6, "gaugamela": 7,
+    "persepolis": 8, "darius-death": 9, "sogdiana": 10, "cophen-aornos": 12, "hydaspes-hyphasis": 13,
+    "gedrosia-nearchus": 14, "babylon-death": 17,
 }
 
 PELLA = (22.51917, 40.76)

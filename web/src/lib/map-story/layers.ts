@@ -12,6 +12,7 @@ import type {
   GeoJSONSource,
   Map as MapLibreMap,
 } from 'maplibre-gl';
+import { unwrapGeometry } from '@/lib/map-story/antimeridian';
 import { ohmDateFilter } from '@/lib/ohm-layer-date-filter';
 import type {
   AmbientStory,
@@ -1622,7 +1623,8 @@ export function ambientCollection(stories: AmbientStory[]): FeatureCollection {
       const intensity = typeof p.intensity === 'number' ? p.intensity : 0.5;
       features.push({
         type: 'Feature',
-        geometry: f.geometry,
+        // A route over the date line draws the short way (lib/map-story/antimeridian).
+        geometry: unwrapGeometry(f.geometry),
         properties: {
           id: p.id ?? '',
           label: p.label ?? '',

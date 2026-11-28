@@ -8,6 +8,7 @@ import { ChronicleLayer } from '@/components/map/ChronicleLayer';
 import { QuestLayer } from '@/components/map/QuestLayer';
 import { StoryAmbientLayer } from '@/components/map/StoryAmbientLayer';
 import { StoryOverlay } from '@/components/map/StoryOverlay';
+import { StoryPinLayer } from '@/components/map/StoryPinLayer';
 import {
   useBasemap,
   useEntitiesInView,
@@ -27,6 +28,7 @@ import { loadHistoricalBasemapStyle } from '@/lib/map-config';
 import { pointsBounds } from '@/lib/map-focus';
 import { registerGroupMarkers, refreshGroupMarkers, STORY_MARKER_ID } from '@/lib/map-icons';
 import { STORY_SOURCES } from '@/lib/map-story/layers';
+import { STORY_PIN_INTERACTIVE_LAYERS } from '@/lib/map-story/pins';
 import {
   applyEntityLayerFilters,
   ENTITY_SOURCE_LAYER,
@@ -426,8 +428,9 @@ export function MapCanvas() {
       let clickSeq = 0;
       map.on('click', (e) => {
         // A playing chronicle's trail stops and step entities handle their
-        // own clicks (ChronicleLayer), over whatever lies under them.
-        const claimed = CHRONICLE_INTERACTIVE_LAYERS.filter((l) => map.getLayer(l));
+        // own clicks (ChronicleLayer), and so do the story pins
+        // (StoryPinLayer), over whatever lies under them.
+        const claimed = [...CHRONICLE_INTERACTIVE_LAYERS, ...STORY_PIN_INTERACTIVE_LAYERS].filter((l) => map.getLayer(l));
         if (claimed.length && map.queryRenderedFeatures(e.point, { layers: claimed }).length) return;
 
         const layers = INTERACTIVE_LAYERS.filter((l) => map.getLayer(l));
@@ -667,6 +670,7 @@ export function MapCanvas() {
       <EraLayer />
       <StoryOverlay />
       <StoryAmbientLayer />
+      <StoryPinLayer />
       <ChronicleLayer />
       <QuestLayer />
     </>

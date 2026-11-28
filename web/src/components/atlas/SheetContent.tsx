@@ -15,6 +15,7 @@ import {
 import { NavBreadcrumb } from '@/components/atlas/NavBreadcrumb';
 import { storyKindLabel } from '@/components/atlas/StoryCard';
 import { StoryPlayerContent } from '@/components/atlas/StoryPlayer';
+import { StoryTab } from '@/components/atlas/StoryTab';
 import { DiscoverPanel } from '@/components/discover/DiscoverPanel';
 import { TalkPane } from '@/components/talk/TalkHost';
 import {
@@ -170,7 +171,15 @@ function SheetList() {
         ))}
       </div>
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
-        {tab === 'entities' ? <BrowseTab /> : tab === 'chronicles' ? <ChronicleList /> : <DiscoverPanel />}
+        {tab === 'stories' ? (
+          <StoryTab />
+        ) : tab === 'entities' ? (
+          <BrowseTab />
+        ) : tab === 'chronicles' ? (
+          <ChronicleList />
+        ) : (
+          <DiscoverPanel />
+        )}
       </div>
     </div>
   );

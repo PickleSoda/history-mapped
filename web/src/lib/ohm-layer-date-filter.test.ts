@@ -40,6 +40,19 @@ describe('ohmDateRange', () => {
   });
 });
 
+describe('ohmDateRange in the deep past', () => {
+  it('reads a bare year of five or more digits by arithmetic', () => {
+    expect(ohmDateRange('-40000')).toMatchObject({ startDecimalDate: -40000, endDecimalDate: -39999 });
+    expect(ohmDateRange('-2600000')?.startDecimalDate).toBe(-2600000);
+  });
+
+  it('keeps a range across the old four-digit limit', () => {
+    const range = ohmDateRange({ start: '-12000', end: '-9000' });
+    expect(range?.startDecimalDate).toBe(-12000);
+    expect(range?.endDecimalDate).toBeCloseTo(-8999, 3);
+  });
+});
+
 describe('ohmDateFilter', () => {
   const bounds = (date: string) => {
     const json = JSON.stringify(ohmDateFilter(date, null));

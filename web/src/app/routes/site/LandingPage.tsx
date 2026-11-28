@@ -154,8 +154,8 @@ const STEPS: { icon: LucideIcon; color: string; title: string; body: string }[] 
   {
     icon: Swords,
     color: 'var(--g-event)',
-    title: 'Battle maps on a time-aware map',
-    body: 'Battles and campaigns replayed move by move on the terrain, over a map whose borders redraw themselves for whatever year you choose.',
+    title: 'Story maps on a time-aware map',
+    body: 'Voyages, pirate raids, migrations, epidemics, battles and campaigns replayed step by step on the map, over borders that redraw themselves for whatever year you choose.',
   },
 ];
 
@@ -267,7 +267,7 @@ function FeaturedRow({
   );
 }
 
-/** Three curated sets, three chronicles and three battle maps, live from the API. */
+/** Three story maps, three curated sets and three chronicles, live from the API. */
 function StartHere() {
   const sets = useCollections();
   const chronicles = useChronicleList({ sort: 'impact' });
@@ -286,6 +286,20 @@ function StartHere() {
           Browse everything <ArrowRight size={15} aria-hidden />
         </Link>
       </div>
+      <FeaturedRow
+        title="Story maps"
+        to={storiesPath()}
+        linkText="All story maps"
+        isLoading={stories.isLoading}
+        isError={stories.isError}
+        errorText="The story maps are not available right now."
+      >
+        {storyRows.map((s) => (
+          <li key={s.slug}>
+            <StoryMapCard story={s} />
+          </li>
+        ))}
+      </FeaturedRow>
       <FeaturedRow
         title="Curated sets"
         to={browsePath()}
@@ -311,20 +325,6 @@ function StartHere() {
         {chronicleRows.map((c) => (
           <li key={c.chronicle_id}>
             <ChronicleCard chronicle={c} />
-          </li>
-        ))}
-      </FeaturedRow>
-      <FeaturedRow
-        title="Battle maps"
-        to={storiesPath()}
-        linkText="All battle maps"
-        isLoading={stories.isLoading}
-        isError={stories.isError}
-        errorText="The battle maps are not available right now."
-      >
-        {storyRows.map((s) => (
-          <li key={s.slug}>
-            <StoryMapCard story={s} />
           </li>
         ))}
       </FeaturedRow>

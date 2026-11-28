@@ -190,7 +190,7 @@ export const DOC_PAGES: readonly DocEntry[] = [
     title: 'Map stories',
     section: 'features',
     path: 'docs/architecture/map-stories.md',
-    description: 'Battle maps and other step-by-step map stories: the document format, how they are built, stored and played.',
+    description: 'Story maps: battles, voyages, migrations and other step-by-step map stories. The document format, how they are built, stored and played.',
   },
   {
     slug: 'tags',
@@ -247,7 +247,7 @@ export const DOC_PAGES: readonly DocEntry[] = [
     title: 'Authoring map stories',
     section: 'guides',
     path: 'docs/implementation-docs/map-story-authoring.md',
-    description: 'Authoring map stories: step-by-step battle maps with formations, movements and narrative on the atlas.',
+    description: 'Authoring map stories: battles, voyages and migrations told step by step, with movements and narrative on the atlas.',
   },
   {
     slug: 'story-waves',

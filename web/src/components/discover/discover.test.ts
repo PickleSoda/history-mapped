@@ -329,10 +329,10 @@ describe('Discover on the browse page', { timeout: 30_000 }, () => {
 
     const battle = within(card).getByRole('link', { name: /Battle of Vuelta de Obligado/ });
     expect(battle.getAttribute('href')).toBe(`/app?sel=${OBLIGADO}&t=1845`);
-    expect(within(battle).getByText(/has a battle map/)).toBeTruthy();
+    expect(within(battle).getByText(/has a story map/)).toBeTruthy();
     // An event that simply happened that day gets no word.
     expect(within(battle).queryByText(/^(begins|ends|born|died|founded)$/)).toBeNull();
-    expect(within(tolstoy).queryByText(/has a battle map/)).toBeNull();
+    expect(within(tolstoy).queryByText(/has a story map/)).toBeNull();
 
     expect(within(within(card).getByRole('link', { name: /Battle of Cambrai/ })).getByText('begins')).toBeTruthy();
     expect(within(within(card).getByRole('link', { name: /Ukrainian/ })).getByText('founded')).toBeTruthy();
@@ -420,7 +420,7 @@ describe('Discover on the browse page', { timeout: 30_000 }, () => {
     expect(cannae.getAttribute('href')).toBe(`/app?sel=${CANNAE}&t=-216`);
     expect(within(cannae).getByText('216 BCE')).toBeTruthy();
     expect(within(cannae).getByText(/defeated at · via Hannibal$/)).toBeTruthy();
-    expect(within(cannae).getByText(/has a battle map/)).toBeTruthy();
+    expect(within(cannae).getByText(/has a story map/)).toBeTruthy();
     // Nothing known about the relation or the year: the name and where it comes from.
     const carthage = within(card).getByRole('link', { name: /Carthage/ });
     expect(carthage.getAttribute('href')).toBe(`/app?sel=${CARTHAGE}`);

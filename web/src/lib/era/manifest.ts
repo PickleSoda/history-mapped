@@ -10,7 +10,7 @@ import type { Box, EraEntry } from '@/lib/era/types';
  * takes over when the map is zoomed in on its region during its years.
  */
 export const GLOBAL_ERAS: EraEntry[] = [
-  { id: 'prehistory', label: 'Prehistory', theme: 'prehistory', start: -100000, end: -3001, swatch: ['#efe4d2', '#8b5a2b'] },
+  { id: 'prehistory', label: 'Prehistory', theme: 'prehistory', start: -3000000, end: -3001, swatch: ['#efe4d2', '#8b5a2b'] },
   { id: 'bronze-age', label: 'The Bronze Age', theme: 'bronze-age', start: -3000, end: -801, swatch: ['#f3e6cc', '#a8642a'] },
   { id: 'classical', label: 'Classical Antiquity', theme: 'classical', start: -800, end: 499, swatch: ['#f6f1e7', '#8c3b2e'] },
   { id: 'medieval', label: 'The Middle Ages', theme: 'medieval', start: 500, end: 1449, swatch: ['#f1e6cf', '#8e2a1f'] },

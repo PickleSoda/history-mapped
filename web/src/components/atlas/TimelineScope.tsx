@@ -10,7 +10,7 @@ import {
   axisLabelColor,
   axisLineColor,
 } from '@/lib/timeline/theme';
-import { AXIS_MAX, AXIS_MIN, clampYear, toYear } from '@/lib/timeline/year';
+import { AXIS_MAX, AXIS_MIN, axisLabel, clampYear, toYear, yearToAxis } from '@/lib/timeline/year';
 
 const TRACK = 'main';
 const BAR_PX = 30;
@@ -19,7 +19,8 @@ const CLICK_PX = 8;
 /** How long after a click's release timescope's report of the clicked year is waited for. */
 const CLICK_SETTLE_MS = 700;
 
-/** Stable identities so the @timescope/react effects don't re-fire each render. */
+/** Stable identities so the @timescope/react effects don't re-fire each render.
+ *  The range is in axis units: linear from 10,000 BCE, logarithmic before (lib/timeline/year). */
 const TIME_RANGE: [number, number] = [AXIS_MIN, AXIS_MAX];
 const EMPTY = {};
 
@@ -105,8 +106,9 @@ export function TimelineScope() {
             fontSize: '11px',
             color: tokens?.['--muted-foreground'] ?? axisLabelColor(),
           },
-          timeFormat: (opts: { time: { number(): number } }) =>
-            formatYear(Math.round(opts.time.number())),
+          // Ticks sit at round axis positions; before 10,000 BCE that is a
+          // logarithmic year, shown compact (250k BCE) to two significant figures.
+          timeFormat: (opts: { time: { number(): number } }) => axisLabel(toYear(opts.time) ?? 0, formatYear),
         },
       },
     };
@@ -139,7 +141,7 @@ export function TimelineScope() {
           key={`${theme}:${eraTheme?.id ?? 'default'}`}
           width="100%"
           height={`${BAR_PX}px`}
-          time={committedYear}
+          time={yearToAxis(committedYear)}
           timeRange={TIME_RANGE}
           background="transparent"
           indicator

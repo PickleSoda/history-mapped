@@ -123,7 +123,7 @@ describe('labels', () => {
     expect(tagCountsLabel({ chronicle_count: 12, entity_count: 0 })).toBe('12 chronicles');
     expect(tagCountsLabel({ chronicle_count: 0, entity_count: 0 })).toBeNull();
     expect(itemsByKindLabel({ entity: 5, chronicle: 3, story: 1, tag: 0 })).toBe(
-      '3 chronicles · 1 battle map · 5 entities',
+      '3 chronicles · 1 story map · 5 entities',
     );
     expect(itemsByKindLabel({ entity: 0, chronicle: 0, story: 0, tag: 0 })).toBeNull();
   });

@@ -43,7 +43,7 @@ export function tagCountsLabel(t: Pick<Tag, 'chronicle_count' | 'entity_count'>)
 
 const KIND_NOUNS: Record<CollectionItemKind, [string, string]> = {
   chronicle: ['chronicle', 'chronicles'],
-  story: ['battle map', 'battle maps'],
+  story: ['story map', 'story maps'],
   entity: ['entity', 'entities'],
   tag: ['tag', 'tags'],
 };

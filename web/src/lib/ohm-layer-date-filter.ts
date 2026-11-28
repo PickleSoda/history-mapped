@@ -82,7 +82,31 @@ function dateFromUTC(year: number, month: number, day: number): Date {
     return date;
 }
 
+/**
+ * A bare year of five or more digits (the timeline reaches 3 million BCE, past
+ * what a JS Date holds): the whole year, by arithmetic.
+ */
+function deepYearRange(isoDate: string): DateRange | null {
+    const match = /^(-?)(\d{5,7})$/.exec(isoDate);
+    if (!match) {
+        return null;
+    }
+    const year = Number(match[2]) * (match[1] ? -1 : 1);
+
+    return {
+        startISODate: `${isoDate}-01-01`,
+        endISODate: `${year + 1}-01-01`,
+        startDecimalDate: year,
+        endDecimalDate: year + 1,
+    };
+}
+
 function dateRangeFromISODate(isoDate: string): DateRange | null {
+    const deep = deepYearRange(isoDate);
+    if (deep) {
+        return deep;
+    }
+
     if (!isoDate || !/^-?\d{1,4}(?:-\d\d){0,2}$/.test(isoDate)) {
         return null;
     }

@@ -64,7 +64,8 @@ class AmbientMapStoriesAction
         if ($envelopes !== []) {
             $query->where(function ($q) use ($envelopes): void {
                 foreach ($envelopes as $envelope) {
-                    $q->orWhereRaw('ms.bbox && ST_MakeEnvelope(?, ?, ?, ?, 4326)', $envelope);
+                    // ST_Intersects, not &&: a box over the date line is two envelopes (MapStoryGeometry::envelopeSql).
+                    $q->orWhereRaw('ST_Intersects(ms.bbox, ST_MakeEnvelope(?, ?, ?, ?, 4326))', $envelope);
                 }
             });
         }

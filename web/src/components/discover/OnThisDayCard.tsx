@@ -14,9 +14,9 @@ import type { DiscoverVariant } from './kit';
 /** The small crossed swords beside a name: it has a step-by-step battle map. */
 export function BattleMapMark({ className }: { className?: string }) {
   return (
-    <span title="Has a battle map" className={cn('relative flex-none text-amber-700 dark:text-amber-400', className)}>
+    <span title="Has a story map" className={cn('relative flex-none text-amber-700 dark:text-amber-400', className)}>
       <Swords size={13} aria-hidden />
-      <span className="sr-only">, has a battle map</span>
+      <span className="sr-only">, has a story map</span>
     </span>
   );
 }

@@ -295,7 +295,7 @@ final class MapStoryAmbient
             }
         }
 
-        return MapStoryGeometry::extent($parts);
+        return MapStoryGeometry::extentAcrossDateLine($parts);
     }
 
     /**

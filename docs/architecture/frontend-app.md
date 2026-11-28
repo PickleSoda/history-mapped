@@ -141,9 +141,12 @@ ambient stories.
 
 ### Timeline, panels, search
 
-- **Timeline** (`TimelineScope.tsx`, built on `@timescope/react`). Axis from −10000 to 2050.
-  Dragging updates only the readout (`liveScrub`); releasing commits `t`, and the map re-filters
-  then. There is no play button or range control.
+- **Timeline** (`TimelineScope.tsx`, built on `@timescope/react`). Years from 3 million BCE to
+  2050. The axis is linear from 10,000 BCE and logarithmic before it: each tenfold step back
+  (10,000 → 100,000 → 1 million years) takes the same width, and a year there snaps to two
+  significant figures, with compact tick labels ("250k BCE"). `lib/timeline/year.ts` converts
+  (`yearToAxis` / `axisToYear`). Dragging updates only the readout (`liveScrub`); releasing commits
+  `t`, and the map re-filters then. There is no play button or range control.
 - **Detail panel** (`DetailPanel.tsx`): entity, relationships and chronicles. It shows the image,
   save controls, map-story buttons, chronicle chips and a relationship timeline. Expand opens
   `EntityPage` as a full page.

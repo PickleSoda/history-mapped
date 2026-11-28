@@ -134,7 +134,7 @@ that the Q-id is the story's anchor, and the author leaves that entity's descrip
 
 | Limit | Effect | Workaround |
 |---|---|---|
-| The timeline starts at 10,000 BC (`AXIS_MIN`) | the validators accept earlier years, but the timeline clamps | catalogue rows before it are `blocked:before-timeline` until the player is checked there |
+| The timeline reaches 3 million BCE, logarithmic before 10,000 BCE | scrubbing there lands on years rounded to two significant figures | none: a story step keeps its own year (-63,500 stays -63,500) |
 | No route may cross the antimeridian | Pacific crossings (Cook, the Manila galleons, Polynesia) | split the line at 180° |
 | OpenHistoricalMap lacks some polities' borders | Nazi Germany outside 1940–41, the Kingdom of Italy, the Union | the story draws its own regions |
 | `research --section` matches the first section that starts with the name | a broad name returns a long parent section and cuts the rest | name the subsection; one long section per call |

@@ -1,4 +1,7 @@
 /** Typed map-story endpoints (step-by-step story maps, and their ambient state). */
+import { unwrapStory } from '@/lib/map-story/antimeridian';
+import { StoryPinsSchema } from '@/lib/map-story/pins';
+import type { StoryPin } from '@/lib/map-story/pins';
 import { AmbientStoriesSchema, MapStorySchema } from '@/lib/schemas/map-story';
 import type { AmbientStory, MapStory } from '@/lib/schemas/map-story';
 import { MapStoryListSchema } from '@/lib/schemas/map-story-list';
@@ -9,7 +12,9 @@ import { api } from './client';
 export async function mapStory(slug: string, signal?: AbortSignal): Promise<MapStory> {
   const { data } = await api.get(`/api/v1/map-stories/${encodeURIComponent(slug)}`, { signal });
   const payload = (data as { data?: unknown }).data ?? data;
-  return MapStorySchema.parse(payload);
+  const story = MapStorySchema.parse(payload);
+  // A Pacific crossing plays the short way, over the date line.
+  return { ...story, document: unwrapStory(story.document) };
 }
 
 /**
@@ -27,6 +32,12 @@ export async function ambientStories(
     signal,
   });
   return AmbientStoriesSchema.parse(data).data;
+}
+
+/** GET /map-stories/pins — every story's kind, title, years and home point (ETag-cached). */
+export async function mapStoryPins(signal?: AbortSignal): Promise<StoryPin[]> {
+  const { data } = await api.get('/api/v1/map-stories/pins', { signal });
+  return StoryPinsSchema.parse(data).data;
 }
 
 export interface MapStoryListParams {

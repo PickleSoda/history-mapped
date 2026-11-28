@@ -40,6 +40,7 @@ function Brand({ className }: { className?: string }) {
 }
 
 const NAV = [
+  { to: '/browse/stories', label: 'Story maps' },
   { to: '/browse', label: 'Browse' },
   { to: '/docs', label: 'Docs' },
 ] as const;
@@ -204,7 +205,7 @@ function SiteFooter() {
             </li>
             <li>
               <Link to={storiesPath()} className={FOOTER_LINK}>
-                Battle maps
+                Story maps
               </Link>
             </li>
           </FooterGroup>

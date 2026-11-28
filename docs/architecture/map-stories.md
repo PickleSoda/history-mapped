@@ -1,13 +1,13 @@
 # Map stories
 
-A map story replays one subject step by step on the map. A battle shows its units, positions and
-manoeuvres. An epidemic shows its spread, and a trade network its routes and ports. Each step has a
+A map story (a "story map" in the interface) replays one subject step by step on the map. A battle
+shows its units, positions and manoeuvres. An epidemic shows its spread, and a trade network its routes and ports. Each step has a
 date, a short narrative and a camera, and the story as a whole states its sources and its
 uncertainty. This page covers the document format, the story's life from builder to database, and
 how the public app plays it.
 
 > **Audience:** developers, editors, historians, product · **Read time:** 9 minutes ·
-> **Last reviewed:** 2026-11-14 · **Code:** `pipeline/map_stories/`, `api/app/Actions/MapStory/*`,
+> **Last reviewed:** 2026-11-28 · **Code:** `pipeline/map_stories/`, `api/app/Actions/MapStory/*`,
 > `api/app/Support/MapStory/*`, `web/src/lib/map-story/*` · **How-to:** [Authoring map stories](../implementation-docs/map-story-authoring.md)
 
 ## At a glance
@@ -24,6 +24,7 @@ flowchart TB
     DB --> API["GET /api/v1/map-stories"]
     API --> P["Story player"]
     API --> AMB["Ambient layer"]
+    API --> PIN["Story pins and the Stories tab"]
 ```
 
 - **The database row is the live copy.** The JSON files are seeds and exports. `map-stories:sync`
@@ -152,7 +153,7 @@ sequenceDiagram
     participant O as StoryOverlay
     participant M as Map
 
-    U->>SP: Play (an entity's story button, a battle map, an ambient card, or a link)
+    U->>SP: Play (a story pin, the Stories tab, an entity's story button, or a link)
     SP->>API: GET /map-stories/{slug}
     API-->>SP: the resolved document
     SP->>O: start at step 0 (URL story=slug, sstep=0)
@@ -175,8 +176,23 @@ sequenceDiagram
 - **Ambient stories** draw a faint layer of routes, regions, outbreaks and ports on the atlas for
   the current year whenever nothing is playing (`GET /map-stories/ambient?year=&bbox=`). The card
   on that layer has a "Play" button.
-- **Where readers find stories:** the swords marker on the map (the tile property
-  `has_map_story`), the entity panel and page, the landing page, `/browse` and `/browse/stories`.
+- **Story pins** stand on the plain atlas for every story whose years hold the timeline's year
+  (labelled) or come close to it (faint). "Close" widens with distance from the present: ten years
+  in the modern age, a century around 3000 BCE, a millennium in the Ice Age. They come from
+  `GET /map-stories/pins` (every story's kind, title, years and home point, ETag-cached) and sit
+  over the entity markers; a click opens a card with "Play the story". Code:
+  `web/src/lib/map-story/pins.ts`, `StoryPinLayer.tsx`.
+- **The Stories tab** is the first tab of the atlas sidebar and the phone sheet, and opens by
+  default. It lists the 14 stories closest in time to the timeline's year, those it falls inside
+  first, and follows the timeline while it is dragged.
+- **Where else readers find stories:** the swords marker on an entity with a story (the tile
+  property `has_map_story`), the entity panel and page, "Story maps" in the site header, the
+  landing page, `/browse` and `/browse/stories`.
+- **Across the 180° meridian:** stored longitudes stay in −180..180. When a story loads, the
+  player unwraps them (`web/src/lib/map-story/antimeridian.ts`): it cuts the story at its widest
+  empty band of longitude, makes every line continuous, and keeps each unit continuous from step to
+  step, so a Pacific crossing draws and animates the short way. Sync stores such a story's box as
+  two envelopes either side of the date line (`MapStoryGeometry::extentAcrossDateLine`).
 - **Admin preview:** the admin story editor shows this same player in an iframe
   (`/app?story=<slug>&sstep=0&preview=1`) and sends it the draft as you type. See
   [Admin and editing](admin-map-editor.md#the-map-story-editor).

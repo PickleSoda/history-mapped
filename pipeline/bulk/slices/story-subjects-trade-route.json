@@ -1,0 +1,10 @@
+{
+ "id": "story-subjects-trade-route",
+ "entity_type": "trade_route",
+ "description": "Map-story subjects of kind trade_route the atlas lacked (wave 3 batch B)",
+ "where": "VALUES ?item { wd:Q1083386 wd:Q1977245 }",
+ "min_sitelinks": 0,
+ "require": [],
+ "priority": 1,
+ "notes": "the French Connection and rum-running; hand-picked from catalogue.tsv"
+}

@@ -28,7 +28,7 @@ const SORTS: { value: StorySort; label: string }[] = [
  *  kind filters and a year / title sort. Cards open the story on the globe. */
 export function StoriesPage() {
   useDocumentMeta({
-    title: 'Battle maps',
+    title: 'Story maps',
     description: 'Step-by-step maps of battles, sieges, epidemics and trade routes, played on the History Mapped globe.',
   });
   const [kind, setKind] = useState<string | null>(null);
@@ -47,9 +47,9 @@ export function StoriesPage() {
 
   return (
     <BrowseShell>
-      <Breadcrumbs items={[{ label: 'Browse', to: browsePath() }, { label: 'Battle maps' }]} />
+      <Breadcrumbs items={[{ label: 'Browse', to: browsePath() }, { label: 'Story maps' }]} />
       <header className="max-w-3xl">
-        <h1 className="font-heading text-4xl font-semibold tracking-tight sm:text-5xl">Battle maps</h1>
+        <h1 className="font-heading text-4xl font-semibold tracking-tight sm:text-5xl">Story maps</h1>
         <p className="mt-3 text-lg text-muted-foreground">
           Step-by-step maps of battles and sieges, and of epidemics and trade routes, drawn on the historical
           borders of their day. Each one plays on the globe.
@@ -75,7 +75,7 @@ export function StoriesPage() {
         ) : (
           <span />
         )}
-        <Segmented label="Sort battle maps" value={sort} options={SORTS} onChange={setSort} />
+        <Segmented label="Sort story maps" value={sort} options={SORTS} onChange={setSort} />
       </div>
 
       <div className="mt-5">
@@ -83,13 +83,13 @@ export function StoriesPage() {
         {isError && (
           <QueryNotice
             error={error}
-            what="battle maps"
-            missing="The battle-map index is on its way. The maps already play on the globe."
+            what="story maps"
+            missing="The story-map index is on its way. The maps already play on the globe."
             onRetry={() => void refetch()}
           />
         )}
         {data && rows.length === 0 && (
-          <Notice title={kind ? `No ${storyKindName(kind).toLowerCase()} yet.` : 'No battle maps yet.'} />
+          <Notice title={kind ? `No ${storyKindName(kind).toLowerCase()} yet.` : 'No story maps yet.'} />
         )}
         {rows.length > 0 && (
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

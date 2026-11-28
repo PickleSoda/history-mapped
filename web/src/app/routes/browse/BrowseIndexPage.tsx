@@ -29,7 +29,7 @@ function CuratedSets() {
     <BrowseSection
       id="sets"
       title="Curated sets"
-      lede="Hand-picked paths through the atlas: chronicles, battle maps and the people, places and events behind them."
+      lede="Hand-picked paths through the atlas: story maps, chronicles and the people, places and events behind them."
     >
       {isLoading && <CardSkeletons count={3} itemClassName="h-56" />}
       {isError && (
@@ -100,13 +100,13 @@ function StoryStrip() {
   const total = data?.pages[0]?.meta.total;
   return (
     <BrowseSection
-      id="battle-maps"
-      title="Battle maps"
+      id="story-maps"
+      title="Story maps"
       count={total}
-      lede="Step-by-step maps of battles, sieges, epidemics and trade routes. They play on the globe."
+      lede="Step-by-step maps of voyages, pirate raids, migrations, epidemics, trade routes and battles. They play on the globe."
       action={
         <Link to={storiesPath()} className={MORE_LINK}>
-          All battle maps <ArrowRight size={14} aria-hidden />
+          All story maps <ArrowRight size={14} aria-hidden />
         </Link>
       }
     >
@@ -114,12 +114,12 @@ function StoryStrip() {
       {isError && (
         <QueryNotice
           error={error}
-          what="battle maps"
-          missing="The battle-map index is on its way. The maps already play on the globe."
+          what="story maps"
+          missing="The story-map index is on its way. The maps already play on the globe."
           onRetry={() => void refetch()}
         />
       )}
-      {data && rows.length === 0 && <Notice title="No battle maps yet." />}
+      {data && rows.length === 0 && <Notice title="No story maps yet." />}
       {rows.length > 0 && (
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {rows.map((s) => (
@@ -133,13 +133,13 @@ function StoryStrip() {
 
 const JUMPS: { id: string; label: string }[] = [
   { id: 'today', label: 'Today' },
+  { id: 'story-maps', label: 'Story maps' },
   { id: 'sets', label: 'Curated sets' },
   { id: 'era', label: 'Eras' },
   { id: 'region', label: 'Regions' },
   { id: 'theme', label: 'Themes' },
   { id: 'type', label: 'Kinds' },
   { id: 'chronicles', label: 'Chronicles' },
-  { id: 'battle-maps', label: 'Battle maps' },
 ];
 
 /** Scroll to `#section` once the page has content (breadcrumbs link to
@@ -157,7 +157,7 @@ function useScrollToHash(ready: boolean) {
 export function BrowseIndexPage() {
   useDocumentMeta({
     title: 'Browse',
-    description: 'Browse History Mapped by curated set, era, region and theme, or open a chronicle or a battle map.',
+    description: 'Browse History Mapped by curated set, era, region and theme, or open a chronicle or a story map.',
   });
   const { tags, isLoading, isError, error, refetch } = useTags();
   const sections = useMemo(() => facetSections(tags), [tags]);
@@ -168,7 +168,7 @@ export function BrowseIndexPage() {
       <header className="max-w-3xl">
         <h1 className="font-heading text-4xl font-semibold tracking-tight sm:text-5xl">Browse</h1>
         <p className="mt-3 text-lg text-muted-foreground">
-          Every chronicle, battle map, person, place and event in the atlas, by curated set, era, region and theme.
+          Every story map, chronicle, person, place and event in the atlas, by curated set, era, region and theme.
           Each has its own page, and the globe is always one click away.
         </p>
         <nav aria-label="On this page" className="mt-5 flex flex-wrap gap-1.5">
@@ -195,6 +195,7 @@ export function BrowseIndexPage() {
         >
           <DiscoverSection />
         </BrowseSection>
+        <StoryStrip />
         <CuratedSets />
         {isLoading && (
           <BrowseSection id="era" title="Eras">
@@ -210,7 +211,6 @@ export function BrowseIndexPage() {
           <FacetGrid key={s.facet} section={s} />
         ))}
         <ChronicleStrip />
-        <StoryStrip />
       </div>
     </BrowseShell>
   );

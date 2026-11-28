@@ -64,7 +64,7 @@ export const parseAsFull = createParser<boolean>({
 export const parseAsChronicleTags = parseAsArrayOf(parseAsString, ',');
 
 /** The tabs of the atlas sidebar / sheet list. */
-export const BROWSE_TABS = ['entities', 'chronicles', 'today'] as const;
+export const BROWSE_TABS = ['stories', 'entities', 'chronicles', 'today'] as const;
 export type BrowseTab = (typeof BROWSE_TABS)[number];
 
 /** tab = "chronicles" | "today" — the sidebar / sheet list tab (absent: entities). */

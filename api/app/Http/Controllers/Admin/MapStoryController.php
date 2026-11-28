@@ -127,7 +127,7 @@ class MapStoryController extends Controller
             'chronicle_id' => ['required_without:entity_id', 'nullable', 'uuid', 'exists:chronicles,chronicle_id'],
             'kind' => ['required', Rule::in(V::STORY_KINDS)],
             'title' => ['required', 'string', 'max:120'],
-            'year' => ['required', 'integer', 'between:-10000,2100'],
+            'year' => ['required', 'integer', 'between:-3000000,2100'],
         ]);
         $owner = isset($data['entity_id'])
             ? Entity::query()->findOrFail($data['entity_id'])

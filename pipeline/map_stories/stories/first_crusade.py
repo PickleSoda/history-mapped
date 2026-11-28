@@ -15,6 +15,10 @@ from pipeline.map_stories.geo import hull_region, offset
 from pipeline.map_stories.layout import Story, ent, route, when
 
 # ── places (lon, lat) ────────────────────────────────────────────────────────
+# Layer of the Cross and Crescent chronicle (its first six entries tell this crusade).
+CHRONICLE = "cross-and-crescent"
+CHRONICLE_ENTRIES = {"clermont": 0, "peoples-crusade": 2, "antioch-siege": 3, "jerusalem": 4, "ascalon": 5}
+
 CLERMONT = (3.08694, 45.77972)         # Clermont-Ferrand P625
 TOULOUSE = (1.44333, 43.60444)
 GENOA = (8.93389, 44.40722)
@@ -477,11 +481,16 @@ def build() -> dict:
         march("ascalon-march", "To Ascalon, August 1099", "crusaders", _line(TO_ASCALON)),
     ]
 
+    for step in st.steps:
+        if step["id"] in CHRONICLE_ENTRIES:
+            step["entry"] = CHRONICLE_ENTRIES[step["id"]]
+
     return st.doc(
         schema=3,
         slug="first-crusade",
         kind="campaign",
         entity={"name": "First Crusade", "wikidata": "Q51649"},
+        chronicle={"slug": CHRONICLE},
         title="The First Crusade, 1095–1099",
         date_label="1095–1099",
         year=1095,

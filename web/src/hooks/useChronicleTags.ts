@@ -51,7 +51,8 @@ const tabParam = parseAsBrowseTab.withOptions({ history: 'replace' });
 const useTabRequest = create<{ request: { tab: BrowseTab } | null }>()(() => ({ request: null }));
 
 /**
- * The sidebar/sheet list tab, kept in URL `tab` (absent: entities) so a link
+ * The sidebar/sheet list tab, kept in URL `tab` (absent: stories, the story
+ * maps around the year) so a link
  * can open one and it survives the sidebar's unmount while a chronicle or a
  * battle map plays.
  *
@@ -67,7 +68,7 @@ export function useBrowseTab(onFollow?: () => void) {
   const [param, setParam] = useQueryState('tab', tabParam);
   const request = useTabRequest((s) => s.request);
   const key = tags.join(',');
-  const [tab, setTabState] = useState<BrowseTab>(key ? 'chronicles' : (param ?? 'entities'));
+  const [tab, setTabState] = useState<BrowseTab>(key ? 'chronicles' : (param ?? 'stories'));
   const [seen, setSeen] = useState(key);
   const [seenParam, setSeenParam] = useState(param);
   const [seenRequest, setSeenRequest] = useState(request);

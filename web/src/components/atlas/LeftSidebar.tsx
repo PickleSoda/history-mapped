@@ -1,4 +1,4 @@
-import { List, PanelLeftClose, ScrollText, Sparkles } from 'lucide-react';
+import { List, Map as MapIcon, PanelLeftClose, ScrollText, Sparkles } from 'lucide-react';
 import { useState } from 'react';
 import { DiscoverPanel } from '@/components/discover/DiscoverPanel';
 import { useBrowseTab } from '@/hooks';
@@ -7,6 +7,7 @@ import { cn } from '@/lib/utils';
 import { BrowseTab } from './BrowseTab';
 import { ChronicleList } from './ChronicleList';
 import { NavBreadcrumb } from './NavBreadcrumb';
+import { StoryTab } from './StoryTab';
 
 function TabButton({
   active,
@@ -88,6 +89,12 @@ export function LeftSidebar() {
       {collapsed ? (
         <div className="flex flex-col items-center gap-1.5 py-2.5">
           <RailIcon
+            active={tab === 'stories'}
+            onClick={() => openTab('stories')}
+            icon={MapIcon}
+            label="Story maps"
+          />
+          <RailIcon
             active={tab === 'entities'}
             onClick={() => openTab('entities')}
             icon={List}
@@ -111,6 +118,13 @@ export function LeftSidebar() {
           <NavBreadcrumb className="flex-none" />
           <div className="flex items-center gap-2 border-b px-3 py-2">
             <div className="flex flex-1 gap-0.5 rounded-lg bg-muted p-0.5">
+              <TabButton
+                active={tab === 'stories'}
+                onClick={() => setTab('stories')}
+                icon={MapIcon}
+              >
+                Stories
+              </TabButton>
               <TabButton
                 active={tab === 'entities'}
                 onClick={() => setTab('entities')}
@@ -143,7 +157,15 @@ export function LeftSidebar() {
             </button>
           </div>
           <div className="min-h-0 flex-1 overflow-y-auto">
-            {tab === 'entities' ? <BrowseTab /> : tab === 'chronicles' ? <ChronicleList /> : <DiscoverPanel />}
+            {tab === 'stories' ? (
+              <StoryTab />
+            ) : tab === 'entities' ? (
+              <BrowseTab />
+            ) : tab === 'chronicles' ? (
+              <ChronicleList />
+            ) : (
+              <DiscoverPanel />
+            )}
           </div>
         </>
       )}

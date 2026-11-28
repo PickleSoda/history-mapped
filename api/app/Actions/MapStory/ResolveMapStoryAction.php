@@ -118,7 +118,7 @@ class ResolveMapStoryAction
                 'ambient' => $ambient,
                 'step_count' => count($array['steps'] ?? []),
                 'ambient_steps' => $ambientSteps,
-                'bbox' => $bbox === null ? null : DB::raw(vsprintf('ST_MakeEnvelope(%F, %F, %F, %F, 4326)', $bbox)),
+                'bbox' => $bbox === null ? null : DB::raw(MapStoryGeometry::envelopeSql($bbox)),
             ],
         ];
     }
