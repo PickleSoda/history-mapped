@@ -1,0 +1,3940 @@
+{
+ "schema": 3,
+ "slug": "qin-dynasty",
+ "kind": "expansion",
+ "entity": {
+  "name": "Qin dynasty",
+  "wikidata": "Q7183"
+ },
+ "title": "Qin: unification and the push south, 230-206 BCE",
+ "date_label": "230-206 BCE",
+ "year": -230,
+ "period": {
+  "start": {
+   "year": -230
+  },
+  "end": {
+   "year": -206
+  }
+ },
+ "camera": {
+  "center": [
+   112.0,
+   33.0
+  ],
+  "zoom": 4.2
+ },
+ "intro": "In 230 BCE the western state of Qin, under King Ying Zheng, began a series of wars against the six other kingdoms of the Warring States period. Han, Zhao, Yan, Wei, Chu and Qi fell one after another, the last in 221 BCE, and Ying Zheng took the title of First Emperor. The new empire then pushed outward: north into the Ordos against the Xiongnu in 215 BCE, and south in 214 BCE against the Baiyue, with a great army and a canal for supply. After the emperor's death in 210 BCE the empire fell into revolt, and Ziying surrendered Xianyang to Liu Bang in 207 BCE. The story follows the conquests, the frontier campaigns and the collapse.",
+ "outcome": "Qin ended the Warring States, created the first Chinese empire and extended it to the south, but it fell within fourteen years; the Han kept its institutions.",
+ "uncertainty": "All routes (the campaigns against the six states, the Ordos, the southern march, the emperor's last tour and the rebels' advance) are reconstructed between named places, as are the shaded areas of land; the Zhao line shows only one of three armies. Xinzheng, Handan, Ji, Daliang, Shouchun, Linzi, Xianyang, Guangzhou, Lingqu, Pingyuanjin and Shaqiu are placed at modern equivalents, and the site of the Dazexiang Uprising is approximate. The two main articles differ: the Qin dynasty article has Ziying surrender in 207 BCE, gives the dynasty fourteen years and two emperors, and puts about 100,000 men on the northern border in 214 BCE; the article on the wars has the surrender in 206 BCE, fifteen years, Ziying as third emperor and over 300,000 men under Meng Tian in 215 BCE. The Qin dynasty article dates the Zhou dynasty's end to 256 BCE yet places Qin's deposing of its remnants at Luoyang between 223 and 221 BCE. Army sizes and death tolls are the articles' figures. The second southern campaign has no precise date, and Hanoi is only a possible limit.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Qin campaigns (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Land held by Qin",
+   "style": "fill"
+  },
+  {
+   "swatch": "#2563eb",
+   "label": "Rebels",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Qin dynasty - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qin_dynasty",
+   "kind": "web"
+  },
+  {
+   "title": "Qin's wars of unification - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qin%27s_wars_of_unification",
+   "kind": "web"
+  },
+  {
+   "title": "Qin Shi Huang - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+   "kind": "web"
+  },
+  {
+   "title": "Chu (state) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chu_(state)",
+   "kind": "web"
+  },
+  {
+   "title": "Lingqu - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lingqu",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "qin",
+   "name": "Qin",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Qin dynasty",
+    "wikidata": "Q7183"
+   }
+  },
+  {
+   "id": "rebels",
+   "name": "Rebels (Chu)",
+   "color": "#2563eb",
+   "polity": {
+    "name": "Chu (restored by the rebels)"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "qineast",
+   "side": "qin",
+   "kind": "army",
+   "label": "Qin armies: Han, Zhao, Yan"
+  },
+  {
+   "id": "qinwc",
+   "side": "qin",
+   "kind": "army",
+   "label": "Qin armies: Wei, Chu"
+  },
+  {
+   "id": "lixin",
+   "side": "qin",
+   "kind": "army",
+   "label": "Li Xin's army"
+  },
+  {
+   "id": "qinnorth",
+   "side": "qin",
+   "kind": "army",
+   "label": "Meng Tian's army"
+  },
+  {
+   "id": "qinsouth",
+   "side": "qin",
+   "kind": "army",
+   "label": "Southern army"
+  },
+  {
+   "id": "emperor",
+   "side": "qin",
+   "kind": "expedition",
+   "label": "Emperor's last tour"
+  },
+  {
+   "id": "rebels",
+   "side": "rebels",
+   "kind": "army",
+   "label": "Liu Bang's rebels"
+  }
+ ],
+ "features": [
+  {
+   "id": "xinzheng",
+   "kind": "city",
+   "label": "Xinzheng",
+   "at": [
+    113.74,
+    34.4
+   ],
+   "active": false,
+   "entity": {
+    "name": "Xinzheng"
+   }
+  },
+  {
+   "id": "handan",
+   "kind": "city",
+   "label": "Handan",
+   "at": [
+    114.48,
+    36.6
+   ],
+   "active": false,
+   "entity": {
+    "name": "Handan"
+   }
+  },
+  {
+   "id": "ji",
+   "kind": "city",
+   "label": "Ji",
+   "at": [
+    116.4,
+    39.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ji"
+   }
+  },
+  {
+   "id": "daliang",
+   "kind": "city",
+   "label": "Daliang",
+   "at": [
+    114.35,
+    34.8
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kaifeng"
+   }
+  },
+  {
+   "id": "shouchun",
+   "kind": "city",
+   "label": "Shouchun",
+   "at": [
+    116.78,
+    32.58
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shouchun"
+   }
+  },
+  {
+   "id": "linzi",
+   "kind": "city",
+   "label": "Linzi",
+   "at": [
+    118.34,
+    36.87
+   ],
+   "active": false,
+   "entity": {
+    "name": "Linzi"
+   }
+  },
+  {
+   "id": "capital",
+   "kind": "city",
+   "label": "Xianyang",
+   "at": [
+    108.7,
+    34.33
+   ],
+   "active": false,
+   "entity": {
+    "name": "Xianyang"
+   }
+  },
+  {
+   "id": "xianyang",
+   "kind": "city",
+   "label": "Xianyang",
+   "at": [
+    108.7,
+    34.33
+   ],
+   "active": false,
+   "entity": {
+    "name": "Xianyang"
+   }
+  },
+  {
+   "id": "guangzhou",
+   "kind": "port",
+   "label": "Guangzhou",
+   "at": [
+    113.26,
+    23.13
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guangzhou"
+   }
+  },
+  {
+   "id": "lingqu",
+   "kind": "site",
+   "label": "Lingqu canal",
+   "at": [
+    110.67,
+    25.62
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lingqu canal"
+   }
+  },
+  {
+   "id": "shaqiu",
+   "kind": "site",
+   "label": "Shaqiu, where Qin Shi Huang died",
+   "at": [
+    115.0,
+    37.1
+   ],
+   "active": false
+  },
+  {
+   "id": "daze",
+   "kind": "site",
+   "label": "Dazexiang, revolt of 209 BCE",
+   "at": [
+    116.9,
+    33.4
+   ],
+   "active": false
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Qin against Han, Zhao and Yan, 230-226 BCE",
+   "line": [
+    [
+     108.7,
+     34.33
+    ],
+    [
+     109.0775,
+     34.4663
+    ],
+    [
+     109.4563,
+     34.6015
+    ],
+    [
+     109.8363,
+     34.7355
+    ],
+    [
+     110.2175,
+     34.8684
+    ],
+    [
+     110.6,
+     35.0
+    ],
+    [
+     110.9853,
+     35.0179
+    ],
+    [
+     111.3707,
+     35.0347
+    ],
+    [
+     111.7563,
+     35.0502
+    ],
+    [
+     112.1421,
+     35.0645
+    ],
+    [
+     112.5279,
+     35.0775
+    ],
+    [
+     112.9139,
+     35.0894
+    ],
+    [
+     113.3,
+     35.1
+    ],
+    [
+     113.4475,
+     34.8668
+    ],
+    [
+     113.5942,
+     34.6335
+    ],
+    [
+     113.74,
+     34.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routew",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Qin against Wei and Chu, 225-223 BCE",
+   "line": [
+    [
+     113.74,
+     34.4
+    ],
+    [
+     113.9949,
+     34.1339
+    ],
+    [
+     114.2483,
+     33.8672
+    ],
+    [
+     114.5,
+     33.6
+    ],
+    [
+     114.4629,
+     33.9
+    ],
+    [
+     114.4255,
+     34.2
+    ],
+    [
+     114.3879,
+     34.5
+    ],
+    [
+     114.35,
+     34.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routeq",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Li Xin against Qi, 221 BCE",
+   "line": [
+    [
+     116.4,
+     39.9
+    ],
+    [
+     116.5223,
+     39.5602
+    ],
+    [
+     116.6435,
+     39.2204
+    ],
+    [
+     116.7635,
+     38.8804
+    ],
+    [
+     116.8823,
+     38.5402
+    ],
+    [
+     117.0,
+     38.2
+    ],
+    [
+     117.2719,
+     37.9352
+    ],
+    [
+     117.5417,
+     37.6698
+    ],
+    [
+     117.8097,
+     37.4038
+    ],
+    [
+     118.0758,
+     37.1372
+    ],
+    [
+     118.34,
+     36.87
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routen",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Meng Tian to the Ordos, 215 BCE",
+   "line": [
+    [
+     108.7,
+     34.33
+    ],
+    [
+     108.7279,
+     34.64
+    ],
+    [
+     108.7561,
+     34.95
+    ],
+    [
+     108.7844,
+     35.26
+    ],
+    [
+     108.813,
+     35.57
+    ],
+    [
+     108.8417,
+     35.88
+    ],
+    [
+     108.8708,
+     36.19
+    ],
+    [
+     108.9,
+     36.5
+    ],
+    [
+     108.9787,
+     36.8001
+    ],
+    [
+     109.0581,
+     37.1002
+    ],
+    [
+     109.1381,
+     37.4002
+    ],
+    [
+     109.2187,
+     37.7001
+    ],
+    [
+     109.3,
+     38.0
+    ],
+    [
+     109.3393,
+     38.32
+    ],
+    [
+     109.3789,
+     38.64
+    ],
+    [
+     109.4189,
+     38.96
+    ],
+    [
+     109.4593,
+     39.28
+    ],
+    [
+     109.5,
+     39.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routes",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Southern campaign, from 214 BCE",
+   "line": [
+    [
+     108.7,
+     34.33
+    ],
+    [
+     108.9164,
+     34.0291
+    ],
+    [
+     109.1312,
+     33.7277
+    ],
+    [
+     109.3445,
+     33.426
+    ],
+    [
+     109.5564,
+     33.124
+    ],
+    [
+     109.7668,
+     32.8216
+    ],
+    [
+     109.9757,
+     32.5188
+    ],
+    [
+     110.1833,
+     32.2157
+    ],
+    [
+     110.3895,
+     31.9123
+    ],
+    [
+     110.5943,
+     31.6085
+    ],
+    [
+     110.7978,
+     31.3044
+    ],
+    [
+     111.0,
+     31.0
+    ],
+    [
+     110.9429,
+     30.6668
+    ],
+    [
+     110.8863,
+     30.3335
+    ],
+    [
+     110.83,
+     30.0002
+    ],
+    [
+     110.7741,
+     29.6669
+    ],
+    [
+     110.7186,
+     29.3336
+    ],
+    [
+     110.6634,
+     29.0002
+    ],
+    [
+     110.6086,
+     28.6668
+    ],
+    [
+     110.5541,
+     28.3334
+    ],
+    [
+     110.5,
+     28.0
+    ],
+    [
+     110.5247,
+     27.66
+    ],
+    [
+     110.5493,
+     27.32
+    ],
+    [
+     110.5737,
+     26.98
+    ],
+    [
+     110.598,
+     26.64
+    ],
+    [
+     110.6221,
+     26.3
+    ],
+    [
+     110.6461,
+     25.96
+    ],
+    [
+     110.67,
+     25.62
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routet",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "The last tour, 210 BCE",
+   "line": [
+    [
+     108.7,
+     34.33
+    ],
+    [
+     109.1104,
+     34.3936
+    ],
+    [
+     109.5215,
+     34.4558
+    ],
+    [
+     109.9331,
+     34.5166
+    ],
+    [
+     110.3453,
+     34.5761
+    ],
+    [
+     110.7582,
+     34.6342
+    ],
+    [
+     111.1715,
+     34.6908
+    ],
+    [
+     111.5855,
+     34.7461
+    ],
+    [
+     112.0,
+     34.8
+    ],
+    [
+     112.4142,
+     34.8495
+    ],
+    [
+     112.8289,
+     34.8975
+    ],
+    [
+     113.2441,
+     34.9442
+    ],
+    [
+     113.6597,
+     34.9894
+    ],
+    [
+     114.0758,
+     35.0333
+    ],
+    [
+     114.4923,
+     35.0757
+    ],
+    [
+     114.9093,
+     35.1166
+    ],
+    [
+     115.3267,
+     35.1562
+    ],
+    [
+     115.7444,
+     35.1943
+    ],
+    [
+     116.1626,
+     35.231
+    ],
+    [
+     116.5811,
+     35.2662
+    ],
+    [
+     117.0,
+     35.3
+    ],
+    [
+     117.3992,
+     35.3366
+    ],
+    [
+     117.7987,
+     35.3719
+    ],
+    [
+     118.1985,
+     35.4059
+    ],
+    [
+     118.5987,
+     35.4386
+    ],
+    [
+     118.9992,
+     35.47
+    ],
+    [
+     119.4,
+     35.5
+    ],
+    [
+     119.0762,
+     35.6891
+    ],
+    [
+     118.7509,
+     35.8774
+    ],
+    [
+     118.4241,
+     36.0648
+    ],
+    [
+     118.0957,
+     36.2513
+    ],
+    [
+     117.7657,
+     36.4369
+    ],
+    [
+     117.4342,
+     36.6215
+    ],
+    [
+     117.1011,
+     36.8053
+    ],
+    [
+     116.7663,
+     36.9881
+    ],
+    [
+     116.43,
+     37.17
+    ],
+    [
+     116.0723,
+     37.1541
+    ],
+    [
+     115.7147,
+     37.1371
+    ],
+    [
+     115.3572,
+     37.1191
+    ],
+    [
+     115.0,
+     37.1
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "conq",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Qin and its conquests, 230-221 BCE",
+   "area": [
+    [
+     108.7225,
+     33.8808
+    ],
+    [
+     108.3328,
+     33.9986
+    ],
+    [
+     108.1715,
+     34.2229
+    ],
+    [
+     108.2337,
+     34.5631
+    ],
+    [
+     108.5709,
+     34.7668
+    ],
+    [
+     113.7444,
+     34.8495
+    ],
+    [
+     114.1299,
+     34.7147
+    ],
+    [
+     114.2759,
+     34.483
+    ],
+    [
+     114.1893,
+     34.1464
+    ],
+    [
+     113.8415,
+     33.9584
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "qin"
+  },
+  {
+   "id": "emp",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Qin empire, 221 BCE",
+   "area": [
+    [
+     108.7225,
+     33.8808
+    ],
+    [
+     108.3328,
+     33.9986
+    ],
+    [
+     108.1715,
+     34.2229
+    ],
+    [
+     108.2337,
+     34.5631
+    ],
+    [
+     108.5709,
+     34.7668
+    ],
+    [
+     113.7444,
+     34.8495
+    ],
+    [
+     114.1299,
+     34.7147
+    ],
+    [
+     114.2759,
+     34.483
+    ],
+    [
+     114.1893,
+     34.1464
+    ],
+    [
+     113.8415,
+     33.9584
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "qin"
+  },
+  {
+   "id": "north",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Ordos, 215 BCE",
+   "area": [
+    [
+     109.9669,
+     39.5991
+    ],
+    [
+     109.9574,
+     39.5289
+    ],
+    [
+     109.9305,
+     39.4615
+    ],
+    [
+     109.8871,
+     39.3995
+    ],
+    [
+     109.8289,
+     39.3452
+    ],
+    [
+     109.7583,
+     39.3006
+    ],
+    [
+     109.6778,
+     39.2675
+    ],
+    [
+     109.5906,
+     39.2471
+    ],
+    [
+     109.5,
+     39.2403
+    ],
+    [
+     109.4094,
+     39.2471
+    ],
+    [
+     109.3222,
+     39.2675
+    ],
+    [
+     109.2417,
+     39.3006
+    ],
+    [
+     109.1711,
+     39.3452
+    ],
+    [
+     109.1129,
+     39.3995
+    ],
+    [
+     109.0695,
+     39.4615
+    ],
+    [
+     109.0426,
+     39.5289
+    ],
+    [
+     109.0331,
+     39.5991
+    ],
+    [
+     109.0416,
+     39.6693
+    ],
+    [
+     109.0678,
+     39.7369
+    ],
+    [
+     109.1107,
+     39.7992
+    ],
+    [
+     109.1687,
+     39.8539
+    ],
+    [
+     109.2395,
+     39.8988
+    ],
+    [
+     109.3205,
+     39.9322
+    ],
+    [
+     109.4085,
+     39.9528
+    ],
+    [
+     109.5,
+     39.9597
+    ],
+    [
+     109.5915,
+     39.9528
+    ],
+    [
+     109.6795,
+     39.9322
+    ],
+    [
+     109.7605,
+     39.8988
+    ],
+    [
+     109.8313,
+     39.8539
+    ],
+    [
+     109.8893,
+     39.7992
+    ],
+    [
+     109.9322,
+     39.7369
+    ],
+    [
+     109.9584,
+     39.6693
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "qin"
+  },
+  {
+   "id": "south",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Southern lands, from 214 BCE",
+   "area": [
+    [
+     113.6512,
+     23.1295
+    ],
+    [
+     113.6435,
+     23.0594
+    ],
+    [
+     113.621,
+     22.9919
+    ],
+    [
+     113.5848,
+     22.9298
+    ],
+    [
+     113.5361,
+     22.8754
+    ],
+    [
+     113.4768,
+     22.8307
+    ],
+    [
+     113.4093,
+     22.7976
+    ],
+    [
+     113.3361,
+     22.7772
+    ],
+    [
+     113.26,
+     22.7703
+    ],
+    [
+     113.1839,
+     22.7772
+    ],
+    [
+     113.1107,
+     22.7976
+    ],
+    [
+     113.0432,
+     22.8307
+    ],
+    [
+     112.9839,
+     22.8754
+    ],
+    [
+     112.9352,
+     22.9298
+    ],
+    [
+     112.899,
+     22.9919
+    ],
+    [
+     112.8765,
+     23.0594
+    ],
+    [
+     112.8688,
+     23.1295
+    ],
+    [
+     112.8761,
+     23.1997
+    ],
+    [
+     112.8982,
+     23.2672
+    ],
+    [
+     112.9343,
+     23.3295
+    ],
+    [
+     112.9829,
+     23.3841
+    ],
+    [
+     113.0422,
+     23.429
+    ],
+    [
+     113.1099,
+     23.4623
+    ],
+    [
+     113.1835,
+     23.4828
+    ],
+    [
+     113.26,
+     23.4897
+    ],
+    [
+     113.3365,
+     23.4828
+    ],
+    [
+     113.4101,
+     23.4623
+    ],
+    [
+     113.4778,
+     23.429
+    ],
+    [
+     113.5371,
+     23.3841
+    ],
+    [
+     113.5857,
+     23.3295
+    ],
+    [
+     113.6218,
+     23.2672
+    ],
+    [
+     113.6439,
+     23.1997
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "qin"
+  },
+  {
+   "id": "revoltarea",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Revolt, 209 BCE",
+   "area": [
+    [
+     117.3309,
+     33.3993
+    ],
+    [
+     117.3223,
+     33.3291
+    ],
+    [
+     117.2975,
+     33.2617
+    ],
+    [
+     117.2575,
+     33.1996
+    ],
+    [
+     117.2038,
+     33.1453
+    ],
+    [
+     117.1386,
+     33.1007
+    ],
+    [
+     117.0643,
+     33.0675
+    ],
+    [
+     116.9837,
+     33.0472
+    ],
+    [
+     116.9,
+     33.0403
+    ],
+    [
+     116.8163,
+     33.0472
+    ],
+    [
+     116.7357,
+     33.0675
+    ],
+    [
+     116.6614,
+     33.1007
+    ],
+    [
+     116.5962,
+     33.1453
+    ],
+    [
+     116.5426,
+     33.1996
+    ],
+    [
+     116.5025,
+     33.2617
+    ],
+    [
+     116.4777,
+     33.3291
+    ],
+    [
+     116.4691,
+     33.3993
+    ],
+    [
+     116.477,
+     33.4695
+    ],
+    [
+     116.5013,
+     33.537
+    ],
+    [
+     116.5409,
+     33.5993
+    ],
+    [
+     116.5944,
+     33.654
+    ],
+    [
+     116.6598,
+     33.6989
+    ],
+    [
+     116.7345,
+     33.7322
+    ],
+    [
+     116.8156,
+     33.7528
+    ],
+    [
+     116.9,
+     33.7597
+    ],
+    [
+     116.9844,
+     33.7528
+    ],
+    [
+     117.0655,
+     33.7322
+    ],
+    [
+     117.1402,
+     33.6989
+    ],
+    [
+     117.2056,
+     33.654
+    ],
+    [
+     117.2591,
+     33.5993
+    ],
+    [
+     117.2987,
+     33.537
+    ],
+    [
+     117.323,
+     33.4695
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rebels"
+  }
+ ],
+ "steps": [
+  {
+   "id": "han",
+   "title": "Han falls",
+   "time": "230 BCE",
+   "narrative": "The Warring States period had left seven major kingdoms, and Qin, in the west, had become the most powerful. The reforms of Shang Yang had strengthened it, and Fan Sui, prime minister from 266 BCE, pursued a policy of conquering the other states. In 230 BCE King Ying Zheng began the series of wars that would end the period, striking first at Han, the weakest of the seven and Qin's neighbour directly to the east. A Qin army under Neishi Teng moved south, crossed the Yellow River and took the Han capital, Xinzheng, within a year. King An of Han surrendered, and his lands became Qin's Yingchuan Commandery.",
+   "positions": {
+    "qineast": {
+     "at": [
+      113.74,
+      34.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "qineast",
+     "type": "march",
+     "path": [
+      [
+       108.7,
+       34.33
+      ],
+      [
+       110.6,
+       35.0
+      ],
+      [
+       113.3,
+       35.1
+      ],
+      [
+       113.74,
+       34.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -230
+   },
+   "camera": {
+    "center": [
+     112.5,
+     35.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Qin (state)",
+     "wikidata": "Q34756",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Han (state)",
+     "wikidata": "Q1574130",
+     "role": "first victim",
+     "show": true
+    },
+    {
+     "name": "Qin's wars of unification",
+     "wikidata": "Q2986801",
+     "role": "the war"
+    }
+   ],
+   "features": {
+    "conq": {
+     "active": true,
+     "state": "captured",
+     "by": "qin",
+     "area": [
+      [
+       108.7225,
+       33.8809
+      ],
+      [
+       108.3412,
+       33.9924
+      ],
+      [
+       108.1576,
+       34.2913
+      ],
+      [
+       108.2754,
+       34.6122
+      ],
+      [
+       108.6314,
+       34.776
+      ],
+      [
+       112.4583,
+       35.1086
+      ],
+      [
+       113.9709,
+       34.8075
+      ],
+      [
+       114.141,
+       34.7051
+      ],
+      [
+       114.2779,
+       34.4732
+      ],
+      [
+       114.1855,
+       34.1419
+      ],
+      [
+       113.8402,
+       33.9581
+      ]
+     ]
+    },
+    "route": {
+     "active": true,
+     "line": [
+      [
+       108.7,
+       34.33
+      ],
+      [
+       109.0775,
+       34.4663
+      ],
+      [
+       109.4563,
+       34.6015
+      ],
+      [
+       109.8363,
+       34.7355
+      ],
+      [
+       110.2175,
+       34.8684
+      ],
+      [
+       110.6,
+       35.0
+      ],
+      [
+       110.9853,
+       35.0179
+      ],
+      [
+       111.3707,
+       35.0347
+      ],
+      [
+       111.7563,
+       35.0502
+      ],
+      [
+       112.1421,
+       35.0645
+      ],
+      [
+       112.5279,
+       35.0775
+      ],
+      [
+       112.9139,
+       35.0894
+      ],
+      [
+       113.3,
+       35.1
+      ],
+      [
+       113.4475,
+       34.8668
+      ],
+      [
+       113.5942,
+       34.6335
+      ],
+      [
+       113.74,
+       34.4
+      ]
+     ]
+    },
+    "xinzheng": {
+     "active": true,
+     "state": "captured",
+     "by": "qin"
+    }
+   }
+  },
+  {
+   "id": "zhao",
+   "title": "Zhao surrenders",
+   "time": "228 BCE",
+   "narrative": "Zhao lay to the north, and its general Li Mu had beaten Qin armies in 233 and 232 BCE. In 229 BCE three Qin armies, from Shangdi, Jingxing and Henei, converged on the Zhao capital Handan, but Li Mu held them to a stalemate. Qin agents then bribed the minister Guo Kai to accuse Li Mu of plotting, and King Qian had him arrested and executed. In 228 BCE Qin took Dongyang and, seven months later, occupied Handan and captured the king. His brother Prince Jia fled to Dai and ruled there as king until Qin took it in 222 BCE. The line on the map follows only the army from Henei.",
+   "positions": {
+    "qineast": {
+     "at": [
+      114.48,
+      36.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "qineast",
+     "type": "march",
+     "path": [
+      [
+       113.74,
+       34.4
+      ],
+      [
+       113.93,
+       35.3
+      ],
+      [
+       114.48,
+       36.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -228
+   },
+   "camera": {
+    "center": [
+     112.5,
+     36.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Qin (state)",
+     "wikidata": "Q34756",
+     "show": true
+    },
+    {
+     "name": "Zhao",
+     "wikidata": "Q197430",
+     "role": "surrendered",
+     "show": true
+    },
+    {
+     "name": "Li Mu",
+     "wikidata": "Q714415",
+     "role": "Zhao general"
+    }
+   ],
+   "features": {
+    "conq": {
+     "area": [
+      [
+       108.727,
+       33.7911
+      ],
+      [
+       108.2657,
+       33.9277
+      ],
+      [
+       108.0696,
+       34.1897
+      ],
+      [
+       108.0785,
+       34.4979
+      ],
+      [
+       108.3977,
+       34.8085
+      ],
+      [
+       114.2044,
+       37.0923
+      ],
+      [
+       114.7019,
+       37.1095
+      ],
+      [
+       115.0772,
+       36.8491
+      ],
+      [
+       115.1262,
+       36.4538
+      ],
+      [
+       114.3704,
+       34.2579
+      ],
+      [
+       114.0831,
+       33.9411
+      ],
+      [
+       113.7347,
+       33.8605
+      ]
+     ]
+    },
+    "route": {
+     "line": [
+      [
+       108.7,
+       34.33
+      ],
+      [
+       109.0775,
+       34.4663
+      ],
+      [
+       109.4563,
+       34.6015
+      ],
+      [
+       109.8363,
+       34.7355
+      ],
+      [
+       110.2175,
+       34.8684
+      ],
+      [
+       110.6,
+       35.0
+      ],
+      [
+       110.9853,
+       35.0179
+      ],
+      [
+       111.3707,
+       35.0347
+      ],
+      [
+       111.7563,
+       35.0502
+      ],
+      [
+       112.1421,
+       35.0645
+      ],
+      [
+       112.5279,
+       35.0775
+      ],
+      [
+       112.9139,
+       35.0894
+      ],
+      [
+       113.3,
+       35.1
+      ],
+      [
+       113.4475,
+       34.8668
+      ],
+      [
+       113.5942,
+       34.6335
+      ],
+      [
+       113.74,
+       34.4
+      ],
+      [
+       113.8029,
+       34.7
+      ],
+      [
+       113.8662,
+       35.0
+      ],
+      [
+       113.93,
+       35.3
+      ],
+      [
+       114.0658,
+       35.6252
+      ],
+      [
+       114.2027,
+       35.9503
+      ],
+      [
+       114.3408,
+       36.2752
+      ],
+      [
+       114.48,
+       36.6
+      ]
+     ]
+    },
+    "handan": {
+     "active": true,
+     "state": "captured",
+     "by": "qin"
+    }
+   }
+  },
+  {
+   "id": "yan",
+   "title": "Yan in the far north",
+   "time": "226 BCE",
+   "narrative": "Yan, the northernmost state, came next. In 227 BCE its crown prince Dan had sent the assassin Jing Ke to kill the Qin king, and the attempt failed. In 226 BCE Ying Zheng used it as a casus belli: Wang Jian and Xin Sheng defeated Yan and its allies from Dai on the Yi River and took the Yan capital, Ji, in today's Beijing. King Xi and the prince fell back to the Liaodong Peninsula; pursued there, the king had Dan executed and sent his head to Qin, which bought three years of peace. Yan was finished only in 222 BCE, when Wang Ben and Li Xin captured King Xi.",
+   "positions": {
+    "qineast": {
+     "at": [
+      116.4,
+      39.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "qineast",
+     "type": "march",
+     "path": [
+      [
+       114.48,
+       36.6
+      ],
+      [
+       114.9,
+       38.0
+      ],
+      [
+       115.45,
+       39.3
+      ],
+      [
+       116.4,
+       39.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -226
+   },
+   "entities": [
+    {
+     "name": "Qin (state)",
+     "wikidata": "Q34756",
+     "show": true
+    },
+    {
+     "name": "Yan",
+     "wikidata": "Q1055713",
+     "role": "capital taken",
+     "show": true
+    },
+    {
+     "name": "Wang Jian",
+     "wikidata": "Q706855",
+     "role": "Qin general"
+    }
+   ],
+   "features": {
+    "conq": {
+     "area": [
+      [
+       114.352,
+       34.2116
+      ],
+      [
+       114.1095,
+       33.9554
+      ],
+      [
+       113.7343,
+       33.8604
+      ],
+      [
+       108.7269,
+       33.7913
+      ],
+      [
+       108.2515,
+       33.9384
+      ],
+      [
+       108.0468,
+       34.3239
+      ],
+      [
+       108.2405,
+       34.7139
+      ],
+      [
+       115.947,
+       40.313
+      ],
+      [
+       116.3406,
+       40.4375
+      ],
+      [
+       116.6252,
+       40.4114
+      ],
+      [
+       117.0404,
+       40.1247
+      ],
+      [
+       117.0501,
+       39.6972
+      ]
+     ]
+    },
+    "route": {
+     "line": [
+      [
+       108.7,
+       34.33
+      ],
+      [
+       109.0775,
+       34.4663
+      ],
+      [
+       109.4563,
+       34.6015
+      ],
+      [
+       109.8363,
+       34.7355
+      ],
+      [
+       110.2175,
+       34.8684
+      ],
+      [
+       110.6,
+       35.0
+      ],
+      [
+       110.9853,
+       35.0179
+      ],
+      [
+       111.3707,
+       35.0347
+      ],
+      [
+       111.7563,
+       35.0502
+      ],
+      [
+       112.1421,
+       35.0645
+      ],
+      [
+       112.5279,
+       35.0775
+      ],
+      [
+       112.9139,
+       35.0894
+      ],
+      [
+       113.3,
+       35.1
+      ],
+      [
+       113.4475,
+       34.8668
+      ],
+      [
+       113.5942,
+       34.6335
+      ],
+      [
+       113.74,
+       34.4
+      ],
+      [
+       113.8029,
+       34.7
+      ],
+      [
+       113.8662,
+       35.0
+      ],
+      [
+       113.93,
+       35.3
+      ],
+      [
+       114.0658,
+       35.6252
+      ],
+      [
+       114.2027,
+       35.9503
+      ],
+      [
+       114.3408,
+       36.2752
+      ],
+      [
+       114.48,
+       36.6
+      ],
+      [
+       114.5628,
+       36.8801
+      ],
+      [
+       114.6461,
+       37.1602
+      ],
+      [
+       114.7301,
+       37.4402
+      ],
+      [
+       114.8147,
+       37.7201
+      ],
+      [
+       114.9,
+       38.0
+      ],
+      [
+       115.0356,
+       38.3252
+      ],
+      [
+       115.1725,
+       38.6503
+      ],
+      [
+       115.3106,
+       38.9752
+      ],
+      [
+       115.45,
+       39.3
+      ],
+      [
+       115.7648,
+       39.5009
+      ],
+      [
+       116.0815,
+       39.7009
+      ],
+      [
+       116.4,
+       39.9
+      ]
+     ]
+    },
+    "ji": {
+     "active": true,
+     "state": "captured",
+     "by": "qin"
+    }
+   }
+  },
+  {
+   "id": "wei",
+   "title": "Daliang taken",
+   "time": "225 BCE",
+   "narrative": "In 225 BCE the Qin general Wang Ben first took more than ten cities on the northern border of Chu, to guard his flank, and then turned north against Wei. Its capital Daliang, near today's Kaifeng, stood among rivers and a canal behind a broad moat, so Wang Ben's men spent three months diverting the Yellow River and the Hong Canal to flood it. The article on the wars puts the dead at over 100,000, civilians among them. King Jia of Wei surrendered. Chu and Qi, and the Yan and Dai remnants in the north, were now all that was left. The approach on the map, from the Chu border, is a reconstruction.",
+   "positions": {
+    "qineast": {
+     "state": "hidden"
+    },
+    "qinwc": {
+     "at": [
+      114.35,
+      34.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "qinwc",
+     "type": "march",
+     "path": [
+      [
+       113.74,
+       34.4
+      ],
+      [
+       114.5,
+       33.6
+      ],
+      [
+       114.35,
+       34.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -225
+   },
+   "entities": [
+    {
+     "name": "Qin (state)",
+     "wikidata": "Q34756",
+     "show": true
+    },
+    {
+     "name": "Wei",
+     "wikidata": "Q912052",
+     "role": "conquered",
+     "show": true
+    },
+    {
+     "name": "Wang Ben",
+     "wikidata": "Q10417152",
+     "role": "Qin general"
+    }
+   ],
+   "features": {
+    "conq": {
+     "area": [
+      [
+       114.1469,
+       33.9783
+      ],
+      [
+       113.7344,
+       33.8604
+      ],
+      [
+       108.7269,
+       33.7913
+      ],
+      [
+       108.2515,
+       33.9385
+      ],
+      [
+       108.0467,
+       34.324
+      ],
+      [
+       108.2406,
+       34.7139
+      ],
+      [
+       115.947,
+       40.313
+      ],
+      [
+       116.3304,
+       40.4368
+      ],
+      [
+       116.609,
+       40.4154
+      ],
+      [
+       117.0272,
+       40.1456
+      ],
+      [
+       117.0653,
+       39.7285
+      ],
+      [
+       114.9769,
+       34.6399
+      ],
+      [
+       114.7557,
+       34.3762
+      ]
+     ]
+    },
+    "routew": {
+     "active": true,
+     "line": [
+      [
+       113.74,
+       34.4
+      ],
+      [
+       113.9949,
+       34.1339
+      ],
+      [
+       114.2483,
+       33.8672
+      ],
+      [
+       114.5,
+       33.6
+      ],
+      [
+       114.4629,
+       33.9
+      ],
+      [
+       114.4255,
+       34.2
+      ],
+      [
+       114.3879,
+       34.5
+      ],
+      [
+       114.35,
+       34.8
+      ]
+     ]
+    },
+    "daliang": {
+     "active": true,
+     "state": "captured",
+     "by": "qin"
+    }
+   }
+  },
+  {
+   "id": "chu",
+   "title": "Chu surrenders",
+   "time": "223 BCE",
+   "narrative": "Against Chu, Ying Zheng first sent Li Xin and Meng Tian with 200,000 men; after early gains, most of Li Xin's army was destroyed by the Chu general Xiang Yan, helped by a revolt at Chen. The king then recalled Wang Jian and gave him the 600,000 troops he had asked for, by the wars article's account. In 224 BCE Wang Jian passed Chen, camped at Pingyu and held his ground against Chu attacks, then routed the retreating Chu army; Xiang Yan was killed. In 223 BCE Wang Jian took the Chu capital, Shouchun, and captured King Fuchu, and Chu was forced to surrender. The next year Wang Jian and Meng Wu moved on into the Wuyue region.",
+   "positions": {
+    "qinwc": {
+     "at": [
+      116.78,
+      32.58
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "qinwc",
+     "type": "march",
+     "path": [
+      [
+       114.35,
+       34.8
+      ],
+      [
+       114.88,
+       33.73
+      ],
+      [
+       114.62,
+       32.96
+      ],
+      [
+       116.78,
+       32.58
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -223
+   },
+   "entities": [
+    {
+     "name": "Qin (state)",
+     "wikidata": "Q34756",
+     "show": true
+    },
+    {
+     "name": "Chu",
+     "wikidata": "Q504759",
+     "role": "surrendered",
+     "show": true
+    },
+    {
+     "name": "Wang Jian",
+     "wikidata": "Q706855",
+     "role": "Qin general"
+    }
+   ],
+   "features": {
+    "conq": {
+     "area": [
+      [
+       112.5145,
+       29.9343
+      ],
+      [
+       112.0724,
+       29.8718
+      ],
+      [
+       111.6956,
+       30.0821
+      ],
+      [
+       108.1869,
+       33.9971
+      ],
+      [
+       108.0673,
+       34.197
+      ],
+      [
+       108.0554,
+       34.4199
+      ],
+      [
+       108.2408,
+       34.7143
+      ],
+      [
+       115.947,
+       40.3128
+      ],
+      [
+       116.3369,
+       40.4372
+      ],
+      [
+       116.6194,
+       40.4129
+      ],
+      [
+       116.9623,
+       40.2252
+      ],
+      [
+       117.102,
+       39.9214
+      ],
+      [
+       117.3837,
+       32.4017
+      ],
+      [
+       117.0781,
+       32.1028
+      ]
+     ]
+    },
+    "routew": {
+     "line": [
+      [
+       113.74,
+       34.4
+      ],
+      [
+       113.9949,
+       34.1339
+      ],
+      [
+       114.2483,
+       33.8672
+      ],
+      [
+       114.5,
+       33.6
+      ],
+      [
+       114.4629,
+       33.9
+      ],
+      [
+       114.4255,
+       34.2
+      ],
+      [
+       114.3879,
+       34.5
+      ],
+      [
+       114.35,
+       34.8
+      ],
+      [
+       114.4838,
+       34.5327
+      ],
+      [
+       114.6167,
+       34.2653
+      ],
+      [
+       114.7488,
+       33.9977
+      ],
+      [
+       114.88,
+       33.73
+      ],
+      [
+       114.7928,
+       33.4734
+      ],
+      [
+       114.7062,
+       33.2167
+      ],
+      [
+       114.62,
+       32.96
+      ],
+      [
+       114.9813,
+       32.8992
+      ],
+      [
+       115.342,
+       32.8375
+      ],
+      [
+       115.7023,
+       32.7746
+      ],
+      [
+       116.0621,
+       32.7108
+      ],
+      [
+       116.4213,
+       32.6459
+      ],
+      [
+       116.78,
+       32.58
+      ]
+     ]
+    },
+    "shouchun": {
+     "active": true,
+     "state": "captured",
+     "by": "qin"
+    }
+   }
+  },
+  {
+   "id": "qi",
+   "title": "Qi, the last state",
+   "time": "221 BCE",
+   "narrative": "Qi, on the Shandong coast, was the last state standing; its chancellor Hou Sheng, bribed by Qin agents, had kept it from helping the others. In 221 BCE Qi hurried poorly equipped troops to its western border, but a Qin army under Li Xin avoided them and came down into Qi from the former Yan lands. Meeting little resistance, it appeared at the gates of the capital, Linzi, and King Tian Jian surrendered without a fight. The Qin dynasty article places Qin's deposing of the Zhou remnants at Luoyang between Chu's surrender and this campaign, although its own dates for the Zhou dynasty end in 256 BCE.",
+   "positions": {
+    "qinwc": {
+     "state": "hidden"
+    },
+    "lixin": {
+     "at": [
+      118.34,
+      36.87
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lixin",
+     "type": "march",
+     "path": [
+      [
+       116.4,
+       39.9
+      ],
+      [
+       117.0,
+       38.2
+      ],
+      [
+       118.34,
+       36.87
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -221
+   },
+   "entities": [
+    {
+     "name": "Qin (state)",
+     "wikidata": "Q34756",
+     "show": true
+    },
+    {
+     "name": "Qi",
+     "wikidata": "Q837855",
+     "role": "last to fall",
+     "show": true
+    },
+    {
+     "name": "Zhou dynasty",
+     "wikidata": "Q35216",
+     "role": "remnants deposed at Luoyang"
+    },
+    {
+     "name": "Luoyang",
+     "wikidata": "Q187136",
+     "role": "Zhou seat"
+    }
+   ],
+   "features": {
+    "conq": {
+     "area": [
+      [
+       112.5144,
+       29.9343
+      ],
+      [
+       112.0723,
+       29.8719
+      ],
+      [
+       111.6956,
+       30.0821
+      ],
+      [
+       108.187,
+       33.9971
+      ],
+      [
+       108.0673,
+       34.1969
+      ],
+      [
+       108.0554,
+       34.4197
+      ],
+      [
+       108.2408,
+       34.7142
+      ],
+      [
+       115.9468,
+       40.3128
+      ],
+      [
+       116.3302,
+       40.4368
+      ],
+      [
+       116.6088,
+       40.4155
+      ],
+      [
+       117.027,
+       40.1454
+      ],
+      [
+       119.0127,
+       36.9106
+      ],
+      [
+       117.3939,
+       32.4283
+      ],
+      [
+       117.078,
+       32.1027
+      ]
+     ]
+    },
+    "routeq": {
+     "active": true,
+     "line": [
+      [
+       116.4,
+       39.9
+      ],
+      [
+       116.5223,
+       39.5602
+      ],
+      [
+       116.6435,
+       39.2204
+      ],
+      [
+       116.7635,
+       38.8804
+      ],
+      [
+       116.8823,
+       38.5402
+      ],
+      [
+       117.0,
+       38.2
+      ],
+      [
+       117.2719,
+       37.9352
+      ],
+      [
+       117.5417,
+       37.6698
+      ],
+      [
+       117.8097,
+       37.4038
+      ],
+      [
+       118.0758,
+       37.1372
+      ],
+      [
+       118.34,
+       36.87
+      ]
+     ]
+    },
+    "linzi": {
+     "active": true,
+     "state": "captured",
+     "by": "qin"
+    }
+   }
+  },
+  {
+   "id": "emperor",
+   "title": "The First Emperor",
+   "time": "221 BCE",
+   "narrative": "With the conquests complete, Ying Zheng became the effective ruler of China. He took the title Shi Huangdi, First Emperor, combining the old titles of the Three Sovereigns and Five Emperors, and made Xianyang his capital. He assigned the conquered lands to officials chosen for the task rather than to royal kinsmen. He also ordered all weapons outside Qin hands confiscated and melted down, and the metal was enough for twelve large statues at the capital. The wars of unification became the Qin dynasty, the first imperial dynasty of China.",
+   "positions": {
+    "lixin": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      108.7,
+      33.53
+     ],
+     "text": "Xianyang, imperial capital",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": -221,
+    "month": 12
+   },
+   "entities": [
+    {
+     "name": "Qin dynasty",
+     "wikidata": "Q7183",
+     "role": "the new empire",
+     "show": true
+    },
+    {
+     "name": "Qin Shi Huang",
+     "wikidata": "Q7192",
+     "role": "First Emperor"
+    }
+   ],
+   "features": {
+    "capital": {
+     "active": true
+    },
+    "emp": {
+     "active": true,
+     "state": "held",
+     "by": "qin",
+     "area": [
+      [
+       112.5665,
+       29.8566
+      ],
+      [
+       112.0511,
+       29.7838
+      ],
+      [
+       111.6118,
+       30.0289
+      ],
+      [
+       108.1019,
+       33.9414
+      ],
+      [
+       107.962,
+       34.1744
+      ],
+      [
+       107.9479,
+       34.4343
+      ],
+      [
+       108.1639,
+       34.778
+      ],
+      [
+       115.8707,
+       40.3815
+      ],
+      [
+       116.1573,
+       40.5013
+      ],
+      [
+       116.6439,
+       40.5013
+      ],
+      [
+       117.1319,
+       40.186
+      ],
+      [
+       119.1249,
+       36.917
+      ],
+      [
+       117.496,
+       32.4027
+      ],
+      [
+       117.1273,
+       32.0231
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ordos",
+   "title": "Meng Tian in the Ordos",
+   "time": "215 BCE",
+   "narrative": "On the northern frontier the Xiongnu of the Ordos Desert, to Qin's north-west, were barred from trading with the local Qin peasants and raided them instead. In retaliation the general Meng Tian led a campaign, and in 215 BCE the region was conquered and agriculture established there; the local peasants were discontented and later revolted. The article on the wars gives Meng Tian over 300,000 troops. The empire also joined older walls along its northern border into what would become the Great Wall. The route shown runs from Xianyang north to the Ordos and is a reconstruction.",
+   "positions": {
+    "qinnorth": {
+     "at": [
+      109.5,
+      39.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "qinnorth",
+     "type": "march",
+     "path": [
+      [
+       108.7,
+       34.33
+      ],
+      [
+       108.9,
+       36.5
+      ],
+      [
+       109.3,
+       38.0
+      ],
+      [
+       109.5,
+       39.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -215
+   },
+   "camera": {
+    "center": [
+     110.0,
+     36.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Qin dynasty",
+     "wikidata": "Q7183",
+     "show": true
+    },
+    {
+     "name": "Meng Tian",
+     "wikidata": "Q1151702",
+     "role": "Qin general"
+    },
+    {
+     "name": "Great Wall of China",
+     "wikidata": "Q12501",
+     "role": "northern frontier works"
+    }
+   ],
+   "features": {
+    "routen": {
+     "active": true,
+     "line": [
+      [
+       108.7,
+       34.33
+      ],
+      [
+       108.7279,
+       34.64
+      ],
+      [
+       108.7561,
+       34.95
+      ],
+      [
+       108.7844,
+       35.26
+      ],
+      [
+       108.813,
+       35.57
+      ],
+      [
+       108.8417,
+       35.88
+      ],
+      [
+       108.8708,
+       36.19
+      ],
+      [
+       108.9,
+       36.5
+      ],
+      [
+       108.9787,
+       36.8001
+      ],
+      [
+       109.0581,
+       37.1002
+      ],
+      [
+       109.1381,
+       37.4002
+      ],
+      [
+       109.2187,
+       37.7001
+      ],
+      [
+       109.3,
+       38.0
+      ],
+      [
+       109.3393,
+       38.32
+      ],
+      [
+       109.3789,
+       38.64
+      ],
+      [
+       109.4189,
+       38.96
+      ],
+      [
+       109.4593,
+       39.28
+      ],
+      [
+       109.5,
+       39.6
+      ]
+     ]
+    },
+    "north": {
+     "active": true,
+     "state": "held",
+     "by": "qin",
+     "area": [
+      [
+       108.1769,
+       37.3863
+      ],
+      [
+       107.7064,
+       37.4149
+      ],
+      [
+       107.4401,
+       37.5523
+      ],
+      [
+       107.2158,
+       37.8825
+      ],
+      [
+       107.2684,
+       38.2551
+      ],
+      [
+       108.8407,
+       39.9737
+      ],
+      [
+       109.4051,
+       40.4358
+      ],
+      [
+       109.9617,
+       40.6288
+      ],
+      [
+       110.4125,
+       40.5452
+      ],
+      [
+       110.7312,
+       40.2896
+      ],
+      [
+       111.7196,
+       38.7835
+      ],
+      [
+       111.8033,
+       38.5351
+      ],
+      [
+       111.68,
+       38.1657
+      ],
+      [
+       111.1528,
+       37.8821
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "south1",
+   "title": "Into Baiyue country",
+   "time": "214 BCE",
+   "narrative": "In 214 BCE, by the Qin dynasty article's figures, Qin Shi Huang held his northern border with about 100,000 men and sent 500,000 south against the Baiyue peoples. The army did not know the jungle terrain and was defeated by the southern tribes' guerrilla tactics, losing over 100,000 men. Even in defeat Qin built a canal to the south, which carried supplies and reinforcements for a second attack. The article on the emperor names it as the Lingqu, begun in 214 BCE to link the Xiang River, which flows to the Yangtze, with the Li River, which flows to the Pearl; the map marks it near today's Guilin. The march route is a reconstruction.",
+   "positions": {
+    "qinnorth": {
+     "state": "hidden"
+    },
+    "qinsouth": {
+     "at": [
+      110.67,
+      25.62
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "qinsouth",
+     "type": "march",
+     "path": [
+      [
+       108.7,
+       34.33
+      ],
+      [
+       111.0,
+       31.0
+      ],
+      [
+       110.5,
+       28.0
+      ],
+      [
+       110.67,
+       25.62
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -214
+   },
+   "camera": {
+    "center": [
+     111.0,
+     28.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Qin dynasty",
+     "wikidata": "Q7183",
+     "show": true
+    }
+   ],
+   "features": {
+    "routes": {
+     "active": true,
+     "line": [
+      [
+       108.7,
+       34.33
+      ],
+      [
+       108.9164,
+       34.0291
+      ],
+      [
+       109.1312,
+       33.7277
+      ],
+      [
+       109.3445,
+       33.426
+      ],
+      [
+       109.5564,
+       33.124
+      ],
+      [
+       109.7668,
+       32.8216
+      ],
+      [
+       109.9757,
+       32.5188
+      ],
+      [
+       110.1833,
+       32.2157
+      ],
+      [
+       110.3895,
+       31.9123
+      ],
+      [
+       110.5943,
+       31.6085
+      ],
+      [
+       110.7978,
+       31.3044
+      ],
+      [
+       111.0,
+       31.0
+      ],
+      [
+       110.9429,
+       30.6668
+      ],
+      [
+       110.8863,
+       30.3335
+      ],
+      [
+       110.83,
+       30.0002
+      ],
+      [
+       110.7741,
+       29.6669
+      ],
+      [
+       110.7186,
+       29.3336
+      ],
+      [
+       110.6634,
+       29.0002
+      ],
+      [
+       110.6086,
+       28.6668
+      ],
+      [
+       110.5541,
+       28.3334
+      ],
+      [
+       110.5,
+       28.0
+      ],
+      [
+       110.5247,
+       27.66
+      ],
+      [
+       110.5493,
+       27.32
+      ],
+      [
+       110.5737,
+       26.98
+      ],
+      [
+       110.598,
+       26.64
+      ],
+      [
+       110.6221,
+       26.3
+      ],
+      [
+       110.6461,
+       25.96
+      ],
+      [
+       110.67,
+       25.62
+      ]
+     ]
+    },
+    "lingqu": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "south2",
+   "title": "Guangzhou and the far south",
+   "time": "after 214 BCE",
+   "narrative": "Supplied by the canal, the second attack succeeded. Qin armies conquered the coastal lands around Guangzhou and took the territories the article calls Fuzhou and Guilin; they may have struck as far south as Hanoi, which the article gives only as a possibility. Qin Shi Huang then moved over 100,000 prisoners and exiles, by the article's figure, to colonise the new lands, and the article judges him extremely successful in extending his boundaries in the south. The second attack is not dated beyond following the first, and the shaded area, from Guilin to Guangzhou, is only a sketch of the gains.",
+   "positions": {
+    "qinsouth": {
+     "at": [
+      113.26,
+      23.13
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "qinsouth",
+     "type": "march",
+     "path": [
+      [
+       110.67,
+       25.62
+      ],
+      [
+       112.3,
+       24.3
+      ],
+      [
+       113.26,
+       23.13
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -214,
+    "month": 6,
+    "end": {
+     "year": -210,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     110.5,
+     26.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Qin dynasty",
+     "wikidata": "Q7183",
+     "show": true
+    }
+   ],
+   "features": {
+    "routes": {
+     "line": [
+      [
+       108.7,
+       34.33
+      ],
+      [
+       108.9164,
+       34.0291
+      ],
+      [
+       109.1312,
+       33.7277
+      ],
+      [
+       109.3445,
+       33.426
+      ],
+      [
+       109.5564,
+       33.124
+      ],
+      [
+       109.7668,
+       32.8216
+      ],
+      [
+       109.9757,
+       32.5188
+      ],
+      [
+       110.1833,
+       32.2157
+      ],
+      [
+       110.3895,
+       31.9123
+      ],
+      [
+       110.5943,
+       31.6085
+      ],
+      [
+       110.7978,
+       31.3044
+      ],
+      [
+       111.0,
+       31.0
+      ],
+      [
+       110.9429,
+       30.6668
+      ],
+      [
+       110.8863,
+       30.3335
+      ],
+      [
+       110.83,
+       30.0002
+      ],
+      [
+       110.7741,
+       29.6669
+      ],
+      [
+       110.7186,
+       29.3336
+      ],
+      [
+       110.6634,
+       29.0002
+      ],
+      [
+       110.6086,
+       28.6668
+      ],
+      [
+       110.5541,
+       28.3334
+      ],
+      [
+       110.5,
+       28.0
+      ],
+      [
+       110.5247,
+       27.66
+      ],
+      [
+       110.5493,
+       27.32
+      ],
+      [
+       110.5737,
+       26.98
+      ],
+      [
+       110.598,
+       26.64
+      ],
+      [
+       110.6221,
+       26.3
+      ],
+      [
+       110.6461,
+       25.96
+      ],
+      [
+       110.67,
+       25.62
+      ],
+      [
+       110.9441,
+       25.4012
+      ],
+      [
+       111.2172,
+       25.182
+      ],
+      [
+       111.4894,
+       24.9622
+      ],
+      [
+       111.7605,
+       24.742
+      ],
+      [
+       112.0307,
+       24.5212
+      ],
+      [
+       112.3,
+       24.3
+      ],
+      [
+       112.4934,
+       24.0665
+      ],
+      [
+       112.6861,
+       23.8327
+      ],
+      [
+       112.8781,
+       23.5987
+      ],
+      [
+       113.0694,
+       23.3645
+      ],
+      [
+       113.26,
+       23.13
+      ]
+     ]
+    },
+    "south": {
+     "active": true,
+     "state": "held",
+     "by": "qin",
+     "area": [
+      [
+       113.7534,
+       23.6889
+      ],
+      [
+       114.0085,
+       23.3408
+      ],
+      [
+       114.0082,
+       22.9215
+      ],
+      [
+       113.7547,
+       22.5735
+      ],
+      [
+       113.3349,
+       22.4141
+      ],
+      [
+       108.2906,
+       22.8069
+      ],
+      [
+       107.896,
+       23.042
+      ],
+      [
+       107.7181,
+       23.4428
+      ],
+      [
+       107.9175,
+       23.9829
+      ],
+      [
+       109.7059,
+       25.7596
+      ],
+      [
+       110.2252,
+       25.9871
+      ],
+      [
+       110.7788,
+       25.8384
+      ]
+     ]
+    },
+    "guangzhou": {
+     "active": true,
+     "state": "captured",
+     "by": "qin"
+    }
+   }
+  },
+  {
+   "id": "death",
+   "title": "The emperor dies",
+   "time": "210 BCE",
+   "narrative": "Partly because of three attempts on his life, Qin Shi Huang had become paranoid and obsessed with immortality. In 210 BCE, on a trip to the eastern frontiers to obtain an elixir of immortality, he died; the article on the emperor says he fell ill at Pingyuanjin and died at the palace in Shaqiu prefecture. The chief eunuch Zhao Gao and the prime minister Li Si hid the news until they had altered his will. Fusu, the eldest son, was meant to inherit; a forged order made him take his life, and another son, Huhai, took the throne as Qin Er Shi. The tour route on the map is conjectural.",
+   "positions": {
+    "qinsouth": {
+     "state": "hidden"
+    },
+    "emperor": {
+     "at": [
+      115.0,
+      37.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "emperor",
+     "type": "march",
+     "path": [
+      [
+       108.7,
+       34.33
+      ],
+      [
+       112.0,
+       34.8
+      ],
+      [
+       117.0,
+       35.3
+      ],
+      [
+       119.4,
+       35.5
+      ],
+      [
+       116.43,
+       37.17
+      ],
+      [
+       115.0,
+       37.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      116.43,
+      37.17
+     ],
+     "text": "Pingyuanjin: the emperor falls ill",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": -210
+   },
+   "camera": {
+    "center": [
+     112.0,
+     35.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Qin dynasty",
+     "wikidata": "Q7183",
+     "show": true
+    },
+    {
+     "name": "Qin Shi Huang",
+     "wikidata": "Q7192",
+     "role": "dies"
+    },
+    {
+     "name": "Zhao Gao",
+     "wikidata": "Q197436",
+     "role": "eunuch"
+    },
+    {
+     "name": "Li Si",
+     "wikidata": "Q152919",
+     "role": "prime minister"
+    },
+    {
+     "name": "Qin Er Shi",
+     "wikidata": "Q7196",
+     "role": "second emperor"
+    },
+    {
+     "name": "Mausoleum of the First Qin Emperor",
+     "wikidata": "Q910180",
+     "role": "his tomb"
+    }
+   ],
+   "features": {
+    "routet": {
+     "active": true,
+     "line": [
+      [
+       108.7,
+       34.33
+      ],
+      [
+       109.1104,
+       34.3936
+      ],
+      [
+       109.5215,
+       34.4558
+      ],
+      [
+       109.9331,
+       34.5166
+      ],
+      [
+       110.3453,
+       34.5761
+      ],
+      [
+       110.7582,
+       34.6342
+      ],
+      [
+       111.1715,
+       34.6908
+      ],
+      [
+       111.5855,
+       34.7461
+      ],
+      [
+       112.0,
+       34.8
+      ],
+      [
+       112.4142,
+       34.8495
+      ],
+      [
+       112.8289,
+       34.8975
+      ],
+      [
+       113.2441,
+       34.9442
+      ],
+      [
+       113.6597,
+       34.9894
+      ],
+      [
+       114.0758,
+       35.0333
+      ],
+      [
+       114.4923,
+       35.0757
+      ],
+      [
+       114.9093,
+       35.1166
+      ],
+      [
+       115.3267,
+       35.1562
+      ],
+      [
+       115.7444,
+       35.1943
+      ],
+      [
+       116.1626,
+       35.231
+      ],
+      [
+       116.5811,
+       35.2662
+      ],
+      [
+       117.0,
+       35.3
+      ],
+      [
+       117.3992,
+       35.3366
+      ],
+      [
+       117.7987,
+       35.3719
+      ],
+      [
+       118.1985,
+       35.4059
+      ],
+      [
+       118.5987,
+       35.4386
+      ],
+      [
+       118.9992,
+       35.47
+      ],
+      [
+       119.4,
+       35.5
+      ],
+      [
+       119.0762,
+       35.6891
+      ],
+      [
+       118.7509,
+       35.8774
+      ],
+      [
+       118.4241,
+       36.0648
+      ],
+      [
+       118.0957,
+       36.2513
+      ],
+      [
+       117.7657,
+       36.4369
+      ],
+      [
+       117.4342,
+       36.6215
+      ],
+      [
+       117.1011,
+       36.8053
+      ],
+      [
+       116.7663,
+       36.9881
+      ],
+      [
+       116.43,
+       37.17
+      ],
+      [
+       116.0723,
+       37.1541
+      ],
+      [
+       115.7147,
+       37.1371
+      ],
+      [
+       115.3572,
+       37.1191
+      ],
+      [
+       115.0,
+       37.1
+      ],
+      [
+       114.692,
+       36.8734
+      ],
+      [
+       114.3859,
+       36.6461
+      ],
+      [
+       114.0815,
+       36.4179
+      ],
+      [
+       113.779,
+       36.189
+      ],
+      [
+       113.4782,
+       35.9593
+      ],
+      [
+       113.1791,
+       35.7289
+      ],
+      [
+       112.8818,
+       35.4978
+      ],
+      [
+       112.5862,
+       35.2659
+      ],
+      [
+       112.2923,
+       35.0333
+      ],
+      [
+       112.0,
+       34.8
+      ],
+      [
+       111.5855,
+       34.7461
+      ],
+      [
+       111.1715,
+       34.6908
+      ],
+      [
+       110.7582,
+       34.6342
+      ],
+      [
+       110.3453,
+       34.5761
+      ],
+      [
+       109.9331,
+       34.5166
+      ],
+      [
+       109.5215,
+       34.4558
+      ],
+      [
+       109.1104,
+       34.3936
+      ],
+      [
+       108.7,
+       34.33
+      ]
+     ]
+    },
+    "shaqiu": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "revolt",
+   "title": "Revolt across the empire",
+   "time": "209 BCE",
+   "narrative": "Qin Er Shi executed ministers and imperial princes, kept up huge building projects, enlarged the army and raised taxes, and men across China revolted and declared themselves kings of seized lands. In 209 BCE a Chu peasant, Chen Sheng, led the Dazexiang Uprising with Wu Guang and proclaimed himself King of Rising Chu. Qin crushed it, but other rebellions spread over the next three years, fed by regional differences that had persisted despite Qin's push for uniformity, and rebels set a new king on the throne of Chu. Li Si was tried and executed after a quarrel with Zhao Gao. The uprising's site on the map is approximate.",
+   "positions": {
+    "emperor": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": -209
+   },
+   "camera": {
+    "center": [
+     113.0,
+     34.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Qin dynasty",
+     "wikidata": "Q7183",
+     "show": true
+    },
+    {
+     "name": "Qin Er Shi",
+     "wikidata": "Q7196",
+     "role": "emperor"
+    },
+    {
+     "name": "Chen Sheng",
+     "wikidata": "Q699882",
+     "role": "rebel leader"
+    },
+    {
+     "name": "Chu",
+     "wikidata": "Q504759",
+     "role": "the old state the rebels revived"
+    }
+   ],
+   "features": {
+    "revoltarea": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       112.7223,
+       29.6232
+      ],
+      [
+       112.1554,
+       29.5018
+      ],
+      [
+       111.6024,
+       29.6644
+      ],
+      [
+       111.2363,
+       30.0604
+      ],
+      [
+       111.1747,
+       30.5653
+      ],
+      [
+       113.437,
+       35.3
+      ],
+      [
+       113.9237,
+       35.6291
+      ],
+      [
+       114.5542,
+       35.6837
+      ],
+      [
+       117.7895,
+       33.9104
+      ],
+      [
+       117.9759,
+       33.4493
+      ],
+      [
+       117.792,
+       32.2984
+      ],
+      [
+       117.2758,
+       31.7846
+      ]
+     ]
+    },
+    "daze": {
+     "active": true,
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "fall",
+   "title": "Xianyang surrenders",
+   "time": "207 BCE",
+   "narrative": "At court, the emperor blamed Zhao Gao for the rebellion, and Zhao answered with a conspiracy in which Qin Er Shi was cornered and forced to commit suicide. Ziying, a son of Fusu, took the throne, at once executed Zhao Gao, and tried to hold on by calling himself merely one king among the others. When Chu rebels under the lieutenant Liu Bang arrived at Xianyang in 207 BCE, Ziying surrendered. Liu spared him at first, but he was executed shortly afterwards by the Chu leader Xiang Yu. The rebels' route to Xianyang is conjectural.",
+   "positions": {
+    "rebels": {
+     "at": [
+      108.7,
+      34.33
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rebels",
+     "type": "march",
+     "path": [
+      [
+       114.35,
+       34.8
+      ],
+      [
+       111.5,
+       34.6
+      ],
+      [
+       110.0,
+       34.3
+      ],
+      [
+       108.7,
+       34.33
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -207
+   },
+   "camera": {
+    "center": [
+     110.5,
+     34.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Qin dynasty",
+     "wikidata": "Q7183",
+     "show": true
+    },
+    {
+     "name": "Ziying",
+     "wikidata": "Q7203",
+     "role": "last ruler"
+    },
+    {
+     "name": "Emperor Gaozu of Han",
+     "wikidata": "Q7210",
+     "role": "Liu Bang, the rebel leader"
+    },
+    {
+     "name": "Xiang Yu",
+     "wikidata": "Q182266",
+     "role": "Chu leader"
+    }
+   ],
+   "features": {
+    "emp": {
+     "state": "contested",
+     "by": "rebels"
+    },
+    "xianyang": {
+     "active": true,
+     "state": "captured",
+     "by": "rebels"
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "The dynasty ends",
+   "time": "206 BCE",
+   "narrative": "In 206 BCE Xianyang was destroyed, which historians take as the end of the imperial Qin dynasty; the article on the wars says Xiang Yu's forces overran the city. The dynasty had lasted fourteen years with only two emperors, the shortest of any major Chinese dynasty. Its lands were split into the Eighteen Kingdoms, and the Chu-Han Contention between Xiang Yu and Liu Bang ended with Liu founding the Han dynasty in 202 BCE. The Han largely kept Qin's military and administrative practices, so Qin is credited with the imperial system that lasted in some form until 1911. Xianyang lay near modern Xi'an.",
+   "positions": {
+    "rebels": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": -206
+   },
+   "camera": {
+    "center": [
+     108.9,
+     34.3
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Qin dynasty",
+     "wikidata": "Q7183",
+     "role": "ended",
+     "show": true
+    },
+    {
+     "name": "Han Dynasty",
+     "wikidata": "Q7209",
+     "role": "successor",
+     "show": true
+    },
+    {
+     "name": "Xiang Yu",
+     "wikidata": "Q182266",
+     "role": "Chu leader"
+    },
+    {
+     "name": "Xi'an",
+     "wikidata": "Q5826",
+     "role": "modern city near Xianyang"
+    }
+   ],
+   "features": {
+    "emp": {
+     "state": "abandoned"
+    },
+    "xianyang": {
+     "state": "destroyed"
+    }
+   }
+  }
+ ]
+}

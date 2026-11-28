@@ -1,0 +1,13 @@
+---
+wikidata: Q184928
+name: Russian Revolution of 1905
+---
+The Russian Revolution of 1905, also called the First Russian Revolution, was a wave of strikes, peasant risings and military mutinies against Tsar Nicholas II and the autocracy. It began on 22 January 1905; the infobox of its Wikipedia article ends it on 16 June 1907. It ranged across the Russian Empire, from St Petersburg and Moscow to Poland, the Baltic provinces, Finland, the Caucasus and Siberia, and it forced the monarchy to grant its first constitution, in 1906.
+
+The roots lay in the grievances of peasants under semi-feudal landlords, harsh conditions and unemployment among urban workers, Russification that angered Poles, Finns and Baltic peoples, and a liberal opposition of zemstvo members and city dumas that demanded a representative legislature. Strike waves in the south in 1902 to 1904 and the losses of the Russo-Japanese War, including Mukden and Tsushima, deepened the crisis.
+
+On 22 January, Bloody Sunday, troops fired on a procession led by the priest Georgy Gapon towards the Winter Palace; Witte put the dead at about 200, other counts reach 1,000. Strikes followed in Poland, Riga, Warsaw, the Caucasus and the Urals. The Bulygin Rescript of March promised only a consultative assembly, and when its slight powers were revealed the unrest redoubled. Naval mutinies, above all on the battleship Potemkin in June, were quickly crushed, while peasants seized land and Ivanovo's striking textile workers elected delegates for each mill to negotiate for them. In October a railway strike grew into a general strike of over 2 million workers, and the St Petersburg Soviet appeared. On 30 October Nicholas signed the October Manifesto, promising civil rights, parties and a Duma.
+
+The liberals accepted it; the radicals did not, and the Moscow uprising of December, centred on the Presnensky district, was beaten. Punitive expeditions in Latvia, martial law in Estonia and many executions followed. The first Duma met in 1906 with limited powers and was dissolved after 73 days; the Sveaborg mutiny at Helsinki, which broke out on 30 July 1906, was quelled within 60 hours; and in June 1907 an electoral law favouring the propertied class was decreed under Stolypin.
+
+The government won the military contest, but the revolution left a legacy: workers' councils, a parliament and party politics, a Ukrainian-language press, and Estonia's first political party. The Duma and the rights granted were later undermined, and many historians contend that 1905 set the stage for the revolution of 1917; Lenin called it the "dress rehearsal". Casualty figures for both sides, and the number killed in particular episodes, differ between sources.

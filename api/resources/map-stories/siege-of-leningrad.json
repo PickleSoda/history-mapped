@@ -1,0 +1,1922 @@
+{
+ "schema": 3,
+ "slug": "siege-of-leningrad",
+ "kind": "campaign",
+ "entity": {
+  "name": "Siege of Leningrad",
+  "wikidata": "Q151860"
+ },
+ "title": "Siege of Leningrad, 1941–1944",
+ "date_label": "1941–1944",
+ "year": 1941,
+ "period": {
+  "start": {
+   "year": 1941,
+   "month": 7
+  },
+  "end": {
+   "year": 1944,
+   "month": 8
+  }
+ },
+ "camera": {
+  "center": [
+   30.5,
+   59.8
+  ],
+  "zoom": 6.4
+ },
+ "intro": "From the summer of 1941 Army Group North drove up the Baltic coast towards Leningrad, the Soviet Union's second city, while Finnish troops closed in from the north. On 8 September the last land route was cut at Shlisselburg and the blockade began. The German command chose to bomb the city and starve it rather than enter it. In the first winter the bread ration fell to 125 grams and deaths reached about 100,000 a month. A thin lifeline ran over Lake Ladoga, by boat in summer and across the ice in winter. Operation Iskra opened a narrow corridor in January 1943, and the siege ended after 872 days, on 27 January 1944.",
+ "outcome": "Soviet victory: the city was never taken, and German forces were pushed 60–100 km away in January 1944. Deaths are estimated at about 1.5 million; authors' figures run from 1.3 to 2 million.",
+ "uncertainty": "All army movements and the ring and corridor regions are reconstructions from named places, not traced lines. The Road of Life line follows the ice road from Kobona across Shlisselburg Bay given in the Road of Life article, drawn approximately. The German thrust to Tikhvin and the January 1944 advances are schematic. Death tolls differ by author: Harrison Salisbury gives 1.3 to 1.5 million, David Glantz 1.6 to 2 million. Almost all Finnish historians see the siege as a German operation; the Russian historian Nikolai Baryshnikov argues the Finns took an active part. The article's own figures vary: Narva and Kingisepp are reached on 10 July in one section and taken on 17 August in another, the Sinyavino Offensive starts on 19 or 27 August, and the evacuated number 1.4 or 1.74 million. It gives the siege 872 days.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Axis ring (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Corridor, January 1943",
+   "style": "fill"
+  },
+  {
+   "swatch": "#0f766e",
+   "label": "Road of Life (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Siege of Leningrad — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Leningrad",
+   "kind": "web"
+  },
+  {
+   "title": "Road of Life — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Road_of_Life",
+   "kind": "web"
+  },
+  {
+   "title": "Sinyavino offensive (1942) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sinyavino_offensive_(1942)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Krasny Bor — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Krasny_Bor",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "de",
+   "name": "Germany and allies",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Nazi Germany",
+    "wikidata": "Q7318"
+   }
+  },
+  {
+   "id": "fi",
+   "name": "Finland",
+   "color": "#64748b"
+  },
+  {
+   "id": "su",
+   "name": "Soviet Union",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Soviet Union",
+    "wikidata": "Q15180"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "g18",
+   "side": "de",
+   "kind": "army",
+   "label": "German 18th Army"
+  },
+  {
+   "id": "gpz",
+   "side": "de",
+   "kind": "army",
+   "label": "4th Panzer Group"
+  },
+  {
+   "id": "gtik",
+   "side": "de",
+   "kind": "army",
+   "label": "German force at Tikhvin"
+  },
+  {
+   "id": "blue",
+   "side": "de",
+   "kind": "army",
+   "label": "Spanish Blue Division"
+  },
+  {
+   "id": "finisthmus",
+   "side": "fi",
+   "kind": "army",
+   "label": "Finnish army, Karelian Isthmus"
+  },
+  {
+   "id": "finkarelia",
+   "side": "fi",
+   "kind": "army",
+   "label": "Finnish army, East Karelia"
+  },
+  {
+   "id": "lenfront",
+   "side": "su",
+   "kind": "army",
+   "label": "Leningrad Front"
+  },
+  {
+   "id": "volkhovfront",
+   "side": "su",
+   "kind": "army",
+   "label": "Volkhov Front"
+  },
+  {
+   "id": "a55",
+   "side": "su",
+   "kind": "army",
+   "label": "Soviet 55th Army"
+  },
+  {
+   "id": "convoy",
+   "side": "su",
+   "kind": "caravan",
+   "label": "Ladoga supply convoy"
+  }
+ ],
+ "features": [
+  {
+   "id": "leningrad",
+   "kind": "city",
+   "label": "Leningrad",
+   "at": [
+    30.32,
+    59.93
+   ],
+   "active": false,
+   "entity": {
+    "name": "Saint Petersburg",
+    "wikidata": "Q656"
+   }
+  },
+  {
+   "id": "pskov",
+   "kind": "city",
+   "label": "Pskov",
+   "at": [
+    28.334,
+    57.817
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pskov"
+   }
+  },
+  {
+   "id": "shlisselburg",
+   "kind": "town",
+   "label": "Shlisselburg",
+   "at": [
+    31.034,
+    59.94
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shlisselburg"
+   }
+  },
+  {
+   "id": "osinovets",
+   "kind": "port",
+   "label": "Osinovets",
+   "at": [
+    31.081,
+    60.119
+   ],
+   "active": false,
+   "entity": {
+    "name": "Osinovets"
+   }
+  },
+  {
+   "id": "tikhvin",
+   "kind": "town",
+   "label": "Tikhvin",
+   "at": [
+    33.542,
+    59.644
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tikhvin",
+    "wikidata": "Q15336"
+   }
+  },
+  {
+   "id": "beloostrov",
+   "kind": "town",
+   "label": "Beloostrov",
+   "at": [
+    30.014,
+    60.144
+   ],
+   "active": false,
+   "entity": {
+    "name": "Beloostrov"
+   }
+  },
+  {
+   "id": "kb",
+   "kind": "site",
+   "label": "Krasny Bor, 1943",
+   "at": [
+    30.684,
+    59.679
+   ],
+   "entity": {
+    "name": "Krasny Bor"
+   },
+   "active": false
+  },
+  {
+   "id": "peterhof",
+   "kind": "site",
+   "label": "Peterhof",
+   "at": [
+    29.91,
+    59.886
+   ],
+   "entity": {
+    "name": "Peterhof Palaces and complex",
+    "wikidata": "Q1258473"
+   },
+   "active": false
+  },
+  {
+   "id": "catherine",
+   "kind": "site",
+   "label": "Catherine Palace",
+   "at": [
+    30.396,
+    59.716
+   ],
+   "entity": {
+    "name": "Catherine Palace",
+    "wikidata": "Q2854543"
+   },
+   "active": false
+  },
+  {
+   "id": "road",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Road of Life over Lake Ladoga (reconstructed)",
+   "line": [
+    [
+     31.561,
+     60.024
+    ],
+    [
+     31.3,
+     60.085
+    ],
+    [
+     31.081,
+     60.119
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ring",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Axis-held ring around Leningrad (approx.)",
+   "area": [
+    [
+     29.8,
+     59.905
+    ],
+    [
+     29.98,
+     59.88
+    ],
+    [
+     30.1,
+     59.855
+    ],
+    [
+     30.18,
+     59.835
+    ],
+    [
+     30.3,
+     59.765
+    ],
+    [
+     30.45,
+     59.735
+    ],
+    [
+     30.58,
+     59.72
+    ],
+    [
+     30.7,
+     59.715
+    ],
+    [
+     30.765,
+     59.758
+    ],
+    [
+     30.81,
+     59.79
+    ],
+    [
+     30.86,
+     59.808
+    ],
+    [
+     30.945,
+     59.818
+    ],
+    [
+     30.995,
+     59.93
+    ],
+    [
+     31.035,
+     59.955
+    ],
+    [
+     31.2,
+     59.975
+    ],
+    [
+     31.3,
+     59.985
+    ],
+    [
+     31.33,
+     59.9
+    ],
+    [
+     31.28,
+     59.8
+    ],
+    [
+     31.2,
+     59.68
+    ],
+    [
+     30.95,
+     59.52
+    ],
+    [
+     30.4,
+     59.49
+    ],
+    [
+     30.05,
+     59.52
+    ],
+    [
+     29.82,
+     59.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "corridor",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Corridor opened January 1943 (approx.)",
+   "area": [
+    [
+     30.99,
+     59.905
+    ],
+    [
+     30.995,
+     59.93
+    ],
+    [
+     31.035,
+     59.955
+    ],
+    [
+     31.2,
+     59.975
+    ],
+    [
+     31.3,
+     59.985
+    ],
+    [
+     31.33,
+     59.88
+    ],
+    [
+     31.25,
+     59.905
+    ],
+    [
+     31.1,
+     59.922
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "su"
+  }
+ ],
+ "steps": [
+  {
+   "id": "advance",
+   "title": "Army Group North reaches the Luga",
+   "time": "July–August 1941",
+   "narrative": "After Operation Barbarossa began, Army Group North drove north-east through the Baltic lands. Ostrov and Pskov fell on 10 July and Soviet troops fell back towards Leningrad. When the German attack resumed on 10 August it met strong opposition around Luga, but the 4th Panzer Group reached Novgorod by 16 August, Kingisepp and Narva were taken on 17 August, and the army group reached Chudovo on 20 August, cutting the railway to Moscow. The plan was to isolate the city from every direction, with the Finnish army expected to press along Lake Ladoga's eastern shore. Leningrad's own volunteer opolcheniye divisions were being formed in these weeks.",
+   "positions": {
+    "g18": {
+     "at": [
+      28.598,
+      59.374
+     ]
+    },
+    "gpz": {
+     "at": [
+      31.276,
+      58.521
+     ]
+    },
+    "lenfront": {
+     "at": [
+      29.9,
+      59.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g18",
+     "type": "advance",
+     "path": [
+      [
+       28.334,
+       57.817
+      ],
+      [
+       28.192,
+       59.377
+      ],
+      [
+       28.598,
+       59.374
+      ]
+     ]
+    },
+    {
+     "unit": "gpz",
+     "type": "advance",
+     "path": [
+      [
+       28.334,
+       57.817
+      ],
+      [
+       29.9,
+       58.2
+      ],
+      [
+       31.276,
+       58.521
+      ]
+     ]
+    },
+    {
+     "unit": "lenfront",
+     "type": "march",
+     "path": [
+      [
+       30.32,
+       59.93
+      ],
+      [
+       29.9,
+       59.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 7,
+    "end": {
+     "year": 1941,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     29.8,
+     59.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Army Group North",
+     "wikidata": "Q163084",
+     "role": "German force"
+    },
+    {
+     "name": "Wilhelm Ritter von Leeb",
+     "wikidata": "Q70546",
+     "role": "commanded Army Group North"
+    },
+    {
+     "name": "Erich Hoepner",
+     "wikidata": "Q57367",
+     "role": "commanded 4th Panzer Group"
+    },
+    {
+     "name": "Luga",
+     "wikidata": "Q15322",
+     "role": "strong Soviet opposition, August"
+    }
+   ],
+   "features": {
+    "leningrad": {
+     "active": true
+    },
+    "pskov": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    }
+   }
+  },
+  {
+   "id": "finns",
+   "title": "The Finns come up to the old border",
+   "time": "August–September 1941",
+   "narrative": "From the north the Finnish army crossed the pre-Winter War frontier on the Karelian Isthmus by eliminating Soviet salients at Beloostrov and Kirjasalo, and reached the old line near the Gulf of Finland and Lake Ladoga. East of the lake it advanced through East Karelia and stood on the Svir River on 7 September, about 160 km from Leningrad. Then it stopped. For three years the Finns held their lines, rejected German pleas for air attacks on the city and did not advance south of the Svir.",
+   "positions": {
+    "finisthmus": {
+     "at": [
+      30.084,
+      60.472
+     ]
+    },
+    "finkarelia": {
+     "at": [
+      33.546,
+      60.734
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "finisthmus",
+     "type": "advance",
+     "path": [
+      [
+       28.744,
+       60.709
+      ],
+      [
+       29.4,
+       60.55
+      ],
+      [
+       30.084,
+       60.472
+      ]
+     ]
+    },
+    {
+     "unit": "finkarelia",
+     "type": "advance",
+     "path": [
+      [
+       31.45,
+       61.57
+      ],
+      [
+       31.867,
+       61.369
+      ],
+      [
+       32.975,
+       60.979
+      ],
+      [
+       33.546,
+       60.734
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 8,
+    "end": {
+     "year": 1941,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     31.0,
+     60.2
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Carl Gustaf Emil Mannerheim",
+     "wikidata": "Q152306",
+     "role": "Finnish commander"
+    },
+    {
+     "name": "Risto Ryti",
+     "wikidata": "Q209435",
+     "role": "president of Finland"
+    },
+    {
+     "name": "Winter War",
+     "wikidata": "Q134949",
+     "role": "source of the 1940 border"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "beloostrov": {
+     "active": true,
+     "state": "captured",
+     "by": "fi"
+    }
+   }
+  },
+  {
+   "id": "closing",
+   "title": "The ring closes",
+   "time": "30 August–8 September 1941",
+   "narrative": "The last rail link was cut on 30 August when German troops reached the Neva. On 8 September they took Shlisselburg on Lake Ladoga, severing the road and leaving only a corridor of land between the lake and the city outside Axis hands. The siege had begun. The German High Command soon ruled out occupying Leningrad, since that would make Germany responsible for feeding it, and chose to starve and bomb it instead. Hoepner's panzers were due to be moved to Army Group Centre by 15 September.",
+   "positions": {
+    "finisthmus": {
+     "state": "hidden"
+    },
+    "finkarelia": {
+     "state": "hidden"
+    },
+    "g18": {
+     "at": [
+      31.034,
+      59.94
+     ]
+    },
+    "gpz": {
+     "state": "hidden"
+    },
+    "lenfront": {
+     "at": [
+      30.32,
+      59.93
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g18",
+     "type": "advance",
+     "path": [
+      [
+       28.598,
+       59.374
+      ],
+      [
+       30.125,
+       59.568
+      ],
+      [
+       31.061,
+       59.757
+      ],
+      [
+       31.034,
+       59.94
+      ]
+     ]
+    },
+    {
+     "unit": "lenfront",
+     "type": "march",
+     "path": [
+      [
+       29.9,
+       59.1
+      ],
+      [
+       30.0,
+       59.5
+      ],
+      [
+       30.32,
+       59.93
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 8,
+    "day": 30,
+    "end": {
+     "year": 1941,
+     "month": 9,
+     "day": 8
+    }
+   },
+   "camera": {
+    "center": [
+     30.6,
+     59.7
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "besieger",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "besieged",
+     "show": true
+    },
+    {
+     "name": "Saint Petersburg",
+     "wikidata": "Q656",
+     "role": "Leningrad"
+    },
+    {
+     "name": "Georg von Küchler",
+     "wikidata": "Q57172",
+     "role": "commanded 18th Army"
+    },
+    {
+     "name": "Markian Popov",
+     "wikidata": "Q462301",
+     "role": "Northern Front commander"
+    },
+    {
+     "name": "Kliment Voroshilov",
+     "wikidata": "Q186185",
+     "role": "Soviet commander at Leningrad"
+    }
+   ],
+   "features": {
+    "shlisselburg": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "ring": {
+     "active": true,
+     "area": [
+      [
+       29.8,
+       59.905
+      ],
+      [
+       29.98,
+       59.88
+      ],
+      [
+       30.1,
+       59.855
+      ],
+      [
+       30.18,
+       59.835
+      ],
+      [
+       30.3,
+       59.765
+      ],
+      [
+       30.45,
+       59.735
+      ],
+      [
+       30.58,
+       59.72
+      ],
+      [
+       30.7,
+       59.715
+      ],
+      [
+       30.765,
+       59.758
+      ],
+      [
+       30.81,
+       59.79
+      ],
+      [
+       30.86,
+       59.808
+      ],
+      [
+       30.945,
+       59.818
+      ],
+      [
+       30.995,
+       59.93
+      ],
+      [
+       31.035,
+       59.955
+      ],
+      [
+       31.2,
+       59.975
+      ],
+      [
+       31.3,
+       59.985
+      ],
+      [
+       31.33,
+       59.9
+      ],
+      [
+       31.28,
+       59.8
+      ],
+      [
+       31.2,
+       59.68
+      ],
+      [
+       30.95,
+       59.52
+      ],
+      [
+       30.4,
+       59.49
+      ],
+      [
+       30.05,
+       59.52
+      ],
+      [
+       29.82,
+       59.7
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bombing",
+   "title": "Bombs, shells and a starving plan",
+   "time": "September–October 1941",
+   "narrative": "The heaviest air raid of the war on Leningrad came on 19 September, when 276 bombers killed about 1,000 civilians in six raids, hitting hospitals and the largest bazaar. Artillery bombardment, begun in August, grew through 1942 and 1943. Over the whole siege German shelling and bombing killed 5,723 civilians and wounded 20,507. On 7 October a directive signed by Jodl told Army Group North not to accept any surrender. Four Soviet armies held the sectors: 23rd to the north, 42nd west, 55th south, 67th east.",
+   "positions": {
+    "g18": {
+     "at": [
+      30.684,
+      59.679
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g18",
+     "type": "advance",
+     "path": [
+      [
+       31.034,
+       59.94
+      ],
+      [
+       30.684,
+       59.679
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      30.32,
+      59.93
+     ],
+     "text": "19 Sept: 276 bombers, ~1,000 killed",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 9,
+    "end": {
+     "year": 1941,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     30.3,
+     59.85
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Saint Petersburg",
+     "wikidata": "Q656",
+     "role": "bombed city"
+    },
+    {
+     "name": "Alfred Jodl",
+     "wikidata": "Q57123",
+     "role": "signed the no-surrender directive"
+    },
+    {
+     "name": "23rd Army",
+     "wikidata": "Q2499340",
+     "role": "northern sector"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "besieger",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "besieged",
+     "show": true
+    }
+   ],
+   "features": {
+    "ring": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "tikhvin",
+   "title": "Tikhvin taken and lost",
+   "time": "November–December 1941",
+   "narrative": "The Germans tried to close a second ring to the east. They captured Tikhvin on 8 November, cutting the last railway from Moscow to Lake Ladoga, but never advanced north to join the Finns on the Svir. On 9 December a counterattack by the Volkhov Front, under Meretskov, forced the Wehrmacht out of its Tikhvin positions, and by 30 December the Germans were back on the Volkhov River, much where they had started.",
+   "positions": {
+    "gtik": {
+     "at": [
+      33.542,
+      59.644
+     ]
+    },
+    "volkhovfront": {
+     "at": [
+      33.0,
+      59.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gtik",
+     "type": "advance",
+     "path": [
+      [
+       31.667,
+       59.12
+      ],
+      [
+       32.011,
+       59.45
+      ],
+      [
+       33.542,
+       59.644
+      ]
+     ]
+    },
+    {
+     "unit": "volkhovfront",
+     "type": "march",
+     "path": [
+      [
+       32.328,
+       59.928
+      ],
+      [
+       33.0,
+       59.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 11,
+    "end": {
+     "year": 1941,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     32.2,
+     59.8
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Tikhvin",
+     "wikidata": "Q15336",
+     "role": "taken 8 Nov, lost 9 Dec"
+    },
+    {
+     "name": "Kirill Meretskov",
+     "wikidata": "Q48145",
+     "role": "Volkhov Front commander"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "besieger",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "tikhvin": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    }
+   }
+  },
+  {
+   "id": "ice-road",
+   "title": "The Road of Life",
+   "time": "20 November 1941–spring 1942",
+   "narrative": "The ice road over Lake Ladoga opened on 20 November. Trucks carried food over the ice, and in the warm months watercraft did the work, with the Ladoga Flotilla guarding the route. Supplies landed at Osinovets and went on by a small suburban railway for 45 km into the city, and the same road took out civilians. From November 1941 to February 1942 the bread ration was 125 grams a day, half or more of it sawdust and other fillers. Deaths peaked in January and February 1942 at about 100,000 a month.",
+   "positions": {
+    "convoy": {
+     "at": [
+      31.081,
+      60.119
+     ]
+    },
+    "gtik": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "convoy",
+     "type": "trade",
+     "path": [
+      [
+       31.561,
+       60.024
+      ],
+      [
+       31.3,
+       60.085
+      ],
+      [
+       31.081,
+       60.119
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 11,
+    "end": {
+     "year": 1942,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     31.6,
+     60.05
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Saint Petersburg",
+     "wikidata": "Q656",
+     "role": "Leningrad"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "road": {
+     "active": true,
+     "line": [
+      [
+       31.561,
+       60.024
+      ],
+      [
+       31.3,
+       60.085
+      ],
+      [
+       31.081,
+       60.119
+      ]
+     ]
+    },
+    "osinovets": {
+     "active": true
+    },
+    "tikhvin": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "shostakovich",
+   "title": "A symphony under the guns",
+   "time": "9 August 1942",
+   "narrative": "On 9 August the Leningrad Radio Orchestra played Shostakovich's Seventh Symphony, broadcast through the city by loudspeaker and aimed also at the German lines. Hitler had set that date to celebrate the fall of the city with a banquet at the Astoria Hotel. By Zhukov's account 1,743,129 people, 414,148 of them children, were evacuated between 29 June 1941 and 31 March 1943, to the Volga, the Urals, Siberia and Kazakhstan.",
+   "positions": {
+    "convoy": {
+     "at": [
+      31.561,
+      60.024
+     ]
+    },
+    "volkhovfront": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "convoy",
+     "type": "trade",
+     "path": [
+      [
+       31.081,
+       60.119
+      ],
+      [
+       31.3,
+       60.085
+      ],
+      [
+       31.561,
+       60.024
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      30.32,
+      59.93
+     ],
+     "text": "9 Aug 1942: Seventh Symphony",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 8,
+    "end": {
+     "year": 1942,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     30.8,
+     60.0
+    ],
+    "zoom": 7.8
+   },
+   "entities": [
+    {
+     "name": "Saint Petersburg",
+     "wikidata": "Q656",
+     "role": "Leningrad"
+    },
+    {
+     "name": "Georgy Zhukov",
+     "wikidata": "Q124617",
+     "role": "organised the city's defence"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "road": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sinyavino",
+   "title": "The Sinyavino Offensive",
+   "time": "19 August–October 1942",
+   "narrative": "The Soviet 2nd Shock and 8th Armies were to link with the Leningrad Front south of Lake Ladoga, just as the Germans were readying Operation Nordlicht, an assault on the city using troops freed by the fall of Sevastopol. Neither side knew the other's plan. The Leningrad Front opened on 19 August and the Volkhov Front's main attack followed on 27 August, drawing German troops away from Nordlicht. Tiger tanks were first used in the counterattack, with limited success. Part of the 2nd Shock Army was encircled and destroyed, but the German offensive was abandoned too.",
+   "positions": {
+    "convoy": {
+     "state": "hidden"
+    },
+    "volkhovfront": {
+     "at": [
+      31.3,
+      59.85
+     ]
+    },
+    "g18": {
+     "at": [
+      31.073,
+      59.908
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "volkhovfront",
+     "type": "attack",
+     "path": [
+      [
+       33.0,
+       59.7
+      ],
+      [
+       32.2,
+       59.8
+      ],
+      [
+       31.3,
+       59.85
+      ]
+     ]
+    },
+    {
+     "unit": "g18",
+     "type": "back_water",
+     "path": [
+      [
+       30.684,
+       59.679
+      ],
+      [
+       31.073,
+       59.908
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      31.073,
+      59.908
+     ],
+     "text": "Sinyavino Heights",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 8,
+    "day": 19,
+    "end": {
+     "year": 1942,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     31.0,
+     59.85
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Sinyavino Offensive",
+     "wikidata": "Q478881",
+     "role": "Soviet attempt to break the ring"
+    },
+    {
+     "name": "Operation Nordlicht",
+     "wikidata": "Q19766211",
+     "role": "planned German assault"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "besieger",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "defender",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "iskra",
+   "title": "Operation Iskra opens a corridor",
+   "time": "12–18 January 1943",
+   "narrative": "On the morning of 12 January 1943 the Leningrad and Volkhov Fronts launched Operation Iskra, the Spark, against strong German fortifications south of Lake Ladoga. After fierce fighting, on 18 January the 372nd Rifle Division of the Volkhov Front met the 123rd Rifle Brigade of the Leningrad Front. This opened a land corridor about 8 miles wide, enough to give the besieged population some relief, though not to end the blockade.",
+   "positions": {
+    "volkhovfront": {
+     "at": [
+      31.15,
+      59.92
+     ]
+    },
+    "lenfront": {
+     "at": [
+      30.95,
+      59.93
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "volkhovfront",
+     "type": "attack",
+     "path": [
+      [
+       31.3,
+       59.85
+      ],
+      [
+       31.15,
+       59.92
+      ]
+     ]
+    },
+    {
+     "unit": "lenfront",
+     "type": "attack",
+     "path": [
+      [
+       30.32,
+       59.93
+      ],
+      [
+       30.6,
+       59.9
+      ],
+      [
+       30.95,
+       59.93
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      31.15,
+      59.945
+     ],
+     "text": "18 Jan: fronts meet",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 1,
+    "end": {
+     "year": 1943,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     31.0,
+     59.9
+    ],
+    "zoom": 9.0
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "besieger",
+     "show": true
+    }
+   ],
+   "features": {
+    "ring": {
+     "active": true,
+     "area": [
+      [
+       29.8,
+       59.905
+      ],
+      [
+       29.98,
+       59.88
+      ],
+      [
+       30.1,
+       59.855
+      ],
+      [
+       30.18,
+       59.835
+      ],
+      [
+       30.3,
+       59.765
+      ],
+      [
+       30.45,
+       59.735
+      ],
+      [
+       30.58,
+       59.72
+      ],
+      [
+       30.7,
+       59.715
+      ],
+      [
+       30.765,
+       59.758
+      ],
+      [
+       30.81,
+       59.79
+      ],
+      [
+       30.86,
+       59.808
+      ],
+      [
+       30.945,
+       59.818
+      ],
+      [
+       30.99,
+       59.905
+      ],
+      [
+       31.1,
+       59.922
+      ],
+      [
+       31.25,
+       59.905
+      ],
+      [
+       31.33,
+       59.88
+      ],
+      [
+       31.28,
+       59.8
+      ],
+      [
+       31.2,
+       59.68
+      ],
+      [
+       30.95,
+       59.52
+      ],
+      [
+       30.4,
+       59.49
+      ],
+      [
+       30.05,
+       59.52
+      ],
+      [
+       29.82,
+       59.7
+      ]
+     ]
+    },
+    "corridor": {
+     "active": true,
+     "area": [
+      [
+       30.99,
+       59.905
+      ],
+      [
+       30.995,
+       59.93
+      ],
+      [
+       31.035,
+       59.955
+      ],
+      [
+       31.2,
+       59.975
+      ],
+      [
+       31.3,
+       59.985
+      ],
+      [
+       31.33,
+       59.88
+      ],
+      [
+       31.25,
+       59.905
+      ],
+      [
+       31.1,
+       59.922
+      ]
+     ]
+    },
+    "shlisselburg": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "krasny-bor",
+   "title": "Krasny Bor and the Blue Division",
+   "time": "February 1943",
+   "narrative": "The 55th Army, buoyed by Stalingrad, attacked the positions of the Spanish Blue Division, formally the 250th Infantry Division, at Krasny Bor, near the Moscow road south-east of the city. The Spaniards held despite very heavy losses against a Soviet force reckoned at seven times their number and supported by tanks. The attack was contained. The battle was part of Operation Polyarnaya Zvezda, which failed to lift the siege by 1 April.",
+   "positions": {
+    "blue": {
+     "at": [
+      30.684,
+      59.679
+     ]
+    },
+    "a55": {
+     "at": [
+      30.665,
+      59.698
+     ]
+    },
+    "lenfront": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a55",
+     "type": "attack",
+     "path": [
+      [
+       30.597,
+       59.749
+      ],
+      [
+       30.665,
+       59.698
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 2,
+    "end": {
+     "year": 1943,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     30.7,
+     59.75
+    ],
+    "zoom": 9.4
+   },
+   "entities": [
+    {
+     "name": "250th Infantry Division",
+     "wikidata": "Q159901",
+     "role": "Spanish Blue Division"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "kb": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "lifting",
+   "title": "The siege is lifted",
+   "time": "14–27 January 1944",
+   "narrative": "The siege ended on 27 January 1944, when the Leningrad–Novgorod offensive, one of several Soviet operations begun on 14 January, drove German forces from the city's southern outskirts. The Leningrad and Volkhov Fronts and the 1st and 2nd Baltic Fronts took part, and the Baltic Fleet supplied about 30 per cent of the aviation for the final strike. Robert Forczyk reckons the Red Army massed over 60 divisions to push away 20 German ones, and still did not encircle any. The siege had lasted 872 days.",
+   "positions": {
+    "g18": {
+     "state": "hidden"
+    },
+    "blue": {
+     "state": "hidden"
+    },
+    "a55": {
+     "state": "hidden"
+    },
+    "lenfront": {
+     "at": [
+      30.125,
+      59.568
+     ]
+    },
+    "volkhovfront": {
+     "at": [
+      31.276,
+      58.521
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lenfront",
+     "type": "attack",
+     "path": [
+      [
+       30.35,
+       59.79
+      ],
+      [
+       30.3,
+       59.6
+      ],
+      [
+       30.125,
+       59.568
+      ]
+     ]
+    },
+    {
+     "unit": "volkhovfront",
+     "type": "attack",
+     "path": [
+      [
+       31.6,
+       58.9
+      ],
+      [
+       31.276,
+       58.521
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      30.32,
+      59.93
+     ],
+     "text": "27 Jan 1944: siege lifted",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 1,
+    "end": {
+     "year": 1944,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     30.9,
+     59.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "victor",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "besieger",
+     "show": true
+    },
+    {
+     "name": "Saint Petersburg",
+     "wikidata": "Q656",
+     "role": "Leningrad, relieved"
+    }
+   ],
+   "features": {
+    "corridor": {
+     "active": false
+    },
+    "ring": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Finland pushed back, palaces in ruins",
+   "time": "Summer 1944",
+   "narrative": "In summer 1944 the Finnish forces were pushed back across the Bay of Vyborg and the Vuoksi River. Behind the lines the damage was plain. On Hitler's orders the Wehrmacht had looted and then wrecked most of the imperial palaces outside the defended perimeter, among them the Catherine Palace and Peterhof, and sent many art collections to Germany. Harrison Salisbury put the dead at 1.3 to 1.5 million, over a million of them from hunger; David Glantz at 1.6 to two million. Piskaryovskoye cemetery holds half a million civilian victims.",
+   "positions": {
+    "finisthmus": {
+     "at": [
+      28.744,
+      60.709
+     ]
+    },
+    "lenfront": {
+     "at": [
+      30.014,
+      60.144
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "finisthmus",
+     "type": "retreat",
+     "path": [
+      [
+       30.084,
+       60.472
+      ],
+      [
+       29.5,
+       60.55
+      ],
+      [
+       28.744,
+       60.709
+      ]
+     ]
+    },
+    {
+     "unit": "lenfront",
+     "type": "attack",
+     "path": [
+      [
+       30.125,
+       59.568
+      ],
+      [
+       30.3,
+       59.9
+      ],
+      [
+       30.014,
+       60.144
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "end": {
+     "year": 1944,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     29.9,
+     60.1
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Saint Petersburg",
+     "wikidata": "Q656",
+     "role": "Leningrad"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "victor",
+     "show": true
+    },
+    {
+     "name": "Carl Gustaf Emil Mannerheim",
+     "wikidata": "Q152306",
+     "role": "Finnish commander"
+    }
+   ],
+   "features": {
+    "peterhof": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "catherine": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,3323 @@
+{
+ "schema": 3,
+ "slug": "korean-war",
+ "kind": "war",
+ "entity": {
+  "name": "Korean War",
+  "wikidata": "Q8663"
+ },
+ "title": "The Korean War, 1950-1953",
+ "date_label": "1950-1953",
+ "year": 1950,
+ "period": {
+  "start": {
+   "year": 1950,
+   "month": 6
+  },
+  "end": {
+   "year": 1953,
+   "month": 7
+  }
+ },
+ "camera": {
+  "center": [
+   127.8,
+   37.8
+  ],
+  "zoom": 5.8
+ },
+ "intro": "On 25 June 1950 North Korea invaded the South. The two states had grown out of the zones into which\n        the United States and the Soviet Union divided Korea at the 38th parallel in 1945, and each formed its\n        own government in 1948. By early August the northern army held the whole South except a perimeter\n        around Pusan; MacArthur's landing at Incheon in September then reversed the war, and UN forces advanced\n        towards the Chinese border. In October Chinese volunteers crossed the Yalu, and by January 1951 they had\n        driven the UN forces back below Seoul. By mid-1951 the line had settled near the 38th parallel and for\n        two more years the two sides traded costly local attacks while negotiating. The armistice of 27 July 1953 stopped the\n        fighting but brought no peace treaty.",
+ "outcome": "Ceasefire, no peace treaty: the border settled near the 38th parallel as a Demilitarized Zone, Korea stayed divided.",
+ "uncertainty": "Every march and sail line, the unit positions between named places and the shaded areas\n        (North Korean ground in summer 1950, the Pusan Perimeter, UN-held North Korea, the January 1951 advance, the\n        front line and the DMZ) are reconstructed. The front and the DMZ are drawn as one band along the 1953\n        line through ridge battle sites, not traced from a map, and the front of mid-1951 lay somewhat\n        differently. Pohang, Masan, Gwangju, Andong, Sariwon and Uijeongbu are approximate points.\n        The sources say only that the Incheon force gathered at Pusan and in Japanese ports, so its route from\n        Tokyo Bay is illustrative. The routes of X Corps by sea to Hungnam and of the Chinese 9th Army Group\n        are not traced in the sources used. The sources disagree on who fired first at Ongjin, and the strength\n        and casualty figures differ between sides.",
+ "legend": [
+  {
+   "swatch": "#dc2626",
+   "label": "North Korea and China",
+   "style": "fill"
+  },
+  {
+   "swatch": "#2563eb",
+   "label": "UN Command and South Korea",
+   "style": "fill"
+  },
+  {
+   "swatch": "#6b7280",
+   "label": "Battle line",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Korean War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Korean_War",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Inchon - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Inchon",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "n",
+   "name": "North Korea and China",
+   "color": "#dc2626",
+   "polity": {
+    "name": "North Korea",
+    "wikidata": "Q423"
+   }
+  },
+  {
+   "id": "u",
+   "name": "UN Command and South Korea",
+   "color": "#2563eb",
+   "polity": {
+    "name": "South Korea",
+    "wikidata": "Q884"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "kpa",
+   "side": "n",
+   "kind": "army",
+   "label": "Korean People's Army"
+  },
+  {
+   "id": "pva",
+   "side": "n",
+   "kind": "army",
+   "label": "Chinese People's Volunteers"
+  },
+  {
+   "id": "pva9",
+   "side": "n",
+   "kind": "army",
+   "label": "PVA 9th Army Group"
+  },
+  {
+   "id": "un",
+   "side": "u",
+   "kind": "army",
+   "label": "US Eighth Army and ROK"
+  },
+  {
+   "id": "xcorps",
+   "side": "u",
+   "kind": "army",
+   "label": "X Corps"
+  },
+  {
+   "id": "fleet",
+   "side": "u",
+   "kind": "fleet",
+   "label": "UN amphibious fleet"
+  }
+ ],
+ "features": [
+  {
+   "id": "seoul",
+   "kind": "city",
+   "label": "Seoul",
+   "at": [
+    126.99,
+    37.56
+   ],
+   "active": false,
+   "entity": {
+    "name": "Seoul",
+    "wikidata": "Q8684"
+   }
+  },
+  {
+   "id": "pyongyang",
+   "kind": "city",
+   "label": "Pyongyang",
+   "at": [
+    125.7475,
+    39.0167
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pyongyang",
+    "wikidata": "Q18808"
+   }
+  },
+  {
+   "id": "suwon",
+   "kind": "city",
+   "label": "Suwon",
+   "at": [
+    127.01,
+    37.286
+   ],
+   "active": false,
+   "entity": {
+    "name": "Suwon",
+    "wikidata": "Q20714"
+   }
+  },
+  {
+   "id": "kaesong",
+   "kind": "city",
+   "label": "Kaesong",
+   "at": [
+    126.553,
+    37.972
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kaesong",
+    "wikidata": "Q109079"
+   }
+  },
+  {
+   "id": "busan",
+   "kind": "port",
+   "label": "Pusan",
+   "at": [
+    129.075,
+    35.18
+   ],
+   "active": false
+  },
+  {
+   "id": "daegu",
+   "kind": "city",
+   "label": "Taegu",
+   "at": [
+    128.602,
+    35.871
+   ],
+   "active": false
+  },
+  {
+   "id": "daejeon",
+   "kind": "city",
+   "label": "Taejon",
+   "at": [
+    127.385,
+    36.35
+   ],
+   "active": false
+  },
+  {
+   "id": "osan",
+   "kind": "site",
+   "label": "Osan",
+   "at": [
+    127.077,
+    37.15
+   ],
+   "active": false
+  },
+  {
+   "id": "wonju",
+   "kind": "city",
+   "label": "Wonju",
+   "at": [
+    127.92,
+    37.34
+   ],
+   "active": false
+  },
+  {
+   "id": "incheon",
+   "kind": "port",
+   "label": "Incheon",
+   "at": [
+    126.705,
+    37.456
+   ],
+   "active": false
+  },
+  {
+   "id": "hungnam",
+   "kind": "port",
+   "label": "Hungnam",
+   "at": [
+    127.636,
+    39.843
+   ],
+   "active": false
+  },
+  {
+   "id": "dandong",
+   "kind": "city",
+   "label": "Antung (Dandong)",
+   "at": [
+    124.382,
+    40.124
+   ],
+   "active": false
+  },
+  {
+   "id": "unsan",
+   "kind": "site",
+   "label": "Unsan",
+   "at": [
+    125.803,
+    39.9722
+   ],
+   "active": false
+  },
+  {
+   "id": "chipyong",
+   "kind": "site",
+   "label": "Chipyong-ni",
+   "at": [
+    127.637,
+    37.475
+   ],
+   "active": false
+  },
+  {
+   "id": "chuncheon",
+   "kind": "city",
+   "label": "Chuncheon",
+   "at": [
+    127.73,
+    37.881
+   ],
+   "active": false
+  },
+  {
+   "id": "chosin",
+   "kind": "site",
+   "label": "Chosin Reservoir",
+   "at": [
+    127.26,
+    40.37
+   ],
+   "entity": {
+    "name": "Battle of Chosin Reservoir",
+    "wikidata": "Q277337"
+   },
+   "active": false
+  },
+  {
+   "id": "panmunjom",
+   "kind": "site",
+   "label": "Panmunjom",
+   "at": [
+    126.664,
+    37.961
+   ],
+   "entity": {
+    "name": "Korean Armistice Agreement",
+    "wikidata": "Q2862267"
+   },
+   "active": false
+  },
+  {
+   "id": "route-kpa",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "North Korean advance, 1950",
+   "line": [
+    [
+     126.553,
+     37.972
+    ],
+    [
+     126.8019,
+     37.8563
+    ],
+    [
+     127.05,
+     37.74
+    ],
+    [
+     126.99,
+     37.56
+    ],
+    [
+     126.995,
+     37.28
+    ],
+    [
+     127.0,
+     37.0
+    ],
+    [
+     127.15,
+     36.8
+    ],
+    [
+     127.2678,
+     36.5751
+    ],
+    [
+     127.385,
+     36.35
+    ],
+    [
+     127.5827,
+     36.2602
+    ],
+    [
+     127.78,
+     36.17
+    ],
+    [
+     128.15,
+     36.14
+    ],
+    [
+     128.35,
+     36.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  },
+  {
+   "id": "route-un",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "UN retreat and advance, 1950",
+   "line": [
+    [
+     127.077,
+     37.15
+    ],
+    [
+     127.1,
+     36.99
+    ],
+    [
+     127.15,
+     36.8
+    ],
+    [
+     127.2678,
+     36.5751
+    ],
+    [
+     127.385,
+     36.35
+    ],
+    [
+     127.5827,
+     36.2602
+    ],
+    [
+     127.78,
+     36.17
+    ],
+    [
+     128.1156,
+     36.0355
+    ],
+    [
+     128.45,
+     35.9
+    ],
+    [
+     128.0964,
+     36.051
+    ],
+    [
+     127.7414,
+     36.201
+    ],
+    [
+     127.385,
+     36.35
+    ],
+    [
+     127.2678,
+     36.5751
+    ],
+    [
+     127.15,
+     36.8
+    ],
+    [
+     127.077,
+     37.15
+    ],
+    [
+     126.9036,
+     37.4243
+    ],
+    [
+     126.729,
+     37.6983
+    ],
+    [
+     126.553,
+     37.972
+    ],
+    [
+     126.2867,
+     38.1519
+    ],
+    [
+     126.019,
+     38.3313
+    ],
+    [
+     125.75,
+     38.51
+    ],
+    [
+     125.7488,
+     38.7634
+    ],
+    [
+     125.7475,
+     39.0167
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "u"
+  },
+  {
+   "id": "route-sail",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Incheon landing force",
+   "line": [
+    [
+     139.75,
+     35.3
+    ],
+    [
+     139.574,
+     34.8501
+    ],
+    [
+     139.4,
+     34.4
+    ],
+    [
+     138.5425,
+     34.1588
+    ],
+    [
+     137.69,
+     33.9117
+    ],
+    [
+     136.8425,
+     33.6587
+    ],
+    [
+     136.0,
+     33.4
+    ],
+    [
+     134.9958,
+     33.287
+    ],
+    [
+     133.9943,
+     33.166
+    ],
+    [
+     132.9956,
+     33.037
+    ],
+    [
+     132.0,
+     32.9
+    ],
+    [
+     131.2048,
+     33.0827
+    ],
+    [
+     130.4064,
+     33.2602
+    ],
+    [
+     129.6048,
+     33.4327
+    ],
+    [
+     128.8,
+     33.6
+    ],
+    [
+     127.9994,
+     33.5718
+    ],
+    [
+     127.1994,
+     33.5385
+    ],
+    [
+     126.4,
+     33.5
+    ],
+    [
+     126.1378,
+     34.2006
+    ],
+    [
+     125.8712,
+     34.9006
+    ],
+    [
+     125.6,
+     35.6
+    ],
+    [
+     125.7487,
+     36.3001
+    ],
+    [
+     125.9,
+     37.0
+    ],
+    [
+     126.4,
+     37.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "u"
+  },
+  {
+   "id": "route-pva",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Chinese advance, 1950-51",
+   "line": [
+    [
+     124.382,
+     40.124
+    ],
+    [
+     124.641,
+     40.1373
+    ],
+    [
+     124.9,
+     40.15
+    ],
+    [
+     125.3521,
+     40.062
+    ],
+    [
+     125.803,
+     39.9722
+    ],
+    [
+     125.7843,
+     39.6537
+    ],
+    [
+     125.7658,
+     39.3352
+    ],
+    [
+     125.7475,
+     39.0167
+    ],
+    [
+     125.7488,
+     38.7634
+    ],
+    [
+     125.75,
+     38.51
+    ],
+    [
+     126.019,
+     38.3313
+    ],
+    [
+     126.2867,
+     38.1519
+    ],
+    [
+     126.553,
+     37.972
+    ],
+    [
+     126.7721,
+     37.7662
+    ],
+    [
+     126.99,
+     37.56
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  },
+  {
+   "id": "route-evac",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Hungnam evacuation",
+   "line": [
+    [
+     127.636,
+     39.843
+    ],
+    [
+     128.0203,
+     39.4221
+    ],
+    [
+     128.4,
+     39.0
+    ],
+    [
+     128.8028,
+     38.5007
+    ],
+    [
+     129.2,
+     38.0
+    ],
+    [
+     129.503,
+     37.2504
+    ],
+    [
+     129.8,
+     36.5
+    ],
+    [
+     129.6739,
+     35.8001
+    ],
+    [
+     129.55,
+     35.1
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "u"
+  },
+  {
+   "id": "kpa-south",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Area taken by North Korea, summer 1950",
+   "area": [
+    [
+     [
+      127.4254,
+      34.8259
+     ],
+     [
+      127.0717,
+      34.9434
+     ],
+     [
+      126.6116,
+      34.5949
+     ],
+     [
+      126.4453,
+      34.5248
+     ],
+     [
+      126.2596,
+      34.5407
+     ],
+     [
+      126.0837,
+      34.6829
+     ],
+     [
+      126.0611,
+      34.8356
+     ],
+     [
+      126.6548,
+      37.6072
+     ],
+     [
+      126.6809,
+      37.6473
+     ],
+     [
+      126.4032,
+      37.9069
+     ],
+     [
+      126.3825,
+      37.9836
+     ],
+     [
+      126.4012,
+      38.0343
+     ],
+     [
+      126.4709,
+      38.0904
+     ],
+     [
+      126.5686,
+      38.1063
+     ],
+     [
+      127.7529,
+      38.0147
+     ],
+     [
+      128.963,
+      37.8691
+     ],
+     [
+      129.3216,
+      37.5025
+     ],
+     [
+      129.5317,
+      36.4354
+     ],
+     [
+      129.4987,
+      36.3327
+     ],
+     [
+      129.4169,
+      36.2865
+     ],
+     [
+      129.3501,
+      36.2807
+     ],
+     [
+      128.9604,
+      36.3784
+     ],
+     [
+      128.9558,
+      36.3705
+     ],
+     [
+      127.5505,
+      35.3061
+     ],
+     [
+      128.1058,
+      35.3149
+     ],
+     [
+      128.1976,
+      35.2933
+     ],
+     [
+      128.2437,
+      35.2569
+     ],
+     [
+      128.2705,
+      35.1565
+     ],
+     [
+      128.2032,
+      35.0698
+     ],
+     [
+      127.555,
+      34.8282
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  },
+  {
+   "id": "perimeter-front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Pusan Perimeter",
+   "area": [
+    [
+     129.2338,
+     35.1435
+    ],
+    [
+     129.1836,
+     35.0785
+    ],
+    [
+     129.0981,
+     35.0464
+    ],
+    [
+     128.5723,
+     35.0652
+    ],
+    [
+     128.4592,
+     35.1081
+    ],
+    [
+     128.415,
+     35.2035
+    ],
+    [
+     128.4356,
+     35.8745
+    ],
+    [
+     128.4626,
+     35.9448
+    ],
+    [
+     128.5312,
+     35.9931
+    ],
+    [
+     129.3924,
+     36.1637
+    ],
+    [
+     129.5003,
+     36.1142
+    ],
+    [
+     129.5362,
+     36.0183
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "u"
+  },
+  {
+   "id": "un-north",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "UN-held North Korea, October 1950",
+   "area": [
+    [
+     128.5024,
+     38.0702
+    ],
+    [
+     125.8159,
+     38.0328
+    ],
+    [
+     125.7075,
+     38.1028
+    ],
+    [
+     125.5254,
+     38.4718
+    ],
+    [
+     125.428,
+     39.6055
+    ],
+    [
+     125.4784,
+     39.7292
+    ],
+    [
+     125.624,
+     39.7946
+    ],
+    [
+     127.604,
+     40.0212
+    ],
+    [
+     127.7702,
+     39.9905
+    ],
+    [
+     127.8517,
+     39.9134
+    ],
+    [
+     128.7117,
+     38.3188
+    ],
+    [
+     128.7247,
+     38.2154
+    ],
+    [
+     128.6909,
+     38.1508
+    ],
+    [
+     128.6284,
+     38.1012
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "u"
+  },
+  {
+   "id": "pva-jan",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Chinese-North Korean advance, January 1951",
+   "area": [
+    [
+     127.9841,
+     37.9829
+    ],
+    [
+     128.2007,
+     37.3132
+    ],
+    [
+     128.1358,
+     37.1949
+    ],
+    [
+     128.0001,
+     37.1244
+    ],
+    [
+     127.8917,
+     37.1163
+    ],
+    [
+     126.8592,
+     37.3606
+    ],
+    [
+     126.7418,
+     37.4515
+    ],
+    [
+     126.7073,
+     37.5789
+    ],
+    [
+     126.7377,
+     37.663
+    ],
+    [
+     126.8523,
+     37.7566
+    ],
+    [
+     127.5937,
+     38.0785
+    ],
+    [
+     127.7588,
+     38.1047
+    ],
+    [
+     127.9139,
+     38.0529
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  },
+  {
+   "id": "front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Battle line, mid-1951 to 1953",
+   "area": [
+    [
+     [
+      126.5875,
+      37.9989
+     ],
+     [
+      126.588,
+      38.0008
+     ],
+     [
+      126.9389,
+      38.2795
+     ],
+     [
+      126.9507,
+      38.2845
+     ],
+     [
+      126.9603,
+      38.292
+     ],
+     [
+      127.1061,
+      38.3532
+     ],
+     [
+      127.1443,
+      38.3772
+     ],
+     [
+      127.1583,
+      38.3813
+     ],
+     [
+      127.1648,
+      38.3864
+     ],
+     [
+      127.1765,
+      38.3866
+     ],
+     [
+      127.1942,
+      38.3918
+     ],
+     [
+      127.2297,
+      38.3881
+     ],
+     [
+      127.2306,
+      38.3876
+     ],
+     [
+      127.4641,
+      38.3919
+     ],
+     [
+      127.4673,
+      38.3909
+     ],
+     [
+      128.0007,
+      38.3318
+     ],
+     [
+      128.303,
+      38.6319
+     ],
+     [
+      128.3647,
+      38.6585
+     ],
+     [
+      128.4325,
+      38.6432
+     ],
+     [
+      128.4627,
+      38.6088
+     ],
+     [
+      128.4567,
+      38.5539
+     ],
+     [
+      128.1075,
+      38.2103
+     ],
+     [
+      128.1059,
+      38.2067
+     ],
+     [
+      128.1027,
+      38.2055
+     ],
+     [
+      128.0973,
+      38.2002
+     ],
+     [
+      128.0485,
+      38.1835
+     ],
+     [
+      128.045,
+      38.184
+     ],
+     [
+      128.0426,
+      38.1831
+     ],
+     [
+      127.4337,
+      38.2521
+     ],
+     [
+      127.4328,
+      38.2526
+     ],
+     [
+      127.2315,
+      38.25
+     ],
+     [
+      127.1959,
+      38.2287
+     ],
+     [
+      127.1931,
+      38.2265
+     ],
+     [
+      127.0537,
+      38.1681
+     ],
+     [
+      126.7519,
+      37.9305
+     ],
+     [
+      126.7671,
+      37.7628
+     ],
+     [
+      126.7553,
+      37.7363
+     ],
+     [
+      126.7163,
+      37.7081
+     ],
+     [
+      126.6468,
+      37.7051
+     ],
+     [
+      126.595,
+      37.7419
+     ],
+     [
+      126.5729,
+      37.957
+     ],
+     [
+      126.5854,
+      37.9976
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "dmz",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Demilitarized Zone, 1953",
+   "area": [
+    [
+     [
+      126.6298,
+      37.9609
+     ],
+     [
+      126.6343,
+      37.9696
+     ],
+     [
+      126.6385,
+      37.979
+     ],
+     [
+      126.6393,
+      37.9793
+     ],
+     [
+      126.6397,
+      37.98
+     ],
+     [
+      126.9793,
+      38.2477
+     ],
+     [
+      126.981,
+      38.2483
+     ],
+     [
+      126.9818,
+      38.2494
+     ],
+     [
+      127.1314,
+      38.3128
+     ],
+     [
+      127.1791,
+      38.3414
+     ],
+     [
+      127.1891,
+      38.3443
+     ],
+     [
+      127.1932,
+      38.3465
+     ],
+     [
+      127.1965,
+      38.3465
+     ],
+     [
+      127.1978,
+      38.3469
+     ],
+     [
+      127.1992,
+      38.3465
+     ],
+     [
+      127.464,
+      38.347
+     ],
+     [
+      127.4664,
+      38.3462
+     ],
+     [
+      127.4688,
+      38.3467
+     ],
+     [
+      128.0234,
+      38.2839
+     ],
+     [
+      128.348,
+      38.6038
+     ],
+     [
+      128.3712,
+      38.6138
+     ],
+     [
+      128.3965,
+      38.6081
+     ],
+     [
+      128.4093,
+      38.59
+     ],
+     [
+      128.402,
+      38.5702
+     ],
+     [
+      128.0649,
+      38.2382
+     ],
+     [
+      128.0609,
+      38.2364
+     ],
+     [
+      128.0585,
+      38.2333
+     ],
+     [
+      128.0498,
+      38.2316
+     ],
+     [
+      128.042,
+      38.2282
+     ],
+     [
+      128.0376,
+      38.2292
+     ],
+     [
+      128.033,
+      38.2283
+     ],
+     [
+      127.4592,
+      38.2933
+     ],
+     [
+      127.4588,
+      38.2935
+     ],
+     [
+      127.2116,
+      38.293
+     ],
+     [
+      127.1718,
+      38.2692
+     ],
+     [
+      127.1718,
+      38.2691
+     ],
+     [
+      127.1716,
+      38.269
+     ],
+     [
+      127.1709,
+      38.2686
+     ],
+     [
+      127.1699,
+      38.2683
+     ],
+     [
+      127.026,
+      38.208
+     ],
+     [
+      126.6985,
+      37.9501
+     ],
+     [
+      126.7111,
+      37.7745
+     ],
+     [
+      126.7064,
+      37.7593
+     ],
+     [
+      126.6855,
+      37.7469
+     ],
+     [
+      126.6596,
+      37.7498
+     ],
+     [
+      126.6439,
+      37.7663
+     ],
+     [
+      126.6298,
+      37.9595
+     ],
+     [
+      126.6301,
+      37.9603
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "invasion",
+   "title": "The invasion and the fall of Seoul",
+   "time": "25-28 June 1950",
+   "narrative": "Before dawn on 25 June 1950 the North Korean army crossed the 38th parallel on a broad front behind artillery, with tanks the South could not stop. The Republic of Korea had no tanks, no anti-tank weapons and no heavy guns, and its units were committed piecemeal. President Rhee left Seoul on 27 June; the next day the Han River bridge was blown while thousands of refugees were crossing it, trapping troops on the north bank, and the capital fell the same day. In five days the southern army fell from about 95,000 men to under 22,000.",
+   "positions": {
+    "kpa": {
+     "at": [
+      126.99,
+      37.56
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kpa",
+     "type": "advance",
+     "path": [
+      [
+       126.553,
+       37.972
+      ],
+      [
+       127.05,
+       37.74
+      ],
+      [
+       126.99,
+       37.56
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      126.957,
+      37.515
+     ],
+     "text": "Han bridge blown, 28 June",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 6,
+    "day": 25,
+    "end": {
+     "year": 1950,
+     "month": 6,
+     "day": 28
+    }
+   },
+   "camera": {
+    "center": [
+     127.4,
+     37.4
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "North Korea",
+     "wikidata": "Q423",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "South Korea",
+     "wikidata": "Q884",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Kim Il-sung",
+     "wikidata": "Q41117",
+     "role": "North Korean leader"
+    },
+    {
+     "name": "Syngman Rhee",
+     "wikidata": "Q171684",
+     "role": "South Korean president"
+    }
+   ],
+   "features": {
+    "route-kpa": {
+     "active": true,
+     "line": [
+      [
+       126.553,
+       37.972
+      ],
+      [
+       126.8019,
+       37.8563
+      ],
+      [
+       127.05,
+       37.74
+      ],
+      [
+       126.99,
+       37.56
+      ]
+     ]
+    },
+    "kaesong": {
+     "active": true
+    },
+    "seoul": {
+     "active": true,
+     "state": "captured",
+     "by": "n"
+    }
+   }
+  },
+  {
+   "id": "osan-taejon",
+   "title": "Task Force Smith and the retreat to Taejon",
+   "time": "July 1950",
+   "narrative": "The first American ground troops came from Japan. Task Force Smith, about 540 men of the 24th Division, met the North Korean tanks at Osan on 5 July with no weapons able to stop them and suffered 180 casualties. The 24th Division fell back through Pyongtaek, Chonan and Chochiwon to Taejon, which the northerners took; the division lost 3,602 dead or wounded and 2,962 captured, its commander Major General Dean among them. By early July the shattered southern army had been placed under US operational command.",
+   "positions": {
+    "kpa": {
+     "at": [
+      127.385,
+      36.35
+     ]
+    },
+    "un": {
+     "at": [
+      127.385,
+      36.35
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kpa",
+     "type": "advance",
+     "path": [
+      [
+       126.99,
+       37.56
+      ],
+      [
+       127.0,
+       37.0
+      ],
+      [
+       127.15,
+       36.8
+      ],
+      [
+       127.385,
+       36.35
+      ]
+     ]
+    },
+    {
+     "unit": "un",
+     "type": "retreat",
+     "path": [
+      [
+       127.077,
+       37.15
+      ],
+      [
+       127.1,
+       36.99
+      ],
+      [
+       127.15,
+       36.8
+      ],
+      [
+       127.385,
+       36.35
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 7,
+    "end": {
+     "year": 1950,
+     "month": 7,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     127.4,
+     36.9
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "intervening power",
+     "show": true
+    },
+    {
+     "name": "United Nations",
+     "wikidata": "Q1065",
+     "role": "command authority"
+    }
+   ],
+   "features": {
+    "route-kpa": {
+     "line": [
+      [
+       126.553,
+       37.972
+      ],
+      [
+       126.8019,
+       37.8563
+      ],
+      [
+       127.05,
+       37.74
+      ],
+      [
+       126.99,
+       37.56
+      ],
+      [
+       126.995,
+       37.28
+      ],
+      [
+       127.0,
+       37.0
+      ],
+      [
+       127.15,
+       36.8
+      ],
+      [
+       127.2678,
+       36.5751
+      ],
+      [
+       127.385,
+       36.35
+      ]
+     ]
+    },
+    "route-un": {
+     "active": true,
+     "line": [
+      [
+       127.077,
+       37.15
+      ],
+      [
+       127.1,
+       36.99
+      ],
+      [
+       127.15,
+       36.8
+      ],
+      [
+       127.2678,
+       36.5751
+      ],
+      [
+       127.385,
+       36.35
+      ]
+     ]
+    },
+    "osan": {
+     "active": true
+    },
+    "daejeon": {
+     "active": true,
+     "state": "captured",
+     "by": "n"
+    }
+   }
+  },
+  {
+   "id": "perimeter",
+   "title": "Cornered at the Pusan Perimeter",
+   "time": "August - mid-September 1950",
+   "narrative": "Through August the northern army pushed the southern troops and the US Eighth Army down the peninsula, and by September the UN forces were hemmed into the south-east corner around Pusan. The Americans, short of anti-tank weapons, artillery and armour after extensive defence cuts, fought costly rearguard actions. The perimeter around Taegu and Pusan held, and behind it new troops and supplies began to arrive, while the northern army, stretched and short of supplies, had no air or naval support.",
+   "positions": {
+    "kpa": {
+     "at": [
+      128.35,
+      36.0
+     ]
+    },
+    "un": {
+     "at": [
+      128.6,
+      35.75
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kpa",
+     "type": "advance",
+     "path": [
+      [
+       127.385,
+       36.35
+      ],
+      [
+       127.78,
+       36.17
+      ],
+      [
+       128.15,
+       36.14
+      ],
+      [
+       128.35,
+       36.0
+      ]
+     ]
+    },
+    {
+     "unit": "un",
+     "type": "retreat",
+     "path": [
+      [
+       127.385,
+       36.35
+      ],
+      [
+       127.78,
+       36.17
+      ],
+      [
+       128.2,
+       35.85
+      ],
+      [
+       128.6,
+       35.75
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 8,
+    "day": 4,
+    "end": {
+     "year": 1950,
+     "month": 9,
+     "day": 18
+    }
+   },
+   "camera": {
+    "center": [
+     128.3,
+     36.0
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Battle of the Pusan Perimeter",
+     "wikidata": "Q482979",
+     "role": "defensive battle"
+    }
+   ],
+   "features": {
+    "route-kpa": {
+     "line": [
+      [
+       126.553,
+       37.972
+      ],
+      [
+       126.8019,
+       37.8563
+      ],
+      [
+       127.05,
+       37.74
+      ],
+      [
+       126.99,
+       37.56
+      ],
+      [
+       126.995,
+       37.28
+      ],
+      [
+       127.0,
+       37.0
+      ],
+      [
+       127.15,
+       36.8
+      ],
+      [
+       127.2678,
+       36.5751
+      ],
+      [
+       127.385,
+       36.35
+      ],
+      [
+       127.5827,
+       36.2602
+      ],
+      [
+       127.78,
+       36.17
+      ],
+      [
+       128.15,
+       36.14
+      ],
+      [
+       128.35,
+       36.0
+      ]
+     ]
+    },
+    "route-un": {
+     "line": [
+      [
+       127.077,
+       37.15
+      ],
+      [
+       127.1,
+       36.99
+      ],
+      [
+       127.15,
+       36.8
+      ],
+      [
+       127.2678,
+       36.5751
+      ],
+      [
+       127.385,
+       36.35
+      ],
+      [
+       127.5827,
+       36.2602
+      ],
+      [
+       127.78,
+       36.17
+      ],
+      [
+       128.1156,
+       36.0355
+      ],
+      [
+       128.45,
+       35.9
+      ]
+     ]
+    },
+    "kpa-south": {
+     "active": true
+    },
+    "perimeter-front": {
+     "active": true
+    },
+    "busan": {
+     "active": true
+    },
+    "daegu": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "incheon",
+   "title": "The Incheon landing",
+   "time": "15 September 1950",
+   "narrative": "MacArthur's answer was an amphibious landing at Incheon, well over 160 kilometres behind the northern lines and close to Seoul. X Corps, about 40,000 men of the 1st Marine Division, the 7th Infantry Division and some 8,600 South Korean soldiers, gathered with its ships at Pusan and in Japanese ports. On 15 September it faced few defenders: intelligence work, psychological warfare, guerrilla reconnaissance and a long bombardment made it a light battle, although the bombardment destroyed most of Incheon.",
+   "positions": {
+    "fleet": {
+     "at": [
+      126.4,
+      37.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       139.75,
+       35.3
+      ],
+      [
+       139.4,
+       34.4
+      ],
+      [
+       136.0,
+       33.4
+      ],
+      [
+       132.0,
+       32.9
+      ],
+      [
+       128.8,
+       33.6
+      ],
+      [
+       126.4,
+       33.5
+      ],
+      [
+       125.6,
+       35.6
+      ],
+      [
+       125.9,
+       37.0
+      ],
+      [
+       126.4,
+       37.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 9,
+    "day": 15
+   },
+   "camera": {
+    "center": [
+     131.0,
+     35.6
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Douglas MacArthur",
+     "wikidata": "Q127417",
+     "role": "UN commander"
+    },
+    {
+     "name": "1st Marine Division",
+     "wikidata": "Q163669",
+     "role": "landing force"
+    }
+   ],
+   "features": {
+    "route-sail": {
+     "active": true,
+     "line": [
+      [
+       139.75,
+       35.3
+      ],
+      [
+       139.574,
+       34.8501
+      ],
+      [
+       139.4,
+       34.4
+      ],
+      [
+       138.5425,
+       34.1588
+      ],
+      [
+       137.69,
+       33.9117
+      ],
+      [
+       136.8425,
+       33.6587
+      ],
+      [
+       136.0,
+       33.4
+      ],
+      [
+       134.9958,
+       33.287
+      ],
+      [
+       133.9943,
+       33.166
+      ],
+      [
+       132.9956,
+       33.037
+      ],
+      [
+       132.0,
+       32.9
+      ],
+      [
+       131.2048,
+       33.0827
+      ],
+      [
+       130.4064,
+       33.2602
+      ],
+      [
+       129.6048,
+       33.4327
+      ],
+      [
+       128.8,
+       33.6
+      ],
+      [
+       127.9994,
+       33.5718
+      ],
+      [
+       127.1994,
+       33.5385
+      ],
+      [
+       126.4,
+       33.5
+      ],
+      [
+       126.1378,
+       34.2006
+      ],
+      [
+       125.8712,
+       34.9006
+      ],
+      [
+       125.6,
+       35.6
+      ],
+      [
+       125.7487,
+       36.3001
+      ],
+      [
+       125.9,
+       37.0
+      ],
+      [
+       126.4,
+       37.4
+      ]
+     ]
+    },
+    "incheon": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "breakout",
+   "title": "Breakout and the recapture of Seoul",
+   "time": "16-27 September 1950",
+   "narrative": "On 16 September the Eighth Army began its breakout from the perimeter. Task Force Lynch drove 171 kilometres through enemy territory to join the 7th Infantry Division at Osan on 27 September, while X Corps beat the defenders around Seoul and threatened to trap the main northern force. The UN recaptured Seoul on 25 September. American air raids destroyed most northern tanks and guns, and the army in the south disintegrated: only 25,000 to 30,000 soldiers are said to have reached their own lines.",
+   "positions": {
+    "fleet": {
+     "state": "hidden"
+    },
+    "xcorps": {
+     "at": [
+      126.99,
+      37.56
+     ]
+    },
+    "un": {
+     "at": [
+      127.077,
+      37.15
+     ]
+    },
+    "kpa": {
+     "at": [
+      127.05,
+      37.74
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "xcorps",
+     "type": "advance",
+     "path": [
+      [
+       126.705,
+       37.456
+      ],
+      [
+       126.99,
+       37.56
+      ]
+     ]
+    },
+    {
+     "unit": "un",
+     "type": "advance",
+     "path": [
+      [
+       128.6,
+       35.75
+      ],
+      [
+       127.385,
+       36.35
+      ],
+      [
+       127.15,
+       36.8
+      ],
+      [
+       127.077,
+       37.15
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "kpa",
+     "type": "retreat",
+     "path": [
+      [
+       128.35,
+       36.0
+      ],
+      [
+       127.385,
+       36.35
+      ],
+      [
+       127.077,
+       37.15
+      ],
+      [
+       127.05,
+       37.74
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 9,
+    "day": 16,
+    "end": {
+     "year": 1950,
+     "month": 9,
+     "day": 27
+    }
+   },
+   "camera": {
+    "center": [
+     127.6,
+     36.6
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "South Korea",
+     "wikidata": "Q884",
+     "role": "liberated",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-un": {
+     "line": [
+      [
+       127.077,
+       37.15
+      ],
+      [
+       127.1,
+       36.99
+      ],
+      [
+       127.15,
+       36.8
+      ],
+      [
+       127.2678,
+       36.5751
+      ],
+      [
+       127.385,
+       36.35
+      ],
+      [
+       127.5827,
+       36.2602
+      ],
+      [
+       127.78,
+       36.17
+      ],
+      [
+       128.1156,
+       36.0355
+      ],
+      [
+       128.45,
+       35.9
+      ],
+      [
+       128.0964,
+       36.051
+      ],
+      [
+       127.7414,
+       36.201
+      ],
+      [
+       127.385,
+       36.35
+      ],
+      [
+       127.2678,
+       36.5751
+      ],
+      [
+       127.15,
+       36.8
+      ],
+      [
+       127.077,
+       37.15
+      ]
+     ]
+    },
+    "kpa-south": {
+     "active": false
+    },
+    "perimeter-front": {
+     "active": false
+    },
+    "seoul": {
+     "state": "captured",
+     "by": "u"
+    }
+   }
+  },
+  {
+   "id": "north",
+   "title": "Into North Korea",
+   "time": "October 1950",
+   "narrative": "ROK troops pursued the beaten army north, and on 7 October, with UN authorization, UN Command forces followed. The Eighth Army drove up the west and took Pyongyang on 19 October; next day the 187th Airborne Regiment jumped at Sunchon and Sukchon to cut the road to China and trap fleeing leaders. By the end of the month the UN held 135,000 prisoners and the northern army had lost some 313 tanks. Truman had warned MacArthur to halt if China or the USSR entered, and told him to be cautious on the Chinese border.",
+   "positions": {
+    "xcorps": {
+     "state": "hidden"
+    },
+    "un": {
+     "at": [
+      125.7475,
+      39.0167
+     ]
+    },
+    "kpa": {
+     "at": [
+      125.2,
+      39.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "un",
+     "type": "advance",
+     "path": [
+      [
+       127.077,
+       37.15
+      ],
+      [
+       126.553,
+       37.972
+      ],
+      [
+       125.75,
+       38.51
+      ],
+      [
+       125.7475,
+       39.0167
+      ]
+     ]
+    },
+    {
+     "unit": "kpa",
+     "type": "retreat",
+     "path": [
+      [
+       127.05,
+       37.74
+      ],
+      [
+       126.553,
+       37.972
+      ],
+      [
+       125.75,
+       38.51
+      ],
+      [
+       125.2,
+       39.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 10,
+    "end": {
+     "year": 1950,
+     "month": 10,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     126.8,
+     38.8
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Harry S. Truman",
+     "wikidata": "Q11613",
+     "role": "US president"
+    },
+    {
+     "name": "North Korea",
+     "wikidata": "Q423",
+     "role": "invaded",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-un": {
+     "line": [
+      [
+       127.077,
+       37.15
+      ],
+      [
+       127.1,
+       36.99
+      ],
+      [
+       127.15,
+       36.8
+      ],
+      [
+       127.2678,
+       36.5751
+      ],
+      [
+       127.385,
+       36.35
+      ],
+      [
+       127.5827,
+       36.2602
+      ],
+      [
+       127.78,
+       36.17
+      ],
+      [
+       128.1156,
+       36.0355
+      ],
+      [
+       128.45,
+       35.9
+      ],
+      [
+       128.0964,
+       36.051
+      ],
+      [
+       127.7414,
+       36.201
+      ],
+      [
+       127.385,
+       36.35
+      ],
+      [
+       127.2678,
+       36.5751
+      ],
+      [
+       127.15,
+       36.8
+      ],
+      [
+       127.077,
+       37.15
+      ],
+      [
+       126.9036,
+       37.4243
+      ],
+      [
+       126.729,
+       37.6983
+      ],
+      [
+       126.553,
+       37.972
+      ],
+      [
+       126.2867,
+       38.1519
+      ],
+      [
+       126.019,
+       38.3313
+      ],
+      [
+       125.75,
+       38.51
+      ],
+      [
+       125.7488,
+       38.7634
+      ],
+      [
+       125.7475,
+       39.0167
+      ]
+     ]
+    },
+    "un-north": {
+     "active": true
+    },
+    "daejeon": {
+     "state": "captured",
+     "by": "u"
+    },
+    "pyongyang": {
+     "active": true,
+     "state": "captured",
+     "by": "u"
+    }
+   }
+  },
+  {
+   "id": "yalu",
+   "title": "China crosses the Yalu",
+   "time": "19 October - 1 November 1950",
+   "narrative": "Beijing's leaders decided on 13 October to intervene even without Soviet air cover. About 200,000 Chinese People's Volunteers crossed the Yalu and marched dark-to-dark, hiding from aircraft; three divisions covered 460 kilometres from Antung in 19 days. After secretly crossing on 19 October the 13th Army Group opened its First Phase Offensive on 25 October, and on 1 November the PVA 39th Army encircled the US 8th Cavalry Regiment at Unsan, the first clash between Chinese and American troops.",
+   "positions": {
+    "kpa": {
+     "state": "hidden"
+    },
+    "pva": {
+     "at": [
+      125.803,
+      39.9722
+     ]
+    },
+    "un": {
+     "at": [
+      125.661,
+      39.617
+     ]
+    },
+    "xcorps": {
+     "at": [
+      127.636,
+      39.843
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pva",
+     "type": "advance",
+     "path": [
+      [
+       124.382,
+       40.124
+      ],
+      [
+       124.9,
+       40.15
+      ],
+      [
+       125.803,
+       39.9722
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "un",
+     "type": "advance",
+     "path": [
+      [
+       125.7475,
+       39.0167
+      ],
+      [
+       125.661,
+       39.617
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 10,
+    "day": 19,
+    "end": {
+     "year": 1950,
+     "month": 11,
+     "day": 1
+    }
+   },
+   "camera": {
+    "center": [
+     126.2,
+     39.8
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "People's Republic of China",
+     "wikidata": "Q148",
+     "role": "intervened",
+     "show": true
+    },
+    {
+     "name": "Peng Dehuai",
+     "wikidata": "Q381823",
+     "role": "field commander"
+    },
+    {
+     "name": "Mao Zedong",
+     "wikidata": "Q5816",
+     "role": "decided to intervene"
+    }
+   ],
+   "features": {
+    "route-pva": {
+     "active": true,
+     "line": [
+      [
+       124.382,
+       40.124
+      ],
+      [
+       124.641,
+       40.1373
+      ],
+      [
+       124.9,
+       40.15
+      ],
+      [
+       125.3521,
+       40.062
+      ],
+      [
+       125.803,
+       39.9722
+      ]
+     ]
+    },
+    "dandong": {
+     "active": true
+    },
+    "unsan": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "chongchon",
+   "title": "Ch'ongch'on River and Chosin Reservoir",
+   "time": "25 November - 11 December 1950",
+   "narrative": "On 25 November the Chinese 13th Army Group overran the ROK II Corps at the Ch'ongch'on River and mauled the US 2nd Infantry Division, and the Eighth Army began a retreat that crossed the 38th parallel in mid-December; in early December UN forces left Pyongyang along with refugees. In the east the 9th Army Group opened the Chosin Reservoir battle on 27 November. There X Corps was nearly encircled but broke out and withdrew in good order to a perimeter at Hungnam. China rejected a UN ceasefire proposal after its victory at the Ch'ongch'on.",
+   "positions": {
+    "pva": {
+     "at": [
+      125.7,
+      39.5
+     ]
+    },
+    "un": {
+     "at": [
+      126.7,
+      38.1
+     ]
+    },
+    "pva9": {
+     "at": [
+      127.26,
+      40.37
+     ]
+    },
+    "xcorps": {
+     "at": [
+      127.26,
+      40.37
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pva",
+     "type": "attack",
+     "path": [
+      [
+       125.803,
+       39.9722
+      ],
+      [
+       125.7,
+       39.5
+      ]
+     ]
+    },
+    {
+     "unit": "un",
+     "type": "retreat",
+     "path": [
+      [
+       125.661,
+       39.617
+      ],
+      [
+       125.7475,
+       39.0167
+      ],
+      [
+       125.75,
+       38.51
+      ],
+      [
+       126.7,
+       38.1
+      ]
+     ]
+    },
+    {
+     "unit": "xcorps",
+     "type": "advance",
+     "path": [
+      [
+       127.636,
+       39.843
+      ],
+      [
+       127.26,
+       40.37
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 11,
+    "day": 25,
+    "end": {
+     "year": 1950,
+     "month": 12,
+     "day": 11
+    }
+   },
+   "camera": {
+    "center": [
+     126.8,
+     39.3
+    ],
+    "zoom": 5.7
+   },
+   "entities": [
+    {
+     "name": "Battle of Chosin Reservoir",
+     "wikidata": "Q277337",
+     "role": "east front"
+    }
+   ],
+   "features": {
+    "chosin": {
+     "active": true
+    },
+    "un-north": {
+     "active": false
+    },
+    "pyongyang": {
+     "state": "captured",
+     "by": "n"
+    }
+   }
+  },
+  {
+   "id": "hungnam",
+   "title": "Evacuation from Hungnam",
+   "time": "11-24 December 1950",
+   "narrative": "X Corps held a perimeter at the port of Hungnam from 11 December and left by 24 December. About 193 shiploads carried roughly 105,000 soldiers, 98,000 civilians, 17,500 vehicles and 350,000 tons of supplies to Pusan; the freighter Meredith Victory alone took 14,000 refugees on a ship built for 12 passengers. Before leaving, the UN troops razed most of Hungnam, the port above all. An estimated 4.5 million North Koreans fled south or abroad.",
+   "positions": {
+    "pva9": {
+     "state": "hidden"
+    },
+    "fleet": {
+     "at": [
+      129.55,
+      35.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       127.636,
+       39.843
+      ],
+      [
+       128.4,
+       39.0
+      ],
+      [
+       129.2,
+       38.0
+      ],
+      [
+       129.8,
+       36.5
+      ],
+      [
+       129.55,
+       35.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 12,
+    "day": 11,
+    "end": {
+     "year": 1950,
+     "month": 12,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     128.6,
+     37.4
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "South Korea",
+     "wikidata": "Q884",
+     "role": "refuge",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-evac": {
+     "active": true,
+     "line": [
+      [
+       127.636,
+       39.843
+      ],
+      [
+       128.0203,
+       39.4221
+      ],
+      [
+       128.4,
+       39.0
+      ],
+      [
+       128.8028,
+       38.5007
+      ],
+      [
+       129.2,
+       38.0
+      ],
+      [
+       129.503,
+       37.2504
+      ],
+      [
+       129.8,
+       36.5
+      ],
+      [
+       129.6739,
+       35.8001
+      ],
+      [
+       129.55,
+       35.1
+      ]
+     ]
+    },
+    "hungnam": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "third-seoul",
+   "title": "Third Battle of Seoul",
+   "time": "31 December 1950 - January 1951",
+   "narrative": "Ridgway took over the Eighth Army on 26 December after General Walker's death. On New Year's Eve the Chinese and North Koreans opened the Third Phase Offensive with night attacks, encircling positions to the sound of trumpets and gongs that the UN troops had never met, and some panicked and abandoned their weapons. Seoul fell for the second time on 4 January 1951. The front steadied at Suwon in the west, Wonju in the centre and north of Samcheok in the east. Chinese supplies came on foot and by bicycle from the Yalu.",
+   "positions": {
+    "pva": {
+     "at": [
+      126.99,
+      37.56
+     ]
+    },
+    "un": {
+     "at": [
+      127.01,
+      37.286
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pva",
+     "type": "advance",
+     "path": [
+      [
+       125.7,
+       39.5
+      ],
+      [
+       125.7475,
+       39.0167
+      ],
+      [
+       125.75,
+       38.51
+      ],
+      [
+       126.553,
+       37.972
+      ],
+      [
+       126.99,
+       37.56
+      ]
+     ]
+    },
+    {
+     "unit": "un",
+     "type": "retreat",
+     "path": [
+      [
+       126.7,
+       38.1
+      ],
+      [
+       126.8,
+       37.7
+      ],
+      [
+       127.01,
+       37.286
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 12,
+    "day": 31,
+    "end": {
+     "year": 1951,
+     "month": 1,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     127.4,
+     37.5
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Third Battle of Seoul",
+     "wikidata": "Q493922",
+     "role": "Chinese and North Korean victory"
+    },
+    {
+     "name": "Matthew Ridgway",
+     "wikidata": "Q494930",
+     "role": "Eighth Army commander"
+    }
+   ],
+   "features": {
+    "route-pva": {
+     "line": [
+      [
+       124.382,
+       40.124
+      ],
+      [
+       124.641,
+       40.1373
+      ],
+      [
+       124.9,
+       40.15
+      ],
+      [
+       125.3521,
+       40.062
+      ],
+      [
+       125.803,
+       39.9722
+      ],
+      [
+       125.7843,
+       39.6537
+      ],
+      [
+       125.7658,
+       39.3352
+      ],
+      [
+       125.7475,
+       39.0167
+      ],
+      [
+       125.7488,
+       38.7634
+      ],
+      [
+       125.75,
+       38.51
+      ],
+      [
+       126.019,
+       38.3313
+      ],
+      [
+       126.2867,
+       38.1519
+      ],
+      [
+       126.553,
+       37.972
+      ],
+      [
+       126.7721,
+       37.7662
+      ],
+      [
+       126.99,
+       37.56
+      ]
+     ]
+    },
+    "seoul": {
+     "state": "captured",
+     "by": "n"
+    },
+    "suwon": {
+     "active": true
+    },
+    "wonju": {
+     "active": true
+    },
+    "pva-jan": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ripper",
+   "title": "Thunderbolt, Chipyong-ni and the return to Seoul",
+   "time": "25 January - 14 March 1951",
+   "narrative": "Finding the Chinese lines abandoned, Ridgway ordered Operation Thunderbolt on 25 January and reached the Han. In mid-February the Fourth Phase Offensive won at Hoengseong but was blunted at Chipyong-ni, where the US 23rd Regiment and a French battalion, some 5,600 men, stood against about 25,000 Chinese. Operation Killer followed, then Operation Ripper on 7 March; on 14 March the Eighth Army retook Seoul, the fourth time the city had changed hands in a year. Once home to 1.5 million people, it held about 200,000.",
+   "positions": {
+    "un": {
+     "at": [
+      126.99,
+      37.56
+     ]
+    },
+    "pva": {
+     "at": [
+      127.1,
+      38.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "un",
+     "type": "advance",
+     "path": [
+      [
+       127.01,
+       37.286
+      ],
+      [
+       127.0,
+       37.4
+      ],
+      [
+       126.99,
+       37.56
+      ]
+     ]
+    },
+    {
+     "unit": "pva",
+     "type": "retreat",
+     "path": [
+      [
+       126.99,
+       37.56
+      ],
+      [
+       127.05,
+       37.75
+      ],
+      [
+       127.1,
+       38.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1951,
+    "month": 1,
+    "day": 25,
+    "end": {
+     "year": 1951,
+     "month": 3,
+     "day": 14
+    }
+   },
+   "camera": {
+    "center": [
+     127.4,
+     37.6
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Matthew Ridgway",
+     "wikidata": "Q494930",
+     "role": "Eighth Army commander"
+    }
+   ],
+   "features": {
+    "chipyong": {
+     "active": true
+    },
+    "seoul": {
+     "state": "captured",
+     "by": "u"
+    },
+    "pva-jan": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "front",
+   "title": "MacArthur dismissed, the front settles",
+   "time": "April - June 1951",
+   "narrative": "On 11 April Truman relieved MacArthur, who had threatened China and held that atomic weapons were his call. Ridgway succeeded him and James Van Fleet took the Eighth Army. In Washington the aim was no longer total victory but a ceasefire and negotiation, and MacArthur himself had predicted a stalemate. The Chinese had outrun their supplies; from 31 January to 21 April they suffered 53,000 casualties. Their spring offensive of April and May was halted north of Seoul and repulsed in the east, and the UN counteroffensive that followed stopped at the Kansas Line, north of the 38th parallel.",
+   "positions": {
+    "un": {
+     "at": [
+      127.2,
+      38.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "un",
+     "type": "advance",
+     "path": [
+      [
+       126.99,
+       37.56
+      ],
+      [
+       127.2,
+       38.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1951,
+    "month": 4,
+    "day": 11,
+    "end": {
+     "year": 1951,
+     "month": 6,
+     "day": 30
+    }
+   },
+   "camera": {
+    "center": [
+     127.6,
+     38.0
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Douglas MacArthur",
+     "wikidata": "Q127417",
+     "role": "dismissed"
+    },
+    {
+     "name": "Harry S. Truman",
+     "wikidata": "Q11613",
+     "role": "dismissed him"
+    }
+   ],
+   "features": {
+    "front": {
+     "active": true
+    },
+    "chuncheon": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "talks",
+   "title": "Talks and the battles for the ridges",
+   "time": "July - November 1951",
+   "narrative": "Armistice talks began on 10 July 1951 at Kaesong, with Li Kenong and Qiao Guanghua leading the Chinese team, yet the fighting went on. From 31 August to 12 November the UN mounted a limited offensive to straighten the line and win better ground, with fierce battles at Bloody Ridge, the Punchbowl and Heartbreak Ridge. It cost about 60,000 casualties, 22,000 of them American; the Chinese and North Koreans lost an estimated 100,000 to 150,000 men without being broken. By November major UN offensives had ended.",
+   "positions": {
+    "pva": {
+     "at": [
+      127.4,
+      38.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pva",
+     "type": "march",
+     "path": [
+      [
+       127.1,
+       38.3
+      ],
+      [
+       127.25,
+       38.35
+      ],
+      [
+       127.4,
+       38.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1951,
+    "month": 7,
+    "day": 10,
+    "end": {
+     "year": 1951,
+     "month": 11,
+     "day": 12
+    }
+   },
+   "camera": {
+    "center": [
+     127.6,
+     38.2
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "People's Republic of China",
+     "wikidata": "Q148",
+     "role": "negotiated and fought",
+     "show": true
+    }
+   ],
+   "features": {
+    "kaesong": {
+     "state": "captured",
+     "by": "n"
+    }
+   }
+  },
+  {
+   "id": "armistice",
+   "title": "Panmunjom and the armistice",
+   "time": "1952 - 27 July 1953",
+   "narrative": "Talks moved to Panmunjom and lasted over two years, the longest armistice negotiation in history. The sticking point was repatriation of prisoners, many of whom refused to go home; in December 1952 the UN General Assembly accepted India's proposal and set up a commission to supervise it. Stalin died on 5 March 1953, and his successors wanted the war ended. The armistice was signed on 27 July 1953 by the Korean People's Army, the Chinese volunteers and the UN Command. Rhee refused to sign. A demilitarized zone followed the line roughly along the 38th parallel.",
+   "date": {
+    "year": 1953,
+    "month": 7,
+    "day": 27
+   },
+   "camera": {
+    "center": [
+     127.6,
+     38.0
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Korean Armistice Agreement",
+     "wikidata": "Q2862267",
+     "role": "ended the fighting"
+    },
+    {
+     "name": "Korean Demilitarized Zone",
+     "wikidata": "Q331990",
+     "role": "new boundary"
+    },
+    {
+     "name": "North Korea",
+     "wikidata": "Q423",
+     "show": true
+    },
+    {
+     "name": "South Korea",
+     "wikidata": "Q884",
+     "show": true
+    },
+    {
+     "name": "United Nations",
+     "wikidata": "Q1065",
+     "show": true
+    }
+   ],
+   "features": {
+    "front": {
+     "active": false
+    },
+    "dmz": {
+     "active": true
+    },
+    "panmunjom": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

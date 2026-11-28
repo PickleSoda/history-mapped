@@ -1,0 +1,13 @@
+---
+wikidata: Q154182
+name: Battle of Berlin
+---
+The Battle of Berlin, which the Soviet Union called the Berlin Strategic Offensive Operation, was one of the last great offensives in Europe in the Second World War. It ran from 16 April to 2 May 1945 and ended with the Red Army in possession of the German capital.
+
+By February the Red Army, after the Vistula-Oder offensive, had reached the Oder and halted on a line about sixty kilometres east of Berlin. Stalin was determined to take the city first, and he did not believe the Western Allies would hand over territory they occupied in the post-war Soviet zone. Eisenhower, for his part, saw no need to pay in lives for a city that would lie in the Soviet sphere. On the German side, Gotthard Heinrici took command of Army Group Vistula on 20 March. He left only a light screen on the river bank, flooded the plain below the Seelow Heights, and fortified the heights with three belts of trenches, ditches and guns.
+
+On 16 April two Soviet fronts attacked: Zhukov's 1st Belorussian Front at the Seelow Heights and Konev's 1st Ukrainian Front across the Neisse to the south. On 20 April Rokossovsky's 2nd Belorussian Front joined in on the lower Oder to the north. The heights broke on 19 April at a heavy price in lives. Artillery began shelling Berlin on 20 April, and on 24 April the encirclement was complete. The German 9th Army was trapped in a pocket at Halbe, and Wenck's 12th Army, ordered by Hitler to relieve the city, was stopped southwest of Potsdam. The Soviet and American armies met on the Elbe near Torgau on 25 April.
+
+Inside Berlin the defenders were depleted Army and Waffen-SS units with Volkssturm and Hitler Youth. They fought through the streets while Soviet troops closed on the centre. The Reichstag, a ruin since the fire of 1933 but a symbol for the attackers, was entered on the evening of 30 April and held entirely by 2 May. Hitler killed himself on 30 April. In a last breakout on the night of 1/2 May only those who went west through the Tiergarten into Spandau got through the Soviet lines, and most of them were then killed or captured west of the city. General Weidling surrendered the city on 2 May.
+
+Declassified Soviet archival data cited by Grigoriy Krivosheev give 81,116 Soviet dead and 280,251 wounded or sick, while John Erickson counts 304,877 Soviet killed, wounded and missing between 16 April and 8 May. German research puts German dead at 92,000-100,000, the Soviets claimed nearly 480,000 prisoners, and some 125,000 civilians are estimated to have died. Figures for the strengths and the losses vary between sources. Berlin passed into the Soviet occupation zone, and the war in Europe ended within days.

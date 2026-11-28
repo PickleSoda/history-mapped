@@ -1,0 +1,6551 @@
+{
+ "schema": 3,
+ "slug": "russo-japanese-war",
+ "kind": "war",
+ "entity": {
+  "name": "Russo-Japanese War",
+  "wikidata": "Q159950"
+ },
+ "title": "Russo-Japanese War, 1904-1905",
+ "date_label": "1904-1905",
+ "year": 1904,
+ "period": {
+  "start": {
+   "year": 1904,
+   "month": 2
+  },
+  "end": {
+   "year": 1905,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   124.0,
+   38.5
+  ],
+  "zoom": 4.6
+ },
+ "intro": "Japan and Russia fought for Manchuria and Korea, where their ambitions collided after Russia leased Port Arthur in 1898\n            and built the Trans-Siberian and Chinese Eastern railways. Japan, allied with Britain since 1902, broke off talks and\n            struck first at Port Arthur in February 1904. The story follows the war in its main theatres: the naval blockade and the\n            siege of Port Arthur, the Japanese armies' advance from Korea through the Yalu, Liaoyang and Mukden, and the Russian\n            Baltic Fleet's seven-month voyage to its destruction at Tsushima. Peace came through American mediation at Portsmouth.",
+ "outcome": "Japan won: it took Port Arthur, southern Sakhalin and the South Manchuria Railway, and Korea fell into its sphere.",
+ "uncertainty": "Every army march and fleet track here is reconstructed from the named places and the narrative, not traced\n            by the sources: the advance from Seoul to the Yalu, the Liaodong landing and the Nanshan position, the Liaoyang and Mukden\n            movements, the retreat paths, and the Baltic Fleet legs (the Suez detachment is not drawn). The front, the Korea,\n            Sakhalin and Kwantung areas are hulls around named places, not surveyed lines. The Liaoyang point is the city's;\n            Wikidata gives Sandepu Mukden's own point, so it is placed 58 km south-west of Mukden, as its article says. The war\n            article dates Makarov's death 13 April and the Petropavlovsk sinking 12 April. Dates differ between articles: the siege\n            of Port Arthur begins in April, on 1 August or on 19 August; Sandepu runs 25-29 or 26-27 January; Mukden opens on 19, 20\n            or 21 February. Casualty figures vary widely: for Tsushima the war article gives eight battleships, over 5,000 men and\n            116 Japanese dead, the battle article six battleships sunk and two captured, 5,045 Russian and 117 Japanese dead.",
+ "legend": [
+  {
+   "swatch": "#dc2626",
+   "label": "Japanese forces and gains",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Russian forces",
+   "style": "fill"
+  },
+  {
+   "swatch": "#0f766e",
+   "label": "Routes (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Russo-Japanese War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Russo-Japanese_War",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Tsushima - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tsushima",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Yalu River (1904) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Yalu_River_(1904)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Nanshan - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Nanshan",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Liaoyang - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Liaoyang",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Sandepu - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Sandepu",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Mukden - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Mukden",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "japan",
+   "name": "Japan",
+   "color": "#dc2626",
+   "polity": {
+    "name": "Empire of Japan",
+    "wikidata": "Q188712"
+   }
+  },
+  {
+   "id": "russia",
+   "name": "Russia",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Russian Empire",
+    "wikidata": "Q34266"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "j-fleet",
+   "side": "japan",
+   "kind": "fleet",
+   "label": "Combined Fleet (Togo)"
+  },
+  {
+   "id": "r-pac",
+   "side": "russia",
+   "kind": "fleet",
+   "label": "Pacific Squadron, Port Arthur"
+  },
+  {
+   "id": "r-baltic",
+   "side": "russia",
+   "kind": "fleet",
+   "label": "Baltic Fleet (Rozhestvensky)"
+  },
+  {
+   "id": "j-army1",
+   "side": "japan",
+   "kind": "army",
+   "label": "First Army (Kuroki)"
+  },
+  {
+   "id": "j-army2",
+   "side": "japan",
+   "kind": "army",
+   "label": "Second Army (Oku)"
+  },
+  {
+   "id": "j-army3",
+   "side": "japan",
+   "kind": "army",
+   "label": "Third Army (Nogi)"
+  },
+  {
+   "id": "r-army",
+   "side": "russia",
+   "kind": "army",
+   "label": "Manchurian Army (Kuropatkin)"
+  }
+ ],
+ "features": [
+  {
+   "id": "port-arthur",
+   "kind": "port",
+   "label": "Port Arthur",
+   "at": [
+    121.25,
+    38.79
+   ],
+   "active": false,
+   "entity": {
+    "name": "Port Arthur",
+    "wikidata": "Q623329"
+   }
+  },
+  {
+   "id": "chemulpo",
+   "kind": "site",
+   "label": "Chemulpo Bay, 9 Feb 1904",
+   "at": [
+    126.523,
+    37.347
+   ],
+   "entity": {
+    "name": "Battle of Chemulpo Bay",
+    "wikidata": "Q1192118"
+   },
+   "active": false
+  },
+  {
+   "id": "yalu",
+   "kind": "site",
+   "label": "Yalu River, 1 May 1904",
+   "at": [
+    124.526,
+    40.19
+   ],
+   "entity": {
+    "name": "Battle of the Yalu River",
+    "wikidata": "Q2273445"
+   },
+   "active": false
+  },
+  {
+   "id": "nanshan",
+   "kind": "site",
+   "label": "Nanshan, 25 May 1904",
+   "at": [
+    121.75,
+    39.1
+   ],
+   "entity": {
+    "name": "Battle of Nanshan",
+    "wikidata": "Q2409298"
+   },
+   "active": false
+  },
+  {
+   "id": "yellow-sea",
+   "kind": "site",
+   "label": "Yellow Sea, 10 Aug 1904",
+   "at": [
+    121.7,
+    38.4
+   ],
+   "entity": {
+    "name": "Battle of the Yellow Sea",
+    "wikidata": "Q702377"
+   },
+   "active": false
+  },
+  {
+   "id": "liaoyang",
+   "kind": "site",
+   "label": "Liaoyang, Aug-Sep 1904",
+   "at": [
+    123.17,
+    41.27
+   ],
+   "entity": {
+    "name": "Battle of Liaoyang",
+    "wikidata": "Q2440191"
+   },
+   "active": false
+  },
+  {
+   "id": "sandepu",
+   "kind": "site",
+   "label": "Sandepu, Jan 1905",
+   "at": [
+    122.941,
+    41.413
+   ],
+   "entity": {
+    "name": "Battle of Sandepu",
+    "wikidata": "Q1358032"
+   },
+   "active": false
+  },
+  {
+   "id": "mukden",
+   "kind": "site",
+   "label": "Mukden, Feb-Mar 1905",
+   "at": [
+    123.433,
+    41.783
+   ],
+   "entity": {
+    "name": "Battle of Mukden",
+    "wikidata": "Q384091"
+   },
+   "active": false
+  },
+  {
+   "id": "tsushima",
+   "kind": "site",
+   "label": "Tsushima, 27-28 May 1905",
+   "at": [
+    130.15,
+    34.45
+   ],
+   "entity": {
+    "name": "Battle of Tsushima",
+    "wikidata": "Q208127"
+   },
+   "active": false
+  },
+  {
+   "id": "libau",
+   "kind": "port",
+   "label": "Libau",
+   "at": [
+    21.007,
+    56.505
+   ],
+   "active": false,
+   "entity": {
+    "name": "Liepaja"
+   }
+  },
+  {
+   "id": "nosybe",
+   "kind": "port",
+   "label": "Nosy Be",
+   "at": [
+    48.253,
+    -13.312
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nosy Be"
+   }
+  },
+  {
+   "id": "camranh",
+   "kind": "port",
+   "label": "Cam Ranh Bay",
+   "at": [
+    109.181,
+    11.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cam Ranh Bay"
+   }
+  },
+  {
+   "id": "route-land",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance from Korea, 1904-05",
+   "line": [
+    [
+     126.705,
+     37.456
+    ],
+    [
+     126.98,
+     37.57
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-baltic",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Baltic Fleet voyage, 1904-05",
+   "line": [
+    [
+     21.007,
+     56.505
+    ],
+    [
+     19.5905,
+     56.1521
+    ],
+    [
+     18.2003,
+     55.7833
+    ],
+    [
+     16.8368,
+     55.3991
+    ],
+    [
+     15.5,
+     55.0
+    ],
+    [
+     14.448,
+     54.9295
+    ],
+    [
+     13.4,
+     54.85
+    ],
+    [
+     12.4,
+     54.52
+    ],
+    [
+     11.2,
+     54.58
+    ],
+    [
+     10.88,
+     54.74
+    ],
+    [
+     10.98,
+     55.2
+    ],
+    [
+     10.9,
+     55.6
+    ],
+    [
+     10.85,
+     56.0
+    ],
+    [
+     11.2,
+     56.6
+    ],
+    [
+     11.6,
+     57.1
+    ],
+    [
+     11.2788,
+     57.5254
+    ],
+    [
+     10.95,
+     57.95
+    ],
+    [
+     9.4658,
+     57.7336
+    ],
+    [
+     8.0,
+     57.5
+    ],
+    [
+     6.8218,
+     57.023
+    ],
+    [
+     5.6739,
+     56.5353
+    ],
+    [
+     4.5554,
+     56.0372
+    ],
+    [
+     3.4657,
+     55.5293
+    ],
+    [
+     2.404,
+     55.012
+    ],
+    [
+     2.3233,
+     54.1591
+    ],
+    [
+     2.2459,
+     53.3061
+    ],
+    [
+     2.1715,
+     52.4531
+    ],
+    [
+     2.1,
+     51.6
+    ],
+    [
+     1.5,
+     51.05
+    ],
+    [
+     0.5,
+     50.6
+    ],
+    [
+     -0.5091,
+     50.3919
+    ],
+    [
+     -1.5091,
+     50.1752
+    ],
+    [
+     -2.5,
+     49.95
+    ],
+    [
+     -3.4485,
+     49.5576
+    ],
+    [
+     -4.3818,
+     49.1575
+    ],
+    [
+     -5.3,
+     48.75
+    ],
+    [
+     -5.9966,
+     48.0256
+    ],
+    [
+     -6.6739,
+     47.297
+    ],
+    [
+     -7.3327,
+     46.5646
+    ],
+    [
+     -7.9739,
+     45.8285
+    ],
+    [
+     -8.5984,
+     45.0889
+    ],
+    [
+     -9.2068,
+     44.346
+    ],
+    [
+     -9.8,
+     43.6
+    ],
+    [
+     -9.8177,
+     42.8333
+    ],
+    [
+     -9.8349,
+     42.0667
+    ],
+    [
+     -9.8518,
+     41.3
+    ],
+    [
+     -9.8682,
+     40.5333
+    ],
+    [
+     -9.8843,
+     39.7667
+    ],
+    [
+     -9.9,
+     39.0
+    ],
+    [
+     -9.73,
+     38.2669
+    ],
+    [
+     -9.5634,
+     37.5336
+    ],
+    [
+     -9.4,
+     36.8
+    ],
+    [
+     -8.5431,
+     36.5966
+    ],
+    [
+     -7.6907,
+     36.387
+    ],
+    [
+     -6.843,
+     36.1715
+    ],
+    [
+     -6.0,
+     35.95
+    ],
+    [
+     -5.804,
+     35.769
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "korea-hold",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Korea under Japanese troops",
+   "area": [
+    [
+     126.4192,
+     37.7355
+    ],
+    [
+     126.9402,
+     37.9283
+    ],
+    [
+     127.1992,
+     37.8852
+    ],
+    [
+     127.3834,
+     37.7355
+    ],
+    [
+     127.4309,
+     37.53
+    ],
+    [
+     127.2631,
+     37.2891
+    ],
+    [
+     126.8326,
+     37.1109
+    ],
+    [
+     126.6573,
+     37.0983
+    ],
+    [
+     126.3535,
+     37.2295
+    ],
+    [
+     126.2542,
+     37.4932
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Japanese-held ground in Manchuria",
+   "area": [
+    [
+     121.9121,
+     38.8615
+    ],
+    [
+     121.6481,
+     38.8421
+    ],
+    [
+     121.481,
+     38.9294
+    ],
+    [
+     121.404,
+     39.127
+    ],
+    [
+     121.5299,
+     39.309
+    ],
+    [
+     124.3699,
+     40.4321
+    ],
+    [
+     124.573,
+     40.4574
+    ],
+    [
+     124.8073,
+     40.3534
+    ],
+    [
+     124.8759,
+     40.1537
+    ],
+    [
+     124.7397,
+     39.9754
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "karafuto",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Southern Sakhalin ceded to Japan",
+   "area": [
+    [
+     143.4111,
+     46.7203
+    ],
+    [
+     143.5236,
+     46.7339
+    ],
+    [
+     143.6547,
+     46.6831
+    ],
+    [
+     143.6949,
+     46.5836
+    ],
+    [
+     143.6209,
+     46.4938
+    ],
+    [
+     142.1907,
+     45.9807
+    ],
+    [
+     142.0428,
+     45.9711
+    ],
+    [
+     141.9493,
+     46.0148
+    ],
+    [
+     141.9064,
+     46.1137
+    ],
+    [
+     141.977,
+     46.2046
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "kwantung",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Liaodong lease passing to Japan",
+   "area": [
+    [
+     121.5251,
+     39.0841
+    ],
+    [
+     121.7024,
+     39.0881
+    ],
+    [
+     121.8087,
+     39.0241
+    ],
+    [
+     121.8511,
+     38.925
+    ],
+    [
+     121.8156,
+     38.8243
+    ],
+    [
+     121.7144,
+     38.7559
+    ],
+    [
+     121.3451,
+     38.6262
+    ],
+    [
+     121.2576,
+     38.6102
+    ],
+    [
+     121.1285,
+     38.6372
+    ],
+    [
+     121.0254,
+     38.7489
+    ],
+    [
+     121.0537,
+     38.8847
+    ],
+    [
+     121.1545,
+     38.9538
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  }
+ ],
+ "steps": [
+  {
+   "id": "opening",
+   "title": "The night attack on Port Arthur",
+   "time": "8-9 February 1904",
+   "narrative": "Japan opened the war before its declaration reached St Petersburg. On the night of 8 February Admiral Togo's destroyers slipped into the roads of Port Arthur and torpedoed the battleships Tsesarevich and Retvizan and the cruiser Pallada. Fighting went on the next morning, indecisively, because the Russians stayed under their shore batteries. Japan declared war on the 8th and the tsar eight days after the blow. The same days covered a Japanese landing near Incheon, from which the army entered Seoul and then the rest of Korea. The attack had a devastating psychological effect on a Russia that had been confident about the prospect of war.",
+   "positions": {
+    "j-fleet": {
+     "at": [
+      121.4,
+      38.5
+     ]
+    },
+    "r-pac": {
+     "at": [
+      121.25,
+      38.79
+     ]
+    },
+    "j-army1": {
+     "at": [
+      126.705,
+      37.456
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-fleet",
+     "type": "attack",
+     "path": [
+      [
+       125.5,
+       33.6
+      ],
+      [
+       124.6,
+       35.4
+      ],
+      [
+       123.0,
+       37.3
+      ],
+      [
+       121.4,
+       38.5
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "j-army1",
+     "type": "landing",
+     "path": [
+      [
+       126.0,
+       36.9
+      ],
+      [
+       126.705,
+       37.456
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      121.19231,
+      38.664095
+     ],
+     "text": "Torpedo attack, night of 8 February",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1904,
+    "month": 2,
+    "end": {
+     "year": 1904,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     124.0,
+     37.6
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "struck first",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "leased Port Arthur",
+     "show": true
+    },
+    {
+     "name": "Korean Empire",
+     "wikidata": "Q28233",
+     "role": "occupied by Japanese troops",
+     "show": true
+    },
+    {
+     "name": "Battle of Port Arthur",
+     "wikidata": "Q1363925",
+     "role": "surprise attack, 8-9 February"
+    },
+    {
+     "name": "Battle of Chemulpo Bay",
+     "wikidata": "Q1192118",
+     "role": "naval action off Incheon, 9 February"
+    },
+    {
+     "name": "Togo Heihachiro",
+     "wikidata": "Q296785",
+     "role": "Japanese admiral"
+    }
+   ],
+   "features": {
+    "port-arthur": {
+     "active": true,
+     "state": "contested"
+    },
+    "chemulpo": {
+     "active": true
+    },
+    "korea-hold": {
+     "active": true,
+     "area": [
+      [
+       126.4192,
+       37.7355
+      ],
+      [
+       126.9402,
+       37.9283
+      ],
+      [
+       127.1992,
+       37.8852
+      ],
+      [
+       127.3834,
+       37.7355
+      ],
+      [
+       127.4309,
+       37.53
+      ],
+      [
+       127.2631,
+       37.2891
+      ],
+      [
+       126.8326,
+       37.1109
+      ],
+      [
+       126.6573,
+       37.0983
+      ],
+      [
+       126.3535,
+       37.2295
+      ],
+      [
+       126.2542,
+       37.4932
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "blockade",
+   "title": "Blockade and mines",
+   "time": "February-June 1904",
+   "narrative": "Tokyo tried to cork Port Arthur by sinking steamers in the channel, on the night of 13-14 February and again on 3-4 May, but the ships settled too deep to block it. Vice Admiral Makarov took command in March and wanted to break out. In April the flagship Petropavlovsk struck Japanese mines and went down, and Makarov was lost. A Russian minefield took the battleships Yashima and Hatsuse on 15 May. A sortie under Vitgeft failed on 23 June. The Russians had quickly taken up the Japanese tactic of laying mines offensively, and by the end of June Japanese artillery was firing into the harbour.",
+   "positions": {
+    "j-fleet": {
+     "at": [
+      121.9,
+      38.35
+     ]
+    },
+    "j-army1": {
+     "at": [
+      126.98,
+      37.57
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-fleet",
+     "type": "blockade",
+     "path": [
+      [
+       121.4,
+       38.5
+      ],
+      [
+       121.9,
+       38.35
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "j-army1",
+     "type": "march",
+     "path": [
+      [
+       126.705,
+       37.456
+      ],
+      [
+       126.98,
+       37.57
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      121.203848,
+      38.709061
+     ],
+     "text": "Mines sink the Petropavlovsk, April",
+     "kind": "event"
+    },
+    {
+     "at": [
+      121.388455,
+      38.53819
+     ],
+     "text": "Hatsuse lost to mines, 15 May",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1904,
+    "month": 2,
+    "end": {
+     "year": 1904,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     121.5,
+     38.6
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Stepan Makarov",
+     "wikidata": "Q315847",
+     "role": "Russian admiral, killed in April"
+    },
+    {
+     "name": "Wilgelm Vitgeft",
+     "wikidata": "Q1387366",
+     "role": "succeeded Makarov"
+    }
+   ]
+  },
+  {
+   "id": "yalu",
+   "title": "Crossing the Yalu",
+   "time": "30 April-1 May 1904",
+   "narrative": "The Japanese First Army under Kuroki advanced north through Korea by way of Pyongyang and Anju, crossed the Yalu and stormed the Russian position held by Zasulich's Eastern Detachment. It was the first major land battle of the war. Russian strategy was to fight delaying actions while the Trans-Siberian Railway, still unfinished near Irkutsk, brought men. The defeat ended the belief that Japan would be an easy enemy and the war short. The Japanese then landed at several points on the Manchurian coast and pushed the Russians back toward Port Arthur.",
+   "positions": {
+    "j-army1": {
+     "at": [
+      124.526,
+      40.19
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-army1",
+     "type": "advance",
+     "path": [
+      [
+       126.98,
+       37.57
+      ],
+      [
+       126.55,
+       37.97
+      ],
+      [
+       125.753,
+       39.02
+      ],
+      [
+       125.661,
+       39.617
+      ],
+      [
+       124.95,
+       39.82
+      ],
+      [
+       124.526,
+       40.19
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1904,
+    "month": 4,
+    "end": {
+     "year": 1904,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     124.5,
+     39.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Battle of the Yalu River",
+     "wikidata": "Q2273445",
+     "role": "first major land battle",
+     "show": false
+    },
+    {
+     "name": "Kuroki Tamemoto",
+     "wikidata": "Q1319672",
+     "role": "commanded the First Army"
+    },
+    {
+     "name": "Mikhail Zasulich",
+     "wikidata": "Q887944",
+     "role": "commanded the Eastern Detachment"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-land": {
+     "active": true,
+     "line": [
+      [
+       126.705,
+       37.456
+      ],
+      [
+       126.98,
+       37.57
+      ],
+      [
+       126.7656,
+       37.7702
+      ],
+      [
+       126.55,
+       37.97
+      ],
+      [
+       126.3529,
+       38.233
+      ],
+      [
+       126.1544,
+       38.4957
+      ],
+      [
+       125.9544,
+       38.758
+      ],
+      [
+       125.753,
+       39.02
+      ],
+      [
+       125.7072,
+       39.3185
+      ],
+      [
+       125.661,
+       39.617
+      ],
+      [
+       125.306,
+       39.719
+      ],
+      [
+       124.95,
+       39.82
+      ],
+      [
+       124.7386,
+       40.0052
+      ],
+      [
+       124.526,
+       40.19
+      ]
+     ]
+    },
+    "yalu": {
+     "active": true,
+     "state": "contested"
+    },
+    "front": {
+     "active": true,
+     "area": [
+      [
+       123.9131,
+       40.2495
+      ],
+      [
+       123.8066,
+       40.3835
+      ],
+      [
+       123.8155,
+       40.54
+      ],
+      [
+       123.9376,
+       40.6662
+      ],
+      [
+       124.2016,
+       40.7169
+      ],
+      [
+       124.3883,
+       40.65
+      ],
+      [
+       124.7645,
+       40.3892
+      ],
+      [
+       124.8462,
+       40.3043
+      ],
+      [
+       124.875,
+       40.1492
+      ],
+      [
+       124.735,
+       39.9727
+      ],
+      [
+       124.4735,
+       39.9232
+      ],
+      [
+       124.2889,
+       39.9903
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "nanshan",
+   "title": "Landings and Nanshan",
+   "time": "May 1904",
+   "narrative": "Oku's Second Army landed at Pitzewo on the Liaodong coast and turned south toward Port Arthur. On 25 May it attacked the entrenched Russian line at Nanshan, across the narrow neck of the peninsula. The position was taken, but at heavy cost, and the battles that followed were also marked by heavy Japanese losses, largely from attacking entrenched Russian positions. The aim was to break through, take the port of Dalny and lay siege to Port Arthur from the land.",
+   "positions": {
+    "j-army2": {
+     "at": [
+      121.75,
+      39.1
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-army2",
+     "type": "landing",
+     "path": [
+      [
+       122.42,
+       39.3
+      ],
+      [
+       122.336,
+       39.401
+      ],
+      [
+       121.75,
+       39.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1904,
+    "month": 5,
+    "end": {
+     "year": 1904,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     122.4,
+     39.4
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Oku Yasukata",
+     "wikidata": "Q968012",
+     "role": "commanded the Second Army"
+    }
+   ],
+   "features": {
+    "nanshan": {
+     "active": true,
+     "state": "contested"
+    },
+    "front": {
+     "area": [
+      [
+       121.9121,
+       38.8615
+      ],
+      [
+       121.7172,
+       38.8314
+      ],
+      [
+       121.533,
+       38.8894
+      ],
+      [
+       121.4196,
+       39.0165
+      ],
+      [
+       121.4384,
+       39.22
+      ],
+      [
+       123.3212,
+       41.0688
+      ],
+      [
+       123.5473,
+       41.1668
+      ],
+      [
+       123.8017,
+       41.1228
+      ],
+      [
+       124.8208,
+       40.339
+      ],
+      [
+       124.8791,
+       40.1947
+      ],
+      [
+       124.8269,
+       40.0491
+      ],
+      [
+       124.681,
+       39.9477
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "yellow-sea",
+   "title": "Battle of the Yellow Sea",
+   "time": "10 August 1904",
+   "narrative": "Ordered to run for Vladivostok, Vitgeft led six battleships, four cruisers and fourteen destroyers out of Port Arthur at dawn. Togo's fleet met them at midday and, crossing the Russian T, opened fire at about eight miles, the longest gun duel up to that time. A shell struck the flagship Tsesarevich's bridge in the evening and killed Vitgeft. The Russian line broke in confusion, and Retvizan's charge drew Togo's fire away. Togo, wary of the coming Baltic reinforcements, let the Russians limp back into Port Arthur.",
+   "positions": {
+    "j-fleet": {
+     "at": [
+      121.95,
+      38.28
+     ],
+     "state": "engaged"
+    },
+    "r-pac": {
+     "at": [
+      121.7,
+      38.4
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-fleet",
+     "type": "attack",
+     "path": [
+      [
+       121.9,
+       38.35
+      ],
+      [
+       121.95,
+       38.28
+      ]
+     ]
+    },
+    {
+     "unit": "r-pac",
+     "type": "attack",
+     "path": [
+      [
+       121.25,
+       38.79
+      ],
+      [
+       121.7,
+       38.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1904,
+    "month": 8,
+    "end": {
+     "year": 1904,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     122.2,
+     38.5
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Battle of the Yellow Sea",
+     "wikidata": "Q702377",
+     "role": "sortie from Port Arthur"
+    },
+    {
+     "name": "Togo Heihachiro",
+     "wikidata": "Q296785",
+     "role": "Japanese admiral"
+    },
+    {
+     "name": "Wilgelm Vitgeft",
+     "wikidata": "Q1387366",
+     "role": "killed in the battle"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "yellow-sea": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "liaoyang",
+   "title": "Liaoyang",
+   "time": "25 August-3 September 1904",
+   "narrative": "Kuropatkin's main force held Liaoyang, the main Russian military centre in southern Manchuria on the railway between Port Arthur and Mukden, fortified with three lines of defences. Japanese armies converged on it from the south and east. After more than a week, with the First Army threatening to cut the city off from the north, the Russians fell back 65 kilometres to Mukden, taking away the force that might have relieved Port Arthur. The Japanese won the field but not the encirclement they had planned, and their exhausted troops could not pursue.",
+   "positions": {
+    "j-army2": {
+     "at": [
+      123.05,
+      41.1
+     ]
+    },
+    "j-army1": {
+     "at": [
+      123.5,
+      41.1
+     ]
+    },
+    "r-army": {
+     "at": [
+      123.433,
+      41.783
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-army2",
+     "type": "advance",
+     "path": [
+      [
+       121.75,
+       39.1
+      ],
+      [
+       122.4,
+       40.2
+      ],
+      [
+       122.8,
+       40.7
+      ],
+      [
+       123.05,
+       41.1
+      ]
+     ]
+    },
+    {
+     "unit": "j-army1",
+     "type": "advance",
+     "path": [
+      [
+       124.526,
+       40.19
+      ],
+      [
+       124.1,
+       40.6
+      ],
+      [
+       123.8,
+       40.9
+      ],
+      [
+       123.5,
+       41.1
+      ]
+     ]
+    },
+    {
+     "unit": "r-army",
+     "type": "retreat",
+     "path": [
+      [
+       123.17,
+       41.27
+      ],
+      [
+       123.433,
+       41.783
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1904,
+    "month": 8,
+    "end": {
+     "year": 1904,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     123.3,
+     40.6
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Liaoyang",
+     "wikidata": "Q2440191",
+     "role": "Russian retreat to Mukden"
+    },
+    {
+     "name": "Aleksey Kuropatkin",
+     "wikidata": "Q527156",
+     "role": "Russian commander in Manchuria"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-land": {
+     "line": [
+      [
+       126.705,
+       37.456
+      ],
+      [
+       126.98,
+       37.57
+      ],
+      [
+       126.7656,
+       37.7702
+      ],
+      [
+       126.55,
+       37.97
+      ],
+      [
+       126.3529,
+       38.233
+      ],
+      [
+       126.1544,
+       38.4957
+      ],
+      [
+       125.9544,
+       38.758
+      ],
+      [
+       125.753,
+       39.02
+      ],
+      [
+       125.7072,
+       39.3185
+      ],
+      [
+       125.661,
+       39.617
+      ],
+      [
+       125.306,
+       39.719
+      ],
+      [
+       124.95,
+       39.82
+      ],
+      [
+       124.7386,
+       40.0052
+      ],
+      [
+       124.526,
+       40.19
+      ],
+      [
+       124.3635,
+       40.3951
+      ],
+      [
+       124.2,
+       40.6
+      ],
+      [
+       123.9008,
+       40.7754
+      ],
+      [
+       123.6,
+       40.95
+      ],
+      [
+       123.3855,
+       41.1102
+      ],
+      [
+       123.17,
+       41.27
+      ]
+     ]
+    },
+    "liaoyang": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "front": {
+     "area": [
+      [
+       121.7923,
+       38.716
+      ],
+      [
+       121.5964,
+       38.6808
+      ],
+      [
+       121.4085,
+       38.7364
+      ],
+      [
+       121.2914,
+       38.8639
+      ],
+      [
+       121.3092,
+       39.0703
+      ],
+      [
+       122.8512,
+       41.3944
+      ],
+      [
+       123.0523,
+       41.5249
+      ],
+      [
+       123.3183,
+       41.5158
+      ],
+      [
+       124.7844,
+       40.3742
+      ],
+      [
+       124.8758,
+       40.2275
+      ],
+      [
+       124.8403,
+       40.0674
+      ],
+      [
+       124.6914,
+       39.9518
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "baltic-sails",
+   "title": "The Baltic Fleet sails",
+   "time": "October-November 1904",
+   "narrative": "Rozhestvensky's squadron left the Baltic on 15 October, bound for the Pacific by way of the Cape. Six days out, on the Dogger Bank, the Russians fired on British fishing boats they took for Japanese torpedo boats, almost bringing Britain into the war. London pressed France and Portugal to keep the fleet out of their colonial ports, forcing it to coal at sea. After leaving Tangier on 3 November the fleet divided: the newest battleships went round the Cape of Good Hope, older ships and light cruisers through Suez.",
+   "positions": {
+    "r-baltic": {
+     "at": [
+      -5.804,
+      35.769
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-baltic",
+     "type": "sail",
+     "path": [
+      [
+       21.007,
+       56.505
+      ],
+      [
+       15.5,
+       55.0
+      ],
+      [
+       13.4,
+       54.85
+      ],
+      [
+       12.4,
+       54.52
+      ],
+      [
+       11.2,
+       54.58
+      ],
+      [
+       10.88,
+       54.74
+      ],
+      [
+       10.98,
+       55.2
+      ],
+      [
+       10.9,
+       55.6
+      ],
+      [
+       10.85,
+       56.0
+      ],
+      [
+       11.2,
+       56.6
+      ],
+      [
+       11.6,
+       57.1
+      ],
+      [
+       10.95,
+       57.95
+      ],
+      [
+       8.0,
+       57.5
+      ],
+      [
+       2.404,
+       55.012
+      ],
+      [
+       2.1,
+       51.6
+      ],
+      [
+       1.5,
+       51.05
+      ],
+      [
+       0.5,
+       50.6
+      ],
+      [
+       -2.5,
+       49.95
+      ],
+      [
+       -5.3,
+       48.75
+      ],
+      [
+       -9.8,
+       43.6
+      ],
+      [
+       -9.9,
+       39.0
+      ],
+      [
+       -9.4,
+       36.8
+      ],
+      [
+       -6.0,
+       35.95
+      ],
+      [
+       -5.804,
+       35.769
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      2.404,
+      55.012
+     ],
+     "text": "Dogger Bank incident, 21 October",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1904,
+    "month": 10,
+    "end": {
+     "year": 1904,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     6.0,
+     47.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Zinovy Rozhestvensky",
+     "wikidata": "Q453702",
+     "role": "admiral of the Baltic Fleet"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-baltic": {
+     "active": true,
+     "line": [
+      [
+       21.007,
+       56.505
+      ],
+      [
+       19.5905,
+       56.1521
+      ],
+      [
+       18.2003,
+       55.7833
+      ],
+      [
+       16.8368,
+       55.3991
+      ],
+      [
+       15.5,
+       55.0
+      ],
+      [
+       14.448,
+       54.9295
+      ],
+      [
+       13.4,
+       54.85
+      ],
+      [
+       12.4,
+       54.52
+      ],
+      [
+       11.2,
+       54.58
+      ],
+      [
+       10.88,
+       54.74
+      ],
+      [
+       10.98,
+       55.2
+      ],
+      [
+       10.9,
+       55.6
+      ],
+      [
+       10.85,
+       56.0
+      ],
+      [
+       11.2,
+       56.6
+      ],
+      [
+       11.6,
+       57.1
+      ],
+      [
+       11.2788,
+       57.5254
+      ],
+      [
+       10.95,
+       57.95
+      ],
+      [
+       9.4658,
+       57.7336
+      ],
+      [
+       8.0,
+       57.5
+      ],
+      [
+       6.8218,
+       57.023
+      ],
+      [
+       5.6739,
+       56.5353
+      ],
+      [
+       4.5554,
+       56.0372
+      ],
+      [
+       3.4657,
+       55.5293
+      ],
+      [
+       2.404,
+       55.012
+      ],
+      [
+       2.3233,
+       54.1591
+      ],
+      [
+       2.2459,
+       53.3061
+      ],
+      [
+       2.1715,
+       52.4531
+      ],
+      [
+       2.1,
+       51.6
+      ],
+      [
+       1.5,
+       51.05
+      ],
+      [
+       0.5,
+       50.6
+      ],
+      [
+       -0.5091,
+       50.3919
+      ],
+      [
+       -1.5091,
+       50.1752
+      ],
+      [
+       -2.5,
+       49.95
+      ],
+      [
+       -3.4485,
+       49.5576
+      ],
+      [
+       -4.3818,
+       49.1575
+      ],
+      [
+       -5.3,
+       48.75
+      ],
+      [
+       -5.9966,
+       48.0256
+      ],
+      [
+       -6.6739,
+       47.297
+      ],
+      [
+       -7.3327,
+       46.5646
+      ],
+      [
+       -7.9739,
+       45.8285
+      ],
+      [
+       -8.5984,
+       45.0889
+      ],
+      [
+       -9.2068,
+       44.346
+      ],
+      [
+       -9.8,
+       43.6
+      ],
+      [
+       -9.8177,
+       42.8333
+      ],
+      [
+       -9.8349,
+       42.0667
+      ],
+      [
+       -9.8518,
+       41.3
+      ],
+      [
+       -9.8682,
+       40.5333
+      ],
+      [
+       -9.8843,
+       39.7667
+      ],
+      [
+       -9.9,
+       39.0
+      ],
+      [
+       -9.73,
+       38.2669
+      ],
+      [
+       -9.5634,
+       37.5336
+      ],
+      [
+       -9.4,
+       36.8
+      ],
+      [
+       -8.5431,
+       36.5966
+      ],
+      [
+       -7.6907,
+       36.387
+      ],
+      [
+       -6.843,
+       36.1715
+      ],
+      [
+       -6.0,
+       35.95
+      ],
+      [
+       -5.804,
+       35.769
+      ]
+     ]
+    },
+    "libau": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "port-arthur-falls",
+   "title": "The fall of Port Arthur",
+   "time": "December 1904-January 1905",
+   "narrative": "Nogi's Third Army had made frontal assaults on the hills above the harbour for months at a cost of thousands. In December it took the key hilltop, and with a telephone spotter there its heavy howitzers shelled the Russian ships, which could not answer. Four battleships and two cruisers were sunk in succession and the last battleship was scuttled weeks later. On 2 January 1905 General Stessel surrendered without consulting his staff or the tsar. He was court-martialled in 1908, sentenced to death and pardoned. The Baltic Fleet, meanwhile, was at Madagascar.",
+   "positions": {
+    "j-army3": {
+     "at": [
+      121.4,
+      38.88
+     ],
+     "state": "engaged"
+    },
+    "r-pac": {
+     "at": [
+      121.25,
+      38.79
+     ],
+     "state": "destroyed"
+    },
+    "r-baltic": {
+     "at": [
+      48.27,
+      -13.43
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-baltic",
+     "type": "sail",
+     "path": [
+      [
+       -5.804,
+       35.769
+      ],
+      [
+       -6.0,
+       35.95
+      ],
+      [
+       -10.5,
+       31.5
+      ],
+      [
+       -15.0,
+       27.0
+      ],
+      [
+       -17.5,
+       22.5
+      ],
+      [
+       -19.0,
+       12.0
+      ],
+      [
+       -10.0,
+       0.0
+      ],
+      [
+       3.0,
+       -25.0
+      ],
+      [
+       18.5,
+       -34.6
+      ],
+      [
+       20.0,
+       -35.3
+      ],
+      [
+       26.0,
+       -34.6
+      ],
+      [
+       31.5,
+       -31.0
+      ],
+      [
+       35.0,
+       -27.0
+      ],
+      [
+       41.0,
+       -20.0
+      ],
+      [
+       44.0,
+       -15.0
+      ],
+      [
+       47.5,
+       -13.0
+      ],
+      [
+       47.9,
+       -13.45
+      ],
+      [
+       48.27,
+       -13.43
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1904,
+    "month": 12,
+    "end": {
+     "year": 1905,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     121.6,
+     38.9
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Siege of Port Arthur",
+     "wikidata": "Q210800",
+     "role": "siege, August 1904-January 1905"
+    },
+    {
+     "name": "Nogi Maresuke",
+     "wikidata": "Q468122",
+     "role": "commanded the Third Army"
+    },
+    {
+     "name": "Anatoly Stessel",
+     "wikidata": "Q2524487",
+     "role": "surrendered the garrison"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "port-arthur": {
+     "state": "captured",
+     "by": "japan"
+    },
+    "route-baltic": {
+     "line": [
+      [
+       21.007,
+       56.505
+      ],
+      [
+       19.5905,
+       56.1521
+      ],
+      [
+       18.2003,
+       55.7833
+      ],
+      [
+       16.8368,
+       55.3991
+      ],
+      [
+       15.5,
+       55.0
+      ],
+      [
+       14.448,
+       54.9295
+      ],
+      [
+       13.4,
+       54.85
+      ],
+      [
+       12.4,
+       54.52
+      ],
+      [
+       11.2,
+       54.58
+      ],
+      [
+       10.88,
+       54.74
+      ],
+      [
+       10.98,
+       55.2
+      ],
+      [
+       10.9,
+       55.6
+      ],
+      [
+       10.85,
+       56.0
+      ],
+      [
+       11.2,
+       56.6
+      ],
+      [
+       11.6,
+       57.1
+      ],
+      [
+       11.2788,
+       57.5254
+      ],
+      [
+       10.95,
+       57.95
+      ],
+      [
+       9.4658,
+       57.7336
+      ],
+      [
+       8.0,
+       57.5
+      ],
+      [
+       6.8218,
+       57.023
+      ],
+      [
+       5.6739,
+       56.5353
+      ],
+      [
+       4.5554,
+       56.0372
+      ],
+      [
+       3.4657,
+       55.5293
+      ],
+      [
+       2.404,
+       55.012
+      ],
+      [
+       2.3233,
+       54.1591
+      ],
+      [
+       2.2459,
+       53.3061
+      ],
+      [
+       2.1715,
+       52.4531
+      ],
+      [
+       2.1,
+       51.6
+      ],
+      [
+       1.5,
+       51.05
+      ],
+      [
+       0.5,
+       50.6
+      ],
+      [
+       -0.5091,
+       50.3919
+      ],
+      [
+       -1.5091,
+       50.1752
+      ],
+      [
+       -2.5,
+       49.95
+      ],
+      [
+       -3.4485,
+       49.5576
+      ],
+      [
+       -4.3818,
+       49.1575
+      ],
+      [
+       -5.3,
+       48.75
+      ],
+      [
+       -5.9966,
+       48.0256
+      ],
+      [
+       -6.6739,
+       47.297
+      ],
+      [
+       -7.3327,
+       46.5646
+      ],
+      [
+       -7.9739,
+       45.8285
+      ],
+      [
+       -8.5984,
+       45.0889
+      ],
+      [
+       -9.2068,
+       44.346
+      ],
+      [
+       -9.8,
+       43.6
+      ],
+      [
+       -9.8177,
+       42.8333
+      ],
+      [
+       -9.8349,
+       42.0667
+      ],
+      [
+       -9.8518,
+       41.3
+      ],
+      [
+       -9.8682,
+       40.5333
+      ],
+      [
+       -9.8843,
+       39.7667
+      ],
+      [
+       -9.9,
+       39.0
+      ],
+      [
+       -9.73,
+       38.2669
+      ],
+      [
+       -9.5634,
+       37.5336
+      ],
+      [
+       -9.4,
+       36.8
+      ],
+      [
+       -8.5431,
+       36.5966
+      ],
+      [
+       -7.6907,
+       36.387
+      ],
+      [
+       -6.843,
+       36.1715
+      ],
+      [
+       -6.0,
+       35.95
+      ],
+      [
+       -5.804,
+       35.769
+      ],
+      [
+       -6.0,
+       35.95
+      ],
+      [
+       -6.6723,
+       35.3246
+      ],
+      [
+       -7.3342,
+       34.6955
+      ],
+      [
+       -7.9861,
+       34.063
+      ],
+      [
+       -8.6283,
+       33.427
+      ],
+      [
+       -9.2612,
+       32.7878
+      ],
+      [
+       -9.885,
+       32.1454
+      ],
+      [
+       -10.5,
+       31.5
+      ],
+      [
+       -11.1678,
+       30.8667
+      ],
+      [
+       -11.8268,
+       30.23
+      ],
+      [
+       -12.4774,
+       29.59
+      ],
+      [
+       -13.1197,
+       28.9469
+      ],
+      [
+       -13.754,
+       28.3008
+      ],
+      [
+       -14.3807,
+       27.6518
+      ],
+      [
+       -15.0,
+       27.0
+      ],
+      [
+       -15.4296,
+       26.253
+      ],
+      [
+       -15.8538,
+       25.5047
+      ],
+      [
+       -16.2726,
+       24.7552
+      ],
+      [
+       -16.6865,
+       24.0045
+      ],
+      [
+       -17.0955,
+       23.2528
+      ],
+      [
+       -17.5,
+       22.5
+      ],
+      [
+       -17.6323,
+       21.6255
+      ],
+      [
+       -17.7629,
+       20.7508
+      ],
+      [
+       -17.8921,
+       19.8761
+      ],
+      [
+       -18.0198,
+       19.0013
+      ],
+      [
+       -18.1462,
+       18.1264
+      ],
+      [
+       -18.2714,
+       17.2514
+      ],
+      [
+       -18.3954,
+       16.3763
+      ],
+      [
+       -18.5182,
+       15.5012
+      ],
+      [
+       -18.6401,
+       14.626
+      ],
+      [
+       -18.7609,
+       13.7507
+      ],
+      [
+       -18.8809,
+       12.8754
+      ],
+      [
+       -19.0,
+       12.0
+      ],
+      [
+       -18.4562,
+       11.2995
+      ],
+      [
+       -17.915,
+       10.5979
+      ],
+      [
+       -17.3764,
+       9.8955
+      ],
+      [
+       -16.84,
+       9.1921
+      ],
+      [
+       -16.3057,
+       8.4881
+      ],
+      [
+       -15.7735,
+       7.7832
+      ],
+      [
+       -15.243,
+       7.0777
+      ],
+      [
+       -14.7141,
+       6.3717
+      ],
+      [
+       -14.1866,
+       5.665
+      ],
+      [
+       -13.6605,
+       4.9579
+      ],
+      [
+       -13.1355,
+       4.2504
+      ],
+      [
+       -12.6114,
+       3.5426
+      ],
+      [
+       -12.0882,
+       2.8344
+      ],
+      [
+       -11.5656,
+       2.126
+      ],
+      [
+       -11.0435,
+       1.4174
+      ],
+      [
+       -10.5216,
+       0.7087
+      ],
+      [
+       -10.0,
+       0.0
+      ],
+      [
+       -9.62,
+       -0.7876
+      ],
+      [
+       -9.2399,
+       -1.5752
+      ],
+      [
+       -8.8595,
+       -2.3628
+      ],
+      [
+       -8.4786,
+       -3.1502
+      ],
+      [
+       -8.0972,
+       -3.9375
+      ],
+      [
+       -7.715,
+       -4.7246
+      ],
+      [
+       -7.332,
+       -5.5115
+      ],
+      [
+       -6.948,
+       -6.2981
+      ],
+      [
+       -6.5628,
+       -7.0845
+      ],
+      [
+       -6.1763,
+       -7.8706
+      ],
+      [
+       -5.7883,
+       -8.6563
+      ],
+      [
+       -5.3987,
+       -9.4416
+      ],
+      [
+       -5.0073,
+       -10.2265
+      ],
+      [
+       -4.614,
+       -11.0109
+      ],
+      [
+       -4.2185,
+       -11.7948
+      ],
+      [
+       -3.8208,
+       -12.5781
+      ],
+      [
+       -3.4207,
+       -13.3609
+      ],
+      [
+       -3.018,
+       -14.143
+      ],
+      [
+       -2.6125,
+       -14.9245
+      ],
+      [
+       -2.204,
+       -15.7052
+      ],
+      [
+       -1.7924,
+       -16.4852
+      ],
+      [
+       -1.3775,
+       -17.2643
+      ],
+      [
+       -0.959,
+       -18.0426
+      ],
+      [
+       -0.5368,
+       -18.82
+      ],
+      [
+       -0.1107,
+       -19.5964
+      ],
+      [
+       0.3195,
+       -20.3719
+      ],
+      [
+       0.754,
+       -21.1462
+      ],
+      [
+       1.1932,
+       -21.9194
+      ],
+      [
+       1.6371,
+       -22.6915
+      ],
+      [
+       2.086,
+       -23.4623
+      ],
+      [
+       2.5403,
+       -24.2318
+      ],
+      [
+       3.0,
+       -25.0
+      ],
+      [
+       3.7455,
+       -25.5467
+      ],
+      [
+       4.4977,
+       -26.0897
+      ],
+      [
+       5.257,
+       -26.6287
+      ],
+      [
+       6.0234,
+       -27.1636
+      ],
+      [
+       6.7972,
+       -27.6943
+      ],
+      [
+       7.5785,
+       -28.2207
+      ],
+      [
+       8.3676,
+       -28.7426
+      ],
+      [
+       9.1645,
+       -29.2598
+      ],
+      [
+       9.9694,
+       -29.7723
+      ],
+      [
+       10.7827,
+       -30.2799
+      ],
+      [
+       11.6043,
+       -30.7824
+      ],
+      [
+       12.4345,
+       -31.2796
+      ],
+      [
+       13.2735,
+       -31.7715
+      ],
+      [
+       14.1213,
+       -32.2578
+      ],
+      [
+       14.9783,
+       -32.7384
+      ],
+      [
+       15.8445,
+       -33.2131
+      ],
+      [
+       16.7201,
+       -33.6817
+      ],
+      [
+       17.6052,
+       -34.144
+      ],
+      [
+       18.5,
+       -34.6
+      ],
+      [
+       19.2468,
+       -34.9523
+      ],
+      [
+       20.0,
+       -35.3
+      ],
+      [
+       21.0068,
+       -35.2039
+      ],
+      [
+       22.0112,
+       -35.0995
+      ],
+      [
+       23.0128,
+       -34.9869
+      ],
+      [
+       24.0116,
+       -34.8661
+      ],
+      [
+       25.0074,
+       -34.7371
+      ],
+      [
+       26.0,
+       -34.6
+      ],
+      [
+       26.8135,
+       -34.1008
+      ],
+      [
+       27.6174,
+       -33.5964
+      ],
+      [
+       28.4119,
+       -33.0867
+      ],
+      [
+       29.1973,
+       -32.5721
+      ],
+      [
+       29.9736,
+       -32.0527
+      ],
+      [
+       30.7411,
+       -31.5286
+      ],
+      [
+       31.5,
+       -31.0
+      ],
+      [
+       32.1026,
+       -30.3398
+      ],
+      [
+       32.6972,
+       -29.6769
+      ],
+      [
+       33.2839,
+       -29.0113
+      ],
+      [
+       33.8631,
+       -28.3433
+      ],
+      [
+       34.435,
+       -27.6728
+      ],
+      [
+       35.0,
+       -27.0
+      ],
+      [
+       35.6303,
+       -26.311
+      ],
+      [
+       36.2532,
+       -25.6192
+      ],
+      [
+       36.8689,
+       -24.9248
+      ],
+      [
+       37.4777,
+       -24.228
+      ],
+      [
+       38.0799,
+       -23.5287
+      ],
+      [
+       38.6756,
+       -22.8272
+      ],
+      [
+       39.2653,
+       -22.1234
+      ],
+      [
+       39.8491,
+       -21.4176
+      ],
+      [
+       40.4272,
+       -20.7098
+      ],
+      [
+       41.0,
+       -20.0
+      ],
+      [
+       41.4391,
+       -19.2886
+      ],
+      [
+       41.8744,
+       -18.5761
+      ],
+      [
+       42.3061,
+       -17.8627
+      ],
+      [
+       42.7344,
+       -17.1483
+      ],
+      [
+       43.1593,
+       -16.4331
+      ],
+      [
+       43.5811,
+       -15.7169
+      ],
+      [
+       44.0,
+       -15.0
+      ],
+      [
+       44.7049,
+       -14.6041
+      ],
+      [
+       45.4073,
+       -14.2061
+      ],
+      [
+       46.1073,
+       -13.806
+      ],
+      [
+       46.8048,
+       -13.4039
+      ],
+      [
+       47.5,
+       -13.0
+      ],
+      [
+       47.9,
+       -13.45
+      ],
+      [
+       48.27,
+       -13.43
+      ]
+     ]
+    },
+    "nosybe": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sandepu",
+   "title": "Sandepu",
+   "time": "25-29 January 1905",
+   "narrative": "While the new year opened with Port Arthur's fall, Gripenberg's Russian Second Army struck the Japanese left flank near Sandepu. The surprise almost broke through, but the neighbouring Russian units gave no support, and Kuropatkin ordered the attack halted. The battle was inconclusive. The Japanese knew that they had to destroy the Russian army in Manchuria before more reinforcements arrived by the Trans-Siberian Railway.",
+   "positions": {
+    "r-army": {
+     "at": [
+      122.941,
+      41.475952
+     ],
+     "state": "engaged"
+    },
+    "j-army2": {
+     "at": [
+      123.012949,
+      41.350048
+     ]
+    },
+    "j-army3": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-army",
+     "type": "attack",
+     "path": [
+      [
+       123.433,
+       41.783
+      ],
+      [
+       123.15,
+       41.6
+      ],
+      [
+       122.941,
+       41.475952
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "j-army2",
+     "type": "march",
+     "path": [
+      [
+       123.05,
+       41.1
+      ],
+      [
+       123.012949,
+       41.350048
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1905,
+    "month": 1,
+    "end": {
+     "year": 1905,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     123.15,
+     41.55
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Sandepu",
+     "wikidata": "Q1358032",
+     "role": "Russian attack on the Japanese left"
+    },
+    {
+     "name": "Oskar Gripenberg",
+     "wikidata": "Q2995312",
+     "role": "commanded the Second Army"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "sandepu": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "mukden",
+   "title": "Mukden",
+   "time": "20 February-10 March 1905",
+   "narrative": "The largest modern battle before the First World War, and possibly the largest in history to that date, engaged about half a million men on a front of some eighty kilometres. Both armies were entrenched and backed by hundreds of guns. Japanese pressure on both flanks bent the Russian line backward, and when encirclement threatened Kuropatkin withdrew north of the city on 10 March. The Russians suffered an estimated 90,000 casualties and their formations broke up as fighting units, but the Japanese, heavily hurt themselves, could not finish them. Final victory still depended on the navy.",
+   "positions": {
+    "j-army2": {
+     "at": [
+      123.3,
+      41.62
+     ]
+    },
+    "j-army1": {
+     "at": [
+      123.85,
+      41.8
+     ]
+    },
+    "j-army3": {
+     "at": [
+      123.1,
+      41.98
+     ],
+     "state": "engaged"
+    },
+    "r-army": {
+     "at": [
+      123.55,
+      42.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j-army2",
+     "type": "attack",
+     "path": [
+      [
+       123.012949,
+       41.350048
+      ],
+      [
+       123.3,
+       41.62
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "j-army1",
+     "type": "attack",
+     "path": [
+      [
+       123.5,
+       41.1
+      ],
+      [
+       123.7,
+       41.4
+      ],
+      [
+       123.85,
+       41.8
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "r-army",
+     "type": "retreat",
+     "path": [
+      [
+       122.941,
+       41.475952
+      ],
+      [
+       123.15,
+       41.72
+      ],
+      [
+       123.45,
+       42.0
+      ],
+      [
+       123.55,
+       42.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1905,
+    "month": 2,
+    "end": {
+     "year": 1905,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     123.5,
+     41.8
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Mukden",
+     "wikidata": "Q384091",
+     "role": "decisive land battle"
+    },
+    {
+     "name": "Aleksey Kuropatkin",
+     "wikidata": "Q527156",
+     "role": "ordered the retreat"
+    },
+    {
+     "name": "Oyama Iwao",
+     "wikidata": "Q359819",
+     "role": "Japanese commander in Manchuria"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-land": {
+     "line": [
+      [
+       126.705,
+       37.456
+      ],
+      [
+       126.98,
+       37.57
+      ],
+      [
+       126.7656,
+       37.7702
+      ],
+      [
+       126.55,
+       37.97
+      ],
+      [
+       126.3529,
+       38.233
+      ],
+      [
+       126.1544,
+       38.4957
+      ],
+      [
+       125.9544,
+       38.758
+      ],
+      [
+       125.753,
+       39.02
+      ],
+      [
+       125.7072,
+       39.3185
+      ],
+      [
+       125.661,
+       39.617
+      ],
+      [
+       125.306,
+       39.719
+      ],
+      [
+       124.95,
+       39.82
+      ],
+      [
+       124.7386,
+       40.0052
+      ],
+      [
+       124.526,
+       40.19
+      ],
+      [
+       124.3635,
+       40.3951
+      ],
+      [
+       124.2,
+       40.6
+      ],
+      [
+       123.9008,
+       40.7754
+      ],
+      [
+       123.6,
+       40.95
+      ],
+      [
+       123.3855,
+       41.1102
+      ],
+      [
+       123.17,
+       41.27
+      ],
+      [
+       123.3,
+       41.5
+      ],
+      [
+       123.433,
+       41.783
+      ]
+     ]
+    },
+    "mukden": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "front": {
+     "area": [
+      [
+       121.4645,
+       38.6627
+      ],
+      [
+       121.2614,
+       38.6319
+      ],
+      [
+       121.0721,
+       38.6969
+      ],
+      [
+       120.9638,
+       38.8346
+      ],
+      [
+       120.9758,
+       38.9959
+      ],
+      [
+       122.5628,
+       42.1004
+      ],
+      [
+       122.7452,
+       42.2441
+      ],
+      [
+       123.0112,
+       42.2569
+      ],
+      [
+       123.6082,
+       42.0192
+      ],
+      [
+       123.7538,
+       41.9081
+      ],
+      [
+       124.8412,
+       40.3122
+      ],
+      [
+       124.8609,
+       40.1048
+      ],
+      [
+       124.6823,
+       39.9482
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "to-indochina",
+   "title": "Madagascar to Cam Ranh Bay",
+   "time": "April 1905",
+   "narrative": "The squadron, now the Second Pacific Squadron, had left Nosy Be after a stay of several weeks that neutral France allowed reluctantly. It crossed the Indian Ocean and passed the Singapore Strait between 7 and 10 April before anchoring off French Indochina. The voyage needed about half a million tons of coal, supplied by colliers because neutral ports were closed to it, and the news of Port Arthur's fall had already made its purpose void. Its only hope was to reach Vladivostok.",
+   "positions": {
+    "r-baltic": {
+     "at": [
+      109.181,
+      11.9
+     ]
+    },
+    "j-fleet": {
+     "at": [
+      128.66,
+      35.07
+     ]
+    },
+    "j-army1": {
+     "state": "hidden"
+    },
+    "j-army2": {
+     "state": "hidden"
+    },
+    "j-army3": {
+     "state": "hidden"
+    },
+    "r-army": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-baltic",
+     "type": "sail",
+     "path": [
+      [
+       48.27,
+       -13.43
+      ],
+      [
+       47.95,
+       -13.4
+      ],
+      [
+       48.0,
+       -13.3
+      ],
+      [
+       48.45,
+       -12.6
+      ],
+      [
+       49.2,
+       -11.6
+      ],
+      [
+       75.0,
+       -6.0
+      ],
+      [
+       95.3,
+       6.2
+      ],
+      [
+       97.5,
+       5.7
+      ],
+      [
+       99.6,
+       4.2
+      ],
+      [
+       100.8,
+       3.0
+      ],
+      [
+       102.3,
+       1.9
+      ],
+      [
+       103.5,
+       1.18
+      ],
+      [
+       103.7,
+       1.14
+      ],
+      [
+       103.88,
+       1.175
+      ],
+      [
+       104.45,
+       1.28
+      ],
+      [
+       107.0,
+       6.0
+      ],
+      [
+       109.45,
+       11.35
+      ],
+      [
+       109.181,
+       11.9
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "j-fleet",
+     "type": "sail",
+     "path": [
+      [
+       121.95,
+       38.28
+      ],
+      [
+       124.0,
+       36.5
+      ],
+      [
+       125.2,
+       34.4
+      ],
+      [
+       127.0,
+       33.85
+      ],
+      [
+       127.6,
+       33.85
+      ],
+      [
+       128.5,
+       34.45
+      ],
+      [
+       128.95,
+       34.8
+      ],
+      [
+       128.78,
+       35.03
+      ],
+      [
+       128.66,
+       35.07
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1905,
+    "month": 4,
+    "end": {
+     "year": 1905,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     88.0,
+     4.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Zinovy Rozhestvensky",
+     "wikidata": "Q453702",
+     "role": "admiral of the squadron"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-baltic": {
+     "line": [
+      [
+       21.007,
+       56.505
+      ],
+      [
+       19.5905,
+       56.1521
+      ],
+      [
+       18.2003,
+       55.7833
+      ],
+      [
+       16.8368,
+       55.3991
+      ],
+      [
+       15.5,
+       55.0
+      ],
+      [
+       14.448,
+       54.9295
+      ],
+      [
+       13.4,
+       54.85
+      ],
+      [
+       12.4,
+       54.52
+      ],
+      [
+       11.2,
+       54.58
+      ],
+      [
+       10.88,
+       54.74
+      ],
+      [
+       10.98,
+       55.2
+      ],
+      [
+       10.9,
+       55.6
+      ],
+      [
+       10.85,
+       56.0
+      ],
+      [
+       11.2,
+       56.6
+      ],
+      [
+       11.6,
+       57.1
+      ],
+      [
+       11.2788,
+       57.5254
+      ],
+      [
+       10.95,
+       57.95
+      ],
+      [
+       9.4658,
+       57.7336
+      ],
+      [
+       8.0,
+       57.5
+      ],
+      [
+       6.8218,
+       57.023
+      ],
+      [
+       5.6739,
+       56.5353
+      ],
+      [
+       4.5554,
+       56.0372
+      ],
+      [
+       3.4657,
+       55.5293
+      ],
+      [
+       2.404,
+       55.012
+      ],
+      [
+       2.3233,
+       54.1591
+      ],
+      [
+       2.2459,
+       53.3061
+      ],
+      [
+       2.1715,
+       52.4531
+      ],
+      [
+       2.1,
+       51.6
+      ],
+      [
+       1.5,
+       51.05
+      ],
+      [
+       0.5,
+       50.6
+      ],
+      [
+       -0.5091,
+       50.3919
+      ],
+      [
+       -1.5091,
+       50.1752
+      ],
+      [
+       -2.5,
+       49.95
+      ],
+      [
+       -3.4485,
+       49.5576
+      ],
+      [
+       -4.3818,
+       49.1575
+      ],
+      [
+       -5.3,
+       48.75
+      ],
+      [
+       -5.9966,
+       48.0256
+      ],
+      [
+       -6.6739,
+       47.297
+      ],
+      [
+       -7.3327,
+       46.5646
+      ],
+      [
+       -7.9739,
+       45.8285
+      ],
+      [
+       -8.5984,
+       45.0889
+      ],
+      [
+       -9.2068,
+       44.346
+      ],
+      [
+       -9.8,
+       43.6
+      ],
+      [
+       -9.8177,
+       42.8333
+      ],
+      [
+       -9.8349,
+       42.0667
+      ],
+      [
+       -9.8518,
+       41.3
+      ],
+      [
+       -9.8682,
+       40.5333
+      ],
+      [
+       -9.8843,
+       39.7667
+      ],
+      [
+       -9.9,
+       39.0
+      ],
+      [
+       -9.73,
+       38.2669
+      ],
+      [
+       -9.5634,
+       37.5336
+      ],
+      [
+       -9.4,
+       36.8
+      ],
+      [
+       -8.5431,
+       36.5966
+      ],
+      [
+       -7.6907,
+       36.387
+      ],
+      [
+       -6.843,
+       36.1715
+      ],
+      [
+       -6.0,
+       35.95
+      ],
+      [
+       -5.804,
+       35.769
+      ],
+      [
+       -6.0,
+       35.95
+      ],
+      [
+       -6.6723,
+       35.3246
+      ],
+      [
+       -7.3342,
+       34.6955
+      ],
+      [
+       -7.9861,
+       34.063
+      ],
+      [
+       -8.6283,
+       33.427
+      ],
+      [
+       -9.2612,
+       32.7878
+      ],
+      [
+       -9.885,
+       32.1454
+      ],
+      [
+       -10.5,
+       31.5
+      ],
+      [
+       -11.1678,
+       30.8667
+      ],
+      [
+       -11.8268,
+       30.23
+      ],
+      [
+       -12.4774,
+       29.59
+      ],
+      [
+       -13.1197,
+       28.9469
+      ],
+      [
+       -13.754,
+       28.3008
+      ],
+      [
+       -14.3807,
+       27.6518
+      ],
+      [
+       -15.0,
+       27.0
+      ],
+      [
+       -15.4296,
+       26.253
+      ],
+      [
+       -15.8538,
+       25.5047
+      ],
+      [
+       -16.2726,
+       24.7552
+      ],
+      [
+       -16.6865,
+       24.0045
+      ],
+      [
+       -17.0955,
+       23.2528
+      ],
+      [
+       -17.5,
+       22.5
+      ],
+      [
+       -17.6323,
+       21.6255
+      ],
+      [
+       -17.7629,
+       20.7508
+      ],
+      [
+       -17.8921,
+       19.8761
+      ],
+      [
+       -18.0198,
+       19.0013
+      ],
+      [
+       -18.1462,
+       18.1264
+      ],
+      [
+       -18.2714,
+       17.2514
+      ],
+      [
+       -18.3954,
+       16.3763
+      ],
+      [
+       -18.5182,
+       15.5012
+      ],
+      [
+       -18.6401,
+       14.626
+      ],
+      [
+       -18.7609,
+       13.7507
+      ],
+      [
+       -18.8809,
+       12.8754
+      ],
+      [
+       -19.0,
+       12.0
+      ],
+      [
+       -18.4562,
+       11.2995
+      ],
+      [
+       -17.915,
+       10.5979
+      ],
+      [
+       -17.3764,
+       9.8955
+      ],
+      [
+       -16.84,
+       9.1921
+      ],
+      [
+       -16.3057,
+       8.4881
+      ],
+      [
+       -15.7735,
+       7.7832
+      ],
+      [
+       -15.243,
+       7.0777
+      ],
+      [
+       -14.7141,
+       6.3717
+      ],
+      [
+       -14.1866,
+       5.665
+      ],
+      [
+       -13.6605,
+       4.9579
+      ],
+      [
+       -13.1355,
+       4.2504
+      ],
+      [
+       -12.6114,
+       3.5426
+      ],
+      [
+       -12.0882,
+       2.8344
+      ],
+      [
+       -11.5656,
+       2.126
+      ],
+      [
+       -11.0435,
+       1.4174
+      ],
+      [
+       -10.5216,
+       0.7087
+      ],
+      [
+       -10.0,
+       0.0
+      ],
+      [
+       -9.62,
+       -0.7876
+      ],
+      [
+       -9.2399,
+       -1.5752
+      ],
+      [
+       -8.8595,
+       -2.3628
+      ],
+      [
+       -8.4786,
+       -3.1502
+      ],
+      [
+       -8.0972,
+       -3.9375
+      ],
+      [
+       -7.715,
+       -4.7246
+      ],
+      [
+       -7.332,
+       -5.5115
+      ],
+      [
+       -6.948,
+       -6.2981
+      ],
+      [
+       -6.5628,
+       -7.0845
+      ],
+      [
+       -6.1763,
+       -7.8706
+      ],
+      [
+       -5.7883,
+       -8.6563
+      ],
+      [
+       -5.3987,
+       -9.4416
+      ],
+      [
+       -5.0073,
+       -10.2265
+      ],
+      [
+       -4.614,
+       -11.0109
+      ],
+      [
+       -4.2185,
+       -11.7948
+      ],
+      [
+       -3.8208,
+       -12.5781
+      ],
+      [
+       -3.4207,
+       -13.3609
+      ],
+      [
+       -3.018,
+       -14.143
+      ],
+      [
+       -2.6125,
+       -14.9245
+      ],
+      [
+       -2.204,
+       -15.7052
+      ],
+      [
+       -1.7924,
+       -16.4852
+      ],
+      [
+       -1.3775,
+       -17.2643
+      ],
+      [
+       -0.959,
+       -18.0426
+      ],
+      [
+       -0.5368,
+       -18.82
+      ],
+      [
+       -0.1107,
+       -19.5964
+      ],
+      [
+       0.3195,
+       -20.3719
+      ],
+      [
+       0.754,
+       -21.1462
+      ],
+      [
+       1.1932,
+       -21.9194
+      ],
+      [
+       1.6371,
+       -22.6915
+      ],
+      [
+       2.086,
+       -23.4623
+      ],
+      [
+       2.5403,
+       -24.2318
+      ],
+      [
+       3.0,
+       -25.0
+      ],
+      [
+       3.7455,
+       -25.5467
+      ],
+      [
+       4.4977,
+       -26.0897
+      ],
+      [
+       5.257,
+       -26.6287
+      ],
+      [
+       6.0234,
+       -27.1636
+      ],
+      [
+       6.7972,
+       -27.6943
+      ],
+      [
+       7.5785,
+       -28.2207
+      ],
+      [
+       8.3676,
+       -28.7426
+      ],
+      [
+       9.1645,
+       -29.2598
+      ],
+      [
+       9.9694,
+       -29.7723
+      ],
+      [
+       10.7827,
+       -30.2799
+      ],
+      [
+       11.6043,
+       -30.7824
+      ],
+      [
+       12.4345,
+       -31.2796
+      ],
+      [
+       13.2735,
+       -31.7715
+      ],
+      [
+       14.1213,
+       -32.2578
+      ],
+      [
+       14.9783,
+       -32.7384
+      ],
+      [
+       15.8445,
+       -33.2131
+      ],
+      [
+       16.7201,
+       -33.6817
+      ],
+      [
+       17.6052,
+       -34.144
+      ],
+      [
+       18.5,
+       -34.6
+      ],
+      [
+       19.2468,
+       -34.9523
+      ],
+      [
+       20.0,
+       -35.3
+      ],
+      [
+       21.0068,
+       -35.2039
+      ],
+      [
+       22.0112,
+       -35.0995
+      ],
+      [
+       23.0128,
+       -34.9869
+      ],
+      [
+       24.0116,
+       -34.8661
+      ],
+      [
+       25.0074,
+       -34.7371
+      ],
+      [
+       26.0,
+       -34.6
+      ],
+      [
+       26.8135,
+       -34.1008
+      ],
+      [
+       27.6174,
+       -33.5964
+      ],
+      [
+       28.4119,
+       -33.0867
+      ],
+      [
+       29.1973,
+       -32.5721
+      ],
+      [
+       29.9736,
+       -32.0527
+      ],
+      [
+       30.7411,
+       -31.5286
+      ],
+      [
+       31.5,
+       -31.0
+      ],
+      [
+       32.1026,
+       -30.3398
+      ],
+      [
+       32.6972,
+       -29.6769
+      ],
+      [
+       33.2839,
+       -29.0113
+      ],
+      [
+       33.8631,
+       -28.3433
+      ],
+      [
+       34.435,
+       -27.6728
+      ],
+      [
+       35.0,
+       -27.0
+      ],
+      [
+       35.6303,
+       -26.311
+      ],
+      [
+       36.2532,
+       -25.6192
+      ],
+      [
+       36.8689,
+       -24.9248
+      ],
+      [
+       37.4777,
+       -24.228
+      ],
+      [
+       38.0799,
+       -23.5287
+      ],
+      [
+       38.6756,
+       -22.8272
+      ],
+      [
+       39.2653,
+       -22.1234
+      ],
+      [
+       39.8491,
+       -21.4176
+      ],
+      [
+       40.4272,
+       -20.7098
+      ],
+      [
+       41.0,
+       -20.0
+      ],
+      [
+       41.4391,
+       -19.2886
+      ],
+      [
+       41.8744,
+       -18.5761
+      ],
+      [
+       42.3061,
+       -17.8627
+      ],
+      [
+       42.7344,
+       -17.1483
+      ],
+      [
+       43.1593,
+       -16.4331
+      ],
+      [
+       43.5811,
+       -15.7169
+      ],
+      [
+       44.0,
+       -15.0
+      ],
+      [
+       44.7049,
+       -14.6041
+      ],
+      [
+       45.4073,
+       -14.2061
+      ],
+      [
+       46.1073,
+       -13.806
+      ],
+      [
+       46.8048,
+       -13.4039
+      ],
+      [
+       47.5,
+       -13.0
+      ],
+      [
+       47.9,
+       -13.45
+      ],
+      [
+       48.27,
+       -13.43
+      ],
+      [
+       47.95,
+       -13.4
+      ],
+      [
+       48.0,
+       -13.3
+      ],
+      [
+       48.45,
+       -12.6
+      ],
+      [
+       48.8257,
+       -12.1003
+      ],
+      [
+       49.2,
+       -11.6
+      ],
+      [
+       50.0733,
+       -11.4451
+      ],
+      [
+       50.9457,
+       -11.2877
+      ],
+      [
+       51.8171,
+       -11.1277
+      ],
+      [
+       52.6875,
+       -10.9652
+      ],
+      [
+       53.5569,
+       -10.8003
+      ],
+      [
+       54.4254,
+       -10.6329
+      ],
+      [
+       55.293,
+       -10.4631
+      ],
+      [
+       56.1596,
+       -10.291
+      ],
+      [
+       57.0252,
+       -10.1166
+      ],
+      [
+       57.8899,
+       -9.9399
+      ],
+      [
+       58.7536,
+       -9.761
+      ],
+      [
+       59.6164,
+       -9.5799
+      ],
+      [
+       60.4783,
+       -9.3967
+      ],
+      [
+       61.3393,
+       -9.2115
+      ],
+      [
+       62.1994,
+       -9.0241
+      ],
+      [
+       63.0585,
+       -8.8348
+      ],
+      [
+       63.9168,
+       -8.6435
+      ],
+      [
+       64.7742,
+       -8.4504
+      ],
+      [
+       65.6307,
+       -8.2553
+      ],
+      [
+       66.4864,
+       -8.0584
+      ],
+      [
+       67.3413,
+       -7.8598
+      ],
+      [
+       68.1953,
+       -7.6595
+      ],
+      [
+       69.0486,
+       -7.4574
+      ],
+      [
+       69.901,
+       -7.2537
+      ],
+      [
+       70.7527,
+       -7.0485
+      ],
+      [
+       71.6036,
+       -6.8417
+      ],
+      [
+       72.4537,
+       -6.6334
+      ],
+      [
+       73.3032,
+       -6.4236
+      ],
+      [
+       74.1519,
+       -6.2125
+      ],
+      [
+       75.0,
+       -6.0
+      ],
+      [
+       75.7567,
+       -5.5521
+      ],
+      [
+       76.5122,
+       -5.1033
+      ],
+      [
+       77.2666,
+       -4.6536
+      ],
+      [
+       78.0201,
+       -4.2031
+      ],
+      [
+       78.7727,
+       -3.7519
+      ],
+      [
+       79.5246,
+       -3.3001
+      ],
+      [
+       80.2757,
+       -2.8476
+      ],
+      [
+       81.0263,
+       -2.3947
+      ],
+      [
+       81.7764,
+       -1.9414
+      ],
+      [
+       82.5261,
+       -1.4877
+      ],
+      [
+       83.2754,
+       -1.0338
+      ],
+      [
+       84.0246,
+       -0.5797
+      ],
+      [
+       84.7736,
+       -0.1255
+      ],
+      [
+       85.5226,
+       0.3287
+      ],
+      [
+       86.2717,
+       0.7829
+      ],
+      [
+       87.0209,
+       1.2369
+      ],
+      [
+       87.7704,
+       1.6907
+      ],
+      [
+       88.5202,
+       2.1442
+      ],
+      [
+       89.2705,
+       2.5974
+      ],
+      [
+       90.0213,
+       3.0501
+      ],
+      [
+       90.7728,
+       3.5023
+      ],
+      [
+       91.525,
+       3.9538
+      ],
+      [
+       92.2779,
+       4.4048
+      ],
+      [
+       93.0319,
+       4.8549
+      ],
+      [
+       93.7868,
+       5.3042
+      ],
+      [
+       94.5428,
+       5.7526
+      ],
+      [
+       95.3,
+       6.2
+      ],
+      [
+       96.0338,
+       6.0343
+      ],
+      [
+       96.7671,
+       5.8676
+      ],
+      [
+       97.5,
+       5.7
+      ],
+      [
+       98.2011,
+       5.2007
+      ],
+      [
+       98.901,
+       4.7007
+      ],
+      [
+       99.6,
+       4.2
+      ],
+      [
+       100.2004,
+       3.6002
+      ],
+      [
+       100.8,
+       3.0
+      ],
+      [
+       101.3003,
+       2.6335
+      ],
+      [
+       101.8003,
+       2.2668
+      ],
+      [
+       102.3,
+       1.9
+      ],
+      [
+       102.9001,
+       1.5401
+      ],
+      [
+       103.5,
+       1.18
+      ],
+      [
+       103.7,
+       1.14
+      ],
+      [
+       103.88,
+       1.175
+      ],
+      [
+       104.45,
+       1.28
+      ],
+      [
+       104.8734,
+       2.0671
+      ],
+      [
+       105.2972,
+       2.8541
+      ],
+      [
+       105.7217,
+       3.6409
+      ],
+      [
+       106.1468,
+       4.4275
+      ],
+      [
+       106.5729,
+       5.2139
+      ],
+      [
+       107.0,
+       6.0
+      ],
+      [
+       107.3461,
+       6.7652
+      ],
+      [
+       107.6932,
+       7.5301
+      ],
+      [
+       108.0416,
+       8.2947
+      ],
+      [
+       108.3913,
+       9.0591
+      ],
+      [
+       108.7425,
+       9.8231
+      ],
+      [
+       109.0954,
+       10.5867
+      ],
+      [
+       109.45,
+       11.35
+      ],
+      [
+       109.181,
+       11.9
+      ]
+     ]
+    },
+    "camranh": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "tsushima",
+   "title": "Tsushima",
+   "time": "27-28 May 1905",
+   "narrative": "Of three routes to Vladivostok Rozhestvensky chose the shortest, through the strait between Korea and Japan, steaming at night. The lighted hospital ships were seen by an armed merchant cruiser and wireless carried the warning to Togo, who crossed the Russian T again. In two days the Russian fleet was virtually annihilated: by one count it lost eight battleships and over 5,000 men, against three Japanese torpedo boats and 116 men. Only three Russian vessels reached Vladivostok and six were interned in neutral ports. Russia had lost two of its three fleets.",
+   "positions": {
+    "r-baltic": {
+     "at": [
+      130.15,
+      34.45
+     ],
+     "state": "sunk"
+    },
+    "j-fleet": {
+     "at": [
+      129.95,
+      34.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-baltic",
+     "type": "sail",
+     "path": [
+      [
+       109.181,
+       11.9
+      ],
+      [
+       109.3,
+       11.8
+      ],
+      [
+       115.0,
+       17.0
+      ],
+      [
+       119.8,
+       24.5
+      ],
+      [
+       125.0,
+       30.5
+      ],
+      [
+       130.15,
+       34.45
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "j-fleet",
+     "type": "sail",
+     "path": [
+      [
+       128.66,
+       35.07
+      ],
+      [
+       128.78,
+       35.03
+      ],
+      [
+       128.9,
+       34.85
+      ],
+      [
+       129.55,
+       34.78
+      ],
+      [
+       129.95,
+       34.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1905,
+    "month": 5,
+    "end": {
+     "year": 1905,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     128.0,
+     34.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Tsushima",
+     "wikidata": "Q208127",
+     "role": "destruction of the Baltic Fleet"
+    },
+    {
+     "name": "Togo Heihachiro",
+     "wikidata": "Q296785",
+     "role": "Japanese admiral"
+    },
+    {
+     "name": "Zinovy Rozhestvensky",
+     "wikidata": "Q453702",
+     "role": "Russian admiral"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-baltic": {
+     "line": [
+      [
+       21.007,
+       56.505
+      ],
+      [
+       19.5905,
+       56.1521
+      ],
+      [
+       18.2003,
+       55.7833
+      ],
+      [
+       16.8368,
+       55.3991
+      ],
+      [
+       15.5,
+       55.0
+      ],
+      [
+       14.448,
+       54.9295
+      ],
+      [
+       13.4,
+       54.85
+      ],
+      [
+       12.4,
+       54.52
+      ],
+      [
+       11.2,
+       54.58
+      ],
+      [
+       10.88,
+       54.74
+      ],
+      [
+       10.98,
+       55.2
+      ],
+      [
+       10.9,
+       55.6
+      ],
+      [
+       10.85,
+       56.0
+      ],
+      [
+       11.2,
+       56.6
+      ],
+      [
+       11.6,
+       57.1
+      ],
+      [
+       11.2788,
+       57.5254
+      ],
+      [
+       10.95,
+       57.95
+      ],
+      [
+       9.4658,
+       57.7336
+      ],
+      [
+       8.0,
+       57.5
+      ],
+      [
+       6.8218,
+       57.023
+      ],
+      [
+       5.6739,
+       56.5353
+      ],
+      [
+       4.5554,
+       56.0372
+      ],
+      [
+       3.4657,
+       55.5293
+      ],
+      [
+       2.404,
+       55.012
+      ],
+      [
+       2.3233,
+       54.1591
+      ],
+      [
+       2.2459,
+       53.3061
+      ],
+      [
+       2.1715,
+       52.4531
+      ],
+      [
+       2.1,
+       51.6
+      ],
+      [
+       1.5,
+       51.05
+      ],
+      [
+       0.5,
+       50.6
+      ],
+      [
+       -0.5091,
+       50.3919
+      ],
+      [
+       -1.5091,
+       50.1752
+      ],
+      [
+       -2.5,
+       49.95
+      ],
+      [
+       -3.4485,
+       49.5576
+      ],
+      [
+       -4.3818,
+       49.1575
+      ],
+      [
+       -5.3,
+       48.75
+      ],
+      [
+       -5.9966,
+       48.0256
+      ],
+      [
+       -6.6739,
+       47.297
+      ],
+      [
+       -7.3327,
+       46.5646
+      ],
+      [
+       -7.9739,
+       45.8285
+      ],
+      [
+       -8.5984,
+       45.0889
+      ],
+      [
+       -9.2068,
+       44.346
+      ],
+      [
+       -9.8,
+       43.6
+      ],
+      [
+       -9.8177,
+       42.8333
+      ],
+      [
+       -9.8349,
+       42.0667
+      ],
+      [
+       -9.8518,
+       41.3
+      ],
+      [
+       -9.8682,
+       40.5333
+      ],
+      [
+       -9.8843,
+       39.7667
+      ],
+      [
+       -9.9,
+       39.0
+      ],
+      [
+       -9.73,
+       38.2669
+      ],
+      [
+       -9.5634,
+       37.5336
+      ],
+      [
+       -9.4,
+       36.8
+      ],
+      [
+       -8.5431,
+       36.5966
+      ],
+      [
+       -7.6907,
+       36.387
+      ],
+      [
+       -6.843,
+       36.1715
+      ],
+      [
+       -6.0,
+       35.95
+      ],
+      [
+       -5.804,
+       35.769
+      ],
+      [
+       -6.0,
+       35.95
+      ],
+      [
+       -6.6723,
+       35.3246
+      ],
+      [
+       -7.3342,
+       34.6955
+      ],
+      [
+       -7.9861,
+       34.063
+      ],
+      [
+       -8.6283,
+       33.427
+      ],
+      [
+       -9.2612,
+       32.7878
+      ],
+      [
+       -9.885,
+       32.1454
+      ],
+      [
+       -10.5,
+       31.5
+      ],
+      [
+       -11.1678,
+       30.8667
+      ],
+      [
+       -11.8268,
+       30.23
+      ],
+      [
+       -12.4774,
+       29.59
+      ],
+      [
+       -13.1197,
+       28.9469
+      ],
+      [
+       -13.754,
+       28.3008
+      ],
+      [
+       -14.3807,
+       27.6518
+      ],
+      [
+       -15.0,
+       27.0
+      ],
+      [
+       -15.4296,
+       26.253
+      ],
+      [
+       -15.8538,
+       25.5047
+      ],
+      [
+       -16.2726,
+       24.7552
+      ],
+      [
+       -16.6865,
+       24.0045
+      ],
+      [
+       -17.0955,
+       23.2528
+      ],
+      [
+       -17.5,
+       22.5
+      ],
+      [
+       -17.6323,
+       21.6255
+      ],
+      [
+       -17.7629,
+       20.7508
+      ],
+      [
+       -17.8921,
+       19.8761
+      ],
+      [
+       -18.0198,
+       19.0013
+      ],
+      [
+       -18.1462,
+       18.1264
+      ],
+      [
+       -18.2714,
+       17.2514
+      ],
+      [
+       -18.3954,
+       16.3763
+      ],
+      [
+       -18.5182,
+       15.5012
+      ],
+      [
+       -18.6401,
+       14.626
+      ],
+      [
+       -18.7609,
+       13.7507
+      ],
+      [
+       -18.8809,
+       12.8754
+      ],
+      [
+       -19.0,
+       12.0
+      ],
+      [
+       -18.4562,
+       11.2995
+      ],
+      [
+       -17.915,
+       10.5979
+      ],
+      [
+       -17.3764,
+       9.8955
+      ],
+      [
+       -16.84,
+       9.1921
+      ],
+      [
+       -16.3057,
+       8.4881
+      ],
+      [
+       -15.7735,
+       7.7832
+      ],
+      [
+       -15.243,
+       7.0777
+      ],
+      [
+       -14.7141,
+       6.3717
+      ],
+      [
+       -14.1866,
+       5.665
+      ],
+      [
+       -13.6605,
+       4.9579
+      ],
+      [
+       -13.1355,
+       4.2504
+      ],
+      [
+       -12.6114,
+       3.5426
+      ],
+      [
+       -12.0882,
+       2.8344
+      ],
+      [
+       -11.5656,
+       2.126
+      ],
+      [
+       -11.0435,
+       1.4174
+      ],
+      [
+       -10.5216,
+       0.7087
+      ],
+      [
+       -10.0,
+       0.0
+      ],
+      [
+       -9.62,
+       -0.7876
+      ],
+      [
+       -9.2399,
+       -1.5752
+      ],
+      [
+       -8.8595,
+       -2.3628
+      ],
+      [
+       -8.4786,
+       -3.1502
+      ],
+      [
+       -8.0972,
+       -3.9375
+      ],
+      [
+       -7.715,
+       -4.7246
+      ],
+      [
+       -7.332,
+       -5.5115
+      ],
+      [
+       -6.948,
+       -6.2981
+      ],
+      [
+       -6.5628,
+       -7.0845
+      ],
+      [
+       -6.1763,
+       -7.8706
+      ],
+      [
+       -5.7883,
+       -8.6563
+      ],
+      [
+       -5.3987,
+       -9.4416
+      ],
+      [
+       -5.0073,
+       -10.2265
+      ],
+      [
+       -4.614,
+       -11.0109
+      ],
+      [
+       -4.2185,
+       -11.7948
+      ],
+      [
+       -3.8208,
+       -12.5781
+      ],
+      [
+       -3.4207,
+       -13.3609
+      ],
+      [
+       -3.018,
+       -14.143
+      ],
+      [
+       -2.6125,
+       -14.9245
+      ],
+      [
+       -2.204,
+       -15.7052
+      ],
+      [
+       -1.7924,
+       -16.4852
+      ],
+      [
+       -1.3775,
+       -17.2643
+      ],
+      [
+       -0.959,
+       -18.0426
+      ],
+      [
+       -0.5368,
+       -18.82
+      ],
+      [
+       -0.1107,
+       -19.5964
+      ],
+      [
+       0.3195,
+       -20.3719
+      ],
+      [
+       0.754,
+       -21.1462
+      ],
+      [
+       1.1932,
+       -21.9194
+      ],
+      [
+       1.6371,
+       -22.6915
+      ],
+      [
+       2.086,
+       -23.4623
+      ],
+      [
+       2.5403,
+       -24.2318
+      ],
+      [
+       3.0,
+       -25.0
+      ],
+      [
+       3.7455,
+       -25.5467
+      ],
+      [
+       4.4977,
+       -26.0897
+      ],
+      [
+       5.257,
+       -26.6287
+      ],
+      [
+       6.0234,
+       -27.1636
+      ],
+      [
+       6.7972,
+       -27.6943
+      ],
+      [
+       7.5785,
+       -28.2207
+      ],
+      [
+       8.3676,
+       -28.7426
+      ],
+      [
+       9.1645,
+       -29.2598
+      ],
+      [
+       9.9694,
+       -29.7723
+      ],
+      [
+       10.7827,
+       -30.2799
+      ],
+      [
+       11.6043,
+       -30.7824
+      ],
+      [
+       12.4345,
+       -31.2796
+      ],
+      [
+       13.2735,
+       -31.7715
+      ],
+      [
+       14.1213,
+       -32.2578
+      ],
+      [
+       14.9783,
+       -32.7384
+      ],
+      [
+       15.8445,
+       -33.2131
+      ],
+      [
+       16.7201,
+       -33.6817
+      ],
+      [
+       17.6052,
+       -34.144
+      ],
+      [
+       18.5,
+       -34.6
+      ],
+      [
+       19.2468,
+       -34.9523
+      ],
+      [
+       20.0,
+       -35.3
+      ],
+      [
+       21.0068,
+       -35.2039
+      ],
+      [
+       22.0112,
+       -35.0995
+      ],
+      [
+       23.0128,
+       -34.9869
+      ],
+      [
+       24.0116,
+       -34.8661
+      ],
+      [
+       25.0074,
+       -34.7371
+      ],
+      [
+       26.0,
+       -34.6
+      ],
+      [
+       26.8135,
+       -34.1008
+      ],
+      [
+       27.6174,
+       -33.5964
+      ],
+      [
+       28.4119,
+       -33.0867
+      ],
+      [
+       29.1973,
+       -32.5721
+      ],
+      [
+       29.9736,
+       -32.0527
+      ],
+      [
+       30.7411,
+       -31.5286
+      ],
+      [
+       31.5,
+       -31.0
+      ],
+      [
+       32.1026,
+       -30.3398
+      ],
+      [
+       32.6972,
+       -29.6769
+      ],
+      [
+       33.2839,
+       -29.0113
+      ],
+      [
+       33.8631,
+       -28.3433
+      ],
+      [
+       34.435,
+       -27.6728
+      ],
+      [
+       35.0,
+       -27.0
+      ],
+      [
+       35.6303,
+       -26.311
+      ],
+      [
+       36.2532,
+       -25.6192
+      ],
+      [
+       36.8689,
+       -24.9248
+      ],
+      [
+       37.4777,
+       -24.228
+      ],
+      [
+       38.0799,
+       -23.5287
+      ],
+      [
+       38.6756,
+       -22.8272
+      ],
+      [
+       39.2653,
+       -22.1234
+      ],
+      [
+       39.8491,
+       -21.4176
+      ],
+      [
+       40.4272,
+       -20.7098
+      ],
+      [
+       41.0,
+       -20.0
+      ],
+      [
+       41.4391,
+       -19.2886
+      ],
+      [
+       41.8744,
+       -18.5761
+      ],
+      [
+       42.3061,
+       -17.8627
+      ],
+      [
+       42.7344,
+       -17.1483
+      ],
+      [
+       43.1593,
+       -16.4331
+      ],
+      [
+       43.5811,
+       -15.7169
+      ],
+      [
+       44.0,
+       -15.0
+      ],
+      [
+       44.7049,
+       -14.6041
+      ],
+      [
+       45.4073,
+       -14.2061
+      ],
+      [
+       46.1073,
+       -13.806
+      ],
+      [
+       46.8048,
+       -13.4039
+      ],
+      [
+       47.5,
+       -13.0
+      ],
+      [
+       47.9,
+       -13.45
+      ],
+      [
+       48.27,
+       -13.43
+      ],
+      [
+       47.95,
+       -13.4
+      ],
+      [
+       48.0,
+       -13.3
+      ],
+      [
+       48.45,
+       -12.6
+      ],
+      [
+       48.8257,
+       -12.1003
+      ],
+      [
+       49.2,
+       -11.6
+      ],
+      [
+       50.0733,
+       -11.4451
+      ],
+      [
+       50.9457,
+       -11.2877
+      ],
+      [
+       51.8171,
+       -11.1277
+      ],
+      [
+       52.6875,
+       -10.9652
+      ],
+      [
+       53.5569,
+       -10.8003
+      ],
+      [
+       54.4254,
+       -10.6329
+      ],
+      [
+       55.293,
+       -10.4631
+      ],
+      [
+       56.1596,
+       -10.291
+      ],
+      [
+       57.0252,
+       -10.1166
+      ],
+      [
+       57.8899,
+       -9.9399
+      ],
+      [
+       58.7536,
+       -9.761
+      ],
+      [
+       59.6164,
+       -9.5799
+      ],
+      [
+       60.4783,
+       -9.3967
+      ],
+      [
+       61.3393,
+       -9.2115
+      ],
+      [
+       62.1994,
+       -9.0241
+      ],
+      [
+       63.0585,
+       -8.8348
+      ],
+      [
+       63.9168,
+       -8.6435
+      ],
+      [
+       64.7742,
+       -8.4504
+      ],
+      [
+       65.6307,
+       -8.2553
+      ],
+      [
+       66.4864,
+       -8.0584
+      ],
+      [
+       67.3413,
+       -7.8598
+      ],
+      [
+       68.1953,
+       -7.6595
+      ],
+      [
+       69.0486,
+       -7.4574
+      ],
+      [
+       69.901,
+       -7.2537
+      ],
+      [
+       70.7527,
+       -7.0485
+      ],
+      [
+       71.6036,
+       -6.8417
+      ],
+      [
+       72.4537,
+       -6.6334
+      ],
+      [
+       73.3032,
+       -6.4236
+      ],
+      [
+       74.1519,
+       -6.2125
+      ],
+      [
+       75.0,
+       -6.0
+      ],
+      [
+       75.7567,
+       -5.5521
+      ],
+      [
+       76.5122,
+       -5.1033
+      ],
+      [
+       77.2666,
+       -4.6536
+      ],
+      [
+       78.0201,
+       -4.2031
+      ],
+      [
+       78.7727,
+       -3.7519
+      ],
+      [
+       79.5246,
+       -3.3001
+      ],
+      [
+       80.2757,
+       -2.8476
+      ],
+      [
+       81.0263,
+       -2.3947
+      ],
+      [
+       81.7764,
+       -1.9414
+      ],
+      [
+       82.5261,
+       -1.4877
+      ],
+      [
+       83.2754,
+       -1.0338
+      ],
+      [
+       84.0246,
+       -0.5797
+      ],
+      [
+       84.7736,
+       -0.1255
+      ],
+      [
+       85.5226,
+       0.3287
+      ],
+      [
+       86.2717,
+       0.7829
+      ],
+      [
+       87.0209,
+       1.2369
+      ],
+      [
+       87.7704,
+       1.6907
+      ],
+      [
+       88.5202,
+       2.1442
+      ],
+      [
+       89.2705,
+       2.5974
+      ],
+      [
+       90.0213,
+       3.0501
+      ],
+      [
+       90.7728,
+       3.5023
+      ],
+      [
+       91.525,
+       3.9538
+      ],
+      [
+       92.2779,
+       4.4048
+      ],
+      [
+       93.0319,
+       4.8549
+      ],
+      [
+       93.7868,
+       5.3042
+      ],
+      [
+       94.5428,
+       5.7526
+      ],
+      [
+       95.3,
+       6.2
+      ],
+      [
+       96.0338,
+       6.0343
+      ],
+      [
+       96.7671,
+       5.8676
+      ],
+      [
+       97.5,
+       5.7
+      ],
+      [
+       98.2011,
+       5.2007
+      ],
+      [
+       98.901,
+       4.7007
+      ],
+      [
+       99.6,
+       4.2
+      ],
+      [
+       100.2004,
+       3.6002
+      ],
+      [
+       100.8,
+       3.0
+      ],
+      [
+       101.3003,
+       2.6335
+      ],
+      [
+       101.8003,
+       2.2668
+      ],
+      [
+       102.3,
+       1.9
+      ],
+      [
+       102.9001,
+       1.5401
+      ],
+      [
+       103.5,
+       1.18
+      ],
+      [
+       103.7,
+       1.14
+      ],
+      [
+       103.88,
+       1.175
+      ],
+      [
+       104.45,
+       1.28
+      ],
+      [
+       104.8734,
+       2.0671
+      ],
+      [
+       105.2972,
+       2.8541
+      ],
+      [
+       105.7217,
+       3.6409
+      ],
+      [
+       106.1468,
+       4.4275
+      ],
+      [
+       106.5729,
+       5.2139
+      ],
+      [
+       107.0,
+       6.0
+      ],
+      [
+       107.3461,
+       6.7652
+      ],
+      [
+       107.6932,
+       7.5301
+      ],
+      [
+       108.0416,
+       8.2947
+      ],
+      [
+       108.3913,
+       9.0591
+      ],
+      [
+       108.7425,
+       9.8231
+      ],
+      [
+       109.0954,
+       10.5867
+      ],
+      [
+       109.45,
+       11.35
+      ],
+      [
+       109.181,
+       11.9
+      ],
+      [
+       109.3,
+       11.8
+      ],
+      [
+       109.9209,
+       12.3842
+      ],
+      [
+       110.5445,
+       12.9669
+      ],
+      [
+       111.1711,
+       13.5482
+      ],
+      [
+       111.8007,
+       14.1279
+      ],
+      [
+       112.4336,
+       14.7059
+      ],
+      [
+       113.0698,
+       15.2822
+      ],
+      [
+       113.7095,
+       15.8567
+      ],
+      [
+       114.3528,
+       16.4293
+      ],
+      [
+       115.0,
+       17.0
+      ],
+      [
+       115.4599,
+       17.7556
+      ],
+      [
+       115.9236,
+       18.5101
+      ],
+      [
+       116.3915,
+       19.2635
+      ],
+      [
+       116.8637,
+       20.0157
+      ],
+      [
+       117.3404,
+       20.7667
+      ],
+      [
+       117.8218,
+       21.5163
+      ],
+      [
+       118.3083,
+       22.2645
+      ],
+      [
+       118.8,
+       23.0112
+      ],
+      [
+       119.2971,
+       23.7564
+      ],
+      [
+       119.8,
+       24.5
+      ],
+      [
+       120.3509,
+       25.1758
+      ],
+      [
+       120.908,
+       25.8495
+      ],
+      [
+       121.4714,
+       26.521
+      ],
+      [
+       122.0414,
+       27.1904
+      ],
+      [
+       122.6184,
+       27.8574
+      ],
+      [
+       123.2024,
+       28.5219
+      ],
+      [
+       123.7938,
+       29.1839
+      ],
+      [
+       124.3929,
+       29.8433
+      ],
+      [
+       125.0,
+       30.5
+      ],
+      [
+       125.7086,
+       31.0768
+      ],
+      [
+       126.4259,
+       31.6496
+      ],
+      [
+       127.152,
+       32.2184
+      ],
+      [
+       127.8872,
+       32.783
+      ],
+      [
+       128.6318,
+       33.3432
+      ],
+      [
+       129.386,
+       33.8989
+      ],
+      [
+       130.15,
+       34.45
+      ]
+     ]
+    },
+    "tsushima": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "portsmouth",
+   "title": "Sakhalin and the Treaty of Portsmouth",
+   "time": "July-September 1905",
+   "narrative": "After Tsushima a joint army and navy force under Admiral Kataoka occupied Sakhalin to press Russia toward peace. Both sides accepted the mediation of Theodore Roosevelt, and Witte for Russia and Komura for Japan negotiated at Portsmouth, New Hampshire. The treaty of 5 September gave Japan Russia's lease of Port Arthur and the peninsula, the railway in southern Manchuria and the southern half of Sakhalin, and Russia recognised Korea as a Japanese sphere of influence, but it paid no indemnity. Japan annexed Korea in 1910; the Soviet Union retook southern Sakhalin after the Second World War.",
+   "positions": {
+    "j-fleet": {
+     "state": "hidden"
+    },
+    "r-pac": {
+     "state": "hidden"
+    },
+    "r-baltic": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1905,
+    "month": 7,
+    "end": {
+     "year": 1905,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     128.0,
+     40.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Treaty of Portsmouth",
+     "wikidata": "Q548067",
+     "role": "peace treaty, 5 September 1905"
+    },
+    {
+     "name": "Theodore Roosevelt",
+     "wikidata": "Q33866",
+     "role": "mediator"
+    },
+    {
+     "name": "Komura Jutaro",
+     "wikidata": "Q1140896",
+     "role": "Japanese plenipotentiary"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Korean Empire",
+     "wikidata": "Q28233",
+     "show": true
+    }
+   ],
+   "features": {
+    "karafuto": {
+     "active": true,
+     "area": [
+      [
+       142.1907,
+       45.9807
+      ],
+      [
+       142.0757,
+       45.9662
+      ],
+      [
+       142.0012,
+       45.9838
+      ],
+      [
+       141.923,
+       46.0442
+      ],
+      [
+       141.9055,
+       46.0976
+      ],
+      [
+       141.7939,
+       49.9239
+      ],
+      [
+       141.8498,
+       49.9941
+      ],
+      [
+       141.9572,
+       50.0321
+      ],
+      [
+       143.1401,
+       50.0324
+      ],
+      [
+       143.2685,
+       49.9803
+      ],
+      [
+       143.3087,
+       49.911
+      ],
+      [
+       143.6949,
+       46.5839
+      ],
+      [
+       143.6709,
+       46.5338
+      ],
+      [
+       143.5884,
+       46.4796
+      ]
+     ]
+    },
+    "kwantung": {
+     "active": true,
+     "area": [
+      [
+       121.3451,
+       38.6262
+      ],
+      [
+       121.1659,
+       38.6225
+      ],
+      [
+       121.0594,
+       38.6888
+      ],
+      [
+       121.0192,
+       38.7904
+      ],
+      [
+       121.0597,
+       38.8919
+      ],
+      [
+       121.6761,
+       39.3522
+      ],
+      [
+       121.8087,
+       39.3797
+      ],
+      [
+       121.9383,
+       39.3445
+      ],
+      [
+       122.0194,
+       39.2589
+      ],
+      [
+       122.0239,
+       39.1528
+      ],
+      [
+       121.8267,
+       38.8396
+      ],
+      [
+       121.7144,
+       38.7559
+      ]
+     ]
+    },
+    "front": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

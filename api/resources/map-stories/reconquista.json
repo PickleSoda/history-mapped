@@ -1,0 +1,3750 @@
+{
+ "schema": 3,
+ "slug": "reconquista",
+ "kind": "expansion",
+ "entity": {
+  "name": "Reconquista",
+  "wikidata": "Q79791"
+ },
+ "title": "The Reconquista, 718–1492",
+ "date_label": "718–1492",
+ "year": 718,
+ "period": {
+  "start": {
+   "year": 718
+  },
+  "end": {
+   "year": 1492,
+   "month": 1
+  }
+ },
+ "camera": {
+  "center": [
+   -4.5,
+   40.0
+  ],
+  "zoom": 4.6
+ },
+ "intro": "The Reconquista, the reconquest, was the long series of campaigns by northern Christian realms against Muslim-ruled al-Andalus, which had been Visigothic Hispania before 711. Tradition starts it at Covadonga, about 718 or 722, where a small Asturian force beat an Umayyad expedition, and ends it on 2 January 1492 when Granada surrendered to the Catholic Monarchs. In between, Asturias grew into León, Castile split from it, Navarre, Aragon and the Catalan counties took the Pyrenean and Ebro lands, and Portugal emerged on the Atlantic side. The advance was fitful: taifa tribute, Almoravid and Almohad counter-blows, civil wars on both sides and slow repopulation set its pace.",
+ "outcome": "By 1252 only Granada remained Muslim, a vassal of Castile, and in 1492 it fell to Ferdinand and Isabella, ending Muslim rule in Iberia.",
+ "uncertainty": "All shaded extents are conjectural reconstructions, drawn as hulls around named towns, and the borders moved more often than the steps can show. Every army route is a reconstruction that joins named places, not a traced march. The sites of Sagrajas, Ourique and Rio Salado are placed approximately; the site of Ourique is disputed. Covadonga is dated to about 718 or 722 in the sources. The figures for the Muslims of Castile in 1492 are a single estimate quoted in the sources. The idea of a continuous Reconquista is itself debated, and historians dispute how far the aims were religious.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Christian realms (reconstructed extent)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Muslim Granada",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Christian advance (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Reconquista — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reconquista",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Las Navas de Tolosa — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Las_Navas_de_Tolosa",
+   "kind": "web"
+  },
+  {
+   "title": "Alfonso I of Asturias — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alfonso_I_of_Asturias",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Sagrajas — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Sagrajas",
+   "kind": "web"
+  },
+  {
+   "title": "Conquest of Majorca — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Conquest_of_Majorca",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Valencia (1238) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Valencia_(1238)",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Seville — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Seville",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Río Salado — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_R%C3%ADo_Salado",
+   "kind": "web"
+  },
+  {
+   "title": "Granada War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Granada_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "c",
+   "name": "Christian kingdoms",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Kingdom of Castile",
+    "wikidata": "Q179293"
+   }
+  },
+  {
+   "id": "m",
+   "name": "Muslim al-Andalus and allies",
+   "color": "#15803d",
+   "polity": {
+    "name": "Emirate of Granada",
+    "wikidata": "Q238445"
+   }
+  },
+  {
+   "id": "f",
+   "name": "Franks",
+   "color": "#7c3aed"
+  }
+ ],
+ "units": [
+  {
+   "id": "ast",
+   "side": "c",
+   "kind": "army",
+   "label": "Asturian and Leonese army"
+  },
+  {
+   "id": "cas",
+   "side": "c",
+   "kind": "army",
+   "label": "Castilian royal army"
+  },
+  {
+   "id": "por",
+   "side": "c",
+   "kind": "army",
+   "label": "Portuguese army"
+  },
+  {
+   "id": "ara",
+   "side": "c",
+   "kind": "army",
+   "label": "Aragonese army"
+  },
+  {
+   "id": "arafleet",
+   "side": "c",
+   "kind": "fleet",
+   "label": "Aragonese fleet, 1229"
+  },
+  {
+   "id": "fra",
+   "side": "f",
+   "kind": "army",
+   "label": "Frankish army"
+  },
+  {
+   "id": "umy",
+   "side": "m",
+   "kind": "army",
+   "label": "Umayyad army"
+  },
+  {
+   "id": "alm",
+   "side": "m",
+   "kind": "army",
+   "label": "Almoravid army"
+  },
+  {
+   "id": "almo",
+   "side": "m",
+   "kind": "army",
+   "label": "Almohad army"
+  },
+  {
+   "id": "mar",
+   "side": "m",
+   "kind": "army",
+   "label": "Marinid army"
+  }
+ ],
+ "features": [
+  {
+   "id": "oviedo",
+   "kind": "city",
+   "label": "Oviedo",
+   "at": [
+    -5.848,
+    43.362
+   ],
+   "active": false,
+   "entity": {
+    "name": "Oviedo",
+    "wikidata": "Q14317"
+   }
+  },
+  {
+   "id": "santiago",
+   "kind": "city",
+   "label": "Santiago de Compostela",
+   "at": [
+    -8.533,
+    42.883
+   ],
+   "active": false,
+   "entity": {
+    "name": "Santiago de Compostela",
+    "wikidata": "Q14314"
+   }
+  },
+  {
+   "id": "leon-c",
+   "kind": "city",
+   "label": "León",
+   "at": [
+    -5.562,
+    42.593
+   ],
+   "active": false,
+   "entity": {
+    "name": "León"
+   }
+  },
+  {
+   "id": "toledo-c",
+   "kind": "city",
+   "label": "Toledo",
+   "at": [
+    -4.033,
+    39.867
+   ],
+   "active": false,
+   "entity": {
+    "name": "Toledo",
+    "wikidata": "Q5836"
+   }
+  },
+  {
+   "id": "cordoba-c",
+   "kind": "city",
+   "label": "Córdoba",
+   "at": [
+    -4.776,
+    37.885
+   ],
+   "active": false,
+   "entity": {
+    "name": "Córdoba",
+    "wikidata": "Q5818"
+   }
+  },
+  {
+   "id": "seville-c",
+   "kind": "city",
+   "label": "Seville",
+   "at": [
+    -5.99,
+    37.389
+   ],
+   "active": false,
+   "entity": {
+    "name": "Seville",
+    "wikidata": "Q8717"
+   }
+  },
+  {
+   "id": "valencia-c",
+   "kind": "port",
+   "label": "Valencia",
+   "at": [
+    -0.376,
+    39.47
+   ],
+   "active": false,
+   "entity": {
+    "name": "Valencia",
+    "wikidata": "Q8818"
+   }
+  },
+  {
+   "id": "lisbon-c",
+   "kind": "port",
+   "label": "Lisbon",
+   "at": [
+    -9.139,
+    38.722
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lisbon",
+    "wikidata": "Q597"
+   }
+  },
+  {
+   "id": "granada-c",
+   "kind": "city",
+   "label": "Granada",
+   "at": [
+    -3.59,
+    37.178
+   ],
+   "active": false,
+   "entity": {
+    "name": "Granada",
+    "wikidata": "Q8810"
+   }
+  },
+  {
+   "id": "barcelona",
+   "kind": "port",
+   "label": "Barcelona",
+   "at": [
+    2.177,
+    41.383
+   ],
+   "active": false,
+   "entity": {
+    "name": "Barcelona",
+    "wikidata": "Q1492"
+   }
+  },
+  {
+   "id": "zaragoza",
+   "kind": "city",
+   "label": "Zaragoza",
+   "at": [
+    -0.881,
+    41.652
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zaragoza",
+    "wikidata": "Q10305"
+   }
+  },
+  {
+   "id": "covadonga-site",
+   "kind": "site",
+   "label": "Covadonga, 718 or 722",
+   "at": [
+    -4.981,
+    43.273
+   ],
+   "entity": {
+    "name": "Battle of Covadonga",
+    "wikidata": "Q957186"
+   },
+   "active": false
+  },
+  {
+   "id": "navas-site",
+   "kind": "site",
+   "label": "Las Navas de Tolosa, 1212",
+   "at": [
+    -3.549,
+    38.343
+   ],
+   "entity": {
+    "name": "Battle of Las Navas de Tolosa",
+    "wikidata": "Q219697"
+   },
+   "active": false
+  },
+  {
+   "id": "sagrajas-site",
+   "kind": "site",
+   "label": "Sagrajas, 1086",
+   "at": [
+    -6.901,
+    38.923
+   ],
+   "entity": {
+    "name": "Battle of Sagrajas"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ourique-site",
+   "kind": "site",
+   "label": "Ourique, 1139",
+   "at": [
+    -8.224,
+    37.651
+   ],
+   "entity": {
+    "name": "Battle of Ourique"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "salado-site",
+   "kind": "site",
+   "label": "Río Salado, 1340",
+   "at": [
+    -5.615,
+    36.045
+   ],
+   "entity": {
+    "name": "Battle of Río Salado"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-nw",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Advance of Asturias and León",
+   "line": [
+    [
+     -4.981,
+     43.273
+    ],
+    [
+     -5.4142,
+     43.3183
+    ],
+    [
+     -5.848,
+     43.362
+    ],
+    [
+     -6.3329,
+     43.31
+    ],
+    [
+     -6.8169,
+     43.256
+    ],
+    [
+     -7.3,
+     43.2
+    ],
+    [
+     -7.7124,
+     43.0958
+    ],
+    [
+     -8.1234,
+     42.9901
+    ],
+    [
+     -8.533,
+     42.883
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-cas",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Castilian advance south",
+   "line": [
+    [
+     -3.7,
+     42.34
+    ],
+    [
+     -3.8067,
+     41.9926
+    ],
+    [
+     -3.9123,
+     41.6452
+    ],
+    [
+     -4.0167,
+     41.2976
+    ],
+    [
+     -4.12,
+     40.95
+    ],
+    [
+     -4.098,
+     40.6793
+    ],
+    [
+     -4.0761,
+     40.4085
+    ],
+    [
+     -4.0545,
+     40.1378
+    ],
+    [
+     -4.033,
+     39.867
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-por",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Portuguese advance",
+   "line": [
+    [
+     -8.429,
+     40.211
+    ],
+    [
+     -8.5158,
+     39.8861
+    ],
+    [
+     -8.6018,
+     39.5611
+    ],
+    [
+     -8.687,
+     39.236
+    ],
+    [
+     -8.9138,
+     38.9792
+    ],
+    [
+     -9.139,
+     38.722
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-ara",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Aragonese advance to Valencia",
+   "line": [
+    [
+     -0.549,
+     42.569
+    ],
+    [
+     -0.4783,
+     42.3535
+    ],
+    [
+     -0.408,
+     42.138
+    ],
+    [
+     -0.6454,
+     41.8952
+    ],
+    [
+     -0.881,
+     41.652
+    ],
+    [
+     -0.9366,
+     41.3265
+    ],
+    [
+     -0.9916,
+     41.0011
+    ],
+    [
+     -1.0461,
+     40.6755
+    ],
+    [
+     -1.1,
+     40.35
+    ],
+    [
+     -0.8566,
+     40.0572
+    ],
+    [
+     -0.6153,
+     39.7638
+    ],
+    [
+     -0.376,
+     39.47
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ext-nw",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Asturias, León and Galicia",
+   "area": [
+    [
+     -5.8812,
+     43.1838
+    ],
+    [
+     -6.0445,
+     43.2529
+    ],
+    [
+     -6.0932,
+     43.3859
+    ],
+    [
+     -6.0337,
+     43.481
+    ],
+    [
+     -5.8632,
+     43.5415
+    ],
+    [
+     -4.898,
+     43.4424
+    ],
+    [
+     -4.7825,
+     43.3802
+    ],
+    [
+     -4.7343,
+     43.2819
+    ],
+    [
+     -4.798,
+     43.1523
+    ],
+    [
+     -4.9684,
+     43.0934
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "ext-cl",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Castilian lands",
+   "area": [
+    [
+     -4.6658,
+     41.4567
+    ],
+    [
+     -4.8387,
+     41.4104
+    ],
+    [
+     -5.0048,
+     41.469
+    ],
+    [
+     -5.0648,
+     41.5633
+    ],
+    [
+     -5.0205,
+     41.6969
+    ],
+    [
+     -3.8227,
+     42.4954
+    ],
+    [
+     -3.6849,
+     42.5195
+    ],
+    [
+     -3.5522,
+     42.483
+    ],
+    [
+     -3.4588,
+     42.3639
+    ],
+    [
+     -3.5068,
+     42.2308
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "ext-ne",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Navarre, Aragon and Catalonia",
+   "area": [
+    [
+     -0.4757,
+     42.7406
+    ],
+    [
+     -0.3584,
+     42.6816
+    ],
+    [
+     -0.3063,
+     42.5494
+    ],
+    [
+     -0.3962,
+     42.4288
+    ],
+    [
+     -0.5751,
+     42.3902
+    ],
+    [
+     -1.7645,
+     42.658
+    ],
+    [
+     -1.8655,
+     42.7314
+    ],
+    [
+     -1.8942,
+     42.8337
+    ],
+    [
+     -1.8066,
+     42.9555
+    ],
+    [
+     -1.6268,
+     42.9961
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "ext-pt",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Portuguese lands",
+   "area": [
+    [
+     -8.1958,
+     40.2366
+    ],
+    [
+     -8.2406,
+     40.1032
+    ],
+    [
+     -8.3953,
+     40.033
+    ],
+    [
+     -8.5301,
+     40.0486
+    ],
+    [
+     -8.6508,
+     40.1507
+    ],
+    [
+     -8.8486,
+     41.1588
+    ],
+    [
+     -8.802,
+     41.2571
+    ],
+    [
+     -8.6904,
+     41.3194
+    ],
+    [
+     -8.5074,
+     41.3125
+    ],
+    [
+     -8.3848,
+     41.2102
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "granada-r",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Emirate of Granada",
+   "area": [
+    [
+     -3.6813,
+     37.2917
+    ],
+    [
+     -3.5865,
+     37.3129
+    ],
+    [
+     -3.4677,
+     37.2713
+    ],
+    [
+     -3.4207,
+     37.1751
+    ],
+    [
+     -3.4729,
+     37.0806
+    ],
+    [
+     -4.3775,
+     36.6148
+    ],
+    [
+     -4.4747,
+     36.608
+    ],
+    [
+     -4.5603,
+     36.6457
+    ],
+    [
+     -4.6083,
+     36.7415
+    ],
+    [
+     -4.5578,
+     36.8364
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "m"
+  }
+ ],
+ "steps": [
+  {
+   "id": "covadonga",
+   "title": "Covadonga, the first Christian victory",
+   "time": "c. 718 or 722",
+   "narrative": "Within a decade of the Muslim conquest of the Visigothic kingdom, taxes on Christians rose under the emir of al-Andalus and rebellions followed. In the north a noble named Pelagius, Pelayo in Spanish, raised the mountains of Asturias against Cordoba. A Muslim force sent into the hills to crush him was beaten at Covadonga, in the Cantabrian range. The sources give the year as about 718 or 722. Asturias was a remote dead end to the Umayyad rulers, hard to campaign in and of little interest, so beyond periodic raids they did not press its conquest, and the little realm lived on.",
+   "positions": {
+    "ast": {
+     "at": [
+      -4.981,
+      43.273
+     ]
+    },
+    "umy": {
+     "at": [
+      -5.0,
+      43.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "umy",
+     "type": "march",
+     "path": [
+      [
+       -4.776,
+       37.885
+      ],
+      [
+       -4.0,
+       39.9
+      ],
+      [
+       -4.9,
+       41.5
+      ],
+      [
+       -5.2,
+       42.6
+      ],
+      [
+       -5.0,
+       43.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 718,
+    "end": {
+     "year": 722,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -4.8,
+     41.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Asturias",
+     "wikidata": "Q231392",
+     "role": "the rebel kingdom",
+     "show": true
+    },
+    {
+     "name": "Battle of Covadonga",
+     "wikidata": "Q957186",
+     "role": "the first victory"
+    },
+    {
+     "name": "Pelagius of Asturias",
+     "wikidata": "Q14655",
+     "role": "rebel leader"
+    },
+    {
+     "name": "Umayyad Caliphate",
+     "wikidata": "Q8575586",
+     "role": "overlord of al-Andalus"
+    }
+   ],
+   "features": {
+    "ext-nw": {
+     "active": true,
+     "area": [
+      [
+       -5.32,
+       42.8179
+      ],
+      [
+       -5.5509,
+       42.7783
+      ],
+      [
+       -5.7516,
+       42.8711
+      ],
+      [
+       -6.1491,
+       43.311
+      ],
+      [
+       -6.1386,
+       43.4393
+      ],
+      [
+       -6.0328,
+       43.5424
+      ],
+      [
+       -5.8062,
+       43.5848
+      ],
+      [
+       -4.9361,
+       43.4954
+      ],
+      [
+       -4.7316,
+       43.4059
+      ],
+      [
+       -4.6724,
+       43.2816
+      ],
+      [
+       -4.7188,
+       43.1545
+      ]
+     ]
+    },
+    "covadonga-site": {
+     "active": true
+    },
+    "route-nw": {
+     "active": true,
+     "line": [
+      [
+       -4.981,
+       43.273
+      ],
+      [
+       -5.4142,
+       43.3183
+      ],
+      [
+       -5.848,
+       43.362
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "asturias",
+   "title": "Asturias takes the north-west",
+   "time": "739–842",
+   "narrative": "After Pelayo died in 737 his dynasty held on. Alfonso I, king from 739, led the reconquest of Galicia and raided the strongholds of the plateau, and by roughly 775 the whole north-west was included. A later king, Alfonso II, who reigned from 791 to 842, pushed further south; an expedition pillaged Lisbon in 798, probably in concert with the Carolingians. Charlemagne and the pope recognised Alfonso II as king, and in his reign the bones of Saint James were declared found in Galicia; the shrine at Santiago de Compostela drew pilgrims from across Europe in later centuries.",
+   "positions": {
+    "umy": {
+     "state": "hidden"
+    },
+    "ast": {
+     "at": [
+      -8.533,
+      42.883
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ast",
+     "type": "march",
+     "path": [
+      [
+       -4.981,
+       43.273
+      ],
+      [
+       -5.848,
+       43.362
+      ],
+      [
+       -7.3,
+       43.2
+      ],
+      [
+       -8.533,
+       42.883
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -9.139,
+      38.722
+     ],
+     "text": "798: raid on Lisbon",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 739,
+    "end": {
+     "year": 842,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -6.8,
+     41.0
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Asturias",
+     "wikidata": "Q231392",
+     "role": "expanding kingdom",
+     "show": true
+    },
+    {
+     "name": "Alfonso I of Asturias",
+     "wikidata": "Q333609",
+     "role": "conquered Galicia"
+    },
+    {
+     "name": "Alfonso II of Asturias",
+     "wikidata": "Q360388",
+     "role": "king 791–842"
+    },
+    {
+     "name": "Santiago de Compostela",
+     "wikidata": "Q14314",
+     "role": "pilgrim shrine"
+    }
+   ],
+   "features": {
+    "ext-nw": {
+     "area": [
+      [
+       -5.303,
+       42.4741
+      ],
+      [
+       -5.4343,
+       42.3888
+      ],
+      [
+       -5.6074,
+       42.3707
+      ],
+      [
+       -8.5679,
+       42.6597
+      ],
+      [
+       -8.774,
+       42.7441
+      ],
+      [
+       -8.8375,
+       42.9111
+      ],
+      [
+       -8.764,
+       43.0312
+      ],
+      [
+       -8.6109,
+       43.1005
+      ],
+      [
+       -5.9168,
+       43.5812
+      ],
+      [
+       -4.8764,
+       43.4846
+      ],
+      [
+       -4.7001,
+       43.3667
+      ],
+      [
+       -4.6928,
+       43.1927
+      ]
+     ]
+    },
+    "route-nw": {
+     "line": [
+      [
+       -4.981,
+       43.273
+      ],
+      [
+       -5.4142,
+       43.3183
+      ],
+      [
+       -5.848,
+       43.362
+      ],
+      [
+       -6.3329,
+       43.31
+      ],
+      [
+       -6.8169,
+       43.256
+      ],
+      [
+       -7.3,
+       43.2
+      ],
+      [
+       -7.7124,
+       43.0958
+      ],
+      [
+       -8.1234,
+       42.9901
+      ],
+      [
+       -8.533,
+       42.883
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "franks",
+   "title": "The Frankish march in the Pyrenees",
+   "time": "778–801",
+   "narrative": "Muslim lords of Zaragoza, Girona, Barcelona and Huesca, enemies of the emir in Cordoba, asked Charlemagne for help. He crossed the Pyrenees in 778 but found Zaragoza's gates shut, and his rearguard was destroyed by Basques at Roncevaux on the way home. His son Louis, at the head of an army, besieged Barcelona for seven months until it surrendered in 801. Behind the passes the Franks set up vassal regions: Pamplona, Aragon and Catalonia, the last built of small counties that became the Marca Hispanica. These small states mattered more for what they held than for what they conquered.",
+   "positions": {
+    "ast": {
+     "state": "hidden"
+    },
+    "fra": {
+     "at": [
+      2.177,
+      41.383
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fra",
+     "type": "march",
+     "path": [
+      [
+       1.444,
+       43.604
+      ],
+      [
+       2.87,
+       42.4
+      ],
+      [
+       2.82,
+       41.979
+      ],
+      [
+       2.177,
+       41.383
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.881,
+      41.652
+     ],
+     "text": "778: Charlemagne turned back",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 778,
+    "end": {
+     "year": 801,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     0.5,
+     42.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Charlemagne",
+     "wikidata": "Q3044",
+     "role": "crossed the Pyrenees, 778"
+    },
+    {
+     "name": "Kingdom of Navarre",
+     "wikidata": "Q200262",
+     "role": "heir of Pamplona"
+    },
+    {
+     "name": "Catalan counties",
+     "wikidata": "Q1232459",
+     "role": "Frankish march"
+    },
+    {
+     "name": "Barcelona",
+     "wikidata": "Q1492",
+     "role": "taken in 801"
+    }
+   ],
+   "features": {
+    "ext-ne": {
+     "active": true,
+     "area": [
+      [
+       2.3639,
+       41.2705
+      ],
+      [
+       2.2482,
+       41.2113
+      ],
+      [
+       2.0645,
+       41.2243
+      ],
+      [
+       -1.7553,
+       42.6546
+      ],
+      [
+       -1.8803,
+       42.7556
+      ],
+      [
+       -1.8731,
+       42.8919
+      ],
+      [
+       -1.737,
+       42.9852
+      ],
+      [
+       -1.5958,
+       42.9924
+      ],
+      [
+       2.9304,
+       42.1391
+      ],
+      [
+       3.0508,
+       42.0331
+      ],
+      [
+       3.0339,
+       41.8951
+      ]
+     ]
+    },
+    "barcelona": {
+     "active": true,
+     "state": "captured",
+     "by": "f"
+    }
+   }
+  },
+  {
+   "id": "leon",
+   "title": "León, the Douro and Simancas",
+   "time": "910–939",
+   "narrative": "Alfonso III resettled the city of León and campaigned for the lands north of the Douro, and at his death in 910 the realm became the Kingdom of León. Settlers claimed abandoned land by presura, working what they could defend; farther south, charters called fueros later drew people to the frontier towns. Ordoño II struck toward Toledo, but the army of Abd al-Rahman III beat him and his Navarrese allies at Valdejunquera in 920. In 939 Ramiro II of León, with Fernán González of Castile, destroyed the caliph's army at Simancas, which bought some twelve years of peace at the price of Castile's independence.",
+   "positions": {
+    "fra": {
+     "state": "hidden"
+    },
+    "ast": {
+     "at": [
+      -4.827,
+      41.59
+     ]
+    },
+    "umy": {
+     "at": [
+      -4.7,
+      41.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ast",
+     "type": "march",
+     "path": [
+      [
+       -8.533,
+       42.883
+      ],
+      [
+       -6.5,
+       42.6
+      ],
+      [
+       -5.562,
+       42.593
+      ],
+      [
+       -5.2,
+       42.0
+      ],
+      [
+       -4.827,
+       41.59
+      ]
+     ]
+    },
+    {
+     "unit": "umy",
+     "type": "march",
+     "path": [
+      [
+       -4.776,
+       37.885
+      ],
+      [
+       -4.03,
+       39.87
+      ],
+      [
+       -4.6,
+       40.8
+      ],
+      [
+       -4.7,
+       41.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -4.827,
+      41.59
+     ],
+     "text": "939: Caliph's army destroyed",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 910,
+    "end": {
+     "year": 939,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -4.8,
+     41.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of León",
+     "wikidata": "Q175276",
+     "role": "the new realm",
+     "show": true
+    },
+    {
+     "name": "Caliphate of Córdoba",
+     "wikidata": "Q171740",
+     "role": "caliphate from 929"
+    }
+   ],
+   "features": {
+    "ext-nw": {
+     "area": [
+      [
+       -8.5684,
+       40.9729
+      ],
+      [
+       -8.7475,
+       41.003
+      ],
+      [
+       -8.812,
+       41.0542
+      ],
+      [
+       -8.8487,
+       41.1556
+      ],
+      [
+       -8.7783,
+       42.8887
+      ],
+      [
+       -8.7383,
+       42.9818
+      ],
+      [
+       -8.6376,
+       43.0458
+      ],
+      [
+       -5.8061,
+       43.5393
+      ],
+      [
+       -3.5646,
+       42.4895
+      ],
+      [
+       -3.4731,
+       42.4052
+      ],
+      [
+       -3.4636,
+       42.2975
+      ],
+      [
+       -3.5393,
+       42.2051
+      ],
+      [
+       -4.7485,
+       41.42
+      ]
+     ]
+    },
+    "route-nw": {
+     "line": [
+      [
+       -4.981,
+       43.273
+      ],
+      [
+       -5.4142,
+       43.3183
+      ],
+      [
+       -5.848,
+       43.362
+      ],
+      [
+       -6.3329,
+       43.31
+      ],
+      [
+       -6.8169,
+       43.256
+      ],
+      [
+       -7.3,
+       43.2
+      ],
+      [
+       -7.7124,
+       43.0958
+      ],
+      [
+       -8.1234,
+       42.9901
+      ],
+      [
+       -8.533,
+       42.883
+      ],
+      [
+       -8.1249,
+       42.8293
+      ],
+      [
+       -7.7176,
+       42.7741
+      ],
+      [
+       -7.311,
+       42.7175
+      ],
+      [
+       -6.9051,
+       42.6595
+      ],
+      [
+       -6.5,
+       42.6
+      ],
+      [
+       -6.031,
+       42.5975
+      ],
+      [
+       -5.562,
+       42.593
+      ],
+      [
+       -5.3801,
+       42.2966
+      ],
+      [
+       -5.2,
+       42.0
+      ],
+      [
+       -5.0129,
+       41.7952
+      ],
+      [
+       -4.827,
+       41.59
+      ]
+     ]
+    },
+    "leon-c": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "toledo",
+   "title": "Taifas and the fall of Toledo",
+   "time": "1031–1085",
+   "narrative": "Between Almanzor's death and 1031 civil wars broke al-Andalus into taifas, as many as thirty-four small kingdoms each centred on a city. Their rulers fought each other and paid tribute to the north. Ferdinand I of León conquered Coimbra and demanded parias until a taifa was drained; at his death he divided the realm among his sons. Alfonso VI of León and Castile gave the fueros more power, repopulated Segovia, Avila and Salamanca, and in 1085 took Toledo, the old Visigothic capital, a gradual and mostly peaceful conquest. He styled himself Emperor of all Hispania, and his more aggressive policy alarmed the taifa kings.",
+   "positions": {
+    "cas": {
+     "at": [
+      -4.033,
+      39.867
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cas",
+     "type": "march",
+     "path": [
+      [
+       -3.7,
+       42.34
+      ],
+      [
+       -4.12,
+       40.95
+      ],
+      [
+       -4.033,
+       39.867
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1031,
+    "end": {
+     "year": 1085,
+     "month": 5
+    }
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Castile",
+     "wikidata": "Q179293",
+     "role": "Castile and León under Alfonso VI",
+     "show": true
+    },
+    {
+     "name": "Kingdom of León",
+     "wikidata": "Q175276",
+     "role": "united with Castile",
+     "show": true
+    },
+    {
+     "name": "Toledo",
+     "wikidata": "Q5836",
+     "role": "taken 1085"
+    }
+   ],
+   "features": {
+    "ext-cl": {
+     "active": true,
+     "area": [
+      [
+       -3.458,
+       42.3212
+      ],
+      [
+       -3.8276,
+       39.7806
+      ],
+      [
+       -3.9272,
+       39.7065
+      ],
+      [
+       -4.0637,
+       39.6887
+      ],
+      [
+       -4.1518,
+       39.712
+      ],
+      [
+       -5.8198,
+       40.829
+      ],
+      [
+       -5.902,
+       40.9583
+      ],
+      [
+       -5.833,
+       41.0919
+      ],
+      [
+       -4.9889,
+       41.7231
+      ],
+      [
+       -3.8614,
+       42.4747
+      ],
+      [
+       -3.6815,
+       42.5193
+      ],
+      [
+       -3.5129,
+       42.4552
+      ]
+     ]
+    },
+    "ext-nw": {
+     "area": [
+      [
+       -8.3028,
+       40.0592
+      ],
+      [
+       -8.4363,
+       40.0312
+      ],
+      [
+       -8.5269,
+       40.0475
+      ],
+      [
+       -8.6505,
+       40.1502
+      ],
+      [
+       -8.8462,
+       41.1235
+      ],
+      [
+       -8.7783,
+       42.8887
+      ],
+      [
+       -8.7383,
+       42.9818
+      ],
+      [
+       -8.6763,
+       43.0291
+      ],
+      [
+       -5.8061,
+       43.5393
+      ],
+      [
+       -3.4954,
+       42.4375
+      ],
+      [
+       -3.4639,
+       42.2966
+      ],
+      [
+       -3.5811,
+       42.1832
+      ]
+     ]
+    },
+    "toledo-c": {
+     "active": true,
+     "state": "captured",
+     "by": "c"
+    },
+    "route-cas": {
+     "active": true,
+     "line": [
+      [
+       -3.7,
+       42.34
+      ],
+      [
+       -3.8067,
+       41.9926
+      ],
+      [
+       -3.9123,
+       41.6452
+      ],
+      [
+       -4.0167,
+       41.2976
+      ],
+      [
+       -4.12,
+       40.95
+      ],
+      [
+       -4.098,
+       40.6793
+      ],
+      [
+       -4.0761,
+       40.4085
+      ],
+      [
+       -4.0545,
+       40.1378
+      ],
+      [
+       -4.033,
+       39.867
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "almoravids",
+   "title": "The Almoravids stop the advance",
+   "time": "1086–1096",
+   "narrative": "The taifa kings begged help from the Berber Almoravid ruler Yusuf ibn Tashfin. His army crossed from Africa and in October 1086 defeated Alfonso VI at Sagrajas. Almoravid forces came again in 1088 and 1093, and the southward drive of the northern kingdoms halted. Their one defeat came at Valencia in 1094, through the actions of the Castilian noble Rodrigo Diaz, El Cid. The site of Sagrajas lies near Badajoz; the exact ground here is a best guess. In the north-east Aragon, joined to Navarre under Sancho Ramirez, built a fort at El Castellar, 25 km from Zaragoza, and took Huesca in 1096.",
+   "positions": {
+    "cas": {
+     "at": [
+      -6.901,
+      38.923
+     ]
+    },
+    "alm": {
+     "at": [
+      -6.901,
+      38.923
+     ]
+    },
+    "ara": {
+     "at": [
+      -0.408,
+      42.138
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cas",
+     "type": "march",
+     "path": [
+      [
+       -4.033,
+       39.867
+      ],
+      [
+       -5.5,
+       39.4
+      ],
+      [
+       -6.901,
+       38.923
+      ]
+     ]
+    },
+    {
+     "unit": "alm",
+     "type": "landing",
+     "path": [
+      [
+       -5.356,
+       35.894
+      ],
+      [
+       -5.447,
+       36.131
+      ],
+      [
+       -5.9,
+       37.4
+      ],
+      [
+       -6.5,
+       38.2
+      ],
+      [
+       -6.901,
+       38.923
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1086,
+    "month": 10,
+    "end": {
+     "year": 1096,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -3.5,
+     39.2
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "role": "Berber power from Africa",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Castile",
+     "wikidata": "Q179293",
+     "role": "defeated at Sagrajas",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Aragon",
+     "wikidata": "Q199442",
+     "role": "advanced on the Ebro",
+     "show": true
+    },
+    {
+     "name": "Rodrigo Díaz de Villarreal",
+     "wikidata": "Q43958",
+     "role": "El Cid, Valencia"
+    }
+   ],
+   "features": {
+    "ext-ne": {
+     "area": [
+      [
+       2.3639,
+       41.2705
+      ],
+      [
+       2.2581,
+       41.2138
+      ],
+      [
+       2.0865,
+       41.2165
+      ],
+      [
+       -0.4928,
+       41.9695
+      ],
+      [
+       -1.8299,
+       42.6949
+      ],
+      [
+       -1.892,
+       42.7882
+      ],
+      [
+       -1.8735,
+       42.8912
+      ],
+      [
+       -1.7803,
+       42.9694
+      ],
+      [
+       -1.5958,
+       42.9924
+      ],
+      [
+       2.9304,
+       42.1391
+      ],
+      [
+       3.0508,
+       42.0331
+      ],
+      [
+       3.0339,
+       41.8951
+      ]
+     ]
+    },
+    "route-cas": {
+     "line": [
+      [
+       -3.7,
+       42.34
+      ],
+      [
+       -3.8067,
+       41.9926
+      ],
+      [
+       -3.9123,
+       41.6452
+      ],
+      [
+       -4.0167,
+       41.2976
+      ],
+      [
+       -4.12,
+       40.95
+      ],
+      [
+       -4.098,
+       40.6793
+      ],
+      [
+       -4.0761,
+       40.4085
+      ],
+      [
+       -4.0545,
+       40.1378
+      ],
+      [
+       -4.033,
+       39.867
+      ],
+      [
+       -4.4016,
+       39.752
+      ],
+      [
+       -4.769,
+       39.6358
+      ],
+      [
+       -5.1351,
+       39.5185
+      ],
+      [
+       -5.5,
+       39.4
+      ],
+      [
+       -5.852,
+       39.2823
+      ],
+      [
+       -6.2029,
+       39.1636
+      ],
+      [
+       -6.5525,
+       39.0438
+      ],
+      [
+       -6.901,
+       38.923
+      ]
+     ]
+    },
+    "sagrajas-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "portugal",
+   "title": "Portugal wins independence and Lisbon",
+   "time": "1139–1147",
+   "narrative": "In 1139 Afonso Henriques defeated the Almoravids at Ourique and was proclaimed king of Portugal by his troops; where the battle was fought is still debated. Anglo-Norman crusaders on their way to the Holy Land helped him, in vain, at Lisbon in 1142. The Treaty of Zamora in 1143 had Alfonso VII recognise Portuguese independence. Santarem fell in 1147 and, seven months later, Lisbon after a siege. Pope Alexander III recognised the king in 1179. Military orders such as the Templars, Aviz and Saint James helped to push the Moors toward the Algarve.",
+   "positions": {
+    "alm": {
+     "state": "hidden"
+    },
+    "cas": {
+     "state": "hidden"
+    },
+    "ara": {
+     "state": "hidden"
+    },
+    "por": {
+     "at": [
+      -9.139,
+      38.722
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "por",
+     "type": "march",
+     "path": [
+      [
+       -8.429,
+       40.211
+      ],
+      [
+       -8.687,
+       39.236
+      ],
+      [
+       -9.139,
+       38.722
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1139,
+    "month": 7,
+    "end": {
+     "year": 1147,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -8.0,
+     38.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "new kingdom",
+     "show": true
+    },
+    {
+     "name": "Lisbon",
+     "wikidata": "Q597",
+     "role": "taken 1147"
+    },
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "role": "defeated at Ourique"
+    }
+   ],
+   "features": {
+    "ext-pt": {
+     "active": true,
+     "area": [
+      [
+       -8.9486,
+       38.6207
+      ],
+      [
+       -9.0508,
+       38.5559
+      ],
+      [
+       -9.2243,
+       38.5549
+      ],
+      [
+       -9.3495,
+       38.6489
+      ],
+      [
+       -9.3666,
+       38.7509
+      ],
+      [
+       -8.8456,
+       41.1799
+      ],
+      [
+       -8.7441,
+       41.2989
+      ],
+      [
+       -8.6073,
+       41.3299
+      ],
+      [
+       -8.4715,
+       41.2966
+      ],
+      [
+       -8.3853,
+       41.2111
+      ],
+      [
+       -8.1936,
+       40.2055
+      ],
+      [
+       -8.4734,
+       39.1656
+      ]
+     ]
+    },
+    "route-por": {
+     "active": true,
+     "line": [
+      [
+       -8.429,
+       40.211
+      ],
+      [
+       -8.5158,
+       39.8861
+      ],
+      [
+       -8.6018,
+       39.5611
+      ],
+      [
+       -8.687,
+       39.236
+      ],
+      [
+       -8.9138,
+       38.9792
+      ],
+      [
+       -9.139,
+       38.722
+      ]
+     ]
+    },
+    "ourique-site": {
+     "active": true
+    },
+    "lisbon-c": {
+     "active": true,
+     "state": "captured",
+     "by": "c"
+    }
+   }
+  },
+  {
+   "id": "navas",
+   "title": "Las Navas de Tolosa",
+   "time": "16 July 1212",
+   "narrative": "Under the Almohads the south of al-Andalus had been united again, and after their resurgence in the twelfth century the northern kings, quarrelling among themselves, still made gains. In 1212 Alfonso VIII of Castile, joined by his rivals Sancho VII of Navarre and Peter II of Aragon, marched into the Sierra Morena and met the army of the caliph al-Nasir at Las Navas de Tolosa. The Christian coalition won a decisive victory. It broke Almohad power in the peninsula, and over the next decades they lost almost all their remaining lands.",
+   "positions": {
+    "cas": {
+     "at": [
+      -3.549,
+      38.343
+     ]
+    },
+    "almo": {
+     "at": [
+      -3.6,
+      38.25
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cas",
+     "type": "march",
+     "path": [
+      [
+       -4.033,
+       39.867
+      ],
+      [
+       -3.9,
+       39.0
+      ],
+      [
+       -3.549,
+       38.343
+      ]
+     ]
+    },
+    {
+     "unit": "almo",
+     "type": "march",
+     "path": [
+      [
+       -5.99,
+       37.389
+      ],
+      [
+       -5.08,
+       37.54
+      ],
+      [
+       -4.05,
+       38.04
+      ],
+      [
+       -3.6,
+       38.25
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1212,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     -4.0,
+     38.6
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Las Navas de Tolosa",
+     "wikidata": "Q219697",
+     "role": "decisive battle"
+    },
+    {
+     "name": "Kingdom of Castile",
+     "wikidata": "Q179293",
+     "role": "led the coalition",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Navarre",
+     "wikidata": "Q200262",
+     "role": "joined",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Aragon",
+     "wikidata": "Q199442",
+     "role": "joined",
+     "show": true
+    },
+    {
+     "name": "Almohad Caliphate",
+     "wikidata": "Q199688",
+     "role": "defeated",
+     "show": true
+    }
+   ],
+   "features": {
+    "ext-ne": {
+     "area": [
+      [
+       0.6218,
+       40.6482
+      ],
+      [
+       0.4924,
+       40.6324
+      ],
+      [
+       0.3716,
+       40.6712
+      ],
+      [
+       -1.0682,
+       41.5391
+      ],
+      [
+       -1.8695,
+       42.7371
+      ],
+      [
+       -1.8924,
+       42.8445
+      ],
+      [
+       -1.7881,
+       42.9657
+      ],
+      [
+       -1.5958,
+       42.9924
+      ],
+      [
+       2.8858,
+       42.1521
+      ],
+      [
+       3.005,
+       42.0951
+      ],
+      [
+       3.0606,
+       41.9984
+      ],
+      [
+       3.0339,
+       41.8951
+      ],
+      [
+       2.3233,
+       41.2406
+      ]
+     ]
+    },
+    "route-cas": {
+     "line": [
+      [
+       -3.7,
+       42.34
+      ],
+      [
+       -3.8067,
+       41.9926
+      ],
+      [
+       -3.9123,
+       41.6452
+      ],
+      [
+       -4.0167,
+       41.2976
+      ],
+      [
+       -4.12,
+       40.95
+      ],
+      [
+       -4.098,
+       40.6793
+      ],
+      [
+       -4.0761,
+       40.4085
+      ],
+      [
+       -4.0545,
+       40.1378
+      ],
+      [
+       -4.033,
+       39.867
+      ],
+      [
+       -3.9883,
+       39.578
+      ],
+      [
+       -3.944,
+       39.289
+      ],
+      [
+       -3.9,
+       39.0
+      ],
+      [
+       -3.7237,
+       38.6716
+      ],
+      [
+       -3.549,
+       38.343
+      ]
+     ]
+    },
+    "navas-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "aragon",
+   "title": "James I takes Majorca and Valencia",
+   "time": "1229–1238",
+   "narrative": "James I of Aragon, the Conqueror, turned the Crown of Aragon toward the sea and the Levant coast. A pact ratified at Tarragona on 28 August 1229 set up the invasion of Majorca; strong winds drove the fleet to the south of the island, where the king landed on the night of 10 September 1229, and the conquest ran to 1231. He then took the taifa of Valencia in three actions, ending with a siege from 22 April to 28 September 1238, when the emir Zayyan ibn Mardanish capitulated. By the Treaty of Corbeil in 1258 France renounced claims to Catalonia.",
+   "positions": {
+    "almo": {
+     "state": "hidden"
+    },
+    "por": {
+     "state": "hidden"
+    },
+    "ara": {
+     "at": [
+      -0.376,
+      39.47
+     ]
+    },
+    "arafleet": {
+     "at": [
+      2.482,
+      39.515
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ara",
+     "type": "march",
+     "path": [
+      [
+       -0.408,
+       42.138
+      ],
+      [
+       -0.881,
+       41.652
+      ],
+      [
+       -1.1,
+       40.35
+      ],
+      [
+       -0.376,
+       39.47
+      ]
+     ]
+    },
+    {
+     "unit": "arafleet",
+     "type": "sail",
+     "path": [
+      [
+       1.141,
+       41.076
+      ],
+      [
+       1.9,
+       40.3
+      ],
+      [
+       2.482,
+       39.515
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1229,
+    "month": 8,
+    "end": {
+     "year": 1238,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     1.0,
+     40.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Aragon",
+     "wikidata": "Q199442",
+     "role": "Crown of Aragon under James I",
+     "show": true
+    },
+    {
+     "name": "Valencia",
+     "wikidata": "Q8818",
+     "role": "taken 1238"
+    }
+   ],
+   "features": {
+    "ext-ne": {
+     "area": [
+      [
+       -0.2105,
+       39.3436
+      ],
+      [
+       -0.3783,
+       39.2901
+      ],
+      [
+       -0.5447,
+       39.346
+      ],
+      [
+       -1.3203,
+       40.2857
+      ],
+      [
+       -1.8916,
+       42.7866
+      ],
+      [
+       -1.8504,
+       42.9208
+      ],
+      [
+       -1.738,
+       42.9849
+      ],
+      [
+       -1.5958,
+       42.9924
+      ],
+      [
+       2.8858,
+       42.1521
+      ],
+      [
+       3.005,
+       42.0951
+      ],
+      [
+       3.0508,
+       42.0331
+      ],
+      [
+       3.0519,
+       41.928
+      ],
+      [
+       3.0075,
+       41.8655
+      ],
+      [
+       2.3423,
+       41.2529
+      ]
+     ]
+    },
+    "route-ara": {
+     "active": true,
+     "line": [
+      [
+       -0.549,
+       42.569
+      ],
+      [
+       -0.4783,
+       42.3535
+      ],
+      [
+       -0.408,
+       42.138
+      ],
+      [
+       -0.6454,
+       41.8952
+      ],
+      [
+       -0.881,
+       41.652
+      ],
+      [
+       -0.9366,
+       41.3265
+      ],
+      [
+       -0.9916,
+       41.0011
+      ],
+      [
+       -1.0461,
+       40.6755
+      ],
+      [
+       -1.1,
+       40.35
+      ],
+      [
+       -0.8566,
+       40.0572
+      ],
+      [
+       -0.6153,
+       39.7638
+      ],
+      [
+       -0.376,
+       39.47
+      ]
+     ]
+    },
+    "valencia-c": {
+     "active": true,
+     "state": "captured",
+     "by": "c"
+    }
+   }
+  },
+  {
+   "id": "seville",
+   "title": "Cordoba and Seville",
+   "time": "1236–1248",
+   "narrative": "With the Almohads in collapse, Ferdinand III of Castile and León struck deep into the Guadalquivir valley. His quick capture of Cordoba in 1236 ended Islamic rule in the old caliphal capital, which had lasted since 711, and sent a shock across the Muslim world. The siege of Seville ran from July 1247 to November 1248, sixteen months; it was the most complex operation of his reign and the last major operation of the early Reconquista. It also saw the first Castilian fleet of military weight, led by Ramon de Bonifaz.",
+   "positions": {
+    "arafleet": {
+     "state": "hidden"
+    },
+    "cas": {
+     "at": [
+      -5.99,
+      37.389
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cas",
+     "type": "march",
+     "path": [
+      [
+       -3.549,
+       38.343
+      ],
+      [
+       -4.05,
+       38.04
+      ],
+      [
+       -4.776,
+       37.885
+      ],
+      [
+       -5.08,
+       37.54
+      ],
+      [
+       -5.99,
+       37.389
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1236,
+    "end": {
+     "year": 1248,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -5.0,
+     38.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Castile",
+     "wikidata": "Q179293",
+     "role": "Ferdinand III's conquests",
+     "show": true
+    },
+    {
+     "name": "Córdoba",
+     "wikidata": "Q5818",
+     "role": "taken 1236"
+    },
+    {
+     "name": "Seville",
+     "wikidata": "Q8717",
+     "role": "taken 1248"
+    }
+   ],
+   "features": {
+    "ext-cl": {
+     "area": [
+      [
+       -5.8591,
+       37.1898
+      ],
+      [
+       -6.0132,
+       37.1649
+      ],
+      [
+       -6.1601,
+       37.2095
+      ],
+      [
+       -6.2312,
+       37.2717
+      ],
+      [
+       -6.2728,
+       37.3926
+      ],
+      [
+       -6.1571,
+       43.3658
+      ],
+      [
+       -6.0666,
+       43.5212
+      ],
+      [
+       -5.8523,
+       43.5868
+      ],
+      [
+       -5.6825,
+       43.552
+      ],
+      [
+       -3.5308,
+       42.527
+      ],
+      [
+       -3.4244,
+       42.4354
+      ],
+      [
+       -3.3976,
+       42.3165
+      ],
+      [
+       -3.7416,
+       39.8444
+      ],
+      [
+       -4.5025,
+       37.8226
+      ],
+      [
+       -4.6475,
+       37.6844
+      ]
+     ]
+    },
+    "route-cas": {
+     "line": [
+      [
+       -3.7,
+       42.34
+      ],
+      [
+       -3.8067,
+       41.9926
+      ],
+      [
+       -3.9123,
+       41.6452
+      ],
+      [
+       -4.0167,
+       41.2976
+      ],
+      [
+       -4.12,
+       40.95
+      ],
+      [
+       -4.098,
+       40.6793
+      ],
+      [
+       -4.0761,
+       40.4085
+      ],
+      [
+       -4.0545,
+       40.1378
+      ],
+      [
+       -4.033,
+       39.867
+      ],
+      [
+       -3.9883,
+       39.578
+      ],
+      [
+       -3.944,
+       39.289
+      ],
+      [
+       -3.9,
+       39.0
+      ],
+      [
+       -3.7237,
+       38.6716
+      ],
+      [
+       -3.549,
+       38.343
+      ],
+      [
+       -3.8,
+       38.1918
+      ],
+      [
+       -4.05,
+       38.04
+      ],
+      [
+       -4.4134,
+       37.9631
+      ],
+      [
+       -4.776,
+       37.885
+      ],
+      [
+       -4.9284,
+       37.7126
+      ],
+      [
+       -5.08,
+       37.54
+      ],
+      [
+       -5.3837,
+       37.4904
+      ],
+      [
+       -5.6871,
+       37.4401
+      ],
+      [
+       -5.99,
+       37.389
+      ]
+     ]
+    },
+    "cordoba-c": {
+     "active": true,
+     "state": "captured",
+     "by": "c"
+    },
+    "seville-c": {
+     "active": true,
+     "state": "captured",
+     "by": "c"
+    }
+   }
+  },
+  {
+   "id": "algarve",
+   "title": "The Algarve and a lone Granada",
+   "time": "1249–1252",
+   "narrative": "Portugal's part in the Reconquista ended with the definitive capture of the Algarve in 1249 under Afonso III, completing the coast down to the south. The neighbours settled their line only later: the Treaty of Alcanizes in 1297 fixed a permanent border with Castile. In the south only the Emirate of Granada, ruled by the Nasrid dynasty, remained under Muslim rule, and by 1252 it was a vassal state of Castile. It lasted another two and a half centuries.",
+   "positions": {
+    "por": {
+     "at": [
+      -7.935,
+      37.016
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "por",
+     "type": "march",
+     "path": [
+      [
+       -9.139,
+       38.722
+      ],
+      [
+       -8.512,
+       38.373
+      ],
+      [
+       -8.6,
+       37.6
+      ],
+      [
+       -7.935,
+       37.016
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1249,
+    "end": {
+     "year": 1252,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -5.5,
+     37.6
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "completed its conquest",
+     "show": true
+    },
+    {
+     "name": "Emirate of Granada",
+     "wikidata": "Q238445",
+     "role": "the last Muslim state",
+     "show": true
+    }
+   ],
+   "features": {
+    "ext-pt": {
+     "area": [
+      [
+       -7.7113,
+       37.0369
+      ],
+      [
+       -7.7348,
+       36.9338
+      ],
+      [
+       -7.8259,
+       36.8587
+      ],
+      [
+       -7.9539,
+       36.8368
+      ],
+      [
+       -8.1072,
+       36.9002
+      ],
+      [
+       -9.3598,
+       38.6705
+      ],
+      [
+       -9.3666,
+       38.7509
+      ],
+      [
+       -8.8455,
+       41.1799
+      ],
+      [
+       -8.7811,
+       41.2756
+      ],
+      [
+       -8.6554,
+       41.3266
+      ],
+      [
+       -8.4715,
+       41.2966
+      ],
+      [
+       -8.3736,
+       41.176
+      ],
+      [
+       -8.1952,
+       40.2328
+      ]
+     ]
+    },
+    "route-por": {
+     "line": [
+      [
+       -8.429,
+       40.211
+      ],
+      [
+       -8.5158,
+       39.8861
+      ],
+      [
+       -8.6018,
+       39.5611
+      ],
+      [
+       -8.687,
+       39.236
+      ],
+      [
+       -8.9138,
+       38.9792
+      ],
+      [
+       -9.139,
+       38.722
+      ],
+      [
+       -8.8247,
+       38.5479
+      ],
+      [
+       -8.512,
+       38.373
+      ],
+      [
+       -8.3658,
+       38.034
+      ],
+      [
+       -8.2209,
+       37.6949
+      ],
+      [
+       -8.0773,
+       37.3555
+      ],
+      [
+       -7.935,
+       37.016
+      ]
+     ]
+    },
+    "granada-r": {
+     "active": true,
+     "area": [
+      [
+       -5.5507,
+       35.8855
+      ],
+      [
+       -5.6471,
+       35.8825
+      ],
+      [
+       -5.7294,
+       35.9232
+      ],
+      [
+       -5.7624,
+       35.9685
+      ],
+      [
+       -5.7666,
+       36.0466
+      ],
+      [
+       -5.3185,
+       36.8009
+      ],
+      [
+       -5.2234,
+       36.8691
+      ],
+      [
+       -3.6068,
+       37.3122
+      ],
+      [
+       -3.5314,
+       37.3046
+      ],
+      [
+       -2.3998,
+       36.966
+      ],
+      [
+       -2.3077,
+       36.8979
+      ],
+      [
+       -2.2918,
+       36.8484
+      ],
+      [
+       -2.3129,
+       36.7742
+      ],
+      [
+       -2.4104,
+       36.7111
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "salado",
+   "title": "Rio Salado, 1340",
+   "time": "30 October 1340",
+   "narrative": "The Marinids of Morocco made a final attempt to win a foothold in the peninsula. Sultan Abu al-Hasan crossed the Strait in 1340 and, with Yusuf I of Granada, laid siege to Castilian Tarifa. On 30 October 1340 they met the allied armies of Alfonso XI of Castile and Afonso IV of Portugal by the Rio Salado near Tarifa, in a battle also called the battle of Tarifa. The Christian allies prevailed, the Marinids retreated to Africa, and no Muslim army invaded the peninsula again. Granada, without African help, survived as a tributary of Castile, whose kings preferred its parias to its conquest.",
+   "positions": {
+    "cas": {
+     "at": [
+      -5.66,
+      36.08
+     ]
+    },
+    "por": {
+     "at": [
+      -5.69,
+      36.11
+     ]
+    },
+    "mar": {
+     "at": [
+      -5.6,
+      36.045
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cas",
+     "type": "march",
+     "path": [
+      [
+       -5.99,
+       37.389
+      ],
+      [
+       -6.138,
+       36.682
+      ],
+      [
+       -5.66,
+       36.08
+      ]
+     ]
+    },
+    {
+     "unit": "por",
+     "type": "march",
+     "path": [
+      [
+       -7.935,
+       37.016
+      ],
+      [
+       -7.5,
+       37.3
+      ],
+      [
+       -5.99,
+       37.389
+      ],
+      [
+       -6.138,
+       36.682
+      ],
+      [
+       -5.69,
+       36.11
+      ]
+     ]
+    },
+    {
+     "unit": "mar",
+     "type": "landing",
+     "path": [
+      [
+       -5.356,
+       35.894
+      ],
+      [
+       -5.447,
+       36.131
+      ],
+      [
+       -5.6,
+       36.045
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1340,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     -6.0,
+     37.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Castile",
+     "wikidata": "Q179293",
+     "role": "Alfonso XI",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "Afonso IV",
+     "show": true
+    },
+    {
+     "name": "Emirate of Granada",
+     "wikidata": "Q238445",
+     "role": "allied with the Marinids",
+     "show": true
+    }
+   ],
+   "features": {
+    "salado-site": {
+     "active": true
+    },
+    "granada-r": {
+     "area": [
+      [
+       -5.3026,
+       36.0114
+      ],
+      [
+       -5.3977,
+       36.01
+      ],
+      [
+       -5.4548,
+       36.0331
+      ],
+      [
+       -5.4971,
+       36.0719
+      ],
+      [
+       -5.5198,
+       36.1466
+      ],
+      [
+       -5.3304,
+       36.7745
+      ],
+      [
+       -5.2801,
+       36.842
+      ],
+      [
+       -5.2234,
+       36.8691
+      ],
+      [
+       -3.6068,
+       37.3122
+      ],
+      [
+       -3.5314,
+       37.3046
+      ],
+      [
+       -2.3998,
+       36.966
+      ],
+      [
+       -2.3451,
+       36.9387
+      ],
+      [
+       -2.2964,
+       36.8726
+      ],
+      [
+       -2.3142,
+       36.7724
+      ],
+      [
+       -2.4139,
+       36.7103
+      ]
+     ]
+    },
+    "route-cas": {
+     "line": [
+      [
+       -3.7,
+       42.34
+      ],
+      [
+       -3.8067,
+       41.9926
+      ],
+      [
+       -3.9123,
+       41.6452
+      ],
+      [
+       -4.0167,
+       41.2976
+      ],
+      [
+       -4.12,
+       40.95
+      ],
+      [
+       -4.098,
+       40.6793
+      ],
+      [
+       -4.0761,
+       40.4085
+      ],
+      [
+       -4.0545,
+       40.1378
+      ],
+      [
+       -4.033,
+       39.867
+      ],
+      [
+       -3.9883,
+       39.578
+      ],
+      [
+       -3.944,
+       39.289
+      ],
+      [
+       -3.9,
+       39.0
+      ],
+      [
+       -3.7237,
+       38.6716
+      ],
+      [
+       -3.549,
+       38.343
+      ],
+      [
+       -3.8,
+       38.1918
+      ],
+      [
+       -4.05,
+       38.04
+      ],
+      [
+       -4.4134,
+       37.9631
+      ],
+      [
+       -4.776,
+       37.885
+      ],
+      [
+       -4.9284,
+       37.7126
+      ],
+      [
+       -5.08,
+       37.54
+      ],
+      [
+       -5.3837,
+       37.4904
+      ],
+      [
+       -5.6871,
+       37.4401
+      ],
+      [
+       -5.99,
+       37.389
+      ],
+      [
+       -6.0643,
+       37.0355
+      ],
+      [
+       -6.138,
+       36.682
+      ],
+      [
+       -5.8981,
+       36.3812
+      ],
+      [
+       -5.66,
+       36.08
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "granada",
+   "title": "The Granada War and the end",
+   "time": "1482 – 2 January 1492",
+   "narrative": "Ferdinand and Isabella, whose marriage joined Aragon and Castile in a union that grew into modern Spain, opened the war on the Emirate of Granada in 1482 and ended it on 2 January 1492, when the city surrendered. By one estimate the Muslims of Castile had numbered half a million; by 1492 some 100,000 had died or been enslaved, 200,000 had emigrated and 200,000 remained. The last emir, Muhammad XI (Boabdil), was given the Alpujarras and left for Fez. The Reconquista, as it later came to be called, closed with no Muslim ruler left in Iberia. Spanish forces were in Melilla by 1497.",
+   "positions": {
+    "mar": {
+     "state": "hidden"
+    },
+    "cas": {
+     "at": [
+      -3.59,
+      37.178
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cas",
+     "type": "march",
+     "path": [
+      [
+       -5.66,
+       36.08
+      ],
+      [
+       -5.167,
+       36.742
+      ],
+      [
+       -4.44,
+       36.74
+      ],
+      [
+       -3.59,
+       37.178
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1482,
+    "month": 2,
+    "end": {
+     "year": 1492,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -4.5,
+     37.3
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Granada War",
+     "wikidata": "Q1552718",
+     "role": "final campaign"
+    },
+    {
+     "name": "Emirate of Granada",
+     "wikidata": "Q238445",
+     "role": "the last Muslim state",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Castile",
+     "wikidata": "Q179293",
+     "role": "Isabella",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Aragon",
+     "wikidata": "Q199442",
+     "role": "Ferdinand II",
+     "show": true
+    },
+    {
+     "name": "Granada",
+     "wikidata": "Q8810",
+     "role": "surrendered 1492"
+    }
+   ],
+   "features": {
+    "route-cas": {
+     "line": [
+      [
+       -3.7,
+       42.34
+      ],
+      [
+       -3.8067,
+       41.9926
+      ],
+      [
+       -3.9123,
+       41.6452
+      ],
+      [
+       -4.0167,
+       41.2976
+      ],
+      [
+       -4.12,
+       40.95
+      ],
+      [
+       -4.098,
+       40.6793
+      ],
+      [
+       -4.0761,
+       40.4085
+      ],
+      [
+       -4.0545,
+       40.1378
+      ],
+      [
+       -4.033,
+       39.867
+      ],
+      [
+       -3.9883,
+       39.578
+      ],
+      [
+       -3.944,
+       39.289
+      ],
+      [
+       -3.9,
+       39.0
+      ],
+      [
+       -3.7237,
+       38.6716
+      ],
+      [
+       -3.549,
+       38.343
+      ],
+      [
+       -3.8,
+       38.1918
+      ],
+      [
+       -4.05,
+       38.04
+      ],
+      [
+       -4.4134,
+       37.9631
+      ],
+      [
+       -4.776,
+       37.885
+      ],
+      [
+       -4.9284,
+       37.7126
+      ],
+      [
+       -5.08,
+       37.54
+      ],
+      [
+       -5.3837,
+       37.4904
+      ],
+      [
+       -5.6871,
+       37.4401
+      ],
+      [
+       -5.99,
+       37.389
+      ],
+      [
+       -6.0643,
+       37.0355
+      ],
+      [
+       -6.138,
+       36.682
+      ],
+      [
+       -5.9593,
+       36.4593
+      ],
+      [
+       -5.7817,
+       36.2363
+      ],
+      [
+       -5.605,
+       36.013
+      ],
+      [
+       -5.4599,
+       36.2562
+      ],
+      [
+       -5.3139,
+       36.4992
+      ],
+      [
+       -5.167,
+       36.742
+      ],
+      [
+       -4.8035,
+       36.7416
+      ],
+      [
+       -4.44,
+       36.74
+      ],
+      [
+       -4.1578,
+       36.8867
+      ],
+      [
+       -3.8744,
+       37.0327
+      ],
+      [
+       -3.59,
+       37.178
+      ]
+     ]
+    },
+    "granada-c": {
+     "active": true,
+     "state": "captured",
+     "by": "c"
+    },
+    "granada-r": {
+     "state": "contested",
+     "area": [
+      [
+       -4.4277,
+       36.6055
+      ],
+      [
+       -5.2003,
+       36.6098
+      ],
+      [
+       -5.3085,
+       36.669
+      ],
+      [
+       -5.331,
+       36.7725
+      ],
+      [
+       -5.3032,
+       36.8213
+      ],
+      [
+       -5.2234,
+       36.8691
+      ],
+      [
+       -3.6068,
+       37.3122
+      ],
+      [
+       -3.5314,
+       37.3046
+      ],
+      [
+       -2.3998,
+       36.966
+      ],
+      [
+       -2.3229,
+       36.9186
+      ],
+      [
+       -2.2959,
+       36.8711
+      ],
+      [
+       -2.3018,
+       36.7936
+      ],
+      [
+       -2.3356,
+       36.749
+      ],
+      [
+       -2.4511,
+       36.7053
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

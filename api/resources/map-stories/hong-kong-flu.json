@@ -1,0 +1,3051 @@
+{
+ "schema": 3,
+ "slug": "hong-kong-flu",
+ "kind": "epidemic",
+ "entity": {
+  "name": "Hong Kong flu",
+  "wikidata": "Q1069785"
+ },
+ "title": "Hong Kong flu, 1968-1972",
+ "date_label": "1968-1972",
+ "year": 1968,
+ "period": {
+  "start": {
+   "year": 1968,
+   "month": 7
+  },
+  "end": {
+   "year": 1972,
+   "month": 6
+  }
+ },
+ "camera": {
+  "center": [
+   100.0,
+   25.0
+  ],
+  "zoom": 2.2
+ },
+ "intro": "The Hong Kong flu was an H3N2 influenza pandemic of 1968 to 1970 that killed, by World Health Organization estimates, between one and four million people. It descended from the H2N2 virus of the 1957 Asian flu through antigenic shift, picking up a new hemagglutinin gene and a PB1 gene from an avian virus. The first recorded cases came in British Hong Kong on 13 July 1968, though mainland epidemics may have preceded them. By September it had reached Southeast Asia, India, northern Australia, Europe and the United States; a ship from Singapore landed suspected cases at Madras, and servicemen brought it home from Vietnam. Unlike 1957, many countries saw only mild first epidemics; in Britain, France and Japan the second winter, 1969 to 1970, was the worse one, as was Australia's second season in 1970. This replay follows the spread by season, and ends with the drifted variant of 1971 and 1972.",
+ "outcome": "Its death rate was lower than in most 20th-century pandemics, but the H3N2 virus displaced H2N2 and still circulates as a seasonal flu.",
+ "uncertainty": "The China origin, the shaded regions, and both sea lanes (Hong Kong to Singapore, Singapore to Madras) are reconstructions; how the virus reached Singapore is not recorded. The Pacific crossing is not drawn. Death toll estimates differ: one to four million (WHO, Encyclopaedia Britannica) or one million (US CDC). City points are modern coordinates, and Manila, Saigon and Darwin stand in for the Philippines, South Vietnam and the Northern Territory; regions are rough hulls around named places. The article says the virus had probably reached India before the Rajula docked; seasonal influenza B in Japan blurs that wave.",
+ "legend": [
+  {
+   "swatch": "#dc2626",
+   "label": "Area affected (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Sea lane (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hong Kong flu - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong_flu",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "v",
+   "name": "H3N2 virus",
+   "color": "#dc2626"
+  }
+ ],
+ "units": [
+  {
+   "id": "carriers",
+   "side": "v",
+   "kind": "group",
+   "label": "Spread from Hong Kong (means not recorded)"
+  },
+  {
+   "id": "ship",
+   "side": "v",
+   "kind": "merchant_ship",
+   "label": "S.S. Rajula"
+  },
+  {
+   "id": "troops",
+   "side": "v",
+   "kind": "group",
+   "label": "Servicemen in Vietnam"
+  },
+  {
+   "id": "troops-us",
+   "side": "v",
+   "kind": "group",
+   "label": "Servicemen home in the US"
+  }
+ ],
+ "features": [
+  {
+   "id": "hongkong",
+   "kind": "outbreak",
+   "label": "Hong Kong",
+   "at": [
+    114.16,
+    22.28
+   ],
+   "active": false,
+   "entity": {
+    "name": "British Hong Kong",
+    "wikidata": "Q1054923"
+   }
+  },
+  {
+   "id": "singapore",
+   "kind": "port",
+   "label": "Singapore",
+   "at": [
+    103.82,
+    1.35
+   ],
+   "active": false,
+   "entity": {
+    "name": "Singapore",
+    "wikidata": "Q334"
+   }
+  },
+  {
+   "id": "manila",
+   "kind": "port",
+   "label": "Manila",
+   "at": [
+    120.98,
+    14.6
+   ],
+   "active": false,
+   "entity": {
+    "name": "Manila"
+   }
+  },
+  {
+   "id": "saigon",
+   "kind": "port",
+   "label": "Saigon",
+   "at": [
+    106.695,
+    10.777
+   ],
+   "active": false,
+   "entity": {
+    "name": "Saigon"
+   }
+  },
+  {
+   "id": "madras",
+   "kind": "port",
+   "label": "Madras",
+   "at": [
+    80.27,
+    13.08
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chennai"
+   }
+  },
+  {
+   "id": "bombay",
+   "kind": "port",
+   "label": "Bombay",
+   "at": [
+    72.88,
+    19.08
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mumbai"
+   }
+  },
+  {
+   "id": "coonoor",
+   "kind": "outbreak",
+   "label": "Coonoor",
+   "at": [
+    76.8,
+    11.35
+   ],
+   "active": false,
+   "entity": {
+    "name": "Coonoor"
+   }
+  },
+  {
+   "id": "darwin",
+   "kind": "port",
+   "label": "Darwin",
+   "at": [
+    130.84,
+    -12.46
+   ],
+   "active": false,
+   "entity": {
+    "name": "Darwin"
+   }
+  },
+  {
+   "id": "melbourne",
+   "kind": "city",
+   "label": "Melbourne",
+   "at": [
+    144.963,
+    -37.814
+   ],
+   "active": false,
+   "entity": {
+    "name": "Melbourne",
+    "wikidata": "Q3141"
+   }
+  },
+  {
+   "id": "tokyo",
+   "kind": "city",
+   "label": "Tokyo",
+   "at": [
+    139.69,
+    35.69
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tokyo"
+   }
+  },
+  {
+   "id": "london",
+   "kind": "city",
+   "label": "London",
+   "at": [
+    -0.13,
+    51.51
+   ],
+   "active": false,
+   "entity": {
+    "name": "London"
+   }
+  },
+  {
+   "id": "birmingham",
+   "kind": "city",
+   "label": "Birmingham",
+   "at": [
+    -1.9,
+    52.48
+   ],
+   "active": false,
+   "entity": {
+    "name": "Birmingham"
+   }
+  },
+  {
+   "id": "lewis",
+   "kind": "outbreak",
+   "label": "Isle of Lewis",
+   "at": [
+    -6.6,
+    58.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Isle of Lewis"
+   }
+  },
+  {
+   "id": "atlanta",
+   "kind": "outbreak",
+   "label": "Atlanta",
+   "at": [
+    -84.39,
+    33.75
+   ],
+   "active": false,
+   "entity": {
+    "name": "Atlanta"
+   }
+  },
+  {
+   "id": "san-diego",
+   "kind": "outbreak",
+   "label": "San Diego",
+   "at": [
+    -117.16,
+    32.72
+   ],
+   "active": false,
+   "entity": {
+    "name": "San Diego"
+   }
+  },
+  {
+   "id": "new-york",
+   "kind": "city",
+   "label": "New York",
+   "at": [
+    -74.0,
+    40.71
+   ],
+   "active": false,
+   "entity": {
+    "name": "New York City"
+   }
+  },
+  {
+   "id": "chicago",
+   "kind": "city",
+   "label": "Chicago",
+   "at": [
+    -87.63,
+    41.88
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chicago"
+   }
+  },
+  {
+   "id": "route-asia",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Hong Kong to Singapore (path and means not recorded)",
+   "line": [
+    [
+     114.16,
+     22.28
+    ],
+    [
+     113.8424,
+     21.5274
+    ],
+    [
+     113.528,
+     20.7741
+    ],
+    [
+     113.2167,
+     20.0203
+    ],
+    [
+     112.9084,
+     19.266
+    ],
+    [
+     112.603,
+     18.5111
+    ],
+    [
+     112.3002,
+     17.7558
+    ],
+    [
+     112.0,
+     17.0
+    ],
+    [
+     111.6235,
+     16.1845
+    ],
+    [
+     111.2501,
+     15.3684
+    ],
+    [
+     110.8797,
+     14.5517
+    ],
+    [
+     110.5119,
+     13.7344
+    ],
+    [
+     110.1468,
+     12.9165
+    ],
+    [
+     109.784,
+     12.0981
+    ],
+    [
+     109.4234,
+     11.2793
+    ],
+    [
+     109.0649,
+     10.46
+    ],
+    [
+     108.7082,
+     9.6404
+    ],
+    [
+     108.3533,
+     8.8204
+    ],
+    [
+     108.0,
+     8.0
+    ],
+    [
+     107.596,
+     7.2511
+    ],
+    [
+     107.1932,
+     6.5018
+    ],
+    [
+     106.7917,
+     5.7522
+    ],
+    [
+     106.3913,
+     5.0023
+    ],
+    [
+     105.9917,
+     4.2522
+    ],
+    [
+     105.593,
+     3.5019
+    ],
+    [
+     105.1949,
+     2.7514
+    ],
+    [
+     104.7973,
+     2.0007
+    ],
+    [
+     104.4,
+     1.25
+    ],
+    [
+     103.82,
+     1.35
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-india",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "S.S. Rajula, Singapore to Madras (lane reconstructed)",
+   "line": [
+    [
+     103.82,
+     1.35
+    ],
+    [
+     103.6,
+     1.15
+    ],
+    [
+     102.9504,
+     1.5128
+    ],
+    [
+     102.3005,
+     1.8755
+    ],
+    [
+     101.6504,
+     2.2379
+    ],
+    [
+     101.0,
+     2.6
+    ],
+    [
+     100.4509,
+     3.1005
+    ],
+    [
+     99.9012,
+     3.6007
+    ],
+    [
+     99.3509,
+     4.1005
+    ],
+    [
+     98.8,
+     4.6
+    ],
+    [
+     98.0345,
+     5.0676
+    ],
+    [
+     97.2678,
+     5.5343
+    ],
+    [
+     96.5,
+     6.0
+    ],
+    [
+     95.6502,
+     6.1007
+    ],
+    [
+     94.8,
+     6.2
+    ],
+    [
+     94.0036,
+     6.4159
+    ],
+    [
+     93.2066,
+     6.6305
+    ],
+    [
+     92.4089,
+     6.8439
+    ],
+    [
+     91.6104,
+     7.056
+    ],
+    [
+     90.8113,
+     7.2667
+    ],
+    [
+     90.0114,
+     7.476
+    ],
+    [
+     89.2107,
+     7.6838
+    ],
+    [
+     88.4092,
+     7.8902
+    ],
+    [
+     87.607,
+     8.095
+    ],
+    [
+     86.8039,
+     8.2983
+    ],
+    [
+     86.0,
+     8.5
+    ],
+    [
+     85.3715,
+     9.0138
+    ],
+    [
+     84.7412,
+     9.5265
+    ],
+    [
+     84.1089,
+     10.0381
+    ],
+    [
+     83.4747,
+     10.5485
+    ],
+    [
+     82.8384,
+     11.0576
+    ],
+    [
+     82.1999,
+     11.5654
+    ],
+    [
+     81.5591,
+     12.0717
+    ],
+    [
+     80.9158,
+     12.5766
+    ],
+    [
+     80.27,
+     13.08
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "china",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Suspected earlier outbreaks in China",
+   "area": [
+    [
+     114.4276,
+     23.1679
+    ],
+    [
+     114.2487,
+     22.5551
+    ],
+    [
+     113.7305,
+     22.1421
+    ],
+    [
+     113.2822,
+     22.0518
+    ],
+    [
+     112.625,
+     22.2284
+    ],
+    [
+     103.0855,
+     30.0047
+    ],
+    [
+     102.8168,
+     30.6265
+    ],
+    [
+     102.4977,
+     36.011
+    ],
+    [
+     102.5644,
+     36.4095
+    ],
+    [
+     102.9894,
+     36.9013
+    ],
+    [
+     112.263,
+     38.9244
+    ],
+    [
+     113.052,
+     38.8748
+    ],
+    [
+     113.6707,
+     38.4929
+    ],
+    [
+     113.9147,
+     37.9072
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "hk-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Hong Kong outbreak",
+   "area": [
+    [
+     114.1337,
+     22.5738
+    ],
+    [
+     114.2583,
+     22.6354
+    ],
+    [
+     114.399,
+     22.6226
+    ],
+    [
+     114.5082,
+     22.5396
+    ],
+    [
+     114.549,
+     22.4147
+    ],
+    [
+     114.4775,
+     22.2558
+    ],
+    [
+     114.295,
+     22.0931
+    ],
+    [
+     114.1602,
+     22.0552
+    ],
+    [
+     113.9885,
+     22.1208
+    ],
+    [
+     113.917,
+     22.2797
+    ],
+    [
+     113.9577,
+     22.4046
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "sea-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Singapore and Malaysia, August 1968",
+   "area": [
+    [
+     100.8219,
+     2.1068
+    ],
+    [
+     100.3933,
+     2.7625
+    ],
+    [
+     100.505,
+     3.7886
+    ],
+    [
+     101.0656,
+     4.3365
+    ],
+    [
+     102.0969,
+     4.4263
+    ],
+    [
+     104.8744,
+     2.1919
+    ],
+    [
+     105.1163,
+     1.7245
+    ],
+    [
+     105.1059,
+     0.9416
+    ],
+    [
+     104.4408,
+     0.1524
+    ],
+    [
+     103.4124,
+     0.0642
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "indochina-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Vietnam and Thailand",
+   "area": [
+    [
+     107.8847,
+     10.7749
+    ],
+    [
+     107.6673,
+     10.1043
+    ],
+    [
+     107.3168,
+     9.7807
+    ],
+    [
+     106.6241,
+     9.6102
+    ],
+    [
+     106.1604,
+     9.7335
+    ],
+    [
+     99.777,
+     12.8172
+    ],
+    [
+     99.3573,
+     13.386
+    ],
+    [
+     99.3464,
+     14.0861
+    ],
+    [
+     99.5764,
+     14.5009
+    ],
+    [
+     100.1867,
+     14.8781
+    ],
+    [
+     106.411,
+     16.41
+    ],
+    [
+     107.1321,
+     16.3644
+    ],
+    [
+     107.6972,
+     15.9332
+    ],
+    [
+     107.8838,
+     15.5032
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "india-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "India",
+   "area": [
+    [
+     77.4309,
+     10.152
+    ],
+    [
+     76.3654,
+     10.0705
+    ],
+    [
+     75.5619,
+     10.7655
+    ],
+    [
+     71.5092,
+     18.7161
+    ],
+    [
+     71.6274,
+     19.7305
+    ],
+    [
+     72.2129,
+     20.2737
+    ],
+    [
+     73.0226,
+     20.4211
+    ],
+    [
+     73.7845,
+     20.1229
+    ],
+    [
+     81.5132,
+     13.6762
+    ],
+    [
+     81.5812,
+     12.649
+    ],
+    [
+     81.1164,
+     12.0139
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "nt-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Northern Territory",
+   "area": [
+    [
+     131.641,
+     -17.7178
+    ],
+    [
+     131.0614,
+     -18.0148
+    ],
+    [
+     130.406,
+     -17.9532
+    ],
+    [
+     130.0391,
+     -17.7182
+    ],
+    [
+     129.7325,
+     -17.1643
+    ],
+    [
+     129.7572,
+     -12.2467
+    ],
+    [
+     130.0626,
+     -11.6941
+    ],
+    [
+     130.6294,
+     -11.4007
+    ],
+    [
+     131.4574,
+     -11.5658
+    ],
+    [
+     134.2144,
+     -13.3576
+    ],
+    [
+     134.6921,
+     -14.0364
+    ],
+    [
+     134.5388,
+     -14.8453
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "japan-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Japan",
+   "area": [
+    [
+     135.825,
+     33.8319
+    ],
+    [
+     134.9993,
+     33.8916
+    ],
+    [
+     134.5459,
+     34.254
+    ],
+    [
+     134.4469,
+     34.9373
+    ],
+    [
+     134.9691,
+     35.4773
+    ],
+    [
+     139.6157,
+     36.5872
+    ],
+    [
+     140.2482,
+     36.4679
+    ],
+    [
+     140.6875,
+     36.0845
+    ],
+    [
+     140.7351,
+     35.3975
+    ],
+    [
+     140.1761,
+     34.8831
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "us-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "United States",
+   "area": [
+    [
+     -71.8534,
+     39.1965
+    ],
+    [
+     -83.3491,
+     31.6805
+    ],
+    [
+     -84.728,
+     31.5233
+    ],
+    [
+     -116.671,
+     30.5653
+    ],
+    [
+     -118.6708,
+     30.8971
+    ],
+    [
+     -119.7839,
+     32.3291
+    ],
+    [
+     -119.5821,
+     33.6275
+    ],
+    [
+     -118.4996,
+     34.6111
+    ],
+    [
+     -88.2911,
+     44.0743
+    ],
+    [
+     -73.4075,
+     42.896
+    ],
+    [
+     -71.8819,
+     42.2931
+    ],
+    [
+     -71.0339,
+     40.7479
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "uk-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Britain",
+   "area": [
+    [
+     0.8581,
+     52.1703
+    ],
+    [
+     1.2844,
+     51.7026
+    ],
+    [
+     1.2019,
+     51.1686
+    ],
+    [
+     0.6548,
+     50.7575
+    ],
+    [
+     -0.1598,
+     50.6109
+    ],
+    [
+     -4.2574,
+     51.1194
+    ],
+    [
+     -4.9158,
+     51.4307
+    ],
+    [
+     -5.1995,
+     51.9161
+    ],
+    [
+     -5.0043,
+     52.4182
+    ],
+    [
+     -4.6268,
+     52.6783
+    ],
+    [
+     -1.962,
+     53.3785
+    ],
+    [
+     -1.1452,
+     53.2554
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "europe-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Europe and USSR",
+   "area": [
+    [
+     4.3739,
+     46.5401
+    ],
+    [
+     1.3679,
+     46.249
+    ],
+    [
+     -1.1126,
+     47.4647
+    ],
+    [
+     -4.3422,
+     50.9418
+    ],
+    [
+     -4.2453,
+     52.4265
+    ],
+    [
+     -2.8235,
+     53.6459
+    ],
+    [
+     38.0795,
+     58.4074
+    ],
+    [
+     40.8369,
+     57.7724
+    ],
+    [
+     42.4171,
+     55.8844
+    ],
+    [
+     41.653,
+     54.3723
+    ],
+    [
+     38.7626,
+     53.1646
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "africa-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Africa (reported countries)",
+   "area": [
+    [
+     [
+      18.0497,
+      -34.9536
+     ],
+     [
+      17.274,
+      -34.4355
+     ],
+     [
+      17.1265,
+      -33.8244
+     ],
+     [
+      17.5883,
+      -33.0969
+     ],
+     [
+      27.1928,
+      -25.4377
+     ],
+     [
+      28.027,
+      -25.1211
+     ],
+     [
+      28.8683,
+      -25.42
+     ],
+     [
+      32.1419,
+      -29.3982
+     ],
+     [
+      32.2508,
+      -30.0243
+     ],
+     [
+      31.9333,
+      -30.5954
+     ],
+     [
+      18.8117,
+      -34.9467
+     ]
+    ],
+    [
+     [
+      40.2697,
+      -8.2959
+     ],
+     [
+      39.2552,
+      -8.5862
+     ],
+     [
+      38.249,
+      -8.2535
+     ],
+     [
+      31.2772,
+      -0.8881
+     ],
+     [
+      30.8279,
+      -0.0384
+     ],
+     [
+      29.2195,
+      29.9462
+     ],
+     [
+      29.7245,
+      31.2521
+     ],
+     [
+      30.7492,
+      31.7883
+     ],
+     [
+      32.3121,
+      31.5627
+     ],
+     [
+      33.2184,
+      30.4259
+     ],
+     [
+      41.0333,
+      -6.4316
+     ],
+     [
+      40.9394,
+      -7.484
+     ]
+    ],
+    [
+     [
+      -18.6215,
+      15.4249
+     ],
+     [
+      -18.0003,
+      15.9302
+     ],
+     [
+      -17.1906,
+      16.0156
+     ],
+     [
+      -16.4699,
+      15.6517
+     ],
+     [
+      -15.4282,
+      14.2041
+     ],
+     [
+      -15.2193,
+      13.1919
+     ],
+     [
+      -15.8052,
+      12.3322
+     ],
+     [
+      -16.84,
+      12.1251
+     ],
+     [
+      -17.5503,
+      12.4879
+     ],
+     [
+      -18.5975,
+      13.9263
+     ],
+     [
+      -18.8444,
+      14.672
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "aus-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Eastern Australia",
+   "area": [
+    [
+     145.9801,
+     -38.899
+    ],
+    [
+     145.0039,
+     -39.1614
+    ],
+    [
+     144.0127,
+     -38.9386
+    ],
+    [
+     143.372,
+     -38.3132
+    ],
+    [
+     143.4169,
+     -37.2569
+    ],
+    [
+     151.7404,
+     -26.7663
+    ],
+    [
+     152.419,
+     -26.2378
+    ],
+    [
+     153.5993,
+     -26.2203
+    ],
+    [
+     154.2947,
+     -26.7282
+    ],
+    [
+     154.5477,
+     -27.5004
+    ],
+    [
+     152.6776,
+     -34.4575
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  }
+ ],
+ "steps": [
+  {
+   "id": "hong-kong",
+   "title": "A cough in the colony",
+   "time": "July 1968",
+   "narrative": "The first recorded cases appeared in British Hong Kong on 13 July 1968. Two days earlier a Hong Kong paper had reported respiratory illness in Guangdong, and later accounts pointed to epidemics in Sichuan, Gansu, Shaanxi and Shanxi that spring. With little laboratory evidence from those outbreaks and strained relations between Chinese and foreign health authorities, nobody could confirm that the Hong Kong virus was behind them. In the colony the outbreak peaked within two weeks, lasted about six, and reached some 500,000 people, roughly 15 percent of the population, with mild symptoms and few deaths.",
+   "positions": {
+    "carriers": {
+     "at": [
+      114.16,
+      22.28
+     ]
+    }
+   },
+   "date": {
+    "year": 1968,
+    "month": 7,
+    "end": {
+     "year": 1968,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     112.0,
+     25.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "British Hong Kong",
+     "wikidata": "Q1054923",
+     "role": "first recorded outbreak",
+     "show": true
+    },
+    {
+     "name": "People's Republic of China",
+     "wikidata": "Q148",
+     "role": "suspected earlier outbreaks",
+     "show": true
+    }
+   ],
+   "features": {
+    "china": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       114.4276,
+       23.1679
+      ],
+      [
+       114.2487,
+       22.5551
+      ],
+      [
+       113.7305,
+       22.1421
+      ],
+      [
+       113.2822,
+       22.0518
+      ],
+      [
+       112.625,
+       22.2284
+      ],
+      [
+       103.0855,
+       30.0047
+      ],
+      [
+       102.8168,
+       30.6265
+      ],
+      [
+       102.4977,
+       36.011
+      ],
+      [
+       102.5644,
+       36.4095
+      ],
+      [
+       102.9894,
+       36.9013
+      ],
+      [
+       112.263,
+       38.9244
+      ],
+      [
+       113.052,
+       38.8748
+      ],
+      [
+       113.6707,
+       38.4929
+      ],
+      [
+       113.9147,
+       37.9072
+      ]
+     ]
+    },
+    "hk-area": {
+     "active": true,
+     "state": "peak",
+     "area": [
+      [
+       114.1337,
+       22.5738
+      ],
+      [
+       114.2583,
+       22.6354
+      ],
+      [
+       114.399,
+       22.6226
+      ],
+      [
+       114.5082,
+       22.5396
+      ],
+      [
+       114.549,
+       22.4147
+      ],
+      [
+       114.4775,
+       22.2558
+      ],
+      [
+       114.295,
+       22.0931
+      ],
+      [
+       114.1602,
+       22.0552
+      ],
+      [
+       113.9885,
+       22.1208
+      ],
+      [
+       113.917,
+       22.2797
+      ],
+      [
+       113.9577,
+       22.4046
+      ]
+     ]
+    },
+    "hongkong": {
+     "active": true,
+     "state": "infected"
+    }
+   }
+  },
+  {
+   "id": "se-asia",
+   "title": "Singapore, the Philippines, Malaysia",
+   "time": "August 1968",
+   "narrative": "By 13 August virologists saw that the Hong Kong strains differed markedly from earlier influenza, and on 16 August the World Health Organization warned of worldwide spread. An influenza-like outbreak in Singapore in the second week of August was the first sign beyond the colony. Around then the Philippines and Malaysia also reported outbreaks, and before the month was out an epidemic was under way in the Republic of Vietnam. Before the end of July the South China Morning Post had already said the colony had served, unwillingly, as \"an entrepot for a sneeze\".",
+   "positions": {
+    "carriers": {
+     "at": [
+      103.82,
+      1.35
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "carriers",
+     "type": "spread",
+     "path": [
+      [
+       114.16,
+       22.28
+      ],
+      [
+       112.0,
+       17.0
+      ],
+      [
+       108.0,
+       8.0
+      ],
+      [
+       104.4,
+       1.25
+      ],
+      [
+       103.82,
+       1.35
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1968,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     112.0,
+     12.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Singapore",
+     "wikidata": "Q334",
+     "role": "first spread outside Hong Kong",
+     "show": true
+    },
+    {
+     "name": "Republic of the Philippines",
+     "wikidata": "Q928",
+     "role": "outbreak"
+    },
+    {
+     "name": "Federation of Malaysia",
+     "wikidata": "Q833",
+     "role": "outbreak"
+    }
+   ],
+   "features": {
+    "route-asia": {
+     "active": true,
+     "line": [
+      [
+       114.16,
+       22.28
+      ],
+      [
+       113.8424,
+       21.5274
+      ],
+      [
+       113.528,
+       20.7741
+      ],
+      [
+       113.2167,
+       20.0203
+      ],
+      [
+       112.9084,
+       19.266
+      ],
+      [
+       112.603,
+       18.5111
+      ],
+      [
+       112.3002,
+       17.7558
+      ],
+      [
+       112.0,
+       17.0
+      ],
+      [
+       111.6235,
+       16.1845
+      ],
+      [
+       111.2501,
+       15.3684
+      ],
+      [
+       110.8797,
+       14.5517
+      ],
+      [
+       110.5119,
+       13.7344
+      ],
+      [
+       110.1468,
+       12.9165
+      ],
+      [
+       109.784,
+       12.0981
+      ],
+      [
+       109.4234,
+       11.2793
+      ],
+      [
+       109.0649,
+       10.46
+      ],
+      [
+       108.7082,
+       9.6404
+      ],
+      [
+       108.3533,
+       8.8204
+      ],
+      [
+       108.0,
+       8.0
+      ],
+      [
+       107.596,
+       7.2511
+      ],
+      [
+       107.1932,
+       6.5018
+      ],
+      [
+       106.7917,
+       5.7522
+      ],
+      [
+       106.3913,
+       5.0023
+      ],
+      [
+       105.9917,
+       4.2522
+      ],
+      [
+       105.593,
+       3.5019
+      ],
+      [
+       105.1949,
+       2.7514
+      ],
+      [
+       104.7973,
+       2.0007
+      ],
+      [
+       104.4,
+       1.25
+      ],
+      [
+       103.82,
+       1.35
+      ]
+     ]
+    },
+    "sea-area": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       100.8219,
+       2.1068
+      ],
+      [
+       100.3933,
+       2.7625
+      ],
+      [
+       100.505,
+       3.7886
+      ],
+      [
+       101.0656,
+       4.3365
+      ],
+      [
+       102.0969,
+       4.4263
+      ],
+      [
+       104.8744,
+       2.1919
+      ],
+      [
+       105.1163,
+       1.7245
+      ],
+      [
+       105.1059,
+       0.9416
+      ],
+      [
+       104.4408,
+       0.1524
+      ],
+      [
+       103.4124,
+       0.0642
+      ]
+     ]
+    },
+    "singapore": {
+     "active": true,
+     "state": "infected"
+    },
+    "manila": {
+     "active": true,
+     "state": "infected"
+    },
+    "hk-area": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "vietnam",
+   "title": "Epidemic in South Vietnam",
+   "time": "Late August 1968",
+   "narrative": "Before the end of August an epidemic was running in the Republic of Vietnam. Troops returning from the war there would carry the virus into the United States the next month. Thailand followed in September, along with India, northern Australia and Europe. So far the pandemic resembled that of 1957, which had spread unchecked through spring and summer and was worldwide by October. Within a few months the two diverged: after September there was little sign of spread into new areas, despite repeated importations.",
+   "positions": {
+    "carriers": {
+     "state": "hidden"
+    },
+    "troops": {
+     "at": [
+      106.695,
+      10.777
+     ]
+    }
+   },
+   "date": {
+    "year": 1968,
+    "month": 8,
+    "end": {
+     "year": 1968,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     108.0,
+     12.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Republic of Vietnam",
+     "wikidata": "Q180573",
+     "role": "epidemic",
+     "show": true
+    },
+    {
+     "name": "Thailand",
+     "wikidata": "Q869",
+     "role": "outbreak"
+    },
+    {
+     "name": "1957 Asian influenza pandemic",
+     "wikidata": "Q1434550",
+     "role": "comparison"
+    }
+   ],
+   "features": {
+    "saigon": {
+     "active": true,
+     "state": "infected"
+    },
+    "indochina-area": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       107.8847,
+       10.7749
+      ],
+      [
+       107.6673,
+       10.1043
+      ],
+      [
+       107.3168,
+       9.7807
+      ],
+      [
+       106.6241,
+       9.6102
+      ],
+      [
+       106.1604,
+       9.7335
+      ],
+      [
+       99.777,
+       12.8172
+      ],
+      [
+       99.3573,
+       13.386
+      ],
+      [
+       99.3464,
+       14.0861
+      ],
+      [
+       99.5764,
+       14.5009
+      ],
+      [
+       100.1867,
+       14.8781
+      ],
+      [
+       106.411,
+       16.41
+      ],
+      [
+       107.1321,
+       16.3644
+      ],
+      [
+       107.6972,
+       15.9332
+      ],
+      [
+       107.8838,
+       15.5032
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "india",
+   "title": "The Rajula docks at Madras",
+   "time": "September 1968",
+   "narrative": "On 8 September the ship S.S. Rajula reached Madras from Singapore with 16 suspected cases on board, some confirmed as the pandemic virus. Hospitals reported eight typical cases the next day and 7,661 by 17 September, falling to 68 by 31 October. It then crossed Madras State, while Bombay had a moderate epidemic from the second week of September. Strains found at Coonoor and Ooty in late August suggest the virus may already have been present.",
+   "positions": {
+    "troops": {
+     "state": "hidden"
+    },
+    "ship": {
+     "at": [
+      80.27,
+      13.08
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ship",
+     "type": "sail",
+     "path": [
+      [
+       103.82,
+       1.35
+      ],
+      [
+       103.6,
+       1.15
+      ],
+      [
+       101.0,
+       2.6
+      ],
+      [
+       98.8,
+       4.6
+      ],
+      [
+       96.5,
+       6.0
+      ],
+      [
+       94.8,
+       6.2
+      ],
+      [
+       86.0,
+       8.5
+      ],
+      [
+       80.27,
+       13.08
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1968,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     82.0,
+     14.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "role": "epidemic in Madras State and Bombay",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-india": {
+     "active": true,
+     "line": [
+      [
+       103.82,
+       1.35
+      ],
+      [
+       103.6,
+       1.15
+      ],
+      [
+       102.9504,
+       1.5128
+      ],
+      [
+       102.3005,
+       1.8755
+      ],
+      [
+       101.6504,
+       2.2379
+      ],
+      [
+       101.0,
+       2.6
+      ],
+      [
+       100.4509,
+       3.1005
+      ],
+      [
+       99.9012,
+       3.6007
+      ],
+      [
+       99.3509,
+       4.1005
+      ],
+      [
+       98.8,
+       4.6
+      ],
+      [
+       98.0345,
+       5.0676
+      ],
+      [
+       97.2678,
+       5.5343
+      ],
+      [
+       96.5,
+       6.0
+      ],
+      [
+       95.6502,
+       6.1007
+      ],
+      [
+       94.8,
+       6.2
+      ],
+      [
+       94.0036,
+       6.4159
+      ],
+      [
+       93.2066,
+       6.6305
+      ],
+      [
+       92.4089,
+       6.8439
+      ],
+      [
+       91.6104,
+       7.056
+      ],
+      [
+       90.8113,
+       7.2667
+      ],
+      [
+       90.0114,
+       7.476
+      ],
+      [
+       89.2107,
+       7.6838
+      ],
+      [
+       88.4092,
+       7.8902
+      ],
+      [
+       87.607,
+       8.095
+      ],
+      [
+       86.8039,
+       8.2983
+      ],
+      [
+       86.0,
+       8.5
+      ],
+      [
+       85.3715,
+       9.0138
+      ],
+      [
+       84.7412,
+       9.5265
+      ],
+      [
+       84.1089,
+       10.0381
+      ],
+      [
+       83.4747,
+       10.5485
+      ],
+      [
+       82.8384,
+       11.0576
+      ],
+      [
+       82.1999,
+       11.5654
+      ],
+      [
+       81.5591,
+       12.0717
+      ],
+      [
+       80.9158,
+       12.5766
+      ],
+      [
+       80.27,
+       13.08
+      ]
+     ]
+    },
+    "india-area": {
+     "active": true,
+     "state": "peak",
+     "area": [
+      [
+       77.4309,
+       10.152
+      ],
+      [
+       76.3654,
+       10.0705
+      ],
+      [
+       75.5619,
+       10.7655
+      ],
+      [
+       71.5092,
+       18.7161
+      ],
+      [
+       71.6274,
+       19.7305
+      ],
+      [
+       72.2129,
+       20.2737
+      ],
+      [
+       73.0226,
+       20.4211
+      ],
+      [
+       73.7845,
+       20.1229
+      ],
+      [
+       81.5132,
+       13.6762
+      ],
+      [
+       81.5812,
+       12.649
+      ],
+      [
+       81.1164,
+       12.0139
+      ]
+     ]
+    },
+    "madras": {
+     "active": true,
+     "state": "infected"
+    },
+    "bombay": {
+     "active": true,
+     "state": "infected"
+    }
+   }
+  },
+  {
+   "id": "australia",
+   "title": "The Northern Territory",
+   "time": "September 1968",
+   "narrative": "The pandemic reached Australia in September 1968, causing a severe epidemic among the general population of the Northern Territory. No outbreaks were reported elsewhere in the country until the next year. The Northern Territory was hit again in 1969, more widely and severely than the first time, and for a third year in 1970, when the disease was milder than in 1968 and 1969. The southern cities would see their epidemics only in the winters of 1969 and 1970.",
+   "positions": {
+    "ship": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1968,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     132.0,
+     -14.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Australia",
+     "wikidata": "Q408",
+     "role": "northern epidemic",
+     "show": true
+    }
+   ],
+   "features": {
+    "darwin": {
+     "active": true,
+     "state": "infected"
+    },
+    "nt-area": {
+     "active": true,
+     "state": "peak",
+     "area": [
+      [
+       131.641,
+       -17.7178
+      ],
+      [
+       131.0614,
+       -18.0148
+      ],
+      [
+       130.406,
+       -17.9532
+      ],
+      [
+       130.0391,
+       -17.7182
+      ],
+      [
+       129.7325,
+       -17.1643
+      ],
+      [
+       129.7572,
+       -12.2467
+      ],
+      [
+       130.0626,
+       -11.6941
+      ],
+      [
+       130.6294,
+       -11.4007
+      ],
+      [
+       131.4574,
+       -11.5658
+      ],
+      [
+       134.2144,
+       -13.3576
+      ],
+      [
+       134.6921,
+       -14.0364
+      ],
+      [
+       134.5388,
+       -14.8453
+      ]
+     ]
+    },
+    "sea-area": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "us-arrival",
+   "title": "Home from Vietnam",
+   "time": "September 1968",
+   "narrative": "The first US case was reported in Atlanta on 2 September: a Marine Corps major who fell ill four days after returning from Vietnam, followed two days later by his wife. The first outbreak struck a Marine Corps school in San Diego that same week, and more followed among service people linked to Southeast Asia. Isolated returnees seeded the country through September. Because the sources give no sea or air route, the crossing of the Pacific is not drawn.",
+   "positions": {
+    "troops-us": {
+     "at": [
+      -84.39,
+      33.75
+     ]
+    }
+   },
+   "date": {
+    "year": 1968,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     -98.0,
+     36.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "seeded by returning troops",
+     "show": true
+    }
+   ],
+   "features": {
+    "san-diego": {
+     "active": true,
+     "state": "infected"
+    },
+    "atlanta": {
+     "active": true,
+     "state": "infected"
+    }
+   }
+  },
+  {
+   "id": "japan",
+   "title": "Schools in Japan",
+   "time": "October 1968 to March 1969",
+   "narrative": "The virus entered Japan repeatedly in August and September but sparked no larger outbreak. The first true epidemic began in early October, confined almost entirely to schools. Only in January 1969 did it take on the features of a general epidemic, spreading from the large cities into smaller towns and villages. By 13 March it had mostly subsided in the big cities. A seasonal influenza B epidemic ran at the same time, so the two are hard to separate.",
+   "positions": {
+    "troops-us": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1968,
+    "month": 10,
+    "end": {
+     "year": 1969,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     136.0,
+     35.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Japan",
+     "wikidata": "Q17",
+     "role": "school epidemic, then general",
+     "show": true
+    }
+   ],
+   "features": {
+    "japan-area": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       135.825,
+       33.8319
+      ],
+      [
+       134.9993,
+       33.8916
+      ],
+      [
+       134.5459,
+       34.254
+      ],
+      [
+       134.4469,
+       34.9373
+      ],
+      [
+       134.9691,
+       35.4773
+      ],
+      [
+       139.6157,
+       36.5872
+      ],
+      [
+       140.2482,
+       36.4679
+      ],
+      [
+       140.6875,
+       36.0845
+      ],
+      [
+       140.7351,
+       35.3975
+      ],
+      [
+       140.1761,
+       34.8831
+      ]
+     ]
+    },
+    "tokyo": {
+     "active": true,
+     "state": "infected"
+    }
+   }
+  },
+  {
+   "id": "us-wide",
+   "title": "All fifty states",
+   "time": "December 1968",
+   "narrative": "Civilian outbreaks began in late September and October, activity rose markedly in November, and 21 states were affected by Thanksgiving. By December the epidemic was widespread and involved all 50 states before year's end, with colleges and hospitals hit hard, in places attacking more than 40 percent of their populations. In North America, unlike Europe and Japan, the first season, 1968 to 1969, was worse than the second. An estimated 28,100 to 56,300 Americans died that winter, mostly aged 65 and over. In mid-December the first cases appeared in the USSR.",
+   "date": {
+    "year": 1968,
+    "month": 12
+   },
+   "camera": {
+    "center": [
+     -96.0,
+     38.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "epidemic in all 50 states",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "first cases mid-December"
+    }
+   ],
+   "features": {
+    "us-area": {
+     "active": true,
+     "state": "peak",
+     "area": [
+      [
+       -71.8534,
+       39.1965
+      ],
+      [
+       -83.3491,
+       31.6805
+      ],
+      [
+       -84.728,
+       31.5233
+      ],
+      [
+       -116.671,
+       30.5653
+      ],
+      [
+       -118.6708,
+       30.8971
+      ],
+      [
+       -119.7839,
+       32.3291
+      ],
+      [
+       -119.5821,
+       33.6275
+      ],
+      [
+       -118.4996,
+       34.6111
+      ],
+      [
+       -88.2911,
+       44.0743
+      ],
+      [
+       -73.4075,
+       42.896
+      ],
+      [
+       -71.8819,
+       42.2931
+      ],
+      [
+       -71.0339,
+       40.7479
+      ]
+     ]
+    },
+    "new-york": {
+     "active": true,
+     "state": "infected"
+    },
+    "chicago": {
+     "active": true,
+     "state": "infected"
+    },
+    "india-area": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "europe-1",
+   "title": "A mild first winter in Britain",
+   "time": "Winter 1968-69",
+   "narrative": "The virus was isolated in London in early August 1968 from a toddler with no known contact with travellers from the Far East, yet for months there was only scattered spread. Community outbreaks came at the year's end and in January and February 1969. New sickness claims rose sharply in the first week of 1969 but reached only just over 300,000 in a week, against a weekly peak of 485,000 in the 1967 to 1968 H2N2 epidemic, and the wave strained neither doctors nor hospitals. Europe's first season was generally mild.",
+   "date": {
+    "year": 1968,
+    "month": 12,
+    "end": {
+     "year": 1969,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     8.0,
+     50.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "mild first wave",
+     "show": true
+    }
+   ],
+   "features": {
+    "uk-area": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       0.8581,
+       52.1703
+      ],
+      [
+       1.2844,
+       51.7026
+      ],
+      [
+       1.2019,
+       51.1686
+      ],
+      [
+       0.6548,
+       50.7575
+      ],
+      [
+       -0.1598,
+       50.6109
+      ],
+      [
+       -4.2574,
+       51.1194
+      ],
+      [
+       -4.9158,
+       51.4307
+      ],
+      [
+       -5.1995,
+       51.9161
+      ],
+      [
+       -5.0043,
+       52.4182
+      ],
+      [
+       -4.6268,
+       52.6783
+      ],
+      [
+       -1.962,
+       53.3785
+      ],
+      [
+       -1.1452,
+       53.2554
+      ]
+     ]
+    },
+    "london": {
+     "active": true,
+     "state": "infected"
+    },
+    "europe-area": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       4.3739,
+       46.5401
+      ],
+      [
+       1.3679,
+       46.249
+      ],
+      [
+       -1.1126,
+       47.4647
+      ],
+      [
+       -4.3422,
+       50.9418
+      ],
+      [
+       -4.2453,
+       52.4265
+      ],
+      [
+       -2.8235,
+       53.6459
+      ],
+      [
+       38.0795,
+       58.4074
+      ],
+      [
+       40.8369,
+       57.7724
+      ],
+      [
+       42.4171,
+       55.8844
+      ],
+      [
+       41.653,
+       54.3723
+      ],
+      [
+       38.7626,
+       53.1646
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "southern",
+   "title": "Africa and the southern winter",
+   "time": "March-August 1969",
+   "narrative": "Africa's timing varied. Egypt may have peaked in December 1968, the Gambia between November 1968 and March 1969, and South Africa's epidemic began about mid-March 1969 and peaked in May and June. In East Africa, Kenya, Tanzania and Uganda rose from April to August, Sudan from February to June. In Australia, mild outbreaks began in mid-May 1969; Melbourne's suburbs flared in mid-June, peaked about 20 July and eased by mid-August, while Sydney's ran from early July. Data for Africa came from mixed methods and are not strictly comparable.",
+   "date": {
+    "year": 1969,
+    "month": 3,
+    "end": {
+     "year": 1969,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     68.0,
+     -10.0
+    ],
+    "zoom": 1.95
+   },
+   "entities": [
+    {
+     "name": "Australia",
+     "wikidata": "Q408",
+     "role": "1969 southern epidemic",
+     "show": true
+    },
+    {
+     "name": "Melbourne",
+     "wikidata": "Q3141",
+     "role": "peak about 20 July"
+    }
+   ],
+   "features": {
+    "africa-area": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       [
+        18.0497,
+        -34.9536
+       ],
+       [
+        17.274,
+        -34.4355
+       ],
+       [
+        17.1265,
+        -33.8244
+       ],
+       [
+        17.5883,
+        -33.0969
+       ],
+       [
+        27.1928,
+        -25.4377
+       ],
+       [
+        28.027,
+        -25.1211
+       ],
+       [
+        28.8683,
+        -25.42
+       ],
+       [
+        32.1419,
+        -29.3982
+       ],
+       [
+        32.2508,
+        -30.0243
+       ],
+       [
+        31.9333,
+        -30.5954
+       ],
+       [
+        18.8117,
+        -34.9467
+       ]
+      ],
+      [
+       [
+        40.2697,
+        -8.2959
+       ],
+       [
+        39.2552,
+        -8.5862
+       ],
+       [
+        38.249,
+        -8.2535
+       ],
+       [
+        31.2772,
+        -0.8881
+       ],
+       [
+        30.8279,
+        -0.0384
+       ],
+       [
+        29.2195,
+        29.9462
+       ],
+       [
+        29.7245,
+        31.2521
+       ],
+       [
+        30.7492,
+        31.7883
+       ],
+       [
+        32.3121,
+        31.5627
+       ],
+       [
+        33.2184,
+        30.4259
+       ],
+       [
+        41.0333,
+        -6.4316
+       ],
+       [
+        40.9394,
+        -7.484
+       ]
+      ],
+      [
+       [
+        -18.6215,
+        15.4249
+       ],
+       [
+        -18.0003,
+        15.9302
+       ],
+       [
+        -17.1906,
+        16.0156
+       ],
+       [
+        -16.4699,
+        15.6517
+       ],
+       [
+        -15.4282,
+        14.2041
+       ],
+       [
+        -15.2193,
+        13.1919
+       ],
+       [
+        -15.8052,
+        12.3322
+       ],
+       [
+        -16.84,
+        12.1251
+       ],
+       [
+        -17.5503,
+        12.4879
+       ],
+       [
+        -18.5975,
+        13.9263
+       ],
+       [
+        -18.8444,
+        14.672
+       ]
+      ]
+     ]
+    },
+    "aus-area": {
+     "active": true,
+     "state": "peak",
+     "area": [
+      [
+       145.9801,
+       -38.899
+      ],
+      [
+       145.0039,
+       -39.1614
+      ],
+      [
+       144.0127,
+       -38.9386
+      ],
+      [
+       143.372,
+       -38.3132
+      ],
+      [
+       143.4169,
+       -37.2569
+      ],
+      [
+       151.7404,
+       -26.7663
+      ],
+      [
+       152.419,
+       -26.2378
+      ],
+      [
+       153.5993,
+       -26.2203
+      ],
+      [
+       154.2947,
+       -26.7282
+      ],
+      [
+       154.5477,
+       -27.5004
+      ],
+      [
+       152.6776,
+       -34.4575
+      ]
+     ]
+    },
+    "melbourne": {
+     "active": true,
+     "state": "infected"
+    },
+    "uk-area": {
+     "state": "recovered"
+    },
+    "us-area": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "second-wave",
+   "title": "The second winter",
+   "time": "Autumn 1969 to early 1970",
+   "narrative": "The virus reappeared on the Isle of Lewis in October 1969 and in southern England in November, then sickness claims rose sharply in early December. Birmingham limited hospital admissions to emergencies, and London's hospitals went on yellow alert on 16 December. Japan's second wave began in late November around Tokyo and was more severe than the first. In Britain, France, Japan and Australia the second season was two to five times more severe than the first, and about two thirds of Japan's pandemic mortality fell in 1969 to 1970.",
+   "date": {
+    "year": 1969,
+    "month": 10,
+    "end": {
+     "year": 1970,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     66.0,
+     40.0
+    ],
+    "zoom": 2.05
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "severe second wave",
+     "show": true
+    },
+    {
+     "name": "Japan",
+     "wikidata": "Q17",
+     "role": "second wave more severe",
+     "show": true
+    }
+   ],
+   "features": {
+    "uk-area": {
+     "state": "peak"
+    },
+    "europe-area": {
+     "state": "peak"
+    },
+    "japan-area": {
+     "state": "peak"
+    },
+    "birmingham": {
+     "active": true,
+     "state": "infected"
+    },
+    "lewis": {
+     "active": true,
+     "state": "infected"
+    },
+    "aus-area": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "1970",
+   "title": "Australia again, 1970",
+   "time": "June-August 1970",
+   "narrative": "Australia's 1970 wave was reportedly more widespread than 1969's. Queensland had a widespread epidemic between 1 June and early July, New South Wales, especially Sydney, from 10 June to mid-August, and Victoria a moderate one in mid-June to August. Excess mortality was higher than in the 1969 wave. For the whole pandemic, the World Health Organization and Encyclopaedia Britannica estimate one to four million deaths worldwide, the US Centers for Disease Control and Prevention one million. Its death rate was lower than in most other pandemics of the century.",
+   "date": {
+    "year": 1970,
+    "month": 6,
+    "end": {
+     "year": 1970,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     140.0,
+     -28.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Australia",
+     "wikidata": "Q408",
+     "role": "stronger 1970 wave",
+     "show": true
+    }
+   ],
+   "features": {
+    "aus-area": {
+     "state": "peak"
+    },
+    "europe-area": {
+     "state": "recovered"
+    },
+    "uk-area": {
+     "state": "recovered"
+    },
+    "japan-area": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "legacy",
+   "title": "Drift and a new variant",
+   "time": "1971-1972",
+   "narrative": "The pandemic virus displaced H2N2 and, after low activity in the 1970 to 1971 seasons, kept circulating. In July 1971 Coonoor, India, had a fairly extensive outbreak; samples were collected, but their significance went unrecognised at the time. In early 1972 one of over 700 English isolates showed considerable drift, later named A/England/42/72, and matched the Indian virus. In May 1972 it struck Malaysia, Singapore and Australia, then the northern hemisphere. H3N2 remains in circulation as a seasonal flu.",
+   "date": {
+    "year": 1971,
+    "month": 7,
+    "end": {
+     "year": 1972,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     72.0,
+     6.0
+    ],
+    "zoom": 1.85
+   },
+   "entities": [
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "role": "Coonoor outbreak 1971",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "A/England/42/72",
+     "show": true
+    }
+   ],
+   "features": {
+    "coonoor": {
+     "active": true,
+     "state": "peak"
+    },
+    "london": {
+     "state": "peak"
+    },
+    "singapore": {
+     "state": "peak"
+    },
+    "aus-area": {
+     "state": "peak"
+    },
+    "china": {
+     "state": "recovered"
+    },
+    "indochina-area": {
+     "state": "recovered"
+    },
+    "africa-area": {
+     "state": "recovered"
+    },
+    "nt-area": {
+     "state": "recovered"
+    }
+   }
+  }
+ ]
+}

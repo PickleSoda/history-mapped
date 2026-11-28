@@ -1,0 +1,1926 @@
+{
+ "schema": 3,
+ "slug": "naval-battle-of-guadalcanal",
+ "kind": "naval_battle",
+ "entity": {
+  "name": "Naval Battle of Guadalcanal",
+  "wikidata": "Q696438"
+ },
+ "title": "Naval Battle of Guadalcanal",
+ "date_label": "12-15 November 1942",
+ "year": 1942,
+ "intro": "In mid-November 1942 the Imperial Japanese Navy tried to run eleven transports carrying 7,000\n        troops to Guadalcanal and to wreck Henderson Field first with a battleship bombardment. Over four\n        days, with two night actions in Ironbottom Sound, the sea between Savo Island and Guadalcanal, an\n        improvised American squadron under Callaghan and then a battleship pair under Lee stood in the way.\n        The first night was a chaotic point-blank brawl that cost both sides heavily; on the second,\n        Washington's guns wrecked Kirishima, which sank before dawn. Aircraft from Henderson Field, Espiritu\n        Santo and Enterprise sank most of the transports, and most of the troops and supplies never reached\n        the island.",
+ "outcome": "American victory: Henderson Field held, the Japanese lost two battleships and most of the convoy.",
+ "uncertainty": "Ship-by-ship tracks, headings and the exact places of the two night actions are\n        reconstructed from timed narrative accounts, not from surveyed plots, and are marked conjectural.\n        Ships are grouped into the formations the sources name. The American column's course when contact\n        began and the position of the transports on 14 November are not fixed in the sources used. The\n        daybreak strikes on Mikawa's cruisers fell far to the west (Kinugasa sank southwest of Rendova), beyond\n        the map, so the force is shown only leaving the sound. The article gives Cushing's abandonment as both 02:30 and 03:15, and says Hiei sank perhaps\n        after being scuttled. Death tolls depend on scope: 1,439 American dead for the first night including\n        Juneau against about 1,732 for the whole battle, and a range of 550-800 Japanese dead for the first\n        night against about 1,900 overall, not counting the transports.",
+ "sources": [
+  {
+   "title": "Naval Battle of Guadalcanal - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Naval_Battle_of_Guadalcanal",
+   "kind": "web"
+  },
+  {
+   "title": "Japanese cruiser Kinugasa - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Japanese_cruiser_Kinugasa",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "us",
+   "name": "United States",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   },
+   "commanders": [
+    {
+     "name": "William Halsey Jr.",
+     "wikidata": "Q439984",
+     "role": "theatre commander"
+    },
+    {
+     "name": "Daniel J. Callaghan",
+     "wikidata": "Q94519",
+     "role": "first-night commander, killed"
+    },
+    {
+     "name": "Norman Scott",
+     "wikidata": "Q74514",
+     "role": "rear admiral, killed"
+    },
+    {
+     "name": "Willis Augustus Lee",
+     "wikidata": "Q517781",
+     "role": "second-night commander"
+    }
+   ],
+   "strength": "First night: 2 heavy and 3 light cruisers, 8 destroyers. Second night: 2 battleships, 4 destroyers",
+   "losses": "2 light cruisers, 7 destroyers sunk; c. 1,732 killed, 36 aircraft"
+  },
+  {
+   "id": "jp",
+   "name": "Empire of Japan",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Empire of Japan",
+    "wikidata": "Q188712"
+   },
+   "commanders": [
+    {
+     "name": "Isoroku Yamamoto",
+     "wikidata": "Q152325",
+     "role": "Combined Fleet"
+    },
+    {
+     "name": "Hiroaki Abe",
+     "wikidata": "Q2734864",
+     "role": "first-night commander, wounded"
+    },
+    {
+     "name": "Nobutake Kondo",
+     "wikidata": "Q922241",
+     "role": "second-night commander"
+    },
+    {
+     "name": "Raizo Tanaka",
+     "wikidata": "Q3929698",
+     "role": "transport convoy"
+    },
+    {
+     "name": "Gunichi Mikawa",
+     "wikidata": "Q435915",
+     "role": "8th Fleet cruisers"
+    }
+   ],
+   "strength": "2 battleships, 6 heavy and 4 light cruisers, 22 destroyers, 11 transports",
+   "losses": "2 battleships, 1 cruiser, 3 destroyers, 11 transports lost; c. 1,900 killed (excluding transports), 64 aircraft"
+  }
+ ],
+ "units": [
+  {
+   "id": "us-van",
+   "side": "us",
+   "kind": "warship",
+   "label": "Van destroyers (4)",
+   "strength": "4 destroyers"
+  },
+  {
+   "id": "us-cruisers",
+   "side": "us",
+   "kind": "warship",
+   "label": "Cruisers (5)",
+   "strength": "San Francisco, Portland, Helena, Atlanta, Juneau"
+  },
+  {
+   "id": "us-rear",
+   "side": "us",
+   "kind": "warship",
+   "label": "Rear destroyers (4)",
+   "strength": "4 destroyers"
+  },
+  {
+   "id": "us-tf-dd",
+   "side": "us",
+   "kind": "warship",
+   "label": "TF 64 destroyers (4)",
+   "strength": "Walke, Preston, Benham, Gwin"
+  },
+  {
+   "id": "us-washington",
+   "side": "us",
+   "kind": "warship",
+   "label": "Washington",
+   "strength": "9 x 16-in guns"
+  },
+  {
+   "id": "us-south-dakota",
+   "side": "us",
+   "kind": "warship",
+   "label": "South Dakota",
+   "strength": "9 x 16-in guns"
+  },
+  {
+   "id": "us-air",
+   "side": "us",
+   "kind": "group",
+   "label": "Henderson Field aircraft",
+   "strength": "Marine, Navy and USAAF aircraft"
+  },
+  {
+   "id": "jp-destroyers",
+   "side": "jp",
+   "kind": "warship",
+   "label": "Abe's destroyers",
+   "strength": "11 destroyers"
+  },
+  {
+   "id": "jp-hiei",
+   "side": "jp",
+   "kind": "warship",
+   "label": "Hiei",
+   "strength": "battleship, 8 x 14-in guns"
+  },
+  {
+   "id": "jp-kirishima",
+   "side": "jp",
+   "kind": "warship",
+   "label": "Kirishima",
+   "strength": "battleship, 8 x 14-in guns"
+  },
+  {
+   "id": "jp-nagara",
+   "side": "jp",
+   "kind": "warship",
+   "label": "Nagara and escorts",
+   "strength": "light cruiser plus destroyers"
+  },
+  {
+   "id": "jp-transports",
+   "side": "jp",
+   "kind": "transport",
+   "label": "Tanaka's 11 transports",
+   "strength": "11 transports"
+  },
+  {
+   "id": "jp-mikawa",
+   "side": "jp",
+   "kind": "fleet",
+   "label": "Mikawa's cruisers",
+   "strength": "4 heavy, 2 light cruisers, 6 destroyers"
+  },
+  {
+   "id": "jp-sendai",
+   "side": "jp",
+   "kind": "warship",
+   "label": "Sendai group",
+   "strength": "Sendai, Shikinami, Uranami"
+  },
+  {
+   "id": "jp-ayanami",
+   "side": "jp",
+   "kind": "warship",
+   "label": "Ayanami",
+   "strength": "1 destroyer"
+  },
+  {
+   "id": "jp-cruisers",
+   "side": "jp",
+   "kind": "warship",
+   "label": "Atago, Takao",
+   "strength": "2 heavy cruisers"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "savo",
+   "kind": "island",
+   "label": "Savo Island",
+   "area": [
+    [
+     159.833204,
+     -9.132549
+    ],
+    [
+     159.832459,
+     -9.126032
+    ],
+    [
+     159.830275,
+     -9.119959
+    ],
+    [
+     159.826801,
+     -9.114743
+    ],
+    [
+     159.822273,
+     -9.110742
+    ],
+    [
+     159.817001,
+     -9.108226
+    ],
+    [
+     159.811343,
+     -9.107368
+    ],
+    [
+     159.805685,
+     -9.108226
+    ],
+    [
+     159.800413,
+     -9.110742
+    ],
+    [
+     159.795885,
+     -9.114743
+    ],
+    [
+     159.792411,
+     -9.119959
+    ],
+    [
+     159.790227,
+     -9.126032
+    ],
+    [
+     159.789482,
+     -9.132549
+    ],
+    [
+     159.790227,
+     -9.139066
+    ],
+    [
+     159.792411,
+     -9.145139
+    ],
+    [
+     159.795885,
+     -9.150355
+    ],
+    [
+     159.800413,
+     -9.154356
+    ],
+    [
+     159.805685,
+     -9.156872
+    ],
+    [
+     159.811343,
+     -9.15773
+    ],
+    [
+     159.817001,
+     -9.156872
+    ],
+    [
+     159.822273,
+     -9.154356
+    ],
+    [
+     159.826801,
+     -9.150355
+    ],
+    [
+     159.830275,
+     -9.145139
+    ],
+    [
+     159.832459,
+     -9.139066
+    ]
+   ]
+  },
+  {
+   "id": "cape-esperance",
+   "kind": "label",
+   "label": "Cape Esperance",
+   "at": [
+    159.697721,
+    -9.25
+   ]
+  },
+  {
+   "id": "kokumbona",
+   "kind": "village",
+   "label": "Kokumbona",
+   "at": [
+    159.913668,
+    -9.425367
+   ]
+  },
+  {
+   "id": "tassafaronga",
+   "kind": "label",
+   "label": "Tassafaronga",
+   "at": [
+    159.864191,
+    -9.368081
+   ]
+  },
+  {
+   "id": "sound",
+   "kind": "label",
+   "label": "Ironbottom Sound",
+   "at": [
+    159.918223,
+    -9.22302
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "two-squadrons",
+   "title": "Two squadrons converge on the sound",
+   "time": "Evening, 12 November 1942",
+   "narrative": "Warned by reconnaissance aircraft that a Japanese bombardment force was coming, Turner sent the supply ships away and left every usable warship to guard the beachhead. Callaghan, a few days senior to Scott, took command of a column of five cruisers and eight destroyers. Abe's two battleships, a light cruiser and eleven destroyers were to shell Henderson Field so that Tanaka's eleven transports could land troops the next night. The positions of the American column are reconstructed; the sources fix only the order of ships.",
+   "positions": {
+    "us-van": {
+     "at": [
+      159.872665,
+      -9.257195
+     ],
+     "facing": 290,
+     "width": 150,
+     "depth": 1400,
+     "conjectural": true,
+     "label": "Van destroyers (4)",
+     "state": "ready"
+    },
+    "us-cruisers": {
+     "at": [
+      159.896629,
+      -9.265828
+     ],
+     "facing": 290,
+     "width": 180,
+     "depth": 2200,
+     "conjectural": true,
+     "label": "Cruisers (5)",
+     "state": "ready"
+    },
+    "us-rear": {
+     "at": [
+      159.922324,
+      -9.275091
+     ],
+     "facing": 290,
+     "width": 150,
+     "depth": 1400,
+     "conjectural": true,
+     "label": "Rear destroyers (4)",
+     "state": "ready"
+    },
+    "jp-destroyers": {
+     "at": [
+      159.776992,
+      -9.160068
+     ],
+     "facing": 120,
+     "width": 500,
+     "depth": 1500,
+     "conjectural": true,
+     "label": "Abe's destroyers",
+     "state": "ready"
+    },
+    "jp-hiei": {
+     "at": [
+      159.761502,
+      -9.149276
+     ],
+     "facing": 120,
+     "width": 90,
+     "depth": 260,
+     "conjectural": true,
+     "label": "Hiei",
+     "state": "ready"
+    },
+    "jp-kirishima": {
+     "at": [
+      159.749657,
+      -9.142082
+     ],
+     "facing": 120,
+     "width": 90,
+     "depth": 260,
+     "conjectural": true,
+     "label": "Kirishima",
+     "state": "ready"
+    },
+    "jp-nagara": {
+     "at": [
+      159.740545,
+      -9.128592
+     ],
+     "facing": 120,
+     "width": 300,
+     "depth": 1200,
+     "conjectural": true,
+     "label": "Nagara and escorts",
+     "state": "ready"
+    },
+    "jp-transports": {
+     "at": [
+      159.079948,
+      -8.260748
+     ],
+     "facing": 140,
+     "label": "Tanaka's 11 transports",
+     "frame": false,
+     "conjectural": true,
+     "width": 900,
+     "depth": 400
+    }
+   },
+   "date": {
+    "year": 1942,
+    "month": 11,
+    "day": 12
+   },
+   "entities": [
+    {
+     "name": "Daniel J. Callaghan",
+     "wikidata": "Q94519",
+     "role": "US commander",
+     "show": false
+    },
+    {
+     "name": "Hiroaki Abe",
+     "wikidata": "Q2734864",
+     "role": "Japanese commander"
+    }
+   ]
+  },
+  {
+   "id": "confused-approach",
+   "title": "Radar sees them; no one acts",
+   "time": "c. 01:25, 13 November",
+   "narrative": "The Japanese squadron slipped into the sound from the north-west, round the west of Savo Island, in rain and a dark moon. Several American ships had radar contacts from about 01:24, but poor radio discipline and an untried squadron kept the news from Callaghan, who tried to reconcile radar ranges with what he could see from the bridge. Abe hesitated too, his guns loaded with bombardment shells. Callaghan apparently meant to cross the enemy's T, but gave muddled orders and acted late.",
+   "positions": {
+    "us-van": {
+     "at": [
+      159.863553,
+      -9.230215
+     ],
+     "facing": 340
+    },
+    "us-cruisers": {
+     "at": [
+      159.8723,
+      -9.253867
+     ],
+     "facing": 340
+    },
+    "us-rear": {
+     "at": [
+      159.881686,
+      -9.279228
+     ],
+     "facing": 340
+    },
+    "jp-destroyers": {
+     "at": [
+      159.815261,
+      -9.198739
+     ]
+    },
+    "jp-hiei": {
+     "at": [
+      159.801594,
+      -9.187048
+     ]
+    },
+    "jp-kirishima": {
+     "at": [
+      159.79066,
+      -9.178954
+     ]
+    },
+    "jp-nagara": {
+     "at": [
+      159.776992,
+      -9.16996
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-van",
+     "type": "advance",
+     "path": [
+      [
+       159.872665,
+       -9.257195
+      ],
+      [
+       159.863553,
+       -9.230215
+      ]
+     ]
+    },
+    {
+     "unit": "us-cruisers",
+     "type": "advance",
+     "path": [
+      [
+       159.896629,
+       -9.265828
+      ],
+      [
+       159.8723,
+       -9.253867
+      ]
+     ]
+    },
+    {
+     "unit": "us-rear",
+     "type": "advance",
+     "path": [
+      [
+       159.922324,
+       -9.275091
+      ],
+      [
+       159.881686,
+       -9.279228
+      ]
+     ]
+    },
+    {
+     "unit": "jp-destroyers",
+     "type": "advance",
+     "path": [
+      [
+       159.776992,
+       -9.160068
+      ],
+      [
+       159.815261,
+       -9.198739
+      ]
+     ]
+    },
+    {
+     "unit": "jp-hiei",
+     "type": "advance",
+     "path": [
+      [
+       159.761502,
+       -9.149276
+      ],
+      [
+       159.801594,
+       -9.187048
+      ]
+     ]
+    },
+    {
+     "unit": "jp-kirishima",
+     "type": "advance",
+     "path": [
+      [
+       159.749657,
+       -9.142082
+      ],
+      [
+       159.79066,
+       -9.178954
+      ]
+     ]
+    },
+    {
+     "unit": "jp-nagara",
+     "type": "advance",
+     "path": [
+      [
+       159.740545,
+       -9.128592
+      ],
+      [
+       159.776992,
+       -9.16996
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      159.810705,
+      -9.161867
+     ],
+     "text": "Savo Island: the Japanese pass to its west",
+     "kind": "label",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 11,
+    "day": 13
+   },
+   "light": "night"
+  },
+  {
+   "id": "searchlights",
+   "title": "Searchlights and the first salvos",
+   "time": "01:48",
+   "narrative": "At 01:48 the destroyer Akatsuki and the battleship Hiei switched on searchlights and lit up the cruiser Atlanta barely 2,700 metres away. Ships on both sides opened fire without orders and the formations dissolved. Callaghan, seeing enemies all around, ordered odd-numbered ships to fire to starboard and even-numbered ones to port, a signal no earlier plan had prepared. In the point-blank melee the Japanese night drills and optical sights told.",
+   "positions": {
+    "jp-destroyers": {
+     "at": [
+      159.842596,
+      -9.215826
+     ],
+     "facing": 130,
+     "state": "engaged"
+    },
+    "jp-hiei": {
+     "at": [
+      159.851708,
+      -9.228416
+     ],
+     "facing": 130,
+     "state": "engaged"
+    },
+    "jp-kirishima": {
+     "at": [
+      159.820728,
+      -9.19694
+     ],
+     "facing": 130,
+     "state": "engaged"
+    },
+    "jp-nagara": {
+     "at": [
+      159.810705,
+      -9.187048
+     ],
+     "facing": 130,
+     "state": "engaged"
+    },
+    "us-van": {
+     "state": "engaged"
+    },
+    "us-cruisers": {
+     "state": "engaged"
+    },
+    "us-rear": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-destroyers",
+     "type": "advance",
+     "path": [
+      [
+       159.815261,
+       -9.198739
+      ],
+      [
+       159.842596,
+       -9.215826
+      ]
+     ]
+    },
+    {
+     "unit": "jp-hiei",
+     "type": "advance",
+     "path": [
+      [
+       159.801594,
+       -9.187048
+      ],
+      [
+       159.851708,
+       -9.228416
+      ]
+     ]
+    },
+    {
+     "unit": "jp-kirishima",
+     "type": "advance",
+     "path": [
+      [
+       159.79066,
+       -9.178954
+      ],
+      [
+       159.820728,
+       -9.19694
+      ]
+     ]
+    },
+    {
+     "unit": "jp-nagara",
+     "type": "advance",
+     "path": [
+      [
+       159.776992,
+       -9.16996
+      ],
+      [
+       159.810705,
+       -9.187048
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      159.859909,
+      -9.238309
+     ],
+     "text": "Atlanta lit up at 2,700 m",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 11,
+    "day": 13
+   },
+   "light": "night"
+  },
+  {
+   "id": "hiei-san-francisco",
+   "title": "Hiei draws the fire; San Francisco is mauled",
+   "time": "c. 01:50-02:00",
+   "narrative": "Hiei, ablaze with searchlights, ran straight through the American column and drew fire from Portland and several destroyers. Laffey passed within about six metres of her and raked her bridge, wounding Abe and killing his chief of staff, which crippled his control of the fight. Hiei and Kirishima then turned on San Francisco, 2,300 metres off, with Inazuma and Ikazuchi. Callaghan and Captain Young were killed and her steering failed, though she hit Hiei at least seventeen times, damaging her steering gear room.",
+   "positions": {
+    "us-van": {
+     "at": [
+      159.857175,
+      -9.220322
+     ],
+     "facing": 330
+    },
+    "jp-hiei": {
+     "at": [
+      159.862642,
+      -9.232913
+     ],
+     "facing": 140
+    },
+    "jp-kirishima": {
+     "at": [
+      159.850797,
+      -9.215826
+     ],
+     "facing": 140
+    },
+    "jp-destroyers": {
+     "at": [
+      159.839863,
+      -9.211329
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-van",
+     "type": "attack",
+     "path": [
+      [
+       159.863553,
+       -9.230215
+      ],
+      [
+       159.857175,
+       -9.220322
+      ]
+     ]
+    },
+    {
+     "unit": "jp-hiei",
+     "type": "charge",
+     "path": [
+      [
+       159.851708,
+       -9.228416
+      ],
+      [
+       159.862642,
+       -9.232913
+      ]
+     ]
+    },
+    {
+     "unit": "jp-kirishima",
+     "type": "advance",
+     "path": [
+      [
+       159.820728,
+       -9.19694
+      ],
+      [
+       159.850797,
+       -9.215826
+      ]
+     ]
+    },
+    {
+     "unit": "jp-destroyers",
+     "type": "advance",
+     "path": [
+      [
+       159.842596,
+       -9.215826
+      ],
+      [
+       159.839863,
+       -9.211329
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      159.871754,
+      -9.246403
+     ],
+     "text": "San Francisco hit; Callaghan killed",
+     "kind": "death",
+     "conjectural": true
+    },
+    {
+     "at": [
+      159.861731,
+      -9.232014
+     ],
+     "text": "Laffey rakes Hiei's bridge",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 11,
+    "day": 13
+   },
+   "light": "night",
+   "entities": [
+    {
+     "name": "Daniel J. Callaghan",
+     "wikidata": "Q94519",
+     "role": "killed on San Francisco's bridge"
+    }
+   ]
+  },
+  {
+   "id": "destroyers-lost",
+   "title": "Four American destroyers go down",
+   "time": "c. 02:00-02:26",
+   "narrative": "Amatsukaze's torpedoes tore Barton in half. Laffey was hit by shells from Hiei and a torpedo from Yukikaze and blew up. Cushing, crippled early, was finished by Teruzuki and later abandoned. Monssen was hit some 39 times in under two minutes and abandoned. Yudachi, left dead in the water by Aaron Ward and Sterett, was lost, and a torpedo from Amatsukaze crippled Juneau. At 02:26 Abe and Captain Hoover of Helena, the senior surviving American officer, broke off the fight.",
+   "positions": {
+    "us-van": {
+     "state": "wavering"
+    },
+    "us-rear": {
+     "state": "wavering"
+    },
+    "us-cruisers": {
+     "state": "wavering"
+    },
+    "jp-destroyers": {
+     "at": [
+      159.847152,
+      -9.219423
+     ],
+     "facing": 140
+    },
+    "jp-hiei": {
+     "at": [
+      159.864464,
+      -9.23651
+     ],
+     "facing": 160,
+     "state": "burning"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      159.877221,
+      -9.266188
+     ],
+     "text": "Barton torn in half by torpedoes",
+     "kind": "death",
+     "conjectural": true
+    },
+    {
+     "at": [
+      159.858086,
+      -9.235611
+     ],
+     "text": "Cushing, Laffey, Monssen lost",
+     "kind": "death",
+     "conjectural": true
+    },
+    {
+     "at": [
+      159.838041,
+      -9.206833
+     ],
+     "text": "Yudachi crippled, abandoned",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 11,
+    "day": 13
+   },
+   "light": "night"
+  },
+  {
+   "id": "abe-withdraws",
+   "title": "Abe breaks off; aircraft hammer Hiei",
+   "time": "13 November",
+   "narrative": "Abe, wounded and with Hiei's steering damaged, never shelled Henderson Field. At 03:00 Yamamoto put off the landing and the transports turned back toward the Shortlands. By dawn Hiei, Yudachi and Amatsukaze were crippled near Savo; Hiei was hit again and again by aircraft from Henderson Field, Enterprise and Espiritu Santo, and sank northwest of the island late that evening, perhaps scuttled by her crew. Atlanta sank at 20:00. Counting Juneau, torpedoed by a submarine as she left, American dead in this first action reached 1,439.",
+   "positions": {
+    "jp-hiei": {
+     "at": [
+      159.836218,
+      -9.212229
+     ],
+     "facing": 320
+    },
+    "jp-kirishima": {
+     "at": [
+      159.817995,
+      -9.188846
+     ],
+     "facing": 320,
+     "state": "ready"
+    },
+    "jp-destroyers": {
+     "at": [
+      159.827106,
+      -9.201437
+     ],
+     "facing": 320,
+     "state": "ready"
+    },
+    "jp-nagara": {
+     "at": [
+      159.804327,
+      -9.176256
+     ],
+     "facing": 320,
+     "state": "ready"
+    },
+    "us-cruisers": {
+     "at": [
+      159.945558,
+      -9.303959
+     ],
+     "facing": 100
+    },
+    "us-van": {
+     "at": [
+      159.931891,
+      -9.293167
+     ],
+     "facing": 100
+    },
+    "us-rear": {
+     "at": [
+      159.959226,
+      -9.312952
+     ],
+     "facing": 100
+    },
+    "us-air": {
+     "at": [
+      160.046698,
+      -9.428065
+     ],
+     "label": "Henderson Field aircraft",
+     "facing": 330,
+     "frame": false,
+     "conjectural": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-hiei",
+     "type": "retreat",
+     "path": [
+      [
+       159.864464,
+       -9.23651
+      ],
+      [
+       159.836218,
+       -9.212229
+      ]
+     ]
+    },
+    {
+     "unit": "jp-kirishima",
+     "type": "retreat",
+     "path": [
+      [
+       159.850797,
+       -9.215826
+      ],
+      [
+       159.817995,
+       -9.188846
+      ]
+     ]
+    },
+    {
+     "unit": "jp-destroyers",
+     "type": "retreat",
+     "path": [
+      [
+       159.847152,
+       -9.219423
+      ],
+      [
+       159.827106,
+       -9.201437
+      ]
+     ]
+    },
+    {
+     "unit": "jp-nagara",
+     "type": "retreat",
+     "path": [
+      [
+       159.810705,
+       -9.187048
+      ],
+      [
+       159.804327,
+       -9.176256
+      ]
+     ]
+    },
+    {
+     "unit": "us-cruisers",
+     "type": "retreat",
+     "path": [
+      [
+       159.8723,
+       -9.253867
+      ],
+      [
+       159.945558,
+       -9.303959
+      ]
+     ]
+    },
+    {
+     "unit": "us-van",
+     "type": "retreat",
+     "path": [
+      [
+       159.857175,
+       -9.220322
+      ],
+      [
+       159.931891,
+       -9.293167
+      ]
+     ]
+    },
+    {
+     "unit": "us-rear",
+     "type": "retreat",
+     "path": [
+      [
+       159.881686,
+       -9.279228
+      ],
+      [
+       159.959226,
+       -9.312952
+      ]
+     ]
+    },
+    {
+     "unit": "us-air",
+     "type": "fire",
+     "path": [
+      [
+       160.046698,
+       -9.428065
+      ],
+      [
+       159.836218,
+       -9.212229
+      ]
+     ],
+     "label": "Air attacks on Hiei"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 11,
+    "day": 13
+   },
+   "light": "dawn"
+  },
+  {
+   "id": "air-battle-14-nov",
+   "title": "14 November: the air arm takes its toll",
+   "time": "Day, 14 November",
+   "narrative": "The failed bombardment was repeated by a second Japanese cruiser force under Mikawa, which shelled the airfield for 35 minutes without closing it. At daybreak aircraft from Henderson Field, Espiritu Santo and Enterprise struck it as it withdrew, sinking the heavy cruiser Kinugasa and damaging Maya and others. They then fell on Tanaka's convoy, sinking six transports and crippling a seventh; about 450 soldiers died. Four transports pressed on after dark.",
+   "positions": {
+    "jp-hiei": {
+     "state": "hidden"
+    },
+    "jp-destroyers": {
+     "state": "hidden"
+    },
+    "jp-nagara": {
+     "state": "hidden"
+    },
+    "jp-kirishima": {
+     "state": "hidden"
+    },
+    "us-van": {
+     "state": "hidden"
+    },
+    "us-cruisers": {
+     "state": "hidden"
+    },
+    "us-rear": {
+     "state": "hidden"
+    },
+    "jp-mikawa": {
+     "at": [
+      159.745101,
+      -9.155571
+     ],
+     "label": "Mikawa's cruisers",
+     "facing": 290,
+     "width": 500,
+     "depth": 1500,
+     "state": "ready",
+     "conjectural": true
+    },
+    "us-air": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-mikawa",
+     "type": "retreat",
+     "path": [
+      [
+       159.817995,
+       -9.182551
+      ],
+      [
+       159.745101,
+       -9.155571
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      159.772436,
+      -9.167263
+     ],
+     "text": "Leaving the sound; struck far to the west after dawn",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 11,
+    "day": 14
+   }
+  },
+  {
+   "id": "lee-arrives",
+   "title": "Lee's battleships meet Kondo's force",
+   "time": "22:55, 14 November",
+   "narrative": "Halsey had few undamaged ships, so he sent the new battleships Washington and South Dakota with four mismatched destroyers, chosen for their fuel, under Willis Lee. They entered Ironbottom Sound on the evening of 14 November and patrolled round Savo in column with the destroyers ahead. Kondo came through Indispensable Strait with Kirishima, two heavy cruisers, two light cruisers and destroyers, in separate groups. At 22:55 American radar picked up the enemy near Savo, about 18,000 metres away.",
+   "positions": {
+    "jp-mikawa": {
+     "state": "hidden"
+    },
+    "us-air": {
+     "state": "hidden"
+    },
+    "jp-transports": {
+     "state": "hidden"
+    },
+    "us-tf-dd": {
+     "at": [
+      159.844419,
+      -9.200537
+     ],
+     "facing": 300,
+     "width": 150,
+     "depth": 1400,
+     "conjectural": true,
+     "label": "TF 64 destroyers (4)",
+     "state": "ready"
+    },
+    "us-washington": {
+     "at": [
+      159.868109,
+      -9.214027
+     ],
+     "facing": 300,
+     "width": 100,
+     "depth": 250,
+     "conjectural": true,
+     "label": "Washington",
+     "state": "ready"
+    },
+    "us-south-dakota": {
+     "at": [
+      159.882323,
+      -9.222121
+     ],
+     "facing": 300,
+     "width": 100,
+     "depth": 250,
+     "conjectural": true,
+     "label": "South Dakota",
+     "state": "ready"
+    },
+    "jp-sendai": {
+     "at": [
+      159.840774,
+      -9.065639
+     ],
+     "facing": 160,
+     "width": 300,
+     "depth": 1200,
+     "conjectural": true,
+     "label": "Sendai group",
+     "state": "ready"
+    },
+    "jp-ayanami": {
+     "at": [
+      159.804327,
+      -9.164565
+     ],
+     "facing": 120,
+     "width": 90,
+     "depth": 150,
+     "conjectural": true,
+     "label": "Ayanami",
+     "state": "ready"
+    },
+    "jp-nagara": {
+     "at": [
+      159.786104,
+      -9.173558
+     ],
+     "facing": 120,
+     "width": 400,
+     "depth": 1800,
+     "label": "Nagara and 4 destroyers",
+     "state": "ready"
+    },
+    "jp-kirishima": {
+     "at": [
+      159.745101,
+      -9.142082
+     ],
+     "facing": 120,
+     "state": "ready"
+    },
+    "jp-cruisers": {
+     "at": [
+      159.757858,
+      -9.151075
+     ],
+     "facing": 120,
+     "width": 180,
+     "depth": 500,
+     "conjectural": true,
+     "label": "Atago, Takao",
+     "state": "ready"
+    }
+   },
+   "date": {
+    "year": 1942,
+    "month": 11,
+    "day": 14
+   },
+   "light": "night",
+   "entities": [
+    {
+     "name": "Willis Augustus Lee",
+     "wikidata": "Q517781",
+     "role": "US commander"
+    },
+    {
+     "name": "Nobutake Kondo",
+     "wikidata": "Q922241",
+     "role": "Japanese commander"
+    }
+   ]
+  },
+  {
+   "id": "destroyers-sacrificed",
+   "title": "The American destroyers are wiped out",
+   "time": "23:17-23:48",
+   "narrative": "The two battleships opened fire on the Sendai group at 23:17 by radar, then ceased fire when it vanished from the screen. Five minutes later the four destroyers met Ayanami and the Nagara group. Nagara's gunfire exploded Preston's magazines, while Ayanami's shells and a torpedo took the bow off Walke; both sank within ten minutes. Another torpedo blew the bow off Benham, and Gwin was hit in her engine room. Lee ordered Benham and Gwin to retire at 23:48.",
+   "positions": {
+    "us-tf-dd": {
+     "at": [
+      159.843508,
+      -9.199638
+     ],
+     "state": "engaged"
+    },
+    "us-washington": {
+     "at": [
+      159.86082,
+      -9.21043
+     ],
+     "state": "engaged"
+    },
+    "us-south-dakota": {
+     "at": [
+      159.875398,
+      -9.218524
+     ]
+    },
+    "jp-sendai": {
+     "at": [
+      159.849886,
+      -9.146578
+     ],
+     "facing": 200
+    },
+    "jp-ayanami": {
+     "at": [
+      159.824373,
+      -9.181652
+     ],
+     "state": "engaged"
+    },
+    "jp-nagara": {
+     "at": [
+      159.812528,
+      -9.182551
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-tf-dd",
+     "type": "attack",
+     "path": [
+      [
+       159.844419,
+       -9.200537
+      ],
+      [
+       159.843508,
+       -9.199638
+      ]
+     ]
+    },
+    {
+     "unit": "us-washington",
+     "type": "advance",
+     "path": [
+      [
+       159.868109,
+       -9.214027
+      ],
+      [
+       159.86082,
+       -9.21043
+      ]
+     ]
+    },
+    {
+     "unit": "us-south-dakota",
+     "type": "advance",
+     "path": [
+      [
+       159.882323,
+       -9.222121
+      ],
+      [
+       159.875398,
+       -9.218524
+      ]
+     ]
+    },
+    {
+     "unit": "jp-sendai",
+     "type": "advance",
+     "path": [
+      [
+       159.840774,
+       -9.065639
+      ],
+      [
+       159.849886,
+       -9.146578
+      ]
+     ]
+    },
+    {
+     "unit": "jp-ayanami",
+     "type": "attack",
+     "path": [
+      [
+       159.804327,
+       -9.164565
+      ],
+      [
+       159.824373,
+       -9.181652
+      ]
+     ]
+    },
+    {
+     "unit": "jp-nagara",
+     "type": "advance",
+     "path": [
+      [
+       159.786104,
+       -9.173558
+      ],
+      [
+       159.812528,
+       -9.182551
+      ]
+     ]
+    },
+    {
+     "unit": "us-washington",
+     "type": "fire",
+     "path": [
+      [
+       159.86082,
+       -9.21043
+      ],
+      [
+       159.849886,
+       -9.146578
+      ]
+     ],
+     "label": "Radar fire, 23:17"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      159.838041,
+      -9.194242
+     ],
+     "text": "Preston and Walke sunk",
+     "kind": "death",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 11,
+    "day": 14
+   },
+   "light": "night"
+  },
+  {
+   "id": "south-dakota",
+   "title": "South Dakota is blind and lit up",
+   "time": "c. 23:35-00:17, 15 November",
+   "narrative": "Washington swung left behind the burning destroyers. South Dakota suffered electrical failures that left most guns, her radar and radios dead, and, turning to avoid Benham, was silhouetted by the flames. Kondo, told that the American destroyers had been beaten, turned his bombardment force toward Guadalcanal. From about midnight Kirishima and other ships lit and fired on South Dakota with guns and torpedoes, while the almost helpless ship could barely return fire.",
+   "positions": {
+    "us-washington": {
+     "at": [
+      159.868109,
+      -9.26349
+     ],
+     "facing": 215,
+     "state": "ready"
+    },
+    "us-south-dakota": {
+     "at": [
+      159.86902,
+      -9.225718
+     ],
+     "facing": 330,
+     "state": "wavering"
+    },
+    "us-tf-dd": {
+     "at": [
+      159.848975,
+      -9.208631
+     ],
+     "state": "wavering"
+    },
+    "jp-kirishima": {
+     "at": [
+      159.824373,
+      -9.204135
+     ],
+     "facing": 130,
+     "state": "engaged"
+    },
+    "jp-cruisers": {
+     "at": [
+      159.813439,
+      -9.196041
+     ],
+     "facing": 130,
+     "state": "engaged"
+    },
+    "jp-nagara": {
+     "at": [
+      159.820728,
+      -9.192443
+     ],
+     "facing": 130,
+     "state": "ready"
+    },
+    "jp-ayanami": {
+     "at": [
+      159.84533,
+      -9.203235
+     ],
+     "facing": 150,
+     "state": "burning"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-washington",
+     "type": "advance",
+     "path": [
+      [
+       159.86082,
+       -9.21043
+      ],
+      [
+       159.868109,
+       -9.26349
+      ]
+     ]
+    },
+    {
+     "unit": "us-south-dakota",
+     "type": "advance",
+     "path": [
+      [
+       159.875398,
+       -9.218524
+      ],
+      [
+       159.86902,
+       -9.225718
+      ]
+     ]
+    },
+    {
+     "unit": "jp-kirishima",
+     "type": "attack",
+     "path": [
+      [
+       159.745101,
+       -9.142082
+      ],
+      [
+       159.824373,
+       -9.204135
+      ]
+     ]
+    },
+    {
+     "unit": "jp-cruisers",
+     "type": "advance",
+     "path": [
+      [
+       159.757858,
+       -9.151075
+      ],
+      [
+       159.813439,
+       -9.196041
+      ]
+     ]
+    },
+    {
+     "unit": "jp-nagara",
+     "type": "advance",
+     "path": [
+      [
+       159.812528,
+       -9.182551
+      ],
+      [
+       159.820728,
+       -9.192443
+      ]
+     ]
+    },
+    {
+     "unit": "jp-ayanami",
+     "type": "advance",
+     "path": [
+      [
+       159.824373,
+       -9.181652
+      ],
+      [
+       159.84533,
+       -9.203235
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      159.859909,
+      -9.216725
+     ],
+     "text": "South Dakota lit by searchlights",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 11,
+    "day": 15
+   },
+   "light": "night"
+  },
+  {
+   "id": "washington-strikes",
+   "title": "Washington pummels Kirishima",
+   "time": "Midnight-01:04, 15 November",
+   "narrative": "Unseen by the Japanese, Washington closed to about 8,200 metres and, once searchlights showed which ship was South Dakota, fired at Kirishima. Between eight and twenty main-battery and at least seventeen secondary shells disabled her turrets, flooded her and jammed her rudder so that she circled helplessly. Kondo called every ship to converge at 00:25; Kagero's and Oyashio's torpedoes missed. Washington then steamed north-west toward the Russell Islands, drawing the Japanese away, and Kondo retired about 01:04.",
+   "positions": {
+    "us-washington": {
+     "facing": 325,
+     "state": "engaged"
+    },
+    "jp-kirishima": {
+     "at": [
+      159.825284,
+      -9.203235
+     ],
+     "facing": 80,
+     "state": "burning"
+    },
+    "us-south-dakota": {
+     "at": [
+      159.881777,
+      -9.270684
+     ],
+     "facing": 150
+    },
+    "us-tf-dd": {
+     "at": [
+      159.868109,
+      -9.244604
+     ],
+     "facing": 150
+    },
+    "jp-cruisers": {
+     "at": [
+      159.804327,
+      -9.188846
+     ],
+     "facing": 300,
+     "state": "ready"
+    },
+    "jp-nagara": {
+     "at": [
+      159.799771,
+      -9.181652
+     ],
+     "facing": 300
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-washington",
+     "type": "attack",
+     "path": [
+      [
+       159.868109,
+       -9.26349
+      ],
+      [
+       159.868109,
+       -9.26349
+      ]
+     ]
+    },
+    {
+     "unit": "jp-kirishima",
+     "type": "rout",
+     "path": [
+      [
+       159.824373,
+       -9.204135
+      ],
+      [
+       159.825284,
+       -9.203235
+      ]
+     ]
+    },
+    {
+     "unit": "us-washington",
+     "type": "fire",
+     "path": [
+      [
+       159.868109,
+       -9.26349
+      ],
+      [
+       159.825284,
+       -9.203235
+      ]
+     ],
+     "label": "Main and secondary batteries"
+    },
+    {
+     "unit": "us-south-dakota",
+     "type": "retreat",
+     "path": [
+      [
+       159.86902,
+       -9.225718
+      ],
+      [
+       159.881777,
+       -9.270684
+      ]
+     ]
+    },
+    {
+     "unit": "us-tf-dd",
+     "type": "retreat",
+     "path": [
+      [
+       159.848975,
+       -9.208631
+      ],
+      [
+       159.868109,
+       -9.244604
+      ]
+     ]
+    },
+    {
+     "unit": "jp-cruisers",
+     "type": "retreat",
+     "path": [
+      [
+       159.813439,
+       -9.196041
+      ],
+      [
+       159.804327,
+       -9.188846
+      ]
+     ]
+    },
+    {
+     "unit": "jp-nagara",
+     "type": "retreat",
+     "path": [
+      [
+       159.820728,
+       -9.192443
+      ],
+      [
+       159.799771,
+       -9.181652
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      159.825284,
+      -9.19694
+     ],
+     "text": "Kirishima circles, steering jammed",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 11,
+    "day": 15
+   },
+   "light": "night"
+  },
+  {
+   "id": "transports-beach",
+   "title": "The convoy is beached and the offensive ends",
+   "time": "Morning, 15 November",
+   "narrative": "Kondo had broken off believing the way clear for the convoy, apparently disregarding the threat of air attack in the morning. The four remaining transports beached themselves at Tassafaronga by 04:00, and aircraft, field artillery and the destroyer Meade set them afire; only 2,000 to 3,000 of the embarked troops got ashore. Kirishima and the destroyer Ayanami had gone down in the night. Unable to neutralize Henderson Field, Japan could not mount another offensive; on 31 December it agreed to evacuate the island, and the last troops left in early February 1943.",
+   "positions": {
+    "jp-kirishima": {
+     "state": "sunk"
+    },
+    "jp-ayanami": {
+     "state": "sunk"
+    },
+    "jp-transports": {
+     "at": [
+      159.868109,
+      -9.373207
+     ],
+     "facing": 180,
+     "frame": true,
+     "state": "aground",
+     "label": "Transports beached"
+    },
+    "jp-nagara": {
+     "state": "hidden"
+    },
+    "jp-cruisers": {
+     "state": "hidden"
+    },
+    "us-air": {
+     "facing": 270,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-air",
+     "type": "fire",
+     "path": [
+      [
+       160.046698,
+       -9.428065
+      ],
+      [
+       159.868109,
+       -9.373207
+      ]
+     ],
+     "label": "Air and gun attacks"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      159.870843,
+      -9.363314
+     ],
+     "text": "4 transports burn on the beach",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 11,
+    "day": 15
+   }
+  }
+ ]
+}

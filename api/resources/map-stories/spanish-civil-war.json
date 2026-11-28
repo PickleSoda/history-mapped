@@ -1,0 +1,3762 @@
+{
+ "schema": 3,
+ "slug": "spanish-civil-war",
+ "kind": "war",
+ "entity": {
+  "name": "Spanish Civil War",
+  "wikidata": "Q10859"
+ },
+ "title": "Spanish Civil War, 1936-1939",
+ "date_label": "1936-1939",
+ "year": 1936,
+ "period": {
+  "start": {
+   "year": 1936,
+   "month": 7
+  },
+  "end": {
+   "year": 1975,
+   "month": 11
+  }
+ },
+ "camera": {
+  "center": [
+   -4.0,
+   40.0
+  ],
+  "zoom": 5.0
+ },
+ "intro": "The Spanish Civil War began in July 1936 when a group of generals rose against the Popular Front government of the Second Republic. The coup failed to take the main cities, and split Spain between the Republic, backed by the Soviet Union, and the Nationalists, aided by Fascist Italy and Nazi Germany. The Nationalists, drawing on the Army of Africa, advanced from Morocco and Seville towards Madrid, failed to take it in 1936, and then turned north to take the Basque country and Asturias in 1937. In 1938 they reached the Mediterranean and held off the Ebro offensive, and in early 1939 they took Catalonia and Madrid. Franco ruled until 1975.",
+ "outcome": "Nationalist victory on 1 April 1939 and the dictatorship of Francisco Franco, which lasted until his death in 1975.",
+ "uncertainty": "Army routes between named towns (Tetouan to Madrid, the northern coast, Aragon to Catalonia) are reconstructed, as are all the unit positions, which show where an army was operating rather than a recorded line. The shaded Nationalist zones are rough schematic outlines, not frontlines. The war's death toll is still disputed, and figures vary widely; for Guernica they run from the 1,654 dead reported at the time to under 300 in recent studies. The sources also differ on dates. The Guernica raid is 26 April in the articles but 27 April in Wikidata. San Sebastian fell on 15 September in the war article but 13 September in the Bilbao article. The war article puts the Republican move on Segovia in July; its own article, followed here, gives 31 May to 6 June. The war article runs the Ebro battle from 24 July to 26 November, the battle article to 16 November. Wikidata dates the Siege of Madrid 8-23 November 1936, the span of the repulsed assault; the siege article runs the assault to early December and the siege to 28 March 1939.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Nationalist advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Nationalist-held land (schematic)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Republican forces",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Spanish Civil War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spanish_Civil_War",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Madrid - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Madrid",
+   "kind": "web"
+  },
+  {
+   "title": "Bombing of Guernica - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Guernica",
+   "kind": "web"
+  },
+  {
+   "title": "Segovia Offensive - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Segovia_Offensive",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Bilbao - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bilbao",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Brunete - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Brunete",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Teruel - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Teruel",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Ebro - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Ebro",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "nat",
+   "name": "Nationalists",
+   "color": "#b91c1c"
+  },
+  {
+   "id": "rep",
+   "name": "Republic",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Second Spanish Republic",
+    "wikidata": "Q178038"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "africa",
+   "side": "nat",
+   "kind": "army",
+   "label": "Army of Africa"
+  },
+  {
+   "id": "north",
+   "side": "nat",
+   "kind": "army",
+   "label": "Nationalist northern army"
+  },
+  {
+   "id": "ctv",
+   "side": "nat",
+   "kind": "army",
+   "label": "Italian CTV"
+  },
+  {
+   "id": "condor",
+   "side": "nat",
+   "kind": "group",
+   "label": "Condor Legion"
+  },
+  {
+   "id": "nateast",
+   "side": "nat",
+   "kind": "army",
+   "label": "Nationalist army in the east"
+  },
+  {
+   "id": "natfinal",
+   "side": "nat",
+   "kind": "army",
+   "label": "Nationalist armies"
+  },
+  {
+   "id": "repmadrid",
+   "side": "rep",
+   "kind": "army",
+   "label": "Madrid defenders"
+  },
+  {
+   "id": "basque",
+   "side": "rep",
+   "kind": "army",
+   "label": "Basque army"
+  },
+  {
+   "id": "repeast",
+   "side": "rep",
+   "kind": "army",
+   "label": "Republican army in the east"
+  },
+  {
+   "id": "repebro",
+   "side": "rep",
+   "kind": "army",
+   "label": "Army of the Ebro"
+  },
+  {
+   "id": "exiles",
+   "side": "rep",
+   "kind": "group",
+   "label": "Republican refugees"
+  }
+ ],
+ "features": [
+  {
+   "id": "tetouan",
+   "kind": "city",
+   "label": "Tetouan",
+   "at": [
+    -5.37,
+    35.57
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tetouan"
+   }
+  },
+  {
+   "id": "seville",
+   "kind": "city",
+   "label": "Seville",
+   "at": [
+    -5.98,
+    37.39
+   ],
+   "active": false,
+   "entity": {
+    "name": "Seville",
+    "wikidata": "Q8717"
+   }
+  },
+  {
+   "id": "madrid",
+   "kind": "city",
+   "label": "Madrid",
+   "at": [
+    -3.69,
+    40.42
+   ],
+   "active": false,
+   "entity": {
+    "name": "Madrid",
+    "wikidata": "Q2807"
+   }
+  },
+  {
+   "id": "pamplona",
+   "kind": "city",
+   "label": "Pamplona",
+   "at": [
+    -1.64,
+    42.82
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pamplona"
+   }
+  },
+  {
+   "id": "burgos",
+   "kind": "city",
+   "label": "Burgos",
+   "at": [
+    -3.7,
+    42.34
+   ],
+   "active": false,
+   "entity": {
+    "name": "Burgos"
+   }
+  },
+  {
+   "id": "toledo",
+   "kind": "city",
+   "label": "Toledo",
+   "at": [
+    -4.02,
+    39.86
+   ],
+   "active": false,
+   "entity": {
+    "name": "Toledo"
+   }
+  },
+  {
+   "id": "badajoz",
+   "kind": "city",
+   "label": "Badajoz",
+   "at": [
+    -6.97,
+    38.88
+   ],
+   "active": false,
+   "entity": {
+    "name": "Badajoz"
+   }
+  },
+  {
+   "id": "barcelona",
+   "kind": "city",
+   "label": "Barcelona",
+   "at": [
+    2.17,
+    41.39
+   ],
+   "active": false,
+   "entity": {
+    "name": "Barcelona",
+    "wikidata": "Q1492"
+   }
+  },
+  {
+   "id": "valencia",
+   "kind": "city",
+   "label": "Valencia",
+   "at": [
+    -0.38,
+    39.47
+   ],
+   "active": false,
+   "entity": {
+    "name": "Valencia",
+    "wikidata": "Q8818"
+   }
+  },
+  {
+   "id": "bilbao",
+   "kind": "city",
+   "label": "Bilbao",
+   "at": [
+    -2.93,
+    43.26
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bilbao",
+    "wikidata": "Q8692"
+   }
+  },
+  {
+   "id": "santander",
+   "kind": "city",
+   "label": "Santander",
+   "at": [
+    -3.8,
+    43.46
+   ],
+   "active": false,
+   "entity": {
+    "name": "Santander"
+   }
+  },
+  {
+   "id": "gijon",
+   "kind": "city",
+   "label": "Gijon",
+   "at": [
+    -5.66,
+    43.54
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gijon"
+   }
+  },
+  {
+   "id": "oviedo",
+   "kind": "city",
+   "label": "Oviedo",
+   "at": [
+    -5.85,
+    43.36
+   ],
+   "active": false,
+   "entity": {
+    "name": "Oviedo"
+   }
+  },
+  {
+   "id": "malaga",
+   "kind": "city",
+   "label": "Malaga",
+   "at": [
+    -4.42,
+    36.72
+   ],
+   "active": false,
+   "entity": {
+    "name": "Malaga"
+   }
+  },
+  {
+   "id": "teruel",
+   "kind": "city",
+   "label": "Teruel",
+   "at": [
+    -1.11,
+    40.34
+   ],
+   "active": false,
+   "entity": {
+    "name": "Teruel"
+   }
+  },
+  {
+   "id": "zaragoza",
+   "kind": "city",
+   "label": "Zaragoza",
+   "at": [
+    -0.88,
+    41.65
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zaragoza"
+   }
+  },
+  {
+   "id": "vinaros",
+   "kind": "city",
+   "label": "Vinaros",
+   "at": [
+    0.47,
+    40.47
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vinaros"
+   }
+  },
+  {
+   "id": "tarragona",
+   "kind": "city",
+   "label": "Tarragona",
+   "at": [
+    1.25,
+    41.12
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tarragona"
+   }
+  },
+  {
+   "id": "girona",
+   "kind": "city",
+   "label": "Girona",
+   "at": [
+    2.82,
+    41.98
+   ],
+   "active": false,
+   "entity": {
+    "name": "Girona"
+   }
+  },
+  {
+   "id": "irun",
+   "kind": "city",
+   "label": "Irun",
+   "at": [
+    -1.78,
+    43.33
+   ],
+   "active": false,
+   "entity": {
+    "name": "Irun"
+   }
+  },
+  {
+   "id": "sanseb",
+   "kind": "city",
+   "label": "San Sebastian",
+   "at": [
+    -1.98,
+    43.32
+   ],
+   "active": false,
+   "entity": {
+    "name": "San Sebastian"
+   }
+  },
+  {
+   "id": "irunsite",
+   "kind": "site",
+   "label": "Battle of Irun, 1936",
+   "at": [
+    -1.78,
+    43.33
+   ],
+   "entity": {
+    "name": "Battle of Irún",
+    "wikidata": "Q2887997"
+   },
+   "active": false
+  },
+  {
+   "id": "alcazarsite",
+   "kind": "site",
+   "label": "Alcazar of Toledo, 1936",
+   "at": [
+    -4.0206,
+    39.8582
+   ],
+   "entity": {
+    "name": "Siege of the Alcazar",
+    "wikidata": "Q815108"
+   },
+   "active": false
+  },
+  {
+   "id": "madridsite",
+   "kind": "site",
+   "label": "Siege of Madrid, 1936-39",
+   "at": [
+    -3.69,
+    40.42
+   ],
+   "entity": {
+    "name": "Siege of Madrid",
+    "wikidata": "Q685062"
+   },
+   "active": false
+  },
+  {
+   "id": "jaramasite",
+   "kind": "site",
+   "label": "Battle of Jarama, 1937",
+   "at": [
+    -3.504,
+    40.218
+   ],
+   "entity": {
+    "name": "Battle of Jarama",
+    "wikidata": "Q3956"
+   },
+   "active": false
+  },
+  {
+   "id": "guadalajarasite",
+   "kind": "site",
+   "label": "Battle of Guadalajara, 1937",
+   "at": [
+    -3.167,
+    40.633
+   ],
+   "entity": {
+    "name": "Battle of Guadalajara",
+    "wikidata": "Q1641241"
+   },
+   "active": false
+  },
+  {
+   "id": "malagasite",
+   "kind": "site",
+   "label": "Battle of Malaga, 1937",
+   "at": [
+    -4.417,
+    36.717
+   ],
+   "entity": {
+    "name": "Battle of Málaga",
+    "wikidata": "Q2032683"
+   },
+   "active": false
+  },
+  {
+   "id": "guernicasite",
+   "kind": "site",
+   "label": "Bombing of Guernica, 1937",
+   "at": [
+    -2.667,
+    43.317
+   ],
+   "entity": {
+    "name": "Bombing of Guernica",
+    "wikidata": "Q170351"
+   },
+   "active": false
+  },
+  {
+   "id": "bilbaosite",
+   "kind": "site",
+   "label": "Battle of Bilbao, 1937",
+   "at": [
+    -2.917,
+    43.25
+   ],
+   "entity": {
+    "name": "Battle of Bilbao",
+    "wikidata": "Q2726112"
+   },
+   "active": false
+  },
+  {
+   "id": "brunetesite",
+   "kind": "site",
+   "label": "Battle of Brunete, 1937",
+   "at": [
+    -3.983,
+    40.4
+   ],
+   "entity": {
+    "name": "Battle of Brunete",
+    "wikidata": "Q2060419"
+   },
+   "active": false
+  },
+  {
+   "id": "teruelsite",
+   "kind": "site",
+   "label": "Battle of Teruel, 1937-38",
+   "at": [
+    -1.1,
+    40.35
+   ],
+   "entity": {
+    "name": "Battle of Teruel",
+    "wikidata": "Q1467456"
+   },
+   "active": false
+  },
+  {
+   "id": "ebrosite",
+   "kind": "site",
+   "label": "Battle of the Ebro, 1938",
+   "at": [
+    0.475,
+    41.164
+   ],
+   "entity": {
+    "name": "Battle of the Ebro",
+    "wikidata": "Q1280119"
+   },
+   "active": false
+  },
+  {
+   "id": "airliftroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Army of Africa: Tetouan to Madrid, 1936",
+   "line": [
+    [
+     -5.37,
+     35.57
+    ],
+    [
+     -5.4847,
+     35.7851
+    ],
+    [
+     -5.6,
+     36.0
+    ],
+    [
+     -5.6937,
+     36.3476
+    ],
+    [
+     -5.7883,
+     36.6952
+    ],
+    [
+     -5.8837,
+     37.0426
+    ],
+    [
+     -5.98,
+     37.39
+    ],
+    [
+     -6.0508,
+     37.6961
+    ],
+    [
+     -6.1222,
+     38.0021
+    ],
+    [
+     -6.1942,
+     38.3081
+    ],
+    [
+     -6.2668,
+     38.6141
+    ],
+    [
+     -6.34,
+     38.92
+    ],
+    [
+     -6.0416,
+     39.1296
+    ],
+    [
+     -5.7414,
+     39.3383
+    ],
+    [
+     -5.4394,
+     39.5463
+    ],
+    [
+     -5.1356,
+     39.7536
+    ],
+    [
+     -4.83,
+     39.96
+    ],
+    [
+     -4.4247,
+     39.9107
+    ],
+    [
+     -4.02,
+     39.86
+    ],
+    [
+     -3.9105,
+     40.1401
+    ],
+    [
+     -3.8,
+     40.42
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "northroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Northern campaign, 1936-37",
+   "line": [
+    [
+     -1.64,
+     42.82
+    ],
+    [
+     -1.9,
+     43.0
+    ],
+    [
+     -1.78,
+     43.33
+    ],
+    [
+     -1.98,
+     43.32
+    ],
+    [
+     -2.3235,
+     43.319
+    ],
+    [
+     -2.667,
+     43.317
+    ],
+    [
+     -2.93,
+     43.26
+    ],
+    [
+     -3.3643,
+     43.3608
+    ],
+    [
+     -3.8,
+     43.46
+    ],
+    [
+     -4.2645,
+     43.4828
+    ],
+    [
+     -4.7294,
+     43.5038
+    ],
+    [
+     -5.1946,
+     43.5228
+    ],
+    [
+     -5.66,
+     43.54
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "eastroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Aragon, the Ebro and Catalonia, 1938-39",
+   "line": [
+    [
+     -1.11,
+     40.34
+    ],
+    [
+     -0.8075,
+     40.4275
+    ],
+    [
+     -0.5041,
+     40.5141
+    ],
+    [
+     -0.2,
+     40.6
+    ],
+    [
+     0.1353,
+     40.5355
+    ],
+    [
+     0.47,
+     40.47
+    ],
+    [
+     0.3,
+     40.8
+    ],
+    [
+     0.44,
+     41.05
+    ],
+    [
+     0.8448,
+     41.0857
+    ],
+    [
+     1.25,
+     41.12
+    ],
+    [
+     1.5558,
+     41.2108
+    ],
+    [
+     1.8625,
+     41.3008
+    ],
+    [
+     2.17,
+     41.39
+    ],
+    [
+     2.3853,
+     41.5871
+    ],
+    [
+     2.602,
+     41.7837
+    ],
+    [
+     2.82,
+     41.98
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "natnorth",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Nationalist north-west, from July 1936",
+   "area": [
+    [
+     [
+      -5.7684,
+      40.7607
+     ],
+     [
+      -5.9325,
+      40.8796
+     ],
+     [
+      -6.7775,
+      42.2899
+     ],
+     [
+      -7.791,
+      42.121
+     ],
+     [
+      -8.6715,
+      42.0181
+     ],
+     [
+      -8.9009,
+      42.0596
+     ],
+     [
+      -9.007,
+      42.1669
+     ],
+     [
+      -9.023,
+      42.2556
+     ],
+     [
+      -8.5384,
+      43.5511
+     ],
+     [
+      -8.4423,
+      43.6605
+     ],
+     [
+      -8.3376,
+      43.7034
+     ],
+     [
+      -8.2181,
+      43.7143
+     ],
+     [
+      -8.0506,
+      43.6681
+     ],
+     [
+      -6.5018,
+      42.7787
+     ],
+     [
+      -2.6947,
+      43.0741
+     ],
+     [
+      -1.5608,
+      43.0372
+     ],
+     [
+      -1.4445,
+      42.9933
+     ],
+     [
+      -1.3639,
+      42.918
+     ],
+     [
+      -0.5873,
+      41.7026
+     ],
+     [
+      -0.5839,
+      41.6106
+     ],
+     [
+      -0.6299,
+      41.5253
+     ],
+     [
+      -0.7177,
+      41.4608
+     ],
+     [
+      -0.8324,
+      41.4281
+     ],
+     [
+      -5.5968,
+      40.7503
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "nat"
+  },
+  {
+   "id": "natsouth",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Nationalist south-west",
+   "area": [
+    [
+     -5.9675,
+     36.4553
+    ],
+    [
+     -6.0735,
+     36.324
+    ],
+    [
+     -6.3176,
+     36.2611
+    ],
+    [
+     -6.5456,
+     36.3553
+    ],
+    [
+     -6.6247,
+     36.5518
+    ],
+    [
+     -6.2819,
+     37.5138
+    ],
+    [
+     -6.1443,
+     37.6262
+    ],
+    [
+     -5.9508,
+     37.6588
+    ],
+    [
+     -5.7196,
+     37.5635
+    ],
+    [
+     -5.6418,
+     37.3664
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "nat"
+  },
+  {
+   "id": "natgain",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Eastern land taken, 1938-39",
+   "area": [
+    [
+     [
+      -1.2002,
+      40.2568
+     ],
+     [
+      -1.2463,
+      40.3108
+     ],
+     [
+      -1.2504,
+      40.354
+     ],
+     [
+      -1.0232,
+      41.6642
+     ],
+     [
+      -1.0147,
+      41.6784
+     ],
+     [
+      -1.0115,
+      41.6948
+     ],
+     [
+      -0.9942,
+      41.7126
+     ],
+     [
+      -0.9894,
+      41.7205
+     ],
+     [
+      -0.9838,
+      41.7232
+     ],
+     [
+      -0.4879,
+      42.2312
+     ],
+     [
+      -0.4081,
+      42.2479
+     ],
+     [
+      -0.3289,
+      42.2297
+     ],
+     [
+      0.7406,
+      41.6794
+     ],
+     [
+      0.7644,
+      41.6204
+     ],
+     [
+      0.7412,
+      41.5614
+     ],
+     [
+      0.4626,
+      41.3417
+     ],
+     [
+      0.583,
+      41.0542
+     ],
+     [
+      0.6118,
+      40.4741
+     ],
+     [
+      0.5769,
+      40.3991
+     ],
+     [
+      0.4839,
+      40.3626
+     ],
+     [
+      -1.0936,
+      40.2328
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "nat"
+  }
+ ],
+ "steps": [
+  {
+   "id": "coup",
+   "title": "The generals rise",
+   "time": "July 1936",
+   "narrative": "In Spanish Morocco the plan was discovered on 17 July and the officers rose at once, meeting little resistance. On the mainland, where Mola, the chief planner, directed the rising from Pamplona, it followed a day later. Quick action by rebels or militias often decided a town. Queipo de Llano secured Seville, and the conservative, Catholic regions of Old Castile, Leon and Galicia fell quickly. Workers armed by the government defeated the army in Madrid, Barcelona and Valencia. Spain split in two, with eleven million of its twenty-five million people under rebel control, and the Army of Africa, the army's toughest troops, still across the Strait.",
+   "positions": {
+    "africa": {
+     "at": [
+      -5.37,
+      35.57
+     ]
+    },
+    "north": {
+     "at": [
+      -1.64,
+      42.82
+     ]
+    }
+   },
+   "date": {
+    "year": 1936,
+    "month": 7,
+    "end": {
+     "year": 1936,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -4.5,
+     39.5
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Second Spanish Republic",
+     "wikidata": "Q178038",
+     "role": "the government attacked",
+     "show": true
+    },
+    {
+     "name": "Spanish protectorate in Morocco",
+     "wikidata": "Q457242",
+     "role": "where the rising began",
+     "show": true
+    },
+    {
+     "name": "Emilio Mola",
+     "wikidata": "Q352918",
+     "role": "chief planner"
+    },
+    {
+     "name": "Gonzalo Queipo de Llano",
+     "wikidata": "Q554322",
+     "role": "took Seville"
+    },
+    {
+     "name": "Army of Africa",
+     "wikidata": "Q2862878",
+     "role": "the rebels' best troops"
+    }
+   ],
+   "features": {
+    "tetouan": {
+     "active": true
+    },
+    "seville": {
+     "active": true,
+     "state": "captured",
+     "by": "nat"
+    },
+    "madrid": {
+     "active": true
+    },
+    "pamplona": {
+     "active": true
+    },
+    "burgos": {
+     "active": true
+    },
+    "barcelona": {
+     "active": true
+    },
+    "valencia": {
+     "active": true
+    },
+    "natnorth": {
+     "active": true
+    },
+    "natsouth": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "airlift",
+   "title": "The air bridge to Seville",
+   "time": "July-August 1936",
+   "narrative": "With the Republican navy blockading Spanish Morocco, the rebels moved the Army of Africa over the Strait by air and sea, helped by German transport planes flying between Tetouan and Seville. The Seville pocket became the landing point for Franco's troops. They took Cadiz, then advanced north through Extremadura towards Madrid, beating militias that were poorly armed against professional soldiers. Sanjurjo, the figurehead of the coup, died in a plane crash on 20 July, leaving Mola commanding in the north and Franco in the south.",
+   "positions": {
+    "africa": {
+     "at": [
+      -6.34,
+      38.92
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "africa",
+     "type": "advance",
+     "path": [
+      [
+       -5.37,
+       35.57
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       -5.98,
+       37.39
+      ],
+      [
+       -6.34,
+       38.92
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1936,
+    "month": 7,
+    "end": {
+     "year": 1936,
+     "month": 8
+    }
+   },
+   "entities": [
+    {
+     "name": "Francisco Franco",
+     "wikidata": "Q29179",
+     "role": "led the southern army"
+    },
+    {
+     "name": "Army of Africa",
+     "wikidata": "Q2862878",
+     "role": "airlifted from Morocco"
+    }
+   ],
+   "features": {
+    "badajoz": {
+     "active": true
+    },
+    "airliftroute": {
+     "active": true,
+     "line": [
+      [
+       -5.37,
+       35.57
+      ],
+      [
+       -5.4847,
+       35.7851
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       -5.6937,
+       36.3476
+      ],
+      [
+       -5.7883,
+       36.6952
+      ],
+      [
+       -5.8837,
+       37.0426
+      ],
+      [
+       -5.98,
+       37.39
+      ],
+      [
+       -6.0508,
+       37.6961
+      ],
+      [
+       -6.1222,
+       38.0021
+      ],
+      [
+       -6.1942,
+       38.3081
+      ],
+      [
+       -6.2668,
+       38.6141
+      ],
+      [
+       -6.34,
+       38.92
+      ]
+     ]
+    },
+    "natsouth": {
+     "area": [
+      [
+       -6.0213,
+       36.4678
+      ],
+      [
+       -6.152,
+       36.3345
+      ],
+      [
+       -6.3078,
+       36.3056
+      ],
+      [
+       -6.4578,
+       36.3502
+      ],
+      [
+       -6.5665,
+       36.4958
+      ],
+      [
+       -7.0351,
+       38.8447
+      ],
+      [
+       -6.9814,
+       39.0147
+      ],
+      [
+       -6.843,
+       39.0929
+      ],
+      [
+       -6.267,
+       39.1376
+      ],
+      [
+       -6.1282,
+       39.0732
+      ],
+      [
+       -6.0558,
+       38.961
+      ],
+      [
+       -5.6974,
+       37.3783
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "north",
+   "title": "Mola takes the Basque frontier",
+   "time": "July-September 1936",
+   "narrative": "In the north, Mola's columns under Colonel Beorlegui moved on Gipuzkoa between July and September. On 5 September the Nationalists won the battle of Irun and shut the French border to the Republic, and on 15 September San Sebastian fell to them. The capture of Gipuzkoa isolated the Republican provinces of the north, now cut off from France. The Republic itself was changing: Giral resigned on 4 September and the Socialist Largo Caballero formed a government. Ferrol, the main naval base on the Galician coast, had already fallen to the rebels on 21 July.",
+   "positions": {
+    "north": {
+     "at": [
+      -1.98,
+      43.32
+     ]
+    },
+    "basque": {
+     "at": [
+      -2.93,
+      43.26
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "north",
+     "type": "advance",
+     "path": [
+      [
+       -1.64,
+       42.82
+      ],
+      [
+       -1.9,
+       43.0
+      ],
+      [
+       -1.78,
+       43.33
+      ],
+      [
+       -1.98,
+       43.32
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1936,
+    "month": 7,
+    "end": {
+     "year": 1936,
+     "month": 9
+    }
+   },
+   "entities": [
+    {
+     "name": "Battle of Irún",
+     "wikidata": "Q2887997",
+     "role": "closed the French frontier"
+    },
+    {
+     "name": "Second Spanish Republic",
+     "wikidata": "Q178038",
+     "role": "cut off in the north",
+     "show": true
+    }
+   ],
+   "features": {
+    "irun": {
+     "active": true,
+     "state": "captured",
+     "by": "nat"
+    },
+    "sanseb": {
+     "active": true,
+     "state": "captured",
+     "by": "nat"
+    },
+    "bilbao": {
+     "active": true
+    },
+    "natnorth": {
+     "area": [
+      [
+       [
+        -5.9325,
+        40.8796
+       ],
+       [
+        -6.7775,
+        42.2899
+       ],
+       [
+        -7.791,
+        42.121
+       ],
+       [
+        -8.6715,
+        42.0181
+       ],
+       [
+        -8.9009,
+        42.0596
+       ],
+       [
+        -9.007,
+        42.1669
+       ],
+       [
+        -9.023,
+        42.2556
+       ],
+       [
+        -8.5384,
+        43.5511
+       ],
+       [
+        -8.4423,
+        43.6605
+       ],
+       [
+        -8.3376,
+        43.7034
+       ],
+       [
+        -8.2181,
+        43.7143
+       ],
+       [
+        -8.0506,
+        43.6681
+       ],
+       [
+        -6.5018,
+        42.7787
+       ],
+       [
+        -2.6947,
+        43.0741
+       ],
+       [
+        -1.8631,
+        43.047
+       ],
+       [
+        -2.0353,
+        43.2999
+       ],
+       [
+        -2.039,
+        43.3334
+       ],
+       [
+        -2.0097,
+        43.3595
+       ],
+       [
+        -1.9754,
+        43.3648
+       ],
+       [
+        -1.7952,
+        43.3548
+       ],
+       [
+        -1.7599,
+        43.3442
+       ],
+       [
+        -1.7442,
+        43.3293
+       ],
+       [
+        -1.6492,
+        43.0401
+       ],
+       [
+        -1.5608,
+        43.0372
+       ],
+       [
+        -1.4445,
+        42.9933
+       ],
+       [
+        -1.3639,
+        42.918
+       ],
+       [
+        -0.5873,
+        41.7026
+       ],
+       [
+        -0.5839,
+        41.6106
+       ],
+       [
+        -0.6299,
+        41.5253
+       ],
+       [
+        -0.7177,
+        41.4608
+       ],
+       [
+        -0.8324,
+        41.4281
+       ],
+       [
+        -5.5968,
+        40.7503
+       ],
+       [
+        -5.7684,
+        40.7607
+       ]
+      ]
+     ]
+    },
+    "irunsite": {
+     "active": true
+    },
+    "northroute": {
+     "active": true,
+     "line": [
+      [
+       -1.64,
+       42.82
+      ],
+      [
+       -1.9,
+       43.0
+      ],
+      [
+       -1.78,
+       43.33
+      ],
+      [
+       -1.98,
+       43.32
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "alcazar",
+   "title": "Relief of the Alcazar",
+   "time": "September-October 1936",
+   "narrative": "The Army of Africa, Moroccan troops and Legionaries, pushed up through Extremadura towards the capital. Franco turned aside to relieve the Alcazar of Toledo, held by Colonel Moscardo's garrison since the start of the rising. The relief came on 27 September and was hailed as a propaganda triumph, though the detour gave Madrid time to prepare its defence. On 21 September the generals meeting at Salamanca had named Franco military chief, and in the days after the relief he took the title Caudillo. On 1 October he was confirmed head of state at Burgos.",
+   "positions": {
+    "africa": {
+     "at": [
+      -4.02,
+      39.86
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "africa",
+     "type": "advance",
+     "path": [
+      [
+       -6.34,
+       38.92
+      ],
+      [
+       -4.83,
+       39.96
+      ],
+      [
+       -4.02,
+       39.86
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1936,
+    "month": 9,
+    "end": {
+     "year": 1936,
+     "month": 10
+    }
+   },
+   "entities": [
+    {
+     "name": "Siege of the Alcazar",
+     "wikidata": "Q815108",
+     "role": "relieved 27 September"
+    },
+    {
+     "name": "Francisco Franco",
+     "wikidata": "Q29179",
+     "role": "became Generalisimo and Caudillo"
+    }
+   ],
+   "features": {
+    "toledo": {
+     "active": true
+    },
+    "alcazarsite": {
+     "active": true
+    },
+    "airliftroute": {
+     "line": [
+      [
+       -5.37,
+       35.57
+      ],
+      [
+       -5.4847,
+       35.7851
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       -5.6937,
+       36.3476
+      ],
+      [
+       -5.7883,
+       36.6952
+      ],
+      [
+       -5.8837,
+       37.0426
+      ],
+      [
+       -5.98,
+       37.39
+      ],
+      [
+       -6.0508,
+       37.6961
+      ],
+      [
+       -6.1222,
+       38.0021
+      ],
+      [
+       -6.1942,
+       38.3081
+      ],
+      [
+       -6.2668,
+       38.6141
+      ],
+      [
+       -6.34,
+       38.92
+      ],
+      [
+       -6.0416,
+       39.1296
+      ],
+      [
+       -5.7414,
+       39.3383
+      ],
+      [
+       -5.4394,
+       39.5463
+      ],
+      [
+       -5.1356,
+       39.7536
+      ],
+      [
+       -4.83,
+       39.96
+      ],
+      [
+       -4.4247,
+       39.9107
+      ],
+      [
+       -4.02,
+       39.86
+      ]
+     ]
+    },
+    "natsouth": {
+     "area": [
+      [
+       -6.0422,
+       36.426
+      ],
+      [
+       -6.1534,
+       36.3339
+      ],
+      [
+       -6.3089,
+       36.3057
+      ],
+      [
+       -6.4583,
+       36.3505
+      ],
+      [
+       -6.5531,
+       36.4538
+      ],
+      [
+       -7.0351,
+       38.8447
+      ],
+      [
+       -7.0177,
+       38.9646
+      ],
+      [
+       -6.9229,
+       39.0602
+      ],
+      [
+       -4.9514,
+       40.1647
+      ],
+      [
+       -4.7845,
+       40.1821
+      ],
+      [
+       -3.9178,
+       40.0707
+      ],
+      [
+       -3.7561,
+       39.9577
+      ],
+      [
+       -3.7278,
+       39.8752
+      ],
+      [
+       -3.764,
+       39.7511
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "madrid",
+   "title": "The assault on Madrid",
+   "time": "November 1936",
+   "narrative": "In October the Nationalists launched a major offensive on Madrid, reaching the city in early November. The government left for Valencia on 6 November and the main assault began on 8 November. Militias, the Fifth Regiment and the first International Brigades, though only about 3,000 foreign volunteers fought there, held the city in fierce fighting until 23 November. Franco could not take the capital by direct assault. Madrid stayed Republican until the last days of the war, under a siege that lasted until March 1939. Troops from Galicia had already relieved Oviedo on 17 October.",
+   "positions": {
+    "africa": {
+     "at": [
+      -3.8,
+      40.42
+     ]
+    },
+    "repmadrid": {
+     "at": [
+      -3.69,
+      40.42
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "africa",
+     "type": "advance",
+     "path": [
+      [
+       -4.02,
+       39.86
+      ],
+      [
+       -3.8,
+       40.42
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1936,
+    "month": 11,
+    "end": {
+     "year": 1936,
+     "month": 11
+    }
+   },
+   "entities": [
+    {
+     "name": "Siege of Madrid",
+     "wikidata": "Q685062",
+     "role": "the assault repulsed"
+    },
+    {
+     "name": "Second Spanish Republic",
+     "wikidata": "Q178038",
+     "role": "moved its seat to Valencia",
+     "show": true
+    }
+   ],
+   "features": {
+    "oviedo": {
+     "active": true
+    },
+    "madridsite": {
+     "active": true
+    },
+    "airliftroute": {
+     "line": [
+      [
+       -5.37,
+       35.57
+      ],
+      [
+       -5.4847,
+       35.7851
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       -5.6937,
+       36.3476
+      ],
+      [
+       -5.7883,
+       36.6952
+      ],
+      [
+       -5.8837,
+       37.0426
+      ],
+      [
+       -5.98,
+       37.39
+      ],
+      [
+       -6.0508,
+       37.6961
+      ],
+      [
+       -6.1222,
+       38.0021
+      ],
+      [
+       -6.1942,
+       38.3081
+      ],
+      [
+       -6.2668,
+       38.6141
+      ],
+      [
+       -6.34,
+       38.92
+      ],
+      [
+       -6.0416,
+       39.1296
+      ],
+      [
+       -5.7414,
+       39.3383
+      ],
+      [
+       -5.4394,
+       39.5463
+      ],
+      [
+       -5.1356,
+       39.7536
+      ],
+      [
+       -4.83,
+       39.96
+      ],
+      [
+       -4.4247,
+       39.9107
+      ],
+      [
+       -4.02,
+       39.86
+      ],
+      [
+       -3.9105,
+       40.1401
+      ],
+      [
+       -3.8,
+       40.42
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "jarama",
+   "title": "Malaga, Jarama and Guadalajara",
+   "time": "January-March 1937",
+   "narrative": "Franco tried again in 1937. Malaga, poorly defended, fell on 8 February after an offensive begun in mid-January. East of Madrid, the battle of Jarama, aimed at cutting the Valencia road, cost heavily on both sides, with estimates of 6,000 to 20,000 casualties, and the Nationalists gained only a little ground. At Guadalajara in March, Italian troops of the Corpo Truppe Volontarie were beaten in what has been called the Republic's only publicised victory of the war. German advisers argued that the Nationalists should first turn to weaker fronts, which pointed them north.",
+   "positions": {
+    "ctv": {
+     "at": [
+      -3.05,
+      40.78
+     ]
+    },
+    "africa": {
+     "at": [
+      -3.6,
+      40.25
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "africa",
+     "type": "advance",
+     "path": [
+      [
+       -3.8,
+       40.42
+      ],
+      [
+       -3.6,
+       40.25
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1937,
+    "month": 1,
+    "end": {
+     "year": 1937,
+     "month": 3
+    }
+   },
+   "entities": [
+    {
+     "name": "Battle of Málaga",
+     "wikidata": "Q2032683",
+     "role": "Nationalist victory"
+    },
+    {
+     "name": "Battle of Jarama",
+     "wikidata": "Q3956",
+     "role": "indecisive"
+    },
+    {
+     "name": "Battle of Guadalajara",
+     "wikidata": "Q1641241",
+     "role": "Republican victory"
+    },
+    {
+     "name": "Corpo Truppe Volontarie",
+     "wikidata": "Q798836",
+     "role": "Italian expeditionary corps"
+    }
+   ],
+   "features": {
+    "malaga": {
+     "active": true,
+     "state": "captured",
+     "by": "nat"
+    },
+    "jaramasite": {
+     "active": true
+    },
+    "guadalajarasite": {
+     "active": true
+    },
+    "malagasite": {
+     "active": true
+    },
+    "natsouth": {
+     "area": [
+      [
+       [
+        -6.2744,
+        36.312
+       ],
+       [
+        -6.3089,
+        36.3057
+       ],
+       [
+        -6.4583,
+        36.3505
+       ],
+       [
+        -6.4595,
+        36.3518
+       ],
+       [
+        -6.4608,
+        36.3521
+       ],
+       [
+        -6.5331,
+        36.419
+       ],
+       [
+        -6.5383,
+        36.4377
+       ],
+       [
+        -6.5531,
+        36.4538
+       ],
+       [
+        -7.0351,
+        38.8447
+       ],
+       [
+        -7.0177,
+        38.9646
+       ],
+       [
+        -6.9229,
+        39.0602
+       ],
+       [
+        -4.9514,
+        40.1647
+       ],
+       [
+        -4.7845,
+        40.1821
+       ],
+       [
+        -3.9178,
+        40.0707
+       ],
+       [
+        -3.7561,
+        39.9577
+       ],
+       [
+        -3.7278,
+        39.8752
+       ],
+       [
+        -3.764,
+        39.7511
+       ],
+       [
+        -5.3825,
+        37.3889
+       ],
+       [
+        -4.2847,
+        36.917
+       ],
+       [
+        -4.1512,
+        36.7845
+       ],
+       [
+        -4.1721,
+        36.6151
+       ],
+       [
+        -4.3346,
+        36.5059
+       ],
+       [
+        -6.2523,
+        36.3072
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "guernica",
+   "title": "The war in the north: Guernica",
+   "time": "March-June 1937",
+   "narrative": "In March the war in the north began with Mola's offensive on Biscay. The Basques suffered most from their lack of a suitable air force, and on 26 April the German Condor Legion, with Italian aircraft, bombed Guernica. The Basque government reported 1,654 dead at the time; historians now put the toll at under 300. News of the raid swayed opinion abroad. In Catalonia the May Days saw fighting between the Republican government, with the communists, and the CNT anarchists, a quarrel Nationalist command did little to exploit. Mola was killed in an air accident on 3 June.",
+   "positions": {
+    "ctv": {
+     "state": "hidden"
+    },
+    "north": {
+     "at": [
+      -2.8,
+      43.28
+     ]
+    },
+    "condor": {
+     "at": [
+      -2.6,
+      43.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "north",
+     "type": "advance",
+     "path": [
+      [
+       -1.98,
+       43.32
+      ],
+      [
+       -2.667,
+       43.317
+      ],
+      [
+       -2.8,
+       43.28
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1937,
+    "month": 3,
+    "end": {
+     "year": 1937,
+     "month": 6
+    }
+   },
+   "entities": [
+    {
+     "name": "Bombing of Guernica",
+     "wikidata": "Q170351",
+     "role": "26 April 1937"
+    },
+    {
+     "name": "Condor Legion",
+     "wikidata": "Q153324",
+     "role": "German air unit"
+    },
+    {
+     "name": "Emilio Mola",
+     "wikidata": "Q352918",
+     "role": "died 3 June"
+    }
+   ],
+   "features": {
+    "bilbao": {
+     "active": true
+    },
+    "guernicasite": {
+     "active": true
+    },
+    "northroute": {
+     "line": [
+      [
+       -1.64,
+       42.82
+      ],
+      [
+       -1.9,
+       43.0
+      ],
+      [
+       -1.78,
+       43.33
+      ],
+      [
+       -1.98,
+       43.32
+      ],
+      [
+       -2.3235,
+       43.319
+      ],
+      [
+       -2.667,
+       43.317
+      ],
+      [
+       -2.8,
+       43.28
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bilbao",
+   "title": "Bilbao falls",
+   "time": "June-July 1937",
+   "narrative": "Republican diversions failed to stop the drive on Bilbao: a move on Segovia from 31 May to 6 June held Franco up for only about two weeks, and an attack on Huesca on 12 June did not halt the advance. The Nationalists breached Bilbao's Iron Ring and occupied the city on 19 June, taking the rest of the Basque Country still held by the Republic. West of Madrid, the Brunete offensive of 6 to 25 July gained about 50 square kilometres at a cost of 10,000 to 25,000 Republican dead or wounded by different counts, among them many of its best troops. A later attack towards Zaragoza stalled at Belchite after about ten kilometres.",
+   "positions": {
+    "condor": {
+     "state": "hidden"
+    },
+    "north": {
+     "at": [
+      -2.93,
+      43.26
+     ]
+    },
+    "repmadrid": {
+     "at": [
+      -3.983,
+      40.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "north",
+     "type": "advance",
+     "path": [
+      [
+       -2.8,
+       43.28
+      ],
+      [
+       -2.93,
+       43.26
+      ]
+     ]
+    },
+    {
+     "unit": "repmadrid",
+     "type": "attack",
+     "path": [
+      [
+       -3.69,
+       40.42
+      ],
+      [
+       -3.983,
+       40.4
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1937,
+    "month": 6,
+    "end": {
+     "year": 1937,
+     "month": 7
+    }
+   },
+   "entities": [
+    {
+     "name": "Battle of Bilbao",
+     "wikidata": "Q2726112",
+     "role": "Nationalist victory"
+    },
+    {
+     "name": "Battle of Brunete",
+     "wikidata": "Q2060419",
+     "role": "costly Republican offensive"
+    }
+   ],
+   "features": {
+    "bilbao": {
+     "state": "captured",
+     "by": "nat"
+    },
+    "bilbaosite": {
+     "active": true
+    },
+    "brunetesite": {
+     "active": true
+    },
+    "northroute": {
+     "line": [
+      [
+       -1.64,
+       42.82
+      ],
+      [
+       -1.9,
+       43.0
+      ],
+      [
+       -1.78,
+       43.33
+      ],
+      [
+       -1.98,
+       43.32
+      ],
+      [
+       -2.3235,
+       43.319
+      ],
+      [
+       -2.667,
+       43.317
+      ],
+      [
+       -2.93,
+       43.26
+      ]
+     ]
+    },
+    "natnorth": {
+     "area": [
+      [
+       [
+        -6.7775,
+        42.2899
+       ],
+       [
+        -7.791,
+        42.121
+       ],
+       [
+        -8.6715,
+        42.0181
+       ],
+       [
+        -8.9009,
+        42.0596
+       ],
+       [
+        -9.007,
+        42.1669
+       ],
+       [
+        -9.023,
+        42.2556
+       ],
+       [
+        -8.5384,
+        43.5511
+       ],
+       [
+        -8.4423,
+        43.6605
+       ],
+       [
+        -8.3376,
+        43.7034
+       ],
+       [
+        -8.2181,
+        43.7143
+       ],
+       [
+        -8.0506,
+        43.6681
+       ],
+       [
+        -6.5018,
+        42.7787
+       ],
+       [
+        -2.9972,
+        43.0506
+       ],
+       [
+        -3.1096,
+        43.2272
+       ],
+       [
+        -3.1136,
+        43.2782
+       ],
+       [
+        -3.0709,
+        43.3476
+       ],
+       [
+        -2.9833,
+        43.3892
+       ],
+       [
+        -2.6689,
+        43.4519
+       ],
+       [
+        -1.9804,
+        43.4549
+       ],
+       [
+        -1.8755,
+        43.4315
+       ],
+       [
+        -1.8081,
+        43.3555
+       ],
+       [
+        -1.7952,
+        43.3548
+       ],
+       [
+        -1.7599,
+        43.3442
+       ],
+       [
+        -1.7442,
+        43.3293
+       ],
+       [
+        -1.6492,
+        43.0401
+       ],
+       [
+        -1.5608,
+        43.0372
+       ],
+       [
+        -1.4445,
+        42.9933
+       ],
+       [
+        -1.3639,
+        42.918
+       ],
+       [
+        -0.5873,
+        41.7026
+       ],
+       [
+        -0.5839,
+        41.6106
+       ],
+       [
+        -0.6299,
+        41.5253
+       ],
+       [
+        -0.7177,
+        41.4608
+       ],
+       [
+        -0.8324,
+        41.4281
+       ],
+       [
+        -5.5968,
+        40.7503
+       ],
+       [
+        -5.7684,
+        40.7607
+       ],
+       [
+        -5.9325,
+        40.8796
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "santander",
+   "title": "The north collapses",
+   "time": "August-November 1937",
+   "narrative": "From Bilbao the campaign moved west into Cantabria. In August Franco took Santander, and the Basque army's surrender was settled in the Santona Agreement. The Asturias Offensive ended with the fall of Gijon in late October, and with it the north was effectively Franco's. By the end of November his troops were closing on Valencia, so the Republican government moved its seat once more, this time to Barcelona.",
+   "positions": {
+    "north": {
+     "at": [
+      -5.66,
+      43.54
+     ]
+    },
+    "basque": {
+     "at": [
+      -3.8,
+      43.46
+     ]
+    },
+    "repmadrid": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "north",
+     "type": "advance",
+     "path": [
+      [
+       -2.93,
+       43.26
+      ],
+      [
+       -3.8,
+       43.46
+      ],
+      [
+       -5.66,
+       43.54
+      ]
+     ]
+    },
+    {
+     "unit": "basque",
+     "type": "retreat",
+     "path": [
+      [
+       -2.93,
+       43.26
+      ],
+      [
+       -3.8,
+       43.46
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1937,
+    "month": 8,
+    "end": {
+     "year": 1937,
+     "month": 11
+    }
+   },
+   "entities": [
+    {
+     "name": "Second Spanish Republic",
+     "wikidata": "Q178038",
+     "role": "moved its seat to Barcelona",
+     "show": true
+    }
+   ],
+   "features": {
+    "santander": {
+     "active": true,
+     "state": "captured",
+     "by": "nat"
+    },
+    "gijon": {
+     "active": true,
+     "state": "captured",
+     "by": "nat"
+    },
+    "northroute": {
+     "line": [
+      [
+       -1.64,
+       42.82
+      ],
+      [
+       -1.9,
+       43.0
+      ],
+      [
+       -1.78,
+       43.33
+      ],
+      [
+       -1.98,
+       43.32
+      ],
+      [
+       -2.3235,
+       43.319
+      ],
+      [
+       -2.667,
+       43.317
+      ],
+      [
+       -2.93,
+       43.26
+      ],
+      [
+       -3.3643,
+       43.3608
+      ],
+      [
+       -3.8,
+       43.46
+      ],
+      [
+       -4.2645,
+       43.4828
+      ],
+      [
+       -4.7294,
+       43.5038
+      ],
+      [
+       -5.1946,
+       43.5228
+      ],
+      [
+       -5.66,
+       43.54
+      ]
+     ]
+    },
+    "natnorth": {
+     "area": [
+      [
+       [
+        -7.791,
+        42.121
+       ],
+       [
+        -8.6715,
+        42.0181
+       ],
+       [
+        -8.9009,
+        42.0596
+       ],
+       [
+        -9.007,
+        42.1669
+       ],
+       [
+        -9.023,
+        42.2556
+       ],
+       [
+        -8.5384,
+        43.5511
+       ],
+       [
+        -8.4423,
+        43.6605
+       ],
+       [
+        -8.4291,
+        43.6659
+       ],
+       [
+        -8.4257,
+        43.6701
+       ],
+       [
+        -8.4073,
+        43.6748
+       ],
+       [
+        -8.3376,
+        43.7034
+       ],
+       [
+        -8.2737,
+        43.7092
+       ],
+       [
+        -8.2532,
+        43.7145
+       ],
+       [
+        -5.6451,
+        43.7646
+       ],
+       [
+        -3.7782,
+        43.6843
+       ],
+       [
+        -2.8351,
+        43.474
+       ],
+       [
+        -2.7327,
+        43.4392
+       ],
+       [
+        -2.6689,
+        43.4519
+       ],
+       [
+        -1.9804,
+        43.4549
+       ],
+       [
+        -1.8755,
+        43.4315
+       ],
+       [
+        -1.8081,
+        43.3555
+       ],
+       [
+        -1.7952,
+        43.3548
+       ],
+       [
+        -1.7599,
+        43.3442
+       ],
+       [
+        -1.7442,
+        43.3293
+       ],
+       [
+        -1.6606,
+        43.0748
+       ],
+       [
+        -1.5078,
+        43.0229
+       ],
+       [
+        -1.4798,
+        43.0066
+       ],
+       [
+        -1.4445,
+        42.9933
+       ],
+       [
+        -1.4241,
+        42.9743
+       ],
+       [
+        -1.4006,
+        42.9606
+       ],
+       [
+        -1.387,
+        42.9396
+       ],
+       [
+        -1.3639,
+        42.918
+       ],
+       [
+        -0.5873,
+        41.7026
+       ],
+       [
+        -0.5839,
+        41.6106
+       ],
+       [
+        -0.5839,
+        41.6106
+       ],
+       [
+        -0.5839,
+        41.6105
+       ],
+       [
+        -0.6299,
+        41.5252
+       ],
+       [
+        -0.7177,
+        41.4608
+       ],
+       [
+        -0.8324,
+        41.4281
+       ],
+       [
+        -5.5967,
+        40.7503
+       ],
+       [
+        -5.5968,
+        40.7503
+       ],
+       [
+        -5.5968,
+        40.7503
+       ],
+       [
+        -5.5978,
+        40.7504
+       ],
+       [
+        -5.7649,
+        40.7596
+       ],
+       [
+        -5.7666,
+        40.7606
+       ],
+       [
+        -5.7684,
+        40.7607
+       ],
+       [
+        -5.7743,
+        40.765
+       ],
+       [
+        -5.8996,
+        40.8367
+       ],
+       [
+        -7.3029,
+        42.2023
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "teruel",
+   "title": "Teruel",
+   "time": "December 1937-February 1938",
+   "narrative": "The winter battle for Teruel, fought from 15 December 1937 to 22 February 1938, foreshadowed how the rest of the war would go. The Republicans opened it by attacking the Nationalist-held city and took it in January. Franco's troops struck back and had won Teruel again by 22 February, leaning heavily on German and Italian aircraft. Once the city was safe, the Nationalists turned their attention east, towards the sea.",
+   "positions": {
+    "north": {
+     "state": "hidden"
+    },
+    "basque": {
+     "state": "hidden"
+    },
+    "repeast": {
+     "at": [
+      -1.11,
+      40.34
+     ]
+    },
+    "nateast": {
+     "at": [
+      -1.2,
+      40.45
+     ]
+    }
+   },
+   "date": {
+    "year": 1937,
+    "month": 12,
+    "end": {
+     "year": 1938,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     -1.0,
+     40.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Teruel",
+     "wikidata": "Q1467456",
+     "role": "Nationalist victory"
+    }
+   ],
+   "features": {
+    "teruel": {
+     "active": true
+    },
+    "zaragoza": {
+     "active": true
+    },
+    "teruelsite": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "aragon",
+   "title": "Splitting the Republic",
+   "time": "March-July 1938",
+   "narrative": "On 7 March the Nationalists began the Aragon Offensive. By 14 April they had driven east through to the Mediterranean, cutting the Republican zone in two, with Catalonia on one side and Valencia and the centre on the other. In May the Republican government tried to sue for peace, but Franco insisted on unconditional surrender. In July the Nationalists pushed south along the coast towards Valencia but were halted in heavy fighting at the XYZ Line, a belt of fortifications defending the city.",
+   "positions": {
+    "nateast": {
+     "at": [
+      0.47,
+      40.47
+     ]
+    },
+    "repeast": {
+     "at": [
+      -0.38,
+      39.47
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nateast",
+     "type": "advance",
+     "path": [
+      [
+       -1.2,
+       40.45
+      ],
+      [
+       -0.2,
+       40.6
+      ],
+      [
+       0.47,
+       40.47
+      ]
+     ]
+    },
+    {
+     "unit": "repeast",
+     "type": "retreat",
+     "path": [
+      [
+       -1.11,
+       40.34
+      ],
+      [
+       -0.9,
+       39.9
+      ],
+      [
+       -0.38,
+       39.47
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1938,
+    "month": 3,
+    "end": {
+     "year": 1938,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -0.5,
+     40.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Aragon Offensive",
+     "wikidata": "Q625218",
+     "role": "reached the sea"
+    }
+   ],
+   "features": {
+    "vinaros": {
+     "active": true
+    },
+    "valencia": {
+     "active": true
+    },
+    "eastroute": {
+     "active": true,
+     "line": [
+      [
+       -1.11,
+       40.34
+      ],
+      [
+       -0.8075,
+       40.4275
+      ],
+      [
+       -0.5041,
+       40.5141
+      ],
+      [
+       -0.2,
+       40.6
+      ],
+      [
+       0.1353,
+       40.5355
+      ],
+      [
+       0.47,
+       40.47
+      ]
+     ]
+    },
+    "natgain": {
+     "active": true,
+     "area": [
+      [
+       [
+        -1.2002,
+        40.2568
+       ],
+       [
+        -1.2463,
+        40.3108
+       ],
+       [
+        -1.2504,
+        40.354
+       ],
+       [
+        -1.0232,
+        41.6642
+       ],
+       [
+        -1.0147,
+        41.6784
+       ],
+       [
+        -1.0115,
+        41.6948
+       ],
+       [
+        -0.9942,
+        41.7126
+       ],
+       [
+        -0.9894,
+        41.7205
+       ],
+       [
+        -0.9838,
+        41.7232
+       ],
+       [
+        -0.4879,
+        42.2312
+       ],
+       [
+        -0.4081,
+        42.2479
+       ],
+       [
+        -0.3289,
+        42.2297
+       ],
+       [
+        0.7406,
+        41.6794
+       ],
+       [
+        0.7644,
+        41.6204
+       ],
+       [
+        0.7412,
+        41.5614
+       ],
+       [
+        0.4626,
+        41.3417
+       ],
+       [
+        0.583,
+        41.0542
+       ],
+       [
+        0.6118,
+        40.4741
+       ],
+       [
+        0.5769,
+        40.3991
+       ],
+       [
+        0.4839,
+        40.3626
+       ],
+       [
+        -1.0936,
+        40.2328
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ebro",
+   "title": "The Battle of the Ebro",
+   "time": "July-November 1938",
+   "narrative": "The Republic then launched an all-out campaign to reconnect its two halves. On the night of 24-25 July its troops crossed the Ebro between Fayon and Benifallet and reached the outskirts of Gandesa, but failed to take the town. The scale of the attack forced Franco to take personal command, and six Nationalist counter-offensives wore the attackers down. The Munich Agreement, ending hope of an alliance with the western powers, is said to have broken Republican morale. On 16 November the last Republican troops recrossed the river, and eight days before the new year Franco sent massive forces into Catalonia.",
+   "positions": {
+    "repebro": {
+     "at": [
+      0.52,
+      41.08
+     ]
+    },
+    "nateast": {
+     "at": [
+      0.3,
+      41.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "repebro",
+     "type": "attack",
+     "path": [
+      [
+       0.8,
+       41.15
+      ],
+      [
+       0.64,
+       41.09
+      ],
+      [
+       0.52,
+       41.08
+      ]
+     ]
+    },
+    {
+     "unit": "nateast",
+     "type": "advance",
+     "path": [
+      [
+       0.47,
+       40.47
+      ],
+      [
+       0.3,
+       40.8
+      ],
+      [
+       0.3,
+       41.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1938,
+    "month": 7,
+    "end": {
+     "year": 1938,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     0.4,
+     41.0
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Battle of the Ebro",
+     "wikidata": "Q1280119",
+     "role": "Republican offensive defeated"
+    }
+   ],
+   "features": {
+    "tarragona": {
+     "active": true
+    },
+    "ebrosite": {
+     "active": true
+    },
+    "eastroute": {
+     "line": [
+      [
+       -1.11,
+       40.34
+      ],
+      [
+       -0.8075,
+       40.4275
+      ],
+      [
+       -0.5041,
+       40.5141
+      ],
+      [
+       -0.2,
+       40.6
+      ],
+      [
+       0.1353,
+       40.5355
+      ],
+      [
+       0.47,
+       40.47
+      ],
+      [
+       0.3,
+       40.8
+      ],
+      [
+       0.44,
+       41.05
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "catalonia",
+   "title": "The fall of Catalonia",
+   "time": "December 1938-February 1939",
+   "narrative": "Franco's troops conquered Catalonia in a whirlwind campaign in the first two months of 1939. Tarragona fell on 15 January, Barcelona on 26 January and Girona on 2 February. Britain and France recognised the Franco regime on 27 February. Around 500,000 Republicans crossed into France in La Retirada, and were confined in internment camps such as Camp Gurs and Camp Vernet. Pablo Neruda, as Chilean consul in Paris, organised the passage of some 2,200 exiles to Chile.",
+   "positions": {
+    "africa": {
+     "state": "hidden"
+    },
+    "repeast": {
+     "state": "hidden"
+    },
+    "nateast": {
+     "at": [
+      2.82,
+      41.98
+     ]
+    },
+    "repebro": {
+     "at": [
+      2.87,
+      42.43
+     ]
+    },
+    "exiles": {
+     "at": [
+      2.87,
+      42.43
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nateast",
+     "type": "advance",
+     "path": [
+      [
+       0.3,
+       41.0
+      ],
+      [
+       0.6,
+       41.2
+      ],
+      [
+       1.25,
+       41.12
+      ],
+      [
+       2.17,
+       41.39
+      ],
+      [
+       2.82,
+       41.98
+      ]
+     ]
+    },
+    {
+     "unit": "repebro",
+     "type": "retreat",
+     "path": [
+      [
+       0.52,
+       41.08
+      ],
+      [
+       0.95,
+       41.25
+      ],
+      [
+       2.17,
+       41.39
+      ],
+      [
+       2.82,
+       41.98
+      ],
+      [
+       2.87,
+       42.43
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1938,
+    "month": 12,
+    "end": {
+     "year": 1939,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     1.2,
+     41.6
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Catalonia Offensive",
+     "wikidata": "Q166495",
+     "role": "Nationalist conquest"
+    }
+   ],
+   "features": {
+    "girona": {
+     "active": true,
+     "state": "captured",
+     "by": "nat"
+    },
+    "tarragona": {
+     "state": "captured",
+     "by": "nat"
+    },
+    "barcelona": {
+     "state": "captured",
+     "by": "nat"
+    },
+    "eastroute": {
+     "line": [
+      [
+       -1.11,
+       40.34
+      ],
+      [
+       -0.8075,
+       40.4275
+      ],
+      [
+       -0.5041,
+       40.5141
+      ],
+      [
+       -0.2,
+       40.6
+      ],
+      [
+       0.1353,
+       40.5355
+      ],
+      [
+       0.47,
+       40.47
+      ],
+      [
+       0.3,
+       40.8
+      ],
+      [
+       0.44,
+       41.05
+      ],
+      [
+       0.8448,
+       41.0857
+      ],
+      [
+       1.25,
+       41.12
+      ],
+      [
+       1.5558,
+       41.2108
+      ],
+      [
+       1.8625,
+       41.3008
+      ],
+      [
+       2.17,
+       41.39
+      ],
+      [
+       2.3853,
+       41.5871
+      ],
+      [
+       2.602,
+       41.7837
+      ],
+      [
+       2.82,
+       41.98
+      ]
+     ]
+    },
+    "natgain": {
+     "area": [
+      [
+       -1.0799,
+       40.1435
+      ],
+      [
+       -1.2751,
+       40.1875
+      ],
+      [
+       -1.3688,
+       40.3256
+      ],
+      [
+       -1.1426,
+       41.6759
+      ],
+      [
+       -1.0378,
+       41.809
+      ],
+      [
+       2.909,
+       42.4642
+      ],
+      [
+       3.0603,
+       42.4534
+      ],
+      [
+       3.1791,
+       42.3836
+      ],
+      [
+       3.2241,
+       42.2395
+      ],
+      [
+       3.0509,
+       41.8819
+      ],
+      [
+       2.3739,
+       41.2647
+      ],
+      [
+       0.6231,
+       40.3102
+      ],
+      [
+       0.4955,
+       40.2731
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "Madrid and the end",
+   "time": "March-April 1939",
+   "narrative": "On 5 March Colonel Casado and Julian Besteiro rose against Prime Minister Negrin and formed a National Defence Council to seek peace. Negrin left for France on 6 March, communist troops around Madrid rose against the junta, and Casado beat them, but Franco would accept nothing short of unconditional surrender. The general offensive began on 26 March. The Nationalists occupied Madrid on 28 March, controlled all of Spain by 31 March, and Franco announced victory by radio on 1 April.",
+   "positions": {
+    "nateast": {
+     "state": "hidden"
+    },
+    "repebro": {
+     "state": "hidden"
+    },
+    "natfinal": {
+     "at": [
+      -3.69,
+      40.42
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "natfinal",
+     "type": "advance",
+     "path": [
+      [
+       -3.6,
+       40.25
+      ],
+      [
+       -3.69,
+       40.42
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1939,
+    "month": 3,
+    "end": {
+     "year": 1939,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -3.5,
+     39.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Francisco Franco",
+     "wikidata": "Q29179",
+     "role": "announced victory 1 April"
+    },
+    {
+     "name": "Siege of Madrid",
+     "wikidata": "Q685062",
+     "role": "ended 28 March 1939"
+    }
+   ],
+   "features": {
+    "madrid": {
+     "state": "captured",
+     "by": "nat"
+    },
+    "valencia": {
+     "state": "captured",
+     "by": "nat"
+    },
+    "natgain": {
+     "area": [
+      [
+       -2.3064,
+       36.6519
+      ],
+      [
+       -2.5067,
+       36.6183
+      ],
+      [
+       -2.6466,
+       36.6721
+      ],
+      [
+       -3.9758,
+       37.5999
+      ],
+      [
+       -4.0592,
+       37.6978
+      ],
+      [
+       -3.9852,
+       40.4262
+      ],
+      [
+       -3.9292,
+       40.552
+      ],
+      [
+       -0.9505,
+       41.8686
+      ],
+      [
+       2.9021,
+       42.4906
+      ],
+      [
+       3.1257,
+       42.4586
+      ],
+      [
+       3.2376,
+       42.3617
+      ],
+      [
+       3.26,
+       42.2355
+      ],
+      [
+       3.0673,
+       41.8511
+      ],
+      [
+       -0.741,
+       37.4791
+      ],
+      [
+       -0.8286,
+       37.41
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "after",
+   "title": "Exile and dictatorship",
+   "time": "1939-1975",
+   "narrative": "The victors imposed harsh reprisals. Thousands of Republicans were imprisoned and at least 30,000 executed, with other estimates running from 50,000 to 200,000 depending on what is counted. Many refugees at Gurs were encouraged to go home and were handed to the Francoist authorities at Irun, and 4,427 Spaniards died in Mauthausen. Guerrillas known as the Maquis fought on into the 1950s, and in 1944 a group of Republican veterans crossed into the Val d'Aran and were defeated after ten days. Franco ruled Spain until his death in November 1975, and some scholars treat the war as lasting until 1952.",
+   "positions": {
+    "exiles": {
+     "at": [
+      2.6,
+      42.6
+     ]
+    },
+    "natfinal": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "exiles",
+     "type": "migrate",
+     "path": [
+      [
+       2.87,
+       42.43
+      ],
+      [
+       2.6,
+       42.6
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1939,
+    "month": 4,
+    "end": {
+     "year": 1975,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -2.0,
+     41.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Francisco Franco",
+     "wikidata": "Q29179",
+     "role": "ruled until 1975"
+    }
+   ],
+   "features": {
+    "natgain": {
+     "area": [
+      [
+       -2.3064,
+       36.6519
+      ],
+      [
+       -2.5067,
+       36.6183
+      ],
+      [
+       -2.6466,
+       36.6721
+      ],
+      [
+       -3.9758,
+       37.5999
+      ],
+      [
+       -4.0592,
+       37.6978
+      ],
+      [
+       -3.9852,
+       40.4262
+      ],
+      [
+       -3.9292,
+       40.552
+      ],
+      [
+       -0.9505,
+       41.8686
+      ],
+      [
+       2.9021,
+       42.4906
+      ],
+      [
+       3.1257,
+       42.4586
+      ],
+      [
+       3.2376,
+       42.3617
+      ],
+      [
+       3.26,
+       42.2355
+      ],
+      [
+       3.0673,
+       41.8511
+      ],
+      [
+       -0.741,
+       37.4791
+      ],
+      [
+       -0.8286,
+       37.41
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

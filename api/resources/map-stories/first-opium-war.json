@@ -1,0 +1,5403 @@
+{
+ "schema": 3,
+ "slug": "first-opium-war",
+ "kind": "war",
+ "entity": {
+  "name": "First Opium War",
+  "wikidata": "Q191282"
+ },
+ "title": "First Opium War, 1839–1842",
+ "date_label": "1839–1842",
+ "year": 1839,
+ "period": {
+  "start": {
+   "year": 1839,
+   "month": 3
+  },
+  "end": {
+   "year": 1842,
+   "month": 8
+  }
+ },
+ "camera": {
+  "center": [
+   115.0,
+   27.0
+  ],
+  "zoom": 4.5
+ },
+ "intro": "The First Opium War began when Qing China tried to end the opium trade by force and ended when British warships lay off\n            Nanjing. In 1839 Commissioner Lin Zexu seized more than 20,000 chests of opium at Guangzhou; London treated the\n            demand for compensation and for equal diplomatic standing as grounds for war. The British were a naval force with\n            steamers and shore parties, drawn from Britain and India, and struck in turn at Zhoushan, the Pearl River, Amoy, Ningbo,\n            Shanghai and the Yangtze. The story follows the fighting from the seizure at Guangzhou to the Treaty of Nanking, which\n            ceded Hong Kong Island and opened further ports to trade.",
+ "outcome": "British victory. The Treaty of Nanking of 29 August 1842 ceded Hong Kong Island, ended the Canton system and opened five ports.",
+ "uncertainty": "All sailing lines, anchorages and the unit positions are reconstructed from the order of events, not traced by the sources, as are the\n            Pearl River and Yangtze front regions. The sources give no dates for the squadron's voyage to the Hai River: its months are\n            inferred from the fall of Dinghai in July 1840 and the move south five months later, and its route is conjectural. Qing\n            reports to the court claimed victories at Kowloon, Chuenpi and Amoy, Yishan called the defence of Guangzhou a diplomatic\n            success, and in late 1841 the emperor found that his officials had sent him embellished accounts. The 197 executed and 87 who died in captivity, 284 in all, were survivors of\n            both the Nerbudda and the brig Ann.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "British fleet route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "British-held reach (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#ca8a04",
+   "label": "Qing forces",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "First Opium War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Opium_War",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Chuenpi — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Chuenpi",
+   "kind": "web"
+  },
+  {
+   "title": "Treaty of Nanking — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Nanking",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "gb",
+   "name": "Britain and the East India Company",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "United Kingdom of Great Britain and Ireland",
+    "wikidata": "Q174193"
+   }
+  },
+  {
+   "id": "qing",
+   "name": "Qing China",
+   "color": "#ca8a04",
+   "polity": {
+    "name": "Qing dynasty",
+    "wikidata": "Q8733"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "brit",
+   "side": "gb",
+   "kind": "fleet",
+   "label": "British main fleet"
+  },
+  {
+   "id": "britn",
+   "side": "gb",
+   "kind": "fleet",
+   "label": "Squadron to the Hai River"
+  },
+  {
+   "id": "troops",
+   "side": "gb",
+   "kind": "army",
+   "label": "British and Indian troops"
+  },
+  {
+   "id": "traders",
+   "side": "gb",
+   "kind": "merchant_ship",
+   "label": "British merchant ships"
+  },
+  {
+   "id": "qingnavy",
+   "side": "qing",
+   "kind": "fleet",
+   "label": "Guan Tianpei's war junks"
+  },
+  {
+   "id": "qings",
+   "side": "qing",
+   "kind": "army",
+   "label": "Qing army at Guangzhou"
+  },
+  {
+   "id": "qingn",
+   "side": "qing",
+   "kind": "army",
+   "label": "Qing army at Ningbo"
+  },
+  {
+   "id": "qingy",
+   "side": "qing",
+   "kind": "army",
+   "label": "Qing garrison at Zhenjiang"
+  }
+ ],
+ "features": [
+  {
+   "id": "guangzhou",
+   "kind": "port",
+   "label": "Guangzhou (Canton)",
+   "at": [
+    113.259,
+    23.129
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guangzhou",
+    "wikidata": "Q16572"
+   }
+  },
+  {
+   "id": "macau",
+   "kind": "port",
+   "label": "Macau",
+   "at": [
+    113.551,
+    22.176
+   ],
+   "active": false,
+   "entity": {
+    "name": "Macau"
+   }
+  },
+  {
+   "id": "hongkong",
+   "kind": "port",
+   "label": "Hong Kong Island",
+   "at": [
+    114.195,
+    22.255
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hong Kong Island",
+    "wikidata": "Q19483"
+   }
+  },
+  {
+   "id": "dinghai",
+   "kind": "port",
+   "label": "Dinghai",
+   "at": [
+    122.103,
+    30.022
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dinghai",
+    "wikidata": "Q113491288"
+   }
+  },
+  {
+   "id": "xiamen",
+   "kind": "port",
+   "label": "Amoy (Xiamen)",
+   "at": [
+    118.085,
+    24.48
+   ],
+   "active": false,
+   "entity": {
+    "name": "Xiamen",
+    "wikidata": "Q68744"
+   }
+  },
+  {
+   "id": "ningbo",
+   "kind": "port",
+   "label": "Ningbo",
+   "at": [
+    121.55,
+    29.872
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ningbo",
+    "wikidata": "Q42780"
+   }
+  },
+  {
+   "id": "shanghai",
+   "kind": "port",
+   "label": "Shanghai",
+   "at": [
+    121.47,
+    31.231
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shanghai",
+    "wikidata": "Q8686"
+   }
+  },
+  {
+   "id": "nanjing",
+   "kind": "city",
+   "label": "Nanjing",
+   "at": [
+    118.779,
+    32.044
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nanjing",
+    "wikidata": "Q16666"
+   }
+  },
+  {
+   "id": "tianjin",
+   "kind": "city",
+   "label": "Tianjin",
+   "at": [
+    117.196,
+    39.084
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tianjin",
+    "wikidata": "Q11736"
+   }
+  },
+  {
+   "id": "singapore",
+   "kind": "port",
+   "label": "Singapore",
+   "at": [
+    103.85,
+    1.29
+   ],
+   "active": false,
+   "entity": {
+    "name": "Singapore",
+    "wikidata": "Q334"
+   }
+  },
+  {
+   "id": "kowloonsite",
+   "kind": "site",
+   "label": "Battle of Kowloon, 1839",
+   "at": [
+    114.177,
+    22.312
+   ],
+   "entity": {
+    "name": "Battle of Kowloon",
+    "wikidata": "Q4871489"
+   },
+   "active": false
+  },
+  {
+   "id": "chuenpisite",
+   "kind": "site",
+   "label": "Second Battle of Chuenpi, 1841",
+   "at": [
+    113.658,
+    22.762
+   ],
+   "entity": {
+    "name": "Second Battle of Chuenpee",
+    "wikidata": "Q7443080"
+   },
+   "active": false
+  },
+  {
+   "id": "chapusite",
+   "kind": "site",
+   "label": "Battle of Chapu, 1842",
+   "at": [
+    121.096,
+    30.606
+   ],
+   "entity": {
+    "name": "Battle of Chapoo",
+    "wikidata": "Q4870711"
+   },
+   "active": false
+  },
+  {
+   "id": "woosungsite",
+   "kind": "site",
+   "label": "Battle of Woosung, 1842",
+   "at": [
+    121.49,
+    31.375
+   ],
+   "entity": {
+    "name": "Battle of Woosung",
+    "wikidata": "Q4087474"
+   },
+   "active": false
+  },
+  {
+   "id": "chinkiangsite",
+   "kind": "site",
+   "label": "Battle of Chinkiang, 1842",
+   "at": [
+    119.4197,
+    32.1864
+   ],
+   "entity": {
+    "name": "Battle of Chinkiang",
+    "wikidata": "Q4870730"
+   },
+   "active": false
+  },
+  {
+   "id": "route1",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "British fleet: Singapore to Zhoushan, then the Pearl River",
+   "line": [
+    [
+     103.85,
+     1.29
+    ],
+    [
+     104.2983,
+     1.9634
+    ],
+    [
+     104.7469,
+     2.6367
+    ],
+    [
+     105.1961,
+     3.3099
+    ],
+    [
+     105.6458,
+     3.9828
+    ],
+    [
+     106.0963,
+     4.6555
+    ],
+    [
+     106.5477,
+     5.3279
+    ],
+    [
+     107.0,
+     6.0
+    ],
+    [
+     107.4934,
+     6.7522
+    ],
+    [
+     107.9883,
+     7.5038
+    ],
+    [
+     108.4849,
+     8.2549
+    ],
+    [
+     108.9834,
+     9.0054
+    ],
+    [
+     109.484,
+     9.7552
+    ],
+    [
+     109.9868,
+     10.5043
+    ],
+    [
+     110.4921,
+     11.2526
+    ],
+    [
+     111.0,
+     12.0
+    ],
+    [
+     111.2893,
+     12.8517
+    ],
+    [
+     111.5805,
+     13.7032
+    ],
+    [
+     111.8738,
+     14.5542
+    ],
+    [
+     112.1695,
+     15.405
+    ],
+    [
+     112.4675,
+     16.2553
+    ],
+    [
+     112.7681,
+     17.1052
+    ],
+    [
+     113.0715,
+     17.9546
+    ],
+    [
+     113.3779,
+     18.8036
+    ],
+    [
+     113.6873,
+     19.6521
+    ],
+    [
+     114.0,
+     20.5
+    ],
+    [
+     114.1243,
+     21.325
+    ],
+    [
+     114.25,
+     22.15
+    ],
+    [
+     115.0002,
+     22.1368
+    ],
+    [
+     115.7502,
+     22.1201
+    ],
+    [
+     116.5,
+     22.1
+    ],
+    [
+     117.1651,
+     22.2694
+    ],
+    [
+     117.8317,
+     22.4361
+    ],
+    [
+     118.5,
+     22.6
+    ],
+    [
+     118.9932,
+     23.2024
+    ],
+    [
+     119.4908,
+     23.8032
+    ],
+    [
+     119.993,
+     24.4024
+    ],
+    [
+     120.5,
+     25.0
+    ],
+    [
+     120.807,
+     25.7017
+    ],
+    [
+     121.1177,
+     26.4028
+    ],
+    [
+     121.4322,
+     27.1032
+    ],
+    [
+     121.7506,
+     27.8029
+    ],
+    [
+     122.0731,
+     28.5018
+    ],
+    [
+     122.4,
+     29.2
+    ],
+    [
+     122.12,
+     29.95
+    ],
+    [
+     122.261,
+     29.2251
+    ],
+    [
+     122.4,
+     28.5
+    ],
+    [
+     121.9947,
+     27.7678
+    ],
+    [
+     121.5947,
+     27.0345
+    ],
+    [
+     121.2,
+     26.3
+    ],
+    [
+     120.7689,
+     25.7268
+    ],
+    [
+     120.342,
+     25.1524
+    ],
+    [
+     119.9191,
+     24.5768
+    ],
+    [
+     119.5,
+     24.0
+    ],
+    [
+     118.742,
+     23.5304
+    ],
+    [
+     117.9894,
+     23.0571
+    ],
+    [
+     117.2421,
+     22.5803
+    ],
+    [
+     116.5,
+     22.1
+    ],
+    [
+     115.7492,
+     21.9517
+    ],
+    [
+     115.0,
+     21.8
+    ],
+    [
+     114.25,
+     22.15
+    ],
+    [
+     114.0,
+     22.4
+    ],
+    [
+     113.72,
+     22.65
+    ],
+    [
+     113.658,
+     22.762
+    ],
+    [
+     113.62,
+     22.86
+    ],
+    [
+     113.5,
+     22.98
+    ],
+    [
+     113.42,
+     23.1
+    ],
+    [
+     113.32,
+     23.09
+    ],
+    [
+     113.245,
+     23.108
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routen",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Squadron to the Hai River, 1840",
+   "line": [
+    [
+     122.12,
+     29.95
+    ],
+    [
+     122.5565,
+     30.7257
+    ],
+    [
+     123.0,
+     31.5
+    ],
+    [
+     123.0,
+     32.375
+    ],
+    [
+     123.0,
+     33.25
+    ],
+    [
+     123.0,
+     34.125
+    ],
+    [
+     123.0,
+     35.0
+    ],
+    [
+     123.0978,
+     35.8667
+    ],
+    [
+     123.1978,
+     36.7334
+    ],
+    [
+     123.3,
+     37.6
+    ],
+    [
+     122.2543,
+     37.9047
+    ],
+    [
+     121.2,
+     38.2
+    ],
+    [
+     120.6029,
+     38.5515
+    ],
+    [
+     120.0,
+     38.9
+    ],
+    [
+     119.0987,
+     38.8035
+    ],
+    [
+     118.2,
+     38.7
+    ],
+    [
+     117.85,
+     38.95
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Hong Kong to Amoy, then Zhoushan and Ningbo",
+   "line": [
+    [
+     114.25,
+     22.15
+    ],
+    [
+     115.0002,
+     22.1368
+    ],
+    [
+     115.7502,
+     22.1201
+    ],
+    [
+     116.5,
+     22.1
+    ],
+    [
+     116.9966,
+     22.5682
+    ],
+    [
+     117.4966,
+     23.0349
+    ],
+    [
+     118.0,
+     23.5
+    ],
+    [
+     118.0747,
+     23.96
+    ],
+    [
+     118.15,
+     24.42
+    ],
+    [
+     118.9747,
+     24.4622
+    ],
+    [
+     119.8,
+     24.5
+    ],
+    [
+     120.2621,
+     25.1015
+    ],
+    [
+     120.7287,
+     25.7015
+    ],
+    [
+     121.2,
+     26.3
+    ],
+    [
+     121.5947,
+     27.0345
+    ],
+    [
+     121.9947,
+     27.7678
+    ],
+    [
+     122.4,
+     28.5
+    ],
+    [
+     122.261,
+     29.2251
+    ],
+    [
+     122.12,
+     29.95
+    ],
+    [
+     121.78,
+     29.99
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route3",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Zhapu, Shanghai and up the Yangtze to Nanjing",
+   "line": [
+    [
+     121.78,
+     29.99
+    ],
+    [
+     121.7,
+     30.35
+    ],
+    [
+     121.3,
+     30.45
+    ],
+    [
+     121.091,
+     30.606
+    ],
+    [
+     121.4,
+     30.45
+    ],
+    [
+     122.0,
+     30.75
+    ],
+    [
+     122.2,
+     31.2
+    ],
+    [
+     121.85,
+     31.45
+    ],
+    [
+     121.6,
+     31.43
+    ],
+    [
+     121.0,
+     31.85
+    ],
+    [
+     120.4,
+     32.0
+    ],
+    [
+     119.9,
+     32.15
+    ],
+    [
+     119.5,
+     32.24
+    ],
+    [
+     119.0,
+     32.2
+    ],
+    [
+     118.74,
+     32.1
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "pearl",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Pearl River front, 1841",
+   "area": [
+    [
+     113.7441,
+     22.8723
+    ],
+    [
+     113.7652,
+     22.8239
+    ],
+    [
+     113.7428,
+     22.7583
+    ],
+    [
+     113.6767,
+     22.7264
+    ],
+    [
+     113.6214,
+     22.737
+    ],
+    [
+     113.1827,
+     23.0728
+    ],
+    [
+     113.1614,
+     23.1231
+    ],
+    [
+     113.1753,
+     23.1755
+    ],
+    [
+     113.2194,
+     23.2112
+    ],
+    [
+     113.258,
+     23.2189
+    ],
+    [
+     113.4706,
+     23.177
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "gb"
+  },
+  {
+   "id": "yangtze",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Lower Yangtze under British guns, 1842",
+   "area": [
+    [
+     [
+      121.7002,
+      31.446
+     ],
+     [
+      121.7049,
+      31.4384
+     ],
+     [
+      121.7012,
+      31.4229
+     ],
+     [
+      121.7019,
+      31.4072
+     ],
+     [
+      121.6952,
+      31.3979
+     ],
+     [
+      121.6927,
+      31.3873
+     ],
+     [
+      121.6825,
+      31.3802
+     ],
+     [
+      121.6699,
+      31.3627
+     ],
+     [
+      121.5432,
+      31.2974
+     ],
+     [
+      121.4635,
+      31.288
+     ],
+     [
+      121.3992,
+      31.3295
+     ],
+     [
+      121.388,
+      31.3976
+     ],
+     [
+      121.4196,
+      31.4416
+     ],
+     [
+      120.9458,
+      31.7715
+     ],
+     [
+      120.3703,
+      31.9137
+     ],
+     [
+      120.3663,
+      31.9164
+     ],
+     [
+      119.8648,
+      32.0652
+     ],
+     [
+      119.8623,
+      32.0671
+     ],
+     [
+      119.5218,
+      32.1422
+     ],
+     [
+      119.4839,
+      32.1172
+     ],
+     [
+      119.4261,
+      32.0992
+     ],
+     [
+      119.3661,
+      32.1115
+     ],
+     [
+      119.3243,
+      32.1499
+     ],
+     [
+      119.3147,
+      32.2014
+     ],
+     [
+      119.356,
+      32.2608
+     ],
+     [
+      119.4283,
+      32.3053
+     ],
+     [
+      119.4295,
+      32.3074
+     ],
+     [
+      119.4337,
+      32.3086
+     ],
+     [
+      119.4538,
+      32.321
+     ],
+     [
+      119.4952,
+      32.3265
+     ],
+     [
+      119.5066,
+      32.3298
+     ],
+     [
+      119.5116,
+      32.3287
+     ],
+     [
+      119.5149,
+      32.3291
+     ],
+     [
+      119.5192,
+      32.327
+     ],
+     [
+      119.9125,
+      32.2385
+     ],
+     [
+      119.915,
+      32.239
+     ],
+     [
+      119.9297,
+      32.2346
+     ],
+     [
+      119.947,
+      32.2307
+     ],
+     [
+      119.9496,
+      32.2286
+     ],
+     [
+      120.4325,
+      32.0838
+     ],
+     [
+      121.0495,
+      31.9295
+     ],
+     [
+      121.0496,
+      31.9294
+     ],
+     [
+      121.0498,
+      31.9294
+     ],
+     [
+      121.6672,
+      31.4993
+     ],
+     [
+      121.6713,
+      31.4926
+     ],
+     [
+      121.6996,
+      31.4594
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "gb"
+  }
+ ],
+ "steps": [
+  {
+   "id": "seizure",
+   "title": "Lin Zexu confiscates the opium",
+   "time": "March–June 1839",
+   "narrative": "In 1839 the Daoguang Emperor sent Lin Zexu to Guangzhou to end the opium trade for good. Lin demanded every chest in foreign hands and cut off the merchants in the Thirteen Factories, the enclave on the river bank. Charles Elliot, Britain's Superintendent of Trade, persuaded the traders to hand their stocks over and promised that London would make the loss good. Over April and May British and American dealers surrendered 20,283 chests and 200 sacks, and on 3 June Lin had the opium destroyed in public on Humen Beach. That pledge of compensation, which the British government could not pay without a political storm, later served as an important justification for war.",
+   "positions": {
+    "traders": {
+     "at": [
+      113.245,
+      23.108
+     ]
+    }
+   },
+   "date": {
+    "year": 1839,
+    "month": 3,
+    "end": {
+     "year": 1839,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     113.7,
+     23.0
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "imperial government",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "home government",
+     "show": true
+    },
+    {
+     "name": "Lin Zexu",
+     "wikidata": "Q184999",
+     "role": "Special Imperial Commissioner"
+    },
+    {
+     "name": "Charles Elliot",
+     "wikidata": "Q184780",
+     "role": "Superintendent of Trade"
+    },
+    {
+     "name": "Guangzhou",
+     "wikidata": "Q16572",
+     "role": "port and site of the seizure"
+    }
+   ],
+   "features": {
+    "guangzhou": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "kowloon",
+   "title": "Expulsion and the skirmish at Kowloon",
+   "time": "July–September 1839",
+   "narrative": "A drunken brawl at Kowloon in July left a villager dead. Elliot tried five sailors himself aboard a ship and would not hand them over, so Lin recalled Chinese labourers, banned food sales to the British and had Macau close its harbour on 24 August. More than 60 British vessels and over 2,000 people then drifted off the coast short of supplies. On 4 September Elliot sent armed boats to Kowloon to buy food. At the afternoon deadline they opened fire on three Chinese war junks, and the junks and shore guns replied before night ended the exchange.",
+   "positions": {
+    "traders": {
+     "at": [
+      114.25,
+      22.15
+     ]
+    },
+    "brit": {
+     "at": [
+      114.175,
+      22.29
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "traders",
+     "type": "sail",
+     "path": [
+      [
+       113.245,
+       23.108
+      ],
+      [
+       113.668,
+       22.816
+      ],
+      [
+       113.72,
+       22.5
+      ],
+      [
+       113.551,
+       22.1
+      ],
+      [
+       114.25,
+       22.15
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1839,
+    "month": 7,
+    "end": {
+     "year": 1839,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     113.9,
+     22.4
+    ],
+    "zoom": 8.3
+   },
+   "entities": [
+    {
+     "name": "Battle of Kowloon",
+     "wikidata": "Q4871489",
+     "role": "first clash of the war"
+    },
+    {
+     "name": "Charles Elliot",
+     "wikidata": "Q184780",
+     "role": "tried the sailors and sent boats to Kowloon"
+    },
+    {
+     "name": "Lin Zexu",
+     "wikidata": "Q184999",
+     "role": "issued the embargo"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "kowloonsite": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "chuenpi1",
+   "title": "The first Chuenpi clash",
+   "time": "November 1839",
+   "narrative": "In late October the Quaker-owned Thomas Coutts sailed to Guangzhou and signed the bond Lin demanded, promising no opium. Elliot, who had forbidden that bond, blockaded British shipping in the river to stop others following. On 3 November HMS Volage and HMS Hyacinth fired warning shots at the Royal Saxon, and a Chinese war-junk squadron under Admiral Guan Tianpei came out to shield her. Four junks were destroyed and both sides drew off. The Qing report still claimed a victory. Fearing fire rafts, Elliot then ordered all ships out of Chuenpi to offshore anchorages beyond Lin's reach.",
+   "positions": {
+    "qingnavy": {
+     "at": [
+      113.72,
+      22.72
+     ]
+    },
+    "brit": {
+     "at": [
+      113.74,
+      22.68
+     ]
+    },
+    "traders": {
+     "at": [
+      113.8,
+      22.64
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "brit",
+     "type": "sail",
+     "path": [
+      [
+       114.175,
+       22.29
+      ],
+      [
+       114.0,
+       22.35
+      ],
+      [
+       113.74,
+       22.68
+      ]
+     ]
+    },
+    {
+     "unit": "traders",
+     "type": "sail",
+     "path": [
+      [
+       114.25,
+       22.15
+      ],
+      [
+       114.0,
+       22.3
+      ],
+      [
+       113.8,
+       22.64
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1839,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     113.9,
+     22.5
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Battle of Chuenpi",
+     "wikidata": "Q4870743",
+     "role": "first battle at the Bogue, 3 November"
+    },
+    {
+     "name": "Guan Tianpei",
+     "wikidata": "Q1935221",
+     "role": "Qing admiral"
+    },
+    {
+     "name": "Charles Elliot",
+     "wikidata": "Q184780",
+     "role": "British Superintendent"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "zhoushan",
+   "title": "The expedition takes Zhoushan",
+   "time": "June–July 1840",
+   "narrative": "The British had spent months pulling an expedition together: regiments from Britain, volunteers from India, ships from the Cape and Australia, with Singapore as the rendezvous. Reaching China in late June 1840 under Commodore Gordon Bremer, the force had its demand for compensation rebuffed at Guangzhou and turned north to the Zhoushan archipelago. The garrison at Dinghai refused to surrender, a dozen junks were destroyed, and a naval bombardment on 5 July drove out the defenders. Sickness then ravaged the occupiers: by early 1841 only 1,900 of the 3,300 men who had taken Dinghai were left, many of them unfit to fight, and an estimated 500 had died of disease.",
+   "positions": {
+    "traders": {
+     "state": "hidden"
+    },
+    "qingnavy": {
+     "state": "hidden"
+    },
+    "brit": {
+     "state": "hidden",
+     "at": [
+      122.12,
+      29.95
+     ]
+    },
+    "troops": {
+     "at": [
+      122.103,
+      30.022
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "troops",
+     "type": "sail",
+     "path": [
+      [
+       103.85,
+       1.29
+      ],
+      [
+       107.0,
+       6.0
+      ],
+      [
+       111.0,
+       12.0
+      ],
+      [
+       114.0,
+       20.5
+      ],
+      [
+       114.25,
+       22.15
+      ],
+      [
+       116.5,
+       22.1
+      ],
+      [
+       118.5,
+       22.6
+      ],
+      [
+       120.5,
+       25.0
+      ],
+      [
+       122.4,
+       29.2
+      ],
+      [
+       122.103,
+       30.022
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1840,
+    "month": 6,
+    "end": {
+     "year": 1840,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     113.0,
+     16.0
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Gordon Bremer",
+     "wikidata": "Q460181",
+     "role": "commodore"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "role": "Indian troops and steamers"
+    },
+    {
+     "name": "Dinghai",
+     "wikidata": "Q113491288",
+     "role": "captured port"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "route1": {
+     "active": true,
+     "line": [
+      [
+       103.85,
+       1.29
+      ],
+      [
+       104.0461,
+       1.5846
+      ],
+      [
+       104.2422,
+       1.8793
+      ],
+      [
+       104.4385,
+       2.1738
+      ],
+      [
+       104.6347,
+       2.4684
+      ],
+      [
+       104.8311,
+       2.763
+      ],
+      [
+       105.0276,
+       3.0575
+      ],
+      [
+       105.2242,
+       3.3519
+      ],
+      [
+       105.4209,
+       3.6464
+      ],
+      [
+       105.6177,
+       3.9408
+      ],
+      [
+       105.8147,
+       4.2351
+      ],
+      [
+       106.0118,
+       4.5294
+      ],
+      [
+       106.2091,
+       4.8236
+      ],
+      [
+       106.4065,
+       5.1178
+      ],
+      [
+       106.6041,
+       5.4119
+      ],
+      [
+       106.802,
+       5.706
+      ],
+      [
+       107.0,
+       6.0
+      ],
+      [
+       107.1972,
+       6.3009
+      ],
+      [
+       107.3946,
+       6.6018
+      ],
+      [
+       107.5922,
+       6.9025
+      ],
+      [
+       107.7901,
+       7.2032
+      ],
+      [
+       107.9883,
+       7.5038
+      ],
+      [
+       108.1867,
+       7.8043
+      ],
+      [
+       108.3854,
+       8.1047
+      ],
+      [
+       108.5844,
+       8.4051
+      ],
+      [
+       108.7838,
+       8.7053
+      ],
+      [
+       108.9834,
+       9.0054
+      ],
+      [
+       109.1834,
+       9.3054
+      ],
+      [
+       109.3837,
+       9.6053
+      ],
+      [
+       109.5844,
+       9.9051
+      ],
+      [
+       109.7854,
+       10.2047
+      ],
+      [
+       109.9868,
+       10.5043
+      ],
+      [
+       110.1886,
+       10.8037
+      ],
+      [
+       110.3908,
+       11.103
+      ],
+      [
+       110.5935,
+       11.4021
+      ],
+      [
+       110.7965,
+       11.7011
+      ],
+      [
+       111.0,
+       12.0
+      ],
+      [
+       111.1155,
+       12.3407
+      ],
+      [
+       111.2313,
+       12.6814
+      ],
+      [
+       111.3473,
+       13.0221
+      ],
+      [
+       111.4638,
+       13.3626
+      ],
+      [
+       111.5805,
+       13.7032
+      ],
+      [
+       111.6976,
+       14.0436
+      ],
+      [
+       111.815,
+       14.3841
+      ],
+      [
+       111.9328,
+       14.7244
+      ],
+      [
+       112.0509,
+       15.0647
+      ],
+      [
+       112.1695,
+       15.405
+      ],
+      [
+       112.2884,
+       15.7451
+      ],
+      [
+       112.4077,
+       16.0852
+      ],
+      [
+       112.5274,
+       16.4253
+      ],
+      [
+       112.6476,
+       16.7653
+      ],
+      [
+       112.7681,
+       17.1052
+      ],
+      [
+       112.8892,
+       17.445
+      ],
+      [
+       113.0106,
+       17.7848
+      ],
+      [
+       113.1326,
+       18.1245
+      ],
+      [
+       113.255,
+       18.4641
+      ],
+      [
+       113.3779,
+       18.8036
+      ],
+      [
+       113.5012,
+       19.143
+      ],
+      [
+       113.6251,
+       19.4824
+      ],
+      [
+       113.7496,
+       19.8217
+      ],
+      [
+       113.8745,
+       20.1609
+      ],
+      [
+       114.0,
+       20.5
+      ],
+      [
+       114.0496,
+       20.83
+      ],
+      [
+       114.0993,
+       21.16
+      ],
+      [
+       114.1493,
+       21.49
+      ],
+      [
+       114.1995,
+       21.82
+      ],
+      [
+       114.25,
+       22.15
+      ],
+      [
+       114.6251,
+       22.1438
+      ],
+      [
+       115.0002,
+       22.1368
+      ],
+      [
+       115.3752,
+       22.1289
+      ],
+      [
+       115.7502,
+       22.1201
+      ],
+      [
+       116.1251,
+       22.1105
+      ],
+      [
+       116.5,
+       22.1
+      ],
+      [
+       116.8323,
+       22.185
+      ],
+      [
+       117.1651,
+       22.2694
+      ],
+      [
+       117.4982,
+       22.3531
+      ],
+      [
+       117.8317,
+       22.4361
+      ],
+      [
+       118.1657,
+       22.5184
+      ],
+      [
+       118.5,
+       22.6
+      ],
+      [
+       118.7186,
+       22.8679
+      ],
+      [
+       118.9381,
+       23.1355
+      ],
+      [
+       119.1585,
+       23.4028
+      ],
+      [
+       119.3798,
+       23.6698
+      ],
+      [
+       119.602,
+       23.9365
+      ],
+      [
+       119.8251,
+       24.2029
+      ],
+      [
+       120.0491,
+       24.4689
+      ],
+      [
+       120.2741,
+       24.7346
+      ],
+      [
+       120.5,
+       25.0
+      ],
+      [
+       120.6413,
+       25.324
+      ],
+      [
+       120.7833,
+       25.6478
+      ],
+      [
+       120.9261,
+       25.9714
+      ],
+      [
+       121.0697,
+       26.295
+      ],
+      [
+       121.2141,
+       26.6184
+      ],
+      [
+       121.3593,
+       26.9416
+      ],
+      [
+       121.5053,
+       27.2647
+      ],
+      [
+       121.6522,
+       27.5877
+      ],
+      [
+       121.7999,
+       27.9105
+      ],
+      [
+       121.9486,
+       28.2331
+      ],
+      [
+       122.0981,
+       28.5556
+      ],
+      [
+       122.2486,
+       28.8779
+      ],
+      [
+       122.4,
+       29.2
+      ],
+      [
+       122.3071,
+       29.4501
+      ],
+      [
+       122.2138,
+       29.7001
+      ],
+      [
+       122.12,
+       29.95
+      ]
+     ]
+    },
+    "dinghai": {
+     "active": true,
+     "state": "captured",
+     "held_by": "gb"
+    },
+    "singapore": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "north",
+   "title": "Letter to the emperor at the Hai River",
+   "time": "August–December 1840",
+   "narrative": "With Dinghai held, the force divided. One squadron sailed up the Yellow Sea to the Hai River, where Elliot gave Palmerston's letter for the emperor to Qing officials sent from the capital. Lin was dismissed and Qishan took charge of the talks. After a week the two sides agreed to move the negotiations south to the Pearl River, and the British withdrew from the north. The other squadron sailed south to the Pearl River. The interval brought no peace, since both sides kept fighting.",
+   "positions": {
+    "britn": {
+     "at": [
+      117.85,
+      38.95
+     ]
+    },
+    "brit": {
+     "at": [
+      114.25,
+      22.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "britn",
+     "type": "sail",
+     "path": [
+      [
+       122.12,
+       29.95
+      ],
+      [
+       123.0,
+       31.5
+      ],
+      [
+       123.0,
+       35.0
+      ],
+      [
+       123.3,
+       37.6
+      ],
+      [
+       121.2,
+       38.2
+      ],
+      [
+       120.0,
+       38.9
+      ],
+      [
+       118.2,
+       38.7
+      ],
+      [
+       117.85,
+       38.95
+      ]
+     ]
+    },
+    {
+     "unit": "brit",
+     "type": "sail",
+     "path": [
+      [
+       122.12,
+       29.95
+      ],
+      [
+       122.4,
+       28.5
+      ],
+      [
+       121.2,
+       26.3
+      ],
+      [
+       119.5,
+       24.0
+      ],
+      [
+       116.5,
+       22.1
+      ],
+      [
+       115.0,
+       21.8
+      ],
+      [
+       114.25,
+       22.15
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1840,
+    "month": 8,
+    "end": {
+     "year": 1840,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     118.5,
+     29.5
+    ],
+    "zoom": 4.1
+   },
+   "entities": [
+    {
+     "name": "Qishan",
+     "wikidata": "Q700481",
+     "role": "Qing negotiator"
+    },
+    {
+     "name": "Charles Elliot",
+     "wikidata": "Q184780",
+     "role": "British plenipotentiary"
+    },
+    {
+     "name": "Henry John Temple, 3rd Viscount Palmerston",
+     "wikidata": "Q193656",
+     "role": "British foreign secretary"
+    },
+    {
+     "name": "Tianjin",
+     "wikidata": "Q11736",
+     "role": "city on the Hai River"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "routen": {
+     "active": true,
+     "line": [
+      [
+       122.12,
+       29.95
+      ],
+      [
+       122.2938,
+       30.2605
+      ],
+      [
+       122.4686,
+       30.5707
+      ],
+      [
+       122.6446,
+       30.8807
+      ],
+      [
+       122.8217,
+       31.1905
+      ],
+      [
+       123.0,
+       31.5
+      ],
+      [
+       123.0,
+       31.85
+      ],
+      [
+       123.0,
+       32.2
+      ],
+      [
+       123.0,
+       32.55
+      ],
+      [
+       123.0,
+       32.9
+      ],
+      [
+       123.0,
+       33.25
+      ],
+      [
+       123.0,
+       33.6
+      ],
+      [
+       123.0,
+       33.95
+      ],
+      [
+       123.0,
+       34.3
+      ],
+      [
+       123.0,
+       34.65
+      ],
+      [
+       123.0,
+       35.0
+      ],
+      [
+       123.0364,
+       35.325
+      ],
+      [
+       123.0731,
+       35.6501
+      ],
+      [
+       123.1102,
+       35.9751
+      ],
+      [
+       123.1475,
+       36.3001
+      ],
+      [
+       123.1851,
+       36.6251
+      ],
+      [
+       123.2231,
+       36.9501
+      ],
+      [
+       123.2614,
+       37.275
+      ],
+      [
+       123.3,
+       37.6
+      ],
+      [
+       122.8827,
+       37.723
+      ],
+      [
+       122.4641,
+       37.8445
+      ],
+      [
+       122.0441,
+       37.9645
+      ],
+      [
+       121.6227,
+       38.083
+      ],
+      [
+       121.2,
+       38.2
+      ],
+      [
+       120.9022,
+       38.3761
+      ],
+      [
+       120.6029,
+       38.5515
+      ],
+      [
+       120.3022,
+       38.7262
+      ],
+      [
+       120.0,
+       38.9
+      ],
+      [
+       119.5491,
+       38.8526
+      ],
+      [
+       119.0987,
+       38.8035
+      ],
+      [
+       118.649,
+       38.7526
+      ],
+      [
+       118.2,
+       38.7
+      ],
+      [
+       118.0253,
+       38.8251
+      ],
+      [
+       117.85,
+       38.95
+      ]
+     ]
+    },
+    "route1": {
+     "line": [
+      [
+       103.85,
+       1.29
+      ],
+      [
+       104.0461,
+       1.5846
+      ],
+      [
+       104.2422,
+       1.8793
+      ],
+      [
+       104.4385,
+       2.1738
+      ],
+      [
+       104.6347,
+       2.4684
+      ],
+      [
+       104.8311,
+       2.763
+      ],
+      [
+       105.0276,
+       3.0575
+      ],
+      [
+       105.2242,
+       3.3519
+      ],
+      [
+       105.4209,
+       3.6464
+      ],
+      [
+       105.6177,
+       3.9408
+      ],
+      [
+       105.8147,
+       4.2351
+      ],
+      [
+       106.0118,
+       4.5294
+      ],
+      [
+       106.2091,
+       4.8236
+      ],
+      [
+       106.4065,
+       5.1178
+      ],
+      [
+       106.6041,
+       5.4119
+      ],
+      [
+       106.802,
+       5.706
+      ],
+      [
+       107.0,
+       6.0
+      ],
+      [
+       107.1972,
+       6.3009
+      ],
+      [
+       107.3946,
+       6.6018
+      ],
+      [
+       107.5922,
+       6.9025
+      ],
+      [
+       107.7901,
+       7.2032
+      ],
+      [
+       107.9883,
+       7.5038
+      ],
+      [
+       108.1867,
+       7.8043
+      ],
+      [
+       108.3854,
+       8.1047
+      ],
+      [
+       108.5844,
+       8.4051
+      ],
+      [
+       108.7838,
+       8.7053
+      ],
+      [
+       108.9834,
+       9.0054
+      ],
+      [
+       109.1834,
+       9.3054
+      ],
+      [
+       109.3837,
+       9.6053
+      ],
+      [
+       109.5844,
+       9.9051
+      ],
+      [
+       109.7854,
+       10.2047
+      ],
+      [
+       109.9868,
+       10.5043
+      ],
+      [
+       110.1886,
+       10.8037
+      ],
+      [
+       110.3908,
+       11.103
+      ],
+      [
+       110.5935,
+       11.4021
+      ],
+      [
+       110.7965,
+       11.7011
+      ],
+      [
+       111.0,
+       12.0
+      ],
+      [
+       111.1155,
+       12.3407
+      ],
+      [
+       111.2313,
+       12.6814
+      ],
+      [
+       111.3473,
+       13.0221
+      ],
+      [
+       111.4638,
+       13.3626
+      ],
+      [
+       111.5805,
+       13.7032
+      ],
+      [
+       111.6976,
+       14.0436
+      ],
+      [
+       111.815,
+       14.3841
+      ],
+      [
+       111.9328,
+       14.7244
+      ],
+      [
+       112.0509,
+       15.0647
+      ],
+      [
+       112.1695,
+       15.405
+      ],
+      [
+       112.2884,
+       15.7451
+      ],
+      [
+       112.4077,
+       16.0852
+      ],
+      [
+       112.5274,
+       16.4253
+      ],
+      [
+       112.6476,
+       16.7653
+      ],
+      [
+       112.7681,
+       17.1052
+      ],
+      [
+       112.8892,
+       17.445
+      ],
+      [
+       113.0106,
+       17.7848
+      ],
+      [
+       113.1326,
+       18.1245
+      ],
+      [
+       113.255,
+       18.4641
+      ],
+      [
+       113.3779,
+       18.8036
+      ],
+      [
+       113.5012,
+       19.143
+      ],
+      [
+       113.6251,
+       19.4824
+      ],
+      [
+       113.7496,
+       19.8217
+      ],
+      [
+       113.8745,
+       20.1609
+      ],
+      [
+       114.0,
+       20.5
+      ],
+      [
+       114.0496,
+       20.83
+      ],
+      [
+       114.0993,
+       21.16
+      ],
+      [
+       114.1493,
+       21.49
+      ],
+      [
+       114.1995,
+       21.82
+      ],
+      [
+       114.25,
+       22.15
+      ],
+      [
+       114.6251,
+       22.1438
+      ],
+      [
+       115.0002,
+       22.1368
+      ],
+      [
+       115.3752,
+       22.1289
+      ],
+      [
+       115.7502,
+       22.1201
+      ],
+      [
+       116.1251,
+       22.1105
+      ],
+      [
+       116.5,
+       22.1
+      ],
+      [
+       116.8323,
+       22.185
+      ],
+      [
+       117.1651,
+       22.2694
+      ],
+      [
+       117.4982,
+       22.3531
+      ],
+      [
+       117.8317,
+       22.4361
+      ],
+      [
+       118.1657,
+       22.5184
+      ],
+      [
+       118.5,
+       22.6
+      ],
+      [
+       118.7186,
+       22.8679
+      ],
+      [
+       118.9381,
+       23.1355
+      ],
+      [
+       119.1585,
+       23.4028
+      ],
+      [
+       119.3798,
+       23.6698
+      ],
+      [
+       119.602,
+       23.9365
+      ],
+      [
+       119.8251,
+       24.2029
+      ],
+      [
+       120.0491,
+       24.4689
+      ],
+      [
+       120.2741,
+       24.7346
+      ],
+      [
+       120.5,
+       25.0
+      ],
+      [
+       120.6413,
+       25.324
+      ],
+      [
+       120.7833,
+       25.6478
+      ],
+      [
+       120.9261,
+       25.9714
+      ],
+      [
+       121.0697,
+       26.295
+      ],
+      [
+       121.2141,
+       26.6184
+      ],
+      [
+       121.3593,
+       26.9416
+      ],
+      [
+       121.5053,
+       27.2647
+      ],
+      [
+       121.6522,
+       27.5877
+      ],
+      [
+       121.7999,
+       27.9105
+      ],
+      [
+       121.9486,
+       28.2331
+      ],
+      [
+       122.0981,
+       28.5556
+      ],
+      [
+       122.2486,
+       28.8779
+      ],
+      [
+       122.4,
+       29.2
+      ],
+      [
+       122.3071,
+       29.4501
+      ],
+      [
+       122.2138,
+       29.7001
+      ],
+      [
+       122.12,
+       29.95
+      ],
+      [
+       122.1766,
+       29.66
+      ],
+      [
+       122.233,
+       29.3701
+      ],
+      [
+       122.2889,
+       29.0801
+      ],
+      [
+       122.3446,
+       28.79
+      ],
+      [
+       122.4,
+       28.5
+      ],
+      [
+       122.2256,
+       28.1864
+      ],
+      [
+       122.0522,
+       27.8725
+      ],
+      [
+       121.8798,
+       27.5584
+      ],
+      [
+       121.7085,
+       27.2441
+      ],
+      [
+       121.538,
+       26.9296
+      ],
+      [
+       121.3685,
+       26.6149
+      ],
+      [
+       121.2,
+       26.3
+      ],
+      [
+       120.9839,
+       26.0136
+      ],
+      [
+       120.7689,
+       25.7268
+      ],
+      [
+       120.5549,
+       25.4398
+      ],
+      [
+       120.342,
+       25.1524
+      ],
+      [
+       120.13,
+       24.8648
+      ],
+      [
+       119.9191,
+       24.5768
+      ],
+      [
+       119.7091,
+       24.2885
+      ],
+      [
+       119.5,
+       24.0
+      ],
+      [
+       119.1961,
+       23.8126
+      ],
+      [
+       118.8932,
+       23.6246
+      ],
+      [
+       118.5911,
+       23.436
+      ],
+      [
+       118.2898,
+       23.2468
+      ],
+      [
+       117.9894,
+       23.0571
+      ],
+      [
+       117.6899,
+       22.8668
+      ],
+      [
+       117.3912,
+       22.6759
+      ],
+      [
+       117.0933,
+       22.4845
+      ],
+      [
+       116.7962,
+       22.2925
+      ],
+      [
+       116.5,
+       22.1
+      ],
+      [
+       116.1244,
+       22.0263
+      ],
+      [
+       115.7492,
+       21.9517
+      ],
+      [
+       115.3744,
+       21.8763
+      ],
+      [
+       115.0,
+       21.8
+      ],
+      [
+       114.7504,
+       21.917
+      ],
+      [
+       114.5004,
+       22.0337
+      ],
+      [
+       114.25,
+       22.15
+      ]
+     ]
+    },
+    "tianjin": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "chuenpi2",
+   "title": "Chuenpi, Humen and the failed convention",
+   "time": "January 1841",
+   "narrative": "Admiral Guan Tianpei had reinforced the Humen forts, garrisoned with some 3,000 men and 306 guns, at the narrows of the Bogue. On 7 January 1841 the British took the forts at Chuenpi and destroyed 11 junks. Qishan and Elliot then drafted the Convention of Chuenpi, which gave Hong Kong Island to Britain for Zhoushan, reopened Guangzhou trade and promised six million silver dollars, and on 26 January the British raised the Union Jack on Hong Kong. The Daoguang Emperor ordered Qishan arrested, and Palmerston recalled Elliot, rejecting the deal as too lenient.",
+   "positions": {
+    "britn": {
+     "state": "hidden"
+    },
+    "troops": {
+     "state": "hidden"
+    },
+    "qingnavy": {
+     "at": [
+      113.69,
+      22.73
+     ],
+     "state": "destroyed"
+    },
+    "brit": {
+     "at": [
+      113.72,
+      22.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "brit",
+     "type": "sail",
+     "path": [
+      [
+       114.25,
+       22.15
+      ],
+      [
+       114.0,
+       22.4
+      ],
+      [
+       113.72,
+       22.65
+      ],
+      [
+       113.72,
+       22.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1841,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     113.9,
+     22.6
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Second Battle of Chuenpee",
+     "wikidata": "Q7443080",
+     "role": "British victory"
+    },
+    {
+     "name": "Guan Tianpei",
+     "wikidata": "Q1935221",
+     "role": "Qing admiral"
+    },
+    {
+     "name": "Qishan",
+     "wikidata": "Q700481",
+     "role": "negotiator"
+    },
+    {
+     "name": "Charles Elliot",
+     "wikidata": "Q184780",
+     "role": "negotiator"
+    },
+    {
+     "name": "Hong Kong Island",
+     "wikidata": "Q19483",
+     "role": "ceded in the convention"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "chuenpisite": {
+     "active": true,
+     "state": "captured",
+     "held_by": "gb"
+    },
+    "hongkong": {
+     "active": true,
+     "state": "captured",
+     "held_by": "gb"
+    }
+   }
+  },
+  {
+   "id": "canton",
+   "title": "Up the Pearl River to Guangzhou",
+   "time": "February–March 1841",
+   "narrative": "When the convention collapsed, the British took the remaining Bogue forts on 26 February, and Guan Tianpei died in the fighting. On 2 March Major General Hugh Gough, newly arrived from Madras, directed the capture of Whampoa, and between 3 and 6 March the troops pulled out of Zhoushan reached the river. By 16 March General Yang Fang had some 30,000 men around Guangzhou. From 13 to 15 March, in the Broadway expedition, the frigate Samarang and the shallow-draught steamers Nemesis and Atalanta worked up the back channels from Macau, destroying or capturing nine junks, six forts and 105 guns. On 18 March the British took the Thirteen Factories and partly occupied the city.",
+   "positions": {
+    "qingnavy": {
+     "state": "hidden"
+    },
+    "brit": {
+     "at": [
+      113.42,
+      23.1
+     ]
+    },
+    "troops": {
+     "at": [
+      113.245,
+      23.108
+     ]
+    },
+    "qings": {
+     "at": [
+      113.27,
+      23.22
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "brit",
+     "type": "sail",
+     "path": [
+      [
+       113.72,
+       22.7
+      ],
+      [
+       113.658,
+       22.762
+      ],
+      [
+       113.62,
+       22.86
+      ],
+      [
+       113.5,
+       22.98
+      ],
+      [
+       113.42,
+       23.1
+      ],
+      [
+       113.42,
+       23.1
+      ]
+     ]
+    },
+    {
+     "unit": "troops",
+     "type": "sail",
+     "path": [
+      [
+       122.103,
+       30.022
+      ],
+      [
+       122.4,
+       28.5
+      ],
+      [
+       121.2,
+       26.3
+      ],
+      [
+       119.5,
+       24.0
+      ],
+      [
+       116.5,
+       22.1
+      ],
+      [
+       115.0,
+       21.8
+      ],
+      [
+       114.25,
+       22.15
+      ],
+      [
+       114.0,
+       22.4
+      ],
+      [
+       113.72,
+       22.65
+      ],
+      [
+       113.658,
+       22.762
+      ],
+      [
+       113.62,
+       22.86
+      ],
+      [
+       113.5,
+       22.98
+      ],
+      [
+       113.42,
+       23.1
+      ],
+      [
+       113.32,
+       23.09
+      ],
+      [
+       113.245,
+       23.108
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1841,
+    "month": 2,
+    "end": {
+     "year": 1841,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     113.5,
+     23.0
+    ],
+    "zoom": 9.0
+   },
+   "entities": [
+    {
+     "name": "Hugh Gough",
+     "wikidata": "Q335994",
+     "role": "British commander on land"
+    },
+    {
+     "name": "Guan Tianpei",
+     "wikidata": "Q1935221",
+     "role": "killed 26 February"
+    },
+    {
+     "name": "Yang Fang",
+     "wikidata": "Q11102074",
+     "role": "Qing general"
+    },
+    {
+     "name": "Guangzhou",
+     "wikidata": "Q16572",
+     "role": "city threatened"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "route1": {
+     "line": [
+      [
+       103.85,
+       1.29
+      ],
+      [
+       104.0461,
+       1.5846
+      ],
+      [
+       104.2422,
+       1.8793
+      ],
+      [
+       104.4385,
+       2.1738
+      ],
+      [
+       104.6347,
+       2.4684
+      ],
+      [
+       104.8311,
+       2.763
+      ],
+      [
+       105.0276,
+       3.0575
+      ],
+      [
+       105.2242,
+       3.3519
+      ],
+      [
+       105.4209,
+       3.6464
+      ],
+      [
+       105.6177,
+       3.9408
+      ],
+      [
+       105.8147,
+       4.2351
+      ],
+      [
+       106.0118,
+       4.5294
+      ],
+      [
+       106.2091,
+       4.8236
+      ],
+      [
+       106.4065,
+       5.1178
+      ],
+      [
+       106.6041,
+       5.4119
+      ],
+      [
+       106.802,
+       5.706
+      ],
+      [
+       107.0,
+       6.0
+      ],
+      [
+       107.1972,
+       6.3009
+      ],
+      [
+       107.3946,
+       6.6018
+      ],
+      [
+       107.5922,
+       6.9025
+      ],
+      [
+       107.7901,
+       7.2032
+      ],
+      [
+       107.9883,
+       7.5038
+      ],
+      [
+       108.1867,
+       7.8043
+      ],
+      [
+       108.3854,
+       8.1047
+      ],
+      [
+       108.5844,
+       8.4051
+      ],
+      [
+       108.7838,
+       8.7053
+      ],
+      [
+       108.9834,
+       9.0054
+      ],
+      [
+       109.1834,
+       9.3054
+      ],
+      [
+       109.3837,
+       9.6053
+      ],
+      [
+       109.5844,
+       9.9051
+      ],
+      [
+       109.7854,
+       10.2047
+      ],
+      [
+       109.9868,
+       10.5043
+      ],
+      [
+       110.1886,
+       10.8037
+      ],
+      [
+       110.3908,
+       11.103
+      ],
+      [
+       110.5935,
+       11.4021
+      ],
+      [
+       110.7965,
+       11.7011
+      ],
+      [
+       111.0,
+       12.0
+      ],
+      [
+       111.1155,
+       12.3407
+      ],
+      [
+       111.2313,
+       12.6814
+      ],
+      [
+       111.3473,
+       13.0221
+      ],
+      [
+       111.4638,
+       13.3626
+      ],
+      [
+       111.5805,
+       13.7032
+      ],
+      [
+       111.6976,
+       14.0436
+      ],
+      [
+       111.815,
+       14.3841
+      ],
+      [
+       111.9328,
+       14.7244
+      ],
+      [
+       112.0509,
+       15.0647
+      ],
+      [
+       112.1695,
+       15.405
+      ],
+      [
+       112.2884,
+       15.7451
+      ],
+      [
+       112.4077,
+       16.0852
+      ],
+      [
+       112.5274,
+       16.4253
+      ],
+      [
+       112.6476,
+       16.7653
+      ],
+      [
+       112.7681,
+       17.1052
+      ],
+      [
+       112.8892,
+       17.445
+      ],
+      [
+       113.0106,
+       17.7848
+      ],
+      [
+       113.1326,
+       18.1245
+      ],
+      [
+       113.255,
+       18.4641
+      ],
+      [
+       113.3779,
+       18.8036
+      ],
+      [
+       113.5012,
+       19.143
+      ],
+      [
+       113.6251,
+       19.4824
+      ],
+      [
+       113.7496,
+       19.8217
+      ],
+      [
+       113.8745,
+       20.1609
+      ],
+      [
+       114.0,
+       20.5
+      ],
+      [
+       114.0496,
+       20.83
+      ],
+      [
+       114.0993,
+       21.16
+      ],
+      [
+       114.1493,
+       21.49
+      ],
+      [
+       114.1995,
+       21.82
+      ],
+      [
+       114.25,
+       22.15
+      ],
+      [
+       114.6251,
+       22.1438
+      ],
+      [
+       115.0002,
+       22.1368
+      ],
+      [
+       115.3752,
+       22.1289
+      ],
+      [
+       115.7502,
+       22.1201
+      ],
+      [
+       116.1251,
+       22.1105
+      ],
+      [
+       116.5,
+       22.1
+      ],
+      [
+       116.8323,
+       22.185
+      ],
+      [
+       117.1651,
+       22.2694
+      ],
+      [
+       117.4982,
+       22.3531
+      ],
+      [
+       117.8317,
+       22.4361
+      ],
+      [
+       118.1657,
+       22.5184
+      ],
+      [
+       118.5,
+       22.6
+      ],
+      [
+       118.7186,
+       22.8679
+      ],
+      [
+       118.9381,
+       23.1355
+      ],
+      [
+       119.1585,
+       23.4028
+      ],
+      [
+       119.3798,
+       23.6698
+      ],
+      [
+       119.602,
+       23.9365
+      ],
+      [
+       119.8251,
+       24.2029
+      ],
+      [
+       120.0491,
+       24.4689
+      ],
+      [
+       120.2741,
+       24.7346
+      ],
+      [
+       120.5,
+       25.0
+      ],
+      [
+       120.6413,
+       25.324
+      ],
+      [
+       120.7833,
+       25.6478
+      ],
+      [
+       120.9261,
+       25.9714
+      ],
+      [
+       121.0697,
+       26.295
+      ],
+      [
+       121.2141,
+       26.6184
+      ],
+      [
+       121.3593,
+       26.9416
+      ],
+      [
+       121.5053,
+       27.2647
+      ],
+      [
+       121.6522,
+       27.5877
+      ],
+      [
+       121.7999,
+       27.9105
+      ],
+      [
+       121.9486,
+       28.2331
+      ],
+      [
+       122.0981,
+       28.5556
+      ],
+      [
+       122.2486,
+       28.8779
+      ],
+      [
+       122.4,
+       29.2
+      ],
+      [
+       122.3071,
+       29.4501
+      ],
+      [
+       122.2138,
+       29.7001
+      ],
+      [
+       122.12,
+       29.95
+      ],
+      [
+       122.1766,
+       29.66
+      ],
+      [
+       122.233,
+       29.3701
+      ],
+      [
+       122.2889,
+       29.0801
+      ],
+      [
+       122.3446,
+       28.79
+      ],
+      [
+       122.4,
+       28.5
+      ],
+      [
+       122.2256,
+       28.1864
+      ],
+      [
+       122.0522,
+       27.8725
+      ],
+      [
+       121.8798,
+       27.5584
+      ],
+      [
+       121.7085,
+       27.2441
+      ],
+      [
+       121.538,
+       26.9296
+      ],
+      [
+       121.3685,
+       26.6149
+      ],
+      [
+       121.2,
+       26.3
+      ],
+      [
+       120.9839,
+       26.0136
+      ],
+      [
+       120.7689,
+       25.7268
+      ],
+      [
+       120.5549,
+       25.4398
+      ],
+      [
+       120.342,
+       25.1524
+      ],
+      [
+       120.13,
+       24.8648
+      ],
+      [
+       119.9191,
+       24.5768
+      ],
+      [
+       119.7091,
+       24.2885
+      ],
+      [
+       119.5,
+       24.0
+      ],
+      [
+       119.1961,
+       23.8126
+      ],
+      [
+       118.8932,
+       23.6246
+      ],
+      [
+       118.5911,
+       23.436
+      ],
+      [
+       118.2898,
+       23.2468
+      ],
+      [
+       117.9894,
+       23.0571
+      ],
+      [
+       117.6899,
+       22.8668
+      ],
+      [
+       117.3912,
+       22.6759
+      ],
+      [
+       117.0933,
+       22.4845
+      ],
+      [
+       116.7962,
+       22.2925
+      ],
+      [
+       116.5,
+       22.1
+      ],
+      [
+       116.1244,
+       22.0263
+      ],
+      [
+       115.7492,
+       21.9517
+      ],
+      [
+       115.3744,
+       21.8763
+      ],
+      [
+       115.0,
+       21.8
+      ],
+      [
+       114.7504,
+       21.917
+      ],
+      [
+       114.5004,
+       22.0337
+      ],
+      [
+       114.25,
+       22.15
+      ],
+      [
+       114.0,
+       22.4
+      ],
+      [
+       113.72,
+       22.65
+      ],
+      [
+       113.658,
+       22.762
+      ],
+      [
+       113.62,
+       22.86
+      ],
+      [
+       113.5,
+       22.98
+      ],
+      [
+       113.42,
+       23.1
+      ],
+      [
+       113.32,
+       23.09
+      ],
+      [
+       113.245,
+       23.108
+      ]
+     ]
+    },
+    "pearl": {
+     "active": true
+    },
+    "guangzhou": {
+     "state": "contested"
+    },
+    "dinghai": {
+     "state": "held",
+     "held_by": "qing"
+    }
+   }
+  },
+  {
+   "id": "fireraft",
+   "title": "Fire rafts and a failed night attack",
+   "time": "May 1841",
+   "narrative": "After a truce on 20 March Elliot pulled most of his warships back downriver to the Bogue. Yishan, the new viceroy, then gathered some 50,000 men near Guangzhou, and in May many Cohong merchants and their families left the city. On 21 May Elliot told British merchants to leave by sundown. That night the Qing struck with hidden batteries, a chain of 200 fire rafts and armed fishing boats, and retook the British factory. The warships slipped clear, and stray rafts set the waterfront alight, foiling the attack. Gough's reinforcements counter-attacked on 25 May and took the heights, and under the Ransom of Canton the British were paid to withdraw beyond the Bogue, which they did by 31 May.",
+   "positions": {
+    "qings": {
+     "at": [
+      113.3,
+      23.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "qings",
+     "type": "attack",
+     "path": [
+      [
+       113.27,
+       23.22
+      ],
+      [
+       113.3,
+       23.2
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1841,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     113.4,
+     23.1
+    ],
+    "zoom": 9.5
+   },
+   "entities": [
+    {
+     "name": "Yishan",
+     "wikidata": "Q8053838",
+     "role": "Qing viceroy"
+    },
+    {
+     "name": "Charles Elliot",
+     "wikidata": "Q184780",
+     "role": "British Superintendent"
+    },
+    {
+     "name": "Battle of Canton",
+     "wikidata": "Q4870635",
+     "role": "night attack of 21 May"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "pearl": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "amoy",
+   "title": "Pottinger and the strike north to Amoy",
+   "time": "August 1841",
+   "narrative": "After leaving Guangzhou the expedition regrouped at Hong Kong. Elliot was replaced by Henry Pottinger, who arrived on 10 August determined to settle terms for all China, not just the Pearl River, and Admiral William Parker took over the fleet. The fleet sailed north on 21 August and reached Amoy four days later. On 26 August marines and infantry, covered by the warships, flanked the batteries built into the granite cliffs, and the city was abandoned the next day. Gough forbade looting, but once the British pulled back to an island in the river, peasants and deserters plundered the town until the Qing army returned several days later.",
+   "positions": {
+    "qings": {
+     "state": "hidden"
+    },
+    "brit": {
+     "at": [
+      118.15,
+      24.42
+     ]
+    },
+    "troops": {
+     "at": [
+      118.085,
+      24.48
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "brit",
+     "type": "sail",
+     "path": [
+      [
+       114.25,
+       22.15
+      ],
+      [
+       116.5,
+       22.1
+      ],
+      [
+       118.0,
+       23.5
+      ],
+      [
+       118.15,
+       24.42
+      ]
+     ]
+    },
+    {
+     "unit": "troops",
+     "type": "sail",
+     "path": [
+      [
+       114.25,
+       22.15
+      ],
+      [
+       116.5,
+       22.1
+      ],
+      [
+       118.0,
+       23.5
+      ],
+      [
+       118.085,
+       24.48
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1841,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     116.5,
+     23.8
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Henry Pottinger",
+     "wikidata": "Q1607189",
+     "role": "new Superintendent"
+    },
+    {
+     "name": "William Parker",
+     "wikidata": "Q715051",
+     "role": "admiral"
+    },
+    {
+     "name": "Battle of Amoy",
+     "wikidata": "Q4870294",
+     "role": "26 August 1841"
+    },
+    {
+     "name": "Xiamen",
+     "wikidata": "Q68744",
+     "role": "port captured"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "route2": {
+     "active": true,
+     "line": [
+      [
+       114.25,
+       22.15
+      ],
+      [
+       114.6251,
+       22.1438
+      ],
+      [
+       115.0002,
+       22.1368
+      ],
+      [
+       115.3752,
+       22.1289
+      ],
+      [
+       115.7502,
+       22.1201
+      ],
+      [
+       116.1251,
+       22.1105
+      ],
+      [
+       116.5,
+       22.1
+      ],
+      [
+       116.7479,
+       22.3343
+      ],
+      [
+       116.9966,
+       22.5682
+      ],
+      [
+       117.2461,
+       22.8018
+      ],
+      [
+       117.4966,
+       23.0349
+      ],
+      [
+       117.7478,
+       23.2677
+      ],
+      [
+       118.0,
+       23.5
+      ],
+      [
+       118.0498,
+       23.8067
+      ],
+      [
+       118.0998,
+       24.1133
+      ],
+      [
+       118.15,
+       24.42
+      ]
+     ]
+    },
+    "xiamen": {
+     "active": true,
+     "state": "captured",
+     "held_by": "gb"
+    },
+    "guangzhou": {
+     "state": "held",
+     "held_by": null
+    },
+    "pearl": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "ningbo",
+   "title": "Zhoushan retaken and Ningbo occupied",
+   "time": "September–October 1841",
+   "narrative": "In September the transport Nerbudda was wrecked off Formosa, and its survivors were later executed or died in captivity. In October the British, fearing Qing improvements to Zhoushan's defences, attacked again on 1 October and killed some 1,500 defenders. They went on to storm a fort outside Ningbo on 10 October and routed a Chinese force of 1,500 on the Chinhai road. The city was evacuated, and British forces entered on 13 October, capturing an imperial cannon foundry. Winter then halted operations.",
+   "positions": {
+    "brit": {
+     "at": [
+      121.78,
+      29.99
+     ]
+    },
+    "troops": {
+     "at": [
+      121.55,
+      29.872
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "brit",
+     "type": "sail",
+     "path": [
+      [
+       118.15,
+       24.42
+      ],
+      [
+       119.8,
+       24.5
+      ],
+      [
+       121.2,
+       26.3
+      ],
+      [
+       122.4,
+       28.5
+      ],
+      [
+       122.12,
+       29.95
+      ],
+      [
+       121.78,
+       29.99
+      ]
+     ]
+    },
+    {
+     "unit": "troops",
+     "type": "sail",
+     "path": [
+      [
+       118.085,
+       24.48
+      ],
+      [
+       119.8,
+       24.5
+      ],
+      [
+       121.2,
+       26.3
+      ],
+      [
+       122.4,
+       28.5
+      ],
+      [
+       122.12,
+       29.95
+      ],
+      [
+       121.55,
+       29.872
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1841,
+    "month": 9,
+    "end": {
+     "year": 1841,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     121.9,
+     29.9
+    ],
+    "zoom": 7.5
+   },
+   "entities": [
+    {
+     "name": "Ningbo",
+     "wikidata": "Q42780",
+     "role": "city occupied"
+    },
+    {
+     "name": "Dinghai",
+     "wikidata": "Q113491288",
+     "role": "retaken 1 October"
+    },
+    {
+     "name": "William Parker",
+     "wikidata": "Q715051",
+     "role": "admiral"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "route2": {
+     "line": [
+      [
+       114.25,
+       22.15
+      ],
+      [
+       114.6251,
+       22.1438
+      ],
+      [
+       115.0002,
+       22.1368
+      ],
+      [
+       115.3752,
+       22.1289
+      ],
+      [
+       115.7502,
+       22.1201
+      ],
+      [
+       116.1251,
+       22.1105
+      ],
+      [
+       116.5,
+       22.1
+      ],
+      [
+       116.7479,
+       22.3343
+      ],
+      [
+       116.9966,
+       22.5682
+      ],
+      [
+       117.2461,
+       22.8018
+      ],
+      [
+       117.4966,
+       23.0349
+      ],
+      [
+       117.7478,
+       23.2677
+      ],
+      [
+       118.0,
+       23.5
+      ],
+      [
+       118.0498,
+       23.8067
+      ],
+      [
+       118.0998,
+       24.1133
+      ],
+      [
+       118.15,
+       24.42
+      ],
+      [
+       118.4798,
+       24.4374
+      ],
+      [
+       118.8097,
+       24.4541
+      ],
+      [
+       119.1398,
+       24.4701
+      ],
+      [
+       119.4698,
+       24.4854
+      ],
+      [
+       119.8,
+       24.5
+      ],
+      [
+       119.9975,
+       24.7579
+      ],
+      [
+       120.1958,
+       25.0156
+      ],
+      [
+       120.3949,
+       25.273
+      ],
+      [
+       120.5949,
+       25.5302
+      ],
+      [
+       120.7957,
+       25.7871
+      ],
+      [
+       120.9974,
+       26.0437
+      ],
+      [
+       121.2,
+       26.3
+      ],
+      [
+       121.3685,
+       26.6149
+      ],
+      [
+       121.538,
+       26.9296
+      ],
+      [
+       121.7085,
+       27.2441
+      ],
+      [
+       121.8798,
+       27.5584
+      ],
+      [
+       122.0522,
+       27.8725
+      ],
+      [
+       122.2256,
+       28.1864
+      ],
+      [
+       122.4,
+       28.5
+      ],
+      [
+       122.3446,
+       28.79
+      ],
+      [
+       122.2889,
+       29.0801
+      ],
+      [
+       122.233,
+       29.3701
+      ],
+      [
+       122.1766,
+       29.66
+      ],
+      [
+       122.12,
+       29.95
+      ],
+      [
+       121.78,
+       29.99
+      ]
+     ]
+    },
+    "dinghai": {
+     "state": "captured",
+     "held_by": "gb"
+    },
+    "ningbo": {
+     "active": true,
+     "state": "captured",
+     "held_by": "gb"
+    },
+    "xiamen": {
+     "state": "held",
+     "held_by": "qing"
+    }
+   }
+  },
+  {
+   "id": "cixi",
+   "title": "Counterattack at Ningbo",
+   "time": "March 1842",
+   "narrative": "In late 1841 the Daoguang Emperor found that his officials in Guangzhou and Amoy had sent him embellished reports. Yishan was recalled and removed from command, and towns along the coast began to fortify. In the spring the emperor sent his cousin Yijing to retake Ningbo. On 10 March the Qing army attacked, and the garrison lured it into the city streets before opening fire with rifles and naval guns, causing heavy Chinese losses. The British pursued the retreating army and captured the nearby city of Cixi on 15 March.",
+   "positions": {
+    "qingn": {
+     "at": [
+      121.38,
+      29.99
+     ],
+     "state": "routed"
+    },
+    "troops": {
+     "at": [
+      121.24,
+      30.17
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "qingn",
+     "type": "attack",
+     "path": [
+      [
+       120.9,
+       29.8
+      ],
+      [
+       121.3,
+       29.86
+      ],
+      [
+       121.52,
+       29.875
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "qingn",
+     "type": "retreat",
+     "path": [
+      [
+       121.52,
+       29.875
+      ],
+      [
+       121.38,
+       29.99
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "troops",
+     "type": "pursuit",
+     "path": [
+      [
+       121.55,
+       29.872
+      ],
+      [
+       121.24,
+       30.17
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1842,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     121.5,
+     30.0
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Yijing",
+     "wikidata": "Q8053583",
+     "role": "Qing commander"
+    },
+    {
+     "name": "Ningbo",
+     "wikidata": "Q42780",
+     "role": "city defended"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "chapu",
+   "title": "Chapu falls",
+   "time": "May 1842",
+   "narrative": "On 18 May the fleet bombarded Zhapu, on the northern shore of Hangzhou Bay, and forced the town to surrender. A holdout of 300 Eight Banners soldiers stalled the British advance for several hours, a stand that Gough commended. With many Chinese ports now blockaded or occupied, Gough meant to cripple the empire's finances by striking up the Yangtze, and that May some 25 warships and 10,000 men were assembled at Ningbo and Zhapu for the advance into the interior.",
+   "positions": {
+    "qingn": {
+     "state": "hidden"
+    },
+    "brit": {
+     "at": [
+      121.12,
+      30.55
+     ]
+    },
+    "troops": {
+     "at": [
+      121.091,
+      30.606
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "brit",
+     "type": "sail",
+     "path": [
+      [
+       121.78,
+       29.99
+      ],
+      [
+       121.7,
+       30.35
+      ],
+      [
+       121.3,
+       30.45
+      ],
+      [
+       121.12,
+       30.55
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "troops",
+     "type": "sail",
+     "path": [
+      [
+       121.78,
+       29.99
+      ],
+      [
+       121.7,
+       30.35
+      ],
+      [
+       121.3,
+       30.45
+      ],
+      [
+       121.091,
+       30.606
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1842,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     121.3,
+     30.4
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Battle of Chapoo",
+     "wikidata": "Q4870711",
+     "role": "British victory"
+    },
+    {
+     "name": "Hugh Gough",
+     "wikidata": "Q335994",
+     "role": "British commander"
+    },
+    {
+     "name": "Eight Banners",
+     "wikidata": "Q340803",
+     "role": "300-man holdout"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "route3": {
+     "active": true,
+     "line": [
+      [
+       121.78,
+       29.99
+      ],
+      [
+       121.7401,
+       30.17
+      ],
+      [
+       121.7,
+       30.35
+      ],
+      [
+       121.3,
+       30.45
+      ],
+      [
+       121.091,
+       30.606
+      ]
+     ]
+    },
+    "chapusite": {
+     "active": true,
+     "state": "captured",
+     "held_by": "gb"
+    }
+   }
+  },
+  {
+   "id": "woosung",
+   "title": "Woosung and Shanghai",
+   "time": "June 1842",
+   "narrative": "The Huangpu mouth fell on 14 June. After the Battle of Woosung on 16 June the British took Wusong and Baoshan and held the outskirts of Shanghai from 19 June. Admiral Chen Huacheng was killed defending the fort at Wusong. Shanghai was looted by retreating bannermen, British soldiers and local civilians. Advance ships of the expedition also sailed up the Yangtze and seized imperial tax barges, slashing the court's revenue, and the way up the great river lay open.",
+   "positions": {
+    "brit": {
+     "at": [
+      121.6,
+      31.43
+     ]
+    },
+    "troops": {
+     "at": [
+      121.47,
+      31.231
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "brit",
+     "type": "sail",
+     "path": [
+      [
+       121.12,
+       30.55
+      ],
+      [
+       121.4,
+       30.45
+      ],
+      [
+       122.0,
+       30.75
+      ],
+      [
+       122.2,
+       31.2
+      ],
+      [
+       121.85,
+       31.45
+      ],
+      [
+       121.6,
+       31.43
+      ]
+     ]
+    },
+    {
+     "unit": "troops",
+     "type": "sail",
+     "path": [
+      [
+       121.091,
+       30.606
+      ],
+      [
+       121.4,
+       30.45
+      ],
+      [
+       122.0,
+       30.75
+      ],
+      [
+       122.2,
+       31.2
+      ],
+      [
+       121.85,
+       31.45
+      ],
+      [
+       121.6,
+       31.43
+      ],
+      [
+       121.49,
+       31.375
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "troops",
+     "type": "advance",
+     "path": [
+      [
+       121.49,
+       31.375
+      ],
+      [
+       121.47,
+       31.231
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1842,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     121.5,
+     31.2
+    ],
+    "zoom": 8.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Woosung",
+     "wikidata": "Q4087474",
+     "role": "16 June 1842"
+    },
+    {
+     "name": "Chen Huacheng",
+     "wikidata": "Q30532845",
+     "role": "Qing admiral, killed"
+    },
+    {
+     "name": "Shanghai",
+     "wikidata": "Q8686",
+     "role": "city occupied"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "route3": {
+     "line": [
+      [
+       121.78,
+       29.99
+      ],
+      [
+       121.7401,
+       30.17
+      ],
+      [
+       121.7,
+       30.35
+      ],
+      [
+       121.3,
+       30.45
+      ],
+      [
+       121.091,
+       30.606
+      ],
+      [
+       121.4,
+       30.45
+      ],
+      [
+       121.6995,
+       30.6003
+      ],
+      [
+       122.0,
+       30.75
+      ],
+      [
+       122.0998,
+       30.975
+      ],
+      [
+       122.2,
+       31.2
+      ],
+      [
+       122.0252,
+       31.3251
+      ],
+      [
+       121.85,
+       31.45
+      ],
+      [
+       121.6,
+       31.43
+      ]
+     ]
+    },
+    "woosungsite": {
+     "active": true,
+     "state": "captured",
+     "held_by": "gb"
+    },
+    "shanghai": {
+     "active": true,
+     "state": "captured",
+     "held_by": "gb"
+    }
+   }
+  },
+  {
+   "id": "chinkiang",
+   "title": "Zhenjiang and the Grand Canal",
+   "time": "July 1842",
+   "narrative": "The fleet started up the Yangtze on 14 July. A reconnaissance had marked Zhenjiang as the logistical key, and its guns had mostly been moved to Wusong. The fleet came off the city on 21 July and blasted the forts. Fierce street fighting followed after engineers blew in the west gate, and many Chinese soldiers and families chose suicide rather than capture. The British suffered their highest combat losses of the war, 36 killed. Holding Zhenjiang, they cut the Grand Canal and the grain tribute trade that it carried.",
+   "positions": {
+    "brit": {
+     "at": [
+      119.5,
+      32.24
+     ]
+    },
+    "troops": {
+     "at": [
+      119.43,
+      32.19
+     ]
+    },
+    "qingy": {
+     "at": [
+      119.38,
+      32.19
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "brit",
+     "type": "sail",
+     "path": [
+      [
+       121.6,
+       31.43
+      ],
+      [
+       121.0,
+       31.85
+      ],
+      [
+       120.4,
+       32.0
+      ],
+      [
+       119.9,
+       32.15
+      ],
+      [
+       119.5,
+       32.24
+      ]
+     ]
+    },
+    {
+     "unit": "troops",
+     "type": "sail",
+     "path": [
+      [
+       121.47,
+       31.231
+      ],
+      [
+       121.49,
+       31.375
+      ],
+      [
+       121.6,
+       31.43
+      ],
+      [
+       121.0,
+       31.85
+      ],
+      [
+       120.4,
+       32.0
+      ],
+      [
+       119.9,
+       32.15
+      ],
+      [
+       119.43,
+       32.19
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1842,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     120.2,
+     31.9
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Chinkiang",
+     "wikidata": "Q4870730",
+     "role": "21 July 1842"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "route3": {
+     "line": [
+      [
+       121.78,
+       29.99
+      ],
+      [
+       121.7401,
+       30.17
+      ],
+      [
+       121.7,
+       30.35
+      ],
+      [
+       121.3,
+       30.45
+      ],
+      [
+       121.091,
+       30.606
+      ],
+      [
+       121.4,
+       30.45
+      ],
+      [
+       121.6995,
+       30.6003
+      ],
+      [
+       122.0,
+       30.75
+      ],
+      [
+       122.0998,
+       30.975
+      ],
+      [
+       122.2,
+       31.2
+      ],
+      [
+       122.0252,
+       31.3251
+      ],
+      [
+       121.85,
+       31.45
+      ],
+      [
+       121.6,
+       31.43
+      ],
+      [
+       121.3007,
+       31.6404
+      ],
+      [
+       121.0,
+       31.85
+      ],
+      [
+       120.7002,
+       31.9254
+      ],
+      [
+       120.4,
+       32.0
+      ],
+      [
+       120.1502,
+       32.0752
+      ],
+      [
+       119.9,
+       32.15
+      ],
+      [
+       119.5,
+       32.24
+      ]
+     ]
+    },
+    "yangtze": {
+     "active": true
+    },
+    "chinkiangsite": {
+     "active": true,
+     "state": "captured",
+     "held_by": "gb"
+    }
+   }
+  },
+  {
+   "id": "nanjing",
+   "title": "Treaty of Nanking",
+   "time": "August 1842",
+   "narrative": "The fleet left Zhenjiang on 3 August and was off Nanjing by 9 August, ready to attack by the 11th. Qing officials in the city agreed to talk, and Keying and Yilibu went out on 14 August. On 21 August the emperor authorised signing. The Treaty of Nanking, signed aboard HMS Cornwallis on 29 August, ceded Hong Kong Island, ended the Canton system, and opened five treaty ports. A further treaty in 1843 added extraterritoriality and most-favoured nation status.",
+   "positions": {
+    "qingy": {
+     "state": "hidden"
+    },
+    "brit": {
+     "at": [
+      118.74,
+      32.1
+     ]
+    },
+    "troops": {
+     "at": [
+      118.8,
+      32.12
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "brit",
+     "type": "sail",
+     "path": [
+      [
+       119.5,
+       32.24
+      ],
+      [
+       119.0,
+       32.2
+      ],
+      [
+       118.74,
+       32.1
+      ]
+     ]
+    },
+    {
+     "unit": "troops",
+     "type": "sail",
+     "path": [
+      [
+       119.43,
+       32.19
+      ],
+      [
+       119.3,
+       32.245
+      ],
+      [
+       119.0,
+       32.2
+      ],
+      [
+       118.8,
+       32.12
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1842,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     118.9,
+     32.1
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Treaty of Nanjing",
+     "wikidata": "Q238262",
+     "role": "ended the war"
+    },
+    {
+     "name": "Keying",
+     "wikidata": "Q697733",
+     "role": "Qing signatory"
+    },
+    {
+     "name": "Henry Pottinger",
+     "wikidata": "Q1607189",
+     "role": "British signatory"
+    },
+    {
+     "name": "Hong Kong Island",
+     "wikidata": "Q19483",
+     "role": "ceded"
+    },
+    {
+     "name": "Nanjing",
+     "wikidata": "Q16666",
+     "role": "city"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "route3": {
+     "line": [
+      [
+       121.78,
+       29.99
+      ],
+      [
+       121.7401,
+       30.17
+      ],
+      [
+       121.7,
+       30.35
+      ],
+      [
+       121.3,
+       30.45
+      ],
+      [
+       121.091,
+       30.606
+      ],
+      [
+       121.4,
+       30.45
+      ],
+      [
+       121.6995,
+       30.6003
+      ],
+      [
+       122.0,
+       30.75
+      ],
+      [
+       122.0998,
+       30.975
+      ],
+      [
+       122.2,
+       31.2
+      ],
+      [
+       122.0252,
+       31.3251
+      ],
+      [
+       121.85,
+       31.45
+      ],
+      [
+       121.6,
+       31.43
+      ],
+      [
+       121.3007,
+       31.6404
+      ],
+      [
+       121.0,
+       31.85
+      ],
+      [
+       120.7002,
+       31.9254
+      ],
+      [
+       120.4,
+       32.0
+      ],
+      [
+       120.1502,
+       32.0752
+      ],
+      [
+       119.9,
+       32.15
+      ],
+      [
+       119.5,
+       32.24
+      ],
+      [
+       119.2499,
+       32.2202
+      ],
+      [
+       119.0,
+       32.2
+      ],
+      [
+       118.74,
+       32.1
+      ]
+     ]
+    },
+    "yangtze": {
+     "area": [
+      [
+       [
+        121.7049,
+        31.4384
+       ],
+       [
+        121.7012,
+        31.4229
+       ],
+       [
+        121.7019,
+        31.4072
+       ],
+       [
+        121.6952,
+        31.3979
+       ],
+       [
+        121.6927,
+        31.3873
+       ],
+       [
+        121.6825,
+        31.3802
+       ],
+       [
+        121.6699,
+        31.3627
+       ],
+       [
+        121.5432,
+        31.2974
+       ],
+       [
+        121.4635,
+        31.288
+       ],
+       [
+        121.3992,
+        31.3295
+       ],
+       [
+        121.388,
+        31.3976
+       ],
+       [
+        121.4196,
+        31.4416
+       ],
+       [
+        120.9458,
+        31.7715
+       ],
+       [
+        120.3703,
+        31.9137
+       ],
+       [
+        120.3663,
+        31.9164
+       ],
+       [
+        119.8648,
+        32.0652
+       ],
+       [
+        119.8623,
+        32.0671
+       ],
+       [
+        119.5218,
+        32.1422
+       ],
+       [
+        119.4839,
+        32.1172
+       ],
+       [
+        119.4261,
+        32.0992
+       ],
+       [
+        119.3661,
+        32.1115
+       ],
+       [
+        119.3243,
+        32.1499
+       ],
+       [
+        119.3185,
+        32.1808
+       ],
+       [
+        119.011,
+        32.1557
+       ],
+       [
+        118.762,
+        32.0591
+       ],
+       [
+        118.7214,
+        32.0579
+       ],
+       [
+        118.6969,
+        32.0737
+       ],
+       [
+        118.6876,
+        32.1072
+       ],
+       [
+        118.709,
+        32.1365
+       ],
+       [
+        118.982,
+        32.2415
+       ],
+       [
+        118.9846,
+        32.243
+       ],
+       [
+        118.9862,
+        32.2431
+       ],
+       [
+        118.9879,
+        32.2438
+       ],
+       [
+        118.9918,
+        32.2436
+       ],
+       [
+        119.3796,
+        32.2753
+       ],
+       [
+        119.4283,
+        32.3053
+       ],
+       [
+        119.4295,
+        32.3074
+       ],
+       [
+        119.4337,
+        32.3086
+       ],
+       [
+        119.4538,
+        32.321
+       ],
+       [
+        119.4952,
+        32.3265
+       ],
+       [
+        119.5066,
+        32.3298
+       ],
+       [
+        119.5116,
+        32.3287
+       ],
+       [
+        119.5149,
+        32.3291
+       ],
+       [
+        119.5192,
+        32.327
+       ],
+       [
+        119.9125,
+        32.2385
+       ],
+       [
+        119.915,
+        32.239
+       ],
+       [
+        119.9297,
+        32.2346
+       ],
+       [
+        119.947,
+        32.2307
+       ],
+       [
+        119.9496,
+        32.2286
+       ],
+       [
+        120.4325,
+        32.0838
+       ],
+       [
+        121.0495,
+        31.9295
+       ],
+       [
+        121.0496,
+        31.9294
+       ],
+       [
+        121.0498,
+        31.9294
+       ],
+       [
+        121.6672,
+        31.4993
+       ],
+       [
+        121.6713,
+        31.4926
+       ],
+       [
+        121.6996,
+        31.4594
+       ],
+       [
+        121.7002,
+        31.446
+       ]
+      ]
+     ]
+    },
+    "nanjing": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

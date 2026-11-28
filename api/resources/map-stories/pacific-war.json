@@ -1,0 +1,6962 @@
+{
+ "schema": 3,
+ "slug": "pacific-war",
+ "kind": "war",
+ "entity": {
+  "name": "Pacific War",
+  "wikidata": "Q184425"
+ },
+ "title": "The Pacific War, 1941-1945",
+ "date_label": "1941-1945",
+ "year": 1941,
+ "period": {
+  "start": {
+   "year": 1941,
+   "month": 12
+  },
+  "end": {
+   "year": 1945,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   150.0,
+   15.0
+  ],
+  "zoom": 2.3
+ },
+ "intro": "On 7 and 8 December 1941 Japan struck simultaneously at Pearl Harbor, the Philippines, Guam, Wake Island, Malaya, Hong Kong and Thailand. Within six months it held a vast arc from Burma to the Solomons, taking Singapore, the Philippines and the Dutch East Indies and threatening Australia. The Pacific War was geographically the largest theater of the Second World War, joined to the older war in China begun in 1937. Carrier battles at Coral Sea and Midway checked the advance in 1942. The Allies then fought up the Solomons and New Guinea and across the central Pacific, bypassing strongholds, to bring bombers within range of Japan. Two atomic bombs and the Soviet invasion of Manchuria preceded the surrender announced on 15 August 1945.",
+ "outcome": "Allied victory: Japan surrendered on 2 September 1945, lost its conquests and empire, and was occupied until 1952.",
+ "uncertainty": "Every fleet and army track is a reconstruction from the engagements' accounts, not a surveyed path, and the Japanese-held zone and the Allied front area are conjectural hulls drawn around named places, not frontlines. The Midway marker uses the atoll, not the broad point stored for the battle. The Coral Sea marker sits between the two carrier forces' 7-8 May positions in the battle's account, not at the stored point, which is the American carriers' rendezvous of 1 May. The Philippine Sea fight is a broad area. The Pearl Harbor approach, the Java invasion route, the Center Force's track to Samar and the Soviet axis are schematic. Casualty figures for the atomic bombings are given as the range the sources offer, and the necessity of the bombings remains contested.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Japanese forces and zone",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Allied forces and advance",
+   "style": "fill"
+  },
+  {
+   "swatch": "#6b7280",
+   "label": "Routes (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Pacific War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pacific_War",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Coral Sea — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Coral_Sea",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Leyte Gulf — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Cartwheel — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Cartwheel",
+   "kind": "web"
+  },
+  {
+   "title": "Philippines campaign (1941–1942) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Philippines_campaign_(1941%E2%80%931942)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "j",
+   "name": "Empire of Japan",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Empire of Japan",
+    "wikidata": "Q188712"
+   }
+  },
+  {
+   "id": "a",
+   "name": "Allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "jp-carriers",
+   "side": "j",
+   "kind": "fleet",
+   "label": "Japanese carrier force"
+  },
+  {
+   "id": "jp-malaya",
+   "side": "j",
+   "kind": "army",
+   "label": "Japanese army in Malaya"
+  },
+  {
+   "id": "jp-luzon",
+   "side": "j",
+   "kind": "army",
+   "label": "Japanese army on Luzon"
+  },
+  {
+   "id": "jp-java",
+   "side": "j",
+   "kind": "fleet",
+   "label": "Java invasion fleet"
+  },
+  {
+   "id": "jp-burma",
+   "side": "j",
+   "kind": "army",
+   "label": "Japanese army in Burma"
+  },
+  {
+   "id": "jp-mo",
+   "side": "j",
+   "kind": "fleet",
+   "label": "Japanese Carrier Strike Force"
+  },
+  {
+   "id": "us-cs",
+   "side": "a",
+   "kind": "fleet",
+   "label": "American carrier task force"
+  },
+  {
+   "id": "jp-mid",
+   "side": "j",
+   "kind": "fleet",
+   "label": "Japanese Midway fleet"
+  },
+  {
+   "id": "us-mid",
+   "side": "a",
+   "kind": "fleet",
+   "label": "American carriers at Midway"
+  },
+  {
+   "id": "us-gc",
+   "side": "a",
+   "kind": "army",
+   "label": "US Marines and landing forces"
+  },
+  {
+   "id": "jp-gc",
+   "side": "j",
+   "kind": "fleet",
+   "label": "Eighth Fleet from Rabaul"
+  },
+  {
+   "id": "us-gil",
+   "side": "a",
+   "kind": "army",
+   "label": "US Marines, central Pacific"
+  },
+  {
+   "id": "jp-imphal",
+   "side": "j",
+   "kind": "army",
+   "label": "Japanese offensive in India"
+  },
+  {
+   "id": "us-mar",
+   "side": "a",
+   "kind": "fleet",
+   "label": "US Fifth Fleet"
+  },
+  {
+   "id": "jp-mobile",
+   "side": "j",
+   "kind": "fleet",
+   "label": "Ozawa's Mobile Fleet"
+  },
+  {
+   "id": "jp-leyte",
+   "side": "j",
+   "kind": "fleet",
+   "label": "Center Force"
+  },
+  {
+   "id": "us-leyte",
+   "side": "a",
+   "kind": "fleet",
+   "label": "American landing fleet"
+  },
+  {
+   "id": "us-iwo",
+   "side": "a",
+   "kind": "fleet",
+   "label": "Iwo Jima landing force"
+  },
+  {
+   "id": "us-oki",
+   "side": "a",
+   "kind": "army",
+   "label": "US Tenth Army"
+  },
+  {
+   "id": "aus-borneo",
+   "side": "a",
+   "kind": "army",
+   "label": "Australian I Corps"
+  },
+  {
+   "id": "sov-army",
+   "side": "a",
+   "kind": "army",
+   "label": "Soviet armies"
+  },
+  {
+   "id": "us-tokyo",
+   "side": "a",
+   "kind": "fleet",
+   "label": "Allied fleet in Tokyo Bay"
+  }
+ ],
+ "features": [
+  {
+   "id": "pearl",
+   "kind": "port",
+   "label": "Pearl Harbor",
+   "at": [
+    -157.97,
+    21.36
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pearl Harbor"
+   }
+  },
+  {
+   "id": "hongkong",
+   "kind": "port",
+   "label": "Hong Kong",
+   "at": [
+    114.16,
+    22.28
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hong Kong"
+   }
+  },
+  {
+   "id": "manila",
+   "kind": "city",
+   "label": "Manila",
+   "at": [
+    120.98,
+    14.59
+   ],
+   "active": false,
+   "entity": {
+    "name": "Manila"
+   }
+  },
+  {
+   "id": "bataan",
+   "kind": "site",
+   "label": "Bataan and Corregidor",
+   "at": [
+    120.42,
+    14.67
+   ],
+   "entity": {
+    "name": "Battle of Bataan",
+    "wikidata": "Q703482"
+   },
+   "active": false
+  },
+  {
+   "id": "singapore",
+   "kind": "port",
+   "label": "Singapore",
+   "at": [
+    103.85,
+    1.29
+   ],
+   "active": false,
+   "entity": {
+    "name": "Singapore"
+   }
+  },
+  {
+   "id": "batavia",
+   "kind": "port",
+   "label": "Batavia",
+   "at": [
+    106.84,
+    -6.18
+   ],
+   "active": false,
+   "entity": {
+    "name": "Batavia"
+   }
+  },
+  {
+   "id": "darwin",
+   "kind": "port",
+   "label": "Darwin",
+   "at": [
+    130.84,
+    -12.46
+   ],
+   "active": false,
+   "entity": {
+    "name": "Darwin"
+   }
+  },
+  {
+   "id": "rangoon",
+   "kind": "port",
+   "label": "Rangoon",
+   "at": [
+    96.16,
+    16.8
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rangoon"
+   }
+  },
+  {
+   "id": "wake",
+   "kind": "site",
+   "label": "Wake Island",
+   "at": [
+    166.62,
+    19.29
+   ],
+   "entity": {
+    "name": "Battle of Wake Island",
+    "wikidata": "Q1141380"
+   },
+   "active": false
+  },
+  {
+   "id": "guam",
+   "kind": "port",
+   "label": "Guam",
+   "at": [
+    144.77,
+    13.45
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guam"
+   }
+  },
+  {
+   "id": "rabaul",
+   "kind": "port",
+   "label": "Rabaul",
+   "at": [
+    152.17,
+    -4.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rabaul",
+    "wikidata": "Q218768"
+   }
+  },
+  {
+   "id": "moresby",
+   "kind": "port",
+   "label": "Port Moresby",
+   "at": [
+    147.16,
+    -9.47
+   ],
+   "active": false,
+   "entity": {
+    "name": "Port Moresby"
+   }
+  },
+  {
+   "id": "coralsea",
+   "kind": "site",
+   "label": "Coral Sea, May 1942",
+   "at": [
+    156.0,
+    -12.2
+   ],
+   "entity": {
+    "name": "Battle of the Coral Sea",
+    "wikidata": "Q207165"
+   },
+   "active": false
+  },
+  {
+   "id": "midway",
+   "kind": "site",
+   "label": "Midway, June 1942",
+   "at": [
+    -177.37,
+    28.23
+   ],
+   "entity": {
+    "name": "Battle of Midway",
+    "wikidata": "Q173034"
+   },
+   "active": false
+  },
+  {
+   "id": "henderson",
+   "kind": "site",
+   "label": "Henderson Field, Guadalcanal",
+   "at": [
+    160.05,
+    -9.43
+   ],
+   "entity": {
+    "name": "Guadalcanal campaign",
+    "wikidata": "Q217145"
+   },
+   "active": false
+  },
+  {
+   "id": "tarawa",
+   "kind": "site",
+   "label": "Tarawa",
+   "at": [
+    172.98,
+    1.43
+   ],
+   "entity": {
+    "name": "Battle of Tarawa",
+    "wikidata": "Q250309"
+   },
+   "active": false
+  },
+  {
+   "id": "kwajalein",
+   "kind": "port",
+   "label": "Kwajalein",
+   "at": [
+    167.48,
+    9.4
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kwajalein"
+   }
+  },
+  {
+   "id": "imphal",
+   "kind": "site",
+   "label": "Imphal",
+   "at": [
+    93.95,
+    24.82
+   ],
+   "entity": {
+    "name": "Battle of Imphal",
+    "wikidata": "Q707238"
+   },
+   "active": false
+  },
+  {
+   "id": "kohima",
+   "kind": "city",
+   "label": "Kohima",
+   "at": [
+    94.1,
+    25.66
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kohima"
+   }
+  },
+  {
+   "id": "saipan",
+   "kind": "site",
+   "label": "Saipan",
+   "at": [
+    145.75,
+    15.18
+   ],
+   "entity": {
+    "name": "Battle of Saipan",
+    "wikidata": "Q700705"
+   },
+   "active": false
+  },
+  {
+   "id": "leyte",
+   "kind": "site",
+   "label": "Leyte Gulf",
+   "at": [
+    125.36,
+    10.37
+   ],
+   "entity": {
+    "name": "Battle of Leyte Gulf",
+    "wikidata": "Q308999"
+   },
+   "active": false
+  },
+  {
+   "id": "iwo",
+   "kind": "site",
+   "label": "Iwo Jima",
+   "at": [
+    141.32,
+    24.78
+   ],
+   "entity": {
+    "name": "Battle of Iwo Jima",
+    "wikidata": "Q180182"
+   },
+   "active": false
+  },
+  {
+   "id": "okinawa",
+   "kind": "site",
+   "label": "Okinawa",
+   "at": [
+    127.9,
+    26.5
+   ],
+   "entity": {
+    "name": "Battle of Okinawa",
+    "wikidata": "Q192660"
+   },
+   "active": false
+  },
+  {
+   "id": "hiroshima",
+   "kind": "city",
+   "label": "Hiroshima",
+   "at": [
+    132.45,
+    34.39
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hiroshima"
+   }
+  },
+  {
+   "id": "nagasaki",
+   "kind": "city",
+   "label": "Nagasaki",
+   "at": [
+    129.88,
+    32.75
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nagasaki"
+   }
+  },
+  {
+   "id": "tokyo",
+   "kind": "city",
+   "label": "Tokyo",
+   "at": [
+    139.75,
+    35.68
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tokyo"
+   }
+  },
+  {
+   "id": "r-pearl",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Japanese carrier force to Hawaii",
+   "line": [
+    [
+     141.0,
+     42.0
+    ],
+    [
+     142.1576,
+     42.1018
+    ],
+    [
+     143.3186,
+     42.192
+    ],
+    [
+     144.4828,
+     42.2705
+    ],
+    [
+     145.6497,
+     42.3371
+    ],
+    [
+     146.8188,
+     42.3919
+    ],
+    [
+     147.9897,
+     42.4348
+    ],
+    [
+     149.162,
+     42.4657
+    ],
+    [
+     150.3352,
+     42.4847
+    ],
+    [
+     151.509,
+     42.4917
+    ],
+    [
+     152.6828,
+     42.4868
+    ],
+    [
+     153.8561,
+     42.4698
+    ],
+    [
+     155.0286,
+     42.441
+    ],
+    [
+     156.1998,
+     42.4001
+    ],
+    [
+     157.3693,
+     42.3474
+    ],
+    [
+     158.5365,
+     42.2828
+    ],
+    [
+     159.7012,
+     42.2064
+    ],
+    [
+     160.8628,
+     42.1183
+    ],
+    [
+     162.021,
+     42.0184
+    ],
+    [
+     163.1754,
+     41.907
+    ],
+    [
+     164.3255,
+     41.784
+    ],
+    [
+     165.471,
+     41.6497
+    ],
+    [
+     166.6116,
+     41.5039
+    ],
+    [
+     167.7468,
+     41.347
+    ],
+    [
+     168.8764,
+     41.179
+    ],
+    [
+     170.0,
+     41.0
+    ],
+    [
+     171.0642,
+     40.7291
+    ],
+    [
+     172.1196,
+     40.4485
+    ],
+    [
+     173.1661,
+     40.1583
+    ],
+    [
+     174.2035,
+     39.8589
+    ],
+    [
+     175.2318,
+     39.5502
+    ],
+    [
+     176.2509,
+     39.2326
+    ],
+    [
+     177.2606,
+     38.9062
+    ],
+    [
+     178.261,
+     38.5712
+    ],
+    [
+     179.252,
+     38.2277
+    ],
+    [
+     -179.7665,
+     37.876
+    ],
+    [
+     -178.7944,
+     37.5162
+    ],
+    [
+     -177.8317,
+     37.1486
+    ],
+    [
+     -176.8784,
+     36.7732
+    ],
+    [
+     -175.9345,
+     36.3903
+    ],
+    [
+     -175.0,
+     36.0
+    ],
+    [
+     -174.2173,
+     35.385
+    ],
+    [
+     -173.4464,
+     34.7651
+    ],
+    [
+     -172.6871,
+     34.1404
+    ],
+    [
+     -171.9389,
+     33.5111
+    ],
+    [
+     -171.2017,
+     32.8773
+    ],
+    [
+     -170.4749,
+     32.2393
+    ],
+    [
+     -169.7582,
+     31.5972
+    ],
+    [
+     -169.0515,
+     30.9511
+    ],
+    [
+     -168.3542,
+     30.3012
+    ],
+    [
+     -167.6662,
+     29.6477
+    ],
+    [
+     -166.987,
+     28.9907
+    ],
+    [
+     -166.3165,
+     28.3303
+    ],
+    [
+     -165.6542,
+     27.6667
+    ],
+    [
+     -165.0,
+     27.0
+    ],
+    [
+     -164.1965,
+     26.5167
+    ],
+    [
+     -163.3997,
+     26.0289
+    ],
+    [
+     -162.6096,
+     25.5367
+    ],
+    [
+     -161.826,
+     25.0404
+    ],
+    [
+     -161.0487,
+     24.54
+    ],
+    [
+     -160.2776,
+     24.0356
+    ],
+    [
+     -159.5125,
+     23.5274
+    ],
+    [
+     -158.7534,
+     23.0155
+    ],
+    [
+     -158.0,
+     22.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-malaya",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Japanese landing in Malaya",
+   "line": [
+    [
+     103.8,
+     9.0
+    ],
+    [
+     103.3988,
+     8.4004
+    ],
+    [
+     102.9988,
+     7.8004
+    ],
+    [
+     102.6,
+     7.2
+    ],
+    [
+     102.4198,
+     6.66
+    ],
+    [
+     102.24,
+     6.12
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-hk",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance on Hong Kong",
+   "line": [
+    [
+     113.0,
+     23.5
+    ],
+    [
+     113.2337,
+     23.2567
+    ],
+    [
+     113.4665,
+     23.013
+    ],
+    [
+     113.6985,
+     22.769
+    ],
+    [
+     113.9297,
+     22.5247
+    ],
+    [
+     114.16,
+     22.28
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-luzon",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance on Luzon",
+   "line": [
+    [
+     120.23,
+     16.21
+    ],
+    [
+     120.4153,
+     15.9051
+    ],
+    [
+     120.6,
+     15.6
+    ],
+    [
+     120.6451,
+     15.315
+    ],
+    [
+     120.69,
+     15.03
+    ],
+    [
+     120.46,
+     14.87
+    ],
+    [
+     120.42,
+     14.67
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-pen",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese drive down Malaya",
+   "line": [
+    [
+     102.24,
+     6.12
+    ],
+    [
+     102.2835,
+     5.7667
+    ],
+    [
+     102.3269,
+     5.4133
+    ],
+    [
+     102.3702,
+     5.06
+    ],
+    [
+     102.4135,
+     4.7067
+    ],
+    [
+     102.4568,
+     4.3533
+    ],
+    [
+     102.5,
+     4.0
+    ],
+    [
+     102.2974,
+     3.7876
+    ],
+    [
+     102.0948,
+     3.5751
+    ],
+    [
+     101.8924,
+     3.3626
+    ],
+    [
+     101.69,
+     3.15
+    ],
+    [
+     101.9586,
+     2.9418
+    ],
+    [
+     102.227,
+     2.7336
+    ],
+    [
+     102.4954,
+     2.5252
+    ],
+    [
+     102.7637,
+     2.3169
+    ],
+    [
+     103.0319,
+     2.1085
+    ],
+    [
+     103.3,
+     1.9
+    ],
+    [
+     103.535,
+     1.65
+    ],
+    [
+     103.77,
+     1.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-java",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Japanese invasion fleet to Java",
+   "line": [
+    [
+     109.5,
+     4.5
+    ],
+    [
+     109.2994,
+     3.6601
+    ],
+    [
+     109.0992,
+     2.8201
+    ],
+    [
+     108.8993,
+     1.9801
+    ],
+    [
+     108.6996,
+     1.14
+    ],
+    [
+     108.5,
+     0.3
+    ],
+    [
+     108.7833,
+     -0.3
+    ],
+    [
+     109.0666,
+     -0.9
+    ],
+    [
+     109.35,
+     -1.5
+    ],
+    [
+     109.275,
+     -2.05
+    ],
+    [
+     109.2,
+     -2.6
+    ],
+    [
+     108.9338,
+     -3.3334
+    ],
+    [
+     108.6671,
+     -4.0667
+    ],
+    [
+     108.4,
+     -4.8
+    ],
+    [
+     107.6756,
+     -5.3254
+    ],
+    [
+     106.95,
+     -5.85
+    ],
+    [
+     106.84,
+     -6.18
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-burma",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance on Rangoon",
+   "line": [
+    [
+     97.63,
+     16.49
+    ],
+    [
+     97.5001,
+     16.7
+    ],
+    [
+     97.37,
+     16.91
+    ],
+    [
+     97.1852,
+     17.1451
+    ],
+    [
+     97.0,
+     17.38
+    ],
+    [
+     96.74,
+     17.3552
+    ],
+    [
+     96.48,
+     17.33
+    ],
+    [
+     96.3198,
+     17.0651
+    ],
+    [
+     96.16,
+     16.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-lashio",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese drive to Lashio",
+   "line": [
+    [
+     96.48,
+     17.33
+    ],
+    [
+     96.4701,
+     17.652
+    ],
+    [
+     96.4601,
+     17.974
+    ],
+    [
+     96.4501,
+     18.296
+    ],
+    [
+     96.4401,
+     18.618
+    ],
+    [
+     96.43,
+     18.94
+    ],
+    [
+     96.529,
+     19.2468
+    ],
+    [
+     96.6285,
+     19.5536
+    ],
+    [
+     96.7283,
+     19.8603
+    ],
+    [
+     96.8284,
+     20.1669
+    ],
+    [
+     96.929,
+     20.4735
+    ],
+    [
+     97.03,
+     20.78
+    ],
+    [
+     97.1315,
+     21.0888
+    ],
+    [
+     97.2335,
+     21.3975
+    ],
+    [
+     97.3359,
+     21.7061
+    ],
+    [
+     97.4388,
+     22.0147
+    ],
+    [
+     97.542,
+     22.3232
+    ],
+    [
+     97.6458,
+     22.6316
+    ],
+    [
+     97.75,
+     22.94
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-mo",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Japanese Carrier Strike Force (MO Operation)",
+   "line": [
+    [
+     151.78,
+     7.42
+    ],
+    [
+     152.125,
+     6.6261
+    ],
+    [
+     152.469,
+     5.832
+    ],
+    [
+     152.8119,
+     5.0377
+    ],
+    [
+     153.1541,
+     4.2432
+    ],
+    [
+     153.4955,
+     3.4486
+    ],
+    [
+     153.8363,
+     2.6538
+    ],
+    [
+     154.1767,
+     1.8589
+    ],
+    [
+     154.5168,
+     1.064
+    ],
+    [
+     154.8568,
+     0.269
+    ],
+    [
+     155.1967,
+     -0.526
+    ],
+    [
+     155.5366,
+     -1.3209
+    ],
+    [
+     155.8768,
+     -2.1158
+    ],
+    [
+     156.2173,
+     -2.9107
+    ],
+    [
+     156.5584,
+     -3.7054
+    ],
+    [
+     156.9,
+     -4.5
+    ],
+    [
+     157.4578,
+     -5.0611
+    ],
+    [
+     158.0167,
+     -5.6217
+    ],
+    [
+     158.5766,
+     -6.1817
+    ],
+    [
+     159.1376,
+     -6.7412
+    ],
+    [
+     159.7,
+     -7.3
+    ],
+    [
+     160.4318,
+     -7.7346
+    ],
+    [
+     161.1651,
+     -8.168
+    ],
+    [
+     161.9,
+     -8.6
+    ],
+    [
+     162.1655,
+     -9.3669
+    ],
+    [
+     162.4321,
+     -10.1335
+    ],
+    [
+     162.7,
+     -10.9
+    ],
+    [
+     161.8503,
+     -11.0012
+    ],
+    [
+     161.0,
+     -11.1
+    ],
+    [
+     160.2498,
+     -11.0778
+    ],
+    [
+     159.4997,
+     -11.0537
+    ],
+    [
+     158.7498,
+     -11.0278
+    ],
+    [
+     158.0,
+     -11.0
+    ],
+    [
+     157.1993,
+     -10.8687
+    ],
+    [
+     156.3993,
+     -10.7354
+    ],
+    [
+     155.6,
+     -10.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-midway",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Japanese Midway force",
+   "line": [
+    [
+     135.0,
+     33.0
+    ],
+    [
+     136.0329,
+     33.1002
+    ],
+    [
+     137.068,
+     33.1919
+    ],
+    [
+     138.1052,
+     33.275
+    ],
+    [
+     139.1443,
+     33.3495
+    ],
+    [
+     140.1851,
+     33.4153
+    ],
+    [
+     141.2273,
+     33.4724
+    ],
+    [
+     142.2708,
+     33.5207
+    ],
+    [
+     143.3154,
+     33.5604
+    ],
+    [
+     144.3608,
+     33.5912
+    ],
+    [
+     145.4068,
+     33.6132
+    ],
+    [
+     146.4533,
+     33.6264
+    ],
+    [
+     147.5,
+     33.6309
+    ],
+    [
+     148.5467,
+     33.6264
+    ],
+    [
+     149.5932,
+     33.6132
+    ],
+    [
+     150.6392,
+     33.5912
+    ],
+    [
+     151.6846,
+     33.5604
+    ],
+    [
+     152.7292,
+     33.5207
+    ],
+    [
+     153.7727,
+     33.4724
+    ],
+    [
+     154.8149,
+     33.4153
+    ],
+    [
+     155.8557,
+     33.3495
+    ],
+    [
+     156.8948,
+     33.275
+    ],
+    [
+     157.932,
+     33.1919
+    ],
+    [
+     158.9671,
+     33.1002
+    ],
+    [
+     160.0,
+     33.0
+    ],
+    [
+     161.017,
+     32.9571
+    ],
+    [
+     162.0329,
+     32.9059
+    ],
+    [
+     163.0476,
+     32.8465
+    ],
+    [
+     164.0608,
+     32.7789
+    ],
+    [
+     165.0724,
+     32.7032
+    ],
+    [
+     166.0822,
+     32.6194
+    ],
+    [
+     167.09,
+     32.5276
+    ],
+    [
+     168.0956,
+     32.4277
+    ],
+    [
+     169.099,
+     32.3198
+    ],
+    [
+     170.0998,
+     32.204
+    ],
+    [
+     171.0981,
+     32.0804
+    ],
+    [
+     172.0935,
+     31.9489
+    ],
+    [
+     173.086,
+     31.8097
+    ],
+    [
+     174.0755,
+     31.6629
+    ],
+    [
+     175.0617,
+     31.5084
+    ],
+    [
+     176.0447,
+     31.3464
+    ],
+    [
+     177.0241,
+     31.1769
+    ],
+    [
+     178.0,
+     31.0
+    ],
+    [
+     178.7558,
+     30.7565
+    ],
+    [
+     179.5077,
+     30.5086
+    ],
+    [
+     -179.7442,
+     30.2564
+    ],
+    [
+     -179.0,
+     30.0
+    ],
+    [
+     -178.498,
+     29.6009
+    ],
+    [
+     -178.0,
+     29.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-gc",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "American landing force to Guadalcanal",
+   "line": [
+    [
+     165.0,
+     -12.0
+    ],
+    [
+     164.3725,
+     -11.627
+    ],
+    [
+     163.7467,
+     -11.2526
+    ],
+    [
+     163.1226,
+     -10.8769
+    ],
+    [
+     162.5,
+     -10.5
+    ],
+    [
+     161.9106,
+     -10.1515
+    ],
+    [
+     161.3225,
+     -9.802
+    ],
+    [
+     160.7357,
+     -9.4515
+    ],
+    [
+     160.15,
+     -9.1
+    ],
+    [
+     160.05,
+     -9.43
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-cw",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Cartwheel landings up the Solomons",
+   "line": [
+    [
+     160.05,
+     -9.43
+    ],
+    [
+     159.9,
+     -9.2
+    ],
+    [
+     159.2493,
+     -8.7756
+    ],
+    [
+     158.6,
+     -8.35
+    ],
+    [
+     157.9995,
+     -8.0254
+    ],
+    [
+     157.4,
+     -7.7
+    ],
+    [
+     156.8498,
+     -7.5253
+    ],
+    [
+     156.3,
+     -7.35
+    ],
+    [
+     155.8499,
+     -7.2502
+    ],
+    [
+     155.4,
+     -7.15
+    ],
+    [
+     154.9,
+     -6.6
+    ],
+    [
+     155.04,
+     -6.25
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-cw-ng",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Cartwheel landings: Lae to Cape Gloucester",
+   "line": [
+    [
+     146.99,
+     -6.73
+    ],
+    [
+     147.5,
+     -7.0
+    ],
+    [
+     148.15,
+     -6.75
+    ],
+    [
+     148.15,
+     -6.0
+    ],
+    [
+     148.22,
+     -5.55
+    ],
+    [
+     148.42,
+     -5.44
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-gil",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Central Pacific advance",
+   "line": [
+    [
+     -157.0,
+     21.0
+    ],
+    [
+     -157.7569,
+     20.5233
+    ],
+    [
+     -158.5091,
+     20.0434
+    ],
+    [
+     -159.2566,
+     19.5603
+    ],
+    [
+     -159.9997,
+     19.0741
+    ],
+    [
+     -160.7385,
+     18.585
+    ],
+    [
+     -161.473,
+     18.093
+    ],
+    [
+     -162.2033,
+     17.5982
+    ],
+    [
+     -162.9297,
+     17.1008
+    ],
+    [
+     -163.6522,
+     16.6008
+    ],
+    [
+     -164.3709,
+     16.0984
+    ],
+    [
+     -165.086,
+     15.5935
+    ],
+    [
+     -165.7976,
+     15.0863
+    ],
+    [
+     -166.5058,
+     14.577
+    ],
+    [
+     -167.2107,
+     14.0655
+    ],
+    [
+     -167.9124,
+     13.5519
+    ],
+    [
+     -168.6112,
+     13.0365
+    ],
+    [
+     -169.307,
+     12.5191
+    ],
+    [
+     -170.0,
+     12.0
+    ],
+    [
+     -170.6778,
+     11.5073
+    ],
+    [
+     -171.3532,
+     11.013
+    ],
+    [
+     -172.0264,
+     10.5172
+    ],
+    [
+     -172.6973,
+     10.02
+    ],
+    [
+     -173.3663,
+     9.5214
+    ],
+    [
+     -174.0333,
+     9.0216
+    ],
+    [
+     -174.6984,
+     8.5206
+    ],
+    [
+     -175.3618,
+     8.0185
+    ],
+    [
+     -176.0235,
+     7.5153
+    ],
+    [
+     -176.6837,
+     7.0111
+    ],
+    [
+     -177.3425,
+     6.506
+    ],
+    [
+     -178.0,
+     6.0
+    ],
+    [
+     -178.7809,
+     5.6703
+    ],
+    [
+     -179.5608,
+     5.3395
+    ],
+    [
+     179.66,
+     5.0077
+    ],
+    [
+     178.8817,
+     4.675
+    ],
+    [
+     178.1041,
+     4.3415
+    ],
+    [
+     177.3271,
+     4.0072
+    ],
+    [
+     176.5509,
+     3.6721
+    ],
+    [
+     175.7752,
+     3.3364
+    ],
+    [
+     175.0,
+     3.0
+    ],
+    [
+     174.3262,
+     2.477
+    ],
+    [
+     173.6529,
+     1.9536
+    ],
+    [
+     172.98,
+     1.43
+    ],
+    [
+     172.4848,
+     2.1562
+    ],
+    [
+     171.9891,
+     2.8822
+    ],
+    [
+     171.4928,
+     3.608
+    ],
+    [
+     170.9957,
+     4.3335
+    ],
+    [
+     170.4976,
+     5.0587
+    ],
+    [
+     169.9984,
+     5.7836
+    ],
+    [
+     169.498,
+     6.508
+    ],
+    [
+     168.9961,
+     7.2319
+    ],
+    [
+     168.4925,
+     7.9552
+    ],
+    [
+     167.9872,
+     8.6779
+    ],
+    [
+     167.48,
+     9.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-imphal",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance on Imphal",
+   "line": [
+    [
+     96.0,
+     22.0
+    ],
+    [
+     95.8022,
+     22.2579
+    ],
+    [
+     95.6038,
+     22.5155
+    ],
+    [
+     95.4045,
+     22.7729
+    ],
+    [
+     95.2046,
+     23.0301
+    ],
+    [
+     95.0038,
+     23.287
+    ],
+    [
+     94.8023,
+     23.5436
+    ],
+    [
+     94.6,
+     23.8
+    ],
+    [
+     94.4952,
+     23.995
+    ],
+    [
+     94.39,
+     24.19
+    ],
+    [
+     94.2203,
+     24.4201
+    ],
+    [
+     94.05,
+     24.65
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-kohima",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance on Kohima",
+   "line": [
+    [
+     94.92,
+     24.87
+    ],
+    [
+     94.6403,
+     24.9853
+    ],
+    [
+     94.36,
+     25.1
+    ],
+    [
+     94.2303,
+     25.3801
+    ],
+    [
+     94.1,
+     25.66
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-mar",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Advance to the Marianas",
+   "line": [
+    [
+     167.0,
+     9.0
+    ],
+    [
+     166.1739,
+     9.2615
+    ],
+    [
+     165.3465,
+     9.521
+    ],
+    [
+     164.5179,
+     9.7786
+    ],
+    [
+     163.688,
+     10.0343
+    ],
+    [
+     162.8568,
+     10.2878
+    ],
+    [
+     162.0243,
+     10.5392
+    ],
+    [
+     161.1905,
+     10.7885
+    ],
+    [
+     160.3552,
+     11.0355
+    ],
+    [
+     159.5185,
+     11.2802
+    ],
+    [
+     158.6805,
+     11.5225
+    ],
+    [
+     157.841,
+     11.7625
+    ],
+    [
+     157.0,
+     12.0
+    ],
+    [
+     156.1452,
+     12.2619
+    ],
+    [
+     155.2887,
+     12.5212
+    ],
+    [
+     154.4304,
+     12.7777
+    ],
+    [
+     153.5705,
+     13.0315
+    ],
+    [
+     152.7088,
+     13.2824
+    ],
+    [
+     151.8453,
+     13.5304
+    ],
+    [
+     150.98,
+     13.7754
+    ],
+    [
+     150.1129,
+     14.0175
+    ],
+    [
+     149.244,
+     14.2564
+    ],
+    [
+     148.3733,
+     14.4922
+    ],
+    [
+     147.5007,
+     14.7247
+    ],
+    [
+     146.6263,
+     14.954
+    ],
+    [
+     145.75,
+     15.18
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-leyte",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Japanese Center Force",
+   "line": [
+    [
+     121.8,
+     12.75
+    ],
+    [
+     122.5,
+     12.95
+    ],
+    [
+     122.9,
+     13.28
+    ],
+    [
+     123.18,
+     13.12
+    ],
+    [
+     123.3,
+     12.92
+    ],
+    [
+     123.62,
+     12.76
+    ],
+    [
+     123.85,
+     12.6
+    ],
+    [
+     124.05,
+     12.48
+    ],
+    [
+     124.24,
+     12.62
+    ],
+    [
+     124.6,
+     12.75
+    ],
+    [
+     125.4,
+     12.8
+    ],
+    [
+     125.7507,
+     12.2502
+    ],
+    [
+     126.1,
+     11.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-iwo",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Advance on Iwo Jima",
+   "line": [
+    [
+     145.75,
+     15.18
+    ],
+    [
+     145.383,
+     15.985
+    ],
+    [
+     145.0131,
+     16.7894
+    ],
+    [
+     144.64,
+     17.5932
+    ],
+    [
+     144.2636,
+     18.3962
+    ],
+    [
+     143.8837,
+     19.1985
+    ],
+    [
+     143.5,
+     20.0
+    ],
+    [
+     143.1467,
+     20.7986
+    ],
+    [
+     142.7897,
+     21.5965
+    ],
+    [
+     142.4287,
+     22.3937
+    ],
+    [
+     142.0636,
+     23.19
+    ],
+    [
+     141.6941,
+     23.9854
+    ],
+    [
+     141.32,
+     24.78
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-oki",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Approach to Okinawa",
+   "line": [
+    [
+     135.0,
+     18.0
+    ],
+    [
+     134.3009,
+     18.5797
+    ],
+    [
+     133.597,
+     19.1569
+    ],
+    [
+     132.8881,
+     19.7314
+    ],
+    [
+     132.1742,
+     20.303
+    ],
+    [
+     131.455,
+     20.8717
+    ],
+    [
+     130.7303,
+     21.4374
+    ],
+    [
+     130.0,
+     22.0
+    ],
+    [
+     129.5084,
+     22.7524
+    ],
+    [
+     129.0114,
+     23.5032
+    ],
+    [
+     128.5087,
+     24.2524
+    ],
+    [
+     128.0,
+     25.0
+    ],
+    [
+     127.7261,
+     25.4753
+    ],
+    [
+     127.45,
+     25.95
+    ],
+    [
+     127.55,
+     26.35
+    ],
+    [
+     127.72,
+     26.35
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-borneo",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Australian Borneo landings",
+   "line": [
+    [
+     117.63,
+     3.3
+    ],
+    [
+     118.4,
+     3.0
+    ],
+    [
+     118.9002,
+     2.4001
+    ],
+    [
+     119.4,
+     1.8
+    ],
+    [
+     119.35,
+     1.2
+    ],
+    [
+     119.3,
+     0.6
+    ],
+    [
+     118.8667,
+     0.0667
+    ],
+    [
+     118.4334,
+     -0.4667
+    ],
+    [
+     118.0,
+     -1.0
+    ],
+    [
+     117.5,
+     -1.25
+    ],
+    [
+     117.0,
+     -1.5
+    ],
+    [
+     116.83,
+     -1.27
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-sov",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Soviet advance into Manchuria",
+   "line": [
+    [
+     131.0,
+     43.0
+    ],
+    [
+     130.612,
+     43.2062
+    ],
+    [
+     130.2214,
+     43.411
+    ],
+    [
+     129.8282,
+     43.6145
+    ],
+    [
+     129.4323,
+     43.8167
+    ],
+    [
+     129.0337,
+     44.0174
+    ],
+    [
+     128.6324,
+     44.2168
+    ],
+    [
+     128.2285,
+     44.4148
+    ],
+    [
+     127.8217,
+     44.6113
+    ],
+    [
+     127.4122,
+     44.8064
+    ],
+    [
+     127.0,
+     45.0
+    ],
+    [
+     126.6548,
+     44.782
+    ],
+    [
+     126.3123,
+     44.563
+    ],
+    [
+     125.9723,
+     44.343
+    ],
+    [
+     125.6349,
+     44.122
+    ],
+    [
+     125.3,
+     43.9
+    ],
+    [
+     125.025,
+     43.6019
+    ],
+    [
+     124.7526,
+     43.3031
+    ],
+    [
+     124.483,
+     43.0037
+    ],
+    [
+     124.2159,
+     42.7037
+    ],
+    [
+     123.9514,
+     42.4031
+    ],
+    [
+     123.6895,
+     42.1018
+    ],
+    [
+     123.43,
+     41.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "zone",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Japanese-held zone (reconstructed)",
+   "area": [
+    [
+     122.0577,
+     14.3271
+    ],
+    [
+     107.4454,
+     -7.0692
+    ],
+    [
+     106.8548,
+     -7.2589
+    ],
+    [
+     106.2593,
+     -7.0887
+    ],
+    [
+     105.858,
+     -6.6153
+    ],
+    [
+     95.157,
+     16.3254
+    ],
+    [
+     95.0398,
+     16.9084
+    ],
+    [
+     95.2659,
+     17.4588
+    ],
+    [
+     95.7683,
+     17.8075
+    ],
+    [
+     113.8526,
+     23.3169
+    ],
+    [
+     114.5029,
+     23.3117
+    ],
+    [
+     115.0442,
+     22.9834
+    ],
+    [
+     121.8432,
+     15.2732
+    ],
+    [
+     122.0417,
+     14.9225
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "j"
+  },
+  {
+   "id": "front-south",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Allied advance in the Solomons (reconstructed)",
+   "area": [
+    [
+     160.966,
+     -9.1775
+    ],
+    [
+     160.6762,
+     -9.9535
+    ],
+    [
+     160.4098,
+     -10.1575
+    ],
+    [
+     159.9128,
+     -10.2278
+    ],
+    [
+     156.8081,
+     -9.0114
+    ],
+    [
+     154.375,
+     -6.7167
+    ],
+    [
+     154.2264,
+     -6.2784
+    ],
+    [
+     154.3436,
+     -5.8311
+    ],
+    [
+     154.8349,
+     -5.467
+    ],
+    [
+     155.2992,
+     -5.4833
+    ],
+    [
+     160.5467,
+     -8.3921
+    ],
+    [
+     160.9349,
+     -8.8677
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  }
+ ],
+ "steps": [
+  {
+   "id": "pearl-harbor",
+   "title": "Strike on Pearl Harbor",
+   "time": "7 December 1941",
+   "narrative": "In the early hours of 7 December 1941, Hawaiian time, Japanese carrier aircraft hit the US Pacific Fleet's anchorage at Pearl Harbor. Eight American battleships were put out of action, 188 aircraft were destroyed and 2,403 Americans died. Tokyo hoped the shock would push Washington towards a negotiated settlement. It did the opposite: opposition to war in the United States vanished, and on 8 December the United States, Britain, Canada and the Netherlands declared war on Japan, with Australia following the next day. The three American carriers were at sea, and vital naval infrastructure, the submarine base and the signals intelligence units were unscathed.",
+   "positions": {
+    "jp-carriers": {
+     "at": [
+      -158.5,
+      22.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-carriers",
+     "type": "sail",
+     "path": [
+      [
+       141.0,
+       42.0
+      ],
+      [
+       170.0,
+       41.0
+      ],
+      [
+       -175.0,
+       36.0
+      ],
+      [
+       -165.0,
+       27.0
+      ],
+      [
+       -158.5,
+       22.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 12
+   },
+   "camera": {
+    "center": [
+     175.0,
+     28.0
+    ],
+    "zoom": 2.6
+   },
+   "entities": [
+    {
+     "name": "Attack on Pearl Harbor",
+     "wikidata": "Q52418",
+     "role": "opening blow",
+     "show": false
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-pearl": {
+     "active": true,
+     "line": [
+      [
+       141.0,
+       42.0
+      ],
+      [
+       141.474,
+       42.0431
+      ],
+      [
+       141.9485,
+       42.0843
+      ],
+      [
+       142.4237,
+       42.1236
+      ],
+      [
+       142.8995,
+       42.1608
+      ],
+      [
+       143.3758,
+       42.1962
+      ],
+      [
+       143.8526,
+       42.2295
+      ],
+      [
+       144.33,
+       42.2608
+      ],
+      [
+       144.8077,
+       42.2902
+      ],
+      [
+       145.2859,
+       42.3176
+      ],
+      [
+       145.7646,
+       42.343
+      ],
+      [
+       146.2435,
+       42.3664
+      ],
+      [
+       146.7229,
+       42.3878
+      ],
+      [
+       147.2025,
+       42.4072
+      ],
+      [
+       147.6824,
+       42.4247
+      ],
+      [
+       148.1626,
+       42.4401
+      ],
+      [
+       148.643,
+       42.4535
+      ],
+      [
+       149.1235,
+       42.4649
+      ],
+      [
+       149.6043,
+       42.4743
+      ],
+      [
+       150.0852,
+       42.4817
+      ],
+      [
+       150.5661,
+       42.487
+      ],
+      [
+       151.0472,
+       42.4904
+      ],
+      [
+       151.5282,
+       42.4917
+      ],
+      [
+       152.0093,
+       42.4911
+      ],
+      [
+       152.4903,
+       42.4884
+      ],
+      [
+       152.9713,
+       42.4837
+      ],
+      [
+       153.4522,
+       42.477
+      ],
+      [
+       153.933,
+       42.4683
+      ],
+      [
+       154.4137,
+       42.4576
+      ],
+      [
+       154.8941,
+       42.4449
+      ],
+      [
+       155.3744,
+       42.4302
+      ],
+      [
+       155.8544,
+       42.4134
+      ],
+      [
+       156.3341,
+       42.3947
+      ],
+      [
+       156.8135,
+       42.374
+      ],
+      [
+       157.2926,
+       42.3512
+      ],
+      [
+       157.7714,
+       42.3265
+      ],
+      [
+       158.2497,
+       42.2998
+      ],
+      [
+       158.7277,
+       42.2711
+      ],
+      [
+       159.2051,
+       42.2404
+      ],
+      [
+       159.6821,
+       42.2078
+      ],
+      [
+       160.1586,
+       42.1731
+      ],
+      [
+       160.6346,
+       42.1365
+      ],
+      [
+       161.11,
+       42.098
+      ],
+      [
+       161.5848,
+       42.0574
+      ],
+      [
+       162.0589,
+       42.015
+      ],
+      [
+       162.5325,
+       41.9705
+      ],
+      [
+       163.0053,
+       41.9242
+      ],
+      [
+       163.4775,
+       41.8759
+      ],
+      [
+       163.9489,
+       41.8256
+      ],
+      [
+       164.4196,
+       41.7735
+      ],
+      [
+       164.8895,
+       41.7194
+      ],
+      [
+       165.3586,
+       41.6634
+      ],
+      [
+       165.8268,
+       41.6055
+      ],
+      [
+       166.2942,
+       41.5457
+      ],
+      [
+       166.7608,
+       41.484
+      ],
+      [
+       167.2264,
+       41.4204
+      ],
+      [
+       167.6911,
+       41.355
+      ],
+      [
+       168.1549,
+       41.2877
+      ],
+      [
+       168.6177,
+       41.2185
+      ],
+      [
+       169.0795,
+       41.1475
+      ],
+      [
+       169.5402,
+       41.0747
+      ],
+      [
+       170.0,
+       41.0
+      ],
+      [
+       170.4445,
+       40.8883
+      ],
+      [
+       170.8874,
+       40.7749
+      ],
+      [
+       171.3289,
+       40.6598
+      ],
+      [
+       171.7688,
+       40.5431
+      ],
+      [
+       172.2072,
+       40.4247
+      ],
+      [
+       172.644,
+       40.3046
+      ],
+      [
+       173.0792,
+       40.1829
+      ],
+      [
+       173.5129,
+       40.0595
+      ],
+      [
+       173.945,
+       39.9346
+      ],
+      [
+       174.3756,
+       39.8081
+      ],
+      [
+       174.8045,
+       39.6799
+      ],
+      [
+       175.2318,
+       39.5502
+      ],
+      [
+       175.6576,
+       39.419
+      ],
+      [
+       176.0817,
+       39.2862
+      ],
+      [
+       176.5042,
+       39.1518
+      ],
+      [
+       176.9251,
+       39.016
+      ],
+      [
+       177.3443,
+       38.8786
+      ],
+      [
+       177.762,
+       38.7398
+      ],
+      [
+       178.178,
+       38.5994
+      ],
+      [
+       178.5924,
+       38.4576
+      ],
+      [
+       179.0051,
+       38.3144
+      ],
+      [
+       179.4162,
+       38.1697
+      ],
+      [
+       179.8257,
+       38.0236
+      ],
+      [
+       -179.7665,
+       37.876
+      ],
+      [
+       -179.3603,
+       37.7271
+      ],
+      [
+       -178.9558,
+       37.5768
+      ],
+      [
+       -178.5528,
+       37.4251
+      ],
+      [
+       -178.1516,
+       37.272
+      ],
+      [
+       -177.7519,
+       37.1176
+      ],
+      [
+       -177.3539,
+       36.9618
+      ],
+      [
+       -176.9575,
+       36.8048
+      ],
+      [
+       -176.5628,
+       36.6464
+      ],
+      [
+       -176.1696,
+       36.4867
+      ],
+      [
+       -175.7781,
+       36.3257
+      ],
+      [
+       -175.3883,
+       36.1635
+      ],
+      [
+       -175.0,
+       36.0
+      ],
+      [
+       -174.6855,
+       35.7546
+      ],
+      [
+       -174.3728,
+       35.5084
+      ],
+      [
+       -174.0621,
+       35.2614
+      ],
+      [
+       -173.7533,
+       35.0137
+      ],
+      [
+       -173.4464,
+       34.7651
+      ],
+      [
+       -173.1413,
+       34.5158
+      ],
+      [
+       -172.838,
+       34.2657
+      ],
+      [
+       -172.5366,
+       34.0149
+      ],
+      [
+       -172.2369,
+       33.7633
+      ],
+      [
+       -171.9389,
+       33.5111
+      ],
+      [
+       -171.6427,
+       33.2581
+      ],
+      [
+       -171.3483,
+       33.0044
+      ],
+      [
+       -171.0555,
+       32.75
+      ],
+      [
+       -170.7643,
+       32.495
+      ],
+      [
+       -170.4749,
+       32.2393
+      ],
+      [
+       -170.187,
+       31.9829
+      ],
+      [
+       -169.9008,
+       31.7259
+      ],
+      [
+       -169.6161,
+       31.4683
+      ],
+      [
+       -169.333,
+       31.21
+      ],
+      [
+       -169.0515,
+       30.9511
+      ],
+      [
+       -168.7714,
+       30.6916
+      ],
+      [
+       -168.4929,
+       30.4315
+      ],
+      [
+       -168.2159,
+       30.1708
+      ],
+      [
+       -167.9403,
+       29.9096
+      ],
+      [
+       -167.6662,
+       29.6477
+      ],
+      [
+       -167.3935,
+       29.3854
+      ],
+      [
+       -167.1222,
+       29.1224
+      ],
+      [
+       -166.8522,
+       28.8589
+      ],
+      [
+       -166.5837,
+       28.5949
+      ],
+      [
+       -166.3165,
+       28.3303
+      ],
+      [
+       -166.0506,
+       28.0653
+      ],
+      [
+       -165.786,
+       27.7997
+      ],
+      [
+       -165.5228,
+       27.5336
+      ],
+      [
+       -165.2607,
+       27.2671
+      ],
+      [
+       -165.0,
+       27.0
+      ],
+      [
+       -164.6705,
+       26.8028
+      ],
+      [
+       -164.3421,
+       26.6049
+      ],
+      [
+       -164.0148,
+       26.4062
+      ],
+      [
+       -163.6887,
+       26.2068
+      ],
+      [
+       -163.3637,
+       26.0066
+      ],
+      [
+       -163.0398,
+       25.8057
+      ],
+      [
+       -162.717,
+       25.6041
+      ],
+      [
+       -162.3952,
+       25.4018
+      ],
+      [
+       -162.0746,
+       25.1988
+      ],
+      [
+       -161.755,
+       24.9951
+      ],
+      [
+       -161.4365,
+       24.7907
+      ],
+      [
+       -161.1191,
+       24.5856
+      ],
+      [
+       -160.8026,
+       24.3799
+      ],
+      [
+       -160.4873,
+       24.1735
+      ],
+      [
+       -160.1729,
+       23.9665
+      ],
+      [
+       -159.8595,
+       23.7589
+      ],
+      [
+       -159.5472,
+       23.5506
+      ],
+      [
+       -159.2358,
+       23.3417
+      ],
+      [
+       -158.9254,
+       23.1322
+      ],
+      [
+       -158.616,
+       22.922
+      ],
+      [
+       -158.3075,
+       22.7113
+      ],
+      [
+       -158.0,
+       22.5
+      ]
+     ]
+    },
+    "pearl": {
+     "active": true,
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "first-wave",
+   "title": "Simultaneous attacks across the region",
+   "time": "7-25 December 1941",
+   "narrative": "Within hours the attacks spread across the western Pacific. Japanese bombers struck Luzon on 8 December and destroyed 103 American aircraft, more than half the US air strength in the Philippines. Japan invaded Thailand, which surrendered within hours and formally allied with Japan on 21 December. Penang fell on 19 December, Hong Kong on 25 December, and Guam and Wake were seized at about the same time. Off Malaya on 10 December air attack sank the British battleship Prince of Wales and the battlecruiser Repulse. Britain, Australia and the Dutch, already stretched by war with Germany, could offer little more than token resistance.",
+   "positions": {
+    "jp-carriers": {
+     "state": "hidden"
+    },
+    "jp-malaya": {
+     "at": [
+      102.24,
+      6.12
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-malaya",
+     "type": "landing",
+     "path": [
+      [
+       103.8,
+       9.0
+      ],
+      [
+       102.6,
+       7.2
+      ],
+      [
+       102.24,
+       6.12
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 12,
+    "end": {
+     "year": 1941,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     118.0,
+     15.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Thailand",
+     "wikidata": "Q869",
+     "role": "overrun, then allied to Japan",
+     "show": true
+    },
+    {
+     "name": "Battle of Wake Island",
+     "wikidata": "Q1141380",
+     "role": "Japanese landing"
+    },
+    {
+     "name": "Battle of Hong Kong",
+     "wikidata": "Q697059",
+     "role": "fell 25 December"
+    }
+   ],
+   "features": {
+    "r-malaya": {
+     "active": true,
+     "line": [
+      [
+       103.8,
+       9.0
+      ],
+      [
+       103.3988,
+       8.4004
+      ],
+      [
+       102.9988,
+       7.8004
+      ],
+      [
+       102.6,
+       7.2
+      ],
+      [
+       102.4198,
+       6.66
+      ],
+      [
+       102.24,
+       6.12
+      ]
+     ]
+    },
+    "r-hk": {
+     "active": true,
+     "line": [
+      [
+       113.0,
+       23.5
+      ],
+      [
+       113.2337,
+       23.2567
+      ],
+      [
+       113.4665,
+       23.013
+      ],
+      [
+       113.6985,
+       22.769
+      ],
+      [
+       113.9297,
+       22.5247
+      ],
+      [
+       114.16,
+       22.28
+      ]
+     ]
+    },
+    "hongkong": {
+     "active": true,
+     "state": "captured",
+     "held_by": "j"
+    },
+    "wake": {
+     "active": true,
+     "state": "captured",
+     "held_by": "j"
+    },
+    "guam": {
+     "active": true,
+     "state": "captured",
+     "held_by": "j"
+    },
+    "manila": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "philippines",
+   "title": "The Philippines: Luzon, Bataan, Corregidor",
+   "time": "December 1941 - May 1942",
+   "narrative": "The main Japanese landings on Luzon came on 22 and 24 December 1941, and Japanese troops entered Manila unopposed on 2 January 1942. The American and Filipino defenders pulled back to the Bataan peninsula and the fortress island of Corregidor, where they held out for months. The Battle of Bataan lasted from January to April 1942, and Japanese operations in the Philippines concluded in early May with the fall of Corregidor. The campaign took the Japanese far longer than planned and bought the Allies time, though the defenders were cut off from resupply. The islands remained occupied until the American return in late 1944.",
+   "positions": {
+    "jp-malaya": {
+     "state": "hidden"
+    },
+    "jp-luzon": {
+     "at": [
+      120.42,
+      14.67
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-luzon",
+     "type": "advance",
+     "path": [
+      [
+       120.23,
+       16.21
+      ],
+      [
+       120.6,
+       15.6
+      ],
+      [
+       120.69,
+       15.03
+      ],
+      [
+       120.46,
+       14.87
+      ],
+      [
+       120.42,
+       14.67
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 12,
+    "day": 22,
+    "end": {
+     "year": 1942,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     121.0,
+     14.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Philippines campaign",
+     "wikidata": "Q696462",
+     "role": "campaign",
+     "show": false
+    },
+    {
+     "name": "Battle of Bataan",
+     "wikidata": "Q703482",
+     "role": "peninsula defence"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-luzon": {
+     "active": true,
+     "line": [
+      [
+       120.23,
+       16.21
+      ],
+      [
+       120.4153,
+       15.9051
+      ],
+      [
+       120.6,
+       15.6
+      ],
+      [
+       120.6451,
+       15.315
+      ],
+      [
+       120.69,
+       15.03
+      ],
+      [
+       120.46,
+       14.87
+      ],
+      [
+       120.42,
+       14.67
+      ]
+     ]
+    },
+    "manila": {
+     "active": true,
+     "state": "captured",
+     "held_by": "j"
+    },
+    "bataan": {
+     "active": true,
+     "state": "captured",
+     "held_by": "j"
+    }
+   }
+  },
+  {
+   "id": "burma-ceylon",
+   "title": "Burma overrun; raid into the Indian Ocean",
+   "time": "January-May 1942",
+   "narrative": "In Burma the Japanese captured Moulmein on 31 January and occupied Rangoon on 8 March. The Burma Road, the Western Allies' supply line to Chinese Nationalist forces, was cut when they took Lashio. A Chinese division rescued 7,000 encircled British soldiers at Yenangyaung in April, but the Allies still had to fall back, the British to Imphal, which they reached in May as the monsoon halted operations. In March and April a Japanese carrier force raided the Indian Ocean, striking British bases in Ceylon and sinking the carrier Hermes, which forced the Royal Navy to withdraw to the western part of the ocean.",
+   "positions": {
+    "jp-luzon": {
+     "state": "hidden"
+    },
+    "jp-burma": {
+     "at": [
+      97.75,
+      22.94
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-burma",
+     "type": "advance",
+     "path": [
+      [
+       97.63,
+       16.49
+      ],
+      [
+       97.37,
+       16.91
+      ],
+      [
+       97.0,
+       17.38
+      ],
+      [
+       96.48,
+       17.33
+      ],
+      [
+       96.43,
+       18.94
+      ],
+      [
+       97.03,
+       20.78
+      ],
+      [
+       97.75,
+       22.94
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 1,
+    "end": {
+     "year": 1942,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     92.0,
+     16.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Burma campaign",
+     "wikidata": "Q221519",
+     "role": "campaign",
+     "show": false
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "ally in Burma",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-burma": {
+     "active": true,
+     "line": [
+      [
+       97.63,
+       16.49
+      ],
+      [
+       97.5001,
+       16.7
+      ],
+      [
+       97.37,
+       16.91
+      ],
+      [
+       97.1852,
+       17.1451
+      ],
+      [
+       97.0,
+       17.38
+      ],
+      [
+       96.74,
+       17.3552
+      ],
+      [
+       96.48,
+       17.33
+      ],
+      [
+       96.3198,
+       17.0651
+      ],
+      [
+       96.16,
+       16.8
+      ]
+     ]
+    },
+    "r-lashio": {
+     "active": true,
+     "line": [
+      [
+       96.48,
+       17.33
+      ],
+      [
+       96.4701,
+       17.652
+      ],
+      [
+       96.4601,
+       17.974
+      ],
+      [
+       96.4501,
+       18.296
+      ],
+      [
+       96.4401,
+       18.618
+      ],
+      [
+       96.43,
+       18.94
+      ],
+      [
+       96.529,
+       19.2468
+      ],
+      [
+       96.6285,
+       19.5536
+      ],
+      [
+       96.7283,
+       19.8603
+      ],
+      [
+       96.8284,
+       20.1669
+      ],
+      [
+       96.929,
+       20.4735
+      ],
+      [
+       97.03,
+       20.78
+      ],
+      [
+       97.1315,
+       21.0888
+      ],
+      [
+       97.2335,
+       21.3975
+      ],
+      [
+       97.3359,
+       21.7061
+      ],
+      [
+       97.4388,
+       22.0147
+      ],
+      [
+       97.542,
+       22.3232
+      ],
+      [
+       97.6458,
+       22.6316
+      ],
+      [
+       97.75,
+       22.94
+      ]
+     ]
+    },
+    "rangoon": {
+     "active": true,
+     "state": "captured",
+     "held_by": "j"
+    },
+    "zone": {
+     "area": [
+      [
+       107.7375,
+       -6.7666
+      ],
+      [
+       107.2667,
+       -7.1699
+      ],
+      [
+       106.653,
+       -7.2424
+      ],
+      [
+       106.1019,
+       -6.9599
+      ],
+      [
+       105.8633,
+       -6.6168
+      ],
+      [
+       95.1547,
+       16.3237
+      ],
+      [
+       95.0342,
+       16.7932
+      ],
+      [
+       94.9684,
+       21.2108
+      ],
+      [
+       95.152,
+       21.62
+      ],
+      [
+       95.7185,
+       22.0166
+      ],
+      [
+       114.5401,
+       23.2998
+      ],
+      [
+       115.0483,
+       22.981
+      ],
+      [
+       122.0431,
+       14.9175
+      ],
+      [
+       122.092,
+       14.5203
+      ],
+      [
+       121.8769,
+       13.9605
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "singapore-java",
+   "title": "Singapore falls; the Dutch East Indies collapse",
+   "time": "February-March 1942",
+   "narrative": "The Japanese drove down the Malay peninsula, took Kuala Lumpur in January and attacked Singapore. On 15 February 1942 the garrison surrendered, and about 130,000 Indian, British, Australian and Dutch personnel became prisoners. Bali and Timor fell that month, Darwin was bombed on 19 February with at least 243 killed, and in the Battle of the Java Sea the Japanese navy defeated the main Allied naval force under Karel Doorman. The campaign in the Dutch East Indies ended with the surrender of Allied forces on Java and Sumatra in March, giving Japan the islands it had targeted for their oil.",
+   "positions": {
+    "jp-burma": {
+     "state": "hidden"
+    },
+    "jp-malaya": {
+     "at": [
+      103.77,
+      1.4
+     ]
+    },
+    "jp-java": {
+     "at": [
+      106.84,
+      -6.18
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-malaya",
+     "type": "advance",
+     "path": [
+      [
+       102.24,
+       6.12
+      ],
+      [
+       102.5,
+       4.0
+      ],
+      [
+       101.69,
+       3.15
+      ],
+      [
+       103.3,
+       1.9
+      ],
+      [
+       103.77,
+       1.4
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jp-java",
+     "type": "sail",
+     "path": [
+      [
+       109.5,
+       4.5
+      ],
+      [
+       108.5,
+       0.3
+      ],
+      [
+       109.35,
+       -1.5
+      ],
+      [
+       109.2,
+       -2.6
+      ],
+      [
+       108.4,
+       -4.8
+      ],
+      [
+       106.95,
+       -5.85
+      ],
+      [
+       106.84,
+       -6.18
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 2,
+    "end": {
+     "year": 1942,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     110.0,
+     -1.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Fall of Singapore",
+     "wikidata": "Q296754",
+     "role": "surrender 15 February"
+    },
+    {
+     "name": "Dutch East Indies campaign",
+     "wikidata": "Q698226",
+     "role": "campaign",
+     "show": false
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Netherlands",
+     "wikidata": "Q55",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-pen": {
+     "active": true,
+     "line": [
+      [
+       102.24,
+       6.12
+      ],
+      [
+       102.2835,
+       5.7667
+      ],
+      [
+       102.3269,
+       5.4133
+      ],
+      [
+       102.3702,
+       5.06
+      ],
+      [
+       102.4135,
+       4.7067
+      ],
+      [
+       102.4568,
+       4.3533
+      ],
+      [
+       102.5,
+       4.0
+      ],
+      [
+       102.2974,
+       3.7876
+      ],
+      [
+       102.0948,
+       3.5751
+      ],
+      [
+       101.8924,
+       3.3626
+      ],
+      [
+       101.69,
+       3.15
+      ],
+      [
+       101.9586,
+       2.9418
+      ],
+      [
+       102.227,
+       2.7336
+      ],
+      [
+       102.4954,
+       2.5252
+      ],
+      [
+       102.7637,
+       2.3169
+      ],
+      [
+       103.0319,
+       2.1085
+      ],
+      [
+       103.3,
+       1.9
+      ],
+      [
+       103.535,
+       1.65
+      ],
+      [
+       103.77,
+       1.4
+      ]
+     ]
+    },
+    "r-java": {
+     "active": true,
+     "line": [
+      [
+       109.5,
+       4.5
+      ],
+      [
+       109.2994,
+       3.6601
+      ],
+      [
+       109.0992,
+       2.8201
+      ],
+      [
+       108.8993,
+       1.9801
+      ],
+      [
+       108.6996,
+       1.14
+      ],
+      [
+       108.5,
+       0.3
+      ],
+      [
+       108.7833,
+       -0.3
+      ],
+      [
+       109.0666,
+       -0.9
+      ],
+      [
+       109.35,
+       -1.5
+      ],
+      [
+       109.275,
+       -2.05
+      ],
+      [
+       109.2,
+       -2.6
+      ],
+      [
+       108.9338,
+       -3.3334
+      ],
+      [
+       108.6671,
+       -4.0667
+      ],
+      [
+       108.4,
+       -4.8
+      ],
+      [
+       107.6756,
+       -5.3254
+      ],
+      [
+       106.95,
+       -5.85
+      ],
+      [
+       106.84,
+       -6.18
+      ]
+     ]
+    },
+    "singapore": {
+     "active": true,
+     "state": "captured",
+     "held_by": "j"
+    },
+    "batavia": {
+     "active": true,
+     "state": "captured",
+     "held_by": "j"
+    },
+    "darwin": {
+     "active": true,
+     "state": "burning"
+    },
+    "zone": {
+     "active": true,
+     "area": [
+      [
+       122.0577,
+       14.3271
+      ],
+      [
+       107.4454,
+       -7.0692
+      ],
+      [
+       106.8548,
+       -7.2589
+      ],
+      [
+       106.2593,
+       -7.0887
+      ],
+      [
+       105.858,
+       -6.6153
+      ],
+      [
+       95.157,
+       16.3254
+      ],
+      [
+       95.0398,
+       16.9084
+      ],
+      [
+       95.2659,
+       17.4588
+      ],
+      [
+       95.7683,
+       17.8075
+      ],
+      [
+       113.8526,
+       23.3169
+      ],
+      [
+       114.5029,
+       23.3117
+      ],
+      [
+       115.0442,
+       22.9834
+      ],
+      [
+       121.8432,
+       15.2732
+      ],
+      [
+       122.0417,
+       14.9225
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "coral-sea",
+   "title": "Coral Sea: Port Moresby stopped",
+   "time": "May 1942",
+   "narrative": "Japan's MO Operation aimed to seize Tulagi on 3 May and land at Port Moresby on 10 May, with about 60 vessels, two carriers and 250 aircraft. Codebreaking had given away the plan. In the first carrier battle in history, American aircraft sank the light carrier Shoho; on 8 May the main carrier forces traded blows, the Japanese sinking the carrier Lexington and damaging Yorktown, the Americans damaging Shokaku while Zuikaku lost many aircraft and men. The invasion was cancelled and the bid to isolate Australia ended. All three Japanese carriers engaged were unavailable for Midway, and Yorktown would still sail for it.",
+   "positions": {
+    "jp-java": {
+     "state": "hidden"
+    },
+    "jp-mo": {
+     "at": [
+      155.6,
+      -10.6
+     ]
+    },
+    "us-cs": {
+     "at": [
+      156.4,
+      -13.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-mo",
+     "type": "sail",
+     "path": [
+      [
+       151.78,
+       7.42
+      ],
+      [
+       156.9,
+       -4.5
+      ],
+      [
+       159.7,
+       -7.3
+      ],
+      [
+       161.9,
+       -8.6
+      ],
+      [
+       162.7,
+       -10.9
+      ],
+      [
+       161.0,
+       -11.1
+      ],
+      [
+       158.0,
+       -11.0
+      ],
+      [
+       155.6,
+       -10.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "us-cs",
+     "type": "sail",
+     "path": [
+      [
+       160.0,
+       -15.0
+      ],
+      [
+       156.4,
+       -13.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     154.0,
+     -10.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Battle of the Coral Sea",
+     "wikidata": "Q207165",
+     "role": "first carrier battle"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Australia",
+     "wikidata": "Q408",
+     "role": "threatened",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-mo": {
+     "active": true,
+     "line": [
+      [
+       151.78,
+       7.42
+      ],
+      [
+       152.125,
+       6.6261
+      ],
+      [
+       152.469,
+       5.832
+      ],
+      [
+       152.8119,
+       5.0377
+      ],
+      [
+       153.1541,
+       4.2432
+      ],
+      [
+       153.4955,
+       3.4486
+      ],
+      [
+       153.8363,
+       2.6538
+      ],
+      [
+       154.1767,
+       1.8589
+      ],
+      [
+       154.5168,
+       1.064
+      ],
+      [
+       154.8568,
+       0.269
+      ],
+      [
+       155.1967,
+       -0.526
+      ],
+      [
+       155.5366,
+       -1.3209
+      ],
+      [
+       155.8768,
+       -2.1158
+      ],
+      [
+       156.2173,
+       -2.9107
+      ],
+      [
+       156.5584,
+       -3.7054
+      ],
+      [
+       156.9,
+       -4.5
+      ],
+      [
+       157.4578,
+       -5.0611
+      ],
+      [
+       158.0167,
+       -5.6217
+      ],
+      [
+       158.5766,
+       -6.1817
+      ],
+      [
+       159.1376,
+       -6.7412
+      ],
+      [
+       159.7,
+       -7.3
+      ],
+      [
+       160.4318,
+       -7.7346
+      ],
+      [
+       161.1651,
+       -8.168
+      ],
+      [
+       161.9,
+       -8.6
+      ],
+      [
+       162.1655,
+       -9.3669
+      ],
+      [
+       162.4321,
+       -10.1335
+      ],
+      [
+       162.7,
+       -10.9
+      ],
+      [
+       161.8503,
+       -11.0012
+      ],
+      [
+       161.0,
+       -11.1
+      ],
+      [
+       160.2498,
+       -11.0778
+      ],
+      [
+       159.4997,
+       -11.0537
+      ],
+      [
+       158.7498,
+       -11.0278
+      ],
+      [
+       158.0,
+       -11.0
+      ],
+      [
+       157.1993,
+       -10.8687
+      ],
+      [
+       156.3993,
+       -10.7354
+      ],
+      [
+       155.6,
+       -10.6
+      ]
+     ]
+    },
+    "moresby": {
+     "active": true,
+     "state": "held"
+    },
+    "darwin": {
+     "state": "held"
+    },
+    "coralsea": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "midway",
+   "title": "Midway: four carriers lost",
+   "time": "3-7 June 1942",
+   "narrative": "Admiral Yamamoto saw Midway as a chance to destroy American strategic power in the Pacific, landing 5,000 troops on the atoll and luring the American fleet into a trap. In May American codebreakers learned of the plan, and the complex scheme had no contingency if his fleet was found sooner than expected. On 3 June aircraft from Midway spotted and attacked the Japanese transports 700 miles to the west. In the carrier fighting that followed, the Japanese lost all four fleet carriers, Soryu, Kaga, Akagi and Hiryu, against one American carrier, Yorktown. Japan's offensive naval power was significantly blunted, and the battle is considered a key turning point of the war.",
+   "positions": {
+    "jp-mo": {
+     "state": "hidden"
+    },
+    "us-cs": {
+     "state": "hidden"
+    },
+    "jp-mid": {
+     "at": [
+      -178.2,
+      29.5
+     ]
+    },
+    "us-mid": {
+     "at": [
+      -176.5,
+      29.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-mid",
+     "type": "sail",
+     "path": [
+      [
+       135.0,
+       33.0
+      ],
+      [
+       160.0,
+       33.0
+      ],
+      [
+       178.0,
+       31.0
+      ],
+      [
+       -179.0,
+       30.0
+      ],
+      [
+       -178.2,
+       29.5
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "us-mid",
+     "type": "sail",
+     "path": [
+      [
+       -157.0,
+       21.5
+      ],
+      [
+       -167.0,
+       26.0
+      ],
+      [
+       -176.5,
+       29.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     -178.0,
+     30.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Midway",
+     "wikidata": "Q173034",
+     "role": "decisive carrier battle"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-midway": {
+     "active": true,
+     "line": [
+      [
+       135.0,
+       33.0
+      ],
+      [
+       136.0329,
+       33.1002
+      ],
+      [
+       137.068,
+       33.1919
+      ],
+      [
+       138.1052,
+       33.275
+      ],
+      [
+       139.1443,
+       33.3495
+      ],
+      [
+       140.1851,
+       33.4153
+      ],
+      [
+       141.2273,
+       33.4724
+      ],
+      [
+       142.2708,
+       33.5207
+      ],
+      [
+       143.3154,
+       33.5604
+      ],
+      [
+       144.3608,
+       33.5912
+      ],
+      [
+       145.4068,
+       33.6132
+      ],
+      [
+       146.4533,
+       33.6264
+      ],
+      [
+       147.5,
+       33.6309
+      ],
+      [
+       148.5467,
+       33.6264
+      ],
+      [
+       149.5932,
+       33.6132
+      ],
+      [
+       150.6392,
+       33.5912
+      ],
+      [
+       151.6846,
+       33.5604
+      ],
+      [
+       152.7292,
+       33.5207
+      ],
+      [
+       153.7727,
+       33.4724
+      ],
+      [
+       154.8149,
+       33.4153
+      ],
+      [
+       155.8557,
+       33.3495
+      ],
+      [
+       156.8948,
+       33.275
+      ],
+      [
+       157.932,
+       33.1919
+      ],
+      [
+       158.9671,
+       33.1002
+      ],
+      [
+       160.0,
+       33.0
+      ],
+      [
+       161.017,
+       32.9571
+      ],
+      [
+       162.0329,
+       32.9059
+      ],
+      [
+       163.0476,
+       32.8465
+      ],
+      [
+       164.0608,
+       32.7789
+      ],
+      [
+       165.0724,
+       32.7032
+      ],
+      [
+       166.0822,
+       32.6194
+      ],
+      [
+       167.09,
+       32.5276
+      ],
+      [
+       168.0956,
+       32.4277
+      ],
+      [
+       169.099,
+       32.3198
+      ],
+      [
+       170.0998,
+       32.204
+      ],
+      [
+       171.0981,
+       32.0804
+      ],
+      [
+       172.0935,
+       31.9489
+      ],
+      [
+       173.086,
+       31.8097
+      ],
+      [
+       174.0755,
+       31.6629
+      ],
+      [
+       175.0617,
+       31.5084
+      ],
+      [
+       176.0447,
+       31.3464
+      ],
+      [
+       177.0241,
+       31.1769
+      ],
+      [
+       178.0,
+       31.0
+      ],
+      [
+       178.7558,
+       30.7565
+      ],
+      [
+       179.5077,
+       30.5086
+      ],
+      [
+       -179.7442,
+       30.2564
+      ],
+      [
+       -179.0,
+       30.0
+      ],
+      [
+       -178.498,
+       29.6009
+      ],
+      [
+       -178.0,
+       29.2
+      ]
+     ]
+    },
+    "midway": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "guadalcanal",
+   "title": "Guadalcanal: the first counteroffensive",
+   "time": "August 1942 - February 1943",
+   "narrative": "Coastwatchers reported a Japanese airfield being built on Guadalcanal, and on 7 August 1942 some 16,000 US Marines landed there and on Tulagi. On the night of 8-9 August Admiral Mikawa's cruisers sank four Allied heavy cruisers off Savo Island, one of the worst Allied naval defeats of the war. For six months both sides fed in men and ships. American aircraft at Henderson Field ruled the daylight sea, while the Japanese navy's night-fighting held the dark. The Japanese evacuated their last troops in February 1943, having lost transports and experienced aircrew they could not easily replace.",
+   "positions": {
+    "jp-mid": {
+     "state": "hidden"
+    },
+    "us-mid": {
+     "state": "hidden"
+    },
+    "us-gc": {
+     "at": [
+      160.05,
+      -9.43
+     ]
+    },
+    "jp-gc": {
+     "at": [
+      159.7,
+      -9.05
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-gc",
+     "type": "landing",
+     "path": [
+      [
+       165.0,
+       -12.0
+      ],
+      [
+       162.5,
+       -10.5
+      ],
+      [
+       160.15,
+       -9.1
+      ],
+      [
+       160.05,
+       -9.43
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jp-gc",
+     "type": "sail",
+     "path": [
+      [
+       152.17,
+       -4.2
+      ],
+      [
+       153.3,
+       -4.8
+      ],
+      [
+       155.6,
+       -5.4
+      ],
+      [
+       156.2,
+       -6.66
+      ],
+      [
+       157.4,
+       -7.7
+      ],
+      [
+       158.6,
+       -8.35
+      ],
+      [
+       159.7,
+       -9.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 8,
+    "end": {
+     "year": 1943,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     158.0,
+     -8.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Guadalcanal campaign",
+     "wikidata": "Q217145",
+     "role": "campaign"
+    },
+    {
+     "name": "Battle of Savo Island",
+     "wikidata": "Q700032",
+     "role": "Japanese night victory"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-gc": {
+     "active": true,
+     "line": [
+      [
+       165.0,
+       -12.0
+      ],
+      [
+       164.3725,
+       -11.627
+      ],
+      [
+       163.7467,
+       -11.2526
+      ],
+      [
+       163.1226,
+       -10.8769
+      ],
+      [
+       162.5,
+       -10.5
+      ],
+      [
+       161.9106,
+       -10.1515
+      ],
+      [
+       161.3225,
+       -9.802
+      ],
+      [
+       160.7357,
+       -9.4515
+      ],
+      [
+       160.15,
+       -9.1
+      ],
+      [
+       160.05,
+       -9.43
+      ]
+     ]
+    },
+    "henderson": {
+     "active": true,
+     "state": "contested"
+    },
+    "rabaul": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "cartwheel",
+   "title": "Operation Cartwheel isolates Rabaul",
+   "time": "June 1943 - early 1944",
+   "narrative": "In June 1943 the Allies began Operation Cartwheel, a series of amphibious landings meant to retake the Solomons and New Guinea and cut off the main Japanese forward base at Rabaul. The Salamaua-Lae fighting in northern New Guinea opened in April, and from June to October the New Georgia campaign took the airfield at Munda. Landings from September to December secured the Treasury Islands and put troops ashore on Choiseul, Bougainville and Cape Gloucester. Rabaul was neutralized by air attack and bypassed rather than stormed, the pattern of the island-hopping advance that Nimitz's forces would then carry across the central Pacific.",
+   "positions": {
+    "jp-gc": {
+     "state": "hidden"
+    },
+    "us-gc": {
+     "at": [
+      155.04,
+      -6.25
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-gc",
+     "type": "landing",
+     "path": [
+      [
+       160.05,
+       -9.43
+      ],
+      [
+       159.9,
+       -9.2
+      ],
+      [
+       158.6,
+       -8.35
+      ],
+      [
+       157.4,
+       -7.7
+      ],
+      [
+       156.3,
+       -7.35
+      ],
+      [
+       155.4,
+       -7.15
+      ],
+      [
+       154.9,
+       -6.6
+      ],
+      [
+       155.04,
+       -6.25
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 6,
+    "end": {
+     "year": 1944,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     152.0,
+     -6.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "New Guinea campaign",
+     "wikidata": "Q2276692",
+     "role": "campaign",
+     "show": false
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "advance",
+     "show": true
+    },
+    {
+     "name": "Australia",
+     "wikidata": "Q408",
+     "role": "New Guinea front",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-cw": {
+     "active": true,
+     "line": [
+      [
+       160.05,
+       -9.43
+      ],
+      [
+       159.9,
+       -9.2
+      ],
+      [
+       159.2493,
+       -8.7756
+      ],
+      [
+       158.6,
+       -8.35
+      ],
+      [
+       157.9995,
+       -8.0254
+      ],
+      [
+       157.4,
+       -7.7
+      ],
+      [
+       156.8498,
+       -7.5253
+      ],
+      [
+       156.3,
+       -7.35
+      ],
+      [
+       155.8499,
+       -7.2502
+      ],
+      [
+       155.4,
+       -7.15
+      ],
+      [
+       154.9,
+       -6.6
+      ],
+      [
+       155.04,
+       -6.25
+      ]
+     ]
+    },
+    "r-cw-ng": {
+     "active": true,
+     "line": [
+      [
+       146.99,
+       -6.73
+      ],
+      [
+       147.5,
+       -7.0
+      ],
+      [
+       148.15,
+       -6.75
+      ],
+      [
+       148.15,
+       -6.0
+      ],
+      [
+       148.22,
+       -5.55
+      ],
+      [
+       148.42,
+       -5.44
+      ]
+     ]
+    },
+    "rabaul": {
+     "active": true,
+     "state": "contested"
+    },
+    "henderson": {
+     "state": "captured",
+     "held_by": "a"
+    },
+    "front-south": {
+     "active": true,
+     "area": [
+      [
+       160.966,
+       -9.1775
+      ],
+      [
+       160.6762,
+       -9.9535
+      ],
+      [
+       160.4098,
+       -10.1575
+      ],
+      [
+       159.9128,
+       -10.2278
+      ],
+      [
+       156.8081,
+       -9.0114
+      ],
+      [
+       154.375,
+       -6.7167
+      ],
+      [
+       154.2264,
+       -6.2784
+      ],
+      [
+       154.3436,
+       -5.8311
+      ],
+      [
+       154.8349,
+       -5.467
+      ],
+      [
+       155.2992,
+       -5.4833
+      ],
+      [
+       160.5467,
+       -8.3921
+      ],
+      [
+       160.9349,
+       -8.8677
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "gilberts-marshalls",
+   "title": "Central Pacific: Tarawa and the Marshalls",
+   "time": "November 1943 - February 1944",
+   "narrative": "In November 1943 US Marines overwhelmed the 4,500-strong Japanese garrison on Tarawa Atoll at heavy cost. The lessons shaped everything afterwards: more preliminary bombing and shore bombardment, closer planning around tides and landing schedules, better unit coordination. The same month Roosevelt, Churchill and Chiang Kai-shek met in Cairo to set strategy against Japan. Less costly landings on the Marshall Islands followed in late January and mid-February 1944. Japanese strongholds such as Truk were cut off, left to be supplied by submarine, as Nimitz's island-hopping drive opened a second road across the ocean towards Japan.",
+   "positions": {
+    "us-gc": {
+     "state": "hidden"
+    },
+    "us-gil": {
+     "at": [
+      167.48,
+      9.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-gil",
+     "type": "landing",
+     "path": [
+      [
+       -157.0,
+       21.0
+      ],
+      [
+       -170.0,
+       12.0
+      ],
+      [
+       -178.0,
+       6.0
+      ],
+      [
+       175.0,
+       3.0
+      ],
+      [
+       172.98,
+       1.43
+      ],
+      [
+       170.0,
+       6.0
+      ],
+      [
+       167.48,
+       9.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 11,
+    "end": {
+     "year": 1944,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     175.0,
+     8.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Tarawa",
+     "wikidata": "Q250309",
+     "role": "costly landing"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "advance",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-gil": {
+     "active": true,
+     "line": [
+      [
+       -157.0,
+       21.0
+      ],
+      [
+       -157.7569,
+       20.5233
+      ],
+      [
+       -158.5091,
+       20.0434
+      ],
+      [
+       -159.2566,
+       19.5603
+      ],
+      [
+       -159.9997,
+       19.0741
+      ],
+      [
+       -160.7385,
+       18.585
+      ],
+      [
+       -161.473,
+       18.093
+      ],
+      [
+       -162.2033,
+       17.5982
+      ],
+      [
+       -162.9297,
+       17.1008
+      ],
+      [
+       -163.6522,
+       16.6008
+      ],
+      [
+       -164.3709,
+       16.0984
+      ],
+      [
+       -165.086,
+       15.5935
+      ],
+      [
+       -165.7976,
+       15.0863
+      ],
+      [
+       -166.5058,
+       14.577
+      ],
+      [
+       -167.2107,
+       14.0655
+      ],
+      [
+       -167.9124,
+       13.5519
+      ],
+      [
+       -168.6112,
+       13.0365
+      ],
+      [
+       -169.307,
+       12.5191
+      ],
+      [
+       -170.0,
+       12.0
+      ],
+      [
+       -170.6778,
+       11.5073
+      ],
+      [
+       -171.3532,
+       11.013
+      ],
+      [
+       -172.0264,
+       10.5172
+      ],
+      [
+       -172.6973,
+       10.02
+      ],
+      [
+       -173.3663,
+       9.5214
+      ],
+      [
+       -174.0333,
+       9.0216
+      ],
+      [
+       -174.6984,
+       8.5206
+      ],
+      [
+       -175.3618,
+       8.0185
+      ],
+      [
+       -176.0235,
+       7.5153
+      ],
+      [
+       -176.6837,
+       7.0111
+      ],
+      [
+       -177.3425,
+       6.506
+      ],
+      [
+       -178.0,
+       6.0
+      ],
+      [
+       -178.7809,
+       5.6703
+      ],
+      [
+       -179.5608,
+       5.3395
+      ],
+      [
+       179.66,
+       5.0077
+      ],
+      [
+       178.8817,
+       4.675
+      ],
+      [
+       178.1041,
+       4.3415
+      ],
+      [
+       177.3271,
+       4.0072
+      ],
+      [
+       176.5509,
+       3.6721
+      ],
+      [
+       175.7752,
+       3.3364
+      ],
+      [
+       175.0,
+       3.0
+      ],
+      [
+       174.3262,
+       2.477
+      ],
+      [
+       173.6529,
+       1.9536
+      ],
+      [
+       172.98,
+       1.43
+      ],
+      [
+       172.4848,
+       2.1562
+      ],
+      [
+       171.9891,
+       2.8822
+      ],
+      [
+       171.4928,
+       3.608
+      ],
+      [
+       170.9957,
+       4.3335
+      ],
+      [
+       170.4976,
+       5.0587
+      ],
+      [
+       169.9984,
+       5.7836
+      ],
+      [
+       169.498,
+       6.508
+      ],
+      [
+       168.9961,
+       7.2319
+      ],
+      [
+       168.4925,
+       7.9552
+      ],
+      [
+       167.9872,
+       8.6779
+      ],
+      [
+       167.48,
+       9.4
+      ]
+     ]
+    },
+    "tarawa": {
+     "active": true,
+     "state": "captured",
+     "held_by": "a"
+    },
+    "kwajalein": {
+     "active": true,
+     "state": "captured",
+     "held_by": "a"
+    }
+   }
+  },
+  {
+   "id": "imphal-ichigo",
+   "title": "Japanese offensives in India and China",
+   "time": "March-December 1944",
+   "narrative": "While the Americans advanced across the ocean, Japan struck on the continent. In mid-March 1944 it launched an offensive into India. One division cut the road at Kohima but could not break through, attacks on Imphal failed in April, the siege was broken on 22 June and the operation was called off on 3 July, after Japan had lost over 50,000 men, mainly to starvation and disease. In China, Operation Ichi-Go, from April to December 1944, sent over 500,000 troops to link Japanese-held China with Indochina and seize the airbases of American bombers. It gained significant territory but no significant strategic advantage.",
+   "positions": {
+    "us-gil": {
+     "state": "hidden"
+    },
+    "jp-imphal": {
+     "at": [
+      94.05,
+      24.65
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-imphal",
+     "type": "attack",
+     "path": [
+      [
+       96.0,
+       22.0
+      ],
+      [
+       94.6,
+       23.8
+      ],
+      [
+       94.39,
+       24.19
+      ],
+      [
+       94.05,
+       24.65
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 3,
+    "end": {
+     "year": 1944,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     102.0,
+     26.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Imphal",
+     "wikidata": "Q707238",
+     "role": "Japanese attack on India"
+    },
+    {
+     "name": "Operation Ichi-Go",
+     "wikidata": "Q696448",
+     "role": "Japanese offensive in China"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-imphal": {
+     "active": true,
+     "line": [
+      [
+       96.0,
+       22.0
+      ],
+      [
+       95.8022,
+       22.2579
+      ],
+      [
+       95.6038,
+       22.5155
+      ],
+      [
+       95.4045,
+       22.7729
+      ],
+      [
+       95.2046,
+       23.0301
+      ],
+      [
+       95.0038,
+       23.287
+      ],
+      [
+       94.8023,
+       23.5436
+      ],
+      [
+       94.6,
+       23.8
+      ],
+      [
+       94.4952,
+       23.995
+      ],
+      [
+       94.39,
+       24.19
+      ],
+      [
+       94.2203,
+       24.4201
+      ],
+      [
+       94.05,
+       24.65
+      ]
+     ]
+    },
+    "r-kohima": {
+     "active": true,
+     "line": [
+      [
+       94.92,
+       24.87
+      ],
+      [
+       94.6403,
+       24.9853
+      ],
+      [
+       94.36,
+       25.1
+      ],
+      [
+       94.2303,
+       25.3801
+      ],
+      [
+       94.1,
+       25.66
+      ]
+     ]
+    },
+    "imphal": {
+     "active": true,
+     "state": "contested"
+    },
+    "kohima": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "marianas",
+   "title": "Marianas and the Philippine Sea",
+   "time": "June-July 1944",
+   "narrative": "The Americans landed on Saipan on 15 June 1944, and Japan, treating the island as imperative to hold, committed its largest carrier force of the war, nine carriers under Ozawa plus 500 land-based aircraft, against Spruance's Fifth Fleet of 15 fleet carriers and 956 aircraft. On 19 June the Japanese air strikes were shattered in what Americans called the Great Marianas Turkey Shoot, and the clash was the largest carrier battle in history. The fighting for Saipan ended on 9 July. With the Marianas secure, American bases put the Japanese home islands within reach of the B-29 bomber.",
+   "positions": {
+    "jp-imphal": {
+     "state": "hidden"
+    },
+    "us-mar": {
+     "at": [
+      145.75,
+      15.18
+     ]
+    },
+    "jp-mobile": {
+     "at": [
+      137.0,
+      16.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-mar",
+     "type": "landing",
+     "path": [
+      [
+       167.48,
+       9.4
+      ],
+      [
+       157.0,
+       12.0
+      ],
+      [
+       145.75,
+       15.18
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jp-mobile",
+     "type": "sail",
+     "path": [
+      [
+       128.0,
+       12.0
+      ],
+      [
+       132.0,
+       14.0
+      ],
+      [
+       137.0,
+       16.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "end": {
+     "year": 1944,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     145.0,
+     17.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Battle of the Philippine Sea",
+     "wikidata": "Q504347",
+     "role": "largest carrier battle"
+    },
+    {
+     "name": "Battle of Saipan",
+     "wikidata": "Q700705",
+     "role": "landing 15 June"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-mar": {
+     "active": true,
+     "line": [
+      [
+       167.0,
+       9.0
+      ],
+      [
+       166.1739,
+       9.2615
+      ],
+      [
+       165.3465,
+       9.521
+      ],
+      [
+       164.5179,
+       9.7786
+      ],
+      [
+       163.688,
+       10.0343
+      ],
+      [
+       162.8568,
+       10.2878
+      ],
+      [
+       162.0243,
+       10.5392
+      ],
+      [
+       161.1905,
+       10.7885
+      ],
+      [
+       160.3552,
+       11.0355
+      ],
+      [
+       159.5185,
+       11.2802
+      ],
+      [
+       158.6805,
+       11.5225
+      ],
+      [
+       157.841,
+       11.7625
+      ],
+      [
+       157.0,
+       12.0
+      ],
+      [
+       156.1452,
+       12.2619
+      ],
+      [
+       155.2887,
+       12.5212
+      ],
+      [
+       154.4304,
+       12.7777
+      ],
+      [
+       153.5705,
+       13.0315
+      ],
+      [
+       152.7088,
+       13.2824
+      ],
+      [
+       151.8453,
+       13.5304
+      ],
+      [
+       150.98,
+       13.7754
+      ],
+      [
+       150.1129,
+       14.0175
+      ],
+      [
+       149.244,
+       14.2564
+      ],
+      [
+       148.3733,
+       14.4922
+      ],
+      [
+       147.5007,
+       14.7247
+      ],
+      [
+       146.6263,
+       14.954
+      ],
+      [
+       145.75,
+       15.18
+      ]
+     ]
+    },
+    "saipan": {
+     "active": true,
+     "state": "captured",
+     "held_by": "a"
+    },
+    "guam": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "leyte-gulf",
+   "title": "Leyte Gulf and the return to the Philippines",
+   "time": "October-December 1944",
+   "narrative": "After the Philippine Sea loss, and with the US Sixth Army landing on Leyte on 20 October 1944, Japan staked its remaining heavy ships against the American beachhead: four carriers, nine battleships, 14 heavy cruisers, seven light cruisers and 35 destroyers in three formations. Ozawa's largely planeless carriers drew the American carriers north and were all sunk; Nishimura's battleships were destroyed in Surigao Strait. Kurita's Center Force, with Yamato and Musashi, was to come through San Bernardino Strait; off Samar on 25 October it fell on American escort carriers, then broke off. The battle, 23-26 October, was the largest naval battle of the war, and the Japanese navy never again sailed in comparable force.",
+   "positions": {
+    "us-mar": {
+     "state": "hidden"
+    },
+    "jp-mobile": {
+     "state": "hidden"
+    },
+    "jp-leyte": {
+     "at": [
+      126.1,
+      11.7
+     ]
+    },
+    "us-leyte": {
+     "at": [
+      125.2,
+      10.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-leyte",
+     "type": "attack",
+     "path": [
+      [
+       121.8,
+       12.75
+      ],
+      [
+       122.5,
+       12.95
+      ],
+      [
+       122.9,
+       13.28
+      ],
+      [
+       123.18,
+       13.12
+      ],
+      [
+       123.3,
+       12.92
+      ],
+      [
+       123.62,
+       12.76
+      ],
+      [
+       123.85,
+       12.6
+      ],
+      [
+       124.05,
+       12.48
+      ],
+      [
+       124.24,
+       12.62
+      ],
+      [
+       124.6,
+       12.75
+      ],
+      [
+       125.4,
+       12.8
+      ],
+      [
+       126.1,
+       11.7
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "us-leyte",
+     "type": "landing",
+     "path": [
+      [
+       127.0,
+       9.0
+      ],
+      [
+       125.2,
+       10.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 10,
+    "end": {
+     "year": 1944,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     125.0,
+     11.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Battle of Leyte Gulf",
+     "wikidata": "Q308999",
+     "role": "largest naval battle"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "landing",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-leyte": {
+     "active": true,
+     "line": [
+      [
+       121.8,
+       12.75
+      ],
+      [
+       122.5,
+       12.95
+      ],
+      [
+       122.9,
+       13.28
+      ],
+      [
+       123.18,
+       13.12
+      ],
+      [
+       123.3,
+       12.92
+      ],
+      [
+       123.62,
+       12.76
+      ],
+      [
+       123.85,
+       12.6
+      ],
+      [
+       124.05,
+       12.48
+      ],
+      [
+       124.24,
+       12.62
+      ],
+      [
+       124.6,
+       12.75
+      ],
+      [
+       125.4,
+       12.8
+      ],
+      [
+       125.7507,
+       12.2502
+      ],
+      [
+       126.1,
+       11.7
+      ]
+     ]
+    },
+    "leyte": {
+     "active": true,
+     "state": "contested"
+    },
+    "guam": {
+     "state": "captured",
+     "held_by": "a"
+    },
+    "imphal": {
+     "state": "held",
+     "held_by": "a"
+    },
+    "kohima": {
+     "state": "held",
+     "held_by": "a"
+    }
+   }
+  },
+  {
+   "id": "iwo-jima",
+   "title": "Iwo Jima",
+   "time": "February-March 1945",
+   "narrative": "With the Marianas secure, B-29 crews flying 1,200 miles to Japan were ditching at sea when damaged. Iwo Jima, about halfway, was a Japanese early-warning station whose aircraft could attack the bombers and even the Marianas. Lieutenant General Kuribayashi, who took command in May 1944, turned the island into a network of bunkers, hidden guns and tunnels. US Marines landed on 19 February 1945, and the island was not secured until 26 March. The prize was emergency landing fields for B-29s, a base for P-51 escorts and air support for fleets near the home islands.",
+   "positions": {
+    "us-leyte": {
+     "state": "hidden"
+    },
+    "jp-leyte": {
+     "state": "hidden"
+    },
+    "us-iwo": {
+     "at": [
+      141.32,
+      24.78
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-iwo",
+     "type": "landing",
+     "path": [
+      [
+       145.75,
+       15.18
+      ],
+      [
+       143.5,
+       20.0
+      ],
+      [
+       141.32,
+       24.78
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 2,
+    "end": {
+     "year": 1945,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     141.0,
+     24.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Iwo Jima",
+     "wikidata": "Q180182",
+     "role": "costly assault"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-iwo": {
+     "active": true,
+     "line": [
+      [
+       145.75,
+       15.18
+      ],
+      [
+       145.383,
+       15.985
+      ],
+      [
+       145.0131,
+       16.7894
+      ],
+      [
+       144.64,
+       17.5932
+      ],
+      [
+       144.2636,
+       18.3962
+      ],
+      [
+       143.8837,
+       19.1985
+      ],
+      [
+       143.5,
+       20.0
+      ],
+      [
+       143.1467,
+       20.7986
+      ],
+      [
+       142.7897,
+       21.5965
+      ],
+      [
+       142.4287,
+       22.3937
+      ],
+      [
+       142.0636,
+       23.19
+      ],
+      [
+       141.6941,
+       23.9854
+      ],
+      [
+       141.32,
+       24.78
+      ]
+     ]
+    },
+    "iwo": {
+     "active": true,
+     "state": "captured",
+     "held_by": "a"
+    },
+    "manila": {
+     "state": "contested"
+    },
+    "leyte": {
+     "state": "captured",
+     "held_by": "a"
+    },
+    "zone": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "okinawa-borneo",
+   "title": "Okinawa and Borneo",
+   "time": "April-July 1945",
+   "narrative": "Okinawa, 340 miles from Kyushu, was to be the last step before an invasion of Japan, giving air bases and a staging area. The US Tenth Army had 183,000 troops; after a seven-day bombardment about 60,000 landed on the Hagushi beaches on 1 April 1945, meeting little resistance because General Ushijima's 75,000 to 100,000 defenders waited inland. It became the largest and bloodiest battle the Americans fought against Japan. Meanwhile Australian forces carried out the Borneo campaign from May to July, from Tarakan on 1 May to the last major amphibious assault of the war at Balikpapan on 1 July.",
+   "positions": {
+    "us-iwo": {
+     "state": "hidden"
+    },
+    "us-oki": {
+     "at": [
+      127.72,
+      26.35
+     ]
+    },
+    "aus-borneo": {
+     "at": [
+      116.83,
+      -1.27
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-oki",
+     "type": "landing",
+     "path": [
+      [
+       135.0,
+       18.0
+      ],
+      [
+       130.0,
+       22.0
+      ],
+      [
+       128.0,
+       25.0
+      ],
+      [
+       127.45,
+       25.95
+      ],
+      [
+       127.55,
+       26.35
+      ],
+      [
+       127.72,
+       26.35
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "aus-borneo",
+     "type": "landing",
+     "path": [
+      [
+       117.63,
+       3.3
+      ],
+      [
+       118.4,
+       3.0
+      ],
+      [
+       119.4,
+       1.8
+      ],
+      [
+       119.3,
+       0.6
+      ],
+      [
+       118.0,
+       -1.0
+      ],
+      [
+       117.0,
+       -1.5
+      ],
+      [
+       116.83,
+       -1.27
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "end": {
+     "year": 1945,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     122.0,
+     13.0
+    ],
+    "zoom": 3.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Okinawa",
+     "wikidata": "Q192660",
+     "role": "largest US battle against Japan"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Australia",
+     "wikidata": "Q408",
+     "role": "Borneo landings",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-oki": {
+     "active": true,
+     "line": [
+      [
+       135.0,
+       18.0
+      ],
+      [
+       134.3009,
+       18.5797
+      ],
+      [
+       133.597,
+       19.1569
+      ],
+      [
+       132.8881,
+       19.7314
+      ],
+      [
+       132.1742,
+       20.303
+      ],
+      [
+       131.455,
+       20.8717
+      ],
+      [
+       130.7303,
+       21.4374
+      ],
+      [
+       130.0,
+       22.0
+      ],
+      [
+       129.5084,
+       22.7524
+      ],
+      [
+       129.0114,
+       23.5032
+      ],
+      [
+       128.5087,
+       24.2524
+      ],
+      [
+       128.0,
+       25.0
+      ],
+      [
+       127.7261,
+       25.4753
+      ],
+      [
+       127.45,
+       25.95
+      ],
+      [
+       127.55,
+       26.35
+      ],
+      [
+       127.72,
+       26.35
+      ]
+     ]
+    },
+    "okinawa": {
+     "active": true,
+     "state": "contested"
+    },
+    "manila": {
+     "state": "captured",
+     "held_by": "a"
+    },
+    "bataan": {
+     "state": "captured",
+     "held_by": "a"
+    },
+    "rangoon": {
+     "state": "captured",
+     "held_by": "a"
+    },
+    "r-borneo": {
+     "active": true,
+     "line": [
+      [
+       117.63,
+       3.3
+      ],
+      [
+       118.4,
+       3.0
+      ],
+      [
+       118.9002,
+       2.4001
+      ],
+      [
+       119.4,
+       1.8
+      ],
+      [
+       119.35,
+       1.2
+      ],
+      [
+       119.3,
+       0.6
+      ],
+      [
+       118.8667,
+       0.0667
+      ],
+      [
+       118.4334,
+       -0.4667
+      ],
+      [
+       118.0,
+       -1.0
+      ],
+      [
+       117.5,
+       -1.25
+      ],
+      [
+       117.0,
+       -1.5
+      ],
+      [
+       116.83,
+       -1.27
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bombs-manchuria",
+   "title": "Atomic bombs and the Soviet invasion",
+   "time": "6-9 August 1945",
+   "narrative": "On 6 August 1945 the United States dropped an atomic bomb on Hiroshima, the first nuclear attack in history, and on 9 August a second on Nagasaki. Estimates of the direct death toll from the two bombings run from 140,000 to 240,000 or more. The same day, 9 August, the Soviet Union invaded Manchuria, ending its neutrality. Together with months of air and naval attack, the shocks transformed Japanese decision-making. The necessity of the bombs has long been debated: critics argue that blockade and incendiary bombing had already made an invasion, and so the bombs, unnecessary; other scholars that the bombs shocked the government into surrender and spared Japan a far costlier end.",
+   "positions": {
+    "us-oki": {
+     "state": "hidden"
+    },
+    "aus-borneo": {
+     "state": "hidden"
+    },
+    "sov-army": {
+     "at": [
+      123.43,
+      41.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sov-army",
+     "type": "advance",
+     "path": [
+      [
+       131.0,
+       43.0
+      ],
+      [
+       127.0,
+       45.0
+      ],
+      [
+       125.3,
+       43.9
+      ],
+      [
+       123.43,
+       41.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 8,
+    "end": {
+     "year": 1945,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     130.0,
+     38.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Soviet invasion of Manchuria",
+     "wikidata": "Q6165880",
+     "role": "9 August onwards"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "bombing",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "invader",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "target",
+     "show": true
+    }
+   ],
+   "features": {
+    "okinawa": {
+     "state": "captured",
+     "held_by": "a"
+    },
+    "hiroshima": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "nagasaki": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "r-sov": {
+     "active": true,
+     "line": [
+      [
+       131.0,
+       43.0
+      ],
+      [
+       130.612,
+       43.2062
+      ],
+      [
+       130.2214,
+       43.411
+      ],
+      [
+       129.8282,
+       43.6145
+      ],
+      [
+       129.4323,
+       43.8167
+      ],
+      [
+       129.0337,
+       44.0174
+      ],
+      [
+       128.6324,
+       44.2168
+      ],
+      [
+       128.2285,
+       44.4148
+      ],
+      [
+       127.8217,
+       44.6113
+      ],
+      [
+       127.4122,
+       44.8064
+      ],
+      [
+       127.0,
+       45.0
+      ],
+      [
+       126.6548,
+       44.782
+      ],
+      [
+       126.3123,
+       44.563
+      ],
+      [
+       125.9723,
+       44.343
+      ],
+      [
+       125.6349,
+       44.122
+      ],
+      [
+       125.3,
+       43.9
+      ],
+      [
+       125.025,
+       43.6019
+      ],
+      [
+       124.7526,
+       43.3031
+      ],
+      [
+       124.483,
+       43.0037
+      ],
+      [
+       124.2159,
+       42.7037
+      ],
+      [
+       123.9514,
+       42.4031
+      ],
+      [
+       123.6895,
+       42.1018
+      ],
+      [
+       123.43,
+       41.8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "surrender",
+   "title": "Surrender in Tokyo Bay",
+   "time": "15 August - 2 September 1945",
+   "narrative": "On 10 August Prime Minister Suzuki's cabinet decided to accept the Potsdam terms on one condition, the Emperor's prerogative. After an intentionally ambiguous American reply, Hirohito broadcast the rescript of surrender at noon on 15 August, which English-speaking countries mark as V-J Day. The formal Instrument of Surrender was signed on 2 September 1945, and MacArthur accepted it as Supreme Commander for the Allied Powers. He then oversaw the occupation of Japan, which lasted until the Treaty of San Francisco took effect in April 1952. Japan lost its empire: the Allies took back its conquests, and Korea and Taiwan were detached.",
+   "positions": {
+    "sov-army": {
+     "state": "hidden"
+    },
+    "us-tokyo": {
+     "at": [
+      139.85,
+      35.47
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-tokyo",
+     "type": "sail",
+     "path": [
+      [
+       150.0,
+       33.0
+      ],
+      [
+       145.0,
+       34.0
+      ],
+      [
+       140.0,
+       34.75
+      ],
+      [
+       139.75,
+       35.15
+      ],
+      [
+       139.85,
+       35.47
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 8,
+    "day": 15,
+    "end": {
+     "year": 1945,
+     "month": 9,
+     "day": 2
+    }
+   },
+   "camera": {
+    "center": [
+     140.0,
+     35.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Occupation of Japan",
+     "wikidata": "Q696251",
+     "role": "what followed",
+     "show": false
+    },
+    {
+     "name": "Hirohito",
+     "wikidata": "Q34479",
+     "role": "broadcast the surrender"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "surrendered",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "occupier",
+     "show": true
+    }
+   ],
+   "features": {
+    "tokyo": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

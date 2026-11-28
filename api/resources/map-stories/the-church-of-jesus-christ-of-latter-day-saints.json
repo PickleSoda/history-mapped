@@ -1,0 +1,3686 @@
+{
+ "schema": 3,
+ "slug": "the-church-of-jesus-christ-of-latter-day-saints",
+ "kind": "migration",
+ "entity": {
+  "name": "The Church of Jesus Christ of Latter-day Saints",
+  "wikidata": "Q42504"
+ },
+ "title": "From New York to the Salt Lake Valley: the Latter-day Saint gathering, 1830-1869",
+ "date_label": "1830–1869",
+ "year": 1830,
+ "period": {
+  "start": {
+   "year": 1830,
+   "month": 4
+  },
+  "end": {
+   "year": 1869,
+   "month": 5
+  }
+ },
+ "camera": {
+  "center": [
+   -95.0,
+   41.0
+  ],
+  "zoom": 3.8
+ },
+ "intro": "Joseph Smith organized his church in western New York on 6 April 1830, and for the next four decades its members moved from one gathering place to another. They went to Kirtland in Ohio in 1831, to Jackson County and then northern Missouri, where violence drove them out in 1833 and again in 1838, and then to Nauvoo in Illinois from 1839. After Smith was killed in 1844, Brigham Young led most of the church west to Winter Quarters and in 1847 to the Salt Lake Valley. About 80,000 settlers reached Utah between 1847 and 1869, when the transcontinental railway ended the wagon and handcart trail. The map follows the main body, the Missouri groups, the vanguard, the handcarts and the army.",
+ "outcome": "By 1869 the church had a base in the Great Basin and a settled Utah Territory, and the railway had replaced the trail.",
+ "uncertainty": "Every overland line between named stops is reconstructed: the Fayette to Kirtland route via Buffalo and Erie, the Kirtland to Missouri roads of Zion's Camp and the 1838 migration, the track across Iowa, the Platte route and the handcart and army paths, all marked conjectural. The Mormon settlement areas in Caldwell County and Utah are hulls round named towns, not surveyed boundaries. Mountain Meadows rests on a rough OSM point. The size of the Iowa and Missouri groups at each date is not given and units mark main bodies only; population figures follow the sources' rounding. Accounts of Winter Quarters differ (about 2,500 people and more than 800 cabins, or an estimated 3,500 in 700 dwellings), the first arrival at the Missouri in 1846 is dated 13 or 14 June, and how Smith escaped custody in 1839 is uncertain: John Whitmer suggested a bribe. The handcart route drawn is the 1856 one from Iowa City, and the Clay County refugees are drawn at its seat, Liberty.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Migration route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Armed expedition or column",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Area of Latter-day Saint settlement",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "The Church of Jesus Christ of Latter-day Saints — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints",
+   "kind": "web"
+  },
+  {
+   "title": "Mormon Trail — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mormon_Trail",
+   "kind": "web"
+  },
+  {
+   "title": "1838 Mormon War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1838_Mormon_War",
+   "kind": "web"
+  },
+  {
+   "title": "Zion's Camp — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zion%27s_Camp",
+   "kind": "web"
+  },
+  {
+   "title": "Joseph Smith — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Smith",
+   "kind": "web"
+  },
+  {
+   "title": "Winter Quarters (North Omaha, Nebraska) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Winter_Quarters_(North_Omaha,_Nebraska)",
+   "kind": "web"
+  },
+  {
+   "title": "Mormon handcart pioneers — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mormon_handcart_pioneers",
+   "kind": "web"
+  },
+  {
+   "title": "Utah War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Utah_War",
+   "kind": "web"
+  },
+  {
+   "title": "Promontory, Utah — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Promontory,_Utah",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "saints",
+   "name": "Latter-day Saints",
+   "color": "#1d4ed8"
+  },
+  {
+   "id": "mo",
+   "name": "Missouri authorities and militia",
+   "color": "#b91c1c"
+  },
+  {
+   "id": "us",
+   "name": "United States Army",
+   "color": "#92400e"
+  }
+ ],
+ "units": [
+  {
+   "id": "church",
+   "side": "saints",
+   "kind": "group",
+   "label": "Church main body"
+  },
+  {
+   "id": "missouri",
+   "side": "saints",
+   "kind": "group",
+   "label": "Saints in Missouri"
+  },
+  {
+   "id": "zion",
+   "side": "saints",
+   "kind": "expedition",
+   "label": "Zion's Camp"
+  },
+  {
+   "id": "pioneers",
+   "side": "saints",
+   "kind": "group",
+   "label": "Vanguard company, 1847"
+  },
+  {
+   "id": "handcarts",
+   "side": "saints",
+   "kind": "caravan",
+   "label": "Handcart companies"
+  },
+  {
+   "id": "army",
+   "side": "us",
+   "kind": "army",
+   "label": "US Army column"
+  }
+ ],
+ "features": [
+  {
+   "id": "palmyra",
+   "kind": "town",
+   "label": "Palmyra",
+   "at": [
+    -77.232,
+    43.064
+   ],
+   "active": false,
+   "entity": {
+    "name": "Palmyra, New York"
+   }
+  },
+  {
+   "id": "fayette",
+   "kind": "town",
+   "label": "Fayette",
+   "at": [
+    -76.809,
+    42.814
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fayette",
+    "wikidata": "Q3359142"
+   }
+  },
+  {
+   "id": "kirtland",
+   "kind": "town",
+   "label": "Kirtland",
+   "at": [
+    -81.362,
+    41.629
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kirtland, Ohio",
+    "wikidata": "Q932039"
+   }
+  },
+  {
+   "id": "independence",
+   "kind": "town",
+   "label": "Independence",
+   "at": [
+    -94.414,
+    39.092
+   ],
+   "active": false,
+   "entity": {
+    "name": "Independence",
+    "wikidata": "Q24603"
+   }
+  },
+  {
+   "id": "liberty",
+   "kind": "town",
+   "label": "Liberty",
+   "at": [
+    -94.419,
+    39.246
+   ],
+   "active": false,
+   "entity": {
+    "name": "Liberty, Missouri"
+   }
+  },
+  {
+   "id": "farwest",
+   "kind": "town",
+   "label": "Far West",
+   "at": [
+    -94.132,
+    39.671
+   ],
+   "active": false,
+   "entity": {
+    "name": "Far West, Missouri"
+   }
+  },
+  {
+   "id": "hauns",
+   "kind": "site",
+   "label": "Haun's Mill, 1838",
+   "at": [
+    -93.839,
+    39.67
+   ],
+   "entity": {
+    "name": "Haun's Mill massacre",
+    "wikidata": "Q1034431"
+   },
+   "active": false
+  },
+  {
+   "id": "quincy",
+   "kind": "town",
+   "label": "Quincy",
+   "at": [
+    -91.41,
+    39.936
+   ],
+   "active": false,
+   "entity": {
+    "name": "Quincy, Illinois"
+   }
+  },
+  {
+   "id": "nauvoo",
+   "kind": "city",
+   "label": "Nauvoo",
+   "at": [
+    -91.382,
+    40.55
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nauvoo",
+    "wikidata": "Q576110"
+   }
+  },
+  {
+   "id": "carthage",
+   "kind": "site",
+   "label": "Carthage",
+   "at": [
+    -91.136,
+    40.416
+   ],
+   "active": false,
+   "entity": {
+    "name": "Carthage, Illinois"
+   }
+  },
+  {
+   "id": "pisgah",
+   "kind": "village",
+   "label": "Mount Pisgah",
+   "at": [
+    -94.101,
+    41.05
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mount Pisgah"
+   }
+  },
+  {
+   "id": "garden",
+   "kind": "village",
+   "label": "Garden Grove",
+   "at": [
+    -93.607,
+    40.827
+   ],
+   "active": false,
+   "entity": {
+    "name": "Garden Grove"
+   }
+  },
+  {
+   "id": "kanesville",
+   "kind": "town",
+   "label": "Kanesville",
+   "at": [
+    -95.852,
+    41.259
+   ],
+   "active": false,
+   "entity": {
+    "name": "Council Bluffs"
+   }
+  },
+  {
+   "id": "winterq",
+   "kind": "town",
+   "label": "Winter Quarters",
+   "at": [
+    -95.966,
+    41.334
+   ],
+   "active": false,
+   "entity": {
+    "name": "Winter Quarters"
+   }
+  },
+  {
+   "id": "laramie",
+   "kind": "town",
+   "label": "Fort Laramie",
+   "at": [
+    -104.518,
+    42.213
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Laramie"
+   }
+  },
+  {
+   "id": "bridger",
+   "kind": "town",
+   "label": "Fort Bridger",
+   "at": [
+    -110.392,
+    41.317
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Bridger"
+   }
+  },
+  {
+   "id": "slc",
+   "kind": "city",
+   "label": "Salt Lake City",
+   "at": [
+    -111.887,
+    40.76
+   ],
+   "active": false,
+   "entity": {
+    "name": "Salt Lake City",
+    "wikidata": "Q23337"
+   }
+  },
+  {
+   "id": "meadows",
+   "kind": "site",
+   "label": "Mountain Meadows, 1857",
+   "at": [
+    -113.634,
+    37.497
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mountain Meadows"
+   }
+  },
+  {
+   "id": "promontory",
+   "kind": "site",
+   "label": "Promontory Summit, 1869",
+   "at": [
+    -112.548,
+    41.619
+   ],
+   "entity": {
+    "name": "Promontory Summit",
+    "wikidata": "Q96771787"
+   },
+   "active": false
+  },
+  {
+   "id": "route-ohio",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Fayette to Kirtland, 1831",
+   "line": [
+    [
+     -76.809,
+     42.814
+    ],
+    [
+     -77.2228,
+     42.8322
+    ],
+    [
+     -77.6368,
+     42.8489
+    ],
+    [
+     -78.051,
+     42.8641
+    ],
+    [
+     -78.4654,
+     42.8778
+    ],
+    [
+     -78.88,
+     42.89
+    ],
+    [
+     -79.1827,
+     42.7012
+    ],
+    [
+     -79.4836,
+     42.5116
+    ],
+    [
+     -79.7827,
+     42.3212
+    ],
+    [
+     -80.08,
+     42.13
+    ],
+    [
+     -80.5096,
+     41.9646
+    ],
+    [
+     -80.9369,
+     41.7976
+    ],
+    [
+     -81.362,
+     41.629
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-zion",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Zion's Camp, 1834",
+   "line": [
+    [
+     -81.362,
+     41.629
+    ],
+    [
+     -81.6408,
+     41.3525
+    ],
+    [
+     -81.9172,
+     41.0753
+    ],
+    [
+     -82.1913,
+     40.7974
+    ],
+    [
+     -82.4631,
+     40.5189
+    ],
+    [
+     -82.7327,
+     40.2398
+    ],
+    [
+     -83.0,
+     39.96
+    ],
+    [
+     -83.4524,
+     39.9381
+    ],
+    [
+     -83.9046,
+     39.9145
+    ],
+    [
+     -84.3564,
+     39.8891
+    ],
+    [
+     -84.8079,
+     39.8619
+    ],
+    [
+     -85.259,
+     39.833
+    ],
+    [
+     -85.7097,
+     39.8024
+    ],
+    [
+     -86.16,
+     39.77
+    ],
+    [
+     -86.596,
+     39.7795
+    ],
+    [
+     -87.0321,
+     39.7873
+    ],
+    [
+     -87.4683,
+     39.7935
+    ],
+    [
+     -87.9046,
+     39.7981
+    ],
+    [
+     -88.3409,
+     39.801
+    ],
+    [
+     -88.7773,
+     39.8023
+    ],
+    [
+     -89.2137,
+     39.802
+    ],
+    [
+     -89.65,
+     39.8
+    ],
+    [
+     -90.0804,
+     39.7799
+    ],
+    [
+     -90.5106,
+     39.7582
+    ],
+    [
+     -90.9404,
+     39.7349
+    ],
+    [
+     -91.37,
+     39.71
+    ],
+    [
+     -91.7775,
+     39.7096
+    ],
+    [
+     -92.1851,
+     39.7078
+    ],
+    [
+     -92.5926,
+     39.7046
+    ],
+    [
+     -93.0,
+     39.7
+    ],
+    [
+     -93.3565,
+     39.5881
+    ],
+    [
+     -93.7118,
+     39.4752
+    ],
+    [
+     -94.066,
+     39.3611
+    ],
+    [
+     -94.419,
+     39.246
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-mo",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Kirtland to Far West, 1838",
+   "line": [
+    [
+     -81.362,
+     41.629
+    ],
+    [
+     -81.6408,
+     41.3525
+    ],
+    [
+     -81.9172,
+     41.0753
+    ],
+    [
+     -82.1913,
+     40.7974
+    ],
+    [
+     -82.4631,
+     40.5189
+    ],
+    [
+     -82.7327,
+     40.2398
+    ],
+    [
+     -83.0,
+     39.96
+    ],
+    [
+     -83.4524,
+     39.9381
+    ],
+    [
+     -83.9046,
+     39.9145
+    ],
+    [
+     -84.3564,
+     39.8891
+    ],
+    [
+     -84.8079,
+     39.8619
+    ],
+    [
+     -85.259,
+     39.833
+    ],
+    [
+     -85.7097,
+     39.8024
+    ],
+    [
+     -86.16,
+     39.77
+    ],
+    [
+     -86.596,
+     39.7795
+    ],
+    [
+     -87.0321,
+     39.7873
+    ],
+    [
+     -87.4683,
+     39.7935
+    ],
+    [
+     -87.9046,
+     39.7981
+    ],
+    [
+     -88.3409,
+     39.801
+    ],
+    [
+     -88.7773,
+     39.8023
+    ],
+    [
+     -89.2137,
+     39.802
+    ],
+    [
+     -89.65,
+     39.8
+    ],
+    [
+     -90.0576,
+     39.79
+    ],
+    [
+     -90.4651,
+     39.7785
+    ],
+    [
+     -90.8724,
+     39.7657
+    ],
+    [
+     -91.2796,
+     39.7514
+    ],
+    [
+     -91.6866,
+     39.7357
+    ],
+    [
+     -92.0934,
+     39.7185
+    ],
+    [
+     -92.5,
+     39.7
+    ],
+    [
+     -92.9081,
+     39.6949
+    ],
+    [
+     -93.3162,
+     39.6884
+    ],
+    [
+     -93.7241,
+     39.6804
+    ],
+    [
+     -94.132,
+     39.671
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-ill",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Far West to Nauvoo, 1839",
+   "line": [
+    [
+     -94.132,
+     39.671
+    ],
+    [
+     -93.7548,
+     39.6819
+    ],
+    [
+     -93.3774,
+     39.6916
+    ],
+    [
+     -93.0,
+     39.7
+    ],
+    [
+     -92.5926,
+     39.7046
+    ],
+    [
+     -92.1851,
+     39.7078
+    ],
+    [
+     -91.7775,
+     39.7096
+    ],
+    [
+     -91.37,
+     39.71
+    ],
+    [
+     -91.41,
+     39.936
+    ],
+    [
+     -91.3961,
+     40.243
+    ],
+    [
+     -91.382,
+     40.55
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-iowa",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Nauvoo to Winter Quarters, 1846",
+   "line": [
+    [
+     -91.382,
+     40.55
+    ],
+    [
+     -91.6872,
+     40.6341
+    ],
+    [
+     -91.9932,
+     40.7175
+    ],
+    [
+     -92.3,
+     40.8
+    ],
+    [
+     -92.7355,
+     40.8106
+    ],
+    [
+     -93.1712,
+     40.8196
+    ],
+    [
+     -93.607,
+     40.827
+    ],
+    [
+     -93.8536,
+     40.9388
+    ],
+    [
+     -94.101,
+     41.05
+    ],
+    [
+     -94.5377,
+     41.1047
+    ],
+    [
+     -94.9751,
+     41.1578
+    ],
+    [
+     -95.4132,
+     41.2092
+    ],
+    [
+     -95.852,
+     41.259
+    ],
+    [
+     -95.966,
+     41.334
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-platte",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "The Mormon Trail, 1847",
+   "line": [
+    [
+     -95.966,
+     41.334
+    ],
+    [
+     -96.4241,
+     41.3532
+    ],
+    [
+     -96.8825,
+     41.3706
+    ],
+    [
+     -97.3412,
+     41.3862
+    ],
+    [
+     -97.8,
+     41.4
+    ],
+    [
+     -98.2338,
+     41.3954
+    ],
+    [
+     -98.6676,
+     41.3892
+    ],
+    [
+     -99.1012,
+     41.3813
+    ],
+    [
+     -99.5348,
+     41.3718
+    ],
+    [
+     -99.9682,
+     41.3607
+    ],
+    [
+     -100.4014,
+     41.348
+    ],
+    [
+     -100.8345,
+     41.3336
+    ],
+    [
+     -101.2674,
+     41.3176
+    ],
+    [
+     -101.7,
+     41.3
+    ],
+    [
+     -102.1101,
+     41.4032
+    ],
+    [
+     -102.5214,
+     41.5049
+    ],
+    [
+     -102.9341,
+     41.6052
+    ],
+    [
+     -103.348,
+     41.704
+    ],
+    [
+     -103.7359,
+     41.875
+    ],
+    [
+     -104.1259,
+     42.0447
+    ],
+    [
+     -104.518,
+     42.213
+    ],
+    [
+     -104.9522,
+     42.264
+    ],
+    [
+     -105.387,
+     42.3133
+    ],
+    [
+     -105.8226,
+     42.3609
+    ],
+    [
+     -106.2588,
+     42.4069
+    ],
+    [
+     -106.6956,
+     42.4513
+    ],
+    [
+     -107.133,
+     42.494
+    ],
+    [
+     -107.5789,
+     42.4656
+    ],
+    [
+     -108.0244,
+     42.4354
+    ],
+    [
+     -108.4694,
+     42.4036
+    ],
+    [
+     -108.914,
+     42.37
+    ],
+    [
+     -109.2135,
+     42.1609
+    ],
+    [
+     -109.511,
+     41.9511
+    ],
+    [
+     -109.8066,
+     41.7405
+    ],
+    [
+     -110.1003,
+     41.5291
+    ],
+    [
+     -110.392,
+     41.317
+    ],
+    [
+     -110.6813,
+     41.2589
+    ],
+    [
+     -110.97,
+     41.2
+    ],
+    [
+     -111.2,
+     41.12
+    ],
+    [
+     -111.443,
+     40.977
+    ],
+    [
+     -111.498,
+     41.016
+    ],
+    [
+     -111.655,
+     40.829
+    ],
+    [
+     -111.887,
+     40.76
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-hand",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Handcart route from Iowa City, 1856",
+   "line": [
+    [
+     -91.53,
+     41.661
+    ],
+    [
+     -91.9443,
+     41.6518
+    ],
+    [
+     -92.3585,
+     41.6411
+    ],
+    [
+     -92.7725,
+     41.6289
+    ],
+    [
+     -93.1863,
+     41.6152
+    ],
+    [
+     -93.6,
+     41.6
+    ],
+    [
+     -94.0523,
+     41.5353
+    ],
+    [
+     -94.5036,
+     41.4689
+    ],
+    [
+     -94.954,
+     41.4007
+    ],
+    [
+     -95.4035,
+     41.3307
+    ],
+    [
+     -95.852,
+     41.259
+    ],
+    [
+     -95.966,
+     41.334
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-army",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "US Army column, 1857–58",
+   "line": [
+    [
+     -94.925,
+     39.36
+    ],
+    [
+     -95.3255,
+     39.4954
+    ],
+    [
+     -95.7276,
+     39.6293
+    ],
+    [
+     -96.1313,
+     39.7619
+    ],
+    [
+     -96.5365,
+     39.8931
+    ],
+    [
+     -96.9432,
+     40.0228
+    ],
+    [
+     -97.3515,
+     40.1512
+    ],
+    [
+     -97.7614,
+     40.2781
+    ],
+    [
+     -98.1727,
+     40.4035
+    ],
+    [
+     -98.5856,
+     40.5275
+    ],
+    [
+     -99.0,
+     40.65
+    ],
+    [
+     -99.4463,
+     40.7627
+    ],
+    [
+     -99.8941,
+     40.8736
+    ],
+    [
+     -100.3433,
+     40.9829
+    ],
+    [
+     -100.7941,
+     41.0903
+    ],
+    [
+     -101.2463,
+     41.1961
+    ],
+    [
+     -101.7,
+     41.3
+    ],
+    [
+     -102.0977,
+     41.4346
+    ],
+    [
+     -102.497,
+     41.5679
+    ],
+    [
+     -102.8979,
+     41.6997
+    ],
+    [
+     -103.3005,
+     41.8302
+    ],
+    [
+     -103.7047,
+     41.9592
+    ],
+    [
+     -104.1105,
+     42.0868
+    ],
+    [
+     -104.518,
+     42.213
+    ],
+    [
+     -104.9522,
+     42.264
+    ],
+    [
+     -105.387,
+     42.3133
+    ],
+    [
+     -105.8226,
+     42.3609
+    ],
+    [
+     -106.2588,
+     42.4069
+    ],
+    [
+     -106.6956,
+     42.4513
+    ],
+    [
+     -107.133,
+     42.494
+    ],
+    [
+     -107.5789,
+     42.4656
+    ],
+    [
+     -108.0244,
+     42.4354
+    ],
+    [
+     -108.4694,
+     42.4036
+    ],
+    [
+     -108.914,
+     42.37
+    ],
+    [
+     -109.2135,
+     42.1609
+    ],
+    [
+     -109.511,
+     41.9511
+    ],
+    [
+     -109.8066,
+     41.7405
+    ],
+    [
+     -110.1003,
+     41.5291
+    ],
+    [
+     -110.392,
+     41.317
+    ],
+    [
+     -110.6813,
+     41.2589
+    ],
+    [
+     -110.97,
+     41.2
+    ],
+    [
+     -111.2,
+     41.12
+    ],
+    [
+     -111.443,
+     40.977
+    ],
+    [
+     -111.498,
+     41.016
+    ],
+    [
+     -111.655,
+     40.829
+    ],
+    [
+     -111.887,
+     40.76
+    ],
+    [
+     -111.9904,
+     40.5105
+    ],
+    [
+     -112.093,
+     40.261
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "saints-mo",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Mormon settlement in Caldwell County, 1838",
+   "area": [
+    [
+     -93.8377,
+     39.8319
+    ],
+    [
+     -93.7209,
+     39.804
+    ],
+    [
+     -93.644,
+     39.7309
+    ],
+    [
+     -93.6454,
+     39.607
+    ],
+    [
+     -93.7234,
+     39.5348
+    ],
+    [
+     -93.8403,
+     39.5081
+    ],
+    [
+     -94.1735,
+     39.5123
+    ],
+    [
+     -94.307,
+     39.5813
+    ],
+    [
+     -94.3382,
+     39.7028
+    ],
+    [
+     -94.2486,
+     39.8058
+    ],
+    [
+     -94.1314,
+     39.8329
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "saints"
+  },
+  {
+   "id": "saints-ut",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Mormon settlement in Utah",
+   "area": [
+    [
+     -112.2068,
+     41.1954
+    ],
+    [
+     -112.1852,
+     41.2986
+    ],
+    [
+     -112.0482,
+     41.39
+    ],
+    [
+     -111.9091,
+     41.3939
+    ],
+    [
+     -111.7632,
+     41.3105
+    ],
+    [
+     -111.65,
+     40.7487
+    ],
+    [
+     -111.6983,
+     40.6509
+    ],
+    [
+     -111.7677,
+     40.6045
+    ],
+    [
+     -111.9474,
+     40.5861
+    ],
+    [
+     -112.0919,
+     40.6693
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "saints"
+  }
+ ],
+ "steps": [
+  {
+   "id": "organized",
+   "title": "A church organized in western New York",
+   "time": "April 1830",
+   "narrative": "On 6 April 1830 Joseph Smith formally organized the Church of Christ in western New York, in the Palmyra and Fayette country where the Book of Mormon, which he said he had translated from golden plates, had just been published. The first converts were drawn partly by that book. The movement grew out of the religious ferment of the Second Great Awakening, and Smith already thought of a New Jerusalem, called Zion, to be built somewhere in North America. From this small rural base the story begins.",
+   "positions": {
+    "church": {
+     "at": [
+      -76.809,
+      42.814
+     ]
+    }
+   },
+   "date": {
+    "year": 1830,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     -77.5,
+     43.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Joseph Smith",
+     "wikidata": "Q47102",
+     "role": "founder"
+    },
+    {
+     "name": "The Church of Jesus Christ of Latter-day Saints",
+     "wikidata": "Q42504",
+     "role": "the church"
+    }
+   ],
+   "features": {
+    "palmyra": {
+     "active": true
+    },
+    "fayette": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "kirtland",
+   "title": "Gathering at Kirtland and a claim on Jackson County",
+   "time": "1831",
+   "narrative": "In 1831 the church moved to Kirtland, Ohio, which became its headquarters for the next several years. The same year Smith began planting an outpost in Jackson County, Missouri, where he meant to move the headquarters in time and to build Zion; in August he named Independence its centre place. The church was now split between a base in Ohio and a distant settlement in western Missouri, and that split set the pattern of the following decade: new converts gathering to one place after another.",
+   "positions": {
+    "church": {
+     "at": [
+      -81.362,
+      41.629
+     ]
+    },
+    "missouri": {
+     "at": [
+      -94.414,
+      39.092
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "church",
+     "type": "migrate",
+     "path": [
+      [
+       -76.809,
+       42.814
+      ],
+      [
+       -78.88,
+       42.89
+      ],
+      [
+       -80.08,
+       42.13
+      ],
+      [
+       -81.362,
+       41.629
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1831
+   },
+   "camera": {
+    "center": [
+     -87.0,
+     40.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Ohio",
+     "wikidata": "Q1397",
+     "role": "home of the Kirtland headquarters",
+     "show": true
+    },
+    {
+     "name": "Missouri",
+     "wikidata": "Q1581",
+     "role": "site of the planned Zion",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-ohio": {
+     "active": true,
+     "line": [
+      [
+       -76.809,
+       42.814
+      ],
+      [
+       -77.2228,
+       42.8322
+      ],
+      [
+       -77.6368,
+       42.8489
+      ],
+      [
+       -78.051,
+       42.8641
+      ],
+      [
+       -78.4654,
+       42.8778
+      ],
+      [
+       -78.88,
+       42.89
+      ],
+      [
+       -79.1827,
+       42.7012
+      ],
+      [
+       -79.4836,
+       42.5116
+      ],
+      [
+       -79.7827,
+       42.3212
+      ],
+      [
+       -80.08,
+       42.13
+      ],
+      [
+       -80.5096,
+       41.9646
+      ],
+      [
+       -80.9369,
+       41.7976
+      ],
+      [
+       -81.362,
+       41.629
+      ]
+     ]
+    },
+    "kirtland": {
+     "active": true
+    },
+    "independence": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "jackson",
+   "title": "Expelled from Jackson County",
+   "time": "1833",
+   "narrative": "In 1833 Missouri settlers violently expelled the Latter Day Saints from Jackson County. The refugees found shelter in the neighbouring counties, especially Clay County, to the north. The loss struck at the heart of the church's hope for Zion. It also set up a conflict that would recur: a gathering of believers in one county, a hostile reaction from older settlers, and state officials on the settlers' side, among them the lieutenant governor, Lilburn Boggs.",
+   "positions": {
+    "missouri": {
+     "at": [
+      -94.419,
+      39.246
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "missouri",
+     "type": "retreat",
+     "path": [
+      [
+       -94.414,
+       39.092
+      ],
+      [
+       -94.419,
+       39.246
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1833,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     -87.5,
+     40.5
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Missouri",
+     "wikidata": "Q1581",
+     "role": "state where the settlers drove them out",
+     "show": true
+    }
+   ],
+   "features": {
+    "independence": {
+     "state": "contested"
+    },
+    "liberty": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "zion",
+   "title": "Zion's Camp marches west",
+   "time": "May to July 1834",
+   "narrative": "In May and June 1834 Smith led an expedition from Kirtland to Clay County, Missouri, to win back the land in Jackson County. Local militias formed and outnumbered his men, and Smith dictated another revelation saying that the church was not yet worthy to redeem Zion. The camp was disbanded on 25 July 1834 during a cholera epidemic, and most survivors went back to Ohio. It did not regain the land, but it formed a core of leaders who would reappear in later years.",
+   "positions": {
+    "zion": {
+     "at": [
+      -94.419,
+      39.246
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "zion",
+     "type": "march",
+     "path": [
+      [
+       -81.362,
+       41.629
+      ],
+      [
+       -83.0,
+       39.96
+      ],
+      [
+       -86.16,
+       39.77
+      ],
+      [
+       -89.65,
+       39.8
+      ],
+      [
+       -91.37,
+       39.71
+      ],
+      [
+       -93.0,
+       39.7
+      ],
+      [
+       -94.419,
+       39.246
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1834,
+    "month": 5,
+    "end": {
+     "year": 1834,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -88.0,
+     40.2
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Joseph Smith",
+     "wikidata": "Q47102",
+     "role": "leader of the expedition"
+    }
+   ],
+   "features": {
+    "route-zion": {
+     "active": true,
+     "line": [
+      [
+       -81.362,
+       41.629
+      ],
+      [
+       -81.6408,
+       41.3525
+      ],
+      [
+       -81.9172,
+       41.0753
+      ],
+      [
+       -82.1913,
+       40.7974
+      ],
+      [
+       -82.4631,
+       40.5189
+      ],
+      [
+       -82.7327,
+       40.2398
+      ],
+      [
+       -83.0,
+       39.96
+      ],
+      [
+       -83.4524,
+       39.9381
+      ],
+      [
+       -83.9046,
+       39.9145
+      ],
+      [
+       -84.3564,
+       39.8891
+      ],
+      [
+       -84.8079,
+       39.8619
+      ],
+      [
+       -85.259,
+       39.833
+      ],
+      [
+       -85.7097,
+       39.8024
+      ],
+      [
+       -86.16,
+       39.77
+      ],
+      [
+       -86.596,
+       39.7795
+      ],
+      [
+       -87.0321,
+       39.7873
+      ],
+      [
+       -87.4683,
+       39.7935
+      ],
+      [
+       -87.9046,
+       39.7981
+      ],
+      [
+       -88.3409,
+       39.801
+      ],
+      [
+       -88.7773,
+       39.8023
+      ],
+      [
+       -89.2137,
+       39.802
+      ],
+      [
+       -89.65,
+       39.8
+      ],
+      [
+       -90.0804,
+       39.7799
+      ],
+      [
+       -90.5106,
+       39.7582
+      ],
+      [
+       -90.9404,
+       39.7349
+      ],
+      [
+       -91.37,
+       39.71
+      ],
+      [
+       -91.7775,
+       39.7096
+      ],
+      [
+       -92.1851,
+       39.7078
+      ],
+      [
+       -92.5926,
+       39.7046
+      ],
+      [
+       -93.0,
+       39.7
+      ],
+      [
+       -93.3565,
+       39.5881
+      ],
+      [
+       -93.7118,
+       39.4752
+      ],
+      [
+       -94.066,
+       39.3611
+      ],
+      [
+       -94.419,
+       39.246
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "temple",
+   "title": "The Kirtland Temple and the crash",
+   "time": "1836 to early 1838",
+   "narrative": "Back in Ohio the church flourished. It built the Kirtland Temple, whose 1836 dedication was likened by members to Pentecost, and Smith published new revelations. Then, in 1837, the collapse of the church's financial ventures in Kirtland set off a scandal and widespread defections, and the Ohio headquarters broke up. A wave of Saints headed for northern Missouri, where the state had created Caldwell County in 1836 as a refuge, with Far West as its seat; Mormons had already been buying land there.",
+   "positions": {
+    "zion": {
+     "state": "hidden"
+    },
+    "missouri": {
+     "at": [
+      -94.132,
+      39.671
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "missouri",
+     "type": "migrate",
+     "path": [
+      [
+       -94.419,
+       39.246
+      ],
+      [
+       -94.132,
+       39.671
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -81.181525,
+      41.494102
+     ],
+     "text": "Kirtland Temple, dedicated 1836",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1836,
+    "end": {
+     "year": 1838,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -88.0,
+     40.5
+    ],
+    "zoom": 4.5
+   },
+   "entities": [
+    {
+     "name": "Ohio",
+     "wikidata": "Q1397",
+     "role": "Kirtland headquarters",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-zion": {
+     "active": false
+    },
+    "liberty": {
+     "state": "held"
+    },
+    "farwest": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "war",
+   "title": "The Missouri Mormon War",
+   "time": "August to November 1838",
+   "narrative": "Smith regrouped at Far West in 1838. After an election-day brawl at Gallatin on 6 August, vigilantes besieged De Witt and the Mormons raided Daviess County. Governor Lilburn Boggs ordered them exterminated or driven from the state, and some 2,500 troops closed round Caldwell County. On 30 October a militia and mob attacked Haun's Mill and killed 17 Mormons, the bloodiest event of the war. The Saints surrendered at Far West on 1 November, and Smith was jailed at Liberty.",
+   "positions": {
+    "missouri": {
+     "state": "hidden"
+    },
+    "church": {
+     "at": [
+      -94.132,
+      39.671
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "church",
+     "type": "migrate",
+     "path": [
+      [
+       -81.362,
+       41.629
+      ],
+      [
+       -83.0,
+       39.96
+      ],
+      [
+       -86.16,
+       39.77
+      ],
+      [
+       -89.65,
+       39.8
+      ],
+      [
+       -92.5,
+       39.7
+      ],
+      [
+       -94.132,
+       39.671
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1838,
+    "month": 8,
+    "end": {
+     "year": 1838,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -93.8,
+     39.7
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Missouri",
+     "wikidata": "Q1581",
+     "role": "state that expelled the Saints",
+     "show": true
+    },
+    {
+     "name": "Lilburn Boggs",
+     "wikidata": "Q880400",
+     "role": "governor, issued the order"
+    },
+    {
+     "name": "Haun's Mill massacre",
+     "wikidata": "Q1034431",
+     "role": "attack of 30 October 1838"
+    }
+   ],
+   "features": {
+    "route-mo": {
+     "active": true,
+     "line": [
+      [
+       -81.362,
+       41.629
+      ],
+      [
+       -81.6408,
+       41.3525
+      ],
+      [
+       -81.9172,
+       41.0753
+      ],
+      [
+       -82.1913,
+       40.7974
+      ],
+      [
+       -82.4631,
+       40.5189
+      ],
+      [
+       -82.7327,
+       40.2398
+      ],
+      [
+       -83.0,
+       39.96
+      ],
+      [
+       -83.4524,
+       39.9381
+      ],
+      [
+       -83.9046,
+       39.9145
+      ],
+      [
+       -84.3564,
+       39.8891
+      ],
+      [
+       -84.8079,
+       39.8619
+      ],
+      [
+       -85.259,
+       39.833
+      ],
+      [
+       -85.7097,
+       39.8024
+      ],
+      [
+       -86.16,
+       39.77
+      ],
+      [
+       -86.596,
+       39.7795
+      ],
+      [
+       -87.0321,
+       39.7873
+      ],
+      [
+       -87.4683,
+       39.7935
+      ],
+      [
+       -87.9046,
+       39.7981
+      ],
+      [
+       -88.3409,
+       39.801
+      ],
+      [
+       -88.7773,
+       39.8023
+      ],
+      [
+       -89.2137,
+       39.802
+      ],
+      [
+       -89.65,
+       39.8
+      ],
+      [
+       -90.0576,
+       39.79
+      ],
+      [
+       -90.4651,
+       39.7785
+      ],
+      [
+       -90.8724,
+       39.7657
+      ],
+      [
+       -91.2796,
+       39.7514
+      ],
+      [
+       -91.6866,
+       39.7357
+      ],
+      [
+       -92.0934,
+       39.7185
+      ],
+      [
+       -92.5,
+       39.7
+      ],
+      [
+       -92.9081,
+       39.6949
+      ],
+      [
+       -93.3162,
+       39.6884
+      ],
+      [
+       -93.7241,
+       39.6804
+      ],
+      [
+       -94.132,
+       39.671
+      ]
+     ]
+    },
+    "saints-mo": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       -93.8377,
+       39.8319
+      ],
+      [
+       -93.7209,
+       39.804
+      ],
+      [
+       -93.644,
+       39.7309
+      ],
+      [
+       -93.6454,
+       39.607
+      ],
+      [
+       -93.7234,
+       39.5348
+      ],
+      [
+       -93.8403,
+       39.5081
+      ],
+      [
+       -94.1735,
+       39.5123
+      ],
+      [
+       -94.307,
+       39.5813
+      ],
+      [
+       -94.3382,
+       39.7028
+      ],
+      [
+       -94.2486,
+       39.8058
+      ],
+      [
+       -94.1314,
+       39.8329
+      ]
+     ]
+    },
+    "hauns": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "farwest": {
+     "state": "captured",
+     "by": "mo"
+    }
+   }
+  },
+  {
+   "id": "illinois",
+   "title": "Across the Mississippi to Nauvoo",
+   "time": "1839",
+   "narrative": "In April 1839 Smith escaped from custody, in circumstances that remain uncertain, and joined about 10,000 displaced Saints who had taken refuge in Illinois. Residents of Quincy took them in, and Smith then bought swampy woodland at the hamlet of Commerce, on the Mississippi north of Quincy. The Saints turned the swampland into a town, renamed it Nauvoo, and made it the church's new headquarters. The journey east from Far West ended the church's years in Missouri.",
+   "positions": {
+    "church": {
+     "at": [
+      -91.382,
+      40.55
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "church",
+     "type": "migrate",
+     "path": [
+      [
+       -94.132,
+       39.671
+      ],
+      [
+       -93.0,
+       39.7
+      ],
+      [
+       -91.37,
+       39.71
+      ],
+      [
+       -91.41,
+       39.936
+      ],
+      [
+       -91.382,
+       40.55
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1839
+   },
+   "camera": {
+    "center": [
+     -92.0,
+     40.2
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Illinois",
+     "wikidata": "Q1204",
+     "role": "state that received the refugees",
+     "show": true
+    },
+    {
+     "name": "Nauvoo",
+     "wikidata": "Q576110",
+     "role": "new headquarters"
+    }
+   ],
+   "features": {
+    "saints-mo": {
+     "active": false
+    },
+    "route-ill": {
+     "active": true,
+     "line": [
+      [
+       -94.132,
+       39.671
+      ],
+      [
+       -93.7548,
+       39.6819
+      ],
+      [
+       -93.3774,
+       39.6916
+      ],
+      [
+       -93.0,
+       39.7
+      ],
+      [
+       -92.5926,
+       39.7046
+      ],
+      [
+       -92.1851,
+       39.7078
+      ],
+      [
+       -91.7775,
+       39.7096
+      ],
+      [
+       -91.37,
+       39.71
+      ],
+      [
+       -91.41,
+       39.936
+      ],
+      [
+       -91.3961,
+       40.243
+      ],
+      [
+       -91.382,
+       40.55
+      ]
+     ]
+    },
+    "quincy": {
+     "active": true
+    },
+    "nauvoo": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "nauvoo",
+   "title": "Nauvoo grows",
+   "time": "1840 to 1844",
+   "narrative": "Nauvoo grew quickly. Missionaries sent to Europe and elsewhere brought in new converts, who flooded into the city. In these years Smith introduced polygamy to his closest associates, established temple ceremonies he said the Lord had revealed, and gave members his full account of the First Vision. By 1844 the church had a city of its own on the river, with its own militia and growing weight in Illinois politics. Rising friction with other Illinois residents followed.",
+   "notes": [
+    {
+     "at": [
+      -90.849395,
+      40.819796
+     ],
+     "text": "Converts arrive from Europe",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1840,
+    "end": {
+     "year": 1844,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -91.4,
+     40.5
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Joseph Smith",
+     "wikidata": "Q47102",
+     "role": "president"
+    },
+    {
+     "name": "Nauvoo",
+     "wikidata": "Q576110",
+     "role": "church headquarters"
+    }
+   ]
+  },
+  {
+   "id": "carthage",
+   "title": "Smith killed at Carthage",
+   "time": "27 June 1844",
+   "narrative": "On 27 June 1844 a mob killed Joseph Smith and his brother Hyrum at Carthage, Illinois, where they were held on a treason charge. Hyrum had been named successor, so the double death opened a succession crisis. Brigham Young took the lead of most of the membership. Smaller groups followed other leaders; together with the main church they make up the Latter Day Saint movement, and the largest of them is today's Community of Christ. Over the next two years conflict with other Illinois residents grew.",
+   "date": {
+    "year": 1844,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     -91.3,
+     40.5
+    ],
+    "zoom": 9.0
+   },
+   "entities": [
+    {
+     "name": "Joseph Smith",
+     "wikidata": "Q47102",
+     "role": "killed in Carthage jail"
+    },
+    {
+     "name": "Hyrum Smith",
+     "wikidata": "Q2976186",
+     "role": "brother, killed with him"
+    },
+    {
+     "name": "Brigham Young",
+     "wikidata": "Q203559",
+     "role": "took leadership of most Saints"
+    }
+   ],
+   "features": {
+    "carthage": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "exodus",
+   "title": "Out of Nauvoo and across Iowa",
+   "time": "February to June 1846",
+   "narrative": "On 4 February 1846 the departure from Nauvoo began under Young, in the worst of winter. The Saints crossed the Mississippi and followed primitive territorial roads and Native American trails across Iowa. Young had planned a summer rush by about 300 men and expected four to six weeks to the Missouri River, but rain, axle-deep mud, swollen rivers and poor preparation stretched the trip to 16 weeks. The first party reached the Missouri on 14 June.",
+   "positions": {
+    "church": {
+     "at": [
+      -95.852,
+      41.259
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "church",
+     "type": "migrate",
+     "path": [
+      [
+       -91.382,
+       40.55
+      ],
+      [
+       -92.3,
+       40.8
+      ],
+      [
+       -93.607,
+       40.827
+      ],
+      [
+       -94.101,
+       41.05
+      ],
+      [
+       -95.852,
+       41.259
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1846,
+    "month": 2,
+    "end": {
+     "year": 1846,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -93.5,
+     41.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Brigham Young",
+     "wikidata": "Q203559",
+     "role": "leader of the exodus"
+    },
+    {
+     "name": "Illinois",
+     "wikidata": "Q1204",
+     "role": "state they left",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-iowa": {
+     "active": true,
+     "line": [
+      [
+       -91.382,
+       40.55
+      ],
+      [
+       -91.6872,
+       40.6341
+      ],
+      [
+       -91.9932,
+       40.7175
+      ],
+      [
+       -92.3,
+       40.8
+      ],
+      [
+       -92.7355,
+       40.8106
+      ],
+      [
+       -93.1712,
+       40.8196
+      ],
+      [
+       -93.607,
+       40.827
+      ],
+      [
+       -93.8536,
+       40.9388
+      ],
+      [
+       -94.101,
+       41.05
+      ],
+      [
+       -94.5377,
+       41.1047
+      ],
+      [
+       -94.9751,
+       41.1578
+      ],
+      [
+       -95.4132,
+       41.2092
+      ],
+      [
+       -95.852,
+       41.259
+      ],
+      [
+       -95.966,
+       41.334
+      ]
+     ]
+    },
+    "pisgah": {
+     "active": true
+    },
+    "garden": {
+     "active": true
+    },
+    "nauvoo": {
+     "state": "abandoned"
+    }
+   }
+  },
+  {
+   "id": "winterq",
+   "title": "Winter Quarters on the Missouri",
+   "time": "Winter 1846 to 1847",
+   "narrative": "Unable to reach the Great Basin that season, the Saints wintered on the Missouri River. Some founded Kanesville on the Iowa side, today's Council Bluffs; others crossed to the west bank, in present-day Nebraska, and built Winter Quarters, the largest camp. Accounts of its size differ: about 2,500 people and more than 800 cabins in one, an estimated 3,500 people in 700 dwellings in another. Others wintered in Iowa and nearby states. The Mormon Battalion, a volunteer infantry unit enlisted for the Mexican-American War, left in July 1846 and took some of the men away.",
+   "positions": {
+    "church": {
+     "at": [
+      -95.966,
+      41.334
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "church",
+     "type": "migrate",
+     "path": [
+      [
+       -95.852,
+       41.259
+      ],
+      [
+       -95.966,
+       41.334
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1846,
+    "month": 7,
+    "end": {
+     "year": 1847,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -95.9,
+     41.3
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Brigham Young",
+     "wikidata": "Q203559",
+     "role": "led the winter camp"
+    },
+    {
+     "name": "Nebraska",
+     "wikidata": "Q1553",
+     "role": "present-day state; then unorganized territory"
+    }
+   ],
+   "features": {
+    "kanesville": {
+     "active": true
+    },
+    "winterq": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "vanguard",
+   "title": "The vanguard company to the Salt Lake Valley",
+   "time": "April to July 1847",
+   "narrative": "On 5 April 1847 a vanguard company of 143 men, three women and two children with 73 wagons left Winter Quarters. It reached Fort Laramie on 1 June and went on along the Oregon Trail past South Pass to Fort Bridger on 7 July. There Young chose the rougher track used by the Donner-Reed party the year before; the company came down Echo Canyon and over Big Mountain, and a \"mountain fever\" struck Young and several others. The company entered the Salt Lake Valley in July 1847, then outside the United States.",
+   "positions": {
+    "pioneers": {
+     "at": [
+      -111.887,
+      40.76
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pioneers",
+     "type": "migrate",
+     "path": [
+      [
+       -95.966,
+       41.334
+      ],
+      [
+       -97.8,
+       41.4
+      ],
+      [
+       -101.7,
+       41.3
+      ],
+      [
+       -103.348,
+       41.704
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -110.97,
+       41.2
+      ],
+      [
+       -111.2,
+       41.12
+      ],
+      [
+       -111.443,
+       40.977
+      ],
+      [
+       -111.498,
+       41.016
+      ],
+      [
+       -111.655,
+       40.829
+      ],
+      [
+       -111.887,
+       40.76
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1847,
+    "month": 4,
+    "end": {
+     "year": 1847,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -103.0,
+     41.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Brigham Young",
+     "wikidata": "Q203559",
+     "role": "leader of the vanguard"
+    },
+    {
+     "name": "Nebraska",
+     "wikidata": "Q1553",
+     "role": "present-day state the trail crossed"
+    }
+   ],
+   "features": {
+    "route-platte": {
+     "active": true,
+     "line": [
+      [
+       -95.966,
+       41.334
+      ],
+      [
+       -96.4241,
+       41.3532
+      ],
+      [
+       -96.8825,
+       41.3706
+      ],
+      [
+       -97.3412,
+       41.3862
+      ],
+      [
+       -97.8,
+       41.4
+      ],
+      [
+       -98.2338,
+       41.3954
+      ],
+      [
+       -98.6676,
+       41.3892
+      ],
+      [
+       -99.1012,
+       41.3813
+      ],
+      [
+       -99.5348,
+       41.3718
+      ],
+      [
+       -99.9682,
+       41.3607
+      ],
+      [
+       -100.4014,
+       41.348
+      ],
+      [
+       -100.8345,
+       41.3336
+      ],
+      [
+       -101.2674,
+       41.3176
+      ],
+      [
+       -101.7,
+       41.3
+      ],
+      [
+       -102.1101,
+       41.4032
+      ],
+      [
+       -102.5214,
+       41.5049
+      ],
+      [
+       -102.9341,
+       41.6052
+      ],
+      [
+       -103.348,
+       41.704
+      ],
+      [
+       -103.7359,
+       41.875
+      ],
+      [
+       -104.1259,
+       42.0447
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -104.9522,
+       42.264
+      ],
+      [
+       -105.387,
+       42.3133
+      ],
+      [
+       -105.8226,
+       42.3609
+      ],
+      [
+       -106.2588,
+       42.4069
+      ],
+      [
+       -106.6956,
+       42.4513
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -107.5789,
+       42.4656
+      ],
+      [
+       -108.0244,
+       42.4354
+      ],
+      [
+       -108.4694,
+       42.4036
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -109.2135,
+       42.1609
+      ],
+      [
+       -109.511,
+       41.9511
+      ],
+      [
+       -109.8066,
+       41.7405
+      ],
+      [
+       -110.1003,
+       41.5291
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -110.6813,
+       41.2589
+      ],
+      [
+       -110.97,
+       41.2
+      ],
+      [
+       -111.2,
+       41.12
+      ],
+      [
+       -111.443,
+       40.977
+      ],
+      [
+       -111.498,
+       41.016
+      ],
+      [
+       -111.655,
+       40.829
+      ],
+      [
+       -111.887,
+       40.76
+      ]
+     ]
+    },
+    "laramie": {
+     "active": true
+    },
+    "bridger": {
+     "active": true
+    },
+    "slc": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "settle",
+   "title": "A territory of settlements",
+   "time": "1848 to 1855",
+   "narrative": "After 1847 the church built a network of settlements in the valleys around the Great Salt Lake and southward, later called the Mormon Corridor. From 1849 a Perpetual Emigration Fund helped poor members to make the journey, and by 1852 most Nauvoo Saints who wished to leave had done so and the Iowa settlements were abandoned. Converts from the eastern states and from Europe kept arriving. Young governed church and territory alike, and publicized plural marriage in 1852.",
+   "positions": {
+    "church": {
+     "at": [
+      -111.887,
+      40.76
+     ]
+    },
+    "pioneers": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "church",
+     "type": "migrate",
+     "path": [
+      [
+       -95.966,
+       41.334
+      ],
+      [
+       -97.8,
+       41.4
+      ],
+      [
+       -101.7,
+       41.3
+      ],
+      [
+       -103.348,
+       41.704
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -110.97,
+       41.2
+      ],
+      [
+       -111.2,
+       41.12
+      ],
+      [
+       -111.443,
+       40.977
+      ],
+      [
+       -111.498,
+       41.016
+      ],
+      [
+       -111.655,
+       40.829
+      ],
+      [
+       -111.887,
+       40.76
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1848,
+    "end": {
+     "year": 1855,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -111.9,
+     39.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Utah Territory",
+     "wikidata": "Q128026",
+     "role": "territory organized 1850",
+     "show": true
+    },
+    {
+     "name": "Brigham Young",
+     "wikidata": "Q203559",
+     "role": "church president and governor"
+    }
+   ],
+   "features": {
+    "saints-ut": {
+     "active": true,
+     "state": "founded",
+     "area": [
+      [
+       -112.4572,
+       37.7294
+      ],
+      [
+       -112.5996,
+       37.5834
+      ],
+      [
+       -112.8987,
+       37.53
+      ],
+      [
+       -113.1572,
+       37.6608
+      ],
+      [
+       -113.2217,
+       37.8985
+      ],
+      [
+       -112.3806,
+       41.2814
+      ],
+      [
+       -112.2067,
+       41.4798
+      ],
+      [
+       -111.8967,
+       41.5299
+      ],
+      [
+       -111.682,
+       41.4487
+      ],
+      [
+       -111.5886,
+       41.3501
+      ],
+      [
+       -111.2539,
+       40.1762
+      ]
+     ]
+    },
+    "route-iowa": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "handcarts",
+   "title": "Handcart companies",
+   "time": "1856 to 1860",
+   "narrative": "From 1856 the church ran handcart companies to let poor European emigrants reach Salt Lake City cheaply. Almost 3,000 people, with 653 carts and 50 supply wagons in ten companies, made the journey. The early companies set out from the railhead at Iowa City and crossed Iowa to Council Bluffs and the established trail; those of 1859 and 1860 came by rail and riverboat to Omaha instead. Two 1856 companies, under James Willie and Edward Martin, left late and were caught by heavy snowstorms in Wyoming; more than 210 of their 980 emigrants died.",
+   "positions": {
+    "handcarts": {
+     "at": [
+      -111.887,
+      40.76
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "handcarts",
+     "type": "migrate",
+     "path": [
+      [
+       -91.53,
+       41.661
+      ],
+      [
+       -93.6,
+       41.6
+      ],
+      [
+       -95.852,
+       41.259
+      ],
+      [
+       -95.966,
+       41.334
+      ],
+      [
+       -97.8,
+       41.4
+      ],
+      [
+       -101.7,
+       41.3
+      ],
+      [
+       -103.348,
+       41.704
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -110.97,
+       41.2
+      ],
+      [
+       -111.2,
+       41.12
+      ],
+      [
+       -111.443,
+       40.977
+      ],
+      [
+       -111.498,
+       41.016
+      ],
+      [
+       -111.655,
+       40.829
+      ],
+      [
+       -111.887,
+       40.76
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1856,
+    "end": {
+     "year": 1860,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -102.0,
+     41.5
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Utah Territory",
+     "wikidata": "Q128026",
+     "role": "destination",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-hand": {
+     "active": true,
+     "line": [
+      [
+       -91.53,
+       41.661
+      ],
+      [
+       -91.9443,
+       41.6518
+      ],
+      [
+       -92.3585,
+       41.6411
+      ],
+      [
+       -92.7725,
+       41.6289
+      ],
+      [
+       -93.1863,
+       41.6152
+      ],
+      [
+       -93.6,
+       41.6
+      ],
+      [
+       -94.0523,
+       41.5353
+      ],
+      [
+       -94.5036,
+       41.4689
+      ],
+      [
+       -94.954,
+       41.4007
+      ],
+      [
+       -95.4035,
+       41.3307
+      ],
+      [
+       -95.852,
+       41.259
+      ],
+      [
+       -95.966,
+       41.334
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "utahwar",
+   "title": "The Utah War and Mountain Meadows",
+   "time": "May 1857 to July 1858",
+   "narrative": "By 1857 tension had grown again, largely over accusations involving polygamy and Young's theocratic rule. The Utah War of 1857 to 1858 sent a US Army force towards the territory. In September 1857, amid the tension, leaders of a local Mormon militia ordered the massacre of an emigrant party at Mountain Meadows; about 120 people were killed. The army wintered at Fort Bridger. The war ended by negotiation: Young stepped down for Governor Alfred Cumming, and the army was allowed in, in exchange for a pardon of the settlers. In June 1858 it marched unhindered through an emptied Salt Lake City to Camp Floyd.",
+   "positions": {
+    "handcarts": {
+     "state": "hidden"
+    },
+    "army": {
+     "at": [
+      -112.093,
+      40.261
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -94.925,
+       39.36
+      ],
+      [
+       -99.0,
+       40.65
+      ],
+      [
+       -101.7,
+       41.3
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -110.97,
+       41.2
+      ],
+      [
+       -111.2,
+       41.12
+      ],
+      [
+       -111.443,
+       40.977
+      ],
+      [
+       -111.498,
+       41.016
+      ],
+      [
+       -111.655,
+       40.829
+      ],
+      [
+       -111.887,
+       40.76
+      ],
+      [
+       -112.093,
+       40.261
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1857,
+    "month": 5,
+    "end": {
+     "year": 1858,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -108.0,
+     39.5
+    ],
+    "zoom": 4.5
+   },
+   "entities": [
+    {
+     "name": "Utah Territory",
+     "wikidata": "Q128026",
+     "role": "territory in confrontation",
+     "show": true
+    },
+    {
+     "name": "Brigham Young",
+     "wikidata": "Q203559",
+     "role": "governor until replaced"
+    }
+   ],
+   "features": {
+    "route-army": {
+     "active": true,
+     "line": [
+      [
+       -94.925,
+       39.36
+      ],
+      [
+       -95.3255,
+       39.4954
+      ],
+      [
+       -95.7276,
+       39.6293
+      ],
+      [
+       -96.1313,
+       39.7619
+      ],
+      [
+       -96.5365,
+       39.8931
+      ],
+      [
+       -96.9432,
+       40.0228
+      ],
+      [
+       -97.3515,
+       40.1512
+      ],
+      [
+       -97.7614,
+       40.2781
+      ],
+      [
+       -98.1727,
+       40.4035
+      ],
+      [
+       -98.5856,
+       40.5275
+      ],
+      [
+       -99.0,
+       40.65
+      ],
+      [
+       -99.4463,
+       40.7627
+      ],
+      [
+       -99.8941,
+       40.8736
+      ],
+      [
+       -100.3433,
+       40.9829
+      ],
+      [
+       -100.7941,
+       41.0903
+      ],
+      [
+       -101.2463,
+       41.1961
+      ],
+      [
+       -101.7,
+       41.3
+      ],
+      [
+       -102.0977,
+       41.4346
+      ],
+      [
+       -102.497,
+       41.5679
+      ],
+      [
+       -102.8979,
+       41.6997
+      ],
+      [
+       -103.3005,
+       41.8302
+      ],
+      [
+       -103.7047,
+       41.9592
+      ],
+      [
+       -104.1105,
+       42.0868
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -104.9522,
+       42.264
+      ],
+      [
+       -105.387,
+       42.3133
+      ],
+      [
+       -105.8226,
+       42.3609
+      ],
+      [
+       -106.2588,
+       42.4069
+      ],
+      [
+       -106.6956,
+       42.4513
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -107.5789,
+       42.4656
+      ],
+      [
+       -108.0244,
+       42.4354
+      ],
+      [
+       -108.4694,
+       42.4036
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -109.2135,
+       42.1609
+      ],
+      [
+       -109.511,
+       41.9511
+      ],
+      [
+       -109.8066,
+       41.7405
+      ],
+      [
+       -110.1003,
+       41.5291
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -110.6813,
+       41.2589
+      ],
+      [
+       -110.97,
+       41.2
+      ],
+      [
+       -111.2,
+       41.12
+      ],
+      [
+       -111.443,
+       40.977
+      ],
+      [
+       -111.498,
+       41.016
+      ],
+      [
+       -111.655,
+       40.829
+      ],
+      [
+       -111.887,
+       40.76
+      ],
+      [
+       -111.9904,
+       40.5105
+      ],
+      [
+       -112.093,
+       40.261
+      ]
+     ]
+    },
+    "meadows": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "railway",
+   "title": "The railway ends the trail",
+   "time": "May 1869",
+   "narrative": "Between 1847 and 1869 about 80,000 settlers reached the Salt Lake Valley and the region around it. In 1869 the first transcontinental railroad was joined at Promontory Summit, 106 km north-west of Salt Lake City. The wagon and handcart trail that had carried the Saints for twenty-odd years gave way to the train, and later emigrants could travel by rail. Missionaries sent out in these decades to the Sandwich Islands, Chile, Australia, South Africa and all over Europe would carry the church well beyond this valley.",
+   "positions": {
+    "army": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1869,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     -111.9,
+     40.8
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Utah Territory",
+     "wikidata": "Q128026",
+     "role": "home territory",
+     "show": true
+    },
+    {
+     "name": "The Church of Jesus Christ of Latter-day Saints",
+     "wikidata": "Q42504",
+     "role": "the church"
+    }
+   ],
+   "features": {
+    "promontory": {
+     "active": true,
+     "state": "new"
+    },
+    "saints-ut": {
+     "state": "peak",
+     "area": [
+      [
+       -112.4572,
+       37.7294
+      ],
+      [
+       -112.5996,
+       37.5834
+      ],
+      [
+       -112.8987,
+       37.53
+      ],
+      [
+       -113.1572,
+       37.6608
+      ],
+      [
+       -113.2217,
+       37.8985
+      ],
+      [
+       -112.3806,
+       41.2814
+      ],
+      [
+       -112.2067,
+       41.4798
+      ],
+      [
+       -111.8967,
+       41.5299
+      ],
+      [
+       -111.682,
+       41.4487
+      ],
+      [
+       -111.5886,
+       41.3501
+      ],
+      [
+       -111.2539,
+       40.1762
+      ]
+     ]
+    },
+    "route-army": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2303 @@
+{
+ "schema": 3,
+ "slug": "indian-rebellion-of-1857",
+ "kind": "war",
+ "entity": {
+  "name": "Indian Rebellion of 1857",
+  "wikidata": "Q129864"
+ },
+ "title": "Indian Rebellion of 1857: Meerut to Delhi, Cawnpore, Lucknow and Gwalior",
+ "date_label": "1857-1858",
+ "year": 1857,
+ "period": {
+  "start": {
+   "year": 1857,
+   "month": 3
+  },
+  "end": {
+   "year": 1858,
+   "month": 11
+  }
+ },
+ "camera": {
+  "center": [
+   80.0,
+   26.5
+  ],
+  "zoom": 4.8
+ },
+ "intro": "The rebellion began on 10 May 1857 as a mutiny of sepoys of the East India Company's garrison at Meerut and grew into mutinies and civilian risings across the upper Gangetic plain and central India. Rebels took Delhi and set up the last Mughal emperor as their figurehead, besieged Cawnpore and Lucknow, and found leaders in Nana Sahib, Rani Lakshmibai and Kunwar Singh. The Company, helped by Punjab, Nepal and loyal princely states, stormed Delhi in September, relieved Lucknow in stages and defeated the last large rebel force at Gwalior in June 1858. Many Indians fought for the British, and most stayed out.",
+ "outcome": "British victory: Company rule ended in 1858 and India passed to the Crown; the Mughal line was finished.",
+ "uncertainty": "All marches are reconstructed from named waypoints, as are the rebel-held zone hulls, the Fatehpur and Buxar positions and the in-between stages. The regions are broad approximations. Sources differ on who fired first at the Cawnpore boats, on whether Bahadur Shah joined willingly, on the Rani of Jhansi's part in the revolt before 1858, and on whether she died on 17 or 18 June 1858. Casualty figures are rough: about 6,000 British dead, and probably 800,000 or more Indians, counting famine and disease, from a rough comparison of older data with the 1871 census. The name of the revolt is itself contested.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Rebel forces and area",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Company forces and marches",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Indian Rebellion of 1857 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857",
+   "kind": "web"
+  },
+  {
+   "title": "Lakshmibai, Rani of Jhansi - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lakshmibai,_Rani_of_Jhansi",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Badli-ki-Serai - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Badli-ki-Serai",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "rebels",
+   "name": "Rebels",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Mughal Empire",
+    "wikidata": "Q33296"
+   }
+  },
+  {
+   "id": "company",
+   "name": "Company and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Company rule in India",
+    "wikidata": "Q2001966"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "meerutrebels",
+   "side": "rebels",
+   "kind": "army",
+   "label": "Meerut mutineers"
+  },
+  {
+   "id": "kanpurrebels",
+   "side": "rebels",
+   "kind": "army",
+   "label": "Nana Sahib's rebels"
+  },
+  {
+   "id": "oudhrebels",
+   "side": "rebels",
+   "kind": "army",
+   "label": "Rebels besieging the Residency"
+  },
+  {
+   "id": "kunwar",
+   "side": "rebels",
+   "kind": "army",
+   "label": "Kunwar Singh and the Danapur sepoys"
+  },
+  {
+   "id": "rani",
+   "side": "rebels",
+   "kind": "army",
+   "label": "Rani Lakshmibai's force"
+  },
+  {
+   "id": "delhiforce",
+   "side": "company",
+   "kind": "army",
+   "label": "Delhi Field Force"
+  },
+  {
+   "id": "residency",
+   "side": "company",
+   "kind": "army",
+   "label": "Residency garrison"
+  },
+  {
+   "id": "relief",
+   "side": "company",
+   "kind": "army",
+   "label": "Neill and Havelock's column"
+  },
+  {
+   "id": "eyre",
+   "side": "company",
+   "kind": "army",
+   "label": "Eyre's column"
+  },
+  {
+   "id": "campbell",
+   "side": "company",
+   "kind": "army",
+   "label": "Campbell's army"
+  },
+  {
+   "id": "rose",
+   "side": "company",
+   "kind": "army",
+   "label": "Central India Field Force"
+  }
+ ],
+ "features": [
+  {
+   "id": "barrackpore",
+   "kind": "town",
+   "label": "Barrackpore",
+   "at": [
+    88.378,
+    22.764
+   ],
+   "active": false,
+   "entity": {
+    "name": "Barrackpore"
+   }
+  },
+  {
+   "id": "meerut",
+   "kind": "city",
+   "label": "Meerut",
+   "at": [
+    77.706,
+    28.98
+   ],
+   "active": false,
+   "entity": {
+    "name": "Meerut",
+    "wikidata": "Q200237"
+   }
+  },
+  {
+   "id": "delhi",
+   "kind": "city",
+   "label": "Delhi",
+   "at": [
+    77.217,
+    28.666
+   ],
+   "active": false,
+   "entity": {
+    "name": "Delhi"
+   }
+  },
+  {
+   "id": "agra",
+   "kind": "city",
+   "label": "Agra",
+   "at": [
+    78.01,
+    27.175
+   ],
+   "active": false,
+   "entity": {
+    "name": "Agra"
+   }
+  },
+  {
+   "id": "kanpur",
+   "kind": "city",
+   "label": "Cawnpore (Kanpur)",
+   "at": [
+    80.331,
+    26.4725
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kanpur",
+    "wikidata": "Q66568"
+   }
+  },
+  {
+   "id": "allahabad",
+   "kind": "city",
+   "label": "Allahabad",
+   "at": [
+    81.834,
+    25.438
+   ],
+   "active": false,
+   "entity": {
+    "name": "Prayagraj",
+    "wikidata": "Q162442"
+   }
+  },
+  {
+   "id": "lucknow",
+   "kind": "city",
+   "label": "Lucknow",
+   "at": [
+    80.947,
+    26.847
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lucknow",
+    "wikidata": "Q47916"
+   }
+  },
+  {
+   "id": "arrah",
+   "kind": "city",
+   "label": "Arrah",
+   "at": [
+    84.663,
+    25.56
+   ],
+   "active": false,
+   "entity": {
+    "name": "Arrah"
+   }
+  },
+  {
+   "id": "jhansi",
+   "kind": "city",
+   "label": "Jhansi",
+   "at": [
+    78.5756,
+    25.458
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jhansi",
+    "wikidata": "Q242995"
+   }
+  },
+  {
+   "id": "gwalior",
+   "kind": "city",
+   "label": "Gwalior",
+   "at": [
+    78.1775,
+    26.2125
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gwalior",
+    "wikidata": "Q158467"
+   }
+  },
+  {
+   "id": "meerutdelhi",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Meerut mutineers to Delhi, 10-11 May",
+   "line": [
+    [
+     77.706,
+     28.98
+    ],
+    [
+     77.4611,
+     28.8232
+    ],
+    [
+     77.217,
+     28.666
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rebels"
+  },
+  {
+   "id": "delhicolumn",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Simla column by Ambala and Karnal to the Ridge, 1857",
+   "line": [
+    [
+     76.77,
+     30.384
+    ],
+    [
+     76.8754,
+     30.037
+    ],
+    [
+     76.98,
+     29.69
+    ],
+    [
+     77.0327,
+     29.3757
+    ],
+    [
+     77.085,
+     29.0614
+    ],
+    [
+     77.137,
+     28.747
+    ],
+    [
+     77.217,
+     28.702
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "company"
+  },
+  {
+   "id": "reliefroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Relief columns Allahabad - Cawnpore - Lucknow",
+   "line": [
+    [
+     81.834,
+     25.438
+    ],
+    [
+     81.4936,
+     25.6028
+    ],
+    [
+     81.1523,
+     25.7668
+    ],
+    [
+     80.81,
+     25.93
+    ],
+    [
+     80.5711,
+     26.2014
+    ],
+    [
+     80.331,
+     26.4725
+    ],
+    [
+     80.6166,
+     26.6435
+    ],
+    [
+     80.903,
+     26.814
+    ],
+    [
+     80.947,
+     26.847
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "company"
+  },
+  {
+   "id": "eyreroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Eyre's march to Arrah, 30 July - 3 August",
+   "line": [
+    [
+     83.98,
+     25.565
+    ],
+    [
+     84.3215,
+     25.5629
+    ],
+    [
+     84.663,
+     25.56
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "company"
+  },
+  {
+   "id": "roseroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Rose's Central India campaign, 1858",
+   "line": [
+    [
+     78.758,
+     23.808
+    ],
+    [
+     78.7387,
+     24.072
+    ],
+    [
+     78.7194,
+     24.336
+    ],
+    [
+     78.7,
+     24.6
+    ],
+    [
+     78.6587,
+     24.886
+    ],
+    [
+     78.6173,
+     25.172
+    ],
+    [
+     78.5756,
+     25.458
+    ],
+    [
+     78.867,
+     25.6249
+    ],
+    [
+     79.1592,
+     25.7912
+    ],
+    [
+     79.4522,
+     25.9569
+    ],
+    [
+     79.746,
+     26.122
+    ],
+    [
+     79.3541,
+     26.1462
+    ],
+    [
+     78.9621,
+     26.1694
+    ],
+    [
+     78.5698,
+     26.1915
+    ],
+    [
+     78.1775,
+     26.2125
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "company"
+  },
+  {
+   "id": "rebelzone",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Area held by rebels (reconstructed)",
+   "area": [
+    [
+     78.0915,
+     27.4912
+    ],
+    [
+     78.0178,
+     27.2895
+    ],
+    [
+     77.8294,
+     27.1596
+    ],
+    [
+     77.5916,
+     27.1462
+    ],
+    [
+     77.3863,
+     27.254
+    ],
+    [
+     76.8124,
+     28.6083
+    ],
+    [
+     76.8371,
+     28.8017
+    ],
+    [
+     76.9173,
+     28.9118
+    ],
+    [
+     77.6127,
+     29.3304
+    ],
+    [
+     77.9309,
+     29.2813
+    ],
+    [
+     78.1101,
+     29.0471
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rebels"
+  }
+ ],
+ "steps": [
+  {
+   "id": "barrackpore",
+   "title": "The cartridge crisis",
+   "time": "Spring 1857",
+   "narrative": "Through the early spring of 1857 the Bengal Army, the Company's largest force, was uneasy about the new Enfield rifle, whose greased cartridges were rumoured to offend both Hindu and Muslim soldiers. At Barrackpore, near Calcutta, a sepoy named Mangal Pandey attacked his officers in late March and was hanged, and the regiment was disbanded. Unrest ran through other garrisons in April. Behind the cartridges lay older grievances: harsh land taxes, annexations such as Oudh the year before, and fear of forced religious change.",
+   "date": {
+    "year": 1857,
+    "month": 3,
+    "end": {
+     "year": 1857,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     82.0,
+     26.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Company rule in India",
+     "wikidata": "Q2001966",
+     "role": "ruler of the Bengal Army's India",
+     "show": true
+    },
+    {
+     "name": "Sepoy",
+     "wikidata": "Q697185",
+     "role": "Indian soldiers of the Bengal Army"
+    }
+   ],
+   "features": {
+    "barrackpore": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "meerut",
+   "title": "Mutiny at Meerut",
+   "time": "10 May 1857",
+   "narrative": "Meerut held one of the largest British garrisons in India. After eighty-five troopers of the 3rd Light Cavalry were jailed for refusing the cartridges, the Indian regiments rose on the evening of Sunday 10 May, freed them and killed British officers and civilians. Some sepoys escorted trusted officers and families to safety. The Meerut rebels were not pursued and set out through the night for Delhi, forty miles away, the old Mughal capital, which had no British troops in garrison.",
+   "positions": {
+    "meerutrebels": {
+     "at": [
+      77.706,
+      28.98
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "meerutrebels",
+     "type": "march",
+     "path": [
+      [
+       77.706,
+       28.98
+      ],
+      [
+       77.706,
+       28.98
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1857,
+    "month": 5,
+    "day": 10
+   },
+   "camera": {
+    "center": [
+     77.5,
+     28.8
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Company rule in India",
+     "wikidata": "Q2001966",
+     "role": "the garrison's masters",
+     "show": true
+    },
+    {
+     "name": "Meerut",
+     "wikidata": "Q200237",
+     "role": "cantonment where the revolt began"
+    }
+   ],
+   "features": {
+    "meerut": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "delhi",
+   "title": "Delhi proclaims the emperor",
+   "time": "11 May 1857",
+   "narrative": "On the morning of 11 May the first troopers reached Delhi and called under the palace windows on the aged Emperor Bahadur Shah II to lead them. He did nothing at first, but the revolt spread through the city that day, and the next day he held court and accepted the sepoys' allegiance. He was proclaimed emperor of all India, though most accounts say the sepoys and courtiers coerced him, and coins were struck in his name. The Mughal name still carried great prestige across northern India. Risings followed in the countryside and in towns across the upper Gangetic plain.",
+   "positions": {
+    "meerutrebels": {
+     "at": [
+      77.217,
+      28.666
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "meerutrebels",
+     "type": "march",
+     "path": [
+      [
+       77.706,
+       28.98
+      ],
+      [
+       77.217,
+       28.666
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1857,
+    "month": 5,
+    "day": 11,
+    "end": {
+     "year": 1857,
+     "month": 5,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     78.0,
+     27.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Mughal Empire",
+     "wikidata": "Q33296",
+     "role": "its emperor made the rebels' figurehead",
+     "show": true
+    },
+    {
+     "name": "Bahadur Shah Zafar",
+     "wikidata": "Q127369",
+     "role": "Mughal emperor, proclaimed ruler of the rebels"
+    }
+   ],
+   "features": {
+    "delhi": {
+     "active": true
+    },
+    "meerutdelhi": {
+     "active": true,
+     "line": [
+      [
+       77.706,
+       28.98
+      ],
+      [
+       77.4611,
+       28.8232
+      ],
+      [
+       77.217,
+       28.666
+      ]
+     ]
+    },
+    "rebelzone": {
+     "active": true,
+     "area": [
+      [
+       78.0915,
+       27.4912
+      ],
+      [
+       78.0178,
+       27.2895
+      ],
+      [
+       77.8294,
+       27.1596
+      ],
+      [
+       77.5916,
+       27.1462
+      ],
+      [
+       77.3863,
+       27.254
+      ],
+      [
+       76.8124,
+       28.6083
+      ],
+      [
+       76.8371,
+       28.8017
+      ],
+      [
+       76.9173,
+       28.9118
+      ],
+      [
+       77.6127,
+       29.3304
+      ],
+      [
+       77.9309,
+       29.2813
+      ],
+      [
+       78.1101,
+       29.0471
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cawnpore",
+   "title": "Cawnpore: siege and massacres",
+   "time": "June to July 1857",
+   "narrative": "In June the sepoys at Cawnpore rose, and Nana Sahib took command of the rebels there. General Wheeler's entrenchment held out about three weeks with little food or water. On 25 June Nana Sahib offered safe passage by boat to Allahabad; on the morning of 27 June, as the party reached the river, firing broke out and most of the men were killed; the sources disagree on who began it. The surviving women and children were held at the Bibighar and murdered on about 15 July as a relief force from Allahabad closed in. Cawnpore became a British war cry.",
+   "positions": {
+    "kanpurrebels": {
+     "at": [
+      80.331,
+      26.4725
+     ]
+    },
+    "relief": {
+     "at": [
+      80.331,
+      26.4725
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kanpurrebels",
+     "type": "march",
+     "path": [
+      [
+       80.331,
+       26.4725
+      ],
+      [
+       80.331,
+       26.4725
+      ]
+     ]
+    },
+    {
+     "unit": "relief",
+     "type": "advance",
+     "path": [
+      [
+       81.834,
+       25.438
+      ],
+      [
+       80.81,
+       25.93
+      ],
+      [
+       80.331,
+       26.4725
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1857,
+    "month": 6,
+    "day": 5,
+    "end": {
+     "year": 1857,
+     "month": 7,
+     "day": 16
+    }
+   },
+   "camera": {
+    "center": [
+     81.0,
+     26.2
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Company rule in India",
+     "wikidata": "Q2001966",
+     "role": "besieged, then relieving",
+     "show": true
+    },
+    {
+     "name": "Nana Sahib",
+     "wikidata": "Q951444",
+     "role": "rebel leader at Cawnpore"
+    },
+    {
+     "name": "James George Smith Neill",
+     "wikidata": "Q1668292",
+     "role": "led reprisals along the road from Allahabad"
+    },
+    {
+     "name": "Kanpur",
+     "wikidata": "Q66568",
+     "role": "site of the siege"
+    },
+    {
+     "name": "Prayagraj",
+     "wikidata": "Q162442",
+     "role": "base of the relief column"
+    }
+   ],
+   "features": {
+    "kanpur": {
+     "active": true
+    },
+    "allahabad": {
+     "active": true
+    },
+    "reliefroute": {
+     "active": true,
+     "line": [
+      [
+       81.834,
+       25.438
+      ],
+      [
+       81.4936,
+       25.6028
+      ],
+      [
+       81.1523,
+       25.7668
+      ],
+      [
+       80.81,
+       25.93
+      ],
+      [
+       80.5711,
+       26.2014
+      ],
+      [
+       80.331,
+       26.4725
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ridge",
+   "title": "The Delhi Ridge",
+   "time": "June to September 1857",
+   "narrative": "The British were slow to strike back. A column from Simla, by way of Ambala, and a smaller one from Meerut joined near Karnal, defeated the rebels' main army at Badli-ke-Serai and took a base on the ridge north of Delhi. The siege that followed lasted from about 1 July to 21 September, yet the encirclement was loose and for weeks the besiegers, ravaged by disease and sorties, seemed the besieged. The rebels' Bakht Khan became commander-in-chief. On 14 August John Nicholson's Punjab Movable Column reached the Ridge, helped by Punjab being held quiet.",
+   "positions": {
+    "delhiforce": {
+     "at": [
+      77.217,
+      28.710966
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "delhiforce",
+     "type": "advance",
+     "path": [
+      [
+       76.77,
+       30.384
+      ],
+      [
+       76.98,
+       29.69
+      ],
+      [
+       77.137,
+       28.747
+      ],
+      [
+       77.217,
+       28.710966
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1857,
+    "month": 6,
+    "day": 8,
+    "end": {
+     "year": 1857,
+     "month": 9,
+     "day": 13
+    }
+   },
+   "camera": {
+    "center": [
+     77.2,
+     29.2
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Company rule in India",
+     "wikidata": "Q2001966",
+     "role": "besieging force",
+     "show": true
+    },
+    {
+     "name": "Mughal Empire",
+     "wikidata": "Q33296",
+     "role": "held Delhi",
+     "show": true
+    },
+    {
+     "name": "Bakht Khan",
+     "wikidata": "Q3774267",
+     "role": "rebel commander-in-chief at Delhi"
+    },
+    {
+     "name": "Bahadur Shah Zafar",
+     "wikidata": "Q127369"
+    }
+   ],
+   "features": {
+    "agra": {
+     "active": true
+    },
+    "delhicolumn": {
+     "active": true,
+     "line": [
+      [
+       76.77,
+       30.384
+      ],
+      [
+       76.8754,
+       30.037
+      ],
+      [
+       76.98,
+       29.69
+      ],
+      [
+       77.0327,
+       29.3757
+      ],
+      [
+       77.085,
+       29.0614
+      ],
+      [
+       77.137,
+       28.747
+      ],
+      [
+       77.217,
+       28.702
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "lucknowsiege",
+   "title": "The Residency at Lucknow",
+   "time": "July to September 1857",
+   "narrative": "Oudh had been annexed barely a year earlier and rose almost at once. The British Commissioner at Lucknow, Sir Henry Lawrence, fortified the Residency compound and gathered about 1,700 defenders, including loyal sepoys. Rebel artillery and musket fire, mines and counter-mines followed, and Lawrence was among the first to die; John Inglis took over. After 90 days the garrison had shrunk to roughly 300 loyal sepoys, 350 British soldiers and 550 non-combatants. Across Oudh, Rajput taluqdars who had lost estates under British land policy led much of the rising.",
+   "positions": {
+    "residency": {
+     "at": [
+      80.947,
+      26.847
+     ]
+    },
+    "oudhrebels": {
+     "at": [
+      80.977239,
+      26.869483
+     ]
+    },
+    "kanpurrebels": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "residency",
+     "type": "march",
+     "path": [
+      [
+       80.947,
+       26.847
+      ],
+      [
+       80.947,
+       26.847
+      ]
+     ]
+    },
+    {
+     "unit": "oudhrebels",
+     "type": "march",
+     "path": [
+      [
+       80.977239,
+       26.869483
+      ],
+      [
+       80.977239,
+       26.869483
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1857,
+    "month": 7,
+    "day": 1,
+    "end": {
+     "year": 1857,
+     "month": 9,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     81.0,
+     26.6
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Oudh State",
+     "wikidata": "Q18129046",
+     "role": "rebel Awadh",
+     "show": true
+    },
+    {
+     "name": "Lucknow",
+     "wikidata": "Q47916",
+     "role": "capital of Oudh"
+    },
+    {
+     "name": "Henry Montgomery Lawrence",
+     "wikidata": "Q58275",
+     "role": "British Commissioner, killed early in the siege"
+    },
+    {
+     "name": "Company rule in India",
+     "wikidata": "Q2001966",
+     "role": "garrison",
+     "show": true
+    }
+   ],
+   "features": {
+    "lucknow": {
+     "active": true
+    },
+    "kanpur": {
+     "state": "captured",
+     "by": "company"
+    },
+    "rebelzone": {
+     "area": [
+      [
+       [
+        78.3848,
+        25.1947
+       ],
+       [
+        78.2866,
+        25.2822
+       ],
+       [
+        78.227,
+        25.4597
+       ],
+       [
+        78.2885,
+        25.6368
+       ],
+       [
+        79.6946,
+        26.4334
+       ],
+       [
+        79.905,
+        26.4026
+       ],
+       [
+        80.0167,
+        26.3222
+       ],
+       [
+        80.6717,
+        25.5615
+       ],
+       [
+        80.6342,
+        25.3132
+       ],
+       [
+        80.4083,
+        25.1681
+       ],
+       [
+        78.5818,
+        25.1433
+       ]
+      ],
+      [
+       [
+        82.4021,
+        26.9285
+       ],
+       [
+        82.4511,
+        26.774
+       ],
+       [
+        82.393,
+        26.622
+       ],
+       [
+        82.2487,
+        26.5264
+       ],
+       [
+        80.8614,
+        26.5883
+       ],
+       [
+        77.0731,
+        28.4277
+       ],
+       [
+        76.9448,
+        28.5409
+       ],
+       [
+        76.9249,
+        28.7506
+       ],
+       [
+        77.0306,
+        28.8807
+       ],
+       [
+        77.2636,
+        28.9326
+       ],
+       [
+        79.5406,
+        28.6017
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrah",
+   "title": "Arrah and Kunwar Singh",
+   "time": "July to August 1857",
+   "narrative": "In Bihar the revolt centred on the west. The Danapur garrison mutinied on 25 July and its regiments marched on Arrah, joined by Kunwar Singh, the eighty-year-old Rajput zamindar of Jagdishpur whose estate was being sequestrated. Eighteen civilians and fifty loyal Military Police held a fortified house against perhaps 2,000 to 3,000 rebels. A relief from Danapur was ambushed and driven back, but Major Vincent Eyre marched from Buxar, beat the rebels on 2 August and ended the siege on 3 August, then destroyed Kunwar Singh's palace.",
+   "positions": {
+    "kunwar": {
+     "at": [
+      84.663,
+      25.56
+     ]
+    },
+    "eyre": {
+     "at": [
+      84.643062,
+      25.54651
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kunwar",
+     "type": "march",
+     "path": [
+      [
+       85.047,
+       25.636
+      ],
+      [
+       84.663,
+       25.56
+      ]
+     ]
+    },
+    {
+     "unit": "eyre",
+     "type": "march",
+     "path": [
+      [
+       83.98,
+       25.565
+      ],
+      [
+       84.643062,
+       25.54651
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1857,
+    "month": 7,
+    "day": 25,
+    "end": {
+     "year": 1857,
+     "month": 8,
+     "day": 3
+    }
+   },
+   "camera": {
+    "center": [
+     84.7,
+     25.5
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Kunwar Singh",
+     "wikidata": "Q3595882",
+     "role": "rebel leader in Bihar"
+    },
+    {
+     "name": "Company rule in India",
+     "wikidata": "Q2001966",
+     "role": "relief under Eyre",
+     "show": true
+    }
+   ],
+   "features": {
+    "arrah": {
+     "active": true
+    },
+    "eyreroute": {
+     "active": true,
+     "line": [
+      [
+       83.98,
+       25.565
+      ],
+      [
+       84.3215,
+       25.5629
+      ],
+      [
+       84.663,
+       25.56
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "delhifalls",
+   "title": "The storming of Delhi",
+   "time": "14 to 21 September 1857",
+   "narrative": "With the siege train in place, the guns breached the walls from 7 September, and on the 14th the Company force stormed in by the Kashmiri Gate. Nicholson was mortally wounded and General Wilson wanted to withdraw, but his officers persuaded him to hold. After a week of street fighting the British reached the Red Fort. Bahadur Shah had already fled to Humayun's tomb; he was arrested, and Major Hodson had two of his sons and a grandson shot. The city was looted and many residents killed. The emperor was later exiled to Rangoon, where his death in 1862 ended the Mughal dynasty.",
+   "positions": {
+    "delhiforce": {
+     "at": [
+      77.217,
+      28.666
+     ]
+    },
+    "meerutrebels": {
+     "state": "routed"
+    },
+    "kunwar": {
+     "state": "hidden"
+    },
+    "eyre": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "delhiforce",
+     "type": "attack",
+     "path": [
+      [
+       77.217,
+       28.710966
+      ],
+      [
+       77.217,
+       28.666
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1857,
+    "month": 9,
+    "day": 14,
+    "end": {
+     "year": 1857,
+     "month": 9,
+     "day": 21
+    }
+   },
+   "camera": {
+    "center": [
+     77.2,
+     28.7
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Company rule in India",
+     "wikidata": "Q2001966",
+     "role": "stormed the city",
+     "show": true
+    },
+    {
+     "name": "Mughal Empire",
+     "wikidata": "Q33296",
+     "role": "its court destroyed",
+     "show": true
+    },
+    {
+     "name": "John Nicholson (East India Company officer)",
+     "wikidata": "Q469572",
+     "role": "mortally wounded in the assault"
+    }
+   ],
+   "features": {
+    "delhi": {
+     "state": "captured",
+     "by": "company"
+    },
+    "rebelzone": {
+     "area": [
+      [
+       [
+        78.3848,
+        25.1947
+       ],
+       [
+        78.2866,
+        25.2822
+       ],
+       [
+        78.227,
+        25.4597
+       ],
+       [
+        78.2885,
+        25.6368
+       ],
+       [
+        79.6946,
+        26.4334
+       ],
+       [
+        79.905,
+        26.4026
+       ],
+       [
+        80.0167,
+        26.3222
+       ],
+       [
+        80.6717,
+        25.5615
+       ],
+       [
+        80.6342,
+        25.3132
+       ],
+       [
+        80.4083,
+        25.1681
+       ],
+       [
+        78.5818,
+        25.1433
+       ]
+      ],
+      [
+       [
+        82.529,
+        27.0022
+       ],
+       [
+        82.6021,
+        26.7702
+       ],
+       [
+        82.5147,
+        26.5423
+       ],
+       [
+        82.2984,
+        26.399
+       ],
+       [
+        80.7496,
+        26.4828
+       ],
+       [
+        79.0901,
+        28.078
+       ],
+       [
+        78.9764,
+        28.2843
+       ],
+       [
+        79.0082,
+        28.5118
+       ],
+       [
+        79.2538,
+        28.7239
+       ],
+       [
+        79.5987,
+        28.7265
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "relief",
+   "title": "The relief of Lucknow",
+   "time": "September to November 1857",
+   "narrative": "Henry Havelock, with James Outram, fought his way from Cawnpore and entered the Residency on 25 September, but was too weak to break the siege and joined the garrison; Neill was killed there the next day. A larger army under the new commander-in-chief, Sir Colin Campbell, then relieved the garrison and on 18 November evacuated the Residency, women and children first. He left a force at Alambagh and fell back to Cawnpore, where he beat Tatya Tope's attempt to retake it. Havelock died on 24 November.",
+   "positions": {
+    "relief": {
+     "at": [
+      80.947,
+      26.847
+     ]
+    },
+    "residency": {
+     "state": "hidden"
+    },
+    "meerutrebels": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "relief",
+     "type": "advance",
+     "path": [
+      [
+       80.331,
+       26.4725
+      ],
+      [
+       80.903,
+       26.814
+      ],
+      [
+       80.947,
+       26.847
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1857,
+    "month": 9,
+    "day": 25,
+    "end": {
+     "year": 1857,
+     "month": 11,
+     "day": 30
+    }
+   },
+   "camera": {
+    "center": [
+     80.7,
+     26.6
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Henry Havelock",
+     "wikidata": "Q1606848",
+     "role": "led the first relief"
+    },
+    {
+     "name": "Sir James Outram, 1st Baronet",
+     "wikidata": "Q584416",
+     "role": "with Havelock"
+    },
+    {
+     "name": "Colin Campbell, 1st Baron Clyde",
+     "wikidata": "Q336049",
+     "role": "commander-in-chief"
+    },
+    {
+     "name": "Tatya Tope",
+     "wikidata": "Q983579",
+     "role": "rebel general at Cawnpore"
+    },
+    {
+     "name": "Company rule in India",
+     "wikidata": "Q2001966",
+     "show": true
+    }
+   ],
+   "features": {
+    "reliefroute": {
+     "line": [
+      [
+       81.834,
+       25.438
+      ],
+      [
+       81.4936,
+       25.6028
+      ],
+      [
+       81.1523,
+       25.7668
+      ],
+      [
+       80.81,
+       25.93
+      ],
+      [
+       80.5711,
+       26.2014
+      ],
+      [
+       80.331,
+       26.4725
+      ],
+      [
+       80.6166,
+       26.6435
+      ],
+      [
+       80.903,
+       26.814
+      ],
+      [
+       80.947,
+       26.847
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "lucknowretaken",
+   "title": "Campbell retakes Lucknow",
+   "time": "March 1858",
+   "narrative": "In March 1858 Campbell advanced on Lucknow again with a large army, meeting the force at Alambagh, while a large Nepalese contingent under Jung Bahadur came down from the north; Dhir Shamsher Rana also led Nepalese troops at Lucknow. Outram crossed the river on cask bridges on 4 March to fire into the rebels' flank, and the last fighting ended on 21 March. Campbell's slow, methodical advance cost few British lives but let many rebels slip away into Awadh, where he spent the summer and autumn on scattered pockets of resistance, losing men to heat and disease.",
+   "positions": {
+    "campbell": {
+     "at": [
+      80.947,
+      26.847
+     ]
+    },
+    "oudhrebels": {
+     "state": "hidden"
+    },
+    "relief": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "campbell",
+     "type": "attack",
+     "path": [
+      [
+       80.903,
+       26.814
+      ],
+      [
+       80.947,
+       26.847
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1858,
+    "month": 3,
+    "day": 1,
+    "end": {
+     "year": 1858,
+     "month": 3,
+     "day": 21
+    }
+   },
+   "camera": {
+    "center": [
+     81.0,
+     26.8
+    ],
+    "zoom": 7.5
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Nepal",
+     "wikidata": "Q1078602",
+     "role": "sent troops under Jung Bahadur",
+     "show": true
+    },
+    {
+     "name": "Dhir Shumsher Rana",
+     "wikidata": "Q20096130",
+     "role": "Nepalese general"
+    },
+    {
+     "name": "Colin Campbell, 1st Baron Clyde",
+     "wikidata": "Q336049"
+    },
+    {
+     "name": "Oudh State",
+     "wikidata": "Q18129046",
+     "show": true
+    }
+   ],
+   "features": {
+    "lucknow": {
+     "state": "captured",
+     "by": "company"
+    },
+    "rebelzone": {
+     "area": [
+      [
+       [
+        78.3848,
+        25.1947
+       ],
+       [
+        78.2866,
+        25.2822
+       ],
+       [
+        78.227,
+        25.4597
+       ],
+       [
+        78.2885,
+        25.6368
+       ],
+       [
+        79.6946,
+        26.4334
+       ],
+       [
+        79.905,
+        26.4026
+       ],
+       [
+        80.0167,
+        26.3222
+       ],
+       [
+        80.6717,
+        25.5615
+       ],
+       [
+        80.6342,
+        25.3132
+       ],
+       [
+        80.4083,
+        25.1681
+       ],
+       [
+        78.5818,
+        25.1433
+       ]
+      ],
+      [
+       [
+        82.5517,
+        26.769
+       ],
+       [
+        82.4807,
+        26.5771
+       ],
+       [
+        82.3055,
+        26.4496
+       ],
+       [
+        82.0078,
+        26.4442
+       ],
+       [
+        80.4079,
+        27.3034
+       ],
+       [
+        80.2856,
+        27.4857
+       ],
+       [
+        80.3004,
+        27.6976
+       ],
+       [
+        80.3862,
+        27.8184
+       ],
+       [
+        80.5958,
+        27.9219
+       ],
+       [
+        81.7776,
+        27.9037
+       ],
+       [
+        81.9633,
+        27.7591
+       ],
+       [
+        82.4957,
+        26.9648
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "jhansi",
+   "title": "Rose and the Rani of Jhansi",
+   "time": "March to April 1858",
+   "narrative": "Jhansi had been annexed in 1853 under the doctrine of lapse. After the sepoys there mutinied, its widowed queen, Rani Lakshmibai, took over its rule, and in autumn 1857 she led the defence of the city against neighbouring rajas; she was slow to side with the rebels, but the British treated her as an enemy. Sir Hugh Rose's Central India Field Force set out from Indore in January 1858, broke the siege of Saugor on 3 February and in March besieged Jhansi. The Company forces took the city and the Rani fled in disguise to the rebel leaders at Kalpi. Rose then pressed after her.",
+   "positions": {
+    "rose": {
+     "at": [
+      78.5756,
+      25.458
+     ]
+    },
+    "rani": {
+     "at": [
+      79.746,
+      26.122
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rose",
+     "type": "advance",
+     "path": [
+      [
+       78.758,
+       23.808
+      ],
+      [
+       78.7,
+       24.6
+      ],
+      [
+       78.5756,
+       25.458
+      ]
+     ]
+    },
+    {
+     "unit": "rani",
+     "type": "retreat",
+     "path": [
+      [
+       78.5756,
+       25.458
+      ],
+      [
+       79.746,
+       26.122
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1858,
+    "month": 3,
+    "day": 22,
+    "end": {
+     "year": 1858,
+     "month": 4,
+     "day": 30
+    }
+   },
+   "camera": {
+    "center": [
+     78.7,
+     25.2
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Hugh Rose, 1st Baron Strathnairn",
+     "wikidata": "Q335777",
+     "role": "commander of the Central India Field Force"
+    },
+    {
+     "name": "Rani Lakshmibai",
+     "wikidata": "Q181878",
+     "role": "queen of Jhansi, rebel leader"
+    },
+    {
+     "name": "Jhansi State",
+     "wikidata": "Q11927544",
+     "role": "annexed 1853"
+    }
+   ],
+   "features": {
+    "jhansi": {
+     "active": true,
+     "state": "captured",
+     "by": "company"
+    },
+    "roseroute": {
+     "active": true,
+     "line": [
+      [
+       78.758,
+       23.808
+      ],
+      [
+       78.7387,
+       24.072
+      ],
+      [
+       78.7194,
+       24.336
+      ],
+      [
+       78.7,
+       24.6
+      ],
+      [
+       78.6587,
+       24.886
+      ],
+      [
+       78.6173,
+       25.172
+      ],
+      [
+       78.5756,
+       25.458
+      ]
+     ]
+    },
+    "rebelzone": {
+     "area": [
+      [
+       [
+        80.6828,
+        25.4443
+       ],
+       [
+        80.6048,
+        25.2758
+       ],
+       [
+        80.3696,
+        25.1627
+       ],
+       [
+        80.1716,
+        25.1985
+       ],
+       [
+        79.4377,
+        25.9724
+       ],
+       [
+        79.3969,
+        26.1514
+       ],
+       [
+        79.4359,
+        26.2692
+       ],
+       [
+        79.6429,
+        26.4229
+       ],
+       [
+        79.9107,
+        26.4
+       ],
+       [
+        80.6063,
+        25.6751
+       ]
+      ],
+      [
+       [
+        82.5517,
+        26.769
+       ],
+       [
+        82.4807,
+        26.5771
+       ],
+       [
+        82.3055,
+        26.4496
+       ],
+       [
+        82.0078,
+        26.4442
+       ],
+       [
+        80.4079,
+        27.3034
+       ],
+       [
+        80.2856,
+        27.4857
+       ],
+       [
+        80.3004,
+        27.6976
+       ],
+       [
+        80.3862,
+        27.8184
+       ],
+       [
+        80.5958,
+        27.9219
+       ],
+       [
+        81.7776,
+        27.9037
+       ],
+       [
+        81.9633,
+        27.7591
+       ],
+       [
+        82.4957,
+        26.9648
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "gwalior",
+   "title": "Gwalior, June 1858",
+   "time": "1 to 20 June 1858",
+   "narrative": "Driven from Jhansi and Kalpi, the Rani and a body of Maratha rebels seized the fortress city of Gwalior on 1 June from the Scindia rulers, who were British allies. It might have revived the rebellion, but the Central India Field Force advanced on the city very quickly. The Rani died on 17 June, the second day of the battle, probably shot by a carbine of the 8th Hussars, according to three independent Indian representatives. The Company forces took Gwalior again within three days, ending the rebels' last big stand.",
+   "positions": {
+    "rani": {
+     "at": [
+      78.1775,
+      26.2125
+     ],
+     "state": "routed"
+    },
+    "rose": {
+     "at": [
+      78.1775,
+      26.2125
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rani",
+     "type": "march",
+     "path": [
+      [
+       79.746,
+       26.122
+      ],
+      [
+       78.1775,
+       26.2125
+      ]
+     ]
+    },
+    {
+     "unit": "rose",
+     "type": "attack",
+     "path": [
+      [
+       78.5756,
+       25.458
+      ],
+      [
+       79.746,
+       26.122
+      ],
+      [
+       78.1775,
+       26.2125
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1858,
+    "month": 6,
+    "day": 1,
+    "end": {
+     "year": 1858,
+     "month": 6,
+     "day": 20
+    }
+   },
+   "camera": {
+    "center": [
+     78.6,
+     25.9
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Gwalior State",
+     "wikidata": "Q1557792",
+     "role": "its ruler's capital seized, then retaken",
+     "show": true
+    },
+    {
+     "name": "Gwalior",
+     "wikidata": "Q158467",
+     "role": "last battle"
+    },
+    {
+     "name": "Rani Lakshmibai",
+     "wikidata": "Q181878",
+     "role": "killed 17 June"
+    }
+   ],
+   "features": {
+    "gwalior": {
+     "state": "captured",
+     "by": "company"
+    },
+    "roseroute": {
+     "line": [
+      [
+       78.758,
+       23.808
+      ],
+      [
+       78.7387,
+       24.072
+      ],
+      [
+       78.7194,
+       24.336
+      ],
+      [
+       78.7,
+       24.6
+      ],
+      [
+       78.6587,
+       24.886
+      ],
+      [
+       78.6173,
+       25.172
+      ],
+      [
+       78.5756,
+       25.458
+      ],
+      [
+       78.867,
+       25.6249
+      ],
+      [
+       79.1592,
+       25.7912
+      ],
+      [
+       79.4522,
+       25.9569
+      ],
+      [
+       79.746,
+       26.122
+      ],
+      [
+       79.3541,
+       26.1462
+      ],
+      [
+       78.9621,
+       26.1694
+      ],
+      [
+       78.5698,
+       26.1915
+      ],
+      [
+       78.1775,
+       26.2125
+      ]
+     ]
+    },
+    "rebelzone": {
+     "area": [
+      [
+       82.4957,
+       26.9648
+      ],
+      [
+       82.5517,
+       26.769
+      ],
+      [
+       82.4807,
+       26.5771
+      ],
+      [
+       82.3055,
+       26.4496
+      ],
+      [
+       82.0078,
+       26.4442
+      ],
+      [
+       80.4079,
+       27.3034
+      ],
+      [
+       80.2856,
+       27.4857
+      ],
+      [
+       80.3004,
+       27.6976
+      ],
+      [
+       80.3862,
+       27.8184
+      ],
+      [
+       80.5958,
+       27.9219
+      ],
+      [
+       81.7776,
+       27.9037
+      ],
+      [
+       81.9633,
+       27.7591
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Amnesty and Crown rule",
+   "time": "November 1858",
+   "narrative": "The rebellion was contained only with the defeat at Gwalior, but small bands fought on. On 1 November 1858 the British granted amnesty to all rebels not involved in murder, though hostilities were not declared formally over until 8 July 1859. The Company's rule ended in 1858 and India passed to the Crown. Many princely states that stayed loyal kept their dominions, while the Mughal empire was gone. Death tolls are uncertain: about 6,000 of the 40,000 British in India died, and a rough comparison of older data with the 1871 census suggests 800,000 Indians or more, counting famine and disease.",
+   "positions": {
+    "delhiforce": {
+     "state": "hidden"
+    },
+    "campbell": {
+     "state": "hidden"
+    },
+    "rose": {
+     "state": "hidden"
+    },
+    "rani": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1858,
+    "month": 11,
+    "day": 1
+   },
+   "camera": {
+    "center": [
+     80.0,
+     26.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Company rule in India",
+     "wikidata": "Q2001966",
+     "role": "ended in 1858",
+     "show": true
+    },
+    {
+     "name": "Charles Canning, 1st Earl Canning",
+     "wikidata": "Q335786",
+     "role": "Governor-General, who ordered moderation"
+    }
+   ],
+   "features": {
+    "rebelzone": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

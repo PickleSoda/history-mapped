@@ -1,0 +1,2747 @@
+{
+ "schema": 3,
+ "slug": "fourth-crusade",
+ "kind": "campaign",
+ "entity": {
+  "name": "Fourth Crusade",
+  "wikidata": "Q51656"
+ },
+ "title": "The Fourth Crusade, 1202-1204, and the Latin Empire",
+ "date_label": "1201-1261",
+ "year": 1201,
+ "period": {
+  "start": {
+   "year": 1201,
+   "month": 3
+  },
+  "end": {
+   "year": 1261,
+   "month": 7
+  }
+ },
+ "camera": {
+  "center": [
+   19.0,
+   41.5
+  ],
+  "zoom": 4.4
+ },
+ "intro": "The Fourth Crusade was called by Pope Innocent III to strike Egypt, the centre of Ayyubid power, and to reach Jerusalem from there. In 1201 the French and Flemish barons contracted with Venice for a fleet, but too few men appeared to pay for it. To settle the debt, Doge Enrico Dandolo had the army take the Christian port of Zara in 1202, and an exiled Byzantine prince then offered money and troops for help against his uncle. The fleet went to Constantinople instead. After a first siege in 1203, a palace coup and a failed assault, the crusaders stormed the city in April 1204, looted it for three days and shared out the empire, creating a Latin Empire that lasted until 1261.",
+ "outcome": "The crusade never reached Egypt or Jerusalem. The Byzantine capital fell, the empire split into Latin and Greek states, and the Latin Empire held Constantinople until 1261.",
+ "uncertainty": "Every sea and land route, the troop positions and the three hand-made areas (Latin core in Thrace, the Thessalonica heartland, Achaea) are conjectural reconstructions from named places, not recorded tracks; the fleet's exact lane is not given in the sources used. Historians differ on whether the capture of Constantinople was the aim from the start, and Dandolo's personal grudge rests on the Chronicle of Novgorod. The Fourth Crusade article puts the contract at 33,500 men and 85,000 marks and Zara's revolt in 1181; the Siege of Zara article gives 35,000 men, 94,000 marks and 1183. The 12,000 gathered is the sources' figure, and the 900,000 marks of loot is only what was said. The failed first assault of April 1204 is dated 8 April in one article and 9 April in another; this story follows 9 April.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Crusader and Venetian fleet route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Southern route to Acre (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Latin-held land (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Fourth Crusade, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fourth_Crusade",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Zara, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Zara",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Constantinople (1203), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(1203)",
+   "kind": "web"
+  },
+  {
+   "title": "Sack of Constantinople, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Constantinople",
+   "kind": "web"
+  },
+  {
+   "title": "Latin Empire, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Latin_Empire",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "cru",
+   "name": "Crusaders",
+   "color": "#b91c1c"
+  },
+  {
+   "id": "ven",
+   "name": "Venice",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Republic of Venice",
+    "wikidata": "Q4948"
+   }
+  },
+  {
+   "id": "byz",
+   "name": "Byzantine Empire",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Byzantine Empire",
+    "wikidata": "Q12544"
+   }
+  },
+  {
+   "id": "grk",
+   "name": "Greek successor states",
+   "color": "#047857"
+  }
+ ],
+ "units": [
+  {
+   "id": "fleet",
+   "side": "cru",
+   "kind": "fleet",
+   "label": "Crusader and Venetian fleet"
+  },
+  {
+   "id": "south",
+   "side": "cru",
+   "kind": "group",
+   "label": "Crusaders going by the south Italian ports"
+  },
+  {
+   "id": "alex",
+   "side": "cru",
+   "kind": "commander",
+   "label": "Alexios Angelos with the fleet"
+  },
+  {
+   "id": "a3",
+   "side": "byz",
+   "kind": "commander",
+   "label": "Alexios III's flight"
+  },
+  {
+   "id": "adr",
+   "side": "cru",
+   "kind": "army",
+   "label": "Alexios IV with 6,000 crusaders"
+  }
+ ],
+ "features": [
+  {
+   "id": "venice",
+   "kind": "port",
+   "label": "Venice",
+   "at": [
+    12.335,
+    45.437
+   ],
+   "active": false,
+   "side": "ven",
+   "entity": {
+    "name": "Republic of Venice",
+    "wikidata": "Q4948"
+   }
+  },
+  {
+   "id": "zara",
+   "kind": "port",
+   "label": "Zara (Zadar)",
+   "at": [
+    15.235,
+    44.117
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zadar"
+   }
+  },
+  {
+   "id": "corfu",
+   "kind": "port",
+   "label": "Corfu",
+   "at": [
+    19.919,
+    39.622
+   ],
+   "active": false
+  },
+  {
+   "id": "chalcedon",
+   "kind": "town",
+   "label": "Chalcedon",
+   "at": [
+    29.025,
+    40.991
+   ],
+   "active": false
+  },
+  {
+   "id": "constantinople",
+   "kind": "city",
+   "label": "Constantinople",
+   "at": [
+    28.976,
+    41.012
+   ],
+   "active": false,
+   "entity": {
+    "name": "Constantinople",
+    "wikidata": "Q16869"
+   }
+  },
+  {
+   "id": "galata",
+   "kind": "site",
+   "label": "Tower of Galata",
+   "at": [
+    28.973,
+    41.025
+   ],
+   "active": false
+  },
+  {
+   "id": "blach",
+   "kind": "site",
+   "label": "Blachernae",
+   "at": [
+    28.945,
+    41.0375
+   ],
+   "active": false
+  },
+  {
+   "id": "fire",
+   "kind": "site",
+   "label": "Great Fire quarter",
+   "at": [
+    28.955,
+    41.01
+   ],
+   "active": false
+  },
+  {
+   "id": "adrianople",
+   "kind": "town",
+   "label": "Adrianople",
+   "at": [
+    26.559,
+    41.676
+   ],
+   "active": false
+  },
+  {
+   "id": "thessalonica",
+   "kind": "city",
+   "label": "Thessalonica",
+   "at": [
+    22.936,
+    40.64
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kingdom of Thessalonica",
+    "wikidata": "Q325461"
+   }
+  },
+  {
+   "id": "athens",
+   "kind": "city",
+   "label": "Athens",
+   "at": [
+    23.717,
+    38.004
+   ],
+   "active": false,
+   "entity": {
+    "name": "Duchy of Athens",
+    "wikidata": "Q334714"
+   }
+  },
+  {
+   "id": "acre",
+   "kind": "port",
+   "label": "Acre",
+   "at": [
+    35.076,
+    32.928
+   ],
+   "active": false
+  },
+  {
+   "id": "nicaea",
+   "kind": "city",
+   "label": "Nicaea",
+   "at": [
+    29.719,
+    40.429
+   ],
+   "active": false,
+   "entity": {
+    "name": "Empire of Nicaea",
+    "wikidata": "Q181254"
+   }
+  },
+  {
+   "id": "trebizond",
+   "kind": "port",
+   "label": "Trebizond",
+   "at": [
+    39.731,
+    41.006
+   ],
+   "active": false,
+   "entity": {
+    "name": "Empire of Trebizond",
+    "wikidata": "Q178913"
+   }
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "The fleet's route, Venice to Constantinople, 1202-1203",
+   "line": [
+    [
+     12.335,
+     45.437
+    ],
+    [
+     12.9,
+     45.1
+    ],
+    [
+     13.5,
+     44.6
+    ],
+    [
+     14.2,
+     44.1
+    ],
+    [
+     14.9,
+     43.95
+    ],
+    [
+     15.235,
+     44.117
+    ],
+    [
+     15.6,
+     43.7
+    ],
+    [
+     16.2039,
+     43.3016
+    ],
+    [
+     16.8,
+     42.9
+    ],
+    [
+     17.5577,
+     42.2524
+    ],
+    [
+     18.3,
+     41.6
+    ],
+    [
+     18.8558,
+     40.9013
+    ],
+    [
+     19.4,
+     40.2
+    ],
+    [
+     19.919,
+     39.622
+    ],
+    [
+     19.3,
+     38.9
+    ],
+    [
+     19.672,
+     38.3678
+    ],
+    [
+     20.0387,
+     37.8345
+    ],
+    [
+     20.4,
+     37.3
+    ],
+    [
+     20.9539,
+     36.7513
+    ],
+    [
+     21.5,
+     36.2
+    ],
+    [
+     22.2498,
+     36.2273
+    ],
+    [
+     23.0,
+     36.25
+    ],
+    [
+     23.794,
+     36.8277
+    ],
+    [
+     24.6,
+     37.4
+    ],
+    [
+     24.9964,
+     38.0507
+    ],
+    [
+     25.4,
+     38.7
+    ],
+    [
+     25.6974,
+     39.3004
+    ],
+    [
+     26.0,
+     39.9
+    ],
+    [
+     26.7,
+     40.35
+    ],
+    [
+     27.2484,
+     40.5513
+    ],
+    [
+     27.8,
+     40.75
+    ],
+    [
+     28.4114,
+     40.8721
+    ],
+    [
+     29.025,
+     40.991
+    ],
+    [
+     29.0,
+     41.0
+    ],
+    [
+     28.973,
+     41.025
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "cru"
+  },
+  {
+   "id": "route2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Crusaders by the southern route, 1202-1203",
+   "line": [
+    [
+     9.695,
+     45.053
+    ],
+    [
+     10.1117,
+     44.9156
+    ],
+    [
+     10.5264,
+     44.7767
+    ],
+    [
+     10.9392,
+     44.6363
+    ],
+    [
+     11.3499,
+     44.4944
+    ],
+    [
+     11.7586,
+     44.351
+    ],
+    [
+     12.1653,
+     44.2062
+    ],
+    [
+     12.57,
+     44.06
+    ],
+    [
+     12.8816,
+     43.9075
+    ],
+    [
+     13.1916,
+     43.7542
+    ],
+    [
+     13.5,
+     43.6
+    ],
+    [
+     13.6775,
+     43.3154
+    ],
+    [
+     13.8533,
+     43.0305
+    ],
+    [
+     14.0274,
+     42.7454
+    ],
+    [
+     14.2,
+     42.46
+    ],
+    [
+     14.5418,
+     42.292
+    ],
+    [
+     14.8818,
+     42.123
+    ],
+    [
+     15.22,
+     41.953
+    ],
+    [
+     15.5564,
+     41.782
+    ],
+    [
+     15.891,
+     41.61
+    ],
+    [
+     16.1718,
+     41.3335
+    ],
+    [
+     16.4502,
+     41.0563
+    ],
+    [
+     16.7262,
+     40.7785
+    ],
+    [
+     17.0,
+     40.5
+    ],
+    [
+     17.2564,
+     40.2519
+    ],
+    [
+     17.5109,
+     40.0032
+    ],
+    [
+     17.7636,
+     39.754
+    ],
+    [
+     18.0144,
+     39.5043
+    ],
+    [
+     18.2634,
+     39.254
+    ],
+    [
+     18.5107,
+     39.0032
+    ],
+    [
+     18.7562,
+     38.7518
+    ],
+    [
+     19.0,
+     38.5
+    ],
+    [
+     19.2289,
+     38.2239
+    ],
+    [
+     19.4561,
+     37.9474
+    ],
+    [
+     19.6815,
+     37.6704
+    ],
+    [
+     19.9053,
+     37.3931
+    ],
+    [
+     20.1275,
+     37.1153
+    ],
+    [
+     20.348,
+     36.837
+    ],
+    [
+     20.5669,
+     36.5584
+    ],
+    [
+     20.7842,
+     36.2794
+    ],
+    [
+     21.0,
+     36.0
+    ],
+    [
+     21.3953,
+     35.8384
+    ],
+    [
+     21.789,
+     35.6755
+    ],
+    [
+     22.1811,
+     35.5113
+    ],
+    [
+     22.5716,
+     35.3458
+    ],
+    [
+     22.9604,
+     35.1791
+    ],
+    [
+     23.3477,
+     35.0111
+    ],
+    [
+     23.7334,
+     34.842
+    ],
+    [
+     24.1175,
+     34.6716
+    ],
+    [
+     24.5,
+     34.5
+    ],
+    [
+     24.9257,
+     34.4626
+    ],
+    [
+     25.351,
+     34.4237
+    ],
+    [
+     25.7759,
+     34.3834
+    ],
+    [
+     26.2005,
+     34.3416
+    ],
+    [
+     26.6245,
+     34.2983
+    ],
+    [
+     27.0482,
+     34.2536
+    ],
+    [
+     27.4713,
+     34.2074
+    ],
+    [
+     27.894,
+     34.1598
+    ],
+    [
+     28.3162,
+     34.1107
+    ],
+    [
+     28.738,
+     34.0602
+    ],
+    [
+     29.1592,
+     34.0082
+    ],
+    [
+     29.5798,
+     33.9548
+    ],
+    [
+     30.0,
+     33.9
+    ],
+    [
+     30.3944,
+     33.8326
+    ],
+    [
+     30.7882,
+     33.764
+    ],
+    [
+     31.1813,
+     33.6941
+    ],
+    [
+     31.5738,
+     33.623
+    ],
+    [
+     31.9657,
+     33.5507
+    ],
+    [
+     32.3569,
+     33.4771
+    ],
+    [
+     32.7474,
+     33.4023
+    ],
+    [
+     33.1372,
+     33.3263
+    ],
+    [
+     33.5264,
+     33.249
+    ],
+    [
+     33.9148,
+     33.1706
+    ],
+    [
+     34.3026,
+     33.0909
+    ],
+    [
+     34.6897,
+     33.01
+    ],
+    [
+     35.076,
+     32.928
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "cru"
+  },
+  {
+   "id": "thrace",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Latin Empire's core in Thrace",
+   "area": [
+    [
+     27.5034,
+     40.8981
+    ],
+    [
+     27.4347,
+     40.9176
+    ],
+    [
+     26.5348,
+     41.5471
+    ],
+    [
+     26.5039,
+     41.5967
+    ],
+    [
+     26.5286,
+     41.6482
+    ],
+    [
+     26.5761,
+     41.6697
+    ],
+    [
+     27.4163,
+     41.8209
+    ],
+    [
+     28.4446,
+     41.5137
+    ],
+    [
+     29.075,
+     41.2635
+    ],
+    [
+     29.1215,
+     41.2209
+    ],
+    [
+     29.1215,
+     41.1792
+    ],
+    [
+     29.0413,
+     40.9792
+    ],
+    [
+     29.0221,
+     40.953
+    ],
+    [
+     28.9716,
+     40.9299
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "cru"
+  },
+  {
+   "id": "greece",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Kingdom of Thessalonica's heartland",
+   "area": [
+    [
+     22.4052,
+     39.0209
+    ],
+    [
+     22.3215,
+     39.0128
+    ],
+    [
+     22.2529,
+     39.051
+    ],
+    [
+     21.7024,
+     39.7005
+    ],
+    [
+     21.6845,
+     39.7643
+    ],
+    [
+     22.2135,
+     40.8617
+    ],
+    [
+     22.2996,
+     40.8899
+    ],
+    [
+     22.9736,
+     40.8881
+    ],
+    [
+     23.0489,
+     40.8498
+    ],
+    [
+     23.0688,
+     40.7999
+    ],
+    [
+     23.0644,
+     39.3338
+    ],
+    [
+     23.0373,
+     39.2906
+    ],
+    [
+     23.0047,
+     39.2706
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "cru"
+  },
+  {
+   "id": "achaea",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Principality of Achaea",
+   "area": [
+    [
+     21.9002,
+     36.8781
+    ],
+    [
+     21.8469,
+     36.8919
+    ],
+    [
+     21.8142,
+     36.9283
+    ],
+    [
+     21.5134,
+     37.6781
+    ],
+    [
+     21.5126,
+     37.7198
+    ],
+    [
+     21.5288,
+     37.7447
+    ],
+    [
+     21.5722,
+     37.7685
+    ],
+    [
+     22.3728,
+     37.9687
+    ],
+    [
+     22.4394,
+     37.9649
+    ],
+    [
+     22.4772,
+     37.9383
+    ],
+    [
+     22.4912,
+     37.9
+    ],
+    [
+     22.4831,
+     36.9224
+    ],
+    [
+     22.4499,
+     36.8901
+    ],
+    [
+     22.3998,
+     36.8781
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "cru"
+  }
+ ],
+ "steps": [
+  {
+   "id": "contract",
+   "title": "A fleet ordered from Venice",
+   "time": "March 1201",
+   "narrative": "Pope Innocent III preached a new crusade from 1198. The barons who took it up chose to go by sea to Egypt, the dominant Muslim power of the eastern Mediterranean, and sent envoys to bargain for ships. Genoa had no interest. In March 1201 Doge Enrico Dandolo of Venice agreed to carry 33,500 crusaders, and the republic then spent a full year building a fleet and halting much of its trade. Count Theobald of Champagne, the elected leader, died that year, and Boniface of Montferrat took command.",
+   "positions": {
+    "fleet": {
+     "at": [
+      12.335,
+      45.437
+     ],
+     "state": "ready"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      11.2,
+      45.9
+     ],
+     "text": "33,500 men contracted",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1201,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     11.0,
+     45.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Republic of Venice",
+     "wikidata": "Q4948",
+     "role": "built the fleet",
+     "show": true
+    },
+    {
+     "name": "Enrico Dandolo",
+     "wikidata": "Q205688",
+     "role": "doge of Venice"
+    },
+    {
+     "name": "Boniface I, Marquess of Montferrat",
+     "wikidata": "Q312369",
+     "role": "leader after Theobald"
+    },
+    {
+     "name": "Pope Innocent III",
+     "wikidata": "Q128076",
+     "role": "called the crusade"
+    }
+   ],
+   "features": {
+    "venice": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "lido",
+   "title": "The debt at Venice",
+   "time": "May to October 1202",
+   "narrative": "By May 1202 only about 12,000 crusaders had gathered, not the 33,500 promised, because many sailed from other ports. They could not pay the 85,000 silver marks owed. Dandolo, aged and blind, proposed that they settle by helping Venice retake Zara, a Dalmatian port that had rebelled against Venice and now stood under the king of Hungary and Croatia, himself a crusader. Many knights objected and some, such as Simon de Montfort, left. The fleet of galleys and transports sailed in early October.",
+   "notes": [
+    {
+     "at": [
+      13.2,
+      45.9
+     ],
+     "text": "50 galleys, 450 transports waited",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1202,
+    "month": 5,
+    "end": {
+     "year": 1202,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     13.8,
+     44.8
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Republic of Venice",
+     "wikidata": "Q4948",
+     "role": "owed payment",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q1470101",
+     "role": "protected Zara",
+     "show": true
+    },
+    {
+     "name": "Simon de Montfort, 5th Earl of Leicester",
+     "wikidata": "Q303703",
+     "role": "refused to attack Zara"
+    }
+   ]
+  },
+  {
+   "id": "south",
+   "title": "Crusaders by other roads",
+   "time": "Summer 1202 to spring 1203",
+   "narrative": "Not everyone went to Venice. Several parties turned south at Piacenza in summer 1202 for south Italian ports, and some hundreds of knights reached the Holy Land that way, too few to break King Aimery's truce with the Ayyubids. After Zara more men left: about 2,000 slipped away from the army, and two ships carrying them sank. Abbot Martin of Pairis reached Acre on 25 April 1203 amid plague. Simon de Montfort and his followers avoided Zara, camped in Hungary and later sailed for Palestine from Italy.",
+   "positions": {
+    "south": {
+     "at": [
+      35.076,
+      32.928
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "south",
+     "type": "march",
+     "path": [
+      [
+       9.695,
+       45.053
+      ],
+      [
+       12.57,
+       44.06
+      ],
+      [
+       13.5,
+       43.6
+      ],
+      [
+       14.2,
+       42.46
+      ],
+      [
+       15.891,
+       41.61
+      ],
+      [
+       17.0,
+       40.5
+      ],
+      [
+       19.0,
+       38.5
+      ],
+      [
+       21.0,
+       36.0
+      ],
+      [
+       24.5,
+       34.5
+      ],
+      [
+       30.0,
+       33.9
+      ],
+      [
+       35.076,
+       32.928
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.5,
+      43.1
+     ],
+     "text": "About 2,000 left after Zara",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1202,
+    "month": 7,
+    "end": {
+     "year": 1203,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     19.0,
+     40.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Ayyubid dynasty",
+     "wikidata": "Q180114",
+     "role": "held the truce with Jerusalem"
+    },
+    {
+     "name": "Simon de Montfort, 5th Earl of Leicester",
+     "wikidata": "Q303703",
+     "role": "led defectors from Zara"
+    }
+   ],
+   "features": {
+    "route2": {
+     "active": true,
+     "line": [
+      [
+       9.695,
+       45.053
+      ],
+      [
+       10.1117,
+       44.9156
+      ],
+      [
+       10.5264,
+       44.7767
+      ],
+      [
+       10.9392,
+       44.6363
+      ],
+      [
+       11.3499,
+       44.4944
+      ],
+      [
+       11.7586,
+       44.351
+      ],
+      [
+       12.1653,
+       44.2062
+      ],
+      [
+       12.57,
+       44.06
+      ],
+      [
+       12.8816,
+       43.9075
+      ],
+      [
+       13.1916,
+       43.7542
+      ],
+      [
+       13.5,
+       43.6
+      ],
+      [
+       13.6775,
+       43.3154
+      ],
+      [
+       13.8533,
+       43.0305
+      ],
+      [
+       14.0274,
+       42.7454
+      ],
+      [
+       14.2,
+       42.46
+      ],
+      [
+       14.5418,
+       42.292
+      ],
+      [
+       14.8818,
+       42.123
+      ],
+      [
+       15.22,
+       41.953
+      ],
+      [
+       15.5564,
+       41.782
+      ],
+      [
+       15.891,
+       41.61
+      ],
+      [
+       16.1718,
+       41.3335
+      ],
+      [
+       16.4502,
+       41.0563
+      ],
+      [
+       16.7262,
+       40.7785
+      ],
+      [
+       17.0,
+       40.5
+      ],
+      [
+       17.2564,
+       40.2519
+      ],
+      [
+       17.5109,
+       40.0032
+      ],
+      [
+       17.7636,
+       39.754
+      ],
+      [
+       18.0144,
+       39.5043
+      ],
+      [
+       18.2634,
+       39.254
+      ],
+      [
+       18.5107,
+       39.0032
+      ],
+      [
+       18.7562,
+       38.7518
+      ],
+      [
+       19.0,
+       38.5
+      ],
+      [
+       19.2289,
+       38.2239
+      ],
+      [
+       19.4561,
+       37.9474
+      ],
+      [
+       19.6815,
+       37.6704
+      ],
+      [
+       19.9053,
+       37.3931
+      ],
+      [
+       20.1275,
+       37.1153
+      ],
+      [
+       20.348,
+       36.837
+      ],
+      [
+       20.5669,
+       36.5584
+      ],
+      [
+       20.7842,
+       36.2794
+      ],
+      [
+       21.0,
+       36.0
+      ],
+      [
+       21.3953,
+       35.8384
+      ],
+      [
+       21.789,
+       35.6755
+      ],
+      [
+       22.1811,
+       35.5113
+      ],
+      [
+       22.5716,
+       35.3458
+      ],
+      [
+       22.9604,
+       35.1791
+      ],
+      [
+       23.3477,
+       35.0111
+      ],
+      [
+       23.7334,
+       34.842
+      ],
+      [
+       24.1175,
+       34.6716
+      ],
+      [
+       24.5,
+       34.5
+      ],
+      [
+       24.9257,
+       34.4626
+      ],
+      [
+       25.351,
+       34.4237
+      ],
+      [
+       25.7759,
+       34.3834
+      ],
+      [
+       26.2005,
+       34.3416
+      ],
+      [
+       26.6245,
+       34.2983
+      ],
+      [
+       27.0482,
+       34.2536
+      ],
+      [
+       27.4713,
+       34.2074
+      ],
+      [
+       27.894,
+       34.1598
+      ],
+      [
+       28.3162,
+       34.1107
+      ],
+      [
+       28.738,
+       34.0602
+      ],
+      [
+       29.1592,
+       34.0082
+      ],
+      [
+       29.5798,
+       33.9548
+      ],
+      [
+       30.0,
+       33.9
+      ],
+      [
+       30.3944,
+       33.8326
+      ],
+      [
+       30.7882,
+       33.764
+      ],
+      [
+       31.1813,
+       33.6941
+      ],
+      [
+       31.5738,
+       33.623
+      ],
+      [
+       31.9657,
+       33.5507
+      ],
+      [
+       32.3569,
+       33.4771
+      ],
+      [
+       32.7474,
+       33.4023
+      ],
+      [
+       33.1372,
+       33.3263
+      ],
+      [
+       33.5264,
+       33.249
+      ],
+      [
+       33.9148,
+       33.1706
+      ],
+      [
+       34.3026,
+       33.0909
+      ],
+      [
+       34.6897,
+       33.01
+      ],
+      [
+       35.076,
+       32.928
+      ]
+     ]
+    },
+    "acre": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "zara",
+   "title": "The sack of Zara",
+   "time": "November 1202",
+   "narrative": "The army reached Zara on 10 and 11 November. The townspeople hung crosses from their walls to show they were Catholics, but the city fell on 24 November after a short siege and was pillaged, and Venetians and other crusaders came to blows over the spoils. It was the first assault by a crusading army on a Catholic city. Innocent III, who had forbidden such attacks, excommunicated the participants, but the leaders hid the letter from the rank and file. The Venetians then pulled down Zara's fortifications.",
+   "positions": {
+    "south": {
+     "state": "hidden"
+    },
+    "fleet": {
+     "at": [
+      15.235,
+      44.117
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       12.335,
+       45.437
+      ],
+      [
+       12.9,
+       45.1
+      ],
+      [
+       13.5,
+       44.6
+      ],
+      [
+       14.2,
+       44.1
+      ],
+      [
+       14.9,
+       43.95
+      ],
+      [
+       15.235,
+       44.117
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      15.45,
+      44.3
+     ],
+     "text": "Captured 24 Nov 1202",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1202,
+    "month": 11,
+    "end": {
+     "year": 1202,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     13.8,
+     44.8
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Siege of Zara",
+     "wikidata": "Q604739",
+     "role": "the first diversion"
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q1470101",
+     "role": "lost its port",
+     "show": true
+    },
+    {
+     "name": "Republic of Venice",
+     "wikidata": "Q4948",
+     "role": "retook Zara",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       12.335,
+       45.437
+      ],
+      [
+       12.9,
+       45.1
+      ],
+      [
+       13.5,
+       44.6
+      ],
+      [
+       14.2,
+       44.1
+      ],
+      [
+       14.9,
+       43.95
+      ],
+      [
+       15.235,
+       44.117
+      ]
+     ]
+    },
+    "zara": {
+     "active": true,
+     "state": "captured",
+     "by": "ven"
+    }
+   }
+  },
+  {
+   "id": "offer",
+   "title": "A prince's bargain",
+   "time": "January to April 1203",
+   "narrative": "While the army wintered at Zara, an offer arrived on 1 January 1203 from Alexios Angelos, son of the deposed emperor Isaac II. At the court of Philip of Swabia, which Boniface had visited, he promised to clear the debt, pay 200,000 silver marks, supply 10,000 troops and place the Greek Church under Rome if the crusaders restored his father. Dandolo, who bore Byzantium a personal grudge according to the Chronicle of Novgorod, backed the plan, and most leaders accepted. In February Innocent lifted the excommunication from the non-Venetians. Dissenters under Renaud of Montmirail sailed to Syria.",
+   "date": {
+    "year": 1203,
+    "month": 1,
+    "end": {
+     "year": 1203,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     17.5,
+     42.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Alexios IV Angelos",
+     "wikidata": "Q37069",
+     "role": "pretender to the Byzantine throne"
+    },
+    {
+     "name": "Alexios III Angelos",
+     "wikidata": "Q37065",
+     "role": "reigning emperor"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "the target",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sail",
+   "title": "Sailing for Constantinople",
+   "time": "Late April to June 1203",
+   "narrative": "The remaining fleet, some 60 war galleys, 100 horse transports and 50 large transports manned by about 10,000 Venetian oarsmen and marines, sailed from Zara late in April 1203 with 300 siege engines aboard. Alexios Angelos joined it at Corfu, and the main army reached Constantinople on 23 June. The sources used give no track: the line drawn round the Peloponnese and up the Aegean and the Dardanelles is a plausible sea lane. Innocent hedged, ordering no more attacks on Christians unless they hindered the crusade, but he did not condemn the scheme outright.",
+   "positions": {
+    "fleet": {
+     "at": [
+      29.025,
+      40.991
+     ]
+    },
+    "alex": {
+     "at": [
+      29.025,
+      40.991
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       15.235,
+       44.117
+      ],
+      [
+       15.6,
+       43.7
+      ],
+      [
+       16.8,
+       42.9
+      ],
+      [
+       18.3,
+       41.6
+      ],
+      [
+       19.4,
+       40.2
+      ],
+      [
+       19.919,
+       39.622
+      ],
+      [
+       19.3,
+       38.9
+      ],
+      [
+       20.4,
+       37.3
+      ],
+      [
+       21.5,
+       36.2
+      ],
+      [
+       23.0,
+       36.25
+      ],
+      [
+       24.6,
+       37.4
+      ],
+      [
+       25.4,
+       38.7
+      ],
+      [
+       26.0,
+       39.9
+      ],
+      [
+       26.7,
+       40.35
+      ],
+      [
+       27.8,
+       40.75
+      ],
+      [
+       29.025,
+       40.991
+      ]
+     ]
+    },
+    {
+     "unit": "alex",
+     "type": "sail",
+     "path": [
+      [
+       19.919,
+       39.622
+      ],
+      [
+       19.3,
+       38.9
+      ],
+      [
+       20.4,
+       37.3
+      ],
+      [
+       21.5,
+       36.2
+      ],
+      [
+       23.0,
+       36.25
+      ],
+      [
+       24.6,
+       37.4
+      ],
+      [
+       25.4,
+       38.7
+      ],
+      [
+       26.0,
+       39.9
+      ],
+      [
+       26.7,
+       40.35
+      ],
+      [
+       27.8,
+       40.75
+      ],
+      [
+       29.025,
+       40.991
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1203,
+    "month": 4,
+    "end": {
+     "year": 1203,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     23.0,
+     39.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Republic of Venice",
+     "wikidata": "Q4948",
+     "role": "supplied the fleet",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "the destination",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       12.335,
+       45.437
+      ],
+      [
+       12.9,
+       45.1
+      ],
+      [
+       13.5,
+       44.6
+      ],
+      [
+       14.2,
+       44.1
+      ],
+      [
+       14.9,
+       43.95
+      ],
+      [
+       15.235,
+       44.117
+      ],
+      [
+       15.6,
+       43.7
+      ],
+      [
+       16.2039,
+       43.3016
+      ],
+      [
+       16.8,
+       42.9
+      ],
+      [
+       17.5577,
+       42.2524
+      ],
+      [
+       18.3,
+       41.6
+      ],
+      [
+       18.8558,
+       40.9013
+      ],
+      [
+       19.4,
+       40.2
+      ],
+      [
+       19.919,
+       39.622
+      ],
+      [
+       19.3,
+       38.9
+      ],
+      [
+       19.672,
+       38.3678
+      ],
+      [
+       20.0387,
+       37.8345
+      ],
+      [
+       20.4,
+       37.3
+      ],
+      [
+       20.9539,
+       36.7513
+      ],
+      [
+       21.5,
+       36.2
+      ],
+      [
+       22.2498,
+       36.2273
+      ],
+      [
+       23.0,
+       36.25
+      ],
+      [
+       23.794,
+       36.8277
+      ],
+      [
+       24.6,
+       37.4
+      ],
+      [
+       24.9964,
+       38.0507
+      ],
+      [
+       25.4,
+       38.7
+      ],
+      [
+       25.6974,
+       39.3004
+      ],
+      [
+       26.0,
+       39.9
+      ],
+      [
+       26.7,
+       40.35
+      ],
+      [
+       27.2484,
+       40.5513
+      ],
+      [
+       27.8,
+       40.75
+      ],
+      [
+       28.4114,
+       40.8721
+      ],
+      [
+       29.025,
+       40.991
+      ]
+     ]
+    },
+    "corfu": {
+     "active": true
+    },
+    "chalcedon": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "galata",
+   "title": "The chain broken",
+   "time": "July 1203",
+   "narrative": "About 200 ships ferried the army across the Bosphorus, where Alexios III had drawn up his men north of Galata. The knights charged straight out of the horse transports and the Byzantines fled. The crusaders besieged the Tower of Galata, which anchored the chain across the Golden Horn, and took it after a sally went wrong. On 6 July the great ship Aquila broke the chain, and the Venetian fleet entered the harbour. The crusaders paraded the claimant under the walls, but the citizens jeered rather than welcomed him.",
+   "positions": {
+    "fleet": {
+     "at": [
+      28.973,
+      41.025
+     ]
+    },
+    "alex": {
+     "at": [
+      28.973,
+      41.025
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       29.025,
+       40.991
+      ],
+      [
+       29.0,
+       41.0
+      ],
+      [
+       28.973,
+       41.025
+      ]
+     ]
+    },
+    {
+     "unit": "alex",
+     "type": "sail",
+     "path": [
+      [
+       29.025,
+       40.991
+      ],
+      [
+       29.0,
+       41.0
+      ],
+      [
+       28.973,
+       41.025
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      29.0,
+      41.04
+     ],
+     "text": "Chain broken 6 July",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1203,
+    "month": 7,
+    "end": {
+     "year": 1203,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     28.95,
+     41.02
+    ],
+    "zoom": 10.5
+   },
+   "entities": [
+    {
+     "name": "Siege of Constantinople",
+     "wikidata": "Q767844",
+     "role": "first siege"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "defended the city",
+     "show": true
+    },
+    {
+     "name": "Constantinople",
+     "wikidata": "Q16869",
+     "role": "the capital"
+    }
+   ],
+   "features": {
+    "constantinople": {
+     "active": true,
+     "state": "contested"
+    },
+    "galata": {
+     "active": true,
+     "state": "captured",
+     "by": "cru"
+    },
+    "route": {
+     "line": [
+      [
+       12.335,
+       45.437
+      ],
+      [
+       12.9,
+       45.1
+      ],
+      [
+       13.5,
+       44.6
+      ],
+      [
+       14.2,
+       44.1
+      ],
+      [
+       14.9,
+       43.95
+      ],
+      [
+       15.235,
+       44.117
+      ],
+      [
+       15.6,
+       43.7
+      ],
+      [
+       16.2039,
+       43.3016
+      ],
+      [
+       16.8,
+       42.9
+      ],
+      [
+       17.5577,
+       42.2524
+      ],
+      [
+       18.3,
+       41.6
+      ],
+      [
+       18.8558,
+       40.9013
+      ],
+      [
+       19.4,
+       40.2
+      ],
+      [
+       19.919,
+       39.622
+      ],
+      [
+       19.3,
+       38.9
+      ],
+      [
+       19.672,
+       38.3678
+      ],
+      [
+       20.0387,
+       37.8345
+      ],
+      [
+       20.4,
+       37.3
+      ],
+      [
+       20.9539,
+       36.7513
+      ],
+      [
+       21.5,
+       36.2
+      ],
+      [
+       22.2498,
+       36.2273
+      ],
+      [
+       23.0,
+       36.25
+      ],
+      [
+       23.794,
+       36.8277
+      ],
+      [
+       24.6,
+       37.4
+      ],
+      [
+       24.9964,
+       38.0507
+      ],
+      [
+       25.4,
+       38.7
+      ],
+      [
+       25.6974,
+       39.3004
+      ],
+      [
+       26.0,
+       39.9
+      ],
+      [
+       26.7,
+       40.35
+      ],
+      [
+       27.2484,
+       40.5513
+      ],
+      [
+       27.8,
+       40.75
+      ],
+      [
+       28.4114,
+       40.8721
+      ],
+      [
+       29.025,
+       40.991
+      ],
+      [
+       29.0,
+       41.0
+      ],
+      [
+       28.973,
+       41.025
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "assault",
+   "title": "Fire and flight",
+   "time": "11 July to 1 August 1203",
+   "narrative": "On 11 July the crusaders camped opposite the Blachernae palace. On 17 July four divisions attacked the land walls while the Venetians assailed the sea walls from the Golden Horn. The Venetians took about 25 towers but pulled back under cover of a fire that left some 20,000 people homeless. Alexios III then led out his army but lost his nerve and went back inside, and soon after he fled to Mosynopolis in Thrace. The officials freed Isaac II, and on 1 August the crusaders had his son crowned co-emperor as Alexios IV.",
+   "positions": {
+    "a3": {
+     "at": [
+      25.325,
+      41.129
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a3",
+     "type": "retreat",
+     "path": [
+      [
+       28.976,
+       41.012
+      ],
+      [
+       27.9,
+       41.3
+      ],
+      [
+       26.0,
+       41.4
+      ],
+      [
+       25.325,
+       41.129
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.78,
+      41.2
+     ],
+     "text": "Alexios III flees",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1203,
+    "month": 7,
+    "end": {
+     "year": 1203,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     27.4,
+     41.1
+    ],
+    "zoom": 7.3
+   },
+   "entities": [
+    {
+     "name": "Alexios III Angelos",
+     "wikidata": "Q37065",
+     "role": "fled the city"
+    },
+    {
+     "name": "Alexios IV Angelos",
+     "wikidata": "Q37069",
+     "role": "crowned co-emperor"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "deposed its emperor",
+     "show": true
+    }
+   ],
+   "features": {
+    "blach": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "reign",
+   "title": "A reign on borrowed time",
+   "time": "August 1203 to January 1204",
+   "narrative": "Alexios IV could not meet his promises: melting down icons for their gold and silver raised only about 100,000 silver marks, and the Greeks saw it as sacrilege. He persuaded the crusaders to extend their stay to April 1204 and led 6,000 of them against his uncle at Adrianople. While he was away in August, rioters killed a number of Latin residents; armed Westerners struck back and set the Great Fire of 19 to 21 August to cover their retreat, leaving perhaps 100,000 people homeless. Isaac II died in January 1204 and the Senate's choice of a successor declined the crown.",
+   "positions": {
+    "a3": {
+     "state": "hidden"
+    },
+    "alex": {
+     "state": "hidden"
+    },
+    "adr": {
+     "at": [
+      26.559,
+      41.676
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "adr",
+     "type": "march",
+     "path": [
+      [
+       28.976,
+       41.012
+      ],
+      [
+       27.9,
+       41.3
+      ],
+      [
+       26.559,
+       41.676
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.95,
+      41.07
+     ],
+     "text": "Great Fire, 19-21 August",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1203,
+    "month": 8,
+    "end": {
+     "year": 1204,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     27.6,
+     41.2
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Alexios IV Angelos",
+     "wikidata": "Q37069",
+     "role": "co-emperor in debt"
+    },
+    {
+     "name": "Isaac II Angelos",
+     "wikidata": "Q37135",
+     "role": "blind co-emperor, died January 1204"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "in unrest",
+     "show": true
+    }
+   ],
+   "features": {
+    "adrianople": {
+     "active": true
+    },
+    "fire": {
+     "active": true,
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "mourtzouphlos",
+   "title": "The coup and the failed assault",
+   "time": "February to 9 April 1204",
+   "narrative": "Alexios Doukas, called Mourtzouphlos, led the anti-Latin party. He imprisoned Alexios IV, declared himself emperor as Alexios V on 5 February, had his prisoner strangled on 8 February and strengthened the walls. The crusaders and Venetians demanded the old contract be honoured, and on 9 April they attacked again. Missiles shattered siege engines, a wind from the shore kept most ships from the walls, and only five towers were engaged and none held. Latin clergy then told the army that the attack on murderers of their lord was righteous, and the Pope's letter forbidding it was suppressed.",
+   "positions": {
+    "adr": {
+     "state": "hidden"
+    },
+    "fleet": {
+     "at": [
+      28.95,
+      41.03
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "attack",
+     "path": [
+      [
+       28.973,
+       41.025
+      ],
+      [
+       28.95,
+       41.03
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.93,
+      41.055
+     ],
+     "text": "Assault of 9 April fails",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1204,
+    "month": 2,
+    "end": {
+     "year": 1204,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     28.9,
+     41.02
+    ],
+    "zoom": 10.5
+   },
+   "entities": [
+    {
+     "name": "Alexios V Doukas",
+     "wikidata": "Q37076",
+     "role": "seized the throne"
+    },
+    {
+     "name": "Alexios IV Angelos",
+     "wikidata": "Q37069",
+     "role": "strangled in February"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "under Alexios V",
+     "show": true
+    }
+   ],
+   "features": {
+    "blach": {
+     "state": "held"
+    },
+    "fire": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "sack",
+   "title": "The fall and sack of the city",
+   "time": "12 to 15 April 1204",
+   "narrative": "On 12 April a northern wind let Venetian ships close on the walls, and about seventy crusaders won a way in, some through breaches only a few knights wide. They took the Blachernae quarter and a second fire, set as a barrier, left another 15,000 homeless. Alexios V fled in the night when the unpaid Varangians left, and the city was entirely taken on 13 April. For three days the crusaders looted churches, monasteries and convents. The plunder was said to total about 900,000 silver marks, and Innocent III rebuked the army.",
+   "positions": {
+    "fleet": {
+     "at": [
+      28.976,
+      41.012
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "landing",
+     "path": [
+      [
+       28.95,
+       41.03
+      ],
+      [
+       28.976,
+       41.012
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.94,
+      41.0
+     ],
+     "text": "Three days of looting",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1204,
+    "month": 4,
+    "end": {
+     "year": 1204,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     28.9,
+     41.02
+    ],
+    "zoom": 10.5
+   },
+   "entities": [
+    {
+     "name": "Sack of Constantinople (1204)",
+     "wikidata": "Q1750892",
+     "role": "the city's capture"
+    },
+    {
+     "name": "Constantinople",
+     "wikidata": "Q16869",
+     "role": "sacked"
+    },
+    {
+     "name": "Pope Innocent III",
+     "wikidata": "Q128076",
+     "role": "rebuked the crusaders"
+    }
+   ],
+   "features": {
+    "constantinople": {
+     "state": "destroyed"
+    },
+    "blach": {
+     "state": "captured",
+     "by": "cru"
+    }
+   }
+  },
+  {
+   "id": "partition",
+   "title": "The empire divided",
+   "time": "May 1204 to 1205",
+   "narrative": "The leaders had agreed in March 1204 to share the empire between Venice and the crusaders. On 9 May Baldwin of Flanders was elected Latin emperor, and Boniface, who lost that vote, received Thessalonica as a kingdom. Under the Partitio Romaniae, signed on 1 October 1204, Venice took three-eighths of the empire, including Crete, other islands and part of Constantinople. Other crusader lords carved out Achaea, the Duchy of Athens and further lordships, while duchies planned in Asia Minor stayed on paper. When Baldwin campaigned in Thrace, its Byzantine lords called in the Bulgarian tsar Kaloyan, who crushed him at Adrianople on 14 April 1205.",
+   "date": {
+    "year": 1204,
+    "month": 5,
+    "end": {
+     "year": 1205,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     24.5,
+     39.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Latin Empire",
+     "wikidata": "Q178897",
+     "role": "founded 1204",
+     "show": true
+    },
+    {
+     "name": "Partitio terrarum imperii Romaniae",
+     "wikidata": "Q3544805",
+     "role": "the partition treaty"
+    },
+    {
+     "name": "Baldwin I of Constantinople",
+     "wikidata": "Q298896",
+     "role": "first Latin emperor"
+    },
+    {
+     "name": "Kingdom of Thessalonica",
+     "wikidata": "Q325461",
+     "role": "Boniface's kingdom",
+     "show": true
+    },
+    {
+     "name": "Principality of Achaea",
+     "wikidata": "Q332005",
+     "role": "Peloponnesian principality",
+     "show": true
+    }
+   ],
+   "features": {
+    "thrace": {
+     "active": true,
+     "state": "held"
+    },
+    "greece": {
+     "active": true,
+     "state": "held"
+    },
+    "achaea": {
+     "active": true,
+     "state": "held"
+    },
+    "thessalonica": {
+     "active": true,
+     "state": "founded"
+    },
+    "athens": {
+     "active": true,
+     "state": "founded"
+    },
+    "constantinople": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "after",
+   "title": "Latin states and Greek successors",
+   "time": "1205 to 1261",
+   "narrative": "The conquest broke the empire into rivals. Greek successor states formed at Nicaea, Trebizond and Epirus, and the Second Bulgarian Empire fought the Latins in Thrace. Boniface was killed fighting the Bulgarians and the Kingdom of Thessalonica fell to Epirus in 1224. Achaea grew into the strongest Latin state, and the Duchy of the Archipelago began in 1207. Worn down by war with Bulgaria and the Greek claimants, the Latin Empire lost Constantinople to the Nicaeans on 25 July 1261, while its garrison and the Venetian fleet were away on a raid. The period of Frankish rule in Greece, the Frankokratia, lasted far longer in some islands and the Peloponnese.",
+   "positions": {
+    "fleet": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1205,
+    "month": 6,
+    "end": {
+     "year": 1261,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     27.0,
+     39.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Empire of Nicaea",
+     "wikidata": "Q181254",
+     "role": "reconquered the capital",
+     "show": true
+    },
+    {
+     "name": "Despotate of Epirus",
+     "wikidata": "Q187684",
+     "role": "took Thessalonica",
+     "show": true
+    },
+    {
+     "name": "Second Bulgarian Empire",
+     "wikidata": "Q420759",
+     "role": "fought the Latins",
+     "show": true
+    },
+    {
+     "name": "Empire of Trebizond",
+     "wikidata": "Q178913",
+     "role": "Greek successor state",
+     "show": true
+    },
+    {
+     "name": "Reconquest of Constantinople",
+     "wikidata": "Q1400402",
+     "role": "the end, 1261"
+    }
+   ],
+   "features": {
+    "thessalonica": {
+     "state": "captured",
+     "by": "grk"
+    },
+    "nicaea": {
+     "active": true
+    },
+    "trebizond": {
+     "active": true
+    },
+    "constantinople": {
+     "state": "recovered"
+    },
+    "thrace": {
+     "state": "contested"
+    }
+   }
+  }
+ ]
+}

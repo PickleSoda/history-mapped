@@ -1,0 +1,4028 @@
+{
+ "schema": 3,
+ "slug": "imjin-war",
+ "kind": "war",
+ "entity": {
+  "name": "Imjin War",
+  "wikidata": "Q576338"
+ },
+ "title": "The Imjin War: Japan's invasions of Korea, 1592–1598",
+ "date_label": "1592–1598",
+ "year": 1592,
+ "period": {
+  "start": {
+   "year": 1592,
+   "month": 5
+  },
+  "end": {
+   "year": 1598,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   127.8,
+   36.5
+  ],
+  "zoom": 5.8
+ },
+ "intro": "In 1592 Toyotomi Hideyoshi, ruler of a newly unified Japan, mobilised about 158,800 soldiers, labourers\n        and transport troops to cross Korea and conquer Ming China. Landing at Busan on 23 May, his armies took Hanseong in under three weeks and Pyongyang\n        by July. The advance then stalled: Yi Sun-sin's fleet cut the sea supply route, local militias wore down\n        the garrisons, and a Ming army drove the Japanese back to the coast. After a failed truce Japan returned in\n        1597 and was again stopped, until Hideyoshi's death in September 1598 let the armies go home. The map follows\n        the land campaign north from Busan, the naval campaign that decided it, and the second invasion.",
+ "outcome": "Japan withdrew at the end of 1598 with nothing gained. Korea suffered most; George H. Jones put the\n        war's military and civilian casualties at a million. Ming China bore a heavy financial burden, and the war\n        weakened the Toyotomi clan, whose heir Tokugawa Ieyasu displaced.",
+ "uncertainty": "All march and sailing routes are reconstructed from the places named in the sources; the\n        waypoints (Daegu, Anbyon, the sea points off Okpo, Hansan, Chilcheollyang, Myeongnyang and Noryang) are\n        conjectural. Chilcheollyang is drawn in the strait between Geoje and Chilcheon island, where the battle's\n        article puts it; its Wikidata point lies further south. The shaded Japanese-held areas are approximate hulls\n        round named towns. Uiju as the court's refuge and the positions of Byeokjegwan and Myeongnyang are placed\n        from modern points. Dates for the first naval battles conflict within the source article, which also dates\n        the Pyongyang siege to 5 February but places it before the January retaking of Kaesong. The war article\n        names Katō Kiyomasa as the attacker at Haengju, the battle's own article Ukita Hideie and others. Casualty\n        figures differ widely between Korean, Japanese and Chinese accounts.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Japanese advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Korean and naval routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Japanese-held ground (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Imjin War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Imjin_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "j",
+   "name": "Japan",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Azuchi-Momoyama period",
+    "wikidata": "Q319531"
+   }
+  },
+  {
+   "id": "k",
+   "name": "Joseon",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Joseon",
+    "wikidata": "Q28179"
+   }
+  },
+  {
+   "id": "m",
+   "name": "Ming China",
+   "color": "#ca8a04",
+   "polity": {
+    "name": "Ming dynasty",
+    "wikidata": "Q9903"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "j1",
+   "side": "j",
+   "kind": "army",
+   "label": "Konishi's First Division"
+  },
+  {
+   "id": "j2",
+   "side": "j",
+   "kind": "army",
+   "label": "Katō's Second Division"
+  },
+  {
+   "id": "jsouth",
+   "side": "j",
+   "kind": "army",
+   "label": "Ukita Hideie's army"
+  },
+  {
+   "id": "jfleet",
+   "side": "j",
+   "kind": "fleet",
+   "label": "Japanese fleet"
+  },
+  {
+   "id": "kfleet",
+   "side": "k",
+   "kind": "fleet",
+   "label": "Yi Sun-sin's fleet"
+  },
+  {
+   "id": "wonfleet",
+   "side": "k",
+   "kind": "fleet",
+   "label": "Won Gyun's fleet"
+  },
+  {
+   "id": "kwon",
+   "side": "k",
+   "kind": "army",
+   "label": "Kwon Yul's garrison"
+  },
+  {
+   "id": "ming",
+   "side": "m",
+   "kind": "army",
+   "label": "Ming army"
+  },
+  {
+   "id": "mingw",
+   "side": "m",
+   "kind": "army",
+   "label": "Ming western force"
+  }
+ ],
+ "features": [
+  {
+   "id": "tsushima",
+   "kind": "port",
+   "label": "Tsushima",
+   "at": [
+    129.333,
+    34.417
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tsushima Island",
+    "wikidata": "Q52051"
+   }
+  },
+  {
+   "id": "busan",
+   "kind": "port",
+   "label": "Busan",
+   "at": [
+    129.075,
+    35.18
+   ],
+   "active": false,
+   "entity": {
+    "name": "Busan"
+   }
+  },
+  {
+   "id": "dongnae",
+   "kind": "city",
+   "label": "Dongnae",
+   "at": [
+    129.077,
+    35.205
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dongnae"
+   }
+  },
+  {
+   "id": "gyeongju",
+   "kind": "city",
+   "label": "Gyeongju",
+   "at": [
+    129.217,
+    35.85
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gyeongju",
+    "wikidata": "Q42097"
+   }
+  },
+  {
+   "id": "sangju",
+   "kind": "city",
+   "label": "Sangju",
+   "at": [
+    128.159,
+    36.41
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sangju"
+   }
+  },
+  {
+   "id": "chungju",
+   "kind": "city",
+   "label": "Chungju",
+   "at": [
+    127.926,
+    36.991
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chungju"
+   }
+  },
+  {
+   "id": "seoul",
+   "kind": "city",
+   "label": "Hanseong",
+   "at": [
+    126.978,
+    37.567
+   ],
+   "active": false,
+   "entity": {
+    "name": "Seoul"
+   }
+  },
+  {
+   "id": "kaesong",
+   "kind": "city",
+   "label": "Kaesong",
+   "at": [
+    126.543,
+    37.969
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kaesong"
+   }
+  },
+  {
+   "id": "pyongyang",
+   "kind": "city",
+   "label": "Pyongyang",
+   "at": [
+    125.753,
+    39.02
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pyongyang"
+   }
+  },
+  {
+   "id": "uiju",
+   "kind": "city",
+   "label": "Uiju",
+   "at": [
+    124.67,
+    40.21
+   ],
+   "active": false,
+   "entity": {
+    "name": "Uiju"
+   }
+  },
+  {
+   "id": "hamhung",
+   "kind": "city",
+   "label": "Hamhung",
+   "at": [
+    127.538,
+    39.917
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hamhung"
+   }
+  },
+  {
+   "id": "hoeryong",
+   "kind": "city",
+   "label": "Hoeryong",
+   "at": [
+    129.754,
+    42.434
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hoeryong"
+   }
+  },
+  {
+   "id": "jinju",
+   "kind": "city",
+   "label": "Jinju",
+   "at": [
+    128.108,
+    35.18
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jinju"
+   }
+  },
+  {
+   "id": "namwon",
+   "kind": "city",
+   "label": "Namwon",
+   "at": [
+    127.39,
+    35.416
+   ],
+   "active": false,
+   "entity": {
+    "name": "Namwon"
+   }
+  },
+  {
+   "id": "ulsan",
+   "kind": "city",
+   "label": "Ulsan",
+   "at": [
+    129.312,
+    35.539
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ulsan"
+   }
+  },
+  {
+   "id": "suncheon",
+   "kind": "city",
+   "label": "Suncheon",
+   "at": [
+    127.487,
+    34.951
+   ],
+   "active": false,
+   "entity": {
+    "name": "Suncheon"
+   }
+  },
+  {
+   "id": "okpo",
+   "kind": "site",
+   "label": "Okpo, 1592",
+   "at": [
+    128.693,
+    34.895
+   ],
+   "entity": {
+    "name": "Battle of Okpo"
+   },
+   "active": false
+  },
+  {
+   "id": "sacheon",
+   "kind": "site",
+   "label": "Sacheon, 1592",
+   "at": [
+    128.065,
+    35.003
+   ],
+   "entity": {
+    "name": "Battle of Sacheon"
+   },
+   "active": false
+  },
+  {
+   "id": "hansan",
+   "kind": "site",
+   "label": "Hansan Island, 1592",
+   "at": [
+    128.5025,
+    34.762
+   ],
+   "entity": {
+    "name": "Battle of Hansan Island"
+   },
+   "active": false
+  },
+  {
+   "id": "byeokje",
+   "kind": "site",
+   "label": "Byeokjegwan, 1593",
+   "at": [
+    126.899,
+    37.704
+   ],
+   "entity": {
+    "name": "Battle of Byeokjegwan",
+    "wikidata": "Q484029"
+   },
+   "active": false
+  },
+  {
+   "id": "haengju",
+   "kind": "site",
+   "label": "Haengju, 1593",
+   "at": [
+    126.808,
+    37.597
+   ],
+   "entity": {
+    "name": "Battle of Haengju"
+   },
+   "active": false
+  },
+  {
+   "id": "chilcheon",
+   "kind": "site",
+   "label": "Chilcheollyang, 1597",
+   "at": [
+    128.6,
+    34.975
+   ],
+   "entity": {
+    "name": "Battle of Chilcheollyang",
+    "wikidata": "Q483088"
+   },
+   "active": false
+  },
+  {
+   "id": "myeongnyang",
+   "kind": "site",
+   "label": "Myeongnyang, 1597",
+   "at": [
+    126.31,
+    34.571
+   ],
+   "entity": {
+    "name": "Battle of Myeongnyang"
+   },
+   "active": false
+  },
+  {
+   "id": "noryang",
+   "kind": "site",
+   "label": "Noryang, 1598",
+   "at": [
+    127.87,
+    34.935
+   ],
+   "entity": {
+    "name": "Battle of Noryang"
+   },
+   "active": false
+  },
+  {
+   "id": "hroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Konishi's march to Pyongyang, 1592",
+   "line": [
+    [
+     129.333,
+     34.417
+    ],
+    [
+     129.2475,
+     34.6714
+    ],
+    [
+     129.1615,
+     34.9257
+    ],
+    [
+     129.075,
+     35.18
+    ],
+    [
+     129.077,
+     35.205
+    ],
+    [
+     128.9189,
+     35.4269
+    ],
+    [
+     128.7599,
+     35.6485
+    ],
+    [
+     128.6,
+     35.87
+    ],
+    [
+     128.3803,
+     36.1402
+    ],
+    [
+     128.159,
+     36.41
+    ],
+    [
+     128.0429,
+     36.7006
+    ],
+    [
+     127.926,
+     36.991
+    ],
+    [
+     127.6116,
+     37.1838
+    ],
+    [
+     127.2956,
+     37.3758
+    ],
+    [
+     126.978,
+     37.567
+    ],
+    [
+     126.7611,
+     37.7682
+    ],
+    [
+     126.543,
+     37.969
+    ],
+    [
+     126.3476,
+     38.2322
+    ],
+    [
+     126.1509,
+     38.4952
+    ],
+    [
+     125.9527,
+     38.7578
+    ],
+    [
+     125.753,
+     39.02
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Katō's march to Hoeryong, 1592",
+   "line": [
+    [
+     129.075,
+     35.18
+    ],
+    [
+     129.1457,
+     35.515
+    ],
+    [
+     129.217,
+     35.85
+    ],
+    [
+     128.9085,
+     35.8604
+    ],
+    [
+     128.6,
+     35.87
+    ],
+    [
+     128.4333,
+     36.1506
+    ],
+    [
+     128.2654,
+     36.431
+    ],
+    [
+     128.0963,
+     36.7111
+    ],
+    [
+     127.926,
+     36.991
+    ],
+    [
+     127.6116,
+     37.1838
+    ],
+    [
+     127.2956,
+     37.3758
+    ],
+    [
+     126.978,
+     37.567
+    ],
+    [
+     127.0558,
+     37.9029
+    ],
+    [
+     127.1343,
+     38.2387
+    ],
+    [
+     127.2135,
+     38.5745
+    ],
+    [
+     127.2935,
+     38.9102
+    ],
+    [
+     127.3742,
+     39.2458
+    ],
+    [
+     127.4557,
+     39.5815
+    ],
+    [
+     127.538,
+     39.917
+    ],
+    [
+     127.8672,
+     40.0703
+    ],
+    [
+     128.1979,
+     40.2226
+    ],
+    [
+     128.5301,
+     40.3741
+    ],
+    [
+     128.8638,
+     40.5245
+    ],
+    [
+     129.199,
+     40.674
+    ],
+    [
+     129.323,
+     40.961
+    ],
+    [
+     129.4633,
+     41.2736
+    ],
+    [
+     129.605,
+     41.586
+    ],
+    [
+     129.6588,
+     41.8245
+    ],
+    [
+     129.713,
+     42.063
+    ],
+    [
+     129.7334,
+     42.2485
+    ],
+    [
+     129.754,
+     42.434
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "mroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Ming advance, 1593",
+   "line": [
+    [
+     124.67,
+     40.21
+    ],
+    [
+     124.9359,
+     39.9803
+    ],
+    [
+     125.2,
+     39.75
+    ],
+    [
+     125.3856,
+     39.507
+    ],
+    [
+     125.5699,
+     39.2636
+    ],
+    [
+     125.753,
+     39.02
+    ],
+    [
+     125.9527,
+     38.7578
+    ],
+    [
+     126.1509,
+     38.4952
+    ],
+    [
+     126.3476,
+     38.2322
+    ],
+    [
+     126.543,
+     37.969
+    ],
+    [
+     126.7213,
+     37.8366
+    ],
+    [
+     126.899,
+     37.704
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese withdrawal to Busan, 1593–94",
+   "line": [
+    [
+     126.978,
+     37.567
+    ],
+    [
+     127.2956,
+     37.3758
+    ],
+    [
+     127.6116,
+     37.1838
+    ],
+    [
+     127.926,
+     36.991
+    ],
+    [
+     128.0963,
+     36.7111
+    ],
+    [
+     128.2654,
+     36.431
+    ],
+    [
+     128.4333,
+     36.1506
+    ],
+    [
+     128.6,
+     35.87
+    ],
+    [
+     128.7592,
+     35.6402
+    ],
+    [
+     128.9176,
+     35.4102
+    ],
+    [
+     129.075,
+     35.18
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "jroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance into Jeolla, 1597",
+   "line": [
+    [
+     129.075,
+     35.18
+    ],
+    [
+     128.7527,
+     35.1809
+    ],
+    [
+     128.4303,
+     35.1809
+    ],
+    [
+     128.108,
+     35.18
+    ],
+    [
+     127.7495,
+     35.2985
+    ],
+    [
+     127.39,
+     35.416
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "yroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Yi Sun-sin's sorties, 1592",
+   "line": [
+    [
+     127.85,
+     34.66
+    ],
+    [
+     128.1,
+     34.6
+    ],
+    [
+     128.4,
+     34.66
+    ],
+    [
+     128.6,
+     34.7
+    ],
+    [
+     128.75,
+     34.68
+    ],
+    [
+     128.8,
+     34.8
+    ],
+    [
+     128.75,
+     34.68
+    ],
+    [
+     128.6,
+     34.7
+    ],
+    [
+     128.43,
+     34.74
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "myroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Yi Sun-sin to Myeongnyang, 1597",
+   "line": [
+    [
+     127.85,
+     34.66
+    ],
+    [
+     127.85,
+     34.5
+    ],
+    [
+     127.6,
+     34.35
+    ],
+    [
+     127.3,
+     34.3
+    ],
+    [
+     126.9,
+     34.22
+    ],
+    [
+     126.7,
+     34.16
+    ],
+    [
+     126.48,
+     34.22
+    ],
+    [
+     126.43,
+     34.35
+    ],
+    [
+     126.42,
+     34.48
+    ],
+    [
+     126.36,
+     34.555
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "occupied",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Japanese-held ground",
+   "area": [
+    [
+     129.5625,
+     35.1105
+    ],
+    [
+     129.432,
+     34.9001
+    ],
+    [
+     129.1813,
+     34.7848
+    ],
+    [
+     128.8949,
+     34.8032
+    ],
+    [
+     128.669,
+     34.9492
+    ],
+    [
+     126.5658,
+     37.329
+    ],
+    [
+     125.322,
+     38.7938
+    ],
+    [
+     125.2429,
+     39.1028
+    ],
+    [
+     125.3918,
+     39.3122
+    ],
+    [
+     125.7726,
+     39.4243
+    ],
+    [
+     126.1413,
+     39.2901
+    ],
+    [
+     129.6012,
+     36.109
+    ],
+    [
+     129.7159,
+     35.8673
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "j"
+  },
+  {
+   "id": "karea",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Katō's hold on Hamgyong",
+   "area": [
+    [
+     [
+      127.1865,
+      39.9275
+     ],
+     [
+      127.2408,
+      40.018
+     ],
+     [
+      127.2925,
+      40.1105
+     ],
+     [
+      127.2973,
+      40.1124
+     ],
+     [
+      127.299,
+      40.1152
+     ],
+     [
+      128.9126,
+      40.8578
+     ],
+     [
+      129.2579,
+      41.6428
+     ],
+     [
+      129.407,
+      42.5194
+     ],
+     [
+      129.5271,
+      42.6458
+     ],
+     [
+      129.7221,
+      42.7028
+     ],
+     [
+      129.9864,
+      42.6425
+     ],
+     [
+      130.1175,
+      42.4634
+     ],
+     [
+      129.9623,
+      41.5512
+     ],
+     [
+      129.9625,
+      41.5506
+     ],
+     [
+      129.962,
+      41.5494
+     ],
+     [
+      129.9605,
+      41.5407
+     ],
+     [
+      129.9554,
+      41.5346
+     ],
+     [
+      129.5361,
+      40.5883
+     ],
+     [
+      129.4501,
+      40.4964
+     ],
+     [
+      129.4343,
+      40.4719
+     ],
+     [
+      129.4219,
+      40.4663
+     ],
+     [
+      129.4169,
+      40.4609
+     ],
+     [
+      129.4044,
+      40.4583
+     ],
+     [
+      127.864,
+      39.757
+     ],
+     [
+      127.8593,
+      38.9728
+     ],
+     [
+      127.7611,
+      38.836
+     ],
+     [
+      127.6474,
+      38.7791
+     ],
+     [
+      127.3826,
+      38.7823
+     ],
+     [
+      127.1976,
+      38.9302
+     ],
+     [
+      127.1863,
+      39.9207
+     ],
+     [
+      127.1882,
+      39.924
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "j"
+  }
+ ],
+ "steps": [
+  {
+   "id": "landing",
+   "title": "The landing at Busan",
+   "time": "May 1592",
+   "narrative": "On 23 May 1592 Konishi Yukinaga's First Division, about 7,000 men, crossed from Tsushima and anchored off Busan. The local Korean naval commander took the fleet for traders, and when So Yoshitoshi's request for passage to China was refused the port was stormed; its commander Chong Pal died and the nearby fort of Dadaejin was taken with no prisoners. On 25 May the division reached Dongnae. Its commander Song Sang-hyeon refused to let the army pass and the fortress fell within a day, its people slaughtered. The terror Konishi hoped for stirred Korean anger instead.",
+   "positions": {
+    "j1": {
+     "at": [
+      129.077,
+      35.205
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j1",
+     "type": "landing",
+     "path": [
+      [
+       129.333,
+       34.417
+      ],
+      [
+       129.075,
+       35.18
+      ],
+      [
+       129.077,
+       35.205
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      128.825,
+      35.3
+     ],
+     "text": "7,000 men of the First Division",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1592,
+    "month": 5,
+    "end": {
+     "year": 1592,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     128.9,
+     35.2
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "role": "invaded kingdom",
+     "show": true
+    },
+    {
+     "name": "Azuchi-Momoyama period",
+     "wikidata": "Q319531",
+     "role": "launched the invasion"
+    },
+    {
+     "name": "Toyotomi Hideyoshi",
+     "wikidata": "Q187550",
+     "role": "ruler of Japan"
+    },
+    {
+     "name": "Konishi Yukinaga",
+     "wikidata": "Q942553",
+     "role": "First Division"
+    },
+    {
+     "name": "Sō Yoshitoshi",
+     "wikidata": "Q1328807",
+     "role": "envoy and officer"
+    },
+    {
+     "name": "Imjin War",
+     "wikidata": "Q576338",
+     "role": "the war"
+    }
+   ],
+   "features": {
+    "tsushima": {
+     "active": true
+    },
+    "busan": {
+     "active": true,
+     "state": "captured",
+     "by": "j"
+    },
+    "dongnae": {
+     "active": true,
+     "state": "captured",
+     "by": "j"
+    },
+    "hroute": {
+     "active": true,
+     "line": [
+      [
+       129.333,
+       34.417
+      ],
+      [
+       129.2475,
+       34.6714
+      ],
+      [
+       129.1615,
+       34.9257
+      ],
+      [
+       129.075,
+       35.18
+      ],
+      [
+       129.077,
+       35.205
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "chungju",
+   "title": "Sangju and Chungju",
+   "time": "May–June 1592",
+   "narrative": "Katō Kiyomasa's Second Division landed at Busan on 27 May and took Gyeongju on 30 May; Kuroda Nagamasa's Third Division landed west of the Nakdong a day after Katō. Konishi took Miryang and Daegu and crossed the Nakdong. At Sangju on 4 June General Yi Il, with fewer than 1,000 men, was driven off with 700 casualties. Yi Il had meant to block the Joryeong pass, but General Sin Rip chose to fight in the open fields of Tangeumdae by Chungju, where on 6 June his new cavalry levies stood with two rivers at their backs. Konishi's arquebusiers fired into both flanks and front, two charges failed, Sin Rip killed himself in the river, and the Koreans who fled to it drowned or were cut down.",
+   "positions": {
+    "j1": {
+     "at": [
+      127.926,
+      36.991
+     ]
+    },
+    "j2": {
+     "at": [
+      127.986,
+      36.941
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j1",
+     "type": "march",
+     "path": [
+      [
+       129.077,
+       35.205
+      ],
+      [
+       128.6,
+       35.87
+      ],
+      [
+       128.159,
+       36.41
+      ],
+      [
+       127.926,
+       36.991
+      ]
+     ]
+    },
+    {
+     "unit": "j2",
+     "type": "march",
+     "path": [
+      [
+       129.075,
+       35.18
+      ],
+      [
+       129.217,
+       35.85
+      ],
+      [
+       128.6,
+       35.87
+      ],
+      [
+       127.986,
+       36.941
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1592,
+    "month": 6,
+    "end": {
+     "year": 1592,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     128.4,
+     36.2
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Katō Kiyomasa",
+     "wikidata": "Q1069843",
+     "role": "Second Division"
+    },
+    {
+     "name": "Kuroda Nagamasa",
+     "wikidata": "Q950496",
+     "role": "Third Division"
+    },
+    {
+     "name": "Gyeongju",
+     "wikidata": "Q42097",
+     "role": "taken 30 May"
+    }
+   ],
+   "features": {
+    "hroute": {
+     "line": [
+      [
+       129.333,
+       34.417
+      ],
+      [
+       129.2475,
+       34.6714
+      ],
+      [
+       129.1615,
+       34.9257
+      ],
+      [
+       129.075,
+       35.18
+      ],
+      [
+       129.077,
+       35.205
+      ],
+      [
+       128.9189,
+       35.4269
+      ],
+      [
+       128.7599,
+       35.6485
+      ],
+      [
+       128.6,
+       35.87
+      ],
+      [
+       128.3803,
+       36.1402
+      ],
+      [
+       128.159,
+       36.41
+      ],
+      [
+       128.0429,
+       36.7006
+      ],
+      [
+       127.926,
+       36.991
+      ]
+     ]
+    },
+    "gyeongju": {
+     "active": true,
+     "state": "captured",
+     "by": "j"
+    },
+    "sangju": {
+     "active": true,
+     "state": "captured",
+     "by": "j"
+    },
+    "chungju": {
+     "active": true,
+     "state": "captured",
+     "by": "j"
+    },
+    "kroute": {
+     "active": true,
+     "line": [
+      [
+       129.075,
+       35.18
+      ],
+      [
+       129.1457,
+       35.515
+      ],
+      [
+       129.217,
+       35.85
+      ],
+      [
+       128.9085,
+       35.8604
+      ],
+      [
+       128.6,
+       35.87
+      ],
+      [
+       128.4333,
+       36.1506
+      ],
+      [
+       128.2654,
+       36.431
+      ],
+      [
+       128.0963,
+       36.7111
+      ],
+      [
+       127.926,
+       36.991
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hanseong",
+   "title": "The fall of Hanseong",
+   "time": "June 1592",
+   "narrative": "Katō and Konishi quarrelled over precedence, and Nabeshima Naoshige proposed that the two divisions race to the capital by separate routes. Konishi, crossing the Han upstream, reached Hanseong on 10 June. King Seonjo had fled the day before, parts of the city had already been looted and burned, and the gates stood locked until the Japanese forced a floodgate. Katō arrived next day, the Third and Fourth Divisions the day after. The Koreans burned stretches of the Imjin River's southern shore to deny the Japanese the materials for a crossing, and the court withdrew toward Pyongyang.",
+   "positions": {
+    "j1": {
+     "at": [
+      126.898,
+      37.617
+     ]
+    },
+    "j2": {
+     "at": [
+      127.05799999999999,
+      37.537
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j1",
+     "type": "march",
+     "path": [
+      [
+       127.926,
+       36.991
+      ],
+      [
+       126.898,
+       37.617
+      ]
+     ]
+    },
+    {
+     "unit": "j2",
+     "type": "march",
+     "path": [
+      [
+       127.986,
+       36.941
+      ],
+      [
+       127.058,
+       37.537
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1592,
+    "month": 6,
+    "end": {
+     "year": 1592,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     127.4,
+     37.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Seonjo of Joseon",
+     "wikidata": "Q484359",
+     "role": "king, fled the capital"
+    }
+   ],
+   "features": {
+    "hroute": {
+     "line": [
+      [
+       129.333,
+       34.417
+      ],
+      [
+       129.2475,
+       34.6714
+      ],
+      [
+       129.1615,
+       34.9257
+      ],
+      [
+       129.075,
+       35.18
+      ],
+      [
+       129.077,
+       35.205
+      ],
+      [
+       128.9189,
+       35.4269
+      ],
+      [
+       128.7599,
+       35.6485
+      ],
+      [
+       128.6,
+       35.87
+      ],
+      [
+       128.3803,
+       36.1402
+      ],
+      [
+       128.159,
+       36.41
+      ],
+      [
+       128.0429,
+       36.7006
+      ],
+      [
+       127.926,
+       36.991
+      ],
+      [
+       127.6116,
+       37.1838
+      ],
+      [
+       127.2956,
+       37.3758
+      ],
+      [
+       126.978,
+       37.567
+      ]
+     ]
+    },
+    "kroute": {
+     "line": [
+      [
+       129.075,
+       35.18
+      ],
+      [
+       129.1457,
+       35.515
+      ],
+      [
+       129.217,
+       35.85
+      ],
+      [
+       128.9085,
+       35.8604
+      ],
+      [
+       128.6,
+       35.87
+      ],
+      [
+       128.4333,
+       36.1506
+      ],
+      [
+       128.2654,
+       36.431
+      ],
+      [
+       128.0963,
+       36.7111
+      ],
+      [
+       127.926,
+       36.991
+      ],
+      [
+       127.6116,
+       37.1838
+      ],
+      [
+       127.2956,
+       37.3758
+      ],
+      [
+       126.978,
+       37.567
+      ]
+     ]
+    },
+    "seoul": {
+     "active": true,
+     "state": "captured",
+     "by": "j"
+    }
+   }
+  },
+  {
+   "id": "pyongyang",
+   "title": "North to Pyongyang",
+   "time": "July 1592",
+   "narrative": "The Japanese then divided their tasks: the First Division pursued the king into Pyongan, while other divisions were sent against Hamgyong, Gangwon and Jeolla or held the remaining provinces. Kuroda's Third Division joined Konishi at Chunghwa, and at Pyongyang 30,000 Japanese faced 10,000 Koreans behind the Taedong. A Korean night raid across the river was caught from behind; when the Japanese then found the shallows and began crossing, the defenders abandoned the city. On 20 July the First and Third Divisions entered the empty town and captured large stores of grain. The government went on to Uiju, within reach of China.",
+   "positions": {
+    "j1": {
+     "at": [
+      125.753,
+      39.02
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j1",
+     "type": "march",
+     "path": [
+      [
+       126.898,
+       37.617
+      ],
+      [
+       126.543,
+       37.969
+      ],
+      [
+       125.753,
+       39.02
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1592,
+    "month": 7,
+    "end": {
+     "year": 1592,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     126.5,
+     38.3
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Kuroda Nagamasa",
+     "wikidata": "Q950496",
+     "role": "Third Division"
+    }
+   ],
+   "features": {
+    "hroute": {
+     "line": [
+      [
+       129.333,
+       34.417
+      ],
+      [
+       129.2475,
+       34.6714
+      ],
+      [
+       129.1615,
+       34.9257
+      ],
+      [
+       129.075,
+       35.18
+      ],
+      [
+       129.077,
+       35.205
+      ],
+      [
+       128.9189,
+       35.4269
+      ],
+      [
+       128.7599,
+       35.6485
+      ],
+      [
+       128.6,
+       35.87
+      ],
+      [
+       128.3803,
+       36.1402
+      ],
+      [
+       128.159,
+       36.41
+      ],
+      [
+       128.0429,
+       36.7006
+      ],
+      [
+       127.926,
+       36.991
+      ],
+      [
+       127.6116,
+       37.1838
+      ],
+      [
+       127.2956,
+       37.3758
+      ],
+      [
+       126.978,
+       37.567
+      ],
+      [
+       126.7611,
+       37.7682
+      ],
+      [
+       126.543,
+       37.969
+      ],
+      [
+       126.3476,
+       38.2322
+      ],
+      [
+       126.1509,
+       38.4952
+      ],
+      [
+       125.9527,
+       38.7578
+      ],
+      [
+       125.753,
+       39.02
+      ]
+     ]
+    },
+    "kaesong": {
+     "active": true,
+     "state": "captured",
+     "by": "j"
+    },
+    "pyongyang": {
+     "active": true,
+     "state": "captured",
+     "by": "j"
+    },
+    "uiju": {
+     "active": true
+    },
+    "occupied": {
+     "active": true,
+     "area": [
+      [
+       129.5625,
+       35.1105
+      ],
+      [
+       129.432,
+       34.9001
+      ],
+      [
+       129.1813,
+       34.7848
+      ],
+      [
+       128.8949,
+       34.8032
+      ],
+      [
+       128.669,
+       34.9492
+      ],
+      [
+       126.5658,
+       37.329
+      ],
+      [
+       125.322,
+       38.7938
+      ],
+      [
+       125.2429,
+       39.1028
+      ],
+      [
+       125.3918,
+       39.3122
+      ],
+      [
+       125.7726,
+       39.4243
+      ],
+      [
+       126.1413,
+       39.2901
+      ],
+      [
+       129.6012,
+       36.109
+      ],
+      [
+       129.7159,
+       35.8673
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "okpo",
+   "title": "Yi Sun-sin takes the sea",
+   "time": "Summer 1592",
+   "narrative": "While the armies marched north, Yi Sun-sin and Yi Okki sailed from the west, where the only two surviving Korean fleets were active, joined by ships of Won Gyun, who had fled with only four. Guided by fishermen scouts, they destroyed 26 Japanese ships at Okpo and 11 more at Jeokjinpo the next day without losing a ship. Feigned withdrawals then drew out and destroyed the squadrons at Sacheon, where Yi's newly completed turtle ship led the attack, at Dangpo and at Danghangpo. The sources order these actions inconsistently, so the story gives them as one summer campaign. The news of Okpo shocked the Japanese generals, who feared being cut off from Japan.",
+   "positions": {
+    "kfleet": {
+     "at": [
+      128.8,
+      34.8
+     ]
+    },
+    "jfleet": {
+     "at": [
+      128.85000000000002,
+      34.839999999999996
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kfleet",
+     "type": "sail",
+     "path": [
+      [
+       127.85,
+       34.66
+      ],
+      [
+       128.1,
+       34.6
+      ],
+      [
+       128.4,
+       34.66
+      ],
+      [
+       128.6,
+       34.7
+      ],
+      [
+       128.75,
+       34.68
+      ],
+      [
+       128.8,
+       34.8
+      ]
+     ]
+    },
+    {
+     "unit": "jfleet",
+     "type": "sail",
+     "path": [
+      [
+       129.28,
+       34.5
+      ],
+      [
+       129.13,
+       35.06
+      ],
+      [
+       128.85,
+       34.84
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1592,
+    "month": 7,
+    "end": {
+     "year": 1592,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     128.2,
+     34.8
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Yi Sun-sin",
+     "wikidata": "Q50184",
+     "role": "admiral"
+    },
+    {
+     "name": "Yi Ŏkki",
+     "wikidata": "Q482906",
+     "role": "admiral"
+    },
+    {
+     "name": "Won Gyun",
+     "wikidata": "Q379659",
+     "role": "commander, Gyeongsang right navy"
+    }
+   ],
+   "features": {
+    "yroute": {
+     "active": true,
+     "line": [
+      [
+       127.85,
+       34.66
+      ],
+      [
+       128.1,
+       34.6
+      ],
+      [
+       128.4,
+       34.66
+      ],
+      [
+       128.6,
+       34.7
+      ],
+      [
+       128.75,
+       34.68
+      ],
+      [
+       128.8,
+       34.8
+      ]
+     ]
+    },
+    "okpo": {
+     "active": true,
+     "state": "contested"
+    },
+    "sacheon": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "hansan",
+   "title": "Hansan Island",
+   "time": "August 1592",
+   "narrative": "Hideyoshi recalled Wakisaka Yasuharu and two other commanders from land duty to destroy the Korean fleet. On 14 August Yi Sun-sin, with 53 ships including Yi Okki's, found 82 Japanese vessels in the narrow Gyeonnaeryang strait off Geoje. Six bait ships drew out 63 of them into open water, where the Korean line encircled them. Japan lost 59 ships, 47 destroyed and 12 taken, with none of the Korean ships lost. Wakisaka escaped on a fast flagship. Hideyoshi ordered all naval operations stopped, and the sea route round the western coast stayed closed.",
+   "positions": {
+    "kfleet": {
+     "at": [
+      128.43,
+      34.74
+     ]
+    },
+    "jfleet": {
+     "at": [
+      128.47,
+      34.75
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kfleet",
+     "type": "sail",
+     "path": [
+      [
+       128.8,
+       34.8
+      ],
+      [
+       128.75,
+       34.68
+      ],
+      [
+       128.6,
+       34.7
+      ],
+      [
+       128.43,
+       34.74
+      ]
+     ]
+    },
+    {
+     "unit": "jfleet",
+     "type": "sail",
+     "path": [
+      [
+       128.85,
+       34.84
+      ],
+      [
+       128.85,
+       34.95
+      ],
+      [
+       128.75,
+       35.04
+      ],
+      [
+       128.66,
+       35.04
+      ],
+      [
+       128.55,
+       34.95
+      ],
+      [
+       128.47,
+       34.9
+      ],
+      [
+       128.465,
+       34.86
+      ],
+      [
+       128.45,
+       34.78
+      ],
+      [
+       128.47,
+       34.75
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1592,
+    "month": 8,
+    "end": {
+     "year": 1592,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     128.4,
+     34.75
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Wakisaka Yasuharu",
+     "wikidata": "Q1194978",
+     "role": "Japanese admiral"
+    },
+    {
+     "name": "Yi Sun-sin",
+     "wikidata": "Q50184",
+     "role": "admiral"
+    }
+   ],
+   "features": {
+    "yroute": {
+     "line": [
+      [
+       127.85,
+       34.66
+      ],
+      [
+       128.1,
+       34.6
+      ],
+      [
+       128.4,
+       34.66
+      ],
+      [
+       128.6,
+       34.7
+      ],
+      [
+       128.75,
+       34.68
+      ],
+      [
+       128.8,
+       34.8
+      ],
+      [
+       128.75,
+       34.68
+      ],
+      [
+       128.6,
+       34.7
+      ],
+      [
+       128.43,
+       34.74
+      ]
+     ]
+    },
+    "hansan": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "hamgyong",
+   "title": "Katō in Hamgyong",
+   "time": "August–October 1592",
+   "narrative": "Katō Kiyomasa led more than 20,000 men across the peninsula and up the east coast, took Hamhung and beat the northern army at Songjin on 23 August. On 30 August he entered Hoeryong, where local people had already seized two Korean princes and the governor, and he raided a Jurchen castle across the Tumen. Nurhaci offered help to Joseon and Ming, and was refused. Local risings then retook towns, and at the end of October a Japanese detachment was burned out on Mount Jangdeok. Katō's remaining garrisons fell back on Kilju castle, which the Koreans besieged for three months.",
+   "positions": {
+    "kfleet": {
+     "state": "hidden"
+    },
+    "jfleet": {
+     "state": "hidden"
+    },
+    "j2": {
+     "at": [
+      129.754,
+      42.434
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j2",
+     "type": "march",
+     "path": [
+      [
+       127.058,
+       37.537
+      ],
+      [
+       127.52,
+       39.03
+      ],
+      [
+       127.538,
+       39.917
+      ],
+      [
+       129.199,
+       40.674
+      ],
+      [
+       129.323,
+       40.961
+      ],
+      [
+       129.605,
+       41.586
+      ],
+      [
+       129.713,
+       42.063
+      ],
+      [
+       129.754,
+       42.434
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1592,
+    "month": 8,
+    "end": {
+     "year": 1592,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     128.0,
+     40.4
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Katō Kiyomasa",
+     "wikidata": "Q1069843",
+     "role": "Second Division"
+    }
+   ],
+   "features": {
+    "kroute": {
+     "line": [
+      [
+       129.075,
+       35.18
+      ],
+      [
+       129.1457,
+       35.515
+      ],
+      [
+       129.217,
+       35.85
+      ],
+      [
+       128.9085,
+       35.8604
+      ],
+      [
+       128.6,
+       35.87
+      ],
+      [
+       128.4333,
+       36.1506
+      ],
+      [
+       128.2654,
+       36.431
+      ],
+      [
+       128.0963,
+       36.7111
+      ],
+      [
+       127.926,
+       36.991
+      ],
+      [
+       127.6116,
+       37.1838
+      ],
+      [
+       127.2956,
+       37.3758
+      ],
+      [
+       126.978,
+       37.567
+      ],
+      [
+       127.0558,
+       37.9029
+      ],
+      [
+       127.1343,
+       38.2387
+      ],
+      [
+       127.2135,
+       38.5745
+      ],
+      [
+       127.2935,
+       38.9102
+      ],
+      [
+       127.3742,
+       39.2458
+      ],
+      [
+       127.4557,
+       39.5815
+      ],
+      [
+       127.538,
+       39.917
+      ],
+      [
+       127.8672,
+       40.0703
+      ],
+      [
+       128.1979,
+       40.2226
+      ],
+      [
+       128.5301,
+       40.3741
+      ],
+      [
+       128.8638,
+       40.5245
+      ],
+      [
+       129.199,
+       40.674
+      ],
+      [
+       129.323,
+       40.961
+      ],
+      [
+       129.4633,
+       41.2736
+      ],
+      [
+       129.605,
+       41.586
+      ],
+      [
+       129.6588,
+       41.8245
+      ],
+      [
+       129.713,
+       42.063
+      ],
+      [
+       129.7334,
+       42.2485
+      ],
+      [
+       129.754,
+       42.434
+      ]
+     ]
+    },
+    "hamhung": {
+     "active": true,
+     "state": "captured",
+     "by": "j"
+    },
+    "hoeryong": {
+     "active": true,
+     "state": "captured",
+     "by": "j"
+    },
+    "karea": {
+     "active": true,
+     "area": [
+      [
+       [
+        127.1865,
+        39.9275
+       ],
+       [
+        127.2408,
+        40.018
+       ],
+       [
+        127.2925,
+        40.1105
+       ],
+       [
+        127.2973,
+        40.1124
+       ],
+       [
+        127.299,
+        40.1152
+       ],
+       [
+        128.9126,
+        40.8578
+       ],
+       [
+        129.2579,
+        41.6428
+       ],
+       [
+        129.407,
+        42.5194
+       ],
+       [
+        129.5271,
+        42.6458
+       ],
+       [
+        129.7221,
+        42.7028
+       ],
+       [
+        129.9864,
+        42.6425
+       ],
+       [
+        130.1175,
+        42.4634
+       ],
+       [
+        129.9623,
+        41.5512
+       ],
+       [
+        129.9625,
+        41.5506
+       ],
+       [
+        129.962,
+        41.5494
+       ],
+       [
+        129.9605,
+        41.5407
+       ],
+       [
+        129.9554,
+        41.5346
+       ],
+       [
+        129.5361,
+        40.5883
+       ],
+       [
+        129.4501,
+        40.4964
+       ],
+       [
+        129.4343,
+        40.4719
+       ],
+       [
+        129.4219,
+        40.4663
+       ],
+       [
+        129.4169,
+        40.4609
+       ],
+       [
+        129.4044,
+        40.4583
+       ],
+       [
+        127.864,
+        39.757
+       ],
+       [
+        127.8593,
+        38.9728
+       ],
+       [
+        127.7611,
+        38.836
+       ],
+       [
+        127.6474,
+        38.7791
+       ],
+       [
+        127.3826,
+        38.7823
+       ],
+       [
+        127.1976,
+        38.9302
+       ],
+       [
+        127.1863,
+        39.9207
+       ],
+       [
+        127.1882,
+        39.924
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ming",
+   "title": "The Ming army retakes Pyongyang",
+   "time": "January–February 1593",
+   "narrative": "Once the Ningxia revolt was crushed the Ming had troops to spare, and in January 1593 the emperor sent Li Rusong into Korea with about 40,000 men by Song Yingchang's letters; King Seonjo welcomed the generals at Uiju. Before Pyongyang the allied army counted 43,000 Chinese, 10,000 Koreans, guerrillas and some 5,000 warrior monks. The article dates the siege to early February: a Japanese night raid was lured into a trap by a feigned retreat, monks stormed Moranbong, and cannon and fire arrows set the city alight. Konishi's men broke out through the eastern walls and ran for Hanseong under ambush. Katō, short of food and freezing, abandoned Hamgyong and reached Hanseong around the end of February.",
+   "positions": {
+    "ming": {
+     "at": [
+      125.753,
+      39.02
+     ]
+    },
+    "j1": {
+     "at": [
+      126.91799999999999,
+      37.607
+     ]
+    },
+    "j2": {
+     "at": [
+      127.05799999999999,
+      37.537
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ming",
+     "type": "march",
+     "path": [
+      [
+       124.67,
+       40.21
+      ],
+      [
+       125.2,
+       39.75
+      ],
+      [
+       125.753,
+       39.02
+      ]
+     ]
+    },
+    {
+     "unit": "j1",
+     "type": "retreat",
+     "path": [
+      [
+       125.753,
+       39.02
+      ],
+      [
+       126.543,
+       37.969
+      ],
+      [
+       126.918,
+       37.607
+      ]
+     ]
+    },
+    {
+     "unit": "j2",
+     "type": "retreat",
+     "path": [
+      [
+       129.754,
+       42.434
+      ],
+      [
+       129.605,
+       41.586
+      ],
+      [
+       129.323,
+       40.961
+      ],
+      [
+       129.199,
+       40.674
+      ],
+      [
+       127.538,
+       39.917
+      ],
+      [
+       127.52,
+       39.03
+      ],
+      [
+       127.058,
+       37.537
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1593,
+    "month": 1,
+    "end": {
+     "year": 1593,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     126.8,
+     39.2
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Ming dynasty",
+     "wikidata": "Q9903",
+     "role": "intervened",
+     "show": true
+    },
+    {
+     "name": "Li Rusong",
+     "wikidata": "Q712027",
+     "role": "Ming commander"
+    },
+    {
+     "name": "Wanli Emperor",
+     "wikidata": "Q10061",
+     "role": "sent the army"
+    }
+   ],
+   "features": {
+    "mroute": {
+     "active": true,
+     "line": [
+      [
+       124.67,
+       40.21
+      ],
+      [
+       124.9359,
+       39.9803
+      ],
+      [
+       125.2,
+       39.75
+      ],
+      [
+       125.3856,
+       39.507
+      ],
+      [
+       125.5699,
+       39.2636
+      ],
+      [
+       125.753,
+       39.02
+      ]
+     ]
+    },
+    "pyongyang": {
+     "state": "contested"
+    },
+    "occupied": {
+     "area": [
+      [
+       129.5625,
+       35.1105
+      ],
+      [
+       129.4331,
+       34.901
+      ],
+      [
+       129.1842,
+       34.7853
+      ],
+      [
+       128.899,
+       34.8019
+      ],
+      [
+       128.6724,
+       34.9452
+      ],
+      [
+       126.0807,
+       37.7941
+      ],
+      [
+       126.0352,
+       38.0291
+      ],
+      [
+       126.2416,
+       38.297
+      ],
+      [
+       126.5284,
+       38.3735
+      ],
+      [
+       126.9005,
+       38.2599
+      ],
+      [
+       129.5746,
+       36.1329
+      ],
+      [
+       129.7162,
+       35.8562
+      ]
+     ]
+    },
+    "karea": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "byeokje",
+   "title": "Byeokjegwan and Haengju",
+   "time": "January–March 1593",
+   "narrative": "Li Rusong retook Kaesong on 19 January and pushed on toward Hanseong with 20,000 men. On 26 January at Byeokjegwan he met some 30,000 Japanese, and his scouts and then his own elite retinue took heavy losses before both sides disengaged. Li grew cautious for the rest of the war. Kwon Yul, holding the stockade at Haengju above the Han with 2,300 soldiers, monks and guerrillas, beat off some 30,000 Japanese with massed fire of hwacha rocket carts, stones and bows. Japan's strength was cut from about 150,000 to some 53,000, and the army pulled toward the coast.",
+   "positions": {
+    "ming": {
+     "at": [
+      126.899,
+      37.704
+     ]
+    },
+    "kwon": {
+     "at": [
+      126.808,
+      37.597
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ming",
+     "type": "advance",
+     "path": [
+      [
+       125.753,
+       39.02
+      ],
+      [
+       126.543,
+       37.969
+      ],
+      [
+       126.899,
+       37.704
+      ]
+     ]
+    },
+    {
+     "unit": "kwon",
+     "type": "march",
+     "path": [
+      [
+       126.608,
+       37.397
+      ],
+      [
+       126.808,
+       37.597
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1593,
+    "month": 1,
+    "end": {
+     "year": 1593,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     126.9,
+     37.7
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Ming dynasty",
+     "wikidata": "Q9903",
+     "show": true
+    },
+    {
+     "name": "Battle of Byeokjegwan",
+     "wikidata": "Q484029",
+     "role": "26 January 1593"
+    },
+    {
+     "name": "Gwon Yul",
+     "wikidata": "Q485290",
+     "role": "defended Haengju"
+    },
+    {
+     "name": "Li Rusong",
+     "wikidata": "Q712027",
+     "role": "Ming commander"
+    }
+   ],
+   "features": {
+    "mroute": {
+     "line": [
+      [
+       124.67,
+       40.21
+      ],
+      [
+       124.9359,
+       39.9803
+      ],
+      [
+       125.2,
+       39.75
+      ],
+      [
+       125.3856,
+       39.507
+      ],
+      [
+       125.5699,
+       39.2636
+      ],
+      [
+       125.753,
+       39.02
+      ],
+      [
+       125.9527,
+       38.7578
+      ],
+      [
+       126.1509,
+       38.4952
+      ],
+      [
+       126.3476,
+       38.2322
+      ],
+      [
+       126.543,
+       37.969
+      ],
+      [
+       126.7213,
+       37.8366
+      ],
+      [
+       126.899,
+       37.704
+      ]
+     ]
+    },
+    "byeokje": {
+     "active": true,
+     "state": "contested"
+    },
+    "haengju": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "jinju",
+   "title": "Second siege of Jinju and withdrawal",
+   "time": "July 1593–May 1594",
+   "narrative": "Hideyoshi ordered revenge for the failed first siege of Jinju. Ukita Hideie brought some 90,000 men, the largest Japanese force for any single operation of the war. Kim Chonil held the city with about 4,000 soldiers among some 60,000 people inside, civilians included. On 27 July a thunderstorm stopped the defenders burning the armoured carts, and Japanese sappers broke a section of the wall. Korean accounts say almost all of the 60,000 were killed; Japanese accounts mention 20,000 heads sent back to Japan. The army did not advance but returned to the coast. By 18 May 1594 all Japanese forces had withdrawn to the Busan area under a ceasefire.",
+   "positions": {
+    "kwon": {
+     "state": "hidden"
+    },
+    "jsouth": {
+     "at": [
+      128.108,
+      35.18
+     ]
+    },
+    "j1": {
+     "at": [
+      129.125,
+      35.26
+     ]
+    },
+    "j2": {
+     "at": [
+      129.232,
+      35.439
+     ]
+    },
+    "ming": {
+     "at": [
+      126.99799999999999,
+      37.667
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jsouth",
+     "type": "attack",
+     "path": [
+      [
+       129.075,
+       35.18
+      ],
+      [
+       128.6,
+       35.25
+      ],
+      [
+       128.108,
+       35.18
+      ]
+     ]
+    },
+    {
+     "unit": "j1",
+     "type": "retreat",
+     "path": [
+      [
+       126.918,
+       37.607
+      ],
+      [
+       127.926,
+       36.991
+      ],
+      [
+       128.6,
+       35.87
+      ],
+      [
+       129.125,
+       35.26
+      ]
+     ]
+    },
+    {
+     "unit": "j2",
+     "type": "retreat",
+     "path": [
+      [
+       127.058,
+       37.537
+      ],
+      [
+       127.926,
+       36.991
+      ],
+      [
+       128.6,
+       35.87
+      ],
+      [
+       129.217,
+       35.85
+      ],
+      [
+       129.232,
+       35.439
+      ]
+     ]
+    },
+    {
+     "unit": "ming",
+     "type": "march",
+     "path": [
+      [
+       126.899,
+       37.704
+      ],
+      [
+       126.998,
+       37.667
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1593,
+    "month": 7,
+    "end": {
+     "year": 1594,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     128.6,
+     35.5
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Ming dynasty",
+     "wikidata": "Q9903",
+     "show": true
+    },
+    {
+     "name": "Ukita Hideie",
+     "wikidata": "Q1329792",
+     "role": "commander at Jinju"
+    }
+   ],
+   "features": {
+    "jinju": {
+     "active": true,
+     "state": "captured",
+     "by": "j"
+    },
+    "occupied": {
+     "area": [
+      [
+       129.3654,
+       35.052
+      ],
+      [
+       129.2433,
+       34.948
+      ],
+      [
+       129.1325,
+       34.9143
+      ],
+      [
+       128.0444,
+       34.9153
+      ],
+      [
+       127.8323,
+       35.032
+      ],
+      [
+       127.778,
+       35.1846
+      ],
+      [
+       127.8381,
+       35.3357
+      ],
+      [
+       127.9333,
+       35.409
+      ],
+      [
+       129.3311,
+       35.8083
+      ],
+      [
+       129.564,
+       35.7146
+      ],
+      [
+       129.6418,
+       35.5675
+      ],
+      [
+       129.6033,
+       35.4105
+      ]
+     ]
+    },
+    "rroute": {
+     "active": true,
+     "line": [
+      [
+       126.978,
+       37.567
+      ],
+      [
+       127.2956,
+       37.3758
+      ],
+      [
+       127.6116,
+       37.1838
+      ],
+      [
+       127.926,
+       36.991
+      ],
+      [
+       128.0963,
+       36.7111
+      ],
+      [
+       128.2654,
+       36.431
+      ],
+      [
+       128.4333,
+       36.1506
+      ],
+      [
+       128.6,
+       35.87
+      ],
+      [
+       128.7592,
+       35.6402
+      ],
+      [
+       128.9176,
+       35.4102
+      ],
+      [
+       129.075,
+       35.18
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "truce",
+   "title": "Truce and failed peace",
+   "time": "1594–early 1597",
+   "narrative": "The Ming kept about 16,000 men in Korea to guard the truce and negotiated with Hideyoshi. Each side was misled by its own envoys: the Chinese told their emperor that Japan would become a vassal, and Hideyoshi's agents told him that China sued for peace. His demands were a Ming princess for the Japanese emperor, the southern Korean provinces, restored trade and Korean hostages. There was nothing to reconcile. Korea meanwhile reformed its army. Early in 1597 hostilities resumed.",
+   "positions": {
+    "jsouth": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1594,
+    "month": 5,
+    "end": {
+     "year": 1597,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     128.5,
+     36.5
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Ming dynasty",
+     "wikidata": "Q9903",
+     "show": true
+    },
+    {
+     "name": "Toyotomi Hideyoshi",
+     "wikidata": "Q187550",
+     "role": "demanded the south"
+    }
+   ],
+   "features": {
+    "rroute": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "chilcheon",
+   "title": "Chilcheollyang and Namwon",
+   "time": "August–September 1597",
+   "narrative": "A Japanese plot fed the court a spy's tip, and officials ordered a surprise sortie; when Yi Sun-sin refused it as a trap, King Seonjo had him demoted and jailed. Won Gyun, his successor, sailed with over 100 ships toward Busan without planning and was destroyed at Chilcheollyang, Japan's only decisive naval win of the war. Won was killed after struggling ashore. Only the 13 ships kept back by Pae Sol survived. With the sea clear, the armies of Mori Hidemoto and Ukita Hideie marched on Jeonju, and Ukita's force took Namwon, held by 6,000 including 3,000 Chinese. The Japanese commander Okochi Hidemoto counted 3,725 Korean dead, whose noses were salted and sent to Japan.",
+   "positions": {
+    "wonfleet": {
+     "at": [
+      128.6,
+      34.975
+     ]
+    },
+    "jfleet": {
+     "at": [
+      128.63,
+      35.005
+     ]
+    },
+    "jsouth": {
+     "at": [
+      127.39,
+      35.416
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "wonfleet",
+     "type": "sail",
+     "path": [
+      [
+       127.85,
+       34.66
+      ],
+      [
+       128.1,
+       34.6
+      ],
+      [
+       128.4,
+       34.66
+      ],
+      [
+       128.45,
+       34.76
+      ],
+      [
+       128.46,
+       34.8
+      ],
+      [
+       128.465,
+       34.86
+      ],
+      [
+       128.47,
+       34.9
+      ],
+      [
+       128.5,
+       34.94
+      ],
+      [
+       128.6,
+       34.975
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jfleet",
+     "type": "sail",
+     "path": [
+      [
+       129.13,
+       35.06
+      ],
+      [
+       128.95,
+       34.98
+      ],
+      [
+       128.75,
+       35.04
+      ],
+      [
+       128.66,
+       35.04
+      ],
+      [
+       128.63,
+       35.005
+      ]
+     ]
+    },
+    {
+     "unit": "jsouth",
+     "type": "attack",
+     "path": [
+      [
+       129.075,
+       35.18
+      ],
+      [
+       128.108,
+       35.18
+      ],
+      [
+       127.39,
+       35.416
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1597,
+    "month": 8,
+    "end": {
+     "year": 1597,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     128.1,
+     35.2
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Ming dynasty",
+     "wikidata": "Q9903",
+     "show": true
+    },
+    {
+     "name": "Won Gyun",
+     "wikidata": "Q379659",
+     "role": "lost the fleet"
+    },
+    {
+     "name": "Yi Sun-sin",
+     "wikidata": "Q50184",
+     "role": "dismissed and jailed"
+    },
+    {
+     "name": "Mōri Hidemoto",
+     "wikidata": "Q1133105",
+     "role": "army commander"
+    }
+   ],
+   "features": {
+    "namwon": {
+     "active": true,
+     "state": "captured",
+     "by": "j"
+    },
+    "jroute": {
+     "active": true,
+     "line": [
+      [
+       129.075,
+       35.18
+      ],
+      [
+       128.7527,
+       35.1809
+      ],
+      [
+       128.4303,
+       35.1809
+      ],
+      [
+       128.108,
+       35.18
+      ],
+      [
+       127.7495,
+       35.2985
+      ],
+      [
+       127.39,
+       35.416
+      ]
+     ]
+    },
+    "chilcheon": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "myeongnyang",
+   "title": "Myeongnyang",
+   "time": "26 October 1597",
+   "narrative": "On land the Japanese drive north had already been halted on 16 October at Jiksan, where a Ming force stood in Kuroda Nagamasa's way. King Seonjo reinstated Yi Sun-sin, who found his navy reduced to the thirteen ships Pae Sol had saved. On 26 October in the Myeongnyang Strait he met a Japanese fleet of about 133 warships, with some 200 supply ships behind them. Using the narrow passage, he set his ships in a battle line that kept the Japanese from bringing their numbers to bear. The Koreans lost no ship, destroyed about 30 warships and badly damaged 30 more, and took back the initiative at sea. Still outnumbered, Yi then withdrew to the Yellow Sea to resupply, and Japanese ships raided the west coast near Yeonggwang.",
+   "positions": {
+    "wonfleet": {
+     "state": "hidden"
+    },
+    "kfleet": {
+     "at": [
+      126.3,
+      34.58
+     ]
+    },
+    "jfleet": {
+     "at": [
+      126.37,
+      34.54
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kfleet",
+     "type": "sail",
+     "path": [
+      [
+       127.85,
+       34.66
+      ],
+      [
+       127.85,
+       34.5
+      ],
+      [
+       127.6,
+       34.35
+      ],
+      [
+       127.3,
+       34.3
+      ],
+      [
+       126.9,
+       34.22
+      ],
+      [
+       126.7,
+       34.16
+      ],
+      [
+       126.48,
+       34.22
+      ],
+      [
+       126.43,
+       34.35
+      ],
+      [
+       126.42,
+       34.48
+      ],
+      [
+       126.36,
+       34.555
+      ],
+      [
+       126.3,
+       34.58
+      ]
+     ]
+    },
+    {
+     "unit": "jfleet",
+     "type": "sail",
+     "path": [
+      [
+       128.4,
+       34.66
+      ],
+      [
+       128.25,
+       34.55
+      ],
+      [
+       127.6,
+       34.28
+      ],
+      [
+       126.9,
+       34.22
+      ],
+      [
+       126.7,
+       34.16
+      ],
+      [
+       126.48,
+       34.22
+      ],
+      [
+       126.43,
+       34.35
+      ],
+      [
+       126.42,
+       34.48
+      ],
+      [
+       126.37,
+       34.54
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1597,
+    "month": 10,
+    "end": {
+     "year": 1597,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     126.9,
+     34.7
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Yi Sun-sin",
+     "wikidata": "Q50184",
+     "role": "admiral"
+    }
+   ],
+   "features": {
+    "myroute": {
+     "active": true,
+     "line": [
+      [
+       127.85,
+       34.66
+      ],
+      [
+       127.85,
+       34.5
+      ],
+      [
+       127.6,
+       34.35
+      ],
+      [
+       127.3,
+       34.3
+      ],
+      [
+       126.9,
+       34.22
+      ],
+      [
+       126.7,
+       34.16
+      ],
+      [
+       126.48,
+       34.22
+      ],
+      [
+       126.43,
+       34.35
+      ],
+      [
+       126.42,
+       34.48
+      ],
+      [
+       126.36,
+       34.555
+      ]
+     ]
+    },
+    "myeongnyang": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "ulsan",
+   "title": "The siege of Ulsan",
+   "time": "January 1598",
+   "narrative": "Falling back after the news of Myeongnyang, Katō Kiyomasa's army looted Gyeongju, the old Silla capital, destroying temples including Bulguksa, then withdrew to Ulsan. Cut off from supply by sea, the Japanese held on in their coastal castles. The Ming opened their first major offensive of the second phase at Ulsan on 29 January, catching the garrison of about 7,000 outside its unfinished walls. Some 36,000 troops nearly took the fort, but a relief army under Mori Hidemoto crossed the river. As more Japanese arrived, Ma Gui ordered a retreat; confusion and heavy rain turned it into a rout that cost the allies 20,000 men. The south-coast castles held.",
+   "positions": {
+    "ming": {
+     "at": [
+      129.192,
+      35.659
+     ]
+    },
+    "j2": {
+     "at": [
+      129.312,
+      35.539
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ming",
+     "type": "march",
+     "path": [
+      [
+       126.998,
+       37.667
+      ],
+      [
+       127.926,
+       36.991
+      ],
+      [
+       128.6,
+       35.87
+      ],
+      [
+       129.217,
+       35.85
+      ],
+      [
+       129.192,
+       35.659
+      ]
+     ]
+    },
+    {
+     "unit": "j2",
+     "type": "march",
+     "path": [
+      [
+       129.232,
+       35.439
+      ],
+      [
+       129.312,
+       35.539
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1598,
+    "month": 1,
+    "end": {
+     "year": 1598,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     129.0,
+     35.7
+    ],
+    "zoom": 7.8
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Ming dynasty",
+     "wikidata": "Q9903",
+     "show": true
+    },
+    {
+     "name": "Mōri Hidemoto",
+     "wikidata": "Q1133105",
+     "role": "relieved Ulsan"
+    }
+   ],
+   "features": {
+    "ulsan": {
+     "active": true,
+     "state": "contested"
+    },
+    "occupied": {
+     "area": [
+      [
+       127.5465,
+       34.6857
+      ],
+      [
+       127.3601,
+       34.7021
+      ],
+      [
+       127.1843,
+       34.8453
+      ],
+      [
+       127.1629,
+       34.9985
+      ],
+      [
+       127.2953,
+       35.1705
+      ],
+      [
+       127.9924,
+       35.4328
+      ],
+      [
+       129.1997,
+       35.7929
+      ],
+      [
+       129.4594,
+       35.7808
+      ],
+      [
+       129.602,
+       35.6702
+      ],
+      [
+       129.629,
+       35.4604
+      ],
+      [
+       129.3654,
+       35.052
+      ],
+      [
+       129.2417,
+       34.9473
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hideyoshi",
+   "title": "Hideyoshi dies",
+   "time": "September–October 1598",
+   "narrative": "In the autumn of 1598 the allies attacked the Japanese forts along the south coast, at Sacheon, Ulsan and Suncheon, and all three held. Toyotomi Hideyoshi died on 18 September. The Council of Five Elders kept it secret to preserve morale, then in late October ordered all forces withdrawn from Korea. Konishi Yukinaga's men at Suncheon were blockaded by sea; Shimazu Yoshihiro gathered a fleet to bring them out together. The war that had begun as a road to China would end as an evacuation.",
+   "positions": {
+    "ming": {
+     "state": "hidden"
+    },
+    "mingw": {
+     "at": [
+      127.53699999999999,
+      35.151
+     ]
+    },
+    "j1": {
+     "at": [
+      127.581,
+      34.907
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mingw",
+     "type": "march",
+     "path": [
+      [
+       127.187,
+       35.551
+      ],
+      [
+       127.537,
+       35.151
+      ]
+     ]
+    },
+    {
+     "unit": "j1",
+     "type": "march",
+     "path": [
+      [
+       129.125,
+       35.26
+      ],
+      [
+       128.108,
+       35.18
+      ],
+      [
+       128.065,
+       35.003
+      ],
+      [
+       127.581,
+       34.907
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1598,
+    "month": 9,
+    "end": {
+     "year": 1598,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     128.2,
+     35.1
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Ming dynasty",
+     "wikidata": "Q9903",
+     "show": true
+    },
+    {
+     "name": "Toyotomi Hideyoshi",
+     "wikidata": "Q187550",
+     "role": "died 18 September"
+    },
+    {
+     "name": "Shimazu Yoshihiro",
+     "wikidata": "Q1156288",
+     "role": "commander at Sacheon"
+    }
+   ],
+   "features": {
+    "suncheon": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "noryang",
+   "title": "Noryang",
+   "time": "16 December 1598",
+   "narrative": "The last battle was the largest and bloodiest. About 500 ships under Shimazu Yoshihiro gathered to join the blockaded Konishi and sail home by way of Busan. Yi Sun-sin and the Ming general Chen Lin attacked in the narrow Noryang strait in the dark with cannon and fire arrows. By dawn more than half the Japanese fleet was scattered or destroyed, but both Yi Sun-sin and the Ming officer Deng Zilong died in the pursuit. Konishi slipped away south of Namhae, and the armies embarked at Busan between 21 and 24 December. The invasion was over.",
+   "positions": {
+    "mingw": {
+     "state": "hidden"
+    },
+    "kfleet": {
+     "at": [
+      127.9,
+      34.95
+     ]
+    },
+    "jfleet": {
+     "at": [
+      127.95,
+      34.955
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kfleet",
+     "type": "attack",
+     "path": [
+      [
+       127.85,
+       34.66
+      ],
+      [
+       127.8,
+       34.8
+      ],
+      [
+       127.8,
+       34.9
+      ],
+      [
+       127.84,
+       34.94
+      ],
+      [
+       127.9,
+       34.95
+      ]
+     ]
+    },
+    {
+     "unit": "jfleet",
+     "type": "sail",
+     "path": [
+      [
+       128.03,
+       34.96
+      ],
+      [
+       127.95,
+       34.955
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1598,
+    "month": 12,
+    "end": {
+     "year": 1598,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     127.9,
+     34.9
+    ],
+    "zoom": 9.0
+   },
+   "entities": [
+    {
+     "name": "Joseon",
+     "wikidata": "Q28179",
+     "show": true
+    },
+    {
+     "name": "Ming dynasty",
+     "wikidata": "Q9903",
+     "show": true
+    },
+    {
+     "name": "Yi Sun-sin",
+     "wikidata": "Q50184",
+     "role": "killed in the pursuit"
+    },
+    {
+     "name": "Chen Lin",
+     "wikidata": "Q1063358",
+     "role": "Ming admiral"
+    },
+    {
+     "name": "Konishi Yukinaga",
+     "wikidata": "Q942553",
+     "role": "escaped by the south"
+    }
+   ],
+   "features": {
+    "noryang": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  }
+ ]
+}

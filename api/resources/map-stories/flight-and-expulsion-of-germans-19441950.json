@@ -1,0 +1,2532 @@
+{
+ "schema": 3,
+ "slug": "flight-and-expulsion-of-germans-19441950",
+ "kind": "migration",
+ "entity": {
+  "name": "Flight and expulsion of Germans during and after World War II",
+  "wikidata": "Q1536279"
+ },
+ "title": "Flight and expulsion of Germans, 1944-1950",
+ "date_label": "1944–1950",
+ "year": 1944,
+ "period": {
+  "start": {
+   "year": 1944,
+   "month": 7
+  },
+  "end": {
+   "year": 1995,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   17.0,
+   51.0
+  ],
+  "zoom": 4.2
+ },
+ "intro": "From mid-1944 to 1950 about 12 million German citizens and ethnic Germans moved from Eastern and Central Europe into Allied-occupied Germany and Austria; the West German government estimated 14.6 million. About seven million came from the former eastern territories handed to Poland and the Soviet Union and about three million from Czechoslovakia, with others from pre-war Poland, Hungary, Romania, Yugoslavia and the Baltic states. The article describes three overlapping phases: organised evacuation by the Nazi state before the Red Army, disorganised flight after the surrender, and a more organised expulsion, or ethnic cleansing, after the Potsdam Agreement. This story follows them with approximate routes and areas.",
+ "outcome": "By 1950 about 12 million people had fled or been expelled; the death toll is still disputed, with estimates from 500,000 to the 2 to 2.5 million the German government maintains.",
+ "uncertainty": "All routes, arrows, unit positions and the two hand-drawn areas (former German territory east of the Oder-Neisse line, and Bohemia and Moravia) are approximate reconstructions. Totals differ: about 12 million (lead) against the West German government's 14.6 million, which counts children of expellees and later migrants. The death toll is the main dispute. The German government maintains 2 to 2.5 million; Overmans finds the government studies unreliable, Ingo Haar puts all reasonable estimates at 500,000 to 600,000 and rejects the view that this figure leaves out deaths from hunger and disease, and Hans Henning and Eva Hahn call the 2 million figure a myth. The article notes that former Nazi party members were among the authors of the West German studies. For Czechoslovakia the 1995 commission gave 15,000 to 30,000 against 273,000 earlier. Flight deaths range from 100,000 to 120,000 (Federal Archive) to 600,000 to 1.2 million (Sienkiewicz and Hryciuk), and Polish Academy and Schieder figures for Poland differ. The article dates the sea evacuation to Denmark both 23 January to 5 May and February to May 1945. The events are classified as population transfer or ethnic cleansing, and their legality is debated. Romania, which did not expel its remaining Germans, is not covered.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Flight and expulsion routes (approximate)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Sea evacuation",
+   "style": "line"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Area (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Flight and expulsion of Germans during and after World War II — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Flight_and_expulsion_of_Germans_during_and_after_World_War_II",
+   "kind": "web"
+  },
+  {
+   "title": "Potsdam Conference — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Potsdam_Conference",
+   "kind": "web"
+  },
+  {
+   "title": "Postoloprty — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Postoloprty",
+   "kind": "web"
+  },
+  {
+   "title": "Ústí massacre — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/%C3%9Ast%C3%AD_massacre",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "de",
+   "name": "Germans (citizens and ethnic Germans)",
+   "color": "#b45309"
+  },
+  {
+   "id": "pl",
+   "name": "Polish and Soviet administration",
+   "color": "#dc2626",
+   "polity": {
+    "name": "Polish People's Republic",
+    "wikidata": "Q211274"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "uep",
+   "side": "de",
+   "kind": "group",
+   "label": "East Prussian refugees"
+  },
+  {
+   "id": "usil",
+   "side": "de",
+   "kind": "group",
+   "label": "Silesian refugees"
+  },
+  {
+   "id": "uship",
+   "side": "de",
+   "kind": "fleet",
+   "label": "Evacuation ships"
+  },
+  {
+   "id": "uyu",
+   "side": "de",
+   "kind": "group",
+   "label": "Germans of Yugoslavia (camps)"
+  },
+  {
+   "id": "ucz",
+   "side": "de",
+   "kind": "group",
+   "label": "Germans from northern Bohemia"
+  },
+  {
+   "id": "upl",
+   "side": "de",
+   "kind": "group",
+   "label": "Transport from Silesia"
+  },
+  {
+   "id": "ucz2",
+   "side": "de",
+   "kind": "group",
+   "label": "Transport from Czechoslovakia"
+  },
+  {
+   "id": "uyu2",
+   "side": "de",
+   "kind": "group",
+   "label": "Yugoslav Germans leaving"
+  }
+ ],
+ "features": [
+  {
+   "id": "kon",
+   "kind": "city",
+   "label": "Königsberg",
+   "at": [
+    20.51,
+    54.71
+   ],
+   "active": false,
+   "entity": {
+    "name": "Königsberg"
+   }
+  },
+  {
+   "id": "danzig",
+   "kind": "port",
+   "label": "Danzig (Gdańsk)",
+   "at": [
+    18.65,
+    54.35
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gdańsk"
+   }
+  },
+  {
+   "id": "kolberg",
+   "kind": "port",
+   "label": "Kolberg (Kołobrzeg)",
+   "at": [
+    15.58,
+    54.18
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kołobrzeg"
+   }
+  },
+  {
+   "id": "copen",
+   "kind": "port",
+   "label": "Copenhagen",
+   "at": [
+    12.57,
+    55.68
+   ],
+   "active": false,
+   "entity": {
+    "name": "Copenhagen"
+   }
+  },
+  {
+   "id": "wroclaw",
+   "kind": "city",
+   "label": "Breslau (Wrocław)",
+   "at": [
+    17.04,
+    51.11
+   ],
+   "active": false,
+   "entity": {
+    "name": "Wrocław"
+   }
+  },
+  {
+   "id": "budapest",
+   "kind": "city",
+   "label": "Budapest",
+   "at": [
+    19.04,
+    47.5
+   ],
+   "active": false,
+   "entity": {
+    "name": "Budapest"
+   }
+  },
+  {
+   "id": "novisad",
+   "kind": "city",
+   "label": "Novi Sad",
+   "at": [
+    19.84,
+    45.26
+   ],
+   "active": false,
+   "entity": {
+    "name": "Novi Sad"
+   }
+  },
+  {
+   "id": "usti",
+   "kind": "city",
+   "label": "Aussig (Ústí nad Labem)",
+   "at": [
+    14.04,
+    50.66
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ústí nad Labem"
+   }
+  },
+  {
+   "id": "prague",
+   "kind": "city",
+   "label": "Prague",
+   "at": [
+    14.42,
+    50.09
+   ],
+   "active": false,
+   "entity": {
+    "name": "Prague"
+   }
+  },
+  {
+   "id": "berlin",
+   "kind": "city",
+   "label": "Berlin",
+   "at": [
+    13.4,
+    52.52
+   ],
+   "active": false,
+   "entity": {
+    "name": "Berlin"
+   }
+  },
+  {
+   "id": "hamburg",
+   "kind": "port",
+   "label": "Hamburg",
+   "at": [
+    10.0,
+    53.55
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hamburg"
+   }
+  },
+  {
+   "id": "munich",
+   "kind": "city",
+   "label": "Munich",
+   "at": [
+    11.58,
+    48.14
+   ],
+   "active": false,
+   "entity": {
+    "name": "Munich"
+   }
+  },
+  {
+   "id": "gorlitz",
+   "kind": "city",
+   "label": "Görlitz, on the Neisse",
+   "at": [
+    14.99,
+    51.15
+   ],
+   "active": false,
+   "entity": {
+    "name": "Görlitz"
+   }
+  },
+  {
+   "id": "potsdam",
+   "kind": "site",
+   "label": "Potsdam Conference, 1945",
+   "at": [
+    13.07,
+    52.42
+   ],
+   "entity": {
+    "name": "Potsdam Conference",
+    "wikidata": "Q151187"
+   },
+   "active": false
+  },
+  {
+   "id": "postoloprty",
+   "kind": "site",
+   "label": "Postoloprty massacre",
+   "at": [
+    13.7,
+    50.36
+   ],
+   "entity": {
+    "name": "Postoloprty"
+   },
+   "active": false
+  },
+  {
+   "id": "lambinowice",
+   "kind": "site",
+   "label": "Łambinowice (Lamsdorf) camp",
+   "at": [
+    17.56,
+    50.54
+   ],
+   "entity": {
+    "name": "Łambinowice"
+   },
+   "active": false
+  },
+  {
+   "id": "gakovo",
+   "kind": "site",
+   "label": "Gakowa village camp",
+   "at": [
+    19.0,
+    45.9
+   ],
+   "entity": {
+    "name": "Gakovo"
+   },
+   "active": false
+  },
+  {
+   "id": "trek",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Overland flight from East Prussia, 1945",
+   "line": [
+    [
+     20.51,
+     54.71
+    ],
+    [
+     20.0419,
+     54.6227
+    ],
+    [
+     19.5759,
+     54.5336
+    ],
+    [
+     19.1119,
+     54.4427
+    ],
+    [
+     18.65,
+     54.35
+    ],
+    [
+     18.1367,
+     54.3271
+    ],
+    [
+     17.6239,
+     54.302
+    ],
+    [
+     17.1118,
+     54.2747
+    ],
+    [
+     16.6005,
+     54.2453
+    ],
+    [
+     16.0898,
+     54.2137
+    ],
+    [
+     15.58,
+     54.18
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "silesia",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Flight from Silesia, 1945",
+   "line": [
+    [
+     17.04,
+     51.11
+    ],
+    [
+     16.5266,
+     51.1089
+    ],
+    [
+     16.0133,
+     51.1056
+    ],
+    [
+     15.5,
+     51.1
+    ],
+    [
+     15.0597,
+     51.09
+    ],
+    [
+     14.6195,
+     51.0783
+    ],
+    [
+     14.1796,
+     51.065
+    ],
+    [
+     13.74,
+     51.05
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sea",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Sea evacuation to Denmark, 1945",
+   "line": [
+    [
+     19.9,
+     54.64
+    ],
+    [
+     18.7084,
+     54.9259
+    ],
+    [
+     17.5,
+     55.2
+    ],
+    [
+     16.1483,
+     55.1575
+    ],
+    [
+     14.8,
+     55.1
+    ],
+    [
+     13.6932,
+     55.3951
+    ],
+    [
+     12.57,
+     55.68
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sud-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Irregular expulsions from northern Bohemia, 1945",
+   "line": [
+    [
+     14.04,
+     50.66
+    ],
+    [
+     13.8906,
+     50.8551
+    ],
+    [
+     13.74,
+     51.05
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "pl-transport",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Organised transports from Silesia, 1946-",
+   "line": [
+    [
+     17.04,
+     51.11
+    ],
+    [
+     16.5279,
+     51.1234
+    ],
+    [
+     16.0154,
+     51.1345
+    ],
+    [
+     15.5028,
+     51.1434
+    ],
+    [
+     14.99,
+     51.15
+    ],
+    [
+     14.6797,
+     51.4257
+    ],
+    [
+     14.3656,
+     51.7006
+    ],
+    [
+     14.0476,
+     51.9746
+    ],
+    [
+     13.7258,
+     52.2477
+    ],
+    [
+     13.4,
+     52.52
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "cz-transport",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Transports from Czechoslovakia, 1946",
+   "line": [
+    [
+     14.42,
+     50.09
+    ],
+    [
+     13.9074,
+     50.0909
+    ],
+    [
+     13.3949,
+     50.0895
+    ],
+    [
+     12.8824,
+     50.0859
+    ],
+    [
+     12.37,
+     50.08
+    ],
+    [
+     12.234,
+     49.757
+    ],
+    [
+     12.0997,
+     49.4339
+    ],
+    [
+     11.9673,
+     49.1107
+    ],
+    [
+     11.8365,
+     48.7873
+    ],
+    [
+     11.7074,
+     48.4637
+    ],
+    [
+     11.58,
+     48.14
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "yu-out",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Departure of Yugoslav Germans, after 1948",
+   "line": [
+    [
+     19.0,
+     45.9
+    ],
+    [
+     18.7188,
+     46.1596
+    ],
+    [
+     18.435,
+     46.4185
+    ],
+    [
+     18.1485,
+     46.6766
+    ],
+    [
+     17.8592,
+     46.9341
+    ],
+    [
+     17.5671,
+     47.1908
+    ],
+    [
+     17.2722,
+     47.4467
+    ],
+    [
+     16.9744,
+     47.7019
+    ],
+    [
+     16.6737,
+     47.9564
+    ],
+    [
+     16.37,
+     48.21
+    ],
+    [
+     15.8374,
+     48.2121
+    ],
+    [
+     15.3047,
+     48.2117
+    ],
+    [
+     14.7721,
+     48.2088
+    ],
+    [
+     14.2396,
+     48.2035
+    ],
+    [
+     13.7072,
+     48.1957
+    ],
+    [
+     13.175,
+     48.1854
+    ],
+    [
+     12.643,
+     48.1727
+    ],
+    [
+     12.1113,
+     48.1576
+    ],
+    [
+     11.58,
+     48.14
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "otl",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Former German territory east of the Oder-Neisse line (approximate)",
+   "area": [
+    [
+     [
+      15.58,
+      54.18
+     ],
+     [
+      16.86,
+      54.58
+     ],
+     [
+      17.56,
+      54.76
+     ],
+     [
+      17.74,
+      54.53
+     ],
+     [
+      17.49,
+      54.17
+     ],
+     [
+      17.36,
+      53.66
+     ],
+     [
+      17.04,
+      53.36
+     ],
+     [
+      16.74,
+      53.15
+     ],
+     [
+      16.01,
+      52.88
+     ],
+     [
+      15.81,
+      52.24
+     ],
+     [
+      15.83,
+      52.17
+     ],
+     [
+      16.32,
+      51.8
+     ],
+     [
+      16.54,
+      51.67
+     ],
+     [
+      17.28,
+      51.53
+     ],
+     [
+      17.72,
+      51.31
+     ],
+     [
+      18.21,
+      50.97
+     ],
+     [
+      18.42,
+      50.88
+     ],
+     [
+      18.44,
+      50.73
+     ],
+     [
+      18.52,
+      50.46
+     ],
+     [
+      18.92,
+      50.35
+     ],
+     [
+      18.67,
+      50.29
+     ],
+     [
+      18.22,
+      50.09
+     ],
+     [
+      17.83,
+      50.2
+     ],
+     [
+      17.58,
+      50.32
+     ],
+     [
+      17.38,
+      50.32
+     ],
+     [
+      17.01,
+      50.46
+     ],
+     [
+      16.87,
+      50.44
+     ],
+     [
+      16.67,
+      50.15
+     ],
+     [
+      16.24,
+      50.44
+     ],
+     [
+      16.4,
+      50.5
+     ],
+     [
+      16.43,
+      50.55
+     ],
+     [
+      16.19,
+      50.67
+     ],
+     [
+      16.0,
+      50.71
+     ],
+     [
+      15.45,
+      50.81
+     ],
+     [
+      15.31,
+      50.92
+     ],
+     [
+      14.99,
+      51.16
+     ],
+     [
+      14.75,
+      51.55
+     ],
+     [
+      14.74,
+      51.96
+     ],
+     [
+      14.57,
+      52.36
+     ],
+     [
+      14.65,
+      52.59
+     ],
+     [
+      14.2,
+      52.88
+     ],
+     [
+      14.49,
+      53.25
+     ],
+     [
+      14.38,
+      53.49
+     ],
+     [
+      14.28,
+      53.73
+     ],
+     [
+      14.25,
+      53.91
+     ]
+    ],
+    [
+     [
+      19.89,
+      54.64
+     ],
+     [
+      20.48,
+      54.96
+     ],
+     [
+      21.89,
+      55.08
+     ],
+     [
+      22.03,
+      55.04
+     ],
+     [
+      22.85,
+      54.78
+     ],
+     [
+      22.69,
+      54.45
+     ],
+     [
+      22.56,
+      54.29
+     ],
+     [
+      22.49,
+      54.04
+     ],
+     [
+      22.43,
+      53.7
+     ],
+     [
+      22.06,
+      53.61
+     ],
+     [
+      20.95,
+      53.4
+     ],
+     [
+      20.43,
+      53.36
+     ],
+     [
+      19.56,
+      53.6
+     ],
+     [
+      19.26,
+      53.61
+     ],
+     [
+      18.93,
+      53.73
+     ],
+     [
+      19.04,
+      54.03
+     ],
+     [
+      19.44,
+      54.2
+     ],
+     [
+      19.45,
+      54.38
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "pl"
+  },
+  {
+   "id": "sudeten",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Bohemia and Moravia (approximate)",
+   "area": [
+    [
+     14.3187,
+     48.5755
+    ],
+    [
+     14.175,
+     48.5909
+    ],
+    [
+     14.054,
+     48.6444
+    ],
+    [
+     12.1238,
+     49.9203
+    ],
+    [
+     12.0198,
+     50.087
+    ],
+    [
+     12.1394,
+     50.2495
+    ],
+    [
+     13.9238,
+     50.8725
+    ],
+    [
+     15.0598,
+     50.9947
+    ],
+    [
+     18.0517,
+     50.1426
+    ],
+    [
+     18.2017,
+     50.0537
+    ],
+    [
+     18.2375,
+     49.8826
+    ],
+    [
+     18.1304,
+     49.7713
+    ],
+    [
+     16.2334,
+     48.6605
+    ],
+    [
+     16.0608,
+     48.6253
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  }
+ ],
+ "steps": [
+  {
+   "id": "evacuation",
+   "title": "Evacuation orders and the first flight",
+   "time": "Mid-1944 to the end of 1944",
+   "narrative": "As the Red Army advanced westward, many Germans feared the coming Soviet occupation. Most knew of Soviet reprisals against German civilians, and Soviet soldiers committed numerous rapes and other crimes; news of atrocities such as the Nemmersdorf massacre was exaggerated and spread by Nazi propaganda. Nazi authorities had prepared evacuation plans, but in most cases these were delayed until Soviet forces had already advanced into the areas, because evacuation was treated as defeatism and many functionaries enforced Hitler's no-retreat orders. The first exodus, both spontaneous flight and organised evacuation, began in mid-1944.",
+   "positions": {
+    "uep": {
+     "at": [
+      20.51,
+      54.71
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      21.288342,
+      54.170408
+     ],
+     "text": "Evacuation begins, mid-1944",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 7,
+    "end": {
+     "year": 1944,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     19.5,
+     53.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "East Prussia",
+     "wikidata": "Q103801",
+     "role": "eastern province",
+     "show": true
+    },
+    {
+     "name": "Red Army",
+     "wikidata": "Q251395",
+     "role": "advancing army"
+    },
+    {
+     "name": "Germany",
+     "role": "destination"
+    }
+   ],
+   "features": {
+    "kon": {
+     "active": true
+    },
+    "danzig": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "hungary",
+   "title": "Hungary: an order from outside",
+   "time": "December 1944 to early 1945",
+   "narrative": "In Hungary the removal of ethnic Germans was ordered from outside the country: on 22 December 1944 the Soviet commander-in-chief ordered it, and in February 1945 the Allied Control Commission told the Hungarian interior ministry to list all ethnic Germans. About 60,000 had already fled, among them roughly 20,000 evacuated to Austria by the Volksbund. The Schieder commission reported that 30,000 to 35,000 civilians and 30,000 prisoners of war were taken from Hungary to the Soviet Union for forced labour.",
+   "positions": {
+    "uep": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      20.10493,
+      46.780544
+     ],
+     "text": "Order of 22 Dec 1944",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 12,
+    "end": {
+     "year": 1945,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     19.0,
+     47.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "ordered the expulsions",
+     "show": true
+    },
+    {
+     "name": "Red Army",
+     "wikidata": "Q251395",
+     "role": "army in the country"
+    }
+   ],
+   "features": {
+    "budapest": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "winter-flight",
+   "title": "The winter flight and Operation Hannibal",
+   "time": "January 1945",
+   "narrative": "In the winter the flight turned chaotic: kilometre-long queues of refugees pushed carts through the snow to stay ahead of the Red Army, treks within reach of Soviet forces were targeted by low-flying aircraft, and some people were crushed by tanks. The German Federal Archive put civilian deaths in the flight and evacuation at 100,000 to 120,000, while the Polish historians Sienkiewicz and Hryciuk give 600,000 to 1.2 million. Ships carried soldiers and civilians from the Baltic coast in Operation Hannibal. In January 1945 a Soviet submarine sank the Wilhelm Gustloff, killing about 9,000 people.",
+   "positions": {
+    "uep": {
+     "at": [
+      15.58,
+      54.18
+     ]
+    },
+    "usil": {
+     "at": [
+      13.74,
+      51.05
+     ]
+    },
+    "uship": {
+     "at": [
+      19.9,
+      54.64
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "uep",
+     "type": "migrate",
+     "path": [
+      [
+       20.51,
+       54.71
+      ],
+      [
+       18.65,
+       54.35
+      ],
+      [
+       15.58,
+       54.18
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "usil",
+     "type": "migrate",
+     "path": [
+      [
+       17.04,
+       51.11
+      ],
+      [
+       15.5,
+       51.1
+      ],
+      [
+       13.74,
+       51.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      17.568995,
+      55.809116
+     ],
+     "text": "Wilhelm Gustloff sunk, ~9,000 dead",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 1,
+    "end": {
+     "year": 1945,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     17.5,
+     52.8
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Red Army",
+     "wikidata": "Q251395",
+     "role": "advancing army"
+    },
+    {
+     "name": "Operation Hannibal",
+     "wikidata": "Q695666",
+     "role": "sea evacuation"
+    },
+    {
+     "name": "East Prussia",
+     "wikidata": "Q103801",
+     "show": true
+    }
+   ],
+   "features": {
+    "trek": {
+     "active": true,
+     "line": [
+      [
+       20.51,
+       54.71
+      ],
+      [
+       20.0419,
+       54.6227
+      ],
+      [
+       19.5759,
+       54.5336
+      ],
+      [
+       19.1119,
+       54.4427
+      ],
+      [
+       18.65,
+       54.35
+      ],
+      [
+       18.1367,
+       54.3271
+      ],
+      [
+       17.6239,
+       54.302
+      ],
+      [
+       17.1118,
+       54.2747
+      ],
+      [
+       16.6005,
+       54.2453
+      ],
+      [
+       16.0898,
+       54.2137
+      ],
+      [
+       15.58,
+       54.18
+      ]
+     ]
+    },
+    "silesia": {
+     "active": true,
+     "line": [
+      [
+       17.04,
+       51.11
+      ],
+      [
+       16.5266,
+       51.1089
+      ],
+      [
+       16.0133,
+       51.1056
+      ],
+      [
+       15.5,
+       51.1
+      ],
+      [
+       15.0597,
+       51.09
+      ],
+      [
+       14.6195,
+       51.0783
+      ],
+      [
+       14.1796,
+       51.065
+      ],
+      [
+       13.74,
+       51.05
+      ]
+     ]
+    },
+    "wroclaw": {
+     "active": true
+    },
+    "kolberg": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "denmark",
+   "title": "Refuge by sea in Denmark",
+   "time": "February to May 1945",
+   "narrative": "From February to May 1945 up to 250,000 Germans, mainly from East Prussia, Pomerania and the Baltic states, travelled by sea to Denmark. They were refugees from the east of Germany, not expellees, and Danes of German ethnicity were not expelled. Refugees from Denmark were taken into the French zone in December 1946; France had otherwise kept later-arriving expellees out of its zone, and the article calls the step humanitarian, citing the high death toll among German refugees in Denmark (13,492 deaths in 1945, 7,000 of them children under five).",
+   "positions": {
+    "uship": {
+     "at": [
+      12.57,
+      55.68
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "uship",
+     "type": "sail",
+     "path": [
+      [
+       19.9,
+       54.64
+      ],
+      [
+       17.5,
+       55.2
+      ],
+      [
+       14.8,
+       55.1
+      ],
+      [
+       12.57,
+       55.68
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 2,
+    "end": {
+     "year": 1945,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     14.5,
+     54.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Germany",
+     "role": "refugees' home country; they sailed to Denmark"
+    }
+   ],
+   "features": {
+    "sea": {
+     "active": true,
+     "line": [
+      [
+       19.9,
+       54.64
+      ],
+      [
+       18.7084,
+       54.9259
+      ],
+      [
+       17.5,
+       55.2
+      ],
+      [
+       16.1483,
+       55.1575
+      ],
+      [
+       14.8,
+       55.1
+      ],
+      [
+       13.6932,
+       55.3951
+      ],
+      [
+       12.57,
+       55.68
+      ]
+     ]
+    },
+    "copen": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "yugoslavia",
+   "title": "Yugoslavia: reprisals and village camps",
+   "time": "March 1945 to 1948",
+   "narrative": "Before the war about 500,000 German speakers, mostly Danube Swabians, lived in Yugoslavia, and a majority fled with the retreating German forces. After the liberation the Yugoslav Partisans took revenge on the roughly 200,000 who remained for the wartime atrocities of Nazi Germany, in which many ethnic Germans had taken part. After March 1945 villages such as Gakowa became labour camps: 166,970 ethnic Germans were interned and 48,447 died, and the camps closed in March 1948. West German figures of 135,800 civilian deaths were later revised to about 58,000 by a study published by the ethnic Germans of Yugoslavia.",
+   "positions": {
+    "uship": {
+     "state": "hidden"
+    },
+    "uyu": {
+     "at": [
+      19.0,
+      45.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "uyu",
+     "type": "migrate",
+     "path": [
+      [
+       19.84,
+       45.26
+      ],
+      [
+       19.0,
+       45.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      15.257623,
+      46.155306
+     ],
+     "text": "Slovenia: most remaining Germans expelled, May 1945",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 3,
+    "end": {
+     "year": 1948,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     17.5,
+     46.3
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Yugoslav Partisans",
+     "wikidata": "Q155198",
+     "role": "took revenge after the liberation"
+    }
+   ],
+   "features": {
+    "gakovo": {
+     "active": true
+    },
+    "novisad": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "czech-wild",
+   "title": "Czechoslovakia: the irregular expulsions",
+   "time": "May to August 1945",
+   "narrative": "According to the Schieder commission, 4.5 million German civilians were in Bohemia and Moravia in May 1945, including 1.6 million refugees from Poland. Between 700,000 and 800,000 were affected by irregular expulsions from May to August, encouraged by Czechoslovak politicians and generally ordered by local authorities, mostly carried out by armed volunteers and the army. Edvard Beneš's decree of 19 May 1945 termed Germans and Hungarians \"unreliable for the state\", clearing a way for confiscations and expulsions. At Postoloprty at least 800 German civilians were killed on 3 to 7 June, and at Ústí nad Labem Germans were lynched on 31 July.",
+   "positions": {
+    "uyu": {
+     "state": "hidden"
+    },
+    "ucz": {
+     "at": [
+      13.74,
+      51.05
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ucz",
+     "type": "migrate",
+     "path": [
+      [
+       14.04,
+       50.66
+      ],
+      [
+       13.74,
+       51.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 5,
+    "end": {
+     "year": 1945,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     14.5,
+     50.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Edvard Beneš",
+     "wikidata": "Q152274",
+     "role": "Czechoslovak president"
+    }
+   ],
+   "features": {
+    "sudeten": {
+     "active": true,
+     "area": [
+      [
+       14.3187,
+       48.5755
+      ],
+      [
+       14.175,
+       48.5909
+      ],
+      [
+       14.054,
+       48.6444
+      ],
+      [
+       12.1238,
+       49.9203
+      ],
+      [
+       12.0198,
+       50.087
+      ],
+      [
+       12.1394,
+       50.2495
+      ],
+      [
+       13.9238,
+       50.8725
+      ],
+      [
+       15.0598,
+       50.9947
+      ],
+      [
+       18.0517,
+       50.1426
+      ],
+      [
+       18.2017,
+       50.0537
+      ],
+      [
+       18.2375,
+       49.8826
+      ],
+      [
+       18.1304,
+       49.7713
+      ],
+      [
+       16.2334,
+       48.6605
+      ],
+      [
+       16.0608,
+       48.6253
+      ]
+     ]
+    },
+    "sud-route": {
+     "active": true,
+     "line": [
+      [
+       14.04,
+       50.66
+      ],
+      [
+       13.8906,
+       50.8551
+      ],
+      [
+       13.74,
+       51.05
+      ]
+     ]
+    },
+    "usti": {
+     "active": true
+    },
+    "postoloprty": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "recrossing",
+   "title": "Return attempts and closed rivers",
+   "time": "May to June 1945",
+   "narrative": "When fighting ended many refugees tried to go home. Before 1 June 1945 about 400,000 people crossed the Oder and Neisse eastward, until Soviet and Polish communist authorities closed the crossings, and another 800,000 entered Silesia through Czechoslovakia. Most German men remaining east of the Oder-Neisse line were held by the Soviet military in detention camps pending NKVD verification, and Nazi party members and officials were sent to the USSR for forced labour. Polish communist military authorities began expelling Germans before Potsdam, aiming at an ethnically homogeneous Poland.",
+   "date": {
+    "year": 1945,
+    "month": 5,
+    "end": {
+     "year": 1945,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     18.0,
+     53.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Polish People's Republic",
+     "wikidata": "Q211274",
+     "role": "took over administration",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "occupied the territory",
+     "show": true
+    }
+   ],
+   "features": {
+    "otl": {
+     "active": true,
+     "area": [
+      [
+       [
+        15.58,
+        54.18
+       ],
+       [
+        16.86,
+        54.58
+       ],
+       [
+        17.56,
+        54.76
+       ],
+       [
+        17.74,
+        54.53
+       ],
+       [
+        17.49,
+        54.17
+       ],
+       [
+        17.36,
+        53.66
+       ],
+       [
+        17.04,
+        53.36
+       ],
+       [
+        16.74,
+        53.15
+       ],
+       [
+        16.01,
+        52.88
+       ],
+       [
+        15.81,
+        52.24
+       ],
+       [
+        15.83,
+        52.17
+       ],
+       [
+        16.32,
+        51.8
+       ],
+       [
+        16.54,
+        51.67
+       ],
+       [
+        17.28,
+        51.53
+       ],
+       [
+        17.72,
+        51.31
+       ],
+       [
+        18.21,
+        50.97
+       ],
+       [
+        18.42,
+        50.88
+       ],
+       [
+        18.44,
+        50.73
+       ],
+       [
+        18.52,
+        50.46
+       ],
+       [
+        18.92,
+        50.35
+       ],
+       [
+        18.67,
+        50.29
+       ],
+       [
+        18.22,
+        50.09
+       ],
+       [
+        17.83,
+        50.2
+       ],
+       [
+        17.58,
+        50.32
+       ],
+       [
+        17.38,
+        50.32
+       ],
+       [
+        17.01,
+        50.46
+       ],
+       [
+        16.87,
+        50.44
+       ],
+       [
+        16.67,
+        50.15
+       ],
+       [
+        16.24,
+        50.44
+       ],
+       [
+        16.4,
+        50.5
+       ],
+       [
+        16.43,
+        50.55
+       ],
+       [
+        16.19,
+        50.67
+       ],
+       [
+        16.0,
+        50.71
+       ],
+       [
+        15.45,
+        50.81
+       ],
+       [
+        15.31,
+        50.92
+       ],
+       [
+        14.99,
+        51.16
+       ],
+       [
+        14.75,
+        51.55
+       ],
+       [
+        14.74,
+        51.96
+       ],
+       [
+        14.57,
+        52.36
+       ],
+       [
+        14.65,
+        52.59
+       ],
+       [
+        14.2,
+        52.88
+       ],
+       [
+        14.49,
+        53.25
+       ],
+       [
+        14.38,
+        53.49
+       ],
+       [
+        14.28,
+        53.73
+       ],
+       [
+        14.25,
+        53.91
+       ]
+      ],
+      [
+       [
+        19.89,
+        54.64
+       ],
+       [
+        20.48,
+        54.96
+       ],
+       [
+        21.89,
+        55.08
+       ],
+       [
+        22.03,
+        55.04
+       ],
+       [
+        22.85,
+        54.78
+       ],
+       [
+        22.69,
+        54.45
+       ],
+       [
+        22.56,
+        54.29
+       ],
+       [
+        22.49,
+        54.04
+       ],
+       [
+        22.43,
+        53.7
+       ],
+       [
+        22.06,
+        53.61
+       ],
+       [
+        20.95,
+        53.4
+       ],
+       [
+        20.43,
+        53.36
+       ],
+       [
+        19.56,
+        53.6
+       ],
+       [
+        19.26,
+        53.61
+       ],
+       [
+        18.93,
+        53.73
+       ],
+       [
+        19.04,
+        54.03
+       ],
+       [
+        19.44,
+        54.2
+       ],
+       [
+        19.45,
+        54.38
+       ]
+      ]
+     ]
+    },
+    "gorlitz": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "potsdam",
+   "title": "The Potsdam decision",
+   "time": "17 July to 2 August 1945",
+   "narrative": "At Potsdam the American, British and Soviet leaders, Truman, Churchill and then Attlee, and Stalin, placed the territory east of the Oder-Neisse line under Polish and Soviet administration pending a final peace treaty, and recognised that the transfer of Germans remaining in Poland, Czechoslovakia and Hungary would have to be undertaken. The text said any transfers should be orderly and humane. France did not take part and later held that it had not approved the expulsions. Germans in the territories had their property confiscated under decrees issued in Poland in 1945.",
+   "date": {
+    "year": 1945,
+    "month": 7,
+    "end": {
+     "year": 1945,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     15.0,
+     52.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Potsdam Conference",
+     "wikidata": "Q151187",
+     "role": "conference",
+     "show": false
+    },
+    {
+     "name": "Potsdam Agreement",
+     "wikidata": "Q277476",
+     "role": "agreement"
+    },
+    {
+     "name": "Winston Churchill",
+     "wikidata": "Q8016",
+     "role": "British prime minister until replaced by Attlee"
+    },
+    {
+     "name": "Clement Attlee",
+     "wikidata": "Q129006",
+     "role": "British prime minister from late July 1945"
+    },
+    {
+     "name": "Joseph Stalin",
+     "wikidata": "Q855",
+     "role": "Soviet leader"
+    },
+    {
+     "name": "Harry S. Truman",
+     "wikidata": "Q11613",
+     "role": "US president"
+    },
+    {
+     "name": "Polish People's Republic",
+     "wikidata": "Q211274",
+     "show": true
+    }
+   ],
+   "features": {
+    "potsdam": {
+     "active": true
+    },
+    "berlin": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "poland",
+   "title": "Poland and the eastern territories",
+   "time": "August 1945 to 1946",
+   "narrative": "A 2005 Polish Academy of Sciences study put the Germans remaining under Polish control in mid-1945 at 4.5 to 4.6 million, of whom 3,155,000 had been transported to Germany and 1,043,550 naturalised by 1950. The Schieder commission instead gave 5,650,000 in mid-1945, 3,500,000 expelled and 910,000 still in Poland by 1950. About 200,000 were held in camps such as Łambinowice and Potulice; Sienkiewicz and Hryciuk put deaths at 15,000 to 60,000, the German Federal Archives at over 60,000. The Federal Statistical Office estimated that 250,000 Germans remained in northern East Prussia in mid-1945.",
+   "positions": {
+    "usil": {
+     "state": "hidden"
+    },
+    "upl": {
+     "at": [
+      13.4,
+      52.52
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "upl",
+     "type": "migrate",
+     "path": [
+      [
+       17.04,
+       51.11
+      ],
+      [
+       14.99,
+       51.15
+      ],
+      [
+       13.4,
+       52.52
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      18.40903,
+      50.944694
+     ],
+     "text": "Internment camps, e.g. Łambinowice",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 8,
+    "end": {
+     "year": 1946,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     16.0,
+     52.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Polish People's Republic",
+     "wikidata": "Q211274",
+     "role": "administered the territory",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "administered northern East Prussia",
+     "show": true
+    },
+    {
+     "name": "Lower Silesia Province",
+     "wikidata": "Q700812",
+     "role": "Prussian province"
+    },
+    {
+     "name": "Upper Silesia Province",
+     "wikidata": "Q704495",
+     "role": "Prussian province"
+    }
+   ],
+   "features": {
+    "pl-transport": {
+     "active": true,
+     "line": [
+      [
+       17.04,
+       51.11
+      ],
+      [
+       16.5279,
+       51.1234
+      ],
+      [
+       16.0154,
+       51.1345
+      ],
+      [
+       15.5028,
+       51.1434
+      ],
+      [
+       14.99,
+       51.15
+      ],
+      [
+       14.6797,
+       51.4257
+      ],
+      [
+       14.3656,
+       51.7006
+      ],
+      [
+       14.0476,
+       51.9746
+      ],
+      [
+       13.7258,
+       52.2477
+      ],
+      [
+       13.4,
+       52.52
+      ]
+     ]
+    },
+    "lambinowice": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "arrival",
+   "title": "Arrival in a ruined Germany",
+   "time": "Winter 1945 to 1946",
+   "narrative": "By the end of 1945, according to Hans Henning and Eva Hahn, 4.5 million Germans who had fled or been expelled were under Allied control. In the harsh winter of 1945-46 arriving trains carried \"the dead and dying in each carriage\". France, which had not attended Potsdam, kept later-arriving expellees out of its zone, and the Soviets offered little cooperation, so the Americans and British had to absorb the expellees. The Soviets neglected their supply obligations, and the US stopped its deliveries to them on 3 May 1946. Housing shortages lasted until the 1960s, easing only with the West German boom of the 1950s.",
+   "date": {
+    "year": 1945,
+    "month": 12,
+    "end": {
+     "year": 1946,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     11.5,
+     51.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Germany",
+     "role": "receiving country, in Allied zones"
+    }
+   ],
+   "features": {
+    "hamburg": {
+     "active": true
+    },
+    "munich": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "czech-transfer",
+   "title": "Organised transfers from Czechoslovakia",
+   "time": "January to October 1946",
+   "narrative": "Transfers under the Potsdam agreements ran from January to October 1946: 1.9 million ethnic Germans were expelled to the American zone and more than 1 million to the Soviet zone. About 250,000 were allowed to remain, and the Schieder commission reported that Sudeten Germans considered essential to the economy were held as forced labourers; the Czechs counted 165,790 Germans remaining in December 1955. The West German government put deaths at 273,000; in 1995 a joint German and Czech commission of historians found such estimates overstated and gave 15,000 to 30,000, and the German Red Cross search service confirmed 18,889.",
+   "positions": {
+    "ucz": {
+     "state": "hidden"
+    },
+    "ucz2": {
+     "at": [
+      11.58,
+      48.14
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ucz2",
+     "type": "migrate",
+     "path": [
+      [
+       14.42,
+       50.09
+      ],
+      [
+       12.37,
+       50.08
+      ],
+      [
+       11.58,
+       48.14
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1946,
+    "month": 1,
+    "end": {
+     "year": 1946,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     13.0,
+     49.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Edvard Beneš",
+     "wikidata": "Q152274",
+     "role": "Czechoslovak president"
+    }
+   ],
+   "features": {
+    "cz-transport": {
+     "active": true,
+     "line": [
+      [
+       14.42,
+       50.09
+      ],
+      [
+       13.9074,
+       50.0909
+      ],
+      [
+       13.3949,
+       50.0895
+      ],
+      [
+       12.8824,
+       50.0859
+      ],
+      [
+       12.37,
+       50.08
+      ],
+      [
+       12.234,
+       49.757
+      ],
+      [
+       12.0997,
+       49.4339
+      ],
+      [
+       11.9673,
+       49.1107
+      ],
+      [
+       11.8365,
+       48.7873
+      ],
+      [
+       11.7074,
+       48.4637
+      ],
+      [
+       11.58,
+       48.14
+      ]
+     ]
+    },
+    "prague": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "last-wave",
+   "title": "Camps close and last departures",
+   "time": "1947 to 1948",
+   "narrative": "From 1947 more than 100,000 survivors of the Soviet occupation of northern East Prussia, now Kaliningrad Oblast, were evacuated to Germany, according to the Federal Statistical Office. In March 1948 the Yugoslav camp system closed, and survivors were allowed to leave for Germany; by 1950, 150,000 Germans from Yugoslavia were classified as expelled in Germany, 150,000 in Austria, 10,000 in the United States and 3,000 in France. Expellees from Soviet-ruled areas were deported westward until the end of 1947.",
+   "positions": {
+    "uyu2": {
+     "at": [
+      11.58,
+      48.14
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "uyu2",
+     "type": "migrate",
+     "path": [
+      [
+       19.0,
+       45.9
+      ],
+      [
+       16.37,
+       48.21
+      ],
+      [
+       11.58,
+       48.14
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1947,
+    "month": 1,
+    "end": {
+     "year": 1948,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     16.0,
+     48.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "ruled northern East Prussia",
+     "show": true
+    }
+   ],
+   "features": {
+    "yu-out": {
+     "active": true,
+     "line": [
+      [
+       19.0,
+       45.9
+      ],
+      [
+       18.7188,
+       46.1596
+      ],
+      [
+       18.435,
+       46.4185
+      ],
+      [
+       18.1485,
+       46.6766
+      ],
+      [
+       17.8592,
+       46.9341
+      ],
+      [
+       17.5671,
+       47.1908
+      ],
+      [
+       17.2722,
+       47.4467
+      ],
+      [
+       16.9744,
+       47.7019
+      ],
+      [
+       16.6737,
+       47.9564
+      ],
+      [
+       16.37,
+       48.21
+      ],
+      [
+       15.8374,
+       48.2121
+      ],
+      [
+       15.3047,
+       48.2117
+      ],
+      [
+       14.7721,
+       48.2088
+      ],
+      [
+       14.2396,
+       48.2035
+      ],
+      [
+       13.7072,
+       48.1957
+      ],
+      [
+       13.175,
+       48.1854
+      ],
+      [
+       12.643,
+       48.1727
+      ],
+      [
+       12.1113,
+       48.1576
+      ],
+      [
+       11.58,
+       48.14
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "tally",
+   "title": "The numbers by 1950",
+   "time": "1950",
+   "narrative": "By 1950 about 12 million German citizens and ethnic Germans had moved from Eastern and Central Europe into Allied-occupied Germany and Austria, about seven million from the former eastern territories and about three million from Czechoslovakia. The West German government estimated 14.6 million, including children of expellees, people who had settled in Nazi-conquered lands and later migrants. Poland retained 170,000 Germans as indispensable until 1956. Opole Silesia's citizens who declared Polish ethnicity were allowed to remain.",
+   "date": {
+    "year": 1950,
+    "month": 1,
+    "end": {
+     "year": 1950,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     15.0,
+     51.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Germany",
+     "role": "destination",
+     "show": true
+    },
+    {
+     "name": "Polish People's Republic",
+     "wikidata": "Q211274",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "dead",
+   "title": "Counting the dead",
+   "time": "1950 to 1995",
+   "narrative": "The death toll is disputed. The West German Statistisches Bundesamt gave 2,225,000 in 1958, and the Schieder commission about 2.3 million. A Federal Archives study finished in 1974 and kept secret until 1989 arrived at 600,000; its authors said it counted only deaths caused by violent acts and inhumanities, not post-war deaths from malnutrition and disease. In 1994 Rüdiger Overmans judged the government studies unreliable and found more arguments for the lower figures than for the higher. In 1995 a German and Czech commission of historians put deaths in Czechoslovakia at 15,000 to 30,000.",
+   "date": {
+    "year": 1950,
+    "month": 1,
+    "end": {
+     "year": 1995,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     15.0,
+     51.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Germany",
+     "show": true
+    }
+   ]
+  }
+ ]
+}

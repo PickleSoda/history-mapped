@@ -1,0 +1,1616 @@
+{
+ "schema": 3,
+ "slug": "battle-of-new-orleans",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of New Orleans",
+  "wikidata": "Q41894"
+ },
+ "title": "Battle of New Orleans",
+ "date_label": "8 January 1815",
+ "year": 1814,
+ "intro": "The climax of Britain's Gulf campaign in the War of 1812 was fought on the east bank of the Mississippi, a few miles\n        below New Orleans, after the Treaty of Ghent had been signed but before the United States had ratified it. A British force\n        of about 8,000 under Edward Pakenham had come by sea to take the city. Andrew Jackson, with around 5,700 regulars,\n        militia, Choctaw and Barataria privateers, stood behind the Rodriguez Canal, which had been turned into a heavily\n        fortified earthwork between the river and a swamp. In about half an hour of fighting on the morning of 8 January the\n        British frontal columns were cut down by grapeshot and musket fire, and Pakenham and Gibbs were killed. A late success\n        on the far bank changed nothing.",
+ "outcome": "American victory: by the British casualty returns the British lost 2,037 to the Americans' 71, and they withdrew from Louisiana in January 1815.",
+ "uncertainty": "Line Jackson's exact trace, the British camp at Villere, the British start lines, the right-bank positions and the\n        placement of Morgan's and Thornton's forces are reconstructed and marked conjectural; the source does not say where\n        Morgan's two positions stood, so they are drawn between Thornton's landing and the American battery opposite the line.\n        Unit sizes of the columns are not given in the sources used, so block widths are schematic. The source puts the advance\n        battery 800 yards (730 m) from Line Jackson but gives its distance ahead of the advance redoubt as either 880 or 500\n        yards. Casualty figures are disputed: the 2,037 British losses come from the British casualty reports cited by Remini\n        and Davis, while Colonel Hayne's dispatch of 13 January estimated 700 British dead, 1,400 wounded and 501 prisoners.\n        Thornton's delay was eight hours by his own dispatch and twelve by a 2008 assessment. Times of the morning phases are\n        approximate, and the line's river end is an estimate.",
+ "sources": [
+  {
+   "title": "Battle of New Orleans — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_New_Orleans",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "us",
+   "name": "United States",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   },
+   "commanders": [
+    {
+     "name": "Andrew Jackson",
+     "wikidata": "Q11817",
+     "role": "commanding general"
+    },
+    {
+     "name": "Daniel Patterson",
+     "wikidata": "Q5218402",
+     "role": "naval commander"
+    },
+    {
+     "name": "Jean Lafitte",
+     "wikidata": "Q454672",
+     "role": "privateer ally"
+    }
+   ],
+   "strength": "c. 5,700",
+   "losses": "71 (13 dead, 39 wounded, 19 missing)"
+  },
+  {
+   "id": "gb",
+   "name": "United Kingdom",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "United Kingdom of Great Britain and Ireland",
+    "wikidata": "Q174193"
+   },
+   "commanders": [
+    {
+     "name": "Edward Pakenham",
+     "wikidata": "Q1293005",
+     "role": "commander, killed"
+    },
+    {
+     "name": "John Keane",
+     "wikidata": "Q335686",
+     "role": "brigade commander, wounded"
+    },
+    {
+     "name": "John Lambert",
+     "wikidata": "Q1700775",
+     "role": "reserve, took command"
+    }
+   ],
+   "strength": "c. 8,000",
+   "losses": "2,037 (291 dead, 1,262 wounded, 484 missing)"
+  }
+ ],
+ "units": [
+  {
+   "id": "us-army",
+   "side": "us",
+   "kind": "infantry",
+   "label": "Jackson's army",
+   "strength": "c. 3,300 on 23 Dec"
+  },
+  {
+   "id": "us-left",
+   "side": "us",
+   "kind": "infantry",
+   "label": "Tennesseans (Coffee)"
+  },
+  {
+   "id": "us-centre",
+   "side": "us",
+   "kind": "infantry",
+   "label": "Infantry and militia"
+  },
+  {
+   "id": "us-right",
+   "side": "us",
+   "kind": "infantry",
+   "label": "US right, by the river"
+  },
+  {
+   "id": "us-morgan",
+   "side": "us",
+   "kind": "infantry",
+   "label": "Morgan's militia",
+   "strength": "c. 700"
+  },
+  {
+   "id": "us-ship",
+   "side": "us",
+   "kind": "warship",
+   "label": "USS Carolina"
+  },
+  {
+   "id": "us-louisiana",
+   "side": "us",
+   "kind": "warship",
+   "label": "USS Louisiana"
+  },
+  {
+   "id": "us-jackson",
+   "side": "us",
+   "kind": "commander",
+   "label": "Jackson"
+  },
+  {
+   "id": "br-main",
+   "side": "gb",
+   "kind": "infantry",
+   "label": "Keane's advance guard",
+   "strength": "c. 1,800 on 23 Dec"
+  },
+  {
+   "id": "br-river",
+   "side": "gb",
+   "kind": "infantry",
+   "label": "River column"
+  },
+  {
+   "id": "br-swamp",
+   "side": "gb",
+   "kind": "infantry",
+   "label": "Swamp column"
+  },
+  {
+   "id": "br-guns",
+   "side": "gb",
+   "kind": "artillery",
+   "label": "British batteries"
+  },
+  {
+   "id": "br-gibbs",
+   "side": "gb",
+   "kind": "infantry",
+   "label": "Gibbs's column"
+  },
+  {
+   "id": "br-44",
+   "side": "gb",
+   "kind": "infantry",
+   "label": "44th Foot",
+   "strength": "427"
+  },
+  {
+   "id": "br-keane",
+   "side": "gb",
+   "kind": "infantry",
+   "label": "Keane's column"
+  },
+  {
+   "id": "br-rennie",
+   "side": "gb",
+   "kind": "light_infantry",
+   "label": "Rennie's detachment"
+  },
+  {
+   "id": "br-jones",
+   "side": "gb",
+   "kind": "light_infantry",
+   "label": "Jones's light companies"
+  },
+  {
+   "id": "br-lambert",
+   "side": "gb",
+   "kind": "infantry",
+   "label": "Lambert's reserve"
+  },
+  {
+   "id": "br-thornton",
+   "side": "gb",
+   "kind": "infantry",
+   "label": "Thornton's right-bank force",
+   "strength": "c. 560"
+  },
+  {
+   "id": "br-keane-cmd",
+   "side": "gb",
+   "kind": "commander",
+   "label": "Keane"
+  },
+  {
+   "id": "br-pakenham",
+   "side": "gb",
+   "kind": "commander",
+   "label": "Pakenham"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "rodriguez-canal",
+   "kind": "stream",
+   "label": "Rodriguez Canal",
+   "line": [
+    [
+     -89.9917,
+     29.94528
+    ],
+    [
+     -89.99375,
+     29.94253
+    ]
+   ]
+  },
+  {
+   "id": "line-jackson",
+   "kind": "wall",
+   "label": "Line Jackson",
+   "line": [
+    [
+     -89.99536,
+     29.940231
+    ],
+    [
+     -89.99382,
+     29.942371
+    ],
+    [
+     -89.99272,
+     29.9439
+    ],
+    [
+     -89.991345,
+     29.945811
+    ],
+    [
+     -89.99008,
+     29.947569
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "river-road",
+   "kind": "road",
+   "label": "River road and levee",
+   "line": [
+    [
+     -89.996592,
+     29.940048
+    ],
+    [
+     -89.993758,
+     29.941832
+    ],
+    [
+     -89.980266,
+     29.937605
+    ],
+    [
+     -89.965736,
+     29.932658
+    ],
+    [
+     -89.948092,
+     29.926813
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "swamp",
+   "kind": "marsh",
+   "label": "Swamp",
+   "area": [
+    [
+     -89.975887,
+     29.944346
+    ],
+    [
+     -89.975476,
+     29.945551
+    ],
+    [
+     -89.975754,
+     29.947031
+    ],
+    [
+     -89.9767,
+     29.948685
+    ],
+    [
+     -89.978251,
+     29.950401
+    ],
+    [
+     -89.9803,
+     29.952062
+    ],
+    [
+     -89.982709,
+     29.953554
+    ],
+    [
+     -89.985312,
+     29.954776
+    ],
+    [
+     -89.987933,
+     29.955644
+    ],
+    [
+     -89.990393,
+     29.956099
+    ],
+    [
+     -89.992524,
+     29.956111
+    ],
+    [
+     -89.994181,
+     29.955678
+    ],
+    [
+     -89.995251,
+     29.95483
+    ],
+    [
+     -89.995662,
+     29.953625
+    ],
+    [
+     -89.995384,
+     29.952145
+    ],
+    [
+     -89.994438,
+     29.950491
+    ],
+    [
+     -89.992887,
+     29.948775
+    ],
+    [
+     -89.990838,
+     29.947114
+    ],
+    [
+     -89.988429,
+     29.945622
+    ],
+    [
+     -89.985826,
+     29.9444
+    ],
+    [
+     -89.983205,
+     29.943532
+    ],
+    [
+     -89.980745,
+     29.943077
+    ],
+    [
+     -89.978614,
+     29.943065
+    ],
+    [
+     -89.976957,
+     29.943498
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "cane",
+   "kind": "field",
+   "label": "Cane fields",
+   "area": [
+    [
+     -89.979848,
+     29.937992
+    ],
+    [
+     -89.979631,
+     29.938698
+    ],
+    [
+     -89.979849,
+     29.939583
+    ],
+    [
+     -89.980486,
+     29.940587
+    ],
+    [
+     -89.9815,
+     29.941641
+    ],
+    [
+     -89.982821,
+     29.942675
+    ],
+    [
+     -89.984359,
+     29.943616
+    ],
+    [
+     -89.98601,
+     29.944401
+    ],
+    [
+     -89.987661,
+     29.944977
+    ],
+    [
+     -89.989199,
+     29.945305
+    ],
+    [
+     -89.99052,
+     29.945361
+    ],
+    [
+     -89.991533,
+     29.945142
+    ],
+    [
+     -89.99217,
+     29.944664
+    ],
+    [
+     -89.992387,
+     29.943958
+    ],
+    [
+     -89.992169,
+     29.943073
+    ],
+    [
+     -89.991532,
+     29.942069
+    ],
+    [
+     -89.990518,
+     29.941015
+    ],
+    [
+     -89.989197,
+     29.939981
+    ],
+    [
+     -89.987659,
+     29.93904
+    ],
+    [
+     -89.986008,
+     29.938255
+    ],
+    [
+     -89.984357,
+     29.937679
+    ],
+    [
+     -89.982819,
+     29.937351
+    ],
+    [
+     -89.981498,
+     29.937295
+    ],
+    [
+     -89.980485,
+     29.937514
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "villere",
+   "kind": "farm",
+   "label": "Villere plantation",
+   "at": [
+    -89.948092,
+    29.926813
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "macarty",
+   "kind": "building",
+   "label": "Macarty House",
+   "at": [
+    -89.995074,
+    29.944538
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "redoubt",
+   "kind": "site",
+   "label": "British advance battery",
+   "at": [
+    -89.985745,
+    29.941185
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "villere-landing",
+   "title": "The landing at Villere's canal",
+   "time": "23 December 1814",
+   "narrative": "Passing over the Rigolets and the Chef Menteur road, Keane's advance guard was rowed through Bayou Bienvenue and Bayou Mazant and landed by the Villere canal, a mile from the river and about seven miles below the city. The fleet's boats could carry no more than 2,000 men at a time. On the morning of 23 December Keane reached the river with about 1,800 men and camped to wait for reinforcements instead of marching up the undefended river road. Major Gabriel Villere escaped from his house and warned Jackson, who had about 3,300 men.",
+   "positions": {
+    "br-main": {
+     "at": [
+      -89.948092,
+      29.926813
+     ],
+     "facing": 302,
+     "width": 420,
+     "depth": 160,
+     "label": "Keane's advance guard",
+     "conjectural": true
+    },
+    "us-army": {
+     "at": [
+      -89.998991,
+      29.950483
+     ],
+     "facing": 122,
+     "width": 300,
+     "depth": 120,
+     "label": "Jackson's army, c. 3,300",
+     "conjectural": true
+    },
+    "br-keane-cmd": {
+     "with": "br-main"
+    },
+    "us-jackson": {
+     "with": "us-army"
+    }
+   },
+   "date": {
+    "year": 1814,
+    "month": 12,
+    "day": 23
+   },
+   "light": "day"
+  },
+  {
+   "id": "night-raid",
+   "title": "Jackson's night attack",
+   "time": "Evening, 23 December",
+   "narrative": "Jackson led 2,131 men in a three-pronged attack from the north on the resting British camp. Fire from USS Carolina and two gunboats signalled the start, and the marines, the 7th and 44th US Infantry and the Louisiana battalions of Plauche and Daquin pushed in. British reinforcements from the 21st and 93rd Foot came up and engaged them, and the 21st drove back Coffee's mounted riflemen. Jackson drew off to the Rodriguez Canal. The Americans lost 24 killed, 115 wounded and 74 missing; the British reported 46, 167 and 64.",
+   "positions": {
+    "us-army": {
+     "at": [
+      -89.950687,
+      29.932209
+     ],
+     "state": "engaged",
+     "facing": 157,
+     "width": 380,
+     "depth": 140,
+     "label": "Jackson's raiders, 2,131"
+    },
+    "br-main": {
+     "state": "engaged",
+     "label": "British camp"
+    },
+    "us-ship": {
+     "at": [
+      -89.958471,
+      29.924115
+     ],
+     "facing": 60,
+     "width": 70,
+     "depth": 20,
+     "label": "USS Carolina",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-army",
+     "type": "attack",
+     "path": [
+      [
+       -89.998991,
+       29.950483
+      ],
+      [
+       -89.950687,
+       29.932209
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -89.953281,
+      29.928612
+     ],
+     "text": "Night clash by the camp",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1814,
+    "month": 12,
+    "day": 23
+   }
+  },
+  {
+   "id": "line-built",
+   "title": "The Rodriguez Canal becomes a rampart",
+   "time": "24-27 December",
+   "narrative": "Historian Robert Quimby calls the raid a British tactical victory, but it ended their hope of an easy conquest and gave the Americans time. Jackson fell back to the Rodriguez Canal, about four miles below the city, and it was turned into a heavily fortified earthwork running from the river to the swamp. Pakenham reached the field on Christmas Day. On the 27th a battery hidden behind the levee set the Carolina on fire with heated shot, and she blew up. The Louisiana, 300 yards away, caught a breeze and sailed upstream out of range.",
+   "positions": {
+    "us-army": {
+     "at": [
+      -89.993248,
+      29.944186
+     ],
+     "state": "ready",
+     "facing": 122,
+     "width": 800,
+     "depth": 40,
+     "label": "Americans dig in"
+    },
+    "br-main": {
+     "at": [
+      -89.966774,
+      29.933558
+     ],
+     "state": "ready",
+     "label": "British advance"
+    },
+    "us-ship": {
+     "state": "burning",
+     "label": "Carolina destroyed"
+    },
+    "us-louisiana": {
+     "at": [
+      -89.997341,
+      29.940878
+     ],
+     "facing": 122,
+     "width": 60,
+     "depth": 20,
+     "label": "USS Louisiana",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-army",
+     "type": "retreat",
+     "path": [
+      [
+       -89.950687,
+       29.932209
+      ],
+      [
+       -89.993248,
+       29.944186
+      ]
+     ]
+    },
+    {
+     "unit": "br-main",
+     "type": "advance",
+     "path": [
+      [
+       -89.948092,
+       29.926813
+      ],
+      [
+       -89.966774,
+       29.933558
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -89.958471,
+      29.924115
+     ],
+     "text": "Carolina blown up, 27 Dec",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1814,
+    "month": 12,
+    "day": 24,
+    "end": {
+     "year": 1814,
+     "month": 12,
+     "day": 27
+    }
+   }
+  },
+  {
+   "id": "recon",
+   "title": "The reconnaissance in force",
+   "time": "28 December",
+   "narrative": "Pakenham sent two columns forward to test the American line, one along the river and one near the swamp. On the swamp side the British sent the militia back in panic and came within a few hundred yards of breaching the line, but on the river side the Louisiana and the line's guns raked them from the flank, and Pakenham withdrew both columns. The British lost 16 killed, 38 wounded and 2 missing, the Americans 7 killed and 8 wounded. That evening Cochrane overruled Pakenham's wish to switch to the Chef Menteur Pass.",
+   "positions": {
+    "br-river": {
+     "at": [
+      -89.991466,
+      29.940034
+     ],
+     "facing": 302,
+     "width": 240,
+     "depth": 60,
+     "label": "British river column",
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "br-swamp": {
+     "at": [
+      -89.988165,
+      29.94462
+     ],
+     "facing": 302,
+     "width": 260,
+     "depth": 60,
+     "label": "British swamp column",
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "us-ship": {
+     "state": "hidden"
+    },
+    "br-main": {
+     "state": "hidden"
+    },
+    "br-keane-cmd": {
+     "state": "hidden"
+    },
+    "us-army": {
+     "at": [
+      -89.99272,
+      29.9439
+     ],
+     "label": "Line Jackson",
+     "state": "engaged"
+    },
+    "us-louisiana": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-river",
+     "type": "advance",
+     "path": [
+      [
+       -89.989794,
+       29.939128
+      ],
+      [
+       -89.991466,
+       29.940034
+      ]
+     ]
+    },
+    {
+     "unit": "br-swamp",
+     "type": "advance",
+     "path": [
+      [
+       -89.986493,
+       29.943715
+      ],
+      [
+       -89.988165,
+       29.94462
+      ]
+     ]
+    },
+    {
+     "unit": "us-louisiana",
+     "type": "fire",
+     "path": [
+      [
+       -89.997341,
+       29.940878
+      ],
+      [
+       -89.991466,
+       29.940034
+      ]
+     ],
+     "label": "Enfilading fire"
+    }
+   ],
+   "date": {
+    "year": 1814,
+    "month": 12,
+    "day": 28
+   }
+  },
+  {
+   "id": "artillery-duel",
+   "title": "The artillery duel of New Year's Day",
+   "time": "1 January 1815",
+   "narrative": "With the main army up, the British opened fire from seven batteries, and the exchange went on for three hours. Macarty House, Jackson's headquarters, was destroyed while he and his officers were at breakfast, but they escaped unhurt. The British silenced an American 32-, a 24- and a 12-pounder, but their own batteries suffered worse, and Pakenham called off the attack at 3 pm when the ammunition ran out. That night the guns were dragged to positions 400 yards behind the British pickets. British losses were 32 killed, 44 wounded and 2 missing, American 11 killed and 23 wounded. Jackson had 3,961 men.",
+   "positions": {
+    "br-river": {
+     "state": "hidden"
+    },
+    "br-swamp": {
+     "state": "hidden"
+    },
+    "br-guns": {
+     "at": [
+      -89.986559,
+      29.940564
+     ],
+     "facing": 302,
+     "width": 500,
+     "depth": 40,
+     "label": "British batteries",
+     "state": "engaged",
+     "conjectural": true
+    },
+    "us-army": {
+     "label": "Americans"
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-guns",
+     "type": "fire",
+     "path": [
+      [
+       -89.986559,
+       29.940564
+      ],
+      [
+       -89.995019,
+       29.944614
+      ]
+     ],
+     "label": "Bombardment"
+    }
+   ],
+   "date": {
+    "year": 1815,
+    "month": 1,
+    "day": 1
+   }
+  },
+  {
+   "id": "night-prep",
+   "title": "The night before the assault",
+   "time": "Night of 7-8 January 1815",
+   "narrative": "Pakenham waited for all of about 8,000 men. His plan was a two-pronged assault: Thornton would cross the river in boats brought up by a canal and take the American guns on the right bank, while Gibbs and Keane attacked the line. Gibbs, on the British right, was to make the main attack, and the 44th Foot, at the head of his column, carried the fascines and ladders. The sides of the canal caved in, and only enough boats got through for 560 men. On the right bank 200 exhausted Kentucky militiamen reached Morgan at 4 am, and he split his men between two positions a mile apart.",
+   "positions": {
+    "br-guns": {
+     "state": "hidden"
+    },
+    "br-gibbs": {
+     "at": [
+      -89.981224,
+      29.94033
+     ],
+     "facing": 302,
+     "width": 180,
+     "depth": 70,
+     "label": "Gibbs",
+     "conjectural": true
+    },
+    "br-44": {
+     "at": [
+      -89.982104,
+      29.940806
+     ],
+     "facing": 302,
+     "width": 70,
+     "depth": 24,
+     "label": "44th",
+     "conjectural": true
+    },
+    "br-keane": {
+     "at": [
+      -89.983974,
+      29.936508
+     ],
+     "facing": 302,
+     "width": 180,
+     "depth": 70,
+     "label": "Keane",
+     "conjectural": true
+    },
+    "br-rennie": {
+     "at": [
+      -89.985899,
+      29.935532
+     ],
+     "facing": 302,
+     "width": 90,
+     "depth": 40,
+     "label": "Rennie",
+     "conjectural": true
+    },
+    "br-lambert": {
+     "at": [
+      -89.977758,
+      29.935797
+     ],
+     "facing": 302,
+     "width": 240,
+     "depth": 60,
+     "label": "Lambert",
+     "frame": false,
+     "conjectural": true
+    },
+    "br-thornton": {
+     "at": [
+      -89.976114,
+      29.93041
+     ],
+     "facing": 200,
+     "width": 120,
+     "depth": 40,
+     "label": "Thornton",
+     "conjectural": true
+    },
+    "us-morgan": {
+     "at": [
+      -89.987531,
+      29.925464
+     ],
+     "facing": 110,
+     "width": 300,
+     "depth": 40,
+     "label": "Morgan",
+     "conjectural": true
+    },
+    "us-left": {
+     "at": [
+      -89.990795,
+      29.946575
+     ],
+     "facing": 122,
+     "width": 300,
+     "depth": 30,
+     "label": "Coffee",
+     "state": "ready",
+     "conjectural": true
+    },
+    "us-centre": {
+     "at": [
+      -89.992885,
+      29.943671
+     ],
+     "facing": 122,
+     "width": 330,
+     "depth": 30,
+     "label": "US infantry",
+     "conjectural": true
+    },
+    "us-right": {
+     "at": [
+      -89.994645,
+      29.941225
+     ],
+     "facing": 122,
+     "width": 240,
+     "depth": 30,
+     "label": "US right",
+     "conjectural": true
+    },
+    "us-army": {
+     "at": [
+      -90.019123,
+      29.958199
+     ],
+     "width": 10,
+     "depth": 10,
+     "label": "",
+     "frame": false,
+     "state": "hidden"
+    },
+    "us-jackson": {
+     "with": "us-centre"
+    },
+    "br-pakenham": {
+     "with": "br-gibbs"
+    }
+   },
+   "date": {
+    "year": 1815,
+    "month": 1,
+    "day": 7
+   }
+  },
+  {
+   "id": "fog-advance",
+   "title": "The advance in the fog",
+   "time": "Dawn, 8 January",
+   "narrative": "The British moved out in darkness and heavy fog. The 44th was meant to bring the fascines and ladders, but its colonel halted it at the advance battery instead of the redoubt behind. About 300 of its 427 men ran back for the ladders, in disorder, as the other regiments came up behind them. Thornton's boats, held up by the collapsed canal, set off just before daybreak, eight hours late by his own dispatch and twelve by a 2008 assessment. The frontal attack was not postponed.",
+   "positions": {
+    "br-44": {
+     "at": [
+      -89.984832,
+      29.942284
+     ],
+     "state": "wavering"
+    },
+    "br-gibbs": {
+     "at": [
+      -89.983776,
+      29.941712
+     ]
+    },
+    "br-keane": {
+     "at": [
+      -89.987934,
+      29.938652
+     ]
+    },
+    "br-rennie": {
+     "at": [
+      -89.98986,
+      29.937677
+     ]
+    },
+    "br-lambert": {
+     "at": [
+      -89.981719,
+      29.937942
+     ],
+     "frame": true
+    },
+    "br-thornton": {
+     "at": [
+      -89.970925,
+      29.919169
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-44",
+     "type": "advance",
+     "path": [
+      [
+       -89.982104,
+       29.940806
+      ],
+      [
+       -89.984832,
+       29.942284
+      ]
+     ]
+    },
+    {
+     "unit": "br-gibbs",
+     "type": "advance",
+     "path": [
+      [
+       -89.981224,
+       29.94033
+      ],
+      [
+       -89.983776,
+       29.941712
+      ]
+     ]
+    },
+    {
+     "unit": "br-keane",
+     "type": "advance",
+     "path": [
+      [
+       -89.983974,
+       29.936508
+      ],
+      [
+       -89.987934,
+       29.938652
+      ]
+     ]
+    },
+    {
+     "unit": "br-rennie",
+     "type": "advance",
+     "path": [
+      [
+       -89.985899,
+       29.935532
+      ],
+      [
+       -89.98986,
+       29.937677
+      ]
+     ]
+    },
+    {
+     "unit": "br-lambert",
+     "type": "advance",
+     "path": [
+      [
+       -89.977758,
+       29.935797
+      ],
+      [
+       -89.981719,
+       29.937942
+      ]
+     ]
+    },
+    {
+     "unit": "br-thornton",
+     "type": "landing",
+     "path": [
+      [
+       -89.976114,
+       29.93041
+      ],
+      [
+       -89.970925,
+       29.919169
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -89.983556,
+      29.943717
+     ],
+     "text": "Fascines and ladders not collected",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1815,
+    "month": 1,
+    "day": 8
+   },
+   "light": "dawn"
+  },
+  {
+   "id": "grapeshot",
+   "title": "The fog lifts on Line Jackson",
+   "time": "Morning, 8 January",
+   "narrative": "As the fog rose the British columns stood in full view of the American guns. The disordered 44th gave way and Gibbs's column, without ladders, was cut up by grapeshot and musketry. The 95th Rifles lay hidden in the ditch below the parapet with nobody to follow them. A few men reached the top on the right and were killed or taken. Most senior officers fell, and Gibbs was mortally wounded leading the main column.",
+   "positions": {
+    "br-44": {
+     "at": [
+      -89.989585,
+      29.944858
+     ],
+     "state": "routed"
+    },
+    "br-gibbs": {
+     "at": [
+      -89.990289,
+      29.945239
+     ],
+     "state": "engaged"
+    },
+    "us-left": {
+     "state": "engaged"
+    },
+    "us-centre": {
+     "state": "engaged"
+    },
+    "br-thornton": {
+     "frame": false
+    },
+    "us-morgan": {
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-44",
+     "type": "attack",
+     "path": [
+      [
+       -89.984832,
+       29.942284
+      ],
+      [
+       -89.989585,
+       29.944858
+      ]
+     ]
+    },
+    {
+     "unit": "br-gibbs",
+     "type": "attack",
+     "path": [
+      [
+       -89.983776,
+       29.941712
+      ],
+      [
+       -89.990289,
+       29.945239
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -89.990817,
+      29.945525
+     ],
+     "text": "Columns cut down by grapeshot",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1815,
+    "month": 1,
+    "day": 8
+   }
+  },
+  {
+   "id": "river-side",
+   "title": "Rennie at the river and the 93rd's march",
+   "time": "Morning, 8 January",
+   "narrative": "On the river flank Colonel Rennie's men overran an American advance redoubt, but could neither hold it nor storm the main line behind it. The 7th US Infantry came up and fired into the redoubt, and within about half an hour Rennie and nearly all his men were dead. The 93rd Highlanders were pulled off Keane's column to cross the field toward the main force on the right. Keane fell wounded as they crossed, and the Highlanders were left in the open under grapeshot.",
+   "positions": {
+    "br-rennie": {
+     "at": [
+      -89.994502,
+      29.940403
+     ],
+     "state": "engaged"
+    },
+    "us-right": {
+     "at": [
+      -89.994425,
+      29.941105
+     ],
+     "state": "engaged",
+     "label": "7th US Infantry"
+    },
+    "br-keane": {
+     "at": [
+      -89.9914,
+      29.942335
+     ],
+     "state": "wavering",
+     "label": "Keane, 93rd"
+    },
+    "br-gibbs": {
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-rennie",
+     "type": "attack",
+     "path": [
+      [
+       -89.98986,
+       29.937677
+      ],
+      [
+       -89.994502,
+       29.940403
+      ]
+     ]
+    },
+    {
+     "unit": "us-right",
+     "type": "advance",
+     "path": [
+      [
+       -89.994645,
+       29.941225
+      ],
+      [
+       -89.994425,
+       29.941105
+      ]
+     ]
+    },
+    {
+     "unit": "br-keane",
+     "type": "flank",
+     "path": [
+      [
+       -89.987934,
+       29.938652
+      ],
+      [
+       -89.9914,
+       29.942335
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -89.994502,
+      29.940403
+     ],
+     "text": "Rennie overruns the advance redoubt",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1815,
+    "month": 1,
+    "day": 8
+   }
+  },
+  {
+   "id": "third-assault",
+   "title": "The final assaults and Pakenham's death",
+   "time": "Morning, 8 January",
+   "narrative": "Both main assaults had failed and Pakenham, with Gibbs, was struck down by grapeshot while on horseback. Major Wilkinson of the 21st rallied men for a third attempt, reached the top of the parapet and was shot there. Lieutenant Colonel Jones's light companies went at the American left but were beaten off by Coffee's men, Jones falling mortally wounded. General Lambert, in reserve, took command, ordered the army to retire and used the reserve to cover the retreat.",
+   "positions": {
+    "br-jones": {
+     "at": [
+      -89.989519,
+      29.947159
+     ],
+     "facing": 302,
+     "width": 100,
+     "depth": 30,
+     "label": "Jones",
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "br-gibbs": {
+     "at": [
+      -89.990553,
+      29.945382
+     ],
+     "state": "engaged",
+     "label": "Gibbs, 21st"
+    },
+    "br-lambert": {
+     "at": [
+      -89.986999,
+      29.940802
+     ],
+     "state": "ready"
+    },
+    "br-rennie": {
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-jones",
+     "type": "attack",
+     "path": [
+      [
+       -89.987571,
+       29.946636
+      ],
+      [
+       -89.989519,
+       29.947159
+      ]
+     ]
+    },
+    {
+     "unit": "br-gibbs",
+     "type": "attack",
+     "path": [
+      [
+       -89.990289,
+       29.945239
+      ],
+      [
+       -89.990553,
+       29.945382
+      ]
+     ]
+    },
+    {
+     "unit": "br-lambert",
+     "type": "advance",
+     "path": [
+      [
+       -89.981719,
+       29.937942
+      ],
+      [
+       -89.986999,
+       29.940802
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -89.991015,
+      29.94457
+     ],
+     "text": "Pakenham mortally wounded",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1815,
+    "month": 1,
+    "day": 8
+   }
+  },
+  {
+   "id": "right-bank",
+   "title": "Thornton takes the right bank",
+   "time": "Morning, 8 January",
+   "narrative": "Across the river the one British success came late. Thornton's 85th, with sailors and Marines, had been carried a thousand yards below the intended landing by the current. Morgan's 700 militia, split between two positions a mile apart, were routed. At about 10 am a rocket told Lambert the bank had fallen, but Thornton was badly wounded and Colonel Dickson judged that at least 2,000 men would be needed to hold it. It had no effect on the result on the left bank.",
+   "positions": {
+    "br-thornton": {
+     "at": [
+      -89.987012,
+      29.925014
+     ],
+     "state": "engaged",
+     "frame": true
+    },
+    "us-morgan": {
+     "at": [
+      -90.001023,
+      29.929511
+     ],
+     "state": "routed",
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-thornton",
+     "type": "attack",
+     "path": [
+      [
+       -89.970925,
+       29.919169
+      ],
+      [
+       -89.987012,
+       29.925014
+      ]
+     ]
+    },
+    {
+     "unit": "us-morgan",
+     "type": "rout",
+     "path": [
+      [
+       -89.987531,
+       29.925464
+      ],
+      [
+       -90.001023,
+       29.929511
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -89.985455,
+      29.922766
+     ],
+     "text": "Only British success of the day",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1815,
+    "month": 1,
+    "day": 8
+   }
+  },
+  {
+   "id": "withdrawal",
+   "title": "The British withdraw",
+   "time": "9-27 January 1815",
+   "narrative": "By the British casualty returns the British lost 2,037 killed, wounded and missing, the Americans 71. Thornton's force had already been pulled back from the right bank, and Jackson's men reoccupied their positions there on the 9th. Three days after the battle Lambert held a council of war and chose to withdraw. The army left the Villere camp by 19 January and the last troops re-embarked on 27 January. The fleet's attack on Fort St. Philip, begun on the 9th, was given up after ten days.",
+   "positions": {
+    "br-thornton": {
+     "at": [
+      -89.975076,
+      29.932209
+     ],
+     "state": "ready"
+    },
+    "br-lambert": {
+     "at": [
+      -89.948092,
+      29.926813
+     ],
+     "frame": false
+    },
+    "br-44": {
+     "state": "hidden"
+    },
+    "br-jones": {
+     "state": "hidden"
+    },
+    "br-gibbs": {
+     "state": "hidden"
+    },
+    "br-keane": {
+     "state": "hidden"
+    },
+    "br-rennie": {
+     "state": "hidden"
+    },
+    "us-morgan": {
+     "at": [
+      -89.987531,
+      29.925464
+     ],
+     "state": "ready"
+    },
+    "us-left": {
+     "state": "ready"
+    },
+    "us-centre": {
+     "state": "ready"
+    },
+    "us-right": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-thornton",
+     "type": "retreat",
+     "path": [
+      [
+       -89.987012,
+       29.925014
+      ],
+      [
+       -89.975076,
+       29.932209
+      ]
+     ]
+    },
+    {
+     "unit": "br-lambert",
+     "type": "retreat",
+     "path": [
+      [
+       -89.986999,
+       29.940802
+      ],
+      [
+       -89.948092,
+       29.926813
+      ]
+     ]
+    },
+    {
+     "unit": "us-morgan",
+     "type": "advance",
+     "path": [
+      [
+       -90.001023,
+       29.929511
+      ],
+      [
+       -89.987531,
+       29.925464
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1815,
+    "month": 1,
+    "day": 9,
+    "end": {
+     "year": 1815,
+     "month": 1,
+     "day": 27
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,4453 @@
+{
+ "schema": 3,
+ "slug": "opium-trade",
+ "kind": "trade_route",
+ "entity": {
+  "name": "opium",
+  "wikidata": "Q46452"
+ },
+ "title": "The opium trade from India to Canton, 1770s-1860",
+ "date_label": "1770s-1860",
+ "year": 1770,
+ "period": {
+  "start": {
+   "year": 1770
+  },
+  "end": {
+   "year": 1971
+  }
+ },
+ "camera": {
+  "center": [
+   100.0,
+   18.0
+  ],
+  "zoom": 3.0
+ },
+ "intro": "In the late 18th century British demand for Chinese tea ran far ahead of Chinese demand for British goods, and the Qing\n            confined Western trade to Canton. From the 1770s the East India Company found a remedy in opium, grown under its monopoly in India\n            and auctioned at Calcutta to private merchants, who smuggled it into China, where its sale had been banned since 1729. Smuggling\n            grew from hundreds of chests a year to some 30,000 under the Daoguang Emperor and turned the flow of silver round. Lin Zexu's\n            destruction of the surrendered stocks at Humen in 1839 led to the First Opium War, the cession of Hong Kong and five treaty ports.\n            A second war, in which France joined Britain, brought the effective legalisation of imports in 1858. A short coda follows\n            China's own production and the later Golden Triangle.",
+ "outcome": "The trade drained China of silver, brought about two wars and the treaty ports, and was legalised in 1858; China's campaign to end it began in 1906.",
+ "uncertainty": "All route lines (the Ganges, the sea lanes from Calcutta and from Bombay, the fleet's path to Nanjing) and the Bengal, Malwa\n            and Golden Triangle areas are reconstructions; the sources read do not trace them. The pass between Malwa and Bombay is a guess,\n            and the Pearl River anchorage, Nanjing, Tianjin and Beijing are approximate points. The Bengal area follows the East India Company\n            article's 'what are now Uttar Pradesh and Bihar'; Varanasi and Patna as its ends are this map's choice. The articles differ on dates: Company opium sales to China began in the 1770s\n            (East India Company) or 1781 (First Opium War); the outright ban came in 1799 (Opium), in 1796 with a Canton order of 1799 (First\n            Opium War), or in 1796 and 1800 (East India Company); Lin's destruction is dated 1838 in the Opium article (and in one passage of\n            the First Opium War article) but June 1839 in the First Opium War lead and the Lin Zexu article. The chest counts by reign are the Opium article's; the First Opium War article has nearly\n            20,000 chests by 1831 and about twice that by the end of the decade. The Opium article's 1906 figures have been criticised as\n            overestimates.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Opium trade lane (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "British fleet track",
+   "style": "line"
+  },
+  {
+   "swatch": "#16a34a",
+   "label": "Poppy-growing area (approx.)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Opium — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Opium",
+   "kind": "web"
+  },
+  {
+   "title": "First Opium War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Opium_War",
+   "kind": "web"
+  },
+  {
+   "title": "Canton System — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Canton_System",
+   "kind": "web"
+  },
+  {
+   "title": "Second Opium War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Opium_War",
+   "kind": "web"
+  },
+  {
+   "title": "Treaty of Nanking — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Nanking",
+   "kind": "web"
+  },
+  {
+   "title": "Treaty of Tientsin — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Tientsin",
+   "kind": "web"
+  },
+  {
+   "title": "Lin Zexu — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lin_Zexu",
+   "kind": "web"
+  },
+  {
+   "title": "East India Company — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/East_India_Company",
+   "kind": "web"
+  },
+  {
+   "title": "Golden Triangle (Southeast Asia) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Golden_Triangle_(Southeast_Asia)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "brit",
+   "name": "British East India Company and Britain",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "East India Company",
+    "wikidata": "Q83164"
+   }
+  },
+  {
+   "id": "qing",
+   "name": "Qing China",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Qing dynasty",
+    "wikidata": "Q8733"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "bengal-chests",
+   "side": "brit",
+   "kind": "merchant_ship",
+   "label": "Company chests, Patna to Calcutta"
+  },
+  {
+   "id": "opium-fleet",
+   "side": "brit",
+   "kind": "merchant_ship",
+   "label": "Smuggling ships from Calcutta"
+  },
+  {
+   "id": "malwa-ship",
+   "side": "brit",
+   "kind": "merchant_ship",
+   "label": "Malwa opium"
+  },
+  {
+   "id": "royal-fleet",
+   "side": "brit",
+   "kind": "fleet",
+   "label": "British naval force"
+  },
+  {
+   "id": "seymour-fleet",
+   "side": "brit",
+   "kind": "fleet",
+   "label": "Seymour's naval force"
+  }
+ ],
+ "features": [
+  {
+   "id": "calcutta",
+   "kind": "port",
+   "label": "Calcutta",
+   "at": [
+    88.37,
+    22.5675
+   ],
+   "active": false,
+   "entity": {
+    "name": "Calcutta",
+    "wikidata": "Q1348"
+   }
+  },
+  {
+   "id": "patna",
+   "kind": "city",
+   "label": "Patna",
+   "at": [
+    85.141,
+    25.61
+   ],
+   "active": false,
+   "entity": {
+    "name": "Patna",
+    "wikidata": "Q80484"
+   }
+  },
+  {
+   "id": "varanasi",
+   "kind": "city",
+   "label": "Varanasi",
+   "at": [
+    83.013,
+    25.319
+   ],
+   "active": false,
+   "entity": {
+    "name": "Varanasi",
+    "wikidata": "Q79980"
+   }
+  },
+  {
+   "id": "bombay",
+   "kind": "port",
+   "label": "Bombay",
+   "at": [
+    72.88,
+    19.08
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bombay",
+    "wikidata": "Q1156"
+   }
+  },
+  {
+   "id": "macau",
+   "kind": "port",
+   "label": "Macau",
+   "at": [
+    113.538,
+    22.19
+   ],
+   "active": false,
+   "entity": {
+    "name": "Macao",
+    "wikidata": "Q14773"
+   }
+  },
+  {
+   "id": "guangzhou",
+   "kind": "port",
+   "label": "Canton",
+   "at": [
+    113.26,
+    23.13
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guangzhou",
+    "wikidata": "Q16572"
+   }
+  },
+  {
+   "id": "hongkong",
+   "kind": "port",
+   "label": "Hong Kong",
+   "at": [
+    114.159,
+    22.278
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hong Kong",
+    "wikidata": "Q8646"
+   }
+  },
+  {
+   "id": "shanghai",
+   "kind": "port",
+   "label": "Shanghai",
+   "at": [
+    121.469,
+    31.2325
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shanghai",
+    "wikidata": "Q8686"
+   }
+  },
+  {
+   "id": "nanjing",
+   "kind": "city",
+   "label": "Nanjing",
+   "at": [
+    118.78,
+    32.06
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nanjing"
+   }
+  },
+  {
+   "id": "tianjin",
+   "kind": "city",
+   "label": "Tianjin",
+   "at": [
+    117.2,
+    39.13
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tianjin"
+   }
+  },
+  {
+   "id": "beijing",
+   "kind": "city",
+   "label": "Beijing",
+   "at": [
+    116.4,
+    39.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Beijing"
+   }
+  },
+  {
+   "id": "factories",
+   "kind": "site",
+   "label": "Thirteen Factories",
+   "at": [
+    113.248,
+    23.1138
+   ],
+   "entity": {
+    "name": "Thirteen Factories",
+    "wikidata": "Q371818"
+   },
+   "active": false
+  },
+  {
+   "id": "humen",
+   "kind": "site",
+   "label": "Humen",
+   "at": [
+    113.605,
+    22.802
+   ],
+   "entity": {
+    "name": "Humen",
+    "wikidata": "Q477137"
+   },
+   "active": false
+  },
+  {
+   "id": "estuary",
+   "kind": "site",
+   "label": "Pearl River mouth (approx.)",
+   "at": [
+    113.85,
+    22.1
+   ],
+   "entity": {
+    "name": "Pearl River estuary"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-ganges",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Bengal opium down the Ganges",
+   "line": [
+    [
+     83.013,
+     25.319
+    ],
+    [
+     83.2897,
+     25.4513
+    ],
+    [
+     83.567,
+     25.583
+    ],
+    [
+     83.774,
+     25.5716
+    ],
+    [
+     83.981,
+     25.56
+    ],
+    [
+     84.3676,
+     25.5777
+    ],
+    [
+     84.7542,
+     25.5943
+    ],
+    [
+     85.141,
+     25.61
+    ],
+    [
+     85.4006,
+     25.5371
+    ],
+    [
+     85.66,
+     25.4638
+    ],
+    [
+     85.919,
+     25.39
+    ],
+    [
+     86.192,
+     25.3858
+    ],
+    [
+     86.465,
+     25.381
+    ],
+    [
+     86.7411,
+     25.3158
+    ],
+    [
+     87.017,
+     25.25
+    ],
+    [
+     87.3335,
+     25.2503
+    ],
+    [
+     87.65,
+     25.25
+    ],
+    [
+     87.84,
+     25.05
+    ],
+    [
+     87.9,
+     24.817
+    ],
+    [
+     88.0238,
+     24.6048
+    ],
+    [
+     88.1471,
+     24.3924
+    ],
+    [
+     88.27,
+     24.18
+    ],
+    [
+     88.3021,
+     23.923
+    ],
+    [
+     88.3341,
+     23.666
+    ],
+    [
+     88.366,
+     23.409
+    ],
+    [
+     88.3815,
+     23.159
+    ],
+    [
+     88.397,
+     22.909
+    ],
+    [
+     88.37,
+     22.5675
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-sea",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Calcutta to the Pearl River",
+   "line": [
+    [
+     88.37,
+     22.5675
+    ],
+    [
+     88.19,
+     22.19
+    ],
+    [
+     88.0,
+     21.5
+    ],
+    [
+     88.1685,
+     20.6668
+    ],
+    [
+     88.3351,
+     19.8335
+    ],
+    [
+     88.5,
+     19.0
+    ],
+    [
+     88.7201,
+     18.1435
+    ],
+    [
+     88.9381,
+     17.2868
+    ],
+    [
+     89.154,
+     16.4299
+    ],
+    [
+     89.3681,
+     15.5727
+    ],
+    [
+     89.5803,
+     14.7153
+    ],
+    [
+     89.7909,
+     13.8577
+    ],
+    [
+     90.0,
+     13.0
+    ],
+    [
+     90.5075,
+     12.3779
+    ],
+    [
+     91.0127,
+     11.7549
+    ],
+    [
+     91.5155,
+     11.131
+    ],
+    [
+     92.0162,
+     10.5063
+    ],
+    [
+     92.5149,
+     9.8807
+    ],
+    [
+     93.0116,
+     9.2545
+    ],
+    [
+     93.5066,
+     8.6276
+    ],
+    [
+     94.0,
+     8.0
+    ],
+    [
+     94.6693,
+     7.6357
+    ],
+    [
+     95.3375,
+     7.2704
+    ],
+    [
+     96.0046,
+     6.9042
+    ],
+    [
+     96.6707,
+     6.537
+    ],
+    [
+     97.3358,
+     6.1689
+    ],
+    [
+     98.0,
+     5.8
+    ],
+    [
+     98.5006,
+     5.4004
+    ],
+    [
+     99.0006,
+     5.0004
+    ],
+    [
+     99.5,
+     4.6
+    ],
+    [
+     100.0008,
+     3.9003
+    ],
+    [
+     100.5007,
+     3.2003
+    ],
+    [
+     101.0,
+     2.5
+    ],
+    [
+     101.8003,
+     2.1671
+    ],
+    [
+     102.6003,
+     1.8337
+    ],
+    [
+     103.4,
+     1.5
+    ],
+    [
+     103.9,
+     1.4001
+    ],
+    [
+     104.4,
+     1.3
+    ],
+    [
+     104.9153,
+     1.9172
+    ],
+    [
+     105.431,
+     2.5343
+    ],
+    [
+     105.9472,
+     3.1512
+    ],
+    [
+     106.4641,
+     3.7678
+    ],
+    [
+     106.9816,
+     4.3841
+    ],
+    [
+     107.5,
+     5.0
+    ],
+    [
+     107.9967,
+     5.6679
+    ],
+    [
+     108.4945,
+     6.3354
+    ],
+    [
+     108.9936,
+     7.0024
+    ],
+    [
+     109.4941,
+     7.6688
+    ],
+    [
+     109.9962,
+     8.3347
+    ],
+    [
+     110.5,
+     9.0
+    ],
+    [
+     110.8675,
+     9.8142
+    ],
+    [
+     111.2368,
+     10.6279
+    ],
+    [
+     111.6081,
+     11.4412
+    ],
+    [
+     111.9815,
+     12.2541
+    ],
+    [
+     112.3572,
+     13.0664
+    ],
+    [
+     112.7354,
+     13.8782
+    ],
+    [
+     113.1163,
+     14.6894
+    ],
+    [
+     113.5,
+     15.5
+    ],
+    [
+     113.5163,
+     16.25
+    ],
+    [
+     113.5328,
+     17.0
+    ],
+    [
+     113.5494,
+     17.75
+    ],
+    [
+     113.5661,
+     18.5
+    ],
+    [
+     113.583,
+     19.25
+    ],
+    [
+     113.6,
+     20.0
+    ],
+    [
+     113.6826,
+     20.7
+    ],
+    [
+     113.7659,
+     21.4
+    ],
+    [
+     113.85,
+     22.1
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-malwa",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Malwa opium via Bombay",
+   "line": [
+    [
+     75.54,
+     22.42
+    ],
+    [
+     75.1239,
+     21.9477
+    ],
+    [
+     74.7106,
+     21.4744
+    ],
+    [
+     74.3,
+     21.0
+    ],
+    [
+     73.8228,
+     20.3613
+    ],
+    [
+     73.3495,
+     19.7212
+    ],
+    [
+     72.88,
+     19.08
+    ],
+    [
+     72.6447,
+     18.234
+    ],
+    [
+     72.4117,
+     17.3877
+    ],
+    [
+     72.1809,
+     16.5411
+    ],
+    [
+     71.9521,
+     15.6943
+    ],
+    [
+     71.7252,
+     14.8473
+    ],
+    [
+     71.5,
+     14.0
+    ],
+    [
+     71.9459,
+     13.2524
+    ],
+    [
+     72.389,
+     12.5039
+    ],
+    [
+     72.8296,
+     11.7548
+    ],
+    [
+     73.2678,
+     11.005
+    ],
+    [
+     73.7038,
+     10.2546
+    ],
+    [
+     74.1377,
+     9.5036
+    ],
+    [
+     74.5697,
+     8.752
+    ],
+    [
+     75.0,
+     8.0
+    ],
+    [
+     75.7897,
+     7.6039
+    ],
+    [
+     76.578,
+     7.2064
+    ],
+    [
+     77.3648,
+     6.8075
+    ],
+    [
+     78.1504,
+     6.4073
+    ],
+    [
+     78.9347,
+     6.006
+    ],
+    [
+     79.7179,
+     5.6035
+    ],
+    [
+     80.5,
+     5.2
+    ],
+    [
+     81.2859,
+     5.1743
+    ],
+    [
+     82.0718,
+     5.1476
+    ],
+    [
+     82.8576,
+     5.12
+    ],
+    [
+     83.6433,
+     5.0914
+    ],
+    [
+     84.4289,
+     5.0619
+    ],
+    [
+     85.2145,
+     5.0314
+    ],
+    [
+     86.0,
+     5.0
+    ],
+    [
+     86.8567,
+     5.0606
+    ],
+    [
+     87.7135,
+     5.12
+    ],
+    [
+     88.5705,
+     5.1784
+    ],
+    [
+     89.4276,
+     5.2355
+    ],
+    [
+     90.2849,
+     5.2915
+    ],
+    [
+     91.1424,
+     5.3464
+    ],
+    [
+     92.0,
+     5.4
+    ],
+    [
+     92.8566,
+     5.4609
+    ],
+    [
+     93.7134,
+     5.5205
+    ],
+    [
+     94.5704,
+     5.5789
+    ],
+    [
+     95.4276,
+     5.6361
+    ],
+    [
+     96.2849,
+     5.692
+    ],
+    [
+     97.1424,
+     5.7466
+    ],
+    [
+     98.0,
+     5.8
+    ],
+    [
+     98.5006,
+     5.4004
+    ],
+    [
+     99.0006,
+     5.0004
+    ],
+    [
+     99.5,
+     4.6
+    ],
+    [
+     100.0008,
+     3.9003
+    ],
+    [
+     100.5007,
+     3.2003
+    ],
+    [
+     101.0,
+     2.5
+    ],
+    [
+     101.8003,
+     2.1671
+    ],
+    [
+     102.6003,
+     1.8337
+    ],
+    [
+     103.4,
+     1.5
+    ],
+    [
+     103.9,
+     1.4001
+    ],
+    [
+     104.4,
+     1.3
+    ],
+    [
+     104.9153,
+     1.9172
+    ],
+    [
+     105.431,
+     2.5343
+    ],
+    [
+     105.9472,
+     3.1512
+    ],
+    [
+     106.4641,
+     3.7678
+    ],
+    [
+     106.9816,
+     4.3841
+    ],
+    [
+     107.5,
+     5.0
+    ],
+    [
+     107.9967,
+     5.6679
+    ],
+    [
+     108.4945,
+     6.3354
+    ],
+    [
+     108.9936,
+     7.0024
+    ],
+    [
+     109.4941,
+     7.6688
+    ],
+    [
+     109.9962,
+     8.3347
+    ],
+    [
+     110.5,
+     9.0
+    ],
+    [
+     110.8675,
+     9.8142
+    ],
+    [
+     111.2368,
+     10.6279
+    ],
+    [
+     111.6081,
+     11.4412
+    ],
+    [
+     111.9815,
+     12.2541
+    ],
+    [
+     112.3572,
+     13.0664
+    ],
+    [
+     112.7354,
+     13.8782
+    ],
+    [
+     113.1163,
+     14.6894
+    ],
+    [
+     113.5,
+     15.5
+    ],
+    [
+     113.5163,
+     16.25
+    ],
+    [
+     113.5328,
+     17.0
+    ],
+    [
+     113.5494,
+     17.75
+    ],
+    [
+     113.5661,
+     18.5
+    ],
+    [
+     113.583,
+     19.25
+    ],
+    [
+     113.6,
+     20.0
+    ],
+    [
+     113.6826,
+     20.7
+    ],
+    [
+     113.7659,
+     21.4
+    ],
+    [
+     113.85,
+     22.1
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-war",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "British fleet to Nanjing",
+   "line": [
+    [
+     114.159,
+     22.278
+    ],
+    [
+     115.0,
+     22.2
+    ],
+    [
+     115.7485,
+     22.4767
+    ],
+    [
+     116.5,
+     22.75
+    ],
+    [
+     116.999,
+     23.0258
+    ],
+    [
+     117.5,
+     23.3
+    ],
+    [
+     118.1478,
+     23.7514
+    ],
+    [
+     118.8,
+     24.2
+    ],
+    [
+     119.2962,
+     24.6683
+    ],
+    [
+     119.7962,
+     25.135
+    ],
+    [
+     120.3,
+     25.6
+    ],
+    [
+     120.6301,
+     26.1674
+    ],
+    [
+     120.9634,
+     26.7341
+    ],
+    [
+     121.3,
+     27.3
+    ],
+    [
+     121.7972,
+     27.9009
+    ],
+    [
+     122.3,
+     28.5
+    ],
+    [
+     122.5,
+     29.0
+    ],
+    [
+     122.4671,
+     29.6667
+    ],
+    [
+     122.4338,
+     30.3333
+    ],
+    [
+     122.4,
+     31.0
+    ],
+    [
+     121.9,
+     31.5
+    ],
+    [
+     121.1022,
+     31.7525
+    ],
+    [
+     120.3,
+     32.0
+    ],
+    [
+     119.4,
+     32.2
+    ],
+    [
+     118.78,
+     32.06
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "poppy-bengal",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Bengal growing districts (approx.)",
+   "area": [
+    [
+     84.8624,
+     24.5648
+    ],
+    [
+     84.6665,
+     24.4247
+    ],
+    [
+     84.4187,
+     24.4021
+    ],
+    [
+     82.8548,
+     24.9405
+    ],
+    [
+     82.6077,
+     25.1476
+    ],
+    [
+     82.59,
+     25.452
+    ],
+    [
+     82.7396,
+     25.6397
+    ],
+    [
+     84.0281,
+     26.5231
+    ],
+    [
+     84.2611,
+     26.6032
+    ],
+    [
+     84.5061,
+     26.5601
+    ],
+    [
+     85.4189,
+     25.9281
+    ],
+    [
+     85.5856,
+     25.6661
+    ],
+    [
+     85.5045,
+     25.3732
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "brit"
+  },
+  {
+   "id": "poppy-malwa",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Malwa growing area (approx.)",
+   "area": [
+    [
+     75.348,
+     22.424
+    ],
+    [
+     75.2529,
+     22.4252
+    ],
+    [
+     74.5508,
+     22.596
+    ],
+    [
+     74.4786,
+     22.6293
+    ],
+    [
+     74.4122,
+     22.7216
+    ],
+    [
+     74.6745,
+     24.4762
+    ],
+    [
+     74.7193,
+     24.5664
+    ],
+    [
+     74.8456,
+     24.6285
+    ],
+    [
+     76.7839,
+     24.1818
+    ],
+    [
+     76.8555,
+     24.1489
+    ],
+    [
+     76.922,
+     24.0586
+    ],
+    [
+     76.9025,
+     23.9165
+    ],
+    [
+     76.2356,
+     22.8763
+    ],
+    [
+     76.0081,
+     22.6077
+    ],
+    [
+     75.8993,
+     22.5438
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "golden-triangle",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Golden Triangle (approx.)",
+   "area": [
+    [
+     101.7853,
+     18.9998
+    ],
+    [
+     101.7027,
+     18.8102
+    ],
+    [
+     101.6113,
+     18.7516
+    ],
+    [
+     101.448,
+     18.7348
+    ],
+    [
+     98.3464,
+     19.2724
+    ],
+    [
+     98.2367,
+     19.3944
+    ],
+    [
+     98.2138,
+     19.4998
+    ],
+    [
+     98.21,
+     21.4997
+    ],
+    [
+     98.2571,
+     21.6475
+    ],
+    [
+     98.3837,
+     21.7472
+    ],
+    [
+     98.5484,
+     21.766
+    ],
+    [
+     101.5536,
+     21.2651
+    ],
+    [
+     101.7034,
+     21.1917
+    ],
+    [
+     101.789,
+     20.9997
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "canton-system",
+   "title": "Tea, silver and a single port",
+   "time": "1770s and after",
+   "narrative": "A Qing order of 1757 had pushed all trade with the West to one southern port, Canton. There the Cohong, a guild of Chinese merchants licensed in 1760, dealt with Western ships from the Thirteen Factories on the Pearl River. British demand for Chinese tea ran far ahead of Chinese interest in British goods, and China was repaid mostly in silver, so British silver stocks drained. The merchants looked for a commodity China would buy and did not itself grow in quantity. Opium, available from British-held India, would become it. A first ban of 1729 punished sellers and den keepers but not users, and opium use kept growing.",
+   "notes": [
+    {
+     "at": [
+      112.28207,
+      23.849456
+     ],
+     "text": "Thirteen Factories, Canton",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1770,
+    "end": {
+     "year": 1798,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     105.0,
+     18.0
+    ],
+    "zoom": 3.2
+   },
+   "entities": [
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "restricted foreign trade to Canton",
+     "show": true
+    },
+    {
+     "name": "Canton system",
+     "wikidata": "Q2617767",
+     "role": "one-port trade policy"
+    },
+    {
+     "name": "Cohong",
+     "wikidata": "Q845741",
+     "role": "licensed merchant guild"
+    },
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "role": "British buyer of tea",
+     "show": true
+    },
+    {
+     "name": "Guangzhou",
+     "wikidata": "Q16572",
+     "role": "the only open port"
+    }
+   ],
+   "features": {
+    "guangzhou": {
+     "active": true
+    },
+    "calcutta": {
+     "active": true
+    },
+    "macau": {
+     "active": true
+    },
+    "factories": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "bengal",
+   "title": "A monopoly crop in Bengal",
+   "time": "1780s to 1790s",
+   "narrative": "In India, growing the poppy, making the opium and shipping it to China were all under the East India Company, which ran the trade as a strict monopoly through a web of agencies. Raw opium was made into balls and packed into chests of about 60 to 65 kilograms, one picul each. The Company auctioned the chests at Calcutta, on the understanding that the private buyers would smuggle them into China. Bengal opium was so highly prized that it fetched twice the price of the Chinese product. The growing area shown, along the middle Ganges in what are now Bihar and Uttar Pradesh, is approximate.",
+   "positions": {
+    "bengal-chests": {
+     "at": [
+      88.37,
+      22.5675
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bengal-chests",
+     "type": "trade",
+     "path": [
+      [
+       85.141,
+       25.61
+      ],
+      [
+       85.919,
+       25.39
+      ],
+      [
+       86.465,
+       25.381
+      ],
+      [
+       87.017,
+       25.25
+      ],
+      [
+       87.65,
+       25.25
+      ],
+      [
+       87.84,
+       25.05
+      ],
+      [
+       87.9,
+       24.817
+      ],
+      [
+       88.27,
+       24.18
+      ],
+      [
+       88.366,
+       23.409
+      ],
+      [
+       88.397,
+       22.909
+      ],
+      [
+       88.37,
+       22.5675
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      86.90916,
+      21.66818
+     ],
+     "text": "Chests auctioned at Calcutta",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1780,
+    "end": {
+     "year": 1799,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     88.0,
+     23.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "role": "monopoly producer and auctioneer",
+     "show": true
+    },
+    {
+     "name": "Calcutta",
+     "wikidata": "Q1348",
+     "role": "auction town"
+    },
+    {
+     "name": "Patna",
+     "wikidata": "Q80484",
+     "role": "named by Lin Zexu as an opium source"
+    }
+   ],
+   "features": {
+    "poppy-bengal": {
+     "active": true
+    },
+    "route-ganges": {
+     "active": true,
+     "line": [
+      [
+       83.013,
+       25.319
+      ],
+      [
+       83.2897,
+       25.4513
+      ],
+      [
+       83.567,
+       25.583
+      ],
+      [
+       83.774,
+       25.5716
+      ],
+      [
+       83.981,
+       25.56
+      ],
+      [
+       84.3676,
+       25.5777
+      ],
+      [
+       84.7542,
+       25.5943
+      ],
+      [
+       85.141,
+       25.61
+      ],
+      [
+       85.4006,
+       25.5371
+      ],
+      [
+       85.66,
+       25.4638
+      ],
+      [
+       85.919,
+       25.39
+      ],
+      [
+       86.192,
+       25.3858
+      ],
+      [
+       86.465,
+       25.381
+      ],
+      [
+       86.7411,
+       25.3158
+      ],
+      [
+       87.017,
+       25.25
+      ],
+      [
+       87.3335,
+       25.2503
+      ],
+      [
+       87.65,
+       25.25
+      ],
+      [
+       87.84,
+       25.05
+      ],
+      [
+       87.9,
+       24.817
+      ],
+      [
+       88.0238,
+       24.6048
+      ],
+      [
+       88.1471,
+       24.3924
+      ],
+      [
+       88.27,
+       24.18
+      ],
+      [
+       88.3021,
+       23.923
+      ],
+      [
+       88.3341,
+       23.666
+      ],
+      [
+       88.366,
+       23.409
+      ],
+      [
+       88.3815,
+       23.159
+      ],
+      [
+       88.397,
+       22.909
+      ],
+      [
+       88.37,
+       22.5675
+      ]
+     ]
+    },
+    "patna": {
+     "active": true
+    },
+    "varanasi": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ban-and-smuggling",
+   "title": "A ban, and more smuggling",
+   "time": "1799 to 1820",
+   "narrative": "By 1799 opium was banned outright in China, and the ban stood until 1860. Smuggling rose all the same. It had been about 200 chests a year under the Yongzheng Emperor and reached 1,000 under Qianlong. Under the Jiaqing Emperor it came to 4,000. Auctioned chests left Calcutta by private ships, down the Bay of Bengal and through the Strait of Malacca, to be landed illegally on the south China coast. The route is the standard sea lane, drawn as a reconstruction. Officials who should have enforced the ban often took part.",
+   "positions": {
+    "opium-fleet": {
+     "at": [
+      113.85,
+      22.1
+     ]
+    },
+    "bengal-chests": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "opium-fleet",
+     "type": "trade",
+     "path": [
+      [
+       88.37,
+       22.5675
+      ],
+      [
+       88.19,
+       22.19
+      ],
+      [
+       88.0,
+       21.5
+      ],
+      [
+       88.5,
+       19.0
+      ],
+      [
+       90.0,
+       13.0
+      ],
+      [
+       94.0,
+       8.0
+      ],
+      [
+       98.0,
+       5.8
+      ],
+      [
+       98.0,
+       5.8
+      ],
+      [
+       99.5,
+       4.6
+      ],
+      [
+       101.0,
+       2.5
+      ],
+      [
+       103.4,
+       1.5
+      ],
+      [
+       104.4,
+       1.3
+      ],
+      [
+       104.4,
+       1.3
+      ],
+      [
+       107.5,
+       5.0
+      ],
+      [
+       110.5,
+       9.0
+      ],
+      [
+       113.5,
+       15.5
+      ],
+      [
+       113.6,
+       20.0
+      ],
+      [
+       113.85,
+       22.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      112.879366,
+      18.952379
+     ],
+     "text": "Smuggled in; 4,000 chests a year",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1799,
+    "end": {
+     "year": 1820,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     97.0,
+     14.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "banned opium outright by 1799",
+     "show": true
+    },
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "role": "source of the chests",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-sea": {
+     "active": true,
+     "line": [
+      [
+       88.37,
+       22.5675
+      ],
+      [
+       88.2799,
+       22.3788
+      ],
+      [
+       88.19,
+       22.19
+      ],
+      [
+       88.0948,
+       21.845
+      ],
+      [
+       88.0,
+       21.5
+      ],
+      [
+       88.0634,
+       21.1876
+      ],
+      [
+       88.1265,
+       20.8751
+      ],
+      [
+       88.1894,
+       20.5627
+      ],
+      [
+       88.252,
+       20.2502
+      ],
+      [
+       88.3144,
+       19.9377
+      ],
+      [
+       88.3765,
+       19.6251
+      ],
+      [
+       88.4384,
+       19.3126
+      ],
+      [
+       88.5,
+       19.0
+      ],
+      [
+       88.5859,
+       18.667
+      ],
+      [
+       88.6714,
+       18.3339
+      ],
+      [
+       88.7566,
+       18.0008
+      ],
+      [
+       88.8415,
+       17.6676
+      ],
+      [
+       88.926,
+       17.3344
+      ],
+      [
+       89.0103,
+       17.0012
+      ],
+      [
+       89.0942,
+       16.6679
+      ],
+      [
+       89.1779,
+       16.3346
+      ],
+      [
+       89.2613,
+       16.0013
+      ],
+      [
+       89.3444,
+       15.6679
+      ],
+      [
+       89.4272,
+       15.3345
+      ],
+      [
+       89.5098,
+       15.0011
+      ],
+      [
+       89.5921,
+       14.6677
+      ],
+      [
+       89.6741,
+       14.3342
+      ],
+      [
+       89.756,
+       14.0007
+      ],
+      [
+       89.8375,
+       13.6672
+      ],
+      [
+       89.9189,
+       13.3336
+      ],
+      [
+       90.0,
+       13.0
+      ],
+      [
+       90.2259,
+       12.7236
+      ],
+      [
+       90.4513,
+       12.4471
+      ],
+      [
+       90.6762,
+       12.1703
+      ],
+      [
+       90.9006,
+       11.8934
+      ],
+      [
+       91.1246,
+       11.6163
+      ],
+      [
+       91.3481,
+       11.3391
+      ],
+      [
+       91.5712,
+       11.0616
+      ],
+      [
+       91.7939,
+       10.784
+      ],
+      [
+       92.0162,
+       10.5063
+      ],
+      [
+       92.2381,
+       10.2283
+      ],
+      [
+       92.4595,
+       9.9503
+      ],
+      [
+       92.6807,
+       9.6721
+      ],
+      [
+       92.9014,
+       9.3937
+      ],
+      [
+       93.1218,
+       9.1152
+      ],
+      [
+       93.3418,
+       8.8366
+      ],
+      [
+       93.5615,
+       8.5579
+      ],
+      [
+       93.7809,
+       8.279
+      ],
+      [
+       94.0,
+       8.0
+      ],
+      [
+       94.3091,
+       7.832
+      ],
+      [
+       94.6179,
+       7.6638
+      ],
+      [
+       94.9265,
+       7.4954
+      ],
+      [
+       95.2348,
+       7.3267
+      ],
+      [
+       95.5429,
+       7.1578
+      ],
+      [
+       95.8508,
+       6.9888
+      ],
+      [
+       96.1584,
+       6.8195
+      ],
+      [
+       96.4659,
+       6.65
+      ],
+      [
+       96.7731,
+       6.4804
+      ],
+      [
+       97.0801,
+       6.3106
+      ],
+      [
+       97.3869,
+       6.1405
+      ],
+      [
+       97.6936,
+       5.9704
+      ],
+      [
+       98.0,
+       5.8
+      ],
+      [
+       98.2504,
+       5.6003
+      ],
+      [
+       98.5006,
+       5.4004
+      ],
+      [
+       98.7507,
+       5.2004
+      ],
+      [
+       99.0006,
+       5.0004
+      ],
+      [
+       99.2504,
+       4.8002
+      ],
+      [
+       99.5,
+       4.6
+      ],
+      [
+       99.6879,
+       4.3376
+      ],
+      [
+       99.8757,
+       4.0752
+      ],
+      [
+       100.0633,
+       3.8128
+      ],
+      [
+       100.2509,
+       3.5503
+      ],
+      [
+       100.4383,
+       3.2878
+      ],
+      [
+       100.6256,
+       3.0252
+      ],
+      [
+       100.8128,
+       2.7626
+      ],
+      [
+       101.0,
+       2.5
+      ],
+      [
+       101.3002,
+       2.3752
+      ],
+      [
+       101.6003,
+       2.2503
+      ],
+      [
+       101.9004,
+       2.1254
+      ],
+      [
+       102.2004,
+       2.0004
+      ],
+      [
+       102.5003,
+       1.8754
+      ],
+      [
+       102.8003,
+       1.7503
+      ],
+      [
+       103.1002,
+       1.6252
+      ],
+      [
+       103.4,
+       1.5
+      ],
+      [
+       103.7334,
+       1.4334
+      ],
+      [
+       104.0667,
+       1.3667
+      ],
+      [
+       104.4,
+       1.3
+      ],
+      [
+       104.6208,
+       1.5645
+      ],
+      [
+       104.8417,
+       1.8291
+      ],
+      [
+       105.0626,
+       2.0935
+      ],
+      [
+       105.2837,
+       2.358
+      ],
+      [
+       105.5048,
+       2.6224
+      ],
+      [
+       105.7259,
+       2.8868
+      ],
+      [
+       105.9472,
+       3.1512
+      ],
+      [
+       106.1687,
+       3.4154
+      ],
+      [
+       106.3902,
+       3.6797
+      ],
+      [
+       106.6118,
+       3.9439
+      ],
+      [
+       106.8336,
+       4.208
+      ],
+      [
+       107.0556,
+       4.4721
+      ],
+      [
+       107.2777,
+       4.7361
+      ],
+      [
+       107.5,
+       5.0
+      ],
+      [
+       107.7127,
+       5.2863
+      ],
+      [
+       107.9256,
+       5.5725
+      ],
+      [
+       108.1388,
+       5.8587
+      ],
+      [
+       108.3521,
+       6.1447
+      ],
+      [
+       108.5657,
+       6.4307
+      ],
+      [
+       108.7795,
+       6.7166
+      ],
+      [
+       108.9936,
+       7.0024
+      ],
+      [
+       109.2079,
+       7.2881
+      ],
+      [
+       109.4225,
+       7.5737
+      ],
+      [
+       109.6374,
+       7.8592
+      ],
+      [
+       109.8526,
+       8.1445
+      ],
+      [
+       110.0681,
+       8.4298
+      ],
+      [
+       110.2839,
+       8.715
+      ],
+      [
+       110.5,
+       9.0
+      ],
+      [
+       110.6468,
+       9.3257
+      ],
+      [
+       110.7939,
+       9.6514
+      ],
+      [
+       110.9412,
+       9.9769
+      ],
+      [
+       111.0889,
+       10.3025
+      ],
+      [
+       111.2368,
+       10.6279
+      ],
+      [
+       111.3851,
+       10.9533
+      ],
+      [
+       111.5337,
+       11.2786
+      ],
+      [
+       111.6826,
+       11.6038
+      ],
+      [
+       111.8319,
+       11.929
+      ],
+      [
+       111.9815,
+       12.2541
+      ],
+      [
+       112.1315,
+       12.5791
+      ],
+      [
+       112.2819,
+       12.904
+      ],
+      [
+       112.4327,
+       13.2288
+      ],
+      [
+       112.5838,
+       13.5536
+      ],
+      [
+       112.7354,
+       13.8782
+      ],
+      [
+       112.8875,
+       14.2028
+      ],
+      [
+       113.0399,
+       14.5272
+      ],
+      [
+       113.1928,
+       14.8516
+      ],
+      [
+       113.3462,
+       15.1758
+      ],
+      [
+       113.5,
+       15.5
+      ],
+      [
+       113.5075,
+       15.8462
+      ],
+      [
+       113.5151,
+       16.1923
+      ],
+      [
+       113.5226,
+       16.5385
+      ],
+      [
+       113.5302,
+       16.8846
+      ],
+      [
+       113.5379,
+       17.2308
+      ],
+      [
+       113.5455,
+       17.5769
+      ],
+      [
+       113.5532,
+       17.9231
+      ],
+      [
+       113.5609,
+       18.2692
+      ],
+      [
+       113.5687,
+       18.6154
+      ],
+      [
+       113.5765,
+       18.9615
+      ],
+      [
+       113.5843,
+       19.3077
+      ],
+      [
+       113.5921,
+       19.6538
+      ],
+      [
+       113.6,
+       20.0
+      ],
+      [
+       113.6412,
+       20.35
+      ],
+      [
+       113.6826,
+       20.7
+      ],
+      [
+       113.7241,
+       21.05
+      ],
+      [
+       113.7659,
+       21.4
+      ],
+      [
+       113.8078,
+       21.75
+      ],
+      [
+       113.85,
+       22.1
+      ]
+     ]
+    },
+    "route-ganges": {
+     "line": [
+      [
+       83.013,
+       25.319
+      ],
+      [
+       83.2897,
+       25.4513
+      ],
+      [
+       83.567,
+       25.583
+      ],
+      [
+       83.774,
+       25.5716
+      ],
+      [
+       83.981,
+       25.56
+      ],
+      [
+       84.3676,
+       25.5777
+      ],
+      [
+       84.7542,
+       25.5943
+      ],
+      [
+       85.141,
+       25.61
+      ],
+      [
+       85.4006,
+       25.5371
+      ],
+      [
+       85.66,
+       25.4638
+      ],
+      [
+       85.919,
+       25.39
+      ],
+      [
+       86.192,
+       25.3858
+      ],
+      [
+       86.465,
+       25.381
+      ],
+      [
+       86.7411,
+       25.3158
+      ],
+      [
+       87.017,
+       25.25
+      ],
+      [
+       87.3335,
+       25.2503
+      ],
+      [
+       87.65,
+       25.25
+      ],
+      [
+       87.84,
+       25.05
+      ],
+      [
+       87.9,
+       24.817
+      ],
+      [
+       88.0238,
+       24.6048
+      ],
+      [
+       88.1471,
+       24.3924
+      ],
+      [
+       88.27,
+       24.18
+      ],
+      [
+       88.3021,
+       23.923
+      ],
+      [
+       88.3341,
+       23.666
+      ],
+      [
+       88.366,
+       23.409
+      ],
+      [
+       88.3815,
+       23.159
+      ],
+      [
+       88.397,
+       22.909
+      ],
+      [
+       88.37,
+       22.5675
+      ]
+     ]
+    },
+    "estuary": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "rivals",
+   "title": "Malwa and other rivals",
+   "time": "1820s",
+   "narrative": "The Company had rivals. Portuguese traders carried opium from the independent Malwa states of western India, but by 1820 the British could restrict that trade: Malwa opium had to pass through Bombay on its way to an entrepot, and the British charged a pass duty there. Malwa farmland, long given to cotton, had been hit by factory-made cloth, and opium was a lucrative replacement. In the 1820s the newly independent United States also entered the Canton market, selling Turkish opium. The overland leg from Malwa to Bombay is reconstructed. The Turkish route is not drawn.",
+   "positions": {
+    "opium-fleet": {
+     "state": "hidden"
+    },
+    "malwa-ship": {
+     "at": [
+      72.88,
+      19.08
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "malwa-ship",
+     "type": "trade",
+     "path": [
+      [
+       75.54,
+       22.42
+      ],
+      [
+       74.3,
+       21.0
+      ],
+      [
+       72.88,
+       19.08
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      70.501004,
+      18.63034
+     ],
+     "text": "Pass duty charged at Bombay",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1820,
+    "end": {
+     "year": 1829,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     80.0,
+     17.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Malwa",
+     "wikidata": "Q550691",
+     "role": "independent opium-growing region"
+    },
+    {
+     "name": "Mumbai",
+     "wikidata": "Q1156",
+     "role": "pass-duty point"
+    }
+   ],
+   "features": {
+    "poppy-malwa": {
+     "active": true
+    },
+    "route-malwa": {
+     "active": true,
+     "line": [
+      [
+       75.54,
+       22.42
+      ],
+      [
+       75.3316,
+       22.184
+      ],
+      [
+       75.1239,
+       21.9477
+      ],
+      [
+       74.9169,
+       21.7112
+      ],
+      [
+       74.7106,
+       21.4744
+      ],
+      [
+       74.505,
+       21.2373
+      ],
+      [
+       74.3,
+       21.0
+      ],
+      [
+       74.095,
+       20.7264
+      ],
+      [
+       73.8907,
+       20.4526
+      ],
+      [
+       73.6872,
+       20.1785
+      ],
+      [
+       73.4843,
+       19.9042
+      ],
+      [
+       73.2822,
+       19.6297
+      ],
+      [
+       73.0808,
+       19.355
+      ],
+      [
+       72.88,
+       19.08
+      ]
+     ]
+    },
+    "bombay": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "daoguang-boom",
+   "title": "Thirty thousand chests",
+   "time": "1830 to 1838",
+   "narrative": "Under the Daoguang Emperor, smuggling reached about 30,000 chests a year. The flow of silver had already reversed between 1804 and 1820, and between 1814 and 1850 the trade drained roughly 11 percent of China's money supply. Opium smoking had begun as an elite luxury. By 1861 Wang Tao could write that even a village without a rice store would have a shop selling it. Senior officials were colluding with the trade. The Malwa lane is drawn on from Bombay to the Pearl River as a reconstruction.",
+   "positions": {
+    "malwa-ship": {
+     "at": [
+      113.85,
+      22.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "malwa-ship",
+     "type": "trade",
+     "path": [
+      [
+       72.88,
+       19.08
+      ],
+      [
+       71.5,
+       14.0
+      ],
+      [
+       75.0,
+       8.0
+      ],
+      [
+       80.5,
+       5.2
+      ],
+      [
+       86.0,
+       5.0
+      ],
+      [
+       92.0,
+       5.4
+      ],
+      [
+       98.0,
+       5.8
+      ],
+      [
+       98.0,
+       5.8
+      ],
+      [
+       99.5,
+       4.6
+      ],
+      [
+       101.0,
+       2.5
+      ],
+      [
+       103.4,
+       1.5
+      ],
+      [
+       104.4,
+       1.3
+      ],
+      [
+       104.4,
+       1.3
+      ],
+      [
+       107.5,
+       5.0
+      ],
+      [
+       110.5,
+       9.0
+      ],
+      [
+       113.5,
+       15.5
+      ],
+      [
+       113.6,
+       20.0
+      ],
+      [
+       113.85,
+       22.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      109.967463,
+      24.797961
+     ],
+     "text": "About 30,000 chests a year",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1830,
+    "end": {
+     "year": 1838,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     98.0,
+     12.0
+    ],
+    "zoom": 3.3
+   },
+   "entities": [
+    {
+     "name": "Daoguang Emperor",
+     "wikidata": "Q334351",
+     "role": "emperor, ordered a crackdown"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "losing silver",
+     "show": true
+    },
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "role": "producer",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-malwa": {
+     "line": [
+      [
+       75.54,
+       22.42
+      ],
+      [
+       75.3316,
+       22.184
+      ],
+      [
+       75.1239,
+       21.9477
+      ],
+      [
+       74.9169,
+       21.7112
+      ],
+      [
+       74.7106,
+       21.4744
+      ],
+      [
+       74.505,
+       21.2373
+      ],
+      [
+       74.3,
+       21.0
+      ],
+      [
+       74.095,
+       20.7264
+      ],
+      [
+       73.8907,
+       20.4526
+      ],
+      [
+       73.6872,
+       20.1785
+      ],
+      [
+       73.4843,
+       19.9042
+      ],
+      [
+       73.2822,
+       19.6297
+      ],
+      [
+       73.0808,
+       19.355
+      ],
+      [
+       72.88,
+       19.08
+      ],
+      [
+       72.7856,
+       18.7416
+      ],
+      [
+       72.6916,
+       18.4032
+      ],
+      [
+       72.598,
+       18.0648
+      ],
+      [
+       72.5047,
+       17.7262
+      ],
+      [
+       72.4117,
+       17.3877
+      ],
+      [
+       72.3192,
+       17.0491
+      ],
+      [
+       72.2269,
+       16.7105
+      ],
+      [
+       72.135,
+       16.3718
+      ],
+      [
+       72.0434,
+       16.0331
+      ],
+      [
+       71.9521,
+       15.6943
+      ],
+      [
+       71.8611,
+       15.3555
+      ],
+      [
+       71.7704,
+       15.0167
+      ],
+      [
+       71.68,
+       14.6778
+      ],
+      [
+       71.5899,
+       14.3389
+      ],
+      [
+       71.5,
+       14.0
+      ],
+      [
+       71.6787,
+       13.701
+      ],
+      [
+       71.8569,
+       13.4019
+      ],
+      [
+       72.0347,
+       13.1027
+      ],
+      [
+       72.2121,
+       12.8034
+      ],
+      [
+       72.389,
+       12.5039
+      ],
+      [
+       72.5656,
+       12.2044
+      ],
+      [
+       72.7417,
+       11.9047
+      ],
+      [
+       72.9175,
+       11.6049
+      ],
+      [
+       73.0928,
+       11.305
+      ],
+      [
+       73.2678,
+       11.005
+      ],
+      [
+       73.4425,
+       10.7049
+      ],
+      [
+       73.6168,
+       10.4047
+      ],
+      [
+       73.7907,
+       10.1044
+      ],
+      [
+       73.9644,
+       9.804
+      ],
+      [
+       74.1377,
+       9.5036
+      ],
+      [
+       74.3107,
+       9.203
+      ],
+      [
+       74.4835,
+       8.9024
+      ],
+      [
+       74.6559,
+       8.6017
+      ],
+      [
+       74.8281,
+       8.3009
+      ],
+      [
+       75.0,
+       8.0
+      ],
+      [
+       75.3073,
+       7.8461
+      ],
+      [
+       75.6144,
+       7.692
+      ],
+      [
+       75.9212,
+       7.5377
+      ],
+      [
+       76.2278,
+       7.3832
+      ],
+      [
+       76.5342,
+       7.2285
+      ],
+      [
+       76.8404,
+       7.0735
+      ],
+      [
+       77.1464,
+       6.9184
+      ],
+      [
+       77.4522,
+       6.7631
+      ],
+      [
+       77.7578,
+       6.6075
+      ],
+      [
+       78.0632,
+       6.4518
+      ],
+      [
+       78.3684,
+       6.2959
+      ],
+      [
+       78.6734,
+       6.1399
+      ],
+      [
+       78.9783,
+       5.9836
+      ],
+      [
+       79.2829,
+       5.8272
+      ],
+      [
+       79.5875,
+       5.6707
+      ],
+      [
+       79.8918,
+       5.5139
+      ],
+      [
+       80.196,
+       5.357
+      ],
+      [
+       80.5,
+       5.2
+      ],
+      [
+       80.8438,
+       5.1889
+      ],
+      [
+       81.1877,
+       5.1776
+      ],
+      [
+       81.5315,
+       5.1661
+      ],
+      [
+       81.8753,
+       5.1544
+      ],
+      [
+       82.2191,
+       5.1425
+      ],
+      [
+       82.5629,
+       5.1305
+      ],
+      [
+       82.9067,
+       5.1183
+      ],
+      [
+       83.2504,
+       5.1058
+      ],
+      [
+       83.5942,
+       5.0933
+      ],
+      [
+       83.9379,
+       5.0805
+      ],
+      [
+       84.2816,
+       5.0675
+      ],
+      [
+       84.6253,
+       5.0544
+      ],
+      [
+       84.969,
+       5.041
+      ],
+      [
+       85.3127,
+       5.0275
+      ],
+      [
+       85.6564,
+       5.0139
+      ],
+      [
+       86.0,
+       5.0
+      ],
+      [
+       86.3527,
+       5.0251
+      ],
+      [
+       86.7055,
+       5.05
+      ],
+      [
+       87.0583,
+       5.0747
+      ],
+      [
+       87.4111,
+       5.0992
+      ],
+      [
+       87.7639,
+       5.1235
+      ],
+      [
+       88.1168,
+       5.1476
+      ],
+      [
+       88.4697,
+       5.1716
+      ],
+      [
+       88.8226,
+       5.1953
+      ],
+      [
+       89.1755,
+       5.2188
+      ],
+      [
+       89.5285,
+       5.2422
+      ],
+      [
+       89.8815,
+       5.2653
+      ],
+      [
+       90.2345,
+       5.2883
+      ],
+      [
+       90.5876,
+       5.311
+      ],
+      [
+       90.9406,
+       5.3336
+      ],
+      [
+       91.2937,
+       5.3559
+      ],
+      [
+       91.6468,
+       5.3781
+      ],
+      [
+       92.0,
+       5.4
+      ],
+      [
+       92.3527,
+       5.4252
+      ],
+      [
+       92.7055,
+       5.4502
+      ],
+      [
+       93.0582,
+       5.475
+      ],
+      [
+       93.411,
+       5.4996
+      ],
+      [
+       93.7638,
+       5.524
+      ],
+      [
+       94.1167,
+       5.5481
+      ],
+      [
+       94.4696,
+       5.5721
+      ],
+      [
+       94.8225,
+       5.5958
+      ],
+      [
+       95.1754,
+       5.6194
+      ],
+      [
+       95.5284,
+       5.6427
+      ],
+      [
+       95.8814,
+       5.6658
+      ],
+      [
+       96.2344,
+       5.6887
+      ],
+      [
+       96.5875,
+       5.7114
+      ],
+      [
+       96.9406,
+       5.7339
+      ],
+      [
+       97.2937,
+       5.7561
+      ],
+      [
+       97.6468,
+       5.7782
+      ],
+      [
+       98.0,
+       5.8
+      ],
+      [
+       98.2504,
+       5.6003
+      ],
+      [
+       98.5006,
+       5.4004
+      ],
+      [
+       98.7507,
+       5.2004
+      ],
+      [
+       99.0006,
+       5.0004
+      ],
+      [
+       99.2504,
+       4.8002
+      ],
+      [
+       99.5,
+       4.6
+      ],
+      [
+       99.6879,
+       4.3376
+      ],
+      [
+       99.8757,
+       4.0752
+      ],
+      [
+       100.0633,
+       3.8128
+      ],
+      [
+       100.2509,
+       3.5503
+      ],
+      [
+       100.4383,
+       3.2878
+      ],
+      [
+       100.6256,
+       3.0252
+      ],
+      [
+       100.8128,
+       2.7626
+      ],
+      [
+       101.0,
+       2.5
+      ],
+      [
+       101.3002,
+       2.3752
+      ],
+      [
+       101.6003,
+       2.2503
+      ],
+      [
+       101.9004,
+       2.1254
+      ],
+      [
+       102.2004,
+       2.0004
+      ],
+      [
+       102.5003,
+       1.8754
+      ],
+      [
+       102.8003,
+       1.7503
+      ],
+      [
+       103.1002,
+       1.6252
+      ],
+      [
+       103.4,
+       1.5
+      ],
+      [
+       103.7334,
+       1.4334
+      ],
+      [
+       104.0667,
+       1.3667
+      ],
+      [
+       104.4,
+       1.3
+      ],
+      [
+       104.6208,
+       1.5645
+      ],
+      [
+       104.8417,
+       1.8291
+      ],
+      [
+       105.0626,
+       2.0935
+      ],
+      [
+       105.2837,
+       2.358
+      ],
+      [
+       105.5048,
+       2.6224
+      ],
+      [
+       105.7259,
+       2.8868
+      ],
+      [
+       105.9472,
+       3.1512
+      ],
+      [
+       106.1687,
+       3.4154
+      ],
+      [
+       106.3902,
+       3.6797
+      ],
+      [
+       106.6118,
+       3.9439
+      ],
+      [
+       106.8336,
+       4.208
+      ],
+      [
+       107.0556,
+       4.4721
+      ],
+      [
+       107.2777,
+       4.7361
+      ],
+      [
+       107.5,
+       5.0
+      ],
+      [
+       107.7127,
+       5.2863
+      ],
+      [
+       107.9256,
+       5.5725
+      ],
+      [
+       108.1388,
+       5.8587
+      ],
+      [
+       108.3521,
+       6.1447
+      ],
+      [
+       108.5657,
+       6.4307
+      ],
+      [
+       108.7795,
+       6.7166
+      ],
+      [
+       108.9936,
+       7.0024
+      ],
+      [
+       109.2079,
+       7.2881
+      ],
+      [
+       109.4225,
+       7.5737
+      ],
+      [
+       109.6374,
+       7.8592
+      ],
+      [
+       109.8526,
+       8.1445
+      ],
+      [
+       110.0681,
+       8.4298
+      ],
+      [
+       110.2839,
+       8.715
+      ],
+      [
+       110.5,
+       9.0
+      ],
+      [
+       110.6468,
+       9.3257
+      ],
+      [
+       110.7939,
+       9.6514
+      ],
+      [
+       110.9412,
+       9.9769
+      ],
+      [
+       111.0889,
+       10.3025
+      ],
+      [
+       111.2368,
+       10.6279
+      ],
+      [
+       111.3851,
+       10.9533
+      ],
+      [
+       111.5337,
+       11.2786
+      ],
+      [
+       111.6826,
+       11.6038
+      ],
+      [
+       111.8319,
+       11.929
+      ],
+      [
+       111.9815,
+       12.2541
+      ],
+      [
+       112.1315,
+       12.5791
+      ],
+      [
+       112.2819,
+       12.904
+      ],
+      [
+       112.4327,
+       13.2288
+      ],
+      [
+       112.5838,
+       13.5536
+      ],
+      [
+       112.7354,
+       13.8782
+      ],
+      [
+       112.8875,
+       14.2028
+      ],
+      [
+       113.0399,
+       14.5272
+      ],
+      [
+       113.1928,
+       14.8516
+      ],
+      [
+       113.3462,
+       15.1758
+      ],
+      [
+       113.5,
+       15.5
+      ],
+      [
+       113.5075,
+       15.8462
+      ],
+      [
+       113.5151,
+       16.1923
+      ],
+      [
+       113.5226,
+       16.5385
+      ],
+      [
+       113.5302,
+       16.8846
+      ],
+      [
+       113.5379,
+       17.2308
+      ],
+      [
+       113.5455,
+       17.5769
+      ],
+      [
+       113.5532,
+       17.9231
+      ],
+      [
+       113.5609,
+       18.2692
+      ],
+      [
+       113.5687,
+       18.6154
+      ],
+      [
+       113.5765,
+       18.9615
+      ],
+      [
+       113.5843,
+       19.3077
+      ],
+      [
+       113.5921,
+       19.6538
+      ],
+      [
+       113.6,
+       20.0
+      ],
+      [
+       113.6412,
+       20.35
+      ],
+      [
+       113.6826,
+       20.7
+      ],
+      [
+       113.7241,
+       21.05
+      ],
+      [
+       113.7659,
+       21.4
+      ],
+      [
+       113.8078,
+       21.75
+      ],
+      [
+       113.85,
+       22.1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "lin-zexu",
+   "title": "Lin Zexu at Canton",
+   "time": "1839",
+   "narrative": "The Daoguang Emperor refused to legalise and tax opium and sent Lin Zexu to Guangzhou to end the trade for good. Lin wrote to Queen Victoria, though she never received the letter, and then used force in the foreign merchants' enclave. British and American dealers surrendered about 20,000 chests, and from 3 June 1839 Lin had the opium destroyed in public at Humen, down the Pearl River from Guangzhou. A chest had been worth nearly US$1,000 in 1800, so the loss was heavy.",
+   "positions": {
+    "malwa-ship": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      113.702556,
+      22.667102
+     ],
+     "text": "20,000 chests destroyed at Humen",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1839
+   },
+   "camera": {
+    "center": [
+     113.5,
+     22.9
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Lin Zexu",
+     "wikidata": "Q184999",
+     "role": "imperial commissioner"
+    },
+    {
+     "name": "Daoguang Emperor",
+     "wikidata": "Q334351",
+     "role": "ordered the ban enforced"
+    },
+    {
+     "name": "Guangzhou",
+     "wikidata": "Q16572",
+     "role": "where Lin forced the surrender"
+    },
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "role": "source of the opium",
+     "show": true
+    }
+   ],
+   "features": {
+    "guangzhou": {
+     "state": "held"
+    },
+    "humen": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "first-war",
+   "title": "Warships for free trade",
+   "time": "1840 to 1841",
+   "narrative": "The British government backed its merchants' demand for compensation, insisting on free trade and equal standing with China, and in June 1840 a naval expedition arrived. Fighting had begun in 1839 and lasted until 1842. After the British took the Humen forts in January 1841, Charles Elliot and the Qing commissioner Qishan agreed the Convention of Chuenpi, which would have given Britain Hong Kong and trade concessions. British forces occupied Hong Kong that month, but both governments rejected the convention and the fighting went on.",
+   "positions": {
+    "royal-fleet": {
+     "at": [
+      113.605,
+      22.802
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      113.702556,
+      22.622136
+     ],
+     "text": "Convention of Chuenpi, 1841",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1840,
+    "end": {
+     "year": 1841,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     113.9,
+     22.6
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "First Opium War",
+     "wikidata": "Q191282",
+     "role": "the war"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Hong Kong",
+     "wikidata": "Q8646",
+     "role": "occupied in January 1841"
+    }
+   ],
+   "features": {
+    "hongkong": {
+     "active": true,
+     "state": "captured",
+     "held_by": "brit"
+    }
+   }
+  },
+  {
+   "id": "nanking",
+   "title": "The Treaty of Nanking",
+   "time": "29 August 1842",
+   "narrative": "With British warships poised to attack Nanjing, British and Chinese officials negotiated aboard HMS Cornwallis in the Yangtze. The treaty of 29 August 1842 had thirteen articles. China was to pay an indemnity, cede Hong Kong Island and open five treaty ports, Canton, Amoy, Fuzhou, Ningbo and Shanghai, which ended the Canton system. Opium itself was not legalised, and the trade went on. The fleet's path up the coast and the Yangtze is reconstructed.",
+   "positions": {
+    "royal-fleet": {
+     "at": [
+      118.78,
+      32.06
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "royal-fleet",
+     "type": "sail",
+     "path": [
+      [
+       113.605,
+       22.802
+      ],
+      [
+       113.9,
+       22.4
+      ],
+      [
+       114.159,
+       22.278
+      ],
+      [
+       115.0,
+       22.2
+      ],
+      [
+       116.5,
+       22.75
+      ],
+      [
+       117.5,
+       23.3
+      ],
+      [
+       118.8,
+       24.2
+      ],
+      [
+       120.3,
+       25.6
+      ],
+      [
+       121.3,
+       27.3
+      ],
+      [
+       122.3,
+       28.5
+      ],
+      [
+       122.5,
+       29.0
+      ],
+      [
+       122.4,
+       31.0
+      ],
+      [
+       121.9,
+       31.5
+      ],
+      [
+       120.3,
+       32.0
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       118.78,
+       32.06
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1842,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     118.0,
+     27.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Treaty of Nanjing",
+     "wikidata": "Q238262",
+     "role": "ended the war"
+    },
+    {
+     "name": "First Opium War",
+     "wikidata": "Q191282",
+     "role": "concluded"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "signed under duress",
+     "show": true
+    },
+    {
+     "name": "Shanghai",
+     "wikidata": "Q8686",
+     "role": "one of the treaty ports"
+    }
+   ],
+   "features": {
+    "nanjing": {
+     "active": true
+    },
+    "shanghai": {
+     "active": true
+    },
+    "route-war": {
+     "active": true,
+     "line": [
+      [
+       114.159,
+       22.278
+      ],
+      [
+       114.4394,
+       22.2525
+      ],
+      [
+       114.7198,
+       22.2265
+      ],
+      [
+       115.0,
+       22.2
+      ],
+      [
+       115.299,
+       22.3111
+      ],
+      [
+       115.5986,
+       22.4217
+      ],
+      [
+       115.8986,
+       22.5317
+      ],
+      [
+       116.199,
+       22.6411
+      ],
+      [
+       116.5,
+       22.75
+      ],
+      [
+       116.8324,
+       22.934
+      ],
+      [
+       117.1658,
+       23.1174
+      ],
+      [
+       117.5,
+       23.3
+      ],
+      [
+       117.7586,
+       23.4809
+      ],
+      [
+       118.0178,
+       23.6613
+      ],
+      [
+       118.2778,
+       23.8413
+      ],
+      [
+       118.5386,
+       24.0209
+      ],
+      [
+       118.8,
+       24.2
+      ],
+      [
+       119.0477,
+       24.4344
+      ],
+      [
+       119.2962,
+       24.6683
+      ],
+      [
+       119.5457,
+       24.9019
+      ],
+      [
+       119.7962,
+       25.135
+      ],
+      [
+       120.0476,
+       25.3677
+      ],
+      [
+       120.3,
+       25.6
+      ],
+      [
+       120.4646,
+       25.8838
+      ],
+      [
+       120.6301,
+       26.1674
+      ],
+      [
+       120.7963,
+       26.4509
+      ],
+      [
+       120.9634,
+       26.7341
+      ],
+      [
+       121.1313,
+       27.0172
+      ],
+      [
+       121.3,
+       27.3
+      ],
+      [
+       121.4982,
+       27.5406
+      ],
+      [
+       121.6973,
+       27.7809
+      ],
+      [
+       121.8973,
+       28.0209
+      ],
+      [
+       122.0982,
+       28.2606
+      ],
+      [
+       122.3,
+       28.5
+      ],
+      [
+       122.3998,
+       28.75
+      ],
+      [
+       122.5,
+       29.0
+      ],
+      [
+       122.4836,
+       29.3333
+      ],
+      [
+       122.4671,
+       29.6667
+      ],
+      [
+       122.4505,
+       30.0
+      ],
+      [
+       122.4338,
+       30.3333
+      ],
+      [
+       122.417,
+       30.6667
+      ],
+      [
+       122.4,
+       31.0
+      ],
+      [
+       122.1507,
+       31.2502
+      ],
+      [
+       121.9,
+       31.5
+      ],
+      [
+       121.5814,
+       31.6016
+      ],
+      [
+       121.2621,
+       31.7024
+      ],
+      [
+       120.9421,
+       31.8024
+      ],
+      [
+       120.6214,
+       31.9016
+      ],
+      [
+       120.3,
+       32.0
+      ],
+      [
+       120.0004,
+       32.0674
+      ],
+      [
+       119.7004,
+       32.134
+      ],
+      [
+       119.4,
+       32.2
+      ],
+      [
+       119.0898,
+       32.1304
+      ],
+      [
+       118.78,
+       32.06
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrow-war",
+   "title": "The Arrow War at Canton",
+   "time": "1856 to 1857",
+   "narrative": "On 8 October 1856 Qing officials seized the Arrow, a British-registered ship, and arrested its Chinese crew. The consul Harry Parkes protested. On 22 October Viceroy Ye Mingchen handed over most of the men but not all, and the next day British gunboats shelled Canton. London sent a naval force under Michael Seymour, and France, citing the murder of a missionary, joined it. The allies gathered at Hong Kong, stormed Canton in December 1857 and captured Ye. The war would end in the forced legalisation of the opium trade.",
+   "positions": {
+    "royal-fleet": {
+     "state": "hidden"
+    },
+    "seymour-fleet": {
+     "at": [
+      113.3,
+      23.07
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "seymour-fleet",
+     "type": "sail",
+     "path": [
+      [
+       114.159,
+       22.278
+      ],
+      [
+       113.9,
+       22.4
+      ],
+      [
+       113.605,
+       22.802
+      ],
+      [
+       113.4,
+       23.0
+      ],
+      [
+       113.3,
+       23.07
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1856,
+    "month": 10,
+    "end": {
+     "year": 1857,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     113.7,
+     22.9
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Second Opium War",
+     "wikidata": "Q418151",
+     "role": "the war"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Guangzhou",
+     "wikidata": "Q16572",
+     "role": "stormed in December 1857"
+    }
+   ],
+   "features": {
+    "route-war": {
+     "active": false
+    },
+    "guangzhou": {
+     "state": "captured",
+     "held_by": "brit"
+    }
+   }
+  },
+  {
+   "id": "tientsin",
+   "title": "Opium legalised",
+   "time": "1858 to 1860",
+   "narrative": "The Treaties of Tientsin, signed in June 1858 by China with Britain, France, the United States and Russia, opened more ports, allowed legations in Beijing and missionaries in the country, and effectively legalised the opium import. They were confirmed in the Convention of Peking of 1860. After 1860 the old ban was gone. China was forced to allow what it had spent decades fighting, and its own growers soon moved in. The sites are approximate and no fleet movement is drawn.",
+   "positions": {
+    "seymour-fleet": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      116.504395,
+      38.410544
+     ],
+     "text": "Treaties of Tientsin, 1858",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1858,
+    "month": 6,
+    "end": {
+     "year": 1860,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     117.0,
+     36.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Treaties of Tianjin",
+     "wikidata": "Q612577",
+     "role": "legalised the import"
+    },
+    {
+     "name": "Second Opium War",
+     "wikidata": "Q418151",
+     "role": "ended with the Convention of Peking"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "forced to concede",
+     "show": true
+    }
+   ],
+   "features": {
+    "tianjin": {
+     "active": true
+    },
+    "beijing": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "domestic",
+   "title": "China grows its own",
+   "time": "1879 to 1906",
+   "narrative": "After the legalisation China began massive domestic production. Imports peaked in 1879 at 6,700 tons. By 1906 China made 85 percent of the world's opium, some 35,000 tons, and about 27 percent of adult men, 13.5 million people, used it regularly, although the 1906 figures have been criticised as overestimates. In 1906 an anti-opium campaign aimed to end the problem within ten years. It succeeded for a time, but use rebounded after 1916.",
+   "notes": [
+    {
+     "at": [
+      110.951498,
+      29.883519
+     ],
+     "text": "35,000 tons made in China, 1906",
+     "kind": "event"
+    },
+    {
+     "at": [
+      114.641603,
+      39.360408
+     ],
+     "text": "1906 ten-year anti-opium plan",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1879,
+    "end": {
+     "year": 1906,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     108.0,
+     28.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "ruled the world's largest market",
+     "show": true
+    }
+   ],
+   "features": {
+    "guangzhou": {
+     "state": "held",
+     "held_by": null
+    }
+   }
+  },
+  {
+   "id": "golden-triangle",
+   "title": "After 1949, the Golden Triangle",
+   "time": "1950s to 1971",
+   "narrative": "The Communist government is generally credited with ending opium use and growing in China during the 1950s by harsh repression and social reform. Ten million addicts were forced into treatment and dealers were executed. What was left of the trade moved south of the border into the Golden Triangle, serving Southeast Asia and reaching American soldiers in the Vietnam War: a study of soldiers returning home in 1971 found 20 percent of them dependent enough to suffer withdrawal. The area shown is approximate.",
+   "date": {
+    "year": 1950,
+    "end": {
+     "year": 1971,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     100.0,
+     21.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Myanmar",
+     "wikidata": "Q836",
+     "role": "part of the Golden Triangle"
+    },
+    {
+     "name": "Thailand",
+     "wikidata": "Q869",
+     "role": "part of the Golden Triangle"
+    },
+    {
+     "name": "Laos",
+     "wikidata": "Q819",
+     "role": "part of the Golden Triangle"
+    },
+    {
+     "name": "People's Republic of China",
+     "wikidata": "Q148",
+     "role": "ended domestic opium"
+    }
+   ],
+   "features": {
+    "golden-triangle": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

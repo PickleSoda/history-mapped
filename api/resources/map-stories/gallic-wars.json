@@ -1,0 +1,4885 @@
+{
+ "schema": 3,
+ "slug": "gallic-wars",
+ "kind": "war",
+ "entity": {
+  "name": "Gallic Wars",
+  "wikidata": "Q202161"
+ },
+ "title": "The Gallic Wars, 58-50 BC",
+ "date_label": "58-50 BC",
+ "year": -58,
+ "period": {
+  "start": {
+   "year": -58,
+   "month": 3
+  },
+  "end": {
+   "year": -50,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   3.0,
+   47.5
+  ],
+  "zoom": 4.6
+ },
+ "intro": "Between 58 and 50 BC the Roman governor Gaius Julius Caesar waged a series of campaigns against the peoples of Gaul, the Germanic tribes beyond the Rhine and the Britons. They began with the westward migration of the Helvetii, drew in the Suebi and the Belgae, and reached the Rhine and the Channel in 55 BC. The Gauls were often as numerous as the Romans but divided. In 52 BC Vercingetorix of the Arverni united many of them at last, and the war was decided at Alesia. Caesar's own account presents the war as defensive; historians generally see it as a means of advancing his career and clearing his debts. The story follows his marches year by year.",
+ "outcome": "By 50 BC Rome had conquered Gaul from the Mediterranean to the Rhine, which became the frontier, and Britain had been reached; Gaul became formal Roman provinces only in 27 BC.",
+ "uncertainty": "Caesar's Commentarii is the main source; modern historians see it as propaganda, and the historian David Henige considers all its numbers (430,000 killed in the Usipete camp, 40,000 at Avaricum) not credible. All Roman marches are reconstructed between named places, as are the Helvetian route beyond the Fort l'Ecluse pass, the battlefield against Ariovistus (proposed from Belfort to Upper Alsace), the Rhine bridge, the Usipete camp, the Channel port (Portus Itius, whose site is unknown; Boulogne is one of the candidates), the landing (Pegwell Bay is suggested by modern finds), the Thames crossing, Cassivellaunus' stronghold (possibly Wheathampstead) and the camps of the winter of 54 BC. The Eburonian site of Sabinus' ambush is unplaced. The regions are hulls around named towns, not tribal borders. Gergovia is disputed in detail.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Roman march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Roman hold",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Gallic revolt of 52 BC",
+   "style": "fill"
+  },
+  {
+   "swatch": "#475569",
+   "label": "Battle or siege",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Gallic Wars - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gallic_Wars",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Alesia - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Alesia",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "r",
+   "name": "Rome",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Roman Republic",
+    "wikidata": "Q17167"
+   }
+  },
+  {
+   "id": "g",
+   "name": "Gauls and Germani",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Gauls",
+    "wikidata": "Q273854"
+   }
+  },
+  {
+   "id": "b",
+   "name": "Britons",
+   "color": "#15803d"
+  }
+ ],
+ "units": [
+  {
+   "id": "caesar",
+   "side": "r",
+   "kind": "army",
+   "label": "Caesar's legions"
+  },
+  {
+   "id": "romfleet",
+   "side": "r",
+   "kind": "fleet",
+   "label": "Roman fleet"
+  },
+  {
+   "id": "helvetii",
+   "side": "g",
+   "kind": "group",
+   "label": "Helvetii migrating"
+  },
+  {
+   "id": "ariovistus",
+   "side": "g",
+   "kind": "army",
+   "label": "Ariovistus' Suebi"
+  },
+  {
+   "id": "belgae",
+   "side": "g",
+   "kind": "army",
+   "label": "Belgic coalition"
+  },
+  {
+   "id": "veneti",
+   "side": "g",
+   "kind": "fleet",
+   "label": "Venetic fleet"
+  },
+  {
+   "id": "usipetes",
+   "side": "g",
+   "kind": "group",
+   "label": "Usipetes and Tencteri"
+  },
+  {
+   "id": "britons",
+   "side": "b",
+   "kind": "army",
+   "label": "Britons"
+  },
+  {
+   "id": "ambiorix",
+   "side": "g",
+   "kind": "army",
+   "label": "Eburones and allies"
+  },
+  {
+   "id": "vercingetorix",
+   "side": "g",
+   "kind": "army",
+   "label": "Vercingetorix"
+  },
+  {
+   "id": "relief",
+   "side": "g",
+   "kind": "army",
+   "label": "Gallic relief army"
+  }
+ ],
+ "features": [
+  {
+   "id": "geneva",
+   "kind": "city",
+   "label": "Geneva",
+   "at": [
+    6.147,
+    46.202
+   ],
+   "active": false,
+   "entity": {
+    "name": "Geneva"
+   }
+  },
+  {
+   "id": "bibracte",
+   "kind": "site",
+   "label": "Bibracte, 58 BC",
+   "at": [
+    4.033,
+    46.917
+   ],
+   "entity": {
+    "name": "Battle of Bibracte",
+    "wikidata": "Q635028"
+   },
+   "active": false
+  },
+  {
+   "id": "vesontio",
+   "kind": "city",
+   "label": "Vesontio",
+   "at": [
+    6.024,
+    47.238
+   ],
+   "active": false,
+   "entity": {
+    "name": "Besancon"
+   }
+  },
+  {
+   "id": "reims",
+   "kind": "city",
+   "label": "Durocortorum (Reims)",
+   "at": [
+    4.032,
+    49.258
+   ],
+   "active": false,
+   "entity": {
+    "name": "Reims"
+   }
+  },
+  {
+   "id": "sabis",
+   "kind": "site",
+   "label": "Sabis, 57 BC",
+   "at": [
+    3.442,
+    50.233
+   ],
+   "entity": {
+    "name": "Battle of the Sabis",
+    "wikidata": "Q1268733"
+   },
+   "active": false
+  },
+  {
+   "id": "vannes",
+   "kind": "port",
+   "label": "Venetic coast (Vannes)",
+   "at": [
+    -2.76,
+    47.659
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vannes"
+   }
+  },
+  {
+   "id": "rhinebridge",
+   "kind": "site",
+   "label": "Rhine bridge (area conj.)",
+   "at": [
+    7.466,
+    50.43
+   ],
+   "entity": {
+    "name": "Rhine bridge"
+   },
+   "active": false
+  },
+  {
+   "id": "boulogne",
+   "kind": "port",
+   "label": "Channel crossing point",
+   "at": [
+    1.612,
+    50.726
+   ],
+   "active": false,
+   "entity": {
+    "name": "Boulogne-sur-Mer"
+   }
+  },
+  {
+   "id": "verulamium",
+   "kind": "site",
+   "label": "Cassivellaunus' stronghold (Wheathampstead?)",
+   "at": [
+    -0.294,
+    51.813
+   ],
+   "entity": {
+    "name": "Cassivellaunus' stronghold"
+   },
+   "active": false
+  },
+  {
+   "id": "cicerocamp",
+   "kind": "site",
+   "label": "Quintus Cicero's camp (conj.)",
+   "at": [
+    3.9,
+    50.4
+   ],
+   "entity": {
+    "name": "Cicero's winter camp"
+   },
+   "active": false
+  },
+  {
+   "id": "cenabum",
+   "kind": "city",
+   "label": "Cenabum",
+   "at": [
+    1.909,
+    47.903
+   ],
+   "active": false,
+   "entity": {
+    "name": "Orleans"
+   }
+  },
+  {
+   "id": "avaricum",
+   "kind": "site",
+   "label": "Avaricum, 52 BC",
+   "at": [
+    2.399,
+    47.081
+   ],
+   "entity": {
+    "name": "Avaricum",
+    "wikidata": "Q281826"
+   },
+   "active": false
+  },
+  {
+   "id": "gergovia",
+   "kind": "site",
+   "label": "Gergovia, 52 BC",
+   "at": [
+    3.125,
+    45.708
+   ],
+   "entity": {
+    "name": "Battle of Gergovia",
+    "wikidata": "Q280868"
+   },
+   "active": false
+  },
+  {
+   "id": "alesia",
+   "kind": "site",
+   "label": "Alesia, 52 BC",
+   "at": [
+    4.5,
+    47.537
+   ],
+   "entity": {
+    "name": "Siege of Alesia",
+    "wikidata": "Q131386"
+   },
+   "active": false
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Caesar's marches in Gaul (reconstructed)",
+   "line": [
+    [
+     6.147,
+     46.202
+    ],
+    [
+     5.7147,
+     46.203
+    ],
+    [
+     5.2823,
+     46.2023
+    ],
+    [
+     4.85,
+     46.2
+    ],
+    [
+     4.7255,
+     46.4001
+    ],
+    [
+     4.6,
+     46.6
+    ],
+    [
+     4.3173,
+     46.7589
+    ],
+    [
+     4.033,
+     46.917
+    ],
+    [
+     4.4554,
+     46.9129
+    ],
+    [
+     4.8778,
+     46.9072
+    ],
+    [
+     5.3,
+     46.9
+    ],
+    [
+     5.6609,
+     47.0696
+    ],
+    [
+     6.024,
+     47.238
+    ],
+    [
+     6.3801,
+     47.4264
+    ],
+    [
+     6.7388,
+     47.6138
+    ],
+    [
+     7.1,
+     47.8
+    ],
+    [
+     6.6852,
+     47.963
+    ],
+    [
+     6.2679,
+     48.1246
+    ],
+    [
+     5.8479,
+     48.2846
+    ],
+    [
+     5.4253,
+     48.4431
+    ],
+    [
+     5.0,
+     48.6
+    ],
+    [
+     4.6802,
+     48.8202
+    ],
+    [
+     4.3575,
+     49.0396
+    ],
+    [
+     4.032,
+     49.258
+    ],
+    [
+     3.838,
+     49.5833
+    ],
+    [
+     3.6413,
+     49.9083
+    ],
+    [
+     3.442,
+     50.233
+    ],
+    [
+     3.2074,
+     49.9073
+    ],
+    [
+     2.976,
+     49.5812
+    ],
+    [
+     2.7477,
+     49.2545
+    ],
+    [
+     2.5224,
+     48.9275
+    ],
+    [
+     2.3,
+     48.6
+    ],
+    [
+     1.9349,
+     48.4223
+    ],
+    [
+     1.5724,
+     48.2434
+    ],
+    [
+     1.2124,
+     48.0634
+    ],
+    [
+     0.855,
+     47.8822
+    ],
+    [
+     0.5,
+     47.7
+    ],
+    [
+     0.0341,
+     47.6998
+    ],
+    [
+     -0.4319,
+     47.6977
+    ],
+    [
+     -0.8977,
+     47.6937
+    ],
+    [
+     -1.3635,
+     47.6879
+    ],
+    [
+     -1.8292,
+     47.6801
+    ],
+    [
+     -2.2947,
+     47.6705
+    ],
+    [
+     -2.76,
+     47.659
+    ],
+    [
+     -2.2937,
+     47.7818
+    ],
+    [
+     -1.8251,
+     47.9028
+    ],
+    [
+     -1.3544,
+     48.0218
+    ],
+    [
+     -0.8816,
+     48.1389
+    ],
+    [
+     -0.4065,
+     48.2541
+    ],
+    [
+     0.0706,
+     48.3672
+    ],
+    [
+     0.5498,
+     48.4784
+    ],
+    [
+     1.0312,
+     48.5877
+    ],
+    [
+     1.5146,
+     48.6948
+    ],
+    [
+     2.0,
+     48.8
+    ],
+    [
+     2.5045,
+     48.9178
+    ],
+    [
+     3.0113,
+     49.0335
+    ],
+    [
+     3.5205,
+     49.1469
+    ],
+    [
+     4.032,
+     49.258
+    ],
+    [
+     4.3948,
+     49.4452
+    ],
+    [
+     4.7604,
+     49.6313
+    ],
+    [
+     5.1288,
+     49.8162
+    ],
+    [
+     5.5,
+     50.0
+    ],
+    [
+     5.9882,
+     50.1106
+    ],
+    [
+     6.4786,
+     50.2191
+    ],
+    [
+     6.9712,
+     50.3256
+    ],
+    [
+     7.466,
+     50.43
+    ],
+    [
+     6.9725,
+     50.4606
+    ],
+    [
+     6.4784,
+     50.4891
+    ],
+    [
+     5.9837,
+     50.5155
+    ],
+    [
+     5.4884,
+     50.5397
+    ],
+    [
+     4.9927,
+     50.5619
+    ],
+    [
+     4.4966,
+     50.582
+    ],
+    [
+     4.0,
+     50.6
+    ],
+    [
+     3.5235,
+     50.6291
+    ],
+    [
+     3.0464,
+     50.6563
+    ],
+    [
+     2.5687,
+     50.6815
+    ],
+    [
+     2.0906,
+     50.7047
+    ],
+    [
+     1.612,
+     50.726
+    ],
+    [
+     1.844,
+     50.4511
+    ],
+    [
+     2.0733,
+     50.1758
+    ],
+    [
+     2.3,
+     49.9
+    ],
+    [
+     2.6969,
+     50.0271
+    ],
+    [
+     3.0958,
+     50.1527
+    ],
+    [
+     3.4969,
+     50.2771
+    ],
+    [
+     3.9,
+     50.4
+    ],
+    [
+     4.3243,
+     50.4273
+    ],
+    [
+     4.7491,
+     50.4531
+    ],
+    [
+     5.1743,
+     50.4773
+    ],
+    [
+     5.6,
+     50.5
+    ],
+    [
+     5.3005,
+     50.215
+    ],
+    [
+     5.0046,
+     49.9293
+    ],
+    [
+     4.7121,
+     49.6429
+    ],
+    [
+     4.4231,
+     49.3557
+    ],
+    [
+     4.1375,
+     49.0678
+    ],
+    [
+     3.8551,
+     48.7792
+    ],
+    [
+     3.576,
+     48.4899
+    ],
+    [
+     3.3,
+     48.2
+    ],
+    [
+     2.8346,
+     48.1029
+    ],
+    [
+     2.3709,
+     48.0039
+    ],
+    [
+     1.909,
+     47.903
+    ],
+    [
+     2.074,
+     47.6292
+    ],
+    [
+     2.2374,
+     47.3552
+    ],
+    [
+     2.399,
+     47.081
+    ],
+    [
+     2.5338,
+     46.8542
+    ],
+    [
+     2.6675,
+     46.6272
+    ],
+    [
+     2.8,
+     46.4
+    ],
+    [
+     2.9092,
+     46.1694
+    ],
+    [
+     3.0176,
+     45.9388
+    ],
+    [
+     3.125,
+     45.708
+    ],
+    [
+     3.3144,
+     46.039
+    ],
+    [
+     3.506,
+     46.3697
+    ],
+    [
+     3.7,
+     46.7
+    ],
+    [
+     3.9639,
+     46.9796
+    ],
+    [
+     4.2305,
+     47.2586
+    ],
+    [
+     4.5,
+     47.537
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "britain55",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Channel crossing, 55 BC",
+   "line": [
+    [
+     1.612,
+     50.726
+    ],
+    [
+     1.5,
+     51.0
+    ],
+    [
+     1.38,
+     51.33
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "britain54",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Expedition in Britain, 54 BC",
+   "line": [
+    [
+     1.612,
+     50.726
+    ],
+    [
+     1.5,
+     51.0
+    ],
+    [
+     1.38,
+     51.33
+    ],
+    [
+     0.9899,
+     51.3156
+    ],
+    [
+     0.6,
+     51.3
+    ],
+    [
+     0.1005,
+     51.3511
+    ],
+    [
+     -0.4,
+     51.4
+    ],
+    [
+     -0.3472,
+     51.6065
+    ],
+    [
+     -0.294,
+     51.813
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "conquered57",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Roman hold by 56 BC",
+   "area": [
+    [
+     6.4904,
+     47.4096
+    ],
+    [
+     6.6417,
+     46.0927
+    ],
+    [
+     6.4749,
+     45.9233
+    ],
+    [
+     6.2028,
+     45.8444
+    ],
+    [
+     6.0055,
+     45.856
+    ],
+    [
+     3.8084,
+     46.5919
+    ],
+    [
+     3.5772,
+     46.7377
+    ],
+    [
+     2.8844,
+     50.1882
+    ],
+    [
+     2.9374,
+     50.3927
+    ],
+    [
+     3.1595,
+     50.5444
+    ],
+    [
+     3.5859,
+     50.5808
+    ],
+    [
+     3.9278,
+     50.4151
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "r"
+  },
+  {
+   "id": "revolt52",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Revolt of 52 BC",
+   "area": [
+    [
+     3.469,
+     45.5858
+    ],
+    [
+     3.3172,
+     45.4741
+    ],
+    [
+     3.1033,
+     45.4386
+    ],
+    [
+     2.8963,
+     45.4908
+    ],
+    [
+     2.7961,
+     45.567
+    ],
+    [
+     1.5113,
+     47.8624
+    ],
+    [
+     1.5233,
+     47.9807
+    ],
+    [
+     1.9557,
+     48.9332
+    ],
+    [
+     2.0334,
+     49.0274
+    ],
+    [
+     2.2377,
+     49.1139
+    ],
+    [
+     2.4811,
+     49.1093
+    ],
+    [
+     2.6221,
+     49.0549
+    ],
+    [
+     4.7753,
+     47.7329
+    ],
+    [
+     4.887,
+     47.605
+    ],
+    [
+     4.8526,
+     47.4106
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "g"
+  },
+  {
+   "id": "gaul50",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Gaul under Rome by 50 BC",
+   "area": [
+    [
+     3.105,
+     42.8319
+    ],
+    [
+     -1.5076,
+     43.1362
+    ],
+    [
+     -1.8316,
+     43.2464
+    ],
+    [
+     -1.9587,
+     43.4209
+    ],
+    [
+     -3.2882,
+     47.7135
+    ],
+    [
+     -3.1626,
+     47.896
+    ],
+    [
+     1.3657,
+     51.0504
+    ],
+    [
+     7.1597,
+     51.2751
+    ],
+    [
+     7.4185,
+     51.1532
+    ],
+    [
+     7.5258,
+     50.8942
+    ],
+    [
+     6.6634,
+     46.1625
+    ],
+    [
+     5.9062,
+     43.395
+    ],
+    [
+     5.7959,
+     43.2748
+    ],
+    [
+     5.5341,
+     43.1759
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "r"
+  }
+ ],
+ "steps": [
+  {
+   "id": "helvetii",
+   "title": "The Helvetii leave their land",
+   "time": "Spring 58 BC",
+   "narrative": "The Helvetii of the Swiss plateau burned their villages and set out about 28 March 58 BC to resettle in western Gaul. Caesar, governor of the province, stalled them while he raised legions, then refused them passage at Geneva. They turned north through the lands of the Sequani, over the Jura by the narrow pass at Fort l'Ecluse, avoiding Roman land, but Caesar took the migration as his casus belli and followed. The historian Kate Gilliver calls it \"an aggressive war of expansion\" by a general seeking to advance his career. The rest of the migrants' route is a reconstruction.",
+   "positions": {
+    "helvetii": {
+     "at": [
+      4.85,
+      46.2
+     ]
+    },
+    "caesar": {
+     "at": [
+      6.147,
+      46.202
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "helvetii",
+     "type": "migrate",
+     "path": [
+      [
+       7.0,
+       46.9
+      ],
+      [
+       6.633,
+       46.522
+      ],
+      [
+       6.147,
+       46.202
+      ],
+      [
+       5.893,
+       46.121
+      ],
+      [
+       5.45,
+       46.15
+      ],
+      [
+       4.85,
+       46.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -58,
+    "month": 3,
+    "end": {
+     "year": -58,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     5.8,
+     46.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "role": "Caesar's republic",
+     "show": true
+    },
+    {
+     "name": "Helvetii",
+     "wikidata": "Q48616",
+     "role": "migrating confederation"
+    },
+    {
+     "name": "Julius Caesar",
+     "wikidata": "Q1048",
+     "role": "governor of Transalpine Gaul"
+    }
+   ],
+   "features": {
+    "geneva": {
+     "active": true
+    },
+    "route": {
+     "active": true,
+     "line": [
+      [
+       6.147,
+       46.202
+      ],
+      [
+       5.7147,
+       46.203
+      ],
+      [
+       5.2823,
+       46.2023
+      ],
+      [
+       4.85,
+       46.2
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bibracte",
+   "title": "Saone and Bibracte",
+   "time": "Summer 58 BC",
+   "narrative": "Caesar caught the Helvetii at the Saone with about three quarters of them across and cut down those still on the near bank. He bridged the river and followed. Short of supplies, he turned toward the Aeduan town of Bibracte, and the Helvetii, joined by the Boii and Tulingi, attacked. After a hard day's fighting they were routed, surrendered and were sent home. Caesar had 24,000 to 30,000 legionaries and some auxiliaries, many of them Gauls. He claimed a captured census of 368,000 Helvetii; historians put the total at 20,000 to 50,000.",
+   "positions": {
+    "helvetii": {
+     "at": [
+      3.954003,
+      46.89002
+     ]
+    },
+    "caesar": {
+     "at": [
+      4.033,
+      46.917
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "helvetii",
+     "type": "migrate",
+     "path": [
+      [
+       4.85,
+       46.2
+      ],
+      [
+       4.6,
+       46.5
+      ],
+      [
+       3.954003,
+       46.89002
+      ]
+     ]
+    },
+    {
+     "unit": "caesar",
+     "type": "march",
+     "path": [
+      [
+       6.147,
+       46.202
+      ],
+      [
+       4.85,
+       46.2
+      ],
+      [
+       4.033,
+       46.917
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -58,
+    "month": 6,
+    "end": {
+     "year": -58,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     5.0,
+     46.7
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Battle of Bibracte",
+     "wikidata": "Q635028",
+     "role": "defeat of the Helvetii"
+    },
+    {
+     "name": "Helvetii",
+     "wikidata": "Q48616"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       6.147,
+       46.202
+      ],
+      [
+       5.7147,
+       46.203
+      ],
+      [
+       5.2823,
+       46.2023
+      ],
+      [
+       4.85,
+       46.2
+      ],
+      [
+       4.7255,
+       46.4001
+      ],
+      [
+       4.6,
+       46.6
+      ],
+      [
+       4.3173,
+       46.7589
+      ],
+      [
+       4.033,
+       46.917
+      ]
+     ]
+    },
+    "bibracte": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "ariovistus",
+   "title": "Against Ariovistus",
+   "time": "September 58 BC",
+   "narrative": "With the Helvetii beaten, Gallic chiefs led by the Aeduan Diviciacus asked Caesar to deal with the Suebian king Ariovistus, who had crossed the Rhine and was taking land in eastern Gaul. Caesar reached Vesontio before him, calmed a panic among his officers and men, and marched toward the king. A charge led by Publius Crassus decided the battle, and the Suebi fled back over the Rhine. Scholars have placed the battlefield anywhere from the Belfort region to the Upper Alsace plain; the point is conjectural.",
+   "positions": {
+    "helvetii": {
+     "state": "hidden"
+    },
+    "ariovistus": {
+     "at": [
+      7.18033,
+      47.835973
+     ]
+    },
+    "caesar": {
+     "at": [
+      7.1,
+      47.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ariovistus",
+     "type": "advance",
+     "path": [
+      [
+       8.3,
+       48.2
+      ],
+      [
+       7.18033,
+       47.835973
+      ]
+     ]
+    },
+    {
+     "unit": "caesar",
+     "type": "march",
+     "path": [
+      [
+       4.033,
+       46.917
+      ],
+      [
+       5.3,
+       46.9
+      ],
+      [
+       6.024,
+       47.238
+      ],
+      [
+       7.1,
+       47.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -58,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     6.6,
+     47.5
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Suebi",
+     "wikidata": "Q155085",
+     "role": "Germanic people"
+    },
+    {
+     "name": "Ariovistus",
+     "wikidata": "Q316833",
+     "role": "Suebian king"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       6.147,
+       46.202
+      ],
+      [
+       5.7147,
+       46.203
+      ],
+      [
+       5.2823,
+       46.2023
+      ],
+      [
+       4.85,
+       46.2
+      ],
+      [
+       4.7255,
+       46.4001
+      ],
+      [
+       4.6,
+       46.6
+      ],
+      [
+       4.3173,
+       46.7589
+      ],
+      [
+       4.033,
+       46.917
+      ],
+      [
+       4.4554,
+       46.9129
+      ],
+      [
+       4.8778,
+       46.9072
+      ],
+      [
+       5.3,
+       46.9
+      ],
+      [
+       5.6609,
+       47.0696
+      ],
+      [
+       6.024,
+       47.238
+      ],
+      [
+       6.3801,
+       47.4264
+      ],
+      [
+       6.7388,
+       47.6138
+      ],
+      [
+       7.1,
+       47.8
+      ]
+     ]
+    },
+    "vesontio": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "bibracte": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "belgae",
+   "title": "The Belgae and the Sabis",
+   "time": "Summer 57 BC",
+   "narrative": "Fearing Roman interference, the Belgic tribes formed a union. Caesar, now with eight legions, won over the Remi and saved their oppidum of Bibrax, and the Belgic army broke up for lack of supplies. At the river Sabis the Nervii, with the Atrebates and Viromandui, burst out of the woods, took his half-built camp and outflanked his right wing before the Tenth and the late legions turned the battle. By Caesar's account the Nervii were almost wiped out. The battle is placed near modern Saulzoir.",
+   "positions": {
+    "ariovistus": {
+     "state": "hidden"
+    },
+    "belgae": {
+     "at": [
+      3.385763,
+      50.25998
+     ]
+    },
+    "caesar": {
+     "at": [
+      3.442,
+      50.233
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "belgae",
+     "type": "attack",
+     "path": [
+      [
+       3.6,
+       50.5
+      ],
+      [
+       3.385763,
+       50.25998
+      ]
+     ]
+    },
+    {
+     "unit": "caesar",
+     "type": "march",
+     "path": [
+      [
+       7.1,
+       47.8
+      ],
+      [
+       5.0,
+       48.6
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       3.442,
+       50.233
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -57,
+    "month": 6,
+    "end": {
+     "year": -57,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     3.8,
+     49.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Battle of the Sabis",
+     "wikidata": "Q1268733",
+     "role": "Nervian ambush"
+    },
+    {
+     "name": "Nervii",
+     "wikidata": "Q756812",
+     "role": "Belgic tribe"
+    },
+    {
+     "name": "Gauls",
+     "wikidata": "Q273854"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       6.147,
+       46.202
+      ],
+      [
+       5.7147,
+       46.203
+      ],
+      [
+       5.2823,
+       46.2023
+      ],
+      [
+       4.85,
+       46.2
+      ],
+      [
+       4.7255,
+       46.4001
+      ],
+      [
+       4.6,
+       46.6
+      ],
+      [
+       4.3173,
+       46.7589
+      ],
+      [
+       4.033,
+       46.917
+      ],
+      [
+       4.4554,
+       46.9129
+      ],
+      [
+       4.8778,
+       46.9072
+      ],
+      [
+       5.3,
+       46.9
+      ],
+      [
+       5.6609,
+       47.0696
+      ],
+      [
+       6.024,
+       47.238
+      ],
+      [
+       6.3801,
+       47.4264
+      ],
+      [
+       6.7388,
+       47.6138
+      ],
+      [
+       7.1,
+       47.8
+      ],
+      [
+       6.6852,
+       47.963
+      ],
+      [
+       6.2679,
+       48.1246
+      ],
+      [
+       5.8479,
+       48.2846
+      ],
+      [
+       5.4253,
+       48.4431
+      ],
+      [
+       5.0,
+       48.6
+      ],
+      [
+       4.6802,
+       48.8202
+      ],
+      [
+       4.3575,
+       49.0396
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       3.838,
+       49.5833
+      ],
+      [
+       3.6413,
+       49.9083
+      ],
+      [
+       3.442,
+       50.233
+      ]
+     ]
+    },
+    "reims": {
+     "active": true,
+     "state": "held"
+    },
+    "sabis": {
+     "active": true,
+     "state": "contested"
+    },
+    "conquered57": {
+     "active": true,
+     "area": [
+      [
+       6.4904,
+       47.4096
+      ],
+      [
+       6.6417,
+       46.0927
+      ],
+      [
+       6.4749,
+       45.9233
+      ],
+      [
+       6.2028,
+       45.8444
+      ],
+      [
+       6.0055,
+       45.856
+      ],
+      [
+       3.8084,
+       46.5919
+      ],
+      [
+       3.5772,
+       46.7377
+      ],
+      [
+       2.8844,
+       50.1882
+      ],
+      [
+       2.9374,
+       50.3927
+      ],
+      [
+       3.1595,
+       50.5444
+      ],
+      [
+       3.5859,
+       50.5808
+      ],
+      [
+       3.9278,
+       50.4151
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "veneti",
+   "title": "The Veneti and the sea war",
+   "time": "Summer 56 BC",
+   "narrative": "Caesar's legates fanned out to Normandy and Aquitania while he faced the Veneti of Brittany, a seafaring people who had seized Roman officers sent for grain and fortified their coastal strongholds. He had new ships built and met them near the mouth of the Loire. In the battle near Quiberon Bay Roman ships grappled the heavy Venetic vessels, and when the wind dropped they caught and boarded them. Caesar executed the Venetic elders and sold the rest into slavery. Caesar's own route to Brittany is reconstructed.",
+   "positions": {
+    "belgae": {
+     "state": "hidden"
+    },
+    "veneti": {
+     "at": [
+      -3.01632,
+      47.50702
+     ]
+    },
+    "romfleet": {
+     "at": [
+      -2.949719,
+      47.489034
+     ]
+    },
+    "caesar": {
+     "at": [
+      -2.76,
+      47.659
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "veneti",
+     "type": "sail",
+     "path": [
+      [
+       -3.056281,
+       47.534
+      ],
+      [
+       -3.01632,
+       47.50702
+      ]
+     ]
+    },
+    {
+     "unit": "romfleet",
+     "type": "sail",
+     "path": [
+      [
+       -2.2,
+       47.28
+      ],
+      [
+       -2.6,
+       47.22
+      ],
+      [
+       -2.88,
+       47.42
+      ],
+      [
+       -2.949719,
+       47.489034
+      ]
+     ]
+    },
+    {
+     "unit": "caesar",
+     "type": "march",
+     "path": [
+      [
+       3.442,
+       50.233
+      ],
+      [
+       2.3,
+       48.6
+      ],
+      [
+       0.5,
+       47.7
+      ],
+      [
+       -2.76,
+       47.659
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -56,
+    "month": 6,
+    "end": {
+     "year": -56,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -1.5,
+     47.8
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Veneti",
+     "wikidata": "Q847760",
+     "role": "Armorican seafarers"
+    }
+   ],
+   "features": {
+    "vannes": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "conquered57": {
+     "area": [
+      [
+       6.6652,
+       46.2296
+      ],
+      [
+       6.601,
+       46.0278
+      ],
+      [
+       6.472,
+       45.9217
+      ],
+      [
+       6.1969,
+       45.844
+      ],
+      [
+       5.9984,
+       45.8575
+      ],
+      [
+       -2.8537,
+       47.3052
+      ],
+      [
+       -3.1971,
+       47.4533
+      ],
+      [
+       -3.286,
+       47.7222
+      ],
+      [
+       -3.0648,
+       47.9545
+      ],
+      [
+       3.1593,
+       50.5443
+      ],
+      [
+       3.586,
+       50.5808
+      ],
+      [
+       3.9279,
+       50.415
+      ],
+      [
+       6.4903,
+       47.4096
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "rhine",
+   "title": "Across the Rhine",
+   "time": "Summer 55 BC",
+   "narrative": "The Usipetes and Tencteri, pushed out by the Suebi, crossed the Rhine in search of land, and Caesar refused to let them settle in Gaul. After 800 of their horsemen routed 5,000 of his Gallic auxiliaries, he fell on their camp and killed many, women and children included, an act his enemies in the Senate wished to prosecute. He then built a timber bridge in about ten days, raided the Suebian side in a campaign of 18 days, and burned the bridge. The sites are not located in the sources.",
+   "positions": {
+    "veneti": {
+     "state": "hidden"
+    },
+    "romfleet": {
+     "state": "hidden"
+    },
+    "caesar": {
+     "state": "hidden",
+     "at": [
+      7.466,
+      50.43
+     ]
+    },
+    "usipetes": {
+     "at": [
+      5.8,
+      51.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "usipetes",
+     "type": "migrate",
+     "path": [
+      [
+       6.6,
+       51.8
+      ],
+      [
+       5.8,
+       51.1
+      ]
+     ]
+    },
+    {
+     "unit": "caesar",
+     "type": "march",
+     "path": [
+      [
+       -2.76,
+       47.659
+      ],
+      [
+       2.0,
+       48.8
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       5.5,
+       50.0
+      ],
+      [
+       7.466,
+       50.43
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -55,
+    "month": 5,
+    "end": {
+     "year": -55,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     6.2,
+     50.6
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Suebi",
+     "wikidata": "Q155085"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       6.147,
+       46.202
+      ],
+      [
+       5.7147,
+       46.203
+      ],
+      [
+       5.2823,
+       46.2023
+      ],
+      [
+       4.85,
+       46.2
+      ],
+      [
+       4.7255,
+       46.4001
+      ],
+      [
+       4.6,
+       46.6
+      ],
+      [
+       4.3173,
+       46.7589
+      ],
+      [
+       4.033,
+       46.917
+      ],
+      [
+       4.4554,
+       46.9129
+      ],
+      [
+       4.8778,
+       46.9072
+      ],
+      [
+       5.3,
+       46.9
+      ],
+      [
+       5.6609,
+       47.0696
+      ],
+      [
+       6.024,
+       47.238
+      ],
+      [
+       6.3801,
+       47.4264
+      ],
+      [
+       6.7388,
+       47.6138
+      ],
+      [
+       7.1,
+       47.8
+      ],
+      [
+       6.6852,
+       47.963
+      ],
+      [
+       6.2679,
+       48.1246
+      ],
+      [
+       5.8479,
+       48.2846
+      ],
+      [
+       5.4253,
+       48.4431
+      ],
+      [
+       5.0,
+       48.6
+      ],
+      [
+       4.6802,
+       48.8202
+      ],
+      [
+       4.3575,
+       49.0396
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       3.838,
+       49.5833
+      ],
+      [
+       3.6413,
+       49.9083
+      ],
+      [
+       3.442,
+       50.233
+      ],
+      [
+       3.2074,
+       49.9073
+      ],
+      [
+       2.976,
+       49.5812
+      ],
+      [
+       2.7477,
+       49.2545
+      ],
+      [
+       2.5224,
+       48.9275
+      ],
+      [
+       2.3,
+       48.6
+      ],
+      [
+       1.9349,
+       48.4223
+      ],
+      [
+       1.5724,
+       48.2434
+      ],
+      [
+       1.2124,
+       48.0634
+      ],
+      [
+       0.855,
+       47.8822
+      ],
+      [
+       0.5,
+       47.7
+      ],
+      [
+       0.0341,
+       47.6998
+      ],
+      [
+       -0.4319,
+       47.6977
+      ],
+      [
+       -0.8977,
+       47.6937
+      ],
+      [
+       -1.3635,
+       47.6879
+      ],
+      [
+       -1.8292,
+       47.6801
+      ],
+      [
+       -2.2947,
+       47.6705
+      ],
+      [
+       -2.76,
+       47.659
+      ],
+      [
+       -2.2937,
+       47.7818
+      ],
+      [
+       -1.8251,
+       47.9028
+      ],
+      [
+       -1.3544,
+       48.0218
+      ],
+      [
+       -0.8816,
+       48.1389
+      ],
+      [
+       -0.4065,
+       48.2541
+      ],
+      [
+       0.0706,
+       48.3672
+      ],
+      [
+       0.5498,
+       48.4784
+      ],
+      [
+       1.0312,
+       48.5877
+      ],
+      [
+       1.5146,
+       48.6948
+      ],
+      [
+       2.0,
+       48.8
+      ],
+      [
+       2.5045,
+       48.9178
+      ],
+      [
+       3.0113,
+       49.0335
+      ],
+      [
+       3.5205,
+       49.1469
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       4.3948,
+       49.4452
+      ],
+      [
+       4.7604,
+       49.6313
+      ],
+      [
+       5.1288,
+       49.8162
+      ],
+      [
+       5.5,
+       50.0
+      ],
+      [
+       5.9882,
+       50.1106
+      ],
+      [
+       6.4786,
+       50.2191
+      ],
+      [
+       6.9712,
+       50.3256
+      ],
+      [
+       7.466,
+       50.43
+      ]
+     ]
+    },
+    "rhinebridge": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "britain55",
+   "title": "The first landing in Britain",
+   "time": "August 55 BC",
+   "narrative": "Caesar crossed the Channel after midnight on 23 August with two legions; the cavalry transports failed to make the passage. The Britons shadowed the fleet along the coast and waited for it with horse and chariots. The legions hesitated in the deep water until the standard-bearer of the Tenth leapt in and the men followed to protect the standard. Without cavalry Caesar could not pursue; storms wrecked part of his fleet, and with the season nearly over he withdrew. Modern finds suggest Pegwell Bay for the landing.",
+   "positions": {
+    "usipetes": {
+     "state": "hidden"
+    },
+    "caesar": {
+     "at": [
+      1.38,
+      51.33
+     ]
+    },
+    "britons": {
+     "at": [
+      1.322428,
+      51.30302
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caesar",
+     "type": "sail",
+     "path": [
+      [
+       1.612,
+       50.726
+      ],
+      [
+       1.5,
+       51.0
+      ],
+      [
+       1.38,
+       51.33
+      ]
+     ]
+    },
+    {
+     "unit": "britons",
+     "type": "advance",
+     "path": [
+      [
+       1.313,
+       51.142986
+      ],
+      [
+       1.322428,
+       51.30302
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -55,
+    "month": 8,
+    "end": {
+     "year": -55,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     1.4,
+     51.1
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Julius Caesar's invasions of Britain",
+     "wikidata": "Q742306",
+     "role": "two expeditions"
+    },
+    {
+     "name": "Celtic Britons",
+     "wikidata": "Q849967",
+     "role": "defenders"
+    }
+   ],
+   "features": {
+    "britain55": {
+     "active": true,
+     "line": [
+      [
+       1.612,
+       50.726
+      ],
+      [
+       1.5,
+       51.0
+      ],
+      [
+       1.38,
+       51.33
+      ]
+     ]
+    },
+    "boulogne": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "britain54",
+   "title": "The second expedition",
+   "time": "Summer 54 BC",
+   "narrative": "In 54 BC Caesar returned with five legions and about 2,000 auxiliaries and pushed inland. The Britons chose Cassivellaunus, a warlord from north of the Thames, to lead their combined forces, and he used chariots and guerrilla tactics to avoid a pitched battle. Caesar forced the Thames and besieged his stronghold, possibly the hill fort at Wheathampstead. Cassivellaunus gave hostages and agreed to an annual tribute. Caesar sailed back at the end of September without leaving a soldier in Britain. The Thames crossing is placed conjecturally.",
+   "positions": {
+    "britons": {
+     "state": "hidden",
+     "at": [
+      -0.366733,
+      51.848973
+     ]
+    },
+    "caesar": {
+     "at": [
+      -0.25036,
+      51.759041
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caesar",
+     "type": "march",
+     "path": [
+      [
+       1.612,
+       50.726
+      ],
+      [
+       1.38,
+       51.33
+      ],
+      [
+       -0.4,
+       51.4
+      ],
+      [
+       -0.25036,
+       51.759041
+      ]
+     ]
+    },
+    {
+     "unit": "britons",
+     "type": "retreat",
+     "path": [
+      [
+       1.2,
+       51.3
+      ],
+      [
+       0.3,
+       51.35
+      ],
+      [
+       -0.366733,
+       51.848973
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -54,
+    "month": 7,
+    "end": {
+     "year": -54,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     0.4,
+     51.4
+    ],
+    "zoom": 7.3
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Cassivellaunus",
+     "wikidata": "Q363623",
+     "role": "British war leader"
+    },
+    {
+     "name": "Celtic Britons",
+     "wikidata": "Q849967"
+    }
+   ],
+   "features": {
+    "britain54": {
+     "active": true,
+     "line": [
+      [
+       1.612,
+       50.726
+      ],
+      [
+       1.5,
+       51.0
+      ],
+      [
+       1.38,
+       51.33
+      ],
+      [
+       0.9899,
+       51.3156
+      ],
+      [
+       0.6,
+       51.3
+      ],
+      [
+       0.1005,
+       51.3511
+      ],
+      [
+       -0.4,
+       51.4
+      ],
+      [
+       -0.3472,
+       51.6065
+      ],
+      [
+       -0.294,
+       51.813
+      ]
+     ]
+    },
+    "verulamium": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    }
+   }
+  },
+  {
+   "id": "ambiorix",
+   "title": "Ambiorix destroys a legion",
+   "time": "Winter 54-53 BC",
+   "narrative": "The harvest had failed and Caesar scattered his legions in winter quarters. Among the Eburones, Ambiorix told Sabinus falsely that all Gaul was in revolt and offered safe passage. The Romans marched out and were ambushed in a steep valley; Sabinus and Cotta died with a legion and five cohorts, and only a handful survived. The Nervii and their allies then besieged Quintus Cicero for over two weeks until Caesar, marching about 32 km a day, relieved him against a force put at 60,000. Over 90% of Cicero's men had been casualties.",
+   "positions": {
+    "ambiorix": {
+     "at": [
+      5.642416,
+      50.517986
+     ]
+    },
+    "caesar": {
+     "at": [
+      3.9,
+      50.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ambiorix",
+     "type": "attack",
+     "path": [
+      [
+       5.6,
+       50.5
+      ],
+      [
+       5.642416,
+       50.517986
+      ]
+     ]
+    },
+    {
+     "unit": "caesar",
+     "type": "march",
+     "path": [
+      [
+       2.3,
+       49.89
+      ],
+      [
+       3.9,
+       50.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -54,
+    "month": 10,
+    "end": {
+     "year": -53,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     4.4,
+     50.1
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ambiorix",
+     "wikidata": "Q12847",
+     "role": "king of the Eburones"
+    },
+    {
+     "name": "Nervii",
+     "wikidata": "Q756812"
+    },
+    {
+     "name": "Quintus Tullius Cicero",
+     "wikidata": "Q316054",
+     "role": "besieged legate"
+    },
+    {
+     "name": "Quintus Titurius Sabinus",
+     "wikidata": "Q936673",
+     "role": "killed"
+    },
+    {
+     "name": "Lucius Aurunculeius Cotta",
+     "wikidata": "Q1232866",
+     "role": "killed"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       6.147,
+       46.202
+      ],
+      [
+       5.7147,
+       46.203
+      ],
+      [
+       5.2823,
+       46.2023
+      ],
+      [
+       4.85,
+       46.2
+      ],
+      [
+       4.7255,
+       46.4001
+      ],
+      [
+       4.6,
+       46.6
+      ],
+      [
+       4.3173,
+       46.7589
+      ],
+      [
+       4.033,
+       46.917
+      ],
+      [
+       4.4554,
+       46.9129
+      ],
+      [
+       4.8778,
+       46.9072
+      ],
+      [
+       5.3,
+       46.9
+      ],
+      [
+       5.6609,
+       47.0696
+      ],
+      [
+       6.024,
+       47.238
+      ],
+      [
+       6.3801,
+       47.4264
+      ],
+      [
+       6.7388,
+       47.6138
+      ],
+      [
+       7.1,
+       47.8
+      ],
+      [
+       6.6852,
+       47.963
+      ],
+      [
+       6.2679,
+       48.1246
+      ],
+      [
+       5.8479,
+       48.2846
+      ],
+      [
+       5.4253,
+       48.4431
+      ],
+      [
+       5.0,
+       48.6
+      ],
+      [
+       4.6802,
+       48.8202
+      ],
+      [
+       4.3575,
+       49.0396
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       3.838,
+       49.5833
+      ],
+      [
+       3.6413,
+       49.9083
+      ],
+      [
+       3.442,
+       50.233
+      ],
+      [
+       3.2074,
+       49.9073
+      ],
+      [
+       2.976,
+       49.5812
+      ],
+      [
+       2.7477,
+       49.2545
+      ],
+      [
+       2.5224,
+       48.9275
+      ],
+      [
+       2.3,
+       48.6
+      ],
+      [
+       1.9349,
+       48.4223
+      ],
+      [
+       1.5724,
+       48.2434
+      ],
+      [
+       1.2124,
+       48.0634
+      ],
+      [
+       0.855,
+       47.8822
+      ],
+      [
+       0.5,
+       47.7
+      ],
+      [
+       0.0341,
+       47.6998
+      ],
+      [
+       -0.4319,
+       47.6977
+      ],
+      [
+       -0.8977,
+       47.6937
+      ],
+      [
+       -1.3635,
+       47.6879
+      ],
+      [
+       -1.8292,
+       47.6801
+      ],
+      [
+       -2.2947,
+       47.6705
+      ],
+      [
+       -2.76,
+       47.659
+      ],
+      [
+       -2.2937,
+       47.7818
+      ],
+      [
+       -1.8251,
+       47.9028
+      ],
+      [
+       -1.3544,
+       48.0218
+      ],
+      [
+       -0.8816,
+       48.1389
+      ],
+      [
+       -0.4065,
+       48.2541
+      ],
+      [
+       0.0706,
+       48.3672
+      ],
+      [
+       0.5498,
+       48.4784
+      ],
+      [
+       1.0312,
+       48.5877
+      ],
+      [
+       1.5146,
+       48.6948
+      ],
+      [
+       2.0,
+       48.8
+      ],
+      [
+       2.5045,
+       48.9178
+      ],
+      [
+       3.0113,
+       49.0335
+      ],
+      [
+       3.5205,
+       49.1469
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       4.3948,
+       49.4452
+      ],
+      [
+       4.7604,
+       49.6313
+      ],
+      [
+       5.1288,
+       49.8162
+      ],
+      [
+       5.5,
+       50.0
+      ],
+      [
+       5.9882,
+       50.1106
+      ],
+      [
+       6.4786,
+       50.2191
+      ],
+      [
+       6.9712,
+       50.3256
+      ],
+      [
+       7.466,
+       50.43
+      ],
+      [
+       6.9725,
+       50.4606
+      ],
+      [
+       6.4784,
+       50.4891
+      ],
+      [
+       5.9837,
+       50.5155
+      ],
+      [
+       5.4884,
+       50.5397
+      ],
+      [
+       4.9927,
+       50.5619
+      ],
+      [
+       4.4966,
+       50.582
+      ],
+      [
+       4.0,
+       50.6
+      ],
+      [
+       3.5235,
+       50.6291
+      ],
+      [
+       3.0464,
+       50.6563
+      ],
+      [
+       2.5687,
+       50.6815
+      ],
+      [
+       2.0906,
+       50.7047
+      ],
+      [
+       1.612,
+       50.726
+      ],
+      [
+       1.844,
+       50.4511
+      ],
+      [
+       2.0733,
+       50.1758
+      ],
+      [
+       2.3,
+       49.9
+      ],
+      [
+       2.6969,
+       50.0271
+      ],
+      [
+       3.0958,
+       50.1527
+      ],
+      [
+       3.4969,
+       50.2771
+      ],
+      [
+       3.9,
+       50.4
+      ]
+     ]
+    },
+    "cicerocamp": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "reprisals",
+   "title": "Caesar's reprisals",
+   "time": "53 BC",
+   "narrative": "Down to seven legions, Caesar raised two more and borrowed one from Pompey, reaching 40,000 to 50,000 men. He fought a harsher war aimed at civilians, burning villages, driving off livestock and taking prisoners, and the Nervii, the Senones and the Menapii surrendered. Labienus beat the Treveri, and three legions forced the Eburones to submit, though by Florus' account Ambiorix escaped over the Rhine. Caesar bridged the Rhine again to punish the Germani but withdrew short of supplies. Northern Gaul was flattened, and the brutality fed a rising that garrisons alone could not stop.",
+   "positions": {
+    "ambiorix": {
+     "state": "hidden"
+    },
+    "caesar": {
+     "at": [
+      7.40953,
+      50.43
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caesar",
+     "type": "march",
+     "path": [
+      [
+       3.9,
+       50.4
+      ],
+      [
+       4.4,
+       50.1
+      ],
+      [
+       5.6,
+       50.5
+      ],
+      [
+       7.40953,
+       50.43
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -53,
+    "month": 3,
+    "end": {
+     "year": -53,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     4.6,
+     49.4
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Ambiorix",
+     "wikidata": "Q12847"
+    },
+    {
+     "name": "Titus Labienus",
+     "wikidata": "Q311265",
+     "role": "Caesar's legate"
+    },
+    {
+     "name": "Gauls",
+     "wikidata": "Q273854"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       6.147,
+       46.202
+      ],
+      [
+       5.7147,
+       46.203
+      ],
+      [
+       5.2823,
+       46.2023
+      ],
+      [
+       4.85,
+       46.2
+      ],
+      [
+       4.7255,
+       46.4001
+      ],
+      [
+       4.6,
+       46.6
+      ],
+      [
+       4.3173,
+       46.7589
+      ],
+      [
+       4.033,
+       46.917
+      ],
+      [
+       4.4554,
+       46.9129
+      ],
+      [
+       4.8778,
+       46.9072
+      ],
+      [
+       5.3,
+       46.9
+      ],
+      [
+       5.6609,
+       47.0696
+      ],
+      [
+       6.024,
+       47.238
+      ],
+      [
+       6.3801,
+       47.4264
+      ],
+      [
+       6.7388,
+       47.6138
+      ],
+      [
+       7.1,
+       47.8
+      ],
+      [
+       6.6852,
+       47.963
+      ],
+      [
+       6.2679,
+       48.1246
+      ],
+      [
+       5.8479,
+       48.2846
+      ],
+      [
+       5.4253,
+       48.4431
+      ],
+      [
+       5.0,
+       48.6
+      ],
+      [
+       4.6802,
+       48.8202
+      ],
+      [
+       4.3575,
+       49.0396
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       3.838,
+       49.5833
+      ],
+      [
+       3.6413,
+       49.9083
+      ],
+      [
+       3.442,
+       50.233
+      ],
+      [
+       3.2074,
+       49.9073
+      ],
+      [
+       2.976,
+       49.5812
+      ],
+      [
+       2.7477,
+       49.2545
+      ],
+      [
+       2.5224,
+       48.9275
+      ],
+      [
+       2.3,
+       48.6
+      ],
+      [
+       1.9349,
+       48.4223
+      ],
+      [
+       1.5724,
+       48.2434
+      ],
+      [
+       1.2124,
+       48.0634
+      ],
+      [
+       0.855,
+       47.8822
+      ],
+      [
+       0.5,
+       47.7
+      ],
+      [
+       0.0341,
+       47.6998
+      ],
+      [
+       -0.4319,
+       47.6977
+      ],
+      [
+       -0.8977,
+       47.6937
+      ],
+      [
+       -1.3635,
+       47.6879
+      ],
+      [
+       -1.8292,
+       47.6801
+      ],
+      [
+       -2.2947,
+       47.6705
+      ],
+      [
+       -2.76,
+       47.659
+      ],
+      [
+       -2.2937,
+       47.7818
+      ],
+      [
+       -1.8251,
+       47.9028
+      ],
+      [
+       -1.3544,
+       48.0218
+      ],
+      [
+       -0.8816,
+       48.1389
+      ],
+      [
+       -0.4065,
+       48.2541
+      ],
+      [
+       0.0706,
+       48.3672
+      ],
+      [
+       0.5498,
+       48.4784
+      ],
+      [
+       1.0312,
+       48.5877
+      ],
+      [
+       1.5146,
+       48.6948
+      ],
+      [
+       2.0,
+       48.8
+      ],
+      [
+       2.5045,
+       48.9178
+      ],
+      [
+       3.0113,
+       49.0335
+      ],
+      [
+       3.5205,
+       49.1469
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       4.3948,
+       49.4452
+      ],
+      [
+       4.7604,
+       49.6313
+      ],
+      [
+       5.1288,
+       49.8162
+      ],
+      [
+       5.5,
+       50.0
+      ],
+      [
+       5.9882,
+       50.1106
+      ],
+      [
+       6.4786,
+       50.2191
+      ],
+      [
+       6.9712,
+       50.3256
+      ],
+      [
+       7.466,
+       50.43
+      ],
+      [
+       6.9725,
+       50.4606
+      ],
+      [
+       6.4784,
+       50.4891
+      ],
+      [
+       5.9837,
+       50.5155
+      ],
+      [
+       5.4884,
+       50.5397
+      ],
+      [
+       4.9927,
+       50.5619
+      ],
+      [
+       4.4966,
+       50.582
+      ],
+      [
+       4.0,
+       50.6
+      ],
+      [
+       3.5235,
+       50.6291
+      ],
+      [
+       3.0464,
+       50.6563
+      ],
+      [
+       2.5687,
+       50.6815
+      ],
+      [
+       2.0906,
+       50.7047
+      ],
+      [
+       1.612,
+       50.726
+      ],
+      [
+       1.844,
+       50.4511
+      ],
+      [
+       2.0733,
+       50.1758
+      ],
+      [
+       2.3,
+       49.9
+      ],
+      [
+       2.6969,
+       50.0271
+      ],
+      [
+       3.0958,
+       50.1527
+      ],
+      [
+       3.4969,
+       50.2771
+      ],
+      [
+       3.9,
+       50.4
+      ],
+      [
+       4.3243,
+       50.4273
+      ],
+      [
+       4.7491,
+       50.4531
+      ],
+      [
+       5.1743,
+       50.4773
+      ],
+      [
+       5.6,
+       50.5
+      ]
+     ]
+    },
+    "rhinebridge": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "avaricum",
+   "title": "The revolt: Cenabum and Avaricum",
+   "time": "Winter 52 BC",
+   "narrative": "Caesar had announced that Gaul would be treated as a province, and the Gauls feared for the druids' sacred land, which the Carnutes guarded. Vercingetorix of the Arverni built an unprecedented coalition over the winter. Caesar hurried from Rome through the province to Agedincum, took Vellaunodunum, Cenabum and Noviodunum, and besieged Avaricum, short of food after Vercingetorix's scorched-earth strategy. In 25 days his men built their works, and in a rainstorm they stormed the walls. Caesar claims 40,000 were killed. The Aedui then joined the coalition.",
+   "positions": {
+    "caesar": {
+     "at": [
+      2.399,
+      47.081
+     ]
+    },
+    "vercingetorix": {
+     "at": [
+      2.597099,
+      47.036034
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caesar",
+     "type": "march",
+     "path": [
+      [
+       3.004,
+       43.184
+      ],
+      [
+       3.6,
+       44.5
+      ],
+      [
+       3.28,
+       48.2
+      ],
+      [
+       1.909,
+       47.903
+      ],
+      [
+       2.399,
+       47.081
+      ]
+     ]
+    },
+    {
+     "unit": "vercingetorix",
+     "type": "advance",
+     "path": [
+      [
+       3.125,
+       45.708
+      ],
+      [
+       2.8,
+       46.5
+      ],
+      [
+       2.597099,
+       47.036034
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -52,
+    "month": 1,
+    "end": {
+     "year": -52,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     47.2
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Vercingetorix",
+     "wikidata": "Q178953",
+     "role": "Arvernian leader"
+    },
+    {
+     "name": "Avaricum",
+     "wikidata": "Q281826",
+     "role": "besieged oppidum"
+    },
+    {
+     "name": "Gauls",
+     "wikidata": "Q273854",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       6.147,
+       46.202
+      ],
+      [
+       5.7147,
+       46.203
+      ],
+      [
+       5.2823,
+       46.2023
+      ],
+      [
+       4.85,
+       46.2
+      ],
+      [
+       4.7255,
+       46.4001
+      ],
+      [
+       4.6,
+       46.6
+      ],
+      [
+       4.3173,
+       46.7589
+      ],
+      [
+       4.033,
+       46.917
+      ],
+      [
+       4.4554,
+       46.9129
+      ],
+      [
+       4.8778,
+       46.9072
+      ],
+      [
+       5.3,
+       46.9
+      ],
+      [
+       5.6609,
+       47.0696
+      ],
+      [
+       6.024,
+       47.238
+      ],
+      [
+       6.3801,
+       47.4264
+      ],
+      [
+       6.7388,
+       47.6138
+      ],
+      [
+       7.1,
+       47.8
+      ],
+      [
+       6.6852,
+       47.963
+      ],
+      [
+       6.2679,
+       48.1246
+      ],
+      [
+       5.8479,
+       48.2846
+      ],
+      [
+       5.4253,
+       48.4431
+      ],
+      [
+       5.0,
+       48.6
+      ],
+      [
+       4.6802,
+       48.8202
+      ],
+      [
+       4.3575,
+       49.0396
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       3.838,
+       49.5833
+      ],
+      [
+       3.6413,
+       49.9083
+      ],
+      [
+       3.442,
+       50.233
+      ],
+      [
+       3.2074,
+       49.9073
+      ],
+      [
+       2.976,
+       49.5812
+      ],
+      [
+       2.7477,
+       49.2545
+      ],
+      [
+       2.5224,
+       48.9275
+      ],
+      [
+       2.3,
+       48.6
+      ],
+      [
+       1.9349,
+       48.4223
+      ],
+      [
+       1.5724,
+       48.2434
+      ],
+      [
+       1.2124,
+       48.0634
+      ],
+      [
+       0.855,
+       47.8822
+      ],
+      [
+       0.5,
+       47.7
+      ],
+      [
+       0.0341,
+       47.6998
+      ],
+      [
+       -0.4319,
+       47.6977
+      ],
+      [
+       -0.8977,
+       47.6937
+      ],
+      [
+       -1.3635,
+       47.6879
+      ],
+      [
+       -1.8292,
+       47.6801
+      ],
+      [
+       -2.2947,
+       47.6705
+      ],
+      [
+       -2.76,
+       47.659
+      ],
+      [
+       -2.2937,
+       47.7818
+      ],
+      [
+       -1.8251,
+       47.9028
+      ],
+      [
+       -1.3544,
+       48.0218
+      ],
+      [
+       -0.8816,
+       48.1389
+      ],
+      [
+       -0.4065,
+       48.2541
+      ],
+      [
+       0.0706,
+       48.3672
+      ],
+      [
+       0.5498,
+       48.4784
+      ],
+      [
+       1.0312,
+       48.5877
+      ],
+      [
+       1.5146,
+       48.6948
+      ],
+      [
+       2.0,
+       48.8
+      ],
+      [
+       2.5045,
+       48.9178
+      ],
+      [
+       3.0113,
+       49.0335
+      ],
+      [
+       3.5205,
+       49.1469
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       4.3948,
+       49.4452
+      ],
+      [
+       4.7604,
+       49.6313
+      ],
+      [
+       5.1288,
+       49.8162
+      ],
+      [
+       5.5,
+       50.0
+      ],
+      [
+       5.9882,
+       50.1106
+      ],
+      [
+       6.4786,
+       50.2191
+      ],
+      [
+       6.9712,
+       50.3256
+      ],
+      [
+       7.466,
+       50.43
+      ],
+      [
+       6.9725,
+       50.4606
+      ],
+      [
+       6.4784,
+       50.4891
+      ],
+      [
+       5.9837,
+       50.5155
+      ],
+      [
+       5.4884,
+       50.5397
+      ],
+      [
+       4.9927,
+       50.5619
+      ],
+      [
+       4.4966,
+       50.582
+      ],
+      [
+       4.0,
+       50.6
+      ],
+      [
+       3.5235,
+       50.6291
+      ],
+      [
+       3.0464,
+       50.6563
+      ],
+      [
+       2.5687,
+       50.6815
+      ],
+      [
+       2.0906,
+       50.7047
+      ],
+      [
+       1.612,
+       50.726
+      ],
+      [
+       1.844,
+       50.4511
+      ],
+      [
+       2.0733,
+       50.1758
+      ],
+      [
+       2.3,
+       49.9
+      ],
+      [
+       2.6969,
+       50.0271
+      ],
+      [
+       3.0958,
+       50.1527
+      ],
+      [
+       3.4969,
+       50.2771
+      ],
+      [
+       3.9,
+       50.4
+      ],
+      [
+       4.3243,
+       50.4273
+      ],
+      [
+       4.7491,
+       50.4531
+      ],
+      [
+       5.1743,
+       50.4773
+      ],
+      [
+       5.6,
+       50.5
+      ],
+      [
+       5.3005,
+       50.215
+      ],
+      [
+       5.0046,
+       49.9293
+      ],
+      [
+       4.7121,
+       49.6429
+      ],
+      [
+       4.4231,
+       49.3557
+      ],
+      [
+       4.1375,
+       49.0678
+      ],
+      [
+       3.8551,
+       48.7792
+      ],
+      [
+       3.576,
+       48.4899
+      ],
+      [
+       3.3,
+       48.2
+      ],
+      [
+       2.8346,
+       48.1029
+      ],
+      [
+       2.3709,
+       48.0039
+      ],
+      [
+       1.909,
+       47.903
+      ],
+      [
+       2.074,
+       47.6292
+      ],
+      [
+       2.2374,
+       47.3552
+      ],
+      [
+       2.399,
+       47.081
+      ]
+     ]
+    },
+    "cenabum": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "avaricum": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "revolt52": {
+     "active": true,
+     "area": [
+      [
+       3.469,
+       45.5858
+      ],
+      [
+       3.3172,
+       45.4741
+      ],
+      [
+       3.1033,
+       45.4386
+      ],
+      [
+       2.8963,
+       45.4908
+      ],
+      [
+       2.7961,
+       45.567
+      ],
+      [
+       1.5113,
+       47.8624
+      ],
+      [
+       1.5233,
+       47.9807
+      ],
+      [
+       1.9557,
+       48.9332
+      ],
+      [
+       2.0334,
+       49.0274
+      ],
+      [
+       2.2377,
+       49.1139
+      ],
+      [
+       2.4811,
+       49.1093
+      ],
+      [
+       2.6221,
+       49.0549
+      ],
+      [
+       4.7753,
+       47.7329
+      ],
+      [
+       4.887,
+       47.605
+      ],
+      [
+       4.8526,
+       47.4106
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "gergovia",
+   "title": "Defeat at Gergovia",
+   "time": "Early summer 52 BC",
+   "narrative": "After resting his men at Avaricum until early June, Caesar followed Vercingetorix to Gergovia, the Arvernian capital, as the weather warmed and fodder grew, and took ground near the town. What followed is unclear: he says he sounded a retreat after a hill was taken, but the legions assaulted the town itself and, greatly outnumbered, were beaten. Caesar claims 700 dead including 46 centurions; the real toll was likely higher. More Gallic tribes joined Vercingetorix, while numerous Germanic tribes sided with Rome.",
+   "positions": {
+    "caesar": {
+     "at": [
+      3.060608,
+      45.73498
+     ]
+    },
+    "vercingetorix": {
+     "at": [
+      3.176514,
+      45.716993
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caesar",
+     "type": "march",
+     "path": [
+      [
+       2.399,
+       47.081
+      ],
+      [
+       2.8,
+       46.4
+      ],
+      [
+       3.060608,
+       45.73498
+      ]
+     ]
+    },
+    {
+     "unit": "vercingetorix",
+     "type": "march",
+     "path": [
+      [
+       2.597099,
+       47.036034
+      ],
+      [
+       3.176514,
+       45.716993
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -52,
+    "month": 6,
+    "end": {
+     "year": -52,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     46.3
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Battle of Gergovia",
+     "wikidata": "Q280868",
+     "role": "Roman defeat"
+    },
+    {
+     "name": "Vercingetorix",
+     "wikidata": "Q178953"
+    }
+   ],
+   "features": {
+    "gergovia": {
+     "active": true,
+     "state": "held"
+    },
+    "avaricum": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "alesia",
+   "title": "The siege of Alesia",
+   "time": "September 52 BC",
+   "narrative": "Vercingetorix withdrew to the Mandubian oppidum of Alesia with perhaps 70,000 to 100,000 men, hoping to trap the Romans between his garrison and a relief army. Caesar did not assault; he built roughly 40 km of siege lines facing both ways, with trenches, a moat, towers and traps. The relief army arrived and, with the defenders, failed to break the lines. The relievers melted away and Vercingetorix surrendered; he was held six years and garrotted in Rome in 46 BC.",
+   "positions": {
+    "caesar": {
+     "at": [
+      4.533303,
+      47.514517
+     ]
+    },
+    "vercingetorix": {
+     "at": [
+      4.5,
+      47.537
+     ]
+    },
+    "relief": {
+     "at": [
+      4.433395,
+      47.52351
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caesar",
+     "type": "march",
+     "path": [
+      [
+       3.060608,
+       45.73498
+      ],
+      [
+       2.9,
+       46.5
+      ],
+      [
+       3.7,
+       46.7
+      ],
+      [
+       4.533303,
+       47.514517
+      ]
+     ]
+    },
+    {
+     "unit": "vercingetorix",
+     "type": "march",
+     "path": [
+      [
+       3.176514,
+       45.716993
+      ],
+      [
+       3.7,
+       46.6
+      ],
+      [
+       4.5,
+       47.537
+      ]
+     ]
+    },
+    {
+     "unit": "relief",
+     "type": "attack",
+     "path": [
+      [
+       4.10037,
+       47.267204
+      ],
+      [
+       4.433395,
+       47.52351
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -52,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     4.47,
+     47.5
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Siege of Alesia",
+     "wikidata": "Q131386",
+     "role": "decisive siege"
+    },
+    {
+     "name": "Vercingetorix",
+     "wikidata": "Q178953",
+     "role": "surrendered"
+    },
+    {
+     "name": "Gauls",
+     "wikidata": "Q273854",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       6.147,
+       46.202
+      ],
+      [
+       5.7147,
+       46.203
+      ],
+      [
+       5.2823,
+       46.2023
+      ],
+      [
+       4.85,
+       46.2
+      ],
+      [
+       4.7255,
+       46.4001
+      ],
+      [
+       4.6,
+       46.6
+      ],
+      [
+       4.3173,
+       46.7589
+      ],
+      [
+       4.033,
+       46.917
+      ],
+      [
+       4.4554,
+       46.9129
+      ],
+      [
+       4.8778,
+       46.9072
+      ],
+      [
+       5.3,
+       46.9
+      ],
+      [
+       5.6609,
+       47.0696
+      ],
+      [
+       6.024,
+       47.238
+      ],
+      [
+       6.3801,
+       47.4264
+      ],
+      [
+       6.7388,
+       47.6138
+      ],
+      [
+       7.1,
+       47.8
+      ],
+      [
+       6.6852,
+       47.963
+      ],
+      [
+       6.2679,
+       48.1246
+      ],
+      [
+       5.8479,
+       48.2846
+      ],
+      [
+       5.4253,
+       48.4431
+      ],
+      [
+       5.0,
+       48.6
+      ],
+      [
+       4.6802,
+       48.8202
+      ],
+      [
+       4.3575,
+       49.0396
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       3.838,
+       49.5833
+      ],
+      [
+       3.6413,
+       49.9083
+      ],
+      [
+       3.442,
+       50.233
+      ],
+      [
+       3.2074,
+       49.9073
+      ],
+      [
+       2.976,
+       49.5812
+      ],
+      [
+       2.7477,
+       49.2545
+      ],
+      [
+       2.5224,
+       48.9275
+      ],
+      [
+       2.3,
+       48.6
+      ],
+      [
+       1.9349,
+       48.4223
+      ],
+      [
+       1.5724,
+       48.2434
+      ],
+      [
+       1.2124,
+       48.0634
+      ],
+      [
+       0.855,
+       47.8822
+      ],
+      [
+       0.5,
+       47.7
+      ],
+      [
+       0.0341,
+       47.6998
+      ],
+      [
+       -0.4319,
+       47.6977
+      ],
+      [
+       -0.8977,
+       47.6937
+      ],
+      [
+       -1.3635,
+       47.6879
+      ],
+      [
+       -1.8292,
+       47.6801
+      ],
+      [
+       -2.2947,
+       47.6705
+      ],
+      [
+       -2.76,
+       47.659
+      ],
+      [
+       -2.2937,
+       47.7818
+      ],
+      [
+       -1.8251,
+       47.9028
+      ],
+      [
+       -1.3544,
+       48.0218
+      ],
+      [
+       -0.8816,
+       48.1389
+      ],
+      [
+       -0.4065,
+       48.2541
+      ],
+      [
+       0.0706,
+       48.3672
+      ],
+      [
+       0.5498,
+       48.4784
+      ],
+      [
+       1.0312,
+       48.5877
+      ],
+      [
+       1.5146,
+       48.6948
+      ],
+      [
+       2.0,
+       48.8
+      ],
+      [
+       2.5045,
+       48.9178
+      ],
+      [
+       3.0113,
+       49.0335
+      ],
+      [
+       3.5205,
+       49.1469
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       4.3948,
+       49.4452
+      ],
+      [
+       4.7604,
+       49.6313
+      ],
+      [
+       5.1288,
+       49.8162
+      ],
+      [
+       5.5,
+       50.0
+      ],
+      [
+       5.9882,
+       50.1106
+      ],
+      [
+       6.4786,
+       50.2191
+      ],
+      [
+       6.9712,
+       50.3256
+      ],
+      [
+       7.466,
+       50.43
+      ],
+      [
+       6.9725,
+       50.4606
+      ],
+      [
+       6.4784,
+       50.4891
+      ],
+      [
+       5.9837,
+       50.5155
+      ],
+      [
+       5.4884,
+       50.5397
+      ],
+      [
+       4.9927,
+       50.5619
+      ],
+      [
+       4.4966,
+       50.582
+      ],
+      [
+       4.0,
+       50.6
+      ],
+      [
+       3.5235,
+       50.6291
+      ],
+      [
+       3.0464,
+       50.6563
+      ],
+      [
+       2.5687,
+       50.6815
+      ],
+      [
+       2.0906,
+       50.7047
+      ],
+      [
+       1.612,
+       50.726
+      ],
+      [
+       1.844,
+       50.4511
+      ],
+      [
+       2.0733,
+       50.1758
+      ],
+      [
+       2.3,
+       49.9
+      ],
+      [
+       2.6969,
+       50.0271
+      ],
+      [
+       3.0958,
+       50.1527
+      ],
+      [
+       3.4969,
+       50.2771
+      ],
+      [
+       3.9,
+       50.4
+      ],
+      [
+       4.3243,
+       50.4273
+      ],
+      [
+       4.7491,
+       50.4531
+      ],
+      [
+       5.1743,
+       50.4773
+      ],
+      [
+       5.6,
+       50.5
+      ],
+      [
+       5.3005,
+       50.215
+      ],
+      [
+       5.0046,
+       49.9293
+      ],
+      [
+       4.7121,
+       49.6429
+      ],
+      [
+       4.4231,
+       49.3557
+      ],
+      [
+       4.1375,
+       49.0678
+      ],
+      [
+       3.8551,
+       48.7792
+      ],
+      [
+       3.576,
+       48.4899
+      ],
+      [
+       3.3,
+       48.2
+      ],
+      [
+       2.8346,
+       48.1029
+      ],
+      [
+       2.3709,
+       48.0039
+      ],
+      [
+       1.909,
+       47.903
+      ],
+      [
+       2.074,
+       47.6292
+      ],
+      [
+       2.2374,
+       47.3552
+      ],
+      [
+       2.399,
+       47.081
+      ],
+      [
+       2.5338,
+       46.8542
+      ],
+      [
+       2.6675,
+       46.6272
+      ],
+      [
+       2.8,
+       46.4
+      ],
+      [
+       2.9092,
+       46.1694
+      ],
+      [
+       3.0176,
+       45.9388
+      ],
+      [
+       3.125,
+       45.708
+      ],
+      [
+       3.3144,
+       46.039
+      ],
+      [
+       3.506,
+       46.3697
+      ],
+      [
+       3.7,
+       46.7
+      ],
+      [
+       3.9639,
+       46.9796
+      ],
+      [
+       4.2305,
+       47.2586
+      ],
+      [
+       4.5,
+       47.537
+      ]
+     ]
+    },
+    "alesia": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "gergovia": {
+     "state": "abandoned"
+    }
+   }
+  },
+  {
+   "id": "mopping",
+   "title": "Pacifying the last Gauls",
+   "time": "51-50 BC",
+   "narrative": "With the coalition broken, Caesar wintered his legions across the defeated tribes and sent troops to guard the loyal Remi. In 51 BC the legions campaigned among the Belgae, while in the south-west Drappes and Lucterius held the Cadurci oppidum of Uxellodunum. Caninius Rebilus tunnelled to its spring and cut the water; the defenders surrendered, and Caesar had their hands cut off. Little fighting took place in 50 BC, and the legions were pulled out as civil war neared. Gaul was made into Roman provinces only under Augustus in 27 BC.",
+   "positions": {
+    "vercingetorix": {
+     "state": "hidden"
+    },
+    "relief": {
+     "state": "hidden"
+    },
+    "caesar": {
+     "at": [
+      4.033,
+      46.917
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caesar",
+     "type": "march",
+     "path": [
+      [
+       4.533303,
+       47.514517
+      ],
+      [
+       4.6,
+       47.1
+      ],
+      [
+       4.033,
+       46.917
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -51,
+    "month": 1,
+    "end": {
+     "year": -50,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     2.5,
+     46.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "show": true
+    },
+    {
+     "name": "Gauls",
+     "wikidata": "Q273854",
+     "show": true
+    },
+    {
+     "name": "Julius Caesar",
+     "wikidata": "Q1048"
+    }
+   ],
+   "features": {
+    "gaul50": {
+     "active": true,
+     "area": [
+      [
+       3.105,
+       42.8319
+      ],
+      [
+       -1.5076,
+       43.1362
+      ],
+      [
+       -1.8316,
+       43.2464
+      ],
+      [
+       -1.9587,
+       43.4209
+      ],
+      [
+       -3.2882,
+       47.7135
+      ],
+      [
+       -3.1626,
+       47.896
+      ],
+      [
+       1.3657,
+       51.0504
+      ],
+      [
+       7.1597,
+       51.2751
+      ],
+      [
+       7.4185,
+       51.1532
+      ],
+      [
+       7.5258,
+       50.8942
+      ],
+      [
+       6.6634,
+       46.1625
+      ],
+      [
+       5.9062,
+       43.395
+      ],
+      [
+       5.7959,
+       43.2748
+      ],
+      [
+       5.5341,
+       43.1759
+      ]
+     ]
+    },
+    "revolt52": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

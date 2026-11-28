@@ -1,0 +1,2209 @@
+{
+ "schema": 3,
+ "slug": "battle-of-britain",
+ "kind": "campaign",
+ "entity": {
+  "name": "Battle of Britain",
+  "wikidata": "Q154720"
+ },
+ "title": "Battle of Britain, 1940",
+ "date_label": "June – October 1940",
+ "year": 1940,
+ "period": {
+  "start": {
+   "year": 1940,
+   "month": 6
+  },
+  "end": {
+   "year": 1940,
+   "month": 10
+  }
+ },
+ "camera": {
+  "center": [
+   0.0,
+   52.0
+  ],
+  "zoom": 5.0
+ },
+ "intro": "After the fall of France in 1940 Britain faced the threat of invasion by sea. The German leadership's main aim was to force a negotiated peace, with invasion as a last resort, and an invasion required command of the air over southern England. The Luftwaffe's three air fleets, facing Britain from Norway to northern France, set about it in stages: nuisance raids and attacks on Channel convoys, a drive against radar stations and airfields in August, and from 7 September the bombing of London. RAF Fighter Command under Dowding, with Park's 11 Group in the south-east, fought over home ground with radar and ground control. The British count 10 July to 31 October as the battle's span.",
+ "outcome": "British victory: the RAF was not destroyed, Operation Sea Lion was postponed, and the Luftwaffe turned to the night Blitz.",
+ "uncertainty": "Phase dates are not firm; the sources note that operations merged almost insensibly. Raid tracks, German base areas (Luftflotte 5 in Norway and Denmark), the radar-chain area, the sector-airfield area, the Channel convoy waters and the bombed-city areas are reconstructed and conjectural. Aircraft formations are schematic, not order of battle. How close the airfield attacks of 24 August – 6 September came to breaking Fighter Command is disputed: Bungay, Dye and Overy judge the damage limited, while Wood and Dempster and the official historian Denis Richards saw a critical loss of pilots and aircraft. The 24 August bombing of London's East End is debated: some historians see an accident, others see three separate drops. The Graveney Marsh point is approximate.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Britain: RAF and defended areas",
+   "style": "fill"
+  },
+  {
+   "swatch": "#475569",
+   "label": "German raids and bombed areas",
+   "style": "fill"
+  },
+  {
+   "swatch": "#475569",
+   "label": "Raid track (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Britain — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Britain",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "uk",
+   "name": "Britain",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United Kingdom",
+    "wikidata": "Q145"
+   }
+  },
+  {
+   "id": "de",
+   "name": "Germany",
+   "color": "#475569",
+   "polity": {
+    "name": "Nazi Germany",
+    "wikidata": "Q7318"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "l2",
+   "side": "de",
+   "kind": "group",
+   "label": "Luftflotte 2 (Kesselring)"
+  },
+  {
+   "id": "l3",
+   "side": "de",
+   "kind": "group",
+   "label": "Luftflotte 3 (Sperrle)"
+  },
+  {
+   "id": "l5",
+   "side": "de",
+   "kind": "group",
+   "label": "Luftflotte 5 (Norway)"
+  },
+  {
+   "id": "rafg",
+   "side": "uk",
+   "kind": "group",
+   "label": "RAF 11 Group fighters"
+  }
+ ],
+ "features": [
+  {
+   "id": "london",
+   "kind": "city",
+   "label": "London",
+   "at": [
+    -0.128,
+    51.507
+   ],
+   "active": false,
+   "entity": {
+    "name": "London"
+   }
+  },
+  {
+   "id": "dover",
+   "kind": "port",
+   "label": "Dover",
+   "at": [
+    1.313,
+    51.125
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dover"
+   }
+  },
+  {
+   "id": "portsmouth",
+   "kind": "port",
+   "label": "Portsmouth",
+   "at": [
+    -1.091,
+    50.8
+   ],
+   "active": false,
+   "entity": {
+    "name": "Portsmouth",
+    "wikidata": "Q72259"
+   }
+  },
+  {
+   "id": "calais",
+   "kind": "port",
+   "label": "Calais (German base area)",
+   "at": [
+    1.854,
+    50.952
+   ],
+   "active": false,
+   "entity": {
+    "name": "Calais"
+   }
+  },
+  {
+   "id": "cherbourg",
+   "kind": "port",
+   "label": "Cherbourg (German base area)",
+   "at": [
+    -1.625,
+    49.643
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cherbourg"
+   }
+  },
+  {
+   "id": "stavanger",
+   "kind": "port",
+   "label": "Norway (Luftflotte 5 base area)",
+   "at": [
+    5.73,
+    58.97
+   ],
+   "active": false,
+   "entity": {
+    "name": "Stavanger"
+   }
+  },
+  {
+   "id": "bristol",
+   "kind": "city",
+   "label": "Bristol",
+   "at": [
+    -2.597,
+    51.454
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bristol"
+   }
+  },
+  {
+   "id": "birmingham",
+   "kind": "city",
+   "label": "Birmingham",
+   "at": [
+    -1.903,
+    52.48
+   ],
+   "active": false,
+   "entity": {
+    "name": "Birmingham"
+   }
+  },
+  {
+   "id": "hull",
+   "kind": "port",
+   "label": "Hull",
+   "at": [
+    -0.34,
+    53.744
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hull"
+   }
+  },
+  {
+   "id": "manston",
+   "kind": "site",
+   "label": "RAF Manston",
+   "at": [
+    1.37,
+    51.346
+   ],
+   "entity": {
+    "name": "RAF Manston"
+   },
+   "active": false
+  },
+  {
+   "id": "hawkinge",
+   "kind": "site",
+   "label": "RAF Hawkinge",
+   "at": [
+    1.164,
+    51.115
+   ],
+   "entity": {
+    "name": "RAF Hawkinge"
+   },
+   "active": false
+  },
+  {
+   "id": "biggin",
+   "kind": "site",
+   "label": "RAF Biggin Hill",
+   "at": [
+    0.029,
+    51.332
+   ],
+   "entity": {
+    "name": "RAF Biggin Hill"
+   },
+   "active": false
+  },
+  {
+   "id": "hornchurch",
+   "kind": "site",
+   "label": "RAF Hornchurch",
+   "at": [
+    0.218,
+    51.554
+   ],
+   "entity": {
+    "name": "RAF Hornchurch"
+   },
+   "active": false
+  },
+  {
+   "id": "northweald",
+   "kind": "site",
+   "label": "RAF North Weald",
+   "at": [
+    0.168,
+    51.717
+   ],
+   "entity": {
+    "name": "RAF North Weald"
+   },
+   "active": false
+  },
+  {
+   "id": "kenley",
+   "kind": "site",
+   "label": "RAF Kenley",
+   "at": [
+    -0.1,
+    51.303
+   ],
+   "entity": {
+    "name": "RAF Kenley"
+   },
+   "active": false
+  },
+  {
+   "id": "croydon",
+   "kind": "site",
+   "label": "Croydon airfield",
+   "at": [
+    -0.118,
+    51.356
+   ],
+   "entity": {
+    "name": "Croydon Airport"
+   },
+   "active": false
+  },
+  {
+   "id": "eastchurch",
+   "kind": "site",
+   "label": "RAF Eastchurch",
+   "at": [
+    0.856,
+    51.395
+   ],
+   "entity": {
+    "name": "RAF Eastchurch"
+   },
+   "active": false
+  },
+  {
+   "id": "driffield",
+   "kind": "site",
+   "label": "RAF Great Driffield",
+   "at": [
+    -0.439,
+    54.005
+   ],
+   "entity": {
+    "name": "RAF Great Driffield"
+   },
+   "active": false
+  },
+  {
+   "id": "graveney",
+   "kind": "site",
+   "label": "Graveney Marsh (approx.)",
+   "at": [
+    0.93,
+    51.34
+   ],
+   "entity": {
+    "name": "Battle of Graveney Marsh"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "raids-l2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Luftflotte 2 raid tracks (reconstructed)",
+   "line": [
+    [
+     1.854,
+     50.952
+    ],
+    [
+     1.6,
+     51.2
+    ],
+    [
+     1.313,
+     51.125
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "raid-n",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Luftflotte 5 raid, 15 August (reconstructed)",
+   "line": [
+    [
+     5.73,
+     58.97
+    ],
+    [
+     5.3678,
+     58.6646
+    ],
+    [
+     5.0119,
+     58.3581
+    ],
+    [
+     4.6622,
+     58.0507
+    ],
+    [
+     4.3184,
+     57.7423
+    ],
+    [
+     3.9804,
+     57.4331
+    ],
+    [
+     3.6481,
+     57.1229
+    ],
+    [
+     3.3214,
+     56.8119
+    ],
+    [
+     3.0,
+     56.5
+    ],
+    [
+     2.5892,
+     56.2426
+    ],
+    [
+     2.1839,
+     55.9839
+    ],
+    [
+     1.784,
+     55.7239
+    ],
+    [
+     1.3894,
+     55.4626
+    ],
+    [
+     1.0,
+     55.2
+    ],
+    [
+     0.7054,
+     54.9624
+    ],
+    [
+     0.4142,
+     54.7241
+    ],
+    [
+     0.1265,
+     54.485
+    ],
+    [
+     -0.1579,
+     54.2454
+    ],
+    [
+     -0.439,
+     54.005
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "channel",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Channel convoy waters",
+   "area": [
+    [
+     -0.9613,
+     50.2313
+    ],
+    [
+     -1.1876,
+     50.2582
+    ],
+    [
+     -1.3941,
+     50.4009
+    ],
+    [
+     -1.5179,
+     50.7995
+    ],
+    [
+     -1.4876,
+     50.9005
+    ],
+    [
+     -1.3371,
+     51.0207
+    ],
+    [
+     1.2292,
+     51.3896
+    ],
+    [
+     1.4754,
+     51.3749
+    ],
+    [
+     1.6677,
+     51.278
+    ],
+    [
+     1.7428,
+     51.1309
+    ],
+    [
+     1.7142,
+     51.0288
+    ],
+    [
+     1.3973,
+     50.5048
+    ],
+    [
+     1.2524,
+     50.3832
+    ],
+    [
+     1.0275,
+     50.3308
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "radar",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Radar chain, south and east coast",
+   "area": [
+    [
+     -1.1325,
+     50.4678
+    ],
+    [
+     -1.2555,
+     50.4643
+    ],
+    [
+     -1.3856,
+     50.5262
+    ],
+    [
+     -1.4152,
+     50.6023
+    ],
+    [
+     -1.3449,
+     50.6955
+    ],
+    [
+     1.2785,
+     52.1126
+    ],
+    [
+     1.4379,
+     52.1434
+    ],
+    [
+     1.5863,
+     52.0963
+    ],
+    [
+     1.6375,
+     51.9987
+    ],
+    [
+     1.5273,
+     51.1149
+    ],
+    [
+     1.4515,
+     51.022
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "uk"
+  },
+  {
+   "id": "night-raids",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Cities bombed at night",
+   "area": [
+    [
+     -0.6042,
+     50.5381
+    ],
+    [
+     -0.8954,
+     50.4148
+    ],
+    [
+     -1.3557,
+     50.4318
+    ],
+    [
+     -2.9584,
+     51.1183
+    ],
+    [
+     -3.1955,
+     51.2985
+    ],
+    [
+     -3.1997,
+     51.6064
+    ],
+    [
+     -2.5173,
+     52.6359
+    ],
+    [
+     -2.1742,
+     52.8498
+    ],
+    [
+     -1.8033,
+     52.8802
+    ],
+    [
+     -1.5664,
+     52.8294
+    ],
+    [
+     0.4611,
+     51.6797
+    ],
+    [
+     0.5156,
+     51.4511
+    ],
+    [
+     0.4336,
+     51.3044
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "sectors",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "11 Group airfields under attack",
+   "area": [
+    [
+     0.0335,
+     51.2241
+    ],
+    [
+     -0.2222,
+     51.2699
+    ],
+    [
+     -0.2813,
+     51.3207
+    ],
+    [
+     -0.2905,
+     51.3626
+    ],
+    [
+     0.0117,
+     51.7648
+    ],
+    [
+     0.0806,
+     51.8104
+    ],
+    [
+     0.1447,
+     51.824
+    ],
+    [
+     0.2443,
+     51.814
+    ],
+    [
+     1.4482,
+     51.4422
+    ],
+    [
+     1.5192,
+     51.4005
+    ],
+    [
+     1.5409,
+     51.362
+    ],
+    [
+     1.5113,
+     51.284
+    ],
+    [
+     1.4039,
+     51.2402
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "uk"
+  },
+  {
+   "id": "docks",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "London docks and East End",
+   "area": [
+    [
+     0.3112,
+     51.5335
+    ],
+    [
+     0.3568,
+     51.5208
+    ],
+    [
+     0.3864,
+     51.4842
+    ],
+    [
+     0.3662,
+     51.4452
+    ],
+    [
+     0.3079,
+     51.4263
+    ],
+    [
+     -0.1529,
+     51.4553
+    ],
+    [
+     -0.1945,
+     51.4724
+    ],
+    [
+     -0.2141,
+     51.5008
+    ],
+    [
+     -0.1964,
+     51.5402
+    ],
+    [
+     -0.1394,
+     51.5605
+    ],
+    [
+     0.0609,
+     51.5535
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  }
+ ],
+ "steps": [
+  {
+   "id": "nuisance",
+   "title": "Nuisance raids and the Channel convoys",
+   "time": "June – July 1940",
+   "narrative": "With France beaten, the Luftwaffe reorganised and set up bases along the coast. From the night of 5/6 June it began small raids, called Störangriffe, often by only a few aircraft, partly to train crews and test the defences. The first large-scale attack came on the night of 18/19 June, when small raids scattered between Yorkshire and Kent involved 100 bombers in all. On 1 July the first daylight raids fell on Hull and on Wick. From 4 July the Kanalkampf began: running fights over the coastal convoys in the Channel, where RAF fighters were stretched thin and the German escorts often held the height.",
+   "positions": {
+    "l2": {
+     "at": [
+      1.313,
+      51.125
+     ]
+    },
+    "rafg": {
+     "at": [
+      1.37,
+      51.346
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "l2",
+     "type": "attack",
+     "path": [
+      [
+       1.854,
+       50.952
+      ],
+      [
+       1.6,
+       51.2
+      ],
+      [
+       1.313,
+       51.125
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 6,
+    "end": {
+     "year": 1940,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     0.0,
+     51.3
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Kanalkampf",
+     "wikidata": "Q16821007",
+     "role": "Channel convoy battles"
+    },
+    {
+     "name": "Luftwaffe",
+     "wikidata": "Q2564009",
+     "role": "German air force"
+    }
+   ],
+   "features": {
+    "raids-l2": {
+     "active": true,
+     "line": [
+      [
+       1.854,
+       50.952
+      ],
+      [
+       1.6,
+       51.2
+      ],
+      [
+       1.313,
+       51.125
+      ]
+     ]
+    },
+    "channel": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       -0.9613,
+       50.2313
+      ],
+      [
+       -1.2537,
+       50.2841
+      ],
+      [
+       -1.3941,
+       50.4009
+      ],
+      [
+       -1.5179,
+       50.7995
+      ],
+      [
+       -1.4876,
+       50.9005
+      ],
+      [
+       -1.3371,
+       51.0207
+      ],
+      [
+       1.2292,
+       51.3896
+      ],
+      [
+       1.4754,
+       51.3749
+      ],
+      [
+       1.6677,
+       51.278
+      ],
+      [
+       1.7428,
+       51.1309
+      ],
+      [
+       1.7142,
+       51.0288
+      ],
+      [
+       1.3973,
+       50.5048
+      ],
+      [
+       1.2524,
+       50.3832
+      ],
+      [
+       1.0275,
+       50.3308
+      ]
+     ]
+    },
+    "dover": {
+     "active": true
+    },
+    "london": {
+     "active": true
+    },
+    "portsmouth": {
+     "active": true
+    },
+    "calais": {
+     "active": true
+    },
+    "cherbourg": {
+     "active": true
+    },
+    "hull": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "convoy",
+   "title": "Convoys driven from the Channel",
+   "time": "25 July – 8 August 1940",
+   "narrative": "The Channel convoys became a running loss. On 25 July a coal convoy and its destroyer escort suffered so badly from Stuka dive bombers that the Admiralty chose to send ships by night. On 8 August a convoy of twenty ships was attacked repeatedly: four were sunk, six badly damaged and only four reached their destination. The RAF lost 19 fighters that day and shot down 31 German aircraft. The Navy then cancelled all further convoys through the Channel, and the cargo went by rail.",
+   "positions": {
+    "l2": {
+     "at": [
+      1.02642,
+      50.855204
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "l2",
+     "type": "attack",
+     "path": [
+      [
+       1.313,
+       51.125
+      ],
+      [
+       1.02642,
+       50.855204
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      0.453261,
+      50.495476
+     ],
+     "text": "8 Aug: convoy loses four ships sunk",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 7,
+    "day": 25,
+    "end": {
+     "year": 1940,
+     "month": 8,
+     "day": 8
+    }
+   },
+   "camera": {
+    "center": [
+     0.5,
+     50.9
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Kanalkampf",
+     "wikidata": "Q16821007",
+     "role": "Channel convoy battles"
+    },
+    {
+     "name": "Royal Navy",
+     "wikidata": "Q172771",
+     "role": "convoy escorts"
+    }
+   ],
+   "features": {
+    "channel": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "eagle",
+   "title": "Eagle Day and the radar chain",
+   "time": "12 – 13 August 1940",
+   "narrative": "On 12 August the specialist unit Erprobungsgruppe 210 attacked four radar stations. Three went off the air briefly but were working again within six hours, and the Germans did not follow up or strike the telephone lines and power supplies behind them. Poor weather had delayed Adlertag, Eagle Day, to 13 August. It opened with attacks on coastal fields used as forward landing grounds and satellite airfields including Manston and Hawkinge. As the week went on, the raids moved inland and onto the radar chain again.",
+   "positions": {
+    "l2": {
+     "at": [
+      1.164,
+      51.115
+     ]
+    },
+    "l3": {
+     "at": [
+      -1.625,
+      49.643
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "l2",
+     "type": "attack",
+     "path": [
+      [
+       1.02642,
+       50.855204
+      ],
+      [
+       1.313,
+       51.125
+      ],
+      [
+       1.164,
+       51.115
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 8,
+    "day": 12,
+    "end": {
+     "year": 1940,
+     "month": 8,
+     "day": 13
+    }
+   },
+   "camera": {
+    "center": [
+     0.6,
+     51.2
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Adlertag",
+     "wikidata": "Q2057725",
+     "role": "Eagle Day, 13 August"
+    },
+    {
+     "name": "RAF Fighter Command",
+     "wikidata": "Q657723",
+     "role": "defending command"
+    },
+    {
+     "name": "Hugh Dowding",
+     "wikidata": "Q263128",
+     "role": "head of Fighter Command"
+    },
+    {
+     "name": "Albert Kesselring",
+     "wikidata": "Q57134",
+     "role": "commanded Luftflotte 2"
+    }
+   ],
+   "features": {
+    "radar": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       -1.1325,
+       50.4678
+      ],
+      [
+       -1.2526,
+       50.4638
+      ],
+      [
+       -1.382,
+       50.5224
+      ],
+      [
+       -1.4155,
+       50.5959
+      ],
+      [
+       -1.3806,
+       50.6692
+      ],
+      [
+       0.748,
+       51.9971
+      ],
+      [
+       1.391,
+       52.1428
+      ],
+      [
+       1.4769,
+       52.1391
+      ],
+      [
+       1.5851,
+       52.0971
+      ],
+      [
+       1.6375,
+       51.9987
+      ],
+      [
+       1.5273,
+       51.1149
+      ],
+      [
+       1.4515,
+       51.0219
+      ]
+     ]
+    },
+    "manston": {
+     "active": true,
+     "state": "contested"
+    },
+    "hawkinge": {
+     "active": true,
+     "state": "contested"
+    },
+    "channel": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "greatest",
+   "title": "The Greatest Day: the north attacked",
+   "time": "15 August 1940",
+   "narrative": "On 15 August the Luftwaffe flew the largest number of sorties of the whole campaign. Luftflotte 5 attacked the north of England from Denmark and Norway, believing Fighter Command to be concentrated in the south. The raiders met unexpectedly strong resistance. The Bf 109 could not reach from Norway, so the bombers were poorly escorted. Of 115 bombers and 35 fighters sent, 75 aircraft were destroyed and many more damaged beyond repair. Luftflotte 5 did not appear in strength again. Croydon was also bombed in error that afternoon instead of Kenley.",
+   "positions": {
+    "l5": {
+     "at": [
+      -0.439,
+      54.005
+     ]
+    },
+    "l2": {
+     "at": [
+      -0.118,
+      51.356
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "l5",
+     "type": "attack",
+     "path": [
+      [
+       5.73,
+       58.97
+      ],
+      [
+       3.0,
+       56.5
+      ],
+      [
+       1.0,
+       55.2
+      ],
+      [
+       -0.439,
+       54.005
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "l2",
+     "type": "attack",
+     "path": [
+      [
+       1.164,
+       51.115
+      ],
+      [
+       0.9,
+       51.2
+      ],
+      [
+       -0.118,
+       51.356
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 8,
+    "day": 15
+   },
+   "camera": {
+    "center": [
+     2.0,
+     54.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Luftwaffe",
+     "wikidata": "Q2564009",
+     "role": "Luftflotte 5 attacks the north"
+    }
+   ],
+   "features": {
+    "raid-n": {
+     "active": true,
+     "line": [
+      [
+       5.73,
+       58.97
+      ],
+      [
+       5.3678,
+       58.6646
+      ],
+      [
+       5.0119,
+       58.3581
+      ],
+      [
+       4.6622,
+       58.0507
+      ],
+      [
+       4.3184,
+       57.7423
+      ],
+      [
+       3.9804,
+       57.4331
+      ],
+      [
+       3.6481,
+       57.1229
+      ],
+      [
+       3.3214,
+       56.8119
+      ],
+      [
+       3.0,
+       56.5
+      ],
+      [
+       2.5892,
+       56.2426
+      ],
+      [
+       2.1839,
+       55.9839
+      ],
+      [
+       1.784,
+       55.7239
+      ],
+      [
+       1.3894,
+       55.4626
+      ],
+      [
+       1.0,
+       55.2
+      ],
+      [
+       0.7054,
+       54.9624
+      ],
+      [
+       0.4142,
+       54.7241
+      ],
+      [
+       0.1265,
+       54.485
+      ],
+      [
+       -0.1579,
+       54.2454
+      ],
+      [
+       -0.439,
+       54.005
+      ]
+     ]
+    },
+    "driffield": {
+     "active": true,
+     "state": "contested"
+    },
+    "stavanger": {
+     "active": true
+    },
+    "croydon": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "hardest",
+   "title": "The Hardest Day and a change of method",
+   "time": "18 August 1940",
+   "narrative": "The Hardest Day, 18 August, brought the greatest casualties to both sides. Afterwards exhaustion and weather quietened operations for most of a week while the Luftwaffe took stock. Göring withdrew the Ju 87 Stuka, which fighters had shown to be too vulnerable, and scaled back the Bf 110. He ordered more bomber escorts at the expense of free-hunting sweeps, moved the bulk of Luftflotte 3's Bf 109s to Kesselring's command in the Pas-de-Calais, and stopped the attacks on the radar chain, not realising how much the defence depended on it. Left with few fighters, Luftflotte 3 turned to night bombing.",
+   "positions": {
+    "l5": {
+     "state": "hidden"
+    },
+    "l2": {
+     "at": [
+      0.029,
+      51.242068
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "l2",
+     "type": "attack",
+     "path": [
+      [
+       -0.118,
+       51.356
+      ],
+      [
+       0.029,
+       51.242068
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 8,
+    "day": 18
+   },
+   "camera": {
+    "center": [
+     0.3,
+     51.1
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Hermann Göring",
+     "wikidata": "Q47906",
+     "role": "Reichsmarschall"
+    },
+    {
+     "name": "Hugo Sperrle",
+     "wikidata": "Q58651",
+     "role": "commanded Luftflotte 3"
+    },
+    {
+     "name": "Air Fleet 3",
+     "wikidata": "Q699837",
+     "role": "Luftflotte 3, turned to night raids"
+    }
+   ],
+   "features": {
+    "radar": {
+     "state": "recovered"
+    },
+    "raid-n": {
+     "active": false
+    },
+    "driffield": {
+     "active": false
+    },
+    "stavanger": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "cities",
+   "title": "Night raids on ports and factories",
+   "time": "19 – 24 August 1940",
+   "narrative": "On 19 August Göring ordered attacks on aircraft factories, and heavy night bombing fell on ports and industrial cities. Raids hit Aberdeen, Bristol and South Wales, and the Filton aircraft works near Bristol lost output when Ju 88s dropped over 16 tons of bombs. On 23/24 August more than 200 bombers raided the Fort Dunlop tyre factory in Birmingham. On 24 August the largest raid so far killed 100 people in Portsmouth, and that night bombs fell on London's East End, perhaps by accident. The RAF sent 81 bombers against Berlin the next night.",
+   "positions": {
+    "l3": {
+     "at": [
+      -2.597,
+      51.454
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "l3",
+     "type": "attack",
+     "path": [
+      [
+       -1.625,
+       49.643
+      ],
+      [
+       -2.0,
+       50.7
+      ],
+      [
+       -2.3,
+       51.1
+      ],
+      [
+       -2.597,
+       51.454
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 8,
+    "day": 19,
+    "end": {
+     "year": 1940,
+     "month": 8,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     -1.5,
+     52.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Air Fleet 3",
+     "wikidata": "Q699837",
+     "role": "night raids on cities"
+    },
+    {
+     "name": "Portsmouth",
+     "wikidata": "Q72259",
+     "role": "raid killed 100 on 24 August"
+    }
+   ],
+   "features": {
+    "night-raids": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       -0.6042,
+       50.5381
+      ],
+      [
+       -0.8954,
+       50.4148
+      ],
+      [
+       -1.3557,
+       50.4318
+      ],
+      [
+       -2.9584,
+       51.1183
+      ],
+      [
+       -3.1955,
+       51.2985
+      ],
+      [
+       -3.1997,
+       51.6064
+      ],
+      [
+       -2.5173,
+       52.6359
+      ],
+      [
+       -2.1742,
+       52.8498
+      ],
+      [
+       -1.8033,
+       52.8802
+      ],
+      [
+       -1.5664,
+       52.8294
+      ],
+      [
+       0.4611,
+       51.6797
+      ],
+      [
+       0.5156,
+       51.4511
+      ],
+      [
+       0.4336,
+       51.3044
+      ]
+     ]
+    },
+    "bristol": {
+     "active": true,
+     "state": "disrupted"
+    },
+    "birmingham": {
+     "active": true,
+     "state": "disrupted"
+    },
+    "portsmouth": {
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "airfields",
+   "title": "The fight over the sector stations",
+   "time": "24 August – 6 September 1940",
+   "narrative": "From 24 August the battle was chiefly Kesselring's Luftflotte 2 against Park's 11 Group. Of 33 heavy attacks in two weeks, 24 fell on airfields. Biggin Hill and Hornchurch were hit four times each, Debden and North Weald twice, and Croydon, Gravesend, Rochford, Hawkinge and Manston in strength. Eastchurch was bombed at least seven times in the belief that it served Fighter Command. How much harm the raids did is disputed: by Dowding's account only one sector station, Biggin Hill, was shut down, for two hours, while Wood and Dempster saw these weeks as a real danger. Fleet Air Arm volunteers and fresh Czechoslovak and Polish squadrons helped replace losses.",
+   "positions": {
+    "l2": {
+     "at": [
+      0.218,
+      51.554
+     ]
+    },
+    "rafg": {
+     "at": [
+      0.029,
+      51.332
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "l2",
+     "type": "attack",
+     "path": [
+      [
+       0.029,
+       51.242068
+      ],
+      [
+       1.4,
+       51.2
+      ],
+      [
+       0.7,
+       51.35
+      ],
+      [
+       0.218,
+       51.554
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "rafg",
+     "type": "march",
+     "path": [
+      [
+       1.37,
+       51.346
+      ],
+      [
+       0.029,
+       51.332
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 8,
+    "day": 24,
+    "end": {
+     "year": 1940,
+     "month": 9,
+     "day": 6
+    }
+   },
+   "camera": {
+    "center": [
+     0.3,
+     51.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Keith Park",
+     "wikidata": "Q963245",
+     "role": "commanded 11 Group"
+    },
+    {
+     "name": "Albert Kesselring",
+     "wikidata": "Q57134",
+     "role": "Luftflotte 2"
+    },
+    {
+     "name": "RAF Fighter Command",
+     "wikidata": "Q657723",
+     "role": "defending command"
+    }
+   ],
+   "features": {
+    "night-raids": {
+     "active": false
+    },
+    "bristol": {
+     "active": false
+    },
+    "birmingham": {
+     "active": false
+    },
+    "biggin": {
+     "active": true,
+     "state": "contested"
+    },
+    "hornchurch": {
+     "active": true,
+     "state": "contested"
+    },
+    "northweald": {
+     "active": true,
+     "state": "contested"
+    },
+    "croydon": {
+     "active": true,
+     "state": "contested"
+    },
+    "eastchurch": {
+     "active": true,
+     "state": "contested"
+    },
+    "sectors": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       0.0335,
+       51.2241
+      ],
+      [
+       -0.2222,
+       51.2699
+      ],
+      [
+       -0.2813,
+       51.3207
+      ],
+      [
+       -0.2905,
+       51.3626
+      ],
+      [
+       0.0117,
+       51.7648
+      ],
+      [
+       0.0806,
+       51.8104
+      ],
+      [
+       0.1447,
+       51.824
+      ],
+      [
+       0.2443,
+       51.814
+      ],
+      [
+       1.4482,
+       51.4422
+      ],
+      [
+       1.5192,
+       51.4005
+      ],
+      [
+       1.5409,
+       51.362
+      ],
+      [
+       1.5113,
+       51.284
+      ],
+      [
+       1.4039,
+       51.2402
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "london",
+   "title": "Seventh of September: London",
+   "time": "7 September 1940",
+   "narrative": "Raids on Berlin had led Hitler to lift his ban on bombing London on 30 August, and he presented the coming attacks as reprisals. On 7 September nearly 400 bombers and more than 600 fighters struck the docks of the East End by day and night. The RAF had expected airfield attacks and 11 Group rose in greater numbers than the Luftwaffe had expected. Leigh-Mallory's 12 Group flew its first official Big Wing, which took twenty minutes to form up and missed its intended target. The press in Germany reported a cloud of smoke from central London to the Thames mouth. The Blitz had begun, and the pause in airfield attacks let Fighter Command recover.",
+   "positions": {
+    "l3": {
+     "state": "hidden"
+    },
+    "l2": {
+     "at": [
+      -0.128,
+      51.507
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "l2",
+     "type": "attack",
+     "path": [
+      [
+       0.218,
+       51.554
+      ],
+      [
+       1.4,
+       51.2
+      ],
+      [
+       0.7,
+       51.35
+      ],
+      [
+       0.3,
+       51.45
+      ],
+      [
+       -0.128,
+       51.507
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 9,
+    "day": 7
+   },
+   "camera": {
+    "center": [
+     0.4,
+     51.5
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "The Blitz",
+     "wikidata": "Q6900329",
+     "role": "bombing of British cities",
+     "show": false
+    },
+    {
+     "name": "Luftwaffe",
+     "wikidata": "Q2564009",
+     "role": "attacking London"
+    },
+    {
+     "name": "Trafford Leigh-Mallory",
+     "wikidata": "Q503384",
+     "role": "12 Group, first official Big Wing"
+    }
+   ],
+   "features": {
+    "sectors": {
+     "state": "recovered"
+    },
+    "docks": {
+     "active": true,
+     "state": "burning",
+     "area": [
+      [
+       0.1204,
+       51.3976
+      ],
+      [
+       0.0677,
+       51.4
+      ],
+      [
+       -0.1756,
+       51.4619
+      ],
+      [
+       -0.2132,
+       51.4972
+      ],
+      [
+       -0.1984,
+       51.5385
+      ],
+      [
+       -0.1401,
+       51.5604
+      ],
+      [
+       0.0556,
+       51.5538
+      ],
+      [
+       0.3112,
+       51.5335
+      ],
+      [
+       0.3691,
+       51.5125
+      ],
+      [
+       0.3857,
+       51.4721
+      ],
+      [
+       0.3511,
+       51.4364
+      ]
+     ]
+    },
+    "london": {
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "bbd",
+   "title": "Battle of Britain Day",
+   "time": "15 September 1940",
+   "narrative": "The greater distance to London was the Luftwaffe's most damaging problem: the Bf 109 escorts arrived with only about ten minutes of flying time before they had to turn for home, leaving the bombers undefended. On 15 September Park's 11 Group sent up every aircraft it had and threw back two huge waves of German attacks. Sixty German and twenty-six RAF aircraft were shot down. The day is remembered as the climax of the battle and is commemorated as Battle of Britain Day. Two days later Hitler postponed preparations for the invasion, Operation Sea Lion.",
+   "positions": {
+    "l2": {
+     "at": [
+      0.449952,
+      51.417068
+     ]
+    },
+    "rafg": {
+     "at": [
+      -0.1,
+      51.303
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "l2",
+     "type": "retreat",
+     "path": [
+      [
+       -0.128,
+       51.507
+      ],
+      [
+       0.449952,
+       51.417068
+      ]
+     ]
+    },
+    {
+     "unit": "rafg",
+     "type": "march",
+     "path": [
+      [
+       0.029,
+       51.332
+      ],
+      [
+       -0.1,
+       51.303
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 9,
+    "day": 15
+   },
+   "camera": {
+    "center": [
+     0.8,
+     51.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Operation Sea Lion",
+     "wikidata": "Q153341",
+     "role": "invasion postponed 17 September"
+    },
+    {
+     "name": "Keith Park",
+     "wikidata": "Q963245",
+     "role": "11 Group"
+    }
+   ],
+   "features": {
+    "docks": {
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "night",
+   "title": "Night bombing and fighter-bomber raids",
+   "time": "mid-September – October 1940",
+   "narrative": "The last massive daylight attacks came on 15 September; a raid of 70 bombers on 18 September also suffered badly, and day raids were gradually phased out. Night raids, mostly on London, became the main weight of the campaign, and the night fighters lacked airborne radar to find the bombers in the dark. By day, small groups of Bf 109s carrying one bomb flew raids under large fighter screens, forcing the RAF to adopt standing high patrols. On 27 September a Ju 88 shot down in Kent led to the Battle of Graveney Marsh. On 13 October Hitler postponed Sealion until spring 1941. Bombing peaked in October and November.",
+   "positions": {
+    "l3": {
+     "at": [
+      -0.128,
+      51.507
+     ]
+    },
+    "l2": {
+     "at": [
+      1.854,
+      50.952
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "l3",
+     "type": "attack",
+     "path": [
+      [
+       -1.625,
+       49.643
+      ],
+      [
+       -1.4,
+       50.2
+      ],
+      [
+       -1.5,
+       51.2
+      ],
+      [
+       -0.128,
+       51.507
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "l2",
+     "type": "retreat",
+     "path": [
+      [
+       0.449952,
+       51.417068
+      ],
+      [
+       1.0,
+       51.3
+      ],
+      [
+       1.854,
+       50.952
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 9,
+    "day": 18,
+    "end": {
+     "year": 1940,
+     "month": 10,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     0.0,
+     51.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "The Blitz",
+     "wikidata": "Q6900329",
+     "role": "night bombing",
+     "show": false
+    },
+    {
+     "name": "Operation Sea Lion",
+     "wikidata": "Q153341",
+     "role": "postponed 13 October"
+    }
+   ],
+   "features": {
+    "night-raids": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       0.6049,
+       51.7118
+      ],
+      [
+       0.8163,
+       51.6347
+      ],
+      [
+       0.9329,
+       51.4477
+      ],
+      [
+       0.8616,
+       51.3022
+      ],
+      [
+       0.5989,
+       51.1874
+      ],
+      [
+       -0.2898,
+       51.2568
+      ],
+      [
+       -0.7366,
+       51.374
+      ],
+      [
+       -0.9257,
+       51.5473
+      ],
+      [
+       -0.8587,
+       51.7527
+      ],
+      [
+       -0.5736,
+       51.8659
+      ]
+     ]
+    },
+    "graveney": {
+     "active": true,
+     "state": "contested"
+    },
+    "london": {
+     "state": "burning"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,4245 @@
+{
+ "schema": 3,
+ "slug": "early-christianity",
+ "kind": "diffusion",
+ "entity": {
+  "name": "Early Christianity",
+  "wikidata": "Q51644"
+ },
+ "title": "Early Christianity, 30-325",
+ "date_label": "AD 30-325",
+ "year": 30,
+ "period": {
+  "start": {
+   "year": 30
+  },
+  "end": {
+   "year": 325
+  }
+ },
+ "camera": {
+  "center": [
+   25.0,
+   38.5
+  ],
+  "zoom": 3.8
+ },
+ "intro": "Early Christianity is the era from the first followers of Jesus in Jerusalem to the First Council of Nicaea in 325. It began among Jews in the Holy Land and spread first through the established Jewish centres of the eastern Mediterranean diaspora. Missionaries such as Paul, merchants travelling on business, and ordinary members who invited friends to house assemblies carried it to Antioch, Asia Minor, Greece and Rome. By the end of the first century it had reached Alexandria, and later it took root in Gaul, Carthage, Edessa and Armenia. It grew despite sporadic persecution. Letters, visits and shared texts held the scattered churches together. This map traces the spread by city and region.",
+ "outcome": "By 325 Christian communities stood from Gaul and Africa to Mesopotamia and Armenia, and bishops of the great cities met together at Nicaea.",
+ "uncertainty": "The start year of 30 is a round figure for the first followers; the source dates Jesus' death to about 33. Every route and spread region is reconstructed: the lines join named cities and say nothing of the actual paths, and the regions are hulls around cities, not measured areas. Paul's line joins the stops Acts names in order and leaves out his returns to Antioch and Jerusalem; its years are approximate: the first journey is traditionally dated 46-49, while the Cyprus visit is also put in 45. Exactly when Christians first appeared in Rome is difficult to determine, and the apostolic foundations claimed for churches such as Edessa and Armenia are traditions. The claim that Armenia was the first Christian kingdom relies, according to some scholars, on a source by Agathangelos that has recently been redated. Numbers, such as Hopkins's estimate of about 7,000 Christians by AD 100, are estimates.",
+ "legend": [
+  {
+   "swatch": "#7c3aed",
+   "label": "Spread of Christianity (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Missionary and connecting routes (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Early Christianity — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Early_Christianity",
+   "kind": "web"
+  },
+  {
+   "title": "Paul the Apostle — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "c",
+   "name": "Christian communities",
+   "color": "#7c3aed"
+  },
+  {
+   "id": "r",
+   "name": "Roman Empire",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Roman Empire",
+    "wikidata": "Q2277"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "church",
+   "side": "c",
+   "kind": "group",
+   "label": "First believers"
+  },
+  {
+   "id": "paul",
+   "side": "c",
+   "kind": "expedition",
+   "label": "Paul's mission"
+  },
+  {
+   "id": "mission",
+   "side": "c",
+   "kind": "group",
+   "label": "Missionaries and merchants"
+  },
+  {
+   "id": "prisoner",
+   "side": "c",
+   "kind": "expedition",
+   "label": "Paul, sent to Rome"
+  },
+  {
+   "id": "east",
+   "side": "c",
+   "kind": "group",
+   "label": "Mission to the east"
+  }
+ ],
+ "features": [
+  {
+   "id": "jerusalem",
+   "kind": "city",
+   "label": "Jerusalem",
+   "at": [
+    35.234,
+    31.777
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jerusalem",
+    "wikidata": "Q1218"
+   }
+  },
+  {
+   "id": "antioch",
+   "kind": "city",
+   "label": "Antioch",
+   "at": [
+    36.182,
+    36.205
+   ],
+   "active": false,
+   "entity": {
+    "name": "Antioch",
+    "wikidata": "Q200441"
+   }
+  },
+  {
+   "id": "damascus",
+   "kind": "city",
+   "label": "Damascus",
+   "at": [
+    36.292,
+    33.513
+   ],
+   "active": false,
+   "entity": {
+    "name": "Damascus",
+    "wikidata": "Q3766"
+   }
+  },
+  {
+   "id": "ephesus",
+   "kind": "city",
+   "label": "Ephesus",
+   "at": [
+    27.339,
+    37.94
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ephesus"
+   }
+  },
+  {
+   "id": "pisidia",
+   "kind": "city",
+   "label": "Pisidian Antioch",
+   "at": [
+    31.189,
+    38.306
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pisidian Antioch"
+   }
+  },
+  {
+   "id": "caesarea",
+   "kind": "port",
+   "label": "Caesarea",
+   "at": [
+    34.892,
+    32.502
+   ],
+   "active": false,
+   "entity": {
+    "name": "Caesarea Maritima"
+   }
+  },
+  {
+   "id": "smyrna",
+   "kind": "city",
+   "label": "Smyrna",
+   "at": [
+    27.128,
+    38.419
+   ],
+   "active": false,
+   "entity": {
+    "name": "Smyrna"
+   }
+  },
+  {
+   "id": "philippi",
+   "kind": "city",
+   "label": "Philippi",
+   "at": [
+    24.285,
+    41.012
+   ],
+   "active": false,
+   "entity": {
+    "name": "Philippi",
+    "wikidata": "Q379652"
+   }
+  },
+  {
+   "id": "thess",
+   "kind": "city",
+   "label": "Thessalonica",
+   "at": [
+    22.936,
+    40.64
+   ],
+   "active": false,
+   "entity": {
+    "name": "Thessalonica"
+   }
+  },
+  {
+   "id": "corinth",
+   "kind": "city",
+   "label": "Corinth",
+   "at": [
+    22.879,
+    37.906
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ancient Corinth",
+    "wikidata": "Q1363688"
+   }
+  },
+  {
+   "id": "athens",
+   "kind": "city",
+   "label": "Athens",
+   "at": [
+    23.727,
+    37.976
+   ],
+   "active": false,
+   "entity": {
+    "name": "Athens"
+   }
+  },
+  {
+   "id": "rome",
+   "kind": "city",
+   "label": "Rome",
+   "at": [
+    12.483,
+    41.893
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rome"
+   }
+  },
+  {
+   "id": "alexandria",
+   "kind": "port",
+   "label": "Alexandria",
+   "at": [
+    29.893,
+    31.198
+   ],
+   "active": false,
+   "entity": {
+    "name": "Alexandria",
+    "wikidata": "Q87"
+   }
+  },
+  {
+   "id": "lyon",
+   "kind": "city",
+   "label": "Lyon",
+   "at": [
+    4.832,
+    45.758
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lyon"
+   }
+  },
+  {
+   "id": "arles",
+   "kind": "city",
+   "label": "Arles",
+   "at": [
+    4.63,
+    43.68
+   ],
+   "active": false,
+   "entity": {
+    "name": "Arles"
+   }
+  },
+  {
+   "id": "edessa",
+   "kind": "city",
+   "label": "Edessa",
+   "at": [
+    38.792,
+    37.16
+   ],
+   "active": false,
+   "entity": {
+    "name": "Edessa"
+   }
+  },
+  {
+   "id": "carthage",
+   "kind": "port",
+   "label": "Carthage",
+   "at": [
+    10.331,
+    36.855
+   ],
+   "active": false,
+   "entity": {
+    "name": "Carthage"
+   }
+  },
+  {
+   "id": "armenia",
+   "kind": "city",
+   "label": "Vagharshapat",
+   "at": [
+    44.293,
+    40.163
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vagharshapat"
+   }
+  },
+  {
+   "id": "nicaea",
+   "kind": "city",
+   "label": "Nicaea",
+   "at": [
+    29.722,
+    40.43
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nicaea"
+   }
+  },
+  {
+   "id": "paulroute",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Paul's journeys (order of Acts)",
+   "line": [
+    [
+     36.182,
+     36.205
+    ],
+    [
+     35.7977,
+     36.0405
+    ],
+    [
+     35.4149,
+     35.8748
+    ],
+    [
+     35.0338,
+     35.7079
+    ],
+    [
+     34.6543,
+     35.5398
+    ],
+    [
+     34.2763,
+     35.3705
+    ],
+    [
+     33.9,
+     35.2
+    ],
+    [
+     33.526,
+     35.0917
+    ],
+    [
+     33.153,
+     34.9823
+    ],
+    [
+     32.781,
+     34.8717
+    ],
+    [
+     32.41,
+     34.76
+    ],
+    [
+     32.2202,
+     35.0362
+    ],
+    [
+     32.029,
+     35.3121
+    ],
+    [
+     31.8366,
+     35.5877
+    ],
+    [
+     31.6428,
+     35.863
+    ],
+    [
+     31.4477,
+     36.138
+    ],
+    [
+     31.2512,
+     36.4127
+    ],
+    [
+     31.0533,
+     36.687
+    ],
+    [
+     30.854,
+     36.961
+    ],
+    [
+     30.9366,
+     37.2973
+    ],
+    [
+     31.02,
+     37.6336
+    ],
+    [
+     31.1041,
+     37.9698
+    ],
+    [
+     31.189,
+     38.306
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "paulrome",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Paul's voyage to Rome (Acts)",
+   "line": [
+    [
+     34.892,
+     32.502
+    ],
+    [
+     34.2666,
+     32.8712
+    ],
+    [
+     33.6359,
+     33.2372
+    ],
+    [
+     33.0,
+     33.6
+    ],
+    [
+     32.0081,
+     33.7535
+    ],
+    [
+     31.0128,
+     33.899
+    ],
+    [
+     30.0141,
+     34.0364
+    ],
+    [
+     29.0123,
+     34.1658
+    ],
+    [
+     28.0076,
+     34.287
+    ],
+    [
+     27.0,
+     34.4
+    ],
+    [
+     26.2687,
+     34.521
+    ],
+    [
+     25.5354,
+     34.6377
+    ],
+    [
+     24.8,
+     34.75
+    ],
+    [
+     23.84,
+     34.8774
+    ],
+    [
+     22.8772,
+     34.9973
+    ],
+    [
+     21.9116,
+     35.1095
+    ],
+    [
+     20.9434,
+     35.2141
+    ],
+    [
+     19.9728,
+     35.3109
+    ],
+    [
+     19.0,
+     35.4
+    ],
+    [
+     17.9185,
+     35.5596
+    ],
+    [
+     16.8329,
+     35.7096
+    ],
+    [
+     15.7433,
+     35.8497
+    ],
+    [
+     14.65,
+     35.98
+    ],
+    [
+     15.3,
+     36.55
+    ],
+    [
+     15.293,
+     37.06
+    ],
+    [
+     15.4454,
+     37.5801
+    ],
+    [
+     15.6,
+     38.1
+    ],
+    [
+     15.645,
+     38.25
+    ],
+    [
+     15.66,
+     38.32
+    ],
+    [
+     15.1342,
+     39.0324
+    ],
+    [
+     14.5977,
+     39.7425
+    ],
+    [
+     14.05,
+     40.45
+    ],
+    [
+     14.12,
+     40.82
+    ],
+    [
+     14.2,
+     41.1
+    ],
+    [
+     13.7,
+     41.35
+    ],
+    [
+     13.25,
+     41.4
+    ],
+    [
+     12.483,
+     41.893
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routealex",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Egypt link",
+   "line": [
+    [
+     35.234,
+     31.777
+    ],
+    [
+     34.8604,
+     31.7169
+    ],
+    [
+     34.4873,
+     31.6557
+    ],
+    [
+     34.1147,
+     31.5934
+    ],
+    [
+     33.7426,
+     31.53
+    ],
+    [
+     33.3711,
+     31.4655
+    ],
+    [
+     33.0,
+     31.4
+    ],
+    [
+     32.6109,
+     31.3788
+    ],
+    [
+     32.222,
+     31.3565
+    ],
+    [
+     31.8333,
+     31.333
+    ],
+    [
+     31.4448,
+     31.3084
+    ],
+    [
+     31.0565,
+     31.2825
+    ],
+    [
+     30.6685,
+     31.2555
+    ],
+    [
+     30.2806,
+     31.2273
+    ],
+    [
+     29.893,
+     31.198
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routewest",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Westward link",
+   "line": [
+    [
+     12.483,
+     41.893
+    ],
+    [
+     12.2411,
+     42.1621
+    ],
+    [
+     11.9972,
+     42.4308
+    ],
+    [
+     11.7511,
+     42.6989
+    ],
+    [
+     11.5029,
+     42.9665
+    ],
+    [
+     11.2526,
+     43.2335
+    ],
+    [
+     11.0,
+     43.5
+    ],
+    [
+     10.5576,
+     43.5402
+    ],
+    [
+     10.1147,
+     43.5787
+    ],
+    [
+     9.6712,
+     43.6155
+    ],
+    [
+     9.2272,
+     43.6505
+    ],
+    [
+     8.7827,
+     43.6839
+    ],
+    [
+     8.3377,
+     43.7155
+    ],
+    [
+     7.8922,
+     43.7454
+    ],
+    [
+     7.4463,
+     43.7736
+    ],
+    [
+     7.0,
+     43.8
+    ],
+    [
+     6.5253,
+     43.7799
+    ],
+    [
+     6.0509,
+     43.7579
+    ],
+    [
+     5.5768,
+     43.7339
+    ],
+    [
+     5.1032,
+     43.7079
+    ],
+    [
+     4.63,
+     43.68
+    ],
+    [
+     4.6627,
+     44.0264
+    ],
+    [
+     4.6957,
+     44.3727
+    ],
+    [
+     4.7292,
+     44.719
+    ],
+    [
+     4.763,
+     45.0654
+    ],
+    [
+     4.7973,
+     45.4117
+    ],
+    [
+     4.832,
+     45.758
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routeeast",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Eastward link",
+   "line": [
+    [
+     36.182,
+     36.205
+    ],
+    [
+     36.5509,
+     36.3449
+    ],
+    [
+     36.9211,
+     36.4836
+    ],
+    [
+     37.2926,
+     36.6213
+    ],
+    [
+     37.6655,
+     36.7577
+    ],
+    [
+     38.0397,
+     36.893
+    ],
+    [
+     38.4152,
+     37.0271
+    ],
+    [
+     38.792,
+     37.16
+    ],
+    [
+     39.1293,
+     36.9416
+    ],
+    [
+     39.4647,
+     36.7223
+    ],
+    [
+     39.7982,
+     36.502
+    ],
+    [
+     40.1298,
+     36.2808
+    ],
+    [
+     40.4595,
+     36.0587
+    ],
+    [
+     40.7873,
+     35.8357
+    ],
+    [
+     41.1133,
+     35.6118
+    ],
+    [
+     41.4375,
+     35.3871
+    ],
+    [
+     41.7599,
+     35.1614
+    ],
+    [
+     42.0805,
+     34.935
+    ],
+    [
+     42.3993,
+     34.7077
+    ],
+    [
+     42.7163,
+     34.4795
+    ],
+    [
+     43.0317,
+     34.2506
+    ],
+    [
+     43.3453,
+     34.0208
+    ],
+    [
+     43.6572,
+     33.7903
+    ],
+    [
+     43.9675,
+     33.5589
+    ],
+    [
+     44.2761,
+     33.3269
+    ],
+    [
+     44.583,
+     33.094
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routeafr",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Link to Africa",
+   "line": [
+    [
+     12.483,
+     41.893
+    ],
+    [
+     12.3695,
+     41.572
+    ],
+    [
+     12.2571,
+     41.2508
+    ],
+    [
+     12.1458,
+     40.9296
+    ],
+    [
+     12.0356,
+     40.6083
+    ],
+    [
+     11.9265,
+     40.2868
+    ],
+    [
+     11.8184,
+     39.9652
+    ],
+    [
+     11.7113,
+     39.6436
+    ],
+    [
+     11.6051,
+     39.3218
+    ],
+    [
+     11.5,
+     39.0
+    ],
+    [
+     11.3288,
+     38.6943
+    ],
+    [
+     11.159,
+     38.3883
+    ],
+    [
+     10.9906,
+     38.0821
+    ],
+    [
+     10.8237,
+     37.7757
+    ],
+    [
+     10.6581,
+     37.469
+    ],
+    [
+     10.4939,
+     37.1621
+    ],
+    [
+     10.331,
+     36.855
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routearm",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Link to Armenia",
+   "line": [
+    [
+     38.792,
+     37.16
+    ],
+    [
+     39.1251,
+     37.3309
+    ],
+    [
+     39.4598,
+     37.5008
+    ],
+    [
+     39.796,
+     37.6697
+    ],
+    [
+     40.1337,
+     37.8378
+    ],
+    [
+     40.473,
+     38.0048
+    ],
+    [
+     40.8137,
+     38.1709
+    ],
+    [
+     41.1561,
+     38.3359
+    ],
+    [
+     41.5,
+     38.5
+    ],
+    [
+     41.8419,
+     38.7115
+    ],
+    [
+     42.1859,
+     38.922
+    ],
+    [
+     42.5318,
+     39.1314
+    ],
+    [
+     42.8799,
+     39.3398
+    ],
+    [
+     43.23,
+     39.5472
+    ],
+    [
+     43.5822,
+     39.7536
+    ],
+    [
+     43.9365,
+     39.9588
+    ],
+    [
+     44.293,
+     40.163
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rlevant",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Levant, c. 30-45",
+   "area": [
+    [
+     35.5253,
+     31.6702
+    ],
+    [
+     35.4063,
+     31.5506
+    ],
+    [
+     35.2297,
+     31.5072
+    ],
+    [
+     35.1088,
+     31.5291
+    ],
+    [
+     34.9681,
+     31.63
+    ],
+    [
+     34.5779,
+     32.4512
+    ],
+    [
+     34.5962,
+     32.605
+    ],
+    [
+     34.7119,
+     32.7251
+    ],
+    [
+     34.8254,
+     32.7659
+    ],
+    [
+     35.0086,
+     32.7533
+    ],
+    [
+     35.618,
+     32.5507
+    ],
+    [
+     35.7652,
+     32.4504
+    ],
+    [
+     35.8121,
+     32.2439
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "rasia",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Asia Minor",
+   "area": [
+    [
+     36.4314,
+     36.5562
+    ],
+    [
+     36.6691,
+     36.3022
+    ],
+    [
+     36.6505,
+     36.0614
+    ],
+    [
+     36.4661,
+     35.8719
+    ],
+    [
+     36.1817,
+     35.8005
+    ],
+    [
+     30.6816,
+     36.5806
+    ],
+    [
+     30.4417,
+     36.7267
+    ],
+    [
+     30.3476,
+     36.9563
+    ],
+    [
+     30.7128,
+     38.4623
+    ],
+    [
+     31.0058,
+     38.6844
+    ],
+    [
+     31.4141,
+     38.6703
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "rgreece",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Greece and Macedonia",
+   "area": [
+    [
+     23.3098,
+     37.7892
+    ],
+    [
+     23.1487,
+     37.6163
+    ],
+    [
+     22.8013,
+     37.5516
+    ],
+    [
+     22.5601,
+     37.6494
+    ],
+    [
+     22.4315,
+     37.8385
+    ],
+    [
+     22.4724,
+     40.7162
+    ],
+    [
+     22.5476,
+     40.8469
+    ],
+    [
+     22.7695,
+     40.9769
+    ],
+    [
+     24.1244,
+     41.3508
+    ],
+    [
+     24.4145,
+     41.3583
+    ],
+    [
+     24.6565,
+     41.2381
+    ],
+    [
+     24.7567,
+     40.9612
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "rrome",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Rome",
+   "area": [
+    [
+     13.231,
+     41.6944
+    ],
+    [
+     13.3195,
+     41.5201
+    ],
+    [
+     13.2607,
+     41.339
+    ],
+    [
+     12.9971,
+     41.1938
+    ],
+    [
+     12.7499,
+     41.2061
+    ],
+    [
+     11.8566,
+     41.8163
+    ],
+    [
+     11.7892,
+     41.9241
+    ],
+    [
+     11.7985,
+     42.101
+    ],
+    [
+     12.003,
+     42.2788
+    ],
+    [
+     12.317,
+     42.3026
+    ],
+    [
+     12.7516,
+     42.1364
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "regypt",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Egypt",
+   "area": [
+    [
+     31.4262,
+     30.1666
+    ],
+    [
+     31.4615,
+     29.9371
+    ],
+    [
+     31.346,
+     29.7284
+    ],
+    [
+     31.0294,
+     29.5961
+    ],
+    [
+     30.7699,
+     29.648
+    ],
+    [
+     29.5252,
+     30.944
+    ],
+    [
+     29.4388,
+     31.0855
+    ],
+    [
+     29.4428,
+     31.3231
+    ],
+    [
+     29.9098,
+     31.8205
+    ],
+    [
+     30.2672,
+     31.9006
+    ],
+    [
+     30.5838,
+     31.7387
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "rgaul",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Rhone valley",
+   "area": [
+    [
+     5.2205,
+     43.5408
+    ],
+    [
+     5.0187,
+     43.3297
+    ],
+    [
+     4.5728,
+     43.2323
+    ],
+    [
+     4.1588,
+     43.3876
+    ],
+    [
+     4.0138,
+     43.622
+    ],
+    [
+     4.2093,
+     45.8757
+    ],
+    [
+     4.4109,
+     46.0992
+    ],
+    [
+     4.7596,
+     46.2048
+    ],
+    [
+     5.2408,
+     46.1063
+    ],
+    [
+     5.474,
+     45.7989
+    ],
+    [
+     5.626,
+     44.4483
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "redessa",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Osrhoene",
+   "area": [
+    [
+     39.977,
+     36.266
+    ],
+    [
+     39.6482,
+     36.0665
+    ],
+    [
+     39.3368,
+     36.07
+    ],
+    [
+     39.1516,
+     36.1487
+    ],
+    [
+     38.3009,
+     36.9397
+    ],
+    [
+     38.253,
+     37.2941
+    ],
+    [
+     38.5452,
+     37.5646
+    ],
+    [
+     40.2604,
+     38.2081
+    ],
+    [
+     40.699,
+     38.2214
+    ],
+    [
+     41.0189,
+     37.9857
+    ],
+    [
+     41.0317,
+     37.641
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "rpersia",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Church of the East",
+   "area": [
+    [
+     44.9934,
+     32.8049
+    ],
+    [
+     44.746,
+     32.6657
+    ],
+    [
+     44.5477,
+     32.6453
+    ],
+    [
+     44.2679,
+     32.7304
+    ],
+    [
+     44.1307,
+     32.8528
+    ],
+    [
+     42.9928,
+     34.3354
+    ],
+    [
+     42.9687,
+     34.6036
+    ],
+    [
+     43.1353,
+     34.835
+    ],
+    [
+     43.3257,
+     34.9262
+    ],
+    [
+     43.6536,
+     34.9316
+    ],
+    [
+     45.6629,
+     34.429
+    ],
+    [
+     45.9247,
+     34.2805
+    ],
+    [
+     46.0407,
+     34.0365
+    ],
+    [
+     45.9727,
+     33.7804
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "rafrica",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Roman Africa",
+   "area": [
+    [
+     11.2329,
+     36.685
+    ],
+    [
+     11.3565,
+     36.4404
+    ],
+    [
+     11.2881,
+     36.1822
+    ],
+    [
+     10.9499,
+     35.9669
+    ],
+    [
+     10.6238,
+     35.9734
+    ],
+    [
+     9.0561,
+     37.0225
+    ],
+    [
+     8.9359,
+     37.2724
+    ],
+    [
+     8.9669,
+     37.4506
+    ],
+    [
+     9.2679,
+     37.7102
+    ],
+    [
+     9.7136,
+     37.7165
+    ],
+    [
+     10.6478,
+     37.2268
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "rarmenia",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Armenia",
+   "area": [
+    [
+     43.2562,
+     38.4988
+    ],
+    [
+     42.8714,
+     38.4698
+    ],
+    [
+     42.5262,
+     38.6065
+    ],
+    [
+     42.3279,
+     38.8666
+    ],
+    [
+     42.3924,
+     39.2627
+    ],
+    [
+     43.864,
+     40.5923
+    ],
+    [
+     44.1277,
+     40.6877
+    ],
+    [
+     44.5609,
+     40.6625
+    ],
+    [
+     45.5938,
+     39.8876
+    ],
+    [
+     45.6999,
+     39.5833
+    ],
+    [
+     45.6368,
+     39.3772
+    ],
+    [
+     45.2441,
+     39.0945
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "rgeorgia",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Kartli",
+   "area": [
+    [
+     45.0682,
+     41.062
+    ],
+    [
+     44.8798,
+     40.8534
+    ],
+    [
+     44.6831,
+     40.7721
+    ],
+    [
+     44.4609,
+     40.7513
+    ],
+    [
+     44.1474,
+     40.8375
+    ],
+    [
+     42.9878,
+     41.7617
+    ],
+    [
+     42.8955,
+     42.0211
+    ],
+    [
+     43.0186,
+     42.2734
+    ],
+    [
+     43.2025,
+     42.3919
+    ],
+    [
+     43.5581,
+     42.4476
+    ],
+    [
+     44.8672,
+     42.3469
+    ],
+    [
+     45.1919,
+     42.2428
+    ],
+    [
+     45.3819,
+     42.0222
+    ],
+    [
+     45.3996,
+     41.8468
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  }
+ ],
+ "steps": [
+  {
+   "id": "jerusalem",
+   "title": "A Jewish sect in Jerusalem",
+   "time": "c. AD 30-33",
+   "narrative": "The movement began among followers of Jesus of Nazareth in Jerusalem and the Jewish world of the Holy Land. After his execution, about AD 33 by the usual reckoning, his disciples kept meeting in the city, and according to Acts the apostles led the first community there. The first believers were Jews, along with some Phoenicians, and they still prayed in Jewish places. Nothing yet marked them off as a separate religion. They were a small group in a province of the Roman Empire, tied by family, trade and worship to the Jewish communities that already ringed the eastern Mediterranean.",
+   "positions": {
+    "church": {
+     "at": [
+      35.234,
+      31.777
+     ]
+    }
+   },
+   "date": {
+    "year": 30,
+    "end": {
+     "year": 33
+    }
+   },
+   "camera": {
+    "center": [
+     35.2,
+     33.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Jerusalem",
+     "wikidata": "Q1218",
+     "role": "first centre",
+     "show": false
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire the movement grew inside",
+     "show": true
+    },
+    {
+     "name": "Saint Peter",
+     "wikidata": "Q33923",
+     "role": "apostle"
+    },
+    {
+     "name": "James the Just",
+     "wikidata": "Q26925",
+     "role": "leader of the Jerusalem church"
+    }
+   ],
+   "features": {
+    "jerusalem": {
+     "active": true
+    },
+    "rlevant": {
+     "active": true,
+     "area": [
+      [
+       35.5253,
+       31.6702
+      ],
+      [
+       35.4063,
+       31.5506
+      ],
+      [
+       35.2297,
+       31.5072
+      ],
+      [
+       35.1088,
+       31.5291
+      ],
+      [
+       34.9681,
+       31.63
+      ],
+      [
+       34.5779,
+       32.4512
+      ],
+      [
+       34.5962,
+       32.605
+      ],
+      [
+       34.7119,
+       32.7251
+      ],
+      [
+       34.8254,
+       32.7659
+      ],
+      [
+       35.0086,
+       32.7533
+      ],
+      [
+       35.618,
+       32.5507
+      ],
+      [
+       35.7652,
+       32.4504
+      ],
+      [
+       35.8121,
+       32.2439
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "antioch",
+   "title": "Dispersal to Damascus and Antioch",
+   "time": "c. AD 35-45",
+   "narrative": "Believers spread beyond Jerusalem, and the movement soon reached Damascus and Antioch, capital of Roman Syria, a centre of Greek culture and trade and one of the most important cities of the empire. Acts reports that it was at Antioch that the followers were first called Christians. Its church was traditionally said to have been founded by Peter, and Antioch, where the mission to the Gentiles began, became the home base for the missions of Barnabas and of Paul. According to the New Testament, Paul had been converted on the road to Damascus. Jerusalem stayed the first centre of the church.",
+   "positions": {
+    "church": {
+     "at": [
+      36.182,
+      36.205
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "church",
+     "type": "spread",
+     "path": [
+      [
+       35.234,
+       31.777
+      ],
+      [
+       36.292,
+       33.513
+      ],
+      [
+       36.182,
+       36.205
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 35,
+    "end": {
+     "year": 45
+    }
+   },
+   "camera": {
+    "center": [
+     36.0,
+     34.8
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Antioch",
+     "wikidata": "Q200441",
+     "role": "base of the mission to the Gentiles"
+    },
+    {
+     "name": "Damascus",
+     "wikidata": "Q3766",
+     "role": "early community"
+    },
+    {
+     "name": "Barnabas",
+     "wikidata": "Q185856",
+     "role": "missionary"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire the movement grew inside",
+     "show": true
+    }
+   ],
+   "features": {
+    "antioch": {
+     "active": true
+    },
+    "damascus": {
+     "active": true
+    },
+    "rlevant": {
+     "area": [
+      [
+       36.7191,
+       33.4629
+      ],
+      [
+       35.5119,
+       31.5061
+      ],
+      [
+       35.2952,
+       31.4211
+      ],
+      [
+       35.1352,
+       31.4272
+      ],
+      [
+       34.9284,
+       31.5286
+      ],
+      [
+       34.4968,
+       32.3674
+      ],
+      [
+       34.466,
+       32.5212
+      ],
+      [
+       35.754,
+       36.3059
+      ],
+      [
+       35.9009,
+       36.4844
+      ],
+      [
+       36.2384,
+       36.5619
+      ],
+      [
+       36.5408,
+       36.4189
+      ],
+      [
+       36.6275,
+       36.2165
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "asia",
+   "title": "Paul in Cyprus and Asia Minor",
+   "time": "c. AD 45-50",
+   "narrative": "Sent out by the community at Antioch, Barnabas and Paul sailed to Cyprus, Barnabas's home island, and reached Paphos. They sailed on to Perga in Pamphylia and went inland to Pisidian Antioch, where, by Acts' account, Paul announced that his mission would from then on be to the Gentiles. This first journey is traditionally dated about 46-49, and the Cyprus visit is also put in 45, so the years are approximate. About 48-50 Barnabas and Paul met the leaders of the Jerusalem church, a meeting later called the Council of Jerusalem which, according to Pauline Christians, confirmed that Gentile converts need not follow the Mosaic Law.",
+   "positions": {
+    "paul": {
+     "at": [
+      31.189,
+      38.306
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "paul",
+     "type": "march",
+     "path": [
+      [
+       36.182,
+       36.205
+      ],
+      [
+       33.9,
+       35.2
+      ],
+      [
+       32.41,
+       34.76
+      ],
+      [
+       30.854,
+       36.961
+      ],
+      [
+       31.189,
+       38.306
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 45,
+    "end": {
+     "year": 50
+    }
+   },
+   "camera": {
+    "center": [
+     33.5,
+     36.6
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Paul the Apostle",
+     "wikidata": "Q9200",
+     "role": "missionary"
+    },
+    {
+     "name": "Barnabas",
+     "wikidata": "Q185856",
+     "role": "companion"
+    },
+    {
+     "name": "Anatolia",
+     "wikidata": "Q51614",
+     "role": "region of Paul's missionary journeys"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire the movement grew inside",
+     "show": true
+    }
+   ],
+   "features": {
+    "paulroute": {
+     "active": true,
+     "line": [
+      [
+       36.182,
+       36.205
+      ],
+      [
+       35.7977,
+       36.0405
+      ],
+      [
+       35.4149,
+       35.8748
+      ],
+      [
+       35.0338,
+       35.7079
+      ],
+      [
+       34.6543,
+       35.5398
+      ],
+      [
+       34.2763,
+       35.3705
+      ],
+      [
+       33.9,
+       35.2
+      ],
+      [
+       33.526,
+       35.0917
+      ],
+      [
+       33.153,
+       34.9823
+      ],
+      [
+       32.781,
+       34.8717
+      ],
+      [
+       32.41,
+       34.76
+      ],
+      [
+       32.2202,
+       35.0362
+      ],
+      [
+       32.029,
+       35.3121
+      ],
+      [
+       31.8366,
+       35.5877
+      ],
+      [
+       31.6428,
+       35.863
+      ],
+      [
+       31.4477,
+       36.138
+      ],
+      [
+       31.2512,
+       36.4127
+      ],
+      [
+       31.0533,
+       36.687
+      ],
+      [
+       30.854,
+       36.961
+      ],
+      [
+       30.9366,
+       37.2973
+      ],
+      [
+       31.02,
+       37.6336
+      ],
+      [
+       31.1041,
+       37.9698
+      ],
+      [
+       31.189,
+       38.306
+      ]
+     ]
+    },
+    "pisidia": {
+     "active": true
+    },
+    "rasia": {
+     "active": true,
+     "area": [
+      [
+       36.4314,
+       36.5562
+      ],
+      [
+       36.6691,
+       36.3022
+      ],
+      [
+       36.6505,
+       36.0614
+      ],
+      [
+       36.4661,
+       35.8719
+      ],
+      [
+       36.1817,
+       35.8005
+      ],
+      [
+       30.6816,
+       36.5806
+      ],
+      [
+       30.4417,
+       36.7267
+      ],
+      [
+       30.3476,
+       36.9563
+      ],
+      [
+       30.7128,
+       38.4623
+      ],
+      [
+       31.0058,
+       38.6844
+      ],
+      [
+       31.4141,
+       38.6703
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "greece",
+   "title": "Across the Aegean into Greece",
+   "time": "early 50s AD",
+   "narrative": "By the early 50s Paul had crossed into Europe, stopping at Philippi, then Thessalonica in Roman Macedonia, and going on to Athens and Corinth. Arriving at Corinth about 50-51, he stayed eighteen months, at first with Aquila and Priscilla, a Jewish Christian couple who had recently come from Rome; they later went with him to Ephesus and stayed there to build a strong church. Social and professional networks carried the faith: members invited interested outsiders to assemblies in private homes, and merchants took it with them on business. It appealed to women and slaves, and Christians provided services to the poor, the sick and widows.",
+   "positions": {
+    "church": {
+     "state": "hidden"
+    },
+    "paul": {
+     "at": [
+      22.879,
+      37.906
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "paul",
+     "type": "march",
+     "path": [
+      [
+       31.189,
+       38.306
+      ],
+      [
+       27.4,
+       39.85
+      ],
+      [
+       26.2,
+       39.75
+      ],
+      [
+       25.9,
+       39.65
+      ],
+      [
+       25.3,
+       40.3
+      ],
+      [
+       25.0,
+       40.8
+      ],
+      [
+       24.285,
+       41.012
+      ],
+      [
+       22.936,
+       40.64
+      ],
+      [
+       23.727,
+       37.976
+      ],
+      [
+       22.879,
+       37.906
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 50,
+    "end": {
+     "year": 52
+    }
+   },
+   "camera": {
+    "center": [
+     26.5,
+     39.0
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Paul the Apostle",
+     "wikidata": "Q9200",
+     "role": "founder of churches"
+    },
+    {
+     "name": "Ancient Corinth",
+     "wikidata": "Q1363688",
+     "role": "Paul's base in Greece"
+    },
+    {
+     "name": "Philippi",
+     "wikidata": "Q379652",
+     "role": "often considered Christianity's first contact with Europe"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire the movement grew inside",
+     "show": true
+    }
+   ],
+   "features": {
+    "paulroute": {
+     "line": [
+      [
+       36.182,
+       36.205
+      ],
+      [
+       35.7977,
+       36.0405
+      ],
+      [
+       35.4149,
+       35.8748
+      ],
+      [
+       35.0338,
+       35.7079
+      ],
+      [
+       34.6543,
+       35.5398
+      ],
+      [
+       34.2763,
+       35.3705
+      ],
+      [
+       33.9,
+       35.2
+      ],
+      [
+       33.526,
+       35.0917
+      ],
+      [
+       33.153,
+       34.9823
+      ],
+      [
+       32.781,
+       34.8717
+      ],
+      [
+       32.41,
+       34.76
+      ],
+      [
+       32.2202,
+       35.0362
+      ],
+      [
+       32.029,
+       35.3121
+      ],
+      [
+       31.8366,
+       35.5877
+      ],
+      [
+       31.6428,
+       35.863
+      ],
+      [
+       31.4477,
+       36.138
+      ],
+      [
+       31.2512,
+       36.4127
+      ],
+      [
+       31.0533,
+       36.687
+      ],
+      [
+       30.854,
+       36.961
+      ],
+      [
+       30.9366,
+       37.2973
+      ],
+      [
+       31.02,
+       37.6336
+      ],
+      [
+       31.1041,
+       37.9698
+      ],
+      [
+       31.189,
+       38.306
+      ],
+      [
+       30.8175,
+       38.4658
+      ],
+      [
+       30.4444,
+       38.6245
+      ],
+      [
+       30.0697,
+       38.782
+      ],
+      [
+       29.6933,
+       38.9383
+      ],
+      [
+       29.3152,
+       39.0933
+      ],
+      [
+       28.9355,
+       39.2472
+      ],
+      [
+       28.5541,
+       39.3998
+      ],
+      [
+       28.1711,
+       39.5511
+      ],
+      [
+       27.7864,
+       39.7012
+      ],
+      [
+       27.4,
+       39.85
+      ],
+      [
+       26.9996,
+       39.818
+      ],
+      [
+       26.5996,
+       39.7847
+      ],
+      [
+       26.2,
+       39.75
+      ],
+      [
+       25.9,
+       39.65
+      ],
+      [
+       25.7013,
+       39.867
+      ],
+      [
+       25.5013,
+       40.0837
+      ],
+      [
+       25.3,
+       40.3
+      ],
+      [
+       25.1506,
+       40.5501
+      ],
+      [
+       25.0,
+       40.8
+      ],
+      [
+       24.6431,
+       40.9066
+      ],
+      [
+       24.285,
+       41.012
+      ],
+      [
+       23.9463,
+       40.9205
+      ],
+      [
+       23.6086,
+       40.828
+      ],
+      [
+       23.2718,
+       40.7345
+      ],
+      [
+       22.936,
+       40.64
+      ],
+      [
+       23.0382,
+       40.3073
+      ],
+      [
+       23.1395,
+       39.9745
+      ],
+      [
+       23.2397,
+       39.6416
+      ],
+      [
+       23.339,
+       39.3087
+      ],
+      [
+       23.4374,
+       38.9756
+      ],
+      [
+       23.5348,
+       38.6425
+      ],
+      [
+       23.6314,
+       38.3093
+      ],
+      [
+       23.727,
+       37.976
+      ],
+      [
+       23.3028,
+       37.9418
+      ],
+      [
+       22.879,
+       37.906
+      ]
+     ]
+    },
+    "philippi": {
+     "active": true
+    },
+    "corinth": {
+     "active": true
+    },
+    "thess": {
+     "active": true
+    },
+    "athens": {
+     "active": true
+    },
+    "ephesus": {
+     "active": true
+    },
+    "rasia": {
+     "area": [
+      [
+       36.4314,
+       36.556
+      ],
+      [
+       36.6352,
+       36.3789
+      ],
+      [
+       36.6505,
+       36.0614
+      ],
+      [
+       36.4661,
+       35.872
+      ],
+      [
+       36.1818,
+       35.8006
+      ],
+      [
+       30.7803,
+       36.5606
+      ],
+      [
+       27.1791,
+       37.5558
+      ],
+      [
+       26.8864,
+       37.7503
+      ],
+      [
+       26.8276,
+       37.9748
+      ],
+      [
+       26.9333,
+       38.1884
+      ],
+      [
+       27.2665,
+       38.3404
+      ],
+      [
+       31.3255,
+       38.6963
+      ]
+     ]
+    },
+    "rgreece": {
+     "active": true,
+     "area": [
+      [
+       22.9462,
+       37.5502
+      ],
+      [
+       22.6142,
+       37.6135
+      ],
+      [
+       22.4306,
+       37.8418
+      ],
+      [
+       22.4725,
+       40.7162
+      ],
+      [
+       22.5476,
+       40.8469
+      ],
+      [
+       22.7695,
+       40.9769
+      ],
+      [
+       24.1244,
+       41.3508
+      ],
+      [
+       24.3902,
+       41.3629
+      ],
+      [
+       24.623,
+       41.2661
+      ],
+      [
+       24.7615,
+       41.0239
+      ],
+      [
+       24.1313,
+       37.8829
+      ],
+      [
+       23.9897,
+       37.7224
+      ],
+      [
+       23.8444,
+       37.6588
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "rome",
+   "title": "Christians in Rome, and Nero's fire",
+   "time": "c. AD 58-68",
+   "narrative": "Paul's letter to the Romans, written from Corinth about 58, greets some fifty people by name, so the church in Rome was already large; Priscilla and Aquila had come from Rome to Corinth by about 50, so belief in Jesus there preceded Paul. Paul himself came as a prisoner: sent from Caesarea to stand trial before the emperor, he was shipwrecked on an island identified as Malta and reached Rome about 60, where Acts leaves him under house arrest for two years. After the Great Fire of 64, Nero blamed the Christians, as Tacitus reports. Historians place the martyrdom of Peter and Paul in Rome under Nero, though some doubt that Peter spent much time there. Nero was deposed in 68 and the persecution ceased.",
+   "positions": {
+    "paul": {
+     "state": "hidden"
+    },
+    "prisoner": {
+     "at": [
+      12.483,
+      41.893
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "prisoner",
+     "type": "sail",
+     "path": [
+      [
+       34.892,
+       32.502
+      ],
+      [
+       33.0,
+       33.6
+      ],
+      [
+       27.0,
+       34.4
+      ],
+      [
+       24.8,
+       34.75
+      ],
+      [
+       19.0,
+       35.4
+      ],
+      [
+       14.65,
+       35.98
+      ],
+      [
+       15.3,
+       36.55
+      ],
+      [
+       15.293,
+       37.06
+      ],
+      [
+       15.6,
+       38.1
+      ],
+      [
+       15.645,
+       38.25
+      ],
+      [
+       15.66,
+       38.32
+      ],
+      [
+       14.05,
+       40.45
+      ],
+      [
+       14.12,
+       40.82
+      ],
+      [
+       14.2,
+       41.1
+      ],
+      [
+       13.7,
+       41.35
+      ],
+      [
+       13.25,
+       41.4
+      ],
+      [
+       12.483,
+       41.893
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 58,
+    "end": {
+     "year": 68
+    }
+   },
+   "camera": {
+    "center": [
+     23.5,
+     37.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Saint Peter",
+     "wikidata": "Q33923",
+     "role": "traditionally martyred at Rome"
+    },
+    {
+     "name": "Paul the Apostle",
+     "wikidata": "Q9200",
+     "role": "martyred at Rome"
+    },
+    {
+     "name": "Tacitus",
+     "wikidata": "Q2161",
+     "role": "Roman historian"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire the movement grew inside",
+     "show": true
+    }
+   ],
+   "features": {
+    "rome": {
+     "active": true
+    },
+    "caesarea": {
+     "active": true
+    },
+    "paulrome": {
+     "active": true,
+     "line": [
+      [
+       34.892,
+       32.502
+      ],
+      [
+       34.2666,
+       32.8712
+      ],
+      [
+       33.6359,
+       33.2372
+      ],
+      [
+       33.0,
+       33.6
+      ],
+      [
+       32.0081,
+       33.7535
+      ],
+      [
+       31.0128,
+       33.899
+      ],
+      [
+       30.0141,
+       34.0364
+      ],
+      [
+       29.0123,
+       34.1658
+      ],
+      [
+       28.0076,
+       34.287
+      ],
+      [
+       27.0,
+       34.4
+      ],
+      [
+       26.2687,
+       34.521
+      ],
+      [
+       25.5354,
+       34.6377
+      ],
+      [
+       24.8,
+       34.75
+      ],
+      [
+       23.84,
+       34.8774
+      ],
+      [
+       22.8772,
+       34.9973
+      ],
+      [
+       21.9116,
+       35.1095
+      ],
+      [
+       20.9434,
+       35.2141
+      ],
+      [
+       19.9728,
+       35.3109
+      ],
+      [
+       19.0,
+       35.4
+      ],
+      [
+       17.9185,
+       35.5596
+      ],
+      [
+       16.8329,
+       35.7096
+      ],
+      [
+       15.7433,
+       35.8497
+      ],
+      [
+       14.65,
+       35.98
+      ],
+      [
+       15.3,
+       36.55
+      ],
+      [
+       15.293,
+       37.06
+      ],
+      [
+       15.4454,
+       37.5801
+      ],
+      [
+       15.6,
+       38.1
+      ],
+      [
+       15.645,
+       38.25
+      ],
+      [
+       15.66,
+       38.32
+      ],
+      [
+       15.1342,
+       39.0324
+      ],
+      [
+       14.5977,
+       39.7425
+      ],
+      [
+       14.05,
+       40.45
+      ],
+      [
+       14.12,
+       40.82
+      ],
+      [
+       14.2,
+       41.1
+      ],
+      [
+       13.7,
+       41.35
+      ],
+      [
+       13.25,
+       41.4
+      ],
+      [
+       12.483,
+       41.893
+      ]
+     ]
+    },
+    "rrome": {
+     "active": true,
+     "area": [
+      [
+       13.231,
+       41.6944
+      ],
+      [
+       13.3195,
+       41.5201
+      ],
+      [
+       13.2607,
+       41.339
+      ],
+      [
+       12.9971,
+       41.1938
+      ],
+      [
+       12.7499,
+       41.2061
+      ],
+      [
+       11.8566,
+       41.8163
+      ],
+      [
+       11.7892,
+       41.9241
+      ],
+      [
+       11.7985,
+       42.101
+      ],
+      [
+       12.003,
+       42.2788
+      ],
+      [
+       12.317,
+       42.3026
+      ],
+      [
+       12.7516,
+       42.1364
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year70",
+   "title": "Jerusalem falls",
+   "time": "AD 70",
+   "narrative": "In 66 the Jews revolted against Rome, and in 70, after a brutal siege, the Romans took Jerusalem and destroyed the city and the Temple. A tradition recorded by Eusebius says the Jerusalem church had fled to Pella at the outbreak of the revolt, but modern scholars question it, and the community's fate is uncertain. By 135 it was back in the city, though these disruptions appear to have weakened its influence in the wider movement. In the 130s Hadrian refounded Jerusalem as Aelia Capitolina. The scattered groups kept in touch through letters, visits from travelling preachers and shared texts rather than through any single centre.",
+   "positions": {
+    "prisoner": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 70
+   },
+   "camera": {
+    "center": [
+     32.0,
+     34.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Siege of Jerusalem",
+     "wikidata": "Q844886",
+     "role": "the Roman siege"
+    },
+    {
+     "name": "First Jewish-Roman War",
+     "wikidata": "Q202578",
+     "role": "the revolt"
+    },
+    {
+     "name": "Aelia Capitolina",
+     "wikidata": "Q1250874",
+     "role": "the later Roman colony"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire the movement grew inside",
+     "show": true
+    }
+   ],
+   "features": {
+    "jerusalem": {
+     "state": "destroyed"
+    },
+    "caesarea": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "domitian",
+   "title": "Persecution and the churches of Asia",
+   "time": "AD 81-96",
+   "narrative": "Under Domitian a new persecution was authorised, and it was at this time that the Book of Revelation, which names seven churches of Asia, was written by John of Patmos, whom modern scholars distinguish from the apostle. The tradition of John the Apostle was strong in the province of Asia, and Polycarp, later bishop of Smyrna, reportedly knew him personally. Tacitus wrote that Christians were despised for their \"hatred of humankind\", which could refer to their refusal to join social life tied to pagan worship or to worship the emperor. The historian Keith Hopkins estimated that around AD 100 there were about 7,000 Christians in an empire of some 60 million.",
+   "date": {
+    "year": 81,
+    "end": {
+     "year": 96
+    }
+   },
+   "camera": {
+    "center": [
+     28.5,
+     38.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "John the Apostle",
+     "wikidata": "Q44015",
+     "role": "traditionally linked to Ephesus"
+    },
+    {
+     "name": "Polycarp",
+     "wikidata": "Q192371",
+     "role": "bishop of Smyrna"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire the movement grew inside",
+     "show": true
+    }
+   ],
+   "features": {
+    "smyrna": {
+     "active": true
+    },
+    "rasia": {
+     "area": [
+      [
+       36.6293,
+       36.606
+      ],
+      [
+       36.8492,
+       36.2408
+      ],
+      [
+       36.7643,
+       35.9411
+      ],
+      [
+       36.4916,
+       35.7274
+      ],
+      [
+       35.9941,
+       35.6881
+      ],
+      [
+       27.0726,
+       37.4434
+      ],
+      [
+       26.8409,
+       37.5712
+      ],
+      [
+       26.6937,
+       37.7624
+      ],
+      [
+       26.4478,
+       38.3362
+      ],
+      [
+       26.4545,
+       38.5335
+      ],
+      [
+       26.6308,
+       38.7933
+      ],
+      [
+       29.2242,
+       40.8152
+      ],
+      [
+       29.609,
+       40.9627
+      ],
+      [
+       29.8991,
+       40.9526
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "alexandria",
+   "title": "Alexandria, Gaul and the west",
+   "time": "2nd century",
+   "narrative": "In the second century Christianity put down roots in the great cities. Alexandria, with its large Jewish population and its libraries, became a centre of learning that produced church fathers such as Clement and Origen. In the west, communities grew along the Rhone: Irenaeus, who came from Smyrna, was bishop of Lyon late in the century, and a persecution broke out there in 177. The routes drawn here are reconstructed: the sources name the cities and persons but not the paths by which the faith arrived.",
+   "positions": {
+    "mission": {
+     "at": [
+      4.832,
+      45.758
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mission",
+     "type": "spread",
+     "path": [
+      [
+       12.483,
+       41.893
+      ],
+      [
+       11.0,
+       43.5
+      ],
+      [
+       7.0,
+       43.8
+      ],
+      [
+       4.63,
+       43.68
+      ],
+      [
+       4.832,
+       45.758
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 100,
+    "end": {
+     "year": 199
+    }
+   },
+   "camera": {
+    "center": [
+     17.0,
+     38.5
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Alexandria",
+     "wikidata": "Q87",
+     "role": "centre of Christian learning"
+    },
+    {
+     "name": "Polycarp",
+     "wikidata": "Q192371",
+     "role": "link with Irenaeus's Smyrna"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire the movement grew inside",
+     "show": true
+    }
+   ],
+   "features": {
+    "alexandria": {
+     "active": true
+    },
+    "lyon": {
+     "active": true
+    },
+    "routealex": {
+     "active": true,
+     "line": [
+      [
+       35.234,
+       31.777
+      ],
+      [
+       34.8604,
+       31.7169
+      ],
+      [
+       34.4873,
+       31.6557
+      ],
+      [
+       34.1147,
+       31.5934
+      ],
+      [
+       33.7426,
+       31.53
+      ],
+      [
+       33.3711,
+       31.4655
+      ],
+      [
+       33.0,
+       31.4
+      ],
+      [
+       32.6109,
+       31.3788
+      ],
+      [
+       32.222,
+       31.3565
+      ],
+      [
+       31.8333,
+       31.333
+      ],
+      [
+       31.4448,
+       31.3084
+      ],
+      [
+       31.0565,
+       31.2825
+      ],
+      [
+       30.6685,
+       31.2555
+      ],
+      [
+       30.2806,
+       31.2273
+      ],
+      [
+       29.893,
+       31.198
+      ]
+     ]
+    },
+    "routewest": {
+     "active": true,
+     "line": [
+      [
+       12.483,
+       41.893
+      ],
+      [
+       12.2411,
+       42.1621
+      ],
+      [
+       11.9972,
+       42.4308
+      ],
+      [
+       11.7511,
+       42.6989
+      ],
+      [
+       11.5029,
+       42.9665
+      ],
+      [
+       11.2526,
+       43.2335
+      ],
+      [
+       11.0,
+       43.5
+      ],
+      [
+       10.5576,
+       43.5402
+      ],
+      [
+       10.1147,
+       43.5787
+      ],
+      [
+       9.6712,
+       43.6155
+      ],
+      [
+       9.2272,
+       43.6505
+      ],
+      [
+       8.7827,
+       43.6839
+      ],
+      [
+       8.3377,
+       43.7155
+      ],
+      [
+       7.8922,
+       43.7454
+      ],
+      [
+       7.4463,
+       43.7736
+      ],
+      [
+       7.0,
+       43.8
+      ],
+      [
+       6.5253,
+       43.7799
+      ],
+      [
+       6.0509,
+       43.7579
+      ],
+      [
+       5.5768,
+       43.7339
+      ],
+      [
+       5.1032,
+       43.7079
+      ],
+      [
+       4.63,
+       43.68
+      ],
+      [
+       4.6627,
+       44.0264
+      ],
+      [
+       4.6957,
+       44.3727
+      ],
+      [
+       4.7292,
+       44.719
+      ],
+      [
+       4.763,
+       45.0654
+      ],
+      [
+       4.7973,
+       45.4117
+      ],
+      [
+       4.832,
+       45.758
+      ]
+     ]
+    },
+    "regypt": {
+     "active": true,
+     "area": [
+      [
+       31.4262,
+       30.1666
+      ],
+      [
+       31.4615,
+       29.9371
+      ],
+      [
+       31.346,
+       29.7284
+      ],
+      [
+       31.0294,
+       29.5961
+      ],
+      [
+       30.7699,
+       29.648
+      ],
+      [
+       29.5252,
+       30.944
+      ],
+      [
+       29.4388,
+       31.0855
+      ],
+      [
+       29.4428,
+       31.3231
+      ],
+      [
+       29.9098,
+       31.8205
+      ],
+      [
+       30.2672,
+       31.9006
+      ],
+      [
+       30.5838,
+       31.7387
+      ]
+     ]
+    },
+    "rgaul": {
+     "active": true,
+     "area": [
+      [
+       5.2205,
+       43.5408
+      ],
+      [
+       5.0187,
+       43.3297
+      ],
+      [
+       4.5728,
+       43.2323
+      ],
+      [
+       4.1588,
+       43.3876
+      ],
+      [
+       4.0138,
+       43.622
+      ],
+      [
+       4.2093,
+       45.8757
+      ],
+      [
+       4.4109,
+       46.0992
+      ],
+      [
+       4.7596,
+       46.2048
+      ],
+      [
+       5.2408,
+       46.1063
+      ],
+      [
+       5.474,
+       45.7989
+      ],
+      [
+       5.626,
+       44.4483
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "edessa",
+   "title": "Edessa and the Church of the East",
+   "time": "c. AD 200",
+   "narrative": "East of Antioch, where the mission to the Gentiles began, Christianity reached Edessa, a city on the main trade routes of the Fertile Crescent and for centuries the capital of a small kingdom between Rome and Parthia. Its church traced its origin to the Apostolic Age, a Christian council met there as early as 197, and its royal house became Christian shortly after 201 or even earlier. The Church of the East grew in the buffer zone between the Parthian and Roman empires. The Parthian rulers were on the whole tolerant, and so at first were the Sasanians, from 224, though they later made Zoroastrianism the state religion and Christians faced growing repression.",
+   "positions": {
+    "mission": {
+     "state": "hidden"
+    },
+    "east": {
+     "at": [
+      38.792,
+      37.16
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "east",
+     "type": "spread",
+     "path": [
+      [
+       36.182,
+       36.205
+      ],
+      [
+       38.792,
+       37.16
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 201,
+    "end": {
+     "year": 224
+    }
+   },
+   "camera": {
+    "center": [
+     40.5,
+     36.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Parthian Empire",
+     "wikidata": "Q1986139",
+     "role": "eastern neighbour",
+     "show": true
+    },
+    {
+     "name": "Sasanian Empire",
+     "wikidata": "Q83891",
+     "role": "Persian empire from 224",
+     "show": false
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire the movement grew inside",
+     "show": true
+    }
+   ],
+   "features": {
+    "edessa": {
+     "active": true
+    },
+    "routeeast": {
+     "active": true,
+     "line": [
+      [
+       36.182,
+       36.205
+      ],
+      [
+       36.5509,
+       36.3449
+      ],
+      [
+       36.9211,
+       36.4836
+      ],
+      [
+       37.2926,
+       36.6213
+      ],
+      [
+       37.6655,
+       36.7577
+      ],
+      [
+       38.0397,
+       36.893
+      ],
+      [
+       38.4152,
+       37.0271
+      ],
+      [
+       38.792,
+       37.16
+      ],
+      [
+       39.1293,
+       36.9416
+      ],
+      [
+       39.4647,
+       36.7223
+      ],
+      [
+       39.7982,
+       36.502
+      ],
+      [
+       40.1298,
+       36.2808
+      ],
+      [
+       40.4595,
+       36.0587
+      ],
+      [
+       40.7873,
+       35.8357
+      ],
+      [
+       41.1133,
+       35.6118
+      ],
+      [
+       41.4375,
+       35.3871
+      ],
+      [
+       41.7599,
+       35.1614
+      ],
+      [
+       42.0805,
+       34.935
+      ],
+      [
+       42.3993,
+       34.7077
+      ],
+      [
+       42.7163,
+       34.4795
+      ],
+      [
+       43.0317,
+       34.2506
+      ],
+      [
+       43.3453,
+       34.0208
+      ],
+      [
+       43.6572,
+       33.7903
+      ],
+      [
+       43.9675,
+       33.5589
+      ],
+      [
+       44.2761,
+       33.3269
+      ],
+      [
+       44.583,
+       33.094
+      ]
+     ]
+    },
+    "redessa": {
+     "active": true,
+     "area": [
+      [
+       39.6403,
+       36.0648
+      ],
+      [
+       39.3329,
+       36.071
+      ],
+      [
+       39.0758,
+       36.2076
+      ],
+      [
+       38.3008,
+       36.9397
+      ],
+      [
+       38.253,
+       37.2941
+      ],
+      [
+       38.5452,
+       37.5646
+      ],
+      [
+       40.2604,
+       38.2081
+      ],
+      [
+       40.4958,
+       38.2496
+      ],
+      [
+       40.732,
+       38.2108
+      ],
+      [
+       41.925,
+       37.1951
+      ],
+      [
+       42.0597,
+       36.9443
+      ],
+      [
+       42.0347,
+       36.7619
+      ],
+      [
+       41.738,
+       36.4929
+      ]
+     ]
+    },
+    "rpersia": {
+     "active": true,
+     "area": [
+      [
+       44.9934,
+       32.8049
+      ],
+      [
+       44.746,
+       32.6657
+      ],
+      [
+       44.5477,
+       32.6453
+      ],
+      [
+       44.2679,
+       32.7304
+      ],
+      [
+       44.1307,
+       32.8528
+      ],
+      [
+       42.9928,
+       34.3354
+      ],
+      [
+       42.9687,
+       34.6036
+      ],
+      [
+       43.1353,
+       34.835
+      ],
+      [
+       43.3257,
+       34.9262
+      ],
+      [
+       43.6536,
+       34.9316
+      ],
+      [
+       45.6629,
+       34.429
+      ],
+      [
+       45.9247,
+       34.2805
+      ],
+      [
+       46.0407,
+       34.0365
+      ],
+      [
+       45.9727,
+       33.7804
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "carthage",
+   "title": "Carthage and Roman Africa",
+   "time": "c. 200-258",
+   "narrative": "In the Roman province of Africa, south across the sea from Rome, Carthage gave the early church the Latin fathers Tertullian and Cyprian. Tertullian, the first to use Latin extensively in theology, has been called the father of Latin Christianity; Perpetua and Felicitas died about 203; and Cyprian, bishop of Carthage, was among the Christians executed in 258 for refusing to worship the Roman gods as the emperor Valerian ordered. The Church of Carthage was to the early African church what Rome was to Italy, and the city hosted several councils. The line from Rome is a reconstructed sea link, not a recorded path.",
+   "positions": {
+    "east": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 203,
+    "end": {
+     "year": 258
+    }
+   },
+   "camera": {
+    "center": [
+     15.0,
+     38.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire the movement grew inside",
+     "show": true
+    }
+   ],
+   "features": {
+    "carthage": {
+     "active": true
+    },
+    "routeafr": {
+     "active": true,
+     "line": [
+      [
+       12.483,
+       41.893
+      ],
+      [
+       12.3695,
+       41.572
+      ],
+      [
+       12.2571,
+       41.2508
+      ],
+      [
+       12.1458,
+       40.9296
+      ],
+      [
+       12.0356,
+       40.6083
+      ],
+      [
+       11.9265,
+       40.2868
+      ],
+      [
+       11.8184,
+       39.9652
+      ],
+      [
+       11.7113,
+       39.6436
+      ],
+      [
+       11.6051,
+       39.3218
+      ],
+      [
+       11.5,
+       39.0
+      ],
+      [
+       11.3288,
+       38.6943
+      ],
+      [
+       11.159,
+       38.3883
+      ],
+      [
+       10.9906,
+       38.0821
+      ],
+      [
+       10.8237,
+       37.7757
+      ],
+      [
+       10.6581,
+       37.469
+      ],
+      [
+       10.4939,
+       37.1621
+      ],
+      [
+       10.331,
+       36.855
+      ]
+     ]
+    },
+    "rafrica": {
+     "active": true,
+     "area": [
+      [
+       11.2474,
+       36.1316
+      ],
+      [
+       10.203,
+       35.3818
+      ],
+      [
+       9.8981,
+       35.358
+      ],
+      [
+       9.7064,
+       35.4189
+      ],
+      [
+       9.5012,
+       35.6047
+      ],
+      [
+       8.9361,
+       37.2706
+      ],
+      [
+       9.0145,
+       37.5314
+      ],
+      [
+       9.267,
+       37.7099
+      ],
+      [
+       9.7134,
+       37.7166
+      ],
+      [
+       10.6478,
+       37.2268
+      ],
+      [
+       11.333,
+       36.5359
+      ],
+      [
+       11.3393,
+       36.2839
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "armenia",
+   "title": "Armenia adopts the faith",
+   "time": "AD 301",
+   "narrative": "In 301 Christianity became the official religion of the Kingdom of Armenia, while it was still illegal in the Roman Empire. According to church tradition, Gregory the Illuminator founded the Armenian church after the conversion of Tiridates III, Armenia's first Christian king, who reigned from 298 to 330, and the church traces its origins to the missions of the apostles Bartholomew and Thaddeus. Armenia has long been called the first Christian kingdom, but according to some scholars that claim relies on a source by Agathangelos which has recently been redated, casting some doubt. The route from Edessa is a reconstruction, not a recorded path.",
+   "date": {
+    "year": 301
+   },
+   "camera": {
+    "center": [
+     42.5,
+     38.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Sasanian Empire",
+     "wikidata": "Q83891",
+     "role": "neighbouring empire",
+     "show": true
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire the movement grew inside",
+     "show": true
+    }
+   ],
+   "features": {
+    "armenia": {
+     "active": true
+    },
+    "routearm": {
+     "active": true,
+     "line": [
+      [
+       38.792,
+       37.16
+      ],
+      [
+       39.1251,
+       37.3309
+      ],
+      [
+       39.4598,
+       37.5008
+      ],
+      [
+       39.796,
+       37.6697
+      ],
+      [
+       40.1337,
+       37.8378
+      ],
+      [
+       40.473,
+       38.0048
+      ],
+      [
+       40.8137,
+       38.1709
+      ],
+      [
+       41.1561,
+       38.3359
+      ],
+      [
+       41.5,
+       38.5
+      ],
+      [
+       41.8419,
+       38.7115
+      ],
+      [
+       42.1859,
+       38.922
+      ],
+      [
+       42.5318,
+       39.1314
+      ],
+      [
+       42.8799,
+       39.3398
+      ],
+      [
+       43.23,
+       39.5472
+      ],
+      [
+       43.5822,
+       39.7536
+      ],
+      [
+       43.9365,
+       39.9588
+      ],
+      [
+       44.293,
+       40.163
+      ]
+     ]
+    },
+    "rarmenia": {
+     "active": true,
+     "area": [
+      [
+       43.2562,
+       38.4988
+      ],
+      [
+       42.8542,
+       38.4725
+      ],
+      [
+       42.6052,
+       38.5568
+      ],
+      [
+       42.3539,
+       38.8042
+      ],
+      [
+       42.3222,
+       39.119
+      ],
+      [
+       43.6188,
+       41.3157
+      ],
+      [
+       43.9392,
+       41.5027
+      ],
+      [
+       44.3444,
+       41.5286
+      ],
+      [
+       44.7026,
+       41.3848
+      ],
+      [
+       44.8563,
+       41.216
+      ],
+      [
+       45.6452,
+       39.8116
+      ],
+      [
+       45.6852,
+       39.4905
+      ],
+      [
+       45.3702,
+       39.1425
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "nicaea",
+   "title": "Arles, Georgia and Nicaea",
+   "time": "AD 314-325",
+   "narrative": "In 314 a council met at Arles, considered a forerunner of the ecumenical councils, and a synod was held at Ancyra in Asia Minor. In 319 Christianity became the state religion of Kartli, or Iberia, in Georgia, a conversion credited to a Greek woman, St Nino of Cappadocia. In 325 the emperor Constantine called the first ecumenical council at Nicaea, which recognised the bishops of Alexandria, Rome and Antioch as holding authority over the neighbouring territories. Eusebius, the first major church historian, was then bishop of Caesarea. The council marks the end of the early Christian era, by which time Christianity reached from Gaul to Mesopotamia and the Caucasus.",
+   "date": {
+    "year": 314,
+    "end": {
+     "year": 325
+    }
+   },
+   "camera": {
+    "center": [
+     22.0,
+     40.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Eusebius of Caesarea",
+     "wikidata": "Q142999",
+     "role": "church historian of the era"
+    },
+    {
+     "name": "Alexandria",
+     "wikidata": "Q87",
+     "role": "confirmed authority over Egypt"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire the movement grew inside",
+     "show": true
+    }
+   ],
+   "features": {
+    "nicaea": {
+     "active": true
+    },
+    "arles": {
+     "active": true
+    },
+    "rgeorgia": {
+     "active": true,
+     "area": [
+      [
+       45.0682,
+       41.062
+      ],
+      [
+       44.8798,
+       40.8534
+      ],
+      [
+       44.6831,
+       40.7721
+      ],
+      [
+       44.4609,
+       40.7513
+      ],
+      [
+       44.1474,
+       40.8375
+      ],
+      [
+       42.9878,
+       41.7617
+      ],
+      [
+       42.8955,
+       42.0211
+      ],
+      [
+       43.0186,
+       42.2734
+      ],
+      [
+       43.2025,
+       42.3919
+      ],
+      [
+       43.5581,
+       42.4476
+      ],
+      [
+       44.8672,
+       42.3469
+      ],
+      [
+       45.1919,
+       42.2428
+      ],
+      [
+       45.3819,
+       42.0222
+      ],
+      [
+       45.3996,
+       41.8468
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,4783 @@
+{
+ "schema": 3,
+ "slug": "inca-empire",
+ "kind": "expansion",
+ "entity": {
+  "name": "Tawantinsuyu",
+  "wikidata": "Q28573"
+ },
+ "title": "The Inca Empire, 1438-1533",
+ "date_label": "1438-1537",
+ "year": 1438,
+ "period": {
+  "start": {
+   "year": 1438
+  },
+  "end": {
+   "year": 1537
+  }
+ },
+ "camera": {
+  "center": [
+   -74.0,
+   -12.0
+  ],
+  "zoom": 3.6
+ },
+ "intro": "From 1438, in the standard dating, the small Cusco state under Pachacuti grew into the largest empire of pre-Columbian America, joining the Andean highlands, valleys, the Pacific coast and the southern valleys under one system of roads, labour tribute and provincial governors. Pachacuti and his son Topa Inca pushed to Lake Titicaca, the north coast, Ecuador and central Chile. Huayna Capac's death and a war between his sons had weakened the realm when Francisco Pizarro's small party reached Cajamarca in 1532. This story follows the expansion along the Andes and the Spanish seizure of the Inca ruler, then the refuge at Vilcabamba.",
+ "outcome": "The Spaniards captured Atahualpa in 1532 and executed him in 1533. Manco Inca's siege of Cusco failed, and a rump Neo-Inca State held out at Vilcabamba until 1572.",
+ "uncertainty": "Dates before the Spanish arrival come from later traditions and follow John Rowe's standard chronology (Pachacuti 1438-1471, Topa Inca in command from 1463); others are earlier. The Chanka war is semi-legendary and its date unknown (Rowe 1438, del Busto 1424-1425). Chimor's conquest is dated around 1470 and was only nearly complete by 1493. Tradition puts the Maule battle in Topa Inca's reign (1471-1493), Osvaldo Silva about 1532. The cause of Huayna Capac's death is disputed. The sources differ on Pizarro's landing (January 1531 or 1532), Piura's founding (July or September 1532), Atahualpa's execution (26 July or August 1533) and whether Manco retook Cusco in 1536 or only besieged it. All march routes, the Chanka lands and the civil-war moves are reconstructed; the extent areas are rough hulls round named places, not borders.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Inca marches and lands (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Spanish voyage and march",
+   "style": "line"
+  },
+  {
+   "swatch": "#f59e0b",
+   "label": "Inca extent (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Inca Empire - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Inca_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Cajamarca - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Cajamarca",
+   "kind": "web"
+  },
+  {
+   "title": "Chanka-Inca War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chanka%E2%80%93Inca_War",
+   "kind": "web"
+  },
+  {
+   "title": "Pachacuti - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pachacuti",
+   "kind": "web"
+  },
+  {
+   "title": "Topa Inca Yupanqui - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Topa_Inca_Yupanqui",
+   "kind": "web"
+  },
+  {
+   "title": "Chimor - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chimor",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Maule - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Maule",
+   "kind": "web"
+  },
+  {
+   "title": "Huayna Capac - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Huayna_Capac",
+   "kind": "web"
+  },
+  {
+   "title": "Aleixo Garcia - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aleixo_Garcia",
+   "kind": "web"
+  },
+  {
+   "title": "Inca Civil War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Inca_Civil_War",
+   "kind": "web"
+  },
+  {
+   "title": "Atahualpa - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Atahualpa",
+   "kind": "web"
+  },
+  {
+   "title": "Neo-Inca State - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Neo-Inca_State",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "inca",
+   "name": "Inca",
+   "color": "#b45309",
+   "polity": {
+    "name": "Tawantinsuyu",
+    "wikidata": "Q28573"
+   }
+  },
+  {
+   "id": "spain",
+   "name": "Spanish",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Spanish Empire",
+    "wikidata": "Q80702"
+   }
+  },
+  {
+   "id": "other",
+   "name": "Others",
+   "color": "#475569"
+  }
+ ],
+ "units": [
+  {
+   "id": "pachacuti",
+   "side": "inca",
+   "kind": "army",
+   "label": "Pachacuti's army"
+  },
+  {
+   "id": "topa",
+   "side": "inca",
+   "kind": "army",
+   "label": "Topa Inca's army"
+  },
+  {
+   "id": "topa-south",
+   "side": "inca",
+   "kind": "army",
+   "label": "Topa Inca's southern army"
+  },
+  {
+   "id": "huayna",
+   "side": "inca",
+   "kind": "army",
+   "label": "Huayna Capac's court and army"
+  },
+  {
+   "id": "atahualpa",
+   "side": "inca",
+   "kind": "army",
+   "label": "Atahualpa's army"
+  },
+  {
+   "id": "huascar",
+   "side": "inca",
+   "kind": "army",
+   "label": "Huascar's forces"
+  },
+  {
+   "id": "manco",
+   "side": "inca",
+   "kind": "group",
+   "label": "Manco Inca and followers"
+  },
+  {
+   "id": "garcia",
+   "side": "other",
+   "kind": "expedition",
+   "label": "Aleixo Garcia's party"
+  },
+  {
+   "id": "pizarro",
+   "side": "spain",
+   "kind": "expedition",
+   "label": "Pizarro's party"
+  }
+ ],
+ "features": [
+  {
+   "id": "cusco",
+   "kind": "city",
+   "label": "Cusco",
+   "at": [
+    -71.979,
+    -13.517
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cusco",
+    "wikidata": "Q5582862"
+   }
+  },
+  {
+   "id": "cajamarca",
+   "kind": "city",
+   "label": "Cajamarca",
+   "at": [
+    -78.517,
+    -7.157
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cajamarca"
+   }
+  },
+  {
+   "id": "chanchan",
+   "kind": "city",
+   "label": "Chan Chan",
+   "at": [
+    -79.074,
+    -8.106
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chimor's capital"
+   }
+  },
+  {
+   "id": "quito",
+   "kind": "city",
+   "label": "Quito",
+   "at": [
+    -78.512,
+    -0.22
+   ],
+   "active": false,
+   "entity": {
+    "name": "Quito"
+   }
+  },
+  {
+   "id": "tomebamba",
+   "kind": "city",
+   "label": "Tomebamba",
+   "at": [
+    -79.021,
+    -2.893
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tomebamba"
+   }
+  },
+  {
+   "id": "piura",
+   "kind": "port",
+   "label": "Piura",
+   "at": [
+    -80.627,
+    -5.197
+   ],
+   "active": false,
+   "entity": {
+    "name": "Piura"
+   }
+  },
+  {
+   "id": "tumbes",
+   "kind": "port",
+   "label": "Tumbes",
+   "at": [
+    -80.46,
+    -3.571
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tumbes"
+   }
+  },
+  {
+   "id": "vilcabamba",
+   "kind": "city",
+   "label": "Vilcabamba",
+   "at": [
+    -73.206,
+    -12.903
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vilcabamba"
+   }
+  },
+  {
+   "id": "machu",
+   "kind": "site",
+   "label": "Machu Picchu",
+   "at": [
+    -72.546,
+    -13.163
+   ],
+   "entity": {
+    "name": "Machu Picchu",
+    "wikidata": "Q676203"
+   },
+   "active": false
+  },
+  {
+   "id": "chanka-land",
+   "kind": "site",
+   "label": "Chanka lands (approx.)",
+   "at": [
+    -73.37,
+    -13.66
+   ],
+   "entity": {
+    "name": "Chanka lands"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "maule",
+   "kind": "site",
+   "label": "Battle of the Maule",
+   "at": [
+    -71.698,
+    -35.57
+   ],
+   "entity": {
+    "name": "Battle of the Maule",
+    "wikidata": "Q2339983"
+   },
+   "active": false
+  },
+  {
+   "id": "cajamarca-battle",
+   "kind": "site",
+   "label": "Cajamarca, 1532",
+   "at": [
+    -78.517,
+    -7.157
+   ],
+   "entity": {
+    "name": "Capture of Atahualpa at Cajamarca",
+    "wikidata": "Q1425362"
+   },
+   "active": false
+  },
+  {
+   "id": "plague-note",
+   "kind": "site",
+   "label": "Possible epidemic, 1520s",
+   "at": [
+    -78.512,
+    -0.22
+   ],
+   "entity": {
+    "name": "Epidemic"
+   },
+   "active": false
+  },
+  {
+   "id": "chanka-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Pachacuti against the Chanka",
+   "line": [
+    [
+     -71.979,
+     -13.517
+    ],
+    [
+     -72.3394,
+     -13.5588
+    ],
+    [
+     -72.7,
+     -13.6
+    ],
+    [
+     -73.035,
+     -13.6302
+    ],
+    [
+     -73.37,
+     -13.66
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "south-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Pachacuti to Lake Titicaca",
+   "line": [
+    [
+     -71.979,
+     -13.517
+    ],
+    [
+     -71.7532,
+     -13.7782
+    ],
+    [
+     -71.5268,
+     -14.0392
+    ],
+    [
+     -71.3,
+     -14.3
+    ],
+    [
+     -71.0637,
+     -14.4942
+    ],
+    [
+     -70.8271,
+     -14.6882
+    ],
+    [
+     -70.59,
+     -14.882
+    ],
+    [
+     -70.436,
+     -15.0851
+    ],
+    [
+     -70.2816,
+     -15.2881
+    ],
+    [
+     -70.127,
+     -15.491
+    ],
+    [
+     -70.0755,
+     -15.667
+    ],
+    [
+     -70.024,
+     -15.843
+    ],
+    [
+     -69.8296,
+     -15.9651
+    ],
+    [
+     -69.635,
+     -16.087
+    ],
+    [
+     -69.459,
+     -16.213
+    ],
+    [
+     -69.2532,
+     -16.3891
+    ],
+    [
+     -69.047,
+     -16.565
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "north-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Topa Inca to Cajamarca",
+   "line": [
+    [
+     -71.979,
+     -13.517
+    ],
+    [
+     -72.3196,
+     -13.4118
+    ],
+    [
+     -72.66,
+     -13.3061
+    ],
+    [
+     -73.0,
+     -13.2
+    ],
+    [
+     -73.3065,
+     -13.1905
+    ],
+    [
+     -73.6131,
+     -13.1807
+    ],
+    [
+     -73.9195,
+     -13.1705
+    ],
+    [
+     -74.226,
+     -13.16
+    ],
+    [
+     -74.4701,
+     -12.9453
+    ],
+    [
+     -74.7138,
+     -12.7304
+    ],
+    [
+     -74.9571,
+     -12.5153
+    ],
+    [
+     -75.2,
+     -12.3
+    ],
+    [
+     -75.3501,
+     -12.0375
+    ],
+    [
+     -75.5,
+     -11.775
+    ],
+    [
+     -75.6437,
+     -11.4931
+    ],
+    [
+     -75.7871,
+     -11.211
+    ],
+    [
+     -75.9302,
+     -10.929
+    ],
+    [
+     -76.073,
+     -10.6468
+    ],
+    [
+     -76.2156,
+     -10.3646
+    ],
+    [
+     -76.3579,
+     -10.0823
+    ],
+    [
+     -76.5,
+     -9.8
+    ],
+    [
+     -76.7207,
+     -9.5203
+    ],
+    [
+     -76.941,
+     -9.2404
+    ],
+    [
+     -77.161,
+     -8.9604
+    ],
+    [
+     -77.3807,
+     -8.6803
+    ],
+    [
+     -77.6,
+     -8.4
+    ],
+    [
+     -77.7838,
+     -8.1516
+    ],
+    [
+     -77.9675,
+     -7.903
+    ],
+    [
+     -78.1508,
+     -7.6544
+    ],
+    [
+     -78.334,
+     -7.4058
+    ],
+    [
+     -78.517,
+     -7.157
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "chimor-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Topa Inca to Chan Chan",
+   "line": [
+    [
+     -78.517,
+     -7.157
+    ],
+    [
+     -78.6584,
+     -7.3785
+    ],
+    [
+     -78.8,
+     -7.6
+    ],
+    [
+     -78.9369,
+     -7.853
+    ],
+    [
+     -79.074,
+     -8.106
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "south-route2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Road to the Maule",
+   "line": [
+    [
+     -69.047,
+     -16.565
+    ],
+    [
+     -68.68,
+     -16.553
+    ],
+    [
+     -68.3672,
+     -16.6607
+    ],
+    [
+     -68.0541,
+     -16.7679
+    ],
+    [
+     -67.7407,
+     -16.8746
+    ],
+    [
+     -67.4268,
+     -16.9808
+    ],
+    [
+     -67.1127,
+     -17.0866
+    ],
+    [
+     -66.7981,
+     -17.1919
+    ],
+    [
+     -66.4832,
+     -17.2967
+    ],
+    [
+     -66.168,
+     -17.401
+    ],
+    [
+     -66.2243,
+     -17.7283
+    ],
+    [
+     -66.2809,
+     -18.0555
+    ],
+    [
+     -66.3377,
+     -18.3828
+    ],
+    [
+     -66.3947,
+     -18.71
+    ],
+    [
+     -66.4519,
+     -19.0372
+    ],
+    [
+     -66.5093,
+     -19.3644
+    ],
+    [
+     -66.5669,
+     -19.6915
+    ],
+    [
+     -66.6248,
+     -20.0187
+    ],
+    [
+     -66.683,
+     -20.3458
+    ],
+    [
+     -66.7414,
+     -20.6729
+    ],
+    [
+     -66.8,
+     -21.0
+    ],
+    [
+     -66.687,
+     -21.3163
+    ],
+    [
+     -66.5736,
+     -21.6325
+    ],
+    [
+     -66.4596,
+     -21.9486
+    ],
+    [
+     -66.3452,
+     -22.2647
+    ],
+    [
+     -66.2302,
+     -22.5806
+    ],
+    [
+     -66.1147,
+     -22.8965
+    ],
+    [
+     -65.9987,
+     -23.2123
+    ],
+    [
+     -65.8821,
+     -23.528
+    ],
+    [
+     -65.7649,
+     -23.8437
+    ],
+    [
+     -65.6472,
+     -24.1592
+    ],
+    [
+     -65.5289,
+     -24.4746
+    ],
+    [
+     -65.41,
+     -24.79
+    ],
+    [
+     -65.7607,
+     -24.6941
+    ],
+    [
+     -66.1108,
+     -24.5973
+    ],
+    [
+     -66.4603,
+     -24.4998
+    ],
+    [
+     -66.8094,
+     -24.4014
+    ],
+    [
+     -67.1578,
+     -24.3022
+    ],
+    [
+     -67.5058,
+     -24.2023
+    ],
+    [
+     -67.8532,
+     -24.1015
+    ],
+    [
+     -68.2,
+     -24.0
+    ],
+    [
+     -68.389,
+     -24.3072
+    ],
+    [
+     -68.5789,
+     -24.6143
+    ],
+    [
+     -68.7697,
+     -24.921
+    ],
+    [
+     -68.9615,
+     -25.2276
+    ],
+    [
+     -69.1542,
+     -25.5338
+    ],
+    [
+     -69.3479,
+     -25.8399
+    ],
+    [
+     -69.5427,
+     -26.1456
+    ],
+    [
+     -69.7384,
+     -26.4511
+    ],
+    [
+     -69.9352,
+     -26.7564
+    ],
+    [
+     -70.1331,
+     -27.0613
+    ],
+    [
+     -70.332,
+     -27.366
+    ],
+    [
+     -70.3718,
+     -27.7143
+    ],
+    [
+     -70.4119,
+     -28.0625
+    ],
+    [
+     -70.4522,
+     -28.4108
+    ],
+    [
+     -70.4928,
+     -28.759
+    ],
+    [
+     -70.5337,
+     -29.1072
+    ],
+    [
+     -70.5748,
+     -29.4554
+    ],
+    [
+     -70.6163,
+     -29.8036
+    ],
+    [
+     -70.658,
+     -30.1518
+    ],
+    [
+     -70.7,
+     -30.5
+    ],
+    [
+     -70.6947,
+     -30.8264
+    ],
+    [
+     -70.6894,
+     -31.1529
+    ],
+    [
+     -70.684,
+     -31.4793
+    ],
+    [
+     -70.6786,
+     -31.8058
+    ],
+    [
+     -70.6732,
+     -32.1322
+    ],
+    [
+     -70.6677,
+     -32.4587
+    ],
+    [
+     -70.6622,
+     -32.7851
+    ],
+    [
+     -70.6566,
+     -33.1116
+    ],
+    [
+     -70.651,
+     -33.438
+    ],
+    [
+     -70.7973,
+     -33.7431
+    ],
+    [
+     -70.9447,
+     -34.048
+    ],
+    [
+     -71.0932,
+     -34.3528
+    ],
+    [
+     -71.2427,
+     -34.6574
+    ],
+    [
+     -71.3933,
+     -34.9618
+    ],
+    [
+     -71.5451,
+     -35.266
+    ],
+    [
+     -71.698,
+     -35.57
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "quito-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Huayna Capac north",
+   "line": [
+    [
+     -78.517,
+     -7.157
+    ],
+    [
+     -78.694,
+     -6.8457
+    ],
+    [
+     -78.8708,
+     -6.5344
+    ],
+    [
+     -79.0474,
+     -6.223
+    ],
+    [
+     -79.2238,
+     -5.9115
+    ],
+    [
+     -79.4,
+     -5.6
+    ],
+    [
+     -79.375,
+     -5.25
+    ],
+    [
+     -79.3499,
+     -4.9
+    ],
+    [
+     -79.325,
+     -4.55
+    ],
+    [
+     -79.3,
+     -4.2
+    ],
+    [
+     -79.2302,
+     -3.8733
+    ],
+    [
+     -79.1604,
+     -3.5465
+    ],
+    [
+     -79.0907,
+     -3.2198
+    ],
+    [
+     -79.021,
+     -2.893
+    ],
+    [
+     -78.9907,
+     -2.5448
+    ],
+    [
+     -78.9605,
+     -2.1965
+    ],
+    [
+     -78.9302,
+     -1.8483
+    ],
+    [
+     -78.9,
+     -1.5
+    ],
+    [
+     -78.803,
+     -1.18
+    ],
+    [
+     -78.706,
+     -0.86
+    ],
+    [
+     -78.609,
+     -0.54
+    ],
+    [
+     -78.512,
+     -0.22
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "garcia-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Aleixo Garcia, 1524",
+   "line": [
+    [
+     -57.64,
+     -25.28
+    ],
+    [
+     -57.6064,
+     -24.9672
+    ],
+    [
+     -57.573,
+     -24.6544
+    ],
+    [
+     -57.5398,
+     -24.3415
+    ],
+    [
+     -57.5067,
+     -24.0287
+    ],
+    [
+     -57.4738,
+     -23.7159
+    ],
+    [
+     -57.441,
+     -23.403
+    ],
+    [
+     -57.5033,
+     -23.0652
+    ],
+    [
+     -57.5654,
+     -22.7274
+    ],
+    [
+     -57.6271,
+     -22.3896
+    ],
+    [
+     -57.6885,
+     -22.0517
+    ],
+    [
+     -57.7496,
+     -21.7138
+    ],
+    [
+     -57.8104,
+     -21.3759
+    ],
+    [
+     -57.871,
+     -21.038
+    ],
+    [
+     -57.8422,
+     -20.7233
+    ],
+    [
+     -57.8135,
+     -20.4087
+    ],
+    [
+     -57.785,
+     -20.094
+    ],
+    [
+     -57.7565,
+     -19.7794
+    ],
+    [
+     -57.7282,
+     -19.4647
+    ],
+    [
+     -57.7,
+     -19.15
+    ],
+    [
+     -58.0281,
+     -19.1875
+    ],
+    [
+     -58.3564,
+     -19.2244
+    ],
+    [
+     -58.6849,
+     -19.2607
+    ],
+    [
+     -59.0134,
+     -19.2964
+    ],
+    [
+     -59.3421,
+     -19.3315
+    ],
+    [
+     -59.671,
+     -19.3661
+    ],
+    [
+     -60.0,
+     -19.4
+    ],
+    [
+     -60.3596,
+     -19.4414
+    ],
+    [
+     -60.7195,
+     -19.4821
+    ],
+    [
+     -61.0795,
+     -19.5221
+    ],
+    [
+     -61.4396,
+     -19.5614
+    ],
+    [
+     -61.8,
+     -19.6
+    ],
+    [
+     -62.1499,
+     -19.649
+    ],
+    [
+     -62.5001,
+     -19.6974
+    ],
+    [
+     -62.8504,
+     -19.745
+    ],
+    [
+     -63.201,
+     -19.792
+    ],
+    [
+     -63.5448,
+     -19.6715
+    ],
+    [
+     -63.8881,
+     -19.5503
+    ],
+    [
+     -64.2309,
+     -19.4285
+    ],
+    [
+     -64.5732,
+     -19.3061
+    ],
+    [
+     -64.915,
+     -19.183
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sea-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Pizarro's voyage, 1531",
+   "line": [
+    [
+     -79.52,
+     8.98
+    ],
+    [
+     -79.8143,
+     8.3202
+    ],
+    [
+     -80.1076,
+     7.6602
+    ],
+    [
+     -80.4,
+     7.0
+    ],
+    [
+     -80.5255,
+     6.25
+    ],
+    [
+     -80.6506,
+     5.5001
+    ],
+    [
+     -80.7755,
+     4.75
+    ],
+    [
+     -80.9,
+     4.0
+    ],
+    [
+     -80.8248,
+     3.125
+    ],
+    [
+     -80.7498,
+     2.25
+    ],
+    [
+     -80.6749,
+     1.375
+    ],
+    [
+     -80.6,
+     0.5
+    ],
+    [
+     -80.95,
+     -0.25
+    ],
+    [
+     -81.3,
+     -1.0
+    ],
+    [
+     -81.3,
+     -1.7
+    ],
+    [
+     -81.3,
+     -2.4
+    ],
+    [
+     -80.7001,
+     -2.6001
+    ],
+    [
+     -80.1,
+     -2.8
+    ],
+    [
+     -80.46,
+     -3.571
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "piz-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Pizarro to Cajamarca",
+   "line": [
+    [
+     -80.46,
+     -3.571
+    ],
+    [
+     -80.4933,
+     -3.8962
+    ],
+    [
+     -80.5267,
+     -4.2214
+    ],
+    [
+     -80.5601,
+     -4.5466
+    ],
+    [
+     -80.5935,
+     -4.8718
+    ],
+    [
+     -80.627,
+     -5.197
+    ],
+    [
+     -80.3705,
+     -5.3729
+    ],
+    [
+     -80.1138,
+     -5.5487
+    ],
+    [
+     -79.857,
+     -5.7244
+    ],
+    [
+     -79.6,
+     -5.9
+    ],
+    [
+     -79.4335,
+     -6.1334
+    ],
+    [
+     -79.2668,
+     -6.3667
+    ],
+    [
+     -79.1,
+     -6.6
+    ],
+    [
+     -78.9058,
+     -6.7857
+    ],
+    [
+     -78.7115,
+     -6.9714
+    ],
+    [
+     -78.517,
+     -7.157
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "extent",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Inca lands (approximate)",
+   "area": [
+    [
+     -71.8703,
+     -13.8609
+    ],
+    [
+     -73.4731,
+     -14.0055
+    ],
+    [
+     -73.6505,
+     -13.895
+    ],
+    [
+     -73.7369,
+     -13.7084
+    ],
+    [
+     -73.7046,
+     -13.5063
+    ],
+    [
+     -73.5643,
+     -13.3539
+    ],
+    [
+     -72.6789,
+     -12.8274
+    ],
+    [
+     -72.5432,
+     -12.8033
+    ],
+    [
+     -72.3464,
+     -12.8604
+    ],
+    [
+     -71.7798,
+     -13.2139
+    ],
+    [
+     -71.6434,
+     -13.3659
+    ],
+    [
+     -71.6283,
+     -13.6317
+    ],
+    [
+     -71.747,
+     -13.7973
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "inca"
+  },
+  {
+   "id": "south-region",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Southern lands (approximate)",
+   "area": [
+    [
+     -71.3598,
+     -35.7182
+    ],
+    [
+     -71.5193,
+     -35.848
+    ],
+    [
+     -71.8145,
+     -35.8702
+    ],
+    [
+     -72.0402,
+     -35.7142
+    ],
+    [
+     -72.079,
+     -35.5335
+    ],
+    [
+     -69.7007,
+     -15.7299
+    ],
+    [
+     -69.5825,
+     -15.5163
+    ],
+    [
+     -69.3423,
+     -15.447
+    ],
+    [
+     -65.9692,
+     -17.15
+    ],
+    [
+     -64.6391,
+     -19.0067
+    ],
+    [
+     -64.583,
+     -19.208
+    ],
+    [
+     -65.075,
+     -24.8716
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "inca"
+  },
+  {
+   "id": "north-region",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Northern lands (approximate)",
+   "area": [
+    [
+     [
+      -79.9629,
+      -4.7484
+     ],
+     [
+      -79.9647,
+      -4.658
+     ],
+     [
+      -79.9757,
+      -4.5674
+     ],
+     [
+      -79.9668,
+      -4.5556
+     ],
+     [
+      -79.9671,
+      -4.5419
+     ],
+     [
+      -79.87,
+      -4.4188
+     ],
+     [
+      -79.8622,
+      -4.4163
+     ],
+     [
+      -79.4548,
+      -3.8738
+     ],
+     [
+      -79.2874,
+      -2.8485
+     ],
+     [
+      -79.2827,
+      -2.841
+     ],
+     [
+      -79.1689,
+      -1.4767
+     ],
+     [
+      -79.1681,
+      -1.4752
+     ],
+     [
+      -79.1686,
+      -1.4736
+     ],
+     [
+      -78.7702,
+      -0.1417
+     ],
+     [
+      -78.6392,
+      0.0179
+     ],
+     [
+      -78.4856,
+      0.0485
+     ],
+     [
+      -78.3035,
+      -0.0488
+     ],
+     [
+      -78.2435,
+      -0.2464
+     ],
+     [
+      -78.6386,
+      -1.5499
+     ],
+     [
+      -78.7538,
+      -2.8785
+     ],
+     [
+      -78.751,
+      -2.8847
+     ],
+     [
+      -78.758,
+      -2.9263
+     ],
+     [
+      -78.7616,
+      -2.9683
+     ],
+     [
+      -78.7662,
+      -2.9753
+     ],
+     [
+      -78.946,
+      -4.0502
+     ],
+     [
+      -78.9444,
+      -4.0633
+     ],
+     [
+      -78.9493,
+      -4.0697
+     ],
+     [
+      -78.9521,
+      -4.0866
+     ],
+     [
+      -79.0479,
+      -4.2106
+     ],
+     [
+      -79.0593,
+      -4.2145
+     ],
+     [
+      -79.4167,
+      -4.6845
+     ],
+     [
+      -79.2349,
+      -5.0765
+     ],
+     [
+      -79.2348,
+      -5.0765
+     ],
+     [
+      -78.2724,
+      -7.0392
+     ],
+     [
+      -78.26,
+      -7.2453
+     ],
+     [
+      -78.3528,
+      -7.3721
+     ],
+     [
+      -78.5542,
+      -7.4243
+     ],
+     [
+      -78.7338,
+      -7.3198
+     ],
+     [
+      -79.695,
+      -5.3563
+     ],
+     [
+      -79.6977,
+      -5.3087
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "inca"
+  }
+ ],
+ "steps": [
+  {
+   "id": "chanka",
+   "title": "Pachacuti and the Chanka war",
+   "time": "1438",
+   "narrative": "Cusco began as a small highland city-state, spreading its influence into the Sacred Valley by battles, marriages and alliances. In the traditional story the Chanka attacked Cusco; after beating them there, the Inca armies marched into Chanka territory, in what is now Apurimac, and defeated them at Yahuarpampa. The victor, Cusi Yupanqui, took the name Pachacuti, the turn of the world, became the ninth ruler and began the expansion that made Cusco an empire, in 1438 by John Rowe's dating. The war is semi-legendary and its date unknown.",
+   "positions": {
+    "pachacuti": {
+     "at": [
+      -73.37,
+      -13.66
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pachacuti",
+     "type": "march",
+     "path": [
+      [
+       -71.979,
+       -13.517
+      ],
+      [
+       -72.7,
+       -13.6
+      ],
+      [
+       -73.37,
+       -13.66
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1438,
+    "end": {
+     "year": 1438,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -73.0,
+     -13.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "role": "the realm Cusco became",
+     "show": true
+    },
+    {
+     "name": "Pachacútec",
+     "wikidata": "Q213758",
+     "role": "ruler of Cusco"
+    },
+    {
+     "name": "Chanka–Inca War",
+     "wikidata": "Q5643516",
+     "role": "semi-legendary war"
+    }
+   ],
+   "features": {
+    "extent": {
+     "active": true,
+     "area": [
+      [
+       -71.8703,
+       -13.8609
+      ],
+      [
+       -73.4731,
+       -14.0055
+      ],
+      [
+       -73.6505,
+       -13.895
+      ],
+      [
+       -73.7369,
+       -13.7084
+      ],
+      [
+       -73.7046,
+       -13.5063
+      ],
+      [
+       -73.5643,
+       -13.3539
+      ],
+      [
+       -72.6789,
+       -12.8274
+      ],
+      [
+       -72.5432,
+       -12.8033
+      ],
+      [
+       -72.3464,
+       -12.8604
+      ],
+      [
+       -71.7798,
+       -13.2139
+      ],
+      [
+       -71.6434,
+       -13.3659
+      ],
+      [
+       -71.6283,
+       -13.6317
+      ],
+      [
+       -71.747,
+       -13.7973
+      ]
+     ]
+    },
+    "cusco": {
+     "active": true
+    },
+    "chanka-route": {
+     "active": true,
+     "line": [
+      [
+       -71.979,
+       -13.517
+      ],
+      [
+       -72.3394,
+       -13.5588
+      ],
+      [
+       -72.7,
+       -13.6
+      ],
+      [
+       -73.035,
+       -13.6302
+      ],
+      [
+       -73.37,
+       -13.66
+      ]
+     ]
+    },
+    "chanka-land": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "south-core",
+   "title": "Machu Picchu and the highland core",
+   "time": "1438-1463",
+   "narrative": "Pachacuti reorganised the kingdom of Cusco as Tawantinsuyu, the four parts, with the Sapa Inca at the head and four provincial governments: Chinchaysuyu to the north-west, Antisuyu north-east, Kuntisuyu south-west and Qullasuyu south-east. He sent spies ahead, then envoys with textiles, and most peoples submitted; those who refused were conquered and their rulers executed. Machu Picchu is thought to be his work. Among his first targets were the Colla and Lupaca of Lake Titicaca: he beat the Colla at Ayaviri, and Rowe puts his border at the Desaguadero river.",
+   "positions": {
+    "pachacuti": {
+     "at": [
+      -69.047,
+      -16.565
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pachacuti",
+     "type": "march",
+     "path": [
+      [
+       -73.37,
+       -13.66
+      ],
+      [
+       -71.979,
+       -13.517
+      ],
+      [
+       -71.3,
+       -14.3
+      ],
+      [
+       -70.59,
+       -14.882
+      ],
+      [
+       -70.127,
+       -15.491
+      ],
+      [
+       -70.024,
+       -15.843
+      ],
+      [
+       -69.635,
+       -16.087
+      ],
+      [
+       -69.459,
+       -16.213
+      ],
+      [
+       -69.047,
+       -16.565
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1438,
+    "end": {
+     "year": 1463,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -71.5,
+     -14.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "show": true
+    },
+    {
+     "name": "Pachacútec",
+     "wikidata": "Q213758",
+     "role": "reorganised the state"
+    },
+    {
+     "name": "Machu Picchu",
+     "wikidata": "Q676203",
+     "role": "royal estate"
+    },
+    {
+     "name": "Cusco",
+     "wikidata": "Q5582862",
+     "role": "capital"
+    }
+   ],
+   "features": {
+    "extent": {
+     "area": [
+      [
+       -68.6545,
+       -16.4167
+      ],
+      [
+       -68.6339,
+       -16.6488
+      ],
+      [
+       -68.7504,
+       -16.8532
+      ],
+      [
+       -69.0475,
+       -16.9696
+      ],
+      [
+       -69.2806,
+       -16.902
+      ],
+      [
+       -74.4638,
+       -13.4918
+      ],
+      [
+       -74.6349,
+       -13.2325
+      ],
+      [
+       -74.5688,
+       -12.9314
+      ],
+      [
+       -74.3821,
+       -12.785
+      ],
+      [
+       -74.224,
+       -12.7555
+      ],
+      [
+       -72.5468,
+       -12.7583
+      ],
+      [
+       -72.3215,
+       -12.8226
+      ],
+      [
+       -71.7008,
+       -13.2162
+      ],
+      [
+       -69.0987,
+       -15.4561
+      ],
+      [
+       -68.9847,
+       -15.6123
+      ]
+     ]
+    },
+    "machu": {
+     "active": true
+    },
+    "south-route": {
+     "active": true,
+     "line": [
+      [
+       -71.979,
+       -13.517
+      ],
+      [
+       -71.7532,
+       -13.7782
+      ],
+      [
+       -71.5268,
+       -14.0392
+      ],
+      [
+       -71.3,
+       -14.3
+      ],
+      [
+       -71.0637,
+       -14.4942
+      ],
+      [
+       -70.8271,
+       -14.6882
+      ],
+      [
+       -70.59,
+       -14.882
+      ],
+      [
+       -70.436,
+       -15.0851
+      ],
+      [
+       -70.2816,
+       -15.2881
+      ],
+      [
+       -70.127,
+       -15.491
+      ],
+      [
+       -70.0755,
+       -15.667
+      ],
+      [
+       -70.024,
+       -15.843
+      ],
+      [
+       -69.8296,
+       -15.9651
+      ],
+      [
+       -69.635,
+       -16.087
+      ],
+      [
+       -69.459,
+       -16.213
+      ],
+      [
+       -69.2532,
+       -16.3891
+      ],
+      [
+       -69.047,
+       -16.565
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "north",
+   "title": "Topa Inca marches north",
+   "time": "1463-1470",
+   "narrative": "Pachacuti made his son Topa Inca Yupanqui co-ruler and commander after another son, Amaru Yupanqui, almost led the Inca forces to defeat in a revolt. Pachacuti's general Capac Yupanqui had already campaigned north through the central Andes as far as the Cajamarca chiefdom. From 1463, in Rowe's dating, Topa Inca led the northern wars, subduing Hatun Xauxa (Jauja), the Bombon plateau and Huaylas, and other campaigns went on into what is now Ecuador, where he rebuilt Quito. The route and order drawn here are reconstructed.",
+   "positions": {
+    "pachacuti": {
+     "state": "hidden"
+    },
+    "topa": {
+     "at": [
+      -78.517,
+      -7.157
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "topa",
+     "type": "march",
+     "path": [
+      [
+       -71.979,
+       -13.517
+      ],
+      [
+       -73.0,
+       -13.2
+      ],
+      [
+       -74.226,
+       -13.16
+      ],
+      [
+       -75.2,
+       -12.3
+      ],
+      [
+       -75.5,
+       -11.775
+      ],
+      [
+       -75.5,
+       -11.775
+      ],
+      [
+       -76.5,
+       -9.8
+      ],
+      [
+       -77.6,
+       -8.4
+      ],
+      [
+       -78.517,
+       -7.157
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1463,
+    "end": {
+     "year": 1470,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     -9.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "show": true
+    },
+    {
+     "name": "Túpac Inca Yupanqui",
+     "wikidata": "Q311415",
+     "role": "commander and heir"
+    }
+   ],
+   "features": {
+    "extent": {
+     "area": [
+      [
+       [
+        -68.6798,
+        -16.6395
+       ],
+       [
+        -68.8401,
+        -16.8652
+       ],
+       [
+        -69.0474,
+        -16.9246
+       ],
+       [
+        -69.2546,
+        -16.8646
+       ],
+       [
+        -74.4151,
+        -13.4696
+       ],
+       [
+        -77.0286,
+        -12.5912
+       ],
+       [
+        -77.1936,
+        -12.4767
+       ],
+       [
+        -78.8631,
+        -7.263
+       ],
+       [
+        -78.8622,
+        -7.0479
+       ],
+       [
+        -78.7379,
+        -6.8718
+       ],
+       [
+        -78.4616,
+        -6.8016
+       ],
+       [
+        -78.2196,
+        -6.9519
+       ],
+       [
+        -74.0332,
+        -12.8007
+       ],
+       [
+        -72.5467,
+        -12.8033
+       ],
+       [
+        -72.3464,
+        -12.8604
+       ],
+       [
+        -71.7317,
+        -13.2496
+       ],
+       [
+        -69.1294,
+        -15.4899
+       ],
+       [
+        -69.0282,
+        -15.6287
+       ],
+       [
+        -68.6981,
+        -16.4332
+       ]
+      ]
+     ]
+    },
+    "north-region": {
+     "active": true,
+     "area": [
+      [
+       [
+        -79.9629,
+        -4.7484
+       ],
+       [
+        -79.9647,
+        -4.658
+       ],
+       [
+        -79.9757,
+        -4.5674
+       ],
+       [
+        -79.9668,
+        -4.5556
+       ],
+       [
+        -79.9671,
+        -4.5419
+       ],
+       [
+        -79.87,
+        -4.4188
+       ],
+       [
+        -79.8622,
+        -4.4163
+       ],
+       [
+        -79.4548,
+        -3.8738
+       ],
+       [
+        -79.2874,
+        -2.8485
+       ],
+       [
+        -79.2827,
+        -2.841
+       ],
+       [
+        -79.1689,
+        -1.4767
+       ],
+       [
+        -79.1681,
+        -1.4752
+       ],
+       [
+        -79.1686,
+        -1.4736
+       ],
+       [
+        -78.7702,
+        -0.1417
+       ],
+       [
+        -78.6392,
+        0.0179
+       ],
+       [
+        -78.4856,
+        0.0485
+       ],
+       [
+        -78.3035,
+        -0.0488
+       ],
+       [
+        -78.2435,
+        -0.2464
+       ],
+       [
+        -78.6386,
+        -1.5499
+       ],
+       [
+        -78.7538,
+        -2.8785
+       ],
+       [
+        -78.751,
+        -2.8847
+       ],
+       [
+        -78.758,
+        -2.9263
+       ],
+       [
+        -78.7616,
+        -2.9683
+       ],
+       [
+        -78.7662,
+        -2.9753
+       ],
+       [
+        -78.946,
+        -4.0502
+       ],
+       [
+        -78.9444,
+        -4.0633
+       ],
+       [
+        -78.9493,
+        -4.0697
+       ],
+       [
+        -78.9521,
+        -4.0866
+       ],
+       [
+        -79.0479,
+        -4.2106
+       ],
+       [
+        -79.0593,
+        -4.2145
+       ],
+       [
+        -79.4167,
+        -4.6845
+       ],
+       [
+        -79.2349,
+        -5.0765
+       ],
+       [
+        -79.2348,
+        -5.0765
+       ],
+       [
+        -78.2724,
+        -7.0392
+       ],
+       [
+        -78.26,
+        -7.2453
+       ],
+       [
+        -78.3528,
+        -7.3721
+       ],
+       [
+        -78.5542,
+        -7.4243
+       ],
+       [
+        -78.7338,
+        -7.3198
+       ],
+       [
+        -79.695,
+        -5.3563
+       ],
+       [
+        -79.6977,
+        -5.3087
+       ]
+      ]
+     ]
+    },
+    "north-route": {
+     "active": true,
+     "line": [
+      [
+       -71.979,
+       -13.517
+      ],
+      [
+       -72.3196,
+       -13.4118
+      ],
+      [
+       -72.66,
+       -13.3061
+      ],
+      [
+       -73.0,
+       -13.2
+      ],
+      [
+       -73.3065,
+       -13.1905
+      ],
+      [
+       -73.6131,
+       -13.1807
+      ],
+      [
+       -73.9195,
+       -13.1705
+      ],
+      [
+       -74.226,
+       -13.16
+      ],
+      [
+       -74.4701,
+       -12.9453
+      ],
+      [
+       -74.7138,
+       -12.7304
+      ],
+      [
+       -74.9571,
+       -12.5153
+      ],
+      [
+       -75.2,
+       -12.3
+      ],
+      [
+       -75.3501,
+       -12.0375
+      ],
+      [
+       -75.5,
+       -11.775
+      ],
+      [
+       -75.6437,
+       -11.4931
+      ],
+      [
+       -75.7871,
+       -11.211
+      ],
+      [
+       -75.9302,
+       -10.929
+      ],
+      [
+       -76.073,
+       -10.6468
+      ],
+      [
+       -76.2156,
+       -10.3646
+      ],
+      [
+       -76.3579,
+       -10.0823
+      ],
+      [
+       -76.5,
+       -9.8
+      ],
+      [
+       -76.7207,
+       -9.5203
+      ],
+      [
+       -76.941,
+       -9.2404
+      ],
+      [
+       -77.161,
+       -8.9604
+      ],
+      [
+       -77.3807,
+       -8.6803
+      ],
+      [
+       -77.6,
+       -8.4
+      ],
+      [
+       -77.7838,
+       -8.1516
+      ],
+      [
+       -77.9675,
+       -7.903
+      ],
+      [
+       -78.1508,
+       -7.6544
+      ],
+      [
+       -78.334,
+       -7.4058
+      ],
+      [
+       -78.517,
+       -7.157
+      ]
+     ]
+    },
+    "cajamarca": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "chimor",
+   "title": "The fall of Chimor",
+   "time": "c. 1470",
+   "narrative": "Topa Inca's most important conquest was the kingdom of Chimor, the Incas' only serious rival for the coast, which held the north coast round its capital Chan Chan. Using Cajamarca as his base, he struck from the mountains and forced the Chimu ruler Minchancaman to surrender by cutting the Moche river canals that watered Chan Chan. Minchancaman was taken to Cusco. The Chimor article dates the conquest to around 1470 but says it was only nearly complete when Huayna Capac took the throne in 1493; the Topa Inca article puts the capture of Chan Chan before 1471.",
+   "positions": {
+    "topa": {
+     "at": [
+      -79.074,
+      -8.106
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "topa",
+     "type": "march",
+     "path": [
+      [
+       -78.517,
+       -7.157
+      ],
+      [
+       -78.8,
+       -7.6
+      ],
+      [
+       -79.074,
+       -8.106
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1470,
+    "end": {
+     "year": 1470,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -77.8,
+     -8.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "show": true
+    },
+    {
+     "name": "Chimor",
+     "wikidata": "Q581741",
+     "role": "coastal rival, conquered",
+     "show": true
+    },
+    {
+     "name": "Túpac Inca Yupanqui",
+     "wikidata": "Q311415",
+     "role": "commander"
+    }
+   ],
+   "features": {
+    "extent": {
+     "area": [
+      [
+       [
+        -68.6798,
+        -16.6395
+       ],
+       [
+        -68.8401,
+        -16.8652
+       ],
+       [
+        -69.0474,
+        -16.9246
+       ],
+       [
+        -69.2546,
+        -16.8646
+       ],
+       [
+        -74.4155,
+        -13.4693
+       ],
+       [
+        -77.0285,
+        -12.5912
+       ],
+       [
+        -77.1954,
+        -12.4744
+       ],
+       [
+        -79.4239,
+        -8.2024
+       ],
+       [
+        -79.3877,
+        -7.9246
+       ],
+       [
+        -78.7342,
+        -6.869
+       ],
+       [
+        -78.4592,
+        -6.802
+       ],
+       [
+        -78.2195,
+        -6.9519
+       ],
+       [
+        -74.0333,
+        -12.8007
+       ],
+       [
+        -72.5467,
+        -12.8033
+       ],
+       [
+        -72.3464,
+        -12.8604
+       ],
+       [
+        -71.7317,
+        -13.2496
+       ],
+       [
+        -69.1294,
+        -15.4899
+       ],
+       [
+        -69.0282,
+        -15.6287
+       ],
+       [
+        -68.6981,
+        -16.4332
+       ]
+      ]
+     ]
+    },
+    "north-region": {
+     "area": [
+      [
+       [
+        -79.0529,
+        -8.375
+       ],
+       [
+        -79.2052,
+        -8.3425
+       ],
+       [
+        -79.3146,
+        -8.2327
+       ],
+       [
+        -80.8665,
+        -5.323
+       ],
+       [
+        -80.876,
+        -5.2341
+       ],
+       [
+        -80.8965,
+        -5.1694
+       ],
+       [
+        -80.7436,
+        -3.6857
+       ],
+       [
+        -80.7653,
+        -3.65
+       ],
+       [
+        -80.7325,
+        -3.4127
+       ],
+       [
+        -78.7842,
+        -0.062
+       ],
+       [
+        -78.588,
+        0.0854
+       ],
+       [
+        -78.3456,
+        0.0472
+       ],
+       [
+        -78.2237,
+        -0.0937
+       ],
+       [
+        -78.2028,
+        -0.2788
+       ],
+       [
+        -78.7279,
+        -3.0087
+       ],
+       [
+        -78.7803,
+        -3.0646
+       ],
+       [
+        -78.9382,
+        -4.0355
+       ],
+       [
+        -78.9457,
+        -4.0525
+       ],
+       [
+        -78.9444,
+        -4.0633
+       ],
+       [
+        -78.9493,
+        -4.0697
+       ],
+       [
+        -78.9521,
+        -4.0866
+       ],
+       [
+        -78.9723,
+        -4.1128
+       ],
+       [
+        -78.992,
+        -4.1573
+       ],
+       [
+        -79.4088,
+        -4.6877
+       ],
+       [
+        -79.3514,
+        -4.8252
+       ],
+       [
+        -79.2349,
+        -5.0765
+       ],
+       [
+        -79.2348,
+        -5.0765
+       ],
+       [
+        -79.2196,
+        -5.1074
+       ],
+       [
+        -79.2071,
+        -5.1216
+       ],
+       [
+        -79.0187,
+        -5.5172
+       ],
+       [
+        -78.2724,
+        -7.0392
+       ],
+       [
+        -78.2693,
+        -7.0908
+       ],
+       [
+        -78.2456,
+        -7.1406
+       ],
+       [
+        -78.2621,
+        -7.2099
+       ],
+       [
+        -78.26,
+        -7.2453
+       ],
+       [
+        -78.2756,
+        -7.2667
+       ],
+       [
+        -78.2818,
+        -7.2925
+       ],
+       [
+        -78.9075,
+        -8.3196
+       ]
+      ]
+     ]
+    },
+    "chimor-route": {
+     "active": true,
+     "line": [
+      [
+       -78.517,
+       -7.157
+      ],
+      [
+       -78.6584,
+       -7.3785
+      ],
+      [
+       -78.8,
+       -7.6
+      ],
+      [
+       -78.9369,
+       -7.853
+      ],
+      [
+       -79.074,
+       -8.106
+      ]
+     ]
+    },
+    "chanchan": {
+     "active": true,
+     "state": "captured",
+     "by": "inca"
+    }
+   }
+  },
+  {
+   "id": "south",
+   "title": "Topa Inca rules and the road south",
+   "time": "1471-1493",
+   "narrative": "Pachacuti died in 1471 and Topa Inca ruled alone until 1493. In the traditional account, from Garcilaso de la Vega, his general Sinchiruca subdued northern Chile, Copiapo, Coquimbo and the Maipo valley round modern Santiago, then sent 20,000 men to the Maule, where the Mapuche and their allies fought them for three days without result and the advance south stopped. Osvaldo Silva agrees the battle was indecisive but dates it to about 1532, and argues that the Incas lacked the incentive to conquer a non-urban society. The routes are reconstructed.",
+   "positions": {
+    "topa": {
+     "state": "hidden"
+    },
+    "topa-south": {
+     "at": [
+      -71.698,
+      -35.57
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "topa-south",
+     "type": "march",
+     "path": [
+      [
+       -71.979,
+       -13.517
+      ],
+      [
+       -71.3,
+       -14.3
+      ],
+      [
+       -70.59,
+       -14.882
+      ],
+      [
+       -70.127,
+       -15.491
+      ],
+      [
+       -70.024,
+       -15.843
+      ],
+      [
+       -69.635,
+       -16.087
+      ],
+      [
+       -69.459,
+       -16.213
+      ],
+      [
+       -69.047,
+       -16.565
+      ],
+      [
+       -68.68,
+       -16.553
+      ],
+      [
+       -66.168,
+       -17.401
+      ],
+      [
+       -66.8,
+       -21.0
+      ],
+      [
+       -65.41,
+       -24.79
+      ],
+      [
+       -68.2,
+       -24.0
+      ],
+      [
+       -70.332,
+       -27.366
+      ],
+      [
+       -70.7,
+       -30.5
+      ],
+      [
+       -70.651,
+       -33.438
+      ],
+      [
+       -71.698,
+       -35.57
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1471,
+    "end": {
+     "year": 1493,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -69.0,
+     -24.0
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "show": true
+    },
+    {
+     "name": "Túpac Inca Yupanqui",
+     "wikidata": "Q311415",
+     "role": "Sapa Inca"
+    },
+    {
+     "name": "Battle of the Maule",
+     "wikidata": "Q2339983",
+     "role": "southern limit"
+    },
+    {
+     "name": "Mapuche",
+     "wikidata": "Q178484",
+     "role": "resisted the advance"
+    }
+   ],
+   "features": {
+    "south-region": {
+     "active": true,
+     "area": [
+      [
+       -71.3598,
+       -35.7182
+      ],
+      [
+       -71.5193,
+       -35.848
+      ],
+      [
+       -71.8145,
+       -35.8702
+      ],
+      [
+       -72.0402,
+       -35.7142
+      ],
+      [
+       -72.079,
+       -35.5335
+      ],
+      [
+       -69.7007,
+       -15.7299
+      ],
+      [
+       -69.5825,
+       -15.5163
+      ],
+      [
+       -69.3423,
+       -15.447
+      ],
+      [
+       -65.9692,
+       -17.15
+      ],
+      [
+       -64.6391,
+       -19.0067
+      ],
+      [
+       -64.583,
+       -19.208
+      ],
+      [
+       -65.075,
+       -24.8716
+      ]
+     ]
+    },
+    "south-route2": {
+     "active": true,
+     "line": [
+      [
+       -69.047,
+       -16.565
+      ],
+      [
+       -68.68,
+       -16.553
+      ],
+      [
+       -68.3672,
+       -16.6607
+      ],
+      [
+       -68.0541,
+       -16.7679
+      ],
+      [
+       -67.7407,
+       -16.8746
+      ],
+      [
+       -67.4268,
+       -16.9808
+      ],
+      [
+       -67.1127,
+       -17.0866
+      ],
+      [
+       -66.7981,
+       -17.1919
+      ],
+      [
+       -66.4832,
+       -17.2967
+      ],
+      [
+       -66.168,
+       -17.401
+      ],
+      [
+       -66.2243,
+       -17.7283
+      ],
+      [
+       -66.2809,
+       -18.0555
+      ],
+      [
+       -66.3377,
+       -18.3828
+      ],
+      [
+       -66.3947,
+       -18.71
+      ],
+      [
+       -66.4519,
+       -19.0372
+      ],
+      [
+       -66.5093,
+       -19.3644
+      ],
+      [
+       -66.5669,
+       -19.6915
+      ],
+      [
+       -66.6248,
+       -20.0187
+      ],
+      [
+       -66.683,
+       -20.3458
+      ],
+      [
+       -66.7414,
+       -20.6729
+      ],
+      [
+       -66.8,
+       -21.0
+      ],
+      [
+       -66.687,
+       -21.3163
+      ],
+      [
+       -66.5736,
+       -21.6325
+      ],
+      [
+       -66.4596,
+       -21.9486
+      ],
+      [
+       -66.3452,
+       -22.2647
+      ],
+      [
+       -66.2302,
+       -22.5806
+      ],
+      [
+       -66.1147,
+       -22.8965
+      ],
+      [
+       -65.9987,
+       -23.2123
+      ],
+      [
+       -65.8821,
+       -23.528
+      ],
+      [
+       -65.7649,
+       -23.8437
+      ],
+      [
+       -65.6472,
+       -24.1592
+      ],
+      [
+       -65.5289,
+       -24.4746
+      ],
+      [
+       -65.41,
+       -24.79
+      ],
+      [
+       -65.7607,
+       -24.6941
+      ],
+      [
+       -66.1108,
+       -24.5973
+      ],
+      [
+       -66.4603,
+       -24.4998
+      ],
+      [
+       -66.8094,
+       -24.4014
+      ],
+      [
+       -67.1578,
+       -24.3022
+      ],
+      [
+       -67.5058,
+       -24.2023
+      ],
+      [
+       -67.8532,
+       -24.1015
+      ],
+      [
+       -68.2,
+       -24.0
+      ],
+      [
+       -68.389,
+       -24.3072
+      ],
+      [
+       -68.5789,
+       -24.6143
+      ],
+      [
+       -68.7697,
+       -24.921
+      ],
+      [
+       -68.9615,
+       -25.2276
+      ],
+      [
+       -69.1542,
+       -25.5338
+      ],
+      [
+       -69.3479,
+       -25.8399
+      ],
+      [
+       -69.5427,
+       -26.1456
+      ],
+      [
+       -69.7384,
+       -26.4511
+      ],
+      [
+       -69.9352,
+       -26.7564
+      ],
+      [
+       -70.1331,
+       -27.0613
+      ],
+      [
+       -70.332,
+       -27.366
+      ],
+      [
+       -70.3718,
+       -27.7143
+      ],
+      [
+       -70.4119,
+       -28.0625
+      ],
+      [
+       -70.4522,
+       -28.4108
+      ],
+      [
+       -70.4928,
+       -28.759
+      ],
+      [
+       -70.5337,
+       -29.1072
+      ],
+      [
+       -70.5748,
+       -29.4554
+      ],
+      [
+       -70.6163,
+       -29.8036
+      ],
+      [
+       -70.658,
+       -30.1518
+      ],
+      [
+       -70.7,
+       -30.5
+      ],
+      [
+       -70.6947,
+       -30.8264
+      ],
+      [
+       -70.6894,
+       -31.1529
+      ],
+      [
+       -70.684,
+       -31.4793
+      ],
+      [
+       -70.6786,
+       -31.8058
+      ],
+      [
+       -70.6732,
+       -32.1322
+      ],
+      [
+       -70.6677,
+       -32.4587
+      ],
+      [
+       -70.6622,
+       -32.7851
+      ],
+      [
+       -70.6566,
+       -33.1116
+      ],
+      [
+       -70.651,
+       -33.438
+      ],
+      [
+       -70.7973,
+       -33.7431
+      ],
+      [
+       -70.9447,
+       -34.048
+      ],
+      [
+       -71.0932,
+       -34.3528
+      ],
+      [
+       -71.2427,
+       -34.6574
+      ],
+      [
+       -71.3933,
+       -34.9618
+      ],
+      [
+       -71.5451,
+       -35.266
+      ],
+      [
+       -71.698,
+       -35.57
+      ]
+     ]
+    },
+    "maule": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "north-far",
+   "title": "Huayna Capac and the northern frontier",
+   "time": "1493-1527",
+   "narrative": "Topa Inca died about 1493. His son Huayna Capac added a small portion of land in what is now Ecuador, reaching into southern Colombia, and spent most of his time there: he rebuilt Quito as a second capital beside Cusco and hoped to make Tomebamba, where he was born, a northern stronghold. At its height the empire spanned modern Peru, western and south-central Bolivia, western Ecuador, the south-west tip of Colombia, north-west Argentina and Chile north of the Maule. In 1527 his push into the Amazon basin near the Chinchipe river was stopped by the Shuar.",
+   "positions": {
+    "topa-south": {
+     "state": "hidden"
+    },
+    "huayna": {
+     "at": [
+      -78.512,
+      -0.22
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "huayna",
+     "type": "march",
+     "path": [
+      [
+       -71.979,
+       -13.517
+      ],
+      [
+       -74.226,
+       -13.16
+      ],
+      [
+       -75.5,
+       -11.775
+      ],
+      [
+       -78.517,
+       -7.157
+      ],
+      [
+       -79.4,
+       -5.6
+      ],
+      [
+       -79.3,
+       -4.2
+      ],
+      [
+       -79.021,
+       -2.893
+      ],
+      [
+       -78.9,
+       -1.5
+      ],
+      [
+       -78.512,
+       -0.22
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1493,
+    "end": {
+     "year": 1527,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -76.5,
+     -4.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "show": true
+    },
+    {
+     "name": "Huayna Capac",
+     "wikidata": "Q311433",
+     "role": "Sapa Inca"
+    }
+   ],
+   "features": {
+    "north-region": {
+     "area": [
+      [
+       [
+        -79.2052,
+        -8.3425
+       ],
+       [
+        -79.3146,
+        -8.2327
+       ],
+       [
+        -80.8665,
+        -5.323
+       ],
+       [
+        -80.876,
+        -5.2341
+       ],
+       [
+        -80.8965,
+        -5.1694
+       ],
+       [
+        -80.7436,
+        -3.6857
+       ],
+       [
+        -80.7653,
+        -3.65
+       ],
+       [
+        -80.7325,
+        -3.4127
+       ],
+       [
+        -78.7842,
+        -0.062
+       ],
+       [
+        -78.6987,
+        0.0022
+       ],
+       [
+        -78.4515,
+        0.461
+       ],
+       [
+        -77.6228,
+        1.1402
+       ],
+       [
+        -77.5204,
+        1.169
+       ],
+       [
+        -77.366,
+        1.1342
+       ],
+       [
+        -77.2391,
+        0.9687
+       ],
+       [
+        -77.2681,
+        0.7621
+       ],
+       [
+        -78.203,
+        -0.2796
+       ],
+       [
+        -78.7279,
+        -3.0087
+       ],
+       [
+        -78.7803,
+        -3.0646
+       ],
+       [
+        -78.9382,
+        -4.0355
+       ],
+       [
+        -78.9457,
+        -4.0525
+       ],
+       [
+        -78.9444,
+        -4.0633
+       ],
+       [
+        -78.9493,
+        -4.0697
+       ],
+       [
+        -78.9521,
+        -4.0866
+       ],
+       [
+        -78.9723,
+        -4.1128
+       ],
+       [
+        -78.992,
+        -4.1573
+       ],
+       [
+        -79.4088,
+        -4.6877
+       ],
+       [
+        -79.3514,
+        -4.8252
+       ],
+       [
+        -79.2349,
+        -5.0765
+       ],
+       [
+        -79.2348,
+        -5.0765
+       ],
+       [
+        -79.2196,
+        -5.1074
+       ],
+       [
+        -79.2071,
+        -5.1216
+       ],
+       [
+        -79.0187,
+        -5.5172
+       ],
+       [
+        -78.2724,
+        -7.0392
+       ],
+       [
+        -78.2693,
+        -7.0908
+       ],
+       [
+        -78.2456,
+        -7.1406
+       ],
+       [
+        -78.2621,
+        -7.2099
+       ],
+       [
+        -78.26,
+        -7.2453
+       ],
+       [
+        -78.2756,
+        -7.2667
+       ],
+       [
+        -78.2818,
+        -7.2925
+       ],
+       [
+        -78.9075,
+        -8.3196
+       ],
+       [
+        -79.0529,
+        -8.375
+       ]
+      ]
+     ]
+    },
+    "quito-route": {
+     "active": true,
+     "line": [
+      [
+       -78.517,
+       -7.157
+      ],
+      [
+       -78.694,
+       -6.8457
+      ],
+      [
+       -78.8708,
+       -6.5344
+      ],
+      [
+       -79.0474,
+       -6.223
+      ],
+      [
+       -79.2238,
+       -5.9115
+      ],
+      [
+       -79.4,
+       -5.6
+      ],
+      [
+       -79.375,
+       -5.25
+      ],
+      [
+       -79.3499,
+       -4.9
+      ],
+      [
+       -79.325,
+       -4.55
+      ],
+      [
+       -79.3,
+       -4.2
+      ],
+      [
+       -79.2302,
+       -3.8733
+      ],
+      [
+       -79.1604,
+       -3.5465
+      ],
+      [
+       -79.0907,
+       -3.2198
+      ],
+      [
+       -79.021,
+       -2.893
+      ],
+      [
+       -78.9907,
+       -2.5448
+      ],
+      [
+       -78.9605,
+       -2.1965
+      ],
+      [
+       -78.9302,
+       -1.8483
+      ],
+      [
+       -78.9,
+       -1.5
+      ],
+      [
+       -78.803,
+       -1.18
+      ],
+      [
+       -78.706,
+       -0.86
+      ],
+      [
+       -78.609,
+       -0.54
+      ],
+      [
+       -78.512,
+       -0.22
+      ]
+     ]
+    },
+    "quito": {
+     "active": true
+    },
+    "tomebamba": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "garcia",
+   "title": "First strangers from the east",
+   "time": "1524",
+   "narrative": "In 1524 the Portuguese castaway Aleixo Garcia, who had lived in Brazil for eight years, joined a Guarani invasion of the Inca lands. An army of 2,000 gathered at the future site of Asuncion, followed the Paraguay river north, crossed it a few miles south of present-day Corumba, then went west across the northern Gran Chaco and climbed into the Andes to plunder Tarabuco, a rich Inca outpost in modern Bolivia. Garcia and a few companions were the first Europeans known to enter the empire. He was murdered by the Guarani in late 1525. The line drawn is a reconstruction.",
+   "positions": {
+    "huayna": {
+     "state": "hidden"
+    },
+    "garcia": {
+     "at": [
+      -64.915,
+      -19.183
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "garcia",
+     "type": "explore",
+     "path": [
+      [
+       -57.64,
+       -25.28
+      ],
+      [
+       -57.441,
+       -23.403
+      ],
+      [
+       -57.871,
+       -21.038
+      ],
+      [
+       -57.7,
+       -19.15
+      ],
+      [
+       -60.0,
+       -19.4
+      ],
+      [
+       -61.8,
+       -19.6
+      ],
+      [
+       -63.201,
+       -19.792
+      ],
+      [
+       -64.915,
+       -19.183
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1524,
+    "end": {
+     "year": 1525,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -61.3,
+     -21.8
+    ],
+    "zoom": 4.7
+   },
+   "entities": [
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "show": true
+    },
+    {
+     "name": "Aleixo Garcia",
+     "wikidata": "Q578479",
+     "role": "first European to reach the empire"
+    }
+   ],
+   "features": {
+    "garcia-route": {
+     "active": true,
+     "line": [
+      [
+       -57.64,
+       -25.28
+      ],
+      [
+       -57.6064,
+       -24.9672
+      ],
+      [
+       -57.573,
+       -24.6544
+      ],
+      [
+       -57.5398,
+       -24.3415
+      ],
+      [
+       -57.5067,
+       -24.0287
+      ],
+      [
+       -57.4738,
+       -23.7159
+      ],
+      [
+       -57.441,
+       -23.403
+      ],
+      [
+       -57.5033,
+       -23.0652
+      ],
+      [
+       -57.5654,
+       -22.7274
+      ],
+      [
+       -57.6271,
+       -22.3896
+      ],
+      [
+       -57.6885,
+       -22.0517
+      ],
+      [
+       -57.7496,
+       -21.7138
+      ],
+      [
+       -57.8104,
+       -21.3759
+      ],
+      [
+       -57.871,
+       -21.038
+      ],
+      [
+       -57.8422,
+       -20.7233
+      ],
+      [
+       -57.8135,
+       -20.4087
+      ],
+      [
+       -57.785,
+       -20.094
+      ],
+      [
+       -57.7565,
+       -19.7794
+      ],
+      [
+       -57.7282,
+       -19.4647
+      ],
+      [
+       -57.7,
+       -19.15
+      ],
+      [
+       -58.0281,
+       -19.1875
+      ],
+      [
+       -58.3564,
+       -19.2244
+      ],
+      [
+       -58.6849,
+       -19.2607
+      ],
+      [
+       -59.0134,
+       -19.2964
+      ],
+      [
+       -59.3421,
+       -19.3315
+      ],
+      [
+       -59.671,
+       -19.3661
+      ],
+      [
+       -60.0,
+       -19.4
+      ],
+      [
+       -60.3596,
+       -19.4414
+      ],
+      [
+       -60.7195,
+       -19.4821
+      ],
+      [
+       -61.0795,
+       -19.5221
+      ],
+      [
+       -61.4396,
+       -19.5614
+      ],
+      [
+       -61.8,
+       -19.6
+      ],
+      [
+       -62.1499,
+       -19.649
+      ],
+      [
+       -62.5001,
+       -19.6974
+      ],
+      [
+       -62.8504,
+       -19.745
+      ],
+      [
+       -63.201,
+       -19.792
+      ],
+      [
+       -63.5448,
+       -19.6715
+      ],
+      [
+       -63.8881,
+       -19.5503
+      ],
+      [
+       -64.2309,
+       -19.4285
+      ],
+      [
+       -64.5732,
+       -19.3061
+      ],
+      [
+       -64.915,
+       -19.183
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "plague",
+   "title": "The death of Huayna Capac",
+   "time": "1527",
+   "narrative": "Huayna Capac died in Quito in 1527. European diseases may have spread south from Central America ahead of the Spaniards, helped by the Inca roads, and an epidemic in the 1520s may have killed him, his designated heir Ninan Cuyochi and many subjects. This is disputed: the earliest written accounts do not agree on his illness, Francisco de Xerez calls it only that disease, and no description of his mummy mentions smallpox scars. By some accounts he split the realm, Quito to Atahualpa and Cusco to Huascar; the succession was soon fought over.",
+   "positions": {
+    "garcia": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -78.512,
+      -0.22
+     ],
+     "text": "Huayna Capac dies at Quito, 1527",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1527,
+    "end": {
+     "year": 1528,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -77.0,
+     -3.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "show": true
+    },
+    {
+     "name": "Huayna Capac",
+     "wikidata": "Q311433",
+     "role": "died without a settled heir"
+    },
+    {
+     "name": "Smallpox",
+     "wikidata": "Q12214",
+     "role": "possible cause"
+    }
+   ],
+   "features": {
+    "plague-note": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "civil-war",
+   "title": "Huascar and Atahualpa",
+   "time": "1529-1532",
+   "narrative": "The war of succession between Huascar, who held Cusco, and Atahualpa, whose base was Quito, began in 1529; unrest in newly conquered lands added to the strain. Huascar struck first and took Atahualpa at Tomebamba, but he escaped and beat Huascar's army near Ambato. Atahualpa then moved south to Cajamarca while his generals fought their way to Cusco, and Huascar was captured near the city in 1532. Atahualpa's camp at Cajamarca is put at nearly 80,000 veterans of the war. The troop moves drawn here are simplified.",
+   "positions": {
+    "atahualpa": {
+     "at": [
+      -78.517,
+      -7.157
+     ]
+    },
+    "huascar": {
+     "at": [
+      -71.979,
+      -13.517
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "atahualpa",
+     "type": "march",
+     "path": [
+      [
+       -78.512,
+       -0.22
+      ],
+      [
+       -78.9,
+       -1.5
+      ],
+      [
+       -79.021,
+       -2.893
+      ],
+      [
+       -79.3,
+       -4.2
+      ],
+      [
+       -79.4,
+       -5.6
+      ],
+      [
+       -78.517,
+       -7.157
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1529,
+    "end": {
+     "year": 1532,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -76.5,
+     -7.0
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "show": true
+    },
+    {
+     "name": "Inca civil war",
+     "wikidata": "Q1763918",
+     "role": "war of succession"
+    },
+    {
+     "name": "Huáscar",
+     "wikidata": "Q213749",
+     "role": "ruler at Cusco"
+    },
+    {
+     "name": "Atahualpa",
+     "wikidata": "Q179577",
+     "role": "ruler from the north"
+    }
+   ],
+   "features": {
+    "plague-note": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "landing",
+   "title": "Pizarro reaches Tumbes and Piura",
+   "time": "1531-1532",
+   "narrative": "Spaniards led by Francisco Pizarro had reached Inca lands by 1526, and in July 1529 the crown granted Pizarro a charter to conquer Peru as its governor. By one account his new expedition landed on Puna island, near modern Guayaquil, in January 1531; the first battle with the Inca was fought at Puna, and the Spaniards then occupied Tumbes, where they heard of the civil war. In 1532 Pizarro founded San Miguel de Piura and marched inland with 168 men. Hernando de Soto went ahead and brought back an invitation to meet Atahualpa. The voyage from Panama is drawn in outline.",
+   "positions": {
+    "pizarro": {
+     "at": [
+      -80.46,
+      -3.571
+     ]
+    },
+    "huascar": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "pizarro",
+     "type": "sail",
+     "path": [
+      [
+       -79.52,
+       8.98
+      ],
+      [
+       -80.4,
+       7.0
+      ],
+      [
+       -80.9,
+       4.0
+      ],
+      [
+       -80.6,
+       0.5
+      ],
+      [
+       -81.3,
+       -1.0
+      ],
+      [
+       -81.3,
+       -2.4
+      ],
+      [
+       -80.1,
+       -2.8
+      ],
+      [
+       -80.46,
+       -3.571
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1531,
+    "month": 1,
+    "end": {
+     "year": 1532,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -79.5,
+     -2.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "the crown behind the venture",
+     "show": true
+    },
+    {
+     "name": "Francisco Pizarro",
+     "wikidata": "Q44741",
+     "role": "governor and captain"
+    },
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "show": true
+    }
+   ],
+   "features": {
+    "sea-route": {
+     "active": true,
+     "line": [
+      [
+       -79.52,
+       8.98
+      ],
+      [
+       -79.6182,
+       8.7601
+      ],
+      [
+       -79.7163,
+       8.5402
+      ],
+      [
+       -79.8143,
+       8.3202
+      ],
+      [
+       -79.9122,
+       8.1002
+      ],
+      [
+       -80.0099,
+       7.8802
+      ],
+      [
+       -80.1076,
+       7.6602
+      ],
+      [
+       -80.2052,
+       7.4402
+      ],
+      [
+       -80.3026,
+       7.2201
+      ],
+      [
+       -80.4,
+       7.0
+      ],
+      [
+       -80.4419,
+       6.75
+      ],
+      [
+       -80.4837,
+       6.5
+      ],
+      [
+       -80.5255,
+       6.25
+      ],
+      [
+       -80.5672,
+       6.0
+      ],
+      [
+       -80.6089,
+       5.7501
+      ],
+      [
+       -80.6506,
+       5.5001
+      ],
+      [
+       -80.6923,
+       5.2501
+      ],
+      [
+       -80.7339,
+       5.0
+      ],
+      [
+       -80.7755,
+       4.75
+      ],
+      [
+       -80.817,
+       4.5
+      ],
+      [
+       -80.8585,
+       4.25
+      ],
+      [
+       -80.9,
+       4.0
+      ],
+      [
+       -80.8749,
+       3.7083
+      ],
+      [
+       -80.8499,
+       3.4167
+      ],
+      [
+       -80.8248,
+       3.125
+      ],
+      [
+       -80.7998,
+       2.8333
+      ],
+      [
+       -80.7748,
+       2.5417
+      ],
+      [
+       -80.7498,
+       2.25
+      ],
+      [
+       -80.7248,
+       1.9583
+      ],
+      [
+       -80.6999,
+       1.6667
+      ],
+      [
+       -80.6749,
+       1.375
+      ],
+      [
+       -80.6499,
+       1.0833
+      ],
+      [
+       -80.625,
+       0.7917
+      ],
+      [
+       -80.6,
+       0.5
+      ],
+      [
+       -80.7167,
+       0.25
+      ],
+      [
+       -80.8333,
+       0.0
+      ],
+      [
+       -80.95,
+       -0.25
+      ],
+      [
+       -81.0667,
+       -0.5
+      ],
+      [
+       -81.1833,
+       -0.75
+      ],
+      [
+       -81.3,
+       -1.0
+      ],
+      [
+       -81.3,
+       -1.35
+      ],
+      [
+       -81.3,
+       -1.7
+      ],
+      [
+       -81.3,
+       -2.05
+      ],
+      [
+       -81.3,
+       -2.4
+      ],
+      [
+       -81.0001,
+       -2.5001
+      ],
+      [
+       -80.7001,
+       -2.6001
+      ],
+      [
+       -80.4001,
+       -2.7001
+      ],
+      [
+       -80.1,
+       -2.8
+      ],
+      [
+       -80.2199,
+       -3.057
+      ],
+      [
+       -80.3399,
+       -3.314
+      ],
+      [
+       -80.46,
+       -3.571
+      ]
+     ]
+    },
+    "piura": {
+     "active": true,
+     "state": "founded",
+     "by": "spain"
+    },
+    "tumbes": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "cajamarca",
+   "title": "Cajamarca, 16 November 1532",
+   "time": "November 1532",
+   "narrative": "Pizarro's men climbed from the coast unopposed and reached Cajamarca on 15 November 1532. Next day Atahualpa left most of his army outside the town and entered the plaza with several thousand attendants, put at 5,000 to over 7,000, unarmed or lightly armed. Friar Vicente de Valverde called on him to accept Christianity and the Spanish king; whether the formal Requerimiento was read is disputed. When Atahualpa refused, the Spaniards attacked from hiding with guns and horses, killed thousands of his counsellors and attendants, put his army outside to flight and took him hostage.",
+   "positions": {
+    "pizarro": {
+     "at": [
+      -78.517,
+      -7.157
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pizarro",
+     "type": "march",
+     "path": [
+      [
+       -80.46,
+       -3.571
+      ],
+      [
+       -80.627,
+       -5.197
+      ],
+      [
+       -79.6,
+       -5.9
+      ],
+      [
+       -79.1,
+       -6.6
+      ],
+      [
+       -78.517,
+       -7.157
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1532,
+    "month": 11,
+    "end": {
+     "year": 1532,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -78.8,
+     -6.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "invaders",
+     "show": true
+    },
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "show": true
+    },
+    {
+     "name": "Capture of Atahualpa at Cajamarca",
+     "wikidata": "Q1425362",
+     "role": "the ambush"
+    },
+    {
+     "name": "Atahualpa",
+     "wikidata": "Q179577",
+     "role": "captured"
+    },
+    {
+     "name": "Francisco Pizarro",
+     "wikidata": "Q44741",
+     "role": "leader"
+    }
+   ],
+   "features": {
+    "piz-route": {
+     "active": true,
+     "line": [
+      [
+       -80.46,
+       -3.571
+      ],
+      [
+       -80.4933,
+       -3.8962
+      ],
+      [
+       -80.5267,
+       -4.2214
+      ],
+      [
+       -80.5601,
+       -4.5466
+      ],
+      [
+       -80.5935,
+       -4.8718
+      ],
+      [
+       -80.627,
+       -5.197
+      ],
+      [
+       -80.3705,
+       -5.3729
+      ],
+      [
+       -80.1138,
+       -5.5487
+      ],
+      [
+       -79.857,
+       -5.7244
+      ],
+      [
+       -79.6,
+       -5.9
+      ],
+      [
+       -79.4335,
+       -6.1334
+      ],
+      [
+       -79.2668,
+       -6.3667
+      ],
+      [
+       -79.1,
+       -6.6
+      ],
+      [
+       -78.9058,
+       -6.7857
+      ],
+      [
+       -78.7115,
+       -6.9714
+      ],
+      [
+       -78.517,
+       -7.157
+      ]
+     ]
+    },
+    "cajamarca-battle": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ransom",
+   "title": "Ransom and death of Atahualpa",
+   "time": "1533",
+   "narrative": "Atahualpa offered to fill the room where he was held once with gold and twice with silver. The ransom was paid, but Pizarro did not free him; the early chroniclers record no Spanish promise to do so. During the captivity Huascar was killed elsewhere. The Spaniards said it was on Atahualpa's order, and after a mock trial on that and other charges they executed him in 1533. By one account many of the peoples under Inca rule welcomed the invaders as liberators, and local lords called kurakas went on serving the new masters.",
+   "positions": {
+    "atahualpa": {
+     "state": "killed"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -78.517,
+      -7.157
+     ],
+     "text": "Atahualpa executed, 1533",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1533,
+    "month": 7,
+    "end": {
+     "year": 1533,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     -9.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "show": true
+    },
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "show": true
+    },
+    {
+     "name": "Atahualpa",
+     "wikidata": "Q179577",
+     "role": "executed"
+    },
+    {
+     "name": "Huáscar",
+     "wikidata": "Q213749",
+     "role": "killed"
+    },
+    {
+     "name": "Francisco Pizarro",
+     "wikidata": "Q44741",
+     "role": "held and executed him"
+    }
+   ],
+   "features": {
+    "cajamarca": {
+     "state": "captured",
+     "by": "spain"
+    }
+   }
+  },
+  {
+   "id": "neo-inca",
+   "title": "Cusco and the Vilcabamba refuge",
+   "time": "1536-1537",
+   "narrative": "The Spaniards installed Atahualpa's brother Manco Inca Yupanqui, who cooperated for a time. Mistreated, he escaped, raised an army and laid siege to Cusco early in 1536, using the Spaniards' feud over the city. After ten months he fell back to Ollantaytambo and in 1537 withdrew by Vitcos to Vilcabamba, where he founded the Neo-Inca State. Its last stronghold fell in 1572 and his son Topa Amaru was executed. Spanish officials turned the Inca mita labour system to colonial ends, above all in the Potosi silver mine.",
+   "positions": {
+    "atahualpa": {
+     "state": "hidden"
+    },
+    "pizarro": {
+     "state": "hidden"
+    },
+    "manco": {
+     "at": [
+      -73.206,
+      -12.903
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "manco",
+     "type": "march",
+     "path": [
+      [
+       -71.979,
+       -13.517
+      ],
+      [
+       -72.263,
+       -13.258
+      ],
+      [
+       -72.95,
+       -13.1
+      ],
+      [
+       -73.206,
+       -12.903
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1536,
+    "end": {
+     "year": 1537,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -72.6,
+     -13.2
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "show": true
+    },
+    {
+     "name": "Neo-Inca State",
+     "wikidata": "Q10715354",
+     "role": "refuge state"
+    },
+    {
+     "name": "Cusco",
+     "wikidata": "Q5582862",
+     "role": "besieged 1536-1537"
+    }
+   ],
+   "features": {
+    "cusco": {
+     "state": "captured",
+     "by": "spain"
+    },
+    "vilcabamba": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

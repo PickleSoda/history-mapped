@@ -1,0 +1,3219 @@
+{
+ "schema": 3,
+ "slug": "six-day-war",
+ "kind": "war",
+ "entity": {
+  "name": "Six-Day War",
+  "wikidata": "Q49077"
+ },
+ "title": "Six-Day War, 1967",
+ "date_label": "5-10 June 1967, and after",
+ "year": 1967,
+ "period": {
+  "start": {
+   "year": 1967,
+   "month": 5
+  },
+  "end": {
+   "year": 1994,
+   "month": 10
+  }
+ },
+ "camera": {
+  "center": [
+   34.8,
+   31.2
+  ],
+  "zoom": 5.6
+ },
+ "intro": "The Six-Day War, or 1967 Arab-Israeli war, was fought from 5 to 10 June 1967 between Israel and a coalition of Arab\n        states, mainly Egypt, Syria and Jordan, with smaller roles for Iraq and Lebanon. It followed years of border incidents and\n        the crisis of May 1967, when Egypt moved troops into Sinai, had a UN force withdrawn and closed the Straits of Tiran to\n        Israeli shipping. Israel opened with a surprise strike on Egypt's air force, then fought through Sinai and Gaza, the West\n        Bank and East Jerusalem, and the Golan Heights. The map follows the fronts in date order, then the diplomacy and the\n        hold on the occupied lands to the Jordan treaty of 1994. Whether it was preventive or aggressive is argued.",
+ "outcome": "Israel won and took Sinai, the Gaza Strip, the West Bank with East Jerusalem and the Golan Heights; its hold on\n        the territories shaped the region into the twenty-first century.",
+ "uncertainty": "Every axis of advance, the retreat lines and the positions of units between named towns are reconstructed from\n        the article's text, and the areas shaded as held are hand-drawn outlines or hulls around named towns, not surveyed\n        fronts. Qala, Wasit, Tawfiq and the Liberty position are approximate. Casualty figures are ranges from the article:\n        Israeli dead 776-983, Egyptian dead or missing 9,800-15,000, Syrian dead 1,000-2,500, Jordanian about 700; Egyptian\n        aircraft lost 282-350. Displacement figures differ by source (West Bank and Gaza 280,000-325,000, or 200,000-250,000 from\n        the West Bank by Benny Morris; Golan 80,000-130,000), and it is unclear how many were forced out and how many fled. The\n        article dates the Abu-Ageila assault to 6 June, the battle's own article to 5 June; it gives Syria's acceptance of the\n        ceasefire as 9 June in one place and 10 June in another. Scholars dispute whether the Israeli strike was preventive\n        self-defence or aggression, whether the Liberty attack was an error, and how far the 19 June cabinet offer was\n        communicated. Israeli and Egyptian sources allege that Israeli troops killed unarmed Egyptian prisoners.",
+ "legend": [
+  {
+   "swatch": "#2563eb",
+   "label": "Israeli advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#2563eb",
+   "label": "Area held by Israel (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Egyptian forces",
+   "style": "dot"
+  },
+  {
+   "swatch": "#16a34a",
+   "label": "Jordanian forces",
+   "style": "dot"
+  },
+  {
+   "swatch": "#a16207",
+   "label": "Syrian forces",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Six-Day War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Six-Day_War",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Abu-Ageila - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Abu-Ageila",
+   "kind": "web"
+  },
+  {
+   "title": "Yom Kippur War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yom_Kippur_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "il",
+   "name": "Israel",
+   "color": "#2563eb",
+   "polity": {
+    "name": "Israel",
+    "wikidata": "Q801"
+   }
+  },
+  {
+   "id": "eg",
+   "name": "Egypt",
+   "color": "#dc2626",
+   "polity": {
+    "name": "Egypt",
+    "wikidata": "Q79"
+   }
+  },
+  {
+   "id": "jo",
+   "name": "Jordan",
+   "color": "#16a34a",
+   "polity": {
+    "name": "Jordan",
+    "wikidata": "Q810"
+   }
+  },
+  {
+   "id": "sy",
+   "name": "Syria",
+   "color": "#a16207",
+   "polity": {
+    "name": "Syria",
+    "wikidata": "Q858"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "iaf",
+   "side": "il",
+   "kind": "group",
+   "label": "Israeli Air Force strike waves"
+  },
+  {
+   "id": "tal",
+   "side": "il",
+   "kind": "army",
+   "label": "Tal's northern division"
+  },
+  {
+   "id": "sharon",
+   "side": "il",
+   "kind": "army",
+   "label": "Sharon's division"
+  },
+  {
+   "id": "yoffe",
+   "side": "il",
+   "kind": "army",
+   "label": "Yoffe's division"
+  },
+  {
+   "id": "reshef",
+   "side": "il",
+   "kind": "army",
+   "label": "11th Mechanized Brigade"
+  },
+  {
+   "id": "jer",
+   "side": "il",
+   "kind": "army",
+   "label": "Jerusalem and Central Command forces"
+  },
+  {
+   "id": "wb",
+   "side": "il",
+   "kind": "army",
+   "label": "Northern West Bank forces"
+  },
+  {
+   "id": "golan",
+   "side": "il",
+   "kind": "army",
+   "label": "8th Armored Brigade"
+  },
+  {
+   "id": "egypt",
+   "side": "eg",
+   "kind": "army",
+   "label": "Egyptian forces in Sinai"
+  },
+  {
+   "id": "jordan",
+   "side": "jo",
+   "kind": "army",
+   "label": "Jordanian army"
+  },
+  {
+   "id": "syria",
+   "side": "sy",
+   "kind": "army",
+   "label": "Syrian army"
+  }
+ ],
+ "features": [
+  {
+   "id": "telaviv",
+   "kind": "city",
+   "label": "Tel Aviv",
+   "at": [
+    34.782,
+    32.085
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tel Aviv"
+   }
+  },
+  {
+   "id": "cairo",
+   "kind": "city",
+   "label": "Cairo",
+   "at": [
+    31.236,
+    30.044
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cairo"
+   }
+  },
+  {
+   "id": "amman",
+   "kind": "city",
+   "label": "Amman",
+   "at": [
+    35.924,
+    31.952
+   ],
+   "active": false,
+   "entity": {
+    "name": "Amman"
+   }
+  },
+  {
+   "id": "damascus",
+   "kind": "city",
+   "label": "Damascus",
+   "at": [
+    36.31,
+    33.513
+   ],
+   "active": false,
+   "entity": {
+    "name": "Damascus"
+   }
+  },
+  {
+   "id": "jerusalem",
+   "kind": "city",
+   "label": "Jerusalem",
+   "at": [
+    35.23416,
+    31.77668
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jerusalem",
+    "wikidata": "Q1218"
+   }
+  },
+  {
+   "id": "bethlehem",
+   "kind": "city",
+   "label": "Bethlehem",
+   "at": [
+    35.20611,
+    31.70444
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bethlehem",
+    "wikidata": "Q5776"
+   }
+  },
+  {
+   "id": "hebron",
+   "kind": "city",
+   "label": "Hebron",
+   "at": [
+    35.094,
+    31.529
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hebron"
+   }
+  },
+  {
+   "id": "ramallah",
+   "kind": "city",
+   "label": "Ramallah",
+   "at": [
+    35.192,
+    31.898
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ramallah"
+   }
+  },
+  {
+   "id": "jericho",
+   "kind": "city",
+   "label": "Jericho",
+   "at": [
+    35.46,
+    31.856
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jericho"
+   }
+  },
+  {
+   "id": "nablus",
+   "kind": "city",
+   "label": "Nablus",
+   "at": [
+    35.257,
+    32.221
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nablus"
+   }
+  },
+  {
+   "id": "jenin",
+   "kind": "city",
+   "label": "Jenin",
+   "at": [
+    35.298,
+    32.462
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jenin"
+   }
+  },
+  {
+   "id": "gaza",
+   "kind": "city",
+   "label": "Gaza",
+   "at": [
+    34.458,
+    31.513
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gaza"
+   }
+  },
+  {
+   "id": "khanyunis",
+   "kind": "city",
+   "label": "Khan Yunis",
+   "at": [
+    34.3025,
+    31.34389
+   ],
+   "active": false,
+   "entity": {
+    "name": "Khan Yunis",
+    "wikidata": "Q309348"
+   }
+  },
+  {
+   "id": "rafah",
+   "kind": "city",
+   "label": "Rafah",
+   "at": [
+    34.236,
+    31.288
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rafah"
+   }
+  },
+  {
+   "id": "arish",
+   "kind": "city",
+   "label": "Arish",
+   "at": [
+    33.798,
+    31.124
+   ],
+   "active": false,
+   "entity": {
+    "name": "Arish"
+   }
+  },
+  {
+   "id": "sharm",
+   "kind": "port",
+   "label": "Sharm el-Sheikh",
+   "at": [
+    34.295,
+    27.864
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sharm el-Sheikh"
+   }
+  },
+  {
+   "id": "quneitra",
+   "kind": "city",
+   "label": "Quneitra",
+   "at": [
+    35.82,
+    33.13
+   ],
+   "active": false,
+   "entity": {
+    "name": "Quneitra"
+   }
+  },
+  {
+   "id": "abuageila",
+   "kind": "site",
+   "label": "Abu-Ageila (Um-Katef)",
+   "at": [
+    34.25583,
+    30.83885
+   ],
+   "entity": {
+    "name": "Battle of Abu-Ageila",
+    "wikidata": "Q2887798"
+   },
+   "active": false
+  },
+  {
+   "id": "suezcanal",
+   "kind": "site",
+   "label": "Suez Canal",
+   "at": [
+    32.34417,
+    30.705
+   ],
+   "entity": {
+    "name": "Suez Canal",
+    "wikidata": "Q899"
+   },
+   "active": false
+  },
+  {
+   "id": "mitla",
+   "kind": "pass",
+   "label": "Mitla Pass",
+   "at": [
+    32.891,
+    30.011
+   ],
+   "active": false
+  },
+  {
+   "id": "gidi",
+   "kind": "pass",
+   "label": "Gidi Pass",
+   "at": [
+    33.14,
+    30.221
+   ],
+   "active": false
+  },
+  {
+   "id": "tiran",
+   "kind": "label",
+   "label": "Straits of Tiran",
+   "at": [
+    34.47,
+    27.993
+   ],
+   "active": false
+  },
+  {
+   "id": "hermon",
+   "kind": "label",
+   "label": "Mount Hermon",
+   "at": [
+    35.856,
+    33.417
+   ],
+   "active": false
+  },
+  {
+   "id": "tawfiq",
+   "kind": "label",
+   "label": "Tawfiq",
+   "at": [
+    35.69,
+    32.78
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "liberty",
+   "kind": "site",
+   "label": "USS Liberty (approx.)",
+   "at": [
+    33.66,
+    31.3
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sinai-n",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli northern axis in Sinai",
+   "line": [
+    [
+     34.45,
+     31.42
+    ],
+    [
+     34.3025,
+     31.3439
+    ],
+    [
+     34.236,
+     31.288
+    ],
+    [
+     34.0,
+     31.2
+    ],
+    [
+     33.798,
+     31.124
+    ],
+    [
+     33.4988,
+     31.0623
+    ],
+    [
+     33.2,
+     31.0
+    ],
+    [
+     32.9097,
+     30.954
+    ],
+    [
+     32.6197,
+     30.9073
+    ],
+    [
+     32.33,
+     30.86
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  },
+  {
+   "id": "sinai-c",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli central axis, Abu-Ageila to Mitla",
+   "line": [
+    [
+     34.43,
+     30.88
+    ],
+    [
+     34.2558,
+     30.8389
+    ],
+    [
+     34.0848,
+     30.5298
+    ],
+    [
+     33.9149,
+     30.2205
+    ],
+    [
+     33.746,
+     29.911
+    ],
+    [
+     33.4612,
+     29.9449
+    ],
+    [
+     33.1762,
+     29.9783
+    ],
+    [
+     32.891,
+     30.011
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  },
+  {
+   "id": "wb-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli advance in the northern West Bank",
+   "line": [
+    [
+     35.05,
+     32.52
+    ],
+    [
+     35.298,
+     32.462
+    ],
+    [
+     35.257,
+     32.221
+    ],
+    [
+     35.535,
+     32.103
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  },
+  {
+   "id": "harel-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Harel Brigade to the Jordan River",
+   "line": [
+    [
+     35.23,
+     31.83
+    ],
+    [
+     35.46,
+     31.856
+    ],
+    [
+     35.541,
+     31.874
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  },
+  {
+   "id": "jer-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli advance from Jerusalem to Hebron",
+   "line": [
+    [
+     35.14,
+     31.78
+    ],
+    [
+     35.2342,
+     31.7767
+    ],
+    [
+     35.2061,
+     31.7044
+    ],
+    [
+     35.094,
+     31.529
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  },
+  {
+   "id": "golan-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli advance on the northern Golan",
+   "line": [
+    [
+     35.658,
+     33.212
+    ],
+    [
+     35.695,
+     33.212
+    ],
+    [
+     35.72,
+     33.17
+    ],
+    [
+     35.75,
+     33.09
+    ],
+    [
+     35.82,
+     33.13
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  },
+  {
+   "id": "golan-s",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli units climb the Golan from the south",
+   "line": [
+    [
+     35.62,
+     32.7
+    ],
+    [
+     35.69,
+     32.78
+    ],
+    [
+     35.78,
+     32.92
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  },
+  {
+   "id": "held-sinai",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Sinai held by Israel, 1967-1982",
+   "area": [
+    [
+     32.32,
+     31.25
+    ],
+    [
+     32.36,
+     30.9
+    ],
+    [
+     32.31,
+     30.6
+    ],
+    [
+     32.4,
+     30.3
+    ],
+    [
+     32.57,
+     29.95
+    ],
+    [
+     32.72,
+     29.6
+    ],
+    [
+     33.1,
+     29.06
+    ],
+    [
+     33.6,
+     28.26
+    ],
+    [
+     34.25,
+     27.74
+    ],
+    [
+     34.33,
+     27.92
+    ],
+    [
+     34.52,
+     28.5
+    ],
+    [
+     34.66,
+     28.97
+    ],
+    [
+     34.89,
+     29.49
+    ],
+    [
+     34.69,
+     30.0
+    ],
+    [
+     34.42,
+     30.88
+    ],
+    [
+     34.27,
+     31.22
+    ],
+    [
+     34.22,
+     31.32
+    ],
+    [
+     33.8,
+     31.14
+    ],
+    [
+     33.2,
+     31.18
+    ],
+    [
+     32.6,
+     31.08
+    ],
+    [
+     32.32,
+     31.25
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  },
+  {
+   "id": "held-gaza",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Gaza Strip held by Israel",
+   "area": [
+    [
+     34.49,
+     31.6
+    ],
+    [
+     34.56,
+     31.59
+    ],
+    [
+     34.53,
+     31.52
+    ],
+    [
+     34.48,
+     31.46
+    ],
+    [
+     34.4,
+     31.37
+    ],
+    [
+     34.27,
+     31.22
+    ],
+    [
+     34.22,
+     31.32
+    ],
+    [
+     34.33,
+     31.43
+    ],
+    [
+     34.43,
+     31.53
+    ],
+    [
+     34.49,
+     31.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  },
+  {
+   "id": "held-wb",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "West Bank held by Israel",
+   "area": [
+    [
+     35.29,
+     32.55
+    ],
+    [
+     35.55,
+     32.4
+    ],
+    [
+     35.57,
+     32.1
+    ],
+    [
+     35.55,
+     31.85
+    ],
+    [
+     35.47,
+     31.5
+    ],
+    [
+     35.4,
+     31.48
+    ],
+    [
+     35.22,
+     31.35
+    ],
+    [
+     34.92,
+     31.4
+    ],
+    [
+     34.95,
+     31.55
+    ],
+    [
+     35.05,
+     31.7
+    ],
+    [
+     35.16,
+     31.725
+    ],
+    [
+     35.225,
+     31.735
+    ],
+    [
+     35.232,
+     31.765
+    ],
+    [
+     35.225,
+     31.79
+    ],
+    [
+     35.21,
+     31.81
+    ],
+    [
+     35.1,
+     31.83
+    ],
+    [
+     34.98,
+     31.86
+    ],
+    [
+     35.0,
+     31.95
+    ],
+    [
+     34.96,
+     32.18
+    ],
+    [
+     35.02,
+     32.31
+    ],
+    [
+     35.06,
+     32.46
+    ],
+    [
+     35.2,
+     32.52
+    ],
+    [
+     35.29,
+     32.55
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  },
+  {
+   "id": "held-golan",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Golan Heights held by Israel",
+   "area": [
+    [
+     35.67,
+     33.25
+    ],
+    [
+     35.77,
+     33.28
+    ],
+    [
+     35.86,
+     33.2
+    ],
+    [
+     35.88,
+     33.12
+    ],
+    [
+     35.87,
+     33.0
+    ],
+    [
+     35.88,
+     32.85
+    ],
+    [
+     35.82,
+     32.72
+    ],
+    [
+     35.7,
+     32.7
+    ],
+    [
+     35.65,
+     32.7
+    ],
+    [
+     35.65,
+     32.88
+    ],
+    [
+     35.635,
+     33.0
+    ],
+    [
+     35.645,
+     33.1
+    ],
+    [
+     35.665,
+     33.2
+    ],
+    [
+     35.67,
+     33.25
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  }
+ ],
+ "steps": [
+  {
+   "id": "buildup",
+   "title": "The straits are closed",
+   "time": "May-4 June 1967",
+   "narrative": "After the 1956 Suez Crisis a United Nations force stood in Sinai, and border clashes, mostly with Syria, went on through the 1960s; Egypt and Syria signed a defence pact in November 1966. In April 1967 an air fight over the Syrian border ended with six Syrian jets shot down, and false Soviet reports said Israel was massing against Syria. In mid May Egyptian president Nasser moved troops into Sinai and had the UN force withdrawn, then on 22-23 May closed the Straits of Tiran to Israeli shipping. Israel had said it would treat that as grounds for war. On 30 May Egypt signed a defence pact with Jordan, and Iraqi units then entered Jordan. On 4 June Israel's new National Unity Government decided to go to war.",
+   "positions": {
+    "egypt": {
+     "at": [
+      33.4,
+      30.5
+     ]
+    },
+    "tal": {
+     "at": [
+      34.45,
+      31.42
+     ]
+    },
+    "sharon": {
+     "at": [
+      34.43,
+      30.88
+     ]
+    },
+    "yoffe": {
+     "at": [
+      34.38,
+      31.05
+     ]
+    },
+    "reshef": {
+     "at": [
+      34.38,
+      31.33
+     ]
+    },
+    "jer": {
+     "at": [
+      35.14,
+      31.78
+     ],
+     "state": "hidden"
+    },
+    "wb": {
+     "at": [
+      35.05,
+      32.52
+     ],
+     "state": "hidden"
+    },
+    "golan": {
+     "at": [
+      35.58,
+      33.05
+     ],
+     "state": "hidden"
+    },
+    "iaf": {
+     "at": [
+      34.7,
+      31.8
+     ],
+     "state": "hidden"
+    },
+    "jordan": {
+     "at": [
+      35.3,
+      32.0
+     ]
+    },
+    "syria": {
+     "at": [
+      35.75,
+      32.95
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      34.22,
+      28.193
+     ],
+     "text": "Straits closed 22-23 May",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 5,
+    "day": 16,
+    "end": {
+     "year": 1967,
+     "month": 6,
+     "day": 4
+    }
+   },
+   "camera": {
+    "center": [
+     34.0,
+     30.2
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "expected a closure of the straits to be a cause of war",
+     "show": true
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "role": "massed troops in Sinai",
+     "show": true
+    },
+    {
+     "name": "Gamal Abdel Nasser",
+     "wikidata": "Q39524",
+     "role": "Egyptian president"
+    },
+    {
+     "name": "Levi Eshkol",
+     "wikidata": "Q191123",
+     "role": "Israeli prime minister"
+    },
+    {
+     "name": "Syria",
+     "wikidata": "Q858",
+     "show": true
+    },
+    {
+     "name": "Jordan",
+     "wikidata": "Q810",
+     "show": true
+    }
+   ],
+   "features": {
+    "tiran": {
+     "active": true
+    },
+    "sharm": {
+     "active": true
+    },
+    "telaviv": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "focus",
+   "title": "Operation Focus",
+   "time": "5 June 1967, 07:45",
+   "narrative": "At 07:45 Israeli time almost all of the Israeli Air Force's nearly 200 operational jets, all but 12, took off to strike Egypt's airfields. Most flew low out over the Mediterranean to stay under radar before turning in; others used the Red Sea. Egypt had also shut down its air defences while Field Marshal Amer's plane was in the air. Bombing and strafing runs hit aircraft on the ground and cratered runways. Israel lost 19 planes. The article counts 338 Egyptian aircraft destroyed but notes the figure is disputed, and elsewhere gives a range of 282 to 350. Israel held air supremacy for the rest of the war.",
+   "positions": {
+    "iaf": {
+     "at": [
+      32.4,
+      30.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iaf",
+     "type": "attack",
+     "path": [
+      [
+       34.7,
+       31.8
+      ],
+      [
+       33.2,
+       32.0
+      ],
+      [
+       32.5,
+       31.6
+      ],
+      [
+       32.4,
+       30.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      32.0,
+      31.35
+     ],
+     "text": "Strikes from the Mediterranean",
+     "kind": "event"
+    },
+    {
+     "at": [
+      31.236,
+      29.594
+     ],
+     "text": "Egyptian air force largely destroyed",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 5
+   },
+   "camera": {
+    "center": [
+     33.4,
+     31.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "launched the strike",
+     "show": true
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "role": "its air force destroyed on the ground",
+     "show": true
+    }
+   ],
+   "features": {
+    "cairo": {
+     "active": true
+    },
+    "telaviv": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sinai-open",
+   "title": "Into Sinai and Gaza",
+   "time": "5 June 1967",
+   "narrative": "At about 07:50 the northern division under Israel Tal crossed the border near Khan Yunis and attacked the Rafah Gap, the shortest of three routes toward the Suez Canal. The 7th Armored Brigade took heavy losses against dug-in Egyptian positions and reached the Khan Yunis railway junction in a little over four hours, then bypassed Rafah to attack Sheikh Zuweid; by nightfall Egypt had suffered some 2,000 casualties and lost 40 tanks. Farther south the 8th Armored Brigade took Kuntilla. Defence minister Dayan had barred entry to Gaza, but after fire on Negev settlements the chief of staff, Rabin, sent the 11th Mechanized Brigade in. By evening it held the Ali Muntar ridge above Gaza City.",
+   "positions": {
+    "tal": {
+     "at": [
+      34.236,
+      31.288
+     ]
+    },
+    "reshef": {
+     "at": [
+      34.47,
+      31.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tal",
+     "type": "attack",
+     "path": [
+      [
+       34.45,
+       31.42
+      ],
+      [
+       34.3025,
+       31.34389
+      ],
+      [
+       34.236,
+       31.288
+      ]
+     ]
+    },
+    {
+     "unit": "reshef",
+     "type": "attack",
+     "path": [
+      [
+       34.38,
+       31.33
+      ],
+      [
+       34.47,
+       31.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 5
+   },
+   "camera": {
+    "center": [
+     34.2,
+     31.0
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "show": true
+    },
+    {
+     "name": "Israel Tal",
+     "wikidata": "Q371935",
+     "role": "northern division commander"
+    },
+    {
+     "name": "Yitzhak Rabin",
+     "wikidata": "Q34060",
+     "role": "Israeli chief of staff"
+    },
+    {
+     "name": "Moshe Dayan",
+     "wikidata": "Q188783",
+     "role": "Israeli defence minister"
+    },
+    {
+     "name": "Khan Yunis",
+     "wikidata": "Q309348",
+     "role": "taken on 5 June"
+    },
+    {
+     "name": "Gaza Strip",
+     "wikidata": "Q39760",
+     "role": "entered the same day"
+    }
+   ],
+   "features": {
+    "sinai-n": {
+     "active": true,
+     "line": [
+      [
+       34.45,
+       31.42
+      ],
+      [
+       34.3025,
+       31.3439
+      ],
+      [
+       34.236,
+       31.288
+      ]
+     ]
+    },
+    "khanyunis": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "rafah": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "gaza": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "jordan-opens",
+   "title": "Jordan joins in",
+   "time": "5 June 1967",
+   "narrative": "Egypt's Field Marshal Amer cabled Amman that he was winning and ordered an attack. Machine-gun exchanges began in Jerusalem at 09:30, and at 10:00 Jordanian guns began shelling Israel, some shells reaching the outskirts of Tel Aviv. By 10:30 prime minister Eshkol had sent King Hussein a message through the UN promising not to act against Jordan if it stayed out; Hussein replied that it was too late. At 11:15 a barrage on Israeli Jerusalem began; Israeli civilian casualties totalled 20 dead and over 1,000 wounded. Shortly before 12:30 the Israeli Air Force destroyed Jordan's air force on the ground. A Jordanian battalion that had dug in at Government House, the UN observers' headquarters, was driven back to Bethlehem.",
+   "positions": {
+    "jer": {
+     "at": [
+      35.2,
+      31.77
+     ]
+    },
+    "jordan": {
+     "at": [
+      35.22,
+      31.85
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      35.03416,
+      31.77668
+     ],
+     "text": "Shelling of Israeli Jerusalem",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      35.032,
+      32.185
+     ],
+     "text": "Shells reach Tel Aviv outskirts",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 5
+   },
+   "camera": {
+    "center": [
+     35.1,
+     31.9
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Jordan",
+     "wikidata": "Q810",
+     "role": "opened fire on Jerusalem",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Hussein I of Jordan",
+     "wikidata": "Q146906",
+     "role": "Jordanian king"
+    },
+    {
+     "name": "Uzi Narkiss",
+     "wikidata": "Q448886",
+     "role": "Israeli Central Command"
+    },
+    {
+     "name": "Jerusalem",
+     "wikidata": "Q1218",
+     "role": "shelled from the first morning"
+    }
+   ],
+   "features": {
+    "jerusalem": {
+     "active": true,
+     "state": "contested"
+    },
+    "telaviv": {
+     "active": true
+    },
+    "ramallah": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "syria-shells",
+   "title": "Syria stays mostly out",
+   "time": "5-8 June 1967",
+   "narrative": "Syria took little part for the first four days. False Egyptian claims of victory influenced its decision to shell northern Israel, and on 5 June twelve Syrian jets attacked settlements in the Galilee. The Israeli Air Force struck Syrian airfields that evening and destroyed about two-thirds of its fighting strength. An attempt on 6 June to take the water plant at Tel Dan was repulsed, with twenty Syrian soldiers and seven tanks lost. Syrian guns bombarded the Galilee Panhandle, killing two civilians and hitting 205 houses. The article cites a Syrian army report that its reserves dispersed under air attack.",
+   "notes": [
+    {
+     "at": [
+      35.57,
+      33.2
+     ],
+     "text": "Shelling of the Galilee Panhandle",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 5,
+    "end": {
+     "year": 1967,
+     "month": 6,
+     "day": 8
+    }
+   },
+   "camera": {
+    "center": [
+     35.75,
+     33.0
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Syria",
+     "wikidata": "Q858",
+     "role": "shelled the Galilee",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Golan Heights",
+     "wikidata": "Q83210",
+     "role": "Syrian positions overlooking Israel"
+    }
+   ],
+   "features": {
+    "quneitra": {
+     "active": true
+    },
+    "damascus": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "arish-abu-ageila",
+   "title": "Arish, Um-Katef and Gaza",
+   "time": "6 June 1967",
+   "narrative": "On 6 June Tal's armor, having forced the Jiradi defile, entered Arish; the article records street fighting there. Farther south Ariel Sharon's division assaulted the fortified Um-Katef area at Abu-Ageila by night, after a barrage of some 6,000 shells in under twenty minutes, with heliborne paratroopers behind the Egyptian lines and Yoffe's brigades coming through sand the Egyptians had left undefended. The article gives 42 Israeli dead and 140 wounded there, against about 2,000 Egyptian casualties. In Gaza the 35th Paratroopers Brigade joined the attack, and Gaza City and the whole Strip were taken.",
+   "positions": {
+    "tal": {
+     "at": [
+      33.798,
+      31.124
+     ]
+    },
+    "sharon": {
+     "at": [
+      34.25583,
+      30.83885
+     ]
+    },
+    "yoffe": {
+     "at": [
+      33.95,
+      30.95
+     ]
+    },
+    "reshef": {
+     "at": [
+      34.458,
+      31.513
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tal",
+     "type": "attack",
+     "path": [
+      [
+       34.236,
+       31.288
+      ],
+      [
+       34.0,
+       31.2
+      ],
+      [
+       33.798,
+       31.124
+      ]
+     ]
+    },
+    {
+     "unit": "sharon",
+     "type": "attack",
+     "path": [
+      [
+       34.43,
+       30.88
+      ],
+      [
+       34.25583,
+       30.83885
+      ]
+     ]
+    },
+    {
+     "unit": "yoffe",
+     "type": "flank",
+     "path": [
+      [
+       34.38,
+       31.05
+      ],
+      [
+       34.2,
+       31.0
+      ],
+      [
+       33.95,
+       30.95
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "reshef",
+     "type": "attack",
+     "path": [
+      [
+       34.47,
+       31.5
+      ],
+      [
+       34.458,
+       31.513
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 6
+   },
+   "camera": {
+    "center": [
+     34.0,
+     31.0
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Abu-Ageila",
+     "wikidata": "Q2887798",
+     "role": "Sharon's night assault"
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "show": true
+    },
+    {
+     "name": "Gaza Strip",
+     "wikidata": "Q39760",
+     "role": "fully held by 6 June"
+    }
+   ],
+   "features": {
+    "sinai-n": {
+     "line": [
+      [
+       34.45,
+       31.42
+      ],
+      [
+       34.3025,
+       31.3439
+      ],
+      [
+       34.236,
+       31.288
+      ],
+      [
+       34.0,
+       31.2
+      ],
+      [
+       33.798,
+       31.124
+      ]
+     ]
+    },
+    "sinai-c": {
+     "active": true,
+     "line": [
+      [
+       34.43,
+       30.88
+      ],
+      [
+       34.2558,
+       30.8389
+      ]
+     ]
+    },
+    "abuageila": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "arish": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "gaza": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "held-gaza": {
+     "active": true,
+     "state": "held"
+    },
+    "held-sinai": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       34.7129,
+       30.0107
+      ],
+      [
+       34.7126,
+       29.9945
+      ],
+      [
+       34.6963,
+       29.9786
+      ],
+      [
+       34.6778,
+       29.9764
+      ],
+      [
+       34.6572,
+       29.9879
+      ],
+      [
+       33.772,
+       31.1087
+      ],
+      [
+       33.767,
+       31.1288
+      ],
+      [
+       33.7799,
+       31.1461
+      ],
+      [
+       34.2234,
+       31.3127
+      ],
+      [
+       34.2465,
+       31.3134
+      ],
+      [
+       34.2608,
+       31.3047
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "retreat",
+   "title": "Retreat through the passes",
+   "time": "6-8 June 1967",
+   "narrative": "When Abu-Ageila fell, Field Marshal Amer ordered all units in Sinai to retreat, and with Nasser he ordered a general withdrawal within 24 hours. Israeli divisions raced west to the Mitla and Gidi passes, Sharon's by way of Nakhl, while aircraft and artillery struck the columns. Egypt's Mahmoud Riad is cited for 10,000 men killed in a day, and thousands more died on foot of thirst and heat. The block only partly worked: elsewhere Egyptian units got through and crossed the canal. On 7 June paratroops and commandos took Sharm el-Sheikh, and Dayan declared the Straits of Tiran open. On 8 June Israel took Ras Sudar and held all of Sinai.",
+   "positions": {
+    "egypt": {
+     "at": [
+      32.45,
+      30.45
+     ]
+    },
+    "sharon": {
+     "at": [
+      32.891,
+      30.011
+     ]
+    },
+    "yoffe": {
+     "at": [
+      33.14,
+      30.221
+     ]
+    },
+    "tal": {
+     "at": [
+      32.4,
+      30.85
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "egypt",
+     "type": "retreat",
+     "path": [
+      [
+       33.4,
+       30.5
+      ],
+      [
+       33.0,
+       30.5
+      ],
+      [
+       32.45,
+       30.45
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "sharon",
+     "type": "attack",
+     "path": [
+      [
+       34.25583,
+       30.83885
+      ],
+      [
+       33.746,
+       29.911
+      ],
+      [
+       32.891,
+       30.011
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "yoffe",
+     "type": "attack",
+     "path": [
+      [
+       33.95,
+       30.95
+      ],
+      [
+       33.84,
+       30.73
+      ],
+      [
+       33.4,
+       30.45
+      ],
+      [
+       33.14,
+       30.221
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "tal",
+     "type": "attack",
+     "path": [
+      [
+       33.798,
+       31.124
+      ],
+      [
+       33.2,
+       31.0
+      ],
+      [
+       32.4,
+       30.85
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 6,
+    "end": {
+     "year": 1967,
+     "month": 6,
+     "day": 8
+    }
+   },
+   "camera": {
+    "center": [
+     33.4,
+     29.9
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "role": "withdrew from Sinai",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Abdel Hakim Amer",
+     "wikidata": "Q307226",
+     "role": "ordered the retreat"
+    },
+    {
+     "name": "Sinai Peninsula",
+     "wikidata": "Q36755",
+     "role": "taken by 8 June"
+    },
+    {
+     "name": "Suez Canal",
+     "wikidata": "Q899",
+     "role": "the Israeli line"
+    }
+   ],
+   "features": {
+    "sinai-c": {
+     "line": [
+      [
+       34.43,
+       30.88
+      ],
+      [
+       34.2558,
+       30.8389
+      ],
+      [
+       34.0848,
+       30.5298
+      ],
+      [
+       33.9149,
+       30.2205
+      ],
+      [
+       33.746,
+       29.911
+      ],
+      [
+       33.4612,
+       29.9449
+      ],
+      [
+       33.1762,
+       29.9783
+      ],
+      [
+       32.891,
+       30.011
+      ]
+     ]
+    },
+    "sinai-n": {
+     "line": [
+      [
+       34.45,
+       31.42
+      ],
+      [
+       34.3025,
+       31.3439
+      ],
+      [
+       34.236,
+       31.288
+      ],
+      [
+       34.0,
+       31.2
+      ],
+      [
+       33.798,
+       31.124
+      ],
+      [
+       33.4988,
+       31.0623
+      ],
+      [
+       33.2,
+       31.0
+      ],
+      [
+       32.9097,
+       30.954
+      ],
+      [
+       32.6197,
+       30.9073
+      ],
+      [
+       32.33,
+       30.86
+      ]
+     ]
+    },
+    "mitla": {
+     "active": true
+    },
+    "gidi": {
+     "active": true
+    },
+    "sharm": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "tiran": {
+     "active": true
+    },
+    "suezcanal": {
+     "active": true
+    },
+    "held-sinai": {
+     "state": "held",
+     "area": [
+      [
+       32.32,
+       31.25
+      ],
+      [
+       32.36,
+       30.9
+      ],
+      [
+       32.31,
+       30.6
+      ],
+      [
+       32.4,
+       30.3
+      ],
+      [
+       32.57,
+       29.95
+      ],
+      [
+       32.72,
+       29.6
+      ],
+      [
+       33.1,
+       29.06
+      ],
+      [
+       33.6,
+       28.26
+      ],
+      [
+       34.25,
+       27.74
+      ],
+      [
+       34.33,
+       27.92
+      ],
+      [
+       34.52,
+       28.5
+      ],
+      [
+       34.66,
+       28.97
+      ],
+      [
+       34.89,
+       29.49
+      ],
+      [
+       34.69,
+       30.0
+      ],
+      [
+       34.42,
+       30.88
+      ],
+      [
+       34.27,
+       31.22
+      ],
+      [
+       34.22,
+       31.32
+      ],
+      [
+       33.8,
+       31.14
+      ],
+      [
+       33.2,
+       31.18
+      ],
+      [
+       32.6,
+       31.08
+      ],
+      [
+       32.32,
+       31.25
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "old-city",
+   "title": "The Old City of Jerusalem",
+   "time": "7 June 1967",
+   "narrative": "On 7 June Dayan first ordered troops not to enter the Old City, then, on hearing that the UN was about to call a ceasefire, changed his mind and decided without cabinet clearance to take it. Two paratroop battalions attacked Augusta-Victoria Hill, the high ground east of the Old City, from Mount Scopus and the valley below. Another battalion, led by Mordechai Gur, broke into the Old City; the article says the paratroopers met little resistance, and no armour was used for fear of damaging the Old City. The Jerusalem Brigade then reinforced them and pushed south. After the Old City fell, Dayan told his troops to dig in and hold it.",
+   "positions": {
+    "jer": {
+     "at": [
+      35.2342,
+      31.777
+     ]
+    },
+    "jordan": {
+     "at": [
+      35.27,
+      31.84
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jer",
+     "type": "attack",
+     "path": [
+      [
+       35.228,
+       31.797
+      ],
+      [
+       35.244,
+       31.793
+      ],
+      [
+       35.246,
+       31.784
+      ],
+      [
+       35.2342,
+       31.777
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jordan",
+     "type": "retreat",
+     "path": [
+      [
+       35.22,
+       31.85
+      ],
+      [
+       35.27,
+       31.84
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.28416,
+      31.82668
+     ],
+     "text": "Old City entered, 7 June",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 7
+   },
+   "camera": {
+    "center": [
+     35.2,
+     31.78
+    ],
+    "zoom": 10.2
+   },
+   "entities": [
+    {
+     "name": "East Jerusalem",
+     "wikidata": "Q212938",
+     "role": "taken from Jordan",
+     "show": true
+    },
+    {
+     "name": "Jerusalem",
+     "wikidata": "Q1218",
+     "role": "the Old City taken"
+    },
+    {
+     "name": "Mordechai Gur",
+     "wikidata": "Q1335169",
+     "role": "paratroop commander"
+    },
+    {
+     "name": "Jordan",
+     "wikidata": "Q810",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "jerusalem": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    }
+   }
+  },
+  {
+   "id": "west-bank",
+   "title": "The West Bank",
+   "time": "7 June 1967",
+   "narrative": "By the evening of 7 June Israel had near total control of the West Bank. Hebron was taken without resistance; Bethlehem fell after a brief fight with about 40 Jordanian dead. Peled's forces took Jenin after a hard fight, then Nablus, and blocked the Jordan crossings; the Harel Brigade went down to the river, and sappers blew up the Abdullah and Hussein bridges. An Egyptian order on 6 June for Jordan to withdraw across the river was countermanded when Hussein decided to hold out for a ceasefire, and in the confusion abandoned positions could not be retaken; a second order on 7 June completed the withdrawal. Narkiss later said the government had not intended to capture the West Bank.",
+   "positions": {
+    "wb": {
+     "at": [
+      35.535,
+      32.103
+     ]
+    },
+    "jer": {
+     "at": [
+      35.094,
+      31.529
+     ]
+    },
+    "jordan": {
+     "at": [
+      35.65,
+      31.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "wb",
+     "type": "attack",
+     "path": [
+      [
+       35.05,
+       32.52
+      ],
+      [
+       35.298,
+       32.462
+      ],
+      [
+       35.257,
+       32.221
+      ],
+      [
+       35.535,
+       32.103
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jer",
+     "type": "attack",
+     "path": [
+      [
+       35.2342,
+       31.777
+      ],
+      [
+       35.20611,
+       31.70444
+      ],
+      [
+       35.094,
+       31.529
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jordan",
+     "type": "retreat",
+     "path": [
+      [
+       35.27,
+       31.84
+      ],
+      [
+       35.45,
+       31.9
+      ],
+      [
+       35.65,
+       31.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 7
+   },
+   "camera": {
+    "center": [
+     35.3,
+     32.0
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "West Bank",
+     "wikidata": "Q36678",
+     "role": "occupied by 7 June",
+     "show": true
+    },
+    {
+     "name": "Bethlehem",
+     "wikidata": "Q5776",
+     "role": "taken after a brief battle"
+    },
+    {
+     "name": "Jordan",
+     "wikidata": "Q810",
+     "role": "withdrew across the Jordan",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "wb-route": {
+     "active": true,
+     "line": [
+      [
+       35.05,
+       32.52
+      ],
+      [
+       35.298,
+       32.462
+      ],
+      [
+       35.257,
+       32.221
+      ],
+      [
+       35.535,
+       32.103
+      ]
+     ]
+    },
+    "harel-route": {
+     "active": true,
+     "line": [
+      [
+       35.23,
+       31.83
+      ],
+      [
+       35.46,
+       31.856
+      ],
+      [
+       35.541,
+       31.874
+      ]
+     ]
+    },
+    "jer-route": {
+     "active": true,
+     "line": [
+      [
+       35.14,
+       31.78
+      ],
+      [
+       35.2342,
+       31.7767
+      ],
+      [
+       35.2061,
+       31.7044
+      ],
+      [
+       35.094,
+       31.529
+      ]
+     ]
+    },
+    "jenin": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "nablus": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "hebron": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "bethlehem": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "jericho": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "held-wb": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "ceasefire",
+   "title": "Ceasefire with Egypt and Jordan",
+   "time": "8 June 1967",
+   "narrative": "On 8 June Egypt and Jordan agreed to a ceasefire; Israel's West Bank offensive had gone on through 7 June, taking no account of a UN ceasefire resolution. The same day Israeli jets and torpedo boats attacked the USS Liberty, a US Navy intelligence ship about 13 nautical miles off Arish, killing 34 sailors and wounding 171. Israel said it had mistaken the ship for an Egyptian vessel, apologised and paid compensation. The US accepted the explanation, and an exchange of diplomatic notes closed the issue in 1987. Others, including Secretary of State Dean Rusk, rejected that conclusion and hold that the attackers knew the ship was American.",
+   "notes": [
+    {
+     "at": [
+      33.66,
+      31.55
+     ],
+     "text": "USS Liberty attacked",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 8
+   },
+   "camera": {
+    "center": [
+     33.6,
+     31.3
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "United States Navy",
+     "wikidata": "Q11220",
+     "role": "its ship Liberty attacked"
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Jordan",
+     "wikidata": "Q810",
+     "show": true
+    }
+   ],
+   "features": {
+    "liberty": {
+     "active": true
+    },
+    "cairo": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "golan-1",
+   "title": "The Golan Heights, first day",
+   "time": "9 June 1967",
+   "narrative": "At 3 a.m. on 9 June Syria announced that it accepted the ceasefire; at 7 a.m. Dayan ordered the attack without government authorisation. Jets struck Syrian positions from Mount Hermon to Tawfiq, and about two hours later the 8th Armored Brigade under Albert Mandler advanced from Givat HaEm behind bulldozers clearing a path. Its tanks crept up toward Sir al-Dib and the fortress at Qala, with heavy losses and confused close fighting at Za'ura and Qala. On the northern axis the Golani Brigade took Tel Fakhr, losing 31 dead against 62 Syrian dead. By evening four brigades had broken onto the plateau, though Syria's second line held.",
+   "positions": {
+    "golan": {
+     "at": [
+      35.72,
+      33.17
+     ]
+    },
+    "syria": {
+     "at": [
+      35.8,
+      33.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "golan",
+     "type": "attack",
+     "path": [
+      [
+       35.658,
+       33.212
+      ],
+      [
+       35.695,
+       33.212
+      ],
+      [
+       35.72,
+       33.17
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 9
+   },
+   "camera": {
+    "center": [
+     35.78,
+     33.0
+    ],
+    "zoom": 8.8
+   },
+   "entities": [
+    {
+     "name": "Golan Heights",
+     "wikidata": "Q83210",
+     "role": "assaulted",
+     "show": true
+    },
+    {
+     "name": "Syria",
+     "wikidata": "Q858",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "golan-route": {
+     "active": true,
+     "line": [
+      [
+       35.658,
+       33.212
+      ],
+      [
+       35.695,
+       33.212
+      ],
+      [
+       35.72,
+       33.17
+      ]
+     ]
+    },
+    "hermon": {
+     "active": true
+    },
+    "tawfiq": {
+     "active": true
+    },
+    "held-golan": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       35.6669,
+       33.0386
+      ],
+      [
+       35.6477,
+       33.026
+      ],
+      [
+       35.6293,
+       33.0263
+      ],
+      [
+       35.614,
+       33.035
+      ],
+      [
+       35.6069,
+       33.0545
+      ],
+      [
+       35.6659,
+       33.2237
+      ],
+      [
+       35.6874,
+       33.2466
+      ],
+      [
+       35.7111,
+       33.2505
+      ],
+      [
+       35.7225,
+       33.2467
+      ],
+      [
+       35.7344,
+       33.235
+      ],
+      [
+       35.7519,
+       33.166
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "golan-2",
+   "title": "The Golan Heights, second day",
+   "time": "10 June 1967",
+   "narrative": "The Israeli advance went on through the night against resistance, with a four-hour delay at Jalabina, and the 8th Brigade's tanks pushed south from Qala to Wasit. On 10 June the central and northern groups closed a pincer on the plateau, and units joined by Elad Peled's troops climbed from the south; they found the positions mostly empty as the Syrians left. At 08:30 the Syrians began blowing up bunkers and burning documents. Damascus Radio announced the fall of Quneitra three hours early, which Time said broke Syrian morale. Some Israeli units went on after the agreed ceasefire to take strong positions. The line reached became the ceasefire line known as the Purple Line.",
+   "positions": {
+    "golan": {
+     "at": [
+      35.75,
+      33.09
+     ]
+    },
+    "syria": {
+     "at": [
+      36.1,
+      33.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "golan",
+     "type": "attack",
+     "path": [
+      [
+       35.72,
+       33.17
+      ],
+      [
+       35.75,
+       33.09
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "syria",
+     "type": "retreat",
+     "path": [
+      [
+       35.8,
+       33.0
+      ],
+      [
+       36.1,
+       33.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 10
+   },
+   "camera": {
+    "center": [
+     35.8,
+     33.0
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Golan Heights",
+     "wikidata": "Q83210",
+     "role": "taken by 10 June",
+     "show": true
+    },
+    {
+     "name": "Syria",
+     "wikidata": "Q858",
+     "role": "agreed a ceasefire",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "golan-route": {
+     "line": [
+      [
+       35.658,
+       33.212
+      ],
+      [
+       35.695,
+       33.212
+      ],
+      [
+       35.72,
+       33.17
+      ],
+      [
+       35.75,
+       33.09
+      ],
+      [
+       35.82,
+       33.13
+      ]
+     ]
+    },
+    "golan-s": {
+     "active": true,
+     "line": [
+      [
+       35.62,
+       32.7
+      ],
+      [
+       35.69,
+       32.78
+      ],
+      [
+       35.78,
+       32.92
+      ]
+     ]
+    },
+    "quneitra": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "held-golan": {
+     "state": "held",
+     "area": [
+      [
+       35.67,
+       33.25
+      ],
+      [
+       35.77,
+       33.28
+      ],
+      [
+       35.86,
+       33.2
+      ],
+      [
+       35.88,
+       33.12
+      ],
+      [
+       35.87,
+       33.0
+      ],
+      [
+       35.88,
+       32.85
+      ],
+      [
+       35.82,
+       32.72
+      ],
+      [
+       35.7,
+       32.7
+      ],
+      [
+       35.65,
+       32.7
+      ],
+      [
+       35.65,
+       32.88
+      ],
+      [
+       35.635,
+       33.0
+      ],
+      [
+       35.645,
+       33.1
+      ],
+      [
+       35.665,
+       33.2
+      ],
+      [
+       35.67,
+       33.25
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "toll",
+   "title": "Losses and displacement",
+   "time": "June-September 1967",
+   "narrative": "The article gives Israeli dead as 776-983; Egyptian 9,800-15,000 killed or missing; Jordanian about 700; Syrian 1,000-2,500. Israeli forces killed 15 UN peacekeepers. Of about one million Palestinians in the West Bank and Gaza, 280,000-325,000 were displaced, most to Jordan. Benny Morris puts West Bank departures at 200,000-250,000 and writes that it is unclear how many were forced out and how many left in panic and fear. Between 80,000 and 110,000 Syrians fled the Golan; Haaretz research gives 130,000 who fled or were expelled, most pushed out by the Israeli army. On 25-27 June Israel took East Jerusalem and nearby West Bank land into Jerusalem's municipal boundaries.",
+   "positions": {
+    "jordan": {
+     "at": [
+      35.8,
+      31.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jordan",
+     "type": "retreat",
+     "path": [
+      [
+       35.65,
+       31.9
+      ],
+      [
+       35.8,
+       31.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.71,
+      31.856
+     ],
+     "text": "Crossings to the East Bank",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 11,
+    "end": {
+     "year": 1967,
+     "month": 9,
+     "day": 13
+    }
+   },
+   "camera": {
+    "center": [
+     35.4,
+     31.9
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "West Bank",
+     "wikidata": "Q36678",
+     "show": true
+    },
+    {
+     "name": "Gaza Strip",
+     "wikidata": "Q39760",
+     "show": true
+    },
+    {
+     "name": "Golan Heights",
+     "wikidata": "Q83210",
+     "show": true
+    },
+    {
+     "name": "East Jerusalem",
+     "wikidata": "Q212938",
+     "role": "added to the city boundaries"
+    }
+   ],
+   "features": {
+    "wb-route": {
+     "active": true
+    },
+    "jerusalem": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "jericho": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    },
+    "amman": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "diplomacy",
+   "title": "After the war: no peace, resolution 242",
+   "time": "June-November 1967",
+   "narrative": "According to Chaim Herzog, on 19 June Israel's cabinet voted to return Sinai to Egypt and the Golan to Syria in return for peace; the decision did not include Gaza and left open keeping parts of the West Bank. There is no evidence that Egypt or Syria received the offer, and some historians say they may never have. In September the Khartoum summit resolved on no peace, no recognition and no negotiation with Israel; Avraham Sela sees in it a shift toward a conflict over territory and borders. On 22 November the UN Security Council adopted Resolution 242, the land-for-peace formula, which Egypt and Jordan accepted. The Soviet bloc except Romania broke off relations with Israel.",
+   "positions": {
+    "tal": {
+     "state": "hidden"
+    },
+    "sharon": {
+     "state": "hidden"
+    },
+    "yoffe": {
+     "state": "hidden"
+    },
+    "reshef": {
+     "state": "hidden"
+    },
+    "egypt": {
+     "state": "hidden"
+    },
+    "jordan": {
+     "state": "hidden"
+    },
+    "syria": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      31.236,
+      29.594
+     ],
+     "text": "Egypt accepts Resolution 242, 22 November",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "day": 19,
+    "end": {
+     "year": 1967,
+     "month": 11,
+     "day": 22
+    }
+   },
+   "camera": {
+    "center": [
+     34.8,
+     31.2
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "show": true
+    },
+    {
+     "name": "Jordan",
+     "wikidata": "Q810",
+     "show": true
+    },
+    {
+     "name": "Syria",
+     "wikidata": "Q858",
+     "show": true
+    }
+   ],
+   "features": {
+    "cairo": {
+     "active": true
+    },
+    "jerusalem": {
+     "active": true,
+     "state": "held"
+    },
+    "damascus": {
+     "active": true
+    },
+    "amman": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sinai-return",
+   "title": "Sinai returned",
+   "time": "1973-1982",
+   "narrative": "In October 1973 Egypt and Syria launched the Yom Kippur War in an attempt to reclaim the territories lost in 1967. After the Camp David Accords of 1978, Israel and Egypt made peace, and Israel completed a staged withdrawal from Sinai in 1982. Israel applied its law, administration and jurisdiction to the Golan Heights in 1981, as it had to East Jerusalem in 1967; most of the inhabitants of both declined Israeli citizenship. The Gaza Strip and the West Bank stayed under Israeli control, and the Gush Emunim movement launched a large settlement effort there to secure a permanent foothold.",
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "end": {
+     "year": 1982,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     34.4,
+     30.8
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Yom Kippur War",
+     "wikidata": "Q49100",
+     "role": "October 1973"
+    },
+    {
+     "name": "Sinai Peninsula",
+     "wikidata": "Q36755",
+     "role": "returned to Egypt in stages to 1982",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "show": true
+    }
+   ],
+   "features": {
+    "held-sinai": {
+     "state": "recovered"
+    },
+    "sinai-n": {
+     "active": true
+    },
+    "sinai-c": {
+     "active": true
+    },
+    "suezcanal": {
+     "active": true
+    },
+    "cairo": {
+     "active": true
+    },
+    "arish": {
+     "active": true,
+     "state": "recovered"
+    },
+    "sharm": {
+     "active": true,
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "long-term",
+   "title": "Treaty with Jordan and the unresolved lands",
+   "time": "1994",
+   "narrative": "Jordan and Egypt later gave up their claims to sovereignty over the West Bank and Gaza respectively, and Israel and Jordan signed a peace treaty in 1994. The article notes that the position of the other occupied territories has remained, for decades, a bitter cause of conflict between Israel and the Palestinians and the wider Arab world. Hundreds of thousands of Israeli settlers now live in the West Bank; Palestinians consider them a provocation, and Israelis are divided over them. The article states that many consequences of the war remain unresolved.",
+   "date": {
+    "year": 1994,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     35.4,
+     31.9
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Jordan",
+     "wikidata": "Q810",
+     "role": "signed a peace treaty in 1994",
+     "show": true
+    },
+    {
+     "name": "West Bank",
+     "wikidata": "Q36678",
+     "show": true
+    },
+    {
+     "name": "Gaza Strip",
+     "wikidata": "Q39760",
+     "show": true
+    },
+    {
+     "name": "Hussein I of Jordan",
+     "wikidata": "Q146906",
+     "role": "Jordanian king"
+    }
+   ],
+   "features": {
+    "held-wb": {
+     "state": "held"
+    },
+    "held-gaza": {
+     "state": "held"
+    },
+    "held-golan": {
+     "state": "held"
+    },
+    "jerusalem": {
+     "active": true,
+     "state": "held"
+    },
+    "amman": {
+     "active": true
+    },
+    "gaza": {
+     "active": true,
+     "state": "held"
+    },
+    "nablus": {
+     "active": true,
+     "state": "held"
+    },
+    "hebron": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

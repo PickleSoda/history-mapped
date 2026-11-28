@@ -1,0 +1,3248 @@
+{
+ "schema": 3,
+ "slug": "siege-of-malta-world-war-ii",
+ "kind": "campaign",
+ "entity": {
+  "name": "Siege of Malta (World War II)",
+  "wikidata": "Q682452"
+ },
+ "title": "Siege of Malta, 1940–1942",
+ "date_label": "June 1940 – November 1942",
+ "year": 1940,
+ "period": {
+  "start": {
+   "year": 1940,
+   "month": 6
+  },
+  "end": {
+   "year": 1942,
+   "month": 11
+  }
+ },
+ "camera": {
+  "center": [
+   14.5,
+   36.2
+  ],
+  "zoom": 4.4
+ },
+ "intro": "From 11 June 1940 to 20 November 1942 the island of Malta, a British colony between Sicily and Libya, was bombed and cut off by Italian and German air and naval forces. Italy opened the siege from Sicilian bases; the Luftwaffe came in January 1941, left for the Soviet front, and returned under Kesselring in December 1941. Malta's aircraft, submarines and ships struck at the Axis supply lane to North Africa, so the island mattered far beyond its size. Convoys from Gibraltar and Egypt, among them Substance, Halberd and Pedestal, brought in food and fuel, and carriers flew in Hurricanes and later Spitfires to keep it fighting. The siege ended when Allied victories in Africa put air cover over the whole route.",
+ "outcome": "Allied victory: the island held, the Axis air offensive failed, and the Stoneage convoy of 20 November 1942 is seen as the end of the siege.",
+ "uncertainty": "Convoy and fleet tracks, fly-off points, the turn-back point of Vigorous and the Axis lane to Libya are reconstructed from named waypoints and are conjectural. The Operation Excess site is a guess, since its Wikidata point lies inland in Sicily. The air-raid zone is a schematic hull. Sources differ on how far the Italians shared in the air campaign: Sadkovich credits them with a large part of the damage and argues that the RAF preferred to credit its losses to the Germans. Loss tallies vary by author. The articles also disagree on details: the siege article dates Operation Calendar to 13 April and counts 11 merchant ships lost with Vigorous, where the operations' own articles give 20 April and two ships, followed here.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Allied convoy route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Axis air-raid zone",
+   "style": "fill"
+  },
+  {
+   "swatch": "#a16207",
+   "label": "Axis supply lane",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Siege of Malta (World War II) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Malta_(World_War_II)",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Pedestal — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Pedestal",
+   "kind": "web"
+  },
+  {
+   "title": "Second Battle of Sirte — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Sirte",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Calendar — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Calendar",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Vigorous — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Vigorous",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "b",
+   "name": "Britain and Malta",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United Kingdom",
+    "wikidata": "Q145"
+   }
+  },
+  {
+   "id": "x",
+   "name": "Italy and Germany",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of Italy",
+    "wikidata": "Q172579"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "raf",
+   "side": "b",
+   "kind": "group",
+   "label": "RAF Malta"
+  },
+  {
+   "id": "gibforce",
+   "side": "b",
+   "kind": "fleet",
+   "label": "Gibraltar convoy and escort"
+  },
+  {
+   "id": "alexfleet",
+   "side": "b",
+   "kind": "fleet",
+   "label": "Alexandria fleet and convoys"
+  },
+  {
+   "id": "airit",
+   "side": "x",
+   "kind": "group",
+   "label": "Italian air force, Sicily"
+  },
+  {
+   "id": "airde",
+   "side": "x",
+   "kind": "group",
+   "label": "Luftwaffe, Sicily"
+  },
+  {
+   "id": "regia",
+   "side": "x",
+   "kind": "fleet",
+   "label": "Italian fleet"
+  }
+ ],
+ "features": [
+  {
+   "id": "valletta",
+   "kind": "port",
+   "label": "Valletta",
+   "at": [
+    14.5125,
+    35.898
+   ],
+   "active": false,
+   "entity": {
+    "name": "Valletta",
+    "wikidata": "Q23800"
+   }
+  },
+  {
+   "id": "catania",
+   "kind": "city",
+   "label": "Catania airfields",
+   "at": [
+    15.087,
+    37.502
+   ],
+   "active": false,
+   "entity": {
+    "name": "Catania"
+   }
+  },
+  {
+   "id": "comiso",
+   "kind": "city",
+   "label": "Comiso",
+   "at": [
+    14.607,
+    36.951
+   ],
+   "active": false,
+   "entity": {
+    "name": "Comiso"
+   }
+  },
+  {
+   "id": "tripoli",
+   "kind": "port",
+   "label": "Tripoli",
+   "at": [
+    13.178,
+    32.897
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tripoli"
+   }
+  },
+  {
+   "id": "gibraltar",
+   "kind": "port",
+   "label": "Gibraltar",
+   "at": [
+    -5.348,
+    36.129
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gibraltar"
+   }
+  },
+  {
+   "id": "alex",
+   "kind": "port",
+   "label": "Alexandria",
+   "at": [
+    29.895,
+    31.199
+   ],
+   "active": false,
+   "entity": {
+    "name": "Alexandria"
+   }
+  },
+  {
+   "id": "calabria",
+   "kind": "site",
+   "label": "Action off Calabria, 9 July 1940",
+   "at": [
+    17.333,
+    37.667
+   ],
+   "entity": {
+    "name": "Action off Calabria",
+    "wikidata": "Q635150"
+   },
+   "active": false
+  },
+  {
+   "id": "excess",
+   "kind": "site",
+   "label": "Operation Excess, January 1941",
+   "at": [
+    13.2,
+    36.2
+   ],
+   "entity": {
+    "name": "Operation Excess",
+    "wikidata": "Q2389095"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "matapan",
+   "kind": "site",
+   "label": "Cape Matapan, March 1941",
+   "at": [
+    22.0,
+    35.35
+   ],
+   "entity": {
+    "name": "Battle of Cape Matapan",
+    "wikidata": "Q544090"
+   },
+   "active": false
+  },
+  {
+   "id": "halberd",
+   "kind": "site",
+   "label": "Operation Halberd, September 1941",
+   "at": [
+    10.767,
+    37.517
+   ],
+   "entity": {
+    "name": "Operation Halberd",
+    "wikidata": "Q3062545"
+   },
+   "active": false
+  },
+  {
+   "id": "sirte",
+   "kind": "site",
+   "label": "Second Battle of Sirte, 22 March 1942",
+   "at": [
+    17.5,
+    34.0
+   ],
+   "entity": {
+    "name": "Second Battle of Sirte",
+    "wikidata": "Q243709"
+   },
+   "active": false
+  },
+  {
+   "id": "calendar",
+   "kind": "site",
+   "label": "Operation Calendar, 20 April 1942",
+   "at": [
+    14.415,
+    35.894
+   ],
+   "entity": {
+    "name": "Operation Calendar",
+    "wikidata": "Q4354040"
+   },
+   "active": false
+  },
+  {
+   "id": "harpoon",
+   "kind": "site",
+   "label": "Operation Harpoon, June 1942",
+   "at": [
+    11.633,
+    36.2
+   ],
+   "entity": {
+    "name": "Operation Harpoon",
+    "wikidata": "Q10130"
+   },
+   "active": false
+  },
+  {
+   "id": "pedestal",
+   "kind": "site",
+   "label": "Operation Pedestal, August 1942",
+   "at": [
+    6.0,
+    38.0
+   ],
+   "entity": {
+    "name": "Operation Pedestal",
+    "wikidata": "Q1927362"
+   },
+   "active": false
+  },
+  {
+   "id": "routegm",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Gibraltar convoys to Malta (reconstructed)",
+   "line": [
+    [
+     -5.348,
+     36.129
+    ],
+    [
+     -4.5638,
+     36.0578
+    ],
+    [
+     -3.7811,
+     35.9814
+    ],
+    [
+     -3.0,
+     35.9
+    ],
+    [
+     -2.0126,
+     36.2374
+    ],
+    [
+     -1.0168,
+     36.5667
+    ],
+    [
+     -0.0126,
+     36.8876
+    ],
+    [
+     1.0,
+     37.2
+    ],
+    [
+     1.9923,
+     37.3568
+    ],
+    [
+     2.9886,
+     37.5053
+    ],
+    [
+     3.9888,
+     37.6453
+    ],
+    [
+     4.9927,
+     37.7769
+    ],
+    [
+     6.0,
+     37.9
+    ],
+    [
+     6.998,
+     38.0542
+    ],
+    [
+     8.0,
+     38.2
+    ],
+    [
+     8.751,
+     38.1024
+    ],
+    [
+     9.5,
+     38.0
+    ],
+    [
+     10.403,
+     37.7534
+    ],
+    [
+     11.3,
+     37.5
+    ],
+    [
+     11.9055,
+     36.8015
+    ],
+    [
+     12.5,
+     36.1
+    ],
+    [
+     13.511,
+     36.0292
+    ],
+    [
+     14.52,
+     35.95
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routeam",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Alexandria convoys to Malta (reconstructed)",
+   "line": [
+    [
+     29.895,
+     31.199
+    ],
+    [
+     29.1269,
+     31.5286
+    ],
+    [
+     28.3533,
+     31.8536
+    ],
+    [
+     27.5743,
+     32.1739
+    ],
+    [
+     26.7899,
+     32.4894
+    ],
+    [
+     26.0,
+     32.8
+    ],
+    [
+     25.2565,
+     33.0567
+    ],
+    [
+     24.5086,
+     33.309
+    ],
+    [
+     23.7564,
+     33.5568
+    ],
+    [
+     23.0,
+     33.8
+    ],
+    [
+     22.0032,
+     33.9414
+    ],
+    [
+     21.0031,
+     34.0748
+    ],
+    [
+     20.0,
+     34.2
+    ],
+    [
+     19.1654,
+     34.139
+    ],
+    [
+     18.332,
+     34.0723
+    ],
+    [
+     17.5,
+     34.0
+    ],
+    [
+     16.6551,
+     34.5029
+    ],
+    [
+     15.8,
+     35.0
+    ],
+    [
+     15.1638,
+     35.4767
+    ],
+    [
+     14.52,
+     35.95
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Axis supply lane to Libya (approximate)",
+   "line": [
+    [
+     14.27,
+     40.85
+    ],
+    [
+     14.5177,
+     40.2338
+    ],
+    [
+     14.761,
+     39.6172
+    ],
+    [
+     15.0,
+     39.0
+    ],
+    [
+     15.3536,
+     38.2505
+    ],
+    [
+     15.7,
+     37.5
+    ],
+    [
+     15.6322,
+     36.8667
+    ],
+    [
+     15.5656,
+     36.2334
+    ],
+    [
+     15.5,
+     35.6
+    ],
+    [
+     15.161,
+     34.9009
+    ],
+    [
+     14.8278,
+     34.2009
+    ],
+    [
+     14.5,
+     33.5
+    ],
+    [
+     13.8367,
+     33.2002
+    ],
+    [
+     13.178,
+     32.897
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "airzone",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Axis air-raid zone over Malta",
+   "area": [
+    [
+     14.83,
+     35.8255
+    ],
+    [
+     14.7253,
+     35.6944
+    ],
+    [
+     14.4841,
+     35.631
+    ],
+    [
+     14.3049,
+     35.6876
+    ],
+    [
+     14.194,
+     35.8152
+    ],
+    [
+     14.2702,
+     36.9706
+    ],
+    [
+     14.3286,
+     37.1039
+    ],
+    [
+     14.8075,
+     37.656
+    ],
+    [
+     14.906,
+     37.7305
+    ],
+    [
+     15.1021,
+     37.7715
+    ],
+    [
+     15.3429,
+     37.68
+    ],
+    [
+     15.4258,
+     37.4792
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "x"
+  }
+ ],
+ "steps": [
+  {
+   "id": "first-raids",
+   "title": "Italy attacks Malta",
+   "time": "June 1940",
+   "narrative": "Italy entered the war on 10 June 1940, and on the 11th bombers and fighters from Sicily hit the three airfields at Luqa, Hal Far and Ta' Qali. The aim was chiefly to shake the population. No RAF airfield on Malta was yet operational, and the fighters were a few old Gladiator biplanes; as no more than three flew at once, they were called Faith, Hope and Charity. Italian planners had drawn up an invasion scheme in 1938, but a lack of supplies, overrated defences and Mussolini's belief that Britain would soon make peace left the island to be bombed instead. Forces based on Malta, between Sicily and Libya, could strike at Axis shipping to North Africa.",
+   "positions": {
+    "airit": {
+     "at": [
+      14.607,
+      36.951
+     ]
+    },
+    "raf": {
+     "at": [
+      14.489,
+      35.86
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      15.087,
+      38.221456
+     ],
+     "text": "First raids 11 June: 55 bombers, 21 fighters",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 6,
+    "end": {
+     "year": 1940,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     14.5,
+     36.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Italy",
+     "wikidata": "Q172579",
+     "role": "besieger",
+     "show": true
+    },
+    {
+     "name": "Royal Italian Air Force",
+     "wikidata": "Q1517242",
+     "role": "bomber force"
+    }
+   ],
+   "features": {
+    "valletta": {
+     "active": true
+    },
+    "catania": {
+     "active": true
+    },
+    "comiso": {
+     "active": true
+    },
+    "tripoli": {
+     "active": true
+    },
+    "airzone": {
+     "active": true,
+     "intensity": 0.4,
+     "area": [
+      [
+       14.83,
+       35.8255
+      ],
+      [
+       14.7253,
+       35.6944
+      ],
+      [
+       14.4841,
+       35.631
+      ],
+      [
+       14.3049,
+       35.6876
+      ],
+      [
+       14.194,
+       35.8152
+      ],
+      [
+       14.2702,
+       36.9706
+      ],
+      [
+       14.3286,
+       37.1039
+      ],
+      [
+       14.8075,
+       37.656
+      ],
+      [
+       14.906,
+       37.7305
+      ],
+      [
+       15.1021,
+       37.7715
+      ],
+      [
+       15.3429,
+       37.68
+      ],
+      [
+       15.4258,
+       37.4792
+      ]
+     ]
+    },
+    "lane": {
+     "active": true,
+     "line": [
+      [
+       14.27,
+       40.85
+      ],
+      [
+       14.3944,
+       40.542
+      ],
+      [
+       14.5177,
+       40.2338
+      ],
+      [
+       14.6399,
+       39.9256
+      ],
+      [
+       14.761,
+       39.6172
+      ],
+      [
+       14.881,
+       39.3086
+      ],
+      [
+       15.0,
+       39.0
+      ],
+      [
+       15.1423,
+       38.7003
+      ],
+      [
+       15.2835,
+       38.4005
+      ],
+      [
+       15.4235,
+       38.1005
+      ],
+      [
+       15.5623,
+       37.8003
+      ],
+      [
+       15.7,
+       37.5
+      ],
+      [
+       15.666,
+       37.1834
+      ],
+      [
+       15.6322,
+       36.8667
+      ],
+      [
+       15.5988,
+       36.55
+      ],
+      [
+       15.5656,
+       36.2334
+      ],
+      [
+       15.5327,
+       35.9167
+      ],
+      [
+       15.5,
+       35.6
+      ],
+      [
+       15.354,
+       35.3005
+      ],
+      [
+       15.2091,
+       35.0008
+      ],
+      [
+       15.0652,
+       34.701
+      ],
+      [
+       14.9224,
+       34.401
+      ],
+      [
+       14.7806,
+       34.1008
+      ],
+      [
+       14.6398,
+       33.8005
+      ],
+      [
+       14.5,
+       33.5
+      ],
+      [
+       14.1678,
+       33.3506
+      ],
+      [
+       13.8367,
+       33.2002
+      ],
+      [
+       13.5068,
+       33.0491
+      ],
+      [
+       13.178,
+       32.897
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "calabria",
+   "title": "Convoys and the Argus flights",
+   "time": "July–August 1940",
+   "narrative": "Admiral Cunningham's Mediterranean Fleet, now based at Alexandria, probed the Italian navy's readiness to fight, and on 9 July the two main fleets met off Calabria, the only time they did so. The battle was inconclusive and both sides returned to base, but it confirmed to the Maltese that the British still controlled the sea. Hurricanes had joined the Gladiators by the start of July, and in August the carrier Argus delivered twelve more, the first of several batches it ferried. That month the island's fighters were organised as No. 261 Squadron.",
+   "positions": {
+    "alexfleet": {
+     "at": [
+      17.6,
+      37.55
+     ]
+    },
+    "gibforce": {
+     "at": [
+      8.0,
+      38.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "alexfleet",
+     "type": "sail",
+     "path": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       26.0,
+       33.0
+      ],
+      [
+       24.0,
+       34.2
+      ],
+      [
+       21.0,
+       35.8
+      ],
+      [
+       17.6,
+       37.55
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "gibforce",
+     "type": "sail",
+     "path": [
+      [
+       -5.348,
+       36.129
+      ],
+      [
+       -3.0,
+       35.9
+      ],
+      [
+       1.0,
+       37.2
+      ],
+      [
+       6.0,
+       37.9
+      ],
+      [
+       8.0,
+       38.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 7,
+    "end": {
+     "year": 1940,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     14.0,
+     36.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Action off Calabria",
+     "wikidata": "Q635150",
+     "role": "9 July 1940",
+     "show": false
+    },
+    {
+     "name": "Royal Navy",
+     "wikidata": "Q172771",
+     "role": "fleet"
+    }
+   ],
+   "features": {
+    "calabria": {
+     "active": true
+    },
+    "routegm": {
+     "active": true,
+     "line": [
+      [
+       -5.348,
+       36.129
+      ],
+      [
+       -4.9557,
+       36.094
+      ],
+      [
+       -4.5638,
+       36.0578
+      ],
+      [
+       -4.1723,
+       36.0202
+      ],
+      [
+       -3.7811,
+       35.9814
+      ],
+      [
+       -3.3904,
+       35.9413
+      ],
+      [
+       -3.0,
+       35.9
+      ],
+      [
+       -2.6061,
+       36.0359
+      ],
+      [
+       -2.2108,
+       36.1706
+      ],
+      [
+       -1.8142,
+       36.304
+      ],
+      [
+       -1.4162,
+       36.436
+      ],
+      [
+       -1.0168,
+       36.5667
+      ],
+      [
+       -0.6161,
+       36.6961
+      ],
+      [
+       -0.2141,
+       36.8241
+      ],
+      [
+       0.1893,
+       36.9508
+      ],
+      [
+       0.594,
+       37.0761
+      ],
+      [
+       1.0,
+       37.2
+      ],
+      [
+       1.413,
+       37.2663
+      ],
+      [
+       1.8266,
+       37.3312
+      ],
+      [
+       2.241,
+       37.3947
+      ],
+      [
+       2.6561,
+       37.4567
+      ],
+      [
+       3.0718,
+       37.5173
+      ],
+      [
+       3.4883,
+       37.5764
+      ],
+      [
+       3.9053,
+       37.634
+      ],
+      [
+       4.323,
+       37.6902
+      ],
+      [
+       4.7414,
+       37.7448
+      ],
+      [
+       5.1603,
+       37.7981
+      ],
+      [
+       5.5799,
+       37.8498
+      ],
+      [
+       6.0,
+       37.9
+      ],
+      [
+       6.3987,
+       37.9627
+      ],
+      [
+       6.798,
+       38.0241
+      ],
+      [
+       7.198,
+       38.0841
+      ],
+      [
+       7.5987,
+       38.1427
+      ],
+      [
+       8.0,
+       38.2
+      ]
+     ]
+    },
+    "airzone": {
+     "intensity": 0.5
+    },
+    "alex": {
+     "active": true
+    },
+    "gibraltar": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "winter-1940",
+   "title": "Hurricanes lost, raids go on",
+   "time": "November–December 1940",
+   "narrative": "A further ferry flight on 17 November, Operation White, went wrong. The Hurricanes took off too far west because the Italian fleet was about, ran out of fuel, and eight were lost with several pilots. By the end of the year the RAF claimed 45 Italian aircraft shot down, while the Italians admitted 23 bombers and 12 fighters lost and many more damaged, mostly by anti-aircraft fire. After eight weeks the first Hurricane units were grounded for lack of spares. That month Fleet Air Arm Swordfish disabled Italian heavy ships at Taranto, and the Italian fleet's withdrawal to Naples handed naval supremacy to the British for the time being.",
+   "positions": {
+    "gibforce": {
+     "at": [
+      -5.348,
+      36.129
+     ]
+    },
+    "alexfleet": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "gibforce",
+     "type": "sail",
+     "path": [
+      [
+       8.0,
+       38.2
+      ],
+      [
+       6.0,
+       37.9
+      ],
+      [
+       1.0,
+       37.2
+      ],
+      [
+       -3.0,
+       35.9
+      ],
+      [
+       -5.348,
+       36.129
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      8.2,
+      37.2
+     ],
+     "text": "Operation White, 17 Nov: eight Hurricanes lost",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 11,
+    "end": {
+     "year": 1940,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     4.0,
+     37.0
+    ],
+    "zoom": 3.5
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Italy",
+     "wikidata": "Q172579",
+     "role": "besieger",
+     "show": true
+    }
+   ],
+   "features": {
+    "routegm": {
+     "line": [
+      [
+       -5.348,
+       36.129
+      ],
+      [
+       -4.9557,
+       36.094
+      ],
+      [
+       -4.5638,
+       36.0578
+      ],
+      [
+       -4.1723,
+       36.0202
+      ],
+      [
+       -3.7811,
+       35.9814
+      ],
+      [
+       -3.3904,
+       35.9413
+      ],
+      [
+       -3.0,
+       35.9
+      ],
+      [
+       -2.6061,
+       36.0359
+      ],
+      [
+       -2.2108,
+       36.1706
+      ],
+      [
+       -1.8142,
+       36.304
+      ],
+      [
+       -1.4162,
+       36.436
+      ],
+      [
+       -1.0168,
+       36.5667
+      ],
+      [
+       -0.6161,
+       36.6961
+      ],
+      [
+       -0.2141,
+       36.8241
+      ],
+      [
+       0.1893,
+       36.9508
+      ],
+      [
+       0.594,
+       37.0761
+      ],
+      [
+       1.0,
+       37.2
+      ],
+      [
+       1.413,
+       37.2663
+      ],
+      [
+       1.8266,
+       37.3312
+      ],
+      [
+       2.241,
+       37.3947
+      ],
+      [
+       2.6561,
+       37.4567
+      ],
+      [
+       3.0718,
+       37.5173
+      ],
+      [
+       3.4883,
+       37.5764
+      ],
+      [
+       3.9053,
+       37.634
+      ],
+      [
+       4.323,
+       37.6902
+      ],
+      [
+       4.7414,
+       37.7448
+      ],
+      [
+       5.1603,
+       37.7981
+      ],
+      [
+       5.5799,
+       37.8498
+      ],
+      [
+       6.0,
+       37.9
+      ],
+      [
+       6.3987,
+       37.9627
+      ],
+      [
+       6.798,
+       38.0241
+      ],
+      [
+       7.198,
+       38.0841
+      ],
+      [
+       7.5987,
+       38.1427
+      ],
+      [
+       8.0,
+       38.2
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "excess",
+   "title": "Excess and the Illustrious blitz",
+   "time": "January 1941",
+   "narrative": "German dive-bombers of Fliegerkorps X reached Sicily around the new year. In Operation Excess the carrier Illustrious was hit six times on 10 January by Ju 87s, with 126 crew killed, and limped into Grand Harbour. Ultra had reported the German units on Sicily, but the warning did not reach the Admiralty. Next day Ju 87s hunting the carrier hit the cruiser Southampton, which had to be scuttled. Dockyard workers patched Illustrious under bombing and she slipped away on 23 January for Alexandria. The Luftwaffe had not sunk her, yet Malta's airfields and harbours now faced a far more dangerous enemy than Italy alone.",
+   "positions": {
+    "gibforce": {
+     "state": "hidden",
+     "at": [
+      12.8,
+      36.4
+     ]
+    },
+    "alexfleet": {
+     "at": [
+      14.0,
+      34.8
+     ]
+    },
+    "airde": {
+     "at": [
+      15.087,
+      37.502
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gibforce",
+     "type": "sail",
+     "path": [
+      [
+       -5.348,
+       36.129
+      ],
+      [
+       -3.0,
+       35.9
+      ],
+      [
+       1.0,
+       37.2
+      ],
+      [
+       6.0,
+       37.9
+      ],
+      [
+       8.0,
+       38.2
+      ],
+      [
+       9.5,
+       38.0
+      ],
+      [
+       11.3,
+       37.5
+      ],
+      [
+       12.8,
+       36.4
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "alexfleet",
+     "type": "sail",
+     "path": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       26.0,
+       32.8
+      ],
+      [
+       23.0,
+       33.8
+      ],
+      [
+       19.0,
+       34.2
+      ],
+      [
+       16.5,
+       34.6
+      ],
+      [
+       14.0,
+       34.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 1,
+    "end": {
+     "year": 1941,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     13.5,
+     36.6
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Operation Excess",
+     "wikidata": "Q2389095",
+     "role": "convoy",
+     "show": false
+    },
+    {
+     "name": "HMS Illustrious",
+     "wikidata": "Q1140782",
+     "role": "damaged carrier"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "besieger",
+     "show": true
+    },
+    {
+     "name": "Luftwaffe",
+     "wikidata": "Q2564009",
+     "role": "Fliegerkorps X"
+    }
+   ],
+   "features": {
+    "excess": {
+     "active": true
+    },
+    "airzone": {
+     "intensity": 0.8
+    }
+   }
+  },
+  {
+   "id": "matapan",
+   "title": "Matapan and the Germans leave",
+   "time": "March–June 1941",
+   "narrative": "On 27–29 March the Royal Navy sank three heavy cruisers and two destroyers of the Italian fleet at Cape Matapan, again confirming British control of the sea. Soon afterwards Hitler turned to Yugoslavia and Greece, and the heavy losses of his paratroopers on Crete made him wary of airborne landings. By 22 April the small German force left in Sicily had to give up operations, and when Hitler attacked the Soviet Union in June, Fliegerkorps X went east for Operation Barbarossa. Only the Italian air force and night raiders kept up the pressure. The invasion threat faded, leaving a siege by bombing and blockade.",
+   "positions": {
+    "alexfleet": {
+     "at": [
+      22.0,
+      35.35
+     ]
+    },
+    "airde": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "alexfleet",
+     "type": "sail",
+     "path": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       26.0,
+       33.0
+      ],
+      [
+       24.0,
+       34.3
+      ],
+      [
+       22.0,
+       35.35
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 3,
+    "end": {
+     "year": 1941,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     18.0,
+     36.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Battle of Cape Matapan",
+     "wikidata": "Q544090",
+     "role": "27–29 March",
+     "show": false
+    }
+   ],
+   "features": {
+    "matapan": {
+     "active": true
+    },
+    "airzone": {
+     "intensity": 0.5
+    }
+   }
+  },
+  {
+   "id": "recovery",
+   "title": "Substance and Halberd",
+   "time": "July–September 1941",
+   "narrative": "With most of the Germans gone, Hugh Lloyd, Malta's air commander from 1 June, rebuilt the defence and began to strike back. Operation Substance from Gibraltar landed about 65,000 tons in July despite heavy damage from Italian ships and aircraft, and Operation Halberd brought 85,000 tons in nine merchant ships in September, losing the freighter Imperial Star, while the battleship Nelson was torpedoed. Reserves of eight to fifteen months were built up, and by early August Malta held 75 fighters and 230 anti-aircraft guns. Blenheims, Wellingtons and Swordfish struck at Axis shipping to Libya.",
+   "positions": {
+    "gibforce": {
+     "at": [
+      14.52,
+      35.95
+     ]
+    },
+    "alexfleet": {
+     "at": [
+      29.895,
+      31.199
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gibforce",
+     "type": "sail",
+     "path": [
+      [
+       -5.348,
+       36.129
+      ],
+      [
+       -3.0,
+       35.9
+      ],
+      [
+       1.0,
+       37.2
+      ],
+      [
+       6.0,
+       37.9
+      ],
+      [
+       8.0,
+       38.2
+      ],
+      [
+       8.0,
+       38.2
+      ],
+      [
+       9.5,
+       38.0
+      ],
+      [
+       11.3,
+       37.5
+      ],
+      [
+       12.5,
+       36.1
+      ],
+      [
+       14.52,
+       35.95
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "alexfleet",
+     "type": "sail",
+     "path": [
+      [
+       22.0,
+       35.35
+      ],
+      [
+       24.0,
+       34.3
+      ],
+      [
+       26.0,
+       33.0
+      ],
+      [
+       29.895,
+       31.199
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 7,
+    "end": {
+     "year": 1941,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     37.2
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Operation Substance",
+     "wikidata": "Q2216586",
+     "role": "July convoy"
+    },
+    {
+     "name": "Operation Halberd",
+     "wikidata": "Q3062545",
+     "role": "September convoy",
+     "show": false
+    },
+    {
+     "name": "Royal Air Force",
+     "wikidata": "Q165862",
+     "role": "Malta air force"
+    }
+   ],
+   "features": {
+    "halberd": {
+     "active": true
+    },
+    "routegm": {
+     "line": [
+      [
+       -5.348,
+       36.129
+      ],
+      [
+       -4.9557,
+       36.094
+      ],
+      [
+       -4.5638,
+       36.0578
+      ],
+      [
+       -4.1723,
+       36.0202
+      ],
+      [
+       -3.7811,
+       35.9814
+      ],
+      [
+       -3.3904,
+       35.9413
+      ],
+      [
+       -3.0,
+       35.9
+      ],
+      [
+       -2.6061,
+       36.0359
+      ],
+      [
+       -2.2108,
+       36.1706
+      ],
+      [
+       -1.8142,
+       36.304
+      ],
+      [
+       -1.4162,
+       36.436
+      ],
+      [
+       -1.0168,
+       36.5667
+      ],
+      [
+       -0.6161,
+       36.6961
+      ],
+      [
+       -0.2141,
+       36.8241
+      ],
+      [
+       0.1893,
+       36.9508
+      ],
+      [
+       0.594,
+       37.0761
+      ],
+      [
+       1.0,
+       37.2
+      ],
+      [
+       1.413,
+       37.2663
+      ],
+      [
+       1.8266,
+       37.3312
+      ],
+      [
+       2.241,
+       37.3947
+      ],
+      [
+       2.6561,
+       37.4567
+      ],
+      [
+       3.0718,
+       37.5173
+      ],
+      [
+       3.4883,
+       37.5764
+      ],
+      [
+       3.9053,
+       37.634
+      ],
+      [
+       4.323,
+       37.6902
+      ],
+      [
+       4.7414,
+       37.7448
+      ],
+      [
+       5.1603,
+       37.7981
+      ],
+      [
+       5.5799,
+       37.8498
+      ],
+      [
+       6.0,
+       37.9
+      ],
+      [
+       6.3987,
+       37.9627
+      ],
+      [
+       6.798,
+       38.0241
+      ],
+      [
+       7.198,
+       38.0841
+      ],
+      [
+       7.5987,
+       38.1427
+      ],
+      [
+       8.0,
+       38.2
+      ],
+      [
+       8.3758,
+       38.1518
+      ],
+      [
+       8.751,
+       38.1024
+      ],
+      [
+       9.1258,
+       38.0518
+      ],
+      [
+       9.5,
+       38.0
+      ],
+      [
+       9.8619,
+       37.9022
+      ],
+      [
+       10.2229,
+       37.8033
+      ],
+      [
+       10.5829,
+       37.7033
+      ],
+      [
+       10.942,
+       37.6022
+      ],
+      [
+       11.3,
+       37.5
+      ],
+      [
+       11.5435,
+       37.221
+      ],
+      [
+       11.7853,
+       36.9415
+      ],
+      [
+       12.0253,
+       36.6614
+      ],
+      [
+       12.2635,
+       36.381
+      ],
+      [
+       12.5,
+       36.1
+      ],
+      [
+       12.9046,
+       36.0727
+      ],
+      [
+       13.3089,
+       36.0441
+      ],
+      [
+       13.7129,
+       36.0141
+      ],
+      [
+       14.1166,
+       35.9827
+      ],
+      [
+       14.52,
+       35.95
+      ]
+     ]
+    },
+    "airzone": {
+     "intensity": 0.3
+    }
+   }
+  },
+  {
+   "id": "kesselring",
+   "title": "The Luftwaffe returns under Kesselring",
+   "time": "December 1941 – January 1942",
+   "narrative": "Mounting losses of Rommel's supply ships made Berlin send air power back. Albert Kesselring took over as Commander-in-Chief South on 1 December 1941, with Fliegerkorps II arriving in January. German Bf 110s and Ju 88 night fighters quickly eliminated Malta's striking force, which was beyond fighter escort over the open sea. On New Year's Day the 1,175th raid of the war came, and January's 263 raids compared with 169 in December. In January the RAF lost 50 Hurricanes on the ground and eight in the air; of 340 fighters that had passed through, only 28 remained. Fliegerkorps II rose from 118 aircraft in January to about 390 in March.",
+   "notes": [
+    {
+     "at": [
+      15.176129,
+      35.360408
+     ],
+     "text": "Jan 1942: 263 raids",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 12,
+    "end": {
+     "year": 1942,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     14.5,
+     36.5
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Albert Kesselring",
+     "wikidata": "Q57134",
+     "role": "Commander-in-Chief South"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "besieger",
+     "show": true
+    },
+    {
+     "name": "Luftwaffe",
+     "wikidata": "Q2564009",
+     "role": "Fliegerkorps II"
+    }
+   ],
+   "features": {
+    "airzone": {
+     "intensity": 1.0
+    }
+   }
+  },
+  {
+   "id": "spitfires",
+   "title": "Spitfires and the Sirte convoy",
+   "time": "March 1942",
+   "narrative": "Spitfires at last came on 7 March, sixteen flown off HMS Eagle in Operation Spotter. On 22 March a convoy of four merchant ships from Alexandria, covered by four light cruisers, an anti-aircraft cruiser and seventeen destroyers, met a stronger Italian squadron of a battleship, two heavy cruisers, a light cruiser and ten destroyers in the Second Battle of Sirte. The escort held it off, but in the following days Axis aircraft sank all four merchant ships, at sea or in harbour, and more than 80 per cent of the supplies were lost. The first Spitfires did not yet change the balance in the air.",
+   "positions": {
+    "alexfleet": {
+     "at": [
+      17.5,
+      34.0
+     ]
+    },
+    "regia": {
+     "at": [
+      17.5,
+      35.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "alexfleet",
+     "type": "sail",
+     "path": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       26.0,
+       32.8
+      ],
+      [
+       23.0,
+       33.8
+      ],
+      [
+       20.0,
+       34.2
+      ],
+      [
+       17.5,
+       34.0
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "regia",
+     "type": "sail",
+     "path": [
+      [
+       17.243,
+       40.471
+      ],
+      [
+       17.5,
+       39.0
+      ],
+      [
+       17.6,
+       37.0
+      ],
+      [
+       17.5,
+       35.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 3,
+    "end": {
+     "year": 1942,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     17.0,
+     35.5
+    ],
+    "zoom": 4.5
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Second Battle of Sirte",
+     "wikidata": "Q243709",
+     "role": "22 March",
+     "show": false
+    },
+    {
+     "name": "Kingdom of Italy",
+     "wikidata": "Q172579",
+     "role": "Regia Marina",
+     "show": true
+    }
+   ],
+   "features": {
+    "sirte": {
+     "active": true
+    },
+    "routeam": {
+     "active": true,
+     "line": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       29.5465,
+       31.3494
+      ],
+      [
+       29.1969,
+       31.4989
+      ],
+      [
+       28.8462,
+       31.6474
+      ],
+      [
+       28.4944,
+       31.7949
+      ],
+      [
+       28.1414,
+       31.9415
+      ],
+      [
+       27.7873,
+       32.087
+      ],
+      [
+       27.4321,
+       32.2317
+      ],
+      [
+       27.0758,
+       32.3753
+      ],
+      [
+       26.7183,
+       32.5179
+      ],
+      [
+       26.3597,
+       32.6594
+      ],
+      [
+       26.0,
+       32.8
+      ],
+      [
+       25.6288,
+       32.9289
+      ],
+      [
+       25.2565,
+       33.0567
+      ],
+      [
+       24.8831,
+       33.1834
+      ],
+      [
+       24.5086,
+       33.309
+      ],
+      [
+       24.1331,
+       33.4335
+      ],
+      [
+       23.7564,
+       33.5568
+      ],
+      [
+       23.3788,
+       33.679
+      ],
+      [
+       23.0,
+       33.8
+      ],
+      [
+       22.6266,
+       33.854
+      ],
+      [
+       22.2527,
+       33.9068
+      ],
+      [
+       21.8783,
+       33.9585
+      ],
+      [
+       21.5035,
+       34.0091
+      ],
+      [
+       21.1283,
+       34.0585
+      ],
+      [
+       20.7526,
+       34.1068
+      ],
+      [
+       20.3765,
+       34.154
+      ],
+      [
+       20.0,
+       34.2
+      ],
+      [
+       19.5825,
+       34.1702
+      ],
+      [
+       19.1654,
+       34.139
+      ],
+      [
+       18.7485,
+       34.1063
+      ],
+      [
+       18.332,
+       34.0723
+      ],
+      [
+       17.9158,
+       34.0368
+      ],
+      [
+       17.5,
+       34.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "peak",
+   "title": "The worst weeks, and a plan for invasion",
+   "time": "April 1942",
+   "narrative": "The bombing reached its height. Between 20 March and 28 April the Germans flew 11,819 sorties and dropped 6,557 tons of bombs, 3,150 of them on Valletta. On 20 April USS Wasp flew off 48 Spitfires in Operation Calendar and 47 arrived, but many were destroyed on the ground, and on five April days only one Spitfire could fly, on two none. The submarine base on Manoel Island was bombed so hard that boats spent most of their time submerged, and nearly all Axis supplies sent in April reached Africa. On 29 and 30 April Hitler and Mussolini approved an airborne and seaborne plan against Malta, but Hitler, wary since Crete, put it off while Rommel gave Egypt priority.",
+   "positions": {
+    "regia": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1942,
+    "month": 4,
+    "end": {
+     "year": 1942,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     14.5,
+     36.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Operation Calendar",
+     "wikidata": "Q4354040",
+     "role": "20 April Spitfire flight"
+    },
+    {
+     "name": "Erwin Rommel",
+     "wikidata": "Q14060",
+     "role": "Axis commander in Africa"
+    }
+   ],
+   "features": {
+    "calendar": {
+     "active": true
+    },
+    "airzone": {
+     "intensity": 1.0
+    },
+    "sirte": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "harpoon",
+   "title": "Harpoon and Vigorous",
+   "time": "June 1942",
+   "narrative": "In June two convoys set out to supply the island, Harpoon from Gibraltar and Vigorous from Haifa and Port Said, to split the Axis naval forces. Harpoon lost the destroyer Bedouin, three merchant ships and a tanker to Italian cruisers, destroyers and Axis aircraft, and the Polish destroyer Kujawiak went down on mines near Malta. Vigorous turned back after a series of air and sea attacks, losing the cruiser Hermione, three destroyers and two of its eleven merchant ships. Malta's Beauforts torpedoed the heavy cruiser Trento, which was sunk. Only two of the 17 merchant ships delivered their loads, 15,000 to 25,000 tons by different counts.",
+   "positions": {
+    "gibforce": {
+     "at": [
+      11.633,
+      36.2
+     ]
+    },
+    "alexfleet": {
+     "at": [
+      22.5,
+      33.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gibforce",
+     "type": "sail",
+     "path": [
+      [
+       -5.348,
+       36.129
+      ],
+      [
+       -3.0,
+       35.9
+      ],
+      [
+       1.0,
+       37.2
+      ],
+      [
+       6.0,
+       37.9
+      ],
+      [
+       8.0,
+       38.2
+      ],
+      [
+       9.5,
+       38.0
+      ],
+      [
+       11.3,
+       37.5
+      ],
+      [
+       11.633,
+       36.2
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "alexfleet",
+     "type": "sail",
+     "path": [
+      [
+       32.305,
+       31.263
+      ],
+      [
+       29.0,
+       32.5
+      ],
+      [
+       25.5,
+       33.5
+      ],
+      [
+       22.5,
+       33.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 6,
+    "end": {
+     "year": 1942,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     16.0,
+     35.5
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Operation Harpoon",
+     "wikidata": "Q10130",
+     "role": "western convoy",
+     "show": false
+    },
+    {
+     "name": "Operation Vigorous",
+     "wikidata": "Q5169434",
+     "role": "eastern convoy"
+    }
+   ],
+   "features": {
+    "harpoon": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "park",
+   "title": "Park's Forward Interception",
+   "time": "July 1942",
+   "narrative": "Keith Park replaced Hugh Lloyd as air commander on 14 July, arriving by flying boat in the middle of a raid. He had faced Kesselring in the Battle of Britain, and his Forward Interception Plan, issued on 25 July, sent three squadrons to meet raiders before they reached the island. Radar, quicker take-off and better air-sea rescue made this possible, and the Axis gave up daylight raids within six days; the Ju 87s left. Kesselring answered with high fighter sweeps, but the weight of daylight bombing eased as the island faced starvation: rations were cut, and food and water were running out.",
+   "date": {
+    "year": 1942,
+    "month": 7,
+    "end": {
+     "year": 1942,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     14.5,
+     36.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Keith Park",
+     "wikidata": "Q963245",
+     "role": "Air Officer Commanding Malta"
+    },
+    {
+     "name": "Royal Air Force",
+     "wikidata": "Q165862",
+     "role": "defender"
+    }
+   ],
+   "features": {
+    "airzone": {
+     "intensity": 0.6
+    }
+   }
+  },
+  {
+   "id": "pedestal",
+   "title": "Operation Pedestal sails",
+   "time": "3–13 August 1942",
+   "narrative": "Pedestal had the largest escort yet: fourteen merchant ships sailed from the Clyde on 3 August, joined battleships, carriers, cruisers and destroyers, and passed Gibraltar on the night of 9/10 August. On 11 August U-73 sank the carrier Eagle. Next day mass air attacks seriously damaged Indomitable, and near the Skerki Bank the heavy ships turned back as planned while the close escort went on. Through the night of 12/13 August Italian submarines, German bombers and German and Italian torpedo boats struck the convoy off Cap Bon. Fliegerkorps II flew 650 sorties against Pedestal from 11 to 14 August, yet Italian aircraft outnumbered German ones in the attacks on the convoy.",
+   "positions": {
+    "gibforce": {
+     "at": [
+      11.3,
+      37.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gibforce",
+     "type": "sail",
+     "path": [
+      [
+       -5.348,
+       36.129
+      ],
+      [
+       -3.0,
+       35.9
+      ],
+      [
+       1.0,
+       37.2
+      ],
+      [
+       6.0,
+       37.9
+      ],
+      [
+       8.0,
+       38.2
+      ],
+      [
+       9.5,
+       38.0
+      ],
+      [
+       11.3,
+       37.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 8,
+    "end": {
+     "year": 1942,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     8.5,
+     37.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Operation Pedestal",
+     "wikidata": "Q1927362",
+     "role": "August convoy",
+     "show": false
+    },
+    {
+     "name": "Kingdom of Italy",
+     "wikidata": "Q172579",
+     "role": "Regia Aeronautica and Regia Marina",
+     "show": true
+    },
+    {
+     "name": "Luftwaffe",
+     "wikidata": "Q2564009",
+     "role": "Fliegerkorps II"
+    }
+   ],
+   "features": {
+    "pedestal": {
+     "active": true
+    },
+    "routegm": {
+     "line": [
+      [
+       -5.348,
+       36.129
+      ],
+      [
+       -4.9557,
+       36.094
+      ],
+      [
+       -4.5638,
+       36.0578
+      ],
+      [
+       -4.1723,
+       36.0202
+      ],
+      [
+       -3.7811,
+       35.9814
+      ],
+      [
+       -3.3904,
+       35.9413
+      ],
+      [
+       -3.0,
+       35.9
+      ],
+      [
+       -2.6061,
+       36.0359
+      ],
+      [
+       -2.2108,
+       36.1706
+      ],
+      [
+       -1.8142,
+       36.304
+      ],
+      [
+       -1.4162,
+       36.436
+      ],
+      [
+       -1.0168,
+       36.5667
+      ],
+      [
+       -0.6161,
+       36.6961
+      ],
+      [
+       -0.2141,
+       36.8241
+      ],
+      [
+       0.1893,
+       36.9508
+      ],
+      [
+       0.594,
+       37.0761
+      ],
+      [
+       1.0,
+       37.2
+      ],
+      [
+       1.413,
+       37.2663
+      ],
+      [
+       1.8266,
+       37.3312
+      ],
+      [
+       2.241,
+       37.3947
+      ],
+      [
+       2.6561,
+       37.4567
+      ],
+      [
+       3.0718,
+       37.5173
+      ],
+      [
+       3.4883,
+       37.5764
+      ],
+      [
+       3.9053,
+       37.634
+      ],
+      [
+       4.323,
+       37.6902
+      ],
+      [
+       4.7414,
+       37.7448
+      ],
+      [
+       5.1603,
+       37.7981
+      ],
+      [
+       5.5799,
+       37.8498
+      ],
+      [
+       6.0,
+       37.9
+      ],
+      [
+       6.3987,
+       37.9627
+      ],
+      [
+       6.798,
+       38.0241
+      ],
+      [
+       7.198,
+       38.0841
+      ],
+      [
+       7.5987,
+       38.1427
+      ],
+      [
+       8.0,
+       38.2
+      ],
+      [
+       8.3758,
+       38.1518
+      ],
+      [
+       8.751,
+       38.1024
+      ],
+      [
+       9.1258,
+       38.0518
+      ],
+      [
+       9.5,
+       38.0
+      ],
+      [
+       9.8619,
+       37.9022
+      ],
+      [
+       10.2229,
+       37.8033
+      ],
+      [
+       10.5829,
+       37.7033
+      ],
+      [
+       10.942,
+       37.6022
+      ],
+      [
+       11.3,
+       37.5
+      ],
+      [
+       11.5435,
+       37.221
+      ],
+      [
+       11.7853,
+       36.9415
+      ],
+      [
+       12.0253,
+       36.6614
+      ],
+      [
+       12.2635,
+       36.381
+      ],
+      [
+       12.5,
+       36.1
+      ],
+      [
+       12.9046,
+       36.0727
+      ],
+      [
+       13.3089,
+       36.0441
+      ],
+      [
+       13.7129,
+       36.0141
+      ],
+      [
+       14.1166,
+       35.9827
+      ],
+      [
+       14.52,
+       35.95
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ohio",
+   "title": "The Ohio is towed into Grand Harbour",
+   "time": "13–15 August 1942",
+   "narrative": "Five of the fourteen merchant ships reached Malta, nine having been sunk, along with the carrier Eagle, the cruisers Manchester and Cairo and the destroyer Foresight. The Brisbane Star arrived on 14 August. The oil tanker Ohio, crippled and awash, was towed in by destroyers and the minesweeper Rye and reached Grand Harbour at 09:30 on 15 August, to cheering crowds that fell silent as the ships entered. The cargoes gave the island about ten weeks' more supply, submarines returned to Malta, and in August and October HMS Furious flew in 85 more Spitfires.",
+   "positions": {
+    "gibforce": {
+     "at": [
+      14.52,
+      35.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gibforce",
+     "type": "sail",
+     "path": [
+      [
+       11.3,
+       37.5
+      ],
+      [
+       12.5,
+       36.1
+      ],
+      [
+       14.52,
+       35.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 8,
+    "end": {
+     "year": 1942,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     13.0,
+     36.4
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "SS Ohio",
+     "wikidata": "Q2016430",
+     "role": "tanker"
+    },
+    {
+     "name": "Royal Navy",
+     "wikidata": "Q172771",
+     "role": "escort"
+    }
+   ],
+   "features": {
+    "pedestal": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "October offensive and the siege lifted",
+   "time": "October–November 1942",
+   "narrative": "In October Kesselring tried once more, but with Spitfire Mk Vs the defenders destroyed 34 Ju 88s and 12 Bf 109s in 17 days, and on 16 October he called off the offensive. The Luftwaffe was needed at El Alamein. After the British breakthrough there and the Torch landings on 8 November, Operation Stoneage, a convoy from Alexandria, reached Malta on 20 November almost without loss, and is seen as the end of the siege. Another convoy, Operation Portcullis, arrived on 6 December, and the last air raid came on 20 July 1943.",
+   "positions": {
+    "alexfleet": {
+     "at": [
+      14.52,
+      35.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "alexfleet",
+     "type": "sail",
+     "path": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       26.0,
+       32.8
+      ],
+      [
+       23.0,
+       33.8
+      ],
+      [
+       20.0,
+       34.2
+      ],
+      [
+       17.5,
+       34.0
+      ],
+      [
+       15.8,
+       35.0
+      ],
+      [
+       14.52,
+       35.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 10,
+    "end": {
+     "year": 1942,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     19.0,
+     35.3
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Crown Colony of Malta",
+     "wikidata": "Q6744657",
+     "role": "the besieged colony",
+     "show": true
+    },
+    {
+     "name": "Operation Stoneage",
+     "wikidata": "Q3884018",
+     "role": "20 November convoy"
+    },
+    {
+     "name": "Second Battle of El Alamein",
+     "wikidata": "Q153376",
+     "role": "Allied victory",
+     "show": false
+    }
+   ],
+   "features": {
+    "routeam": {
+     "line": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       29.5465,
+       31.3494
+      ],
+      [
+       29.1969,
+       31.4989
+      ],
+      [
+       28.8462,
+       31.6474
+      ],
+      [
+       28.4944,
+       31.7949
+      ],
+      [
+       28.1414,
+       31.9415
+      ],
+      [
+       27.7873,
+       32.087
+      ],
+      [
+       27.4321,
+       32.2317
+      ],
+      [
+       27.0758,
+       32.3753
+      ],
+      [
+       26.7183,
+       32.5179
+      ],
+      [
+       26.3597,
+       32.6594
+      ],
+      [
+       26.0,
+       32.8
+      ],
+      [
+       25.6288,
+       32.9289
+      ],
+      [
+       25.2565,
+       33.0567
+      ],
+      [
+       24.8831,
+       33.1834
+      ],
+      [
+       24.5086,
+       33.309
+      ],
+      [
+       24.1331,
+       33.4335
+      ],
+      [
+       23.7564,
+       33.5568
+      ],
+      [
+       23.3788,
+       33.679
+      ],
+      [
+       23.0,
+       33.8
+      ],
+      [
+       22.6266,
+       33.854
+      ],
+      [
+       22.2527,
+       33.9068
+      ],
+      [
+       21.8783,
+       33.9585
+      ],
+      [
+       21.5035,
+       34.0091
+      ],
+      [
+       21.1283,
+       34.0585
+      ],
+      [
+       20.7526,
+       34.1068
+      ],
+      [
+       20.3765,
+       34.154
+      ],
+      [
+       20.0,
+       34.2
+      ],
+      [
+       19.5825,
+       34.1702
+      ],
+      [
+       19.1654,
+       34.139
+      ],
+      [
+       18.7485,
+       34.1063
+      ],
+      [
+       18.332,
+       34.0723
+      ],
+      [
+       17.9158,
+       34.0368
+      ],
+      [
+       17.5,
+       34.0
+      ],
+      [
+       17.1633,
+       34.2019
+      ],
+      [
+       16.8249,
+       34.4028
+      ],
+      [
+       16.4849,
+       34.6028
+      ],
+      [
+       16.1433,
+       34.8019
+      ],
+      [
+       15.8,
+       35.0
+      ],
+      [
+       15.4828,
+       35.2388
+      ],
+      [
+       15.1638,
+       35.4767
+      ],
+      [
+       14.8428,
+       35.7138
+      ],
+      [
+       14.52,
+       35.95
+      ]
+     ]
+    },
+    "airzone": {
+     "intensity": 0.2
+    }
+   }
+  }
+ ]
+}

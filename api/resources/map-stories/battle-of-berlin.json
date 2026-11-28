@@ -1,0 +1,2203 @@
+{
+ "schema": 3,
+ "slug": "battle-of-berlin",
+ "kind": "campaign",
+ "entity": {
+  "name": "Battle of Berlin",
+  "wikidata": "Q154182"
+ },
+ "title": "The Battle of Berlin, April-May 1945",
+ "date_label": "April-May 1945",
+ "year": 1945,
+ "period": {
+  "start": {
+   "year": 1945,
+   "month": 2
+  },
+  "end": {
+   "year": 1945,
+   "month": 5,
+   "day": 8
+  }
+ },
+ "camera": {
+  "center": [
+   13.9,
+   52.4
+  ],
+  "zoom": 6.4
+ },
+ "intro": "In the spring of 1945 the Red Army stood on the Oder, about sixty kilometres from the German capital. On 16 April two Soviet fronts attacked, Zhukov at the Seelow Heights and Konev across the Neisse, and on 20 April Rokossovsky struck on the lower Oder to the north. Within eight days the city was encircled, the German 9th Army was trapped at Halbe, and relief attempts by Wenck's 12th Army stalled short of Berlin. Hitler stayed in the bunker and killed himself on 30 April, and General Weidling surrendered the garrison on 2 May. This story follows the armies from the Oder line through the Seelow Heights, the encirclement and the Halbe pocket to the Reichstag and the surrender.",
+ "outcome": "Soviet victory: Berlin fell on 2 May 1945 and passed into the Soviet occupation zone; the war in Europe ended days later.",
+ "uncertainty": "Unit routes (1st Belorussian, 1st Ukrainian and 2nd Belorussian Fronts, the 9th Army breakout, Wenck's thrust and the garrison breakout) are reconstructed from the narrative, as are the encirclement ring, the Halbe pocket and the shrinking city-centre area. The Moltke Bridge point is approximate. Strengths and casualties vary by source: the article gives 2.3 million Soviet troops in its infobox and 2.5 million in its text, against 766,750 Germans. At the Seelow Heights Hastings and Beevor put Soviet dead at about 30,000 and Isaev at 5,000-6,000 killed and missing, and German strength there is given as 100,000 to 112,143. For the whole operation Krivosheev gives 81,116 Soviet dead from archival data and Erickson 304,877 Soviet killed, wounded and missing; German research puts German dead at 92,000-100,000.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Soviet advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#4b5563",
+   "label": "German counter-moves",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Encirclement ring",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Berlin - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Seelow Heights - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Seelow_Heights",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "s",
+   "name": "Soviet Union and Polish forces",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Soviet Union",
+    "wikidata": "Q15180"
+   }
+  },
+  {
+   "id": "g",
+   "name": "Nazi Germany",
+   "color": "#4b5563",
+   "polity": {
+    "name": "Nazi Germany",
+    "wikidata": "Q7318"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "g1bf",
+   "side": "s",
+   "kind": "army",
+   "label": "1st Belorussian Front (Zhukov)"
+  },
+  {
+   "id": "g1uf",
+   "side": "s",
+   "kind": "army",
+   "label": "1st Ukrainian Front (Konev)"
+  },
+  {
+   "id": "g2bf",
+   "side": "s",
+   "kind": "army",
+   "label": "2nd Belorussian Front (Rokossovsky)"
+  },
+  {
+   "id": "g9a",
+   "side": "g",
+   "kind": "army",
+   "label": "German 9th Army"
+  },
+  {
+   "id": "g3pz",
+   "side": "g",
+   "kind": "army",
+   "label": "3rd Panzer Army"
+  },
+  {
+   "id": "g12a",
+   "side": "g",
+   "kind": "army",
+   "label": "12th Army (Wenck)"
+  },
+  {
+   "id": "gcentre",
+   "side": "g",
+   "kind": "army",
+   "label": "Army Group Centre (Schorner)"
+  },
+  {
+   "id": "gber",
+   "side": "g",
+   "kind": "army",
+   "label": "Berlin garrison (Weidling)"
+  }
+ ],
+ "features": [
+  {
+   "id": "berlin",
+   "kind": "city",
+   "label": "Berlin",
+   "at": [
+    13.383,
+    52.517
+   ],
+   "active": false,
+   "entity": {
+    "name": "Berlin",
+    "wikidata": "Q64"
+   }
+  },
+  {
+   "id": "frankfurt",
+   "kind": "town",
+   "label": "Frankfurt (Oder)",
+   "at": [
+    14.549,
+    52.341
+   ],
+   "active": false
+  },
+  {
+   "id": "cottbus",
+   "kind": "town",
+   "label": "Cottbus",
+   "at": [
+    14.336,
+    51.757
+   ],
+   "active": false
+  },
+  {
+   "id": "torgau",
+   "kind": "town",
+   "label": "Torgau, 25 April",
+   "at": [
+    12.993,
+    51.538
+   ],
+   "active": false
+  },
+  {
+   "id": "halbe",
+   "kind": "village",
+   "label": "Halbe",
+   "at": [
+    13.694,
+    52.11
+   ],
+   "active": false
+  },
+  {
+   "id": "schwedt",
+   "kind": "town",
+   "label": "Schwedt",
+   "at": [
+    14.284,
+    53.059
+   ],
+   "active": false
+  },
+  {
+   "id": "seelow",
+   "kind": "site",
+   "label": "Seelow Heights",
+   "at": [
+    14.3959,
+    52.5347
+   ],
+   "entity": {
+    "name": "Battle of the Seelow Heights",
+    "wikidata": "Q7879625"
+   },
+   "active": false
+  },
+  {
+   "id": "reichstag",
+   "kind": "site",
+   "label": "Reichstag",
+   "at": [
+    13.3761,
+    52.5186
+   ],
+   "entity": {
+    "name": "Reichstag"
+   },
+   "active": false
+  },
+  {
+   "id": "ringarea",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Encirclement ring (approx.)",
+   "area": [
+    [
+     13.0725,
+     52.2466
+    ],
+    [
+     13.0213,
+     52.2515
+    ],
+    [
+     12.9763,
+     52.283
+    ],
+    [
+     12.9118,
+     52.5934
+    ],
+    [
+     12.9291,
+     52.6326
+    ],
+    [
+     12.9865,
+     52.6533
+    ],
+    [
+     13.5371,
+     52.7034
+    ],
+    [
+     13.6012,
+     52.6941
+    ],
+    [
+     13.6372,
+     52.6607
+    ],
+    [
+     13.7366,
+     52.3607
+    ],
+    [
+     13.7219,
+     52.3187
+    ],
+    [
+     13.6618,
+     52.2965
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "pocket",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Halbe pocket (approx.)",
+   "area": [
+    [
+     14.1098,
+     52.1247
+    ],
+    [
+     13.9202,
+     51.9425
+    ],
+    [
+     13.8597,
+     51.9283
+    ],
+    [
+     13.8164,
+     51.9311
+    ],
+    [
+     13.7619,
+     51.9527
+    ],
+    [
+     13.5836,
+     52.0859
+    ],
+    [
+     13.5798,
+     52.1261
+    ],
+    [
+     13.6117,
+     52.1612
+    ],
+    [
+     13.6693,
+     52.1803
+    ],
+    [
+     13.9758,
+     52.2204
+    ],
+    [
+     14.0211,
+     52.2208
+    ],
+    [
+     14.0812,
+     52.202
+    ],
+    [
+     14.1143,
+     52.166
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "g"
+  },
+  {
+   "id": "centre",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "German-held city centre",
+   "area": [
+    [
+     13.4994,
+     52.4586
+    ],
+    [
+     13.4925,
+     52.4484
+    ],
+    [
+     13.4829,
+     52.4438
+    ],
+    [
+     13.4711,
+     52.442
+    ],
+    [
+     13.275,
+     52.4623
+    ],
+    [
+     13.2598,
+     52.4669
+    ],
+    [
+     13.2513,
+     52.4758
+    ],
+    [
+     13.2508,
+     52.4827
+    ],
+    [
+     13.2707,
+     52.5627
+    ],
+    [
+     13.2784,
+     52.5723
+    ],
+    [
+     13.2879,
+     52.5764
+    ],
+    [
+     13.3053,
+     52.5777
+    ],
+    [
+     13.4967,
+     52.5548
+    ],
+    [
+     13.5052,
+     52.5494
+    ],
+    [
+     13.5095,
+     52.5386
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "g"
+  },
+  {
+   "id": "zroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "1st Belorussian Front axis",
+   "line": [
+    [
+     14.75,
+     52.55
+    ],
+    [
+     14.628,
+     52.616
+    ],
+    [
+     14.3959,
+     52.5347
+    ],
+    [
+     14.14,
+     52.51
+    ],
+    [
+     13.741,
+     52.646
+    ],
+    [
+     13.55,
+     52.55
+    ],
+    [
+     13.45,
+     52.68
+    ],
+    [
+     13.1,
+     52.63
+    ],
+    [
+     12.95,
+     52.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "kroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "1st Ukrainian Front axis",
+   "line": [
+    [
+     14.8,
+     51.6
+    ],
+    [
+     14.645,
+     51.744
+    ],
+    [
+     14.25,
+     51.68
+    ],
+    [
+     13.75,
+     51.85
+    ],
+    [
+     13.413,
+     51.9235
+    ],
+    [
+     13.075,
+     51.996
+    ],
+    [
+     13.1,
+     52.2
+    ],
+    [
+     13.059,
+     52.401
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "rroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "2nd Belorussian Front axis",
+   "line": [
+    [
+     14.55,
+     53.2
+    ],
+    [
+     14.42,
+     53.22
+    ],
+    [
+     14.2,
+     53.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "wroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "12th Army thrust",
+   "line": [
+    [
+     12.72,
+     52.17
+    ],
+    [
+     12.85,
+     52.25
+    ],
+    [
+     12.967,
+     52.333
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "g"
+  },
+  {
+   "id": "nroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "9th Army breakout",
+   "line": [
+    [
+     14.45,
+     52.22
+    ],
+    [
+     14.05,
+     52.15
+    ],
+    [
+     13.694,
+     52.11
+    ],
+    [
+     13.35,
+     52.1
+    ],
+    [
+     13.05,
+     52.22
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "g"
+  },
+  {
+   "id": "breakout",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Garrison breakout, 1-2 May",
+   "line": [
+    [
+     13.4,
+     52.5
+    ],
+    [
+     13.35,
+     52.514
+    ],
+    [
+     13.198,
+     52.536
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "g"
+  }
+ ],
+ "steps": [
+  {
+   "id": "oder",
+   "title": "Halted on the Oder",
+   "time": "February - early April 1945",
+   "narrative": "The Vistula-Oder offensive of January and February carried the Red Army across Poland to the Oder, and there it halted on a line about sixty kilometres east of Berlin. The German counter-stroke, Operation Solstice, failed by 24 February. In the south Budapest had fallen on 13 February and Vienna followed on 13 April. On 20 March Heinrici replaced Himmler at the head of Army Group Vistula, and Hitler, against his advisers' wishes, chose to stay in the capital. Stalin wanted Berlin before the Western Allies could reach it, and Eisenhower had no plan to storm it.",
+   "positions": {
+    "g1bf": {
+     "at": [
+      14.8,
+      52.5
+     ]
+    },
+    "g9a": {
+     "at": [
+      14.35,
+      52.4
+     ]
+    }
+   },
+   "date": {
+    "year": 1945,
+    "month": 2,
+    "end": {
+     "year": 1945,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     14.0,
+     52.4
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Vistula–Oder Offensive",
+     "wikidata": "Q159065",
+     "role": "preceding offensive"
+    },
+    {
+     "name": "Joseph Stalin",
+     "wikidata": "Q855",
+     "role": "Soviet supreme commander"
+    }
+   ],
+   "features": {
+    "berlin": {
+     "active": true
+    },
+    "frankfurt": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "defence",
+   "title": "The Seelow Heights are fortified",
+   "time": "March - 15 April 1945",
+   "narrative": "Heinrici expected the blow over the Oder and along the main east-west Autobahn, and he left only a light screen on the river bank. He had engineers release reservoir water to turn the saturated flood plain into a swamp, and fortified the Seelow Heights, 17 km behind the river, with three belts of ditches, guns and bunkers. After Konigsberg fell on 9 April, Rokossovsky's 2nd Belorussian Front slid north of Zhukov, and Konev moved the 1st Ukrainian Front from Silesia to the Neisse. Three fronts held about 2.5 million men.",
+   "positions": {
+    "g2bf": {
+     "at": [
+      14.55,
+      53.2
+     ]
+    },
+    "g1uf": {
+     "at": [
+      14.95,
+      51.55
+     ]
+    },
+    "g3pz": {
+     "at": [
+      14.45,
+      53.3
+     ]
+    }
+   },
+   "date": {
+    "year": 1945,
+    "month": 3,
+    "end": {
+     "year": 1945,
+     "month": 4
+    }
+   },
+   "entities": [
+    {
+     "name": "Gotthard Heinrici",
+     "wikidata": "Q57205",
+     "role": "commander, Army Group Vistula"
+    },
+    {
+     "name": "Army Group Vistula",
+     "wikidata": "Q313401",
+     "role": "German army group"
+    },
+    {
+     "name": "9th Army (Wehrmacht)",
+     "wikidata": "Q275151",
+     "role": "held the Seelow Heights"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "seelow": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "seelow",
+   "title": "Zhukov attacks Seelow Heights",
+   "time": "16-19 April 1945",
+   "narrative": "The offensive opened on 16 April. Zhukov's 1st Belorussian Front, with almost a million men, assaulted the Seelow Heights, the last big line before the capital, held by about 100,000 men of the German 9th Army. The fighting lasted four days. Hastings and Beevor put the Soviet dead at about 30,000 and Hastings the German dead at 12,000, while Isaev counts 5,000-6,000 Soviet killed and missing. On 19 April the last line broke, and only shattered formations lay between the Soviets and Berlin.",
+   "positions": {
+    "g1uf": {
+     "state": "hidden"
+    },
+    "g1bf": {
+     "at": [
+      14.14,
+      52.51
+     ]
+    },
+    "g9a": {
+     "at": [
+      14.15,
+      52.45
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g1bf",
+     "type": "attack",
+     "path": [
+      [
+       14.8,
+       52.5
+      ],
+      [
+       14.628,
+       52.616
+      ],
+      [
+       14.3959,
+       52.5347
+      ],
+      [
+       14.14,
+       52.51
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "g9a",
+     "type": "retreat",
+     "path": [
+      [
+       14.35,
+       52.4
+      ],
+      [
+       14.15,
+       52.45
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.3959,
+      52.5347
+     ],
+     "text": "Seelow Heights breached, 19 April",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "day": 16,
+    "end": {
+     "year": 1945,
+     "month": 4,
+     "day": 19
+    }
+   },
+   "camera": {
+    "center": [
+     14.2,
+     52.55
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Battle of the Seelow Heights",
+     "wikidata": "Q7879625",
+     "role": "main battle",
+     "show": false
+    },
+    {
+     "name": "1st Belorussian Front",
+     "wikidata": "Q2088142",
+     "role": "Zhukov's front"
+    },
+    {
+     "name": "Georgy Zhukov",
+     "wikidata": "Q124617",
+     "role": "front commander"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    }
+   ],
+   "features": {
+    "zroute": {
+     "active": true,
+     "line": [
+      [
+       14.75,
+       52.55
+      ],
+      [
+       14.628,
+       52.616
+      ],
+      [
+       14.3959,
+       52.5347
+      ],
+      [
+       14.14,
+       52.51
+      ]
+     ]
+    },
+    "seelow": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "neisse",
+   "title": "Konev crosses the Neisse",
+   "time": "16-22 April 1945",
+   "narrative": "South of Zhukov, Konev's 1st Ukrainian Front attacked across the Neisse on the same day. It took Forst on 18 April and fanned out into open country, and by 20 April it had pushed through the northern wing of Army Group Centre and passed north of Juterbog, well over halfway to the American line on the Elbe at Magdeburg. By 22 April the Germans had lost Cottbus. Field Marshal Schorner's army group struck back from the south in the Battle of Bautzen against the Polish 2nd Army and Soviet troops; it was successful at first and slowed the units it hit, but by 25 April it had mostly been thwarted.",
+   "positions": {
+    "g1uf": {
+     "at": [
+      13.075,
+      51.996
+     ],
+     "state": "ready"
+    },
+    "gcentre": {
+     "at": [
+      14.428,
+      51.181
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g1uf",
+     "type": "attack",
+     "path": [
+      [
+       14.95,
+       51.55
+      ],
+      [
+       14.645,
+       51.744
+      ],
+      [
+       14.25,
+       51.68
+      ],
+      [
+       13.75,
+       51.85
+      ],
+      [
+       13.075,
+       51.996
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "day": 16,
+    "end": {
+     "year": 1945,
+     "month": 4,
+     "day": 22
+    }
+   },
+   "camera": {
+    "center": [
+     13.9,
+     52.0
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "1st Ukrainian Front",
+     "wikidata": "Q277985",
+     "role": "Konev's front"
+    },
+    {
+     "name": "Ivan Konev",
+     "wikidata": "Q185024",
+     "role": "front commander"
+    },
+    {
+     "name": "Army Group Centre",
+     "wikidata": "Q158260",
+     "role": "German defenders"
+    },
+    {
+     "name": "Ferdinand Schörner",
+     "wikidata": "Q57176",
+     "role": "commander, Army Group Centre"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    }
+   ],
+   "features": {
+    "kroute": {
+     "active": true,
+     "line": [
+      [
+       14.8,
+       51.6
+      ],
+      [
+       14.645,
+       51.744
+      ],
+      [
+       14.25,
+       51.68
+      ],
+      [
+       13.75,
+       51.85
+      ],
+      [
+       13.413,
+       51.9235
+      ],
+      [
+       13.075,
+       51.996
+      ]
+     ]
+    },
+    "cottbus": {
+     "active": true,
+     "state": "captured",
+     "by": "s"
+    }
+   }
+  },
+  {
+   "id": "northern",
+   "title": "Rokossovsky attacks from the north",
+   "time": "20-22 April 1945",
+   "narrative": "On 20 April the 2nd Belorussian Front attacked between Stettin and Schwedt against Manteuffel's 3rd Panzer Army on the northern flank of Army Group Vistula. By 22 April it held a bridgehead 15 km deep on the west bank of the Oder and was heavily engaged. Hitler's plans of 21 April still counted on a southward attack by the 3rd Panzer Army and on Steiner's Army Detachment north of Berlin, but Steiner said he lacked the divisions, and Heinrici warned that the 9th Army must retreat at once or be enveloped.",
+   "positions": {
+    "gcentre": {
+     "state": "hidden"
+    },
+    "g2bf": {
+     "at": [
+      14.2,
+      53.2
+     ]
+    },
+    "g3pz": {
+     "at": [
+      14.12,
+      53.26
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "g2bf",
+     "type": "attack",
+     "path": [
+      [
+       14.55,
+       53.2
+      ],
+      [
+       14.42,
+       53.22
+      ],
+      [
+       14.2,
+       53.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "day": 20,
+    "end": {
+     "year": 1945,
+     "month": 4,
+     "day": 22
+    }
+   },
+   "camera": {
+    "center": [
+     14.2,
+     52.9
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "2nd Belorussian Front",
+     "wikidata": "Q210633",
+     "role": "attacked in the north"
+    },
+    {
+     "name": "Konstantin Rokossovsky",
+     "wikidata": "Q40482",
+     "role": "front commander"
+    },
+    {
+     "name": "3rd Panzer Army",
+     "wikidata": "Q223458",
+     "role": "defended the north"
+    },
+    {
+     "name": "Hasso von Manteuffel",
+     "wikidata": "Q57211",
+     "role": "commander, 3rd Panzer Army"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    }
+   ],
+   "features": {
+    "rroute": {
+     "active": true,
+     "line": [
+      [
+       14.55,
+       53.2
+      ],
+      [
+       14.42,
+       53.22
+      ],
+      [
+       14.2,
+       53.2
+      ]
+     ]
+    },
+    "schwedt": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "shelling",
+   "title": "Hitler's birthday: shells fall on Berlin",
+   "time": "20-22 April 1945",
+   "narrative": "On 20 April, Hitler's 56th birthday, Soviet artillery began shelling the centre and kept up fire until the city surrendered. A Soviet tank spearhead reached the Havel and another at one point broke into the inner defensive ring. On 22 April, at his afternoon conference, Hitler learned that the counter-attack plans of the day before could not be carried out. He raged that the war was lost, blamed his generals and said he would stay in Berlin to the end and then kill himself. Within hours, on Jodl's suggestion, Wenck's 12th Army was ordered to turn from the Americans toward the capital.",
+   "positions": {
+    "g3pz": {
+     "state": "hidden"
+    },
+    "g1bf": {
+     "at": [
+      13.55,
+      52.55
+     ]
+    },
+    "g9a": {
+     "at": [
+      14.35,
+      52.15
+     ]
+    },
+    "g12a": {
+     "at": [
+      12.15,
+      52.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g1bf",
+     "type": "advance",
+     "path": [
+      [
+       14.14,
+       52.51
+      ],
+      [
+       13.741,
+       52.646
+      ],
+      [
+       13.55,
+       52.55
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "g9a",
+     "type": "retreat",
+     "path": [
+      [
+       14.15,
+       52.45
+      ],
+      [
+       14.35,
+       52.15
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      13.383,
+      52.517
+     ],
+     "text": "Shelling from 20 April",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "day": 20,
+    "end": {
+     "year": 1945,
+     "month": 4,
+     "day": 22
+    }
+   },
+   "camera": {
+    "center": [
+     13.7,
+     52.5
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Berlin",
+     "wikidata": "Q64",
+     "role": "besieged capital",
+     "show": true
+    },
+    {
+     "name": "Adolf Hitler",
+     "wikidata": "Q352",
+     "role": "in the Fuhrerbunker"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    }
+   ],
+   "features": {
+    "zroute": {
+     "line": [
+      [
+       14.75,
+       52.55
+      ],
+      [
+       14.628,
+       52.616
+      ],
+      [
+       14.3959,
+       52.5347
+      ],
+      [
+       14.14,
+       52.51
+      ],
+      [
+       13.741,
+       52.646
+      ],
+      [
+       13.55,
+       52.55
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ring",
+   "title": "The ring closes round Berlin",
+   "time": "23-25 April 1945",
+   "narrative": "On 23 April the two Soviet fronts cut the last link between the 9th Army and the city, and that day Hitler named General Weidling to command the Berlin Defence Area. By 24 April leading elements of the 1st Belorussian and 1st Ukrainian Fronts had completed the encirclement, and on 25 April they were probing the S-Bahn ring. Near Torgau on the Elbe the 1st Ukrainian Front met the US First Army, and these moves broke the German forces south of Berlin into three parts.",
+   "positions": {
+    "g1bf": {
+     "at": [
+      12.95,
+      52.5
+     ]
+    },
+    "g1uf": {
+     "at": [
+      13.059,
+      52.401
+     ]
+    },
+    "gber": {
+     "at": [
+      13.383,
+      52.517
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g1bf",
+     "type": "advance",
+     "path": [
+      [
+       13.55,
+       52.55
+      ],
+      [
+       13.45,
+       52.68
+      ],
+      [
+       13.1,
+       52.63
+      ],
+      [
+       12.95,
+       52.5
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "g1uf",
+     "type": "advance",
+     "path": [
+      [
+       13.075,
+       51.996
+      ],
+      [
+       13.1,
+       52.2
+      ],
+      [
+       13.059,
+       52.401
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "day": 23,
+    "end": {
+     "year": 1945,
+     "month": 4,
+     "day": 25
+    }
+   },
+   "camera": {
+    "center": [
+     13.3,
+     52.4
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Helmuth Weidling",
+     "wikidata": "Q57271",
+     "role": "commander, Berlin Defence Area"
+    },
+    {
+     "name": "Berlin",
+     "wikidata": "Q64",
+     "role": "encircled",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    }
+   ],
+   "features": {
+    "zroute": {
+     "line": [
+      [
+       14.75,
+       52.55
+      ],
+      [
+       14.628,
+       52.616
+      ],
+      [
+       14.3959,
+       52.5347
+      ],
+      [
+       14.14,
+       52.51
+      ],
+      [
+       13.741,
+       52.646
+      ],
+      [
+       13.55,
+       52.55
+      ],
+      [
+       13.45,
+       52.68
+      ],
+      [
+       13.1,
+       52.63
+      ],
+      [
+       12.95,
+       52.5
+      ]
+     ]
+    },
+    "kroute": {
+     "line": [
+      [
+       14.8,
+       51.6
+      ],
+      [
+       14.645,
+       51.744
+      ],
+      [
+       14.25,
+       51.68
+      ],
+      [
+       13.75,
+       51.85
+      ],
+      [
+       13.413,
+       51.9235
+      ],
+      [
+       13.075,
+       51.996
+      ],
+      [
+       13.1,
+       52.2
+      ],
+      [
+       13.059,
+       52.401
+      ]
+     ]
+    },
+    "ringarea": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       13.0725,
+       52.2466
+      ],
+      [
+       13.0213,
+       52.2515
+      ],
+      [
+       12.9763,
+       52.283
+      ],
+      [
+       12.9118,
+       52.5934
+      ],
+      [
+       12.9291,
+       52.6326
+      ],
+      [
+       12.9865,
+       52.6533
+      ],
+      [
+       13.5371,
+       52.7034
+      ],
+      [
+       13.6012,
+       52.6941
+      ],
+      [
+       13.6372,
+       52.6607
+      ],
+      [
+       13.7366,
+       52.3607
+      ],
+      [
+       13.7219,
+       52.3187
+      ],
+      [
+       13.6618,
+       52.2965
+      ]
+     ]
+    },
+    "torgau": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "halbe",
+   "title": "The Halbe pocket and Wenck's thrust",
+   "time": "24 April - 1 May 1945",
+   "narrative": "The 9th Army was trapped in a pocket around Halbe. Hitler wanted it to break west and join Wenck's 12th Army, which was to push toward Berlin. At dawn on 28 April the officer-school divisions of Wenck's XX Corps drove some 24 km but were stopped at the tip of Lake Schwielow, still 32 km from the capital, and Wenck reported that no attack on Berlin was possible. About 25,000 men of the 9th Army, with several thousand civilians, broke out and reached the 12th Army, while nearly 30,000 Germans were buried after the fighting.",
+   "positions": {
+    "g2bf": {
+     "state": "hidden"
+    },
+    "g12a": {
+     "at": [
+      12.967,
+      52.333
+     ]
+    },
+    "g9a": {
+     "at": [
+      13.05,
+      52.22
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g12a",
+     "type": "attack",
+     "path": [
+      [
+       12.15,
+       52.15
+      ],
+      [
+       12.72,
+       52.17
+      ],
+      [
+       12.85,
+       52.25
+      ],
+      [
+       12.967,
+       52.333
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "g9a",
+     "type": "attack",
+     "path": [
+      [
+       14.35,
+       52.15
+      ],
+      [
+       14.05,
+       52.15
+      ],
+      [
+       13.694,
+       52.11
+      ],
+      [
+       13.35,
+       52.1
+      ],
+      [
+       13.05,
+       52.22
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "day": 24,
+    "end": {
+     "year": 1945,
+     "month": 5,
+     "day": 1
+    }
+   },
+   "camera": {
+    "center": [
+     13.3,
+     52.2
+    ],
+    "zoom": 7.5
+   },
+   "entities": [
+    {
+     "name": "9th Army (Wehrmacht)",
+     "wikidata": "Q275151",
+     "role": "trapped at Halbe"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    }
+   ],
+   "features": {
+    "pocket": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       14.1098,
+       52.1247
+      ],
+      [
+       13.9202,
+       51.9425
+      ],
+      [
+       13.8597,
+       51.9283
+      ],
+      [
+       13.8164,
+       51.9311
+      ],
+      [
+       13.7619,
+       51.9527
+      ],
+      [
+       13.5836,
+       52.0859
+      ],
+      [
+       13.5798,
+       52.1261
+      ],
+      [
+       13.6117,
+       52.1612
+      ],
+      [
+       13.6693,
+       52.1803
+      ],
+      [
+       13.9758,
+       52.2204
+      ],
+      [
+       14.0211,
+       52.2208
+      ],
+      [
+       14.0812,
+       52.202
+      ],
+      [
+       14.1143,
+       52.166
+      ]
+     ]
+    },
+    "halbe": {
+     "active": true
+    },
+    "wroute": {
+     "active": true,
+     "line": [
+      [
+       12.72,
+       52.17
+      ],
+      [
+       12.85,
+       52.25
+      ],
+      [
+       12.967,
+       52.333
+      ]
+     ]
+    },
+    "nroute": {
+     "active": true,
+     "line": [
+      [
+       14.45,
+       52.22
+      ],
+      [
+       14.05,
+       52.15
+      ],
+      [
+       13.694,
+       52.11
+      ],
+      [
+       13.35,
+       52.1
+      ],
+      [
+       13.05,
+       52.22
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "streets",
+   "title": "Street fighting in the city",
+   "time": "26-28 April 1945",
+   "narrative": "By 25 April it was clear that the garrison could only delay the end, since the decisive stages had been lost outside the city. Inside the defenders were depleted Army and Waffen-SS divisions plus Volkssturm and Hitler Youth, about 45,000 troops with 40,000 Volkssturm in the defence area. They fought block by block as Soviet columns converged. On 26 April Chuikov's 8th Guards Army and the 1st Guards Tank Army attacked Tempelhof Airport against stiff resistance, and by 27 April the Muncheberg and Nordland divisions had been forced back toward the centre around Hermannplatz.",
+   "positions": {
+    "g9a": {
+     "state": "hidden"
+    },
+    "g12a": {
+     "state": "hidden"
+    },
+    "g1bf": {
+     "at": [
+      13.41,
+      52.47
+     ]
+    }
+   },
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "day": 26,
+    "end": {
+     "year": 1945,
+     "month": 4,
+     "day": 28
+    }
+   },
+   "camera": {
+    "center": [
+     13.4,
+     52.5
+    ],
+    "zoom": 10.0
+   },
+   "entities": [
+    {
+     "name": "Volkssturm",
+     "wikidata": "Q157912",
+     "role": "militia defenders"
+    },
+    {
+     "name": "Vasily Chuikov",
+     "wikidata": "Q157594",
+     "role": "commander, 8th Guards Army"
+    },
+    {
+     "name": "Berlin",
+     "wikidata": "Q64",
+     "role": "battleground",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    }
+   ],
+   "features": {
+    "ringarea": {
+     "active": false
+    },
+    "centre": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       13.4994,
+       52.4586
+      ],
+      [
+       13.4925,
+       52.4484
+      ],
+      [
+       13.4829,
+       52.4438
+      ],
+      [
+       13.4711,
+       52.442
+      ],
+      [
+       13.275,
+       52.4623
+      ],
+      [
+       13.2598,
+       52.4669
+      ],
+      [
+       13.2513,
+       52.4758
+      ],
+      [
+       13.2508,
+       52.4827
+      ],
+      [
+       13.2707,
+       52.5627
+      ],
+      [
+       13.2784,
+       52.5723
+      ],
+      [
+       13.2879,
+       52.5764
+      ],
+      [
+       13.3053,
+       52.5777
+      ],
+      [
+       13.4967,
+       52.5548
+      ],
+      [
+       13.5052,
+       52.5494
+      ],
+      [
+       13.5095,
+       52.5386
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "reichstag",
+   "title": "The Reichstag and the Fuhrerbunker",
+   "time": "29-30 April 1945",
+   "narrative": "In the early hours of 29 April the 3rd Shock Army crossed the Moltke Bridge. At 4 am Hitler signed his will and shortly afterwards married Eva Braun. On 30 April, at 6 am, the Soviets attacked the Reichstag. The entrenched garrison, backed by guns on the Zoo flak tower, held them until evening, when room-to-room fighting began. Early that day Weidling had told Hitler the ammunition would probably run out that night, and in the afternoon Hitler and Braun killed themselves. The famous flag photograph was a re-enactment taken the day after the building was taken.",
+   "positions": {
+    "g1uf": {
+     "state": "hidden"
+    },
+    "g1bf": {
+     "at": [
+      13.366,
+      52.523
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g1bf",
+     "type": "attack",
+     "path": [
+      [
+       13.36,
+       52.535
+      ],
+      [
+       13.366,
+       52.523
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      13.366,
+      52.523
+     ],
+     "text": "Moltke Bridge crossed, 29 April",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "day": 29,
+    "end": {
+     "year": 1945,
+     "month": 4,
+     "day": 30
+    }
+   },
+   "camera": {
+    "center": [
+     13.375,
+     52.515
+    ],
+    "zoom": 12.0
+   },
+   "entities": [
+    {
+     "name": "Adolf Hitler",
+     "wikidata": "Q352",
+     "role": "died 30 April"
+    },
+    {
+     "name": "Berlin",
+     "wikidata": "Q64",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    }
+   ],
+   "features": {
+    "reichstag": {
+     "active": true,
+     "state": "contested"
+    },
+    "centre": {
+     "area": [
+      [
+       13.33,
+       52.4892
+      ],
+      [
+       13.3202,
+       52.491
+      ],
+      [
+       13.3126,
+       52.4979
+      ],
+      [
+       13.3123,
+       52.53
+      ],
+      [
+       13.3175,
+       52.5376
+      ],
+      [
+       13.33,
+       52.5408
+      ],
+      [
+       13.4,
+       52.5408
+      ],
+      [
+       13.4126,
+       52.5376
+      ],
+      [
+       13.4374,
+       52.502
+      ],
+      [
+       13.4363,
+       52.4958
+      ],
+      [
+       13.4325,
+       52.4923
+      ],
+      [
+       13.42,
+       52.4892
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "surrender",
+   "title": "Breakout and surrender",
+   "time": "1-2 May 1945",
+   "narrative": "On 1 May Krebs told Chuikov that Hitler was dead and offered talks on a city-wide surrender. On the night of 1/2 May most of the remaining defenders tried to break out in three directions. Only those who went west through the Tiergarten and over the Charlottenbrucke into Spandau got through the Soviet lines, and just a handful of them reached the Western Allies; most were killed or captured by the outer Soviet ring west of the city. Weidling surrendered with his staff at 6 am on 2 May and then ordered the garrison to lay down arms. The Reichstag was entirely in Soviet hands the same day.",
+   "positions": {
+    "gber": {
+     "at": [
+      13.198,
+      52.536
+     ]
+    },
+    "g1bf": {
+     "at": [
+      13.3761,
+      52.5186
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gber",
+     "type": "retreat",
+     "path": [
+      [
+       13.383,
+       52.517
+      ],
+      [
+       13.35,
+       52.514
+      ],
+      [
+       13.198,
+       52.536
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "g1bf",
+     "type": "attack",
+     "path": [
+      [
+       13.366,
+       52.523
+      ],
+      [
+       13.3761,
+       52.5186
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 5,
+    "day": 1,
+    "end": {
+     "year": 1945,
+     "month": 5,
+     "day": 2
+    }
+   },
+   "camera": {
+    "center": [
+     13.3,
+     52.52
+    ],
+    "zoom": 11.0
+   },
+   "entities": [
+    {
+     "name": "Helmuth Weidling",
+     "wikidata": "Q57271",
+     "role": "surrendered 2 May"
+    },
+    {
+     "name": "Berlin",
+     "wikidata": "Q64",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "breakout": {
+     "active": true,
+     "line": [
+      [
+       13.4,
+       52.5
+      ],
+      [
+       13.35,
+       52.514
+      ],
+      [
+       13.198,
+       52.536
+      ]
+     ]
+    },
+    "reichstag": {
+     "state": "captured",
+     "by": "s"
+    },
+    "centre": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "after",
+   "title": "After the fall",
+   "time": "2-8 May 1945",
+   "narrative": "Fighting went on in a few isolated buildings where SS men refused to give up, until the Soviets reduced them to rubble. Wenck's 12th Army, which had given the 9th Army's survivors transport, fell back to the Elbe; by 6 May many Germans had crossed and surrendered to the US Ninth Army, and Wenck crossed on 7 May. Krivosheev's archival figures give 81,116 Soviet dead for the operation, and some 125,000 civilians are estimated to have died. Berlin passed into the Soviet zone of occupation, and the war in Europe ended on 8 May (9 May in the Soviet Union).",
+   "positions": {
+    "gber": {
+     "state": "hidden"
+    },
+    "g12a": {
+     "at": [
+      12.06,
+      52.56
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "g12a",
+     "type": "retreat",
+     "path": [
+      [
+       12.967,
+       52.333
+      ],
+      [
+       12.06,
+       52.56
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 5,
+    "day": 2,
+    "end": {
+     "year": 1945,
+     "month": 5,
+     "day": 8
+    }
+   },
+   "camera": {
+    "center": [
+     12.75,
+     52.5
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Berlin",
+     "wikidata": "Q64",
+     "role": "occupied",
+     "show": true
+    }
+   ],
+   "features": {
+    "breakout": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,4218 @@
+{
+ "schema": 3,
+ "slug": "maurya-empire",
+ "kind": "expansion",
+ "entity": {
+  "name": "Maurya Empire",
+  "wikidata": "Q62943"
+ },
+ "title": "The Maurya Empire, 322–185 BCE",
+ "date_label": "322–185 BCE",
+ "year": -322,
+ "period": {
+  "start": {
+   "year": -322
+  },
+  "end": {
+   "year": -185
+  }
+ },
+ "camera": {
+  "center": [
+   77.0,
+   27.0
+  ],
+  "zoom": 3.8
+ },
+ "intro": "In the years after Alexander's death a young leader named Chandragupta rose from the north-west and took\n        Magadha from the Nanda kings, founding an empire that at its height held the major cities and roads of the\n        subcontinent except the deep south. His grandson Ashoka carried it to its widest reach through the Kalinga\n        war, then turned to Buddhism and a policy of moral\n        persuasion. This replay follows the empire from the conquest of Pataliputra, through the treaty with\n        Seleucus, the southward growth under Bindusara and Ashoka's war on the Bay of Bengal coast, to the\n        fragmentation that ended with Pushyamitra Shunga's coup. The sources are thin and late, so routes and\n        borders here are reconstructions.",
+ "outcome": "By about 185 BCE the Mauryan line had ended; the Shunga dynasty took the throne of Magadha, and around 180 BCE the Greco-Bactrian king Demetrius took parts of the north-west.",
+ "uncertainty": "Every march, the envoy route and every territorial extent are reconstructions: the sources give no\n        borders, and the only route offered is Chakrabarti's suggestion that Ashoka's army went to Kalinga via\n        Sarguja. Chandragupta's conquest of the Nanda is known mainly from legend written centuries later; it is\n        usually dated c. 322–319 BCE, but c. 311–305 is also possible, and whether his war in the Punjab came before\n        or after it is unsettled (the article's timeline puts the north-west at 317–316 BCE). The article dates\n        Seleucus's crossing of the Indus to 303–302 BCE in its text and 305–303 in its timeline. Kosmin counts\n        Gandhara, Parapamisadae and eastern Gedrosia as surely ceded, Arachosia and Aria only possibly. Ashoka's\n        reign begins c. 272 BCE in one passage and c. 268 in another. The Kalinga dead are 100,000 in Ashoka's edict\n        and nearly 250,000 in the Kalinga War article. The fall is 185 BCE in the lead and Wikidata, 184 in the\n        timeline and 180 in the text. The Indus crossing, Suvarnagiri, Tosali and the lands of Sophagasenus are\n        approximate.",
+ "legend": [
+  {
+   "swatch": "#c2410c",
+   "label": "Mauryan territory (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Seleucid movements",
+   "style": "line"
+  },
+  {
+   "swatch": "#6b7280",
+   "label": "Nanda heartland",
+   "style": "fill"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Kalinga",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Maurya Empire — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maurya_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Kalinga War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kalinga_War",
+   "kind": "web"
+  },
+  {
+   "title": "Shunga Empire — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shunga_Empire",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "maurya",
+   "name": "Maurya Empire",
+   "color": "#c2410c",
+   "polity": {
+    "name": "Maurya Empire",
+    "wikidata": "Q62943"
+   }
+  },
+  {
+   "id": "nanda",
+   "name": "Nanda Empire",
+   "color": "#6b7280",
+   "polity": {
+    "name": "Nanda Empire",
+    "wikidata": "Q949268"
+   }
+  },
+  {
+   "id": "seleucid",
+   "name": "Seleucid Empire",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Seleucid Empire",
+    "wikidata": "Q93180"
+   }
+  },
+  {
+   "id": "kalinga",
+   "name": "Kalinga",
+   "color": "#15803d",
+   "polity": {
+    "name": "Kalinga",
+    "wikidata": "Q1150706"
+   }
+  },
+  {
+   "id": "shunga",
+   "name": "Shunga Empire",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Shunga Empire",
+    "wikidata": "Q651377"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "chandra-army",
+   "side": "maurya",
+   "kind": "army",
+   "label": "Chandragupta's army"
+  },
+  {
+   "id": "nanda-army",
+   "side": "nanda",
+   "kind": "army",
+   "label": "Nanda army"
+  },
+  {
+   "id": "seleucus-army",
+   "side": "seleucid",
+   "kind": "army",
+   "label": "Seleucus's army"
+  },
+  {
+   "id": "ashoka-army",
+   "side": "maurya",
+   "kind": "army",
+   "label": "Ashoka's army"
+  },
+  {
+   "id": "kalinga-army",
+   "side": "kalinga",
+   "kind": "army",
+   "label": "Kalingan forces"
+  },
+  {
+   "id": "envoys",
+   "side": "maurya",
+   "kind": "expedition",
+   "label": "Mauryan envoys"
+  },
+  {
+   "id": "antiochus-army",
+   "side": "seleucid",
+   "kind": "army",
+   "label": "Antiochus III's army"
+  },
+  {
+   "id": "shunga-army",
+   "side": "shunga",
+   "kind": "army",
+   "label": "Pushyamitra's troops"
+  }
+ ],
+ "features": [
+  {
+   "id": "pataliputra",
+   "kind": "city",
+   "label": "Pataliputra",
+   "at": [
+    85.144,
+    25.611
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pataliputra",
+    "wikidata": "Q389755"
+   }
+  },
+  {
+   "id": "taxila",
+   "kind": "city",
+   "label": "Taxila",
+   "at": [
+    72.7875,
+    33.746
+   ],
+   "active": false,
+   "entity": {
+    "name": "Taxila",
+    "wikidata": "Q156093"
+   }
+  },
+  {
+   "id": "ujjain",
+   "kind": "city",
+   "label": "Ujjain",
+   "at": [
+    75.772,
+    23.189
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ujjain",
+    "wikidata": "Q200119"
+   }
+  },
+  {
+   "id": "tosali",
+   "kind": "city",
+   "label": "Tosali (site debated)",
+   "at": [
+    85.853,
+    20.227
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tosali",
+    "wikidata": "Q7827550"
+   }
+  },
+  {
+   "id": "suvarnagiri",
+   "kind": "town",
+   "label": "Suvarnagiri (approx.)",
+   "at": [
+    76.5,
+    15.5
+   ],
+   "active": false
+  },
+  {
+   "id": "dhauli",
+   "kind": "site",
+   "label": "Dhauli hills",
+   "at": [
+    85.844,
+    20.189
+   ],
+   "entity": {
+    "name": "Kalinga War",
+    "wikidata": "Q714557"
+   },
+   "active": false
+  },
+  {
+   "id": "indus-crossing",
+   "kind": "site",
+   "label": "Indus crossing (approx.)",
+   "at": [
+    72.23,
+    33.89
+   ],
+   "entity": {
+    "name": "Indus crossing"
+   },
+   "active": false
+  },
+  {
+   "id": "campaign-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Chandragupta's march on Pataliputra",
+   "line": [
+    [
+     72.7875,
+     33.746
+    ],
+    [
+     72.9807,
+     33.4725
+    ],
+    [
+     73.1727,
+     33.1987
+    ],
+    [
+     73.3634,
+     32.9246
+    ],
+    [
+     73.553,
+     32.6503
+    ],
+    [
+     73.7415,
+     32.3756
+    ],
+    [
+     73.9288,
+     32.1007
+    ],
+    [
+     74.1149,
+     31.8255
+    ],
+    [
+     74.3,
+     31.55
+    ],
+    [
+     74.5709,
+     31.2845
+    ],
+    [
+     74.8404,
+     31.0185
+    ],
+    [
+     75.1083,
+     30.7519
+    ],
+    [
+     75.3747,
+     30.4847
+    ],
+    [
+     75.6397,
+     30.217
+    ],
+    [
+     75.9032,
+     29.9488
+    ],
+    [
+     76.1653,
+     29.68
+    ],
+    [
+     76.426,
+     29.4108
+    ],
+    [
+     76.6854,
+     29.141
+    ],
+    [
+     76.9434,
+     28.8707
+    ],
+    [
+     77.2,
+     28.6
+    ],
+    [
+     77.4604,
+     28.3729
+    ],
+    [
+     77.7197,
+     28.1453
+    ],
+    [
+     77.9779,
+     27.9171
+    ],
+    [
+     78.235,
+     27.6886
+    ],
+    [
+     78.4911,
+     27.4595
+    ],
+    [
+     78.7461,
+     27.23
+    ],
+    [
+     79.0,
+     27.0
+    ],
+    [
+     79.3029,
+     26.7946
+    ],
+    [
+     79.6047,
+     26.5885
+    ],
+    [
+     79.9054,
+     26.3818
+    ],
+    [
+     80.205,
+     26.1744
+    ],
+    [
+     80.5036,
+     25.9665
+    ],
+    [
+     80.8011,
+     25.7579
+    ],
+    [
+     81.0976,
+     25.5488
+    ],
+    [
+     81.393,
+     25.339
+    ],
+    [
+     81.7673,
+     25.3705
+    ],
+    [
+     82.1418,
+     25.401
+    ],
+    [
+     82.5165,
+     25.4306
+    ],
+    [
+     82.8913,
+     25.4592
+    ],
+    [
+     83.2664,
+     25.4869
+    ],
+    [
+     83.6416,
+     25.5137
+    ],
+    [
+     84.017,
+     25.5394
+    ],
+    [
+     84.3925,
+     25.5642
+    ],
+    [
+     84.7682,
+     25.5881
+    ],
+    [
+     85.144,
+     25.611
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "seleucus-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Seleucus to the Indus",
+   "line": [
+    [
+     48.256,
+     32.189
+    ],
+    [
+     48.6662,
+     32.1645
+    ],
+    [
+     49.0761,
+     32.1387
+    ],
+    [
+     49.4859,
+     32.1116
+    ],
+    [
+     49.8953,
+     32.0831
+    ],
+    [
+     50.3046,
+     32.0534
+    ],
+    [
+     50.7135,
+     32.0223
+    ],
+    [
+     51.1222,
+     31.9899
+    ],
+    [
+     51.5305,
+     31.9562
+    ],
+    [
+     51.9386,
+     31.9212
+    ],
+    [
+     52.3463,
+     31.8849
+    ],
+    [
+     52.7537,
+     31.8473
+    ],
+    [
+     53.1608,
+     31.8084
+    ],
+    [
+     53.5675,
+     31.7682
+    ],
+    [
+     53.9739,
+     31.7267
+    ],
+    [
+     54.3799,
+     31.6839
+    ],
+    [
+     54.7855,
+     31.6399
+    ],
+    [
+     55.1907,
+     31.5945
+    ],
+    [
+     55.5956,
+     31.5479
+    ],
+    [
+     56.0,
+     31.5
+    ],
+    [
+     56.4039,
+     31.5197
+    ],
+    [
+     56.8079,
+     31.5381
+    ],
+    [
+     57.2121,
+     31.5552
+    ],
+    [
+     57.6164,
+     31.5711
+    ],
+    [
+     58.0209,
+     31.5857
+    ],
+    [
+     58.4255,
+     31.599
+    ],
+    [
+     58.8301,
+     31.611
+    ],
+    [
+     59.2349,
+     31.6218
+    ],
+    [
+     59.6398,
+     31.6313
+    ],
+    [
+     60.0448,
+     31.6395
+    ],
+    [
+     60.4498,
+     31.6464
+    ],
+    [
+     60.8549,
+     31.652
+    ],
+    [
+     61.26,
+     31.6564
+    ],
+    [
+     61.6651,
+     31.6595
+    ],
+    [
+     62.0703,
+     31.6613
+    ],
+    [
+     62.4755,
+     31.6618
+    ],
+    [
+     62.8807,
+     31.6611
+    ],
+    [
+     63.2859,
+     31.6591
+    ],
+    [
+     63.691,
+     31.6557
+    ],
+    [
+     64.0961,
+     31.6512
+    ],
+    [
+     64.5012,
+     31.6453
+    ],
+    [
+     64.9062,
+     31.6381
+    ],
+    [
+     65.3111,
+     31.6297
+    ],
+    [
+     65.716,
+     31.62
+    ],
+    [
+     66.0594,
+     31.7958
+    ],
+    [
+     66.4041,
+     31.9707
+    ],
+    [
+     66.7501,
+     32.1446
+    ],
+    [
+     67.0974,
+     32.3176
+    ],
+    [
+     67.446,
+     32.4897
+    ],
+    [
+     67.796,
+     32.6608
+    ],
+    [
+     68.1473,
+     32.8309
+    ],
+    [
+     68.5,
+     33.0
+    ],
+    [
+     68.9106,
+     33.1044
+    ],
+    [
+     69.3222,
+     33.2074
+    ],
+    [
+     69.7348,
+     33.309
+    ],
+    [
+     70.1483,
+     33.4093
+    ],
+    [
+     70.5628,
+     33.5082
+    ],
+    [
+     70.9782,
+     33.6058
+    ],
+    [
+     71.3945,
+     33.7019
+    ],
+    [
+     71.8118,
+     33.7967
+    ],
+    [
+     72.23,
+     33.89
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kalinga-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Ashoka's march to Kalinga",
+   "line": [
+    [
+     85.144,
+     25.611
+    ],
+    [
+     84.9137,
+     25.4095
+    ],
+    [
+     84.6841,
+     25.2077
+    ],
+    [
+     84.4553,
+     25.0055
+    ],
+    [
+     84.2273,
+     24.8029
+    ],
+    [
+     84.0,
+     24.6
+    ],
+    [
+     83.8043,
+     24.3205
+    ],
+    [
+     83.6095,
+     24.0407
+    ],
+    [
+     83.4155,
+     23.7607
+    ],
+    [
+     83.2223,
+     23.4805
+    ],
+    [
+     83.03,
+     23.2
+    ],
+    [
+     83.1933,
+     22.9171
+    ],
+    [
+     83.356,
+     22.634
+    ],
+    [
+     83.518,
+     22.3507
+    ],
+    [
+     83.6793,
+     22.0673
+    ],
+    [
+     83.84,
+     21.7837
+    ],
+    [
+     84.0,
+     21.5
+    ],
+    [
+     84.2654,
+     21.3139
+    ],
+    [
+     84.5302,
+     21.1275
+    ],
+    [
+     84.7942,
+     20.9406
+    ],
+    [
+     85.0576,
+     20.7533
+    ],
+    [
+     85.3204,
+     20.5656
+    ],
+    [
+     85.5825,
+     20.3775
+    ],
+    [
+     85.844,
+     20.189
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "envoy-route",
+   "kind": "route",
+   "route_kind": "pilgrimage",
+   "label": "Mauryan envoys to the Seleucid court",
+   "line": [
+    [
+     85.144,
+     25.611
+    ],
+    [
+     84.7921,
+     25.7563
+    ],
+    [
+     84.4393,
+     25.9008
+    ],
+    [
+     84.0856,
+     26.0444
+    ],
+    [
+     83.7311,
+     26.1871
+    ],
+    [
+     83.3757,
+     26.3289
+    ],
+    [
+     83.0195,
+     26.4699
+    ],
+    [
+     82.6624,
+     26.61
+    ],
+    [
+     82.3044,
+     26.7492
+    ],
+    [
+     81.9455,
+     26.8875
+    ],
+    [
+     81.5858,
+     27.0249
+    ],
+    [
+     81.2251,
+     27.1614
+    ],
+    [
+     80.8636,
+     27.297
+    ],
+    [
+     80.5012,
+     27.4316
+    ],
+    [
+     80.138,
+     27.5653
+    ],
+    [
+     79.7738,
+     27.698
+    ],
+    [
+     79.4088,
+     27.8298
+    ],
+    [
+     79.0429,
+     27.9606
+    ],
+    [
+     78.6761,
+     28.0905
+    ],
+    [
+     78.3084,
+     28.2193
+    ],
+    [
+     77.9398,
+     28.3472
+    ],
+    [
+     77.5703,
+     28.4741
+    ],
+    [
+     77.2,
+     28.6
+    ],
+    [
+     76.9434,
+     28.8707
+    ],
+    [
+     76.6854,
+     29.141
+    ],
+    [
+     76.426,
+     29.4108
+    ],
+    [
+     76.1653,
+     29.68
+    ],
+    [
+     75.9032,
+     29.9488
+    ],
+    [
+     75.6397,
+     30.217
+    ],
+    [
+     75.3747,
+     30.4847
+    ],
+    [
+     75.1083,
+     30.7519
+    ],
+    [
+     74.8404,
+     31.0185
+    ],
+    [
+     74.5709,
+     31.2845
+    ],
+    [
+     74.3,
+     31.55
+    ],
+    [
+     74.1149,
+     31.8255
+    ],
+    [
+     73.9288,
+     32.1007
+    ],
+    [
+     73.7415,
+     32.3756
+    ],
+    [
+     73.553,
+     32.6503
+    ],
+    [
+     73.3634,
+     32.9246
+    ],
+    [
+     73.1727,
+     33.1987
+    ],
+    [
+     72.9807,
+     33.4725
+    ],
+    [
+     72.7875,
+     33.746
+    ],
+    [
+     72.3859,
+     33.6385
+    ],
+    [
+     71.9853,
+     33.5297
+    ],
+    [
+     71.5857,
+     33.4196
+    ],
+    [
+     71.1871,
+     33.3083
+    ],
+    [
+     70.7895,
+     33.1956
+    ],
+    [
+     70.393,
+     33.0818
+    ],
+    [
+     69.9975,
+     32.9666
+    ],
+    [
+     69.603,
+     32.8502
+    ],
+    [
+     69.2096,
+     32.7326
+    ],
+    [
+     68.8172,
+     32.6138
+    ],
+    [
+     68.4259,
+     32.4937
+    ],
+    [
+     68.0356,
+     32.3725
+    ],
+    [
+     67.6464,
+     32.25
+    ],
+    [
+     67.2582,
+     32.1263
+    ],
+    [
+     66.871,
+     32.0015
+    ],
+    [
+     66.485,
+     31.8755
+    ],
+    [
+     66.1,
+     31.7483
+    ],
+    [
+     65.716,
+     31.62
+    ],
+    [
+     65.3111,
+     31.6297
+    ],
+    [
+     64.9062,
+     31.6381
+    ],
+    [
+     64.5012,
+     31.6453
+    ],
+    [
+     64.0961,
+     31.6512
+    ],
+    [
+     63.691,
+     31.6557
+    ],
+    [
+     63.2859,
+     31.6591
+    ],
+    [
+     62.8807,
+     31.6611
+    ],
+    [
+     62.4755,
+     31.6618
+    ],
+    [
+     62.0703,
+     31.6613
+    ],
+    [
+     61.6651,
+     31.6595
+    ],
+    [
+     61.26,
+     31.6564
+    ],
+    [
+     60.8549,
+     31.652
+    ],
+    [
+     60.4498,
+     31.6464
+    ],
+    [
+     60.0448,
+     31.6395
+    ],
+    [
+     59.6398,
+     31.6313
+    ],
+    [
+     59.2349,
+     31.6218
+    ],
+    [
+     58.8301,
+     31.611
+    ],
+    [
+     58.4255,
+     31.599
+    ],
+    [
+     58.0209,
+     31.5857
+    ],
+    [
+     57.6164,
+     31.5711
+    ],
+    [
+     57.2121,
+     31.5552
+    ],
+    [
+     56.8079,
+     31.5381
+    ],
+    [
+     56.4039,
+     31.5197
+    ],
+    [
+     56.0,
+     31.5
+    ],
+    [
+     55.5956,
+     31.5479
+    ],
+    [
+     55.1907,
+     31.5945
+    ],
+    [
+     54.7855,
+     31.6399
+    ],
+    [
+     54.3799,
+     31.6839
+    ],
+    [
+     53.9739,
+     31.7267
+    ],
+    [
+     53.5675,
+     31.7682
+    ],
+    [
+     53.1608,
+     31.8084
+    ],
+    [
+     52.7537,
+     31.8473
+    ],
+    [
+     52.3463,
+     31.8849
+    ],
+    [
+     51.9386,
+     31.9212
+    ],
+    [
+     51.5305,
+     31.9562
+    ],
+    [
+     51.1222,
+     31.9899
+    ],
+    [
+     50.7135,
+     32.0223
+    ],
+    [
+     50.3046,
+     32.0534
+    ],
+    [
+     49.8953,
+     32.0831
+    ],
+    [
+     49.4859,
+     32.1116
+    ],
+    [
+     49.0761,
+     32.1387
+    ],
+    [
+     48.6662,
+     32.1645
+    ],
+    [
+     48.256,
+     32.189
+    ],
+    [
+     47.886,
+     32.2844
+    ],
+    [
+     47.5153,
+     32.3788
+    ],
+    [
+     47.1438,
+     32.4721
+    ],
+    [
+     46.7715,
+     32.5642
+    ],
+    [
+     46.3984,
+     32.6553
+    ],
+    [
+     46.0246,
+     32.7453
+    ],
+    [
+     45.6501,
+     32.8342
+    ],
+    [
+     45.2748,
+     32.9219
+    ],
+    [
+     44.8988,
+     33.0085
+    ],
+    [
+     44.522,
+     33.094
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "antiochus-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Antiochus III over the Hindu Kush",
+   "line": [
+    [
+     66.9,
+     36.75
+    ],
+    [
+     67.1275,
+     36.4631
+    ],
+    [
+     67.3533,
+     36.1758
+    ],
+    [
+     67.5775,
+     35.8881
+    ],
+    [
+     67.8,
+     35.6
+    ],
+    [
+     68.0769,
+     35.3872
+    ],
+    [
+     68.3523,
+     35.1739
+    ],
+    [
+     68.6263,
+     34.9598
+    ],
+    [
+     68.8989,
+     34.7452
+    ],
+    [
+     69.17,
+     34.53
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "nanda-core",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Nanda heartland",
+   "area": [
+    [
+     84.6009,
+     23.795
+    ],
+    [
+     84.4962,
+     23.7752
+    ],
+    [
+     84.3922,
+     23.7979
+    ],
+    [
+     81.2892,
+     25.1348
+    ],
+    [
+     81.1582,
+     25.265
+    ],
+    [
+     81.1711,
+     25.4407
+    ],
+    [
+     81.2329,
+     25.5111
+    ],
+    [
+     81.3696,
+     25.5627
+    ],
+    [
+     85.1784,
+     25.8337
+    ],
+    [
+     87.0866,
+     25.2106
+    ],
+    [
+     87.2266,
+     25.0917
+    ],
+    [
+     87.2309,
+     24.9181
+    ],
+    [
+     87.0976,
+     24.7934
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "nanda"
+  },
+  {
+   "id": "extent",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Mauryan extent (reconstructed)",
+   "area": [
+    [
+     85.3364,
+     25.8165
+    ],
+    [
+     85.441,
+     25.6399
+    ],
+    [
+     85.3818,
+     25.4474
+    ],
+    [
+     85.1918,
+     25.3452
+    ],
+    [
+     84.9756,
+     25.3892
+    ],
+    [
+     74.1458,
+     31.3146
+    ],
+    [
+     74.0253,
+     31.4163
+    ],
+    [
+     72.5087,
+     33.609
+    ],
+    [
+     72.4635,
+     33.7579
+    ],
+    [
+     72.5235,
+     33.9032
+    ],
+    [
+     72.7299,
+     34.0114
+    ],
+    [
+     72.969,
+     33.9693
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "maurya"
+  },
+  {
+   "id": "ceded",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Satrapies ceded by Seleucus (debated)",
+   "area": [
+    [
+     65.832,
+     31.3692
+    ],
+    [
+     65.6515,
+     31.356
+    ],
+    [
+     65.4921,
+     31.4293
+    ],
+    [
+     65.3992,
+     31.6172
+    ],
+    [
+     65.4494,
+     31.7658
+    ],
+    [
+     69.052,
+     34.7817
+    ],
+    [
+     69.2476,
+     34.7921
+    ],
+    [
+     72.8755,
+     34.0056
+    ],
+    [
+     73.0348,
+     33.9209
+    ],
+    [
+     73.0965,
+     33.8287
+    ],
+    [
+     73.0757,
+     33.6225
+    ],
+    [
+     72.8859,
+     33.4891
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "maurya"
+  },
+  {
+   "id": "kalinga-area",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Kalinga",
+   "area": [
+    [
+     84.7263,
+     19.3093
+    ],
+    [
+     84.591,
+     19.2753
+    ],
+    [
+     84.4237,
+     19.3486
+    ],
+    [
+     84.3619,
+     19.5126
+    ],
+    [
+     84.4105,
+     19.6365
+    ],
+    [
+     85.8096,
+     21.3381
+    ],
+    [
+     85.9645,
+     21.4224
+    ],
+    [
+     86.1391,
+     21.3837
+    ],
+    [
+     86.2236,
+     21.2844
+    ],
+    [
+     86.2369,
+     21.1584
+    ],
+    [
+     85.9973,
+     20.0726
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "kalinga"
+  },
+  {
+   "id": "breakaway",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Land of Sophagasenus (approx.)",
+   "area": [
+    [
+     72.8755,
+     34.0057
+    ],
+    [
+     73.0708,
+     33.8777
+    ],
+    [
+     73.0996,
+     33.6727
+    ],
+    [
+     72.946,
+     33.5107
+    ],
+    [
+     72.7001,
+     33.4862
+    ],
+    [
+     69.0929,
+     34.2678
+    ],
+    [
+     68.8908,
+     34.3894
+    ],
+    [
+     68.8515,
+     34.5933
+    ],
+    [
+     68.9991,
+     34.7603
+    ],
+    [
+     69.2475,
+     34.7921
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "maurya"
+  }
+ ],
+ "steps": [
+  {
+   "id": "after-alexander",
+   "title": "A power vacuum in the north-west",
+   "time": "c. 322 BCE",
+   "narrative": "Alexander's army had mutinied at the Beas and turned back, and he died at Babylon in 323 BCE, leaving governors in India and most of his troops west of the Indus. In the Ganges plain the Nanda kings held Magadha, a rich and militarised realm ruled from Pataliputra. The Roman writer Justin says the Indians killed Alexander's prefects after his death and that a man he calls Sandracottos, Chandragupta, led the rising. Later legend adds the adviser Chanakya, a teacher at Taxila. Little here is firm: the Greek, Roman and Indian accounts were all written centuries later, and the usual dating of his victory over the Nanda would put this war in the Punjab after it, not before.",
+   "positions": {
+    "nanda-army": {
+     "at": [
+      85.144,
+      25.611
+     ]
+    },
+    "chandra-army": {
+     "at": [
+      72.7875,
+      33.746
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      72.7875,
+      33.746
+     ],
+     "text": "Army raised in the Punjab, per Rhys Davids",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": -322,
+    "end": {
+     "year": -321
+    }
+   },
+   "camera": {
+    "center": [
+     77.0,
+     29.5
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Nanda Empire",
+     "wikidata": "Q949268",
+     "role": "ruled Magadha",
+     "show": true
+    },
+    {
+     "name": "Chandragupta Maurya",
+     "wikidata": "Q188541",
+     "role": "rebel leader in the north-west"
+    },
+    {
+     "name": "Chanakya",
+     "wikidata": "Q9045",
+     "role": "traditional adviser"
+    }
+   ],
+   "features": {
+    "taxila": {
+     "active": true
+    },
+    "pataliputra": {
+     "active": true
+    },
+    "nanda-core": {
+     "active": true,
+     "area": [
+      [
+       84.1234,
+       24.1583
+      ],
+      [
+       83.8645,
+       24.1621
+      ],
+      [
+       81.1939,
+       25.0278
+      ],
+      [
+       81.0096,
+       25.2428
+      ],
+      [
+       81.0445,
+       25.513
+      ],
+      [
+       81.2079,
+       25.6575
+      ],
+      [
+       81.3554,
+       25.697
+      ],
+      [
+       85.1614,
+       25.9704
+      ],
+      [
+       87.5244,
+       25.8589
+      ],
+      [
+       87.7445,
+       25.7842
+      ],
+      [
+       87.8793,
+       25.6109
+      ],
+      [
+       87.8527,
+       25.333
+      ],
+      [
+       87.6145,
+       25.1556
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "conquest",
+   "title": "From the Punjab to Pataliputra",
+   "time": "c. 321 BCE",
+   "narrative": "Buddhist and Jain texts describe Chandragupta and Chanakya striking at the frontier of the Nanda realm, taking territories one by one, leaving garrisons behind and only then besieging the capital. Hindu and Jain versions stress a hard-fought war against a strong, well-trained army; Buddhist ones a quick win. Pataliputra fell and Dhana Nanda was exiled or killed, depending on the account. The march drawn here is a plausible line along the Ganges plain, not a recorded itinerary.",
+   "positions": {
+    "chandra-army": {
+     "at": [
+      85.144,
+      25.611
+     ]
+    },
+    "nanda-army": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "chandra-army",
+     "type": "march",
+     "path": [
+      [
+       72.7875,
+       33.746
+      ],
+      [
+       74.3,
+       31.55
+      ],
+      [
+       77.2,
+       28.6
+      ],
+      [
+       79.0,
+       27.0
+      ],
+      [
+       81.393,
+       25.339
+      ],
+      [
+       85.144,
+       25.611
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -321
+   },
+   "camera": {
+    "center": [
+     79.5,
+     28.5
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Nanda Empire",
+     "wikidata": "Q949268",
+     "role": "defeated",
+     "show": true
+    },
+    {
+     "name": "Maurya Empire",
+     "wikidata": "Q62943",
+     "role": "founded by the conquest",
+     "show": true
+    },
+    {
+     "name": "Magadha",
+     "wikidata": "Q234009",
+     "role": "the kingdom taken over"
+    }
+   ],
+   "features": {
+    "campaign-route": {
+     "active": true,
+     "line": [
+      [
+       72.7875,
+       33.746
+      ],
+      [
+       72.9807,
+       33.4725
+      ],
+      [
+       73.1727,
+       33.1987
+      ],
+      [
+       73.3634,
+       32.9246
+      ],
+      [
+       73.553,
+       32.6503
+      ],
+      [
+       73.7415,
+       32.3756
+      ],
+      [
+       73.9288,
+       32.1007
+      ],
+      [
+       74.1149,
+       31.8255
+      ],
+      [
+       74.3,
+       31.55
+      ],
+      [
+       74.5709,
+       31.2845
+      ],
+      [
+       74.8404,
+       31.0185
+      ],
+      [
+       75.1083,
+       30.7519
+      ],
+      [
+       75.3747,
+       30.4847
+      ],
+      [
+       75.6397,
+       30.217
+      ],
+      [
+       75.9032,
+       29.9488
+      ],
+      [
+       76.1653,
+       29.68
+      ],
+      [
+       76.426,
+       29.4108
+      ],
+      [
+       76.6854,
+       29.141
+      ],
+      [
+       76.9434,
+       28.8707
+      ],
+      [
+       77.2,
+       28.6
+      ],
+      [
+       77.4604,
+       28.3729
+      ],
+      [
+       77.7197,
+       28.1453
+      ],
+      [
+       77.9779,
+       27.9171
+      ],
+      [
+       78.235,
+       27.6886
+      ],
+      [
+       78.4911,
+       27.4595
+      ],
+      [
+       78.7461,
+       27.23
+      ],
+      [
+       79.0,
+       27.0
+      ],
+      [
+       79.3029,
+       26.7946
+      ],
+      [
+       79.6047,
+       26.5885
+      ],
+      [
+       79.9054,
+       26.3818
+      ],
+      [
+       80.205,
+       26.1744
+      ],
+      [
+       80.5036,
+       25.9665
+      ],
+      [
+       80.8011,
+       25.7579
+      ],
+      [
+       81.0976,
+       25.5488
+      ],
+      [
+       81.393,
+       25.339
+      ],
+      [
+       81.7673,
+       25.3705
+      ],
+      [
+       82.1418,
+       25.401
+      ],
+      [
+       82.5165,
+       25.4306
+      ],
+      [
+       82.8913,
+       25.4592
+      ],
+      [
+       83.2664,
+       25.4869
+      ],
+      [
+       83.6416,
+       25.5137
+      ],
+      [
+       84.017,
+       25.5394
+      ],
+      [
+       84.3925,
+       25.5642
+      ],
+      [
+       84.7682,
+       25.5881
+      ],
+      [
+       85.144,
+       25.611
+      ]
+     ]
+    },
+    "pataliputra": {
+     "state": "captured",
+     "by": "maurya"
+    },
+    "nanda-core": {
+     "active": false
+    },
+    "extent": {
+     "active": true,
+     "area": [
+      [
+       87.1853,
+       25.2104
+      ],
+      [
+       87.2836,
+       25.0812
+      ],
+      [
+       87.2857,
+       24.9246
+      ],
+      [
+       87.1432,
+       24.7638
+      ],
+      [
+       86.9743,
+       24.7318
+      ],
+      [
+       81.3799,
+       25.0695
+      ],
+      [
+       81.2198,
+       25.1195
+      ],
+      [
+       74.0521,
+       31.3831
+      ],
+      [
+       72.509,
+       33.6095
+      ],
+      [
+       72.4637,
+       33.7559
+      ],
+      [
+       72.5203,
+       33.8994
+      ],
+      [
+       72.7202,
+       34.0096
+      ],
+      [
+       72.9573,
+       33.9749
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "founding",
+   "title": "The first Mauryan state",
+   "time": "c. 320–316 BCE",
+   "narrative": "With Magadha in hand, Chandragupta took over the Nanda lands of the Ganges basin, and the article's timeline dates his conquest of the north-west to 317–316 BCE. Pataliputra, on the site of modern Patna, became the capital; Megasthenes later described its wooden wall with 64 gates and 570 towers, and a council of thirty commissioners running the city. Only Magadha and some neighbouring old states were under the emperor's direct rule; beyond that core his rule reached thinly into society, and the article calls the empire loose-knit. The map shows only the Ganges plain and the Punjab, from the Indus to the lower Ganges.",
+   "date": {
+    "year": -320,
+    "end": {
+     "year": -316
+    }
+   },
+   "camera": {
+    "center": [
+     79.0,
+     28.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Maurya Empire",
+     "wikidata": "Q62943",
+     "role": "the new empire",
+     "show": true
+    },
+    {
+     "name": "Pataliputra",
+     "wikidata": "Q389755",
+     "role": "capital"
+    }
+   ],
+   "features": {
+    "extent": {
+     "area": [
+      [
+       87.7426,
+       25.2834
+      ],
+      [
+       87.8937,
+       25.0422
+      ],
+      [
+       87.8529,
+       24.8357
+      ],
+      [
+       87.6916,
+       24.6855
+      ],
+      [
+       87.4652,
+       24.6427
+      ],
+      [
+       85.0386,
+       25.2647
+      ],
+      [
+       76.9907,
+       28.2909
+      ],
+      [
+       73.934,
+       31.372
+      ],
+      [
+       72.4162,
+       33.5636
+      ],
+      [
+       72.3591,
+       33.7004
+      ],
+      [
+       72.4035,
+       33.9122
+      ],
+      [
+       72.6679,
+       34.0914
+      ],
+      [
+       73.0075,
+       34.0548
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "seleucus-crosses",
+   "title": "Seleucus on the Indus",
+   "time": "c. 305–303 BCE",
+   "narrative": "Seleucus Nicator had made himself master of Alexander's eastern lands as far as Bactria and the Indus. Appian says he crossed the river and waged war with Sandrocottus until the two came to an understanding. Few details are known: the article says the two may have settled without a real battle, while its timeline speaks of Chandragupta defeating the Seleucids and another passage has Seleucus beaten and retreating into the mountains of Afghanistan. The Seleucid route drawn from Susa through Arachosia to the Indus is a guess, and the crossing point is only approximate.",
+   "positions": {
+    "seleucus-army": {
+     "at": [
+      72.23,
+      33.89
+     ]
+    },
+    "chandra-army": {
+     "at": [
+      72.7875,
+      33.746
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "seleucus-army",
+     "type": "march",
+     "path": [
+      [
+       48.256,
+       32.189
+      ],
+      [
+       56.0,
+       31.5
+      ],
+      [
+       65.716,
+       31.62
+      ],
+      [
+       68.5,
+       33.0
+      ],
+      [
+       72.23,
+       33.89
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "chandra-army",
+     "type": "march",
+     "path": [
+      [
+       85.144,
+       25.611
+      ],
+      [
+       77.2,
+       28.6
+      ],
+      [
+       74.3,
+       31.55
+      ],
+      [
+       72.7875,
+       33.746
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -305,
+    "end": {
+     "year": -303
+    }
+   },
+   "camera": {
+    "center": [
+     62.0,
+     32.5
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Seleucid Empire",
+     "wikidata": "Q93180",
+     "role": "invaded from the west",
+     "show": true
+    },
+    {
+     "name": "Seleucus I Nicator",
+     "wikidata": "Q184176",
+     "role": "king"
+    },
+    {
+     "name": "Maurya Empire",
+     "wikidata": "Q62943",
+     "role": "defended the Indus",
+     "show": true
+    }
+   ],
+   "features": {
+    "campaign-route": {
+     "active": false
+    },
+    "seleucus-route": {
+     "active": true,
+     "line": [
+      [
+       48.256,
+       32.189
+      ],
+      [
+       48.6662,
+       32.1645
+      ],
+      [
+       49.0761,
+       32.1387
+      ],
+      [
+       49.4859,
+       32.1116
+      ],
+      [
+       49.8953,
+       32.0831
+      ],
+      [
+       50.3046,
+       32.0534
+      ],
+      [
+       50.7135,
+       32.0223
+      ],
+      [
+       51.1222,
+       31.9899
+      ],
+      [
+       51.5305,
+       31.9562
+      ],
+      [
+       51.9386,
+       31.9212
+      ],
+      [
+       52.3463,
+       31.8849
+      ],
+      [
+       52.7537,
+       31.8473
+      ],
+      [
+       53.1608,
+       31.8084
+      ],
+      [
+       53.5675,
+       31.7682
+      ],
+      [
+       53.9739,
+       31.7267
+      ],
+      [
+       54.3799,
+       31.6839
+      ],
+      [
+       54.7855,
+       31.6399
+      ],
+      [
+       55.1907,
+       31.5945
+      ],
+      [
+       55.5956,
+       31.5479
+      ],
+      [
+       56.0,
+       31.5
+      ],
+      [
+       56.4039,
+       31.5197
+      ],
+      [
+       56.8079,
+       31.5381
+      ],
+      [
+       57.2121,
+       31.5552
+      ],
+      [
+       57.6164,
+       31.5711
+      ],
+      [
+       58.0209,
+       31.5857
+      ],
+      [
+       58.4255,
+       31.599
+      ],
+      [
+       58.8301,
+       31.611
+      ],
+      [
+       59.2349,
+       31.6218
+      ],
+      [
+       59.6398,
+       31.6313
+      ],
+      [
+       60.0448,
+       31.6395
+      ],
+      [
+       60.4498,
+       31.6464
+      ],
+      [
+       60.8549,
+       31.652
+      ],
+      [
+       61.26,
+       31.6564
+      ],
+      [
+       61.6651,
+       31.6595
+      ],
+      [
+       62.0703,
+       31.6613
+      ],
+      [
+       62.4755,
+       31.6618
+      ],
+      [
+       62.8807,
+       31.6611
+      ],
+      [
+       63.2859,
+       31.6591
+      ],
+      [
+       63.691,
+       31.6557
+      ],
+      [
+       64.0961,
+       31.6512
+      ],
+      [
+       64.5012,
+       31.6453
+      ],
+      [
+       64.9062,
+       31.6381
+      ],
+      [
+       65.3111,
+       31.6297
+      ],
+      [
+       65.716,
+       31.62
+      ],
+      [
+       66.0594,
+       31.7958
+      ],
+      [
+       66.4041,
+       31.9707
+      ],
+      [
+       66.7501,
+       32.1446
+      ],
+      [
+       67.0974,
+       32.3176
+      ],
+      [
+       67.446,
+       32.4897
+      ],
+      [
+       67.796,
+       32.6608
+      ],
+      [
+       68.1473,
+       32.8309
+      ],
+      [
+       68.5,
+       33.0
+      ],
+      [
+       68.9106,
+       33.1044
+      ],
+      [
+       69.3222,
+       33.2074
+      ],
+      [
+       69.7348,
+       33.309
+      ],
+      [
+       70.1483,
+       33.4093
+      ],
+      [
+       70.5628,
+       33.5082
+      ],
+      [
+       70.9782,
+       33.6058
+      ],
+      [
+       71.3945,
+       33.7019
+      ],
+      [
+       71.8118,
+       33.7967
+      ],
+      [
+       72.23,
+       33.89
+      ]
+     ]
+    },
+    "indus-crossing": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "treaty",
+   "title": "A treaty and five hundred elephants",
+   "time": "c. 303–302 BCE",
+   "narrative": "The two kings settled by agreement and a marriage alliance. According to the modern scholar Kosmin, Seleucus handed over the eastern satrapies, certainly Gandhara, Parapamisadae and eastern Gedrosia and possibly Arachosia and Aria as far as Herat; in return he received 500 war elephants, which served him at Ipsus in 301 BCE. He also sent Megasthenes to Pataliputra, and his Indika became a main source for the empire. The exact limits of the ceded land are disputed, so the area shown is a reconstruction.",
+   "positions": {
+    "seleucus-army": {
+     "at": [
+      48.256,
+      32.189
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "seleucus-army",
+     "type": "march",
+     "path": [
+      [
+       72.23,
+       33.89
+      ],
+      [
+       68.5,
+       33.0
+      ],
+      [
+       65.716,
+       31.62
+      ],
+      [
+       56.0,
+       31.5
+      ],
+      [
+       48.256,
+       32.189
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      65.716,
+      31.62
+     ],
+     "text": "Arachosia: possibly ceded (Kosmin)",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": -303,
+    "end": {
+     "year": -302
+    }
+   },
+   "camera": {
+    "center": [
+     67.0,
+     32.5
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Seleucid Empire",
+     "wikidata": "Q93180",
+     "role": "ceded the east",
+     "show": true
+    },
+    {
+     "name": "Maurya Empire",
+     "wikidata": "Q62943",
+     "role": "gained the north-west",
+     "show": true
+    },
+    {
+     "name": "Megasthenes",
+     "wikidata": "Q312548",
+     "role": "envoy to Pataliputra"
+    },
+    {
+     "name": "Gandhara",
+     "wikidata": "Q213651",
+     "role": "ceded region"
+    }
+   ],
+   "features": {
+    "ceded": {
+     "active": true,
+     "area": [
+      [
+       68.2519,
+       27.8477
+      ],
+      [
+       68.0652,
+       27.7364
+      ],
+      [
+       67.8951,
+       27.7467
+      ],
+      [
+       62.9063,
+       29.243
+      ],
+      [
+       62.7208,
+       29.3831
+      ],
+      [
+       62.7108,
+       29.5969
+      ],
+      [
+       69.0007,
+       34.761
+      ],
+      [
+       69.2479,
+       34.7921
+      ],
+      [
+       72.9874,
+       33.9586
+      ],
+      [
+       73.1092,
+       33.7814
+      ],
+      [
+       73.0464,
+       33.5841
+      ]
+     ]
+    },
+    "extent": {
+     "area": [
+      [
+       87.7419,
+       25.2828
+      ],
+      [
+       87.8931,
+       25.0464
+      ],
+      [
+       87.8567,
+       24.8427
+      ],
+      [
+       87.702,
+       24.6914
+      ],
+      [
+       87.4042,
+       24.6531
+      ],
+      [
+       67.8843,
+       27.6559
+      ],
+      [
+       67.6405,
+       27.8314
+      ],
+      [
+       65.3486,
+       31.4445
+      ],
+      [
+       65.3061,
+       31.7075
+      ],
+      [
+       65.3729,
+       31.83
+      ],
+      [
+       65.5604,
+       31.9534
+      ],
+      [
+       72.6535,
+       34.0881
+      ],
+      [
+       72.9251,
+       34.0868
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "chandragupta-end",
+   "title": "The empire at its founder's death",
+   "time": "c. 297 BCE",
+   "narrative": "By his death Chandragupta's rule reached from Afghanistan below the Hindu Kush across northern, central and eastern India and south as far as the northern Deccan, with Pataliputra, Taxila and Ujjain among its hubs. A 12th-century Jain text says he gave up the throne to end his life as a Jain ascetic. The date is an estimate: the historian Upinder Singh puts the accession of his son Bindusara at about 297 BCE, and the article says Bindusara was just 22 when he inherited. The Deccan limit shown is only a rough guide.",
+   "positions": {
+    "seleucus-army": {
+     "state": "hidden"
+    },
+    "chandra-army": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": -297
+   },
+   "camera": {
+    "center": [
+     78.0,
+     26.5
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Maurya Empire",
+     "wikidata": "Q62943",
+     "role": "empire",
+     "show": true
+    },
+    {
+     "name": "Chandragupta Maurya",
+     "wikidata": "Q188541",
+     "role": "died"
+    },
+    {
+     "name": "Bindusara",
+     "wikidata": "Q315526",
+     "role": "heir"
+    }
+   ],
+   "features": {
+    "indus-crossing": {
+     "active": false
+    },
+    "ceded": {
+     "active": false
+    },
+    "seleucus-route": {
+     "active": false
+    },
+    "ujjain": {
+     "active": true
+    },
+    "extent": {
+     "area": [
+      [
+       75.4681,
+       19.5772
+      ],
+      [
+       75.2511,
+       19.5432
+      ],
+      [
+       74.999,
+       19.679
+      ],
+      [
+       67.6943,
+       27.7633
+      ],
+      [
+       65.3489,
+       31.445
+      ],
+      [
+       65.2946,
+       31.641
+      ],
+      [
+       65.4258,
+       31.8815
+      ],
+      [
+       72.6532,
+       34.088
+      ],
+      [
+       72.92,
+       34.0881
+      ],
+      [
+       88.2374,
+       25.2862
+      ],
+      [
+       88.3734,
+       25.1205
+      ],
+      [
+       88.3602,
+       24.8496
+      ],
+      [
+       88.1403,
+       24.6653
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bindusara",
+   "title": "Bindusara pushes south",
+   "time": "c. 297–273 BCE",
+   "narrative": "Bindusara is said to have conquered the land between the two seas, the peninsula between the Bay of Bengal and the Arabian Sea, as far as what is now Karnataka; the medieval Tibetan scholar Taranatha says Chanakya helped him destroy the nobles and kings of sixteen kingdoms. He left the friendly Tamil kingdoms of the Cholas, Pandyas and Cheras alone, and Kalinga on the east coast stayed outside his empire. His son Ashoka served as viceroy of Avantirastra, and Seleucid diplomacy went on through the envoy Deimachus. The southern conquests are reported late and without dates, so the added area is reconstructed from the later edict find spots.",
+   "positions": {
+    "ashoka-army": {
+     "at": [
+      75.772,
+      23.189
+     ]
+    }
+   },
+   "date": {
+    "year": -297,
+    "end": {
+     "year": -273
+    }
+   },
+   "camera": {
+    "center": [
+     78.0,
+     20.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Maurya Empire",
+     "wikidata": "Q62943",
+     "role": "expanding south",
+     "show": true
+    },
+    {
+     "name": "Bindusara",
+     "wikidata": "Q315526",
+     "role": "emperor"
+    },
+    {
+     "name": "Deccan",
+     "wikidata": "Q169966",
+     "role": "region conquered"
+    }
+   ],
+   "features": {
+    "extent": {
+     "area": [
+      [
+       75.8847,
+       13.1501
+      ],
+      [
+       75.6159,
+       13.1882
+      ],
+      [
+       75.4733,
+       13.3333
+      ],
+      [
+       74.1619,
+       15.7474
+      ],
+      [
+       65.2992,
+       31.5748
+      ],
+      [
+       65.3337,
+       31.7731
+      ],
+      [
+       65.5604,
+       31.9536
+      ],
+      [
+       72.7402,
+       34.1034
+      ],
+      [
+       73.0021,
+       34.0567
+      ],
+      [
+       88.2366,
+       25.288
+      ],
+      [
+       88.3745,
+       25.1195
+      ],
+      [
+       88.3961,
+       24.9799
+      ],
+      [
+       88.315,
+       24.7833
+      ],
+      [
+       82.1095,
+       16.7959
+      ],
+      [
+       80.1589,
+       14.1426
+      ],
+      [
+       79.9776,
+       14.0482
+      ]
+     ]
+    },
+    "suvarnagiri": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ashoka-rises",
+   "title": "Ashoka comes to the throne",
+   "time": "c. 272 BCE",
+   "narrative": "Bindusara died in the 270s BCE, about 273 by Upinder Singh's estimate. Ashoka's reign is dated from about 272 BCE, though Sailendra Nath Sen has a four-year struggle of succession first and a coronation in 269–268 BCE. As a prince Ashoka had crushed revolts at Ujjain and Taxila. His later edicts name four provincial capitals under princes, Tosali in the east, Ujjain in the west, Suvarnagiri in the south and Taxila in the north-west, but Tosali lay in Kalinga, still independent. Apart from the Tamil kingdoms of the far south, Kalinga was the one kingdom outside the empire, and some scholars argue it could cut the links between Pataliputra and the central peninsula.",
+   "positions": {
+    "kalinga-army": {
+     "at": [
+      85.844,
+      20.189
+     ]
+    },
+    "ashoka-army": {
+     "at": [
+      85.144,
+      25.611
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ashoka-army",
+     "type": "march",
+     "path": [
+      [
+       75.772,
+       23.189
+      ],
+      [
+       80.5,
+       24.0
+      ],
+      [
+       83.0,
+       24.8
+      ],
+      [
+       85.144,
+       25.611
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -272
+   },
+   "camera": {
+    "center": [
+     79.0,
+     24.0
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Ashoka",
+     "wikidata": "Q8589",
+     "role": "emperor"
+    },
+    {
+     "name": "Maurya Empire",
+     "wikidata": "Q62943",
+     "role": "empire",
+     "show": true
+    },
+    {
+     "name": "Kalinga",
+     "wikidata": "Q1150706",
+     "role": "independent neighbour",
+     "show": true
+    }
+   ],
+   "features": {
+    "kalinga-area": {
+     "active": true,
+     "area": [
+      [
+       84.7263,
+       19.3093
+      ],
+      [
+       84.546,
+       19.281
+      ],
+      [
+       84.3975,
+       19.3814
+      ],
+      [
+       83.9755,
+       20.4205
+      ],
+      [
+       83.96,
+       20.5048
+      ],
+      [
+       84.0013,
+       20.6262
+      ],
+      [
+       84.1064,
+       20.7071
+      ],
+      [
+       85.9085,
+       21.408
+      ],
+      [
+       86.0471,
+       21.4205
+      ],
+      [
+       86.1336,
+       21.3872
+      ],
+      [
+       86.2223,
+       21.2873
+      ],
+      [
+       86.2369,
+       21.1584
+      ],
+      [
+       85.9973,
+       20.0726
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kalinga",
+   "title": "The Kalinga war",
+   "time": "c. 262–261 BCE",
+   "narrative": "Eight years after his coronation, by his own edicts, Ashoka conquered Kalinga, an independent kingdom on the east coast. The archaeologist Dilip K. Chakrabarti suggests the army marched by way of Sarguja; the rest of the line drawn is a guess. His army overwhelmed royal troops and citizen militias, in a battle presumed to have been fought on the Dhauli hills by the Daya river. Ashoka's edict counts 100,000 killed and 150,000 deported, with many more dead; the Maurya article counts over 10,000 Mauryan soldiers among some 100,000 dead, and the Kalinga War article puts the cost at nearly 250,000 lives. Kalinga was annexed, and this was the only major war of his reign.",
+   "positions": {
+    "ashoka-army": {
+     "at": [
+      85.844,
+      20.189
+     ]
+    },
+    "kalinga-army": {
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ashoka-army",
+     "type": "march",
+     "path": [
+      [
+       85.144,
+       25.611
+      ],
+      [
+       84.0,
+       24.6
+      ],
+      [
+       83.03,
+       23.2
+      ],
+      [
+       84.0,
+       21.5
+      ],
+      [
+       85.844,
+       20.189
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -262,
+    "end": {
+     "year": -261
+    }
+   },
+   "camera": {
+    "center": [
+     84.5,
+     22.7
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Kalinga War",
+     "wikidata": "Q714557",
+     "role": "the war"
+    },
+    {
+     "name": "Maurya Empire",
+     "wikidata": "Q62943",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Kalinga",
+     "wikidata": "Q1150706",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Ashoka",
+     "wikidata": "Q8589",
+     "role": "commander"
+    }
+   ],
+   "features": {
+    "kalinga-route": {
+     "active": true,
+     "line": [
+      [
+       85.144,
+       25.611
+      ],
+      [
+       84.9137,
+       25.4095
+      ],
+      [
+       84.6841,
+       25.2077
+      ],
+      [
+       84.4553,
+       25.0055
+      ],
+      [
+       84.2273,
+       24.8029
+      ],
+      [
+       84.0,
+       24.6
+      ],
+      [
+       83.8043,
+       24.3205
+      ],
+      [
+       83.6095,
+       24.0407
+      ],
+      [
+       83.4155,
+       23.7607
+      ],
+      [
+       83.2223,
+       23.4805
+      ],
+      [
+       83.03,
+       23.2
+      ],
+      [
+       83.1933,
+       22.9171
+      ],
+      [
+       83.356,
+       22.634
+      ],
+      [
+       83.518,
+       22.3507
+      ],
+      [
+       83.6793,
+       22.0673
+      ],
+      [
+       83.84,
+       21.7837
+      ],
+      [
+       84.0,
+       21.5
+      ],
+      [
+       84.2654,
+       21.3139
+      ],
+      [
+       84.5302,
+       21.1275
+      ],
+      [
+       84.7942,
+       20.9406
+      ],
+      [
+       85.0576,
+       20.7533
+      ],
+      [
+       85.3204,
+       20.5656
+      ],
+      [
+       85.5825,
+       20.3775
+      ],
+      [
+       85.844,
+       20.189
+      ]
+     ]
+    },
+    "dhauli": {
+     "active": true
+    },
+    "kalinga-area": {
+     "state": "captured",
+     "by": "maurya"
+    }
+   }
+  },
+  {
+   "id": "remorse",
+   "title": "Dhamma and envoys to the Greeks",
+   "time": "c. 260–250 BCE",
+   "narrative": "Ashoka, by his own edicts, felt deep remorse for the conquest; he embraced the teachings of Buddhism and renounced war, though he kept a large army. His edicts in stone, from Afghanistan to Nellore District in the south, are mostly in Prakrit, with two in Greek and one in Greek and Aramaic. They name Antiochus II, Ptolemy II and other Hellenistic kings as recipients of his missions. In the east, Tosali became the seat of a province under a prince. The envoy route shown from Pataliputra to the Seleucid heartland is a reconstruction; the edicts record the kings, not the road.",
+   "positions": {
+    "ashoka-army": {
+     "state": "hidden"
+    },
+    "kalinga-army": {
+     "state": "hidden"
+    },
+    "envoys": {
+     "at": [
+      44.522,
+      33.094
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "envoys",
+     "type": "march",
+     "path": [
+      [
+       85.144,
+       25.611
+      ],
+      [
+       77.2,
+       28.6
+      ],
+      [
+       74.3,
+       31.55
+      ],
+      [
+       72.7875,
+       33.746
+      ],
+      [
+       65.716,
+       31.62
+      ],
+      [
+       56.0,
+       31.5
+      ],
+      [
+       48.256,
+       32.189
+      ],
+      [
+       44.522,
+       33.094
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -260,
+    "end": {
+     "year": -250
+    }
+   },
+   "camera": {
+    "center": [
+     66.0,
+     30.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Ashoka",
+     "wikidata": "Q8589",
+     "role": "emperor"
+    },
+    {
+     "name": "Maurya Empire",
+     "wikidata": "Q62943",
+     "role": "empire at its peak",
+     "show": true
+    },
+    {
+     "name": "Seleucid Empire",
+     "wikidata": "Q93180",
+     "role": "recipient of envoys",
+     "show": true
+    },
+    {
+     "name": "Antiochus II Theos",
+     "wikidata": "Q222930",
+     "role": "named in the edicts"
+    },
+    {
+     "name": "Ptolemy II Philadelphus",
+     "wikidata": "Q39576",
+     "role": "named in the edicts"
+    }
+   ],
+   "features": {
+    "extent": {
+     "area": [
+      [
+       75.8847,
+       13.1501
+      ],
+      [
+       75.6791,
+       13.1601
+      ],
+      [
+       75.4734,
+       13.3333
+      ],
+      [
+       74.1619,
+       15.7474
+      ],
+      [
+       65.2992,
+       31.5747
+      ],
+      [
+       65.3337,
+       31.7731
+      ],
+      [
+       65.5604,
+       31.9536
+      ],
+      [
+       72.7385,
+       34.1033
+      ],
+      [
+       72.9959,
+       34.0597
+      ],
+      [
+       88.7325,
+       25.2906
+      ],
+      [
+       88.8353,
+       25.1924
+      ],
+      [
+       88.8968,
+       24.9994
+      ],
+      [
+       87.2973,
+       21.271
+      ],
+      [
+       86.1119,
+       19.9323
+      ],
+      [
+       80.1692,
+       14.1528
+      ],
+      [
+       79.9776,
+       14.0482
+      ]
+     ]
+    },
+    "envoy-route": {
+     "active": true,
+     "line": [
+      [
+       85.144,
+       25.611
+      ],
+      [
+       84.7921,
+       25.7563
+      ],
+      [
+       84.4393,
+       25.9008
+      ],
+      [
+       84.0856,
+       26.0444
+      ],
+      [
+       83.7311,
+       26.1871
+      ],
+      [
+       83.3757,
+       26.3289
+      ],
+      [
+       83.0195,
+       26.4699
+      ],
+      [
+       82.6624,
+       26.61
+      ],
+      [
+       82.3044,
+       26.7492
+      ],
+      [
+       81.9455,
+       26.8875
+      ],
+      [
+       81.5858,
+       27.0249
+      ],
+      [
+       81.2251,
+       27.1614
+      ],
+      [
+       80.8636,
+       27.297
+      ],
+      [
+       80.5012,
+       27.4316
+      ],
+      [
+       80.138,
+       27.5653
+      ],
+      [
+       79.7738,
+       27.698
+      ],
+      [
+       79.4088,
+       27.8298
+      ],
+      [
+       79.0429,
+       27.9606
+      ],
+      [
+       78.6761,
+       28.0905
+      ],
+      [
+       78.3084,
+       28.2193
+      ],
+      [
+       77.9398,
+       28.3472
+      ],
+      [
+       77.5703,
+       28.4741
+      ],
+      [
+       77.2,
+       28.6
+      ],
+      [
+       76.9434,
+       28.8707
+      ],
+      [
+       76.6854,
+       29.141
+      ],
+      [
+       76.426,
+       29.4108
+      ],
+      [
+       76.1653,
+       29.68
+      ],
+      [
+       75.9032,
+       29.9488
+      ],
+      [
+       75.6397,
+       30.217
+      ],
+      [
+       75.3747,
+       30.4847
+      ],
+      [
+       75.1083,
+       30.7519
+      ],
+      [
+       74.8404,
+       31.0185
+      ],
+      [
+       74.5709,
+       31.2845
+      ],
+      [
+       74.3,
+       31.55
+      ],
+      [
+       74.1149,
+       31.8255
+      ],
+      [
+       73.9288,
+       32.1007
+      ],
+      [
+       73.7415,
+       32.3756
+      ],
+      [
+       73.553,
+       32.6503
+      ],
+      [
+       73.3634,
+       32.9246
+      ],
+      [
+       73.1727,
+       33.1987
+      ],
+      [
+       72.9807,
+       33.4725
+      ],
+      [
+       72.7875,
+       33.746
+      ],
+      [
+       72.3859,
+       33.6385
+      ],
+      [
+       71.9853,
+       33.5297
+      ],
+      [
+       71.5857,
+       33.4196
+      ],
+      [
+       71.1871,
+       33.3083
+      ],
+      [
+       70.7895,
+       33.1956
+      ],
+      [
+       70.393,
+       33.0818
+      ],
+      [
+       69.9975,
+       32.9666
+      ],
+      [
+       69.603,
+       32.8502
+      ],
+      [
+       69.2096,
+       32.7326
+      ],
+      [
+       68.8172,
+       32.6138
+      ],
+      [
+       68.4259,
+       32.4937
+      ],
+      [
+       68.0356,
+       32.3725
+      ],
+      [
+       67.6464,
+       32.25
+      ],
+      [
+       67.2582,
+       32.1263
+      ],
+      [
+       66.871,
+       32.0015
+      ],
+      [
+       66.485,
+       31.8755
+      ],
+      [
+       66.1,
+       31.7483
+      ],
+      [
+       65.716,
+       31.62
+      ],
+      [
+       65.3111,
+       31.6297
+      ],
+      [
+       64.9062,
+       31.6381
+      ],
+      [
+       64.5012,
+       31.6453
+      ],
+      [
+       64.0961,
+       31.6512
+      ],
+      [
+       63.691,
+       31.6557
+      ],
+      [
+       63.2859,
+       31.6591
+      ],
+      [
+       62.8807,
+       31.6611
+      ],
+      [
+       62.4755,
+       31.6618
+      ],
+      [
+       62.0703,
+       31.6613
+      ],
+      [
+       61.6651,
+       31.6595
+      ],
+      [
+       61.26,
+       31.6564
+      ],
+      [
+       60.8549,
+       31.652
+      ],
+      [
+       60.4498,
+       31.6464
+      ],
+      [
+       60.0448,
+       31.6395
+      ],
+      [
+       59.6398,
+       31.6313
+      ],
+      [
+       59.2349,
+       31.6218
+      ],
+      [
+       58.8301,
+       31.611
+      ],
+      [
+       58.4255,
+       31.599
+      ],
+      [
+       58.0209,
+       31.5857
+      ],
+      [
+       57.6164,
+       31.5711
+      ],
+      [
+       57.2121,
+       31.5552
+      ],
+      [
+       56.8079,
+       31.5381
+      ],
+      [
+       56.4039,
+       31.5197
+      ],
+      [
+       56.0,
+       31.5
+      ],
+      [
+       55.5956,
+       31.5479
+      ],
+      [
+       55.1907,
+       31.5945
+      ],
+      [
+       54.7855,
+       31.6399
+      ],
+      [
+       54.3799,
+       31.6839
+      ],
+      [
+       53.9739,
+       31.7267
+      ],
+      [
+       53.5675,
+       31.7682
+      ],
+      [
+       53.1608,
+       31.8084
+      ],
+      [
+       52.7537,
+       31.8473
+      ],
+      [
+       52.3463,
+       31.8849
+      ],
+      [
+       51.9386,
+       31.9212
+      ],
+      [
+       51.5305,
+       31.9562
+      ],
+      [
+       51.1222,
+       31.9899
+      ],
+      [
+       50.7135,
+       32.0223
+      ],
+      [
+       50.3046,
+       32.0534
+      ],
+      [
+       49.8953,
+       32.0831
+      ],
+      [
+       49.4859,
+       32.1116
+      ],
+      [
+       49.0761,
+       32.1387
+      ],
+      [
+       48.6662,
+       32.1645
+      ],
+      [
+       48.256,
+       32.189
+      ],
+      [
+       47.886,
+       32.2844
+      ],
+      [
+       47.5153,
+       32.3788
+      ],
+      [
+       47.1438,
+       32.4721
+      ],
+      [
+       46.7715,
+       32.5642
+      ],
+      [
+       46.3984,
+       32.6553
+      ],
+      [
+       46.0246,
+       32.7453
+      ],
+      [
+       45.6501,
+       32.8342
+      ],
+      [
+       45.2748,
+       32.9219
+      ],
+      [
+       44.8988,
+       33.0085
+      ],
+      [
+       44.522,
+       33.094
+      ]
+     ]
+    },
+    "tosali": {
+     "active": true
+    },
+    "kalinga-route": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "peak-and-decline",
+   "title": "Weaker emperors and Sophagasenus in the north-west",
+   "time": "c. 232–206 BCE",
+   "narrative": "After Ashoka's death around 232 BCE a string of weaker rulers followed, beginning with his grandson Dasharatha; the empire lost many territories under him, which Samprati, Kunala's son, later reconquered. In 206 BCE the Seleucid king Antiochus III, after making peace with Euthydemus in Bactria, crossed the Hindu Kush and renewed his friendship with Sophagasenus, a Mauryan ruler south of the mountains, possibly in Gandhara, and received more elephants from him. Writers cite the growing independence of such areas among reasons for the decline. Antiochus's route and Sophagasenus's lands are approximate.",
+   "positions": {
+    "envoys": {
+     "state": "hidden"
+    },
+    "antiochus-army": {
+     "at": [
+      69.17,
+      34.53
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "antiochus-army",
+     "type": "march",
+     "path": [
+      [
+       66.9,
+       36.75
+      ],
+      [
+       67.8,
+       35.6
+      ],
+      [
+       69.17,
+       34.53
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      69.17,
+      34.53
+     ],
+     "text": "Antiochus III renews friendship with Sophagasenus",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": -232,
+    "end": {
+     "year": -206
+    }
+   },
+   "camera": {
+    "center": [
+     70.0,
+     34.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Maurya Empire",
+     "wikidata": "Q62943",
+     "role": "fragmenting",
+     "show": true
+    },
+    {
+     "name": "Seleucid Empire",
+     "wikidata": "Q93180",
+     "role": "Antiochus III's kingdom",
+     "show": true
+    },
+    {
+     "name": "Samprati",
+     "wikidata": "Q12455672",
+     "role": "reconquered land"
+    },
+    {
+     "name": "Greco-Bactrian Kingdom",
+     "wikidata": "Q488880",
+     "role": "Bactrian neighbour"
+    }
+   ],
+   "features": {
+    "envoy-route": {
+     "active": false
+    },
+    "breakaway": {
+     "active": true,
+     "area": [
+      [
+       70.7161,
+       31.8022
+      ],
+      [
+       70.5031,
+       31.7302
+      ],
+      [
+       70.3356,
+       31.7691
+      ],
+      [
+       68.339,
+       32.7665
+      ],
+      [
+       68.2106,
+       32.8826
+      ],
+      [
+       68.1971,
+       33.0911
+      ],
+      [
+       68.8623,
+       34.6227
+      ],
+      [
+       68.934,
+       34.7173
+      ],
+      [
+       69.0463,
+       34.7799
+      ],
+      [
+       69.2476,
+       34.7921
+      ],
+      [
+       72.8754,
+       34.0057
+      ],
+      [
+       72.9877,
+       33.9584
+      ],
+      [
+       73.0954,
+       33.8315
+      ],
+      [
+       73.1008,
+       33.6762
+      ],
+      [
+       73.0025,
+       33.5442
+      ]
+     ]
+    },
+    "antiochus-route": {
+     "active": true,
+     "line": [
+      [
+       66.9,
+       36.75
+      ],
+      [
+       67.1275,
+       36.4631
+      ],
+      [
+       67.3533,
+       36.1758
+      ],
+      [
+       67.5775,
+       35.8881
+      ],
+      [
+       67.8,
+       35.6
+      ],
+      [
+       68.0769,
+       35.3872
+      ],
+      [
+       68.3523,
+       35.1739
+      ],
+      [
+       68.6263,
+       34.9598
+      ],
+      [
+       68.8989,
+       34.7452
+      ],
+      [
+       69.17,
+       34.53
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "fall",
+   "title": "The last Maurya and the Shunga",
+   "time": "c. 185–180 BCE",
+   "narrative": "Pushyamitra Shunga, a Mauryan general, killed the last Mauryan king, Brihadratha, who had no heir, during a military parade, and founded the Shunga dynasty. The Maurya article's Decline section dates the killing to 180 BCE and its timeline to 184 BCE, while its lead and Wikidata end the empire in 185 BCE; none is adjusted here. Reasons offered for the collapse include weak successors, the partition of the empire, its unwieldy size and invasion by the Greco-Bactrians, whose king Demetrius took parts of the north-west around 180 BCE. Pataliputra stayed the capital of the new line.",
+   "positions": {
+    "antiochus-army": {
+     "state": "hidden"
+    },
+    "shunga-army": {
+     "at": [
+      85.144,
+      25.611
+     ]
+    }
+   },
+   "date": {
+    "year": -185
+   },
+   "camera": {
+    "center": [
+     80.0,
+     26.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Shunga Empire",
+     "wikidata": "Q651377",
+     "role": "successor",
+     "show": true
+    },
+    {
+     "name": "Pushyamitra Shunga",
+     "wikidata": "Q119973",
+     "role": "general and usurper"
+    },
+    {
+     "name": "Maurya Empire",
+     "wikidata": "Q62943",
+     "role": "ended",
+     "show": true
+    }
+   ],
+   "features": {
+    "antiochus-route": {
+     "active": false
+    },
+    "breakaway": {
+     "active": false
+    },
+    "extent": {
+     "area": [
+      [
+       75.8525,
+       22.7464
+      ],
+      [
+       75.5766,
+       22.7775
+      ],
+      [
+       75.3198,
+       23.0183
+      ],
+      [
+       75.3178,
+       23.3558
+      ],
+      [
+       75.4913,
+       23.5565
+      ],
+      [
+       81.3461,
+       25.7867
+      ],
+      [
+       85.2181,
+       26.0556
+      ],
+      [
+       87.2761,
+       24.8728
+      ],
+      [
+       87.4824,
+       24.598
+      ],
+      [
+       87.424,
+       24.2698
+      ],
+      [
+       87.2212,
+       24.0984
+      ],
+      [
+       87.0426,
+       24.0524
+      ]
+     ]
+    },
+    "pataliputra": {
+     "state": "captured",
+     "by": "shunga"
+    }
+   }
+  }
+ ]
+}

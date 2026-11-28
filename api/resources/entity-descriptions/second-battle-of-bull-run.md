@@ -1,0 +1,13 @@
+---
+wikidata: Q233343
+name: Second Battle of Bull Run
+---
+The Second Battle of Bull Run, fought from 28 to 30 August 1862 near Manassas in northern Virginia, was a Confederate victory in the American Civil War. Robert E. Lee's Army of Northern Virginia defeated John Pope's Army of Virginia. Estimates of strength vary: Lee had about 50,000 to 55,000 men, and Pope 62,000 to 70,000 engaged, out of some 77,000 under his command once reinforcements joined. The Union lost 14,462 men killed, wounded, captured or missing; Confederate losses are given as 7,298 or 7,387.
+
+The battle came at the end of a campaign in which Lee, facing the arrival of McClellan's forces from the Peninsula, split his army. Stonewall Jackson marched around Pope's flank, destroyed the Union supply base at Manassas Junction, and then took up a defensive position near Groveton, behind an unfinished railroad grade north of the Warrenton Turnpike, to wait for James Longstreet's wing.
+
+The fighting opened on the evening of 28 August at Brawner's farm. Jackson, who feared Pope might be withdrawing behind Bull Run, attacked a column of Rufus King's division as it marched east on the turnpike. Gibbon's brigade, led in by the 2nd Wisconsin, and Jackson's men, beginning with the Stonewall Brigade, traded volleys at close range for over two hours, with heavy losses on both sides. Pope now believed he had trapped Jackson. On 29 August his piecemeal attacks, begun by Sigel's corps, broke on Jackson's railroad line, while Longstreet's 25,000 men arrived on Jackson's right. Pope, who dismissed Reynolds's warning, acknowledged Longstreet's presence only that evening, and even then assumed he had come to reinforce Jackson while the rest of the army withdrew.
+
+On 30 August Pope, convinced the Confederates were retreating, sent Fitz John Porter's corps against Jackson's right. It crossed open ground under fire from Stephen Lee's guns and was driven back. When McDowell withdrew Reynolds's division from Chinn Ridge to help, Longstreet attacked at about 4 p.m. with five divisions, led by Hood. The 5th New York lost almost 300 of 500 men in ten minutes. The Union left was shattered on Chinn Ridge, and only a line on Henry House Hill, built by Sykes's regulars and others, allowed an orderly retreat to Centreville that night. Jackson's own advance north of the turnpike at 6 p.m. came late; the historian John J. Hennessy called the delay one of the battle's great puzzles.
+
+Lee had won a great victory but not destroyed Pope's army, which retreated to Centreville and fought again at Chantilly on 1 September. On 3 September Lee's vanguard crossed the Potomac into Maryland, the campaign that led to Antietam, and on 12 September Pope was relieved of command.

@@ -1,0 +1,1627 @@
+{
+ "schema": 3,
+ "slug": "battle-of-kiev-1941",
+ "kind": "campaign",
+ "entity": {
+  "name": "Battle of Kiev (1941)",
+  "wikidata": "Q162284"
+ },
+ "title": "Battle of Kiev, 1941: the great encirclement",
+ "date_label": "July - September 1941",
+ "year": 1941,
+ "period": {
+  "start": {
+   "year": 1941,
+   "month": 7
+  },
+  "end": {
+   "year": 1941,
+   "month": 10
+  }
+ },
+ "camera": {
+  "center": [
+   32.0,
+   50.8
+  ],
+  "zoom": 5.4
+ },
+ "intro": "In the summer of 1941 the German invasion of the Soviet Union stalled on the road to Moscow, and Hitler chose instead to destroy the Soviet Southwestern Front in Ukraine. Army Group South pressed from the west and, with a bridgehead at Kremenchuk, from the south, while Guderian's Panzer Group 2 turned south from Army Group Centre through Gomel, across the Desna and on to Romny. Stalin refused repeated requests to give up Kiev and fall back to the Psyol. On 16 September the two armoured pincers met near Lokhvytsia, some 200 km east of the city, and shut in four to five Soviet armies. The pocket was cut up and destroyed by 26 September, the largest encirclement in the history of warfare by troops trapped.",
+ "outcome": "German victory: the Southwestern Front was destroyed, Kiev fell on 19 September, and the push on Moscow followed.",
+ "uncertainty": "The pincer routes between named towns, the Khorol and Chernobyl points, the Soviet front and pocket extents and unit positions are reconstructed from the narrative. The ring is drawn to the article's 20,000 km² and 200 km from the link-up to Kiev, although it also puts the link-up 120 km southeast of Kiev. Dates for the Khorol and Lubny advances are given only as after 12 September. The article lists the 38th Army both inside and outside the ring and gives both 7 July and 23 August as the start. Burmystenko's death date comes from Wikidata. Loss figures differ widely between German and Soviet sources.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "German advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Soviet front or pocket (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Kiev (1941) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1941)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "de",
+   "name": "Germany",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Nazi Germany",
+    "wikidata": "Q7318"
+   }
+  },
+  {
+   "id": "su",
+   "name": "Soviet Union",
+   "color": "#dc2626",
+   "polity": {
+    "name": "Soviet Union",
+    "wikidata": "Q15180"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "pg1",
+   "side": "de",
+   "kind": "army",
+   "label": "Panzer Group 1 (Kleist)"
+  },
+  {
+   "id": "pg2",
+   "side": "de",
+   "kind": "army",
+   "label": "Panzer Group 2 (Guderian)"
+  },
+  {
+   "id": "a6",
+   "side": "de",
+   "kind": "army",
+   "label": "German 6th Army"
+  },
+  {
+   "id": "swf",
+   "side": "su",
+   "kind": "army",
+   "label": "Southwestern Front"
+  }
+ ],
+ "features": [
+  {
+   "id": "kiev",
+   "kind": "city",
+   "label": "Kiev",
+   "at": [
+    30.5236,
+    50.45
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kyiv",
+    "wikidata": "Q1899"
+   }
+  },
+  {
+   "id": "poltava",
+   "kind": "city",
+   "label": "Poltava",
+   "at": [
+    34.551,
+    49.59
+   ],
+   "active": false,
+   "entity": {
+    "name": "Poltava"
+   }
+  },
+  {
+   "id": "boryspil",
+   "kind": "town",
+   "label": "Boryspil",
+   "at": [
+    30.951,
+    50.351
+   ],
+   "active": false,
+   "entity": {
+    "name": "Boryspil"
+   }
+  },
+  {
+   "id": "lokhvytsia",
+   "kind": "town",
+   "label": "Lokhvytsia",
+   "at": [
+    33.274,
+    50.36
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lokhvytsia"
+   }
+  },
+  {
+   "id": "kremenchuk",
+   "kind": "town",
+   "label": "Kremenchuk bridgehead",
+   "at": [
+    33.431,
+    49.093
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kremenchuk"
+   }
+  },
+  {
+   "id": "desna",
+   "kind": "town",
+   "label": "Novgorod-Seversky",
+   "at": [
+    33.278,
+    52.004
+   ],
+   "active": false,
+   "entity": {
+    "name": "Novhorod-Siverskyi"
+   }
+  },
+  {
+   "id": "pg2route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Panzer Group 2 from the north",
+   "line": [
+    [
+     32.76,
+     52.585
+    ],
+    [
+     33.0207,
+     52.2948
+    ],
+    [
+     33.278,
+     52.004
+    ],
+    [
+     33.1142,
+     51.7856
+    ],
+    [
+     32.952,
+     51.567
+    ],
+    [
+     33.08,
+     51.4036
+    ],
+    [
+     33.207,
+     51.24
+    ],
+    [
+     33.3483,
+     50.9911
+    ],
+    [
+     33.488,
+     50.742
+    ],
+    [
+     33.3806,
+     50.551
+    ],
+    [
+     33.274,
+     50.36
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "pg1route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Panzer Group 1 from the south",
+   "line": [
+    [
+     33.431,
+     49.093
+    ],
+    [
+     33.3511,
+     49.4365
+    ],
+    [
+     33.27,
+     49.78
+    ],
+    [
+     33.003,
+     50.012
+    ],
+    [
+     33.138,
+     50.1861
+    ],
+    [
+     33.274,
+     50.36
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Soviet-held ground south of Kiev, July",
+   "area": [
+    [
+     30.4282,
+     48.634
+    ],
+    [
+     30.2942,
+     48.577
+    ],
+    [
+     30.135,
+     48.5791
+    ],
+    [
+     30.0418,
+     48.6139
+    ],
+    [
+     29.9568,
+     48.7031
+    ],
+    [
+     29.838,
+     49.7849
+    ],
+    [
+     29.8567,
+     49.8631
+    ],
+    [
+     30.2613,
+     50.517
+    ],
+    [
+     30.362,
+     50.5977
+    ],
+    [
+     30.5162,
+     50.6298
+    ],
+    [
+     30.7163,
+     50.5817
+    ],
+    [
+     31.793,
+     49.9299
+    ],
+    [
+     31.8784,
+     49.8078
+    ],
+    [
+     31.8094,
+     49.6815
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "su"
+  },
+  {
+   "id": "pocket",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "The Kiev pocket (reconstructed)",
+   "area": [
+    [
+     33.1283,
+     49.972
+    ],
+    [
+     32.7672,
+     49.7083
+    ],
+    [
+     32.6964,
+     49.6971
+    ],
+    [
+     31.5475,
+     49.7167
+    ],
+    [
+     30.4276,
+     50.3841
+    ],
+    [
+     30.3872,
+     50.4267
+    ],
+    [
+     30.3987,
+     50.4921
+    ],
+    [
+     31.05,
+     50.9954
+    ],
+    [
+     31.133,
+     51.0054
+    ],
+    [
+     32.0729,
+     50.9273
+    ],
+    [
+     33.3482,
+     50.4365
+    ],
+    [
+     33.4097,
+     50.3845
+    ],
+    [
+     33.3999,
+     50.3197
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "su"
+  },
+  {
+   "id": "pkbor",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Boryspil pocket (37th Army)",
+   "area": [
+    [
+     31.4943,
+     50.3544
+    ],
+    [
+     31.6226,
+     50.2438
+    ],
+    [
+     31.6145,
+     50.1396
+    ],
+    [
+     31.5175,
+     50.0557
+    ],
+    [
+     31.3645,
+     50.0204
+    ],
+    [
+     31.2066,
+     50.0454
+    ],
+    [
+     30.8085,
+     50.1959
+    ],
+    [
+     30.6976,
+     50.2725
+    ],
+    [
+     30.6696,
+     50.3404
+    ],
+    [
+     30.7401,
+     50.4705
+    ],
+    [
+     30.9349,
+     50.5306
+    ],
+    [
+     31.0944,
+     50.5059
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "su"
+  },
+  {
+   "id": "pkorz",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Pocket west of Orzhytsia (26th Army)",
+   "area": [
+    [
+     32.5005,
+     49.9631
+    ],
+    [
+     32.5979,
+     49.9634
+    ],
+    [
+     32.6791,
+     49.9288
+    ],
+    [
+     32.7166,
+     49.871
+    ],
+    [
+     32.6797,
+     49.7919
+    ],
+    [
+     32.5993,
+     49.7569
+    ],
+    [
+     32.3676,
+     49.7127
+    ],
+    [
+     32.245,
+     49.736
+    ],
+    [
+     32.1837,
+     49.8085
+    ],
+    [
+     32.2197,
+     49.8878
+    ],
+    [
+     32.3001,
+     49.923
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "su"
+  },
+  {
+   "id": "pkpyr",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Piryatin-Lokhvytsia pocket",
+   "area": [
+    [
+     33.2336,
+     50.4648
+    ],
+    [
+     33.3318,
+     50.4614
+    ],
+    [
+     33.4274,
+     50.4056
+    ],
+    [
+     33.4329,
+     50.3231
+    ],
+    [
+     33.3455,
+     50.2622
+    ],
+    [
+     32.5102,
+     50.1282
+    ],
+    [
+     32.4153,
+     50.1431
+    ],
+    [
+     32.349,
+     50.1892
+    ],
+    [
+     32.3417,
+     50.2717
+    ],
+    [
+     32.4278,
+     50.3333
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "su"
+  }
+ ],
+ "steps": [
+  {
+   "id": "debate",
+   "title": "Kiev as a prize, or not",
+   "time": "July 1941",
+   "narrative": "Army Group South had attacked Ukraine on 22 June, and the battle for Kiev is dated from 7 July. Kirponos's Southwestern Front was ordered back to the Stalin Line, but German armour broke through at Zhitomir and on 10 July reached the Irpen River, 15 km west of Kiev. On 9 July Army Group South and the army high command had made destroying the Red Army west of the Dnieper the main aim and treated Kiev as secondary. Hitler, advised by Brauchitsch, did not want panzers wasted on an assault, and on 10 July Halder forbade sending them toward the city except to scout. By 13 July reconnaissance showed that Kiev's fortifications and garrison left no chance of a surprise attack.",
+   "positions": {
+    "swf": {
+     "at": [
+      30.9,
+      50.2
+     ]
+    },
+    "pg1": {
+     "at": [
+      30.1,
+      50.42
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "swf",
+     "type": "retreat",
+     "path": [
+      [
+       29.2,
+       50.0
+      ],
+      [
+       30.0,
+       50.1
+      ],
+      [
+       30.9,
+       50.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     31.5,
+     50.9
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "invader",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Gerd von Rundstedt",
+     "wikidata": "Q70527",
+     "role": "commanded Army Group South"
+    },
+    {
+     "name": "Mikhail Kirponos",
+     "wikidata": "Q390171",
+     "role": "commanded the Southwestern Front"
+    },
+    {
+     "name": "Kyiv",
+     "wikidata": "Q1899",
+     "role": "the focal point"
+    }
+   ],
+   "features": {
+    "kiev": {
+     "active": true,
+     "state": "held",
+     "by": "su"
+    },
+    "front": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "turnsouth",
+   "title": "Hitler turns the armour south",
+   "time": "21-25 August 1941",
+   "narrative": "With the drive on Moscow stalled, Hitler ordered on 21 August that the German 2nd Army and Panzer Group 2 go south into Ukraine. Guderian, who had been promised that his group would stay whole, found that one corps had been kept back near Smolensk, and he lost the argument with Bock. On 25 August his panzers resumed their advance through Gomel and Starodub, driving the Soviet Central Front back in disarray toward the Desna. By the end of August the Southwestern Front stood in a great triangle with its apex west of Kiev, its strongest formations deployed in the west and both long flanks open.",
+   "positions": {
+    "pg2": {
+     "at": [
+      32.76,
+      52.585
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pg2",
+     "type": "advance",
+     "path": [
+      [
+       32.047,
+       54.779
+      ],
+      [
+       31.013,
+       52.424
+      ],
+      [
+       32.76,
+       52.585
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 8,
+    "end": {
+     "year": 1941,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     31.8,
+     51.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Heinz Guderian",
+     "wikidata": "Q70560",
+     "role": "commanded Panzer Group 2"
+    }
+   ],
+   "features": {
+    "pg2route": {
+     "active": true,
+     "line": [
+      [
+       32.76,
+       52.585
+      ],
+      [
+       33.0207,
+       52.2948
+      ],
+      [
+       33.278,
+       52.004
+      ]
+     ]
+    },
+    "front": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "dnieper",
+   "title": "The 6th Army reaches the Dnieper",
+   "time": "23-26 August 1941",
+   "narrative": "On 23 August the German 6th Army crossed the Dnieper in the north, after the Soviet 5th Army had withdrawn with Stavka's consent. The 5th Army could not blow the wooden bridge behind it, but Kirponos's Il-2 aircraft later burned it with incendiaries, leaving the troops who had crossed isolated in the marshes between the Dnieper and the Desna for ten days. On 26 August the 6th Army's XVII Corps took Chernobyl, about 110 km north of Kiev. In the same days Guderian's 3rd Panzer Division captured intact a long bridge over the Desna at Novgorod-Seversky. Far to the south, the 13th Panzer Division had taken a 900-metre bridge over the Dnieper at Dnipropetrovsk on 25 August.",
+   "positions": {
+    "a6": {
+     "at": [
+      30.23,
+      51.27
+     ]
+    },
+    "pg2": {
+     "at": [
+      33.278,
+      52.004
+     ]
+    },
+    "pg1": {
+     "at": [
+      35.042,
+      48.468
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "a6",
+     "type": "advance",
+     "path": [
+      [
+       28.8,
+       50.9
+      ],
+      [
+       29.5,
+       51.1
+      ],
+      [
+       30.23,
+       51.27
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "pg2",
+     "type": "advance",
+     "path": [
+      [
+       32.76,
+       52.585
+      ],
+      [
+       33.278,
+       52.004
+      ]
+     ]
+    },
+    {
+     "unit": "pg1",
+     "type": "advance",
+     "path": [
+      [
+       30.1,
+       50.42
+      ],
+      [
+       30.116,
+       49.797
+      ],
+      [
+       32.5,
+       48.5
+      ],
+      [
+       35.042,
+       48.468
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 8,
+    "end": {
+     "year": 1941,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     31.9,
+     50.25
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Southwestern Front",
+     "wikidata": "Q1469548",
+     "role": "Soviet front"
+    }
+   ],
+   "features": {
+    "pg2route": {
+     "line": [
+      [
+       32.76,
+       52.585
+      ],
+      [
+       33.0207,
+       52.2948
+      ],
+      [
+       33.278,
+       52.004
+      ]
+     ]
+    },
+    "desna": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    }
+   }
+  },
+  {
+   "id": "kremenchuk",
+   "title": "A second bridgehead in the south",
+   "time": "31 August - 7 September 1941",
+   "narrative": "South of Kiev the German 17th Army seized a crossing at Derievka near Kremenchuk on 31 August, and Panzer Group 1 reinforced the bridgehead on 4 September. Budyonny ordered the Soviet 38th Army to destroy it. In the north Guderian, rested and resupplied, resumed the advance on 31 August, pushed back the Bryansk Front and crossed the Seym by 7 September. German tank strength was low, but both pincers now stood on the flanks of a Southwestern Front that held a line of more than 800 km.",
+   "positions": {
+    "pg1": {
+     "at": [
+      33.431,
+      49.093
+     ]
+    },
+    "pg2": {
+     "at": [
+      33.207,
+      51.24
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pg1",
+     "type": "advance",
+     "path": [
+      [
+       35.042,
+       48.468
+      ],
+      [
+       34.3,
+       48.6
+      ],
+      [
+       33.7,
+       48.9
+      ],
+      [
+       33.431,
+       49.093
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "pg2",
+     "type": "advance",
+     "path": [
+      [
+       33.278,
+       52.004
+      ],
+      [
+       32.952,
+       51.567
+      ],
+      [
+       33.207,
+       51.24
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 8,
+    "end": {
+     "year": 1941,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     32.3,
+     50.6
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Paul Ludwig Ewald von Kleist",
+     "wikidata": "Q57137",
+     "role": "commanded Panzer Group 1"
+    },
+    {
+     "name": "Semyon Budyonny",
+     "wikidata": "Q242474",
+     "role": "commanded the Southwestern direction"
+    }
+   ],
+   "features": {
+    "pg2route": {
+     "line": [
+      [
+       32.76,
+       52.585
+      ],
+      [
+       33.0207,
+       52.2948
+      ],
+      [
+       33.278,
+       52.004
+      ],
+      [
+       33.1142,
+       51.7856
+      ],
+      [
+       32.952,
+       51.567
+      ],
+      [
+       33.08,
+       51.4036
+      ],
+      [
+       33.207,
+       51.24
+      ]
+     ]
+    },
+    "kremenchuk": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    }
+   }
+  },
+  {
+   "id": "refused",
+   "title": "Stalin will not give up Kiev",
+   "time": "7-15 September 1941",
+   "narrative": "As the threat grew, Kirponos asked on 7 September to pull his forces north of Kiev back behind the Desna. After Chernigov fell to the German 2nd Army on 8 September, Stavka agreed on 9 September to withdraw the 5th Army and the right wing of the 37th east of the river. On 11 September Budyonny warned Stalin that only strong reserves could stop an encirclement and asked to fall back some 250 km to the Psyol; Stalin instead ordered Kirponos not to give up Kiev without Stavka's leave, fearing a repeat of the Uman encirclement. On 13 September Timoshenko replaced Budyonny and kept the front in place; only on 15 September did he ask for an immediate withdrawal.",
+   "date": {
+    "year": 1941,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     32.0,
+     50.4
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Semyon Timoshenko",
+     "wikidata": "Q191702",
+     "role": "replaced Budyonny on 13 September"
+    },
+    {
+     "name": "Mikhail Kirponos",
+     "wikidata": "Q390171",
+     "role": "front commander"
+    },
+    {
+     "name": "Chernihiv",
+     "wikidata": "Q157053",
+     "role": "fell to the German 2nd Army on 8 September"
+    }
+   ],
+   "features": {
+    "kiev": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "breakoutsouth",
+   "title": "Kleist breaks out toward Lubny",
+   "time": "12-14 September 1941",
+   "narrative": "From the Kremenchuk bridgehead the 16th Panzer Division moved about 20 km north on or after 12 September and reached Khorol, 230 km southeast of Kiev, by evening, capturing the headquarters of the Soviet 38th Army, though its commander got away. The 14th Panzer Division reached Lubny, 30 km farther north, and seized 1,500 prisoners, 600 trucks and 70 guns. The thrust opened a gap between the Soviet 38th and 6th Armies. At 18:00 on 14 September a battle group of the 18th Panzer Division met engineers of the 16th north of Lubny, a symbolic first link between the pincers.",
+   "positions": {
+    "pg1": {
+     "at": [
+      33.003,
+      50.012
+     ]
+    },
+    "pg2": {
+     "at": [
+      33.488,
+      50.742
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pg1",
+     "type": "advance",
+     "path": [
+      [
+       33.431,
+       49.093
+      ],
+      [
+       33.27,
+       49.78
+      ],
+      [
+       33.003,
+       50.012
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "pg2",
+     "type": "advance",
+     "path": [
+      [
+       33.207,
+       51.24
+      ],
+      [
+       33.488,
+       50.742
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     32.8,
+     50.3
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Paul Ludwig Ewald von Kleist",
+     "wikidata": "Q57137",
+     "role": "Panzer Group 1"
+    }
+   ],
+   "features": {
+    "pg1route": {
+     "active": true,
+     "line": [
+      [
+       33.431,
+       49.093
+      ],
+      [
+       33.3511,
+       49.4365
+      ],
+      [
+       33.27,
+       49.78
+      ],
+      [
+       33.003,
+       50.012
+      ]
+     ]
+    },
+    "pg2route": {
+     "line": [
+      [
+       32.76,
+       52.585
+      ],
+      [
+       33.0207,
+       52.2948
+      ],
+      [
+       33.278,
+       52.004
+      ],
+      [
+       33.1142,
+       51.7856
+      ],
+      [
+       32.952,
+       51.567
+      ],
+      [
+       33.08,
+       51.4036
+      ],
+      [
+       33.207,
+       51.24
+      ],
+      [
+       33.3483,
+       50.9911
+      ],
+      [
+       33.488,
+       50.742
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ringclosed",
+   "title": "The ring closes at Lokhvytsia",
+   "time": "16 September 1941",
+   "narrative": "On 16 September the 3rd and 16th Panzer Divisions fully joined south of Lokhvytsia, some 200 km east of Kiev, closing a ring of about 20,000 km². The Soviet 5th, 21st, 26th and 37th Armies were inside it, with the 38th also reported as trapped. Panzer Groups 1 and 2 formed its eastern wall, and the German 2nd and 6th Armies its western side. A small 3rd Panzer Division battle group had already taken Lokhvytsia and its bridge over the Sula. At Poltava that day Timoshenko told Bagramian, the front's chief of operations, that the withdrawal must begin at once, but he would not put the order in writing.",
+   "positions": {
+    "pg1": {
+     "at": [
+      33.25,
+      50.17
+     ]
+    },
+    "pg2": {
+     "at": [
+      33.274,
+      50.36
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pg2",
+     "type": "advance",
+     "path": [
+      [
+       33.488,
+       50.742
+      ],
+      [
+       33.274,
+       50.36
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     32.2,
+     50.4
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Southwestern Front",
+     "wikidata": "Q1469548",
+     "role": "encircled"
+    }
+   ],
+   "features": {
+    "pg1route": {
+     "line": [
+      [
+       33.431,
+       49.093
+      ],
+      [
+       33.3511,
+       49.4365
+      ],
+      [
+       33.27,
+       49.78
+      ],
+      [
+       33.003,
+       50.012
+      ],
+      [
+       33.138,
+       50.1861
+      ],
+      [
+       33.274,
+       50.36
+      ]
+     ]
+    },
+    "pg2route": {
+     "line": [
+      [
+       32.76,
+       52.585
+      ],
+      [
+       33.0207,
+       52.2948
+      ],
+      [
+       33.278,
+       52.004
+      ],
+      [
+       33.1142,
+       51.7856
+      ],
+      [
+       32.952,
+       51.567
+      ],
+      [
+       33.08,
+       51.4036
+      ],
+      [
+       33.207,
+       51.24
+      ],
+      [
+       33.3483,
+       50.9911
+      ],
+      [
+       33.488,
+       50.742
+      ],
+      [
+       33.3806,
+       50.551
+      ],
+      [
+       33.274,
+       50.36
+      ]
+     ]
+    },
+    "pocket": {
+     "active": true
+    },
+    "lokhvytsia": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "poltava": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "kievfalls",
+   "title": "Kiev is taken",
+   "time": "16-24 September 1941",
+   "narrative": "The assault on Kiev began on 16 September, when the XXIX Corps of the 6th Army, led by the 71st and 296th Infantry Divisions with some assault guns, broke into the Soviet positions. Stalin's speeches were broadcast over loudspeakers to stiffen the defenders. German forces took the city on 19 September, although fighting continued until 24 September. The retreating Soviets evacuated important materials and wrecked the railways, and on 19 September the 99th Light Division found explosive traps in large buildings.",
+   "positions": {
+    "a6": {
+     "at": [
+      30.4,
+      50.45
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "a6",
+     "type": "attack",
+     "path": [
+      [
+       30.23,
+       51.27
+      ],
+      [
+       30.4,
+       50.45
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     30.8,
+     50.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Kyiv",
+     "wikidata": "Q1899",
+     "role": "city assaulted"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "kiev": {
+     "state": "captured",
+     "by": "de"
+    }
+   }
+  },
+  {
+   "id": "breakouts",
+   "title": "Breakouts and the death of Kirponos",
+   "time": "17-21 September 1941",
+   "narrative": "Kirponos got leave to quit Kiev only on the night of 17 September, hours after he had ordered the 5th, 21st and 37th Armies to attack east on his own. The breakouts were chaotic: masses of infantry with little artillery. On 18 September a Soviet attack from the east came within 1 km of Romny, Panzer Group 2's headquarters, until parts of the SS Das Reich and 4th Panzer Divisions held the town; Guderian then moved his headquarters to Konotop. On the evening of 20 September Kirponos's column was caught near Dryukovshchina, southwest of Lokhvytsia, and he was killed by a mortar shell. The commissar Burmystenko also died. On 21 September a Soviet attack encircled a German regiment of the XI Corps.",
+   "positions": {
+    "swf": {
+     "at": [
+      33.05,
+      50.28
+     ]
+    },
+    "pg2": {
+     "at": [
+      33.488,
+      50.742
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "swf",
+     "type": "attack",
+     "path": [
+      [
+       30.9,
+       50.2
+      ],
+      [
+       32.501,
+       50.236
+      ],
+      [
+       33.05,
+       50.28
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      33.62,
+      50.75
+     ],
+     "text": "Soviet attack from the east stopped at Romny",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      33.139,
+      50.251
+     ],
+     "text": "Kirponos killed near Dryukovshchina, 20 September",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     32.6,
+     50.5
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Mikhail Kirponos",
+     "wikidata": "Q390171",
+     "role": "killed during the breakout"
+    },
+    {
+     "name": "Mykhailo Burmystenko",
+     "wikidata": "Q4099764",
+     "role": "commissar, killed 20 September"
+    },
+    {
+     "name": "Heinz Guderian",
+     "wikidata": "Q70560",
+     "role": "held Romny"
+    }
+   ]
+  },
+  {
+   "id": "pocketdestroyed",
+   "title": "The pocket is cut apart",
+   "time": "19-26 September 1941",
+   "narrative": "The Germans split the pocket and destroyed the parts one by one. By 19 September it formed three areas: the largest around Boryspil, held mostly by the 37th Army, a circle west of Orzhitsa with the 26th Army, and a zone between Piryatin and Lokhvytsia with the remnants of the 5th Army and Kirponos's command. The 5th and 21st Armies were beaten by 23 September and the 26th Army by 26 September. The Luftwaffe's 5th Air Corps flew over 1,400 sorties between 12 and 21 September, destroying nearly 2,200 motor vehicles.",
+   "date": {
+    "year": 1941,
+    "month": 9,
+    "end": {
+     "year": 1941,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     32.0,
+     50.2
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "pocket": {
+     "active": false
+    },
+    "pkbor": {
+     "active": true
+    },
+    "pkorz": {
+     "active": true
+    },
+    "pkpyr": {
+     "active": true
+    },
+    "boryspil": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Largest encirclement in history",
+   "time": "26 September - 2 October 1941",
+   "narrative": "By 2 October only about 15,000 men had broken out, among them Vlasov, Kostenko, Kuznetsov and Bagramian; Budyonny, Timoshenko and Khrushchev escaped by aircraft. Losses are disputed. One count gives the front 700,544 casualties, 616,304 of them killed, captured or missing; German reports claimed about 665,000 prisoners, while the Soviet official history thought more than 222,000 unlikely. German losses are given as 128,670, though clear figures are lacking. The diversion delayed the German advance on Moscow, which resumed on 30 September, and Kiev stayed under German occupation.",
+   "positions": {
+    "swf": {
+     "state": "hidden"
+    },
+    "a6": {
+     "at": [
+      30.5236,
+      50.45
+     ]
+    }
+   },
+   "date": {
+    "year": 1941,
+    "month": 9,
+    "end": {
+     "year": 1941,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     32.3,
+     50.6
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Battle of Moscow",
+     "wikidata": "Q151290",
+     "role": "began next"
+    }
+   ],
+   "features": {
+    "pkbor": {
+     "active": false
+    },
+    "pkorz": {
+     "active": false
+    },
+    "pkpyr": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

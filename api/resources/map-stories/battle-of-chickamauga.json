@@ -1,0 +1,2703 @@
+{
+ "schema": 3,
+ "slug": "battle-of-chickamauga",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Chickamauga",
+  "wikidata": "Q1327790"
+ },
+ "title": "Battle of Chickamauga",
+ "date_label": "18-20 September 1863",
+ "year": 1863,
+ "intro": "In northern Georgia, south of Chattanooga, the Army of Tennessee under Braxton Bragg met William Rosecrans's Army of the\n        Cumberland along West Chickamauga Creek. Bragg, reinforced by two of Longstreet's divisions brought by rail from Virginia, tried\n        to cross the creek beyond the Union left and drive Rosecrans away from Chattanooga. The first day was a confused brawl in thick\n        woods in which each side fed in brigades piecemeal. The second turned on a misunderstood order that opened a gap in the Union line\n        just as Longstreet attacked it. About a third of the Union army, Rosecrans with it, was driven from the field, but George\n        Thomas held Kelly field and Horseshoe Ridge (Snodgrass Hill) until twilight. It was the most significant Union defeat in\n        the Western Theater, and its losses were the highest of any battle there.",
+ "outcome": "Confederate victory: the Union right broke, but Thomas covered the retreat into Chattanooga, and Bragg did not exploit it.",
+ "uncertainty": "The creek, the two bridges, Snodgrass Hill and Lee and Gordon's Mill come from mapped data. Jay's Mill, the Kelly,\n        Brotherton and Viniard farms and the Widow Glenn house are keyed to modern park roads and buildings of those names and\n        marked conjectural; the outlines of the Kelly, Poe, Dyer and Brotherton fields, the LaFayette Road between the park-road\n        junctions, the ridge outline and McFarland's Gap are drawn from the usual reconstruction. Unit blocks give approximate\n        frontage for divisions, not exact brigade positions, which shifted constantly in the woods. The timing of several attacks\n        on both days is approximate, and historians differ on whether Longstreet's column was deliberate design or happenstance.",
+ "sources": [
+  {
+   "title": "Battle of Chickamauga - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Chickamauga",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "us",
+   "name": "Union (Army of the Cumberland)",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   },
+   "commanders": [
+    {
+     "name": "William Rosecrans",
+     "wikidata": "Q541708",
+     "role": "army commander"
+    },
+    {
+     "name": "George H. Thomas",
+     "wikidata": "Q740330",
+     "role": "XIV Corps"
+    },
+    {
+     "name": "Thomas L. Crittenden",
+     "wikidata": "Q175546",
+     "role": "XXI Corps"
+    },
+    {
+     "name": "Alexander McCook",
+     "wikidata": "Q4383537",
+     "role": "XX Corps"
+    },
+    {
+     "name": "Gordon Granger",
+     "wikidata": "Q2895184",
+     "role": "Reserve Corps"
+    }
+   ],
+   "strength": "c. 60,000",
+   "losses": "16,170 (1,657 killed, 9,756 wounded, 4,757 captured or missing)"
+  },
+  {
+   "id": "cs",
+   "name": "Confederate (Army of Tennessee)",
+   "color": "#6b7280",
+   "polity": {
+    "name": "Confederate States of America",
+    "wikidata": "Q81931"
+   },
+   "commanders": [
+    {
+     "name": "Braxton Bragg",
+     "wikidata": "Q380562",
+     "role": "army commander"
+    },
+    {
+     "name": "James Longstreet",
+     "wikidata": "Q311514",
+     "role": "left wing"
+    },
+    {
+     "name": "Leonidas Polk",
+     "wikidata": "Q1368292",
+     "role": "right wing"
+    }
+   ],
+   "strength": "c. 65,000",
+   "losses": "18,454 (2,312 killed, 14,674 wounded, 1,468 captured or missing)"
+  }
+ ],
+ "units": [
+  {
+   "id": "us-wilder",
+   "side": "us",
+   "kind": "cavalry",
+   "label": "Wilder's mounted infantry"
+  },
+  {
+   "id": "us-palmer",
+   "side": "us",
+   "kind": "infantry",
+   "label": "Palmer / Van Cleve"
+  },
+  {
+   "id": "us-baird",
+   "side": "us",
+   "kind": "infantry",
+   "label": "Baird's division"
+  },
+  {
+   "id": "us-brannan",
+   "side": "us",
+   "kind": "infantry",
+   "label": "Brannan's division"
+  },
+  {
+   "id": "us-johnson",
+   "side": "us",
+   "kind": "infantry",
+   "label": "R. Johnson's division"
+  },
+  {
+   "id": "us-reynolds",
+   "side": "us",
+   "kind": "infantry",
+   "label": "Reynolds's division"
+  },
+  {
+   "id": "us-wood",
+   "side": "us",
+   "kind": "infantry",
+   "label": "Wood's division"
+  },
+  {
+   "id": "us-davis",
+   "side": "us",
+   "kind": "infantry",
+   "label": "J. C. Davis's division"
+  },
+  {
+   "id": "us-sheridan",
+   "side": "us",
+   "kind": "infantry",
+   "label": "Sheridan's division"
+  },
+  {
+   "id": "us-horseshoe",
+   "side": "us",
+   "kind": "infantry",
+   "label": "Horseshoe Ridge defenders"
+  },
+  {
+   "id": "us-steedman",
+   "side": "us",
+   "kind": "infantry",
+   "label": "Steedman (Reserve Corps)"
+  },
+  {
+   "id": "us-thomas",
+   "side": "us",
+   "kind": "commander",
+   "label": "George H. Thomas"
+  },
+  {
+   "id": "cs-walker",
+   "side": "cs",
+   "kind": "infantry",
+   "label": "Walker's Reserve Corps"
+  },
+  {
+   "id": "cs-liddell",
+   "side": "cs",
+   "kind": "infantry",
+   "label": "Liddell's division"
+  },
+  {
+   "id": "cs-bjohnson",
+   "side": "cs",
+   "kind": "infantry",
+   "label": "B. R. Johnson's division"
+  },
+  {
+   "id": "cs-forrest",
+   "side": "cs",
+   "kind": "cavalry",
+   "label": "Forrest's cavalry"
+  },
+  {
+   "id": "cs-cheatham",
+   "side": "cs",
+   "kind": "infantry",
+   "label": "Cheatham's division"
+  },
+  {
+   "id": "cs-stewart",
+   "side": "cs",
+   "kind": "infantry",
+   "label": "Stewart's division"
+  },
+  {
+   "id": "cs-breckinridge",
+   "side": "cs",
+   "kind": "infantry",
+   "label": "Breckinridge's division"
+  },
+  {
+   "id": "cs-cleburne",
+   "side": "cs",
+   "kind": "infantry",
+   "label": "Cleburne's division"
+  },
+  {
+   "id": "cs-hindman",
+   "side": "cs",
+   "kind": "infantry",
+   "label": "Hindman's division"
+  },
+  {
+   "id": "cs-hood-column",
+   "side": "cs",
+   "kind": "infantry",
+   "label": "Hood's assault column",
+   "strength": "c. 10,000"
+  },
+  {
+   "id": "cs-preston",
+   "side": "cs",
+   "kind": "infantry",
+   "label": "Preston's division"
+  },
+  {
+   "id": "cs-longstreet",
+   "side": "cs",
+   "kind": "commander",
+   "label": "James Longstreet"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "creek",
+   "kind": "river",
+   "label": "West Chickamauga Creek",
+   "line": [
+    [
+     -85.2762,
+     34.86848
+    ],
+    [
+     -85.27422,
+     34.87216
+    ],
+    [
+     -85.26931,
+     34.86801
+    ],
+    [
+     -85.26807,
+     34.87478
+    ],
+    [
+     -85.26247,
+     34.87655
+    ],
+    [
+     -85.26366,
+     34.88032
+    ],
+    [
+     -85.26882,
+     34.8805
+    ],
+    [
+     -85.26628,
+     34.88292
+    ],
+    [
+     -85.2668,
+     34.88748
+    ],
+    [
+     -85.26425,
+     34.8856
+    ],
+    [
+     -85.26166,
+     34.89018
+    ],
+    [
+     -85.25549,
+     34.88981
+    ],
+    [
+     -85.25286,
+     34.89611
+    ],
+    [
+     -85.25165,
+     34.89181
+    ],
+    [
+     -85.24686,
+     34.88928
+    ],
+    [
+     -85.24005,
+     34.88837
+    ],
+    [
+     -85.2345,
+     34.89378
+    ],
+    [
+     -85.2357,
+     34.89561
+    ],
+    [
+     -85.23887,
+     34.89894
+    ],
+    [
+     -85.23232,
+     34.90272
+    ],
+    [
+     -85.23563,
+     34.90337
+    ],
+    [
+     -85.2375,
+     34.90178
+    ],
+    [
+     -85.24146,
+     34.90572
+    ],
+    [
+     -85.24097,
+     34.90773
+    ],
+    [
+     -85.22941,
+     34.90681
+    ],
+    [
+     -85.21153,
+     34.91641
+    ],
+    [
+     -85.21387,
+     34.9215
+    ],
+    [
+     -85.22587,
+     34.92706
+    ],
+    [
+     -85.21756,
+     34.9301
+    ],
+    [
+     -85.2192,
+     34.93574
+    ],
+    [
+     -85.22457,
+     34.93918
+    ],
+    [
+     -85.22384,
+     34.94129
+    ],
+    [
+     -85.22116,
+     34.94033
+    ],
+    [
+     -85.21863,
+     34.94281
+    ],
+    [
+     -85.22115,
+     34.94516
+    ],
+    [
+     -85.21454,
+     34.9445
+    ],
+    [
+     -85.21208,
+     34.9394
+    ],
+    [
+     -85.20915,
+     34.93951
+    ],
+    [
+     -85.21244,
+     34.94331
+    ],
+    [
+     -85.21031,
+     34.94515
+    ],
+    [
+     -85.21269,
+     34.95046
+    ],
+    [
+     -85.20984,
+     34.95043
+    ],
+    [
+     -85.20935,
+     34.95367
+    ],
+    [
+     -85.21167,
+     34.95573
+    ],
+    [
+     -85.20532,
+     34.95784
+    ],
+    [
+     -85.20619,
+     34.96248
+    ],
+    [
+     -85.20933,
+     34.96312
+    ],
+    [
+     -85.20932,
+     34.96575
+    ]
+   ]
+  },
+  {
+   "id": "lafayette-road",
+   "kind": "road",
+   "label": "LaFayette Road",
+   "line": [
+    [
+     -85.26694,
+     34.88361
+    ],
+    [
+     -85.26176,
+     34.9011
+    ],
+    [
+     -85.26064,
+     34.91766
+    ],
+    [
+     -85.25942,
+     34.93616
+    ],
+    [
+     -85.25878,
+     34.94161
+    ],
+    [
+     -85.25892,
+     34.94818
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "horseshoe",
+   "kind": "hill",
+   "label": "Horseshoe Ridge",
+   "area": [
+    [
+     -85.27051,
+     34.923174
+    ],
+    [
+     -85.2698,
+     34.923333
+    ],
+    [
+     -85.269139,
+     34.9238
+    ],
+    [
+     -85.268571,
+     34.924543
+    ],
+    [
+     -85.268135,
+     34.925512
+    ],
+    [
+     -85.267861,
+     34.92664
+    ],
+    [
+     -85.267768,
+     34.92785
+    ],
+    [
+     -85.267861,
+     34.92906
+    ],
+    [
+     -85.268135,
+     34.930188
+    ],
+    [
+     -85.268571,
+     34.931157
+    ],
+    [
+     -85.269139,
+     34.9319
+    ],
+    [
+     -85.2698,
+     34.932367
+    ],
+    [
+     -85.27051,
+     34.932526
+    ],
+    [
+     -85.27122,
+     34.932367
+    ],
+    [
+     -85.271881,
+     34.9319
+    ],
+    [
+     -85.272449,
+     34.931157
+    ],
+    [
+     -85.272885,
+     34.930188
+    ],
+    [
+     -85.273159,
+     34.92906
+    ],
+    [
+     -85.273252,
+     34.92785
+    ],
+    [
+     -85.273159,
+     34.92664
+    ],
+    [
+     -85.272885,
+     34.925512
+    ],
+    [
+     -85.272449,
+     34.924543
+    ],
+    [
+     -85.271881,
+     34.9238
+    ],
+    [
+     -85.27122,
+     34.923333
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "reed",
+   "kind": "bridge",
+   "label": "Reed's Bridge",
+   "at": [
+    -85.21776,
+    34.92983
+   ]
+  },
+  {
+   "id": "alexander",
+   "kind": "bridge",
+   "label": "Alexander's Bridge",
+   "at": [
+    -85.22965,
+    34.90679
+   ]
+  },
+  {
+   "id": "rossville",
+   "kind": "town",
+   "label": "Rossville",
+   "at": [
+    -85.28603,
+    34.98338
+   ]
+  },
+  {
+   "id": "kelly",
+   "kind": "field",
+   "label": "Kelly field",
+   "area": [
+    [
+     -85.253406,
+     34.930242
+    ],
+    [
+     -85.25351,
+     34.931126
+    ],
+    [
+     -85.253817,
+     34.931951
+    ],
+    [
+     -85.254305,
+     34.932658
+    ],
+    [
+     -85.254941,
+     34.933202
+    ],
+    [
+     -85.255682,
+     34.933543
+    ],
+    [
+     -85.256477,
+     34.933659
+    ],
+    [
+     -85.257272,
+     34.933543
+    ],
+    [
+     -85.258013,
+     34.933202
+    ],
+    [
+     -85.258649,
+     34.932658
+    ],
+    [
+     -85.259137,
+     34.931951
+    ],
+    [
+     -85.259444,
+     34.931126
+    ],
+    [
+     -85.259548,
+     34.930242
+    ],
+    [
+     -85.259444,
+     34.929358
+    ],
+    [
+     -85.259137,
+     34.928533
+    ],
+    [
+     -85.258649,
+     34.927826
+    ],
+    [
+     -85.258013,
+     34.927282
+    ],
+    [
+     -85.257272,
+     34.926941
+    ],
+    [
+     -85.256477,
+     34.926825
+    ],
+    [
+     -85.255682,
+     34.926941
+    ],
+    [
+     -85.254941,
+     34.927282
+    ],
+    [
+     -85.254305,
+     34.927826
+    ],
+    [
+     -85.253817,
+     34.928533
+    ],
+    [
+     -85.25351,
+     34.929358
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "poe",
+   "kind": "field",
+   "label": "Poe field",
+   "area": [
+    [
+     -85.257025,
+     34.923227
+    ],
+    [
+     -85.257111,
+     34.923669
+    ],
+    [
+     -85.257363,
+     34.924081
+    ],
+    [
+     -85.257764,
+     34.924435
+    ],
+    [
+     -85.258287,
+     34.924707
+    ],
+    [
+     -85.258895,
+     34.924877
+    ],
+    [
+     -85.259548,
+     34.924936
+    ],
+    [
+     -85.260201,
+     34.924877
+    ],
+    [
+     -85.260809,
+     34.924707
+    ],
+    [
+     -85.261332,
+     34.924435
+    ],
+    [
+     -85.261733,
+     34.924081
+    ],
+    [
+     -85.261985,
+     34.923669
+    ],
+    [
+     -85.262071,
+     34.923227
+    ],
+    [
+     -85.261985,
+     34.922785
+    ],
+    [
+     -85.261733,
+     34.922373
+    ],
+    [
+     -85.261332,
+     34.922019
+    ],
+    [
+     -85.260809,
+     34.921747
+    ],
+    [
+     -85.260201,
+     34.921577
+    ],
+    [
+     -85.259548,
+     34.921518
+    ],
+    [
+     -85.258895,
+     34.921577
+    ],
+    [
+     -85.258287,
+     34.921747
+    ],
+    [
+     -85.257764,
+     34.922019
+    ],
+    [
+     -85.257363,
+     34.922373
+    ],
+    [
+     -85.257111,
+     34.922785
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "brotherton",
+   "kind": "field",
+   "label": "Brotherton field",
+   "area": [
+    [
+     -85.2556,
+     34.917471
+    ],
+    [
+     -85.255686,
+     34.917913
+    ],
+    [
+     -85.255938,
+     34.918325
+    ],
+    [
+     -85.256339,
+     34.918679
+    ],
+    [
+     -85.256862,
+     34.918951
+    ],
+    [
+     -85.25747,
+     34.919121
+    ],
+    [
+     -85.258123,
+     34.91918
+    ],
+    [
+     -85.258776,
+     34.919121
+    ],
+    [
+     -85.259384,
+     34.918951
+    ],
+    [
+     -85.259907,
+     34.918679
+    ],
+    [
+     -85.260308,
+     34.918325
+    ],
+    [
+     -85.26056,
+     34.917913
+    ],
+    [
+     -85.260646,
+     34.917471
+    ],
+    [
+     -85.26056,
+     34.917029
+    ],
+    [
+     -85.260308,
+     34.916617
+    ],
+    [
+     -85.259907,
+     34.916263
+    ],
+    [
+     -85.259384,
+     34.915991
+    ],
+    [
+     -85.258776,
+     34.915821
+    ],
+    [
+     -85.258123,
+     34.915762
+    ],
+    [
+     -85.25747,
+     34.915821
+    ],
+    [
+     -85.256862,
+     34.915991
+    ],
+    [
+     -85.256339,
+     34.916263
+    ],
+    [
+     -85.255938,
+     34.916617
+    ],
+    [
+     -85.255686,
+     34.917029
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "dyer",
+   "kind": "field",
+   "label": "Dyer field",
+   "area": [
+    [
+     -85.261852,
+     34.919
+    ],
+    [
+     -85.261964,
+     34.919582
+    ],
+    [
+     -85.262292,
+     34.920124
+    ],
+    [
+     -85.262815,
+     34.92059
+    ],
+    [
+     -85.263497,
+     34.920947
+    ],
+    [
+     -85.26429,
+     34.921172
+    ],
+    [
+     -85.265142,
+     34.921248
+    ],
+    [
+     -85.265994,
+     34.921172
+    ],
+    [
+     -85.266787,
+     34.920947
+    ],
+    [
+     -85.267469,
+     34.92059
+    ],
+    [
+     -85.267992,
+     34.920124
+    ],
+    [
+     -85.26832,
+     34.919582
+    ],
+    [
+     -85.268432,
+     34.919
+    ],
+    [
+     -85.26832,
+     34.918418
+    ],
+    [
+     -85.267992,
+     34.917876
+    ],
+    [
+     -85.267469,
+     34.91741
+    ],
+    [
+     -85.266787,
+     34.917053
+    ],
+    [
+     -85.265994,
+     34.916828
+    ],
+    [
+     -85.265142,
+     34.916752
+    ],
+    [
+     -85.26429,
+     34.916828
+    ],
+    [
+     -85.263497,
+     34.917053
+    ],
+    [
+     -85.262815,
+     34.91741
+    ],
+    [
+     -85.262292,
+     34.917876
+    ],
+    [
+     -85.261964,
+     34.918418
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "viniard",
+   "kind": "farm",
+   "label": "Viniard farm",
+   "at": [
+    -85.26176,
+    34.9011
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "jays",
+   "kind": "building",
+   "label": "Jay's Mill",
+   "at": [
+    -85.22875,
+    34.93079
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "glenn",
+   "kind": "building",
+   "label": "Widow Glenn house",
+   "at": [
+    -85.27102,
+    34.90508
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "lgm",
+   "kind": "building",
+   "label": "Lee and Gordon's Mill",
+   "at": [
+    -85.26694,
+    34.88361
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "bridges",
+   "title": "The race for the bridges",
+   "time": "18 September",
+   "narrative": "Bragg swings his army north to turn the Union left, ordering crossings of West Chickamauga Creek at Reed's Bridge, Alexander's Bridge and two fords farther south. At Reed's Bridge Minty's troopers, outnumbered five to one and pressed by Forrest's cavalry, fall back across the creek but cannot destroy the bridge, and Bushrod Johnson's division crosses. At Alexander's Bridge, Wilder's mounted infantry with Spencer repeating rifles hold off a brigade of Liddell's division until Walker simply goes a mile downstream and crosses at Lambert's Ford late in the afternoon.",
+   "positions": {
+    "us-wilder": {
+     "at": [
+      -85.230484,
+      34.910007
+     ],
+     "facing": 170,
+     "width": 320,
+     "depth": 25,
+     "state": "engaged"
+    },
+    "cs-walker": {
+     "at": [
+      -85.227193,
+      34.902812
+     ],
+     "facing": 350,
+     "width": 500,
+     "depth": 30,
+     "state": "engaged"
+    },
+    "cs-bjohnson": {
+     "at": [
+      -85.209645,
+      34.928893
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 30
+    },
+    "cs-forrest": {
+     "at": [
+      -85.210742,
+      34.936087
+     ],
+     "facing": 270,
+     "width": 450,
+     "depth": 25
+    },
+    "us-palmer": {
+     "at": [
+      -85.271613,
+      34.884826
+     ],
+     "facing": 90,
+     "width": 600,
+     "depth": 35
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -85.22965,
+      34.90733
+     ],
+     "text": "Alexander's Bridge held",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      -85.21776,
+      34.93037
+     ],
+     "text": "Reed's Bridge crossed",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1863,
+    "month": 9,
+    "day": 18
+   }
+  },
+  {
+   "id": "night-18",
+   "title": "Dark falls on a half-crossed creek",
+   "time": "Evening, 18 September",
+   "narrative": "Johnson's column reaches Jay's Mill late in the afternoon, where Hood arrives to take command of it, and by dark it has halted in front of Wilder. Walker is across at Lambert's Ford, but his men are strung out along the road behind Johnson. Wilder, worried about his left after Minty's loss of Reed's Bridge, has fallen back to a new blocking position near the Viniard farm. Rosecrans has read the dust clouds rightly and sends Thomas's corps marching through the night behind Crittenden, so that at dawn the Union left is far further north than Bragg believes.",
+   "positions": {
+    "us-wilder": {
+     "at": [
+      -85.259548,
+      34.901463
+     ],
+     "facing": 80,
+     "state": "ready"
+    },
+    "cs-walker": {
+     "at": [
+      -85.233774,
+      34.916302
+     ],
+     "facing": 290,
+     "state": "ready"
+    },
+    "cs-bjohnson": {
+     "at": [
+      -85.251323,
+      34.903712
+     ],
+     "facing": 250
+    },
+    "cs-forrest": {
+     "at": [
+      -85.229935,
+      34.927993
+     ],
+     "facing": 290
+    },
+    "us-baird": {
+     "at": [
+      -85.256806,
+      34.930691
+     ],
+     "facing": 90,
+     "width": 550,
+     "depth": 35
+    },
+    "us-brannan": {
+     "at": [
+      -85.260097,
+      34.940134
+     ],
+     "facing": 90,
+     "width": 550,
+     "depth": 35
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-wilder",
+     "type": "retreat",
+     "path": [
+      [
+       -85.230484,
+       34.910007
+      ],
+      [
+       -85.259548,
+       34.901463
+      ]
+     ]
+    },
+    {
+     "unit": "cs-walker",
+     "type": "advance",
+     "path": [
+      [
+       -85.227193,
+       34.902812
+      ],
+      [
+       -85.233774,
+       34.916302
+      ]
+     ]
+    },
+    {
+     "unit": "cs-bjohnson",
+     "type": "advance",
+     "path": [
+      [
+       -85.209645,
+       34.928893
+      ],
+      [
+       -85.230395,
+       34.928542
+      ],
+      [
+       -85.251323,
+       34.903712
+      ]
+     ]
+    },
+    {
+     "unit": "cs-forrest",
+     "type": "advance",
+     "path": [
+      [
+       -85.210742,
+       34.936087
+      ],
+      [
+       -85.229935,
+       34.927993
+      ]
+     ]
+    },
+    {
+     "unit": "us-baird",
+     "type": "march",
+     "path": [
+      [
+       -85.266677,
+       34.90551
+      ],
+      [
+       -85.256806,
+       34.930691
+      ]
+     ]
+    },
+    {
+     "unit": "us-brannan",
+     "type": "march",
+     "path": [
+      [
+       -85.268871,
+       34.910007
+      ],
+      [
+       -85.260097,
+       34.940134
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -85.22875,
+      34.931509
+     ],
+     "text": "Jay's Mill (position conj.)",
+     "kind": "label",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1863,
+    "month": 9,
+    "day": 18
+   }
+  },
+  {
+   "id": "jays-mill",
+   "title": "Fighting begins at Jay's Mill",
+   "time": "Morning, 19 September",
+   "narrative": "The battle starts almost by accident when Union pickets seeking water meet Forrest's troopers near Jay's Mill. Thomas orders Brannan to destroy what he is told is a single stranded Confederate brigade. Croxton drives back the leading cavalry, but Forrest forms a line of dismounted troopers and calls for help. Walker sends Wilson's brigade against Croxton's right, while Forrest throws his own Dibrell, and then Ector's brigade without Walker's knowledge, against Van Derveer. A small action becomes a standing fight that draws in both armies a division at a time, well to the north of where Bragg had meant to fight.",
+   "positions": {
+    "us-brannan": {
+     "at": [
+      -85.242548,
+      34.936986
+     ],
+     "facing": 125,
+     "width": 700,
+     "depth": 40,
+     "state": "engaged"
+    },
+    "cs-forrest": {
+     "at": [
+      -85.235419,
+      34.933389
+     ],
+     "facing": 305,
+     "width": 600,
+     "depth": 30,
+     "state": "engaged"
+    },
+    "cs-walker": {
+     "at": [
+      -85.240355,
+      34.930691
+     ],
+     "facing": 330,
+     "width": 450,
+     "depth": 35,
+     "state": "engaged"
+    },
+    "us-baird": {
+     "at": [
+      -85.250226,
+      34.933839
+     ],
+     "facing": 100
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-brannan",
+     "type": "attack",
+     "path": [
+      [
+       -85.260097,
+       34.940134
+      ],
+      [
+       -85.242548,
+       34.936986
+      ]
+     ]
+    },
+    {
+     "unit": "cs-walker",
+     "type": "attack",
+     "path": [
+      [
+       -85.233774,
+       34.916302
+      ],
+      [
+       -85.240355,
+       34.930691
+      ]
+     ]
+    },
+    {
+     "unit": "us-baird",
+     "type": "advance",
+     "path": [
+      [
+       -85.256806,
+       34.930691
+      ],
+      [
+       -85.250226,
+       34.933839
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -85.23871,
+      34.935637
+     ],
+     "text": "Forrest dismounts to hold",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1863,
+    "month": 9,
+    "day": 19
+   }
+  },
+  {
+   "id": "liddell",
+   "title": "Liddell breaks Baird's flank",
+   "time": "Mid-morning, 19 September",
+   "narrative": "Baird's division goes in and begins to push Wilson and Ector back, but Bragg answers with Liddell's division, whose brigades under Govan and Walthall smash Baird's exposed right. Scribner's and Starkweather's men break, and even the regulars of King's brigade run through Van Derveer's line. Van Derveer stops the pursuit with a close volley and Croxton returns to throw Liddell's tired men back beyond the Winfrey field. Neither side has yet found a way to win outright.",
+   "positions": {
+    "cs-liddell": {
+     "at": [
+      -85.246387,
+      34.930242
+     ],
+     "facing": 320,
+     "width": 500,
+     "depth": 30,
+     "state": "engaged"
+    },
+    "cs-walker": {
+     "at": [
+      -85.237613,
+      34.932939
+     ],
+     "facing": 300,
+     "width": 380,
+     "depth": 30,
+     "state": "ready"
+    },
+    "us-baird": {
+     "at": [
+      -85.252968,
+      34.933839
+     ],
+     "facing": 110,
+     "state": "wavering"
+    },
+    "us-brannan": {
+     "at": [
+      -85.244742,
+      34.937886
+     ],
+     "width": 650
+    }
+   },
+   "moves": [
+    {
+     "unit": "cs-liddell",
+     "type": "attack",
+     "path": [
+      [
+       -85.239258,
+       34.922597
+      ],
+      [
+       -85.246387,
+       34.930242
+      ]
+     ]
+    },
+    {
+     "unit": "us-baird",
+     "type": "retreat",
+     "path": [
+      [
+       -85.250226,
+       34.933839
+      ],
+      [
+       -85.252968,
+       34.933839
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cheatham",
+   "title": "Bragg feeds in division after division",
+   "time": "From 11:00 a.m., 19 September",
+   "narrative": "Believing Rosecrans is shifting the fight north, Bragg sends Cheatham's five-brigade division in on Liddell's left. Its line overlaps Croxton and drives him back, but Johnson's division of McCook's corps takes his place along the LaFayette Road, and Palmer and Van Cleve arrive from Lee and Gordon's Mill to meet the southern end of the Confederate advance. Brigade by brigade, Cheatham's men run out of ammunition and are relieved, then forced back by fresher Union troops.",
+   "positions": {
+    "cs-cheatham": {
+     "at": [
+      -85.248581,
+      34.927544
+     ],
+     "facing": 270,
+     "width": 1100,
+     "depth": 40,
+     "state": "engaged"
+    },
+    "us-johnson": {
+     "at": [
+      -85.254613,
+      34.930691
+     ],
+     "facing": 90,
+     "width": 600,
+     "depth": 35,
+     "state": "engaged"
+    },
+    "us-palmer": {
+     "at": [
+      -85.255161,
+      34.924396
+     ],
+     "width": 700,
+     "state": "engaged"
+    },
+    "cs-liddell": {
+     "at": [
+      -85.242548,
+      34.93249
+     ],
+     "facing": 300,
+     "width": 450,
+     "state": "ready"
+    },
+    "us-baird": {
+     "at": [
+      -85.254613,
+      34.935637
+     ],
+     "facing": 90,
+     "width": 500,
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "cs-cheatham",
+     "type": "attack",
+     "path": [
+      [
+       -85.238161,
+       34.925295
+      ],
+      [
+       -85.248581,
+       34.927544
+      ]
+     ]
+    },
+    {
+     "unit": "us-johnson",
+     "type": "advance",
+     "path": [
+      [
+       -85.264484,
+       34.915403
+      ],
+      [
+       -85.254613,
+       34.930691
+      ]
+     ]
+    },
+    {
+     "unit": "us-palmer",
+     "type": "advance",
+     "path": [
+      [
+       -85.271613,
+       34.884826
+      ],
+      [
+       -85.255161,
+       34.924396
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "afternoon-19",
+   "title": "Stewart pierces the line at Brotherton Farm",
+   "time": "Noon to dusk, 19 September",
+   "narrative": "Stewart, brought up from Thedford Ford, attacks on his own authority and punches into the Brotherton and Dyer fields, routing Van Cleve's division before his own thin line is forced back east of the road. Around two o'clock Bushrod Johnson's division meets Davis's coming up from Crawfish Springs; Fulton's brigade breaks through to the Brotherton field, but Gregg's is stopped by Wilder's brigade at the Viniard farm. At sunset Cleburne's fresh division strikes Thomas's line in the north in confused twilight fighting and keeps the Winfrey field, while Longstreet is on his way.",
+   "positions": {
+    "cs-stewart": {
+     "at": [
+      -85.258452,
+      34.91945
+     ],
+     "facing": 270,
+     "width": 800,
+     "depth": 40,
+     "state": "engaged"
+    },
+    "cs-bjohnson": {
+     "at": [
+      -85.256258,
+      34.905061
+     ],
+     "facing": 270,
+     "width": 600,
+     "depth": 35,
+     "state": "engaged"
+    },
+    "us-davis": {
+     "at": [
+      -85.261742,
+      34.906859
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 30,
+     "state": "engaged"
+    },
+    "us-wilder": {
+     "at": [
+      -85.263936,
+      34.900564
+     ],
+     "facing": 90,
+     "state": "engaged"
+    },
+    "us-palmer": {
+     "at": [
+      -85.263387,
+      34.922148
+     ],
+     "state": "wavering"
+    },
+    "cs-cheatham": {
+     "at": [
+      -85.243645,
+      34.927094
+     ],
+     "width": 900,
+     "state": "ready"
+    },
+    "cs-cleburne": {
+     "at": [
+      -85.248581,
+      34.93159
+     ],
+     "facing": 270,
+     "width": 600,
+     "depth": 35,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "cs-stewart",
+     "type": "attack",
+     "path": [
+      [
+       -85.239258,
+       34.919899
+      ],
+      [
+       -85.258452,
+       34.91945
+      ]
+     ]
+    },
+    {
+     "unit": "cs-bjohnson",
+     "type": "attack",
+     "path": [
+      [
+       -85.251323,
+       34.903712
+      ],
+      [
+       -85.256258,
+       34.905061
+      ]
+     ]
+    },
+    {
+     "unit": "us-davis",
+     "type": "advance",
+     "path": [
+      [
+       -85.275452,
+       34.884826
+      ],
+      [
+       -85.261742,
+       34.906859
+      ]
+     ]
+    },
+    {
+     "unit": "cs-cleburne",
+     "type": "attack",
+     "path": [
+      [
+       -85.238161,
+       34.930691
+      ],
+      [
+       -85.248581,
+       34.93159
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -85.259324,
+      34.9182
+     ],
+     "text": "Brotherton Farm",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      -85.26176,
+      34.90164
+     ],
+     "text": "Viniard farm",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "breastworks",
+   "title": "Thomas's breastworks and the late attack",
+   "time": "9:30 a.m., 20 September",
+   "narrative": "Bragg meant the right wing to open at dawn a chain of attacks rippling leftward along the Confederate line, to drive the Union army south, away from its roads out through Rossville Gap and McFarland's Gap. The orders went astray and the assault comes about four hours late; in that time Thomas's men have felled trees and built log breastworks around Kelly field. Breckinridge reaches the end of the line and swings south across the LaFayette Road, while Cleburne's division breaks itself against the barricades. Helm falls mortally wounded, and Van Derveer's counterattack stops Stovall.",
+   "positions": {
+    "us-baird": {
+     "at": [
+      -85.256258,
+      34.935188
+     ],
+     "facing": 60,
+     "width": 420,
+     "state": "engaged"
+    },
+    "us-johnson": {
+     "at": [
+      -85.253297,
+      34.931141
+     ],
+     "width": 420
+    },
+    "us-palmer": {
+     "at": [
+      -85.253735,
+      34.927094
+     ],
+     "facing": 100,
+     "width": 420,
+     "state": "ready"
+    },
+    "us-reynolds": {
+     "at": [
+      -85.258123,
+      34.926195
+     ],
+     "facing": 135,
+     "width": 380,
+     "depth": 35
+    },
+    "us-brannan": {
+     "at": [
+      -85.262619,
+      34.922777
+     ],
+     "facing": 90,
+     "width": 420,
+     "depth": 35
+    },
+    "us-wood": {
+     "at": [
+      -85.261852,
+      34.917651
+     ],
+     "facing": 90,
+     "width": 420,
+     "depth": 35
+    },
+    "us-davis": {
+     "at": [
+      -85.262619,
+      34.913154
+     ],
+     "width": 420
+    },
+    "us-sheridan": {
+     "at": [
+      -85.264484,
+      34.908658
+     ],
+     "facing": 90,
+     "width": 420,
+     "depth": 30
+    },
+    "us-wilder": {
+     "at": [
+      -85.269419,
+      34.90596
+     ],
+     "width": 300,
+     "state": "ready"
+    },
+    "cs-breckinridge": {
+     "at": [
+      -85.258452,
+      34.938335
+     ],
+     "facing": 190,
+     "width": 500,
+     "depth": 30,
+     "state": "engaged"
+    },
+    "cs-cleburne": {
+     "at": [
+      -85.249677,
+      34.931141
+     ]
+    },
+    "cs-cheatham": {
+     "at": [
+      -85.241451,
+      34.927094
+     ],
+     "width": 700
+    },
+    "cs-stewart": {
+     "at": [
+      -85.249677,
+      34.923047
+     ],
+     "width": 600,
+     "state": "ready"
+    },
+    "cs-hindman": {
+     "at": [
+      -85.246935,
+      34.910007
+     ],
+     "facing": 270,
+     "width": 600,
+     "depth": 35,
+     "state": "ready",
+     "frame": true
+    },
+    "cs-bjohnson": {
+     "at": [
+      -85.245839,
+      34.917651
+     ],
+     "width": 500,
+     "state": "ready"
+    },
+    "cs-walker": {
+     "at": [
+      -85.242548,
+      34.936087
+     ],
+     "facing": 270,
+     "width": 400
+    },
+    "us-thomas": {
+     "with": "us-baird"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-palmer",
+     "type": "march",
+     "path": [
+      [
+       -85.263387,
+       34.922148
+      ],
+      [
+       -85.253735,
+       34.927094
+      ]
+     ]
+    },
+    {
+     "unit": "us-brannan",
+     "type": "march",
+     "path": [
+      [
+       -85.244742,
+       34.937886
+      ],
+      [
+       -85.262619,
+       34.922777
+      ]
+     ]
+    },
+    {
+     "unit": "us-davis",
+     "type": "march",
+     "path": [
+      [
+       -85.261742,
+       34.906859
+      ],
+      [
+       -85.262619,
+       34.913154
+      ]
+     ]
+    },
+    {
+     "unit": "cs-breckinridge",
+     "type": "attack",
+     "path": [
+      [
+       -85.245839,
+       34.940584
+      ],
+      [
+       -85.258452,
+       34.938335
+      ]
+     ]
+    },
+    {
+     "unit": "cs-cleburne",
+     "type": "attack",
+     "path": [
+      [
+       -85.248581,
+       34.93159
+      ],
+      [
+       -85.249677,
+       34.931141
+      ]
+     ]
+    },
+    {
+     "unit": "cs-bjohnson",
+     "type": "march",
+     "path": [
+      [
+       -85.256258,
+       34.905061
+      ],
+      [
+       -85.245839,
+       34.917651
+      ]
+     ]
+    },
+    {
+     "unit": "cs-walker",
+     "type": "march",
+     "path": [
+      [
+       -85.237613,
+       34.932939
+      ],
+      [
+       -85.242548,
+       34.936087
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -85.251323,
+      34.929342
+     ],
+     "text": "Log breastworks, Kelly field",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1863,
+    "month": 9,
+    "day": 20
+   }
+  },
+  {
+   "id": "wood-order",
+   "title": "A garbled order opens a gap",
+   "time": "Late morning, 20 September",
+   "narrative": "Stewart, answering Bragg's order for a general advance without waiting for Longstreet, charges across Poe field and briefly shoves in Brannan's right before being driven back. At the same hour Rosecrans, believing Brannan has already left the line, has an aide order Wood to close up on Reynolds and support him. Wood cannot close up with Brannan in the way, so he obeys the second half and marches his division out of the line, leaving a division-wide hole at Brotherton.",
+   "positions": {
+    "cs-stewart": {
+     "at": [
+      -85.256806,
+      34.921968
+     ],
+     "facing": 285,
+     "width": 500,
+     "state": "engaged"
+    },
+    "cs-breckinridge": {
+     "at": [
+      -85.249129,
+      34.940584
+     ],
+     "facing": 250,
+     "width": 450,
+     "state": "wavering"
+    },
+    "us-wood": {
+     "at": [
+      -85.266677,
+      34.924846
+     ],
+     "facing": 0
+    }
+   },
+   "moves": [
+    {
+     "unit": "cs-stewart",
+     "type": "attack",
+     "path": [
+      [
+       -85.249677,
+       34.923047
+      ],
+      [
+       -85.256806,
+       34.921968
+      ]
+     ]
+    },
+    {
+     "unit": "cs-breckinridge",
+     "type": "retreat",
+     "path": [
+      [
+       -85.258452,
+       34.938335
+      ],
+      [
+       -85.249129,
+       34.940584
+      ]
+     ]
+    },
+    {
+     "unit": "us-wood",
+     "type": "march",
+     "path": [
+      [
+       -85.261852,
+       34.917651
+      ],
+      [
+       -85.266129,
+       34.919
+      ],
+      [
+       -85.266677,
+       34.924846
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -85.261194,
+      34.917651
+     ],
+     "text": "Gap where Wood stood",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "longstreet",
+   "title": "Longstreet's column drives through",
+   "time": "11:10 a.m., 20 September",
+   "narrative": "Longstreet has packed three divisions, about ten thousand men, into a narrow column of five lines under Hood, with Bushrod Johnson's division in front on the Brotherton road. At 11:10 it steps off and by coincidence hits precisely where Wood's division is pulling out. Fulton's brigade pours through the gap while McNair's pushes past Connell. Hindman's division attacks the Union line to the south, where Davis and Sheridan resist harder. Historians differ on the column: Harold Knudsen and Jeffry Wert see deliberate design, while William Glenn Robertson calls it happenstance.",
+   "positions": {
+    "cs-hood-column": {
+     "at": [
+      -85.261742,
+      34.917921
+     ],
+     "facing": 270,
+     "width": 650,
+     "depth": 150,
+     "strength_n": 10000,
+     "state": "engaged",
+     "frame": true
+    },
+    "cs-hindman": {
+     "at": [
+      -85.259,
+      34.910456
+     ],
+     "state": "engaged"
+    },
+    "us-davis": {
+     "at": [
+      -85.263387,
+      34.912705
+     ],
+     "state": "wavering"
+    },
+    "us-wood": {
+     "at": [
+      -85.266677,
+      34.925295
+     ],
+     "state": "ready"
+    },
+    "cs-longstreet": {
+     "with": "cs-hood-column"
+    }
+   },
+   "moves": [
+    {
+     "unit": "cs-hood-column",
+     "type": "attack",
+     "path": [
+      [
+       -85.244742,
+       34.917651
+      ],
+      [
+       -85.261742,
+       34.917921
+      ]
+     ]
+    },
+    {
+     "unit": "cs-hindman",
+     "type": "attack",
+     "path": [
+      [
+       -85.246935,
+       34.910007
+      ],
+      [
+       -85.259,
+       34.910456
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -85.267994,
+      34.920079
+     ],
+     "text": "Dyer field batteries taken",
+     "kind": "capture"
+    }
+   ]
+  },
+  {
+   "id": "collapse",
+   "title": "The Union right collapses",
+   "time": "Midday, 20 September",
+   "narrative": "With the line breached, Davis's and Sheridan's divisions and parts of Negley's and Van Cleve's give way. Lytle is killed holding a ridge near the Widow Glenn house, and Wilder, about to strike Hood's flank with his Spencers, is delayed by an excited Assistant Secretary of War who demands an escort to Chattanooga. Rosecrans, Crittenden and McCook are swept along the road to McFarland's Gap and Chattanooga. Hood falls with a ruinous thigh wound, but the army's right has ceased to exist.",
+   "positions": {
+    "us-davis": {
+     "at": [
+      -85.284226,
+      34.915403
+     ],
+     "facing": 270,
+     "state": "routed",
+     "frame": false
+    },
+    "us-sheridan": {
+     "at": [
+      -85.283129,
+      34.907309
+     ],
+     "facing": 270,
+     "state": "routed",
+     "frame": false
+    },
+    "us-wilder": {
+     "at": [
+      -85.279839,
+      34.903712
+     ],
+     "facing": 270
+    },
+    "us-wood": {
+     "at": [
+      -85.270516,
+      34.924846
+     ]
+    },
+    "cs-hindman": {
+     "at": [
+      -85.266677,
+      34.909107
+     ]
+    },
+    "cs-hood-column": {
+     "at": [
+      -85.267226,
+      34.91954
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-davis",
+     "type": "rout",
+     "path": [
+      [
+       -85.263387,
+       34.912705
+      ],
+      [
+       -85.284226,
+       34.915403
+      ]
+     ]
+    },
+    {
+     "unit": "us-sheridan",
+     "type": "rout",
+     "path": [
+      [
+       -85.264484,
+       34.908658
+      ],
+      [
+       -85.283129,
+       34.907309
+      ]
+     ]
+    },
+    {
+     "unit": "us-wilder",
+     "type": "retreat",
+     "path": [
+      [
+       -85.269419,
+       34.90596
+      ],
+      [
+       -85.279839,
+       34.903712
+      ]
+     ]
+    },
+    {
+     "unit": "us-wood",
+     "type": "retreat",
+     "path": [
+      [
+       -85.266677,
+       34.925295
+      ],
+      [
+       -85.270516,
+       34.924846
+      ]
+     ]
+    },
+    {
+     "unit": "cs-hindman",
+     "type": "pursuit",
+     "path": [
+      [
+       -85.259,
+       34.910456
+      ],
+      [
+       -85.266677,
+       34.909107
+      ]
+     ]
+    },
+    {
+     "unit": "cs-hood-column",
+     "type": "pursuit",
+     "path": [
+      [
+       -85.261742,
+       34.917921
+      ],
+      [
+       -85.267226,
+       34.91954
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -85.300678,
+      34.927094
+     ],
+     "text": "To McFarland's Gap (conj.)",
+     "kind": "label",
+     "conjectural": true
+    },
+    {
+     "at": [
+      -85.269419,
+      34.910456
+     ],
+     "text": "Lytle killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "snodgrass",
+   "title": "Thomas makes a stand on Horseshoe Ridge",
+   "time": "From 1:00 p.m., 20 September",
+   "narrative": "Harker's brigade falls back to Snodgrass Hill and finds good ground. Brannan arrives about noon and rallies men round the 82nd Indiana, and the 21st Ohio with its five-shot Colt rifles saves the right of the line from Kershaw's South Carolinians. Scattered regiments make breastworks of fallen timber and beat off repeated attacks by Kershaw and Humphreys. Meanwhile Thomas still holds Kelly field to the north-east, so two Union positions stand while the rest of the army runs.",
+   "positions": {
+    "us-horseshoe": {
+     "at": [
+      -85.269419,
+      34.927544
+     ],
+     "facing": 160,
+     "width": 550,
+     "depth": 40,
+     "state": "engaged"
+    },
+    "us-thomas": {
+     "with": "us-horseshoe"
+    },
+    "cs-hood-column": {
+     "at": [
+      -85.265581,
+      34.922148
+     ],
+     "facing": 330,
+     "width": 550,
+     "depth": 80
+    },
+    "cs-bjohnson": {
+     "at": [
+      -85.27271,
+      34.919899
+     ],
+     "facing": 10
+    },
+    "us-brannan": {
+     "at": [
+      -85.268871,
+      34.93159
+     ],
+     "facing": 160,
+     "state": "ready"
+    },
+    "us-wood": {
+     "at": [
+      -85.273258,
+      34.93249
+     ],
+     "facing": 160
+    }
+   },
+   "moves": [
+    {
+     "unit": "cs-hood-column",
+     "type": "attack",
+     "path": [
+      [
+       -85.267226,
+       34.91954
+      ],
+      [
+       -85.265581,
+       34.922148
+      ]
+     ]
+    },
+    {
+     "unit": "cs-bjohnson",
+     "type": "advance",
+     "path": [
+      [
+       -85.245839,
+       34.917651
+      ],
+      [
+       -85.27271,
+       34.919899
+      ]
+     ]
+    },
+    {
+     "unit": "us-brannan",
+     "type": "retreat",
+     "path": [
+      [
+       -85.262619,
+       34.922777
+      ],
+      [
+       -85.268871,
+       34.93159
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -85.270516,
+      34.927858
+     ],
+     "text": "Snodgrass Hill",
+     "kind": "label"
+    },
+    {
+     "at": [
+      -85.268871,
+      34.930331
+     ],
+     "text": "21st Ohio fires 43,550 rounds",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "steedman",
+   "title": "Granger sends Steedman; Preston is committed",
+   "time": "Afternoon, 20 September",
+   "narrative": "Granger, impatient at McAfee's Church, sends Steedman's two brigades south without orders. Harassed by Forrest's dismounted cavalry on the way, they arrive just as Bushrod Johnson attacks the western end of the ridge; Steedman is thrown into Johnson's path on the run, and Van Derveer shifts across from Kelly field to help. Longstreet asks Bragg for troops from the stalled right wing, but Bragg refuses, saying there is not a man there with any fight in him. Longstreet at last commits his own reserve, Preston's division, which assaults the ridge from about 4:30 p.m.",
+   "positions": {
+    "us-steedman": {
+     "at": [
+      -85.274903,
+      34.927993
+     ],
+     "facing": 170,
+     "width": 450,
+     "depth": 35,
+     "state": "engaged",
+     "frame": true
+    },
+    "cs-bjohnson": {
+     "at": [
+      -85.274903,
+      34.924396
+     ],
+     "facing": 0,
+     "state": "engaged"
+    },
+    "cs-preston": {
+     "at": [
+      -85.262839,
+      34.923047
+     ],
+     "facing": 320,
+     "width": 500,
+     "depth": 35,
+     "state": "engaged",
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-steedman",
+     "type": "march",
+     "path": [
+      [
+       -85.277645,
+       34.960369
+      ],
+      [
+       -85.279839,
+       34.94598
+      ],
+      [
+       -85.274903,
+       34.927993
+      ]
+     ]
+    },
+    {
+     "unit": "cs-bjohnson",
+     "type": "attack",
+     "path": [
+      [
+       -85.27271,
+       34.919899
+      ],
+      [
+       -85.274903,
+       34.924396
+      ]
+     ]
+    },
+    {
+     "unit": "cs-preston",
+     "type": "attack",
+     "path": [
+      [
+       -85.253516,
+       34.917201
+      ],
+      [
+       -85.262839,
+       34.923047
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -85.275452,
+      34.948678
+     ],
+     "text": "Steedman marches south",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "withdrawal",
+   "title": "Night withdrawal to Rossville",
+   "time": "Late afternoon and night, 20 September",
+   "narrative": "Ordered by Rosecrans to take command of the army and fall back, Thomas begins a general retreat. Reynolds and Palmer leave Kelly field first; as the Confederates press forward again, Johnson's division gets away relatively unscathed, but Baird loses many men as prisoners. Granger leaves the ridge soon after Thomas, so no one coordinates the retirement there; Steedman, Brannan and Wood slip away north. The 22nd Michigan, 89th Ohio and 21st Ohio, short of ammunition and ordered to use the bayonet, are surrounded by Preston and surrender. After dark Thomas reaches Rossville Gap, while the Confederates camp on the field, unaware that the Union army has slipped from their grasp.",
+   "positions": {
+    "us-reynolds": {
+     "at": [
+      -85.276549,
+      34.944181
+     ],
+     "facing": 0,
+     "state": "ready"
+    },
+    "us-palmer": {
+     "at": [
+      -85.279839,
+      34.941033
+     ],
+     "facing": 0
+    },
+    "us-johnson": {
+     "at": [
+      -85.274355,
+      34.947778
+     ],
+     "facing": 0,
+     "state": "ready"
+    },
+    "us-baird": {
+     "at": [
+      -85.269968,
+      34.951376
+     ],
+     "facing": 0,
+     "state": "ready"
+    },
+    "us-steedman": {
+     "at": [
+      -85.283129,
+      34.942382
+     ],
+     "facing": 0,
+     "state": "ready"
+    },
+    "us-brannan": {
+     "at": [
+      -85.284226,
+      34.936087
+     ],
+     "facing": 0
+    },
+    "us-wood": {
+     "at": [
+      -85.287516,
+      34.934288
+     ],
+     "facing": 0
+    },
+    "us-horseshoe": {
+     "state": "captured",
+     "by": "cs"
+    },
+    "cs-preston": {
+     "at": [
+      -85.267774,
+      34.924396
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-reynolds",
+     "type": "retreat",
+     "path": [
+      [
+       -85.258123,
+       34.926195
+      ],
+      [
+       -85.276549,
+       34.944181
+      ]
+     ]
+    },
+    {
+     "unit": "us-palmer",
+     "type": "retreat",
+     "path": [
+      [
+       -85.253735,
+       34.927094
+      ],
+      [
+       -85.279839,
+       34.941033
+      ]
+     ]
+    },
+    {
+     "unit": "us-johnson",
+     "type": "retreat",
+     "path": [
+      [
+       -85.253297,
+       34.931141
+      ],
+      [
+       -85.274355,
+       34.947778
+      ]
+     ]
+    },
+    {
+     "unit": "us-baird",
+     "type": "retreat",
+     "path": [
+      [
+       -85.256258,
+       34.935188
+      ],
+      [
+       -85.269968,
+       34.951376
+      ]
+     ]
+    },
+    {
+     "unit": "us-steedman",
+     "type": "retreat",
+     "path": [
+      [
+       -85.274903,
+       34.927993
+      ],
+      [
+       -85.283129,
+       34.942382
+      ]
+     ]
+    },
+    {
+     "unit": "us-brannan",
+     "type": "retreat",
+     "path": [
+      [
+       -85.268871,
+       34.93159
+      ],
+      [
+       -85.284226,
+       34.936087
+      ]
+     ]
+    },
+    {
+     "unit": "us-wood",
+     "type": "retreat",
+     "path": [
+      [
+       -85.273258,
+       34.93249
+      ],
+      [
+       -85.287516,
+       34.934288
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -85.285323,
+      34.981952
+     ],
+     "text": "Rossville Gap, on to Chattanooga",
+     "kind": "label"
+    }
+   ]
+  }
+ ]
+}

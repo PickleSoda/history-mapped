@@ -1,0 +1,13 @@
+---
+wikidata: Q17550
+name: California Gold Rush
+---
+The California gold rush was the mass movement of gold-seekers into California between 1848 and 1855. It began on 24 January 1848, when James Marshall noticed gold in the tailrace of a sawmill he was building for John Sutter at Coloma, on the American River in the Sierra Nevada foothills. About 300,000 people eventually came, from the rest of the United States and from virtually every continent, and the rush has been called the first world-class gold rush.
+
+California had only recently been conquered from Mexico. The Treaty of Cahuenga ended the fighting there in January 1847, and the Treaty of Guadalupe Hidalgo, ratified in 1848, transferred it from Mexico to the United States. Sutter tried to keep the find quiet, but the news leaked, and by March the San Francisco merchant and newspaper publisher Samuel Brannan had confirmed it, walking the streets with a vial of gold. The New York Herald reported it in August, and on 5 December 1848 President James K. Polk confirmed it to Congress.
+
+The first arrivals were nearby: Californians, Oregonians who came south on the Siskiyou Trail, people from the Hawaiian Islands, and several thousand Latin Americans from Mexico, Peru and Chile. About 6,000 had come by the end of 1848. In 1849, the year that gave the forty-niners their name, perhaps 90,000 arrived, about half by land and half by sea. Sea travellers went round Cape Horn, a voyage of four to five months, or crossed the isthmus of Panama or Nicaragua. Overland travellers followed the California Trail from the Missouri frontier. Chinese, Europeans, Australians and others followed.
+
+The rush transformed California, which had never been a formal territory. San Francisco grew from about a thousand people in 1848 to some 25,000 full-time residents by 1850, and California was admitted as a state that September under the Compromise of 1850. Mining shifted from pans to sluices, river diversions and hydraulic methods, and merchants made far more money than miners. The money also stimulated the wider American economy.
+
+The costs were heavy. Native Californians lost food sources and land to mining and settlement, and suffered starvation, disease and violence, including the 1852 Bridge Gulch massacre, in which more than 150 Wintu were killed by the usual count (descendants say 500 to 600). The historian Benjamin Madley estimates that at least 9,400 to 16,000 California Indians were killed by non-Indians between 1846 and 1873, mostly in more than 370 massacres. The routes in the map story are reconstructions through named places rather than surveyed tracks.

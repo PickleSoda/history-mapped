@@ -1,0 +1,3629 @@
+{
+ "schema": 3,
+ "slug": "taiping-rebellion",
+ "kind": "war",
+ "entity": {
+  "name": "Taiping Rebellion",
+  "wikidata": "Q192408"
+ },
+ "title": "Taiping Rebellion, 1850-1864",
+ "date_label": "1850–1864",
+ "year": 1850,
+ "period": {
+  "start": {
+   "year": 1850,
+   "month": 12
+  },
+  "end": {
+   "year": 1864,
+   "month": 10
+  }
+ },
+ "camera": {
+  "center": [
+   113.5,
+   31.0
+  ],
+  "zoom": 4.6
+ },
+ "intro": "The Taiping Rebellion was a civil war in Qing China, fought from 1850 to 1864 between the dynasty and the\n        Taiping Heavenly Kingdom, founded by Hong Xiuquan, a Hakka who after a series of visions proclaimed himself the\n        younger brother of Jesus. A syncretic Christian movement from Guangxi\n        grew into an army that marched north along the Xiang valley, took the Yangtze cities down to Nanjing in 1853, and\n        governed a state of nearly thirty million people at its height. It sent an army north that turned toward Tianjin\n        instead of storming Beijing and was destroyed, tore itself apart in 1856, and was ground down by provincial armies\n        raised by Zeng Guofan and his colleagues. The most widely cited estimates put the dead at twenty to thirty\n        million, and some analysts claim as many as a hundred million; either way it was the deadliest civil war in\n        history. This replay follows the advance from Guangxi to Nanjing, the northern expedition, and the collapse.",
+ "outcome": "Qing victory. Nanjing fell in July 1864, ending the Taiping regime; remnant armies fought on, the last wiped out in 1871, and the victory came at great cost to the dynasty's economy and political stability.",
+ "uncertainty": "Every march line is a reconstruction joining the cities named in the sources; the sources give no day-by-day\n        track, and the Northern Expedition's turns in Shanxi and Zhili and its destruction site are drawn from the order\n        of the account, not from a known route; the source says only that the army marched towards Tianjin, so its\n        farthest point is placed at the city. The Taiping territory hulls are approximate drawings, not borders. With\n        no reliable census the death toll is speculative: the most widely cited estimates are 20 to 30 million, and some\n        analysts claim up to 100 million. The main Wikipedia article places the fall of Hangzhou both in March 1860 and\n        on 31 December 1861, which this story follows as two separate events, and dates the Taiping capture of Anqing to\n        February 1853, where the Battle of Anqing article says June 1853. Fan County and the Pukou and Chuzhou points are\n        approximate.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Taiping marches (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#ef4444",
+   "label": "Taiping-held land (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Qing and allied forces",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Taiping Rebellion - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Taiping_Rebellion",
+   "kind": "web"
+  },
+  {
+   "title": "Northern Expedition (Taiping Rebellion) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Northern_Expedition_(Taiping_Rebellion)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Anqing - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Anqing",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "taiping",
+   "name": "Taiping Heavenly Kingdom",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Taiping Heavenly Kingdom",
+    "wikidata": "Q3486676"
+   }
+  },
+  {
+   "id": "qing",
+   "name": "Qing dynasty and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Qing dynasty",
+    "wikidata": "Q8733"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "taiping",
+   "side": "taiping",
+   "kind": "army",
+   "label": "Taiping main host"
+  },
+  {
+   "id": "north",
+   "side": "taiping",
+   "kind": "army",
+   "label": "Northern Expedition"
+  },
+  {
+   "id": "shi-dakai",
+   "side": "taiping",
+   "kind": "army",
+   "label": "Shi Dakai's western army"
+  },
+  {
+   "id": "qing-south",
+   "side": "qing",
+   "kind": "army",
+   "label": "Qing garrisons"
+  },
+  {
+   "id": "xiang",
+   "side": "qing",
+   "kind": "army",
+   "label": "Xiang Army"
+  },
+  {
+   "id": "eva",
+   "side": "qing",
+   "kind": "army",
+   "label": "Ever Victorious Army"
+  }
+ ],
+ "features": [
+  {
+   "id": "jintian",
+   "kind": "town",
+   "label": "Jintian (Guiping)",
+   "at": [
+    110.07,
+    23.39
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guiping"
+   }
+  },
+  {
+   "id": "changsha",
+   "kind": "city",
+   "label": "Changsha",
+   "at": [
+    112.97,
+    28.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Changsha"
+   }
+  },
+  {
+   "id": "yueyang",
+   "kind": "city",
+   "label": "Yuezhou",
+   "at": [
+    113.12,
+    29.36
+   ],
+   "active": false,
+   "entity": {
+    "name": "Yueyang"
+   }
+  },
+  {
+   "id": "wuhan",
+   "kind": "city",
+   "label": "Wuchang",
+   "at": [
+    114.29,
+    30.58
+   ],
+   "active": false,
+   "entity": {
+    "name": "Wuhan",
+    "wikidata": "Q11746"
+   }
+  },
+  {
+   "id": "anqing",
+   "kind": "city",
+   "label": "Anqing",
+   "at": [
+    117.05,
+    30.53
+   ],
+   "active": false,
+   "entity": {
+    "name": "Anqing"
+   }
+  },
+  {
+   "id": "nanjing-c",
+   "kind": "city",
+   "label": "Nanjing (Tianjing)",
+   "at": [
+    118.78,
+    32.04
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nanjing",
+    "wikidata": "Q16666"
+   }
+  },
+  {
+   "id": "huaiqing-c",
+   "kind": "city",
+   "label": "Huaiqing",
+   "at": [
+    112.94,
+    35.1
+   ],
+   "active": false,
+   "entity": {
+    "name": "Huaiqing"
+   }
+  },
+  {
+   "id": "tianjin",
+   "kind": "port",
+   "label": "Tianjin",
+   "at": [
+    117.2,
+    39.08
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tianjin"
+   }
+  },
+  {
+   "id": "beijing",
+   "kind": "city",
+   "label": "Beijing",
+   "at": [
+    116.4,
+    39.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Beijing",
+    "wikidata": "Q956"
+   }
+  },
+  {
+   "id": "jiujiang",
+   "kind": "city",
+   "label": "Jiujiang",
+   "at": [
+    115.95,
+    29.67
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jiujiang"
+   }
+  },
+  {
+   "id": "suzhou",
+   "kind": "city",
+   "label": "Suzhou",
+   "at": [
+    120.62,
+    31.31
+   ],
+   "active": false,
+   "entity": {
+    "name": "Suzhou"
+   }
+  },
+  {
+   "id": "hangzhou",
+   "kind": "city",
+   "label": "Hangzhou",
+   "at": [
+    120.21,
+    30.25
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hangzhou",
+    "wikidata": "Q4970"
+   }
+  },
+  {
+   "id": "shanghai",
+   "kind": "port",
+   "label": "Shanghai",
+   "at": [
+    121.47,
+    31.23
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shanghai",
+    "wikidata": "Q8686"
+   }
+  },
+  {
+   "id": "ningbo",
+   "kind": "port",
+   "label": "Ningbo",
+   "at": [
+    121.55,
+    29.87
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ningbo"
+   }
+  },
+  {
+   "id": "march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Taiping march Guangxi to Nanjing, 1851-53",
+   "line": [
+    [
+     110.07,
+     23.39
+    ],
+    [
+     110.2194,
+     23.6568
+    ],
+    [
+     110.3694,
+     23.9235
+    ],
+    [
+     110.52,
+     24.19
+    ],
+    [
+     110.6106,
+     24.4801
+    ],
+    [
+     110.7016,
+     24.7702
+    ],
+    [
+     110.793,
+     25.0603
+    ],
+    [
+     110.8849,
+     25.3502
+    ],
+    [
+     110.9772,
+     25.6401
+    ],
+    [
+     111.07,
+     25.93
+    ],
+    [
+     111.294,
+     26.1847
+    ],
+    [
+     111.519,
+     26.4391
+    ],
+    [
+     111.745,
+     26.6931
+    ],
+    [
+     111.972,
+     26.9467
+    ],
+    [
+     112.2,
+     27.2
+    ],
+    [
+     112.3912,
+     27.4504
+    ],
+    [
+     112.5832,
+     27.7005
+    ],
+    [
+     112.7762,
+     27.9504
+    ],
+    [
+     112.97,
+     28.2
+    ],
+    [
+     113.0072,
+     28.49
+    ],
+    [
+     113.0446,
+     28.78
+    ],
+    [
+     113.0822,
+     29.07
+    ],
+    [
+     113.12,
+     29.36
+    ],
+    [
+     113.3517,
+     29.6048
+    ],
+    [
+     113.5846,
+     29.8492
+    ],
+    [
+     113.8185,
+     30.0932
+    ],
+    [
+     114.0537,
+     30.3368
+    ],
+    [
+     114.29,
+     30.58
+    ],
+    [
+     114.6245,
+     30.3997
+    ],
+    [
+     114.9577,
+     30.2185
+    ],
+    [
+     115.2897,
+     30.0365
+    ],
+    [
+     115.6204,
+     29.8537
+    ],
+    [
+     115.95,
+     29.67
+    ],
+    [
+     116.2232,
+     29.8859
+    ],
+    [
+     116.4976,
+     30.1011
+    ],
+    [
+     116.7732,
+     30.3159
+    ],
+    [
+     117.05,
+     30.53
+    ],
+    [
+     117.2857,
+     30.7731
+    ],
+    [
+     117.5226,
+     31.0159
+    ],
+    [
+     117.7607,
+     31.2582
+    ],
+    [
+     118.0,
+     31.5
+    ],
+    [
+     118.259,
+     31.6805
+    ],
+    [
+     118.519,
+     31.8605
+    ],
+    [
+     118.78,
+     32.04
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "north-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Northern Expedition, 1853-55",
+   "line": [
+    [
+     119.41,
+     32.4
+    ],
+    [
+     119.0645,
+     32.2605
+    ],
+    [
+     118.72,
+     32.12
+    ],
+    [
+     118.5102,
+     32.2102
+    ],
+    [
+     118.3,
+     32.3
+    ],
+    [
+     117.9769,
+     32.4763
+    ],
+    [
+     117.6525,
+     32.6517
+    ],
+    [
+     117.3269,
+     32.8263
+    ],
+    [
+     117.0,
+     33.0
+    ],
+    [
+     116.7023,
+     33.2261
+    ],
+    [
+     116.4031,
+     33.4514
+    ],
+    [
+     116.1023,
+     33.6761
+    ],
+    [
+     115.8,
+     33.9
+    ],
+    [
+     115.751,
+     34.2251
+    ],
+    [
+     115.7016,
+     34.5501
+    ],
+    [
+     115.6518,
+     34.8751
+    ],
+    [
+     115.6016,
+     35.2001
+    ],
+    [
+     115.551,
+     35.5251
+    ],
+    [
+     115.5,
+     35.85
+    ],
+    [
+     115.1742,
+     35.7888
+    ],
+    [
+     114.849,
+     35.7267
+    ],
+    [
+     114.5242,
+     35.6638
+    ],
+    [
+     114.2,
+     35.6
+    ],
+    [
+     113.8835,
+     35.4762
+    ],
+    [
+     113.568,
+     35.3516
+    ],
+    [
+     113.2535,
+     35.2262
+    ],
+    [
+     112.94,
+     35.1
+    ],
+    [
+     112.6566,
+     35.251
+    ],
+    [
+     112.3721,
+     35.4013
+    ],
+    [
+     112.0866,
+     35.551
+    ],
+    [
+     111.8,
+     35.7
+    ],
+    [
+     111.9579,
+     35.9604
+    ],
+    [
+     112.1168,
+     36.2206
+    ],
+    [
+     112.2768,
+     36.4806
+    ],
+    [
+     112.4378,
+     36.7404
+    ],
+    [
+     112.6,
+     37.0
+    ],
+    [
+     112.9131,
+     37.1688
+    ],
+    [
+     113.2277,
+     37.3367
+    ],
+    [
+     113.5436,
+     37.5038
+    ],
+    [
+     113.861,
+     37.6701
+    ],
+    [
+     114.1798,
+     37.8355
+    ],
+    [
+     114.5,
+     38.0
+    ],
+    [
+     114.9414,
+     37.925
+    ],
+    [
+     115.3818,
+     37.8483
+    ],
+    [
+     115.8214,
+     37.77
+    ],
+    [
+     116.26,
+     37.69
+    ],
+    [
+     116.4451,
+     37.9686
+    ],
+    [
+     116.6317,
+     38.2469
+    ],
+    [
+     116.8197,
+     38.5249
+    ],
+    [
+     117.0091,
+     38.8026
+    ],
+    [
+     117.2,
+     39.08
+    ],
+    [
+     117.0989,
+     38.8101
+    ],
+    [
+     116.9985,
+     38.5402
+    ],
+    [
+     116.8989,
+     38.2701
+    ],
+    [
+     116.8,
+     38.0
+    ],
+    [
+     116.6318,
+     37.6669
+    ],
+    [
+     116.4652,
+     37.3336
+    ],
+    [
+     116.3,
+     37.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "east-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Taiping advance into Jiangnan, 1860-61",
+   "line": [
+    [
+     118.78,
+     32.04
+    ],
+    [
+     119.1773,
+     31.9646
+    ],
+    [
+     119.574,
+     31.8879
+    ],
+    [
+     119.97,
+     31.81
+    ],
+    [
+     120.1874,
+     31.6437
+    ],
+    [
+     120.4041,
+     31.477
+    ],
+    [
+     120.62,
+     31.31
+    ],
+    [
+     120.8105,
+     31.0551
+    ],
+    [
+     121.0,
+     30.8
+    ],
+    [
+     120.7357,
+     30.6172
+    ],
+    [
+     120.4723,
+     30.4339
+    ],
+    [
+     120.21,
+     30.25
+    ],
+    [
+     120.6053,
+     30.1756
+    ],
+    [
+     121.0,
+     30.1
+    ],
+    [
+     121.2753,
+     29.9853
+    ],
+    [
+     121.55,
+     29.87
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "terr1853",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Taiping-held Yangtze valley, 1853",
+   "area": [
+    [
+     116.2283,
+     29.404
+    ],
+    [
+     116.0227,
+     29.3159
+    ],
+    [
+     115.795,
+     29.3365
+    ],
+    [
+     114.0696,
+     30.2746
+    ],
+    [
+     113.8831,
+     30.4989
+    ],
+    [
+     113.9358,
+     30.7712
+    ],
+    [
+     114.1198,
+     30.9085
+    ],
+    [
+     119.2548,
+     32.735
+    ],
+    [
+     119.5047,
+     32.7507
+    ],
+    [
+     119.7218,
+     32.6456
+    ],
+    [
+     119.8356,
+     32.3849
+    ],
+    [
+     119.6957,
+     32.1336
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "taiping"
+  },
+  {
+   "id": "terr1860",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Taiping-held lands, 1860",
+   "area": [
+    [
+     120.5557,
+     30.1509
+    ],
+    [
+     120.4344,
+     30.0022
+    ],
+    [
+     120.1678,
+     29.9374
+    ],
+    [
+     117.0179,
+     30.2165
+    ],
+    [
+     116.7629,
+     30.3356
+    ],
+    [
+     116.6887,
+     30.5776
+    ],
+    [
+     116.7863,
+     30.7482
+    ],
+    [
+     118.5161,
+     32.2617
+    ],
+    [
+     118.6408,
+     32.3319
+    ],
+    [
+     118.8632,
+     32.3468
+    ],
+    [
+     120.7789,
+     31.594
+    ],
+    [
+     120.9429,
+     31.4619
+    ],
+    [
+     120.987,
+     31.3382
+    ],
+    [
+     120.969,
+     31.2097
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "taiping"
+  }
+ ],
+ "steps": [
+  {
+   "id": "jintian",
+   "title": "Jintian rising",
+   "time": "December 1850 – January 1851",
+   "narrative": "In Guangxi, local officials began persecuting the God Worshipping Society, founded by Feng Yunshan around the teaching of Hong Xiuquan, a Hakka who believed himself the younger brother of Jesus. After a small battle in late December 1850, a rebel army of about ten thousand organised by Feng Yunshan and Wei Changhui routed the Qing forces stationed at Jintian, in present Guiping, in early January 1851, and then turned back a reprisal by the Green Standard Army. On 11 January 1851 Hong proclaimed himself Heavenly King of the Heavenly Kingdom of Great Peace.",
+   "positions": {
+    "taiping": {
+     "at": [
+      110.07,
+      23.39
+     ],
+     "label": "Taiping host"
+    },
+    "qing-south": {
+     "at": [
+      110.3,
+      23.0
+     ],
+     "label": "Qing garrisons"
+    }
+   },
+   "date": {
+    "year": 1850,
+    "month": 12,
+    "end": {
+     "year": 1851,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     112.0,
+     26.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Taiping Heavenly Kingdom",
+     "wikidata": "Q3486676",
+     "role": "proclaimed 11 January 1851",
+     "show": true
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "ruling dynasty",
+     "show": true
+    },
+    {
+     "name": "Hong Xiuquan",
+     "wikidata": "Q334732",
+     "role": "Heavenly King"
+    },
+    {
+     "name": "Feng Yunshan",
+     "wikidata": "Q3068367",
+     "role": "co-organiser"
+    }
+   ],
+   "features": {
+    "jintian": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "north-march",
+   "title": "North into Hunan",
+   "time": "September 1851 – 1852",
+   "narrative": "Hard pressed by Qing forces closing in on them, the Taipings began marching north in September 1851. They pressed into Hunan along the Xiang River, besieged Changsha and occupied Yuezhou before reaching the Yangtze. Their way of conquest was to take major cities, hold them, and march out into the countryside around them to recruit local farmers. The sources give the order of the stages, not the day-by-day line, so the track drawn here joins the named cities by the river valleys.",
+   "positions": {
+    "taiping": {
+     "at": [
+      113.12,
+      29.36
+     ]
+    },
+    "qing-south": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "taiping",
+     "type": "march",
+     "path": [
+      [
+       110.07,
+       23.39
+      ],
+      [
+       111.07,
+       25.93
+      ],
+      [
+       112.2,
+       27.2
+      ],
+      [
+       112.97,
+       28.2
+      ],
+      [
+       113.12,
+       29.36
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1851,
+    "month": 9,
+    "end": {
+     "year": 1852,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     112.5,
+     27.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Taiping Heavenly Kingdom",
+     "wikidata": "Q3486676",
+     "show": true
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "march": {
+     "active": true,
+     "line": [
+      [
+       110.07,
+       23.39
+      ],
+      [
+       110.2194,
+       23.6568
+      ],
+      [
+       110.3694,
+       23.9235
+      ],
+      [
+       110.52,
+       24.19
+      ],
+      [
+       110.6106,
+       24.4801
+      ],
+      [
+       110.7016,
+       24.7702
+      ],
+      [
+       110.793,
+       25.0603
+      ],
+      [
+       110.8849,
+       25.3502
+      ],
+      [
+       110.9772,
+       25.6401
+      ],
+      [
+       111.07,
+       25.93
+      ],
+      [
+       111.294,
+       26.1847
+      ],
+      [
+       111.519,
+       26.4391
+      ],
+      [
+       111.745,
+       26.6931
+      ],
+      [
+       111.972,
+       26.9467
+      ],
+      [
+       112.2,
+       27.2
+      ],
+      [
+       112.3912,
+       27.4504
+      ],
+      [
+       112.5832,
+       27.7005
+      ],
+      [
+       112.7762,
+       27.9504
+      ],
+      [
+       112.97,
+       28.2
+      ],
+      [
+       113.0072,
+       28.49
+      ],
+      [
+       113.0446,
+       28.78
+      ],
+      [
+       113.0822,
+       29.07
+      ],
+      [
+       113.12,
+       29.36
+      ]
+     ]
+    },
+    "changsha": {
+     "active": true,
+     "state": "contested"
+    },
+    "yueyang": {
+     "active": true,
+     "state": "captured",
+     "by": "taiping"
+    }
+   }
+  },
+  {
+   "id": "wuchang",
+   "title": "Wuchang taken",
+   "time": "December 1852",
+   "narrative": "Reaching the Yangtze, the Taipings captured Wuchang, in Hubei, in December 1852. Estimates put their army at around 500,000 soldiers that year. At Wuchang the leadership decided to move east along the river, and for more than a decade Taiping armies would occupy and fight across much of the middle and lower Yangtze valley, where a small Taiping navy made up of captured boats worked the river and its tributaries.",
+   "positions": {
+    "taiping": {
+     "at": [
+      114.29,
+      30.58
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "taiping",
+     "type": "march",
+     "path": [
+      [
+       113.12,
+       29.36
+      ],
+      [
+       113.12,
+       29.36
+      ],
+      [
+       114.29,
+       30.58
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1852,
+    "month": 12
+   },
+   "camera": {
+    "center": [
+     114.5,
+     30.3
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Taiping Heavenly Kingdom",
+     "wikidata": "Q3486676",
+     "show": true
+    }
+   ],
+   "features": {
+    "march": {
+     "line": [
+      [
+       110.07,
+       23.39
+      ],
+      [
+       110.2194,
+       23.6568
+      ],
+      [
+       110.3694,
+       23.9235
+      ],
+      [
+       110.52,
+       24.19
+      ],
+      [
+       110.6106,
+       24.4801
+      ],
+      [
+       110.7016,
+       24.7702
+      ],
+      [
+       110.793,
+       25.0603
+      ],
+      [
+       110.8849,
+       25.3502
+      ],
+      [
+       110.9772,
+       25.6401
+      ],
+      [
+       111.07,
+       25.93
+      ],
+      [
+       111.294,
+       26.1847
+      ],
+      [
+       111.519,
+       26.4391
+      ],
+      [
+       111.745,
+       26.6931
+      ],
+      [
+       111.972,
+       26.9467
+      ],
+      [
+       112.2,
+       27.2
+      ],
+      [
+       112.3912,
+       27.4504
+      ],
+      [
+       112.5832,
+       27.7005
+      ],
+      [
+       112.7762,
+       27.9504
+      ],
+      [
+       112.97,
+       28.2
+      ],
+      [
+       113.0072,
+       28.49
+      ],
+      [
+       113.0446,
+       28.78
+      ],
+      [
+       113.0822,
+       29.07
+      ],
+      [
+       113.12,
+       29.36
+      ],
+      [
+       113.3517,
+       29.6048
+      ],
+      [
+       113.5846,
+       29.8492
+      ],
+      [
+       113.8185,
+       30.0932
+      ],
+      [
+       114.0537,
+       30.3368
+      ],
+      [
+       114.29,
+       30.58
+      ]
+     ]
+    },
+    "changsha": {
+     "active": false
+    },
+    "jintian": {
+     "active": false
+    },
+    "wuhan": {
+     "active": true,
+     "state": "captured",
+     "by": "taiping"
+    }
+   }
+  },
+  {
+   "id": "nanjing",
+   "title": "Down the Yangtze to Nanjing",
+   "time": "February – March 1853",
+   "narrative": "The host followed the river east. Anqing fell in February 1853, and on 19 March the Taipings seized Nanjing. Hong renamed it Tianjing, the heavenly capital. Holding the Manchus to be demons, the Taipings killed the city's Manchu men, then drove the Manchu women outside the city and burned them to death. For eleven years Nanjing would be the seat of the kingdom, and its fall would end the Taiping regime. The march in between is a reconstruction from the named cities along the river.",
+   "positions": {
+    "taiping": {
+     "at": [
+      118.78,
+      32.04
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "taiping",
+     "type": "march",
+     "path": [
+      [
+       114.29,
+       30.58
+      ],
+      [
+       115.95,
+       29.67
+      ],
+      [
+       117.05,
+       30.53
+      ],
+      [
+       118.0,
+       31.5
+      ],
+      [
+       118.78,
+       32.04
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1853,
+    "month": 2,
+    "end": {
+     "year": 1853,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     116.5,
+     31.3
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Taiping Heavenly Kingdom",
+     "wikidata": "Q3486676",
+     "show": true
+    },
+    {
+     "name": "Nanjing",
+     "wikidata": "Q16666",
+     "role": "made capital, Tianjing"
+    }
+   ],
+   "features": {
+    "march": {
+     "line": [
+      [
+       110.07,
+       23.39
+      ],
+      [
+       110.2194,
+       23.6568
+      ],
+      [
+       110.3694,
+       23.9235
+      ],
+      [
+       110.52,
+       24.19
+      ],
+      [
+       110.6106,
+       24.4801
+      ],
+      [
+       110.7016,
+       24.7702
+      ],
+      [
+       110.793,
+       25.0603
+      ],
+      [
+       110.8849,
+       25.3502
+      ],
+      [
+       110.9772,
+       25.6401
+      ],
+      [
+       111.07,
+       25.93
+      ],
+      [
+       111.294,
+       26.1847
+      ],
+      [
+       111.519,
+       26.4391
+      ],
+      [
+       111.745,
+       26.6931
+      ],
+      [
+       111.972,
+       26.9467
+      ],
+      [
+       112.2,
+       27.2
+      ],
+      [
+       112.3912,
+       27.4504
+      ],
+      [
+       112.5832,
+       27.7005
+      ],
+      [
+       112.7762,
+       27.9504
+      ],
+      [
+       112.97,
+       28.2
+      ],
+      [
+       113.0072,
+       28.49
+      ],
+      [
+       113.0446,
+       28.78
+      ],
+      [
+       113.0822,
+       29.07
+      ],
+      [
+       113.12,
+       29.36
+      ],
+      [
+       113.3517,
+       29.6048
+      ],
+      [
+       113.5846,
+       29.8492
+      ],
+      [
+       113.8185,
+       30.0932
+      ],
+      [
+       114.0537,
+       30.3368
+      ],
+      [
+       114.29,
+       30.58
+      ],
+      [
+       114.6245,
+       30.3997
+      ],
+      [
+       114.9577,
+       30.2185
+      ],
+      [
+       115.2897,
+       30.0365
+      ],
+      [
+       115.6204,
+       29.8537
+      ],
+      [
+       115.95,
+       29.67
+      ],
+      [
+       116.2232,
+       29.8859
+      ],
+      [
+       116.4976,
+       30.1011
+      ],
+      [
+       116.7732,
+       30.3159
+      ],
+      [
+       117.05,
+       30.53
+      ],
+      [
+       117.2857,
+       30.7731
+      ],
+      [
+       117.5226,
+       31.0159
+      ],
+      [
+       117.7607,
+       31.2582
+      ],
+      [
+       118.0,
+       31.5
+      ],
+      [
+       118.259,
+       31.6805
+      ],
+      [
+       118.519,
+       31.8605
+      ],
+      [
+       118.78,
+       32.04
+      ]
+     ]
+    },
+    "anqing": {
+     "active": true,
+     "state": "captured",
+     "by": "taiping"
+    },
+    "nanjing-c": {
+     "active": true,
+     "state": "captured",
+     "by": "taiping"
+    },
+    "terr1853": {
+     "active": true,
+     "area": [
+      [
+       116.2283,
+       29.404
+      ],
+      [
+       116.0227,
+       29.3159
+      ],
+      [
+       115.795,
+       29.3365
+      ],
+      [
+       114.0696,
+       30.2746
+      ],
+      [
+       113.8831,
+       30.4989
+      ],
+      [
+       113.9358,
+       30.7712
+      ],
+      [
+       114.1198,
+       30.9085
+      ],
+      [
+       119.2548,
+       32.735
+      ],
+      [
+       119.5047,
+       32.7507
+      ],
+      [
+       119.7218,
+       32.6456
+      ],
+      [
+       119.8356,
+       32.3849
+      ],
+      [
+       119.6957,
+       32.1336
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "north-depart",
+   "title": "The Northern Expedition sets out",
+   "time": "May – June 1853",
+   "narrative": "Yang Xiuqing planned a pincer: one army would march on Beijing, then turn west to meet a second, the Western Expedition, sent against Sichuan. Under Lin Fengxiang and Li Kaifang the northern army left Yangzhou on 8 May 1853 after breaking Qishan's lines. It crossed Anhui and Henan fast, with no garrisons or supply posts behind it and no sieges of strong towns. At the Yellow River the Qing had pulled the boats off the south bank, but boats were found at Fan County in late June.",
+   "positions": {
+    "north": {
+     "at": [
+      115.5,
+      35.85
+     ],
+     "label": "Northern Expedition"
+    }
+   },
+   "moves": [
+    {
+     "unit": "north",
+     "type": "march",
+     "path": [
+      [
+       119.41,
+       32.4
+      ],
+      [
+       118.72,
+       32.12
+      ],
+      [
+       118.3,
+       32.3
+      ],
+      [
+       117.0,
+       33.0
+      ],
+      [
+       115.8,
+       33.9
+      ],
+      [
+       115.5,
+       35.85
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1853,
+    "month": 5,
+    "end": {
+     "year": 1853,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     117.0,
+     34.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Northern Expedition",
+     "wikidata": "Q6140803",
+     "role": "campaign",
+     "show": false
+    },
+    {
+     "name": "Qishan",
+     "wikidata": "Q700481",
+     "role": "Qing imperial commissioner"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "Taiping Heavenly Kingdom",
+     "wikidata": "Q3486676",
+     "show": true
+    }
+   ],
+   "features": {
+    "north-route": {
+     "active": true,
+     "line": [
+      [
+       119.41,
+       32.4
+      ],
+      [
+       119.0645,
+       32.2605
+      ],
+      [
+       118.72,
+       32.12
+      ],
+      [
+       118.5102,
+       32.2102
+      ],
+      [
+       118.3,
+       32.3
+      ],
+      [
+       117.9769,
+       32.4763
+      ],
+      [
+       117.6525,
+       32.6517
+      ],
+      [
+       117.3269,
+       32.8263
+      ],
+      [
+       117.0,
+       33.0
+      ],
+      [
+       116.7023,
+       33.2261
+      ],
+      [
+       116.4031,
+       33.4514
+      ],
+      [
+       116.1023,
+       33.6761
+      ],
+      [
+       115.8,
+       33.9
+      ],
+      [
+       115.751,
+       34.2251
+      ],
+      [
+       115.7016,
+       34.5501
+      ],
+      [
+       115.6518,
+       34.8751
+      ],
+      [
+       115.6016,
+       35.2001
+      ],
+      [
+       115.551,
+       35.5251
+      ],
+      [
+       115.5,
+       35.85
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "huaiqing",
+   "title": "Stalled at Huaiqing",
+   "time": "July – autumn 1853",
+   "narrative": "Only thirty to forty thousand men got across the Yellow River before Qing troops arrived, and the army was split. Recruiting locals as it went, it swelled to seventy or eighty thousand by the time it reached Huaiqing in Henan. There it broke its own rule and besieged the city for about two months. The failure cost heavy losses and handed Beijing the time to organise. The rebels sometimes worked with Nian militias.",
+   "positions": {
+    "north": {
+     "at": [
+      112.94,
+      35.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "north",
+     "type": "march",
+     "path": [
+      [
+       115.5,
+       35.85
+      ],
+      [
+       114.2,
+       35.6
+      ],
+      [
+       112.94,
+       35.1
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1853,
+    "month": 7,
+    "end": {
+     "year": 1853,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     114.0,
+     35.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Nian Rebellion",
+     "wikidata": "Q965649",
+     "role": "occasional allies"
+    },
+    {
+     "name": "Taiping Heavenly Kingdom",
+     "wikidata": "Q3486676",
+     "show": true
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "north-route": {
+     "line": [
+      [
+       119.41,
+       32.4
+      ],
+      [
+       119.0645,
+       32.2605
+      ],
+      [
+       118.72,
+       32.12
+      ],
+      [
+       118.5102,
+       32.2102
+      ],
+      [
+       118.3,
+       32.3
+      ],
+      [
+       117.9769,
+       32.4763
+      ],
+      [
+       117.6525,
+       32.6517
+      ],
+      [
+       117.3269,
+       32.8263
+      ],
+      [
+       117.0,
+       33.0
+      ],
+      [
+       116.7023,
+       33.2261
+      ],
+      [
+       116.4031,
+       33.4514
+      ],
+      [
+       116.1023,
+       33.6761
+      ],
+      [
+       115.8,
+       33.9
+      ],
+      [
+       115.751,
+       34.2251
+      ],
+      [
+       115.7016,
+       34.5501
+      ],
+      [
+       115.6518,
+       34.8751
+      ],
+      [
+       115.6016,
+       35.2001
+      ],
+      [
+       115.551,
+       35.5251
+      ],
+      [
+       115.5,
+       35.85
+      ],
+      [
+       115.1742,
+       35.7888
+      ],
+      [
+       114.849,
+       35.7267
+      ],
+      [
+       114.5242,
+       35.6638
+      ],
+      [
+       114.2,
+       35.6
+      ],
+      [
+       113.8835,
+       35.4762
+      ],
+      [
+       113.568,
+       35.3516
+      ],
+      [
+       113.2535,
+       35.2262
+      ],
+      [
+       112.94,
+       35.1
+      ]
+     ]
+    },
+    "huaiqing-c": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "tianjin",
+   "title": "Toward Beijing, then Tianjin",
+   "time": "October 1853 – February 1854",
+   "narrative": "Leaving Huaiqing the army retreated west into Shanxi, then turned north again toward Zhili. The Manchu court was so sure Beijing would fall that it ordered tax revenue sent to Manchuria and called in troops from Manchuria and Mongolia. On 30 October, however, the rebels marched toward Tianjin instead of storming the capital. Reinforcements were expected by February, but the Taiping troops could not cope with the northern winter, and on 5 February Li Kaifang ordered a retreat south. Qing generals even broke the dikes of the Grand Canal to flood the rebels.",
+   "positions": {
+    "north": {
+     "at": [
+      117.2,
+      39.08
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "north",
+     "type": "march",
+     "path": [
+      [
+       112.94,
+       35.1
+      ],
+      [
+       111.8,
+       35.7
+      ],
+      [
+       112.6,
+       37.0
+      ],
+      [
+       114.5,
+       38.0
+      ],
+      [
+       116.26,
+       37.69
+      ],
+      [
+       117.2,
+       39.08
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1853,
+    "month": 10,
+    "end": {
+     "year": 1854,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     115.5,
+     37.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Sengge Rinchen",
+     "wikidata": "Q981183",
+     "role": "Qing commander"
+    },
+    {
+     "name": "Beijing",
+     "wikidata": "Q956",
+     "role": "the objective"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "north-route": {
+     "line": [
+      [
+       119.41,
+       32.4
+      ],
+      [
+       119.0645,
+       32.2605
+      ],
+      [
+       118.72,
+       32.12
+      ],
+      [
+       118.5102,
+       32.2102
+      ],
+      [
+       118.3,
+       32.3
+      ],
+      [
+       117.9769,
+       32.4763
+      ],
+      [
+       117.6525,
+       32.6517
+      ],
+      [
+       117.3269,
+       32.8263
+      ],
+      [
+       117.0,
+       33.0
+      ],
+      [
+       116.7023,
+       33.2261
+      ],
+      [
+       116.4031,
+       33.4514
+      ],
+      [
+       116.1023,
+       33.6761
+      ],
+      [
+       115.8,
+       33.9
+      ],
+      [
+       115.751,
+       34.2251
+      ],
+      [
+       115.7016,
+       34.5501
+      ],
+      [
+       115.6518,
+       34.8751
+      ],
+      [
+       115.6016,
+       35.2001
+      ],
+      [
+       115.551,
+       35.5251
+      ],
+      [
+       115.5,
+       35.85
+      ],
+      [
+       115.1742,
+       35.7888
+      ],
+      [
+       114.849,
+       35.7267
+      ],
+      [
+       114.5242,
+       35.6638
+      ],
+      [
+       114.2,
+       35.6
+      ],
+      [
+       113.8835,
+       35.4762
+      ],
+      [
+       113.568,
+       35.3516
+      ],
+      [
+       113.2535,
+       35.2262
+      ],
+      [
+       112.94,
+       35.1
+      ],
+      [
+       112.6566,
+       35.251
+      ],
+      [
+       112.3721,
+       35.4013
+      ],
+      [
+       112.0866,
+       35.551
+      ],
+      [
+       111.8,
+       35.7
+      ],
+      [
+       111.9579,
+       35.9604
+      ],
+      [
+       112.1168,
+       36.2206
+      ],
+      [
+       112.2768,
+       36.4806
+      ],
+      [
+       112.4378,
+       36.7404
+      ],
+      [
+       112.6,
+       37.0
+      ],
+      [
+       112.9131,
+       37.1688
+      ],
+      [
+       113.2277,
+       37.3367
+      ],
+      [
+       113.5436,
+       37.5038
+      ],
+      [
+       113.861,
+       37.6701
+      ],
+      [
+       114.1798,
+       37.8355
+      ],
+      [
+       114.5,
+       38.0
+      ],
+      [
+       114.9414,
+       37.925
+      ],
+      [
+       115.3818,
+       37.8483
+      ],
+      [
+       115.8214,
+       37.77
+      ],
+      [
+       116.26,
+       37.69
+      ],
+      [
+       116.4451,
+       37.9686
+      ],
+      [
+       116.6317,
+       38.2469
+      ],
+      [
+       116.8197,
+       38.5249
+      ],
+      [
+       117.0091,
+       38.8026
+      ],
+      [
+       117.2,
+       39.08
+      ]
+     ]
+    },
+    "huaiqing-c": {
+     "active": false
+    },
+    "tianjin": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "north-end",
+   "title": "The northern army destroyed",
+   "time": "February 1854 – May 1855",
+   "narrative": "A relief army sent north from Anqing in early 1854 never reached the expedition, and the delay before Beijing had given the imperial army time to regroup and counterattack. By 31 March 1855 almost the whole force had been destroyed, and Li Kaifang and his chief officers were captured on 31 May 1855. The Wikipedia article gives about eight thousand Qing killed and twenty thousand elite Taiping troops annihilated. The concurrent Western Expedition achieved only limited success.",
+   "positions": {
+    "north": {
+     "at": [
+      116.3,
+      37.0
+     ],
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "north",
+     "type": "retreat",
+     "path": [
+      [
+       117.2,
+       39.08
+      ],
+      [
+       116.8,
+       38.0
+      ],
+      [
+       116.3,
+       37.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1854,
+    "month": 2,
+    "end": {
+     "year": 1855,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     116.5,
+     37.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Li Kaifang",
+     "wikidata": "Q6146941",
+     "role": "expedition commander, captured 1855"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "north-route": {
+     "line": [
+      [
+       119.41,
+       32.4
+      ],
+      [
+       119.0645,
+       32.2605
+      ],
+      [
+       118.72,
+       32.12
+      ],
+      [
+       118.5102,
+       32.2102
+      ],
+      [
+       118.3,
+       32.3
+      ],
+      [
+       117.9769,
+       32.4763
+      ],
+      [
+       117.6525,
+       32.6517
+      ],
+      [
+       117.3269,
+       32.8263
+      ],
+      [
+       117.0,
+       33.0
+      ],
+      [
+       116.7023,
+       33.2261
+      ],
+      [
+       116.4031,
+       33.4514
+      ],
+      [
+       116.1023,
+       33.6761
+      ],
+      [
+       115.8,
+       33.9
+      ],
+      [
+       115.751,
+       34.2251
+      ],
+      [
+       115.7016,
+       34.5501
+      ],
+      [
+       115.6518,
+       34.8751
+      ],
+      [
+       115.6016,
+       35.2001
+      ],
+      [
+       115.551,
+       35.5251
+      ],
+      [
+       115.5,
+       35.85
+      ],
+      [
+       115.1742,
+       35.7888
+      ],
+      [
+       114.849,
+       35.7267
+      ],
+      [
+       114.5242,
+       35.6638
+      ],
+      [
+       114.2,
+       35.6
+      ],
+      [
+       113.8835,
+       35.4762
+      ],
+      [
+       113.568,
+       35.3516
+      ],
+      [
+       113.2535,
+       35.2262
+      ],
+      [
+       112.94,
+       35.1
+      ],
+      [
+       112.6566,
+       35.251
+      ],
+      [
+       112.3721,
+       35.4013
+      ],
+      [
+       112.0866,
+       35.551
+      ],
+      [
+       111.8,
+       35.7
+      ],
+      [
+       111.9579,
+       35.9604
+      ],
+      [
+       112.1168,
+       36.2206
+      ],
+      [
+       112.2768,
+       36.4806
+      ],
+      [
+       112.4378,
+       36.7404
+      ],
+      [
+       112.6,
+       37.0
+      ],
+      [
+       112.9131,
+       37.1688
+      ],
+      [
+       113.2277,
+       37.3367
+      ],
+      [
+       113.5436,
+       37.5038
+      ],
+      [
+       113.861,
+       37.6701
+      ],
+      [
+       114.1798,
+       37.8355
+      ],
+      [
+       114.5,
+       38.0
+      ],
+      [
+       114.9414,
+       37.925
+      ],
+      [
+       115.3818,
+       37.8483
+      ],
+      [
+       115.8214,
+       37.77
+      ],
+      [
+       116.26,
+       37.69
+      ],
+      [
+       116.4451,
+       37.9686
+      ],
+      [
+       116.6317,
+       38.2469
+      ],
+      [
+       116.8197,
+       38.5249
+      ],
+      [
+       117.0091,
+       38.8026
+      ],
+      [
+       117.2,
+       39.08
+      ],
+      [
+       117.0989,
+       38.8101
+      ],
+      [
+       116.9985,
+       38.5402
+      ],
+      [
+       116.8989,
+       38.2701
+      ],
+      [
+       116.8,
+       38.0
+      ],
+      [
+       116.6318,
+       37.6669
+      ],
+      [
+       116.4652,
+       37.3336
+      ],
+      [
+       116.3,
+       37.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "tianjing-incident",
+   "title": "The Tianjing Incident",
+   "time": "1856",
+   "narrative": "The leaders in Nanjing turned on each other. Hong Xiuquan, withdrawn into written proclamations, distrusted Yang Xiuqing, who spoke as the voice of God. In the Tianjing Incident of 1856 Yang and his followers were killed by Wei Changhui and Qin Rigang on Hong's orders. Shi Dakai protested the bloodshed, and his family was killed in turn. Wei and Qin were then executed. Shi, given command of five Taiping armies merged into one, feared for his life, left the capital and headed west toward Sichuan. The internal conflict left the Taipings severely weakened.",
+   "positions": {
+    "shi-dakai": {
+     "at": [
+      111.5,
+      30.6
+     ],
+     "label": "Shi Dakai's army"
+    }
+   },
+   "moves": [
+    {
+     "unit": "shi-dakai",
+     "type": "march",
+     "path": [
+      [
+       118.78,
+       32.04
+      ],
+      [
+       117.05,
+       30.53
+      ],
+      [
+       114.29,
+       30.58
+      ],
+      [
+       111.5,
+       30.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1856,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     116.0,
+     31.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Yang Xiuqing",
+     "wikidata": "Q1050020",
+     "role": "killed 1856"
+    },
+    {
+     "name": "Shi Dakai",
+     "wikidata": "Q2033146",
+     "role": "left the capital"
+    },
+    {
+     "name": "Wei Changhui",
+     "wikidata": "Q3109831",
+     "role": "killer of Yang, executed"
+    },
+    {
+     "name": "Taiping Heavenly Kingdom",
+     "wikidata": "Q3486676",
+     "show": true
+    }
+   ],
+   "features": {
+    "tianjin": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "xiang",
+   "title": "Zeng Guofan's Xiang Army pushes back",
+   "time": "December 1856 – September 1858",
+   "narrative": "In Hunan the local irregular Xiang Army, raised and led by Zeng Guofan, became the main force fighting the Taipings for the Qing and slowly turned them back in the west. Qing forces retook Wuchang for the last time in December 1856, and the Xiang Army took Jiujiang in May 1858 and the rest of Jiangxi by September. Zeng bypassed the professional regular armies, recruiting his men from local villages and paying and drilling them well.",
+   "positions": {
+    "xiang": {
+     "at": [
+      115.95,
+      29.67
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "xiang",
+     "type": "advance",
+     "path": [
+      [
+       112.97,
+       28.2
+      ],
+      [
+       113.12,
+       29.36
+      ],
+      [
+       114.29,
+       30.58
+      ],
+      [
+       115.95,
+       29.67
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1856,
+    "month": 12,
+    "end": {
+     "year": 1858,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     115.5,
+     30.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Zeng Guofan",
+     "wikidata": "Q189512",
+     "role": "Qing commander"
+    },
+    {
+     "name": "Xiang Army",
+     "wikidata": "Q2862893",
+     "role": "Qing militia"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "wuhan": {
+     "state": "captured",
+     "by": "qing"
+    },
+    "yueyang": {
+     "active": false
+    },
+    "terr1853": {
+     "area": [
+      [
+       117.8016,
+       29.8248
+      ],
+      [
+       117.6428,
+       29.7107
+      ],
+      [
+       117.5075,
+       29.6853
+      ],
+      [
+       117.2534,
+       29.769
+      ],
+      [
+       116.719,
+       30.3971
+      ],
+      [
+       116.6848,
+       30.5188
+      ],
+      [
+       116.7412,
+       30.6986
+      ],
+      [
+       118.5707,
+       32.3002
+      ],
+      [
+       119.2667,
+       32.6906
+      ],
+      [
+       119.4843,
+       32.7085
+      ],
+      [
+       119.6197,
+       32.6604
+      ],
+      [
+       119.7767,
+       32.4572
+      ],
+      [
+       119.7157,
+       32.2203
+      ]
+     ]
+    },
+    "jiujiang": {
+     "active": true,
+     "state": "captured",
+     "by": "qing"
+    }
+   }
+  },
+  {
+   "id": "jiangnan",
+   "title": "The rich east: Suzhou and Hangzhou",
+   "time": "March – June 1860",
+   "narrative": "In 1859 Hong Rengan, Hong's cousin, joined the court and drew up an ambitious plan to widen the kingdom. The Taipings took Hangzhou on 19 March 1860. In May they routed the Qing forces that had besieged Nanjing since 1853, which opened the way into southern Jiangsu and Zhejiang, the wealthiest region of the empire: Changzhou fell on 26 May and Suzhou on 2 June. While the Taipings were busy in Jiangsu, Zeng's forces moved down the Yangtze.",
+   "positions": {
+    "taiping": {
+     "at": [
+      120.62,
+      31.31
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "taiping",
+     "type": "march",
+     "path": [
+      [
+       118.78,
+       32.04
+      ],
+      [
+       119.97,
+       31.81
+      ],
+      [
+       120.62,
+       31.31
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1860,
+    "month": 3,
+    "end": {
+     "year": 1860,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     119.5,
+     30.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Hong Rengan",
+     "wikidata": "Q709518",
+     "role": "architect of the expansion"
+    },
+    {
+     "name": "Hangzhou",
+     "wikidata": "Q4970",
+     "role": "taken 19 March 1860"
+    },
+    {
+     "name": "Taiping Heavenly Kingdom",
+     "wikidata": "Q3486676",
+     "show": true
+    }
+   ],
+   "features": {
+    "east-route": {
+     "active": true,
+     "line": [
+      [
+       118.78,
+       32.04
+      ],
+      [
+       119.1773,
+       31.9646
+      ],
+      [
+       119.574,
+       31.8879
+      ],
+      [
+       119.97,
+       31.81
+      ],
+      [
+       120.1874,
+       31.6437
+      ],
+      [
+       120.4041,
+       31.477
+      ],
+      [
+       120.62,
+       31.31
+      ]
+     ]
+    },
+    "terr1860": {
+     "active": true,
+     "area": [
+      [
+       120.5557,
+       30.1509
+      ],
+      [
+       120.4344,
+       30.0022
+      ],
+      [
+       120.1678,
+       29.9374
+      ],
+      [
+       117.0179,
+       30.2165
+      ],
+      [
+       116.7629,
+       30.3356
+      ],
+      [
+       116.6887,
+       30.5776
+      ],
+      [
+       116.7863,
+       30.7482
+      ],
+      [
+       118.5161,
+       32.2617
+      ],
+      [
+       118.6408,
+       32.3319
+      ],
+      [
+       118.8632,
+       32.3468
+      ],
+      [
+       120.7789,
+       31.594
+      ],
+      [
+       120.9429,
+       31.4619
+      ],
+      [
+       120.987,
+       31.3382
+      ],
+      [
+       120.969,
+       31.2097
+      ]
+     ]
+    },
+    "suzhou": {
+     "active": true,
+     "state": "captured",
+     "by": "taiping"
+    },
+    "hangzhou": {
+     "active": true,
+     "state": "captured",
+     "by": "taiping"
+    }
+   }
+  },
+  {
+   "id": "shanghai1861",
+   "title": "Shanghai, the foreign shield",
+   "time": "June 1861 – September 1862",
+   "narrative": "A Taiping attempt on Shanghai began in June 1861 and was repulsed after fifteen months by Qing troops with European officers under Frederick Townsend Ward. This force became the Ever Victorious Army, later commanded by Charles George Gordon. The European powers had stayed officially neutral. In late 1861 the rebels refused a British request not to attack Shanghai; according to the historian Prescott Clarke, that refusal and the Taiping occupation of Ningbo in December led to limited British and French intervention. Western help for the Qing was also driven by fear that a successful rebellion would make China strong enough to resist Western power.",
+   "positions": {
+    "taiping": {
+     "at": [
+      121.0,
+      31.2
+     ]
+    },
+    "eva": {
+     "at": [
+      121.47,
+      31.23
+     ],
+     "label": "Ever Victorious Army"
+    }
+   },
+   "moves": [
+    {
+     "unit": "taiping",
+     "type": "march",
+     "path": [
+      [
+       120.62,
+       31.31
+      ],
+      [
+       120.8,
+       31.3
+      ],
+      [
+       121.0,
+       31.2
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1861,
+    "month": 6,
+    "end": {
+     "year": 1862,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     121.0,
+     31.2
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Ever Victorious Army",
+     "wikidata": "Q2571227",
+     "role": "Qing force with foreign officers"
+    },
+    {
+     "name": "Frederick Townsend Ward",
+     "wikidata": "Q1453038",
+     "role": "commander"
+    },
+    {
+     "name": "Shanghai",
+     "wikidata": "Q8686",
+     "role": "treaty port"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "Taiping Heavenly Kingdom",
+     "wikidata": "Q3486676",
+     "show": true
+    }
+   ],
+   "features": {
+    "shanghai": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "anqing",
+   "title": "Anqing falls",
+   "time": "September 1861",
+   "narrative": "Zeng Guofan's Xiang Army took Anqing on 5 September 1861, when troops under Zeng Guoquan breached the walls after a siege begun the year before. A naval blockade imposed by the Royal Navy had helped, cutting the rebels off from foreign merchants. Held by the Taipings since 1853, Anqing was their base for Anhui, Hubei and Hunan and gave access to the lower Yangtze down to Nanjing; Zeng made it his headquarters for the assault on the capital. Around the same time the Xianfeng Emperor died and the Tongzhi Emperor came to the throne.",
+   "positions": {
+    "xiang": {
+     "at": [
+      117.05,
+      30.53
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "xiang",
+     "type": "advance",
+     "path": [
+      [
+       115.95,
+       29.67
+      ],
+      [
+       116.55,
+       29.9
+      ],
+      [
+       117.05,
+       30.53
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1861,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     117.5,
+     30.8
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Anqing",
+     "wikidata": "Q10946696",
+     "role": "Qing victory"
+    },
+    {
+     "name": "Zeng Guofan",
+     "wikidata": "Q189512",
+     "role": "Qing commander"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "anqing": {
+     "state": "captured",
+     "by": "qing"
+    }
+   }
+  },
+  {
+   "id": "eastern",
+   "title": "The Eastern Expedition",
+   "time": "December 1861 – May 1862",
+   "narrative": "Near the end of 1861 the Taipings launched a last Eastern Expedition. Ningbo fell easily on 9 December, and Hangzhou was besieged and captured on 31 December, as the Wikipedia article gives it. In January 1862 they surrounded Shanghai but could not take it. The Ever Victorious Army repulsed another attack in 1862 and helped defend treaty ports such as Ningbo, reclaimed on 10 May.",
+   "positions": {
+    "taiping": {
+     "at": [
+      121.55,
+      29.87
+     ]
+    },
+    "eva": {
+     "at": [
+      121.55,
+      29.87
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "taiping",
+     "type": "march",
+     "path": [
+      [
+       121.0,
+       31.2
+      ],
+      [
+       121.0,
+       30.8
+      ],
+      [
+       120.21,
+       30.25
+      ],
+      [
+       121.0,
+       30.1
+      ],
+      [
+       121.55,
+       29.87
+      ]
+     ]
+    },
+    {
+     "unit": "eva",
+     "type": "advance",
+     "path": [
+      [
+       121.47,
+       31.23
+      ],
+      [
+       121.9,
+       30.4
+      ],
+      [
+       121.55,
+       29.87
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1861,
+    "month": 12,
+    "end": {
+     "year": 1862,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     121.0,
+     30.6
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Ever Victorious Army",
+     "wikidata": "Q2571227",
+     "role": "defended the treaty ports"
+    },
+    {
+     "name": "Taiping Heavenly Kingdom",
+     "wikidata": "Q3486676",
+     "show": true
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "east-route": {
+     "line": [
+      [
+       118.78,
+       32.04
+      ],
+      [
+       119.1773,
+       31.9646
+      ],
+      [
+       119.574,
+       31.8879
+      ],
+      [
+       119.97,
+       31.81
+      ],
+      [
+       120.1874,
+       31.6437
+      ],
+      [
+       120.4041,
+       31.477
+      ],
+      [
+       120.62,
+       31.31
+      ],
+      [
+       120.8105,
+       31.0551
+      ],
+      [
+       121.0,
+       30.8
+      ],
+      [
+       120.7357,
+       30.6172
+      ],
+      [
+       120.4723,
+       30.4339
+      ],
+      [
+       120.21,
+       30.25
+      ],
+      [
+       120.6053,
+       30.1756
+      ],
+      [
+       121.0,
+       30.1
+      ],
+      [
+       121.2753,
+       29.9853
+      ],
+      [
+       121.55,
+       29.87
+      ]
+     ]
+    },
+    "ningbo": {
+     "active": true,
+     "state": "captured",
+     "by": "taiping"
+    }
+   }
+  },
+  {
+   "id": "siege-nanjing",
+   "title": "Nanjing besieged",
+   "time": "May 1862 – June 1864",
+   "narrative": "In May 1862 the Xiang Army besieged Nanjing, and attempts by the numerically superior Taiping army to break the siege failed. Hong declared that God would defend the city while food ran low. In 1863 Shi Dakai surrendered to the Qing near the Sichuan capital, Chengdu, and was executed by slow slicing. The Qing forces, reorganised under Zeng Guofan, Zuo Zongtang and Li Hongzhang, who each led personally loyal soldiers, had re-established control in most areas by early 1864.",
+   "positions": {
+    "xiang": {
+     "at": [
+      118.9,
+      32.0
+     ]
+    },
+    "taiping": {
+     "at": [
+      118.78,
+      32.04
+     ]
+    },
+    "shi-dakai": {
+     "at": [
+      104.06,
+      30.66
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "xiang",
+     "type": "advance",
+     "path": [
+      [
+       117.05,
+       30.53
+      ],
+      [
+       118.0,
+       31.5
+      ],
+      [
+       118.9,
+       32.0
+      ]
+     ]
+    },
+    {
+     "unit": "taiping",
+     "type": "retreat",
+     "path": [
+      [
+       121.55,
+       29.87
+      ],
+      [
+       120.0,
+       31.8
+      ],
+      [
+       118.78,
+       32.04
+      ]
+     ]
+    },
+    {
+     "unit": "shi-dakai",
+     "type": "march",
+     "path": [
+      [
+       111.5,
+       30.6
+      ],
+      [
+       108.5,
+       30.0
+      ],
+      [
+       104.06,
+       30.66
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1862,
+    "month": 5,
+    "end": {
+     "year": 1864,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     116.0,
+     31.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Li Hongzhang",
+     "wikidata": "Q378517",
+     "role": "Qing commander"
+    },
+    {
+     "name": "Zuo Zongtang",
+     "wikidata": "Q230200",
+     "role": "Qing commander"
+    },
+    {
+     "name": "Shi Dakai",
+     "wikidata": "Q2033146",
+     "role": "surrendered 1863"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "terr1860": {
+     "area": [
+      [
+       120.2111,
+       31.7177
+      ],
+      [
+       119.4417,
+       30.8109
+      ],
+      [
+       119.2977,
+       30.7752
+      ],
+      [
+       119.1545,
+       30.813
+      ],
+      [
+       119.0829,
+       30.874
+      ],
+      [
+       118.5205,
+       31.9938
+      ],
+      [
+       118.5347,
+       32.1258
+      ],
+      [
+       118.6344,
+       32.228
+      ],
+      [
+       118.8376,
+       32.2595
+      ],
+      [
+       120.0303,
+       32.0289
+      ],
+      [
+       120.1948,
+       31.9288
+      ],
+      [
+       120.2344,
+       31.803
+      ]
+     ]
+    },
+    "nanjing-c": {
+     "state": "contested"
+    },
+    "ningbo": {
+     "state": "captured",
+     "by": "qing"
+    }
+   }
+  },
+  {
+   "id": "fall",
+   "title": "The fall of Tianjing",
+   "time": "June – October 1864",
+   "narrative": "Hong Xiuquan, poisoned by wild vegetables he ate as food ran out, perhaps meaning to kill himself, died in June 1864 after a twenty-day illness. His fifteen-year-old eldest son Hong Tianguifu succeeded him. In July the imperial armies took Nanjing after street-by-street fighting in the Third Battle of Nanjing, and most Taiping princes were executed. On 1 August Zeng had Hong's body exhumed, dismembered and cremated, and its ashes fired from a cannon. Tianguifu escaped but was captured on 25 October and later executed. The remaining loyalists were pushed into the highlands; one of the last, Wang Haiyang, was beaten in Guangdong on 29 January 1866.",
+   "positions": {
+    "xiang": {
+     "at": [
+      118.78,
+      32.04
+     ]
+    },
+    "taiping": {
+     "state": "hidden"
+    },
+    "shi-dakai": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "xiang",
+     "type": "attack",
+     "path": [
+      [
+       118.9,
+       32.0
+      ],
+      [
+       118.78,
+       32.04
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1864,
+    "month": 6,
+    "end": {
+     "year": 1864,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     117.5,
+     31.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Hong Tianguifu",
+     "wikidata": "Q707858",
+     "role": "last Heavenly King"
+    },
+    {
+     "name": "Zeng Guofan",
+     "wikidata": "Q189512",
+     "role": "victor"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "Taiping Heavenly Kingdom",
+     "wikidata": "Q3486676",
+     "show": true
+    }
+   ],
+   "features": {
+    "nanjing-c": {
+     "state": "captured",
+     "by": "qing"
+    },
+    "terr1860": {
+     "active": false
+    },
+    "suzhou": {
+     "active": false
+    },
+    "hangzhou": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

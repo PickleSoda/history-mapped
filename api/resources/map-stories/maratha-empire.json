@@ -1,0 +1,4617 @@
+{
+ "schema": 3,
+ "slug": "maratha-empire",
+ "kind": "expansion",
+ "entity": {
+  "name": "Maratha Empire",
+  "wikidata": "Q83618"
+ },
+ "title": "The Maratha Empire, 1674-1818",
+ "date_label": "1674-1818",
+ "year": 1674,
+ "period": {
+  "start": {
+   "year": 1674,
+   "month": 6
+  },
+  "end": {
+   "year": 1818,
+   "month": 6
+  }
+ },
+ "camera": {
+  "center": [
+   77.0,
+   20.5
+  ],
+  "zoom": 4.3
+ },
+ "intro": "In 1674 Shivaji, a Maratha noble from the hills of the western Deccan, was crowned Chhatrapati at Raigad, the head of a small but fortified kingdom carved out of the Sultanate of Bijapur. Emperor Aurangzeb spent the last quarter-century of his reign in the Deccan fighting it, at great cost to his men and treasury. In the 18th century, under the Peshwas, the Marathas rode into Malwa, Gujarat, Bengal, Delhi and the Punjab, and at Panipat in 1761 were beaten by an Afghan army. They rebuilt, held Delhi for three decades, and were broken by the East India Company in 1817 and 1818. This story follows the main thrusts in date order.",
+ "outcome": "The Company broke the confederacy in 1817 and 1818, annexed most of the Peshwa's lands and kept Satara as a princely state until 1848.",
+ "uncertainty": "Every march line and every unit path is reconstructed from named stops, not traced by the sources. The regions (the heartland, the reach and the Bengal area) are rough hulls around named places, not real borders; real extents shifted and were mostly claims to tribute. Troop numbers, such as 500,000 for Aurangzeb's army and 45,000 to 60,000 for Bhau's, come from the source articles and are uncertain. The losses at Panipat are disputed: 60,000 to 70,000 troops killed in the fighting is the believed figure, while Shejwalkar counts at least 100,000 Marathas, soldiers and non-combatants, dead during and after the battle. The articles differ on when Bhau's army retook Delhi (December 1759 or August 1760). Wikidata points for forts are approximate. The Palkhed marker is set near Nashik as the source places it. The Peshwa's 1818 flight is drawn only to Ashti, placed at the village of that name near Pandharpur, which no source article locates; where he surrendered is not given.",
+ "legend": [
+  {
+   "swatch": "#f59e0b",
+   "label": "Maratha reach (rough)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "March (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Maratha Empire - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maratha_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Shivaji - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shivaji",
+   "kind": "web"
+  },
+  {
+   "title": "Third Battle of Panipat - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat",
+   "kind": "web"
+  },
+  {
+   "title": "Third Anglo-Maratha War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Third_Anglo-Maratha_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "m",
+   "name": "Marathas",
+   "color": "#f59e0b",
+   "polity": {
+    "name": "Maratha Empire",
+    "wikidata": "Q83618"
+   }
+  },
+  {
+   "id": "g",
+   "name": "Mughals",
+   "color": "#15803d",
+   "polity": {
+    "name": "Mughal Empire",
+    "wikidata": "Q33296"
+   }
+  },
+  {
+   "id": "d",
+   "name": "Durrani and allies",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Durrani Empire",
+    "wikidata": "Q467627"
+   }
+  },
+  {
+   "id": "b",
+   "name": "East India Company",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "East India Company",
+    "wikidata": "Q83164"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "maratha",
+   "side": "m",
+   "kind": "army",
+   "label": "Maratha army"
+  },
+  {
+   "id": "maratha2",
+   "side": "m",
+   "kind": "army",
+   "label": "Balaji's force"
+  },
+  {
+   "id": "mughal",
+   "side": "g",
+   "kind": "army",
+   "label": "Aurangzeb's army"
+  },
+  {
+   "id": "peshwa",
+   "side": "m",
+   "kind": "army",
+   "label": "Baji Rao's army"
+  },
+  {
+   "id": "bhonsle",
+   "side": "m",
+   "kind": "army",
+   "label": "Raghuji Bhonsle"
+  },
+  {
+   "id": "north",
+   "side": "m",
+   "kind": "army",
+   "label": "Raghunath Rao"
+  },
+  {
+   "id": "bhau",
+   "side": "m",
+   "kind": "army",
+   "label": "Bhau's army"
+  },
+  {
+   "id": "durrani",
+   "side": "d",
+   "kind": "army",
+   "label": "Ahmad Shah's army"
+  },
+  {
+   "id": "shinde",
+   "side": "m",
+   "kind": "army",
+   "label": "Mahadaji Shinde"
+  },
+  {
+   "id": "south",
+   "side": "m",
+   "kind": "army",
+   "label": "Maratha cavalry"
+  },
+  {
+   "id": "holkar",
+   "side": "m",
+   "kind": "army",
+   "label": "Yashwantrao Holkar"
+  },
+  {
+   "id": "peshwa2",
+   "side": "m",
+   "kind": "army",
+   "label": "Peshwa Baji Rao II"
+  },
+  {
+   "id": "company",
+   "side": "b",
+   "kind": "army",
+   "label": "Company army"
+  }
+ ],
+ "features": [
+  {
+   "id": "raigad",
+   "kind": "site",
+   "label": "Raigad",
+   "at": [
+    73.446,
+    18.236
+   ],
+   "active": false,
+   "entity": {
+    "name": "Raigad Fort"
+   }
+  },
+  {
+   "id": "pune",
+   "kind": "city",
+   "label": "Pune",
+   "at": [
+    73.855,
+    18.521
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pune",
+    "wikidata": "Q1538"
+   }
+  },
+  {
+   "id": "satara",
+   "kind": "city",
+   "label": "Satara",
+   "at": [
+    74.004,
+    17.688
+   ],
+   "active": false,
+   "entity": {
+    "name": "Satara"
+   }
+  },
+  {
+   "id": "kolhapur",
+   "kind": "city",
+   "label": "Kolhapur",
+   "at": [
+    74.241,
+    16.703
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kolhapur"
+   }
+  },
+  {
+   "id": "bijapur",
+   "kind": "city",
+   "label": "Bijapur",
+   "at": [
+    75.718,
+    16.827
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bijapur"
+   }
+  },
+  {
+   "id": "golconda",
+   "kind": "site",
+   "label": "Golconda",
+   "at": [
+    78.406,
+    17.387
+   ],
+   "active": false,
+   "entity": {
+    "name": "Golconda"
+   }
+  },
+  {
+   "id": "sangameshwar",
+   "kind": "town",
+   "label": "Sangameshwar",
+   "at": [
+    73.546,
+    17.202
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sangameshwar"
+   }
+  },
+  {
+   "id": "gingee",
+   "kind": "site",
+   "label": "Gingee",
+   "at": [
+    79.396,
+    12.251
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gingee Fort",
+    "wikidata": "Q3536493"
+   }
+  },
+  {
+   "id": "delhi",
+   "kind": "city",
+   "label": "Delhi",
+   "at": [
+    77.217,
+    28.666
+   ],
+   "active": false,
+   "entity": {
+    "name": "Delhi",
+    "wikidata": "Q1353"
+   }
+  },
+  {
+   "id": "palkhed",
+   "kind": "site",
+   "label": "Palkhed (near Nashik)",
+   "at": [
+    73.79,
+    20.011
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Palkhed"
+   }
+  },
+  {
+   "id": "vasai",
+   "kind": "port",
+   "label": "Vasai",
+   "at": [
+    72.805,
+    19.343
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vasai"
+   }
+  },
+  {
+   "id": "bhopal",
+   "kind": "city",
+   "label": "Bhopal",
+   "at": [
+    77.402,
+    23.259
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bhopal"
+   }
+  },
+  {
+   "id": "cuttack",
+   "kind": "city",
+   "label": "Cuttack",
+   "at": [
+    85.879,
+    20.469
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cuttack"
+   }
+  },
+  {
+   "id": "arcot",
+   "kind": "city",
+   "label": "Arcot",
+   "at": [
+    79.32,
+    12.908
+   ],
+   "active": false,
+   "entity": {
+    "name": "Arcot"
+   }
+  },
+  {
+   "id": "lahore",
+   "kind": "city",
+   "label": "Lahore",
+   "at": [
+    74.314,
+    31.566
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lahore"
+   }
+  },
+  {
+   "id": "attock",
+   "kind": "town",
+   "label": "Attock",
+   "at": [
+    72.361,
+    33.77
+   ],
+   "active": false,
+   "entity": {
+    "name": "Attock"
+   }
+  },
+  {
+   "id": "gwalior",
+   "kind": "city",
+   "label": "Gwalior",
+   "at": [
+    78.157,
+    26.204
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gwalior"
+   }
+  },
+  {
+   "id": "seringapatam",
+   "kind": "city",
+   "label": "Seringapatam",
+   "at": [
+    76.685,
+    12.423
+   ],
+   "active": false,
+   "entity": {
+    "name": "Srirangapatna"
+   }
+  },
+  {
+   "id": "mahidpur",
+   "kind": "site",
+   "label": "Mahidpur",
+   "at": [
+    75.636,
+    23.515
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mahidpur"
+   }
+  },
+  {
+   "id": "koregaon",
+   "kind": "village",
+   "label": "Koregaon",
+   "at": [
+    74.058,
+    18.645
+   ],
+   "active": false,
+   "entity": {
+    "name": "Koregaon"
+   }
+  },
+  {
+   "id": "panipat",
+   "kind": "site",
+   "label": "Third Battle of Panipat, 1761",
+   "at": [
+    76.97,
+    29.39
+   ],
+   "entity": {
+    "name": "Third Battle of Panipat",
+    "wikidata": "Q1259218"
+   },
+   "active": false
+  },
+  {
+   "id": "core",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Maratha heartland (rough)",
+   "area": [
+    [
+     74.4396,
+     16.8436
+    ],
+    [
+     74.4028,
+     16.6586
+    ],
+    [
+     74.2625,
+     16.5267
+    ],
+    [
+     74.0689,
+     16.4951
+    ],
+    [
+     73.891,
+     16.5749
+    ],
+    [
+     73.1405,
+     18.1142
+    ],
+    [
+     73.1195,
+     18.2904
+    ],
+    [
+     73.2023,
+     18.4495
+    ],
+    [
+     73.7807,
+     18.8278
+    ],
+    [
+     74.0395,
+     18.7828
+    ],
+    [
+     74.1644,
+     18.6352
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "m"
+  },
+  {
+   "id": "reach",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Maratha reach (rough)",
+   "area": [
+    [
+     74.841,
+     16.4478
+    ],
+    [
+     74.5801,
+     16.1642
+    ],
+    [
+     74.1976,
+     16.0749
+    ],
+    [
+     73.8307,
+     16.2118
+    ],
+    [
+     73.611,
+     16.526
+    ],
+    [
+     72.1608,
+     21.1415
+    ],
+    [
+     72.4641,
+     22.3466
+    ],
+    [
+     72.6865,
+     22.6655
+    ],
+    [
+     72.9311,
+     22.7848
+    ],
+    [
+     77.2304,
+     23.8682
+    ],
+    [
+     77.6136,
+     23.8578
+    ],
+    [
+     77.8391,
+     23.7444
+    ],
+    [
+     78.0538,
+     23.4543
+    ],
+    [
+     78.0216,
+     22.9925
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "m"
+  },
+  {
+   "id": "bengal",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Bhonsle raids and Odisha",
+   "area": [
+    [
+     86.405,
+     20.25
+    ],
+    [
+     86.114,
+     19.9766
+    ],
+    [
+     85.8057,
+     19.9339
+    ],
+    [
+     79.0327,
+     20.6129
+    ],
+    [
+     78.634,
+     20.8094
+    ],
+    [
+     78.5074,
+     21.2136
+    ],
+    [
+     78.6469,
+     21.5057
+    ],
+    [
+     78.9404,
+     21.6727
+    ],
+    [
+     87.1186,
+     23.3283
+    ],
+    [
+     87.4935,
+     23.091
+    ],
+    [
+     87.57,
+     22.6787
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "m"
+  },
+  {
+   "id": "annexed",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Peshwa lands annexed, 1818",
+   "area": [
+    [
+     75.0853,
+     18.7752
+    ],
+    [
+     73.9537,
+     18.0812
+    ],
+    [
+     73.684,
+     18.1017
+    ],
+    [
+     73.4699,
+     18.259
+    ],
+    [
+     73.394,
+     18.416
+    ],
+    [
+     73.3173,
+     20.0815
+    ],
+    [
+     73.4423,
+     20.3203
+    ],
+    [
+     73.6897,
+     20.4507
+    ],
+    [
+     73.8805,
+     20.4526
+    ],
+    [
+     74.1308,
+     20.327
+    ],
+    [
+     75.0897,
+     19.4072
+    ],
+    [
+     75.2165,
+     19.1774
+    ],
+    [
+     75.2151,
+     19.0033
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "b"
+  },
+  {
+   "id": "route-south",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Aurangzeb's march south",
+   "line": [
+    [
+     76.229,
+     21.312
+    ],
+    [
+     76.4228,
+     21.0343
+    ],
+    [
+     76.6159,
+     20.7564
+    ],
+    [
+     76.8083,
+     20.4783
+    ],
+    [
+     77.0,
+     20.2
+    ],
+    [
+     76.6765,
+     20.0436
+    ],
+    [
+     76.3537,
+     19.8866
+    ],
+    [
+     76.0315,
+     19.729
+    ],
+    [
+     75.7099,
+     19.5709
+    ],
+    [
+     75.389,
+     19.4121
+    ],
+    [
+     75.0687,
+     19.2528
+    ],
+    [
+     74.749,
+     19.093
+    ],
+    [
+     74.8624,
+     18.7699
+    ],
+    [
+     74.9753,
+     18.4466
+    ],
+    [
+     75.0879,
+     18.1233
+    ],
+    [
+     75.2,
+     17.8
+    ],
+    [
+     75.33,
+     17.5569
+    ],
+    [
+     75.4597,
+     17.3137
+    ],
+    [
+     75.589,
+     17.0704
+    ],
+    [
+     75.718,
+     16.827
+    ],
+    [
+     76.0531,
+     16.8989
+    ],
+    [
+     76.3885,
+     16.9703
+    ],
+    [
+     76.7241,
+     17.0411
+    ],
+    [
+     77.06,
+     17.1114
+    ],
+    [
+     77.3961,
+     17.1812
+    ],
+    [
+     77.7325,
+     17.2503
+    ],
+    [
+     78.0691,
+     17.3189
+    ],
+    [
+     78.406,
+     17.387
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-gingee",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Rajaram to Gingee",
+   "line": [
+    [
+     73.446,
+     18.236
+    ],
+    [
+     73.4367,
+     17.8888
+    ],
+    [
+     73.4275,
+     17.5416
+    ],
+    [
+     73.4183,
+     17.1944
+    ],
+    [
+     73.4091,
+     16.8472
+    ],
+    [
+     73.4,
+     16.5
+    ],
+    [
+     73.6014,
+     16.2171
+    ],
+    [
+     73.8022,
+     15.9341
+    ],
+    [
+     74.0025,
+     15.6508
+    ],
+    [
+     74.2022,
+     15.3674
+    ],
+    [
+     74.4014,
+     15.0838
+    ],
+    [
+     74.6,
+     14.8
+    ],
+    [
+     74.8731,
+     14.5723
+    ],
+    [
+     75.1456,
+     14.3444
+    ],
+    [
+     75.4175,
+     14.1161
+    ],
+    [
+     75.6889,
+     13.8875
+    ],
+    [
+     75.9598,
+     13.6586
+    ],
+    [
+     76.2302,
+     13.4295
+    ],
+    [
+     76.5,
+     13.2
+    ],
+    [
+     76.8229,
+     13.0961
+    ],
+    [
+     77.1454,
+     12.9919
+    ],
+    [
+     77.4677,
+     12.8872
+    ],
+    [
+     77.7898,
+     12.7821
+    ],
+    [
+     78.1116,
+     12.6767
+    ],
+    [
+     78.4331,
+     12.5708
+    ],
+    [
+     78.7543,
+     12.4646
+    ],
+    [
+     79.0753,
+     12.358
+    ],
+    [
+     79.396,
+     12.251
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-1719",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "To Delhi, 1719",
+   "line": [
+    [
+     74.004,
+     17.688
+    ],
+    [
+     73.9545,
+     17.9657
+    ],
+    [
+     73.9048,
+     18.2433
+    ],
+    [
+     73.855,
+     18.521
+    ],
+    [
+     73.8421,
+     18.819
+    ],
+    [
+     73.8291,
+     19.117
+    ],
+    [
+     73.8161,
+     19.415
+    ],
+    [
+     73.8031,
+     19.713
+    ],
+    [
+     73.79,
+     20.011
+    ],
+    [
+     74.0926,
+     20.1755
+    ],
+    [
+     74.3959,
+     20.3394
+    ],
+    [
+     74.6997,
+     20.5029
+    ],
+    [
+     75.0043,
+     20.6658
+    ],
+    [
+     75.3095,
+     20.8282
+    ],
+    [
+     75.6153,
+     20.99
+    ],
+    [
+     75.9218,
+     21.1513
+    ],
+    [
+     76.229,
+     21.312
+    ],
+    [
+     76.3946,
+     21.5907
+    ],
+    [
+     76.5608,
+     21.8691
+    ],
+    [
+     76.7277,
+     22.1475
+    ],
+    [
+     76.8953,
+     22.4256
+    ],
+    [
+     77.0635,
+     22.7036
+    ],
+    [
+     77.2324,
+     22.9814
+    ],
+    [
+     77.402,
+     23.259
+    ],
+    [
+     77.4842,
+     23.5864
+    ],
+    [
+     77.5667,
+     23.9138
+    ],
+    [
+     77.6497,
+     24.2411
+    ],
+    [
+     77.7332,
+     24.5684
+    ],
+    [
+     77.817,
+     24.8956
+    ],
+    [
+     77.9013,
+     25.2228
+    ],
+    [
+     77.9861,
+     25.5499
+    ],
+    [
+     78.0713,
+     25.877
+    ],
+    [
+     78.157,
+     26.204
+    ],
+    [
+     78.0418,
+     26.5121
+    ],
+    [
+     77.9259,
+     26.8201
+    ],
+    [
+     77.8094,
+     27.128
+    ],
+    [
+     77.6922,
+     27.4358
+    ],
+    [
+     77.5744,
+     27.7435
+    ],
+    [
+     77.456,
+     28.0511
+    ],
+    [
+     77.3368,
+     28.3586
+    ],
+    [
+     77.217,
+     28.666
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-1737",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Baji Rao's march to Delhi, 1737",
+   "line": [
+    [
+     73.855,
+     18.521
+    ],
+    [
+     74.0887,
+     18.8015
+    ],
+    [
+     74.3232,
+     19.0817
+    ],
+    [
+     74.5585,
+     19.3616
+    ],
+    [
+     74.7946,
+     19.6412
+    ],
+    [
+     75.0315,
+     19.9204
+    ],
+    [
+     75.2693,
+     20.1994
+    ],
+    [
+     75.5079,
+     20.478
+    ],
+    [
+     75.7474,
+     20.7564
+    ],
+    [
+     75.9877,
+     21.0344
+    ],
+    [
+     76.229,
+     21.312
+    ],
+    [
+     76.3946,
+     21.5907
+    ],
+    [
+     76.5608,
+     21.8691
+    ],
+    [
+     76.7277,
+     22.1475
+    ],
+    [
+     76.8953,
+     22.4256
+    ],
+    [
+     77.0635,
+     22.7036
+    ],
+    [
+     77.2324,
+     22.9814
+    ],
+    [
+     77.402,
+     23.259
+    ],
+    [
+     77.4842,
+     23.5864
+    ],
+    [
+     77.5667,
+     23.9138
+    ],
+    [
+     77.6497,
+     24.2411
+    ],
+    [
+     77.7332,
+     24.5684
+    ],
+    [
+     77.817,
+     24.8956
+    ],
+    [
+     77.9013,
+     25.2228
+    ],
+    [
+     77.9861,
+     25.5499
+    ],
+    [
+     78.0713,
+     25.877
+    ],
+    [
+     78.157,
+     26.204
+    ],
+    [
+     78.0418,
+     26.5121
+    ],
+    [
+     77.9259,
+     26.8201
+    ],
+    [
+     77.8094,
+     27.128
+    ],
+    [
+     77.6922,
+     27.4358
+    ],
+    [
+     77.5744,
+     27.7435
+    ],
+    [
+     77.456,
+     28.0511
+    ],
+    [
+     77.3368,
+     28.3586
+    ],
+    [
+     77.217,
+     28.666
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-south-east",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Bhonsle to Trichinopoly",
+   "line": [
+    [
+     79.082,
+     21.15
+    ],
+    [
+     79.028,
+     20.8183
+    ],
+    [
+     78.9742,
+     20.4865
+    ],
+    [
+     78.9206,
+     20.1547
+    ],
+    [
+     78.8673,
+     19.8229
+    ],
+    [
+     78.8142,
+     19.4911
+    ],
+    [
+     78.7613,
+     19.1593
+    ],
+    [
+     78.7087,
+     18.8275
+    ],
+    [
+     78.6562,
+     18.4956
+    ],
+    [
+     78.6039,
+     18.1638
+    ],
+    [
+     78.5519,
+     17.8319
+    ],
+    [
+     78.5,
+     17.5
+    ],
+    [
+     78.5644,
+     17.1469
+    ],
+    [
+     78.6286,
+     16.7937
+    ],
+    [
+     78.6925,
+     16.4406
+    ],
+    [
+     78.7562,
+     16.0874
+    ],
+    [
+     78.8197,
+     15.7342
+    ],
+    [
+     78.8829,
+     15.381
+    ],
+    [
+     78.946,
+     15.0278
+    ],
+    [
+     79.0088,
+     14.6745
+    ],
+    [
+     79.0714,
+     14.3212
+    ],
+    [
+     79.1338,
+     13.9679
+    ],
+    [
+     79.1961,
+     13.6146
+    ],
+    [
+     79.2581,
+     13.2613
+    ],
+    [
+     79.32,
+     12.908
+    ],
+    [
+     79.2291,
+     12.6079
+    ],
+    [
+     79.1384,
+     12.3079
+    ],
+    [
+     79.0479,
+     12.0077
+    ],
+    [
+     78.9577,
+     11.7076
+    ],
+    [
+     78.8676,
+     11.4074
+    ],
+    [
+     78.7777,
+     11.1072
+    ],
+    [
+     78.688,
+     10.807
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-north",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Raghunath Rao's march, 1757",
+   "line": [
+    [
+     73.855,
+     18.521
+    ],
+    [
+     74.0887,
+     18.8015
+    ],
+    [
+     74.3232,
+     19.0817
+    ],
+    [
+     74.5585,
+     19.3616
+    ],
+    [
+     74.7946,
+     19.6412
+    ],
+    [
+     75.0315,
+     19.9204
+    ],
+    [
+     75.2693,
+     20.1994
+    ],
+    [
+     75.5079,
+     20.478
+    ],
+    [
+     75.7474,
+     20.7564
+    ],
+    [
+     75.9877,
+     21.0344
+    ],
+    [
+     76.229,
+     21.312
+    ],
+    [
+     76.3532,
+     21.6388
+    ],
+    [
+     76.478,
+     21.9656
+    ],
+    [
+     76.6033,
+     22.2923
+    ],
+    [
+     76.7293,
+     22.6188
+    ],
+    [
+     76.8558,
+     22.9453
+    ],
+    [
+     76.983,
+     23.2716
+    ],
+    [
+     77.1107,
+     23.5979
+    ],
+    [
+     77.2392,
+     23.9241
+    ],
+    [
+     77.3682,
+     24.2501
+    ],
+    [
+     77.4979,
+     24.576
+    ],
+    [
+     77.6283,
+     24.9019
+    ],
+    [
+     77.7594,
+     25.2276
+    ],
+    [
+     77.8912,
+     25.5532
+    ],
+    [
+     78.0238,
+     25.8786
+    ],
+    [
+     78.157,
+     26.204
+    ],
+    [
+     78.0418,
+     26.5121
+    ],
+    [
+     77.9259,
+     26.8201
+    ],
+    [
+     77.8094,
+     27.128
+    ],
+    [
+     77.6922,
+     27.4358
+    ],
+    [
+     77.5744,
+     27.7435
+    ],
+    [
+     77.456,
+     28.0511
+    ],
+    [
+     77.3368,
+     28.3586
+    ],
+    [
+     77.217,
+     28.666
+    ],
+    [
+     77.1351,
+     28.9074
+    ],
+    [
+     77.0527,
+     29.1487
+    ],
+    [
+     76.97,
+     29.39
+    ],
+    [
+     76.6807,
+     29.6344
+    ],
+    [
+     76.3899,
+     29.8782
+    ],
+    [
+     76.0978,
+     30.1213
+    ],
+    [
+     75.8042,
+     30.3637
+    ],
+    [
+     75.5091,
+     30.6055
+    ],
+    [
+     75.2126,
+     30.8467
+    ],
+    [
+     74.9146,
+     31.0872
+    ],
+    [
+     74.6151,
+     31.3269
+    ],
+    [
+     74.314,
+     31.566
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-bhau",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Bhau's march to Panipat",
+   "line": [
+    [
+     76.214,
+     19.586
+    ],
+    [
+     76.217,
+     19.9312
+    ],
+    [
+     76.22,
+     20.2764
+    ],
+    [
+     76.223,
+     20.6216
+    ],
+    [
+     76.226,
+     20.9668
+    ],
+    [
+     76.229,
+     21.312
+    ],
+    [
+     76.3946,
+     21.5907
+    ],
+    [
+     76.5608,
+     21.8691
+    ],
+    [
+     76.7277,
+     22.1475
+    ],
+    [
+     76.8953,
+     22.4256
+    ],
+    [
+     77.0635,
+     22.7036
+    ],
+    [
+     77.2324,
+     22.9814
+    ],
+    [
+     77.402,
+     23.259
+    ],
+    [
+     77.4842,
+     23.5864
+    ],
+    [
+     77.5667,
+     23.9138
+    ],
+    [
+     77.6497,
+     24.2411
+    ],
+    [
+     77.7332,
+     24.5684
+    ],
+    [
+     77.817,
+     24.8956
+    ],
+    [
+     77.9013,
+     25.2228
+    ],
+    [
+     77.9861,
+     25.5499
+    ],
+    [
+     78.0713,
+     25.877
+    ],
+    [
+     78.157,
+     26.204
+    ],
+    [
+     78.1083,
+     26.5277
+    ],
+    [
+     78.0593,
+     26.8514
+    ],
+    [
+     78.01,
+     27.175
+    ],
+    [
+     77.8531,
+     27.4736
+    ],
+    [
+     77.6954,
+     27.7719
+    ],
+    [
+     77.5368,
+     28.0701
+    ],
+    [
+     77.3774,
+     28.3682
+    ],
+    [
+     77.217,
+     28.666
+    ],
+    [
+     77.1351,
+     28.9074
+    ],
+    [
+     77.0527,
+     29.1487
+    ],
+    [
+     76.97,
+     29.39
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "coronation",
+   "title": "Shivaji's kingdom at Raigad",
+   "time": "June 1674",
+   "narrative": "Shivaji had won his first forts from the Sultanate of Bijapur from 1645, starting with Torna, and built a compact realm in the hills of the western Deccan, with some 300 forts and naval bases on the west coast by his death. On 6 June 1674 he was crowned Chhatrapati at Raigad, sovereign of the new Maratha kingdom. The realm covered only about 4.1% of the subcontinent, though it was spread over large tracts. The map shows the core, drawn roughly around the hill forts of Raigad, Torna, Pratapgad and Panhala.",
+   "positions": {
+    "maratha": {
+     "at": [
+      73.446,
+      18.236
+     ]
+    }
+   },
+   "date": {
+    "year": 1674,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     74.5,
+     17.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "role": "the new kingdom",
+     "show": true
+    },
+    {
+     "name": "Shivaji",
+     "wikidata": "Q239505",
+     "role": "founder, crowned Chhatrapati"
+    },
+    {
+     "name": "Mughal Empire",
+     "wikidata": "Q33296",
+     "role": "the great neighbour to the north",
+     "show": true
+    }
+   ],
+   "features": {
+    "core": {
+     "active": true,
+     "area": [
+      [
+       74.4396,
+       16.8436
+      ],
+      [
+       74.4028,
+       16.6586
+      ],
+      [
+       74.2625,
+       16.5267
+      ],
+      [
+       74.0689,
+       16.4951
+      ],
+      [
+       73.891,
+       16.5749
+      ],
+      [
+       73.1405,
+       18.1142
+      ],
+      [
+       73.1195,
+       18.2904
+      ],
+      [
+       73.2023,
+       18.4495
+      ],
+      [
+       73.7807,
+       18.8278
+      ],
+      [
+       74.0395,
+       18.7828
+      ],
+      [
+       74.1644,
+       18.6352
+      ]
+     ]
+    },
+    "raigad": {
+     "active": true
+    },
+    "pune": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "aurangzeb-south",
+   "title": "Aurangzeb marches south",
+   "time": "1681 to 1689",
+   "narrative": "Shivaji died in 1680 and his son Sambhaji took the throne the next year. Emperor Aurangzeb, to break the alliance between his rebel son Akbar and the Marathas, moved south in 1681 with his whole court and an army the source puts at about 500,000. He went on to take the sultanates of Bijapur and Golconda, while Sambhaji led the Marathas against the Mughals with success for eight years. The emperor stayed in the Deccan for the rest of his reign, and the war cost his men and treasury dearly.",
+   "positions": {
+    "mughal": {
+     "at": [
+      78.406,
+      17.387
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mughal",
+     "type": "march",
+     "path": [
+      [
+       76.229,
+       21.312
+      ],
+      [
+       77.0,
+       20.2
+      ],
+      [
+       74.749,
+       19.093
+      ],
+      [
+       75.2,
+       17.8
+      ],
+      [
+       75.718,
+       16.827
+      ],
+      [
+       77.0,
+       17.1
+      ],
+      [
+       78.406,
+       17.387
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1681,
+    "month": 1,
+    "end": {
+     "year": 1689,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     76.5,
+     18.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Aurangzeb",
+     "wikidata": "Q485547",
+     "role": "emperor in the Deccan"
+    },
+    {
+     "name": "Sambhaji",
+     "wikidata": "Q2737041",
+     "role": "second Chhatrapati"
+    },
+    {
+     "name": "Mughal Empire",
+     "wikidata": "Q33296",
+     "show": true
+    },
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-south": {
+     "active": true,
+     "line": [
+      [
+       76.229,
+       21.312
+      ],
+      [
+       76.4228,
+       21.0343
+      ],
+      [
+       76.6159,
+       20.7564
+      ],
+      [
+       76.8083,
+       20.4783
+      ],
+      [
+       77.0,
+       20.2
+      ],
+      [
+       76.6765,
+       20.0436
+      ],
+      [
+       76.3537,
+       19.8866
+      ],
+      [
+       76.0315,
+       19.729
+      ],
+      [
+       75.7099,
+       19.5709
+      ],
+      [
+       75.389,
+       19.4121
+      ],
+      [
+       75.0687,
+       19.2528
+      ],
+      [
+       74.749,
+       19.093
+      ],
+      [
+       74.8624,
+       18.7699
+      ],
+      [
+       74.9753,
+       18.4466
+      ],
+      [
+       75.0879,
+       18.1233
+      ],
+      [
+       75.2,
+       17.8
+      ],
+      [
+       75.33,
+       17.5569
+      ],
+      [
+       75.4597,
+       17.3137
+      ],
+      [
+       75.589,
+       17.0704
+      ],
+      [
+       75.718,
+       16.827
+      ],
+      [
+       76.0531,
+       16.8989
+      ],
+      [
+       76.3885,
+       16.9703
+      ],
+      [
+       76.7241,
+       17.0411
+      ],
+      [
+       77.06,
+       17.1114
+      ],
+      [
+       77.3961,
+       17.1812
+      ],
+      [
+       77.7325,
+       17.2503
+      ],
+      [
+       78.0691,
+       17.3189
+      ],
+      [
+       78.406,
+       17.387
+      ]
+     ]
+    },
+    "bijapur": {
+     "active": true,
+     "state": "captured",
+     "by": "g"
+    },
+    "golconda": {
+     "active": true,
+     "state": "captured",
+     "by": "g"
+    }
+   }
+  },
+  {
+   "id": "sambhaji",
+   "title": "Sambhaji taken; the court moves to Gingee",
+   "time": "1689 to 1700",
+   "narrative": "In February 1689 Sambhaji was ambushed and seized at Sangameshwar by Mughal troops and executed in March. His half-brother Rajaram took the throne while the Mughal siege of Raigad went on, and fled to Vishalgad and then to Gingee, in present-day Tamil Nadu. From there the Marathas raided Mughal territory and won forts back under commanders such as Santaji Ghorpade and Dhanaji Jadhav. Rajaram offered a truce in 1697, which Aurangzeb turned down. Rajaram died in 1700 and his widow Tarabai took control in the name of her son, Shivaji II.",
+   "positions": {
+    "maratha": {
+     "at": [
+      79.396,
+      12.251
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "maratha",
+     "type": "march",
+     "path": [
+      [
+       73.446,
+       18.236
+      ],
+      [
+       73.4,
+       16.5
+      ],
+      [
+       74.6,
+       14.8
+      ],
+      [
+       76.5,
+       13.2
+      ],
+      [
+       79.396,
+       12.251
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1689,
+    "month": 2,
+    "end": {
+     "year": 1700,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     76.5,
+     16.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Sambhaji",
+     "wikidata": "Q2737041",
+     "role": "captured and executed"
+    },
+    {
+     "name": "Aurangzeb",
+     "wikidata": "Q485547"
+    },
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    },
+    {
+     "name": "Gingee Fort",
+     "wikidata": "Q3536493",
+     "role": "Rajaram's refuge"
+    }
+   ],
+   "features": {
+    "route-south": {
+     "active": false
+    },
+    "gingee": {
+     "active": true
+    },
+    "sangameshwar": {
+     "active": true,
+     "state": "contested"
+    },
+    "route-gingee": {
+     "active": true,
+     "line": [
+      [
+       73.446,
+       18.236
+      ],
+      [
+       73.4367,
+       17.8888
+      ],
+      [
+       73.4275,
+       17.5416
+      ],
+      [
+       73.4183,
+       17.1944
+      ],
+      [
+       73.4091,
+       16.8472
+      ],
+      [
+       73.4,
+       16.5
+      ],
+      [
+       73.6014,
+       16.2171
+      ],
+      [
+       73.8022,
+       15.9341
+      ],
+      [
+       74.0025,
+       15.6508
+      ],
+      [
+       74.2022,
+       15.3674
+      ],
+      [
+       74.4014,
+       15.0838
+      ],
+      [
+       74.6,
+       14.8
+      ],
+      [
+       74.8731,
+       14.5723
+      ],
+      [
+       75.1456,
+       14.3444
+      ],
+      [
+       75.4175,
+       14.1161
+      ],
+      [
+       75.6889,
+       13.8875
+      ],
+      [
+       75.9598,
+       13.6586
+      ],
+      [
+       76.2302,
+       13.4295
+      ],
+      [
+       76.5,
+       13.2
+      ],
+      [
+       76.8229,
+       13.0961
+      ],
+      [
+       77.1454,
+       12.9919
+      ],
+      [
+       77.4677,
+       12.8872
+      ],
+      [
+       77.7898,
+       12.7821
+      ],
+      [
+       78.1116,
+       12.6767
+      ],
+      [
+       78.4331,
+       12.5708
+      ],
+      [
+       78.7543,
+       12.4646
+      ],
+      [
+       79.0753,
+       12.358
+      ],
+      [
+       79.396,
+       12.251
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "shahu",
+   "title": "Aurangzeb's death and a divided house",
+   "time": "1707",
+   "narrative": "Aurangzeb died in 1707 after a quarter-century in the south. The new emperor, Bahadur Shah I, released Shivaji's grandson Shahu, who claimed the throne against his aunt Tarabai and her son. Two rival seats of government came into being, Shahu's at Satara and Tarabai's at Kolhapur, and the Mughal-Maratha war turned three-cornered. In 1713 Shahu named Balaji Vishwanath as his Peshwa, and the Peshwa won Mughal recognition of Shahu as Shivaji's rightful heir. In later decades the Peshwas, of the Bhat family, became the effective rulers of the state.",
+   "positions": {
+    "mughal": {
+     "state": "hidden"
+    },
+    "maratha": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1707
+   },
+   "camera": {
+    "center": [
+     75.5,
+     17.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Shahu I",
+     "wikidata": "Q3633171",
+     "role": "Chhatrapati at Satara"
+    },
+    {
+     "name": "Balaji Vishwanath",
+     "wikidata": "Q4849857",
+     "role": "Peshwa from 1713"
+    },
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-gingee": {
+     "active": false
+    },
+    "gingee": {
+     "active": false
+    },
+    "sangameshwar": {
+     "active": false
+    },
+    "satara": {
+     "active": true,
+     "state": "contested"
+    },
+    "kolhapur": {
+     "active": true,
+     "state": "contested"
+    },
+    "core": {
+     "area": [
+      [
+       74.7014,
+       16.7912
+      ],
+      [
+       74.6377,
+       16.4629
+      ],
+      [
+       74.3557,
+       16.267
+      ],
+      [
+       74.0108,
+       16.3112
+      ],
+      [
+       73.684,
+       16.6244
+      ],
+      [
+       72.9729,
+       18.2207
+      ],
+      [
+       73.0966,
+       18.5397
+      ],
+      [
+       73.656,
+       18.9292
+      ],
+      [
+       74.0264,
+       18.9403
+      ],
+      [
+       74.292,
+       18.696
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "delhi-1719",
+   "title": "To Delhi with the Sayyids",
+   "time": "1719",
+   "narrative": "Balaji Vishwanath led a Maratha force to Delhi in 1719 alongside Sayyid Hussain Ali, the Mughal governor of the Deccan, and the emperor Farrukhsiyar was deposed. The new teenage emperor, a puppet of the Sayyid brothers, granted Shahu the right to collect chauth and sardeshmukhi from the six Mughal provinces of the Deccan, and full possession of the lands Shivaji had held in 1680. Balaji also won the release of Shahu's mother, Yesubai, from Mughal captivity. From Shahu's time the Marathas recognised the Mughal emperor as their nominal overlord.",
+   "positions": {
+    "maratha2": {
+     "at": [
+      77.217,
+      28.666
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "maratha2",
+     "type": "march",
+     "path": [
+      [
+       74.004,
+       17.688
+      ],
+      [
+       73.855,
+       18.521
+      ],
+      [
+       73.79,
+       20.011
+      ],
+      [
+       76.229,
+       21.312
+      ],
+      [
+       77.402,
+       23.259
+      ],
+      [
+       78.157,
+       26.204
+      ],
+      [
+       77.217,
+       28.666
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1719
+   },
+   "camera": {
+    "center": [
+     76.0,
+     23.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Balaji Vishwanath",
+     "wikidata": "Q4849857",
+     "role": "led the Maratha force"
+    },
+    {
+     "name": "Mughal Empire",
+     "wikidata": "Q33296",
+     "role": "its emperor was deposed",
+     "show": true
+    },
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-1719": {
+     "active": true,
+     "line": [
+      [
+       74.004,
+       17.688
+      ],
+      [
+       73.9545,
+       17.9657
+      ],
+      [
+       73.9048,
+       18.2433
+      ],
+      [
+       73.855,
+       18.521
+      ],
+      [
+       73.8421,
+       18.819
+      ],
+      [
+       73.8291,
+       19.117
+      ],
+      [
+       73.8161,
+       19.415
+      ],
+      [
+       73.8031,
+       19.713
+      ],
+      [
+       73.79,
+       20.011
+      ],
+      [
+       74.0926,
+       20.1755
+      ],
+      [
+       74.3959,
+       20.3394
+      ],
+      [
+       74.6997,
+       20.5029
+      ],
+      [
+       75.0043,
+       20.6658
+      ],
+      [
+       75.3095,
+       20.8282
+      ],
+      [
+       75.6153,
+       20.99
+      ],
+      [
+       75.9218,
+       21.1513
+      ],
+      [
+       76.229,
+       21.312
+      ],
+      [
+       76.3946,
+       21.5907
+      ],
+      [
+       76.5608,
+       21.8691
+      ],
+      [
+       76.7277,
+       22.1475
+      ],
+      [
+       76.8953,
+       22.4256
+      ],
+      [
+       77.0635,
+       22.7036
+      ],
+      [
+       77.2324,
+       22.9814
+      ],
+      [
+       77.402,
+       23.259
+      ],
+      [
+       77.4842,
+       23.5864
+      ],
+      [
+       77.5667,
+       23.9138
+      ],
+      [
+       77.6497,
+       24.2411
+      ],
+      [
+       77.7332,
+       24.5684
+      ],
+      [
+       77.817,
+       24.8956
+      ],
+      [
+       77.9013,
+       25.2228
+      ],
+      [
+       77.9861,
+       25.5499
+      ],
+      [
+       78.0713,
+       25.877
+      ],
+      [
+       78.157,
+       26.204
+      ],
+      [
+       78.0418,
+       26.5121
+      ],
+      [
+       77.9259,
+       26.8201
+      ],
+      [
+       77.8094,
+       27.128
+      ],
+      [
+       77.6922,
+       27.4358
+      ],
+      [
+       77.5744,
+       27.7435
+      ],
+      [
+       77.456,
+       28.0511
+      ],
+      [
+       77.3368,
+       28.3586
+      ],
+      [
+       77.217,
+       28.666
+      ]
+     ]
+    },
+    "delhi": {
+     "active": true
+    },
+    "bijapur": {
+     "active": false
+    },
+    "golconda": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "bajirao",
+   "title": "Baji Rao I breaks out of the Deccan",
+   "time": "1728 to 1740",
+   "narrative": "Baji Rao I became Peshwa in 1720, after his father's death. On 28 February 1728 he defeated the Nizam, Qamar-ud-din Khan, at Palkhed near Nashik. In 1737 the Marathas raided the outskirts of Delhi, and the Nizam, coming to the Mughals' aid, was beaten at Bhopal, after which the Mughals paid a large tribute and ceded Malwa. His brother Chimaji Appa took Vasai from the Portuguese in 1739. Baji Rao is credited with expanding the kingdom tenfold, from 3% to 30% of the modern Indian landscape, between 1720 and 1740.",
+   "positions": {
+    "maratha2": {
+     "state": "hidden"
+    },
+    "peshwa": {
+     "at": [
+      77.217,
+      28.666
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "peshwa",
+     "type": "march",
+     "path": [
+      [
+       73.855,
+       18.521
+      ],
+      [
+       76.229,
+       21.312
+      ],
+      [
+       77.402,
+       23.259
+      ],
+      [
+       78.157,
+       26.204
+      ],
+      [
+       77.217,
+       28.666
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1728,
+    "month": 2,
+    "end": {
+     "year": 1740,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     75.5,
+     22.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Baji Rao I",
+     "wikidata": "Q2514706",
+     "role": "Peshwa"
+    },
+    {
+     "name": "Mughal Empire",
+     "wikidata": "Q33296",
+     "show": true
+    },
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    },
+    {
+     "name": "Portuguese India",
+     "wikidata": "Q323904",
+     "role": "lost Vasai"
+    }
+   ],
+   "features": {
+    "route-1737": {
+     "active": true,
+     "line": [
+      [
+       73.855,
+       18.521
+      ],
+      [
+       74.0887,
+       18.8015
+      ],
+      [
+       74.3232,
+       19.0817
+      ],
+      [
+       74.5585,
+       19.3616
+      ],
+      [
+       74.7946,
+       19.6412
+      ],
+      [
+       75.0315,
+       19.9204
+      ],
+      [
+       75.2693,
+       20.1994
+      ],
+      [
+       75.5079,
+       20.478
+      ],
+      [
+       75.7474,
+       20.7564
+      ],
+      [
+       75.9877,
+       21.0344
+      ],
+      [
+       76.229,
+       21.312
+      ],
+      [
+       76.3946,
+       21.5907
+      ],
+      [
+       76.5608,
+       21.8691
+      ],
+      [
+       76.7277,
+       22.1475
+      ],
+      [
+       76.8953,
+       22.4256
+      ],
+      [
+       77.0635,
+       22.7036
+      ],
+      [
+       77.2324,
+       22.9814
+      ],
+      [
+       77.402,
+       23.259
+      ],
+      [
+       77.4842,
+       23.5864
+      ],
+      [
+       77.5667,
+       23.9138
+      ],
+      [
+       77.6497,
+       24.2411
+      ],
+      [
+       77.7332,
+       24.5684
+      ],
+      [
+       77.817,
+       24.8956
+      ],
+      [
+       77.9013,
+       25.2228
+      ],
+      [
+       77.9861,
+       25.5499
+      ],
+      [
+       78.0713,
+       25.877
+      ],
+      [
+       78.157,
+       26.204
+      ],
+      [
+       78.0418,
+       26.5121
+      ],
+      [
+       77.9259,
+       26.8201
+      ],
+      [
+       77.8094,
+       27.128
+      ],
+      [
+       77.6922,
+       27.4358
+      ],
+      [
+       77.5744,
+       27.7435
+      ],
+      [
+       77.456,
+       28.0511
+      ],
+      [
+       77.3368,
+       28.3586
+      ],
+      [
+       77.217,
+       28.666
+      ]
+     ]
+    },
+    "route-1719": {
+     "active": false
+    },
+    "palkhed": {
+     "active": true,
+     "state": "held"
+    },
+    "vasai": {
+     "active": true,
+     "state": "captured",
+     "by": "m"
+    },
+    "bhopal": {
+     "active": true
+    },
+    "reach": {
+     "active": true,
+     "area": [
+      [
+       74.841,
+       16.4478
+      ],
+      [
+       74.5801,
+       16.1642
+      ],
+      [
+       74.1976,
+       16.0749
+      ],
+      [
+       73.8307,
+       16.2118
+      ],
+      [
+       73.611,
+       16.526
+      ],
+      [
+       72.1608,
+       21.1415
+      ],
+      [
+       72.4641,
+       22.3466
+      ],
+      [
+       72.6865,
+       22.6655
+      ],
+      [
+       72.9311,
+       22.7848
+      ],
+      [
+       77.2304,
+       23.8682
+      ],
+      [
+       77.6136,
+       23.8578
+      ],
+      [
+       77.8391,
+       23.7444
+      ],
+      [
+       78.0538,
+       23.4543
+      ],
+      [
+       78.0216,
+       22.9925
+      ]
+     ]
+    },
+    "core": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "bhonsle-east",
+   "title": "Raghuji Bhonsle in the south and east",
+   "time": "1740 to 1751",
+   "narrative": "While the Peshwa's armies pressed north, Raghuji Bhonsle of Nagpur turned both south and east. In 1740 he beat the Nawab of Arcot, Dost Ali, at the Damalcherry pass and took Arcot, then forced Chanda Sahib to surrender Trichinopoly in March 1741. Between 1741 and 1748 he launched six expeditions into Bengal, and Odisha was annexed. In 1751 the Nawab Alivardi Khan ceded Cuttack and agreed to pay an annual chauth. Sources of the time record the plundering and killing in Bengal.",
+   "positions": {
+    "peshwa": {
+     "state": "hidden"
+    },
+    "bhonsle": {
+     "at": [
+      78.688,
+      10.807
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bhonsle",
+     "type": "march",
+     "path": [
+      [
+       79.082,
+       21.15
+      ],
+      [
+       78.5,
+       17.5
+      ],
+      [
+       79.32,
+       12.908
+      ],
+      [
+       78.688,
+       10.807
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1740,
+    "month": 1,
+    "end": {
+     "year": 1751,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     80.5,
+     17.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    },
+    {
+     "name": "Mughal Empire",
+     "wikidata": "Q33296",
+     "role": "Bengal was its province",
+     "show": false
+    }
+   ],
+   "features": {
+    "route-south-east": {
+     "active": true,
+     "line": [
+      [
+       79.082,
+       21.15
+      ],
+      [
+       79.028,
+       20.8183
+      ],
+      [
+       78.9742,
+       20.4865
+      ],
+      [
+       78.9206,
+       20.1547
+      ],
+      [
+       78.8673,
+       19.8229
+      ],
+      [
+       78.8142,
+       19.4911
+      ],
+      [
+       78.7613,
+       19.1593
+      ],
+      [
+       78.7087,
+       18.8275
+      ],
+      [
+       78.6562,
+       18.4956
+      ],
+      [
+       78.6039,
+       18.1638
+      ],
+      [
+       78.5519,
+       17.8319
+      ],
+      [
+       78.5,
+       17.5
+      ],
+      [
+       78.5644,
+       17.1469
+      ],
+      [
+       78.6286,
+       16.7937
+      ],
+      [
+       78.6925,
+       16.4406
+      ],
+      [
+       78.7562,
+       16.0874
+      ],
+      [
+       78.8197,
+       15.7342
+      ],
+      [
+       78.8829,
+       15.381
+      ],
+      [
+       78.946,
+       15.0278
+      ],
+      [
+       79.0088,
+       14.6745
+      ],
+      [
+       79.0714,
+       14.3212
+      ],
+      [
+       79.1338,
+       13.9679
+      ],
+      [
+       79.1961,
+       13.6146
+      ],
+      [
+       79.2581,
+       13.2613
+      ],
+      [
+       79.32,
+       12.908
+      ],
+      [
+       79.2291,
+       12.6079
+      ],
+      [
+       79.1384,
+       12.3079
+      ],
+      [
+       79.0479,
+       12.0077
+      ],
+      [
+       78.9577,
+       11.7076
+      ],
+      [
+       78.8676,
+       11.4074
+      ],
+      [
+       78.7777,
+       11.1072
+      ],
+      [
+       78.688,
+       10.807
+      ]
+     ]
+    },
+    "cuttack": {
+     "active": true,
+     "state": "captured",
+     "by": "m"
+    },
+    "bengal": {
+     "active": true,
+     "area": [
+      [
+       86.405,
+       20.2499
+      ],
+      [
+       86.1139,
+       19.9765
+      ],
+      [
+       85.8056,
+       19.9339
+      ],
+      [
+       79.0328,
+       20.6129
+      ],
+      [
+       78.6346,
+       20.8086
+      ],
+      [
+       78.5072,
+       21.2118
+      ],
+      [
+       78.7299,
+       21.5779
+      ],
+      [
+       83.6542,
+       24.9387
+      ],
+      [
+       84.0924,
+       25.033
+      ],
+      [
+       87.314,
+       23.2555
+      ],
+      [
+       87.5414,
+       23.0059
+      ],
+      [
+       87.5325,
+       22.5771
+      ]
+     ]
+    },
+    "route-1737": {
+     "active": false
+    },
+    "arcot": {
+     "active": true
+    },
+    "palkhed": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "delhi-1757",
+   "title": "Raghunath Rao reaches Delhi and Lahore",
+   "time": "1756 to 1758",
+   "narrative": "After the Afghan Ahmad Shah Abdali plundered Delhi in 1756 and withdrew, Raghunath Rao, brother of the Peshwa Balaji Bajirao, pushed into the gap. Delhi was taken by his army in August 1757 against the Afghan garrison. In 1758 Raghunath Rao and Adina Beg Khan, with Sikh help, drove the Afghans out of Lahore, and the Maratha and Sikh horse pursued them and took Attock. The Panipat article calls this the high-water mark of Maratha expansion. The source also counts ten Maratha sackings of Delhi between 1737 and 1788.",
+   "positions": {
+    "bhonsle": {
+     "state": "hidden"
+    },
+    "north": {
+     "at": [
+      74.314,
+      31.566
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "north",
+     "type": "march",
+     "path": [
+      [
+       73.855,
+       18.521
+      ],
+      [
+       76.229,
+       21.312
+      ],
+      [
+       78.157,
+       26.204
+      ],
+      [
+       77.217,
+       28.666
+      ],
+      [
+       76.97,
+       29.39
+      ],
+      [
+       74.314,
+       31.566
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1757,
+    "month": 8,
+    "end": {
+     "year": 1758,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     75.5,
+     27.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Raghunathrao",
+     "wikidata": "Q7283047",
+     "role": "commander"
+    },
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    },
+    {
+     "name": "Durrani Empire",
+     "wikidata": "Q467627",
+     "role": "its garrison was beaten",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-north": {
+     "active": true,
+     "line": [
+      [
+       73.855,
+       18.521
+      ],
+      [
+       74.0887,
+       18.8015
+      ],
+      [
+       74.3232,
+       19.0817
+      ],
+      [
+       74.5585,
+       19.3616
+      ],
+      [
+       74.7946,
+       19.6412
+      ],
+      [
+       75.0315,
+       19.9204
+      ],
+      [
+       75.2693,
+       20.1994
+      ],
+      [
+       75.5079,
+       20.478
+      ],
+      [
+       75.7474,
+       20.7564
+      ],
+      [
+       75.9877,
+       21.0344
+      ],
+      [
+       76.229,
+       21.312
+      ],
+      [
+       76.3532,
+       21.6388
+      ],
+      [
+       76.478,
+       21.9656
+      ],
+      [
+       76.6033,
+       22.2923
+      ],
+      [
+       76.7293,
+       22.6188
+      ],
+      [
+       76.8558,
+       22.9453
+      ],
+      [
+       76.983,
+       23.2716
+      ],
+      [
+       77.1107,
+       23.5979
+      ],
+      [
+       77.2392,
+       23.9241
+      ],
+      [
+       77.3682,
+       24.2501
+      ],
+      [
+       77.4979,
+       24.576
+      ],
+      [
+       77.6283,
+       24.9019
+      ],
+      [
+       77.7594,
+       25.2276
+      ],
+      [
+       77.8912,
+       25.5532
+      ],
+      [
+       78.0238,
+       25.8786
+      ],
+      [
+       78.157,
+       26.204
+      ],
+      [
+       78.0418,
+       26.5121
+      ],
+      [
+       77.9259,
+       26.8201
+      ],
+      [
+       77.8094,
+       27.128
+      ],
+      [
+       77.6922,
+       27.4358
+      ],
+      [
+       77.5744,
+       27.7435
+      ],
+      [
+       77.456,
+       28.0511
+      ],
+      [
+       77.3368,
+       28.3586
+      ],
+      [
+       77.217,
+       28.666
+      ],
+      [
+       77.1351,
+       28.9074
+      ],
+      [
+       77.0527,
+       29.1487
+      ],
+      [
+       76.97,
+       29.39
+      ],
+      [
+       76.6807,
+       29.6344
+      ],
+      [
+       76.3899,
+       29.8782
+      ],
+      [
+       76.0978,
+       30.1213
+      ],
+      [
+       75.8042,
+       30.3637
+      ],
+      [
+       75.5091,
+       30.6055
+      ],
+      [
+       75.2126,
+       30.8467
+      ],
+      [
+       74.9146,
+       31.0872
+      ],
+      [
+       74.6151,
+       31.3269
+      ],
+      [
+       74.314,
+       31.566
+      ]
+     ]
+    },
+    "delhi": {
+     "state": "captured",
+     "by": "m"
+    },
+    "route-south-east": {
+     "active": false
+    },
+    "lahore": {
+     "active": true,
+     "state": "contested"
+    },
+    "attock": {
+     "active": true,
+     "state": "captured",
+     "by": "m"
+    },
+    "arcot": {
+     "active": false
+    },
+    "bengal": {
+     "active": false
+    },
+    "reach": {
+     "area": [
+      [
+       86.0996,
+       19.7821
+      ],
+      [
+       74.2047,
+       15.9845
+      ],
+      [
+       73.9082,
+       16.0583
+      ],
+      [
+       73.5806,
+       16.363
+      ],
+      [
+       72.0635,
+       21.1463
+      ],
+      [
+       73.4789,
+       31.6585
+      ],
+      [
+       73.8122,
+       32.1451
+      ],
+      [
+       74.2882,
+       32.285
+      ],
+      [
+       74.906,
+       32.0777
+      ],
+      [
+       86.4597,
+       20.9373
+      ],
+      [
+       86.6437,
+       20.4072
+      ],
+      [
+       86.4743,
+       20.016
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bhau-march",
+   "title": "Sadashivrao Bhau marches north",
+   "time": "1760",
+   "narrative": "To answer the Afghan return, a fresh army under Sadashivrao Bhau, third in authority after the Chhatrapati and the Peshwa, set out north from Patdur on 14 March 1760. The Panipat article puts it at 45,000 to 60,000 troops with roughly 200,000 non-combatants, many of them pilgrims; the bulk of the army stayed in the Deccan with the Peshwa. Ahmad Shah Durrani, backed by the Rohillas of Najib-ud-Daula, won over Shuja-ud-Daula of Oudh at Anupshahr. In late October he crossed the Yamuna at Baghpat, and the Marathas dug in at Panipat, each army now blocking the other's road home.",
+   "positions": {
+    "north": {
+     "state": "hidden"
+    },
+    "bhau": {
+     "at": [
+      76.97,
+      29.39
+     ]
+    },
+    "durrani": {
+     "at": [
+      76.99,
+      29.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bhau",
+     "type": "march",
+     "path": [
+      [
+       76.214,
+       19.586
+      ],
+      [
+       76.229,
+       21.312
+      ],
+      [
+       77.402,
+       23.259
+      ],
+      [
+       78.157,
+       26.204
+      ],
+      [
+       78.01,
+       27.175
+      ],
+      [
+       77.217,
+       28.666
+      ],
+      [
+       76.97,
+       29.39
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "durrani",
+     "type": "march",
+     "path": [
+      [
+       78.268,
+       28.357
+      ],
+      [
+       77.29,
+       28.673
+      ],
+      [
+       77.219,
+       28.943
+      ],
+      [
+       77.009,
+       29.238
+      ],
+      [
+       76.99,
+       29.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1760,
+    "month": 3,
+    "end": {
+     "year": 1760,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     76.5,
+     25.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Sadashivrao Bhau",
+     "wikidata": "Q3632646",
+     "role": "commander"
+    },
+    {
+     "name": "Durrani Empire",
+     "wikidata": "Q467627",
+     "role": "invading army",
+     "show": true
+    },
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-bhau": {
+     "active": true,
+     "line": [
+      [
+       76.214,
+       19.586
+      ],
+      [
+       76.217,
+       19.9312
+      ],
+      [
+       76.22,
+       20.2764
+      ],
+      [
+       76.223,
+       20.6216
+      ],
+      [
+       76.226,
+       20.9668
+      ],
+      [
+       76.229,
+       21.312
+      ],
+      [
+       76.3946,
+       21.5907
+      ],
+      [
+       76.5608,
+       21.8691
+      ],
+      [
+       76.7277,
+       22.1475
+      ],
+      [
+       76.8953,
+       22.4256
+      ],
+      [
+       77.0635,
+       22.7036
+      ],
+      [
+       77.2324,
+       22.9814
+      ],
+      [
+       77.402,
+       23.259
+      ],
+      [
+       77.4842,
+       23.5864
+      ],
+      [
+       77.5667,
+       23.9138
+      ],
+      [
+       77.6497,
+       24.2411
+      ],
+      [
+       77.7332,
+       24.5684
+      ],
+      [
+       77.817,
+       24.8956
+      ],
+      [
+       77.9013,
+       25.2228
+      ],
+      [
+       77.9861,
+       25.5499
+      ],
+      [
+       78.0713,
+       25.877
+      ],
+      [
+       78.157,
+       26.204
+      ],
+      [
+       78.1083,
+       26.5277
+      ],
+      [
+       78.0593,
+       26.8514
+      ],
+      [
+       78.01,
+       27.175
+      ],
+      [
+       77.8531,
+       27.4736
+      ],
+      [
+       77.6954,
+       27.7719
+      ],
+      [
+       77.5368,
+       28.0701
+      ],
+      [
+       77.3774,
+       28.3682
+      ],
+      [
+       77.217,
+       28.666
+      ],
+      [
+       77.1351,
+       28.9074
+      ],
+      [
+       77.0527,
+       29.1487
+      ],
+      [
+       76.97,
+       29.39
+      ]
+     ]
+    },
+    "route-north": {
+     "active": false
+    },
+    "lahore": {
+     "active": false
+    },
+    "attock": {
+     "active": false
+    },
+    "reach": {
+     "area": [
+      [
+       86.1,
+       19.7823
+      ],
+      [
+       74.204,
+       15.9846
+      ],
+      [
+       73.9075,
+       16.0586
+      ],
+      [
+       73.58,
+       16.3634
+      ],
+      [
+       72.0632,
+       21.2727
+      ],
+      [
+       76.4988,
+       29.0123
+      ],
+      [
+       76.858,
+       29.3129
+      ],
+      [
+       77.3504,
+       29.3759
+      ],
+      [
+       77.7933,
+       29.178
+      ],
+      [
+       86.448,
+       20.9504
+      ],
+      [
+       86.6049,
+       20.7029
+      ],
+      [
+       86.6183,
+       20.2759
+      ],
+      [
+       86.37,
+       19.9178
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "panipat",
+   "title": "The Third Battle of Panipat",
+   "time": "14 January 1761",
+   "narrative": "On 14 January 1761, after two months of skirmishes around the besieged Maratha camp, the Maratha army met Ahmad Shah Durrani and his allies at Panipat, about 97 km north of Delhi. The Afghan side destroyed several Maratha flanks and won. Losses on both sides are heavily disputed; it is believed that 60,000 to 70,000 troops were killed in the fighting. According to the eyewitness chronicle of Kashi Raja, about 40,000 Maratha prisoners were massacred the next day. Shejwalkar put the Maratha dead, soldiers and non-combatants, during and after the battle, at no fewer than 100,000.",
+   "date": {
+    "year": 1761,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     77.0,
+     29.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Third Battle of Panipat",
+     "wikidata": "Q1259218",
+     "role": "the decisive battle"
+    },
+    {
+     "name": "Sadashivrao Bhau",
+     "wikidata": "Q3632646",
+     "role": "killed in the battle"
+    },
+    {
+     "name": "Durrani Empire",
+     "wikidata": "Q467627",
+     "show": true
+    },
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    }
+   ],
+   "features": {
+    "panipat": {
+     "active": true,
+     "state": "contested"
+    },
+    "reach": {
+     "area": [
+      [
+       74.9261,
+       16.4112
+      ],
+      [
+       74.6279,
+       16.0872
+      ],
+      [
+       74.1912,
+       15.9852
+      ],
+      [
+       73.8999,
+       16.0624
+      ],
+      [
+       73.579,
+       16.3652
+      ],
+      [
+       72.0941,
+       20.9999
+      ],
+      [
+       72.1024,
+       21.4449
+      ],
+      [
+       77.5924,
+       26.7146
+      ],
+      [
+       77.8575,
+       26.871
+      ],
+      [
+       78.3286,
+       26.9068
+      ],
+      [
+       78.7397,
+       26.6993
+      ],
+      [
+       78.9573,
+       26.1787
+      ],
+      [
+       78.1642,
+       23.0966
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "shinde",
+   "title": "Mahadaji Shinde restores Maratha power",
+   "time": "1771 to 1788",
+   "narrative": "Panipat did not end Maratha power, and Peshwa Madhavrao I, who died in 1772, is credited with its revival. In early 1771 Mahadaji Shinde of Gwalior recaptured Delhi and installed Shah Alam II as a puppet on the Mughal throne. Assisted by Benoit de Boigne, Shinde beat the Jats and Rohillas, and Delhi stayed under Maratha control for three decades. He took the fortress of Gwalior in 1783 and was named deputy regent of Mughal affairs in 1784. In 1788 the Rohilla chief Ghulam Kadir seized Delhi and blinded Shah Alam II. Mahadaji killed him, took Delhi on 2 October and restored the emperor to the throne, acting as his protector.",
+   "positions": {
+    "bhau": {
+     "state": "hidden"
+    },
+    "durrani": {
+     "state": "hidden"
+    },
+    "shinde": {
+     "at": [
+      77.217,
+      28.666
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "shinde",
+     "type": "march",
+     "path": [
+      [
+       73.855,
+       18.521
+      ],
+      [
+       77.402,
+       23.259
+      ],
+      [
+       78.157,
+       26.204
+      ],
+      [
+       78.01,
+       27.175
+      ],
+      [
+       77.217,
+       28.666
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1771,
+    "month": 1,
+    "end": {
+     "year": 1788,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     77.0,
+     26.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Madhavrao I",
+     "wikidata": "Q5971343",
+     "role": "Peshwa credited with the revival"
+    },
+    {
+     "name": "Shah Alam II",
+     "wikidata": "Q719449",
+     "role": "emperor under Maratha protection"
+    },
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    },
+    {
+     "name": "Mughal Empire",
+     "wikidata": "Q33296",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-bhau": {
+     "active": false
+    },
+    "panipat": {
+     "active": false
+    },
+    "gwalior": {
+     "active": true,
+     "state": "captured",
+     "by": "m"
+    },
+    "delhi": {
+     "state": "held"
+    },
+    "reach": {
+     "area": [
+      [
+       74.5068,
+       16.0311
+      ],
+      [
+       74.052,
+       16.0068
+      ],
+      [
+       73.7774,
+       16.1375
+      ],
+      [
+       73.5802,
+       16.3632
+      ],
+      [
+       72.0633,
+       21.2724
+      ],
+      [
+       76.4985,
+       29.0123
+      ],
+      [
+       76.8577,
+       29.3129
+      ],
+      [
+       77.3502,
+       29.3759
+      ],
+      [
+       77.7933,
+       29.1782
+      ],
+      [
+       86.4481,
+       20.9501
+      ],
+      [
+       86.6403,
+       20.5618
+      ],
+      [
+       86.6181,
+       20.2753
+      ],
+      [
+       86.3698,
+       19.9174
+      ],
+      [
+       86.0998,
+       19.782
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "wars-with-company",
+   "title": "The Company and Mysore",
+   "time": "1775 to 1799",
+   "narrative": "The East India Company stepped into Maratha affairs in 1775, backing Raghunath Rao's claim to be Peshwa. Maratha forces under Tukoji Rao Holkar and Mahadaji Shinde beat a British force at Wadgaon, but the British disavowed the heavy surrender terms, and the war ended in 1782 with the pre-war position restored and Raghunath Rao dropped. From 1785 to 1787 the Marathas fought Tipu Sultan of Mysore, and victory at Gajendragad pushed their border to the Tungabhadra. From 1790 their cavalry helped the Company against Mysore, which fell in 1799, and then raided the region for plunder.",
+   "positions": {
+    "shinde": {
+     "state": "hidden"
+    },
+    "south": {
+     "at": [
+      76.685,
+      12.423
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "south",
+     "type": "march",
+     "path": [
+      [
+       73.855,
+       18.521
+      ],
+      [
+       75.0,
+       16.5
+      ],
+      [
+       76.685,
+       12.423
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1775,
+    "month": 1,
+    "end": {
+     "year": 1799,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     76.0,
+     15.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Raghunathrao",
+     "wikidata": "Q7283047",
+     "role": "claimant the Company backed"
+    },
+    {
+     "name": "Tipu Sultan",
+     "wikidata": "Q10088",
+     "role": "ruler of Mysore"
+    },
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "role": "intervening power",
+     "show": true
+    },
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    }
+   ],
+   "features": {
+    "seringapatam": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "second-war",
+   "title": "Poona, Bassein and the Second Anglo-Maratha War",
+   "time": "1802 to 1805",
+   "narrative": "In 1802 Yashwantrao Holkar marched on Pune and defeated the Peshwa Baji Rao II, who fled on a British warship and signed the treaty of Bassein, in effect becoming a client of the British. The Gaekwad of Baroda had already accepted British protection on 26 July 1802. In response the Bhonsle and Shinde attacked the British, and both were beaten in the Second Anglo-Maratha War of 1803 to 1805; Daulat Rao Scindia ceded Haryana by the treaty of Surji-Anjangaon on 30 December 1803. The frontier of British India reached the Yamuna, and defeat at Delhi in 1803 cost the Marathas their influence there.",
+   "positions": {
+    "south": {
+     "state": "hidden"
+    },
+    "holkar": {
+     "at": [
+      73.855,
+      18.521
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "holkar",
+     "type": "march",
+     "path": [
+      [
+       75.866,
+       22.725
+      ],
+      [
+       76.5,
+       21.5
+      ],
+      [
+       73.79,
+       20.011
+      ],
+      [
+       73.855,
+       18.521
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1802,
+    "month": 5,
+    "end": {
+     "year": 1805,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     76.0,
+     22.0
+    ],
+    "zoom": 4.7
+   },
+   "entities": [
+    {
+     "name": "Baji Rao II",
+     "wikidata": "Q4848887",
+     "role": "Peshwa, driven from Pune"
+    },
+    {
+     "name": "Second Anglo-Maratha War",
+     "wikidata": "Q233642",
+     "role": "the war"
+    },
+    {
+     "name": "Baroda State",
+     "wikidata": "Q808575",
+     "role": "took British protection"
+    },
+    {
+     "name": "Indore State",
+     "wikidata": "Q716890",
+     "role": "Holkar's state"
+    },
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "show": true
+    },
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    }
+   ],
+   "features": {
+    "delhi": {
+     "state": "captured",
+     "by": "b"
+    },
+    "seringapatam": {
+     "active": false
+    },
+    "reach": {
+     "area": [
+      [
+       79.7839,
+       20.8532
+      ],
+      [
+       74.5375,
+       16.0425
+      ],
+      [
+       74.1237,
+       15.9924
+      ],
+      [
+       73.746,
+       16.1626
+      ],
+      [
+       73.5735,
+       16.3749
+      ],
+      [
+       72.0941,
+       20.9999
+      ],
+      [
+       72.1024,
+       21.445
+      ],
+      [
+       77.5924,
+       26.7145
+      ],
+      [
+       78.0101,
+       26.911
+      ],
+      [
+       78.479,
+       26.8632
+      ],
+      [
+       78.8357,
+       26.5881
+      ],
+      [
+       78.9473,
+       26.3231
+      ],
+      [
+       79.8436,
+       21.266
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "third-war",
+   "title": "The Third Anglo-Maratha War",
+   "time": "1817 to 1818",
+   "narrative": "In 1817 the Peshwa, with Mudhoji II Bhonsle of Nagpur and Malharrao Holkar III of Indore, rose against the Company to regain the power lost by the treaty of Bassein; Scindia was pressed into neutrality. The Company won quickly at Khadki, Sitabuldi near Nagpur and Mahidpur, and a Company force of 500 infantry and 200 horse held Koregaon on 1 January 1818. Baji Rao II fled south towards Karnataka, doubled back towards Solapur, lost his general Bapu Gokhale at Ashti and surrendered on 3 June 1818. He was pensioned at Bithur near Kanpur, most of his lands went to the Bombay Presidency, and Satara was kept as a princely state until 1848.",
+   "positions": {
+    "holkar": {
+     "state": "hidden"
+    },
+    "peshwa2": {
+     "at": [
+      75.41,
+      17.844
+     ]
+    },
+    "company": {
+     "at": [
+      73.855,
+      18.521
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "peshwa2",
+     "type": "march",
+     "path": [
+      [
+       73.855,
+       18.521
+      ],
+      [
+       73.97,
+       18.277
+      ],
+      [
+       74.004,
+       17.688
+      ],
+      [
+       74.058,
+       18.645
+      ],
+      [
+       74.5,
+       16.2
+      ],
+      [
+       75.901,
+       17.67
+      ],
+      [
+       75.41,
+       17.844
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "company",
+     "type": "march",
+     "path": [
+      [
+       72.9,
+       19.0
+      ],
+      [
+       73.4,
+       18.9
+      ],
+      [
+       73.855,
+       18.521
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1817,
+    "month": 11,
+    "end": {
+     "year": 1818,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     76.0,
+     20.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Third Anglo-Maratha War",
+     "wikidata": "Q617210",
+     "role": "the final war"
+    },
+    {
+     "name": "Baji Rao II",
+     "wikidata": "Q4848887",
+     "role": "last Peshwa"
+    },
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "role": "victor",
+     "show": true
+    },
+    {
+     "name": "Maratha Empire",
+     "wikidata": "Q83618",
+     "show": true
+    }
+   ],
+   "features": {
+    "mahidpur": {
+     "active": true,
+     "state": "contested"
+    },
+    "koregaon": {
+     "active": true,
+     "state": "held"
+    },
+    "reach": {
+     "area": [
+      [
+       74.5614,
+       16.7731
+      ],
+      [
+       74.5479,
+       16.5908
+      ],
+      [
+       74.3753,
+       16.4158
+      ],
+      [
+       74.1243,
+       16.4088
+      ],
+      [
+       73.9734,
+       16.5204
+      ],
+      [
+       73.6738,
+       17.6782
+      ],
+      [
+       73.7236,
+       17.8547
+      ],
+      [
+       73.812,
+       17.9442
+      ],
+      [
+       74.0587,
+       17.9984
+      ],
+      [
+       74.2733,
+       17.8705
+      ]
+     ]
+    },
+    "annexed": {
+     "active": true,
+     "state": "captured",
+     "by": "b",
+     "area": [
+      [
+       75.0853,
+       18.7752
+      ],
+      [
+       73.9537,
+       18.0812
+      ],
+      [
+       73.684,
+       18.1017
+      ],
+      [
+       73.4699,
+       18.259
+      ],
+      [
+       73.394,
+       18.416
+      ],
+      [
+       73.3173,
+       20.0815
+      ],
+      [
+       73.4423,
+       20.3203
+      ],
+      [
+       73.6897,
+       20.4507
+      ],
+      [
+       73.8805,
+       20.4526
+      ],
+      [
+       74.1308,
+       20.327
+      ],
+      [
+       75.0897,
+       19.4072
+      ],
+      [
+       75.2165,
+       19.1774
+      ],
+      [
+       75.2151,
+       19.0033
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

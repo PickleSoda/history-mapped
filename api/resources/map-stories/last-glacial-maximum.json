@@ -1,0 +1,3220 @@
+{
+ "schema": 3,
+ "slug": "last-glacial-maximum",
+ "kind": "event",
+ "entity": {
+  "name": "Solutrean",
+  "wikidata": "Q1121344"
+ },
+ "title": "Last Glacial Maximum in Europe, c. 25,500-11,000 BCE",
+ "date_label": "c. 25,500-11,000 BCE",
+ "year": -25500,
+ "period": {
+  "start": {
+   "year": -25500
+  },
+  "end": {
+   "year": -11000
+  }
+ },
+ "camera": {
+  "center": [
+   15.0,
+   52.0
+  ],
+  "zoom": 3.4
+ },
+ "intro": "Between about 26,000 and 20,000 years ago, ice sheets stood at their greatest extent for the last time in the Last Glacial\n            Period, covering much of northern North America, northern Europe and Asia; the US Geological Survey puts sea level then about 125\n            metres lower than today. This story follows Europe, where the ice reached Germany and Poland and permafrost spread far south of it.\n            Europe's human population fell, by some estimates by up to 60 percent. Western groups drew back into south-western Europe, where\n            the Solutrean flourished, while Epigravettian centres grew up from Italy and south-eastern Europe to Ukraine and western Russia.\n            As the ice retreated, Magdalenian groups spread back north. BCE dates are converted from years before 1950 and rounded.",
+ "outcome": "By about 11,000 BCE the ice had shrunk far back, sea level had risen abruptly around 14,500 years ago, Magdalenians\n            had recolonised the north and Epigravettian-associated Western Hunter-Gatherers were replacing them in the west; then the\n            Younger Dryas brought back the cold.",
+ "uncertainty": "Every ice margin, permafrost belt, culture range and migration route is a conjectural reconstruction drawn from named\n            places, not a mapped boundary. There are no agreed dates for the maximum: the cited ranges run from 26,500 or 26,000 to 20,000\n            years ago, Jennifer French puts its onset at 27,500 years ago and the start of deglaciation at 20,000 to 19,000, and Britain's\n            Dimlington Stadial runs from 31,000 to 16,000 years ago. Sea level figures differ: 125 metres lower from the USGS, about 120 in\n            the Doggerland article. BCE dates are rounded to 500 years. The 60 percent population drop is an upper estimate. The Magdalenian\n            is thought, not known, to have grown out of the Solutrean, and the Solutrean link to the Americas is a minority hypothesis.\n            Szeged, Les Eyzies, Lake Fimon, Ripari Villabruna and the other points are approximate.",
+ "legend": [
+  {
+   "swatch": "#60a5fa",
+   "label": "Ice, permafrost, Doggerland (conjectural)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Solutrean refuge",
+   "style": "fill"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Epigravettian peoples",
+   "style": "fill"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Magdalenian routes (conjectural)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Last Glacial Maximum - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Last_Glacial_Maximum",
+   "kind": "web"
+  },
+  {
+   "title": "Solutrean - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Solutrean",
+   "kind": "web"
+  },
+  {
+   "title": "Magdalenian - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Magdalenian",
+   "kind": "web"
+  },
+  {
+   "title": "Epigravettian - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Epigravettian",
+   "kind": "web"
+  },
+  {
+   "title": "Younger Dryas - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Younger_Dryas",
+   "kind": "web"
+  },
+  {
+   "title": "Doggerland - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Doggerland",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ice",
+   "name": "Ice and cold",
+   "color": "#60a5fa"
+  },
+  {
+   "id": "sol",
+   "name": "Solutrean peoples",
+   "color": "#b45309",
+   "polity": {
+    "name": "Solutrean",
+    "wikidata": "Q1121344"
+   }
+  },
+  {
+   "id": "epi",
+   "name": "Epigravettian peoples",
+   "color": "#15803d",
+   "polity": {
+    "name": "Epigravettian",
+    "wikidata": "Q3589150"
+   }
+  },
+  {
+   "id": "mag",
+   "name": "Magdalenian peoples",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Magdalenian",
+    "wikidata": "Q693549"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "sol",
+   "side": "sol",
+   "kind": "group",
+   "label": "Solutrean hunters"
+  },
+  {
+   "id": "epis",
+   "side": "epi",
+   "kind": "group",
+   "label": "Epigravettian hunters, Italy"
+  },
+  {
+   "id": "epie",
+   "side": "epi",
+   "kind": "group",
+   "label": "Epigravettian hunters, Ukraine"
+  },
+  {
+   "id": "magn",
+   "side": "mag",
+   "kind": "group",
+   "label": "Magdalenian group to Britain"
+  },
+  {
+   "id": "mage",
+   "side": "mag",
+   "kind": "group",
+   "label": "Magdalenian group to Poland"
+  }
+ ],
+ "features": [
+  {
+   "id": "solutre",
+   "kind": "site",
+   "label": "Solutre",
+   "at": [
+    4.7198,
+    46.2978
+   ],
+   "entity": {
+    "name": "Solutre",
+    "wikidata": "Q5815109"
+   },
+   "active": false
+  },
+  {
+   "id": "altamira",
+   "kind": "site",
+   "label": "Altamira",
+   "at": [
+    -4.11975,
+    43.37694
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cave of Altamira",
+    "wikidata": "Q133575"
+   }
+  },
+  {
+   "id": "creswell",
+   "kind": "site",
+   "label": "Creswell Crags",
+   "at": [
+    -1.19793,
+    53.2612
+   ],
+   "active": false,
+   "entity": {
+    "name": "Creswell Crags",
+    "wikidata": "Q2580424"
+   }
+  },
+  {
+   "id": "szeged",
+   "kind": "town",
+   "label": "Szeged",
+   "at": [
+    20.15,
+    46.25
+   ],
+   "active": false,
+   "entity": {
+    "name": "Szeged"
+   }
+  },
+  {
+   "id": "fimon",
+   "kind": "site",
+   "label": "Lake Fimon",
+   "at": [
+    11.55,
+    45.47
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lake Fimon"
+   }
+  },
+  {
+   "id": "ice",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Ice sheet, conjectural",
+   "area": [
+    [
+     [
+      -10.8326,
+      51.4879
+     ],
+     [
+      -11.0572,
+      54.3407
+     ],
+     [
+      -8.0772,
+      58.6037
+     ],
+     [
+      -7.8969,
+      58.7211
+     ],
+     [
+      -1.2699,
+      60.8349
+     ],
+     [
+      -1.2674,
+      60.8352
+     ],
+     [
+      -1.2641,
+      60.8369
+     ],
+     [
+      4.728,
+      62.2375
+     ],
+     [
+      14.2305,
+      69.5152
+     ],
+     [
+      13.7029,
+      77.9955
+     ],
+     [
+      13.8064,
+      78.1083
+     ],
+     [
+      14.1329,
+      78.2016
+     ],
+     [
+      55.3624,
+      81.2639
+     ],
+     [
+      95.869,
+      76.1684
+     ],
+     [
+      96.1087,
+      76.0288
+     ],
+     [
+      96.0721,
+      75.928
+     ],
+     [
+      95.743,
+      75.8007
+     ],
+     [
+      95.1874,
+      75.7358
+     ],
+     [
+      60.2945,
+      70.5485
+     ],
+     [
+      59.8237,
+      70.5369
+     ],
+     [
+      31.1657,
+      70.2503
+     ],
+     [
+      38.5719,
+      64.1008
+     ],
+     [
+      38.5745,
+      63.9059
+     ],
+     [
+      31.3943,
+      57.3336
+     ],
+     [
+      24.3206,
+      53.8074
+     ],
+     [
+      20.2632,
+      52.084
+     ],
+     [
+      19.9464,
+      52.0322
+     ],
+     [
+      13.3916,
+      52.3384
+     ],
+     [
+      13.2207,
+      52.3906
+     ],
+     [
+      10.1613,
+      53.8184
+     ],
+     [
+      8.7044,
+      55.9708
+     ],
+     [
+      -0.9666,
+      54.3756
+     ],
+     [
+      -3.04,
+      51.549
+     ],
+     [
+      -3.2355,
+      51.4503
+     ],
+     [
+      -3.4013,
+      51.4302
+     ],
+     [
+      -10.3595,
+      51.2315
+     ],
+     [
+      -10.6836,
+      51.2963
+     ]
+    ],
+    [
+     [
+      -22.869,
+      63.7846
+     ],
+     [
+      -23.0669,
+      63.896
+     ],
+     [
+      -24.5928,
+      65.39
+     ],
+     [
+      -24.6504,
+      65.4952
+     ],
+     [
+      -24.5433,
+      65.6494
+     ],
+     [
+      -24.2412,
+      65.7507
+     ],
+     [
+      -16.6736,
+      66.7608
+     ],
+     [
+      -16.2971,
+      66.7575
+     ],
+     [
+      -15.9839,
+      66.6753
+     ],
+     [
+      -12.9942,
+      65.1654
+     ],
+     [
+      -12.8805,
+      65.0665
+     ],
+     [
+      -12.905,
+      64.9035
+     ],
+     [
+      -13.1456,
+      64.7761
+     ],
+     [
+      -18.1271,
+      63.1886
+     ],
+     [
+      -18.4674,
+      63.1306
+     ],
+     [
+      -18.7091,
+      63.1471
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ice"
+  },
+  {
+   "id": "permafrost",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Permafrost belt",
+   "area": [
+    [
+     20.5125,
+     45.6731
+    ],
+    [
+     19.7963,
+     45.6707
+    ],
+    [
+     7.6541,
+     48.4144
+    ],
+    [
+     -2.2304,
+     50.3927
+    ],
+    [
+     -2.8336,
+     50.657
+    ],
+    [
+     -2.9852,
+     51.1103
+    ],
+    [
+     -2.7338,
+     51.4254
+    ],
+    [
+     -2.4251,
+     51.5651
+    ],
+    [
+     38.133,
+     55.6207
+    ],
+    [
+     38.8805,
+     55.3777
+    ],
+    [
+     39.0665,
+     55.1534
+    ],
+    [
+     39.0262,
+     54.7851
+    ],
+    [
+     35.924,
+     49.3134
+    ],
+    [
+     35.5733,
+     48.9956
+    ],
+    [
+     35.2056,
+     48.8878
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ice"
+  },
+  {
+   "id": "doggerland",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Doggerland",
+   "area": [
+    [
+     2.4405,
+     51.7647
+    ],
+    [
+     2.1581,
+     51.6539
+    ],
+    [
+     1.8244,
+     51.657
+    ],
+    [
+     1.5477,
+     51.7731
+    ],
+    [
+     1.4415,
+     51.8958
+    ],
+    [
+     0.8767,
+     54.9616
+    ],
+    [
+     0.9943,
+     55.2138
+    ],
+    [
+     1.3818,
+     55.3533
+    ],
+    [
+     7.4347,
+     55.8578
+    ],
+    [
+     7.8898,
+     55.7846
+    ],
+    [
+     8.128,
+     55.5552
+    ],
+    [
+     8.0804,
+     55.3555
+    ],
+    [
+     7.9449,
+     55.2442
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ice"
+  },
+  {
+   "id": "refugewest",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Western refuge",
+   "area": [
+    [
+     -1.4333,
+     37.2039
+    ],
+    [
+     -1.7567,
+     36.9965
+    ],
+    [
+     -2.17,
+     36.9777
+    ],
+    [
+     -9.2594,
+     38.1893
+    ],
+    [
+     -9.7175,
+     38.4245
+    ],
+    [
+     -9.8116,
+     38.8477
+    ],
+    [
+     -4.5867,
+     43.7974
+    ],
+    [
+     4.4273,
+     46.7976
+    ],
+    [
+     4.7302,
+     46.8368
+    ],
+    [
+     5.1663,
+     46.7413
+    ],
+    [
+     5.4889,
+     46.3928
+    ],
+    [
+     5.4326,
+     46.0815
+    ],
+    [
+     3.1772,
+     42.2975
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sol"
+  },
+  {
+   "id": "refugesouth",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Epigravettian south",
+   "area": [
+    [
+     21.5793,
+     42.3267
+    ],
+    [
+     24.4126,
+     38.0159
+    ],
+    [
+     24.3223,
+     37.7109
+    ],
+    [
+     24.0336,
+     37.497
+    ],
+    [
+     23.7773,
+     37.4423
+    ],
+    [
+     15.9714,
+     37.9609
+    ],
+    [
+     15.5564,
+     38.0878
+    ],
+    [
+     11.8212,
+     41.7126
+    ],
+    [
+     10.7974,
+     45.3629
+    ],
+    [
+     10.9199,
+     45.7814
+    ],
+    [
+     11.2903,
+     45.978
+    ],
+    [
+     11.757,
+     45.9892
+    ],
+    [
+     18.4989,
+     44.404
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "epi"
+  },
+  {
+   "id": "refugeeast",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Epigravettian east",
+   "area": [
+    [
+     36.6476,
+     46.4341
+    ],
+    [
+     36.104,
+     46.2841
+    ],
+    [
+     35.5287,
+     46.3573
+    ],
+    [
+     32.1587,
+     48.0483
+    ],
+    [
+     29.54,
+     50.0964
+    ],
+    [
+     29.3933,
+     50.5096
+    ],
+    [
+     29.6392,
+     50.9037
+    ],
+    [
+     30.1991,
+     51.1397
+    ],
+    [
+     39.0047,
+     52.4092
+    ],
+    [
+     46.1106,
+     52.215
+    ],
+    [
+     46.8904,
+     51.9617
+    ],
+    [
+     47.1515,
+     51.4451
+    ],
+    [
+     46.7603,
+     50.9619
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "epi"
+  },
+  {
+   "id": "magdaleniancore",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Magdalenian heartland",
+   "area": [
+    [
+     -3.834,
+     42.2746
+    ],
+    [
+     -4.309,
+     42.3108
+    ],
+    [
+     -5.9252,
+     42.8589
+    ],
+    [
+     -6.2298,
+     43.2069
+    ],
+    [
+     -6.1077,
+     43.6104
+    ],
+    [
+     -0.0667,
+     46.1754
+    ],
+    [
+     0.4912,
+     46.223
+    ],
+    [
+     0.8584,
+     46.0743
+    ],
+    [
+     1.7486,
+     45.0758
+    ],
+    [
+     2.2446,
+     43.6222
+    ],
+    [
+     2.1926,
+     43.4031
+    ],
+    [
+     2.0241,
+     43.2177
+    ],
+    [
+     1.6205,
+     43.0677
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mag"
+  },
+  {
+   "id": "magrouten",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Magdalenian route to Britain",
+   "line": [
+    [
+     1.01,
+     44.94
+    ],
+    [
+     1.1107,
+     45.2622
+    ],
+    [
+     1.2125,
+     45.5843
+    ],
+    [
+     1.3155,
+     45.9063
+    ],
+    [
+     1.4197,
+     46.2283
+    ],
+    [
+     1.5251,
+     46.5501
+    ],
+    [
+     1.6318,
+     46.8718
+    ],
+    [
+     1.7398,
+     47.1934
+    ],
+    [
+     1.8491,
+     47.515
+    ],
+    [
+     1.9597,
+     47.8364
+    ],
+    [
+     2.0717,
+     48.1577
+    ],
+    [
+     2.1851,
+     48.4789
+    ],
+    [
+     2.3,
+     48.8
+    ],
+    [
+     2.4932,
+     49.1342
+    ],
+    [
+     2.6891,
+     49.468
+    ],
+    [
+     2.8876,
+     49.8015
+    ],
+    [
+     3.0889,
+     50.1347
+    ],
+    [
+     3.293,
+     50.4675
+    ],
+    [
+     3.5,
+     50.8
+    ],
+    [
+     3.1083,
+     51.0427
+    ],
+    [
+     2.7126,
+     51.2841
+    ],
+    [
+     2.3126,
+     51.5241
+    ],
+    [
+     1.9085,
+     51.7627
+    ],
+    [
+     1.5,
+     52.0
+    ],
+    [
+     1.0611,
+     52.2144
+    ],
+    [
+     0.6179,
+     52.4272
+    ],
+    [
+     0.1705,
+     52.6383
+    ],
+    [
+     -0.2813,
+     52.8476
+    ],
+    [
+     -0.7374,
+     53.0553
+    ],
+    [
+     -1.1979,
+     53.2612
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mag"
+  },
+  {
+   "id": "magroutee",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Magdalenian route to Poland",
+   "line": [
+    [
+     1.01,
+     44.94
+    ],
+    [
+     1.4083,
+     45.1614
+    ],
+    [
+     1.8097,
+     45.3814
+    ],
+    [
+     2.2142,
+     45.6
+    ],
+    [
+     2.6219,
+     45.8172
+    ],
+    [
+     3.0327,
+     46.0329
+    ],
+    [
+     3.4468,
+     46.2471
+    ],
+    [
+     3.8641,
+     46.4598
+    ],
+    [
+     4.2846,
+     46.671
+    ],
+    [
+     4.7085,
+     46.8807
+    ],
+    [
+     5.1356,
+     47.0887
+    ],
+    [
+     5.5661,
+     47.2952
+    ],
+    [
+     6.0,
+     47.5
+    ],
+    [
+     6.3622,
+     47.7542
+    ],
+    [
+     6.728,
+     48.0072
+    ],
+    [
+     7.0974,
+     48.2591
+    ],
+    [
+     7.4704,
+     48.5097
+    ],
+    [
+     7.8471,
+     48.7592
+    ],
+    [
+     8.2276,
+     49.0074
+    ],
+    [
+     8.6119,
+     49.2543
+    ],
+    [
+     9.0,
+     49.5
+    ],
+    [
+     9.4858,
+     49.6595
+    ],
+    [
+     9.9747,
+     49.817
+    ],
+    [
+     10.4669,
+     49.9723
+    ],
+    [
+     10.9622,
+     50.1256
+    ],
+    [
+     11.4606,
+     50.2768
+    ],
+    [
+     11.9622,
+     50.4258
+    ],
+    [
+     12.467,
+     50.5727
+    ],
+    [
+     12.9749,
+     50.7174
+    ],
+    [
+     13.4859,
+     50.8598
+    ],
+    [
+     14.0,
+     51.0
+    ],
+    [
+     14.5475,
+     51.0316
+    ],
+    [
+     15.0957,
+     51.0606
+    ],
+    [
+     15.6446,
+     51.0871
+    ],
+    [
+     16.194,
+     51.111
+    ],
+    [
+     16.744,
+     51.1323
+    ],
+    [
+     17.2945,
+     51.151
+    ],
+    [
+     17.8454,
+     51.1671
+    ],
+    [
+     18.3967,
+     51.1807
+    ],
+    [
+     18.9482,
+     51.1916
+    ],
+    [
+     19.5,
+     51.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mag"
+  },
+  {
+   "id": "epiroute",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Western Hunter-Gatherer spread across the Alps",
+   "line": [
+    [
+     11.98,
+     46.08
+    ],
+    [
+     11.8218,
+     46.3869
+    ],
+    [
+     11.6618,
+     46.6936
+    ],
+    [
+     11.5,
+     47.0
+    ],
+    [
+     11.3039,
+     47.2607
+    ],
+    [
+     11.106,
+     47.521
+    ],
+    [
+     10.906,
+     47.781
+    ],
+    [
+     10.704,
+     48.0407
+    ],
+    [
+     10.5,
+     48.3
+    ],
+    [
+     10.0025,
+     48.3554
+    ],
+    [
+     9.504,
+     48.4087
+    ],
+    [
+     9.0044,
+     48.4597
+    ],
+    [
+     8.5039,
+     48.5087
+    ],
+    [
+     8.0024,
+     48.5554
+    ],
+    [
+     7.5,
+     48.6
+    ],
+    [
+     6.9967,
+     48.5494
+    ],
+    [
+     6.4945,
+     48.4966
+    ],
+    [
+     5.9933,
+     48.4416
+    ],
+    [
+     5.4932,
+     48.3844
+    ],
+    [
+     4.9943,
+     48.3251
+    ],
+    [
+     4.4965,
+     48.2636
+    ],
+    [
+     4.0,
+     48.2
+    ],
+    [
+     3.5753,
+     48.0038
+    ],
+    [
+     3.1539,
+     47.8061
+    ],
+    [
+     2.7357,
+     47.6068
+    ],
+    [
+     2.3206,
+     47.406
+    ],
+    [
+     1.9087,
+     47.2037
+    ],
+    [
+     1.5,
+     47.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "epi"
+  }
+ ],
+ "steps": [
+  {
+   "id": "cold",
+   "title": "The cold closes in",
+   "time": "about 27,500 years ago",
+   "narrative": "The Last Glacial Maximum was the most recent time in the Last Glacial Period when the ice sheets stood at their greatest extent. There are no agreed dates for it: researchers choose them by their own criteria and data. Jennifer French, an archaeologist of the European Palaeolithic, dates its onset to about 27,500 years ago, around 25,500 BCE, with the ice at its maximum by about 26,000 years ago. In Britain the phase is called the Dimlington Stadial, dated to between 31,000 and 16,000 years ago. Here the story follows Europe, where people lived on the edge of the ice.",
+   "date": {
+    "year": -25500,
+    "end": {
+     "year": -24500
+    }
+   },
+   "camera": {
+    "center": [
+     15.0,
+     55.0
+    ],
+    "zoom": 3.3
+   },
+   "entities": [
+    {
+     "name": "Last Glacial Maximum",
+     "wikidata": "Q1979625",
+     "role": "the glacial climax"
+    }
+   ],
+   "features": {
+    "ice": {
+     "active": true,
+     "area": [
+      [
+       18.8444,
+       56.7213
+      ],
+      [
+       18.2359,
+       56.4762
+      ],
+      [
+       17.6664,
+       56.4925
+      ],
+      [
+       7.7994,
+       57.9711
+      ],
+      [
+       7.2768,
+       58.1168
+      ],
+      [
+       6.9906,
+       58.3908
+      ],
+      [
+       6.9169,
+       62.1847
+      ],
+      [
+       16.8777,
+       68.3409
+      ],
+      [
+       17.8683,
+       68.5373
+      ],
+      [
+       18.941,
+       68.4109
+      ],
+      [
+       28.9395,
+       64.3514
+      ],
+      [
+       29.2237,
+       63.9477
+      ],
+      [
+       28.9353,
+       63.6532
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "peak",
+   "title": "The ice at its greatest",
+   "time": "about 24,000 BCE",
+   "narrative": "Between about 26,000 and 20,000 years ago the ice stood at its greatest extent. In Europe it covered all of Ireland and roughly the northern half of Britain, its edge running from south Wales to north-east England, across the now drowned land of Doggerland to Denmark and on through Germany and Poland. It covered Iceland, Svalbard and Franz Josef Land and filled the Barents and Kara seas, ending at the Taymyr Peninsula. Around 21,000 years ago the world was on average about 6 degrees colder than today, and the US Geological Survey puts sea level some 125 metres lower.",
+   "date": {
+    "year": -24000,
+    "end": {
+     "year": -18000
+    }
+   },
+   "camera": {
+    "center": [
+     15.0,
+     60.0
+    ],
+    "zoom": 3.3
+   },
+   "entities": [
+    {
+     "name": "Last Glacial Maximum",
+     "wikidata": "Q1979625",
+     "role": "peak of the ice"
+    },
+    {
+     "name": "Doggerland",
+     "wikidata": "Q1138308",
+     "role": "dry land, its northern part under the ice"
+    }
+   ],
+   "features": {
+    "ice": {
+     "area": [
+      [
+       [
+        -10.8326,
+        51.4879
+       ],
+       [
+        -11.0572,
+        54.3407
+       ],
+       [
+        -8.0772,
+        58.6037
+       ],
+       [
+        -7.8969,
+        58.7211
+       ],
+       [
+        -1.2699,
+        60.8349
+       ],
+       [
+        -1.2674,
+        60.8352
+       ],
+       [
+        -1.2641,
+        60.8369
+       ],
+       [
+        4.728,
+        62.2375
+       ],
+       [
+        14.2305,
+        69.5152
+       ],
+       [
+        13.7029,
+        77.9955
+       ],
+       [
+        13.8064,
+        78.1083
+       ],
+       [
+        14.1329,
+        78.2016
+       ],
+       [
+        55.3624,
+        81.2639
+       ],
+       [
+        95.869,
+        76.1684
+       ],
+       [
+        96.1087,
+        76.0288
+       ],
+       [
+        96.0721,
+        75.928
+       ],
+       [
+        95.743,
+        75.8007
+       ],
+       [
+        95.1874,
+        75.7358
+       ],
+       [
+        60.2945,
+        70.5485
+       ],
+       [
+        59.8237,
+        70.5369
+       ],
+       [
+        31.1657,
+        70.2503
+       ],
+       [
+        38.5719,
+        64.1008
+       ],
+       [
+        38.5745,
+        63.9059
+       ],
+       [
+        31.3943,
+        57.3336
+       ],
+       [
+        24.3206,
+        53.8074
+       ],
+       [
+        20.2632,
+        52.084
+       ],
+       [
+        19.9464,
+        52.0322
+       ],
+       [
+        13.3916,
+        52.3384
+       ],
+       [
+        13.2207,
+        52.3906
+       ],
+       [
+        10.1613,
+        53.8184
+       ],
+       [
+        8.7044,
+        55.9708
+       ],
+       [
+        -0.9666,
+        54.3756
+       ],
+       [
+        -3.04,
+        51.549
+       ],
+       [
+        -3.2355,
+        51.4503
+       ],
+       [
+        -3.4013,
+        51.4302
+       ],
+       [
+        -10.3595,
+        51.2315
+       ],
+       [
+        -10.6836,
+        51.2963
+       ]
+      ],
+      [
+       [
+        -22.869,
+        63.7846
+       ],
+       [
+        -23.0669,
+        63.896
+       ],
+       [
+        -24.5928,
+        65.39
+       ],
+       [
+        -24.6504,
+        65.4952
+       ],
+       [
+        -24.5433,
+        65.6494
+       ],
+       [
+        -24.2412,
+        65.7507
+       ],
+       [
+        -16.6736,
+        66.7608
+       ],
+       [
+        -16.2971,
+        66.7575
+       ],
+       [
+        -15.9839,
+        66.6753
+       ],
+       [
+        -12.9942,
+        65.1654
+       ],
+       [
+        -12.8805,
+        65.0665
+       ],
+       [
+        -12.905,
+        64.9035
+       ],
+       [
+        -13.1456,
+        64.7761
+       ],
+       [
+        -18.1271,
+        63.1886
+       ],
+       [
+        -18.4674,
+        63.1306
+       ],
+       [
+        -18.7091,
+        63.1471
+       ]
+      ]
+     ]
+    },
+    "doggerland": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "steppe",
+   "title": "Permafrost south of the ice",
+   "time": "about 22,000 BCE",
+   "narrative": "South of the ice sheet, permafrost covered Europe as far south as present-day Szeged in southern Hungary. Rodent remains suggest that winters cooled far more than summers: one reconstruction puts the coldest month almost 7 degrees below today and the warmest only 3.4 below. Megafaunal abundance in Europe peaked around 27,000 and 21,000 years ago, a plenty attributed to the cold climate. People fared worse: estimates suggest that Europe's human population fell by up to 60 percent. The extent of the permafrost band here is a schematic reconstruction.",
+   "date": {
+    "year": -22000
+   },
+   "camera": {
+    "center": [
+     18.0,
+     50.0
+    ],
+    "zoom": 3.5
+   },
+   "entities": [
+    {
+     "name": "Last Glacial Maximum",
+     "wikidata": "Q1979625",
+     "role": "permafrost and cold"
+    }
+   ],
+   "features": {
+    "permafrost": {
+     "active": true,
+     "area": [
+      [
+       20.5125,
+       45.6731
+      ],
+      [
+       19.7963,
+       45.6707
+      ],
+      [
+       7.6541,
+       48.4144
+      ],
+      [
+       -2.2304,
+       50.3927
+      ],
+      [
+       -2.8336,
+       50.657
+      ],
+      [
+       -2.9852,
+       51.1103
+      ],
+      [
+       -2.7338,
+       51.4254
+      ],
+      [
+       -2.4251,
+       51.5651
+      ],
+      [
+       38.133,
+       55.6207
+      ],
+      [
+       38.8805,
+       55.3777
+      ],
+      [
+       39.0665,
+       55.1534
+      ],
+      [
+       39.0262,
+       54.7851
+      ],
+      [
+       35.924,
+       49.3134
+      ],
+      [
+       35.5733,
+       48.9956
+      ],
+      [
+       35.2056,
+       48.8878
+      ]
+     ]
+    },
+    "szeged": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "iberia",
+   "title": "The Solutrean refuge",
+   "time": "about 20,000 BCE",
+   "narrative": "In France, Spain and Portugal the Solutrean flint industry flourished from around 22,000 to 17,000 years ago, named after its type site at Solutre in east-central France. Its makers produced finely worked bifacial points by percussion and pressure flaking, and left beads, bone pins and mineral pigments. The industry first appeared in what is now Spain; Proto-Solutrean finds come even from Creswell Crags in England. In the Cantabrian Mountains of north-western Iberia the maximum brought a local retreat of the glaciers, as the growing ice sheets further north and east cut the snowfall there. The cave of Altamira, famed for its paintings, lies in Cantabria.",
+   "positions": {
+    "sol": {
+     "at": [
+      1.01,
+      44.94
+     ]
+    }
+   },
+   "date": {
+    "year": -20000,
+    "end": {
+     "year": -15000
+    }
+   },
+   "camera": {
+    "center": [
+     0.0,
+     44.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Solutrean",
+     "wikidata": "Q1121344",
+     "role": "culture of France, Spain and Portugal"
+    },
+    {
+     "name": "Cave of Altamira",
+     "wikidata": "Q133575",
+     "role": "painted cave in Cantabria"
+    },
+    {
+     "name": "Creswell Crags",
+     "wikidata": "Q2580424",
+     "role": "Proto-Solutrean finds in England"
+    }
+   ],
+   "features": {
+    "refugewest": {
+     "active": true,
+     "area": [
+      [
+       -1.4333,
+       37.2039
+      ],
+      [
+       -1.7567,
+       36.9965
+      ],
+      [
+       -2.17,
+       36.9777
+      ],
+      [
+       -9.2594,
+       38.1893
+      ],
+      [
+       -9.7175,
+       38.4245
+      ],
+      [
+       -9.8116,
+       38.8477
+      ],
+      [
+       -4.5867,
+       43.7974
+      ],
+      [
+       4.4273,
+       46.7976
+      ],
+      [
+       4.7302,
+       46.8368
+      ],
+      [
+       5.1663,
+       46.7413
+      ],
+      [
+       5.4889,
+       46.3928
+      ],
+      [
+       5.4326,
+       46.0815
+      ],
+      [
+       3.1772,
+       42.2975
+      ]
+     ]
+    },
+    "solutre": {
+     "active": true
+    },
+    "altamira": {
+     "active": true
+    },
+    "creswell": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "italy",
+   "title": "Italy and the Balkans",
+   "time": "about 19,000 BCE",
+   "narrative": "The Epigravettian, in effect the Gravettian tradition after about 21,000 years ago, emerged around then and succeeded the Gravettian in Italy, where its lithic complex was first documented at numerous sites. Those sites are dominated by microliths such as backed blades, backed points and bladelets. Around Lake Fimon in north-eastern Italy, semi-desert, steppe and meadow-steppe replaced open boreal forest at the start of the maximum, and in Greece steppe vegetation predominated. In the Sar Mountains the glaciers' equilibrium line, roughly the snowline, lay about 450 metres lower than in the Holocene.",
+   "positions": {
+    "epis": {
+     "at": [
+      12.5,
+      43.0
+     ]
+    }
+   },
+   "date": {
+    "year": -19000
+   },
+   "camera": {
+    "center": [
+     16.5,
+     42.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Epigravettian",
+     "wikidata": "Q3589150",
+     "role": "culture of Italy and south-eastern Europe"
+    },
+    {
+     "name": "Last Glacial Maximum",
+     "wikidata": "Q1979625",
+     "role": "steppe and snowline"
+    }
+   ],
+   "features": {
+    "refugesouth": {
+     "active": true,
+     "area": [
+      [
+       21.5793,
+       42.3267
+      ],
+      [
+       24.4126,
+       38.0159
+      ],
+      [
+       24.3223,
+       37.7109
+      ],
+      [
+       24.0336,
+       37.497
+      ],
+      [
+       23.7773,
+       37.4423
+      ],
+      [
+       15.9714,
+       37.9609
+      ],
+      [
+       15.5564,
+       38.0878
+      ],
+      [
+       11.8212,
+       41.7126
+      ],
+      [
+       10.7974,
+       45.3629
+      ],
+      [
+       10.9199,
+       45.7814
+      ],
+      [
+       11.2903,
+       45.978
+      ],
+      [
+       11.757,
+       45.9892
+      ],
+      [
+       18.4989,
+       44.404
+      ]
+     ]
+    },
+    "fimon": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "east",
+   "title": "The Epigravettian east",
+   "time": "about 18,000 BCE",
+   "narrative": "Further east, Epigravettian centres developed after about 22,000 years ago across Ukraine and western Russia to the banks of the Volga, and in the Caucasus, where an Epigravettian man from Satsurblia Cave in Georgia has been studied genetically. Warming began in the high north around 20,000 years ago but stayed limited, and by Jennifer French's dating the ice began to retreat between 20,000 and 19,000 years ago. The outline here is schematic; the sources describe the culture's spread, not a mapped boundary.",
+   "positions": {
+    "sol": {
+     "state": "hidden"
+    },
+    "epie": {
+     "at": [
+      36.0,
+      49.5
+     ]
+    }
+   },
+   "date": {
+    "year": -18000
+   },
+   "camera": {
+    "center": [
+     32.0,
+     49.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Epigravettian",
+     "wikidata": "Q3589150",
+     "role": "culture of Ukraine and western Russia"
+    }
+   ],
+   "features": {
+    "ice": {
+     "area": [
+      [
+       [
+        -10.6163,
+        51.4941
+       ],
+       [
+        -10.8285,
+        54.3206
+       ],
+       [
+        -7.8383,
+        58.552
+       ],
+       [
+        -7.748,
+        58.6106
+       ],
+       [
+        -1.1345,
+        60.7175
+       ],
+       [
+        -1.1331,
+        60.7177
+       ],
+       [
+        -1.1315,
+        60.7185
+       ],
+       [
+        4.8657,
+        62.1191
+       ],
+       [
+        14.6155,
+        69.5081
+       ],
+       [
+        14.3513,
+        77.9985
+       ],
+       [
+        14.4059,
+        78.0548
+       ],
+       [
+        14.5701,
+        78.1011
+       ],
+       [
+        55.1785,
+        81.132
+       ],
+       [
+        95.4319,
+        76.0846
+       ],
+       [
+        95.5538,
+        76.015
+       ],
+       [
+        95.5374,
+        75.9646
+       ],
+       [
+        95.374,
+        75.9006
+       ],
+       [
+        95.0945,
+        75.8679
+       ],
+       [
+        60.1482,
+        70.6743
+       ],
+       [
+        59.9113,
+        70.6685
+       ],
+       [
+        30.5845,
+        70.3752
+       ],
+       [
+        38.2854,
+        64.0507
+       ],
+       [
+        38.3028,
+        63.9773
+       ],
+       [
+        38.2628,
+        63.9308
+       ],
+       [
+        31.1976,
+        57.417
+       ],
+       [
+        24.1607,
+        53.9038
+       ],
+       [
+        20.1319,
+        52.1921
+       ],
+       [
+        19.9731,
+        52.1661
+       ],
+       [
+        13.4457,
+        52.4692
+       ],
+       [
+        13.36,
+        52.4954
+       ],
+       [
+        10.3303,
+        53.9093
+       ],
+       [
+        8.8508,
+        56.1352
+       ],
+       [
+        -1.1328,
+        54.4879
+       ],
+       [
+        -3.2197,
+        51.6247
+       ],
+       [
+        -3.3175,
+        51.5752
+       ],
+       [
+        -3.4007,
+        51.5651
+       ],
+       [
+        -10.3797,
+        51.3658
+       ],
+       [
+        -10.5421,
+        51.3982
+       ]
+      ],
+      [
+       [
+        -22.6852,
+        63.8924
+       ],
+       [
+        -22.784,
+        63.9483
+       ],
+       [
+        -24.297,
+        65.4453
+       ],
+       [
+        -24.3252,
+        65.4979
+       ],
+       [
+        -24.2709,
+        65.5749
+       ],
+       [
+        -24.12,
+        65.6254
+       ],
+       [
+        -16.5864,
+        66.6304
+       ],
+       [
+        -16.3991,
+        66.6288
+       ],
+       [
+        -16.2429,
+        66.5879
+       ],
+       [
+        -13.2479,
+        65.0829
+       ],
+       [
+        -13.1811,
+        65.0062
+       ],
+       [
+        -13.202,
+        64.952
+       ],
+       [
+        -13.3221,
+        64.8881
+       ],
+       [
+        -18.3129,
+        63.2944
+       ],
+       [
+        -18.4836,
+        63.2653
+       ],
+       [
+        -18.605,
+        63.2736
+       ]
+      ]
+     ]
+    },
+    "refugeeast": {
+     "active": true,
+     "area": [
+      [
+       36.6476,
+       46.4341
+      ],
+      [
+       36.104,
+       46.2841
+      ],
+      [
+       35.5287,
+       46.3573
+      ],
+      [
+       32.1587,
+       48.0483
+      ],
+      [
+       29.54,
+       50.0964
+      ],
+      [
+       29.3933,
+       50.5096
+      ],
+      [
+       29.6392,
+       50.9037
+      ],
+      [
+       30.1991,
+       51.1397
+      ],
+      [
+       39.0047,
+       52.4092
+      ],
+      [
+       46.1106,
+       52.215
+      ],
+      [
+       46.8904,
+       51.9617
+      ],
+      [
+       47.1515,
+       51.4451
+      ],
+      [
+       46.7603,
+       50.9619
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "fade",
+   "title": "Solutrean gives way",
+   "time": "about 15,000 BCE",
+   "narrative": "By about 17,000 years ago the Solutrean had disappeared from the archaeological record. The Magdalenian is widely thought to have originated in south-western France and northern Spain, emerging from the preceding Solutrean and set apart from it by a greater use of bone points. Its earliest forms are known as the Archaic Magdalenian or the Badegoulian, and the Magdalenian as a whole is dated from about 21,000 to 13,000 years ago. Its people descended mainly from earlier western European groups who had retreated to south-western Europe during the maximum.",
+   "positions": {
+    "epie": {
+     "state": "hidden"
+    },
+    "epis": {
+     "state": "hidden"
+    },
+    "magn": {
+     "at": [
+      1.01,
+      44.94
+     ]
+    },
+    "mage": {
+     "at": [
+      1.01,
+      44.94
+     ]
+    }
+   },
+   "date": {
+    "year": -15000
+   },
+   "camera": {
+    "center": [
+     0.0,
+     45.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Solutrean",
+     "wikidata": "Q1121344",
+     "role": "gives way here"
+    },
+    {
+     "name": "Magdalenian",
+     "wikidata": "Q693549",
+     "role": "successor culture"
+    }
+   ],
+   "features": {
+    "refugewest": {
+     "state": "held"
+    },
+    "magdaleniancore": {
+     "active": true,
+     "area": [
+      [
+       -3.834,
+       42.2746
+      ],
+      [
+       -4.309,
+       42.3108
+      ],
+      [
+       -5.9252,
+       42.8589
+      ],
+      [
+       -6.2298,
+       43.2069
+      ],
+      [
+       -6.1077,
+       43.6104
+      ],
+      [
+       -0.0667,
+       46.1754
+      ],
+      [
+       0.4912,
+       46.223
+      ],
+      [
+       0.8584,
+       46.0743
+      ],
+      [
+       1.7486,
+       45.0758
+      ],
+      [
+       2.2446,
+       43.6222
+      ],
+      [
+       2.1926,
+       43.4031
+      ],
+      [
+       2.0241,
+       43.2177
+      ],
+      [
+       1.6205,
+       43.0677
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "north",
+   "title": "Back to the north",
+   "time": "about 13,000 BCE",
+   "narrative": "As the harshest cold of the Oldest Dryas ended, Magdalenian groups spread north from their homeland in south-western France and northern Spain about 15,000 years ago, reaching Britain in one direction and Poland in the other. Their sites yield exotic sea shells and fossils from known sources, which suggests seasonal ranges and exchange networks that may have reached the British Isles. The routes drawn are a schematic reading of site distribution, not a documented track.",
+   "positions": {
+    "magn": {
+     "at": [
+      -1.19793,
+      53.2612
+     ]
+    },
+    "mage": {
+     "at": [
+      19.5,
+      51.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "magn",
+     "type": "migrate",
+     "path": [
+      [
+       1.01,
+       44.94
+      ],
+      [
+       2.3,
+       48.8
+      ],
+      [
+       3.5,
+       50.8
+      ],
+      [
+       1.5,
+       52.0
+      ],
+      [
+       -1.19793,
+       53.2612
+      ]
+     ]
+    },
+    {
+     "unit": "mage",
+     "type": "migrate",
+     "path": [
+      [
+       1.01,
+       44.94
+      ],
+      [
+       6.0,
+       47.5
+      ],
+      [
+       9.0,
+       49.5
+      ],
+      [
+       14.0,
+       51.0
+      ],
+      [
+       19.5,
+       51.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -13000,
+    "end": {
+     "year": -12500
+    }
+   },
+   "camera": {
+    "center": [
+     8.0,
+     49.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Magdalenian",
+     "wikidata": "Q693549",
+     "role": "recolonisers of northern Europe"
+    },
+    {
+     "name": "Creswell Crags",
+     "wikidata": "Q2580424",
+     "role": "Ice Age caves in England, end of the drawn route"
+    }
+   ],
+   "features": {
+    "magrouten": {
+     "active": true,
+     "line": [
+      [
+       1.01,
+       44.94
+      ],
+      [
+       1.1107,
+       45.2622
+      ],
+      [
+       1.2125,
+       45.5843
+      ],
+      [
+       1.3155,
+       45.9063
+      ],
+      [
+       1.4197,
+       46.2283
+      ],
+      [
+       1.5251,
+       46.5501
+      ],
+      [
+       1.6318,
+       46.8718
+      ],
+      [
+       1.7398,
+       47.1934
+      ],
+      [
+       1.8491,
+       47.515
+      ],
+      [
+       1.9597,
+       47.8364
+      ],
+      [
+       2.0717,
+       48.1577
+      ],
+      [
+       2.1851,
+       48.4789
+      ],
+      [
+       2.3,
+       48.8
+      ],
+      [
+       2.4932,
+       49.1342
+      ],
+      [
+       2.6891,
+       49.468
+      ],
+      [
+       2.8876,
+       49.8015
+      ],
+      [
+       3.0889,
+       50.1347
+      ],
+      [
+       3.293,
+       50.4675
+      ],
+      [
+       3.5,
+       50.8
+      ],
+      [
+       3.1083,
+       51.0427
+      ],
+      [
+       2.7126,
+       51.2841
+      ],
+      [
+       2.3126,
+       51.5241
+      ],
+      [
+       1.9085,
+       51.7627
+      ],
+      [
+       1.5,
+       52.0
+      ],
+      [
+       1.0611,
+       52.2144
+      ],
+      [
+       0.6179,
+       52.4272
+      ],
+      [
+       0.1705,
+       52.6383
+      ],
+      [
+       -0.2813,
+       52.8476
+      ],
+      [
+       -0.7374,
+       53.0553
+      ],
+      [
+       -1.1979,
+       53.2612
+      ]
+     ]
+    },
+    "magroutee": {
+     "active": true,
+     "line": [
+      [
+       1.01,
+       44.94
+      ],
+      [
+       1.4083,
+       45.1614
+      ],
+      [
+       1.8097,
+       45.3814
+      ],
+      [
+       2.2142,
+       45.6
+      ],
+      [
+       2.6219,
+       45.8172
+      ],
+      [
+       3.0327,
+       46.0329
+      ],
+      [
+       3.4468,
+       46.2471
+      ],
+      [
+       3.8641,
+       46.4598
+      ],
+      [
+       4.2846,
+       46.671
+      ],
+      [
+       4.7085,
+       46.8807
+      ],
+      [
+       5.1356,
+       47.0887
+      ],
+      [
+       5.5661,
+       47.2952
+      ],
+      [
+       6.0,
+       47.5
+      ],
+      [
+       6.3622,
+       47.7542
+      ],
+      [
+       6.728,
+       48.0072
+      ],
+      [
+       7.0974,
+       48.2591
+      ],
+      [
+       7.4704,
+       48.5097
+      ],
+      [
+       7.8471,
+       48.7592
+      ],
+      [
+       8.2276,
+       49.0074
+      ],
+      [
+       8.6119,
+       49.2543
+      ],
+      [
+       9.0,
+       49.5
+      ],
+      [
+       9.4858,
+       49.6595
+      ],
+      [
+       9.9747,
+       49.817
+      ],
+      [
+       10.4669,
+       49.9723
+      ],
+      [
+       10.9622,
+       50.1256
+      ],
+      [
+       11.4606,
+       50.2768
+      ],
+      [
+       11.9622,
+       50.4258
+      ],
+      [
+       12.467,
+       50.5727
+      ],
+      [
+       12.9749,
+       50.7174
+      ],
+      [
+       13.4859,
+       50.8598
+      ],
+      [
+       14.0,
+       51.0
+      ],
+      [
+       14.5475,
+       51.0316
+      ],
+      [
+       15.0957,
+       51.0606
+      ],
+      [
+       15.6446,
+       51.0871
+      ],
+      [
+       16.194,
+       51.111
+      ],
+      [
+       16.744,
+       51.1323
+      ],
+      [
+       17.2945,
+       51.151
+      ],
+      [
+       17.8454,
+       51.1671
+      ],
+      [
+       18.3967,
+       51.1807
+      ],
+      [
+       18.9482,
+       51.1916
+      ],
+      [
+       19.5,
+       51.2
+      ]
+     ]
+    },
+    "ice": {
+     "area": [
+      [
+       18.8431,
+       56.7214
+      ],
+      [
+       18.2353,
+       56.4761
+      ],
+      [
+       17.6665,
+       56.4927
+      ],
+      [
+       7.8007,
+       57.9708
+      ],
+      [
+       7.2783,
+       58.1162
+      ],
+      [
+       6.9921,
+       58.3902
+      ],
+      [
+       6.8546,
+       62.0465
+      ],
+      [
+       12.4607,
+       78.0985
+      ],
+      [
+       13.1319,
+       78.3775
+      ],
+      [
+       14.478,
+       78.5289
+      ],
+      [
+       16.0191,
+       78.4972
+      ],
+      [
+       17.4085,
+       78.1999
+      ],
+      [
+       29.211,
+       63.9083
+      ],
+      [
+       28.9348,
+       63.6522
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sea",
+   "title": "Warming and rising seas",
+   "time": "about 12,500 BCE",
+   "narrative": "Considerable warming did not reach the north until about 14,600 years ago. Around 14,500 years ago sea level rose abruptly, in line with the decline of the West Antarctic ice sheet between 15,000 and 14,000 years ago. Even so, around 12,000 BCE Britain and much of the North Sea and the English Channel were still an expanse of low-lying tundra. Doggerland, the land between Britain and the continent, was drowned only later, between 10,000 and 7,000 years ago, breaking first into low islands. The ice margin here is a schematic retreat inside Scandinavia.",
+   "date": {
+    "year": -12500
+   },
+   "camera": {
+    "center": [
+     10.0,
+     56.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Doggerland",
+     "wikidata": "Q1138308",
+     "role": "dry tundra, drowned only later"
+    },
+    {
+     "name": "Last Glacial Maximum",
+     "wikidata": "Q1979625",
+     "role": "deglaciation"
+    }
+   ],
+   "features": {
+    "ice": {
+     "area": [
+      [
+       18.7495,
+       59.7537
+      ],
+      [
+       18.3068,
+       59.5777
+      ],
+      [
+       17.9322,
+       59.5517
+      ],
+      [
+       8.0672,
+       59.5519
+      ],
+      [
+       7.5418,
+       59.6139
+      ],
+      [
+       7.1805,
+       59.8174
+      ],
+      [
+       7.0994,
+       62.1558
+      ],
+      [
+       15.0858,
+       67.2753
+      ],
+      [
+       15.7999,
+       67.4429
+      ],
+      [
+       16.4316,
+       67.4174
+      ],
+      [
+       26.5505,
+       65.3855
+      ],
+      [
+       26.8557,
+       65.2696
+      ],
+      [
+       27.0623,
+       65.0285
+      ],
+      [
+       26.8046,
+       64.7086
+      ]
+     ]
+    },
+    "permafrost": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "turnover",
+   "title": "A new population from the south",
+   "time": "about 11,500 BCE",
+   "narrative": "Genetic study of Epigravettian people in Italy, among them a man from Ripari Villabruna, places them in the Villabruna cluster: not closely related to the Gravettian people who had lived in the peninsula before them, and sharing affinities with West Asian peoples not found in earlier European hunter-gatherers. Around 14,000 to 12,000 years ago the Western Hunter-Gatherer cluster, descended mainly from the Villabruna cluster, expanded northwards across the Alps and largely replaced the Magdalenian groups of western Europe. The arrow is a schematic reading of that result.",
+   "positions": {
+    "epis": {
+     "at": [
+      1.5,
+      47.0
+     ]
+    },
+    "magn": {
+     "state": "hidden"
+    },
+    "mage": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "epis",
+     "type": "migrate",
+     "path": [
+      [
+       11.98,
+       46.08
+      ],
+      [
+       11.5,
+       47.0
+      ],
+      [
+       10.5,
+       48.3
+      ],
+      [
+       7.5,
+       48.6
+      ],
+      [
+       4.0,
+       48.2
+      ],
+      [
+       1.5,
+       47.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -11500
+   },
+   "camera": {
+    "center": [
+     7.0,
+     46.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Epigravettian",
+     "wikidata": "Q3589150",
+     "role": "source of the new ancestry"
+    },
+    {
+     "name": "Magdalenian",
+     "wikidata": "Q693549",
+     "role": "largely replaced"
+    }
+   ],
+   "features": {
+    "epiroute": {
+     "active": true,
+     "line": [
+      [
+       11.98,
+       46.08
+      ],
+      [
+       11.8218,
+       46.3869
+      ],
+      [
+       11.6618,
+       46.6936
+      ],
+      [
+       11.5,
+       47.0
+      ],
+      [
+       11.3039,
+       47.2607
+      ],
+      [
+       11.106,
+       47.521
+      ],
+      [
+       10.906,
+       47.781
+      ],
+      [
+       10.704,
+       48.0407
+      ],
+      [
+       10.5,
+       48.3
+      ],
+      [
+       10.0025,
+       48.3554
+      ],
+      [
+       9.504,
+       48.4087
+      ],
+      [
+       9.0044,
+       48.4597
+      ],
+      [
+       8.5039,
+       48.5087
+      ],
+      [
+       8.0024,
+       48.5554
+      ],
+      [
+       7.5,
+       48.6
+      ],
+      [
+       6.9967,
+       48.5494
+      ],
+      [
+       6.4945,
+       48.4966
+      ],
+      [
+       5.9933,
+       48.4416
+      ],
+      [
+       5.4932,
+       48.3844
+      ],
+      [
+       4.9943,
+       48.3251
+      ],
+      [
+       4.4965,
+       48.2636
+      ],
+      [
+       4.0,
+       48.2
+      ],
+      [
+       3.5753,
+       48.0038
+      ],
+      [
+       3.1539,
+       47.8061
+      ],
+      [
+       2.7357,
+       47.6068
+      ],
+      [
+       2.3206,
+       47.406
+      ],
+      [
+       1.9087,
+       47.2037
+      ],
+      [
+       1.5,
+       47.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "dryas",
+   "title": "The Younger Dryas",
+   "time": "about 11,000 BCE",
+   "narrative": "From about 12,900 to 11,700 years ago, roughly 10,900 to 9,700 BCE, the Younger Dryas, the final climatic phase of the Last Glacial Period, brought abrupt cold back to the north: temperatures fell by 2 to 6 degrees in Europe and by up to 10 in Greenland within a few decades, and the phase ended as rapidly. Icefields and glaciers formed in the uplands of Great Britain, and glaciers held on in northern Scotland. The idea that Solutrean people crossed to the Americas remains controversial and lacks wide acceptance; the mainstream view brings the first settlers from Asia, over Beringia at least 13,500 years ago, along the Pacific coast, or both.",
+   "date": {
+    "year": -11000
+   },
+   "camera": {
+    "center": [
+     10.0,
+     52.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Younger Dryas",
+     "wikidata": "Q944279",
+     "role": "last cold snap"
+    },
+    {
+     "name": "Solutrean",
+     "wikidata": "Q1121344",
+     "role": "proposed, contested, American link"
+    }
+   ],
+   "features": {
+    "ice": {
+     "area": [
+      [
+       [
+        -5.1706,
+        56.3725
+       ],
+       [
+        -5.3416,
+        56.3231
+       ],
+       [
+        -5.5329,
+        56.3359
+       ],
+       [
+        -5.6779,
+        56.4064
+       ],
+       [
+        -6.3338,
+        57.4032
+       ],
+       [
+        -6.28,
+        57.4983
+       ],
+       [
+        -5.2835,
+        58.3005
+       ],
+       [
+        -5.1237,
+        58.3677
+       ],
+       [
+        -4.9878,
+        58.3798
+       ],
+       [
+        -4.7947,
+        58.3439
+       ],
+       [
+        -4.6757,
+        58.2565
+       ],
+       [
+        -4.4676,
+        57.29
+       ]
+      ],
+      [
+       [
+        18.3188,
+        59.6779
+       ],
+       [
+        17.9458,
+        59.6414
+       ],
+       [
+        8.054,
+        59.6415
+       ],
+       [
+        7.6325,
+        59.6913
+       ],
+       [
+        7.3436,
+        59.8544
+       ],
+       [
+        7.2792,
+        62.1238
+       ],
+       [
+        13.2791,
+        66.2099
+       ],
+       [
+        13.6655,
+        66.3333
+       ],
+       [
+        14.3181,
+        66.3359
+       ],
+       [
+        24.412,
+        64.3115
+       ],
+       [
+        24.7891,
+        64.1009
+       ],
+       [
+        24.8162,
+        63.9654
+       ],
+       [
+        24.6425,
+        63.778
+       ],
+       [
+        18.6034,
+        59.8055
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

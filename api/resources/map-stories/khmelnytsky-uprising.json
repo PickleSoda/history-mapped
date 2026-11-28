@@ -1,0 +1,5002 @@
+{
+ "schema": 3,
+ "slug": "khmelnytsky-uprising",
+ "kind": "war",
+ "entity": {
+  "name": "Khmelnytsky Uprising",
+  "wikidata": "Q641479"
+ },
+ "title": "Khmelnytsky Uprising, 1648-1654",
+ "date_label": "1648-1654",
+ "year": 1648,
+ "period": {
+  "start": {
+   "year": 1648,
+   "month": 1
+  },
+  "end": {
+   "year": 1654,
+   "month": 10
+  }
+ },
+ "camera": {
+  "center": [
+   30.0,
+   49.5
+  ],
+  "zoom": 4.8
+ },
+ "intro": "In January 1648 the Cossack Bohdan Khmelnytsky seized the Zaporozhian Sich and began a rebellion in the eastern lands of the Polish-Lithuanian Commonwealth. Allied at first with the Crimean Khanate and joined by a rebelling peasantry, the Cossacks beat Commonwealth armies at Zhovti Vody, Korsun and Pyliavtsi in 1648, reached Lviv and Zamosc, and won autonomy at Zboriv in 1649. The war was marked by mass killings of Poles, Jews and Roman Catholic and Uniate clergy by Cossacks and rebelling peasants, and by reprisals by the Polish nobility and army, especially Jeremi Wisniowiecki's troops. A defeat at Berestechko in 1651, the unratified Treaty of Bila Tserkva, the victory at Batih, the Zhvanets peace of 1653 and, in 1654, the Pereiaslav agreement with the Tsardom of Russia follow. This map follows the war from January 1648 to October 1654, with the main armies as reconstructed markers.",
+ "outcome": "The uprising is generally seen as a Cossack success that created the Cossack Hetmanate; by 1654 it had become part of a wider Russo-Polish war.",
+ "uncertainty": "All march lines and army positions between named battles are reconstructed. The revolt area and the autonomy areas are rough hulls around named towns, not borders. Army sizes are the article's ranges and vary by source. Sources differ on when the uprising ended: Russian and some Polish sources give 1654 (Pereiaslav), a few Polish sources 1655 (Jezierna), Ukrainian sources 1657 (Khmelnytsky's death). Estimates of Jewish deaths have been revised downwards: 17th-century chroniclers gave 60,000-100,000 (Hannover, Sabbatai Cohen) and early 20th-century figures (Dubnow, 1916) 100,000-500,000 or more; many modern sources still give 100,000 or more, others 40,000-100,000; a 1996 estimate gives 15,000-30,000 killed or captured; Shaul Stampfer (2003) and a 2014 estimate give 18,000-20,000 deaths, many from disease and famine; Pelenski 6,000-14,000; Subtelny gives tens of thousands, citing a lack of reliable data. In 1654 Paul of Aleppo reported that the Cossacks had killed hundreds of thousands of Poles. The nature of the Pereiaslav agreement is a matter of scholarly controversy (incorporation, autonomy, union, vassalage or protectorate). The article dates the taking of the Sich to 25 January 1648; the Mykytyn Sich article gives this as Old Style (4 February New Style) and dates the election of the hetman to mid-February. For Zhvanets the article gives 17 December 1653 in its text but 16 December in its infobox for the end of the fourth phase.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Cossack march lines (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#f59e0b",
+   "label": "Revolt and autonomy areas (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Khmelnytsky Uprising - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Khmelnytsky_Uprising",
+   "kind": "web"
+  },
+  {
+   "title": "Pereiaslav Agreement - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pereiaslav_Agreement",
+   "kind": "web"
+  },
+  {
+   "title": "Treaty of Bila Tserkva - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Bila_Tserkva",
+   "kind": "web"
+  },
+  {
+   "title": "Mykytyn Sich - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mykytyn_Sich",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "cossack",
+   "name": "Cossacks",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Zaporozhian Sich",
+    "wikidata": "Q2418795"
+   }
+  },
+  {
+   "id": "tatar",
+   "name": "Crimean Khanate",
+   "color": "#15803d",
+   "polity": {
+    "name": "Crimean Khanate",
+    "wikidata": "Q160440"
+   }
+  },
+  {
+   "id": "cwl",
+   "name": "Commonwealth",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Polish-Lithuanian Commonwealth",
+    "wikidata": "Q172107"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "cos",
+   "side": "cossack",
+   "kind": "army",
+   "label": "Khmelnytsky's army"
+  },
+  {
+   "id": "tat",
+   "side": "tatar",
+   "kind": "army",
+   "label": "Tatar cavalry"
+  },
+  {
+   "id": "crown",
+   "side": "cwl",
+   "kind": "army",
+   "label": "Commonwealth army"
+  },
+  {
+   "id": "hetm",
+   "side": "cwl",
+   "kind": "army",
+   "label": "Crown hetmans' army"
+  },
+  {
+   "id": "zol",
+   "side": "cossack",
+   "kind": "army",
+   "label": "Zolotarenko's corps"
+  }
+ ],
+ "features": [
+  {
+   "id": "sich",
+   "kind": "town",
+   "label": "Mykytyn Sich",
+   "at": [
+    34.41,
+    47.55
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mykytyn Sich",
+    "wikidata": "Q4319838"
+   }
+  },
+  {
+   "id": "zv",
+   "kind": "site",
+   "label": "Zhovti Vody, April-May 1648",
+   "at": [
+    33.5,
+    48.35
+   ],
+   "entity": {
+    "name": "Battle of Zhovti Vody",
+    "wikidata": "Q1073645"
+   },
+   "active": false
+  },
+  {
+   "id": "ko",
+   "kind": "site",
+   "label": "Korsun, 25-26 May 1648",
+   "at": [
+    31.17,
+    49.44
+   ],
+   "entity": {
+    "name": "Battle of Korsun",
+    "wikidata": "Q2443770"
+   },
+   "active": false
+  },
+  {
+   "id": "bila",
+   "kind": "town",
+   "label": "Bila Tserkva",
+   "at": [
+    30.12,
+    49.8
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bila Tserkva"
+   }
+  },
+  {
+   "id": "nemyriv",
+   "kind": "town",
+   "label": "Nemyriv",
+   "at": [
+    28.84,
+    48.97
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nemyriv"
+   }
+  },
+  {
+   "id": "pyl",
+   "kind": "site",
+   "label": "Pyliavtsi, September 1648",
+   "at": [
+    27.46,
+    49.6
+   ],
+   "entity": {
+    "name": "Battle of Pyliavtsi",
+    "wikidata": "Q1973061"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lviv",
+   "kind": "city",
+   "label": "Lviv",
+   "at": [
+    24.03,
+    49.84
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lviv",
+    "wikidata": "Q36036"
+   }
+  },
+  {
+   "id": "zamosc",
+   "kind": "town",
+   "label": "Zamosc",
+   "at": [
+    23.26,
+    50.72
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zamosc"
+   }
+  },
+  {
+   "id": "kyiv",
+   "kind": "city",
+   "label": "Kyiv",
+   "at": [
+    30.52,
+    50.45
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kyiv"
+   }
+  },
+  {
+   "id": "pereiaslav",
+   "kind": "town",
+   "label": "Pereiaslav",
+   "at": [
+    31.44,
+    50.06
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pereiaslav"
+   }
+  },
+  {
+   "id": "zbarazh",
+   "kind": "site",
+   "label": "Siege of Zbarazh, 1649",
+   "at": [
+    25.78,
+    49.66
+   ],
+   "entity": {
+    "name": "Siege of Zbarazh",
+    "wikidata": "Q831792"
+   },
+   "active": false
+  },
+  {
+   "id": "zboriv",
+   "kind": "site",
+   "label": "Zboriv, 15 August 1649",
+   "at": [
+    25.14,
+    49.66
+   ],
+   "entity": {
+    "name": "Battle of Zboriv",
+    "wikidata": "Q2470292"
+   },
+   "active": false
+  },
+  {
+   "id": "berest",
+   "kind": "site",
+   "label": "Berestechko, 1651",
+   "at": [
+    25.12,
+    50.35
+   ],
+   "entity": {
+    "name": "Battle of Berestechko",
+    "wikidata": "Q593045"
+   },
+   "active": false
+  },
+  {
+   "id": "batih",
+   "kind": "site",
+   "label": "Batih, 1-2 June 1652",
+   "at": [
+    29.28,
+    48.59
+   ],
+   "entity": {
+    "name": "Battle of Batih",
+    "wikidata": "Q2236860"
+   },
+   "active": false
+  },
+  {
+   "id": "zhvanets",
+   "kind": "site",
+   "label": "Zhvanets, 1653",
+   "at": [
+    26.48,
+    48.55
+   ],
+   "entity": {
+    "name": "Siege of Zhvanets",
+    "wikidata": "Q4087375"
+   },
+   "active": false
+  },
+  {
+   "id": "bykhaw",
+   "kind": "town",
+   "label": "Bykhaw",
+   "at": [
+    30.24,
+    53.52
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bykhaw"
+   }
+  },
+  {
+   "id": "mogilev",
+   "kind": "town",
+   "label": "Mogilev",
+   "at": [
+    30.34,
+    53.91
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mogilev"
+   }
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Khmelnytsky's campaigns, 1648-1654",
+   "line": [
+    [
+     34.41,
+     47.55
+    ],
+    [
+     34.3056,
+     47.825
+    ],
+    [
+     34.2,
+     48.1
+    ],
+    [
+     33.8509,
+     48.2255
+    ],
+    [
+     33.5,
+     48.35
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Cossack corps into Belarus, 1654",
+   "line": [
+    [
+     31.44,
+     50.06
+    ],
+    [
+     31.3322,
+     50.3702
+    ],
+    [
+     31.2229,
+     50.6802
+    ],
+    [
+     31.1122,
+     50.9902
+    ],
+    [
+     31.0,
+     51.3
+    ],
+    [
+     30.8773,
+     51.5752
+    ],
+    [
+     30.7531,
+     51.8503
+    ],
+    [
+     30.6273,
+     52.1252
+    ],
+    [
+     30.5,
+     52.4
+    ],
+    [
+     30.4363,
+     52.6801
+    ],
+    [
+     30.3717,
+     52.9601
+    ],
+    [
+     30.3063,
+     53.2401
+    ],
+    [
+     30.24,
+     53.52
+    ],
+    [
+     30.2898,
+     53.715
+    ],
+    [
+     30.34,
+     53.91
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "revolt",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Area of the peasant revolt, 1648",
+   "area": [
+    [
+     31.3563,
+     49.1991
+    ],
+    [
+     28.8041,
+     48.7013
+    ],
+    [
+     28.579,
+     48.7619
+    ],
+    [
+     25.0851,
+     50.5341
+    ],
+    [
+     24.9174,
+     50.7149
+    ],
+    [
+     25.0048,
+     50.9171
+    ],
+    [
+     25.2129,
+     51.0075
+    ],
+    [
+     33.1752,
+     52.2647
+    ],
+    [
+     33.5187,
+     52.218
+    ],
+    [
+     33.6388,
+     52.1362
+    ],
+    [
+     33.6964,
+     51.9765
+    ],
+    [
+     33.4184,
+     49.9976
+    ],
+    [
+     33.3177,
+     49.844
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "cossack"
+  },
+  {
+   "id": "autonomy",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Cossack autonomy under the treaties",
+   "area": [
+    [
+     30.3994,
+     48.5678
+    ],
+    [
+     30.2636,
+     48.5291
+    ],
+    [
+     30.116,
+     48.5321
+    ],
+    [
+     28.6943,
+     48.7666
+    ],
+    [
+     26.9567,
+     49.6061
+    ],
+    [
+     26.8682,
+     49.7183
+    ],
+    [
+     26.8867,
+     49.8437
+    ],
+    [
+     27.0073,
+     49.9429
+    ],
+    [
+     31.096,
+     51.6898
+    ],
+    [
+     33.1255,
+     52.209
+    ],
+    [
+     33.4152,
+     52.2036
+    ],
+    [
+     33.5768,
+     52.1123
+    ],
+    [
+     33.6237,
+     51.9805
+    ],
+    [
+     33.3159,
+     49.9237
+    ],
+    [
+     33.1939,
+     49.833
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "cossack"
+  }
+ ],
+ "steps": [
+  {
+   "id": "sich",
+   "title": "Khmelnytsky takes the Sich",
+   "time": "January 1648",
+   "narrative": "On 25 January 1648 Bohdan Khmelnytsky came to an island south of Khortytsia with a few hundred Cossacks and attacked the Sich on Mykytyn Rih, held by Crown troops and Registered Cossacks. The garrison was beaten, the Registered Cossacks joined him and a Commonwealth attempt to retake the Sich failed. By the end of the month the Cossack Rada had elected him hetman. He spent the following weeks recruiting, buying gunpowder and sending envoys to the Crimean Khanate, and in the spring Khan Islam III Giray agreed to an alliance.",
+   "positions": {
+    "cos": {
+     "at": [
+      34.41,
+      47.55
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.41,
+       47.55
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1648,
+    "month": 1,
+    "end": {
+     "year": 1648,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     33.5,
+     48.2
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Zaporozhian Sich",
+     "wikidata": "Q2418795",
+     "role": "rebel host",
+     "show": true
+    },
+    {
+     "name": "Bohdan Khmelnytsky",
+     "wikidata": "Q203808",
+     "role": "elected hetman"
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "wikidata": "Q172107",
+     "role": "the state attacked",
+     "show": true
+    },
+    {
+     "name": "Crimean Khanate",
+     "wikidata": "Q160440",
+     "role": "allied from spring 1648",
+     "show": true
+    }
+   ],
+   "features": {
+    "sich": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "zhovti",
+   "title": "Zhovti Vody",
+   "time": "April-May 1648",
+   "narrative": "A Commonwealth force under Stefan Potocki, about 3,000 men, went to meet Khmelnytsky without waiting for Jeremi Wisniowiecki, while Registered Cossacks were sent down the Dnieper. Khmelnytsky's army of about 8,000 left the Sich in late April and joined 3,000-4,000 Tatars of Tugay Bey. From 29 April the Polish troops held a defensive camp at Zhovti Vody, while the main Cossack force went to the Dnieper and won over the Registered Cossacks there; two Cossack regiments in the Polish camp later deserted too. Talks failed, the camp was stormed on 14 May and on the night of 15-16 May the Polish troops were encircled and routed.",
+   "positions": {
+    "cos": {
+     "at": [
+      33.5,
+      48.35
+     ]
+    },
+    "tat": {
+     "at": [
+      33.5,
+      48.35
+     ]
+    },
+    "crown": {
+     "at": [
+      33.5,
+      48.35
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.5,
+       48.35
+      ]
+     ]
+    },
+    {
+     "unit": "tat",
+     "type": "march",
+     "path": [
+      [
+       33.85,
+       44.75
+      ],
+      [
+       33.7,
+       46.15
+      ],
+      [
+       33.6,
+       47.3
+      ],
+      [
+       33.5,
+       48.35
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "crown",
+     "type": "march",
+     "path": [
+      [
+       33.9,
+       48.9
+      ],
+      [
+       33.5,
+       48.35
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1648,
+    "month": 4,
+    "end": {
+     "year": 1648,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     33.0,
+     47.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Battle of Zhovti Vody",
+     "wikidata": "Q1073645",
+     "role": "first Cossack victory"
+    },
+    {
+     "name": "Crimean Khanate",
+     "wikidata": "Q160440",
+     "role": "allied",
+     "show": true
+    },
+    {
+     "name": "Tugay Bey",
+     "wikidata": "Q983357",
+     "role": "Tatar commander"
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "wikidata": "Q172107",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.3056,
+       47.825
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.8509,
+       48.2255
+      ],
+      [
+       33.5,
+       48.35
+      ]
+     ]
+    },
+    "zv": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "korsun",
+   "title": "Korsun",
+   "time": "25-26 May 1648",
+   "narrative": "After Zhovti Vody the Cossacks marched north towards the camp of the two Crown hetmans, Mikolaj Potocki and Marcin Kalinowski, on the Ros river near Korsun. On 25 May the troops of Colonel Maksym Kryvonis, helped by Tugay Bey's Tatars, cut off the line of retreat. In a breakout attempt the hetmans' column was caught in a deep ravine on the road from Korsun to Bohuslav. Most of the soldiers died and both commanders were taken prisoner by the Tatars. King Wladyslaw IV had died a few days earlier, leaving the Crown without a ruler.",
+   "positions": {
+    "cos": {
+     "at": [
+      31.17,
+      49.44
+     ]
+    },
+    "tat": {
+     "at": [
+      31.17,
+      49.44
+     ]
+    },
+    "crown": {
+     "state": "hidden"
+    },
+    "hetm": {
+     "at": [
+      31.17,
+      49.44
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       33.5,
+       48.35
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.17,
+       49.44
+      ]
+     ]
+    },
+    {
+     "unit": "tat",
+     "type": "march",
+     "path": [
+      [
+       33.5,
+       48.35
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.17,
+       49.44
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "hetm",
+     "type": "march",
+     "path": [
+      [
+       31.26,
+       49.42
+      ],
+      [
+       31.17,
+       49.44
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1648,
+    "month": 5,
+    "end": {
+     "year": 1648,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     32.2,
+     49.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Korsun",
+     "wikidata": "Q2443770",
+     "role": "Crown army destroyed"
+    },
+    {
+     "name": "Maksym Kryvonis",
+     "wikidata": "Q2624048",
+     "role": "Cossack colonel"
+    },
+    {
+     "name": "Mikołaj Potocki",
+     "wikidata": "Q2626598",
+     "role": "captured"
+    },
+    {
+     "name": "Marcin Kalinowski",
+     "wikidata": "Q1960458",
+     "role": "captured"
+    },
+    {
+     "name": "Władysław IV Vasa",
+     "wikidata": "Q54054",
+     "role": "died in May 1648"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.3056,
+       47.825
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.8509,
+       48.2255
+      ],
+      [
+       33.5,
+       48.35
+      ],
+      [
+       33.1029,
+       48.5347
+      ],
+      [
+       32.7029,
+       48.7181
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.9261,
+       49.0812
+      ],
+      [
+       31.5494,
+       49.2612
+      ],
+      [
+       31.17,
+       49.44
+      ]
+     ]
+    },
+    "zv": {
+     "state": "held"
+    },
+    "ko": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "summer",
+   "title": "First talks and a country in revolt",
+   "time": "May-August 1648",
+   "narrative": "In June chancellor Jerzy Ossolinski sent a delegation under the Orthodox nobleman Adam Kysil to the rebels. Khmelnytsky halted at Bila Tserkva and set out his demands: more Registered Cossacks, return of churches to the Orthodox and five years of unpaid wages. Meanwhile the revolt spread far beyond his army. In June rebel bands in Left-bank Ukraine took Lubny, Nizhyn and Novhorod-Siverskyi, and by the end of the summer it reached Galicia. Cossacks and rebel peasants killed Poles, Catholic and Uniate clergy and Jews; a 2014 estimate puts the Jews killed by Cossacks at Nemyriv in May at 3,000-6,000. Wisniowiecki's troops, retreating west, took reprisals on civilians and burned towns and villages.",
+   "positions": {
+    "cos": {
+     "at": [
+      30.12,
+      49.8
+     ]
+    },
+    "tat": {
+     "state": "hidden"
+    },
+    "hetm": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       31.17,
+       49.44
+      ],
+      [
+       30.12,
+       49.8
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      28.84,
+      48.97
+     ],
+     "text": "Nemyriv, May 1648: Jews killed",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1648,
+    "month": 6,
+    "end": {
+     "year": 1648,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     29.5,
+     50.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Cossack Hetmanate",
+     "wikidata": "Q212439",
+     "role": "state taking shape",
+     "show": true
+    },
+    {
+     "name": "Jeremi Wiśniowiecki",
+     "wikidata": "Q963002",
+     "role": "led reprisals"
+    },
+    {
+     "name": "Jewish people",
+     "wikidata": "Q7325",
+     "role": "victims of the massacres"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.3056,
+       47.825
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.8509,
+       48.2255
+      ],
+      [
+       33.5,
+       48.35
+      ],
+      [
+       33.1029,
+       48.5347
+      ],
+      [
+       32.7029,
+       48.7181
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.9261,
+       49.0812
+      ],
+      [
+       31.5494,
+       49.2612
+      ],
+      [
+       31.17,
+       49.44
+      ],
+      [
+       30.8217,
+       49.5611
+      ],
+      [
+       30.4717,
+       49.6811
+      ],
+      [
+       30.12,
+       49.8
+      ]
+     ]
+    },
+    "ko": {
+     "state": "held"
+    },
+    "revolt": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       31.3563,
+       49.1991
+      ],
+      [
+       28.8041,
+       48.7013
+      ],
+      [
+       28.579,
+       48.7619
+      ],
+      [
+       25.0851,
+       50.5341
+      ],
+      [
+       24.9174,
+       50.7149
+      ],
+      [
+       25.0048,
+       50.9171
+      ],
+      [
+       25.2129,
+       51.0075
+      ],
+      [
+       33.1752,
+       52.2647
+      ],
+      [
+       33.5187,
+       52.218
+      ],
+      [
+       33.6388,
+       52.1362
+      ],
+      [
+       33.6964,
+       51.9765
+      ],
+      [
+       33.4184,
+       49.9976
+      ],
+      [
+       33.3177,
+       49.844
+      ]
+     ]
+    },
+    "bila": {
+     "active": true
+    },
+    "nemyriv": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "pyliavtsi",
+   "title": "Pyliavtsi",
+   "time": "September 1648",
+   "narrative": "From late June royal troops under Wladyslaw Dominik Zaslawski, Mikolaj Ostrorog and Aleksander Koniecpolski gathered in Volhynia, about 35,000-40,000 strong, slowed by an enormous baggage train. On reaching the Ikva river around 21-23 September they faced Cossacks reported at 50,000-70,000 with Tatar cavalry. At Pyliavtsi the Commonwealth infantry was destroyed and the commanders fled. The rebels took over 90 cannon and large stores valued at 7-10 million zloty, and the road west lay open.",
+   "positions": {
+    "cos": {
+     "at": [
+      27.46,
+      49.6
+     ]
+    },
+    "tat": {
+     "at": [
+      27.46,
+      49.6
+     ]
+    },
+    "crown": {
+     "at": [
+      27.46,
+      49.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       30.12,
+       49.8
+      ],
+      [
+       28.8,
+       49.7
+      ],
+      [
+       27.46,
+       49.6
+      ]
+     ]
+    },
+    {
+     "unit": "tat",
+     "type": "march",
+     "path": [
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.0,
+       49.0
+      ],
+      [
+       27.46,
+       49.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "crown",
+     "type": "march",
+     "path": [
+      [
+       25.5,
+       50.2
+      ],
+      [
+       26.3,
+       49.9
+      ],
+      [
+       27.46,
+       49.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1648,
+    "month": 9,
+    "end": {
+     "year": 1648,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     28.5,
+     49.6
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Battle of Pyliavtsi",
+     "wikidata": "Q1973061",
+     "role": "Commonwealth defeat"
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "wikidata": "Q172107",
+     "show": true
+    },
+    {
+     "name": "Crimean Khanate",
+     "wikidata": "Q160440",
+     "role": "allied cavalry"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.3056,
+       47.825
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.8509,
+       48.2255
+      ],
+      [
+       33.5,
+       48.35
+      ],
+      [
+       33.1029,
+       48.5347
+      ],
+      [
+       32.7029,
+       48.7181
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.9261,
+       49.0812
+      ],
+      [
+       31.5494,
+       49.2612
+      ],
+      [
+       31.17,
+       49.44
+      ],
+      [
+       30.8217,
+       49.5611
+      ],
+      [
+       30.4717,
+       49.6811
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.6794,
+       49.7683
+      ],
+      [
+       29.2394,
+       49.735
+      ],
+      [
+       28.8,
+       49.7
+      ],
+      [
+       28.3527,
+       49.6684
+      ],
+      [
+       27.906,
+       49.6351
+      ],
+      [
+       27.46,
+       49.6
+      ]
+     ]
+    },
+    "pyl": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "lvivzamosc",
+   "title": "Lviv and Zamosc",
+   "time": "October-November 1648",
+   "narrative": "The Cossack army reached Lviv in early October and besieged it for about three weeks, lifting the siege for a ransom of 200,000 ducats, much of it used to pay the Tatar allies. On 26 October it began to besiege Zamosc. Behind it the peasant war went on devastating noble estates in Volhynia, Galicia and Pokuttia. The Sejm considered a general levy under Wisniowiecki. Hunger, disease and flagging motivation reduced the Cossack army. John II Casimir was elected king on 17 November, Khmelnytsky had hinted at supporting him, and on 23-24 November the Cossacks left Zamosc.",
+   "positions": {
+    "cos": {
+     "at": [
+      23.26,
+      50.72
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       27.46,
+       49.6
+      ],
+      [
+       26.0,
+       49.6
+      ],
+      [
+       24.03,
+       49.84
+      ],
+      [
+       23.26,
+       50.72
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1648,
+    "month": 10,
+    "end": {
+     "year": 1648,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     26.0,
+     49.9
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "John II Casimir of Poland",
+     "wikidata": "Q53452",
+     "role": "elected king 17 November"
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "wikidata": "Q172107",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.3056,
+       47.825
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.8509,
+       48.2255
+      ],
+      [
+       33.5,
+       48.35
+      ],
+      [
+       33.1029,
+       48.5347
+      ],
+      [
+       32.7029,
+       48.7181
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.9261,
+       49.0812
+      ],
+      [
+       31.5494,
+       49.2612
+      ],
+      [
+       31.17,
+       49.44
+      ],
+      [
+       30.8217,
+       49.5611
+      ],
+      [
+       30.4717,
+       49.6811
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.6794,
+       49.7683
+      ],
+      [
+       29.2394,
+       49.735
+      ],
+      [
+       28.8,
+       49.7
+      ],
+      [
+       28.3527,
+       49.6684
+      ],
+      [
+       27.906,
+       49.6351
+      ],
+      [
+       27.46,
+       49.6
+      ],
+      [
+       26.9733,
+       49.602
+      ],
+      [
+       26.4867,
+       49.602
+      ],
+      [
+       26.0,
+       49.6
+      ],
+      [
+       25.5093,
+       49.6631
+      ],
+      [
+       25.0174,
+       49.7242
+      ],
+      [
+       24.5243,
+       49.7831
+      ],
+      [
+       24.03,
+       49.84
+      ],
+      [
+       23.7765,
+       50.1339
+      ],
+      [
+       23.5198,
+       50.4272
+      ],
+      [
+       23.26,
+       50.72
+      ]
+     ]
+    },
+    "pyl": {
+     "state": "held"
+    },
+    "lviv": {
+     "active": true,
+     "state": "contested"
+    },
+    "zamosc": {
+     "active": true,
+     "state": "contested"
+    },
+    "revolt": {
+     "area": [
+      [
+       25.1199,
+       48.2656
+      ],
+      [
+       24.8961,
+       48.2777
+      ],
+      [
+       24.7159,
+       48.367
+      ],
+      [
+       23.6129,
+       49.8201
+      ],
+      [
+       23.7184,
+       50.0203
+      ],
+      [
+       25.082,
+       50.9651
+      ],
+      [
+       33.1753,
+       52.2646
+      ],
+      [
+       33.4408,
+       52.2459
+      ],
+      [
+       33.6388,
+       52.1362
+      ],
+      [
+       33.6964,
+       51.9765
+      ],
+      [
+       33.4184,
+       49.9976
+      ],
+      [
+       33.3677,
+       49.8904
+      ],
+      [
+       33.254,
+       49.8055
+      ],
+      [
+       31.2856,
+       49.181
+      ],
+      [
+       28.9666,
+       48.7134
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kyiv",
+   "title": "Entry into Kyiv and the claims of 1649",
+   "time": "January-February 1649",
+   "narrative": "According to Hrushevsky, the new king wrote asking Khmelnytsky to stop and await a royal delegation, and he agreed. He turned back and ordered rebel peasants to obey their landlords. On 2 January 1649 he entered Kyiv, where Patriarch Paisius of Jerusalem and Metropolitan Sylvester Kosiv greeted him. In February, at talks with Adam Kysil in Pereiaslav, he called himself sole autocrat of Rus and claimed the land as far as Lviv, Chelm and Halych. The Polish envoys understood that he now presented himself as head of a separate state, not just of the Zaporozhian Host.",
+   "positions": {
+    "cos": {
+     "at": [
+      31.44,
+      50.06
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       23.26,
+       50.72
+      ],
+      [
+       24.5,
+       50.5
+      ],
+      [
+       27.0,
+       50.6
+      ],
+      [
+       30.52,
+       50.45
+      ],
+      [
+       31.44,
+       50.06
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1649,
+    "month": 1,
+    "end": {
+     "year": 1649,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     29.5,
+     50.4
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Bohdan Khmelnytsky",
+     "wikidata": "Q203808",
+     "role": "entered Kyiv"
+    },
+    {
+     "name": "Cossack Hetmanate",
+     "wikidata": "Q212439",
+     "role": "claims a state",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.3056,
+       47.825
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.8509,
+       48.2255
+      ],
+      [
+       33.5,
+       48.35
+      ],
+      [
+       33.1029,
+       48.5347
+      ],
+      [
+       32.7029,
+       48.7181
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.9261,
+       49.0812
+      ],
+      [
+       31.5494,
+       49.2612
+      ],
+      [
+       31.17,
+       49.44
+      ],
+      [
+       30.8217,
+       49.5611
+      ],
+      [
+       30.4717,
+       49.6811
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.6794,
+       49.7683
+      ],
+      [
+       29.2394,
+       49.735
+      ],
+      [
+       28.8,
+       49.7
+      ],
+      [
+       28.3527,
+       49.6684
+      ],
+      [
+       27.906,
+       49.6351
+      ],
+      [
+       27.46,
+       49.6
+      ],
+      [
+       26.9733,
+       49.602
+      ],
+      [
+       26.4867,
+       49.602
+      ],
+      [
+       26.0,
+       49.6
+      ],
+      [
+       25.5093,
+       49.6631
+      ],
+      [
+       25.0174,
+       49.7242
+      ],
+      [
+       24.5243,
+       49.7831
+      ],
+      [
+       24.03,
+       49.84
+      ],
+      [
+       23.7765,
+       50.1339
+      ],
+      [
+       23.5198,
+       50.4272
+      ],
+      [
+       23.26,
+       50.72
+      ],
+      [
+       23.6746,
+       50.6481
+      ],
+      [
+       24.088,
+       50.5748
+      ],
+      [
+       24.5,
+       50.5
+      ],
+      [
+       24.9991,
+       50.5243
+      ],
+      [
+       25.4987,
+       50.5464
+      ],
+      [
+       25.9987,
+       50.5664
+      ],
+      [
+       26.4992,
+       50.5843
+      ],
+      [
+       27.0,
+       50.6
+      ],
+      [
+       27.5041,
+       50.5851
+      ],
+      [
+       28.0079,
+       50.568
+      ],
+      [
+       28.5113,
+       50.5487
+      ],
+      [
+       29.0142,
+       50.5273
+      ],
+      [
+       29.5167,
+       50.5037
+      ],
+      [
+       30.0186,
+       50.4779
+      ],
+      [
+       30.52,
+       50.45
+      ],
+      [
+       30.9819,
+       50.2559
+      ],
+      [
+       31.44,
+       50.06
+      ]
+     ]
+    },
+    "lviv": {
+     "state": "held"
+    },
+    "zamosc": {
+     "state": "held"
+    },
+    "kyiv": {
+     "active": true,
+     "state": "held"
+    },
+    "revolt": {
+     "active": false
+    },
+    "pereiaslav": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "zboriv",
+   "title": "Zbarazh and Zboriv",
+   "time": "July-August 1649",
+   "narrative": "By late May 1649 a force reported at 120,000-150,000 men, among them 30,000-40,000 Cossacks, had gathered near Kyiv, with Khan Islam III Giray arriving in person. The Crown army, up to 15,000, fell back to the fortress of Zbarazh, which the Cossacks besieged from 20 July. When King John II Casimir advanced with a relief army, Khmelnytsky and the khan ambushed it at the Strypa near Zboriv on 15 August. The king was surrounded, and on 19 August the Treaty of Zboriv gave autonomy to the Kyiv, Bratslav and Chernihiv voivodeships and an amnesty to the rebels.",
+   "positions": {
+    "cos": {
+     "at": [
+      25.14,
+      49.66
+     ]
+    },
+    "tat": {
+     "at": [
+      25.14,
+      49.66
+     ]
+    },
+    "crown": {
+     "at": [
+      25.14,
+      49.66
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       31.44,
+       50.06
+      ],
+      [
+       30.5,
+       50.4
+      ],
+      [
+       28.5,
+       50.0
+      ],
+      [
+       27.21,
+       49.76
+      ],
+      [
+       25.78,
+       49.66
+      ],
+      [
+       25.14,
+       49.66
+      ]
+     ]
+    },
+    {
+     "unit": "tat",
+     "type": "march",
+     "path": [
+      [
+       33.85,
+       44.75
+      ],
+      [
+       33.7,
+       46.15
+      ],
+      [
+       30.0,
+       48.5
+      ],
+      [
+       27.5,
+       49.2
+      ],
+      [
+       25.14,
+       49.66
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "crown",
+     "type": "march",
+     "path": [
+      [
+       23.26,
+       50.72
+      ],
+      [
+       24.2,
+       50.2
+      ],
+      [
+       25.14,
+       49.66
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      25.78,
+      49.66
+     ],
+     "text": "Zbarazh besieged from 20 July",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1649,
+    "month": 7,
+    "end": {
+     "year": 1649,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     27.5,
+     49.9
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Siege of Zbarazh",
+     "wikidata": "Q831792",
+     "role": "besieged fortress"
+    },
+    {
+     "name": "Treaty of Zboriv",
+     "wikidata": "Q729936",
+     "role": "19 August 1649"
+    },
+    {
+     "name": "Crimean Khanate",
+     "wikidata": "Q160440",
+     "role": "allied",
+     "show": true
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "wikidata": "Q172107",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.3056,
+       47.825
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.8509,
+       48.2255
+      ],
+      [
+       33.5,
+       48.35
+      ],
+      [
+       33.1029,
+       48.5347
+      ],
+      [
+       32.7029,
+       48.7181
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.9261,
+       49.0812
+      ],
+      [
+       31.5494,
+       49.2612
+      ],
+      [
+       31.17,
+       49.44
+      ],
+      [
+       30.8217,
+       49.5611
+      ],
+      [
+       30.4717,
+       49.6811
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.6794,
+       49.7683
+      ],
+      [
+       29.2394,
+       49.735
+      ],
+      [
+       28.8,
+       49.7
+      ],
+      [
+       28.3527,
+       49.6684
+      ],
+      [
+       27.906,
+       49.6351
+      ],
+      [
+       27.46,
+       49.6
+      ],
+      [
+       26.9733,
+       49.602
+      ],
+      [
+       26.4867,
+       49.602
+      ],
+      [
+       26.0,
+       49.6
+      ],
+      [
+       25.5093,
+       49.6631
+      ],
+      [
+       25.0174,
+       49.7242
+      ],
+      [
+       24.5243,
+       49.7831
+      ],
+      [
+       24.03,
+       49.84
+      ],
+      [
+       23.7765,
+       50.1339
+      ],
+      [
+       23.5198,
+       50.4272
+      ],
+      [
+       23.26,
+       50.72
+      ],
+      [
+       23.6746,
+       50.6481
+      ],
+      [
+       24.088,
+       50.5748
+      ],
+      [
+       24.5,
+       50.5
+      ],
+      [
+       24.9991,
+       50.5243
+      ],
+      [
+       25.4987,
+       50.5464
+      ],
+      [
+       25.9987,
+       50.5664
+      ],
+      [
+       26.4992,
+       50.5843
+      ],
+      [
+       27.0,
+       50.6
+      ],
+      [
+       27.5041,
+       50.5851
+      ],
+      [
+       28.0079,
+       50.568
+      ],
+      [
+       28.5113,
+       50.5487
+      ],
+      [
+       29.0142,
+       50.5273
+      ],
+      [
+       29.5167,
+       50.5037
+      ],
+      [
+       30.0186,
+       50.4779
+      ],
+      [
+       30.52,
+       50.45
+      ],
+      [
+       30.9819,
+       50.2559
+      ],
+      [
+       31.44,
+       50.06
+      ],
+      [
+       30.9717,
+       50.2309
+      ],
+      [
+       30.5,
+       50.4
+      ],
+      [
+       29.9969,
+       50.3032
+      ],
+      [
+       29.4958,
+       50.2043
+      ],
+      [
+       28.9968,
+       50.1032
+      ],
+      [
+       28.5,
+       50.0
+      ],
+      [
+       28.0686,
+       49.9216
+      ],
+      [
+       27.6386,
+       49.8416
+      ],
+      [
+       27.21,
+       49.76
+      ],
+      [
+       26.7327,
+       49.7286
+      ],
+      [
+       26.256,
+       49.6953
+      ],
+      [
+       25.78,
+       49.66
+      ],
+      [
+       25.46,
+       49.6604
+      ],
+      [
+       25.14,
+       49.66
+      ]
+     ]
+    },
+    "zbarazh": {
+     "active": true,
+     "state": "contested"
+    },
+    "zboriv": {
+     "active": true,
+     "state": "held"
+    },
+    "autonomy": {
+     "active": true,
+     "state": "founded",
+     "area": [
+      [
+       30.3994,
+       48.5678
+      ],
+      [
+       30.2636,
+       48.5291
+      ],
+      [
+       30.116,
+       48.5321
+      ],
+      [
+       28.6943,
+       48.7666
+      ],
+      [
+       26.9567,
+       49.6061
+      ],
+      [
+       26.8682,
+       49.7183
+      ],
+      [
+       26.8867,
+       49.8437
+      ],
+      [
+       27.0073,
+       49.9429
+      ],
+      [
+       31.096,
+       51.6898
+      ],
+      [
+       33.1255,
+       52.209
+      ],
+      [
+       33.4152,
+       52.2036
+      ],
+      [
+       33.5768,
+       52.1123
+      ],
+      [
+       33.6237,
+       51.9805
+      ],
+      [
+       33.3159,
+       49.9237
+      ],
+      [
+       33.1939,
+       49.833
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "berestechko",
+   "title": "Berestechko",
+   "time": "June-July 1651",
+   "narrative": "After the Zboriv settlement collapsed, the Sejm in December 1650 raised the army and called a levy. By April 1651 about 40,000 regulars, as many mercenaries and 60,000-80,000 noble militia stood near Sokal, against Khmelnytsky's army of up to 100,000 and 30,000-40,000 Tatars. Fighting at Berestechko began on 28 June. During a night attack the Commonwealth cavalry and German mercenaries reached the khan's tent, the Tatars fled and Khmelnytsky, trying to stop them, was held captive by them. The Cossack camp held on for about ten days, and its retreat across the Pliashivka ended in the loss of the rearguard, over 8,000 dead, and much artillery.",
+   "positions": {
+    "cos": {
+     "at": [
+      25.12,
+      50.35
+     ]
+    },
+    "tat": {
+     "at": [
+      25.12,
+      50.35
+     ]
+    },
+    "crown": {
+     "at": [
+      25.12,
+      50.35
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       25.14,
+       49.66
+      ],
+      [
+       25.12,
+       50.35
+      ]
+     ]
+    },
+    {
+     "unit": "tat",
+     "type": "march",
+     "path": [
+      [
+       33.85,
+       44.75
+      ],
+      [
+       33.7,
+       46.15
+      ],
+      [
+       30.0,
+       48.5
+      ],
+      [
+       27.5,
+       49.2
+      ],
+      [
+       25.14,
+       49.66
+      ],
+      [
+       25.12,
+       50.35
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "crown",
+     "type": "march",
+     "path": [
+      [
+       24.3,
+       50.5
+      ],
+      [
+       25.12,
+       50.35
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1651,
+    "month": 6,
+    "end": {
+     "year": 1651,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     25.6,
+     50.1
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Berestechko",
+     "wikidata": "Q593045",
+     "role": "Commonwealth victory"
+    },
+    {
+     "name": "Ivan Bohun",
+     "wikidata": "Q730067",
+     "role": "led the retreat"
+    },
+    {
+     "name": "Crimean Khanate",
+     "wikidata": "Q160440",
+     "role": "allied",
+     "show": true
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "wikidata": "Q172107",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.3056,
+       47.825
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.8509,
+       48.2255
+      ],
+      [
+       33.5,
+       48.35
+      ],
+      [
+       33.1029,
+       48.5347
+      ],
+      [
+       32.7029,
+       48.7181
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.9261,
+       49.0812
+      ],
+      [
+       31.5494,
+       49.2612
+      ],
+      [
+       31.17,
+       49.44
+      ],
+      [
+       30.8217,
+       49.5611
+      ],
+      [
+       30.4717,
+       49.6811
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.6794,
+       49.7683
+      ],
+      [
+       29.2394,
+       49.735
+      ],
+      [
+       28.8,
+       49.7
+      ],
+      [
+       28.3527,
+       49.6684
+      ],
+      [
+       27.906,
+       49.6351
+      ],
+      [
+       27.46,
+       49.6
+      ],
+      [
+       26.9733,
+       49.602
+      ],
+      [
+       26.4867,
+       49.602
+      ],
+      [
+       26.0,
+       49.6
+      ],
+      [
+       25.5093,
+       49.6631
+      ],
+      [
+       25.0174,
+       49.7242
+      ],
+      [
+       24.5243,
+       49.7831
+      ],
+      [
+       24.03,
+       49.84
+      ],
+      [
+       23.7765,
+       50.1339
+      ],
+      [
+       23.5198,
+       50.4272
+      ],
+      [
+       23.26,
+       50.72
+      ],
+      [
+       23.6746,
+       50.6481
+      ],
+      [
+       24.088,
+       50.5748
+      ],
+      [
+       24.5,
+       50.5
+      ],
+      [
+       24.9991,
+       50.5243
+      ],
+      [
+       25.4987,
+       50.5464
+      ],
+      [
+       25.9987,
+       50.5664
+      ],
+      [
+       26.4992,
+       50.5843
+      ],
+      [
+       27.0,
+       50.6
+      ],
+      [
+       27.5041,
+       50.5851
+      ],
+      [
+       28.0079,
+       50.568
+      ],
+      [
+       28.5113,
+       50.5487
+      ],
+      [
+       29.0142,
+       50.5273
+      ],
+      [
+       29.5167,
+       50.5037
+      ],
+      [
+       30.0186,
+       50.4779
+      ],
+      [
+       30.52,
+       50.45
+      ],
+      [
+       30.9819,
+       50.2559
+      ],
+      [
+       31.44,
+       50.06
+      ],
+      [
+       30.9717,
+       50.2309
+      ],
+      [
+       30.5,
+       50.4
+      ],
+      [
+       29.9969,
+       50.3032
+      ],
+      [
+       29.4958,
+       50.2043
+      ],
+      [
+       28.9968,
+       50.1032
+      ],
+      [
+       28.5,
+       50.0
+      ],
+      [
+       28.0686,
+       49.9216
+      ],
+      [
+       27.6386,
+       49.8416
+      ],
+      [
+       27.21,
+       49.76
+      ],
+      [
+       26.7327,
+       49.7286
+      ],
+      [
+       26.256,
+       49.6953
+      ],
+      [
+       25.78,
+       49.66
+      ],
+      [
+       25.46,
+       49.6604
+      ],
+      [
+       25.14,
+       49.66
+      ],
+      [
+       25.1301,
+       50.005
+      ],
+      [
+       25.12,
+       50.35
+      ]
+     ]
+    },
+    "berest": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "bilatserkva",
+   "title": "The Treaty of Bila Tserkva",
+   "time": "Summer-September 1651",
+   "narrative": "After Berestechko Right-bank landowners regained their estates and many people fled east of the Dnieper. The Commonwealth pursuit was harassed by peasant partisans and weakened by hunger and epidemics, and Jeremi Wisniowiecki died on the march near Pavoloch. Khmelnytsky escaped captivity, reached Bila Tserkva and gathered an army of about 25,000 Cossacks and 6,000 Nogays. On 28 September (18 September Old Style) the exhausted sides signed the Treaty of Bila Tserkva, cutting the Cossack register to 20,000, limiting autonomy to the Kyiv voivodeship and barring foreign contacts. The Sejm of 1652 never ratified it, after a deputy used the liberum veto.",
+   "positions": {
+    "cos": {
+     "at": [
+      30.12,
+      49.8
+     ]
+    },
+    "crown": {
+     "at": [
+      30.12,
+      49.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       25.12,
+       50.35
+      ],
+      [
+       26.8,
+       50.0
+      ],
+      [
+       28.5,
+       49.9
+      ],
+      [
+       30.12,
+       49.8
+      ]
+     ]
+    },
+    {
+     "unit": "crown",
+     "type": "march",
+     "path": [
+      [
+       25.12,
+       50.35
+      ],
+      [
+       26.8,
+       50.0
+      ],
+      [
+       28.5,
+       49.9
+      ],
+      [
+       30.12,
+       49.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1651,
+    "month": 8,
+    "end": {
+     "year": 1651,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     29.0,
+     50.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Treaty of Bila Tserkva",
+     "wikidata": "Q2379459",
+     "role": "signed 28 September 1651"
+    },
+    {
+     "name": "Jeremi Wiśniowiecki",
+     "wikidata": "Q963002",
+     "role": "died August 1651"
+    },
+    {
+     "name": "Cossack Hetmanate",
+     "wikidata": "Q212439",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.3056,
+       47.825
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.8509,
+       48.2255
+      ],
+      [
+       33.5,
+       48.35
+      ],
+      [
+       33.1029,
+       48.5347
+      ],
+      [
+       32.7029,
+       48.7181
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.9261,
+       49.0812
+      ],
+      [
+       31.5494,
+       49.2612
+      ],
+      [
+       31.17,
+       49.44
+      ],
+      [
+       30.8217,
+       49.5611
+      ],
+      [
+       30.4717,
+       49.6811
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.6794,
+       49.7683
+      ],
+      [
+       29.2394,
+       49.735
+      ],
+      [
+       28.8,
+       49.7
+      ],
+      [
+       28.3527,
+       49.6684
+      ],
+      [
+       27.906,
+       49.6351
+      ],
+      [
+       27.46,
+       49.6
+      ],
+      [
+       26.9733,
+       49.602
+      ],
+      [
+       26.4867,
+       49.602
+      ],
+      [
+       26.0,
+       49.6
+      ],
+      [
+       25.5093,
+       49.6631
+      ],
+      [
+       25.0174,
+       49.7242
+      ],
+      [
+       24.5243,
+       49.7831
+      ],
+      [
+       24.03,
+       49.84
+      ],
+      [
+       23.7765,
+       50.1339
+      ],
+      [
+       23.5198,
+       50.4272
+      ],
+      [
+       23.26,
+       50.72
+      ],
+      [
+       23.6746,
+       50.6481
+      ],
+      [
+       24.088,
+       50.5748
+      ],
+      [
+       24.5,
+       50.5
+      ],
+      [
+       24.9991,
+       50.5243
+      ],
+      [
+       25.4987,
+       50.5464
+      ],
+      [
+       25.9987,
+       50.5664
+      ],
+      [
+       26.4992,
+       50.5843
+      ],
+      [
+       27.0,
+       50.6
+      ],
+      [
+       27.5041,
+       50.5851
+      ],
+      [
+       28.0079,
+       50.568
+      ],
+      [
+       28.5113,
+       50.5487
+      ],
+      [
+       29.0142,
+       50.5273
+      ],
+      [
+       29.5167,
+       50.5037
+      ],
+      [
+       30.0186,
+       50.4779
+      ],
+      [
+       30.52,
+       50.45
+      ],
+      [
+       30.9819,
+       50.2559
+      ],
+      [
+       31.44,
+       50.06
+      ],
+      [
+       30.9717,
+       50.2309
+      ],
+      [
+       30.5,
+       50.4
+      ],
+      [
+       29.9969,
+       50.3032
+      ],
+      [
+       29.4958,
+       50.2043
+      ],
+      [
+       28.9968,
+       50.1032
+      ],
+      [
+       28.5,
+       50.0
+      ],
+      [
+       28.0686,
+       49.9216
+      ],
+      [
+       27.6386,
+       49.8416
+      ],
+      [
+       27.21,
+       49.76
+      ],
+      [
+       26.7327,
+       49.7286
+      ],
+      [
+       26.256,
+       49.6953
+      ],
+      [
+       25.78,
+       49.66
+      ],
+      [
+       25.46,
+       49.6604
+      ],
+      [
+       25.14,
+       49.66
+      ],
+      [
+       25.1301,
+       50.005
+      ],
+      [
+       25.12,
+       50.35
+      ],
+      [
+       25.5423,
+       50.2648
+      ],
+      [
+       25.9631,
+       50.178
+      ],
+      [
+       26.3823,
+       50.0898
+      ],
+      [
+       26.8,
+       50.0
+      ],
+      [
+       27.2256,
+       49.9773
+      ],
+      [
+       27.6509,
+       49.9531
+      ],
+      [
+       28.0757,
+       49.9273
+      ],
+      [
+       28.5,
+       49.9
+      ],
+      [
+       29.0407,
+       49.8692
+      ],
+      [
+       29.5808,
+       49.8358
+      ],
+      [
+       30.12,
+       49.8
+      ]
+     ]
+    },
+    "berest": {
+     "state": "held"
+    },
+    "autonomy": {
+     "state": "held",
+     "area": [
+      [
+       33.2271,
+       49.9151
+      ],
+      [
+       32.1531,
+       49.2707
+      ],
+      [
+       31.9807,
+       49.2677
+      ],
+      [
+       29.9974,
+       49.6385
+      ],
+      [
+       28.4921,
+       50.1058
+      ],
+      [
+       28.393,
+       50.1938
+      ],
+      [
+       28.3907,
+       50.3023
+      ],
+      [
+       28.4867,
+       50.3918
+      ],
+      [
+       29.8284,
+       51.0438
+      ],
+      [
+       29.9371,
+       51.0755
+      ],
+      [
+       30.1145,
+       51.0648
+      ],
+      [
+       33.2087,
+       50.14
+      ],
+      [
+       33.2797,
+       50.0122
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "batih",
+   "title": "Batih",
+   "time": "June 1652",
+   "narrative": "With the treaty unratified, Khmelnytsky prepared for new war in April 1652; the stated occasion was a Cossack and Tatar expedition into Moldova under his son Tymish. Field Hetman Marcin Kalinowski, with about 12,000 hussars and 8,000 infantry, camped at Batih mountain near Ladyzhyn to stop it. Tatar cavalry took the camp by surprise and surrounded it by the evening of 1 June. The next day it was stormed. Kalinowski died with half his hussars. Khmelnytsky ordered Polish prisoners, some of them bought from the Tatars, to be killed, in what the article calls the Batih massacre.",
+   "positions": {
+    "cos": {
+     "at": [
+      29.28,
+      48.59
+     ]
+    },
+    "tat": {
+     "at": [
+      29.28,
+      48.59
+     ]
+    },
+    "crown": {
+     "at": [
+      29.28,
+      48.59
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.5,
+       49.2
+      ],
+      [
+       29.28,
+       48.59
+      ]
+     ]
+    },
+    {
+     "unit": "tat",
+     "type": "march",
+     "path": [
+      [
+       33.85,
+       44.75
+      ],
+      [
+       33.7,
+       46.15
+      ],
+      [
+       31.5,
+       47.8
+      ],
+      [
+       29.28,
+       48.59
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "crown",
+     "type": "march",
+     "path": [
+      [
+       28.0,
+       49.7
+      ],
+      [
+       29.28,
+       48.59
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1652,
+    "month": 6,
+    "end": {
+     "year": 1652,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     29.2,
+     49.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Batih",
+     "wikidata": "Q2236860",
+     "role": "Cossack-Tatar victory"
+    },
+    {
+     "name": "Marcin Kalinowski",
+     "wikidata": "Q1960458",
+     "role": "killed"
+    },
+    {
+     "name": "Crimean Khanate",
+     "wikidata": "Q160440",
+     "role": "allied",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.3056,
+       47.825
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.8509,
+       48.2255
+      ],
+      [
+       33.5,
+       48.35
+      ],
+      [
+       33.1029,
+       48.5347
+      ],
+      [
+       32.7029,
+       48.7181
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.9261,
+       49.0812
+      ],
+      [
+       31.5494,
+       49.2612
+      ],
+      [
+       31.17,
+       49.44
+      ],
+      [
+       30.8217,
+       49.5611
+      ],
+      [
+       30.4717,
+       49.6811
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.6794,
+       49.7683
+      ],
+      [
+       29.2394,
+       49.735
+      ],
+      [
+       28.8,
+       49.7
+      ],
+      [
+       28.3527,
+       49.6684
+      ],
+      [
+       27.906,
+       49.6351
+      ],
+      [
+       27.46,
+       49.6
+      ],
+      [
+       26.9733,
+       49.602
+      ],
+      [
+       26.4867,
+       49.602
+      ],
+      [
+       26.0,
+       49.6
+      ],
+      [
+       25.5093,
+       49.6631
+      ],
+      [
+       25.0174,
+       49.7242
+      ],
+      [
+       24.5243,
+       49.7831
+      ],
+      [
+       24.03,
+       49.84
+      ],
+      [
+       23.7765,
+       50.1339
+      ],
+      [
+       23.5198,
+       50.4272
+      ],
+      [
+       23.26,
+       50.72
+      ],
+      [
+       23.6746,
+       50.6481
+      ],
+      [
+       24.088,
+       50.5748
+      ],
+      [
+       24.5,
+       50.5
+      ],
+      [
+       24.9991,
+       50.5243
+      ],
+      [
+       25.4987,
+       50.5464
+      ],
+      [
+       25.9987,
+       50.5664
+      ],
+      [
+       26.4992,
+       50.5843
+      ],
+      [
+       27.0,
+       50.6
+      ],
+      [
+       27.5041,
+       50.5851
+      ],
+      [
+       28.0079,
+       50.568
+      ],
+      [
+       28.5113,
+       50.5487
+      ],
+      [
+       29.0142,
+       50.5273
+      ],
+      [
+       29.5167,
+       50.5037
+      ],
+      [
+       30.0186,
+       50.4779
+      ],
+      [
+       30.52,
+       50.45
+      ],
+      [
+       30.9819,
+       50.2559
+      ],
+      [
+       31.44,
+       50.06
+      ],
+      [
+       30.9717,
+       50.2309
+      ],
+      [
+       30.5,
+       50.4
+      ],
+      [
+       29.9969,
+       50.3032
+      ],
+      [
+       29.4958,
+       50.2043
+      ],
+      [
+       28.9968,
+       50.1032
+      ],
+      [
+       28.5,
+       50.0
+      ],
+      [
+       28.0686,
+       49.9216
+      ],
+      [
+       27.6386,
+       49.8416
+      ],
+      [
+       27.21,
+       49.76
+      ],
+      [
+       26.7327,
+       49.7286
+      ],
+      [
+       26.256,
+       49.6953
+      ],
+      [
+       25.78,
+       49.66
+      ],
+      [
+       25.46,
+       49.6604
+      ],
+      [
+       25.14,
+       49.66
+      ],
+      [
+       25.1301,
+       50.005
+      ],
+      [
+       25.12,
+       50.35
+      ],
+      [
+       25.5423,
+       50.2648
+      ],
+      [
+       25.9631,
+       50.178
+      ],
+      [
+       26.3823,
+       50.0898
+      ],
+      [
+       26.8,
+       50.0
+      ],
+      [
+       27.2256,
+       49.9773
+      ],
+      [
+       27.6509,
+       49.9531
+      ],
+      [
+       28.0757,
+       49.9273
+      ],
+      [
+       28.5,
+       49.9
+      ],
+      [
+       29.0407,
+       49.8692
+      ],
+      [
+       29.5808,
+       49.8358
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.9116,
+       49.6004
+      ],
+      [
+       29.705,
+       49.4004
+      ],
+      [
+       29.5,
+       49.2
+      ],
+      [
+       29.3893,
+       48.8951
+      ],
+      [
+       29.28,
+       48.59
+      ]
+     ]
+    },
+    "batih": {
+     "active": true,
+     "state": "contested"
+    },
+    "autonomy": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "zhvanets",
+   "title": "Zhvanets",
+   "time": "October-December 1653",
+   "narrative": "After Batih the Sejm refused to restore the Treaty of Zboriv. In March 1653 Stefan Czarniecki's troops devastated the Bratslav area, and in July the king took command of the Crown army at Hlyniany near Lviv. In early October about 40,000 Commonwealth soldiers camped at Zhvanets on the Dniester, across from Khotyn. A Cossack army of similar size, supported by Tatars, blockaded them. After an exhausting siege Khan Islam III Giray began talks, and a peace treaty was signed on 17 December 1653, the date the article gives in its text.",
+   "positions": {
+    "cos": {
+     "at": [
+      26.48,
+      48.55
+     ]
+    },
+    "tat": {
+     "at": [
+      26.48,
+      48.55
+     ]
+    },
+    "crown": {
+     "at": [
+      26.4,
+      48.62
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       29.28,
+       48.59
+      ],
+      [
+       28.0,
+       48.6
+      ],
+      [
+       26.48,
+       48.55
+      ]
+     ]
+    },
+    {
+     "unit": "tat",
+     "type": "march",
+     "path": [
+      [
+       29.28,
+       48.59
+      ],
+      [
+       28.0,
+       48.6
+      ],
+      [
+       26.48,
+       48.55
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "crown",
+     "type": "march",
+     "path": [
+      [
+       24.03,
+       49.84
+      ],
+      [
+       25.2,
+       49.2
+      ],
+      [
+       26.4,
+       48.62
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1653,
+    "month": 10,
+    "end": {
+     "year": 1653,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     27.2,
+     48.9
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Siege of Zhvanets",
+     "wikidata": "Q4087375",
+     "role": "blockade of the royal army"
+    },
+    {
+     "name": "Stefan Czarniecki",
+     "wikidata": "Q561031",
+     "role": "devastated Bratslav area, 1653"
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "wikidata": "Q172107",
+     "show": true
+    },
+    {
+     "name": "Crimean Khanate",
+     "wikidata": "Q160440",
+     "role": "khan opened the peace talks",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.3056,
+       47.825
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.8509,
+       48.2255
+      ],
+      [
+       33.5,
+       48.35
+      ],
+      [
+       33.1029,
+       48.5347
+      ],
+      [
+       32.7029,
+       48.7181
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.9261,
+       49.0812
+      ],
+      [
+       31.5494,
+       49.2612
+      ],
+      [
+       31.17,
+       49.44
+      ],
+      [
+       30.8217,
+       49.5611
+      ],
+      [
+       30.4717,
+       49.6811
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.6794,
+       49.7683
+      ],
+      [
+       29.2394,
+       49.735
+      ],
+      [
+       28.8,
+       49.7
+      ],
+      [
+       28.3527,
+       49.6684
+      ],
+      [
+       27.906,
+       49.6351
+      ],
+      [
+       27.46,
+       49.6
+      ],
+      [
+       26.9733,
+       49.602
+      ],
+      [
+       26.4867,
+       49.602
+      ],
+      [
+       26.0,
+       49.6
+      ],
+      [
+       25.5093,
+       49.6631
+      ],
+      [
+       25.0174,
+       49.7242
+      ],
+      [
+       24.5243,
+       49.7831
+      ],
+      [
+       24.03,
+       49.84
+      ],
+      [
+       23.7765,
+       50.1339
+      ],
+      [
+       23.5198,
+       50.4272
+      ],
+      [
+       23.26,
+       50.72
+      ],
+      [
+       23.6746,
+       50.6481
+      ],
+      [
+       24.088,
+       50.5748
+      ],
+      [
+       24.5,
+       50.5
+      ],
+      [
+       24.9991,
+       50.5243
+      ],
+      [
+       25.4987,
+       50.5464
+      ],
+      [
+       25.9987,
+       50.5664
+      ],
+      [
+       26.4992,
+       50.5843
+      ],
+      [
+       27.0,
+       50.6
+      ],
+      [
+       27.5041,
+       50.5851
+      ],
+      [
+       28.0079,
+       50.568
+      ],
+      [
+       28.5113,
+       50.5487
+      ],
+      [
+       29.0142,
+       50.5273
+      ],
+      [
+       29.5167,
+       50.5037
+      ],
+      [
+       30.0186,
+       50.4779
+      ],
+      [
+       30.52,
+       50.45
+      ],
+      [
+       30.9819,
+       50.2559
+      ],
+      [
+       31.44,
+       50.06
+      ],
+      [
+       30.9717,
+       50.2309
+      ],
+      [
+       30.5,
+       50.4
+      ],
+      [
+       29.9969,
+       50.3032
+      ],
+      [
+       29.4958,
+       50.2043
+      ],
+      [
+       28.9968,
+       50.1032
+      ],
+      [
+       28.5,
+       50.0
+      ],
+      [
+       28.0686,
+       49.9216
+      ],
+      [
+       27.6386,
+       49.8416
+      ],
+      [
+       27.21,
+       49.76
+      ],
+      [
+       26.7327,
+       49.7286
+      ],
+      [
+       26.256,
+       49.6953
+      ],
+      [
+       25.78,
+       49.66
+      ],
+      [
+       25.46,
+       49.6604
+      ],
+      [
+       25.14,
+       49.66
+      ],
+      [
+       25.1301,
+       50.005
+      ],
+      [
+       25.12,
+       50.35
+      ],
+      [
+       25.5423,
+       50.2648
+      ],
+      [
+       25.9631,
+       50.178
+      ],
+      [
+       26.3823,
+       50.0898
+      ],
+      [
+       26.8,
+       50.0
+      ],
+      [
+       27.2256,
+       49.9773
+      ],
+      [
+       27.6509,
+       49.9531
+      ],
+      [
+       28.0757,
+       49.9273
+      ],
+      [
+       28.5,
+       49.9
+      ],
+      [
+       29.0407,
+       49.8692
+      ],
+      [
+       29.5808,
+       49.8358
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.9116,
+       49.6004
+      ],
+      [
+       29.705,
+       49.4004
+      ],
+      [
+       29.5,
+       49.2
+      ],
+      [
+       29.3893,
+       48.8951
+      ],
+      [
+       29.28,
+       48.59
+      ],
+      [
+       28.8534,
+       48.5949
+      ],
+      [
+       28.4267,
+       48.5982
+      ],
+      [
+       28.0,
+       48.6
+      ],
+      [
+       27.493,
+       48.5856
+      ],
+      [
+       26.9863,
+       48.5689
+      ],
+      [
+       26.48,
+       48.55
+      ]
+     ]
+    },
+    "batih": {
+     "state": "held"
+    },
+    "zhvanets": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "pereiaslav",
+   "title": "Pereiaslav and the Russian alliance",
+   "time": "October 1653-January 1654",
+   "narrative": "While Zhvanets was still besieged, on 11 October 1653 the Zemsky Sobor in Moscow agreed to accept the Zaporozhian Host under the tsar's rule. In January 1654, at Pereiaslav, the Cossack leadership pledged allegiance to Tsar Alexis in exchange for military protection; the tsar's envoy Vasily Buturlin refused to swear an oath in return, and the exact nature of the relationship is a matter of scholarly controversy. Weakened by the wars, Khmelnytsky had persuaded the Cossacks to the alliance. The war, after six years, gained an international character and led to the Russo-Polish War of 1654-1667.",
+   "positions": {
+    "cos": {
+     "at": [
+      31.44,
+      50.06
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cos",
+     "type": "march",
+     "path": [
+      [
+       26.48,
+       48.55
+      ],
+      [
+       28.7,
+       49.0
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       31.44,
+       50.06
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1654,
+    "month": 1,
+    "end": {
+     "year": 1654,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     31.0,
+     50.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Pereyaslav Agreement",
+     "wikidata": "Q525758",
+     "role": "Cossacks accept the tsar"
+    },
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "tsar accepts the Cossack Host",
+     "show": true
+    },
+    {
+     "name": "Cossack Hetmanate",
+     "wikidata": "Q212439",
+     "show": true
+    },
+    {
+     "name": "Alexis I",
+     "wikidata": "Q7731",
+     "role": "tsar"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.41,
+       47.55
+      ],
+      [
+       34.3056,
+       47.825
+      ],
+      [
+       34.2,
+       48.1
+      ],
+      [
+       33.8509,
+       48.2255
+      ],
+      [
+       33.5,
+       48.35
+      ],
+      [
+       33.1029,
+       48.5347
+      ],
+      [
+       32.7029,
+       48.7181
+      ],
+      [
+       32.3,
+       48.9
+      ],
+      [
+       31.9261,
+       49.0812
+      ],
+      [
+       31.5494,
+       49.2612
+      ],
+      [
+       31.17,
+       49.44
+      ],
+      [
+       30.8217,
+       49.5611
+      ],
+      [
+       30.4717,
+       49.6811
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.6794,
+       49.7683
+      ],
+      [
+       29.2394,
+       49.735
+      ],
+      [
+       28.8,
+       49.7
+      ],
+      [
+       28.3527,
+       49.6684
+      ],
+      [
+       27.906,
+       49.6351
+      ],
+      [
+       27.46,
+       49.6
+      ],
+      [
+       26.9733,
+       49.602
+      ],
+      [
+       26.4867,
+       49.602
+      ],
+      [
+       26.0,
+       49.6
+      ],
+      [
+       25.5093,
+       49.6631
+      ],
+      [
+       25.0174,
+       49.7242
+      ],
+      [
+       24.5243,
+       49.7831
+      ],
+      [
+       24.03,
+       49.84
+      ],
+      [
+       23.7765,
+       50.1339
+      ],
+      [
+       23.5198,
+       50.4272
+      ],
+      [
+       23.26,
+       50.72
+      ],
+      [
+       23.6746,
+       50.6481
+      ],
+      [
+       24.088,
+       50.5748
+      ],
+      [
+       24.5,
+       50.5
+      ],
+      [
+       24.9991,
+       50.5243
+      ],
+      [
+       25.4987,
+       50.5464
+      ],
+      [
+       25.9987,
+       50.5664
+      ],
+      [
+       26.4992,
+       50.5843
+      ],
+      [
+       27.0,
+       50.6
+      ],
+      [
+       27.5041,
+       50.5851
+      ],
+      [
+       28.0079,
+       50.568
+      ],
+      [
+       28.5113,
+       50.5487
+      ],
+      [
+       29.0142,
+       50.5273
+      ],
+      [
+       29.5167,
+       50.5037
+      ],
+      [
+       30.0186,
+       50.4779
+      ],
+      [
+       30.52,
+       50.45
+      ],
+      [
+       30.9819,
+       50.2559
+      ],
+      [
+       31.44,
+       50.06
+      ],
+      [
+       30.9717,
+       50.2309
+      ],
+      [
+       30.5,
+       50.4
+      ],
+      [
+       29.9969,
+       50.3032
+      ],
+      [
+       29.4958,
+       50.2043
+      ],
+      [
+       28.9968,
+       50.1032
+      ],
+      [
+       28.5,
+       50.0
+      ],
+      [
+       28.0686,
+       49.9216
+      ],
+      [
+       27.6386,
+       49.8416
+      ],
+      [
+       27.21,
+       49.76
+      ],
+      [
+       26.7327,
+       49.7286
+      ],
+      [
+       26.256,
+       49.6953
+      ],
+      [
+       25.78,
+       49.66
+      ],
+      [
+       25.46,
+       49.6604
+      ],
+      [
+       25.14,
+       49.66
+      ],
+      [
+       25.1301,
+       50.005
+      ],
+      [
+       25.12,
+       50.35
+      ],
+      [
+       25.5423,
+       50.2648
+      ],
+      [
+       25.9631,
+       50.178
+      ],
+      [
+       26.3823,
+       50.0898
+      ],
+      [
+       26.8,
+       50.0
+      ],
+      [
+       27.2256,
+       49.9773
+      ],
+      [
+       27.6509,
+       49.9531
+      ],
+      [
+       28.0757,
+       49.9273
+      ],
+      [
+       28.5,
+       49.9
+      ],
+      [
+       29.0407,
+       49.8692
+      ],
+      [
+       29.5808,
+       49.8358
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       29.9116,
+       49.6004
+      ],
+      [
+       29.705,
+       49.4004
+      ],
+      [
+       29.5,
+       49.2
+      ],
+      [
+       29.3893,
+       48.8951
+      ],
+      [
+       29.28,
+       48.59
+      ],
+      [
+       28.8534,
+       48.5949
+      ],
+      [
+       28.4267,
+       48.5982
+      ],
+      [
+       28.0,
+       48.6
+      ],
+      [
+       27.493,
+       48.5856
+      ],
+      [
+       26.9863,
+       48.5689
+      ],
+      [
+       26.48,
+       48.55
+      ],
+      [
+       26.9208,
+       48.6434
+      ],
+      [
+       27.3632,
+       48.7351
+      ],
+      [
+       27.8072,
+       48.8251
+      ],
+      [
+       28.2528,
+       48.9134
+      ],
+      [
+       28.7,
+       49.0
+      ],
+      [
+       29.0507,
+       49.2016
+      ],
+      [
+       29.4042,
+       49.4022
+      ],
+      [
+       29.7606,
+       49.6016
+      ],
+      [
+       30.12,
+       49.8
+      ],
+      [
+       30.5584,
+       49.8883
+      ],
+      [
+       30.9984,
+       49.975
+      ],
+      [
+       31.44,
+       50.06
+      ]
+     ]
+    },
+    "zhvanets": {
+     "state": "held"
+    },
+    "pereiaslav": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "belarus",
+   "title": "The Cossack corps in Belarus",
+   "time": "1654",
+   "narrative": "Under the new alliance an 18,000-strong Cossack corps under acting hetman Ivan Zolotarenko joined the tsar's army in the invasion of Belarus. By July 1654 it had occupied the areas of Bykhaw, Krychaw and Mogilev, where it spent the winter. In summer 1655 the corps went on to Svislach, Minsk, Vilnius and Grodno. The war was now moving beyond the borders of the Commonwealth's Ukrainian lands and into a Russo-Polish struggle.",
+   "positions": {
+    "zol": {
+     "at": [
+      30.34,
+      53.91
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "zol",
+     "type": "march",
+     "path": [
+      [
+       31.44,
+       50.06
+      ],
+      [
+       31.0,
+       51.3
+      ],
+      [
+       30.5,
+       52.4
+      ],
+      [
+       30.24,
+       53.52
+      ],
+      [
+       30.34,
+       53.91
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1654,
+    "month": 5,
+    "end": {
+     "year": 1654,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     31.0,
+     52.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Ivan Zolotarenko",
+     "wikidata": "Q1959225",
+     "role": "acting hetman"
+    },
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "allied army",
+     "show": true
+    },
+    {
+     "name": "Russo-Polish War",
+     "wikidata": "Q631991",
+     "role": "1654-1667"
+    }
+   ],
+   "features": {
+    "route2": {
+     "active": true,
+     "line": [
+      [
+       31.44,
+       50.06
+      ],
+      [
+       31.3322,
+       50.3702
+      ],
+      [
+       31.2229,
+       50.6802
+      ],
+      [
+       31.1122,
+       50.9902
+      ],
+      [
+       31.0,
+       51.3
+      ],
+      [
+       30.8773,
+       51.5752
+      ],
+      [
+       30.7531,
+       51.8503
+      ],
+      [
+       30.6273,
+       52.1252
+      ],
+      [
+       30.5,
+       52.4
+      ],
+      [
+       30.4363,
+       52.6801
+      ],
+      [
+       30.3717,
+       52.9601
+      ],
+      [
+       30.3063,
+       53.2401
+      ],
+      [
+       30.24,
+       53.52
+      ],
+      [
+       30.2898,
+       53.715
+      ],
+      [
+       30.34,
+       53.91
+      ]
+     ]
+    },
+    "bykhaw": {
+     "active": true
+    },
+    "mogilev": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "counter",
+   "title": "The Polish-Tatar counterstroke",
+   "time": "June-October 1654",
+   "narrative": "Facing the Cossack-Muscovite alliance, Poland signed an eternal treaty with the Crimean Khanate at Bakhchysarai in June 1654, ending the khan's union with Khmelnytsky. In October a 30,000-strong force under Seweryn Potocki entered the Bratslav region while the Tatars moved towards Uman. The raid devastated Podolia, and thousands fled to Moldova. It delayed Khmelnytsky's own offensive towards Volhynia. The fighting continued past this story's span: in January 1655 the allies met the Crown army at Okhmativ, to a stalemate.",
+   "positions": {
+    "zol": {
+     "state": "hidden"
+    },
+    "tat": {
+     "at": [
+      30.2,
+      48.75
+     ]
+    },
+    "crown": {
+     "at": [
+      28.0,
+      49.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tat",
+     "type": "march",
+     "path": [
+      [
+       33.85,
+       44.75
+      ],
+      [
+       33.7,
+       46.15
+      ],
+      [
+       32.0,
+       47.5
+      ],
+      [
+       30.2,
+       48.75
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "crown",
+     "type": "march",
+     "path": [
+      [
+       25.5,
+       49.5
+      ],
+      [
+       26.8,
+       49.3
+      ],
+      [
+       28.0,
+       49.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1654,
+    "month": 10,
+    "end": {
+     "year": 1654,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     29.5,
+     49.6
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "wikidata": "Q172107",
+     "show": true
+    },
+    {
+     "name": "Crimean Khanate",
+     "wikidata": "Q160440",
+     "role": "now allied with Poland",
+     "show": true
+    },
+    {
+     "name": "Zaporozhian Sich",
+     "wikidata": "Q2418795",
+     "show": true
+    }
+   ],
+   "features": {
+    "route2": {
+     "line": [
+      [
+       31.44,
+       50.06
+      ],
+      [
+       31.3322,
+       50.3702
+      ],
+      [
+       31.2229,
+       50.6802
+      ],
+      [
+       31.1122,
+       50.9902
+      ],
+      [
+       31.0,
+       51.3
+      ],
+      [
+       30.8773,
+       51.5752
+      ],
+      [
+       30.7531,
+       51.8503
+      ],
+      [
+       30.6273,
+       52.1252
+      ],
+      [
+       30.5,
+       52.4
+      ],
+      [
+       30.4363,
+       52.6801
+      ],
+      [
+       30.3717,
+       52.9601
+      ],
+      [
+       30.3063,
+       53.2401
+      ],
+      [
+       30.24,
+       53.52
+      ],
+      [
+       30.2898,
+       53.715
+      ],
+      [
+       30.34,
+       53.91
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

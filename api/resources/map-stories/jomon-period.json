@@ -1,0 +1,2583 @@
+{
+ "schema": 3,
+ "slug": "jomon-period",
+ "kind": "diffusion",
+ "entity": {
+  "name": "Jōmon period",
+  "wikidata": "Q52824"
+ },
+ "title": "The Jōmon across the Japanese islands, c. 14,000-300 BC",
+ "date_label": "c. 14,000-300 BC",
+ "year": -14000,
+ "period": {
+  "start": {
+   "year": -14000
+  },
+  "end": {
+   "year": -300
+  }
+ },
+ "camera": {
+  "center": [
+   135.0,
+   36.5
+  ],
+  "zoom": 4.0
+ },
+ "intro": "The Jōmon period runs from about 14,000 to 300 BC and takes its name from the cord-marked pottery its people made. They were hunter-gatherers and early cultivators who reached a high degree of settled life, living off the nut forests and shell-rich coasts of the Japanese islands. Their origins are debated: their ancestors are traced to Northeast Asia, Korea, China and Southeast Asia, most likely arriving by different routes at different times, though some evidence points to a single wave. This story traces the proposed arrivals, life across the islands, the warmest phase, the later decline and the end of the culture as the Yayoi arrive. The phase dates are conventional and rest mainly on pottery typology, with radiocarbon dating as support.",
+ "outcome": "From about 300 BC the farming Yayoi culture succeeded the Jōmon outside Hokkaido and northern Tohoku, its people admixing with the Jōmon; in the far north the related Epi-Jōmon carried on.",
+ "uncertainty": "Every route is a conjectural reconstruction: Korea, the southern island chain, inland China and the Sakhalin line. The sources date none of these arrivals, nor the later gene flow from Hokkaido into Tohoku. The areas are schematic hulls, not recorded borders. Scholars disagree whether the Jōmon arrived in one wave or several, and how far they farmed. Phase dates come mainly from pottery typology; the conventional end at 500 BC has been refined by recent findings to 300 BC, and in the north the culture continued as the Epi-Jōmon.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Migration route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#65a30d",
+   "label": "Jōmon range (schematic)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#2563eb",
+   "label": "Korean-type settlement",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Jōmon period — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/J%C5%8Dmon_period",
+   "kind": "web"
+  },
+  {
+   "title": "Yayoi period — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yayoi_period",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "j",
+   "name": "Jōmon groups",
+   "color": "#65a30d",
+   "polity": {
+    "name": "Jōmon period",
+    "wikidata": "Q52824"
+   }
+  },
+  {
+   "id": "n",
+   "name": "Northern Jōmon",
+   "color": "#0891b2"
+  },
+  {
+   "id": "y",
+   "name": "Korean-type settlers",
+   "color": "#2563eb"
+  }
+ ],
+ "units": [
+  {
+   "id": "g-korea",
+   "side": "j",
+   "kind": "group",
+   "label": "Groups from Korea"
+  },
+  {
+   "id": "g-south",
+   "side": "j",
+   "kind": "group",
+   "label": "Groups from the south"
+  },
+  {
+   "id": "g-north",
+   "side": "n",
+   "kind": "group",
+   "label": "Groups from Siberia"
+  },
+  {
+   "id": "g-mumun",
+   "side": "y",
+   "kind": "group",
+   "label": "Korean-type settlers"
+  }
+ ],
+ "features": [
+  {
+   "id": "odai",
+   "kind": "site",
+   "label": "Ōdai Yamamoto I",
+   "at": [
+    140.55497,
+    41.06729
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ōdai Yamamoto I Site",
+    "wikidata": "Q7077228"
+   }
+  },
+  {
+   "id": "route-korea",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Via Korea (reconstructed)",
+   "line": [
+    [
+     128.9,
+     35.1
+    ],
+    [
+     129.2009,
+     34.8504
+    ],
+    [
+     129.5,
+     34.6
+    ],
+    [
+     129.7507,
+     34.3503
+    ],
+    [
+     130.0,
+     34.1
+    ],
+    [
+     130.2007,
+     33.8002
+    ],
+    [
+     130.4,
+     33.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-south",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Southern island chain (reconstructed)",
+   "line": [
+    [
+     121.0,
+     16.0
+    ],
+    [
+     121.0,
+     16.3333
+    ],
+    [
+     121.0,
+     16.6667
+    ],
+    [
+     121.0,
+     17.0
+    ],
+    [
+     121.0,
+     17.3333
+    ],
+    [
+     121.0,
+     17.6667
+    ],
+    [
+     121.0,
+     18.0
+    ],
+    [
+     121.0,
+     18.3333
+    ],
+    [
+     121.0,
+     18.6667
+    ],
+    [
+     121.0,
+     19.0
+    ],
+    [
+     121.0,
+     19.3333
+    ],
+    [
+     121.0,
+     19.6667
+    ],
+    [
+     121.0,
+     20.0
+    ],
+    [
+     121.0,
+     20.3333
+    ],
+    [
+     121.0,
+     20.6667
+    ],
+    [
+     121.0,
+     21.0
+    ],
+    [
+     121.0,
+     21.3333
+    ],
+    [
+     121.0,
+     21.6667
+    ],
+    [
+     121.0,
+     22.0
+    ],
+    [
+     121.0,
+     22.3333
+    ],
+    [
+     121.0,
+     22.6667
+    ],
+    [
+     121.0,
+     23.0
+    ],
+    [
+     121.0,
+     23.3333
+    ],
+    [
+     121.0,
+     23.6667
+    ],
+    [
+     121.0,
+     24.0
+    ],
+    [
+     121.3475,
+     24.1036
+    ],
+    [
+     121.6955,
+     24.2064
+    ],
+    [
+     122.0441,
+     24.3084
+    ],
+    [
+     122.3933,
+     24.4097
+    ],
+    [
+     122.743,
+     24.5101
+    ],
+    [
+     123.0933,
+     24.6097
+    ],
+    [
+     123.4442,
+     24.7085
+    ],
+    [
+     123.7956,
+     24.8065
+    ],
+    [
+     124.1475,
+     24.9037
+    ],
+    [
+     124.5,
+     25.0
+    ],
+    [
+     124.8263,
+     25.1533
+    ],
+    [
+     125.1534,
+     25.3059
+    ],
+    [
+     125.4813,
+     25.4578
+    ],
+    [
+     125.81,
+     25.6089
+    ],
+    [
+     126.1396,
+     25.7593
+    ],
+    [
+     126.47,
+     25.909
+    ],
+    [
+     126.8012,
+     26.0579
+    ],
+    [
+     127.1333,
+     26.206
+    ],
+    [
+     127.4662,
+     26.3534
+    ],
+    [
+     127.8,
+     26.5
+    ],
+    [
+     127.9301,
+     26.8338
+    ],
+    [
+     128.061,
+     27.1676
+    ],
+    [
+     128.1926,
+     27.5011
+    ],
+    [
+     128.3251,
+     27.8346
+    ],
+    [
+     128.4584,
+     28.168
+    ],
+    [
+     128.5925,
+     28.5012
+    ],
+    [
+     128.7275,
+     28.8342
+    ],
+    [
+     128.8633,
+     29.1672
+    ],
+    [
+     129.0,
+     29.5
+    ],
+    [
+     129.2244,
+     29.8012
+    ],
+    [
+     129.4501,
+     30.102
+    ],
+    [
+     129.6773,
+     30.4024
+    ],
+    [
+     129.9058,
+     30.7024
+    ],
+    [
+     130.1357,
+     31.002
+    ],
+    [
+     130.3671,
+     31.3012
+    ],
+    [
+     130.6,
+     31.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-inland",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Inland line via China, Paleolithic (reconstructed)",
+   "line": [
+    [
+     110.0,
+     25.0
+    ],
+    [
+     110.3362,
+     25.183
+    ],
+    [
+     110.6734,
+     25.3652
+    ],
+    [
+     111.0117,
+     25.5466
+    ],
+    [
+     111.3509,
+     25.7273
+    ],
+    [
+     111.6912,
+     25.9072
+    ],
+    [
+     112.0326,
+     26.0863
+    ],
+    [
+     112.3749,
+     26.2645
+    ],
+    [
+     112.7184,
+     26.442
+    ],
+    [
+     113.0628,
+     26.6186
+    ],
+    [
+     113.4084,
+     26.7944
+    ],
+    [
+     113.755,
+     26.9694
+    ],
+    [
+     114.1027,
+     27.1435
+    ],
+    [
+     114.4515,
+     27.3168
+    ],
+    [
+     114.8013,
+     27.4891
+    ],
+    [
+     115.1523,
+     27.6606
+    ],
+    [
+     115.5043,
+     27.8313
+    ],
+    [
+     115.8575,
+     28.001
+    ],
+    [
+     116.2118,
+     28.1698
+    ],
+    [
+     116.5672,
+     28.3377
+    ],
+    [
+     116.9237,
+     28.5047
+    ],
+    [
+     117.2813,
+     28.6707
+    ],
+    [
+     117.6401,
+     28.8358
+    ],
+    [
+     118.0,
+     29.0
+    ],
+    [
+     118.3428,
+     29.1839
+    ],
+    [
+     118.6869,
+     29.3669
+    ],
+    [
+     119.0322,
+     29.549
+    ],
+    [
+     119.3787,
+     29.7302
+    ],
+    [
+     119.7265,
+     29.9105
+    ],
+    [
+     120.0755,
+     30.0899
+    ],
+    [
+     120.4258,
+     30.2684
+    ],
+    [
+     120.7774,
+     30.446
+    ],
+    [
+     121.1303,
+     30.6225
+    ],
+    [
+     121.4844,
+     30.7982
+    ],
+    [
+     121.8399,
+     30.9728
+    ],
+    [
+     122.1966,
+     31.1465
+    ],
+    [
+     122.5546,
+     31.3192
+    ],
+    [
+     122.914,
+     31.491
+    ],
+    [
+     123.2747,
+     31.6617
+    ],
+    [
+     123.6367,
+     31.8313
+    ],
+    [
+     124.0,
+     32.0
+    ],
+    [
+     124.3854,
+     32.1364
+    ],
+    [
+     124.772,
+     32.2717
+    ],
+    [
+     125.1597,
+     32.4058
+    ],
+    [
+     125.5486,
+     32.5387
+    ],
+    [
+     125.9386,
+     32.6704
+    ],
+    [
+     126.3297,
+     32.8009
+    ],
+    [
+     126.722,
+     32.9301
+    ],
+    [
+     127.1155,
+     33.0581
+    ],
+    [
+     127.5101,
+     33.1849
+    ],
+    [
+     127.9058,
+     33.3105
+    ],
+    [
+     128.3026,
+     33.4348
+    ],
+    [
+     128.7006,
+     33.5578
+    ],
+    [
+     129.0998,
+     33.6795
+    ],
+    [
+     129.5,
+     33.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-north",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Siberia via Sakhalin (reconstructed)",
+   "line": [
+    [
+     143.0,
+     50.5
+    ],
+    [
+     142.9552,
+     50.1668
+    ],
+    [
+     142.911,
+     49.8335
+    ],
+    [
+     142.8674,
+     49.5002
+    ],
+    [
+     142.8244,
+     49.1669
+    ],
+    [
+     142.782,
+     48.8336
+    ],
+    [
+     142.7401,
+     48.5003
+    ],
+    [
+     142.6988,
+     48.1669
+    ],
+    [
+     142.658,
+     47.8336
+    ],
+    [
+     142.6178,
+     47.5002
+    ],
+    [
+     142.578,
+     47.1668
+    ],
+    [
+     142.5388,
+     46.8334
+    ],
+    [
+     142.5,
+     46.5
+    ],
+    [
+     142.3313,
+     46.1669
+    ],
+    [
+     142.1647,
+     45.8336
+    ],
+    [
+     142.0,
+     45.5
+    ],
+    [
+     142.1182,
+     45.1718
+    ],
+    [
+     142.2351,
+     44.8434
+    ],
+    [
+     142.3506,
+     44.515
+    ],
+    [
+     142.4648,
+     44.1864
+    ],
+    [
+     142.5778,
+     43.8577
+    ],
+    [
+     142.6895,
+     43.5289
+    ],
+    [
+     142.8,
+     43.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-hok",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Hokkaido-Tohoku gene flow (reconstructed)",
+   "line": [
+    [
+     140.7,
+     40.8
+    ],
+    [
+     140.7991,
+     41.1001
+    ],
+    [
+     140.8991,
+     41.4001
+    ],
+    [
+     141.0,
+     41.7
+    ],
+    [
+     141.2941,
+     41.9519
+    ],
+    [
+     141.5905,
+     42.2031
+    ],
+    [
+     141.8892,
+     42.4535
+    ],
+    [
+     142.1904,
+     42.7031
+    ],
+    [
+     142.494,
+     42.952
+    ],
+    [
+     142.8,
+     43.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "origin",
+   "kind": "site",
+   "label": "Kyushu landfall",
+   "at": [
+    130.4,
+    33.5
+   ],
+   "active": false,
+   "entity": {
+    "name": "Northern Kyushu"
+   }
+  },
+  {
+   "id": "area-incipient",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Jōmon range (schematic)",
+   "area": [
+    [
+     [
+      130.6448,
+      31.0619
+     ],
+     [
+      130.4033,
+      31.0872
+     ],
+     [
+      130.1908,
+      31.1887
+     ],
+     [
+      129.9926,
+      31.4484
+     ],
+     [
+      129.7559,
+      33.4499
+     ],
+     [
+      129.7769,
+      33.6472
+     ],
+     [
+      129.9628,
+      33.8984
+     ],
+     [
+      132.5652,
+      35.8076
+     ],
+     [
+      132.8138,
+      35.9179
+     ],
+     [
+      133.2348,
+      35.9047
+     ],
+     [
+      135.1978,
+      35.242
+     ],
+     [
+      135.9884,
+      36.3472
+     ],
+     [
+      137.6888,
+      37.4793
+     ],
+     [
+      138.1029,
+      37.5333
+     ],
+     [
+      138.3668,
+      37.4537
+     ],
+     [
+      138.3898,
+      37.4415
+     ],
+     [
+      138.3788,
+      37.4597
+     ],
+     [
+      139.3833,
+      40.1482
+     ],
+     [
+      139.9441,
+      41.249
+     ],
+     [
+      140.1833,
+      41.4754
+     ],
+     [
+      140.5516,
+      41.5619
+     ],
+     [
+      140.921,
+      41.4783
+     ],
+     [
+      141.1634,
+      41.2538
+     ],
+     [
+      142.1357,
+      38.9773
+     ],
+     [
+      140.5362,
+      36.0256
+     ],
+     [
+      140.5487,
+      35.8762
+     ],
+     [
+      140.3464,
+      35.6
+     ],
+     [
+      137.4937,
+      34.1645
+     ],
+     [
+      137.1497,
+      34.0814
+     ],
+     [
+      135.7526,
+      34.0916
+     ],
+     [
+      130.9836,
+      31.1714
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "j"
+  },
+  {
+   "id": "area-hok",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Hokkaido Jōmon",
+   "area": [
+    [
+     142.1946,
+     41.3787
+    ],
+    [
+     141.6207,
+     41.1957
+    ],
+    [
+     140.83,
+     41.3638
+    ],
+    [
+     140.4201,
+     41.9
+    ],
+    [
+     140.5233,
+     42.3622
+    ],
+    [
+     142.2398,
+     43.9002
+    ],
+    [
+     143.8599,
+     44.303
+    ],
+    [
+     144.5163,
+     44.2187
+    ],
+    [
+     145.071,
+     43.7322
+    ],
+    [
+     144.9722,
+     43.107
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  },
+  {
+   "id": "area-yayoi",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Korean-type and Yayoi settlement",
+   "area": [
+    [
+     130.3117,
+     32.8251
+    ],
+    [
+     130.062,
+     32.6896
+    ],
+    [
+     129.8386,
+     32.7159
+    ],
+    [
+     129.7176,
+     32.793
+    ],
+    [
+     129.6269,
+     32.9668
+    ],
+    [
+     129.5746,
+     33.43
+    ],
+    [
+     129.6617,
+     33.6031
+    ],
+    [
+     129.7806,
+     33.6813
+    ],
+    [
+     130.4548,
+     33.8114
+    ],
+    [
+     130.7081,
+     33.6822
+    ],
+    [
+     130.7705,
+     33.4406
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "y"
+  }
+ ],
+ "steps": [
+  {
+   "id": "origins",
+   "title": "A peninsula at the glacial edge",
+   "time": "about 14,000 BC",
+   "narrative": "Japan is still tied to the continent as a narrow peninsula when the Incipient Jōmon begins, about 14,000 BC by the conventional count. The oldest dated pottery, small fragments from about 14,500 BC, comes from Ōdai Yamamoto I in the far north of Honshu. The ancestors are traced to Northeast Asia, the Korean Peninsula, China and Southeast Asia. Genome studies of 2020 and 2021 found early mixing inside Japan in the Paleolithic, then constant gene flow from coastal East Asia, and point to an inland migration through southern or central China in the Paleolithic. Arrivals are drawn by the Korean route, the main link to the mainland, and that inland line; both are schematic.",
+   "positions": {
+    "g-korea": {
+     "at": [
+      130.4,
+      33.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-korea",
+     "type": "migrate",
+     "path": [
+      [
+       128.9,
+       35.1
+      ],
+      [
+       129.5,
+       34.6
+      ],
+      [
+       130.0,
+       34.1
+      ],
+      [
+       130.4,
+       33.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -14000,
+    "end": {
+     "year": -13000
+    }
+   },
+   "camera": {
+    "center": [
+     126.0,
+     33.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Jōmon period",
+     "wikidata": "Q52824",
+     "role": "culture",
+     "show": false
+    },
+    {
+     "name": "Korea",
+     "wikidata": "Q18097",
+     "role": "mainland link"
+    }
+   ],
+   "features": {
+    "route-korea": {
+     "active": true,
+     "line": [
+      [
+       128.9,
+       35.1
+      ],
+      [
+       129.2009,
+       34.8504
+      ],
+      [
+       129.5,
+       34.6
+      ],
+      [
+       129.7507,
+       34.3503
+      ],
+      [
+       130.0,
+       34.1
+      ],
+      [
+       130.2007,
+       33.8002
+      ],
+      [
+       130.4,
+       33.5
+      ]
+     ]
+    },
+    "route-inland": {
+     "active": true,
+     "line": [
+      [
+       110.0,
+       25.0
+      ],
+      [
+       110.3362,
+       25.183
+      ],
+      [
+       110.6734,
+       25.3652
+      ],
+      [
+       111.0117,
+       25.5466
+      ],
+      [
+       111.3509,
+       25.7273
+      ],
+      [
+       111.6912,
+       25.9072
+      ],
+      [
+       112.0326,
+       26.0863
+      ],
+      [
+       112.3749,
+       26.2645
+      ],
+      [
+       112.7184,
+       26.442
+      ],
+      [
+       113.0628,
+       26.6186
+      ],
+      [
+       113.4084,
+       26.7944
+      ],
+      [
+       113.755,
+       26.9694
+      ],
+      [
+       114.1027,
+       27.1435
+      ],
+      [
+       114.4515,
+       27.3168
+      ],
+      [
+       114.8013,
+       27.4891
+      ],
+      [
+       115.1523,
+       27.6606
+      ],
+      [
+       115.5043,
+       27.8313
+      ],
+      [
+       115.8575,
+       28.001
+      ],
+      [
+       116.2118,
+       28.1698
+      ],
+      [
+       116.5672,
+       28.3377
+      ],
+      [
+       116.9237,
+       28.5047
+      ],
+      [
+       117.2813,
+       28.6707
+      ],
+      [
+       117.6401,
+       28.8358
+      ],
+      [
+       118.0,
+       29.0
+      ],
+      [
+       118.3428,
+       29.1839
+      ],
+      [
+       118.6869,
+       29.3669
+      ],
+      [
+       119.0322,
+       29.549
+      ],
+      [
+       119.3787,
+       29.7302
+      ],
+      [
+       119.7265,
+       29.9105
+      ],
+      [
+       120.0755,
+       30.0899
+      ],
+      [
+       120.4258,
+       30.2684
+      ],
+      [
+       120.7774,
+       30.446
+      ],
+      [
+       121.1303,
+       30.6225
+      ],
+      [
+       121.4844,
+       30.7982
+      ],
+      [
+       121.8399,
+       30.9728
+      ],
+      [
+       122.1966,
+       31.1465
+      ],
+      [
+       122.5546,
+       31.3192
+      ],
+      [
+       122.914,
+       31.491
+      ],
+      [
+       123.2747,
+       31.6617
+      ],
+      [
+       123.6367,
+       31.8313
+      ],
+      [
+       124.0,
+       32.0
+      ],
+      [
+       124.3854,
+       32.1364
+      ],
+      [
+       124.772,
+       32.2717
+      ],
+      [
+       125.1597,
+       32.4058
+      ],
+      [
+       125.5486,
+       32.5387
+      ],
+      [
+       125.9386,
+       32.6704
+      ],
+      [
+       126.3297,
+       32.8009
+      ],
+      [
+       126.722,
+       32.9301
+      ],
+      [
+       127.1155,
+       33.0581
+      ],
+      [
+       127.5101,
+       33.1849
+      ],
+      [
+       127.9058,
+       33.3105
+      ],
+      [
+       128.3026,
+       33.4348
+      ],
+      [
+       128.7006,
+       33.5578
+      ],
+      [
+       129.0998,
+       33.6795
+      ],
+      [
+       129.5,
+       33.8
+      ]
+     ]
+    },
+    "origin": {
+     "active": true
+    },
+    "odai": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "south",
+   "title": "Islands and the southern chain",
+   "time": "about 12,000 BC",
+   "narrative": "As the glaciers melt after the last glacial period, about 12,000 BC, the seas rise and cut the archipelago off from the mainland. The closest point, in Kyushu, lies about 190 km from Korea, near enough for intermittent influence. Luzon, Taiwan, the Ryukyu Islands and Kyushu form a continuous island chain, and archaeological and biological evidence links the southern Jōmon with southern China and Northeast India through a shared broadleaf evergreen forest culture. Evidence on southern arrivals is mixed: Austronesian loanwords in Japanese suggest Austronesian speakers reached the islands in the Jōmon period, while genetic studies find no Austronesian-related input in Jōmon remains.",
+   "positions": {
+    "g-south": {
+     "at": [
+      130.6,
+      31.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-south",
+     "type": "migrate",
+     "path": [
+      [
+       121.0,
+       16.0
+      ],
+      [
+       121.0,
+       20.0
+      ],
+      [
+       121.0,
+       24.0
+      ],
+      [
+       124.5,
+       25.0
+      ],
+      [
+       127.8,
+       26.5
+      ],
+      [
+       129.0,
+       29.5
+      ],
+      [
+       130.6,
+       31.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -12000,
+    "end": {
+     "year": -9000
+    }
+   },
+   "camera": {
+    "center": [
+     125.0,
+     28.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Kyushu",
+     "wikidata": "Q13987",
+     "role": "closest to Korea"
+    },
+    {
+     "name": "Korea",
+     "wikidata": "Q18097"
+    }
+   ],
+   "features": {
+    "route-south": {
+     "active": true,
+     "line": [
+      [
+       121.0,
+       16.0
+      ],
+      [
+       121.0,
+       16.3333
+      ],
+      [
+       121.0,
+       16.6667
+      ],
+      [
+       121.0,
+       17.0
+      ],
+      [
+       121.0,
+       17.3333
+      ],
+      [
+       121.0,
+       17.6667
+      ],
+      [
+       121.0,
+       18.0
+      ],
+      [
+       121.0,
+       18.3333
+      ],
+      [
+       121.0,
+       18.6667
+      ],
+      [
+       121.0,
+       19.0
+      ],
+      [
+       121.0,
+       19.3333
+      ],
+      [
+       121.0,
+       19.6667
+      ],
+      [
+       121.0,
+       20.0
+      ],
+      [
+       121.0,
+       20.3333
+      ],
+      [
+       121.0,
+       20.6667
+      ],
+      [
+       121.0,
+       21.0
+      ],
+      [
+       121.0,
+       21.3333
+      ],
+      [
+       121.0,
+       21.6667
+      ],
+      [
+       121.0,
+       22.0
+      ],
+      [
+       121.0,
+       22.3333
+      ],
+      [
+       121.0,
+       22.6667
+      ],
+      [
+       121.0,
+       23.0
+      ],
+      [
+       121.0,
+       23.3333
+      ],
+      [
+       121.0,
+       23.6667
+      ],
+      [
+       121.0,
+       24.0
+      ],
+      [
+       121.3475,
+       24.1036
+      ],
+      [
+       121.6955,
+       24.2064
+      ],
+      [
+       122.0441,
+       24.3084
+      ],
+      [
+       122.3933,
+       24.4097
+      ],
+      [
+       122.743,
+       24.5101
+      ],
+      [
+       123.0933,
+       24.6097
+      ],
+      [
+       123.4442,
+       24.7085
+      ],
+      [
+       123.7956,
+       24.8065
+      ],
+      [
+       124.1475,
+       24.9037
+      ],
+      [
+       124.5,
+       25.0
+      ],
+      [
+       124.8263,
+       25.1533
+      ],
+      [
+       125.1534,
+       25.3059
+      ],
+      [
+       125.4813,
+       25.4578
+      ],
+      [
+       125.81,
+       25.6089
+      ],
+      [
+       126.1396,
+       25.7593
+      ],
+      [
+       126.47,
+       25.909
+      ],
+      [
+       126.8012,
+       26.0579
+      ],
+      [
+       127.1333,
+       26.206
+      ],
+      [
+       127.4662,
+       26.3534
+      ],
+      [
+       127.8,
+       26.5
+      ],
+      [
+       127.9301,
+       26.8338
+      ],
+      [
+       128.061,
+       27.1676
+      ],
+      [
+       128.1926,
+       27.5011
+      ],
+      [
+       128.3251,
+       27.8346
+      ],
+      [
+       128.4584,
+       28.168
+      ],
+      [
+       128.5925,
+       28.5012
+      ],
+      [
+       128.7275,
+       28.8342
+      ],
+      [
+       128.8633,
+       29.1672
+      ],
+      [
+       129.0,
+       29.5
+      ],
+      [
+       129.2244,
+       29.8012
+      ],
+      [
+       129.4501,
+       30.102
+      ],
+      [
+       129.6773,
+       30.4024
+      ],
+      [
+       129.9058,
+       30.7024
+      ],
+      [
+       130.1357,
+       31.002
+      ],
+      [
+       130.3671,
+       31.3012
+      ],
+      [
+       130.6,
+       31.6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "north",
+   "title": "Siberia, Sakhalin and Hokkaido",
+   "time": "undated, drawn c. 12,000 BC",
+   "narrative": "In the far north a different current arrives. Genome studies detect gene flow from ancient Siberia into the northern Jōmon of Hokkaido, with later gene flow from Hokkaido into parts of northern Honshu (Tohoku). Honshu, Hokkaido and Sakhalin connected the Jōmon with Siberia. The Jōmon population of Hokkaido consisted of two distinct populations, which later merged to form the proto-Ainu in northern Hokkaido. The sources give neither a date nor a track for the Siberian gene flow: the route down through Sakhalin and its place at about 12,000 BC are reconstructions.",
+   "positions": {
+    "g-korea": {
+     "state": "hidden"
+    },
+    "g-south": {
+     "state": "hidden"
+    },
+    "g-north": {
+     "at": [
+      142.8,
+      43.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-north",
+     "type": "migrate",
+     "path": [
+      [
+       143.0,
+       50.5
+      ],
+      [
+       142.5,
+       46.5
+      ],
+      [
+       142.0,
+       45.5
+      ],
+      [
+       142.8,
+       43.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -12000,
+    "end": {
+     "year": -8000
+    }
+   },
+   "camera": {
+    "center": [
+     142.0,
+     44.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Sakhalin",
+     "wikidata": "Q7792",
+     "role": "northern link"
+    }
+   ],
+   "features": {
+    "route-north": {
+     "active": true,
+     "line": [
+      [
+       143.0,
+       50.5
+      ],
+      [
+       142.9552,
+       50.1668
+      ],
+      [
+       142.911,
+       49.8335
+      ],
+      [
+       142.8674,
+       49.5002
+      ],
+      [
+       142.8244,
+       49.1669
+      ],
+      [
+       142.782,
+       48.8336
+      ],
+      [
+       142.7401,
+       48.5003
+      ],
+      [
+       142.6988,
+       48.1669
+      ],
+      [
+       142.658,
+       47.8336
+      ],
+      [
+       142.6178,
+       47.5002
+      ],
+      [
+       142.578,
+       47.1668
+      ],
+      [
+       142.5388,
+       46.8334
+      ],
+      [
+       142.5,
+       46.5
+      ],
+      [
+       142.3313,
+       46.1669
+      ],
+      [
+       142.1647,
+       45.8336
+      ],
+      [
+       142.0,
+       45.5
+      ],
+      [
+       142.1182,
+       45.1718
+      ],
+      [
+       142.2351,
+       44.8434
+      ],
+      [
+       142.3506,
+       44.515
+      ],
+      [
+       142.4648,
+       44.1864
+      ],
+      [
+       142.5778,
+       43.8577
+      ],
+      [
+       142.6895,
+       43.5289
+      ],
+      [
+       142.8,
+       43.2
+      ]
+     ]
+    },
+    "area-hok": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       142.1946,
+       41.3787
+      ],
+      [
+       141.6207,
+       41.1957
+      ],
+      [
+       140.83,
+       41.3638
+      ],
+      [
+       140.4201,
+       41.9
+      ],
+      [
+       140.5233,
+       42.3622
+      ],
+      [
+       142.2398,
+       43.9002
+      ],
+      [
+       143.8599,
+       44.303
+      ],
+      [
+       144.5163,
+       44.2187
+      ],
+      [
+       145.071,
+       43.7322
+      ],
+      [
+       144.9722,
+       43.107
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "initial",
+   "title": "Forests, nuts and shell middens",
+   "time": "8500-5000 BC",
+   "narrative": "The article treats the Incipient and Initial phases together, down to 5000 BC; the Initial phase runs from about 8500 BC. After the Ice Age, evergreen broadleaf woods dominated southwest Honshu, Shikoku and Kyushu, while deciduous broadleaf trees and conifers were common in northeastern Honshu and southern Hokkaido. Nuts such as chestnut and oak, stored in underground pits, were a major food, and acorns are believed to have been leached of tannin in cold water. Along both coasts people lived on shellfish, leaving middens. The population was concentrated in Honshu and Kyushu, but sites range from Hokkaido to the Ryukyus; the range drawn is schematic.",
+   "date": {
+    "year": -8500,
+    "end": {
+     "year": -5000
+    }
+   },
+   "camera": {
+    "center": [
+     136.5,
+     36.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Jōmon period",
+     "wikidata": "Q52824",
+     "show": false
+    },
+    {
+     "name": "Shikoku",
+     "wikidata": "Q13991",
+     "role": "settled island"
+    }
+   ],
+   "features": {
+    "route-korea": {
+     "active": false
+    },
+    "route-south": {
+     "active": false
+    },
+    "route-inland": {
+     "active": false
+    },
+    "origin": {
+     "active": false
+    },
+    "area-incipient": {
+     "active": true,
+     "state": "held",
+     "area": [
+      [
+       [
+        130.6448,
+        31.0619
+       ],
+       [
+        130.4033,
+        31.0872
+       ],
+       [
+        130.1908,
+        31.1887
+       ],
+       [
+        129.9926,
+        31.4484
+       ],
+       [
+        129.7559,
+        33.4499
+       ],
+       [
+        129.7769,
+        33.6472
+       ],
+       [
+        129.9628,
+        33.8984
+       ],
+       [
+        132.5652,
+        35.8076
+       ],
+       [
+        132.8138,
+        35.9179
+       ],
+       [
+        133.2348,
+        35.9047
+       ],
+       [
+        135.1978,
+        35.242
+       ],
+       [
+        135.9884,
+        36.3472
+       ],
+       [
+        137.6888,
+        37.4793
+       ],
+       [
+        138.1029,
+        37.5333
+       ],
+       [
+        138.3668,
+        37.4537
+       ],
+       [
+        138.3898,
+        37.4415
+       ],
+       [
+        138.3788,
+        37.4597
+       ],
+       [
+        139.3833,
+        40.1482
+       ],
+       [
+        139.9441,
+        41.249
+       ],
+       [
+        140.1833,
+        41.4754
+       ],
+       [
+        140.5516,
+        41.5619
+       ],
+       [
+        140.921,
+        41.4783
+       ],
+       [
+        141.1634,
+        41.2538
+       ],
+       [
+        142.1357,
+        38.9773
+       ],
+       [
+        140.5362,
+        36.0256
+       ],
+       [
+        140.5487,
+        35.8762
+       ],
+       [
+        140.3464,
+        35.6
+       ],
+       [
+        137.4937,
+        34.1645
+       ],
+       [
+        137.1497,
+        34.0814
+       ],
+       [
+        135.7526,
+        34.0916
+       ],
+       [
+        130.9836,
+        31.1714
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "early",
+   "title": "Warm climate, many villages",
+   "time": "5000-3520 BC",
+   "narrative": "The Early Jōmon coincides with the Holocene climatic optimum, when the climate became warmer and more humid, and the number of larger aggregated villages points to an explosion in population. There is evidence that people tended groves of lacquer and chestnut trees and grew plants such as soybean, bottle gourd, hemp and adzuki; an apparently domesticated peach, which seems to have come from China, appears around 4700-4400 BC. How far this was agriculture is debated, and there is no scientific consensus that the Jōmon were only hunter-gatherers.",
+   "date": {
+    "year": -5000,
+    "end": {
+     "year": -3520
+    }
+   },
+   "camera": {
+    "center": [
+     138.5,
+     37.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Holocene climatic optimum",
+     "wikidata": "Q2511922",
+     "role": "climate"
+    }
+   ]
+  },
+  {
+   "id": "middle",
+   "title": "Flame-style pots, the warmest phase",
+   "time": "3520-2470 BC",
+   "narrative": "The Middle Jōmon is the warmest phase by the pollen record. It leaves highly ornate pottery, including the flame-style vessels, plus dogu figurines and lacquered wood. Magatama beads move from household jewelry into graves, and there are large burial mounds and monuments. Pit-houses grow more complex, some with paved stone floors. Cooling begins towards the end of the phase. The outline stays schematic, as the article gives no site counts, and the later gene flow from Hokkaido into northern Tohoku, undated in the sources, is drawn in this frame.",
+   "positions": {
+    "g-north": {
+     "at": [
+      140.7,
+      40.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-north",
+     "type": "migrate",
+     "path": [
+      [
+       142.8,
+       43.2
+      ],
+      [
+       141.5,
+       42.0
+      ],
+      [
+       140.7,
+       40.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -3520,
+    "end": {
+     "year": -2470
+    }
+   },
+   "camera": {
+    "center": [
+     139.5,
+     38.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Jōmon period",
+     "wikidata": "Q52824",
+     "show": false
+    }
+   ],
+   "features": {
+    "route-hok": {
+     "active": true,
+     "line": [
+      [
+       142.8,
+       43.2
+      ],
+      [
+       142.494,
+       42.952
+      ],
+      [
+       142.1904,
+       42.7031
+      ],
+      [
+       141.8892,
+       42.4535
+      ],
+      [
+       141.5905,
+       42.2031
+      ],
+      [
+       141.2941,
+       41.9519
+      ],
+      [
+       141.0,
+       41.7
+      ],
+      [
+       140.8991,
+       41.4001
+      ],
+      [
+       140.7991,
+       41.1001
+      ],
+      [
+       140.7,
+       40.8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "late",
+   "title": "Cooling and a shrinking population",
+   "time": "2470-1250 BC",
+   "narrative": "After about 1500 BC the climate cooled into a neoglacial stage, populations seem to have contracted dramatically, and comparatively few archaeological sites are known. The Japanese chestnut becomes essential, as a nut tree and as the most used timber for houses. Recent studies suggest that the Y lineage D-M55 became dominant late in the period, shortly before the Yayoi arrived, pointing to a population boom and bust. The range is left as drawn: the article gives no regional pattern for the decline.",
+   "positions": {
+    "g-north": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": -2470,
+    "end": {
+     "year": -1250
+    }
+   },
+   "camera": {
+    "center": [
+     139.0,
+     37.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Jōmon period",
+     "wikidata": "Q52824",
+     "show": false
+    }
+   ],
+   "features": {
+    "area-incipient": {
+     "label": "Jōmon range, fewer sites (schematic)"
+    },
+    "route-north": {
+     "active": false
+    },
+    "route-hok": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "korea",
+   "title": "Korean-type settlements in Kyushu",
+   "time": "about 900 BC",
+   "narrative": "In the Final Jōmon, steadily increasing contact with the Korean Peninsula leads to the founding of Korean-type settlements in western Kyushu from about 900 BC. Settlers brought wet rice farming, bronze and iron metallurgy, and pottery like that of the Mumun period. Yayoi-style pottery shows up at a Jōmon site in northern Kyushu about 800 BC. The new settlements seem to have coexisted with those of the Jōmon and Yayoi for around a thousand years. The crossing is drawn as a single sea route.",
+   "positions": {
+    "g-mumun": {
+     "at": [
+      129.95,
+      33.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-mumun",
+     "type": "migrate",
+     "path": [
+      [
+       128.9,
+       35.1
+      ],
+      [
+       129.5,
+       34.6
+      ],
+      [
+       129.8,
+       33.9
+      ],
+      [
+       129.95,
+       33.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -900,
+    "end": {
+     "year": -800
+    }
+   },
+   "camera": {
+    "center": [
+     130.5,
+     34.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Mumun pottery period",
+     "wikidata": "Q721164",
+     "role": "mainland culture"
+    },
+    {
+     "name": "Korea",
+     "wikidata": "Q18097"
+    }
+   ],
+   "features": {
+    "area-yayoi": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       130.3117,
+       32.8251
+      ],
+      [
+       130.062,
+       32.6896
+      ],
+      [
+       129.8386,
+       32.7159
+      ],
+      [
+       129.7176,
+       32.793
+      ],
+      [
+       129.6269,
+       32.9668
+      ],
+      [
+       129.5746,
+       33.43
+      ],
+      [
+       129.6617,
+       33.6031
+      ],
+      [
+       129.7806,
+       33.6813
+      ],
+      [
+       130.4548,
+       33.8114
+      ],
+      [
+       130.7081,
+       33.6822
+      ],
+      [
+       130.7705,
+       33.4406
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "final",
+   "title": "Final Jōmon and the Yayoi",
+   "time": "500-300 BC",
+   "narrative": "Recent findings place the end of the Jōmon at 300 BC; the Yayoi period began between 500 and 300 BC on radiocarbon evidence. Across most of Japan, including central and southern Honshu, the Jōmon were replaced by the Yayoi people and admixed with them. At the end of the period the population fell sharply; scientists suggest food shortages and other environmental problems as a possible cause, and the remains show no violence on a scale to explain the deaths. Yayoi culture, which began on the north coast of Kyushu, later spread south and east, drawn as a spread arrow.",
+   "positions": {
+    "g-mumun": {
+     "at": [
+      135.5,
+      34.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-mumun",
+     "type": "spread",
+     "path": [
+      [
+       129.95,
+       33.4
+      ],
+      [
+       130.4,
+       33.5
+      ],
+      [
+       132.5,
+       34.0
+      ],
+      [
+       135.5,
+       34.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -500,
+    "end": {
+     "year": -300
+    }
+   },
+   "camera": {
+    "center": [
+     134.0,
+     35.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Yayoi period",
+     "wikidata": "Q207858",
+     "role": "successor",
+     "show": true
+    },
+    {
+     "name": "Jōmon period",
+     "wikidata": "Q52824",
+     "show": false
+    }
+   ],
+   "features": {
+    "area-yayoi": {
+     "state": "new",
+     "area": [
+      [
+       130.0363,
+       32.8654
+      ],
+      [
+       129.6623,
+       32.9172
+      ],
+      [
+       129.3353,
+       33.2348
+      ],
+      [
+       129.3781,
+       33.6527
+      ],
+      [
+       129.6489,
+       33.8777
+      ],
+      [
+       135.3511,
+       35.1254
+      ],
+      [
+       135.8428,
+       35.0603
+      ],
+      [
+       136.1363,
+       34.7316
+      ],
+      [
+       136.1185,
+       34.423
+      ],
+      [
+       135.899,
+       34.1728
+      ],
+      [
+       133.686,
+       33.2332
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "north-after",
+   "title": "The north goes its own way",
+   "time": "after 300 BC",
+   "narrative": "In Hokkaido and northern Tohoku the Jōmon were not replaced by the Yayoi. The related Zoku-Jōmon, or Epi-Jōmon, culture followed, a period unique to the north, and around the 7th century AD it gave way to or merged with the Satsumon culture. The article also names the Okhotsk culture as a successor in Hokkaido, and connects the Ainu language to an \"Okhotsk component\" that spread southwards. The Ryukyu Islands were mostly outside the Jōmon period altogether and use the Shellmidden chronology.",
+   "positions": {
+    "g-mumun": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": -300
+   },
+   "camera": {
+    "center": [
+     142.0,
+     42.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Okhotsk culture",
+     "wikidata": "Q1093651",
+     "role": "successor in Hokkaido"
+    },
+    {
+     "name": "Satsumon culture",
+     "wikidata": "Q2614019",
+     "role": "later successor"
+    }
+   ],
+   "features": {
+    "area-incipient": {
+     "active": false
+    },
+    "area-hok": {
+     "state": "new",
+     "label": "Epi-Jōmon north (schematic)",
+     "area": [
+      [
+       141.402,
+       40.1918
+      ],
+      [
+       140.6596,
+       39.9912
+      ],
+      [
+       140.0935,
+       40.135
+      ],
+      [
+       139.6544,
+       40.6358
+      ],
+      [
+       139.7907,
+       41.2292
+      ],
+      [
+       142.0219,
+       43.78
+      ],
+      [
+       143.6405,
+       44.2667
+      ],
+      [
+       144.5296,
+       44.2136
+      ],
+      [
+       145.0789,
+       43.7116
+      ],
+      [
+       144.9498,
+       43.0794
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

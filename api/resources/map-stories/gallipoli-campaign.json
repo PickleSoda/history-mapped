@@ -1,0 +1,1864 @@
+{
+ "schema": 3,
+ "slug": "gallipoli-campaign",
+ "kind": "campaign",
+ "entity": {
+  "name": "Gallipoli campaign",
+  "wikidata": "Q164983"
+ },
+ "title": "The Gallipoli campaign, 1915-1916",
+ "date_label": "1915–1916",
+ "year": 1915,
+ "period": {
+  "start": {
+   "year": 1915,
+   "month": 2
+  },
+  "end": {
+   "year": 1916,
+   "month": 1
+  }
+ },
+ "camera": {
+  "center": [
+   26.3,
+   40.15
+  ],
+  "zoom": 8.6
+ },
+ "intro": "In February 1915 Britain and France tried to knock the Ottoman Empire out of the First World War by forcing the Dardanelles with warships and opening the road to Constantinople. When the navy lost ships to mines on 18 March, an army was sent to seize the Gallipoli peninsula instead. Landings on 25 April at Cape Helles and Anzac Cove gained only narrow footholds beneath hills held by an alert defence. A second great effort in August, with a new landing at Suvla Bay, also stalled. After months of heat and disease, and then the first winter storms, the evacuation of Anzac and Suvla in December and of Helles in early January 1916 ended the campaign.",
+ "outcome": "Ottoman victory: the fleet never forced the straits, and the allied force withdrew in January 1916. The British official history counts about 250,000 casualties on each side, sick included; other estimates differ.",
+ "uncertainty": "All ship routes, the beachhead and perimeter outlines, and the positions of units inside them are reconstructions from the narrative, not surveyed lines; Ottoman unit markers are schematic. Strengths and casualties differ between sources: the British official history's roughly 250,000 a side, sick included, against Liman von Sanders' 218,000 Ottoman casualties and some Turkish figures of 350,000. The article's 19 February start differs from the Wikidata start of 25 April 1915; this story uses the article's dates. The article has the last troops leaving Helles on 8 January but the Newfoundland rearguard on 9 January.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Allied beachheads and routes (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Ottoman forces",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Gallipoli campaign — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gallipoli_campaign",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "Allied powers",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "British Empire",
+    "wikidata": "Q8680"
+   }
+  },
+  {
+   "id": "o",
+   "name": "Ottoman Empire",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ottoman Empire",
+    "wikidata": "Q12560"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "fleet",
+   "side": "a",
+   "kind": "fleet",
+   "label": "Anglo-French fleet"
+  },
+  {
+   "id": "hellesarmy",
+   "side": "a",
+   "kind": "army",
+   "label": "29th Division, Helles"
+  },
+  {
+   "id": "anzac",
+   "side": "a",
+   "kind": "army",
+   "label": "Anzac corps"
+  },
+  {
+   "id": "suvla",
+   "side": "a",
+   "kind": "army",
+   "label": "IX Corps, Suvla"
+  },
+  {
+   "id": "ott5",
+   "side": "o",
+   "kind": "army",
+   "label": "Fifth Army (Sanders)"
+  },
+  {
+   "id": "ott19",
+   "side": "o",
+   "kind": "army",
+   "label": "19th Division (Kemal)"
+  }
+ ],
+ "features": [
+  {
+   "id": "mudros",
+   "kind": "port",
+   "label": "Mudros",
+   "at": [
+    25.28,
+    39.874
+   ],
+   "active": false,
+   "entity": {
+    "name": "Moudros"
+   }
+  },
+  {
+   "id": "canakkale",
+   "kind": "port",
+   "label": "Canakkale",
+   "at": [
+    26.403,
+    40.146
+   ],
+   "active": false,
+   "entity": {
+    "name": "Canakkale"
+   }
+  },
+  {
+   "id": "kilitbahir",
+   "kind": "town",
+   "label": "Kilitbahir",
+   "at": [
+    26.378,
+    40.147
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kilitbahir"
+   }
+  },
+  {
+   "id": "krithia",
+   "kind": "village",
+   "label": "Krithia",
+   "at": [
+    26.227,
+    40.095
+   ],
+   "active": false,
+   "entity": {
+    "name": "Krithia"
+   }
+  },
+  {
+   "id": "suvlabay",
+   "kind": "port",
+   "label": "Suvla Bay",
+   "at": [
+    26.234,
+    40.303
+   ],
+   "active": false,
+   "entity": {
+    "name": "Suvla Bay"
+   }
+  },
+  {
+   "id": "anzaccove",
+   "kind": "port",
+   "label": "Anzac Cove",
+   "at": [
+    26.277,
+    40.236
+   ],
+   "active": false,
+   "entity": {
+    "name": "Anzac Cove"
+   }
+  },
+  {
+   "id": "hellessite",
+   "kind": "site",
+   "label": "Landing at Cape Helles, 25 April 1915",
+   "at": [
+    26.189,
+    40.045
+   ],
+   "entity": {
+    "name": "Landing at Cape Helles",
+    "wikidata": "Q1754797"
+   },
+   "active": false
+  },
+  {
+   "id": "chunuk",
+   "kind": "site",
+   "label": "Chunuk Bair",
+   "at": [
+    26.309,
+    40.252
+   ],
+   "entity": {
+    "name": "Chunuk Bair"
+   },
+   "active": false
+  },
+  {
+   "id": "lonepine",
+   "kind": "site",
+   "label": "Lone Pine",
+   "at": [
+    26.287,
+    40.23
+   ],
+   "entity": {
+    "name": "Lone Pine"
+   },
+   "active": false
+  },
+  {
+   "id": "scimitarhill",
+   "kind": "site",
+   "label": "Scimitar Hill",
+   "at": [
+    26.297,
+    40.296
+   ],
+   "entity": {
+    "name": "Scimitar Hill"
+   },
+   "active": false
+  },
+  {
+   "id": "searoute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Allied fleet to the Dardanelles",
+   "line": [
+    [
+     25.28,
+     39.874
+    ],
+    [
+     25.75,
+     39.9
+    ],
+    [
+     26.0,
+     39.95
+    ],
+    [
+     26.1,
+     39.98
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hellesbeach",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Helles beachhead",
+   "area": [
+    [
+     26.1763,
+     40.0377
+    ],
+    [
+     26.1721,
+     40.0381
+    ],
+    [
+     26.1698,
+     40.0393
+    ],
+    [
+     26.168,
+     40.0423
+    ],
+    [
+     26.1687,
+     40.0455
+    ],
+    [
+     26.1845,
+     40.0606
+    ],
+    [
+     26.1881,
+     40.0618
+    ],
+    [
+     26.1921,
+     40.0614
+    ],
+    [
+     26.1942,
+     40.0602
+    ],
+    [
+     26.196,
+     40.0575
+    ],
+    [
+     26.1955,
+     40.0429
+    ],
+    [
+     26.1916,
+     40.04
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  },
+  {
+   "id": "anzacperimeter",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Anzac perimeter",
+   "area": [
+    [
+     26.2912,
+     40.2347
+    ],
+    [
+     26.2816,
+     40.2241
+    ],
+    [
+     26.28,
+     40.2238
+    ],
+    [
+     26.2784,
+     40.2241
+    ],
+    [
+     26.2773,
+     40.2251
+    ],
+    [
+     26.2741,
+     40.2364
+    ],
+    [
+     26.2749,
+     40.2376
+    ],
+    [
+     26.2839,
+     40.2446
+    ],
+    [
+     26.2853,
+     40.2452
+    ],
+    [
+     26.2864,
+     40.2452
+    ],
+    [
+     26.2875,
+     40.2449
+    ],
+    [
+     26.2886,
+     40.244
+    ],
+    [
+     26.2917,
+     40.2359
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  },
+  {
+   "id": "suvlabeach",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Suvla beachhead",
+   "area": [
+    [
+     26.2752,
+     40.2837
+    ],
+    [
+     26.2724,
+     40.2791
+    ],
+    [
+     26.2688,
+     40.277
+    ],
+    [
+     26.2645,
+     40.2761
+    ],
+    [
+     26.258,
+     40.2771
+    ],
+    [
+     26.225,
+     40.2972
+    ],
+    [
+     26.2223,
+     40.3021
+    ],
+    [
+     26.2237,
+     40.3074
+    ],
+    [
+     26.2287,
+     40.311
+    ],
+    [
+     26.2641,
+     40.3245
+    ],
+    [
+     26.2686,
+     40.3255
+    ],
+    [
+     26.2753,
+     40.3243
+    ],
+    [
+     26.28,
+     40.3204
+    ],
+    [
+     26.2812,
+     40.317
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  }
+ ],
+ "steps": [
+  {
+   "id": "bombardment",
+   "title": "The fleet opens on the Dardanelles",
+   "time": "19 Feb – early Mar 1915",
+   "narrative": "The campaign began as a naval scheme. On 19 February an Anglo-French squadron, including the dreadnought Queen Elizabeth, opened a long-range bombardment of the Ottoman coastal batteries guarding the strait. By 25 February the outer forts had been reduced and the entrance cleared of mines, and Royal Marines went ashore at Kum Kale and Seddulbahir to wreck guns. Mobile Ottoman batteries, sited on the instructions of the German general Liman von Sanders, evaded the bombardment and threatened the minesweepers. Churchill, who had proposed the attack, pressed Admiral Carden for more effort.",
+   "positions": {
+    "fleet": {
+     "at": [
+      26.1,
+      39.98
+     ]
+    },
+    "ott5": {
+     "at": [
+      26.75,
+      40.51
+     ]
+    },
+    "ott19": {
+     "at": [
+      26.36,
+      40.236
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       25.28,
+       39.874
+      ],
+      [
+       25.75,
+       39.9
+      ],
+      [
+       26.0,
+       39.95
+      ],
+      [
+       26.1,
+       39.98
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 2,
+    "end": {
+     "year": 1915,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     26.3,
+     40.1
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "role": "sent the fleet",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "role": "sent a squadron",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "defended the straits",
+     "show": true
+    },
+    {
+     "name": "Winston Churchill",
+     "wikidata": "Q8016",
+     "role": "First Lord of the Admiralty"
+    }
+   ],
+   "features": {
+    "searoute": {
+     "active": true,
+     "line": [
+      [
+       25.28,
+       39.874
+      ],
+      [
+       25.515,
+       39.8872
+      ],
+      [
+       25.75,
+       39.9
+      ],
+      [
+       26.0,
+       39.95
+      ],
+      [
+       26.1,
+       39.98
+      ]
+     ]
+    },
+    "mudros": {
+     "active": true
+    },
+    "canakkale": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "narrows",
+   "title": "18 March: the Narrows",
+   "time": "18 March 1915",
+   "narrative": "On 18 March eighteen battleships attacked the narrowest point of the strait, barely a mile wide. By the Ottoman official account the defenders' fire had slackened by early afternoon, but then the ships began to strike mines. The French Bouvet capsized in two minutes; the British Irresistible and Ocean were lost and Inflexible badly damaged; Suffren and Gaulois were damaged in a new line of mines laid secretly ten days earlier by the Ottoman minelayer Nusret. Admiral de Robeck, who had taken over from the sick Carden, sounded the general recall. The navy did not try again, and planning for an army landing began.",
+   "positions": {
+    "fleet": {
+     "at": [
+      26.32,
+      40.06
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       26.1,
+       39.98
+      ],
+      [
+       26.19,
+       40.025
+      ],
+      [
+       26.26,
+       40.04
+      ],
+      [
+       26.32,
+       40.06
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      26.3,
+      40.035
+     ],
+     "text": "Mines sink Bouvet, Irresistible, Ocean",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 3,
+    "day": 18
+   },
+   "camera": {
+    "center": [
+     26.3,
+     40.08
+    ],
+    "zoom": 9.2
+   },
+   "entities": [
+    {
+     "name": "John de Robeck",
+     "wikidata": "Q940830",
+     "role": "allied naval commander"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    }
+   ],
+   "features": {
+    "searoute": {
+     "line": [
+      [
+       25.28,
+       39.874
+      ],
+      [
+       25.515,
+       39.8872
+      ],
+      [
+       25.75,
+       39.9
+      ],
+      [
+       26.0,
+       39.95
+      ],
+      [
+       26.1,
+       39.98
+      ],
+      [
+       26.19,
+       40.025
+      ],
+      [
+       26.26,
+       40.04
+      ],
+      [
+       26.32,
+       40.06
+      ]
+     ]
+    },
+    "kilitbahir": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "prelude",
+   "title": "Armies gather",
+   "time": "Mar – 24 Apr 1915",
+   "narrative": "General Sir Ian Hamilton took command of the 78,000 men of the Mediterranean Expeditionary Force, gathered in Egypt and then at Mudros on Lemnos: the 29th Division, the Anzac corps under Birdwood, the Royal Naval Division and a French expeditionary corps. The Ottoman Fifth Army under Liman von Sanders, many of its senior officers German, had five divisions with a sixth on the way. It guarded both shores of the strait: a third at Besika Bay on the Asian side, two divisions at Bulair at the peninsula's neck, and the bulk inland in reserve, with few troops on the beaches. A five-week delay let the defenders build roads, wire the beaches and dig trenches.",
+   "positions": {
+    "fleet": {
+     "at": [
+      25.28,
+      39.874
+     ]
+    },
+    "hellesarmy": {
+     "at": [
+      25.303436,
+      39.874
+     ]
+    },
+    "anzac": {
+     "at": [
+      25.256564,
+      39.891986
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       26.32,
+       40.06
+      ],
+      [
+       26.26,
+       40.04
+      ],
+      [
+       26.19,
+       40.025
+      ],
+      [
+       26.0,
+       39.95
+      ],
+      [
+       25.75,
+       39.9
+      ],
+      [
+       25.28,
+       39.874
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 3,
+    "day": 18,
+    "end": {
+     "year": 1915,
+     "month": 4,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     26.0,
+     40.1
+    ],
+    "zoom": 7.8
+   },
+   "entities": [
+    {
+     "name": "Ian Hamilton",
+     "wikidata": "Q699617",
+     "role": "allied commander"
+    },
+    {
+     "name": "Otto Liman von Sanders",
+     "wikidata": "Q57470",
+     "role": "Ottoman Fifth Army commander"
+    },
+    {
+     "name": "German Reich",
+     "wikidata": "Q1206012",
+     "role": "sent officers and advice"
+    },
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "helles",
+   "title": "25 April: Helles landings",
+   "time": "25 April 1915",
+   "narrative": "At dawn the 29th Division landed on five beaches around the tip of the peninsula. At V Beach, beneath the old fort of Seddulbahir, troops came ashore from the grounded collier River Clyde and from open boats into heavy fire, and of the first 200 men to leave the ship only 21 reached the beach. At W Beach, afterwards called Lancashire Landing, the Lancashire Fusiliers took 600 casualties among 1,000 men but overwhelmed the defenders. At Y Beach troops landed unopposed but, lacking orders to press on, fell back to the beach. A foothold was won at heavy cost, and Krithia remained out of reach.",
+   "positions": {
+    "hellesarmy": {
+     "at": [
+      26.186747,
+      40.051993
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hellesarmy",
+     "type": "landing",
+     "path": [
+      [
+       25.303436,
+       39.874
+      ],
+      [
+       25.7,
+       39.9
+      ],
+      [
+       26.0,
+       39.97
+      ],
+      [
+       26.12,
+       40.03
+      ],
+      [
+       26.186747,
+       40.051993
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      26.184,
+      40.03051
+     ],
+     "text": "SS River Clyde grounded at V Beach",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 4,
+    "day": 25
+   },
+   "camera": {
+    "center": [
+     26.2,
+     40.07
+    ],
+    "zoom": 10.5
+   },
+   "entities": [
+    {
+     "name": "Landing at Cape Helles",
+     "wikidata": "Q1754797",
+     "role": "the southern landing"
+    },
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "hellesbeach": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       26.1763,
+       40.0377
+      ],
+      [
+       26.1721,
+       40.0381
+      ],
+      [
+       26.1698,
+       40.0393
+      ],
+      [
+       26.168,
+       40.0423
+      ],
+      [
+       26.1687,
+       40.0455
+      ],
+      [
+       26.1845,
+       40.0606
+      ],
+      [
+       26.1881,
+       40.0618
+      ],
+      [
+       26.1921,
+       40.0614
+      ],
+      [
+       26.1942,
+       40.0602
+      ],
+      [
+       26.196,
+       40.0575
+      ],
+      [
+       26.1955,
+       40.0429
+      ],
+      [
+       26.1916,
+       40.04
+      ]
+     ]
+    },
+    "searoute": {
+     "active": false
+    },
+    "hellessite": {
+     "active": true
+    },
+    "krithia": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "anzac",
+   "title": "25 April: Anzac Cove",
+   "time": "25 April 1915",
+   "narrative": "Early on 25 April the Anzac covering force landed about two kilometres north of the intended beach, below steep ravines and scrub. Parties pushing inland lost touch and few reached their goals. Mustafa Kemal, commanding the Ottoman 19th Division, organised a counter-attack on the heights of Chunuk Bair and Sari Bair: the Australian right was driven in at 400 Plateau and the left pushed back from Baby 700 and the Nek. By evening the divisional generals advised re-embarking; the navy said it could not be done, and Hamilton ordered the troops to dig in. Anzac casualties on the first day were about 2,000, and the lodgement was less than two kilometres long.",
+   "positions": {
+    "anzac": {
+     "at": [
+      26.28289,
+      40.240497
+     ]
+    },
+    "ott19": {
+     "at": [
+      26.303108,
+      40.249302
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "anzac",
+     "type": "landing",
+     "path": [
+      [
+       25.256564,
+       39.891986
+      ],
+      [
+       25.85,
+       40.05
+      ],
+      [
+       26.1,
+       40.2
+      ],
+      [
+       26.24,
+       40.24
+      ],
+      [
+       26.28289,
+       40.240497
+      ]
+     ]
+    },
+    {
+     "unit": "ott19",
+     "type": "march",
+     "path": [
+      [
+       26.36,
+       40.236
+      ],
+      [
+       26.303108,
+       40.249302
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 4,
+    "day": 25
+   },
+   "camera": {
+    "center": [
+     26.28,
+     40.24
+    ],
+    "zoom": 11.8
+   },
+   "entities": [
+    {
+     "name": "Mustafa Kemal Atatürk",
+     "wikidata": "Q5152",
+     "role": "commanded the Ottoman 19th Division"
+    },
+    {
+     "name": "William Birdwood",
+     "wikidata": "Q336442",
+     "role": "Anzac corps commander"
+    },
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "anzacperimeter": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       26.2912,
+       40.2347
+      ],
+      [
+       26.2816,
+       40.2241
+      ],
+      [
+       26.28,
+       40.2238
+      ],
+      [
+       26.2784,
+       40.2241
+      ],
+      [
+       26.2773,
+       40.2251
+      ],
+      [
+       26.2741,
+       40.2364
+      ],
+      [
+       26.2749,
+       40.2376
+      ],
+      [
+       26.2839,
+       40.2446
+      ],
+      [
+       26.2853,
+       40.2452
+      ],
+      [
+       26.2864,
+       40.2452
+      ],
+      [
+       26.2875,
+       40.2449
+      ],
+      [
+       26.2886,
+       40.244
+      ],
+      [
+       26.2917,
+       40.2359
+      ]
+     ]
+    },
+    "anzaccove": {
+     "active": true
+    },
+    "chunuk": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "krithia",
+   "title": "Krithia and the stalemate",
+   "time": "May – July 1915",
+   "narrative": "In the Second Battle of Krithia on 6 May the allies, reinforced by an Australian and a New Zealand brigade shifted from Anzac, tried to take the village and the hill of Achi Baba. About 20,000 men attacked and were stopped by machine guns the aerial scouts had not located; the Australian 2nd Brigade gained 600 metres at a cost of 1,000 casualties. Ammunition ran short. Both sides then dug in, with trenches only metres apart in places. At Anzac, General Bridges was fatally wounded by a sniper and died on 18 May. Summer heat, flies and dysentery began to wear down the armies.",
+   "positions": {
+    "hellesarmy": {
+     "at": [
+      26.221122,
+      40.072517
+     ]
+    },
+    "ott5": {
+     "at": [
+      26.255,
+      40.098
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hellesarmy",
+     "type": "advance",
+     "path": [
+      [
+       26.186747,
+       40.051993
+      ],
+      [
+       26.221122,
+       40.072517
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 5,
+    "end": {
+     "year": 1915,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     26.22,
+     40.14
+    ],
+    "zoom": 9.8
+   },
+   "entities": [
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "hellesbeach": {
+     "state": "held",
+     "area": [
+      [
+       26.1761,
+       40.0386
+      ],
+      [
+       26.1728,
+       40.0388
+      ],
+      [
+       26.1702,
+       40.0404
+      ],
+      [
+       26.1691,
+       40.0428
+      ],
+      [
+       26.1694,
+       40.0444
+      ],
+      [
+       26.1984,
+       40.0837
+      ],
+      [
+       26.2008,
+       40.0855
+      ],
+      [
+       26.2051,
+       40.0858
+      ],
+      [
+       26.2462,
+       40.0768
+      ],
+      [
+       26.2497,
+       40.0748
+      ],
+      [
+       26.2504,
+       40.0715
+      ],
+      [
+       26.2478,
+       40.0687
+      ],
+      [
+       26.1922,
+       40.0412
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "suvla",
+   "title": "6 August: the Suvla landing",
+   "time": "6–7 August 1915",
+   "narrative": "To break the deadlock Hamilton planned a thrust at the Sari Bair range from Anzac, with two new divisions of IX Corps landing at Suvla Bay, eight kilometres to the north. The Suvla landing on the night of 6 August met light opposition, but General Stopford limited his objectives and the beach was barely exceeded. The Ottomans occupied the Anafarta Hills and the Suvla front sank into static trench warfare. Diversions at Helles, in the Battle of Krithia Vineyard, became another costly stalemate.",
+   "positions": {
+    "suvla": {
+     "at": [
+      26.251688,
+      40.303
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "suvla",
+     "type": "landing",
+     "path": [
+      [
+       25.83,
+       40.166
+      ],
+      [
+       26.0,
+       40.25
+      ],
+      [
+       26.15,
+       40.3
+      ],
+      [
+       26.251688,
+       40.303
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 8,
+    "day": 6,
+    "end": {
+     "year": 1915,
+     "month": 8,
+     "day": 7
+    }
+   },
+   "camera": {
+    "center": [
+     26.25,
+     40.27
+    ],
+    "zoom": 10.4
+   },
+   "entities": [
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "suvlabeach": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       26.2752,
+       40.2837
+      ],
+      [
+       26.2724,
+       40.2791
+      ],
+      [
+       26.2688,
+       40.277
+      ],
+      [
+       26.2645,
+       40.2761
+      ],
+      [
+       26.258,
+       40.2771
+      ],
+      [
+       26.225,
+       40.2972
+      ],
+      [
+       26.2223,
+       40.3021
+      ],
+      [
+       26.2237,
+       40.3074
+      ],
+      [
+       26.2287,
+       40.311
+      ],
+      [
+       26.2641,
+       40.3245
+      ],
+      [
+       26.2686,
+       40.3255
+      ],
+      [
+       26.2753,
+       40.3243
+      ],
+      [
+       26.28,
+       40.3204
+      ],
+      [
+       26.2812,
+       40.317
+      ]
+     ]
+    },
+    "suvlabay": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "saribair",
+   "title": "Lone Pine, the Nek and Chunuk Bair",
+   "time": "6–10 August 1915",
+   "narrative": "At Anzac the offensive opened with the diversion at Lone Pine, where the Australian 1st Brigade took the main Ottoman trench line. The attack on Sari Bair itself fared worse. The New Zealanders were within 500 metres of Chunuk Bair at dawn on 7 August and took the summit next day. At the Nek the artillery barrage lifted seven minutes early and the Light Horse attack was a costly failure. The attack on Hill 971 never took place after its brigades lost direction in the night. On 10 August Mustafa Kemal led a counter-attack that swept from the heights the two British battalions that had relieved the New Zealanders; of 760 men in the Wellington Battalion who reached the summit, 711 became casualties.",
+   "positions": {
+    "anzac": {
+     "at": [
+      26.30193,
+      40.244805
+     ]
+    },
+    "ott19": {
+     "at": [
+      26.318427,
+      40.258295
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "anzac",
+     "type": "advance",
+     "path": [
+      [
+       26.28289,
+       40.240497
+      ],
+      [
+       26.30193,
+       40.244805
+      ]
+     ]
+    },
+    {
+     "unit": "ott19",
+     "type": "advance",
+     "path": [
+      [
+       26.303108,
+       40.249302
+      ],
+      [
+       26.318427,
+       40.258295
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 8,
+    "day": 6,
+    "end": {
+     "year": 1915,
+     "month": 8,
+     "day": 10
+    }
+   },
+   "camera": {
+    "center": [
+     26.3,
+     40.25
+    ],
+    "zoom": 11.4
+   },
+   "entities": [
+    {
+     "name": "Mustafa Kemal Atatürk",
+     "wikidata": "Q5152",
+     "role": "led the counter-attack of 10 August"
+    },
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "anzacperimeter": {
+     "state": "contested",
+     "area": [
+      [
+       26.296,
+       40.2193
+      ],
+      [
+       26.2929,
+       40.2169
+      ],
+      [
+       26.2906,
+       40.2165
+      ],
+      [
+       26.2873,
+       40.2172
+      ],
+      [
+       26.2721,
+       40.2334
+      ],
+      [
+       26.2617,
+       40.2579
+      ],
+      [
+       26.2623,
+       40.2604
+      ],
+      [
+       26.2645,
+       40.2623
+      ],
+      [
+       26.2688,
+       40.2629
+      ],
+      [
+       26.3079,
+       40.2564
+      ],
+      [
+       26.3116,
+       40.2545
+      ],
+      [
+       26.3124,
+       40.2529
+      ],
+      [
+       26.3121,
+       40.2503
+      ]
+     ]
+    },
+    "lonepine": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "scimitar",
+   "title": "Scimitar Hill and the end of the offensive",
+   "time": "12–23 August 1915",
+   "narrative": "Reinforcements reached Suvla and Anzac: the Welsh and East Anglian divisions and dismounted yeomanry at Suvla, and the first brigade of the new Australian 2nd Division at Anzac. The 54th Division attacked towards Kavak Tepe and Tekke Tepe on 12 August and failed. The last effort came on 21 August, at Scimitar Hill and Hill 60, aiming to join the Anzac and Suvla fronts. It also failed. In London the Dardanelles Committee chose to back the French autumn offensive on the Western Front, leaving only about 25,000 reinforcements for the Dardanelles. On 23 August Hamilton went on the defensive.",
+   "positions": {
+    "suvla": {
+     "at": [
+      26.279313,
+      40.296
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "suvla",
+     "type": "attack",
+     "path": [
+      [
+       26.251688,
+       40.303
+      ],
+      [
+       26.279313,
+       40.296
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 8,
+    "day": 12,
+    "end": {
+     "year": 1915,
+     "month": 8,
+     "day": 23
+    }
+   },
+   "camera": {
+    "center": [
+     26.26,
+     40.28
+    ],
+    "zoom": 10.8
+   },
+   "entities": [
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "scimitarhill": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "bulgaria",
+   "title": "Bulgaria joins, Hamilton goes",
+   "time": "Oct – Nov 1915",
+   "narrative": "Bulgaria's move to join the Central Powers changed the campaign. In early October the British and French opened a new front at Salonika with two divisions taken from Gallipoli, one of them French, and a land route through Bulgaria let Germany rearm the Ottomans with heavy guns and modern aircraft. When evacuation was raised on 11 October, Hamilton resisted it, fearing for British prestige, and was sacked soon afterwards. His replacement, General Sir Charles Monro, recommended leaving. Kitchener visited the eastern Mediterranean in early November, consulted the corps commanders and agreed; the cabinet confirmed the decision in early December.",
+   "date": {
+    "year": 1915,
+    "month": 10,
+    "end": {
+     "year": 1915,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     26.5,
+     40.3
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Horatio Kitchener, 1st Earl Kitchener",
+     "wikidata": "Q216129",
+     "role": "Secretary of State for War"
+    },
+    {
+     "name": "German Reich",
+     "wikidata": "Q1206012",
+     "role": "rearmed the Ottomans via Bulgaria"
+    },
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "winter",
+   "title": "Rain, blizzard, decision",
+   "time": "26 Nov – Dec 1915",
+   "narrative": "A downpour that began on 26 November lasted three days at Suvla. It flooded trenches, drowned men and washed unburied bodies into the lines, and a blizzard in early December froze many more. The storm showed how weak the allied position was. Austro-Hungarian howitzer units reached the Ottoman lines in late November, adding to German-supplied heavy artillery that could crush the cramped Anzac trenches.",
+   "date": {
+    "year": 1915,
+    "month": 11,
+    "day": 26,
+    "end": {
+     "year": 1915,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     26.27,
+     40.26
+    ],
+    "zoom": 10.2
+   },
+   "entities": [
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "evacanzac",
+   "title": "Anzac and Suvla evacuated",
+   "time": "7–20 December 1915",
+   "narrative": "Troop numbers were quietly reduced from 7 December, and ruses covered the departure. William Scurry rigged a rifle to fire by water dripping into a pan, and at Anzac the men kept silent for an hour or more until curious Ottoman troops came to inspect the trenches and were fired on, which discouraged later inspections. A mine at the Nek killed 70 Ottoman soldiers. The Anzac and Suvla garrisons embarked, the last leaving before dawn on 20 December. The Australians had no casualties on the final night, though large quantities of supplies and stores fell to the Ottomans.",
+   "positions": {
+    "anzac": {
+     "at": [
+      25.28,
+      39.874
+     ]
+    },
+    "suvla": {
+     "at": [
+      25.297577,
+      39.88749
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "anzac",
+     "type": "sail",
+     "path": [
+      [
+       26.277,
+       40.236
+      ],
+      [
+       26.1,
+       40.2
+      ],
+      [
+       25.8,
+       40.05
+      ],
+      [
+       25.28,
+       39.874
+      ]
+     ]
+    },
+    {
+     "unit": "suvla",
+     "type": "sail",
+     "path": [
+      [
+       26.234,
+       40.303
+      ],
+      [
+       26.0,
+       40.25
+      ],
+      [
+       25.7,
+       40.1
+      ],
+      [
+       25.297577,
+       39.88749
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 12,
+    "day": 7,
+    "end": {
+     "year": 1915,
+     "month": 12,
+     "day": 20
+    }
+   },
+   "camera": {
+    "center": [
+     26.2,
+     40.2
+    ],
+    "zoom": 9.8
+   },
+   "entities": [
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "anzacperimeter": {
+     "state": "abandoned"
+    },
+    "suvlabeach": {
+     "state": "abandoned"
+    }
+   }
+  },
+  {
+   "id": "evachelles",
+   "title": "Helles evacuated",
+   "time": "28 Dec 1915 – 9 Jan 1916",
+   "narrative": "Helles was held a little longer; the decision to leave it was made on 28 December. This time the Ottomans were watching for signs of withdrawal, and Sanders used the interval to bring up reinforcements, but his attack at Gully Spur on 7 January was a costly failure. On the night of 7/8 January, under a naval bombardment, British troops fell back about eight kilometres to the beaches and boarded boats from makeshift piers. The last left Lancashire Landing around 4 a.m. on 8 January; the Newfoundland Regiment, part of the rearguard, is recorded as withdrawing on 9 January. Despite predictions of up to 30,000 casualties, 35,268 troops were taken off. Shortly after dawn the Ottomans retook Helles.",
+   "positions": {
+    "hellesarmy": {
+     "at": [
+      25.262423,
+      39.874
+     ]
+    },
+    "ott5": {
+     "at": [
+      26.198494,
+      40.060986
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hellesarmy",
+     "type": "sail",
+     "path": [
+      [
+       26.221122,
+       40.072517
+      ],
+      [
+       26.12,
+       40.02
+      ],
+      [
+       25.8,
+       39.93
+      ],
+      [
+       25.262423,
+       39.874
+      ]
+     ]
+    },
+    {
+     "unit": "ott5",
+     "type": "advance",
+     "path": [
+      [
+       26.255,
+       40.098
+      ],
+      [
+       26.198494,
+       40.060986
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 12,
+    "day": 28,
+    "end": {
+     "year": 1916,
+     "month": 1,
+     "day": 9
+    }
+   },
+   "camera": {
+    "center": [
+     26.15,
+     40.05
+    ],
+    "zoom": 10.8
+   },
+   "entities": [
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "hellesbeach": {
+     "state": "abandoned"
+    }
+   }
+  }
+ ]
+}

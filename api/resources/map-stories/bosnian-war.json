@@ -1,0 +1,2140 @@
+{
+ "schema": 3,
+ "slug": "bosnian-war",
+ "kind": "war",
+ "entity": {
+  "name": "Bosnian War",
+  "wikidata": "Q181533"
+ },
+ "title": "The Bosnian War, 1992–1995",
+ "date_label": "1992–1996",
+ "year": 1992,
+ "period": {
+  "start": {
+   "year": 1992,
+   "month": 2
+  },
+  "end": {
+   "year": 1996,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   17.9,
+   44.2
+  ],
+  "zoom": 6.2
+ },
+ "intro": "The Bosnian War was fought in Bosnia and Herzegovina from 1992 to 1995 as part of the breakup of Yugoslavia. After the republic's independence referendum of 29 February 1992, which Bosnian Serb representatives boycotted, Bosnian Serb forces led by Radovan Karadžić, supported by Slobodan Milošević's Serbia and supplied by the Yugoslav People's Army, seized about 70 percent of the territory in a campaign marked by ethnic cleansing. The republic's army, mostly Bosniak, and the Croatian Defence Council fought them, then each other in 1993, until a ceasefire in February 1994 and the Washington Agreement that March. The siege of Sarajevo and the Srebrenica genocide of July 1995 became the war's best known events. It ended with the Dayton Accords.",
+ "outcome": "Military stalemate and the Dayton Agreement: one state of two entities, over 101,000 dead or missing by the RDC count, and a NATO-led force.",
+ "uncertainty": "The two Serb-held areas and the areas taken in 1995 are schematic hulls around named towns; the Drina hull does not cut out the government-held enclaves of Srebrenica, Žepa and Goražde, and the north-western hull also covers Jajce before its fall in October 1992 and Kupres after November 1994. Every march line and unit position is a reconstruction. Death counts differ: the RDC gives 101,040 dead or missing (2012), a 2010 study for the ICTY prosecutors a minimum of 89,186 and a probable 104,732, and estimates of total casualties have ranged from 25,000 to 329,000. The war's nature is disputed: civil war, or a war of aggression by Serbia and Croatia. The ICJ (2007) found genocide only at Srebrenica, cleared Serbia of direct responsibility, and found that it failed to prevent and punish the genocide. The war's start is dated 22 March (Glenny), 2 April (Gallagher) or, most commonly, 6 April 1992; the Siege of Sarajevo article dates the siege from 5 April.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Bosnian Serb forces and area",
+   "style": "fill"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Army of the Republic of Bosnia and Herzegovina",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "HVO and Croatian forces",
+   "style": "fill"
+  },
+  {
+   "swatch": "#64748b",
+   "label": "UNPROFOR and NATO",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Bosnian War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bosnian_War",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Sarajevo — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Sarajevo",
+   "kind": "web"
+  },
+  {
+   "title": "Srebrenica massacre — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Srebrenica_massacre",
+   "kind": "web"
+  },
+  {
+   "title": "Dayton Agreement — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dayton_Agreement",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Žepa — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_%C5%BDepa",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "serb",
+   "name": "Bosnian Serb forces (JNA, then VRS)",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Republika Srpska",
+    "wikidata": "Q16761250"
+   }
+  },
+  {
+   "id": "bih",
+   "name": "Army of the Republic of Bosnia and Herzegovina",
+   "color": "#15803d",
+   "polity": {
+    "name": "Republic of Bosnia and Herzegovina",
+    "wikidata": "Q1274468"
+   }
+  },
+  {
+   "id": "hvo",
+   "name": "HVO and Croatian army",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Croatian Republic of Herzeg-Bosnia",
+    "wikidata": "Q334731"
+   }
+  },
+  {
+   "id": "intl",
+   "name": "UNPROFOR and NATO",
+   "color": "#64748b",
+   "polity": {
+    "name": "NATO",
+    "wikidata": "Q7184"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "serb-west",
+   "side": "serb",
+   "kind": "army",
+   "label": "JNA / VRS, west"
+  },
+  {
+   "id": "serb-east",
+   "side": "serb",
+   "kind": "army",
+   "label": "JNA / VRS, east (Drina)"
+  },
+  {
+   "id": "serb-sarajevo",
+   "side": "serb",
+   "kind": "army",
+   "label": "Serb forces besieging Sarajevo"
+  },
+  {
+   "id": "arbih-sar",
+   "side": "bih",
+   "kind": "army",
+   "label": "ARBiH, Sarajevo"
+  },
+  {
+   "id": "arbih-c",
+   "side": "bih",
+   "kind": "army",
+   "label": "ARBiH, central Bosnia"
+  },
+  {
+   "id": "arbih-w",
+   "side": "bih",
+   "kind": "army",
+   "label": "ARBiH, Bihać pocket"
+  },
+  {
+   "id": "hvo",
+   "side": "hvo",
+   "kind": "army",
+   "label": "HVO"
+  },
+  {
+   "id": "hv",
+   "side": "hvo",
+   "kind": "army",
+   "label": "Croatian army (HV)"
+  },
+  {
+   "id": "intl",
+   "side": "intl",
+   "kind": "army",
+   "label": "UNPROFOR and NATO"
+  }
+ ],
+ "features": [
+  {
+   "id": "sarajevo",
+   "kind": "city",
+   "label": "Sarajevo",
+   "at": [
+    18.4131,
+    43.8564
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sarajevo",
+    "wikidata": "Q11194"
+   }
+  },
+  {
+   "id": "srebrenica",
+   "kind": "town",
+   "label": "Srebrenica",
+   "at": [
+    19.2953,
+    44.1063
+   ],
+   "active": false,
+   "entity": {
+    "name": "Srebrenica",
+    "wikidata": "Q156053"
+   }
+  },
+  {
+   "id": "tuzla",
+   "kind": "city",
+   "label": "Tuzla",
+   "at": [
+    18.6749,
+    44.5393
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tuzla",
+    "wikidata": "Q174684"
+   }
+  },
+  {
+   "id": "gorazde",
+   "kind": "town",
+   "label": "Goražde",
+   "at": [
+    18.9759,
+    43.6684
+   ],
+   "active": false,
+   "entity": {
+    "name": "Goražde"
+   }
+  },
+  {
+   "id": "zepa",
+   "kind": "village",
+   "label": "Žepa",
+   "at": [
+    19.1324,
+    43.9535
+   ],
+   "active": false,
+   "entity": {
+    "name": "Žepa"
+   }
+  },
+  {
+   "id": "bihac",
+   "kind": "town",
+   "label": "Bihać",
+   "at": [
+    15.869,
+    44.8147
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bihać"
+   }
+  },
+  {
+   "id": "zvornik",
+   "kind": "town",
+   "label": "Zvornik",
+   "at": [
+    19.1028,
+    44.3854
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zvornik"
+   }
+  },
+  {
+   "id": "visegrad",
+   "kind": "town",
+   "label": "Višegrad",
+   "at": [
+    19.2941,
+    43.7864
+   ],
+   "active": false,
+   "entity": {
+    "name": "Višegrad"
+   }
+  },
+  {
+   "id": "foca",
+   "kind": "town",
+   "label": "Foča",
+   "at": [
+    18.7744,
+    43.5059
+   ],
+   "active": false,
+   "entity": {
+    "name": "Foča"
+   }
+  },
+  {
+   "id": "prijedor",
+   "kind": "town",
+   "label": "Prijedor",
+   "at": [
+    16.7124,
+    44.9801
+   ],
+   "active": false,
+   "entity": {
+    "name": "Prijedor"
+   }
+  },
+  {
+   "id": "jajce",
+   "kind": "town",
+   "label": "Jajce",
+   "at": [
+    17.2712,
+    44.3397
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jajce"
+   }
+  },
+  {
+   "id": "vitez",
+   "kind": "town",
+   "label": "Vitez",
+   "at": [
+    17.7915,
+    44.1508
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vitez"
+   }
+  },
+  {
+   "id": "mostar",
+   "kind": "city",
+   "label": "Mostar",
+   "at": [
+    17.8077,
+    43.3436
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mostar"
+   }
+  },
+  {
+   "id": "knin",
+   "kind": "town",
+   "label": "Knin",
+   "at": [
+    16.1994,
+    44.0409
+   ],
+   "active": false,
+   "entity": {
+    "name": "Knin"
+   }
+  },
+  {
+   "id": "ahmici",
+   "kind": "village",
+   "label": "Ahmići",
+   "at": [
+    17.8401,
+    44.1438
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ahmići"
+   }
+  },
+  {
+   "id": "kupres",
+   "kind": "site",
+   "label": "Battle of Kupres, 3 April 1992",
+   "at": [
+    17.2775,
+    43.9928
+   ],
+   "entity": {
+    "name": "Battle of Kupres"
+   },
+   "active": false
+  },
+  {
+   "id": "markale",
+   "kind": "site",
+   "label": "Markale market, Sarajevo",
+   "at": [
+    18.4234,
+    43.859
+   ],
+   "entity": {
+    "name": "Markale"
+   },
+   "active": false
+  },
+  {
+   "id": "siege-sarajevo",
+   "kind": "site",
+   "label": "Siege of Sarajevo, 1992–96",
+   "at": [
+    18.3564,
+    43.8475
+   ],
+   "entity": {
+    "name": "Siege of Sarajevo",
+    "wikidata": "Q175653"
+   },
+   "active": false
+  },
+  {
+   "id": "srebrenica-massacre",
+   "kind": "site",
+   "label": "Srebrenica massacre, July 1995",
+   "at": [
+    19.3,
+    44.1
+   ],
+   "entity": {
+    "name": "Srebrenica massacre",
+    "wikidata": "Q170334"
+   },
+   "active": false
+  },
+  {
+   "id": "route-drina",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Serb advance along the Drina, April 1992 (reconstructed)",
+   "line": [
+    [
+     19.2175,
+     44.7574
+    ],
+    [
+     19.16,
+     44.5714
+    ],
+    [
+     19.1028,
+     44.3854
+    ],
+    [
+     19.1989,
+     44.0859
+    ],
+    [
+     19.2941,
+     43.7864
+    ],
+    [
+     19.0336,
+     43.6464
+    ],
+    [
+     18.7744,
+     43.5059
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-winter",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Winter '94 up the Livno field (reconstructed)",
+   "line": [
+    [
+     17.0042,
+     43.8259
+    ],
+    [
+     16.9,
+     43.88
+    ],
+    [
+     16.8,
+     43.96
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-srebrenica",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "VRS attack on Srebrenica from the south, then Žepa (reconstructed)",
+   "line": [
+    [
+     19.3,
+     44.02
+    ],
+    [
+     19.2953,
+     44.1063
+    ],
+    [
+     19.1324,
+     43.9535
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-summer",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Summer '95 and Storm axis (reconstructed)",
+   "line": [
+    [
+     17.0042,
+     43.8259
+    ],
+    [
+     16.6851,
+     44.0031
+    ],
+    [
+     16.364,
+     44.1795
+    ],
+    [
+     16.1994,
+     44.0409
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-sana",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Sana (reconstructed)",
+   "line": [
+    [
+     15.869,
+     44.8147
+    ],
+    [
+     16.1577,
+     44.8824
+    ],
+    [
+     16.4679,
+     44.7083
+    ],
+    [
+     16.7762,
+     44.5333
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-mistral",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Mistral 2 (reconstructed)",
+   "line": [
+    [
+     16.364,
+     44.1795
+    ],
+    [
+     16.3846,
+     44.3741
+    ],
+    [
+     16.828,
+     44.3578
+    ],
+    [
+     17.2712,
+     44.3397
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "serb-held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Serb-held north-west, 1992–95 (schematic)",
+   "area": [
+    [
+     17.5268,
+     44.0065
+    ],
+    [
+     17.4964,
+     43.9061
+    ],
+    [
+     17.4349,
+     43.8532
+    ],
+    [
+     17.2552,
+     43.8137
+    ],
+    [
+     16.2969,
+     44.0062
+    ],
+    [
+     16.1459,
+     44.0909
+    ],
+    [
+     16.1139,
+     44.1928
+    ],
+    [
+     16.1493,
+     44.4381
+    ],
+    [
+     16.475,
+     45.0448
+    ],
+    [
+     16.5645,
+     45.1265
+    ],
+    [
+     16.7032,
+     45.1598
+    ],
+    [
+     16.8004,
+     45.1489
+    ],
+    [
+     17.3251,
+     44.9251
+    ],
+    [
+     17.4197,
+     44.8509
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "serb"
+  },
+  {
+   "id": "serb-drina",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Serb-held Drina valley, 1992–95 (schematic)",
+   "area": [
+    [
+     18.9081,
+     43.3764
+    ],
+    [
+     18.7913,
+     43.3445
+    ],
+    [
+     18.6693,
+     43.3632
+    ],
+    [
+     18.58,
+     43.4266
+    ],
+    [
+     18.5515,
+     43.5149
+    ],
+    [
+     18.9966,
+     44.7975
+    ],
+    [
+     19.0682,
+     44.8798
+    ],
+    [
+     19.2397,
+     44.9185
+    ],
+    [
+     19.3654,
+     44.8807
+    ],
+    [
+     19.438,
+     44.7987
+    ],
+    [
+     19.516,
+     43.7633
+    ],
+    [
+     19.4273,
+     43.6563
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "serb"
+  },
+  {
+   "id": "retaken",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Taken by the HV and HVO, July–October 1995 (schematic)",
+   "area": [
+    [
+     17.3949,
+     44.278
+    ],
+    [
+     16.9074,
+     43.9453
+    ],
+    [
+     16.8231,
+     43.9388
+    ],
+    [
+     16.2637,
+     44.0991
+    ],
+    [
+     16.2302,
+     44.1302
+    ],
+    [
+     16.2139,
+     44.1875
+    ],
+    [
+     16.239,
+     44.4027
+    ],
+    [
+     16.2846,
+     44.455
+    ],
+    [
+     16.392,
+     44.4819
+    ],
+    [
+     17.2802,
+     44.4474
+    ],
+    [
+     17.3827,
+     44.4125
+    ],
+    [
+     17.422,
+     44.3364
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hvo"
+  },
+  {
+   "id": "taken-sana",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Taken by the ARBiH in Operation Sana, 1995 (schematic)",
+   "area": [
+    [
+     16.9197,
+     44.5678
+    ],
+    [
+     16.9116,
+     44.4851
+    ],
+    [
+     16.8237,
+     44.4308
+    ],
+    [
+     16.3581,
+     44.4467
+    ],
+    [
+     16.2963,
+     44.4596
+    ],
+    [
+     16.231,
+     44.5096
+    ],
+    [
+     16.0194,
+     44.8373
+    ],
+    [
+     16.0056,
+     44.8775
+    ],
+    [
+     16.0264,
+     44.9372
+    ],
+    [
+     16.0901,
+     44.9791
+    ],
+    [
+     16.1758,
+     44.9896
+    ],
+    [
+     16.7391,
+     44.8597
+    ],
+    [
+     16.8097,
+     44.7998
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "bih"
+  }
+ ],
+ "steps": [
+  {
+   "id": "referendum",
+   "title": "Referendum and first clashes",
+   "time": "February – April 1992",
+   "narrative": "The republic of Bosnia and Herzegovina, home to Bosniaks (44 percent), Serbs (32.5) and Croats (17), held an independence referendum on 29 February 1992. Bosnian Serb representatives boycotted it and rejected the result, having already proclaimed their own Serb republic on 9 January. Independence was declared on 1 March. On 3 April the Battle of Kupres began between the JNA and a combined force of the Croatian army and the HVO, and ended in a JNA victory. The war is most commonly dated from 6 April, the day the United States and the European Community recognised Bosnia and Herzegovina.",
+   "positions": {
+    "serb-west": {
+     "at": [
+      17.2775,
+      43.9928
+     ]
+    },
+    "hvo": {
+     "at": [
+      17.1575,
+      43.9528
+     ]
+    },
+    "arbih-sar": {
+     "at": [
+      18.4131,
+      43.8564
+     ]
+    }
+   },
+   "date": {
+    "year": 1992,
+    "month": 2,
+    "end": {
+     "year": 1992,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     17.9,
+     44.2
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Republic of Bosnia and Herzegovina",
+     "wikidata": "Q1274468",
+     "role": "declared independence",
+     "show": true
+    },
+    {
+     "name": "Republika Srpska",
+     "wikidata": "Q16761250",
+     "role": "proclaimed by Bosnian Serb leaders",
+     "show": true
+    },
+    {
+     "name": "Yugoslav People's Army",
+     "wikidata": "Q272110",
+     "role": "army in Bosnia"
+    },
+    {
+     "name": "Alija Izetbegović",
+     "wikidata": "Q183848",
+     "role": "president of Bosnia"
+    },
+    {
+     "name": "Radovan Karadžić",
+     "wikidata": "Q123923",
+     "role": "Bosnian Serb leader"
+    }
+   ],
+   "features": {
+    "sarajevo": {
+     "active": true
+    },
+    "kupres": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "drina",
+   "title": "Sarajevo besieged, the Drina towns fall",
+   "time": "April 1992",
+   "narrative": "Serb forces began shelling Sarajevo on 6 April, and the city stayed under siege until 29 February 1996. In the next two days Serb forces crossed the Drina from Serbia and besieged the Bosniak-majority towns of Zvornik, Višegrad and Foča. After the capture of Zvornik, Bosnian Serb troops killed several hundred Bosniaks and forced tens of thousands to flee. Prijedor was taken over by Serbs on 30 April. Within months Serb forces had seized the Bosniak-majority towns along the Drina and Sava rivers and expelled their Muslim population, in the ethnic cleansing that marked the Bosnian Serb campaign.",
+   "positions": {
+    "serb-east": {
+     "at": [
+      18.7744,
+      43.5059
+     ]
+    },
+    "serb-west": {
+     "at": [
+      16.7124,
+      44.9801
+     ]
+    },
+    "serb-sarajevo": {
+     "at": [
+      18.5696,
+      43.8141
+     ]
+    },
+    "hvo": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "serb-east",
+     "type": "advance",
+     "path": [
+      [
+       19.2175,
+       44.7574
+      ],
+      [
+       19.1028,
+       44.3854
+      ],
+      [
+       19.2941,
+       43.7864
+      ],
+      [
+       18.7744,
+       43.5059
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "serb-west",
+     "type": "advance",
+     "path": [
+      [
+       17.2775,
+       43.9928
+      ],
+      [
+       17.1918,
+       44.7721
+      ],
+      [
+       16.7124,
+       44.9801
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1992,
+    "month": 4,
+    "end": {
+     "year": 1992,
+     "month": 4
+    }
+   },
+   "entities": [
+    {
+     "name": "Republika Srpska",
+     "wikidata": "Q16761250",
+     "role": "seized the Drina towns",
+     "show": true
+    },
+    {
+     "name": "Federal Republic of Yugoslavia",
+     "wikidata": "Q838261",
+     "role": "supplied the Bosnian Serb side",
+     "show": true
+    },
+    {
+     "name": "Siege of Sarajevo",
+     "wikidata": "Q175653",
+     "role": "began"
+    },
+    {
+     "name": "Republic of Bosnia and Herzegovina",
+     "wikidata": "Q1274468",
+     "role": "defended",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-drina": {
+     "active": true,
+     "line": [
+      [
+       19.2175,
+       44.7574
+      ],
+      [
+       19.16,
+       44.5714
+      ],
+      [
+       19.1028,
+       44.3854
+      ],
+      [
+       19.1989,
+       44.0859
+      ],
+      [
+       19.2941,
+       43.7864
+      ],
+      [
+       19.0336,
+       43.6464
+      ],
+      [
+       18.7744,
+       43.5059
+      ]
+     ]
+    },
+    "zvornik": {
+     "active": true,
+     "state": "captured",
+     "by": "serb"
+    },
+    "visegrad": {
+     "active": true,
+     "state": "captured",
+     "by": "serb"
+    },
+    "foca": {
+     "active": true,
+     "state": "captured",
+     "by": "serb"
+    },
+    "prijedor": {
+     "active": true,
+     "state": "captured",
+     "by": "serb"
+    },
+    "siege-sarajevo": {
+     "active": true
+    },
+    "serb-held": {
+     "active": true
+    },
+    "serb-drina": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "jna-exit",
+   "title": "The JNA leaves, the VRS is formed",
+   "time": "May – August 1992",
+   "narrative": "On 20 May the Bosnian presidency declared the JNA an occupation force, two days after an agreement on its evacuation. Its Bosnian Serb personnel and weapons passed to the new Army of Republika Srpska under General Ratko Mladić. UN Secretary-General Boutros-Ghali attributed the shelling of Sarajevo in late May to Mladić, and Resolution 757 imposed sanctions on 30 May. A ceasefire of 20 June, meant to let the UN take over Sarajevo airport for humanitarian flights, was broken as both sides fought for the ground between the city and the airport. Elsewhere Bosnian forces retook Srebrenica under Naser Orić, and the VRS besieged Goražde from May to August.",
+   "positions": {
+    "serb-east": {
+     "at": [
+      18.9759,
+      43.6684
+     ]
+    },
+    "intl": {
+     "at": [
+      18.3331,
+      43.8164
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "serb-east",
+     "type": "advance",
+     "path": [
+      [
+       18.7744,
+       43.5059
+      ],
+      [
+       18.9759,
+       43.6684
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1992,
+    "month": 5,
+    "end": {
+     "year": 1992,
+     "month": 8
+    }
+   },
+   "entities": [
+    {
+     "name": "Republika Srpska",
+     "wikidata": "Q16761250",
+     "role": "VRS formed",
+     "show": true
+    },
+    {
+     "name": "Ratko Mladić",
+     "wikidata": "Q93167",
+     "role": "VRS commander"
+    },
+    {
+     "name": "Yugoslav People's Army",
+     "wikidata": "Q272110",
+     "role": "withdrew"
+    },
+    {
+     "name": "Republic of Bosnia and Herzegovina",
+     "wikidata": "Q1274468",
+     "role": "admitted to the UN on 22 May",
+     "show": true
+    }
+   ],
+   "features": {
+    "gorazde": {
+     "active": true,
+     "state": "contested"
+    },
+    "srebrenica": {
+     "active": true,
+     "state": "held"
+    },
+    "tuzla": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "late1992",
+   "title": "Strains between Croat and Bosniak forces",
+   "time": "September – November 1992",
+   "narrative": "Bosniak and Croat forces fought the VRS together, but under two commands, and local clashes multiplied in central Bosnia. In September the ARBiH broke the siege of Goražde. On 18 October a dispute at Novi Travnik grew into fighting, and on 23 October a battle began at Prozor that ended in an HVO victory. On 29 October the VRS captured Jajce, defended by both the HVO and ARBiH; around 20,000 Bosniak refugees went to the Travnik area and Croat refugees to Herzegovina and Croatia. Tuđman and Izetbegović agreed on a joint command on 1 November.",
+   "positions": {
+    "serb-west": {
+     "at": [
+      17.2712,
+      44.3397
+     ]
+    },
+    "hvo": {
+     "at": [
+      17.3512,
+      44.2897
+     ]
+    },
+    "arbih-c": {
+     "at": [
+      17.3712,
+      44.3697
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "serb-west",
+     "type": "advance",
+     "path": [
+      [
+       16.7124,
+       44.9801
+      ],
+      [
+       17.2712,
+       44.3397
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1992,
+    "month": 9,
+    "end": {
+     "year": 1992,
+     "month": 11
+    }
+   },
+   "entities": [
+    {
+     "name": "Croatian Republic of Herzeg-Bosnia",
+     "wikidata": "Q334731",
+     "role": "Bosnian Croat entity",
+     "show": true
+    },
+    {
+     "name": "Republic of Bosnia and Herzegovina",
+     "wikidata": "Q1274468",
+     "role": "government",
+     "show": true
+    },
+    {
+     "name": "Franjo Tuđman",
+     "wikidata": "Q183703",
+     "role": "president of Croatia"
+    },
+    {
+     "name": "Croat–Bosniak War",
+     "wikidata": "Q1069736",
+     "role": "approaching"
+    }
+   ],
+   "features": {
+    "jajce": {
+     "active": true,
+     "state": "captured",
+     "by": "serb"
+    },
+    "gorazde": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "early1993",
+   "title": "Peace plans and the Safe Areas",
+   "time": "January – June 1993",
+   "narrative": "On 7 January the ARBiH's Srebrenica unit attacked Kravica near Bratunac, and the Vance-Owen plan, presented that month, proposed ten autonomous provinces; it was rejected in a referendum on 15–16 May. The UN tribunal was set up by Resolution 827 on 25 May, and NATO began Operation Deny Flight in April. On 6 May Resolution 824 declared Sarajevo, Goražde, Srebrenica, Tuzla, Žepa and Bihać safe areas, and Resolution 836 in June authorised force to protect them. Fighting between HVO and ARBiH began at Gornji Vakuf in early January.",
+   "positions": {
+    "hvo": {
+     "at": [
+      17.5294,
+      43.9401
+     ]
+    },
+    "arbih-c": {
+     "at": [
+      17.6294,
+      43.9401
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hvo",
+     "type": "march",
+     "path": [
+      [
+       17.3512,
+       44.2897
+      ],
+      [
+       17.5294,
+       43.9401
+      ]
+     ]
+    },
+    {
+     "unit": "arbih-c",
+     "type": "march",
+     "path": [
+      [
+       17.3712,
+       44.3697
+      ],
+      [
+       17.6294,
+       43.9401
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1993,
+    "month": 1,
+    "end": {
+     "year": 1993,
+     "month": 6
+    }
+   },
+   "entities": [
+    {
+     "name": "Republic of Bosnia and Herzegovina",
+     "wikidata": "Q1274468",
+     "role": "safe areas declared",
+     "show": true
+    },
+    {
+     "name": "NATO",
+     "wikidata": "Q7184",
+     "role": "Deny Flight"
+    }
+   ],
+   "features": {
+    "gorazde": {
+     "active": true,
+     "state": "held"
+    },
+    "srebrenica": {
+     "active": true,
+     "state": "held"
+    },
+    "tuzla": {
+     "active": true,
+     "state": "held"
+    },
+    "bihac": {
+     "active": true,
+     "state": "held"
+    },
+    "zepa": {
+     "active": true,
+     "state": "held"
+    },
+    "sarajevo": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "croat-bosniak",
+   "title": "The Croat–Bosniak War",
+   "time": "April – November 1993",
+   "narrative": "In April the clashes grew into open war in the Lašva Valley and northern Herzegovina. On 16 April HVO units attacked Ahmići, east of Vitez, and killed more than 100 Bosniak civilians; in the Kordić and Čerkez case the ICTY concluded that the Croat leadership had planned to cleanse Bosniaks from the Lašva Valley. That day ARBiH troops killed 15 Croat civilians and 7 prisoners at Trusina. Mostar, divided by mid-April into an HVO-held west and an ARBiH-held east, came under artillery fire from 9 May, and both sides ran prison camps. In June the ARBiH took Travnik and Kakanj, in late July Bugojno, and in September launched Operation Neretva '93. On 29 August Izetbegović rejected a plan giving Bosnian Serbs 52 percent of the land.",
+   "positions": {
+    "hvo": {
+     "at": [
+      17.7915,
+      44.1508
+     ]
+    },
+    "arbih-c": {
+     "at": [
+      17.8915,
+      44.200799999999994
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hvo",
+     "type": "attack",
+     "path": [
+      [
+       17.5294,
+       43.9401
+      ],
+      [
+       17.7915,
+       44.1508
+      ]
+     ]
+    },
+    {
+     "unit": "arbih-c",
+     "type": "attack",
+     "path": [
+      [
+       17.6294,
+       43.9401
+      ],
+      [
+       17.8915,
+       44.2008
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1993,
+    "month": 4,
+    "end": {
+     "year": 1993,
+     "month": 11
+    }
+   },
+   "entities": [
+    {
+     "name": "Croat–Bosniak War",
+     "wikidata": "Q1069736",
+     "role": "main theatre"
+    },
+    {
+     "name": "Croatian Republic of Herzeg-Bosnia",
+     "wikidata": "Q334731",
+     "role": "HVO-held area",
+     "show": true
+    },
+    {
+     "name": "Mate Boban",
+     "wikidata": "Q36111",
+     "role": "Herzeg-Bosnia leader"
+    },
+    {
+     "name": "Enver Hadžihasanović",
+     "wikidata": "Q3822621",
+     "role": "ARBiH 3rd Corps commander"
+    }
+   ],
+   "features": {
+    "vitez": {
+     "active": true,
+     "state": "contested"
+    },
+    "mostar": {
+     "active": true,
+     "state": "contested"
+    },
+    "ahmici": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "markale1",
+   "title": "Markale, the Washington Agreement",
+   "time": "February – March 1994",
+   "narrative": "On 5 February a shell struck the Markale market in Sarajevo, killing 68 and wounding 144, the siege's deadliest single attack. NATO authorised air strikes and set an ultimatum for removing heavy weapons around the city; the first casualty-free day followed on 12 February. A ceasefire signed on 23 February ended the Croat–Bosniak War, and on 28 February NATO jets shot down four Serb aircraft over central Bosnia. The Washington Agreement, signed on 18 March, created the Federation of Bosnia and Herzegovina and renewed the Croat–Bosniak alliance.",
+   "positions": {
+    "intl": {
+     "at": [
+      18.4131,
+      43.8564
+     ]
+    },
+    "hvo": {
+     "at": [
+      17.941499999999998,
+      44.2508
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "intl",
+     "type": "march",
+     "path": [
+      [
+       18.3331,
+       43.8164
+      ],
+      [
+       18.4131,
+       43.8564
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1994,
+    "month": 2,
+    "end": {
+     "year": 1994,
+     "month": 3
+    }
+   },
+   "entities": [
+    {
+     "name": "Washington Agreement",
+     "wikidata": "Q1378244",
+     "role": "signed 18 March",
+     "show": false
+    },
+    {
+     "name": "NATO",
+     "wikidata": "Q7184",
+     "role": "air strikes authorised"
+    },
+    {
+     "name": "Rasim Delić",
+     "wikidata": "Q463856",
+     "role": "ARBiH chief of staff"
+    },
+    {
+     "name": "Republic of Bosnia and Herzegovina",
+     "wikidata": "Q1274468",
+     "role": "joined the Federation",
+     "show": true
+    }
+   ],
+   "features": {
+    "vitez": {
+     "state": "held"
+    },
+    "mostar": {
+     "state": "held"
+    },
+    "markale": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "gorazde94",
+   "title": "Goražde, embargo and Winter '94",
+   "time": "April – December 1994",
+   "narrative": "On 10–11 April NATO aircraft struck a Serb command post near Goražde, the alliance's first air strikes. Serbs took 150 UN personnel hostage, and Bosnian lines at Goražde broke on 15 April. On 3 November the HVO and ARBiH retook Kupres, and on 29 November the Croatian army and the HVO opened Operation Winter '94 in the south-west, taking around 200 square kilometres and threatening the main supply route between Republika Srpska and Knin. The aim of relieving the Bihać pocket was not achieved. On 12–13 November the US unilaterally lifted the arms embargo against the Bosnian government.",
+   "positions": {
+    "intl": {
+     "at": [
+      18.9759,
+      43.6684
+     ]
+    },
+    "hv": {
+     "at": [
+      16.8,
+      43.96
+     ]
+    },
+    "hvo": {
+     "at": [
+      17.2775,
+      43.9928
+     ]
+    },
+    "arbih-w": {
+     "at": [
+      15.869,
+      44.8147
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "serb-east",
+     "type": "attack",
+     "path": [
+      [
+       18.9759,
+       43.6684
+      ],
+      [
+       18.9759,
+       43.6684
+      ]
+     ]
+    },
+    {
+     "unit": "intl",
+     "type": "march",
+     "path": [
+      [
+       18.4131,
+       43.8564
+      ],
+      [
+       18.9759,
+       43.6684
+      ]
+     ]
+    },
+    {
+     "unit": "hv",
+     "type": "advance",
+     "path": [
+      [
+       17.0042,
+       43.8259
+      ],
+      [
+       16.8,
+       43.96
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "hvo",
+     "type": "advance",
+     "path": [
+      [
+       17.9415,
+       44.2508
+      ],
+      [
+       17.2775,
+       43.9928
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1994,
+    "month": 4,
+    "end": {
+     "year": 1994,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "NATO",
+     "wikidata": "Q7184",
+     "role": "first air strikes",
+     "show": false
+    },
+    {
+     "name": "Croatia",
+     "wikidata": "Q224",
+     "role": "Operation Winter '94",
+     "show": true
+    },
+    {
+     "name": "Republic of Serbian Krajina",
+     "wikidata": "Q211853",
+     "role": "Serb-held Croatia",
+     "show": true
+    }
+   ],
+   "features": {
+    "kupres": {
+     "state": "held"
+    },
+    "bihac": {
+     "state": "contested"
+    },
+    "route-winter": {
+     "active": true,
+     "line": [
+      [
+       17.0042,
+       43.8259
+      ],
+      [
+       16.9,
+       43.88
+      ],
+      [
+       16.8,
+       43.96
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "srebrenica",
+   "title": "Srebrenica and Žepa",
+   "time": "May – July 1995",
+   "narrative": "On 25 May NATO bombed VRS positions at Pale; the VRS then shelled all the safe areas, including Tuzla, and about 70 civilians were killed. On 27 May there was a clash at the Vrbanja bridge in Sarajevo. On 11 July VRS forces under Ratko Mladić occupied the Srebrenica safe area; the Dutch UNPROFOR contingent failed to prevent its capture and the massacre that followed. VRS units under Mladić, joined by the Scorpions paramilitary unit, killed more than 8,000 Bosniak men and boys, and 25,000 to 30,000 Bosniaks, mainly women and children, were forcibly moved out. The ICTY (Krstić, 2004) and the ICJ (2007) ruled it genocide. On 25 July the VRS launched Operation Stupčanica 95 against Žepa and took the town, ending a siege that had lasted since 1992.",
+   "positions": {
+    "serb-east": {
+     "at": [
+      19.3153,
+      44.076299999999996
+     ]
+    },
+    "intl": {
+     "at": [
+      19.2453,
+      44.1463
+     ]
+    }
+   },
+   "date": {
+    "year": 1995,
+    "month": 5,
+    "end": {
+     "year": 1995,
+     "month": 7
+    }
+   },
+   "entities": [
+    {
+     "name": "Srebrenica massacre",
+     "wikidata": "Q170334",
+     "role": "July 1995"
+    },
+    {
+     "name": "Ratko Mladić",
+     "wikidata": "Q93167",
+     "role": "VRS commander"
+    },
+    {
+     "name": "Republika Srpska",
+     "wikidata": "Q16761250",
+     "role": "VRS operations",
+     "show": true
+    }
+   ],
+   "features": {
+    "srebrenica": {
+     "state": "captured",
+     "by": "serb"
+    },
+    "zepa": {
+     "state": "captured",
+     "by": "serb"
+    },
+    "srebrenica-massacre": {
+     "active": true
+    },
+    "route-srebrenica": {
+     "active": true,
+     "line": [
+      [
+       19.3,
+       44.02
+      ],
+      [
+       19.2953,
+       44.1063
+      ],
+      [
+       19.1324,
+       43.9535
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "storm",
+   "title": "Operation Storm and the Split Agreement",
+   "time": "July – August 1995",
+   "narrative": "The Split Agreement of 22 July between Tuđman and Izetbegović brought a joint HV-HVO offensive, Operation Summer '95, which took Glamoč and Bosansko Grahovo and isolated Knin from Republika Srpska. On 4 August the Croatian army launched Operation Storm, which effectively dissolved the Republic of Serbian Krajina. The Bosniak–Croat alliance now held the initiative and began taking much of western Bosnia from the VRS.",
+   "positions": {
+    "hv": {
+     "at": [
+      16.1994,
+      44.0409
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hv",
+     "type": "attack",
+     "path": [
+      [
+       16.8,
+       43.96
+      ],
+      [
+       16.364,
+       44.1795
+      ],
+      [
+       16.1994,
+       44.0409
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1995,
+    "month": 7,
+    "end": {
+     "year": 1995,
+     "month": 8
+    }
+   },
+   "entities": [
+    {
+     "name": "Croatia",
+     "wikidata": "Q224",
+     "role": "Operation Storm",
+     "show": true
+    },
+    {
+     "name": "Republic of Serbian Krajina",
+     "wikidata": "Q211853",
+     "role": "dissolved",
+     "show": true
+    },
+    {
+     "name": "Croatian Republic of Herzeg-Bosnia",
+     "wikidata": "Q334731",
+     "role": "allied with the ARBiH",
+     "show": true
+    }
+   ],
+   "features": {
+    "knin": {
+     "active": true,
+     "state": "captured",
+     "by": "hvo"
+    },
+    "route-summer": {
+     "active": true,
+     "line": [
+      [
+       17.0042,
+       43.8259
+      ],
+      [
+       16.6851,
+       44.0031
+      ],
+      [
+       16.364,
+       44.1795
+      ],
+      [
+       16.1994,
+       44.0409
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "deliberate-force",
+   "title": "Markale again, Deliberate Force, western Bosnia",
+   "time": "August – October 1995",
+   "narrative": "On 28 August a VRS mortar attack on the Markale market killed 43. NATO began Operation Deliberate Force on 30 August, with UNPROFOR artillery, and suspended it on 14 September for a heavy-weapons withdrawal around Sarajevo. On the ground, the HV-HVO took over 2,500 square kilometres in Operation Mistral 2, including Jajce, Šipovo and Drvar, while the ARBiH's Operation Sana took Bosanska Krupa, Bosanski Petrovac, Ključ and Sanski Most. A 60-day ceasefire began on 12 October.",
+   "positions": {
+    "hv": {
+     "at": [
+      17.2712,
+      44.3397
+     ]
+    },
+    "hvo": {
+     "at": [
+      17.1712,
+      44.2597
+     ]
+    },
+    "arbih-w": {
+     "at": [
+      16.7762,
+      44.5333
+     ]
+    },
+    "intl": {
+     "at": [
+      18.5696,
+      43.8141
+     ]
+    },
+    "serb-west": {
+     "at": [
+      17.1918,
+      44.7721
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hv",
+     "type": "attack",
+     "path": [
+      [
+       16.1994,
+       44.0409
+      ],
+      [
+       16.364,
+       44.1795
+      ],
+      [
+       16.3846,
+       44.3741
+      ],
+      [
+       17.2712,
+       44.3397
+      ]
+     ]
+    },
+    {
+     "unit": "hvo",
+     "type": "attack",
+     "path": [
+      [
+       17.2775,
+       43.9928
+      ],
+      [
+       17.0042,
+       43.8259
+      ],
+      [
+       17.1712,
+       44.2597
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "arbih-w",
+     "type": "attack",
+     "path": [
+      [
+       15.869,
+       44.8147
+      ],
+      [
+       16.1577,
+       44.8824
+      ],
+      [
+       16.7762,
+       44.5333
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "intl",
+     "type": "attack",
+     "path": [
+      [
+       19.2453,
+       44.1463
+      ],
+      [
+       18.4131,
+       43.8564
+      ],
+      [
+       18.5696,
+       43.8141
+      ]
+     ]
+    },
+    {
+     "unit": "serb-west",
+     "type": "retreat",
+     "path": [
+      [
+       17.2712,
+       44.3397
+      ],
+      [
+       17.1918,
+       44.7721
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1995,
+    "month": 8,
+    "end": {
+     "year": 1995,
+     "month": 10
+    }
+   },
+   "entities": [
+    {
+     "name": "NATO",
+     "wikidata": "Q7184",
+     "role": "Operation Deliberate Force",
+     "show": true
+    },
+    {
+     "name": "Republic of Bosnia and Herzegovina",
+     "wikidata": "Q1274468",
+     "role": "Operation Sana",
+     "show": true
+    },
+    {
+     "name": "Republika Srpska",
+     "wikidata": "Q16761250",
+     "role": "lost ground in the west",
+     "show": true
+    }
+   ],
+   "features": {
+    "jajce": {
+     "state": "captured",
+     "by": "hvo"
+    },
+    "retaken": {
+     "active": true
+    },
+    "taken-sana": {
+     "active": true
+    },
+    "route-sana": {
+     "active": true,
+     "line": [
+      [
+       15.869,
+       44.8147
+      ],
+      [
+       16.1577,
+       44.8824
+      ],
+      [
+       16.4679,
+       44.7083
+      ],
+      [
+       16.7762,
+       44.5333
+      ]
+     ]
+    },
+    "route-mistral": {
+     "active": true,
+     "line": [
+      [
+       16.364,
+       44.1795
+      ],
+      [
+       16.3846,
+       44.3741
+      ],
+      [
+       16.828,
+       44.3578
+      ],
+      [
+       17.2712,
+       44.3397
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "dayton",
+   "title": "Talks at Dayton",
+   "time": "November – December 1995",
+   "narrative": "Peace talks opened at Dayton, Ohio, on 1 November. The agreement was initialled there on 21 November and formally signed in Paris on 14 December. It kept Bosnia and Herzegovina as one sovereign state composed of two parts, the Federation of Bosnia and Herzegovina and the largely Serb-populated Republika Srpska, and a NATO-led Implementation Force of 80,000 was deployed to enforce the peace. The accords have been praised for establishing a lasting peace and criticised for creating an unduly complex system of government and for entrenching ethnic cleansing.",
+   "notes": [
+    {
+     "at": [
+      18.4131,
+      43.8564
+     ],
+     "text": "Dayton Agreement: initialled 21 Nov, signed 14 Dec",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1995,
+    "month": 11,
+    "end": {
+     "year": 1995,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Dayton Agreement",
+     "wikidata": "Q190315",
+     "role": "initialled at Dayton, Ohio"
+    },
+    {
+     "name": "Slobodan Milošević",
+     "wikidata": "Q47139",
+     "role": "Serbian president"
+    },
+    {
+     "name": "Republic of Bosnia and Herzegovina",
+     "wikidata": "Q1274468",
+     "role": "party",
+     "show": true
+    },
+    {
+     "name": "Republika Srpska",
+     "wikidata": "Q16761250",
+     "role": "party",
+     "show": true
+    },
+    {
+     "name": "NATO",
+     "wikidata": "Q7184",
+     "role": "implementation force"
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "title": "End of the siege and the war's toll",
+   "time": "1996",
+   "narrative": "The siege of Sarajevo ended on 29 February 1996, after 1,425 days. Herzeg-Bosnia was abolished in 1996, and the Office of the High Representative oversaw the civilian side of the peace agreement. The ICTY, set up by the UN in 1993, had by early 2008 convicted 45 Serbs, 12 Croats and 4 Bosniaks of war crimes connected with the war. The Research and Documentation Center's final count, in 2012, was 101,040 dead or missing, and the UNHCR stated that more than 2.2 million people had fled their homes, at the time the largest displacement in Europe since the Second World War. Whether the war was a civil war or a war of aggression by Serbia and Croatia remains debated.",
+   "date": {
+    "year": 1996,
+    "month": 2,
+    "end": {
+     "year": 1996,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Siege of Sarajevo",
+     "wikidata": "Q175653",
+     "role": "ended 29 February 1996"
+    },
+    {
+     "name": "Republic of Bosnia and Herzegovina",
+     "wikidata": "Q1274468",
+     "role": "state continued"
+    },
+    {
+     "name": "Republika Srpska",
+     "wikidata": "Q16761250",
+     "role": "entity of the state"
+    }
+   ],
+   "features": {
+    "siege-sarajevo": {
+     "state": "recovered"
+    },
+    "sarajevo": {
+     "state": "recovered"
+    }
+   }
+  }
+ ]
+}

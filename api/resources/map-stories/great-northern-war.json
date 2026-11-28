@@ -1,0 +1,8135 @@
+{
+ "schema": 3,
+ "slug": "great-northern-war",
+ "kind": "war",
+ "entity": {
+  "name": "Great Northern War",
+  "wikidata": "Q151616"
+ },
+ "title": "Great Northern War, 1700-1721",
+ "date_label": "1700-1721",
+ "year": 1700,
+ "period": {
+  "start": {
+   "year": 1700,
+   "month": 2
+  },
+  "end": {
+   "year": 1721,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   22.0,
+   57.5
+  ],
+  "zoom": 3.9
+ },
+ "intro": "In 1700 Denmark-Norway, Saxony-Poland and Russia attacked the Swedish Empire, counting on its young king, Charles XII, being easy prey. He was not: he forced Denmark out within months, destroyed\n        the Russian army at Narva and spent six years overthrowing Augustus II. His invasion of Russia then bled his army white, and at Poltava in 1709 and Perevolochna three days\n        later the Swedish field army was lost. The coalition re-formed. Russia took the Baltic provinces and Finland, the Swedish king fell at Fredriksten in 1718, Russian galleys burned the Swedish\n        coast, and the Peace of Nystad in 1721 made Russia the Baltic's leading power.",
+ "outcome": "Anti-Swedish coalition victory: Russia gained Estonia, Livonia and Ingria at Nystad; Hanover and Prussia took Swedish lands in Germany.",
+ "uncertainty": "All of Charles XII's routes, the 1700 Baltic crossing, the flight to Bender, the ride home and the Russian galley tracks are reconstructed from the\n        sources' place names and marked conjectural. Perevolochna's exact spot, Baturyn, Staket and every shaded region (Ingria, Scania, Livonia and Estonia, Finland, the raided coast) are approximate.\n        Dates are new style, except Charles XII's death, given as 30 November 1718 old style, and Nystad, given in both styles.\n        Lesnaya is 9 October in its article, while Wikidata gives 28 September, eleven days earlier; Gangut is 27 July old style,\n        7 August new.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Sweden and allies, Charles's marches (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Russia and the coalition",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Land taken (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#111827",
+   "label": "Battle or treaty site",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Great Northern War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Northern_War",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Poltava - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Poltava",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "sw",
+   "name": "Sweden and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Swedish Empire",
+    "wikidata": "Q215443"
+   }
+  },
+  {
+   "id": "co",
+   "name": "Anti-Swedish coalition",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Tsardom of Russia",
+    "wikidata": "Q186096"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "charles",
+   "side": "sw",
+   "kind": "army",
+   "label": "Charles XII's army"
+  },
+  {
+   "id": "party",
+   "side": "sw",
+   "kind": "group",
+   "label": "Charles XII and his escort"
+  },
+  {
+   "id": "lewen",
+   "side": "sw",
+   "kind": "army",
+   "label": "Lewenhaupt's corps"
+  },
+  {
+   "id": "mazepa",
+   "side": "sw",
+   "kind": "group",
+   "label": "Mazepa's Cossacks"
+  },
+  {
+   "id": "stenbock",
+   "side": "sw",
+   "kind": "army",
+   "label": "Stenbock's army"
+  },
+  {
+   "id": "sw-fleet",
+   "side": "sw",
+   "kind": "fleet",
+   "label": "Swedish fleet"
+  },
+  {
+   "id": "dk-army",
+   "side": "co",
+   "kind": "army",
+   "label": "Danish army"
+  },
+  {
+   "id": "saxon",
+   "side": "co",
+   "kind": "army",
+   "label": "Saxon-Polish army"
+  },
+  {
+   "id": "ru-main",
+   "side": "co",
+   "kind": "army",
+   "label": "Peter's army"
+  },
+  {
+   "id": "ru-galleys",
+   "side": "co",
+   "kind": "fleet",
+   "label": "Russian galley fleet"
+  }
+ ],
+ "features": [
+  {
+   "id": "cph",
+   "kind": "port",
+   "label": "Copenhagen",
+   "at": [
+    12.57,
+    55.687
+   ],
+   "active": false,
+   "entity": {
+    "name": "Copenhagen",
+    "wikidata": "Q1748"
+   }
+  },
+  {
+   "id": "stockholm",
+   "kind": "port",
+   "label": "Stockholm",
+   "at": [
+    18.069,
+    59.329
+   ],
+   "active": false,
+   "entity": {
+    "name": "Stockholm",
+    "wikidata": "Q1754"
+   }
+  },
+  {
+   "id": "tonning",
+   "kind": "town",
+   "label": "Tonning",
+   "at": [
+    8.944,
+    54.319
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tonning"
+   }
+  },
+  {
+   "id": "riga",
+   "kind": "port",
+   "label": "Riga",
+   "at": [
+    24.105,
+    56.949
+   ],
+   "active": false,
+   "entity": {
+    "name": "Riga"
+   }
+  },
+  {
+   "id": "tallinn",
+   "kind": "port",
+   "label": "Tallinn",
+   "at": [
+    24.757,
+    59.437
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tallinn"
+   }
+  },
+  {
+   "id": "warsaw",
+   "kind": "city",
+   "label": "Warsaw",
+   "at": [
+    21.01,
+    52.232
+   ],
+   "active": false,
+   "entity": {
+    "name": "Warsaw"
+   }
+  },
+  {
+   "id": "grodno",
+   "kind": "town",
+   "label": "Grodno",
+   "at": [
+    23.834,
+    53.683
+   ],
+   "active": false,
+   "entity": {
+    "name": "Grodno"
+   }
+  },
+  {
+   "id": "pultusk",
+   "kind": "town",
+   "label": "Pultusk",
+   "at": [
+    21.084,
+    52.705
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pultusk"
+   }
+  },
+  {
+   "id": "kliszow",
+   "kind": "village",
+   "label": "Kliszow",
+   "at": [
+    20.52,
+    50.62
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kliszow"
+   }
+  },
+  {
+   "id": "altranstadt",
+   "kind": "village",
+   "label": "Altranstadt",
+   "at": [
+    12.174,
+    51.314
+   ],
+   "active": false,
+   "entity": {
+    "name": "Altranstadt"
+   }
+  },
+  {
+   "id": "schluss",
+   "kind": "town",
+   "label": "Noteborg",
+   "at": [
+    31.035,
+    59.945
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shlisselburg"
+   }
+  },
+  {
+   "id": "stpete",
+   "kind": "port",
+   "label": "Saint Petersburg",
+   "at": [
+    30.316,
+    59.939
+   ],
+   "active": false,
+   "entity": {
+    "name": "Saint Petersburg"
+   }
+  },
+  {
+   "id": "kron",
+   "kind": "port",
+   "label": "Kronstadt",
+   "at": [
+    29.775,
+    59.991
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kronstadt"
+   }
+  },
+  {
+   "id": "narva-c",
+   "kind": "town",
+   "label": "Narva",
+   "at": [
+    28.19,
+    59.38
+   ],
+   "active": false,
+   "entity": {
+    "name": "Narva"
+   }
+  },
+  {
+   "id": "smolensk",
+   "kind": "city",
+   "label": "Smolensk",
+   "at": [
+    32.047,
+    54.779
+   ],
+   "active": false,
+   "entity": {
+    "name": "Smolensk"
+   }
+  },
+  {
+   "id": "baturyn",
+   "kind": "town",
+   "label": "Baturyn",
+   "at": [
+    32.33,
+    51.34
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Baturyn"
+   }
+  },
+  {
+   "id": "bender",
+   "kind": "town",
+   "label": "Bender",
+   "at": [
+    29.482,
+    46.822
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bender"
+   }
+  },
+  {
+   "id": "stralsund",
+   "kind": "port",
+   "label": "Stralsund",
+   "at": [
+    13.082,
+    54.31
+   ],
+   "active": false,
+   "entity": {
+    "name": "Stralsund"
+   }
+  },
+  {
+   "id": "wismar",
+   "kind": "port",
+   "label": "Wismar",
+   "at": [
+    11.465,
+    53.891
+   ],
+   "active": false,
+   "entity": {
+    "name": "Wismar"
+   }
+  },
+  {
+   "id": "vyborg",
+   "kind": "town",
+   "label": "Viborg",
+   "at": [
+    28.744,
+    60.709
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vyborg"
+   }
+  },
+  {
+   "id": "helsinki",
+   "kind": "port",
+   "label": "Helsingfors",
+   "at": [
+    24.944,
+    60.167
+   ],
+   "active": false,
+   "entity": {
+    "name": "Helsinki"
+   }
+  },
+  {
+   "id": "staket",
+   "kind": "village",
+   "label": "Staket",
+   "at": [
+    17.795,
+    59.472
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Staket"
+   }
+  },
+  {
+   "id": "narva",
+   "kind": "site",
+   "label": "Battle of Narva, 1700",
+   "at": [
+    28.18,
+    59.375
+   ],
+   "entity": {
+    "name": "Battle of Narva (1700)",
+    "wikidata": "Q155726"
+   },
+   "active": false
+  },
+  {
+   "id": "fraustadt",
+   "kind": "site",
+   "label": "Fraustadt, 1706",
+   "at": [
+    16.317,
+    51.8
+   ],
+   "entity": {
+    "name": "Battle of Fraustadt",
+    "wikidata": "Q694068"
+   },
+   "active": false
+  },
+  {
+   "id": "holowczyn",
+   "kind": "site",
+   "label": "Holowczyn, 1708",
+   "at": [
+    28.913,
+    54.058
+   ],
+   "entity": {
+    "name": "Battle of Holowczyn",
+    "wikidata": "Q663359"
+   },
+   "active": false
+  },
+  {
+   "id": "lesnaya",
+   "kind": "site",
+   "label": "Lesnaya, 1708",
+   "at": [
+    30.915,
+    53.542
+   ],
+   "entity": {
+    "name": "Battle of Lesnaya",
+    "wikidata": "Q166015"
+   },
+   "active": false
+  },
+  {
+   "id": "poltava",
+   "kind": "site",
+   "label": "Battle of Poltava, 1709",
+   "at": [
+    34.553,
+    49.631
+   ],
+   "entity": {
+    "name": "Battle of Poltava",
+    "wikidata": "Q152486"
+   },
+   "active": false
+  },
+  {
+   "id": "perev",
+   "kind": "site",
+   "label": "Perevolochna, 1709",
+   "at": [
+    34.5,
+    49.0
+   ],
+   "entity": {
+    "name": "Perevolochna"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "helsingborg",
+   "kind": "site",
+   "label": "Helsingborg, 1710",
+   "at": [
+    12.72,
+    56.078
+   ],
+   "entity": {
+    "name": "Battle of Helsingborg",
+    "wikidata": "Q705409"
+   },
+   "active": false
+  },
+  {
+   "id": "gadebusch",
+   "kind": "site",
+   "label": "Gadebusch, 1712",
+   "at": [
+    11.112,
+    53.672
+   ],
+   "entity": {
+    "name": "Battle of Gadebusch",
+    "wikidata": "Q708866"
+   },
+   "active": false
+  },
+  {
+   "id": "napue",
+   "kind": "site",
+   "label": "Napue, 1714",
+   "at": [
+    22.317,
+    63.0
+   ],
+   "entity": {
+    "name": "Battle of Napue",
+    "wikidata": "Q694122"
+   },
+   "active": false
+  },
+  {
+   "id": "gangut",
+   "kind": "site",
+   "label": "Gangut, 1714",
+   "at": [
+    23.082,
+    59.937
+   ],
+   "entity": {
+    "name": "Battle of Gangut",
+    "wikidata": "Q681712"
+   },
+   "active": false
+  },
+  {
+   "id": "fredriksten",
+   "kind": "site",
+   "label": "Fredriksten, 1718",
+   "at": [
+    11.396,
+    59.12
+   ],
+   "entity": {
+    "name": "Siege of Fredriksten",
+    "wikidata": "Q2815407"
+   },
+   "active": false
+  },
+  {
+   "id": "grengam",
+   "kind": "site",
+   "label": "Grengam, 1720",
+   "at": [
+    20.3,
+    60.0
+   ],
+   "entity": {
+    "name": "Battle of Grengam",
+    "wikidata": "Q338370"
+   },
+   "active": false
+  },
+  {
+   "id": "frederiksborg",
+   "kind": "site",
+   "label": "Frederiksborg, 1720",
+   "at": [
+    12.301,
+    55.935
+   ],
+   "entity": {
+    "name": "Treaty of Frederiksborg",
+    "wikidata": "Q699753"
+   },
+   "active": false
+  },
+  {
+   "id": "nystad",
+   "kind": "site",
+   "label": "Nystad, 1721",
+   "at": [
+    21.409,
+    60.802
+   ],
+   "entity": {
+    "name": "Treaty of Nystad",
+    "wikidata": "Q153286"
+   },
+   "active": false
+  },
+  {
+   "id": "r-charles",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Charles XII's march, 1700-1709",
+   "line": [
+    [
+     15.586,
+     56.162
+    ],
+    [
+     15.2,
+     55.6
+    ],
+    [
+     14.5,
+     55.35
+    ],
+    [
+     12.95,
+     55.3
+    ],
+    [
+     12.72,
+     55.5
+    ],
+    [
+     12.68,
+     55.78
+    ],
+    [
+     12.531,
+     55.962
+    ],
+    [
+     12.68,
+     55.78
+    ],
+    [
+     12.72,
+     55.5
+    ],
+    [
+     12.95,
+     55.3
+    ],
+    [
+     14.5,
+     55.35
+    ],
+    [
+     15.2,
+     55.6
+    ],
+    [
+     15.9969,
+     55.7526
+    ],
+    [
+     16.8,
+     55.9
+    ],
+    [
+     17.7843,
+     56.208
+    ],
+    [
+     18.7843,
+     56.5081
+    ],
+    [
+     19.8,
+     56.8
+    ],
+    [
+     20.835,
+     57.3294
+    ],
+    [
+     21.9,
+     57.85
+    ],
+    [
+     22.747,
+     57.9778
+    ],
+    [
+     23.6,
+     58.1
+    ],
+    [
+     24.5,
+     58.3
+    ],
+    [
+     24.5,
+     58.3
+    ],
+    [
+     24.9952,
+     58.4686
+    ],
+    [
+     25.4952,
+     58.6353
+    ],
+    [
+     26.0,
+     58.8
+    ],
+    [
+     26.5381,
+     58.9472
+    ],
+    [
+     27.0809,
+     59.0921
+    ],
+    [
+     27.6282,
+     59.2347
+    ],
+    [
+     28.18,
+     59.375
+    ],
+    [
+     27.8021,
+     59.1328
+    ],
+    [
+     27.4296,
+     58.8896
+    ],
+    [
+     27.0622,
+     58.6453
+    ],
+    [
+     26.7,
+     58.4
+    ],
+    [
+     26.3179,
+     58.1767
+    ],
+    [
+     25.9406,
+     57.9522
+    ],
+    [
+     25.568,
+     57.7266
+    ],
+    [
+     25.2,
+     57.5
+    ],
+    [
+     24.8314,
+     57.3174
+    ],
+    [
+     24.4664,
+     57.1337
+    ],
+    [
+     24.105,
+     56.949
+    ],
+    [
+     23.7331,
+     56.7671
+    ],
+    [
+     23.3648,
+     56.5841
+    ],
+    [
+     23.0,
+     56.4
+    ],
+    [
+     22.8967,
+     56.0802
+    ],
+    [
+     22.7951,
+     55.7602
+    ],
+    [
+     22.6951,
+     55.4402
+    ],
+    [
+     22.5968,
+     55.1202
+    ],
+    [
+     22.5,
+     54.8
+    ],
+    [
+     22.2945,
+     54.5207
+    ],
+    [
+     22.0919,
+     54.241
+    ],
+    [
+     21.8919,
+     53.961
+    ],
+    [
+     21.6947,
+     53.6807
+    ],
+    [
+     21.5,
+     53.4
+    ],
+    [
+     21.375,
+     53.1082
+    ],
+    [
+     21.2517,
+     52.8163
+    ],
+    [
+     21.1301,
+     52.5242
+    ],
+    [
+     21.01,
+     52.232
+    ],
+    [
+     20.9392,
+     51.988
+    ],
+    [
+     20.8692,
+     51.744
+    ],
+    [
+     20.8,
+     51.5
+    ],
+    [
+     20.7055,
+     51.2067
+    ],
+    [
+     20.6122,
+     50.9134
+    ],
+    [
+     20.52,
+     50.62
+    ],
+    [
+     20.6153,
+     50.9426
+    ],
+    [
+     20.7119,
+     51.265
+    ],
+    [
+     20.8098,
+     51.5874
+    ],
+    [
+     20.9092,
+     51.9098
+    ],
+    [
+     21.01,
+     52.232
+    ],
+    [
+     21.0468,
+     52.4685
+    ],
+    [
+     21.084,
+     52.705
+    ],
+    [
+     21.5524,
+     52.8719
+    ],
+    [
+     22.0244,
+     53.0369
+    ],
+    [
+     22.5,
+     53.2
+    ],
+    [
+     22.9413,
+     53.3626
+    ],
+    [
+     23.386,
+     53.5237
+    ],
+    [
+     23.834,
+     53.683
+    ],
+    [
+     23.3577,
+     53.4701
+    ],
+    [
+     22.8863,
+     53.2553
+    ],
+    [
+     22.4195,
+     53.0387
+    ],
+    [
+     21.9574,
+     52.8202
+    ],
+    [
+     21.5,
+     52.6
+    ],
+    [
+     20.9953,
+     52.522
+    ],
+    [
+     20.4925,
+     52.4418
+    ],
+    [
+     19.9915,
+     52.3595
+    ],
+    [
+     19.4924,
+     52.2751
+    ],
+    [
+     18.9952,
+     52.1886
+    ],
+    [
+     18.5,
+     52.1
+    ],
+    [
+     17.9515,
+     52.0288
+    ],
+    [
+     17.4048,
+     51.955
+    ],
+    [
+     16.86,
+     51.8788
+    ],
+    [
+     16.317,
+     51.8
+    ],
+    [
+     15.8605,
+     51.7276
+    ],
+    [
+     15.4055,
+     51.6535
+    ],
+    [
+     14.952,
+     51.5776
+    ],
+    [
+     14.5,
+     51.5
+    ],
+    [
+     14.0333,
+     51.4665
+    ],
+    [
+     13.5673,
+     51.4311
+    ],
+    [
+     13.1021,
+     51.3939
+    ],
+    [
+     12.6377,
+     51.3549
+    ],
+    [
+     12.174,
+     51.314
+    ],
+    [
+     12.6377,
+     51.3549
+    ],
+    [
+     13.1021,
+     51.3939
+    ],
+    [
+     13.5673,
+     51.4311
+    ],
+    [
+     14.0333,
+     51.4665
+    ],
+    [
+     14.5,
+     51.5
+    ],
+    [
+     14.952,
+     51.5776
+    ],
+    [
+     15.4055,
+     51.6535
+    ],
+    [
+     15.8605,
+     51.7276
+    ],
+    [
+     16.317,
+     51.8
+    ],
+    [
+     16.86,
+     51.8788
+    ],
+    [
+     17.4048,
+     51.955
+    ],
+    [
+     17.9515,
+     52.0288
+    ],
+    [
+     18.5,
+     52.1
+    ],
+    [
+     19.0008,
+     52.1307
+    ],
+    [
+     19.5022,
+     52.1592
+    ],
+    [
+     20.0042,
+     52.1856
+    ],
+    [
+     20.5069,
+     52.2099
+    ],
+    [
+     21.01,
+     52.232
+    ],
+    [
+     21.4019,
+     52.4433
+    ],
+    [
+     21.7976,
+     52.6533
+    ],
+    [
+     22.1971,
+     52.862
+    ],
+    [
+     22.6005,
+     53.0694
+    ],
+    [
+     23.0077,
+     53.2753
+    ],
+    [
+     23.4189,
+     53.4799
+    ],
+    [
+     23.834,
+     53.683
+    ],
+    [
+     24.3639,
+     53.7511
+    ],
+    [
+     24.8955,
+     53.8169
+    ],
+    [
+     25.4288,
+     53.8803
+    ],
+    [
+     25.9636,
+     53.9413
+    ],
+    [
+     26.5,
+     54.0
+    ],
+    [
+     27.1026,
+     54.019
+    ],
+    [
+     27.7057,
+     54.035
+    ],
+    [
+     28.3092,
+     54.048
+    ],
+    [
+     28.913,
+     54.058
+    ],
+    [
+     29.3765,
+     54.0071
+    ],
+    [
+     29.8388,
+     53.9544
+    ],
+    [
+     30.3,
+     53.9
+    ],
+    [
+     30.6267,
+     53.6817
+    ],
+    [
+     30.9499,
+     53.4626
+    ],
+    [
+     31.2699,
+     53.2426
+    ],
+    [
+     31.5866,
+     53.0217
+    ],
+    [
+     31.9,
+     52.8
+    ],
+    [
+     32.1365,
+     52.5005
+    ],
+    [
+     32.3698,
+     52.2005
+    ],
+    [
+     32.6,
+     51.9
+    ],
+    [
+     32.8364,
+     51.6005
+    ],
+    [
+     33.0697,
+     51.3005
+    ],
+    [
+     33.3,
+     51.0
+    ],
+    [
+     33.4004,
+     50.8
+    ],
+    [
+     33.5,
+     50.6
+    ],
+    [
+     33.7353,
+     50.4005
+    ],
+    [
+     33.9686,
+     50.2005
+    ],
+    [
+     34.2,
+     50.0
+    ],
+    [
+     34.3255,
+     49.8001
+    ],
+    [
+     34.45,
+     49.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sw"
+  },
+  {
+   "id": "r-lewen",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Lewenhaupt's column, 1708",
+   "line": [
+    [
+     23.72,
+     56.652
+    ],
+    [
+     24.2859,
+     56.4866
+    ],
+    [
+     24.8468,
+     56.3187
+    ],
+    [
+     25.4028,
+     56.1483
+    ],
+    [
+     25.9539,
+     55.9753
+    ],
+    [
+     26.5,
+     55.8
+    ],
+    [
+     26.9712,
+     55.5635
+    ],
+    [
+     27.4367,
+     55.3252
+    ],
+    [
+     27.8966,
+     55.0852
+    ],
+    [
+     28.351,
+     54.8434
+    ],
+    [
+     28.8,
+     54.6
+    ],
+    [
+     29.2317,
+     54.3914
+    ],
+    [
+     29.659,
+     54.1813
+    ],
+    [
+     30.0819,
+     53.9696
+    ],
+    [
+     30.5006,
+     53.7565
+    ],
+    [
+     30.915,
+     53.542
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sw"
+  },
+  {
+   "id": "r-flight",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Flight to the Ottoman border, 1709",
+   "line": [
+    [
+     34.45,
+     49.6
+    ],
+    [
+     34.4752,
+     49.3
+    ],
+    [
+     34.5,
+     49.0
+    ],
+    [
+     34.0924,
+     48.7628
+    ],
+    [
+     33.6887,
+     48.5242
+    ],
+    [
+     33.2887,
+     48.2841
+    ],
+    [
+     32.8925,
+     48.0427
+    ],
+    [
+     32.5,
+     47.8
+    ],
+    [
+     32.0714,
+     47.6524
+    ],
+    [
+     31.6451,
+     47.5031
+    ],
+    [
+     31.2214,
+     47.3523
+    ],
+    [
+     30.8,
+     47.2
+    ],
+    [
+     30.3586,
+     47.0757
+    ],
+    [
+     29.9193,
+     46.9497
+    ],
+    [
+     29.482,
+     46.822
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sw"
+  },
+  {
+   "id": "r-home",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Charles's ride home, 1714",
+   "line": [
+    [
+     29.482,
+     46.822
+    ],
+    [
+     28.9857,
+     46.8404
+    ],
+    [
+     28.489,
+     46.8566
+    ],
+    [
+     27.9921,
+     46.8707
+    ],
+    [
+     27.4949,
+     46.8826
+    ],
+    [
+     26.9975,
+     46.8924
+    ],
+    [
+     26.5,
+     46.9
+    ],
+    [
+     25.9972,
+     46.8033
+    ],
+    [
+     25.4963,
+     46.7044
+    ],
+    [
+     24.9972,
+     46.6033
+    ],
+    [
+     24.5,
+     46.5
+    ],
+    [
+     24.079,
+     46.6619
+    ],
+    [
+     23.6555,
+     46.8222
+    ],
+    [
+     23.2294,
+     46.981
+    ],
+    [
+     22.8009,
+     47.1382
+    ],
+    [
+     22.3698,
+     47.2938
+    ],
+    [
+     21.9362,
+     47.4477
+    ],
+    [
+     21.5,
+     47.6
+    ],
+    [
+     21.0039,
+     47.7043
+    ],
+    [
+     20.5058,
+     47.8065
+    ],
+    [
+     20.0058,
+     47.9065
+    ],
+    [
+     19.5038,
+     48.0044
+    ],
+    [
+     19.0,
+     48.1
+    ],
+    [
+     18.4809,
+     48.1247
+    ],
+    [
+     17.9612,
+     48.147
+    ],
+    [
+     17.4412,
+     48.167
+    ],
+    [
+     16.9208,
+     48.1847
+    ],
+    [
+     16.4,
+     48.2
+    ],
+    [
+     16.0489,
+     48.4289
+    ],
+    [
+     15.6946,
+     48.6567
+    ],
+    [
+     15.3371,
+     48.8835
+    ],
+    [
+     14.9763,
+     49.1091
+    ],
+    [
+     14.6123,
+     49.3336
+    ],
+    [
+     14.2449,
+     49.5569
+    ],
+    [
+     13.8741,
+     49.779
+    ],
+    [
+     13.5,
+     50.0
+    ],
+    [
+     13.4177,
+     50.3145
+    ],
+    [
+     13.3343,
+     50.6289
+    ],
+    [
+     13.2498,
+     50.9432
+    ],
+    [
+     13.1642,
+     51.2575
+    ],
+    [
+     13.0773,
+     51.5717
+    ],
+    [
+     12.9893,
+     51.8859
+    ],
+    [
+     12.9,
+     52.2
+    ],
+    [
+     12.9291,
+     52.5517
+    ],
+    [
+     12.9587,
+     52.9034
+    ],
+    [
+     12.9888,
+     53.255
+    ],
+    [
+     13.0193,
+     53.6067
+    ],
+    [
+     13.0504,
+     53.9584
+    ],
+    [
+     13.082,
+     54.31
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sw"
+  },
+  {
+   "id": "r-galleys",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Russian galley routes, 1713-1719",
+   "line": [
+    [
+     29.775,
+     59.991
+    ],
+    [
+     28.3877,
+     60.0028
+    ],
+    [
+     27.0,
+     60.0
+    ],
+    [
+     25.9746,
+     60.0875
+    ],
+    [
+     24.944,
+     60.167
+    ],
+    [
+     24.0,
+     59.8
+    ],
+    [
+     23.082,
+     59.937
+    ],
+    [
+     21.3,
+     59.9
+    ],
+    [
+     20.0,
+     60.2
+    ],
+    [
+     19.6,
+     59.8
+    ],
+    [
+     19.2,
+     59.45
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "co"
+  },
+  {
+   "id": "ingria",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Ingria taken, 1703",
+   "area": [
+    [
+     28.1899,
+     59.2672
+    ],
+    [
+     28.0722,
+     59.2821
+    ],
+    [
+     27.9898,
+     59.3276
+    ],
+    [
+     27.9698,
+     59.3887
+    ],
+    [
+     28.0192,
+     59.4454
+    ],
+    [
+     29.678,
+     60.0874
+    ],
+    [
+     29.7887,
+     60.0987
+    ],
+    [
+     31.0528,
+     60.0525
+    ],
+    [
+     31.1657,
+     60.0309
+    ],
+    [
+     31.2373,
+     59.9823
+    ],
+    [
+     31.2455,
+     59.922
+    ],
+    [
+     31.1566,
+     59.856
+    ],
+    [
+     29.5872,
+     59.3017
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "co"
+  },
+  {
+   "id": "scania",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Danish occupation of Scania, 1709-10",
+   "area": [
+    [
+     13.2929,
+     55.6575
+    ],
+    [
+     13.0444,
+     55.5326
+    ],
+    [
+     12.9704,
+     55.53
+    ],
+    [
+     12.9064,
+     55.5513
+    ],
+    [
+     12.8804,
+     55.5754
+    ],
+    [
+     12.6129,
+     55.989
+    ],
+    [
+     12.6238,
+     56.0309
+    ],
+    [
+     12.6984,
+     56.0681
+    ],
+    [
+     12.7743,
+     56.0693
+    ],
+    [
+     12.8383,
+     56.0465
+    ],
+    [
+     13.3114,
+     55.7224
+    ],
+    [
+     13.3174,
+     55.6954
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "co"
+  },
+  {
+   "id": "ru-baltic",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Livonia and Estonia, 1710",
+   "area": [
+    [
+     24.2567,
+     56.8798
+    ],
+    [
+     24.1596,
+     56.8453
+    ],
+    [
+     24.0439,
+     56.8464
+    ],
+    [
+     23.9282,
+     56.9007
+    ],
+    [
+     23.9088,
+     56.9631
+    ],
+    [
+     24.5468,
+     59.4521
+    ],
+    [
+     24.6026,
+     59.5111
+    ],
+    [
+     24.7591,
+     59.5449
+    ],
+    [
+     28.193,
+     59.4827
+    ],
+    [
+     28.3347,
+     59.4488
+    ],
+    [
+     28.3918,
+     59.3748
+    ],
+    [
+     28.3338,
+     59.3009
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "co"
+  },
+  {
+   "id": "fin-occ",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Russian-occupied Finland, 1714",
+   "area": [
+    [
+     25.01,
+     60.0642
+    ],
+    [
+     24.8945,
+     60.0619
+    ],
+    [
+     22.2288,
+     60.344
+    ],
+    [
+     22.0867,
+     60.3912
+    ],
+    [
+     22.0569,
+     60.4746
+    ],
+    [
+     22.1229,
+     60.53
+    ],
+    [
+     22.2415,
+     60.557
+    ],
+    [
+     28.7369,
+     60.8168
+    ],
+    [
+     28.8942,
+     60.7881
+    ],
+    [
+     28.9585,
+     60.7344
+    ],
+    [
+     28.9329,
+     60.6535
+    ],
+    [
+     28.7989,
+     60.6045
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "co"
+  },
+  {
+   "id": "raid-coast",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Coast raided in 1719",
+   "area": [
+    [
+     17.1264,
+     58.6885
+    ],
+    [
+     17.0058,
+     58.6601
+    ],
+    [
+     16.8818,
+     58.6842
+    ],
+    [
+     16.8268,
+     58.7469
+    ],
+    [
+     16.8525,
+     58.7973
+    ],
+    [
+     17.9419,
+     59.3914
+    ],
+    [
+     18.0315,
+     59.4169
+    ],
+    [
+     18.1645,
+     59.4046
+    ],
+    [
+     18.2414,
+     59.348
+    ],
+    [
+     18.2171,
+     59.2803
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "co"
+  }
+ ],
+ "steps": [
+  {
+   "id": "denmark-narva",
+   "title": "Copenhagen and Narva",
+   "time": "1700",
+   "narrative": "Three rulers struck Sweden in 1700: a Danish army besieged Tonning in Swedish-allied Holstein-Gottorp in March, Augustus II's forces advanced through Livonia and besieged Riga, and Peter's army laid siege to Narva in October. Charles XII answered first in the west. With an Anglo-Dutch fleet in support, the Swedes slipped past the Danish blockade of the Sound, shelled Copenhagen from 20 to 26 July and landed at Humlebaek. Denmark made peace at Travendal in August. Charles then crossed the Baltic and, on 30 November, routed the besieging Russians before Narva.",
+   "positions": {
+    "dk-army": {
+     "at": [
+      8.944,
+      54.319
+     ],
+     "state": "hidden"
+    },
+    "saxon": {
+     "at": [
+      24.105,
+      56.949
+     ]
+    },
+    "sw-fleet": {
+     "at": [
+      12.531,
+      55.962
+     ]
+    },
+    "charles": {
+     "at": [
+      28.18,
+      59.375
+     ]
+    },
+    "ru-main": {
+     "at": [
+      28.18,
+      59.375
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sw-fleet",
+     "type": "sail",
+     "path": [
+      [
+       15.586,
+       56.162
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.531,
+       55.962
+      ]
+     ]
+    },
+    {
+     "unit": "charles",
+     "type": "sail",
+     "path": [
+      [
+       15.586,
+       56.162
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.531,
+       55.962
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       16.8,
+       55.9
+      ],
+      [
+       19.8,
+       56.8
+      ],
+      [
+       21.9,
+       57.85
+      ],
+      [
+       23.6,
+       58.1
+      ],
+      [
+       24.5,
+       58.3
+      ],
+      [
+       24.5,
+       58.3
+      ],
+      [
+       26.0,
+       58.8
+      ],
+      [
+       28.18,
+       59.375
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.97,
+      55.837
+     ],
+     "text": "Bombardment of Copenhagen, 20-26 July",
+     "kind": "event"
+    },
+    {
+     "at": [
+      28.68,
+      59.675
+     ],
+     "text": "Narva, 30 Nov: Russian army routed",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1700,
+    "month": 2,
+    "end": {
+     "year": 1700,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     19.0,
+     57.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "attacked on three fronts",
+     "show": true
+    },
+    {
+     "name": "Denmark-Norway",
+     "wikidata": "Q62651",
+     "role": "besieged Tonning, left the war",
+     "show": true
+    },
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "besieged Narva",
+     "show": true
+    },
+    {
+     "name": "Electorate of Saxony",
+     "wikidata": "Q156199",
+     "role": "besieged Riga"
+    },
+    {
+     "name": "Charles XII of Sweden",
+     "wikidata": "Q52934",
+     "role": "Swedish king"
+    },
+    {
+     "name": "Battle of Narva (1700)",
+     "wikidata": "Q155726",
+     "role": "decisive Swedish victory"
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "wikidata": "Q172107"
+    }
+   ],
+   "features": {
+    "cph": {
+     "active": true
+    },
+    "tonning": {
+     "active": true
+    },
+    "riga": {
+     "active": true
+    },
+    "narva": {
+     "active": true
+    },
+    "r-charles": {
+     "active": true,
+     "line": [
+      [
+       15.586,
+       56.162
+      ],
+      [
+       15.3916,
+       55.8812
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.531,
+       55.962
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       15.7306,
+       55.7023
+      ],
+      [
+       16.2639,
+       55.8023
+      ],
+      [
+       16.8,
+       55.9
+      ],
+      [
+       17.2902,
+       56.055
+      ],
+      [
+       17.7843,
+       56.208
+      ],
+      [
+       18.2823,
+       56.3591
+      ],
+      [
+       18.7843,
+       56.5081
+      ],
+      [
+       19.2902,
+       56.6551
+      ],
+      [
+       19.8,
+       56.8
+      ],
+      [
+       20.2105,
+       57.0128
+      ],
+      [
+       20.6256,
+       57.2242
+      ],
+      [
+       21.0456,
+       57.4342
+      ],
+      [
+       21.4703,
+       57.6428
+      ],
+      [
+       21.9,
+       57.85
+      ],
+      [
+       22.464,
+       57.9358
+      ],
+      [
+       23.0307,
+       58.0192
+      ],
+      [
+       23.6,
+       58.1
+      ],
+      [
+       24.0487,
+       58.2008
+      ],
+      [
+       24.5,
+       58.3
+      ],
+      [
+       24.9952,
+       58.4686
+      ],
+      [
+       25.4952,
+       58.6353
+      ],
+      [
+       26.0,
+       58.8
+      ],
+      [
+       26.5381,
+       58.9472
+      ],
+      [
+       27.0809,
+       59.0921
+      ],
+      [
+       27.6282,
+       59.2347
+      ],
+      [
+       28.18,
+       59.375
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "poland1",
+   "title": "The Duna and Warsaw",
+   "time": "1701-1702",
+   "narrative": "With Russia beaten back, Charles turned on Augustus II. In 1701 his army crossed the Duna near Riga against Saxon and Russian forces, and it then occupied the Duchy of Courland. Ignoring Polish offers to negotiate, Charles marched into the Commonwealth, entered Warsaw in 1702 and beat the Saxon-Polish army at Kliszow the same year. Augustus held the Saxon base and the war settled into a long chase in which a clean decision stayed out of reach.",
+   "positions": {
+    "charles": {
+     "at": [
+      20.52,
+      50.62
+     ]
+    },
+    "saxon": {
+     "at": [
+      20.6,
+      50.75
+     ]
+    },
+    "ru-main": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "charles",
+     "type": "march",
+     "path": [
+      [
+       28.18,
+       59.375
+      ],
+      [
+       26.7,
+       58.4
+      ],
+      [
+       25.2,
+       57.5
+      ],
+      [
+       24.105,
+       56.949
+      ],
+      [
+       24.105,
+       56.949
+      ],
+      [
+       23.0,
+       56.4
+      ],
+      [
+       22.5,
+       54.8
+      ],
+      [
+       21.5,
+       53.4
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       20.8,
+       51.5
+      ],
+      [
+       20.52,
+       50.62
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "saxon",
+     "type": "retreat",
+     "path": [
+      [
+       24.105,
+       56.949
+      ],
+      [
+       22.5,
+       54.8
+      ],
+      [
+       21.0,
+       52.4
+      ],
+      [
+       20.6,
+       50.75
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.92,
+      50.77
+     ],
+     "text": "Kliszow, 1702",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1701,
+    "end": {
+     "year": 1702,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     23.0,
+     54.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "occupied Courland and Warsaw",
+     "show": true
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "wikidata": "Q172107",
+     "role": "formally neutral at first",
+     "show": true
+    },
+    {
+     "name": "Electorate of Saxony",
+     "wikidata": "Q156199",
+     "role": "Augustus II's home state"
+    },
+    {
+     "name": "Charles XII of Sweden",
+     "wikidata": "Q52934",
+     "role": "Swedish king"
+    },
+    {
+     "name": "Augustus II the Strong",
+     "wikidata": "Q53437",
+     "role": "king of Poland, elector of Saxony"
+    }
+   ],
+   "features": {
+    "warsaw": {
+     "active": true
+    },
+    "kliszow": {
+     "active": true
+    },
+    "r-charles": {
+     "active": true,
+     "line": [
+      [
+       15.586,
+       56.162
+      ],
+      [
+       15.3916,
+       55.8812
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.531,
+       55.962
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       15.7306,
+       55.7023
+      ],
+      [
+       16.2639,
+       55.8023
+      ],
+      [
+       16.8,
+       55.9
+      ],
+      [
+       17.2902,
+       56.055
+      ],
+      [
+       17.7843,
+       56.208
+      ],
+      [
+       18.2823,
+       56.3591
+      ],
+      [
+       18.7843,
+       56.5081
+      ],
+      [
+       19.2902,
+       56.6551
+      ],
+      [
+       19.8,
+       56.8
+      ],
+      [
+       20.2105,
+       57.0128
+      ],
+      [
+       20.6256,
+       57.2242
+      ],
+      [
+       21.0456,
+       57.4342
+      ],
+      [
+       21.4703,
+       57.6428
+      ],
+      [
+       21.9,
+       57.85
+      ],
+      [
+       22.464,
+       57.9358
+      ],
+      [
+       23.0307,
+       58.0192
+      ],
+      [
+       23.6,
+       58.1
+      ],
+      [
+       24.0487,
+       58.2008
+      ],
+      [
+       24.5,
+       58.3
+      ],
+      [
+       24.9952,
+       58.4686
+      ],
+      [
+       25.4952,
+       58.6353
+      ],
+      [
+       26.0,
+       58.8
+      ],
+      [
+       26.5381,
+       58.9472
+      ],
+      [
+       27.0809,
+       59.0921
+      ],
+      [
+       27.6282,
+       59.2347
+      ],
+      [
+       28.18,
+       59.375
+      ],
+      [
+       27.8021,
+       59.1328
+      ],
+      [
+       27.4296,
+       58.8896
+      ],
+      [
+       27.0622,
+       58.6453
+      ],
+      [
+       26.7,
+       58.4
+      ],
+      [
+       26.3179,
+       58.1767
+      ],
+      [
+       25.9406,
+       57.9522
+      ],
+      [
+       25.568,
+       57.7266
+      ],
+      [
+       25.2,
+       57.5
+      ],
+      [
+       24.8314,
+       57.3174
+      ],
+      [
+       24.4664,
+       57.1337
+      ],
+      [
+       24.105,
+       56.949
+      ],
+      [
+       23.7331,
+       56.7671
+      ],
+      [
+       23.3648,
+       56.5841
+      ],
+      [
+       23.0,
+       56.4
+      ],
+      [
+       22.8967,
+       56.0802
+      ],
+      [
+       22.7951,
+       55.7602
+      ],
+      [
+       22.6951,
+       55.4402
+      ],
+      [
+       22.5968,
+       55.1202
+      ],
+      [
+       22.5,
+       54.8
+      ],
+      [
+       22.2945,
+       54.5207
+      ],
+      [
+       22.0919,
+       54.241
+      ],
+      [
+       21.8919,
+       53.961
+      ],
+      [
+       21.6947,
+       53.6807
+      ],
+      [
+       21.5,
+       53.4
+      ],
+      [
+       21.375,
+       53.1082
+      ],
+      [
+       21.2517,
+       52.8163
+      ],
+      [
+       21.1301,
+       52.5242
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       20.9392,
+       51.988
+      ],
+      [
+       20.8692,
+       51.744
+      ],
+      [
+       20.8,
+       51.5
+      ],
+      [
+       20.7055,
+       51.2067
+      ],
+      [
+       20.6122,
+       50.9134
+      ],
+      [
+       20.52,
+       50.62
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "neva",
+   "title": "Peter takes the Neva",
+   "time": "1703-1708",
+   "narrative": "After Narva, with Charles turned against Poland, Peter had the chance to regroup and push into Swedish Ingria. Russian victories at Erastfer and Noteborg (Shlisselburg) opened the province, and in 1703 Peter took the Swedish fortress of Nyen at the Neva mouth. He had Nyen razed and built a stronger fortress nearby, the start of Saint Petersburg; by 1704 forts stood on Kotlin island and the shoals to its south, later Kronstadt and Kronslot. Swedish attacks on the Neva in 1704 and 1705 failed, and Sweden turned to a blockade. In May 1708 Russian galleys raided Borga and slipped back to Kronslot a day before the Swedish fleet returned to the blockade.",
+   "positions": {
+    "ru-main": {
+     "at": [
+      31.035,
+      59.945
+     ]
+    },
+    "ru-galleys": {
+     "at": [
+      29.775,
+      59.991
+     ]
+    },
+    "saxon": {
+     "state": "hidden"
+    },
+    "sw-fleet": {
+     "state": "hidden"
+    },
+    "charles": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-main",
+     "type": "march",
+     "path": [
+      [
+       28.18,
+       59.375
+      ],
+      [
+       30.0,
+       59.4
+      ],
+      [
+       31.035,
+       59.945
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1703,
+    "end": {
+     "year": 1708,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     28.5,
+     59.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "held Ingria and the Neva",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "lost the Neva mouth",
+     "show": true
+    },
+    {
+     "name": "Peter the Great",
+     "wikidata": "Q8479",
+     "role": "tsar, founder of Saint Petersburg"
+    }
+   ],
+   "features": {
+    "ingria": {
+     "active": true,
+     "state": "captured",
+     "by": "co"
+    },
+    "schluss": {
+     "active": true
+    },
+    "stpete": {
+     "active": true
+    },
+    "kron": {
+     "active": true
+    },
+    "narva-c": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "poland2",
+   "title": "A new king in Poland",
+   "time": "1703-1706",
+   "narrative": "Charles won again at Pultusk in 1703. With the help of the new Swedish-led Warsaw Confederation he coerced the Polish diet into replacing Augustus with Stanislaw Leszczynski in 1704, and Augustus's partisans answered the same year with the Sandomierz Confederation. Leszczynski was crowned in 1705, after which a Swedish-Polish treaty bound the Commonwealth to Sweden. The Grodno campaign, from July 1705 to May 1706, ended in a key Swedish victory: the Russian army left Poland in the spring of 1706, abandoning its artillery, and escaped the pursuing Swedes, who stopped at Pinsk.",
+   "positions": {
+    "charles": {
+     "at": [
+      23.834,
+      53.683
+     ]
+    },
+    "ru-galleys": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "charles",
+     "type": "march",
+     "path": [
+      [
+       20.52,
+       50.62
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       21.084,
+       52.705
+      ],
+      [
+       21.084,
+       52.705
+      ],
+      [
+       22.5,
+       53.2
+      ],
+      [
+       23.834,
+       53.683
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1703,
+    "month": 4,
+    "end": {
+     "year": 1706,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     22.5,
+     53.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "sponsor of the Warsaw Confederation",
+     "show": true
+    },
+    {
+     "name": "Polish-Lithuanian Commonwealth",
+     "wikidata": "Q172107",
+     "role": "split between two kings",
+     "show": true
+    },
+    {
+     "name": "Stanislaw Leszczynski",
+     "wikidata": "Q54022",
+     "role": "Swedish-backed king"
+    },
+    {
+     "name": "Charles XII of Sweden",
+     "wikidata": "Q52934",
+     "role": "Swedish king"
+    }
+   ],
+   "features": {
+    "pultusk": {
+     "active": true
+    },
+    "grodno": {
+     "active": true
+    },
+    "r-charles": {
+     "active": true,
+     "line": [
+      [
+       15.586,
+       56.162
+      ],
+      [
+       15.3916,
+       55.8812
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.531,
+       55.962
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       15.7306,
+       55.7023
+      ],
+      [
+       16.2639,
+       55.8023
+      ],
+      [
+       16.8,
+       55.9
+      ],
+      [
+       17.2902,
+       56.055
+      ],
+      [
+       17.7843,
+       56.208
+      ],
+      [
+       18.2823,
+       56.3591
+      ],
+      [
+       18.7843,
+       56.5081
+      ],
+      [
+       19.2902,
+       56.6551
+      ],
+      [
+       19.8,
+       56.8
+      ],
+      [
+       20.2105,
+       57.0128
+      ],
+      [
+       20.6256,
+       57.2242
+      ],
+      [
+       21.0456,
+       57.4342
+      ],
+      [
+       21.4703,
+       57.6428
+      ],
+      [
+       21.9,
+       57.85
+      ],
+      [
+       22.464,
+       57.9358
+      ],
+      [
+       23.0307,
+       58.0192
+      ],
+      [
+       23.6,
+       58.1
+      ],
+      [
+       24.0487,
+       58.2008
+      ],
+      [
+       24.5,
+       58.3
+      ],
+      [
+       24.9952,
+       58.4686
+      ],
+      [
+       25.4952,
+       58.6353
+      ],
+      [
+       26.0,
+       58.8
+      ],
+      [
+       26.5381,
+       58.9472
+      ],
+      [
+       27.0809,
+       59.0921
+      ],
+      [
+       27.6282,
+       59.2347
+      ],
+      [
+       28.18,
+       59.375
+      ],
+      [
+       27.8021,
+       59.1328
+      ],
+      [
+       27.4296,
+       58.8896
+      ],
+      [
+       27.0622,
+       58.6453
+      ],
+      [
+       26.7,
+       58.4
+      ],
+      [
+       26.3179,
+       58.1767
+      ],
+      [
+       25.9406,
+       57.9522
+      ],
+      [
+       25.568,
+       57.7266
+      ],
+      [
+       25.2,
+       57.5
+      ],
+      [
+       24.8314,
+       57.3174
+      ],
+      [
+       24.4664,
+       57.1337
+      ],
+      [
+       24.105,
+       56.949
+      ],
+      [
+       23.7331,
+       56.7671
+      ],
+      [
+       23.3648,
+       56.5841
+      ],
+      [
+       23.0,
+       56.4
+      ],
+      [
+       22.8967,
+       56.0802
+      ],
+      [
+       22.7951,
+       55.7602
+      ],
+      [
+       22.6951,
+       55.4402
+      ],
+      [
+       22.5968,
+       55.1202
+      ],
+      [
+       22.5,
+       54.8
+      ],
+      [
+       22.2945,
+       54.5207
+      ],
+      [
+       22.0919,
+       54.241
+      ],
+      [
+       21.8919,
+       53.961
+      ],
+      [
+       21.6947,
+       53.6807
+      ],
+      [
+       21.5,
+       53.4
+      ],
+      [
+       21.375,
+       53.1082
+      ],
+      [
+       21.2517,
+       52.8163
+      ],
+      [
+       21.1301,
+       52.5242
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       20.9392,
+       51.988
+      ],
+      [
+       20.8692,
+       51.744
+      ],
+      [
+       20.8,
+       51.5
+      ],
+      [
+       20.7055,
+       51.2067
+      ],
+      [
+       20.6122,
+       50.9134
+      ],
+      [
+       20.52,
+       50.62
+      ],
+      [
+       20.6153,
+       50.9426
+      ],
+      [
+       20.7119,
+       51.265
+      ],
+      [
+       20.8098,
+       51.5874
+      ],
+      [
+       20.9092,
+       51.9098
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       21.0468,
+       52.4685
+      ],
+      [
+       21.084,
+       52.705
+      ],
+      [
+       21.5524,
+       52.8719
+      ],
+      [
+       22.0244,
+       53.0369
+      ],
+      [
+       22.5,
+       53.2
+      ],
+      [
+       22.9413,
+       53.3626
+      ],
+      [
+       23.386,
+       53.5237
+      ],
+      [
+       23.834,
+       53.683
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "saxony",
+   "title": "Fraustadt and Altranstadt",
+   "time": "Feb-Sept 1706",
+   "narrative": "On 13 February 1706 a Swedish army under Rehnskiold, outnumbered more than two to one, crushed Schulenburg's Saxon and Russian force at Fraustadt in a double envelopment that has been compared with Cannae. In September Charles himself invaded Saxony, and Augustus signed the Treaty of Altranstadt: he gave up the Polish crown, accepted Leszczynski and ended his alliance with Peter. Patkul, architect of the anti-Swedish alliance, was handed over to Sweden and broken on the wheel in 1707, which, given his diplomatic immunity, turned opinion against the Swedish king.",
+   "positions": {
+    "charles": {
+     "at": [
+      12.174,
+      51.314
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "charles",
+     "type": "march",
+     "path": [
+      [
+       23.834,
+       53.683
+      ],
+      [
+       21.5,
+       52.6
+      ],
+      [
+       18.5,
+       52.1
+      ],
+      [
+       16.317,
+       51.8
+      ],
+      [
+       14.5,
+       51.5
+      ],
+      [
+       12.174,
+       51.314
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.574,
+      51.514
+     ],
+     "text": "Treaty of Altranstadt, 1706",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1706,
+    "month": 2,
+    "end": {
+     "year": 1706,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     16.5,
+     52.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "victor in Saxony",
+     "show": true
+    },
+    {
+     "name": "Electorate of Saxony",
+     "wikidata": "Q156199",
+     "role": "forced out of the war",
+     "show": true
+    },
+    {
+     "name": "Battle of Fraustadt",
+     "wikidata": "Q694068",
+     "role": "Swedish double envelopment"
+    },
+    {
+     "name": "Carl Gustav Rehnskiold",
+     "wikidata": "Q434380",
+     "role": "Swedish commander"
+    },
+    {
+     "name": "Charles XII of Sweden",
+     "wikidata": "Q52934",
+     "role": "Swedish king"
+    }
+   ],
+   "features": {
+    "fraustadt": {
+     "active": true
+    },
+    "altranstadt": {
+     "active": true
+    },
+    "r-charles": {
+     "active": true,
+     "line": [
+      [
+       15.586,
+       56.162
+      ],
+      [
+       15.3916,
+       55.8812
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.531,
+       55.962
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       15.7306,
+       55.7023
+      ],
+      [
+       16.2639,
+       55.8023
+      ],
+      [
+       16.8,
+       55.9
+      ],
+      [
+       17.2902,
+       56.055
+      ],
+      [
+       17.7843,
+       56.208
+      ],
+      [
+       18.2823,
+       56.3591
+      ],
+      [
+       18.7843,
+       56.5081
+      ],
+      [
+       19.2902,
+       56.6551
+      ],
+      [
+       19.8,
+       56.8
+      ],
+      [
+       20.2105,
+       57.0128
+      ],
+      [
+       20.6256,
+       57.2242
+      ],
+      [
+       21.0456,
+       57.4342
+      ],
+      [
+       21.4703,
+       57.6428
+      ],
+      [
+       21.9,
+       57.85
+      ],
+      [
+       22.464,
+       57.9358
+      ],
+      [
+       23.0307,
+       58.0192
+      ],
+      [
+       23.6,
+       58.1
+      ],
+      [
+       24.0487,
+       58.2008
+      ],
+      [
+       24.5,
+       58.3
+      ],
+      [
+       24.9952,
+       58.4686
+      ],
+      [
+       25.4952,
+       58.6353
+      ],
+      [
+       26.0,
+       58.8
+      ],
+      [
+       26.5381,
+       58.9472
+      ],
+      [
+       27.0809,
+       59.0921
+      ],
+      [
+       27.6282,
+       59.2347
+      ],
+      [
+       28.18,
+       59.375
+      ],
+      [
+       27.8021,
+       59.1328
+      ],
+      [
+       27.4296,
+       58.8896
+      ],
+      [
+       27.0622,
+       58.6453
+      ],
+      [
+       26.7,
+       58.4
+      ],
+      [
+       26.3179,
+       58.1767
+      ],
+      [
+       25.9406,
+       57.9522
+      ],
+      [
+       25.568,
+       57.7266
+      ],
+      [
+       25.2,
+       57.5
+      ],
+      [
+       24.8314,
+       57.3174
+      ],
+      [
+       24.4664,
+       57.1337
+      ],
+      [
+       24.105,
+       56.949
+      ],
+      [
+       23.7331,
+       56.7671
+      ],
+      [
+       23.3648,
+       56.5841
+      ],
+      [
+       23.0,
+       56.4
+      ],
+      [
+       22.8967,
+       56.0802
+      ],
+      [
+       22.7951,
+       55.7602
+      ],
+      [
+       22.6951,
+       55.4402
+      ],
+      [
+       22.5968,
+       55.1202
+      ],
+      [
+       22.5,
+       54.8
+      ],
+      [
+       22.2945,
+       54.5207
+      ],
+      [
+       22.0919,
+       54.241
+      ],
+      [
+       21.8919,
+       53.961
+      ],
+      [
+       21.6947,
+       53.6807
+      ],
+      [
+       21.5,
+       53.4
+      ],
+      [
+       21.375,
+       53.1082
+      ],
+      [
+       21.2517,
+       52.8163
+      ],
+      [
+       21.1301,
+       52.5242
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       20.9392,
+       51.988
+      ],
+      [
+       20.8692,
+       51.744
+      ],
+      [
+       20.8,
+       51.5
+      ],
+      [
+       20.7055,
+       51.2067
+      ],
+      [
+       20.6122,
+       50.9134
+      ],
+      [
+       20.52,
+       50.62
+      ],
+      [
+       20.6153,
+       50.9426
+      ],
+      [
+       20.7119,
+       51.265
+      ],
+      [
+       20.8098,
+       51.5874
+      ],
+      [
+       20.9092,
+       51.9098
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       21.0468,
+       52.4685
+      ],
+      [
+       21.084,
+       52.705
+      ],
+      [
+       21.5524,
+       52.8719
+      ],
+      [
+       22.0244,
+       53.0369
+      ],
+      [
+       22.5,
+       53.2
+      ],
+      [
+       22.9413,
+       53.3626
+      ],
+      [
+       23.386,
+       53.5237
+      ],
+      [
+       23.834,
+       53.683
+      ],
+      [
+       23.3577,
+       53.4701
+      ],
+      [
+       22.8863,
+       53.2553
+      ],
+      [
+       22.4195,
+       53.0387
+      ],
+      [
+       21.9574,
+       52.8202
+      ],
+      [
+       21.5,
+       52.6
+      ],
+      [
+       20.9953,
+       52.522
+      ],
+      [
+       20.4925,
+       52.4418
+      ],
+      [
+       19.9915,
+       52.3595
+      ],
+      [
+       19.4924,
+       52.2751
+      ],
+      [
+       18.9952,
+       52.1886
+      ],
+      [
+       18.5,
+       52.1
+      ],
+      [
+       17.9515,
+       52.0288
+      ],
+      [
+       17.4048,
+       51.955
+      ],
+      [
+       16.86,
+       51.8788
+      ],
+      [
+       16.317,
+       51.8
+      ],
+      [
+       15.8605,
+       51.7276
+      ],
+      [
+       15.4055,
+       51.6535
+      ],
+      [
+       14.952,
+       51.5776
+      ],
+      [
+       14.5,
+       51.5
+      ],
+      [
+       14.0333,
+       51.4665
+      ],
+      [
+       13.5673,
+       51.4311
+      ],
+      [
+       13.1021,
+       51.3939
+      ],
+      [
+       12.6377,
+       51.3549
+      ],
+      [
+       12.174,
+       51.314
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "russia",
+   "title": "Into Russia",
+   "time": "Aug 1707-July 1708",
+   "narrative": "Peter offered in 1707 to give back everything he had taken except Saint Petersburg and the Neva line, and Charles refused. His army left Saxony on 22 August 1707, crossed the Vistula on 25 December, took Grodno in January 1708 and wintered around Smorgon and Minsk. In July 1708 it beat Sheremetev's forces at Holowczyn. Peter fell back before him with scorched-earth tactics and surprise attacks. Lewenhaupt, ordered to bring about 12,000 men and the army's supplies from Courland, left Mitau only in late June.",
+   "positions": {
+    "charles": {
+     "at": [
+      28.913,
+      54.058
+     ]
+    },
+    "lewen": {
+     "at": [
+      23.72,
+      56.652
+     ]
+    },
+    "ru-main": {
+     "at": [
+      31.5,
+      54.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "charles",
+     "type": "march",
+     "path": [
+      [
+       12.174,
+       51.314
+      ],
+      [
+       14.5,
+       51.5
+      ],
+      [
+       16.317,
+       51.8
+      ],
+      [
+       18.5,
+       52.1
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       23.834,
+       53.683
+      ],
+      [
+       26.5,
+       54.0
+      ],
+      [
+       28.913,
+       54.058
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ru-main",
+     "type": "retreat",
+     "path": [
+      [
+       31.035,
+       59.945
+      ],
+      [
+       30.5,
+       58.0
+      ],
+      [
+       31.0,
+       56.0
+      ],
+      [
+       31.5,
+       54.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1707,
+    "month": 8,
+    "end": {
+     "year": 1708,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     22.0,
+     54.5
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "invading Russia",
+     "show": true
+    },
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "trading space for time",
+     "show": true
+    },
+    {
+     "name": "Battle of Holowczyn",
+     "wikidata": "Q663359",
+     "role": "Swedish victory, July 1708"
+    },
+    {
+     "name": "Charles XII of Sweden",
+     "wikidata": "Q52934",
+     "role": "Swedish king"
+    },
+    {
+     "name": "Peter the Great",
+     "wikidata": "Q8479",
+     "role": "tsar"
+    }
+   ],
+   "features": {
+    "holowczyn": {
+     "active": true
+    },
+    "r-charles": {
+     "active": true,
+     "line": [
+      [
+       15.586,
+       56.162
+      ],
+      [
+       15.3916,
+       55.8812
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.531,
+       55.962
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       15.7306,
+       55.7023
+      ],
+      [
+       16.2639,
+       55.8023
+      ],
+      [
+       16.8,
+       55.9
+      ],
+      [
+       17.2902,
+       56.055
+      ],
+      [
+       17.7843,
+       56.208
+      ],
+      [
+       18.2823,
+       56.3591
+      ],
+      [
+       18.7843,
+       56.5081
+      ],
+      [
+       19.2902,
+       56.6551
+      ],
+      [
+       19.8,
+       56.8
+      ],
+      [
+       20.2105,
+       57.0128
+      ],
+      [
+       20.6256,
+       57.2242
+      ],
+      [
+       21.0456,
+       57.4342
+      ],
+      [
+       21.4703,
+       57.6428
+      ],
+      [
+       21.9,
+       57.85
+      ],
+      [
+       22.464,
+       57.9358
+      ],
+      [
+       23.0307,
+       58.0192
+      ],
+      [
+       23.6,
+       58.1
+      ],
+      [
+       24.0487,
+       58.2008
+      ],
+      [
+       24.5,
+       58.3
+      ],
+      [
+       24.9952,
+       58.4686
+      ],
+      [
+       25.4952,
+       58.6353
+      ],
+      [
+       26.0,
+       58.8
+      ],
+      [
+       26.5381,
+       58.9472
+      ],
+      [
+       27.0809,
+       59.0921
+      ],
+      [
+       27.6282,
+       59.2347
+      ],
+      [
+       28.18,
+       59.375
+      ],
+      [
+       27.8021,
+       59.1328
+      ],
+      [
+       27.4296,
+       58.8896
+      ],
+      [
+       27.0622,
+       58.6453
+      ],
+      [
+       26.7,
+       58.4
+      ],
+      [
+       26.3179,
+       58.1767
+      ],
+      [
+       25.9406,
+       57.9522
+      ],
+      [
+       25.568,
+       57.7266
+      ],
+      [
+       25.2,
+       57.5
+      ],
+      [
+       24.8314,
+       57.3174
+      ],
+      [
+       24.4664,
+       57.1337
+      ],
+      [
+       24.105,
+       56.949
+      ],
+      [
+       23.7331,
+       56.7671
+      ],
+      [
+       23.3648,
+       56.5841
+      ],
+      [
+       23.0,
+       56.4
+      ],
+      [
+       22.8967,
+       56.0802
+      ],
+      [
+       22.7951,
+       55.7602
+      ],
+      [
+       22.6951,
+       55.4402
+      ],
+      [
+       22.5968,
+       55.1202
+      ],
+      [
+       22.5,
+       54.8
+      ],
+      [
+       22.2945,
+       54.5207
+      ],
+      [
+       22.0919,
+       54.241
+      ],
+      [
+       21.8919,
+       53.961
+      ],
+      [
+       21.6947,
+       53.6807
+      ],
+      [
+       21.5,
+       53.4
+      ],
+      [
+       21.375,
+       53.1082
+      ],
+      [
+       21.2517,
+       52.8163
+      ],
+      [
+       21.1301,
+       52.5242
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       20.9392,
+       51.988
+      ],
+      [
+       20.8692,
+       51.744
+      ],
+      [
+       20.8,
+       51.5
+      ],
+      [
+       20.7055,
+       51.2067
+      ],
+      [
+       20.6122,
+       50.9134
+      ],
+      [
+       20.52,
+       50.62
+      ],
+      [
+       20.6153,
+       50.9426
+      ],
+      [
+       20.7119,
+       51.265
+      ],
+      [
+       20.8098,
+       51.5874
+      ],
+      [
+       20.9092,
+       51.9098
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       21.0468,
+       52.4685
+      ],
+      [
+       21.084,
+       52.705
+      ],
+      [
+       21.5524,
+       52.8719
+      ],
+      [
+       22.0244,
+       53.0369
+      ],
+      [
+       22.5,
+       53.2
+      ],
+      [
+       22.9413,
+       53.3626
+      ],
+      [
+       23.386,
+       53.5237
+      ],
+      [
+       23.834,
+       53.683
+      ],
+      [
+       23.3577,
+       53.4701
+      ],
+      [
+       22.8863,
+       53.2553
+      ],
+      [
+       22.4195,
+       53.0387
+      ],
+      [
+       21.9574,
+       52.8202
+      ],
+      [
+       21.5,
+       52.6
+      ],
+      [
+       20.9953,
+       52.522
+      ],
+      [
+       20.4925,
+       52.4418
+      ],
+      [
+       19.9915,
+       52.3595
+      ],
+      [
+       19.4924,
+       52.2751
+      ],
+      [
+       18.9952,
+       52.1886
+      ],
+      [
+       18.5,
+       52.1
+      ],
+      [
+       17.9515,
+       52.0288
+      ],
+      [
+       17.4048,
+       51.955
+      ],
+      [
+       16.86,
+       51.8788
+      ],
+      [
+       16.317,
+       51.8
+      ],
+      [
+       15.8605,
+       51.7276
+      ],
+      [
+       15.4055,
+       51.6535
+      ],
+      [
+       14.952,
+       51.5776
+      ],
+      [
+       14.5,
+       51.5
+      ],
+      [
+       14.0333,
+       51.4665
+      ],
+      [
+       13.5673,
+       51.4311
+      ],
+      [
+       13.1021,
+       51.3939
+      ],
+      [
+       12.6377,
+       51.3549
+      ],
+      [
+       12.174,
+       51.314
+      ],
+      [
+       12.6377,
+       51.3549
+      ],
+      [
+       13.1021,
+       51.3939
+      ],
+      [
+       13.5673,
+       51.4311
+      ],
+      [
+       14.0333,
+       51.4665
+      ],
+      [
+       14.5,
+       51.5
+      ],
+      [
+       14.952,
+       51.5776
+      ],
+      [
+       15.4055,
+       51.6535
+      ],
+      [
+       15.8605,
+       51.7276
+      ],
+      [
+       16.317,
+       51.8
+      ],
+      [
+       16.86,
+       51.8788
+      ],
+      [
+       17.4048,
+       51.955
+      ],
+      [
+       17.9515,
+       52.0288
+      ],
+      [
+       18.5,
+       52.1
+      ],
+      [
+       19.0008,
+       52.1307
+      ],
+      [
+       19.5022,
+       52.1592
+      ],
+      [
+       20.0042,
+       52.1856
+      ],
+      [
+       20.5069,
+       52.2099
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       21.4019,
+       52.4433
+      ],
+      [
+       21.7976,
+       52.6533
+      ],
+      [
+       22.1971,
+       52.862
+      ],
+      [
+       22.6005,
+       53.0694
+      ],
+      [
+       23.0077,
+       53.2753
+      ],
+      [
+       23.4189,
+       53.4799
+      ],
+      [
+       23.834,
+       53.683
+      ],
+      [
+       24.3639,
+       53.7511
+      ],
+      [
+       24.8955,
+       53.8169
+      ],
+      [
+       25.4288,
+       53.8803
+      ],
+      [
+       25.9636,
+       53.9413
+      ],
+      [
+       26.5,
+       54.0
+      ],
+      [
+       27.1026,
+       54.019
+      ],
+      [
+       27.7057,
+       54.035
+      ],
+      [
+       28.3092,
+       54.048
+      ],
+      [
+       28.913,
+       54.058
+      ]
+     ]
+    },
+    "smolensk": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "lesnaya",
+   "title": "Lesnaya and the turn south",
+   "time": "Aug-Dec 1708",
+   "narrative": "Charles did not press on to Moscow. He turned south into Ukraine to join the hetman Ivan Mazepa, who had decided to rebel against Peter. Lewenhaupt's column with the army's supplies and reinforcements followed south and, on 9 October, was caught at Lesnaya by a flying corps under Peter as it crossed a stream; it lost its supply train and about half its men. Menshikov reached Mazepa's seat at Baturyn first, razed it and took or destroyed its stores. The Swedes wintered in Ukraine short of supplies, and the Great Frost of 1708-09 wore the army down further.",
+   "positions": {
+    "charles": {
+     "at": [
+      33.5,
+      50.6
+     ]
+    },
+    "lewen": {
+     "at": [
+      30.915,
+      53.542
+     ],
+     "state": "wavering"
+    },
+    "mazepa": {
+     "at": [
+      33.2,
+      50.9
+     ]
+    },
+    "ru-main": {
+     "at": [
+      33.6,
+      51.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "charles",
+     "type": "march",
+     "path": [
+      [
+       28.913,
+       54.058
+      ],
+      [
+       30.3,
+       53.9
+      ],
+      [
+       31.9,
+       52.8
+      ],
+      [
+       32.6,
+       51.9
+      ],
+      [
+       33.3,
+       51.0
+      ],
+      [
+       33.5,
+       50.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "lewen",
+     "type": "march",
+     "path": [
+      [
+       23.72,
+       56.652
+      ],
+      [
+       26.5,
+       55.8
+      ],
+      [
+       28.8,
+       54.6
+      ],
+      [
+       30.915,
+       53.542
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "mazepa",
+     "type": "march",
+     "path": [
+      [
+       32.33,
+       51.34
+      ],
+      [
+       33.2,
+       50.9
+      ]
+     ]
+    },
+    {
+     "unit": "ru-main",
+     "type": "pursuit",
+     "path": [
+      [
+       31.5,
+       54.5
+      ],
+      [
+       32.5,
+       53.0
+      ],
+      [
+       33.6,
+       51.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1708,
+    "month": 8,
+    "end": {
+     "year": 1708,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     31.5,
+     52.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "supply column destroyed",
+     "show": true
+    },
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "victor at Lesnaya",
+     "show": true
+    },
+    {
+     "name": "Ivan Mazepa",
+     "wikidata": "Q165419",
+     "role": "Cossack hetman, joined Charles"
+    },
+    {
+     "name": "Cossack Hetmanate",
+     "wikidata": "Q212439",
+     "role": "split by Mazepa's change of side"
+    },
+    {
+     "name": "Battle of Lesnaya",
+     "wikidata": "Q166015",
+     "role": "Russian victory over Lewenhaupt"
+    },
+    {
+     "name": "Adam Ludwig Lewenhaupt",
+     "wikidata": "Q350346",
+     "role": "Swedish commander"
+    }
+   ],
+   "features": {
+    "lesnaya": {
+     "active": true
+    },
+    "baturyn": {
+     "active": true
+    },
+    "r-charles": {
+     "active": true,
+     "line": [
+      [
+       15.586,
+       56.162
+      ],
+      [
+       15.3916,
+       55.8812
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.531,
+       55.962
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       15.7306,
+       55.7023
+      ],
+      [
+       16.2639,
+       55.8023
+      ],
+      [
+       16.8,
+       55.9
+      ],
+      [
+       17.2902,
+       56.055
+      ],
+      [
+       17.7843,
+       56.208
+      ],
+      [
+       18.2823,
+       56.3591
+      ],
+      [
+       18.7843,
+       56.5081
+      ],
+      [
+       19.2902,
+       56.6551
+      ],
+      [
+       19.8,
+       56.8
+      ],
+      [
+       20.2105,
+       57.0128
+      ],
+      [
+       20.6256,
+       57.2242
+      ],
+      [
+       21.0456,
+       57.4342
+      ],
+      [
+       21.4703,
+       57.6428
+      ],
+      [
+       21.9,
+       57.85
+      ],
+      [
+       22.464,
+       57.9358
+      ],
+      [
+       23.0307,
+       58.0192
+      ],
+      [
+       23.6,
+       58.1
+      ],
+      [
+       24.0487,
+       58.2008
+      ],
+      [
+       24.5,
+       58.3
+      ],
+      [
+       24.9952,
+       58.4686
+      ],
+      [
+       25.4952,
+       58.6353
+      ],
+      [
+       26.0,
+       58.8
+      ],
+      [
+       26.5381,
+       58.9472
+      ],
+      [
+       27.0809,
+       59.0921
+      ],
+      [
+       27.6282,
+       59.2347
+      ],
+      [
+       28.18,
+       59.375
+      ],
+      [
+       27.8021,
+       59.1328
+      ],
+      [
+       27.4296,
+       58.8896
+      ],
+      [
+       27.0622,
+       58.6453
+      ],
+      [
+       26.7,
+       58.4
+      ],
+      [
+       26.3179,
+       58.1767
+      ],
+      [
+       25.9406,
+       57.9522
+      ],
+      [
+       25.568,
+       57.7266
+      ],
+      [
+       25.2,
+       57.5
+      ],
+      [
+       24.8314,
+       57.3174
+      ],
+      [
+       24.4664,
+       57.1337
+      ],
+      [
+       24.105,
+       56.949
+      ],
+      [
+       23.7331,
+       56.7671
+      ],
+      [
+       23.3648,
+       56.5841
+      ],
+      [
+       23.0,
+       56.4
+      ],
+      [
+       22.8967,
+       56.0802
+      ],
+      [
+       22.7951,
+       55.7602
+      ],
+      [
+       22.6951,
+       55.4402
+      ],
+      [
+       22.5968,
+       55.1202
+      ],
+      [
+       22.5,
+       54.8
+      ],
+      [
+       22.2945,
+       54.5207
+      ],
+      [
+       22.0919,
+       54.241
+      ],
+      [
+       21.8919,
+       53.961
+      ],
+      [
+       21.6947,
+       53.6807
+      ],
+      [
+       21.5,
+       53.4
+      ],
+      [
+       21.375,
+       53.1082
+      ],
+      [
+       21.2517,
+       52.8163
+      ],
+      [
+       21.1301,
+       52.5242
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       20.9392,
+       51.988
+      ],
+      [
+       20.8692,
+       51.744
+      ],
+      [
+       20.8,
+       51.5
+      ],
+      [
+       20.7055,
+       51.2067
+      ],
+      [
+       20.6122,
+       50.9134
+      ],
+      [
+       20.52,
+       50.62
+      ],
+      [
+       20.6153,
+       50.9426
+      ],
+      [
+       20.7119,
+       51.265
+      ],
+      [
+       20.8098,
+       51.5874
+      ],
+      [
+       20.9092,
+       51.9098
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       21.0468,
+       52.4685
+      ],
+      [
+       21.084,
+       52.705
+      ],
+      [
+       21.5524,
+       52.8719
+      ],
+      [
+       22.0244,
+       53.0369
+      ],
+      [
+       22.5,
+       53.2
+      ],
+      [
+       22.9413,
+       53.3626
+      ],
+      [
+       23.386,
+       53.5237
+      ],
+      [
+       23.834,
+       53.683
+      ],
+      [
+       23.3577,
+       53.4701
+      ],
+      [
+       22.8863,
+       53.2553
+      ],
+      [
+       22.4195,
+       53.0387
+      ],
+      [
+       21.9574,
+       52.8202
+      ],
+      [
+       21.5,
+       52.6
+      ],
+      [
+       20.9953,
+       52.522
+      ],
+      [
+       20.4925,
+       52.4418
+      ],
+      [
+       19.9915,
+       52.3595
+      ],
+      [
+       19.4924,
+       52.2751
+      ],
+      [
+       18.9952,
+       52.1886
+      ],
+      [
+       18.5,
+       52.1
+      ],
+      [
+       17.9515,
+       52.0288
+      ],
+      [
+       17.4048,
+       51.955
+      ],
+      [
+       16.86,
+       51.8788
+      ],
+      [
+       16.317,
+       51.8
+      ],
+      [
+       15.8605,
+       51.7276
+      ],
+      [
+       15.4055,
+       51.6535
+      ],
+      [
+       14.952,
+       51.5776
+      ],
+      [
+       14.5,
+       51.5
+      ],
+      [
+       14.0333,
+       51.4665
+      ],
+      [
+       13.5673,
+       51.4311
+      ],
+      [
+       13.1021,
+       51.3939
+      ],
+      [
+       12.6377,
+       51.3549
+      ],
+      [
+       12.174,
+       51.314
+      ],
+      [
+       12.6377,
+       51.3549
+      ],
+      [
+       13.1021,
+       51.3939
+      ],
+      [
+       13.5673,
+       51.4311
+      ],
+      [
+       14.0333,
+       51.4665
+      ],
+      [
+       14.5,
+       51.5
+      ],
+      [
+       14.952,
+       51.5776
+      ],
+      [
+       15.4055,
+       51.6535
+      ],
+      [
+       15.8605,
+       51.7276
+      ],
+      [
+       16.317,
+       51.8
+      ],
+      [
+       16.86,
+       51.8788
+      ],
+      [
+       17.4048,
+       51.955
+      ],
+      [
+       17.9515,
+       52.0288
+      ],
+      [
+       18.5,
+       52.1
+      ],
+      [
+       19.0008,
+       52.1307
+      ],
+      [
+       19.5022,
+       52.1592
+      ],
+      [
+       20.0042,
+       52.1856
+      ],
+      [
+       20.5069,
+       52.2099
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       21.4019,
+       52.4433
+      ],
+      [
+       21.7976,
+       52.6533
+      ],
+      [
+       22.1971,
+       52.862
+      ],
+      [
+       22.6005,
+       53.0694
+      ],
+      [
+       23.0077,
+       53.2753
+      ],
+      [
+       23.4189,
+       53.4799
+      ],
+      [
+       23.834,
+       53.683
+      ],
+      [
+       24.3639,
+       53.7511
+      ],
+      [
+       24.8955,
+       53.8169
+      ],
+      [
+       25.4288,
+       53.8803
+      ],
+      [
+       25.9636,
+       53.9413
+      ],
+      [
+       26.5,
+       54.0
+      ],
+      [
+       27.1026,
+       54.019
+      ],
+      [
+       27.7057,
+       54.035
+      ],
+      [
+       28.3092,
+       54.048
+      ],
+      [
+       28.913,
+       54.058
+      ],
+      [
+       29.3765,
+       54.0071
+      ],
+      [
+       29.8388,
+       53.9544
+      ],
+      [
+       30.3,
+       53.9
+      ],
+      [
+       30.6267,
+       53.6817
+      ],
+      [
+       30.9499,
+       53.4626
+      ],
+      [
+       31.2699,
+       53.2426
+      ],
+      [
+       31.5866,
+       53.0217
+      ],
+      [
+       31.9,
+       52.8
+      ],
+      [
+       32.1365,
+       52.5005
+      ],
+      [
+       32.3698,
+       52.2005
+      ],
+      [
+       32.6,
+       51.9
+      ],
+      [
+       32.8364,
+       51.6005
+      ],
+      [
+       33.0697,
+       51.3005
+      ],
+      [
+       33.3,
+       51.0
+      ],
+      [
+       33.4004,
+       50.8
+      ],
+      [
+       33.5,
+       50.6
+      ]
+     ]
+    },
+    "r-lewen": {
+     "active": true,
+     "line": [
+      [
+       23.72,
+       56.652
+      ],
+      [
+       24.2859,
+       56.4866
+      ],
+      [
+       24.8468,
+       56.3187
+      ],
+      [
+       25.4028,
+       56.1483
+      ],
+      [
+       25.9539,
+       55.9753
+      ],
+      [
+       26.5,
+       55.8
+      ],
+      [
+       26.9712,
+       55.5635
+      ],
+      [
+       27.4367,
+       55.3252
+      ],
+      [
+       27.8966,
+       55.0852
+      ],
+      [
+       28.351,
+       54.8434
+      ],
+      [
+       28.8,
+       54.6
+      ],
+      [
+       29.2317,
+       54.3914
+      ],
+      [
+       29.659,
+       54.1813
+      ],
+      [
+       30.0819,
+       53.9696
+      ],
+      [
+       30.5006,
+       53.7565
+      ],
+      [
+       30.915,
+       53.542
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "poltava",
+   "title": "Poltava",
+   "time": "8 July 1709",
+   "narrative": "In spring 1709 the weakened Swedes besieged Poltava, a depot town on the Vorskla. Peter came up to relieve it with a far larger army, which one estimate puts at 75,000 to 80,000 men. On 8 July the Swedish attack, led by Rehnskiold, broke against the redoubts and the Russian line and the army collapsed. It was the largest battle of the war and the worst defeat in Swedish history. Charles and Mazepa fled south with about 1,500 men.",
+   "positions": {
+    "charles": {
+     "at": [
+      34.45,
+      49.6
+     ]
+    },
+    "ru-main": {
+     "at": [
+      34.68,
+      49.62
+     ]
+    },
+    "lewen": {
+     "state": "hidden"
+    },
+    "mazepa": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "charles",
+     "type": "march",
+     "path": [
+      [
+       33.5,
+       50.6
+      ],
+      [
+       34.2,
+       50.0
+      ],
+      [
+       34.45,
+       49.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ru-main",
+     "type": "advance",
+     "path": [
+      [
+       33.6,
+       51.5
+      ],
+      [
+       34.2,
+       50.4
+      ],
+      [
+       34.68,
+       49.62
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.673,
+      49.731
+     ],
+     "text": "Poltava, 8 July 1709",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1709,
+    "month": 7,
+    "day": 8
+   },
+   "camera": {
+    "center": [
+     34.5,
+     49.6
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "victor",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "army destroyed",
+     "show": true
+    },
+    {
+     "name": "Battle of Poltava",
+     "wikidata": "Q152486",
+     "role": "decisive Russian victory"
+    },
+    {
+     "name": "Peter the Great",
+     "wikidata": "Q8479",
+     "role": "tsar, field commander"
+    },
+    {
+     "name": "Carl Gustav Rehnskiold",
+     "wikidata": "Q434380",
+     "role": "Swedish field commander"
+    },
+    {
+     "name": "Charles XII of Sweden",
+     "wikidata": "Q52934",
+     "role": "Swedish king"
+    }
+   ],
+   "features": {
+    "poltava": {
+     "active": true
+    },
+    "r-charles": {
+     "active": true,
+     "line": [
+      [
+       15.586,
+       56.162
+      ],
+      [
+       15.3916,
+       55.8812
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.531,
+       55.962
+      ],
+      [
+       12.68,
+       55.78
+      ],
+      [
+       12.72,
+       55.5
+      ],
+      [
+       12.95,
+       55.3
+      ],
+      [
+       13.4662,
+       55.3188
+      ],
+      [
+       13.9829,
+       55.3355
+      ],
+      [
+       14.5,
+       55.35
+      ],
+      [
+       14.8489,
+       55.4755
+      ],
+      [
+       15.2,
+       55.6
+      ],
+      [
+       15.7306,
+       55.7023
+      ],
+      [
+       16.2639,
+       55.8023
+      ],
+      [
+       16.8,
+       55.9
+      ],
+      [
+       17.2902,
+       56.055
+      ],
+      [
+       17.7843,
+       56.208
+      ],
+      [
+       18.2823,
+       56.3591
+      ],
+      [
+       18.7843,
+       56.5081
+      ],
+      [
+       19.2902,
+       56.6551
+      ],
+      [
+       19.8,
+       56.8
+      ],
+      [
+       20.2105,
+       57.0128
+      ],
+      [
+       20.6256,
+       57.2242
+      ],
+      [
+       21.0456,
+       57.4342
+      ],
+      [
+       21.4703,
+       57.6428
+      ],
+      [
+       21.9,
+       57.85
+      ],
+      [
+       22.464,
+       57.9358
+      ],
+      [
+       23.0307,
+       58.0192
+      ],
+      [
+       23.6,
+       58.1
+      ],
+      [
+       24.0487,
+       58.2008
+      ],
+      [
+       24.5,
+       58.3
+      ],
+      [
+       24.9952,
+       58.4686
+      ],
+      [
+       25.4952,
+       58.6353
+      ],
+      [
+       26.0,
+       58.8
+      ],
+      [
+       26.5381,
+       58.9472
+      ],
+      [
+       27.0809,
+       59.0921
+      ],
+      [
+       27.6282,
+       59.2347
+      ],
+      [
+       28.18,
+       59.375
+      ],
+      [
+       27.8021,
+       59.1328
+      ],
+      [
+       27.4296,
+       58.8896
+      ],
+      [
+       27.0622,
+       58.6453
+      ],
+      [
+       26.7,
+       58.4
+      ],
+      [
+       26.3179,
+       58.1767
+      ],
+      [
+       25.9406,
+       57.9522
+      ],
+      [
+       25.568,
+       57.7266
+      ],
+      [
+       25.2,
+       57.5
+      ],
+      [
+       24.8314,
+       57.3174
+      ],
+      [
+       24.4664,
+       57.1337
+      ],
+      [
+       24.105,
+       56.949
+      ],
+      [
+       23.7331,
+       56.7671
+      ],
+      [
+       23.3648,
+       56.5841
+      ],
+      [
+       23.0,
+       56.4
+      ],
+      [
+       22.8967,
+       56.0802
+      ],
+      [
+       22.7951,
+       55.7602
+      ],
+      [
+       22.6951,
+       55.4402
+      ],
+      [
+       22.5968,
+       55.1202
+      ],
+      [
+       22.5,
+       54.8
+      ],
+      [
+       22.2945,
+       54.5207
+      ],
+      [
+       22.0919,
+       54.241
+      ],
+      [
+       21.8919,
+       53.961
+      ],
+      [
+       21.6947,
+       53.6807
+      ],
+      [
+       21.5,
+       53.4
+      ],
+      [
+       21.375,
+       53.1082
+      ],
+      [
+       21.2517,
+       52.8163
+      ],
+      [
+       21.1301,
+       52.5242
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       20.9392,
+       51.988
+      ],
+      [
+       20.8692,
+       51.744
+      ],
+      [
+       20.8,
+       51.5
+      ],
+      [
+       20.7055,
+       51.2067
+      ],
+      [
+       20.6122,
+       50.9134
+      ],
+      [
+       20.52,
+       50.62
+      ],
+      [
+       20.6153,
+       50.9426
+      ],
+      [
+       20.7119,
+       51.265
+      ],
+      [
+       20.8098,
+       51.5874
+      ],
+      [
+       20.9092,
+       51.9098
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       21.0468,
+       52.4685
+      ],
+      [
+       21.084,
+       52.705
+      ],
+      [
+       21.5524,
+       52.8719
+      ],
+      [
+       22.0244,
+       53.0369
+      ],
+      [
+       22.5,
+       53.2
+      ],
+      [
+       22.9413,
+       53.3626
+      ],
+      [
+       23.386,
+       53.5237
+      ],
+      [
+       23.834,
+       53.683
+      ],
+      [
+       23.3577,
+       53.4701
+      ],
+      [
+       22.8863,
+       53.2553
+      ],
+      [
+       22.4195,
+       53.0387
+      ],
+      [
+       21.9574,
+       52.8202
+      ],
+      [
+       21.5,
+       52.6
+      ],
+      [
+       20.9953,
+       52.522
+      ],
+      [
+       20.4925,
+       52.4418
+      ],
+      [
+       19.9915,
+       52.3595
+      ],
+      [
+       19.4924,
+       52.2751
+      ],
+      [
+       18.9952,
+       52.1886
+      ],
+      [
+       18.5,
+       52.1
+      ],
+      [
+       17.9515,
+       52.0288
+      ],
+      [
+       17.4048,
+       51.955
+      ],
+      [
+       16.86,
+       51.8788
+      ],
+      [
+       16.317,
+       51.8
+      ],
+      [
+       15.8605,
+       51.7276
+      ],
+      [
+       15.4055,
+       51.6535
+      ],
+      [
+       14.952,
+       51.5776
+      ],
+      [
+       14.5,
+       51.5
+      ],
+      [
+       14.0333,
+       51.4665
+      ],
+      [
+       13.5673,
+       51.4311
+      ],
+      [
+       13.1021,
+       51.3939
+      ],
+      [
+       12.6377,
+       51.3549
+      ],
+      [
+       12.174,
+       51.314
+      ],
+      [
+       12.6377,
+       51.3549
+      ],
+      [
+       13.1021,
+       51.3939
+      ],
+      [
+       13.5673,
+       51.4311
+      ],
+      [
+       14.0333,
+       51.4665
+      ],
+      [
+       14.5,
+       51.5
+      ],
+      [
+       14.952,
+       51.5776
+      ],
+      [
+       15.4055,
+       51.6535
+      ],
+      [
+       15.8605,
+       51.7276
+      ],
+      [
+       16.317,
+       51.8
+      ],
+      [
+       16.86,
+       51.8788
+      ],
+      [
+       17.4048,
+       51.955
+      ],
+      [
+       17.9515,
+       52.0288
+      ],
+      [
+       18.5,
+       52.1
+      ],
+      [
+       19.0008,
+       52.1307
+      ],
+      [
+       19.5022,
+       52.1592
+      ],
+      [
+       20.0042,
+       52.1856
+      ],
+      [
+       20.5069,
+       52.2099
+      ],
+      [
+       21.01,
+       52.232
+      ],
+      [
+       21.4019,
+       52.4433
+      ],
+      [
+       21.7976,
+       52.6533
+      ],
+      [
+       22.1971,
+       52.862
+      ],
+      [
+       22.6005,
+       53.0694
+      ],
+      [
+       23.0077,
+       53.2753
+      ],
+      [
+       23.4189,
+       53.4799
+      ],
+      [
+       23.834,
+       53.683
+      ],
+      [
+       24.3639,
+       53.7511
+      ],
+      [
+       24.8955,
+       53.8169
+      ],
+      [
+       25.4288,
+       53.8803
+      ],
+      [
+       25.9636,
+       53.9413
+      ],
+      [
+       26.5,
+       54.0
+      ],
+      [
+       27.1026,
+       54.019
+      ],
+      [
+       27.7057,
+       54.035
+      ],
+      [
+       28.3092,
+       54.048
+      ],
+      [
+       28.913,
+       54.058
+      ],
+      [
+       29.3765,
+       54.0071
+      ],
+      [
+       29.8388,
+       53.9544
+      ],
+      [
+       30.3,
+       53.9
+      ],
+      [
+       30.6267,
+       53.6817
+      ],
+      [
+       30.9499,
+       53.4626
+      ],
+      [
+       31.2699,
+       53.2426
+      ],
+      [
+       31.5866,
+       53.0217
+      ],
+      [
+       31.9,
+       52.8
+      ],
+      [
+       32.1365,
+       52.5005
+      ],
+      [
+       32.3698,
+       52.2005
+      ],
+      [
+       32.6,
+       51.9
+      ],
+      [
+       32.8364,
+       51.6005
+      ],
+      [
+       33.0697,
+       51.3005
+      ],
+      [
+       33.3,
+       51.0
+      ],
+      [
+       33.4004,
+       50.8
+      ],
+      [
+       33.5,
+       50.6
+      ],
+      [
+       33.7353,
+       50.4005
+      ],
+      [
+       33.9686,
+       50.2005
+      ],
+      [
+       34.2,
+       50.0
+      ],
+      [
+       34.3255,
+       49.8001
+      ],
+      [
+       34.45,
+       49.6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "perevolochna",
+   "title": "Perevolochna",
+   "time": "11 July 1709",
+   "narrative": "The beaten army fell back south to the Dnieper at Perevolochna, pursued by Russian regular cavalry and some 3,000 Kalmyk auxiliaries. Charles and Mazepa crossed the river with their 1,500 men and made for Ottoman territory. The rest, led by Lewenhaupt, were forced to surrender there on 11 July, three days after the battle, and Peter sent many of the captured Swedes to Siberia. The shattered continental army could give little help in the years that followed, and the anti-Swedish coalition revived.",
+   "positions": {
+    "charles": {
+     "at": [
+      34.5,
+      49.0
+     ],
+     "state": "captured",
+     "by": "co"
+    },
+    "party": {
+     "at": [
+      29.482,
+      46.822
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "charles",
+     "type": "retreat",
+     "path": [
+      [
+       34.45,
+       49.6
+      ],
+      [
+       34.5,
+       49.3
+      ],
+      [
+       34.5,
+       49.0
+      ]
+     ]
+    },
+    {
+     "unit": "party",
+     "type": "retreat",
+     "path": [
+      [
+       34.45,
+       49.6
+      ],
+      [
+       34.5,
+       49.0
+      ],
+      [
+       32.5,
+       47.8
+      ],
+      [
+       30.8,
+       47.2
+      ],
+      [
+       29.482,
+       46.822
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.65,
+      49.1
+     ],
+     "text": "11 July: Swedish army surrenders",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1709,
+    "month": 7,
+    "day": 11
+   },
+   "camera": {
+    "center": [
+     32.0,
+     48.2
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "took the surrender",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "army captured",
+     "show": true
+    },
+    {
+     "name": "Charles XII of Sweden",
+     "wikidata": "Q52934",
+     "role": "escaped to Ottoman lands"
+    },
+    {
+     "name": "Ivan Mazepa",
+     "wikidata": "Q165419",
+     "role": "fled with Charles"
+    }
+   ],
+   "features": {
+    "perev": {
+     "active": true
+    },
+    "r-flight": {
+     "active": true,
+     "line": [
+      [
+       34.45,
+       49.6
+      ],
+      [
+       34.4752,
+       49.3
+      ],
+      [
+       34.5,
+       49.0
+      ],
+      [
+       34.0924,
+       48.7628
+      ],
+      [
+       33.6887,
+       48.5242
+      ],
+      [
+       33.2887,
+       48.2841
+      ],
+      [
+       32.8925,
+       48.0427
+      ],
+      [
+       32.5,
+       47.8
+      ],
+      [
+       32.0714,
+       47.6524
+      ],
+      [
+       31.6451,
+       47.5031
+      ],
+      [
+       31.2214,
+       47.3523
+      ],
+      [
+       30.8,
+       47.2
+      ],
+      [
+       30.3586,
+       47.0757
+      ],
+      [
+       29.9193,
+       46.9497
+      ],
+      [
+       29.482,
+       46.822
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bender",
+   "title": "Exile at Bender",
+   "time": "July 1709-Nov 1714",
+   "narrative": "Charles settled at Bender in Ottoman Moldavia, set up a court there and for years urged the sultan to attack Russia. When Peter demanded his eviction and was refused, he invaded; in July 1711 his army was trapped on the Pruth but bought its withdrawal with concessions, which also allowed Charles's return home, terms set out in the treaty of Adrianople in 1713. Charles had no wish to leave. In the Kalabalik of 1713 the sultan had him arrested and confined at Timurtash and Demotika. At last he gave up hope of an Ottoman front and rode home in about fourteen days, reaching Stralsund in November 1714.",
+   "positions": {
+    "party": {
+     "at": [
+      13.082,
+      54.31
+     ]
+    },
+    "charles": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "party",
+     "type": "march",
+     "path": [
+      [
+       29.482,
+       46.822
+      ],
+      [
+       26.5,
+       46.9
+      ],
+      [
+       24.5,
+       46.5
+      ],
+      [
+       21.5,
+       47.6
+      ],
+      [
+       19.0,
+       48.1
+      ],
+      [
+       16.4,
+       48.2
+      ],
+      [
+       13.5,
+       50.0
+      ],
+      [
+       12.9,
+       52.2
+      ],
+      [
+       13.082,
+       54.31
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1709,
+    "month": 7,
+    "day": 12,
+    "end": {
+     "year": 1714,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     22.0,
+     49.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "hosted, then arrested Charles",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "king in exile",
+     "show": true
+    },
+    {
+     "name": "Crimean Khanate",
+     "wikidata": "Q160440",
+     "role": "Ottoman vassal"
+    },
+    {
+     "name": "Charles XII of Sweden",
+     "wikidata": "Q52934",
+     "role": "Swedish king"
+    }
+   ],
+   "features": {
+    "bender": {
+     "active": true
+    },
+    "stralsund": {
+     "active": true
+    },
+    "r-home": {
+     "active": true,
+     "line": [
+      [
+       29.482,
+       46.822
+      ],
+      [
+       28.9857,
+       46.8404
+      ],
+      [
+       28.489,
+       46.8566
+      ],
+      [
+       27.9921,
+       46.8707
+      ],
+      [
+       27.4949,
+       46.8826
+      ],
+      [
+       26.9975,
+       46.8924
+      ],
+      [
+       26.5,
+       46.9
+      ],
+      [
+       25.9972,
+       46.8033
+      ],
+      [
+       25.4963,
+       46.7044
+      ],
+      [
+       24.9972,
+       46.6033
+      ],
+      [
+       24.5,
+       46.5
+      ],
+      [
+       24.079,
+       46.6619
+      ],
+      [
+       23.6555,
+       46.8222
+      ],
+      [
+       23.2294,
+       46.981
+      ],
+      [
+       22.8009,
+       47.1382
+      ],
+      [
+       22.3698,
+       47.2938
+      ],
+      [
+       21.9362,
+       47.4477
+      ],
+      [
+       21.5,
+       47.6
+      ],
+      [
+       21.0039,
+       47.7043
+      ],
+      [
+       20.5058,
+       47.8065
+      ],
+      [
+       20.0058,
+       47.9065
+      ],
+      [
+       19.5038,
+       48.0044
+      ],
+      [
+       19.0,
+       48.1
+      ],
+      [
+       18.4809,
+       48.1247
+      ],
+      [
+       17.9612,
+       48.147
+      ],
+      [
+       17.4412,
+       48.167
+      ],
+      [
+       16.9208,
+       48.1847
+      ],
+      [
+       16.4,
+       48.2
+      ],
+      [
+       16.0489,
+       48.4289
+      ],
+      [
+       15.6946,
+       48.6567
+      ],
+      [
+       15.3371,
+       48.8835
+      ],
+      [
+       14.9763,
+       49.1091
+      ],
+      [
+       14.6123,
+       49.3336
+      ],
+      [
+       14.2449,
+       49.5569
+      ],
+      [
+       13.8741,
+       49.779
+      ],
+      [
+       13.5,
+       50.0
+      ],
+      [
+       13.4177,
+       50.3145
+      ],
+      [
+       13.3343,
+       50.6289
+      ],
+      [
+       13.2498,
+       50.9432
+      ],
+      [
+       13.1642,
+       51.2575
+      ],
+      [
+       13.0773,
+       51.5717
+      ],
+      [
+       12.9893,
+       51.8859
+      ],
+      [
+       12.9,
+       52.2
+      ],
+      [
+       12.9291,
+       52.5517
+      ],
+      [
+       12.9587,
+       52.9034
+      ],
+      [
+       12.9888,
+       53.255
+      ],
+      [
+       13.0193,
+       53.6067
+      ],
+      [
+       13.0504,
+       53.9584
+      ],
+      [
+       13.082,
+       54.31
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "scania",
+   "title": "Denmark returns: Scania",
+   "time": "Oct 1709-1713",
+   "narrative": "After Poltava, Denmark-Norway re-entered the war. In November 1709 a Danish army landed at Raa near Helsingborg and occupied much of Scania, besieging Malmo and Landskrona. Magnus Stenbock rallied around 16,000 men and, on 10 March 1710, beat the Danes at Helsingborg; they left Scania. Stenbock later went to Pomerania, won at Gadebusch on 20 December 1712 and was then trapped and forced to surrender at Tonning in 1713.",
+   "positions": {
+    "dk-army": {
+     "at": [
+      12.74,
+      56.0
+     ]
+    },
+    "party": {
+     "state": "hidden"
+    },
+    "stenbock": {
+     "at": [
+      8.944,
+      54.319
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "dk-army",
+     "type": "landing",
+     "path": [
+      [
+       12.57,
+       55.687
+      ],
+      [
+       12.7,
+       55.85
+      ],
+      [
+       12.74,
+       56.0
+      ]
+     ]
+    },
+    {
+     "unit": "stenbock",
+     "type": "march",
+     "path": [
+      [
+       12.72,
+       56.078
+      ],
+      [
+       12.9,
+       55.9
+      ],
+      [
+       12.9,
+       55.1
+      ],
+      [
+       13.082,
+       54.31
+      ],
+      [
+       11.112,
+       53.672
+      ],
+      [
+       8.944,
+       54.319
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.97,
+      56.178
+     ],
+     "text": "Helsingborg, 10 March 1710",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1709,
+    "month": 10,
+    "end": {
+     "year": 1713,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     12.0,
+     55.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Denmark-Norway",
+     "wikidata": "Q62651",
+     "role": "renewed the war",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "defended Scania",
+     "show": true
+    },
+    {
+     "name": "Electorate of Saxony",
+     "wikidata": "Q156199",
+     "role": "rejoined the coalition"
+    },
+    {
+     "name": "Magnus Stenbock",
+     "wikidata": "Q449530",
+     "role": "Swedish field commander"
+    },
+    {
+     "name": "Battle of Helsingborg",
+     "wikidata": "Q705409",
+     "role": "Swedish victory, 1710"
+    },
+    {
+     "name": "Battle of Gadebusch",
+     "wikidata": "Q708866",
+     "role": "Swedish victory, 1712"
+    }
+   ],
+   "features": {
+    "scania": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       13.2929,
+       55.6575
+      ],
+      [
+       13.0444,
+       55.5326
+      ],
+      [
+       12.9704,
+       55.53
+      ],
+      [
+       12.9251,
+       55.5418
+      ],
+      [
+       12.8804,
+       55.5754
+      ],
+      [
+       12.6129,
+       55.989
+      ],
+      [
+       12.6238,
+       56.0309
+      ],
+      [
+       12.6984,
+       56.0681
+      ],
+      [
+       12.7743,
+       56.0693
+      ],
+      [
+       12.8383,
+       56.0465
+      ],
+      [
+       13.3114,
+       55.7224
+      ],
+      [
+       13.3136,
+       55.682
+      ]
+     ]
+    },
+    "helsingborg": {
+     "active": true
+    },
+    "gadebusch": {
+     "active": true
+    },
+    "tonning": {
+     "active": true
+    },
+    "cph": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "baltic",
+   "title": "The Baltic provinces fall",
+   "time": "1710",
+   "narrative": "In 1710 Russian armies took Riga, the most populous city of the Swedish realm, and Tallinn. Estonia and Livonia capitulated and were incorporated into the tsardom, and Viborg fell the same year and held against a Swedish attempt to retake it in 1711. The last Swedish forces in these plague-stricken provinces were evicted within a year of Poltava: Tallinn, the last city to fall, was taken in the autumn of 1710.",
+   "positions": {
+    "stenbock": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1710,
+    "end": {
+     "year": 1711,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     26.0,
+     58.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "conquered Livonia and Estonia",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "lost the Baltic provinces",
+     "show": true
+    }
+   ],
+   "features": {
+    "riga": {
+     "active": true,
+     "state": "captured",
+     "by": "co"
+    },
+    "tallinn": {
+     "active": true,
+     "state": "captured",
+     "by": "co"
+    },
+    "vyborg": {
+     "active": true,
+     "state": "captured",
+     "by": "co"
+    },
+    "ru-baltic": {
+     "active": true,
+     "state": "captured",
+     "by": "co",
+     "area": [
+      [
+       24.2487,
+       56.8749
+      ],
+      [
+       24.1129,
+       56.8412
+      ],
+      [
+       24.0034,
+       56.8564
+      ],
+      [
+       23.927,
+       56.9021
+      ],
+      [
+       23.9088,
+       56.9631
+      ],
+      [
+       24.5468,
+       59.4521
+      ],
+      [
+       24.6026,
+       59.5111
+      ],
+      [
+       24.7591,
+       59.5449
+      ],
+      [
+       28.193,
+       59.4827
+      ],
+      [
+       28.309,
+       59.4607
+      ],
+      [
+       28.3901,
+       59.3888
+      ],
+      [
+       28.3472,
+       59.3088
+      ],
+      [
+       26.8852,
+       58.3137
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "finland",
+   "title": "Finland and Gangut",
+   "time": "Aug 1712-Aug 1714",
+   "narrative": "Peter shifted his Finnish campaign to the coast. The thrust of 1712 under Apraksin stalled at the Kymijoki. In May 1713 a galley fleet carrying 12,000 men sailed from Kronstadt and took Helsinki, while the Swedes retreated inland; on 2 March 1714 the Russians won at Napue. In 1714 a Swedish squadron held the cape at Hango until Peter's galleys ran the blockade in calm weather and beat a small Swedish detachment at Gangut on 7 August. Russian troops went on to take the Aland islands, and the harsh occupation of Finland from 1714 to 1721 is remembered as the Great Wrath.",
+   "positions": {
+    "ru-galleys": {
+     "at": [
+      20.0,
+      60.2
+     ]
+    },
+    "sw-fleet": {
+     "at": [
+      22.6,
+      59.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-galleys",
+     "type": "sail",
+     "path": [
+      [
+       29.775,
+       59.991
+      ],
+      [
+       27.0,
+       60.0
+      ],
+      [
+       24.944,
+       60.167
+      ],
+      [
+       24.944,
+       60.167
+      ],
+      [
+       24.0,
+       59.8
+      ],
+      [
+       23.082,
+       59.937
+      ],
+      [
+       21.3,
+       59.9
+      ],
+      [
+       20.0,
+       60.2
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "sw-fleet",
+     "type": "sail",
+     "path": [
+      [
+       12.531,
+       55.962
+      ],
+      [
+       12.7,
+       55.5
+      ],
+      [
+       15.586,
+       56.162
+      ],
+      [
+       17.5,
+       56.2
+      ],
+      [
+       19.8,
+       57.0
+      ],
+      [
+       21.0,
+       58.2
+      ],
+      [
+       21.8,
+       59.3
+      ],
+      [
+       22.6,
+       59.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      22.617,
+      63.1
+     ],
+     "text": "Napue, 2 March 1714",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      22.882,
+      59.637
+     ],
+     "text": "Gangut, 7 Aug 1714",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1712,
+    "month": 8,
+    "end": {
+     "year": 1714,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     24.5,
+     61.4
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "conquered Finland",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "lost Finland",
+     "show": true
+    },
+    {
+     "name": "Battle of Gangut",
+     "wikidata": "Q681712",
+     "role": "first major Russian naval victory"
+    },
+    {
+     "name": "Battle of Napue",
+     "wikidata": "Q694122",
+     "role": "Russian victory, 1714"
+    }
+   ],
+   "features": {
+    "helsinki": {
+     "active": true
+    },
+    "napue": {
+     "active": true
+    },
+    "gangut": {
+     "active": true
+    },
+    "r-galleys": {
+     "active": true,
+     "line": [
+      [
+       29.775,
+       59.991
+      ],
+      [
+       28.3877,
+       60.0028
+      ],
+      [
+       27.0,
+       60.0
+      ],
+      [
+       25.9746,
+       60.0875
+      ],
+      [
+       24.944,
+       60.167
+      ],
+      [
+       24.0,
+       59.8
+      ],
+      [
+       23.082,
+       59.937
+      ],
+      [
+       21.3,
+       59.9
+      ],
+      [
+       20.0,
+       60.2
+      ]
+     ]
+    },
+    "fin-occ": {
+     "active": true,
+     "state": "captured",
+     "by": "co",
+     "area": [
+      [
+       25.0101,
+       60.0642
+      ],
+      [
+       24.8945,
+       60.0619
+      ],
+      [
+       22.2288,
+       60.344
+      ],
+      [
+       22.1156,
+       60.3736
+      ],
+      [
+       22.0677,
+       60.409
+      ],
+      [
+       22.0793,
+       63.0008
+      ],
+      [
+       22.0972,
+       63.0413
+      ],
+      [
+       22.1827,
+       63.0891
+      ],
+      [
+       25.6721,
+       64.0922
+      ],
+      [
+       25.8054,
+       64.1079
+      ],
+      [
+       25.937,
+       64.0897
+      ],
+      [
+       26.0255,
+       64.0434
+      ],
+      [
+       28.9498,
+       60.748
+      ],
+      [
+       28.9604,
+       60.6882
+      ],
+      [
+       28.9042,
+       60.6349
+      ],
+      [
+       28.7989,
+       60.6045
+      ]
+     ]
+    },
+    "vyborg": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "stralsund",
+   "title": "Stralsund falls",
+   "time": "Nov 1714-Dec 1715",
+   "narrative": "Charles reached Stralsund in November 1714. Hanover had allied with Russia in 1710, and Brandenburg-Prussia, formally neutral until then, declared war on Sweden in the summer of 1715. Charles was now at war with much of northern Europe and Stralsund was doomed: he held it until December 1715 and escaped only days before it fell. When Wismar surrendered in 1716, all of Sweden's Baltic and German possessions were lost.",
+   "date": {
+    "year": 1714,
+    "month": 11,
+    "end": {
+     "year": 1715,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     12.5,
+     54.2
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "lost its German lands",
+     "show": true
+    },
+    {
+     "name": "Electorate of Hanover",
+     "wikidata": "Q706018",
+     "role": "joined the coalition",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "joined 1715"
+    },
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "George I joined 1717"
+    }
+   ],
+   "features": {
+    "stralsund": {
+     "active": true,
+     "state": "captured",
+     "by": "co"
+    },
+    "wismar": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "norway",
+   "title": "Norway and the death of Charles",
+   "time": "Feb 1716-Nov 1718",
+   "narrative": "Back in Sweden, Charles launched two Norwegian campaigns, the first in February 1716, to force Frederick IV into a separate peace and keep Britain out of the Baltic. A joint Russian-Danish invasion of Scania mustered in September 1716 was called off two days before the descent. Charles was shot dead while besieging Fredriksten on 30 November 1718 (old style); Norwegian operations ended and his sister Ulrika Eleonora succeeded him.",
+   "positions": {
+    "party": {
+     "at": [
+      11.396,
+      59.12
+     ],
+     "state": "killed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "party",
+     "type": "march",
+     "path": [
+      [
+       13.082,
+       54.31
+      ],
+      [
+       13.8,
+       55.4
+      ],
+      [
+       13.3,
+       56.7
+      ],
+      [
+       12.2,
+       58.2
+      ],
+      [
+       11.396,
+       59.12
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      10.996,
+      59.42
+     ],
+     "text": "Charles XII killed, 30 Nov 1718 (OS)",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1716,
+    "month": 2,
+    "end": {
+     "year": 1718,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     13.0,
+     57.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "invading Norway",
+     "show": true
+    },
+    {
+     "name": "Denmark-Norway",
+     "wikidata": "Q62651",
+     "role": "held Norway",
+     "show": true
+    },
+    {
+     "name": "Siege of Fredriksten",
+     "wikidata": "Q2815407",
+     "role": "Charles XII killed"
+    },
+    {
+     "name": "Charles XII of Sweden",
+     "wikidata": "Q52934",
+     "role": "Swedish king, killed"
+    }
+   ],
+   "features": {
+    "fredriksten": {
+     "active": true
+    },
+    "cph": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "raids",
+   "title": "Raids on the Swedish coast",
+   "time": "July 1719-1721",
+   "narrative": "With Charles dead, Sweden still would not accept Peter's terms. In July 1719 a Russian fleet sailed for the east coast and its galleys carried nearly 30,000 men ashore, burning Norrtalje, Sodertalje, Nykoping and Norrkoping and most of the Stockholm archipelago; a thrust at the capital was stopped at Staket on 13 August. In Denmark's quarrel, Tordenskjold took Marstrand in 1719, and Frederiksborg ended it in 1720. On 7 August 1720 the Swedes fought the galleys at Grengam, ending that year's raids. Selanger in May 1721 was the war's last battle.",
+   "positions": {
+    "ru-galleys": {
+     "at": [
+      19.2,
+      59.45
+     ]
+    },
+    "sw-fleet": {
+     "at": [
+      20.3,
+      60.0
+     ]
+    },
+    "party": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-galleys",
+     "type": "sail",
+     "path": [
+      [
+       20.0,
+       60.2
+      ],
+      [
+       19.6,
+       59.8
+      ],
+      [
+       19.2,
+       59.45
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "sw-fleet",
+     "type": "sail",
+     "path": [
+      [
+       22.6,
+       59.7
+      ],
+      [
+       21.8,
+       59.9
+      ],
+      [
+       20.3,
+       60.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.6,
+      60.2
+     ],
+     "text": "Grengam, 7 Aug 1720",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1719,
+    "month": 7,
+    "end": {
+     "year": 1721,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     19.0,
+     59.7
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "raided the Swedish coast",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "forced to defend its heartland",
+     "show": true
+    },
+    {
+     "name": "Battle of Grengam",
+     "wikidata": "Q338370",
+     "role": "Swedish squadron against the galleys, 1720"
+    },
+    {
+     "name": "Treaty of Frederiksborg",
+     "wikidata": "Q699753",
+     "role": "peace with Denmark, 1720"
+    },
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "allied fleet joined Sweden"
+    }
+   ],
+   "features": {
+    "stockholm": {
+     "active": true
+    },
+    "staket": {
+     "active": true
+    },
+    "grengam": {
+     "active": true
+    },
+    "raid-coast": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       16.2513,
+       58.51
+      ],
+      [
+       16.1516,
+       58.5063
+      ],
+      [
+       16.044,
+       58.5462
+      ],
+      [
+       16.0175,
+       58.5966
+      ],
+      [
+       16.0715,
+       58.6594
+      ],
+      [
+       18.5823,
+       59.8277
+      ],
+      [
+       18.7115,
+       59.8497
+      ],
+      [
+       18.8339,
+       59.8196
+      ],
+      [
+       18.8769,
+       59.7723
+      ],
+      [
+       18.8608,
+       59.721
+      ],
+      [
+       18.2109,
+       59.2757
+      ],
+      [
+       17.1335,
+       58.6916
+      ],
+      [
+       17.0666,
+       58.6686
+      ]
+     ]
+    },
+    "frederiksborg": {
+     "active": true
+    },
+    "r-galleys": {
+     "active": true,
+     "line": [
+      [
+       29.775,
+       59.991
+      ],
+      [
+       28.3877,
+       60.0028
+      ],
+      [
+       27.0,
+       60.0
+      ],
+      [
+       25.9746,
+       60.0875
+      ],
+      [
+       24.944,
+       60.167
+      ],
+      [
+       24.0,
+       59.8
+      ],
+      [
+       23.082,
+       59.937
+      ],
+      [
+       21.3,
+       59.9
+      ],
+      [
+       20.0,
+       60.2
+      ],
+      [
+       19.6,
+       59.8
+      ],
+      [
+       19.2,
+       59.45
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "nystad",
+   "title": "Peace of Nystad",
+   "time": "10 Sept 1721",
+   "narrative": "Sweden and Russia made peace at Nystad, signed on 30 August 1721 old style, 10 September new style. Russia kept Estonia, Livonia and Ingria and part of Kexholm and Viborg and gave Finland back. Earlier treaties of Stockholm gave Bremen-Verden to Hanover and part of Swedish Pomerania to Prussia, and the treaty of Frederiksborg had cost Holstein-Gottorp its share of Schleswig, which passed to Denmark. Russia now ranked among the great powers; Sweden did not.",
+   "date": {
+    "year": 1721,
+    "month": 9,
+    "day": 10
+   },
+   "camera": {
+    "center": [
+     22.0,
+     59.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "victor, gained the Baltic provinces",
+     "show": true
+    },
+    {
+     "name": "Swedish Empire",
+     "wikidata": "Q215443",
+     "role": "lost its empire",
+     "show": true
+    },
+    {
+     "name": "Treaty of Nystad",
+     "wikidata": "Q153286",
+     "role": "ended the war"
+    },
+    {
+     "name": "Peter the Great",
+     "wikidata": "Q8479",
+     "role": "first emperor"
+    }
+   ],
+   "features": {
+    "nystad": {
+     "active": true
+    },
+    "tallinn": {
+     "active": true
+    },
+    "riga": {
+     "active": true
+    },
+    "stockholm": {
+     "active": true
+    },
+    "ru-baltic": {
+     "active": true,
+     "state": "captured",
+     "by": "co",
+     "area": [
+      [
+       24.2487,
+       56.8749
+      ],
+      [
+       24.1507,
+       56.844
+      ],
+      [
+       24.0034,
+       56.8564
+      ],
+      [
+       23.927,
+       56.9021
+      ],
+      [
+       23.9088,
+       56.9631
+      ],
+      [
+       24.5468,
+       59.4521
+      ],
+      [
+       24.5765,
+       59.4939
+      ],
+      [
+       24.6371,
+       59.5261
+      ],
+      [
+       28.6306,
+       60.8016
+      ],
+      [
+       28.7533,
+       60.8168
+      ],
+      [
+       28.8729,
+       60.7966
+      ],
+      [
+       28.95,
+       60.7477
+      ],
+      [
+       28.9594,
+       60.6861
+      ],
+      [
+       28.3873,
+       59.353
+      ],
+      [
+       28.3472,
+       59.3088
+      ],
+      [
+       26.8639,
+       58.3009
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

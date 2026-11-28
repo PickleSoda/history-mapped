@@ -1,0 +1,2392 @@
+{
+ "schema": 3,
+ "slug": "vietnam-war",
+ "kind": "war",
+ "entity": {
+  "name": "Vietnam War",
+  "wikidata": "Q8740"
+ },
+ "title": "Vietnam War, 1955-1975",
+ "date_label": "1955-1975",
+ "year": 1955,
+ "period": {
+  "start": {
+   "year": 1955,
+   "month": 11
+  },
+  "end": {
+   "year": 1976,
+   "month": 7
+  }
+ },
+ "camera": {
+  "center": [
+   106.5,
+   15.5
+  ],
+  "zoom": 4.9
+ },
+ "intro": "The Vietnam War, fought from about 1955 to 30 April 1975, was a colonial aftermath, a civil war and a Cold War theatre at once. After the 1954 partition North Vietnam, aided by China and the Soviet Union, backed an insurgency in the South, whose government depended on the United States. American forces entered in strength from 1965. The Tet Offensive of 1968 was a tactical defeat for the communists but fed growing opposition to the war in the United States, and from 1969 the United States handed the fighting to the South Vietnamese army, while allied ground attacks crossed into Cambodia in 1970 and Laos in 1971. The 1973 Paris Accords ended direct US involvement; in 1975 a final northern offensive took Saigon.",
+ "outcome": "North Vietnamese victory: Saigon fell on 30 April 1975 and Vietnam was reunified in 1976, with Laos and Cambodia also under communist rule.",
+ "uncertainty": "The Ho Chi Minh Trail is a schematic line through Laos and the Cambodian border, not a surveyed road. The Gulf of Tonkin ship position, the Tay Ninh point, the shaded border-sanctuary, northern-provinces and 1975 territorial areas, and every unit move are reconstructions. Casualty estimates differ widely: Vietnamese dead range from about 966,000 to over 3 million in the sources, and the account of the 4 August 1964 incident was revised by a document declassified in 2005. Unit markers stand for forces, not exact deployments.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "North Vietnam and allies",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "United States and South Vietnam",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Ho Chi Minh Trail (schematic)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Vietnam War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vietnam_War",
+   "kind": "web"
+  },
+  {
+   "title": "Viet Cong - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Viet_Cong",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Menu - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Menu",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Lam Son 719 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Lam_Son_719",
+   "kind": "web"
+  },
+  {
+   "title": "Easter Offensive - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Easter_Offensive",
+   "kind": "web"
+  },
+  {
+   "title": "Khmer Republic - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Khmer_Republic",
+   "kind": "web"
+  },
+  {
+   "title": "Kingdom of Laos - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Laos",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "n",
+   "name": "North Vietnam and allies",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Democratic Republic of Vietnam",
+    "wikidata": "Q172640"
+   }
+  },
+  {
+   "id": "s",
+   "name": "South Vietnam",
+   "color": "#2563eb",
+   "polity": {
+    "name": "Republic of Vietnam",
+    "wikidata": "Q180573"
+   }
+  },
+  {
+   "id": "us",
+   "name": "United States",
+   "color": "#0ea5e9",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "vc",
+   "side": "n",
+   "kind": "group",
+   "label": "Viet Cong"
+  },
+  {
+   "id": "convoy",
+   "side": "n",
+   "kind": "caravan",
+   "label": "Trail convoy"
+  },
+  {
+   "id": "pavn",
+   "side": "n",
+   "kind": "army",
+   "label": "PAVN main force"
+  },
+  {
+   "id": "us",
+   "side": "us",
+   "kind": "army",
+   "label": "US ground forces"
+  },
+  {
+   "id": "arvn",
+   "side": "s",
+   "kind": "army",
+   "label": "ARVN"
+  },
+  {
+   "id": "arvnn",
+   "side": "s",
+   "kind": "army",
+   "label": "ARVN northern forces"
+  },
+  {
+   "id": "ship",
+   "side": "us",
+   "kind": "ship",
+   "label": "USS Maddox"
+  }
+ ],
+ "features": [
+  {
+   "id": "hanoi",
+   "kind": "city",
+   "label": "Hanoi",
+   "at": [
+    105.854,
+    21.028
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hanoi"
+   }
+  },
+  {
+   "id": "haiphong",
+   "kind": "port",
+   "label": "Haiphong",
+   "at": [
+    106.679,
+    20.883
+   ],
+   "active": false
+  },
+  {
+   "id": "saigon",
+   "kind": "city",
+   "label": "Saigon",
+   "at": [
+    106.7,
+    10.779
+   ],
+   "active": false
+  },
+  {
+   "id": "danang",
+   "kind": "port",
+   "label": "Da Nang",
+   "at": [
+    108.224,
+    16.069
+   ],
+   "active": false
+  },
+  {
+   "id": "hue",
+   "kind": "city",
+   "label": "Hue",
+   "at": [
+    107.586,
+    16.464
+   ],
+   "active": false
+  },
+  {
+   "id": "khesanh",
+   "kind": "site",
+   "label": "Khe Sanh",
+   "at": [
+    106.738,
+    16.627
+   ],
+   "active": false
+  },
+  {
+   "id": "bmt",
+   "kind": "city",
+   "label": "Ban Me Thuot",
+   "at": [
+    108.048,
+    12.68
+   ],
+   "active": false
+  },
+  {
+   "id": "pleiku",
+   "kind": "city",
+   "label": "Pleiku",
+   "at": [
+    108.0,
+    13.977
+   ],
+   "active": false
+  },
+  {
+   "id": "kontum",
+   "kind": "city",
+   "label": "Kon Tum",
+   "at": [
+    108.0,
+    14.348
+   ],
+   "active": false
+  },
+  {
+   "id": "dakto",
+   "kind": "site",
+   "label": "Dak To",
+   "at": [
+    107.799,
+    14.651
+   ],
+   "active": false
+  },
+  {
+   "id": "xuanloc",
+   "kind": "city",
+   "label": "Xuan Loc",
+   "at": [
+    107.239,
+    10.923
+   ],
+   "active": false
+  },
+  {
+   "id": "anloc",
+   "kind": "city",
+   "label": "An Loc",
+   "at": [
+    106.602,
+    11.653
+   ],
+   "active": false
+  },
+  {
+   "id": "quangtri",
+   "kind": "city",
+   "label": "Quang Tri",
+   "at": [
+    107.186,
+    16.754
+   ],
+   "active": false
+  },
+  {
+   "id": "tchepone",
+   "kind": "site",
+   "label": "Tchepone",
+   "at": [
+    106.237,
+    16.682
+   ],
+   "active": false
+  },
+  {
+   "id": "phnom",
+   "kind": "city",
+   "label": "Phnom Penh",
+   "at": [
+    104.92,
+    11.568
+   ],
+   "active": false
+  },
+  {
+   "id": "sihanouk",
+   "kind": "port",
+   "label": "Sihanoukville",
+   "at": [
+    103.522,
+    10.622
+   ],
+   "active": false
+  },
+  {
+   "id": "vientiane",
+   "kind": "city",
+   "label": "Vientiane",
+   "at": [
+    102.613,
+    17.964
+   ],
+   "active": false
+  },
+  {
+   "id": "tayninh",
+   "kind": "site",
+   "label": "Tay Ninh (approx.)",
+   "at": [
+    106.1,
+    11.31
+   ],
+   "active": false
+  },
+  {
+   "id": "tonkin",
+   "kind": "site",
+   "label": "Gulf of Tonkin (approx.)",
+   "at": [
+    107.6,
+    19.3
+   ],
+   "active": false
+  },
+  {
+   "id": "trail",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Ho Chi Minh Trail (schematic)",
+   "line": [
+    [
+     105.691,
+     18.736
+    ],
+    [
+     105.7208,
+     18.3807
+    ],
+    [
+     105.7505,
+     18.0253
+    ],
+    [
+     105.78,
+     17.67
+    ],
+    [
+     105.8947,
+     17.4231
+    ],
+    [
+     106.0091,
+     17.1761
+    ],
+    [
+     106.1232,
+     16.9291
+    ],
+    [
+     106.237,
+     16.682
+    ],
+    [
+     106.3402,
+     16.4057
+    ],
+    [
+     106.4431,
+     16.1293
+    ],
+    [
+     106.5456,
+     15.8529
+    ],
+    [
+     106.648,
+     15.5765
+    ],
+    [
+     106.75,
+     15.3
+    ],
+    [
+     106.7877,
+     14.975
+    ],
+    [
+     106.8252,
+     14.65
+    ],
+    [
+     106.8627,
+     14.325
+    ],
+    [
+     106.9,
+     14.0
+    ],
+    [
+     106.9251,
+     13.65
+    ],
+    [
+     106.9501,
+     13.3
+    ],
+    [
+     106.9751,
+     12.95
+    ],
+    [
+     107.0,
+     12.6
+    ],
+    [
+     106.8664,
+     12.3667
+    ],
+    [
+     106.7331,
+     12.1334
+    ],
+    [
+     106.6,
+     11.9
+    ],
+    [
+     106.4331,
+     11.7034
+    ],
+    [
+     106.2664,
+     11.5068
+    ],
+    [
+     106.1,
+     11.31
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  },
+  {
+   "id": "sanct",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Border sanctuaries struck, 1969-70",
+   "area": [
+    [
+     106.0756,
+     11.8065
+    ],
+    [
+     106.1674,
+     11.9107
+    ],
+    [
+     106.2726,
+     11.9285
+    ],
+    [
+     106.3949,
+     11.8606
+    ],
+    [
+     106.4323,
+     11.7278
+    ],
+    [
+     106.1694,
+     10.9494
+    ],
+    [
+     106.0924,
+     10.8774
+    ],
+    [
+     105.9876,
+     10.8595
+    ],
+    [
+     105.8656,
+     10.9273
+    ],
+    [
+     105.8281,
+     11.0599
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Northern provinces overrun, 1972",
+   "area": [
+    [
+     106.7781,
+     16.4977
+    ],
+    [
+     106.6964,
+     16.4981
+    ],
+    [
+     106.6135,
+     16.564
+    ],
+    [
+     106.6035,
+     16.6668
+    ],
+    [
+     106.6723,
+     16.7463
+    ],
+    [
+     107.1733,
+     16.8883
+    ],
+    [
+     107.2534,
+     16.8725
+    ],
+    [
+     107.3108,
+     16.8166
+    ],
+    [
+     107.3205,
+     16.7138
+    ],
+    [
+     107.2514,
+     16.6345
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  },
+  {
+   "id": "north75",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Territory taken by PAVN, March-April 1975",
+   "area": [
+    [
+     108.14,
+     12.6755
+    ],
+    [
+     108.1108,
+     12.6142
+    ],
+    [
+     108.046,
+     12.5901
+    ],
+    [
+     107.9824,
+     12.6169
+    ],
+    [
+     107.9577,
+     12.6621
+    ],
+    [
+     107.094,
+     16.7358
+    ],
+    [
+     107.1078,
+     16.8039
+    ],
+    [
+     107.1681,
+     16.8423
+    ],
+    [
+     107.239,
+     16.8282
+    ],
+    [
+     108.2772,
+     16.143
+    ],
+    [
+     108.3165,
+     16.0826
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  }
+ ],
+ "steps": [
+  {
+   "id": "partition",
+   "title": "Two Vietnams",
+   "time": "1955 to 1957",
+   "narrative": "After the French defeat the 1954 Geneva settlement split Vietnam at the 17th parallel. In the north Ho Chi Minh's communists ruled from Hanoi; in the south Ngo Dinh Diem, backed by the United States, took control, and the Republic of Vietnam dates from October 1955. Le Duan's 1956 plan to revive armed struggle was rejected, as China and the Soviet Union opposed armed confrontation, yet tentative measures began that December. From 1957 the Viet Cong stepped up guerrilla warfare in the South, so civil war was part of the conflict from its first days.",
+   "positions": {
+    "vc": {
+     "at": [
+      106.1,
+      11.31
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      107.036,
+      16.988
+     ],
+     "text": "17th parallel",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1955,
+    "month": 11,
+    "end": {
+     "year": 1957,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     106.5,
+     16.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "communist north",
+     "show": true
+    },
+    {
+     "name": "Republic of Vietnam",
+     "wikidata": "Q180573",
+     "role": "US-backed south",
+     "show": true
+    },
+    {
+     "name": "Ho Chi Minh",
+     "wikidata": "Q36014",
+     "role": "leader of the north"
+    },
+    {
+     "name": "Ngo Dinh Diem",
+     "wikidata": "Q192502",
+     "role": "ruler of the south"
+    },
+    {
+     "name": "Le Duan",
+     "wikidata": "Q466001",
+     "role": "southern communist leader"
+    }
+   ],
+   "features": {
+    "hanoi": {
+     "active": true
+    },
+    "saigon": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "trail",
+   "title": "The road south",
+   "time": "May 1959",
+   "narrative": "In January 1959 the Vietnamese Workers' Party approved a people's war in the South. In May it set up Group 559 to upgrade the Ho Chi Minh Trail, then a six-month mountain trek through Laos. About 500 men regrouped in 1954 went south along it in its first year, and the first arms delivery was completed in August. On 28 July North Vietnamese and Pathet Lao forces invaded Laos, fighting the Royal Lao Army along the border. The trail line here is a schematic reconstruction of a network of tracks, not a surveyed road.",
+   "positions": {
+    "convoy": {
+     "at": [
+      106.1,
+      11.31
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "convoy",
+     "type": "march",
+     "path": [
+      [
+       105.691,
+       18.736
+      ],
+      [
+       105.78,
+       17.67
+      ],
+      [
+       106.237,
+       16.682
+      ],
+      [
+       106.75,
+       15.3
+      ],
+      [
+       106.9,
+       14.0
+      ],
+      [
+       107.0,
+       12.6
+      ],
+      [
+       106.6,
+       11.9
+      ],
+      [
+       106.1,
+       11.31
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1959,
+    "month": 5,
+    "end": {
+     "year": 1959,
+     "month": 8
+    }
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "built the trail"
+    },
+    {
+     "name": "Pathet Lao",
+     "wikidata": "Q858887",
+     "role": "Lao allies"
+    },
+    {
+     "name": "Kingdom of Laos",
+     "wikidata": "Q870055",
+     "role": "trail ran through it",
+     "show": true
+    }
+   ],
+   "features": {
+    "trail": {
+     "active": true,
+     "line": [
+      [
+       105.691,
+       18.736
+      ],
+      [
+       105.7208,
+       18.3807
+      ],
+      [
+       105.7505,
+       18.0253
+      ],
+      [
+       105.78,
+       17.67
+      ],
+      [
+       105.8947,
+       17.4231
+      ],
+      [
+       106.0091,
+       17.1761
+      ],
+      [
+       106.1232,
+       16.9291
+      ],
+      [
+       106.237,
+       16.682
+      ],
+      [
+       106.3402,
+       16.4057
+      ],
+      [
+       106.4431,
+       16.1293
+      ],
+      [
+       106.5456,
+       15.8529
+      ],
+      [
+       106.648,
+       15.5765
+      ],
+      [
+       106.75,
+       15.3
+      ],
+      [
+       106.7877,
+       14.975
+      ],
+      [
+       106.8252,
+       14.65
+      ],
+      [
+       106.8627,
+       14.325
+      ],
+      [
+       106.9,
+       14.0
+      ],
+      [
+       106.9251,
+       13.65
+      ],
+      [
+       106.9501,
+       13.3
+      ],
+      [
+       106.9751,
+       12.95
+      ],
+      [
+       107.0,
+       12.6
+      ],
+      [
+       106.8664,
+       12.3667
+      ],
+      [
+       106.7331,
+       12.1334
+      ],
+      [
+       106.6,
+       11.9
+      ],
+      [
+       106.4331,
+       11.7034
+      ],
+      [
+       106.2664,
+       11.5068
+      ],
+      [
+       106.1,
+       11.31
+      ]
+     ]
+    },
+    "tchepone": {
+     "active": true
+    },
+    "vientiane": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "nlf",
+   "title": "The Front is formed",
+   "time": "September to December 1960",
+   "narrative": "At its Third Party Congress in September 1960 the northern party authorised a National Liberation Front for South Vietnam, set up on 20 December in the borderlands of Tay Ninh. It called on every anti-government insurgent, communist or not, to fight under one banner, while Hanoi hid its control. Its activities were directed through COSVN. The Front demanded the withdrawal of American personnel and a non-aligned foreign policy, and its leaders were often kept secret. The Tay Ninh point is approximate.",
+   "positions": {
+    "convoy": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1960,
+    "month": 9,
+    "end": {
+     "year": 1960,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     106.4,
+     13.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "National Liberation Front of South Vietnam",
+     "wikidata": "Q174423",
+     "role": "insurgent front",
+     "show": false
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "directed it"
+    }
+   ],
+   "features": {
+    "tayninh": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "tonkin",
+   "title": "The Gulf of Tonkin",
+   "time": "August 1964",
+   "narrative": "In early 1964 South Vietnamese commandos began US-backed raids on the northern coast. On 2 August the destroyer USS Maddox, on a patrol supporting them, fired on approaching torpedo boats. A second attack reported on 4 August is now known not to have happened, and the intelligence had been skewed. The incident led the United States to strike Vietnamese gunboats, and on 7 August Congress passed the Gulf of Tonkin Resolution, which Johnson used as authority to widen the war. The ship's position on the map is only indicative.",
+   "positions": {
+    "vc": {
+     "state": "hidden"
+    },
+    "ship": {
+     "at": [
+      107.6,
+      19.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ship",
+     "type": "sail",
+     "path": [
+      [
+       107.9,
+       18.9
+      ],
+      [
+       107.6,
+       19.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1964,
+    "month": 8,
+    "end": {
+     "year": 1964,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     107.5,
+     18.3
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "struck gunboats",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "accused of the attacks"
+    },
+    {
+     "name": "Lyndon B. Johnson",
+     "wikidata": "Q9640",
+     "role": "president"
+    }
+   ],
+   "features": {
+    "tonkin": {
+     "active": true
+    },
+    "haiphong": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "landing",
+   "title": "Rolling Thunder and the Marines",
+   "time": "March 1965",
+   "narrative": "After an attack on a US base in February 1965 air strikes began, and Operation Rolling Thunder went on for three years, dropping about a million tons of ordnance on the North to force it to stop supporting the Viet Cong. On 8 March 3,500 Marines landed near Da Nang to guard the air base. It was the start of the American ground war, and by December the force had grown to nearly 200,000. Public opinion at home overwhelmingly backed the deployment.",
+   "positions": {
+    "ship": {
+     "state": "hidden"
+    },
+    "us": {
+     "at": [
+      108.224,
+      16.069
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us",
+     "type": "landing",
+     "path": [
+      [
+       108.6,
+       16.1
+      ],
+      [
+       108.224,
+       16.069
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1965,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     106.9,
+     17.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "entered the ground war",
+     "show": true
+    },
+    {
+     "name": "Operation Rolling Thunder",
+     "wikidata": "Q547247",
+     "role": "air campaign"
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "bombed"
+    }
+   ],
+   "features": {
+    "danang": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "buildup",
+   "title": "Westmoreland's war",
+   "time": "1965 to 1967",
+   "narrative": "General William Westmoreland judged that American troops could defeat the Viet Cong and pressed for an aggressive offensive posture, sidelining the South Vietnamese army. His three-phase plan aimed to halt the losing trend by the end of 1965, then seize the initiative, and the commitment became open-ended. American forces in the country would peak at 543,400 in April 1969, while allied contingents including South Korea and Australia also joined. Hanoi sent its own regulars south along the trail to meet them.",
+   "positions": {
+    "pavn": {
+     "at": [
+      108.0,
+      13.977
+     ]
+    },
+    "us": {
+     "at": [
+      107.586,
+      16.464
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pavn",
+     "type": "march",
+     "path": [
+      [
+       105.691,
+       18.736
+      ],
+      [
+       105.78,
+       17.67
+      ],
+      [
+       106.237,
+       16.682
+      ],
+      [
+       106.75,
+       15.3
+      ],
+      [
+       107.3,
+       14.6
+      ],
+      [
+       108.0,
+       13.977
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "us",
+     "type": "advance",
+     "path": [
+      [
+       108.224,
+       16.069
+      ],
+      [
+       107.586,
+       16.464
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1965,
+    "month": 7,
+    "end": {
+     "year": 1967,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "William Westmoreland",
+     "wikidata": "Q298793",
+     "role": "US commander",
+     "show": false
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "main intervenor",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "sent regulars south"
+    }
+   ],
+   "features": {
+    "hue": {
+     "active": true
+    },
+    "pleiku": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "khesanh",
+   "title": "Lured to the hinterland",
+   "time": "Late 1967",
+   "narrative": "In late 1967 North Vietnamese regulars lured American forces into the hinterlands at Dak To and at the Marine base of Khe Sanh, where the Hill Fights were fought. These were diversions, meant to draw US strength toward the Central Highlands and the border while preparations for a far larger blow went on. Le Duan led the militant line in Hanoi and wanted a decisive victory through a general uprising in the cities. In November Westmoreland had told Americans that the end 'comes into view'.",
+   "positions": {
+    "us": {
+     "at": [
+      106.738,
+      16.627
+     ]
+    },
+    "pavn": {
+     "at": [
+      107.799,
+      14.651
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us",
+     "type": "advance",
+     "path": [
+      [
+       107.586,
+       16.464
+      ],
+      [
+       106.738,
+       16.627
+      ]
+     ]
+    },
+    {
+     "unit": "pavn",
+     "type": "march",
+     "path": [
+      [
+       108.0,
+       13.977
+      ],
+      [
+       107.799,
+       14.651
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 10,
+    "end": {
+     "year": 1967,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     107.2,
+     15.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "planned the offensive"
+    },
+    {
+     "name": "Le Duan",
+     "wikidata": "Q466001",
+     "role": "militant line"
+    },
+    {
+     "name": "William Westmoreland",
+     "wikidata": "Q298793",
+     "role": "optimistic public claims"
+    }
+   ],
+   "features": {
+    "khesanh": {
+     "active": true
+    },
+    "dakto": {
+     "active": true
+    },
+    "kontum": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "tet",
+   "title": "The Tet Offensive",
+   "time": "January to February 1968",
+   "narrative": "In late January 1968 more than 85,000 Viet Cong and North Vietnamese troops attacked over 100 cities and bases, including the US Embassy in Saigon. Most places were retaken within weeks, but the former imperial capital Hue was held for 26 days, and about 2,800 civilians and prisoners were executed there. American firepower left 80 percent of the city in ruins. The hoped-for uprising and ARVN defections never came, so the offensive failed militarily, yet it shocked the American public, whose approval of the war fell from 40 to 26 percent.",
+   "positions": {
+    "pavn": {
+     "at": [
+      107.586,
+      16.464
+     ]
+    },
+    "vc": {
+     "at": [
+      106.7,
+      10.779
+     ]
+    },
+    "us": {
+     "at": [
+      107.586,
+      16.464
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pavn",
+     "type": "attack",
+     "path": [
+      [
+       107.799,
+       14.651
+      ],
+      [
+       107.2,
+       15.2
+      ],
+      [
+       107.586,
+       16.464
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "vc",
+     "type": "attack",
+     "path": [
+      [
+       106.1,
+       11.31
+      ],
+      [
+       106.7,
+       10.779
+      ]
+     ]
+    },
+    {
+     "unit": "us",
+     "type": "advance",
+     "path": [
+      [
+       106.738,
+       16.627
+      ],
+      [
+       107.586,
+       16.464
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1968,
+    "month": 1,
+    "end": {
+     "year": 1968,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     107.4,
+     13.8
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Tet Offensive",
+     "wikidata": "Q82542",
+     "role": "the offensive",
+     "show": false
+    },
+    {
+     "name": "National Liberation Front of South Vietnam",
+     "wikidata": "Q174423",
+     "role": "main attackers"
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "planned it"
+    },
+    {
+     "name": "Republic of Vietnam",
+     "wikidata": "Q180573",
+     "role": "attacked",
+     "show": true
+    }
+   ],
+   "features": {
+    "saigon": {
+     "active": true,
+     "state": "contested"
+    },
+    "hue": {
+     "active": true,
+     "state": "captured",
+     "by": "n"
+    },
+    "quangtri": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "aftertet",
+   "title": "Talks begin",
+   "time": "March to October 1968",
+   "narrative": "Westmoreland and General Earle Wheeler, chairman of the Joint Chiefs, asked for more than 200,000 extra troops; the request leaked, and Westmoreland was replaced by his deputy Creighton Abrams in March 1968. Johnson declined to seek re-election, and on 10 May peace talks opened in Paris. They stalled for five months until Johnson halted the bombing of the North. Hanoi had grasped that total victory was out of reach and settled on the formula of talking while fighting, so the May Offensive, and another offensive two months later, ran alongside the negotiations.",
+   "positions": {
+    "pavn": {
+     "state": "hidden"
+    },
+    "us": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1968,
+    "month": 3,
+    "end": {
+     "year": 1968,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     106.9,
+     16.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Lyndon B. Johnson",
+     "wikidata": "Q9640",
+     "role": "stood down"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "began talks",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "talking while fighting"
+    }
+   ],
+   "features": {
+    "hue": {
+     "active": true,
+     "state": "held"
+    },
+    "saigon": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "menu",
+   "title": "Secret bombing of Cambodia",
+   "time": "March 1969",
+   "narrative": "Cambodia had been neutral since 1955 under Prince Sihanouk, who allowed the North Vietnamese and Viet Cong to use the port of Sihanoukville and the Sihanouk Trail. In March 1969 President Nixon opened a secret bombing campaign, Operation Menu, against communist sanctuaries along the Cambodian border with Vietnam. Only five congressional officials were told. The raids went on until 26 May 1970. The shaded strip marks the border sanctuaries only roughly.",
+   "date": {
+    "year": 1969,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     105.5,
+     11.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Richard Nixon",
+     "wikidata": "Q9588",
+     "role": "ordered the bombing"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "bombing",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Cambodia",
+     "wikidata": "Q2638486",
+     "role": "neutral kingdom"
+    }
+   ],
+   "features": {
+    "sihanouk": {
+     "active": true
+    },
+    "sanct": {
+     "active": true,
+     "area": [
+      [
+       106.0756,
+       11.8065
+      ],
+      [
+       106.1674,
+       11.9107
+      ],
+      [
+       106.2726,
+       11.9285
+      ],
+      [
+       106.3949,
+       11.8606
+      ],
+      [
+       106.4323,
+       11.7278
+      ],
+      [
+       106.1694,
+       10.9494
+      ],
+      [
+       106.0924,
+       10.8774
+      ],
+      [
+       105.9876,
+       10.8595
+      ],
+      [
+       105.8656,
+       10.9273
+      ],
+      [
+       105.8281,
+       11.0599
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cambodia",
+   "title": "Into Cambodia",
+   "time": "1970 to 1971",
+   "narrative": "In March 1970 Sihanouk was deposed by his prime minister Lon Nol, who demanded that North Vietnamese troops leave. In April and May North Vietnam invaded Cambodia at the request of the Khmer Rouge, and US and ARVN forces launched the Cambodian campaign in May against the bases. The incursion set off protests at home; National Guardsmen killed students at Kent State. A 1971 PAVN counter-offensive recaptured most of the border areas and mauled Lon Nol's army, while the American bombing went on under Operation Freedom Deal.",
+   "positions": {
+    "us": {
+     "at": [
+      106.25,
+      11.75
+     ]
+    },
+    "arvn": {
+     "at": [
+      106.01,
+      11.038
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us",
+     "type": "attack",
+     "path": [
+      [
+       106.602,
+       11.653
+      ],
+      [
+       106.25,
+       11.75
+      ]
+     ]
+    },
+    {
+     "unit": "arvn",
+     "type": "attack",
+     "path": [
+      [
+       106.7,
+       10.779
+      ],
+      [
+       106.01,
+       11.038
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1970,
+    "month": 3,
+    "end": {
+     "year": 1971,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     105.3,
+     11.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Khmer Republic",
+     "wikidata": "Q1054184",
+     "role": "Lon Nol regime",
+     "show": true
+    },
+    {
+     "name": "Khmer Rouge",
+     "wikidata": "Q191764",
+     "role": "insurgents"
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "invaded"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "struck the border bases",
+     "show": true
+    }
+   ],
+   "features": {
+    "phnom": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "lamson",
+   "title": "Lam Son 719",
+   "time": "February 1971",
+   "narrative": "In February 1971 the ARVN, by now with American air support but no American ground troops, launched Operation Lam Son 719, the first big ground attempt to cut the Ho Chi Minh Trail. It was to test Vietnamization. After a good start it slowed against fierce resistance, and Thieu halted the advance. He then sent air assault troops to take the Tchepone crossroads and withdraw, though they faced four times their number. The retreat became a rout; by some estimates half the ARVN troops were killed or captured and half the helicopters downed. Nixon and Thieu called it an operational success, but it showed the army's limits.",
+   "positions": {
+    "arvn": {
+     "state": "hidden"
+    },
+    "arvnn": {
+     "at": [
+      106.237,
+      16.682
+     ]
+    },
+    "pavn": {
+     "at": [
+      106.237,
+      16.682
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "arvnn",
+     "type": "attack",
+     "path": [
+      [
+       106.738,
+       16.627
+      ],
+      [
+       106.237,
+       16.682
+      ]
+     ]
+    },
+    {
+     "unit": "pavn",
+     "type": "march",
+     "path": [
+      [
+       105.691,
+       18.736
+      ],
+      [
+       105.78,
+       17.67
+      ],
+      [
+       106.237,
+       16.682
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1971,
+    "month": 2,
+    "end": {
+     "year": 1971,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     106.4,
+     16.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Republic of Vietnam",
+     "wikidata": "Q180573",
+     "role": "attacked with US air cover",
+     "show": true
+    },
+    {
+     "name": "Nguyen Van Thieu",
+     "wikidata": "Q313707",
+     "role": "halted the advance"
+    },
+    {
+     "name": "Kingdom of Laos",
+     "wikidata": "Q870055",
+     "role": "battleground",
+     "show": true
+    }
+   ],
+   "features": {
+    "tchepone": {
+     "active": true
+    },
+    "sanct": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "easter",
+   "title": "The Easter Offensive",
+   "time": "March to October 1972",
+   "narrative": "In 1972 North Vietnam attacked conventionally with 300,000 men and hundreds of tanks. The PAVN overran the northern provinces and attacked toward Saigon from Cambodia, threatening to cut the country in two. The worst fighting came at An Loc and Kontum. With US ground troops leaving, American air power, under Operation Linebacker, carried the ARVN's defence, and the offensive was halted with heavy losses, estimated at over 200,000 soldiers and civilians on both sides. In May the US Navy mined Haiphong harbour from the air to stop Soviet and Chinese supplies.",
+   "positions": {
+    "arvnn": {
+     "state": "hidden"
+    },
+    "arvn": {
+     "at": [
+      106.602,
+      11.653
+     ]
+    },
+    "pavn": {
+     "at": [
+      107.186,
+      16.754
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "arvn",
+     "type": "advance",
+     "path": [
+      [
+       106.7,
+       10.779
+      ],
+      [
+       106.602,
+       11.653
+      ]
+     ]
+    },
+    {
+     "unit": "pavn",
+     "type": "attack",
+     "path": [
+      [
+       105.854,
+       21.028
+      ],
+      [
+       105.691,
+       18.736
+      ],
+      [
+       106.8,
+       17.4
+      ],
+      [
+       107.186,
+       16.754
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1972,
+    "month": 3,
+    "end": {
+     "year": 1972,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     107.3,
+     14.2
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "attacked conventionally"
+    },
+    {
+     "name": "Republic of Vietnam",
+     "wikidata": "Q180573",
+     "role": "held with air support",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "air power and mining",
+     "show": true
+    }
+   ],
+   "features": {
+    "anloc": {
+     "active": true
+    },
+    "front": {
+     "active": true,
+     "area": [
+      [
+       106.7781,
+       16.4977
+      ],
+      [
+       106.6964,
+       16.4981
+      ],
+      [
+       106.6135,
+       16.564
+      ],
+      [
+       106.6035,
+       16.6668
+      ],
+      [
+       106.6723,
+       16.7463
+      ],
+      [
+       107.1733,
+       16.8883
+      ],
+      [
+       107.2534,
+       16.8725
+      ],
+      [
+       107.3108,
+       16.8166
+      ],
+      [
+       107.3205,
+       16.7138
+      ],
+      [
+       107.2514,
+       16.6345
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "accords",
+   "title": "Linebacker II and the Paris Accords",
+   "time": "December 1972 to January 1973",
+   "narrative": "After secret talks between Kissinger and Le Duc Tho reached a draft in October, Thieu objected, and Hanoi publicised the terms. To bring Hanoi back and show support for Saigon, Nixon ordered Operation Linebacker II, a bombing of Hanoi and Haiphong in December. All US combat activity stopped on 15 January 1973, and on 27 January the Paris Peace Accords were signed. They ended direct US involvement, set a ceasefire, and let 200,000 communist troops remain in the South, so the war was suspended, not settled.",
+   "date": {
+    "year": 1972,
+    "month": 12,
+    "end": {
+     "year": 1973,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     106.5,
+     19.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Richard Nixon",
+     "wikidata": "Q9588",
+     "role": "ordered Linebacker II"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "withdrew",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "signed"
+    },
+    {
+     "name": "Republic of Vietnam",
+     "wikidata": "Q180573",
+     "role": "reluctantly signed",
+     "show": true
+    }
+   ],
+   "features": {
+    "hanoi": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "bmt",
+   "title": "Campaign 275",
+   "time": "March 1975",
+   "narrative": "On 10 March 1975 General Van Tien Dung opened Campaign 275, a limited offensive into the Central Highlands with tanks and heavy artillery. The target was Ban Me Thuot, whose capture would expose Pleiku and the coastal route for a campaign planned for 1976. The ARVN collapsed, to Hanoi's surprise. Thieu ordered the Highlands abandoned in a rushed policy of being 'light at the top, heavy at the bottom', and the retreat from Pleiku and Kon Tum toward the coast, the convoy of tears, turned into disaster.",
+   "positions": {
+    "pavn": {
+     "at": [
+      108.048,
+      12.68
+     ]
+    },
+    "arvn": {
+     "at": [
+      108.9,
+      13.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pavn",
+     "type": "attack",
+     "path": [
+      [
+       107.2,
+       13.0
+      ],
+      [
+       108.048,
+       12.68
+      ]
+     ]
+    },
+    {
+     "unit": "arvn",
+     "type": "retreat",
+     "path": [
+      [
+       108.0,
+       13.977
+      ],
+      [
+       108.9,
+       13.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1975,
+    "month": 3,
+    "end": {
+     "year": 1975,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     108.4,
+     13.7
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "offensive"
+    },
+    {
+     "name": "Republic of Vietnam",
+     "wikidata": "Q180573",
+     "role": "collapsed in the Highlands",
+     "show": true
+    },
+    {
+     "name": "Nguyen Van Thieu",
+     "wikidata": "Q313707",
+     "role": "ordered the withdrawal"
+    }
+   ],
+   "features": {
+    "bmt": {
+     "active": true,
+     "state": "captured",
+     "by": "n"
+    }
+   }
+  },
+  {
+   "id": "collapse",
+   "title": "Hue and Da Nang fall",
+   "time": "22 to 30 March 1975",
+   "narrative": "On 20 March Thieu reversed himself and ordered Hue, the third-largest city, held at all costs, then changed policy again. PAVN attacked Hue on 22 March; panic spread and resistance withered. By 30 March 100,000 leaderless ARVN troops had surrendered as the PAVN marched through Da Nang. The fall of that city ended the defence of the Central Highlands and the northern provinces. With the northern half of the country under its control, the Politburo ordered the final drive on Saigon.",
+   "positions": {
+    "pavn": {
+     "at": [
+      108.224,
+      16.069
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pavn",
+     "type": "attack",
+     "path": [
+      [
+       107.186,
+       16.754
+      ],
+      [
+       107.586,
+       16.464
+      ],
+      [
+       108.224,
+       16.069
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1975,
+    "month": 3,
+    "end": {
+     "year": 1975,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     108.0,
+     14.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "advanced"
+    },
+    {
+     "name": "Republic of Vietnam",
+     "wikidata": "Q180573",
+     "role": "losing the north",
+     "show": true
+    }
+   ],
+   "features": {
+    "hue": {
+     "active": true,
+     "state": "captured",
+     "by": "n"
+    },
+    "danang": {
+     "active": true,
+     "state": "captured",
+     "by": "n"
+    },
+    "front": {
+     "active": false
+    },
+    "north75": {
+     "active": true,
+     "area": [
+      [
+       108.14,
+       12.6755
+      ],
+      [
+       108.1108,
+       12.6142
+      ],
+      [
+       108.046,
+       12.5901
+      ],
+      [
+       107.9824,
+       12.6169
+      ],
+      [
+       107.9577,
+       12.6621
+      ],
+      [
+       107.094,
+       16.7358
+      ],
+      [
+       107.1078,
+       16.8039
+      ],
+      [
+       107.1681,
+       16.8423
+      ],
+      [
+       107.239,
+       16.8282
+      ],
+      [
+       108.2772,
+       16.143
+      ],
+      [
+       108.3165,
+       16.0826
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "fallsaigon",
+   "title": "The fall of Saigon",
+   "time": "April 1975",
+   "narrative": "On 7 April three PAVN divisions attacked Xuan Loc, 64 km northeast of Saigon, where ARVN troops made a last stand until ordered to withdraw on 21 April. Thieu resigned that day, declared that America had betrayed the South, and left for Taiwan. The Ho Chi Minh Campaign aimed to take Saigon before 1 May, to beat the monsoon and prevent redeployment. Saigon fell on 30 April 1975. In Phnom Penh the Khmer Republic had ended a fortnight earlier, on 17 April, when the Khmer Rouge took the capital.",
+   "positions": {
+    "pavn": {
+     "at": [
+      106.7,
+      10.779
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pavn",
+     "type": "attack",
+     "path": [
+      [
+       108.048,
+       12.68
+      ],
+      [
+       107.9,
+       11.9
+      ],
+      [
+       107.239,
+       10.923
+      ]
+     ]
+    },
+    {
+     "unit": "pavn",
+     "type": "attack",
+     "path": [
+      [
+       107.239,
+       10.923
+      ],
+      [
+       106.7,
+       10.779
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1975,
+    "month": 4,
+    "end": {
+     "year": 1975,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     107.0,
+     12.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "victor"
+    },
+    {
+     "name": "Republic of Vietnam",
+     "wikidata": "Q180573",
+     "role": "ended 30 April 1975",
+     "show": true
+    },
+    {
+     "name": "Khmer Rouge",
+     "wikidata": "Q191764",
+     "role": "took Phnom Penh"
+    },
+    {
+     "name": "Khmer Republic",
+     "wikidata": "Q1054184",
+     "role": "fell 17 April",
+     "show": true
+    }
+   ],
+   "features": {
+    "xuanloc": {
+     "active": true,
+     "state": "captured",
+     "by": "n"
+    },
+    "saigon": {
+     "active": true,
+     "state": "captured",
+     "by": "n"
+    },
+    "phnom": {
+     "active": true,
+     "state": "captured",
+     "by": "n"
+    },
+    "north75": {
+     "area": [
+      [
+       106.7241,
+       10.6923
+      ],
+      [
+       106.6722,
+       10.6933
+      ],
+      [
+       106.6416,
+       10.7097
+      ],
+      [
+       106.6127,
+       10.752
+      ],
+      [
+       106.6088,
+       10.786
+      ],
+      [
+       107.0924,
+       16.7611
+      ],
+      [
+       107.1233,
+       16.821
+      ],
+      [
+       107.1888,
+       16.8439
+      ],
+      [
+       107.239,
+       16.8282
+      ],
+      [
+       108.2772,
+       16.143
+      ],
+      [
+       108.3101,
+       16.1042
+      ],
+      [
+       109.323,
+       13.7866
+      ],
+      [
+       109.283,
+       12.2386
+      ],
+      [
+       109.2277,
+       11.8996
+      ],
+      [
+       109.2163,
+       11.8685
+      ],
+      [
+       109.1799,
+       11.8345
+      ],
+      [
+       107.2823,
+       10.8438
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Reunification and exodus",
+   "time": "1975 to 1976",
+   "narrative": "Vietnam was formally reunified as the Socialist Republic of Vietnam in 1976, and the Kingdom of Laos ended in December 1975 under the Pathet Lao. In Cambodia Hanoi had lost its hold on the Khmer Rouge, who under Pol Pot would kill between one and three million Cambodians. More than 3 million people left Vietnam, Laos and Cambodia in the refugee crisis after 1975, many by boat. Between 1975 and 1998 about 1.2 million resettled in the United States; the UNHCR and the author Nghia M. Vo put the boat people who died at sea at 200,000 to 250,000.",
+   "date": {
+    "year": 1975,
+    "month": 5,
+    "end": {
+     "year": 1976,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     105.5,
+     14.5
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "reunified the country"
+    },
+    {
+     "name": "Pathet Lao",
+     "wikidata": "Q858887",
+     "role": "took power in Laos"
+    },
+    {
+     "name": "Kingdom of Laos",
+     "wikidata": "Q870055",
+     "role": "abolished 1975",
+     "show": true
+    }
+   ],
+   "features": {
+    "vientiane": {
+     "active": true,
+     "state": "captured",
+     "by": "n"
+    }
+   }
+  }
+ ]
+}

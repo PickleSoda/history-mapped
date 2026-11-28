@@ -1,0 +1,5895 @@
+{
+ "schema": 3,
+ "slug": "achaemenid-empire",
+ "kind": "expansion",
+ "entity": {
+  "name": "Achaemenid Empire",
+  "wikidata": "Q389688"
+ },
+ "title": "The Achaemenid expansion, 550-330 BC",
+ "date_label": "550–330 BC",
+ "year": -550,
+ "period": {
+  "start": {
+   "year": -550
+  },
+  "end": {
+   "year": -330
+  }
+ },
+ "camera": {
+  "center": [
+   45.0,
+   32.0
+  ],
+  "zoom": 3.3
+ },
+ "intro": "In 550 BC Cyrus of Persis beat the Median king Astyages and took Ecbatana, and by his death in 530 Persian rule ran from the Aegean coast of Asia Minor to the Indus cities that paid him tribute. This story follows the main steps of that growth: Cyrus' defeat of Media, Lydia and Babylon, the Egyptian campaign of his son Cambyses, and Darius' reach to the lower Indus and across the Bosporus into the Balkans. It then shows the empire's western limit in the Greek wars and its end, when Alexander of Macedon took Persepolis in 330 BC. At its peak the empire was the largest of its day; it was ruled through satraps, and later empires adopted many of its systems of government.",
+ "outcome": "An empire that at its peak covered some 5.5 million square kilometres, from the Balkans and Cyrenaica to the Indus, had lost its European lands in 479 BC; what remained fell to Alexander in 330 BC, and after his death in 323 most of it passed to the Seleucid Empire and the Ptolemaic Kingdom.",
+ "uncertainty": "Every marching route and sea leg is a reconstruction between the places the sources name: they give no road for Cyrus' eastern wars, Cambyses' ventures toward Ammon and Kush, the Indus conquest, or Darius' Scythian march between its two bridges. The regions are schematic hulls around named places, not borders. The Battle of Thymbra article dates that battle to December 547 BC and the empire article puts the fall of Sardis in 546, while the Cyrus article says the exact dates of the Lydian conquest are unknown. The Battle of Opis article dates the battle to September 539, the empire article to October. The Indus conquest is credited to Darius I but dated only to the 6th century. Herodotus' picture of Cambyses as an impious madman conflicts with the Apis epitaph of 524, and whether the man Darius overthrew was a magus impostor or the real Bardiya is disputed.",
+ "legend": [
+  {
+   "swatch": "#7c3aed",
+   "label": "Persian march or campaign (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#a78bfa",
+   "label": "Land taken (schematic)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Battle site",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Achaemenid Empire — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Cyrus the Great — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+   "kind": "web"
+  },
+  {
+   "title": "Hindush — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hindush",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Thymbra — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Thymbra",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Opis — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Opis",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Pelusium — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Pelusium",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "p",
+   "name": "Persia",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Achaemenid Empire",
+    "wikidata": "Q389688"
+   }
+  },
+  {
+   "id": "m",
+   "name": "Macedon",
+   "color": "#dc2626"
+  }
+ ],
+ "units": [
+  {
+   "id": "cyrus",
+   "side": "p",
+   "kind": "army",
+   "label": "Cyrus' army"
+  },
+  {
+   "id": "cambyses",
+   "side": "p",
+   "kind": "army",
+   "label": "Cambyses' army"
+  },
+  {
+   "id": "navy",
+   "side": "p",
+   "kind": "fleet",
+   "label": "Phoenician fleet"
+  },
+  {
+   "id": "darius",
+   "side": "p",
+   "kind": "army",
+   "label": "Darius' army"
+  },
+  {
+   "id": "indus-army",
+   "side": "p",
+   "kind": "army",
+   "label": "Army on the Indus"
+  },
+  {
+   "id": "persian-fleet",
+   "side": "p",
+   "kind": "fleet",
+   "label": "Persian fleet"
+  },
+  {
+   "id": "darius3",
+   "side": "p",
+   "kind": "army",
+   "label": "Darius III"
+  },
+  {
+   "id": "alexander",
+   "side": "m",
+   "kind": "army",
+   "label": "Alexander's army"
+  }
+ ],
+ "features": [
+  {
+   "id": "pasargadae",
+   "kind": "city",
+   "label": "Pasargadae",
+   "at": [
+    53.179,
+    30.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pasargadae",
+    "wikidata": "Q230025"
+   }
+  },
+  {
+   "id": "ecbatana",
+   "kind": "city",
+   "label": "Ecbatana",
+   "at": [
+    48.516,
+    34.806
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ecbatana",
+    "wikidata": "Q696193"
+   }
+  },
+  {
+   "id": "sardis",
+   "kind": "city",
+   "label": "Sardis",
+   "at": [
+    28.04,
+    38.488
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sardis",
+    "wikidata": "Q232615"
+   }
+  },
+  {
+   "id": "babylon",
+   "kind": "city",
+   "label": "Babylon",
+   "at": [
+    44.421,
+    32.542
+   ],
+   "active": false,
+   "entity": {
+    "name": "Babylon",
+    "wikidata": "Q5684"
+   }
+  },
+  {
+   "id": "memphis",
+   "kind": "city",
+   "label": "Memphis",
+   "at": [
+    31.251,
+    29.845
+   ],
+   "active": false,
+   "entity": {
+    "name": "Memphis",
+    "wikidata": "Q5715"
+   }
+  },
+  {
+   "id": "persepolis",
+   "kind": "city",
+   "label": "Persepolis",
+   "at": [
+    52.89,
+    29.935
+   ],
+   "active": false,
+   "entity": {
+    "name": "Persepolis",
+    "wikidata": "Q129072"
+   }
+  },
+  {
+   "id": "susa",
+   "kind": "city",
+   "label": "Susa",
+   "at": [
+    48.256,
+    32.189
+   ],
+   "active": false,
+   "entity": {
+    "name": "Susa",
+    "wikidata": "Q180773"
+   }
+  },
+  {
+   "id": "behistun",
+   "kind": "site",
+   "label": "Behistun",
+   "at": [
+    47.436,
+    34.39
+   ],
+   "active": false,
+   "entity": {
+    "name": "Behistun inscription",
+    "wikidata": "Q180012"
+   }
+  },
+  {
+   "id": "bactria",
+   "kind": "site",
+   "label": "Bactria",
+   "at": [
+    66.9,
+    36.76
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bactria",
+    "wikidata": "Q132646"
+   }
+  },
+  {
+   "id": "thymbra",
+   "kind": "site",
+   "label": "Thymbra, 547 BC",
+   "at": [
+    27.833,
+    38.667
+   ],
+   "entity": {
+    "name": "Battle of Thymbra",
+    "wikidata": "Q890341"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "opis",
+   "kind": "site",
+   "label": "Opis, 539 BC",
+   "at": [
+    44.7,
+    33.181
+   ],
+   "entity": {
+    "name": "Battle of Opis",
+    "wikidata": "Q3434300"
+   },
+   "active": false
+  },
+  {
+   "id": "pelusium",
+   "kind": "site",
+   "label": "Pelusium, 525 BC",
+   "at": [
+    32.545,
+    31.042
+   ],
+   "entity": {
+    "name": "Battle of Pelusium",
+    "wikidata": "Q544239"
+   },
+   "active": false
+  },
+  {
+   "id": "gaugamela",
+   "kind": "site",
+   "label": "Gaugamela, 331 BC",
+   "at": [
+    43.25,
+    36.36
+   ],
+   "entity": {
+    "name": "Battle of Gaugamela",
+    "wikidata": "Q179670"
+   },
+   "active": false
+  },
+  {
+   "id": "marathon",
+   "kind": "site",
+   "label": "Marathon, 490 BC",
+   "at": [
+    23.978,
+    38.118
+   ],
+   "entity": {
+    "name": "Battle of Marathon",
+    "wikidata": "Q31900"
+   },
+   "active": false
+  },
+  {
+   "id": "plataea",
+   "kind": "site",
+   "label": "Plataea, 479 BC",
+   "at": [
+    23.318,
+    38.24
+   ],
+   "entity": {
+    "name": "Battle of Plataea",
+    "wikidata": "Q204636"
+   },
+   "active": false
+  },
+  {
+   "id": "route-media",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Cyrus to Ecbatana",
+   "line": [
+    [
+     53.179,
+     30.2
+    ],
+    [
+     52.9279,
+     30.4823
+    ],
+    [
+     52.6754,
+     30.7641
+    ],
+    [
+     52.4214,
+     31.0454
+    ],
+    [
+     52.1659,
+     31.3262
+    ],
+    [
+     51.9089,
+     31.6065
+    ],
+    [
+     51.6503,
+     31.8863
+    ],
+    [
+     51.3902,
+     32.1655
+    ],
+    [
+     51.1284,
+     32.4442
+    ],
+    [
+     50.865,
+     32.7224
+    ],
+    [
+     50.6,
+     33.0
+    ],
+    [
+     50.3076,
+     33.2601
+    ],
+    [
+     50.0135,
+     33.5196
+    ],
+    [
+     49.7176,
+     33.7783
+    ],
+    [
+     49.42,
+     34.0363
+    ],
+    [
+     49.1205,
+     34.2936
+    ],
+    [
+     48.8192,
+     34.5502
+    ],
+    [
+     48.516,
+     34.806
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-lydia",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Cyrus against Lydia",
+   "line": [
+    [
+     48.516,
+     34.806
+    ],
+    [
+     48.1483,
+     34.9785
+    ],
+    [
+     47.779,
+     35.1499
+    ],
+    [
+     47.4082,
+     35.3202
+    ],
+    [
+     47.0358,
+     35.4893
+    ],
+    [
+     46.6619,
+     35.6573
+    ],
+    [
+     46.2864,
+     35.8241
+    ],
+    [
+     45.9093,
+     35.9898
+    ],
+    [
+     45.5306,
+     36.1542
+    ],
+    [
+     45.1503,
+     36.3175
+    ],
+    [
+     44.7685,
+     36.4796
+    ],
+    [
+     44.385,
+     36.6404
+    ],
+    [
+     44.0,
+     36.8
+    ],
+    [
+     43.617,
+     36.9512
+    ],
+    [
+     43.2325,
+     37.1011
+    ],
+    [
+     42.8465,
+     37.2498
+    ],
+    [
+     42.459,
+     37.3973
+    ],
+    [
+     42.0699,
+     37.5435
+    ],
+    [
+     41.6794,
+     37.6884
+    ],
+    [
+     41.2873,
+     37.832
+    ],
+    [
+     40.8936,
+     37.9743
+    ],
+    [
+     40.4985,
+     38.1153
+    ],
+    [
+     40.1018,
+     38.2549
+    ],
+    [
+     39.7037,
+     38.3932
+    ],
+    [
+     39.304,
+     38.5302
+    ],
+    [
+     38.9027,
+     38.6658
+    ],
+    [
+     38.5,
+     38.8
+    ],
+    [
+     38.1097,
+     38.9443
+    ],
+    [
+     37.7178,
+     39.0872
+    ],
+    [
+     37.3242,
+     39.2289
+    ],
+    [
+     36.9292,
+     39.3692
+    ],
+    [
+     36.5325,
+     39.5082
+    ],
+    [
+     36.1342,
+     39.6458
+    ],
+    [
+     35.7344,
+     39.7821
+    ],
+    [
+     35.333,
+     39.917
+    ],
+    [
+     34.8946,
+     39.8326
+    ],
+    [
+     34.4574,
+     39.7465
+    ],
+    [
+     34.0212,
+     39.6589
+    ],
+    [
+     33.5861,
+     39.5695
+    ],
+    [
+     33.1522,
+     39.4786
+    ],
+    [
+     32.7194,
+     39.3861
+    ],
+    [
+     32.2878,
+     39.2919
+    ],
+    [
+     31.8574,
+     39.1962
+    ],
+    [
+     31.4281,
+     39.0989
+    ],
+    [
+     31.0,
+     39.0
+    ],
+    [
+     30.5458,
+     38.9577
+    ],
+    [
+     30.0922,
+     38.9136
+    ],
+    [
+     29.6391,
+     38.8678
+    ],
+    [
+     29.1866,
+     38.8202
+    ],
+    [
+     28.7348,
+     38.7709
+    ],
+    [
+     28.2836,
+     38.7198
+    ],
+    [
+     27.833,
+     38.667
+    ],
+    [
+     28.04,
+     38.488
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-east",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Cyrus to Bactria",
+   "line": [
+    [
+     28.04,
+     38.488
+    ],
+    [
+     28.4961,
+     38.4751
+    ],
+    [
+     28.952,
+     38.4604
+    ],
+    [
+     29.4077,
+     38.444
+    ],
+    [
+     29.8631,
+     38.4258
+    ],
+    [
+     30.3184,
+     38.4059
+    ],
+    [
+     30.7734,
+     38.3842
+    ],
+    [
+     31.228,
+     38.3607
+    ],
+    [
+     31.6824,
+     38.3355
+    ],
+    [
+     32.1365,
+     38.3085
+    ],
+    [
+     32.5902,
+     38.2798
+    ],
+    [
+     33.0435,
+     38.2493
+    ],
+    [
+     33.4965,
+     38.2171
+    ],
+    [
+     33.949,
+     38.1831
+    ],
+    [
+     34.4011,
+     38.1475
+    ],
+    [
+     34.8528,
+     38.11
+    ],
+    [
+     35.304,
+     38.0709
+    ],
+    [
+     35.7547,
+     38.03
+    ],
+    [
+     36.2048,
+     37.9874
+    ],
+    [
+     36.6545,
+     37.9431
+    ],
+    [
+     37.1036,
+     37.8971
+    ],
+    [
+     37.5521,
+     37.8494
+    ],
+    [
+     38.0,
+     37.8
+    ],
+    [
+     38.4337,
+     37.7387
+    ],
+    [
+     38.8666,
+     37.6758
+    ],
+    [
+     39.2988,
+     37.6114
+    ],
+    [
+     39.7303,
+     37.5453
+    ],
+    [
+     40.161,
+     37.4778
+    ],
+    [
+     40.5909,
+     37.4086
+    ],
+    [
+     41.02,
+     37.3379
+    ],
+    [
+     41.4482,
+     37.2656
+    ],
+    [
+     41.8757,
+     37.1918
+    ],
+    [
+     42.3023,
+     37.1165
+    ],
+    [
+     42.728,
+     37.0396
+    ],
+    [
+     43.1529,
+     36.9613
+    ],
+    [
+     43.5769,
+     36.8814
+    ],
+    [
+     44.0,
+     36.8
+    ],
+    [
+     44.4388,
+     36.7933
+    ],
+    [
+     44.8775,
+     36.785
+    ],
+    [
+     45.3161,
+     36.775
+    ],
+    [
+     45.7545,
+     36.7635
+    ],
+    [
+     46.1929,
+     36.7503
+    ],
+    [
+     46.631,
+     36.7356
+    ],
+    [
+     47.069,
+     36.7192
+    ],
+    [
+     47.5068,
+     36.7012
+    ],
+    [
+     47.9444,
+     36.6817
+    ],
+    [
+     48.3818,
+     36.6605
+    ],
+    [
+     48.8189,
+     36.6377
+    ],
+    [
+     49.2557,
+     36.6134
+    ],
+    [
+     49.6922,
+     36.5874
+    ],
+    [
+     50.1285,
+     36.5599
+    ],
+    [
+     50.5644,
+     36.5307
+    ],
+    [
+     51.0,
+     36.5
+    ],
+    [
+     51.4345,
+     36.5432
+    ],
+    [
+     51.8695,
+     36.5848
+    ],
+    [
+     52.305,
+     36.6249
+    ],
+    [
+     52.7409,
+     36.6634
+    ],
+    [
+     53.1772,
+     36.7002
+    ],
+    [
+     53.6139,
+     36.7355
+    ],
+    [
+     54.0511,
+     36.7692
+    ],
+    [
+     54.4886,
+     36.8013
+    ],
+    [
+     54.9264,
+     36.8318
+    ],
+    [
+     55.3646,
+     36.8606
+    ],
+    [
+     55.8032,
+     36.8879
+    ],
+    [
+     56.242,
+     36.9136
+    ],
+    [
+     56.6811,
+     36.9376
+    ],
+    [
+     57.1205,
+     36.96
+    ],
+    [
+     57.5601,
+     36.9808
+    ],
+    [
+     58.0,
+     37.0
+    ],
+    [
+     58.4458,
+     37.0038
+    ],
+    [
+     58.8916,
+     37.006
+    ],
+    [
+     59.3374,
+     37.0064
+    ],
+    [
+     59.7832,
+     37.0052
+    ],
+    [
+     60.229,
+     37.0024
+    ],
+    [
+     60.6748,
+     36.9978
+    ],
+    [
+     61.1205,
+     36.9916
+    ],
+    [
+     61.5661,
+     36.9838
+    ],
+    [
+     62.0116,
+     36.9743
+    ],
+    [
+     62.457,
+     36.9631
+    ],
+    [
+     62.9023,
+     36.9502
+    ],
+    [
+     63.3473,
+     36.9357
+    ],
+    [
+     63.7923,
+     36.9195
+    ],
+    [
+     64.237,
+     36.9017
+    ],
+    [
+     64.6815,
+     36.8822
+    ],
+    [
+     65.1257,
+     36.8611
+    ],
+    [
+     65.5697,
+     36.8383
+    ],
+    [
+     66.0134,
+     36.8138
+    ],
+    [
+     66.4569,
+     36.7877
+    ],
+    [
+     66.9,
+     36.76
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-babylon",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Cyrus to Babylon",
+   "line": [
+    [
+     66.9,
+     36.76
+    ],
+    [
+     66.4727,
+     36.7389
+    ],
+    [
+     66.0457,
+     36.7163
+    ],
+    [
+     65.619,
+     36.6921
+    ],
+    [
+     65.1925,
+     36.6664
+    ],
+    [
+     64.7663,
+     36.6392
+    ],
+    [
+     64.3404,
+     36.6105
+    ],
+    [
+     63.9149,
+     36.5803
+    ],
+    [
+     63.4896,
+     36.5486
+    ],
+    [
+     63.0648,
+     36.5153
+    ],
+    [
+     62.6403,
+     36.4806
+    ],
+    [
+     62.2162,
+     36.4443
+    ],
+    [
+     61.7925,
+     36.4066
+    ],
+    [
+     61.3693,
+     36.3673
+    ],
+    [
+     60.9464,
+     36.3266
+    ],
+    [
+     60.524,
+     36.2844
+    ],
+    [
+     60.1021,
+     36.2407
+    ],
+    [
+     59.6807,
+     36.1955
+    ],
+    [
+     59.2597,
+     36.1488
+    ],
+    [
+     58.8393,
+     36.1007
+    ],
+    [
+     58.4194,
+     36.0511
+    ],
+    [
+     58.0,
+     36.0
+    ],
+    [
+     57.5587,
+     35.962
+    ],
+    [
+     57.1178,
+     35.9223
+    ],
+    [
+     56.6773,
+     35.881
+    ],
+    [
+     56.2374,
+     35.8381
+    ],
+    [
+     55.7979,
+     35.7937
+    ],
+    [
+     55.3589,
+     35.7476
+    ],
+    [
+     54.9204,
+     35.6999
+    ],
+    [
+     54.4825,
+     35.6506
+    ],
+    [
+     54.0451,
+     35.5998
+    ],
+    [
+     53.6083,
+     35.5474
+    ],
+    [
+     53.172,
+     35.4934
+    ],
+    [
+     52.7364,
+     35.4378
+    ],
+    [
+     52.3013,
+     35.3807
+    ],
+    [
+     51.8669,
+     35.322
+    ],
+    [
+     51.4331,
+     35.2618
+    ],
+    [
+     51.0,
+     35.2
+    ],
+    [
+     50.5844,
+     35.1379
+    ],
+    [
+     50.1694,
+     35.0743
+    ],
+    [
+     49.755,
+     35.0093
+    ],
+    [
+     49.3413,
+     34.9429
+    ],
+    [
+     48.9283,
+     34.8752
+    ],
+    [
+     48.516,
+     34.806
+    ],
+    [
+     48.1773,
+     34.674
+    ],
+    [
+     47.8397,
+     34.541
+    ],
+    [
+     47.5031,
+     34.4071
+    ],
+    [
+     47.1677,
+     34.2723
+    ],
+    [
+     46.8333,
+     34.1366
+    ],
+    [
+     46.5,
+     34.0
+    ],
+    [
+     46.1373,
+     33.8383
+    ],
+    [
+     45.7759,
+     33.6755
+    ],
+    [
+     45.4159,
+     33.5117
+    ],
+    [
+     45.0573,
+     33.3469
+    ],
+    [
+     44.7,
+     33.181
+    ],
+    [
+     44.56,
+     32.8616
+    ],
+    [
+     44.421,
+     32.542
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-levant",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Cambyses to the Levant",
+   "line": [
+    [
+     44.421,
+     32.542
+    ],
+    [
+     44.059,
+     32.6861
+    ],
+    [
+     43.6959,
+     32.8291
+    ],
+    [
+     43.3315,
+     32.9711
+    ],
+    [
+     42.9661,
+     33.112
+    ],
+    [
+     42.5994,
+     33.2518
+    ],
+    [
+     42.2316,
+     33.3906
+    ],
+    [
+     41.8626,
+     33.5283
+    ],
+    [
+     41.4924,
+     33.6648
+    ],
+    [
+     41.1211,
+     33.8003
+    ],
+    [
+     40.7485,
+     33.9347
+    ],
+    [
+     40.3749,
+     34.0679
+    ],
+    [
+     40.0,
+     34.2
+    ],
+    [
+     39.6087,
+     34.1382
+    ],
+    [
+     39.218,
+     34.0753
+    ],
+    [
+     38.8279,
+     34.011
+    ],
+    [
+     38.4384,
+     33.9456
+    ],
+    [
+     38.0495,
+     33.8789
+    ],
+    [
+     37.6612,
+     33.811
+    ],
+    [
+     37.2735,
+     33.7419
+    ],
+    [
+     36.8864,
+     33.6715
+    ],
+    [
+     36.5,
+     33.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-egypt",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Cambyses to Memphis",
+   "line": [
+    [
+     36.5,
+     33.6
+    ],
+    [
+     36.197,
+     33.3814
+    ],
+    [
+     35.8955,
+     33.1622
+    ],
+    [
+     35.5955,
+     32.9421
+    ],
+    [
+     35.297,
+     32.7214
+    ],
+    [
+     35.0,
+     32.5
+    ],
+    [
+     34.8488,
+     32.2503
+    ],
+    [
+     34.6984,
+     32.0004
+    ],
+    [
+     34.5488,
+     31.7503
+    ],
+    [
+     34.4,
+     31.5
+    ],
+    [
+     34.0276,
+     31.4105
+    ],
+    [
+     33.6558,
+     31.32
+    ],
+    [
+     33.2848,
+     31.2284
+    ],
+    [
+     32.9146,
+     31.1357
+    ],
+    [
+     32.545,
+     31.042
+    ],
+    [
+     32.3292,
+     30.8617
+    ],
+    [
+     32.1142,
+     30.681
+    ],
+    [
+     31.9,
+     30.5
+    ],
+    [
+     31.6827,
+     30.282
+    ],
+    [
+     31.4664,
+     30.0637
+    ],
+    [
+     31.251,
+     29.845
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-west",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Towards the oasis of Ammon",
+   "line": [
+    [
+     31.251,
+     29.845
+    ],
+    [
+     30.8569,
+     29.7992
+    ],
+    [
+     30.4631,
+     29.7522
+    ],
+    [
+     30.0697,
+     29.7041
+    ],
+    [
+     29.6767,
+     29.6548
+    ],
+    [
+     29.2841,
+     29.6044
+    ],
+    [
+     28.8918,
+     29.5528
+    ],
+    [
+     28.5,
+     29.5
+    ],
+    [
+     28.1265,
+     29.4668
+    ],
+    [
+     27.7532,
+     29.4325
+    ],
+    [
+     27.3801,
+     29.3971
+    ],
+    [
+     27.0073,
+     29.3608
+    ],
+    [
+     26.6348,
+     29.3234
+    ],
+    [
+     26.2626,
+     29.285
+    ],
+    [
+     25.8907,
+     29.2455
+    ],
+    [
+     25.519,
+     29.205
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-south",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Towards Kush",
+   "line": [
+    [
+     31.251,
+     29.845
+    ],
+    [
+     31.1663,
+     29.5543
+    ],
+    [
+     31.0821,
+     29.2635
+    ],
+    [
+     30.9984,
+     28.9727
+    ],
+    [
+     30.9151,
+     28.6819
+    ],
+    [
+     30.8323,
+     28.391
+    ],
+    [
+     30.75,
+     28.1
+    ],
+    [
+     30.8941,
+     27.7935
+    ],
+    [
+     31.0375,
+     27.4868
+    ],
+    [
+     31.18,
+     27.18
+    ],
+    [
+     31.3506,
+     26.9735
+    ],
+    [
+     31.5206,
+     26.7669
+    ],
+    [
+     31.69,
+     26.56
+    ],
+    [
+     31.9656,
+     26.3053
+    ],
+    [
+     32.24,
+     26.05
+    ],
+    [
+     32.4403,
+     25.8701
+    ],
+    [
+     32.64,
+     25.69
+    ],
+    [
+     32.717,
+     25.4534
+    ],
+    [
+     32.7936,
+     25.2167
+    ],
+    [
+     32.87,
+     24.98
+    ],
+    [
+     32.88,
+     24.6833
+    ],
+    [
+     32.89,
+     24.3867
+    ],
+    [
+     32.9,
+     24.09
+    ],
+    [
+     32.8119,
+     23.7676
+    ],
+    [
+     32.7241,
+     23.4451
+    ],
+    [
+     32.6369,
+     23.1226
+    ],
+    [
+     32.55,
+     22.8
+    ],
+    [
+     32.2427,
+     22.6472
+    ],
+    [
+     31.936,
+     22.4939
+    ],
+    [
+     31.63,
+     22.34
+    ],
+    [
+     31.4647,
+     22.0701
+    ],
+    [
+     31.3,
+     21.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-indus",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Persians to the Indus",
+   "line": [
+    [
+     52.89,
+     29.935
+    ],
+    [
+     53.2399,
+     29.7791
+    ],
+    [
+     53.5887,
+     29.6224
+    ],
+    [
+     53.9364,
+     29.4647
+    ],
+    [
+     54.283,
+     29.3061
+    ],
+    [
+     54.6285,
+     29.1466
+    ],
+    [
+     54.973,
+     28.9863
+    ],
+    [
+     55.3164,
+     28.8251
+    ],
+    [
+     55.6587,
+     28.663
+    ],
+    [
+     56.0,
+     28.5
+    ],
+    [
+     56.3862,
+     28.468
+    ],
+    [
+     56.7722,
+     28.435
+    ],
+    [
+     57.1579,
+     28.4008
+    ],
+    [
+     57.5434,
+     28.3656
+    ],
+    [
+     57.9286,
+     28.3293
+    ],
+    [
+     58.3135,
+     28.2919
+    ],
+    [
+     58.6982,
+     28.2534
+    ],
+    [
+     59.0825,
+     28.2138
+    ],
+    [
+     59.4666,
+     28.1732
+    ],
+    [
+     59.8504,
+     28.1315
+    ],
+    [
+     60.2339,
+     28.0887
+    ],
+    [
+     60.6171,
+     28.0449
+    ],
+    [
+     61.0,
+     28.0
+    ],
+    [
+     61.3657,
+     27.9411
+    ],
+    [
+     61.731,
+     27.8813
+    ],
+    [
+     62.0959,
+     27.8205
+    ],
+    [
+     62.4604,
+     27.7588
+    ],
+    [
+     62.8245,
+     27.6961
+    ],
+    [
+     63.1882,
+     27.6324
+    ],
+    [
+     63.5514,
+     27.5678
+    ],
+    [
+     63.9142,
+     27.5023
+    ],
+    [
+     64.2766,
+     27.4358
+    ],
+    [
+     64.6385,
+     27.3684
+    ],
+    [
+     65.0,
+     27.3
+    ],
+    [
+     65.3773,
+     27.2035
+    ],
+    [
+     65.754,
+     27.106
+    ],
+    [
+     66.13,
+     27.0074
+    ],
+    [
+     66.5053,
+     26.9079
+    ],
+    [
+     66.88,
+     26.8074
+    ],
+    [
+     67.254,
+     26.7059
+    ],
+    [
+     67.6273,
+     26.6034
+    ],
+    [
+     68.0,
+     26.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-scythia",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Darius over the Bosporus and Danube",
+   "line": [
+    [
+     29.05,
+     41.1
+    ],
+    [
+     28.7973,
+     41.3848
+    ],
+    [
+     28.5425,
+     41.669
+    ],
+    [
+     28.2853,
+     41.9526
+    ],
+    [
+     28.0259,
+     42.2357
+    ],
+    [
+     27.7641,
+     42.5181
+    ],
+    [
+     27.5,
+     42.8
+    ],
+    [
+     27.6145,
+     43.1104
+    ],
+    [
+     27.7301,
+     43.4207
+    ],
+    [
+     27.847,
+     43.7309
+    ],
+    [
+     27.9651,
+     44.041
+    ],
+    [
+     28.0844,
+     44.3509
+    ],
+    [
+     28.2049,
+     44.6607
+    ],
+    [
+     28.3268,
+     44.9704
+    ],
+    [
+     28.45,
+     45.28
+    ],
+    [
+     28.6318,
+     45.5203
+    ],
+    [
+     28.8151,
+     45.7603
+    ],
+    [
+     29.0,
+     46.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-alex",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Alexander to Gaugamela",
+   "line": [
+    [
+     26.4,
+     40.2
+    ],
+    [
+     26.6236,
+     39.9208
+    ],
+    [
+     26.8453,
+     39.6412
+    ],
+    [
+     27.0653,
+     39.3612
+    ],
+    [
+     27.2835,
+     39.0808
+    ],
+    [
+     27.5,
+     38.8
+    ],
+    [
+     27.9305,
+     38.7015
+    ],
+    [
+     28.3597,
+     38.6015
+    ],
+    [
+     28.7878,
+     38.4999
+    ],
+    [
+     29.2146,
+     38.3967
+    ],
+    [
+     29.6403,
+     38.292
+    ],
+    [
+     30.0646,
+     38.1858
+    ],
+    [
+     30.4878,
+     38.078
+    ],
+    [
+     30.9097,
+     37.9687
+    ],
+    [
+     31.3303,
+     37.8579
+    ],
+    [
+     31.7496,
+     37.7457
+    ],
+    [
+     32.1677,
+     37.6319
+    ],
+    [
+     32.5845,
+     37.5167
+    ],
+    [
+     33.0,
+     37.4
+    ],
+    [
+     33.411,
+     37.3707
+    ],
+    [
+     33.8216,
+     37.34
+    ],
+    [
+     34.2319,
+     37.3078
+    ],
+    [
+     34.6418,
+     37.2743
+    ],
+    [
+     35.0513,
+     37.2393
+    ],
+    [
+     35.4605,
+     37.2029
+    ],
+    [
+     35.8693,
+     37.1651
+    ],
+    [
+     36.2776,
+     37.1259
+    ],
+    [
+     36.6855,
+     37.0854
+    ],
+    [
+     37.093,
+     37.0434
+    ],
+    [
+     37.5,
+     37.0
+    ],
+    [
+     37.9285,
+     37.0046
+    ],
+    [
+     38.3571,
+     37.0077
+    ],
+    [
+     38.7857,
+     37.0092
+    ],
+    [
+     39.2143,
+     37.0092
+    ],
+    [
+     39.6429,
+     37.0077
+    ],
+    [
+     40.0715,
+     37.0046
+    ],
+    [
+     40.5,
+     37.0
+    ],
+    [
+     40.8956,
+     36.9125
+    ],
+    [
+     41.2904,
+     36.8236
+    ],
+    [
+     41.6842,
+     36.7335
+    ],
+    [
+     42.077,
+     36.642
+    ],
+    [
+     42.469,
+     36.5493
+    ],
+    [
+     42.86,
+     36.4553
+    ],
+    [
+     43.25,
+     36.36
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-end",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Alexander to Persepolis",
+   "line": [
+    [
+     43.25,
+     36.36
+    ],
+    [
+     43.3691,
+     36.0445
+    ],
+    [
+     43.4872,
+     35.7289
+    ],
+    [
+     43.6044,
+     35.4131
+    ],
+    [
+     43.7206,
+     35.0973
+    ],
+    [
+     43.836,
+     34.7814
+    ],
+    [
+     43.9505,
+     34.4653
+    ],
+    [
+     44.0641,
+     34.1491
+    ],
+    [
+     44.1769,
+     33.8328
+    ],
+    [
+     44.2889,
+     33.5165
+    ],
+    [
+     44.4,
+     33.2
+    ],
+    [
+     44.7895,
+     33.1043
+    ],
+    [
+     45.1782,
+     33.0073
+    ],
+    [
+     45.5659,
+     32.9091
+    ],
+    [
+     45.9529,
+     32.8098
+    ],
+    [
+     46.3389,
+     32.7092
+    ],
+    [
+     46.7241,
+     32.6075
+    ],
+    [
+     47.1084,
+     32.5046
+    ],
+    [
+     47.4918,
+     32.4006
+    ],
+    [
+     47.8744,
+     32.2954
+    ],
+    [
+     48.256,
+     32.189
+    ],
+    [
+     48.5658,
+     32.0043
+    ],
+    [
+     48.8743,
+     31.8188
+    ],
+    [
+     49.1817,
+     31.6325
+    ],
+    [
+     49.4877,
+     31.4456
+    ],
+    [
+     49.7926,
+     31.2579
+    ],
+    [
+     50.0962,
+     31.0695
+    ],
+    [
+     50.3987,
+     30.8803
+    ],
+    [
+     50.6999,
+     30.6905
+    ],
+    [
+     51.0,
+     30.5
+    ],
+    [
+     51.3797,
+     30.3892
+    ],
+    [
+     51.7586,
+     30.2773
+    ],
+    [
+     52.1366,
+     30.1643
+    ],
+    [
+     52.5137,
+     30.0502
+    ],
+    [
+     52.89,
+     29.935
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-core",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Persia and Media, 550 BC",
+   "area": [
+    [
+     52.9425,
+     29.2225
+    ],
+    [
+     52.4954,
+     29.0604
+    ],
+    [
+     52.1454,
+     29.1579
+    ],
+    [
+     51.9747,
+     29.3141
+    ],
+    [
+     47.9735,
+     34.5031
+    ],
+    [
+     47.8736,
+     34.9209
+    ],
+    [
+     48.1751,
+     35.2678
+    ],
+    [
+     51.3263,
+     36.1363
+    ],
+    [
+     51.5911,
+     36.1169
+    ],
+    [
+     51.9183,
+     35.9378
+    ],
+    [
+     53.8024,
+     30.2273
+    ],
+    [
+     53.7027,
+     29.9073
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "r-lydia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Lydia, 546 BC",
+   "area": [
+    [
+     30.2308,
+     37.589
+    ],
+    [
+     29.8228,
+     37.5727
+    ],
+    [
+     27.772,
+     38.0907
+    ],
+    [
+     27.4948,
+     38.3475
+    ],
+    [
+     27.522,
+     38.6835
+    ],
+    [
+     27.7419,
+     38.8727
+    ],
+    [
+     27.9487,
+     38.9319
+    ],
+    [
+     32.9394,
+     39.4471
+    ],
+    [
+     33.2623,
+     39.401
+    ],
+    [
+     33.5005,
+     39.2267
+    ],
+    [
+     33.5624,
+     38.8956
+    ],
+    [
+     33.3139,
+     38.6228
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "r-babylon",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Elam and Babylonia, 539 BC",
+   "area": [
+    [
+     46.1829,
+     31.0784
+    ],
+    [
+     45.873,
+     31.0637
+    ],
+    [
+     45.6844,
+     31.1402
+    ],
+    [
+     40.6949,
+     34.128
+    ],
+    [
+     40.4668,
+     34.4063
+    ],
+    [
+     40.536,
+     34.7375
+    ],
+    [
+     40.8664,
+     34.9359
+    ],
+    [
+     41.177,
+     34.9251
+    ],
+    [
+     48.4631,
+     32.6031
+    ],
+    [
+     48.7044,
+     32.4308
+    ],
+    [
+     48.7724,
+     32.0843
+    ],
+    [
+     48.526,
+     31.8021
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "r-egypt",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Egypt, 525 BC",
+   "area": [
+    [
+     31.4311,
+     26.8736
+    ],
+    [
+     31.2093,
+     26.6411
+    ],
+    [
+     30.955,
+     26.5973
+    ],
+    [
+     30.7153,
+     26.685
+    ],
+    [
+     30.5492,
+     26.952
+    ],
+    [
+     30.8048,
+     29.964
+    ],
+    [
+     30.907,
+     30.1188
+    ],
+    [
+     32.2004,
+     31.3191
+    ],
+    [
+     32.4355,
+     31.4357
+    ],
+    [
+     32.6181,
+     31.4418
+    ],
+    [
+     32.9247,
+     31.2833
+    ],
+    [
+     33.0127,
+     30.9866
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "r-africa",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Cyrenaica, tributary from 525 BC",
+   "area": [
+    [
+     23.7952,
+     31.7573
+    ],
+    [
+     23.9219,
+     31.504
+    ],
+    [
+     23.8531,
+     31.3036
+    ],
+    [
+     23.5874,
+     31.1481
+    ],
+    [
+     23.271,
+     31.1981
+    ],
+    [
+     21.5518,
+     32.5914
+    ],
+    [
+     21.4723,
+     32.7892
+    ],
+    [
+     21.5369,
+     32.9909
+    ],
+    [
+     21.8044,
+     33.1507
+    ],
+    [
+     22.1284,
+     33.1044
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "r-indus",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Hindush, late 6th century BC",
+   "area": [
+    [
+     68.078,
+     24.3811
+    ],
+    [
+     67.9096,
+     24.1105
+    ],
+    [
+     67.6062,
+     23.9692
+    ],
+    [
+     67.2679,
+     24.0037
+    ],
+    [
+     66.9519,
+     24.2954
+    ],
+    [
+     65.8833,
+     28.9932
+    ],
+    [
+     65.9758,
+     29.2854
+    ],
+    [
+     66.3453,
+     29.5224
+    ],
+    [
+     66.6933,
+     29.5125
+    ],
+    [
+     66.9795,
+     29.3401
+    ],
+    [
+     68.5758,
+     26.6612
+    ],
+    [
+     68.5873,
+     26.379
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "r-europe",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Thrace and Macedon, 512 BC",
+   "area": [
+    [
+     22.6628,
+     40.3677
+    ],
+    [
+     22.2228,
+     40.4027
+    ],
+    [
+     21.9362,
+     40.6598
+    ],
+    [
+     21.9647,
+     40.9961
+    ],
+    [
+     22.296,
+     41.2224
+    ],
+    [
+     23.8753,
+     41.6398
+    ],
+    [
+     25.8885,
+     41.9418
+    ],
+    [
+     26.3341,
+     41.874
+    ],
+    [
+     26.5532,
+     41.6761
+    ],
+    [
+     26.5591,
+     41.3376
+    ],
+    [
+     26.2501,
+     41.0915
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  }
+ ],
+ "steps": [
+  {
+   "id": "media",
+   "title": "Cyrus takes Ecbatana",
+   "time": "550 BC",
+   "narrative": "Cyrus, ruler of Persis, rose against his Median overlord in 553 BC. By 550 he had beaten the Medes, taken King Astyages and entered the Median capital Ecbatana, where he styled himself the successor to Astyages and took over the whole Median realm. With it he inherited the territorial quarrels the Medes had with Lydia in the west and with the Neo-Babylonian Empire. The march drawn from Pasargadae, in the Persian heartland, to Ecbatana is schematic; 550 BC is the year from which the Achaemenid Empire is counted.",
+   "positions": {
+    "cyrus": {
+     "at": [
+      48.516,
+      34.806
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cyrus",
+     "type": "march",
+     "path": [
+      [
+       53.179,
+       30.2
+      ],
+      [
+       50.6,
+       33.0
+      ],
+      [
+       48.516,
+       34.806
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -550
+   },
+   "camera": {
+    "center": [
+     49.5,
+     33.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Median Empire",
+     "wikidata": "Q20437507",
+     "role": "overthrown",
+     "show": true
+    },
+    {
+     "name": "Cyrus the Great",
+     "wikidata": "Q8423",
+     "role": "founder"
+    },
+    {
+     "name": "Persis",
+     "wikidata": "Q3746183",
+     "role": "home region",
+     "show": true
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-core": {
+     "active": true
+    },
+    "pasargadae": {
+     "active": true
+    },
+    "ecbatana": {
+     "active": true,
+     "state": "captured",
+     "by": "p"
+    },
+    "route-media": {
+     "active": true,
+     "line": [
+      [
+       53.179,
+       30.2
+      ],
+      [
+       52.9279,
+       30.4823
+      ],
+      [
+       52.6754,
+       30.7641
+      ],
+      [
+       52.4214,
+       31.0454
+      ],
+      [
+       52.1659,
+       31.3262
+      ],
+      [
+       51.9089,
+       31.6065
+      ],
+      [
+       51.6503,
+       31.8863
+      ],
+      [
+       51.3902,
+       32.1655
+      ],
+      [
+       51.1284,
+       32.4442
+      ],
+      [
+       50.865,
+       32.7224
+      ],
+      [
+       50.6,
+       33.0
+      ],
+      [
+       50.3076,
+       33.2601
+      ],
+      [
+       50.0135,
+       33.5196
+      ],
+      [
+       49.7176,
+       33.7783
+      ],
+      [
+       49.42,
+       34.0363
+      ],
+      [
+       49.1205,
+       34.2936
+      ],
+      [
+       48.8192,
+       34.5502
+      ],
+      [
+       48.516,
+       34.806
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "lydia",
+   "title": "The fall of Lydia",
+   "time": "547 to 546 BC",
+   "narrative": "King Croesus of Lydia tried to profit from the change of masters in Ecbatana and pushed into former Median land, taking the city of Pteria in Cappadocia. Cyrus marched west, fought a drawn battle there, then followed Croesus to his capital. Before the last engagement at Thymbra he is said to have set camels in front of his men so that the Lydian horses would panic, and Sardis fell in 546 BC. The sources differ on the date and on whether Croesus lived. Subduing the Greek cities of Ionia took Persian generals several more years.",
+   "positions": {
+    "cyrus": {
+     "at": [
+      28.04,
+      38.488
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cyrus",
+     "type": "march",
+     "path": [
+      [
+       48.516,
+       34.806
+      ],
+      [
+       44.0,
+       36.8
+      ],
+      [
+       38.5,
+       38.8
+      ],
+      [
+       35.333,
+       39.917
+      ],
+      [
+       31.0,
+       39.0
+      ],
+      [
+       27.833,
+       38.667
+      ],
+      [
+       28.04,
+       38.488
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.333,
+      39.917
+     ],
+     "text": "Drawn battle at Pteria",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": -547,
+    "end": {
+     "year": -546
+    }
+   },
+   "camera": {
+    "center": [
+     37.0,
+     38.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Lydia",
+     "wikidata": "Q620765",
+     "role": "conquered",
+     "show": true
+    },
+    {
+     "name": "Battle of Thymbra",
+     "wikidata": "Q890341",
+     "role": "decisive battle"
+    },
+    {
+     "name": "Sardis",
+     "wikidata": "Q232615",
+     "role": "Lydian capital"
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-lydia": {
+     "active": true
+    },
+    "sardis": {
+     "active": true,
+     "state": "captured",
+     "by": "p"
+    },
+    "thymbra": {
+     "active": true
+    },
+    "route-lydia": {
+     "active": true,
+     "line": [
+      [
+       53.179,
+       30.2
+      ],
+      [
+       52.9279,
+       30.4823
+      ],
+      [
+       52.6754,
+       30.7641
+      ],
+      [
+       52.4214,
+       31.0454
+      ],
+      [
+       52.1659,
+       31.3262
+      ],
+      [
+       51.9089,
+       31.6065
+      ],
+      [
+       51.6503,
+       31.8863
+      ],
+      [
+       51.3902,
+       32.1655
+      ],
+      [
+       51.1284,
+       32.4442
+      ],
+      [
+       50.865,
+       32.7224
+      ],
+      [
+       50.6,
+       33.0
+      ],
+      [
+       50.3076,
+       33.2601
+      ],
+      [
+       50.0135,
+       33.5196
+      ],
+      [
+       49.7176,
+       33.7783
+      ],
+      [
+       49.42,
+       34.0363
+      ],
+      [
+       49.1205,
+       34.2936
+      ],
+      [
+       48.8192,
+       34.5502
+      ],
+      [
+       48.516,
+       34.806
+      ],
+      [
+       48.1483,
+       34.9785
+      ],
+      [
+       47.779,
+       35.1499
+      ],
+      [
+       47.4082,
+       35.3202
+      ],
+      [
+       47.0358,
+       35.4893
+      ],
+      [
+       46.6619,
+       35.6573
+      ],
+      [
+       46.2864,
+       35.8241
+      ],
+      [
+       45.9093,
+       35.9898
+      ],
+      [
+       45.5306,
+       36.1542
+      ],
+      [
+       45.1503,
+       36.3175
+      ],
+      [
+       44.7685,
+       36.4796
+      ],
+      [
+       44.385,
+       36.6404
+      ],
+      [
+       44.0,
+       36.8
+      ],
+      [
+       43.617,
+       36.9512
+      ],
+      [
+       43.2325,
+       37.1011
+      ],
+      [
+       42.8465,
+       37.2498
+      ],
+      [
+       42.459,
+       37.3973
+      ],
+      [
+       42.0699,
+       37.5435
+      ],
+      [
+       41.6794,
+       37.6884
+      ],
+      [
+       41.2873,
+       37.832
+      ],
+      [
+       40.8936,
+       37.9743
+      ],
+      [
+       40.4985,
+       38.1153
+      ],
+      [
+       40.1018,
+       38.2549
+      ],
+      [
+       39.7037,
+       38.3932
+      ],
+      [
+       39.304,
+       38.5302
+      ],
+      [
+       38.9027,
+       38.6658
+      ],
+      [
+       38.5,
+       38.8
+      ],
+      [
+       38.1097,
+       38.9443
+      ],
+      [
+       37.7178,
+       39.0872
+      ],
+      [
+       37.3242,
+       39.2289
+      ],
+      [
+       36.9292,
+       39.3692
+      ],
+      [
+       36.5325,
+       39.5082
+      ],
+      [
+       36.1342,
+       39.6458
+      ],
+      [
+       35.7344,
+       39.7821
+      ],
+      [
+       35.333,
+       39.917
+      ],
+      [
+       34.8946,
+       39.8326
+      ],
+      [
+       34.4574,
+       39.7465
+      ],
+      [
+       34.0212,
+       39.6589
+      ],
+      [
+       33.5861,
+       39.5695
+      ],
+      [
+       33.1522,
+       39.4786
+      ],
+      [
+       32.7194,
+       39.3861
+      ],
+      [
+       32.2878,
+       39.2919
+      ],
+      [
+       31.8574,
+       39.1962
+      ],
+      [
+       31.4281,
+       39.0989
+      ],
+      [
+       31.0,
+       39.0
+      ],
+      [
+       30.5458,
+       38.9577
+      ],
+      [
+       30.0922,
+       38.9136
+      ],
+      [
+       29.6391,
+       38.8678
+      ],
+      [
+       29.1866,
+       38.8202
+      ],
+      [
+       28.7348,
+       38.7709
+      ],
+      [
+       28.2836,
+       38.7198
+      ],
+      [
+       27.833,
+       38.667
+      ],
+      [
+       28.04,
+       38.488
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "east",
+   "title": "Wars on the eastern frontier",
+   "time": "about 545 to 540 BC",
+   "narrative": "With the Medes overthrown, many former Median tributaries revolted, and Cyrus had to fight wars against Bactria and the nomadic Saka in Central Asia, founding garrison towns there, among them Cyropolis. These eastern campaigns are dated to about 545 to 540 BC: after a failed attempt on Gedrosia, he attacked Bactria, Arachosia, Sogdia, Chorasmia, Margiana and other eastern lands. No battlefield is named, so the route drawn is only a likely road from the west to Bactria. Babylonia was now the last major power in Western Asia outside Persian control.",
+   "positions": {
+    "cyrus": {
+     "at": [
+      66.9,
+      36.76
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cyrus",
+     "type": "march",
+     "path": [
+      [
+       28.04,
+       38.488
+      ],
+      [
+       38.0,
+       37.8
+      ],
+      [
+       44.0,
+       36.8
+      ],
+      [
+       51.0,
+       36.5
+      ],
+      [
+       58.0,
+       37.0
+      ],
+      [
+       66.9,
+       36.76
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -545,
+    "end": {
+     "year": -540
+    }
+   },
+   "camera": {
+    "center": [
+     52.0,
+     36.0
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Bactria",
+     "wikidata": "Q132646",
+     "role": "eastern frontier"
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-east": {
+     "active": true,
+     "line": [
+      [
+       28.04,
+       38.488
+      ],
+      [
+       28.4961,
+       38.4751
+      ],
+      [
+       28.952,
+       38.4604
+      ],
+      [
+       29.4077,
+       38.444
+      ],
+      [
+       29.8631,
+       38.4258
+      ],
+      [
+       30.3184,
+       38.4059
+      ],
+      [
+       30.7734,
+       38.3842
+      ],
+      [
+       31.228,
+       38.3607
+      ],
+      [
+       31.6824,
+       38.3355
+      ],
+      [
+       32.1365,
+       38.3085
+      ],
+      [
+       32.5902,
+       38.2798
+      ],
+      [
+       33.0435,
+       38.2493
+      ],
+      [
+       33.4965,
+       38.2171
+      ],
+      [
+       33.949,
+       38.1831
+      ],
+      [
+       34.4011,
+       38.1475
+      ],
+      [
+       34.8528,
+       38.11
+      ],
+      [
+       35.304,
+       38.0709
+      ],
+      [
+       35.7547,
+       38.03
+      ],
+      [
+       36.2048,
+       37.9874
+      ],
+      [
+       36.6545,
+       37.9431
+      ],
+      [
+       37.1036,
+       37.8971
+      ],
+      [
+       37.5521,
+       37.8494
+      ],
+      [
+       38.0,
+       37.8
+      ],
+      [
+       38.4337,
+       37.7387
+      ],
+      [
+       38.8666,
+       37.6758
+      ],
+      [
+       39.2988,
+       37.6114
+      ],
+      [
+       39.7303,
+       37.5453
+      ],
+      [
+       40.161,
+       37.4778
+      ],
+      [
+       40.5909,
+       37.4086
+      ],
+      [
+       41.02,
+       37.3379
+      ],
+      [
+       41.4482,
+       37.2656
+      ],
+      [
+       41.8757,
+       37.1918
+      ],
+      [
+       42.3023,
+       37.1165
+      ],
+      [
+       42.728,
+       37.0396
+      ],
+      [
+       43.1529,
+       36.9613
+      ],
+      [
+       43.5769,
+       36.8814
+      ],
+      [
+       44.0,
+       36.8
+      ],
+      [
+       44.4388,
+       36.7933
+      ],
+      [
+       44.8775,
+       36.785
+      ],
+      [
+       45.3161,
+       36.775
+      ],
+      [
+       45.7545,
+       36.7635
+      ],
+      [
+       46.1929,
+       36.7503
+      ],
+      [
+       46.631,
+       36.7356
+      ],
+      [
+       47.069,
+       36.7192
+      ],
+      [
+       47.5068,
+       36.7012
+      ],
+      [
+       47.9444,
+       36.6817
+      ],
+      [
+       48.3818,
+       36.6605
+      ],
+      [
+       48.8189,
+       36.6377
+      ],
+      [
+       49.2557,
+       36.6134
+      ],
+      [
+       49.6922,
+       36.5874
+      ],
+      [
+       50.1285,
+       36.5599
+      ],
+      [
+       50.5644,
+       36.5307
+      ],
+      [
+       51.0,
+       36.5
+      ],
+      [
+       51.4345,
+       36.5432
+      ],
+      [
+       51.8695,
+       36.5848
+      ],
+      [
+       52.305,
+       36.6249
+      ],
+      [
+       52.7409,
+       36.6634
+      ],
+      [
+       53.1772,
+       36.7002
+      ],
+      [
+       53.6139,
+       36.7355
+      ],
+      [
+       54.0511,
+       36.7692
+      ],
+      [
+       54.4886,
+       36.8013
+      ],
+      [
+       54.9264,
+       36.8318
+      ],
+      [
+       55.3646,
+       36.8606
+      ],
+      [
+       55.8032,
+       36.8879
+      ],
+      [
+       56.242,
+       36.9136
+      ],
+      [
+       56.6811,
+       36.9376
+      ],
+      [
+       57.1205,
+       36.96
+      ],
+      [
+       57.5601,
+       36.9808
+      ],
+      [
+       58.0,
+       37.0
+      ],
+      [
+       58.4458,
+       37.0038
+      ],
+      [
+       58.8916,
+       37.006
+      ],
+      [
+       59.3374,
+       37.0064
+      ],
+      [
+       59.7832,
+       37.0052
+      ],
+      [
+       60.229,
+       37.0024
+      ],
+      [
+       60.6748,
+       36.9978
+      ],
+      [
+       61.1205,
+       36.9916
+      ],
+      [
+       61.5661,
+       36.9838
+      ],
+      [
+       62.0116,
+       36.9743
+      ],
+      [
+       62.457,
+       36.9631
+      ],
+      [
+       62.9023,
+       36.9502
+      ],
+      [
+       63.3473,
+       36.9357
+      ],
+      [
+       63.7923,
+       36.9195
+      ],
+      [
+       64.237,
+       36.9017
+      ],
+      [
+       64.6815,
+       36.8822
+      ],
+      [
+       65.1257,
+       36.8611
+      ],
+      [
+       65.5697,
+       36.8383
+      ],
+      [
+       66.0134,
+       36.8138
+      ],
+      [
+       66.4569,
+       36.7877
+      ],
+      [
+       66.9,
+       36.76
+      ]
+     ]
+    },
+    "bactria": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "babylon",
+   "title": "Opis and Babylon",
+   "time": "539 BC",
+   "narrative": "Cyrus had taken Elam and its capital Susa by 540 BC. Nothing is known of Persian and Babylonian relations in the years before, but hostilities probably began about 540. In September 539 Cyrus beat the Babylonians at Opis on the Tigris, and Sippar fell without a fight. About 12 October Persian troops under Gubaru entered Babylon and detained King Nabonidus; Cyrus himself entered on 29 October and cast himself as restorer of the order Nabonidus had upset by neglecting Marduk. He is credited with letting the exiled Jews go home to Judah. Babylonia passed to Persia, probably with subject lands such as Syria and Judea, though there is no direct evidence of that.",
+   "positions": {
+    "cyrus": {
+     "at": [
+      44.421,
+      32.542
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cyrus",
+     "type": "march",
+     "path": [
+      [
+       66.9,
+       36.76
+      ],
+      [
+       58.0,
+       36.0
+      ],
+      [
+       51.0,
+       35.2
+      ],
+      [
+       48.516,
+       34.806
+      ],
+      [
+       46.5,
+       34.0
+      ],
+      [
+       44.7,
+       33.181
+      ],
+      [
+       44.421,
+       32.542
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -539,
+    "month": 9,
+    "end": {
+     "year": -539,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     45.5,
+     33.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Neo-Babylonian Empire",
+     "wikidata": "Q624887",
+     "role": "conquered",
+     "show": true
+    },
+    {
+     "name": "Battle of Opis",
+     "wikidata": "Q3434300",
+     "role": "field battle"
+    },
+    {
+     "name": "Babylon",
+     "wikidata": "Q5684",
+     "role": "captured city"
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-babylon": {
+     "active": true
+    },
+    "opis": {
+     "active": true
+    },
+    "babylon": {
+     "active": true,
+     "state": "captured",
+     "by": "p"
+    },
+    "route-babylon": {
+     "active": true,
+     "line": [
+      [
+       66.9,
+       36.76
+      ],
+      [
+       66.4727,
+       36.7389
+      ],
+      [
+       66.0457,
+       36.7163
+      ],
+      [
+       65.619,
+       36.6921
+      ],
+      [
+       65.1925,
+       36.6664
+      ],
+      [
+       64.7663,
+       36.6392
+      ],
+      [
+       64.3404,
+       36.6105
+      ],
+      [
+       63.9149,
+       36.5803
+      ],
+      [
+       63.4896,
+       36.5486
+      ],
+      [
+       63.0648,
+       36.5153
+      ],
+      [
+       62.6403,
+       36.4806
+      ],
+      [
+       62.2162,
+       36.4443
+      ],
+      [
+       61.7925,
+       36.4066
+      ],
+      [
+       61.3693,
+       36.3673
+      ],
+      [
+       60.9464,
+       36.3266
+      ],
+      [
+       60.524,
+       36.2844
+      ],
+      [
+       60.1021,
+       36.2407
+      ],
+      [
+       59.6807,
+       36.1955
+      ],
+      [
+       59.2597,
+       36.1488
+      ],
+      [
+       58.8393,
+       36.1007
+      ],
+      [
+       58.4194,
+       36.0511
+      ],
+      [
+       58.0,
+       36.0
+      ],
+      [
+       57.5587,
+       35.962
+      ],
+      [
+       57.1178,
+       35.9223
+      ],
+      [
+       56.6773,
+       35.881
+      ],
+      [
+       56.2374,
+       35.8381
+      ],
+      [
+       55.7979,
+       35.7937
+      ],
+      [
+       55.3589,
+       35.7476
+      ],
+      [
+       54.9204,
+       35.6999
+      ],
+      [
+       54.4825,
+       35.6506
+      ],
+      [
+       54.0451,
+       35.5998
+      ],
+      [
+       53.6083,
+       35.5474
+      ],
+      [
+       53.172,
+       35.4934
+      ],
+      [
+       52.7364,
+       35.4378
+      ],
+      [
+       52.3013,
+       35.3807
+      ],
+      [
+       51.8669,
+       35.322
+      ],
+      [
+       51.4331,
+       35.2618
+      ],
+      [
+       51.0,
+       35.2
+      ],
+      [
+       50.5844,
+       35.1379
+      ],
+      [
+       50.1694,
+       35.0743
+      ],
+      [
+       49.755,
+       35.0093
+      ],
+      [
+       49.3413,
+       34.9429
+      ],
+      [
+       48.9283,
+       34.8752
+      ],
+      [
+       48.516,
+       34.806
+      ],
+      [
+       48.1773,
+       34.674
+      ],
+      [
+       47.8397,
+       34.541
+      ],
+      [
+       47.5031,
+       34.4071
+      ],
+      [
+       47.1677,
+       34.2723
+      ],
+      [
+       46.8333,
+       34.1366
+      ],
+      [
+       46.5,
+       34.0
+      ],
+      [
+       46.1373,
+       33.8383
+      ],
+      [
+       45.7759,
+       33.6755
+      ],
+      [
+       45.4159,
+       33.5117
+      ],
+      [
+       45.0573,
+       33.3469
+      ],
+      [
+       44.7,
+       33.181
+      ],
+      [
+       44.56,
+       32.8616
+      ],
+      [
+       44.421,
+       32.542
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cambyses",
+   "title": "Cambyses and the Phoenician fleet",
+   "time": "530 to 525 BC",
+   "narrative": "Cyrus died in 530 BC. His eldest son Cambyses II took the throne, while the younger Bardiya received a large territory in Central Asia. By 525 Cambyses had brought in Phoenicia and Cyprus, and with them the new Persian navy, which let him plan an attack on Egypt by land and sea. Pharaoh Amasis II had died in 526; his successor Psamtik III lost key allies who went over to the Persians. The march from Babylon to the Levant, and the fleet's path to Cyprus, are drawn as the natural route.",
+   "positions": {
+    "cyrus": {
+     "state": "hidden"
+    },
+    "cambyses": {
+     "at": [
+      36.5,
+      33.6
+     ]
+    },
+    "navy": {
+     "at": [
+      33.75,
+      34.85
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cambyses",
+     "type": "march",
+     "path": [
+      [
+       44.421,
+       32.542
+      ],
+      [
+       40.0,
+       34.2
+      ],
+      [
+       36.5,
+       33.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "navy",
+     "type": "sail",
+     "path": [
+      [
+       35.0,
+       33.3
+      ],
+      [
+       34.3,
+       34.1
+      ],
+      [
+       33.75,
+       34.85
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -530,
+    "end": {
+     "year": -525
+    }
+   },
+   "camera": {
+    "center": [
+     38.0,
+     33.5
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Cambyses II",
+     "wikidata": "Q182483",
+     "role": "king"
+    },
+    {
+     "name": "Cyrus the Great",
+     "wikidata": "Q8423",
+     "role": "died 530 BC"
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-levant": {
+     "active": true,
+     "line": [
+      [
+       44.421,
+       32.542
+      ],
+      [
+       44.059,
+       32.6861
+      ],
+      [
+       43.6959,
+       32.8291
+      ],
+      [
+       43.3315,
+       32.9711
+      ],
+      [
+       42.9661,
+       33.112
+      ],
+      [
+       42.5994,
+       33.2518
+      ],
+      [
+       42.2316,
+       33.3906
+      ],
+      [
+       41.8626,
+       33.5283
+      ],
+      [
+       41.4924,
+       33.6648
+      ],
+      [
+       41.1211,
+       33.8003
+      ],
+      [
+       40.7485,
+       33.9347
+      ],
+      [
+       40.3749,
+       34.0679
+      ],
+      [
+       40.0,
+       34.2
+      ],
+      [
+       39.6087,
+       34.1382
+      ],
+      [
+       39.218,
+       34.0753
+      ],
+      [
+       38.8279,
+       34.011
+      ],
+      [
+       38.4384,
+       33.9456
+      ],
+      [
+       38.0495,
+       33.8789
+      ],
+      [
+       37.6612,
+       33.811
+      ],
+      [
+       37.2735,
+       33.7419
+      ],
+      [
+       36.8864,
+       33.6715
+      ],
+      [
+       36.5,
+       33.6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pelusium",
+   "title": "Pelusium and Memphis",
+   "time": "525 BC",
+   "narrative": "Psamtik III stationed his army at Pelusium in the eastern Nile Delta. The Persians beat him there in 525 BC, and he fled to Memphis, where they defeated him again and took him prisoner. He later tried another revolt and killed himself. The battle passed the throne of the pharaohs to Cambyses, and Egypt was annexed to the empire. The Greek historian Herodotus paints Cambyses as an impious madman, yet the epitaph of an Apis bull from 524 shows him taking part in its funeral rites and styling himself pharaoh.",
+   "positions": {
+    "navy": {
+     "state": "hidden"
+    },
+    "cambyses": {
+     "at": [
+      31.251,
+      29.845
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cambyses",
+     "type": "march",
+     "path": [
+      [
+       36.5,
+       33.6
+      ],
+      [
+       35.0,
+       32.5
+      ],
+      [
+       34.4,
+       31.5
+      ],
+      [
+       32.545,
+       31.042
+      ],
+      [
+       31.9,
+       30.5
+      ],
+      [
+       31.251,
+       29.845
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -525
+   },
+   "camera": {
+    "center": [
+     33.0,
+     30.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Pelusium",
+     "wikidata": "Q544239",
+     "role": "decisive battle"
+    },
+    {
+     "name": "Memphis",
+     "wikidata": "Q5715",
+     "role": "captured city"
+    },
+    {
+     "name": "Ancient Egypt",
+     "wikidata": "Q11768",
+     "role": "conquered",
+     "show": true
+    },
+    {
+     "name": "Cambyses II",
+     "wikidata": "Q182483",
+     "role": "king"
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-egypt": {
+     "active": true
+    },
+    "pelusium": {
+     "active": true
+    },
+    "memphis": {
+     "active": true,
+     "state": "captured",
+     "by": "p"
+    },
+    "route-egypt": {
+     "active": true,
+     "line": [
+      [
+       44.421,
+       32.542
+      ],
+      [
+       44.059,
+       32.6861
+      ],
+      [
+       43.6959,
+       32.8291
+      ],
+      [
+       43.3315,
+       32.9711
+      ],
+      [
+       42.9661,
+       33.112
+      ],
+      [
+       42.5994,
+       33.2518
+      ],
+      [
+       42.2316,
+       33.3906
+      ],
+      [
+       41.8626,
+       33.5283
+      ],
+      [
+       41.4924,
+       33.6648
+      ],
+      [
+       41.1211,
+       33.8003
+      ],
+      [
+       40.7485,
+       33.9347
+      ],
+      [
+       40.3749,
+       34.0679
+      ],
+      [
+       40.0,
+       34.2
+      ],
+      [
+       39.6087,
+       34.1382
+      ],
+      [
+       39.218,
+       34.0753
+      ],
+      [
+       38.8279,
+       34.011
+      ],
+      [
+       38.4384,
+       33.9456
+      ],
+      [
+       38.0495,
+       33.8789
+      ],
+      [
+       37.6612,
+       33.811
+      ],
+      [
+       37.2735,
+       33.7419
+      ],
+      [
+       36.8864,
+       33.6715
+      ],
+      [
+       36.5,
+       33.6
+      ],
+      [
+       36.197,
+       33.3814
+      ],
+      [
+       35.8955,
+       33.1622
+      ],
+      [
+       35.5955,
+       32.9421
+      ],
+      [
+       35.297,
+       32.7214
+      ],
+      [
+       35.0,
+       32.5
+      ],
+      [
+       34.8488,
+       32.2503
+      ],
+      [
+       34.6984,
+       32.0004
+      ],
+      [
+       34.5488,
+       31.7503
+      ],
+      [
+       34.4,
+       31.5
+      ],
+      [
+       34.0276,
+       31.4105
+      ],
+      [
+       33.6558,
+       31.32
+      ],
+      [
+       33.2848,
+       31.2284
+      ],
+      [
+       32.9146,
+       31.1357
+      ],
+      [
+       32.545,
+       31.042
+      ],
+      [
+       32.3292,
+       30.8617
+      ],
+      [
+       32.1142,
+       30.681
+      ],
+      [
+       31.9,
+       30.5
+      ],
+      [
+       31.6827,
+       30.282
+      ],
+      [
+       31.4664,
+       30.0637
+      ],
+      [
+       31.251,
+       29.845
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "africa",
+   "title": "Cyrenaica and Nubia",
+   "time": "525 to 522 BC",
+   "narrative": "After the conquest the Libyans and the Greeks of Cyrene and Barca submitted and sent tribute without a fight. Cambyses then turned to the western oases, among them the oasis of Ammon, and to Kush, and settled a garrison, mostly of Jewish soldiers, at Elephantine. Herodotus calls the Ethiopian venture a failure; archaeology instead shows a fortress at the Second Cataract used through Achaemenid times, and Nubia appears among the lands in Darius' inscriptions, so his verdict is doubtful. A planned attack on Carthage is doubted by modern historians. Both lines are schematic.",
+   "positions": {
+    "cambyses": {
+     "at": [
+      31.3,
+      21.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cambyses",
+     "type": "march",
+     "path": [
+      [
+       31.251,
+       29.845
+      ],
+      [
+       30.75,
+       28.1
+      ],
+      [
+       31.18,
+       27.18
+      ],
+      [
+       31.69,
+       26.56
+      ],
+      [
+       32.24,
+       26.05
+      ],
+      [
+       32.64,
+       25.69
+      ],
+      [
+       32.87,
+       24.98
+      ],
+      [
+       32.9,
+       24.09
+      ],
+      [
+       32.55,
+       22.8
+      ],
+      [
+       31.63,
+       22.34
+      ],
+      [
+       31.3,
+       21.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -525,
+    "end": {
+     "year": -522
+    }
+   },
+   "camera": {
+    "center": [
+     27.0,
+     27.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Ancient Egypt",
+     "wikidata": "Q11768",
+     "role": "satrapy",
+     "show": true
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-africa": {
+     "active": true
+    },
+    "route-west": {
+     "active": true,
+     "line": [
+      [
+       31.251,
+       29.845
+      ],
+      [
+       30.8569,
+       29.7992
+      ],
+      [
+       30.4631,
+       29.7522
+      ],
+      [
+       30.0697,
+       29.7041
+      ],
+      [
+       29.6767,
+       29.6548
+      ],
+      [
+       29.2841,
+       29.6044
+      ],
+      [
+       28.8918,
+       29.5528
+      ],
+      [
+       28.5,
+       29.5
+      ],
+      [
+       28.1265,
+       29.4668
+      ],
+      [
+       27.7532,
+       29.4325
+      ],
+      [
+       27.3801,
+       29.3971
+      ],
+      [
+       27.0073,
+       29.3608
+      ],
+      [
+       26.6348,
+       29.3234
+      ],
+      [
+       26.2626,
+       29.285
+      ],
+      [
+       25.8907,
+       29.2455
+      ],
+      [
+       25.519,
+       29.205
+      ]
+     ]
+    },
+    "route-south": {
+     "active": true,
+     "line": [
+      [
+       31.251,
+       29.845
+      ],
+      [
+       31.1663,
+       29.5543
+      ],
+      [
+       31.0821,
+       29.2635
+      ],
+      [
+       30.9984,
+       28.9727
+      ],
+      [
+       30.9151,
+       28.6819
+      ],
+      [
+       30.8323,
+       28.391
+      ],
+      [
+       30.75,
+       28.1
+      ],
+      [
+       30.8941,
+       27.7935
+      ],
+      [
+       31.0375,
+       27.4868
+      ],
+      [
+       31.18,
+       27.18
+      ],
+      [
+       31.3506,
+       26.9735
+      ],
+      [
+       31.5206,
+       26.7669
+      ],
+      [
+       31.69,
+       26.56
+      ],
+      [
+       31.9656,
+       26.3053
+      ],
+      [
+       32.24,
+       26.05
+      ],
+      [
+       32.4403,
+       25.8701
+      ],
+      [
+       32.64,
+       25.69
+      ],
+      [
+       32.717,
+       25.4534
+      ],
+      [
+       32.7936,
+       25.2167
+      ],
+      [
+       32.87,
+       24.98
+      ],
+      [
+       32.88,
+       24.6833
+      ],
+      [
+       32.89,
+       24.3867
+      ],
+      [
+       32.9,
+       24.09
+      ],
+      [
+       32.8119,
+       23.7676
+      ],
+      [
+       32.7241,
+       23.4451
+      ],
+      [
+       32.6369,
+       23.1226
+      ],
+      [
+       32.55,
+       22.8
+      ],
+      [
+       32.2427,
+       22.6472
+      ],
+      [
+       31.936,
+       22.4939
+      ],
+      [
+       31.63,
+       22.34
+      ],
+      [
+       31.4647,
+       22.0701
+      ],
+      [
+       31.3,
+       21.8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "usurper",
+   "title": "Death of Cambyses, Darius takes the crown",
+   "time": "522 to 521 BC",
+   "narrative": "In the summer of 522 BC Cambyses heard in Egypt of a revolt in Persia led by a man claiming to be his brother Bardiya, and started home. He was wounded in the thigh in Syria and died of gangrene. Darius, whose own Behistun inscription is the earliest account, says the rebel was a magus named Gaumata and that he overthrew him after seven months. Later writers agree, but historians suspect Darius made this up to justify his usurpation; Pierre Briant suggests the real Bardiya was alive. A second pretender, Vahyazdata, soon failed.",
+   "positions": {
+    "cambyses": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      37.0,
+      33.6
+     ],
+     "text": "Cambyses dies of his wound in Syria",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": -522,
+    "month": 7,
+    "end": {
+     "year": -521
+    }
+   },
+   "camera": {
+    "center": [
+     44.0,
+     32.5
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Darius I",
+     "wikidata": "Q44387",
+     "role": "new king"
+    },
+    {
+     "name": "Bardiya",
+     "wikidata": "Q242267",
+     "role": "rival or pretender"
+    },
+    {
+     "name": "Behistun inscription",
+     "wikidata": "Q180012",
+     "role": "Darius' account"
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "behistun": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "indus",
+   "title": "The lower Indus",
+   "time": "late 6th century BC",
+   "narrative": "Cyrus had already crossed the Hindu Kush in 533 BC and collected tribute from the Indus cities, but the conquest of the Indus Valley itself is credited to Darius I and dated only to the 6th century BC. It produced the province of Hindush in the lower valley, which Herodotus calls the easternmost province and which lasted about two centuries until Alexander. The Persepolis archives suggest that an official, Irdubama, was issuing travel permits to people from Hindush in 499/98 BC. No campaign or year of the conquest is recorded, so the march from Persepolis and the region drawn around the lower valley are reconstructions.",
+   "positions": {
+    "indus-army": {
+     "at": [
+      68.0,
+      26.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "indus-army",
+     "type": "march",
+     "path": [
+      [
+       52.89,
+       29.935
+      ],
+      [
+       56.0,
+       28.5
+      ],
+      [
+       61.0,
+       28.0
+      ],
+      [
+       65.0,
+       27.3
+      ],
+      [
+       68.0,
+       26.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -519,
+    "end": {
+     "year": -500
+    }
+   },
+   "camera": {
+    "center": [
+     60.0,
+     29.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Darius I",
+     "wikidata": "Q44387",
+     "role": "king"
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-indus": {
+     "active": true
+    },
+    "persepolis": {
+     "active": true
+    },
+    "route-indus": {
+     "active": true,
+     "line": [
+      [
+       52.89,
+       29.935
+      ],
+      [
+       53.2399,
+       29.7791
+      ],
+      [
+       53.5887,
+       29.6224
+      ],
+      [
+       53.9364,
+       29.4647
+      ],
+      [
+       54.283,
+       29.3061
+      ],
+      [
+       54.6285,
+       29.1466
+      ],
+      [
+       54.973,
+       28.9863
+      ],
+      [
+       55.3164,
+       28.8251
+      ],
+      [
+       55.6587,
+       28.663
+      ],
+      [
+       56.0,
+       28.5
+      ],
+      [
+       56.3862,
+       28.468
+      ],
+      [
+       56.7722,
+       28.435
+      ],
+      [
+       57.1579,
+       28.4008
+      ],
+      [
+       57.5434,
+       28.3656
+      ],
+      [
+       57.9286,
+       28.3293
+      ],
+      [
+       58.3135,
+       28.2919
+      ],
+      [
+       58.6982,
+       28.2534
+      ],
+      [
+       59.0825,
+       28.2138
+      ],
+      [
+       59.4666,
+       28.1732
+      ],
+      [
+       59.8504,
+       28.1315
+      ],
+      [
+       60.2339,
+       28.0887
+      ],
+      [
+       60.6171,
+       28.0449
+      ],
+      [
+       61.0,
+       28.0
+      ],
+      [
+       61.3657,
+       27.9411
+      ],
+      [
+       61.731,
+       27.8813
+      ],
+      [
+       62.0959,
+       27.8205
+      ],
+      [
+       62.4604,
+       27.7588
+      ],
+      [
+       62.8245,
+       27.6961
+      ],
+      [
+       63.1882,
+       27.6324
+      ],
+      [
+       63.5514,
+       27.5678
+      ],
+      [
+       63.9142,
+       27.5023
+      ],
+      [
+       64.2766,
+       27.4358
+      ],
+      [
+       64.6385,
+       27.3684
+      ],
+      [
+       65.0,
+       27.3
+      ],
+      [
+       65.3773,
+       27.2035
+      ],
+      [
+       65.754,
+       27.106
+      ],
+      [
+       66.13,
+       27.0074
+      ],
+      [
+       66.5053,
+       26.9079
+      ],
+      [
+       66.88,
+       26.8074
+      ],
+      [
+       67.254,
+       26.7059
+      ],
+      [
+       67.6273,
+       26.6034
+      ],
+      [
+       68.0,
+       26.5
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "scythia",
+   "title": "Across the Bosporus",
+   "time": "513 to 511 BC",
+   "narrative": "In 513 BC Darius led a large army into the Balkans. He crossed the Bosporus on a pontoon bridge, marched up to the Danube, crossed it on a second bridge and tried to defeat the European Scythians north of the river, but was repulsed. Before returning to Asia Minor his army subjugated several Thracian peoples and most lands on the European shore of the Black Sea. His commander Megabazus stayed behind, subduing gold-rich Thrace, the Greek coastal cities and the Paeonians, and about 512 to 511 King Amyntas I of Macedon accepted Persian rule. The road between the bridges is schematic.",
+   "positions": {
+    "indus-army": {
+     "state": "hidden"
+    },
+    "darius": {
+     "at": [
+      29.0,
+      46.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "darius",
+     "type": "march",
+     "path": [
+      [
+       29.05,
+       41.1
+      ],
+      [
+       27.5,
+       42.8
+      ],
+      [
+       28.45,
+       45.28
+      ],
+      [
+       29.0,
+       46.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -513,
+    "end": {
+     "year": -511
+    }
+   },
+   "camera": {
+    "center": [
+     27.5,
+     43.4
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Thrace",
+     "wikidata": "Q41741",
+     "role": "subjugated",
+     "show": true
+    },
+    {
+     "name": "Darius I",
+     "wikidata": "Q44387",
+     "role": "commander"
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-europe": {
+     "active": true
+    },
+    "route-scythia": {
+     "active": true,
+     "line": [
+      [
+       29.05,
+       41.1
+      ],
+      [
+       28.7973,
+       41.3848
+      ],
+      [
+       28.5425,
+       41.669
+      ],
+      [
+       28.2853,
+       41.9526
+      ],
+      [
+       28.0259,
+       42.2357
+      ],
+      [
+       27.7641,
+       42.5181
+      ],
+      [
+       27.5,
+       42.8
+      ],
+      [
+       27.6145,
+       43.1104
+      ],
+      [
+       27.7301,
+       43.4207
+      ],
+      [
+       27.847,
+       43.7309
+      ],
+      [
+       27.9651,
+       44.041
+      ],
+      [
+       28.0844,
+       44.3509
+      ],
+      [
+       28.2049,
+       44.6607
+      ],
+      [
+       28.3268,
+       44.9704
+      ],
+      [
+       28.45,
+       45.28
+      ],
+      [
+       28.6318,
+       45.5203
+      ],
+      [
+       28.8151,
+       45.7603
+      ],
+      [
+       29.0,
+       46.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "greece",
+   "title": "The Greek wars: the empire's western limit",
+   "time": "499 to 479 BC",
+   "narrative": "Greek cities of Asia Minor rose against Persian rule in 499 BC; the Ionian Revolt was put down by 493. Darius had vowed to punish Athens and Eretria for their support, but his forces were beaten by the Athenians at Marathon in 490 and he died before he could launch a new invasion. His son Xerxes invaded in 480, won at Thermopylae and sacked the evacuated city of Athens, but the Greeks decisively beat his fleet at Salamis and he withdrew to Sardis. The army he left under Mardonius was destroyed at Plataea in 479. After a further defeat at Mycale the Greek cities of Asia revolted, and Persia lost all its lands in Europe.",
+   "positions": {
+    "darius": {
+     "state": "hidden"
+    },
+    "persian-fleet": {
+     "at": [
+      23.978,
+      38.118
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "persian-fleet",
+     "type": "sail",
+     "path": [
+      [
+       27.1,
+       37.6
+      ],
+      [
+       25.6,
+       37.3
+      ],
+      [
+       24.75,
+       37.68
+      ],
+      [
+       24.2,
+       37.85
+      ],
+      [
+       24.05,
+       38.1
+      ],
+      [
+       23.978,
+       38.118
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -499,
+    "end": {
+     "year": -479
+    }
+   },
+   "camera": {
+    "center": [
+     25.5,
+     38.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Marathon",
+     "wikidata": "Q31900",
+     "role": "Persian defeat"
+    },
+    {
+     "name": "Battle of Plataea",
+     "wikidata": "Q204636",
+     "role": "Persian defeat"
+    },
+    {
+     "name": "Xerxes I",
+     "wikidata": "Q129165",
+     "role": "king"
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "marathon": {
+     "active": true
+    },
+    "plataea": {
+     "active": true
+    },
+    "r-europe": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "alexander",
+   "title": "Alexander invades",
+   "time": "334 to 331 BC",
+   "narrative": "Darius III, who had come to the throne through palace murders, was still putting down trouble in Egypt when Alexander of Macedon crossed into Asia Minor in 334 BC. The Persian armies were beaten at the Granicus, at Issus in 333 and finally at Gaugamela in 331. After Gaugamela Darius withdrew toward the Median highlands. The march drawn here runs straight from the Hellespont to the battlefield and leaves out Egypt and the Levant, where Alexander's route actually turned south, so it is a simplified line.",
+   "positions": {
+    "persian-fleet": {
+     "state": "hidden"
+    },
+    "alexander": {
+     "at": [
+      43.25,
+      36.36
+     ]
+    },
+    "darius3": {
+     "at": [
+      43.25,
+      36.36
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "alexander",
+     "type": "march",
+     "path": [
+      [
+       26.4,
+       40.2
+      ],
+      [
+       27.5,
+       38.8
+      ],
+      [
+       33.0,
+       37.4
+      ],
+      [
+       37.5,
+       37.0
+      ],
+      [
+       40.5,
+       37.0
+      ],
+      [
+       43.25,
+       36.36
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "darius3",
+     "type": "march",
+     "path": [
+      [
+       44.421,
+       32.542
+      ],
+      [
+       44.0,
+       34.8
+      ],
+      [
+       43.25,
+       36.36
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -334,
+    "end": {
+     "year": -331
+    }
+   },
+   "camera": {
+    "center": [
+     36.0,
+     37.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Alexander the Great",
+     "wikidata": "Q8409",
+     "role": "invader"
+    },
+    {
+     "name": "Darius III",
+     "wikidata": "Q102865",
+     "role": "last Achaemenid king"
+    },
+    {
+     "name": "Battle of Gaugamela",
+     "wikidata": "Q179670",
+     "role": "decisive battle"
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "gaugamela": {
+     "active": true
+    },
+    "route-alex": {
+     "active": true,
+     "line": [
+      [
+       26.4,
+       40.2
+      ],
+      [
+       26.6236,
+       39.9208
+      ],
+      [
+       26.8453,
+       39.6412
+      ],
+      [
+       27.0653,
+       39.3612
+      ],
+      [
+       27.2835,
+       39.0808
+      ],
+      [
+       27.5,
+       38.8
+      ],
+      [
+       27.9305,
+       38.7015
+      ],
+      [
+       28.3597,
+       38.6015
+      ],
+      [
+       28.7878,
+       38.4999
+      ],
+      [
+       29.2146,
+       38.3967
+      ],
+      [
+       29.6403,
+       38.292
+      ],
+      [
+       30.0646,
+       38.1858
+      ],
+      [
+       30.4878,
+       38.078
+      ],
+      [
+       30.9097,
+       37.9687
+      ],
+      [
+       31.3303,
+       37.8579
+      ],
+      [
+       31.7496,
+       37.7457
+      ],
+      [
+       32.1677,
+       37.6319
+      ],
+      [
+       32.5845,
+       37.5167
+      ],
+      [
+       33.0,
+       37.4
+      ],
+      [
+       33.411,
+       37.3707
+      ],
+      [
+       33.8216,
+       37.34
+      ],
+      [
+       34.2319,
+       37.3078
+      ],
+      [
+       34.6418,
+       37.2743
+      ],
+      [
+       35.0513,
+       37.2393
+      ],
+      [
+       35.4605,
+       37.2029
+      ],
+      [
+       35.8693,
+       37.1651
+      ],
+      [
+       36.2776,
+       37.1259
+      ],
+      [
+       36.6855,
+       37.0854
+      ],
+      [
+       37.093,
+       37.0434
+      ],
+      [
+       37.5,
+       37.0
+      ],
+      [
+       37.9285,
+       37.0046
+      ],
+      [
+       38.3571,
+       37.0077
+      ],
+      [
+       38.7857,
+       37.0092
+      ],
+      [
+       39.2143,
+       37.0092
+      ],
+      [
+       39.6429,
+       37.0077
+      ],
+      [
+       40.0715,
+       37.0046
+      ],
+      [
+       40.5,
+       37.0
+      ],
+      [
+       40.8956,
+       36.9125
+      ],
+      [
+       41.2904,
+       36.8236
+      ],
+      [
+       41.6842,
+       36.7335
+      ],
+      [
+       42.077,
+       36.642
+      ],
+      [
+       42.469,
+       36.5493
+      ],
+      [
+       42.86,
+       36.4553
+      ],
+      [
+       43.25,
+       36.36
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "Persepolis and the end of the dynasty",
+   "time": "330 BC",
+   "narrative": "Susa and Persepolis surrendered, and Persepolis burned in early 330 BC. Alexander visited Cyrus' tomb at Pasargadae, found it looted and ordered it repaired. Darius III fled to Ecbatana, was seized by his Bactrian satrap Bessus and murdered; Alexander gave him an honourable funeral. Bessus took the royal name and withdrew into Central Asia, but Alexander caught and executed him. Alexander kept much of the Achaemenid administration, and after his death in 323 the empire's lands were split among his generals.",
+   "positions": {
+    "alexander": {
+     "at": [
+      52.89,
+      29.935
+     ]
+    },
+    "darius3": {
+     "at": [
+      48.516,
+      34.806
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "alexander",
+     "type": "march",
+     "path": [
+      [
+       43.25,
+       36.36
+      ],
+      [
+       44.4,
+       33.2
+      ],
+      [
+       48.256,
+       32.189
+      ],
+      [
+       51.0,
+       30.5
+      ],
+      [
+       52.89,
+       29.935
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "darius3",
+     "type": "retreat",
+     "path": [
+      [
+       43.25,
+       36.36
+      ],
+      [
+       44.5,
+       35.0
+      ],
+      [
+       46.5,
+       35.0
+      ],
+      [
+       48.516,
+       34.806
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -330
+   },
+   "camera": {
+    "center": [
+     49.5,
+     32.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Alexander the Great",
+     "wikidata": "Q8409",
+     "role": "conqueror"
+    },
+    {
+     "name": "Darius III",
+     "wikidata": "Q102865",
+     "role": "murdered"
+    },
+    {
+     "name": "Persepolis",
+     "wikidata": "Q129072",
+     "role": "burnt"
+    },
+    {
+     "name": "Susa",
+     "wikidata": "Q180773",
+     "role": "surrendered"
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "the empire in the making",
+     "show": true
+    }
+   ],
+   "features": {
+    "susa": {
+     "active": true,
+     "state": "captured",
+     "by": "m"
+    },
+    "persepolis": {
+     "active": true,
+     "state": "captured",
+     "by": "m"
+    },
+    "route-end": {
+     "active": true,
+     "line": [
+      [
+       43.25,
+       36.36
+      ],
+      [
+       43.3691,
+       36.0445
+      ],
+      [
+       43.4872,
+       35.7289
+      ],
+      [
+       43.6044,
+       35.4131
+      ],
+      [
+       43.7206,
+       35.0973
+      ],
+      [
+       43.836,
+       34.7814
+      ],
+      [
+       43.9505,
+       34.4653
+      ],
+      [
+       44.0641,
+       34.1491
+      ],
+      [
+       44.1769,
+       33.8328
+      ],
+      [
+       44.2889,
+       33.5165
+      ],
+      [
+       44.4,
+       33.2
+      ],
+      [
+       44.7895,
+       33.1043
+      ],
+      [
+       45.1782,
+       33.0073
+      ],
+      [
+       45.5659,
+       32.9091
+      ],
+      [
+       45.9529,
+       32.8098
+      ],
+      [
+       46.3389,
+       32.7092
+      ],
+      [
+       46.7241,
+       32.6075
+      ],
+      [
+       47.1084,
+       32.5046
+      ],
+      [
+       47.4918,
+       32.4006
+      ],
+      [
+       47.8744,
+       32.2954
+      ],
+      [
+       48.256,
+       32.189
+      ],
+      [
+       48.5658,
+       32.0043
+      ],
+      [
+       48.8743,
+       31.8188
+      ],
+      [
+       49.1817,
+       31.6325
+      ],
+      [
+       49.4877,
+       31.4456
+      ],
+      [
+       49.7926,
+       31.2579
+      ],
+      [
+       50.0962,
+       31.0695
+      ],
+      [
+       50.3987,
+       30.8803
+      ],
+      [
+       50.6999,
+       30.6905
+      ],
+      [
+       51.0,
+       30.5
+      ],
+      [
+       51.3797,
+       30.3892
+      ],
+      [
+       51.7586,
+       30.2773
+      ],
+      [
+       52.1366,
+       30.1643
+      ],
+      [
+       52.5137,
+       30.0502
+      ],
+      [
+       52.89,
+       29.935
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

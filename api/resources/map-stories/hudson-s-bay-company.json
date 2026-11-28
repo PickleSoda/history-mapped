@@ -1,0 +1,4642 @@
+{
+ "schema": 3,
+ "slug": "hudson-s-bay-company",
+ "kind": "expansion",
+ "entity": {
+  "name": "Hudson's Bay Company",
+  "wikidata": "Q76039"
+ },
+ "title": "Hudson's Bay Company: from the Bay to the Pacific, 1670-1870",
+ "date_label": "1670–1870",
+ "year": 1670,
+ "period": {
+  "start": {
+   "year": 1670,
+   "month": 5
+  },
+  "end": {
+   "year": 1870,
+   "month": 7
+  }
+ },
+ "camera": {
+  "center": [
+   -95.0,
+   54.0
+  ],
+  "zoom": 3.0
+ },
+ "intro": "In 1670 a London company received from King Charles II the sole right to trade across the whole drainage of Hudson Bay, a territory called Rupert's Land whose boundaries nobody yet knew. For about a century it kept mainly to a handful of factories on the shore, where Indigenous traders brought the furs, and it lost most of them to French raids until France gave up its claims in 1713. It moved inland in 1774, then fought the Montreal-based North West Company, and after the forced merger of 1821 reached the Pacific, building posts along the Columbia, Fraser and northern coast. In 1869 and 1870 it surrendered its governing rights to Canada. This map follows the posts and the routes that joined them.",
+ "outcome": "The company gave up Rupert's Land in 1870 but kept its trade, the land under its posts and a twentieth of the fertile land; posts along its rivers grew into cities such as Winnipeg and Edmonton.",
+ "uncertainty": "Every route here is a reconstruction: the supply voyage from London, the canoe and boat brigades from York Factory to Cumberland House and Edmonton, the Pacific express over Athabasca Pass and down the Columbia, the French raid track of 1686 and the steamer's coastal run. The two shaded reach areas are conjectural hulls round named posts, not boundaries. Rupert House and Fort Albany use town points close to the old sites, Fort Simpson the later Port Simpson point rather than the 1831 Nass River site, Fort Nisqually the DuPont town point at its original site, and Fort Colvile an approximate point on the Columbia at Kettle Falls, now flooded. Fort Stikine's point is approximate. Sources differ on 1697: the company's article calls all three English ships Royal Navy, the battle's article one warship and two company ships. Posts appear from the step in which they enter the story, never before their founding.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#f59e0b",
+   "label": "Company reach (conjectural)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Trading post",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hudson's Bay Company — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hudson's_Bay_Company",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Hudson's Bay — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Hudson's_Bay",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Seven Oaks — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Seven_Oaks",
+   "kind": "web"
+  },
+  {
+   "title": "Pierre de Troyes, Chevalier de Troyes — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pierre_de_Troyes,_Chevalier_de_Troyes",
+   "kind": "web"
+  },
+  {
+   "title": "Prince of Wales Fort — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Prince_of_Wales_Fort",
+   "kind": "web"
+  },
+  {
+   "title": "Fort Colvile — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fort_Colvile",
+   "kind": "web"
+  },
+  {
+   "title": "List of Anglo-French conflicts on Hudson Bay — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_Anglo-French_conflicts_on_Hudson_Bay",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "hbc",
+   "name": "Hudson's Bay Company",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Hudson's Bay Company",
+    "wikidata": "Q76039"
+   }
+  },
+  {
+   "id": "fr",
+   "name": "New France",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "New France",
+    "wikidata": "Q170604"
+   }
+  },
+  {
+   "id": "nwc",
+   "name": "North West Company",
+   "color": "#15803d",
+   "polity": {
+    "name": "North West Company",
+    "wikidata": "Q1142049"
+   }
+  },
+  {
+   "id": "can",
+   "name": "Canada",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Canada",
+    "wikidata": "Q16"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "ships",
+   "side": "hbc",
+   "kind": "fleet",
+   "label": "Company supply ships"
+  },
+  {
+   "id": "french",
+   "side": "fr",
+   "kind": "army",
+   "label": "Raiders from Montreal"
+  },
+  {
+   "id": "brigade",
+   "side": "hbc",
+   "kind": "caravan",
+   "label": "Inland canoe and boat brigade"
+  },
+  {
+   "id": "nwc",
+   "side": "nwc",
+   "kind": "caravan",
+   "label": "North West canoe brigade"
+  },
+  {
+   "id": "express",
+   "side": "hbc",
+   "kind": "caravan",
+   "label": "Express to the Columbia"
+  },
+  {
+   "id": "steamer",
+   "side": "hbc",
+   "kind": "merchant_ship",
+   "label": "Steamer Beaver"
+  }
+ ],
+ "features": [
+  {
+   "id": "london",
+   "kind": "port",
+   "label": "London",
+   "at": [
+    -0.1275,
+    51.507
+   ],
+   "active": false,
+   "entity": {
+    "name": "London",
+    "wikidata": "Q84"
+   }
+  },
+  {
+   "id": "rupert",
+   "kind": "port",
+   "label": "Rupert House (1668)",
+   "at": [
+    -78.75,
+    51.483
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rupert House",
+    "wikidata": "Q3566531"
+   }
+  },
+  {
+   "id": "moose",
+   "kind": "port",
+   "label": "Moose Factory (1673)",
+   "at": [
+    -80.6,
+    51.258
+   ],
+   "active": false,
+   "entity": {
+    "name": "Moose Factory",
+    "wikidata": "Q3031892"
+   }
+  },
+  {
+   "id": "albany",
+   "kind": "port",
+   "label": "Fort Albany (1679)",
+   "at": [
+    -81.6,
+    52.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Albany"
+   }
+  },
+  {
+   "id": "york",
+   "kind": "port",
+   "label": "York Factory (1684)",
+   "at": [
+    -92.305,
+    57.003
+   ],
+   "active": false,
+   "entity": {
+    "name": "York Factory",
+    "wikidata": "Q1313314"
+   }
+  },
+  {
+   "id": "severn",
+   "kind": "port",
+   "label": "New Severn (1685)",
+   "at": [
+    -87.65,
+    56.02
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Severn"
+   }
+  },
+  {
+   "id": "churchill",
+   "kind": "port",
+   "label": "Prince of Wales Fort (1717)",
+   "at": [
+    -94.213,
+    58.797
+   ],
+   "active": false,
+   "entity": {
+    "name": "Prince of Wales Fort",
+    "wikidata": "Q1143671"
+   }
+  },
+  {
+   "id": "cumberland",
+   "kind": "town",
+   "label": "Cumberland House (1774)",
+   "at": [
+    -102.27,
+    53.95
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cumberland House",
+    "wikidata": "Q5193906"
+   }
+  },
+  {
+   "id": "norway",
+   "kind": "town",
+   "label": "Norway House",
+   "at": [
+    -97.83,
+    53.97
+   ],
+   "active": false,
+   "entity": {
+    "name": "Norway House"
+   }
+  },
+  {
+   "id": "montreal",
+   "kind": "town",
+   "label": "Montreal",
+   "at": [
+    -73.57,
+    45.5
+   ],
+   "active": false,
+   "entity": {
+    "name": "Montreal"
+   }
+  },
+  {
+   "id": "chipewyan",
+   "kind": "town",
+   "label": "Fort Chipewyan",
+   "at": [
+    -111.15,
+    58.717
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Chipewyan"
+   }
+  },
+  {
+   "id": "redriver",
+   "kind": "town",
+   "label": "Red River Settlement",
+   "at": [
+    -97.13,
+    49.889
+   ],
+   "active": false,
+   "entity": {
+    "name": "Red River Settlement",
+    "wikidata": "Q2032545"
+   }
+  },
+  {
+   "id": "edmonton",
+   "kind": "town",
+   "label": "Fort Edmonton",
+   "at": [
+    -113.49,
+    53.546
+   ],
+   "active": false,
+   "entity": {
+    "name": "Edmonton"
+   }
+  },
+  {
+   "id": "vancouver-ft",
+   "kind": "town",
+   "label": "Fort Vancouver (1825)",
+   "at": [
+    -122.6625,
+    45.6225
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Vancouver",
+    "wikidata": "Q1438804"
+   }
+  },
+  {
+   "id": "colville",
+   "kind": "town",
+   "label": "Fort Colvile (1825)",
+   "at": [
+    -118.12,
+    48.61
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Colvile",
+    "wikidata": "Q3492561"
+   }
+  },
+  {
+   "id": "astoria",
+   "kind": "town",
+   "label": "Fort George / Astoria",
+   "at": [
+    -123.83,
+    46.188
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Astoria"
+   }
+  },
+  {
+   "id": "langley",
+   "kind": "town",
+   "label": "Fort Langley (1827)",
+   "at": [
+    -122.58,
+    49.1685
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Langley",
+    "wikidata": "Q905710"
+   }
+  },
+  {
+   "id": "simpson",
+   "kind": "town",
+   "label": "Fort Simpson (1831)",
+   "at": [
+    -130.43,
+    54.55
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Simpson"
+   }
+  },
+  {
+   "id": "mcloughlin",
+   "kind": "town",
+   "label": "Fort McLoughlin (1833)",
+   "at": [
+    -128.145,
+    52.162
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort McLoughlin"
+   }
+  },
+  {
+   "id": "stikine",
+   "kind": "town",
+   "label": "Fort Stikine (1838)",
+   "at": [
+    -132.377,
+    56.471
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Stikine"
+   }
+  },
+  {
+   "id": "kamloops",
+   "kind": "town",
+   "label": "Fort Kamloops",
+   "at": [
+    -120.341,
+    50.676
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kamloops",
+    "wikidata": "Q473209"
+   }
+  },
+  {
+   "id": "stjames",
+   "kind": "town",
+   "label": "Fort St. James",
+   "at": [
+    -124.26,
+    54.445
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort St. James"
+   }
+  },
+  {
+   "id": "nisqually",
+   "kind": "town",
+   "label": "Nisqually House (1832)",
+   "at": [
+    -122.6375,
+    47.099
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Nisqually"
+   }
+  },
+  {
+   "id": "boise",
+   "kind": "town",
+   "label": "Fort Boise (1834)",
+   "at": [
+    -117.02,
+    43.824
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Boise",
+    "wikidata": "Q3077782"
+   }
+  },
+  {
+   "id": "hall",
+   "kind": "town",
+   "label": "Fort Hall (bought 1837)",
+   "at": [
+    -112.635,
+    43.02
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Hall",
+    "wikidata": "Q5471267"
+   }
+  },
+  {
+   "id": "victoria",
+   "kind": "port",
+   "label": "Fort Victoria (1843)",
+   "at": [
+    -123.365,
+    48.428
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Victoria",
+    "wikidata": "Q5472227"
+   }
+  },
+  {
+   "id": "rupert-ft",
+   "kind": "town",
+   "label": "Fort Rupert (1849)",
+   "at": [
+    -127.41,
+    50.695
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Rupert"
+   }
+  },
+  {
+   "id": "battle97",
+   "kind": "site",
+   "label": "Battle of Hudson's Bay, 1697",
+   "at": [
+    -92.2,
+    57.1
+   ],
+   "entity": {
+    "name": "Battle of Hudson's Bay",
+    "wikidata": "Q2890600"
+   },
+   "active": false
+  },
+  {
+   "id": "sevenoaks",
+   "kind": "site",
+   "label": "Seven Oaks, 1816",
+   "at": [
+    -97.121,
+    49.932
+   ],
+   "entity": {
+    "name": "Battle of Seven Oaks",
+    "wikidata": "Q1757487"
+   },
+   "active": false
+  },
+  {
+   "id": "sea",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Supply route from London, 1670s",
+   "line": [
+    [
+     -0.1275,
+     51.507
+    ],
+    [
+     -0.4257,
+     52.3388
+    ],
+    [
+     -0.7354,
+     53.1699
+    ],
+    [
+     -1.0572,
+     54.0001
+    ],
+    [
+     -1.3922,
+     54.8294
+    ],
+    [
+     -1.7412,
+     55.6577
+    ],
+    [
+     -2.1053,
+     56.4851
+    ],
+    [
+     -2.4856,
+     57.3113
+    ],
+    [
+     -2.8834,
+     58.1363
+    ],
+    [
+     -3.3,
+     58.96
+    ],
+    [
+     -5.0157,
+     59.1142
+    ],
+    [
+     -6.7458,
+     59.2456
+    ],
+    [
+     -8.488,
+     59.3538
+    ],
+    [
+     -10.2402,
+     59.4387
+    ],
+    [
+     -12.0,
+     59.5
+    ],
+    [
+     -13.705,
+     59.7182
+    ],
+    [
+     -15.4311,
+     59.9141
+    ],
+    [
+     -17.1766,
+     60.0872
+    ],
+    [
+     -18.9393,
+     60.237
+    ],
+    [
+     -20.7168,
+     60.3633
+    ],
+    [
+     -22.5069,
+     60.4657
+    ],
+    [
+     -24.307,
+     60.5439
+    ],
+    [
+     -26.1144,
+     60.5979
+    ],
+    [
+     -27.9265,
+     60.6273
+    ],
+    [
+     -29.7406,
+     60.6323
+    ],
+    [
+     -31.5538,
+     60.6127
+    ],
+    [
+     -33.3635,
+     60.5686
+    ],
+    [
+     -35.1668,
+     60.5002
+    ],
+    [
+     -36.9612,
+     60.4075
+    ],
+    [
+     -38.7442,
+     60.2908
+    ],
+    [
+     -40.5131,
+     60.1504
+    ],
+    [
+     -42.2658,
+     59.9867
+    ],
+    [
+     -44.0,
+     59.8
+    ],
+    [
+     -45.6864,
+     59.9375
+    ],
+    [
+     -47.3858,
+     60.0534
+    ],
+    [
+     -49.0959,
+     60.1473
+    ],
+    [
+     -50.8147,
+     60.219
+    ],
+    [
+     -52.5399,
+     60.2685
+    ],
+    [
+     -54.2691,
+     60.2955
+    ],
+    [
+     -56.0,
+     60.3
+    ],
+    [
+     -57.6852,
+     60.4031
+    ],
+    [
+     -59.38,
+     60.4849
+    ],
+    [
+     -61.0822,
+     60.545
+    ],
+    [
+     -62.7897,
+     60.5834
+    ],
+    [
+     -64.5,
+     60.6
+    ],
+    [
+     -65.8322,
+     60.9456
+    ],
+    [
+     -67.1931,
+     61.2778
+    ],
+    [
+     -68.5825,
+     61.5961
+    ],
+    [
+     -70.0,
+     61.9
+    ],
+    [
+     -71.8456,
+     62.0878
+    ],
+    [
+     -73.7127,
+     62.2506
+    ],
+    [
+     -75.5985,
+     62.3882
+    ],
+    [
+     -77.5,
+     62.5
+    ],
+    [
+     -79.1921,
+     62.1043
+    ],
+    [
+     -80.8395,
+     61.6885
+    ],
+    [
+     -82.4421,
+     61.2534
+    ],
+    [
+     -84.0,
+     60.8
+    ],
+    [
+     -85.4874,
+     60.3107
+    ],
+    [
+     -86.9301,
+     59.8052
+    ],
+    [
+     -88.3291,
+     59.2844
+    ],
+    [
+     -89.6854,
+     58.7491
+    ],
+    [
+     -91.0,
+     58.2
+    ],
+    [
+     -91.6632,
+     57.6032
+    ],
+    [
+     -92.305,
+     57.003
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "inland",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Inland and Pacific route",
+   "line": [
+    [
+     -92.305,
+     57.003
+    ],
+    [
+     -92.8614,
+     56.8309
+    ],
+    [
+     -93.4127,
+     56.6563
+    ],
+    [
+     -93.9589,
+     56.4794
+    ],
+    [
+     -94.5,
+     56.3
+    ],
+    [
+     -94.6646,
+     56.0204
+    ],
+    [
+     -94.8269,
+     55.7406
+    ],
+    [
+     -94.9868,
+     55.4606
+    ],
+    [
+     -95.1445,
+     55.1804
+    ],
+    [
+     -95.3,
+     54.9
+    ],
+    [
+     -95.8152,
+     54.7183
+    ],
+    [
+     -96.3258,
+     54.5344
+    ],
+    [
+     -96.8318,
+     54.3483
+    ],
+    [
+     -97.3332,
+     54.1602
+    ],
+    [
+     -97.83,
+     53.97
+    ],
+    [
+     -98.2028,
+     53.7692
+    ],
+    [
+     -98.572,
+     53.5673
+    ],
+    [
+     -98.9378,
+     53.3642
+    ],
+    [
+     -99.3,
+     53.16
+    ],
+    [
+     -99.7818,
+     53.328
+    ],
+    [
+     -100.2674,
+     53.494
+    ],
+    [
+     -100.7568,
+     53.658
+    ],
+    [
+     -101.25,
+     53.82
+    ],
+    [
+     -101.7592,
+     53.8861
+    ],
+    [
+     -102.27,
+     53.95
+    ],
+    [
+     -102.7746,
+     53.8491
+    ],
+    [
+     -103.2768,
+     53.7461
+    ],
+    [
+     -103.7765,
+     53.641
+    ],
+    [
+     -104.2737,
+     53.5338
+    ],
+    [
+     -104.7684,
+     53.4245
+    ],
+    [
+     -105.2605,
+     53.3133
+    ],
+    [
+     -105.75,
+     53.2
+    ],
+    [
+     -106.264,
+     53.1184
+    ],
+    [
+     -106.7761,
+     53.0346
+    ],
+    [
+     -107.2861,
+     52.9485
+    ],
+    [
+     -107.7941,
+     52.8603
+    ],
+    [
+     -108.3,
+     52.77
+    ],
+    [
+     -108.8671,
+     52.8673
+    ],
+    [
+     -109.4368,
+     52.9618
+    ],
+    [
+     -110.0089,
+     53.0536
+    ],
+    [
+     -110.5834,
+     53.1427
+    ],
+    [
+     -111.1602,
+     53.229
+    ],
+    [
+     -111.7394,
+     53.3125
+    ],
+    [
+     -112.3208,
+     53.3932
+    ],
+    [
+     -112.9043,
+     53.471
+    ],
+    [
+     -113.49,
+     53.546
+    ],
+    [
+     -114.0256,
+     53.428
+    ],
+    [
+     -114.5581,
+     53.3076
+    ],
+    [
+     -115.0877,
+     53.1848
+    ],
+    [
+     -115.6142,
+     53.0597
+    ],
+    [
+     -116.1376,
+     52.9323
+    ],
+    [
+     -116.6579,
+     52.8026
+    ],
+    [
+     -117.1751,
+     52.6706
+    ],
+    [
+     -117.6891,
+     52.5364
+    ],
+    [
+     -118.2,
+     52.4
+    ],
+    [
+     -118.12,
+     52.1
+    ],
+    [
+     -118.0993,
+     51.8
+    ],
+    [
+     -118.0789,
+     51.5
+    ],
+    [
+     -118.0588,
+     51.2
+    ],
+    [
+     -118.039,
+     50.9
+    ],
+    [
+     -118.0194,
+     50.6
+    ],
+    [
+     -118.0,
+     50.3
+    ],
+    [
+     -118.0247,
+     49.962
+    ],
+    [
+     -118.049,
+     49.624
+    ],
+    [
+     -118.073,
+     49.286
+    ],
+    [
+     -118.0967,
+     48.948
+    ],
+    [
+     -118.12,
+     48.61
+    ],
+    [
+     -118.1854,
+     48.28
+    ],
+    [
+     -118.25,
+     47.95
+    ],
+    [
+     -118.615,
+     47.9556
+    ],
+    [
+     -118.98,
+     47.96
+    ],
+    [
+     -119.349,
+     48.0306
+    ],
+    [
+     -119.719,
+     48.1
+    ],
+    [
+     -119.9177,
+     47.8737
+    ],
+    [
+     -120.1147,
+     47.647
+    ],
+    [
+     -120.31,
+     47.42
+    ],
+    [
+     -120.172,
+     47.1602
+    ],
+    [
+     -120.0353,
+     46.9002
+    ],
+    [
+     -119.9,
+     46.64
+    ],
+    [
+     -119.4985,
+     46.4357
+    ],
+    [
+     -119.1,
+     46.23
+    ],
+    [
+     -118.909,
+     46.084
+    ],
+    [
+     -119.34,
+     45.92
+    ],
+    [
+     -119.802,
+     45.8428
+    ],
+    [
+     -120.2626,
+     45.7637
+    ],
+    [
+     -120.722,
+     45.6828
+    ],
+    [
+     -121.18,
+     45.6
+    ],
+    [
+     -121.5348,
+     45.6355
+    ],
+    [
+     -121.89,
+     45.67
+    ],
+    [
+     -122.2764,
+     45.6469
+    ],
+    [
+     -122.6625,
+     45.6225
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "coast",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Pacific coast run",
+   "line": [
+    [
+     -122.6625,
+     45.6225
+    ],
+    [
+     -122.9279,
+     46.3116
+    ],
+    [
+     -123.2,
+     47.0
+    ],
+    [
+     -122.9991,
+     47.7232
+    ],
+    [
+     -122.7925,
+     48.446
+    ],
+    [
+     -122.58,
+     49.1685
+    ],
+    [
+     -123.8,
+     49.3
+    ],
+    [
+     -124.4884,
+     49.7042
+    ],
+    [
+     -125.1884,
+     50.1042
+    ],
+    [
+     -125.9,
+     50.5
+    ],
+    [
+     -126.7473,
+     50.6531
+    ],
+    [
+     -127.6,
+     50.8
+    ],
+    [
+     -127.8684,
+     51.4813
+    ],
+    [
+     -128.145,
+     52.162
+    ],
+    [
+     -128.6926,
+     52.763
+    ],
+    [
+     -129.2555,
+     53.3615
+    ],
+    [
+     -129.8344,
+     53.9572
+    ],
+    [
+     -130.43,
+     54.55
+    ],
+    [
+     -131.0581,
+     55.1937
+    ],
+    [
+     -131.7067,
+     55.8341
+    ],
+    [
+     -132.377,
+     56.471
+    ],
+    [
+     -131.5541,
+     55.7192
+    ],
+    [
+     -130.7623,
+     54.9621
+    ],
+    [
+     -130.0,
+     54.2
+    ],
+    [
+     -129.4895,
+     53.524
+    ],
+    [
+     -128.995,
+     52.8459
+    ],
+    [
+     -128.5158,
+     52.1658
+    ],
+    [
+     -128.0511,
+     51.4838
+    ],
+    [
+     -127.6,
+     50.8
+    ],
+    [
+     -126.7188,
+     50.4065
+    ],
+    [
+     -125.8522,
+     50.0064
+    ],
+    [
+     -125.0,
+     49.6
+    ],
+    [
+     -124.1729,
+     49.0169
+    ],
+    [
+     -123.365,
+     48.428
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "reach",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Company reach on the prairies and the Bay",
+   "area": [
+    [
+     -79.9412,
+     51.6061
+    ],
+    [
+     -79.7407,
+     51.2238
+    ],
+    [
+     -80.0171,
+     50.8619
+    ],
+    [
+     -80.6108,
+     50.7191
+    ],
+    [
+     -81.0715,
+     50.8086
+    ],
+    [
+     -92.8678,
+     56.5603
+    ],
+    [
+     -93.1684,
+     56.7414
+    ],
+    [
+     -95.1925,
+     58.6184
+    ],
+    [
+     -95.2529,
+     58.8279
+    ],
+    [
+     -95.0451,
+     59.1242
+    ],
+    [
+     -94.3428,
+     59.3323
+    ],
+    [
+     -93.5605,
+     59.2186
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hbc"
+  },
+  {
+   "id": "pacific",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Columbia and New Caledonia districts",
+   "area": [
+    [
+     -122.342,
+     45.4022
+    ],
+    [
+     -122.5599,
+     45.3161
+    ],
+    [
+     -122.8093,
+     45.3251
+    ],
+    [
+     -123.0136,
+     45.4263
+    ],
+    [
+     -123.1095,
+     45.5887
+    ],
+    [
+     -124.7958,
+     54.404
+    ],
+    [
+     -124.6801,
+     54.644
+    ],
+    [
+     -124.2979,
+     54.759
+    ],
+    [
+     -123.9796,
+     54.7143
+    ],
+    [
+     -123.8187,
+     54.6274
+    ],
+    [
+     -117.6487,
+     48.6551
+    ],
+    [
+     -117.6589,
+     48.5328
+    ],
+    [
+     -117.8011,
+     48.3767
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hbc"
+  }
+ ],
+ "steps": [
+  {
+   "id": "charter",
+   "title": "A charter for the Bay",
+   "time": "May 1670",
+   "narrative": "In 1670 King Charles II gave a group of London investors, led by his cousin Prince Rupert, the sole right to trade in every land drained by rivers running into Hudson Bay. The idea came from two French traders, Radisson and Groseilliers, who had learned from the Cree that the best furs lay north and west of Lake Superior. The ship Nonsuch, with Groseilliers aboard, had reached James Bay in 1668 and built Charles Fort, later Rupert House, and carried home furs in 1669 that proved the plan. The territory was named Rupert's Land after Prince Rupert, the company's first governor. Its exact boundaries were unknown at the time.",
+   "positions": {
+    "ships": {
+     "at": [
+      -0.1275,
+      51.507
+     ]
+    }
+   },
+   "date": {
+    "year": 1670,
+    "month": 5,
+    "end": {
+     "year": 1670,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -50.0,
+     52.0
+    ],
+    "zoom": 2.6
+   },
+   "entities": [
+    {
+     "name": "Hudson's Bay Company",
+     "wikidata": "Q76039",
+     "role": "chartered company",
+     "show": true
+    },
+    {
+     "name": "Rupert's Land",
+     "wikidata": "Q738395",
+     "role": "the chartered territory",
+     "show": true
+    },
+    {
+     "name": "Charles II of England",
+     "wikidata": "Q122553",
+     "role": "granted the charter"
+    },
+    {
+     "name": "Prince Rupert of the Rhine",
+     "wikidata": "Q76930",
+     "role": "first governor"
+    },
+    {
+     "name": "Pierre-Esprit Radisson",
+     "wikidata": "Q944388",
+     "role": "trader who proposed the Bay route"
+    },
+    {
+     "name": "Médard des Groseilliers",
+     "wikidata": "Q1957677",
+     "role": "trader who proposed the Bay route"
+    }
+   ],
+   "features": {
+    "rupert": {
+     "active": true
+    },
+    "london": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "bay-factories",
+   "title": "Factories round the shore",
+   "time": "1673 to 1685",
+   "narrative": "The company built its posts at the water's edge, where ships from London could reach them. Moose Factory followed in 1673 and Fort Albany in 1679 on James Bay. York Factory rose in 1684 at the mouth of the Hayes River and New Severn in 1685, both on the western shore of the Bay. Indigenous trappers did most of their hunting in autumn and winter, then came by canoe and on foot to trade pelts for knives, kettles, beads and needles; at first prices varied from post to post. In later years the company's ships called at Stromness in Orkney on the way out from London for water and supplies.",
+   "positions": {
+    "ships": {
+     "at": [
+      -92.305,
+      57.003
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ships",
+     "type": "sail",
+     "path": [
+      [
+       -0.1275,
+       51.507
+      ],
+      [
+       -3.3,
+       58.96
+      ],
+      [
+       -12.0,
+       59.5
+      ],
+      [
+       -44.0,
+       59.8
+      ],
+      [
+       -56.0,
+       60.3
+      ],
+      [
+       -64.5,
+       60.6
+      ],
+      [
+       -64.5,
+       60.6
+      ],
+      [
+       -70.0,
+       61.9
+      ],
+      [
+       -77.5,
+       62.5
+      ],
+      [
+       -84.0,
+       60.8
+      ],
+      [
+       -91.0,
+       58.2
+      ],
+      [
+       -92.305,
+       57.003
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1673,
+    "month": 6,
+    "end": {
+     "year": 1685,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -80.0,
+     55.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Hudson's Bay Company",
+     "wikidata": "Q76039",
+     "show": true
+    },
+    {
+     "name": "Rupert's Land",
+     "wikidata": "Q738395",
+     "show": true
+    },
+    {
+     "name": "Moose Factory",
+     "wikidata": "Q3031892",
+     "role": "founded 1673"
+    },
+    {
+     "name": "York Factory",
+     "wikidata": "Q1313314",
+     "role": "founded 1684"
+    }
+   ],
+   "features": {
+    "sea": {
+     "active": true,
+     "line": [
+      [
+       -0.1275,
+       51.507
+      ],
+      [
+       -0.2482,
+       51.8474
+      ],
+      [
+       -0.3707,
+       52.1876
+      ],
+      [
+       -0.4951,
+       52.5278
+      ],
+      [
+       -0.6214,
+       52.8678
+      ],
+      [
+       -0.7497,
+       53.2076
+      ],
+      [
+       -0.8801,
+       53.5473
+      ],
+      [
+       -1.0126,
+       53.8869
+      ],
+      [
+       -1.1472,
+       54.2263
+      ],
+      [
+       -1.2841,
+       54.5656
+      ],
+      [
+       -1.4233,
+       54.9047
+      ],
+      [
+       -1.5649,
+       55.2437
+      ],
+      [
+       -1.7089,
+       55.5825
+      ],
+      [
+       -1.8554,
+       55.9211
+      ],
+      [
+       -2.0044,
+       56.2595
+      ],
+      [
+       -2.1562,
+       56.5978
+      ],
+      [
+       -2.3106,
+       56.9359
+      ],
+      [
+       -2.4679,
+       57.2737
+      ],
+      [
+       -2.6281,
+       57.6114
+      ],
+      [
+       -2.7914,
+       57.9489
+      ],
+      [
+       -2.9577,
+       58.2862
+      ],
+      [
+       -3.1272,
+       58.6232
+      ],
+      [
+       -3.3,
+       58.96
+      ],
+      [
+       -3.9581,
+       59.022
+      ],
+      [
+       -4.6184,
+       59.0806
+      ],
+      [
+       -5.281,
+       59.1359
+      ],
+      [
+       -5.9456,
+       59.1878
+      ],
+      [
+       -6.6122,
+       59.2363
+      ],
+      [
+       -7.2806,
+       59.2814
+      ],
+      [
+       -7.9508,
+       59.323
+      ],
+      [
+       -8.6225,
+       59.3612
+      ],
+      [
+       -9.2956,
+       59.3959
+      ],
+      [
+       -9.9701,
+       59.4272
+      ],
+      [
+       -10.6457,
+       59.4549
+      ],
+      [
+       -11.3224,
+       59.4792
+      ],
+      [
+       -12.0,
+       59.5
+      ],
+      [
+       -12.6793,
+       59.59
+      ],
+      [
+       -13.3622,
+       59.6764
+      ],
+      [
+       -14.0486,
+       59.7592
+      ],
+      [
+       -14.7382,
+       59.8385
+      ],
+      [
+       -15.4311,
+       59.9141
+      ],
+      [
+       -16.1271,
+       59.9861
+      ],
+      [
+       -16.8261,
+       60.0544
+      ],
+      [
+       -17.5278,
+       60.119
+      ],
+      [
+       -18.2323,
+       60.1799
+      ],
+      [
+       -18.9393,
+       60.237
+      ],
+      [
+       -19.6486,
+       60.2904
+      ],
+      [
+       -20.3602,
+       60.3399
+      ],
+      [
+       -21.0739,
+       60.3857
+      ],
+      [
+       -21.7895,
+       60.4276
+      ],
+      [
+       -22.5069,
+       60.4657
+      ],
+      [
+       -23.2259,
+       60.4999
+      ],
+      [
+       -23.9463,
+       60.5302
+      ],
+      [
+       -24.668,
+       60.5567
+      ],
+      [
+       -25.3907,
+       60.5792
+      ],
+      [
+       -26.1144,
+       60.5979
+      ],
+      [
+       -26.8389,
+       60.6126
+      ],
+      [
+       -27.5639,
+       60.6234
+      ],
+      [
+       -28.2893,
+       60.6303
+      ],
+      [
+       -29.0149,
+       60.6333
+      ],
+      [
+       -29.7406,
+       60.6323
+      ],
+      [
+       -30.4661,
+       60.6274
+      ],
+      [
+       -31.1914,
+       60.6186
+      ],
+      [
+       -31.9161,
+       60.6059
+      ],
+      [
+       -32.6402,
+       60.5892
+      ],
+      [
+       -33.3635,
+       60.5686
+      ],
+      [
+       -34.0857,
+       60.5442
+      ],
+      [
+       -34.8068,
+       60.5158
+      ],
+      [
+       -35.5265,
+       60.4836
+      ],
+      [
+       -36.2447,
+       60.4474
+      ],
+      [
+       -36.9612,
+       60.4075
+      ],
+      [
+       -37.6759,
+       60.3637
+      ],
+      [
+       -38.3886,
+       60.3161
+      ],
+      [
+       -39.0991,
+       60.2646
+      ],
+      [
+       -39.8074,
+       60.2094
+      ],
+      [
+       -40.5131,
+       60.1504
+      ],
+      [
+       -41.2163,
+       60.0877
+      ],
+      [
+       -41.9167,
+       60.0213
+      ],
+      [
+       -42.6142,
+       59.9512
+      ],
+      [
+       -43.3087,
+       59.8774
+      ],
+      [
+       -44.0,
+       59.8
+      ],
+      [
+       -44.6927,
+       59.8592
+      ],
+      [
+       -45.3878,
+       59.9148
+      ],
+      [
+       -46.0852,
+       59.9668
+      ],
+      [
+       -46.7846,
+       60.015
+      ],
+      [
+       -47.4861,
+       60.0595
+      ],
+      [
+       -48.1893,
+       60.1003
+      ],
+      [
+       -48.8942,
+       60.1374
+      ],
+      [
+       -49.6007,
+       60.1707
+      ],
+      [
+       -50.3084,
+       60.2003
+      ],
+      [
+       -51.0174,
+       60.226
+      ],
+      [
+       -51.7274,
+       60.248
+      ],
+      [
+       -52.4383,
+       60.2662
+      ],
+      [
+       -53.1499,
+       60.2806
+      ],
+      [
+       -53.862,
+       60.2912
+      ],
+      [
+       -54.5745,
+       60.2979
+      ],
+      [
+       -55.2872,
+       60.3009
+      ],
+      [
+       -56.0,
+       60.3
+      ],
+      [
+       -56.7009,
+       60.3456
+      ],
+      [
+       -57.4036,
+       60.3874
+      ],
+      [
+       -58.1081,
+       60.4256
+      ],
+      [
+       -58.8141,
+       60.46
+      ],
+      [
+       -59.5216,
+       60.4907
+      ],
+      [
+       -60.2303,
+       60.5176
+      ],
+      [
+       -60.9402,
+       60.5408
+      ],
+      [
+       -61.6509,
+       60.5602
+      ],
+      [
+       -62.3624,
+       60.5758
+      ],
+      [
+       -63.0746,
+       60.5877
+      ],
+      [
+       -63.7872,
+       60.5957
+      ],
+      [
+       -64.5,
+       60.6
+      ],
+      [
+       -65.0885,
+       60.7552
+      ],
+      [
+       -65.6828,
+       60.9079
+      ],
+      [
+       -66.2827,
+       61.0579
+      ],
+      [
+       -66.8882,
+       61.2052
+      ],
+      [
+       -67.4994,
+       61.3498
+      ],
+      [
+       -68.1162,
+       61.4916
+      ],
+      [
+       -68.7386,
+       61.6306
+      ],
+      [
+       -69.3665,
+       61.7667
+      ],
+      [
+       -70.0,
+       61.9
+      ],
+      [
+       -70.7355,
+       61.9781
+      ],
+      [
+       -71.4747,
+       62.0522
+      ],
+      [
+       -72.2174,
+       62.1223
+      ],
+      [
+       -72.9635,
+       62.1885
+      ],
+      [
+       -73.7127,
+       62.2506
+      ],
+      [
+       -74.4649,
+       62.3087
+      ],
+      [
+       -75.22,
+       62.3627
+      ],
+      [
+       -75.9776,
+       62.4126
+      ],
+      [
+       -76.7377,
+       62.4584
+      ],
+      [
+       -77.5,
+       62.5
+      ],
+      [
+       -78.1822,
+       62.3442
+      ],
+      [
+       -78.8572,
+       62.1851
+      ],
+      [
+       -79.5251,
+       62.0227
+      ],
+      [
+       -80.1859,
+       61.8572
+      ],
+      [
+       -80.8395,
+       61.6885
+      ],
+      [
+       -81.4859,
+       61.5167
+      ],
+      [
+       -82.1251,
+       61.3419
+      ],
+      [
+       -82.7572,
+       61.1642
+      ],
+      [
+       -83.3822,
+       60.9835
+      ],
+      [
+       -84.0,
+       60.8
+      ],
+      [
+       -84.5774,
+       60.6138
+      ],
+      [
+       -85.1481,
+       60.425
+      ],
+      [
+       -85.7122,
+       60.2339
+      ],
+      [
+       -86.2697,
+       60.0404
+      ],
+      [
+       -86.8207,
+       59.8446
+      ],
+      [
+       -87.3652,
+       59.6466
+      ],
+      [
+       -87.9032,
+       59.4463
+      ],
+      [
+       -88.4349,
+       59.2438
+      ],
+      [
+       -88.9603,
+       59.0391
+      ],
+      [
+       -89.4795,
+       58.8324
+      ],
+      [
+       -89.9924,
+       58.6236
+      ],
+      [
+       -90.4992,
+       58.4128
+      ],
+      [
+       -91.0,
+       58.2
+      ],
+      [
+       -91.3344,
+       57.902
+      ],
+      [
+       -91.6632,
+       57.6032
+      ],
+      [
+       -91.9867,
+       57.3035
+      ],
+      [
+       -92.305,
+       57.003
+      ]
+     ]
+    },
+    "moose": {
+     "active": true
+    },
+    "albany": {
+     "active": true
+    },
+    "york": {
+     "active": true
+    },
+    "severn": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "french-raids",
+   "title": "The French strike the Bay",
+   "time": "1686 to 1697",
+   "narrative": "In March 1686, before England and France were officially at war, a party of marines and Canadien militia left Montreal under the Chevalier de Troyes, travelled more than 1,300 kilometres by the interior waterways and took Moose Factory, Rupert House and Fort Albany. Pierre Le Moyne d'Iberville, who had stood out in that raid, took Fort Severn in 1690. The company retook Albany in 1693; d'Iberville seized York Factory in 1694, and it was won back a year later. On 5 September 1697 his lone warship Pélican defeated an English squadron of three ships in the Battle of Hudson's Bay, and his squadron then took York Factory. France held every post but Albany until 1713, and the company paid no dividends for more than 20 years.",
+   "positions": {
+    "ships": {
+     "state": "hidden"
+    },
+    "french": {
+     "at": [
+      -80.6,
+      51.258
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "french",
+     "type": "march",
+     "path": [
+      [
+       -73.57,
+       45.5
+      ],
+      [
+       -77.0,
+       46.2
+      ],
+      [
+       -79.4,
+       47.3
+      ],
+      [
+       -79.6,
+       48.9
+      ],
+      [
+       -80.3,
+       50.0
+      ],
+      [
+       -80.6,
+       51.258
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1686,
+    "month": 3,
+    "end": {
+     "year": 1697,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -85.0,
+     54.0
+    ],
+    "zoom": 3.5
+   },
+   "entities": [
+    {
+     "name": "Hudson's Bay Company",
+     "wikidata": "Q76039",
+     "show": true
+    },
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "role": "launched the raids",
+     "show": true
+    },
+    {
+     "name": "Pierre Le Moyne d'Iberville",
+     "wikidata": "Q55250",
+     "role": "led the French naval raids"
+    },
+    {
+     "name": "Battle of Hudson's Bay",
+     "wikidata": "Q2890600",
+     "role": "1697 naval battle"
+    }
+   ],
+   "features": {
+    "moose": {
+     "state": "captured",
+     "by": "fr"
+    },
+    "rupert": {
+     "state": "captured",
+     "by": "fr"
+    },
+    "york": {
+     "state": "captured",
+     "by": "fr"
+    },
+    "severn": {
+     "state": "captured",
+     "by": "fr"
+    },
+    "battle97": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "prince-of-wales",
+   "title": "Utrecht and the Churchill post",
+   "time": "1713 to 1717",
+   "narrative": "The Treaty of Utrecht in 1713 made France give up its claims on Hudson Bay, and the posts returned to British hands. In 1717 the company built a log post on the west bank of the Churchill River, renamed Prince of Wales Fort in 1719 and rebuilt in stone from 1731 as a star-shaped bastion fort. Churchill was the sixth post founded since 1668. Still, nothing was yet built inland: Indigenous trappers travelled by canoe and on foot to the posts on the Bay to trade. Much later, in 1782, a French squadron under Lapérouse captured both York Factory and the stone fort and wrecked them.",
+   "positions": {
+    "french": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1713,
+    "month": 4,
+    "end": {
+     "year": 1717,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -88.0,
+     56.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Hudson's Bay Company",
+     "wikidata": "Q76039",
+     "show": true
+    },
+    {
+     "name": "Rupert's Land",
+     "wikidata": "Q738395",
+     "show": true
+    },
+    {
+     "name": "Prince of Wales Fort",
+     "wikidata": "Q1143671",
+     "role": "log post 1717, stone fort from 1731"
+    }
+   ],
+   "features": {
+    "moose": {
+     "state": "held",
+     "by": "hbc"
+    },
+    "rupert": {
+     "state": "held",
+     "by": "hbc"
+    },
+    "severn": {
+     "state": "held",
+     "by": "hbc"
+    },
+    "york": {
+     "state": "held",
+     "by": "hbc"
+    },
+    "churchill": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "cumberland",
+   "title": "The first inland house",
+   "time": "1774",
+   "narrative": "For about a century the company kept to the coast, while its French rivals had kept inland posts at Indigenous villages and sent traders to live among the peoples there. A few small inland houses did appear, such as Henley House on the Albany River in 1743. In 1774 Samuel Hearne built Cumberland House on the Saskatchewan River, counted as the company's first inland trading post. From then on York Factory was the main post, because it gave easy access to the great waterways of the Saskatchewan and Red rivers. More inland houses followed within a few years, among them Brunswick in 1776 and Gloucester in 1777.",
+   "positions": {
+    "brigade": {
+     "at": [
+      -102.27,
+      53.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "brigade",
+     "type": "trade",
+     "path": [
+      [
+       -92.305,
+       57.003
+      ],
+      [
+       -94.5,
+       56.3
+      ],
+      [
+       -95.3,
+       54.9
+      ],
+      [
+       -97.83,
+       53.97
+      ],
+      [
+       -99.3,
+       53.16
+      ],
+      [
+       -101.25,
+       53.82
+      ],
+      [
+       -102.27,
+       53.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1774,
+    "month": 6,
+    "end": {
+     "year": 1774,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -98.0,
+     55.5
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Hudson's Bay Company",
+     "wikidata": "Q76039",
+     "show": true
+    },
+    {
+     "name": "Rupert's Land",
+     "wikidata": "Q738395",
+     "show": true
+    },
+    {
+     "name": "Samuel Hearne",
+     "wikidata": "Q715285",
+     "role": "founded Cumberland House"
+    }
+   ],
+   "features": {
+    "inland": {
+     "active": true,
+     "line": [
+      [
+       -92.305,
+       57.003
+      ],
+      [
+       -92.8614,
+       56.8309
+      ],
+      [
+       -93.4127,
+       56.6563
+      ],
+      [
+       -93.9589,
+       56.4794
+      ],
+      [
+       -94.5,
+       56.3
+      ],
+      [
+       -94.6646,
+       56.0204
+      ],
+      [
+       -94.8269,
+       55.7406
+      ],
+      [
+       -94.9868,
+       55.4606
+      ],
+      [
+       -95.1445,
+       55.1804
+      ],
+      [
+       -95.3,
+       54.9
+      ],
+      [
+       -95.8152,
+       54.7183
+      ],
+      [
+       -96.3258,
+       54.5344
+      ],
+      [
+       -96.8318,
+       54.3483
+      ],
+      [
+       -97.3332,
+       54.1602
+      ],
+      [
+       -97.83,
+       53.97
+      ],
+      [
+       -98.2028,
+       53.7692
+      ],
+      [
+       -98.572,
+       53.5673
+      ],
+      [
+       -98.9378,
+       53.3642
+      ],
+      [
+       -99.3,
+       53.16
+      ],
+      [
+       -99.7818,
+       53.328
+      ],
+      [
+       -100.2674,
+       53.494
+      ],
+      [
+       -100.7568,
+       53.658
+      ],
+      [
+       -101.25,
+       53.82
+      ],
+      [
+       -101.7592,
+       53.8861
+      ],
+      [
+       -102.27,
+       53.95
+      ]
+     ]
+    },
+    "cumberland": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "north-west",
+   "title": "Montreal's rival",
+   "time": "1779 to 1816",
+   "narrative": "In 1779 Montreal traders founded the North West Company, which became permanent in 1783 and by 1784 was making serious inroads into HBC profits. Its canoe brigades from Montreal reached as far as the Athabasca country, while the HBC pushed more houses inland. At Red River, Lord Selkirk's colony banned the export of pemmican in 1814, a food the Nor'Westers relied on, and the small Pemmican War followed. On 19 June 1816 at Seven Oaks, Métis and North West men under Cuthbert Grant killed 21 of the colony's party, Governor Robert Semple among them; a royal commissioner later found that one of Semple's men had most likely fired first.",
+   "positions": {
+    "nwc": {
+     "at": [
+      -111.15,
+      58.717
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nwc",
+     "type": "trade",
+     "path": [
+      [
+       -73.57,
+       45.5
+      ],
+      [
+       -79.4,
+       47.3
+      ],
+      [
+       -89.2,
+       48.4
+      ],
+      [
+       -97.14,
+       49.9
+      ],
+      [
+       -105.0,
+       53.0
+      ],
+      [
+       -111.0,
+       56.5
+      ],
+      [
+       -111.15,
+       58.717
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1779,
+    "month": 6,
+    "end": {
+     "year": 1816,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -100.0,
+     53.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Hudson's Bay Company",
+     "wikidata": "Q76039",
+     "show": true
+    },
+    {
+     "name": "North West Company",
+     "wikidata": "Q1142049",
+     "role": "Montreal rival",
+     "show": true
+    },
+    {
+     "name": "Battle of Seven Oaks",
+     "wikidata": "Q1757487",
+     "role": "1816 clash at Red River"
+    },
+    {
+     "name": "Pemmican War",
+     "wikidata": "Q17021072",
+     "role": "the wider conflict"
+    },
+    {
+     "name": "Red River Settlement",
+     "wikidata": "Q2032545",
+     "role": "Selkirk's colony"
+    }
+   ],
+   "features": {
+    "inland": {
+     "line": [
+      [
+       -92.305,
+       57.003
+      ],
+      [
+       -92.8614,
+       56.8309
+      ],
+      [
+       -93.4127,
+       56.6563
+      ],
+      [
+       -93.9589,
+       56.4794
+      ],
+      [
+       -94.5,
+       56.3
+      ],
+      [
+       -94.6646,
+       56.0204
+      ],
+      [
+       -94.8269,
+       55.7406
+      ],
+      [
+       -94.9868,
+       55.4606
+      ],
+      [
+       -95.1445,
+       55.1804
+      ],
+      [
+       -95.3,
+       54.9
+      ],
+      [
+       -95.8152,
+       54.7183
+      ],
+      [
+       -96.3258,
+       54.5344
+      ],
+      [
+       -96.8318,
+       54.3483
+      ],
+      [
+       -97.3332,
+       54.1602
+      ],
+      [
+       -97.83,
+       53.97
+      ],
+      [
+       -98.2028,
+       53.7692
+      ],
+      [
+       -98.572,
+       53.5673
+      ],
+      [
+       -98.9378,
+       53.3642
+      ],
+      [
+       -99.3,
+       53.16
+      ],
+      [
+       -99.7818,
+       53.328
+      ],
+      [
+       -100.2674,
+       53.494
+      ],
+      [
+       -100.7568,
+       53.658
+      ],
+      [
+       -101.25,
+       53.82
+      ],
+      [
+       -101.7592,
+       53.8861
+      ],
+      [
+       -102.27,
+       53.95
+      ],
+      [
+       -102.7746,
+       53.8491
+      ],
+      [
+       -103.2768,
+       53.7461
+      ],
+      [
+       -103.7765,
+       53.641
+      ],
+      [
+       -104.2737,
+       53.5338
+      ],
+      [
+       -104.7684,
+       53.4245
+      ],
+      [
+       -105.2605,
+       53.3133
+      ],
+      [
+       -105.75,
+       53.2
+      ],
+      [
+       -106.264,
+       53.1184
+      ],
+      [
+       -106.7761,
+       53.0346
+      ],
+      [
+       -107.2861,
+       52.9485
+      ],
+      [
+       -107.7941,
+       52.8603
+      ],
+      [
+       -108.3,
+       52.77
+      ],
+      [
+       -108.8671,
+       52.8673
+      ],
+      [
+       -109.4368,
+       52.9618
+      ],
+      [
+       -110.0089,
+       53.0536
+      ],
+      [
+       -110.5834,
+       53.1427
+      ],
+      [
+       -111.1602,
+       53.229
+      ],
+      [
+       -111.7394,
+       53.3125
+      ],
+      [
+       -112.3208,
+       53.3932
+      ],
+      [
+       -112.9043,
+       53.471
+      ],
+      [
+       -113.49,
+       53.546
+      ]
+     ]
+    },
+    "montreal": {
+     "active": true
+    },
+    "chipewyan": {
+     "active": true,
+     "state": "contested"
+    },
+    "redriver": {
+     "active": true,
+     "state": "contested"
+    },
+    "sevenoaks": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "merger",
+   "title": "Merger and the western licence",
+   "time": "1821 to 1825",
+   "narrative": "In 1821 the British government forced the two companies to merge to end the violent competition; from 1826 George Simpson managed all of the company's operations. Of 175 posts in the field, 68 of them HBC's, only 52 were kept, since the rivalry had left many redundant and unprofitable. A licence added the North-Western Territory, reaching to the Arctic, and the new Columbia Department reached the Pacific. The company took over the North West posts beyond the Rockies, among them Fort St. James and Fort Kamloops, and moved the old North West base at Fort George on the Columbia to Fort Vancouver by 1825. Fort Colvile, built that year on the Columbia, became a stop on the York Factory Express to Hudson Bay.",
+   "positions": {
+    "nwc": {
+     "state": "hidden"
+    },
+    "brigade": {
+     "at": [
+      -113.49,
+      53.546
+     ]
+    },
+    "express": {
+     "at": [
+      -122.6625,
+      45.6225
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "brigade",
+     "type": "trade",
+     "path": [
+      [
+       -102.27,
+       53.95
+      ],
+      [
+       -105.75,
+       53.2
+      ],
+      [
+       -108.3,
+       52.77
+      ],
+      [
+       -113.49,
+       53.546
+      ]
+     ]
+    },
+    {
+     "unit": "express",
+     "type": "trade",
+     "path": [
+      [
+       -113.49,
+       53.546
+      ],
+      [
+       -118.2,
+       52.4
+      ],
+      [
+       -118.12,
+       52.1
+      ],
+      [
+       -118.0,
+       50.3
+      ],
+      [
+       -118.12,
+       48.61
+      ],
+      [
+       -118.25,
+       47.95
+      ],
+      [
+       -118.98,
+       47.96
+      ],
+      [
+       -119.719,
+       48.1
+      ],
+      [
+       -120.31,
+       47.42
+      ],
+      [
+       -119.9,
+       46.64
+      ],
+      [
+       -119.1,
+       46.23
+      ],
+      [
+       -118.909,
+       46.084
+      ],
+      [
+       -119.34,
+       45.92
+      ],
+      [
+       -121.18,
+       45.6
+      ],
+      [
+       -121.89,
+       45.67
+      ],
+      [
+       -122.6625,
+       45.6225
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1821,
+    "month": 3,
+    "end": {
+     "year": 1825,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -112.0,
+     52.0
+    ],
+    "zoom": 3.3
+   },
+   "entities": [
+    {
+     "name": "Hudson's Bay Company",
+     "wikidata": "Q76039",
+     "show": true
+    },
+    {
+     "name": "Rupert's Land",
+     "wikidata": "Q738395",
+     "show": true
+    },
+    {
+     "name": "George Simpson",
+     "wikidata": "Q325854",
+     "role": "managed all operations, 1826 to 1860"
+    },
+    {
+     "name": "Kamloops",
+     "wikidata": "Q473209",
+     "role": "Fort Shuswap / Fort Kamloops"
+    },
+    {
+     "name": "Fort Vancouver",
+     "wikidata": "Q1438804",
+     "role": "Pacific headquarters by 1825"
+    }
+   ],
+   "features": {
+    "chipewyan": {
+     "state": "held"
+    },
+    "redriver": {
+     "state": "held"
+    },
+    "sevenoaks": {
+     "active": false
+    },
+    "inland": {
+     "line": [
+      [
+       -92.305,
+       57.003
+      ],
+      [
+       -92.8614,
+       56.8309
+      ],
+      [
+       -93.4127,
+       56.6563
+      ],
+      [
+       -93.9589,
+       56.4794
+      ],
+      [
+       -94.5,
+       56.3
+      ],
+      [
+       -94.6646,
+       56.0204
+      ],
+      [
+       -94.8269,
+       55.7406
+      ],
+      [
+       -94.9868,
+       55.4606
+      ],
+      [
+       -95.1445,
+       55.1804
+      ],
+      [
+       -95.3,
+       54.9
+      ],
+      [
+       -95.8152,
+       54.7183
+      ],
+      [
+       -96.3258,
+       54.5344
+      ],
+      [
+       -96.8318,
+       54.3483
+      ],
+      [
+       -97.3332,
+       54.1602
+      ],
+      [
+       -97.83,
+       53.97
+      ],
+      [
+       -98.2028,
+       53.7692
+      ],
+      [
+       -98.572,
+       53.5673
+      ],
+      [
+       -98.9378,
+       53.3642
+      ],
+      [
+       -99.3,
+       53.16
+      ],
+      [
+       -99.7818,
+       53.328
+      ],
+      [
+       -100.2674,
+       53.494
+      ],
+      [
+       -100.7568,
+       53.658
+      ],
+      [
+       -101.25,
+       53.82
+      ],
+      [
+       -101.7592,
+       53.8861
+      ],
+      [
+       -102.27,
+       53.95
+      ],
+      [
+       -102.7746,
+       53.8491
+      ],
+      [
+       -103.2768,
+       53.7461
+      ],
+      [
+       -103.7765,
+       53.641
+      ],
+      [
+       -104.2737,
+       53.5338
+      ],
+      [
+       -104.7684,
+       53.4245
+      ],
+      [
+       -105.2605,
+       53.3133
+      ],
+      [
+       -105.75,
+       53.2
+      ],
+      [
+       -106.264,
+       53.1184
+      ],
+      [
+       -106.7761,
+       53.0346
+      ],
+      [
+       -107.2861,
+       52.9485
+      ],
+      [
+       -107.7941,
+       52.8603
+      ],
+      [
+       -108.3,
+       52.77
+      ],
+      [
+       -108.8671,
+       52.8673
+      ],
+      [
+       -109.4368,
+       52.9618
+      ],
+      [
+       -110.0089,
+       53.0536
+      ],
+      [
+       -110.5834,
+       53.1427
+      ],
+      [
+       -111.1602,
+       53.229
+      ],
+      [
+       -111.7394,
+       53.3125
+      ],
+      [
+       -112.3208,
+       53.3932
+      ],
+      [
+       -112.9043,
+       53.471
+      ],
+      [
+       -113.49,
+       53.546
+      ],
+      [
+       -114.0256,
+       53.428
+      ],
+      [
+       -114.5581,
+       53.3076
+      ],
+      [
+       -115.0877,
+       53.1848
+      ],
+      [
+       -115.6142,
+       53.0597
+      ],
+      [
+       -116.1376,
+       52.9323
+      ],
+      [
+       -116.6579,
+       52.8026
+      ],
+      [
+       -117.1751,
+       52.6706
+      ],
+      [
+       -117.6891,
+       52.5364
+      ],
+      [
+       -118.2,
+       52.4
+      ],
+      [
+       -118.12,
+       52.1
+      ],
+      [
+       -118.0993,
+       51.8
+      ],
+      [
+       -118.0789,
+       51.5
+      ],
+      [
+       -118.0588,
+       51.2
+      ],
+      [
+       -118.039,
+       50.9
+      ],
+      [
+       -118.0194,
+       50.6
+      ],
+      [
+       -118.0,
+       50.3
+      ],
+      [
+       -118.0247,
+       49.962
+      ],
+      [
+       -118.049,
+       49.624
+      ],
+      [
+       -118.073,
+       49.286
+      ],
+      [
+       -118.0967,
+       48.948
+      ],
+      [
+       -118.12,
+       48.61
+      ],
+      [
+       -118.1854,
+       48.28
+      ],
+      [
+       -118.25,
+       47.95
+      ],
+      [
+       -118.615,
+       47.9556
+      ],
+      [
+       -118.98,
+       47.96
+      ],
+      [
+       -119.349,
+       48.0306
+      ],
+      [
+       -119.719,
+       48.1
+      ],
+      [
+       -119.9177,
+       47.8737
+      ],
+      [
+       -120.1147,
+       47.647
+      ],
+      [
+       -120.31,
+       47.42
+      ],
+      [
+       -120.172,
+       47.1602
+      ],
+      [
+       -120.0353,
+       46.9002
+      ],
+      [
+       -119.9,
+       46.64
+      ],
+      [
+       -119.4985,
+       46.4357
+      ],
+      [
+       -119.1,
+       46.23
+      ],
+      [
+       -118.909,
+       46.084
+      ],
+      [
+       -119.34,
+       45.92
+      ],
+      [
+       -119.802,
+       45.8428
+      ],
+      [
+       -120.2626,
+       45.7637
+      ],
+      [
+       -120.722,
+       45.6828
+      ],
+      [
+       -121.18,
+       45.6
+      ],
+      [
+       -121.5348,
+       45.6355
+      ],
+      [
+       -121.89,
+       45.67
+      ],
+      [
+       -122.2764,
+       45.6469
+      ],
+      [
+       -122.6625,
+       45.6225
+      ]
+     ]
+    },
+    "edmonton": {
+     "active": true
+    },
+    "vancouver-ft": {
+     "active": true
+    },
+    "colville": {
+     "active": true
+    },
+    "norway": {
+     "active": true
+    },
+    "astoria": {
+     "active": true
+    },
+    "kamloops": {
+     "active": true
+    },
+    "stjames": {
+     "active": true
+    },
+    "reach": {
+     "active": true,
+     "area": [
+      [
+       -96.9286,
+       49.3654
+      ],
+      [
+       -97.4978,
+       49.405
+      ],
+      [
+       -114.0149,
+       53.1079
+      ],
+      [
+       -114.3369,
+       53.3543
+      ],
+      [
+       -114.3758,
+       53.6661
+      ],
+      [
+       -111.9838,
+       59.0415
+      ],
+      [
+       -111.292,
+       59.2503
+      ],
+      [
+       -93.7193,
+       59.2731
+      ],
+      [
+       -79.9431,
+       51.605
+      ],
+      [
+       -79.7465,
+       51.3302
+      ],
+      [
+       -79.8177,
+       51.0337
+      ],
+      [
+       -80.004,
+       50.8701
+      ],
+      [
+       -80.5854,
+       50.7212
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "coast",
+   "title": "Fort Langley and the northern coast",
+   "time": "1824 to 1838",
+   "narrative": "The 1818 treaty fixed the 49th parallel only as far as the Rockies, so the company looked for a site further west in case the line was extended. In 1824 James McMillan led three boats from Fort George to the lower Fraser River, and Fort Langley followed in 1827; it soon turned from furs to salmon. Fort Simpson on the Nass came in 1831, Fort McLoughlin in 1833 and the steamship Beaver in 1836, the first on this coast. By one account American competition on the coast was effectively over by 1837, and by 1838 the company had reached as far north as Fort Stikine in the Alaska Panhandle. Its hold on the coast also tightened its grip on the fur-rich New Caledonia district inland.",
+   "positions": {
+    "brigade": {
+     "state": "hidden"
+    },
+    "express": {
+     "state": "hidden"
+    },
+    "steamer": {
+     "at": [
+      -132.377,
+      56.471
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "steamer",
+     "type": "sail",
+     "path": [
+      [
+       -122.58,
+       49.1685
+      ],
+      [
+       -123.8,
+       49.3
+      ],
+      [
+       -125.9,
+       50.5
+      ],
+      [
+       -127.6,
+       50.8
+      ],
+      [
+       -128.145,
+       52.162
+      ],
+      [
+       -130.43,
+       54.55
+      ],
+      [
+       -132.377,
+       56.471
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1824,
+    "month": 5,
+    "end": {
+     "year": 1838,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -126.0,
+     51.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Hudson's Bay Company",
+     "wikidata": "Q76039",
+     "show": true
+    },
+    {
+     "name": "British Columbia",
+     "wikidata": "Q1973",
+     "role": "the later province"
+    }
+   ],
+   "features": {
+    "coast": {
+     "active": true,
+     "line": [
+      [
+       -122.6625,
+       45.6225
+      ],
+      [
+       -122.7944,
+       45.9671
+      ],
+      [
+       -122.9279,
+       46.3116
+      ],
+      [
+       -123.0631,
+       46.6559
+      ],
+      [
+       -123.2,
+       47.0
+      ],
+      [
+       -123.1146,
+       47.31
+      ],
+      [
+       -123.0281,
+       47.6199
+      ],
+      [
+       -122.9407,
+       47.9298
+      ],
+      [
+       -122.8521,
+       48.2396
+      ],
+      [
+       -122.7625,
+       48.5493
+      ],
+      [
+       -122.6718,
+       48.8589
+      ],
+      [
+       -122.58,
+       49.1685
+      ],
+      [
+       -122.9859,
+       49.2138
+      ],
+      [
+       -123.3926,
+       49.2576
+      ],
+      [
+       -123.8,
+       49.3
+      ],
+      [
+       -124.1428,
+       49.5026
+      ],
+      [
+       -124.4884,
+       49.7042
+      ],
+      [
+       -124.8369,
+       49.9047
+      ],
+      [
+       -125.1884,
+       50.1042
+      ],
+      [
+       -125.5427,
+       50.3027
+      ],
+      [
+       -125.9,
+       50.5
+      ],
+      [
+       -126.323,
+       50.5773
+      ],
+      [
+       -126.7473,
+       50.6531
+      ],
+      [
+       -127.173,
+       50.7273
+      ],
+      [
+       -127.6,
+       50.8
+      ],
+      [
+       -127.7332,
+       51.1407
+      ],
+      [
+       -127.8684,
+       51.4813
+      ],
+      [
+       -128.0057,
+       51.8217
+      ],
+      [
+       -128.145,
+       52.162
+      ],
+      [
+       -128.4169,
+       52.4628
+      ],
+      [
+       -128.6926,
+       52.763
+      ],
+      [
+       -128.9721,
+       53.0626
+      ],
+      [
+       -129.2555,
+       53.3615
+      ],
+      [
+       -129.5429,
+       53.6597
+      ],
+      [
+       -129.8344,
+       53.9572
+      ],
+      [
+       -130.13,
+       54.2539
+      ],
+      [
+       -130.43,
+       54.55
+      ],
+      [
+       -130.6967,
+       54.8263
+      ],
+      [
+       -130.9671,
+       55.102
+      ],
+      [
+       -131.2412,
+       55.377
+      ],
+      [
+       -131.5192,
+       55.6515
+      ],
+      [
+       -131.8011,
+       55.9253
+      ],
+      [
+       -132.087,
+       56.1985
+      ],
+      [
+       -132.377,
+       56.471
+      ]
+     ]
+    },
+    "langley": {
+     "active": true
+    },
+    "simpson": {
+     "active": true
+    },
+    "mcloughlin": {
+     "active": true
+    },
+    "stikine": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "oregon",
+   "title": "South along the Columbia",
+   "time": "1828 to 1837",
+   "narrative": "From Fort Vancouver the company pushed up and down the Pacific slope. In the mid-1820s Peter Skene Ogden had already led a brigade of over a hundred men south into what is now Utah. Fort Umpqua in southern Oregon and Nisqually House on Puget Sound opened in 1832, the latter growing into Fort Nisqually a few years later. Fort Boise followed in 1834 and the purchase of Fort Hall in 1837, both on the Oregon Trail. Trapping brigades went down the Siskiyou Trail to San Francisco Bay, and from 1828 the company kept a store and merchant shipping in the Hawaiian Islands. Chief Factor John McLoughlin enforced its policy of discouraging American settlement.",
+   "positions": {
+    "steamer": {
+     "at": [
+      -122.58,
+      49.1685
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "steamer",
+     "type": "sail",
+     "path": [
+      [
+       -132.377,
+       56.471
+      ],
+      [
+       -130.43,
+       54.55
+      ],
+      [
+       -128.145,
+       52.162
+      ],
+      [
+       -127.6,
+       50.8
+      ],
+      [
+       -125.9,
+       50.5
+      ],
+      [
+       -123.8,
+       49.3
+      ],
+      [
+       -122.58,
+       49.1685
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1828,
+    "month": 1,
+    "end": {
+     "year": 1837,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -120.0,
+     45.0
+    ],
+    "zoom": 4.5
+   },
+   "entities": [
+    {
+     "name": "Hudson's Bay Company",
+     "wikidata": "Q76039",
+     "show": true
+    },
+    {
+     "name": "John McLoughlin",
+     "wikidata": "Q11465249",
+     "role": "chief factor, Columbia Department"
+    },
+    {
+     "name": "Peter Skene Ogden",
+     "wikidata": "Q117443",
+     "role": "led the Utah trapping brigade"
+    },
+    {
+     "name": "Oregon Trail",
+     "wikidata": "Q862312",
+     "role": "emigrant route past Forts Boise and Hall"
+    }
+   ],
+   "features": {
+    "nisqually": {
+     "active": true
+    },
+    "boise": {
+     "active": true
+    },
+    "hall": {
+     "active": true
+    },
+    "reach": {
+     "area": [
+      [
+       -96.9286,
+       49.3654
+      ],
+      [
+       -97.4978,
+       49.405
+      ],
+      [
+       -114.0149,
+       53.1079
+      ],
+      [
+       -114.3369,
+       53.3543
+      ],
+      [
+       -114.3758,
+       53.6661
+      ],
+      [
+       -111.9838,
+       59.0415
+      ],
+      [
+       -111.292,
+       59.2503
+      ],
+      [
+       -93.7193,
+       59.2731
+      ],
+      [
+       -79.9431,
+       51.605
+      ],
+      [
+       -79.7465,
+       51.3302
+      ],
+      [
+       -79.8177,
+       51.0337
+      ],
+      [
+       -80.004,
+       50.8701
+      ],
+      [
+       -80.5854,
+       50.7212
+      ]
+     ]
+    },
+    "pacific": {
+     "active": true,
+     "area": [
+      [
+       -118.8413,
+       45.7728
+      ],
+      [
+       -122.7591,
+       45.3151
+      ],
+      [
+       -122.9278,
+       45.3686
+      ],
+      [
+       -123.0516,
+       45.4652
+      ],
+      [
+       -123.1096,
+       45.5888
+      ],
+      [
+       -124.7956,
+       54.404
+      ],
+      [
+       -124.6801,
+       54.644
+      ],
+      [
+       -124.2979,
+       54.7589
+      ],
+      [
+       -123.9797,
+       54.7142
+      ],
+      [
+       -123.8189,
+       54.6274
+      ],
+      [
+       -117.7102,
+       48.7708
+      ],
+      [
+       -117.6442,
+       48.6009
+      ],
+      [
+       -118.4652,
+       46.0195
+      ],
+      [
+       -118.5981,
+       45.8552
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "victoria",
+   "title": "Victoria and the border",
+   "time": "1843 to 1849",
+   "narrative": "In 1843 the first large wagon train reached Oregon, and thousands of settlers followed. That year, under American pressure to withdraw north before the border talks, the company built Fort Victoria at the southern end of Vancouver Island, a sheltered harbour that became its new regional headquarters. The Oregon Treaty of 1846 gave the United States full authority south of the 49th parallel, leaving Fort Vancouver on the American side. Forts Hope and Yale were built up the Fraser in 1848, and Fort Rupert on the north of the island opened in 1849 to reach coal. Also in 1849, the Sayer trial at Red River loosened the company's hold on its monopoly.",
+   "positions": {
+    "steamer": {
+     "at": [
+      -123.365,
+      48.428
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "steamer",
+     "type": "sail",
+     "path": [
+      [
+       -122.58,
+       49.1685
+      ],
+      [
+       -123.15,
+       49.1
+      ],
+      [
+       -123.25,
+       48.7
+      ],
+      [
+       -123.365,
+       48.428
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1843,
+    "month": 5,
+    "end": {
+     "year": 1849,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -124.0,
+     49.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Hudson's Bay Company",
+     "wikidata": "Q76039",
+     "show": true
+    },
+    {
+     "name": "Oregon Treaty",
+     "wikidata": "Q823433",
+     "role": "1846 border settlement"
+    },
+    {
+     "name": "Guillaume Sayer",
+     "wikidata": "Q3120179",
+     "role": "Métis trader tried in 1849"
+    }
+   ],
+   "features": {
+    "victoria": {
+     "active": true
+    },
+    "rupert-ft": {
+     "active": true
+    },
+    "coast": {
+     "line": [
+      [
+       -122.6625,
+       45.6225
+      ],
+      [
+       -122.7944,
+       45.9671
+      ],
+      [
+       -122.9279,
+       46.3116
+      ],
+      [
+       -123.0631,
+       46.6559
+      ],
+      [
+       -123.2,
+       47.0
+      ],
+      [
+       -123.1146,
+       47.31
+      ],
+      [
+       -123.0281,
+       47.6199
+      ],
+      [
+       -122.9407,
+       47.9298
+      ],
+      [
+       -122.8521,
+       48.2396
+      ],
+      [
+       -122.7625,
+       48.5493
+      ],
+      [
+       -122.6718,
+       48.8589
+      ],
+      [
+       -122.58,
+       49.1685
+      ],
+      [
+       -122.9859,
+       49.2138
+      ],
+      [
+       -123.3926,
+       49.2576
+      ],
+      [
+       -123.8,
+       49.3
+      ],
+      [
+       -124.1428,
+       49.5026
+      ],
+      [
+       -124.4884,
+       49.7042
+      ],
+      [
+       -124.8369,
+       49.9047
+      ],
+      [
+       -125.1884,
+       50.1042
+      ],
+      [
+       -125.5427,
+       50.3027
+      ],
+      [
+       -125.9,
+       50.5
+      ],
+      [
+       -126.323,
+       50.5773
+      ],
+      [
+       -126.7473,
+       50.6531
+      ],
+      [
+       -127.173,
+       50.7273
+      ],
+      [
+       -127.6,
+       50.8
+      ],
+      [
+       -127.7332,
+       51.1407
+      ],
+      [
+       -127.8684,
+       51.4813
+      ],
+      [
+       -128.0057,
+       51.8217
+      ],
+      [
+       -128.145,
+       52.162
+      ],
+      [
+       -128.4169,
+       52.4628
+      ],
+      [
+       -128.6926,
+       52.763
+      ],
+      [
+       -128.9721,
+       53.0626
+      ],
+      [
+       -129.2555,
+       53.3615
+      ],
+      [
+       -129.5429,
+       53.6597
+      ],
+      [
+       -129.8344,
+       53.9572
+      ],
+      [
+       -130.13,
+       54.2539
+      ],
+      [
+       -130.43,
+       54.55
+      ],
+      [
+       -130.6967,
+       54.8263
+      ],
+      [
+       -130.9671,
+       55.102
+      ],
+      [
+       -131.2412,
+       55.377
+      ],
+      [
+       -131.5192,
+       55.6515
+      ],
+      [
+       -131.8011,
+       55.9253
+      ],
+      [
+       -132.087,
+       56.1985
+      ],
+      [
+       -132.377,
+       56.471
+      ],
+      [
+       -132.0646,
+       56.1897
+      ],
+      [
+       -131.7568,
+       55.9076
+      ],
+      [
+       -131.4534,
+       55.6248
+      ],
+      [
+       -131.1544,
+       55.3413
+      ],
+      [
+       -130.8597,
+       55.057
+      ],
+      [
+       -130.5691,
+       54.772
+      ],
+      [
+       -130.2825,
+       54.4863
+      ],
+      [
+       -130.0,
+       54.2
+      ],
+      [
+       -129.7659,
+       53.893
+      ],
+      [
+       -129.5352,
+       53.5855
+      ],
+      [
+       -129.3079,
+       53.2776
+      ],
+      [
+       -129.0838,
+       52.9693
+      ],
+      [
+       -128.8629,
+       52.6606
+      ],
+      [
+       -128.6451,
+       52.3514
+      ],
+      [
+       -128.4303,
+       52.0419
+      ],
+      [
+       -128.2184,
+       51.732
+      ],
+      [
+       -128.0095,
+       51.4217
+      ],
+      [
+       -127.8034,
+       51.111
+      ],
+      [
+       -127.6,
+       50.8
+      ],
+      [
+       -127.1575,
+       50.6041
+      ],
+      [
+       -126.7188,
+       50.4065
+      ],
+      [
+       -126.2837,
+       50.2073
+      ],
+      [
+       -125.8522,
+       50.0064
+      ],
+      [
+       -125.4243,
+       49.804
+      ],
+      [
+       -125.0,
+       49.6
+      ],
+      [
+       -124.6668,
+       49.3675
+      ],
+      [
+       -124.3367,
+       49.134
+      ],
+      [
+       -124.0098,
+       48.8996
+      ],
+      [
+       -123.6859,
+       48.6642
+      ],
+      [
+       -123.365,
+       48.428
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "palliser",
+   "title": "The monopoly is questioned",
+   "time": "1857 to 1863",
+   "narrative": "The company had long disputed that the western prairies could be farmed. The Palliser expedition of 1857 to 1860 surveyed the land from Lake Superior to the southern passes of the Rockies and, although it advised against settlement, its report fuelled the debate over the region's farming potential. Then in 1863 the International Financial Society bought a controlling interest in the company. Most of the new shareholders cared less about fur than about land speculation and development in the West. The Society floated 2 million pounds in public shares, using the company's land as collateral.",
+   "positions": {
+    "steamer": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1857,
+    "month": 6,
+    "end": {
+     "year": 1863,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -108.0,
+     52.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Hudson's Bay Company",
+     "wikidata": "Q76039",
+     "show": true
+    },
+    {
+     "name": "Rupert's Land",
+     "wikidata": "Q738395",
+     "show": true
+    }
+   ],
+   "features": {
+    "reach": {
+     "area": [
+      [
+       -96.9286,
+       49.3654
+      ],
+      [
+       -97.4978,
+       49.405
+      ],
+      [
+       -114.0149,
+       53.1079
+      ],
+      [
+       -114.3369,
+       53.3543
+      ],
+      [
+       -114.3758,
+       53.6661
+      ],
+      [
+       -111.9838,
+       59.0415
+      ],
+      [
+       -111.292,
+       59.2503
+      ],
+      [
+       -93.7193,
+       59.2731
+      ],
+      [
+       -79.9431,
+       51.605
+      ],
+      [
+       -79.7465,
+       51.3302
+      ],
+      [
+       -79.8177,
+       51.0337
+      ],
+      [
+       -80.004,
+       50.8701
+      ],
+      [
+       -80.5854,
+       50.7212
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "surrender",
+   "title": "Rupert's Land passes to Canada",
+   "time": "1869 to 1870",
+   "narrative": "In 1869 the company rejected an American offer of ten million Canadian dollars and agreed to return Rupert's Land to the Crown. Britain passed it to the new Dominion of Canada, which borrowed 300,000 pounds to pay the company. The Deed of Surrender gave the company one twentieth of the fertile land opened for settlement and title to the ground under its posts. It took effect on 15 July 1870, the same day that Manitoba joined Confederation. The trading network went on; the government of the territory did not.",
+   "date": {
+    "year": 1869,
+    "month": 11,
+    "end": {
+     "year": 1870,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -98.0,
+     54.0
+    ],
+    "zoom": 3.2
+   },
+   "entities": [
+    {
+     "name": "Hudson's Bay Company",
+     "wikidata": "Q76039",
+     "role": "surrendered the charter lands",
+     "show": true
+    },
+    {
+     "name": "Rupert's Land",
+     "wikidata": "Q738395",
+     "show": true
+    },
+    {
+     "name": "Canada",
+     "wikidata": "Q16",
+     "role": "took over the territory",
+     "show": true
+    }
+   ],
+   "features": {
+    "reach": {
+     "area": [
+      [
+       -96.9286,
+       49.3654
+      ],
+      [
+       -97.4978,
+       49.405
+      ],
+      [
+       -114.0149,
+       53.1079
+      ],
+      [
+       -114.3369,
+       53.3543
+      ],
+      [
+       -114.3758,
+       53.6661
+      ],
+      [
+       -111.9838,
+       59.0415
+      ],
+      [
+       -111.292,
+       59.2503
+      ],
+      [
+       -93.7193,
+       59.2731
+      ],
+      [
+       -79.9431,
+       51.605
+      ],
+      [
+       -79.7465,
+       51.3302
+      ],
+      [
+       -79.8177,
+       51.0337
+      ],
+      [
+       -80.004,
+       50.8701
+      ],
+      [
+       -80.5854,
+       50.7212
+      ]
+     ]
+    },
+    "redriver": {
+     "state": "held",
+     "by": "can"
+    }
+   }
+  }
+ ]
+}

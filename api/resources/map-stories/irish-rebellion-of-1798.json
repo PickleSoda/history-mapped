@@ -1,0 +1,2119 @@
+{
+ "schema": 3,
+ "slug": "irish-rebellion-of-1798",
+ "kind": "war",
+ "entity": {
+  "name": "Irish Rebellion of 1798",
+  "wikidata": "Q944941"
+ },
+ "title": "The Irish Rebellion of 1798",
+ "date_label": "March-October 1798",
+ "year": 1798,
+ "period": {
+  "start": {
+   "year": 1798,
+   "month": 3
+  },
+  "end": {
+   "year": 1798,
+   "month": 10
+  }
+ },
+ "camera": {
+  "center": [
+   -7.6,
+   53.6
+  ],
+  "zoom": 6.2
+ },
+ "intro": "In 1798 the Society of United Irishmen tried to win a republic with a secret, drilled movement whose paper strength Fitzgerald put at over a quarter of a million. It had begun in Belfast among Presbyterians who despaired of reform and sought a union with the Catholic majority, and it allied with the Defender secret societies; the grievances of rack-rented tenants, weavers and market-town traders drove recruitment. When arrests and martial law forced it into the open in late May, the result was not one rising but several uncoordinated ones: in Kildare and Meath near Dublin, in Carlow and Wexford in the south-east, where the rebels had some success and held out longest, and in Antrim and Down. A small French force landed in Mayo in August, after the rebels had been reduced to pockets of guerrilla resistance, and could not join them. Crown forces crushed each in turn.",
+ "outcome": "British victory: the rebellion was put down by October 1798, at a cost in lives that Bartlett puts at perhaps 10,000 and Pakenham at 30,000, and the Act of Union followed in 1800.",
+ "uncertainty": "Unit positions between battles, the rebel columns' lines, Humbert's inland march, the landing beach at Kilcummin, the Tory Island approach and both held areas (Wexford and Connacht) are reconstructions, marked conjectural. Death-toll figures conflict: Pakenham's 30,000 against Bartlett's lower estimate of perhaps 10,000 for the whole island. Wexford's rebel and Crown numbers are approximate: Lake's force at Vinegar Hill is 13,000 in the rebellion's Wikipedia article but 20,000 in John Murphy's. The rebellion article also dates Humbert's surrender at Ballinamuck to both 8 and 9 September; the story follows the battle's date, 8 September. Accounts of Catholic desertion at Ballynahinch are disputed.",
+ "legend": [
+  {
+   "swatch": "#15803d",
+   "label": "United Irishmen and rebels",
+   "style": "dot"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Crown forces",
+   "style": "dot"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "French expeditions",
+   "style": "dot"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Rebel-held area (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#475569",
+   "label": "March or voyage (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Irish Rebellion of 1798 — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Irish_Rebellion_of_1798",
+   "kind": "web"
+  },
+  {
+   "title": "John Murphy (priest) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Murphy_(priest)",
+   "kind": "web"
+  },
+  {
+   "title": "Bagenal Harvey — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bagenal_Harvey",
+   "kind": "web"
+  },
+  {
+   "title": "Wolfe Tone — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wolfe_Tone",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "r",
+   "name": "United Irishmen",
+   "color": "#15803d",
+   "polity": {
+    "name": "Society of United Irishmen",
+    "wikidata": "Q535030"
+   }
+  },
+  {
+   "id": "c",
+   "name": "Crown forces",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of Ireland",
+    "wikidata": "Q215530"
+   }
+  },
+  {
+   "id": "f",
+   "name": "French Republic",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "French First Republic",
+    "wikidata": "Q58296"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "crowndublin",
+   "side": "c",
+   "kind": "army",
+   "label": "Dublin garrison"
+  },
+  {
+   "id": "rebelsdublin",
+   "side": "r",
+   "kind": "group",
+   "label": "Dublin United Irishmen"
+  },
+  {
+   "id": "kildare",
+   "side": "r",
+   "kind": "army",
+   "label": "Kildare rebels"
+  },
+  {
+   "id": "harvey",
+   "side": "r",
+   "kind": "army",
+   "label": "Wexford rebel army"
+  },
+  {
+   "id": "murphy",
+   "side": "r",
+   "kind": "army",
+   "label": "Murphy's division"
+  },
+  {
+   "id": "antrimreb",
+   "side": "r",
+   "kind": "army",
+   "label": "McCracken's Antrim army"
+  },
+  {
+   "id": "downreb",
+   "side": "r",
+   "kind": "army",
+   "label": "Munro's Down army"
+  },
+  {
+   "id": "nugent",
+   "side": "c",
+   "kind": "army",
+   "label": "Nugent's force"
+  },
+  {
+   "id": "camp",
+   "side": "r",
+   "kind": "camp",
+   "label": "Rebel camp, Vinegar Hill"
+  },
+  {
+   "id": "lake",
+   "side": "c",
+   "kind": "army",
+   "label": "Lake's army"
+  },
+  {
+   "id": "humbert",
+   "side": "f",
+   "kind": "army",
+   "label": "Humbert's French"
+  },
+  {
+   "id": "crownwest",
+   "side": "c",
+   "kind": "army",
+   "label": "Crown forces in Connacht"
+  },
+  {
+   "id": "tonefleet",
+   "side": "f",
+   "kind": "fleet",
+   "label": "French squadron with Tone"
+  }
+ ],
+ "features": [
+  {
+   "id": "dublin",
+   "kind": "city",
+   "label": "Dublin",
+   "at": [
+    -6.261,
+    53.349
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dublin"
+   }
+  },
+  {
+   "id": "belfast",
+   "kind": "city",
+   "label": "Belfast",
+   "at": [
+    -5.93,
+    54.597
+   ],
+   "active": false,
+   "entity": {
+    "name": "Belfast",
+    "wikidata": "Q10686"
+   }
+  },
+  {
+   "id": "naas",
+   "kind": "town",
+   "label": "Naas",
+   "at": [
+    -6.657,
+    53.221
+   ],
+   "active": false,
+   "entity": {
+    "name": "Naas"
+   }
+  },
+  {
+   "id": "carlow",
+   "kind": "town",
+   "label": "Carlow",
+   "at": [
+    -6.926,
+    52.841
+   ],
+   "active": false,
+   "entity": {
+    "name": "Carlow"
+   }
+  },
+  {
+   "id": "tara",
+   "kind": "site",
+   "label": "Hill of Tara",
+   "at": [
+    -6.612,
+    53.58
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hill of Tara"
+   }
+  },
+  {
+   "id": "wexford",
+   "kind": "town",
+   "label": "Wexford",
+   "at": [
+    -6.46,
+    52.337
+   ],
+   "active": false,
+   "entity": {
+    "name": "Wexford"
+   }
+  },
+  {
+   "id": "enniscorthy",
+   "kind": "town",
+   "label": "Enniscorthy",
+   "at": [
+    -6.566,
+    52.505
+   ],
+   "active": false,
+   "entity": {
+    "name": "Enniscorthy"
+   }
+  },
+  {
+   "id": "arklow",
+   "kind": "town",
+   "label": "Arklow",
+   "at": [
+    -6.154,
+    52.798
+   ],
+   "active": false,
+   "entity": {
+    "name": "Arklow"
+   }
+  },
+  {
+   "id": "castlecomer",
+   "kind": "town",
+   "label": "Castlecomer",
+   "at": [
+    -7.211,
+    52.806
+   ],
+   "active": false,
+   "entity": {
+    "name": "Castlecomer"
+   }
+  },
+  {
+   "id": "sallins",
+   "kind": "town",
+   "label": "Sallins",
+   "at": [
+    -6.666,
+    53.249
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sallins"
+   }
+  },
+  {
+   "id": "saintfield",
+   "kind": "town",
+   "label": "Saintfield",
+   "at": [
+    -5.833,
+    54.46
+   ],
+   "active": false,
+   "entity": {
+    "name": "Saintfield"
+   }
+  },
+  {
+   "id": "portaferry",
+   "kind": "town",
+   "label": "Portaferry",
+   "at": [
+    -5.547,
+    54.381
+   ],
+   "active": false,
+   "entity": {
+    "name": "Portaferry"
+   }
+  },
+  {
+   "id": "castlebar",
+   "kind": "town",
+   "label": "Castlebar",
+   "at": [
+    -9.298,
+    53.857
+   ],
+   "active": false,
+   "entity": {
+    "name": "Castlebar"
+   }
+  },
+  {
+   "id": "newross",
+   "kind": "site",
+   "label": "Battle of New Ross, 5 June",
+   "at": [
+    -6.945,
+    52.396
+   ],
+   "entity": {
+    "name": "Battle of New Ross",
+    "wikidata": "Q4871883"
+   },
+   "active": false
+  },
+  {
+   "id": "scullabogue",
+   "kind": "site",
+   "label": "Scullabogue barn, 5 June",
+   "at": [
+    -6.772,
+    52.359
+   ],
+   "entity": {
+    "name": "Scullabogue Barn massacre",
+    "wikidata": "Q7439416"
+   },
+   "active": false
+  },
+  {
+   "id": "antrim",
+   "kind": "site",
+   "label": "Battle of Antrim, 7 June",
+   "at": [
+    -6.231,
+    54.722
+   ],
+   "entity": {
+    "name": "Battle of Antrim",
+    "wikidata": "Q4870313"
+   },
+   "active": false
+  },
+  {
+   "id": "ballynahinch",
+   "kind": "site",
+   "label": "Battle of Ballynahinch, 12-13 June",
+   "at": [
+    -5.895,
+    54.411
+   ],
+   "entity": {
+    "name": "Battle of Ballynahinch",
+    "wikidata": "Q2888096"
+   },
+   "active": false
+  },
+  {
+   "id": "vinegar",
+   "kind": "site",
+   "label": "Battle of Vinegar Hill, 21 June",
+   "at": [
+    -6.57,
+    52.501
+   ],
+   "entity": {
+    "name": "Battle of Vinegar Hill",
+    "wikidata": "Q2890346"
+   },
+   "active": false
+  },
+  {
+   "id": "killala",
+   "kind": "site",
+   "label": "Killala, 23 September",
+   "at": [
+    -9.222,
+    54.2125
+   ],
+   "entity": {
+    "name": "Battle of Killala",
+    "wikidata": "Q4871438"
+   },
+   "active": false
+  },
+  {
+   "id": "ballinamuck",
+   "kind": "site",
+   "label": "Battle of Ballinamuck, 8 September",
+   "at": [
+    -7.717,
+    53.867
+   ],
+   "entity": {
+    "name": "Battle of Ballinamuck",
+    "wikidata": "Q2888086"
+   },
+   "active": false
+  },
+  {
+   "id": "tory",
+   "kind": "site",
+   "label": "Battle of Tory Island, 12 October",
+   "at": [
+    -8.5,
+    55.3
+   ],
+   "entity": {
+    "name": "Battle of Tory Island",
+    "wikidata": "Q1134191"
+   },
+   "active": false
+  },
+  {
+   "id": "wexfordrep",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Area held by the Wexford rebels (approximate)",
+   "area": [
+    [
+     -6.2149,
+     52.4979
+    ],
+    [
+     -6.3179,
+     52.273
+    ],
+    [
+     -6.3991,
+     52.2357
+    ],
+    [
+     -6.5003,
+     52.2319
+    ],
+    [
+     -6.5883,
+     52.2629
+    ],
+    [
+     -6.7406,
+     52.4864
+    ],
+    [
+     -6.7284,
+     52.5484
+    ],
+    [
+     -6.689,
+     52.5828
+    ],
+    [
+     -6.5975,
+     52.6112
+    ],
+    [
+     -6.3884,
+     52.6109
+    ],
+    [
+     -6.2624,
+     52.5767
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "r"
+  },
+  {
+   "id": "connachtrep",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Area held by Humbert and the Mayo rebels (approximate)",
+   "area": [
+    [
+     -8.9653,
+     53.832
+    ],
+    [
+     -9.0928,
+     53.7006
+    ],
+    [
+     -9.274,
+     53.6597
+    ],
+    [
+     -9.4631,
+     53.6849
+    ],
+    [
+     -9.5972,
+     53.768
+    ],
+    [
+     -9.6311,
+     53.8811
+    ],
+    [
+     -9.5579,
+     54.2368
+    ],
+    [
+     -9.5166,
+     54.3101
+    ],
+    [
+     -9.3739,
+     54.3894
+    ],
+    [
+     -9.1145,
+     54.4001
+    ],
+    [
+     -8.9187,
+     54.3006
+    ],
+    [
+     -8.8865,
+     54.1873
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "f"
+  },
+  {
+   "id": "wexroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Wexford rebels' marches",
+   "line": [
+    [
+     -6.392,
+     52.503
+    ],
+    [
+     -6.566,
+     52.505
+    ],
+    [
+     -6.46,
+     52.337
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "wexnorth",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Wexford rebels' thrusts north (Bunclody, Arklow)",
+   "line": [
+    [
+     -6.652,
+     52.655
+    ],
+    [
+     -6.566,
+     52.505
+    ],
+    [
+     -6.346,
+     52.629
+    ],
+    [
+     -6.154,
+     52.798
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "mroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Murphy's column after Vinegar Hill",
+   "line": [
+    [
+     -6.57,
+     52.501
+    ],
+    [
+     -6.8894,
+     52.6539
+    ],
+    [
+     -7.211,
+     52.806
+    ],
+    [
+     -6.99,
+     52.64
+    ],
+    [
+     -6.9452,
+     52.845
+    ],
+    [
+     -6.9,
+     53.05
+    ],
+    [
+     -6.8751,
+     53.275
+    ],
+    [
+     -6.85,
+     53.5
+    ],
+    [
+     -6.666,
+     53.249
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Humbert's march",
+   "line": [
+    [
+     -9.222,
+     54.2125
+    ],
+    [
+     -9.34,
+     54.09
+    ],
+    [
+     -9.35,
+     54.0
+    ],
+    [
+     -9.298,
+     53.857
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "toneroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Tone's squadron",
+   "line": [
+    [
+     -9.9,
+     55.0
+    ],
+    [
+     -9.2,
+     55.15
+    ],
+    [
+     -8.5,
+     55.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "steporganised",
+   "title": "A rising planned, a leadership taken",
+   "time": "Early 1798",
+   "narrative": "By early 1798 the United Irishmen, begun in Belfast by Presbyterian reformers, had become a secret, drilled movement allied with the largely Catholic Defenders. A February return by Fitzgerald counted 269,896 members nationwide, but they had far more pikes than muskets and hesitated to act without French help. The informer Thomas Reynolds produced that report and told the government of a Leinster directory meeting set for 10 March. Almost the whole committee was seized at Oliver Bond's house in Dublin, Fitzgerald went into hiding, and martial law followed on 30 March.",
+   "positions": {
+    "crowndublin": {
+     "at": [
+      -6.261,
+      53.349
+     ]
+    },
+    "rebelsdublin": {
+     "at": [
+      -6.3,
+      53.37
+     ]
+    }
+   },
+   "date": {
+    "year": 1798,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     -7.0,
+     53.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Society of United Irishmen",
+     "wikidata": "Q535030",
+     "role": "organising force",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Ireland",
+     "wikidata": "Q215530",
+     "role": "the government",
+     "show": true
+    },
+    {
+     "name": "Lord Edward FitzGerald",
+     "wikidata": "Q2605222",
+     "role": "Leinster military leader"
+    }
+   ],
+   "features": {
+    "dublin": {
+     "active": true
+    },
+    "belfast": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "stepcall",
+   "title": "The call from Dublin",
+   "time": "May 1798",
+   "narrative": "With the Dublin leadership broken, Fitzgerald, the Sheares brothers and Samuel Neilson fixed a general rising for 23 May: the city's strategic points would be seized and the surrounding counties would throw up a cordon, and the halting of the mail coaches would signal the rest of the country to rise. Fitzgerald was mortally wounded on the 19th, the Sheares were betrayed on the 21st, and Neilson was seized on the morning of the 23rd. The army occupied the assembly points and the Dublin rising dissolved, though the outer districts rose as planned. France's fleet had sailed on the 19th, but for Egypt.",
+   "positions": {
+    "rebelsdublin": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1798,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     -6.5,
+     53.3
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Society of United Irishmen",
+     "wikidata": "Q535030",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Ireland",
+     "wikidata": "Q215530",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "stepkildare",
+   "title": "Naas, Prosperous and Tara",
+   "time": "24-26 May 1798",
+   "narrative": "The first fighting came just after dawn on 24 May, when between one and three thousand men with pikes advanced on Naas after the Munster mail coach had been attacked and were beaten by a garrison of under 200 using grapeshot. A smaller band under the physician John Esmonde took Prosperous the same day. Defeats at Carlow on 25 May and at the Hill of Tara on 26 May persuaded many Kildare rebels that the cause was lost, while the real fighting was about to open in the south-east.",
+   "positions": {
+    "crowndublin": {
+     "state": "hidden"
+    },
+    "kildare": {
+     "at": [
+      -6.752,
+      53.288
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kildare",
+     "type": "attack",
+     "path": [
+      [
+       -6.8,
+       53.18
+      ],
+      [
+       -6.657,
+       53.221
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "kildare",
+     "type": "march",
+     "path": [
+      [
+       -6.657,
+       53.221
+      ],
+      [
+       -6.752,
+       53.288
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     -6.7,
+     53.2
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Society of United Irishmen",
+     "wikidata": "Q535030",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Ireland",
+     "wikidata": "Q215530",
+     "show": true
+    }
+   ],
+   "features": {
+    "naas": {
+     "active": true,
+     "state": "contested"
+    },
+    "carlow": {
+     "active": true
+    },
+    "tara": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "stepoulart",
+   "title": "Oulart Hill and the Wexford rising",
+   "time": "Late May 1798",
+   "narrative": "In Wexford the trigger is commonly said to be the arrival of the North Cork Militia on 26 May. On the 27th a militia and yeomanry party that underestimated the hilltop and resolve of a crowd gathered under the curate John Murphy was cut down at Oulart. The rebels next took Enniscorthy from its weak garrison, then swept south through Wexford town, freeing a local United leader, the Protestant barrister Bagenal Harvey, and making him their commander. Harvey meant to strike west through New Ross into County Kilkenny and find fresh support there.",
+   "positions": {
+    "kildare": {
+     "state": "hidden"
+    },
+    "harvey": {
+     "at": [
+      -6.46,
+      52.337
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "harvey",
+     "type": "march",
+     "path": [
+      [
+       -6.392,
+       52.503
+      ],
+      [
+       -6.566,
+       52.505
+      ],
+      [
+       -6.46,
+       52.337
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     -6.5,
+     52.5
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "John Murphy",
+     "wikidata": "Q6249901",
+     "role": "priest, rebel commander"
+    },
+    {
+     "name": "Bagenal Harvey",
+     "wikidata": "Q4841544",
+     "role": "rebel commander at Wexford"
+    },
+    {
+     "name": "Kingdom of Ireland",
+     "wikidata": "Q215530",
+     "show": true
+    }
+   ],
+   "features": {
+    "wexford": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "enniscorthy": {
+     "active": true
+    },
+    "wexfordrep": {
+     "active": true,
+     "area": [
+      [
+       -6.2149,
+       52.4979
+      ],
+      [
+       -6.3179,
+       52.273
+      ],
+      [
+       -6.3991,
+       52.2357
+      ],
+      [
+       -6.5003,
+       52.2319
+      ],
+      [
+       -6.5883,
+       52.2629
+      ],
+      [
+       -6.7406,
+       52.4864
+      ],
+      [
+       -6.7284,
+       52.5484
+      ],
+      [
+       -6.689,
+       52.5828
+      ],
+      [
+       -6.5975,
+       52.6112
+      ],
+      [
+       -6.3884,
+       52.6109
+      ],
+      [
+       -6.2624,
+       52.5767
+      ]
+     ]
+    },
+    "wexroute": {
+     "active": true,
+     "line": [
+      [
+       -6.392,
+       52.503
+      ],
+      [
+       -6.566,
+       52.505
+      ],
+      [
+       -6.46,
+       52.337
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "stepnewross",
+   "title": "New Ross, Scullabogue and Arklow",
+   "time": "1-9 June 1798",
+   "narrative": "Rebel pushes were checked on every side. A thrust north at Bunclody on 1 June and one at Arklow on 9 June, even with guns captured in an ambush at Tubberneering, were both beaten back. On 5 June Harvey's 3,000 failed to storm New Ross, whose capture might have opened the road to Defenders in Kilkenny and Waterford. Troops killed captured and wounded rebels there, and rebels at the rear killed up to 200 loyalist prisoners in the Scullabogue barn.",
+   "positions": {
+    "harvey": {
+     "at": [
+      -6.945,
+      52.396
+     ]
+    },
+    "murphy": {
+     "at": [
+      -6.154,
+      52.798
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "harvey",
+     "type": "attack",
+     "path": [
+      [
+       -6.46,
+       52.337
+      ],
+      [
+       -6.75,
+       52.35
+      ],
+      [
+       -6.945,
+       52.396
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "murphy",
+     "type": "attack",
+     "path": [
+      [
+       -6.566,
+       52.505
+      ],
+      [
+       -6.346,
+       52.629
+      ],
+      [
+       -6.154,
+       52.798
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     -6.6,
+     52.55
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Battle of New Ross",
+     "wikidata": "Q4871883",
+     "role": "5 June"
+    },
+    {
+     "name": "Scullabogue Barn massacre",
+     "wikidata": "Q7439416",
+     "role": "5 June"
+    },
+    {
+     "name": "Kingdom of Ireland",
+     "wikidata": "Q215530",
+     "show": true
+    }
+   ],
+   "features": {
+    "newross": {
+     "active": true,
+     "state": "contested"
+    },
+    "scullabogue": {
+     "active": true,
+     "state": "burning"
+    },
+    "arklow": {
+     "active": true,
+     "state": "contested"
+    },
+    "wexroute": {
+     "line": [
+      [
+       -6.392,
+       52.503
+      ],
+      [
+       -6.566,
+       52.505
+      ],
+      [
+       -6.46,
+       52.337
+      ],
+      [
+       -6.75,
+       52.35
+      ],
+      [
+       -6.945,
+       52.396
+      ]
+     ]
+    },
+    "wexnorth": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "stepantrim",
+   "title": "McCracken's rising in Antrim",
+   "time": "6-9 June 1798",
+   "narrative": "In the north there had been no answer to Dublin. On 29 May delegates at Armagh voted out the hesitant Ulster directory, and when Robert Simms refused to act without the French, his colonels turned to the young Henry Joy McCracken, who proclaimed the First Year of Liberty on 6 June. On the 7th there were musters across County Antrim, but four to six thousand men under McCracken were beaten with heavy losses at Antrim town, and by the next morning the rest had begun to dump their arms.",
+   "positions": {
+    "harvey": {
+     "state": "hidden"
+    },
+    "murphy": {
+     "state": "hidden"
+    },
+    "antrimreb": {
+     "at": [
+      -6.231,
+      54.722
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "antrimreb",
+     "type": "attack",
+     "path": [
+      [
+       -6.1,
+       54.7
+      ],
+      [
+       -6.231,
+       54.722
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     -6.1,
+     54.62
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Henry Joy McCracken",
+     "wikidata": "Q1999719",
+     "role": "rebel general in Antrim"
+    },
+    {
+     "name": "Battle of Antrim",
+     "wikidata": "Q4870313",
+     "role": "7 June"
+    },
+    {
+     "name": "Society of United Irishmen",
+     "wikidata": "Q535030",
+     "show": true
+    }
+   ],
+   "features": {
+    "antrim": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "stepdown",
+   "title": "Saintfield and Ballynahinch",
+   "time": "9-13 June 1798",
+   "narrative": "In Down, the arrest of the county's adjutant general and all his colonels had disrupted a rising planned for the 7th, but from the 9th younger officers took the initiative. An ambush near Saintfield, an attack on Newtownards and the seizure of guns from a ship in Bangor harbour led General Nugent to concentrate his forces. Rebels were repulsed from Portaferry on the 11th, and on the 12th and 13th Nugent routed the main force under the Lisburn draper Henry Munro at Ballynahinch. The Down republic had lasted three days.",
+   "positions": {
+    "antrimreb": {
+     "state": "hidden"
+    },
+    "downreb": {
+     "at": [
+      -5.895,
+      54.411
+     ]
+    },
+    "nugent": {
+     "at": [
+      -5.9,
+      54.43
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "downreb",
+     "type": "march",
+     "path": [
+      [
+       -5.833,
+       54.46
+      ],
+      [
+       -5.895,
+       54.411
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "nugent",
+     "type": "attack",
+     "path": [
+      [
+       -5.93,
+       54.597
+      ],
+      [
+       -5.92,
+       54.52
+      ],
+      [
+       -5.9,
+       54.43
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     -5.8,
+     54.5
+    ],
+    "zoom": 8.8
+   },
+   "entities": [
+    {
+     "name": "Henry Munro",
+     "wikidata": "Q3132972",
+     "role": "rebel commander in Down"
+    },
+    {
+     "name": "Battle of Ballynahinch",
+     "wikidata": "Q2888096",
+     "role": "12-13 June"
+    },
+    {
+     "name": "Sir George Nugent",
+     "wikidata": "Q5475350",
+     "role": "Crown commander in Ulster"
+    },
+    {
+     "name": "Kingdom of Ireland",
+     "wikidata": "Q215530",
+     "show": true
+    }
+   ],
+   "features": {
+    "saintfield": {
+     "active": true,
+     "state": "contested"
+    },
+    "ballynahinch": {
+     "active": true,
+     "state": "contested"
+    },
+    "portaferry": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "stepvinegarhill",
+   "title": "Vinegar Hill",
+   "time": "21 June 1798",
+   "narrative": "Beaten at New Ross and Arklow, the Wexford rebels fell back and formed a camp of some 16,000 on Vinegar Hill above Enniscorthy. On 21 June they were surrounded, bombarded and routed by about 13,000 under General Lake. Far to the south-west, in Munster, the province saw only two field actions in the whole rising, the first at Big Cross near Clonakilty on 19 June, where, according to one account, a column of Westmeath Militia fired on 300-400 lightly armed local men. In Wexford, remnants of the Republic of Wexford set up a base in Killaughrim Woods, in the north of the county, under James Corcoran.",
+   "positions": {
+    "downreb": {
+     "state": "hidden"
+    },
+    "nugent": {
+     "state": "hidden"
+    },
+    "camp": {
+     "at": [
+      -6.57,
+      52.501
+     ]
+    },
+    "lake": {
+     "at": [
+      -6.62,
+      52.51
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lake",
+     "type": "attack",
+     "path": [
+      [
+       -6.75,
+       52.55
+      ],
+      [
+       -6.62,
+       52.51
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     -6.6,
+     52.55
+    ],
+    "zoom": 9.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Vinegar Hill",
+     "wikidata": "Q2890346",
+     "role": "21 June"
+    },
+    {
+     "name": "Gerard Lake",
+     "wikidata": "Q334092",
+     "role": "Crown commander"
+    },
+    {
+     "name": "Kingdom of Ireland",
+     "wikidata": "Q215530",
+     "show": true
+    }
+   ],
+   "features": {
+    "enniscorthy": {
+     "state": "contested"
+    },
+    "vinegar": {
+     "active": true,
+     "state": "contested"
+    },
+    "wexfordrep": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "steplaststands",
+   "title": "Castlecomer, the bogs and the amnesty",
+   "time": "June-July 1798",
+   "narrative": "Others sought action elsewhere. On 24 June 8,000 men in two columns under Murphy and Myles Byrne converged on Castlecomer in Kilkenny, hoping its militant colliers would join them, but the unprepared miners did not tip the balance. Byrne led his men into the Wicklow Mountains, where Joseph Holt and Michael Dwyer led a guerrilla resistance. Routed on Kilcomney Hill on 28 June, Murphy's men passed into Kildare, then moved into Meath for a last stand at Knightstown bog on 14 July. A few hundred surrendered at Sallins on the 21st. The new Lord Lieutenant, Cornwallis, offered an amnesty to all but the leaders.",
+   "positions": {
+    "camp": {
+     "state": "hidden"
+    },
+    "lake": {
+     "state": "hidden"
+    },
+    "murphy": {
+     "at": [
+      -6.666,
+      53.249
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "murphy",
+     "type": "retreat",
+     "path": [
+      [
+       -6.57,
+       52.501
+      ],
+      [
+       -7.211,
+       52.806
+      ],
+      [
+       -6.99,
+       52.64
+      ],
+      [
+       -6.9,
+       53.05
+      ],
+      [
+       -6.85,
+       53.5
+      ],
+      [
+       -6.666,
+       53.249
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     -6.85,
+     53.05
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Myles Byrne",
+     "wikidata": "Q6947658",
+     "role": "rebel column commander"
+    },
+    {
+     "name": "Michael Dwyer",
+     "wikidata": "Q3308168",
+     "role": "Wicklow guerrilla leader"
+    },
+    {
+     "name": "Charles Cornwallis",
+     "wikidata": "Q164723",
+     "role": "Lord Lieutenant, issued the amnesty"
+    },
+    {
+     "name": "Kingdom of Ireland",
+     "wikidata": "Q215530",
+     "show": true
+    }
+   ],
+   "features": {
+    "castlecomer": {
+     "active": true,
+     "state": "contested"
+    },
+    "sallins": {
+     "active": true,
+     "state": "captured",
+     "by": "c"
+    },
+    "mroute": {
+     "active": true,
+     "line": [
+      [
+       -6.57,
+       52.501
+      ],
+      [
+       -6.8894,
+       52.6539
+      ],
+      [
+       -7.211,
+       52.806
+      ],
+      [
+       -6.99,
+       52.64
+      ],
+      [
+       -6.9452,
+       52.845
+      ],
+      [
+       -6.9,
+       53.05
+      ],
+      [
+       -6.8751,
+       53.275
+      ],
+      [
+       -6.85,
+       53.5
+      ],
+      [
+       -6.666,
+       53.249
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "stephumbertlands",
+   "title": "The French land in Mayo",
+   "time": "22 August 1798",
+   "narrative": "Connacht, the poorest of the provinces, was drawn in only when about 1,000 French soldiers under General Humbert landed on 22 August at Kilcummin, north of Killala. By then the rebels elsewhere had been reduced to pockets of guerrilla resistance. Humbert was joined by up to 5,000 hastily assembled, ragged and shoeless peasants, and the Irish-speaking region would later recall the episode as Bliain na bhFrancach, the year of the French. Small and late, the expedition was never able to join a significant rebel force.",
+   "positions": {
+    "humbert": {
+     "at": [
+      -9.212,
+      54.277
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "humbert",
+     "type": "landing",
+     "path": [
+      [
+       -9.3,
+       54.48
+      ],
+      [
+       -9.17,
+       54.3
+      ],
+      [
+       -9.212,
+       54.277
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     -9.1,
+     54.1
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Jean Joseph Amable Humbert",
+     "wikidata": "Q2474206",
+     "role": "French general"
+    },
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "sent the force",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Ireland",
+     "wikidata": "Q215530",
+     "show": true
+    }
+   ],
+   "features": {
+    "killala": {
+     "active": true,
+     "state": "captured",
+     "by": "f"
+    }
+   }
+  },
+  {
+   "id": "stepcastlebar",
+   "title": "The Races of Castlebar",
+   "time": "Late August 1798",
+   "narrative": "Humbert marched inland and set to flight a militia force of 6,000 under Lake at Castlebar, an affair later called the Races of Castlebar. In its wake he proclaimed the Irish Republic, naming John Moore president of the government of Connacht. New risings were sparked in Longford, Meath and Cavan, but the French commander could not make timely contact with them, and on 27 August some 300 United men at Castle Lake near Bailieborough were bayoneted or drowned.",
+   "positions": {
+    "humbert": {
+     "at": [
+      -9.298,
+      53.857
+     ]
+    },
+    "crownwest": {
+     "at": [
+      -8.95,
+      53.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "humbert",
+     "type": "march",
+     "path": [
+      [
+       -9.212,
+       54.277
+      ],
+      [
+       -9.34,
+       54.09
+      ],
+      [
+       -9.35,
+       54.0
+      ],
+      [
+       -9.298,
+       53.857
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "crownwest",
+     "type": "retreat",
+     "path": [
+      [
+       -9.24,
+       53.85
+      ],
+      [
+       -8.95,
+       53.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     -9.1,
+     54.0
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "John Moore",
+     "wikidata": "Q963468",
+     "role": "president of the Connacht government"
+    },
+    {
+     "name": "Irish Republic",
+     "wikidata": "Q2712121",
+     "role": "proclaimed at Castlebar",
+     "show": true
+    },
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "show": true
+    }
+   ],
+   "features": {
+    "castlebar": {
+     "active": true,
+     "state": "captured",
+     "by": "f"
+    },
+    "connachtrep": {
+     "active": true,
+     "area": [
+      [
+       -8.9653,
+       53.832
+      ],
+      [
+       -9.0928,
+       53.7006
+      ],
+      [
+       -9.274,
+       53.6597
+      ],
+      [
+       -9.4631,
+       53.6849
+      ],
+      [
+       -9.5972,
+       53.768
+      ],
+      [
+       -9.6311,
+       53.8811
+      ],
+      [
+       -9.5579,
+       54.2368
+      ],
+      [
+       -9.5166,
+       54.3101
+      ],
+      [
+       -9.3739,
+       54.3894
+      ],
+      [
+       -9.1145,
+       54.4001
+      ],
+      [
+       -8.9187,
+       54.3006
+      ],
+      [
+       -8.8865,
+       54.1873
+      ]
+     ]
+    },
+    "hroute": {
+     "active": true,
+     "line": [
+      [
+       -9.222,
+       54.2125
+      ],
+      [
+       -9.34,
+       54.09
+      ],
+      [
+       -9.35,
+       54.0
+      ],
+      [
+       -9.298,
+       53.857
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "stepballinamuck",
+   "title": "Ballinamuck",
+   "time": "8 September 1798",
+   "narrative": "Humbert turned east, still without contact with the midland risings. At Ballinamuck, County Longford, he met British forces numbering some 26,000 and, after a token engagement, surrendered on 8 September along with 500 Irish under Bartholomew Teeling. Some 200 Irish, Tone's brother Matthew among them, were executed after the surrender. The French had never effected a junction with a significant rebel force, and the Irish they had rallied in Mayo were left to fight on alone.",
+   "positions": {
+    "humbert": {
+     "at": [
+      -7.717,
+      53.867
+     ]
+    },
+    "crownwest": {
+     "at": [
+      -7.65,
+      53.84
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "humbert",
+     "type": "march",
+     "path": [
+      [
+       -9.298,
+       53.857
+      ],
+      [
+       -8.9,
+       53.95
+      ],
+      [
+       -8.55,
+       53.88
+      ],
+      [
+       -8.1,
+       53.95
+      ],
+      [
+       -7.717,
+       53.867
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "crownwest",
+     "type": "attack",
+     "path": [
+      [
+       -8.95,
+       53.8
+      ],
+      [
+       -8.4,
+       53.8
+      ],
+      [
+       -7.65,
+       53.84
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     -8.4,
+     53.95
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Ballinamuck",
+     "wikidata": "Q2888086",
+     "role": "8 September"
+    },
+    {
+     "name": "Irish Republic",
+     "wikidata": "Q2712121",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "show": true
+    }
+   ],
+   "features": {
+    "hroute": {
+     "line": [
+      [
+       -9.222,
+       54.2125
+      ],
+      [
+       -9.34,
+       54.09
+      ],
+      [
+       -9.35,
+       54.0
+      ],
+      [
+       -9.298,
+       53.857
+      ],
+      [
+       -8.9,
+       53.95
+      ],
+      [
+       -8.55,
+       53.88
+      ],
+      [
+       -8.1,
+       53.95
+      ],
+      [
+       -7.717,
+       53.867
+      ]
+     ]
+    },
+    "ballinamuck": {
+     "active": true,
+     "state": "captured",
+     "by": "c"
+    }
+   }
+  },
+  {
+   "id": "stepkillalaend",
+   "title": "The slaughter at Killala",
+   "time": "23 September 1798",
+   "narrative": "Humbert's surrender left the Mayo rebels alone. On 23 September about 2,000 poorly armed insurgents, led by James Joseph MacDonnell, a scion of Mayo's surviving Catholic gentry, were slaughtered outside Killala in the last open-field engagement of the rebellion. Terror followed, and the High Sheriff Denis Browne earned the nickname Donnchadh an Rópa, Denis the Rope. Remnants of the Republic of Connacht held out for some months in the hills of Erris and Tyrawley and in Connemara, from where MacDonnell escaped to France.",
+   "positions": {
+    "humbert": {
+     "state": "hidden"
+    },
+    "crownwest": {
+     "at": [
+      -9.15,
+      54.12
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "crownwest",
+     "type": "attack",
+     "path": [
+      [
+       -7.65,
+       53.84
+      ],
+      [
+       -8.55,
+       53.85
+      ],
+      [
+       -9.0,
+       54.0
+      ],
+      [
+       -9.15,
+       54.12
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     -9.2,
+     54.1
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Killala",
+     "wikidata": "Q4871438",
+     "role": "23 September"
+    },
+    {
+     "name": "Kingdom of Ireland",
+     "wikidata": "Q215530",
+     "show": true
+    }
+   ],
+   "features": {
+    "connachtrep": {
+     "active": false
+    },
+    "killala": {
+     "state": "captured",
+     "by": "c"
+    }
+   }
+  },
+  {
+   "id": "steptoryisland",
+   "title": "Tory Island and the death of Tone",
+   "time": "12 October 1798",
+   "narrative": "A second French expedition carrying 3,000 men, with Theobald Wolfe Tone aboard, was intercepted off the coast of County Donegal on 12 October in the Battle of Tory Island. Tone was taken captive. He regretted nothing done to raise three million of his countrymen to the ranks of citizen, and lamented only the atrocities committed on both sides. Sentenced to hang, he reportedly cut his own throat on the eve of execution and died on 19 November. Bartlett proposes perhaps 10,000 dead for the whole island; Pakenham wrote of 30,000.",
+   "positions": {
+    "crownwest": {
+     "state": "hidden"
+    },
+    "tonefleet": {
+     "at": [
+      -8.6,
+      55.28
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tonefleet",
+     "type": "sail",
+     "path": [
+      [
+       -9.9,
+       55.0
+      ],
+      [
+       -9.2,
+       55.15
+      ],
+      [
+       -8.6,
+       55.28
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     -8.7,
+     55.05
+    ],
+    "zoom": 7.5
+   },
+   "entities": [
+    {
+     "name": "Wolfe Tone",
+     "wikidata": "Q437962",
+     "role": "aboard the French squadron"
+    },
+    {
+     "name": "Battle of Tory Island",
+     "wikidata": "Q1134191",
+     "role": "12 October"
+    },
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "show": true
+    }
+   ],
+   "features": {
+    "tory": {
+     "active": true,
+     "state": "contested"
+    },
+    "toneroute": {
+     "active": true,
+     "line": [
+      [
+       -9.9,
+       55.0
+      ],
+      [
+       -9.2,
+       55.15
+      ],
+      [
+       -8.5,
+       55.3
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

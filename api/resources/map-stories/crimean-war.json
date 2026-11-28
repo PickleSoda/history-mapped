@@ -1,0 +1,2336 @@
+{
+ "schema": 3,
+ "slug": "crimean-war",
+ "kind": "war",
+ "entity": {
+  "name": "Crimean War",
+  "wikidata": "Q254106"
+ },
+ "title": "The Crimean War, 1853-1856",
+ "date_label": "1853-1856",
+ "year": 1853,
+ "period": {
+  "start": {
+   "year": 1853,
+   "month": 7
+  },
+  "end": {
+   "year": 1856,
+   "month": 3
+  }
+ },
+ "camera": {
+  "center": [
+   32.0,
+   46.0
+  ],
+  "zoom": 4.4
+ },
+ "intro": "The Crimean War grew from the long decline of the Ottoman Empire and the Tsar's demand to protect the Sultan's Orthodox subjects. Russia occupied the Danubian Principalities in 1853, the Ottomans declared war, and Russian destruction of an Ottoman squadron at Sinop drew Britain and France in on the Ottoman side, joined later by Sardinia. After the Russian advance on the Danube was halted at Silistra and Russia left the Principalities, the Allies landed in the Crimea in September 1854 and besieged Sevastopol for eleven months, while smaller fronts flared in the Caucasus, the Baltic and the Sea of Azov. Disease killed far more soldiers than battle. The war ended with the Treaty of Paris in March 1856.",
+ "outcome": "Allied victory. The Treaty of Paris of 30 March 1856 demilitarised the Black Sea, returned Kars to the Ottomans and took Southern Bessarabia and the Danube mouths from Russia.",
+ "uncertainty": "All routes (Allied sea crossings, the march to the Alma, the flank march, Azov and Baltic voyages, Omar Pasha's march) are reconstructed from named places, not traced by the sources. The Principalities, siege-line and Southern Bessarabia areas are approximate hulls around named towns. Unit positions are schematic. Casualty figures vary widely by source; the few given here (the Alma, Kars) are those of the cited articles, and the Alma figures differ between them. Whether the British took the Redan is disputed between British and Russian historians. The Silistra siege is dated from 5 April, 14 April or 11 May in different articles, and its end to 23 or 25 June; the Siege of Sevastopol is counted from 25 September or 17 October 1854. The Chernaya battle pin is placed at Traktir Bridge by the siege lines, not at Wikidata's point well up the valley; the landing beach and the siege-line hull are likewise placed from descriptions.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Russian Empire",
+   "style": "fill"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Ottoman Empire",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Allies (Britain, France, Sardinia)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Route (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Crimean War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Crimean_War",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Alma - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Alma",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Chernaya - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Chernaya",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ru",
+   "name": "Russian Empire",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Russian Empire",
+    "wikidata": "Q34266"
+   }
+  },
+  {
+   "id": "ot",
+   "name": "Ottoman Empire",
+   "color": "#15803d",
+   "polity": {
+    "name": "Ottoman Empire",
+    "wikidata": "Q12560"
+   }
+  },
+  {
+   "id": "al",
+   "name": "Allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United Kingdom of Great Britain and Ireland",
+    "wikidata": "Q174193"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "ru-danube",
+   "side": "ru",
+   "kind": "army",
+   "label": "Russian army on the Danube"
+  },
+  {
+   "id": "ot-danube",
+   "side": "ot",
+   "kind": "army",
+   "label": "Ottoman Danube army"
+  },
+  {
+   "id": "ot-kars",
+   "side": "ot",
+   "kind": "army",
+   "label": "Ottoman army at Kars"
+  },
+  {
+   "id": "ru-cauc",
+   "side": "ru",
+   "kind": "army",
+   "label": "Russian Caucasus army"
+  },
+  {
+   "id": "omar-geo",
+   "side": "ot",
+   "kind": "army",
+   "label": "Ottoman force in Abkhazia"
+  },
+  {
+   "id": "ru-fleet",
+   "side": "ru",
+   "kind": "fleet",
+   "label": "Nakhimov's squadron"
+  },
+  {
+   "id": "ot-fleet",
+   "side": "ot",
+   "kind": "fleet",
+   "label": "Ottoman squadron"
+  },
+  {
+   "id": "al-fleet",
+   "side": "al",
+   "kind": "fleet",
+   "label": "Anglo-French fleet"
+  },
+  {
+   "id": "al-army",
+   "side": "al",
+   "kind": "army",
+   "label": "Allied army"
+  },
+  {
+   "id": "ru-crimea",
+   "side": "ru",
+   "kind": "army",
+   "label": "Russian Crimean army"
+  },
+  {
+   "id": "bal-fleet",
+   "side": "al",
+   "kind": "fleet",
+   "label": "Baltic fleet"
+  },
+  {
+   "id": "az-squadron",
+   "side": "al",
+   "kind": "fleet",
+   "label": "Azov squadron"
+  }
+ ],
+ "features": [
+  {
+   "id": "bucharest",
+   "kind": "city",
+   "label": "Bucharest",
+   "at": [
+    26.1,
+    44.43
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bucharest"
+   }
+  },
+  {
+   "id": "calafat",
+   "kind": "city",
+   "label": "Calafat",
+   "at": [
+    22.93,
+    43.99
+   ],
+   "active": false,
+   "entity": {
+    "name": "Calafat"
+   }
+  },
+  {
+   "id": "oltenita",
+   "kind": "city",
+   "label": "Oltenita",
+   "at": [
+    26.64,
+    44.09
+   ],
+   "active": false,
+   "entity": {
+    "name": "Oltenita"
+   }
+  },
+  {
+   "id": "giurgiu",
+   "kind": "city",
+   "label": "Giurgiu",
+   "at": [
+    25.97,
+    43.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Giurgiu"
+   }
+  },
+  {
+   "id": "varna-city",
+   "kind": "port",
+   "label": "Varna",
+   "at": [
+    27.92,
+    43.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Varna"
+   }
+  },
+  {
+   "id": "odessa",
+   "kind": "port",
+   "label": "Odessa",
+   "at": [
+    30.73,
+    46.48
+   ],
+   "active": false,
+   "entity": {
+    "name": "Odessa"
+   }
+  },
+  {
+   "id": "yevpatoria",
+   "kind": "port",
+   "label": "Yevpatoria",
+   "at": [
+    33.36,
+    45.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Yevpatoria"
+   }
+  },
+  {
+   "id": "sevastopol",
+   "kind": "port",
+   "label": "Sevastopol",
+   "at": [
+    33.5225,
+    44.605
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sevastopol",
+    "wikidata": "Q7525"
+   }
+  },
+  {
+   "id": "kerch",
+   "kind": "port",
+   "label": "Kerch",
+   "at": [
+    36.47,
+    45.36
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kerch"
+   }
+  },
+  {
+   "id": "taganrog",
+   "kind": "port",
+   "label": "Taganrog",
+   "at": [
+    38.9,
+    47.21
+   ],
+   "active": false,
+   "entity": {
+    "name": "Taganrog"
+   }
+  },
+  {
+   "id": "kinburn",
+   "kind": "port",
+   "label": "Kinburn",
+   "at": [
+    31.52,
+    46.58
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kinburn"
+   }
+  },
+  {
+   "id": "sveaborg",
+   "kind": "port",
+   "label": "Sveaborg",
+   "at": [
+    24.99,
+    60.145
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sveaborg"
+   }
+  },
+  {
+   "id": "kronstadt",
+   "kind": "port",
+   "label": "Kronstadt",
+   "at": [
+    29.77,
+    59.99
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kronstadt"
+   }
+  },
+  {
+   "id": "kars-city",
+   "kind": "city",
+   "label": "Kars",
+   "at": [
+    43.096,
+    40.608
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kars"
+   }
+  },
+  {
+   "id": "batum",
+   "kind": "port",
+   "label": "Batum",
+   "at": [
+    41.64,
+    41.64
+   ],
+   "active": false,
+   "entity": {
+    "name": "Batumi"
+   }
+  },
+  {
+   "id": "sinop-site",
+   "kind": "site",
+   "label": "Battle of Sinop, 1853",
+   "at": [
+    35.15,
+    42.02
+   ],
+   "entity": {
+    "name": "Battle of Sinop",
+    "wikidata": "Q427958"
+   },
+   "active": false
+  },
+  {
+   "id": "silistra-site",
+   "kind": "site",
+   "label": "Siege of Silistra, 1854",
+   "at": [
+    27.26,
+    44.119
+   ],
+   "entity": {
+    "name": "Siege of Silistra",
+    "wikidata": "Q815207"
+   },
+   "active": false
+  },
+  {
+   "id": "bomarsund-site",
+   "kind": "site",
+   "label": "Bomarsund, 1854",
+   "at": [
+    20.238,
+    60.212
+   ],
+   "entity": {
+    "name": "Battle of Bomarsund",
+    "wikidata": "Q2091915"
+   },
+   "active": false
+  },
+  {
+   "id": "alma-site",
+   "kind": "site",
+   "label": "Battle of the Alma, 1854",
+   "at": [
+    33.669,
+    44.831
+   ],
+   "entity": {
+    "name": "Battle of Alma",
+    "wikidata": "Q913604"
+   },
+   "active": false
+  },
+  {
+   "id": "balaclava-site",
+   "kind": "site",
+   "label": "Battle of Balaclava, 1854",
+   "at": [
+    33.573,
+    44.572
+   ],
+   "entity": {
+    "name": "Battle of Balaclava",
+    "wikidata": "Q464512"
+   },
+   "active": false
+  },
+  {
+   "id": "inkerman-site",
+   "kind": "site",
+   "label": "Battle of Inkerman, 1854",
+   "at": [
+    33.592,
+    44.585
+   ],
+   "entity": {
+    "name": "Battle of Inkerman",
+    "wikidata": "Q770536"
+   },
+   "active": false
+  },
+  {
+   "id": "chernaya-site",
+   "kind": "site",
+   "label": "Battle of the Chernaya, 1855",
+   "at": [
+    33.66,
+    44.545
+   ],
+   "entity": {
+    "name": "Battle of the Chernaya",
+    "wikidata": "Q2342758"
+   },
+   "active": false
+  },
+  {
+   "id": "eupatoria-site",
+   "kind": "site",
+   "label": "Battle of Eupatoria, 1855",
+   "at": [
+    33.38,
+    45.19
+   ],
+   "entity": {
+    "name": "Battle of Eupatoria"
+   },
+   "active": false
+  },
+  {
+   "id": "r-sinop",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Russian squadron to Sinop",
+   "line": [
+    [
+     33.5225,
+     44.605
+    ],
+    [
+     33.47,
+     44.635
+    ],
+    [
+     33.33,
+     44.61
+    ],
+    [
+     33.4,
+     44.45
+    ],
+    [
+     33.9553,
+     43.8763
+    ],
+    [
+     34.5,
+     43.3
+    ],
+    [
+     34.8283,
+     42.6605
+    ],
+    [
+     35.15,
+     42.02
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-crimea",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Allied crossing to the Crimea",
+   "line": [
+    [
+     27.92,
+     43.2
+    ],
+    [
+     28.7704,
+     43.5398
+    ],
+    [
+     29.6304,
+     43.8731
+    ],
+    [
+     30.5,
+     44.2
+    ],
+    [
+     31.3449,
+     44.5532
+    ],
+    [
+     32.2,
+     44.9
+    ],
+    [
+     33.3,
+     45.1
+    ],
+    [
+     33.6,
+     45.03
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-alma",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "March from the landing to the Alma",
+   "line": [
+    [
+     33.6,
+     45.03
+    ],
+    [
+     33.62,
+     44.93
+    ],
+    [
+     33.669,
+     44.831
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-flank",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Flank march to Balaclava",
+   "line": [
+    [
+     33.669,
+     44.831
+    ],
+    [
+     33.66,
+     44.64
+    ],
+    [
+     33.65,
+     44.55
+    ],
+    [
+     33.598,
+     44.505
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-azov",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Allied squadron in the Sea of Azov",
+   "line": [
+    [
+     36.6,
+     45.3
+    ],
+    [
+     36.9472,
+     45.7505
+    ],
+    [
+     37.3,
+     46.2
+    ],
+    [
+     37.8459,
+     46.6013
+    ],
+    [
+     38.4,
+     47.0
+    ],
+    [
+     38.9,
+     47.21
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "principalities-area",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Russian-occupied Principalities, 1853-54",
+   "area": [
+    [
+     [
+      25.9589,
+      43.7653
+     ],
+     [
+      22.887,
+      43.8587
+     ],
+     [
+      22.7881,
+      43.9019
+     ],
+     [
+      22.7505,
+      43.9511
+     ],
+     [
+      22.4788,
+      44.5907
+     ],
+     [
+      22.4766,
+      44.6641
+     ],
+     [
+      22.5289,
+      44.7275
+     ],
+     [
+      23.1911,
+      45.1629
+     ],
+     [
+      26.9067,
+      45.7925
+     ],
+     [
+      26.1768,
+      46.902
+     ],
+     [
+      26.1781,
+      46.9621
+     ],
+     [
+      26.4752,
+      47.7826
+     ],
+     [
+      26.5317,
+      47.8478
+     ],
+     [
+      26.5952,
+      47.8752
+     ],
+     [
+      26.7072,
+      47.8826
+     ],
+     [
+      26.8074,
+      47.8483
+     ],
+     [
+      27.7735,
+      47.2114
+     ],
+     [
+      28.2376,
+      45.4009
+     ],
+     [
+      28.1825,
+      45.3323
+     ],
+     [
+      28.1424,
+      45.3145
+     ],
+     [
+      28.1606,
+      45.2848
+     ],
+     [
+      28.1394,
+      45.207
+     ],
+     [
+      26.7645,
+      43.9891
+     ],
+     [
+      26.0392,
+      43.7747
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ru"
+  },
+  {
+   "id": "siege-lines",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Allied siege lines before Sevastopol",
+   "area": [
+    [
+     33.6056,
+     44.5053
+    ],
+    [
+     33.6045,
+     44.5022
+    ],
+    [
+     33.6012,
+     44.5001
+    ],
+    [
+     33.5968,
+     44.4997
+    ],
+    [
+     33.594,
+     44.5004
+    ],
+    [
+     33.426,
+     44.5754
+    ],
+    [
+     33.4227,
+     44.5786
+    ],
+    [
+     33.4233,
+     44.5826
+    ],
+    [
+     33.4263,
+     44.5847
+    ],
+    [
+     33.4692,
+     44.6014
+    ],
+    [
+     33.5558,
+     44.5954
+    ],
+    [
+     33.5961,
+     44.5896
+    ],
+    [
+     33.5982,
+     44.5881
+    ],
+    [
+     33.5996,
+     44.5853
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "al"
+  },
+  {
+   "id": "bessarabia",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Southern Bessarabia, ceded by Russia",
+   "area": [
+    [
+     28.7836,
+     45.7392
+    ],
+    [
+     29.0315,
+     45.3591
+    ],
+    [
+     29.0076,
+     45.2843
+    ],
+    [
+     28.9604,
+     45.245
+    ],
+    [
+     28.8597,
+     45.2158
+    ],
+    [
+     28.1724,
+     45.3533
+    ],
+    [
+     28.0997,
+     45.4408
+    ],
+    [
+     28.0082,
+     45.8807
+    ],
+    [
+     28.045,
+     45.9811
+    ],
+    [
+     28.1737,
+     46.0337
+    ],
+    [
+     28.2856,
+     46.0211
+    ],
+    [
+     28.7284,
+     45.7866
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ot"
+  }
+ ],
+ "steps": [
+  {
+   "id": "principalities",
+   "title": "Russia occupies the Principalities",
+   "time": "July 1853",
+   "narrative": "The quarrel began over the Tsar's demand to protect the Sultan's Orthodox subjects. When the Porte refused, Russian troops crossed the Prut in July 1853 and occupied Moldavia and Wallachia, bringing an army to the north bank of the Danube. The Ottomans answered by massing forces at Vidin in the west and Silistra in the east. Austria, concerned by the armies gathering on the river, moved forces into Transylvania; fearing Russia more than the Ottomans, it resisted Russian approaches and stayed neutral. Britain and France, anxious to keep the Ottoman Empire standing as a counterweight to Russia, sent their fleets towards the Dardanelles.",
+   "positions": {
+    "ru-danube": {
+     "at": [
+      26.1,
+      44.43
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-danube",
+     "type": "march",
+     "path": [
+      [
+       27.59,
+       47.16
+      ],
+      [
+       27.18,
+       45.7
+      ],
+      [
+       26.1,
+       44.43
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1853,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     27.5,
+     45.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "occupied the Principalities",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Danubian Principalities",
+     "wikidata": "Q627527",
+     "role": "occupied territory",
+     "show": true
+    }
+   ],
+   "features": {
+    "principalities-area": {
+     "active": true
+    },
+    "bucharest": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "danube-opens",
+   "title": "The Ottomans cross the Danube",
+   "time": "October 1853",
+   "narrative": "The Ottomans issued an ultimatum in September and declared war in October. Omar Pasha crossed the Danube at Vidin and took Calafat, while other forces crossed at Silistra and attacked the Russians at Oltenita, where a Russian counterattack was beaten back. Calafat was contested into 1854: the Ottomans won at Chetatea in January, and the Russians besieged the town from late January until May. Far to the east, on the Caucasus front, the Ottomans seized the border fort of Saint Nicholas in a surprise night attack on 27/28 October.",
+   "positions": {
+    "ot-danube": {
+     "at": [
+      26.64,
+      44.09
+     ]
+    },
+    "ot-kars": {
+     "at": [
+      43.096,
+      40.608
+     ]
+    },
+    "ru-cauc": {
+     "at": [
+      43.84,
+      40.79
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-danube",
+     "type": "attack",
+     "path": [
+      [
+       27.26,
+       44.119
+      ],
+      [
+       26.64,
+       44.09
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1853,
+    "month": 10,
+    "end": {
+     "year": 1853,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "declared war",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Omar Pasha",
+     "wikidata": "Q560045",
+     "role": "Ottoman commander"
+    }
+   ],
+   "features": {
+    "calafat": {
+     "active": true
+    },
+    "oltenita": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sinop",
+   "title": "The Battle of Sinop",
+   "time": "30 November 1853",
+   "narrative": "A small Russian force found the Ottoman squadron sheltering in Sinop and blockaded it from 23 November. Once reinforced, six Russian ships of the line and five smaller warships under Nakhimov entered the harbour on 30 November and destroyed eleven Ottoman warships, mostly frigates, anchored under the guns of the shore batteries. The two empires were already at war and there was no evidence of Russian atrocities, yet the British and French press called it the massacre of Sinope, and public outrage pushed both governments towards intervention.",
+   "positions": {
+    "ru-fleet": {
+     "at": [
+      35.1,
+      42.05
+     ]
+    },
+    "ot-fleet": {
+     "at": [
+      35.2,
+      41.99
+     ],
+     "state": "sunk"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-fleet",
+     "type": "sail",
+     "path": [
+      [
+       33.5225,
+       44.605
+      ],
+      [
+       33.47,
+       44.635
+      ],
+      [
+       33.33,
+       44.61
+      ],
+      [
+       33.4,
+       44.45
+      ],
+      [
+       34.5,
+       43.3
+      ],
+      [
+       35.1,
+       42.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1853,
+    "month": 11,
+    "end": {
+     "year": 1853,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     34.0,
+     43.2
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Sinop",
+     "wikidata": "Q427958",
+     "role": "Russian naval victory",
+     "show": true
+    },
+    {
+     "name": "Pavel Nakhimov",
+     "wikidata": "Q345365",
+     "role": "Russian admiral"
+    }
+   ],
+   "features": {
+    "r-sinop": {
+     "active": true,
+     "line": [
+      [
+       33.5225,
+       44.605
+      ],
+      [
+       33.47,
+       44.635
+      ],
+      [
+       33.33,
+       44.61
+      ],
+      [
+       33.4,
+       44.45
+      ],
+      [
+       33.679,
+       44.1635
+      ],
+      [
+       33.9553,
+       43.8763
+      ],
+      [
+       34.229,
+       43.5885
+      ],
+      [
+       34.5,
+       43.3
+      ],
+      [
+       34.665,
+       42.9803
+      ],
+      [
+       34.8283,
+       42.6605
+      ],
+      [
+       34.99,
+       42.3403
+      ],
+      [
+       35.15,
+       42.02
+      ]
+     ]
+    },
+    "sinop-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "fleets-war",
+   "title": "Britain and France enter",
+   "time": "January-March 1854",
+   "narrative": "On 3 January 1854 the Anglo-French fleets entered the Black Sea to cover the Ottomans, and the Russians abandoned their coastal line from Anapa southward. Russia ignored an Anglo-French ultimatum of 27 February to leave the Principalities, and France and Britain declared war on 27 and 28 March. After the declaration a British frigate, HMS Furious, was fired on outside Odessa harbour, and in response an Anglo-French fleet bombarded the port and did much damage to the town.",
+   "positions": {
+    "ot-fleet": {
+     "state": "hidden"
+    },
+    "ru-fleet": {
+     "state": "hidden"
+    },
+    "al-fleet": {
+     "at": [
+      30.5,
+      44.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-fleet",
+     "type": "sail",
+     "path": [
+      [
+       29.1,
+       41.2
+      ],
+      [
+       29.6,
+       42.8
+      ],
+      [
+       30.5,
+       44.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      30.73,
+      46.48
+     ],
+     "text": "Odessa bombarded",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1854,
+    "month": 1,
+    "end": {
+     "year": 1854,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     31.0,
+     43.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "declared war",
+     "show": true
+    },
+    {
+     "name": "Second French Empire",
+     "wikidata": "Q71092",
+     "role": "declared war",
+     "show": true
+    }
+   ],
+   "features": {
+    "odessa": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "silistra",
+   "title": "Silistra holds",
+   "time": "April-June 1854",
+   "narrative": "In spring 1854 the Russians crossed the lower Danube into Dobruja and reached the lines of Trajan's Wall. In the centre about 60,000 Russians laid siege to Silistra, held by some 15,000 defenders with three months of supplies. In the west, Austrian forces that had swollen to 280,000 men dissuaded the Russians from attacking Vidin. The Orthodox Serbs and Bulgarians failed to rise, and on 23 June the Russians lifted the siege. The British and French, still short of equipment, could not take the field yet.",
+   "positions": {
+    "ru-danube": {
+     "at": [
+      27.45,
+      44.25
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-danube",
+     "type": "advance",
+     "path": [
+      [
+       26.1,
+       44.43
+      ],
+      [
+       26.8,
+       44.5
+      ],
+      [
+       27.45,
+       44.25
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1854,
+    "month": 4,
+    "end": {
+     "year": 1854,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     27.5,
+     44.4
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Siege of Silistra",
+     "wikidata": "Q815207",
+     "role": "Ottoman defence",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "silistra-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "varna",
+   "title": "Varna and the Russian withdrawal",
+   "time": "June-July 1854",
+   "narrative": "In June the Allied fleets carried the expeditionary force to Varna on the Black Sea coast, but it made little advance from its base there. In July the Ottomans under Omar Pasha crossed into Wallachia and took Giurgiu on 7 July, threatening Bucharest. Faced with an Austrian ultimatum, Nicholas I ordered the Russians out of the Principalities on 26 July. The stated cause of the war had gone, but press and public opinion in Britain and France would not let it end.",
+   "positions": {
+    "al-army": {
+     "at": [
+      27.92,
+      43.2
+     ]
+    },
+    "ot-danube": {
+     "at": [
+      25.97,
+      43.9
+     ]
+    },
+    "ru-danube": {
+     "at": [
+      27.59,
+      47.16
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-army",
+     "type": "sail",
+     "path": [
+      [
+       28.98,
+       41.01
+      ],
+      [
+       29.5,
+       42.2
+      ],
+      [
+       27.92,
+       43.2
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ot-danube",
+     "type": "attack",
+     "path": [
+      [
+       26.64,
+       44.09
+      ],
+      [
+       26.5,
+       43.9
+      ],
+      [
+       25.97,
+       43.9
+      ]
+     ]
+    },
+    {
+     "unit": "ru-danube",
+     "type": "retreat",
+     "path": [
+      [
+       27.45,
+       44.25
+      ],
+      [
+       26.1,
+       44.43
+      ],
+      [
+       27.18,
+       45.7
+      ],
+      [
+       27.59,
+       47.16
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1854,
+    "month": 6,
+    "end": {
+     "year": 1854,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     27.0,
+     44.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "Second French Empire",
+     "wikidata": "Q71092",
+     "show": true
+    },
+    {
+     "name": "Omar Pasha",
+     "wikidata": "Q560045",
+     "role": "took Giurgiu"
+    }
+   ],
+   "features": {
+    "principalities-area": {
+     "active": false
+    },
+    "giurgiu": {
+     "active": true
+    },
+    "varna-city": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "bomarsund",
+   "title": "Bomarsund and the Baltic",
+   "time": "August 1854",
+   "narrative": "An Anglo-French fleet entered the Baltic in April 1854 and returned in August, the largest force assembled since the Napoleonic Wars. Its commanders, Napier and Parseval-Deschenes, judged the Sveaborg fortress too well defended to engage and kept mostly to blockading trade, but a Franco-British force captured and destroyed the Russian fortress of Bomarsund on the Aland Islands. The Baltic operations were chiefly meant to pin down the Russian army guarding the capital and to choke seaborne trade, and in that they succeeded.",
+   "positions": {
+    "bal-fleet": {
+     "at": [
+      20.238,
+      60.212
+     ]
+    }
+   },
+   "date": {
+    "year": 1854,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     22.0,
+     59.9
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Bomarsund",
+     "wikidata": "Q2091915",
+     "role": "allied capture",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "bomarsund-site": {
+     "active": true
+    },
+    "kronstadt": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "landing",
+   "title": "The landing in the Crimea",
+   "time": "September 1854",
+   "narrative": "After long preparation about 360 ships sailed for the Crimea in seven columns, each steamer towing two sailing vessels. The fleet anchored off Yevpatoria on 13 September, and the town surrendered. The troops then landed on the sandy beaches of Kalamita Bay on 14 September, where the Russians, expecting a landing at Katcha, were taken by surprise. Landing the stores, horses and guns took another four days. The Russian fleet declined to engage and kept to Sevastopol as a fleet in being.",
+   "positions": {
+    "al-army": {
+     "at": [
+      33.6,
+      45.03
+     ]
+    },
+    "al-fleet": {
+     "at": [
+      33.45,
+      45.05
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-army",
+     "type": "sail",
+     "path": [
+      [
+       27.92,
+       43.2
+      ],
+      [
+       30.5,
+       44.2
+      ],
+      [
+       32.2,
+       44.9
+      ],
+      [
+       33.3,
+       45.1
+      ],
+      [
+       33.6,
+       45.03
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "al-fleet",
+     "type": "sail",
+     "path": [
+      [
+       30.5,
+       44.3
+      ],
+      [
+       31.8,
+       44.9
+      ],
+      [
+       33.0,
+       45.1
+      ],
+      [
+       33.45,
+       45.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1854,
+    "month": 9,
+    "end": {
+     "year": 1854,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     33.0,
+     45.0
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "Second French Empire",
+     "wikidata": "Q71092",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-crimea": {
+     "active": true,
+     "line": [
+      [
+       27.92,
+       43.2
+      ],
+      [
+       28.7704,
+       43.5398
+      ],
+      [
+       29.6304,
+       43.8731
+      ],
+      [
+       30.5,
+       44.2
+      ],
+      [
+       31.3449,
+       44.5532
+      ],
+      [
+       32.2,
+       44.9
+      ],
+      [
+       33.3,
+       45.1
+      ],
+      [
+       33.6,
+       45.03
+      ]
+     ]
+    },
+    "yevpatoria": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "alma",
+   "title": "The Alma",
+   "time": "20 September 1854",
+   "narrative": "Marching south, the Allies met the Russian army on the heights above the River Alma. After about three hours the frontal attack drove the Russians from their dug-in positions. The war's overview article puts the losses at 3,300 Allied and 6,000 Russian; the battle's own article gives 4,103 and about 5,700. The Allies did not pursue, one of the war's many strategic errors, and the Russians themselves noted that had the Allies pressed south that day they would easily have taken Sevastopol.",
+   "positions": {
+    "al-army": {
+     "at": [
+      33.6,
+      44.8
+     ]
+    },
+    "ru-crimea": {
+     "at": [
+      33.72,
+      44.82
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-army",
+     "type": "advance",
+     "path": [
+      [
+       33.6,
+       45.03
+      ],
+      [
+       33.62,
+       44.93
+      ],
+      [
+       33.6,
+       44.8
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1854,
+    "month": 9,
+    "end": {
+     "year": 1854,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     33.5,
+     44.9
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Alma",
+     "wikidata": "Q913604",
+     "role": "Allied victory",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-alma": {
+     "active": true,
+     "line": [
+      [
+       33.6,
+       45.03
+      ],
+      [
+       33.62,
+       44.93
+      ],
+      [
+       33.669,
+       44.831
+      ]
+     ]
+    },
+    "alma-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "siege-begins",
+   "title": "Balaclava and Inkerman",
+   "time": "October-November 1854",
+   "narrative": "Judging the north side too strongly held, the commanders marched the army round to the south of Sevastopol, with the British basing themselves at Balaclava and the French at Kamiesch. The first bombardment opened on 17 October with 126 guns, but the Russians soon outgunned the Allies. A Russian counterattack on the Balaclava base on 25 October was repulsed, as was a second at Inkerman on 5 November. The front settled into the long siege.",
+   "positions": {
+    "al-army": {
+     "at": [
+      33.55,
+      44.55
+     ]
+    },
+    "ru-crimea": {
+     "at": [
+      33.64,
+      44.62
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-army",
+     "type": "march",
+     "path": [
+      [
+       33.6,
+       44.8
+      ],
+      [
+       33.66,
+       44.64
+      ],
+      [
+       33.65,
+       44.56
+      ],
+      [
+       33.55,
+       44.55
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ru-crimea",
+     "type": "advance",
+     "path": [
+      [
+       33.72,
+       44.82
+      ],
+      [
+       33.64,
+       44.62
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1854,
+    "month": 10,
+    "end": {
+     "year": 1854,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     33.58,
+     44.6
+    ],
+    "zoom": 10.0
+   },
+   "entities": [
+    {
+     "name": "Siege of Sevastopol",
+     "wikidata": "Q815216",
+     "role": "siege opens",
+     "show": true
+    },
+    {
+     "name": "Battle of Balaclava",
+     "wikidata": "Q464512",
+     "role": "Russian counterattack",
+     "show": true
+    },
+    {
+     "name": "Battle of Inkerman",
+     "wikidata": "Q770536",
+     "role": "Russian defeat",
+     "show": true
+    },
+    {
+     "name": "FitzRoy Somerset, 1st Baron Raglan",
+     "wikidata": "Q335138",
+     "role": "British commander"
+    }
+   ],
+   "features": {
+    "r-flank": {
+     "active": true,
+     "line": [
+      [
+       33.669,
+       44.831
+      ],
+      [
+       33.66,
+       44.64
+      ],
+      [
+       33.65,
+       44.55
+      ],
+      [
+       33.598,
+       44.505
+      ]
+     ]
+    },
+    "siege-lines": {
+     "active": true
+    },
+    "balaclava-site": {
+     "active": true
+    },
+    "inkerman-site": {
+     "active": true
+    },
+    "sevastopol": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "winter",
+   "title": "A winter of mud and sickness",
+   "time": "November 1854-March 1855",
+   "narrative": "On 14 November the Balaklava Storm sank some thirty Allied transports, among them one carrying winter clothing. The road from the coast dissolved into a quagmire, a tramway and a telegraph were ordered but long delayed, and the troops suffered badly from cold and sickness. In February 1855 the Russians attacked the Allied base at Eupatoria and were beaten; Nicholas I, sick and remorseful, caught pneumonia and died on 2 March.",
+   "date": {
+    "year": 1854,
+    "month": 11,
+    "end": {
+     "year": 1855,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     33.58,
+     44.6
+    ],
+    "zoom": 10.0
+   },
+   "entities": [
+    {
+     "name": "Nicholas I of Russia",
+     "wikidata": "Q130734",
+     "role": "died 2 March 1855"
+    }
+   ],
+   "features": {
+    "eupatoria-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "azov-kerch",
+   "title": "Kerch and the Sea of Azov",
+   "time": "May-September 1855",
+   "narrative": "To open another front and cut Russian supplies to Sevastopol, 60 ships carrying 7,000 French, 5,000 Ottoman and 3,000 British troops set off for Kerch on 24 May 1855, and the landings succeeded. Anglo-French warships passed the Kerch Strait and struck at Russian posts along the Sea of Azov. At Taganrog, the main hub near Rostov, the governor refused to surrender; the town was shelled and a landing was thrown back by Don Cossacks. A gunboat grounded there in July was captured and blown up, and the squadron left the gulf on 2 September.",
+   "positions": {
+    "az-squadron": {
+     "at": [
+      36.6,
+      45.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "az-squadron",
+     "type": "sail",
+     "path": [
+      [
+       33.43,
+       44.58
+      ],
+      [
+       34.0,
+       44.3
+      ],
+      [
+       35.4,
+       44.7
+      ],
+      [
+       36.6,
+       45.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1855,
+    "month": 5,
+    "end": {
+     "year": 1855,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     36.5,
+     45.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "Second French Empire",
+     "wikidata": "Q71092",
+     "show": true
+    }
+   ],
+   "features": {
+    "kerch": {
+     "active": true
+    },
+    "taganrog": {
+     "active": true
+    },
+    "r-azov": {
+     "active": true,
+     "line": [
+      [
+       36.6,
+       45.3
+      ],
+      [
+       36.9472,
+       45.7505
+      ],
+      [
+       37.3,
+       46.2
+      ],
+      [
+       37.8459,
+       46.6013
+      ],
+      [
+       38.4,
+       47.0
+      ],
+      [
+       38.9,
+       47.21
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sevastopol-falls",
+   "title": "The fall of Sevastopol",
+   "time": "June-September 1855",
+   "narrative": "The first general assault, on 18 June, failed with heavy losses; Raglan died on 28 June and Nakhimov fell on 30 June. In August the Russians struck at the Allied flank on the Chernaya and were beaten by French, Sardinian and Ottoman troops. After a sixth bombardment the French took the Malakoff on 8 September, while the British assault on the Redan remains disputed. The Russians blew up their magazines and withdrew north, and the city fell on 9 September, after a siege the main account counts at 337 days.",
+   "positions": {
+    "ru-crimea": {
+     "at": [
+      33.68,
+      44.565
+     ]
+    },
+    "al-army": {
+     "at": [
+      33.58,
+      44.57
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-crimea",
+     "type": "attack",
+     "path": [
+      [
+       33.64,
+       44.62
+      ],
+      [
+       33.68,
+       44.565
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1855,
+    "month": 6,
+    "end": {
+     "year": 1855,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     33.65,
+     44.58
+    ],
+    "zoom": 10.2
+   },
+   "entities": [
+    {
+     "name": "Battle of the Chernaya",
+     "wikidata": "Q2342758",
+     "role": "Russian defeat",
+     "show": true
+    },
+    {
+     "name": "Siege of Sevastopol",
+     "wikidata": "Q815216",
+     "role": "Allied capture",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Sardinia",
+     "wikidata": "Q2577303",
+     "role": "sent troops",
+     "show": true
+    }
+   ],
+   "features": {
+    "chernaya-site": {
+     "active": true
+    },
+    "sevastopol": {
+     "state": "captured",
+     "by": "al"
+    }
+   }
+  },
+  {
+   "id": "sveaborg-kinburn",
+   "title": "Sveaborg and Kinburn",
+   "time": "August-October 1855",
+   "narrative": "In August 1855 the Allied Baltic fleet bombarded Sveaborg for two days with more than 1,000 guns, firing over 20,000 shells, but did not defeat the Russian batteries. A great flotilla of more than 350 gunboats and mortar vessels, the Great Armament, was built for 1856 but never struck. In the Black Sea, the Allies attacked Kinburn in the Dnieper estuary on 17 October, in the first use of ironclad ships in naval warfare.",
+   "positions": {
+    "bal-fleet": {
+     "at": [
+      24.99,
+      60.145
+     ]
+    },
+    "al-fleet": {
+     "at": [
+      31.7,
+      46.45
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bal-fleet",
+     "type": "sail",
+     "path": [
+      [
+       20.238,
+       60.212
+      ],
+      [
+       21.5,
+       59.8
+      ],
+      [
+       24.99,
+       60.145
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "al-fleet",
+     "type": "sail",
+     "path": [
+      [
+       33.45,
+       45.05
+      ],
+      [
+       32.6,
+       45.4
+      ],
+      [
+       32.0,
+       45.6
+      ],
+      [
+       31.7,
+       46.45
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1855,
+    "month": 8,
+    "end": {
+     "year": 1855,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     27.0,
+     53.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "Second French Empire",
+     "wikidata": "Q71092",
+     "show": true
+    }
+   ],
+   "features": {
+    "kinburn": {
+     "active": true
+    },
+    "sveaborg": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "kars",
+   "title": "Kars and the Georgian coast",
+   "time": "September-December 1855",
+   "narrative": "In the Caucasus the Russians under Muravyov had been blockading Kars since the early summer, expecting to starve it. News of Sevastopol's fall led him to try a direct assault on 29 September, which failed with some 8,000 Russian losses, and the blockade resumed. Omar Pasha meanwhile landed at Batum and Sukhum Kale in September, crossed the Ingur on 7 November and then stalled in rain and mud. Kars surrendered on 28 November, and Omar fell back to the Ingur.",
+   "positions": {
+    "ru-cauc": {
+     "at": [
+      42.98,
+      40.57
+     ]
+    },
+    "omar-geo": {
+     "at": [
+      41.58,
+      42.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-cauc",
+     "type": "advance",
+     "path": [
+      [
+       43.84,
+       40.79
+      ],
+      [
+       43.45,
+       40.7
+      ],
+      [
+       42.98,
+       40.57
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "omar-geo",
+     "type": "march",
+     "path": [
+      [
+       41.02,
+       43.0
+      ],
+      [
+       41.58,
+       42.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1855,
+    "month": 9,
+    "end": {
+     "year": 1855,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     42.0,
+     41.9
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "took Kars",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "Nikolay Muravyov-Karsky",
+     "wikidata": "Q715262",
+     "role": "Russian commander"
+    }
+   ],
+   "features": {
+    "kars-city": {
+     "state": "captured",
+     "by": "ru"
+    },
+    "batum": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "peace",
+   "title": "The Treaty of Paris",
+   "time": "February-March 1856",
+   "narrative": "Diplomatically isolated and facing the prospect of invasion from the west, Russia sought peace, and France and Austria also wanted the war to end. Talks in Paris from February 1856 went surprisingly easily, since France had no special interests in the Black Sea and did not back harsh British and Austrian terms. The Treaty of Paris, signed on 30 March, returned Kars to the Ottomans and Sevastopol and the other Allied conquests to Russia. Russia gave up Southern Bessarabia and the Danube mouths, and both Tsar and Sultan agreed to keep no naval arsenal on the Black Sea. The Principalities passed nominally to the Ottomans but in practice became independent.",
+   "date": {
+    "year": 1856,
+    "month": 2,
+    "end": {
+     "year": 1856,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     28.0,
+     44.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Treaty of Paris (1856)",
+     "wikidata": "Q319260",
+     "role": "ended the war",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "bessarabia": {
+     "active": true
+    },
+    "kars-city": {
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

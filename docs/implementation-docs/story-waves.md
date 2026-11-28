@@ -3,7 +3,7 @@
 How to write map stories by the dozen or the hundred with agents, what the 2026-11 waves taught, and
 the tools that came out of them. The single-story how-to is [Authoring map stories](map-story-authoring.md).
 
-> **Audience:** operators, developers · **Read time:** 9 minutes · **Last reviewed:** 2026-11-28 ·
+> **Audience:** operators, developers · **Read time:** 11 minutes · **Last reviewed:** 2026-11-29 ·
 > **Code:** `pipeline/map_stories/{catalogue,brief,hints,layer,wide}.py`, `scripts/story-wave-stats.py`,
 > `.claude/agents/{wide-story,battle,chronicle}-*.md`
 
@@ -20,15 +20,18 @@ flowchart TB
     I --> W
     W --> R["reviewer: check, digest, hints, sources, preview"]
     R -->|REDO once| W
-    R -->|PASS or FIXED| L["layer: key steps to a chronicle"]
+    R -->|PASS or FIXED| F["fact-check: one Opus agent per story"]
+    F --> L["layer: key steps to a chronicle"]
     L --> S["sync, MapStoryWarningsTest, story-wave-stats, commit"]
 ```
 
 ## What a story costs
 
 Billed tokens per story (author plus reviewer), from the agents' own transcripts. About 90% of billed
-tokens are cache reads, which cost a tenth of an input token, so the dollar column (Sonnet list
-prices) is the fairer comparison.
+tokens are cache reads, which cost a twentieth of an input token, so the dollar column is the fairer
+comparison. It was priced at the old Sonnet 4.6 rate ($3/$15 per million); `story-wave-stats` now
+prices each message at its own model's list rate, which puts Sonnet 5.5 a third lower. Wave 4's
+figures are under [The fact-check](#the-fact-check).
 
 | Agent | Wave 2, 2026-11-28 (n) | Billed per agent | $ per agent | Pilot with the new tools (n) | Billed | $ |
 |---|---|---|---|---|---|---|
@@ -53,6 +56,7 @@ author). Its reviewers cost more because they now must read the sources (see bel
 | Research took about 9 calls, plus psql and `places` | 8.8 `research` calls per wide author | `brief`: overview, lead and every linked subject checked in one call |
 | Keying a layer was agent work | 18 agents, 4.3M | `layer`: deterministic, with a coverage floor |
 | Reviewers are cheap and catch a third | 6% of spend; 21 of 62 items corrected | kept, and made to read sources |
+| Reviewers miss facts | independent checks found errors in 11 of 11 passed stories | a fact-check agent per story |
 
 ## What reviewers kept fixing
 
@@ -68,6 +72,33 @@ author). Its reviewers cost more because they now must read the sources (see bel
 | A thin chronicle layer | da Gama keyed 1 of 16 steps | `layer` THIN below 30% |
 | Helper scripts colliding | two agents wrote the same `gen.py` | helper files named after the slug, in the agent's own folder |
 | A miscounted tally | the `fbf13d1` message (50/19 for 41/21) | `scripts/story-wave-stats.py` tallies the verdicts |
+
+## The fact-check
+
+The reviewer checks structure and lint; it is not a fact check. On 2026-11-28 independent agents
+re-read eleven passed stories (five sensitive, six picked at random) against the same cached
+articles and found material errors in every one. From wave 4 on, every story gets a third agent
+after review: Opus, one story each, told the reviewer passed it and that earlier checks still found
+errors, with the reviewer's tools and rebuild flow. It fixes in place and returns counts.
+
+| Wave 4 (109 stories) | Found | Per story | Example |
+|---|---|---|---|
+| Wrong fact: date, number, place or actor | 777 | 7.1 | Bosworth: "Northumberland's signal goes unanswered"; he received Richard's signal and ignored it |
+| Claim the article does not make | 997 | 9.1 | the opium ban of 1729 "weakly enforced" |
+| Unattributed figure, loaded wording | 404 | 3.7 | "Callaghan meant to cross the T", which the source hedges |
+| Wrong link | 75 | 0.7 | Senegal, Eritrea, Indonesia: modern states for Earhart's 1937 stops |
+| Geometry | 807 | 7.4 | Assyria's Nile 90 km off the river; Motecuhzoma's death 72 km from Tenochtitlan |
+
+Inverted facts were the most common serious kind: which side silenced which guns at New Orleans,
+who had the cover at Shiloh, Rome's allies "kept in the field" after Cannae. Every story came back
+FIXED, none CONCERN.
+
+| Wave 4 cost (Opus 5.5 and Sonnet 5.5 list prices) | Billed per agent | $ per story | $ total |
+|---|---|---|---|
+| author + reviewer (Sonnet) | 0.74–0.95M + 0.19–0.25M | 0.57 | 62 |
+| fact-check (Opus, 43 turns) | 5.45M | 3.22 | 351 |
+
+The 204 stories of waves 1–3 outside the sample had only the reviewer.
 
 ## The tools
 
@@ -100,13 +131,14 @@ instead of from memory. It was built on 2026-11-28 in four passes:
 
 | Status | Rows | Meaning |
 |---|---|---|
-| `todo` | 718 (462 wide, 256 battles) | Ready for a wave |
+| `todo` | 531 (305 wide, 226 battles) on 2026-11-29 | Ready for a wave |
+| `done:<slug>` | 215 | Has a story; set after waves 3 and 4 (`emit` only takes `todo`) |
 | `weak:<reason>` | 550 | Mappable but thin, very broad, or overlapping another row; a wave takes them last, or merges them |
 | `dropped:<reason>` | 365 | Not a map story: a modern state, a concept, a single site, a person with no journey |
 | `blocked:<reason>` | 184 | A thin article (153), before the timeline (30), no article (1) |
 
-The 718 `todo` rows cost about 620M billed tokens at the pilot rate (roughly $640 at Sonnet list
-prices); the 238 tier-A rows cost about 220M. Battles never went through triage: they come from the
+At wave 4's rates the 531 `todo` rows cost about $300 to write and review and $1,700 more to
+fact-check. Battles never went through triage: they come from the
 battle queue, which was already vetted. Triage worked from the agents' own knowledge, so it is a
 first pass: the `weak` rows are where the next few hundred stories come from.
 
@@ -122,13 +154,14 @@ that the Q-id is the story's anchor, and the author leaves that entity's descrip
 2. **Anchor.** Rows with `in_db n` need their subject imported (`import-slice`, then
    `python -m pipeline.bulk run <id>`) or an in-atlas anchor: a voyage hangs on its leader (as Magellan's
    does), a cartel on its head, a prehistoric movement on the culture it starts from.
-3. **Write and review.** A workflow `pipeline()` per item: author → reviewer, one redo on REDO, at most
-   about 400 items per workflow (each item is two agents; the cap is 1,000). Stage the files by name.
+3. **Write, review, check.** A workflow `pipeline()` per item: author → reviewer, one redo on REDO,
+   then the fact-check; at most about 300 items per workflow (each item is three agents; the cap is
+   1,000). Stage the files by name.
 4. **Layer.** `layer <json> --chronicle <slug>` for stories that tell part of a survey chronicle;
    attach only when the coverage is OK, and let the orchestrator paste `CHRONICLE_ENTRIES`.
 5. **Land.** `map-stories:sync`, `entities:sync-descriptions`, then
-   `php artisan test --filter MapStoryWarningsTest`, `scripts/story-wave-stats.py` on the run, and a
-   commit message that quotes its tally.
+   `php artisan test --filter MapStoryWarningsTest`, `scripts/story-wave-stats.py` on the run, the
+   rows set to `done:<slug>` in `catalogue.tsv`, and a commit message that quotes its tally.
 
 ## Limits
 

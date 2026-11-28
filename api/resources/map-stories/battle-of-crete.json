@@ -1,0 +1,2519 @@
+{
+ "schema": 3,
+ "slug": "battle-of-crete",
+ "kind": "campaign",
+ "entity": {
+  "name": "Battle of Crete",
+  "wikidata": "Q153316"
+ },
+ "title": "The Battle of Crete, May 1941",
+ "date_label": "20 May – 1 June 1941",
+ "year": 1941,
+ "period": {
+  "start": {
+   "year": 1941,
+   "month": 5
+  },
+  "end": {
+   "year": 1941,
+   "month": 6
+  }
+ },
+ "camera": {
+  "center": [
+   24.8,
+   36.0
+  ],
+  "zoom": 6.4
+ },
+ "intro": "In May 1941, soon after taking mainland Greece, Germany tried to capture an island from the air. Operation Mercury sent parachutists and glider troops from airfields near Athens against Crete, defended by about 42,000 British, Commonwealth and Greek troops, with Cretan civilians. The first day went badly for the attackers, who lost heavily at Maleme, Chania, Rethymno and Heraklion. Then a misread situation on Hill 107 let them seize Maleme airfield and bring in mountain troops. The Royal Navy stopped a sea landing but lost many ships to air attack. Within a week the defenders were retreating to Sfakia, and by 1 June the island was lost.",
+ "outcome": "Germany took Crete at heavy cost; the Royal Navy evacuated about 18,600 of the 32,000 British and Commonwealth troops from Heraklion and Sfakia, and the rest surrendered or joined the Cretan resistance.",
+ "uncertainty": "The air approach lines, the retreat road to Sfakia, the evacuation sea lanes and the German-held areas are reconstructions, not traced by sources; unit positions are approximate. Casualty and strength figures differ between sources: German losses are estimated at anything from about 5,900 to 7,000, and the Wikipedia article gives ranges for the Greek forces. Who was to blame for the loss of Maleme is disputed; Brigadiers Hargest and Vasey and Lieutenant-Colonel Cremor criticised Freyberg. Sitia is drawn as Italian-held from the landing on 28 May.",
+ "legend": [
+  {
+   "swatch": "#dc2626",
+   "label": "German advance or airlift",
+   "style": "line"
+  },
+  {
+   "swatch": "#2563eb",
+   "label": "Allied retreat and evacuation (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Fighting or German-held area",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Crete — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ger",
+   "name": "Germany",
+   "color": "#dc2626",
+   "polity": {
+    "name": "Nazi Germany",
+    "wikidata": "Q7318"
+   }
+  },
+  {
+   "id": "allied",
+   "name": "Allied defenders",
+   "color": "#2563eb",
+   "polity": {
+    "name": "United Kingdom",
+    "wikidata": "Q145"
+   }
+  },
+  {
+   "id": "ita",
+   "name": "Italy",
+   "color": "#16a34a",
+   "polity": {
+    "name": "Kingdom of Italy",
+    "wikidata": "Q172579"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "ger-west",
+   "side": "ger",
+   "kind": "army",
+   "label": "German paratroopers, Maleme and Chania"
+  },
+  {
+   "id": "ger-reth",
+   "side": "ger",
+   "kind": "army",
+   "label": "German paratroopers, Rethymno"
+  },
+  {
+   "id": "ger-her",
+   "side": "ger",
+   "kind": "army",
+   "label": "German paratroopers, Heraklion"
+  },
+  {
+   "id": "ger-mtn",
+   "side": "ger",
+   "kind": "army",
+   "label": "German mountain troops"
+  },
+  {
+   "id": "convoy",
+   "side": "ger",
+   "kind": "fleet",
+   "label": "Caique convoy"
+  },
+  {
+   "id": "nz-west",
+   "side": "allied",
+   "kind": "army",
+   "label": "New Zealand and Australian troops"
+  },
+  {
+   "id": "all-reth",
+   "side": "allied",
+   "kind": "army",
+   "label": "Rethymno garrison"
+  },
+  {
+   "id": "all-her",
+   "side": "allied",
+   "kind": "army",
+   "label": "Heraklion garrison"
+  },
+  {
+   "id": "rn-force",
+   "side": "allied",
+   "kind": "fleet",
+   "label": "Royal Navy squadron"
+  },
+  {
+   "id": "rn-evac",
+   "side": "allied",
+   "kind": "fleet",
+   "label": "Royal Navy evacuation ships"
+  },
+  {
+   "id": "ital",
+   "side": "ita",
+   "kind": "army",
+   "label": "Italian landing force"
+  }
+ ],
+ "features": [
+  {
+   "id": "maleme",
+   "kind": "town",
+   "label": "Maleme",
+   "at": [
+    23.847,
+    35.522
+   ],
+   "active": false,
+   "entity": {
+    "name": "Maleme"
+   }
+  },
+  {
+   "id": "chania",
+   "kind": "port",
+   "label": "Chania",
+   "at": [
+    24.019,
+    35.512
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chania"
+   }
+  },
+  {
+   "id": "rethymno",
+   "kind": "port",
+   "label": "Rethymno",
+   "at": [
+    24.474,
+    35.368
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rethymno"
+   }
+  },
+  {
+   "id": "heraklion",
+   "kind": "port",
+   "label": "Heraklion",
+   "at": [
+    25.133,
+    35.339
+   ],
+   "active": false,
+   "entity": {
+    "name": "Heraklion"
+   }
+  },
+  {
+   "id": "sfakia",
+   "kind": "port",
+   "label": "Sfakia",
+   "at": [
+    24.136,
+    35.201
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sfakia"
+   }
+  },
+  {
+   "id": "sitia",
+   "kind": "port",
+   "label": "Sitia",
+   "at": [
+    26.112,
+    35.212
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sitia"
+   }
+  },
+  {
+   "id": "kastelli",
+   "kind": "town",
+   "label": "Kastelli",
+   "at": [
+    23.659,
+    35.493
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kastelli"
+   }
+  },
+  {
+   "id": "alikianos",
+   "kind": "site",
+   "label": "Alikianos",
+   "at": [
+    23.91,
+    35.454
+   ],
+   "active": false,
+   "entity": {
+    "name": "Alikianos"
+   }
+  },
+  {
+   "id": "souda",
+   "kind": "port",
+   "label": "Souda Bay",
+   "at": [
+    24.096,
+    35.496
+   ],
+   "active": false,
+   "entity": {
+    "name": "Souda Bay"
+   }
+  },
+  {
+   "id": "air-west",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Airlift to Maleme (reconstructed)",
+   "line": [
+    [
+     23.72,
+     37.95
+    ],
+    [
+     23.7656,
+     37.6375
+    ],
+    [
+     23.8107,
+     37.325
+    ],
+    [
+     23.8556,
+     37.0125
+    ],
+    [
+     23.9,
+     36.7
+    ],
+    [
+     23.8832,
+     36.4
+    ],
+    [
+     23.8665,
+     36.1
+    ],
+    [
+     23.85,
+     35.8
+    ],
+    [
+     23.847,
+     35.522
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "air-reth",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Airlift to Rethymno (reconstructed)",
+   "line": [
+    [
+     22.95,
+     37.9
+    ],
+    [
+     23.1145,
+     37.6003
+    ],
+    [
+     23.2776,
+     37.3004
+    ],
+    [
+     23.4394,
+     37.0003
+    ],
+    [
+     23.6,
+     36.7
+    ],
+    [
+     23.8017,
+     36.4755
+    ],
+    [
+     24.0023,
+     36.2507
+    ],
+    [
+     24.2017,
+     36.0255
+    ],
+    [
+     24.4,
+     35.8
+    ],
+    [
+     24.4371,
+     35.584
+    ],
+    [
+     24.474,
+     35.368
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "air-her",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Airlift to Heraklion (reconstructed)",
+   "line": [
+    [
+     23.78,
+     38.1
+    ],
+    [
+     23.9869,
+     37.8407
+    ],
+    [
+     24.1923,
+     37.5811
+    ],
+    [
+     24.3962,
+     37.321
+    ],
+    [
+     24.5988,
+     37.0607
+    ],
+    [
+     24.8,
+     36.8
+    ],
+    [
+     24.9009,
+     36.4668
+    ],
+    [
+     25.0009,
+     36.1334
+    ],
+    [
+     25.1,
+     35.8
+    ],
+    [
+     25.1165,
+     35.5695
+    ],
+    [
+     25.133,
+     35.339
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sea-lane",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Caique convoy and Force D (reconstructed)",
+   "line": [
+    [
+     23.7,
+     37.1
+    ],
+    [
+     23.6,
+     36.6
+    ],
+    [
+     23.8,
+     35.95
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "retreat-road",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Retreat to Sfakia (reconstructed)",
+   "line": [
+    [
+     24.019,
+     35.512
+    ],
+    [
+     24.096,
+     35.496
+    ],
+    [
+     24.124,
+     35.432
+    ],
+    [
+     24.153,
+     35.401
+    ],
+    [
+     24.2,
+     35.372
+    ],
+    [
+     24.186,
+     35.297
+    ],
+    [
+     24.17,
+     35.254
+    ],
+    [
+     24.136,
+     35.201
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sea-her",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Heraklion evacuation lane (reconstructed)",
+   "line": [
+    [
+     25.133,
+     35.339
+    ],
+    [
+     25.4,
+     35.7
+    ],
+    [
+     26.1519,
+     35.5023
+    ],
+    [
+     26.9,
+     35.3
+    ],
+    [
+     27.3723,
+     34.8018
+    ],
+    [
+     27.8389,
+     34.3018
+    ],
+    [
+     28.3,
+     33.8
+    ],
+    [
+     28.7088,
+     33.1519
+    ],
+    [
+     29.1116,
+     32.5025
+    ],
+    [
+     29.5086,
+     31.8519
+    ],
+    [
+     29.9,
+     31.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sea-sf",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Sfakia evacuation lane (reconstructed)",
+   "line": [
+    [
+     24.136,
+     35.201
+    ],
+    [
+     24.14,
+     34.9
+    ],
+    [
+     24.8245,
+     34.3519
+    ],
+    [
+     25.5,
+     33.8
+    ],
+    [
+     26.2748,
+     33.338
+    ],
+    [
+     27.0415,
+     32.8713
+    ],
+    [
+     27.8,
+     32.4
+    ],
+    [
+     28.5061,
+     32.0038
+    ],
+    [
+     29.206,
+     31.6038
+    ],
+    [
+     29.9,
+     31.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hold-west",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Fighting at Maleme and Chania (approximate)",
+   "area": [
+    [
+     23.9739,
+     35.5329
+    ],
+    [
+     23.9959,
+     35.522
+    ],
+    [
+     24.0071,
+     35.4961
+    ],
+    [
+     23.9925,
+     35.4712
+    ],
+    [
+     23.9693,
+     35.4624
+    ],
+    [
+     23.828,
+     35.4895
+    ],
+    [
+     23.8142,
+     35.4979
+    ],
+    [
+     23.8033,
+     35.5168
+    ],
+    [
+     23.8116,
+     35.5435
+    ],
+    [
+     23.8406,
+     35.5576
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ger"
+  },
+  {
+   "id": "reth-front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Rethymno airstrip fighting",
+   "area": [
+    [
+     24.5,
+     35.397
+    ],
+    [
+     24.5184,
+     35.3924
+    ],
+    [
+     24.5306,
+     35.3803
+    ],
+    [
+     24.5306,
+     35.3597
+    ],
+    [
+     24.5184,
+     35.3476
+    ],
+    [
+     24.5,
+     35.343
+    ],
+    [
+     24.45,
+     35.343
+    ],
+    [
+     24.4316,
+     35.3476
+    ],
+    [
+     24.4225,
+     35.355
+    ],
+    [
+     24.4175,
+     35.3753
+    ],
+    [
+     24.4316,
+     35.3924
+    ],
+    [
+     24.45,
+     35.397
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ger"
+  },
+  {
+   "id": "her-front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Heraklion fighting",
+   "area": [
+    [
+     25.17,
+     35.367
+    ],
+    [
+     25.1884,
+     35.3624
+    ],
+    [
+     25.2024,
+     35.3453
+    ],
+    [
+     25.1975,
+     35.325
+    ],
+    [
+     25.1826,
+     35.3151
+    ],
+    [
+     25.0936,
+     35.3135
+    ],
+    [
+     25.0766,
+     35.3209
+    ],
+    [
+     25.0695,
+     35.3297
+    ],
+    [
+     25.0694,
+     35.3503
+    ],
+    [
+     25.0873,
+     35.3649
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ger"
+  },
+  {
+   "id": "occupied",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Axis-held Crete after 1 June (approximate)",
+   "area": [
+    [
+     24.5102,
+     35.0285
+    ],
+    [
+     23.5477,
+     35.2421
+    ],
+    [
+     23.5254,
+     35.2617
+    ],
+    [
+     23.5118,
+     35.3
+    ],
+    [
+     23.5116,
+     35.55
+    ],
+    [
+     23.5274,
+     35.5911
+    ],
+    [
+     23.5532,
+     35.611
+    ],
+    [
+     23.6044,
+     35.6219
+    ],
+    [
+     24.7171,
+     35.5706
+    ],
+    [
+     26.2183,
+     35.3204
+    ],
+    [
+     26.2642,
+     35.2993
+    ],
+    [
+     26.2872,
+     35.2605
+    ],
+    [
+     26.2694,
+     35.2057
+    ],
+    [
+     26.2087,
+     35.1784
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ger"
+  }
+ ],
+ "steps": [
+  {
+   "id": "garrison",
+   "title": "An island held after Greece",
+   "time": "May 1941",
+   "narrative": "After the fall of mainland Greece in April, about 42,000 British, Commonwealth and Greek troops, many of them evacuated without their heavy equipment, were gathered on Crete under the New Zealander Bernard Freyberg. Decrypted German signals revealed the plan, with landings near Maleme and Chania, Rethymno and Heraklion, though Freyberg also expected a landing from the sea and kept men on the coast. The defenders held the airfields at Maleme and Heraklion, the landing strip at Rethymno and the town of Chania. Around Athens the German 11th Air Corps under Kurt Student prepared to take the island by parachute and glider.",
+   "positions": {
+    "nz-west": {
+     "at": [
+      23.847,
+      35.522
+     ]
+    },
+    "all-reth": {
+     "at": [
+      24.474,
+      35.368
+     ]
+    },
+    "all-her": {
+     "at": [
+      25.133,
+      35.339
+     ]
+    },
+    "ger-west": {
+     "at": [
+      23.72,
+      37.95
+     ]
+    },
+    "ger-reth": {
+     "at": [
+      22.95,
+      37.9
+     ]
+    },
+    "ger-her": {
+     "at": [
+      23.78,
+      38.1
+     ]
+    },
+    "ger-mtn": {
+     "at": [
+      23.85,
+      35.8
+     ],
+     "state": "hidden"
+    },
+    "convoy": {
+     "at": [
+      23.7,
+      37.1
+     ],
+     "state": "hidden"
+    },
+    "rn-force": {
+     "at": [
+      24.4,
+      36.9
+     ],
+     "state": "hidden"
+    },
+    "ital": {
+     "at": [
+      28.22,
+      36.43
+     ],
+     "state": "hidden"
+    },
+    "rn-evac": {
+     "at": [
+      25.133,
+      35.339
+     ],
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1941,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     24.8,
+     36.2
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "main defender",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Crete",
+     "wikidata": "Q34374",
+     "role": "the island"
+    },
+    {
+     "name": "Bernard Freyberg",
+     "wikidata": "Q334990",
+     "role": "Allied commander"
+    },
+    {
+     "name": "Kurt Student",
+     "wikidata": "Q76544",
+     "role": "German airborne commander"
+    }
+   ],
+   "features": {
+    "maleme": {
+     "active": true
+    },
+    "chania": {
+     "active": true
+    },
+    "rethymno": {
+     "active": true
+    },
+    "heraklion": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "west-drop",
+   "title": "Parachutes over Maleme and Chania",
+   "time": "20 May 1941, morning",
+   "narrative": "At eight in the morning transport aircraft dropped paratroopers and towed gliders around Maleme airfield and the Chania area. The New Zealand battalions holding the airfield and Greek troops near Chania met them with heavy fire; one German battalion lost 400 of its 600 men killed on the first day, and many gliders were hit by mortar fire as they landed. Some Germans came down wide, west of Maleme and in Prison Valley near Chania; they were contained, but the defenders had to turn to face them. At Kastelli Greek troops and armed civilians routed a detachment. Towards evening the Germans pushed the New Zealanders back from Hill 107, which overlooks the airfield.",
+   "positions": {
+    "ger-west": {
+     "at": [
+      23.88,
+      35.51
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ger-west",
+     "type": "spread",
+     "path": [
+      [
+       23.72,
+       37.95
+      ],
+      [
+       23.9,
+       36.7
+      ],
+      [
+       23.85,
+       35.8
+      ],
+      [
+       23.88,
+       35.51
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     23.9,
+     35.6
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "New Zealand",
+     "wikidata": "Q664",
+     "role": "defended Maleme"
+    },
+    {
+     "name": "Walter Koch",
+     "wikidata": "Q7965372",
+     "role": "led a glider battalion against Maleme"
+    }
+   ],
+   "features": {
+    "air-west": {
+     "active": true,
+     "line": [
+      [
+       23.72,
+       37.95
+      ],
+      [
+       23.7656,
+       37.6375
+      ],
+      [
+       23.8107,
+       37.325
+      ],
+      [
+       23.8556,
+       37.0125
+      ],
+      [
+       23.9,
+       36.7
+      ],
+      [
+       23.8832,
+       36.4
+      ],
+      [
+       23.8665,
+       36.1
+      ],
+      [
+       23.85,
+       35.8
+      ],
+      [
+       23.847,
+       35.522
+      ]
+     ]
+    },
+    "kastelli": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "east-drop",
+   "title": "Rethymno and Heraklion",
+   "time": "20 May 1941, afternoon",
+   "narrative": "In the afternoon a second wave of aircraft brought paratroopers to Rethymno at 16:15 and Heraklion at 17:30. The sector was held by the British 14th Brigade, the 2/4th Australian Battalion and Greek battalions, and at Heraklion the defenders were waiting. The Germans broke into Heraklion, taking the Greek barracks and the docks, but Greek counter-attacks won both back. At nightfall no German objective was secure. The plan to strike at four points for surprise, not at one in strength, seemed to have failed, though the Germans did not yet know why.",
+   "positions": {
+    "ger-reth": {
+     "at": [
+      24.5,
+      35.36
+     ]
+    },
+    "ger-her": {
+     "at": [
+      25.1,
+      35.33
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ger-reth",
+     "type": "spread",
+     "path": [
+      [
+       22.95,
+       37.9
+      ],
+      [
+       23.6,
+       36.7
+      ],
+      [
+       24.4,
+       35.8
+      ],
+      [
+       24.5,
+       35.36
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ger-her",
+     "type": "spread",
+     "path": [
+      [
+       23.78,
+       38.1
+      ],
+      [
+       24.8,
+       36.8
+      ],
+      [
+       25.1,
+       35.8
+      ],
+      [
+       25.1,
+       35.33
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     24.8,
+     35.5
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "show": true
+    },
+    {
+     "name": "Australia",
+     "wikidata": "Q408",
+     "role": "2/4th Battalion, Rethymno–Heraklion sector"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    }
+   ],
+   "features": {
+    "air-reth": {
+     "active": true,
+     "line": [
+      [
+       22.95,
+       37.9
+      ],
+      [
+       23.1145,
+       37.6003
+      ],
+      [
+       23.2776,
+       37.3004
+      ],
+      [
+       23.4394,
+       37.0003
+      ],
+      [
+       23.6,
+       36.7
+      ],
+      [
+       23.8017,
+       36.4755
+      ],
+      [
+       24.0023,
+       36.2507
+      ],
+      [
+       24.2017,
+       36.0255
+      ],
+      [
+       24.4,
+       35.8
+      ],
+      [
+       24.4371,
+       35.584
+      ],
+      [
+       24.474,
+       35.368
+      ]
+     ]
+    },
+    "air-her": {
+     "active": true,
+     "line": [
+      [
+       23.78,
+       38.1
+      ],
+      [
+       23.9869,
+       37.8407
+      ],
+      [
+       24.1923,
+       37.5811
+      ],
+      [
+       24.3962,
+       37.321
+      ],
+      [
+       24.5988,
+       37.0607
+      ],
+      [
+       24.8,
+       36.8
+      ],
+      [
+       24.9009,
+       36.4668
+      ],
+      [
+       25.0009,
+       36.1334
+      ],
+      [
+       25.1,
+       35.8
+      ],
+      [
+       25.1165,
+       35.5695
+      ],
+      [
+       25.133,
+       35.339
+      ]
+     ]
+    },
+    "reth-front": {
+     "active": true,
+     "area": [
+      [
+       24.5256,
+       35.313
+      ],
+      [
+       24.5088,
+       35.304
+      ],
+      [
+       24.4888,
+       35.3046
+      ],
+      [
+       24.3827,
+       35.357
+      ],
+      [
+       24.3677,
+       35.374
+      ],
+      [
+       24.3722,
+       35.3946
+      ],
+      [
+       24.3813,
+       35.4023
+      ],
+      [
+       24.4,
+       35.407
+      ],
+      [
+       24.55,
+       35.407
+      ],
+      [
+       24.5691,
+       35.402
+      ],
+      [
+       24.5812,
+       35.389
+      ],
+      [
+       24.5794,
+       35.3676
+      ]
+     ]
+    },
+    "her-front": {
+     "active": true,
+     "area": [
+      [
+       25.1338,
+       35.2955
+      ],
+      [
+       25.1091,
+       35.2945
+      ],
+      [
+       25.0333,
+       35.3167
+      ],
+      [
+       25.0181,
+       35.333
+      ],
+      [
+       25.0212,
+       35.3533
+      ],
+      [
+       25.0296,
+       35.3612
+      ],
+      [
+       25.0473,
+       35.3669
+      ],
+      [
+       25.1973,
+       35.3769
+      ],
+      [
+       25.2217,
+       35.3703
+      ],
+      [
+       25.233,
+       35.3515
+      ],
+      [
+       25.2244,
+       35.3318
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "maleme-falls",
+   "title": "Maleme airfield is lost",
+   "time": "21 May 1941",
+   "narrative": "During the night the 22nd New Zealand Battalion pulled back from Hill 107 after broken communications led its commander to think his western companies were overrun. Its westernmost company learned of this only in the morning and withdrew too, leaving the airfield undefended. In Athens Student decided to concentrate on Maleme, where most progress had been made, and Ju 52 transports began flying in units of the 5th Mountain Division while the Allies kept shelling the area. A counter-attack ordered for that night started hours late and failed in daylight under German air attack. Holding this one airstrip let the attackers reinforce the island.",
+   "positions": {
+    "nz-west": {
+     "at": [
+      23.98,
+      35.5
+     ]
+    },
+    "ger-mtn": {
+     "at": [
+      23.85,
+      35.515
+     ]
+    },
+    "ger-west": {
+     "at": [
+      23.9,
+      35.51
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nz-west",
+     "type": "retreat",
+     "path": [
+      [
+       23.847,
+       35.522
+      ],
+      [
+       23.98,
+       35.5
+      ]
+     ]
+    },
+    {
+     "unit": "ger-mtn",
+     "type": "landing",
+     "path": [
+      [
+       23.85,
+       35.8
+      ],
+      [
+       23.85,
+       35.515
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ger-west",
+     "type": "advance",
+     "path": [
+      [
+       23.88,
+       35.51
+      ],
+      [
+       23.9,
+       35.51
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     23.95,
+     35.55
+    ],
+    "zoom": 9.5
+   },
+   "entities": [
+    {
+     "name": "New Zealand",
+     "wikidata": "Q664",
+     "role": "lost Hill 107"
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Kurt Student",
+     "wikidata": "Q76544",
+     "role": "decided to concentrate on Maleme"
+    }
+   ],
+   "features": {
+    "maleme": {
+     "state": "captured",
+     "by": "ger"
+    },
+    "hold-west": {
+     "active": true,
+     "area": [
+      [
+       23.9323,
+       35.5865
+      ],
+      [
+       23.9845,
+       35.5174
+      ],
+      [
+       23.9807,
+       35.4921
+      ],
+      [
+       23.9607,
+       35.4726
+      ],
+      [
+       23.9413,
+       35.466
+      ],
+      [
+       23.8268,
+       35.4802
+      ],
+      [
+       23.8014,
+       35.4966
+      ],
+      [
+       23.7929,
+       35.513
+      ],
+      [
+       23.796,
+       35.5394
+      ],
+      [
+       23.8083,
+       35.5541
+      ],
+      [
+       23.8903,
+       35.5943
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sea-night",
+   "title": "The Royal Navy turns back the sea convoy",
+   "time": "21 May 1941, night",
+   "narrative": "A flotilla of about twenty caiques carrying German reinforcements, escorted by the Italian torpedo boat Lupo, sailed for the coast near Maleme. Before midnight Rear-Admiral Glennie's Force D, three light cruisers and four destroyers, intercepted it. The convoy turned back after losing more than half its boats, though Francesco Mimbelli's escort saved about two thirds of the more than two thousand men. Only a caique and a cutter reached the island. The next morning a second convoy was also forced to abort its landing, leaving the Germans to depend on the airlift to Maleme.",
+   "positions": {
+    "convoy": {
+     "at": [
+      23.8,
+      35.95
+     ]
+    },
+    "rn-force": {
+     "at": [
+      23.9,
+      36.05
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "convoy",
+     "type": "sail",
+     "path": [
+      [
+       23.7,
+       37.1
+      ],
+      [
+       23.6,
+       36.6
+      ],
+      [
+       23.8,
+       35.95
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "rn-force",
+     "type": "attack",
+     "path": [
+      [
+       24.4,
+       36.9
+      ],
+      [
+       24.1,
+       36.5
+      ],
+      [
+       23.9,
+       36.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     23.9,
+     36.2
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "Royal Navy Force D",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Italy",
+     "wikidata": "Q172579",
+     "role": "escorted the convoy",
+     "show": true
+    },
+    {
+     "name": "Francesco Mimbelli",
+     "wikidata": "Q1441142",
+     "role": "Italian escort commander"
+    }
+   ],
+   "features": {
+    "sea-lane": {
+     "active": true,
+     "line": [
+      [
+       23.7,
+       37.1
+      ],
+      [
+       23.6,
+       36.6
+      ],
+      [
+       23.8,
+       35.95
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "air-losses",
+   "title": "Ships against aircraft",
+   "time": "22 May – 23 May 1941",
+   "narrative": "On 22 May German bombers sank the cruisers Gloucester and Fiji and the destroyer Greyhound, and hit the battleships Warspite and Valiant, while the fleet hunted the invasion convoys. On the night of 22/23 May Mountbatten's destroyers attacked a German convoy off Cape Spatha, but rounding the western end of the island Kelly and Kashmir were sunk by Stukas. The navy had stopped a seaborne landing, but the losses were so heavy that on 23 May Admiral Cunningham signalled that daylight operations could no longer continue; the Chiefs of Staff demurred.",
+   "positions": {
+    "rn-force": {
+     "at": [
+      23.2,
+      35.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rn-force",
+     "type": "retreat",
+     "path": [
+      [
+       23.9,
+       36.05
+      ],
+      [
+       23.6,
+       36.1
+      ],
+      [
+       23.2,
+       35.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     23.4,
+     35.9
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "Mediterranean Fleet",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "Luftwaffe air attack",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "galatas",
+   "title": "The western line gives way",
+   "time": "23 May – 26 May 1941",
+   "narrative": "After the failed counter-attack of 22 May the defenders around Maleme fell back eastward to avoid being outflanked, and fresh German mountain troops pressed on towards Chania. In the far west, after air attacks on 24 May, a German mountain engineer battalion advanced on Kastelli, where the 1st Greek Regiment, with 600 rifles for 1,000 ill-trained men, fought on until 26 May. Near Alikianos the 8th Greek Regiment and local volunteers held out until 27 May. Rethymno and Heraklion stayed in Allied hands. Two German light tanks shipped from Piraeus were landed in the Gulf of Kissamos only on 28 May and played no decisive part.",
+   "positions": {
+    "ger-mtn": {
+     "at": [
+      23.96,
+      35.5
+     ]
+    },
+    "ger-west": {
+     "at": [
+      23.93,
+      35.505
+     ]
+    },
+    "nz-west": {
+     "at": [
+      24.05,
+      35.47
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ger-mtn",
+     "type": "advance",
+     "path": [
+      [
+       23.85,
+       35.515
+      ],
+      [
+       23.96,
+       35.5
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ger-west",
+     "type": "advance",
+     "path": [
+      [
+       23.9,
+       35.51
+      ],
+      [
+       23.93,
+       35.505
+      ]
+     ]
+    },
+    {
+     "unit": "nz-west",
+     "type": "retreat",
+     "path": [
+      [
+       23.98,
+       35.5
+      ],
+      [
+       24.05,
+       35.47
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     23.9,
+     35.5
+    ],
+    "zoom": 9.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "New Zealand",
+     "wikidata": "Q664",
+     "role": "fell back from Maleme"
+    }
+   ],
+   "features": {
+    "kastelli": {
+     "state": "captured",
+     "by": "ger"
+    },
+    "alikianos": {
+     "active": true
+    },
+    "hold-west": {
+     "area": [
+      [
+       23.6604,
+       35.4391
+      ],
+      [
+       23.6227,
+       35.4479
+      ],
+      [
+       23.5977,
+       35.4726
+      ],
+      [
+       23.5983,
+       35.5147
+      ],
+      [
+       23.6241,
+       35.5389
+      ],
+      [
+       23.94,
+       35.6333
+      ],
+      [
+       23.9787,
+       35.6287
+      ],
+      [
+       24.0074,
+       35.6071
+      ],
+      [
+       24.0292,
+       35.4948
+      ],
+      [
+       24.0232,
+       35.4754
+      ],
+      [
+       23.9992,
+       35.4528
+      ],
+      [
+       23.9642,
+       35.444
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "layforce",
+   "title": "Layforce and 42nd Street",
+   "time": "26 May – 27 May 1941",
+   "narrative": "On the night of 26/27 May about 800 commandos of Layforce under Robert Laycock landed at Souda Bay to fight rearguard actions while the garrison was evacuated. German mountain troops had blocked the road between Souda and Chania; on the morning of the 27th the Maori Battalion and two Australian battalions cleared it in a bayonet charge, afterwards called the Battle of 42nd Street. At 8:42 that morning General Wavell told the Prime Minister that the battle was lost, and Freyberg ordered his troops to withdraw to the south coast to be taken off. The garrisons at Souda and Beritania began to fall back along the road towards Sfakia.",
+   "positions": {
+    "nz-west": {
+     "at": [
+      24.096,
+      35.496
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nz-west",
+     "type": "retreat",
+     "path": [
+      [
+       24.05,
+       35.47
+      ],
+      [
+       24.096,
+       35.496
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     24.1,
+     35.45
+    ],
+    "zoom": 9.6
+   },
+   "entities": [
+    {
+     "name": "Robert Laycock",
+     "wikidata": "Q3099865",
+     "role": "led Layforce"
+    },
+    {
+     "name": "New Zealand",
+     "wikidata": "Q664",
+     "role": "Maori Battalion cleared the road"
+    },
+    {
+     "name": "Australia",
+     "wikidata": "Q408",
+     "role": "Australian battalions in the charge"
+    },
+    {
+     "name": "Bernard Freyberg",
+     "wikidata": "Q334990",
+     "role": "ordered the retreat"
+    }
+   ],
+   "features": {
+    "souda": {
+     "active": true
+    },
+    "retreat-road": {
+     "active": true,
+     "line": [
+      [
+       24.019,
+       35.512
+      ],
+      [
+       24.096,
+       35.496
+      ],
+      [
+       24.124,
+       35.432
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sfakia-road",
+   "title": "The road to Sfakia",
+   "time": "27 May – 28 May 1941",
+   "narrative": "Under air and artillery attack, the retreating columns climbed past Askyfou, where troops ringed a crater called the Saucer against a parachute drop, and on towards the Imbros Gorge. On 28 May at Stylos the 5th New Zealand Brigade fought a rearguard action, covered by two companies of the Maori Battalion. Laycock's detachment of Layforce was cut off near Babali Khani (Agioi Pantes); Laycock escaped in a tank, but most of his men were killed or captured. The same day about 3,000 Italian troops from Rhodes landed at Sitia in the east, when the campaign was already decided, and advanced west mostly unopposed.",
+   "positions": {
+    "nz-west": {
+     "at": [
+      24.17,
+      35.254
+     ]
+    },
+    "ger-mtn": {
+     "at": [
+      24.11,
+      35.44
+     ]
+    },
+    "ger-west": {
+     "at": [
+      24.019,
+      35.512
+     ]
+    },
+    "ital": {
+     "at": [
+      26.112,
+      35.212
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nz-west",
+     "type": "retreat",
+     "path": [
+      [
+       24.096,
+       35.496
+      ],
+      [
+       24.124,
+       35.432
+      ],
+      [
+       24.153,
+       35.401
+      ],
+      [
+       24.2,
+       35.372
+      ],
+      [
+       24.186,
+       35.297
+      ],
+      [
+       24.17,
+       35.254
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ger-mtn",
+     "type": "advance",
+     "path": [
+      [
+       23.96,
+       35.5
+      ],
+      [
+       24.096,
+       35.496
+      ],
+      [
+       24.11,
+       35.44
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ger-west",
+     "type": "advance",
+     "path": [
+      [
+       23.93,
+       35.505
+      ],
+      [
+       24.019,
+       35.512
+      ]
+     ]
+    },
+    {
+     "unit": "ital",
+     "type": "landing",
+     "path": [
+      [
+       28.22,
+       36.43
+      ],
+      [
+       27.2,
+       35.9
+      ],
+      [
+       26.112,
+       35.212
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     24.6,
+     35.35
+    ],
+    "zoom": 8.3
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Italy",
+     "wikidata": "Q172579",
+     "role": "landed at Sitia",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    }
+   ],
+   "features": {
+    "sitia": {
+     "active": true,
+     "state": "captured",
+     "by": "ita"
+    },
+    "retreat-road": {
+     "line": [
+      [
+       24.019,
+       35.512
+      ],
+      [
+       24.096,
+       35.496
+      ],
+      [
+       24.124,
+       35.432
+      ],
+      [
+       24.153,
+       35.401
+      ],
+      [
+       24.2,
+       35.372
+      ],
+      [
+       24.186,
+       35.297
+      ],
+      [
+       24.17,
+       35.254
+      ],
+      [
+       24.136,
+       35.201
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "heraklion-evac",
+   "title": "The Heraklion garrison embarks",
+   "time": "28 May – 29 May 1941",
+   "narrative": "On the night of 28/29 May more than 4,000 troops were taken off at Heraklion by ships of the Royal Navy. On the voyage back to Egypt the force was attacked for hours by dive bombers, with ships sunk and damaged and many sailors and soldiers killed. Italian bombers had damaged the destroyer Imperial beyond repair on 28 May, and Stukas sank the destroyer Hereward on the 29th. The same night four destroyers took 1,100 soldiers from Sfakia on the south coast.",
+   "positions": {
+    "all-her": {
+     "state": "hidden"
+    },
+    "rn-evac": {
+     "at": [
+      26.0,
+      35.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rn-evac",
+     "type": "sail",
+     "path": [
+      [
+       25.133,
+       35.339
+      ],
+      [
+       25.4,
+       35.7
+      ],
+      [
+       26.0,
+       35.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     25.4,
+     35.3
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "Royal Navy evacuation",
+     "show": true
+    },
+    {
+     "name": "Australia",
+     "wikidata": "Q408",
+     "role": "2/4th Battalion, Heraklion sector"
+    }
+   ],
+   "features": {
+    "sea-her": {
+     "active": true,
+     "line": [
+      [
+       25.133,
+       35.339
+      ],
+      [
+       25.4,
+       35.7
+      ],
+      [
+       26.1519,
+       35.5023
+      ],
+      [
+       26.9,
+       35.3
+      ],
+      [
+       27.3723,
+       34.8018
+      ],
+      [
+       27.8389,
+       34.3018
+      ],
+      [
+       28.3,
+       33.8
+      ],
+      [
+       28.7088,
+       33.1519
+      ],
+      [
+       29.1116,
+       32.5025
+      ],
+      [
+       29.5086,
+       31.8519
+      ],
+      [
+       29.9,
+       31.2
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sfakia-evac",
+   "title": "Embarking from Sfakia",
+   "time": "29 May – 31 May 1941",
+   "narrative": "The main embarkation was from the small harbour of Sfakia on the south coast. About 6,000 men were taken off by cruisers and destroyers on the night of 29 May, and two destroyers carried another 1,400 on the night of 30/31 May. On the night of 31 May Cunningham sent the cruiser Phoebe with four smaller vessels to bring more than 3,500 troops to Alexandria. At Rethymno, Colonel Campbell was forced to surrender his contingent, and on the night of 30 May German motorcycle troops linked up with the Italians who had landed at Sitia. Thousands of men were still waiting at Sfakia.",
+   "positions": {
+    "ger-her": {
+     "at": [
+      25.12,
+      35.34
+     ]
+    },
+    "rn-evac": {
+     "at": [
+      24.14,
+      34.85
+     ]
+    },
+    "all-reth": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ger-her",
+     "type": "advance",
+     "path": [
+      [
+       25.1,
+       35.33
+      ],
+      [
+       25.12,
+       35.34
+      ]
+     ]
+    },
+    {
+     "unit": "rn-evac",
+     "type": "sail",
+     "path": [
+      [
+       24.136,
+       35.201
+      ],
+      [
+       24.14,
+       34.85
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     24.6,
+     35.0
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "Royal Navy",
+     "show": true
+    },
+    {
+     "name": "New Zealand",
+     "wikidata": "Q664",
+     "role": "New Zealand troops on the retreat to Sfakia"
+    }
+   ],
+   "features": {
+    "rethymno": {
+     "state": "captured",
+     "by": "ger"
+    },
+    "heraklion": {
+     "state": "captured",
+     "by": "ger"
+    },
+    "sea-sf": {
+     "active": true,
+     "line": [
+      [
+       24.136,
+       35.201
+      ],
+      [
+       24.14,
+       34.9
+      ],
+      [
+       24.8245,
+       34.3519
+      ],
+      [
+       25.5,
+       33.8
+      ],
+      [
+       26.2748,
+       33.338
+      ],
+      [
+       27.0415,
+       32.8713
+      ],
+      [
+       27.8,
+       32.4
+      ],
+      [
+       28.5061,
+       32.0038
+      ],
+      [
+       29.206,
+       31.6038
+      ],
+      [
+       29.9,
+       31.2
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "surrender",
+   "title": "Surrender and occupation",
+   "time": "1 June 1941",
+   "narrative": "On 1 June the remaining 5,000 defenders at Sfakia surrendered. About 18,600 of the 32,000 British and Commonwealth troops had been evacuated, but some 12,000 of them and over 5,000 Greeks were captured. German killed, wounded and missing are put at about 5,900 in one tally and at 6,000 to 7,000 in the estimates most military historians accept; 284 aircraft were lost. Hitler concluded that the days of the airborne corps were over and afterwards used paratroopers as ground troops. Crete became Fortress Crete, and a long occupation followed, with Cretan resistance and reprisals against civilians.",
+   "positions": {
+    "ger-mtn": {
+     "at": [
+      24.15,
+      35.22
+     ]
+    },
+    "ger-west": {
+     "at": [
+      24.5,
+      35.36
+     ]
+    },
+    "nz-west": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ger-mtn",
+     "type": "advance",
+     "path": [
+      [
+       24.11,
+       35.44
+      ],
+      [
+       24.15,
+       35.22
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ger-west",
+     "type": "march",
+     "path": [
+      [
+       24.019,
+       35.512
+      ],
+      [
+       24.26,
+       35.36
+      ],
+      [
+       24.5,
+       35.36
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     24.9,
+     35.3
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "occupied Crete",
+     "show": true
+    },
+    {
+     "name": "Crete",
+     "wikidata": "Q34374",
+     "role": "the island"
+    },
+    {
+     "name": "Kingdom of Italy",
+     "wikidata": "Q172579",
+     "role": "held the east with Germany",
+     "show": true
+    }
+   ],
+   "features": {
+    "sfakia": {
+     "active": true,
+     "state": "captured",
+     "by": "ger"
+    },
+    "occupied": {
+     "active": true,
+     "area": [
+      [
+       24.5102,
+       35.0285
+      ],
+      [
+       23.5477,
+       35.2421
+      ],
+      [
+       23.5254,
+       35.2617
+      ],
+      [
+       23.5118,
+       35.3
+      ],
+      [
+       23.5116,
+       35.55
+      ],
+      [
+       23.5274,
+       35.5911
+      ],
+      [
+       23.5532,
+       35.611
+      ],
+      [
+       23.6044,
+       35.6219
+      ],
+      [
+       24.7171,
+       35.5706
+      ],
+      [
+       26.2183,
+       35.3204
+      ],
+      [
+       26.2642,
+       35.2993
+      ],
+      [
+       26.2872,
+       35.2605
+      ],
+      [
+       26.2694,
+       35.2057
+      ],
+      [
+       26.2087,
+       35.1784
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

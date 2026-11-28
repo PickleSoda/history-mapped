@@ -1,0 +1,4062 @@
+{
+ "schema": 3,
+ "slug": "vandals",
+ "kind": "migration",
+ "entity": {
+  "name": "Vandals",
+  "wikidata": "Q42211"
+ },
+ "title": "The Vandals from the Rhine to Carthage, 405-534",
+ "date_label": "405-534",
+ "year": 405,
+ "period": {
+  "start": {
+   "year": 405,
+   "month": 12
+  },
+  "end": {
+   "year": 534,
+   "month": 3
+  }
+ },
+ "camera": {
+  "center": [
+   3.0,
+   41.0
+  ],
+  "zoom": 3.6
+ },
+ "intro": "On 31 December 405, or 406 by the traditional date, a Germanic people, the Vandals, crossed the Rhine with their Alan allies and began a journey of more than twenty years. They plundered Gaul, crossed the Pyrenees in 409, settled in Spain and were mauled by the Visigoths. In 429 under Genseric they crossed to Africa, took Hippo and then Carthage in 439, and built a naval power that sacked Rome in 455. The kingdom lasted until Belisarius ended it in 533-534. The story follows the people, their ships and the state they made, from the Rhine to Carthage, through the Mediterranean raids, and on to their end.",
+ "outcome": "The Vandal kingdom fell to Byzantine arms in 534 and the Vandals disappeared as a distinct people, scattered through the army, the Berbers and the Gothic kingdoms.",
+ "uncertainty": "The Rhine crossing is traditionally dated 31 December 406; Michael Kulikowski argues for 405, which Anthony Birley has challenged. Its place is unknown, and a frozen river is Gibbon's surmise, not a contemporary report. The routes through Gaul, Spain and the Maghreb, the sea routes, the Spanish allotments, the Vandal land after 435 and 442 and the Tricamarum site are all reconstructed; sources name only some towns. Procopius' 80,000 migrants is doubted, and Heather's army of 15,000-20,000 is a modern estimate. Prosper gives the only fifth-century report of Pope Leo's meeting, and archaeology challenges the destruction described by Victor of Vita and other ancient writers.",
+ "legend": [
+  {
+   "swatch": "#7c3aed",
+   "label": "Vandal march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#2563eb",
+   "label": "Fleet route",
+   "style": "line"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Vandal-held land",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Vandals - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vandals",
+   "kind": "web"
+  },
+  {
+   "title": "Crossing of the Rhine - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Crossing_of_the_Rhine",
+   "kind": "web"
+  },
+  {
+   "title": "Kingdom of the Suebi - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Suebi",
+   "kind": "web"
+  },
+  {
+   "title": "Gaiseric - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gaiseric",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Ad Decimum - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ad_Decimum",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Tricamarum - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tricamarum",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "v",
+   "name": "Vandals",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Vandal Kingdom",
+    "wikidata": "Q10416611"
+   }
+  },
+  {
+   "id": "b",
+   "name": "Byzantine Empire",
+   "color": "#dc2626",
+   "polity": {
+    "name": "Byzantine Empire",
+    "wikidata": "Q12544"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "vandals",
+   "side": "v",
+   "kind": "group",
+   "label": "Vandals and Alans"
+  },
+  {
+   "id": "vfleet",
+   "side": "v",
+   "kind": "fleet",
+   "label": "Vandal fleet"
+  },
+  {
+   "id": "belisarius",
+   "side": "b",
+   "kind": "army",
+   "label": "Belisarius' army"
+  }
+ ],
+ "features": [
+  {
+   "id": "mainz",
+   "kind": "town",
+   "label": "Rhine crossing (Mainz area)",
+   "at": [
+    8.274,
+    50.0
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mainz"
+   }
+  },
+  {
+   "id": "cartagena",
+   "kind": "port",
+   "label": "Cartagena",
+   "at": [
+    -0.988,
+    37.616
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cartagena"
+   }
+  },
+  {
+   "id": "hippo",
+   "kind": "port",
+   "label": "Hippo Regius",
+   "at": [
+    7.755,
+    36.898
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hippo Regius"
+   }
+  },
+  {
+   "id": "carthage",
+   "kind": "port",
+   "label": "Carthage",
+   "at": [
+    10.323,
+    36.853
+   ],
+   "active": false,
+   "entity": {
+    "name": "Carthage",
+    "wikidata": "Q6343"
+   }
+  },
+  {
+   "id": "rome",
+   "kind": "city",
+   "label": "Rome",
+   "at": [
+    12.483,
+    41.893
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rome"
+   }
+  },
+  {
+   "id": "lilybaeum",
+   "kind": "port",
+   "label": "Lilybaeum",
+   "at": [
+    12.434,
+    37.798
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lilybaeum"
+   }
+  },
+  {
+   "id": "capbon",
+   "kind": "site",
+   "label": "Cap Bon, 468",
+   "at": [
+    11.042,
+    37.084
+   ],
+   "entity": {
+    "name": "Battle of Cap Bon"
+   },
+   "active": false
+  },
+  {
+   "id": "adddec",
+   "kind": "site",
+   "label": "Ad Decimum, 533",
+   "at": [
+    10.225,
+    36.765
+   ],
+   "entity": {
+    "name": "Battle of Ad Decimum",
+    "wikidata": "Q1127353"
+   },
+   "active": false
+  },
+  {
+   "id": "tricamarum",
+   "kind": "site",
+   "label": "Tricamarum, 533",
+   "at": [
+    10.0,
+    36.83
+   ],
+   "entity": {
+    "name": "Battle of Tricamarum"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "The Vandals' road, 406-439",
+   "line": [
+    [
+     8.274,
+     50.0
+    ],
+    [
+     7.7814,
+     49.8737
+    ],
+    [
+     7.2914,
+     49.7453
+    ],
+    [
+     6.8039,
+     49.6149
+    ],
+    [
+     6.3192,
+     49.4825
+    ],
+    [
+     5.837,
+     49.348
+    ],
+    [
+     5.3575,
+     49.2115
+    ],
+    [
+     4.8806,
+     49.0731
+    ],
+    [
+     4.4065,
+     48.9327
+    ],
+    [
+     3.9349,
+     48.7904
+    ],
+    [
+     3.4661,
+     48.6461
+    ],
+    [
+     3.0,
+     48.5
+    ],
+    [
+     2.7395,
+     48.1894
+    ],
+    [
+     2.482,
+     47.8783
+    ],
+    [
+     2.2277,
+     47.5666
+    ],
+    [
+     1.9764,
+     47.2543
+    ],
+    [
+     1.728,
+     46.9415
+    ],
+    [
+     1.4825,
+     46.6282
+    ],
+    [
+     1.2399,
+     46.3144
+    ],
+    [
+     1.0,
+     46.0
+    ],
+    [
+     1.0657,
+     45.6578
+    ],
+    [
+     1.1307,
+     45.3156
+    ],
+    [
+     1.1948,
+     44.9734
+    ],
+    [
+     1.2582,
+     44.6311
+    ],
+    [
+     1.3209,
+     44.2887
+    ],
+    [
+     1.3828,
+     43.9464
+    ],
+    [
+     1.444,
+     43.604
+    ],
+    [
+     1.0064,
+     43.5305
+    ],
+    [
+     0.5698,
+     43.4553
+    ],
+    [
+     0.1343,
+     43.3785
+    ],
+    [
+     -0.3,
+     43.3
+    ],
+    [
+     -0.64,
+     43.1805
+    ],
+    [
+     -0.9787,
+     43.06
+    ],
+    [
+     -1.316,
+     42.9385
+    ],
+    [
+     -1.652,
+     42.816
+    ],
+    [
+     -2.064,
+     42.7257
+    ],
+    [
+     -2.4749,
+     42.634
+    ],
+    [
+     -2.8845,
+     42.5408
+    ],
+    [
+     -3.2929,
+     42.4461
+    ],
+    [
+     -3.7,
+     42.35
+    ],
+    [
+     -4.1713,
+     42.3759
+    ],
+    [
+     -4.643,
+     42.3998
+    ],
+    [
+     -5.115,
+     42.4218
+    ],
+    [
+     -5.5874,
+     42.4419
+    ],
+    [
+     -6.06,
+     42.46
+    ],
+    [
+     -6.0497,
+     42.1333
+    ],
+    [
+     -6.0396,
+     41.8067
+    ],
+    [
+     -6.0295,
+     41.48
+    ],
+    [
+     -6.0196,
+     41.1533
+    ],
+    [
+     -6.0098,
+     40.8267
+    ],
+    [
+     -6.0,
+     40.5
+    ],
+    [
+     -6.0693,
+     40.1841
+    ],
+    [
+     -6.1379,
+     39.8681
+    ],
+    [
+     -6.2059,
+     39.5521
+    ],
+    [
+     -6.2732,
+     39.2361
+    ],
+    [
+     -6.34,
+     38.92
+    ],
+    [
+     -6.2698,
+     38.6139
+    ],
+    [
+     -6.2003,
+     38.3077
+    ],
+    [
+     -6.1313,
+     38.0015
+    ],
+    [
+     -6.0629,
+     37.6953
+    ],
+    [
+     -5.995,
+     37.389
+    ],
+    [
+     -6.0941,
+     37.1027
+    ],
+    [
+     -6.1924,
+     36.8164
+    ],
+    [
+     -6.29,
+     36.53
+    ],
+    [
+     -6.0607,
+     36.3581
+    ],
+    [
+     -5.8323,
+     36.1858
+    ],
+    [
+     -5.605,
+     36.013
+    ],
+    [
+     -5.804,
+     35.769
+    ],
+    [
+     -5.3871,
+     35.7063
+    ],
+    [
+     -4.9708,
+     35.6421
+    ],
+    [
+     -4.5553,
+     35.5765
+    ],
+    [
+     -4.1404,
+     35.5095
+    ],
+    [
+     -3.7262,
+     35.4411
+    ],
+    [
+     -3.3127,
+     35.3712
+    ],
+    [
+     -2.9,
+     35.3
+    ],
+    [
+     -2.4979,
+     35.4159
+    ],
+    [
+     -2.0946,
+     35.5304
+    ],
+    [
+     -1.6902,
+     35.6436
+    ],
+    [
+     -1.2847,
+     35.7554
+    ],
+    [
+     -0.878,
+     35.8658
+    ],
+    [
+     -0.4702,
+     35.9749
+    ],
+    [
+     -0.0612,
+     36.0826
+    ],
+    [
+     0.3488,
+     36.1889
+    ],
+    [
+     0.76,
+     36.2938
+    ],
+    [
+     1.1722,
+     36.3973
+    ],
+    [
+     1.5856,
+     36.4994
+    ],
+    [
+     2.0,
+     36.6
+    ],
+    [
+     2.42,
+     36.5859
+    ],
+    [
+     2.8397,
+     36.5703
+    ],
+    [
+     3.2594,
+     36.5532
+    ],
+    [
+     3.6788,
+     36.5347
+    ],
+    [
+     4.098,
+     36.5147
+    ],
+    [
+     4.517,
+     36.4932
+    ],
+    [
+     4.9357,
+     36.4703
+    ],
+    [
+     5.3542,
+     36.4459
+    ],
+    [
+     5.7724,
+     36.4201
+    ],
+    [
+     6.1904,
+     36.3928
+    ],
+    [
+     6.608,
+     36.364
+    ],
+    [
+     6.9886,
+     36.5432
+    ],
+    [
+     7.3709,
+     36.7212
+    ],
+    [
+     7.755,
+     36.898
+    ],
+    [
+     8.1704,
+     36.8668
+    ],
+    [
+     8.5854,
+     36.8341
+    ],
+    [
+     9.0,
+     36.8
+    ],
+    [
+     9.4408,
+     36.8193
+    ],
+    [
+     9.8818,
+     36.837
+    ],
+    [
+     10.323,
+     36.853
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "seaway",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Fleet to Rome, 455",
+   "line": [
+    [
+     10.323,
+     36.853
+    ],
+    [
+     11.042,
+     37.084
+    ],
+    [
+     11.3543,
+     37.8902
+    ],
+    [
+     11.6735,
+     38.6955
+    ],
+    [
+     12.0,
+     39.5
+    ],
+    [
+     12.0932,
+     40.2514
+    ],
+    [
+     12.1885,
+     41.0027
+    ],
+    [
+     12.286,
+     41.754
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "asturia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Hasdingi allotment, Asturia",
+   "area": [
+    [
+     -5.9273,
+     42.2087
+    ],
+    [
+     -6.1429,
+     42.1972
+    ],
+    [
+     -6.7371,
+     42.303
+    ],
+    [
+     -6.8957,
+     42.4018
+    ],
+    [
+     -6.9562,
+     42.5484
+    ],
+    [
+     -6.8987,
+     42.6956
+    ],
+    [
+     -6.191,
+     43.4975
+    ],
+    [
+     -6.0942,
+     43.5705
+    ],
+    [
+     -5.8973,
+     43.6195
+    ],
+    [
+     -5.6949,
+     43.584
+    ],
+    [
+     -5.551,
+     43.4752
+    ],
+    [
+     -5.2048,
+     42.5773
+    ],
+    [
+     -5.2416,
+     42.4807
+    ],
+    [
+     -5.3779,
+     42.3704
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "baetica",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Silingi allotment, Baetica",
+   "area": [
+    [
+     -6.0373,
+     36.3526
+    ],
+    [
+     -6.1982,
+     36.2705
+    ],
+    [
+     -6.3886,
+     36.2721
+    ],
+    [
+     -6.5473,
+     36.3569
+    ],
+    [
+     -6.6233,
+     36.4977
+    ],
+    [
+     -6.2978,
+     37.5115
+    ],
+    [
+     -6.1543,
+     37.6274
+    ],
+    [
+     -4.9364,
+     38.13
+    ],
+    [
+     -4.8064,
+     38.159
+    ],
+    [
+     -4.6102,
+     38.1243
+    ],
+    [
+     -4.4493,
+     37.9588
+    ],
+    [
+     -4.4862,
+     37.7524
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "kingdom435",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Vandal land by treaty of 435",
+   "area": [
+    [
+     5.4914,
+     35.8363
+    ],
+    [
+     5.2787,
+     35.8463
+    ],
+    [
+     2.8551,
+     36.4302
+    ],
+    [
+     2.6309,
+     36.6449
+    ],
+    [
+     2.6665,
+     36.9237
+    ],
+    [
+     2.8582,
+     37.0714
+    ],
+    [
+     3.0312,
+     37.1089
+    ],
+    [
+     7.7483,
+     37.2576
+    ],
+    [
+     7.9271,
+     37.2304
+    ],
+    [
+     8.1343,
+     37.092
+    ],
+    [
+     8.1915,
+     36.8118
+    ],
+    [
+     7.9775,
+     36.5856
+    ],
+    [
+     6.7613,
+     36.0262
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "kingdom",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Vandal kingdom after 442",
+   "area": [
+    [
+     [
+      14.5329,
+      32.7313
+     ],
+     [
+      14.5553,
+      32.6046
+     ],
+     [
+      14.492,
+      32.4882
+     ],
+     [
+      14.3132,
+      32.412
+     ],
+     [
+      12.4117,
+      32.5743
+     ],
+     [
+      10.0897,
+      33.6286
+     ],
+     [
+      9.9264,
+      33.6521
+     ],
+     [
+      7.859,
+      35.2394
+     ],
+     [
+      7.0966,
+      36.4437
+     ],
+     [
+      7.1425,
+      36.6031
+     ],
+     [
+      7.5601,
+      37.1184
+     ],
+     [
+      7.7579,
+      37.1678
+     ],
+     [
+      10.3349,
+      37.1226
+     ],
+     [
+      10.4627,
+      37.0986
+     ],
+     [
+      10.6094,
+      36.9957
+     ],
+     [
+      11.0882,
+      34.7344
+     ],
+     [
+      11.0362,
+      34.5945
+     ],
+     [
+      10.5634,
+      33.9811
+     ],
+     [
+      14.3855,
+      32.8463
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  }
+ ],
+ "steps": [
+  {
+   "id": "rhine",
+   "title": "Across the Rhine",
+   "time": "31 December 405 or 406",
+   "narrative": "On 31 December the Vandals, with Alans, crossed the Rhine into Gaul: in 405 by Michael Kulikowski's dating, in 406 by the traditional one. They had come west from Pannonia along the Danube and been held up by the Franks. The Frigeridus fragment, cited by Gregory of Tours, puts the Vandal dead at around 20,000, king Godigisel among them, before the Alans came to their aid. On the Roman side they apparently met no organised resistance. A frozen river is only Gibbon's surmise. Jerome names Mainz first among the cities devastated, so it marks the crossing here, but Worms or Strasbourg are also possible.",
+   "positions": {
+    "vandals": {
+     "at": [
+      8.274,
+      50.0
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      8.3,
+      50.8
+     ],
+     "text": "Frigeridus: some 20,000 Vandals died fighting the Franks",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 405,
+    "month": 12
+   },
+   "camera": {
+    "center": [
+     6.0,
+     48.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "frontier broken",
+     "show": true
+    },
+    {
+     "name": "Gaul",
+     "wikidata": "Q38060",
+     "role": "invaded"
+    },
+    {
+     "name": "Alans",
+     "wikidata": "Q178054",
+     "role": "allies"
+    }
+   ],
+   "features": {
+    "mainz": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "gaul",
+   "title": "Plundering Gaul",
+   "time": "406-409",
+   "narrative": "Under Godigisel's son Gunderic the Vandals plundered their way west and south through Gaul and Aquitaine, which the sources say they devastated terribly. In northern Gaul, Roman towns were ravaged and civic order broke down in the invasion's wake; the cities Jerome lists as sacked could have fallen at any time before his letter of 409. The line drawn here, through the interior to Toulouse, is only the general direction of travel: the sources give no stage-by-stage route. The Alans moved with them.",
+   "positions": {
+    "vandals": {
+     "at": [
+      1.444,
+      43.604
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vandals",
+     "type": "migrate",
+     "path": [
+      [
+       8.274,
+       50.0
+      ],
+      [
+       3.0,
+       48.5
+      ],
+      [
+       1.0,
+       46.0
+      ],
+      [
+       1.444,
+       43.604
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 406,
+    "month": 3,
+    "end": {
+     "year": 409,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     46.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Gaul",
+     "wikidata": "Q38060",
+     "role": "plundered"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "Gaul's provinces ravaged",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       8.274,
+       50.0
+      ],
+      [
+       7.7814,
+       49.8737
+      ],
+      [
+       7.2914,
+       49.7453
+      ],
+      [
+       6.8039,
+       49.6149
+      ],
+      [
+       6.3192,
+       49.4825
+      ],
+      [
+       5.837,
+       49.348
+      ],
+      [
+       5.3575,
+       49.2115
+      ],
+      [
+       4.8806,
+       49.0731
+      ],
+      [
+       4.4065,
+       48.9327
+      ],
+      [
+       3.9349,
+       48.7904
+      ],
+      [
+       3.4661,
+       48.6461
+      ],
+      [
+       3.0,
+       48.5
+      ],
+      [
+       2.7395,
+       48.1894
+      ],
+      [
+       2.482,
+       47.8783
+      ],
+      [
+       2.2277,
+       47.5666
+      ],
+      [
+       1.9764,
+       47.2543
+      ],
+      [
+       1.728,
+       46.9415
+      ],
+      [
+       1.4825,
+       46.6282
+      ],
+      [
+       1.2399,
+       46.3144
+      ],
+      [
+       1.0,
+       46.0
+      ],
+      [
+       1.0657,
+       45.6578
+      ],
+      [
+       1.1307,
+       45.3156
+      ],
+      [
+       1.1948,
+       44.9734
+      ],
+      [
+       1.2582,
+       44.6311
+      ],
+      [
+       1.3209,
+       44.2887
+      ],
+      [
+       1.3828,
+       43.9464
+      ],
+      [
+       1.444,
+       43.604
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pyrenees",
+   "title": "Over the Pyrenees",
+   "time": "Autumn 409",
+   "narrative": "In the autumn of 409 the Vandals, with Alans and Suebi, crossed the Pyrenees into Spain; Hydatius dates it to 28 September or 12 October, other accounts to 13 October. In 411 they shared out the provinces, perhaps as Roman federates, though Hydatius mentions no treaty. The Hasdingi received land in Asturia in the north-west, the Silingi in Baetica in the south, and the Alans in Lusitania and the Cartagena region, while the Suebi controlled part of Gallaecia. The Hasdingi and Silingi allotments are shaded, broadly and approximately; the Hispano-Roman population stayed far larger than the incomers.",
+   "positions": {
+    "vandals": {
+     "at": [
+      -6.06,
+      42.46
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vandals",
+     "type": "migrate",
+     "path": [
+      [
+       1.444,
+       43.604
+      ],
+      [
+       -0.3,
+       43.3
+      ],
+      [
+       -1.652,
+       42.816
+      ],
+      [
+       -3.7,
+       42.35
+      ],
+      [
+       -6.06,
+       42.46
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 409,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     -4.5,
+     40.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "lost Hispania to the incomers",
+     "show": true
+    },
+    {
+     "name": "Hispania Baetica",
+     "wikidata": "Q219415",
+     "role": "Silingi province"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       8.274,
+       50.0
+      ],
+      [
+       7.7814,
+       49.8737
+      ],
+      [
+       7.2914,
+       49.7453
+      ],
+      [
+       6.8039,
+       49.6149
+      ],
+      [
+       6.3192,
+       49.4825
+      ],
+      [
+       5.837,
+       49.348
+      ],
+      [
+       5.3575,
+       49.2115
+      ],
+      [
+       4.8806,
+       49.0731
+      ],
+      [
+       4.4065,
+       48.9327
+      ],
+      [
+       3.9349,
+       48.7904
+      ],
+      [
+       3.4661,
+       48.6461
+      ],
+      [
+       3.0,
+       48.5
+      ],
+      [
+       2.7395,
+       48.1894
+      ],
+      [
+       2.482,
+       47.8783
+      ],
+      [
+       2.2277,
+       47.5666
+      ],
+      [
+       1.9764,
+       47.2543
+      ],
+      [
+       1.728,
+       46.9415
+      ],
+      [
+       1.4825,
+       46.6282
+      ],
+      [
+       1.2399,
+       46.3144
+      ],
+      [
+       1.0,
+       46.0
+      ],
+      [
+       1.0657,
+       45.6578
+      ],
+      [
+       1.1307,
+       45.3156
+      ],
+      [
+       1.1948,
+       44.9734
+      ],
+      [
+       1.2582,
+       44.6311
+      ],
+      [
+       1.3209,
+       44.2887
+      ],
+      [
+       1.3828,
+       43.9464
+      ],
+      [
+       1.444,
+       43.604
+      ],
+      [
+       1.0064,
+       43.5305
+      ],
+      [
+       0.5698,
+       43.4553
+      ],
+      [
+       0.1343,
+       43.3785
+      ],
+      [
+       -0.3,
+       43.3
+      ],
+      [
+       -0.64,
+       43.1805
+      ],
+      [
+       -0.9787,
+       43.06
+      ],
+      [
+       -1.316,
+       42.9385
+      ],
+      [
+       -1.652,
+       42.816
+      ],
+      [
+       -2.064,
+       42.7257
+      ],
+      [
+       -2.4749,
+       42.634
+      ],
+      [
+       -2.8845,
+       42.5408
+      ],
+      [
+       -3.2929,
+       42.4461
+      ],
+      [
+       -3.7,
+       42.35
+      ],
+      [
+       -4.1713,
+       42.3759
+      ],
+      [
+       -4.643,
+       42.3998
+      ],
+      [
+       -5.115,
+       42.4218
+      ],
+      [
+       -5.5874,
+       42.4419
+      ],
+      [
+       -6.06,
+       42.46
+      ]
+     ]
+    },
+    "asturia": {
+     "active": true,
+     "area": [
+      [
+       -5.9273,
+       42.2087
+      ],
+      [
+       -6.1429,
+       42.1972
+      ],
+      [
+       -6.7371,
+       42.303
+      ],
+      [
+       -6.8957,
+       42.4018
+      ],
+      [
+       -6.9562,
+       42.5484
+      ],
+      [
+       -6.8987,
+       42.6956
+      ],
+      [
+       -6.191,
+       43.4975
+      ],
+      [
+       -6.0942,
+       43.5705
+      ],
+      [
+       -5.8973,
+       43.6195
+      ],
+      [
+       -5.6949,
+       43.584
+      ],
+      [
+       -5.551,
+       43.4752
+      ],
+      [
+       -5.2048,
+       42.5773
+      ],
+      [
+       -5.2416,
+       42.4807
+      ],
+      [
+       -5.3779,
+       42.3704
+      ]
+     ]
+    },
+    "baetica": {
+     "active": true,
+     "area": [
+      [
+       -6.0373,
+       36.3526
+      ],
+      [
+       -6.1982,
+       36.2705
+      ],
+      [
+       -6.3886,
+       36.2721
+      ],
+      [
+       -6.5473,
+       36.3569
+      ],
+      [
+       -6.6233,
+       36.4977
+      ],
+      [
+       -6.2978,
+       37.5115
+      ],
+      [
+       -6.1543,
+       37.6274
+      ],
+      [
+       -4.9364,
+       38.13
+      ],
+      [
+       -4.8064,
+       38.159
+      ],
+      [
+       -4.6102,
+       38.1243
+      ],
+      [
+       -4.4493,
+       37.9588
+      ],
+      [
+       -4.4862,
+       37.7524
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "visigoths",
+   "title": "Visigoths and Romans strike back",
+   "time": "417-422",
+   "narrative": "The Romans used the Visigoths against the settlers. In 417 they crushed the Silingi and in 418 the Alans, whose survivors then accepted Gunderic as their king. In 419 a Roman-Suebi coalition defeated the Hasdingi, and Gunderic withdrew to Baetica, where he was also proclaimed king of the Silingi. In 422 he beat a Roman-Suebi-Gothic army under Castinus, and Roman and Gothic troops probably deserted to him. The move shown reflects this shift of the Vandal centre to the south.",
+   "positions": {
+    "vandals": {
+     "at": [
+      -5.995,
+      37.389
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vandals",
+     "type": "migrate",
+     "path": [
+      [
+       -6.06,
+       42.46
+      ],
+      [
+       -6.0,
+       40.5
+      ],
+      [
+       -6.34,
+       38.92
+      ],
+      [
+       -5.995,
+       37.389
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 417,
+    "month": 1,
+    "end": {
+     "year": 422,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -5.0,
+     39.5
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Visigoths",
+     "wikidata": "Q23693",
+     "role": "Roman allies, crushed the Silingi and Alans",
+     "show": true
+    },
+    {
+     "name": "Gunderic",
+     "wikidata": "Q52995",
+     "role": "Vandal king"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       8.274,
+       50.0
+      ],
+      [
+       7.7814,
+       49.8737
+      ],
+      [
+       7.2914,
+       49.7453
+      ],
+      [
+       6.8039,
+       49.6149
+      ],
+      [
+       6.3192,
+       49.4825
+      ],
+      [
+       5.837,
+       49.348
+      ],
+      [
+       5.3575,
+       49.2115
+      ],
+      [
+       4.8806,
+       49.0731
+      ],
+      [
+       4.4065,
+       48.9327
+      ],
+      [
+       3.9349,
+       48.7904
+      ],
+      [
+       3.4661,
+       48.6461
+      ],
+      [
+       3.0,
+       48.5
+      ],
+      [
+       2.7395,
+       48.1894
+      ],
+      [
+       2.482,
+       47.8783
+      ],
+      [
+       2.2277,
+       47.5666
+      ],
+      [
+       1.9764,
+       47.2543
+      ],
+      [
+       1.728,
+       46.9415
+      ],
+      [
+       1.4825,
+       46.6282
+      ],
+      [
+       1.2399,
+       46.3144
+      ],
+      [
+       1.0,
+       46.0
+      ],
+      [
+       1.0657,
+       45.6578
+      ],
+      [
+       1.1307,
+       45.3156
+      ],
+      [
+       1.1948,
+       44.9734
+      ],
+      [
+       1.2582,
+       44.6311
+      ],
+      [
+       1.3209,
+       44.2887
+      ],
+      [
+       1.3828,
+       43.9464
+      ],
+      [
+       1.444,
+       43.604
+      ],
+      [
+       1.0064,
+       43.5305
+      ],
+      [
+       0.5698,
+       43.4553
+      ],
+      [
+       0.1343,
+       43.3785
+      ],
+      [
+       -0.3,
+       43.3
+      ],
+      [
+       -0.64,
+       43.1805
+      ],
+      [
+       -0.9787,
+       43.06
+      ],
+      [
+       -1.316,
+       42.9385
+      ],
+      [
+       -1.652,
+       42.816
+      ],
+      [
+       -2.064,
+       42.7257
+      ],
+      [
+       -2.4749,
+       42.634
+      ],
+      [
+       -2.8845,
+       42.5408
+      ],
+      [
+       -3.2929,
+       42.4461
+      ],
+      [
+       -3.7,
+       42.35
+      ],
+      [
+       -4.1713,
+       42.3759
+      ],
+      [
+       -4.643,
+       42.3998
+      ],
+      [
+       -5.115,
+       42.4218
+      ],
+      [
+       -5.5874,
+       42.4419
+      ],
+      [
+       -6.06,
+       42.46
+      ],
+      [
+       -6.0497,
+       42.1333
+      ],
+      [
+       -6.0396,
+       41.8067
+      ],
+      [
+       -6.0295,
+       41.48
+      ],
+      [
+       -6.0196,
+       41.1533
+      ],
+      [
+       -6.0098,
+       40.8267
+      ],
+      [
+       -6.0,
+       40.5
+      ],
+      [
+       -6.0693,
+       40.1841
+      ],
+      [
+       -6.1379,
+       39.8681
+      ],
+      [
+       -6.2059,
+       39.5521
+      ],
+      [
+       -6.2732,
+       39.2361
+      ],
+      [
+       -6.34,
+       38.92
+      ],
+      [
+       -6.2698,
+       38.6139
+      ],
+      [
+       -6.2003,
+       38.3077
+      ],
+      [
+       -6.1313,
+       38.0015
+      ],
+      [
+       -6.0629,
+       37.6953
+      ],
+      [
+       -5.995,
+       37.389
+      ]
+     ]
+    },
+    "asturia": {
+     "active": false
+    },
+    "baetica": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "sea",
+   "title": "A fleet from Cartagena",
+   "time": "425-428",
+   "narrative": "In 425 the Vandals sacked Cartagena and Seville, pillaged the Balearic Islands and raided Mauretania. Taking the port of Cartagena let them act widely at sea, the start of a sea-borne way of war that would shape the rest of their history. In 428 Gunderic took Seville again but died besieging its church, and his half-brother Genseric succeeded him unchallenged. Genseric was the illegitimate son of a slave mother, and he soon beat back a Suebi attack from Lusitania near Merida.",
+   "positions": {
+    "vfleet": {
+     "at": [
+      2.65,
+      39.57
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vfleet",
+     "type": "sail",
+     "path": [
+      [
+       -0.988,
+       37.616
+      ],
+      [
+       0.7,
+       38.4
+      ],
+      [
+       2.65,
+       39.57
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 425,
+    "month": 1,
+    "end": {
+     "year": 428,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -2.0,
+     38.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Gunderic",
+     "wikidata": "Q52995",
+     "role": "died at Seville"
+    },
+    {
+     "name": "Geiseric",
+     "wikidata": "Q152127",
+     "role": "succeeded 428"
+    },
+    {
+     "name": "Balearic Islands",
+     "wikidata": "Q5765",
+     "role": "pillaged"
+    }
+   ],
+   "features": {
+    "cartagena": {
+     "active": true,
+     "state": "captured",
+     "by": "v"
+    }
+   }
+  },
+  {
+   "id": "crossing",
+   "title": "Crossing to Africa",
+   "time": "429",
+   "narrative": "In 429 the Vandals left Spain under Genseric and crossed at the Strait of Gibraltar into the northern Maghreb. Procopius' figure of 80,000 Vandals and Alans together is doubted; Peter Heather suggests an army of perhaps 15,000 to 20,000. Procopius also says they came at the invitation of Bonifatius, the Roman commander in Africa, though that claim is itself uncertain. Behind them Spain stayed almost wholly in Roman hands until 439, when the Suebi moved south and took Merida.",
+   "positions": {
+    "vfleet": {
+     "state": "hidden"
+    },
+    "vandals": {
+     "at": [
+      -5.804,
+      35.769
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vandals",
+     "type": "sail",
+     "path": [
+      [
+       -5.995,
+       37.389
+      ],
+      [
+       -6.29,
+       36.53
+      ],
+      [
+       -5.605,
+       36.013
+      ],
+      [
+       -5.804,
+       35.769
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 429,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     -4.0,
+     36.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Geiseric",
+     "wikidata": "Q152127",
+     "role": "led the crossing"
+    },
+    {
+     "name": "Bonifatius",
+     "wikidata": "Q463954",
+     "role": "Roman commander in Africa"
+    }
+   ],
+   "features": {
+    "baetica": {
+     "active": false
+    },
+    "cartagena": {
+     "active": false
+    },
+    "route": {
+     "line": [
+      [
+       8.274,
+       50.0
+      ],
+      [
+       7.7814,
+       49.8737
+      ],
+      [
+       7.2914,
+       49.7453
+      ],
+      [
+       6.8039,
+       49.6149
+      ],
+      [
+       6.3192,
+       49.4825
+      ],
+      [
+       5.837,
+       49.348
+      ],
+      [
+       5.3575,
+       49.2115
+      ],
+      [
+       4.8806,
+       49.0731
+      ],
+      [
+       4.4065,
+       48.9327
+      ],
+      [
+       3.9349,
+       48.7904
+      ],
+      [
+       3.4661,
+       48.6461
+      ],
+      [
+       3.0,
+       48.5
+      ],
+      [
+       2.7395,
+       48.1894
+      ],
+      [
+       2.482,
+       47.8783
+      ],
+      [
+       2.2277,
+       47.5666
+      ],
+      [
+       1.9764,
+       47.2543
+      ],
+      [
+       1.728,
+       46.9415
+      ],
+      [
+       1.4825,
+       46.6282
+      ],
+      [
+       1.2399,
+       46.3144
+      ],
+      [
+       1.0,
+       46.0
+      ],
+      [
+       1.0657,
+       45.6578
+      ],
+      [
+       1.1307,
+       45.3156
+      ],
+      [
+       1.1948,
+       44.9734
+      ],
+      [
+       1.2582,
+       44.6311
+      ],
+      [
+       1.3209,
+       44.2887
+      ],
+      [
+       1.3828,
+       43.9464
+      ],
+      [
+       1.444,
+       43.604
+      ],
+      [
+       1.0064,
+       43.5305
+      ],
+      [
+       0.5698,
+       43.4553
+      ],
+      [
+       0.1343,
+       43.3785
+      ],
+      [
+       -0.3,
+       43.3
+      ],
+      [
+       -0.64,
+       43.1805
+      ],
+      [
+       -0.9787,
+       43.06
+      ],
+      [
+       -1.316,
+       42.9385
+      ],
+      [
+       -1.652,
+       42.816
+      ],
+      [
+       -2.064,
+       42.7257
+      ],
+      [
+       -2.4749,
+       42.634
+      ],
+      [
+       -2.8845,
+       42.5408
+      ],
+      [
+       -3.2929,
+       42.4461
+      ],
+      [
+       -3.7,
+       42.35
+      ],
+      [
+       -4.1713,
+       42.3759
+      ],
+      [
+       -4.643,
+       42.3998
+      ],
+      [
+       -5.115,
+       42.4218
+      ],
+      [
+       -5.5874,
+       42.4419
+      ],
+      [
+       -6.06,
+       42.46
+      ],
+      [
+       -6.0497,
+       42.1333
+      ],
+      [
+       -6.0396,
+       41.8067
+      ],
+      [
+       -6.0295,
+       41.48
+      ],
+      [
+       -6.0196,
+       41.1533
+      ],
+      [
+       -6.0098,
+       40.8267
+      ],
+      [
+       -6.0,
+       40.5
+      ],
+      [
+       -6.0693,
+       40.1841
+      ],
+      [
+       -6.1379,
+       39.8681
+      ],
+      [
+       -6.2059,
+       39.5521
+      ],
+      [
+       -6.2732,
+       39.2361
+      ],
+      [
+       -6.34,
+       38.92
+      ],
+      [
+       -6.2698,
+       38.6139
+      ],
+      [
+       -6.2003,
+       38.3077
+      ],
+      [
+       -6.1313,
+       38.0015
+      ],
+      [
+       -6.0629,
+       37.6953
+      ],
+      [
+       -5.995,
+       37.389
+      ],
+      [
+       -6.0941,
+       37.1027
+      ],
+      [
+       -6.1924,
+       36.8164
+      ],
+      [
+       -6.29,
+       36.53
+      ],
+      [
+       -6.0607,
+       36.3581
+      ],
+      [
+       -5.8323,
+       36.1858
+      ],
+      [
+       -5.605,
+       36.013
+      ],
+      [
+       -5.804,
+       35.769
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hippo",
+   "title": "The siege of Hippo Regius",
+   "time": "430-432",
+   "narrative": "Advancing east, the Vandals defeated Bonifatius on the Numidian border in 430 and besieged him in Hippo Regius. Augustine died inside the city on 28 August 430. The siege was lifted in July or August 431, and in 432 Genseric beat Bonifatius and Aspar's eastern troops together and took Hippo without a fight, making it his first capital. The Maghreb leg of the march is reconstructed from the coast road; the sources name only the border and Hippo.",
+   "positions": {
+    "vandals": {
+     "at": [
+      7.755,
+      36.898
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vandals",
+     "type": "migrate",
+     "path": [
+      [
+       -5.804,
+       35.769
+      ],
+      [
+       -2.9,
+       35.3
+      ],
+      [
+       2.0,
+       36.6
+      ],
+      [
+       6.608,
+       36.364
+      ],
+      [
+       7.755,
+       36.898
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 430,
+    "month": 5,
+    "end": {
+     "year": 432,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     36.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Geiseric",
+     "wikidata": "Q152127",
+     "role": "besieger"
+    },
+    {
+     "name": "Bonifatius",
+     "wikidata": "Q463954",
+     "role": "defender"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       8.274,
+       50.0
+      ],
+      [
+       7.7814,
+       49.8737
+      ],
+      [
+       7.2914,
+       49.7453
+      ],
+      [
+       6.8039,
+       49.6149
+      ],
+      [
+       6.3192,
+       49.4825
+      ],
+      [
+       5.837,
+       49.348
+      ],
+      [
+       5.3575,
+       49.2115
+      ],
+      [
+       4.8806,
+       49.0731
+      ],
+      [
+       4.4065,
+       48.9327
+      ],
+      [
+       3.9349,
+       48.7904
+      ],
+      [
+       3.4661,
+       48.6461
+      ],
+      [
+       3.0,
+       48.5
+      ],
+      [
+       2.7395,
+       48.1894
+      ],
+      [
+       2.482,
+       47.8783
+      ],
+      [
+       2.2277,
+       47.5666
+      ],
+      [
+       1.9764,
+       47.2543
+      ],
+      [
+       1.728,
+       46.9415
+      ],
+      [
+       1.4825,
+       46.6282
+      ],
+      [
+       1.2399,
+       46.3144
+      ],
+      [
+       1.0,
+       46.0
+      ],
+      [
+       1.0657,
+       45.6578
+      ],
+      [
+       1.1307,
+       45.3156
+      ],
+      [
+       1.1948,
+       44.9734
+      ],
+      [
+       1.2582,
+       44.6311
+      ],
+      [
+       1.3209,
+       44.2887
+      ],
+      [
+       1.3828,
+       43.9464
+      ],
+      [
+       1.444,
+       43.604
+      ],
+      [
+       1.0064,
+       43.5305
+      ],
+      [
+       0.5698,
+       43.4553
+      ],
+      [
+       0.1343,
+       43.3785
+      ],
+      [
+       -0.3,
+       43.3
+      ],
+      [
+       -0.64,
+       43.1805
+      ],
+      [
+       -0.9787,
+       43.06
+      ],
+      [
+       -1.316,
+       42.9385
+      ],
+      [
+       -1.652,
+       42.816
+      ],
+      [
+       -2.064,
+       42.7257
+      ],
+      [
+       -2.4749,
+       42.634
+      ],
+      [
+       -2.8845,
+       42.5408
+      ],
+      [
+       -3.2929,
+       42.4461
+      ],
+      [
+       -3.7,
+       42.35
+      ],
+      [
+       -4.1713,
+       42.3759
+      ],
+      [
+       -4.643,
+       42.3998
+      ],
+      [
+       -5.115,
+       42.4218
+      ],
+      [
+       -5.5874,
+       42.4419
+      ],
+      [
+       -6.06,
+       42.46
+      ],
+      [
+       -6.0497,
+       42.1333
+      ],
+      [
+       -6.0396,
+       41.8067
+      ],
+      [
+       -6.0295,
+       41.48
+      ],
+      [
+       -6.0196,
+       41.1533
+      ],
+      [
+       -6.0098,
+       40.8267
+      ],
+      [
+       -6.0,
+       40.5
+      ],
+      [
+       -6.0693,
+       40.1841
+      ],
+      [
+       -6.1379,
+       39.8681
+      ],
+      [
+       -6.2059,
+       39.5521
+      ],
+      [
+       -6.2732,
+       39.2361
+      ],
+      [
+       -6.34,
+       38.92
+      ],
+      [
+       -6.2698,
+       38.6139
+      ],
+      [
+       -6.2003,
+       38.3077
+      ],
+      [
+       -6.1313,
+       38.0015
+      ],
+      [
+       -6.0629,
+       37.6953
+      ],
+      [
+       -5.995,
+       37.389
+      ],
+      [
+       -6.0941,
+       37.1027
+      ],
+      [
+       -6.1924,
+       36.8164
+      ],
+      [
+       -6.29,
+       36.53
+      ],
+      [
+       -6.0607,
+       36.3581
+      ],
+      [
+       -5.8323,
+       36.1858
+      ],
+      [
+       -5.605,
+       36.013
+      ],
+      [
+       -5.804,
+       35.769
+      ],
+      [
+       -5.3871,
+       35.7063
+      ],
+      [
+       -4.9708,
+       35.6421
+      ],
+      [
+       -4.5553,
+       35.5765
+      ],
+      [
+       -4.1404,
+       35.5095
+      ],
+      [
+       -3.7262,
+       35.4411
+      ],
+      [
+       -3.3127,
+       35.3712
+      ],
+      [
+       -2.9,
+       35.3
+      ],
+      [
+       -2.4979,
+       35.4159
+      ],
+      [
+       -2.0946,
+       35.5304
+      ],
+      [
+       -1.6902,
+       35.6436
+      ],
+      [
+       -1.2847,
+       35.7554
+      ],
+      [
+       -0.878,
+       35.8658
+      ],
+      [
+       -0.4702,
+       35.9749
+      ],
+      [
+       -0.0612,
+       36.0826
+      ],
+      [
+       0.3488,
+       36.1889
+      ],
+      [
+       0.76,
+       36.2938
+      ],
+      [
+       1.1722,
+       36.3973
+      ],
+      [
+       1.5856,
+       36.4994
+      ],
+      [
+       2.0,
+       36.6
+      ],
+      [
+       2.42,
+       36.5859
+      ],
+      [
+       2.8397,
+       36.5703
+      ],
+      [
+       3.2594,
+       36.5532
+      ],
+      [
+       3.6788,
+       36.5347
+      ],
+      [
+       4.098,
+       36.5147
+      ],
+      [
+       4.517,
+       36.4932
+      ],
+      [
+       4.9357,
+       36.4703
+      ],
+      [
+       5.3542,
+       36.4459
+      ],
+      [
+       5.7724,
+       36.4201
+      ],
+      [
+       6.1904,
+       36.3928
+      ],
+      [
+       6.608,
+       36.364
+      ],
+      [
+       6.9886,
+       36.5432
+      ],
+      [
+       7.3709,
+       36.7212
+      ],
+      [
+       7.755,
+       36.898
+      ]
+     ]
+    },
+    "hippo": {
+     "active": true,
+     "state": "captured",
+     "by": "v"
+    }
+   }
+  },
+  {
+   "id": "carthage",
+   "title": "Carthage falls",
+   "time": "19 October 439",
+   "narrative": "A treaty of 435 gave the Vandals Mauretania and western Numidia. Genseric broke it in 439, invaded Africa Proconsularis and took Carthage on 19 October, reportedly without a fight while the inhabitants watched the races. He made it his capital and styled himself king of the Vandals and Alans. The historian Cameron suggests Vandal rule may not have been unwelcome, since the great landowners were unpopular, and archaeology suggests less ruin than ancient writers such as Victor of Vita describe.",
+   "positions": {
+    "vandals": {
+     "at": [
+      10.323,
+      36.853
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vandals",
+     "type": "migrate",
+     "path": [
+      [
+       7.755,
+       36.898
+      ],
+      [
+       9.0,
+       36.8
+      ],
+      [
+       10.323,
+       36.853
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 439,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     8.0,
+     36.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Vandal Kingdom",
+     "wikidata": "Q10416611",
+     "role": "kingdom founded",
+     "show": true
+    },
+    {
+     "name": "Carthage",
+     "wikidata": "Q6343",
+     "role": "new capital"
+    },
+    {
+     "name": "Geiseric",
+     "wikidata": "Q152127",
+     "role": "king"
+    },
+    {
+     "name": "Africa Proconsularis",
+     "wikidata": "Q181238",
+     "role": "invaded 439"
+    }
+   ],
+   "features": {
+    "kingdom435": {
+     "active": true,
+     "area": [
+      [
+       5.4914,
+       35.8363
+      ],
+      [
+       5.2787,
+       35.8463
+      ],
+      [
+       2.8551,
+       36.4302
+      ],
+      [
+       2.6309,
+       36.6449
+      ],
+      [
+       2.6665,
+       36.9237
+      ],
+      [
+       2.8582,
+       37.0714
+      ],
+      [
+       3.0312,
+       37.1089
+      ],
+      [
+       7.7483,
+       37.2576
+      ],
+      [
+       7.9271,
+       37.2304
+      ],
+      [
+       8.1343,
+       37.092
+      ],
+      [
+       8.1915,
+       36.8118
+      ],
+      [
+       7.9775,
+       36.5856
+      ],
+      [
+       6.7613,
+       36.0262
+      ]
+     ]
+    },
+    "route": {
+     "line": [
+      [
+       8.274,
+       50.0
+      ],
+      [
+       7.7814,
+       49.8737
+      ],
+      [
+       7.2914,
+       49.7453
+      ],
+      [
+       6.8039,
+       49.6149
+      ],
+      [
+       6.3192,
+       49.4825
+      ],
+      [
+       5.837,
+       49.348
+      ],
+      [
+       5.3575,
+       49.2115
+      ],
+      [
+       4.8806,
+       49.0731
+      ],
+      [
+       4.4065,
+       48.9327
+      ],
+      [
+       3.9349,
+       48.7904
+      ],
+      [
+       3.4661,
+       48.6461
+      ],
+      [
+       3.0,
+       48.5
+      ],
+      [
+       2.7395,
+       48.1894
+      ],
+      [
+       2.482,
+       47.8783
+      ],
+      [
+       2.2277,
+       47.5666
+      ],
+      [
+       1.9764,
+       47.2543
+      ],
+      [
+       1.728,
+       46.9415
+      ],
+      [
+       1.4825,
+       46.6282
+      ],
+      [
+       1.2399,
+       46.3144
+      ],
+      [
+       1.0,
+       46.0
+      ],
+      [
+       1.0657,
+       45.6578
+      ],
+      [
+       1.1307,
+       45.3156
+      ],
+      [
+       1.1948,
+       44.9734
+      ],
+      [
+       1.2582,
+       44.6311
+      ],
+      [
+       1.3209,
+       44.2887
+      ],
+      [
+       1.3828,
+       43.9464
+      ],
+      [
+       1.444,
+       43.604
+      ],
+      [
+       1.0064,
+       43.5305
+      ],
+      [
+       0.5698,
+       43.4553
+      ],
+      [
+       0.1343,
+       43.3785
+      ],
+      [
+       -0.3,
+       43.3
+      ],
+      [
+       -0.64,
+       43.1805
+      ],
+      [
+       -0.9787,
+       43.06
+      ],
+      [
+       -1.316,
+       42.9385
+      ],
+      [
+       -1.652,
+       42.816
+      ],
+      [
+       -2.064,
+       42.7257
+      ],
+      [
+       -2.4749,
+       42.634
+      ],
+      [
+       -2.8845,
+       42.5408
+      ],
+      [
+       -3.2929,
+       42.4461
+      ],
+      [
+       -3.7,
+       42.35
+      ],
+      [
+       -4.1713,
+       42.3759
+      ],
+      [
+       -4.643,
+       42.3998
+      ],
+      [
+       -5.115,
+       42.4218
+      ],
+      [
+       -5.5874,
+       42.4419
+      ],
+      [
+       -6.06,
+       42.46
+      ],
+      [
+       -6.0497,
+       42.1333
+      ],
+      [
+       -6.0396,
+       41.8067
+      ],
+      [
+       -6.0295,
+       41.48
+      ],
+      [
+       -6.0196,
+       41.1533
+      ],
+      [
+       -6.0098,
+       40.8267
+      ],
+      [
+       -6.0,
+       40.5
+      ],
+      [
+       -6.0693,
+       40.1841
+      ],
+      [
+       -6.1379,
+       39.8681
+      ],
+      [
+       -6.2059,
+       39.5521
+      ],
+      [
+       -6.2732,
+       39.2361
+      ],
+      [
+       -6.34,
+       38.92
+      ],
+      [
+       -6.2698,
+       38.6139
+      ],
+      [
+       -6.2003,
+       38.3077
+      ],
+      [
+       -6.1313,
+       38.0015
+      ],
+      [
+       -6.0629,
+       37.6953
+      ],
+      [
+       -5.995,
+       37.389
+      ],
+      [
+       -6.0941,
+       37.1027
+      ],
+      [
+       -6.1924,
+       36.8164
+      ],
+      [
+       -6.29,
+       36.53
+      ],
+      [
+       -6.0607,
+       36.3581
+      ],
+      [
+       -5.8323,
+       36.1858
+      ],
+      [
+       -5.605,
+       36.013
+      ],
+      [
+       -5.804,
+       35.769
+      ],
+      [
+       -5.3871,
+       35.7063
+      ],
+      [
+       -4.9708,
+       35.6421
+      ],
+      [
+       -4.5553,
+       35.5765
+      ],
+      [
+       -4.1404,
+       35.5095
+      ],
+      [
+       -3.7262,
+       35.4411
+      ],
+      [
+       -3.3127,
+       35.3712
+      ],
+      [
+       -2.9,
+       35.3
+      ],
+      [
+       -2.4979,
+       35.4159
+      ],
+      [
+       -2.0946,
+       35.5304
+      ],
+      [
+       -1.6902,
+       35.6436
+      ],
+      [
+       -1.2847,
+       35.7554
+      ],
+      [
+       -0.878,
+       35.8658
+      ],
+      [
+       -0.4702,
+       35.9749
+      ],
+      [
+       -0.0612,
+       36.0826
+      ],
+      [
+       0.3488,
+       36.1889
+      ],
+      [
+       0.76,
+       36.2938
+      ],
+      [
+       1.1722,
+       36.3973
+      ],
+      [
+       1.5856,
+       36.4994
+      ],
+      [
+       2.0,
+       36.6
+      ],
+      [
+       2.42,
+       36.5859
+      ],
+      [
+       2.8397,
+       36.5703
+      ],
+      [
+       3.2594,
+       36.5532
+      ],
+      [
+       3.6788,
+       36.5347
+      ],
+      [
+       4.098,
+       36.5147
+      ],
+      [
+       4.517,
+       36.4932
+      ],
+      [
+       4.9357,
+       36.4703
+      ],
+      [
+       5.3542,
+       36.4459
+      ],
+      [
+       5.7724,
+       36.4201
+      ],
+      [
+       6.1904,
+       36.3928
+      ],
+      [
+       6.608,
+       36.364
+      ],
+      [
+       6.9886,
+       36.5432
+      ],
+      [
+       7.3709,
+       36.7212
+      ],
+      [
+       7.755,
+       36.898
+      ],
+      [
+       8.1704,
+       36.8668
+      ],
+      [
+       8.5854,
+       36.8341
+      ],
+      [
+       9.0,
+       36.8
+      ],
+      [
+       9.4408,
+       36.8193
+      ],
+      [
+       9.8818,
+       36.837
+      ],
+      [
+       10.323,
+       36.853
+      ]
+     ]
+    },
+    "carthage": {
+     "active": true,
+     "state": "captured",
+     "by": "v"
+    }
+   }
+  },
+  {
+   "id": "treaty442",
+   "title": "Recognised kingdom",
+   "time": "442",
+   "narrative": "The Vandals raided Sicily in 440 and failed before Palermo, and again near Agrigento in 442. An eastern expedition of 441 got only as far as Sicily. In 442 Valentinian III made peace, and the Vandal state became the first barbarian kingdom recognised as independent on former Roman land. It held Proconsular Africa, Byzacena, Tripolitania and the eastern half of Numidia, while Rome kept the western provinces until 455. The shaded area is only a rough outline of those provinces, from Hippo to Tripolitania.",
+   "date": {
+    "year": 442,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     9.0,
+     36.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Vandal Kingdom",
+     "wikidata": "Q10416611",
+     "role": "recognised by treaty",
+     "show": true
+    },
+    {
+     "name": "Valentinian III",
+     "wikidata": "Q170026",
+     "role": "made peace"
+    }
+   ],
+   "features": {
+    "kingdom435": {
+     "active": false
+    },
+    "kingdom": {
+     "active": true,
+     "area": [
+      [
+       [
+        14.5329,
+        32.7313
+       ],
+       [
+        14.5553,
+        32.6046
+       ],
+       [
+        14.492,
+        32.4882
+       ],
+       [
+        14.3132,
+        32.412
+       ],
+       [
+        12.4117,
+        32.5743
+       ],
+       [
+        10.0897,
+        33.6286
+       ],
+       [
+        9.9264,
+        33.6521
+       ],
+       [
+        7.859,
+        35.2394
+       ],
+       [
+        7.0966,
+        36.4437
+       ],
+       [
+        7.1425,
+        36.6031
+       ],
+       [
+        7.5601,
+        37.1184
+       ],
+       [
+        7.7579,
+        37.1678
+       ],
+       [
+        10.3349,
+        37.1226
+       ],
+       [
+        10.4627,
+        37.0986
+       ],
+       [
+        10.6094,
+        36.9957
+       ],
+       [
+        11.0882,
+        34.7344
+       ],
+       [
+        11.0362,
+        34.5945
+       ],
+       [
+        10.5634,
+        33.9811
+       ],
+       [
+        14.3855,
+        32.8463
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "rome",
+   "title": "The sack of Rome",
+   "time": "June 455",
+   "narrative": "In 455 Petronius Maximus killed Valentinian III, seized the western throne and forced the widow Licinia Eudoxia to marry him. After a letter from her begged Genseric's son to rescue her, the Vandals sailed for Rome. They took the city and plundered it for about two weeks. Prosper of Aquitaine gives the only fifth-century report that Pope Leo received Genseric on 2 June and implored him to refrain from murder and burning; whether this saved Rome is questioned. The Vandals carried off great plunder, and Eudoxia and her daughters Eudocia and Placidia, to Carthage.",
+   "positions": {
+    "vfleet": {
+     "at": [
+      12.286,
+      41.754
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vfleet",
+     "type": "sail",
+     "path": [
+      [
+       10.323,
+       36.853
+      ],
+      [
+       11.042,
+       37.084
+      ],
+      [
+       12.0,
+       39.5
+      ],
+      [
+       12.286,
+       41.754
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 455,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     11.5,
+     39.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Valentinian III",
+     "wikidata": "Q170026",
+     "role": "murdered"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "Rome sacked",
+     "show": true
+    },
+    {
+     "name": "Geiseric",
+     "wikidata": "Q152127",
+     "role": "led the fleet"
+    }
+   ],
+   "features": {
+    "seaway": {
+     "active": true,
+     "line": [
+      [
+       10.323,
+       36.853
+      ],
+      [
+       10.682,
+       36.969
+      ],
+      [
+       11.042,
+       37.084
+      ],
+      [
+       11.1583,
+       37.3864
+      ],
+      [
+       11.2756,
+       37.6887
+      ],
+      [
+       11.3938,
+       37.9909
+      ],
+      [
+       11.513,
+       38.293
+      ],
+      [
+       11.6332,
+       38.5949
+      ],
+      [
+       11.7544,
+       38.8967
+      ],
+      [
+       11.8767,
+       39.1984
+      ],
+      [
+       12.0,
+       39.5
+      ],
+      [
+       12.0397,
+       39.822
+      ],
+      [
+       12.0798,
+       40.1441
+      ],
+      [
+       12.1202,
+       40.4661
+      ],
+      [
+       12.1611,
+       40.7881
+      ],
+      [
+       12.2023,
+       41.1101
+      ],
+      [
+       12.2439,
+       41.432
+      ],
+      [
+       12.286,
+       41.754
+      ]
+     ]
+    },
+    "rome": {
+     "active": true,
+     "state": "captured",
+     "by": "v"
+    }
+   }
+  },
+  {
+   "id": "naval",
+   "title": "A sea of the Vandals",
+   "time": "456-468",
+   "narrative": "In 455 Genseric seized the Balearics, Sardinia, Corsica and Malta, and his fleet came to control much of the western Mediterranean; in Old English the sea was Wendelsae, the Sea of the Vandals. Ricimer defeated a Vandal fleet of 60 ships at Agrigentum and Corsica in 456, and Majorian beat a force returning from a raid on Campania at the Garigliano in 457, but his own expedition was defeated at Cartagena in 460. In 468 a huge joint expedition under Basiliscus, reportedly of 1,000 ships, failed at Cap Bon: the Vandals captured the western fleet and destroyed the eastern with fire ships. A Vandal attack on the Peloponnese was then driven back.",
+   "positions": {
+    "vfleet": {
+     "at": [
+      11.042,
+      37.084
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vfleet",
+     "type": "sail",
+     "path": [
+      [
+       12.286,
+       41.754
+      ],
+      [
+       12.0,
+       39.5
+      ],
+      [
+       11.042,
+       37.084
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 456,
+    "month": 1,
+    "end": {
+     "year": 468,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     11.0,
+     38.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "Western and Eastern fleets",
+     "show": true
+    },
+    {
+     "name": "Vandal Kingdom",
+     "wikidata": "Q10416611",
+     "role": "victorious at sea",
+     "show": true
+    },
+    {
+     "name": "Sardinia",
+     "wikidata": "Q1462",
+     "role": "seized 455"
+    },
+    {
+     "name": "Corsica",
+     "wikidata": "Q14112",
+     "role": "seized 455"
+    }
+   ],
+   "features": {
+    "capbon": {
+     "active": true
+    },
+    "rome": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "decline",
+   "title": "Peace, kings and Berbers",
+   "time": "477-530",
+   "narrative": "Genseric died on 25 January 477, aged about 88, after concluding a perpetual peace with Constantinople in 476. Sicily, held since 469, was given up to Odoacer in 477 except for the port of Lilybaeum, lost in 491. Genseric's successors, Huneric, Gunthamund, Thrasamund and Hilderic, held the kingdom while pressure from the Moors grew; the Berbers inflicted two major defeats on the Vandals between 496 and 530. Religious strife between the Arian court and Catholics marked the reigns. Hilderic, tolerant but unwarlike, was overthrown by his cousin Gelimer in 530 after a defeat by the Moors.",
+   "date": {
+    "year": 477,
+    "month": 1,
+    "end": {
+     "year": 530,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     8.0,
+     35.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Geiseric",
+     "wikidata": "Q152127",
+     "role": "died 477"
+    },
+    {
+     "name": "Huneric",
+     "wikidata": "Q81140",
+     "role": "son and successor"
+    },
+    {
+     "name": "Hilderic",
+     "wikidata": "Q310962",
+     "role": "deposed 530"
+    },
+    {
+     "name": "Vandal Kingdom",
+     "wikidata": "Q10416611",
+     "show": true
+    }
+   ],
+   "features": {
+    "lilybaeum": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "belisarius",
+   "title": "Ad Decimum and Carthage",
+   "time": "September 533",
+   "narrative": "Justinian declared war with the stated aim of restoring Hilderic; the deposed king was murdered on Gelimer's orders in 533. While the expedition was at sea, a large part of the Vandal army and fleet under Gelimer's brother Tzazo was away in Sardinia to put down a rebellion. Belisarius landed unopposed at Caputvada and marched north along the coast, the fleet keeping pace. At Ad Decimum on 13 September Gelimer was close to winning until the fall of his brother Ammatas and nephew Gibamund broke his nerve. Belisarius entered Carthage soon afterward.",
+   "positions": {
+    "vfleet": {
+     "at": [
+      9.0,
+      40.0
+     ]
+    },
+    "belisarius": {
+     "at": [
+      10.323,
+      36.853
+     ]
+    },
+    "vandals": {
+     "at": [
+      10.08,
+      36.72
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "vfleet",
+     "type": "sail",
+     "path": [
+      [
+       10.323,
+       36.853
+      ],
+      [
+       9.6,
+       38.5
+      ],
+      [
+       9.0,
+       40.0
+      ]
+     ]
+    },
+    {
+     "unit": "belisarius",
+     "type": "attack",
+     "path": [
+      [
+       11.159,
+       35.217
+      ],
+      [
+       11.046,
+       35.392
+      ],
+      [
+       10.881,
+       35.675
+      ],
+      [
+       10.641,
+       35.829
+      ],
+      [
+       10.506,
+       36.032
+      ],
+      [
+       10.612,
+       36.4
+      ],
+      [
+       10.45,
+       36.62
+      ],
+      [
+       10.225,
+       36.765
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "belisarius",
+     "type": "advance",
+     "path": [
+      [
+       10.225,
+       36.765
+      ],
+      [
+       10.323,
+       36.853
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 533,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     10.0,
+     37.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "invaders",
+     "show": true
+    },
+    {
+     "name": "Justinian I",
+     "wikidata": "Q41866",
+     "role": "emperor"
+    },
+    {
+     "name": "Vandal Kingdom",
+     "wikidata": "Q10416611",
+     "role": "defenders",
+     "show": true
+    },
+    {
+     "name": "Sardinia",
+     "wikidata": "Q1462",
+     "role": "Tzazo's expedition"
+    }
+   ],
+   "features": {
+    "carthage": {
+     "state": "captured",
+     "by": "b"
+    },
+    "adddec": {
+     "active": true
+    },
+    "lilybaeum": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "tricamarum",
+   "title": "Tricamarum and surrender",
+   "time": "December 533 to 534",
+   "narrative": "On 15 December 533 Belisarius and Gelimer met again at Tricamarum, put 27 or 32 km west of Carthage by different accounts. The Vandals fought well but broke when Tzazo fell. Belisarius advanced to Hippo, the second city of the kingdom, and in 534 Gelimer surrendered, ending the Vandal kingdom. North Africa became a Roman province again. Some Vandals joined the Berbers, others were shipped east into the imperial army, and Gelimer received estates in Galatia. In the words of the historian Roger Collins, as a distinct ethnic unit they disappeared.",
+   "positions": {
+    "vandals": {
+     "at": [
+      10.0,
+      36.83
+     ],
+     "state": "routed"
+    },
+    "belisarius": {
+     "at": [
+      7.755,
+      36.898
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "belisarius",
+     "type": "attack",
+     "path": [
+      [
+       10.323,
+       36.853
+      ],
+      [
+       10.0,
+       36.83
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "belisarius",
+     "type": "advance",
+     "path": [
+      [
+       10.0,
+       36.83
+      ],
+      [
+       8.5,
+       36.8
+      ],
+      [
+       7.755,
+       36.898
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 533,
+    "month": 12,
+    "end": {
+     "year": 534,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     9.0,
+     36.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "conquerors",
+     "show": true
+    },
+    {
+     "name": "Justinian I",
+     "wikidata": "Q41866",
+     "role": "emperor"
+    },
+    {
+     "name": "Vandal Kingdom",
+     "wikidata": "Q10416611",
+     "role": "ended",
+     "show": true
+    }
+   ],
+   "features": {
+    "tricamarum": {
+     "active": true
+    },
+    "hippo": {
+     "state": "captured",
+     "by": "b"
+    }
+   }
+  }
+ ]
+}

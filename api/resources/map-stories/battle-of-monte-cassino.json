@@ -1,0 +1,1827 @@
+{
+ "schema": 3,
+ "slug": "battle-of-monte-cassino",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Monte Cassino",
+  "wikidata": "Q335288"
+ },
+ "title": "Battle of Monte Cassino",
+ "date_label": "17 January - 18 May 1944",
+ "year": 1944,
+ "intro": "Between mid-January and mid-May 1944 the Allies made four attempts to break the Gustav Line\n            at Cassino, where the abbey of Monte Cassino looks down on the Rapido and Liri valleys and the road to\n            Rome. The first battle (January to early February) saw crossings of the Garigliano and Gari, the\n            near-destruction of the US 141st Infantry Regiment and a long American fight in the mountains north of\n            Cassino. The second (February) brought the bombing of the abbey, then failed attacks by Indian, British\n            and Maori troops. The third (March) began with heavy bombing of the town and stalled in rain and rubble.\n            The fourth, Operation Diadem in May, struck along a 32-kilometre front, and the Poles raised their flag\n            over the ruins on 18 May. The map shows the chief positions, simplified.",
+ "outcome": "Allied victory on 18 May 1944: the Germans left the Cassino heights for the Hitler Line, at a very\n            heavy cost to both sides.",
+ "uncertainty": "Hill positions (Point 593, Hangman's Hill, Castle Hill), the route of the Cavendish Road, the\n            line of the Hitler Line and the placement of the French, Goumier, XIII Corps and German Liri-valley units\n            are reconstructed (marked conjectural). Unit frontages are schematic. The source gives no exact positions\n            for the 1st Parachute Division's counter-attack on 19 March. Its bomb figures disagree: 1,400 tonnes on\n            the abbey in its summary but 1,150 in its account of the raid, and 750 tonnes on the town on 15 March in\n            its battle account but 1,250 in its casualty section. Casualty totals depend on the count: Axelrod gives\n            about 55,000 Allied and 20,000 German casualties; Parker, counting Anzio and the capture of Rome, over\n            105,000 Allied and at least 80,000 Axis.",
+ "sources": [
+  {
+   "title": "Battle of Monte Cassino - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Monte_Cassino",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "Allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United Kingdom",
+    "wikidata": "Q145"
+   },
+   "commanders": [
+    {
+     "name": "Harold Alexander",
+     "wikidata": "Q39168",
+     "role": "Allied armies in Italy"
+    },
+    {
+     "name": "Oliver Leese",
+     "wikidata": "Q533801",
+     "role": "Eighth Army"
+    },
+    {
+     "name": "Mark W. Clark",
+     "wikidata": "Q34339",
+     "role": "Fifth Army"
+    }
+   ],
+   "strength": "c. 240,000 men",
+   "losses": "55,000-105,000 casualties, depending on how the campaign is counted"
+  },
+  {
+   "id": "g",
+   "name": "Germany",
+   "color": "#6b7280",
+   "polity": {
+    "name": "Nazi Germany",
+    "wikidata": "Q7318"
+   },
+   "commanders": [
+    {
+     "name": "Albert Kesselring",
+     "wikidata": "Q57134",
+     "role": "Commander in Italy"
+    },
+    {
+     "name": "Heinrich von Vietinghoff",
+     "wikidata": "Q57980",
+     "role": "Tenth Army"
+    },
+    {
+     "name": "Fridolin von Senger und Etterlin",
+     "wikidata": "Q61442",
+     "role": "XIV Panzer Corps"
+    }
+   ],
+   "strength": "c. 140,000 men",
+   "losses": "roughly 20,000-80,000 casualties, depending on the count"
+  }
+ ],
+ "units": [
+  {
+   "id": "a-us36",
+   "side": "a",
+   "kind": "infantry",
+   "label": "US 36th Division"
+  },
+  {
+   "id": "a-fec",
+   "side": "a",
+   "kind": "infantry",
+   "label": "French Expeditionary Corps"
+  },
+  {
+   "id": "a-goum",
+   "side": "a",
+   "kind": "light_infantry",
+   "label": "Moroccan Goumiers",
+   "strength": "c. 7,800"
+  },
+  {
+   "id": "a-4ind",
+   "side": "a",
+   "kind": "infantry",
+   "label": "4th Indian Division"
+  },
+  {
+   "id": "a-nz",
+   "side": "a",
+   "kind": "infantry",
+   "label": "2nd New Zealand Division"
+  },
+  {
+   "id": "a-maori",
+   "side": "a",
+   "kind": "infantry",
+   "label": "28th (Maori) Battalion"
+  },
+  {
+   "id": "a-castle",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Castle Hill garrison"
+  },
+  {
+   "id": "a-gurkha",
+   "side": "a",
+   "kind": "light_infantry",
+   "label": "1/9th Gurkha Rifles"
+  },
+  {
+   "id": "a-armour",
+   "side": "a",
+   "kind": "group",
+   "label": "20th Armoured Regt (tanks)"
+  },
+  {
+   "id": "a-78",
+   "side": "a",
+   "kind": "infantry",
+   "label": "British 78th Division"
+  },
+  {
+   "id": "a-xiii",
+   "side": "a",
+   "kind": "infantry",
+   "label": "British XIII Corps"
+  },
+  {
+   "id": "a-pol",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Polish II Corps"
+  },
+  {
+   "id": "a-pol-cav",
+   "side": "a",
+   "kind": "group",
+   "label": "12th Podolian Cavalry patrol"
+  },
+  {
+   "id": "g-15pz",
+   "side": "g",
+   "kind": "infantry",
+   "label": "15th Panzergrenadier Div"
+  },
+  {
+   "id": "g-cassino",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Cassino garrison"
+  },
+  {
+   "id": "g-1para",
+   "side": "g",
+   "kind": "infantry",
+   "label": "1st Parachute Division"
+  },
+  {
+   "id": "g-593",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Garrison, Point 593"
+  },
+  {
+   "id": "g-valley",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Liri valley defenders"
+  },
+  {
+   "id": "g-hitler",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Hitler Line"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "rapido",
+   "kind": "river",
+   "label": "Rapido",
+   "line": [
+    [
+     13.87158,
+     41.54417
+    ],
+    [
+     13.86969,
+     41.54291
+    ],
+    [
+     13.86728,
+     41.54254
+    ],
+    [
+     13.86609,
+     41.54166
+    ],
+    [
+     13.85999,
+     41.54181
+    ],
+    [
+     13.85596,
+     41.5409
+    ],
+    [
+     13.85307,
+     41.53845
+    ],
+    [
+     13.85009,
+     41.53652
+    ],
+    [
+     13.84822,
+     41.53612
+    ],
+    [
+     13.84685,
+     41.53647
+    ],
+    [
+     13.84636,
+     41.5369
+    ],
+    [
+     13.84498,
+     41.5371
+    ],
+    [
+     13.8401,
+     41.53642
+    ],
+    [
+     13.8365,
+     41.53567
+    ],
+    [
+     13.83482,
+     41.53496
+    ],
+    [
+     13.83327,
+     41.53397
+    ],
+    [
+     13.83162,
+     41.53252
+    ],
+    [
+     13.83117,
+     41.53104
+    ],
+    [
+     13.83128,
+     41.52836
+    ],
+    [
+     13.83096,
+     41.52654
+    ],
+    [
+     13.83312,
+     41.51989
+    ],
+    [
+     13.83429,
+     41.51761
+    ],
+    [
+     13.83768,
+     41.51492
+    ],
+    [
+     13.83884,
+     41.5134
+    ],
+    [
+     13.8405,
+     41.50856
+    ],
+    [
+     13.83855,
+     41.5007
+    ],
+    [
+     13.8396,
+     41.49526
+    ],
+    [
+     13.84052,
+     41.49243
+    ],
+    [
+     13.84053,
+     41.48545
+    ],
+    [
+     13.83881,
+     41.483
+    ],
+    [
+     13.83843,
+     41.47903
+    ],
+    [
+     13.83916,
+     41.47563
+    ],
+    [
+     13.83878,
+     41.47354
+    ],
+    [
+     13.83837,
+     41.47275
+    ],
+    [
+     13.8376,
+     41.47231
+    ]
+   ]
+  },
+  {
+   "id": "gari",
+   "kind": "river",
+   "label": "Gari",
+   "line": [
+    [
+     13.8308,
+     41.48305
+    ],
+    [
+     13.83253,
+     41.48039
+    ],
+    [
+     13.82942,
+     41.47721
+    ],
+    [
+     13.83659,
+     41.4745
+    ],
+    [
+     13.84418,
+     41.46413
+    ],
+    [
+     13.83945,
+     41.46108
+    ],
+    [
+     13.84066,
+     41.45803
+    ],
+    [
+     13.83753,
+     41.45782
+    ],
+    [
+     13.84015,
+     41.45311
+    ],
+    [
+     13.83322,
+     41.44592
+    ],
+    [
+     13.8368,
+     41.44196
+    ],
+    [
+     13.83437,
+     41.43867
+    ],
+    [
+     13.83934,
+     41.43604
+    ],
+    [
+     13.83166,
+     41.42912
+    ],
+    [
+     13.8352,
+     41.42791
+    ],
+    [
+     13.8348,
+     41.42545
+    ],
+    [
+     13.83808,
+     41.42785
+    ],
+    [
+     13.84063,
+     41.42316
+    ],
+    [
+     13.84955,
+     41.42342
+    ],
+    [
+     13.85107,
+     41.42043
+    ],
+    [
+     13.84843,
+     41.41743
+    ],
+    [
+     13.85197,
+     41.41679
+    ],
+    [
+     13.8548,
+     41.42107
+    ],
+    [
+     13.85731,
+     41.41652
+    ],
+    [
+     13.86169,
+     41.41622
+    ],
+    [
+     13.86291,
+     41.40964
+    ]
+   ]
+  },
+  {
+   "id": "monastery-hill",
+   "kind": "hill",
+   "label": "Monastery Hill",
+   "area": [
+    [
+     13.818647,
+     41.495795
+    ],
+    [
+     13.817587,
+     41.496681
+    ],
+    [
+     13.816032,
+     41.49726
+    ],
+    [
+     13.814088,
+     41.497495
+    ],
+    [
+     13.811889,
+     41.497369
+    ],
+    [
+     13.809583,
+     41.496891
+    ],
+    [
+     13.807327,
+     41.496092
+    ],
+    [
+     13.805277,
+     41.495028
+    ],
+    [
+     13.803571,
+     41.493772
+    ],
+    [
+     13.802325,
+     41.492408
+    ],
+    [
+     13.801624,
+     41.49103
+    ],
+    [
+     13.801517,
+     41.489731
+    ],
+    [
+     13.802011,
+     41.488601
+    ],
+    [
+     13.803071,
+     41.487715
+    ],
+    [
+     13.804626,
+     41.487136
+    ],
+    [
+     13.80657,
+     41.486901
+    ],
+    [
+     13.808769,
+     41.487027
+    ],
+    [
+     13.811075,
+     41.487505
+    ],
+    [
+     13.813331,
+     41.488304
+    ],
+    [
+     13.815381,
+     41.489368
+    ],
+    [
+     13.817087,
+     41.490624
+    ],
+    [
+     13.818333,
+     41.491988
+    ],
+    [
+     13.819034,
+     41.493366
+    ],
+    [
+     13.819141,
+     41.494665
+    ]
+   ]
+  },
+  {
+   "id": "castellone",
+   "kind": "hill",
+   "label": "Monte Castellone",
+   "area": [
+    [
+     13.80493,
+     41.520527
+    ],
+    [
+     13.804644,
+     41.521691
+    ],
+    [
+     13.803804,
+     41.522775
+    ],
+    [
+     13.802467,
+     41.523707
+    ],
+    [
+     13.800726,
+     41.524421
+    ],
+    [
+     13.798698,
+     41.52487
+    ],
+    [
+     13.796522,
+     41.525024
+    ],
+    [
+     13.794346,
+     41.52487
+    ],
+    [
+     13.792318,
+     41.524421
+    ],
+    [
+     13.790577,
+     41.523707
+    ],
+    [
+     13.78924,
+     41.522775
+    ],
+    [
+     13.7884,
+     41.521691
+    ],
+    [
+     13.788114,
+     41.520527
+    ],
+    [
+     13.7884,
+     41.519363
+    ],
+    [
+     13.78924,
+     41.518279
+    ],
+    [
+     13.790577,
+     41.517347
+    ],
+    [
+     13.792318,
+     41.516633
+    ],
+    [
+     13.794346,
+     41.516184
+    ],
+    [
+     13.796522,
+     41.51603
+    ],
+    [
+     13.798698,
+     41.516184
+    ],
+    [
+     13.800726,
+     41.516633
+    ],
+    [
+     13.802467,
+     41.517347
+    ],
+    [
+     13.803804,
+     41.518279
+    ],
+    [
+     13.804644,
+     41.519363
+    ]
+   ]
+  },
+  {
+   "id": "trocchio",
+   "kind": "hill",
+   "label": "Monte Trocchio",
+   "area": [
+    [
+     13.873356,
+     41.464769
+    ],
+    [
+     13.87311,
+     41.4657
+    ],
+    [
+     13.872391,
+     41.466568
+    ],
+    [
+     13.871247,
+     41.467313
+    ],
+    [
+     13.869755,
+     41.467884
+    ],
+    [
+     13.868019,
+     41.468244
+    ],
+    [
+     13.866155,
+     41.468366
+    ],
+    [
+     13.864291,
+     41.468244
+    ],
+    [
+     13.862555,
+     41.467884
+    ],
+    [
+     13.861063,
+     41.467313
+    ],
+    [
+     13.859919,
+     41.466568
+    ],
+    [
+     13.8592,
+     41.4657
+    ],
+    [
+     13.858954,
+     41.464769
+    ],
+    [
+     13.8592,
+     41.463838
+    ],
+    [
+     13.859919,
+     41.46297
+    ],
+    [
+     13.861063,
+     41.462225
+    ],
+    [
+     13.862555,
+     41.461654
+    ],
+    [
+     13.864291,
+     41.461294
+    ],
+    [
+     13.866155,
+     41.461172
+    ],
+    [
+     13.868019,
+     41.461294
+    ],
+    [
+     13.869755,
+     41.461654
+    ],
+    [
+     13.871247,
+     41.462225
+    ],
+    [
+     13.872391,
+     41.46297
+    ],
+    [
+     13.87311,
+     41.463838
+    ]
+   ]
+  },
+  {
+   "id": "cassino",
+   "kind": "town",
+   "label": "Cassino",
+   "at": [
+    13.830138,
+    41.492288
+   ]
+  },
+  {
+   "id": "abbey",
+   "kind": "building",
+   "label": "Abbey",
+   "at": [
+    13.81333,
+    41.48995
+   ]
+  },
+  {
+   "id": "albaneta",
+   "kind": "farm",
+   "label": "Albaneta Farm",
+   "at": [
+    13.803725,
+    41.493997
+   ]
+  },
+  {
+   "id": "angelo",
+   "kind": "village",
+   "label": "Sant'Angelo",
+   "at": [
+    13.832059,
+    41.445524
+   ]
+  },
+  {
+   "id": "piumarola",
+   "kind": "village",
+   "label": "Piumarola",
+   "at": [
+    13.767528,
+    41.467737
+   ]
+  },
+  {
+   "id": "route6",
+   "kind": "road",
+   "label": "Route 6",
+   "conjectural": true,
+   "line": [
+    [
+     13.830138,
+     41.491749
+    ],
+    [
+     13.821734,
+     41.483205
+    ],
+    [
+     13.807327,
+     41.480057
+    ],
+    [
+     13.789318,
+     41.478259
+    ],
+    [
+     13.767708,
+     41.47691
+    ]
+   ]
+  },
+  {
+   "id": "cavendish",
+   "kind": "road",
+   "label": "Cavendish Road",
+   "conjectural": true,
+   "line": [
+    [
+     13.818553,
+     41.527272
+    ],
+    [
+     13.809728,
+     41.521426
+    ],
+    [
+     13.804926,
+     41.512433
+    ],
+    [
+     13.803125,
+     41.50254
+    ],
+    [
+     13.803725,
+     41.493997
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "gustav-line",
+   "title": "The Gustav Line",
+   "time": "Mid-January 1944",
+   "narrative": "The Allied Fifth Army reached the Gustav Line on 15 January 1944 after six weeks of costly fighting and sixteen thousand casualties. The German line rested on the Rapido, Gari, Liri and Garigliano valleys and the peaks behind them, with Monastery Hill above Cassino town as its keystone. Clark did not expect an early breakthrough but wanted the attack to draw German reserves south before the Anzio landing of 22 January. The US 36th Division waited east of the Gari; the French Corps prepared a hook through the mountains toward Monte Cairo.",
+   "positions": {
+    "g-15pz": {
+     "at": [
+      13.827737,
+      41.445434
+     ],
+     "facing": 90,
+     "width": 1400,
+     "depth": 140,
+     "shape": "block"
+    },
+    "g-cassino": {
+     "at": [
+      13.825336,
+      41.490849
+     ],
+     "facing": 90,
+     "width": 700,
+     "depth": 160,
+     "shape": "block"
+    },
+    "a-us36": {
+     "at": [
+      13.852949,
+      41.445434
+     ],
+     "facing": 270,
+     "width": 1000,
+     "depth": 100,
+     "shape": "block"
+    },
+    "a-fec": {
+     "at": [
+      13.856551,
+      41.549305
+     ],
+     "facing": 290,
+     "width": 900,
+     "depth": 100,
+     "shape": "block",
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "rapido-crossing",
+   "title": "First battle: the Rapido crossing",
+   "time": "20-22 January",
+   "narrative": "On the night of 20 January the US 36th Division tried to force the swollen Gari on either side of Sant'Angelo. Uncleared mines, poor rehearsal and no way to get armour across left the regiments that crossed alone against the dug-in 15th Panzergrenadier Division. The 143rd's first crossing south of the village was thrown back by mid-morning of 21 January. Both regiments tried again; the 141st pushed on a kilometre but was cut down when daylight came, and by the evening of the 22nd it had virtually ceased to exist, with only 40 men back. The division lost 2,100 men in 48 hours. Farther south the British X Corps had crossed the Garigliano on 17 January, while on the right the French kept up their hook through the mountains.",
+   "positions": {
+    "a-us36": {
+     "at": [
+      13.829225,
+      41.445434
+     ],
+     "width": 900,
+     "state": "engaged"
+    },
+    "g-15pz": {
+     "state": "engaged"
+    },
+    "a-fec": {
+     "at": [
+      13.827737,
+      41.552902
+     ],
+     "facing": 270
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-us36",
+     "type": "attack",
+     "path": [
+      [
+       13.852949,
+       41.445434
+      ],
+      [
+       13.829225,
+       41.445434
+      ]
+     ]
+    },
+    {
+     "unit": "a-fec",
+     "type": "advance",
+     "path": [
+      [
+       13.856551,
+       41.549305
+      ],
+      [
+       13.827737,
+       41.552902
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      13.842144,
+      41.43689
+     ],
+     "text": "36th Div: 2,100 lost in 48 hours",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "indian-division",
+   "title": "Second battle: the mountain approach",
+   "time": "February 1944",
+   "narrative": "The New Zealand Corps took over the sector. Freyberg's plan repeated the pincer: the 4th Indian Division would climb the ridges north of Cassino toward the monastery, while the New Zealanders attacked from the south-east along the railway to the station across the Rapido. Corps headquarters had underrated how hard it was to get the Indians into place and keep them supplied on the ridges. Freyberg himself gave the offensive only an even chance of success.",
+   "positions": {
+    "a-us36": {
+     "state": "hidden"
+    },
+    "a-fec": {
+     "state": "hidden"
+    },
+    "g-15pz": {
+     "state": "ready"
+    },
+    "g-593": {
+     "at": [
+      13.807927,
+      41.496695
+     ],
+     "facing": 140,
+     "width": 280,
+     "depth": 90,
+     "shape": "block",
+     "conjectural": true
+    },
+    "a-4ind": {
+     "at": [
+      13.810329,
+      41.507037
+     ],
+     "facing": 150,
+     "width": 500,
+     "depth": 100,
+     "shape": "block",
+     "conjectural": true
+    },
+    "a-nz": {
+     "at": [
+      13.852949,
+      41.47736
+     ],
+     "facing": 280,
+     "width": 500,
+     "depth": 80,
+     "shape": "block"
+    }
+   }
+  },
+  {
+   "id": "abbey-bombed",
+   "title": "The abbey is bombed",
+   "time": "15 February 1944",
+   "narrative": "Allied officers believed the abbey was a German observation post, although there was no solid evidence and some on the spot doubted it. Tuker of the 4th Indian Division argued that walls ten feet thick could only be broken by heavy bombs. On the morning of 15 February heavy and medium bombers dropped 1,150 to 1,400 tonnes of bombs on the abbey (the counts differ). The only people known to have died in the monastery were some 230 Italian civilians who had sought shelter there. Only a tenth of the bombs from high altitude are thought to have hit the abbey. Afterwards paratroopers of the 1st Parachute Division moved into the ruins and made them a fortress.",
+   "positions": {
+    "g-1para": {
+     "at": [
+      13.81237,
+      41.49031
+     ],
+     "facing": 60,
+     "width": 260,
+     "depth": 160,
+     "shape": "block"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      13.811529,
+      41.492648
+     ],
+     "text": "Abbey bombed: 1,150-1,400 t of bombs",
+     "kind": "event"
+    }
+   ],
+   "features": {
+    "abbey": {
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "feb-assaults",
+   "title": "Second battle: the failed assaults",
+   "time": "15-18 February 1944",
+   "narrative": "Two night attacks by the Royal Sussex on Point 593, by a company and then by the battalion, failed with half or more of the attackers lost each time; over the two nights 12 of 15 officers were lost. On the night of 17 February the Rajputana Rifles and Gurkhas attacked Point 593, Point 444 and the monastery slopes across ravines, with no progress and heavy losses. Meanwhile two companies of the 28th (Maori) Battalion forced the Rapido and took the railway station, holding it behind a smoke screen until two German tanks counter-attacked on 18 February. With no armour or anti-tank guns, they fell back. It had been a close thing: the Germans had not expected to throw them out.",
+   "positions": {
+    "a-4ind": {
+     "at": [
+      13.808652,
+      41.496047
+     ],
+     "facing": 320,
+     "depth": 90,
+     "width": 300,
+     "state": "engaged"
+    },
+    "g-593": {
+     "state": "engaged"
+    },
+    "a-nz": {
+     "state": "hidden"
+    },
+    "a-maori": {
+     "at": [
+      13.83434,
+      41.478708
+     ],
+     "facing": 270,
+     "width": 250,
+     "depth": 60,
+     "shape": "block",
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-4ind",
+     "type": "attack",
+     "path": [
+      [
+       13.810329,
+       41.507037
+      ],
+      [
+       13.808652,
+       41.496047
+      ]
+     ]
+    },
+    {
+     "unit": "a-maori",
+     "type": "attack",
+     "path": [
+      [
+       13.849347,
+       41.481856
+      ],
+      [
+       13.83434,
+       41.478708
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      13.83374,
+      41.47646
+     ],
+     "text": "Maori hold the station, then withdraw",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "third-bombing",
+   "title": "Third battle: bombing of Cassino town",
+   "time": "15 March 1944",
+   "narrative": "This time the attack came from the north, down the Rapido valley into the town. After 21 days of waiting for fair weather, it opened at 08:30 with 750 tonnes of bombs from nearly 500 aircraft (another count in the source gives 1,250 tonnes), then the guns of 746 pieces laid a creeping barrage ahead of the New Zealanders. Only a small part of the bombs fell near the target, but with the shelling about half of the roughly 300 paratroopers in the town were killed. The defenders recovered faster than expected, bomb craters held up the tanks, and rain that evening turned the rubble to mud. The New Zealanders still took Castle Hill and Point 165 at the north end.",
+   "positions": {
+    "a-maori": {
+     "state": "hidden"
+    },
+    "g-cassino": {
+     "at": [
+      13.827137,
+      41.491299
+     ],
+     "facing": 0,
+     "state": "engaged"
+    },
+    "a-nz": {
+     "at": [
+      13.827137,
+      41.492414
+     ],
+     "facing": 180,
+     "state": "engaged"
+    },
+    "a-castle": {
+     "at": [
+      13.824736,
+      41.495346
+     ],
+     "facing": 300,
+     "width": 140,
+     "depth": 70,
+     "shape": "block",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-nz",
+     "type": "attack",
+     "path": [
+      [
+       13.828337,
+       41.505238
+      ],
+      [
+       13.827137,
+       41.492414
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      13.828938,
+      41.495346
+     ],
+     "text": "Bombing 08:30-12:00, then barrage",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "hangmans-hill",
+   "title": "Hangman's Hill and the tank thrust",
+   "time": "16-19 March 1944",
+   "narrative": "A company of the 1/9th Gurkhas took a track that avoided Point 236 and captured Point 435, Hangman's Hill, 250 yards from the monastery, while the Rajputana assault on Point 236 failed. By the evening of 17 March the New Zealanders and armour had pushed through the bottleneck and captured the railway station. On 19 March tanks of the 20th Armoured Regiment drove along a prepared logging road from Caira toward Albaneta Farm and the abbey, but a fierce German counter-attack by the 1st Parachute Division from the monastery onto Castle Hill disrupted the plan and the tanks, without infantry, were knocked out by mid-afternoon.",
+   "positions": {
+    "a-gurkha": {
+     "at": [
+      13.816452,
+      41.489231
+     ],
+     "facing": 250,
+     "width": 130,
+     "depth": 60,
+     "shape": "block",
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "a-nz": {
+     "at": [
+      13.831339,
+      41.479608
+     ],
+     "facing": 270,
+     "state": "ready"
+    },
+    "a-armour": {
+     "at": [
+      13.803965,
+      41.494626
+     ],
+     "facing": 225,
+     "width": 100,
+     "depth": 60,
+     "shape": "block",
+     "conjectural": true,
+     "state": "destroyed"
+    },
+    "g-1para": {
+     "at": [
+      13.823603,
+      41.495836
+     ],
+     "facing": 120,
+     "depth": 140,
+     "width": 300,
+     "state": "engaged"
+    },
+    "a-castle": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-gurkha",
+     "type": "advance",
+     "path": [
+      [
+       13.826536,
+       41.499843
+      ],
+      [
+       13.816452,
+       41.489231
+      ]
+     ]
+    },
+    {
+     "unit": "a-nz",
+     "type": "advance",
+     "path": [
+      [
+       13.827137,
+       41.492414
+      ],
+      [
+       13.83434,
+       41.492648
+      ],
+      [
+       13.831339,
+       41.479608
+      ]
+     ]
+    },
+    {
+     "unit": "a-armour",
+     "type": "advance",
+     "path": [
+      [
+       13.816932,
+       41.525473
+      ],
+      [
+       13.809728,
+       41.521426
+      ],
+      [
+       13.804926,
+       41.512433
+      ],
+      [
+       13.803125,
+       41.50254
+      ],
+      [
+       13.803965,
+       41.494626
+      ]
+     ]
+    },
+    {
+     "unit": "g-1para",
+     "type": "attack",
+     "path": [
+      [
+       13.81237,
+       41.49031
+      ],
+      [
+       13.823603,
+       41.495836
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "third-ends",
+   "title": "Third battle called off",
+   "time": "20-26 March 1944",
+   "narrative": "Elements of the 78th Division were committed on 20 March to hold the town and reinforce Castle Hill, but the attack on Point 445, meant to cut the German reinforcement route, narrowly failed, and the fighting in the town was measured house by house. On 23 March Freyberg, convinced that the New Zealand and Indian divisions were exhausted, called the attack off. The Gurkhas on Hangman's Hill and a New Zealand detachment on Point 202 were extracted, and by 26 March the 78th Division and the 1st Guards Brigade replaced the Indians and New Zealanders. German battalions in the line were down to 40 to 120 men, but the 1st Parachute Division had held.",
+   "positions": {
+    "a-gurkha": {
+     "at": [
+      13.827737,
+      41.496245
+     ],
+     "state": "ready"
+    },
+    "a-armour": {
+     "state": "hidden"
+    },
+    "a-4ind": {
+     "state": "hidden"
+    },
+    "a-78": {
+     "at": [
+      13.810329,
+      41.507037
+     ],
+     "facing": 150,
+     "width": 500,
+     "depth": 100,
+     "shape": "block",
+     "conjectural": true
+    },
+    "a-nz": {
+     "at": [
+      13.848147,
+      41.479608
+     ]
+    },
+    "g-1para": {
+     "at": [
+      13.81237,
+      41.49031
+     ],
+     "facing": 60,
+     "width": 260,
+     "depth": 160,
+     "state": "ready"
+    },
+    "a-castle": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-gurkha",
+     "type": "retreat",
+     "path": [
+      [
+       13.816452,
+       41.489231
+      ],
+      [
+       13.827737,
+       41.496245
+      ]
+     ]
+    },
+    {
+     "unit": "a-nz",
+     "type": "retreat",
+     "path": [
+      [
+       13.831339,
+       41.479608
+      ],
+      [
+       13.848147,
+       41.479608
+      ]
+     ]
+    },
+    {
+     "unit": "g-1para",
+     "type": "retreat",
+     "path": [
+      [
+       13.823603,
+       41.495836
+      ],
+      [
+       13.81237,
+       41.49031
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diadem-opens",
+   "title": "Operation Diadem: the night of 11 May",
+   "time": "11-12 May 1944",
+   "narrative": "Over two months most of the Eighth Army was shifted across Italy in small units, moving by night near the front; dummy tanks filled the lines it left, and fake radio traffic hinted at a landing north of Rome. As late as the second day of the battle Kesselring thought six Allied divisions faced his four on the Cassino front, when in fact there were thirteen. At 23:00 on 11 May 1,060 guns of the Eighth Army and 600 of the Fifth opened fire. The British 4th and 8th Indian Divisions forced the Gari, and the engineers had a bridge up by morning so Canadian tanks could cross. In the hills the Polish II Corps took Point 593 but lost it to a counter-attack, and lost 281 officers and 3,503 other ranks in three days of attacks.",
+   "positions": {
+    "a-castle": {
+     "state": "hidden"
+    },
+    "a-gurkha": {
+     "state": "hidden"
+    },
+    "a-nz": {
+     "state": "hidden"
+    },
+    "g-15pz": {
+     "state": "hidden"
+    },
+    "g-cassino": {
+     "state": "ready"
+    },
+    "g-593": {
+     "label": "4th Parachute Regt",
+     "state": "engaged",
+     "strength_n": 800
+    },
+    "a-pol": {
+     "at": [
+      13.808691,
+      41.496013
+     ],
+     "facing": 320,
+     "width": 700,
+     "depth": 100,
+     "shape": "block",
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "a-78": {
+     "state": "hidden"
+    },
+    "g-valley": {
+     "at": [
+      13.820533,
+      41.445883
+     ],
+     "facing": 90,
+     "width": 2000,
+     "depth": 120,
+     "shape": "block",
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "a-xiii": {
+     "at": [
+      13.821901,
+      41.445883
+     ],
+     "facing": 270,
+     "width": 1800,
+     "depth": 100,
+     "shape": "block",
+     "conjectural": true,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-pol",
+     "type": "attack",
+     "path": [
+      [
+       13.801324,
+       41.510634
+      ],
+      [
+       13.808691,
+       41.496013
+      ]
+     ]
+    },
+    {
+     "unit": "a-xiii",
+     "type": "attack",
+     "path": [
+      [
+       13.85415,
+       41.446783
+      ],
+      [
+       13.821901,
+       41.445883
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      13.844545,
+      41.435091
+     ],
+     "text": "Gari bridged by morning; armour crosses",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "liri-outflanked",
+   "title": "The French break through the Aurunci",
+   "time": "13-15 May 1944",
+   "narrative": "By 13 May the German right wing was giving way. The French Expeditionary Corps took Monte Maio and gave flank support to the Eighth Army in the Liri valley, where Kesselring had thrown in every reserve to gain time to reach the Hitler Line, 13 km behind. On 14 May Moroccan Goumiers crossed the mountains on ground the Germans thought impassable, outflanking the defence; Clark later praised their night work. On 15 May the 78th Division, with an armoured brigade, came through the 4th Division's bridgehead to turn north and isolate Cassino from the Liri valley.",
+   "positions": {
+    "a-fec": {
+     "at": [
+      13.806127,
+      41.351455
+     ],
+     "facing": 330,
+     "width": 1500
+    },
+    "a-goum": {
+     "at": [
+      13.681266,
+      41.377535
+     ],
+     "facing": 280,
+     "width": 600,
+     "depth": 80,
+     "shape": "block",
+     "conjectural": true
+    },
+    "a-xiii": {
+     "at": [
+      13.777313,
+      41.445883
+     ]
+    },
+    "g-valley": {
+     "at": [
+      13.753301,
+      41.452179
+     ]
+    },
+    "g-hitler": {
+     "at": [
+      13.70888,
+      41.480057
+     ],
+     "facing": 150,
+     "width": 6000,
+     "depth": 100,
+     "shape": "block",
+     "frame": false,
+     "conjectural": true
+    },
+    "a-78": {
+     "at": [
+      13.79172,
+      41.468366
+     ],
+     "facing": 300,
+     "depth": 80
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-fec",
+     "type": "advance",
+     "path": [
+      [
+       13.818132,
+       41.329871
+      ],
+      [
+       13.806127,
+       41.351455
+      ]
+     ]
+    },
+    {
+     "unit": "a-goum",
+     "type": "flank",
+     "path": [
+      [
+       13.782115,
+       41.34426
+      ],
+      [
+       13.735292,
+       41.355052
+      ],
+      [
+       13.681266,
+       41.377535
+      ]
+     ]
+    },
+    {
+     "unit": "a-xiii",
+     "type": "advance",
+     "path": [
+      [
+       13.821901,
+       41.445883
+      ],
+      [
+       13.777313,
+       41.445883
+      ]
+     ]
+    },
+    {
+     "unit": "g-valley",
+     "type": "retreat",
+     "path": [
+      [
+       13.820533,
+       41.445883
+      ],
+      [
+       13.753301,
+       41.452179
+      ]
+     ]
+    },
+    {
+     "unit": "a-78",
+     "type": "attack",
+     "path": [
+      [
+       13.822935,
+       41.457574
+      ],
+      [
+       13.79172,
+       41.468366
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      13.830138,
+      41.353253
+     ],
+     "text": "French hold Monte Maio by 13 May",
+     "kind": "capture"
+    }
+   ]
+  },
+  {
+   "id": "polish-second",
+   "title": "The second Polish assault",
+   "time": "17 May 1944",
+   "narrative": "On 17 May General Anders sent the Polish II Corps in again. Under constant artillery and mortar fire from well-prepared positions and with little cover, the fighting was fierce and at times hand-to-hand. With the Allied advance in the Liri valley threatening their line of supply, the Germans decided to leave the Cassino heights for the Hitler Line. The 78th Division swung north behind the town.",
+   "positions": {
+    "a-pol": {
+     "at": [
+      13.808288,
+      41.498943
+     ]
+    },
+    "g-593": {
+     "state": "wavering"
+    },
+    "a-78": {
+     "at": [
+      13.789318,
+      41.479158
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-pol",
+     "type": "attack",
+     "path": [
+      [
+       13.808691,
+       41.496013
+      ],
+      [
+       13.808288,
+       41.498943
+      ]
+     ]
+    },
+    {
+     "unit": "a-78",
+     "type": "attack",
+     "path": [
+      [
+       13.79172,
+       41.468366
+      ],
+      [
+       13.789318,
+       41.479158
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flag-raised",
+   "title": "The ruins are taken",
+   "time": "18 May 1944",
+   "narrative": "In the early hours of 18 May the 78th Division and the Polish II Corps met in the Liri valley two miles west of Cassino town. On the heights the Polish survivors were so battered that it took time to find men able to climb the last few hundred yards. A patrol of the 12th Podolian Cavalry Regiment reached the ruins at about 10:20 and raised a Polish flag, the first over the monastery, followed soon by a British one. The only Germans left were about thirty wounded who could not move.",
+   "positions": {
+    "a-pol-cav": {
+     "at": [
+      13.81261,
+      41.49013
+     ],
+     "facing": 135,
+     "width": 60,
+     "depth": 40,
+     "shape": "block",
+     "conjectural": true
+    },
+    "a-pol": {
+     "state": "ready"
+    },
+    "g-593": {
+     "state": "hidden"
+    },
+    "g-cassino": {
+     "state": "hidden"
+    },
+    "g-1para": {
+     "at": [
+      13.774911,
+      41.497145
+     ]
+    },
+    "a-78": {
+     "at": [
+      13.79172,
+      41.482755
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-pol-cav",
+     "type": "advance",
+     "path": [
+      [
+       13.807807,
+       41.494626
+      ],
+      [
+       13.81261,
+       41.49013
+      ]
+     ]
+    },
+    {
+     "unit": "g-1para",
+     "type": "retreat",
+     "path": [
+      [
+       13.81237,
+       41.49031
+      ],
+      [
+       13.774911,
+       41.497145
+      ]
+     ]
+    },
+    {
+     "unit": "a-78",
+     "type": "attack",
+     "path": [
+      [
+       13.789318,
+       41.479158
+      ],
+      [
+       13.79172,
+       41.482755
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      13.79172,
+      41.478259
+     ],
+     "text": "78th Div and Poles link up, 18 May",
+     "kind": "event"
+    }
+   ]
+  }
+ ]
+}

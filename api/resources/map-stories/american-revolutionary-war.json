@@ -1,0 +1,4752 @@
+{
+ "schema": 3,
+ "slug": "american-revolutionary-war",
+ "kind": "war",
+ "entity": {
+  "name": "American Revolutionary War",
+  "wikidata": "Q40949"
+ },
+ "title": "The American Revolutionary War, 1775–1783",
+ "date_label": "1775–1783",
+ "year": 1775,
+ "period": {
+  "start": {
+   "year": 1775,
+   "month": 4
+  },
+  "end": {
+   "year": 1783,
+   "month": 11
+  }
+ },
+ "camera": {
+  "center": [
+   -76.0,
+   39.5
+  ],
+  "zoom": 4.6
+ },
+ "intro": "The war began on 19 April 1775 at Lexington and Concord, when British troops marched out of Boston to seize\n        militia stores, and it ended with the Treaty of Paris of 3 September 1783, which recognised the independence\n        of the thirteen colonies. The Continental Army under George Washington, short of money and men, fought a\n        long defensive war against a stronger British army and navy. Britain tried to isolate New England, then to\n        win back the South through Loyalist support; both plans failed, helped by the loss of an army at Saratoga,\n        the entry of France and Spain, and the allied victory at Yorktown. This replay follows the fronts in date\n        order from Boston to New York, Saratoga, Philadelphia, the frontier, the Gulf coast and the Carolinas.",
+ "outcome": "Patriot and allied victory: Britain recognised American independence in the Treaty of Paris and ceded all\n        land east of the Mississippi, south of the Great Lakes and north of the Floridas.",
+ "uncertainty": "All marching and sailing routes are reconstructions with waypoints of my own choosing: the Quebec\n        advance, Burgoyne's march, Howe's passage up the Chesapeake, the retreats across New Jersey, Cornwallis's marches,\n        Gates's approach to Camden, the allied march from White Plains to Yorktown (via Philadelphia and the head of\n        the bay), de Grasse's and Graves's passages, and d'Estaing's voyage from the Caribbean to Savannah in 1779,\n        whose starting point the sources do not give. The Iroquois country, Clark's Illinois country and the\n        British-held and United States areas are hulls, not borders. Some points (Lexington, Pensacola, White Plains,\n        Monmouth, Princeton, Head of Elk) are approximate. Sources differ on signing dates of the Paris treaty (2 or 3\n        September 1783).",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "American and allied movements",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "British movements",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "British-held area (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Patriot or allied area (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "American Revolutionary War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Yorktown — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Yorktown",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Pensacola — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Pensacola",
+   "kind": "web"
+  },
+  {
+   "title": "Invasion of Quebec (1775) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Invasion_of_Quebec_(1775)",
+   "kind": "web"
+  },
+  {
+   "title": "Battles of Lexington and Concord — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battles_of_Lexington_and_Concord",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Savannah — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Savannah",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "p",
+   "name": "Patriots and Continental Army",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   }
+  },
+  {
+   "id": "b",
+   "name": "British Crown",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of Great Britain",
+    "wikidata": "Q161885"
+   }
+  },
+  {
+   "id": "f",
+   "name": "France",
+   "color": "#0ea5e9",
+   "polity": {
+    "name": "Kingdom of France",
+    "wikidata": "Q70972"
+   }
+  },
+  {
+   "id": "s",
+   "name": "Spain",
+   "color": "#d97706",
+   "polity": {
+    "name": "Kingdom of Spain",
+    "wikidata": "Q3399982"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "p-mil",
+   "side": "p",
+   "kind": "army",
+   "label": "Patriot militia"
+  },
+  {
+   "id": "b-main",
+   "side": "b",
+   "kind": "army",
+   "label": "British main army (Gage, Howe, Clinton)"
+  },
+  {
+   "id": "p-wash",
+   "side": "p",
+   "kind": "army",
+   "label": "Washington's army"
+  },
+  {
+   "id": "p-north",
+   "side": "p",
+   "kind": "army",
+   "label": "Army in Canada"
+  },
+  {
+   "id": "b-burg",
+   "side": "b",
+   "kind": "army",
+   "label": "Burgoyne's army"
+  },
+  {
+   "id": "p-gates",
+   "side": "p",
+   "kind": "army",
+   "label": "Gates's Northern Army"
+  },
+  {
+   "id": "f-fleet",
+   "side": "f",
+   "kind": "fleet",
+   "label": "D'Estaing's fleet"
+  },
+  {
+   "id": "p-clark",
+   "side": "p",
+   "kind": "army",
+   "label": "Clark's Virginia militia"
+  },
+  {
+   "id": "b-south",
+   "side": "b",
+   "kind": "army",
+   "label": "British Southern army"
+  },
+  {
+   "id": "p-south",
+   "side": "p",
+   "kind": "army",
+   "label": "Southern Continental army"
+  },
+  {
+   "id": "s-galvez",
+   "side": "s",
+   "kind": "army",
+   "label": "Gálvez's army"
+  },
+  {
+   "id": "f-roch",
+   "side": "f",
+   "kind": "army",
+   "label": "Rochambeau's army"
+  },
+  {
+   "id": "f-grasse",
+   "side": "f",
+   "kind": "fleet",
+   "label": "De Grasse's fleet"
+  },
+  {
+   "id": "b-graves",
+   "side": "b",
+   "kind": "fleet",
+   "label": "Graves's squadron"
+  }
+ ],
+ "features": [
+  {
+   "id": "boston",
+   "kind": "port",
+   "label": "Boston",
+   "at": [
+    -71.058,
+    42.359
+   ],
+   "active": false,
+   "entity": {
+    "name": "Boston"
+   }
+  },
+  {
+   "id": "halifax",
+   "kind": "port",
+   "label": "Halifax",
+   "at": [
+    -63.586,
+    44.649
+   ],
+   "active": false,
+   "entity": {
+    "name": "Halifax"
+   }
+  },
+  {
+   "id": "montreal",
+   "kind": "city",
+   "label": "Montreal",
+   "at": [
+    -73.57,
+    45.503
+   ],
+   "active": false,
+   "entity": {
+    "name": "Montreal"
+   }
+  },
+  {
+   "id": "ticonderoga",
+   "kind": "site",
+   "label": "Fort Ticonderoga",
+   "at": [
+    -73.388,
+    43.842
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Ticonderoga"
+   }
+  },
+  {
+   "id": "nyc",
+   "kind": "port",
+   "label": "New York",
+   "at": [
+    -74.006,
+    40.713
+   ],
+   "active": false,
+   "entity": {
+    "name": "New York City"
+   }
+  },
+  {
+   "id": "morristown",
+   "kind": "town",
+   "label": "Morristown",
+   "at": [
+    -74.481,
+    40.797
+   ],
+   "active": false,
+   "entity": {
+    "name": "Morristown"
+   }
+  },
+  {
+   "id": "albany",
+   "kind": "town",
+   "label": "Albany",
+   "at": [
+    -73.755,
+    42.651
+   ],
+   "active": false,
+   "entity": {
+    "name": "Albany"
+   }
+  },
+  {
+   "id": "philadelphia",
+   "kind": "city",
+   "label": "Philadelphia",
+   "at": [
+    -75.164,
+    39.953
+   ],
+   "active": false,
+   "entity": {
+    "name": "Philadelphia"
+   }
+  },
+  {
+   "id": "valleyforge",
+   "kind": "site",
+   "label": "Valley Forge",
+   "at": [
+    -75.47,
+    40.097
+   ],
+   "active": false,
+   "entity": {
+    "name": "Valley Forge"
+   }
+  },
+  {
+   "id": "newport",
+   "kind": "port",
+   "label": "Newport",
+   "at": [
+    -71.31,
+    41.49
+   ],
+   "active": false,
+   "entity": {
+    "name": "Newport"
+   }
+  },
+  {
+   "id": "kaskaskia",
+   "kind": "town",
+   "label": "Kaskaskia",
+   "at": [
+    -89.916,
+    37.921
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kaskaskia"
+   }
+  },
+  {
+   "id": "savannah",
+   "kind": "port",
+   "label": "Savannah",
+   "at": [
+    -81.092,
+    32.079
+   ],
+   "active": false,
+   "entity": {
+    "name": "Savannah"
+   }
+  },
+  {
+   "id": "wilmington",
+   "kind": "port",
+   "label": "Wilmington",
+   "at": [
+    -77.949,
+    34.235
+   ],
+   "active": false,
+   "entity": {
+    "name": "Wilmington"
+   }
+  },
+  {
+   "id": "petersburg",
+   "kind": "town",
+   "label": "Petersburg",
+   "at": [
+    -77.4,
+    37.23
+   ],
+   "active": false,
+   "entity": {
+    "name": "Petersburg"
+   }
+  },
+  {
+   "id": "neworleans",
+   "kind": "port",
+   "label": "New Orleans",
+   "at": [
+    -90.07,
+    29.95
+   ],
+   "active": false,
+   "entity": {
+    "name": "New Orleans"
+   }
+  },
+  {
+   "id": "batonrouge",
+   "kind": "town",
+   "label": "Baton Rouge",
+   "at": [
+    -91.19,
+    30.45
+   ],
+   "active": false,
+   "entity": {
+    "name": "Baton Rouge"
+   }
+  },
+  {
+   "id": "natchez",
+   "kind": "town",
+   "label": "Natchez",
+   "at": [
+    -91.4,
+    31.56
+   ],
+   "active": false,
+   "entity": {
+    "name": "Natchez"
+   }
+  },
+  {
+   "id": "mobile",
+   "kind": "port",
+   "label": "Mobile",
+   "at": [
+    -88.044,
+    30.691
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mobile"
+   }
+  },
+  {
+   "id": "lexington-site",
+   "kind": "site",
+   "label": "Lexington and Concord, 19 April 1775",
+   "at": [
+    -71.231,
+    42.449
+   ],
+   "entity": {
+    "name": "Battles of Lexington and Concord",
+    "wikidata": "Q778010"
+   },
+   "active": false
+  },
+  {
+   "id": "bunker-site",
+   "kind": "site",
+   "label": "Bunker Hill, 17 June 1775",
+   "at": [
+    -71.061,
+    42.376
+   ],
+   "entity": {
+    "name": "Battle of Bunker Hill",
+    "wikidata": "Q334029"
+   },
+   "active": false
+  },
+  {
+   "id": "quebec-site",
+   "kind": "site",
+   "label": "Quebec, 31 December 1775",
+   "at": [
+    -71.202,
+    46.815
+   ],
+   "entity": {
+    "name": "Battle of Quebec",
+    "wikidata": "Q1840117"
+   },
+   "active": false
+  },
+  {
+   "id": "longisland-site",
+   "kind": "site",
+   "label": "Long Island, 27 August 1776",
+   "at": [
+    -73.981,
+    40.665
+   ],
+   "entity": {
+    "name": "Battle of Long Island",
+    "wikidata": "Q862751"
+   },
+   "active": false
+  },
+  {
+   "id": "trenton-site",
+   "kind": "site",
+   "label": "Trenton, 26 December 1776",
+   "at": [
+    -74.766,
+    40.22
+   ],
+   "entity": {
+    "name": "Battle of Trenton",
+    "wikidata": "Q653664"
+   },
+   "active": false
+  },
+  {
+   "id": "saratoga-site",
+   "kind": "site",
+   "label": "Saratoga, 1777",
+   "at": [
+    -73.6375,
+    42.999
+   ],
+   "entity": {
+    "name": "Battles of Saratoga",
+    "wikidata": "Q846674"
+   },
+   "active": false
+  },
+  {
+   "id": "brandywine-site",
+   "kind": "site",
+   "label": "Brandywine, 11 September 1777",
+   "at": [
+    -75.59,
+    39.872
+   ],
+   "entity": {
+    "name": "Battle of Brandywine",
+    "wikidata": "Q301487"
+   },
+   "active": false
+  },
+  {
+   "id": "vincennes-site",
+   "kind": "site",
+   "label": "Vincennes, February 1779",
+   "at": [
+    -87.536,
+    38.679
+   ],
+   "entity": {
+    "name": "Siege of Fort Vincennes",
+    "wikidata": "Q7510029"
+   },
+   "active": false
+  },
+  {
+   "id": "charleston-site",
+   "kind": "site",
+   "label": "Charleston, May 1780",
+   "at": [
+    -79.94,
+    32.79
+   ],
+   "entity": {
+    "name": "Siege of Charleston",
+    "wikidata": "Q3235083"
+   },
+   "active": false
+  },
+  {
+   "id": "camden-site",
+   "kind": "site",
+   "label": "Camden, 16 August 1780",
+   "at": [
+    -80.614,
+    34.365
+   ],
+   "entity": {
+    "name": "Battle of Camden",
+    "wikidata": "Q1539513"
+   },
+   "active": false
+  },
+  {
+   "id": "kings-site",
+   "kind": "site",
+   "label": "Kings Mountain, October 1780",
+   "at": [
+    -81.381,
+    35.143
+   ],
+   "entity": {
+    "name": "Battle of Kings Mountain",
+    "wikidata": "Q2035455"
+   },
+   "active": false
+  },
+  {
+   "id": "pensacola-site",
+   "kind": "site",
+   "label": "Pensacola, 1781",
+   "at": [
+    -87.297,
+    30.345
+   ],
+   "entity": {
+    "name": "Siege of Pensacola",
+    "wikidata": "Q2060558"
+   },
+   "active": false
+  },
+  {
+   "id": "cowpens-site",
+   "kind": "site",
+   "label": "Cowpens, 17 January 1781",
+   "at": [
+    -81.816,
+    35.137
+   ],
+   "entity": {
+    "name": "Battle of Cowpens",
+    "wikidata": "Q1326527"
+   },
+   "active": false
+  },
+  {
+   "id": "guilford-site",
+   "kind": "site",
+   "label": "Guilford Court House, 15 March 1781",
+   "at": [
+    -79.844,
+    36.132
+   ],
+   "entity": {
+    "name": "Battle of Guilford Court House",
+    "wikidata": "Q425773"
+   },
+   "active": false
+  },
+  {
+   "id": "yorktown-site",
+   "kind": "site",
+   "label": "Yorktown, 1781",
+   "at": [
+    -76.5025,
+    37.2308
+   ],
+   "entity": {
+    "name": "Siege of Yorktown",
+    "wikidata": "Q459447"
+   },
+   "active": false
+  },
+  {
+   "id": "chesapeake-site",
+   "kind": "site",
+   "label": "Capes of the Chesapeake, 5 September 1781",
+   "at": [
+    -75.539,
+    36.9675
+   ],
+   "entity": {
+    "name": "Battle of the Chesapeake",
+    "wikidata": "Q1419459"
+   },
+   "active": false
+  },
+  {
+   "id": "route-quebec",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "American advance on Quebec",
+   "line": [
+    [
+     -73.388,
+     43.842
+    ],
+    [
+     -73.4085,
+     44.128
+    ],
+    [
+     -73.4291,
+     44.414
+    ],
+    [
+     -73.45,
+     44.7
+    ],
+    [
+     -73.4896,
+     44.9677
+    ],
+    [
+     -73.5296,
+     45.2353
+    ],
+    [
+     -73.57,
+     45.503
+    ],
+    [
+     -73.1828,
+     45.7033
+    ],
+    [
+     -72.7928,
+     45.9023
+    ],
+    [
+     -72.4,
+     46.1
+    ],
+    [
+     -72.1049,
+     46.2797
+    ],
+    [
+     -71.8079,
+     46.4585
+    ],
+    [
+     -71.5089,
+     46.6367
+    ],
+    [
+     -71.208,
+     46.814
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-burgoyne",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Burgoyne's advance",
+   "line": [
+    [
+     -73.57,
+     45.503
+    ],
+    [
+     -73.5348,
+     45.2515
+    ],
+    [
+     -73.5,
+     45.0
+    ],
+    [
+     -73.4716,
+     44.7105
+    ],
+    [
+     -73.4434,
+     44.421
+    ],
+    [
+     -73.4156,
+     44.1315
+    ],
+    [
+     -73.388,
+     43.842
+    ],
+    [
+     -73.4946,
+     43.521
+    ],
+    [
+     -73.6,
+     43.2
+    ],
+    [
+     -73.6375,
+     42.999
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-howe",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Howe's voyage and march to Philadelphia",
+   "line": [
+    [
+     -74.006,
+     40.713
+    ],
+    [
+     -74.03,
+     40.6
+    ],
+    [
+     -73.95,
+     40.45
+    ],
+    [
+     -73.9,
+     40.1
+    ],
+    [
+     -73.9502,
+     39.85
+    ],
+    [
+     -74.0,
+     39.6
+    ],
+    [
+     -74.2014,
+     39.3503
+    ],
+    [
+     -74.4014,
+     39.1003
+    ],
+    [
+     -74.6,
+     38.85
+    ],
+    [
+     -74.7758,
+     38.5251
+    ],
+    [
+     -74.95,
+     38.2
+    ],
+    [
+     -75.1345,
+     37.967
+    ],
+    [
+     -75.3178,
+     37.7336
+    ],
+    [
+     -75.5,
+     37.5
+    ],
+    [
+     -75.6505,
+     37.2401
+    ],
+    [
+     -75.8,
+     36.98
+    ],
+    [
+     -76.05,
+     37.02
+    ],
+    [
+     -76.0999,
+     37.21
+    ],
+    [
+     -76.15,
+     37.4
+    ],
+    [
+     -76.15,
+     37.75
+    ],
+    [
+     -76.25,
+     38.1
+    ],
+    [
+     -76.3148,
+     38.275
+    ],
+    [
+     -76.38,
+     38.45
+    ],
+    [
+     -76.3999,
+     38.65
+    ],
+    [
+     -76.42,
+     38.85
+    ],
+    [
+     -76.32,
+     39.2
+    ],
+    [
+     -76.2,
+     39.36
+    ],
+    [
+     -75.98,
+     39.43
+    ],
+    [
+     -75.9,
+     39.52
+    ],
+    [
+     -75.83,
+     39.6
+    ],
+    [
+     -75.59,
+     39.872
+    ],
+    [
+     -75.164,
+     39.953
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-south",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Cornwallis's campaigns",
+   "line": [
+    [
+     -81.092,
+     32.079
+    ],
+    [
+     -80.7965,
+     32.2398
+    ],
+    [
+     -80.5,
+     32.4
+    ],
+    [
+     -80.2206,
+     32.5953
+    ],
+    [
+     -79.94,
+     32.79
+    ],
+    [
+     -80.0593,
+     33.0601
+    ],
+    [
+     -80.1793,
+     33.3301
+    ],
+    [
+     -80.3,
+     33.6
+    ],
+    [
+     -80.404,
+     33.8551
+    ],
+    [
+     -80.5087,
+     34.1101
+    ],
+    [
+     -80.614,
+     34.365
+    ],
+    [
+     -80.6756,
+     34.6434
+    ],
+    [
+     -80.7376,
+     34.9217
+    ],
+    [
+     -80.8,
+     35.2
+    ],
+    [
+     -80.5631,
+     35.4337
+    ],
+    [
+     -80.3248,
+     35.6669
+    ],
+    [
+     -80.0851,
+     35.8997
+    ],
+    [
+     -79.844,
+     36.132
+    ],
+    [
+     -79.5719,
+     35.8868
+    ],
+    [
+     -79.3014,
+     35.641
+    ],
+    [
+     -79.0327,
+     35.3946
+    ],
+    [
+     -78.7655,
+     35.1476
+    ],
+    [
+     -78.5,
+     34.9
+    ],
+    [
+     -78.3154,
+     34.6786
+    ],
+    [
+     -78.1317,
+     34.4569
+    ],
+    [
+     -77.949,
+     34.235
+    ],
+    [
+     -77.959,
+     34.548
+    ],
+    [
+     -77.9692,
+     34.861
+    ],
+    [
+     -77.9794,
+     35.174
+    ],
+    [
+     -77.9896,
+     35.487
+    ],
+    [
+     -78.0,
+     35.8
+    ],
+    [
+     -77.8818,
+     36.0862
+    ],
+    [
+     -77.7627,
+     36.3724
+    ],
+    [
+     -77.6427,
+     36.6584
+    ],
+    [
+     -77.5218,
+     36.9442
+    ],
+    [
+     -77.4,
+     37.23
+    ],
+    [
+     -77.0536,
+     37.2505
+    ],
+    [
+     -76.707,
+     37.27
+    ],
+    [
+     -76.5025,
+     37.2308
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-galvez",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Gálvez to Pensacola",
+   "line": [
+    [
+     -90.07,
+     29.95
+    ],
+    [
+     -89.6854,
+     30.0506
+    ],
+    [
+     -89.3,
+     30.15
+    ],
+    [
+     -88.9873,
+     30.2864
+    ],
+    [
+     -88.6737,
+     30.422
+    ],
+    [
+     -88.3593,
+     30.5569
+    ],
+    [
+     -88.044,
+     30.691
+    ],
+    [
+     -87.9217,
+     30.4706
+    ],
+    [
+     -87.8,
+     30.25
+    ],
+    [
+     -87.5486,
+     30.2977
+    ],
+    [
+     -87.297,
+     30.345
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-allied",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Franco-American march to Virginia",
+   "line": [
+    [
+     -73.763,
+     41.034
+    ],
+    [
+     -74.0324,
+     40.8173
+    ],
+    [
+     -74.3,
+     40.6
+    ],
+    [
+     -74.5898,
+     40.385
+    ],
+    [
+     -74.8778,
+     40.1694
+    ],
+    [
+     -75.164,
+     39.953
+    ],
+    [
+     -75.4979,
+     39.777
+    ],
+    [
+     -75.83,
+     39.6
+    ],
+    [
+     -76.0552,
+     39.3004
+    ],
+    [
+     -76.2786,
+     39.0004
+    ],
+    [
+     -76.5,
+     38.7
+    ],
+    [
+     -76.5421,
+     38.414
+    ],
+    [
+     -76.5838,
+     38.128
+    ],
+    [
+     -76.6252,
+     37.842
+    ],
+    [
+     -76.6662,
+     37.556
+    ],
+    [
+     -76.707,
+     37.27
+    ],
+    [
+     -76.5025,
+     37.2308
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-grasse",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "De Grasse to the Chesapeake",
+   "line": [
+    [
+     -61.0,
+     15.0
+    ],
+    [
+     -61.3356,
+     15.79
+    ],
+    [
+     -61.6738,
+     16.5795
+    ],
+    [
+     -62.0148,
+     17.3684
+    ],
+    [
+     -62.3587,
+     18.1567
+    ],
+    [
+     -62.7058,
+     18.9444
+    ],
+    [
+     -63.0561,
+     19.7315
+    ],
+    [
+     -63.4099,
+     20.5179
+    ],
+    [
+     -63.7674,
+     21.3035
+    ],
+    [
+     -64.1287,
+     22.0884
+    ],
+    [
+     -64.4941,
+     22.8725
+    ],
+    [
+     -64.8637,
+     23.6558
+    ],
+    [
+     -65.2377,
+     24.4381
+    ],
+    [
+     -65.6164,
+     25.2195
+    ],
+    [
+     -66.0,
+     26.0
+    ],
+    [
+     -66.5672,
+     26.6614
+    ],
+    [
+     -67.141,
+     27.3206
+    ],
+    [
+     -67.7216,
+     27.9774
+    ],
+    [
+     -68.3094,
+     28.6317
+    ],
+    [
+     -68.9045,
+     29.2835
+    ],
+    [
+     -69.5072,
+     29.9326
+    ],
+    [
+     -70.1179,
+     30.5789
+    ],
+    [
+     -70.7367,
+     31.2223
+    ],
+    [
+     -71.364,
+     31.8627
+    ],
+    [
+     -72.0,
+     32.5
+    ],
+    [
+     -72.564,
+     33.2515
+    ],
+    [
+     -73.1377,
+     34.0004
+    ],
+    [
+     -73.7216,
+     34.7465
+    ],
+    [
+     -74.3162,
+     35.4899
+    ],
+    [
+     -74.9218,
+     36.2302
+    ],
+    [
+     -75.539,
+     36.9675
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ny-held",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "British-held New York area",
+   "area": [
+    [
+     -73.7982,
+     40.524
+    ],
+    [
+     -74.1035,
+     40.3853
+    ],
+    [
+     -74.2582,
+     40.4001
+    ],
+    [
+     -74.3742,
+     40.4794
+    ],
+    [
+     -74.4098,
+     40.595
+    ],
+    [
+     -74.3518,
+     40.7053
+    ],
+    [
+     -74.1732,
+     40.865
+    ],
+    [
+     -73.9898,
+     40.9105
+    ],
+    [
+     -73.8153,
+     40.8483
+    ],
+    [
+     -73.7202,
+     40.6621
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "b"
+  },
+  {
+   "id": "iroquois",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Iroquois country raided in 1779",
+   "area": [
+    [
+     -76.5594,
+     41.8878
+    ],
+    [
+     -76.8504,
+     41.8422
+    ],
+    [
+     -77.1226,
+     41.9316
+    ],
+    [
+     -77.7922,
+     42.5848
+    ],
+    [
+     -77.887,
+     42.8424
+    ],
+    [
+     -77.7135,
+     43.077
+    ],
+    [
+     -77.4592,
+     43.1571
+    ],
+    [
+     -76.1653,
+     43.2588
+    ],
+    [
+     -75.3949,
+     43.0268
+    ],
+    [
+     -75.1788,
+     42.884
+    ],
+    [
+     -75.128,
+     42.6058
+    ],
+    [
+     -75.2833,
+     42.4262
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "west-us",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Clark's Illinois country",
+   "area": [
+    [
+     -87.8319,
+     39.2649
+    ],
+    [
+     -87.3613,
+     39.2937
+    ],
+    [
+     -86.8534,
+     39.0162
+    ],
+    [
+     -86.7299,
+     38.6636
+    ],
+    [
+     -86.9809,
+     38.2237
+    ],
+    [
+     -89.7573,
+     37.3042
+    ],
+    [
+     -90.2149,
+     37.3377
+    ],
+    [
+     -90.4737,
+     37.4721
+    ],
+    [
+     -90.7139,
+     37.9147
+    ],
+    [
+     -90.4869,
+     38.3622
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "south-held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "British-held Georgia and Carolina coast",
+   "area": [
+    [
+     -80.8404,
+     31.7895
+    ],
+    [
+     -81.0742,
+     31.7196
+    ],
+    [
+     -81.3141,
+     31.7726
+    ],
+    [
+     -81.4363,
+     31.869
+    ],
+    [
+     -81.5163,
+     32.0685
+    ],
+    [
+     -81.0198,
+     34.4968
+    ],
+    [
+     -80.857,
+     34.6639
+    ],
+    [
+     -80.6072,
+     34.7247
+    ],
+    [
+     -80.3598,
+     34.6574
+    ],
+    [
+     -80.2034,
+     34.4862
+    ],
+    [
+     -79.5123,
+     32.7793
+    ],
+    [
+     -79.6311,
+     32.5414
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "b"
+  },
+  {
+   "id": "us-east",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "United States, 1783 (Atlantic side)",
+   "area": [
+    [
+     [
+      -81.1346,
+      31.8571
+     ],
+     [
+      -81.3065,
+      31.9391
+     ],
+     [
+      -82.2537,
+      33.4242
+     ],
+     [
+      -82.771,
+      35.5558
+     ],
+     [
+      -82.749,
+      35.698
+     ],
+     [
+      -79.1851,
+      39.1728
+     ],
+     [
+      -79.0497,
+      39.2215
+     ],
+     [
+      -77.6537,
+      39.3959
+     ],
+     [
+      -80.211,
+      40.2829
+     ],
+     [
+      -80.2913,
+      40.4028
+     ],
+     [
+      -80.2672,
+      40.5362
+     ],
+     [
+      -79.2064,
+      42.1646
+     ],
+     [
+      -79.0592,
+      42.2205
+     ],
+     [
+      -73.8776,
+      42.862
+     ],
+     [
+      -72.8238,
+      44.3821
+     ],
+     [
+      -72.7323,
+      44.453
+     ],
+     [
+      -71.5888,
+      44.7684
+     ],
+     [
+      -71.3979,
+      44.7646
+     ],
+     [
+      -70.7373,
+      44.2739
+     ],
+     [
+      -70.8437,
+      44.5529
+     ],
+     [
+      -70.8383,
+      44.6599
+     ],
+     [
+      -70.7482,
+      44.7457
+     ],
+     [
+      -69.0608,
+      45.5747
+     ],
+     [
+      -68.9214,
+      45.5712
+     ],
+     [
+      -67.4175,
+      45.2202
+     ],
+     [
+      -67.2951,
+      45.1569
+     ],
+     [
+      -67.2491,
+      45.0198
+     ],
+     [
+      -67.357,
+      44.9013
+     ],
+     [
+      -70.0519,
+      43.5409
+     ],
+     [
+      -70.775,
+      42.387
+     ],
+     [
+      -70.0693,
+      41.752
+     ],
+     [
+      -70.0915,
+      41.6101
+     ],
+     [
+      -70.2447,
+      41.525
+     ],
+     [
+      -71.3601,
+      41.3226
+     ],
+     [
+      -72.8562,
+      41.1232
+     ],
+     [
+      -72.9891,
+      41.1331
+     ],
+     [
+      -73.1171,
+      41.2244
+     ],
+     [
+      -73.543,
+      41.8971
+     ],
+     [
+      -73.7048,
+      40.6786
+     ],
+     [
+      -74.1169,
+      39.3486
+     ],
+     [
+      -74.1863,
+      39.2476
+     ],
+     [
+      -74.9266,
+      38.619
+     ],
+     [
+      -75.0587,
+      38.5543
+     ],
+     [
+      -75.2638,
+      38.567
+     ],
+     [
+      -76.2625,
+      38.9134
+     ],
+     [
+      -76.0202,
+      36.8711
+     ],
+     [
+      -76.0515,
+      36.7455
+     ],
+     [
+      -77.7364,
+      34.091
+     ],
+     [
+      -79.7632,
+      32.6215
+     ],
+     [
+      -80.9436,
+      31.8986
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  }
+ ],
+ "steps": [
+  {
+   "id": "lexington",
+   "title": "Lexington and Concord",
+   "time": "April 1775",
+   "narrative": "General Thomas Gage, governor of Massachusetts, resolved to seize the militia's stores at Concord and to arrest John Hancock and Samuel Adams. Patriot riders warned the countryside on the night of 18 April. At dawn on 19 April a skirmish at Lexington, the shot heard round the world, opened the war, and the British column went on to a fuller fight at Concord. On the road back, militia fire from every side cost the column about 300 casualties, and the troops returned to Boston, which the gathering militia then began to besiege.",
+   "positions": {
+    "b-main": {
+     "at": [
+      -71.058,
+      42.359
+     ]
+    },
+    "p-mil": {
+     "at": [
+      -71.106,
+      42.373
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-main",
+     "type": "march",
+     "path": [
+      [
+       -71.058,
+       42.359
+      ],
+      [
+       -71.231,
+       42.449
+      ],
+      [
+       -71.349,
+       42.46
+      ],
+      [
+       -71.231,
+       42.449
+      ],
+      [
+       -71.058,
+       42.359
+      ]
+     ]
+    },
+    {
+     "unit": "p-mil",
+     "type": "attack",
+     "path": [
+      [
+       -71.349,
+       42.46
+      ],
+      [
+       -71.231,
+       42.449
+      ],
+      [
+       -71.106,
+       42.373
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.349,
+      42.522952
+     ],
+     "text": "Stores at Concord",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1775,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     -71.2,
+     42.42
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "the Crown, whose army marched out",
+     "show": true
+    },
+    {
+     "name": "Battles of Lexington and Concord",
+     "wikidata": "Q778010",
+     "role": "first action of the war"
+    }
+   ],
+   "features": {
+    "boston": {
+     "active": true
+    },
+    "lexington-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "boston",
+   "title": "Bunker Hill and the siege of Boston",
+   "time": "June 1775 – March 1776",
+   "narrative": "In May 1775 reinforcements under Howe, Burgoyne and Clinton reached Boston, and on 17 June the British took the Charlestown Peninsula at Bunker Hill in a frontal assault that cost them over a thousand casualties. Congress made George Washington commander in chief of the new Continental Army, and he took command on 3 July. In March 1776 Henry Knox's guns, brought from Fort Ticonderoga, were set on Dorchester Heights overnight, and Howe, who had replaced Gage, evacuated Boston on 17 March and sailed for Halifax.",
+   "positions": {
+    "p-mil": {
+     "state": "hidden"
+    },
+    "p-wash": {
+     "at": [
+      -71.106,
+      42.373
+     ]
+    },
+    "b-main": {
+     "at": [
+      -63.586,
+      44.649
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-main",
+     "type": "sail",
+     "path": [
+      [
+       -71.058,
+       42.359
+      ],
+      [
+       -69.8,
+       42.2
+      ],
+      [
+       -66.5,
+       43.2
+      ],
+      [
+       -63.586,
+       44.649
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.365344,
+      42.196136
+     ],
+     "text": "Dorchester Heights fortified, 5 March",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1775,
+    "month": 6,
+    "end": {
+     "year": 1776,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -69.5,
+     43.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "George Washington",
+     "wikidata": "Q23",
+     "role": "commander in chief from July 1775"
+    },
+    {
+     "name": "Continental Army",
+     "wikidata": "Q54122",
+     "role": "formed June 1775"
+    },
+    {
+     "name": "Battle of Bunker Hill",
+     "wikidata": "Q334029",
+     "role": "costly British assault"
+    },
+    {
+     "name": "Siege of Boston",
+     "wikidata": "Q815128",
+     "role": "ended by the evacuation"
+    },
+    {
+     "name": "William Howe",
+     "wikidata": "Q333422",
+     "role": "succeeded Gage"
+    }
+   ],
+   "features": {
+    "bunker-site": {
+     "active": true
+    },
+    "halifax": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "quebec",
+   "title": "The invasion of Quebec",
+   "time": "August 1775 – October 1776",
+   "narrative": "Congress feared an attack from Canada and sent a second invasion north. Montgomery left Ticonderoga in late August 1775 and took Montreal, while Arnold crossed the Maine wilderness; together they assaulted Quebec on 31 December and were beaten off. They kept a loose blockade until they retreated on 6 May 1776, and a second defeat at Trois-Rivieres on 8 June ended the effort. British naval victory at Valcour Island in October pushed the Americans back to Ticonderoga. The failures hurt Patriot support, while aggressive anti-Loyalist policies in New England alienated the Canadians.",
+   "positions": {
+    "p-north": {
+     "at": [
+      -71.208,
+      46.814
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-north",
+     "type": "advance",
+     "path": [
+      [
+       -73.388,
+       43.842
+      ],
+      [
+       -73.45,
+       44.7
+      ],
+      [
+       -73.57,
+       45.503
+      ],
+      [
+       -72.4,
+       46.1
+      ],
+      [
+       -71.208,
+       46.814
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1775,
+    "month": 8,
+    "end": {
+     "year": 1776,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -72.5,
+     45.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "held Quebec",
+     "show": true
+    },
+    {
+     "name": "Battle of Quebec",
+     "wikidata": "Q1840117",
+     "role": "31 December 1775"
+    }
+   ],
+   "features": {
+    "quebec-site": {
+     "active": true
+    },
+    "montreal": {
+     "active": true
+    },
+    "ticonderoga": {
+     "active": true
+    },
+    "route-quebec": {
+     "active": true,
+     "line": [
+      [
+       -73.388,
+       43.842
+      ],
+      [
+       -73.4085,
+       44.128
+      ],
+      [
+       -73.4291,
+       44.414
+      ],
+      [
+       -73.45,
+       44.7
+      ],
+      [
+       -73.4896,
+       44.9677
+      ],
+      [
+       -73.5296,
+       45.2353
+      ],
+      [
+       -73.57,
+       45.503
+      ],
+      [
+       -73.1828,
+       45.7033
+      ],
+      [
+       -72.7928,
+       45.9023
+      ],
+      [
+       -72.4,
+       46.1
+      ],
+      [
+       -72.1049,
+       46.2797
+      ],
+      [
+       -71.8079,
+       46.4585
+      ],
+      [
+       -71.5089,
+       46.6367
+      ],
+      [
+       -71.208,
+       46.814
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "new-york",
+   "title": "The loss of New York",
+   "time": "July – December 1776",
+   "narrative": "Howe sailed from Halifax and began landing on Staten Island on 2 July, the day Congress voted for independence. On 27 August he outflanked Washington on Long Island, and Washington slipped his troops across the East River to Manhattan without loss. Howe took New York on 15 September, fought at Harlem Heights, Pell's Point and White Plains, and captured Fort Washington on 16 November with 3,000 prisoners. The Continental Army, below 5,000 men, fell back across New Jersey, and Congress left Philadelphia for Baltimore.",
+   "positions": {
+    "p-north": {
+     "state": "hidden"
+    },
+    "b-main": {
+     "at": [
+      -74.006,
+      40.713
+     ]
+    },
+    "p-wash": {
+     "at": [
+      -74.95,
+      40.25
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-main",
+     "type": "sail",
+     "path": [
+      [
+       -63.586,
+       44.649
+      ],
+      [
+       -66.5,
+       42.8
+      ],
+      [
+       -71.0,
+       40.3
+      ],
+      [
+       -74.15,
+       40.58
+      ],
+      [
+       -74.006,
+       40.713
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "p-wash",
+     "type": "march",
+     "path": [
+      [
+       -71.106,
+       42.373
+      ],
+      [
+       -72.9,
+       41.3
+      ],
+      [
+       -74.006,
+       40.713
+      ],
+      [
+       -74.45,
+       40.49
+      ],
+      [
+       -74.95,
+       40.25
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1776,
+    "month": 7,
+    "end": {
+     "year": 1776,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -73.9,
+     40.7
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "declared independence in July 1776",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "landed an army at New York",
+     "show": true
+    },
+    {
+     "name": "Battle of Long Island",
+     "wikidata": "Q862751",
+     "role": "27 August 1776"
+    }
+   ],
+   "features": {
+    "nyc": {
+     "active": true
+    },
+    "longisland-site": {
+     "active": true
+    },
+    "ny-held": {
+     "active": true,
+     "area": [
+      [
+       -73.7982,
+       40.524
+      ],
+      [
+       -74.1035,
+       40.3853
+      ],
+      [
+       -74.2582,
+       40.4001
+      ],
+      [
+       -74.3742,
+       40.4794
+      ],
+      [
+       -74.4098,
+       40.595
+      ],
+      [
+       -74.3518,
+       40.7053
+      ],
+      [
+       -74.1732,
+       40.865
+      ],
+      [
+       -73.9898,
+       40.9105
+      ],
+      [
+       -73.8153,
+       40.8483
+      ],
+      [
+       -73.7202,
+       40.6621
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "trenton",
+   "title": "Trenton and Princeton",
+   "time": "December 1776 – January 1777",
+   "narrative": "On the night of 25 to 26 December Washington crossed the Delaware in a hard, dangerous operation and surprised the Hessian garrison at Trenton, whose commander Johann Rall was killed. About 900 prisoners and the guns were taken. A British attempt to retake the town was stopped at Assunpink Creek on 2 January; that night Washington slipped round Cornwallis and beat his rearguard at Princeton next day. The two victories revived morale and showed the French that the Americans were worth backing. Washington then wintered at Morristown.",
+   "positions": {
+    "p-wash": {
+     "at": [
+      -74.481,
+      40.797
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-wash",
+     "type": "march",
+     "path": [
+      [
+       -74.95,
+       40.25
+      ],
+      [
+       -74.873,
+       40.3
+      ],
+      [
+       -74.766,
+       40.22
+      ],
+      [
+       -74.66,
+       40.35
+      ],
+      [
+       -74.481,
+       40.797
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -74.931959,
+      40.344966
+     ],
+     "text": "Delaware crossed, night of 25 December",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1776,
+    "month": 12,
+    "end": {
+     "year": 1777,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -74.7,
+     40.4
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Trenton",
+     "wikidata": "Q653664",
+     "role": "26 December 1776"
+    },
+    {
+     "name": "George Washington",
+     "wikidata": "Q23",
+     "role": "led the crossing"
+    }
+   ],
+   "features": {
+    "trenton-site": {
+     "active": true
+    },
+    "morristown": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "saratoga",
+   "title": "Burgoyne's army surrenders at Saratoga",
+   "time": "June – October 1777",
+   "narrative": "London chose to isolate New England by taking the Hudson Valley. John Burgoyne led regulars, German troops and Canadian militia south from Montreal on 14 June and took Ticonderoga on 5 July. Gates's men blocked roads and stripped the land, a foraging column was lost at Bennington on 16 August, and St Leger's thrust from Lake Ontario turned back. Burgoyne reached Saratoga on 13 September, failed at Freeman's Farm and Bemis Heights, and on 17 October surrendered about 6,200 men.",
+   "positions": {
+    "b-burg": {
+     "at": [
+      -73.6375,
+      42.999
+     ]
+    },
+    "p-gates": {
+     "at": [
+      -73.65,
+      42.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-burg",
+     "type": "advance",
+     "path": [
+      [
+       -73.57,
+       45.503
+      ],
+      [
+       -73.5,
+       45.0
+      ],
+      [
+       -73.388,
+       43.842
+      ],
+      [
+       -73.6,
+       43.2
+      ],
+      [
+       -73.6375,
+       42.999
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "p-gates",
+     "type": "advance",
+     "path": [
+      [
+       -73.755,
+       42.651
+      ],
+      [
+       -73.65,
+       42.95
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1777,
+    "month": 6,
+    "end": {
+     "year": 1777,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -73.6,
+     43.4
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "John Burgoyne",
+     "wikidata": "Q436775",
+     "role": "surrendered 17 October"
+    },
+    {
+     "name": "Horatio Gates",
+     "wikidata": "Q365124",
+     "role": "commanded the Northern Army"
+    },
+    {
+     "name": "Battles of Saratoga",
+     "wikidata": "Q846674",
+     "role": "September – October 1777"
+    }
+   ],
+   "features": {
+    "saratoga-site": {
+     "active": true
+    },
+    "albany": {
+     "active": true
+    },
+    "route-burgoyne": {
+     "active": true,
+     "line": [
+      [
+       -73.57,
+       45.503
+      ],
+      [
+       -73.5348,
+       45.2515
+      ],
+      [
+       -73.5,
+       45.0
+      ],
+      [
+       -73.4716,
+       44.7105
+      ],
+      [
+       -73.4434,
+       44.421
+      ],
+      [
+       -73.4156,
+       44.1315
+      ],
+      [
+       -73.388,
+       43.842
+      ],
+      [
+       -73.4946,
+       43.521
+      ],
+      [
+       -73.6,
+       43.2
+      ],
+      [
+       -73.6375,
+       42.999
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "philadelphia",
+   "title": "Howe takes Philadelphia",
+   "time": "August – December 1777",
+   "narrative": "Instead of joining Burgoyne, Howe sailed from New York and landed in Chesapeake Bay on 24 August. He beat Washington at Brandywine on 11 September, let him withdraw in good order, and Cornwallis entered Philadelphia on 26 September. Washington's attack at Germantown on 4 October failed but impressed foreign observers. The Delaware forts fell by mid-November, and on 19 December the Americans entered winter quarters at Valley Forge, where about 2,000 died and von Steuben introduced Prussian drill.",
+   "positions": {
+    "b-burg": {
+     "state": "hidden"
+    },
+    "p-gates": {
+     "state": "hidden"
+    },
+    "b-main": {
+     "at": [
+      -75.164,
+      39.953
+     ]
+    },
+    "p-wash": {
+     "at": [
+      -75.47,
+      40.097
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-main",
+     "type": "sail",
+     "path": [
+      [
+       -74.006,
+       40.713
+      ],
+      [
+       -74.03,
+       40.6
+      ],
+      [
+       -73.95,
+       40.45
+      ],
+      [
+       -73.9,
+       40.1
+      ],
+      [
+       -74.0,
+       39.6
+      ],
+      [
+       -74.6,
+       38.85
+      ],
+      [
+       -74.95,
+       38.2
+      ],
+      [
+       -75.5,
+       37.5
+      ],
+      [
+       -75.8,
+       36.98
+      ],
+      [
+       -76.05,
+       37.02
+      ],
+      [
+       -76.15,
+       37.4
+      ],
+      [
+       -76.15,
+       37.75
+      ],
+      [
+       -76.25,
+       38.1
+      ],
+      [
+       -76.38,
+       38.45
+      ],
+      [
+       -76.42,
+       38.85
+      ],
+      [
+       -76.32,
+       39.2
+      ],
+      [
+       -76.2,
+       39.36
+      ],
+      [
+       -75.98,
+       39.43
+      ],
+      [
+       -75.9,
+       39.52
+      ],
+      [
+       -75.83,
+       39.6
+      ],
+      [
+       -75.59,
+       39.872
+      ],
+      [
+       -75.164,
+       39.953
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "p-wash",
+     "type": "march",
+     "path": [
+      [
+       -74.481,
+       40.797
+      ],
+      [
+       -75.59,
+       39.87
+      ],
+      [
+       -75.25,
+       40.07
+      ],
+      [
+       -75.47,
+       40.097
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1777,
+    "month": 8,
+    "end": {
+     "year": 1777,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -75.2,
+     39.9
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Brandywine",
+     "wikidata": "Q301487",
+     "role": "11 September 1777"
+    },
+    {
+     "name": "William Howe",
+     "wikidata": "Q333422",
+     "role": "took Philadelphia"
+    },
+    {
+     "name": "George Washington",
+     "wikidata": "Q23",
+     "role": "wintered at Valley Forge"
+    }
+   ],
+   "features": {
+    "philadelphia": {
+     "active": true
+    },
+    "brandywine-site": {
+     "active": true
+    },
+    "valleyforge": {
+     "active": true
+    },
+    "route-howe": {
+     "active": true,
+     "line": [
+      [
+       -74.006,
+       40.713
+      ],
+      [
+       -74.03,
+       40.6
+      ],
+      [
+       -73.95,
+       40.45
+      ],
+      [
+       -73.9,
+       40.1
+      ],
+      [
+       -73.9502,
+       39.85
+      ],
+      [
+       -74.0,
+       39.6
+      ],
+      [
+       -74.2014,
+       39.3503
+      ],
+      [
+       -74.4014,
+       39.1003
+      ],
+      [
+       -74.6,
+       38.85
+      ],
+      [
+       -74.7758,
+       38.5251
+      ],
+      [
+       -74.95,
+       38.2
+      ],
+      [
+       -75.1345,
+       37.967
+      ],
+      [
+       -75.3178,
+       37.7336
+      ],
+      [
+       -75.5,
+       37.5
+      ],
+      [
+       -75.6505,
+       37.2401
+      ],
+      [
+       -75.8,
+       36.98
+      ],
+      [
+       -76.05,
+       37.02
+      ],
+      [
+       -76.0999,
+       37.21
+      ],
+      [
+       -76.15,
+       37.4
+      ],
+      [
+       -76.15,
+       37.75
+      ],
+      [
+       -76.25,
+       38.1
+      ],
+      [
+       -76.3148,
+       38.275
+      ],
+      [
+       -76.38,
+       38.45
+      ],
+      [
+       -76.3999,
+       38.65
+      ],
+      [
+       -76.42,
+       38.85
+      ],
+      [
+       -76.32,
+       39.2
+      ],
+      [
+       -76.2,
+       39.36
+      ],
+      [
+       -75.98,
+       39.43
+      ],
+      [
+       -75.9,
+       39.52
+      ],
+      [
+       -75.83,
+       39.6
+      ],
+      [
+       -75.59,
+       39.872
+      ],
+      [
+       -75.164,
+       39.953
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "alliance",
+   "title": "France enters the war",
+   "time": "February – August 1778",
+   "narrative": "Saratoga convinced France's foreign minister Vergennes that an alliance was needed to stop a British settlement with the colonies. On 6 February 1778 France and the United States signed treaties of commerce and alliance. Clinton, who replaced Howe in May, withdrew from Philadelphia to New York; the Americans pursued and fought an inconclusive Battle of Monmouth on 28 June. A French fleet under d'Estaing then joined an attack on Newport that August, but a storm damaged the ships and the French withdrew.",
+   "positions": {
+    "b-main": {
+     "at": [
+      -74.006,
+      40.713
+     ]
+    },
+    "p-wash": {
+     "at": [
+      -73.763,
+      41.034
+     ]
+    },
+    "f-fleet": {
+     "at": [
+      -71.31,
+      41.49
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-main",
+     "type": "march",
+     "path": [
+      [
+       -75.164,
+       39.953
+      ],
+      [
+       -74.27,
+       40.26
+      ],
+      [
+       -74.006,
+       40.713
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "p-wash",
+     "type": "march",
+     "path": [
+      [
+       -75.47,
+       40.097
+      ],
+      [
+       -74.27,
+       40.26
+      ],
+      [
+       -74.2,
+       40.7
+      ],
+      [
+       -73.763,
+       41.034
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.370029,
+      41.04034
+     ],
+     "text": "Newport attack fails, August",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1778,
+    "month": 2,
+    "end": {
+     "year": 1778,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -73.4,
+     40.6
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "allied with the United States",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Henry Clinton",
+     "wikidata": "Q450734",
+     "role": "British commander from May 1778"
+    }
+   ],
+   "features": {
+    "newport": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "west",
+   "title": "The western frontier",
+   "time": "July 1778 – 1779",
+   "narrative": "George Rogers Clark led Virginia militia, French-Canadian settlers and Indian allies to seize Kaskaskia on 4 July 1778 and then Vincennes. Henry Hamilton retook Vincennes, but in February 1779 Clark counterattacked and took Hamilton prisoner. In the east, persistent raids by Iroquois allies of Britain brought the punitive Sullivan Expedition of July to September 1779, more than 4,000 soldiers who burned over forty villages and their crops. About 5,000 Iroquois fled to Canada and kept raiding.",
+   "positions": {
+    "f-fleet": {
+     "state": "hidden"
+    },
+    "p-clark": {
+     "at": [
+      -87.536,
+      38.679
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-clark",
+     "type": "advance",
+     "path": [
+      [
+       -89.916,
+       37.921
+      ],
+      [
+       -88.8,
+       38.4
+      ],
+      [
+       -87.536,
+       38.679
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1778,
+    "month": 7,
+    "end": {
+     "year": 1779,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -82.0,
+     40.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "George Rogers Clark",
+     "wikidata": "Q918990",
+     "role": "took the Illinois country"
+    },
+    {
+     "name": "Siege of Fort Vincennes",
+     "wikidata": "Q7510029",
+     "role": "February 1779"
+    }
+   ],
+   "features": {
+    "kaskaskia": {
+     "active": true
+    },
+    "vincennes-site": {
+     "active": true
+    },
+    "iroquois": {
+     "active": true,
+     "area": [
+      [
+       -76.5594,
+       41.8878
+      ],
+      [
+       -76.8504,
+       41.8422
+      ],
+      [
+       -77.1226,
+       41.9316
+      ],
+      [
+       -77.7922,
+       42.5848
+      ],
+      [
+       -77.887,
+       42.8424
+      ],
+      [
+       -77.7135,
+       43.077
+      ],
+      [
+       -77.4592,
+       43.1571
+      ],
+      [
+       -76.1653,
+       43.2588
+      ],
+      [
+       -75.3949,
+       43.0268
+      ],
+      [
+       -75.1788,
+       42.884
+      ],
+      [
+       -75.128,
+       42.6058
+      ],
+      [
+       -75.2833,
+       42.4262
+      ]
+     ]
+    },
+    "west-us": {
+     "active": true,
+     "area": [
+      [
+       -87.8319,
+       39.2649
+      ],
+      [
+       -87.3613,
+       39.2937
+      ],
+      [
+       -86.8534,
+       39.0162
+      ],
+      [
+       -86.7299,
+       38.6636
+      ],
+      [
+       -86.9809,
+       38.2237
+      ],
+      [
+       -89.7573,
+       37.3042
+      ],
+      [
+       -90.2149,
+       37.3377
+      ],
+      [
+       -90.4737,
+       37.4721
+      ],
+      [
+       -90.7139,
+       37.9147
+      ],
+      [
+       -90.4869,
+       38.3622
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "south",
+   "title": "The Southern strategy",
+   "time": "December 1778 – October 1780",
+   "narrative": "Lord Germain expected strong Loyalist support in the South. Lieutenant-Colonel Campbell took Savannah on 29 December 1778, and a French and American attempt to retake it in October 1779 failed. Cornwallis's troops captured Charleston in May 1780, with over 5,000 prisoners, the worst Patriot defeat of the war, and Tarleton routed Buford at the Waxhaws. Gates was beaten at Camden on 16 August. Yet Loyalist militia under Ferguson were defeated at Kings Mountain in October, and support proved far below what London had assumed.",
+   "positions": {
+    "p-clark": {
+     "state": "hidden"
+    },
+    "b-south": {
+     "at": [
+      -80.614,
+      34.365
+     ]
+    },
+    "p-south": {
+     "at": [
+      -80.614,
+      34.365
+     ]
+    },
+    "f-fleet": {
+     "at": [
+      -80.8,
+      31.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-south",
+     "type": "advance",
+     "path": [
+      [
+       -81.092,
+       32.079
+      ],
+      [
+       -80.5,
+       32.4
+      ],
+      [
+       -79.94,
+       32.79
+      ],
+      [
+       -80.3,
+       33.6
+      ],
+      [
+       -80.614,
+       34.365
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "p-south",
+     "type": "advance",
+     "path": [
+      [
+       -80.1,
+       35.5
+      ],
+      [
+       -80.614,
+       34.365
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "f-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -70.5,
+       20.4
+      ],
+      [
+       -72.5,
+       25.5
+      ],
+      [
+       -78.5,
+       30.5
+      ],
+      [
+       -80.8,
+       31.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1778,
+    "month": 12,
+    "end": {
+     "year": 1780,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -80.4,
+     33.6
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "invaded Georgia and the Carolinas",
+     "show": true
+    },
+    {
+     "name": "American Loyalists",
+     "wikidata": "Q935481",
+     "role": "less numerous than hoped"
+    },
+    {
+     "name": "Siege of Charleston",
+     "wikidata": "Q3235083",
+     "role": "May 1780"
+    },
+    {
+     "name": "Battle of Camden",
+     "wikidata": "Q1539513",
+     "role": "16 August 1780"
+    },
+    {
+     "name": "Battle of Kings Mountain",
+     "wikidata": "Q2035455",
+     "role": "October 1780"
+    }
+   ],
+   "features": {
+    "savannah": {
+     "active": true,
+     "state": "captured",
+     "by": "b"
+    },
+    "charleston-site": {
+     "active": true,
+     "state": "captured",
+     "by": "b"
+    },
+    "camden-site": {
+     "active": true
+    },
+    "kings-site": {
+     "active": true
+    },
+    "south-held": {
+     "active": true,
+     "area": [
+      [
+       -80.8404,
+       31.7895
+      ],
+      [
+       -81.0742,
+       31.7196
+      ],
+      [
+       -81.3141,
+       31.7726
+      ],
+      [
+       -81.4363,
+       31.869
+      ],
+      [
+       -81.5163,
+       32.0685
+      ],
+      [
+       -81.0198,
+       34.4968
+      ],
+      [
+       -80.857,
+       34.6639
+      ],
+      [
+       -80.6072,
+       34.7247
+      ],
+      [
+       -80.3598,
+       34.6574
+      ],
+      [
+       -80.2034,
+       34.4862
+      ],
+      [
+       -79.5123,
+       32.7793
+      ],
+      [
+       -79.6311,
+       32.5414
+      ]
+     ]
+    },
+    "route-south": {
+     "active": true,
+     "line": [
+      [
+       -81.092,
+       32.079
+      ],
+      [
+       -80.7965,
+       32.2398
+      ],
+      [
+       -80.5,
+       32.4
+      ],
+      [
+       -80.2206,
+       32.5953
+      ],
+      [
+       -79.94,
+       32.79
+      ],
+      [
+       -80.0593,
+       33.0601
+      ],
+      [
+       -80.1793,
+       33.3301
+      ],
+      [
+       -80.3,
+       33.6
+      ],
+      [
+       -80.404,
+       33.8551
+      ],
+      [
+       -80.5087,
+       34.1101
+      ],
+      [
+       -80.614,
+       34.365
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "gulf",
+   "title": "Gálvez on the Gulf coast",
+   "time": "1779 – May 1781",
+   "narrative": "From the start the Spanish governor of Louisiana, Bernardo de Gálvez, let American supplies move up from New Orleans. When Spain joined France's war in 1779, Gálvez cleared the British posts at Baton Rouge, Fort Bute and Natchez, which opened the Mississippi to Pittsburgh. In 1780 his move on Mobile broke British plans against New Orleans, and the siege of Pensacola, from 9 March to 10 May 1781, with nearly 8,000 men, completed the conquest of West Florida.",
+   "positions": {
+    "s-galvez": {
+     "at": [
+      -87.297,
+      30.345
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "s-galvez",
+     "type": "advance",
+     "path": [
+      [
+       -90.07,
+       29.95
+      ],
+      [
+       -89.3,
+       30.15
+      ],
+      [
+       -88.044,
+       30.691
+      ],
+      [
+       -87.8,
+       30.25
+      ],
+      [
+       -87.297,
+       30.345
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1779,
+    "month": 1,
+    "end": {
+     "year": 1781,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -89.8,
+     30.7
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "entered the war in 1779",
+     "show": true
+    },
+    {
+     "name": "Bernardo de Gálvez",
+     "wikidata": "Q386687",
+     "role": "governor of Louisiana"
+    },
+    {
+     "name": "Siege of Pensacola",
+     "wikidata": "Q2060558",
+     "role": "9 March – 10 May 1781"
+    }
+   ],
+   "features": {
+    "neworleans": {
+     "active": true
+    },
+    "batonrouge": {
+     "active": true,
+     "state": "captured",
+     "by": "s"
+    },
+    "natchez": {
+     "active": true,
+     "state": "captured",
+     "by": "s"
+    },
+    "mobile": {
+     "active": true,
+     "state": "captured",
+     "by": "s"
+    },
+    "pensacola-site": {
+     "active": true,
+     "state": "captured",
+     "by": "s"
+    },
+    "route-galvez": {
+     "active": true,
+     "line": [
+      [
+       -90.07,
+       29.95
+      ],
+      [
+       -89.6854,
+       30.0506
+      ],
+      [
+       -89.3,
+       30.15
+      ],
+      [
+       -88.9873,
+       30.2864
+      ],
+      [
+       -88.6737,
+       30.422
+      ],
+      [
+       -88.3593,
+       30.5569
+      ],
+      [
+       -88.044,
+       30.691
+      ],
+      [
+       -87.9217,
+       30.4706
+      ],
+      [
+       -87.8,
+       30.25
+      ],
+      [
+       -87.5486,
+       30.2977
+      ],
+      [
+       -87.297,
+       30.345
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "carolinas",
+   "title": "Greene and Cornwallis in the Carolinas",
+   "time": "December 1780 – June 1781",
+   "narrative": "Washington sent Nathanael Greene south in December 1780. Greene split his force, and Daniel Morgan's detachment all but destroyed Tarleton's British Legion at Cowpens on 17 January 1781. Greene then led Cornwallis on a long chase across North Carolina, and on 15 March fought at Guilford Court House; he lost the field but Cornwallis's heavy casualties forced him to retreat to Wilmington. By summer the Patriots held most of the interior, and the British were confined to Charleston and Savannah.",
+   "positions": {
+    "b-south": {
+     "at": [
+      -77.949,
+      34.235
+     ]
+    },
+    "p-south": {
+     "at": [
+      -79.844,
+      36.132
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-south",
+     "type": "retreat",
+     "path": [
+      [
+       -80.614,
+       34.365
+      ],
+      [
+       -80.8,
+       35.2
+      ],
+      [
+       -79.844,
+       36.132
+      ],
+      [
+       -78.5,
+       34.9
+      ],
+      [
+       -77.949,
+       34.235
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "p-south",
+     "type": "march",
+     "path": [
+      [
+       -80.614,
+       34.365
+      ],
+      [
+       -80.8,
+       35.2
+      ],
+      [
+       -80.3,
+       35.9
+      ],
+      [
+       -79.844,
+       36.132
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1780,
+    "month": 12,
+    "end": {
+     "year": 1781,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -79.8,
+     34.8
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Nathanael Greene",
+     "wikidata": "Q366113",
+     "role": "southern commander"
+    },
+    {
+     "name": "Charles Cornwallis",
+     "wikidata": "Q164723",
+     "role": "British commander in the south"
+    },
+    {
+     "name": "Battle of Cowpens",
+     "wikidata": "Q1326527",
+     "role": "17 January 1781"
+    },
+    {
+     "name": "Battle of Guilford Court House",
+     "wikidata": "Q425773",
+     "role": "15 March 1781"
+    }
+   ],
+   "features": {
+    "cowpens-site": {
+     "active": true
+    },
+    "guilford-site": {
+     "active": true
+    },
+    "wilmington": {
+     "active": true
+    },
+    "south-held": {
+     "area": [
+      [
+       -80.1915,
+       33.0813
+      ],
+      [
+       -79.9559,
+       33.1495
+      ],
+      [
+       -79.6479,
+       33.0532
+      ],
+      [
+       -79.5123,
+       32.8026
+      ],
+      [
+       -79.6273,
+       32.5448
+      ],
+      [
+       -80.9117,
+       31.7535
+      ],
+      [
+       -81.1546,
+       31.7232
+      ],
+      [
+       -81.3767,
+       31.8125
+      ],
+      [
+       -81.516,
+       32.0611
+      ],
+      [
+       -81.407,
+       32.3205
+      ]
+     ]
+    },
+    "route-south": {
+     "line": [
+      [
+       -81.092,
+       32.079
+      ],
+      [
+       -80.7965,
+       32.2398
+      ],
+      [
+       -80.5,
+       32.4
+      ],
+      [
+       -80.2206,
+       32.5953
+      ],
+      [
+       -79.94,
+       32.79
+      ],
+      [
+       -80.0593,
+       33.0601
+      ],
+      [
+       -80.1793,
+       33.3301
+      ],
+      [
+       -80.3,
+       33.6
+      ],
+      [
+       -80.404,
+       33.8551
+      ],
+      [
+       -80.5087,
+       34.1101
+      ],
+      [
+       -80.614,
+       34.365
+      ],
+      [
+       -80.6756,
+       34.6434
+      ],
+      [
+       -80.7376,
+       34.9217
+      ],
+      [
+       -80.8,
+       35.2
+      ],
+      [
+       -80.5631,
+       35.4337
+      ],
+      [
+       -80.3248,
+       35.6669
+      ],
+      [
+       -80.0851,
+       35.8997
+      ],
+      [
+       -79.844,
+       36.132
+      ],
+      [
+       -79.5719,
+       35.8868
+      ],
+      [
+       -79.3014,
+       35.641
+      ],
+      [
+       -79.0327,
+       35.3946
+      ],
+      [
+       -78.7655,
+       35.1476
+      ],
+      [
+       -78.5,
+       34.9
+      ],
+      [
+       -78.3154,
+       34.6786
+      ],
+      [
+       -78.1317,
+       34.4569
+      ],
+      [
+       -77.949,
+       34.235
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "yorktown",
+   "title": "Yorktown",
+   "time": "May – October 1781",
+   "narrative": "Cornwallis left Wilmington for Virginia and reached Petersburg on 20 May; Clinton later ordered him to fortify a deep-water base at Yorktown. In July the French army joined Washington north of New York, and the allies began moving south while de Grasse sailed from the West Indies. On 5 September de Grasse beat Graves at the Battle of the Chesapeake, sealing the bay. Washington and Rochambeau reached Yorktown on 28 September, and after redoubts fell on 14 October Cornwallis capitulated on 19 October with over 7,000 men.",
+   "positions": {
+    "p-south": {
+     "state": "hidden"
+    },
+    "s-galvez": {
+     "state": "hidden"
+    },
+    "b-south": {
+     "at": [
+      -76.5025,
+      37.2308
+     ]
+    },
+    "p-wash": {
+     "at": [
+      -76.5025,
+      37.2308
+     ]
+    },
+    "f-roch": {
+     "at": [
+      -76.5025,
+      37.2308
+     ]
+    },
+    "f-grasse": {
+     "at": [
+      -75.2,
+      36.8
+     ]
+    },
+    "b-graves": {
+     "at": [
+      -75.0,
+      37.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-south",
+     "type": "march",
+     "path": [
+      [
+       -77.949,
+       34.235
+      ],
+      [
+       -78.0,
+       35.8
+      ],
+      [
+       -77.4,
+       37.23
+      ],
+      [
+       -76.707,
+       37.27
+      ],
+      [
+       -76.5025,
+       37.2308
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "p-wash",
+     "type": "march",
+     "path": [
+      [
+       -73.763,
+       41.034
+      ],
+      [
+       -74.3,
+       40.6
+      ],
+      [
+       -75.164,
+       39.953
+      ],
+      [
+       -75.83,
+       39.6
+      ],
+      [
+       -76.5,
+       38.7
+      ],
+      [
+       -76.707,
+       37.27
+      ],
+      [
+       -76.5025,
+       37.2308
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "f-roch",
+     "type": "march",
+     "path": [
+      [
+       -73.763,
+       41.034
+      ],
+      [
+       -74.3,
+       40.6
+      ],
+      [
+       -75.164,
+       39.953
+      ],
+      [
+       -75.83,
+       39.6
+      ],
+      [
+       -76.5,
+       38.7
+      ],
+      [
+       -76.707,
+       37.27
+      ],
+      [
+       -76.5025,
+       37.2308
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "f-grasse",
+     "type": "sail",
+     "path": [
+      [
+       -61.0,
+       15.0
+      ],
+      [
+       -66.0,
+       26.0
+      ],
+      [
+       -72.0,
+       32.5
+      ],
+      [
+       -75.2,
+       36.8
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "b-graves",
+     "type": "sail",
+     "path": [
+      [
+       -73.9,
+       40.5
+      ],
+      [
+       -73.0,
+       38.0
+      ],
+      [
+       -75.0,
+       37.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1781,
+    "month": 5,
+    "end": {
+     "year": 1781,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -76.3,
+     37.4
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Siege of Yorktown",
+     "wikidata": "Q459447",
+     "role": "surrender of Cornwallis"
+    },
+    {
+     "name": "Battle of the Chesapeake",
+     "wikidata": "Q1419459",
+     "role": "5 September 1781"
+    },
+    {
+     "name": "Jean-Baptiste Donatien de Vimeur, comte de Rochambeau",
+     "wikidata": "Q508363",
+     "role": "French army commander"
+    },
+    {
+     "name": "François Joseph Paul de Grasse",
+     "wikidata": "Q197627",
+     "role": "French fleet commander"
+    },
+    {
+     "name": "Marquis de Lafayette",
+     "wikidata": "Q186652",
+     "role": "shadowed Cornwallis in Virginia"
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "army and fleet at Yorktown",
+     "show": true
+    }
+   ],
+   "features": {
+    "yorktown-site": {
+     "active": true,
+     "state": "captured",
+     "by": "p"
+    },
+    "chesapeake-site": {
+     "active": true
+    },
+    "petersburg": {
+     "active": true
+    },
+    "route-south": {
+     "line": [
+      [
+       -81.092,
+       32.079
+      ],
+      [
+       -80.7965,
+       32.2398
+      ],
+      [
+       -80.5,
+       32.4
+      ],
+      [
+       -80.2206,
+       32.5953
+      ],
+      [
+       -79.94,
+       32.79
+      ],
+      [
+       -80.0593,
+       33.0601
+      ],
+      [
+       -80.1793,
+       33.3301
+      ],
+      [
+       -80.3,
+       33.6
+      ],
+      [
+       -80.404,
+       33.8551
+      ],
+      [
+       -80.5087,
+       34.1101
+      ],
+      [
+       -80.614,
+       34.365
+      ],
+      [
+       -80.6756,
+       34.6434
+      ],
+      [
+       -80.7376,
+       34.9217
+      ],
+      [
+       -80.8,
+       35.2
+      ],
+      [
+       -80.5631,
+       35.4337
+      ],
+      [
+       -80.3248,
+       35.6669
+      ],
+      [
+       -80.0851,
+       35.8997
+      ],
+      [
+       -79.844,
+       36.132
+      ],
+      [
+       -79.5719,
+       35.8868
+      ],
+      [
+       -79.3014,
+       35.641
+      ],
+      [
+       -79.0327,
+       35.3946
+      ],
+      [
+       -78.7655,
+       35.1476
+      ],
+      [
+       -78.5,
+       34.9
+      ],
+      [
+       -78.3154,
+       34.6786
+      ],
+      [
+       -78.1317,
+       34.4569
+      ],
+      [
+       -77.949,
+       34.235
+      ],
+      [
+       -77.959,
+       34.548
+      ],
+      [
+       -77.9692,
+       34.861
+      ],
+      [
+       -77.9794,
+       35.174
+      ],
+      [
+       -77.9896,
+       35.487
+      ],
+      [
+       -78.0,
+       35.8
+      ],
+      [
+       -77.8818,
+       36.0862
+      ],
+      [
+       -77.7627,
+       36.3724
+      ],
+      [
+       -77.6427,
+       36.6584
+      ],
+      [
+       -77.5218,
+       36.9442
+      ],
+      [
+       -77.4,
+       37.23
+      ],
+      [
+       -77.0536,
+       37.2505
+      ],
+      [
+       -76.707,
+       37.27
+      ],
+      [
+       -76.5025,
+       37.2308
+      ]
+     ]
+    },
+    "route-allied": {
+     "active": true,
+     "line": [
+      [
+       -73.763,
+       41.034
+      ],
+      [
+       -74.0324,
+       40.8173
+      ],
+      [
+       -74.3,
+       40.6
+      ],
+      [
+       -74.5898,
+       40.385
+      ],
+      [
+       -74.8778,
+       40.1694
+      ],
+      [
+       -75.164,
+       39.953
+      ],
+      [
+       -75.4979,
+       39.777
+      ],
+      [
+       -75.83,
+       39.6
+      ],
+      [
+       -76.0552,
+       39.3004
+      ],
+      [
+       -76.2786,
+       39.0004
+      ],
+      [
+       -76.5,
+       38.7
+      ],
+      [
+       -76.5421,
+       38.414
+      ],
+      [
+       -76.5838,
+       38.128
+      ],
+      [
+       -76.6252,
+       37.842
+      ],
+      [
+       -76.6662,
+       37.556
+      ],
+      [
+       -76.707,
+       37.27
+      ],
+      [
+       -76.5025,
+       37.2308
+      ]
+     ]
+    },
+    "route-grasse": {
+     "active": true,
+     "line": [
+      [
+       -61.0,
+       15.0
+      ],
+      [
+       -61.3356,
+       15.79
+      ],
+      [
+       -61.6738,
+       16.5795
+      ],
+      [
+       -62.0148,
+       17.3684
+      ],
+      [
+       -62.3587,
+       18.1567
+      ],
+      [
+       -62.7058,
+       18.9444
+      ],
+      [
+       -63.0561,
+       19.7315
+      ],
+      [
+       -63.4099,
+       20.5179
+      ],
+      [
+       -63.7674,
+       21.3035
+      ],
+      [
+       -64.1287,
+       22.0884
+      ],
+      [
+       -64.4941,
+       22.8725
+      ],
+      [
+       -64.8637,
+       23.6558
+      ],
+      [
+       -65.2377,
+       24.4381
+      ],
+      [
+       -65.6164,
+       25.2195
+      ],
+      [
+       -66.0,
+       26.0
+      ],
+      [
+       -66.5672,
+       26.6614
+      ],
+      [
+       -67.141,
+       27.3206
+      ],
+      [
+       -67.7216,
+       27.9774
+      ],
+      [
+       -68.3094,
+       28.6317
+      ],
+      [
+       -68.9045,
+       29.2835
+      ],
+      [
+       -69.5072,
+       29.9326
+      ],
+      [
+       -70.1179,
+       30.5789
+      ],
+      [
+       -70.7367,
+       31.2223
+      ],
+      [
+       -71.364,
+       31.8627
+      ],
+      [
+       -72.0,
+       32.5
+      ],
+      [
+       -72.564,
+       33.2515
+      ],
+      [
+       -73.1377,
+       34.0004
+      ],
+      [
+       -73.7216,
+       34.7465
+      ],
+      [
+       -74.3162,
+       35.4899
+      ],
+      [
+       -74.9218,
+       36.2302
+      ],
+      [
+       -75.539,
+       36.9675
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "peace",
+   "title": "Peace and evacuation",
+   "time": "October 1781 – November 1783",
+   "narrative": "Yorktown ended major fighting. In February 1782 the Commons voted to end offensive war; North resigned, and Rockingham, then Shelburne, accepted American independence. Franklin, Adams and Jay negotiated in Paris and signed preliminaries on 30 November 1782; Jay dealt with Britain directly, bypassing French and Spanish designs. Britain left Charleston on 14 December 1782. The Treaty of Paris was signed on 3 September 1783, giving the United States the land east of the Mississippi, and the last British troops left New York on 25 November 1783.",
+   "positions": {
+    "b-south": {
+     "state": "hidden"
+    },
+    "p-wash": {
+     "state": "hidden"
+    },
+    "f-roch": {
+     "state": "hidden"
+    },
+    "f-grasse": {
+     "state": "hidden"
+    },
+    "b-graves": {
+     "state": "hidden"
+    },
+    "b-main": {
+     "at": [
+      -63.586,
+      44.649
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-main",
+     "type": "sail",
+     "path": [
+      [
+       -74.006,
+       40.713
+      ],
+      [
+       -70.0,
+       40.4
+      ],
+      [
+       -66.5,
+       43.0
+      ],
+      [
+       -63.586,
+       44.649
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1781,
+    "month": 10,
+    "end": {
+     "year": 1783,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -74.0,
+     38.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Treaty of Paris",
+     "wikidata": "Q217450",
+     "role": "3 September 1783"
+    },
+    {
+     "name": "Benjamin Franklin",
+     "wikidata": "Q34969",
+     "role": "chief American negotiator"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "independence recognised",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "show": true
+    }
+   ],
+   "features": {
+    "us-east": {
+     "active": true,
+     "area": [
+      [
+       [
+        -81.1346,
+        31.8571
+       ],
+       [
+        -81.3065,
+        31.9391
+       ],
+       [
+        -82.2537,
+        33.4242
+       ],
+       [
+        -82.771,
+        35.5558
+       ],
+       [
+        -82.749,
+        35.698
+       ],
+       [
+        -79.1851,
+        39.1728
+       ],
+       [
+        -79.0497,
+        39.2215
+       ],
+       [
+        -77.6537,
+        39.3959
+       ],
+       [
+        -80.211,
+        40.2829
+       ],
+       [
+        -80.2913,
+        40.4028
+       ],
+       [
+        -80.2672,
+        40.5362
+       ],
+       [
+        -79.2064,
+        42.1646
+       ],
+       [
+        -79.0592,
+        42.2205
+       ],
+       [
+        -73.8776,
+        42.862
+       ],
+       [
+        -72.8238,
+        44.3821
+       ],
+       [
+        -72.7323,
+        44.453
+       ],
+       [
+        -71.5888,
+        44.7684
+       ],
+       [
+        -71.3979,
+        44.7646
+       ],
+       [
+        -70.7373,
+        44.2739
+       ],
+       [
+        -70.8437,
+        44.5529
+       ],
+       [
+        -70.8383,
+        44.6599
+       ],
+       [
+        -70.7482,
+        44.7457
+       ],
+       [
+        -69.0608,
+        45.5747
+       ],
+       [
+        -68.9214,
+        45.5712
+       ],
+       [
+        -67.4175,
+        45.2202
+       ],
+       [
+        -67.2951,
+        45.1569
+       ],
+       [
+        -67.2491,
+        45.0198
+       ],
+       [
+        -67.357,
+        44.9013
+       ],
+       [
+        -70.0519,
+        43.5409
+       ],
+       [
+        -70.775,
+        42.387
+       ],
+       [
+        -70.0693,
+        41.752
+       ],
+       [
+        -70.0915,
+        41.6101
+       ],
+       [
+        -70.2447,
+        41.525
+       ],
+       [
+        -71.3601,
+        41.3226
+       ],
+       [
+        -72.8562,
+        41.1232
+       ],
+       [
+        -72.9891,
+        41.1331
+       ],
+       [
+        -73.1171,
+        41.2244
+       ],
+       [
+        -73.543,
+        41.8971
+       ],
+       [
+        -73.7048,
+        40.6786
+       ],
+       [
+        -74.1169,
+        39.3486
+       ],
+       [
+        -74.1863,
+        39.2476
+       ],
+       [
+        -74.9266,
+        38.619
+       ],
+       [
+        -75.0587,
+        38.5543
+       ],
+       [
+        -75.2638,
+        38.567
+       ],
+       [
+        -76.2625,
+        38.9134
+       ],
+       [
+        -76.0202,
+        36.8711
+       ],
+       [
+        -76.0515,
+        36.7455
+       ],
+       [
+        -77.7364,
+        34.091
+       ],
+       [
+        -79.7632,
+        32.6215
+       ],
+       [
+        -80.9436,
+        31.8986
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+---
+wikidata: Q1069785
+name: Hong Kong flu
+---
+The Hong Kong flu, also called the 1968 flu pandemic, was an influenza pandemic caused by an H3N2 virus. It ran from 1968 to 1970 and killed between one and four million people worldwide by the estimates of the World Health Organization and Encyclopaedia Britannica, or about one million by the reckoning of the US Centers for Disease Control and Prevention. That puts it among the deadliest pandemics on record, though its death rate was lower than in most other pandemics of the twentieth century.
+
+The virus descended from the H2N2 strain behind the Asian flu of 1957 and 1958. Through antigenic shift it acquired a new hemagglutinin gene and a PB1 gene from a low-pathogenicity avian virus, keeping its neuraminidase and five other genes. The change let it evade immunity built up against H2N2. The new subtype probably arose in pigs coinfected with avian and human viruses.
+
+The first recorded cases came in British Hong Kong on 13 July 1968. Reports from Guangdong two days earlier, and earlier epidemics in Sichuan, Gansu, Shaanxi and Shanxi, suggest it may have begun on the mainland, but for lack of laboratory evidence and amid strained relations between Chinese and foreign health authorities this could not be established. In the colony the outbreak peaked within two weeks and infected about half a million people. From there the virus reached Singapore, the Philippines, Malaysia and South Vietnam in August, and India, northern Australia, Thailand and Europe in September. The ship S.S. Rajula landed suspected cases at Madras from Singapore on 8 September, although the virus had probably reached India already, and troops returning from Vietnam carried it into the United States. The first US cases were reported in Atlanta on 2 September and the first outbreak struck San Diego that week, though the epidemic only became widespread in December.
+
+The pandemic followed two patterns. In North America the first season, 1968 to 1969, was the worse, with an estimated 28,100 to 56,300 deaths in the United States. In Britain, France, Japan and Australia the second season was two to five times more severe than the first; in the northern countries that was the winter of 1969 to 1970, in Australia the southern winter of 1970. Africa's timing varied by region and lagged behind Europe in the north, west and east.
+
+H3N2 displaced H2N2. A drifted variant, behind an outbreak at Coonoor in India in 1971 and identified in England as A/England/42/72, produced large epidemics from 1972. H3N2 still circulates as a seasonal influenza strain. The origin in China, the exact mortality, and the extent of undetected earlier spread remain uncertain.

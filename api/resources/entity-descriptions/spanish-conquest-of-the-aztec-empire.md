@@ -1,0 +1,13 @@
+---
+wikidata: Q828435
+name: Cortés expedition to Mexico
+---
+The Spanish conquest of the Aztec Empire, also called the conquest of Mexico, ran from February 1519 to 13 August 1521. Hernán Cortés, a Spanish captain who sailed from Cuba with about 630 men, led a small army of European soldiers and a far larger body of Indigenous allies, above all the Tlaxcalans and the Totonacs of the Gulf coast. Together they overthrew the Aztec Triple Alliance, the most powerful state in Mesoamerica, whose capital was the island city of Tenochtitlan in the Valley of Mexico.
+
+The Aztec rulers dominated central Mexico through conquest and tribute, governing largely through local rulers. That left many subject peoples with grievances, and Tlaxcala remained an unconquered enemy worn down by years of war and blockade. Cortés had been limited by the governor of Cuba, Diego Velázquez, to exploration and trade. He founded the town of Villa Rica de la Vera Cruz on the Gulf coast in 1519 so that a town council could name him captain-general and free him from that authority, and he scuttled his ships to stop a mutiny.
+
+From Cempoala the Spaniards climbed into the highlands. After three battles in early September 1519 the Tlaxcalans made peace and became the main allies of Cortés. In October the Spaniards and Tlaxcalans killed many Cholulan nobles in a massacre whose causes the sources dispute, and on 8 November 1519 Cortés entered Tenochtitlan as a guest of Moctezuma II. In spring 1520 he left for the coast to defeat a rival expedition under Pánfilo de Narváez, and while he was away Pedro de Alvarado attacked Aztec nobles at a festival. The city rose, Moctezuma died, and the Spaniards fled along the Tlacopan causeway in the Noche Triste, losing hundreds of men before holding off their pursuers at Otumba and reaching Tlaxcala.
+
+In Tlaxcala Cortés gained reinforcements and supplies, had thirteen brigantines built for Lake Texcoco and gathered allied forces, while smallpox struck the Aztecs from late 1520 and killed many, among them the new ruler Cuitláhuac. The allies took the lake towns and besieged Tenochtitlan, cutting the causeways and its water supply. The city fell on 13 August 1521 with the capture of Cuauhtémoc. Mexico City arose on its ruins, and the region became New Spain.
+
+The accounts of the conquest, Spanish and Indigenous, disagree and carry their own biases. They give different numbers of dead at Cholula and in the Noche Triste, different reasons for the Cholula massacre and different stories of how Moctezuma died. Some Spanish accounts play down the Indigenous allies, while the Tlaxcalans and other allies wrote at length to stress how much the victory owed to them; in the field the allies far outnumbered the Spaniards.

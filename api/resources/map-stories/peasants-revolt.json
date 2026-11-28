@@ -1,0 +1,2324 @@
+{
+ "schema": 3,
+ "slug": "peasants-revolt",
+ "kind": "event",
+ "entity": {
+  "name": "Peasants' Revolt",
+  "wikidata": "Q498871"
+ },
+ "title": "The Peasants' Revolt, 1381",
+ "date_label": "May 1381 – May 1382",
+ "year": 1381,
+ "period": {
+  "start": {
+   "year": 1381,
+   "month": 5
+  },
+  "end": {
+   "year": 1382,
+   "month": 5
+  }
+ },
+ "camera": {
+  "center": [
+   0.4,
+   51.9
+  ],
+  "zoom": 7.2
+ },
+ "intro": "In the early summer of 1381 England, still reeling from the Black Death and strained by the taxes of the Hundred Years' War, rose in revolt. The spark was a poll tax collector at Brentwood in Essex on 30 May. Within two weeks the rising had spread through Kent, where Wat Tyler emerged as leader, and across East Anglia. On 13 June rebels from Kent and Essex entered London and burned the Savoy Palace; the next day they took the Tower and beheaded Archbishop Sudbury and the Treasurer. A meeting with the fourteen-year-old Richard II at Smithfield ended in Tyler's death and the collapse of the rising in London. Royal justice and local lords then crushed the risings in the provinces.",
+ "outcome": "The revolt was put down by royal forces and courts and, in East Anglia, by Bishop Despenser; by November at least 1,500 people had been executed or killed in battle, the charters ending serfdom had been revoked, and Parliament tried no further poll taxes.",
+ "uncertainty": "Every marching line, and the Essex, Kent and eastern England regions, is reconstructed from the chroniclers' place names rather than traced by sources. Dates inside June are approximate where the sources say 'possibly', as for Dartford on 5 June, and the North Walsham battle is dated 25 or 26 June. The Smithfield accounts differ in detail, and Jack Straw may be a real man or a name for Tyler or Wrawe. The Mile End meeting place is a plain point, and the London Bridge and Aldgate points are approximate. The source does not say which rebel band took the Tower, so no unit is placed there. The North Walsham article starts the bishop from Burley in Rutland and puts him near Felmingham by 22 June; the main account starts him at Stamford and has him retake Norwich on 24 June. Overhall is left off the map.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Rebel marches (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#f87171",
+   "label": "Areas of revolt (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Crown forces",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Peasants' Revolt — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Peasants'_Revolt",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of North Walsham — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_North_Walsham",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "r",
+   "name": "Rebels",
+   "color": "#b91c1c"
+  },
+  {
+   "id": "c",
+   "name": "Crown",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Kingdom of England",
+    "wikidata": "Q179876"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "essex",
+   "side": "r",
+   "kind": "army",
+   "label": "Essex rebels"
+  },
+  {
+   "id": "kent",
+   "side": "r",
+   "kind": "army",
+   "label": "Kentish rebels under Tyler"
+  },
+  {
+   "id": "wrawe",
+   "side": "r",
+   "kind": "army",
+   "label": "Wrawe's Suffolk rebels"
+  },
+  {
+   "id": "litster",
+   "side": "r",
+   "kind": "army",
+   "label": "Litster's Norfolk rebels"
+  },
+  {
+   "id": "royal",
+   "side": "c",
+   "kind": "army",
+   "label": "Richard II and court"
+  },
+  {
+   "id": "despenser",
+   "side": "c",
+   "kind": "army",
+   "label": "Bishop Despenser's force"
+  }
+ ],
+ "features": [
+  {
+   "id": "london",
+   "kind": "city",
+   "label": "London",
+   "at": [
+    -0.09,
+    51.512
+   ],
+   "active": false,
+   "entity": {
+    "name": "London"
+   }
+  },
+  {
+   "id": "tower",
+   "kind": "site",
+   "label": "Tower of London",
+   "at": [
+    -0.0762,
+    51.5082
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tower of London",
+    "wikidata": "Q62378"
+   }
+  },
+  {
+   "id": "savoy",
+   "kind": "site",
+   "label": "Savoy Palace",
+   "at": [
+    -0.1203,
+    51.5106
+   ],
+   "active": false,
+   "entity": {
+    "name": "Savoy Palace",
+    "wikidata": "Q1886295"
+   }
+  },
+  {
+   "id": "smithfield",
+   "kind": "site",
+   "label": "Smithfield",
+   "at": [
+    -0.1034,
+    51.5187
+   ],
+   "active": false,
+   "entity": {
+    "name": "Smithfield",
+    "wikidata": "Q3182018"
+   }
+  },
+  {
+   "id": "blackheath",
+   "kind": "site",
+   "label": "Blackheath",
+   "at": [
+    0.009,
+    51.47
+   ],
+   "active": false,
+   "entity": {
+    "name": "Blackheath",
+    "wikidata": "Q880861"
+   }
+  },
+  {
+   "id": "greenwich",
+   "kind": "town",
+   "label": "Greenwich",
+   "at": [
+    -0.005,
+    51.482
+   ],
+   "active": false,
+   "entity": {
+    "name": "Greenwich"
+   }
+  },
+  {
+   "id": "brentwood",
+   "kind": "town",
+   "label": "Brentwood",
+   "at": [
+    0.302,
+    51.62
+   ],
+   "active": false,
+   "entity": {
+    "name": "Brentwood"
+   }
+  },
+  {
+   "id": "fobbing",
+   "kind": "village",
+   "label": "Fobbing",
+   "at": [
+    0.477,
+    51.529
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fobbing"
+   }
+  },
+  {
+   "id": "bocking",
+   "kind": "village",
+   "label": "Bocking",
+   "at": [
+    0.55,
+    51.884
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bocking"
+   }
+  },
+  {
+   "id": "chelmsford",
+   "kind": "town",
+   "label": "Chelmsford",
+   "at": [
+    0.473,
+    51.735
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chelmsford"
+   }
+  },
+  {
+   "id": "dartford",
+   "kind": "town",
+   "label": "Dartford",
+   "at": [
+    0.218,
+    51.444
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dartford"
+   }
+  },
+  {
+   "id": "maidstone",
+   "kind": "town",
+   "label": "Maidstone",
+   "at": [
+    0.523,
+    51.275
+   ],
+   "active": false,
+   "entity": {
+    "name": "Maidstone"
+   }
+  },
+  {
+   "id": "rochester",
+   "kind": "town",
+   "label": "Rochester",
+   "at": [
+    0.505,
+    51.388
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rochester"
+   }
+  },
+  {
+   "id": "canterbury",
+   "kind": "city",
+   "label": "Canterbury",
+   "at": [
+    1.08,
+    51.28
+   ],
+   "active": false,
+   "entity": {
+    "name": "Canterbury"
+   }
+  },
+  {
+   "id": "bury",
+   "kind": "town",
+   "label": "Bury St Edmunds",
+   "at": [
+    0.713,
+    52.246
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bury St Edmunds"
+   }
+  },
+  {
+   "id": "ipswich",
+   "kind": "town",
+   "label": "Ipswich",
+   "at": [
+    1.153,
+    52.058
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ipswich"
+   }
+  },
+  {
+   "id": "stalbans",
+   "kind": "town",
+   "label": "St Albans",
+   "at": [
+    -0.338,
+    51.753
+   ],
+   "active": false,
+   "entity": {
+    "name": "St Albans"
+   }
+  },
+  {
+   "id": "cambridge",
+   "kind": "town",
+   "label": "Cambridge",
+   "at": [
+    0.119,
+    52.206
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cambridge"
+   }
+  },
+  {
+   "id": "norwich",
+   "kind": "city",
+   "label": "Norwich",
+   "at": [
+    1.292,
+    52.629
+   ],
+   "active": false,
+   "entity": {
+    "name": "Norwich"
+   }
+  },
+  {
+   "id": "coventry",
+   "kind": "city",
+   "label": "Coventry",
+   "at": [
+    -1.51,
+    52.408
+   ],
+   "active": false,
+   "entity": {
+    "name": "Coventry"
+   }
+  },
+  {
+   "id": "northwalsham",
+   "kind": "site",
+   "label": "Battle of North Walsham, 25/26 June",
+   "at": [
+    1.3725,
+    52.804
+   ],
+   "entity": {
+    "name": "Battle of North Walsham",
+    "wikidata": "Q4871910"
+   },
+   "active": false
+  },
+  {
+   "id": "essex-area",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Essex rising",
+   "area": [
+    [
+     0.606,
+     51.5187
+    ],
+    [
+     0.5572,
+     51.4653
+    ],
+    [
+     0.5124,
+     51.4511
+    ],
+    [
+     0.4376,
+     51.4519
+    ],
+    [
+     0.2186,
+     51.5578
+    ],
+    [
+     0.172,
+     51.6139
+    ],
+    [
+     0.1891,
+     51.6605
+    ],
+    [
+     0.4367,
+     51.9248
+    ],
+    [
+     0.4923,
+     51.9567
+    ],
+    [
+     0.5416,
+     51.9648
+    ],
+    [
+     0.6365,
+     51.9449
+    ],
+    [
+     0.6808,
+     51.8895
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "r"
+  },
+  {
+   "id": "kent-area",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Kent rising",
+   "area": [
+    [
+     0.6353,
+     51.3153
+    ],
+    [
+     0.6519,
+     51.2682
+    ],
+    [
+     0.6229,
+     51.2236
+    ],
+    [
+     0.533,
+     51.1943
+    ],
+    [
+     0.4581,
+     51.205
+    ],
+    [
+     0.1143,
+     51.3954
+    ],
+    [
+     0.0882,
+     51.4411
+    ],
+    [
+     0.0969,
+     51.4734
+    ],
+    [
+     0.1254,
+     51.5008
+    ],
+    [
+     0.1943,
+     51.5236
+    ],
+    [
+     0.4235,
+     51.5155
+    ],
+    [
+     0.4816,
+     51.4824
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "r"
+  },
+  {
+   "id": "east-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Eastern England rising",
+   "area": [
+    [
+     1.2539,
+     52.1463
+    ],
+    [
+     1.317,
+     52.0966
+    ],
+    [
+     1.324,
+     52.0337
+    ],
+    [
+     1.2727,
+     51.9791
+    ],
+    [
+     1.1462,
+     51.9502
+    ],
+    [
+     0.047,
+     52.1075
+    ],
+    [
+     -0.0312,
+     52.1498
+    ],
+    [
+     -0.0569,
+     52.2117
+    ],
+    [
+     -0.0208,
+     52.2717
+    ],
+    [
+     0.0645,
+     52.3086
+    ],
+    [
+     0.7258,
+     52.3536
+    ],
+    [
+     0.8135,
+     52.3347
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "r"
+  },
+  {
+   "id": "route-essex",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Essex march on London",
+   "line": [
+    [
+     0.55,
+     51.884
+    ],
+    [
+     0.473,
+     51.735
+    ],
+    [
+     0.302,
+     51.62
+    ],
+    [
+     -0.01,
+     51.55
+    ],
+    [
+     -0.076,
+     51.514
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-kent",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Kentish march on London",
+   "line": [
+    [
+     0.218,
+     51.444
+    ],
+    [
+     0.523,
+     51.275
+    ],
+    [
+     0.505,
+     51.388
+    ],
+    [
+     0.523,
+     51.275
+    ],
+    [
+     1.08,
+     51.28
+    ],
+    [
+     0.75,
+     51.32
+    ],
+    [
+     0.35,
+     51.37
+    ],
+    [
+     0.009,
+     51.47
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-wrawe",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Wrawe's march through Suffolk and Cambridgeshire",
+   "line": [
+    [
+     0.55,
+     51.884
+    ],
+    [
+     0.62,
+     52.06
+    ],
+    [
+     0.713,
+     52.246
+    ],
+    [
+     0.4,
+     52.22
+    ],
+    [
+     0.119,
+     52.206
+    ],
+    [
+     0.262,
+     52.399
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-despenser",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Despenser's ride to North Walsham",
+   "line": [
+    [
+     -0.48,
+     52.652
+    ],
+    [
+     -0.243,
+     52.573
+    ],
+    [
+     -0.182,
+     52.331
+    ],
+    [
+     0.262,
+     52.399
+    ],
+    [
+     0.119,
+     52.206
+    ],
+    [
+     0.4188,
+     52.3034
+    ],
+    [
+     0.72,
+     52.4
+    ],
+    [
+     1.0,
+     52.55
+    ],
+    [
+     1.292,
+     52.629
+    ],
+    [
+     1.3725,
+     52.804
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "essex",
+   "title": "A tax collector in Brentwood",
+   "time": "30 May – 4 June 1381",
+   "narrative": "On 30 May 1381 the royal commissioner John Bampton came to Brentwood in Essex to chase villages that had not paid the latest poll tax. When he summoned Fobbing, Corringham and Stanford-le-Hope on 1 June, Thomas Baker of Fobbing refused to pay and Bampton tried to have him seized. Armed villagers drove the commissioner back to London and killed three of his clerks. By the next day a local bailiff, John Geoffrey, was riding between Brentwood and Chelmsford to rally support, and on 4 June the rebels met at Bocking to decide what to do next. Some turned towards London, others north into Suffolk.",
+   "positions": {
+    "essex": {
+     "at": [
+      0.55,
+      51.884
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "essex",
+     "type": "march",
+     "path": [
+      [
+       0.477,
+       51.529
+      ],
+      [
+       0.302,
+       51.62
+      ],
+      [
+       0.473,
+       51.735
+      ],
+      [
+       0.55,
+       51.884
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1381,
+    "month": 5,
+    "end": {
+     "year": 1381,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     0.5,
+     51.75
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "the realm",
+     "show": true
+    },
+    {
+     "name": "Thomas Baker",
+     "wikidata": "Q7787322",
+     "role": "spokesman of Fobbing"
+    },
+    {
+     "name": "Essex",
+     "wikidata": "Q23240",
+     "role": "where it began",
+     "show": true
+    }
+   ],
+   "features": {
+    "essex-area": {
+     "active": true,
+     "area": [
+      [
+       0.606,
+       51.5187
+      ],
+      [
+       0.5572,
+       51.4653
+      ],
+      [
+       0.4875,
+       51.4483
+      ],
+      [
+       0.4376,
+       51.4519
+      ],
+      [
+       0.2186,
+       51.5578
+      ],
+      [
+       0.172,
+       51.6139
+      ],
+      [
+       0.1891,
+       51.6605
+      ],
+      [
+       0.4367,
+       51.9248
+      ],
+      [
+       0.4704,
+       51.9484
+      ],
+      [
+       0.5416,
+       51.9648
+      ],
+      [
+       0.6365,
+       51.9449
+      ],
+      [
+       0.6808,
+       51.8895
+      ]
+     ]
+    },
+    "route-essex": {
+     "active": true,
+     "line": [
+      [
+       0.55,
+       51.884
+      ],
+      [
+       0.473,
+       51.735
+      ],
+      [
+       0.302,
+       51.62
+      ]
+     ]
+    },
+    "brentwood": {
+     "active": true
+    },
+    "fobbing": {
+     "active": true
+    },
+    "bocking": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "kent",
+   "title": "Kent rises at Maidstone and Rochester",
+   "time": "5–7 June 1381",
+   "narrative": "In Kent the spark was the seizure of Robert Belling, claimed as an escaped serf by Sir Simon de Burley and carried off from Gravesend to Rochester Castle. A crowd gathered at Dartford, possibly on 5 June, stormed the prison at Maidstone and on 6 June reached Rochester, where the constable gave up the castle without a fight and Belling was freed. On 7 June a large meeting at Maidstone chose Wat Tyler as leader, according to the Anonimalle Chronicle. A Jack Straw is also named among the Kentish leaders, though chroniclers leave unclear whether he was a real man or another name for Tyler or Wrawe.",
+   "positions": {
+    "essex": {
+     "state": "hidden"
+    },
+    "kent": {
+     "at": [
+      0.523,
+      51.275
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kent",
+     "type": "march",
+     "path": [
+      [
+       0.218,
+       51.444
+      ],
+      [
+       0.523,
+       51.275
+      ],
+      [
+       0.505,
+       51.388
+      ],
+      [
+       0.523,
+       51.275
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1381,
+    "month": 6,
+    "end": {
+     "year": 1381,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     0.4,
+     51.45
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Wat Tyler",
+     "wikidata": "Q311820",
+     "role": "elected leader at Maidstone"
+    },
+    {
+     "name": "Kent",
+     "wikidata": "Q23298",
+     "role": "second centre of revolt",
+     "show": true
+    },
+    {
+     "name": "Jack Straw",
+     "wikidata": "Q3157324",
+     "role": "named Kentish leader"
+    }
+   ],
+   "features": {
+    "kent-area": {
+     "active": true,
+     "area": [
+      [
+       0.6213,
+       51.4239
+      ],
+      [
+       0.6465,
+       51.251
+      ],
+      [
+       0.6033,
+       51.2116
+      ],
+      [
+       0.5322,
+       51.1943
+      ],
+      [
+       0.4579,
+       51.2051
+      ],
+      [
+       0.1143,
+       51.3954
+      ],
+      [
+       0.0882,
+       51.4411
+      ],
+      [
+       0.1089,
+       51.488
+      ],
+      [
+       0.1943,
+       51.5236
+      ],
+      [
+       0.3719,
+       51.5229
+      ],
+      [
+       0.4387,
+       51.5103
+      ],
+      [
+       0.5749,
+       51.4562
+      ]
+     ]
+    },
+    "route-kent": {
+     "active": true,
+     "line": [
+      [
+       0.218,
+       51.444
+      ],
+      [
+       0.523,
+       51.275
+      ],
+      [
+       0.505,
+       51.388
+      ]
+     ]
+    },
+    "dartford": {
+     "active": true
+    },
+    "maidstone": {
+     "active": true
+    },
+    "rochester": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "canterbury",
+   "title": "Tyler takes Canterbury",
+   "time": "10 June 1381",
+   "narrative": "Tyler led the Kentish crowds on to Canterbury, entering the walled city and its castle without resistance on 10 June. The rebels declared the absent Archbishop Simon Sudbury deposed, made the cathedral monks swear loyalty to their cause, and attacked properties tied to the hated royal council. Suspected enemies were dragged out and executed, and the city prison was emptied. Tyler then persuaded a few thousand of them to leave and march on London the next morning, apparently in step with the movement of the Essex, Suffolk and Norfolk bands.",
+   "positions": {
+    "kent": {
+     "at": [
+      1.08,
+      51.28
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kent",
+     "type": "march",
+     "path": [
+      [
+       0.523,
+       51.275
+      ],
+      [
+       1.08,
+       51.28
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1381,
+    "month": 6,
+    "end": {
+     "year": 1381,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     0.7,
+     51.38
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Wat Tyler",
+     "wikidata": "Q311820",
+     "role": "led the Kentish host"
+    },
+    {
+     "name": "Simon Sudbury",
+     "wikidata": "Q924163",
+     "role": "Archbishop and Chancellor, deposed in absence"
+    }
+   ],
+   "features": {
+    "route-kent": {
+     "line": [
+      [
+       0.218,
+       51.444
+      ],
+      [
+       0.523,
+       51.275
+      ],
+      [
+       0.505,
+       51.388
+      ],
+      [
+       0.523,
+       51.275
+      ],
+      [
+       1.08,
+       51.28
+      ]
+     ]
+    },
+    "canterbury": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "kent-area": {
+     "area": [
+      [
+       0.5253,
+       51.1941
+      ],
+      [
+       0.437,
+       51.2145
+      ],
+      [
+       0.1143,
+       51.3954
+      ],
+      [
+       0.0899,
+       51.4575
+      ],
+      [
+       0.1457,
+       51.5113
+      ],
+      [
+       0.2206,
+       51.5249
+      ],
+      [
+       0.413,
+       51.5182
+      ],
+      [
+       1.125,
+       51.3559
+      ],
+      [
+       1.1684,
+       51.3391
+      ],
+      [
+       1.2062,
+       51.298
+      ],
+      [
+       1.1889,
+       51.2364
+      ],
+      [
+       1.1068,
+       51.2008
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "blackheath",
+   "title": "Blackheath and the failed talks",
+   "time": "12–13 June 1381",
+   "narrative": "The Kentish host reached Blackheath on 12 June. Richard II, warned at Windsor on the night of 10 June, had gone to the Tower with few troops, since many veteran captains were abroad and the nearest large force watched the Scottish border. At Blackheath John Ball preached to the crowds, asking \"When Adam delved and Eve span, who was then a gentleman?\", and the rebels rejected the Bishop of Rochester's plea that they go home. On the morning of 13 June the King, guarded by four barges of soldiers, sailed to Greenwich, but the rebels would not talk until he landed and he refused, so he went back to the Tower.",
+   "positions": {
+    "kent": {
+     "at": [
+      0.009,
+      51.47
+     ]
+    },
+    "royal": {
+     "at": [
+      -0.0762,
+      51.5082
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kent",
+     "type": "march",
+     "path": [
+      [
+       1.08,
+       51.28
+      ],
+      [
+       0.75,
+       51.32
+      ],
+      [
+       0.35,
+       51.37
+      ],
+      [
+       0.009,
+       51.47
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "royal",
+     "type": "march",
+     "path": [
+      [
+       -0.604,
+       51.484
+      ],
+      [
+       -0.35,
+       51.5
+      ],
+      [
+       -0.0762,
+       51.5082
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      0.029,
+      51.445
+     ],
+     "text": "Talks fail, 12-13 June",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1381,
+    "month": 6,
+    "end": {
+     "year": 1381,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     0.0,
+     51.5
+    ],
+    "zoom": 9.8
+   },
+   "entities": [
+    {
+     "name": "Richard II of England",
+     "wikidata": "Q81000",
+     "role": "fourteen-year-old king"
+    },
+    {
+     "name": "John Ball",
+     "wikidata": "Q505824",
+     "role": "radical priest"
+    },
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "the crown",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-kent": {
+     "line": [
+      [
+       0.218,
+       51.444
+      ],
+      [
+       0.523,
+       51.275
+      ],
+      [
+       0.505,
+       51.388
+      ],
+      [
+       0.523,
+       51.275
+      ],
+      [
+       1.08,
+       51.28
+      ],
+      [
+       0.75,
+       51.32
+      ],
+      [
+       0.35,
+       51.37
+      ],
+      [
+       0.009,
+       51.47
+      ]
+     ]
+    },
+    "blackheath": {
+     "active": true
+    },
+    "greenwich": {
+     "active": true
+    },
+    "tower": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "suffolk",
+   "title": "Wrawe carries the revolt into Suffolk",
+   "time": "12–15 June 1381",
+   "narrative": "While London was under threat, John Wrawe, a former chaplain, led Essex rebels north. On 12 June he attacked Sir Richard Lyons' property at Overhall, then went on the next day to Cavendish and Bury St Edmunds. Allied with townspeople who disliked Prior John Cambridge, he stormed the abbey, and the Prior, who had escaped, was found two days later and beheaded. Sir John Cavendish, Chief Justice of the King's Bench, was caught at Lakenheath and killed. Near Ipswich, John Battisford and Thomas Sampson took the town unopposed on 14 June and looted the property of the archdeacon and the tax officials, and court records were burned across the area. Local forces barely resisted.",
+   "positions": {
+    "kent": {
+     "state": "hidden"
+    },
+    "royal": {
+     "state": "hidden"
+    },
+    "wrawe": {
+     "at": [
+      0.713,
+      52.246
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "wrawe",
+     "type": "march",
+     "path": [
+      [
+       0.55,
+       51.884
+      ],
+      [
+       0.62,
+       52.06
+      ],
+      [
+       0.713,
+       52.246
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1381,
+    "month": 6,
+    "end": {
+     "year": 1381,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     0.9,
+     52.15
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "John Wrawe",
+     "wikidata": "Q16850631",
+     "role": "rebel leader in Suffolk"
+    },
+    {
+     "name": "John Cavendish",
+     "wikidata": "Q3809147",
+     "role": "Chief Justice, killed"
+    },
+    {
+     "name": "Richard Lyons",
+     "wikidata": "Q7327521",
+     "role": "royal adviser whose property was attacked"
+    }
+   ],
+   "features": {
+    "route-wrawe": {
+     "active": true,
+     "line": [
+      [
+       0.55,
+       51.884
+      ],
+      [
+       0.62,
+       52.06
+      ],
+      [
+       0.713,
+       52.246
+      ]
+     ]
+    },
+    "bury": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "ipswich": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "east-area": {
+     "active": true,
+     "area": [
+      [
+       0.6247,
+       51.7864
+      ],
+      [
+       0.528,
+       51.7769
+      ],
+      [
+       0.4382,
+       51.8011
+      ],
+      [
+       -0.0164,
+       52.1371
+      ],
+      [
+       -0.0564,
+       52.2155
+      ],
+      [
+       0.0054,
+       52.2885
+      ],
+      [
+       0.099,
+       52.3132
+      ],
+      [
+       0.7567,
+       52.3506
+      ],
+      [
+       1.3002,
+       52.1169
+      ],
+      [
+       1.3255,
+       52.0381
+      ],
+      [
+       1.2554,
+       51.9704
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "london-bridge",
+   "title": "London opens its gates",
+   "time": "13 June 1381",
+   "narrative": "On the afternoon of 13 June the Kentish rebels crossed from Southwark onto London Bridge, whose defences were opened from within, and the Essex host entered at Aldgate. Crowds of Londoners joined them. They tore apart the Marshalsea, attacked the Fleet and Newgate prisons, destroyed Clerkenwell Priory, headquarters of the Hospitallers under Robert Hales, and demolished the Temple. They then wrecked the Savoy Palace, John of Gaunt's great townhouse, burning furnishings and records and throwing plate into the Thames, and declared they were zealots for justice, not thieves. That evening the King watched the fires from the Tower.",
+   "positions": {
+    "wrawe": {
+     "state": "hidden"
+    },
+    "kent": {
+     "at": [
+      -0.088,
+      51.508
+     ]
+    },
+    "essex": {
+     "at": [
+      -0.076,
+      51.514
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kent",
+     "type": "march",
+     "path": [
+      [
+       0.009,
+       51.47
+      ],
+      [
+       0.0,
+       51.46
+      ],
+      [
+       -0.05,
+       51.48
+      ],
+      [
+       -0.088,
+       51.508
+      ]
+     ]
+    },
+    {
+     "unit": "essex",
+     "type": "march",
+     "path": [
+      [
+       0.55,
+       51.884
+      ],
+      [
+       0.3,
+       51.62
+      ],
+      [
+       0.0,
+       51.56
+      ],
+      [
+       -0.076,
+       51.514
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.1243,
+      51.5046
+     ],
+     "text": "Savoy Palace burned",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1381,
+    "month": 6,
+    "end": {
+     "year": 1381,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -0.09,
+     51.512
+    ],
+    "zoom": 11.6
+   },
+   "entities": [
+    {
+     "name": "Wat Tyler",
+     "wikidata": "Q311820",
+     "role": "led the Kentish host"
+    },
+    {
+     "name": "Robert Hales",
+     "wikidata": "Q328065",
+     "role": "Treasurer, prior of the Hospitallers"
+    },
+    {
+     "name": "Savoy Palace",
+     "wikidata": "Q1886295",
+     "role": "burned"
+    },
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "the realm",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-essex": {
+     "line": [
+      [
+       0.55,
+       51.884
+      ],
+      [
+       0.473,
+       51.735
+      ],
+      [
+       0.302,
+       51.62
+      ],
+      [
+       -0.01,
+       51.55
+      ],
+      [
+       -0.076,
+       51.514
+      ]
+     ]
+    },
+    "savoy": {
+     "active": true,
+     "state": "burning"
+    },
+    "london": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "tower",
+   "title": "Mile End and the fall of the Tower",
+   "time": "14 June 1381",
+   "narrative": "On 14 June Richard rode out to meet rebels at Mile End with a small guard, leaving Archbishop Sudbury and Treasurer Hales in the Tower. He issued charters ending serfdom but would not give up his officials. While he was away, about 400 rebels walked into the Tower and found Sudbury and Hales in the White Tower chapel. They were beheaded with two others on Tower Hill and their heads set on London Bridge. The future Henry IV was spared through a guard's plea. Flemings were hunted through the streets, and Richard Lyons died among them. Many Essex rebels went home satisfied.",
+   "positions": {
+    "royal": {
+     "at": [
+      -0.033,
+      51.525
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "royal",
+     "type": "march",
+     "path": [
+      [
+       -0.0762,
+       51.5082
+      ],
+      [
+       -0.033,
+       51.525
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.0782,
+      51.5102
+     ],
+     "text": "Sudbury and Hales beheaded",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1381,
+    "month": 6,
+    "end": {
+     "year": 1381,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -0.07,
+     51.515
+    ],
+    "zoom": 12.0
+   },
+   "entities": [
+    {
+     "name": "Richard II of England",
+     "wikidata": "Q81000",
+     "role": "granted charters at Mile End"
+    },
+    {
+     "name": "Simon Sudbury",
+     "wikidata": "Q924163",
+     "role": "beheaded on Tower Hill"
+    },
+    {
+     "name": "Robert Hales",
+     "wikidata": "Q328065",
+     "role": "beheaded on Tower Hill"
+    },
+    {
+     "name": "Tower of London",
+     "wikidata": "Q62378",
+     "role": "seized by rebels"
+    }
+   ],
+   "features": {
+    "tower": {
+     "state": "captured",
+     "by": "r"
+    }
+   }
+  },
+  {
+   "id": "smithfield",
+   "title": "Wat Tyler dies at Smithfield",
+   "time": "15 June 1381",
+   "narrative": "Unsatisfied with the charters, the remaining rebels met the King at Smithfield on the afternoon of 15 June. Richard's party of at least 200 stood by St Bartholomew's Priory while thousands of rebels massed at the western end. Accounts differ in detail, but after a quarrel the Lord Mayor, William Walworth, struck Tyler, and a squire, Ralph Standish, stabbed him fatally. As rebel archers readied a volley, Richard rode forward and led the crowd to Clerkenwell Fields. Walworth then brought in reinforcements from the city militia, Tyler's head was displayed on a pole, and the rebel movement in London collapsed. Walworth was knighted.",
+   "positions": {
+    "royal": {
+     "at": [
+      -0.1034,
+      51.5187
+     ]
+    },
+    "kent": {
+     "at": [
+      -0.1154,
+      51.5197
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "royal",
+     "type": "march",
+     "path": [
+      [
+       -0.033,
+       51.525
+      ],
+      [
+       -0.07,
+       51.51
+      ],
+      [
+       -0.1034,
+       51.5187
+      ]
+     ]
+    },
+    {
+     "unit": "kent",
+     "type": "march",
+     "path": [
+      [
+       -0.088,
+       51.508
+      ],
+      [
+       -0.09,
+       51.514
+      ],
+      [
+       -0.1154,
+       51.5197
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.1054,
+      51.5207
+     ],
+     "text": "Tyler stabbed",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1381,
+    "month": 6,
+    "end": {
+     "year": 1381,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -0.1,
+     51.518
+    ],
+    "zoom": 12.6
+   },
+   "entities": [
+    {
+     "name": "Wat Tyler",
+     "wikidata": "Q311820",
+     "role": "killed at the meeting"
+    },
+    {
+     "name": "William Walworth",
+     "wikidata": "Q2339274",
+     "role": "Lord Mayor of London"
+    },
+    {
+     "name": "Smithfield",
+     "wikidata": "Q3182018",
+     "role": "site of the meeting"
+    },
+    {
+     "name": "Richard II of England",
+     "wikidata": "Q81000",
+     "role": "calmed the crowd"
+    }
+   ],
+   "features": {
+    "smithfield": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "risings",
+   "title": "St Albans, Cambridge and Norwich",
+   "time": "14–17 June 1381",
+   "narrative": "News from London lit risings across eastern England. At St Albans townsmen led by William Grindecobbe, authorised by Tyler, broke into the abbey, burned its records and forced the abbot to surrender his rights on 16 June. In Cambridge on 15 June townsfolk and Wrawe's men ransacked Corpus Christi College, burned the university's archives and forced a new charter on 16 June. Unrest reached Ely, where the prison was opened. In Norfolk the weaver Geoffrey Litster summoned rebels, who entered Norwich on 17 June after killing Sir Robert Salle, and the gentry were made to serve Litster as a mock household.",
+   "positions": {
+    "wrawe": {
+     "at": [
+      0.262,
+      52.399
+     ]
+    },
+    "litster": {
+     "at": [
+      1.292,
+      52.629
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "wrawe",
+     "type": "march",
+     "path": [
+      [
+       0.713,
+       52.246
+      ],
+      [
+       0.4,
+       52.22
+      ],
+      [
+       0.119,
+       52.206
+      ],
+      [
+       0.262,
+       52.399
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1381,
+    "month": 6,
+    "end": {
+     "year": 1381,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     0.5,
+     52.15
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "William Grindecobbe",
+     "wikidata": "Q28957381",
+     "role": "St Albans leader"
+    }
+   ],
+   "features": {
+    "route-wrawe": {
+     "line": [
+      [
+       0.55,
+       51.884
+      ],
+      [
+       0.62,
+       52.06
+      ],
+      [
+       0.713,
+       52.246
+      ],
+      [
+       0.4,
+       52.22
+      ],
+      [
+       0.119,
+       52.206
+      ],
+      [
+       0.262,
+       52.399
+      ]
+     ]
+    },
+    "stalbans": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "cambridge": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "norwich": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "east-area": {
+     "area": [
+      [
+       1.2153,
+       51.9381
+      ],
+      [
+       -0.3526,
+       51.6274
+      ],
+      [
+       -0.465,
+       51.6547
+      ],
+      [
+       -0.5327,
+       51.7168
+      ],
+      [
+       -0.5316,
+       51.7916
+      ],
+      [
+       0.1032,
+       52.4795
+      ],
+      [
+       0.1893,
+       52.5169
+      ],
+      [
+       1.2217,
+       52.7475
+      ],
+      [
+       1.3371,
+       52.7519
+      ],
+      [
+       1.4384,
+       52.7183
+      ],
+      [
+       1.4943,
+       52.6571
+      ],
+      [
+       1.4971,
+       52.6102
+      ],
+      [
+       1.3555,
+       52.0394
+      ],
+      [
+       1.3088,
+       51.9764
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "despenser",
+   "title": "The bishop's ride",
+   "time": "June 1381",
+   "narrative": "Bishop Henry Despenser of Norwich was at Stamford when the revolt broke out. With eight men-at-arms and a few archers he marched south, gathering men, routed the rebels at Peterborough and executed those he caught, some taken from the abbey. He went on by Huntingdon and Ely to Cambridge on 19 June, retook Norwich on 24 June, and then went after Litster. They met at North Walsham on 25 or 26 June, the bishop won, and Litster was captured and executed. Despenser acted on his own and the executions were illegal, but his speed ended the revolt in East Anglia.",
+   "positions": {
+    "despenser": {
+     "at": [
+      1.3725,
+      52.804
+     ]
+    },
+    "litster": {
+     "at": [
+      1.3725,
+      52.804
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "despenser",
+     "type": "march",
+     "path": [
+      [
+       -0.48,
+       52.652
+      ],
+      [
+       -0.243,
+       52.573
+      ],
+      [
+       -0.182,
+       52.331
+      ],
+      [
+       0.262,
+       52.399
+      ],
+      [
+       0.119,
+       52.206
+      ],
+      [
+       0.72,
+       52.4
+      ],
+      [
+       1.0,
+       52.55
+      ],
+      [
+       1.292,
+       52.629
+      ],
+      [
+       1.3725,
+       52.804
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "litster",
+     "type": "march",
+     "path": [
+      [
+       1.292,
+       52.629
+      ],
+      [
+       1.3725,
+       52.804
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1381,
+    "month": 6,
+    "end": {
+     "year": 1381,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     0.7,
+     52.55
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Henry Despenser",
+     "wikidata": "Q3132414",
+     "role": "Bishop of Norwich"
+    },
+    {
+     "name": "Battle of North Walsham",
+     "wikidata": "Q4871910",
+     "role": "Despenser defeated Litster"
+    }
+   ],
+   "features": {
+    "route-despenser": {
+     "active": true,
+     "line": [
+      [
+       -0.48,
+       52.652
+      ],
+      [
+       -0.243,
+       52.573
+      ],
+      [
+       -0.182,
+       52.331
+      ],
+      [
+       0.262,
+       52.399
+      ],
+      [
+       0.119,
+       52.206
+      ],
+      [
+       0.4188,
+       52.3034
+      ],
+      [
+       0.72,
+       52.4
+      ],
+      [
+       1.0,
+       52.55
+      ],
+      [
+       1.292,
+       52.629
+      ],
+      [
+       1.3725,
+       52.804
+      ]
+     ]
+    },
+    "northwalsham": {
+     "active": true,
+     "state": "contested"
+    },
+    "norwich": {
+     "state": "held"
+    },
+    "cambridge": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "courts",
+   "title": "Judges and gallows",
+   "time": "Late June – July 1381",
+   "narrative": "The Crown now sent courts after the armies. Thomas Holland and Sir Thomas Trivet held sessions at Maidstone and Rochester, the Earl of Suffolk held court at Mildenhall and Norwich, and Thomas of Woodstock and Chief Justice Robert Tresilian, given special commissions on 20 June, tried rebels in Essex, with 31 executions at Chelmsford. Richard rejected an Essex delegation seeking confirmation of the Mile End grants, reportedly telling them they would remain in bondage. John Ball was caught at Coventry, tried at St Albans and executed on 15 July; Grindecobbe was also tried and executed there. A rebel leader called Jack Straw was captured in London and executed. On 30 June serfs were ordered back to service and on 2 July the charters were revoked.",
+   "positions": {
+    "despenser": {
+     "state": "hidden"
+    },
+    "litster": {
+     "state": "hidden"
+    },
+    "royal": {
+     "at": [
+      0.473,
+      51.735
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "royal",
+     "type": "march",
+     "path": [
+      [
+       -0.09,
+       51.512
+      ],
+      [
+       0.473,
+       51.735
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -1.51,
+      52.548
+     ],
+     "text": "John Ball caught at Coventry",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1381,
+    "month": 6,
+    "end": {
+     "year": 1381,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     0.2,
+     51.9
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "John Ball",
+     "wikidata": "Q505824",
+     "role": "executed at St Albans, 15 July"
+    },
+    {
+     "name": "Richard II of England",
+     "wikidata": "Q81000",
+     "role": "revoked the charters"
+    },
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "restored order",
+     "show": true
+    }
+   ],
+   "features": {
+    "coventry": {
+     "active": true
+    },
+    "chelmsford": {
+     "active": true
+    },
+    "east-area": {
+     "active": false
+    },
+    "kent-area": {
+     "active": false
+    },
+    "essex-area": {
+     "active": false
+    },
+    "route-despenser": {
+     "active": false
+    },
+    "tower": {
+     "state": "held"
+    },
+    "smithfield": {
+     "state": "held"
+    },
+    "canterbury": {
+     "state": "held"
+    },
+    "bury": {
+     "state": "held"
+    },
+    "ipswich": {
+     "state": "held"
+    },
+    "stalbans": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Pardons, and no more poll taxes",
+   "time": "November 1381 – 1382",
+   "narrative": "By November at least 1,500 people had been executed or killed in the fighting. Parliament met that month and blamed royal officials for greed. The Commons backed the labour laws but asked for changes to the council, and Richard granted general pardons with exceptions for the men of Bury St Edmunds and for those who had killed the King's advisers. John Wrawe, tried in London, was sentenced on 6 May 1382 to be hanged, drawn and quartered. No later Parliament tried a poll tax, so the government had to cut back its war effort in France and look towards peace. Low-level unrest lasted several years, and peasants bargaining over rents reminded their landlords of 1381 and the threat of violence.",
+   "date": {
+    "year": 1381,
+    "month": 11,
+    "end": {
+     "year": 1382,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     0.0,
+     51.9
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "the realm",
+     "show": true
+    },
+    {
+     "name": "Hundred Years' War",
+     "wikidata": "Q12551",
+     "role": "financing was curtailed"
+    }
+   ],
+   "features": {
+    "london": {
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

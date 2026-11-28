@@ -1,0 +1,2197 @@
+{
+ "schema": 3,
+ "slug": "battle-of-the-little-bighorn",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of the Little Bighorn",
+  "wikidata": "Q205422"
+ },
+ "title": "Battle of the Little Bighorn",
+ "date_label": "25-26 June 1876",
+ "year": 1876,
+ "intro": "On 25 June 1876 the 7th Cavalry under Lieutenant Colonel George Custer attacked a vast Lakota, Northern Cheyenne and\n        Arapaho encampment on the west bank of the Little Bighorn river in Montana. The camp lay along the stream that the\n        Plains peoples called the Greasy Grass, and it held many thousands of people. Custer divided his twelve troops into\n        four parts. Major Reno charged the south end of the village and was driven into the timber, then back across the\n        river to the bluffs, where Captain Benteen joined him. Custer himself rode north along the east bluffs. His\n        five companies, about 210 men, were destroyed along the ridge that ends at Last Stand Hill. The siege of Reno Hill lasted\n        through much of the next day; on 27 June the camp moved away as General Terry's column approached.",
+ "outcome": "Lakota, Northern Cheyenne and Arapaho victory: Custer's five companies were annihilated; the camp dispersed within two days.",
+ "uncertainty": "No soldier who went forward with Custer survived, so his route, whether he reached the ford, and the order of the\n        fights on Calhoun Hill and Last Stand Hill rest on Native testimony, archaeology and scouts' accounts that conflict.\n        Positions of the village, Reno's line, the timber, the Indian groups and the second battalion are therefore\n        reconstructions and are marked conjectural, as are the timings and the Deep Ravine position. Warrior numbers are\n        estimated between 1,100 and 2,500. Native losses are disputed too: estimates run from 36 to 300 dead, Red Horse\n        gave 136 dead and 160 wounded, and a modern list identifies 31 warriors by name.",
+ "sources": [
+  {
+   "title": "Battle of the Little Bighorn - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Little_Bighorn",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "us",
+   "name": "United States 7th Cavalry",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   },
+   "commanders": [
+    {
+     "name": "George Armstrong Custer",
+     "wikidata": "Q188205",
+     "role": "commander, killed"
+    },
+    {
+     "name": "Marcus Reno",
+     "wikidata": "Q2976010",
+     "role": "major, commanded A, G, M"
+    },
+    {
+     "name": "Frederick Benteen",
+     "wikidata": "Q4083874",
+     "role": "captain, commanded D, H, K"
+    },
+    {
+     "name": "Myles Keogh",
+     "wikidata": "Q591982",
+     "role": "captain, killed"
+    }
+   ],
+   "strength": "c. 700 cavalrymen and scouts",
+   "losses": "268 killed, 49 wounded"
+  },
+  {
+   "id": "ind",
+   "name": "Lakota, Northern Cheyenne and Arapaho",
+   "color": "#b45309",
+   "polity": {
+    "name": "Lakota people",
+    "wikidata": "Q333049"
+   },
+   "commanders": [
+    {
+     "name": "Sitting Bull",
+     "wikidata": "Q43527",
+     "role": "Hunkpapa leader"
+    },
+    {
+     "name": "Crazy Horse",
+     "wikidata": "Q44555",
+     "role": "Oglala war leader"
+    },
+    {
+     "name": "Gall",
+     "wikidata": "Q712811",
+     "role": "Hunkpapa war leader"
+    }
+   ],
+   "strength": "1,100 to 2,500 warriors",
+   "losses": "31 to 100 killed, up to 160 wounded"
+  }
+ ],
+ "units": [
+  {
+   "id": "custer",
+   "side": "us",
+   "kind": "cavalry",
+   "label": "Custer: C, E, F, I, L",
+   "strength": "c. 210 men"
+  },
+  {
+   "id": "reno",
+   "side": "us",
+   "kind": "cavalry",
+   "label": "Reno: A, G, M"
+  },
+  {
+   "id": "benteen",
+   "side": "us",
+   "kind": "cavalry",
+   "label": "Benteen: D, H, K"
+  },
+  {
+   "id": "packs",
+   "side": "us",
+   "kind": "baggage",
+   "label": "B Troop, pack train"
+  },
+  {
+   "id": "custer-cmd",
+   "side": "us",
+   "kind": "commander",
+   "label": "Custer"
+  },
+  {
+   "id": "reno-cmd",
+   "side": "us",
+   "kind": "commander",
+   "label": "Reno"
+  },
+  {
+   "id": "benteen-cmd",
+   "side": "us",
+   "kind": "commander",
+   "label": "Benteen"
+  },
+  {
+   "id": "keogh",
+   "side": "us",
+   "kind": "cavalry",
+   "label": "Keogh: L, I, half C"
+  },
+  {
+   "id": "custer-e",
+   "side": "us",
+   "kind": "cavalry",
+   "label": "E Company"
+  },
+  {
+   "id": "terry",
+   "side": "us",
+   "kind": "army",
+   "label": "Terry's column"
+  },
+  {
+   "id": "camp",
+   "side": "ind",
+   "kind": "camp",
+   "label": "Great village"
+  },
+  {
+   "id": "ind-south",
+   "side": "ind",
+   "kind": "light_cavalry",
+   "label": "Southern camps' warriors"
+  },
+  {
+   "id": "ind-flank",
+   "side": "ind",
+   "kind": "light_cavalry",
+   "label": "Flanking warriors",
+   "strength": "500+"
+  },
+  {
+   "id": "ind-ford",
+   "side": "ind",
+   "kind": "light_infantry",
+   "label": "Warriors at the ford"
+  },
+  {
+   "id": "ind-main",
+   "side": "ind",
+   "kind": "light_cavalry",
+   "label": "Main host"
+  },
+  {
+   "id": "ind-crazy-horse",
+   "side": "ind",
+   "kind": "light_cavalry",
+   "label": "Crazy Horse's charge"
+  },
+  {
+   "id": "ind-hill",
+   "side": "ind",
+   "kind": "light_cavalry",
+   "label": "Warriors at Reno Hill"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "river",
+   "kind": "river",
+   "label": "Little Bighorn River",
+   "line": [
+    [
+     -107.39376,
+     45.49417
+    ],
+    [
+     -107.39,
+     45.49288
+    ],
+    [
+     -107.38687,
+     45.49656
+    ],
+    [
+     -107.38417,
+     45.49403
+    ],
+    [
+     -107.38026,
+     45.49572
+    ],
+    [
+     -107.38299,
+     45.49879
+    ],
+    [
+     -107.37889,
+     45.49978
+    ],
+    [
+     -107.37941,
+     45.50258
+    ],
+    [
+     -107.38247,
+     45.50282
+    ],
+    [
+     -107.38406,
+     45.50877
+    ],
+    [
+     -107.37913,
+     45.50961
+    ],
+    [
+     -107.37904,
+     45.51175
+    ],
+    [
+     -107.38308,
+     45.51567
+    ],
+    [
+     -107.38872,
+     45.51622
+    ],
+    [
+     -107.38314,
+     45.51829
+    ],
+    [
+     -107.39269,
+     45.52522
+    ],
+    [
+     -107.40468,
+     45.52434
+    ],
+    [
+     -107.4043,
+     45.52833
+    ],
+    [
+     -107.40777,
+     45.52954
+    ],
+    [
+     -107.40505,
+     45.53304
+    ],
+    [
+     -107.4148,
+     45.53393
+    ],
+    [
+     -107.40829,
+     45.53598
+    ],
+    [
+     -107.41229,
+     45.54456
+    ],
+    [
+     -107.4213,
+     45.54855
+    ],
+    [
+     -107.42996,
+     45.55847
+    ],
+    [
+     -107.43396,
+     45.55589
+    ],
+    [
+     -107.43361,
+     45.56039
+    ],
+    [
+     -107.43636,
+     45.55753
+    ],
+    [
+     -107.44104,
+     45.5582
+    ],
+    [
+     -107.43769,
+     45.56089
+    ],
+    [
+     -107.43951,
+     45.56317
+    ],
+    [
+     -107.43461,
+     45.56191
+    ],
+    [
+     -107.43757,
+     45.56472
+    ],
+    [
+     -107.44292,
+     45.56359
+    ],
+    [
+     -107.44531,
+     45.56614
+    ],
+    [
+     -107.44236,
+     45.56648
+    ],
+    [
+     -107.44685,
+     45.56958
+    ],
+    [
+     -107.45226,
+     45.56828
+    ]
+   ]
+  },
+  {
+   "id": "village",
+   "kind": "camp",
+   "label": "Indian village",
+   "area": [
+    [
+     -107.425144,
+     45.548706
+    ],
+    [
+     -107.427494,
+     45.551109
+    ],
+    [
+     -107.429981,
+     45.553218
+    ],
+    [
+     -107.432435,
+     45.554889
+    ],
+    [
+     -107.434689,
+     45.556009
+    ],
+    [
+     -107.436589,
+     45.556502
+    ],
+    [
+     -107.438006,
+     45.556333
+    ],
+    [
+     -107.438844,
+     45.555515
+    ],
+    [
+     -107.439045,
+     45.554103
+    ],
+    [
+     -107.438595,
+     45.552193
+    ],
+    [
+     -107.437526,
+     45.549916
+    ],
+    [
+     -107.435909,
+     45.547426
+    ],
+    [
+     -107.433856,
+     45.544894
+    ],
+    [
+     -107.431506,
+     45.542491
+    ],
+    [
+     -107.429019,
+     45.540382
+    ],
+    [
+     -107.426565,
+     45.538711
+    ],
+    [
+     -107.424311,
+     45.537591
+    ],
+    [
+     -107.422411,
+     45.537098
+    ],
+    [
+     -107.420994,
+     45.537267
+    ],
+    [
+     -107.420156,
+     45.538085
+    ],
+    [
+     -107.419955,
+     45.539497
+    ],
+    [
+     -107.420405,
+     45.541407
+    ],
+    [
+     -107.421474,
+     45.543684
+    ],
+    [
+     -107.423091,
+     45.546174
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "timber",
+   "kind": "woods",
+   "label": "Timber",
+   "area": [
+    [
+     -107.407484,
+     45.531031
+    ],
+    [
+     -107.40736,
+     45.531495
+    ],
+    [
+     -107.407449,
+     45.531979
+    ],
+    [
+     -107.407746,
+     45.532451
+    ],
+    [
+     -107.408232,
+     45.532879
+    ],
+    [
+     -107.408871,
+     45.533234
+    ],
+    [
+     -107.409622,
+     45.53349
+    ],
+    [
+     -107.410432,
+     45.533632
+    ],
+    [
+     -107.411247,
+     45.533648
+    ],
+    [
+     -107.412012,
+     45.533539
+    ],
+    [
+     -107.412673,
+     45.533311
+    ],
+    [
+     -107.413186,
+     45.53298
+    ],
+    [
+     -107.413516,
+     45.532569
+    ],
+    [
+     -107.41364,
+     45.532105
+    ],
+    [
+     -107.413551,
+     45.531621
+    ],
+    [
+     -107.413254,
+     45.531149
+    ],
+    [
+     -107.412768,
+     45.530721
+    ],
+    [
+     -107.412129,
+     45.530366
+    ],
+    [
+     -107.411378,
+     45.53011
+    ],
+    [
+     -107.410568,
+     45.529968
+    ],
+    [
+     -107.409753,
+     45.529952
+    ],
+    [
+     -107.408988,
+     45.530061
+    ],
+    [
+     -107.408327,
+     45.530289
+    ],
+    [
+     -107.407814,
+     45.53062
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "reno-hill",
+   "kind": "hill",
+   "label": "Reno Hill",
+   "area": [
+    [
+     -107.373139,
+     45.52062
+    ],
+    [
+     -107.373271,
+     45.521202
+    ],
+    [
+     -107.373655,
+     45.521744
+    ],
+    [
+     -107.374267,
+     45.52221
+    ],
+    [
+     -107.375065,
+     45.522567
+    ],
+    [
+     -107.375993,
+     45.522792
+    ],
+    [
+     -107.37699,
+     45.522868
+    ],
+    [
+     -107.377987,
+     45.522792
+    ],
+    [
+     -107.378915,
+     45.522567
+    ],
+    [
+     -107.379713,
+     45.52221
+    ],
+    [
+     -107.380325,
+     45.521744
+    ],
+    [
+     -107.380709,
+     45.521202
+    ],
+    [
+     -107.380841,
+     45.52062
+    ],
+    [
+     -107.380709,
+     45.520038
+    ],
+    [
+     -107.380325,
+     45.519496
+    ],
+    [
+     -107.379713,
+     45.51903
+    ],
+    [
+     -107.378915,
+     45.518673
+    ],
+    [
+     -107.377987,
+     45.518448
+    ],
+    [
+     -107.37699,
+     45.518372
+    ],
+    [
+     -107.375993,
+     45.518448
+    ],
+    [
+     -107.375065,
+     45.518673
+    ],
+    [
+     -107.374267,
+     45.51903
+    ],
+    [
+     -107.373655,
+     45.519496
+    ],
+    [
+     -107.373271,
+     45.520038
+    ]
+   ]
+  },
+  {
+   "id": "weir",
+   "kind": "hill",
+   "label": "Weir Point",
+   "area": [
+    [
+     -107.38965,
+     45.53414
+    ],
+    [
+     -107.38976,
+     45.534606
+    ],
+    [
+     -107.39008,
+     45.535039
+    ],
+    [
+     -107.39059,
+     45.535412
+    ],
+    [
+     -107.391255,
+     45.535698
+    ],
+    [
+     -107.392029,
+     45.535877
+    ],
+    [
+     -107.39286,
+     45.535939
+    ],
+    [
+     -107.393691,
+     45.535877
+    ],
+    [
+     -107.394465,
+     45.535698
+    ],
+    [
+     -107.39513,
+     45.535412
+    ],
+    [
+     -107.39564,
+     45.535039
+    ],
+    [
+     -107.39596,
+     45.534606
+    ],
+    [
+     -107.39607,
+     45.53414
+    ],
+    [
+     -107.39596,
+     45.533674
+    ],
+    [
+     -107.39564,
+     45.533241
+    ],
+    [
+     -107.39513,
+     45.532868
+    ],
+    [
+     -107.394465,
+     45.532582
+    ],
+    [
+     -107.393691,
+     45.532403
+    ],
+    [
+     -107.39286,
+     45.532341
+    ],
+    [
+     -107.392029,
+     45.532403
+    ],
+    [
+     -107.391255,
+     45.532582
+    ],
+    [
+     -107.39059,
+     45.532868
+    ],
+    [
+     -107.39008,
+     45.533241
+    ],
+    [
+     -107.38976,
+     45.533674
+    ]
+   ]
+  },
+  {
+   "id": "calhoun",
+   "kind": "hill",
+   "label": "Calhoun Hill",
+   "area": [
+    [
+     -107.415385,
+     45.56393
+    ],
+    [
+     -107.415455,
+     45.564233
+    ],
+    [
+     -107.41566,
+     45.564515
+    ],
+    [
+     -107.415987,
+     45.564757
+    ],
+    [
+     -107.416412,
+     45.564942
+    ],
+    [
+     -107.416908,
+     45.565059
+    ],
+    [
+     -107.41744,
+     45.565099
+    ],
+    [
+     -107.417972,
+     45.565059
+    ],
+    [
+     -107.418468,
+     45.564942
+    ],
+    [
+     -107.418893,
+     45.564757
+    ],
+    [
+     -107.41922,
+     45.564515
+    ],
+    [
+     -107.419425,
+     45.564233
+    ],
+    [
+     -107.419495,
+     45.56393
+    ],
+    [
+     -107.419425,
+     45.563627
+    ],
+    [
+     -107.41922,
+     45.563345
+    ],
+    [
+     -107.418893,
+     45.563103
+    ],
+    [
+     -107.418468,
+     45.562918
+    ],
+    [
+     -107.417972,
+     45.562801
+    ],
+    [
+     -107.41744,
+     45.562761
+    ],
+    [
+     -107.416908,
+     45.562801
+    ],
+    [
+     -107.416412,
+     45.562918
+    ],
+    [
+     -107.415987,
+     45.563103
+    ],
+    [
+     -107.41566,
+     45.563345
+    ],
+    [
+     -107.415455,
+     45.563627
+    ]
+   ]
+  },
+  {
+   "id": "last-stand",
+   "kind": "hill",
+   "label": "Last Stand Hill",
+   "area": [
+    [
+     -107.425321,
+     45.57027
+    ],
+    [
+     -107.425383,
+     45.570526
+    ],
+    [
+     -107.425562,
+     45.570765
+    ],
+    [
+     -107.425848,
+     45.57097
+    ],
+    [
+     -107.426221,
+     45.571127
+    ],
+    [
+     -107.426655,
+     45.571226
+    ],
+    [
+     -107.42712,
+     45.571259
+    ],
+    [
+     -107.427585,
+     45.571226
+    ],
+    [
+     -107.428019,
+     45.571127
+    ],
+    [
+     -107.428392,
+     45.57097
+    ],
+    [
+     -107.428678,
+     45.570765
+    ],
+    [
+     -107.428857,
+     45.570526
+    ],
+    [
+     -107.428919,
+     45.57027
+    ],
+    [
+     -107.428857,
+     45.570014
+    ],
+    [
+     -107.428678,
+     45.569775
+    ],
+    [
+     -107.428392,
+     45.56957
+    ],
+    [
+     -107.428019,
+     45.569413
+    ],
+    [
+     -107.427585,
+     45.569314
+    ],
+    [
+     -107.42712,
+     45.569281
+    ],
+    [
+     -107.426655,
+     45.569314
+    ],
+    [
+     -107.426221,
+     45.569413
+    ],
+    [
+     -107.425848,
+     45.56957
+    ],
+    [
+     -107.425562,
+     45.569775
+    ],
+    [
+     -107.425383,
+     45.570014
+    ]
+   ]
+  },
+  {
+   "id": "coulee",
+   "kind": "stream",
+   "label": "Medicine Tail Coulee",
+   "line": [
+    [
+     -107.3832,
+     45.542
+    ],
+    [
+     -107.395,
+     45.5438
+    ],
+    [
+     -107.407,
+     45.5456
+    ],
+    [
+     -107.416,
+     45.5474
+    ],
+    [
+     -107.4225,
+     45.5486
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "garryowen",
+   "kind": "village",
+   "label": "Garryowen",
+   "at": [
+    -107.4166,
+    45.52679
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "approach",
+   "title": "The regiment closes on the village",
+   "time": "Early morning, 25 June",
+   "narrative": "At sunrise the scouts on the Crow's Nest had seen the great pony herd and signs of the camp, and Custer, believing his column had been discovered, decided not to wait for the next day. The 7th Cavalry pressed on toward the Little Bighorn. The Lakota and Cheyenne called the stream the Greasy Grass. Beyond the river, on the west bank, lay a village that the scouts judged the largest anyone had seen. Custer feared it would scatter before he could strike.",
+   "positions": {
+    "custer": {
+     "at": [
+      -107.3655,
+      45.5055
+     ],
+     "facing": 300,
+     "width": 50,
+     "depth": 220,
+     "shape": "column",
+     "state": "ready",
+     "label": "Custer: C, E, F, I, L",
+     "conjectural": true
+    },
+    "reno": {
+     "at": [
+      -107.36,
+      45.503
+     ],
+     "facing": 300,
+     "width": 40,
+     "depth": 140,
+     "shape": "column",
+     "state": "ready",
+     "label": "Reno: A, G, M",
+     "conjectural": true
+    },
+    "benteen": {
+     "at": [
+      -107.356,
+      45.5
+     ],
+     "facing": 300,
+     "width": 40,
+     "depth": 140,
+     "shape": "column",
+     "state": "ready",
+     "label": "Benteen: D, H, K",
+     "conjectural": true
+    },
+    "packs": {
+     "at": [
+      -107.347,
+      45.495
+     ],
+     "facing": 300,
+     "width": 40,
+     "depth": 160,
+     "shape": "column",
+     "state": "ready",
+     "label": "B Troop, pack train",
+     "conjectural": true
+    },
+    "camp": {
+     "at": [
+      -107.4295,
+      45.5468
+     ],
+     "label": "Village on the Greasy Grass",
+     "conjectural": true
+    },
+    "custer-cmd": {
+     "with": "custer"
+    },
+    "reno-cmd": {
+     "with": "reno"
+    },
+    "benteen-cmd": {
+     "with": "benteen"
+    }
+   }
+  },
+  {
+   "id": "division",
+   "title": "Custer divides the regiment",
+   "time": "Morning, 25 June",
+   "narrative": "Before the approach to the village, which began at noon, Custer split his twelve troops. Reno took A, G and M, Benteen took H, D and K and was sent off on a lateral scout, and McDougall's B Troop guarded the slow pack train. Custer kept C, E, F, I and L under his own hand. Reno was later ordered to pursue the Indians and bring them to battle.",
+   "positions": {
+    "benteen": {
+     "at": [
+      -107.372,
+      45.4915
+     ],
+     "facing": 235
+    },
+    "reno": {
+     "at": [
+      -107.3705,
+      45.5038
+     ],
+     "facing": 250
+    },
+    "custer": {
+     "at": [
+      -107.376,
+      45.509
+     ],
+     "facing": 330
+    },
+    "packs": {
+     "at": [
+      -107.36,
+      45.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "benteen",
+     "type": "march",
+     "path": [
+      [
+       -107.356,
+       45.5
+      ],
+      [
+       -107.372,
+       45.4915
+      ]
+     ]
+    },
+    {
+     "unit": "reno",
+     "type": "march",
+     "path": [
+      [
+       -107.36,
+       45.503
+      ],
+      [
+       -107.3705,
+       45.5038
+      ]
+     ]
+    },
+    {
+     "unit": "custer",
+     "type": "march",
+     "path": [
+      [
+       -107.3655,
+       45.5055
+      ],
+      [
+       -107.376,
+       45.509
+      ]
+     ]
+    },
+    {
+     "unit": "packs",
+     "type": "march",
+     "path": [
+      [
+       -107.347,
+       45.495
+      ],
+      [
+       -107.36,
+       45.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reno-crosses",
+   "title": "Reno crosses and charges",
+   "time": "About 3:10 pm, 25 June",
+   "narrative": "Reno's three troops forded the river at the mouth of Reno Creek and rode north-west across the open bottomland with the timber along the river on their right. The trees hid the camp until they were close. His Arikara and Crow scouts spread on his left. Reno saw how wide the village was, suspected a trap and halted short of the first lodges, those of the Hunkpapa. Custer meanwhile followed the bluffs northward on the east side of the river.",
+   "positions": {
+    "reno": {
+     "at": [
+      -107.412,
+      45.529
+     ],
+     "facing": 315,
+     "width": 120,
+     "depth": 30,
+     "shape": "line"
+    },
+    "custer": {
+     "at": [
+      -107.3905,
+      45.5325
+     ],
+     "facing": 340
+    },
+    "benteen": {
+     "at": [
+      -107.3775,
+      45.4985
+     ],
+     "facing": 300
+    },
+    "packs": {
+     "at": [
+      -107.37,
+      45.506
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "reno",
+     "type": "charge",
+     "path": [
+      [
+       -107.3705,
+       45.5038
+      ],
+      [
+       -107.3829,
+       45.5045
+      ],
+      [
+       -107.412,
+       45.529
+      ]
+     ]
+    },
+    {
+     "unit": "custer",
+     "type": "march",
+     "path": [
+      [
+       -107.376,
+       45.509
+      ],
+      [
+       -107.3905,
+       45.5325
+      ]
+     ]
+    },
+    {
+     "unit": "benteen",
+     "type": "march",
+     "path": [
+      [
+       -107.372,
+       45.4915
+      ],
+      [
+       -107.3775,
+       45.4985
+      ]
+     ]
+    },
+    {
+     "unit": "packs",
+     "type": "march",
+     "path": [
+      [
+       -107.36,
+       45.5
+      ],
+      [
+       -107.37,
+       45.506
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -107.3829,
+      45.5045
+     ],
+     "text": "Reno fords at mouth of Reno Creek, c. 3:10 pm",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "skirmish",
+   "title": "Reno dismounts and shoots at the camp",
+   "time": "Soon after 3:10 pm",
+   "narrative": "Reno dismounted his men in the doctrine of the day, with every fourth trooper holding horses, so one rifle in four was lost. Spread five to ten yards apart, the line fired into the south end of the camp, anchored on the timber at the river bend. Warriors streamed out to meet it. After about twenty minutes Reno had taken only one casualty, but the odds against him were rising and no help came from Custer.",
+   "positions": {
+    "reno": {
+     "at": [
+      -107.419,
+      45.533
+     ],
+     "facing": 320,
+     "width": 420,
+     "depth": 25,
+     "state": "engaged",
+     "label": "Reno's skirmish line"
+    },
+    "ind-south": {
+     "at": [
+      -107.4235,
+      45.5395
+     ],
+     "facing": 140,
+     "width": 480,
+     "depth": 60,
+     "shape": "line",
+     "state": "engaged",
+     "label": "Warriors from the south camps",
+     "conjectural": true
+    },
+    "custer": {
+     "at": [
+      -107.39286,
+      45.53414
+     ],
+     "facing": 330,
+     "label": "Custer on the bluffs"
+    }
+   }
+  },
+  {
+   "id": "flank",
+   "title": "The warriors turn Reno's left",
+   "time": "After about 20 minutes of firing",
+   "narrative": "More than 500 warriors gathered behind a small hill to the left of Reno's line, beside the village, and swept against his left and rear. Reno pulled his men back into the timber along the bend. There the Lakota and Cheyenne pinned him down and tried to burn him out. Bloody Knife, an Arikara scout, was shot in the head beside him, splattering Reno with blood, and the shaken major ordered his men to dismount, then mount again.",
+   "positions": {
+    "ind-flank": {
+     "at": [
+      -107.419,
+      45.5315
+     ],
+     "facing": 80,
+     "width": 400,
+     "depth": 70,
+     "shape": "line",
+     "state": "engaged",
+     "label": "500+ warriors on Reno's left",
+     "conjectural": true
+    },
+    "ind-south": {
+     "at": [
+      -107.421,
+      45.537
+     ],
+     "facing": 130
+    },
+    "reno": {
+     "at": [
+      -107.4105,
+      45.5318
+     ],
+     "facing": 90,
+     "width": 150,
+     "depth": 60,
+     "shape": "block",
+     "state": "wavering",
+     "label": "Reno in the timber"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ind-south",
+     "type": "attack",
+     "path": [
+      [
+       -107.4235,
+       45.5395
+      ],
+      [
+       -107.421,
+       45.537
+      ]
+     ]
+    },
+    {
+     "unit": "reno",
+     "type": "retreat",
+     "path": [
+      [
+       -107.419,
+       45.533
+      ],
+      [
+       -107.4105,
+       45.5318
+      ]
+     ]
+    },
+    {
+     "unit": "ind-flank",
+     "type": "attack",
+     "path": [
+      [
+       -107.429,
+       45.532
+      ],
+      [
+       -107.419,
+       45.5315
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "retreat",
+   "title": "Reno's flight to the bluffs",
+   "time": "Afternoon, 25 June",
+   "narrative": "Reno called on those who wanted to escape to follow him and led a disorderly rout for about a mile beside the river, leaving wounded men in the timber. Cheyenne riders fell on the column at close quarters. The troopers had to cross the river where an eight-foot bank awaited them, and horses piled onto each other. Reno later reported three officers and 29 men killed in the retreat and ford, with another officer and 13 to 18 missing, many left behind in the timber.",
+   "positions": {
+    "reno": {
+     "at": [
+      -107.3815,
+      45.5235
+     ],
+     "facing": 120,
+     "state": "routed",
+     "width": 160,
+     "label": "Reno's broken command"
+    },
+    "ind-south": {
+     "at": [
+      -107.409,
+      45.533
+     ],
+     "facing": 100
+    },
+    "ind-flank": {
+     "at": [
+      -107.4085,
+      45.5295
+     ],
+     "facing": 100
+    }
+   },
+   "moves": [
+    {
+     "unit": "reno",
+     "type": "rout",
+     "path": [
+      [
+       -107.4105,
+       45.5318
+      ],
+      [
+       -107.408,
+       45.527
+      ],
+      [
+       -107.4062,
+       45.5232
+      ],
+      [
+       -107.399,
+       45.5236
+      ],
+      [
+       -107.3965,
+       45.525
+      ],
+      [
+       -107.3955,
+       45.5262
+      ],
+      [
+       -107.3815,
+       45.5235
+      ]
+     ]
+    },
+    {
+     "unit": "ind-south",
+     "type": "pursuit",
+     "path": [
+      [
+       -107.421,
+       45.537
+      ],
+      [
+       -107.409,
+       45.533
+      ]
+     ]
+    },
+    {
+     "unit": "ind-flank",
+     "type": "pursuit",
+     "path": [
+      [
+       -107.419,
+       45.5315
+      ],
+      [
+       -107.4085,
+       45.5295
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reno-hill",
+   "title": "Reno Hill: Benteen joins",
+   "time": "Late afternoon, 25 June",
+   "narrative": "On the bluffs Reno's shaken men were joined by Benteen, who had come up from the south after Custer's trumpeter John Martin brought a note that read 'Come on, Big Village, Be quick, Bring packs'. Both men understood that Custer was fighting, and distinct volleys were heard from the north around 4:20 pm. Reno would not move until the pack train, with its ammunition, reached him. McDougall's B Troop and the packs came up later.",
+   "positions": {
+    "reno": {
+     "at": [
+      -107.381,
+      45.5208
+     ],
+     "facing": 330,
+     "width": 140,
+     "depth": 40,
+     "shape": "line",
+     "state": "ready",
+     "label": "Reno's troops"
+    },
+    "benteen": {
+     "at": [
+      -107.377,
+      45.5185
+     ],
+     "facing": 330,
+     "width": 120,
+     "depth": 40,
+     "shape": "line",
+     "label": "Benteen's troops"
+    },
+    "packs": {
+     "at": [
+      -107.3745,
+      45.516
+     ],
+     "facing": 330,
+     "width": 90,
+     "depth": 60,
+     "shape": "block",
+     "label": "B Troop and packs"
+    },
+    "ind-south": {
+     "at": [
+      -107.404,
+      45.527
+     ],
+     "state": "ready"
+    },
+    "ind-flank": {
+     "at": [
+      -107.407,
+      45.525
+     ],
+     "state": "ready",
+     "label": "Warriors below the bluffs"
+    }
+   },
+   "moves": [
+    {
+     "unit": "benteen",
+     "type": "advance",
+     "path": [
+      [
+       -107.3775,
+       45.4985
+      ],
+      [
+       -107.377,
+       45.5185
+      ]
+     ]
+    },
+    {
+     "unit": "packs",
+     "type": "advance",
+     "path": [
+      [
+       -107.37,
+       45.506
+      ],
+      [
+       -107.3745,
+       45.516
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ford",
+   "title": "Custer at Medicine Tail Coulee",
+   "time": "Afternoon, 25 June",
+   "narrative": "Custer's own fight is largely conjectural, since no man who went forward with him lived. Some historians have part of his force drop down Medicine Tail Coulee toward the river, perhaps to ford it near the Minneconjou crossing and strike the village in a hammer and anvil move with Reno. Some accounts say a small group of Indian sharpshooters opposed the crossing. In Gall's version, backed by other Indians, Custer never tried to ford it. Shell cases found on Nye-Cartwright Ridge suggest to some that one company made a feint while another gave covering fire.",
+   "positions": {
+    "custer": {
+     "at": [
+      -107.412,
+      45.5472
+     ],
+     "facing": 265,
+     "width": 90,
+     "depth": 60,
+     "shape": "block",
+     "state": "engaged",
+     "label": "Custer: E, F, half of C"
+    },
+    "keogh": {
+     "at": [
+      -107.403,
+      45.5535
+     ],
+     "facing": 225,
+     "width": 110,
+     "depth": 50,
+     "shape": "block",
+     "state": "ready",
+     "label": "Keogh: L, I, half of C",
+     "conjectural": true
+    },
+    "ind-ford": {
+     "at": [
+      -107.4255,
+      45.5485
+     ],
+     "facing": 90,
+     "width": 140,
+     "depth": 40,
+     "shape": "line",
+     "state": "engaged",
+     "label": "Warriors at the ford",
+     "conjectural": true
+    },
+    "ind-main": {
+     "at": [
+      -107.43,
+      45.539
+     ],
+     "facing": 0,
+     "width": 200,
+     "depth": 120,
+     "shape": "block",
+     "state": "ready",
+     "label": "Warriors leaving Reno",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "custer",
+     "type": "advance",
+     "path": [
+      [
+       -107.39286,
+       45.53414
+      ],
+      [
+       -107.394,
+       45.538
+      ],
+      [
+       -107.403,
+       45.544
+      ],
+      [
+       -107.412,
+       45.5472
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calhoun",
+   "title": "The fight on Calhoun Hill",
+   "time": "Late afternoon, 25 June",
+   "narrative": "Whether or not they reached the river, the companies moved north along the ridge, and the Indian host, free of Reno, poured down the valley and up the slopes. Keogh's battalion fought on Calhoun Hill, where the army later found an apparent skirmish line. Benteen saw there only five or six dead horses at equal distances, like skirmishers, and judged the whole fight a rout. Some historians trace the battalion's collapse to combined charges led by Crazy Horse, White Bull, Hump, Gall and others, though other Native accounts disagree. Men streamed toward Custer or were cut down.",
+   "positions": {
+    "ind-main": {
+     "at": [
+      -107.4235,
+      45.556
+     ],
+     "facing": 60,
+     "width": 420,
+     "depth": 100,
+     "shape": "line",
+     "state": "engaged",
+     "label": "Lakota and Cheyenne"
+    },
+    "keogh": {
+     "at": [
+      -107.418,
+      45.5632
+     ],
+     "facing": 210,
+     "width": 150,
+     "depth": 30,
+     "shape": "line",
+     "state": "engaged",
+     "label": "Keogh's line at Calhoun Hill"
+    },
+    "custer": {
+     "at": [
+      -107.425,
+      45.5688
+     ],
+     "facing": 200,
+     "state": "ready",
+     "label": "Custer's wing"
+    },
+    "ind-ford": {
+     "at": [
+      -107.4275,
+      45.56
+     ],
+     "facing": 60,
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ind-main",
+     "type": "attack",
+     "path": [
+      [
+       -107.43,
+       45.539
+      ],
+      [
+       -107.4285,
+       45.5475
+      ],
+      [
+       -107.4235,
+       45.556
+      ]
+     ]
+    },
+    {
+     "unit": "keogh",
+     "type": "retreat",
+     "path": [
+      [
+       -107.403,
+       45.5535
+      ],
+      [
+       -107.418,
+       45.5632
+      ]
+     ]
+    },
+    {
+     "unit": "custer",
+     "type": "march",
+     "path": [
+      [
+       -107.412,
+       45.5472
+      ],
+      [
+       -107.425,
+       45.5688
+      ]
+     ]
+    },
+    {
+     "unit": "ind-ford",
+     "type": "advance",
+     "path": [
+      [
+       -107.4255,
+       45.5485
+      ],
+      [
+       -107.4275,
+       45.56
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "last-stand",
+   "title": "Last Stand Hill",
+   "time": "Late afternoon, 25 June",
+   "narrative": "On the knoll at the north end of the ridge the remaining soldiers could not form a ring because fire came from the south-east. E Company rushed down toward the river and was destroyed before it got there, leaving some 50 to 60 men, mostly F Company and the staff, around Custer. Lakota accounts say Crazy Horse led a large body in a charge from the north-east that broke the command. Roughly 40 men are said to have made a last volley stand.",
+   "positions": {
+    "ind-crazy-horse": {
+     "at": [
+      -107.4195,
+      45.5755
+     ],
+     "facing": 225,
+     "width": 260,
+     "depth": 80,
+     "shape": "wedge",
+     "state": "engaged",
+     "label": "Crazy Horse's charge",
+     "conjectural": true
+    },
+    "custer-e": {
+     "at": [
+      -107.427,
+      45.569
+     ],
+     "facing": 240,
+     "width": 60,
+     "depth": 30,
+     "shape": "block",
+     "state": "engaged",
+     "label": "E Company",
+     "conjectural": true
+    },
+    "custer": {
+     "at": [
+      -107.42712,
+      45.57027
+     ],
+     "facing": 180,
+     "depth": 50,
+     "state": "engaged",
+     "label": "F Company and staff"
+    },
+    "keogh": {
+     "at": [
+      -107.4195,
+      45.565
+     ],
+     "state": "wavering",
+     "width": 100,
+     "depth": 40
+    },
+    "ind-main": {
+     "at": [
+      -107.4235,
+      45.564
+     ],
+     "facing": 45
+    }
+   },
+   "moves": [
+    {
+     "unit": "ind-crazy-horse",
+     "type": "charge",
+     "path": [
+      [
+       -107.41,
+       45.581
+      ],
+      [
+       -107.4195,
+       45.5755
+      ]
+     ]
+    },
+    {
+     "unit": "custer-e",
+     "type": "charge",
+     "path": [
+      [
+       -107.4262,
+       45.5695
+      ],
+      [
+       -107.427,
+       45.569
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "annihilation",
+   "title": "The last of Custer's command",
+   "time": "Late afternoon, 25 June",
+   "narrative": "By almost all accounts the five companies were gone within an hour of first engagement. Many troopers may have fled toward a deep ravine a few hundred yards off, where at least 28 bodies, including the scout Mitch Bouyer, were later reported. Some Native accounts call the end a buffalo run, with riders counting coup on men who had thrown down their arms. Custer's body was later found near the top of the hill, with two bullet wounds. Nobody on the army side knew the outcome for two days.",
+   "positions": {
+    "custer": {
+     "state": "destroyed"
+    },
+    "custer-e": {
+     "state": "destroyed"
+    },
+    "keogh": {
+     "state": "destroyed"
+    },
+    "ind-crazy-horse": {
+     "at": [
+      -107.426,
+      45.5715
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ind-crazy-horse",
+     "type": "advance",
+     "path": [
+      [
+       -107.4195,
+       45.5755
+      ],
+      [
+       -107.426,
+       45.5715
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -107.42633,
+      45.56726
+     ],
+     "text": "Deep Ravine, 300-400 yd off: 28+ bodies",
+     "kind": "death",
+     "conjectural": true
+    },
+    {
+     "at": [
+      -107.42712,
+      45.57027
+     ],
+     "text": "Custer found here",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "weir-point",
+   "title": "Weir's advance and the retreat to Reno Hill",
+   "time": "From about 5:00 pm",
+   "narrative": "Around 5:00 pm Captain Weir and Company D moved out to contact Custer, and troops M and K followed; D, M and K dismounted at Weir Point a mile away. From there Weir could see some 1,800 lodges and warriors milling over the Custer field. Large numbers of Indians, finished with Custer, then attacked the three troops, and on Benteen's advice Reno ordered them back. All seven companies fell back to Reno Hill before the pack train had moved a quarter mile.",
+   "positions": {
+    "reno": {
+     "at": [
+      -107.3925,
+      45.5336
+     ],
+     "facing": 340,
+     "state": "engaged",
+     "label": "D, M, K at Weir Point"
+    },
+    "ind-hill": {
+     "at": [
+      -107.404,
+      45.537
+     ],
+     "facing": 110,
+     "width": 400,
+     "depth": 100,
+     "shape": "block",
+     "state": "engaged",
+     "label": "Warriors on the bluffs",
+     "conjectural": true
+    },
+    "benteen": {
+     "at": [
+      -107.379,
+      45.52
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "reno",
+     "type": "advance",
+     "path": [
+      [
+       -107.381,
+       45.5208
+      ],
+      [
+       -107.3925,
+       45.5336
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siege",
+   "title": "Pinned on the bluff, 25 to 26 June",
+   "time": "Evening, 25 June, and 26 June",
+   "narrative": "The seven companies, with the wounded, came back to Reno Hill and formed an all-round defence. The 14 officers and 340 troopers dug rifle pits with knives and whatever else they had. The Lakota and Cheyenne took the surrounding high ground and kept up the attack until dark, around 9:00 pm, and again for much of the next day, with the outcome in doubt. Reno credited Benteen with beating back a severe attack on the line held by H and M.",
+   "positions": {
+    "reno": {
+     "at": [
+      -107.3808,
+      45.5214
+     ],
+     "facing": 0,
+     "shape": "circle",
+     "width": 90,
+     "depth": 90,
+     "label": "Reno Hill perimeter"
+    },
+    "benteen": {
+     "at": [
+      -107.3772,
+      45.5202
+     ],
+     "facing": 0,
+     "shape": "circle",
+     "width": 70,
+     "depth": 70,
+     "state": "engaged"
+    },
+    "packs": {
+     "at": [
+      -107.3775,
+      45.519
+     ],
+     "facing": 0,
+     "width": 60,
+     "depth": 40,
+     "label": "Packs and wounded"
+    },
+    "ind-hill": {
+     "at": [
+      -107.388,
+      45.524
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 120,
+     "shape": "crescent",
+     "label": "Warriors ring the bluff"
+    }
+   },
+   "moves": [
+    {
+     "unit": "reno",
+     "type": "retreat",
+     "path": [
+      [
+       -107.3925,
+       45.5336
+      ],
+      [
+       -107.3808,
+       45.5214
+      ]
+     ]
+    },
+    {
+     "unit": "ind-hill",
+     "type": "attack",
+     "path": [
+      [
+       -107.404,
+       45.537
+      ],
+      [
+       -107.388,
+       45.524
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relief",
+   "title": "Terry arrives; the village breaks up",
+   "time": "27 June 1876",
+   "narrative": "On 27 June General Terry's column approached from the north and the camp moved off to the south. The Crow scout White Man Runs Him told the officers that Custer's force had been wiped out. Soldiers buried the dead where they lay, and the steamer Far West took the wounded downriver. Within 48 hours the huge camp had divided into smaller bands, since the grass and game could not feed so many.",
+   "positions": {
+    "ind-hill": {
+     "at": [
+      -107.438,
+      45.5
+     ],
+     "facing": 200,
+     "state": "ready",
+     "width": 300,
+     "depth": 100,
+     "label": "Camp moves south"
+    },
+    "ind-main": {
+     "at": [
+      -107.44,
+      45.51
+     ],
+     "facing": 200,
+     "state": "ready",
+     "width": 300
+    },
+    "ind-crazy-horse": {
+     "at": [
+      -107.438,
+      45.52
+     ],
+     "facing": 200
+    },
+    "terry": {
+     "at": [
+      -107.405,
+      45.568
+     ],
+     "facing": 200,
+     "label": "Terry's column",
+     "conjectural": true
+    },
+    "camp": {
+     "at": [
+      -107.44,
+      45.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ind-hill",
+     "type": "retreat",
+     "path": [
+      [
+       -107.388,
+       45.524
+      ],
+      [
+       -107.438,
+       45.5
+      ]
+     ]
+    },
+    {
+     "unit": "ind-main",
+     "type": "retreat",
+     "path": [
+      [
+       -107.4235,
+       45.564
+      ],
+      [
+       -107.44,
+       45.51
+      ]
+     ]
+    },
+    {
+     "unit": "ind-crazy-horse",
+     "type": "retreat",
+     "path": [
+      [
+       -107.426,
+       45.5715
+      ],
+      [
+       -107.438,
+       45.52
+      ]
+     ]
+    },
+    {
+     "unit": "terry",
+     "type": "march",
+     "path": [
+      [
+       -107.385,
+       45.59
+      ],
+      [
+       -107.405,
+       45.568
+      ]
+     ]
+    },
+    {
+     "unit": "camp",
+     "type": "retreat",
+     "path": [
+      [
+       -107.4295,
+       45.5468
+      ],
+      [
+       -107.44,
+       45.5
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

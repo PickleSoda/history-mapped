@@ -1,0 +1,2102 @@
+{
+ "schema": 3,
+ "slug": "ostsiedlung",
+ "kind": "expansion",
+ "entity": {
+  "name": "Ostsiedlung",
+  "wikidata": "Q170346"
+ },
+ "title": "Ostsiedlung: German settlement eastwards, 1100-1350",
+ "date_label": "1100-1350",
+ "year": 1100,
+ "period": {
+  "start": {
+   "year": 1100
+  },
+  "end": {
+   "year": 1350
+  }
+ },
+ "camera": {
+  "center": [
+   16.0,
+   52.5
+  ],
+  "zoom": 4.4
+ },
+ "intro": "Ostsiedlung, the East Settlement, is the name for the medieval movement of German-speaking settlers, with Flemish, Dutch and other newcomers among them, into lands east of the Elbe and Saale that Slavic, Baltic and other peoples had held. It was less a single migration than a stream of individual arrivals, invited by dukes, counts, margraves and the Teutonic Order, who needed settlers for under-used land and offered legal privileges and ownership. Locators laid out villages and chartered towns under Magdeburg and Lübeck law. This story follows the stream from the Elbe marches and Holstein through Brandenburg, Mecklenburg, Bohemia, Poland, Prussia and the Baltic coast to Hungarian Transylvania, until the movement slowed in the fourteenth century.",
+ "outcome": "A belt of towns and villages under German town law spread from the Elbe to the Baltic and into Bohemia and Transylvania. After 1945 it was reversed east of the Oder and in the Czech lands; only areas settled in the twelfth and partly the thirteenth century stayed German.",
+ "uncertainty": "The article gives no routes, so the Eider-Lübeck, Magdeburg-Jüterbog, Magdeburg-Wrocław, Rhineland-Prussia, Sibiu-Bistrița and Lübeck-Riga lines and the crusade's Magdeburg-Szczecin route are reconstructions along known towns and a sea lane. The regions for Holstein, Brandenburg, Mecklenburg, the reach of Magdeburg law, Prussia and the Saxon land are hulls around named places, and the Sudeten rim follows the border ranges, not surveyed borders; the Hungarian waypoints near Mediaș and Sighișoara are guessed. The article dates the Teutonic State to 1207, while the Teutonic Order's own article dates Konrad of Masovia's call to the Knights against the Prussians to 1226, where the Prussian step starts. It gives no end date beyond a slowdown after 1300, cannot weigh climate, agrarian crisis and plague, and contradicts itself on the plague: one passage says the region was largely spared by the Black Death, another that migration slowed considerably because of it.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Settler route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Settled area (reconstructed)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Ostsiedlung - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ostsiedlung",
+   "kind": "web"
+  },
+  {
+   "title": "Teutonic Order - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Teutonic_Order",
+   "kind": "web"
+  },
+  {
+   "title": "Königsberg - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/K%C3%B6nigsberg",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "empire",
+   "name": "Empire and German settlers",
+   "color": "#b45309",
+   "polity": {
+    "name": "Holy Roman Empire",
+    "wikidata": "Q12548"
+   }
+  },
+  {
+   "id": "bohemia",
+   "name": "Bohemia",
+   "color": "#be123c",
+   "polity": {
+    "name": "Bohemia",
+    "wikidata": "Q39193"
+   }
+  },
+  {
+   "id": "hungary",
+   "name": "Kingdom of Hungary",
+   "color": "#15803d",
+   "polity": {
+    "name": "Kingdom of Hungary",
+    "wikidata": "Q171150"
+   }
+  },
+  {
+   "id": "order",
+   "name": "Teutonic Order",
+   "color": "#1e293b",
+   "polity": {
+    "name": "Teutonic Order",
+    "wikidata": "Q48189"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "elbe",
+   "side": "empire",
+   "kind": "group",
+   "label": "Elbe frontier"
+  },
+  {
+   "id": "flemish",
+   "side": "empire",
+   "kind": "group",
+   "label": "Flemish and Dutch settlers"
+  },
+  {
+   "id": "crusade",
+   "side": "empire",
+   "kind": "army",
+   "label": "Wendish Crusade"
+  },
+  {
+   "id": "saxons",
+   "side": "hungary",
+   "kind": "group",
+   "label": "Transylvanian Saxons"
+  },
+  {
+   "id": "fleming2",
+   "side": "empire",
+   "kind": "group",
+   "label": "Settlers of the Fläming"
+  },
+  {
+   "id": "bohemians",
+   "side": "bohemia",
+   "kind": "group",
+   "label": "German settlers, Sudetenland"
+  },
+  {
+   "id": "hanse",
+   "side": "empire",
+   "kind": "merchant_ship",
+   "label": "Hanseatic merchants"
+  },
+  {
+   "id": "silesians",
+   "side": "empire",
+   "kind": "group",
+   "label": "Settlers under Magdeburg law"
+  },
+  {
+   "id": "rhineland",
+   "side": "order",
+   "kind": "group",
+   "label": "Rhineland settlers"
+  }
+ ],
+ "features": [
+  {
+   "id": "magdeburg",
+   "kind": "city",
+   "label": "Magdeburg",
+   "at": [
+    11.64,
+    52.132
+   ],
+   "active": false,
+   "entity": {
+    "name": "Magdeburg",
+    "wikidata": "Q1733"
+   }
+  },
+  {
+   "id": "rendsburg",
+   "kind": "town",
+   "label": "Eider country",
+   "at": [
+    9.665,
+    54.3
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rendsburg"
+   }
+  },
+  {
+   "id": "lubeck",
+   "kind": "port",
+   "label": "Lübeck",
+   "at": [
+    10.686,
+    53.87
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lübeck",
+    "wikidata": "Q2843"
+   }
+  },
+  {
+   "id": "demmin",
+   "kind": "town",
+   "label": "Demmin",
+   "at": [
+    13.033,
+    53.907
+   ],
+   "active": false,
+   "entity": {
+    "name": "Demmin"
+   }
+  },
+  {
+   "id": "szczecin",
+   "kind": "city",
+   "label": "Szczecin (Stettin)",
+   "at": [
+    14.555,
+    53.425
+   ],
+   "active": false,
+   "entity": {
+    "name": "Szczecin",
+    "wikidata": "Q393"
+   }
+  },
+  {
+   "id": "sibiu",
+   "kind": "city",
+   "label": "Hermannstadt (Sibiu)",
+   "at": [
+    24.15,
+    45.8
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sibiu",
+    "wikidata": "Q83324"
+   }
+  },
+  {
+   "id": "juterbog",
+   "kind": "town",
+   "label": "Jüterbog",
+   "at": [
+    13.075,
+    51.996
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jüterbog"
+   }
+  },
+  {
+   "id": "havelberg",
+   "kind": "town",
+   "label": "Havelberg",
+   "at": [
+    12.074,
+    52.825
+   ],
+   "active": false,
+   "entity": {
+    "name": "Havelberg"
+   }
+  },
+  {
+   "id": "schwerin",
+   "kind": "town",
+   "label": "Schwerin",
+   "at": [
+    11.415,
+    53.629
+   ],
+   "active": false,
+   "entity": {
+    "name": "Schwerin"
+   }
+  },
+  {
+   "id": "prague",
+   "kind": "city",
+   "label": "Prague",
+   "at": [
+    14.421,
+    50.088
+   ],
+   "active": false,
+   "entity": {
+    "name": "Prague",
+    "wikidata": "Q1085"
+   }
+  },
+  {
+   "id": "cheb",
+   "kind": "town",
+   "label": "Eger valley (Cheb)",
+   "at": [
+    12.37,
+    50.079
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cheb"
+   }
+  },
+  {
+   "id": "riga",
+   "kind": "port",
+   "label": "Riga",
+   "at": [
+    24.105,
+    56.949
+   ],
+   "active": false,
+   "entity": {
+    "name": "Riga"
+   }
+  },
+  {
+   "id": "wroclaw",
+   "kind": "city",
+   "label": "Wrocław (Breslau)",
+   "at": [
+    17.033,
+    51.11
+   ],
+   "active": false,
+   "entity": {
+    "name": "Wrocław",
+    "wikidata": "Q1799"
+   }
+  },
+  {
+   "id": "krakow",
+   "kind": "city",
+   "label": "Kraków",
+   "at": [
+    19.937,
+    50.061
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kraków",
+    "wikidata": "Q31487"
+   }
+  },
+  {
+   "id": "poznan",
+   "kind": "city",
+   "label": "Poznań",
+   "at": [
+    16.934,
+    52.408
+   ],
+   "active": false,
+   "entity": {
+    "name": "Poznań",
+    "wikidata": "Q268"
+   }
+  },
+  {
+   "id": "grudziadz",
+   "kind": "town",
+   "label": "Graudenz (Grudziądz)",
+   "at": [
+    18.756,
+    53.488
+   ],
+   "active": false,
+   "entity": {
+    "name": "Grudziądz"
+   }
+  },
+  {
+   "id": "elbing",
+   "kind": "town",
+   "label": "Elbing (Elbląg)",
+   "at": [
+    19.404,
+    54.156
+   ],
+   "active": false,
+   "entity": {
+    "name": "Elbląg"
+   }
+  },
+  {
+   "id": "konigsberg",
+   "kind": "city",
+   "label": "Königsberg",
+   "at": [
+    20.509,
+    54.711
+   ],
+   "active": false,
+   "entity": {
+    "name": "Königsberg",
+    "wikidata": "Q4120832"
+   }
+  },
+  {
+   "id": "bistrita",
+   "kind": "town",
+   "label": "Beszterce (Bistrița)",
+   "at": [
+    24.49,
+    47.13
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bistrița"
+   }
+  },
+  {
+   "id": "verchen-site",
+   "kind": "site",
+   "label": "Verchen, 1164",
+   "at": [
+    12.907,
+    53.849
+   ],
+   "entity": {
+    "name": "Battle of Verchen"
+   },
+   "active": false
+  },
+  {
+   "id": "route-holstein",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Settlers into eastern Holstein (guessed line)",
+   "line": [
+    [
+     9.665,
+     54.3
+    ],
+    [
+     9.988,
+     54.07
+    ],
+    [
+     10.304,
+     53.937
+    ],
+    [
+     10.686,
+     53.87
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-crusade",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Wendish Crusade, 1147 (reconstructed)",
+   "line": [
+    [
+     11.64,
+     52.132
+    ],
+    [
+     11.7832,
+     52.3632
+    ],
+    [
+     11.9278,
+     52.5942
+    ],
+    [
+     12.074,
+     52.825
+    ],
+    [
+     12.3092,
+     53.0962
+    ],
+    [
+     12.5474,
+     53.367
+    ],
+    [
+     12.7887,
+     53.6372
+    ],
+    [
+     13.033,
+     53.907
+    ],
+    [
+     13.5442,
+     53.7485
+    ],
+    [
+     14.0515,
+     53.5878
+    ],
+    [
+     14.555,
+     53.425
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-hanse",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Lübeck to Riga (reconstructed)",
+   "line": [
+    [
+     10.686,
+     53.87
+    ],
+    [
+     11.25,
+     54.55
+    ],
+    [
+     12.4705,
+     54.7062
+    ],
+    [
+     13.7,
+     54.85
+    ],
+    [
+     15.1491,
+     54.8836
+    ],
+    [
+     16.6,
+     54.9
+    ],
+    [
+     17.5861,
+     55.4541
+    ],
+    [
+     18.6,
+     56.0
+    ],
+    [
+     19.381,
+     56.4551
+    ],
+    [
+     20.1808,
+     56.9052
+    ],
+    [
+     21.0,
+     57.35
+    ],
+    [
+     22.3,
+     57.8
+    ],
+    [
+     23.6,
+     57.3
+    ],
+    [
+     24.105,
+     56.949
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-rhine",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Rhineland settlers to Prussia (reconstructed)",
+   "line": [
+    [
+     6.96,
+     50.938
+    ],
+    [
+     7.4678,
+     51.0797
+    ],
+    [
+     7.9787,
+     51.2193
+    ],
+    [
+     8.4926,
+     51.3566
+    ],
+    [
+     9.0096,
+     51.4916
+    ],
+    [
+     9.5297,
+     51.6244
+    ],
+    [
+     10.0528,
+     51.7548
+    ],
+    [
+     10.5789,
+     51.8829
+    ],
+    [
+     11.108,
+     52.0086
+    ],
+    [
+     11.64,
+     52.132
+    ],
+    [
+     12.1661,
+     52.1702
+    ],
+    [
+     12.6931,
+     52.2061
+    ],
+    [
+     13.2209,
+     52.2396
+    ],
+    [
+     13.7495,
+     52.2708
+    ],
+    [
+     14.2788,
+     52.2996
+    ],
+    [
+     14.8087,
+     52.326
+    ],
+    [
+     15.3393,
+     52.3501
+    ],
+    [
+     15.8704,
+     52.3718
+    ],
+    [
+     16.402,
+     52.3911
+    ],
+    [
+     16.934,
+     52.408
+    ],
+    [
+     17.2912,
+     52.6262
+    ],
+    [
+     17.6519,
+     52.8433
+    ],
+    [
+     18.0163,
+     53.0594
+    ],
+    [
+     18.3843,
+     53.2742
+    ],
+    [
+     18.756,
+     53.488
+    ],
+    [
+     18.9697,
+     53.7111
+    ],
+    [
+     19.1857,
+     53.9337
+    ],
+    [
+     19.404,
+     54.156
+    ],
+    [
+     19.769,
+     54.3421
+    ],
+    [
+     20.1373,
+     54.5271
+    ],
+    [
+     20.509,
+     54.711
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "holstein",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Eastern Holstein settled",
+   "area": [
+    [
+     10.8475,
+     53.9209
+    ],
+    [
+     10.8681,
+     53.859
+    ],
+    [
+     10.8468,
+     53.8185
+    ],
+    [
+     10.8008,
+     53.786
+    ],
+    [
+     10.7018,
+     53.7625
+    ],
+    [
+     10.1933,
+     53.8568
+    ],
+    [
+     10.1485,
+     53.889
+    ],
+    [
+     10.1274,
+     53.9496
+    ],
+    [
+     10.2764,
+     54.2277
+    ],
+    [
+     10.4006,
+     54.2673
+    ],
+    [
+     10.5363,
+     54.2438
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "empire"
+  },
+  {
+   "id": "brandenburg-land",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Brandenburg and Fläming",
+   "area": [
+    [
+     13.312,
+     52.1014
+    ],
+    [
+     13.367,
+     52.0024
+    ],
+    [
+     13.3484,
+     51.933
+    ],
+    [
+     13.2452,
+     51.8499
+    ],
+    [
+     13.0849,
+     51.8162
+    ],
+    [
+     11.5984,
+     51.954
+    ],
+    [
+     11.4431,
+     51.9989
+    ],
+    [
+     11.3746,
+     52.0561
+    ],
+    [
+     11.3507,
+     52.1608
+    ],
+    [
+     11.8566,
+     52.9481
+    ],
+    [
+     12.062,
+     53.0047
+    ],
+    [
+     12.2743,
+     52.9582
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "empire"
+  },
+  {
+   "id": "mecklenburg",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Mecklenburg and western Pomerania",
+   "area": [
+    [
+     11.4722,
+     53.4984
+    ],
+    [
+     11.3033,
+     53.5115
+    ],
+    [
+     10.5382,
+     53.7671
+    ],
+    [
+     10.4578,
+     53.8605
+    ],
+    [
+     10.5151,
+     53.9598
+    ],
+    [
+     10.6761,
+     54.0048
+    ],
+    [
+     13.0307,
+     54.0419
+    ],
+    [
+     13.1558,
+     54.0209
+    ],
+    [
+     13.2412,
+     53.9633
+    ],
+    [
+     13.2596,
+     53.8876
+    ],
+    [
+     13.2308,
+     53.8391
+    ],
+    [
+     13.0059,
+     53.7274
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "empire"
+  },
+  {
+   "id": "sudeten",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Sudeten rim settled",
+   "area": [
+    [
+     [
+      14.4917,
+      48.7428
+     ],
+     [
+      14.3669,
+      48.6805
+     ],
+     [
+      14.212,
+      48.6945
+     ],
+     [
+      13.1309,
+      49.3118
+     ],
+     [
+      13.0873,
+      49.3848
+     ],
+     [
+      13.1134,
+      49.4613
+     ],
+     [
+      13.2385,
+      49.525
+     ],
+     [
+      13.3963,
+      49.5124
+     ],
+     [
+      14.4511,
+      48.9119
+     ],
+     [
+      14.5195,
+      48.819
+     ]
+    ],
+    [
+     [
+      12.2451,
+      49.9706
+     ],
+     [
+      12.1625,
+      50.0577
+     ],
+     [
+      12.1782,
+      50.1344
+     ],
+     [
+      12.7752,
+      50.5085
+     ],
+     [
+      12.8856,
+      50.5431
+     ],
+     [
+      13.3513,
+      50.5908
+     ],
+     [
+      14.1013,
+      50.8962
+     ],
+     [
+      14.1533,
+      50.9051
+     ],
+     [
+      14.1768,
+      50.9147
+     ],
+     [
+      14.207,
+      50.9144
+     ],
+     [
+      14.2212,
+      50.9168
+     ],
+     [
+      14.2307,
+      50.9141
+     ],
+     [
+      15.064,
+      50.9048
+     ],
+     [
+      15.081,
+      50.9012
+     ],
+     [
+      15.0933,
+      50.903
+     ],
+     [
+      15.9908,
+      50.6866
+     ],
+     [
+      16.1078,
+      50.6148
+     ],
+     [
+      16.1105,
+      50.5116
+     ],
+     [
+      15.9977,
+      50.4373
+     ],
+     [
+      15.8756,
+      50.4282
+     ],
+     [
+      15.0168,
+      50.6381
+     ],
+     [
+      14.2738,
+      50.6486
+     ],
+     [
+      13.5573,
+      50.3603
+     ],
+     [
+      13.5559,
+      50.3586
+     ],
+     [
+      13.5226,
+      50.3464
+     ],
+     [
+      13.4953,
+      50.3354
+     ],
+     [
+      13.4922,
+      50.3352
+     ],
+     [
+      12.4752,
+      49.9622
+     ],
+     [
+      12.3582,
+      49.9443
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "bohemia"
+  },
+  {
+   "id": "law-reach",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Magdeburg law in the east",
+   "area": [
+    [
+     20.2713,
+     50.2248
+    ],
+    [
+     20.3563,
+     50.0793
+    ],
+    [
+     20.3021,
+     49.928
+    ],
+    [
+     20.1276,
+     49.8208
+    ],
+    [
+     19.8908,
+     49.793
+    ],
+    [
+     13.3235,
+     50.9108
+    ],
+    [
+     11.3612,
+     51.9239
+    ],
+    [
+     11.2205,
+     52.0522
+    ],
+    [
+     11.2175,
+     52.2071
+    ],
+    [
+     11.3543,
+     52.3373
+    ],
+    [
+     11.5864,
+     52.3997
+    ],
+    [
+     17.0743,
+     52.6639
+    ],
+    [
+     17.2748,
+     52.5804
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "empire"
+  },
+  {
+   "id": "prussia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Order's Prussian settlements",
+   "area": [
+    [
+     21.0806,
+     53.5803
+    ],
+    [
+     18.7026,
+     53.2654
+    ],
+    [
+     18.5062,
+     53.3196
+    ],
+    [
+     18.3915,
+     53.4292
+    ],
+    [
+     18.3809,
+     53.5158
+    ],
+    [
+     19.0708,
+     54.2681
+    ],
+    [
+     20.3189,
+     54.9073
+    ],
+    [
+     20.5412,
+     54.9351
+    ],
+    [
+     20.7524,
+     54.8867
+    ],
+    [
+     20.8804,
+     54.7787
+    ],
+    [
+     21.3641,
+     53.8662
+    ],
+    [
+     21.378,
+     53.7741
+    ],
+    [
+     21.3281,
+     53.6864
+    ],
+    [
+     21.223,
+     53.618
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "order"
+  },
+  {
+   "id": "konigsboden",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Saxon land in Transylvania",
+   "area": [
+    [
+     25.6479,
+     45.8232
+    ],
+    [
+     24.1027,
+     45.6232
+    ],
+    [
+     23.971,
+     45.6706
+    ],
+    [
+     23.8983,
+     45.7609
+    ],
+    [
+     23.8957,
+     45.8305
+    ],
+    [
+     24.2436,
+     47.1954
+    ],
+    [
+     24.3389,
+     47.2777
+    ],
+    [
+     24.5379,
+     47.3069
+    ],
+    [
+     24.7085,
+     47.2315
+    ],
+    [
+     25.816,
+     46.0994
+    ],
+    [
+     25.8535,
+     45.9637
+    ],
+    [
+     25.7813,
+     45.8717
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hungary"
+  }
+ ],
+ "steps": [
+  {
+   "id": "call",
+   "title": "A call that nobody answers",
+   "time": "1108",
+   "narrative": "In 1108 a call for a crusade against the Wends, probably from a Flemish clerk in the circle of the archbishop of Magdeburg, held out the prospect of profitable land to new settlers. It had no noticeable effect: neither an army nor settlers moved. East of the Elbe the Polabian tribes had ruled since their revolt of 983 against the Empire, and the land stayed uncolonized and unchristianized into the twelfth century. In the west the population was rising: the kingdom of Germany grew from about four to twelve million people between the eleventh and thirteenth centuries, and clearing forest at home could not absorb the demand.",
+   "positions": {
+    "elbe": {
+     "at": [
+      11.64,
+      52.132
+     ]
+    }
+   },
+   "date": {
+    "year": 1108
+   },
+   "camera": {
+    "center": [
+     13.0,
+     52.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "role": "the settling frontier",
+     "show": true
+    }
+   ],
+   "features": {
+    "magdeburg": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "eider",
+   "title": "Flemish and Dutch south of the Eider",
+   "time": "1124",
+   "narrative": "The first settlers arrived in 1124. They were mostly Flemish and Dutch, and they took land south of the river Eider. Skilled hydraulic engineers, they drained wet ground with networks of small ditches feeding main ditches, and they were in high demand in the undeveloped lands east of the Elbe. Their homelands were already largely developed and had suffered flood disasters and famines. Dutch settlers were especially numerous around the middle Elbe in the early twelfth century.",
+   "positions": {
+    "elbe": {
+     "state": "hidden"
+    },
+    "flemish": {
+     "at": [
+      9.665,
+      54.3
+     ]
+    }
+   },
+   "date": {
+    "year": 1124,
+    "end": {
+     "year": 1138,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     10.5,
+     53.9
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ],
+   "features": {
+    "rendsburg": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "lubeck",
+   "title": "Wagria taken, Lübeck founded",
+   "time": "1139-1143",
+   "narrative": "In 1139 the land of the Wagri in eastern Holstein was conquered. In 1143 Lübeck was founded, and in the same year Count Adolf II of Schauenburg called on settlers to come to eastern Holstein. The article does not say where they came from, so the dashed line from the Eider is only a guess. Lübeck would become the model for a legal family of towns: its law, granted in 1188, later served around a hundred cities on the Baltic. The Holstein area drawn here is only a reconstructed block around the named places.",
+   "positions": {
+    "flemish": {
+     "at": [
+      10.686,
+      53.87
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "flemish",
+     "type": "migrate",
+     "path": [
+      [
+       9.665,
+       54.3
+      ],
+      [
+       10.686,
+       53.87
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1139,
+    "end": {
+     "year": 1143,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     10.4,
+     54.0
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Lübeck",
+     "wikidata": "Q2843",
+     "role": "founded 1143",
+     "show": false
+    }
+   ],
+   "features": {
+    "lubeck": {
+     "active": true
+    },
+    "holstein": {
+     "active": true,
+     "state": "new"
+    },
+    "route-holstein": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "wendish",
+   "title": "The Wendish Crusade",
+   "time": "1147",
+   "narrative": "In 1147, as part of the Northern Crusades, a crusade was raised in the Duchy of Saxony to retake the marches lost in 983. The crusaders also went against Pomeranian Demmin and Szczecin, although those lands had already been successfully Christianized, and the campaign brought widespread devastation and slaughter. Weakened by internal conflict and constant warfare, the independent Wendish territories finally lost the capacity for effective military resistance. The route shown, from Magdeburg by Havelberg and Demmin to Szczecin, is a reconstruction, not a traced march.",
+   "positions": {
+    "crusade": {
+     "at": [
+      14.555,
+      53.425
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "crusade",
+     "type": "attack",
+     "path": [
+      [
+       11.64,
+       52.132
+      ],
+      [
+       12.074,
+       52.825
+      ],
+      [
+       13.033,
+       53.907
+      ],
+      [
+       14.555,
+       53.425
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1147,
+    "end": {
+     "year": 1147,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     12.8,
+     53.2
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Wendish Crusade",
+     "wikidata": "Q683635",
+     "role": "aimed to retake the marches",
+     "show": false
+    },
+    {
+     "name": "Wends",
+     "wikidata": "Q158281",
+     "role": "the opponents"
+    },
+    {
+     "name": "Pomerania",
+     "wikidata": "Q104520",
+     "role": "crusade target"
+    }
+   ],
+   "features": {
+    "demmin": {
+     "active": true
+    },
+    "szczecin": {
+     "active": true
+    },
+    "route-crusade": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "transylvania",
+   "title": "Géza II invites settlers to Transylvania",
+   "time": "1149",
+   "narrative": "Far to the south-east, King Géza II of Hungary invited German settlers to southern Transylvania in 1149. Written records at first call them Flemings, Teutons and Latins. The word Saxons appears in 1206 and became the official name in 1231, as a term of legal status more than of origin. They had diverse homelands, and their pottery, art and liturgy were not uniform. Hungary was never conquered by the Empire nor a focus of German settlement, yet it gained a sizable German population. The map marks Hermannstadt, now Sibiu, whose count would later share jurisdiction over their land with the king.",
+   "positions": {
+    "crusade": {
+     "state": "hidden"
+    },
+    "flemish": {
+     "state": "hidden"
+    },
+    "saxons": {
+     "at": [
+      24.15,
+      45.8
+     ]
+    }
+   },
+   "date": {
+    "year": 1149
+   },
+   "camera": {
+    "center": [
+     24.5,
+     46.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "host kingdom",
+     "show": true
+    },
+    {
+     "name": "Transylvania",
+     "wikidata": "Q39473",
+     "role": "settlement area"
+    }
+   ],
+   "features": {
+    "sibiu": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "flaming",
+   "title": "Fläming and the Margraviate of Brandenburg",
+   "time": "1152-1157",
+   "narrative": "In 1152 large numbers of Flemish and Dutch were brought to uncultivated marshland east of Magdeburg near the Havel, where Jüterbog and the Fläming took shape. Henry the Lion settled Mecklenburg with many Flemish people as well. After the Wendish Crusade, Albert the Bear established the Margraviate of Brandenburg in 1157 on roughly the old Northern March, and the bishopric of Havelberg, seized by rebellious Lutici, was restored. The Brandenburg block is a reconstructed hull, not a surveyed frontier.",
+   "positions": {
+    "saxons": {
+     "state": "hidden"
+    },
+    "fleming2": {
+     "at": [
+      13.075,
+      51.996
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleming2",
+     "type": "migrate",
+     "path": [
+      [
+       11.64,
+       52.132
+      ],
+      [
+       13.075,
+       51.996
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1152,
+    "end": {
+     "year": 1157,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     12.6,
+     52.5
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Margraviate of Brandenburg",
+     "wikidata": "Q148499",
+     "role": "founded 1157",
+     "show": true
+    },
+    {
+     "name": "Albert the Bear",
+     "wikidata": "Q156041",
+     "role": "first margrave"
+    },
+    {
+     "name": "Henry the Lion",
+     "wikidata": "Q105378",
+     "role": "settled Mecklenburg"
+    }
+   ],
+   "features": {
+    "juterbog": {
+     "active": true
+    },
+    "havelberg": {
+     "active": true
+    },
+    "brandenburg-land": {
+     "active": true,
+     "state": "new"
+    }
+   }
+  },
+  {
+   "id": "verchen",
+   "title": "Verchen and Mecklenburg",
+   "time": "1164-1181",
+   "narrative": "In 1164 Henry the Lion defeated rebellious Obotrites and Pomeranian dukes at Verchen. The Pomeranian duchies of Demmin and Stettin became Saxon fiefs, and the Obotrite lands became Mecklenburg, named for their chief castle. When Henry lost his struggle with Emperor Frederick I, Mecklenburg and Pomerania became imperial fiefs in 1181, Pomerania only briefly, since it passed under Danish overlordship in 1185 and came back under the Empire only in the thirteenth century.",
+   "positions": {
+    "fleming2": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1164,
+    "end": {
+     "year": 1181,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     12.3,
+     53.7
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Obotrites",
+     "wikidata": "Q156108",
+     "role": "defeated at Verchen"
+    },
+    {
+     "name": "Pomerania",
+     "wikidata": "Q104520",
+     "role": "made a fief",
+     "show": true
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ],
+   "features": {
+    "verchen-site": {
+     "active": true
+    },
+    "schwerin": {
+     "active": true
+    },
+    "mecklenburg": {
+     "active": true,
+     "state": "new"
+    }
+   }
+  },
+  {
+   "id": "bohemia",
+   "title": "German miners and townsmen in Bohemia",
+   "time": "late 12th-early 13th century",
+   "narrative": "German influence in Bohemia was old. Duke Spytihněv I did homage to King Arnulf at Regensburg in 895, Prague's bishopric of 973 answered to Mainz, and Bretislav II granted Germans in Prague self-government under their own law. Traders, miners, farmers and monks came, and Germans made up almost a quarter of Prague. In the late twelfth and early thirteenth centuries settlement climbed into the mountain borderland later called the Sudetenland, a spill-over from the north-east. The Eger valley was settled first, and the first German villages, Penerit and Neudorf, date from 1196. Bavarians and Austrians took the southern edge, East Franks the middle edge and Saxon miners the northern edge.",
+   "positions": {
+    "bohemians": {
+     "at": [
+      12.37,
+      50.079
+     ]
+    }
+   },
+   "date": {
+    "year": 1180,
+    "end": {
+     "year": 1230,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     14.2,
+     49.9
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Bohemia",
+     "wikidata": "Q39193",
+     "role": "host kingdom",
+     "show": true
+    },
+    {
+     "name": "Sudetenland",
+     "wikidata": "Q194242",
+     "role": "borderland settled"
+    }
+   ],
+   "features": {
+    "prague": {
+     "active": true
+    },
+    "cheb": {
+     "active": true
+    },
+    "sudeten": {
+     "active": true,
+     "state": "new"
+    }
+   }
+  },
+  {
+   "id": "lubeck-law",
+   "title": "Lübeck law and the Hanseatic coast",
+   "time": "from 1188",
+   "narrative": "Lübeck law, granted in 1188, was the model for about a hundred cities around the Baltic in the thirteenth and fourteenth centuries, and about 350,000 people lived under it in the early fifteenth. The rise of the Hanseatic League, dominant in the Baltic and North Seas, allowed further settlement in coastal towns. In Livonia the Germans were mainly Order officials and Hanseatic merchants in coastal towns; no one tried to settle the interior. The sea lane to Riga is reconstructed.",
+   "positions": {
+    "hanse": {
+     "at": [
+      24.105,
+      56.949
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hanse",
+     "type": "sail",
+     "path": [
+      [
+       10.686,
+       53.87
+      ],
+      [
+       11.25,
+       54.55
+      ],
+      [
+       13.7,
+       54.85
+      ],
+      [
+       16.6,
+       54.9
+      ],
+      [
+       18.6,
+       56.0
+      ],
+      [
+       21.0,
+       57.35
+      ],
+      [
+       22.3,
+       57.8
+      ],
+      [
+       23.6,
+       57.3
+      ],
+      [
+       24.105,
+       56.949
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1188,
+    "end": {
+     "year": 1300,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     16.0,
+     55.4
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Lübeck",
+     "wikidata": "Q2843",
+     "role": "model city law",
+     "show": false
+    }
+   ],
+   "features": {
+    "riga": {
+     "active": true
+    },
+    "route-hanse": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "poland",
+   "title": "Magdeburg law in Poland and Silesia",
+   "time": "from about 1200",
+   "narrative": "Newcomers also came to Pomerania and the Polish lands, where Szczecin, Kraków and Wrocław were already large towns. They grew substantially from the end of the twelfth century through new settlers and the locatio civitatis, the planned foundation of a chartered town by a hired locator. Magdeburg law spread first into Brandenburg, Saxony and Lusatia and was then used, in forms such as the law of Środa, in Poland, Silesia, Bohemia and Moravia. Rulers here held large territories of which only small parts were arable, earning them little, so they offered settlers land and a better legal status. The reach area drawn here is reconstructed.",
+   "positions": {
+    "hanse": {
+     "state": "hidden"
+    },
+    "silesians": {
+     "at": [
+      17.033,
+      51.11
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "silesians",
+     "type": "migrate",
+     "path": [
+      [
+       11.64,
+       52.132
+      ],
+      [
+       13.484,
+       51.161
+      ],
+      [
+       17.033,
+       51.11
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1200,
+    "end": {
+     "year": 1250,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     16.0,
+     52.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Wrocław",
+     "wikidata": "Q1799",
+     "role": "grew with new settlers",
+     "show": false
+    }
+   ],
+   "features": {
+    "wroclaw": {
+     "active": true
+    },
+    "krakow": {
+     "active": true
+    },
+    "law-reach": {
+     "active": true,
+     "state": "new"
+    }
+   }
+  },
+  {
+   "id": "andrew",
+   "title": "Andrew II's charter of 1224",
+   "time": "1224 and after",
+   "narrative": "In 1224 King Andrew II of Hungary issued a charter that set out the duties and rights of the Germans in his realm: they paid tax, served militarily and housed the king and his officials, but chose their own priests and officials, and their merchants paid no customs. No outsider could hold villages or estates on their land, which lay under the king and the Count of Hermannstadt. By the mid-thirteenth century their trade in Pozsony, Pest and Nagyszombat and their mining at Beszterce and Radna had become significant. The path from Sibiu north is conjectural.",
+   "positions": {
+    "silesians": {
+     "state": "hidden"
+    },
+    "bohemians": {
+     "state": "hidden"
+    },
+    "saxons": {
+     "at": [
+      24.49,
+      47.13
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "saxons",
+     "type": "migrate",
+     "path": [
+      [
+       24.15,
+       45.8
+      ],
+      [
+       24.35,
+       46.16
+      ],
+      [
+       24.79,
+       46.22
+      ],
+      [
+       24.49,
+       47.13
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1224,
+    "end": {
+     "year": 1250,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     24.5,
+     46.6
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "show": true
+    },
+    {
+     "name": "Transylvania",
+     "wikidata": "Q39473",
+     "role": "Saxon land"
+    }
+   ],
+   "features": {
+    "bistrita": {
+     "active": true
+    },
+    "konigsboden": {
+     "active": true,
+     "state": "new"
+    }
+   }
+  },
+  {
+   "id": "order",
+   "title": "The Teutonic State in Prussia",
+   "time": "1226-1255",
+   "narrative": "In 1226 Duke Konrad I of Masovia called the Teutonic Knights against the pagan Old Prussians and let them use Chełmno Land as a base. The Teutonic State, born of the Prussian, Livonian and wider Northern Crusades, built a full administration and set out to bring Germans into a sparsely populated land. Most settlers came from the Rhineland. They went mainly into towns such as Graudenz, Elbing and, in Livonia, Riga, and founded many rural estates known as Vorwerke. The Order built castles near populated places such as Königsberg, founded in 1255. East Prussia was heavily settled, but locals were Germanized too: by an estimate the article gives, 80% of German-speaking East Prussians in 1910 had Baltic or Slavic paternal origins.",
+   "positions": {
+    "rhineland": {
+     "at": [
+      20.509,
+      54.711
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rhineland",
+     "type": "migrate",
+     "path": [
+      [
+       6.96,
+       50.938
+      ],
+      [
+       11.64,
+       52.132
+      ],
+      [
+       16.934,
+       52.408
+      ],
+      [
+       18.756,
+       53.488
+      ],
+      [
+       19.404,
+       54.156
+      ],
+      [
+       20.509,
+       54.711
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1226,
+    "end": {
+     "year": 1255,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     20.0,
+     53.9
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Teutonic Order",
+     "wikidata": "Q48189",
+     "role": "ruled the settlement",
+     "show": true
+    },
+    {
+     "name": "Königsberg",
+     "wikidata": "Q4120832",
+     "role": "founded 1255"
+    },
+    {
+     "name": "East Prussia",
+     "wikidata": "Q103801",
+     "role": "later province"
+    }
+   ],
+   "features": {
+    "grudziadz": {
+     "active": true
+    },
+    "elbing": {
+     "active": true
+    },
+    "konigsberg": {
+     "active": true
+    },
+    "prussia": {
+     "active": true,
+     "state": "new"
+    },
+    "route-rhine": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "slowdown",
+   "title": "Settlement slows",
+   "time": "after 1300",
+   "narrative": "After about 1300 the movement slowed, and in the fourteenth century only a few new settlements with German-speaking participants were founded. The article finds no clear cause and no definite end point, and says any explanation must combine several factors it cannot weigh against each other. It points to the worsening climate from around 1300, the start of the Little Ice Age, and the agricultural crisis that began in the mid-fourteenth century. Its lead still calls the Ostsiedlung a purely medieval event that ended at the beginning of the fourteenth century. The map no longer adds ground.",
+   "date": {
+    "year": 1300,
+    "end": {
+     "year": 1346,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     16.0,
+     52.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Teutonic Order",
+     "wikidata": "Q48189",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "plague",
+   "title": "The Black Death and the slowdown",
+   "time": "1347 and after",
+   "narrative": "In the wake of the demographic slump caused by the plague of 1347, profound devastation followed; if a clear link could be shown, the end of the Ostsiedlung would be part of the crisis of the fourteenth century. Elsewhere the article says the migration slowed considerably in the mid-fourteenth century because of the Black Death, and economically marginal settlements were abandoned, especially on the coast of Pomerania and in western Prussia. In Bohemia settlement slowed with the plague and, in the early fifteenth century, the Hussite Wars, and Czech culture survived to flourish in the national revival. The German presence in many of these lands ended only after 1945.",
+   "date": {
+    "year": 1347,
+    "end": {
+     "year": 1350,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     15.0,
+     51.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Black Death",
+     "wikidata": "Q42005",
+     "role": "slowed the migration"
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ]
+  }
+ ]
+}

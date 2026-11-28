@@ -1,0 +1,2920 @@
+{
+ "schema": 3,
+ "slug": "battle-of-jutland",
+ "kind": "campaign",
+ "entity": {
+  "name": "Battle of Jutland",
+  "wikidata": "Q156554"
+ },
+ "title": "Battle of Jutland, 31 May-1 June 1916",
+ "date_label": "31 May-1 June 1916",
+ "year": 1916,
+ "period": {
+  "start": {
+   "year": 1916,
+   "month": 5
+  },
+  "end": {
+   "year": 1916,
+   "month": 6,
+   "day": 5
+  }
+ },
+ "camera": {
+  "center": [
+   3.0,
+   56.8
+  ],
+  "zoom": 4.6
+ },
+ "intro": "In the North Sea on 31 May and 1 June 1916 the Royal Navy's Grand Fleet under Admiral Sir John Jellicoe met Vice-Admiral Reinhard Scheer's High Seas Fleet in the largest naval battle of the First World War and the only full-scale clash of battleships in it. Scheer meant to lure out, trap and destroy a part of the British fleet, using Franz Hipper's battlecruisers as bait and submarines lying in wait off the British bases. Beatty's battlecruisers made first contact; the main fleets met in the evening, and the High Seas Fleet escaped through the night. This story follows the three phases, the battlecruiser action, the fleet action and the night, as the fleets manoeuvred off the North Sea coast of Denmark's Jutland peninsula.",
+ "outcome": "Inconclusive: Britain lost more ships and men, but the High Seas Fleet never sought another fleet battle and the blockade held.",
+ "uncertainty": "Ship positions and tracks are reconstructed from the times, bearings and distances in the article, which gives no plotted track; the wreck sites follow their recorded coordinates, which are approximate. The shaded battle area is a rough hull, not a charted line. Who won is disputed: Germany claimed a victory and some historians accept it on the losses inflicted, others see a British strategic victory because the German fleet was contained and the blockade held, and many have called the battle indecisive. The dead given here are the article's 6,094 British and 2,551 German; it also gives totals of 6,784 and 3,039 lost. Exact timings differ by a few minutes between accounts.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Royal Navy track (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#475569",
+   "label": "High Seas Fleet track (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Ship lost (approximate site)",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Jutland — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Jutland",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "gb",
+   "name": "Royal Navy",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United Kingdom of Great Britain and Ireland",
+    "wikidata": "Q174193"
+   }
+  },
+  {
+   "id": "de",
+   "name": "Imperial German Navy",
+   "color": "#475569",
+   "polity": {
+    "name": "German Empire",
+    "wikidata": "Q43287"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "gf",
+   "side": "gb",
+   "kind": "fleet",
+   "label": "Grand Fleet (Jellicoe)"
+  },
+  {
+   "id": "bcf",
+   "side": "gb",
+   "kind": "fleet",
+   "label": "Battlecruiser Fleet (Beatty)"
+  },
+  {
+   "id": "bs5",
+   "side": "gb",
+   "kind": "fleet",
+   "label": "5th Battle Squadron"
+  },
+  {
+   "id": "hsf",
+   "side": "de",
+   "kind": "fleet",
+   "label": "High Seas Fleet (Scheer)"
+  },
+  {
+   "id": "shg",
+   "side": "de",
+   "kind": "fleet",
+   "label": "Scouting Group (Hipper)"
+  }
+ ],
+ "features": [
+  {
+   "id": "scapa",
+   "kind": "port",
+   "label": "Scapa Flow",
+   "at": [
+    -3.076,
+    58.895
+   ],
+   "active": false,
+   "side": "gb",
+   "entity": {
+    "name": "Scapa Flow"
+   }
+  },
+  {
+   "id": "rosyth",
+   "kind": "port",
+   "label": "Rosyth",
+   "at": [
+    -3.42,
+    56.03
+   ],
+   "active": false,
+   "side": "gb",
+   "entity": {
+    "name": "Rosyth"
+   }
+  },
+  {
+   "id": "wilhelmshaven",
+   "kind": "port",
+   "label": "Wilhelmshaven",
+   "at": [
+    8.106,
+    53.529
+   ],
+   "active": false,
+   "side": "de",
+   "entity": {
+    "name": "Wilhelmshaven",
+    "wikidata": "Q3857"
+   }
+  },
+  {
+   "id": "indef",
+   "kind": "site",
+   "label": "Indefatigable sinks, 16:02",
+   "at": [
+    5.65,
+    56.85
+   ],
+   "entity": {
+    "name": "HMS Indefatigable"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "qmary",
+   "kind": "site",
+   "label": "Queen Mary sinks, 16:26",
+   "at": [
+    5.9,
+    56.7
+   ],
+   "entity": {
+    "name": "HMS Queen Mary"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "defence",
+   "kind": "site",
+   "label": "Defence blows up, c. 18:20",
+   "at": [
+    5.83,
+    56.967
+   ],
+   "entity": {
+    "name": "HMS Defence"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "invincible",
+   "kind": "site",
+   "label": "Invincible sinks, 18:30",
+   "at": [
+    6.121,
+    57.044
+   ],
+   "entity": {
+    "name": "HMS Invincible"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "pommern",
+   "kind": "site",
+   "label": "Pommern sinks, 03:10",
+   "at": [
+    6.616,
+    55.737
+   ],
+   "entity": {
+    "name": "SMS Pommern"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "horns",
+   "kind": "site",
+   "label": "Horns Reef",
+   "at": [
+    7.906,
+    55.53
+   ],
+   "entity": {
+    "name": "Horns Reef"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kitchener",
+   "kind": "site",
+   "label": "Hampshire mined, 5 June",
+   "at": [
+    -3.396,
+    59.117
+   ],
+   "entity": {
+    "name": "HMS Hampshire"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "gf-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Grand Fleet track (reconstructed)",
+   "line": [
+    [
+     -3.076,
+     58.895
+    ],
+    [
+     -1.8683,
+     58.6744
+    ],
+    [
+     -0.6762,
+     58.4427
+    ],
+    [
+     0.5,
+     58.2
+    ],
+    [
+     1.6469,
+     57.9935
+    ],
+    [
+     2.7804,
+     57.7767
+    ],
+    [
+     3.9,
+     57.55
+    ],
+    [
+     5.45,
+     57.3
+    ],
+    [
+     5.75,
+     57.15
+    ],
+    [
+     5.97,
+     56.68
+    ],
+    [
+     5.9,
+     56.2
+    ],
+    [
+     6.15,
+     55.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "gb"
+  },
+  {
+   "id": "bcf-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Beatty's battlecruisers (reconstructed)",
+   "line": [
+    [
+     -3.42,
+     56.03
+    ],
+    [
+     -2.2854,
+     56.1305
+    ],
+    [
+     -1.1452,
+     56.2205
+    ],
+    [
+     0.0,
+     56.3
+    ],
+    [
+     1.39,
+     56.449
+    ],
+    [
+     2.7903,
+     56.5824
+    ],
+    [
+     4.2,
+     56.7
+    ],
+    [
+     5.55,
+     56.92
+    ],
+    [
+     6.0,
+     56.63
+    ],
+    [
+     5.95,
+     57.02
+    ],
+    [
+     6.2,
+     57.1
+    ],
+    [
+     5.9701,
+     56.2752
+    ],
+    [
+     5.75,
+     55.45
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "gb"
+  },
+  {
+   "id": "hsf-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "High Seas Fleet track (reconstructed)",
+   "line": [
+    [
+     8.106,
+     53.529
+    ],
+    [
+     7.7,
+     54.2
+    ],
+    [
+     7.3054,
+     54.7507
+    ],
+    [
+     6.9,
+     55.3
+    ],
+    [
+     6.45,
+     55.95
+    ],
+    [
+     6.18,
+     56.52
+    ],
+    [
+     6.02,
+     56.86
+    ],
+    [
+     5.5,
+     56.72
+    ],
+    [
+     6.0652,
+     56.2298
+    ],
+    [
+     6.616,
+     55.737
+    ],
+    [
+     7.5,
+     55.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "zone",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Area of the fleet actions (approximate)",
+   "area": [
+    [
+     7.0667,
+     55.7229
+    ],
+    [
+     7.0346,
+     55.619
+    ],
+    [
+     6.9052,
+     55.5429
+    ],
+    [
+     6.7229,
+     55.5208
+    ],
+    [
+     6.6026,
+     55.5406
+    ],
+    [
+     5.6038,
+     56.1833
+    ],
+    [
+     4.9912,
+     57.0354
+    ],
+    [
+     4.9788,
+     57.1441
+    ],
+    [
+     5.0843,
+     57.2366
+    ],
+    [
+     5.2696,
+     57.2791
+    ],
+    [
+     6.3749,
+     57.3293
+    ],
+    [
+     6.4992,
+     57.3217
+    ],
+    [
+     6.654,
+     57.2659
+    ],
+    [
+     6.7288,
+     57.1738
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "plan",
+   "title": "Scheer's trap",
+   "time": "May 1916",
+   "narrative": "Vice-Admiral Reinhard Scheer took over the High Seas Fleet in January 1916 and wanted to use it offensively. Outnumbered in dreadnoughts, sixteen to twenty-eight, he meant to tempt part of the British fleet into a fight on German terms. Franz Hipper's battlecruisers would act as bait, and submarines waiting in the Pentland Firth off Scapa Flow and off the Firth of Forth would thin the pursuers before the main German body struck. Condenser trouble in a battleship squadron, the slow repair of the battlecruiser Seydlitz and winds too strong for the Zeppelins delayed the sortie from 17 May to 31 May, and the planned raid on Sunderland became a sweep towards the Skagerrak.",
+   "positions": {
+    "gf": {
+     "at": [
+      -3.076,
+      58.895
+     ]
+    },
+    "bcf": {
+     "at": [
+      -3.27,
+      56.03
+     ]
+    },
+    "bs5": {
+     "at": [
+      -3.12,
+      55.980000000000004
+     ]
+    },
+    "hsf": {
+     "at": [
+      8.106,
+      53.529
+     ]
+    },
+    "shg": {
+     "at": [
+      8.206,
+      53.649
+     ]
+    }
+   },
+   "date": {
+    "year": 1916,
+    "month": 5,
+    "end": {
+     "year": 1916,
+     "month": 5,
+     "day": 30
+    }
+   },
+   "camera": {
+    "center": [
+     2.0,
+     56.8
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "Scheer's navy",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "blockading power",
+     "show": true
+    },
+    {
+     "name": "Reinhard Scheer",
+     "wikidata": "Q57612",
+     "role": "commanded the High Seas Fleet"
+    },
+    {
+     "name": "Franz von Hipper",
+     "wikidata": "Q57587",
+     "role": "led the scouting battlecruisers"
+    }
+   ],
+   "features": {
+    "scapa": {
+     "active": true
+    },
+    "rosyth": {
+     "active": true
+    },
+    "wilhelmshaven": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sortie",
+   "title": "Both fleets put to sea",
+   "time": "30-31 May 1916",
+   "narrative": "Room 40, the Admiralty's codebreakers, read enough German signals for Jellicoe to be warned that the High Seas Fleet seemed ready to sail, so the Grand Fleet left Scapa Flow at 22:30 on 30 May and Beatty's battlecruisers left the Firth of Forth at about the same time. Hipper left the Jade at 01:00 on 31 May and Scheer followed at 02:30. A misread query about Scheer's call sign then told Jellicoe that the German fleet was still in port. At about 14:00 Beatty reached the end of his patrol line, 260 miles east of Britain, with Jellicoe to the north and Scheer some 50 miles behind Hipper.",
+   "positions": {
+    "gf": {
+     "at": [
+      3.9,
+      57.55
+     ]
+    },
+    "bcf": {
+     "at": [
+      4.2,
+      56.7
+     ]
+    },
+    "bs5": {
+     "at": [
+      4.1,
+      56.75
+     ]
+    },
+    "hsf": {
+     "at": [
+      6.45,
+      55.95
+     ]
+    },
+    "shg": {
+     "at": [
+      6.0,
+      56.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gf",
+     "type": "sail",
+     "path": [
+      [
+       -3.076,
+       58.895
+      ],
+      [
+       0.5,
+       58.2
+      ],
+      [
+       3.9,
+       57.55
+      ]
+     ]
+    },
+    {
+     "unit": "bcf",
+     "type": "sail",
+     "path": [
+      [
+       -3.27,
+       56.03
+      ],
+      [
+       0.0,
+       56.3
+      ],
+      [
+       4.2,
+       56.7
+      ]
+     ]
+    },
+    {
+     "unit": "bs5",
+     "type": "sail",
+     "path": [
+      [
+       -3.12,
+       55.98
+      ],
+      [
+       0.0,
+       56.35
+      ],
+      [
+       4.1,
+       56.75
+      ]
+     ]
+    },
+    {
+     "unit": "hsf",
+     "type": "sail",
+     "path": [
+      [
+       8.106,
+       53.529
+      ],
+      [
+       7.7,
+       54.2
+      ],
+      [
+       6.9,
+       55.3
+      ],
+      [
+       6.45,
+       55.95
+      ]
+     ]
+    },
+    {
+     "unit": "shg",
+     "type": "sail",
+     "path": [
+      [
+       8.206,
+       53.649
+      ],
+      [
+       7.7,
+       54.2
+      ],
+      [
+       6.6,
+       55.55
+      ],
+      [
+       6.0,
+       56.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 5,
+    "day": 30,
+    "end": {
+     "year": 1916,
+     "month": 5,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     3.5,
+     56.6
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Grand Fleet",
+     "wikidata": "Q644266",
+     "role": "sailed from Scapa Flow",
+     "show": false
+    },
+    {
+     "name": "High Seas Fleet",
+     "wikidata": "Q275599",
+     "role": "sailed from the Jade",
+     "show": false
+    },
+    {
+     "name": "Room 40",
+     "wikidata": "Q1141109",
+     "role": "British codebreakers"
+    },
+    {
+     "name": "John Jellicoe",
+     "wikidata": "Q335028",
+     "role": "commanded the Grand Fleet"
+    },
+    {
+     "name": "David Beatty",
+     "wikidata": "Q335013",
+     "role": "commanded the battlecruisers"
+    }
+   ],
+   "features": {
+    "gf-route": {
+     "active": true,
+     "line": [
+      [
+       -3.076,
+       58.895
+      ],
+      [
+       -1.8683,
+       58.6744
+      ],
+      [
+       -0.6762,
+       58.4427
+      ],
+      [
+       0.5,
+       58.2
+      ],
+      [
+       1.6469,
+       57.9935
+      ],
+      [
+       2.7804,
+       57.7767
+      ],
+      [
+       3.9,
+       57.55
+      ]
+     ]
+    },
+    "bcf-route": {
+     "active": true,
+     "line": [
+      [
+       -3.42,
+       56.03
+      ],
+      [
+       -2.2854,
+       56.1305
+      ],
+      [
+       -1.1452,
+       56.2205
+      ],
+      [
+       0.0,
+       56.3
+      ],
+      [
+       1.39,
+       56.449
+      ],
+      [
+       2.7903,
+       56.5824
+      ],
+      [
+       4.2,
+       56.7
+      ]
+     ]
+    },
+    "hsf-route": {
+     "active": true,
+     "line": [
+      [
+       8.106,
+       53.529
+      ],
+      [
+       7.7,
+       54.2
+      ],
+      [
+       7.3054,
+       54.7507
+      ],
+      [
+       6.9,
+       55.3
+      ],
+      [
+       6.45,
+       55.95
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "contact",
+   "title": "Contact off the Danish steamer",
+   "time": "31 May, 14:20-15:45",
+   "narrative": "Beatty turned north towards Jellicoe at about 14:00. Minutes later British light cruisers, sent to look at a stopped Danish steamer, found German torpedo boats on the same errand, and the first shots were fired at 14:28. A seaplane from Engadine made the first scouting flight from a ship in a naval battle. Beatty's signal to turn south-east did not reach Evan-Thomas's four fast battleships, which fell about ten miles behind. At 15:22 Hipper sighted Beatty and, at 15:45, turned south-east to draw the British on to Scheer, some forty nautical miles away.",
+   "positions": {
+    "bcf": {
+     "at": [
+      5.55,
+      56.92
+     ]
+    },
+    "bs5": {
+     "at": [
+      5.33,
+      57.01
+     ]
+    },
+    "shg": {
+     "at": [
+      5.68,
+      57.0
+     ]
+    },
+    "hsf": {
+     "at": [
+      6.2,
+      56.38
+     ]
+    },
+    "gf": {
+     "at": [
+      4.6,
+      57.45
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bcf",
+     "type": "sail",
+     "path": [
+      [
+       4.2,
+       56.7
+      ],
+      [
+       5.55,
+       56.92
+      ]
+     ]
+    },
+    {
+     "unit": "bs5",
+     "type": "sail",
+     "path": [
+      [
+       4.1,
+       56.75
+      ],
+      [
+       5.33,
+       57.01
+      ]
+     ]
+    },
+    {
+     "unit": "shg",
+     "type": "sail",
+     "path": [
+      [
+       6.0,
+       56.6
+      ],
+      [
+       5.68,
+       57.0
+      ]
+     ]
+    },
+    {
+     "unit": "hsf",
+     "type": "sail",
+     "path": [
+      [
+       6.45,
+       55.95
+      ],
+      [
+       6.2,
+       56.38
+      ]
+     ]
+    },
+    {
+     "unit": "gf",
+     "type": "sail",
+     "path": [
+      [
+       3.9,
+       57.55
+      ],
+      [
+       4.6,
+       57.45
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      5.25,
+      56.7
+     ],
+     "text": "First shots, 14:28",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 5,
+    "day": 31
+   },
+   "camera": {
+    "center": [
+     5.3,
+     56.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "High Seas Fleet",
+     "wikidata": "Q275599",
+     "role": "Scheer's main body",
+     "show": false
+    },
+    {
+     "name": "Franz von Hipper",
+     "wikidata": "Q57587",
+     "role": "turned to lure Beatty"
+    }
+   ],
+   "features": {
+    "gf-route": {
+     "line": [
+      [
+       -3.076,
+       58.895
+      ],
+      [
+       -1.8683,
+       58.6744
+      ],
+      [
+       -0.6762,
+       58.4427
+      ],
+      [
+       0.5,
+       58.2
+      ],
+      [
+       1.6469,
+       57.9935
+      ],
+      [
+       2.7804,
+       57.7767
+      ],
+      [
+       3.9,
+       57.55
+      ]
+     ]
+    },
+    "zone": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "run-south",
+   "title": "The run to the south",
+   "time": "31 May, 15:48-16:40",
+   "narrative": "At 15:48 the battlecruisers opened fire on a roughly parallel course at about fourteen kilometres. Visibility favoured the Germans, whose rangefinding was better, and they scored first. At 16:02 Indefatigable blew up with two survivors from 1,019 men, and at about 16:26 Queen Mary was torn apart, with nine survivors from 1,275. Barham and the 5th Battle Squadron came into range from 16:08 and hit Hipper's ships. At about 16:30 the light cruiser Southampton sighted Scheer's battleships, the first news that they were at sea, and at 16:40, seeing them himself, Beatty turned north.",
+   "positions": {
+    "bcf": {
+     "at": [
+      6.0,
+      56.63
+     ]
+    },
+    "bs5": {
+     "at": [
+      5.85,
+      56.74
+     ]
+    },
+    "shg": {
+     "at": [
+      6.22,
+      56.68
+     ]
+    },
+    "hsf": {
+     "at": [
+      6.18,
+      56.52
+     ]
+    },
+    "gf": {
+     "at": [
+      5.0,
+      57.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bcf",
+     "type": "sail",
+     "path": [
+      [
+       5.55,
+       56.92
+      ],
+      [
+       6.0,
+       56.63
+      ]
+     ]
+    },
+    {
+     "unit": "bs5",
+     "type": "sail",
+     "path": [
+      [
+       5.33,
+       57.01
+      ],
+      [
+       5.85,
+       56.74
+      ]
+     ]
+    },
+    {
+     "unit": "shg",
+     "type": "sail",
+     "path": [
+      [
+       5.68,
+       57.0
+      ],
+      [
+       6.22,
+       56.68
+      ]
+     ]
+    },
+    {
+     "unit": "hsf",
+     "type": "sail",
+     "path": [
+      [
+       6.2,
+       56.38
+      ],
+      [
+       6.18,
+       56.52
+      ]
+     ]
+    },
+    {
+     "unit": "gf",
+     "type": "sail",
+     "path": [
+      [
+       4.6,
+       57.45
+      ],
+      [
+       5.0,
+       57.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 5,
+    "day": 31
+   },
+   "camera": {
+    "center": [
+     5.9,
+     56.75
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "David Beatty",
+     "wikidata": "Q335013",
+     "role": "chased Hipper south"
+    },
+    {
+     "name": "5th Battle Squadron",
+     "wikidata": "Q4641249",
+     "role": "four Queen Elizabeth-class battleships"
+    }
+   ],
+   "features": {
+    "hsf-route": {
+     "line": [
+      [
+       8.106,
+       53.529
+      ],
+      [
+       7.7,
+       54.2
+      ],
+      [
+       7.3054,
+       54.7507
+      ],
+      [
+       6.9,
+       55.3
+      ],
+      [
+       6.45,
+       55.95
+      ],
+      [
+       6.18,
+       56.52
+      ]
+     ]
+    },
+    "bcf-route": {
+     "line": [
+      [
+       -3.42,
+       56.03
+      ],
+      [
+       -2.2854,
+       56.1305
+      ],
+      [
+       -1.1452,
+       56.2205
+      ],
+      [
+       0.0,
+       56.3
+      ],
+      [
+       1.39,
+       56.449
+      ],
+      [
+       2.7903,
+       56.5824
+      ],
+      [
+       4.2,
+       56.7
+      ],
+      [
+       5.55,
+       56.92
+      ],
+      [
+       6.0,
+       56.63
+      ]
+     ]
+    },
+    "indef": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "qmary": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "run-north",
+   "title": "The run to the north",
+   "time": "31 May, 16:40-18:00",
+   "narrative": "Beatty swung north, and the 5th Battle Squadron, passing him on the opposite course before it turned, became his rearguard, under fire from Hipper's battlecruisers and Scheer's leading battleships. The roles reversed: now Beatty drew the Germans towards Jellicoe, whose fleet was steaming south-east in six columns of four ships. At 17:33 the armoured cruiser Black Prince, on the flank of Jellicoe's force, sighted Falmouth, the first visual link between the converging British forces. Jellicoe asked Beatty twice for the German position and got no answer until 18:14, which left him to decide how to deploy with little information.",
+   "positions": {
+    "bcf": {
+     "at": [
+      5.95,
+      57.02
+     ]
+    },
+    "bs5": {
+     "at": [
+      5.85,
+      56.92
+     ]
+    },
+    "shg": {
+     "at": [
+      6.1,
+      56.9
+     ]
+    },
+    "hsf": {
+     "at": [
+      6.15,
+      56.75
+     ]
+    },
+    "gf": {
+     "at": [
+      5.45,
+      57.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bcf",
+     "type": "sail",
+     "path": [
+      [
+       6.0,
+       56.63
+      ],
+      [
+       5.95,
+       57.02
+      ]
+     ]
+    },
+    {
+     "unit": "bs5",
+     "type": "sail",
+     "path": [
+      [
+       5.85,
+       56.74
+      ],
+      [
+       5.85,
+       56.92
+      ]
+     ]
+    },
+    {
+     "unit": "shg",
+     "type": "sail",
+     "path": [
+      [
+       6.22,
+       56.68
+      ],
+      [
+       6.1,
+       56.9
+      ]
+     ]
+    },
+    {
+     "unit": "hsf",
+     "type": "sail",
+     "path": [
+      [
+       6.18,
+       56.52
+      ],
+      [
+       6.15,
+       56.75
+      ]
+     ]
+    },
+    {
+     "unit": "gf",
+     "type": "sail",
+     "path": [
+      [
+       5.0,
+       57.4
+      ],
+      [
+       5.2,
+       57.38
+      ],
+      [
+       5.45,
+       57.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 5,
+    "day": 31
+   },
+   "camera": {
+    "center": [
+     5.8,
+     57.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "John Jellicoe",
+     "wikidata": "Q335028",
+     "role": "needed Scheer's position"
+    },
+    {
+     "name": "Grand Fleet",
+     "wikidata": "Q644266",
+     "role": "steaming south-east",
+     "show": false
+    }
+   ],
+   "features": {
+    "gf-route": {
+     "line": [
+      [
+       -3.076,
+       58.895
+      ],
+      [
+       -1.8683,
+       58.6744
+      ],
+      [
+       -0.6762,
+       58.4427
+      ],
+      [
+       0.5,
+       58.2
+      ],
+      [
+       1.6469,
+       57.9935
+      ],
+      [
+       2.7804,
+       57.7767
+      ],
+      [
+       3.9,
+       57.55
+      ],
+      [
+       5.45,
+       57.3
+      ]
+     ]
+    },
+    "bcf-route": {
+     "line": [
+      [
+       -3.42,
+       56.03
+      ],
+      [
+       -2.2854,
+       56.1305
+      ],
+      [
+       -1.1452,
+       56.2205
+      ],
+      [
+       0.0,
+       56.3
+      ],
+      [
+       1.39,
+       56.449
+      ],
+      [
+       2.7903,
+       56.5824
+      ],
+      [
+       4.2,
+       56.7
+      ],
+      [
+       5.55,
+       56.92
+      ],
+      [
+       6.0,
+       56.63
+      ],
+      [
+       5.95,
+       57.02
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "deployment",
+   "title": "Jellicoe deploys",
+   "time": "31 May, 18:15",
+   "narrative": "Jellicoe had to form his cruising columns into a single battle line on either the westernmost or the easternmost column. Going west would bring him nearer Scheer but risked meeting the Germans before the manoeuvre was done. Going east took him away from Scheer but might let him cross Scheer's T, with the Germans silhouetted against the setting sun and his own ships hard to see against the darker sky to the north and east. At 18:15 he ordered deployment to the east. It took about twenty minutes, while Beatty's battlecruisers crossed ahead of the British van to join Hood's three battlecruisers.",
+   "positions": {
+    "gf": {
+     "at": [
+      5.75,
+      57.15
+     ]
+    },
+    "bcf": {
+     "at": [
+      6.2,
+      57.1
+     ]
+    },
+    "bs5": {
+     "at": [
+      5.8,
+      57.0
+     ]
+    },
+    "shg": {
+     "at": [
+      6.08,
+      56.93
+     ]
+    },
+    "hsf": {
+     "at": [
+      6.05,
+      56.78
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gf",
+     "type": "sail",
+     "path": [
+      [
+       5.45,
+       57.3
+      ],
+      [
+       5.75,
+       57.15
+      ]
+     ]
+    },
+    {
+     "unit": "bcf",
+     "type": "sail",
+     "path": [
+      [
+       5.95,
+       57.02
+      ],
+      [
+       6.2,
+       57.1
+      ]
+     ]
+    },
+    {
+     "unit": "bs5",
+     "type": "sail",
+     "path": [
+      [
+       5.85,
+       56.92
+      ],
+      [
+       5.8,
+       57.0
+      ]
+     ]
+    },
+    {
+     "unit": "shg",
+     "type": "sail",
+     "path": [
+      [
+       6.1,
+       56.9
+      ],
+      [
+       6.08,
+       56.93
+      ]
+     ]
+    },
+    {
+     "unit": "hsf",
+     "type": "sail",
+     "path": [
+      [
+       6.15,
+       56.75
+      ],
+      [
+       6.05,
+       56.78
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 5,
+    "day": 31
+   },
+   "camera": {
+    "center": [
+     5.95,
+     57.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "John Jellicoe",
+     "wikidata": "Q335028",
+     "role": "ordered the deployment"
+    },
+    {
+     "name": "Grand Fleet",
+     "wikidata": "Q644266",
+     "role": "deployed into line",
+     "show": false
+    }
+   ],
+   "features": {
+    "gf-route": {
+     "line": [
+      [
+       -3.076,
+       58.895
+      ],
+      [
+       -1.8683,
+       58.6744
+      ],
+      [
+       -0.6762,
+       58.4427
+      ],
+      [
+       0.5,
+       58.2
+      ],
+      [
+       1.6469,
+       57.9935
+      ],
+      [
+       2.7804,
+       57.7767
+      ],
+      [
+       3.9,
+       57.55
+      ],
+      [
+       5.45,
+       57.3
+      ],
+      [
+       5.75,
+       57.15
+      ]
+     ]
+    },
+    "bcf-route": {
+     "line": [
+      [
+       -3.42,
+       56.03
+      ],
+      [
+       -2.2854,
+       56.1305
+      ],
+      [
+       -1.1452,
+       56.2205
+      ],
+      [
+       0.0,
+       56.3
+      ],
+      [
+       1.39,
+       56.449
+      ],
+      [
+       2.7903,
+       56.5824
+      ],
+      [
+       4.2,
+       56.7
+      ],
+      [
+       5.55,
+       56.92
+      ],
+      [
+       6.0,
+       56.63
+      ],
+      [
+       5.95,
+       57.02
+      ],
+      [
+       6.2,
+       57.1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "crossing-t",
+   "title": "Windy Corner and the crossing of the T",
+   "time": "31 May, 18:19-18:35",
+   "narrative": "Where the British forces merged, light cruisers and destroyers crossed each other's courses in what became known as Windy Corner. The armoured cruiser Defence, closing on the crippled Wiesbaden, blundered into German fire and blew up with all 903 hands. Warspite, her steering jammed, circled under fire and took thirteen hits, drawing the German guns away from the damaged Warrior. At 18:30 Invincible, flagship of Rear-Admiral Hood, was sunk by Lutzow and Derfflinger in about ninety seconds, with six survivors. The same minutes found Scheer facing the whole British line, and at 18:33 he ordered a 180-degree turn away.",
+   "positions": {
+    "hsf": {
+     "at": [
+      6.02,
+      56.86
+     ]
+    },
+    "shg": {
+     "at": [
+      6.05,
+      56.97
+     ]
+    },
+    "gf": {
+     "at": [
+      5.98,
+      57.06
+     ]
+    },
+    "bcf": {
+     "at": [
+      6.35,
+      57.05
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hsf",
+     "type": "sail",
+     "path": [
+      [
+       6.05,
+       56.78
+      ],
+      [
+       6.02,
+       56.86
+      ]
+     ]
+    },
+    {
+     "unit": "shg",
+     "type": "sail",
+     "path": [
+      [
+       6.08,
+       56.93
+      ],
+      [
+       6.05,
+       56.97
+      ]
+     ]
+    },
+    {
+     "unit": "gf",
+     "type": "sail",
+     "path": [
+      [
+       5.75,
+       57.15
+      ],
+      [
+       5.98,
+       57.06
+      ]
+     ]
+    },
+    {
+     "unit": "bcf",
+     "type": "sail",
+     "path": [
+      [
+       6.2,
+       57.1
+      ],
+      [
+       6.35,
+       57.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 5,
+    "day": 31
+   },
+   "camera": {
+    "center": [
+     6.0,
+     57.0
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Reinhard Scheer",
+     "wikidata": "Q57612",
+     "role": "ordered the battle turn"
+    },
+    {
+     "name": "High Seas Fleet",
+     "wikidata": "Q275599",
+     "role": "turned away under fire",
+     "show": false
+    }
+   ],
+   "features": {
+    "defence": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "invincible": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "death-ride",
+   "title": "The second turn and the death ride",
+   "time": "31 May, 19:05-20:35",
+   "narrative": "Scheer came back eastward and at about 19:15 found himself crossed again, this time under tighter fire. He turned away once more, sending his destroyers to attack and ordering the four remaining battlecruisers, with Hipper still on a torpedo boat, to charge at the British line. In this death ride every battlecruiser but Moltke was hit; from 19:05 to 19:30 the Germans took 37 heavy hits and gave two. Jellicoe turned his fleet away from the torpedo attacks, which cost him range and time, and the last capital-ship exchanges came after sunset, about 20:19 to 20:35.",
+   "positions": {
+    "hsf": {
+     "at": [
+      5.5,
+      56.72
+     ]
+    },
+    "shg": {
+     "at": [
+      5.6,
+      56.66
+     ]
+    },
+    "gf": {
+     "at": [
+      5.97,
+      56.68
+     ]
+    },
+    "bs5": {
+     "at": [
+      5.9,
+      56.75
+     ]
+    },
+    "bcf": {
+     "at": [
+      5.75,
+      56.55
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hsf",
+     "type": "sail",
+     "path": [
+      [
+       6.02,
+       56.86
+      ],
+      [
+       5.65,
+       56.85
+      ],
+      [
+       5.85,
+       56.8
+      ],
+      [
+       5.5,
+       56.72
+      ]
+     ]
+    },
+    {
+     "unit": "shg",
+     "type": "sail",
+     "path": [
+      [
+       6.05,
+       56.97
+      ],
+      [
+       5.6,
+       56.66
+      ]
+     ]
+    },
+    {
+     "unit": "gf",
+     "type": "sail",
+     "path": [
+      [
+       5.98,
+       57.06
+      ],
+      [
+       5.97,
+       56.68
+      ]
+     ]
+    },
+    {
+     "unit": "bs5",
+     "type": "sail",
+     "path": [
+      [
+       5.8,
+       57.0
+      ],
+      [
+       5.9,
+       56.75
+      ]
+     ]
+    },
+    {
+     "unit": "bcf",
+     "type": "sail",
+     "path": [
+      [
+       6.35,
+       57.05
+      ],
+      [
+       5.75,
+       56.55
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 5,
+    "day": 31
+   },
+   "camera": {
+    "center": [
+     5.8,
+     56.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Franz von Hipper",
+     "wikidata": "Q57587",
+     "role": "absent in a torpedo boat"
+    },
+    {
+     "name": "High Seas Fleet",
+     "wikidata": "Q275599",
+     "role": "broke off behind smoke",
+     "show": false
+    }
+   ],
+   "features": {
+    "hsf-route": {
+     "line": [
+      [
+       8.106,
+       53.529
+      ],
+      [
+       7.7,
+       54.2
+      ],
+      [
+       7.3054,
+       54.7507
+      ],
+      [
+       6.9,
+       55.3
+      ],
+      [
+       6.45,
+       55.95
+      ],
+      [
+       6.18,
+       56.52
+      ],
+      [
+       6.02,
+       56.86
+      ],
+      [
+       5.5,
+       56.72
+      ]
+     ]
+    },
+    "gf-route": {
+     "line": [
+      [
+       -3.076,
+       58.895
+      ],
+      [
+       -1.8683,
+       58.6744
+      ],
+      [
+       -0.6762,
+       58.4427
+      ],
+      [
+       0.5,
+       58.2
+      ],
+      [
+       1.6469,
+       57.9935
+      ],
+      [
+       2.7804,
+       57.7767
+      ],
+      [
+       3.9,
+       57.55
+      ],
+      [
+       5.45,
+       57.3
+      ],
+      [
+       5.75,
+       57.15
+      ],
+      [
+       5.97,
+       56.68
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "night",
+   "title": "The night action",
+   "time": "31 May, 21:00 - 1 June, 03:10",
+   "narrative": "Doubting his fleet's night fighting, Jellicoe at 21:00 steered south to bar Scheer's route home and wait for daylight. Scheer instead crossed behind the British fleet and made for Horns Reef. At 22:23 the light cruiser Frauenlob, torpedoed by Southampton, went down. From 23:20 British destroyers attacked in a series of chaotic clashes at very short range and lost five of their number, but torpedoed the light cruiser Rostock and the pre-dreadnought Pommern, which blew up with all 839 men at 03:10. Most contacts were never reported to Jellicoe, who took the gunfire astern for destroyer skirmishes.",
+   "positions": {
+    "hsf": {
+     "at": [
+      6.616,
+      55.737
+     ]
+    },
+    "shg": {
+     "at": [
+      6.75,
+      55.68
+     ]
+    },
+    "gf": {
+     "at": [
+      6.15,
+      55.4
+     ]
+    },
+    "bcf": {
+     "at": [
+      5.75,
+      55.45
+     ]
+    },
+    "bs5": {
+     "at": [
+      6.1,
+      55.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hsf",
+     "type": "sail",
+     "path": [
+      [
+       5.5,
+       56.72
+      ],
+      [
+       5.9,
+       56.35
+      ],
+      [
+       6.616,
+       55.737
+      ]
+     ]
+    },
+    {
+     "unit": "shg",
+     "type": "sail",
+     "path": [
+      [
+       5.6,
+       56.66
+      ],
+      [
+       5.95,
+       56.4
+      ],
+      [
+       6.75,
+       55.68
+      ]
+     ]
+    },
+    {
+     "unit": "gf",
+     "type": "sail",
+     "path": [
+      [
+       5.97,
+       56.68
+      ],
+      [
+       5.9,
+       56.2
+      ],
+      [
+       6.15,
+       55.4
+      ]
+     ]
+    },
+    {
+     "unit": "bcf",
+     "type": "sail",
+     "path": [
+      [
+       5.75,
+       56.55
+      ],
+      [
+       5.65,
+       56.2
+      ],
+      [
+       5.75,
+       55.45
+      ]
+     ]
+    },
+    {
+     "unit": "bs5",
+     "type": "sail",
+     "path": [
+      [
+       5.9,
+       56.75
+      ],
+      [
+       5.85,
+       56.3
+      ],
+      [
+       6.1,
+       55.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 5,
+    "day": 31,
+    "end": {
+     "year": 1916,
+     "month": 6,
+     "day": 1
+    }
+   },
+   "camera": {
+    "center": [
+     6.1,
+     56.05
+    ],
+    "zoom": 5.9
+   },
+   "entities": [
+    {
+     "name": "John Jellicoe",
+     "wikidata": "Q335028",
+     "role": "held south, avoided a night fight"
+    },
+    {
+     "name": "High Seas Fleet",
+     "wikidata": "Q275599",
+     "role": "slipped astern of the Grand Fleet",
+     "show": false
+    }
+   ],
+   "features": {
+    "pommern": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "hsf-route": {
+     "line": [
+      [
+       8.106,
+       53.529
+      ],
+      [
+       7.7,
+       54.2
+      ],
+      [
+       7.3054,
+       54.7507
+      ],
+      [
+       6.9,
+       55.3
+      ],
+      [
+       6.45,
+       55.95
+      ],
+      [
+       6.18,
+       56.52
+      ],
+      [
+       6.02,
+       56.86
+      ],
+      [
+       5.5,
+       56.72
+      ],
+      [
+       6.0652,
+       56.2298
+      ],
+      [
+       6.616,
+       55.737
+      ]
+     ]
+    },
+    "gf-route": {
+     "line": [
+      [
+       -3.076,
+       58.895
+      ],
+      [
+       -1.8683,
+       58.6744
+      ],
+      [
+       -0.6762,
+       58.4427
+      ],
+      [
+       0.5,
+       58.2
+      ],
+      [
+       1.6469,
+       57.9935
+      ],
+      [
+       2.7804,
+       57.7767
+      ],
+      [
+       3.9,
+       57.55
+      ],
+      [
+       5.45,
+       57.3
+      ],
+      [
+       5.75,
+       57.15
+      ],
+      [
+       5.97,
+       56.68
+      ],
+      [
+       5.9,
+       56.2
+      ],
+      [
+       6.15,
+       55.4
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "dawn",
+   "title": "Dawn at Horns Reef",
+   "time": "1 June, 04:15-05:20",
+   "narrative": "By dawn Scheer's fleet had passed astern of the British and was heading home by way of Horns Reef, off the Danish coast. Jellicoe learned where Scheer was only at 04:15, when the German fleet was too far away to catch, and it was clear that the battle could not be resumed. The badly hit Lutzow had been sunk by a German torpedo at 01:45 after her crew of 1,150 was taken off, and the cruiser Elbing, rammed by mistake by the dreadnought Posen in the night, had been abandoned. At 05:20 the battleship Ostfriesland struck a British mine but reached port.",
+   "positions": {
+    "hsf": {
+     "at": [
+      7.5,
+      55.5
+     ]
+    },
+    "shg": {
+     "at": [
+      7.45,
+      55.42
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hsf",
+     "type": "sail",
+     "path": [
+      [
+       6.616,
+       55.737
+      ],
+      [
+       7.5,
+       55.5
+      ]
+     ]
+    },
+    {
+     "unit": "shg",
+     "type": "sail",
+     "path": [
+      [
+       6.75,
+       55.68
+      ],
+      [
+       7.45,
+       55.42
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 6,
+    "day": 1
+   },
+   "camera": {
+    "center": [
+     6.7,
+     55.65
+    ],
+    "zoom": 5.9
+   },
+   "entities": [
+    {
+     "name": "High Seas Fleet",
+     "wikidata": "Q275599",
+     "role": "headed home by Horns Reef",
+     "show": false
+    },
+    {
+     "name": "Grand Fleet",
+     "wikidata": "Q644266",
+     "role": "too far off to catch Scheer",
+     "show": false
+    }
+   ],
+   "features": {
+    "hsf-route": {
+     "line": [
+      [
+       8.106,
+       53.529
+      ],
+      [
+       7.7,
+       54.2
+      ],
+      [
+       7.3054,
+       54.7507
+      ],
+      [
+       6.9,
+       55.3
+      ],
+      [
+       6.45,
+       55.95
+      ],
+      [
+       6.18,
+       56.52
+      ],
+      [
+       6.02,
+       56.86
+      ],
+      [
+       5.5,
+       56.72
+      ],
+      [
+       6.0652,
+       56.2298
+      ],
+      [
+       6.616,
+       55.737
+      ],
+      [
+       7.5,
+       55.5
+      ]
+     ]
+    },
+    "horns": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "home",
+   "title": "Both fleets go home",
+   "time": "1-2 June 1916",
+   "narrative": "The German ships made their way home; Seydlitz, very nearly sinking, ran aground on the evening of 1 June and did not anchor until 07:30 on 2 June. The British ships returned to port, while the sinking armoured cruiser Warrior, towed through the night by Engadine, was abandoned at 08:25 on 1 June. At midday on 2 June Germany announced a victory, withholding the loss of Lutzow, Elbing and Rostock; the Admiralty's bare statement of losses followed at 19:00, and the next day British newspapers reported a German victory. The British had lost more ships and men, but they still held the North Sea and the blockade of Germany stood.",
+   "positions": {
+    "hsf": {
+     "at": [
+      8.0,
+      53.75
+     ]
+    },
+    "shg": {
+     "at": [
+      8.05,
+      53.7
+     ]
+    },
+    "gf": {
+     "at": [
+      -3.076,
+      58.895
+     ]
+    },
+    "bcf": {
+     "at": [
+      -3.27,
+      56.03
+     ]
+    },
+    "bs5": {
+     "at": [
+      -3.12,
+      55.980000000000004
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hsf",
+     "type": "sail",
+     "path": [
+      [
+       7.5,
+       55.5
+      ],
+      [
+       7.0,
+       54.6
+      ],
+      [
+       7.7,
+       54.0
+      ],
+      [
+       8.0,
+       53.75
+      ]
+     ]
+    },
+    {
+     "unit": "shg",
+     "type": "sail",
+     "path": [
+      [
+       7.45,
+       55.42
+      ],
+      [
+       7.0,
+       54.6
+      ],
+      [
+       7.7,
+       54.0
+      ],
+      [
+       8.05,
+       53.7
+      ]
+     ]
+    },
+    {
+     "unit": "gf",
+     "type": "sail",
+     "path": [
+      [
+       6.15,
+       55.4
+      ],
+      [
+       3.0,
+       57.4
+      ],
+      [
+       0.5,
+       58.3
+      ],
+      [
+       -3.076,
+       58.895
+      ]
+     ]
+    },
+    {
+     "unit": "bcf",
+     "type": "sail",
+     "path": [
+      [
+       5.75,
+       55.45
+      ],
+      [
+       3.5,
+       56.3
+      ],
+      [
+       0.0,
+       56.3
+      ],
+      [
+       -3.27,
+       56.03
+      ]
+     ]
+    },
+    {
+     "unit": "bs5",
+     "type": "sail",
+     "path": [
+      [
+       6.1,
+       55.6
+      ],
+      [
+       3.5,
+       56.3
+      ],
+      [
+       0.0,
+       56.3
+      ],
+      [
+       -3.12,
+       55.98
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 6,
+    "day": 1,
+    "end": {
+     "year": 1916,
+     "month": 6,
+     "day": 2
+    }
+   },
+   "camera": {
+    "center": [
+     2.5,
+     56.8
+    ],
+    "zoom": 4.5
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "proclaimed a victory",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "kept command of the sea",
+     "show": true
+    }
+   ],
+   "features": {
+    "hsf-route": {
+     "line": [
+      [
+       8.106,
+       53.529
+      ],
+      [
+       7.7,
+       54.2
+      ],
+      [
+       7.3054,
+       54.7507
+      ],
+      [
+       6.9,
+       55.3
+      ],
+      [
+       6.45,
+       55.95
+      ],
+      [
+       6.18,
+       56.52
+      ],
+      [
+       6.02,
+       56.86
+      ],
+      [
+       5.5,
+       56.72
+      ],
+      [
+       6.0652,
+       56.2298
+      ],
+      [
+       6.616,
+       55.737
+      ],
+      [
+       7.5,
+       55.5
+      ],
+      [
+       7.2472,
+       55.0503
+      ],
+      [
+       7.0,
+       54.6
+      ],
+      [
+       7.7,
+       54.0
+      ],
+      [
+       8.0,
+       53.75
+      ]
+     ]
+    },
+    "gf-route": {
+     "line": [
+      [
+       -3.076,
+       58.895
+      ],
+      [
+       -1.8683,
+       58.6744
+      ],
+      [
+       -0.6762,
+       58.4427
+      ],
+      [
+       0.5,
+       58.2
+      ],
+      [
+       1.6469,
+       57.9935
+      ],
+      [
+       2.7804,
+       57.7767
+      ],
+      [
+       3.9,
+       57.55
+      ],
+      [
+       5.45,
+       57.3
+      ],
+      [
+       5.75,
+       57.15
+      ],
+      [
+       5.97,
+       56.68
+      ],
+      [
+       5.9,
+       56.2
+      ],
+      [
+       6.15,
+       55.4
+      ],
+      [
+       5.1365,
+       56.0754
+      ],
+      [
+       4.0871,
+       56.7423
+      ],
+      [
+       3.0,
+       57.4
+      ],
+      [
+       1.7656,
+       57.8561
+      ],
+      [
+       0.5,
+       58.3
+      ],
+      [
+       -0.6784,
+       58.5093
+      ],
+      [
+       -1.8706,
+       58.7077
+      ],
+      [
+       -3.076,
+       58.895
+      ]
+     ]
+    },
+    "bcf-route": {
+     "line": [
+      [
+       -3.42,
+       56.03
+      ],
+      [
+       -2.2854,
+       56.1305
+      ],
+      [
+       -1.1452,
+       56.2205
+      ],
+      [
+       0.0,
+       56.3
+      ],
+      [
+       1.39,
+       56.449
+      ],
+      [
+       2.7903,
+       56.5824
+      ],
+      [
+       4.2,
+       56.7
+      ],
+      [
+       5.55,
+       56.92
+      ],
+      [
+       6.0,
+       56.63
+      ],
+      [
+       5.95,
+       57.02
+      ],
+      [
+       6.2,
+       57.1
+      ],
+      [
+       5.9701,
+       56.2752
+      ],
+      [
+       5.75,
+       55.45
+      ],
+      [
+       4.6373,
+       55.8801
+      ],
+      [
+       3.5,
+       56.3
+      ],
+      [
+       2.3334,
+       56.311
+      ],
+      [
+       1.1666,
+       56.311
+      ],
+      [
+       0.0,
+       56.3
+      ],
+      [
+       -1.1452,
+       56.2205
+      ],
+      [
+       -2.2854,
+       56.1305
+      ],
+      [
+       -3.42,
+       56.03
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "reckoning",
+   "title": "The reckoning",
+   "time": "June 1916",
+   "narrative": "Britain lost three battlecruisers, three armoured cruisers and eight destroyers, 6,094 dead; Germany lost one battlecruiser, one pre-dreadnought, four light cruisers and five torpedo boats, 2,551 dead. Some historians accept the German claim of victory on the losses inflicted; others see a British strategic success, since the German fleet went back to harbour and the blockade held. The High Seas Fleet made only three more brief sorties into the North Sea, and Germany turned back to unrestricted submarine warfare. On 5 June the cruiser Hampshire, taking Lord Kitchener to Russia, struck a mine laid west of Orkney by U-75, one of the Jutland plan's submarines.",
+   "date": {
+    "year": 1916,
+    "month": 6,
+    "day": 1,
+    "end": {
+     "year": 1916,
+     "month": 6,
+     "day": 5
+    }
+   },
+   "camera": {
+    "center": [
+     2.0,
+     57.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Horatio Herbert Kitchener",
+     "wikidata": "Q216129",
+     "role": "died when Hampshire struck a mine"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "held the blockade",
+     "show": true
+    },
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "avoided another fleet battle",
+     "show": true
+    }
+   ],
+   "features": {
+    "kitchener": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

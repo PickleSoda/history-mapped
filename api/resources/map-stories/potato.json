@@ -1,0 +1,4005 @@
+{
+ "schema": 3,
+ "slug": "potato",
+ "kind": "diffusion",
+ "entity": {
+  "name": "potato",
+  "wikidata": "Q10998"
+ },
+ "title": "The potato from the Andes to Spain, Europe, India and China, 1530-2000",
+ "date_label": "1530-2000",
+ "year": 1530,
+ "period": {
+  "start": {
+   "year": 1530
+  },
+  "end": {
+   "year": 1999,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   0.0,
+   30.0
+  ],
+  "zoom": 1.9
+ },
+ "intro": "The potato was domesticated in the high Andes around Lake Titicaca, perhaps 7,000 to 10,000 years ago, and for millennia was an American crop. After the Spanish conquest of the Inca Empire began in 1532, it crossed the Atlantic in the second half of the 16th century and spread slowly through Europe, becoming an important staple after 1750. This story follows it from Lima to the Canaries and Spain, across Europe, into late Ming China and to India, to France under Parmentier and to colonies and ports around the world, and to the blight of 1845 behind Ireland's Great Famine. It ends in the 1990s, when China had moved to the forefront of world production.",
+ "outcome": "An Andean crop became a global staple, responsible by one conservative estimate for a quarter of the growth in Old World population and urbanization between 1700 and 1900, and its narrow genetic stock left it open to the blight behind Ireland's Great Famine.",
+ "uncertainty": "The sources date the first European crops only roughly and partly by reconstruction (the Canaries around 1562, Spain around 1570, the British Isles 1588-1593) and name no ship or first Spanish port, so the Atlantic route, the spread areas and the arrows through Europe are reconstructions. The Chinese areas are loose guides: for the arrival the sources say only 'late Ming'. The India area follows the regions the sources name, not mapped fields. The Potato article reports DNA analysis tracing more than 99% of current varieties to a subspecies of the lowlands of south-central Chile, beside the single origin in southern Peru and Bolivia; the story follows the Titicaca account without choosing between them.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Potato growing (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Late blight",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Potato — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Potato",
+   "kind": "web"
+  },
+  {
+   "title": "History of the potato — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_the_potato",
+   "kind": "web"
+  },
+  {
+   "title": "Great Famine (Ireland) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+   "kind": "web"
+  },
+  {
+   "title": "Potato production in China — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Potato_production_in_China",
+   "kind": "web"
+  },
+  {
+   "title": "Antoine-Augustin Parmentier — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Antoine-Augustin_Parmentier",
+   "kind": "web"
+  },
+  {
+   "title": "Spanish conquest of the Inca Empire — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Lima — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lima",
+   "kind": "web"
+  },
+  {
+   "title": "Columbian exchange — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Columbian_exchange",
+   "kind": "web"
+  },
+  {
+   "title": "Seville — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Seville",
+   "kind": "web"
+  },
+  {
+   "title": "Ming dynasty — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ming_dynasty",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "p",
+   "name": "The potato's spread",
+   "color": "#b45309"
+  }
+ ],
+ "units": [
+  {
+   "id": "ships",
+   "side": "p",
+   "kind": "fleet",
+   "label": "Ships carrying the tuber"
+  },
+  {
+   "id": "carriers",
+   "side": "p",
+   "kind": "caravan",
+   "label": "Tubers moving overland"
+  }
+ ],
+ "features": [
+  {
+   "id": "panama",
+   "kind": "port",
+   "label": "Panama City",
+   "at": [
+    -79.52,
+    8.98
+   ],
+   "active": false,
+   "entity": {
+    "name": "Panama City"
+   }
+  },
+  {
+   "id": "havana",
+   "kind": "port",
+   "label": "Havana",
+   "at": [
+    -82.37,
+    23.14
+   ],
+   "active": false,
+   "entity": {
+    "name": "Havana"
+   }
+  },
+  {
+   "id": "cartagena",
+   "kind": "port",
+   "label": "Cartagena",
+   "at": [
+    -75.55,
+    10.4
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cartagena"
+   }
+  },
+  {
+   "id": "quito",
+   "kind": "city",
+   "label": "Quito",
+   "at": [
+    -78.5,
+    -0.22
+   ],
+   "active": false,
+   "entity": {
+    "name": "Quito"
+   }
+  },
+  {
+   "id": "cadiz",
+   "kind": "port",
+   "label": "Cádiz",
+   "at": [
+    -6.3,
+    36.53
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cádiz"
+   }
+  },
+  {
+   "id": "laspalmas",
+   "kind": "port",
+   "label": "Las Palmas",
+   "at": [
+    -15.43,
+    28.13
+   ],
+   "active": false,
+   "entity": {
+    "name": "Las Palmas de Gran Canaria"
+   }
+  },
+  {
+   "id": "lima",
+   "kind": "city",
+   "label": "Lima",
+   "at": [
+    -77.031,
+    -12.046
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lima",
+    "wikidata": "Q2868"
+   }
+  },
+  {
+   "id": "titicaca",
+   "kind": "site",
+   "label": "Lake Titicaca basin, domestication",
+   "at": [
+    -69.376,
+    -15.76
+   ],
+   "entity": {
+    "name": "Lake Titicaca"
+   },
+   "active": false
+  },
+  {
+   "id": "ancon",
+   "kind": "site",
+   "label": "Ancón, tuber remains c. 2500 BC",
+   "at": [
+    -77.166,
+    -11.768
+   ],
+   "entity": {
+    "name": "Ancón",
+    "wikidata": "Q17620988"
+   },
+   "active": false
+  },
+  {
+   "id": "seville",
+   "kind": "port",
+   "label": "Seville",
+   "at": [
+    -5.995,
+    37.389
+   ],
+   "active": false,
+   "entity": {
+    "name": "Seville"
+   }
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.348,
+    48.854
+   ],
+   "active": false,
+   "entity": {
+    "name": "Paris"
+   }
+  },
+  {
+   "id": "berlin",
+   "kind": "city",
+   "label": "Berlin",
+   "at": [
+    13.395,
+    52.517
+   ],
+   "active": false,
+   "entity": {
+    "name": "Berlin",
+    "wikidata": "Q64"
+   }
+  },
+  {
+   "id": "dublin",
+   "kind": "city",
+   "label": "Dublin",
+   "at": [
+    -6.261,
+    53.349
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dublin"
+   }
+  },
+  {
+   "id": "cork",
+   "kind": "port",
+   "label": "Cork",
+   "at": [
+    -8.473,
+    51.899
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cork"
+   }
+  },
+  {
+   "id": "derry",
+   "kind": "port",
+   "label": "Derry",
+   "at": [
+    -7.309,
+    54.997
+   ],
+   "active": false,
+   "entity": {
+    "name": "Derry"
+   }
+  },
+  {
+   "id": "newhampshire",
+   "kind": "site",
+   "label": "New Hampshire, first certain crop 1719",
+   "at": [
+    -71.5,
+    43.2
+   ],
+   "entity": {
+    "name": "New Hampshire"
+   },
+   "active": false
+  },
+  {
+   "id": "fortross",
+   "kind": "site",
+   "label": "Fort Ross, first western crop 1812",
+   "at": [
+    -123.243,
+    38.514
+   ],
+   "entity": {
+    "name": "Fort Ross"
+   },
+   "active": false
+  },
+  {
+   "id": "beijing",
+   "kind": "city",
+   "label": "Beijing",
+   "at": [
+    116.391,
+    39.906
+   ],
+   "active": false,
+   "entity": {
+    "name": "Beijing"
+   }
+  },
+  {
+   "id": "antwerp",
+   "kind": "city",
+   "label": "Antwerp",
+   "at": [
+    4.4,
+    51.221
+   ],
+   "active": false,
+   "entity": {
+    "name": "Antwerp"
+   }
+  },
+  {
+   "id": "surat",
+   "kind": "port",
+   "label": "Surat",
+   "at": [
+    72.83,
+    21.17
+   ],
+   "active": false,
+   "entity": {
+    "name": "Surat"
+   }
+  },
+  {
+   "id": "ajmer",
+   "kind": "city",
+   "label": "Ajmer",
+   "at": [
+    74.64,
+    26.45
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ajmer"
+   }
+  },
+  {
+   "id": "kolkata",
+   "kind": "city",
+   "label": "Kolkata",
+   "at": [
+    88.364,
+    22.573
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kolkata"
+   }
+  },
+  {
+   "id": "voyage",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Atlantic crossing to Spain (reconstructed)",
+   "line": [
+    [
+     -77.15,
+     -12.05
+    ],
+    [
+     -82.0,
+     5.0
+    ],
+    [
+     -80.0,
+     9.0
+    ],
+    [
+     -75.0,
+     15.0
+    ],
+    [
+     -65.0,
+     22.0
+    ],
+    [
+     -45.0,
+     33.0
+    ],
+    [
+     -20.0,
+     37.5
+    ],
+    [
+     -9.0,
+     36.5
+    ],
+    [
+     -5.995,
+     37.389
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routeeu",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Spread across Europe (reconstructed)",
+   "line": [
+    [
+     -5.995,
+     37.389
+    ],
+    [
+     -5.7745,
+     37.6938
+    ],
+    [
+     -5.5522,
+     37.9981
+    ],
+    [
+     -5.328,
+     38.302
+    ],
+    [
+     -5.1019,
+     38.6055
+    ],
+    [
+     -4.8739,
+     38.9086
+    ],
+    [
+     -4.644,
+     39.2112
+    ],
+    [
+     -4.4121,
+     39.5134
+    ],
+    [
+     -4.1781,
+     39.8151
+    ],
+    [
+     -3.9421,
+     40.1163
+    ],
+    [
+     -3.704,
+     40.417
+    ],
+    [
+     -3.4432,
+     40.6781
+    ],
+    [
+     -3.1803,
+     40.9386
+    ],
+    [
+     -2.9154,
+     41.1985
+    ],
+    [
+     -2.6484,
+     41.4578
+    ],
+    [
+     -2.3792,
+     41.7164
+    ],
+    [
+     -2.1078,
+     41.9744
+    ],
+    [
+     -1.8342,
+     42.2318
+    ],
+    [
+     -1.5584,
+     42.4886
+    ],
+    [
+     -1.2804,
+     42.7446
+    ],
+    [
+     -1.0,
+     43.0
+    ],
+    [
+     -0.8315,
+     43.3276
+    ],
+    [
+     -0.6612,
+     43.655
+    ],
+    [
+     -0.489,
+     43.9821
+    ],
+    [
+     -0.315,
+     44.309
+    ],
+    [
+     -0.1389,
+     44.6356
+    ],
+    [
+     0.0391,
+     44.9619
+    ],
+    [
+     0.2192,
+     45.288
+    ],
+    [
+     0.4013,
+     45.6137
+    ],
+    [
+     0.5856,
+     45.9392
+    ],
+    [
+     0.772,
+     46.2644
+    ],
+    [
+     0.9607,
+     46.5892
+    ],
+    [
+     1.1516,
+     46.9138
+    ],
+    [
+     1.3449,
+     47.238
+    ],
+    [
+     1.5405,
+     47.5619
+    ],
+    [
+     1.7386,
+     47.8854
+    ],
+    [
+     1.9392,
+     48.2086
+    ],
+    [
+     2.1423,
+     48.5315
+    ],
+    [
+     2.348,
+     48.854
+    ],
+    [
+     2.5937,
+     49.1518
+    ],
+    [
+     2.8423,
+     49.4491
+    ],
+    [
+     3.0939,
+     49.7458
+    ],
+    [
+     3.3487,
+     50.042
+    ],
+    [
+     3.6066,
+     50.3376
+    ],
+    [
+     3.8678,
+     50.6327
+    ],
+    [
+     4.1322,
+     50.9271
+    ],
+    [
+     4.4,
+     51.221
+    ],
+    [
+     4.9144,
+     51.1693
+    ],
+    [
+     5.4277,
+     51.1153
+    ],
+    [
+     5.9398,
+     51.0591
+    ],
+    [
+     6.4505,
+     51.0007
+    ],
+    [
+     6.96,
+     50.94
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "irish1719",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Derry to New Hampshire, 1719 (reconstructed)",
+   "line": [
+    [
+     -7.309,
+     54.997
+    ],
+    [
+     -30.0,
+     52.0
+    ],
+    [
+     -55.0,
+     46.0
+    ],
+    [
+     -71.5,
+     43.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "andes",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Andean homeland of the potato",
+   "area": [
+    [
+     -68.8721,
+     -14.7984
+    ],
+    [
+     -68.3146,
+     -15.4172
+    ],
+    [
+     -68.3677,
+     -16.2345
+    ],
+    [
+     -68.8075,
+     -16.6904
+    ],
+    [
+     -69.6554,
+     -16.8036
+    ],
+    [
+     -77.7399,
+     -12.8734
+    ],
+    [
+     -78.2351,
+     -12.0322
+    ],
+    [
+     -78.2073,
+     -11.4156
+    ],
+    [
+     -77.6602,
+     -10.8039
+    ],
+    [
+     -76.8341,
+     -10.7396
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "iberia",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Iberian first growing",
+   "area": [
+    [
+     -4.4144,
+     40.7411
+    ],
+    [
+     -3.9027,
+     41.0282
+    ],
+    [
+     -3.4191,
+     41.0083
+    ],
+    [
+     -2.9519,
+     40.681
+    ],
+    [
+     -2.9294,
+     40.1996
+    ],
+    [
+     -5.4007,
+     36.9743
+    ],
+    [
+     -5.7887,
+     36.7814
+    ],
+    [
+     -6.2448,
+     36.7919
+    ],
+    [
+     -6.7015,
+     37.1062
+    ],
+    [
+     -6.7482,
+     37.5865
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "europe",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Potato growing in Europe",
+   "area": [
+    [
+     [
+      -5.4095,
+      36.7284
+     ],
+     [
+      -5.9752,
+      36.5798
+     ],
+     [
+      -6.3687,
+      36.6366
+     ],
+     [
+      -6.8349,
+      36.9343
+     ],
+     [
+      -9.6905,
+      41.8632
+     ],
+     [
+      -9.7252,
+      42.4845
+     ],
+     [
+      -9.3363,
+      42.8596
+     ],
+     [
+      -8.9412,
+      42.9894
+     ],
+     [
+      -1.7621,
+      43.9219
+     ],
+     [
+      1.2127,
+      49.1712
+     ],
+     [
+      3.2704,
+      51.6191
+     ],
+     [
+      3.8331,
+      51.9497
+     ],
+     [
+      4.3409,
+      52.0296
+     ],
+     [
+      7.6495,
+      51.6249
+     ],
+     [
+      8.2003,
+      51.1563
+     ],
+     [
+      10.3112,
+      45.6552
+     ],
+     [
+      10.1711,
+      45.0381
+     ],
+     [
+      9.4561,
+      44.6729
+     ],
+     [
+      -0.3055,
+      42.5115
+     ]
+    ],
+    [
+     [
+      0.8365,
+      51.1144
+     ],
+     [
+      0.5376,
+      50.9208
+     ],
+     [
+      -0.064,
+      50.789
+     ],
+     [
+      -8.7065,
+      51.1945
+     ],
+     [
+      -9.1017,
+      51.2948
+     ],
+     [
+      -9.5243,
+      51.5926
+     ],
+     [
+      -10.2414,
+      53.376
+     ],
+     [
+      -9.922,
+      53.7688
+     ],
+     [
+      -9.272,
+      53.9771
+     ],
+     [
+      -2.1931,
+      54.4788
+     ],
+     [
+      -1.582,
+      54.1995
+     ],
+     [
+      0.858,
+      51.8861
+     ],
+     [
+      1.0276,
+      51.4981
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "francezone",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "French campaign area",
+   "area": [
+    [
+     -0.7675,
+     46.4534
+    ],
+    [
+     -1.7453,
+     46.3166
+    ],
+    [
+     -2.4184,
+     46.556
+    ],
+    [
+     -2.8233,
+     47.186
+    ],
+    [
+     -2.4538,
+     47.8274
+    ],
+    [
+     1.8719,
+     49.6979
+    ],
+    [
+     2.678,
+     49.7271
+    ],
+    [
+     3.3675,
+     49.4575
+    ],
+    [
+     3.7123,
+     48.8074
+    ],
+    [
+     3.26,
+     48.1879
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "chinazone",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Potato growing in China",
+   "area": [
+    [
+     112.5748,
+     37.093
+    ],
+    [
+     111.9878,
+     37.1999
+    ],
+    [
+     111.5765,
+     37.5513
+    ],
+    [
+     111.4859,
+     38.0258
+    ],
+    [
+     111.6276,
+     38.3287
+    ],
+    [
+     115.8217,
+     40.5888
+    ],
+    [
+     116.2331,
+     40.7063
+    ],
+    [
+     116.8778,
+     40.6251
+    ],
+    [
+     118.1321,
+     39.4976
+    ],
+    [
+     118.1906,
+     38.8799
+    ],
+    [
+     117.674,
+     38.41
+    ],
+    [
+     114.7801,
+     37.2216
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "indiazone",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Potato growing in India",
+   "area": [
+    [
+     89.5315,
+     22.5906
+    ],
+    [
+     89.347,
+     21.9925
+    ],
+    [
+     88.839,
+     21.5877
+    ],
+    [
+     88.1758,
+     21.5089
+    ],
+    [
+     87.5738,
+     21.7819
+    ],
+    [
+     76.4058,
+     30.2481
+    ],
+    [
+     75.9189,
+     30.9859
+    ],
+    [
+     76.0606,
+     31.6169
+    ],
+    [
+     76.6034,
+     32.0642
+    ],
+    [
+     77.6031,
+     32.1108
+    ],
+    [
+     88.976,
+     27.912
+    ],
+    [
+     89.2824,
+     27.6225
+    ],
+    [
+     89.4716,
+     27.0564
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "irish",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Blight in Ireland",
+   "area": [
+    [
+     -7.8276,
+     51.5367
+    ],
+    [
+     -8.2592,
+     51.376
+    ],
+    [
+     -8.9146,
+     51.4341
+    ],
+    [
+     -9.3177,
+     51.7625
+    ],
+    [
+     -9.2297,
+     52.1718
+    ],
+    [
+     -6.7857,
+     53.7895
+    ],
+    [
+     -6.282,
+     53.8884
+    ],
+    [
+     -5.7709,
+     53.8034
+    ],
+    [
+     -5.3764,
+     53.4632
+    ],
+    [
+     -5.5033,
+     53.0572
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "scots",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Blight in the Highlands",
+   "area": [
+    [
+     -6.7109,
+     56.9369
+    ],
+    [
+     -7.1009,
+     57.1675
+    ],
+    [
+     -7.1924,
+     57.4768
+    ],
+    [
+     -6.9476,
+     57.7613
+    ],
+    [
+     -6.247,
+     57.939
+    ],
+    [
+     -5.6761,
+     57.861
+    ],
+    [
+     -4.4668,
+     57.4559
+    ],
+    [
+     -4.0906,
+     57.2174
+    ],
+    [
+     -4.0093,
+     57.0115
+    ],
+    [
+     -4.2868,
+     56.6275
+    ],
+    [
+     -4.972,
+     56.4606
+    ],
+    [
+     -5.5202,
+     56.5419
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  }
+ ],
+ "steps": [
+  {
+   "id": "andes",
+   "title": "Tubers of the high Andes",
+   "time": "About 1530",
+   "narrative": "Long before any ship crossed the Atlantic, farmers around Lake Titicaca, in what is now southern Peru and north-western Bolivia, had domesticated the potato from a wild species, about 7,000 to 10,000 years ago. The oldest tuber remains confirmed by archaeologists come from Ancón on the central Peruvian coast, about 2500 BC. In the 1530s the cultivated crop belonged to the Andes and to the Chiloé Archipelago of southern Chile, home of the form most widely grown today. The Incas still ate it commonly, though maize had gained ground on it.",
+   "notes": [
+    {
+     "at": [
+      -67.974328,
+      -18.008301
+     ],
+     "text": "Domesticated 7,000-10,000 years ago",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1530,
+    "end": {
+     "year": 1532,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -74.0,
+     -14.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Potato",
+     "wikidata": "Q10998",
+     "role": "the crop",
+     "show": false
+    },
+    {
+     "name": "Tawantinsuyu",
+     "wikidata": "Q28573",
+     "role": "Andean state of the day",
+     "show": true
+    }
+   ],
+   "features": {
+    "andes": {
+     "active": true,
+     "state": "founded",
+     "area": [
+      [
+       -68.8721,
+       -14.7984
+      ],
+      [
+       -68.3146,
+       -15.4172
+      ],
+      [
+       -68.3677,
+       -16.2345
+      ],
+      [
+       -68.8075,
+       -16.6904
+      ],
+      [
+       -69.6554,
+       -16.8036
+      ],
+      [
+       -77.7399,
+       -12.8734
+      ],
+      [
+       -78.2351,
+       -12.0322
+      ],
+      [
+       -78.2073,
+       -11.4156
+      ],
+      [
+       -77.6602,
+       -10.8039
+      ],
+      [
+       -76.8341,
+       -10.7396
+      ]
+     ]
+    },
+    "titicaca": {
+     "active": true
+    },
+    "ancon": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "conquest",
+   "title": "The conquest opens the road",
+   "time": "1532-1537",
+   "narrative": "In 1532, 168 Spanish soldiers under Francisco Pizarro and their Indigenous allies captured the Sapa Inca Atahualpa at Cajamarca, the first step in a conquest that took decades. In January 1535 Pizarro founded Lima in the Rímac valley as his capital, near a coast fit for a port and for the link with Spain. The potato was not what the Spaniards came for: conquistadors first met it in 1537, and it was mentioned that year in a military report on raiding an Inca village in a search for gold and silver. Historians call the transfer of plants, animals and diseases between the Americas and the Old World after Columbus the Columbian exchange; the potato was one of its crops.",
+   "notes": [
+    {
+     "at": [
+      -78.52,
+      -7.16
+     ],
+     "text": "Atahualpa captured at Cajamarca, 1532",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1532,
+    "end": {
+     "year": 1537,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -76.5,
+     -10.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "conqueror of the Andes",
+     "show": true
+    },
+    {
+     "name": "Potato",
+     "wikidata": "Q10998",
+     "role": "the crop",
+     "show": false
+    }
+   ],
+   "features": {
+    "andes": {
+     "state": "peak"
+    },
+    "lima": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "crossing",
+   "title": "Across the Atlantic to Spain",
+   "time": "Second half of the 16th century",
+   "narrative": "The Spanish brought the potato to Europe in the second half of the 16th century. Sailors bringing silver home from the Andes presumably carried tubers as food for the voyage, and historians think leftovers were planted ashore. One reconstruction puts it in the Canary Islands around 1562; a receipt dated 28 November 1567 records a delivery from Las Palmas to Antwerp. No source names a ship or the first port in Spain, so the line drawn from Callao across Panama and the Caribbean to Seville, then the only port licensed for the Americas trade, is a reconstruction. Only a few varieties came over.",
+   "positions": {
+    "ships": {
+     "at": [
+      -5.995,
+      37.389
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ships",
+     "type": "sail",
+     "path": [
+      [
+       -77.15,
+       -12.05
+      ],
+      [
+       -82.0,
+       5.0
+      ],
+      [
+       -80.0,
+       9.0
+      ],
+      [
+       -75.0,
+       15.0
+      ],
+      [
+       -65.0,
+       22.0
+      ],
+      [
+       -45.0,
+       33.0
+      ],
+      [
+       -20.0,
+       37.5
+      ],
+      [
+       -9.0,
+       36.5
+      ],
+      [
+       -5.995,
+       37.389
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1550,
+    "end": {
+     "year": 1600,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -45.0,
+     25.0
+    ],
+    "zoom": 2.7
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "carried the crop",
+     "show": true
+    },
+    {
+     "name": "Potato",
+     "wikidata": "Q10998",
+     "role": "the crop",
+     "show": false
+    }
+   ],
+   "features": {
+    "voyage": {
+     "active": true,
+     "line": [
+      [
+       -77.15,
+       -12.05
+      ],
+      [
+       -77.2502,
+       -11.7094
+      ],
+      [
+       -77.3501,
+       -11.3689
+      ],
+      [
+       -77.4497,
+       -11.0282
+      ],
+      [
+       -77.5492,
+       -10.6876
+      ],
+      [
+       -77.6484,
+       -10.3469
+      ],
+      [
+       -77.7474,
+       -10.0062
+      ],
+      [
+       -77.8462,
+       -9.6654
+      ],
+      [
+       -77.9448,
+       -9.3246
+      ],
+      [
+       -78.0432,
+       -8.9838
+      ],
+      [
+       -78.1414,
+       -8.643
+      ],
+      [
+       -78.2394,
+       -8.3022
+      ],
+      [
+       -78.3373,
+       -7.9613
+      ],
+      [
+       -78.435,
+       -7.6204
+      ],
+      [
+       -78.5326,
+       -7.2795
+      ],
+      [
+       -78.63,
+       -6.9385
+      ],
+      [
+       -78.7272,
+       -6.5975
+      ],
+      [
+       -78.8244,
+       -6.2566
+      ],
+      [
+       -78.9214,
+       -5.9156
+      ],
+      [
+       -79.0182,
+       -5.5745
+      ],
+      [
+       -79.115,
+       -5.2335
+      ],
+      [
+       -79.2117,
+       -4.8925
+      ],
+      [
+       -79.3082,
+       -4.5514
+      ],
+      [
+       -79.4047,
+       -4.2103
+      ],
+      [
+       -79.5011,
+       -3.8692
+      ],
+      [
+       -79.5974,
+       -3.5282
+      ],
+      [
+       -79.6936,
+       -3.187
+      ],
+      [
+       -79.7898,
+       -2.8459
+      ],
+      [
+       -79.8859,
+       -2.5048
+      ],
+      [
+       -79.982,
+       -2.1637
+      ],
+      [
+       -80.078,
+       -1.8225
+      ],
+      [
+       -80.174,
+       -1.4814
+      ],
+      [
+       -80.27,
+       -1.1402
+      ],
+      [
+       -80.3659,
+       -0.7991
+      ],
+      [
+       -80.4619,
+       -0.4579
+      ],
+      [
+       -80.5578,
+       -0.1168
+      ],
+      [
+       -80.6537,
+       0.2244
+      ],
+      [
+       -80.7496,
+       0.5655
+      ],
+      [
+       -80.8455,
+       0.9067
+      ],
+      [
+       -80.9415,
+       1.2478
+      ],
+      [
+       -81.0374,
+       1.589
+      ],
+      [
+       -81.1334,
+       1.9301
+      ],
+      [
+       -81.2295,
+       2.2712
+      ],
+      [
+       -81.3256,
+       2.6124
+      ],
+      [
+       -81.4217,
+       2.9535
+      ],
+      [
+       -81.5179,
+       3.2946
+      ],
+      [
+       -81.6142,
+       3.6357
+      ],
+      [
+       -81.7105,
+       3.9768
+      ],
+      [
+       -81.8069,
+       4.3179
+      ],
+      [
+       -81.9034,
+       4.6589
+      ],
+      [
+       -82.0,
+       5.0
+      ],
+      [
+       -81.8473,
+       5.308
+      ],
+      [
+       -81.6944,
+       5.6159
+      ],
+      [
+       -81.5413,
+       5.9238
+      ],
+      [
+       -81.3881,
+       6.2316
+      ],
+      [
+       -81.2347,
+       6.5394
+      ],
+      [
+       -81.0812,
+       6.8472
+      ],
+      [
+       -80.9274,
+       7.1549
+      ],
+      [
+       -80.7734,
+       7.4626
+      ],
+      [
+       -80.6192,
+       7.7702
+      ],
+      [
+       -80.4647,
+       8.0777
+      ],
+      [
+       -80.3101,
+       8.3852
+      ],
+      [
+       -80.1552,
+       8.6926
+      ],
+      [
+       -80.0,
+       9.0
+      ],
+      [
+       -79.7772,
+       9.2745
+      ],
+      [
+       -79.554,
+       9.5488
+      ],
+      [
+       -79.3305,
+       9.8231
+      ],
+      [
+       -79.1065,
+       10.0971
+      ],
+      [
+       -78.8823,
+       10.371
+      ],
+      [
+       -78.6576,
+       10.6448
+      ],
+      [
+       -78.4325,
+       10.9184
+      ],
+      [
+       -78.207,
+       11.1918
+      ],
+      [
+       -77.981,
+       11.4651
+      ],
+      [
+       -77.7547,
+       11.7382
+      ],
+      [
+       -77.5279,
+       12.0111
+      ],
+      [
+       -77.3006,
+       12.2838
+      ],
+      [
+       -77.0728,
+       12.5564
+      ],
+      [
+       -76.8446,
+       12.8287
+      ],
+      [
+       -76.6159,
+       13.1009
+      ],
+      [
+       -76.3867,
+       13.3728
+      ],
+      [
+       -76.1569,
+       13.6446
+      ],
+      [
+       -75.9266,
+       13.9161
+      ],
+      [
+       -75.6958,
+       14.1874
+      ],
+      [
+       -75.4644,
+       14.4585
+      ],
+      [
+       -75.2325,
+       14.7294
+      ],
+      [
+       -75.0,
+       15.0
+      ],
+      [
+       -74.7082,
+       15.2193
+      ],
+      [
+       -74.4159,
+       15.4382
+      ],
+      [
+       -74.1229,
+       15.6567
+      ],
+      [
+       -73.8293,
+       15.8748
+      ],
+      [
+       -73.5351,
+       16.0926
+      ],
+      [
+       -73.2402,
+       16.3099
+      ],
+      [
+       -72.9447,
+       16.5268
+      ],
+      [
+       -72.6484,
+       16.7433
+      ],
+      [
+       -72.3516,
+       16.9594
+      ],
+      [
+       -72.054,
+       17.175
+      ],
+      [
+       -71.7558,
+       17.3903
+      ],
+      [
+       -71.4568,
+       17.605
+      ],
+      [
+       -71.1571,
+       17.8193
+      ],
+      [
+       -70.8568,
+       18.0332
+      ],
+      [
+       -70.5556,
+       18.2466
+      ],
+      [
+       -70.2538,
+       18.4595
+      ],
+      [
+       -69.9512,
+       18.672
+      ],
+      [
+       -69.6478,
+       18.8839
+      ],
+      [
+       -69.3437,
+       19.0954
+      ],
+      [
+       -69.0388,
+       19.3064
+      ],
+      [
+       -68.7331,
+       19.5168
+      ],
+      [
+       -68.4266,
+       19.7268
+      ],
+      [
+       -68.1193,
+       19.9362
+      ],
+      [
+       -67.8112,
+       20.1451
+      ],
+      [
+       -67.5023,
+       20.3534
+      ],
+      [
+       -67.1925,
+       20.5612
+      ],
+      [
+       -66.8819,
+       20.7685
+      ],
+      [
+       -66.5704,
+       20.9752
+      ],
+      [
+       -66.2581,
+       21.1813
+      ],
+      [
+       -65.9449,
+       21.3869
+      ],
+      [
+       -65.6308,
+       21.5918
+      ],
+      [
+       -65.3159,
+       21.7962
+      ],
+      [
+       -65.0,
+       22.0
+      ],
+      [
+       -64.6871,
+       22.2115
+      ],
+      [
+       -64.3732,
+       22.4225
+      ],
+      [
+       -64.0584,
+       22.6328
+      ],
+      [
+       -63.7427,
+       22.8425
+      ],
+      [
+       -63.4259,
+       23.0516
+      ],
+      [
+       -63.1082,
+       23.2601
+      ],
+      [
+       -62.7895,
+       23.4679
+      ],
+      [
+       -62.4697,
+       23.6751
+      ],
+      [
+       -62.149,
+       23.8816
+      ],
+      [
+       -61.8272,
+       24.0874
+      ],
+      [
+       -61.5044,
+       24.2926
+      ],
+      [
+       -61.1806,
+       24.4971
+      ],
+      [
+       -60.8557,
+       24.7009
+      ],
+      [
+       -60.5298,
+       24.904
+      ],
+      [
+       -60.2027,
+       25.1063
+      ],
+      [
+       -59.8746,
+       25.308
+      ],
+      [
+       -59.5454,
+       25.5089
+      ],
+      [
+       -59.2151,
+       25.7091
+      ],
+      [
+       -58.8837,
+       25.9086
+      ],
+      [
+       -58.5512,
+       26.1073
+      ],
+      [
+       -58.2175,
+       26.3052
+      ],
+      [
+       -57.8827,
+       26.5023
+      ],
+      [
+       -57.5467,
+       26.6987
+      ],
+      [
+       -57.2096,
+       26.8943
+      ],
+      [
+       -56.8714,
+       27.089
+      ],
+      [
+       -56.5319,
+       27.283
+      ],
+      [
+       -56.1913,
+       27.4761
+      ],
+      [
+       -55.8494,
+       27.6684
+      ],
+      [
+       -55.5064,
+       27.8599
+      ],
+      [
+       -55.1621,
+       28.0505
+      ],
+      [
+       -54.8167,
+       28.2403
+      ],
+      [
+       -54.47,
+       28.4291
+      ],
+      [
+       -54.122,
+       28.6171
+      ],
+      [
+       -53.7729,
+       28.8042
+      ],
+      [
+       -53.4224,
+       28.9904
+      ],
+      [
+       -53.0708,
+       29.1757
+      ],
+      [
+       -52.7178,
+       29.3601
+      ],
+      [
+       -52.3636,
+       29.5435
+      ],
+      [
+       -52.008,
+       29.726
+      ],
+      [
+       -51.6512,
+       29.9076
+      ],
+      [
+       -51.2931,
+       30.0881
+      ],
+      [
+       -50.9337,
+       30.2677
+      ],
+      [
+       -50.573,
+       30.4464
+      ],
+      [
+       -50.2109,
+       30.624
+      ],
+      [
+       -49.8475,
+       30.8006
+      ],
+      [
+       -49.4828,
+       30.9762
+      ],
+      [
+       -49.1167,
+       31.1508
+      ],
+      [
+       -48.7493,
+       31.3243
+      ],
+      [
+       -48.3806,
+       31.4968
+      ],
+      [
+       -48.0105,
+       31.6682
+      ],
+      [
+       -47.639,
+       31.8385
+      ],
+      [
+       -47.2661,
+       32.0078
+      ],
+      [
+       -46.8919,
+       32.176
+      ],
+      [
+       -46.5163,
+       32.343
+      ],
+      [
+       -46.1393,
+       32.509
+      ],
+      [
+       -45.7609,
+       32.6738
+      ],
+      [
+       -45.3812,
+       32.8375
+      ],
+      [
+       -45.0,
+       33.0
+      ],
+      [
+       -44.5957,
+       33.1195
+      ],
+      [
+       -44.1903,
+       33.2376
+      ],
+      [
+       -43.7838,
+       33.3545
+      ],
+      [
+       -43.3762,
+       33.47
+      ],
+      [
+       -42.9675,
+       33.5842
+      ],
+      [
+       -42.5577,
+       33.697
+      ],
+      [
+       -42.1469,
+       33.8085
+      ],
+      [
+       -41.735,
+       33.9186
+      ],
+      [
+       -41.3221,
+       34.0274
+      ],
+      [
+       -40.9081,
+       34.1347
+      ],
+      [
+       -40.493,
+       34.2407
+      ],
+      [
+       -40.0769,
+       34.3453
+      ],
+      [
+       -39.6598,
+       34.4484
+      ],
+      [
+       -39.2417,
+       34.5502
+      ],
+      [
+       -38.8225,
+       34.6505
+      ],
+      [
+       -38.4023,
+       34.7493
+      ],
+      [
+       -37.9812,
+       34.8467
+      ],
+      [
+       -37.559,
+       34.9427
+      ],
+      [
+       -37.1359,
+       35.0372
+      ],
+      [
+       -36.7117,
+       35.1302
+      ],
+      [
+       -36.2867,
+       35.2218
+      ],
+      [
+       -35.8606,
+       35.3118
+      ],
+      [
+       -35.4337,
+       35.4004
+      ],
+      [
+       -35.0058,
+       35.4875
+      ],
+      [
+       -34.577,
+       35.573
+      ],
+      [
+       -34.1472,
+       35.657
+      ],
+      [
+       -33.7166,
+       35.7395
+      ],
+      [
+       -33.2851,
+       35.8205
+      ],
+      [
+       -32.8527,
+       35.8999
+      ],
+      [
+       -32.4195,
+       35.9777
+      ],
+      [
+       -31.9854,
+       36.054
+      ],
+      [
+       -31.5504,
+       36.1287
+      ],
+      [
+       -31.1147,
+       36.2019
+      ],
+      [
+       -30.6781,
+       36.2734
+      ],
+      [
+       -30.2408,
+       36.3434
+      ],
+      [
+       -29.8027,
+       36.4118
+      ],
+      [
+       -29.3638,
+       36.4786
+      ],
+      [
+       -28.9242,
+       36.5437
+      ],
+      [
+       -28.4838,
+       36.6073
+      ],
+      [
+       -28.0427,
+       36.6692
+      ],
+      [
+       -27.6009,
+       36.7295
+      ],
+      [
+       -27.1585,
+       36.7882
+      ],
+      [
+       -26.7153,
+       36.8452
+      ],
+      [
+       -26.2716,
+       36.9006
+      ],
+      [
+       -25.8271,
+       36.9543
+      ],
+      [
+       -25.3821,
+       37.0064
+      ],
+      [
+       -24.9364,
+       37.0568
+      ],
+      [
+       -24.4902,
+       37.1055
+      ],
+      [
+       -24.0434,
+       37.1526
+      ],
+      [
+       -23.5961,
+       37.198
+      ],
+      [
+       -23.1482,
+       37.2417
+      ],
+      [
+       -22.6999,
+       37.2837
+      ],
+      [
+       -22.251,
+       37.324
+      ],
+      [
+       -21.8017,
+       37.3626
+      ],
+      [
+       -21.3519,
+       37.3995
+      ],
+      [
+       -20.9017,
+       37.4347
+      ],
+      [
+       -20.451,
+       37.4682
+      ],
+      [
+       -20.0,
+       37.5
+      ],
+      [
+       -19.5553,
+       37.4797
+      ],
+      [
+       -19.1108,
+       37.4577
+      ],
+      [
+       -18.6666,
+       37.4341
+      ],
+      [
+       -18.2227,
+       37.4088
+      ],
+      [
+       -17.779,
+       37.3818
+      ],
+      [
+       -17.3358,
+       37.3532
+      ],
+      [
+       -16.8928,
+       37.323
+      ],
+      [
+       -16.4503,
+       37.2911
+      ],
+      [
+       -16.0081,
+       37.2575
+      ],
+      [
+       -15.5663,
+       37.2223
+      ],
+      [
+       -15.1249,
+       37.1855
+      ],
+      [
+       -14.684,
+       37.147
+      ],
+      [
+       -14.2435,
+       37.1069
+      ],
+      [
+       -13.8036,
+       37.0652
+      ],
+      [
+       -13.3641,
+       37.0218
+      ],
+      [
+       -12.9251,
+       36.9768
+      ],
+      [
+       -12.4866,
+       36.9302
+      ],
+      [
+       -12.0487,
+       36.882
+      ],
+      [
+       -11.6114,
+       36.8322
+      ],
+      [
+       -11.1746,
+       36.7808
+      ],
+      [
+       -10.7384,
+       36.7278
+      ],
+      [
+       -10.3029,
+       36.6732
+      ],
+      [
+       -9.8679,
+       36.6171
+      ],
+      [
+       -9.4336,
+       36.5593
+      ],
+      [
+       -9.0,
+       36.5
+      ],
+      [
+       -8.6282,
+       36.6152
+      ],
+      [
+       -8.2553,
+       36.7293
+      ],
+      [
+       -7.8814,
+       36.8422
+      ],
+      [
+       -7.5063,
+       36.954
+      ],
+      [
+       -7.1301,
+       37.0645
+      ],
+      [
+       -6.7528,
+       37.1739
+      ],
+      [
+       -6.3744,
+       37.282
+      ],
+      [
+       -5.995,
+       37.389
+      ]
+     ]
+    },
+    "seville": {
+     "active": true
+    },
+    "panama": {
+     "active": true
+    },
+    "havana": {
+     "active": true
+    },
+    "cartagena": {
+     "active": true
+    },
+    "quito": {
+     "active": true
+    },
+    "cadiz": {
+     "active": true
+    },
+    "laspalmas": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "iberia",
+   "title": "A foothold in Spain",
+   "time": "From about 1570",
+   "narrative": "By one reconstruction the potato reached Spain around 1570, the first of two ports of entry into Europe. The Spaniards regarded it as food for the natives, and in the hot climate of Spain and Portugal maize, grown in Spain since around 1525, proved more popular. Basque fishermen took potatoes as ships' stores on their Atlantic voyages. The Spanish, who held lands across Europe, also brought potatoes for their armies, and peasants along the way took up a crop that marauding soldiers pillaged less often than grain. The shaded area is a reconstruction.",
+   "positions": {
+    "ships": {
+     "state": "hidden"
+    },
+    "carriers": {
+     "at": [
+      -5.995,
+      37.389
+     ]
+    }
+   },
+   "date": {
+    "year": 1570,
+    "end": {
+     "year": 1600,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     40.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "first European growers",
+     "show": true
+    }
+   ],
+   "features": {
+    "iberia": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       -0.214,
+       42.9427
+      ],
+      [
+       -5.5387,
+       36.8755
+      ],
+      [
+       -5.9795,
+       36.7596
+      ],
+      [
+       -6.2863,
+       36.8039
+      ],
+      [
+       -6.6491,
+       37.0359
+      ],
+      [
+       -9.4713,
+       41.9388
+      ],
+      [
+       -9.4966,
+       42.422
+      ],
+      [
+       -9.1937,
+       42.7133
+      ],
+      [
+       -8.887,
+       42.814
+      ],
+      [
+       -1.1125,
+       43.8239
+      ],
+      [
+       -0.6224,
+       43.7667
+      ],
+      [
+       -0.1869,
+       43.4149
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "europe",
+   "title": "Slowly north through Europe",
+   "time": "1588-1715",
+   "narrative": "From Spain the tuber passed slowly across Europe. By the same reconstruction a second entry came through the British Isles between 1588 and 1593, and Ireland was probably the first part of Europe to grow it on a wide scale, in the early 17th century. The botanist Clusius painted a specimen from the Low Countries in 1588 and in 1601 reported potatoes in common use in northern Italy. Elsewhere it was feared as a kind of nightshade, fed to livestock or kept to gardens. By 1715 it was widespread in the Low Countries, the Rhineland, south-western Germany and eastern France. The arrows and area are a reconstruction.",
+   "positions": {
+    "carriers": {
+     "at": [
+      6.96,
+      50.94
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "carriers",
+     "type": "spread",
+     "path": [
+      [
+       -5.995,
+       37.389
+      ],
+      [
+       -3.704,
+       40.417
+      ],
+      [
+       -1.0,
+       43.0
+      ],
+      [
+       2.348,
+       48.854
+      ],
+      [
+       4.4,
+       51.221
+      ],
+      [
+       6.96,
+       50.94
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1588,
+    "end": {
+     "year": 1715,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     0.0,
+     46.5
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "kingdom the crop reached",
+     "show": true
+    },
+    {
+     "name": "Potato",
+     "wikidata": "Q10998",
+     "role": "the crop",
+     "show": false
+    }
+   ],
+   "features": {
+    "europe": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       [
+        -5.4095,
+        36.7284
+       ],
+       [
+        -5.9752,
+        36.5798
+       ],
+       [
+        -6.3687,
+        36.6366
+       ],
+       [
+        -6.8349,
+        36.9343
+       ],
+       [
+        -9.6905,
+        41.8632
+       ],
+       [
+        -9.7252,
+        42.4845
+       ],
+       [
+        -9.3363,
+        42.8596
+       ],
+       [
+        -8.9412,
+        42.9894
+       ],
+       [
+        -1.7621,
+        43.9219
+       ],
+       [
+        1.2127,
+        49.1712
+       ],
+       [
+        3.2704,
+        51.6191
+       ],
+       [
+        3.8331,
+        51.9497
+       ],
+       [
+        4.3409,
+        52.0296
+       ],
+       [
+        7.6495,
+        51.6249
+       ],
+       [
+        8.2003,
+        51.1563
+       ],
+       [
+        10.3112,
+        45.6552
+       ],
+       [
+        10.1711,
+        45.0381
+       ],
+       [
+        9.4561,
+        44.6729
+       ],
+       [
+        -0.3055,
+        42.5115
+       ]
+      ],
+      [
+       [
+        0.8365,
+        51.1144
+       ],
+       [
+        0.5376,
+        50.9208
+       ],
+       [
+        -0.064,
+        50.789
+       ],
+       [
+        -8.7065,
+        51.1945
+       ],
+       [
+        -9.1017,
+        51.2948
+       ],
+       [
+        -9.5243,
+        51.5926
+       ],
+       [
+        -10.2414,
+        53.376
+       ],
+       [
+        -9.922,
+        53.7688
+       ],
+       [
+        -9.272,
+        53.9771
+       ],
+       [
+        -2.1931,
+        54.4788
+       ],
+       [
+        -1.582,
+        54.1995
+       ],
+       [
+        0.858,
+        51.8861
+       ],
+       [
+        1.0276,
+        51.4981
+       ]
+      ]
+     ]
+    },
+    "routeeu": {
+     "active": true,
+     "line": [
+      [
+       -5.995,
+       37.389
+      ],
+      [
+       -5.7745,
+       37.6938
+      ],
+      [
+       -5.5522,
+       37.9981
+      ],
+      [
+       -5.328,
+       38.302
+      ],
+      [
+       -5.1019,
+       38.6055
+      ],
+      [
+       -4.8739,
+       38.9086
+      ],
+      [
+       -4.644,
+       39.2112
+      ],
+      [
+       -4.4121,
+       39.5134
+      ],
+      [
+       -4.1781,
+       39.8151
+      ],
+      [
+       -3.9421,
+       40.1163
+      ],
+      [
+       -3.704,
+       40.417
+      ],
+      [
+       -3.4432,
+       40.6781
+      ],
+      [
+       -3.1803,
+       40.9386
+      ],
+      [
+       -2.9154,
+       41.1985
+      ],
+      [
+       -2.6484,
+       41.4578
+      ],
+      [
+       -2.3792,
+       41.7164
+      ],
+      [
+       -2.1078,
+       41.9744
+      ],
+      [
+       -1.8342,
+       42.2318
+      ],
+      [
+       -1.5584,
+       42.4886
+      ],
+      [
+       -1.2804,
+       42.7446
+      ],
+      [
+       -1.0,
+       43.0
+      ],
+      [
+       -0.8315,
+       43.3276
+      ],
+      [
+       -0.6612,
+       43.655
+      ],
+      [
+       -0.489,
+       43.9821
+      ],
+      [
+       -0.315,
+       44.309
+      ],
+      [
+       -0.1389,
+       44.6356
+      ],
+      [
+       0.0391,
+       44.9619
+      ],
+      [
+       0.2192,
+       45.288
+      ],
+      [
+       0.4013,
+       45.6137
+      ],
+      [
+       0.5856,
+       45.9392
+      ],
+      [
+       0.772,
+       46.2644
+      ],
+      [
+       0.9607,
+       46.5892
+      ],
+      [
+       1.1516,
+       46.9138
+      ],
+      [
+       1.3449,
+       47.238
+      ],
+      [
+       1.5405,
+       47.5619
+      ],
+      [
+       1.7386,
+       47.8854
+      ],
+      [
+       1.9392,
+       48.2086
+      ],
+      [
+       2.1423,
+       48.5315
+      ],
+      [
+       2.348,
+       48.854
+      ],
+      [
+       2.5937,
+       49.1518
+      ],
+      [
+       2.8423,
+       49.4491
+      ],
+      [
+       3.0939,
+       49.7458
+      ],
+      [
+       3.3487,
+       50.042
+      ],
+      [
+       3.6066,
+       50.3376
+      ],
+      [
+       3.8678,
+       50.6327
+      ],
+      [
+       4.1322,
+       50.9271
+      ],
+      [
+       4.4,
+       51.221
+      ],
+      [
+       4.9144,
+       51.1693
+      ],
+      [
+       5.4277,
+       51.1153
+      ],
+      [
+       5.9398,
+       51.0591
+      ],
+      [
+       6.4505,
+       51.0007
+      ],
+      [
+       6.96,
+       50.94
+      ]
+     ]
+    },
+    "paris": {
+     "active": true
+    },
+    "antwerp": {
+     "active": true
+    },
+    "dublin": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "china",
+   "title": "To late Ming China",
+   "time": "Before 1644",
+   "narrative": "The potato reached China from the New World toward the end of the Ming dynasty, which lost its capital Beijing in 1644, and at once became a delicacy of the imperial family. The sources give neither a year nor a route, so the shaded area around the capital is only a loose guide. Its wide spread came under the Qing dynasty: after the middle of the Qianlong era (1735-1796), a growing population, the need for more grain and more mobile peasants carried potato growing rapidly across China. It was promoted as a staple food only in the 20th century.",
+   "positions": {
+    "carriers": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1600,
+    "end": {
+     "year": 1644,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     112.0,
+     36.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Ming dynasty",
+     "wikidata": "Q9903",
+     "role": "dynasty at the time",
+     "show": true
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "dynasty of the later wide spread",
+     "show": false
+    }
+   ],
+   "features": {
+    "chinazone": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       112.5748,
+       37.093
+      ],
+      [
+       111.9878,
+       37.1999
+      ],
+      [
+       111.5765,
+       37.5513
+      ],
+      [
+       111.4859,
+       38.0258
+      ],
+      [
+       111.6276,
+       38.3287
+      ],
+      [
+       115.8217,
+       40.5888
+      ],
+      [
+       116.2331,
+       40.7063
+      ],
+      [
+       116.8778,
+       40.6251
+      ],
+      [
+       118.1321,
+       39.4976
+      ],
+      [
+       118.1906,
+       38.8799
+      ],
+      [
+       117.674,
+       38.41
+      ],
+      [
+       114.7801,
+       37.2216
+      ]
+     ]
+    },
+    "beijing": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "india",
+   "title": "Into India",
+   "time": "1675-1800",
+   "narrative": "European travellers noted the potato in 17th-century India. Edward Terry mentioned it at a banquet in Ajmer given by Asaph Khan for the British ambassador Sir Thomas Roe, and a travel record of 1675 found potatoes in the vegetable gardens of Surat and Karnataka. British traders brought it to Bengal as a root crop, called alu, and by the end of the 18th century it was grown across the northern hill areas of India; by the 19th century it had reached Tibet along the trade route from India. The shaded area over Bengal and the northern hills is a reconstruction.",
+   "date": {
+    "year": 1675,
+    "end": {
+     "year": 1799,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     80.0,
+     25.5
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Potato",
+     "wikidata": "Q10998",
+     "role": "the crop",
+     "show": false
+    }
+   ],
+   "features": {
+    "indiazone": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       89.5315,
+       22.5906
+      ],
+      [
+       89.347,
+       21.9925
+      ],
+      [
+       88.839,
+       21.5877
+      ],
+      [
+       88.1758,
+       21.5089
+      ],
+      [
+       87.5738,
+       21.7819
+      ],
+      [
+       76.4058,
+       30.2481
+      ],
+      [
+       75.9189,
+       30.9859
+      ],
+      [
+       76.0606,
+       31.6169
+      ],
+      [
+       76.6034,
+       32.0642
+      ],
+      [
+       77.6031,
+       32.1108
+      ],
+      [
+       88.976,
+       27.912
+      ],
+      [
+       89.2824,
+       27.6225
+      ],
+      [
+       89.4716,
+       27.0564
+      ]
+     ]
+    },
+    "kolkata": {
+     "active": true
+    },
+    "surat": {
+     "active": true
+    },
+    "ajmer": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "staple",
+   "title": "From curiosity to staple",
+   "time": "1750-1800",
+   "narrative": "After 1750 the potato became an important staple and field crop in northern Europe. In France and Germany officials and noble landowners promoted turning fallow land into potato fields; in Prussia Frederick II's government had pushed it since 1744. Famines in the early 1770s and the colder years of the Little Ice Age helped it win acceptance, and by 1800 it was the staple food of one in three Irish people. By one conservative estimate the potato accounts for a quarter of the growth in Old World population and urbanization between 1700 and 1900. The shaded area is a reconstruction.",
+   "positions": {
+    "carriers": {
+     "at": [
+      13.395,
+      52.517
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "carriers",
+     "type": "spread",
+     "path": [
+      [
+       6.96,
+       50.94
+      ],
+      [
+       9.99,
+       53.55
+      ],
+      [
+       13.395,
+       52.517
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1750,
+    "end": {
+     "year": 1800,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     4.0,
+     50.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "promoted the crop from 1744",
+     "show": true
+    },
+    {
+     "name": "Potato",
+     "wikidata": "Q10998",
+     "role": "the crop",
+     "show": false
+    }
+   ],
+   "features": {
+    "europe": {
+     "state": "peak",
+     "area": [
+      [
+       [
+        4.8832,
+        44.9517
+       ],
+       [
+        4.4229,
+        45.0028
+       ],
+       [
+        -1.8751,
+        46.4429
+       ],
+       [
+        -2.5985,
+        46.84
+       ],
+       [
+        -2.6828,
+        47.4733
+       ],
+       [
+        3.4966,
+        51.8032
+       ],
+       [
+        9.2547,
+        54.2333
+       ],
+       [
+        10.0088,
+        54.3593
+       ],
+       [
+        14.6562,
+        54.2364
+       ],
+       [
+        15.3461,
+        54.0884
+       ],
+       [
+        18.2539,
+        51.3888
+       ],
+       [
+        18.2826,
+        50.9015
+       ],
+       [
+        18.0464,
+        50.6094
+       ],
+       [
+        5.5348,
+        45.1203
+       ]
+      ],
+      [
+       [
+        1.0275,
+        51.498
+       ],
+       [
+        0.9382,
+        51.2339
+       ],
+       [
+        0.5375,
+        50.9207
+       ],
+       [
+        -0.0641,
+        50.789
+       ],
+       [
+        -8.7063,
+        51.1944
+       ],
+       [
+        -9.2709,
+        51.3771
+       ],
+       [
+        -9.5243,
+        51.5925
+       ],
+       [
+        -10.2449,
+        53.3598
+       ],
+       [
+        -8.2412,
+        55.4819
+       ],
+       [
+        -7.8333,
+        55.6517
+       ],
+       [
+        -7.0834,
+        55.7049
+       ],
+       [
+        -1.8807,
+        54.3828
+       ],
+       [
+        0.858,
+        51.886
+       ]
+      ]
+     ]
+    },
+    "berlin": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "france",
+   "title": "Parmentier wins France over",
+   "time": "1771-1794",
+   "narrative": "In France the potato needed a champion. The pharmacist Antoine-Augustin Parmentier, who had eaten it as a prisoner in Prussia, won a 1771 essay contest whose judges voted the potato the best substitute for ordinary flour. He hosted dinners featuring potato dishes and was granted poor ground near Neuilly, west of Paris, to show it would grow there. The bad harvests of 1785 let the scorned tuber stave off famine in northern France, and in 1789 his treatise on its culture and use was printed by order of the king. In 1794 Madame Mérigot's La Cuisinière Républicaine became the first potato cookbook.",
+   "date": {
+    "year": 1771,
+    "end": {
+     "year": 1794,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     48.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "country of the campaign",
+     "show": true
+    },
+    {
+     "name": "Antoine-Augustin Parmentier",
+     "wikidata": "Q360312",
+     "role": "advocate"
+    }
+   ],
+   "features": {
+    "paris": {
+     "active": true
+    },
+    "francezone": {
+     "active": true,
+     "state": "peak",
+     "area": [
+      [
+       3.2398,
+       51.0416
+      ],
+      [
+       6.3147,
+       47.0762
+      ],
+      [
+       6.1541,
+       46.5707
+      ],
+      [
+       5.6195,
+       46.2078
+      ],
+      [
+       4.8876,
+       46.1042
+      ],
+      [
+       -1.7561,
+       46.3181
+      ],
+      [
+       -2.4212,
+       46.5579
+      ],
+      [
+       -2.823,
+       47.1821
+      ],
+      [
+       -2.6228,
+       47.6813
+      ],
+      [
+       0.8326,
+       51.1152
+      ],
+      [
+       1.2443,
+       51.3631
+      ],
+      [
+       2.0695,
+       51.4983
+      ],
+      [
+       2.869,
+       51.3135
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "world",
+   "title": "Carried to colonies and ports",
+   "time": "Late 18th to mid-19th century",
+   "narrative": "European mariners, possibly including the Russian-American Company, carried the tuber to territories and ports around the world, especially their colonies. Peter Boomgaard finds it locally abundant in Indonesia by the 1780s. In North America the earliest certain crop had come to New Hampshire from Derry in Ireland in 1719, hence the name 'Irish potato', but as in Europe it was widely planted in the east only after 1750. In 1812 the Russian-American Company's Fort Ross planted the first crop in western North America. Most North American potatoes came by European settlement, not straight from South America. The line from Derry is drawn, not recorded.",
+   "notes": [
+    {
+     "at": [
+      -40.0,
+      33.0
+     ],
+     "text": "Carried to colonies and ports",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1780,
+    "end": {
+     "year": 1850,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -65.0,
+     45.0
+    ],
+    "zoom": 2.4
+   },
+   "entities": [
+    {
+     "name": "Potato",
+     "wikidata": "Q10998",
+     "role": "the crop",
+     "show": false
+    }
+   ],
+   "features": {
+    "irish1719": {
+     "active": true,
+     "line": [
+      [
+       -7.309,
+       54.997
+      ],
+      [
+       -30.0,
+       52.0
+      ],
+      [
+       -55.0,
+       46.0
+      ],
+      [
+       -71.5,
+       43.2
+      ]
+     ]
+    },
+    "derry": {
+     "active": true
+    },
+    "newhampshire": {
+     "active": true
+    },
+    "fortross": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "blight",
+   "title": "Blight in Ireland and Scotland",
+   "time": "1845-1846",
+   "narrative": "The narrow genetic stock now proved a weakness. Late blight, caused by the oomycete Phytophthora infestans and traced to Mexico, had largely destroyed potato crops in the eastern United States in 1843 and 1844 and probably reached Europe in 1844. In 1845 it spread rapidly through the poorer communities of western Ireland and parts of the Scottish Highlands; an estimated third to half of Ireland's potato acreage was lost that year, and three-quarters of the harvest in 1846. Across Europe its effect on food supply caused an estimated 100,000 deaths outside Ireland and fed the unrest that ended in the revolutions of 1848.",
+   "date": {
+    "year": 1845,
+    "end": {
+     "year": 1846,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -6.0,
+     54.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Great Famine (Ireland)",
+     "wikidata": "Q188371",
+     "role": "the famine the blight set off",
+     "show": false
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "ruled Ireland",
+     "show": true
+    }
+   ],
+   "features": {
+    "irish1719": {
+     "active": false
+    },
+    "derry": {
+     "active": false
+    },
+    "newhampshire": {
+     "active": false
+    },
+    "fortross": {
+     "active": false
+    },
+    "irish": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       -7.8277,
+       51.5367
+      ],
+      [
+       -8.4317,
+       51.36
+      ],
+      [
+       -8.7676,
+       51.3913
+      ],
+      [
+       -9.1747,
+       51.5791
+      ],
+      [
+       -10.614,
+       53.3623
+      ],
+      [
+       -10.7006,
+       53.6781
+      ],
+      [
+       -10.3312,
+       54.0391
+      ],
+      [
+       -7.0119,
+       55.3533
+      ],
+      [
+       -6.265,
+       55.4226
+      ],
+      [
+       -5.7799,
+       55.2482
+      ],
+      [
+       -5.5992,
+       55.0544
+      ],
+      [
+       -5.4115,
+       53.1675
+      ]
+     ]
+    },
+    "scots": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       -3.2527,
+       57.3243
+      ],
+      [
+       -4.5689,
+       56.5149
+      ],
+      [
+       -5.1495,
+       56.4667
+      ],
+      [
+       -6.7109,
+       56.9369
+      ],
+      [
+       -7.1638,
+       57.2569
+      ],
+      [
+       -7.157,
+       57.5628
+      ],
+      [
+       -6.9754,
+       57.7439
+      ],
+      [
+       -6.4993,
+       57.9153
+      ],
+      [
+       -4.2793,
+       58.0379
+      ],
+      [
+       -3.5369,
+       57.907
+      ],
+      [
+       -3.2277,
+       57.6388
+      ]
+     ]
+    },
+    "dublin": {
+     "active": true
+    },
+    "cork": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "famine",
+   "title": "Black '47 and the exodus",
+   "time": "1847-1852",
+   "narrative": "The worst year was 1847, remembered in Ireland as Black '47, when few seed potatoes had been sown. Estimates of the famine's dead from starvation and disease run from 775,000 to 1.5 million, and over a million more emigrated; the population fell by 20 to 25 per cent between 1841 and 1871. A new Whig administration in London, holding to laissez-faire, ended the early relief measures. Large quantities of food were exported from Ireland during the famine, and London's refusal to bar such exports, as had been done before, was an immediate and continuing source of controversy.",
+   "date": {
+    "year": 1847,
+    "end": {
+     "year": 1852,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -7.0,
+     54.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Great Famine (Ireland)",
+     "wikidata": "Q188371",
+     "role": "the famine itself",
+     "show": false
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "ruled Ireland",
+     "show": true
+    }
+   ],
+   "features": {
+    "irish": {
+     "state": "peak"
+    },
+    "scots": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "china20",
+   "title": "China makes it a staple",
+   "time": "1960s-1990s",
+   "narrative": "In the 20th century China began to promote the potato as a staple food. Output was already rising in the 1960s and early 1970s, after the Great Chinese Famine, and a dramatic surge in 1993, against a slump in European output, propelled China to the forefront of world potato production; the sources credit the 1990s surge to technical advances. The potato is the only crop that can be grown in every region of China, but most of it is planted in North China and the south-west, the two areas shaded here, loosely.",
+   "date": {
+    "year": 1960,
+    "end": {
+     "year": 1999,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     112.0,
+     35.0
+    ],
+    "zoom": 3.2
+   },
+   "entities": [
+    {
+     "name": "People's Republic of China",
+     "wikidata": "Q148",
+     "role": "at the forefront of world output by the 1990s",
+     "show": true
+    }
+   ],
+   "features": {
+    "chinazone": {
+     "state": "peak",
+     "area": [
+      [
+       [
+        102.4077,
+        25.5053
+       ],
+       [
+        101.8237,
+        25.5652
+       ],
+       [
+        99.9973,
+        26.4379
+       ],
+       [
+        99.7301,
+        26.7851
+       ],
+       [
+        99.6959,
+        27.0668
+       ],
+       [
+        99.8754,
+        27.457
+       ],
+       [
+        103.4387,
+        31.1433
+       ],
+       [
+        103.7054,
+        31.3179
+       ],
+       [
+        104.2001,
+        31.3808
+       ],
+       [
+        104.648,
+        31.1913
+       ],
+       [
+        106.1783,
+        29.9148
+       ],
+       [
+        106.3602,
+        29.6832
+       ],
+       [
+        106.4113,
+        29.2686
+       ],
+       [
+        106.1907,
+        28.8988
+       ],
+       [
+        102.7892,
+        25.7134
+       ]
+      ],
+      [
+       [
+        103.3601,
+        34.7694
+       ],
+       [
+        102.5614,
+        35.1905
+       ],
+       [
+        102.1756,
+        35.9017
+       ],
+       [
+        102.3409,
+        36.6692
+       ],
+       [
+        110.7049,
+        41.9376
+       ],
+       [
+        126.3152,
+        47.1276
+       ],
+       [
+        127.4249,
+        47.02
+       ],
+       [
+        128.4149,
+        46.2823
+       ],
+       [
+        128.4845,
+        45.523
+       ],
+       [
+        127.6753,
+        44.6928
+       ],
+       [
+        117.5439,
+        38.8932
+       ],
+       [
+        113.5261,
+        36.7672
+       ],
+       [
+        104.3101,
+        34.7747
+       ]
+      ]
+     ]
+    },
+    "beijing": {
+     "active": true
+    },
+    "lima": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

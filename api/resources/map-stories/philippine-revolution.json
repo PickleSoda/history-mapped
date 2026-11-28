@@ -1,0 +1,2206 @@
+{
+ "schema": 3,
+ "slug": "philippine-revolution",
+ "kind": "war",
+ "entity": {
+  "name": "Philippine Revolution",
+  "wikidata": "Q422082"
+ },
+ "title": "Philippine Revolution, 1896-1902",
+ "date_label": "1896-1902",
+ "year": 1896,
+ "period": {
+  "start": {
+   "year": 1896,
+   "month": 8
+  },
+  "end": {
+   "year": 1902,
+   "month": 7
+  }
+ },
+ "camera": {
+  "center": [
+   120.9,
+   14.8
+  ],
+  "zoom": 8.2
+ },
+ "intro": "The Philippine Revolution was the rising of the Katipunan, a secret society led by Andrés Bonifacio, against three centuries of Spanish rule. It broke out near Manila in August 1896 after the society was discovered, failed against the capital, and found its strength in Cavite under Emilio Aguinaldo, where a quarrel over leadership ended in Bonifacio's execution in 1897. The rebels fell back to Biak-na-Bato and accepted a paid exile in December 1897. American victory at Manila Bay brought Aguinaldo home in May 1898, and within weeks almost all of Luzon was in rebel hands. Independence was proclaimed on June 12, but the Americans took Manila and the islands, and the revolution turned into the Philippine-American War.",
+ "outcome": "Spanish rule collapsed outside Manila and independence was declared in 1898, but Spain ceded the islands to the United States and the republic was fought down by 1902.",
+ "uncertainty": "Routes, the retreat to Biak-na-Bato and Aguinaldo's passage from Hong Kong are reconstructed; the road and port by which the exiles left in December 1897 are not drawn. The rebel-held areas of 1896 and 1898 are rough hulls round named towns, not borders; the Biak-na-Bato camp and Manila Bay point are approximate. The Cry of Balintawak or Pugad Lawin has several proposed dates and places. Whether the August 1896 attack was a single raid on San Juan del Monte or part of a wider battle for Manila is debated. The dead at Kakarong de Sili are given as more than 3,000 or 1,200. The Biak-na-Bato indemnity is given as 400,000 or 800,000 Mexican pesos, and Aguinaldo's companions in exile as eighteen or twenty-five. Dewey's and Aguinaldo's accounts of their talks differ.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Katipunan and republic",
+   "style": "fill"
+  },
+  {
+   "swatch": "#ca8a04",
+   "label": "Spanish forces",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "American forces",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Route (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Philippine Revolution - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Philippine_Revolution",
+   "kind": "web"
+  },
+  {
+   "title": "Pact of Biak-na-Bato - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pact_of_Biak-na-Bato",
+   "kind": "web"
+  },
+  {
+   "title": "José Rizal - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Rizal",
+   "kind": "web"
+  },
+  {
+   "title": "Emilio Aguinaldo - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emilio_Aguinaldo",
+   "kind": "web"
+  },
+  {
+   "title": "First Philippine Republic - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Philippine_Republic",
+   "kind": "web"
+  },
+  {
+   "title": "Miguel Malvar - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Miguel_Malvar",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "k",
+   "name": "Katipunan and Philippine republic",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Katipunan",
+    "wikidata": "Q673018"
+   }
+  },
+  {
+   "id": "s",
+   "name": "Spain",
+   "color": "#ca8a04",
+   "polity": {
+    "name": "Captaincy General of the Philippines",
+    "wikidata": "Q2721139"
+   }
+  },
+  {
+   "id": "u",
+   "name": "United States",
+   "color": "#1d4ed8"
+  }
+ ],
+ "units": [
+  {
+   "id": "kat",
+   "side": "k",
+   "kind": "army",
+   "label": "Bonifacio's Katipuneros"
+  },
+  {
+   "id": "cav",
+   "side": "k",
+   "kind": "army",
+   "label": "Aguinaldo's army"
+  },
+  {
+   "id": "bul",
+   "side": "k",
+   "kind": "army",
+   "label": "Bulacan and central Luzon rebels"
+  },
+  {
+   "id": "malvar",
+   "side": "k",
+   "kind": "army",
+   "label": "Malvar's command"
+  },
+  {
+   "id": "junta",
+   "side": "k",
+   "kind": "expedition",
+   "label": "Aguinaldo and the exiles"
+  },
+  {
+   "id": "spmanila",
+   "side": "s",
+   "kind": "army",
+   "label": "Manila garrison"
+  },
+  {
+   "id": "spexp",
+   "side": "s",
+   "kind": "army",
+   "label": "Spanish field army"
+  },
+  {
+   "id": "usfleet",
+   "side": "u",
+   "kind": "fleet",
+   "label": "Dewey's squadron"
+  },
+  {
+   "id": "us",
+   "side": "u",
+   "kind": "army",
+   "label": "US Eighth Army Corps"
+  }
+ ],
+ "features": [
+  {
+   "id": "manila",
+   "kind": "city",
+   "label": "Manila",
+   "at": [
+    120.977,
+    14.596
+   ],
+   "active": false,
+   "entity": {
+    "name": "Manila",
+    "wikidata": "Q1461"
+   }
+  },
+  {
+   "id": "balintawak",
+   "kind": "town",
+   "label": "Balintawak",
+   "at": [
+    121.004,
+    14.657
+   ],
+   "active": false,
+   "entity": {
+    "name": "Balintawak"
+   }
+  },
+  {
+   "id": "sanjuan",
+   "kind": "town",
+   "label": "San Juan del Monte",
+   "at": [
+    121.03,
+    14.604
+   ],
+   "active": false,
+   "entity": {
+    "name": "San Juan del Monte"
+   }
+  },
+  {
+   "id": "pasig",
+   "kind": "town",
+   "label": "Pasig",
+   "at": [
+    121.076,
+    14.561
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pasig"
+   }
+  },
+  {
+   "id": "imus",
+   "kind": "town",
+   "label": "Imus",
+   "at": [
+    120.937,
+    14.429
+   ],
+   "active": false,
+   "entity": {
+    "name": "Imus"
+   }
+  },
+  {
+   "id": "tejeros",
+   "kind": "village",
+   "label": "Tejeros",
+   "at": [
+    120.855,
+    14.417
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tejeros"
+   }
+  },
+  {
+   "id": "naic",
+   "kind": "town",
+   "label": "Naic",
+   "at": [
+    120.764,
+    14.319
+   ],
+   "active": false,
+   "entity": {
+    "name": "Naic"
+   }
+  },
+  {
+   "id": "maragondon",
+   "kind": "town",
+   "label": "Maragondon",
+   "at": [
+    120.735,
+    14.274
+   ],
+   "active": false,
+   "entity": {
+    "name": "Maragondon"
+   }
+  },
+  {
+   "id": "indang",
+   "kind": "town",
+   "label": "Indang",
+   "at": [
+    120.878,
+    14.196
+   ],
+   "active": false,
+   "entity": {
+    "name": "Indang"
+   }
+  },
+  {
+   "id": "kawit",
+   "kind": "town",
+   "label": "Kawit",
+   "at": [
+    120.9,
+    14.433
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kawit",
+    "wikidata": "Q62755"
+   }
+  },
+  {
+   "id": "caviteport",
+   "kind": "port",
+   "label": "Cavite",
+   "at": [
+    120.909,
+    14.482
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cavite City"
+   }
+  },
+  {
+   "id": "malolos",
+   "kind": "town",
+   "label": "Malolos",
+   "at": [
+    120.811,
+    14.844
+   ],
+   "active": false,
+   "entity": {
+    "name": "Malolos"
+   }
+  },
+  {
+   "id": "lipa",
+   "kind": "town",
+   "label": "Lipa",
+   "at": [
+    121.164,
+    13.941
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lipa"
+   }
+  },
+  {
+   "id": "rosario",
+   "kind": "town",
+   "label": "Rosario",
+   "at": [
+    121.206,
+    13.846
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rosario, Batangas"
+   }
+  },
+  {
+   "id": "hongkong",
+   "kind": "port",
+   "label": "Hong Kong",
+   "at": [
+    114.17,
+    22.285
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hong Kong"
+   }
+  },
+  {
+   "id": "kakarong",
+   "kind": "site",
+   "label": "Kakarong de Sili",
+   "at": [
+    120.957,
+    14.865
+   ],
+   "entity": {
+    "name": "Kakarong de Sili"
+   },
+   "active": false
+  },
+  {
+   "id": "biakcamp",
+   "kind": "site",
+   "label": "Biak-na-Bato (approximate)",
+   "at": [
+    121.05,
+    15.12
+   ],
+   "entity": {
+    "name": "Biak-na-Bato"
+   },
+   "active": false
+  },
+  {
+   "id": "manilabay",
+   "kind": "site",
+   "label": "Battle of Manila Bay, 1898",
+   "at": [
+    120.93,
+    14.49
+   ],
+   "entity": {
+    "name": "Battle of Manila Bay",
+    "wikidata": "Q528550"
+   },
+   "active": false
+  },
+  {
+   "id": "cavitezone",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Rebel-held Cavite",
+   "area": [
+    [
+     120.914,
+     14.1874
+    ],
+    [
+     120.8961,
+     14.1646
+    ],
+    [
+     120.8667,
+     14.1617
+    ],
+    [
+     120.7168,
+     14.2426
+    ],
+    [
+     120.7056,
+     14.2521
+    ],
+    [
+     120.6979,
+     14.2723
+    ],
+    [
+     120.7035,
+     14.293
+    ],
+    [
+     120.7325,
+     14.3381
+    ],
+    [
+     120.8274,
+     14.4411
+    ],
+    [
+     120.8422,
+     14.4508
+    ],
+    [
+     120.8955,
+     14.4687
+    ],
+    [
+     120.9545,
+     14.4608
+    ],
+    [
+     120.9653,
+     14.4523
+    ],
+    [
+     120.9738,
+     14.4339
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "k"
+  },
+  {
+   "id": "northfree",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Rebel-held central Luzon, June 1898",
+   "area": [
+    [
+     121.1541,
+     15.3138
+    ],
+    [
+     121.1928,
+     14.7126
+    ],
+    [
+     121.1736,
+     14.6869
+    ],
+    [
+     121.1319,
+     14.6766
+    ],
+    [
+     120.7814,
+     14.7983
+    ],
+    [
+     120.7643,
+     14.8145
+    ],
+    [
+     120.6322,
+     15.0167
+    ],
+    [
+     120.6353,
+     15.0474
+    ],
+    [
+     120.6554,
+     15.0715
+    ],
+    [
+     121.0879,
+     15.3527
+    ],
+    [
+     121.1291,
+     15.3461
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "k"
+  },
+  {
+   "id": "southfree",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Rebel-held southern Luzon, June 1898",
+   "area": [
+    [
+     121.21,
+     13.9354
+    ],
+    [
+     121.0886,
+     13.7204
+    ],
+    [
+     121.0649,
+     13.7104
+    ],
+    [
+     121.0394,
+     13.7143
+    ],
+    [
+     121.02,
+     13.7308
+    ],
+    [
+     120.8349,
+     14.1793
+    ],
+    [
+     120.8329,
+     14.2067
+    ],
+    [
+     120.8919,
+     14.4397
+    ],
+    [
+     120.9069,
+     14.4633
+    ],
+    [
+     120.9238,
+     14.4721
+    ],
+    [
+     121.2431,
+     14.5597
+    ],
+    [
+     121.2745,
+     14.5429
+    ],
+    [
+     121.2841,
+     14.5094
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "k"
+  },
+  {
+   "id": "routebiak",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Retreat to Biak-na-Bato, 1897",
+   "line": [
+    [
+     120.735,
+     14.274
+    ],
+    [
+     120.95,
+     14.24
+    ],
+    [
+     121.03,
+     14.38
+    ],
+    [
+     121.045,
+     14.5
+    ],
+    [
+     121.12,
+     14.62
+    ],
+    [
+     121.14,
+     14.73
+    ],
+    [
+     121.08,
+     14.93
+    ],
+    [
+     121.05,
+     15.12
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routesea",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Aguinaldo's passage Hong Kong to Cavite, 1898",
+   "line": [
+    [
+     114.17,
+     22.285
+    ],
+    [
+     114.634,
+     21.5906
+    ],
+    [
+     115.0935,
+     20.8949
+    ],
+    [
+     115.5488,
+     20.198
+    ],
+    [
+     116.0,
+     19.5
+    ],
+    [
+     116.6324,
+     18.8281
+    ],
+    [
+     117.2597,
+     18.154
+    ],
+    [
+     117.8821,
+     17.478
+    ],
+    [
+     118.5,
+     16.8
+    ],
+    [
+     118.9359,
+     16.2009
+    ],
+    [
+     119.3692,
+     15.6009
+    ],
+    [
+     119.8,
+     15.0
+    ],
+    [
+     120.2,
+     14.4
+    ],
+    [
+     120.6,
+     14.33
+    ],
+    [
+     120.82,
+     14.5
+    ],
+    [
+     120.909,
+     14.482
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "discovery",
+   "title": "The Katipunan is discovered",
+   "time": "August 1896",
+   "narrative": "The Katipunan, a secret society founded in 1892, was exposed to the Spanish authorities in Manila in August 1896. Arrests followed, and Andrés Bonifacio called the members together at Balintawak and the neighbouring Kangkong and Pugad Lawin, in Caloocan. The Cry, with its tearing of tax certificates, is placed on different days and at different houses, and the Philippine government has endorsed two dates. By August 24 more than a thousand were gathered, and before the fighting Bonifacio reorganised the Katipunan into an open revolutionary government with himself as president.",
+   "positions": {
+    "kat": {
+     "at": [
+      121.004,
+      14.657
+     ],
+     "state": "ready"
+    },
+    "spmanila": {
+     "at": [
+      120.977,
+      14.596
+     ]
+    }
+   },
+   "date": {
+    "year": 1896,
+    "month": 8,
+    "end": {
+     "year": 1896,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     121.0,
+     14.6
+    ],
+    "zoom": 9.5
+   },
+   "entities": [
+    {
+     "name": "Katipunan",
+     "wikidata": "Q673018",
+     "role": "the secret society that rose",
+     "show": true
+    },
+    {
+     "name": "Captaincy General of the Philippines",
+     "wikidata": "Q2721139",
+     "role": "Spanish colony",
+     "show": true
+    },
+    {
+     "name": "Andrés Bonifacio",
+     "wikidata": "Q313604",
+     "role": "Supremo of the Katipunan"
+    }
+   ],
+   "features": {
+    "manila": {
+     "active": true,
+     "state": "held"
+    },
+    "balintawak": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "manila",
+   "title": "Attack on Manila and San Juan del Monte",
+   "time": "August 29-30, 1896",
+   "narrative": "On the evening of August 29 hundreds of rebels attacked the Civil Guard post at Pasig, while Bonifacio gathered his men at San Juan del Monte and went for its powder magazine and the water station feeding Manila at about 4 a.m. on the 30th. The outnumbered Spaniards fought a delaying action until reinforcements came, then drove the rebels off with heavy losses. The usual account treats this as a single failed raid; some newer studies see a wider battle for Manila. The rebels never took the capital.",
+   "positions": {
+    "kat": {
+     "at": [
+      121.03,
+      14.604
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kat",
+     "type": "attack",
+     "path": [
+      [
+       121.004,
+       14.657
+      ],
+      [
+       121.03,
+       14.604
+      ]
+     ],
+     "label": "Raid on the powder magazine"
+    }
+   ],
+   "date": {
+    "year": 1896,
+    "month": 8,
+    "end": {
+     "year": 1896,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     121.03,
+     14.6
+    ],
+    "zoom": 10.5
+   },
+   "entities": [
+    {
+     "name": "Katipunan",
+     "wikidata": "Q673018",
+     "show": true
+    },
+    {
+     "name": "Captaincy General of the Philippines",
+     "wikidata": "Q2721139",
+     "show": true
+    },
+    {
+     "name": "Andrés Bonifacio",
+     "wikidata": "Q313604",
+     "role": "led the raid"
+    }
+   ],
+   "features": {
+    "sanjuan": {
+     "active": true,
+     "state": "contested"
+    },
+    "pasig": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "cavite",
+   "title": "Cavite and Bulacan rise",
+   "time": "September-December 1896",
+   "narrative": "The revolt spread beyond Manila. In Cavite the Magdalo and Magdiwang councils, under Baldomero Aguinaldo and Mariano Álvarez, won early set battles, among them Imus on September 1, the first victory of Edilberto Evangelista, the engineer who planned their defences, and later Binakayan and Dalahican. Emilio Aguinaldo's prestige rose with these victories. By December there were three centres of revolt: Cavite under Aguinaldo, Bulacan under Mariano Llanera and Morong under Bonifacio, who fought as a guerrilla leader. Governor-General Blanco had about 10,000 regulars by November.",
+   "positions": {
+    "kat": {
+     "at": [
+      121.238,
+      14.515
+     ]
+    },
+    "cav": {
+     "at": [
+      120.937,
+      14.429
+     ]
+    },
+    "bul": {
+     "at": [
+      120.957,
+      14.865
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kat",
+     "type": "march",
+     "path": [
+      [
+       121.03,
+       14.604
+      ],
+      [
+       121.238,
+       14.515
+      ]
+     ]
+    },
+    {
+     "unit": "cav",
+     "type": "advance",
+     "path": [
+      [
+       120.9,
+       14.433
+      ],
+      [
+       120.937,
+       14.429
+      ]
+     ],
+     "label": "Imus, September 1",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1896,
+    "month": 9,
+    "end": {
+     "year": 1896,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     121.0,
+     14.7
+    ],
+    "zoom": 8.8
+   },
+   "entities": [
+    {
+     "name": "Katipunan",
+     "wikidata": "Q673018",
+     "show": true
+    },
+    {
+     "name": "Captaincy General of the Philippines",
+     "wikidata": "Q2721139",
+     "show": true
+    },
+    {
+     "name": "Emilio Aguinaldo",
+     "wikidata": "Q188939",
+     "role": "Magdalo commander in Cavite"
+    },
+    {
+     "name": "Cavite",
+     "wikidata": "Q13785",
+     "role": "province of the main rebel stronghold"
+    }
+   ],
+   "features": {
+    "cavitezone": {
+     "active": true,
+     "state": "contested"
+    },
+    "imus": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "rizal",
+   "title": "Rizal executed, Polavieja takes command",
+   "time": "December 1896 - January 1897",
+   "narrative": "José Rizal had written a manifesto in prison condemning the uprising, but the authorities suppressed it, and he was executed for rebellion on December 30, 1896. Camilo de Polavieja, who had replaced Blanco as governor-general, steadily gained ground with troops from Spain. On January 1, 1897, a large Spanish force under General José Olaguer Feliú destroyed the Kakarong de Sili fort in Pandi, Bulacan, where about 6,000 Katipuneros under Eusebio Roque had set up a republic. Counts of the dead differ: more than 3,000 in one account, 1,200 on the 1924 memorial.",
+   "positions": {
+    "spexp": {
+     "at": [
+      120.957,
+      14.865
+     ]
+    },
+    "bul": {
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "spexp",
+     "type": "advance",
+     "path": [
+      [
+       120.977,
+       14.596
+      ],
+      [
+       121.0,
+       14.75
+      ],
+      [
+       120.957,
+       14.865
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1896,
+    "month": 12,
+    "end": {
+     "year": 1897,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     121.0,
+     14.7
+    ],
+    "zoom": 9.0
+   },
+   "entities": [
+    {
+     "name": "José Rizal",
+     "wikidata": "Q1500",
+     "role": "executed December 30, 1896"
+    },
+    {
+     "name": "Captaincy General of the Philippines",
+     "wikidata": "Q2721139",
+     "show": true
+    },
+    {
+     "name": "Bulacan",
+     "wikidata": "Q13755",
+     "role": "province of Kakarong de Sili"
+    }
+   ],
+   "features": {
+    "kakarong": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "tejeros",
+   "title": "The Tejeros Convention",
+   "time": "December 1896 - March 1897",
+   "narrative": "An assembly at Imus on December 31 failed to settle who led the movement. On March 22, 1897, a second meeting at Tejeros chose officers for a revolutionary government. Bonifacio chaired it and lost: Aguinaldo, away fighting at Pasong Santol, became president, and Bonifacio's own election as Director of the Interior was questioned by Daniel Tirona, which led him to declare the vote void. Aguinaldo took his oath at Santa Cruz de Malabon (Tanza) the next day, while Bonifacio moved to Naic and issued the Acta de Tejeros.",
+   "positions": {
+    "kat": {
+     "at": [
+      120.764,
+      14.319
+     ]
+    },
+    "cav": {
+     "at": [
+      120.857,
+      14.401
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kat",
+     "type": "march",
+     "path": [
+      [
+       121.238,
+       14.515
+      ],
+      [
+       121.12,
+       14.58
+      ],
+      [
+       121.045,
+       14.5
+      ],
+      [
+       120.95,
+       14.36
+      ],
+      [
+       120.764,
+       14.319
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "cav",
+     "type": "march",
+     "path": [
+      [
+       120.937,
+       14.429
+      ],
+      [
+       120.857,
+       14.401
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1897,
+    "month": 3,
+    "end": {
+     "year": 1897,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     120.85,
+     14.37
+    ],
+    "zoom": 10.8
+   },
+   "entities": [
+    {
+     "name": "Tejeros Convention",
+     "wikidata": "Q13565027",
+     "role": "the election of 22 March 1897"
+    },
+    {
+     "name": "Emilio Aguinaldo",
+     "wikidata": "Q188939",
+     "role": "elected president"
+    },
+    {
+     "name": "Andrés Bonifacio",
+     "wikidata": "Q313604",
+     "role": "repudiated the result"
+    }
+   ],
+   "features": {
+    "tejeros": {
+     "active": true
+    },
+    "naic": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "imusfall",
+   "title": "Spain retakes Imus",
+   "time": "March-June 1897",
+   "narrative": "Reinforced with recruits from Spain, government troops took Imus on March 25, 1897, and General José de Lachambre, at the head of the expeditionary force, offered amnesty to those who would surrender. In May they captured Maragondon, pushing the rebel government to Mount Buntis. By June they had taken a string of smaller Cavite towns with little resistance, and the Spanish plans included gathering the rebels' relatives and friends in camps. Within a few months most of the Cavite heartland was lost.",
+   "positions": {
+    "spexp": {
+     "at": [
+      120.937,
+      14.429
+     ]
+    },
+    "cav": {
+     "at": [
+      120.735,
+      14.274
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "spexp",
+     "type": "advance",
+     "path": [
+      [
+       120.957,
+       14.865
+      ],
+      [
+       120.98,
+       14.7
+      ],
+      [
+       121.0,
+       14.55
+      ],
+      [
+       120.98,
+       14.46
+      ],
+      [
+       120.937,
+       14.429
+      ]
+     ]
+    },
+    {
+     "unit": "cav",
+     "type": "retreat",
+     "path": [
+      [
+       120.857,
+       14.401
+      ],
+      [
+       120.735,
+       14.274
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1897,
+    "month": 3,
+    "end": {
+     "year": 1897,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     120.85,
+     14.35
+    ],
+    "zoom": 10.3
+   },
+   "entities": [
+    {
+     "name": "Captaincy General of the Philippines",
+     "wikidata": "Q2721139",
+     "show": true
+    },
+    {
+     "name": "José de Lachambre",
+     "wikidata": "Q3547487",
+     "role": "Spanish field commander"
+    }
+   ],
+   "features": {
+    "imus": {
+     "state": "captured",
+     "by": "s"
+    },
+    "maragondon": {
+     "active": true,
+     "state": "captured",
+     "by": "s"
+    }
+   }
+  },
+  {
+   "id": "bonifacio",
+   "title": "The death of Bonifacio",
+   "time": "April-May 1897",
+   "narrative": "Aguinaldo's officers arrested Bonifacio after the Naic agreement and reports of abuses. On April 28 Colonel Agapito Bonzon's men attacked him at Limbon, in Indang, wounding him and his brother Procopio and killing Ciriaco. A war council sentenced Andrés and Procopio to death on May 10. Aguinaldo had favoured deporting them but yielded to pressure from Pío del Pilar and other officers. They were executed the same day at the foot of Mount Buntis near Maragondon. Apolinario Mabini later wrote that the killing smothered enthusiasm for the cause and hastened the failure of the rising in Cavite.",
+   "positions": {
+    "kat": {
+     "at": [
+      120.878,
+      14.196
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "kat",
+     "type": "retreat",
+     "path": [
+      [
+       120.764,
+       14.319
+      ],
+      [
+       120.878,
+       14.196
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      120.735,
+      14.274
+     ],
+     "text": "Bonifacio executed, 10 May 1897",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1897,
+    "month": 4,
+    "end": {
+     "year": 1897,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     120.8,
+     14.27
+    ],
+    "zoom": 11.2
+   },
+   "entities": [
+    {
+     "name": "Andrés Bonifacio",
+     "wikidata": "Q313604",
+     "role": "tried and executed"
+    },
+    {
+     "name": "Emilio Aguinaldo",
+     "wikidata": "Q188939",
+     "role": "president of the Tejeros government"
+    }
+   ],
+   "features": {
+    "indang": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "biak",
+   "title": "Retreat to Biak-na-Bato",
+   "time": "June-November 1897",
+   "narrative": "Pushed out of Cavite, Aguinaldo and his men withdrew northward from town to town until they settled at Biak-na-Bato, in San Miguel de Mayumo, Bulacan. There they set up the Republic of Biak-na-Bato in November, under a constitution drafted by Isabelo Artacho and Felix Ferrer on the Cuban model. The camp's exact position is only roughly placed here. Some of Bonifacio's associates, such as Emilio Jacinto and Macario Sakay, never placed their commands under Aguinaldo's authority.",
+   "positions": {
+    "kat": {
+     "state": "hidden"
+    },
+    "cav": {
+     "at": [
+      121.05,
+      15.12
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cav",
+     "type": "retreat",
+     "path": [
+      [
+       120.735,
+       14.274
+      ],
+      [
+       120.95,
+       14.24
+      ],
+      [
+       121.03,
+       14.38
+      ],
+      [
+       121.045,
+       14.5
+      ],
+      [
+       121.12,
+       14.62
+      ],
+      [
+       121.14,
+       14.73
+      ],
+      [
+       121.08,
+       14.93
+      ],
+      [
+       121.05,
+       15.12
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1897,
+    "month": 6,
+    "end": {
+     "year": 1897,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     121.0,
+     14.8
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Republic of Biak-na-Bato",
+     "wikidata": "Q575132",
+     "role": "Aguinaldo's government in the mountains",
+     "show": true
+    },
+    {
+     "name": "Emilio Aguinaldo",
+     "wikidata": "Q188939",
+     "role": "president of the republic"
+    }
+   ],
+   "features": {
+    "biakcamp": {
+     "active": true,
+     "state": "held"
+    },
+    "cavitezone": {
+     "active": false
+    },
+    "routebiak": {
+     "active": true,
+     "line": [
+      [
+       120.735,
+       14.274
+      ],
+      [
+       120.95,
+       14.24
+      ],
+      [
+       121.03,
+       14.38
+      ],
+      [
+       121.045,
+       14.5
+      ],
+      [
+       121.12,
+       14.62
+      ],
+      [
+       121.14,
+       14.73
+      ],
+      [
+       121.08,
+       14.93
+      ],
+      [
+       121.05,
+       15.12
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pact",
+   "title": "The Pact of Biak-na-Bato",
+   "time": "December 1897",
+   "narrative": "Governor-General Fernando Primo de Rivera held that he could take Biak-na-Bato but could not end the rebellion, and offered terms. The lawyer Pedro Paterno shuttled between Manila and the camp for four months. The pact signed on December 14 and 15 provided for the surrender of arms, amnesty and the exile of the leaders, with an indemnity in three instalments. Accounts of the sum differ: 400,000 Mexican pesos in one, 800,000 by the reckoning of Aguinaldo and the historian Teodoro Agoncillo. Aguinaldo and his officers sailed into exile in Hong Kong with the first 400,000. Not all rebel generals complied, and armed clashes resumed.",
+   "positions": {
+    "cav": {
+     "state": "hidden"
+    },
+    "junta": {
+     "at": [
+      114.17,
+      22.285
+     ]
+    }
+   },
+   "date": {
+    "year": 1897,
+    "month": 12,
+    "end": {
+     "year": 1897,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     117.0,
+     18.2
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Pact of Biak-na-Bato",
+     "wikidata": "Q2268076",
+     "role": "the truce"
+    },
+    {
+     "name": "Republic of Biak-na-Bato",
+     "wikidata": "Q575132",
+     "show": true
+    },
+    {
+     "name": "Fernando Primo de Rivera",
+     "wikidata": "Q608679",
+     "role": "Spanish governor-general"
+    }
+   ],
+   "features": {
+    "hongkong": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "manilabay",
+   "title": "Dewey destroys the Spanish fleet",
+   "time": "May 1, 1898",
+   "narrative": "With the Spanish-American War begun, Commodore George Dewey brought the US Asiatic Squadron from the China coast to Manila Bay and destroyed the Spanish squadron at the Battle of Manila Bay on May 1, 1898. The American victory changed the position of the exiles in Hong Kong, who met on May 4 and agreed that Aguinaldo should go home to lead a renewed struggle, with American help arranged through the consuls. Dewey's route from Hong Kong is drawn schematically.",
+   "positions": {
+    "usfleet": {
+     "at": [
+      120.93,
+      14.49
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "usfleet",
+     "type": "sail",
+     "path": [
+      [
+       114.17,
+       22.285
+      ],
+      [
+       116.0,
+       19.5
+      ],
+      [
+       118.5,
+       16.8
+      ],
+      [
+       119.8,
+       15.0
+      ],
+      [
+       120.2,
+       14.4
+      ],
+      [
+       120.6,
+       14.33
+      ],
+      [
+       120.82,
+       14.5
+      ],
+      [
+       120.92,
+       14.535
+      ],
+      [
+       120.93,
+       14.49
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 5,
+    "end": {
+     "year": 1898,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     117.0,
+     18.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Manila Bay",
+     "wikidata": "Q528550",
+     "role": "American naval victory"
+    },
+    {
+     "name": "George Dewey",
+     "wikidata": "Q467093",
+     "role": "US commodore"
+    },
+    {
+     "name": "Spanish–American War",
+     "wikidata": "Q12583",
+     "role": "the wider war"
+    }
+   ],
+   "features": {
+    "manilabay": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "return",
+   "title": "Aguinaldo returns",
+   "time": "May 17-24, 1898",
+   "narrative": "Aguinaldo left Hong Kong on May 17 aboard the American revenue cutter USS McCulloch and reached Cavite on May 19. He met Dewey aboard the Olympia. Aguinaldo later said Dewey promised that the United States wanted no colonies and would recognise independence; Dewey denied making any official commitment. Arms bought in Hong Kong were landed, and on May 24 Aguinaldo announced that he was taking command of all Filipino forces under a dictatorial government, to give way later to an elected president. The two men's accounts of their talks differ.",
+   "positions": {
+    "junta": {
+     "at": [
+      120.909,
+      14.482
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "junta",
+     "type": "sail",
+     "path": [
+      [
+       114.17,
+       22.285
+      ],
+      [
+       116.0,
+       19.5
+      ],
+      [
+       118.5,
+       16.8
+      ],
+      [
+       119.8,
+       15.0
+      ],
+      [
+       120.2,
+       14.4
+      ],
+      [
+       120.6,
+       14.33
+      ],
+      [
+       120.82,
+       14.5
+      ],
+      [
+       120.909,
+       14.482
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 5,
+    "end": {
+     "year": 1898,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     118.0,
+     17.5
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Emilio Aguinaldo",
+     "wikidata": "Q188939",
+     "role": "returned from exile"
+    },
+    {
+     "name": "Spanish–American War",
+     "wikidata": "Q12583",
+     "role": "the wider war"
+    },
+    {
+     "name": "Cavite",
+     "wikidata": "Q13785",
+     "role": "province where he landed"
+    }
+   ],
+   "features": {
+    "routesea": {
+     "active": true,
+     "line": [
+      [
+       114.17,
+       22.285
+      ],
+      [
+       114.634,
+       21.5906
+      ],
+      [
+       115.0935,
+       20.8949
+      ],
+      [
+       115.5488,
+       20.198
+      ],
+      [
+       116.0,
+       19.5
+      ],
+      [
+       116.6324,
+       18.8281
+      ],
+      [
+       117.2597,
+       18.154
+      ],
+      [
+       117.8821,
+       17.478
+      ],
+      [
+       118.5,
+       16.8
+      ],
+      [
+       118.9359,
+       16.2009
+      ],
+      [
+       119.3692,
+       15.6009
+      ],
+      [
+       119.8,
+       15.0
+      ],
+      [
+       120.2,
+       14.4
+      ],
+      [
+       120.6,
+       14.33
+      ],
+      [
+       120.82,
+       14.5
+      ],
+      [
+       120.909,
+       14.482
+      ]
+     ]
+    },
+    "caviteport": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "uprising",
+   "title": "Luzon rises again",
+   "time": "May-June 1898",
+   "narrative": "After unloading the arms, Aguinaldo issued proclamations and ordered the Cavite shipyard at Dalahican occupied. On May 21 he called for a general rising at noon on May 31. Filipino volunteers deserted the Spanish army. Within a week the rebels held Imus, Parañaque, Bacoor and Las Piñas and about 5,000 prisoners; in Pampanga they took San Fernando and Macabebe. By June nearly all of Luzon, apart from Manila and the port of Cavite, was in Filipino hands and Manila was besieged.",
+   "positions": {
+    "junta": {
+     "state": "hidden"
+    },
+    "cav": {
+     "at": [
+      120.977,
+      14.596
+     ],
+     "state": "engaged"
+    },
+    "bul": {
+     "at": [
+      120.687,
+      15.027
+     ],
+     "state": "ready"
+    },
+    "spexp": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "cav",
+     "type": "advance",
+     "path": [
+      [
+       120.9,
+       14.433
+      ],
+      [
+       120.94,
+       14.43
+      ],
+      [
+       120.99,
+       14.47
+      ],
+      [
+       121.0,
+       14.54
+      ],
+      [
+       120.977,
+       14.596
+      ]
+     ],
+     "label": "Siege of Manila"
+    },
+    {
+     "unit": "bul",
+     "type": "march",
+     "path": [
+      [
+       120.957,
+       14.865
+      ],
+      [
+       120.8,
+       14.95
+      ],
+      [
+       120.687,
+       15.027
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 5,
+    "end": {
+     "year": 1898,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     121.0,
+     14.5
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Emilio Aguinaldo",
+     "wikidata": "Q188939",
+     "role": "leader of the renewed uprising"
+    },
+    {
+     "name": "Captaincy General of the Philippines",
+     "wikidata": "Q2721139",
+     "show": true
+    },
+    {
+     "name": "Manila",
+     "wikidata": "Q1461",
+     "role": "besieged capital"
+    }
+   ],
+   "features": {
+    "northfree": {
+     "active": true,
+     "state": "held"
+    },
+    "southfree": {
+     "active": true,
+     "state": "held"
+    },
+    "manila": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "independence",
+   "title": "Independence proclaimed at Kawit",
+   "time": "June 12, 1898",
+   "narrative": "On June 12, 1898, Aguinaldo proclaimed Philippine independence at his house in Cavite El Viejo, now Kawit. Ambrosio Rianzares Bautista wrote the declaration and read it in Spanish; the flag, first raised in victory at Alapan on May 28, was unfurled again, and the national anthem was played for the first time. Under Apolinario Mabini's urging the dictatorship became a revolutionary government on June 23. Neither Spain nor the United States recognised the declaration, and the American generals grew suspicious of Aguinaldo's intentions.",
+   "date": {
+    "year": 1898,
+    "month": 6,
+    "end": {
+     "year": 1898,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     120.9,
+     14.45
+    ],
+    "zoom": 10.8
+   },
+   "entities": [
+    {
+     "name": "Philippine Declaration of Independence",
+     "wikidata": "Q69772",
+     "role": "12 June 1898"
+    },
+    {
+     "name": "Kawit",
+     "wikidata": "Q62755",
+     "role": "the proclamation site"
+    },
+    {
+     "name": "Emilio Aguinaldo",
+     "wikidata": "Q188939",
+     "role": "proclaimed independence"
+    }
+   ],
+   "features": {
+    "kawit": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "fallmanila",
+   "title": "Manila surrenders to the Americans",
+   "time": "August-September 1898",
+   "narrative": "The Eighth Army Corps under Major General Wesley Merritt arrived and, by a secret arrangement among Dewey, Merritt and the acting governor-general Fermín Jáudenes, the Spanish agreed to a staged battle and surrender of Intramuros. On August 13 the Americans took the city; Filipino troops made their own attack. Aguinaldo asked for a joint occupation, but Washington ordered that the Americans alone hold Manila, and after further talks the Filipino forces withdrew from the city on September 15. The exclusion was deeply resented.",
+   "positions": {
+    "us": {
+     "at": [
+      120.977,
+      14.596
+     ],
+     "state": "engaged"
+    },
+    "cav": {
+     "at": [
+      121.076,
+      14.561
+     ]
+    },
+    "spmanila": {
+     "state": "captured",
+     "by": "u"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us",
+     "type": "landing",
+     "path": [
+      [
+       120.909,
+       14.482
+      ],
+      [
+       120.977,
+       14.596
+      ]
+     ]
+    },
+    {
+     "unit": "cav",
+     "type": "retreat",
+     "path": [
+      [
+       120.977,
+       14.596
+      ],
+      [
+       121.076,
+       14.561
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 8,
+    "end": {
+     "year": 1898,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     120.98,
+     14.58
+    ],
+    "zoom": 10.6
+   },
+   "entities": [
+    {
+     "name": "Wesley Merritt",
+     "wikidata": "Q889233",
+     "role": "US commander"
+    },
+    {
+     "name": "Manila",
+     "wikidata": "Q1461",
+     "role": "surrendered 13 August"
+    },
+    {
+     "name": "Captaincy General of the Philippines",
+     "wikidata": "Q2721139",
+     "show": true
+    }
+   ],
+   "features": {
+    "manila": {
+     "state": "captured",
+     "by": "u"
+    }
+   }
+  },
+  {
+   "id": "malolos",
+   "title": "The republic at Malolos",
+   "time": "September 1898 - January 1899",
+   "narrative": "The revolutionary government held elections and the Malolos Congress met at Barasoain Church in Malolos on September 15. It drafted the Malolos Constitution, which Aguinaldo signed on January 21, 1899 after changes demanded by Mabini. Two days later the Philippine Republic was inaugurated at Malolos with Aguinaldo as president. In December 1898 the Treaty of Paris between Spain and the United States transferred the islands, a settlement to which the Filipinos were not party.",
+   "positions": {
+    "spmanila": {
+     "state": "hidden"
+    },
+    "cav": {
+     "at": [
+      120.811,
+      14.844
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cav",
+     "type": "march",
+     "path": [
+      [
+       121.076,
+       14.561
+      ],
+      [
+       121.0,
+       14.7
+      ],
+      [
+       120.811,
+       14.844
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 9,
+    "end": {
+     "year": 1899,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     120.9,
+     14.75
+    ],
+    "zoom": 9.3
+   },
+   "entities": [
+    {
+     "name": "First Philippine Republic",
+     "wikidata": "Q1361989",
+     "role": "Malolos republic",
+     "show": true
+    },
+    {
+     "name": "Treaty of Paris (1898)",
+     "wikidata": "Q847137",
+     "role": "Spain cedes the islands"
+    }
+   ],
+   "features": {
+    "malolos": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "war",
+   "title": "The Philippine-American War begins",
+   "time": "February-June 1899",
+   "narrative": "On February 4, 1899, an American sentry patrolling between the Filipino and American lines round Manila shot a Filipino soldier, and the fire that was returned grew into a second battle for Manila and a new war. Aguinaldo sent word that the firing had been against his orders; by his account General Elwell Otis replied that the fighting, having begun, must go on, and on June 2 the republic formally declared war. The revolution against Spain thus turned into the war with the United States, which the American side counted as an insurrection.",
+   "positions": {
+    "cav": {
+     "at": [
+      121.012,
+      14.603
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cav",
+     "type": "advance",
+     "path": [
+      [
+       120.811,
+       14.844
+      ],
+      [
+       120.97,
+       14.67
+      ],
+      [
+       121.012,
+       14.603
+      ]
+     ],
+     "label": "Battle of Manila, Feb 1899",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1899,
+    "month": 2,
+    "end": {
+     "year": 1899,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     120.98,
+     14.7
+    ],
+    "zoom": 9.4
+   },
+   "entities": [
+    {
+     "name": "Philippine–American War",
+     "wikidata": "Q214456",
+     "role": "the successor conflict"
+    },
+    {
+     "name": "First Philippine Republic",
+     "wikidata": "Q1361989",
+     "show": true
+    }
+   ],
+   "features": {
+    "manila": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "malvar",
+   "title": "Malvar's surrender in Batangas",
+   "time": "April 1902",
+   "narrative": "Aguinaldo was captured on March 23, 1901 and pledged allegiance to the United States in April, but the war went on. General Miguel Malvar took over the leadership and reorganised the forces of southern Luzon. From January 1902 General J. Franklin Bell's scorched-earth campaign in Batangas wore them down, and on April 16, 1902 Malvar surrendered to Bell at Rosario. A 2002 proclamation by the Philippine president dates the end of the war to that surrender; the United States ended its military government on July 2 and proclaimed an amnesty on July 4.",
+   "positions": {
+    "cav": {
+     "state": "hidden"
+    },
+    "us": {
+     "state": "hidden"
+    },
+    "usfleet": {
+     "state": "hidden"
+    },
+    "bul": {
+     "state": "hidden"
+    },
+    "malvar": {
+     "at": [
+      121.206,
+      13.846
+     ],
+     "state": "routed"
+    }
+   },
+   "date": {
+    "year": 1902,
+    "month": 4,
+    "end": {
+     "year": 1902,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     121.0,
+     14.1
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Miguel Malvar",
+     "wikidata": "Q954412",
+     "role": "surrendered April 16, 1902"
+    },
+    {
+     "name": "Philippine–American War",
+     "wikidata": "Q214456",
+     "role": "the successor conflict"
+    }
+   ],
+   "features": {
+    "northfree": {
+     "active": false
+    },
+    "southfree": {
+     "active": false
+    },
+    "rosario": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

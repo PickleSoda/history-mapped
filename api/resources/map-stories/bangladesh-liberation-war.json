@@ -1,0 +1,2219 @@
+{
+ "schema": 3,
+ "slug": "bangladesh-liberation-war",
+ "kind": "war",
+ "entity": {
+  "name": "Bangladesh Liberation War",
+  "wikidata": "Q371394"
+ },
+ "title": "Bangladesh Liberation War, 1971",
+ "date_label": "March – December 1971",
+ "year": 1971,
+ "period": {
+  "start": {
+   "year": 1971,
+   "month": 3
+  },
+  "end": {
+   "year": 1972,
+   "month": 7
+  }
+ },
+ "camera": {
+  "center": [
+   90.2,
+   23.8
+  ],
+  "zoom": 6.0
+ },
+ "intro": "The Bangladesh Liberation War of 1971 was an armed conflict sparked by the rise of the Bengali nationalist and self-determination movement in East Pakistan, and it ended in the independence of Bangladesh with India's help. It began on the night of 25 March with Operation Searchlight, launched by the Pakistani military junta on the orders of Yahya Khan, which the article says initiated the Bangladesh genocide. The Mukti Bahini, formed of Bengali soldiers, paramilitaries and civilians, waged a guerrilla war with Indian training and supplies, while a provisional government was formed and some 10 million refugees fled to India. India entered on 3 December after Pakistani air strikes, and Pakistan's forces in the east surrendered in Dhaka on 16 December. This story follows the war from Dhaka and Chittagong, through the guerrilla months, to the surrender and the Simla Agreement.",
+ "outcome": "East Pakistan became independent Bangladesh. Pakistan's Eastern Command surrendered in Dhaka on 16 December 1971 and about 93,000 prisoners were taken, most of them uniformed personnel; Pakistan recognised the new state under the 1972 Simla Agreement.",
+ "uncertainty": "Deaths in Bangladesh are contested: Bangladeshi media and reference books give 300,000 to 3,000,000, independent researchers including a British Medical Journal study 125,000 to 505,000, and R. J. Rummel 1.5 million. The article reports the rape of 200,000 to 400,000 women and says the exact numbers are debated. For Biharis killed by Bengalis, Bihari representatives said 500,000 in June 1971 and Rummel gives 150,000. Genocide is the term used in almost every major publication in Bangladesh; in Pakistan the accusations against Pakistani forces are disputed. The main article gives the 93,000 as troops; the India–Pakistan war article counts about 93,000 prisoners (about 90,000 in another section), of whom 79,676 to 81,000 were uniformed and the rest civilians. The two articles also place Boyra differently: one among Bengali attacks on border posts, the other among Indian battles before the formal war. The Pakistani-held extent, refugee areas, border front, unit movements, the three prongs toward Dhaka and the Boyra and Kamalpur points (Wikidata) are reconstructed approximations.",
+ "legend": [
+  {
+   "swatch": "#15803d",
+   "label": "Bangladesh and Mukti Bahini",
+   "style": "dot"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Pakistan",
+   "style": "dot"
+  },
+  {
+   "swatch": "#ea580c",
+   "label": "India",
+   "style": "dot"
+  },
+  {
+   "swatch": "#ea580c",
+   "label": "Advance routes (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Bangladesh Liberation War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War",
+   "kind": "web"
+  },
+  {
+   "title": "India–Pakistan war of 1971 — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Indo-Pakistani_war_of_1971",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Jackpot — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Jackpot",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Boyra — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Boyra",
+   "kind": "web"
+  },
+  {
+   "title": "Simla Agreement — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Simla_Agreement",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "bd",
+   "name": "Bangladesh and Mukti Bahini",
+   "color": "#15803d",
+   "polity": {
+    "name": "Provisional Government of Bangladesh",
+    "wikidata": "Q3349507"
+   }
+  },
+  {
+   "id": "pk",
+   "name": "Pakistan",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Pakistan",
+    "wikidata": "Q843"
+   }
+  },
+  {
+   "id": "in",
+   "name": "India",
+   "color": "#ea580c",
+   "polity": {
+    "name": "India",
+    "wikidata": "Q668"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "pak-army",
+   "side": "pk",
+   "kind": "army",
+   "label": "Pakistan Army, Dhaka"
+  },
+  {
+   "id": "mukti-e",
+   "side": "bd",
+   "kind": "group",
+   "label": "Mukti Bahini, east"
+  },
+  {
+   "id": "mukti-w",
+   "side": "bd",
+   "kind": "group",
+   "label": "Mukti Bahini, west"
+  },
+  {
+   "id": "refugees",
+   "side": "bd",
+   "kind": "group",
+   "label": "Refugees to India"
+  },
+  {
+   "id": "commandos",
+   "side": "bd",
+   "kind": "group",
+   "label": "Naval commandos"
+  },
+  {
+   "id": "ind-w",
+   "side": "in",
+   "kind": "army",
+   "label": "Indian western axis"
+  },
+  {
+   "id": "ind-n",
+   "side": "in",
+   "kind": "army",
+   "label": "Indian northern axis"
+  },
+  {
+   "id": "ind-e",
+   "side": "in",
+   "kind": "army",
+   "label": "Indian eastern axis"
+  },
+  {
+   "id": "ind-fleet",
+   "side": "in",
+   "kind": "fleet",
+   "label": "INS Vikrant group"
+  }
+ ],
+ "features": [
+  {
+   "id": "dhaka",
+   "kind": "city",
+   "label": "Dhaka",
+   "at": [
+    90.394,
+    23.729
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dhaka",
+    "wikidata": "Q1354"
+   }
+  },
+  {
+   "id": "ctg",
+   "kind": "port",
+   "label": "Chittagong",
+   "at": [
+    91.8325,
+    22.335
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chittagong",
+    "wikidata": "Q376749"
+   }
+  },
+  {
+   "id": "sylhet",
+   "kind": "city",
+   "label": "Sylhet",
+   "at": [
+    91.867,
+    24.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sylhet",
+    "wikidata": "Q466221"
+   }
+  },
+  {
+   "id": "khulna",
+   "kind": "city",
+   "label": "Khulna",
+   "at": [
+    89.55,
+    22.817
+   ],
+   "active": false,
+   "entity": {
+    "name": "Khulna",
+    "wikidata": "Q243325"
+   }
+  },
+  {
+   "id": "jessore",
+   "kind": "city",
+   "label": "Jessore",
+   "at": [
+    89.217,
+    23.167
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jashore",
+    "wikidata": "Q1688300"
+   }
+  },
+  {
+   "id": "rajshahi",
+   "kind": "city",
+   "label": "Rajshahi",
+   "at": [
+    88.6,
+    24.367
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rajshahi",
+    "wikidata": "Q322155"
+   }
+  },
+  {
+   "id": "kolkata",
+   "kind": "city",
+   "label": "Kolkata",
+   "at": [
+    88.364,
+    22.573
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kolkata",
+    "wikidata": "Q1348"
+   }
+  },
+  {
+   "id": "agartala",
+   "kind": "city",
+   "label": "Agartala",
+   "at": [
+    91.282,
+    23.831
+   ],
+   "active": false,
+   "entity": {
+    "name": "Agartala"
+   }
+  },
+  {
+   "id": "meherpur",
+   "kind": "town",
+   "label": "Meherpur",
+   "at": [
+    88.637,
+    23.782
+   ],
+   "active": false,
+   "entity": {
+    "name": "Meherpur",
+    "wikidata": "Q2193272"
+   }
+  },
+  {
+   "id": "mongla",
+   "kind": "port",
+   "label": "Mongla",
+   "at": [
+    89.6,
+    22.477
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mongla"
+   }
+  },
+  {
+   "id": "narayanganj",
+   "kind": "port",
+   "label": "Narayanganj",
+   "at": [
+    90.499,
+    23.624
+   ],
+   "active": false,
+   "entity": {
+    "name": "Narayanganj"
+   }
+  },
+  {
+   "id": "chandpur",
+   "kind": "port",
+   "label": "Chandpur",
+   "at": [
+    90.643,
+    23.231
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chandpur"
+   }
+  },
+  {
+   "id": "barisal",
+   "kind": "port",
+   "label": "Barisal",
+   "at": [
+    90.37,
+    22.705
+   ],
+   "active": false,
+   "entity": {
+    "name": "Barisal"
+   }
+  },
+  {
+   "id": "coxs",
+   "kind": "port",
+   "label": "Cox's Bazar",
+   "at": [
+    91.98,
+    21.442
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cox's Bazar",
+    "wikidata": "Q949746"
+   }
+  },
+  {
+   "id": "lalmonirhat",
+   "kind": "town",
+   "label": "Lalmonirhat",
+   "at": [
+    89.446,
+    25.916
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lalmonirhat"
+   }
+  },
+  {
+   "id": "boyra",
+   "kind": "site",
+   "label": "Battle of Boyra, 22 November 1971",
+   "at": [
+    88.979,
+    23.211
+   ],
+   "entity": {
+    "name": "Battle of Boyra",
+    "wikidata": "Q4870540"
+   },
+   "active": false
+  },
+  {
+   "id": "kamalpur",
+   "kind": "site",
+   "label": "Kamalpur border post",
+   "at": [
+    89.869,
+    25.213
+   ],
+   "entity": {
+    "name": "Battle of Kamalpur",
+    "wikidata": "Q4871373"
+   },
+   "active": false
+  },
+  {
+   "id": "jagannath",
+   "kind": "site",
+   "label": "Jagannath Hall, Dhaka University",
+   "at": [
+    90.397,
+    23.732
+   ],
+   "entity": {
+    "name": "Jagannath Hall"
+   },
+   "active": false
+  },
+  {
+   "id": "surrender-site",
+   "kind": "site",
+   "label": "Surrender, 16 December 1971",
+   "at": [
+    90.405,
+    23.742
+   ],
+   "entity": {
+    "name": "Pakistani Instrument of Surrender",
+    "wikidata": "Q3351237"
+   },
+   "active": false
+  },
+  {
+   "id": "control",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Area retaken by the Pakistan Army, by mid-May",
+   "area": [
+    [
+     [
+      91.871,
+      22.3296
+     ],
+     [
+      91.8619,
+      22.3114
+     ],
+     [
+      91.8437,
+      22.3006
+     ],
+     [
+      91.822,
+      22.3004
+     ],
+     [
+      90.4869,
+      22.6382
+     ],
+     [
+      90.4742,
+      22.6104
+     ],
+     [
+      90.3757,
+      22.5702
+     ],
+     [
+      89.529,
+      22.6835
+     ],
+     [
+      89.4586,
+      22.7117
+     ],
+     [
+      89.0842,
+      23.1098
+     ],
+     [
+      88.4662,
+      24.3092
+     ],
+     [
+      88.4519,
+      24.3641
+     ],
+     [
+      88.4636,
+      24.4195
+     ],
+     [
+      89.1123,
+      25.8031
+     ],
+     [
+      89.1923,
+      25.8745
+     ],
+     [
+      89.2772,
+      25.8827
+     ],
+     [
+      89.3533,
+      25.8477
+     ],
+     [
+      90.4435,
+      24.8867
+     ],
+     [
+      91.8507,
+      25.0341
+     ],
+     [
+      91.9625,
+      25.0034
+     ],
+     [
+      92.0154,
+      24.9091
+     ],
+     [
+      91.9948,
+      24.831
+     ],
+     [
+      91.1198,
+      23.9468
+     ],
+     [
+      91.0985,
+      23.9359
+     ],
+     [
+      91.8681,
+      22.3495
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "pk"
+  },
+  {
+   "id": "refuge",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Refugee camps in India (approximate)",
+   "area": [
+    [
+     [
+      88.4518,
+      22.4652
+     ],
+     [
+      88.345,
+      22.4392
+     ],
+     [
+      88.2686,
+      22.4708
+     ],
+     [
+      88.2184,
+      22.5617
+     ],
+     [
+      87.9917,
+      24.9985
+     ],
+     [
+      88.0282,
+      25.0991
+     ],
+     [
+      88.1336,
+      25.1448
+     ],
+     [
+      88.243,
+      25.1074
+     ],
+     [
+      88.2858,
+      25.0371
+     ],
+     [
+      88.6441,
+      23.4267
+     ],
+     [
+      88.5084,
+      22.5528
+     ]
+    ],
+    [
+     [
+      91.4465,
+      23.465
+     ],
+     [
+      91.4219,
+      23.4816
+     ],
+     [
+      91.2147,
+      23.7938
+     ],
+     [
+      91.2034,
+      23.833
+     ],
+     [
+      91.2171,
+      23.8716
+     ],
+     [
+      92.1265,
+      24.43
+     ],
+     [
+      92.1713,
+      24.4419
+     ],
+     [
+      92.2157,
+      24.4287
+     ],
+     [
+      92.2481,
+      24.381
+     ],
+     [
+      92.233,
+      24.3267
+     ],
+     [
+      91.5428,
+      23.4869
+     ],
+     [
+      91.4914,
+      23.4588
+     ]
+    ],
+    [
+     [
+      90.0749,
+      25.4778
+     ],
+     [
+      90.0795,
+      25.5561
+     ],
+     [
+      90.157,
+      25.6323
+     ],
+     [
+      91.6882,
+      26.263
+     ],
+     [
+      91.8048,
+      26.2656
+     ],
+     [
+      91.874,
+      26.2162
+     ],
+     [
+      92.0295,
+      25.5711
+     ],
+     [
+      92.0058,
+      25.497
+     ],
+     [
+      91.9409,
+      25.4468
+     ],
+     [
+      90.2269,
+      25.3753
+     ],
+     [
+      90.1193,
+      25.4104
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "in"
+  },
+  {
+   "id": "front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Western border front, autumn 1971 (approximate)",
+   "area": [
+    [
+     89.6928,
+     25.8805
+    ],
+    [
+     89.189,
+     23.0959
+    ],
+    [
+     89.0875,
+     23.0095
+    ],
+    [
+     88.9514,
+     22.9876
+    ],
+    [
+     88.824,
+     23.0371
+    ],
+    [
+     88.422,
+     23.6734
+    ],
+    [
+     88.3914,
+     23.7894
+    ],
+    [
+     88.7704,
+     25.3866
+    ],
+    [
+     89.2671,
+     26.0731
+    ],
+    [
+     89.4411,
+     26.1408
+    ],
+    [
+     89.6179,
+     26.0793
+    ],
+    [
+     89.6894,
+     25.9673
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "bd"
+  },
+  {
+   "id": "advance-w",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Western prong to Dhaka (reconstructed)",
+   "line": [
+    [
+     88.979,
+     23.211
+    ],
+    [
+     89.217,
+     23.167
+    ],
+    [
+     89.5447,
+     23.1677
+    ],
+    [
+     89.8723,
+     23.1677
+    ],
+    [
+     90.2,
+     23.167
+    ],
+    [
+     90.2499,
+     23.3585
+    ],
+    [
+     90.3,
+     23.55
+    ],
+    [
+     90.394,
+     23.729
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "advance-n",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Northern prong to Dhaka (reconstructed)",
+   "line": [
+    [
+     89.869,
+     25.213
+    ],
+    [
+     89.8844,
+     24.8923
+    ],
+    [
+     89.8997,
+     24.5717
+    ],
+    [
+     89.915,
+     24.251
+    ],
+    [
+     90.155,
+     23.9902
+    ],
+    [
+     90.394,
+     23.729
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "advance-e",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Eastern prong to Dhaka (reconstructed)",
+   "line": [
+    [
+     91.209,
+     23.868
+    ],
+    [
+     91.01,
+     24.037
+    ],
+    [
+     90.976,
+     24.052
+    ],
+    [
+     90.715,
+     23.92
+    ],
+    [
+     90.394,
+     23.729
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "searchlight",
+   "title": "Operation Searchlight in Dhaka",
+   "time": "25 March 1971",
+   "narrative": "On the night of 25 March 1971 the Pakistan Army, acting under the orders of Yahya Khan, began Operation Searchlight in East Pakistan. Foreign journalists had been deported beforehand. The plan was to take the major cities by 26 March and end political and military opposition within a month. Violence centred on Dhaka, then the provincial capital, and fell hard on the University of Dacca: an estimated 600 to 700 residents of Jagannath Hall, its only Hindu hall, were killed. The army denied any cold-blooded killings at the university; Pakistan's Hamoodur Rahman Commission concluded that overwhelming force was used. According to the Asia Times, Bengali members of the military services were disarmed and killed. Sheikh Mujibur Rahman was arrested.",
+   "positions": {
+    "pak-army": {
+     "at": [
+      90.394,
+      23.729
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      90.33,
+      23.8
+     ],
+     "text": "Dhaka: army moves in on the night of 25 March",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1971,
+    "month": 3,
+    "end": {
+     "year": 1971,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     90.2,
+     23.7
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "East Pakistan",
+     "wikidata": "Q842931",
+     "role": "province where the operation began",
+     "show": true
+    },
+    {
+     "name": "Pakistan",
+     "wikidata": "Q843",
+     "role": "state whose army carried it out",
+     "show": true
+    },
+    {
+     "name": "Operation Searchlight",
+     "wikidata": "Q2985554",
+     "role": "the crackdown"
+    },
+    {
+     "name": "Yahya Khan",
+     "wikidata": "Q333981",
+     "role": "ordered the operation"
+    },
+    {
+     "name": "Sheikh Mujibur Rahman",
+     "wikidata": "Q191375",
+     "role": "arrested leader of the Awami League"
+    }
+   ],
+   "features": {
+    "dhaka": {
+     "active": true
+    },
+    "jagannath": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "declaration",
+   "title": "Declaration from Chittagong",
+   "time": "26 March 1971",
+   "narrative": "News of Mujibur Rahman's arrest reached the radio station in Chittagong. Major Ziaur Rahman, who had begun to rebel with his troops and had been asked to guard the station, broadcast a declaration on 26 March. He spoke on behalf of Mujibur Rahman and announced the establishment of the Independent People's Republic of Bangladesh. The Kalurghat transmitter was weak, but a Japanese ship in the Bay of Bengal picked up the message, and Radio Australia and later the BBC re-broadcast it. 26 March is the official Independence Day of Bangladesh. Bengali soldiers, paramilitaries and civilians began to resist across the province.",
+   "positions": {
+    "mukti-e": {
+     "at": [
+      91.8325,
+      22.335
+     ]
+    }
+   },
+   "date": {
+    "year": 1971,
+    "month": 3,
+    "end": {
+     "year": 1971,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     90.4,
+     23.2
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Ziaur Rahman",
+     "wikidata": "Q198313",
+     "role": "read the declaration of independence"
+    },
+    {
+     "name": "Chittagong",
+     "wikidata": "Q376749",
+     "role": "city of the Kalurghat radio station"
+    },
+    {
+     "name": "Bangladesh",
+     "wikidata": "Q902",
+     "role": "state proclaimed"
+    }
+   ],
+   "features": {
+    "ctg": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "crackdown",
+   "title": "The army retakes the towns",
+   "time": "April – May 1971",
+   "narrative": "Resistance at first was spontaneous and disorganised. Pakistan airlifted in two infantry divisions and reorganised its forces, and it raised paramilitaries, the Razakars, Al-Badr and Al-Shams, drawn mostly from the Muslim League and Islamist groups, along with Bengalis opposed to independence and Bihari Muslims settled since Partition. The main phase of Operation Searchlight ended in mid-May with the fall of the last major town held by the Bengalis. The Operation Jackpot article says the army drove the armed Bengali fighters across the Indian border; Bengali soldiers kept defecting to the Mukti Bahini, which drew weapons from India.",
+   "positions": {
+    "mukti-e": {
+     "at": [
+      91.282,
+      23.831
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mukti-e",
+     "type": "retreat",
+     "path": [
+      [
+       91.8325,
+       22.335
+      ],
+      [
+       91.7,
+       22.9
+      ],
+      [
+       91.18,
+       23.461
+      ],
+      [
+       91.282,
+       23.831
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1971,
+    "month": 4,
+    "end": {
+     "year": 1971,
+     "month": 5
+    }
+   },
+   "entities": [
+    {
+     "name": "Mukti Bahini",
+     "wikidata": "Q2428759",
+     "role": "Bengali guerrilla force"
+    },
+    {
+     "name": "Pakistan Army",
+     "wikidata": "Q2078095",
+     "role": "reasserted control"
+    },
+    {
+     "name": "East Pakistan",
+     "wikidata": "Q842931",
+     "show": true
+    }
+   ],
+   "features": {
+    "control": {
+     "active": true,
+     "area": [
+      [
+       [
+        91.871,
+        22.3296
+       ],
+       [
+        91.8619,
+        22.3114
+       ],
+       [
+        91.8437,
+        22.3006
+       ],
+       [
+        91.822,
+        22.3004
+       ],
+       [
+        90.4869,
+        22.6382
+       ],
+       [
+        90.4742,
+        22.6104
+       ],
+       [
+        90.3757,
+        22.5702
+       ],
+       [
+        89.529,
+        22.6835
+       ],
+       [
+        89.4586,
+        22.7117
+       ],
+       [
+        89.0842,
+        23.1098
+       ],
+       [
+        88.4662,
+        24.3092
+       ],
+       [
+        88.4519,
+        24.3641
+       ],
+       [
+        88.4636,
+        24.4195
+       ],
+       [
+        89.1123,
+        25.8031
+       ],
+       [
+        89.1923,
+        25.8745
+       ],
+       [
+        89.2772,
+        25.8827
+       ],
+       [
+        89.3533,
+        25.8477
+       ],
+       [
+        90.4435,
+        24.8867
+       ],
+       [
+        91.8507,
+        25.0341
+       ],
+       [
+        91.9625,
+        25.0034
+       ],
+       [
+        92.0154,
+        24.9091
+       ],
+       [
+        91.9948,
+        24.831
+       ],
+       [
+        91.1198,
+        23.9468
+       ],
+       [
+        91.0985,
+        23.9359
+       ],
+       [
+        91.8681,
+        22.3495
+       ]
+      ]
+     ]
+    },
+    "khulna": {
+     "active": true
+    },
+    "rajshahi": {
+     "active": true
+    },
+    "sylhet": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "exodus",
+   "title": "A government in exile and ten million refugees",
+   "time": "17 April 1971 onward",
+   "narrative": "A provisional government was formed on 17 April 1971 at Meherpur, in western Bangladesh on the Indian border. Mujibur Rahman, in prison in Pakistan, was named president, with Syed Nazrul Islam as acting president, Tajuddin Ahmad as prime minister and M. A. G. Osmani as commander-in-chief. As the fighting grew, an estimated 10 million Bengalis took refuge in the Indian states of Assam and West Bengal; the India–Pakistan war article adds camps set up along the border by Bihar, Meghalaya and Tripura. Indira Gandhi concluded that India would be economically better off going to war than taking in millions of refugees.",
+   "positions": {
+    "refugees": {
+     "at": [
+      88.364,
+      22.573
+     ]
+    },
+    "mukti-w": {
+     "at": [
+      88.637,
+      23.782
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "refugees",
+     "type": "migrate",
+     "path": [
+      [
+       90.394,
+       23.729
+      ],
+      [
+       89.217,
+       23.167
+      ],
+      [
+       88.9,
+       22.9
+      ],
+      [
+       88.364,
+       22.573
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1971,
+    "month": 4,
+    "end": {
+     "year": 1971,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     90.0,
+     23.8
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Provisional Government of Bangladesh",
+     "wikidata": "Q3349507",
+     "role": "formed at Meherpur",
+     "show": true
+    },
+    {
+     "name": "Tajuddin Ahmad",
+     "wikidata": "Q2975772",
+     "role": "prime minister"
+    },
+    {
+     "name": "M. A. G. Osmani",
+     "wikidata": "Q140085",
+     "role": "commander-in-chief"
+    },
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "role": "host of the refugees",
+     "show": true
+    }
+   ],
+   "features": {
+    "meherpur": {
+     "active": true
+    },
+    "refuge": {
+     "active": true,
+     "state": "peak",
+     "area": [
+      [
+       [
+        88.4518,
+        22.4652
+       ],
+       [
+        88.345,
+        22.4392
+       ],
+       [
+        88.2686,
+        22.4708
+       ],
+       [
+        88.2184,
+        22.5617
+       ],
+       [
+        87.9917,
+        24.9985
+       ],
+       [
+        88.0282,
+        25.0991
+       ],
+       [
+        88.1336,
+        25.1448
+       ],
+       [
+        88.243,
+        25.1074
+       ],
+       [
+        88.2858,
+        25.0371
+       ],
+       [
+        88.6441,
+        23.4267
+       ],
+       [
+        88.5084,
+        22.5528
+       ]
+      ],
+      [
+       [
+        91.4465,
+        23.465
+       ],
+       [
+        91.4219,
+        23.4816
+       ],
+       [
+        91.2147,
+        23.7938
+       ],
+       [
+        91.2034,
+        23.833
+       ],
+       [
+        91.2171,
+        23.8716
+       ],
+       [
+        92.1265,
+        24.43
+       ],
+       [
+        92.1713,
+        24.4419
+       ],
+       [
+        92.2157,
+        24.4287
+       ],
+       [
+        92.2481,
+        24.381
+       ],
+       [
+        92.233,
+        24.3267
+       ],
+       [
+        91.5428,
+        23.4869
+       ],
+       [
+        91.4914,
+        23.4588
+       ]
+      ],
+      [
+       [
+        90.0749,
+        25.4778
+       ],
+       [
+        90.0795,
+        25.5561
+       ],
+       [
+        90.157,
+        25.6323
+       ],
+       [
+        91.6882,
+        26.263
+       ],
+       [
+        91.8048,
+        26.2656
+       ],
+       [
+        91.874,
+        26.2162
+       ],
+       [
+        92.0295,
+        25.5711
+       ],
+       [
+        92.0058,
+        25.497
+       ],
+       [
+        91.9409,
+        25.4468
+       ],
+       [
+        90.2269,
+        25.3753
+       ],
+       [
+        90.1193,
+        25.4104
+       ]
+      ]
+     ]
+    },
+    "kolkata": {
+     "active": true
+    },
+    "agartala": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sectors",
+   "title": "Eleven sectors and Indian training",
+   "time": "June – July 1971",
+   "narrative": "The Bangladesh forces command was set up on 11 July under Colonel Osmani. The country was divided into eleven sectors, each led by an officer who had defected from the Pakistani army, and the Mukti Bahini received two to five weeks of Indian training in camps near the border. The Indian leadership had at first envisioned a well-trained force of 8,000 guerrillas in small cells. Osmani preferred holding lodgments inside the country to seek recognition, first thought of at Mymensingh and then Sylhet. Three brigades for conventional war were raised and a guerrilla force put at about 100,000 was trained. On 13 June The Sunday Times published Anthony Mascarenhas's account of the killings.",
+   "notes": [
+    {
+     "at": [
+      91.45,
+      24.2
+     ],
+     "text": "Training camps near the border, run with Indian help",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1971,
+    "month": 6,
+    "end": {
+     "year": 1971,
+     "month": 7
+    }
+   },
+   "entities": [
+    {
+     "name": "Mukti Bahini",
+     "wikidata": "Q2428759",
+     "role": "guerrilla force"
+    },
+    {
+     "name": "M. A. G. Osmani",
+     "wikidata": "Q140085",
+     "role": "commander-in-chief"
+    },
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "role": "trained and supplied the force",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "monsoon",
+   "title": "The Monsoon Offensive",
+   "time": "June – September 1971",
+   "narrative": "From June and July the Mukti Bahini began sending 2,000 to 5,000 guerrillas across the border in what is called the Monsoon Offensive. It missed its aims for lack of training, supplies and a support network inside the country. Regular Bengali units attacked border outposts at Mymensingh, Comilla and Sylhet with mixed results. The article records that Pakistani authorities judged they had contained the offensive, and says that was nearly accurate. Guerrilla activity slackened during training and picked up after August, with attacks on economic and military targets in Dhaka.",
+   "positions": {
+    "mukti-e": {
+     "at": [
+      91.18,
+      23.461
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mukti-e",
+     "type": "attack",
+     "path": [
+      [
+       91.282,
+       23.831
+      ],
+      [
+       91.18,
+       23.461
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      90.6,
+      24.55
+     ],
+     "text": "Mymensingh, Comilla, Sylhet: border outposts attacked",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1971,
+    "month": 6,
+    "end": {
+     "year": 1971,
+     "month": 9
+    }
+   },
+   "entities": [
+    {
+     "name": "Mukti Bahini",
+     "wikidata": "Q2428759",
+     "role": "guerrilla force"
+    },
+    {
+     "name": "East Pakistan",
+     "wikidata": "Q842931",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "jackpot",
+   "title": "Operation Jackpot",
+   "time": "15 August 1971",
+   "narrative": "On 15 August 1971 Bengali naval commandos mined and blew up ships berthed at Chittagong, Mongla, Narayanganj and Chandpur. The main article calls it the major success of the guerrilla operations. The commandos, volunteers picked from the Mukti Bahini sectors, trained at a secret camp at Plassey in West Bengal set up on 23 May, and belonged to the 10th Sector under Osmani's command. The main article lists Jackpot among the attacks of the nascent Bangladesh Navy, formed of officers and sailors who had defected from the Pakistan Navy. In the Operation Jackpot article the name also covers a wider Indian training and supply effort, meant to sabotage military and economic assets and disrupt the army's supply network.",
+   "positions": {
+    "mukti-e": {
+     "state": "hidden"
+    },
+    "commandos": {
+     "at": [
+      89.6,
+      22.477
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "commandos",
+     "type": "attack",
+     "path": [
+      [
+       88.25,
+       23.8
+      ],
+      [
+       89.6,
+       22.477
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1971,
+    "month": 8,
+    "end": {
+     "year": 1971,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     90.05,
+     23.05
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Operation Jackpot",
+     "wikidata": "Q7097183",
+     "role": "the commando attack"
+    },
+    {
+     "name": "Provisional Government of Bangladesh",
+     "wikidata": "Q3349507",
+     "show": true
+    }
+   ],
+   "features": {
+    "chandpur": {
+     "active": true,
+     "state": "disrupted"
+    },
+    "narayanganj": {
+     "active": true,
+     "state": "disrupted"
+    },
+    "mongla": {
+     "active": true,
+     "state": "disrupted"
+    },
+    "ctg": {
+     "state": "disrupted"
+    }
+   }
+  },
+  {
+   "id": "border",
+   "title": "Border posts and the Battle of Boyra",
+   "time": "October – November 1971",
+   "narrative": "From October Bengali regular forces attacked border outposts; the main article names Kamalpur, Belonia and Boyra and says 90 of 370 outposts fell to them. Indian troops were also fighting on the border before the formal war: the Battle of Boyra on 22 November was a ground and air battle between India and Pakistan, the culmination of fighting at Garibpur where the Mukti Bahini fought beside Indian troops. Guerrilla attacks intensified, as did reprisals by Pakistani forces and Razakars on civilians. Pakistan brought in eight battalions from West Pakistan, then five more. The independence fighters temporarily took airstrips at Lalmonirhat and Shalutikar to fly in supplies from India.",
+   "positions": {
+    "commandos": {
+     "state": "hidden"
+    },
+    "mukti-w": {
+     "at": [
+      88.979,
+      23.211
+     ]
+    },
+    "ind-w": {
+     "at": [
+      88.86,
+      23.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mukti-w",
+     "type": "attack",
+     "path": [
+      [
+       88.637,
+       23.782
+      ],
+      [
+       88.979,
+       23.211
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ind-w",
+     "type": "march",
+     "path": [
+      [
+       88.364,
+       22.573
+      ],
+      [
+       88.86,
+       23.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1971,
+    "month": 10,
+    "end": {
+     "year": 1971,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     89.9,
+     24.0
+    ],
+    "zoom": 6.1
+   },
+   "entities": [
+    {
+     "name": "Battle of Boyra",
+     "wikidata": "Q4870540",
+     "role": "India–Pakistan ground and air battle, 22 November"
+    },
+    {
+     "name": "Battle of Kamalpur",
+     "wikidata": "Q4871373",
+     "role": "border post besieged"
+    },
+    {
+     "name": "Mukti Bahini",
+     "wikidata": "Q2428759",
+     "role": "attacked the border posts"
+    },
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "role": "fought on the border before the formal war"
+    }
+   ],
+   "features": {
+    "boyra": {
+     "active": true,
+     "state": "contested"
+    },
+    "kamalpur": {
+     "active": true,
+     "state": "contested"
+    },
+    "lalmonirhat": {
+     "active": true,
+     "state": "captured",
+     "by": "bd"
+    },
+    "front": {
+     "active": true,
+     "area": [
+      [
+       89.6928,
+       25.8805
+      ],
+      [
+       89.189,
+       23.0959
+      ],
+      [
+       89.0875,
+       23.0095
+      ],
+      [
+       88.9514,
+       22.9876
+      ],
+      [
+       88.824,
+       23.0371
+      ],
+      [
+       88.422,
+       23.6734
+      ],
+      [
+       88.3914,
+       23.7894
+      ],
+      [
+       88.7704,
+       25.3866
+      ],
+      [
+       89.2671,
+       26.0731
+      ],
+      [
+       89.4411,
+       26.1408
+      ],
+      [
+       89.6179,
+       26.0793
+      ],
+      [
+       89.6894,
+       25.9673
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "war",
+   "title": "India enters the war",
+   "time": "3 December 1971",
+   "narrative": "On the evening of 3 December 1971 the Pakistan Air Force made preemptive strikes on Indian airfields. India saw them as unprovoked aggression; Indira Gandhi said in a radio address that night that they were a declaration of war, and both states acknowledged a state of war although neither formally declared one. India joined on the side of the Mukti Bahini. Three Indian corps, with nearly three brigades of Mukti Bahini beside them, faced a Pakistani army of three divisions spread in small units along the border against the guerrillas. The India–Pakistan war article describes a swift, three-pronged assault that converged on Dhaka.",
+   "positions": {
+    "ind-n": {
+     "at": [
+      89.869,
+      25.213
+     ]
+    },
+    "ind-e": {
+     "at": [
+      91.209,
+      23.868
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      89.2,
+      25.6
+     ],
+     "text": "Three Indian axes, routes reconstructed",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1971,
+    "month": 12,
+    "end": {
+     "year": 1971,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     90.2,
+     24.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "role": "entered the war",
+     "show": true
+    },
+    {
+     "name": "Indian Army",
+     "wikidata": "Q355771",
+     "role": "three corps in the east"
+    },
+    {
+     "name": "Indo-Pakistani War of 1971",
+     "wikidata": "Q1922071",
+     "role": "the wider war"
+    },
+    {
+     "name": "Indira Gandhi",
+     "wikidata": "Q1149",
+     "role": "Indian prime minister"
+    }
+   ],
+   "features": {
+    "kolkata": {
+     "state": "held"
+    },
+    "control": {
+     "active": false
+    },
+    "front": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "air-sea",
+   "title": "Air and naval supremacy",
+   "time": "December 1971",
+   "narrative": "Within a week Indian aircraft dominated the skies over East Pakistan. The only Pakistani air unit in the east, No. 14 Squadron, was grounded by Indian and Bangladeshi strikes at Tejgaon, Kurmitola, Lalmonirhat and Shamsher Nagar. Sea Hawks from the carrier INS Vikrant struck Chittagong, Barisal and Cox's Bazar, destroying the eastern wing of the Pakistan Navy and blockading the ports, which closed any escape route by sea for the stranded troops. The Bangladesh Navy helped the Indians in the marine war.",
+   "positions": {
+    "ind-fleet": {
+     "at": [
+      91.2,
+      21.6
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      91.5,
+      22.0
+     ],
+     "text": "Carrier aircraft strike Chittagong, Cox's Bazar, Barisal",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1971,
+    "month": 12,
+    "end": {
+     "year": 1971,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     90.4,
+     23.6
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "show": true
+    },
+    {
+     "name": "Chittagong",
+     "wikidata": "Q376749",
+     "role": "struck from the sea"
+    }
+   ],
+   "features": {
+    "barisal": {
+     "active": true,
+     "state": "disrupted"
+    },
+    "coxs": {
+     "active": true,
+     "state": "disrupted"
+    },
+    "ctg": {
+     "state": "disrupted"
+    },
+    "lalmonirhat": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "dhaka-axes",
+   "title": "The advance on Dhaka",
+   "time": "4 – 15 December 1971",
+   "narrative": "Lieutenant General Jagjit Singh Aurora led Indian Eastern Command's thrust, and its chief of staff, Major General J. F. R. Jacob, planned the capture of Dhaka by bypassing other towns. The Indians engaged or bypassed strongholds; the Pakistani units, spread in small detachments along the border, could not counter them. After air strikes on 3 and 4 December the Kamalpur post surrendered. Between 9 and 12 December Indian troops crossed the Meghna at Ashuganj with fishing boats and helicopters and came within artillery range of Dhaka, and the Tangail airdrop of 11 December helped close on the city from the north. The lines drawn here are a reconstruction of the three prongs, not each unit's roads.",
+   "positions": {
+    "ind-fleet": {
+     "state": "hidden"
+    },
+    "ind-w": {
+     "at": [
+      90.3,
+      23.62
+     ]
+    },
+    "ind-n": {
+     "at": [
+      90.0,
+      23.9
+     ]
+    },
+    "ind-e": {
+     "at": [
+      90.62,
+      23.86
+     ]
+    },
+    "mukti-w": {
+     "at": [
+      89.3,
+      23.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ind-w",
+     "type": "advance",
+     "path": [
+      [
+       88.86,
+       23.1
+      ],
+      [
+       89.217,
+       23.167
+      ],
+      [
+       90.2,
+       23.167
+      ],
+      [
+       90.3,
+       23.62
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ind-n",
+     "type": "advance",
+     "path": [
+      [
+       89.869,
+       25.213
+      ],
+      [
+       89.915,
+       24.251
+      ],
+      [
+       90.0,
+       23.9
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ind-e",
+     "type": "advance",
+     "path": [
+      [
+       91.209,
+       23.868
+      ],
+      [
+       91.01,
+       24.037
+      ],
+      [
+       90.976,
+       24.052
+      ],
+      [
+       90.62,
+       23.86
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "mukti-w",
+     "type": "advance",
+     "path": [
+      [
+       88.979,
+       23.211
+      ],
+      [
+       89.3,
+       23.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1971,
+    "month": 12,
+    "end": {
+     "year": 1971,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     90.3,
+     24.0
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Jagjit Singh Aurora",
+     "wikidata": "Q983548",
+     "role": "led Indian Eastern Command"
+    },
+    {
+     "name": "J. F. R. Jacob",
+     "wikidata": "Q6105676",
+     "role": "planned the capture of Dhaka"
+    },
+    {
+     "name": "Amir Abdullah Khan Niazi",
+     "wikidata": "Q2641946",
+     "role": "Pakistani commander in the east"
+    },
+    {
+     "name": "Mukti Bahini",
+     "wikidata": "Q2428759",
+     "role": "fought alongside the Indian corps"
+    }
+   ],
+   "features": {
+    "jessore": {
+     "active": true
+    },
+    "kamalpur": {
+     "state": "captured",
+     "by": "in"
+    },
+    "advance-w": {
+     "active": true
+    },
+    "advance-n": {
+     "active": true
+    },
+    "advance-e": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "surrender",
+   "title": "Surrender in Dhaka",
+   "time": "14 – 16 December 1971",
+   "narrative": "The main article says a large section of the intellectual community was murdered, mostly by the Al-Shams and Al-Badr forces at the Pakistani Army's instruction. On 14 December, two days before the surrender, the Pakistan Army and the Razakar militia picked up at least 100 physicians, professors, writers and engineers in Dhaka and killed them, leaving the bodies in a mass grave. On 16 December Lieutenant General A. A. K. Niazi signed the Instrument of Surrender with Aurora at the Ramna Race Course. The main article counts over 93,000 Pakistani troops, the largest surrender since the Second World War; the India–Pakistan war article counts about 93,000 prisoners, 79,676 to 81,000 of them uniformed personnel and 10,324 to 12,500 civilians.",
+   "positions": {
+    "ind-w": {
+     "at": [
+      90.36,
+      23.7
+     ]
+    },
+    "ind-n": {
+     "at": [
+      90.38,
+      23.78
+     ]
+    },
+    "ind-e": {
+     "at": [
+      90.42,
+      23.72
+     ]
+    },
+    "pak-army": {
+     "state": "captured",
+     "by": "in"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      90.33,
+      23.75
+     ],
+     "text": "14 December: intellectuals killed in Dhaka",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1971,
+    "month": 12,
+    "end": {
+     "year": 1971,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     90.3,
+     23.7
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Pakistani Instrument of Surrender",
+     "wikidata": "Q3351237",
+     "role": "signed in Dhaka"
+    },
+    {
+     "name": "Amir Abdullah Khan Niazi",
+     "wikidata": "Q2641946",
+     "role": "signed for Pakistan"
+    },
+    {
+     "name": "Bangladesh",
+     "wikidata": "Q902",
+     "role": "state that emerged",
+     "show": true
+    }
+   ],
+   "features": {
+    "dhaka": {
+     "state": "captured",
+     "by": "in"
+    },
+    "surrender-site": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Independence and the Simla Agreement",
+   "time": "1972",
+   "narrative": "Yahya Khan's government collapsed and power passed to Bhutto. The Soviet Union, which had backed India and the Mukti Bahini and twice vetoed a US ceasefire resolution, recognised Bangladesh on 25 January 1972; the United States, Pakistan's ally, did so on 8 April. China vetoed Bangladesh's UN membership in 1972: one section of the article gives its alliance with Pakistan as the reason, another the unimplemented UN resolutions on prisoners. India released more than 93,000 prisoners in five months. Under the Simla Agreement of 2 July 1972 Pakistan recognised Bangladesh in exchange for its prisoners, and India returned 13,000 km² of land seized in the west.",
+   "positions": {
+    "pak-army": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1972,
+    "month": 1,
+    "end": {
+     "year": 1972,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     90.0,
+     23.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Simla Agreement",
+     "wikidata": "Q1470998",
+     "role": "1972 treaty"
+    },
+    {
+     "name": "Bangladesh",
+     "wikidata": "Q902",
+     "role": "independent state",
+     "show": true
+    },
+    {
+     "name": "Pakistan",
+     "wikidata": "Q843",
+     "show": true
+    },
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "recognised Bangladesh on 8 April 1972"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "recognised Bangladesh on 25 January 1972"
+    }
+   ],
+   "features": {
+    "dhaka": {
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

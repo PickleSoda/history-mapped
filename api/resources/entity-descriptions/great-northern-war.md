@@ -1,0 +1,13 @@
+---
+wikidata: Q151616
+name: Great Northern War
+---
+The Great Northern War, fought from 1700 to 1721, was the conflict that ended Swedish dominance around the Baltic and made Russia the leading power of the region. It was fought across northern and eastern Europe, from Denmark and Saxony to Ukraine, Finland and the Swedish coast itself, and it ended with the Treaty of Nystad in 1721.
+
+It began when three neighbours of the Swedish Empire, Denmark-Norway, Saxony-Poland under Augustus II and Russia under Peter I, saw an opening in the accession of the young Charles XII. Denmark attacked Sweden's ally Holstein-Gottorp, Augustus besieged Riga and Peter's army laid siege to Narva. Charles answered with speed. With Anglo-Dutch naval support he shelled Copenhagen and forced Denmark to make peace at Travendal in August 1700, then crossed the Baltic and routed the Russian army at Narva in November.
+
+For the next six years Charles chased Augustus through Poland-Lithuania, winning at Kliszow and Pultusk, installing Stanislaw Leszczynski as king and finally invading Saxony, where the Treaty of Altranstadt in 1706 ended Augustus's Polish claim. Meanwhile Peter rebuilt his army, seized Ingria and founded Saint Petersburg on the Neva. In 1707 Charles turned east toward Moscow. Harsh weather, Peter's scorched earth and Russian surprise attacks turned him south into Ukraine, and the supply column following him was routed at Lesnaya. After the bitter winter of 1708-09 the army was crushed at Poltava on 8 July 1709 and the remnant surrendered at Perevolochna three days later. Charles escaped to the Ottoman Empire.
+
+Poltava decided the war but did not end it. Denmark, Saxony and later Prussia, Hanover and Britain joined against Sweden, Russia overran Livonia, Estonia and Finland, and Russian galleys won at Gangut in 1714. Charles returned from Bender in 1714, lost Stralsund and Wismar, and was killed at Fredriksten in Norway in 1718. Russian galleys raided the Swedish coast from 1719 to 1721, and a series of treaties settled the spoils: Russia received Estonia, Livonia and Ingria, Hanover took Bremen-Verden and Prussia part of Swedish Pomerania.
+
+Sweden lost almost all the holdings across the Baltic it had gained in the 17th century and ceased to be a major power, while Russia became one of the great powers of Europe. In Sweden the death of Charles XII ended absolute monarchy and opened the Age of Liberty. One estimate puts the war's total deaths at more than a million. The routes of Charles's marches rest on reconstruction, and sources give old- and new-style dates that differ by eleven days.

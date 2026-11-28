@@ -1,0 +1,5629 @@
+{
+ "schema": 3,
+ "slug": "assyria",
+ "kind": "expansion",
+ "entity": {
+  "name": "Assyria",
+  "wikidata": "Q41137"
+ },
+ "title": "Assyria, from Ashur to Egypt and the fall of Nineveh, c. 2025-609 BCE",
+ "date_label": "c. 2025-609 BCE",
+ "year": -2025,
+ "period": {
+  "start": {
+   "year": -2025
+  },
+  "end": {
+   "year": -609
+  }
+ },
+ "camera": {
+  "center": [
+   40.0,
+   34.0
+  ],
+  "zoom": 4.2
+ },
+ "intro": "Assyria began as a small city-state around Assur on the Tigris, independent from about 2025 BCE, and became for a time\n        the largest empire the world had yet seen. This story follows that rise in stages: the merchant city of the\n        Old Assyrian period, the first territorial kingdom of the fourteenth and thirteenth centuries, and the\n        Neo-Assyrian conquests from 911 BCE, which reached the Mediterranean, Babylon, Elam and finally Egypt. It ends\n        with the Babylonian and Median alliance, the destruction of Nineveh in 612 BCE and the last stand at Harran.\n        The shaded area is a hand-drawn reconstruction of Assyrian reach at each stage, not a border.",
+ "outcome": "Nineveh fell in 612 BCE and the last Assyrian king vanished after Harran about 609; the people and their culture endured.",
+ "uncertainty": "Every route is reconstructed: the Anatolian caravan track, the marches to the Mediterranean, the Levant, Babylon,\n        Egypt (the Sinai crossing and the Nile line), the Gulf fleet and the Median approach from the Zagros. The shaded\n        reach is conjectural and the early stages are rough. Der and Tabal are not placed, and the Medes' starting\n        point in the Zagros is a guess. Sources disagree about Qarqar (claimed victory, probably indecisive),\n        Sennacherib's Judean campaign (Assyrian claim of success against the Biblical and Herodotean accounts of a\n        reverse) and the length of the siege of Nineveh (two months or three); Samaria is credited to Shalmaneser V\n        only as probable, and Ashur-uballit II is called Sin-shar-ishkun's possible son in one account, his brother\n        in another.",
+ "legend": [
+  {
+   "swatch": "#7c2d12",
+   "label": "Assyrian reach (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Assyrian march or route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Babylonian and Median advance (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Assyria - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Assyria",
+   "kind": "web"
+  },
+  {
+   "title": "Neo-Assyrian Empire - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Neo-Assyrian_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Ashurbanipal - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ashurbanipal",
+   "kind": "web"
+  },
+  {
+   "title": "Sennacherib - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sennacherib",
+   "kind": "web"
+  },
+  {
+   "title": "Fall of Nineveh - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Nineveh",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "Assyria",
+   "color": "#7c2d12",
+   "polity": {
+    "name": "Assyria",
+    "wikidata": "Q41137"
+   }
+  },
+  {
+   "id": "f",
+   "name": "Babylon and the Medes",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Neo-Babylonian Empire",
+    "wikidata": "Q624887"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "army",
+   "side": "a",
+   "kind": "army",
+   "label": "Assyrian army"
+  },
+  {
+   "id": "mid",
+   "side": "a",
+   "kind": "army",
+   "label": "Middle Assyrian army"
+  },
+  {
+   "id": "shal",
+   "side": "a",
+   "kind": "army",
+   "label": "Shalmaneser III's army"
+  },
+  {
+   "id": "caravan",
+   "side": "a",
+   "kind": "caravan",
+   "label": "Assyrian merchants' caravan"
+  },
+  {
+   "id": "fleet",
+   "side": "a",
+   "kind": "fleet",
+   "label": "Sennacherib's fleet"
+  },
+  {
+   "id": "remnant",
+   "side": "a",
+   "kind": "army",
+   "label": "Assyrian remnant army"
+  },
+  {
+   "id": "bab",
+   "side": "f",
+   "kind": "army",
+   "label": "Babylonian army"
+  },
+  {
+   "id": "med",
+   "side": "f",
+   "kind": "army",
+   "label": "Median army"
+  }
+ ],
+ "features": [
+  {
+   "id": "assur",
+   "kind": "city",
+   "label": "Assur",
+   "at": [
+    43.2625,
+    35.45667
+   ],
+   "active": false,
+   "entity": {
+    "name": "Assur",
+    "wikidata": "Q200200"
+   }
+  },
+  {
+   "id": "nimrud",
+   "kind": "city",
+   "label": "Nimrud",
+   "at": [
+    43.32889,
+    36.09806
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kalhu",
+    "wikidata": "Q237614"
+   }
+  },
+  {
+   "id": "nineveh",
+   "kind": "city",
+   "label": "Nineveh",
+   "at": [
+    43.15,
+    36.36667
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nineveh",
+    "wikidata": "Q5680"
+   }
+  },
+  {
+   "id": "sharrukin",
+   "kind": "city",
+   "label": "Dur-Sharrukin",
+   "at": [
+    43.22931,
+    36.50953
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dur-Sharrukin",
+    "wikidata": "Q253208"
+   }
+  },
+  {
+   "id": "harran",
+   "kind": "city",
+   "label": "Harran",
+   "at": [
+    39.025,
+    36.87083
+   ],
+   "active": false,
+   "entity": {
+    "name": "Harran",
+    "wikidata": "Q199547"
+   }
+  },
+  {
+   "id": "kanesh",
+   "kind": "city",
+   "label": "Kanesh",
+   "at": [
+    35.63333,
+    38.85
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kanesh",
+    "wikidata": "Q538605"
+   }
+  },
+  {
+   "id": "babylon",
+   "kind": "city",
+   "label": "Babylon",
+   "at": [
+    44.42111,
+    32.5425
+   ],
+   "active": false,
+   "entity": {
+    "name": "Babylon",
+    "wikidata": "Q5684"
+   }
+  },
+  {
+   "id": "damascus",
+   "kind": "city",
+   "label": "Damascus",
+   "at": [
+    36.29194,
+    33.51306
+   ],
+   "active": false,
+   "entity": {
+    "name": "Damascus",
+    "wikidata": "Q3766"
+   }
+  },
+  {
+   "id": "sidon",
+   "kind": "port",
+   "label": "Sidon",
+   "at": [
+    35.37532,
+    33.56423
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sidon"
+   }
+  },
+  {
+   "id": "samaria",
+   "kind": "city",
+   "label": "Samaria",
+   "at": [
+    35.195,
+    32.27611
+   ],
+   "active": false,
+   "entity": {
+    "name": "Samaria",
+    "wikidata": "Q1757438"
+   }
+  },
+  {
+   "id": "jerusalem",
+   "kind": "city",
+   "label": "Jerusalem",
+   "at": [
+    35.23416,
+    31.77668
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jerusalem",
+    "wikidata": "Q1218"
+   }
+  },
+  {
+   "id": "memphis",
+   "kind": "city",
+   "label": "Memphis",
+   "at": [
+    31.25092,
+    29.84467
+   ],
+   "active": false,
+   "entity": {
+    "name": "Memphis",
+    "wikidata": "Q5715"
+   }
+  },
+  {
+   "id": "thebes",
+   "kind": "city",
+   "label": "Thebes",
+   "at": [
+    32.61028,
+    25.72056
+   ],
+   "active": false,
+   "entity": {
+    "name": "Thebes",
+    "wikidata": "Q101583"
+   }
+  },
+  {
+   "id": "susa",
+   "kind": "city",
+   "label": "Susa",
+   "at": [
+    48.25611,
+    32.18944
+   ],
+   "active": false,
+   "entity": {
+    "name": "Susa",
+    "wikidata": "Q180773"
+   }
+  },
+  {
+   "id": "uruk",
+   "kind": "city",
+   "label": "Uruk",
+   "at": [
+    45.63848,
+    31.32318
+   ],
+   "active": false,
+   "entity": {
+    "name": "Uruk"
+   }
+  },
+  {
+   "id": "larnaca",
+   "kind": "site",
+   "label": "Larnaca stele",
+   "at": [
+    33.62362,
+    34.92361
+   ],
+   "active": false,
+   "entity": {
+    "name": "Larnaca"
+   }
+  },
+  {
+   "id": "qarqar",
+   "kind": "site",
+   "label": "Battle of Qarqar, 853 BCE",
+   "at": [
+    36.33054,
+    35.74265
+   ],
+   "entity": {
+    "name": "Battle of Qarqar",
+    "wikidata": "Q849474"
+   },
+   "active": false
+  },
+  {
+   "id": "lachish",
+   "kind": "site",
+   "label": "Siege of Lachish, 701 BCE",
+   "at": [
+    34.84917,
+    31.56528
+   ],
+   "entity": {
+    "name": "Siege of Lachish",
+    "wikidata": "Q1160074"
+   },
+   "active": false
+  },
+  {
+   "id": "trade",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Old Assyrian trade route (reconstructed)",
+   "line": [
+    [
+     43.2625,
+     35.4567
+    ],
+    [
+     42.9491,
+     35.6437
+    ],
+    [
+     42.6342,
+     35.83
+    ],
+    [
+     42.3178,
+     36.0154
+    ],
+    [
+     42.0,
+     36.2
+    ],
+    [
+     41.6033,
+     36.3627
+    ],
+    [
+     41.205,
+     36.524
+    ],
+    [
+     40.805,
+     36.684
+    ],
+    [
+     40.4033,
+     36.8427
+    ],
+    [
+     40.0,
+     37.0
+    ],
+    [
+     39.6465,
+     37.1318
+    ],
+    [
+     39.2919,
+     37.2625
+    ],
+    [
+     38.9359,
+     37.3922
+    ],
+    [
+     38.5788,
+     37.5207
+    ],
+    [
+     38.2204,
+     37.6483
+    ],
+    [
+     37.8608,
+     37.7747
+    ],
+    [
+     37.5,
+     37.9
+    ],
+    [
+     37.1306,
+     38.0924
+    ],
+    [
+     36.7592,
+     38.2835
+    ],
+    [
+     36.3859,
+     38.4736
+    ],
+    [
+     36.0106,
+     38.6624
+    ],
+    [
+     35.6333,
+     38.85
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-s",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Assyrian march to Babylon (reconstructed)",
+   "line": [
+    [
+     43.15,
+     36.3667
+    ],
+    [
+     43.1878,
+     36.0633
+    ],
+    [
+     43.2253,
+     35.76
+    ],
+    [
+     43.2625,
+     35.4567
+    ],
+    [
+     43.4488,
+     35.1679
+    ],
+    [
+     43.6338,
+     34.8789
+    ],
+    [
+     43.8176,
+     34.5896
+    ],
+    [
+     44.0,
+     34.3
+    ],
+    [
+     44.0856,
+     33.9486
+    ],
+    [
+     44.1705,
+     33.5972
+    ],
+    [
+     44.2547,
+     33.2457
+    ],
+    [
+     44.3382,
+     32.8941
+    ],
+    [
+     44.4211,
+     32.5425
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-w1",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Ashurnasirpal's march to the sea (reconstructed)",
+   "line": [
+    [
+     43.3289,
+     36.0981
+    ],
+    [
+     42.9261,
+     36.1453
+    ],
+    [
+     42.5229,
+     36.1911
+    ],
+    [
+     42.1192,
+     36.2356
+    ],
+    [
+     41.715,
+     36.2788
+    ],
+    [
+     41.3105,
+     36.3205
+    ],
+    [
+     40.9054,
+     36.361
+    ],
+    [
+     40.5,
+     36.4
+    ],
+    [
+     40.0878,
+     36.4752
+    ],
+    [
+     39.6748,
+     36.549
+    ],
+    [
+     39.261,
+     36.6213
+    ],
+    [
+     38.8464,
+     36.6922
+    ],
+    [
+     38.4311,
+     36.7617
+    ],
+    [
+     38.015,
+     36.8297
+    ],
+    [
+     37.7079,
+     36.7115
+    ],
+    [
+     37.4017,
+     36.5924
+    ],
+    [
+     37.0965,
+     36.4726
+    ],
+    [
+     36.9348,
+     36.1785
+    ],
+    [
+     36.7743,
+     35.8842
+    ],
+    [
+     36.6151,
+     35.5897
+    ],
+    [
+     36.457,
+     35.2949
+    ],
+    [
+     36.3,
+     35.0
+    ],
+    [
+     36.1125,
+     34.7134
+    ],
+    [
+     35.9263,
+     34.4265
+    ],
+    [
+     35.7414,
+     34.1394
+    ],
+    [
+     35.5577,
+     33.8519
+    ],
+    [
+     35.3753,
+     33.5642
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-w2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Tiglath-Pileser's Levant campaigns (reconstructed)",
+   "line": [
+    [
+     43.3289,
+     36.0981
+    ],
+    [
+     42.9261,
+     36.1453
+    ],
+    [
+     42.5229,
+     36.1911
+    ],
+    [
+     42.1192,
+     36.2356
+    ],
+    [
+     41.715,
+     36.2788
+    ],
+    [
+     41.3105,
+     36.3205
+    ],
+    [
+     40.9054,
+     36.361
+    ],
+    [
+     40.5,
+     36.4
+    ],
+    [
+     40.0878,
+     36.4752
+    ],
+    [
+     39.6748,
+     36.549
+    ],
+    [
+     39.261,
+     36.6213
+    ],
+    [
+     38.8464,
+     36.6922
+    ],
+    [
+     38.4311,
+     36.7617
+    ],
+    [
+     38.015,
+     36.8297
+    ],
+    [
+     37.7079,
+     36.7115
+    ],
+    [
+     37.4017,
+     36.5924
+    ],
+    [
+     37.0965,
+     36.4726
+    ],
+    [
+     37.0041,
+     36.144
+    ],
+    [
+     36.9126,
+     35.8154
+    ],
+    [
+     36.8218,
+     35.4867
+    ],
+    [
+     36.7317,
+     35.1579
+    ],
+    [
+     36.6424,
+     34.8291
+    ],
+    [
+     36.5537,
+     34.5002
+    ],
+    [
+     36.4658,
+     34.1712
+    ],
+    [
+     36.3785,
+     33.8422
+    ],
+    [
+     36.2919,
+     33.5131
+    ],
+    [
+     36.0597,
+     33.2629
+    ],
+    [
+     35.8287,
+     33.0123
+    ],
+    [
+     35.5991,
+     32.7613
+    ],
+    [
+     35.3708,
+     32.5098
+    ],
+    [
+     35.1437,
+     32.258
+    ],
+    [
+     34.9179,
+     32.0057
+    ],
+    [
+     34.6933,
+     31.753
+    ],
+    [
+     34.47,
+     31.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-w3",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Western campaigns (reconstructed)",
+   "line": [
+    [
+     43.3289,
+     36.0981
+    ],
+    [
+     42.9261,
+     36.1453
+    ],
+    [
+     42.5229,
+     36.1911
+    ],
+    [
+     42.1192,
+     36.2356
+    ],
+    [
+     41.715,
+     36.2788
+    ],
+    [
+     41.3105,
+     36.3205
+    ],
+    [
+     40.9054,
+     36.361
+    ],
+    [
+     40.5,
+     36.4
+    ],
+    [
+     40.0878,
+     36.4752
+    ],
+    [
+     39.6748,
+     36.549
+    ],
+    [
+     39.261,
+     36.6213
+    ],
+    [
+     38.8464,
+     36.6922
+    ],
+    [
+     38.4311,
+     36.7617
+    ],
+    [
+     38.015,
+     36.8297
+    ],
+    [
+     37.7079,
+     36.7115
+    ],
+    [
+     37.4017,
+     36.5924
+    ],
+    [
+     37.0965,
+     36.4726
+    ],
+    [
+     37.0041,
+     36.144
+    ],
+    [
+     36.9126,
+     35.8154
+    ],
+    [
+     36.8218,
+     35.4867
+    ],
+    [
+     36.7317,
+     35.1579
+    ],
+    [
+     36.6424,
+     34.8291
+    ],
+    [
+     36.5537,
+     34.5002
+    ],
+    [
+     36.4658,
+     34.1712
+    ],
+    [
+     36.3785,
+     33.8422
+    ],
+    [
+     36.2919,
+     33.5131
+    ],
+    [
+     36.0701,
+     33.2664
+    ],
+    [
+     35.8495,
+     33.0194
+    ],
+    [
+     35.6301,
+     32.772
+    ],
+    [
+     35.412,
+     32.5243
+    ],
+    [
+     35.195,
+     32.2761
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-gulf",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Fleet to Elam (reconstructed)",
+   "line": [
+    [
+     43.15,
+     36.3667
+    ],
+    [
+     43.2587,
+     36.0449
+    ],
+    [
+     43.3666,
+     35.7231
+    ],
+    [
+     43.4736,
+     35.4012
+    ],
+    [
+     43.5797,
+     35.0792
+    ],
+    [
+     43.685,
+     34.7571
+    ],
+    [
+     43.7895,
+     34.4349
+    ],
+    [
+     43.8931,
+     34.1126
+    ],
+    [
+     43.996,
+     33.7903
+    ],
+    [
+     44.0981,
+     33.4678
+    ],
+    [
+     44.1995,
+     33.1453
+    ],
+    [
+     44.3001,
+     32.8227
+    ],
+    [
+     44.4,
+     32.5
+    ],
+    [
+     44.6423,
+     32.2809
+    ],
+    [
+     44.8835,
+     32.0614
+    ],
+    [
+     45.1234,
+     31.8414
+    ],
+    [
+     45.3623,
+     31.6209
+    ],
+    [
+     45.6,
+     31.4
+    ],
+    [
+     45.9362,
+     31.2355
+    ],
+    [
+     46.2713,
+     31.0701
+    ],
+    [
+     46.6052,
+     30.9038
+    ],
+    [
+     46.938,
+     30.7367
+    ],
+    [
+     47.2696,
+     30.5688
+    ],
+    [
+     47.6,
+     30.4
+    ],
+    [
+     47.9014,
+     30.251
+    ],
+    [
+     48.2018,
+     30.1014
+    ],
+    [
+     48.5014,
+     29.951
+    ],
+    [
+     48.8,
+     29.8
+    ],
+    [
+     49.1245,
+     29.9604
+    ],
+    [
+     49.45,
+     30.12
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-eg1",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Esarhaddon's march on Memphis (reconstructed)",
+   "line": [
+    [
+     34.47,
+     31.5
+    ],
+    [
+     34.413,
+     31.2334
+    ],
+    [
+     34.3563,
+     30.9667
+    ],
+    [
+     34.3,
+     30.7
+    ],
+    [
+     34.1157,
+     30.4503
+    ],
+    [
+     33.9324,
+     30.2003
+    ],
+    [
+     33.75,
+     29.95
+    ],
+    [
+     33.3669,
+     29.9844
+    ],
+    [
+     32.9836,
+     30.0178
+    ],
+    [
+     32.6,
+     30.05
+    ],
+    [
+     32.2622,
+     30.0
+    ],
+    [
+     31.9248,
+     29.9491
+    ],
+    [
+     31.5877,
+     29.8973
+    ],
+    [
+     31.2509,
+     29.8447
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-eg2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Ashurbanipal's march to Thebes (reconstructed)",
+   "line": [
+    [
+     31.2509,
+     29.8447
+    ],
+    [
+     31.1595,
+     29.4959
+    ],
+    [
+     31.0687,
+     29.147
+    ],
+    [
+     30.9785,
+     28.798
+    ],
+    [
+     30.889,
+     28.4491
+    ],
+    [
+     30.8,
+     28.1
+    ],
+    [
+     30.9341,
+     27.8001
+    ],
+    [
+     31.0674,
+     27.5001
+    ],
+    [
+     31.2,
+     27.2
+    ],
+    [
+     31.3762,
+     26.9503
+    ],
+    [
+     31.5515,
+     26.7004
+    ],
+    [
+     31.7261,
+     26.4503
+    ],
+    [
+     31.9,
+     26.2
+    ],
+    [
+     32.1374,
+     26.0406
+    ],
+    [
+     32.3742,
+     25.8808
+    ],
+    [
+     32.6103,
+     25.7206
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-elam",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Campaign against Elam (reconstructed)",
+   "line": [
+    [
+     43.15,
+     36.3667
+    ],
+    [
+     43.1878,
+     36.0633
+    ],
+    [
+     43.2253,
+     35.76
+    ],
+    [
+     43.2625,
+     35.4567
+    ],
+    [
+     43.4488,
+     35.1679
+    ],
+    [
+     43.6338,
+     34.8789
+    ],
+    [
+     43.8176,
+     34.5896
+    ],
+    [
+     44.0,
+     34.3
+    ],
+    [
+     44.0856,
+     33.9486
+    ],
+    [
+     44.1705,
+     33.5972
+    ],
+    [
+     44.2547,
+     33.2457
+    ],
+    [
+     44.3382,
+     32.8941
+    ],
+    [
+     44.4211,
+     32.5425
+    ],
+    [
+     44.6916,
+     32.4056
+    ],
+    [
+     44.9612,
+     32.2681
+    ],
+    [
+     45.23,
+     32.13
+    ],
+    [
+     45.5828,
+     32.206
+    ],
+    [
+     45.9363,
+     32.281
+    ],
+    [
+     46.2903,
+     32.355
+    ],
+    [
+     46.6448,
+     32.428
+    ],
+    [
+     47.0,
+     32.5
+    ],
+    [
+     47.3148,
+     32.4235
+    ],
+    [
+     47.6291,
+     32.3463
+    ],
+    [
+     47.9429,
+     32.2682
+    ],
+    [
+     48.2561,
+     32.1894
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-bab",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Babylonian advance on Assur (reconstructed)",
+   "line": [
+    [
+     44.4211,
+     32.5425
+    ],
+    [
+     44.3382,
+     32.8941
+    ],
+    [
+     44.2547,
+     33.2457
+    ],
+    [
+     44.1705,
+     33.5972
+    ],
+    [
+     44.0856,
+     33.9486
+    ],
+    [
+     44.0,
+     34.3
+    ],
+    [
+     43.8176,
+     34.5896
+    ],
+    [
+     43.6338,
+     34.8789
+    ],
+    [
+     43.4488,
+     35.1679
+    ],
+    [
+     43.2625,
+     35.4567
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-med",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Median advance (reconstructed)",
+   "line": [
+    [
+     47.0,
+     34.3
+    ],
+    [
+     46.627,
+     34.4517
+    ],
+    [
+     46.2527,
+     34.6023
+    ],
+    [
+     45.877,
+     34.7517
+    ],
+    [
+     45.5,
+     34.9
+    ],
+    [
+     45.1317,
+     35.0911
+    ],
+    [
+     44.7617,
+     35.2811
+    ],
+    [
+     44.39,
+     35.47
+    ],
+    [
+     44.0141,
+     35.4667
+    ],
+    [
+     43.6383,
+     35.4623
+    ],
+    [
+     43.2625,
+     35.4567
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-end",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Allied advance on Nineveh (reconstructed)",
+   "line": [
+    [
+     43.2625,
+     35.4567
+    ],
+    [
+     43.2956,
+     35.7774
+    ],
+    [
+     43.3289,
+     36.0981
+    ],
+    [
+     43.15,
+     36.3667
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-har",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Advance on Harran (reconstructed)",
+   "line": [
+    [
+     43.15,
+     36.3667
+    ],
+    [
+     42.7211,
+     36.4164
+    ],
+    [
+     42.2916,
+     36.4646
+    ],
+    [
+     41.8615,
+     36.5113
+    ],
+    [
+     41.431,
+     36.5564
+    ],
+    [
+     41.0,
+     36.6
+    ],
+    [
+     40.6061,
+     36.6568
+    ],
+    [
+     40.2117,
+     36.7122
+    ],
+    [
+     39.8167,
+     36.7664
+    ],
+    [
+     39.4211,
+     36.8193
+    ],
+    [
+     39.025,
+     36.8708
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "nile",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Nile valley raided (reconstructed)",
+   "area": [
+    [
+     [
+      32.8348,
+      25.6225
+     ],
+     [
+      32.6922,
+      25.5082
+     ],
+     [
+      32.5018,
+      25.5181
+     ],
+     [
+      31.7212,
+      26.0446
+     ],
+     [
+      31.7173,
+      26.0462
+     ],
+     [
+      31.7159,
+      26.0482
+     ],
+     [
+      31.7141,
+      26.0494
+     ],
+     [
+      31.7113,
+      26.0548
+     ],
+     [
+      30.997,
+      27.0727
+     ],
+     [
+      30.9874,
+      27.0786
+     ],
+     [
+      30.9779,
+      27.0998
+     ],
+     [
+      30.9641,
+      27.1195
+     ],
+     [
+      30.963,
+      27.1333
+     ],
+     [
+      30.5852,
+      27.9794
+     ],
+     [
+      30.585,
+      27.9795
+     ],
+     [
+      30.5847,
+      27.9804
+     ],
+     [
+      30.5494,
+      28.0595
+     ],
+     [
+      30.5523,
+      28.0826
+     ],
+     [
+      30.5452,
+      28.1052
+     ],
+     [
+      30.5653,
+      28.1847
+     ],
+     [
+      30.5659,
+      28.1892
+     ],
+     [
+      30.5667,
+      28.19
+     ],
+     [
+      30.9981,
+      29.8944
+     ],
+     [
+      31.1127,
+      30.035
+     ],
+     [
+      31.2582,
+      30.0694
+     ],
+     [
+      31.4395,
+      29.999
+     ],
+     [
+      31.51,
+      29.8381
+     ],
+     [
+      31.0641,
+      28.1107
+     ],
+     [
+      31.4355,
+      27.2818
+     ],
+     [
+      31.4356,
+      27.2808
+     ],
+     [
+      32.0941,
+      26.3454
+     ],
+     [
+      32.7609,
+      25.8999
+     ],
+     [
+      32.8575,
+      25.7514
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  },
+  {
+   "id": "reach",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Assyrian reach (reconstructed)",
+   "area": [
+    [
+     43.6489,
+     35.4561
+    ],
+    [
+     43.6412,
+     35.3947
+    ],
+    [
+     43.619,
+     35.3357
+    ],
+    [
+     43.5831,
+     35.2814
+    ],
+    [
+     43.535,
+     35.2338
+    ],
+    [
+     43.4765,
+     35.1948
+    ],
+    [
+     43.4098,
+     35.1658
+    ],
+    [
+     43.3376,
+     35.1479
+    ],
+    [
+     43.2625,
+     35.1419
+    ],
+    [
+     43.1874,
+     35.1479
+    ],
+    [
+     43.1152,
+     35.1658
+    ],
+    [
+     43.0485,
+     35.1948
+    ],
+    [
+     42.99,
+     35.2338
+    ],
+    [
+     42.9419,
+     35.2814
+    ],
+    [
+     42.906,
+     35.3357
+    ],
+    [
+     42.8838,
+     35.3947
+    ],
+    [
+     42.8761,
+     35.4561
+    ],
+    [
+     42.8832,
+     35.5175
+    ],
+    [
+     42.905,
+     35.5766
+    ],
+    [
+     42.9405,
+     35.6311
+    ],
+    [
+     42.9885,
+     35.6789
+    ],
+    [
+     43.0471,
+     35.7182
+    ],
+    [
+     43.1141,
+     35.7474
+    ],
+    [
+     43.1868,
+     35.7654
+    ],
+    [
+     43.2625,
+     35.7714
+    ],
+    [
+     43.3382,
+     35.7654
+    ],
+    [
+     43.4109,
+     35.7474
+    ],
+    [
+     43.4779,
+     35.7182
+    ],
+    [
+     43.5365,
+     35.6789
+    ],
+    [
+     43.5845,
+     35.6311
+    ],
+    [
+     43.62,
+     35.5766
+    ],
+    [
+     43.6418,
+     35.5175
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  }
+ ],
+ "steps": [
+  {
+   "id": "ashur",
+   "title": "A city-state on the Tigris",
+   "time": "c. 2025 BCE",
+   "narrative": "Assur lay on the west bank of the Tigris in northern Mesopotamia and had long been ruled from elsewhere, by Kish, by Akkad and finally by the Third Dynasty of Ur. When Ur collapsed, about 2025 BCE, the city became independent under Puzur-Ashur I. It was small, with fewer than ten thousand people, and no army or other military body is known from this time. Its later empire was not yet imaginable, yet the city-state that won its freedom here is the root of the kingdom this story follows for the next fourteen centuries, through several changes of dynasty.",
+   "date": {
+    "year": -2025
+   },
+   "camera": {
+    "center": [
+     41.5,
+     36.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Assyria",
+     "wikidata": "Q41137",
+     "role": "the city-state of Assur",
+     "show": true
+    },
+    {
+     "name": "Puzur-Ashur I",
+     "wikidata": "Q2493427",
+     "role": "first independent king"
+    },
+    {
+     "name": "Assur",
+     "wikidata": "Q200200",
+     "role": "the first capital"
+    }
+   ],
+   "features": {
+    "assur": {
+     "active": true
+    },
+    "reach": {
+     "active": true,
+     "area": [
+      [
+       43.6489,
+       35.4561
+      ],
+      [
+       43.6412,
+       35.3947
+      ],
+      [
+       43.619,
+       35.3357
+      ],
+      [
+       43.5831,
+       35.2814
+      ],
+      [
+       43.535,
+       35.2338
+      ],
+      [
+       43.4765,
+       35.1948
+      ],
+      [
+       43.4098,
+       35.1658
+      ],
+      [
+       43.3376,
+       35.1479
+      ],
+      [
+       43.2625,
+       35.1419
+      ],
+      [
+       43.1874,
+       35.1479
+      ],
+      [
+       43.1152,
+       35.1658
+      ],
+      [
+       43.0485,
+       35.1948
+      ],
+      [
+       42.99,
+       35.2338
+      ],
+      [
+       42.9419,
+       35.2814
+      ],
+      [
+       42.906,
+       35.3357
+      ],
+      [
+       42.8838,
+       35.3947
+      ],
+      [
+       42.8761,
+       35.4561
+      ],
+      [
+       42.8832,
+       35.5175
+      ],
+      [
+       42.905,
+       35.5766
+      ],
+      [
+       42.9405,
+       35.6311
+      ],
+      [
+       42.9885,
+       35.6789
+      ],
+      [
+       43.0471,
+       35.7182
+      ],
+      [
+       43.1141,
+       35.7474
+      ],
+      [
+       43.1868,
+       35.7654
+      ],
+      [
+       43.2625,
+       35.7714
+      ],
+      [
+       43.3382,
+       35.7654
+      ],
+      [
+       43.4109,
+       35.7474
+      ],
+      [
+       43.4779,
+       35.7182
+      ],
+      [
+       43.5365,
+       35.6789
+      ],
+      [
+       43.5845,
+       35.6311
+      ],
+      [
+       43.62,
+       35.5766
+      ],
+      [
+       43.6418,
+       35.5175
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kanesh",
+   "title": "The merchants of Kanesh",
+   "time": "c. 1974-1808 BCE",
+   "narrative": "Under Erishum I, about 1974 to 1934 BCE, Assur put its foreign trade into private hands and became a merchant city. Donkey drivers and agents carried tin and textiles to Assyrian trading colonies in Anatolia and brought silver back, of which colonies Kanesh, at the mound of Kultepe, is the best known: some 22,000 clay tablets from it record the business. The route drawn here is a plausible line between the two points, not a surveyed road. Assur itself was conquered about 1808 BCE by Shamshi-Adad I, the Amorite ruler of Ekallatum.",
+   "positions": {
+    "caravan": {
+     "at": [
+      35.63333,
+      38.85
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caravan",
+     "type": "trade",
+     "path": [
+      [
+       43.2625,
+       35.45667
+      ],
+      [
+       42.0,
+       36.2
+      ],
+      [
+       40.0,
+       37.0
+      ],
+      [
+       37.5,
+       37.9
+      ],
+      [
+       35.63333,
+       38.85
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1974,
+    "end": {
+     "year": -1808
+    }
+   },
+   "camera": {
+    "center": [
+     39.5,
+     37.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Assyria",
+     "wikidata": "Q41137",
+     "role": "home of the merchants",
+     "show": true
+    },
+    {
+     "name": "Erishum I",
+     "wikidata": "Q720814",
+     "role": "king who opened trade to private merchants"
+    },
+    {
+     "name": "Kanesh",
+     "wikidata": "Q538605",
+     "role": "chief Assyrian colony in Anatolia"
+    },
+    {
+     "name": "Shamshi-Adad I",
+     "wikidata": "Q254523",
+     "role": "conqueror of Assur"
+    }
+   ],
+   "features": {
+    "trade": {
+     "active": true,
+     "line": [
+      [
+       43.2625,
+       35.4567
+      ],
+      [
+       42.9491,
+       35.6437
+      ],
+      [
+       42.6342,
+       35.83
+      ],
+      [
+       42.3178,
+       36.0154
+      ],
+      [
+       42.0,
+       36.2
+      ],
+      [
+       41.6033,
+       36.3627
+      ],
+      [
+       41.205,
+       36.524
+      ],
+      [
+       40.805,
+       36.684
+      ],
+      [
+       40.4033,
+       36.8427
+      ],
+      [
+       40.0,
+       37.0
+      ],
+      [
+       39.6465,
+       37.1318
+      ],
+      [
+       39.2919,
+       37.2625
+      ],
+      [
+       38.9359,
+       37.3922
+      ],
+      [
+       38.5788,
+       37.5207
+      ],
+      [
+       38.2204,
+       37.6483
+      ],
+      [
+       37.8608,
+       37.7747
+      ],
+      [
+       37.5,
+       37.9
+      ],
+      [
+       37.1306,
+       38.0924
+      ],
+      [
+       36.7592,
+       38.2835
+      ],
+      [
+       36.3859,
+       38.4736
+      ],
+      [
+       36.0106,
+       38.6624
+      ],
+      [
+       35.6333,
+       38.85
+      ]
+     ]
+    },
+    "kanesh": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "middle",
+   "title": "Independence and the first empire",
+   "time": "c. 1363-1207 BCE",
+   "narrative": "After a Hittite invasion under Suppiluliuma I crippled Mitanni, Assyria shook off its overlord under Ashur-uballit I about 1363 BCE and claimed the rank of a great king beside the pharaohs. His successors annexed the rest of Mitanni and pushed outward. Tukulti-Ninurta I, who reigned from about 1243 BCE, beat the Hittites at Nihriya about 1237 and held Babylonia as a vassal from about 1225 to 1216 BCE. He also built Kar-Tukulti-Ninurta as a new capital. His murder about 1207 started a long decline.",
+   "positions": {
+    "caravan": {
+     "state": "hidden"
+    },
+    "mid": {
+     "at": [
+      44.42111,
+      32.5425
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mid",
+     "type": "march",
+     "path": [
+      [
+       43.2625,
+       35.45667
+      ],
+      [
+       44.0,
+       34.3
+      ],
+      [
+       44.42111,
+       32.5425
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1363,
+    "end": {
+     "year": -1207
+    }
+   },
+   "camera": {
+    "center": [
+     43.0,
+     35.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Middle Assyrian Empire",
+     "wikidata": "Q12642600",
+     "role": "the first territorial empire",
+     "show": true
+    },
+    {
+     "name": "Ashur-uballit I",
+     "wikidata": "Q299468",
+     "role": "king who won independence"
+    },
+    {
+     "name": "Tukulti-Ninurta I",
+     "wikidata": "Q299013",
+     "role": "conqueror of Babylonia"
+    }
+   ],
+   "features": {
+    "trade": {
+     "active": false
+    },
+    "route-s": {
+     "active": true,
+     "line": [
+      [
+       43.2625,
+       35.4567
+      ],
+      [
+       43.4488,
+       35.1679
+      ],
+      [
+       43.6338,
+       34.8789
+      ],
+      [
+       43.8176,
+       34.5896
+      ],
+      [
+       44.0,
+       34.3
+      ],
+      [
+       44.0856,
+       33.9486
+      ],
+      [
+       44.1705,
+       33.5972
+      ],
+      [
+       44.2547,
+       33.2457
+      ],
+      [
+       44.3382,
+       32.8941
+      ],
+      [
+       44.4211,
+       32.5425
+      ]
+     ]
+    },
+    "reach": {
+     "area": [
+      [
+       44.8992,
+       32.5783
+      ],
+      [
+       44.8465,
+       32.3559
+      ],
+      [
+       44.661,
+       32.1922
+      ],
+      [
+       44.3115,
+       32.1486
+      ],
+      [
+       44.0781,
+       32.2601
+      ],
+      [
+       38.6833,
+       36.5732
+      ],
+      [
+       38.5199,
+       36.8503
+      ],
+      [
+       38.6463,
+       37.1397
+      ],
+      [
+       38.8947,
+       37.2618
+      ],
+      [
+       39.0906,
+       37.2719
+      ],
+      [
+       43.2366,
+       36.7653
+      ],
+      [
+       44.3183,
+       36.5103
+      ],
+      [
+       44.5089,
+       36.2283
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "reconquest",
+   "title": "The reconquest to the sea",
+   "time": "883-859 BCE",
+   "narrative": "After three centuries of retreat, Assyria's revived army retook the lands of its past. Ashurnasirpal II, king from 883 BCE, moved the capital to Nimrud in 879 and fought Aramean and Neo-Hittite kingdoms west of the Euphrates. In his ninth campaign he marched to Lebanon and the Mediterranean, taking tribute from Carchemish and from Phoenician Sidon, Byblos, Tyre and Arwad, mostly without annexing them, and his inscriptions say he washed his weapons in the sea. The line of march is reconstructed from that outline.",
+   "positions": {
+    "mid": {
+     "state": "hidden"
+    },
+    "army": {
+     "at": [
+      35.37532,
+      33.56423
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       43.32889,
+       36.09806
+      ],
+      [
+       40.5,
+       36.4
+      ],
+      [
+       38.015,
+       36.82972
+      ],
+      [
+       37.09648,
+       36.47261
+      ],
+      [
+       36.3,
+       35.0
+      ],
+      [
+       35.37532,
+       33.56423
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -883,
+    "end": {
+     "year": -859
+    }
+   },
+   "camera": {
+    "center": [
+     39.5,
+     35.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "the reviving empire",
+     "show": true
+    },
+    {
+     "name": "Ashurnasirpal II",
+     "wikidata": "Q193290",
+     "role": "king and campaigner"
+    },
+    {
+     "name": "Nimrud",
+     "wikidata": "Q237614",
+     "role": "new capital from 879"
+    }
+   ],
+   "features": {
+    "route-s": {
+     "active": false
+    },
+    "nimrud": {
+     "active": true,
+     "state": "founded"
+    },
+    "sidon": {
+     "active": true
+    },
+    "route-w1": {
+     "active": true,
+     "line": [
+      [
+       43.3289,
+       36.0981
+      ],
+      [
+       42.9261,
+       36.1453
+      ],
+      [
+       42.5229,
+       36.1911
+      ],
+      [
+       42.1192,
+       36.2356
+      ],
+      [
+       41.715,
+       36.2788
+      ],
+      [
+       41.3105,
+       36.3205
+      ],
+      [
+       40.9054,
+       36.361
+      ],
+      [
+       40.5,
+       36.4
+      ],
+      [
+       40.0878,
+       36.4752
+      ],
+      [
+       39.6748,
+       36.549
+      ],
+      [
+       39.261,
+       36.6213
+      ],
+      [
+       38.8464,
+       36.6922
+      ],
+      [
+       38.4311,
+       36.7617
+      ],
+      [
+       38.015,
+       36.8297
+      ],
+      [
+       37.7079,
+       36.7115
+      ],
+      [
+       37.4017,
+       36.5924
+      ],
+      [
+       37.0965,
+       36.4726
+      ],
+      [
+       36.9348,
+       36.1785
+      ],
+      [
+       36.7743,
+       35.8842
+      ],
+      [
+       36.6151,
+       35.5897
+      ],
+      [
+       36.457,
+       35.2949
+      ],
+      [
+       36.3,
+       35.0
+      ],
+      [
+       36.1125,
+       34.7134
+      ],
+      [
+       35.9263,
+       34.4265
+      ],
+      [
+       35.7414,
+       34.1394
+      ],
+      [
+       35.5577,
+       33.8519
+      ],
+      [
+       35.3753,
+       33.5642
+      ]
+     ]
+    },
+    "reach": {
+     "area": [
+      [
+       43.7307,
+       35.1426
+      ],
+      [
+       43.425,
+       34.9802
+      ],
+      [
+       43.0611,
+       34.9903
+      ],
+      [
+       37.8417,
+       36.3553
+      ],
+      [
+       37.4699,
+       36.5981
+      ],
+      [
+       37.4262,
+       36.9814
+      ],
+      [
+       37.5463,
+       37.1529
+      ],
+      [
+       37.8574,
+       37.3079
+      ],
+      [
+       38.9965,
+       37.3648
+      ],
+      [
+       44.2393,
+       36.6497
+      ],
+      [
+       44.5665,
+       36.3986
+      ],
+      [
+       44.5906,
+       36.0356
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "qarqar",
+   "title": "The stalemate at Qarqar",
+   "time": "853 BCE",
+   "narrative": "Shalmaneser III, Ashurnasirpal's son, pushed on: Ahuni of Bit Adini surrendered to him in the winter of 857/856, and in 856 he sacked the Urartian capital Arzashkun. In 853 a coalition of western kings led by Hadadezer of Damascus met him at Qarqar. Assyrian inscriptions claim a great victory, but no territory followed, so it was more likely indecisive. Assyrian forces later tried three times to take Damascus and failed, and the empire's gains in these years proved shaky.",
+   "positions": {
+    "army": {
+     "state": "hidden"
+    },
+    "shal": {
+     "at": [
+      36.33054,
+      35.74265
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "shal",
+     "type": "march",
+     "path": [
+      [
+       43.32889,
+       36.09806
+      ],
+      [
+       40.5,
+       36.4
+      ],
+      [
+       38.015,
+       36.82972
+      ],
+      [
+       37.09648,
+       36.47261
+      ],
+      [
+       36.33054,
+       35.74265
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -853
+   },
+   "entities": [
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Battle of Qarqar",
+     "wikidata": "Q849474",
+     "role": "indecisive battle"
+    },
+    {
+     "name": "Urartu",
+     "wikidata": "Q185068",
+     "role": "rival in the north"
+    }
+   ],
+   "features": {
+    "sidon": {
+     "active": false
+    },
+    "qarqar": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "tiglath-west",
+   "title": "Tiglath-Pileser III takes the Levant",
+   "time": "745-732 BCE",
+   "narrative": "After an age in which generals ruled and the borders stood still, Tiglath-Pileser III came to the throne in 745 and cut back the magnates' power. He turned conquest into annexation: Arpad fell in 740 after a three-year siege, the army reached the Egyptian border in 734, forcing Judah, Moab, Edom and Ammon to pay tribute, and Damascus was captured in 732 BCE. Tens to hundreds of thousands of people were resettled across the empire.",
+   "positions": {
+    "shal": {
+     "state": "hidden"
+    },
+    "army": {
+     "at": [
+      34.47,
+      31.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       43.32889,
+       36.09806
+      ],
+      [
+       40.5,
+       36.4
+      ],
+      [
+       38.015,
+       36.82972
+      ],
+      [
+       37.09648,
+       36.47261
+      ],
+      [
+       36.29194,
+       33.51306
+      ],
+      [
+       34.47,
+       31.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -745,
+    "end": {
+     "year": -732
+    }
+   },
+   "camera": {
+    "center": [
+     39.0,
+     34.8
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "expanding empire",
+     "show": true
+    },
+    {
+     "name": "Tiglath-Pileser III",
+     "wikidata": "Q210074",
+     "role": "king and reformer"
+    },
+    {
+     "name": "Kingdom of Judah",
+     "wikidata": "Q48685",
+     "role": "tributary",
+     "show": true
+    },
+    {
+     "name": "Damascus",
+     "wikidata": "Q3766",
+     "role": "captured 732"
+    }
+   ],
+   "features": {
+    "qarqar": {
+     "active": false
+    },
+    "damascus": {
+     "active": true,
+     "state": "captured",
+     "by": "a"
+    },
+    "route-w1": {
+     "active": false
+    },
+    "route-w2": {
+     "active": true,
+     "line": [
+      [
+       43.3289,
+       36.0981
+      ],
+      [
+       42.9261,
+       36.1453
+      ],
+      [
+       42.5229,
+       36.1911
+      ],
+      [
+       42.1192,
+       36.2356
+      ],
+      [
+       41.715,
+       36.2788
+      ],
+      [
+       41.3105,
+       36.3205
+      ],
+      [
+       40.9054,
+       36.361
+      ],
+      [
+       40.5,
+       36.4
+      ],
+      [
+       40.0878,
+       36.4752
+      ],
+      [
+       39.6748,
+       36.549
+      ],
+      [
+       39.261,
+       36.6213
+      ],
+      [
+       38.8464,
+       36.6922
+      ],
+      [
+       38.4311,
+       36.7617
+      ],
+      [
+       38.015,
+       36.8297
+      ],
+      [
+       37.7079,
+       36.7115
+      ],
+      [
+       37.4017,
+       36.5924
+      ],
+      [
+       37.0965,
+       36.4726
+      ],
+      [
+       37.0041,
+       36.144
+      ],
+      [
+       36.9126,
+       35.8154
+      ],
+      [
+       36.8218,
+       35.4867
+      ],
+      [
+       36.7317,
+       35.1579
+      ],
+      [
+       36.6424,
+       34.8291
+      ],
+      [
+       36.5537,
+       34.5002
+      ],
+      [
+       36.4658,
+       34.1712
+      ],
+      [
+       36.3785,
+       33.8422
+      ],
+      [
+       36.2919,
+       33.5131
+      ],
+      [
+       36.0597,
+       33.2629
+      ],
+      [
+       35.8287,
+       33.0123
+      ],
+      [
+       35.5991,
+       32.7613
+      ],
+      [
+       35.3708,
+       32.5098
+      ],
+      [
+       35.1437,
+       32.258
+      ],
+      [
+       34.9179,
+       32.0057
+      ],
+      [
+       34.6933,
+       31.753
+      ],
+      [
+       34.47,
+       31.5
+      ]
+     ]
+    },
+    "reach": {
+     "area": [
+      [
+       35.4783,
+       31.43
+      ],
+      [
+       35.2037,
+       31.373
+      ],
+      [
+       34.9399,
+       31.4589
+      ],
+      [
+       34.7797,
+       31.6574
+      ],
+      [
+       34.7609,
+       31.8187
+      ],
+      [
+       36.6188,
+       36.601
+      ],
+      [
+       36.7893,
+       36.7935
+      ],
+      [
+       37.7955,
+       37.1945
+      ],
+      [
+       38.0662,
+       37.2323
+      ],
+      [
+       44.091,
+       36.5902
+      ],
+      [
+       44.3473,
+       36.4905
+      ],
+      [
+       44.4613,
+       36.3674
+      ],
+      [
+       44.5069,
+       36.1417
+      ],
+      [
+       44.4478,
+       35.9957
+      ],
+      [
+       43.4834,
+       35.0945
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "tiglath-babylon",
+   "title": "King of Babylon",
+   "time": "729 BCE",
+   "narrative": "When a Chaldean warlord took Babylon in 732, Tiglath-Pileser had his pretext. In 729 BCE he captured the city, defeated Nabu-mukin-zeri and took the titles king of Babylon and king of Assyria. To win over the Babylonians he twice took part in the New Year (Akitu) rites held for Marduk, and he secured his hold with campaigns against the Chaldean strongholds in the south. At his death in 727 he had more than doubled the empire's territory.",
+   "positions": {
+    "army": {
+     "at": [
+      44.42111,
+      32.5425
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       43.32889,
+       36.09806
+      ],
+      [
+       43.2625,
+       35.45667
+      ],
+      [
+       44.0,
+       34.3
+      ],
+      [
+       44.42111,
+       32.5425
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -729
+   },
+   "entities": [
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "ruler of both kingdoms",
+     "show": true
+    },
+    {
+     "name": "Babylon",
+     "wikidata": "Q5684",
+     "role": "captured 729"
+    },
+    {
+     "name": "Tiglath-Pileser III",
+     "wikidata": "Q210074",
+     "role": "king"
+    }
+   ],
+   "features": {
+    "damascus": {
+     "active": true
+    },
+    "babylon": {
+     "active": true,
+     "state": "captured",
+     "by": "a"
+    },
+    "route-s": {
+     "active": true,
+     "line": [
+      [
+       43.3289,
+       36.0981
+      ],
+      [
+       43.2956,
+       35.7774
+      ],
+      [
+       43.2625,
+       35.4567
+      ],
+      [
+       43.4488,
+       35.1679
+      ],
+      [
+       43.6338,
+       34.8789
+      ],
+      [
+       43.8176,
+       34.5896
+      ],
+      [
+       44.0,
+       34.3
+      ],
+      [
+       44.0856,
+       33.9486
+      ],
+      [
+       44.1705,
+       33.5972
+      ],
+      [
+       44.2547,
+       33.2457
+      ],
+      [
+       44.3382,
+       32.8941
+      ],
+      [
+       44.4211,
+       32.5425
+      ]
+     ]
+    },
+    "reach": {
+     "area": [
+      [
+       35.3009,
+       31.3764
+      ],
+      [
+       35.0215,
+       31.4149
+      ],
+      [
+       34.8717,
+       31.5149
+      ],
+      [
+       34.7607,
+       31.737
+      ],
+      [
+       34.7804,
+       31.8985
+      ],
+      [
+       36.6188,
+       36.601
+      ],
+      [
+       36.7892,
+       36.7935
+      ],
+      [
+       37.7954,
+       37.1945
+      ],
+      [
+       38.0662,
+       37.2323
+      ],
+      [
+       44.091,
+       36.5903
+      ],
+      [
+       44.3436,
+       36.4933
+      ],
+      [
+       44.4577,
+       36.3734
+      ],
+      [
+       44.8992,
+       32.5784
+      ],
+      [
+       44.8387,
+       32.3436
+      ],
+      [
+       44.6317,
+       32.1791
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sargon-early",
+   "title": "Samaria, Der and Carchemish",
+   "time": "722-717 BCE",
+   "narrative": "Shalmaneser V probably took Samaria and ended the kingdom of Israel, making it a province. Sargon II, who most likely seized the throne in a palace coup in 722, then faced revolts. Babylon, backed by Elam, broke away under Marduk-apla-iddina, and in 720 the Elamites defeated Sargon at Der, while his generals crushed a western league led by Hamath. In 717 BCE he retook Carchemish and its silver, a windfall that may have inspired him to build a new capital.",
+   "positions": {
+    "army": {
+     "at": [
+      35.195,
+      32.27611
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       43.32889,
+       36.09806
+      ],
+      [
+       40.5,
+       36.4
+      ],
+      [
+       38.015,
+       36.82972
+      ],
+      [
+       37.09648,
+       36.47261
+      ],
+      [
+       36.29194,
+       33.51306
+      ],
+      [
+       35.195,
+       32.27611
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -722,
+    "end": {
+     "year": -717
+    }
+   },
+   "camera": {
+    "center": [
+     41.0,
+     34.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "empire under a usurper",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Israel",
+     "wikidata": "Q230407",
+     "role": "ended as a state",
+     "show": true
+    },
+    {
+     "name": "Elam",
+     "wikidata": "Q128904",
+     "role": "ally of Babylon",
+     "show": true
+    },
+    {
+     "name": "Samaria",
+     "wikidata": "Q1757438",
+     "role": "made a province"
+    }
+   ],
+   "features": {
+    "babylon": {
+     "state": "contested"
+    },
+    "samaria": {
+     "active": true,
+     "state": "captured",
+     "by": "a"
+    },
+    "route-s": {
+     "active": false
+    },
+    "route-w2": {
+     "active": false
+    },
+    "route-w3": {
+     "active": true,
+     "line": [
+      [
+       43.3289,
+       36.0981
+      ],
+      [
+       42.9261,
+       36.1453
+      ],
+      [
+       42.5229,
+       36.1911
+      ],
+      [
+       42.1192,
+       36.2356
+      ],
+      [
+       41.715,
+       36.2788
+      ],
+      [
+       41.3105,
+       36.3205
+      ],
+      [
+       40.9054,
+       36.361
+      ],
+      [
+       40.5,
+       36.4
+      ],
+      [
+       40.0878,
+       36.4752
+      ],
+      [
+       39.6748,
+       36.549
+      ],
+      [
+       39.261,
+       36.6213
+      ],
+      [
+       38.8464,
+       36.6922
+      ],
+      [
+       38.4311,
+       36.7617
+      ],
+      [
+       38.015,
+       36.8297
+      ],
+      [
+       37.7079,
+       36.7115
+      ],
+      [
+       37.4017,
+       36.5924
+      ],
+      [
+       37.0965,
+       36.4726
+      ],
+      [
+       37.0041,
+       36.144
+      ],
+      [
+       36.9126,
+       35.8154
+      ],
+      [
+       36.8218,
+       35.4867
+      ],
+      [
+       36.7317,
+       35.1579
+      ],
+      [
+       36.6424,
+       34.8291
+      ],
+      [
+       36.5537,
+       34.5002
+      ],
+      [
+       36.4658,
+       34.1712
+      ],
+      [
+       36.3785,
+       33.8422
+      ],
+      [
+       36.2919,
+       33.5131
+      ],
+      [
+       36.0701,
+       33.2664
+      ],
+      [
+       35.8495,
+       33.0194
+      ],
+      [
+       35.6301,
+       32.772
+      ],
+      [
+       35.412,
+       32.5243
+      ],
+      [
+       35.195,
+       32.2761
+      ]
+     ]
+    },
+    "reach": {
+     "area": [
+      [
+       35.4784,
+       31.43
+      ],
+      [
+       35.1998,
+       31.3732
+      ],
+      [
+       34.8652,
+       31.5215
+      ],
+      [
+       34.7595,
+       31.7487
+      ],
+      [
+       34.721,
+       32.3319
+      ],
+      [
+       36.6258,
+       36.6168
+      ],
+      [
+       36.7934,
+       36.7961
+      ],
+      [
+       37.7956,
+       37.1945
+      ],
+      [
+       38.0664,
+       37.2323
+      ],
+      [
+       44.0911,
+       36.5901
+      ],
+      [
+       44.3473,
+       36.4905
+      ],
+      [
+       44.4613,
+       36.3674
+      ],
+      [
+       44.5098,
+       36.2189
+      ],
+      [
+       44.4478,
+       35.9958
+      ],
+      [
+       43.4834,
+       35.0946
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sargon-late",
+   "title": "Sargon in Babylon, a new capital",
+   "time": "710-705 BCE",
+   "narrative": "In 710 BCE Sargon marched south and Babylon opened its gates; Marduk-apla-iddina fled and later bargained his way to Elam. Sargon lived in Babylon until 707. In 709 he won against seven kings in Ia', usually read as Cyprus, where a stele was found near Larnaca. Dur-Sharrukin was inaugurated as capital in 706, yet in 705 he died in battle in Tabal in Anatolia, and the army could not recover his body. His son abandoned the new city.",
+   "positions": {
+    "army": {
+     "at": [
+      44.42111,
+      32.5425
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       43.32889,
+       36.09806
+      ],
+      [
+       43.2625,
+       35.45667
+      ],
+      [
+       44.0,
+       34.3
+      ],
+      [
+       44.42111,
+       32.5425
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -710,
+    "end": {
+     "year": -705
+    }
+   },
+   "camera": {
+    "center": [
+     40.0,
+     34.8
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "empire at Sargon's height",
+     "show": true
+    },
+    {
+     "name": "Dur-Sharrukin",
+     "wikidata": "Q253208",
+     "role": "capital 706-705"
+    }
+   ],
+   "features": {
+    "babylon": {
+     "state": "captured",
+     "by": "a"
+    },
+    "samaria": {
+     "active": true
+    },
+    "sharrukin": {
+     "active": true,
+     "state": "founded"
+    },
+    "larnaca": {
+     "active": true,
+     "state": "captured",
+     "by": "a"
+    },
+    "route-w3": {
+     "active": false
+    },
+    "route-s": {
+     "active": true,
+     "line": [
+      [
+       43.3289,
+       36.0981
+      ],
+      [
+       43.2956,
+       35.7774
+      ],
+      [
+       43.2625,
+       35.4567
+      ],
+      [
+       43.4488,
+       35.1679
+      ],
+      [
+       43.6338,
+       34.8789
+      ],
+      [
+       43.8176,
+       34.5896
+      ],
+      [
+       44.0,
+       34.3
+      ],
+      [
+       44.0856,
+       33.9486
+      ],
+      [
+       44.1705,
+       33.5972
+      ],
+      [
+       44.2547,
+       33.2457
+      ],
+      [
+       44.3382,
+       32.8941
+      ],
+      [
+       44.4211,
+       32.5425
+      ]
+     ]
+    },
+    "reach": {
+     "area": [
+      [
+       35.3009,
+       31.3764
+      ],
+      [
+       35.0215,
+       31.4149
+      ],
+      [
+       34.8717,
+       31.5149
+      ],
+      [
+       34.7607,
+       31.737
+      ],
+      [
+       34.7804,
+       31.8985
+      ],
+      [
+       36.6188,
+       36.601
+      ],
+      [
+       36.7892,
+       36.7935
+      ],
+      [
+       37.7954,
+       37.1945
+      ],
+      [
+       38.0662,
+       37.2323
+      ],
+      [
+       44.091,
+       36.5903
+      ],
+      [
+       44.3436,
+       36.4933
+      ],
+      [
+       44.4577,
+       36.3734
+      ],
+      [
+       44.8992,
+       32.5784
+      ],
+      [
+       44.8387,
+       32.3436
+      ],
+      [
+       44.6317,
+       32.1791
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sennacherib-west",
+   "title": "Sennacherib and Jerusalem",
+   "time": "701 BCE",
+   "narrative": "Sennacherib moved the capital to Nineveh and, after two years of fighting for Babylonia, invaded the Levant in 701 BCE to bring rebels back to tribute. His army took Lachish after a siege, a scene later carved on his palace walls, and shut Hezekiah up in Jerusalem. Assyrian records claim success, the Hebrew Bible a reverse, and Hezekiah did pay heavy tribute. Most scholars think Assyria achieved its aims, and Herodotus's report of a defeat may reflect a second siege.",
+   "positions": {
+    "army": {
+     "at": [
+      34.84917,
+      31.56528
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       43.15,
+       36.36667
+      ],
+      [
+       40.5,
+       36.4
+      ],
+      [
+       38.015,
+       36.82972
+      ],
+      [
+       37.09648,
+       36.47261
+      ],
+      [
+       36.29194,
+       33.51306
+      ],
+      [
+       34.84917,
+       31.56528
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -701
+   },
+   "camera": {
+    "center": [
+     37.5,
+     34.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "empire under Sennacherib",
+     "show": true
+    },
+    {
+     "name": "Sennacherib",
+     "wikidata": "Q207140",
+     "role": "king"
+    },
+    {
+     "name": "Siege of Lachish",
+     "wikidata": "Q1160074",
+     "role": "siege"
+    },
+    {
+     "name": "Kingdom of Judah",
+     "wikidata": "Q48685",
+     "role": "rebel vassal",
+     "show": true
+    },
+    {
+     "name": "Nineveh",
+     "wikidata": "Q5680",
+     "role": "capital from 705"
+    }
+   ],
+   "features": {
+    "sharrukin": {
+     "active": true,
+     "state": "abandoned"
+    },
+    "lachish": {
+     "active": true,
+     "state": "contested"
+    },
+    "jerusalem": {
+     "active": true,
+     "state": "contested"
+    },
+    "route-s": {
+     "active": false
+    },
+    "route-w3": {
+     "active": true,
+     "line": [
+      [
+       43.15,
+       36.3667
+      ],
+      [
+       42.7085,
+       36.3763
+      ],
+      [
+       42.2669,
+       36.3843
+      ],
+      [
+       41.8253,
+       36.3907
+      ],
+      [
+       41.3836,
+       36.3954
+      ],
+      [
+       40.9418,
+       36.3985
+      ],
+      [
+       40.5,
+       36.4
+      ],
+      [
+       40.0878,
+       36.4752
+      ],
+      [
+       39.6748,
+       36.549
+      ],
+      [
+       39.261,
+       36.6213
+      ],
+      [
+       38.8464,
+       36.6922
+      ],
+      [
+       38.4311,
+       36.7617
+      ],
+      [
+       38.015,
+       36.8297
+      ],
+      [
+       37.7079,
+       36.7115
+      ],
+      [
+       37.4017,
+       36.5924
+      ],
+      [
+       37.0965,
+       36.4726
+      ],
+      [
+       37.0041,
+       36.144
+      ],
+      [
+       36.9126,
+       35.8154
+      ],
+      [
+       36.8218,
+       35.4867
+      ],
+      [
+       36.7317,
+       35.1579
+      ],
+      [
+       36.6424,
+       34.8291
+      ],
+      [
+       36.5537,
+       34.5002
+      ],
+      [
+       36.4658,
+       34.1712
+      ],
+      [
+       36.3785,
+       33.8422
+      ],
+      [
+       36.2919,
+       33.5131
+      ],
+      [
+       36.0819,
+       33.2358
+      ],
+      [
+       35.8733,
+       32.9582
+      ],
+      [
+       35.6659,
+       32.6803
+      ],
+      [
+       35.4599,
+       32.4021
+      ],
+      [
+       35.2551,
+       32.1235
+      ],
+      [
+       35.0515,
+       31.8445
+      ],
+      [
+       34.8492,
+       31.5653
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sennacherib-south",
+   "title": "The war against Elam and Babylon",
+   "time": "694-689 BCE",
+   "narrative": "To strike at the Chaldean exiles in Elam, Sennacherib in 694 BCE had Phoenician and Greek shipwrights build a fleet and sail it across the Persian Gulf, sacking Elamite cities. His target had already died, and the raid provoked a counterblow: the Elamites seized Sennacherib's son Ashur-nadin-shumi, king in Babylon, who was probably executed. The war dragged on until Babylon fell in 689 BCE and was razed to erase Babylonian political identity.",
+   "positions": {
+    "fleet": {
+     "at": [
+      49.45,
+      30.12
+     ]
+    },
+    "army": {
+     "at": [
+      44.42111,
+      32.5425
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       43.15,
+       36.36667
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.6,
+       31.4
+      ],
+      [
+       47.6,
+       30.4
+      ],
+      [
+       48.8,
+       29.8
+      ],
+      [
+       49.45,
+       30.12
+      ]
+     ]
+    },
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       43.15,
+       36.36667
+      ],
+      [
+       43.2625,
+       35.45667
+      ],
+      [
+       44.0,
+       34.3
+      ],
+      [
+       44.42111,
+       32.5425
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -694,
+    "end": {
+     "year": -689
+    }
+   },
+   "camera": {
+    "center": [
+     45.0,
+     33.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "empire at war with the south",
+     "show": true
+    },
+    {
+     "name": "Elam",
+     "wikidata": "Q128904",
+     "role": "enemy across the Gulf",
+     "show": true
+    },
+    {
+     "name": "Babylon",
+     "wikidata": "Q5684",
+     "role": "destroyed 689"
+    }
+   ],
+   "features": {
+    "lachish": {
+     "active": true
+    },
+    "jerusalem": {
+     "active": true
+    },
+    "route-w3": {
+     "active": false
+    },
+    "route-gulf": {
+     "active": true,
+     "line": [
+      [
+       43.15,
+       36.3667
+      ],
+      [
+       43.2587,
+       36.0449
+      ],
+      [
+       43.3666,
+       35.7231
+      ],
+      [
+       43.4736,
+       35.4012
+      ],
+      [
+       43.5797,
+       35.0792
+      ],
+      [
+       43.685,
+       34.7571
+      ],
+      [
+       43.7895,
+       34.4349
+      ],
+      [
+       43.8931,
+       34.1126
+      ],
+      [
+       43.996,
+       33.7903
+      ],
+      [
+       44.0981,
+       33.4678
+      ],
+      [
+       44.1995,
+       33.1453
+      ],
+      [
+       44.3001,
+       32.8227
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       44.6423,
+       32.2809
+      ],
+      [
+       44.8835,
+       32.0614
+      ],
+      [
+       45.1234,
+       31.8414
+      ],
+      [
+       45.3623,
+       31.6209
+      ],
+      [
+       45.6,
+       31.4
+      ],
+      [
+       45.9362,
+       31.2355
+      ],
+      [
+       46.2713,
+       31.0701
+      ],
+      [
+       46.6052,
+       30.9038
+      ],
+      [
+       46.938,
+       30.7367
+      ],
+      [
+       47.2696,
+       30.5688
+      ],
+      [
+       47.6,
+       30.4
+      ],
+      [
+       47.9014,
+       30.251
+      ],
+      [
+       48.2018,
+       30.1014
+      ],
+      [
+       48.5014,
+       29.951
+      ],
+      [
+       48.8,
+       29.8
+      ],
+      [
+       49.1245,
+       29.9604
+      ],
+      [
+       49.45,
+       30.12
+      ]
+     ]
+    },
+    "babylon": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "esarhaddon-egypt",
+   "title": "Esarhaddon takes Egypt",
+   "time": "671 BCE",
+   "narrative": "Esarhaddon, who had rebuilt Babylon, was the first Assyrian to conquer Egypt. In 671 BCE, helped by Arab tribes, his army took a hard route across central Sinai and surprised Pharaoh Taharqa. After three large battles Memphis fell, Taharqa fled to Nubia and most local governors stayed in office under Assyrian overseers. This brought the empire to its greatest extent. The march is drawn from Gaza by the plausible Sinai route; the exact track is not known.",
+   "positions": {
+    "fleet": {
+     "state": "hidden"
+    },
+    "army": {
+     "at": [
+      31.25092,
+      29.84467
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       34.47,
+       31.5
+      ],
+      [
+       34.3,
+       30.7
+      ],
+      [
+       33.75,
+       29.95
+      ],
+      [
+       32.6,
+       30.05
+      ],
+      [
+       31.25092,
+       29.84467
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -671
+   },
+   "camera": {
+    "center": [
+     35.0,
+     31.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "empire at its largest",
+     "show": true
+    },
+    {
+     "name": "Esarhaddon",
+     "wikidata": "Q193912",
+     "role": "king"
+    },
+    {
+     "name": "Twenty-fifth Dynasty",
+     "wikidata": "Q737648",
+     "role": "Egyptian rulers",
+     "show": true
+    },
+    {
+     "name": "Memphis",
+     "wikidata": "Q5715",
+     "role": "captured"
+    }
+   ],
+   "features": {
+    "route-gulf": {
+     "active": false
+    },
+    "babylon": {
+     "active": true,
+     "state": "recovered"
+    },
+    "route-eg1": {
+     "active": true,
+     "line": [
+      [
+       34.47,
+       31.5
+      ],
+      [
+       34.413,
+       31.2334
+      ],
+      [
+       34.3563,
+       30.9667
+      ],
+      [
+       34.3,
+       30.7
+      ],
+      [
+       34.1157,
+       30.4503
+      ],
+      [
+       33.9324,
+       30.2003
+      ],
+      [
+       33.75,
+       29.95
+      ],
+      [
+       33.3669,
+       29.9844
+      ],
+      [
+       32.9836,
+       30.0178
+      ],
+      [
+       32.6,
+       30.05
+      ],
+      [
+       32.2622,
+       30.0
+      ],
+      [
+       31.9248,
+       29.9491
+      ],
+      [
+       31.5877,
+       29.8973
+      ],
+      [
+       31.2509,
+       29.8447
+      ]
+     ]
+    },
+    "memphis": {
+     "active": true,
+     "state": "captured",
+     "by": "a"
+    },
+    "reach": {
+     "area": [
+      [
+       31.3854,
+       29.4585
+      ],
+      [
+       31.1238,
+       29.4559
+      ],
+      [
+       30.9021,
+       29.5764
+      ],
+      [
+       30.7852,
+       29.8587
+      ],
+      [
+       30.8683,
+       30.0748
+      ],
+      [
+       36.7779,
+       36.7863
+      ],
+      [
+       37.7956,
+       37.1945
+      ],
+      [
+       38.0664,
+       37.2323
+      ],
+      [
+       44.091,
+       36.5902
+      ],
+      [
+       44.3436,
+       36.4932
+      ],
+      [
+       44.4577,
+       36.3733
+      ],
+      [
+       44.8992,
+       32.5785
+      ],
+      [
+       44.8489,
+       32.3596
+      ],
+      [
+       44.669,
+       32.1964
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ashurbanipal-thebes",
+   "title": "Ashurbanipal sacks Thebes",
+   "time": "667-664 BCE",
+   "narrative": "Esarhaddon died in 669 on the way to another Egyptian war. His son Ashurbanipal invaded Egypt in 667 and 664 BCE after uprisings, beating Taharqa and his nephew Tantamani and taking Thebes, the southern capital, whose booty was sent back to Assyria and paraded through Nineveh. The army chased Tantamani no further than Egypt's frontier. The hold did not last: at some point after 656 Egypt slipped away under Psamtik I, founder of the Twenty-sixth Dynasty.",
+   "positions": {
+    "army": {
+     "at": [
+      32.61028,
+      25.72056
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       31.25092,
+       29.84467
+      ],
+      [
+       30.8,
+       28.1
+      ],
+      [
+       31.2,
+       27.2
+      ],
+      [
+       31.9,
+       26.2
+      ],
+      [
+       32.61028,
+       25.72056
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -667,
+    "end": {
+     "year": -664
+    }
+   },
+   "camera": {
+    "center": [
+     33.0,
+     28.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "empire at its limit",
+     "show": true
+    },
+    {
+     "name": "Ashurbanipal",
+     "wikidata": "Q171191",
+     "role": "king"
+    },
+    {
+     "name": "Twenty-fifth Dynasty",
+     "wikidata": "Q737648",
+     "role": "Egyptian rulers",
+     "show": true
+    },
+    {
+     "name": "Thebes",
+     "wikidata": "Q101583",
+     "role": "sacked 664"
+    }
+   ],
+   "features": {
+    "route-eg2": {
+     "active": true,
+     "line": [
+      [
+       31.2509,
+       29.8447
+      ],
+      [
+       31.1595,
+       29.4959
+      ],
+      [
+       31.0687,
+       29.147
+      ],
+      [
+       30.9785,
+       28.798
+      ],
+      [
+       30.889,
+       28.4491
+      ],
+      [
+       30.8,
+       28.1
+      ],
+      [
+       30.9341,
+       27.8001
+      ],
+      [
+       31.0674,
+       27.5001
+      ],
+      [
+       31.2,
+       27.2
+      ],
+      [
+       31.3762,
+       26.9503
+      ],
+      [
+       31.5515,
+       26.7004
+      ],
+      [
+       31.7261,
+       26.4503
+      ],
+      [
+       31.9,
+       26.2
+      ],
+      [
+       32.1374,
+       26.0406
+      ],
+      [
+       32.3742,
+       25.8808
+      ],
+      [
+       32.6103,
+       25.7206
+      ]
+     ]
+    },
+    "thebes": {
+     "active": true,
+     "state": "captured",
+     "by": "a"
+    },
+    "nile": {
+     "active": true,
+     "area": [
+      [
+       [
+        32.8348,
+        25.6225
+       ],
+       [
+        32.6922,
+        25.5082
+       ],
+       [
+        32.5018,
+        25.5181
+       ],
+       [
+        31.7212,
+        26.0446
+       ],
+       [
+        31.7173,
+        26.0462
+       ],
+       [
+        31.7159,
+        26.0482
+       ],
+       [
+        31.7141,
+        26.0494
+       ],
+       [
+        31.7113,
+        26.0548
+       ],
+       [
+        30.997,
+        27.0727
+       ],
+       [
+        30.9874,
+        27.0786
+       ],
+       [
+        30.9779,
+        27.0998
+       ],
+       [
+        30.9641,
+        27.1195
+       ],
+       [
+        30.963,
+        27.1333
+       ],
+       [
+        30.5852,
+        27.9794
+       ],
+       [
+        30.585,
+        27.9795
+       ],
+       [
+        30.5847,
+        27.9804
+       ],
+       [
+        30.5494,
+        28.0595
+       ],
+       [
+        30.5523,
+        28.0826
+       ],
+       [
+        30.5452,
+        28.1052
+       ],
+       [
+        30.5653,
+        28.1847
+       ],
+       [
+        30.5659,
+        28.1892
+       ],
+       [
+        30.5667,
+        28.19
+       ],
+       [
+        30.9981,
+        29.8944
+       ],
+       [
+        31.1127,
+        30.035
+       ],
+       [
+        31.2582,
+        30.0694
+       ],
+       [
+        31.4395,
+        29.999
+       ],
+       [
+        31.51,
+        29.8381
+       ],
+       [
+        31.0641,
+        28.1107
+       ],
+       [
+        31.4355,
+        27.2818
+       ],
+       [
+        31.4356,
+        27.2808
+       ],
+       [
+        32.0941,
+        26.3454
+       ],
+       [
+        32.7609,
+        25.8999
+       ],
+       [
+        32.8575,
+        25.7514
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "elam-babylon",
+   "title": "Elam and the Babylonian rebellion",
+   "time": "653-646 BCE",
+   "narrative": "Elam had meddled in Babylonia for years. In 653 BCE Ashurbanipal beat King Teumman at the Ulai river and had his head carried to Nineveh. Then his brother Shamash-shum-ukin, king in Babylon, revolted in 652 with Elamite help. After a long siege, Babylon fell in 648 and was devastated again. Assyrian armies invaded Elam in 647 and 646 and plundered Susa on the way home. Ashurbanipal did not annex Elam but left it unguarded and exposed to its neighbours; Persians later moved into the region. The devastation of Babylon fanned anti-Assyrian feeling in the south.",
+   "positions": {
+    "army": {
+     "at": [
+      48.25611,
+      32.18944
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       43.15,
+       36.36667
+      ],
+      [
+       43.2625,
+       35.45667
+      ],
+      [
+       44.0,
+       34.3
+      ],
+      [
+       44.42111,
+       32.5425
+      ],
+      [
+       44.42111,
+       32.5425
+      ],
+      [
+       45.23,
+       32.13
+      ],
+      [
+       47.0,
+       32.5
+      ],
+      [
+       48.25611,
+       32.18944
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -653,
+    "end": {
+     "year": -646
+    }
+   },
+   "camera": {
+    "center": [
+     45.5,
+     34.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "empire at war with kin and Elam",
+     "show": true
+    },
+    {
+     "name": "Elam",
+     "wikidata": "Q128904",
+     "role": "defeated, Susa sacked",
+     "show": true
+    },
+    {
+     "name": "Susa",
+     "wikidata": "Q180773",
+     "role": "sacked"
+    },
+    {
+     "name": "Babylon",
+     "wikidata": "Q5684",
+     "role": "besieged and ruined 648"
+    }
+   ],
+   "features": {
+    "route-eg1": {
+     "active": false
+    },
+    "route-eg2": {
+     "active": false
+    },
+    "thebes": {
+     "active": true
+    },
+    "babylon": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "nile": {
+     "active": false
+    },
+    "susa": {
+     "active": true,
+     "state": "captured",
+     "by": "a"
+    },
+    "route-elam": {
+     "active": true,
+     "line": [
+      [
+       43.15,
+       36.3667
+      ],
+      [
+       43.1878,
+       36.0633
+      ],
+      [
+       43.2253,
+       35.76
+      ],
+      [
+       43.2625,
+       35.4567
+      ],
+      [
+       43.4488,
+       35.1679
+      ],
+      [
+       43.6338,
+       34.8789
+      ],
+      [
+       43.8176,
+       34.5896
+      ],
+      [
+       44.0,
+       34.3
+      ],
+      [
+       44.0856,
+       33.9486
+      ],
+      [
+       44.1705,
+       33.5972
+      ],
+      [
+       44.2547,
+       33.2457
+      ],
+      [
+       44.3382,
+       32.8941
+      ],
+      [
+       44.4211,
+       32.5425
+      ],
+      [
+       44.6916,
+       32.4056
+      ],
+      [
+       44.9612,
+       32.2681
+      ],
+      [
+       45.23,
+       32.13
+      ],
+      [
+       45.5828,
+       32.206
+      ],
+      [
+       45.9363,
+       32.281
+      ],
+      [
+       46.2903,
+       32.355
+      ],
+      [
+       46.6448,
+       32.428
+      ],
+      [
+       47.0,
+       32.5
+      ],
+      [
+       47.3148,
+       32.4235
+      ],
+      [
+       47.6291,
+       32.3463
+      ],
+      [
+       47.9429,
+       32.2682
+      ],
+      [
+       48.2561,
+       32.1894
+      ]
+     ]
+    },
+    "reach": {
+     "area": [
+      [
+       34.5496,
+       31.1016
+      ],
+      [
+       34.2796,
+       31.1296
+      ],
+      [
+       34.1294,
+       31.2187
+      ],
+      [
+       34.0039,
+       31.4251
+      ],
+      [
+       34.0327,
+       31.6567
+      ],
+      [
+       36.6369,
+       36.6383
+      ],
+      [
+       36.7992,
+       36.7995
+      ],
+      [
+       37.7955,
+       37.1945
+      ],
+      [
+       38.0662,
+       37.2323
+      ],
+      [
+       44.091,
+       36.5903
+      ],
+      [
+       44.3436,
+       36.4933
+      ],
+      [
+       44.4577,
+       36.3734
+      ],
+      [
+       44.8992,
+       32.5784
+      ],
+      [
+       44.8406,
+       32.3464
+      ],
+      [
+       44.6385,
+       32.182
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "nabopolassar",
+   "title": "Babylon breaks away",
+   "time": "626 BCE",
+   "narrative": "Ashurbanipal died in 631. His son Ashur-etil-ilani ruled four years and seems to have been idle; the next king, Sin-shar-ishkun, faced a revolt by the chief eunuch Sin-shumu-lishir in 627, put down after three months. Babylonia used the confusion: Nabopolassar, probably of an Uruk family, took Nippur and Babylon, lost Nippur in October 626 and was still crowned king of Babylon in November 626 BCE. From then on Babylonia was a battlefield and its cities changed hands again and again.",
+   "positions": {
+    "bab": {
+     "at": [
+      44.42111,
+      32.5425
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bab",
+     "type": "march",
+     "path": [
+      [
+       45.63848,
+       31.32318
+      ],
+      [
+       45.0,
+       31.9
+      ],
+      [
+       44.42111,
+       32.5425
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -626
+   },
+   "camera": {
+    "center": [
+     45.0,
+     33.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Neo-Babylonian Empire",
+     "wikidata": "Q624887",
+     "role": "rising rival",
+     "show": true
+    },
+    {
+     "name": "Nabopolassar",
+     "wikidata": "Q273514",
+     "role": "founder of Babylonia's new kingdom"
+    },
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "losing the south",
+     "show": true
+    }
+   ],
+   "features": {
+    "susa": {
+     "active": true
+    },
+    "route-elam": {
+     "active": false
+    },
+    "babylon": {
+     "active": true,
+     "state": "captured",
+     "by": "f"
+    },
+    "uruk": {
+     "active": true
+    },
+    "reach": {
+     "area": [
+      [
+       34.7113,
+       31.1524
+      ],
+      [
+       34.4497,
+       31.096
+      ],
+      [
+       34.1947,
+       31.1707
+      ],
+      [
+       34.0285,
+       31.3523
+      ],
+      [
+       34.0056,
+       31.5822
+      ],
+      [
+       36.6369,
+       36.6385
+      ],
+      [
+       36.7993,
+       36.7996
+      ],
+      [
+       37.7955,
+       37.1945
+      ],
+      [
+       38.0662,
+       37.2323
+      ],
+      [
+       44.091,
+       36.5902
+      ],
+      [
+       44.2704,
+       36.5368
+      ],
+      [
+       44.4613,
+       36.3674
+      ],
+      [
+       44.5069,
+       36.1417
+      ],
+      [
+       44.4478,
+       35.9957
+      ],
+      [
+       43.478,
+       35.0924
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "heartland-invaded",
+   "title": "The heartland invaded",
+   "time": "616-614 BCE",
+   "narrative": "Babylonia swallowed the south by 620, and in 616 Nabopolassar raided the Assyrian heartland, which had not seen an enemy for five hundred years. Pharaoh Psamtik sent help, wanting Assyria as a buffer. In May 615 Sin-shar-ishkun beat off a Babylonian assault on Assur. Then Cyaxares of the Medes entered, took the Arrapha region in late 615 or 614 and sacked Assur, massacring its people. Nabopolassar arrived after the sack and allied with him. The Median line of approach is reconstructed.",
+   "positions": {
+    "bab": {
+     "at": [
+      43.2625,
+      35.45667
+     ]
+    },
+    "med": {
+     "at": [
+      43.2625,
+      35.45667
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bab",
+     "type": "march",
+     "path": [
+      [
+       44.42111,
+       32.5425
+      ],
+      [
+       44.0,
+       34.3
+      ],
+      [
+       43.2625,
+       35.45667
+      ]
+     ]
+    },
+    {
+     "unit": "med",
+     "type": "march",
+     "path": [
+      [
+       47.0,
+       34.3
+      ],
+      [
+       45.5,
+       34.9
+      ],
+      [
+       44.39,
+       35.47
+      ],
+      [
+       43.2625,
+       35.45667
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -616,
+    "end": {
+     "year": -614
+    }
+   },
+   "camera": {
+    "center": [
+     44.5,
+     34.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Neo-Babylonian Empire",
+     "wikidata": "Q624887",
+     "role": "invader",
+     "show": true
+    },
+    {
+     "name": "Median Empire",
+     "wikidata": "Q20437507",
+     "role": "invader",
+     "show": true
+    },
+    {
+     "name": "Assur",
+     "wikidata": "Q200200",
+     "role": "sacked 614"
+    },
+    {
+     "name": "Neo-Assyrian Empire",
+     "wikidata": "Q10914393",
+     "role": "defending the heartland",
+     "show": true
+    }
+   ],
+   "features": {
+    "assur": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "route-bab": {
+     "active": true,
+     "line": [
+      [
+       44.4211,
+       32.5425
+      ],
+      [
+       44.3382,
+       32.8941
+      ],
+      [
+       44.2547,
+       33.2457
+      ],
+      [
+       44.1705,
+       33.5972
+      ],
+      [
+       44.0856,
+       33.9486
+      ],
+      [
+       44.0,
+       34.3
+      ],
+      [
+       43.8176,
+       34.5896
+      ],
+      [
+       43.6338,
+       34.8789
+      ],
+      [
+       43.4488,
+       35.1679
+      ],
+      [
+       43.2625,
+       35.4567
+      ]
+     ]
+    },
+    "route-med": {
+     "active": true,
+     "line": [
+      [
+       47.0,
+       34.3
+      ],
+      [
+       46.627,
+       34.4517
+      ],
+      [
+       46.2527,
+       34.6023
+      ],
+      [
+       45.877,
+       34.7517
+      ],
+      [
+       45.5,
+       34.9
+      ],
+      [
+       45.1317,
+       35.0911
+      ],
+      [
+       44.7617,
+       35.2811
+      ],
+      [
+       44.39,
+       35.47
+      ],
+      [
+       44.0141,
+       35.4667
+      ],
+      [
+       43.6383,
+       35.4623
+      ],
+      [
+       43.2625,
+       35.4567
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "nineveh",
+   "title": "Nineveh falls",
+   "time": "612 BCE",
+   "narrative": "In 612 BCE the Medes and Babylonians besieged Nineveh and took it, after two months by one account and three, from May to August, by another. Sin-shar-ishkun died defending the city, which was looted, its temples plundered and its palace burned. The capital Sennacherib had renovated was lost, and with it the empire's heart. Why so large and recently victorious a state fell so fast is still debated by scholars, who weigh civil strife, rule by fear that bred no loyalty, drought and the unending revolt of Babylonia.",
+   "positions": {
+    "bab": {
+     "at": [
+      43.15,
+      36.36667
+     ]
+    },
+    "med": {
+     "at": [
+      43.15,
+      36.36667
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bab",
+     "type": "attack",
+     "path": [
+      [
+       43.2625,
+       35.45667
+      ],
+      [
+       43.32889,
+       36.09806
+      ],
+      [
+       43.15,
+       36.36667
+      ]
+     ]
+    },
+    {
+     "unit": "med",
+     "type": "attack",
+     "path": [
+      [
+       43.2625,
+       35.45667
+      ],
+      [
+       43.32889,
+       36.09806
+      ],
+      [
+       43.15,
+       36.36667
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -612
+   },
+   "camera": {
+    "center": [
+     43.5,
+     35.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Fall of Nineveh",
+     "wikidata": "Q612286",
+     "role": "decisive siege"
+    },
+    {
+     "name": "Neo-Babylonian Empire",
+     "wikidata": "Q624887",
+     "role": "besieger",
+     "show": true
+    },
+    {
+     "name": "Median Empire",
+     "wikidata": "Q20437507",
+     "role": "besieger",
+     "show": true
+    },
+    {
+     "name": "Nineveh",
+     "wikidata": "Q5680",
+     "role": "destroyed"
+    }
+   ],
+   "features": {
+    "nineveh": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "nimrud": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "route-bab": {
+     "active": false
+    },
+    "route-med": {
+     "active": false
+    },
+    "route-end": {
+     "active": true,
+     "line": [
+      [
+       43.2625,
+       35.4567
+      ],
+      [
+       43.2956,
+       35.7774
+      ],
+      [
+       43.3289,
+       36.0981
+      ],
+      [
+       43.15,
+       36.3667
+      ]
+     ]
+    },
+    "reach": {
+     "area": [
+      [
+       37.2262,
+       36.0817
+      ],
+      [
+       36.8458,
+       36.122
+      ],
+      [
+       36.6109,
+       36.3673
+      ],
+      [
+       36.6194,
+       36.6023
+      ],
+      [
+       36.8738,
+       36.8357
+      ],
+      [
+       37.9865,
+       37.2338
+      ],
+      [
+       39.1014,
+       37.2709
+      ],
+      [
+       39.3674,
+       37.1692
+      ],
+      [
+       39.4841,
+       37.0417
+      ],
+      [
+       39.4998,
+       36.7322
+      ],
+      [
+       39.2387,
+       36.5042
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "harran",
+   "title": "The last stand at Harran",
+   "time": "610-609 BCE",
+   "narrative": "An Assyrian general and prince, possibly a son of Sin-shar-ishkun, took the army to Harran in the west and ruled as Ashur-uballit II, though without the coronation rite he was styled only crown prince. In late 610 or early 609 the Babylonians and Medes took Harran. Three months later a joint attempt with Egyptian troops to retake it failed, and Ashur-uballit vanishes from the sources. That ended Assyria as a state; its remnants fought on beside Egypt until the Babylonian victory at Carchemish in 605 BCE.",
+   "positions": {
+    "bab": {
+     "at": [
+      39.025,
+      36.87083
+     ]
+    },
+    "med": {
+     "at": [
+      39.025,
+      36.601034
+     ]
+    },
+    "remnant": {
+     "at": [
+      39.025,
+      36.87083
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bab",
+     "type": "march",
+     "path": [
+      [
+       43.15,
+       36.36667
+      ],
+      [
+       41.0,
+       36.6
+      ],
+      [
+       39.025,
+       36.87083
+      ]
+     ]
+    },
+    {
+     "unit": "med",
+     "type": "march",
+     "path": [
+      [
+       43.15,
+       36.36667
+      ],
+      [
+       41.0,
+       36.45
+      ],
+      [
+       39.025,
+       36.601034
+      ]
+     ]
+    },
+    {
+     "unit": "remnant",
+     "type": "march",
+     "path": [
+      [
+       43.15,
+       36.36667
+      ],
+      [
+       41.0,
+       36.6
+      ],
+      [
+       39.025,
+       36.87083
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -610,
+    "end": {
+     "year": -609
+    }
+   },
+   "camera": {
+    "center": [
+     41.0,
+     36.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Ashur-uballit II",
+     "wikidata": "Q316221",
+     "role": "last king of Assyria"
+    },
+    {
+     "name": "Harran",
+     "wikidata": "Q199547",
+     "role": "last seat"
+    },
+    {
+     "name": "Neo-Babylonian Empire",
+     "wikidata": "Q624887",
+     "role": "conqueror",
+     "show": true
+    },
+    {
+     "name": "Median Empire",
+     "wikidata": "Q20437507",
+     "role": "ally",
+     "show": true
+    }
+   ],
+   "features": {
+    "harran": {
+     "active": true,
+     "state": "captured",
+     "by": "f"
+    },
+    "route-end": {
+     "active": false
+    },
+    "route-har": {
+     "active": true,
+     "line": [
+      [
+       43.15,
+       36.3667
+      ],
+      [
+       42.7211,
+       36.4164
+      ],
+      [
+       42.2916,
+       36.4646
+      ],
+      [
+       41.8615,
+       36.5113
+      ],
+      [
+       41.431,
+       36.5564
+      ],
+      [
+       41.0,
+       36.6
+      ],
+      [
+       40.6061,
+       36.6568
+      ],
+      [
+       40.2117,
+       36.7122
+      ],
+      [
+       39.8167,
+       36.7664
+      ],
+      [
+       39.4211,
+       36.8193
+      ],
+      [
+       39.025,
+       36.8708
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

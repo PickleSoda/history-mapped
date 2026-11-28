@@ -1,0 +1,1252 @@
+{
+ "schema": 2,
+ "slug": "battle-of-sagrajas",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Sagrajas",
+  "wikidata": "Q392538"
+ },
+ "title": "Battle of Sagrajas (az-Zallaqah)",
+ "date_label": "23 October 1086",
+ "year": 1086,
+ "intro": "Alarmed by the advance of Alfonso VI of Leon and Castile, who had taken Toledo in 1085, the taifa kings of al-Andalus called in the Almoravid ruler Yusuf ibn Tashfin from Morocco. In October 1086 the two armies met on the plain of az-Zallaqah north of Badajoz, separated by a small stream. Alfonso's assaults broke the Andalusi front and reached the Almoravid tents, but Yusuf's hidden reserve fell on the Castilian camp, and a charge by his four thousand black cavalry decided the day. Alfonso, wounded, escaped by night to Coria with a small band.",
+ "outcome": "Decisive Muslim victory: Alfonso VI fled wounded, and the Castilian advance on the taifas was halted.",
+ "uncertainty": "Army sizes vary enormously between Muslim, English-language and Spanish accounts, so block sizes are schematic. The sources name no exact camp sites, so all positions, the stream's course, which bank each side held, which wing Sancho Ramirez and Count Raymond led, the mound hiding the Almoravid reserve, the hill Alfonso withdrew to and Yusuf's route to the Castilian camp are reconstructed and marked conjectural. The Wadi Bira is not identified in the map data. That the four thousand black horsemen came from Takrur is, in one passage of the source, only the suggestion of historian Umar al-Naqar.",
+ "sources": [
+  {
+   "title": "Battle of Sagrajas — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Sagrajas",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "Muslim coalition",
+   "color": "#15803d",
+   "polity": {
+    "name": "Almoravid dynasty",
+    "wikidata": "Q75613"
+   },
+   "commanders": [
+    {
+     "name": "Yusuf ibn Tashfin",
+     "wikidata": "Q369981",
+     "role": "Almoravid ruler"
+    },
+    {
+     "name": "Al-Mu'tamid ibn Abbad",
+     "wikidata": "Q299578",
+     "role": "ruler of Seville"
+    }
+   ],
+   "strength": "sources range from 7,500 to 48,000",
+   "losses": "not given; described only as average"
+  },
+  {
+   "id": "b",
+   "name": "Christian kingdoms",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of Castile",
+    "wikidata": "Q179293"
+   },
+   "commanders": [
+    {
+     "name": "Alfonso VI",
+     "wikidata": "Q235080",
+     "role": "King of Leon and Castile"
+    },
+    {
+     "name": "Sancho Ramirez",
+     "wikidata": "Q344802",
+     "role": "King of Aragon"
+    }
+   ],
+   "strength": "sources range from 2,500 to 80,000",
+   "losses": "1,250 dead (Spanish sources) to 24,000 (English); Muslim sources say only 500 survived"
+  }
+ ],
+ "units": [
+  {
+   "id": "andalusi",
+   "side": "a",
+   "kind": "heavy_cavalry",
+   "label": "Andalusi, Seville"
+  },
+  {
+   "id": "dawud",
+   "side": "a",
+   "kind": "heavy_cavalry",
+   "label": "Dawud ibn Aisha",
+   "strength": "c. 10,000",
+   "strength_n": 10000
+  },
+  {
+   "id": "yusuf",
+   "side": "a",
+   "kind": "heavy_cavalry",
+   "label": "Yusuf's reserve"
+  },
+  {
+   "id": "amir-sir",
+   "side": "a",
+   "kind": "cavalry",
+   "label": "Amir Sir's column"
+  },
+  {
+   "id": "takrur",
+   "side": "a",
+   "kind": "light_cavalry",
+   "label": "Takrur cavalry",
+   "strength": "4,000",
+   "strength_n": 4000
+  },
+  {
+   "id": "m-camp",
+   "side": "a",
+   "kind": "camp",
+   "label": "Almoravid camp"
+  },
+  {
+   "id": "c-van",
+   "side": "b",
+   "kind": "heavy_cavalry",
+   "label": "Garcia and Zodric"
+  },
+  {
+   "id": "c-main",
+   "side": "b",
+   "kind": "heavy_cavalry",
+   "label": "Alfonso's centre"
+  },
+  {
+   "id": "c-right",
+   "side": "b",
+   "kind": "heavy_cavalry",
+   "label": "Sancho Ramirez"
+  },
+  {
+   "id": "c-left",
+   "side": "b",
+   "kind": "heavy_cavalry",
+   "label": "Count Raymond"
+  },
+  {
+   "id": "c-camp",
+   "side": "b",
+   "kind": "camp",
+   "label": "Castilian camp"
+  },
+  {
+   "id": "alfonso",
+   "side": "b",
+   "kind": "commander",
+   "label": "Alfonso VI"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "stream",
+   "kind": "stream",
+   "label": "Wadi Bira (approx.)",
+   "line": [
+    [
+     -6.931445,
+     38.919912
+    ],
+    [
+     -6.917573,
+     38.919283
+    ],
+    [
+     -6.904858,
+     38.919643
+    ],
+    [
+     -6.890986,
+     38.919013
+    ],
+    [
+     -6.875959,
+     38.919463
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "mound",
+   "kind": "hill",
+   "label": "Mound hiding Yusuf",
+   "area": [
+    [
+     -6.874804,
+     38.908671
+    ],
+    [
+     -6.875001,
+     38.909486
+    ],
+    [
+     -6.875579,
+     38.910245
+    ],
+    [
+     -6.876497,
+     38.910897
+    ],
+    [
+     -6.877694,
+     38.911397
+    ],
+    [
+     -6.879087,
+     38.911711
+    ],
+    [
+     -6.880583,
+     38.911819
+    ],
+    [
+     -6.882079,
+     38.911711
+    ],
+    [
+     -6.883472,
+     38.911397
+    ],
+    [
+     -6.884669,
+     38.910897
+    ],
+    [
+     -6.885587,
+     38.910245
+    ],
+    [
+     -6.886165,
+     38.909486
+    ],
+    [
+     -6.886362,
+     38.908671
+    ],
+    [
+     -6.886165,
+     38.907856
+    ],
+    [
+     -6.885587,
+     38.907097
+    ],
+    [
+     -6.884669,
+     38.906445
+    ],
+    [
+     -6.883472,
+     38.905945
+    ],
+    [
+     -6.882079,
+     38.905631
+    ],
+    [
+     -6.880583,
+     38.905523
+    ],
+    [
+     -6.879087,
+     38.905631
+    ],
+    [
+     -6.877694,
+     38.905945
+    ],
+    [
+     -6.876497,
+     38.906445
+    ],
+    [
+     -6.875579,
+     38.907097
+    ],
+    [
+     -6.875001,
+     38.907856
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "hill",
+   "kind": "hill",
+   "label": "Alfonso's hill",
+   "area": [
+    [
+     -6.914104,
+     38.93655
+    ],
+    [
+     -6.914262,
+     38.937248
+    ],
+    [
+     -6.914724,
+     38.937899
+    ],
+    [
+     -6.915459,
+     38.938458
+    ],
+    [
+     -6.916417,
+     38.938887
+    ],
+    [
+     -6.917532,
+     38.939156
+    ],
+    [
+     -6.918729,
+     38.939248
+    ],
+    [
+     -6.919926,
+     38.939156
+    ],
+    [
+     -6.921041,
+     38.938887
+    ],
+    [
+     -6.921999,
+     38.938458
+    ],
+    [
+     -6.922734,
+     38.937899
+    ],
+    [
+     -6.923196,
+     38.937248
+    ],
+    [
+     -6.923354,
+     38.93655
+    ],
+    [
+     -6.923196,
+     38.935852
+    ],
+    [
+     -6.922734,
+     38.935201
+    ],
+    [
+     -6.921999,
+     38.934642
+    ],
+    [
+     -6.921041,
+     38.934213
+    ],
+    [
+     -6.919926,
+     38.933944
+    ],
+    [
+     -6.918729,
+     38.933852
+    ],
+    [
+     -6.917532,
+     38.933944
+    ],
+    [
+     -6.916417,
+     38.934213
+    ],
+    [
+     -6.915459,
+     38.934642
+    ],
+    [
+     -6.914724,
+     38.935201
+    ],
+    [
+     -6.914262,
+     38.935852
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "sagrajas",
+   "kind": "village",
+   "label": "Sagrajas",
+   "at": [
+    -6.90194,
+    38.92241
+   ]
+  },
+  {
+   "id": "badajoz",
+   "kind": "town",
+   "label": "Badajoz",
+   "at": [
+    -6.97011,
+    38.87819
+   ]
+  },
+  {
+   "id": "badajoz-road",
+   "kind": "road",
+   "label": "Road to Badajoz (approx.)",
+   "line": [
+    [
+     -6.904858,
+     38.905074
+    ],
+    [
+     -6.931445,
+     38.89698
+    ],
+    [
+     -6.97011,
+     38.87819
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "camps",
+   "title": "Two camps on either side of a stream",
+   "time": "October 1086",
+   "narrative": "Yusuf ibn Tashfin halted at Badajoz and chose the plain of al-Zallaqah, ground the Muslims knew and the Castilians did not, and Alfonso VI accepted it as the field. The Muslims camped in two camps, Almoravid and Andalusi, facing Alfonso's host across a small stream, the Wadi Bira of the sources. Alfonso's army had been swollen by volunteers from southern France, Italy, Aragon, Galicia and Asturias. Which bank each side held and the exact camp sites are reconstructed.",
+   "positions": {
+    "andalusi": {
+     "at": [
+      -6.900234,
+      38.914067
+     ],
+     "facing": 0,
+     "width": 1100,
+     "depth": 60,
+     "conjectural": true
+    },
+    "m-camp": {
+     "at": [
+      -6.89561,
+      38.90957
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 120,
+     "conjectural": true
+    },
+    "dawud": {
+     "at": [
+      -6.904858,
+      38.916765
+     ],
+     "facing": 0,
+     "width": 800,
+     "depth": 60,
+     "conjectural": true
+    },
+    "yusuf": {
+     "at": [
+      -6.884051,
+      38.905973
+     ],
+     "facing": 0,
+     "width": 900,
+     "depth": 80,
+     "frame": false,
+     "conjectural": true
+    },
+    "c-van": {
+     "at": [
+      -6.909482,
+      38.938348
+     ],
+     "facing": 180,
+     "width": 700,
+     "depth": 50,
+     "conjectural": true
+    },
+    "c-main": {
+     "at": [
+      -6.90139,
+      38.942845
+     ],
+     "facing": 180,
+     "width": 1000,
+     "depth": 60,
+     "conjectural": true
+    },
+    "c-right": {
+     "at": [
+      -6.888675,
+      38.941946
+     ],
+     "facing": 180,
+     "width": 600,
+     "depth": 50,
+     "conjectural": true
+    },
+    "c-left": {
+     "at": [
+      -6.914105,
+      38.941946
+     ],
+     "facing": 180,
+     "width": 600,
+     "depth": 50,
+     "conjectural": true
+    },
+    "c-camp": {
+     "at": [
+      -6.90139,
+      38.95004
+     ],
+     "facing": 180,
+     "width": 600,
+     "depth": 120,
+     "frame": false,
+     "conjectural": true
+    },
+    "alfonso": {
+     "at": [
+      -6.90139,
+      38.941496
+     ],
+     "facing": 180,
+     "conjectural": true
+    }
+   },
+   "light": "day"
+  },
+  {
+   "id": "deploy",
+   "title": "Yusuf conceals his reserve",
+   "time": "Morning, 23 October",
+   "narrative": "Al-Mu'tamid led the Muslim vanguard, with ten thousand Almoravid cavalry under Dawud ibn Aisha set in front of the Andalusi camp to absorb Alfonso's charge. The remaining Andalusi forces formed the rear guard. Yusuf's main force lay hidden behind a high mound out of the enemy's sight. Alfonso split his army: Counts Garcia and Zodric led a first division, Sancho Ramirez of Aragon and Count Raymond took the wings, and Alfonso held the centre.",
+   "positions": {
+    "c-van": {
+     "state": "ready"
+    },
+    "yusuf": {
+     "at": [
+      -6.880583,
+      38.903725
+     ],
+     "frame": true
+    }
+   },
+   "light": "dawn"
+  },
+  {
+   "id": "first-charge",
+   "title": "Garcia and Zodric strike at al-Mu'tamid",
+   "time": "Morning",
+   "narrative": "Alfonso sent the first division to ride at al-Mu'tamid's camp and spread panic. Before it could reach the Andalusis it met Dawud ibn Aisha's Almoravid horse. Dawud's many archers blunted the first charge and forced the Castilians back on their second line, though the Almoravids paid in casualties for holding.",
+   "positions": {
+    "c-van": {
+     "at": [
+      -6.904858,
+      38.920812
+     ],
+     "state": "engaged"
+    },
+    "dawud": {
+     "at": [
+      -6.904858,
+      38.919283
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-van",
+     "type": "charge",
+     "path": [
+      [
+       -6.909482,
+       38.938348
+      ],
+      [
+       -6.90717,
+       38.928456
+      ],
+      [
+       -6.904858,
+       38.920812
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -6.904858,
+      38.920092
+     ],
+     "text": "First Castilian charge held by archers",
+     "kind": "clash"
+    }
+   ],
+   "light": "day"
+  },
+  {
+   "id": "front-breaks",
+   "title": "The Andalusi front gives way",
+   "time": "23 October",
+   "narrative": "The Seville line met the next Castilian assault with poorer arms and was driven from its ground. Several Andalusi leaders fled to Badajoz, believing the day lost. Al-Mu'tamid and his Sevillan knights nevertheless stood, surrounded by thousands of Castilians, supported by Dawud's Almoravids.",
+   "positions": {
+    "c-main": {
+     "at": [
+      -6.900234,
+      38.916765
+     ],
+     "state": "engaged"
+    },
+    "alfonso": {
+     "at": [
+      -6.900234,
+      38.918384
+     ]
+    },
+    "c-van": {
+     "at": [
+      -6.908326,
+      38.926657
+     ],
+     "state": "ready"
+    },
+    "andalusi": {
+     "at": [
+      -6.900234,
+      38.911818
+     ],
+     "state": "wavering"
+    },
+    "m-camp": {
+     "at": [
+      -6.89561,
+      38.908221
+     ]
+    },
+    "c-right": {
+     "at": [
+      -6.888675,
+      38.919912
+     ],
+     "state": "engaged"
+    },
+    "c-left": {
+     "at": [
+      -6.914105,
+      38.918563
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-main",
+     "type": "attack",
+     "path": [
+      [
+       -6.90139,
+       38.942845
+      ],
+      [
+       -6.900234,
+       38.930255
+      ],
+      [
+       -6.900234,
+       38.916765
+      ]
+     ]
+    },
+    {
+     "unit": "alfonso",
+     "type": "advance",
+     "path": [
+      [
+       -6.90139,
+       38.941496
+      ],
+      [
+       -6.900234,
+       38.930255
+      ],
+      [
+       -6.900234,
+       38.918384
+      ]
+     ]
+    },
+    {
+     "unit": "c-van",
+     "type": "retreat",
+     "path": [
+      [
+       -6.904858,
+       38.920812
+      ],
+      [
+       -6.908326,
+       38.926657
+      ]
+     ]
+    },
+    {
+     "unit": "andalusi",
+     "type": "retreat",
+     "path": [
+      [
+       -6.900234,
+       38.914067
+      ],
+      [
+       -6.900234,
+       38.911818
+      ]
+     ]
+    },
+    {
+     "unit": "c-right",
+     "type": "advance",
+     "path": [
+      [
+       -6.888675,
+       38.941946
+      ],
+      [
+       -6.888675,
+       38.919912
+      ]
+     ]
+    },
+    {
+     "unit": "c-left",
+     "type": "advance",
+     "path": [
+      [
+       -6.914105,
+       38.941946
+      ],
+      [
+       -6.914105,
+       38.918563
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -6.918729,
+      38.905074
+     ],
+     "text": "Some Andalusi leaders flee to Badajoz",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "to-the-tents",
+   "title": "Alfonso presses to the Almoravid tents",
+   "time": "23 October",
+   "narrative": "Seeing the Andalusis crumple, Alfonso turned on Dawud ibn Aisha's knights, who were hard pressed and sent word to Yusuf. Yusuf dispatched Amir Sir ibn Abi Bakr with further Almoravid troops, who cut into the Castilian host and joined al-Mu'tamid, giving the Andalusis time to recover. Alfonso still drove on, broke the trench around the Almoravid tents and pushed al-Mu'tamid back.",
+   "positions": {
+    "dawud": {
+     "at": [
+      -6.904858,
+      38.914966
+     ],
+     "state": "wavering"
+    },
+    "c-main": {
+     "at": [
+      -6.896766,
+      38.91029
+     ]
+    },
+    "alfonso": {
+     "at": [
+      -6.896766,
+      38.911818
+     ]
+    },
+    "andalusi": {
+     "at": [
+      -6.908326,
+      38.908221
+     ]
+    },
+    "m-camp": {
+     "state": "engaged"
+    },
+    "amir-sir": {
+     "at": [
+      -6.897922,
+      38.914516
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 50,
+     "conjectural": true,
+     "state": "engaged",
+     "frame": true
+    },
+    "yusuf": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "dawud",
+     "type": "retreat",
+     "path": [
+      [
+       -6.904858,
+       38.919283
+      ],
+      [
+       -6.904858,
+       38.914966
+      ]
+     ]
+    },
+    {
+     "unit": "c-main",
+     "type": "attack",
+     "path": [
+      [
+       -6.900234,
+       38.916765
+      ],
+      [
+       -6.896766,
+       38.91029
+      ]
+     ]
+    },
+    {
+     "unit": "andalusi",
+     "type": "retreat",
+     "path": [
+      [
+       -6.900234,
+       38.911818
+      ],
+      [
+       -6.908326,
+       38.908221
+      ]
+     ]
+    },
+    {
+     "unit": "amir-sir",
+     "type": "advance",
+     "path": [
+      [
+       -6.890986,
+       38.911369
+      ],
+      [
+       -6.887519,
+       38.90957
+      ],
+      [
+       -6.897922,
+       38.914516
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -6.899656,
+      38.908851
+     ],
+     "text": "Alfonso reaches the tents and trench",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "yusuf-flank",
+   "title": "Yusuf's reserve takes the Castilian camp",
+   "time": "23 October",
+   "narrative": "With the Castilians busy pursuing al-Mu'tamid, Yusuf ibn Tashfin rode out from behind the mound with his reserve and struck the Castilian camp from an unexpected direction. Camels brought from Morocco frightened the Castilian horses. The camp's guards were cut down and the survivors fled toward Alfonso. The route Yusuf took is reconstructed.",
+   "positions": {
+    "yusuf": {
+     "at": [
+      -6.897922,
+      38.946442
+     ],
+     "state": "engaged"
+    },
+    "c-camp": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "yusuf",
+     "type": "flank",
+     "path": [
+      [
+       -6.880583,
+       38.903725
+      ],
+      [
+       -6.871335,
+       38.928456
+      ],
+      [
+       -6.897922,
+       38.946442
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -6.90139,
+      38.95004
+     ],
+     "text": "Camp attacked; horses panic at camels",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "takrur",
+   "title": "The Takrur horse charge",
+   "time": "23 October",
+   "narrative": "Alfonso broke off his pursuit and turned back to save his camp. Al-Mu'tamid ordered his men forward, Sir ibn Abi Bakr charged, and the troops who had fled to Badajoz returned, so that Alfonso was caught between al-Mu'tamid and Yusuf. Yusuf then ordered in four thousand black cavalry, possibly from Takrur, armed with large lamta shields and javelins. Their charge broke the Christian cavalry, and one of them wounded Alfonso severely in the thigh, leaving him with a permanent limp.",
+   "positions": {
+    "takrur": {
+     "at": [
+      -6.894917,
+      38.925308
+     ],
+     "facing": 270,
+     "width": 700,
+     "depth": 50,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "c-main": {
+     "at": [
+      -6.90139,
+      38.925308
+     ],
+     "facing": 0
+    },
+    "alfonso": {
+     "at": [
+      -6.90139,
+      38.926477
+     ]
+    },
+    "c-right": {
+     "at": [
+      -6.893298,
+      38.920362
+     ],
+     "state": "wavering"
+    },
+    "c-van": {
+     "state": "wavering"
+    },
+    "andalusi": {
+     "at": [
+      -6.90139,
+      38.918563
+     ],
+     "state": "ready"
+    },
+    "amir-sir": {
+     "at": [
+      -6.903124,
+      38.921711
+     ]
+    },
+    "yusuf": {
+     "at": [
+      -6.900234,
+      38.932053
+     ],
+     "facing": 180
+    }
+   },
+   "moves": [
+    {
+     "unit": "takrur",
+     "type": "charge",
+     "path": [
+      [
+       -6.886363,
+       38.931154
+      ],
+      [
+       -6.888675,
+       38.927557
+      ],
+      [
+       -6.894917,
+       38.925308
+      ]
+     ]
+    },
+    {
+     "unit": "c-main",
+     "type": "retreat",
+     "path": [
+      [
+       -6.896766,
+       38.91029
+      ],
+      [
+       -6.90139,
+       38.925308
+      ]
+     ]
+    },
+    {
+     "unit": "alfonso",
+     "type": "retreat",
+     "path": [
+      [
+       -6.896766,
+       38.911818
+      ],
+      [
+       -6.90139,
+       38.926477
+      ]
+     ]
+    },
+    {
+     "unit": "andalusi",
+     "type": "advance",
+     "path": [
+      [
+       -6.908326,
+       38.908221
+      ],
+      [
+       -6.90139,
+       38.918563
+      ]
+     ]
+    },
+    {
+     "unit": "amir-sir",
+     "type": "charge",
+     "path": [
+      [
+       -6.897922,
+       38.914516
+      ],
+      [
+       -6.903124,
+       38.921711
+      ]
+     ]
+    },
+    {
+     "unit": "yusuf",
+     "type": "attack",
+     "path": [
+      [
+       -6.897922,
+       38.946442
+      ],
+      [
+       -6.900234,
+       38.932053
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -6.905436,
+      38.927736
+     ],
+     "text": "Alfonso wounded in the thigh",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "rout",
+   "title": "The Castilian host breaks",
+   "time": "23 October",
+   "narrative": "Caught between the two Muslim forces, the Castilian army broke. The bloodshed gave the field its Arabic name, az-Zallaqah, the slippery ground. Muslim sources claim that only 500 Christians survived, while English-language accounts give 24,000 dead and Spanish ones 1,250. Spanish historians nonetheless stress how catastrophic the defeat was.",
+   "positions": {
+    "c-van": {
+     "state": "routed",
+     "at": [
+      -6.921041,
+      38.931154
+     ]
+    },
+    "c-main": {
+     "state": "routed",
+     "at": [
+      -6.914105,
+      38.932053
+     ]
+    },
+    "c-right": {
+     "state": "routed",
+     "at": [
+      -6.881739,
+      38.928456
+     ]
+    },
+    "c-left": {
+     "state": "routed",
+     "at": [
+      -6.925665,
+      38.925758
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-left",
+     "type": "rout",
+     "path": [
+      [
+       -6.914105,
+       38.918563
+      ],
+      [
+       -6.925665,
+       38.925758
+      ]
+     ]
+    },
+    {
+     "unit": "c-main",
+     "type": "rout",
+     "path": [
+      [
+       -6.90139,
+       38.925308
+      ],
+      [
+       -6.914105,
+       38.932053
+      ]
+     ]
+    },
+    {
+     "unit": "c-van",
+     "type": "rout",
+     "path": [
+      [
+       -6.908326,
+       38.926657
+      ],
+      [
+       -6.921041,
+       38.931154
+      ]
+     ]
+    },
+    {
+     "unit": "c-right",
+     "type": "rout",
+     "path": [
+      [
+       -6.893298,
+       38.920362
+      ],
+      [
+       -6.881739,
+       38.928456
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hill",
+   "title": "Alfonso withdraws to a hill, then rides for Coria",
+   "time": "Sunset and night",
+   "narrative": "As the sun began to set Alfonso retreated with a small band to a nearby hill, then slipped away in the dark toward Coria. He is said to have reached safety with only about three hundred knights. The Muslim army kept the field, and Yusuf had victory proclaimed in North Africa and al-Mu'tamid sent word to Seville.",
+   "positions": {
+    "alfonso": {
+     "at": [
+      -6.908326,
+      38.961731
+     ],
+     "facing": 0,
+     "frame": false
+    },
+    "c-van": {
+     "state": "hidden"
+    },
+    "c-main": {
+     "state": "hidden"
+    },
+    "c-right": {
+     "state": "hidden"
+    },
+    "c-left": {
+     "state": "hidden"
+    },
+    "c-camp": {
+     "state": "hidden"
+    },
+    "takrur": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "alfonso",
+     "type": "retreat",
+     "path": [
+      [
+       -6.90139,
+       38.926477
+      ],
+      [
+       -6.918729,
+       38.93655
+      ],
+      [
+       -6.914105,
+       38.94914
+      ],
+      [
+       -6.908326,
+       38.961731
+      ]
+     ]
+    }
+   ],
+   "light": "night"
+  }
+ ]
+}

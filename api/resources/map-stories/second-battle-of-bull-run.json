@@ -1,0 +1,1805 @@
+{
+ "schema": 3,
+ "slug": "second-battle-of-bull-run",
+ "kind": "battle",
+ "entity": {
+  "name": "Second Battle of Bull Run",
+  "wikidata": "Q233343"
+ },
+ "title": "Second Battle of Bull Run",
+ "date_label": "28-30 August 1862",
+ "year": 1862,
+ "intro": "In late August 1862 Robert E. Lee sent Stonewall Jackson on a wide march around John Pope's flank. Jackson captured and\n        destroyed the Federal supply depot at Manassas Junction, then took a concealed position behind an unfinished railroad grade on the\n        old Bull Run ground in northern Virginia to wait for Longstreet's wing. On 28 August Jackson attacked a Union column at Brawner's\n        farm. On the 29th Pope's Army of Virginia assaulted the railroad line again and again, and on the 30th he sent Porter's corps\n        against it. While Pope believed the Confederates were retreating, Longstreet struck south of the turnpike with five divisions and\n        drove the Union left off Chinn Ridge; a line on Henry House Hill held long enough for an orderly retreat.",
+ "outcome": "Confederate victory: Pope's army withdrew to Centreville after heavy losses, and Pope was relieved of command on 12 September.",
+ "uncertainty": "Positions come from the road, farm and ridge names in the accounts, and the OSM points used for Brawner Farm, Groveton\n        and Chinn Ridge are coarse. The turnpike is pinned at three OSM points (the Groveton Road junction, the Stone House and the Stone\n        Bridge) and conjectural between them; the unfinished railroad, Stony Ridge, Dogan Ridge, Lewis Ford and every unit's exact frontage are reconstructed and marked conjectural.\n        Unit sizes follow the sources only where a count is given (the 2nd Wisconsin, Stonewall Brigade, Longstreet's wing and the two\n        massed batteries); the rest are scaled loosely. Timings are approximate. Totals differ within the source: Union strength engaged is put\n        at 62,000 to 70,000, Confederate at 50,000 to 55,000, and Confederate losses at 7,298 or 7,387.",
+ "sources": [
+  {
+   "title": "Second Battle of Bull Run - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Bull_Run",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "u",
+   "name": "Union",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   },
+   "commanders": [
+    {
+     "name": "John Pope",
+     "wikidata": "Q465291",
+     "role": "Army of Virginia"
+    },
+    {
+     "name": "Franz Sigel",
+     "wikidata": "Q63190",
+     "role": "I Corps"
+    }
+   ],
+   "strength": "c. 62,000 engaged (est.)",
+   "losses": "14,462 (1,747 killed; 8,452 wounded; 4,263 captured or missing)"
+  },
+  {
+   "id": "c",
+   "name": "Confederacy",
+   "color": "#6b7280",
+   "polity": {
+    "name": "Confederate States",
+    "wikidata": "Q81931"
+   },
+   "commanders": [
+    {
+     "name": "Robert E. Lee",
+     "wikidata": "Q165557",
+     "role": "Army of Northern Virginia"
+    }
+   ],
+   "strength": "c. 50,000",
+   "losses": "7,298 (1,096 killed; 6,202 wounded)"
+  }
+ ],
+ "units": [
+  {
+   "id": "u-iron",
+   "side": "u",
+   "kind": "infantry",
+   "label": "King's div: Gibbon, Doubleday"
+  },
+  {
+   "id": "u-2wis",
+   "side": "u",
+   "kind": "infantry",
+   "label": "2nd Wisconsin",
+   "strength": "430",
+   "strength_n": 430
+  },
+  {
+   "id": "u-schurz",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Schurz's division"
+  },
+  {
+   "id": "u-milroy",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Milroy's brigade"
+  },
+  {
+   "id": "u-schenck",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Schenck, Reynolds (left)"
+  },
+  {
+   "id": "u-dogan",
+   "side": "u",
+   "kind": "artillery",
+   "label": "Dogan Ridge guns",
+   "strength": "28 pieces"
+  },
+  {
+   "id": "u-butterfield",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Butterfield's division"
+  },
+  {
+   "id": "u-hatch",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Hatch's division"
+  },
+  {
+   "id": "u-reynolds",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Reynolds's division"
+  },
+  {
+   "id": "u-warren",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Warren's brigade"
+  },
+  {
+   "id": "u-mclean",
+   "side": "u",
+   "kind": "infantry",
+   "label": "McLean's brigade"
+  },
+  {
+   "id": "u-ricketts",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Ricketts, Schenck reinforce"
+  },
+  {
+   "id": "u-sykes",
+   "side": "u",
+   "kind": "infantry",
+   "label": "Sykes, Meade, Piatt"
+  },
+  {
+   "id": "u-buford",
+   "side": "u",
+   "kind": "cavalry",
+   "label": "Buford's cavalry"
+  },
+  {
+   "id": "c-stonewall",
+   "side": "c",
+   "kind": "infantry",
+   "label": "Stonewall Brigade",
+   "strength": "800",
+   "strength_n": 800
+  },
+  {
+   "id": "c-lawton",
+   "side": "c",
+   "kind": "infantry",
+   "label": "Lawton, Trimble (centre)"
+  },
+  {
+   "id": "c-hill",
+   "side": "c",
+   "kind": "infantry",
+   "label": "A.P. Hill (left)"
+  },
+  {
+   "id": "c-starke",
+   "side": "c",
+   "kind": "infantry",
+   "label": "Starke, Early, Forno (right)"
+  },
+  {
+   "id": "c-longstreet",
+   "side": "c",
+   "kind": "infantry",
+   "label": "Longstreet's wing",
+   "strength": "c. 25,000"
+  },
+  {
+   "id": "c-slee",
+   "side": "c",
+   "kind": "artillery",
+   "label": "S.D. Lee's guns",
+   "strength": "18 pieces"
+  },
+  {
+   "id": "c-hood",
+   "side": "c",
+   "kind": "infantry",
+   "label": "Hood and Evans"
+  },
+  {
+   "id": "c-jones-kemper",
+   "side": "c",
+   "kind": "infantry",
+   "label": "Jones and Kemper"
+  },
+  {
+   "id": "c-anderson",
+   "side": "c",
+   "kind": "infantry",
+   "label": "Anderson's division"
+  },
+  {
+   "id": "c-stuart",
+   "side": "c",
+   "kind": "cavalry",
+   "label": "Robertson, Rosser"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "bull-run",
+   "kind": "river",
+   "label": "Bull Run",
+   "line": [
+    [
+     -77.50861,
+     38.84092
+    ],
+    [
+     -77.51237,
+     38.8304
+    ],
+    [
+     -77.50352,
+     38.82518
+    ],
+    [
+     -77.50514,
+     38.81624
+    ],
+    [
+     -77.48928,
+     38.8089
+    ],
+    [
+     -77.49376,
+     38.79762
+    ]
+   ]
+  },
+  {
+   "id": "pike",
+   "kind": "road",
+   "label": "Warrenton Turnpike",
+   "line": [
+    [
+     -77.58038,
+     38.809424
+    ],
+    [
+     -77.56474,
+     38.810773
+    ],
+    [
+     -77.548963,
+     38.812761
+    ],
+    [
+     -77.526063,
+     38.818795
+    ],
+    [
+     -77.503695,
+     38.824353
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "railroad",
+   "kind": "road",
+   "label": "Unfinished railroad",
+   "line": [
+    [
+     -77.568838,
+     38.817068
+    ],
+    [
+     -77.557296,
+     38.822015
+    ],
+    [
+     -77.545754,
+     38.82831
+    ],
+    [
+     -77.539983,
+     38.834605
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "stony",
+   "kind": "ridge",
+   "label": "Stony Ridge",
+   "line": [
+    [
+     -77.569992,
+     38.818867
+    ],
+    [
+     -77.559604,
+     38.824263
+    ],
+    [
+     -77.549216,
+     38.830558
+    ],
+    [
+     -77.543445,
+     38.836404
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "dogan",
+   "kind": "ridge",
+   "label": "Dogan Ridge",
+   "line": [
+    [
+     -77.535366,
+     38.822914
+    ],
+    [
+     -77.529595,
+     38.823813
+    ],
+    [
+     -77.523824,
+     38.824713
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "chinn",
+   "kind": "hill",
+   "label": "Chinn Ridge",
+   "area": [
+    [
+     -77.528649,
+     38.809469
+    ],
+    [
+     -77.528786,
+     38.810051
+    ],
+    [
+     -77.52919,
+     38.810593
+    ],
+    [
+     -77.529832,
+     38.811059
+    ],
+    [
+     -77.530668,
+     38.811416
+    ],
+    [
+     -77.531643,
+     38.811641
+    ],
+    [
+     -77.532688,
+     38.811717
+    ],
+    [
+     -77.533733,
+     38.811641
+    ],
+    [
+     -77.534708,
+     38.811416
+    ],
+    [
+     -77.535544,
+     38.811059
+    ],
+    [
+     -77.536186,
+     38.810593
+    ],
+    [
+     -77.53659,
+     38.810051
+    ],
+    [
+     -77.536727,
+     38.809469
+    ],
+    [
+     -77.53659,
+     38.808887
+    ],
+    [
+     -77.536186,
+     38.808345
+    ],
+    [
+     -77.535544,
+     38.807879
+    ],
+    [
+     -77.534708,
+     38.807522
+    ],
+    [
+     -77.533733,
+     38.807297
+    ],
+    [
+     -77.532688,
+     38.807221
+    ],
+    [
+     -77.531643,
+     38.807297
+    ],
+    [
+     -77.530668,
+     38.807522
+    ],
+    [
+     -77.529832,
+     38.807879
+    ],
+    [
+     -77.52919,
+     38.808345
+    ],
+    [
+     -77.528786,
+     38.808887
+    ]
+   ]
+  },
+  {
+   "id": "henry",
+   "kind": "hill",
+   "label": "Henry House Hill",
+   "area": [
+    [
+     -77.519207,
+     38.81482
+    ],
+    [
+     -77.519325,
+     38.815402
+    ],
+    [
+     -77.519671,
+     38.815944
+    ],
+    [
+     -77.520222,
+     38.81641
+    ],
+    [
+     -77.520939,
+     38.816767
+    ],
+    [
+     -77.521774,
+     38.816992
+    ],
+    [
+     -77.52267,
+     38.817068
+    ],
+    [
+     -77.523566,
+     38.816992
+    ],
+    [
+     -77.524401,
+     38.816767
+    ],
+    [
+     -77.525118,
+     38.81641
+    ],
+    [
+     -77.525669,
+     38.815944
+    ],
+    [
+     -77.526015,
+     38.815402
+    ],
+    [
+     -77.526133,
+     38.81482
+    ],
+    [
+     -77.526015,
+     38.814238
+    ],
+    [
+     -77.525669,
+     38.813696
+    ],
+    [
+     -77.525118,
+     38.81323
+    ],
+    [
+     -77.524401,
+     38.812873
+    ],
+    [
+     -77.523566,
+     38.812648
+    ],
+    [
+     -77.52267,
+     38.812572
+    ],
+    [
+     -77.521774,
+     38.812648
+    ],
+    [
+     -77.520939,
+     38.812873
+    ],
+    [
+     -77.520222,
+     38.81323
+    ],
+    [
+     -77.519671,
+     38.813696
+    ],
+    [
+     -77.519325,
+     38.814238
+    ]
+   ]
+  },
+  {
+   "id": "brawner",
+   "kind": "farm",
+   "label": "Brawner Farm",
+   "at": [
+    -77.56474,
+    38.813093
+   ]
+  },
+  {
+   "id": "groveton",
+   "kind": "village",
+   "label": "Groveton",
+   "at": [
+    -77.548351,
+    38.812617
+   ]
+  },
+  {
+   "id": "sudley",
+   "kind": "village",
+   "label": "Sudley Springs",
+   "at": [
+    -77.53779,
+    38.84117
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "column",
+   "title": "King's column on the turnpike",
+   "time": "28 Aug, late afternoon",
+   "narrative": "Pope's army is converging on Centreville, where Pope supposes Jackson to be. Rufus King's division, with the brigades of Hatch, Gibbon, Doubleday and Patrick, marches east along the Warrenton Turnpike past Brawner's farm, its commander laid low by an epileptic attack. Jackson's wing, concealed in the woods north of the road, has been waiting for Longstreet, and Jackson now fears Pope may be slipping behind Bull Run to join McClellan. He decides to strike and tells his officers to bring out their men.",
+   "positions": {
+    "u-iron": {
+     "at": [
+      -77.557296,
+      38.810773
+     ],
+     "facing": 90,
+     "width": 40,
+     "depth": 700,
+     "shape": "column"
+    },
+    "c-lawton": {
+     "at": [
+      -77.563067,
+      38.817068
+     ],
+     "facing": 180,
+     "width": 500,
+     "depth": 40,
+     "conjectural": true
+    },
+    "c-stonewall": {
+     "at": [
+      -77.561336,
+      38.81527
+     ],
+     "facing": 150,
+     "width": 250,
+     "depth": 25,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "guns",
+   "title": "Shells fall on Gibbon's brigade",
+   "time": "28 Aug, about 6:30 p.m.",
+   "narrative": "Confederate artillery opens on the column, and Gibbon, a former gunner, answers with Battery B, 4th US Artillery. The exchange stops King's march. Hatch has already passed and Patrick, at the rear, takes cover, so Gibbon and Doubleday are left to respond. Gibbon, believing from Pope's reports that Jackson is at Centreville, takes the guns for Stuart's horse artillery and sends the 2nd Wisconsin, 430 men, up the hill through the woods to seize them quietly.",
+   "positions": {
+    "u-2wis": {
+     "at": [
+      -77.559604,
+      38.811672
+     ],
+     "facing": 0,
+     "width": 200,
+     "depth": 20,
+     "state": "ready"
+    },
+    "u-iron": {
+     "at": [
+      -77.556142,
+      38.810773
+     ],
+     "width": 500,
+     "depth": 30,
+     "shape": "block",
+     "facing": 0,
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-lawton",
+     "type": "fire",
+     "path": [
+      [
+       -77.563067,
+       38.817068
+      ],
+      [
+       -77.557296,
+       38.810773
+      ]
+     ],
+     "label": "shellfire"
+    }
+   ]
+  },
+  {
+   "id": "brawner",
+   "title": "A stand-up fight at close range",
+   "time": "28 Aug, 6:30 to 9 p.m.",
+   "narrative": "The 2nd Wisconsin climbs onto Brawner's plateau and meets 800 men of the Stonewall Brigade, who volley its flank from about 150 yards. Neither side gives way. Jackson feeds in Lawton's and Trimble's brigades and Gibbon answers with the 19th Indiana, the 7th and 6th Wisconsin; Doubleday sends the 56th Pennsylvania and 76th New York. The lines stand within about 80 yards, trading mass volleys for over two hours. Late on, Pelham's guns fire at under 100 yards.",
+   "positions": {
+    "u-2wis": {
+     "at": [
+      -77.561336,
+      38.813291
+     ],
+     "state": "engaged"
+    },
+    "u-iron": {
+     "at": [
+      -77.557873,
+      38.812752
+     ],
+     "facing": 345,
+     "width": 550,
+     "state": "engaged"
+    },
+    "c-stonewall": {
+     "at": [
+      -77.561336,
+      38.81464
+     ],
+     "facing": 200,
+     "state": "engaged"
+    },
+    "c-lawton": {
+     "at": [
+      -77.564798,
+      38.815
+     ],
+     "facing": 170,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-2wis",
+     "type": "advance",
+     "path": [
+      [
+       -77.559604,
+       38.811672
+      ],
+      [
+       -77.561336,
+       38.813291
+      ]
+     ]
+    },
+    {
+     "unit": "u-iron",
+     "type": "advance",
+     "path": [
+      [
+       -77.556142,
+       38.810773
+      ],
+      [
+       -77.557873,
+       38.812752
+      ]
+     ]
+    },
+    {
+     "unit": "c-stonewall",
+     "type": "advance",
+     "path": [
+      [
+       -77.561336,
+       38.81527
+      ],
+      [
+       -77.561336,
+       38.81464
+      ]
+     ]
+    },
+    {
+     "unit": "c-lawton",
+     "type": "advance",
+     "path": [
+      [
+       -77.563067,
+       38.817068
+      ],
+      [
+       -77.564798,
+       38.815
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -77.561105,
+      38.814011
+     ],
+     "text": "2nd Wisconsin loses 276 of 430",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      -77.56474,
+      38.813093
+     ],
+     "text": "Brawner Farm",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "title": "Stalemate and a Federal withdrawal",
+   "time": "28 Aug, about 9 p.m.",
+   "narrative": "The fight ends around nine with Gibbon's men backing slowly to the edge of the woods, still firing, and Doubleday's regiments returning to the turnpike in order. It is a bloody draw: more than 1,150 Union and 1,250 Confederate casualties. The 2nd Wisconsin lost 276 of 430 and the Stonewall Brigade 340 of 800. Jackson has made his presence known and pinned Pope's attention, which is what he wanted before Longstreet's arrival.",
+   "positions": {
+    "u-2wis": {
+     "at": [
+      -77.557873,
+      38.811223
+     ],
+     "state": "wavering"
+    },
+    "u-iron": {
+     "at": [
+      -77.553833,
+      38.810593
+     ],
+     "facing": 0,
+     "state": "wavering"
+    },
+    "c-stonewall": {
+     "at": [
+      -77.561336,
+      38.815
+     ],
+     "state": "ready",
+     "facing": 170
+    },
+    "c-lawton": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-2wis",
+     "type": "retreat",
+     "path": [
+      [
+       -77.561336,
+       38.813291
+      ],
+      [
+       -77.557873,
+       38.811223
+      ]
+     ]
+    },
+    {
+     "unit": "u-iron",
+     "type": "retreat",
+     "path": [
+      [
+       -77.557873,
+       38.812752
+      ],
+      [
+       -77.553833,
+       38.810593
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "railroad",
+   "title": "Jackson's line on the unfinished railroad",
+   "time": "29 Aug, morning",
+   "narrative": "Jackson draws up about 20,000 men along a 3,000-yard front on the abandoned railroad grade south of Stony Ridge. A.P. Hill holds the left toward Sudley Church in two lines, two brigades of Ewell's division under Lawton the centre, and Starke's depleted division the right, with the fresh brigades of Early and Forno beside it. Woods keep artillery out of most of the line. Pope, meanwhile, has lost track of his columns and expects to crush a trapped enemy.",
+   "positions": {
+    "u-2wis": {
+     "state": "hidden"
+    },
+    "u-iron": {
+     "state": "hidden"
+    },
+    "c-hill": {
+     "at": [
+      -77.543056,
+      38.831562
+     ],
+     "facing": 126,
+     "width": 860,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "c-lawton": {
+     "at": [
+      -77.548483,
+      38.82704
+     ],
+     "facing": 145,
+     "width": 549
+    },
+    "c-starke": {
+     "at": [
+      -77.558859,
+      38.82192
+     ],
+     "facing": 149,
+     "width": 1582,
+     "depth": 40,
+     "state": "ready",
+     "conjectural": true
+    },
+    "c-stonewall": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-lawton",
+     "type": "march",
+     "path": [
+      [
+       -77.564798,
+       38.815
+      ],
+      [
+       -77.548483,
+       38.82704
+      ]
+     ]
+    }
+   ],
+   "camera": null
+  },
+  {
+   "id": "sigel",
+   "title": "Sigel's piecemeal assaults",
+   "time": "29 Aug, from about 7 a.m.",
+   "narrative": "With only Sigel's corps in position, Pope's grand plan becomes a frontal attack. Schurz's two brigades come up the Sudley Road and fight Gregg and Thomas in the woods; Milroy's 82nd Ohio slips through an undefended ravine in the embankment known as the Dump but is driven back, and the brigade loses 300 men in twenty minutes. Schenck and Reynolds exchange fire and skirmish with Early. A second push around 10 a.m. is also broken. Jackson's men take the blows and counterattack, then fall back to the grade.",
+   "positions": {
+    "u-schurz": {
+     "at": [
+      -77.539983,
+      38.832357
+     ],
+     "facing": 315,
+     "width": 700,
+     "depth": 40,
+     "shape": "block",
+     "state": "engaged"
+    },
+    "u-milroy": {
+     "at": [
+      -77.549794,
+      38.824713
+     ],
+     "facing": 300,
+     "width": 350,
+     "depth": 30,
+     "state": "engaged"
+    },
+    "u-schenck": {
+     "at": [
+      -77.553833,
+      38.81527
+     ],
+     "facing": 285,
+     "width": 600,
+     "depth": 40,
+     "state": "ready"
+    },
+    "u-dogan": {
+     "at": [
+      -77.530749,
+      38.821115
+     ],
+     "facing": 270,
+     "width": 250,
+     "depth": 20,
+     "conjectural": true
+    },
+    "c-hill": {
+     "state": "engaged"
+    },
+    "c-lawton": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-schurz",
+     "type": "attack",
+     "path": [
+      [
+       -77.531904,
+       38.830558
+      ],
+      [
+       -77.539983,
+       38.832357
+      ]
+     ]
+    },
+    {
+     "unit": "u-milroy",
+     "type": "attack",
+     "path": [
+      [
+       -77.541714,
+       38.822914
+      ],
+      [
+       -77.549794,
+       38.824713
+      ]
+     ]
+    },
+    {
+     "unit": "u-schenck",
+     "type": "advance",
+     "path": [
+      [
+       -77.548062,
+       38.815719
+      ],
+      [
+       -77.553833,
+       38.81527
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -77.55014,
+      38.825882
+     ],
+     "text": "The Dump",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "longstreet-up",
+   "title": "Longstreet's wing comes up",
+   "time": "29 Aug, midday and afternoon",
+   "narrative": "Longstreet's 25,000 men left Thoroughfare Gap at 6 a.m., and Stuart guided the first arrivals into positions Jackson had chosen. They extend the Confederate line south of the turnpike, facing east. Reynolds runs into them, but Pope dismisses the report as mistaken identity and stays convinced that Jackson is trapped. Federal assaults on the railroad continue without a lasting breakthrough. As night falls Hood's division pulls back from an exposed position on Chinn Ridge, which Pope reads as a sign of retreat.",
+   "positions": {
+    "c-longstreet": {
+     "at": [
+      -77.557296,
+      38.80133
+     ],
+     "facing": 90,
+     "width": 2400,
+     "depth": 60,
+     "shape": "block",
+     "conjectural": true,
+     "frame": true
+    },
+    "u-schurz": {
+     "state": "wavering",
+     "at": [
+      -77.535366,
+      38.829209
+     ]
+    },
+    "u-milroy": {
+     "state": "wavering",
+     "at": [
+      -77.543445,
+      38.822015
+     ]
+    },
+    "c-hill": {
+     "state": "ready"
+    },
+    "c-lawton": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-schurz",
+     "type": "retreat",
+     "path": [
+      [
+       -77.539983,
+       38.832357
+      ],
+      [
+       -77.535366,
+       38.829209
+      ]
+     ]
+    },
+    {
+     "unit": "u-milroy",
+     "type": "retreat",
+     "path": [
+      [
+       -77.549794,
+       38.824713
+      ],
+      [
+       -77.543445,
+       38.822015
+      ]
+     ]
+    }
+   ],
+   "camera": null
+  },
+  {
+   "id": "pope-orders",
+   "title": "Pope orders a pursuit of a retreating enemy",
+   "time": "30 Aug, morning to noon",
+   "narrative": "Anderson's division reaches the field at 3 a.m. and falls back at dawn when it realises it is too close, which Pope reads as a retreat. At an 8 a.m. council of war his subordinates urge caution, and Reynolds and Porter report strong Confederates south of the turnpike, but a personal reconnaissance by Heintzelman and McDowell fails to find Jackson's line. Shortly after noon Pope orders Porter, backed by Hatch and Reynolds, west along the turnpike while Ricketts, Kearny and Hooker go against the Confederate left. Lee waits and posts 18 guns under Stephen Lee.",
+   "positions": {
+    "u-schurz": {
+     "state": "hidden"
+    },
+    "u-milroy": {
+     "state": "hidden"
+    },
+    "u-schenck": {
+     "state": "hidden"
+    },
+    "c-slee": {
+     "at": [
+      -77.561913,
+      38.813921
+     ],
+     "facing": 90,
+     "width": 300,
+     "depth": 30,
+     "conjectural": true
+    },
+    "u-reynolds": {
+     "at": [
+      -77.532688,
+      38.812122
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 35,
+     "conjectural": true
+    },
+    "u-butterfield": {
+     "at": [
+      -77.547485,
+      38.822464
+     ],
+     "facing": 290,
+     "width": 600,
+     "depth": 40,
+     "conjectural": true
+    },
+    "u-hatch": {
+     "at": [
+      -77.545754,
+      38.824713
+     ],
+     "facing": 290,
+     "width": 500,
+     "depth": 40,
+     "conjectural": true
+    },
+    "u-dogan": {
+     "at": [
+      -77.530749,
+      38.822015
+     ]
+    },
+    "c-longstreet": {
+     "state": "ready"
+    }
+   }
+  },
+  {
+   "id": "porter-attack",
+   "title": "Porter and Hatch storm the railroad",
+   "time": "30 Aug, afternoon",
+   "narrative": "After about two hours of preparation, Butterfield's division must cross 600 yards of Dogan's pasture, the last 150 uphill, while Hatch's four brigades make a difficult right wheel under fire from Stephen Lee's batteries. Hatch is knocked from his horse by a shell, yet his men break the line and rout the 48th Virginia. The Stonewall Brigade restores it, and Jackson's men, short of cartridges, throw rocks at the 24th New York. Longstreet's guns tear up the reinforcements and the attack falls back in confusion.",
+   "positions": {
+    "u-butterfield": {
+     "at": [
+      -77.553256,
+      38.823633
+     ],
+     "state": "engaged"
+    },
+    "u-hatch": {
+     "at": [
+      -77.548639,
+      38.825432
+     ],
+     "state": "engaged"
+    },
+    "c-starke": {
+     "state": "engaged"
+    },
+    "c-lawton": {
+     "state": "engaged"
+    },
+    "c-slee": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-butterfield",
+     "type": "attack",
+     "path": [
+      [
+       -77.547485,
+       38.822464
+      ],
+      [
+       -77.553256,
+       38.823633
+      ]
+     ]
+    },
+    {
+     "unit": "u-hatch",
+     "type": "attack",
+     "path": [
+      [
+       -77.545754,
+       38.824713
+      ],
+      [
+       -77.548639,
+       38.825432
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -77.55441,
+      38.824353
+     ],
+     "text": "Rocks thrown at the 24th New York",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "reynolds-leaves",
+   "title": "The Federal left is stripped",
+   "time": "30 Aug, afternoon",
+   "narrative": "Porter's attack falls back. Some of Starke's men pursue but are beaten back by Union reserves on the Groveton-Sudley road, and Jackson's command is too depleted to counterattack. McDowell, worried for Porter, orders Reynolds's division off Chinn Ridge to the north. Only about 2,200 Union troops are left south of the turnpike, Warren's two regiments near Groveton and McLean's brigade on Chinn Ridge, facing ten times their number. Lee and Longstreet agree the moment has come for the great assault toward Henry House Hill.",
+   "positions": {
+    "u-butterfield": {
+     "at": [
+      -77.547485,
+      38.822015
+     ],
+     "state": "wavering"
+    },
+    "u-hatch": {
+     "at": [
+      -77.544023,
+      38.824263
+     ],
+     "state": "wavering"
+    },
+    "u-reynolds": {
+     "at": [
+      -77.527287,
+      38.820216
+     ],
+     "state": "ready"
+    },
+    "u-warren": {
+     "at": [
+      -77.542868,
+      38.812122
+     ],
+     "facing": 270,
+     "width": 220,
+     "depth": 25,
+     "conjectural": true
+    },
+    "u-mclean": {
+     "at": [
+      -77.532688,
+      38.809469
+     ],
+     "facing": 270,
+     "width": 400,
+     "depth": 30
+    },
+    "c-longstreet": {
+     "state": "hidden"
+    },
+    "c-hood": {
+     "at": [
+      -77.556142,
+      38.809424
+     ],
+     "facing": 90,
+     "width": 800,
+     "depth": 50,
+     "conjectural": true
+    },
+    "c-jones-kemper": {
+     "at": [
+      -77.556142,
+      38.799532
+     ],
+     "facing": 90,
+     "width": 1200,
+     "depth": 50,
+     "conjectural": true
+    },
+    "c-anderson": {
+     "at": [
+      -77.563067,
+      38.803129
+     ],
+     "facing": 90,
+     "width": 700,
+     "depth": 40,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-butterfield",
+     "type": "retreat",
+     "path": [
+      [
+       -77.553256,
+       38.823633
+      ],
+      [
+       -77.547485,
+       38.822015
+      ]
+     ]
+    },
+    {
+     "unit": "u-hatch",
+     "type": "retreat",
+     "path": [
+      [
+       -77.548639,
+       38.825432
+      ],
+      [
+       -77.544023,
+       38.824263
+      ]
+     ]
+    },
+    {
+     "unit": "u-reynolds",
+     "type": "march",
+     "path": [
+      [
+       -77.532688,
+       38.812122
+      ],
+      [
+       -77.527287,
+       38.820216
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hood",
+   "title": "Hood's Texans crush Warren",
+   "time": "30 Aug, from 4 p.m.",
+   "narrative": "Hood's division, with Evans's South Carolinians in support, advances at four o'clock and overwhelms Warren's regiments. The 5th New York, Duryee's Zouaves in bright uniforms, suffers almost 300 casualties among 500 men in ten minutes, 120 of them mortally wounded: the largest loss of life of any infantry regiment in a single battle of the war. Pope, behind Dogan Ridge, is absorbed in Halleck's message that more corps are on their way and learns of the collapse only late.",
+   "positions": {
+    "c-hood": {
+     "at": [
+      -77.545754,
+      38.810773
+     ],
+     "state": "engaged"
+    },
+    "u-warren": {
+     "state": "engaged"
+    },
+    "c-jones-kemper": {
+     "at": [
+      -77.549216,
+      38.80223
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-hood",
+     "type": "attack",
+     "path": [
+      [
+       -77.556142,
+       38.809424
+      ],
+      [
+       -77.545754,
+       38.810773
+      ]
+     ]
+    },
+    {
+     "unit": "c-jones-kemper",
+     "type": "advance",
+     "path": [
+      [
+       -77.556142,
+       38.799532
+      ],
+      [
+       -77.549216,
+       38.80223
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -77.544023,
+      38.811852
+     ],
+     "text": "5th New York: ~300 of 500 down in 10 min",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "chinn",
+   "title": "The fight for Chinn Ridge",
+   "time": "30 Aug, late afternoon",
+   "narrative": "Colonel Hardin's brigade of Reynolds's division stuns two Texas regiments, but Evans gets into its rear and Hardin falls wounded. McLean's Ohioans are then struck from three sides by Law, Wilcox and Evans. Ricketts's brigades under Tower and Webster arrive piecemeal and meet Jones's fresh division; Webster is killed and Tower carried off. Schenck sends in Koltes, who is killed, and fresh brigades under Armistead, Corse and Hunton roll the Federals back. Meanwhile McDowell builds a new line on Henry House Hill.",
+   "positions": {
+    "u-ricketts": {
+     "at": [
+      -77.530749,
+      38.805377
+     ],
+     "facing": 230,
+     "width": 400,
+     "depth": 40,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "u-mclean": {
+     "state": "engaged"
+    },
+    "c-hood": {
+     "at": [
+      -77.535366,
+      38.811672
+     ]
+    },
+    "c-jones-kemper": {
+     "at": [
+      -77.533635,
+      38.805377
+     ],
+     "facing": 45,
+     "width": 600,
+     "state": "engaged"
+    },
+    "u-warren": {
+     "at": [
+      -77.524978,
+      38.817518
+     ],
+     "state": "routed"
+    },
+    "u-reynolds": {
+     "at": [
+      -77.521285,
+      38.808525
+     ],
+     "facing": 250,
+     "width": 400
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-ricketts",
+     "type": "attack",
+     "path": [
+      [
+       -77.528441,
+       38.817518
+      ],
+      [
+       -77.530749,
+       38.805377
+      ]
+     ]
+    },
+    {
+     "unit": "c-hood",
+     "type": "attack",
+     "path": [
+      [
+       -77.545754,
+       38.810773
+      ],
+      [
+       -77.535366,
+       38.811672
+      ]
+     ]
+    },
+    {
+     "unit": "c-jones-kemper",
+     "type": "attack",
+     "path": [
+      [
+       -77.549216,
+       38.80223
+      ],
+      [
+       -77.533635,
+       38.805377
+      ]
+     ]
+    },
+    {
+     "unit": "u-warren",
+     "type": "retreat",
+     "path": [
+      [
+       -77.542868,
+       38.812122
+      ],
+      [
+       -77.524978,
+       38.817518
+      ]
+     ]
+    },
+    {
+     "unit": "u-reynolds",
+     "type": "march",
+     "path": [
+      [
+       -77.527287,
+       38.820216
+      ],
+      [
+       -77.521285,
+       38.808525
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "henry",
+   "title": "Henry House Hill holds the army together",
+   "time": "30 Aug, about 6 to 7 p.m.",
+   "narrative": "McDowell's line of Sykes's regulars, Meade's and Seymour's brigades of Reynolds's division and Piatt's brigade forms on Henry House Hill, the key ground of First Bull Run, and holds off Anderson's fresh division long enough for the army to retreat. At 6 p.m. Jackson, under vague orders, attacks north of the turnpike and overruns some units; the historian John Hennessy calls his delay one of the battle's great puzzles. By 7 p.m. Pope has a strong line linked to the hill, but the Confederates are weary and short of ammunition.",
+   "positions": {
+    "u-sykes": {
+     "at": [
+      -77.523824,
+      38.813921
+     ],
+     "facing": 250,
+     "width": 700,
+     "depth": 40,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "u-ricketts": {
+     "at": [
+      -77.519207,
+      38.813021
+     ],
+     "state": "routed"
+    },
+    "u-mclean": {
+     "at": [
+      -77.519785,
+      38.816169
+     ],
+     "state": "wavering"
+    },
+    "c-anderson": {
+     "at": [
+      -77.52671,
+      38.812572
+     ],
+     "state": "engaged"
+    },
+    "c-hood": {
+     "at": [
+      -77.531904,
+      38.813471
+     ],
+     "state": "ready"
+    },
+    "u-warren": {
+     "state": "hidden"
+    },
+    "u-hatch": {
+     "at": [
+      -77.535366,
+      38.822914
+     ]
+    },
+    "u-butterfield": {
+     "at": [
+      -77.541137,
+      38.820666
+     ]
+    },
+    "c-starke": {
+     "at": [
+      -77.5446,
+      38.821115
+     ],
+     "facing": 80,
+     "width": 700
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-ricketts",
+     "type": "retreat",
+     "path": [
+      [
+       -77.530749,
+       38.805377
+      ],
+      [
+       -77.519207,
+       38.813021
+      ]
+     ]
+    },
+    {
+     "unit": "u-mclean",
+     "type": "retreat",
+     "path": [
+      [
+       -77.532688,
+       38.809469
+      ],
+      [
+       -77.519785,
+       38.816169
+      ]
+     ]
+    },
+    {
+     "unit": "c-anderson",
+     "type": "attack",
+     "path": [
+      [
+       -77.563067,
+       38.803129
+      ],
+      [
+       -77.52671,
+       38.812572
+      ]
+     ]
+    },
+    {
+     "unit": "c-hood",
+     "type": "advance",
+     "path": [
+      [
+       -77.535366,
+       38.811672
+      ],
+      [
+       -77.531904,
+       38.813471
+      ]
+     ]
+    },
+    {
+     "unit": "u-hatch",
+     "type": "retreat",
+     "path": [
+      [
+       -77.544023,
+       38.824263
+      ],
+      [
+       -77.535366,
+       38.822914
+      ]
+     ]
+    },
+    {
+     "unit": "u-butterfield",
+     "type": "retreat",
+     "path": [
+      [
+       -77.547485,
+       38.822015
+      ],
+      [
+       -77.541137,
+       38.820666
+      ]
+     ]
+    },
+    {
+     "unit": "c-starke",
+     "type": "attack",
+     "path": [
+      [
+       -77.558859,
+       38.82192
+      ],
+      [
+       -77.5446,
+       38.821115
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "retreat",
+   "title": "The quiet retreat to Centreville",
+   "time": "30 Aug, 7 to 8 p.m.",
+   "narrative": "Stuart's cavalry under Robertson, with Rosser's 5th Virginia, tries to get behind the Federals at Lewis Ford but is blocked by Buford's horsemen in a ten-minute fight in which Munford and Buford are wounded and Colonel Brodhead is killed. At 8 p.m. Pope orders a withdrawal on the turnpike. Unlike the rout of First Bull Run it is orderly, and the Confederates, exhausted and low on ammunition, do not pursue in the dark. Lee has a great victory but has not destroyed Pope's army.",
+   "positions": {
+    "c-stuart": {
+     "at": [
+      -77.50882,
+      38.813921
+     ],
+     "facing": 60,
+     "width": 300,
+     "depth": 20,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "u-buford": {
+     "at": [
+      -77.505934,
+      38.815719
+     ],
+     "facing": 250,
+     "width": 250,
+     "depth": 20,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "u-sykes": {
+     "at": [
+      -77.514591,
+      38.821655
+     ],
+     "facing": 70,
+     "state": "ready"
+    },
+    "u-reynolds": {
+     "at": [
+      -77.51863,
+      38.820576
+     ],
+     "facing": 70
+    },
+    "c-anderson": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-stuart",
+     "type": "charge",
+     "path": [
+      [
+       -77.519207,
+       38.806726
+      ],
+      [
+       -77.50882,
+       38.813921
+      ]
+     ]
+    },
+    {
+     "unit": "u-sykes",
+     "type": "retreat",
+     "path": [
+      [
+       -77.523824,
+       38.813921
+      ],
+      [
+       -77.514591,
+       38.821655
+      ]
+     ]
+    },
+    {
+     "unit": "u-reynolds",
+     "type": "retreat",
+     "path": [
+      [
+       -77.521285,
+       38.808525
+      ],
+      [
+       -77.51863,
+       38.820576
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

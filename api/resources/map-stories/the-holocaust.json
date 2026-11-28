@@ -1,0 +1,2859 @@
+{
+ "schema": 3,
+ "slug": "the-holocaust",
+ "kind": "event",
+ "entity": {
+  "name": "The Holocaust",
+  "wikidata": "Q2763"
+ },
+ "title": "The Holocaust, 1933–1945",
+ "date_label": "1933–1945",
+ "year": 1933,
+ "period": {
+  "start": {
+   "year": 1933,
+   "month": 1
+  },
+  "end": {
+   "year": 1946,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   20.0,
+   50.5
+  ],
+  "zoom": 3.6
+ },
+ "intro": "The Holocaust was the genocide of European Jews during World War II. From 1941 to 1945 Nazi Germany and its collaborators murdered around six million Jews across German-occupied Europe, about two-thirds of Europe's Jewish population. The killing was carried out chiefly by mass shootings in Eastern Europe and by poison gas in the extermination camps in occupied Poland, among them Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek. It followed years of persecution in Germany after the Nazi seizure of power in 1933, then ghettos in occupied Poland, and was ended by the Allied advance in 1944 and 1945. This replay follows the persecution as it spread, the killing sites and deportation routes, and the end of the camps. Millions of other civilians and prisoners of war were killed in parallel Nazi persecutions.",
+ "outcome": "About six million Jews were killed; some 1.3 million who had lived under Nazi rule or in Germany's allied states survived, and a series of trials began in 1945.",
+ "uncertainty": "All deportation routes (Berlin to Riga, France, Salonica, Hungary to Auschwitz) and the death-march heading are reconstructed: the article gives origins and destinations, not paths. The shooting-zone and General Government regions are rough hulls around named places; the 1939 Germany region is a hand-drawn outline of rough border points that leaves out East Prussia. Historians disagree on when the decision to murder all European Jews was taken: some place it before December 1941, while others see the earlier measures as initiatives by local leaders and the final decision as later. Also debated are the perpetrators' motives, how far German forces, who tried to incite the 1941 pogroms, caused that violence, whether bombing the camps or rail lines would have changed the outcome, and whether the Holocaust grew out of Western civilization or was an aberration from it. The death toll is given as around six million, with a conservative 5.7 million; the Hungarian deportation figure appears as both 437,000 and 434,000 in the main article; estimates of non-Jewish victims range from 6 to 8 million (Gerlach) to over 10 million (Gilbert). Operation Harvest Festival is put at around 40,000 to 43,000 victims and is called the largest single massacre of Jews by German or Axis forces, though the Babi Yar article ranks the Odessa massacre of October 1941 above it. Dachau and Majdanek are placed at their own coordinates.",
+ "legend": [
+  {
+   "swatch": "#7f1d1d",
+   "label": "Regions under German control or killing zones (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#334155",
+   "label": "Deportation and march routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#111827",
+   "label": "Camps, ghettos, killing sites",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "The Holocaust — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Holocaust",
+   "kind": "web"
+  },
+  {
+   "title": "Babi Yar — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Babi_Yar",
+   "kind": "web"
+  },
+  {
+   "title": "Dachau concentration camp — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dachau_concentration_camp",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Harvest Festival — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Harvest_Festival",
+   "kind": "web"
+  },
+  {
+   "title": "History of the Jews in Bulgaria — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_the_Jews_in_Bulgaria",
+   "kind": "web"
+  },
+  {
+   "title": "Wannsee Conference — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wannsee_Conference",
+   "kind": "web"
+  },
+  {
+   "title": "Łódź Ghetto — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/%C5%81%C3%B3d%C5%BA_Ghetto",
+   "kind": "web"
+  },
+  {
+   "title": "Warsaw Ghetto — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Warsaw_Ghetto",
+   "kind": "web"
+  },
+  {
+   "title": "Auschwitz concentration camp — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Auschwitz_concentration_camp",
+   "kind": "web"
+  },
+  {
+   "title": "Treblinka extermination camp — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treblinka_extermination_camp",
+   "kind": "web"
+  },
+  {
+   "title": "Protectorate of Bohemia and Moravia — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Protectorate_of_Bohemia_and_Moravia",
+   "kind": "web"
+  },
+  {
+   "title": "World War II — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/World_War_II",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "reich",
+   "name": "Nazi Germany and its collaborators",
+   "color": "#7f1d1d",
+   "polity": {
+    "name": "Nazi Germany",
+    "wikidata": "Q7318"
+   }
+  },
+  {
+   "id": "victims",
+   "name": "Deported and persecuted communities",
+   "color": "#475569"
+  }
+ ],
+ "units": [
+  {
+   "id": "ez",
+   "side": "reich",
+   "kind": "army",
+   "label": "Einsatzgruppen and police units"
+  },
+  {
+   "id": "depreich",
+   "side": "victims",
+   "kind": "group",
+   "label": "Deportation from Germany, 1941"
+  },
+  {
+   "id": "depwest",
+   "side": "victims",
+   "kind": "group",
+   "label": "Deportation from France, 1942"
+  },
+  {
+   "id": "depgr",
+   "side": "victims",
+   "kind": "group",
+   "label": "Deportation from Salonica, 1943"
+  },
+  {
+   "id": "dephu",
+   "side": "victims",
+   "kind": "group",
+   "label": "Deportation from Hungary, 1944"
+  },
+  {
+   "id": "march",
+   "side": "victims",
+   "kind": "group",
+   "label": "Death march, January 1945"
+  }
+ ],
+ "features": [
+  {
+   "id": "berlin",
+   "kind": "city",
+   "label": "Berlin",
+   "at": [
+    13.384,
+    52.517
+   ],
+   "active": false,
+   "entity": {
+    "name": "Berlin",
+    "wikidata": "Q64"
+   }
+  },
+  {
+   "id": "nuremberg",
+   "kind": "city",
+   "label": "Nuremberg",
+   "at": [
+    11.08,
+    49.45
+   ],
+   "active": false
+  },
+  {
+   "id": "vienna",
+   "kind": "city",
+   "label": "Vienna",
+   "at": [
+    16.373,
+    48.208
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vienna",
+    "wikidata": "Q1741"
+   }
+  },
+  {
+   "id": "prague",
+   "kind": "city",
+   "label": "Prague",
+   "at": [
+    14.467,
+    50.083
+   ],
+   "active": false
+  },
+  {
+   "id": "warsaw",
+   "kind": "city",
+   "label": "Warsaw Ghetto",
+   "at": [
+    21.0,
+    52.25
+   ],
+   "active": false,
+   "entity": {
+    "name": "Warsaw Ghetto",
+    "wikidata": "Q154607"
+   }
+  },
+  {
+   "id": "lodz",
+   "kind": "city",
+   "label": "Łódź Ghetto",
+   "at": [
+    19.441,
+    51.801
+   ],
+   "active": false,
+   "entity": {
+    "name": "Łódź Ghetto",
+    "wikidata": "Q327895"
+   }
+  },
+  {
+   "id": "kaunas",
+   "kind": "city",
+   "label": "Kaunas",
+   "at": [
+    23.933,
+    54.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kaunas",
+    "wikidata": "Q4115712"
+   }
+  },
+  {
+   "id": "riga",
+   "kind": "city",
+   "label": "Riga",
+   "at": [
+    24.107,
+    56.948
+   ],
+   "active": false,
+   "entity": {
+    "name": "Riga",
+    "wikidata": "Q1773"
+   }
+  },
+  {
+   "id": "minsk",
+   "kind": "city",
+   "label": "Minsk",
+   "at": [
+    27.562,
+    53.902
+   ],
+   "active": false,
+   "entity": {
+    "name": "Minsk",
+    "wikidata": "Q2280"
+   }
+  },
+  {
+   "id": "odessa",
+   "kind": "city",
+   "label": "Odessa",
+   "at": [
+    30.733,
+    46.484
+   ],
+   "active": false,
+   "entity": {
+    "name": "Odessa",
+    "wikidata": "Q1874"
+   }
+  },
+  {
+   "id": "salonica",
+   "kind": "city",
+   "label": "Salonica",
+   "at": [
+    22.936,
+    40.64
+   ],
+   "active": false,
+   "entity": {
+    "name": "Salonica",
+    "wikidata": "Q17151"
+   }
+  },
+  {
+   "id": "budapest",
+   "kind": "city",
+   "label": "Budapest",
+   "at": [
+    19.041,
+    47.498
+   ],
+   "active": false,
+   "entity": {
+    "name": "Budapest",
+    "wikidata": "Q1781"
+   }
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.352,
+    48.857
+   ],
+   "active": false
+  },
+  {
+   "id": "dachau",
+   "kind": "site",
+   "label": "Dachau",
+   "at": [
+    11.468,
+    48.27
+   ],
+   "entity": {
+    "name": "Dachau concentration camp",
+    "wikidata": "Q151198"
+   },
+   "active": false
+  },
+  {
+   "id": "auschwitz",
+   "kind": "site",
+   "label": "Auschwitz",
+   "at": [
+    19.178,
+    50.036
+   ],
+   "entity": {
+    "name": "Auschwitz",
+    "wikidata": "Q7341"
+   },
+   "active": false
+  },
+  {
+   "id": "treblinka",
+   "kind": "site",
+   "label": "Treblinka",
+   "at": [
+    22.053,
+    52.631
+   ],
+   "entity": {
+    "name": "Treblinka extermination camp",
+    "wikidata": "Q152010"
+   },
+   "active": false
+  },
+  {
+   "id": "belzec",
+   "kind": "site",
+   "label": "Belzec",
+   "at": [
+    23.458,
+    50.372
+   ],
+   "entity": {
+    "name": "Belzec extermination camp",
+    "wikidata": "Q160143"
+   },
+   "active": false
+  },
+  {
+   "id": "sobibor",
+   "kind": "site",
+   "label": "Sobibor",
+   "at": [
+    23.594,
+    51.447
+   ],
+   "entity": {
+    "name": "Sobibor extermination camp",
+    "wikidata": "Q152658"
+   },
+   "active": false
+  },
+  {
+   "id": "chelmno",
+   "kind": "site",
+   "label": "Chełmno",
+   "at": [
+    18.723,
+    52.154
+   ],
+   "entity": {
+    "name": "Chełmno extermination camp",
+    "wikidata": "Q160152"
+   },
+   "active": false
+  },
+  {
+   "id": "majdanek",
+   "kind": "site",
+   "label": "Majdanek",
+   "at": [
+    22.599,
+    51.223
+   ],
+   "entity": {
+    "name": "Majdanek concentration camp",
+    "wikidata": "Q160135"
+   },
+   "active": false
+  },
+  {
+   "id": "babiyar",
+   "kind": "site",
+   "label": "Babi Yar, 29–30 Sep 1941",
+   "at": [
+    30.449,
+    50.471
+   ],
+   "entity": {
+    "name": "Babi Yar",
+    "wikidata": "Q48766"
+   },
+   "active": false
+  },
+  {
+   "id": "wannsee",
+   "kind": "site",
+   "label": "Wannsee House, 20 Jan 1942",
+   "at": [
+    13.166,
+    52.433
+   ],
+   "entity": {
+    "name": "Wannsee Conference",
+    "wikidata": "Q152120"
+   },
+   "active": false
+  },
+  {
+   "id": "routereich",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Deportations from Berlin to Riga, 1941 (reconstructed)",
+   "line": [
+    [
+     13.384,
+     52.517
+    ],
+    [
+     13.8915,
+     52.5082
+    ],
+    [
+     14.3988,
+     52.4973
+    ],
+    [
+     14.9058,
+     52.4841
+    ],
+    [
+     15.4124,
+     52.4688
+    ],
+    [
+     15.9187,
+     52.4514
+    ],
+    [
+     16.4246,
+     52.4318
+    ],
+    [
+     16.93,
+     52.41
+    ],
+    [
+     17.1663,
+     52.6886
+    ],
+    [
+     17.4056,
+     52.9668
+    ],
+    [
+     17.648,
+     53.2444
+    ],
+    [
+     17.8936,
+     53.5216
+    ],
+    [
+     18.1424,
+     53.7983
+    ],
+    [
+     18.3945,
+     54.0744
+    ],
+    [
+     18.65,
+     54.35
+    ],
+    [
+     19.2296,
+     54.4224
+    ],
+    [
+     19.8112,
+     54.492
+    ],
+    [
+     20.3948,
+     54.5588
+    ],
+    [
+     20.9802,
+     54.6228
+    ],
+    [
+     21.5675,
+     54.684
+    ],
+    [
+     22.1564,
+     54.7423
+    ],
+    [
+     22.7471,
+     54.7977
+    ],
+    [
+     23.3393,
+     54.8503
+    ],
+    [
+     23.933,
+     54.9
+    ],
+    [
+     23.9607,
+     55.2414
+    ],
+    [
+     23.989,
+     55.5827
+    ],
+    [
+     24.0177,
+     55.924
+    ],
+    [
+     24.0469,
+     56.2654
+    ],
+    [
+     24.0767,
+     56.6067
+    ],
+    [
+     24.107,
+     56.948
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routewest",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Deportations from France to Auschwitz, 1942 (reconstructed)",
+   "line": [
+    [
+     2.352,
+     48.857
+    ],
+    [
+     2.8282,
+     48.8968
+    ],
+    [
+     3.3051,
+     48.9346
+    ],
+    [
+     3.7827,
+     48.9705
+    ],
+    [
+     4.2609,
+     49.0043
+    ],
+    [
+     4.7399,
+     49.0362
+    ],
+    [
+     5.2194,
+     49.0661
+    ],
+    [
+     5.6994,
+     49.0941
+    ],
+    [
+     6.18,
+     49.12
+    ],
+    [
+     6.6787,
+     49.2546
+    ],
+    [
+     7.1801,
+     49.387
+    ],
+    [
+     7.6841,
+     49.5173
+    ],
+    [
+     8.1909,
+     49.6453
+    ],
+    [
+     8.7003,
+     49.7711
+    ],
+    [
+     9.2123,
+     49.8947
+    ],
+    [
+     9.7269,
+     50.016
+    ],
+    [
+     10.2441,
+     50.135
+    ],
+    [
+     10.7639,
+     50.2518
+    ],
+    [
+     11.2862,
+     50.3662
+    ],
+    [
+     11.811,
+     50.4782
+    ],
+    [
+     12.3382,
+     50.5879
+    ],
+    [
+     12.8679,
+     50.6951
+    ],
+    [
+     13.4,
+     50.8
+    ],
+    [
+     13.9326,
+     50.7425
+    ],
+    [
+     14.4639,
+     50.6825
+    ],
+    [
+     14.9939,
+     50.6201
+    ],
+    [
+     15.5224,
+     50.5554
+    ],
+    [
+     16.0494,
+     50.4882
+    ],
+    [
+     16.5749,
+     50.4187
+    ],
+    [
+     17.0988,
+     50.3468
+    ],
+    [
+     17.6211,
+     50.2726
+    ],
+    [
+     18.1418,
+     50.1961
+    ],
+    [
+     18.6608,
+     50.1172
+    ],
+    [
+     19.178,
+     50.036
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routegr",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Deportations from Salonica to Auschwitz, 1943 (reconstructed)",
+   "line": [
+    [
+     22.936,
+     40.64
+    ],
+    [
+     22.6398,
+     40.9136
+    ],
+    [
+     22.3411,
+     41.1863
+    ],
+    [
+     22.04,
+     41.4584
+    ],
+    [
+     21.7363,
+     41.7296
+    ],
+    [
+     21.43,
+     42.0
+    ],
+    [
+     21.3266,
+     42.3137
+    ],
+    [
+     21.2221,
+     42.6274
+    ],
+    [
+     21.1166,
+     42.9409
+    ],
+    [
+     21.01,
+     43.2543
+    ],
+    [
+     20.9023,
+     43.5677
+    ],
+    [
+     20.7935,
+     43.8809
+    ],
+    [
+     20.6835,
+     44.1941
+    ],
+    [
+     20.5724,
+     44.5071
+    ],
+    [
+     20.46,
+     44.82
+    ],
+    [
+     20.29,
+     45.1557
+    ],
+    [
+     20.118,
+     45.4911
+    ],
+    [
+     19.9439,
+     45.8263
+    ],
+    [
+     19.7678,
+     46.1612
+    ],
+    [
+     19.5894,
+     46.4958
+    ],
+    [
+     19.4089,
+     46.8302
+    ],
+    [
+     19.2261,
+     47.1642
+    ],
+    [
+     19.041,
+     47.498
+    ],
+    [
+     19.0574,
+     47.8153
+    ],
+    [
+     19.074,
+     48.1325
+    ],
+    [
+     19.0908,
+     48.4498
+    ],
+    [
+     19.1078,
+     48.767
+    ],
+    [
+     19.125,
+     49.0843
+    ],
+    [
+     19.1424,
+     49.4015
+    ],
+    [
+     19.1601,
+     49.7188
+    ],
+    [
+     19.178,
+     50.036
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routehu",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Deportations from Hungary to Auschwitz, 1944 (reconstructed)",
+   "line": [
+    [
+     19.041,
+     47.498
+    ],
+    [
+     19.4035,
+     47.7046
+    ],
+    [
+     19.769,
+     47.9101
+    ],
+    [
+     20.1373,
+     48.1143
+    ],
+    [
+     20.5086,
+     48.3174
+    ],
+    [
+     20.8828,
+     48.5193
+    ],
+    [
+     21.26,
+     48.72
+    ],
+    [
+     20.9207,
+     48.9419
+    ],
+    [
+     20.5783,
+     49.1628
+    ],
+    [
+     20.2329,
+     49.3827
+    ],
+    [
+     19.8844,
+     49.6015
+    ],
+    [
+     19.5328,
+     49.8193
+    ],
+    [
+     19.178,
+     50.036
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routemarch",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Death march from Auschwitz, January 1945 (heading only)",
+   "line": [
+    [
+     19.178,
+     50.036
+    ],
+    [
+     18.6358,
+     50.1058
+    ],
+    [
+     18.092,
+     50.1731
+    ],
+    [
+     17.5467,
+     50.2378
+    ],
+    [
+     17.0,
+     50.3
+    ],
+    [
+     16.5048,
+     50.4532
+    ],
+    [
+     16.0064,
+     50.6043
+    ],
+    [
+     15.5048,
+     50.7532
+    ],
+    [
+     15.0,
+     50.9
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "reich1939",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Germany with annexed Austria, Sudetenland, Bohemia and Moravia (approximate)",
+   "area": [
+    [
+     7.2,
+     53.3
+    ],
+    [
+     8.6,
+     53.9
+    ],
+    [
+     8.9,
+     54.4
+    ],
+    [
+     8.7,
+     54.9
+    ],
+    [
+     9.9,
+     54.8
+    ],
+    [
+     11.0,
+     54.4
+    ],
+    [
+     12.3,
+     54.3
+    ],
+    [
+     13.6,
+     54.6
+    ],
+    [
+     14.2,
+     53.9
+    ],
+    [
+     15.6,
+     54.2
+    ],
+    [
+     17.6,
+     54.7
+    ],
+    [
+     17.3,
+     54.1
+    ],
+    [
+     16.7,
+     53.2
+    ],
+    [
+     15.9,
+     52.6
+    ],
+    [
+     16.3,
+     51.9
+    ],
+    [
+     17.6,
+     51.4
+    ],
+    [
+     18.2,
+     51.0
+    ],
+    [
+     18.8,
+     50.4
+    ],
+    [
+     18.3,
+     49.9
+    ],
+    [
+     18.4,
+     49.4
+    ],
+    [
+     17.6,
+     48.9
+    ],
+    [
+     16.9,
+     48.6
+    ],
+    [
+     17.0,
+     48.0
+    ],
+    [
+     16.5,
+     47.5
+    ],
+    [
+     16.0,
+     46.7
+    ],
+    [
+     15.0,
+     46.6
+    ],
+    [
+     13.7,
+     46.5
+    ],
+    [
+     12.4,
+     46.7
+    ],
+    [
+     11.0,
+     46.8
+    ],
+    [
+     10.4,
+     46.9
+    ],
+    [
+     9.6,
+     47.1
+    ],
+    [
+     9.6,
+     47.5
+    ],
+    [
+     9.0,
+     47.7
+    ],
+    [
+     8.5,
+     47.8
+    ],
+    [
+     7.6,
+     47.6
+    ],
+    [
+     7.6,
+     48.0
+    ],
+    [
+     7.9,
+     48.6
+    ],
+    [
+     8.2,
+     49.0
+    ],
+    [
+     7.0,
+     49.15
+    ],
+    [
+     6.4,
+     49.5
+    ],
+    [
+     6.15,
+     50.1
+    ],
+    [
+     6.2,
+     50.6
+    ],
+    [
+     6.05,
+     50.8
+    ],
+    [
+     6.1,
+     51.2
+    ],
+    [
+     6.05,
+     51.85
+    ],
+    [
+     7.0,
+     52.25
+    ],
+    [
+     7.05,
+     52.6
+    ],
+    [
+     7.2,
+     53.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "reich"
+  },
+  {
+   "id": "ggregion",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "General Government and Wartheland ghetto area (approximate)",
+   "area": [
+    [
+     20.2691,
+     49.7658
+    ],
+    [
+     19.8399,
+     49.7008
+    ],
+    [
+     19.5426,
+     49.8002
+    ],
+    [
+     19.4176,
+     49.9213
+    ],
+    [
+     18.8691,
+     51.8681
+    ],
+    [
+     18.9473,
+     51.9922
+    ],
+    [
+     19.187,
+     52.1249
+    ],
+    [
+     20.7548,
+     52.5772
+    ],
+    [
+     21.1066,
+     52.6038
+    ],
+    [
+     21.4193,
+     52.5027
+    ],
+    [
+     22.9886,
+     51.4972
+    ],
+    [
+     23.106,
+     51.381
+    ],
+    [
+     23.1324,
+     51.1774
+    ],
+    [
+     22.894,
+     50.9533
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "reich"
+  },
+  {
+   "id": "shooting",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Zone of mass shootings, 1941 (approximate)",
+   "area": [
+    [
+     26.5462,
+     47.9335
+    ],
+    [
+     25.9978,
+     47.7518
+    ],
+    [
+     25.4168,
+     47.8792
+    ],
+    [
+     23.3908,
+     49.4936
+    ],
+    [
+     23.2193,
+     49.7099
+    ],
+    [
+     22.9952,
+     54.8896
+    ],
+    [
+     23.1192,
+     56.9707
+    ],
+    [
+     23.4232,
+     57.3396
+    ],
+    [
+     23.9293,
+     57.4789
+    ],
+    [
+     24.495,
+     57.4448
+    ],
+    [
+     24.9309,
+     57.2485
+    ],
+    [
+     28.4201,
+     54.0936
+    ],
+    [
+     29.4923,
+     50.3411
+    ],
+    [
+     29.4856,
+     50.1416
+    ],
+    [
+     29.2699,
+     49.8787
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "reich"
+  }
+ ],
+ "steps": [
+  {
+   "id": "seizure",
+   "title": "Persecution begins in Germany",
+   "time": "1933–1935",
+   "narrative": "In January 1933 Hitler was appointed chancellor, and within months the Nazi regime banned other parties, took over the media and opened a system of camps for political opponents. About 500,000 Jews lived in Germany, less than one percent of the population. They were barred from the civil service and several professions in 1933, and the Nuremberg Laws of 1935 reserved full citizenship for those of \"German or related blood\" and criminalised new marriages between Jews and other Germans. Around 1,500 anti-Jewish laws were issued in all. Dachau, opened in 1933, is shown as one of the earliest camps.",
+   "date": {
+    "year": 1933,
+    "month": 1,
+    "end": {
+     "year": 1935,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     11.0,
+     50.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "the state carrying out the persecution",
+     "show": true
+    },
+    {
+     "name": "Adolf Hitler",
+     "wikidata": "Q352",
+     "role": "chancellor from January 1933"
+    }
+   ],
+   "features": {
+    "berlin": {
+     "active": true
+    },
+    "nuremberg": {
+     "active": true
+    },
+    "dachau": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "kristallnacht",
+   "title": "Annexations and Kristallnacht",
+   "time": "1938–1939",
+   "narrative": "Germany annexed Austria and the Sudetenland in 1938 and Bohemia and Moravia in 1939, and anti-Jewish violence was even worse in the annexed areas. On 9 and 10 November 1938 the regime organised the nationwide pogrom known as Kristallnacht: over 7,500 Jewish shops were looted, more than 1,000 synagogues damaged or destroyed, at least 90 Jews were murdered and as many as 30,000 Jewish men arrested. The aim was still forced emigration; about 130,000 Jews left Germany between 1933 and 1937 and another 120,000 in 1938 and 1939, while almost no country lowered its entry restrictions.",
+   "date": {
+    "year": 1938,
+    "month": 3,
+    "end": {
+     "year": 1939,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     14.0,
+     49.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "annexed Austria, the Sudetenland, Bohemia and Moravia",
+     "show": true
+    },
+    {
+     "name": "Protectorate of Bohemia and Moravia",
+     "wikidata": "Q152750",
+     "role": "created March 1939",
+     "show": true
+    },
+    {
+     "name": "Kristallnacht",
+     "wikidata": "Q36756",
+     "role": "pogrom of 9–10 November 1938"
+    }
+   ],
+   "features": {
+    "vienna": {
+     "active": true
+    },
+    "prague": {
+     "active": true
+    },
+    "reich1939": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "poland",
+   "title": "Invasion of Poland",
+   "time": "September 1939 – 1940",
+   "narrative": "Germany invaded Poland on 1 September 1939. Einsatzgruppen followed the army, and around 50,000 Polish and Polish Jewish leaders and intellectuals were arrested or executed. Germany gained control of 1.7 million Jews in Poland, synagogues were burned, and thousands fled or were expelled into the Soviet zone after the Soviet invasion of 17 September. Forced labour was imposed in October and white armbands in November. The Auschwitz camp was established in 1940 to hold Polish intelligentsia not killed in the purges; plans to concentrate Jews in the Lublin district were abandoned in early 1940.",
+   "positions": {
+    "ez": {
+     "at": [
+      21.0,
+      52.25
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ez",
+     "type": "march",
+     "path": [
+      [
+       13.384,
+       52.517
+      ],
+      [
+       16.93,
+       52.41
+      ],
+      [
+       21.0,
+       52.25
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1939,
+    "month": 9,
+    "end": {
+     "year": 1940,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     19.5,
+     51.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Invasion of Poland",
+     "wikidata": "Q150812",
+     "role": "opening campaign of the war"
+    },
+    {
+     "name": "General Government",
+     "wikidata": "Q156111",
+     "role": "occupation zone created in central Poland",
+     "show": true
+    },
+    {
+     "name": "Einsatzgruppen",
+     "wikidata": "Q152543",
+     "role": "special units following the army"
+    }
+   ],
+   "features": {
+    "auschwitz": {
+     "active": true
+    },
+    "reich1939": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "ghettos",
+   "title": "The first ghettos",
+   "time": "1940 – spring 1941",
+   "narrative": "The first ghettos were set up in the Wartheland and the General Government in 1939 and 1940, at first on the initiative of local German administrators. The Łódź Ghetto dates from February 1940 and the Warsaw Ghetto from October 1940; the largest were closed by fences or walls, many smaller ones were left open. Jewish councils (Judenrat) exercised some authority under German demands, and forced labour provided subsistence to many inhabitants. Deaths mounted: by mid-June 1941 about 30,000 Jews had died, 20,000 of them of starvation in the ghettos.",
+   "positions": {
+    "ez": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1940,
+    "month": 2,
+    "end": {
+     "year": 1941,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     20.5,
+     51.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "General Government",
+     "wikidata": "Q156111",
+     "role": "governed by Hans Frank, who opposed further deportations into it",
+     "show": true
+    },
+    {
+     "name": "Warsaw Ghetto",
+     "wikidata": "Q154607",
+     "role": "largest ghetto, from October 1940"
+    },
+    {
+     "name": "Łódź Ghetto",
+     "wikidata": "Q327895",
+     "role": "from February 1940"
+    }
+   ],
+   "features": {
+    "warsaw": {
+     "active": true
+    },
+    "lodz": {
+     "active": true
+    },
+    "ggregion": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "barbarossa",
+   "title": "Invasion of the Soviet Union and the first shootings",
+   "time": "June – August 1941",
+   "narrative": "Germany and its allies invaded the Soviet Union on 22 June 1941 as a war of extermination. Reorganised Einsatzgruppen were told to shoot Soviet officials and Jewish state and party employees, relying on locals to identify victims; local inhabitants killed as many as 50,000 Jews in pogroms, which German forces tried to incite, although their role in causing the violence is controversial. The first mass killings targeted educated adult men. After visits by Himmler in July and August, women and children were murdered too, and executions in Lithuania peaked at about 40,000 a month in August and September.",
+   "positions": {
+    "ez": {
+     "at": [
+      23.933,
+      54.9
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ez",
+     "type": "march",
+     "path": [
+      [
+       21.0,
+       52.25
+      ],
+      [
+       22.5,
+       53.5
+      ],
+      [
+       23.933,
+       54.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 6,
+    "end": {
+     "year": 1941,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     26.0,
+     53.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Operation Barbarossa",
+     "wikidata": "Q83055",
+     "role": "invasion of 22 June 1941"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "invaded territory",
+     "show": true
+    },
+    {
+     "name": "Heinrich Himmler",
+     "wikidata": "Q43067",
+     "role": "head of the SS, visited the killing zones"
+    },
+    {
+     "name": "Einsatzgruppen",
+     "wikidata": "Q152543",
+     "role": "mobile killing units"
+    }
+   ],
+   "features": {
+    "kaunas": {
+     "active": true
+    },
+    "shooting": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "babiyar",
+   "title": "Mass shootings spread east",
+   "time": "September – December 1941",
+   "narrative": "The killers moved on to the whole Jewish population. Victims were marched a few kilometres from town, made to undress and shot into pits. Around 200 ghettos were set up in the occupied Soviet Union, many lasting only briefly. At Babi Yar, a ravine in Kyiv, some 33,771 Jews were murdered on 29 and 30 September 1941. Himmler mobilised 21 battalions of Order Police because the 3,000 men of the Einsatzgruppen were too few; by the end of 1941 more than 80 percent of Jews in central Ukraine, eastern Belarus, Russia, Latvia and Lithuania had been shot. Executions in Belarus peaked in October and November. Romanian soldiers killed tens of thousands of Jews from Odessa by April 1942.",
+   "positions": {
+    "ez": {
+     "at": [
+      27.562,
+      53.902
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ez",
+     "type": "march",
+     "path": [
+      [
+       23.933,
+       54.9
+      ],
+      [
+       25.28,
+       54.69
+      ],
+      [
+       27.562,
+       53.902
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 9,
+    "end": {
+     "year": 1941,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     27.5,
+     52.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Einsatzgruppen",
+     "wikidata": "Q152543",
+     "role": "supported by Order Police and Wehrmacht units"
+    },
+    {
+     "name": "Schutzstaffel",
+     "wikidata": "Q44687",
+     "role": "organised the killing"
+    }
+   ],
+   "features": {
+    "minsk": {
+     "active": true
+    },
+    "riga": {
+     "active": true
+    },
+    "babiyar": {
+     "active": true
+    },
+    "odessa": {
+     "active": true
+    },
+    "shooting": {
+     "state": "peak",
+     "area": [
+      [
+       31.7759,
+       46.5113
+      ],
+      [
+       31.621,
+       46.1089
+      ],
+      [
+       31.1736,
+       45.8325
+      ],
+      [
+       30.7843,
+       45.7656
+      ],
+      [
+       30.2045,
+       45.8656
+      ],
+      [
+       25.2596,
+       47.733
+      ],
+      [
+       23.0397,
+       49.513
+      ],
+      [
+       22.9149,
+       49.827
+      ],
+      [
+       22.6829,
+       54.9278
+      ],
+      [
+       22.822,
+       57.1136
+      ],
+      [
+       23.3932,
+       57.555
+      ],
+      [
+       24.3809,
+       57.6518
+      ],
+      [
+       25.2078,
+       57.3475
+      ],
+      [
+       28.6445,
+       54.2396
+      ],
+      [
+       31.4701,
+       50.7837
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "deport41",
+   "title": "Deportations to the east and the first gassings",
+   "time": "October – December 1941",
+   "narrative": "In September German Jews were required to wear a yellow star, and in October Hitler decided to deport them eastwards and ban emigration. Between mid-October and the end of 1941, 42,000 Jews from Germany and its annexed territories and 5,000 Romani from Austria were deported to Łódź, Kovno, Riga and Minsk. In late November 5,000 German Jews were shot outside Kovno and another 1,000 near Riga, before Himmler ordered an end to such massacres. Gas vans, developed from those used on psychiatric patients, were first used in November, and Chełmno in the Wartheland began killing in December 1941, the first extermination camp.",
+   "positions": {
+    "ez": {
+     "state": "hidden"
+    },
+    "depreich": {
+     "at": [
+      24.107,
+      56.948
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "depreich",
+     "type": "trade",
+     "path": [
+      [
+       13.384,
+       52.517
+      ],
+      [
+       16.93,
+       52.41
+      ],
+      [
+       18.65,
+       54.35
+      ],
+      [
+       23.933,
+       54.9
+      ],
+      [
+       24.107,
+       56.948
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 10,
+    "end": {
+     "year": 1941,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     19.0,
+     53.5
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "organised the deportations from Berlin",
+     "show": true
+    }
+   ],
+   "features": {
+    "chelmno": {
+     "active": true
+    },
+    "routereich": {
+     "active": true,
+     "line": [
+      [
+       13.384,
+       52.517
+      ],
+      [
+       13.8915,
+       52.5082
+      ],
+      [
+       14.3988,
+       52.4973
+      ],
+      [
+       14.9058,
+       52.4841
+      ],
+      [
+       15.4124,
+       52.4688
+      ],
+      [
+       15.9187,
+       52.4514
+      ],
+      [
+       16.4246,
+       52.4318
+      ],
+      [
+       16.93,
+       52.41
+      ],
+      [
+       17.1663,
+       52.6886
+      ],
+      [
+       17.4056,
+       52.9668
+      ],
+      [
+       17.648,
+       53.2444
+      ],
+      [
+       17.8936,
+       53.5216
+      ],
+      [
+       18.1424,
+       53.7983
+      ],
+      [
+       18.3945,
+       54.0744
+      ],
+      [
+       18.65,
+       54.35
+      ],
+      [
+       19.2296,
+       54.4224
+      ],
+      [
+       19.8112,
+       54.492
+      ],
+      [
+       20.3948,
+       54.5588
+      ],
+      [
+       20.9802,
+       54.6228
+      ],
+      [
+       21.5675,
+       54.684
+      ],
+      [
+       22.1564,
+       54.7423
+      ],
+      [
+       22.7471,
+       54.7977
+      ],
+      [
+       23.3393,
+       54.8503
+      ],
+      [
+       23.933,
+       54.9
+      ],
+      [
+       23.9607,
+       55.2414
+      ],
+      [
+       23.989,
+       55.5827
+      ],
+      [
+       24.0177,
+       55.924
+      ],
+      [
+       24.0469,
+       56.2654
+      ],
+      [
+       24.0767,
+       56.6067
+      ],
+      [
+       24.107,
+       56.948
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "wannsee",
+   "title": "Wannsee Conference",
+   "time": "December 1941 – January 1942",
+   "narrative": "Historians disagree about when the decision to kill all European Jews was taken. Some point to events before December 1941; others see those policies as initiatives by local leaders and place the final decision later. On 12 December 1941 Hitler told Nazi leaders that \"the annihilation of the Jews must be the necessary consequence\" of a world war. Reinhard Heydrich, head of the Reich Main Security Office, convened the Wannsee Conference in the Berlin suburb of Wannsee on 20 January 1942 to coordinate anti-Jewish policy. The year 1942 was the peak of the killing, with over three million Jews murdered in it according to the historian Christian Gerlach.",
+   "positions": {
+    "depreich": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1941,
+    "month": 12,
+    "end": {
+     "year": 1942,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     14.0,
+     52.5
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Reinhard Heydrich",
+     "wikidata": "Q60039",
+     "role": "convened the conference"
+    },
+    {
+     "name": "Wannsee Conference",
+     "wikidata": "Q152120",
+     "role": "20 January 1942"
+    }
+   ],
+   "features": {
+    "shooting": {
+     "active": false
+    },
+    "wannsee": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "reinhard",
+   "title": "Operation Reinhard and the extermination camps",
+   "time": "March – November 1942",
+   "narrative": "Belzec, the first purpose-built camp with stationary gas chambers using carbon monoxide, began killing in March 1942 and Treblinka on 23 July; with Sobibor they were the Operation Reinhard camps, and like Chełmno and Auschwitz they stood on rail lines in remote places. The three camps together needed fewer than 3,000 Jewish prisoners, 1,000 Trawniki men, largely Ukrainian auxiliaries, and very few German guards. The Warsaw Ghetto was cleared between 22 July and 12 September 1942, and about 250,000 of its 350,000 inhabitants were killed at Treblinka. Roughly two million Jews of the General Government were killed from March 1942 to November 1943; about half of all Holocaust victims died by poison gas.",
+   "date": {
+    "year": 1942,
+    "month": 3,
+    "end": {
+     "year": 1942,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     21.5,
+     51.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Trawniki men",
+     "wikidata": "Q12162151",
+     "role": "auxiliary guards and ghetto-clearing units"
+    },
+    {
+     "name": "General Government",
+     "wikidata": "Q156111",
+     "role": "main area of Operation Reinhard",
+     "show": true
+    },
+    {
+     "name": "Auschwitz",
+     "wikidata": "Q7341",
+     "role": "selections began in July 1942"
+    }
+   ],
+   "features": {
+    "treblinka": {
+     "active": true
+    },
+    "belzec": {
+     "active": true
+    },
+    "sobibor": {
+     "active": true
+    },
+    "routereich": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "west42",
+   "title": "Deportations from western and allied Europe",
+   "time": "1942",
+   "narrative": "Deportations from elsewhere in Europe were organised centrally from Berlin but depended on negotiations with allied governments and on popular responses. In 1942 nearly 100,000 Jews were deported from Belgium, France and the Netherlands; the occupiers often relied on local police to make the arrests, which limited the numbers deported. Slovakia was the first ally to hand over its Jews, arresting and deporting about 58,000 to Poland between March and October. From July 1942 transports to Auschwitz were met by selections in which about 20 to 25 percent were chosen for labour; at the other extermination camps nearly everyone was killed on arrival.",
+   "positions": {
+    "depwest": {
+     "at": [
+      19.178,
+      50.036
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "depwest",
+     "type": "trade",
+     "path": [
+      [
+       2.352,
+       48.857
+      ],
+      [
+       6.18,
+       49.12
+      ],
+      [
+       13.4,
+       50.8
+      ],
+      [
+       19.178,
+       50.036
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 3,
+    "end": {
+     "year": 1942,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     12.0,
+     49.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Schutzstaffel",
+     "wikidata": "Q44687",
+     "role": "ran the camps"
+    }
+   ],
+   "features": {
+    "paris": {
+     "active": true
+    },
+    "routewest": {
+     "active": true,
+     "line": [
+      [
+       2.352,
+       48.857
+      ],
+      [
+       2.8282,
+       48.8968
+      ],
+      [
+       3.3051,
+       48.9346
+      ],
+      [
+       3.7827,
+       48.9705
+      ],
+      [
+       4.2609,
+       49.0043
+      ],
+      [
+       4.7399,
+       49.0362
+      ],
+      [
+       5.2194,
+       49.0661
+      ],
+      [
+       5.6994,
+       49.0941
+      ],
+      [
+       6.18,
+       49.12
+      ],
+      [
+       6.6787,
+       49.2546
+      ],
+      [
+       7.1801,
+       49.387
+      ],
+      [
+       7.6841,
+       49.5173
+      ],
+      [
+       8.1909,
+       49.6453
+      ],
+      [
+       8.7003,
+       49.7711
+      ],
+      [
+       9.2123,
+       49.8947
+      ],
+      [
+       9.7269,
+       50.016
+      ],
+      [
+       10.2441,
+       50.135
+      ],
+      [
+       10.7639,
+       50.2518
+      ],
+      [
+       11.2862,
+       50.3662
+      ],
+      [
+       11.811,
+       50.4782
+      ],
+      [
+       12.3382,
+       50.5879
+      ],
+      [
+       12.8679,
+       50.6951
+      ],
+      [
+       13.4,
+       50.8
+      ],
+      [
+       13.9326,
+       50.7425
+      ],
+      [
+       14.4639,
+       50.6825
+      ],
+      [
+       14.9939,
+       50.6201
+      ],
+      [
+       15.5224,
+       50.5554
+      ],
+      [
+       16.0494,
+       50.4882
+      ],
+      [
+       16.5749,
+       50.4187
+      ],
+      [
+       17.0988,
+       50.3468
+      ],
+      [
+       17.6211,
+       50.2726
+      ],
+      [
+       18.1418,
+       50.1961
+      ],
+      [
+       18.6608,
+       50.1172
+      ],
+      [
+       19.178,
+       50.036
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "salonica43",
+   "title": "1943: Salonica, the ghettos' end and resistance",
+   "time": "January – October 1943",
+   "narrative": "In early 1943 45,000 Jews were deported from German-occupied northern Greece, mainly Salonica, to Auschwitz, where nearly all were killed. In March Bulgaria deported some 11,000 Jews from Bulgarian-occupied Greece and Yugoslavia, who were murdered at Treblinka, but it did not allow deportations from its prewar territory. Uprisings in the Warsaw Ghetto, Białystok and Glubokoje needed heavy weapons to suppress, and after Warsaw further ghettos and labour camps were liquidated. Prisoner uprisings closed Treblinka and Sobibor early; with Belzec they were destroyed. After Italy changed sides, Germany deported several thousand Jews from Italy and former Italian zones with limited success, and most Danish Jews escaped to Sweden.",
+   "positions": {
+    "depwest": {
+     "state": "hidden"
+    },
+    "depgr": {
+     "at": [
+      19.178,
+      50.036
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "depgr",
+     "type": "trade",
+     "path": [
+      [
+       22.936,
+       40.64
+      ],
+      [
+       21.43,
+       42.0
+      ],
+      [
+       20.46,
+       44.82
+      ],
+      [
+       19.041,
+       47.498
+      ],
+      [
+       19.178,
+       50.036
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "month": 1,
+    "end": {
+     "year": 1943,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     20.5,
+     46.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "occupying northern Greece and, from September, Italy",
+     "show": true
+    }
+   ],
+   "features": {
+    "warsaw": {
+     "state": "destroyed"
+    },
+    "salonica": {
+     "active": true
+    },
+    "routewest": {
+     "active": false
+    },
+    "routegr": {
+     "active": true,
+     "line": [
+      [
+       22.936,
+       40.64
+      ],
+      [
+       22.6398,
+       40.9136
+      ],
+      [
+       22.3411,
+       41.1863
+      ],
+      [
+       22.04,
+       41.4584
+      ],
+      [
+       21.7363,
+       41.7296
+      ],
+      [
+       21.43,
+       42.0
+      ],
+      [
+       21.3266,
+       42.3137
+      ],
+      [
+       21.2221,
+       42.6274
+      ],
+      [
+       21.1166,
+       42.9409
+      ],
+      [
+       21.01,
+       43.2543
+      ],
+      [
+       20.9023,
+       43.5677
+      ],
+      [
+       20.7935,
+       43.8809
+      ],
+      [
+       20.6835,
+       44.1941
+      ],
+      [
+       20.5724,
+       44.5071
+      ],
+      [
+       20.46,
+       44.82
+      ],
+      [
+       20.29,
+       45.1557
+      ],
+      [
+       20.118,
+       45.4911
+      ],
+      [
+       19.9439,
+       45.8263
+      ],
+      [
+       19.7678,
+       46.1612
+      ],
+      [
+       19.5894,
+       46.4958
+      ],
+      [
+       19.4089,
+       46.8302
+      ],
+      [
+       19.2261,
+       47.1642
+      ],
+      [
+       19.041,
+       47.498
+      ],
+      [
+       19.0574,
+       47.8153
+      ],
+      [
+       19.074,
+       48.1325
+      ],
+      [
+       19.0908,
+       48.4498
+      ],
+      [
+       19.1078,
+       48.767
+      ],
+      [
+       19.125,
+       49.0843
+      ],
+      [
+       19.1424,
+       49.4015
+      ],
+      [
+       19.1601,
+       49.7188
+      ],
+      [
+       19.178,
+       50.036
+      ]
+     ]
+    },
+    "treblinka": {
+     "state": "abandoned"
+    },
+    "belzec": {
+     "state": "abandoned"
+    },
+    "sobibor": {
+     "state": "abandoned"
+    }
+   }
+  },
+  {
+   "id": "majdanek",
+   "title": "Operation Harvest Festival",
+   "time": "3–4 November 1943",
+   "narrative": "On 3 November 1943 around 18,400 Jews were murdered at Majdanek over nine hours, the largest number killed in a death camp in one day. It was part of Operation Harvest Festival: after a series of Jewish uprisings in ghettos and extermination camps, Himmler ordered the murder of the remaining Jewish forced labourers in the Lublin District, and up to 43,000 were shot at Majdanek, Trawniki and Poniatowa on 3 and 4 November. Majdanek, at Lublin, was liberated by Soviet forces in July 1944.",
+   "positions": {
+    "depgr": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1943,
+    "month": 11,
+    "end": {
+     "year": 1943,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     22.0,
+     51.3
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "General Government",
+     "wikidata": "Q156111",
+     "role": "its Lublin District, where the remaining Jewish forced labourers were shot",
+     "show": true
+    }
+   ],
+   "features": {
+    "routegr": {
+     "active": false
+    },
+    "majdanek": {
+     "active": true,
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "hungary",
+   "title": "Deportation of the Hungarian Jews",
+   "time": "March – July 1944",
+   "narrative": "The largest murder action after 1942 was against the Hungarian Jews. After the German occupation in March 1944, the Hungarian government cooperated closely, and between March and 9 July 1944 some 434,000 to 437,000 of 825,000 Hungarian Jews were deported by train, mostly to Auschwitz, where the great majority were murdered at once. The expropriated property served Hungarian economic goals. Those selected for labour were put to work, partly in aircraft production. About 255,000 Hungarian Jews, 29.6 percent, are estimated to have survived the war.",
+   "positions": {
+    "dephu": {
+     "at": [
+      19.178,
+      50.036
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "dephu",
+     "type": "trade",
+     "path": [
+      [
+       19.041,
+       47.498
+      ],
+      [
+       21.26,
+       48.72
+      ],
+      [
+       19.178,
+       50.036
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 3,
+    "end": {
+     "year": 1944,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     20.0,
+     48.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Auschwitz",
+     "wikidata": "Q7341",
+     "role": "destination of most transports",
+     "show": false
+    }
+   ],
+   "features": {
+    "budapest": {
+     "active": true
+    },
+    "ggregion": {
+     "active": false
+    },
+    "routehu": {
+     "active": true,
+     "line": [
+      [
+       19.041,
+       47.498
+      ],
+      [
+       19.4035,
+       47.7046
+      ],
+      [
+       19.769,
+       47.9101
+      ],
+      [
+       20.1373,
+       48.1143
+      ],
+      [
+       20.5086,
+       48.3174
+      ],
+      [
+       20.8828,
+       48.5193
+      ],
+      [
+       21.26,
+       48.72
+      ],
+      [
+       20.9207,
+       48.9419
+      ],
+      [
+       20.5783,
+       49.1628
+      ],
+      [
+       20.2329,
+       49.3827
+      ],
+      [
+       19.8844,
+       49.6015
+      ],
+      [
+       19.5328,
+       49.8193
+      ],
+      [
+       19.178,
+       50.036
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "marches",
+   "title": "Evacuations and death marches",
+   "time": "July 1944 – January 1945",
+   "narrative": "Soviet forces liberated Majdanek in July 1944. Himmler then ordered all concentration camp prisoners to be evacuated into the Reich, to deny the Allies witnesses, to keep forced labour and, he hoped, to hold hostages. At first prisoners went by train, and as the front neared they were driven on foot; those who could not keep up were shot. The last mass gassing at Auschwitz took place in November 1944, and in January most of the remaining 67,000 prisoners were sent westwards on a death march. Although there was no systematic killing of Jews on the marches, around 70,000 to 100,000 Jews died in the last months of the war.",
+   "positions": {
+    "dephu": {
+     "state": "hidden"
+    },
+    "march": {
+     "at": [
+      15.0,
+      50.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "march",
+     "type": "march",
+     "path": [
+      [
+       19.178,
+       50.036
+      ],
+      [
+       17.0,
+       50.3
+      ],
+      [
+       15.0,
+       50.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 7,
+    "end": {
+     "year": 1945,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     17.5,
+     50.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Heinrich Himmler",
+     "wikidata": "Q43067",
+     "role": "ordered the evacuation"
+    },
+    {
+     "name": "Auschwitz",
+     "wikidata": "Q7341",
+     "role": "evacuated from mid-1944"
+    }
+   ],
+   "features": {
+    "routehu": {
+     "active": false
+    },
+    "routemarch": {
+     "active": true,
+     "line": [
+      [
+       19.178,
+       50.036
+      ],
+      [
+       18.6358,
+       50.1058
+      ],
+      [
+       18.092,
+       50.1731
+      ],
+      [
+       17.5467,
+       50.2378
+      ],
+      [
+       17.0,
+       50.3
+      ],
+      [
+       16.5048,
+       50.4532
+      ],
+      [
+       16.0064,
+       50.6043
+      ],
+      [
+       15.5048,
+       50.7532
+      ],
+      [
+       15.0,
+       50.9
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "liberation",
+   "title": "Liberation",
+   "time": "January – May 1945",
+   "narrative": "Soviet troops reached Auschwitz on 27 January 1945 and found a few thousand inmates still in the camp. In January more than 700,000 people were held in the camp system, of whom as many as a third died before the end of the war. Camps inside Germany, to which marching prisoners had been driven, were liberated during the Western Allied invasion; Dachau's main camp, opened in 1933, was liberated by U.S. forces on 29 April. The liberators found corpses that had to be bulldozed into mass graves. Germany's surrender ended the war in Europe in May 1945.",
+   "positions": {
+    "march": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1945,
+    "month": 1,
+    "end": {
+     "year": 1945,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     15.0,
+     50.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "collapsed in May 1945",
+     "show": true
+    },
+    {
+     "name": "World War II",
+     "wikidata": "Q362",
+     "role": "the wider war"
+    }
+   ],
+   "features": {
+    "auschwitz": {
+     "state": "recovered"
+    },
+    "dachau": {
+     "state": "recovered"
+    },
+    "routemarch": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "reckoning",
+   "title": "Counting the dead and the trials",
+   "time": "1945–1946",
+   "narrative": "Around six million Jews were killed, a conservative estimate being 5.7 million; about half were from Poland and 2.6 million came from within the 1941 Soviet borders. Around 1.3 million Jews who had lived under Nazi rule or in Germany's allied states survived. Non-Jewish civilian and prisoner victims are estimated by Gerlach at 6 to 8 million and by Gilbert at more than 10 million. In 1945 and 1946 the International Military Tribunal tried 23 Nazi leaders. Of 106,000 people investigated in Germany, only 6,500 were sentenced, according to Willi Dressen. Eichmann was tried in Israel in 1961; Holocaust memory, long confined largely to survivors, peaked in the 1990s.",
+   "date": {
+    "year": 1945,
+    "month": 5,
+    "end": {
+     "year": 1946,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     18.0,
+     50.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Auschwitz",
+     "wikidata": "Q7341",
+     "role": "symbol of the genocide"
+    }
+   ],
+   "features": {
+    "nuremberg": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  }
+ ]
+}

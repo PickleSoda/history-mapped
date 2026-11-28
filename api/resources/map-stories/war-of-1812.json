@@ -1,0 +1,3526 @@
+{
+ "schema": 3,
+ "slug": "war-of-1812",
+ "kind": "war",
+ "entity": {
+  "name": "War of 1812",
+  "wikidata": "Q26013"
+ },
+ "title": "The War of 1812, 1812–1815",
+ "date_label": "1812–1815",
+ "year": 1812,
+ "period": {
+  "start": {
+   "year": 1812,
+   "month": 6
+  },
+  "end": {
+   "year": 1815,
+   "month": 2
+  }
+ },
+ "camera": {
+  "center": [
+   -78.0,
+   41.0
+  ],
+  "zoom": 4.0
+ },
+ "intro": "The United States declared war on Britain on 18 June 1812, angered by trade restrictions in the Napoleonic Wars and by the impressment of sailors. The war was fought on the Great Lakes, the Niagara and Detroit frontiers, the Chesapeake, the Gulf coast and the Atlantic. Britain, busy in Europe, mostly stood on the defensive until Napoleon fell, while American invasions of Canada failed and the Royal Navy blockaded the coast. Indigenous nations fought on both sides; those allied to Britain, led in the Northwest by Tecumseh, were resisting American expansion. This replay follows Detroit, Lake Erie, Niagara, the Creek War, the burning of Washington, Baltimore and New Orleans, to the peace of Ghent.",
+ "outcome": "Inconclusive: the Treaty of Ghent restored the pre-war boundary with British North America, and neither side took territory from the other. The United States kept the Old Northwest, while the Indigenous nations allied to Britain lost their cause and much of their land.",
+ "uncertainty": "All marches and sailing lines are reconstructions, as are the Michigan, Niagara and Upper Creek regions. Fort Mims, Frenchtown and the Constitution-Guerriere position are conjectural; the Wikidata point for the frigate action is a rough estimate. Casualty and strength figures differ between sources: British regulars in North America in 1812 are given as 6,034 in Canada or 9,777 in regular units and fencibles, and frigates lost as three on each side or eight American and six British. Britain did not return escaped slaves as the Treaty of Ghent required and later paid compensation; estimates of their number run from at least 3,000 to about 4,000.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "United States",
+   "style": "dot"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "British and allies",
+   "style": "dot"
+  },
+  {
+   "swatch": "#475569",
+   "label": "March or voyage (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#f59e0b",
+   "label": "Front or occupied area",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "War of 1812 — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/War_of_1812",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Detroit — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Detroit",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of New Orleans — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_New_Orleans",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "us",
+   "name": "United States and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   }
+  },
+  {
+   "id": "uk",
+   "name": "Britain, Canadas and Indigenous allies",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "United Kingdom of Great Britain and Ireland",
+    "wikidata": "Q174193"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "hull",
+   "side": "us",
+   "kind": "army",
+   "label": "Hull's army of the Northwest"
+  },
+  {
+   "id": "brock",
+   "side": "uk",
+   "kind": "army",
+   "label": "Brock's force"
+  },
+  {
+   "id": "constitution",
+   "side": "us",
+   "kind": "ship",
+   "label": "USS Constitution"
+  },
+  {
+   "id": "us-niagara",
+   "side": "us",
+   "kind": "army",
+   "label": "American Niagara army"
+  },
+  {
+   "id": "uk-niagara",
+   "side": "uk",
+   "kind": "army",
+   "label": "British Niagara army"
+  },
+  {
+   "id": "harrison",
+   "side": "us",
+   "kind": "army",
+   "label": "Harrison's army"
+  },
+  {
+   "id": "procter",
+   "side": "uk",
+   "kind": "army",
+   "label": "Procter and Tecumseh"
+  },
+  {
+   "id": "jackson",
+   "side": "us",
+   "kind": "army",
+   "label": "Jackson's army"
+  },
+  {
+   "id": "perry",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Perry's squadron"
+  },
+  {
+   "id": "uk-fleet",
+   "side": "uk",
+   "kind": "fleet",
+   "label": "Cochrane's fleet"
+  },
+  {
+   "id": "ross",
+   "side": "uk",
+   "kind": "army",
+   "label": "Ross's troops"
+  },
+  {
+   "id": "us-chesapeake",
+   "side": "us",
+   "kind": "army",
+   "label": "Maryland defenders"
+  },
+  {
+   "id": "prevost",
+   "side": "uk",
+   "kind": "army",
+   "label": "Prevost's army"
+  },
+  {
+   "id": "macomb",
+   "side": "us",
+   "kind": "army",
+   "label": "Macomb's garrison"
+  },
+  {
+   "id": "uk-gulf",
+   "side": "uk",
+   "kind": "fleet",
+   "label": "British Gulf squadron"
+  },
+  {
+   "id": "pakenham",
+   "side": "uk",
+   "kind": "army",
+   "label": "Pakenham's army"
+  }
+ ],
+ "features": [
+  {
+   "id": "washington",
+   "kind": "city",
+   "label": "Washington",
+   "at": [
+    -77.04,
+    38.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Washington, D.C.",
+    "wikidata": "Q61"
+   }
+  },
+  {
+   "id": "detroit",
+   "kind": "city",
+   "label": "Detroit",
+   "at": [
+    -83.0487,
+    42.3301
+   ],
+   "active": false,
+   "entity": {
+    "name": "Detroit",
+    "wikidata": "Q12439"
+   }
+  },
+  {
+   "id": "toronto",
+   "kind": "city",
+   "label": "York (Toronto)",
+   "at": [
+    -79.38,
+    43.65
+   ],
+   "active": false,
+   "entity": {
+    "name": "Toronto",
+    "wikidata": "Q172"
+   }
+  },
+  {
+   "id": "baltimore",
+   "kind": "port",
+   "label": "Baltimore",
+   "at": [
+    -76.61,
+    39.29
+   ],
+   "active": false,
+   "entity": {
+    "name": "Baltimore",
+    "wikidata": "Q5092"
+   }
+  },
+  {
+   "id": "neworleans",
+   "kind": "port",
+   "label": "New Orleans",
+   "at": [
+    -90.07,
+    29.95
+   ],
+   "active": false,
+   "entity": {
+    "name": "New Orleans",
+    "wikidata": "Q34404"
+   }
+  },
+  {
+   "id": "boston",
+   "kind": "port",
+   "label": "Boston",
+   "at": [
+    -71.06,
+    42.36
+   ],
+   "active": false,
+   "entity": {
+    "name": "Boston"
+   }
+  },
+  {
+   "id": "bermuda",
+   "kind": "port",
+   "label": "Bermuda",
+   "at": [
+    -64.78,
+    32.3
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bermuda"
+   }
+  },
+  {
+   "id": "ghent",
+   "kind": "city",
+   "label": "Ghent",
+   "at": [
+    3.72,
+    51.05
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ghent"
+   }
+  },
+  {
+   "id": "chicago",
+   "kind": "city",
+   "label": "Fort Dearborn",
+   "at": [
+    -87.63,
+    41.88
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Dearborn"
+   }
+  },
+  {
+   "id": "fort-meigs",
+   "kind": "city",
+   "label": "Fort Meigs",
+   "at": [
+    -83.65,
+    41.55
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Meigs"
+   }
+  },
+  {
+   "id": "pensacola",
+   "kind": "port",
+   "label": "Pensacola",
+   "at": [
+    -87.21,
+    30.42
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pensacola"
+   }
+  },
+  {
+   "id": "fort-george",
+   "kind": "city",
+   "label": "Fort George",
+   "at": [
+    -79.0611,
+    43.2508
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort George"
+   }
+  },
+  {
+   "id": "detroit-battle",
+   "kind": "site",
+   "label": "Siege of Detroit, 1812",
+   "at": [
+    -83.0487,
+    42.3301
+   ],
+   "entity": {
+    "name": "Battle of Detroit",
+    "wikidata": "Q2888469"
+   },
+   "active": false
+  },
+  {
+   "id": "queenston-battle",
+   "kind": "site",
+   "label": "Queenston Heights, 1812",
+   "at": [
+    -79.0506,
+    43.1619
+   ],
+   "entity": {
+    "name": "Battle of Queenston Heights",
+    "wikidata": "Q200682"
+   },
+   "active": false
+  },
+  {
+   "id": "constitution-site",
+   "kind": "site",
+   "label": "Constitution v. Guerriere, 1812",
+   "at": [
+    -55.55,
+    41.7
+   ],
+   "entity": {
+    "name": "USS Constitution vs HMS Guerriere",
+    "wikidata": "Q7868544"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "frenchtown",
+   "kind": "site",
+   "label": "Frenchtown, 1813",
+   "at": [
+    -83.4,
+    41.92
+   ],
+   "entity": {
+    "name": "Battle of Frenchtown"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "stoney",
+   "kind": "site",
+   "label": "Stoney Creek, 1813",
+   "at": [
+    -79.7642,
+    43.2183
+   ],
+   "entity": {
+    "name": "Battle of Stoney Creek",
+    "wikidata": "Q177470"
+   },
+   "active": false
+  },
+  {
+   "id": "fort-mims",
+   "kind": "site",
+   "label": "Fort Mims, 1813",
+   "at": [
+    -87.83,
+    31.18
+   ],
+   "entity": {
+    "name": "Fort Mims"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "horseshoe",
+   "kind": "site",
+   "label": "Horseshoe Bend, 1814",
+   "at": [
+    -85.7353,
+    32.9822
+   ],
+   "entity": {
+    "name": "Battle of Horseshoe Bend",
+    "wikidata": "Q1785910"
+   },
+   "active": false
+  },
+  {
+   "id": "lake-erie-site",
+   "kind": "site",
+   "label": "Lake Erie, 1813",
+   "at": [
+    -82.825,
+    41.6622
+   ],
+   "entity": {
+    "name": "Battle of Lake Erie",
+    "wikidata": "Q990715"
+   },
+   "active": false
+  },
+  {
+   "id": "thames",
+   "kind": "site",
+   "label": "The Thames, 1813",
+   "at": [
+    -81.9314,
+    42.5625
+   ],
+   "entity": {
+    "name": "Battle of the Thames",
+    "wikidata": "Q645288"
+   },
+   "active": false
+  },
+  {
+   "id": "tecumseh-note",
+   "kind": "site",
+   "label": "Tecumseh killed",
+   "at": [
+    -81.84593,
+    42.616459
+   ],
+   "entity": {
+    "name": "Tecumseh"
+   },
+   "active": false
+  },
+  {
+   "id": "chippawa",
+   "kind": "site",
+   "label": "Chippawa, 1814",
+   "at": [
+    -79.0247,
+    43.0522
+   ],
+   "entity": {
+    "name": "Battle of Chippawa",
+    "wikidata": "Q1793109"
+   },
+   "active": false
+  },
+  {
+   "id": "lundy",
+   "kind": "site",
+   "label": "Lundy's Lane, 1814",
+   "at": [
+    -79.0955,
+    43.0891
+   ],
+   "entity": {
+    "name": "Battle of Lundy's Lane",
+    "wikidata": "Q364322"
+   },
+   "active": false
+  },
+  {
+   "id": "fort-erie",
+   "kind": "site",
+   "label": "Fort Erie, 1814",
+   "at": [
+    -78.924,
+    42.8934
+   ],
+   "entity": {
+    "name": "Siege of Fort Erie",
+    "wikidata": "Q7510006"
+   },
+   "active": false
+  },
+  {
+   "id": "bladensburg",
+   "kind": "site",
+   "label": "Bladensburg, 1814",
+   "at": [
+    -76.9375,
+    38.9367
+   ],
+   "entity": {
+    "name": "Battle of Bladensburg",
+    "wikidata": "Q1432141"
+   },
+   "active": false
+  },
+  {
+   "id": "plattsburgh",
+   "kind": "site",
+   "label": "Plattsburgh, 1814",
+   "at": [
+    -73.3756,
+    44.6804
+   ],
+   "entity": {
+    "name": "Battle of Plattsburgh",
+    "wikidata": "Q2237111"
+   },
+   "active": false
+  },
+  {
+   "id": "fort-mchenry",
+   "kind": "site",
+   "label": "Fort McHenry, 1814",
+   "at": [
+    -76.58,
+    39.2633
+   ],
+   "entity": {
+    "name": "Fort McHenry",
+    "wikidata": "Q1438634"
+   },
+   "active": false
+  },
+  {
+   "id": "fort-bowyer",
+   "kind": "site",
+   "label": "Fort Bowyer, 1814",
+   "at": [
+    -88.0231,
+    30.2281
+   ],
+   "entity": {
+    "name": "Fort Bowyer",
+    "wikidata": "Q5470844"
+   },
+   "active": false
+  },
+  {
+   "id": "lake-borgne",
+   "kind": "site",
+   "label": "Lake Borgne, 1814",
+   "at": [
+    -89.4372,
+    30.1644
+   ],
+   "entity": {
+    "name": "Battle of Lake Borgne",
+    "wikidata": "Q2890908"
+   },
+   "active": false
+  },
+  {
+   "id": "chalmette",
+   "kind": "site",
+   "label": "New Orleans (Chalmette), 1815",
+   "at": [
+    -89.9908,
+    29.9425
+   ],
+   "entity": {
+    "name": "Battle of New Orleans",
+    "wikidata": "Q41894"
+   },
+   "active": false
+  },
+  {
+   "id": "brock-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Brock's march to Detroit and Niagara",
+   "line": [
+    [
+     -79.38,
+     43.65
+    ],
+    [
+     -79.7929,
+     43.2207
+    ],
+    [
+     -80.2,
+     42.79
+    ],
+    [
+     -81.1042,
+     42.4985
+    ],
+    [
+     -82.0,
+     42.2
+    ],
+    [
+     -83.1,
+     42.1
+    ],
+    [
+     -83.04,
+     42.31
+    ],
+    [
+     -82.0,
+     42.2
+    ],
+    [
+     -81.1042,
+     42.4985
+    ],
+    [
+     -80.2,
+     42.79
+    ],
+    [
+     -79.627,
+     42.9774
+    ],
+    [
+     -79.0506,
+     43.1619
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "harrison-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Harrison's advance to the Thames",
+   "line": [
+    [
+     -83.65,
+     41.55
+    ],
+    [
+     -83.3762,
+     41.8253
+    ],
+    [
+     -83.1,
+     42.1
+    ],
+    [
+     -82.7511,
+     42.3005
+    ],
+    [
+     -82.4,
+     42.5
+    ],
+    [
+     -81.9314,
+     42.5625
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "jackson-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Jackson's road to Horseshoe Bend and New Orleans",
+   "line": [
+    [
+     -86.78,
+     36.16
+    ],
+    [
+     -86.6585,
+     35.8202
+    ],
+    [
+     -86.538,
+     35.4802
+    ],
+    [
+     -86.4185,
+     35.1402
+    ],
+    [
+     -86.3,
+     34.8
+    ],
+    [
+     -86.2328,
+     34.4667
+    ],
+    [
+     -86.1661,
+     34.1334
+    ],
+    [
+     -86.1,
+     33.8
+    ],
+    [
+     -85.9777,
+     33.5275
+    ],
+    [
+     -85.8561,
+     33.2549
+    ],
+    [
+     -85.7353,
+     32.9822
+    ],
+    [
+     -85.9242,
+     32.6629
+    ],
+    [
+     -86.1117,
+     32.3433
+    ],
+    [
+     -86.2979,
+     32.0234
+    ],
+    [
+     -86.4828,
+     31.7032
+    ],
+    [
+     -86.6665,
+     31.3828
+    ],
+    [
+     -86.8489,
+     31.0621
+    ],
+    [
+     -87.03,
+     30.7412
+    ],
+    [
+     -87.21,
+     30.42
+    ],
+    [
+     -87.4862,
+     30.5106
+    ],
+    [
+     -87.7628,
+     30.6006
+    ],
+    [
+     -88.04,
+     30.69
+    ],
+    [
+     -88.3434,
+     30.5985
+    ],
+    [
+     -88.6462,
+     30.5064
+    ],
+    [
+     -88.9484,
+     30.4135
+    ],
+    [
+     -89.25,
+     30.32
+    ],
+    [
+     -89.524,
+     30.1972
+    ],
+    [
+     -89.7973,
+     30.0739
+    ],
+    [
+     -90.07,
+     29.95
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "chesapeake-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "British voyage and march on Washington",
+   "line": [
+    [
+     -64.78,
+     32.3
+    ],
+    [
+     -65.6624,
+     32.5975
+    ],
+    [
+     -66.5505,
+     32.8888
+    ],
+    [
+     -67.4445,
+     33.1738
+    ],
+    [
+     -68.3442,
+     33.4523
+    ],
+    [
+     -69.2497,
+     33.7243
+    ],
+    [
+     -70.1609,
+     33.9897
+    ],
+    [
+     -71.0776,
+     34.2483
+    ],
+    [
+     -72.0,
+     34.5
+    ],
+    [
+     -72.7805,
+     35.0004
+    ],
+    [
+     -73.5706,
+     35.4958
+    ],
+    [
+     -74.3704,
+     35.986
+    ],
+    [
+     -75.1801,
+     36.4708
+    ],
+    [
+     -76.0,
+     36.95
+    ],
+    [
+     -76.149,
+     37.4251
+    ],
+    [
+     -76.3,
+     37.9
+    ],
+    [
+     -76.68,
+     38.52
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "michigan",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Michigan Territory held by Britain",
+   "area": [
+    [
+     -83.3906,
+     41.9342
+    ],
+    [
+     -83.4064,
+     41.925
+    ],
+    [
+     -83.4265,
+     41.9235
+    ],
+    [
+     -83.4391,
+     41.9271
+    ],
+    [
+     -83.4526,
+     41.9382
+    ],
+    [
+     -83.7828,
+     42.4381
+    ],
+    [
+     -83.7862,
+     42.4538
+    ],
+    [
+     -83.7813,
+     42.4639
+    ],
+    [
+     -83.7652,
+     42.4746
+    ],
+    [
+     -83.315,
+     42.6246
+    ],
+    [
+     -83.2937,
+     42.6266
+    ],
+    [
+     -83.2698,
+     42.6153
+    ],
+    [
+     -83.0186,
+     42.3453
+    ],
+    [
+     -83.0122,
+     42.3297
+    ],
+    [
+     -83.0192,
+     42.3142
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "uk"
+  },
+  {
+   "id": "niagara-front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Niagara front",
+   "area": [
+    [
+     -78.8786,
+     43.1726
+    ],
+    [
+     -78.9188,
+     43.0807
+    ],
+    [
+     -79.0361,
+     43.0364
+    ],
+    [
+     -79.7821,
+     43.0931
+    ],
+    [
+     -79.855,
+     43.1112
+    ],
+    [
+     -79.9934,
+     43.2097
+    ],
+    [
+     -80.0192,
+     43.3063
+    ],
+    [
+     -79.9689,
+     43.3715
+    ],
+    [
+     -79.8767,
+     43.4044
+    ],
+    [
+     -79.0166,
+     43.3725
+    ],
+    [
+     -78.9088,
+     43.3104
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "creek-country",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Upper Creek country",
+   "area": [
+    [
+     -86.8359,
+     32.5357
+    ],
+    [
+     -87.0213,
+     32.5503
+    ],
+    [
+     -87.1659,
+     32.6492
+    ],
+    [
+     -87.4975,
+     33.2951
+    ],
+    [
+     -87.4961,
+     33.5085
+    ],
+    [
+     -87.3682,
+     33.6305
+    ],
+    [
+     -86.3665,
+     34.1318
+    ],
+    [
+     -86.1932,
+     34.1697
+    ],
+    [
+     -86.0755,
+     34.1493
+    ],
+    [
+     -85.905,
+     34.0137
+    ],
+    [
+     -85.4074,
+     33.1125
+    ],
+    [
+     -85.4008,
+     32.9011
+    ],
+    [
+     -85.5207,
+     32.7761
+    ],
+    [
+     -85.6393,
+     32.7351
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "declaration",
+   "title": "A war nobody was ready for",
+   "time": "June 1812",
+   "narrative": "Congress voted for war on strict party lines, and Madison signed the declaration on 18 June 1812. The United States objected to British limits on its trade with Napoleonic France and to the Royal Navy's impressment of sailors from American ships. Britain was absorbed in the Napoleonic Wars, with most of its army in Spain, and officially had 6,034 regulars in Canada. The American army counted fewer than 12,000 men, and its militia often refused to cross the border. Madison hoped that seizing Canada would force a settlement. The first blow fell on the Detroit River.",
+   "positions": {
+    "hull": {
+     "at": [
+      -83.0487,
+      42.3301
+     ]
+    },
+    "brock": {
+     "at": [
+      -79.38,
+      43.65
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -77.386673,
+      38.540272
+     ],
+     "text": "War declared 18 June 1812",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 6,
+    "end": {
+     "year": 1812,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -78.0,
+     42.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "declared war",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "at war with France too",
+     "show": true
+    },
+    {
+     "name": "The Canadas",
+     "wikidata": "Q7721124",
+     "role": "the invaded colonies",
+     "show": true
+    },
+    {
+     "name": "James Madison",
+     "wikidata": "Q11813",
+     "role": "US president"
+    },
+    {
+     "name": "Napoleonic Wars",
+     "wikidata": "Q78994",
+     "role": "the wider war"
+    }
+   ],
+   "features": {
+    "washington": {
+     "active": true
+    },
+    "detroit": {
+     "active": true
+    },
+    "toronto": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "detroit",
+   "title": "Detroit surrenders to a bluff",
+   "time": "July–August 1812",
+   "narrative": "William Hull crossed the Detroit River to Sandwich on 12 July and issued a proclamation that stiffened Canadian resistance. After a Shawnee ambush on troops sent to support his supply convoy he went back to the American side on 7 August. Isaac Brock hurried west to Amherstburg and, with Tecumseh's warriors, bluffed Hull, whose army in fact outnumbered theirs but who feared a massacre and lacked powder. Detroit and the Michigan Territory fell on 16 August. Fort Dearborn at Chicago was evacuated and its column destroyed on 15 August.",
+   "positions": {
+    "brock": {
+     "at": [
+      -83.04,
+      42.31
+     ]
+    },
+    "hull": {
+     "state": "captured",
+     "by": "uk"
+    }
+   },
+   "moves": [
+    {
+     "unit": "brock",
+     "type": "sail",
+     "path": [
+      [
+       -79.38,
+       43.65
+      ],
+      [
+       -80.2,
+       42.79
+      ],
+      [
+       -82.0,
+       42.2
+      ],
+      [
+       -83.1,
+       42.1
+      ],
+      [
+       -83.04,
+       42.31
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 7,
+    "end": {
+     "year": 1812,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -82.0,
+     42.4
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Detroit",
+     "wikidata": "Q2888469",
+     "role": "surrender, 16 August",
+     "show": false
+    },
+    {
+     "name": "Isaac Brock",
+     "wikidata": "Q2566",
+     "role": "British commander"
+    },
+    {
+     "name": "William Hull",
+     "wikidata": "Q881002",
+     "role": "US commander"
+    },
+    {
+     "name": "Tecumseh",
+     "wikidata": "Q257808",
+     "role": "Shawnee ally of Britain"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "brock-route": {
+     "active": true,
+     "line": [
+      [
+       -79.38,
+       43.65
+      ],
+      [
+       -79.6559,
+       43.364
+      ],
+      [
+       -79.9292,
+       43.0773
+      ],
+      [
+       -80.2,
+       42.79
+      ],
+      [
+       -80.5627,
+       42.6743
+      ],
+      [
+       -80.9241,
+       42.5574
+      ],
+      [
+       -81.2841,
+       42.4394
+      ],
+      [
+       -81.6427,
+       42.3202
+      ],
+      [
+       -82.0,
+       42.2
+      ],
+      [
+       -82.3671,
+       42.1678
+      ],
+      [
+       -82.7337,
+       42.1345
+      ],
+      [
+       -83.1,
+       42.1
+      ],
+      [
+       -83.04,
+       42.31
+      ]
+     ]
+    },
+    "detroit": {
+     "state": "captured",
+     "by": "uk"
+    },
+    "detroit-battle": {
+     "active": true
+    },
+    "chicago": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "michigan": {
+     "active": true,
+     "area": [
+      [
+       -83.3906,
+       41.9342
+      ],
+      [
+       -83.4064,
+       41.925
+      ],
+      [
+       -83.4265,
+       41.9235
+      ],
+      [
+       -83.4391,
+       41.9271
+      ],
+      [
+       -83.4526,
+       41.9382
+      ],
+      [
+       -83.7828,
+       42.4381
+      ],
+      [
+       -83.7862,
+       42.4538
+      ],
+      [
+       -83.7813,
+       42.4639
+      ],
+      [
+       -83.7652,
+       42.4746
+      ],
+      [
+       -83.315,
+       42.6246
+      ],
+      [
+       -83.2937,
+       42.6266
+      ],
+      [
+       -83.2698,
+       42.6153
+      ],
+      [
+       -83.0186,
+       42.3453
+      ],
+      [
+       -83.0122,
+       42.3297
+      ],
+      [
+       -83.0192,
+       42.3142
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "frigates",
+   "title": "Frigates at sea, a coast under blockade",
+   "time": "August 1812",
+   "narrative": "On 19 August USS Constitution beat HMS Guerriere in the Atlantic, the first of several frigate victories that lifted American morale. The US built heavier frigates meant to overmatch British ones, while the Royal Navy counted on numbers. The effect on the war was small: by one count three frigates were lost on each side. Britain began a loose blockade in late 1812 with 20 ships on station. It was extended to the whole coast on 31 May 1814 and had 135 ships by the war's end, leaving most American warships in port and cutting trade.",
+   "positions": {
+    "hull": {
+     "state": "hidden"
+    },
+    "brock": {
+     "state": "hidden"
+    },
+    "constitution": {
+     "at": [
+      -55.55,
+      41.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "constitution",
+     "type": "sail",
+     "path": [
+      [
+       -71.06,
+       42.36
+      ],
+      [
+       -67.0,
+       42.0
+      ],
+      [
+       -55.55,
+       41.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     -62.0,
+     40.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "USS Constitution vs HMS Guerriere",
+     "wikidata": "Q7868544",
+     "role": "19 August 1812"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "constitution-site": {
+     "active": true
+    },
+    "boston": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "queenston",
+   "title": "Queenston Heights: Brock falls",
+   "time": "October 1812",
+   "narrative": "Brock then crossed to the Niagara frontier. On 13 October Stephen Van Rensselaer's Americans crossed the river and took the heights at Queenston, but the New York militia would not follow them across. Brock was killed leading a first counterattack, a loss British leadership long felt. That afternoon Roger Sheaffe's regulars, militia and Mohawk warriors retook the heights and forced the Americans to surrender. Farther east, Henry Dearborn's militia refused to go beyond American territory, and the year ended with no American gain in Canada.",
+   "positions": {
+    "constitution": {
+     "state": "hidden"
+    },
+    "brock": {
+     "at": [
+      -79.0506,
+      43.1619
+     ],
+     "state": "killed"
+    },
+    "us-niagara": {
+     "at": [
+      -79.087588,
+      43.14841
+     ]
+    },
+    "uk-niagara": {
+     "at": [
+      -79.019777,
+      43.184383
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "brock",
+     "type": "sail",
+     "path": [
+      [
+       -83.04,
+       42.31
+      ],
+      [
+       -82.0,
+       42.2
+      ],
+      [
+       -80.2,
+       42.79
+      ],
+      [
+       -79.0506,
+       43.1619
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     -79.4,
+     43.2
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Queenston Heights",
+     "wikidata": "Q200682",
+     "role": "13 October 1812"
+    },
+    {
+     "name": "Isaac Brock",
+     "wikidata": "Q2566",
+     "role": "killed in the battle"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "brock-route": {
+     "line": [
+      [
+       -79.38,
+       43.65
+      ],
+      [
+       -79.6559,
+       43.364
+      ],
+      [
+       -79.9292,
+       43.0773
+      ],
+      [
+       -80.2,
+       42.79
+      ],
+      [
+       -80.5627,
+       42.6743
+      ],
+      [
+       -80.9241,
+       42.5574
+      ],
+      [
+       -81.2841,
+       42.4394
+      ],
+      [
+       -81.6427,
+       42.3202
+      ],
+      [
+       -82.0,
+       42.2
+      ],
+      [
+       -82.3671,
+       42.1678
+      ],
+      [
+       -82.7337,
+       42.1345
+      ],
+      [
+       -83.1,
+       42.1
+      ],
+      [
+       -83.04,
+       42.31
+      ],
+      [
+       -82.6929,
+       42.2744
+      ],
+      [
+       -82.3463,
+       42.2377
+      ],
+      [
+       -82.0,
+       42.2
+      ],
+      [
+       -81.6427,
+       42.3202
+      ],
+      [
+       -81.2841,
+       42.4394
+      ],
+      [
+       -80.9241,
+       42.5574
+      ],
+      [
+       -80.5627,
+       42.6743
+      ],
+      [
+       -80.2,
+       42.79
+      ],
+      [
+       -79.8184,
+       42.9152
+      ],
+      [
+       -79.4353,
+       43.0392
+      ],
+      [
+       -79.0506,
+       43.1619
+      ]
+     ]
+    },
+    "queenston-battle": {
+     "active": true
+    },
+    "detroit": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "northwest",
+   "title": "Raisin River and Fort Meigs",
+   "time": "January–May 1813",
+   "narrative": "William Henry Harrison took over the American Army of the Northwest and set out to retake Detroit. A detachment was beaten at Frenchtown on the River Raisin on 22 January 1813, and Potawatomi allies of Henry Procter killed about 60 prisoners; 'Remember the River Raisin' became an American rallying cry. In May Procter, Tecumseh and Roundhead besieged Fort Meigs in northwestern Ohio. The fort held, the warriors drifted away, and the repulse at Fort Stephenson ended the British Ohio campaign.",
+   "positions": {
+    "us-niagara": {
+     "state": "hidden"
+    },
+    "uk-niagara": {
+     "state": "hidden"
+    },
+    "brock": {
+     "state": "hidden"
+    },
+    "harrison": {
+     "at": [
+      -83.65,
+      41.55
+     ]
+    },
+    "procter": {
+     "at": [
+      -83.613949,
+      41.567986
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "procter",
+     "type": "advance",
+     "path": [
+      [
+       -83.1,
+       42.1
+      ],
+      [
+       -83.613949,
+       41.567986
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1813,
+    "month": 1,
+    "end": {
+     "year": 1813,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -83.2,
+     41.9
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "William Henry Harrison",
+     "wikidata": "Q11869",
+     "role": "US commander"
+    },
+    {
+     "name": "Tecumseh",
+     "wikidata": "Q257808",
+     "role": "Shawnee leader"
+    },
+    {
+     "name": "Roundhead",
+     "wikidata": "Q7371246",
+     "role": "Wyandot war leader"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "brock-route": {
+     "active": false
+    },
+    "frenchtown": {
+     "active": true
+    },
+    "fort-meigs": {
+     "active": true,
+     "state": "held"
+    },
+    "harrison-route": {
+     "active": true,
+     "line": [
+      [
+       -83.65,
+       41.55
+      ],
+      [
+       -83.65,
+       41.55
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ontario",
+   "title": "York burned, the Niagara see-saw",
+   "time": "April–June 1813",
+   "narrative": "Both sides raced to build ships at their lakeside yards, and Sackett's Harbor produced 11 warships. On 27 April Chauncey and Dearborn took York, the capital of Upper Canada, and American soldiers burned its legislature. On 27 May an amphibious force took Fort George and the British fell back to Burlington Heights. They hit the pursuers at Stoney Creek on 5 June and, after Laura Secord's warning, captured an American force at Beaver Dams on 24 June. Fort George was blockaded and the offensive ended.",
+   "positions": {
+    "harrison": {
+     "state": "hidden"
+    },
+    "procter": {
+     "state": "hidden"
+    },
+    "us-niagara": {
+     "at": [
+      -79.0611,
+      43.2508
+     ]
+    },
+    "uk-niagara": {
+     "at": [
+      -79.85,
+      43.28
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-niagara",
+     "type": "sail",
+     "path": [
+      [
+       -76.12,
+       43.95
+      ],
+      [
+       -77.5,
+       43.7
+      ],
+      [
+       -79.38,
+       43.65
+      ],
+      [
+       -79.0611,
+       43.2508
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "uk-niagara",
+     "type": "retreat",
+     "path": [
+      [
+       -79.0611,
+       43.2508
+      ],
+      [
+       -79.85,
+       43.28
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1813,
+    "month": 4,
+    "end": {
+     "year": 1813,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -78.8,
+     43.5
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Fort George",
+     "wikidata": "Q3636438",
+     "role": "27 May 1813"
+    },
+    {
+     "name": "Battle of Stoney Creek",
+     "wikidata": "Q177470",
+     "role": "5 June 1813"
+    },
+    {
+     "name": "Toronto",
+     "wikidata": "Q172",
+     "role": "York, taken 27 April"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "toronto": {
+     "state": "captured",
+     "by": "us"
+    },
+    "fort-george": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "stoney": {
+     "active": true
+    },
+    "niagara-front": {
+     "active": true,
+     "area": [
+      [
+       -78.8786,
+       43.1726
+      ],
+      [
+       -78.9188,
+       43.0807
+      ],
+      [
+       -79.0361,
+       43.0364
+      ],
+      [
+       -79.7821,
+       43.0931
+      ],
+      [
+       -79.855,
+       43.1112
+      ],
+      [
+       -79.9934,
+       43.2097
+      ],
+      [
+       -80.0192,
+       43.3063
+      ],
+      [
+       -79.9689,
+       43.3715
+      ],
+      [
+       -79.8767,
+       43.4044
+      ],
+      [
+       -79.0166,
+       43.3725
+      ],
+      [
+       -78.9088,
+       43.3104
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "creek",
+   "title": "The Creek War in the South",
+   "time": "August 1813–March 1814",
+   "narrative": "A civil war among the Creek, with the Red Sticks allied to Tecumseh and to British and Spanish trade, widened when Red Sticks stormed Fort Mims north of Mobile on 30 August 1813, killing some 400. Georgia and Mississippi militias attacked the Upper Creek towns, and Andrew Jackson led Tennessee militia and allied Creek and Cherokee fighters down to the Coosa and Tallapoosa. On 27 March 1814 he crushed the Red Sticks at Horseshoe Bend, which effectively ended the war.",
+   "positions": {
+    "jackson": {
+     "at": [
+      -85.7353,
+      32.9822
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jackson",
+     "type": "march",
+     "path": [
+      [
+       -86.78,
+       36.16
+      ],
+      [
+       -86.3,
+       34.8
+      ],
+      [
+       -86.1,
+       33.8
+      ],
+      [
+       -85.7353,
+       32.9822
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1813,
+    "month": 8,
+    "end": {
+     "year": 1814,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -86.5,
+     33.3
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Creek War",
+     "wikidata": "Q1186260",
+     "role": "the war within the war"
+    },
+    {
+     "name": "Battle of Horseshoe Bend",
+     "wikidata": "Q1785910",
+     "role": "27 March 1814"
+    },
+    {
+     "name": "Andrew Jackson",
+     "wikidata": "Q11817",
+     "role": "US general"
+    },
+    {
+     "name": "Red Sticks",
+     "wikidata": "Q672085",
+     "role": "Upper Creek faction"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "fort-mims": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "horseshoe": {
+     "active": true
+    },
+    "creek-country": {
+     "active": true,
+     "area": [
+      [
+       -86.8359,
+       32.5357
+      ],
+      [
+       -87.0213,
+       32.5503
+      ],
+      [
+       -87.1659,
+       32.6492
+      ],
+      [
+       -87.4975,
+       33.2951
+      ],
+      [
+       -87.4961,
+       33.5085
+      ],
+      [
+       -87.3682,
+       33.6305
+      ],
+      [
+       -86.3665,
+       34.1318
+      ],
+      [
+       -86.1932,
+       34.1697
+      ],
+      [
+       -86.0755,
+       34.1493
+      ],
+      [
+       -85.905,
+       34.0137
+      ],
+      [
+       -85.4074,
+       33.1125
+      ],
+      [
+       -85.4008,
+       32.9011
+      ],
+      [
+       -85.5207,
+       32.7761
+      ],
+      [
+       -85.6393,
+       32.7351
+      ]
+     ]
+    },
+    "jackson-route": {
+     "active": true,
+     "line": [
+      [
+       -86.78,
+       36.16
+      ],
+      [
+       -86.6585,
+       35.8202
+      ],
+      [
+       -86.538,
+       35.4802
+      ],
+      [
+       -86.4185,
+       35.1402
+      ],
+      [
+       -86.3,
+       34.8
+      ],
+      [
+       -86.2328,
+       34.4667
+      ],
+      [
+       -86.1661,
+       34.1334
+      ],
+      [
+       -86.1,
+       33.8
+      ],
+      [
+       -85.9777,
+       33.5275
+      ],
+      [
+       -85.8561,
+       33.2549
+      ],
+      [
+       -85.7353,
+       32.9822
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "lake-erie",
+   "title": "Perry wins Lake Erie",
+   "time": "September 1813",
+   "narrative": "Oliver Hazard Perry's squadron, fitted out at Presque Isle (Erie), met the British on Lake Erie off Put-in-Bay on 10 September 1813. Nine American vessels defeated and captured six British ones. The victory gave the United States control of the lake for the rest of the war and cut Procter's supply line to Detroit, so the British had to give up the western frontier of Upper Canada. It also opened a water route for Harrison's army.",
+   "positions": {
+    "jackson": {
+     "state": "hidden"
+    },
+    "perry": {
+     "at": [
+      -82.825,
+      41.6622
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "perry",
+     "type": "sail",
+     "path": [
+      [
+       -80.08,
+       42.13
+      ],
+      [
+       -81.5,
+       41.95
+      ],
+      [
+       -82.825,
+       41.6622
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1813,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     -82.0,
+     42.0
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Lake Erie",
+     "wikidata": "Q990715",
+     "role": "10 September 1813"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "lake-erie-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "thames",
+   "title": "The Thames and the death of Tecumseh",
+   "time": "October 1813",
+   "narrative": "With the lake secure, Harrison retook Detroit and pursued Procter's retreating force and Tecumseh's warriors up the Thames valley in Upper Canada. On 5 October 1813 the Americans broke the British line at Moraviantown and Tecumseh was killed. His confederacy never recovered. Britain lost the Western District of Upper Canada, and Detroit and the Michigan Territory returned to American control, though British supplies still reached the nations of the Old Northwest through Mackinac.",
+   "positions": {
+    "perry": {
+     "state": "hidden"
+    },
+    "harrison": {
+     "at": [
+      -81.9314,
+      42.5625
+     ]
+    },
+    "procter": {
+     "at": [
+      -81.98024,
+      42.553507
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "harrison",
+     "type": "advance",
+     "path": [
+      [
+       -83.65,
+       41.55
+      ],
+      [
+       -83.1,
+       42.1
+      ],
+      [
+       -82.4,
+       42.5
+      ],
+      [
+       -81.9314,
+       42.5625
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "procter",
+     "type": "retreat",
+     "path": [
+      [
+       -83.1,
+       42.1
+      ],
+      [
+       -82.3,
+       42.45
+      ],
+      [
+       -81.98024,
+       42.553507
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1813,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     -82.4,
+     42.4
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Battle of the Thames",
+     "wikidata": "Q645288",
+     "role": "5 October 1813"
+    },
+    {
+     "name": "Tecumseh",
+     "wikidata": "Q257808",
+     "role": "killed"
+    },
+    {
+     "name": "William Henry Harrison",
+     "wikidata": "Q11869",
+     "role": "US commander"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "michigan": {
+     "active": false
+    },
+    "detroit": {
+     "state": "recovered"
+    },
+    "thames": {
+     "active": true
+    },
+    "harrison-route": {
+     "line": [
+      [
+       -83.65,
+       41.55
+      ],
+      [
+       -83.3762,
+       41.8253
+      ],
+      [
+       -83.1,
+       42.1
+      ],
+      [
+       -82.7511,
+       42.3005
+      ],
+      [
+       -82.4,
+       42.5
+      ],
+      [
+       -81.9314,
+       42.5625
+      ]
+     ]
+    },
+    "tecumseh-note": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "niagara-1814",
+   "title": "Chippawa, Lundy's Lane and Fort Erie",
+   "time": "July–September 1814",
+   "narrative": "With Napoleon beaten the British could reinforce Canada, and the Americans tried once more on the Niagara. They took Fort Erie on 3 July, and Winfield Scott's trained brigade beat Phineas Riall at Chippawa on 5 July. Lundy's Lane on 25 July, considered the bloodiest battle of the war, ended in a stalemate, and Brown fell back to Fort Erie. The British assault on it on 14 August cost them about 950 men against 84 American losses. They lifted the siege, and the Americans blew up the fort and recrossed the river in the autumn.",
+   "positions": {
+    "us-niagara": {
+     "at": [
+      -78.924,
+      42.8934
+     ]
+    },
+    "uk-niagara": {
+     "at": [
+      -78.881036,
+      42.924876
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-niagara",
+     "type": "march",
+     "path": [
+      [
+       -78.88,
+       42.89
+      ],
+      [
+       -79.0247,
+       43.0522
+      ],
+      [
+       -79.0955,
+       43.0891
+      ],
+      [
+       -79.0,
+       42.98
+      ],
+      [
+       -78.924,
+       42.8934
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "uk-niagara",
+     "type": "advance",
+     "path": [
+      [
+       -79.0611,
+       43.2508
+      ],
+      [
+       -79.0955,
+       43.0891
+      ],
+      [
+       -78.881036,
+       42.924876
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1814,
+    "month": 7,
+    "end": {
+     "year": 1814,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -79.1,
+     43.0
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Battle of Chippawa",
+     "wikidata": "Q1793109",
+     "role": "5 July 1814"
+    },
+    {
+     "name": "Battle of Lundy's Lane",
+     "wikidata": "Q364322",
+     "role": "25 July 1814"
+    },
+    {
+     "name": "Siege of Fort Erie",
+     "wikidata": "Q7510006",
+     "role": "August–September 1814"
+    },
+    {
+     "name": "Winfield Scott",
+     "wikidata": "Q354759",
+     "role": "US brigade commander"
+    },
+    {
+     "name": "Jacob Brown",
+     "wikidata": "Q11122898",
+     "role": "US commander"
+    },
+    {
+     "name": "Phineas Riall",
+     "wikidata": "Q1265505",
+     "role": "British commander"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "chippawa": {
+     "active": true
+    },
+    "lundy": {
+     "active": true
+    },
+    "fort-erie": {
+     "active": true,
+     "state": "contested"
+    },
+    "niagara-front": {
+     "area": [
+      [
+       -78.8079,
+       42.9226
+      ],
+      [
+       -78.8051,
+       42.8711
+      ],
+      [
+       -78.8602,
+       42.8166
+      ],
+      [
+       -78.9516,
+       42.8058
+      ],
+      [
+       -79.0273,
+       42.8449
+      ],
+      [
+       -79.2168,
+       43.0735
+      ],
+      [
+       -79.2156,
+       43.109
+      ],
+      [
+       -79.1631,
+       43.1988
+      ],
+      [
+       -79.1152,
+       43.2385
+      ],
+      [
+       -79.0208,
+       43.2492
+      ],
+      [
+       -78.9442,
+       43.2074
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "washington",
+   "title": "Washington burns",
+   "time": "August 1814",
+   "narrative": "A brigade of 2,500 Peninsular War veterans under Robert Ross came from Bermuda and joined the ships and troops already on station under Admiral Cochrane to raid the Chesapeake coasts. Ross's force, about 4,500 strong, landed on the Patuxent, scattered Barney's flotilla and on 24 August routed a force of regulars and inexperienced state militia at Bladensburg. Ross entered Washington and burned the Capitol, the White House and other public buildings, sparing private homes, partly in retaliation for American burnings in Upper Canada. Officials fled into Virginia.",
+   "positions": {
+    "uk-fleet": {
+     "at": [
+      -76.68,
+      38.52
+     ]
+    },
+    "ross": {
+     "at": [
+      -77.04,
+      38.9
+     ]
+    },
+    "us-chesapeake": {
+     "at": [
+      -76.972185,
+      38.954686
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "uk-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -64.78,
+       32.3
+      ],
+      [
+       -72.0,
+       34.5
+      ],
+      [
+       -76.0,
+       36.95
+      ],
+      [
+       -76.3,
+       37.9
+      ],
+      [
+       -76.68,
+       38.52
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ross",
+     "type": "march",
+     "path": [
+      [
+       -76.68,
+       38.52
+      ],
+      [
+       -76.9375,
+       38.9367
+      ],
+      [
+       -77.04,
+       38.9
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "us-chesapeake",
+     "type": "advance",
+     "path": [
+      [
+       -76.61,
+       39.29
+      ],
+      [
+       -76.972185,
+       38.954686
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1814,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     -76.6,
+     38.4
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Battle of Bladensburg",
+     "wikidata": "Q1432141",
+     "role": "24 August 1814"
+    },
+    {
+     "name": "Robert Ross",
+     "wikidata": "Q1538405",
+     "role": "British commander"
+    },
+    {
+     "name": "Alexander Cochrane",
+     "wikidata": "Q714600",
+     "role": "British admiral"
+    },
+    {
+     "name": "Washington, D.C.",
+     "wikidata": "Q61",
+     "role": "the capital"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "bermuda": {
+     "active": true
+    },
+    "bladensburg": {
+     "active": true
+    },
+    "washington": {
+     "active": true,
+     "state": "burning"
+    },
+    "chesapeake-route": {
+     "active": true,
+     "line": [
+      [
+       -64.78,
+       32.3
+      ],
+      [
+       -65.1714,
+       32.433
+      ],
+      [
+       -65.564,
+       32.5647
+      ],
+      [
+       -65.9578,
+       32.6953
+      ],
+      [
+       -66.3527,
+       32.8246
+      ],
+      [
+       -66.7487,
+       32.9527
+      ],
+      [
+       -67.1459,
+       33.0795
+      ],
+      [
+       -67.5442,
+       33.205
+      ],
+      [
+       -67.9436,
+       33.3293
+      ],
+      [
+       -68.3442,
+       33.4523
+      ],
+      [
+       -68.746,
+       33.574
+      ],
+      [
+       -69.1488,
+       33.6944
+      ],
+      [
+       -69.5528,
+       33.8135
+      ],
+      [
+       -69.9579,
+       33.9313
+      ],
+      [
+       -70.3641,
+       34.0477
+      ],
+      [
+       -70.7714,
+       34.1628
+      ],
+      [
+       -71.1798,
+       34.2766
+      ],
+      [
+       -71.5894,
+       34.389
+      ],
+      [
+       -72.0,
+       34.5
+      ],
+      [
+       -72.3241,
+       34.7091
+      ],
+      [
+       -72.6498,
+       34.9174
+      ],
+      [
+       -72.9771,
+       35.1248
+      ],
+      [
+       -73.3061,
+       35.3313
+      ],
+      [
+       -73.6368,
+       35.5369
+      ],
+      [
+       -73.9692,
+       35.7415
+      ],
+      [
+       -74.3033,
+       35.9453
+      ],
+      [
+       -74.6392,
+       36.1482
+      ],
+      [
+       -74.9767,
+       36.3501
+      ],
+      [
+       -75.3161,
+       36.551
+      ],
+      [
+       -75.6571,
+       36.751
+      ],
+      [
+       -76.0,
+       36.95
+      ],
+      [
+       -76.0992,
+       37.2668
+      ],
+      [
+       -76.1992,
+       37.5834
+      ],
+      [
+       -76.3,
+       37.9
+      ],
+      [
+       -76.4892,
+       38.2102
+      ],
+      [
+       -76.68,
+       38.52
+      ],
+      [
+       -76.8084,
+       38.7284
+      ],
+      [
+       -76.9375,
+       38.9367
+      ],
+      [
+       -77.04,
+       38.9
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "plattsburgh",
+   "title": "Plattsburgh: the northern invasion fails",
+   "time": "September 1814",
+   "narrative": "Prevost led about 10,000 men from Lower Canada south toward Lake Champlain, but he would not storm Alexander Macomb's defences at Plattsburgh without naval control of the lake. He forced Captain Downie to attack with the unfinished HMS Confiance on 11 September. Thomas Macdonough's squadron won after a hard fight and Downie was killed. Prevost called off the attack and withdrew into Canada, a result that strengthened the American hand in the talks then under way at Ghent.",
+   "positions": {
+    "uk-fleet": {
+     "state": "hidden"
+    },
+    "ross": {
+     "state": "hidden"
+    },
+    "us-chesapeake": {
+     "state": "hidden"
+    },
+    "prevost": {
+     "at": [
+      -73.47,
+      44.712
+     ]
+    },
+    "macomb": {
+     "at": [
+      -73.448,
+      44.684
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "prevost",
+     "type": "advance",
+     "path": [
+      [
+       -73.57,
+       45.5
+      ],
+      [
+       -73.47,
+       44.712
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1814,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     -73.5,
+     44.9
+    ],
+    "zoom": 7.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Plattsburgh",
+     "wikidata": "Q2237111",
+     "role": "6 to 11 September 1814"
+    },
+    {
+     "name": "George Prevost",
+     "wikidata": "Q602260",
+     "role": "British commander"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "plattsburgh": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "baltimore",
+   "title": "Baltimore holds",
+   "time": "September 1814",
+   "narrative": "The British turned on Baltimore. Ross landed at North Point on 12 September and was killed by American snipers as the advance began, and the fight at North Point ended with the army still short of the city. The fleet bombarded Fort McHenry for 25 hours, but could not force the harbour and a night barge attack was beaten off. The army withdrew and the fleet sailed. Francis Scott Key, watching from a ship, wrote the poem that became 'The Star-Spangled Banner'.",
+   "positions": {
+    "prevost": {
+     "state": "hidden"
+    },
+    "macomb": {
+     "state": "hidden"
+    },
+    "uk-fleet": {
+     "at": [
+      -76.545154,
+      39.200348
+     ]
+    },
+    "ross": {
+     "at": [
+      -76.4876,
+      39.2789
+     ],
+     "state": "killed"
+    },
+    "us-chesapeake": {
+     "at": [
+      -76.540281,
+      39.272014
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "uk-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -76.68,
+       38.52
+      ],
+      [
+       -76.3,
+       38.3
+      ],
+      [
+       -76.35,
+       38.85
+      ],
+      [
+       -76.545154,
+       39.200348
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ross",
+     "type": "sail",
+     "path": [
+      [
+       -76.68,
+       38.52
+      ],
+      [
+       -76.3,
+       38.3
+      ],
+      [
+       -76.35,
+       38.85
+      ],
+      [
+       -76.4876,
+       39.2789
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "us-chesapeake",
+     "type": "march",
+     "path": [
+      [
+       -76.9375,
+       38.9367
+      ],
+      [
+       -76.540281,
+       39.272014
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1814,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     -76.5,
+     39.1
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Battle of Baltimore",
+     "wikidata": "Q1850527",
+     "role": "12 to 14 September 1814"
+    },
+    {
+     "name": "Battle of North Point",
+     "wikidata": "Q4871911",
+     "role": "12 September"
+    },
+    {
+     "name": "Fort McHenry",
+     "wikidata": "Q1438634",
+     "role": "bombarded for 25 hours"
+    },
+    {
+     "name": "Baltimore",
+     "wikidata": "Q5092",
+     "role": "the target"
+    },
+    {
+     "name": "Robert Ross",
+     "wikidata": "Q1538405",
+     "role": "killed at North Point"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "baltimore": {
+     "active": true
+    },
+    "fort-mchenry": {
+     "active": true,
+     "state": "held"
+    },
+    "washington": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "gulf",
+   "title": "The Gulf coast and the road to New Orleans",
+   "time": "September–December 1814",
+   "narrative": "British arms reached the Red Sticks and runaway slaves at Apalachicola in 1814, and Spanish Pensacola was opened to the Royal Navy. The attack on Fort Bowyer on 14 September was repulsed, and in November Jackson took Pensacola with about 4,000 men. Cochrane's ships then reached the Louisiana coast on 9 December, carrying an army sent to gain control of the entrance of the Mississippi. They beat the American gunboats on Lake Borgne on 14 December and landed, while Jackson marched in and fortified south of New Orleans.",
+   "positions": {
+    "ross": {
+     "state": "hidden"
+    },
+    "jackson": {
+     "at": [
+      -90.007725,
+      29.914027
+     ]
+    },
+    "uk-gulf": {
+     "at": [
+      -89.4372,
+      30.1644
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jackson",
+     "type": "march",
+     "path": [
+      [
+       -85.7353,
+       32.9822
+      ],
+      [
+       -87.21,
+       30.42
+      ],
+      [
+       -88.04,
+       30.69
+      ],
+      [
+       -89.25,
+       30.32
+      ],
+      [
+       -90.007725,
+       29.914027
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "uk-gulf",
+     "type": "sail",
+     "path": [
+      [
+       -87.6,
+       28.9
+      ],
+      [
+       -88.7,
+       29.9
+      ],
+      [
+       -89.0,
+       30.15
+      ],
+      [
+       -89.4372,
+       30.1644
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1814,
+    "month": 9,
+    "end": {
+     "year": 1814,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -88.8,
+     30.2
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Lake Borgne",
+     "wikidata": "Q2890908",
+     "role": "14 December 1814"
+    },
+    {
+     "name": "Fort Bowyer",
+     "wikidata": "Q5470844",
+     "role": "repulsed British, 14 September"
+    },
+    {
+     "name": "Andrew Jackson",
+     "wikidata": "Q11817",
+     "role": "US general"
+    },
+    {
+     "name": "New Orleans",
+     "wikidata": "Q34404",
+     "role": "the objective"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "fort-bowyer": {
+     "active": true
+    },
+    "lake-borgne": {
+     "active": true
+    },
+    "neworleans": {
+     "active": true
+    },
+    "jackson-route": {
+     "line": [
+      [
+       -86.78,
+       36.16
+      ],
+      [
+       -86.6585,
+       35.8202
+      ],
+      [
+       -86.538,
+       35.4802
+      ],
+      [
+       -86.4185,
+       35.1402
+      ],
+      [
+       -86.3,
+       34.8
+      ],
+      [
+       -86.2328,
+       34.4667
+      ],
+      [
+       -86.1661,
+       34.1334
+      ],
+      [
+       -86.1,
+       33.8
+      ],
+      [
+       -85.9777,
+       33.5275
+      ],
+      [
+       -85.8561,
+       33.2549
+      ],
+      [
+       -85.7353,
+       32.9822
+      ],
+      [
+       -85.9242,
+       32.6629
+      ],
+      [
+       -86.1117,
+       32.3433
+      ],
+      [
+       -86.2979,
+       32.0234
+      ],
+      [
+       -86.4828,
+       31.7032
+      ],
+      [
+       -86.6665,
+       31.3828
+      ],
+      [
+       -86.8489,
+       31.0621
+      ],
+      [
+       -87.03,
+       30.7412
+      ],
+      [
+       -87.21,
+       30.42
+      ],
+      [
+       -87.4862,
+       30.5106
+      ],
+      [
+       -87.7628,
+       30.6006
+      ],
+      [
+       -88.04,
+       30.69
+      ],
+      [
+       -88.3434,
+       30.5985
+      ],
+      [
+       -88.6462,
+       30.5064
+      ],
+      [
+       -88.9484,
+       30.4135
+      ],
+      [
+       -89.25,
+       30.32
+      ],
+      [
+       -89.524,
+       30.1972
+      ],
+      [
+       -89.7973,
+       30.0739
+      ],
+      [
+       -90.07,
+       29.95
+      ]
+     ]
+    },
+    "pensacola": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "new-orleans",
+   "title": "New Orleans, 8 January 1815",
+   "time": "8 January 1815",
+   "narrative": "On 8 January 1815 Edward Pakenham's veterans advanced across open ground at Chalmette against Jackson's earthworks, held by regulars, militia, pirates and other volunteers. Artillery and musketry broke the assault in about half an hour. By the official returns the British lost over 2,000, including Pakenham and Samuel Gibbs, and the Americans 71. The battle came fifteen days after the peace was signed but before the United States ratified it, and the victory made Jackson a national hero. The British withdrew.",
+   "positions": {
+    "uk-gulf": {
+     "state": "hidden"
+    },
+    "jackson": {
+     "at": [
+      -90.006368,
+      29.946997
+     ]
+    },
+    "pakenham": {
+     "at": [
+      -89.964854,
+      29.92901
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "pakenham",
+     "type": "march",
+     "path": [
+      [
+       -89.4372,
+       30.1644
+      ],
+      [
+       -89.964854,
+       29.92901
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1815,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     -89.8,
+     30.0
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Battle of New Orleans",
+     "wikidata": "Q41894",
+     "role": "8 January 1815"
+    },
+    {
+     "name": "Edward Pakenham",
+     "wikidata": "Q1293005",
+     "role": "killed"
+    },
+    {
+     "name": "Andrew Jackson",
+     "wikidata": "Q11817",
+     "role": "US commander"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "chalmette": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ghent",
+   "title": "The peace of Ghent",
+   "time": "December 1814–February 1815",
+   "narrative": "Talks had begun at Ghent in August 1814. Britain first sought a buffer state for the Indigenous nations, naval control of the lakes and access to the Mississippi, and the Americans asked for Upper Canada. After Plattsburgh, Baltimore and a tired Europe, Lord Liverpool settled for the pre-war status quo. The treaty was signed on 24 December, ratified by the Prince Regent on 27 December and by the United States on 17 February 1815. Territory was returned and the boundary restored, and Indigenous nations won nothing lasting.",
+   "positions": {
+    "pakenham": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      3.72,
+      51.05
+     ],
+     "text": "Treaty signed 24 December 1814",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1815,
+    "month": 2
+   },
+   "camera": {
+    "center": [
+     -38.0,
+     44.0
+    ],
+    "zoom": 2.1
+   },
+   "entities": [
+    {
+     "name": "Treaty of Ghent",
+     "wikidata": "Q1324198",
+     "role": "signed 24 December 1814"
+    },
+    {
+     "name": "Earl of Liverpool",
+     "wikidata": "Q312569",
+     "role": "British prime minister"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "ghent": {
+     "active": true
+    },
+    "washington": {
+     "active": true,
+     "state": "recovered"
+    }
+   }
+  }
+ ]
+}

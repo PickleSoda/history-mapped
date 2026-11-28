@@ -1,0 +1,3685 @@
+{
+ "schema": 3,
+ "slug": "battle-of-shiloh",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Shiloh",
+  "wikidata": "Q943277"
+ },
+ "title": "Battle of Shiloh",
+ "date_label": "6-7 April 1862",
+ "year": 1862,
+ "intro": "In April 1862 General Albert Sidney Johnston's Army of Mississippi, which had 44,699 men present for duty at the\n        battle, marched north from Corinth, Mississippi, to crush Ulysses S. Grant's Army of the Tennessee at Pittsburg Landing before Don Carlos Buell's Army of the Ohio could join it.\n        Grant's camps near Shiloh Church had no entrenchments and few pickets, and a dawn attack on 6 April drove his divisions back\n        toward the river. Johnston was killed at about 2:30, and the stand of Prentiss and W.H.L. Wallace in the Hornet's Nest\n        and a last line of artillery and gunboats at the landing kept Grant's army alive. That evening and night Lew Wallace's\n        division marched in from Crump's Landing and Buell's troops were ferried across the river, and on 7 April the Union\n        counterattacked and forced the Confederates back to Corinth.",
+ "outcome": "Union victory: the Confederates withdrew to Corinth after about 24,000 total casualties, and Johnston was dead.",
+ "uncertainty": "Regiment-level positions are reconstructions from the narrative timings and the park's named fields; every\n        block's exact centre and frontage is conjectural, as is the course of the roads drawn and the woods. Strengths are given\n        only where sources state them. Some historians doubt that the Sunken Road was actually sunken, and counts of Confederate\n        charges at the Hornet's Nest range from eight to fourteen. At least one historian thinks the effect of Ruggles's\n        batteries has been exaggerated. The casualty totals may be understated: one historian puts the Union's nearer\n        14,500, and one the Confederates' nearer 12,000.",
+ "sources": [
+  {
+   "title": "Battle of Shiloh - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Shiloh",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "union",
+   "name": "Union",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Union",
+    "wikidata": "Q214102"
+   },
+   "commanders": [
+    {
+     "name": "Ulysses S. Grant",
+     "wikidata": "Q34836",
+     "role": "Army of the Tennessee"
+    },
+    {
+     "name": "Don Carlos Buell",
+     "wikidata": "Q724339",
+     "role": "Army of the Ohio"
+    }
+   ],
+   "strength": "66,812 (Army of the Tennessee 48,894)",
+   "losses": "13,047 (1,754 killed)"
+  },
+  {
+   "id": "confed",
+   "name": "Confederate",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Confederate States"
+   },
+   "commanders": [
+    {
+     "name": "Albert Sidney Johnston",
+     "wikidata": "Q361140",
+     "role": "killed 6 April"
+    },
+    {
+     "name": "P. G. T. Beauregard",
+     "wikidata": "Q313976",
+     "role": "took command"
+    }
+   ],
+   "strength": "44,699",
+   "losses": "10,699 (1,728 killed)"
+  }
+ ],
+ "units": [
+  {
+   "id": "sherman",
+   "side": "union",
+   "kind": "infantry",
+   "label": "Sherman's division"
+  },
+  {
+   "id": "prentiss",
+   "side": "union",
+   "kind": "infantry",
+   "label": "Prentiss's division",
+   "strength": "7,545 at dawn"
+  },
+  {
+   "id": "mcclernand",
+   "side": "union",
+   "kind": "infantry",
+   "label": "McClernand's division"
+  },
+  {
+   "id": "hurlbut",
+   "side": "union",
+   "kind": "infantry",
+   "label": "Hurlbut's division"
+  },
+  {
+   "id": "w-wallace",
+   "side": "union",
+   "kind": "infantry",
+   "label": "W.H.L. Wallace's division"
+  },
+  {
+   "id": "stuart",
+   "side": "union",
+   "kind": "infantry",
+   "label": "Stuart's brigade"
+  },
+  {
+   "id": "mcarthur",
+   "side": "union",
+   "kind": "infantry",
+   "label": "McArthur's brigade"
+  },
+  {
+   "id": "powell",
+   "side": "union",
+   "kind": "infantry",
+   "label": "Powell's patrol"
+  },
+  {
+   "id": "lew-wallace",
+   "side": "union",
+   "kind": "infantry",
+   "label": "Lew Wallace's division",
+   "strength": "5,800"
+  },
+  {
+   "id": "nelson",
+   "side": "union",
+   "kind": "infantry",
+   "label": "Nelson's division"
+  },
+  {
+   "id": "crittenden",
+   "side": "union",
+   "kind": "infantry",
+   "label": "Crittenden's division"
+  },
+  {
+   "id": "mccook",
+   "side": "union",
+   "kind": "infantry",
+   "label": "McCook's division"
+  },
+  {
+   "id": "gunboats",
+   "side": "union",
+   "kind": "group",
+   "label": "Two gunboats"
+  },
+  {
+   "id": "grant",
+   "side": "union",
+   "kind": "commander",
+   "label": "Grant"
+  },
+  {
+   "id": "hardee",
+   "side": "confed",
+   "kind": "infantry",
+   "label": "Hardee's corps"
+  },
+  {
+   "id": "bragg",
+   "side": "confed",
+   "kind": "infantry",
+   "label": "Bragg's corps"
+  },
+  {
+   "id": "polk",
+   "side": "confed",
+   "kind": "infantry",
+   "label": "Polk's corps"
+  },
+  {
+   "id": "breckinridge",
+   "side": "confed",
+   "kind": "infantry",
+   "label": "Breckinridge's reserve"
+  },
+  {
+   "id": "hardcastle",
+   "side": "confed",
+   "kind": "light_infantry",
+   "label": "Hardcastle's skirmishers",
+   "strength": "280"
+  },
+  {
+   "id": "chalmers-jackson",
+   "side": "confed",
+   "kind": "infantry",
+   "label": "Chalmers and Jackson"
+  },
+  {
+   "id": "ruggles",
+   "side": "confed",
+   "kind": "artillery",
+   "label": "Ruggles's battery",
+   "strength": "50+ guns"
+  },
+  {
+   "id": "johnston",
+   "side": "confed",
+   "kind": "commander",
+   "label": "Johnston"
+  },
+  {
+   "id": "beauregard",
+   "side": "confed",
+   "kind": "commander",
+   "label": "Beauregard"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "owl-creek",
+   "kind": "stream",
+   "label": "Owl Creek",
+   "line": [
+    [
+     -88.34571,
+     35.1631
+    ],
+    [
+     -88.34731,
+     35.16264
+    ],
+    [
+     -88.34845,
+     35.16016
+    ],
+    [
+     -88.3512,
+     35.1586
+    ],
+    [
+     -88.35641,
+     35.15498
+    ],
+    [
+     -88.35608,
+     35.1529
+    ],
+    [
+     -88.37073,
+     35.14116
+    ],
+    [
+     -88.38814,
+     35.13553
+    ],
+    [
+     -88.39328,
+     35.13244
+    ],
+    [
+     -88.40252,
+     35.12515
+    ],
+    [
+     -88.41076,
+     35.12004
+    ]
+   ]
+  },
+  {
+   "id": "lick-creek",
+   "kind": "river",
+   "label": "Lick Creek",
+   "line": [
+    [
+     -88.31515,
+     35.12137
+    ],
+    [
+     -88.31521,
+     35.12262
+    ],
+    [
+     -88.31409,
+     35.12308
+    ],
+    [
+     -88.31299,
+     35.1228
+    ],
+    [
+     -88.31211,
+     35.12296
+    ],
+    [
+     -88.31036,
+     35.12278
+    ],
+    [
+     -88.30936,
+     35.12152
+    ],
+    [
+     -88.31079,
+     35.1218
+    ],
+    [
+     -88.3119,
+     35.12126
+    ],
+    [
+     -88.30936,
+     35.12035
+    ],
+    [
+     -88.30607,
+     35.11975
+    ],
+    [
+     -88.30145,
+     35.12018
+    ],
+    [
+     -88.29975,
+     35.12116
+    ]
+   ]
+  },
+  {
+   "id": "landing",
+   "kind": "port",
+   "label": "Pittsburg Landing",
+   "at": [
+    -88.32305,
+    35.15032
+   ]
+  },
+  {
+   "id": "church",
+   "kind": "building",
+   "label": "Shiloh Church",
+   "at": [
+    -88.35499,
+    35.13368
+   ]
+  },
+  {
+   "id": "fraley",
+   "kind": "field",
+   "label": "Fraley Field",
+   "area": [
+    [
+     -88.357091,
+     35.12222
+    ],
+    [
+     -88.357196,
+     35.122872
+    ],
+    [
+     -88.357504,
+     35.123479
+    ],
+    [
+     -88.357993,
+     35.124001
+    ],
+    [
+     -88.358631,
+     35.124401
+    ],
+    [
+     -88.359373,
+     35.124652
+    ],
+    [
+     -88.36017,
+     35.124738
+    ],
+    [
+     -88.360967,
+     35.124652
+    ],
+    [
+     -88.361709,
+     35.124401
+    ],
+    [
+     -88.362347,
+     35.124001
+    ],
+    [
+     -88.362836,
+     35.123479
+    ],
+    [
+     -88.363144,
+     35.122872
+    ],
+    [
+     -88.363249,
+     35.12222
+    ],
+    [
+     -88.363144,
+     35.121568
+    ],
+    [
+     -88.362836,
+     35.120961
+    ],
+    [
+     -88.362347,
+     35.120439
+    ],
+    [
+     -88.361709,
+     35.120039
+    ],
+    [
+     -88.360967,
+     35.119788
+    ],
+    [
+     -88.36017,
+     35.119702
+    ],
+    [
+     -88.359373,
+     35.119788
+    ],
+    [
+     -88.358631,
+     35.120039
+    ],
+    [
+     -88.357993,
+     35.120439
+    ],
+    [
+     -88.357504,
+     35.120961
+    ],
+    [
+     -88.357196,
+     35.121568
+    ]
+   ]
+  },
+  {
+   "id": "seay",
+   "kind": "field",
+   "label": "Seay Field",
+   "area": [
+    [
+     -88.352951,
+     35.11977
+    ],
+    [
+     -88.353045,
+     35.120236
+    ],
+    [
+     -88.35332,
+     35.120669
+    ],
+    [
+     -88.353756,
+     35.121042
+    ],
+    [
+     -88.354326,
+     35.121328
+    ],
+    [
+     -88.354989,
+     35.121507
+    ],
+    [
+     -88.3557,
+     35.121569
+    ],
+    [
+     -88.356411,
+     35.121507
+    ],
+    [
+     -88.357074,
+     35.121328
+    ],
+    [
+     -88.357644,
+     35.121042
+    ],
+    [
+     -88.35808,
+     35.120669
+    ],
+    [
+     -88.358355,
+     35.120236
+    ],
+    [
+     -88.358449,
+     35.11977
+    ],
+    [
+     -88.358355,
+     35.119304
+    ],
+    [
+     -88.35808,
+     35.118871
+    ],
+    [
+     -88.357644,
+     35.118498
+    ],
+    [
+     -88.357074,
+     35.118212
+    ],
+    [
+     -88.356411,
+     35.118033
+    ],
+    [
+     -88.3557,
+     35.117971
+    ],
+    [
+     -88.354989,
+     35.118033
+    ],
+    [
+     -88.354326,
+     35.118212
+    ],
+    [
+     -88.353756,
+     35.118498
+    ],
+    [
+     -88.35332,
+     35.118871
+    ],
+    [
+     -88.353045,
+     35.119304
+    ]
+   ]
+  },
+  {
+   "id": "duncan",
+   "kind": "field",
+   "label": "Duncan Field",
+   "area": [
+    [
+     -88.336891,
+     35.1373
+    ],
+    [
+     -88.337022,
+     35.137882
+    ],
+    [
+     -88.337407,
+     35.138424
+    ],
+    [
+     -88.338018,
+     35.13889
+    ],
+    [
+     -88.338815,
+     35.139247
+    ],
+    [
+     -88.339744,
+     35.139472
+    ],
+    [
+     -88.34074,
+     35.139548
+    ],
+    [
+     -88.341736,
+     35.139472
+    ],
+    [
+     -88.342665,
+     35.139247
+    ],
+    [
+     -88.343462,
+     35.13889
+    ],
+    [
+     -88.344073,
+     35.138424
+    ],
+    [
+     -88.344458,
+     35.137882
+    ],
+    [
+     -88.344589,
+     35.1373
+    ],
+    [
+     -88.344458,
+     35.136718
+    ],
+    [
+     -88.344073,
+     35.136176
+    ],
+    [
+     -88.343462,
+     35.13571
+    ],
+    [
+     -88.342665,
+     35.135353
+    ],
+    [
+     -88.341736,
+     35.135128
+    ],
+    [
+     -88.34074,
+     35.135052
+    ],
+    [
+     -88.339744,
+     35.135128
+    ],
+    [
+     -88.338815,
+     35.135353
+    ],
+    [
+     -88.338018,
+     35.13571
+    ],
+    [
+     -88.337407,
+     35.136176
+    ],
+    [
+     -88.337022,
+     35.136718
+    ]
+   ]
+  },
+  {
+   "id": "wicker",
+   "kind": "field",
+   "label": "Wicker Field",
+   "area": [
+    [
+     -88.329611,
+     35.13549
+    ],
+    [
+     -88.329704,
+     35.135909
+    ],
+    [
+     -88.329979,
+     35.136299
+    ],
+    [
+     -88.330416,
+     35.136635
+    ],
+    [
+     -88.330985,
+     35.136892
+    ],
+    [
+     -88.331648,
+     35.137054
+    ],
+    [
+     -88.33236,
+     35.137109
+    ],
+    [
+     -88.333072,
+     35.137054
+    ],
+    [
+     -88.333735,
+     35.136892
+    ],
+    [
+     -88.334304,
+     35.136635
+    ],
+    [
+     -88.334741,
+     35.136299
+    ],
+    [
+     -88.335016,
+     35.135909
+    ],
+    [
+     -88.335109,
+     35.13549
+    ],
+    [
+     -88.335016,
+     35.135071
+    ],
+    [
+     -88.334741,
+     35.134681
+    ],
+    [
+     -88.334304,
+     35.134345
+    ],
+    [
+     -88.333735,
+     35.134088
+    ],
+    [
+     -88.333072,
+     35.133926
+    ],
+    [
+     -88.33236,
+     35.133871
+    ],
+    [
+     -88.331648,
+     35.133926
+    ],
+    [
+     -88.330985,
+     35.134088
+    ],
+    [
+     -88.330416,
+     35.134345
+    ],
+    [
+     -88.329979,
+     35.134681
+    ],
+    [
+     -88.329704,
+     35.135071
+    ]
+   ]
+  },
+  {
+   "id": "peach",
+   "kind": "field",
+   "label": "Peach Orchard",
+   "area": [
+    [
+     -88.329811,
+     35.13192
+    ],
+    [
+     -88.329886,
+     35.132269
+    ],
+    [
+     -88.330105,
+     35.132594
+    ],
+    [
+     -88.330455,
+     35.132874
+    ],
+    [
+     -88.33091,
+     35.133088
+    ],
+    [
+     -88.331441,
+     35.133223
+    ],
+    [
+     -88.33201,
+     35.133269
+    ],
+    [
+     -88.332579,
+     35.133223
+    ],
+    [
+     -88.33311,
+     35.133088
+    ],
+    [
+     -88.333565,
+     35.132874
+    ],
+    [
+     -88.333915,
+     35.132594
+    ],
+    [
+     -88.334134,
+     35.132269
+    ],
+    [
+     -88.334209,
+     35.13192
+    ],
+    [
+     -88.334134,
+     35.131571
+    ],
+    [
+     -88.333915,
+     35.131246
+    ],
+    [
+     -88.333565,
+     35.130966
+    ],
+    [
+     -88.33311,
+     35.130752
+    ],
+    [
+     -88.332579,
+     35.130617
+    ],
+    [
+     -88.33201,
+     35.130571
+    ],
+    [
+     -88.331441,
+     35.130617
+    ],
+    [
+     -88.33091,
+     35.130752
+    ],
+    [
+     -88.330455,
+     35.130966
+    ],
+    [
+     -88.330105,
+     35.131246
+    ],
+    [
+     -88.329886,
+     35.131571
+    ]
+   ]
+  },
+  {
+   "id": "bloody-pond",
+   "kind": "lake",
+   "label": "Bloody Pond",
+   "area": [
+    [
+     -88.33131,
+     35.13341
+    ],
+    [
+     -88.331336,
+     35.13355
+    ],
+    [
+     -88.331413,
+     35.13368
+    ],
+    [
+     -88.331536,
+     35.133792
+    ],
+    [
+     -88.331695,
+     35.133877
+    ],
+    [
+     -88.331881,
+     35.133931
+    ],
+    [
+     -88.33208,
+     35.13395
+    ],
+    [
+     -88.332279,
+     35.133931
+    ],
+    [
+     -88.332465,
+     35.133877
+    ],
+    [
+     -88.332624,
+     35.133792
+    ],
+    [
+     -88.332747,
+     35.13368
+    ],
+    [
+     -88.332824,
+     35.13355
+    ],
+    [
+     -88.33285,
+     35.13341
+    ],
+    [
+     -88.332824,
+     35.13327
+    ],
+    [
+     -88.332747,
+     35.13314
+    ],
+    [
+     -88.332624,
+     35.133028
+    ],
+    [
+     -88.332465,
+     35.132943
+    ],
+    [
+     -88.332279,
+     35.132889
+    ],
+    [
+     -88.33208,
+     35.13287
+    ],
+    [
+     -88.331881,
+     35.132889
+    ],
+    [
+     -88.331695,
+     35.132943
+    ],
+    [
+     -88.331536,
+     35.133028
+    ],
+    [
+     -88.331413,
+     35.13314
+    ],
+    [
+     -88.331336,
+     35.13327
+    ]
+   ]
+  },
+  {
+   "id": "water-oaks",
+   "kind": "lake",
+   "label": "Water Oaks Pond",
+   "area": [
+    [
+     -88.34936,
+     35.13839
+    ],
+    [
+     -88.349398,
+     35.138576
+    ],
+    [
+     -88.349508,
+     35.13875
+    ],
+    [
+     -88.349682,
+     35.138899
+    ],
+    [
+     -88.34991,
+     35.139013
+    ],
+    [
+     -88.350175,
+     35.139085
+    ],
+    [
+     -88.35046,
+     35.139109
+    ],
+    [
+     -88.350745,
+     35.139085
+    ],
+    [
+     -88.35101,
+     35.139013
+    ],
+    [
+     -88.351238,
+     35.138899
+    ],
+    [
+     -88.351412,
+     35.13875
+    ],
+    [
+     -88.351522,
+     35.138576
+    ],
+    [
+     -88.35156,
+     35.13839
+    ],
+    [
+     -88.351522,
+     35.138204
+    ],
+    [
+     -88.351412,
+     35.13803
+    ],
+    [
+     -88.351238,
+     35.137881
+    ],
+    [
+     -88.35101,
+     35.137767
+    ],
+    [
+     -88.350745,
+     35.137695
+    ],
+    [
+     -88.35046,
+     35.137671
+    ],
+    [
+     -88.350175,
+     35.137695
+    ],
+    [
+     -88.34991,
+     35.137767
+    ],
+    [
+     -88.349682,
+     35.137881
+    ],
+    [
+     -88.349508,
+     35.13803
+    ],
+    [
+     -88.349398,
+     35.138204
+    ]
+   ]
+  },
+  {
+   "id": "hamburg-purdy-road",
+   "kind": "road",
+   "label": "Hamburg-Purdy Road",
+   "line": [
+    [
+     -88.32807,
+     35.12848
+    ],
+    [
+     -88.33316,
+     35.12826
+    ],
+    [
+     -88.3351,
+     35.12857
+    ],
+    [
+     -88.33731,
+     35.1294
+    ],
+    [
+     -88.34009,
+     35.13115
+    ],
+    [
+     -88.34808,
+     35.1349
+    ],
+    [
+     -88.3539,
+     35.13812
+    ],
+    [
+     -88.35802,
+     35.13875
+    ],
+    [
+     -88.36053,
+     35.13817
+    ]
+   ]
+  },
+  {
+   "id": "sunken-road",
+   "kind": "road",
+   "label": "Sunken Road",
+   "line": [
+    [
+     -88.34074,
+     35.1373
+    ],
+    [
+     -88.3366,
+     35.13395
+    ],
+    [
+     -88.33201,
+     35.13192
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "corinth-road",
+   "kind": "road",
+   "label": "Pittsburg-Corinth Road",
+   "line": [
+    [
+     -88.3557,
+     35.11977
+    ],
+    [
+     -88.35499,
+     35.13368
+    ],
+    [
+     -88.347,
+     35.143
+    ],
+    [
+     -88.32305,
+     35.15032
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "hamburg-savannah-road",
+   "kind": "road",
+   "label": "Hamburg-Savannah Road",
+   "line": [
+    [
+     -88.32807,
+     35.12848
+    ],
+    [
+     -88.32916,
+     35.12888
+    ],
+    [
+     -88.32956,
+     35.12925
+    ],
+    [
+     -88.33077,
+     35.13114
+    ],
+    [
+     -88.33161,
+     35.13363
+    ],
+    [
+     -88.33169,
+     35.1345
+    ],
+    [
+     -88.3312,
+     35.13665
+    ],
+    [
+     -88.33278,
+     35.14383
+    ],
+    [
+     -88.33307,
+     35.14574
+    ],
+    [
+     -88.33295,
+     35.14633
+    ],
+    [
+     -88.33376,
+     35.1486
+    ],
+    [
+     -88.33658,
+     35.15384
+    ]
+   ]
+  },
+  {
+   "id": "jones",
+   "kind": "field",
+   "label": "Jones Field",
+   "area": [
+    [
+     -88.34483,
+     35.14832
+    ],
+    [
+     -88.344924,
+     35.148786
+    ],
+    [
+     -88.345199,
+     35.149219
+    ],
+    [
+     -88.345636,
+     35.149592
+    ],
+    [
+     -88.346205,
+     35.149878
+    ],
+    [
+     -88.346868,
+     35.150057
+    ],
+    [
+     -88.34758,
+     35.150119
+    ],
+    [
+     -88.348292,
+     35.150057
+    ],
+    [
+     -88.348955,
+     35.149878
+    ],
+    [
+     -88.349524,
+     35.149592
+    ],
+    [
+     -88.349961,
+     35.149219
+    ],
+    [
+     -88.350236,
+     35.148786
+    ],
+    [
+     -88.35033,
+     35.14832
+    ],
+    [
+     -88.350236,
+     35.147854
+    ],
+    [
+     -88.349961,
+     35.147421
+    ],
+    [
+     -88.349524,
+     35.147048
+    ],
+    [
+     -88.348955,
+     35.146762
+    ],
+    [
+     -88.348292,
+     35.146583
+    ],
+    [
+     -88.34758,
+     35.146521
+    ],
+    [
+     -88.346868,
+     35.146583
+    ],
+    [
+     -88.346205,
+     35.146762
+    ],
+    [
+     -88.345636,
+     35.147048
+    ],
+    [
+     -88.345199,
+     35.147421
+    ],
+    [
+     -88.344924,
+     35.147854
+    ]
+   ]
+  },
+  {
+   "id": "woods",
+   "kind": "woods",
+   "label": "Wooded ground",
+   "area": [
+    [
+     -88.3264,
+     35.128463
+    ],
+    [
+     -88.326157,
+     35.130621
+    ],
+    [
+     -88.327199,
+     35.133008
+    ],
+    [
+     -88.329454,
+     35.135463
+    ],
+    [
+     -88.332768,
+     35.137819
+    ],
+    [
+     -88.336916,
+     35.139914
+    ],
+    [
+     -88.341615,
+     35.141606
+    ],
+    [
+     -88.346544,
+     35.14278
+    ],
+    [
+     -88.351369,
+     35.143355
+    ],
+    [
+     -88.355759,
+     35.143293
+    ],
+    [
+     -88.359416,
+     35.142598
+    ],
+    [
+     -88.36209,
+     35.141316
+    ],
+    [
+     -88.3636,
+     35.139537
+    ],
+    [
+     -88.363843,
+     35.137379
+    ],
+    [
+     -88.362801,
+     35.134992
+    ],
+    [
+     -88.360546,
+     35.132537
+    ],
+    [
+     -88.357232,
+     35.130181
+    ],
+    [
+     -88.353084,
+     35.128086
+    ],
+    [
+     -88.348385,
+     35.126394
+    ],
+    [
+     -88.343456,
+     35.12522
+    ],
+    [
+     -88.338631,
+     35.124645
+    ],
+    [
+     -88.334241,
+     35.124707
+    ],
+    [
+     -88.330584,
+     35.125402
+    ],
+    [
+     -88.32791,
+     35.126684
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "camp-prentiss",
+   "kind": "camp",
+   "label": "Prentiss's camp",
+   "area": [
+    [
+     -88.343552,
+     35.126
+    ],
+    [
+     -88.343721,
+     35.126582
+    ],
+    [
+     -88.344215,
+     35.127124
+    ],
+    [
+     -88.345001,
+     35.12759
+    ],
+    [
+     -88.346026,
+     35.127947
+    ],
+    [
+     -88.347219,
+     35.128172
+    ],
+    [
+     -88.3485,
+     35.128248
+    ],
+    [
+     -88.349781,
+     35.128172
+    ],
+    [
+     -88.350974,
+     35.127947
+    ],
+    [
+     -88.351999,
+     35.12759
+    ],
+    [
+     -88.352785,
+     35.127124
+    ],
+    [
+     -88.353279,
+     35.126582
+    ],
+    [
+     -88.353448,
+     35.126
+    ],
+    [
+     -88.353279,
+     35.125418
+    ],
+    [
+     -88.352785,
+     35.124876
+    ],
+    [
+     -88.351999,
+     35.12441
+    ],
+    [
+     -88.350974,
+     35.124053
+    ],
+    [
+     -88.349781,
+     35.123828
+    ],
+    [
+     -88.3485,
+     35.123752
+    ],
+    [
+     -88.347219,
+     35.123828
+    ],
+    [
+     -88.346026,
+     35.124053
+    ],
+    [
+     -88.345001,
+     35.12441
+    ],
+    [
+     -88.344215,
+     35.124876
+    ],
+    [
+     -88.343721,
+     35.125418
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "camp-sherman",
+   "kind": "camp",
+   "label": "Sherman's camp",
+   "area": [
+    [
+     -88.348551,
+     35.134
+    ],
+    [
+     -88.34872,
+     35.134582
+    ],
+    [
+     -88.349214,
+     35.135124
+    ],
+    [
+     -88.350001,
+     35.13559
+    ],
+    [
+     -88.351026,
+     35.135947
+    ],
+    [
+     -88.352219,
+     35.136172
+    ],
+    [
+     -88.3535,
+     35.136248
+    ],
+    [
+     -88.354781,
+     35.136172
+    ],
+    [
+     -88.355974,
+     35.135947
+    ],
+    [
+     -88.356999,
+     35.13559
+    ],
+    [
+     -88.357786,
+     35.135124
+    ],
+    [
+     -88.35828,
+     35.134582
+    ],
+    [
+     -88.358449,
+     35.134
+    ],
+    [
+     -88.35828,
+     35.133418
+    ],
+    [
+     -88.357786,
+     35.132876
+    ],
+    [
+     -88.356999,
+     35.13241
+    ],
+    [
+     -88.355974,
+     35.132053
+    ],
+    [
+     -88.354781,
+     35.131828
+    ],
+    [
+     -88.3535,
+     35.131752
+    ],
+    [
+     -88.352219,
+     35.131828
+    ],
+    [
+     -88.351026,
+     35.132053
+    ],
+    [
+     -88.350001,
+     35.13241
+    ],
+    [
+     -88.349214,
+     35.132876
+    ],
+    [
+     -88.34872,
+     35.133418
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "camps",
+   "title": "Unwatched camps",
+   "time": "Before dawn, 6 April",
+   "narrative": "Grant's army lies in loose camps around Shiloh Church, a log meeting house three miles inland from Pittsburg Landing. Sherman and Prentiss, with the greenest troops, are the farthest forward; McClernand, Hurlbut and W.H.L. Wallace sit behind them, and Stuart's brigade is out on the left near Lick Creek. There are no entrenchments and few pickets. Beyond Fraley and Seay Fields the Confederate army from Corinth has crept up in battle order. Around midnight Colonel Peabody of Prentiss's division sends a patrol out to Seay Field after reports of enemy sightings.",
+   "positions": {
+    "sherman": {
+     "at": [
+      -88.355103,
+      35.133269
+     ],
+     "facing": 195,
+     "width": 1500,
+     "depth": 40,
+     "conjectural": true
+    },
+    "prentiss": {
+     "at": [
+      -88.346305,
+      35.126524
+     ],
+     "facing": 195,
+     "width": 1300,
+     "depth": 40,
+     "conjectural": true
+    },
+    "mcclernand": {
+     "at": [
+      -88.343006,
+      35.140913
+     ],
+     "facing": 195,
+     "width": 1400,
+     "depth": 40,
+     "conjectural": true
+    },
+    "hurlbut": {
+     "at": [
+      -88.328711,
+      35.143611
+     ],
+     "facing": 195,
+     "width": 1200,
+     "depth": 40,
+     "conjectural": true
+    },
+    "w-wallace": {
+     "at": [
+      -88.326512,
+      35.148108
+     ],
+     "facing": 195,
+     "width": 1000,
+     "depth": 40,
+     "conjectural": true
+    },
+    "stuart": {
+     "at": [
+      -88.319364,
+      35.127873
+     ],
+     "facing": 195,
+     "width": 600,
+     "depth": 40,
+     "conjectural": true
+    },
+    "hardee": {
+     "at": [
+      -88.366099,
+      35.113034
+     ],
+     "facing": 15,
+     "width": 2200,
+     "depth": 60,
+     "conjectural": true
+    },
+    "bragg": {
+     "at": [
+      -88.367199,
+      35.107638
+     ],
+     "facing": 15,
+     "width": 2000,
+     "depth": 60,
+     "conjectural": true
+    },
+    "polk": {
+     "at": [
+      -88.371597,
+      35.102242
+     ],
+     "facing": 15,
+     "width": 1400,
+     "depth": 60,
+     "frame": false,
+     "conjectural": true
+    },
+    "breckinridge": {
+     "at": [
+      -88.359501,
+      35.100444
+     ],
+     "facing": 15,
+     "width": 1200,
+     "depth": 60,
+     "frame": false,
+     "conjectural": true
+    },
+    "hardcastle": {
+     "at": [
+      -88.360601,
+      35.120678
+     ],
+     "facing": 15,
+     "width": 220,
+     "depth": 20,
+     "conjectural": true
+    },
+    "powell": {
+     "at": [
+      -88.348505,
+      35.125625
+     ],
+     "facing": 215,
+     "width": 130,
+     "depth": 20,
+     "conjectural": true
+    }
+   },
+   "entities": [
+    {
+     "name": "Ulysses S. Grant",
+     "wikidata": "Q34836",
+     "role": "Union commander, at Savannah",
+     "show": false
+    },
+    {
+     "name": "Albert Sidney Johnston",
+     "wikidata": "Q361140",
+     "role": "Confederate commander"
+    }
+   ],
+   "features": {
+    "camp-prentiss": {
+     "state": "held"
+    },
+    "camp-sherman": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "fraley",
+   "title": "Shots at Fraley Field",
+   "time": "About 5:00 am",
+   "narrative": "Major Powell's five companies walk down a farm road toward Seay Field and meet Major Hardcastle's Mississippi skirmishers in the corner of Fraley's cotton field. The firefight lasts for over an hour. At about 5:30 Johnston hears it and orders a general attack, leaving Beauregard to direct men and supplies from the rear. Powell's fight partly spoils the surprise, giving thousands of Union soldiers a short warning, though Sherman is not convinced of a real attack until, on a ride toward Rea Field after 7:00, he is slightly wounded and an orderly is shot dead.",
+   "positions": {
+    "powell": {
+     "at": [
+      -88.357632,
+      35.123287
+     ],
+     "state": "engaged"
+    },
+    "hardcastle": {
+     "state": "engaged"
+    },
+    "hardee": {
+     "at": [
+      -88.3639,
+      35.116632
+     ]
+    },
+    "bragg": {
+     "at": [
+      -88.364999,
+      35.112135
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "powell",
+     "type": "advance",
+     "path": [
+      [
+       -88.348505,
+       35.125625
+      ],
+      [
+       -88.357632,
+       35.123287
+      ]
+     ]
+    },
+    {
+     "unit": "hardee",
+     "type": "advance",
+     "path": [
+      [
+       -88.366099,
+       35.113034
+      ],
+      [
+       -88.3639,
+       35.116632
+      ]
+     ]
+    },
+    {
+     "unit": "bragg",
+     "type": "advance",
+     "path": [
+      [
+       -88.367199,
+       35.107638
+      ],
+      [
+       -88.364999,
+       35.112135
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -88.358951,
+      35.122387
+     ],
+     "text": "First shots, about 5:00",
+     "kind": "clash"
+    }
+   ],
+   "entities": [
+    {
+     "name": "P. G. T. Beauregard",
+     "wikidata": "Q313976",
+     "role": "Confederate second in command"
+    }
+   ]
+  },
+  {
+   "id": "line",
+   "title": "A three-mile wave",
+   "time": "Around 7:30 am",
+   "narrative": "It takes about an hour to ready all the Confederate brigades. Hardee and Bragg begin the advance with their divisions in a single line almost three miles wide. At about 7:30 Beauregard orders Polk and Breckinridge in on the left and right, but this only lengthens the line. Corps are intermingled, so each corps commander takes a sector rather than his own men. The attack is a plain frontal push, and it carries no extra weight on the east side, which was the flank the Confederates meant to turn.",
+   "positions": {
+    "polk": {
+     "at": [
+      -88.371597,
+      35.122927
+     ],
+     "frame": true
+    },
+    "hardee": {
+     "at": [
+      -88.358401,
+      35.124276
+     ],
+     "width": 1400
+    },
+    "bragg": {
+     "at": [
+      -88.343006,
+      35.123826
+     ],
+     "width": 1300
+    },
+    "breckinridge": {
+     "at": [
+      -88.329811,
+      35.124725
+     ],
+     "width": 1000,
+     "frame": true
+    },
+    "powell": {
+     "at": [
+      -88.354003,
+      35.128323
+     ],
+     "state": "wavering"
+    },
+    "hardcastle": {
+     "at": [
+      -88.357302,
+      35.128323
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "polk",
+     "type": "advance",
+     "path": [
+      [
+       -88.371597,
+       35.102242
+      ],
+      [
+       -88.371597,
+       35.122927
+      ]
+     ]
+    },
+    {
+     "unit": "hardee",
+     "type": "advance",
+     "path": [
+      [
+       -88.3639,
+       35.116632
+      ],
+      [
+       -88.358401,
+       35.124276
+      ]
+     ]
+    },
+    {
+     "unit": "bragg",
+     "type": "advance",
+     "path": [
+      [
+       -88.364999,
+       35.112135
+      ],
+      [
+       -88.343006,
+       35.123826
+      ]
+     ]
+    },
+    {
+     "unit": "breckinridge",
+     "type": "advance",
+     "path": [
+      [
+       -88.359501,
+       35.100444
+      ],
+      [
+       -88.329811,
+       35.124725
+      ]
+     ]
+    },
+    {
+     "unit": "powell",
+     "type": "retreat",
+     "path": [
+      [
+       -88.357632,
+       35.123287
+      ],
+      [
+       -88.354003,
+       35.128323
+      ]
+     ]
+    },
+    {
+     "unit": "hardcastle",
+     "type": "advance",
+     "path": [
+      [
+       -88.360601,
+       35.120678
+      ],
+      [
+       -88.357302,
+       35.128323
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "camps-overrun",
+   "title": "The camps fall",
+   "time": "8:30 - 9:30 am",
+   "narrative": "Sherman's raw regiments face a frontal assault by Hardee, Bragg and Polk; some break, but he slowly falls back to a position behind Shiloh Church. Peabody is killed, and by 8:30 his brigade is pushed north; Prentiss's remaining brigade holds a little longer against Gladden and Chalmers and loses its camp near 9:00. The Confederates stop to loot the tents, which gives Prentiss time to withdraw northward. Hurlbut, meeting fleeing men on the Hamburg-Savannah road near Wicker Field, settles his brigades farther south near a peach orchard.",
+   "positions": {
+    "hardee": {
+     "at": [
+      -88.357302,
+      35.13192
+     ],
+     "state": "engaged",
+     "width": 1100
+    },
+    "bragg": {
+     "at": [
+      -88.344106,
+      35.129672
+     ],
+     "state": "engaged"
+    },
+    "polk": {
+     "at": [
+      -88.370498,
+      35.130121
+     ],
+     "state": "engaged",
+     "width": 1100
+    },
+    "sherman": {
+     "at": [
+      -88.354003,
+      35.138215
+     ],
+     "state": "engaged"
+    },
+    "prentiss": {
+     "at": [
+      -88.339708,
+      35.13192
+     ],
+     "state": "wavering",
+     "width": 900
+    },
+    "hardcastle": {
+     "state": "hidden"
+    },
+    "mcclernand": {
+     "at": [
+      -88.348505,
+      35.138665
+     ]
+    },
+    "hurlbut": {
+     "at": [
+      -88.33091,
+      35.133719
+     ],
+     "width": 800
+    },
+    "powell": {
+     "at": [
+      -88.346305,
+      35.132819
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hardee",
+     "type": "attack",
+     "path": [
+      [
+       -88.358401,
+       35.124276
+      ],
+      [
+       -88.357302,
+       35.13192
+      ]
+     ]
+    },
+    {
+     "unit": "bragg",
+     "type": "attack",
+     "path": [
+      [
+       -88.343006,
+       35.123826
+      ],
+      [
+       -88.344106,
+       35.129672
+      ]
+     ]
+    },
+    {
+     "unit": "polk",
+     "type": "attack",
+     "path": [
+      [
+       -88.371597,
+       35.122927
+      ],
+      [
+       -88.370498,
+       35.130121
+      ]
+     ]
+    },
+    {
+     "unit": "sherman",
+     "type": "retreat",
+     "path": [
+      [
+       -88.355103,
+       35.133269
+      ],
+      [
+       -88.354003,
+       35.138215
+      ]
+     ]
+    },
+    {
+     "unit": "prentiss",
+     "type": "retreat",
+     "path": [
+      [
+       -88.346305,
+       35.126524
+      ],
+      [
+       -88.339708,
+       35.13192
+      ]
+     ]
+    },
+    {
+     "unit": "mcclernand",
+     "type": "advance",
+     "path": [
+      [
+       -88.343006,
+       35.140913
+      ],
+      [
+       -88.348505,
+       35.138665
+      ]
+     ]
+    },
+    {
+     "unit": "hurlbut",
+     "type": "advance",
+     "path": [
+      [
+       -88.328711,
+       35.143611
+      ],
+      [
+       -88.33091,
+       35.133719
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -88.351804,
+      35.130571
+     ],
+     "text": "Camps looted",
+     "kind": "event"
+    }
+   ],
+   "features": {
+    "camp-prentiss": {
+     "state": "captured"
+    },
+    "camp-sherman": {
+     "state": "captured"
+    }
+   }
+  },
+  {
+   "id": "left",
+   "title": "Grant lands; the left is pressed",
+   "time": "9:00 - 10:30 am",
+   "narrative": "Grant, on crutches after a fall from his horse, hears the guns at Savannah, orders Nelson up the east bank, tells Lew Wallace to be ready at Crump's Landing, and reaches the landing about 9:00 to find stragglers piling up. W.H.L. Wallace's brigades take positions near Duncan Field and the Sunken Road, where the early fight is mostly artillery. Johnston takes a reported flank force for a threat and sends Breckinridge to his right. What had been found was Stuart's camp near Lick Creek, now attacked by Chalmers and Jackson.",
+   "positions": {
+    "grant": {
+     "at": [
+      -88.32305,
+      35.15032
+     ],
+     "facing": 195,
+     "width": 10,
+     "depth": 10
+    },
+    "w-wallace": {
+     "at": [
+      -88.336958,
+      35.135068
+     ],
+     "facing": 205,
+     "width": 700,
+     "state": "ready"
+    },
+    "mcarthur": {
+     "at": [
+      -88.324312,
+      35.130121
+     ],
+     "facing": 195,
+     "width": 500,
+     "depth": 30,
+     "conjectural": true
+    },
+    "chalmers-jackson": {
+     "at": [
+      -88.319914,
+      35.122927
+     ],
+     "facing": 15,
+     "width": 900,
+     "depth": 50,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "stuart": {
+     "at": [
+      -88.319364,
+      35.126974
+     ],
+     "state": "engaged"
+    },
+    "breckinridge": {
+     "at": [
+      -88.325412,
+      35.122027
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "w-wallace",
+     "type": "advance",
+     "path": [
+      [
+       -88.326512,
+       35.148108
+      ],
+      [
+       -88.336958,
+       35.135068
+      ]
+     ]
+    },
+    {
+     "unit": "chalmers-jackson",
+     "type": "attack",
+     "path": [
+      [
+       -88.320464,
+       35.120229
+      ],
+      [
+       -88.319914,
+       35.122927
+      ]
+     ]
+    },
+    {
+     "unit": "breckinridge",
+     "type": "march",
+     "path": [
+      [
+       -88.329811,
+       35.124725
+      ],
+      [
+       -88.325412,
+       35.122027
+      ]
+     ]
+    }
+   ],
+   "entities": [
+    {
+     "name": "Ulysses S. Grant",
+     "wikidata": "Q34836",
+     "role": "Union commander",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "crossroads",
+   "title": "A continuous Union front",
+   "time": "10:00 - 11:30 am",
+   "narrative": "By shortly after 10:00 the broken Sherman has re-formed north of the church near the crossroads of the Hamburg-Purdy and Pittsburg-Corinth roads, and for the first time the Union has an unbroken line, from Sherman and McClernand across Wallace and Prentiss at the Sunken Road to Hurlbut at the Peach Orchard, McArthur and Stuart. At 11:00 the Confederates attack Sherman and McClernand again with parts of seven brigades, take the Hamburg-Purdy Road by 11:20 and push both divisions back about 200 yards. On the far left most of the 71st Ohio flees from Stuart's brigade, and Stuart is wounded.",
+   "positions": {
+    "sherman": {
+     "at": [
+      -88.354003,
+      35.140464
+     ],
+     "width": 900
+    },
+    "mcclernand": {
+     "at": [
+      -88.345756,
+      35.140014
+     ],
+     "width": 900,
+     "state": "engaged"
+    },
+    "w-wallace": {
+     "at": [
+      -88.339158,
+      35.136596
+     ],
+     "state": "engaged"
+    },
+    "prentiss": {
+     "at": [
+      -88.335309,
+      35.134348
+     ],
+     "width": 500,
+     "state": "engaged"
+    },
+    "hurlbut": {
+     "at": [
+      -88.330361,
+      35.132819
+     ],
+     "width": 900,
+     "state": "engaged"
+    },
+    "hardee": {
+     "at": [
+      -88.357302,
+      35.135068
+     ]
+    },
+    "bragg": {
+     "at": [
+      -88.345756,
+      35.135967
+     ]
+    },
+    "polk": {
+     "at": [
+      -88.370498,
+      35.136417
+     ]
+    },
+    "powell": {
+     "at": [
+      -88.348505,
+      35.141813
+     ]
+    },
+    "stuart": {
+     "at": [
+      -88.318264,
+      35.128323
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "prentiss",
+     "type": "retreat",
+     "path": [
+      [
+       -88.339708,
+       35.13192
+      ],
+      [
+       -88.335309,
+       35.134348
+      ]
+     ]
+    },
+    {
+     "unit": "hardee",
+     "type": "attack",
+     "path": [
+      [
+       -88.357302,
+       35.13192
+      ],
+      [
+       -88.357302,
+       35.135068
+      ]
+     ]
+    },
+    {
+     "unit": "bragg",
+     "type": "attack",
+     "path": [
+      [
+       -88.344106,
+       35.129672
+      ],
+      [
+       -88.345756,
+       35.135967
+      ]
+     ]
+    },
+    {
+     "unit": "polk",
+     "type": "attack",
+     "path": [
+      [
+       -88.370498,
+       35.130121
+      ],
+      [
+       -88.370498,
+       35.136417
+      ]
+     ]
+    },
+    {
+     "unit": "powell",
+     "type": "retreat",
+     "path": [
+      [
+       -88.346305,
+       35.132819
+      ],
+      [
+       -88.348505,
+       35.141813
+      ]
+     ]
+    },
+    {
+     "unit": "stuart",
+     "type": "retreat",
+     "path": [
+      [
+       -88.319364,
+       35.126974
+      ],
+      [
+       -88.318264,
+       35.128323
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -88.351804,
+      35.136956
+     ],
+     "text": "Crossroads held, then lost",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "johnston",
+   "title": "Johnston is killed",
+   "time": "About 2:30 pm",
+   "narrative": "At the Sunken Road the Confederates attack across open ground against Union troops sheltered by hickory and oak trees, and Prentiss beats off three tries by Gibson's brigade. Farther east, Johnston rides ahead of Breckinridge's line, is hit in the leg, and bleeds to death from a torn artery about 100 yards south of the Bell farm at 2:30; his personal physician had been sent elsewhere. Beauregard takes formal command. On the far left Stuart's brigade is done by 2:30 and McArthur falls back north of the Peach Orchard. The Confederate drive there stalls, more from exhaustion and disorder than grief, and many men drink from what is later called Bloody Pond.",
+   "positions": {
+    "johnston": {
+     "at": [
+      -88.329261,
+      35.129672
+     ],
+     "facing": 15,
+     "width": 10,
+     "depth": 10,
+     "state": "killed"
+    },
+    "breckinridge": {
+     "at": [
+      -88.328711,
+      35.129222
+     ],
+     "state": "engaged"
+    },
+    "mcarthur": {
+     "at": [
+      -88.324862,
+      35.134438
+     ],
+     "state": "wavering"
+    },
+    "stuart": {
+     "at": [
+      -88.321563,
+      35.135967
+     ],
+     "width": 450
+    },
+    "chalmers-jackson": {
+     "at": [
+      -88.320464,
+      35.131021
+     ]
+    },
+    "powell": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "breckinridge",
+     "type": "attack",
+     "path": [
+      [
+       -88.325412,
+       35.122027
+      ],
+      [
+       -88.328711,
+       35.129222
+      ]
+     ]
+    },
+    {
+     "unit": "mcarthur",
+     "type": "retreat",
+     "path": [
+      [
+       -88.324312,
+       35.130121
+      ],
+      [
+       -88.324862,
+       35.134438
+      ]
+     ]
+    },
+    {
+     "unit": "stuart",
+     "type": "retreat",
+     "path": [
+      [
+       -88.318264,
+       35.128323
+      ],
+      [
+       -88.321563,
+       35.135967
+      ]
+     ]
+    },
+    {
+     "unit": "chalmers-jackson",
+     "type": "attack",
+     "path": [
+      [
+       -88.319914,
+       35.122927
+      ],
+      [
+       -88.320464,
+       35.131021
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -88.33212,
+      35.133359
+     ],
+     "text": "Bloody Pond",
+     "kind": "label"
+    },
+    {
+     "at": [
+      -88.329261,
+      35.129672
+     ],
+     "text": "Johnston dies, 2:30",
+     "kind": "death"
+    }
+   ],
+   "entities": [
+    {
+     "name": "Albert Sidney Johnston",
+     "wikidata": "Q361140",
+     "role": "killed south of the Bell farm",
+     "show": false
+    }
+   ]
+  },
+  {
+   "id": "hornets-nest",
+   "title": "The Hornet's Nest falls",
+   "time": "3:30 - 5:30 pm",
+   "narrative": "The Confederates assemble Ruggles's battery, more than fifty guns, around Duncan Field, the largest concentration of field artillery yet seen in North America, and by 4:30 all are firing. Hurlbut leaves the east side and McClernand falls back half a mile on the west. W.H.L. Wallace leads his division north and is mortally wounded at about 4:15, and over a thousand Union men are captured in Hell's Hollow. Around 5:30 Prentiss and roughly 2,200 men surrender, after the stand has bought Grant time for a last line.",
+   "positions": {
+    "ruggles": {
+     "at": [
+      -88.341907,
+      35.133089
+     ],
+     "facing": 20,
+     "width": 700,
+     "depth": 25,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "w-wallace": {
+     "at": [
+      -88.335309,
+      35.143162
+     ],
+     "state": "wavering"
+    },
+    "prentiss": {
+     "state": "captured",
+     "by": "confed",
+     "width": 700
+    },
+    "hurlbut": {
+     "at": [
+      -88.324312,
+      35.14496
+     ],
+     "state": "ready",
+     "width": 700
+    },
+    "mcclernand": {
+     "at": [
+      -88.344106,
+      35.14496
+     ],
+     "state": "ready"
+    },
+    "sherman": {
+     "at": [
+      -88.352903,
+      35.14541
+     ],
+     "state": "ready"
+    },
+    "hardee": {
+     "at": [
+      -88.355103,
+      35.139564
+     ]
+    },
+    "bragg": {
+     "at": [
+      -88.343006,
+      35.137316
+     ],
+     "width": 1000
+    },
+    "breckinridge": {
+     "at": [
+      -88.327611,
+      35.135517
+     ]
+    },
+    "polk": {
+     "at": [
+      -88.3639,
+      35.140014
+     ]
+    },
+    "stuart": {
+     "state": "hidden"
+    },
+    "mcarthur": {
+     "state": "hidden"
+    },
+    "chalmers-jackson": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ruggles",
+     "type": "fire",
+     "path": [
+      [
+       -88.341907,
+       35.133089
+      ],
+      [
+       -88.336958,
+       35.135068
+      ]
+     ]
+    },
+    {
+     "unit": "w-wallace",
+     "type": "retreat",
+     "path": [
+      [
+       -88.339158,
+       35.136596
+      ],
+      [
+       -88.335309,
+       35.143162
+      ]
+     ]
+    },
+    {
+     "unit": "hurlbut",
+     "type": "retreat",
+     "path": [
+      [
+       -88.330361,
+       35.132819
+      ],
+      [
+       -88.324312,
+       35.14496
+      ]
+     ]
+    },
+    {
+     "unit": "mcclernand",
+     "type": "retreat",
+     "path": [
+      [
+       -88.345756,
+       35.140014
+      ],
+      [
+       -88.344106,
+       35.14496
+      ]
+     ]
+    },
+    {
+     "unit": "sherman",
+     "type": "retreat",
+     "path": [
+      [
+       -88.354003,
+       35.140464
+      ],
+      [
+       -88.352903,
+       35.14541
+      ]
+     ]
+    },
+    {
+     "unit": "hardee",
+     "type": "attack",
+     "path": [
+      [
+       -88.357302,
+       35.135068
+      ],
+      [
+       -88.355103,
+       35.139564
+      ]
+     ]
+    },
+    {
+     "unit": "bragg",
+     "type": "attack",
+     "path": [
+      [
+       -88.345756,
+       35.135967
+      ],
+      [
+       -88.343006,
+       35.137316
+      ]
+     ]
+    },
+    {
+     "unit": "breckinridge",
+     "type": "attack",
+     "path": [
+      [
+       -88.328711,
+       35.129222
+      ],
+      [
+       -88.327611,
+       35.135517
+      ]
+     ]
+    },
+    {
+     "unit": "polk",
+     "type": "attack",
+     "path": [
+      [
+       -88.370498,
+       35.136417
+      ],
+      [
+       -88.3639,
+       35.140014
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -88.33311,
+      35.140014
+     ],
+     "text": "Hell's Hollow",
+     "kind": "capture",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "last-line",
+   "title": "Grant's last line",
+   "time": "5:30 - 6:30 pm",
+   "narrative": "With the Hornet's Nest gone, Grant's men hold a line from Pittsburg Landing to the Hamburg-Savannah Road and on to the north, stiffened by about 50 guns gathered by Colonel Webster and two gunboats. At the landing crowd 10,000 to 15,000 stragglers and noncombatants. Nelson's leading troops arrive from about 5:00 and the 36th Indiana takes the east end of the line; the gunboat Lexington puts 32 rounds into the attackers in ten minutes. The last attack is beaten off and shortly after 6:00 Beauregard calls it off. Critics long said he threw away a victory; modern historians such as Cunningham and Daniel reply that his army was disorganized, exhausted and short of ammunition.",
+   "positions": {
+    "gunboats": {
+     "at": [
+      -88.316065,
+      35.149007
+     ],
+     "facing": 200,
+     "width": 120,
+     "depth": 40,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "nelson": {
+     "at": [
+      -88.323213,
+      35.148557
+     ],
+     "facing": 195,
+     "width": 350,
+     "depth": 30,
+     "conjectural": true
+    },
+    "sherman": {
+     "at": [
+      -88.338608,
+      35.157101
+     ],
+     "width": 700,
+     "facing": 260
+    },
+    "mcclernand": {
+     "at": [
+      -88.335859,
+      35.151705
+     ],
+     "width": 500,
+     "facing": 250
+    },
+    "w-wallace": {
+     "at": [
+      -88.33256,
+      35.149007
+     ],
+     "width": 300,
+     "facing": 195,
+     "state": "ready"
+    },
+    "hurlbut": {
+     "at": [
+      -88.328161,
+      35.149007
+     ],
+     "width": 500
+    },
+    "bragg": {
+     "at": [
+      -88.336409,
+      35.143162
+     ]
+    },
+    "breckinridge": {
+     "at": [
+      -88.326512,
+      35.143611
+     ],
+     "state": "wavering"
+    },
+    "hardee": {
+     "at": [
+      -88.345756,
+      35.149457
+     ],
+     "facing": 70,
+     "state": "ready"
+    },
+    "polk": {
+     "at": [
+      -88.3639,
+      35.140913
+     ],
+     "state": "ready"
+    },
+    "ruggles": {
+     "at": [
+      -88.341357,
+      35.138215
+     ]
+    },
+    "grant": {
+     "at": [
+      -88.329811,
+      35.150356
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sherman",
+     "type": "retreat",
+     "path": [
+      [
+       -88.352903,
+       35.14541
+      ],
+      [
+       -88.338608,
+       35.157101
+      ]
+     ]
+    },
+    {
+     "unit": "mcclernand",
+     "type": "retreat",
+     "path": [
+      [
+       -88.344106,
+       35.14496
+      ],
+      [
+       -88.335859,
+       35.151705
+      ]
+     ]
+    },
+    {
+     "unit": "bragg",
+     "type": "attack",
+     "path": [
+      [
+       -88.343006,
+       35.137316
+      ],
+      [
+       -88.336409,
+       35.143162
+      ]
+     ]
+    },
+    {
+     "unit": "breckinridge",
+     "type": "attack",
+     "path": [
+      [
+       -88.327611,
+       35.135517
+      ],
+      [
+       -88.326512,
+       35.143611
+      ]
+     ]
+    },
+    {
+     "unit": "hardee",
+     "type": "advance",
+     "path": [
+      [
+       -88.355103,
+       35.139564
+      ],
+      [
+       -88.345756,
+       35.149457
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -88.316285,
+      35.153054
+     ],
+     "text": "Gunboats in the river",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "title": "Reinforcements in the rain",
+   "time": "Evening, 6 April",
+   "narrative": "At 7:15 pm Lew Wallace's fresh 5,800 arrive and form beside Sherman; Crittenden's division of Buell's army lands at the landing from 9:00, and in all Buell will bring nearly 18,000 men to the battle. Most Confederates fall back into the captured Union camps, and Beauregard spends the evening in Sherman's tent near the church. Rain begins at 10:00 and becomes a storm at midnight, while gunboat shells fall all night. Beauregard, told by telegram that Buell is in Alabama, issues no orders for the next day.",
+   "positions": {
+    "lew-wallace": {
+     "at": [
+      -88.340807,
+      35.164745
+     ],
+     "facing": 265,
+     "width": 900,
+     "depth": 40,
+     "strength_n": 5800,
+     "conjectural": true
+    },
+    "crittenden": {
+     "at": [
+      -88.325412,
+      35.151255
+     ],
+     "facing": 195,
+     "width": 600,
+     "depth": 40,
+     "conjectural": true
+    },
+    "beauregard": {
+     "at": [
+      -88.355103,
+      35.133269
+     ],
+     "facing": 15,
+     "width": 10,
+     "depth": 10
+    },
+    "hardee": {
+     "at": [
+      -88.355103,
+      35.133719
+     ],
+     "facing": 15
+    },
+    "bragg": {
+     "at": [
+      -88.347405,
+      35.131021
+     ],
+     "state": "ready"
+    },
+    "breckinridge": {
+     "at": [
+      -88.335309,
+      35.136417
+     ],
+     "state": "ready"
+    },
+    "polk": {
+     "at": [
+      -88.368298,
+      35.133719
+     ]
+    },
+    "ruggles": {
+     "at": [
+      -88.345206,
+      35.134618
+     ]
+    },
+    "prentiss": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "hardee",
+     "type": "retreat",
+     "path": [
+      [
+       -88.345756,
+       35.149457
+      ],
+      [
+       -88.355103,
+       35.133719
+      ]
+     ]
+    },
+    {
+     "unit": "bragg",
+     "type": "retreat",
+     "path": [
+      [
+       -88.336409,
+       35.143162
+      ],
+      [
+       -88.347405,
+       35.131021
+      ]
+     ]
+    },
+    {
+     "unit": "breckinridge",
+     "type": "retreat",
+     "path": [
+      [
+       -88.326512,
+       35.143611
+      ],
+      [
+       -88.335309,
+       35.136417
+      ]
+     ]
+    },
+    {
+     "unit": "polk",
+     "type": "retreat",
+     "path": [
+      [
+       -88.3639,
+       35.140913
+      ],
+      [
+       -88.368298,
+       35.133719
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -88.355103,
+      35.134618
+     ],
+     "text": "Beauregard in Sherman's tent",
+     "kind": "label"
+    }
+   ],
+   "entities": [
+    {
+     "name": "Don Carlos Buell",
+     "wikidata": "Q724339",
+     "role": "Union commander, Army of the Ohio",
+     "show": false
+    },
+    {
+     "name": "P. G. T. Beauregard",
+     "wikidata": "Q313976",
+     "role": "Confederate commander after Johnston"
+    }
+   ]
+  },
+  {
+   "id": "counter",
+   "title": "The Union counterattack",
+   "time": "7 April, morning",
+   "narrative": "The army that attacked yesterday is now outnumbered. Nelson opens Buell's attack at 5:00, Crittenden and then McCook come up on his right, and Lew Wallace drives Pond's exhausted brigade from Jones Field. At 10:30 Grant's four divisions advance together, and Cleburne's 800 men take heavy losses in a failed assault. Hazen's brigade suffers more than half of Nelson's losses at the Davis Wheat Field, and Hardee, slightly wounded, counterattacks. After three hours the fight near Sara Bell Field stalls and Nelson falls back to Wicker Field, but by noon Buell's men hold the Hornet's Nest.",
+   "positions": {
+    "mccook": {
+     "at": [
+      -88.343006,
+      35.137766
+     ],
+     "facing": 195,
+     "width": 700,
+     "depth": 40,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "nelson": {
+     "at": [
+      -88.330361,
+      35.135337
+     ],
+     "state": "engaged"
+    },
+    "crittenden": {
+     "at": [
+      -88.335309,
+      35.136866
+     ],
+     "state": "engaged",
+     "width": 700
+    },
+    "lew-wallace": {
+     "at": [
+      -88.358951,
+      35.143162
+     ],
+     "facing": 195,
+     "state": "engaged"
+    },
+    "sherman": {
+     "at": [
+      -88.350154,
+      35.140913
+     ],
+     "facing": 195,
+     "state": "engaged",
+     "width": 600
+    },
+    "mcclernand": {
+     "at": [
+      -88.342457,
+      35.140464
+     ],
+     "facing": 195,
+     "state": "engaged",
+     "width": 600
+    },
+    "hurlbut": {
+     "at": [
+      -88.329261,
+      35.14541
+     ]
+    },
+    "w-wallace": {
+     "at": [
+      -88.334209,
+      35.148557
+     ],
+     "width": 400
+    },
+    "hardee": {
+     "at": [
+      -88.330361,
+      35.130571
+     ],
+     "state": "engaged"
+    },
+    "bragg": {
+     "at": [
+      -88.351804,
+      35.135967
+     ],
+     "state": "engaged"
+    },
+    "breckinridge": {
+     "at": [
+      -88.343006,
+      35.13147
+     ],
+     "state": "engaged",
+     "width": 800
+    },
+    "polk": {
+     "at": [
+      -88.364999,
+      35.137766
+     ],
+     "state": "engaged"
+    },
+    "beauregard": {
+     "at": [
+      -88.348505,
+      35.133269
+     ]
+    },
+    "ruggles": {
+     "at": [
+      -88.348505,
+      35.129222
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nelson",
+     "type": "advance",
+     "path": [
+      [
+       -88.323213,
+       35.148557
+      ],
+      [
+       -88.330361,
+       35.135337
+      ]
+     ]
+    },
+    {
+     "unit": "crittenden",
+     "type": "advance",
+     "path": [
+      [
+       -88.325412,
+       35.151255
+      ],
+      [
+       -88.335309,
+       35.136866
+      ]
+     ]
+    },
+    {
+     "unit": "lew-wallace",
+     "type": "advance",
+     "path": [
+      [
+       -88.340807,
+       35.164745
+      ],
+      [
+       -88.347625,
+       35.148288
+      ],
+      [
+       -88.358951,
+       35.143162
+      ]
+     ]
+    },
+    {
+     "unit": "sherman",
+     "type": "advance",
+     "path": [
+      [
+       -88.338608,
+       35.157101
+      ],
+      [
+       -88.350154,
+       35.140913
+      ]
+     ]
+    },
+    {
+     "unit": "mcclernand",
+     "type": "advance",
+     "path": [
+      [
+       -88.335859,
+       35.151705
+      ],
+      [
+       -88.342457,
+       35.140464
+      ]
+     ]
+    },
+    {
+     "unit": "hardee",
+     "type": "attack",
+     "path": [
+      [
+       -88.355103,
+       35.133719
+      ],
+      [
+       -88.330361,
+       35.130571
+      ]
+     ]
+    },
+    {
+     "unit": "bragg",
+     "type": "attack",
+     "path": [
+      [
+       -88.347405,
+       35.131021
+      ],
+      [
+       -88.351804,
+       35.135967
+      ]
+     ]
+    },
+    {
+     "unit": "polk",
+     "type": "attack",
+     "path": [
+      [
+       -88.368298,
+       35.133719
+      ],
+      [
+       -88.364999,
+       35.137766
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -88.338278,
+      35.130931
+     ],
+     "text": "Davis Wheat Field",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "withdrawal",
+   "title": "Beauregard withdraws",
+   "time": "7 April, afternoon",
+   "narrative": "Buell attacks again shortly after noon and Nelson and Crittenden reach the Hamburg-Purdy Road within two hours. From 1:30 McCook swings west, so Bragg has Lew Wallace, Sherman and McClernand in front and McCook on his flank. Union troops cross the road at 2:30. Van Dorn's 20,000 men are still far away, so from about 1:00 Beauregard prepares to retreat, and Breckinridge forms a rear guard near the church. The last guns leave for Corinth around 3:30. Grant and Buell do not pursue, and that evening the rain turns to hail.",
+   "positions": {
+    "nelson": {
+     "at": [
+      -88.328711,
+      35.127873
+     ],
+     "state": "ready"
+    },
+    "crittenden": {
+     "at": [
+      -88.335859,
+      35.128143
+     ],
+     "state": "ready"
+    },
+    "mccook": {
+     "at": [
+      -88.346855,
+      35.137766
+     ],
+     "facing": 265,
+     "state": "ready"
+    },
+    "lew-wallace": {
+     "at": [
+      -88.3639,
+      35.137766
+     ],
+     "state": "ready"
+    },
+    "sherman": {
+     "at": [
+      -88.356752,
+      35.138665
+     ],
+     "state": "ready"
+    },
+    "mcclernand": {
+     "at": [
+      -88.352353,
+      35.135068
+     ],
+     "state": "ready"
+    },
+    "hardee": {
+     "at": [
+      -88.348505,
+      35.125625
+     ],
+     "state": "ready"
+    },
+    "bragg": {
+     "at": [
+      -88.357302,
+      35.120229
+     ],
+     "state": "ready"
+    },
+    "polk": {
+     "at": [
+      -88.364999,
+      35.11843
+     ],
+     "state": "ready"
+    },
+    "ruggles": {
+     "at": [
+      -88.3617,
+      35.115732
+     ],
+     "state": "ready"
+    },
+    "breckinridge": {
+     "at": [
+      -88.355103,
+      35.13147
+     ],
+     "state": "ready",
+     "width": 900
+    },
+    "beauregard": {
+     "at": [
+      -88.358401,
+      35.123826
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nelson",
+     "type": "advance",
+     "path": [
+      [
+       -88.330361,
+       35.135337
+      ],
+      [
+       -88.328711,
+       35.127873
+      ]
+     ]
+    },
+    {
+     "unit": "crittenden",
+     "type": "advance",
+     "path": [
+      [
+       -88.335309,
+       35.136866
+      ],
+      [
+       -88.335859,
+       35.128143
+      ]
+     ]
+    },
+    {
+     "unit": "mccook",
+     "type": "advance",
+     "path": [
+      [
+       -88.343006,
+       35.137766
+      ],
+      [
+       -88.346855,
+       35.137766
+      ]
+     ]
+    },
+    {
+     "unit": "lew-wallace",
+     "type": "advance",
+     "path": [
+      [
+       -88.358951,
+       35.143162
+      ],
+      [
+       -88.3639,
+       35.137766
+      ]
+     ]
+    },
+    {
+     "unit": "sherman",
+     "type": "advance",
+     "path": [
+      [
+       -88.350154,
+       35.140913
+      ],
+      [
+       -88.356752,
+       35.138665
+      ]
+     ]
+    },
+    {
+     "unit": "mcclernand",
+     "type": "advance",
+     "path": [
+      [
+       -88.342457,
+       35.140464
+      ],
+      [
+       -88.352353,
+       35.135068
+      ]
+     ]
+    },
+    {
+     "unit": "hardee",
+     "type": "retreat",
+     "path": [
+      [
+       -88.330361,
+       35.130571
+      ],
+      [
+       -88.348505,
+       35.125625
+      ]
+     ]
+    },
+    {
+     "unit": "bragg",
+     "type": "retreat",
+     "path": [
+      [
+       -88.351804,
+       35.135967
+      ],
+      [
+       -88.357302,
+       35.120229
+      ]
+     ]
+    },
+    {
+     "unit": "polk",
+     "type": "retreat",
+     "path": [
+      [
+       -88.364999,
+       35.137766
+      ],
+      [
+       -88.364999,
+       35.11843
+      ]
+     ]
+    },
+    {
+     "unit": "ruggles",
+     "type": "retreat",
+     "path": [
+      [
+       -88.348505,
+       35.129222
+      ],
+      [
+       -88.3617,
+       35.115732
+      ]
+     ]
+    },
+    {
+     "unit": "breckinridge",
+     "type": "retreat",
+     "path": [
+      [
+       -88.343006,
+       35.13147
+      ],
+      [
+       -88.355103,
+       35.13147
+      ]
+     ]
+    },
+    {
+     "unit": "beauregard",
+     "type": "retreat",
+     "path": [
+      [
+       -88.348505,
+       35.133269
+      ],
+      [
+       -88.358401,
+       35.123826
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -88.355652,
+      35.134168
+     ],
+     "text": "Rear guard at Shiloh Church",
+     "kind": "event"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3493 @@
+{
+ "schema": 3,
+ "slug": "french-invasion-of-russia",
+ "kind": "campaign",
+ "entity": {
+  "name": "French Invasion of Russia",
+  "wikidata": "Q179250"
+ },
+ "title": "French invasion of Russia, 1812",
+ "date_label": "June - December 1812",
+ "year": 1812,
+ "period": {
+  "start": {
+   "year": 1812,
+   "month": 6,
+   "day": 24
+  },
+  "end": {
+   "year": 1812,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   29.5,
+   55.0
+  ],
+  "zoom": 4.6
+ },
+ "intro": "On 24 June 1812 Napoleon crossed the Neman with the largest army Europe had yet seen, a multinational Grande Armee\nof roughly 400,000 to 500,000 men, to force the Russian Empire back into the blockade of Britain. The Russians, outnumbered at the start,\nrefused a decisive battle and drew the invaders deep into Belarus and western Russia. Smolensk fell in August, and the bloody\nstand at Borodino on 7 September opened the way to Moscow, which Napoleon entered on 14 September. But the city burned, the tsar\ndid not negotiate, and the army that left on 19 October was worn away on the road back by hunger, Cossack raids and, from\nNovember, snow and frost. Follow the advance, the\ncapture of Moscow and the long retreat to the Neman.",
+ "outcome": "Russian victory: the Grande Armee was destroyed, with around a million soldiers and civilians dead, and Napoleon's hold on central Europe began to loosen.",
+ "uncertainty": "All march lines and unit positions between named places are reconstructed from the road network and the narrative, as is the\nhull of ground held by the French. Bagration's and Barclay's retreat paths, the north-flank positions near Polotsk and Riga and\nthe Tarutino camp point and the Wittgenstein and Chichagov positions at the Berezina are approximate. Strengths and casualties vary widely between sources: the French and allied\ntotal is given as 600,000-685,000 men and losses as 580,000-630,000, while Russian casualties are given as about 410,000, with about\n210,000 dead (Bogdanovich); another count puts Russian losses at about 250,000 men. About 40,000 men are said to have got\nacross the Berezina, though the main article gives 33,000 as the French strength there. Kutuzov's appointment in place of\nBarclay is dated 20 August in one account and 29 August in another, so the story gives no day.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "French and allied advance and retreat (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Ground held by the French",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Russian armies",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "French invasion of Russia — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/French_invasion_of_Russia",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Berezina — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Berezina",
+   "kind": "web"
+  },
+  {
+   "title": "Council at Fili — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Council_at_Fili",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "f",
+   "name": "Grande Armee",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "First French Empire",
+    "wikidata": "Q71084"
+   }
+  },
+  {
+   "id": "r",
+   "name": "Russian Empire",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Russian Empire",
+    "wikidata": "Q34266"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "main",
+   "side": "f",
+   "kind": "army",
+   "label": "Napoleon and the main army"
+  },
+  {
+   "id": "right",
+   "side": "f",
+   "kind": "army",
+   "label": "Right wing (Jerome, then Davout)"
+  },
+  {
+   "id": "north",
+   "side": "f",
+   "kind": "army",
+   "label": "Oudinot and St-Cyr"
+  },
+  {
+   "id": "mac",
+   "side": "f",
+   "kind": "army",
+   "label": "Macdonald's left wing"
+  },
+  {
+   "id": "rus1",
+   "side": "r",
+   "kind": "army",
+   "label": "Barclay, then Kutuzov"
+  },
+  {
+   "id": "rus2",
+   "side": "r",
+   "kind": "army",
+   "label": "Bagration's Second Army"
+  },
+  {
+   "id": "witt",
+   "side": "r",
+   "kind": "army",
+   "label": "Wittgenstein"
+  },
+  {
+   "id": "chich",
+   "side": "r",
+   "kind": "army",
+   "label": "Chichagov"
+  }
+ ],
+ "features": [
+  {
+   "id": "kaunas",
+   "kind": "city",
+   "label": "Kaunas",
+   "at": [
+    23.904,
+    54.898
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kaunas"
+   }
+  },
+  {
+   "id": "vilnius",
+   "kind": "city",
+   "label": "Vilnius",
+   "at": [
+    25.283,
+    54.687
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vilnius",
+    "wikidata": "Q216"
+   }
+  },
+  {
+   "id": "tilsit",
+   "kind": "town",
+   "label": "Tilsit",
+   "at": [
+    21.888,
+    55.081
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tilsit"
+   }
+  },
+  {
+   "id": "grodno",
+   "kind": "city",
+   "label": "Grodno",
+   "at": [
+    23.834,
+    53.683
+   ],
+   "active": false,
+   "entity": {
+    "name": "Grodno"
+   }
+  },
+  {
+   "id": "minsk",
+   "kind": "city",
+   "label": "Minsk",
+   "at": [
+    27.562,
+    53.902
+   ],
+   "active": false,
+   "entity": {
+    "name": "Minsk"
+   }
+  },
+  {
+   "id": "mogilev",
+   "kind": "city",
+   "label": "Mogilev",
+   "at": [
+    30.343,
+    53.909
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mogilev"
+   }
+  },
+  {
+   "id": "vitebsk",
+   "kind": "city",
+   "label": "Vitebsk",
+   "at": [
+    30.207,
+    55.193
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vitebsk"
+   }
+  },
+  {
+   "id": "polotsk",
+   "kind": "city",
+   "label": "Polotsk",
+   "at": [
+    28.768,
+    55.485
+   ],
+   "active": false,
+   "entity": {
+    "name": "Polotsk"
+   }
+  },
+  {
+   "id": "riga",
+   "kind": "city",
+   "label": "Riga",
+   "at": [
+    24.105,
+    56.949
+   ],
+   "active": false,
+   "entity": {
+    "name": "Riga"
+   }
+  },
+  {
+   "id": "moscow",
+   "kind": "city",
+   "label": "Moscow",
+   "at": [
+    37.617,
+    55.751
+   ],
+   "active": false,
+   "entity": {
+    "name": "Moscow",
+    "wikidata": "Q649"
+   }
+  },
+  {
+   "id": "krasny",
+   "kind": "town",
+   "label": "Krasny",
+   "at": [
+    31.439,
+    54.569
+   ],
+   "active": false,
+   "entity": {
+    "name": "Krasny"
+   }
+  },
+  {
+   "id": "orsha",
+   "kind": "town",
+   "label": "Orsha",
+   "at": [
+    30.429,
+    54.511
+   ],
+   "active": false,
+   "entity": {
+    "name": "Orsha"
+   }
+  },
+  {
+   "id": "borisov",
+   "kind": "town",
+   "label": "Borisov",
+   "at": [
+    28.512,
+    54.224
+   ],
+   "active": false,
+   "entity": {
+    "name": "Borisov"
+   }
+  },
+  {
+   "id": "konigsberg",
+   "kind": "city",
+   "label": "Konigsberg",
+   "at": [
+    20.509,
+    54.711
+   ],
+   "active": false,
+   "entity": {
+    "name": "Königsberg",
+    "wikidata": "Q4120832"
+   }
+  },
+  {
+   "id": "tarutino",
+   "kind": "site",
+   "label": "Tarutino camp",
+   "at": [
+    36.93,
+    55.11
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tarutino"
+   }
+  },
+  {
+   "id": "smolensk-site",
+   "kind": "site",
+   "label": "Battle of Smolensk, 1812",
+   "at": [
+    32.05,
+    54.783
+   ],
+   "entity": {
+    "name": "Battle of Smolensk",
+    "wikidata": "Q1071578"
+   },
+   "active": false
+  },
+  {
+   "id": "borodino-site",
+   "kind": "site",
+   "label": "Battle of Borodino, 1812",
+   "at": [
+    35.817,
+    55.517
+   ],
+   "entity": {
+    "name": "Battle of Borodino",
+    "wikidata": "Q184320"
+   },
+   "active": false
+  },
+  {
+   "id": "malo-site",
+   "kind": "site",
+   "label": "Battle of Maloyaroslavets, 1812",
+   "at": [
+    36.458,
+    55.022
+   ],
+   "entity": {
+    "name": "Battle of Maloyaroslavets",
+    "wikidata": "Q598090"
+   },
+   "active": false
+  },
+  {
+   "id": "berezina-site",
+   "kind": "site",
+   "label": "Battle of the Berezina, 1812",
+   "at": [
+    28.355,
+    54.325
+   ],
+   "entity": {
+    "name": "Battle of the Berezina",
+    "wikidata": "Q555839"
+   },
+   "active": false
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Grande Armee advance, June-September",
+   "line": [
+    [
+     23.4,
+     54.85
+    ],
+    [
+     23.904,
+     54.898
+    ],
+    [
+     24.3653,
+     54.8294
+    ],
+    [
+     24.8249,
+     54.7591
+    ],
+    [
+     25.283,
+     54.687
+    ],
+    [
+     25.7843,
+     54.7684
+    ],
+    [
+     26.2876,
+     54.8477
+    ],
+    [
+     26.7928,
+     54.9249
+    ],
+    [
+     27.3,
+     55.0
+    ],
+    [
+     27.8,
+     55.0021
+    ],
+    [
+     28.3,
+     55.0021
+    ],
+    [
+     28.8,
+     55.0
+    ],
+    [
+     29.2675,
+     55.0661
+    ],
+    [
+     29.7365,
+     55.1305
+    ],
+    [
+     30.207,
+     55.193
+    ],
+    [
+     30.5021,
+     55.1084
+    ],
+    [
+     30.796,
+     55.023
+    ],
+    [
+     30.956,
+     54.833
+    ],
+    [
+     30.879,
+     54.644
+    ],
+    [
+     31.439,
+     54.569
+    ],
+    [
+     31.7417,
+     54.6754
+    ],
+    [
+     32.046,
+     54.781
+    ],
+    [
+     32.4627,
+     54.8271
+    ],
+    [
+     32.8804,
+     54.8718
+    ],
+    [
+     33.299,
+     54.915
+    ],
+    [
+     33.7977,
+     55.0635
+    ],
+    [
+     34.3,
+     55.21
+    ],
+    [
+     34.803,
+     55.3144
+    ],
+    [
+     35.3087,
+     55.4168
+    ],
+    [
+     35.817,
+     55.517
+    ],
+    [
+     36.021,
+     55.506
+    ],
+    [
+     36.5508,
+     55.59
+    ],
+    [
+     37.0828,
+     55.6716
+    ],
+    [
+     37.617,
+     55.751
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Davout's march to Minsk and Mogilev, July",
+   "line": [
+    [
+     25.283,
+     54.687
+    ],
+    [
+     25.6111,
+     54.5564
+    ],
+    [
+     25.937,
+     54.425
+    ],
+    [
+     26.3471,
+     54.2963
+    ],
+    [
+     26.7546,
+     54.1662
+    ],
+    [
+     27.1596,
+     54.0348
+    ],
+    [
+     27.562,
+     53.902
+    ],
+    [
+     28.0398,
+     53.8816
+    ],
+    [
+     28.5172,
+     53.8592
+    ],
+    [
+     28.994,
+     53.835
+    ],
+    [
+     29.4431,
+     53.8613
+    ],
+    [
+     29.8928,
+     53.886
+    ],
+    [
+     30.343,
+     53.909
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-ret",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Retreat, October-December",
+   "line": [
+    [
+     37.617,
+     55.751
+    ],
+    [
+     37.3069,
+     55.5509
+    ],
+    [
+     37.0,
+     55.35
+    ],
+    [
+     36.7279,
+     55.1863
+    ],
+    [
+     36.458,
+     55.022
+    ],
+    [
+     36.2408,
+     55.2642
+    ],
+    [
+     36.021,
+     55.506
+    ],
+    [
+     35.4445,
+     55.41
+    ],
+    [
+     34.8708,
+     55.3113
+    ],
+    [
+     34.3,
+     55.21
+    ],
+    [
+     33.7977,
+     55.0635
+    ],
+    [
+     33.299,
+     54.915
+    ],
+    [
+     32.8804,
+     54.8718
+    ],
+    [
+     32.4627,
+     54.8271
+    ],
+    [
+     32.046,
+     54.781
+    ],
+    [
+     31.7417,
+     54.6754
+    ],
+    [
+     31.439,
+     54.569
+    ],
+    [
+     30.9336,
+     54.5411
+    ],
+    [
+     30.429,
+     54.511
+    ],
+    [
+     29.9473,
+     54.4421
+    ],
+    [
+     29.4672,
+     54.3713
+    ],
+    [
+     28.9887,
+     54.2986
+    ],
+    [
+     28.512,
+     54.224
+    ],
+    [
+     28.355,
+     54.325
+    ],
+    [
+     27.8672,
+     54.3672
+    ],
+    [
+     27.3784,
+     54.4075
+    ],
+    [
+     26.8886,
+     54.4457
+    ],
+    [
+     26.398,
+     54.482
+    ],
+    [
+     25.8419,
+     54.5858
+    ],
+    [
+     25.283,
+     54.687
+    ],
+    [
+     24.8249,
+     54.7591
+    ],
+    [
+     24.3653,
+     54.8294
+    ],
+    [
+     23.904,
+     54.898
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Ground held behind the French line",
+   "area": [
+    [
+     28.0108,
+     53.5965
+    ],
+    [
+     27.6485,
+     53.5006
+    ],
+    [
+     27.2576,
+     53.5396
+    ],
+    [
+     23.6252,
+     54.5268
+    ],
+    [
+     23.2567,
+     54.7409
+    ],
+    [
+     23.2004,
+     54.8913
+    ],
+    [
+     23.3054,
+     55.1123
+    ],
+    [
+     23.7329,
+     55.2906
+    ],
+    [
+     28.7646,
+     55.8897
+    ],
+    [
+     30.6868,
+     55.4919
+    ],
+    [
+     30.9148,
+     55.2184
+    ],
+    [
+     30.7464,
+     54.9316
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "f"
+  }
+ ],
+ "steps": [
+  {
+   "id": "neman",
+   "title": "Across the Neman",
+   "time": "24 June 1812",
+   "narrative": "On 24 June 1812 the first wave of the Grande Armée, drawn from France and its allies and put by different historians at 400,000 to 500,000 men, began to cross the Neman. Around noon Napoleon crossed with the Imperial Guard on one of three pontoon bridges near Kaunas, and Murat's cavalry and three corps followed toward Vilnius. Macdonald's corps, half of it Prussian, crossed downstream at Tilsit; Jerome Bonaparte's wing would cross later, near Grodno in the south. Opposite stood Barclay de Tolly's First Western Army around Vilnius and Bagration's Second Army to the south, together about 180,000 to 220,000 men. When the news reached Barclay, orders went out to Bagration and Platov to take the offensive.",
+   "positions": {
+    "main": {
+     "at": [
+      23.4,
+      54.85
+     ]
+    },
+    "right": {
+     "at": [
+      22.9,
+      53.1
+     ]
+    },
+    "mac": {
+     "at": [
+      21.888,
+      55.081
+     ]
+    },
+    "north": {
+     "at": [
+      24.2,
+      55.0
+     ]
+    },
+    "rus1": {
+     "at": [
+      25.283,
+      54.687
+     ]
+    },
+    "rus2": {
+     "at": [
+      24.6,
+      53.0
+     ]
+    }
+   },
+   "date": {
+    "year": 1812,
+    "month": 6,
+    "day": 24
+   },
+   "camera": {
+    "center": [
+     25.0,
+     54.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "role": "invaders",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Duchy of Warsaw",
+     "wikidata": "Q152115",
+     "role": "launch base",
+     "show": true
+    },
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "commander"
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       23.4,
+       54.85
+      ],
+      [
+       23.904,
+       54.898
+      ]
+     ]
+    },
+    "kaunas": {
+     "active": true
+    },
+    "vilnius": {
+     "active": true
+    },
+    "tilsit": {
+     "active": true
+    },
+    "grodno": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "vilnius",
+   "title": "The empty road to Vilnius",
+   "time": "28 June 1812",
+   "narrative": "Napoleon pushed on over dirt tracks through birch woods and marshes, in stifling heat and heavy rain. He reached Vilnius on 28 June after only light skirmishing, but more than 5,000 dead horses lay in his wake, and for lack of horses up to a hundred guns and five hundred artillery wagons had to be left behind. Barclay had already withdrawn toward Drissa. Napoleon expected Balashov to sue for peace, but Balashov demanded that the French recross the Neman before any talks. On the night of 29 June a violent thunderstorm turned the roads to mire and threw the supply trains on the Vilnius-Kaunas road into disorder. Typhus appeared among the troops within days of the crossing.",
+   "positions": {
+    "main": {
+     "at": [
+      25.283,
+      54.687
+     ]
+    },
+    "right": {
+     "at": [
+      23.834,
+      53.683
+     ]
+    },
+    "north": {
+     "at": [
+      25.6,
+      55.0
+     ]
+    },
+    "rus1": {
+     "at": [
+      28.0,
+      55.78
+     ]
+    },
+    "mac": {
+     "at": [
+      22.4,
+      55.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "main",
+     "type": "advance",
+     "path": [
+      [
+       23.4,
+       54.85
+      ],
+      [
+       25.283,
+       54.687
+      ]
+     ]
+    },
+    {
+     "unit": "right",
+     "type": "march",
+     "path": [
+      [
+       22.9,
+       53.1
+      ],
+      [
+       23.834,
+       53.683
+      ]
+     ]
+    },
+    {
+     "unit": "north",
+     "type": "march",
+     "path": [
+      [
+       24.2,
+       55.0
+      ],
+      [
+       25.6,
+       55.0
+      ]
+     ]
+    },
+    {
+     "unit": "rus1",
+     "type": "retreat",
+     "path": [
+      [
+       25.283,
+       54.687
+      ],
+      [
+       26.5,
+       55.3
+      ],
+      [
+       28.0,
+       55.78
+      ]
+     ]
+    },
+    {
+     "unit": "mac",
+     "type": "march",
+     "path": [
+      [
+       21.888,
+       55.081
+      ],
+      [
+       22.4,
+       55.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      24.6,
+      54.8
+     ],
+     "text": "Thunderstorm 29-30 June; supply trains stall",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 6,
+    "day": 25,
+    "end": {
+     "year": 1812,
+     "month": 6,
+     "day": 30
+    }
+   },
+   "entities": [
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       23.4,
+       54.85
+      ],
+      [
+       23.904,
+       54.898
+      ],
+      [
+       24.3653,
+       54.8294
+      ],
+      [
+       24.8249,
+       54.7591
+      ],
+      [
+       25.283,
+       54.687
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "minsk",
+   "title": "Bagration slips away",
+   "time": "July 1812",
+   "narrative": "Davout's First Corps left Vilnius on 1 July and took Minsk a week later, trying to cut Bagration off from Barclay. Jerome's wing crossed near Grodno on 1 July and advanced slowly, and on 6 July Napoleon secretly gave Davout command of the right wing. The Battle of Mir was a tactical victory for the Russians, as Jerome let Platov escape by committing too few of Poniatowski's troops; criticised by Davout, Jerome went home at the end of the month. Davout crossed the Berezina and defeated Bagration at Mogilev, but the Second Army was not cut off and moved on toward Smolensk.",
+   "positions": {
+    "right": {
+     "at": [
+      30.343,
+      53.909
+     ]
+    },
+    "rus2": {
+     "at": [
+      29.8,
+      53.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "right",
+     "type": "march",
+     "path": [
+      [
+       23.834,
+       53.683
+      ],
+      [
+       26.466,
+       53.454
+      ],
+      [
+       27.562,
+       53.902
+      ],
+      [
+       30.343,
+       53.909
+      ]
+     ]
+    },
+    {
+     "unit": "rus2",
+     "type": "retreat",
+     "path": [
+      [
+       24.6,
+       53.0
+      ],
+      [
+       27.0,
+       52.6
+      ],
+      [
+       29.8,
+       53.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 7,
+    "day": 1,
+    "end": {
+     "year": 1812,
+     "month": 7,
+     "day": 31
+    }
+   },
+   "entities": [
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "show": true
+    },
+    {
+     "name": "Louis-Nicolas Davout",
+     "wikidata": "Q158778",
+     "role": "commanded the right wing"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route2": {
+     "active": true,
+     "line": [
+      [
+       25.283,
+       54.687
+      ],
+      [
+       25.6111,
+       54.5564
+      ],
+      [
+       25.937,
+       54.425
+      ],
+      [
+       26.3471,
+       54.2963
+      ],
+      [
+       26.7546,
+       54.1662
+      ],
+      [
+       27.1596,
+       54.0348
+      ],
+      [
+       27.562,
+       53.902
+      ],
+      [
+       28.0398,
+       53.8816
+      ],
+      [
+       28.5172,
+       53.8592
+      ],
+      [
+       28.994,
+       53.835
+      ],
+      [
+       29.4431,
+       53.8613
+      ],
+      [
+       29.8928,
+       53.886
+      ],
+      [
+       30.343,
+       53.909
+      ]
+     ]
+    },
+    "minsk": {
+     "active": true
+    },
+    "mogilev": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "vitebsk",
+   "title": "Vitebsk and the northern flank",
+   "time": "July - August 1812",
+   "narrative": "Napoleon marched on Vitebsk, where the first sizable clash came at Ostrovno on 25 July, but Barclay again drew away toward Smolensk. In the north Oudinot and St-Cyr, with Bavarians among them, kept Wittgenstein at a distance around Polotsk for two months and never saw Moscow. Macdonald's corps, half of it Prussian, edged into Courland toward Riga without taking it. The French now held a wide band of Lithuania and Belarus, but each week of forced marching cost thousands of men to sickness, desertion and lack of fodder.",
+   "positions": {
+    "main": {
+     "at": [
+      30.207,
+      55.193
+     ]
+    },
+    "north": {
+     "at": [
+      28.768,
+      55.485
+     ]
+    },
+    "mac": {
+     "at": [
+      24.6,
+      56.4
+     ]
+    },
+    "rus1": {
+     "at": [
+      31.2,
+      54.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "main",
+     "type": "advance",
+     "path": [
+      [
+       25.283,
+       54.687
+      ],
+      [
+       27.3,
+       55.0
+      ],
+      [
+       28.8,
+       55.0
+      ],
+      [
+       30.207,
+       55.193
+      ]
+     ]
+    },
+    {
+     "unit": "north",
+     "type": "march",
+     "path": [
+      [
+       25.6,
+       55.0
+      ],
+      [
+       27.2,
+       55.2
+      ],
+      [
+       28.768,
+       55.485
+      ]
+     ]
+    },
+    {
+     "unit": "mac",
+     "type": "march",
+     "path": [
+      [
+       22.4,
+       55.6
+      ],
+      [
+       23.0,
+       56.0
+      ],
+      [
+       24.6,
+       56.4
+      ]
+     ]
+    },
+    {
+     "unit": "rus1",
+     "type": "retreat",
+     "path": [
+      [
+       28.0,
+       55.78
+      ],
+      [
+       30.207,
+       55.193
+      ],
+      [
+       31.2,
+       54.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 7,
+    "day": 25,
+    "end": {
+     "year": 1812,
+     "month": 8,
+     "day": 10
+    }
+   },
+   "camera": {
+    "center": [
+     28.0,
+     55.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       23.4,
+       54.85
+      ],
+      [
+       23.904,
+       54.898
+      ],
+      [
+       24.3653,
+       54.8294
+      ],
+      [
+       24.8249,
+       54.7591
+      ],
+      [
+       25.283,
+       54.687
+      ],
+      [
+       25.7843,
+       54.7684
+      ],
+      [
+       26.2876,
+       54.8477
+      ],
+      [
+       26.7928,
+       54.9249
+      ],
+      [
+       27.3,
+       55.0
+      ],
+      [
+       27.8,
+       55.0021
+      ],
+      [
+       28.3,
+       55.0021
+      ],
+      [
+       28.8,
+       55.0
+      ],
+      [
+       29.2675,
+       55.0661
+      ],
+      [
+       29.7365,
+       55.1305
+      ],
+      [
+       30.207,
+       55.193
+      ]
+     ]
+    },
+    "vitebsk": {
+     "active": true
+    },
+    "polotsk": {
+     "active": true
+    },
+    "riga": {
+     "active": true
+    },
+    "held": {
+     "active": true,
+     "area": [
+      [
+       28.0108,
+       53.5965
+      ],
+      [
+       27.6485,
+       53.5006
+      ],
+      [
+       27.2576,
+       53.5396
+      ],
+      [
+       23.6252,
+       54.5268
+      ],
+      [
+       23.2567,
+       54.7409
+      ],
+      [
+       23.2004,
+       54.8913
+      ],
+      [
+       23.3054,
+       55.1123
+      ],
+      [
+       23.7329,
+       55.2906
+      ],
+      [
+       28.7646,
+       55.8897
+      ],
+      [
+       30.6868,
+       55.4919
+      ],
+      [
+       30.9148,
+       55.2184
+      ],
+      [
+       30.7464,
+       54.9316
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "smolensk",
+   "title": "Smolensk",
+   "time": "16-18 August 1812",
+   "narrative": "On 14 August the French crossed the Dnieper, and Ney and Murat won the first battle at Krasny. At Smolensk Barclay's and Bagration's armies had finally joined, and Davout's corps rejoined the main army. After fighting on 16-18 August, Barclay withdrew his troops from the burning city in the middle of the night, and the Russians left to the east. Junot, sent to bypass the Russian flank, lost his way and arrived late at Valutino. The French held the city, but the Russian armies remained intact, and Napoleon was now far from his base on the Neman.",
+   "positions": {
+    "main": {
+     "at": [
+      32.046,
+      54.781
+     ]
+    },
+    "right": {
+     "at": [
+      31.7,
+      54.5
+     ]
+    },
+    "rus2": {
+     "at": [
+      32.5,
+      54.75
+     ]
+    },
+    "rus1": {
+     "at": [
+      32.6,
+      54.82
+     ]
+    },
+    "mac": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "main",
+     "type": "advance",
+     "path": [
+      [
+       30.207,
+       55.193
+      ],
+      [
+       30.796,
+       55.023
+      ],
+      [
+       30.956,
+       54.833
+      ],
+      [
+       30.879,
+       54.644
+      ],
+      [
+       31.439,
+       54.569
+      ],
+      [
+       32.046,
+       54.781
+      ]
+     ]
+    },
+    {
+     "unit": "right",
+     "type": "march",
+     "path": [
+      [
+       30.343,
+       53.909
+      ],
+      [
+       30.429,
+       54.511
+      ],
+      [
+       31.7,
+       54.5
+      ]
+     ]
+    },
+    {
+     "unit": "rus2",
+     "type": "retreat",
+     "path": [
+      [
+       29.8,
+       53.3
+      ],
+      [
+       31.2,
+       53.8
+      ],
+      [
+       32.5,
+       54.75
+      ]
+     ]
+    },
+    {
+     "unit": "rus1",
+     "type": "retreat",
+     "path": [
+      [
+       31.2,
+       54.95
+      ],
+      [
+       32.6,
+       54.82
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 8,
+    "day": 16,
+    "end": {
+     "year": 1812,
+     "month": 8,
+     "day": 18
+    }
+   },
+   "camera": {
+    "center": [
+     31.0,
+     54.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Smolensk",
+     "wikidata": "Q1071578",
+     "role": "battle"
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       23.4,
+       54.85
+      ],
+      [
+       23.904,
+       54.898
+      ],
+      [
+       24.3653,
+       54.8294
+      ],
+      [
+       24.8249,
+       54.7591
+      ],
+      [
+       25.283,
+       54.687
+      ],
+      [
+       25.7843,
+       54.7684
+      ],
+      [
+       26.2876,
+       54.8477
+      ],
+      [
+       26.7928,
+       54.9249
+      ],
+      [
+       27.3,
+       55.0
+      ],
+      [
+       27.8,
+       55.0021
+      ],
+      [
+       28.3,
+       55.0021
+      ],
+      [
+       28.8,
+       55.0
+      ],
+      [
+       29.2675,
+       55.0661
+      ],
+      [
+       29.7365,
+       55.1305
+      ],
+      [
+       30.207,
+       55.193
+      ],
+      [
+       30.5021,
+       55.1084
+      ],
+      [
+       30.796,
+       55.023
+      ],
+      [
+       30.956,
+       54.833
+      ],
+      [
+       30.879,
+       54.644
+      ],
+      [
+       31.439,
+       54.569
+      ],
+      [
+       31.7417,
+       54.6754
+      ],
+      [
+       32.046,
+       54.781
+      ]
+     ]
+    },
+    "smolensk-site": {
+     "active": true
+    },
+    "held": {
+     "area": [
+      [
+       27.5783,
+       53.4974
+      ],
+      [
+       27.2575,
+       53.5396
+      ],
+      [
+       23.5083,
+       54.5641
+      ],
+      [
+       23.2161,
+       54.8146
+      ],
+      [
+       23.3054,
+       55.1123
+      ],
+      [
+       23.7329,
+       55.2906
+      ],
+      [
+       28.7645,
+       55.8897
+      ],
+      [
+       32.3123,
+       55.1556
+      ],
+      [
+       32.7035,
+       54.9242
+      ],
+      [
+       32.7468,
+       54.7615
+      ],
+      [
+       32.5981,
+       54.5325
+      ],
+      [
+       30.5821,
+       53.5299
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "borodino",
+   "title": "Borodino",
+   "time": "7 September 1812",
+   "narrative": "Kutuzov, who had replaced Barclay as commander-in-chief after Smolensk, made a stand at Borodino, west of Mozhaysk. There on 7 September more than 250,000 men fought the bloodiest single day of the Napoleonic Wars, with at least 70,000 casualties. The French took the main positions but failed to destroy the Russian army, and Napoleon would not commit his Guard. About a third of his men were dead or wounded. Bagration was mortally wounded and died later in the month. Kutuzov withdrew the next day, leaving the road to Moscow open.",
+   "positions": {
+    "rus2": {
+     "state": "hidden"
+    },
+    "right": {
+     "state": "hidden"
+    },
+    "north": {
+     "state": "hidden"
+    },
+    "main": {
+     "at": [
+      35.76,
+      55.49
+     ]
+    },
+    "rus1": {
+     "at": [
+      35.88,
+      55.53
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "main",
+     "type": "advance",
+     "path": [
+      [
+       32.046,
+       54.781
+      ],
+      [
+       33.299,
+       54.915
+      ],
+      [
+       34.3,
+       55.21
+      ],
+      [
+       35.76,
+       55.49
+      ]
+     ]
+    },
+    {
+     "unit": "rus1",
+     "type": "retreat",
+     "path": [
+      [
+       32.6,
+       54.82
+      ],
+      [
+       34.0,
+       55.1
+      ],
+      [
+       35.88,
+       55.53
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 9,
+    "day": 7
+   },
+   "camera": {
+    "center": [
+     35.6,
+     55.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Borodino",
+     "wikidata": "Q184320",
+     "role": "the campaign's largest battle"
+    },
+    {
+     "name": "Mikhail Kutuzov",
+     "wikidata": "Q185801",
+     "role": "Russian commander"
+    },
+    {
+     "name": "Pyotr Bagration",
+     "wikidata": "Q239260",
+     "role": "Russian general, mortally wounded"
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       23.4,
+       54.85
+      ],
+      [
+       23.904,
+       54.898
+      ],
+      [
+       24.3653,
+       54.8294
+      ],
+      [
+       24.8249,
+       54.7591
+      ],
+      [
+       25.283,
+       54.687
+      ],
+      [
+       25.7843,
+       54.7684
+      ],
+      [
+       26.2876,
+       54.8477
+      ],
+      [
+       26.7928,
+       54.9249
+      ],
+      [
+       27.3,
+       55.0
+      ],
+      [
+       27.8,
+       55.0021
+      ],
+      [
+       28.3,
+       55.0021
+      ],
+      [
+       28.8,
+       55.0
+      ],
+      [
+       29.2675,
+       55.0661
+      ],
+      [
+       29.7365,
+       55.1305
+      ],
+      [
+       30.207,
+       55.193
+      ],
+      [
+       30.5021,
+       55.1084
+      ],
+      [
+       30.796,
+       55.023
+      ],
+      [
+       30.956,
+       54.833
+      ],
+      [
+       30.879,
+       54.644
+      ],
+      [
+       31.439,
+       54.569
+      ],
+      [
+       31.7417,
+       54.6754
+      ],
+      [
+       32.046,
+       54.781
+      ],
+      [
+       32.4627,
+       54.8271
+      ],
+      [
+       32.8804,
+       54.8718
+      ],
+      [
+       33.299,
+       54.915
+      ],
+      [
+       33.7977,
+       55.0635
+      ],
+      [
+       34.3,
+       55.21
+      ],
+      [
+       34.803,
+       55.3144
+      ],
+      [
+       35.3087,
+       55.4168
+      ],
+      [
+       35.817,
+       55.517
+      ]
+     ]
+    },
+    "borodino-site": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "moscow",
+   "title": "Moscow",
+   "time": "14 September 1812",
+   "narrative": "The Russian council at Fili on 13 September agreed to give up Moscow without a fight, and the city of roughly 270,000 people was evacuated. Napoleon entered on the 14th, expecting a delegation that never came. Within 48 hours three quarters of Moscow was reduced to ashes by arson. The occupation led Alexander I to decide that France and Russia could not live in peace, and no peace offer came. Kutuzov withdrew to the southeast of the city, then turned west toward Podolsk, and on 19 September Murat lost sight of him.",
+   "positions": {
+    "main": {
+     "at": [
+      37.617,
+      55.751
+     ]
+    },
+    "rus1": {
+     "at": [
+      37.545,
+      55.431
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "main",
+     "type": "advance",
+     "path": [
+      [
+       35.76,
+       55.49
+      ],
+      [
+       36.021,
+       55.506
+      ],
+      [
+       37.617,
+       55.751
+      ]
+     ]
+    },
+    {
+     "unit": "rus1",
+     "type": "retreat",
+     "path": [
+      [
+       35.88,
+       55.53
+      ],
+      [
+       37.85,
+       55.55
+      ],
+      [
+       37.545,
+       55.431
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 9,
+    "day": 14,
+    "end": {
+     "year": 1812,
+     "month": 9,
+     "day": 19
+    }
+   },
+   "camera": {
+    "center": [
+     36.8,
+     55.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Moscow",
+     "wikidata": "Q649",
+     "role": "occupied city"
+    },
+    {
+     "name": "Joachim Murat",
+     "wikidata": "Q151173",
+     "role": "vanguard commander"
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       23.4,
+       54.85
+      ],
+      [
+       23.904,
+       54.898
+      ],
+      [
+       24.3653,
+       54.8294
+      ],
+      [
+       24.8249,
+       54.7591
+      ],
+      [
+       25.283,
+       54.687
+      ],
+      [
+       25.7843,
+       54.7684
+      ],
+      [
+       26.2876,
+       54.8477
+      ],
+      [
+       26.7928,
+       54.9249
+      ],
+      [
+       27.3,
+       55.0
+      ],
+      [
+       27.8,
+       55.0021
+      ],
+      [
+       28.3,
+       55.0021
+      ],
+      [
+       28.8,
+       55.0
+      ],
+      [
+       29.2675,
+       55.0661
+      ],
+      [
+       29.7365,
+       55.1305
+      ],
+      [
+       30.207,
+       55.193
+      ],
+      [
+       30.5021,
+       55.1084
+      ],
+      [
+       30.796,
+       55.023
+      ],
+      [
+       30.956,
+       54.833
+      ],
+      [
+       30.879,
+       54.644
+      ],
+      [
+       31.439,
+       54.569
+      ],
+      [
+       31.7417,
+       54.6754
+      ],
+      [
+       32.046,
+       54.781
+      ],
+      [
+       32.4627,
+       54.8271
+      ],
+      [
+       32.8804,
+       54.8718
+      ],
+      [
+       33.299,
+       54.915
+      ],
+      [
+       33.7977,
+       55.0635
+      ],
+      [
+       34.3,
+       55.21
+      ],
+      [
+       34.803,
+       55.3144
+      ],
+      [
+       35.3087,
+       55.4168
+      ],
+      [
+       35.817,
+       55.517
+      ],
+      [
+       36.021,
+       55.506
+      ],
+      [
+       36.5508,
+       55.59
+      ],
+      [
+       37.0828,
+       55.6716
+      ],
+      [
+       37.617,
+       55.751
+      ]
+     ]
+    },
+    "moscow": {
+     "active": true,
+     "state": "burning"
+    },
+    "held": {
+     "area": [
+      [
+       [
+        27.2575,
+        53.5396
+       ],
+       [
+        23.5083,
+        54.5641
+       ],
+       [
+        23.2161,
+        54.8146
+       ],
+       [
+        23.3054,
+        55.1123
+       ],
+       [
+        23.7329,
+        55.2906
+       ],
+       [
+        28.7645,
+        55.8897
+       ],
+       [
+        32.3123,
+        55.1556
+       ],
+       [
+        32.4958,
+        55.0471
+       ],
+       [
+        37.5364,
+        55.925
+       ],
+       [
+        37.7766,
+        55.9069
+       ],
+       [
+        37.9249,
+        55.7995
+       ],
+       [
+        37.897,
+        55.6646
+       ],
+       [
+        37.7101,
+        55.579
+       ],
+       [
+        33.4085,
+        54.7466
+       ],
+       [
+        32.686,
+        54.6678
+       ],
+       [
+        32.5981,
+        54.5325
+       ],
+       [
+        30.5821,
+        53.5299
+       ],
+       [
+        27.5783,
+        53.4974
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "tarutino",
+   "title": "Waiting in Moscow",
+   "time": "September - October 1812",
+   "narrative": "Kutuzov camped at Tarutino from 3 October, controlling the roads to Kaluga and Medyn, and refused a general battle. From there he could draw food and reinforcements from the southern provinces, watch the arms workshops at Tula and Briansk, and keep touch with Tormasov and Chichagov. Napoleon stayed five weeks hoping for a reply from the tsar, encouraged by the fine, warm autumn. Murat, facing Kutuzov, complained of the lack of food and fodder and lost some 200 men a day as prisoners, and on 18 October Bennigsen surprised his camp at Winkovo.",
+   "positions": {
+    "rus1": {
+     "at": [
+      36.93,
+      55.11
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rus1",
+     "type": "march",
+     "path": [
+      [
+       37.545,
+       55.431
+      ],
+      [
+       37.273,
+       55.43
+      ],
+      [
+       36.93,
+       55.11
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 10,
+    "day": 3,
+    "end": {
+     "year": 1812,
+     "month": 10,
+     "day": 18
+    }
+   },
+   "camera": {
+    "center": [
+     36.8,
+     55.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Mikhail Kutuzov",
+     "wikidata": "Q185801",
+     "role": "avoided battle"
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "tarutino": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "maloyaroslavets",
+   "title": "Maloyaroslavets",
+   "time": "19-24 October 1812",
+   "narrative": "On 19 October Napoleon left Moscow with about 108,000 men, his cavalry almost destroyed. He aimed south by the Old Kaluga road, through untouched country and away from his own devastated line of advance. At Maloyaroslavets on 24 October Kutuzov blocked that way, and the French turned back to the Smolensk road they had already ravaged. From this point the retreat was a race against hunger, while Cossacks under Platov, Orlov-Denisov and Davydov struck at stragglers and foragers.",
+   "positions": {
+    "main": {
+     "at": [
+      36.458,
+      55.022
+     ]
+    },
+    "rus1": {
+     "at": [
+      36.3,
+      54.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "main",
+     "type": "retreat",
+     "path": [
+      [
+       37.617,
+       55.751
+      ],
+      [
+       37.0,
+       55.35
+      ],
+      [
+       36.458,
+       55.022
+      ]
+     ]
+    },
+    {
+     "unit": "rus1",
+     "type": "march",
+     "path": [
+      [
+       36.93,
+       55.11
+      ],
+      [
+       36.3,
+       54.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 10,
+    "day": 19,
+    "end": {
+     "year": 1812,
+     "month": 10,
+     "day": 26
+    }
+   },
+   "camera": {
+    "center": [
+     36.8,
+     55.3
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Maloyaroslavets",
+     "wikidata": "Q598090",
+     "role": "battle"
+    },
+    {
+     "name": "Mikhail Kutuzov",
+     "wikidata": "Q185801",
+     "role": "blocked the road"
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-ret": {
+     "active": true,
+     "line": [
+      [
+       37.617,
+       55.751
+      ],
+      [
+       37.3069,
+       55.5509
+      ],
+      [
+       37.0,
+       55.35
+      ],
+      [
+       36.7279,
+       55.1863
+      ],
+      [
+       36.458,
+       55.022
+      ]
+     ]
+    },
+    "malo-site": {
+     "active": true,
+     "state": "contested"
+    },
+    "held": {
+     "area": [
+      [
+       [
+        27.2575,
+        53.5396
+       ],
+       [
+        23.5083,
+        54.5641
+       ],
+       [
+        23.2161,
+        54.8146
+       ],
+       [
+        23.3054,
+        55.1123
+       ],
+       [
+        23.7329,
+        55.2906
+       ],
+       [
+        28.7645,
+        55.8897
+       ],
+       [
+        32.3123,
+        55.1556
+       ],
+       [
+        32.4898,
+        55.0506
+       ],
+       [
+        35.9328,
+        55.6788
+       ],
+       [
+        36.1708,
+        55.6647
+       ],
+       [
+        36.3237,
+        55.5609
+       ],
+       [
+        36.3054,
+        55.4263
+       ],
+       [
+        36.1277,
+        55.3366
+       ],
+       [
+        33.4155,
+        54.7481
+       ],
+       [
+        32.6862,
+        54.6682
+       ],
+       [
+        32.5981,
+        54.5325
+       ],
+       [
+        30.5821,
+        53.5299
+       ],
+       [
+        27.5783,
+        53.4974
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "smolensk-road",
+   "title": "The Smolensk road in the snow",
+   "time": "November 1812",
+   "narrative": "Back along the old road, the army met defeats at Vyazma and Krasny, and from 6 November snow and frost trapped men, guns and transport. At Dorogobuzh in early November Napoleon heard that General Malet had tried a coup in France. The Russians seized the depots at Polotsk, Vitebsk and Minsk. Cavalrymen walked, guns and wagons were abandoned, and horses were eaten. The union with Victor, Oudinot and Dabrowski at the Bobr brought the numbers back to about 49,000 combatants and 40,000 stragglers.",
+   "positions": {
+    "main": {
+     "at": [
+      30.429,
+      54.511
+     ]
+    },
+    "rus1": {
+     "at": [
+      32.5,
+      54.7
+     ]
+    },
+    "north": {
+     "at": [
+      29.274,
+      54.342
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "main",
+     "type": "retreat",
+     "path": [
+      [
+       36.458,
+       55.022
+      ],
+      [
+       36.021,
+       55.506
+      ],
+      [
+       34.3,
+       55.21
+      ],
+      [
+       33.299,
+       54.915
+      ],
+      [
+       32.046,
+       54.781
+      ],
+      [
+       31.439,
+       54.569
+      ],
+      [
+       30.429,
+       54.511
+      ]
+     ]
+    },
+    {
+     "unit": "rus1",
+     "type": "pursuit",
+     "path": [
+      [
+       36.3,
+       54.95
+      ],
+      [
+       34.6,
+       55.0
+      ],
+      [
+       33.3,
+       54.8
+      ],
+      [
+       32.5,
+       54.7
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "north",
+     "type": "march",
+     "path": [
+      [
+       28.8,
+       55.1
+      ],
+      [
+       29.0,
+       54.75
+      ],
+      [
+       29.274,
+       54.342
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 11,
+    "day": 1,
+    "end": {
+     "year": 1812,
+     "month": 11,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     32.5,
+     54.9
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-ret": {
+     "line": [
+      [
+       37.617,
+       55.751
+      ],
+      [
+       37.3069,
+       55.5509
+      ],
+      [
+       37.0,
+       55.35
+      ],
+      [
+       36.7279,
+       55.1863
+      ],
+      [
+       36.458,
+       55.022
+      ],
+      [
+       36.2408,
+       55.2642
+      ],
+      [
+       36.021,
+       55.506
+      ],
+      [
+       35.4445,
+       55.41
+      ],
+      [
+       34.8708,
+       55.3113
+      ],
+      [
+       34.3,
+       55.21
+      ],
+      [
+       33.7977,
+       55.0635
+      ],
+      [
+       33.299,
+       54.915
+      ],
+      [
+       32.8804,
+       54.8718
+      ],
+      [
+       32.4627,
+       54.8271
+      ],
+      [
+       32.046,
+       54.781
+      ],
+      [
+       31.7417,
+       54.6754
+      ],
+      [
+       31.439,
+       54.569
+      ],
+      [
+       30.9336,
+       54.5411
+      ],
+      [
+       30.429,
+       54.511
+      ],
+      [
+       29.9473,
+       54.4421
+      ],
+      [
+       29.4672,
+       54.3713
+      ],
+      [
+       28.9887,
+       54.2986
+      ],
+      [
+       28.512,
+       54.224
+      ]
+     ]
+    },
+    "krasny": {
+     "active": true
+    },
+    "orsha": {
+     "active": true
+    },
+    "held": {
+     "area": [
+      [
+       [
+        28.4761,
+        54.0093
+       ],
+       [
+        28.428,
+        54.0047
+       ],
+       [
+        26.2847,
+        54.2671
+       ],
+       [
+        23.8028,
+        54.6809
+       ],
+       [
+        23.6132,
+        54.7481
+       ],
+       [
+        23.5133,
+        54.9076
+       ],
+       [
+        23.6357,
+        55.0619
+       ],
+       [
+        23.7634,
+        55.1079
+       ],
+       [
+        23.9876,
+        55.1176
+       ],
+       [
+        28.525,
+        54.4537
+       ],
+       [
+        31.9529,
+        54.9994
+       ],
+       [
+        32.2581,
+        54.9698
+       ],
+       [
+        32.4074,
+        54.8658
+       ],
+       [
+        32.426,
+        54.7314
+       ],
+       [
+        32.3084,
+        54.615
+       ],
+       [
+        31.5761,
+        54.3588
+       ],
+       [
+        28.5956,
+        54.0046
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "berezina",
+   "title": "The Berezina",
+   "time": "26-29 November 1812",
+   "narrative": "At Borisov the Russians had destroyed the bridge over the Berezina. A thaw left the ice unsafe, so Eblé's engineers bridged the river upstream at Studienka from 25 November, while Wittgenstein closed in from the north and Chichagov's army held the far bank. Russian guns and attacks on both banks cost the remnants heavily: David Chandler put the toll at 20,000 to 30,000 combatants and probably as many as 30,000 non-combatants. Some 40,000 men got away with Napoleon, so the escape can be called a French strategic success, but it was the last major battle of the campaign, and from the Berezina the retreat became flight.",
+   "positions": {
+    "main": {
+     "at": [
+      28.355,
+      54.325
+     ]
+    },
+    "north": {
+     "state": "hidden"
+    },
+    "rus1": {
+     "state": "hidden"
+    },
+    "witt": {
+     "at": [
+      28.5,
+      54.3
+     ]
+    },
+    "chich": {
+     "at": [
+      28.3,
+      54.28
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "main",
+     "type": "retreat",
+     "path": [
+      [
+       30.429,
+       54.511
+      ],
+      [
+       29.274,
+       54.342
+      ],
+      [
+       28.512,
+       54.224
+      ],
+      [
+       28.355,
+       54.325
+      ]
+     ]
+    },
+    {
+     "unit": "witt",
+     "type": "pursuit",
+     "path": [
+      [
+       28.8,
+       54.85
+      ],
+      [
+       28.6,
+       54.55
+      ],
+      [
+       28.5,
+       54.3
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "chich",
+     "type": "march",
+     "path": [
+      [
+       28.25,
+       54.12
+      ],
+      [
+       28.3,
+       54.28
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 11,
+    "day": 26,
+    "end": {
+     "year": 1812,
+     "month": 11,
+     "day": 29
+    }
+   },
+   "camera": {
+    "center": [
+     28.4,
+     54.29
+    ],
+    "zoom": 8.8
+   },
+   "entities": [
+    {
+     "name": "Battle of the Berezina",
+     "wikidata": "Q555839",
+     "role": "last major battle of the campaign"
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-ret": {
+     "line": [
+      [
+       37.617,
+       55.751
+      ],
+      [
+       37.3069,
+       55.5509
+      ],
+      [
+       37.0,
+       55.35
+      ],
+      [
+       36.7279,
+       55.1863
+      ],
+      [
+       36.458,
+       55.022
+      ],
+      [
+       36.2408,
+       55.2642
+      ],
+      [
+       36.021,
+       55.506
+      ],
+      [
+       35.4445,
+       55.41
+      ],
+      [
+       34.8708,
+       55.3113
+      ],
+      [
+       34.3,
+       55.21
+      ],
+      [
+       33.7977,
+       55.0635
+      ],
+      [
+       33.299,
+       54.915
+      ],
+      [
+       32.8804,
+       54.8718
+      ],
+      [
+       32.4627,
+       54.8271
+      ],
+      [
+       32.046,
+       54.781
+      ],
+      [
+       31.7417,
+       54.6754
+      ],
+      [
+       31.439,
+       54.569
+      ],
+      [
+       30.9336,
+       54.5411
+      ],
+      [
+       30.429,
+       54.511
+      ],
+      [
+       29.9473,
+       54.4421
+      ],
+      [
+       29.4672,
+       54.3713
+      ],
+      [
+       28.9887,
+       54.2986
+      ],
+      [
+       28.512,
+       54.224
+      ],
+      [
+       28.355,
+       54.325
+      ]
+     ]
+    },
+    "berezina-site": {
+     "active": true,
+     "state": "contested"
+    },
+    "borisov": {
+     "active": true
+    },
+    "held": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "Out of Russia",
+   "time": "December 1812",
+   "narrative": "The survivors struggled west through Smorgon and Vilnius to the Neman, and on 14 December the main army left Russian territory. Counts vary widely: one estimate has only 112,000 of 612,000 combatants coming back to the frontier, and the 19th-century historian Bogdanovich put Russian dead at about 210,000. On 18 December Macdonald fell back toward Konigsberg with Wittgenstein in pursuit, and at the end of the month his Prussian general Yorck, isolated, accepted the neutralisation of his troops, a decision with enormous consequences.",
+   "positions": {
+    "main": {
+     "at": [
+      23.904,
+      54.898
+     ]
+    },
+    "mac": {
+     "at": [
+      20.509,
+      54.711
+     ],
+     "state": "ready"
+    },
+    "rus1": {
+     "at": [
+      25.283,
+      54.687
+     ],
+     "state": "ready"
+    },
+    "witt": {
+     "at": [
+      22.29,
+      55.253
+     ]
+    },
+    "chich": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "main",
+     "type": "retreat",
+     "path": [
+      [
+       28.355,
+       54.325
+      ],
+      [
+       26.398,
+       54.482
+      ],
+      [
+       25.283,
+       54.687
+      ],
+      [
+       23.904,
+       54.898
+      ]
+     ]
+    },
+    {
+     "unit": "mac",
+     "type": "retreat",
+     "path": [
+      [
+       24.6,
+       56.4
+      ],
+      [
+       22.4,
+       55.2
+      ],
+      [
+       20.509,
+       54.711
+      ]
+     ]
+    },
+    {
+     "unit": "rus1",
+     "type": "pursuit",
+     "path": [
+      [
+       32.5,
+       54.7
+      ],
+      [
+       28.512,
+       54.224
+      ],
+      [
+       26.398,
+       54.482
+      ],
+      [
+       25.283,
+       54.687
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "witt",
+     "type": "pursuit",
+     "path": [
+      [
+       28.5,
+       54.3
+      ],
+      [
+       25.283,
+       54.687
+      ],
+      [
+       22.29,
+       55.253
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 12,
+    "day": 1,
+    "end": {
+     "year": 1812,
+     "month": 12,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     25.0,
+     54.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Ludwig Yorck von Wartenburg",
+     "wikidata": "Q65432",
+     "role": "Prussian general who neutralised his corps"
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-ret": {
+     "line": [
+      [
+       37.617,
+       55.751
+      ],
+      [
+       37.3069,
+       55.5509
+      ],
+      [
+       37.0,
+       55.35
+      ],
+      [
+       36.7279,
+       55.1863
+      ],
+      [
+       36.458,
+       55.022
+      ],
+      [
+       36.2408,
+       55.2642
+      ],
+      [
+       36.021,
+       55.506
+      ],
+      [
+       35.4445,
+       55.41
+      ],
+      [
+       34.8708,
+       55.3113
+      ],
+      [
+       34.3,
+       55.21
+      ],
+      [
+       33.7977,
+       55.0635
+      ],
+      [
+       33.299,
+       54.915
+      ],
+      [
+       32.8804,
+       54.8718
+      ],
+      [
+       32.4627,
+       54.8271
+      ],
+      [
+       32.046,
+       54.781
+      ],
+      [
+       31.7417,
+       54.6754
+      ],
+      [
+       31.439,
+       54.569
+      ],
+      [
+       30.9336,
+       54.5411
+      ],
+      [
+       30.429,
+       54.511
+      ],
+      [
+       29.9473,
+       54.4421
+      ],
+      [
+       29.4672,
+       54.3713
+      ],
+      [
+       28.9887,
+       54.2986
+      ],
+      [
+       28.512,
+       54.224
+      ],
+      [
+       28.355,
+       54.325
+      ],
+      [
+       27.8672,
+       54.3672
+      ],
+      [
+       27.3784,
+       54.4075
+      ],
+      [
+       26.8886,
+       54.4457
+      ],
+      [
+       26.398,
+       54.482
+      ],
+      [
+       25.8419,
+       54.5858
+      ],
+      [
+       25.283,
+       54.687
+      ],
+      [
+       24.8249,
+       54.7591
+      ],
+      [
+       24.3653,
+       54.8294
+      ],
+      [
+       23.904,
+       54.898
+      ]
+     ]
+    },
+    "konigsberg": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

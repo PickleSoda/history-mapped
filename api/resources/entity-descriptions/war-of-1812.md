@@ -1,0 +1,13 @@
+---
+wikidata: Q26013
+name: War of 1812
+---
+The War of 1812 was fought between the United States and the United Kingdom, with Canadian colonists on the British side and Indigenous nations on both sides, from the American declaration on 18 June 1812 to ratification of the Treaty of Ghent on 17 February 1815. It took place mainly in North America and at sea, while Britain was also at war with Napoleonic France.
+
+The causes were British limits on American trade with France and the Royal Navy's impressment of seamen from American ships. Congress voted for war on party lines. Neither side was ready: Britain had most of its army in Spain and officially 6,034 regulars in Canada, while the American army had fewer than 12,000 men and militia that often refused to cross the border. Many Indigenous nations, led in the Northwest by Tecumseh, joined Britain to stop American expansion.
+
+The first campaigns were American failures. William Hull abandoned his invasion of Upper Canada and surrendered Detroit to Isaac Brock in August 1812, and the attack across the Niagara failed at Queenston Heights in October, where Brock died. At sea, American frigates won single-ship duels, but a growing British blockade confined most of the navy to port. In 1813 the fight turned to the lakes: York was burned, Fort George taken, and Oliver Hazard Perry's victory on Lake Erie in September led to the American win at the Thames, where Tecumseh was killed. In the South the Creek War was effectively ended by Andrew Jackson's victory at Horseshoe Bend in March 1814.
+
+After Napoleon's abdication Britain could send veterans. In 1814 the Americans fought well at Chippawa and Lundy's Lane and held Fort Erie, a British force burned Washington in August, and a northern invasion failed at Plattsburgh in September. Baltimore's Fort McHenry survived a long bombardment, and the strengthened American hand helped the negotiators at Ghent. Both governments settled for the pre-war status quo, signed on 24 December 1814. Jackson's defeat of Pakenham's army at New Orleans on 8 January 1815 came after the signing but before the United States ratified the treaty.
+
+The result is usually called inconclusive, although the consequences were large. Canadians remember a successful defence, Americans a second war of independence, and Britain a minor side show. The Indigenous nations allied to Britain lost their cause, and with it their hope of a protected homeland in the Northwest. Debate continues over how far trade, impressment or expansion drove the war, and over the casualty figures and the number of enslaved people who reached British lines.

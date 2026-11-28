@@ -1,0 +1,1921 @@
+{
+ "schema": 2,
+ "slug": "battle-of-siffin",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Siffin",
+  "wikidata": "Q735876"
+ },
+ "title": "Battle of Siffin",
+ "date_label": "26-28 July 657",
+ "year": 657,
+ "intro": "The Battle of Siffin was fought in 657 between the forces of Ali ibn Abi Talib, fourth Rashidun caliph, and those of Mu'awiya ibn Abi Sufyan, the governor of Syria. It took place at Siffin, a ruined Byzantine-era village on the right bank of the Euphrates near Raqqa, in present-day Syria. It was part of the First Fitna. The sources are rich but describe disconnected episodes, and Lecker and Wellhausen thought the course of the fighting impossible to reconstruct; this story follows the outline the article gives, with all positions reconstructed. Fighting ended when the Syrians called for arbitration at the moment the Iraqis seemed to be gaining. Ali reluctantly agreed under pressure from most of his army.",
+ "outcome": "Inconclusive: fighting stopped when the Syrians called for arbitration; the arbitration ended without result in 658.",
+ "uncertainty": "The article places Siffin on the right bank of the Euphrates near Raqqa and identifies it with Tell Abu Hureyra, but gives no unit positions. The field is drawn on the right bank opposite Raqqa and the exact site is uncertain; every line here is conjectural, as are the Syrian position at the water, the Iraqi approach from the south-east and the route by which the Iraqis reach the water. Lecker and Wellhausen consider the course of the battle impossible to establish. The battle began on Wednesday 26 July and continued to Friday or Saturday morning (the infobox gives 26 to 28 July), so the last morning may be 28 or 29 July. Strengths are reported as 100,000 to 150,000 (Ali) and 130,000 to 150,000 (Mu'awiya) from Nasr ibn Muzahim; the losses of 25,000 and 45,000 are estimates the article does not attribute. Historians disagree on whether Ali opposed or welcomed arbitration, on the motives of al-Ash'ath and the qurra, and on whether the arbitrators met once or twice. Madelung and McHugo read the Syrian call as a sign that Mu'awiya sensed defeat, and Hinds and Poonawala see the arbitration as a planned manoeuvre to break up Ali's coalition.",
+ "sources": [
+  {
+   "title": "Battle of Siffin — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Siffin",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "iraq",
+   "name": "Ali's army (Rashidun Caliphate)",
+   "color": "#2563eb",
+   "polity": {
+    "name": "Rashidun Caliphate",
+    "wikidata": "Q12490507"
+   },
+   "commanders": [
+    {
+     "name": "Ali ibn Abi Talib",
+     "wikidata": "Q39619",
+     "role": "Caliph"
+    },
+    {
+     "name": "Malik al-Ashtar",
+     "wikidata": "Q1108678",
+     "role": "Commander"
+    },
+    {
+     "name": "Al-Ash'ath ibn Qays",
+     "wikidata": "Q6418302",
+     "role": "Kinda chief"
+    },
+    {
+     "name": "Ammar ibn Yasir",
+     "wikidata": "Q1110653",
+     "role": "Companion, killed"
+    }
+   ],
+   "strength": "100,000-150,000 (Nasr ibn Muzahim)",
+   "losses": "c. 25,000 killed (estimate)"
+  },
+  {
+   "id": "syria",
+   "name": "Syrian army of Mu'awiya",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Bilad al-Sham",
+    "wikidata": "Q3183526"
+   },
+   "commanders": [
+    {
+     "name": "Mu'awiya ibn Abi Sufyan",
+     "wikidata": "Q181154",
+     "role": "Governor of Syria"
+    },
+    {
+     "name": "Amr ibn al-As",
+     "wikidata": "Q314781",
+     "role": "Commander"
+    }
+   ],
+   "strength": "130,000-150,000 (Nasr ibn Muzahim)",
+   "losses": "c. 45,000 killed (estimate)"
+  }
+ ],
+ "units": [
+  {
+   "id": "iraq-left",
+   "side": "iraq",
+   "kind": "infantry",
+   "label": "Iraqi left wing",
+   "strength": "part of 100,000-150,000"
+  },
+  {
+   "id": "iraq-centre",
+   "side": "iraq",
+   "kind": "infantry",
+   "label": "Iraqi centre"
+  },
+  {
+   "id": "iraq-right",
+   "side": "iraq",
+   "kind": "infantry",
+   "label": "Iraqi right wing"
+  },
+  {
+   "id": "ali",
+   "side": "iraq",
+   "kind": "commander",
+   "label": "Ali ibn Abi Talib"
+  },
+  {
+   "id": "ashtar",
+   "side": "iraq",
+   "kind": "commander",
+   "label": "Malik al-Ashtar"
+  },
+  {
+   "id": "ashath",
+   "side": "iraq",
+   "kind": "commander",
+   "label": "Al-Ash'ath ibn Qays"
+  },
+  {
+   "id": "syria-left",
+   "side": "syria",
+   "kind": "infantry",
+   "label": "Syrian left wing"
+  },
+  {
+   "id": "syria-centre",
+   "side": "syria",
+   "kind": "infantry",
+   "label": "Syrian centre"
+  },
+  {
+   "id": "syria-right",
+   "side": "syria",
+   "kind": "infantry",
+   "label": "Syrian right wing"
+  },
+  {
+   "id": "elite-guard",
+   "side": "syria",
+   "kind": "heavy_infantry",
+   "label": "Mu'awiya's elite battalions"
+  },
+  {
+   "id": "water-guard",
+   "side": "syria",
+   "kind": "light_infantry",
+   "label": "Guard on the watering place"
+  },
+  {
+   "id": "muawiya-pavilion",
+   "side": "syria",
+   "kind": "camp",
+   "label": "Mu'awiya's pavilion"
+  },
+  {
+   "id": "amr",
+   "side": "syria",
+   "kind": "commander",
+   "label": "Amr ibn al-As"
+  },
+  {
+   "id": "utba",
+   "side": "syria",
+   "kind": "commander",
+   "label": "Utba ibn Abi Sufyan"
+  },
+  {
+   "id": "duel",
+   "side": "iraq",
+   "kind": "standard",
+   "label": "Ali's duel with Urwa"
+  },
+  {
+   "id": "quran-standards",
+   "side": "syria",
+   "kind": "standard",
+   "label": "Qurans on lances"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "euphrates",
+   "kind": "river",
+   "label": "Euphrates",
+   "line": [
+    [
+     39.16394,
+     35.88684
+    ],
+    [
+     39.15395,
+     35.89184
+    ],
+    [
+     39.14124,
+     35.88714
+    ],
+    [
+     39.13893,
+     35.88516
+    ],
+    [
+     39.13712,
+     35.87819
+    ],
+    [
+     39.13177,
+     35.87275
+    ],
+    [
+     39.1233,
+     35.87252
+    ],
+    [
+     39.11845,
+     35.87752
+    ],
+    [
+     39.10793,
+     35.87823
+    ],
+    [
+     39.10202,
+     35.88284
+    ],
+    [
+     39.08457,
+     35.8887
+    ],
+    [
+     39.08293,
+     35.90024
+    ],
+    [
+     39.07321,
+     35.90328
+    ],
+    [
+     39.07101,
+     35.9059
+    ],
+    [
+     39.07653,
+     35.91373
+    ],
+    [
+     39.07582,
+     35.91794
+    ],
+    [
+     39.0634,
+     35.92156
+    ],
+    [
+     39.04875,
+     35.93392
+    ],
+    [
+     39.02265,
+     35.93543
+    ],
+    [
+     39.00731,
+     35.93314
+    ],
+    [
+     38.99401,
+     35.9284
+    ],
+    [
+     38.96881,
+     35.92885
+    ],
+    [
+     38.96043,
+     35.93149
+    ],
+    [
+     38.95289,
+     35.93952
+    ],
+    [
+     38.94626,
+     35.94046
+    ],
+    [
+     38.9426,
+     35.93943
+    ],
+    [
+     38.93821,
+     35.9333
+    ],
+    [
+     38.9267,
+     35.92518
+    ],
+    [
+     38.9181,
+     35.92216
+    ],
+    [
+     38.897,
+     35.92445
+    ],
+    [
+     38.89043,
+     35.92744
+    ],
+    [
+     38.8755,
+     35.92428
+    ],
+    [
+     38.86541,
+     35.93182
+    ],
+    [
+     38.8519,
+     35.93004
+    ]
+   ]
+  },
+  {
+   "id": "siffin",
+   "kind": "village",
+   "label": "Siffin (site uncertain)",
+   "at": [
+    39.018877,
+    35.930738
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "water",
+   "kind": "field",
+   "label": "Watering place",
+   "area": [
+    [
+     39.008885,
+     35.928939
+    ],
+    [
+     39.008582,
+     35.929218
+    ],
+    [
+     39.007695,
+     35.929479
+    ],
+    [
+     39.006283,
+     35.929702
+    ],
+    [
+     39.004442,
+     35.929874
+    ],
+    [
+     39.0023,
+     35.929981
+    ],
+    [
+     39.0,
+     35.930018
+    ],
+    [
+     38.9977,
+     35.929981
+    ],
+    [
+     38.995558,
+     35.929874
+    ],
+    [
+     38.993717,
+     35.929702
+    ],
+    [
+     38.992305,
+     35.929479
+    ],
+    [
+     38.991418,
+     35.929218
+    ],
+    [
+     38.991115,
+     35.928939
+    ],
+    [
+     38.991418,
+     35.92866
+    ],
+    [
+     38.992305,
+     35.928399
+    ],
+    [
+     38.993717,
+     35.928176
+    ],
+    [
+     38.995558,
+     35.928004
+    ],
+    [
+     38.9977,
+     35.927897
+    ],
+    [
+     39.0,
+     35.92786
+    ],
+    [
+     39.0023,
+     35.927897
+    ],
+    [
+     39.004442,
+     35.928004
+    ],
+    [
+     39.006283,
+     35.928176
+    ],
+    [
+     39.007695,
+     35.928399
+    ],
+    [
+     39.008582,
+     35.92866
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "syrian-camp",
+   "kind": "camp",
+   "label": "Syrian camp",
+   "area": [
+    [
+     39.01055,
+     35.926691
+    ],
+    [
+     39.010379,
+     35.92697
+    ],
+    [
+     39.00988,
+     35.927231
+    ],
+    [
+     39.009086,
+     35.927454
+    ],
+    [
+     39.008051,
+     35.927626
+    ],
+    [
+     39.006845,
+     35.927733
+    ],
+    [
+     39.005552,
+     35.92777
+    ],
+    [
+     39.004259,
+     35.927733
+    ],
+    [
+     39.003053,
+     35.927626
+    ],
+    [
+     39.002018,
+     35.927454
+    ],
+    [
+     39.001224,
+     35.927231
+    ],
+    [
+     39.000725,
+     35.92697
+    ],
+    [
+     39.000554,
+     35.926691
+    ],
+    [
+     39.000725,
+     35.926412
+    ],
+    [
+     39.001224,
+     35.926151
+    ],
+    [
+     39.002018,
+     35.925928
+    ],
+    [
+     39.003053,
+     35.925756
+    ],
+    [
+     39.004259,
+     35.925649
+    ],
+    [
+     39.005552,
+     35.925612
+    ],
+    [
+     39.006845,
+     35.925649
+    ],
+    [
+     39.008051,
+     35.925756
+    ],
+    [
+     39.009086,
+     35.925928
+    ],
+    [
+     39.00988,
+     35.926151
+    ],
+    [
+     39.010379,
+     35.926412
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "iraqi-camp",
+   "kind": "camp",
+   "label": "Iraqi camp",
+   "area": [
+    [
+     39.009993,
+     35.905107
+    ],
+    [
+     39.009652,
+     35.905456
+    ],
+    [
+     39.008654,
+     35.905781
+    ],
+    [
+     39.007066,
+     35.906061
+    ],
+    [
+     39.004996,
+     35.906275
+    ],
+    [
+     39.002586,
+     35.90641
+    ],
+    [
+     39.0,
+     35.906456
+    ],
+    [
+     38.997414,
+     35.90641
+    ],
+    [
+     38.995004,
+     35.906275
+    ],
+    [
+     38.992934,
+     35.906061
+    ],
+    [
+     38.991346,
+     35.905781
+    ],
+    [
+     38.990348,
+     35.905456
+    ],
+    [
+     38.990007,
+     35.905107
+    ],
+    [
+     38.990348,
+     35.904758
+    ],
+    [
+     38.991346,
+     35.904433
+    ],
+    [
+     38.992934,
+     35.904153
+    ],
+    [
+     38.995004,
+     35.903939
+    ],
+    [
+     38.997414,
+     35.903804
+    ],
+    [
+     39.0,
+     35.903758
+    ],
+    [
+     39.002586,
+     35.903804
+    ],
+    [
+     39.004996,
+     35.903939
+    ],
+    [
+     39.007066,
+     35.904153
+    ],
+    [
+     39.008654,
+     35.904433
+    ],
+    [
+     39.009652,
+     35.904758
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "road",
+   "kind": "road",
+   "label": "Road from al-Mada'in",
+   "line": [
+    [
+     39.046638,
+     35.895215
+    ],
+    [
+     39.027761,
+     35.90241
+    ],
+    [
+     39.013325,
+     35.906906
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "arrival",
+   "title": "Ali's army reaches the Euphrates",
+   "time": "Early summer 657",
+   "narrative": "Ali's army marched out of Kufa by way of al-Mada'in and came to Siffin, west of the Euphrates, early in the summer of 657. Mu'awiya's Syrians were already there. They held the watering place and refused the Iraqis access to the river. Both armies were large, and most tribes had men on both sides. The positions drawn here are a reconstruction: the sources name the site but not the lines.",
+   "positions": {
+    "syria-left": {
+     "at": [
+      39.011104,
+      35.922195
+     ],
+     "facing": 180,
+     "width": 800,
+     "depth": 160,
+     "conjectural": true
+    },
+    "syria-centre": {
+     "at": [
+      39.0,
+      35.922195
+     ],
+     "facing": 180,
+     "width": 800,
+     "depth": 160,
+     "conjectural": true
+    },
+    "syria-right": {
+     "at": [
+      38.988896,
+      35.922195
+     ],
+     "facing": 180,
+     "width": 800,
+     "depth": 160,
+     "conjectural": true
+    },
+    "water-guard": {
+     "at": [
+      39.0,
+      35.926242
+     ],
+     "facing": 180,
+     "width": 1600,
+     "depth": 70,
+     "conjectural": true
+    },
+    "muawiya-pavilion": {
+     "at": [
+      39.0,
+      35.924443
+     ],
+     "conjectural": true
+    },
+    "iraq-centre": {
+     "at": [
+      39.0,
+      35.906906
+     ],
+     "facing": 0,
+     "width": 800,
+     "depth": 160,
+     "conjectural": true,
+     "frame": true
+    },
+    "iraq-right": {
+     "at": [
+      39.011104,
+      35.906906
+     ],
+     "facing": 0,
+     "width": 800,
+     "depth": 160,
+     "conjectural": true,
+     "frame": true
+    },
+    "iraq-left": {
+     "at": [
+      38.988896,
+      35.906906
+     ],
+     "facing": 0,
+     "width": 800,
+     "depth": 160,
+     "conjectural": true,
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "side": "iraq",
+     "type": "march",
+     "path": [
+      [
+       39.046638,
+       35.895215
+      ],
+      [
+       39.027761,
+       35.90241
+      ],
+      [
+       39.013325,
+       35.906906
+      ]
+     ],
+     "label": "From Kufa via al-Mada'in"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      39.0,
+      35.92849
+     ],
+     "text": "Water held by the Syrians",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "title": "The Iraqis take the water",
+   "time": "Early summer 657",
+   "narrative": "Ali sent a messenger to say that he did not want to fight without warning. Mu'awiya answered by reinforcing the guard on the water. The Syrians justified this by calling their opponents the murderers of Uthman, and al-Ya'qubi quotes Mu'awiya vowing, on pain of being denied the Prophet's spring, that the enemy would never drink from this water. Soon the Iraqis drove the guards off and took the watering place. Ali nevertheless let the Syrians draw water freely. Ayoub contrasts Mu'awiya's use of religious language for military and political gain with Ali, who held religious imperatives above all.",
+   "positions": {
+    "iraq-centre": {
+     "at": [
+      39.0,
+      35.915899
+     ],
+     "state": "engaged"
+    },
+    "iraq-right": {
+     "at": [
+      39.011104,
+      35.928939
+     ],
+     "state": "engaged",
+     "facing": 270
+    },
+    "iraq-left": {
+     "at": [
+      38.988896,
+      35.915899
+     ]
+    },
+    "water-guard": {
+     "at": [
+      38.994448,
+      35.92804
+     ],
+     "state": "wavering",
+     "width": 1000
+    }
+   },
+   "moves": [
+    {
+     "unit": "iraq-centre",
+     "type": "advance",
+     "path": [
+      [
+       39.0,
+       35.906906
+      ],
+      [
+       39.0,
+       35.915899
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-right",
+     "type": "attack",
+     "path": [
+      [
+       39.011104,
+       35.906906
+      ],
+      [
+       39.023319,
+       35.917698
+      ],
+      [
+       39.011104,
+       35.928939
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-left",
+     "type": "advance",
+     "path": [
+      [
+       38.988896,
+       35.906906
+      ],
+      [
+       38.988896,
+       35.915899
+      ]
+     ]
+    },
+    {
+     "unit": "water-guard",
+     "type": "retreat",
+     "path": [
+      [
+       39.0,
+       35.926242
+      ],
+      [
+       38.994448,
+       35.92804
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      39.0,
+      35.929839
+     ],
+     "text": "Water seized, then shared",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "standoff",
+   "title": "Three months of skirmishing",
+   "time": "Summer to July 657",
+   "narrative": "For about three months the armies skirmished and talked, certainly through Muharram, the month in which fighting is forbidden. The long pause reflects the troops' reluctance to fight, possibly because they were averse to shedding Muslim blood or because most tribes had men on both sides. Donner holds that neither leader had strong support in his ranks. The talks failed, possibly on 18 July, and both sides prepared to fight. In keeping with Arab custom, prominent men from each army fought with small retinues in the days before the main clash.",
+   "positions": {
+    "iraq-centre": {
+     "at": [
+      39.0,
+      35.912752
+     ],
+     "state": "ready"
+    },
+    "iraq-right": {
+     "at": [
+      39.011104,
+      35.912752
+     ],
+     "state": "ready",
+     "facing": 0
+    },
+    "iraq-left": {
+     "at": [
+      38.988896,
+      35.912752
+     ]
+    },
+    "water-guard": {
+     "state": "hidden"
+    },
+    "ali": {
+     "at": [
+      39.0,
+      35.910953
+     ]
+    },
+    "ashtar": {
+     "at": [
+      38.994448,
+      35.911403
+     ]
+    },
+    "ashath": {
+     "at": [
+      39.011104,
+      35.910503
+     ]
+    },
+    "amr": {
+     "at": [
+      39.003331,
+      35.923094
+     ]
+    },
+    "elite-guard": {
+     "at": [
+      38.994448,
+      35.923993
+     ],
+     "facing": 180,
+     "width": 500,
+     "depth": 100,
+     "conjectural": true
+    },
+    "syria-centre": {
+     "at": [
+      39.0,
+      35.921745
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iraq-centre",
+     "type": "back_water",
+     "path": [
+      [
+       39.0,
+       35.915899
+      ],
+      [
+       39.0,
+       35.912752
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-right",
+     "type": "march",
+     "path": [
+      [
+       39.011104,
+       35.928939
+      ],
+      [
+       39.023319,
+       35.917698
+      ],
+      [
+       39.011104,
+       35.912752
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-left",
+     "type": "back_water",
+     "path": [
+      [
+       38.988896,
+       35.915899
+      ],
+      [
+       38.988896,
+       35.912752
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.983344,
+      35.917698
+     ],
+     "text": "Retinue combats between the lines",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "day1",
+   "title": "First day: the Iraqi right gives way",
+   "time": "Wednesday 26 July 657",
+   "narrative": "The main battle opened on 26 July. According to al-Tabari, Ali probably held back from starting hostilities. When fighting broke out he stood in the front line, while Mu'awiya directed from his pavilion. The Syrian advance guard was led by Abu al-A'war al-Sulami, who is credited with having cut the Iraqis off from the water. Kennedy suggests that Malik al-Ashtar inspired many of the Iraqis, at one point saving his men from fleeing in panic. By evening the Syrians had pushed back Ali's right wing and had the better of the day.",
+   "positions": {
+    "iraq-right": {
+     "at": [
+      39.016101,
+      35.911852
+     ],
+     "state": "wavering"
+    },
+    "syria-left": {
+     "at": [
+      39.016101,
+      35.913327
+     ],
+     "state": "engaged"
+    },
+    "syria-centre": {
+     "at": [
+      39.0,
+      35.914227
+     ],
+     "state": "engaged"
+    },
+    "iraq-centre": {
+     "state": "engaged"
+    },
+    "iraq-left": {
+     "state": "ready"
+    },
+    "ali": {
+     "with": "iraq-centre"
+    }
+   },
+   "moves": [
+    {
+     "unit": "iraq-right",
+     "type": "retreat",
+     "path": [
+      [
+       39.011104,
+       35.912752
+      ],
+      [
+       39.016101,
+       35.911852
+      ]
+     ]
+    },
+    {
+     "unit": "syria-left",
+     "type": "attack",
+     "path": [
+      [
+       39.011104,
+       35.922195
+      ],
+      [
+       39.016101,
+       35.913327
+      ]
+     ]
+    },
+    {
+     "unit": "syria-centre",
+     "type": "attack",
+     "path": [
+      [
+       39.0,
+       35.921745
+      ],
+      [
+       39.0,
+       35.914227
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      39.016656,
+      35.911403
+     ],
+     "text": "Ali's right wing pushed back",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "day2",
+   "title": "Second day: the Syrian assault on the left fails",
+   "time": "Thursday 27 July 657",
+   "narrative": "On the second day Mu'awiya concentrated his attack on Ali's left wing, but the Iraqis threw it back. Mu'awiya had to leave his pavilion and take shelter in an army tent. Two commanders of his elite battalions, Ubayd Allah ibn Umar and Samayfa ibn Nakur, were killed. On Ali's side Ammar ibn Yasir, a companion of Muhammad in his eighties, fell fighting. In Sahih al-Bukhari and Sahih Muslim, a saying of Muhammad predicts that Ammar would be killed by a rebellious, aggressive group.",
+   "positions": {
+    "iraq-left": {
+     "at": [
+      38.988896,
+      35.918148
+     ],
+     "state": "engaged"
+    },
+    "syria-right": {
+     "at": [
+      38.988896,
+      35.919623
+     ],
+     "state": "engaged"
+    },
+    "muawiya-pavilion": {
+     "at": [
+      39.005552,
+      35.926691
+     ]
+    },
+    "elite-guard": {
+     "state": "wavering"
+    },
+    "iraq-right": {
+     "state": "ready",
+     "at": [
+      39.011104,
+      35.912752
+     ]
+    },
+    "syria-left": {
+     "at": [
+      39.011104,
+      35.922195
+     ],
+     "state": "ready"
+    },
+    "syria-centre": {
+     "at": [
+      39.0,
+      35.922195
+     ],
+     "state": "ready"
+    },
+    "iraq-centre": {
+     "at": [
+      39.0,
+      35.915
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "iraq-left",
+     "type": "advance",
+     "path": [
+      [
+       38.988896,
+       35.912752
+      ],
+      [
+       38.988896,
+       35.918148
+      ]
+     ]
+    },
+    {
+     "unit": "syria-right",
+     "type": "attack",
+     "path": [
+      [
+       38.988896,
+       35.922195
+      ],
+      [
+       38.988896,
+       35.919623
+      ]
+     ]
+    },
+    {
+     "unit": "muawiya-pavilion",
+     "type": "retreat",
+     "path": [
+      [
+       39.0,
+       35.924443
+      ],
+      [
+       39.005552,
+       35.926691
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-right",
+     "type": "advance",
+     "path": [
+      [
+       39.016101,
+       35.911852
+      ],
+      [
+       39.011104,
+       35.912752
+      ]
+     ]
+    },
+    {
+     "unit": "syria-left",
+     "type": "retreat",
+     "path": [
+      [
+       39.016101,
+       35.913327
+      ],
+      [
+       39.011104,
+       35.922195
+      ]
+     ]
+    },
+    {
+     "unit": "syria-centre",
+     "type": "retreat",
+     "path": [
+      [
+       39.0,
+       35.914227
+      ],
+      [
+       39.0,
+       35.922195
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.988896,
+      35.919047
+     ],
+     "text": "Ammar ibn Yasir killed",
+     "kind": "death"
+    },
+    {
+     "at": [
+      38.994448,
+      35.923993
+     ],
+     "text": "Ubayd Allah ibn Umar killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "day3",
+   "title": "Third day: Ali and the offer of a duel",
+   "time": "Friday 28 July 657",
+   "narrative": "On the third day Mu'awiya declined a proposal to settle the matter in single combat with Ali. A Syrian, Urwa ibn Dawud al-Dimashqi, stepped forward in his place and was killed by Ali, who is said to have cut him in two. The day ended without a decision. The armies fought on into the night the sources call laylat al-harir, the night of rumble. In this phase, unlike Ali, Mu'awiya is said to have given his enemy no chance to recover and bury the dead when he advanced.",
+   "positions": {
+    "ali": {
+     "at": [
+      39.0,
+      35.917968
+     ]
+    },
+    "elite-guard": {
+     "state": "ready"
+    },
+    "muawiya-pavilion": {
+     "at": [
+      39.0,
+      35.924443
+     ]
+    },
+    "duel": {
+     "at": [
+      39.0,
+      35.918777
+     ],
+     "conjectural": true
+    },
+    "syria-centre": {
+     "at": [
+      39.0,
+      35.916475
+     ],
+     "state": "engaged"
+    },
+    "iraq-centre": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "muawiya-pavilion",
+     "type": "advance",
+     "path": [
+      [
+       39.005552,
+       35.926691
+      ],
+      [
+       39.0,
+       35.924443
+      ]
+     ]
+    },
+    {
+     "unit": "syria-centre",
+     "type": "attack",
+     "path": [
+      [
+       39.0,
+       35.922195
+      ],
+      [
+       39.0,
+       35.916475
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      39.0,
+      35.918777
+     ],
+     "text": "Duel offer refused; Urwa killed",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "title": "The night of rumble",
+   "time": "Night after the third day",
+   "narrative": "Fighting continued through the night. Around this time Mu'awiya is said, in Ibn Muzahim's account, to have repeated an earlier offer of peace in return for rule over Syria, and Ali refused again, saying he would not abandon jihad against the enemies of God. The same source says Mu'awiya sent his brother Utba to al-Ash'ath ibn Qays, a leading Yemenite chief and no close partisan of Ali, to negotiate a separate truce. The dating of these approaches within the battle is uncertain.",
+   "positions": {
+    "duel": {
+     "state": "hidden"
+    },
+    "utba": {
+     "at": [
+      39.011104,
+      35.917698
+     ],
+     "conjectural": true
+    },
+    "ashath": {
+     "at": [
+      39.011104,
+      35.914101
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "utba",
+     "type": "march",
+     "path": [
+      [
+       39.005552,
+       35.921295
+      ],
+      [
+       39.011104,
+       35.917698
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      39.005552,
+      35.919497
+     ],
+     "text": "Truce overture to al-Ash'ath",
+     "kind": "event"
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "push",
+   "title": "The Iraqis press forward",
+   "time": "The next morning",
+   "narrative": "By the next morning, al-Tabari and al-Baladhuri suggest, the balance was turning towards Ali. Malik al-Ashtar is said to have pushed far towards the Syrian camp, reportedly a horse's gallop from victory. By this point Ali is estimated to have lost about 25,000 men and Mu'awiya perhaps 45,000. The size of the armies is uncertain: Nasr ibn Muzahim gives about 150,000 on each side in one report, and 100,000 for Ali and 130,000 for Mu'awiya in another. Madelung and McHugo, and many modern authors with them, argue that Mu'awiya had sensed he might be defeated.",
+   "positions": {
+    "utba": {
+     "state": "hidden"
+    },
+    "ashtar": {
+     "at": [
+      39.0,
+      35.920396
+     ]
+    },
+    "iraq-centre": {
+     "at": [
+      39.0,
+      35.919047
+     ]
+    },
+    "syria-centre": {
+     "at": [
+      39.0,
+      35.923544
+     ],
+     "state": "wavering"
+    },
+    "elite-guard": {
+     "at": [
+      38.991117,
+      35.924893
+     ]
+    },
+    "iraq-right": {
+     "at": [
+      39.011104,
+      35.917698
+     ],
+     "state": "engaged"
+    },
+    "syria-left": {
+     "state": "wavering"
+    },
+    "syria-right": {
+     "at": [
+      38.988896,
+      35.922644
+     ],
+     "state": "wavering"
+    },
+    "muawiya-pavilion": {
+     "at": [
+      39.005552,
+      35.926691
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ashtar",
+     "type": "charge",
+     "path": [
+      [
+       38.994448,
+       35.911403
+      ],
+      [
+       39.0,
+       35.920396
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-centre",
+     "type": "advance",
+     "path": [
+      [
+       39.0,
+       35.915
+      ],
+      [
+       39.0,
+       35.919047
+      ]
+     ]
+    },
+    {
+     "unit": "syria-centre",
+     "type": "retreat",
+     "path": [
+      [
+       39.0,
+       35.916475
+      ],
+      [
+       39.0,
+       35.923544
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-right",
+     "type": "advance",
+     "path": [
+      [
+       39.011104,
+       35.912752
+      ],
+      [
+       39.011104,
+       35.917698
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-left",
+     "type": "advance",
+     "path": [
+      [
+       38.988896,
+       35.918148
+      ],
+      [
+       38.988896,
+       35.918148
+      ]
+     ]
+    },
+    {
+     "unit": "muawiya-pavilion",
+     "type": "retreat",
+     "path": [
+      [
+       39.0,
+       35.924443
+      ],
+      [
+       39.005552,
+       35.926691
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      39.0,
+      35.922195
+     ],
+     "text": "Ashtar a horse's gallop from victory",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "qurans",
+   "title": "Qurans on the lances",
+   "time": "Before noon, the same day",
+   "narrative": "Before noon some Syrians raised pages of the Quran on their lances, calling for the Book of God to decide between the armies, and the fighting stopped at once. The call has been interpreted as an offer to surrender, and some modern authors add that Amr ibn al-As advised it. Ali is said to have told his men, in vain, that raising the Quran was a deception. Bahramian lists two precedents at the Battle of the Camel, where a copy of the Quran was carried out to summon the rebels to the Book and, later, to plead for the fighting to stop. Al-Kufi, by contrast, has Ali welcoming the call.",
+   "positions": {
+    "syria-centre": {
+     "state": "ready"
+    },
+    "syria-left": {
+     "state": "ready"
+    },
+    "syria-right": {
+     "state": "ready"
+    },
+    "iraq-centre": {
+     "state": "ready"
+    },
+    "iraq-right": {
+     "state": "ready"
+    },
+    "iraq-left": {
+     "state": "ready"
+    },
+    "quran-standards": {
+     "at": [
+      39.0,
+      35.922015
+     ],
+     "conjectural": true
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      39.0,
+      35.922015
+     ],
+     "text": "Quran pages raised on lances",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "mutiny",
+   "title": "Ali recalls al-Ashtar",
+   "time": "The same day",
+   "narrative": "Most of the Quran readers, the qurra, and those reluctant for war insisted on accepting. Two of the qurra, Mis'ar ibn Fadaki and Zayd ibn Hisn, later Kharijite leaders, threatened to kill Ali if he did not answer the Syrians. The ridda tribesmen of Kufa and the newcomers from their clans, the largest bloc in the army, followed al-Ash'ath ibn Qays, who told Ali that his clan would not fight for him if he refused. Facing possible mutiny, Ali called Malik al-Ashtar back, and Ashtar at first refused to stop, perhaps sensing that victory was near. Historians differ on the motives of al-Ash'ath and the qurra.",
+   "positions": {
+    "quran-standards": {
+     "state": "hidden"
+    },
+    "ashtar": {
+     "at": [
+      39.0,
+      35.915899
+     ]
+    },
+    "ashath": {
+     "at": [
+      39.005552,
+      35.915
+     ]
+    },
+    "ali": {
+     "at": [
+      39.0,
+      35.915899
+     ]
+    },
+    "iraq-right": {
+     "at": [
+      39.011104,
+      35.916349
+     ]
+    },
+    "iraq-left": {
+     "at": [
+      38.988896,
+      35.916349
+     ]
+    },
+    "iraq-centre": {
+     "at": [
+      39.0,
+      35.916349
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ashtar",
+     "type": "retreat",
+     "path": [
+      [
+       39.0,
+       35.920396
+      ],
+      [
+       39.0,
+       35.915899
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-right",
+     "type": "back_water",
+     "path": [
+      [
+       39.011104,
+       35.917698
+      ],
+      [
+       39.011104,
+       35.916349
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-left",
+     "type": "back_water",
+     "path": [
+      [
+       38.988896,
+       35.918148
+      ],
+      [
+       38.988896,
+       35.916349
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-centre",
+     "type": "back_water",
+     "path": [
+      [
+       39.0,
+       35.919047
+      ],
+      [
+       39.0,
+       35.916349
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.996669,
+      35.917698
+     ],
+     "text": "Majority insist on arbitration",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "agreement",
+   "title": "The arbitration agreement",
+   "time": "2 August 657",
+   "narrative": "The agreement was written and signed on 15 Safar (2 August 657) by both sides. Abu Musa al-Ash'ari, put forward by al-Ash'ath and the qurra over Ali's objection, would represent Ali, and Amr ibn al-As would represent Mu'awiya. The title commander of the faithful was struck from Ali's name at the demand of Mu'awiya or Amr, and the agreement thus treated the two men as equal contenders for the caliphate. The arbitrators had a year, or until the end of Ramadan, to decide, and war would resume if they failed. Two days later both armies left the field.",
+   "positions": {
+    "ali": {
+     "at": [
+      39.0,
+      35.916349
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      39.0,
+      35.920396
+     ],
+     "text": "Signed 15 Safar 37 AH (2 August)",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "departure",
+   "title": "Both armies leave",
+   "time": "c. 4 August 657",
+   "narrative": "After the agreement both armies left the battlefield. As Ali returned to Kufa, some of his men seceded in protest and gathered outside the city; Bahramian, citing al-Baladhuri and al-Tabari, puts them at 12,000. Many apparently came round to Ali's position, while the rest left for al-Nahrawan and became the Kharijites. The arbitrators met at Dumat al-Jandal and, in the view of Madelung and others, again at Udhruh in 658 or 659; the common view is that the arbitration failed. Mu'awiya was recognized as caliph in Syria, Amr conquered Egypt in July 658, and Ali was assassinated in January 661.",
+   "positions": {
+    "iraq-left": {
+     "at": [
+      39.011105,
+      35.895665
+     ],
+     "frame": false
+    },
+    "iraq-centre": {
+     "at": [
+      39.028872,
+      35.893866
+     ],
+     "frame": true
+    },
+    "iraq-right": {
+     "at": [
+      39.046638,
+      35.892067
+     ],
+     "frame": false
+    },
+    "ali": {
+     "frame": false
+    },
+    "ashtar": {
+     "frame": false
+    },
+    "ashath": {
+     "frame": false
+    },
+    "syria-left": {
+     "at": [
+      38.980009,
+      35.919497
+     ],
+     "frame": false
+    },
+    "syria-centre": {
+     "at": [
+      38.968905,
+      35.920846
+     ],
+     "frame": true
+    },
+    "syria-right": {
+     "at": [
+      38.957801,
+      35.919946
+     ],
+     "frame": false
+    },
+    "elite-guard": {
+     "at": [
+      38.960021,
+      35.922195
+     ],
+     "frame": false
+    },
+    "muawiya-pavilion": {
+     "frame": false
+    },
+    "amr": {
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "iraq-left",
+     "type": "march",
+     "path": [
+      [
+       38.988896,
+       35.916349
+      ],
+      [
+       39.011105,
+       35.895665
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-centre",
+     "type": "march",
+     "path": [
+      [
+       39.0,
+       35.916349
+      ],
+      [
+       39.028872,
+       35.893866
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-right",
+     "type": "march",
+     "path": [
+      [
+       39.011104,
+       35.916349
+      ],
+      [
+       39.046638,
+       35.892067
+      ]
+     ]
+    },
+    {
+     "unit": "syria-left",
+     "type": "march",
+     "path": [
+      [
+       39.011104,
+       35.922195
+      ],
+      [
+       38.980009,
+       35.919497
+      ]
+     ]
+    },
+    {
+     "unit": "syria-centre",
+     "type": "march",
+     "path": [
+      [
+       39.0,
+       35.923544
+      ],
+      [
+       38.968905,
+       35.920846
+      ]
+     ]
+    },
+    {
+     "unit": "syria-right",
+     "type": "march",
+     "path": [
+      [
+       38.988896,
+       35.922644
+      ],
+      [
+       38.957801,
+       35.919946
+      ]
+     ]
+    },
+    {
+     "unit": "elite-guard",
+     "type": "march",
+     "path": [
+      [
+       38.991117,
+       35.924893
+      ],
+      [
+       38.960021,
+       35.922195
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

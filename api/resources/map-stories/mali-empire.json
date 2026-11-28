@@ -1,0 +1,4113 @@
+{
+ "schema": 3,
+ "slug": "mali-empire",
+ "kind": "expansion",
+ "entity": {
+  "name": "Mali Empire",
+  "wikidata": "Q184536"
+ },
+ "title": "Mali Empire, 1235-1610",
+ "date_label": "1235-1610",
+ "year": 1235,
+ "period": {
+  "start": {
+   "year": 1235
+  },
+  "end": {
+   "year": 1610
+  }
+ },
+ "camera": {
+  "center": [
+   -5.0,
+   15.0
+  ],
+  "zoom": 4.2
+ },
+ "intro": "The Mali Empire grew from a small Mandinka kingdom on the upper Niger into the largest state of medieval West Africa. It began about 1235, when Sundiata Keita defeated the Sosso king Soumaoro Kante at Kirina and was acclaimed mansa of the Manden kingdoms. Its generals soon reached the goldfields to the south and the desert-edge towns to the north. Under Mansa Musa it reached its territorial peak, taking in Timbuktu and Gao, and his pilgrimage to Mecca in 1324, passing through Cairo, made its wealth known across the Muslim world. From the 1430s Tuareg, Mossi and above all Songhai took the northern provinces, and the empire shrank to its Manden core before ending about 1610.",
+ "outcome": "Mali lost its north to Tuareg, Mossi and Songhai, its last attack failed at Jenne in 1599, and no Keita ruled all Manden after about 1610.",
+ "uncertainty": "The sources for early Mali are Arabic chronicles and oral tradition, which conflict on dates and succession. The site of the capital is disputed: Niani, drawn here, is one candidate, and several historians reject it for the 13th to 15th centuries. Every extent hull, the hajj road across the Sahara, the Medina leg and return, and all army marches are reconstructions, not traced routes. Taghaza, Diafunu, Wuli and the Tondibi site are approximate points. The hajj size and gold figures are literary. Gao is lost in the 1370s in one account and taxed by Mali until about the 1430s in another. The Atlantic voyages rest on Musa's own account, and Gao's annexation is credited to Sakura or to Musa. Dates such as 1235 for Kirina, 1312 for Musa's accession, 1325 or 1326 for his return and 1544 or 1545 for the sack are approximate or disputed.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Mali's extent (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Mansa Musa's hajj (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mali Empire - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mali_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Mansa Musa - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mansa_Musa",
+   "kind": "web"
+  },
+  {
+   "title": "Songhai Empire - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Songhai_Empire",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "mali",
+   "name": "Mali",
+   "color": "#b45309",
+   "polity": {
+    "name": "Mali Empire",
+    "wikidata": "Q184536"
+   }
+  },
+  {
+   "id": "rivals",
+   "name": "Rivals of Mali",
+   "color": "#7f1d1d",
+   "polity": {
+    "name": "Songhai Empire",
+    "wikidata": "Q202687"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "sundiata",
+   "side": "mali",
+   "kind": "army",
+   "label": "Sundiata's army"
+  },
+  {
+   "id": "armyw",
+   "side": "mali",
+   "kind": "army",
+   "label": "Generals to Kaabu"
+  },
+  {
+   "id": "musa",
+   "side": "mali",
+   "kind": "caravan",
+   "label": "Mansa Musa"
+  },
+  {
+   "id": "songhai",
+   "side": "rivals",
+   "kind": "army",
+   "label": "Songhai army"
+  },
+  {
+   "id": "dawud",
+   "side": "rivals",
+   "kind": "army",
+   "label": "Dawud's force"
+  },
+  {
+   "id": "malia",
+   "side": "mali",
+   "kind": "army",
+   "label": "Mahmud IV's army"
+  }
+ ],
+ "features": [
+  {
+   "id": "kangaba",
+   "kind": "city",
+   "label": "Kangaba",
+   "at": [
+    -8.417,
+    11.933
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kangaba",
+    "wikidata": "Q1031919"
+   }
+  },
+  {
+   "id": "niani",
+   "kind": "city",
+   "label": "Niani",
+   "at": [
+    -8.384,
+    11.38
+   ],
+   "active": false,
+   "entity": {
+    "name": "Niani",
+    "wikidata": "Q3339489"
+   }
+  },
+  {
+   "id": "walata",
+   "kind": "city",
+   "label": "Oualata",
+   "at": [
+    -7.023,
+    17.298
+   ],
+   "active": false,
+   "entity": {
+    "name": "Oualata",
+    "wikidata": "Q162281"
+   }
+  },
+  {
+   "id": "takrur",
+   "kind": "city",
+   "label": "Takrur",
+   "at": [
+    -14.584,
+    16.584
+   ],
+   "active": false,
+   "entity": {
+    "name": "Takrur",
+    "wikidata": "Q2272880"
+   }
+  },
+  {
+   "id": "timbuktu",
+   "kind": "city",
+   "label": "Timbuktu",
+   "at": [
+    -2.999,
+    16.773
+   ],
+   "active": false,
+   "entity": {
+    "name": "Timbuktu",
+    "wikidata": "Q9427"
+   }
+  },
+  {
+   "id": "gao",
+   "kind": "city",
+   "label": "Gao",
+   "at": [
+    -0.05,
+    16.267
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gao",
+    "wikidata": "Q188904"
+   }
+  },
+  {
+   "id": "djenne",
+   "kind": "city",
+   "label": "Djenne",
+   "at": [
+    -4.55,
+    13.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Djenne",
+    "wikidata": "Q213507"
+   }
+  },
+  {
+   "id": "taghaza",
+   "kind": "mine",
+   "label": "Taghaza salt mine",
+   "at": [
+    -5.0,
+    23.6
+   ],
+   "active": false,
+   "entity": {
+    "name": "Taghaza"
+   }
+  },
+  {
+   "id": "cairo",
+   "kind": "city",
+   "label": "Cairo",
+   "at": [
+    31.236,
+    30.044
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cairo",
+    "wikidata": "Q85"
+   }
+  },
+  {
+   "id": "mecca",
+   "kind": "city",
+   "label": "Mecca",
+   "at": [
+    39.826,
+    21.4225
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mecca",
+    "wikidata": "Q5806"
+   }
+  },
+  {
+   "id": "tondibi",
+   "kind": "site",
+   "label": "Battle of Tondibi, 1591",
+   "at": [
+    -0.22,
+    16.66
+   ],
+   "entity": {
+    "name": "Battle of Tondibi",
+    "wikidata": "Q589285"
+   },
+   "active": false
+  },
+  {
+   "id": "core",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Manden heartland",
+   "area": [
+    [
+     -7.8496,
+     11.2512
+    ],
+    [
+     -8.021,
+     10.9746
+    ],
+    [
+     -8.4339,
+     10.8426
+    ],
+    [
+     -8.7381,
+     10.9671
+    ],
+    [
+     -8.9154,
+     11.2401
+    ],
+    [
+     -8.9285,
+     12.1352
+    ],
+    [
+     -8.606,
+     12.6137
+    ],
+    [
+     -8.3514,
+     12.8093
+    ],
+    [
+     -7.9242,
+     12.7977
+    ],
+    [
+     -7.6335,
+     12.4924
+    ],
+    [
+     -7.6159,
+     12.1768
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mali"
+  },
+  {
+   "id": "extent1",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Mali under Sundiata and Sakura",
+   "area": [
+    [
+     -7.7571,
+     11.2449
+    ],
+    [
+     -8.0199,
+     10.8617
+    ],
+    [
+     -8.4781,
+     10.7576
+    ],
+    [
+     -14.5798,
+     11.5756
+    ],
+    [
+     -14.932,
+     11.7335
+    ],
+    [
+     -15.1438,
+     12.1881
+    ],
+    [
+     -15.2405,
+     16.5709
+    ],
+    [
+     -15.08,
+     16.9973
+    ],
+    [
+     -14.6606,
+     17.209
+    ],
+    [
+     -7.0755,
+     17.9249
+    ],
+    [
+     -6.6125,
+     17.791
+    ],
+    [
+     -6.4006,
+     17.5065
+    ],
+    [
+     -6.3809,
+     17.158
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mali"
+  },
+  {
+   "id": "extent2",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Mali at its height and after",
+   "area": [
+    [
+     -7.9451,
+     10.695
+    ],
+    [
+     -8.5063,
+     10.5796
+    ],
+    [
+     -14.603,
+     11.3982
+    ],
+    [
+     -15.0556,
+     11.6006
+    ],
+    [
+     -15.3275,
+     12.1843
+    ],
+    [
+     -15.4182,
+     16.7116
+    ],
+    [
+     -15.1205,
+     17.209
+    ],
+    [
+     -5.5237,
+     24.2498
+    ],
+    [
+     -4.8406,
+     24.396
+    ],
+    [
+     -4.259,
+     24.0403
+    ],
+    [
+     0.6678,
+     16.6918
+    ],
+    [
+     0.767,
+     16.0696
+    ],
+    [
+     0.3698,
+     15.568
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mali"
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "pilgrimage",
+   "label": "Mansa Musa's hajj, 1324-25",
+   "line": [
+    [
+     -8.384,
+     11.38
+    ],
+    [
+     -8.1879,
+     11.6825
+    ],
+    [
+     -7.9914,
+     11.9848
+    ],
+    [
+     -7.7945,
+     12.287
+    ],
+    [
+     -7.597,
+     12.5891
+    ],
+    [
+     -7.3992,
+     12.891
+    ],
+    [
+     -7.2008,
+     13.1928
+    ],
+    [
+     -7.002,
+     13.4944
+    ],
+    [
+     -6.8026,
+     13.7958
+    ],
+    [
+     -6.6028,
+     14.0971
+    ],
+    [
+     -6.4024,
+     14.3983
+    ],
+    [
+     -6.2015,
+     14.6992
+    ],
+    [
+     -6.0,
+     15.0
+    ],
+    [
+     -6.1447,
+     15.3286
+    ],
+    [
+     -6.2899,
+     15.6571
+    ],
+    [
+     -6.4355,
+     15.9855
+    ],
+    [
+     -6.5816,
+     16.3137
+    ],
+    [
+     -6.7283,
+     16.6419
+    ],
+    [
+     -6.8754,
+     16.97
+    ],
+    [
+     -7.023,
+     17.298
+    ],
+    [
+     -6.7926,
+     17.577
+    ],
+    [
+     -6.5615,
+     17.8556
+    ],
+    [
+     -6.3297,
+     18.134
+    ],
+    [
+     -6.0971,
+     18.4122
+    ],
+    [
+     -5.8638,
+     18.69
+    ],
+    [
+     -5.6297,
+     18.9676
+    ],
+    [
+     -5.3948,
+     19.2449
+    ],
+    [
+     -5.1591,
+     19.5218
+    ],
+    [
+     -4.9227,
+     19.7985
+    ],
+    [
+     -4.6854,
+     20.0748
+    ],
+    [
+     -4.4472,
+     20.3508
+    ],
+    [
+     -4.2082,
+     20.6266
+    ],
+    [
+     -3.9684,
+     20.9019
+    ],
+    [
+     -3.7276,
+     21.177
+    ],
+    [
+     -3.486,
+     21.4517
+    ],
+    [
+     -3.2435,
+     21.726
+    ],
+    [
+     -3.0,
+     22.0
+    ],
+    [
+     -2.6681,
+     22.1829
+    ],
+    [
+     -2.3353,
+     22.3651
+    ],
+    [
+     -2.0016,
+     22.5466
+    ],
+    [
+     -1.6671,
+     22.7274
+    ],
+    [
+     -1.3316,
+     22.9076
+    ],
+    [
+     -0.9953,
+     23.087
+    ],
+    [
+     -0.6581,
+     23.2657
+    ],
+    [
+     -0.32,
+     23.4437
+    ],
+    [
+     0.019,
+     23.621
+    ],
+    [
+     0.359,
+     23.7975
+    ],
+    [
+     0.6999,
+     23.9733
+    ],
+    [
+     1.0417,
+     24.1483
+    ],
+    [
+     1.3844,
+     24.3226
+    ],
+    [
+     1.7281,
+     24.496
+    ],
+    [
+     2.0727,
+     24.6688
+    ],
+    [
+     2.4183,
+     24.8407
+    ],
+    [
+     2.7648,
+     25.0118
+    ],
+    [
+     3.1123,
+     25.1821
+    ],
+    [
+     3.4608,
+     25.3516
+    ],
+    [
+     3.8102,
+     25.5203
+    ],
+    [
+     4.1606,
+     25.6882
+    ],
+    [
+     4.5121,
+     25.8552
+    ],
+    [
+     4.8645,
+     26.0213
+    ],
+    [
+     5.2179,
+     26.1866
+    ],
+    [
+     5.5723,
+     26.3511
+    ],
+    [
+     5.9277,
+     26.5146
+    ],
+    [
+     6.2841,
+     26.6773
+    ],
+    [
+     6.6415,
+     26.8391
+    ],
+    [
+     7.0,
+     27.0
+    ],
+    [
+     7.3863,
+     27.0783
+    ],
+    [
+     7.7732,
+     27.1555
+    ],
+    [
+     8.1605,
+     27.2317
+    ],
+    [
+     8.5484,
+     27.3067
+    ],
+    [
+     8.9368,
+     27.3808
+    ],
+    [
+     9.3258,
+     27.4537
+    ],
+    [
+     9.7152,
+     27.5256
+    ],
+    [
+     10.1052,
+     27.5963
+    ],
+    [
+     10.4957,
+     27.666
+    ],
+    [
+     10.8866,
+     27.7346
+    ],
+    [
+     11.278,
+     27.8021
+    ],
+    [
+     11.67,
+     27.8685
+    ],
+    [
+     12.0624,
+     27.9338
+    ],
+    [
+     12.4552,
+     27.9979
+    ],
+    [
+     12.8486,
+     28.061
+    ],
+    [
+     13.2423,
+     28.1229
+    ],
+    [
+     13.6366,
+     28.1837
+    ],
+    [
+     14.0313,
+     28.2433
+    ],
+    [
+     14.4264,
+     28.3019
+    ],
+    [
+     14.822,
+     28.3593
+    ],
+    [
+     15.2179,
+     28.4155
+    ],
+    [
+     15.6143,
+     28.4706
+    ],
+    [
+     16.0111,
+     28.5246
+    ],
+    [
+     16.4083,
+     28.5774
+    ],
+    [
+     16.8059,
+     28.629
+    ],
+    [
+     17.2039,
+     28.6795
+    ],
+    [
+     17.6023,
+     28.7288
+    ],
+    [
+     18.001,
+     28.7769
+    ],
+    [
+     18.4001,
+     28.8239
+    ],
+    [
+     18.7996,
+     28.8697
+    ],
+    [
+     19.1994,
+     28.9143
+    ],
+    [
+     19.5995,
+     28.9577
+    ],
+    [
+     20.0,
+     29.0
+    ],
+    [
+     20.3968,
+     29.0534
+    ],
+    [
+     20.794,
+     29.1057
+    ],
+    [
+     21.1915,
+     29.1568
+    ],
+    [
+     21.5895,
+     29.2067
+    ],
+    [
+     21.9879,
+     29.2554
+    ],
+    [
+     22.3866,
+     29.303
+    ],
+    [
+     22.7857,
+     29.3493
+    ],
+    [
+     23.1851,
+     29.3945
+    ],
+    [
+     23.5849,
+     29.4385
+    ],
+    [
+     23.9851,
+     29.4813
+    ],
+    [
+     24.3856,
+     29.5229
+    ],
+    [
+     24.7864,
+     29.5633
+    ],
+    [
+     25.1875,
+     29.6025
+    ],
+    [
+     25.5889,
+     29.6404
+    ],
+    [
+     25.9906,
+     29.6772
+    ],
+    [
+     26.3927,
+     29.7128
+    ],
+    [
+     26.795,
+     29.7471
+    ],
+    [
+     27.1975,
+     29.7802
+    ],
+    [
+     27.6004,
+     29.8121
+    ],
+    [
+     28.0034,
+     29.8428
+    ],
+    [
+     28.4068,
+     29.8723
+    ],
+    [
+     28.8103,
+     29.9005
+    ],
+    [
+     29.2141,
+     29.9275
+    ],
+    [
+     29.6181,
+     29.9533
+    ],
+    [
+     30.0223,
+     29.9778
+    ],
+    [
+     30.4267,
+     30.0011
+    ],
+    [
+     30.8312,
+     30.0232
+    ],
+    [
+     31.236,
+     30.044
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "kirina",
+   "title": "Kirina and the Mande alliance",
+   "time": "c. 1235",
+   "narrative": "Sundiata Keita, son of the faama of Niani, spent years in exile before leading a combined army of Mema, Wagadou and the Mandinka city-states against the Sosso kingdom of Soumaoro Kante, who had come to power in 1203 and reportedly conquered much of Manden. The Sosso army was beaten at Kirina in about 1235. Sundiata was then declared mansa over the twelve kingdoms of Manden, and the alliance became the Mali Empire. Oral tradition and the Arabic chroniclers disagree on the details; the march from near Kangaba, where his base of Dakajalan may have stood, is reconstructed.",
+   "positions": {
+    "sundiata": {
+     "at": [
+      -8.152,
+      12.306
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sundiata",
+     "type": "march",
+     "path": [
+      [
+       -8.417,
+       11.933
+      ],
+      [
+       -8.152,
+       12.306
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1235
+   },
+   "camera": {
+    "center": [
+     -8.4,
+     12.2
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "role": "the empire founded",
+     "show": true
+    },
+    {
+     "name": "Sosso",
+     "wikidata": "Q13099593",
+     "role": "defeated rival",
+     "show": true
+    },
+    {
+     "name": "Sundiata Keita",
+     "wikidata": "Q175772",
+     "role": "founder"
+    },
+    {
+     "name": "Battle of Kirina",
+     "wikidata": "Q1319855",
+     "role": "decisive battle"
+    }
+   ],
+   "features": {
+    "core": {
+     "active": true,
+     "area": [
+      [
+       -7.8496,
+       11.2512
+      ],
+      [
+       -8.021,
+       10.9746
+      ],
+      [
+       -8.4339,
+       10.8426
+      ],
+      [
+       -8.7381,
+       10.9671
+      ],
+      [
+       -8.9154,
+       11.2401
+      ],
+      [
+       -8.9285,
+       12.1352
+      ],
+      [
+       -8.606,
+       12.6137
+      ],
+      [
+       -8.3514,
+       12.8093
+      ],
+      [
+       -7.9242,
+       12.7977
+      ],
+      [
+       -7.6335,
+       12.4924
+      ],
+      [
+       -7.6159,
+       12.1768
+      ]
+     ]
+    },
+    "kangaba": {
+     "active": true
+    },
+    "niani": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sundiata",
+   "title": "Sundiata's generals push the frontiers",
+   "time": "c. 1235-1255",
+   "narrative": "After Kirina, Sundiata's generals extended the new state outward. The sources name Kaabu in the west, Takrur, Oualata and Audaghost in the north, and the Soninke Wangara goldfields in the south as the limits they reached. Mali's gold wealth, though, came less from ruling the goldfields directly than from tribute and trade with the regions where gold was found. Where exactly the borders ran is not recorded, so the extent drawn here is a rough hull around the named places.",
+   "positions": {
+    "sundiata": {
+     "state": "hidden"
+    },
+    "armyw": {
+     "at": [
+      -14.5,
+      12.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "armyw",
+     "type": "march",
+     "path": [
+      [
+       -8.384,
+       11.38
+      ],
+      [
+       -11.0,
+       12.0
+      ],
+      [
+       -14.5,
+       12.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1235,
+    "end": {
+     "year": 1255
+    }
+   },
+   "camera": {
+    "center": [
+     -9.0,
+     14.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "show": true
+    },
+    {
+     "name": "Takrur",
+     "wikidata": "Q2272880",
+     "role": "reached by the generals",
+     "show": true
+    }
+   ],
+   "features": {
+    "extent1": {
+     "active": true,
+     "area": [
+      [
+       -7.7571,
+       11.2449
+      ],
+      [
+       -8.0199,
+       10.8617
+      ],
+      [
+       -8.4781,
+       10.7576
+      ],
+      [
+       -14.5798,
+       11.5756
+      ],
+      [
+       -14.932,
+       11.7335
+      ],
+      [
+       -15.1438,
+       12.1881
+      ],
+      [
+       -15.2405,
+       16.5709
+      ],
+      [
+       -15.08,
+       16.9973
+      ],
+      [
+       -14.6606,
+       17.209
+      ],
+      [
+       -7.0755,
+       17.9249
+      ],
+      [
+       -6.6125,
+       17.791
+      ],
+      [
+       -6.4006,
+       17.5065
+      ],
+      [
+       -6.3809,
+       17.158
+      ]
+     ]
+    },
+    "core": {
+     "active": false
+    },
+    "walata": {
+     "active": true
+    },
+    "takrur": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sakura",
+   "title": "Succession and Sakura's coup",
+   "time": "1255-1285",
+   "narrative": "Sundiata died about 1255 and the succession is obscure: there was evidently a power struggle involving the great council and the hunter guilds. Some oral traditions agree with Ibn Khaldun that his son Wali, or Yerelinkon, succeeded him, and two more sons and a grandson reigned before 1285. In that year Sakura, a former slave of the royal family who had risen to general, seized the throne. He steadied the realm, added territory and drew more trade from North Africa, and he made the hajj in the reign of the Mamluk sultan al-Nasir Muhammad.",
+   "positions": {
+    "armyw": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1255,
+    "end": {
+     "year": 1285
+    }
+   },
+   "camera": {
+    "center": [
+     -6.0,
+     14.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "show": true
+    },
+    {
+     "name": "Sakura",
+     "wikidata": "Q3025939",
+     "role": "general and mansa"
+    }
+   ],
+   "features": {
+    "extent1": {
+     "area": [
+      [
+       -7.9697,
+       10.7865
+      ],
+      [
+       -8.4918,
+       10.6685
+      ],
+      [
+       -14.5913,
+       11.4867
+      ],
+      [
+       -14.9938,
+       11.6671
+      ],
+      [
+       -15.2358,
+       12.1865
+      ],
+      [
+       -15.3343,
+       16.5687
+      ],
+      [
+       -15.1512,
+       17.056
+      ],
+      [
+       -14.6718,
+       17.2979
+      ],
+      [
+       -7.0834,
+       18.0148
+      ],
+      [
+       -6.775,
+       17.9774
+      ],
+      [
+       -6.509,
+       17.8248
+      ],
+      [
+       -3.94,
+       14.3087
+      ],
+      [
+       -3.8226,
+       13.7634
+      ],
+      [
+       -4.1418,
+       13.3006
+      ]
+     ]
+    },
+    "djenne": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "muhammad",
+   "title": "Muhammad's Atlantic voyages",
+   "time": "c. 1312",
+   "narrative": "Sakura's death returned the throne to Sundiata's line, and Qu was followed by his son Muhammad. By Musa's own account, Muhammad sent two expeditions into the Atlantic; the first was lost, and he led the second himself, leaving his cousin Kanku Musa in charge. He never returned, and about 1312 Musa was recognised as mansa. Some modern historians suspect Musa deposed him and devised the voyage story to explain his rise. No route is given, so no fleet is drawn; Musa is marked at Niani, one proposed site of the capital.",
+   "positions": {
+    "musa": {
+     "at": [
+      -8.384,
+      11.38
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "musa",
+     "type": "march",
+     "path": [
+      [
+       -8.384,
+       11.38
+      ],
+      [
+       -8.384,
+       11.38
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1312
+   },
+   "camera": {
+    "center": [
+     -8.0,
+     13.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "show": true
+    },
+    {
+     "name": "Mansa Musa",
+     "wikidata": "Q309333",
+     "role": "new mansa"
+    }
+   ],
+   "features": {
+    "extent1": {
+     "area": [
+      [
+       -7.918,
+       10.7122
+      ],
+      [
+       -8.5052,
+       10.5796
+      ],
+      [
+       -14.6028,
+       11.3975
+      ],
+      [
+       -15.0555,
+       11.6004
+      ],
+      [
+       -15.3278,
+       12.1846
+      ],
+      [
+       -15.428,
+       16.5666
+      ],
+      [
+       -15.2223,
+       17.1149
+      ],
+      [
+       -14.6828,
+       17.3872
+      ],
+      [
+       -7.091,
+       18.1044
+      ],
+      [
+       -6.7439,
+       18.0623
+      ],
+      [
+       -6.4445,
+       17.8905
+      ],
+      [
+       -3.8636,
+       14.3597
+      ],
+      [
+       -3.7317,
+       13.7462
+      ],
+      [
+       -4.0909,
+       13.2257
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "conquests",
+   "title": "Timbuktu, Gao and Taghaza under Mali",
+   "time": "1324",
+   "narrative": "Musa's reign is often regarded as the height of Mali's power. He peaceably annexed Timbuktu in 1324, made Sankore into an Islamic university, built mosques and palaces at Timbuktu and Gao, and took the salt mine of Taghaza. Gao lay inside the empire too, but accounts differ on how: one account in Ibn Khaldun credits Musa's general Saghmanja, another dates it to Sakura's reign, and the Tarikh al-Sudan has Gao submit as Musa passed on his way home. Musa's wealth came chiefly from controlling and taxing the trade in salt from the north and gold from Bambuk and Bure in the south. The Taghaza position is approximate.",
+   "positions": {
+    "musa": {
+     "at": [
+      -2.999,
+      16.773
+     ],
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "musa",
+     "type": "march",
+     "path": [
+      [
+       -8.384,
+       11.38
+      ],
+      [
+       -6.0,
+       14.0
+      ],
+      [
+       -3.5,
+       15.0
+      ],
+      [
+       -2.999,
+       16.773
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1324,
+    "end": {
+     "year": 1324
+    }
+   },
+   "camera": {
+    "center": [
+     -4.0,
+     16.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "show": true
+    },
+    {
+     "name": "Mansa Musa",
+     "wikidata": "Q309333",
+     "role": "mansa"
+    }
+   ],
+   "features": {
+    "extent1": {
+     "active": false
+    },
+    "extent2": {
+     "active": true,
+     "area": [
+      [
+       -7.9451,
+       10.695
+      ],
+      [
+       -8.5063,
+       10.5796
+      ],
+      [
+       -14.603,
+       11.3982
+      ],
+      [
+       -15.0556,
+       11.6006
+      ],
+      [
+       -15.3275,
+       12.1843
+      ],
+      [
+       -15.4182,
+       16.7116
+      ],
+      [
+       -15.1205,
+       17.209
+      ],
+      [
+       -5.5237,
+       24.2498
+      ],
+      [
+       -4.8406,
+       24.396
+      ],
+      [
+       -4.259,
+       24.0403
+      ],
+      [
+       0.6678,
+       16.6918
+      ],
+      [
+       0.767,
+       16.0696
+      ],
+      [
+       0.3698,
+       15.568
+      ]
+     ]
+    },
+    "timbuktu": {
+     "active": true,
+     "state": "captured",
+     "by": "mali"
+    },
+    "gao": {
+     "active": true,
+     "state": "captured",
+     "by": "mali"
+    },
+    "taghaza": {
+     "active": true,
+     "state": "captured",
+     "by": "mali"
+    }
+   }
+  },
+  {
+   "id": "hajjout",
+   "title": "The caravan crosses the Sahara",
+   "time": "1324",
+   "narrative": "Musa left for Mecca in 1324 with a vast entourage, leaving his son Muhammad to rule. Arabic chroniclers give wildly different counts of men and gold, such as thousands of slaves each carrying gold bars, and modern historians treat these as rhetoric. The caravan reached the outskirts of Cairo in July 1324, camped three days by the pyramids and entered the city on 19 July. The road from Niani, one proposed capital, by way of Walata and the central Sahara is a reconstruction; on the way out the sources fix only Cairo.",
+   "positions": {
+    "musa": {
+     "at": [
+      31.236,
+      30.044
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "musa",
+     "type": "trade",
+     "path": [
+      [
+       -8.384,
+       11.38
+      ],
+      [
+       -6.0,
+       15.0
+      ],
+      [
+       -7.023,
+       17.298
+      ],
+      [
+       -3.0,
+       22.0
+      ],
+      [
+       7.0,
+       27.0
+      ],
+      [
+       20.0,
+       29.0
+      ],
+      [
+       31.236,
+       30.044
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1324,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     10.0,
+     21.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "show": true
+    },
+    {
+     "name": "Cairo",
+     "wikidata": "Q85",
+     "role": "reached 19 July 1324"
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       -8.384,
+       11.38
+      ],
+      [
+       -8.1879,
+       11.6825
+      ],
+      [
+       -7.9914,
+       11.9848
+      ],
+      [
+       -7.7945,
+       12.287
+      ],
+      [
+       -7.597,
+       12.5891
+      ],
+      [
+       -7.3992,
+       12.891
+      ],
+      [
+       -7.2008,
+       13.1928
+      ],
+      [
+       -7.002,
+       13.4944
+      ],
+      [
+       -6.8026,
+       13.7958
+      ],
+      [
+       -6.6028,
+       14.0971
+      ],
+      [
+       -6.4024,
+       14.3983
+      ],
+      [
+       -6.2015,
+       14.6992
+      ],
+      [
+       -6.0,
+       15.0
+      ],
+      [
+       -6.1447,
+       15.3286
+      ],
+      [
+       -6.2899,
+       15.6571
+      ],
+      [
+       -6.4355,
+       15.9855
+      ],
+      [
+       -6.5816,
+       16.3137
+      ],
+      [
+       -6.7283,
+       16.6419
+      ],
+      [
+       -6.8754,
+       16.97
+      ],
+      [
+       -7.023,
+       17.298
+      ],
+      [
+       -6.7926,
+       17.577
+      ],
+      [
+       -6.5615,
+       17.8556
+      ],
+      [
+       -6.3297,
+       18.134
+      ],
+      [
+       -6.0971,
+       18.4122
+      ],
+      [
+       -5.8638,
+       18.69
+      ],
+      [
+       -5.6297,
+       18.9676
+      ],
+      [
+       -5.3948,
+       19.2449
+      ],
+      [
+       -5.1591,
+       19.5218
+      ],
+      [
+       -4.9227,
+       19.7985
+      ],
+      [
+       -4.6854,
+       20.0748
+      ],
+      [
+       -4.4472,
+       20.3508
+      ],
+      [
+       -4.2082,
+       20.6266
+      ],
+      [
+       -3.9684,
+       20.9019
+      ],
+      [
+       -3.7276,
+       21.177
+      ],
+      [
+       -3.486,
+       21.4517
+      ],
+      [
+       -3.2435,
+       21.726
+      ],
+      [
+       -3.0,
+       22.0
+      ],
+      [
+       -2.6681,
+       22.1829
+      ],
+      [
+       -2.3353,
+       22.3651
+      ],
+      [
+       -2.0016,
+       22.5466
+      ],
+      [
+       -1.6671,
+       22.7274
+      ],
+      [
+       -1.3316,
+       22.9076
+      ],
+      [
+       -0.9953,
+       23.087
+      ],
+      [
+       -0.6581,
+       23.2657
+      ],
+      [
+       -0.32,
+       23.4437
+      ],
+      [
+       0.019,
+       23.621
+      ],
+      [
+       0.359,
+       23.7975
+      ],
+      [
+       0.6999,
+       23.9733
+      ],
+      [
+       1.0417,
+       24.1483
+      ],
+      [
+       1.3844,
+       24.3226
+      ],
+      [
+       1.7281,
+       24.496
+      ],
+      [
+       2.0727,
+       24.6688
+      ],
+      [
+       2.4183,
+       24.8407
+      ],
+      [
+       2.7648,
+       25.0118
+      ],
+      [
+       3.1123,
+       25.1821
+      ],
+      [
+       3.4608,
+       25.3516
+      ],
+      [
+       3.8102,
+       25.5203
+      ],
+      [
+       4.1606,
+       25.6882
+      ],
+      [
+       4.5121,
+       25.8552
+      ],
+      [
+       4.8645,
+       26.0213
+      ],
+      [
+       5.2179,
+       26.1866
+      ],
+      [
+       5.5723,
+       26.3511
+      ],
+      [
+       5.9277,
+       26.5146
+      ],
+      [
+       6.2841,
+       26.6773
+      ],
+      [
+       6.6415,
+       26.8391
+      ],
+      [
+       7.0,
+       27.0
+      ],
+      [
+       7.3863,
+       27.0783
+      ],
+      [
+       7.7732,
+       27.1555
+      ],
+      [
+       8.1605,
+       27.2317
+      ],
+      [
+       8.5484,
+       27.3067
+      ],
+      [
+       8.9368,
+       27.3808
+      ],
+      [
+       9.3258,
+       27.4537
+      ],
+      [
+       9.7152,
+       27.5256
+      ],
+      [
+       10.1052,
+       27.5963
+      ],
+      [
+       10.4957,
+       27.666
+      ],
+      [
+       10.8866,
+       27.7346
+      ],
+      [
+       11.278,
+       27.8021
+      ],
+      [
+       11.67,
+       27.8685
+      ],
+      [
+       12.0624,
+       27.9338
+      ],
+      [
+       12.4552,
+       27.9979
+      ],
+      [
+       12.8486,
+       28.061
+      ],
+      [
+       13.2423,
+       28.1229
+      ],
+      [
+       13.6366,
+       28.1837
+      ],
+      [
+       14.0313,
+       28.2433
+      ],
+      [
+       14.4264,
+       28.3019
+      ],
+      [
+       14.822,
+       28.3593
+      ],
+      [
+       15.2179,
+       28.4155
+      ],
+      [
+       15.6143,
+       28.4706
+      ],
+      [
+       16.0111,
+       28.5246
+      ],
+      [
+       16.4083,
+       28.5774
+      ],
+      [
+       16.8059,
+       28.629
+      ],
+      [
+       17.2039,
+       28.6795
+      ],
+      [
+       17.6023,
+       28.7288
+      ],
+      [
+       18.001,
+       28.7769
+      ],
+      [
+       18.4001,
+       28.8239
+      ],
+      [
+       18.7996,
+       28.8697
+      ],
+      [
+       19.1994,
+       28.9143
+      ],
+      [
+       19.5995,
+       28.9577
+      ],
+      [
+       20.0,
+       29.0
+      ],
+      [
+       20.3968,
+       29.0534
+      ],
+      [
+       20.794,
+       29.1057
+      ],
+      [
+       21.1915,
+       29.1568
+      ],
+      [
+       21.5895,
+       29.2067
+      ],
+      [
+       21.9879,
+       29.2554
+      ],
+      [
+       22.3866,
+       29.303
+      ],
+      [
+       22.7857,
+       29.3493
+      ],
+      [
+       23.1851,
+       29.3945
+      ],
+      [
+       23.5849,
+       29.4385
+      ],
+      [
+       23.9851,
+       29.4813
+      ],
+      [
+       24.3856,
+       29.5229
+      ],
+      [
+       24.7864,
+       29.5633
+      ],
+      [
+       25.1875,
+       29.6025
+      ],
+      [
+       25.5889,
+       29.6404
+      ],
+      [
+       25.9906,
+       29.6772
+      ],
+      [
+       26.3927,
+       29.7128
+      ],
+      [
+       26.795,
+       29.7471
+      ],
+      [
+       27.1975,
+       29.7802
+      ],
+      [
+       27.6004,
+       29.8121
+      ],
+      [
+       28.0034,
+       29.8428
+      ],
+      [
+       28.4068,
+       29.8723
+      ],
+      [
+       28.8103,
+       29.9005
+      ],
+      [
+       29.2141,
+       29.9275
+      ],
+      [
+       29.6181,
+       29.9533
+      ],
+      [
+       30.0223,
+       29.9778
+      ],
+      [
+       30.4267,
+       30.0011
+      ],
+      [
+       30.8312,
+       30.0232
+      ],
+      [
+       31.236,
+       30.044
+      ]
+     ]
+    },
+    "cairo": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "hajjback",
+   "title": "Cairo, Mecca and the way home",
+   "time": "1324-1325",
+   "narrative": "Musa stayed about three months in Cairo, met the Mamluk sultan al-Nasir Muhammad after at first refusing to prostrate himself, and spent so much gold that the dinar fell in value; the effect is said to have lasted years. On 18 October he left with the official pilgrim caravan for Mecca, where a brawl between Malian and Turkic pilgrims ended when Musa persuaded his men to back down. On the way back to Cairo many of his people died of cold, hunger or bandit raids, and he had to borrow money. He brought home scholars, among them the poet Abu Ishaq al-Sahili and Maliki jurists. The Medina leg and the return road are reconstructed.",
+   "positions": {
+    "musa": {
+     "at": [
+      -0.05,
+      16.267
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "musa",
+     "type": "trade",
+     "path": [
+      [
+       31.236,
+       30.044
+      ],
+      [
+       34.0,
+       28.0
+      ],
+      [
+       39.611,
+       24.471
+      ],
+      [
+       39.826,
+       21.4225
+      ],
+      [
+       35.0,
+       27.0
+      ],
+      [
+       31.236,
+       30.044
+      ],
+      [
+       20.0,
+       28.0
+      ],
+      [
+       5.0,
+       24.0
+      ],
+      [
+       -0.05,
+       16.267
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1324,
+    "month": 10,
+    "end": {
+     "year": 1325
+    }
+   },
+   "camera": {
+    "center": [
+     20.0,
+     23.0
+    ],
+    "zoom": 3.0
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "show": true
+    },
+    {
+     "name": "Mecca",
+     "wikidata": "Q5806",
+     "role": "goal of the pilgrimage"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       -8.384,
+       11.38
+      ],
+      [
+       -8.1879,
+       11.6825
+      ],
+      [
+       -7.9914,
+       11.9848
+      ],
+      [
+       -7.7945,
+       12.287
+      ],
+      [
+       -7.597,
+       12.5891
+      ],
+      [
+       -7.3992,
+       12.891
+      ],
+      [
+       -7.2008,
+       13.1928
+      ],
+      [
+       -7.002,
+       13.4944
+      ],
+      [
+       -6.8026,
+       13.7958
+      ],
+      [
+       -6.6028,
+       14.0971
+      ],
+      [
+       -6.4024,
+       14.3983
+      ],
+      [
+       -6.2015,
+       14.6992
+      ],
+      [
+       -6.0,
+       15.0
+      ],
+      [
+       -6.1447,
+       15.3286
+      ],
+      [
+       -6.2899,
+       15.6571
+      ],
+      [
+       -6.4355,
+       15.9855
+      ],
+      [
+       -6.5816,
+       16.3137
+      ],
+      [
+       -6.7283,
+       16.6419
+      ],
+      [
+       -6.8754,
+       16.97
+      ],
+      [
+       -7.023,
+       17.298
+      ],
+      [
+       -6.7926,
+       17.577
+      ],
+      [
+       -6.5615,
+       17.8556
+      ],
+      [
+       -6.3297,
+       18.134
+      ],
+      [
+       -6.0971,
+       18.4122
+      ],
+      [
+       -5.8638,
+       18.69
+      ],
+      [
+       -5.6297,
+       18.9676
+      ],
+      [
+       -5.3948,
+       19.2449
+      ],
+      [
+       -5.1591,
+       19.5218
+      ],
+      [
+       -4.9227,
+       19.7985
+      ],
+      [
+       -4.6854,
+       20.0748
+      ],
+      [
+       -4.4472,
+       20.3508
+      ],
+      [
+       -4.2082,
+       20.6266
+      ],
+      [
+       -3.9684,
+       20.9019
+      ],
+      [
+       -3.7276,
+       21.177
+      ],
+      [
+       -3.486,
+       21.4517
+      ],
+      [
+       -3.2435,
+       21.726
+      ],
+      [
+       -3.0,
+       22.0
+      ],
+      [
+       -2.6681,
+       22.1829
+      ],
+      [
+       -2.3353,
+       22.3651
+      ],
+      [
+       -2.0016,
+       22.5466
+      ],
+      [
+       -1.6671,
+       22.7274
+      ],
+      [
+       -1.3316,
+       22.9076
+      ],
+      [
+       -0.9953,
+       23.087
+      ],
+      [
+       -0.6581,
+       23.2657
+      ],
+      [
+       -0.32,
+       23.4437
+      ],
+      [
+       0.019,
+       23.621
+      ],
+      [
+       0.359,
+       23.7975
+      ],
+      [
+       0.6999,
+       23.9733
+      ],
+      [
+       1.0417,
+       24.1483
+      ],
+      [
+       1.3844,
+       24.3226
+      ],
+      [
+       1.7281,
+       24.496
+      ],
+      [
+       2.0727,
+       24.6688
+      ],
+      [
+       2.4183,
+       24.8407
+      ],
+      [
+       2.7648,
+       25.0118
+      ],
+      [
+       3.1123,
+       25.1821
+      ],
+      [
+       3.4608,
+       25.3516
+      ],
+      [
+       3.8102,
+       25.5203
+      ],
+      [
+       4.1606,
+       25.6882
+      ],
+      [
+       4.5121,
+       25.8552
+      ],
+      [
+       4.8645,
+       26.0213
+      ],
+      [
+       5.2179,
+       26.1866
+      ],
+      [
+       5.5723,
+       26.3511
+      ],
+      [
+       5.9277,
+       26.5146
+      ],
+      [
+       6.2841,
+       26.6773
+      ],
+      [
+       6.6415,
+       26.8391
+      ],
+      [
+       7.0,
+       27.0
+      ],
+      [
+       7.3863,
+       27.0783
+      ],
+      [
+       7.7732,
+       27.1555
+      ],
+      [
+       8.1605,
+       27.2317
+      ],
+      [
+       8.5484,
+       27.3067
+      ],
+      [
+       8.9368,
+       27.3808
+      ],
+      [
+       9.3258,
+       27.4537
+      ],
+      [
+       9.7152,
+       27.5256
+      ],
+      [
+       10.1052,
+       27.5963
+      ],
+      [
+       10.4957,
+       27.666
+      ],
+      [
+       10.8866,
+       27.7346
+      ],
+      [
+       11.278,
+       27.8021
+      ],
+      [
+       11.67,
+       27.8685
+      ],
+      [
+       12.0624,
+       27.9338
+      ],
+      [
+       12.4552,
+       27.9979
+      ],
+      [
+       12.8486,
+       28.061
+      ],
+      [
+       13.2423,
+       28.1229
+      ],
+      [
+       13.6366,
+       28.1837
+      ],
+      [
+       14.0313,
+       28.2433
+      ],
+      [
+       14.4264,
+       28.3019
+      ],
+      [
+       14.822,
+       28.3593
+      ],
+      [
+       15.2179,
+       28.4155
+      ],
+      [
+       15.6143,
+       28.4706
+      ],
+      [
+       16.0111,
+       28.5246
+      ],
+      [
+       16.4083,
+       28.5774
+      ],
+      [
+       16.8059,
+       28.629
+      ],
+      [
+       17.2039,
+       28.6795
+      ],
+      [
+       17.6023,
+       28.7288
+      ],
+      [
+       18.001,
+       28.7769
+      ],
+      [
+       18.4001,
+       28.8239
+      ],
+      [
+       18.7996,
+       28.8697
+      ],
+      [
+       19.1994,
+       28.9143
+      ],
+      [
+       19.5995,
+       28.9577
+      ],
+      [
+       20.0,
+       29.0
+      ],
+      [
+       20.3968,
+       29.0534
+      ],
+      [
+       20.794,
+       29.1057
+      ],
+      [
+       21.1915,
+       29.1568
+      ],
+      [
+       21.5895,
+       29.2067
+      ],
+      [
+       21.9879,
+       29.2554
+      ],
+      [
+       22.3866,
+       29.303
+      ],
+      [
+       22.7857,
+       29.3493
+      ],
+      [
+       23.1851,
+       29.3945
+      ],
+      [
+       23.5849,
+       29.4385
+      ],
+      [
+       23.9851,
+       29.4813
+      ],
+      [
+       24.3856,
+       29.5229
+      ],
+      [
+       24.7864,
+       29.5633
+      ],
+      [
+       25.1875,
+       29.6025
+      ],
+      [
+       25.5889,
+       29.6404
+      ],
+      [
+       25.9906,
+       29.6772
+      ],
+      [
+       26.3927,
+       29.7128
+      ],
+      [
+       26.795,
+       29.7471
+      ],
+      [
+       27.1975,
+       29.7802
+      ],
+      [
+       27.6004,
+       29.8121
+      ],
+      [
+       28.0034,
+       29.8428
+      ],
+      [
+       28.4068,
+       29.8723
+      ],
+      [
+       28.8103,
+       29.9005
+      ],
+      [
+       29.2141,
+       29.9275
+      ],
+      [
+       29.6181,
+       29.9533
+      ],
+      [
+       30.0223,
+       29.9778
+      ],
+      [
+       30.4267,
+       30.0011
+      ],
+      [
+       30.8312,
+       30.0232
+      ],
+      [
+       31.236,
+       30.044
+      ],
+      [
+       31.5486,
+       29.8197
+      ],
+      [
+       31.8598,
+       29.5947
+      ],
+      [
+       32.1696,
+       29.369
+      ],
+      [
+       32.478,
+       29.1426
+      ],
+      [
+       32.785,
+       28.9154
+      ],
+      [
+       33.0908,
+       28.6876
+      ],
+      [
+       33.3952,
+       28.4591
+      ],
+      [
+       33.6982,
+       28.2299
+      ],
+      [
+       34.0,
+       28.0
+      ],
+      [
+       34.3209,
+       27.8098
+      ],
+      [
+       34.6406,
+       27.619
+      ],
+      [
+       34.9593,
+       27.4273
+      ],
+      [
+       35.2768,
+       27.235
+      ],
+      [
+       35.5932,
+       27.0419
+      ],
+      [
+       35.9085,
+       26.8482
+      ],
+      [
+       36.2228,
+       26.6537
+      ],
+      [
+       36.536,
+       26.4586
+      ],
+      [
+       36.8481,
+       26.2628
+      ],
+      [
+       37.1592,
+       26.0663
+      ],
+      [
+       37.4692,
+       25.8691
+      ],
+      [
+       37.7782,
+       25.6713
+      ],
+      [
+       38.0862,
+       25.4728
+      ],
+      [
+       38.3932,
+       25.2737
+      ],
+      [
+       38.6991,
+       25.0739
+      ],
+      [
+       39.0041,
+       24.8736
+      ],
+      [
+       39.308,
+       24.6726
+      ],
+      [
+       39.611,
+       24.471
+      ],
+      [
+       39.6354,
+       24.1323
+      ],
+      [
+       39.6596,
+       23.7936
+      ],
+      [
+       39.6838,
+       23.4549
+      ],
+      [
+       39.7078,
+       23.1161
+      ],
+      [
+       39.7316,
+       22.7774
+      ],
+      [
+       39.7554,
+       22.4387
+      ],
+      [
+       39.779,
+       22.1
+      ],
+      [
+       39.8026,
+       21.7612
+      ],
+      [
+       39.826,
+       21.4225
+      ],
+      [
+       39.5943,
+       21.7048
+      ],
+      [
+       39.3616,
+       21.9868
+      ],
+      [
+       39.1281,
+       22.2684
+      ],
+      [
+       38.8936,
+       22.5497
+      ],
+      [
+       38.6581,
+       22.8307
+      ],
+      [
+       38.4217,
+       23.1114
+      ],
+      [
+       38.1843,
+       23.3916
+      ],
+      [
+       37.9458,
+       23.6715
+      ],
+      [
+       37.7064,
+       23.9511
+      ],
+      [
+       37.4659,
+       24.2303
+      ],
+      [
+       37.2243,
+       24.5091
+      ],
+      [
+       36.9817,
+       24.7875
+      ],
+      [
+       36.738,
+       25.0655
+      ],
+      [
+       36.4932,
+       25.3431
+      ],
+      [
+       36.2472,
+       25.6203
+      ],
+      [
+       36.0001,
+       25.8971
+      ],
+      [
+       35.7519,
+       26.1735
+      ],
+      [
+       35.5025,
+       26.4494
+      ],
+      [
+       35.2518,
+       26.7249
+      ],
+      [
+       35.0,
+       27.0
+      ],
+      [
+       34.718,
+       27.2377
+      ],
+      [
+       34.4348,
+       27.4749
+      ],
+      [
+       34.1504,
+       27.7115
+      ],
+      [
+       33.8648,
+       27.9475
+      ],
+      [
+       33.5779,
+       28.183
+      ],
+      [
+       33.2897,
+       28.4178
+      ],
+      [
+       33.0003,
+       28.652
+      ],
+      [
+       32.7096,
+       28.8856
+      ],
+      [
+       32.4175,
+       29.1186
+      ],
+      [
+       32.1242,
+       29.3509
+      ],
+      [
+       31.8295,
+       29.5826
+      ],
+      [
+       31.5334,
+       29.8136
+      ],
+      [
+       31.236,
+       30.044
+      ],
+      [
+       30.8275,
+       29.9874
+      ],
+      [
+       30.4194,
+       29.9296
+      ],
+      [
+       30.0118,
+       29.8705
+      ],
+      [
+       29.6047,
+       29.8102
+      ],
+      [
+       29.1981,
+       29.7486
+      ],
+      [
+       28.792,
+       29.6858
+      ],
+      [
+       28.3864,
+       29.6218
+      ],
+      [
+       27.9813,
+       29.5565
+      ],
+      [
+       27.5768,
+       29.49
+      ],
+      [
+       27.1728,
+       29.4222
+      ],
+      [
+       26.7693,
+       29.3533
+      ],
+      [
+       26.3664,
+       29.2831
+      ],
+      [
+       25.964,
+       29.2117
+      ],
+      [
+       25.5622,
+       29.1392
+      ],
+      [
+       25.161,
+       29.0654
+      ],
+      [
+       24.7604,
+       28.9904
+      ],
+      [
+       24.3603,
+       28.9143
+      ],
+      [
+       23.9608,
+       28.837
+      ],
+      [
+       23.562,
+       28.7585
+      ],
+      [
+       23.1637,
+       28.6788
+      ],
+      [
+       22.766,
+       28.598
+      ],
+      [
+       22.369,
+       28.516
+      ],
+      [
+       21.9726,
+       28.4328
+      ],
+      [
+       21.5768,
+       28.3485
+      ],
+      [
+       21.1816,
+       28.2631
+      ],
+      [
+       20.7871,
+       28.1765
+      ],
+      [
+       20.3932,
+       28.0888
+      ],
+      [
+       20.0,
+       28.0
+      ],
+      [
+       19.6128,
+       27.9197
+      ],
+      [
+       19.2263,
+       27.8383
+      ],
+      [
+       18.8403,
+       27.7558
+      ],
+      [
+       18.4548,
+       27.6722
+      ],
+      [
+       18.07,
+       27.5876
+      ],
+      [
+       17.6858,
+       27.5019
+      ],
+      [
+       17.3022,
+       27.4152
+      ],
+      [
+       16.9192,
+       27.3274
+      ],
+      [
+       16.5368,
+       27.2386
+      ],
+      [
+       16.155,
+       27.1488
+      ],
+      [
+       15.7738,
+       27.0579
+      ],
+      [
+       15.3932,
+       26.966
+      ],
+      [
+       15.0133,
+       26.873
+      ],
+      [
+       14.634,
+       26.7791
+      ],
+      [
+       14.2553,
+       26.6841
+      ],
+      [
+       13.8773,
+       26.5882
+      ],
+      [
+       13.4999,
+       26.4912
+      ],
+      [
+       13.1231,
+       26.3933
+      ],
+      [
+       12.747,
+       26.2943
+      ],
+      [
+       12.3715,
+       26.1944
+      ],
+      [
+       11.9967,
+       26.0935
+      ],
+      [
+       11.6225,
+       25.9917
+      ],
+      [
+       11.249,
+       25.8889
+      ],
+      [
+       10.8761,
+       25.7851
+      ],
+      [
+       10.5039,
+       25.6804
+      ],
+      [
+       10.1323,
+       25.5747
+      ],
+      [
+       9.7614,
+       25.4681
+      ],
+      [
+       9.3912,
+       25.3606
+      ],
+      [
+       9.0216,
+       25.2522
+      ],
+      [
+       8.6527,
+       25.1428
+      ],
+      [
+       8.2844,
+       25.0325
+      ],
+      [
+       7.9168,
+       24.9213
+      ],
+      [
+       7.5499,
+       24.8093
+      ],
+      [
+       7.1836,
+       24.6963
+      ],
+      [
+       6.818,
+       24.5824
+      ],
+      [
+       6.4531,
+       24.4677
+      ],
+      [
+       6.0888,
+       24.352
+      ],
+      [
+       5.7252,
+       24.2356
+      ],
+      [
+       5.3623,
+       24.1182
+      ],
+      [
+       5.0,
+       24.0
+      ],
+      [
+       4.7958,
+       23.7055
+      ],
+      [
+       4.5925,
+       23.4106
+      ],
+      [
+       4.3901,
+       23.1156
+      ],
+      [
+       4.1886,
+       22.8202
+      ],
+      [
+       3.9879,
+       22.5247
+      ],
+      [
+       3.7881,
+       22.2288
+      ],
+      [
+       3.5892,
+       21.9328
+      ],
+      [
+       3.3911,
+       21.6365
+      ],
+      [
+       3.1938,
+       21.3399
+      ],
+      [
+       2.9973,
+       21.0431
+      ],
+      [
+       2.8016,
+       20.7461
+      ],
+      [
+       2.6066,
+       20.4489
+      ],
+      [
+       2.4124,
+       20.1515
+      ],
+      [
+       2.2189,
+       19.8538
+      ],
+      [
+       2.0262,
+       19.556
+      ],
+      [
+       1.8342,
+       19.2579
+      ],
+      [
+       1.6428,
+       18.9597
+      ],
+      [
+       1.4522,
+       18.6612
+      ],
+      [
+       1.2622,
+       18.3626
+      ],
+      [
+       1.0729,
+       18.0637
+      ],
+      [
+       0.8842,
+       17.7647
+      ],
+      [
+       0.6962,
+       17.4655
+      ],
+      [
+       0.5087,
+       17.1661
+      ],
+      [
+       0.3219,
+       16.8666
+      ],
+      [
+       0.1357,
+       16.5669
+      ],
+      [
+       -0.05,
+       16.267
+      ]
+     ]
+    },
+    "mecca": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sulayman",
+   "title": "Sulayman and Ibn Battuta",
+   "time": "1352",
+   "narrative": "Musa's son Maghan I ruled only briefly before his uncle Sulayman took the throne. Sulayman's reign continued the golden age: he made a successful hajj and corresponded with Morocco and Egypt. The traveller Ibn Battuta reached Mali in July 1352 and left an eyewitness account of the court. Al-Umari, who gathered his account in Cairo after Musa's pilgrimage, described a realm eight months' journey across, from its coast at the mouth of the Senegal, with garrisons at Oualata, Timbuktu, Koumbi and Gao. The drawn extent is a hull around the named cities.",
+   "date": {
+    "year": 1352,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     -6.0,
+     15.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "show": true
+    },
+    {
+     "name": "Ibn Battuta",
+     "wikidata": "Q7331",
+     "role": "visitor"
+    }
+   ],
+   "features": {
+    "extent2": {
+     "area": [
+      [
+       -7.8965,
+       10.6188
+      ],
+      [
+       -8.5198,
+       10.4906
+      ],
+      [
+       -14.6145,
+       11.3091
+      ],
+      [
+       -15.1172,
+       11.534
+      ],
+      [
+       -15.4194,
+       12.1824
+      ],
+      [
+       -15.511,
+       16.7256
+      ],
+      [
+       -15.1803,
+       17.2783
+      ],
+      [
+       -5.5822,
+       24.3219
+      ],
+      [
+       -4.8227,
+       24.4845
+      ],
+      [
+       -4.1764,
+       24.089
+      ],
+      [
+       0.7478,
+       16.7389
+      ],
+      [
+       0.8576,
+       16.0475
+      ],
+      [
+       0.4164,
+       15.4904
+      ]
+     ]
+    },
+    "route": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "decline1",
+   "title": "Palace coups and lost provinces",
+   "time": "1360-1387",
+   "narrative": "After Sulayman died in 1360, short and troubled reigns followed, and the kankoro-sigui gained influence behind the throne. In the north of Senegambia the Jolof Empire was founded and grew strong. In the 1370s a war with Tuareg forces from Takedda devastated Gao, which broke free of Mali. Even so, at the death of Mansa Musa II in 1387 Mali was solvent and held everything except Gao and Jolof; one estimate still puts it at some 1,100,000 square kilometres forty years after Musa's reign. Only the loss of Gao is drawn.",
+   "date": {
+    "year": 1360,
+    "end": {
+     "year": 1387
+    }
+   },
+   "camera": {
+    "center": [
+     -7.0,
+     15.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "show": true
+    },
+    {
+     "name": "Jolof Empire",
+     "wikidata": "Q760893",
+     "role": "new rival in the west",
+     "show": true
+    }
+   ],
+   "features": {
+    "extent2": {
+     "area": [
+      [
+       -7.867,
+       10.6378
+      ],
+      [
+       -8.5196,
+       10.4906
+      ],
+      [
+       -14.6143,
+       11.3088
+      ],
+      [
+       -15.117,
+       11.5338
+      ],
+      [
+       -15.4194,
+       12.1823
+      ],
+      [
+       -15.511,
+       16.7256
+      ],
+      [
+       -15.1805,
+       17.2783
+      ],
+      [
+       -5.5818,
+       24.3219
+      ],
+      [
+       -4.8626,
+       24.4902
+      ],
+      [
+       -4.352,
+       24.2764
+      ],
+      [
+       -4.056,
+       23.8409
+      ],
+      [
+       -2.0918,
+       17.0079
+      ],
+      [
+       -2.1021,
+       16.5092
+      ],
+      [
+       -3.9168,
+       13.2445
+      ]
+     ]
+    },
+    "gao": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "north",
+   "title": "Tuareg, Mossi and the Songhai",
+   "time": "1433-1477",
+   "narrative": "The 15th century stripped the northern provinces. In 1433-34 the Tuareg under Akil Ag-Amalwal took Timbuktu, and Oualata fell three years later. Songhai conquered Mema in 1465, then took Timbuktu from the Tuareg in 1468 under Sunni Ali Ber, and in 1473 he starved Djenne into surrender after a seven-year siege. In 1477 the Mossi emperor Naba Nassere raided Macina and conquered it together with the old province of Wagadou. Mali kept the south and west, but the Niger bend and the desert edge had passed to others.",
+   "positions": {
+    "songhai": {
+     "at": [
+      -2.999,
+      16.773
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "songhai",
+     "type": "march",
+     "path": [
+      [
+       -0.05,
+       16.267
+      ],
+      [
+       -2.999,
+       16.773
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1433,
+    "end": {
+     "year": 1477
+    }
+   },
+   "camera": {
+    "center": [
+     -4.0,
+     15.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "show": true
+    },
+    {
+     "name": "Songhai Empire",
+     "wikidata": "Q202687",
+     "role": "rising rival",
+     "show": true
+    }
+   ],
+   "features": {
+    "extent2": {
+     "area": [
+      [
+       -9.7204,
+       15.5083
+      ],
+      [
+       -7.3824,
+       11.5004
+      ],
+      [
+       -7.4951,
+       10.9131
+      ],
+      [
+       -7.931,
+       10.4965
+      ],
+      [
+       -8.326,
+       10.3928
+      ],
+      [
+       -14.8199,
+       11.262
+      ],
+      [
+       -15.3009,
+       11.5965
+      ],
+      [
+       -15.5099,
+       12.137
+      ],
+      [
+       -15.3741,
+       12.6995
+      ],
+      [
+       -15.1093,
+       12.99
+      ],
+      [
+       -11.2041,
+       15.7995
+      ],
+      [
+       -10.6068,
+       15.9892
+      ],
+      [
+       -10.1922,
+       15.9078
+      ]
+     ]
+    },
+    "timbuktu": {
+     "state": "captured",
+     "by": "rivals"
+    },
+    "djenne": {
+     "state": "captured",
+     "by": "rivals"
+    },
+    "gao": {
+     "state": "captured",
+     "by": "rivals"
+    },
+    "walata": {
+     "state": "captured",
+     "by": "rivals"
+    }
+   }
+  },
+  {
+   "id": "portugal",
+   "title": "Appeals to Portugal; Songhai bites deeper",
+   "time": "1487-1514",
+   "narrative": "Mansa Mahmud Keita II tried diplomacy to hold back the tide. Portuguese envoys Pero d'Evora and Goncalo Enes came in 1487, and in 1493 he sent an envoy proposing an alliance against Tenguella, which came to nothing. In 1502 Askia Muhammad I's Songhai forces beat the Mali general Fati Quali Keita and took the province of Diafunu. Under Askia the salt mines of Taghaza also passed to Songhai. In 1514 the Denianke dynasty was founded in Takrur, and the Great Fulo kingdom began warring on Mali's remaining provinces.",
+   "positions": {
+    "songhai": {
+     "at": [
+      -10.6,
+      15.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "songhai",
+     "type": "march",
+     "path": [
+      [
+       -2.999,
+       16.773
+      ],
+      [
+       -6.0,
+       14.5
+      ],
+      [
+       -10.6,
+       15.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1487,
+    "end": {
+     "year": 1514
+    }
+   },
+   "camera": {
+    "center": [
+     -8.0,
+     14.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "show": true
+    },
+    {
+     "name": "Songhai Empire",
+     "wikidata": "Q202687",
+     "show": true
+    }
+   ],
+   "features": {
+    "extent2": {
+     "area": [
+      [
+       -7.8008,
+       12.1873
+      ],
+      [
+       -7.393,
+       11.5673
+      ],
+      [
+       -7.4483,
+       11.0111
+      ],
+      [
+       -7.8015,
+       10.573
+      ],
+      [
+       -8.3394,
+       10.3922
+      ],
+      [
+       -14.8217,
+       11.2626
+      ],
+      [
+       -15.3052,
+       11.602
+      ],
+      [
+       -15.5107,
+       12.149
+      ],
+      [
+       -15.4523,
+       12.5365
+      ],
+      [
+       -15.0928,
+       13.0021
+      ],
+      [
+       -11.5066,
+       14.4892
+      ],
+      [
+       -10.9213,
+       14.3142
+      ]
+     ]
+    },
+    "taghaza": {
+     "state": "captured",
+     "by": "rivals"
+    }
+   }
+  },
+  {
+   "id": "sack",
+   "title": "The capital sacked, then a recovery",
+   "time": "1544-1576",
+   "narrative": "In 1544 or 1545 a Songhai force under the kanfari Dawud, later Askia Daoud, sacked the Malian capital, though the Songhai did not hold it. Where that capital stood is disputed; it is drawn at Niani. Mali's fortunes seem to have improved later in the century. About 1550 it attacked Bighu to regain access to gold. Songhai authority over Bendugu and Kala declined by 1571, and Mali may have reasserted some authority there. The breakup of the Wolof Empire let Mali reassert authority over former subjects on the north bank of the Gambia, such as Wuli, by 1576. The comeback was brief.",
+   "positions": {
+    "songhai": {
+     "state": "hidden"
+    },
+    "dawud": {
+     "at": [
+      -8.384,
+      11.38
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "dawud",
+     "type": "march",
+     "path": [
+      [
+       -4.55,
+       13.9
+      ],
+      [
+       -8.384,
+       11.38
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1544,
+    "end": {
+     "year": 1576
+    }
+   },
+   "camera": {
+    "center": [
+     -9.0,
+     13.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "show": true
+    },
+    {
+     "name": "Songhai Empire",
+     "wikidata": "Q202687",
+     "show": true
+    }
+   ],
+   "features": {
+    "extent2": {
+     "area": [
+      [
+       -7.8008,
+       12.1871
+      ],
+      [
+       -7.4471,
+       11.748
+      ],
+      [
+       -7.3937,
+       11.1918
+      ],
+      [
+       -7.656,
+       10.696
+      ],
+      [
+       -8.3393,
+       10.3923
+      ],
+      [
+       -14.8278,
+       11.2645
+      ],
+      [
+       -15.3208,
+       11.6225
+      ],
+      [
+       -15.5121,
+       12.194
+      ],
+      [
+       -14.7384,
+       14.112
+      ],
+      [
+       -14.2753,
+       14.4697
+      ],
+      [
+       -13.8833,
+       14.539
+      ],
+      [
+       -11.0923,
+       14.4067
+      ]
+     ]
+    },
+    "niani": {
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "Tondibi, Jenne and the end",
+   "time": "1591-c. 1610",
+   "narrative": "In 1591 the Saadi army under Judar Pasha broke Songhai at Tondibi, with firearms deciding the day. Mahmud IV of Mali tried to exploit the collapse and attack Jenne. He sought allies, among them Bukar, governor of Kala, who secretly went over to the Moroccans. On 26 April 1599, the last day of Ramadan, Moroccan firearms and Bukar's treachery won the field, though Mahmud escaped. He died about 1610. Oral tradition says his three sons fought over Manden's remains, and no single Keita ruled it again, so the empire ended.",
+   "positions": {
+    "dawud": {
+     "state": "hidden"
+    },
+    "malia": {
+     "at": [
+      -4.55,
+      13.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "malia",
+     "type": "march",
+     "path": [
+      [
+       -8.384,
+       11.38
+      ],
+      [
+       -6.0,
+       13.0
+      ],
+      [
+       -4.55,
+       13.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1591,
+    "end": {
+     "year": 1610
+    }
+   },
+   "camera": {
+    "center": [
+     -5.0,
+     14.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Mali Empire",
+     "wikidata": "Q184536",
+     "show": true
+    },
+    {
+     "name": "Songhai Empire",
+     "wikidata": "Q202687",
+     "show": true
+    },
+    {
+     "name": "Battle of Tondibi",
+     "wikidata": "Q589285",
+     "role": "Songhai collapse, 1591"
+    },
+    {
+     "name": "Saadi dynasty",
+     "wikidata": "Q1136188",
+     "role": "conquerors of Songhai"
+    },
+    {
+     "name": "Judar Pasha",
+     "wikidata": "Q2474917",
+     "role": "Moroccan commander"
+    }
+   ],
+   "features": {
+    "extent2": {
+     "area": [
+      [
+       -7.7606,
+       11.2297
+      ],
+      [
+       -7.9606,
+       10.907
+      ],
+      [
+       -8.3122,
+       10.7544
+      ],
+      [
+       -8.6896,
+       10.8265
+      ],
+      [
+       -9.004,
+       11.2166
+      ],
+      [
+       -9.0139,
+       12.1688
+      ],
+      [
+       -8.6817,
+       12.6649
+      ],
+      [
+       -8.3847,
+       12.8931
+      ],
+      [
+       -7.8862,
+       12.8796
+      ],
+      [
+       -7.5471,
+       12.5234
+      ],
+      [
+       -7.5266,
+       12.1551
+      ]
+     ]
+    },
+    "tondibi": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

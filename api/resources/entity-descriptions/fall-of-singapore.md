@@ -1,0 +1,13 @@
+---
+wikidata: Q296754
+name: Fall of Singapore
+---
+The Fall of Singapore was the Japanese capture of the island and its British base between 8 and 15 February 1942, the climax of a campaign that had begun in Malaya on 8 December 1941. For Britain it was the largest surrender in its history: a garrison of about 85,000 British, Indian, Australian and local troops gave up to a Japanese army of roughly 30,000 to 36,000 men, and about 80,000 of them became prisoners.
+
+Singapore had been the keystone of British defence planning in the East since the 1920s, but money was short and the assumptions behind the plan had decayed. Japan, squeezed by embargoes after its war in China and its move into Indochina, planned a simultaneous strike on British, Dutch and American territory to seize the oil and resources of Southeast Asia. Japanese planners also had British papers, captured at sea by a German raider and handed over in December 1940, and a decoded British message, which together confirmed how weak the fortress was.
+
+On 8 December 1941 the 25th Army under Tomoyuki Yamashita landed at Kota Bharu in Malaya and at Singora and Pattani in Thailand. Two days later aircraft sank the battleship Prince of Wales and the battlecruiser Repulse, ending any chance of contesting the sea. The defenders, without tanks, short of modern fighters and assuming the jungle was impassable, were outflanked again and again. Jitra fell, Penang was abandoned, Slim River destroyed two Indian brigades, Kuala Lumpur fell on 11 January. The Australians inflicted heavy losses on the Japanese in an ambush at Gemas, but at Muar the Allies suffered an estimated 3,000 casualties. On 31 January the last troops crossed to Singapore and the causeway was breached.
+
+After five days of shelling and air attack, the 5th and 18th Divisions crossed the Johor Strait on the night of 8 February and hit the thinly held north-west, where Arthur Percival had not expected them. The Imperial Guards landed at Kranji, the Jurong line collapsed, and Bukit Timah with its depots fell on 11 February. Water, fuel and ammunition ran low inside a shrinking perimeter. Percival surrendered at the Ford factory on 15 February, and Churchill called it the worst disaster in British history.
+
+The occupation brought the Sook Ching massacre of Chinese men and lasted until 1945. The defeat severely undermined British prestige in Asia. Historians still argue over its causes: Percival's dispositions, Australian and Indian performance, and whether a counter-attack could have worked, since the Japanese were also near the end of their supplies.

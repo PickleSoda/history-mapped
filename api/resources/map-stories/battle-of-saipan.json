@@ -1,0 +1,1978 @@
+{
+ "schema": 3,
+ "slug": "battle-of-saipan",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Saipan",
+  "wikidata": "Q700705"
+ },
+ "title": "Battle of Saipan",
+ "date_label": "15 June - 9 July 1944",
+ "year": 1944,
+ "intro": "In June 1944 the United States invaded Saipan, from which Japan ran the Mariana Islands of its South Seas\n        Mandate, to win airfields from which new long-range bombers could reach the Japanese home islands. The assault\n        landed two Marine divisions on the southwest beaches at Charan Kanoa on 15 June, and a third, Army division followed. Against\n        them stood nearly 32,000 Japanese soldiers and sailors under Lieutenant General Yoshitsugu Saito, and some 26,000 to 28,000\n        civilians lived on the island. The battle moved from the sugar-cane flatlands of the south through the cave-ridden slopes of Mount Tapochau to the\n        northern cliffs, and ended in the biggest gyokusai charge of the Pacific War.",
+ "outcome": "American victory: Saipan was declared secure on 9 July, giving the United States bases within bomber range of Japan.",
+ "uncertainty": "Beach, Nafutan and village positions come from modern place coordinates; unit centres, the Japanese central line,\n        Death Valley and the ridge to Marpi are reconstructed from the sources' prose, not from surveyed lines, and are marked conjectural.\n        Which regiment of the 27th Division was left at Nafutan, the exact path of each Marine division from 25 June to 6 July and where\n        Japanese naval troops stood are not given, nor which Japanese units held the beaches. The source gives over 60,000 troops assigned to\n        the assault in one place and about 71,000 in the assault force in another, and over 25,000 Japanese dead buried by mid-August\n        against about 30,000 killed. Unit sizes are drawn to the quoted strengths, not to a known frontage.",
+ "sources": [
+  {
+   "title": "Battle of Saipan - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Saipan",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "us",
+   "name": "United States",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   },
+   "commanders": [
+    {
+     "name": "Richmond K. Turner",
+     "wikidata": "Q728413",
+     "role": "Northern Attack Force"
+    },
+    {
+     "name": "Holland Smith",
+     "wikidata": "Q528235",
+     "role": "Northern Troops and Landing Force"
+    },
+    {
+     "name": "Raymond Spruance",
+     "wikidata": "Q316471",
+     "role": "Fifth Fleet"
+    }
+   ],
+   "strength": "c. 71,000 assault troops",
+   "losses": "c. 16,500 casualties: 3,100 killed, 13,000 wounded"
+  },
+  {
+   "id": "jp",
+   "name": "Empire of Japan",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Empire of Japan"
+   },
+   "commanders": [
+    {
+     "name": "Yoshitsugu Saito",
+     "wikidata": "Q3267616",
+     "role": "43rd Division, senior army officer"
+    },
+    {
+     "name": "Chuichi Nagumo",
+     "wikidata": "Q295839",
+     "role": "Central Pacific Area Fleet"
+    },
+    {
+     "name": "Hideyoshi Obata",
+     "wikidata": "Q705788",
+     "role": "31st Army"
+    }
+   ],
+   "strength": "c. 31,600",
+   "losses": "25,144+ dead buried by 15 August (c. 30,000 killed in all); 8,000-10,000 civilian deaths"
+  }
+ ],
+ "units": [
+  {
+   "id": "us-fleet",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Invasion fleet",
+   "strength": "500+ ships"
+  },
+  {
+   "id": "us-2mar",
+   "side": "us",
+   "kind": "infantry",
+   "label": "2nd Marine Division",
+   "strength": "c. 22,000",
+   "strength_n": 22000
+  },
+  {
+   "id": "us-4mar",
+   "side": "us",
+   "kind": "infantry",
+   "label": "4th Marine Division",
+   "strength": "c. 22,000",
+   "strength_n": 22000
+  },
+  {
+   "id": "us-27div",
+   "side": "us",
+   "kind": "infantry",
+   "label": "27th Infantry Division",
+   "strength": "c. 16,500",
+   "strength_n": 16500
+  },
+  {
+   "id": "us-nafutan",
+   "side": "us",
+   "kind": "infantry",
+   "label": "27th Div regiment at Nafutan"
+  },
+  {
+   "id": "us-arty",
+   "side": "us",
+   "kind": "artillery",
+   "label": "XXIV Corps Artillery",
+   "strength": "48 guns"
+  },
+  {
+   "id": "us-105bn",
+   "side": "us",
+   "kind": "infantry",
+   "label": "105th Inf, two battalions"
+  },
+  {
+   "id": "jp-beach",
+   "side": "jp",
+   "kind": "infantry",
+   "label": "Beach defences"
+  },
+  {
+   "id": "jp-guns",
+   "side": "jp",
+   "kind": "artillery",
+   "label": "Guns on the heights",
+   "strength": "50+ pieces"
+  },
+  {
+   "id": "jp-43rd",
+   "side": "jp",
+   "kind": "infantry",
+   "label": "43rd Division"
+  },
+  {
+   "id": "jp-navy",
+   "side": "jp",
+   "kind": "infantry",
+   "label": "Naval troops",
+   "strength": "c. 6,000"
+  },
+  {
+   "id": "jp-tanks",
+   "side": "jp",
+   "kind": "heavy_cavalry",
+   "label": "Tank attack, 35 tanks"
+  },
+  {
+   "id": "jp-nafutan",
+   "side": "jp",
+   "kind": "infantry",
+   "label": "Nafutan garrison"
+  },
+  {
+   "id": "jp-deathvalley",
+   "side": "jp",
+   "kind": "infantry",
+   "label": "Death Valley defenders"
+  },
+  {
+   "id": "jp-gyokusai",
+   "side": "jp",
+   "kind": "infantry",
+   "label": "Gyokusai charge"
+  },
+  {
+   "id": "jp-saito",
+   "side": "jp",
+   "kind": "commander",
+   "label": "Saito's headquarters"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "tapochau",
+   "kind": "hill",
+   "label": "Mount Tapochau",
+   "area": [
+    [
+     145.752087,
+     15.1862
+    ],
+    [
+     145.751801,
+     15.187829
+    ],
+    [
+     145.750963,
+     15.189348
+    ],
+    [
+     145.74963,
+     15.190651
+    ],
+    [
+     145.747893,
+     15.191652
+    ],
+    [
+     145.745871,
+     15.192281
+    ],
+    [
+     145.7437,
+     15.192495
+    ],
+    [
+     145.741529,
+     15.192281
+    ],
+    [
+     145.739507,
+     15.191652
+    ],
+    [
+     145.73777,
+     15.190651
+    ],
+    [
+     145.736437,
+     15.189348
+    ],
+    [
+     145.735599,
+     15.187829
+    ],
+    [
+     145.735313,
+     15.1862
+    ],
+    [
+     145.735599,
+     15.184571
+    ],
+    [
+     145.736437,
+     15.183052
+    ],
+    [
+     145.73777,
+     15.181749
+    ],
+    [
+     145.739507,
+     15.180748
+    ],
+    [
+     145.741529,
+     15.180119
+    ],
+    [
+     145.7437,
+     15.179905
+    ],
+    [
+     145.745871,
+     15.180119
+    ],
+    [
+     145.747893,
+     15.180748
+    ],
+    [
+     145.74963,
+     15.181749
+    ],
+    [
+     145.750963,
+     15.183052
+    ],
+    [
+     145.751801,
+     15.184571
+    ]
+   ]
+  },
+  {
+   "id": "marpi-ridge",
+   "kind": "ridge",
+   "label": "Ridge to Mount Marpi",
+   "conjectural": true,
+   "line": [
+    [
+     145.7437,
+     15.1862
+    ],
+    [
+     145.755,
+     15.215
+    ],
+    [
+     145.783,
+     15.245
+    ],
+    [
+     145.8071,
+     15.2769
+    ]
+   ]
+  },
+  {
+   "id": "nafutan",
+   "kind": "hill",
+   "label": "Nafutan Point",
+   "area": [
+    [
+     145.754483,
+     15.0911
+    ],
+    [
+     145.754197,
+     15.092729
+    ],
+    [
+     145.75336,
+     15.094248
+    ],
+    [
+     145.752028,
+     15.095551
+    ],
+    [
+     145.750291,
+     15.096552
+    ],
+    [
+     145.74827,
+     15.097181
+    ],
+    [
+     145.7461,
+     15.097395
+    ],
+    [
+     145.74393,
+     15.097181
+    ],
+    [
+     145.741909,
+     15.096552
+    ],
+    [
+     145.740172,
+     15.095551
+    ],
+    [
+     145.73884,
+     15.094248
+    ],
+    [
+     145.738003,
+     15.092729
+    ],
+    [
+     145.737717,
+     15.0911
+    ],
+    [
+     145.738003,
+     15.089471
+    ],
+    [
+     145.73884,
+     15.087952
+    ],
+    [
+     145.740172,
+     15.086649
+    ],
+    [
+     145.741909,
+     15.085648
+    ],
+    [
+     145.74393,
+     15.085019
+    ],
+    [
+     145.7461,
+     15.084805
+    ],
+    [
+     145.74827,
+     15.085019
+    ],
+    [
+     145.750291,
+     15.085648
+    ],
+    [
+     145.752028,
+     15.086649
+    ],
+    [
+     145.75336,
+     15.087952
+    ],
+    [
+     145.754197,
+     15.089471
+    ]
+   ]
+  },
+  {
+   "id": "aslito",
+   "kind": "field",
+   "label": "Aslito Field",
+   "area": [
+    [
+     145.740484,
+     15.1187
+    ],
+    [
+     145.740198,
+     15.119864
+    ],
+    [
+     145.739361,
+     15.120948
+    ],
+    [
+     145.738028,
+     15.12188
+    ],
+    [
+     145.736292,
+     15.122594
+    ],
+    [
+     145.73427,
+     15.123043
+    ],
+    [
+     145.7321,
+     15.123197
+    ],
+    [
+     145.72993,
+     15.123043
+    ],
+    [
+     145.727908,
+     15.122594
+    ],
+    [
+     145.726172,
+     15.12188
+    ],
+    [
+     145.724839,
+     15.120948
+    ],
+    [
+     145.724002,
+     15.119864
+    ],
+    [
+     145.723716,
+     15.1187
+    ],
+    [
+     145.724002,
+     15.117536
+    ],
+    [
+     145.724839,
+     15.116452
+    ],
+    [
+     145.726172,
+     15.11552
+    ],
+    [
+     145.727908,
+     15.114806
+    ],
+    [
+     145.72993,
+     15.114357
+    ],
+    [
+     145.7321,
+     15.114203
+    ],
+    [
+     145.73427,
+     15.114357
+    ],
+    [
+     145.736292,
+     15.114806
+    ],
+    [
+     145.738028,
+     15.11552
+    ],
+    [
+     145.739361,
+     15.116452
+    ],
+    [
+     145.740198,
+     15.117536
+    ]
+   ]
+  },
+  {
+   "id": "susupe",
+   "kind": "marsh",
+   "label": "Lake Susupe",
+   "area": [
+    [
+     145.716393,
+     15.1522
+    ],
+    [
+     145.71625,
+     15.153015
+    ],
+    [
+     145.715831,
+     15.153774
+    ],
+    [
+     145.715165,
+     15.154426
+    ],
+    [
+     145.714296,
+     15.154926
+    ],
+    [
+     145.713285,
+     15.15524
+    ],
+    [
+     145.7122,
+     15.155348
+    ],
+    [
+     145.711115,
+     15.15524
+    ],
+    [
+     145.710104,
+     15.154926
+    ],
+    [
+     145.709235,
+     15.154426
+    ],
+    [
+     145.708569,
+     15.153774
+    ],
+    [
+     145.70815,
+     15.153015
+    ],
+    [
+     145.708007,
+     15.1522
+    ],
+    [
+     145.70815,
+     15.151385
+    ],
+    [
+     145.708569,
+     15.150626
+    ],
+    [
+     145.709235,
+     15.149974
+    ],
+    [
+     145.710104,
+     15.149474
+    ],
+    [
+     145.711115,
+     15.14916
+    ],
+    [
+     145.7122,
+     15.149052
+    ],
+    [
+     145.713285,
+     15.14916
+    ],
+    [
+     145.714296,
+     15.149474
+    ],
+    [
+     145.715165,
+     15.149974
+    ],
+    [
+     145.715831,
+     15.150626
+    ],
+    [
+     145.71625,
+     15.151385
+    ]
+   ]
+  },
+  {
+   "id": "death-valley",
+   "kind": "label",
+   "label": "Death Valley",
+   "conjectural": true,
+   "at": [
+    145.758,
+    15.188
+   ]
+  },
+  {
+   "id": "charan-kanoa",
+   "kind": "town",
+   "label": "Charan Kanoa",
+   "at": [
+    145.7017,
+    15.1489
+   ]
+  },
+  {
+   "id": "garapan",
+   "kind": "town",
+   "label": "Garapan",
+   "at": [
+    145.7209,
+    15.2071
+   ]
+  },
+  {
+   "id": "tanapag",
+   "kind": "village",
+   "label": "Tanapag",
+   "at": [
+    145.7548,
+    15.2384
+   ]
+  },
+  {
+   "id": "makunsha",
+   "kind": "village",
+   "label": "Makunsha",
+   "at": [
+    145.7734,
+    15.2489
+   ]
+  },
+  {
+   "id": "banzai",
+   "kind": "label",
+   "label": "Banzai Cliff",
+   "at": [
+    145.7991,
+    15.2773
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "approach",
+   "title": "The fleet closes on Saipan",
+   "time": "11-14 June 1944",
+   "narrative": "More than 500 ships and some 300,000 men sailed from Hawaii, calling at Eniwetok and Kwajalein, bound for Saipan, the first objective in the Marianas. Japan meant to defend it on the western beaches south of Garapan, where pennants had been set out to range the guns, but American intelligence had guessed at only 15,000 to 18,000 defenders; there were nearly 32,000. From 11 June carrier aircraft and from 13 June battleships pounded the island. The two Marine divisions, which had met at Eniwetok on 7-8 June, came on in their transports, with the 27th Infantry Division held as reserve.",
+   "positions": {
+    "us-fleet": {
+     "at": [
+      145.653252,
+      15.151598
+     ],
+     "facing": 90,
+     "label": "Invasion fleet",
+     "frame": false
+    },
+    "us-2mar": {
+     "at": [
+      145.673749,
+      15.160591
+     ],
+     "facing": 90,
+     "width": 1800,
+     "depth": 300,
+     "label": "2nd Marine Div (embarked)",
+     "conjectural": true
+    },
+    "us-4mar": {
+     "at": [
+      145.673749,
+      15.131813
+     ],
+     "facing": 90,
+     "width": 3000,
+     "depth": 300,
+     "label": "4th Marine Div (embarked)",
+     "conjectural": true
+    },
+    "jp-beach": {
+     "at": [
+      145.700768,
+      15.143504
+     ],
+     "facing": 270,
+     "width": 5200,
+     "depth": 250,
+     "label": "Beach defences",
+     "conjectural": true
+    },
+    "jp-guns": {
+     "at": [
+      145.724,
+      15.158
+     ],
+     "facing": 270,
+     "width": 3000,
+     "depth": 300,
+     "label": "Guns on the heights",
+     "conjectural": true
+    },
+    "jp-43rd": {
+     "at": [
+      145.745,
+      15.17
+     ],
+     "facing": 270,
+     "width": 2000,
+     "depth": 400,
+     "label": "43rd Division (inland)",
+     "conjectural": true
+    },
+    "jp-navy": {
+     "at": [
+      145.722,
+      15.2
+     ],
+     "facing": 270,
+     "width": 1200,
+     "depth": 250,
+     "label": "Naval troops",
+     "conjectural": true
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      145.703098,
+      15.13541
+     ],
+     "text": "Ranging pennants on the beaches",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 11,
+    "end": {
+     "year": 1944,
+     "month": 6,
+     "day": 14
+    }
+   },
+   "light": "day"
+  },
+  {
+   "id": "dday",
+   "title": "D-Day: the landings at Charan Kanoa",
+   "time": "15 June, from about 08:40",
+   "narrative": "After a morning bombardment from ships and aircraft, about 700 amphibious vehicles carried the V Amphibious Corps ashore. The 2nd Marine Division came in on Red and Green beaches at Charan Kanoa, the 4th Marine Division on Blue and Yellow beaches to the south. About 8,000 men were ashore within twenty minutes, but Japanese artillery and mortars on the high ground hit them hard. The Americans suffered more than 2,000 casualties, and about 40% of the amphibious craft engaged were destroyed or damaged. By evening the beachhead was around 9 km wide and 1 km deep, two thirds of the planned size, with a wide gap just north of Charan Kanoa.",
+   "positions": {
+    "us-2mar": {
+     "at": [
+      145.704029,
+      15.160591
+     ],
+     "state": "engaged",
+     "label": "2nd Marine Division"
+    },
+    "us-4mar": {
+     "at": [
+      145.704029,
+      15.131813
+     ],
+     "state": "engaged",
+     "label": "4th Marine Division",
+     "width": 3200,
+     "depth": 450
+    },
+    "jp-beach": {
+     "state": "engaged"
+    },
+    "jp-guns": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-2mar",
+     "type": "landing",
+     "path": [
+      [
+       145.673749,
+       15.160591
+      ],
+      [
+       145.704029,
+       15.160591
+      ]
+     ]
+    },
+    {
+     "unit": "us-4mar",
+     "type": "landing",
+     "path": [
+      [
+       145.673749,
+       15.131813
+      ],
+      [
+       145.704029,
+       15.131813
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      145.703563,
+      15.151148
+     ],
+     "text": "Gap between the divisions",
+     "kind": "label"
+    },
+    {
+     "at": [
+      145.697042,
+      15.156994
+     ],
+     "text": "Over 2,000 casualties on D-Day",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 15
+   },
+   "light": "day"
+  },
+  {
+   "id": "night",
+   "title": "Night attacks and the tank assault",
+   "time": "15-17 June",
+   "narrative": "Saito threw small, badly coordinated units at the beachhead through the first night; tanks, artillery and star shells from the warships beat them off. On 16 June Holland Smith landed two regiments of the 27th Infantry Division and proposed putting off the Guam landing set for 18 June. That night about 35 Japanese tanks and 1,000 soldiers struck north of Charan Kanoa. Naval troops that were meant to join in never came. Bazookas, 37 mm guns, Shermans and self-propelled howitzers knocked out around 31 tanks.",
+   "positions": {
+    "jp-tanks": {
+     "at": [
+      145.710085,
+      15.158343
+     ],
+     "facing": 250,
+     "width": 900,
+     "depth": 150,
+     "label": "Tank attack, 35 tanks",
+     "strength_n": 1000,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "us-27div": {
+     "at": [
+      145.673749,
+      15.147101
+     ],
+     "facing": 90,
+     "width": 1400,
+     "depth": 300,
+     "label": "27th Div (landing 16 June)",
+     "conjectural": true,
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-tanks",
+     "type": "attack",
+     "path": [
+      [
+       145.724,
+       15.176
+      ],
+      [
+       145.710085,
+       15.158343
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      145.710085,
+      15.160591
+     ],
+     "text": "c. 31 tanks knocked out",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 15,
+    "end": {
+     "year": 1944,
+     "month": 6,
+     "day": 17
+    }
+   },
+   "light": "night"
+  },
+  {
+   "id": "aslito",
+   "title": "Aslito Field falls; Nafutan sealed off",
+   "time": "17-19 June",
+   "narrative": "The 2nd Marine Division cleared the area round Lake Susupe, while the 4th pushed east and reached the far coast, cutting off the southeast tip. On 18 June the 27th Infantry Division took Aslito Field as the Japanese fell back on Nafutan Point. Smith had thought 300 men held the point; there were over 1,000, and the fight there lasted more than a week. By 19 June the Japanese garrison had shrunk by about half and Saito pulled back to a new line in the centre of the island. The Americans had by then suffered over 6,000 casualties.",
+   "positions": {
+    "us-4mar": {
+     "at": [
+      145.736,
+      15.135
+     ],
+     "facing": 0,
+     "width": 1400,
+     "depth": 350,
+     "state": "ready"
+    },
+    "us-27div": {
+     "at": [
+      145.727,
+      15.126
+     ],
+     "facing": 180,
+     "width": 1600,
+     "state": "ready",
+     "frame": true,
+     "label": "27th Infantry Division"
+    },
+    "us-nafutan": {
+     "at": [
+      145.74,
+      15.108
+     ],
+     "facing": 180,
+     "width": 900,
+     "depth": 200,
+     "label": "27th Div regiment at Nafutan",
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "jp-nafutan": {
+     "at": [
+      145.746,
+      15.094
+     ],
+     "facing": 0,
+     "width": 600,
+     "depth": 150,
+     "label": "Nafutan garrison, 1,000+",
+     "strength_n": 1000,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "us-2mar": {
+     "at": [
+      145.713,
+      15.166
+     ],
+     "facing": 0,
+     "width": 1400,
+     "state": "ready"
+    },
+    "jp-guns": {
+     "state": "wavering"
+    },
+    "jp-beach": {
+     "state": "hidden"
+    },
+    "jp-tanks": {
+     "state": "hidden"
+    },
+    "jp-43rd": {
+     "at": [
+      145.742,
+      15.19
+     ],
+     "facing": 225,
+     "state": "ready"
+    },
+    "jp-navy": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-4mar",
+     "type": "advance",
+     "path": [
+      [
+       145.704029,
+       15.131813
+      ],
+      [
+       145.736,
+       15.135
+      ]
+     ]
+    },
+    {
+     "unit": "us-27div",
+     "type": "landing",
+     "path": [
+      [
+       145.673749,
+       15.147101
+      ],
+      [
+       145.727,
+       15.126
+      ]
+     ]
+    },
+    {
+     "unit": "us-2mar",
+     "type": "advance",
+     "path": [
+      [
+       145.704029,
+       15.160591
+      ],
+      [
+       145.713,
+       15.166
+      ]
+     ]
+    },
+    {
+     "unit": "jp-43rd",
+     "type": "retreat",
+     "path": [
+      [
+       145.745,
+       15.17
+      ],
+      [
+       145.742,
+       15.19
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      145.7321,
+      15.1187
+     ],
+     "text": "Aslito Field taken 18 June",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 17,
+    "end": {
+     "year": 1944,
+     "month": 6,
+     "day": 19
+    }
+   },
+   "light": "day"
+  },
+  {
+   "id": "central-line",
+   "title": "Saito's line across the island",
+   "time": "19-22 June",
+   "narrative": "With the beaches lost, Saito drew a line from Garapan on the west coast across the southern slopes of Mount Tapochau to Magicienne Bay on the east. It held most of the high ground, from which the Japanese could watch American movements, and the slopes were full of caves hidden by brush. Holland Smith landed the last regiment of the 27th Division on 20 June and prepared a frontal assault with all three divisions. It began on 22 June, with the Marines on each coast and the Army division ordered into the hilly ground between them.",
+   "positions": {
+    "jp-43rd": {
+     "at": [
+      145.73795,
+      15.18405
+     ],
+     "facing": 234,
+     "width": 6298,
+     "depth": 450,
+     "label": "43rd Div main line"
+    },
+    "us-2mar": {
+     "at": [
+      145.72,
+      15.178
+     ],
+     "facing": 40
+    },
+    "us-27div": {
+     "at": [
+      145.73,
+      15.15
+     ],
+     "facing": 45,
+     "width": 1700
+    },
+    "us-4mar": {
+     "at": [
+      145.742,
+      15.158
+     ],
+     "facing": 45,
+     "width": 1200,
+     "depth": 300
+    },
+    "jp-guns": {
+     "state": "hidden"
+    },
+    "jp-navy": {
+     "at": [
+      145.728,
+      15.214
+     ],
+     "facing": 225
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-43rd",
+     "type": "retreat",
+     "path": [
+      [
+       145.742,
+       15.19
+      ],
+      [
+       145.73795,
+       15.18405
+      ]
+     ]
+    },
+    {
+     "unit": "us-2mar",
+     "type": "advance",
+     "path": [
+      [
+       145.713,
+       15.166
+      ],
+      [
+       145.72,
+       15.178
+      ]
+     ]
+    },
+    {
+     "unit": "us-27div",
+     "type": "advance",
+     "path": [
+      [
+       145.727,
+       15.126
+      ],
+      [
+       145.73,
+       15.15
+      ]
+     ]
+    },
+    {
+     "unit": "us-4mar",
+     "type": "advance",
+     "path": [
+      [
+       145.736,
+       15.135
+      ],
+      [
+       145.742,
+       15.158
+      ]
+     ]
+    },
+    {
+     "unit": "jp-navy",
+     "type": "retreat",
+     "path": [
+      [
+       145.722,
+       15.2
+      ],
+      [
+       145.728,
+       15.214
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      145.7437,
+      15.1862
+     ],
+     "text": "Mount Tapochau, 474 m",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 19,
+    "end": {
+     "year": 1944,
+     "month": 6,
+     "day": 22
+    }
+   },
+   "light": "day"
+  },
+  {
+   "id": "death-valley",
+   "title": "Death Valley and Purple Heart Ridge",
+   "time": "22-24 June",
+   "narrative": "The Marines on the coasts gained ground, but the 27th Infantry Division started late and stalled in a valley below a low ridge held by about 4,000 Japanese, soon nicknamed Death Valley and Purple Heart Ridge. The American line bent into a horseshoe, opening gaps on the Marines' inner flanks and forcing them to halt. Holland Smith, a Marine, relieved the Army division's commander, Ralph Smith, which at once set off a controversy between the services. From 22 June P-47s flew from Aslito Field and XXIV Corps Artillery had 48 heavy guns in place.",
+   "positions": {
+    "jp-deathvalley": {
+     "at": [
+      145.762,
+      15.188
+     ],
+     "facing": 225,
+     "width": 800,
+     "depth": 400,
+     "label": "Death Valley defenders, 4,000",
+     "strength_n": 4000,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "us-27div": {
+     "at": [
+      145.757,
+      15.179
+     ],
+     "facing": 20,
+     "width": 1200,
+     "state": "engaged"
+    },
+    "us-2mar": {
+     "at": [
+      145.722,
+      15.188
+     ],
+     "facing": 20,
+     "width": 1300
+    },
+    "us-4mar": {
+     "at": [
+      145.77,
+      15.172
+     ],
+     "facing": 30,
+     "width": 1100
+    },
+    "jp-43rd": {
+     "at": [
+      145.73445,
+      15.1888
+     ],
+     "width": 5002,
+     "state": "engaged"
+    },
+    "us-arty": {
+     "at": [
+      145.722,
+      15.138
+     ],
+     "facing": 45,
+     "width": 500,
+     "depth": 150,
+     "label": "XXIV Corps Artillery",
+     "conjectural": true
+    },
+    "us-fleet": {
+     "at": [
+      145.659774,
+      15.177678
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-27div",
+     "type": "advance",
+     "path": [
+      [
+       145.73,
+       15.15
+      ],
+      [
+       145.757,
+       15.179
+      ]
+     ]
+    },
+    {
+     "unit": "us-2mar",
+     "type": "advance",
+     "path": [
+      [
+       145.72,
+       15.178
+      ],
+      [
+       145.722,
+       15.188
+      ]
+     ]
+    },
+    {
+     "unit": "us-4mar",
+     "type": "advance",
+     "path": [
+      [
+       145.742,
+       15.158
+      ],
+      [
+       145.77,
+       15.172
+      ]
+     ]
+    },
+    {
+     "unit": "us-fleet",
+     "type": "sail",
+     "path": [
+      [
+       145.653252,
+       15.151598
+      ],
+      [
+       145.659774,
+       15.177678
+      ]
+     ]
+    },
+    {
+     "unit": "us-arty",
+     "type": "fire",
+     "path": [
+      [
+       145.722,
+       15.138
+      ],
+      [
+       145.76,
+       15.186
+      ]
+     ],
+     "label": "48 heavy guns"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      145.758,
+      15.183
+     ],
+     "text": "27th Div stalls in the valley",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 22,
+    "end": {
+     "year": 1944,
+     "month": 6,
+     "day": 24
+    }
+   },
+   "light": "day"
+  },
+  {
+   "id": "tapochau",
+   "title": "Mount Tapochau taken, Nafutan broken out",
+   "time": "25-30 June",
+   "narrative": "On 25 June the 2nd Marine Division won Mount Tapochau, the main observation post in the middle of the island, and the 4th Marine Division occupied most of the Kagman peninsula, which the Japanese had evacuated. About 500 Japanese broke out of Nafutan Point on the night of 26 June, hit Aslito Field and were almost all killed by reserve Marines and gunners. Water and food were running out inside the caves, and on 27 June the 31st Army headquarters reported the island could not be held. On 28 June George Griner, sent from Hawaii, took over the 27th Division from the stand-in Sanderford Jarman, and on 30 June it cleared Death Valley. Saito's central line had broken.",
+   "positions": {
+    "jp-nafutan": {
+     "at": [
+      145.735,
+      15.122
+     ],
+     "state": "destroyed",
+     "facing": 330,
+     "label": "Nafutan break-out, 500"
+    },
+    "us-nafutan": {
+     "at": [
+      145.742,
+      15.1
+     ],
+     "facing": 150,
+     "state": "ready"
+    },
+    "us-2mar": {
+     "at": [
+      145.738,
+      15.193
+     ],
+     "facing": 0,
+     "width": 1500,
+     "state": "engaged"
+    },
+    "us-4mar": {
+     "at": [
+      145.773,
+      15.192
+     ],
+     "facing": 0,
+     "state": "engaged"
+    },
+    "us-27div": {
+     "at": [
+      145.762,
+      15.182
+     ],
+     "facing": 45,
+     "width": 1300
+    },
+    "jp-deathvalley": {
+     "state": "routed"
+    },
+    "jp-43rd": {
+     "at": [
+      145.755,
+      15.225
+     ],
+     "facing": 200,
+     "width": 3200,
+     "depth": 300,
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-nafutan",
+     "type": "attack",
+     "path": [
+      [
+       145.746,
+       15.094
+      ],
+      [
+       145.735,
+       15.122
+      ]
+     ]
+    },
+    {
+     "unit": "us-nafutan",
+     "type": "advance",
+     "path": [
+      [
+       145.74,
+       15.108
+      ],
+      [
+       145.742,
+       15.1
+      ]
+     ]
+    },
+    {
+     "unit": "us-2mar",
+     "type": "attack",
+     "path": [
+      [
+       145.722,
+       15.188
+      ],
+      [
+       145.738,
+       15.193
+      ]
+     ]
+    },
+    {
+     "unit": "us-4mar",
+     "type": "advance",
+     "path": [
+      [
+       145.77,
+       15.172
+      ],
+      [
+       145.773,
+       15.192
+      ]
+     ]
+    },
+    {
+     "unit": "us-27div",
+     "type": "attack",
+     "path": [
+      [
+       145.757,
+       15.179
+      ],
+      [
+       145.762,
+       15.182
+      ]
+     ]
+    },
+    {
+     "unit": "jp-43rd",
+     "type": "retreat",
+     "path": [
+      [
+       145.73445,
+       15.1888
+      ],
+      [
+       145.755,
+       15.225
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      145.7437,
+      15.1862
+     ],
+     "text": "2nd Marine Div takes Tapochau, 25 June",
+     "kind": "capture"
+    },
+    {
+     "at": [
+      145.762,
+      15.193
+     ],
+     "text": "Death Valley cleared 30 June",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6,
+    "day": 25,
+    "end": {
+     "year": 1944,
+     "month": 6,
+     "day": 30
+    }
+   },
+   "light": "day"
+  },
+  {
+   "id": "pursuit",
+   "title": "Pursuit into northern Saipan",
+   "time": "1-6 July",
+   "narrative": "Saito hoped to hold a last line anchored on Tanapag and running southeast through Tarahoho to the east coast, but his army was falling apart; some men went north, others hid in caves or fought where they stood. The 2nd Marine Division took the ruins of Garapan and its harbour between 2 and 4 July. On 4 July the 27th Division reached the west coast at Flores Point, cutting off Japanese retreating from Garapan, while the 4th Marine Division swung northwest. Saito moved his final headquarters near Makunsha village, north of Tanapag. On 6 July he ordered a last gyokusai attack for the next day, and that night he took his own life.",
+   "positions": {
+    "us-2mar": {
+     "at": [
+      145.719,
+      15.21
+     ],
+     "state": "ready"
+    },
+    "us-27div": {
+     "at": [
+      145.742,
+      15.225
+     ],
+     "facing": 315,
+     "width": 1200,
+     "depth": 250,
+     "state": "ready"
+    },
+    "us-4mar": {
+     "at": [
+      145.775,
+      15.22
+     ],
+     "facing": 315,
+     "width": 1500,
+     "state": "ready"
+    },
+    "jp-43rd": {
+     "at": [
+      145.775,
+      15.248
+     ],
+     "facing": 190,
+     "width": 1800
+    },
+    "jp-navy": {
+     "at": [
+      145.762,
+      15.24
+     ],
+     "facing": 200,
+     "state": "wavering",
+     "frame": true
+    },
+    "jp-saito": {
+     "at": [
+      145.7734,
+      15.2489
+     ],
+     "label": "Saito's last headquarters",
+     "frame": true
+    },
+    "us-arty": {
+     "state": "hidden"
+    },
+    "us-nafutan": {
+     "state": "hidden"
+    },
+    "jp-nafutan": {
+     "state": "hidden"
+    },
+    "jp-deathvalley": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-2mar",
+     "type": "advance",
+     "path": [
+      [
+       145.738,
+       15.193
+      ],
+      [
+       145.719,
+       15.21
+      ]
+     ]
+    },
+    {
+     "unit": "us-27div",
+     "type": "advance",
+     "path": [
+      [
+       145.762,
+       15.182
+      ],
+      [
+       145.742,
+       15.225
+      ]
+     ]
+    },
+    {
+     "unit": "us-4mar",
+     "type": "advance",
+     "path": [
+      [
+       145.773,
+       15.192
+      ],
+      [
+       145.775,
+       15.22
+      ]
+     ]
+    },
+    {
+     "unit": "jp-43rd",
+     "type": "retreat",
+     "path": [
+      [
+       145.755,
+       15.225
+      ],
+      [
+       145.775,
+       15.248
+      ]
+     ]
+    },
+    {
+     "unit": "jp-navy",
+     "type": "retreat",
+     "path": [
+      [
+       145.728,
+       15.214
+      ],
+      [
+       145.762,
+       15.24
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      145.7209,
+      15.2071
+     ],
+     "text": "Garapan taken 2-4 July",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 7,
+    "day": 1,
+    "end": {
+     "year": 1944,
+     "month": 7,
+     "day": 6
+    }
+   },
+   "light": "day"
+  },
+  {
+   "id": "gyokusai",
+   "title": "The last great charge",
+   "time": "7 July, at about 04:45",
+   "narrative": "At least 3,000 Japanese gathered near Makunsha: sailors, support troops, civilians and walking wounded, with three tanks, mortars and machine guns, though some carried only bayonets on sticks, knives or grenades tied to poles. It was the largest gyokusai charge of the Pacific War. Moving south down the Tanapag plain, at about 04:45 it struck two isolated battalions of the 105th Infantry, a weak point in the American line, and overran them with some 900 casualties, 80% of their strength. The wave then swallowed two Marine artillery batteries and was stopped only by a hastily formed line round Tanapag village by late morning.",
+   "positions": {
+    "jp-gyokusai": {
+     "at": [
+      145.758,
+      15.2405
+     ],
+     "facing": 225,
+     "width": 900,
+     "depth": 300,
+     "label": "Gyokusai charge, 3,000+",
+     "strength_n": 3000,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "us-105bn": {
+     "at": [
+      145.765,
+      15.243
+     ],
+     "facing": 50,
+     "width": 600,
+     "depth": 200,
+     "label": "105th Inf, two battalions",
+     "state": "destroyed",
+     "conjectural": true
+    },
+    "us-27div": {
+     "at": [
+      145.752,
+      15.236
+     ],
+     "facing": 45,
+     "width": 900,
+     "state": "engaged"
+    },
+    "jp-43rd": {
+     "state": "hidden"
+    },
+    "jp-navy": {
+     "state": "hidden"
+    },
+    "jp-saito": {
+     "state": "killed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp-gyokusai",
+     "type": "charge",
+     "path": [
+      [
+       145.777,
+       15.248
+      ],
+      [
+       145.758,
+       15.2405
+      ]
+     ]
+    },
+    {
+     "unit": "us-27div",
+     "type": "advance",
+     "path": [
+      [
+       145.742,
+       15.225
+      ],
+      [
+       145.752,
+       15.236
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      145.765,
+      15.243
+     ],
+     "text": "Two battalions overrun, 900 casualties",
+     "kind": "death"
+    },
+    {
+     "at": [
+      145.7548,
+      15.2384
+     ],
+     "text": "Charge stopped at Tanapag by late morning",
+     "kind": "event"
+    },
+    {
+     "at": [
+      145.7734,
+      15.2489
+     ],
+     "text": "Charge assembles",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 7,
+    "day": 7
+   },
+   "light": "dawn"
+  },
+  {
+   "id": "secured",
+   "title": "The island is secured",
+   "time": "8-9 July",
+   "narrative": "The 27th Division, badly mauled, went into reserve on 8 July and the 2nd Marine Division swept the Tanapag plain for stragglers. The 4th Marine Division reached the west coast north of Makunsha and drove on towards Marpi Point. On the northern cliffs the Marines watched hundreds of civilians jump or be pushed to their deaths. On the evening of 9 July Turner declared the island secure, 24 days into an operation he had expected to finish in a week. Saito's body was found on 11 July. Small groups kept up a guerrilla war in the caves for months.",
+   "positions": {
+    "us-4mar": {
+     "at": [
+      145.797,
+      15.268
+     ],
+     "facing": 0,
+     "width": 1200
+    },
+    "us-2mar": {
+     "at": [
+      145.772,
+      15.246
+     ],
+     "width": 1200
+    },
+    "us-105bn": {
+     "state": "hidden"
+    },
+    "us-27div": {
+     "at": [
+      145.738,
+      15.222
+     ],
+     "state": "ready"
+    },
+    "jp-gyokusai": {
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-4mar",
+     "type": "advance",
+     "path": [
+      [
+       145.775,
+       15.22
+      ],
+      [
+       145.797,
+       15.268
+      ]
+     ]
+    },
+    {
+     "unit": "us-2mar",
+     "type": "advance",
+     "path": [
+      [
+       145.719,
+       15.21
+      ],
+      [
+       145.772,
+       15.246
+      ]
+     ]
+    },
+    {
+     "unit": "us-27div",
+     "type": "march",
+     "path": [
+      [
+       145.752,
+       15.236
+      ],
+      [
+       145.738,
+       15.222
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      145.7991,
+      15.2773
+     ],
+     "text": "Civilians die on the northern cliffs",
+     "kind": "death"
+    },
+    {
+     "at": [
+      145.8071,
+      15.283195
+     ],
+     "text": "Island declared secure 9 July",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 7,
+    "day": 8,
+    "end": {
+     "year": 1944,
+     "month": 7,
+     "day": 9
+    }
+   },
+   "light": "day"
+  }
+ ]
+}

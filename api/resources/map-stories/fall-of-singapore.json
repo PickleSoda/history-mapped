@@ -1,0 +1,2615 @@
+{
+ "schema": 3,
+ "slug": "fall-of-singapore",
+ "kind": "campaign",
+ "entity": {
+  "name": "Fall of Singapore",
+  "wikidata": "Q296754"
+ },
+ "title": "Fall of Singapore, 1941-1942",
+ "date_label": "December 1941 - March 1942",
+ "year": 1941,
+ "period": {
+  "start": {
+   "year": 1941,
+   "month": 12
+  },
+  "end": {
+   "year": 1942,
+   "month": 3
+  }
+ },
+ "camera": {
+  "center": [
+   102.5,
+   4.0
+  ],
+  "zoom": 5.4
+ },
+ "intro": "On 8 December 1941 the Japanese 25th Army under Tomoyuki Yamashita landed in Thailand and northern Malaya from bases in Indochina. Some 30,000 of its men then pushed down a peninsula that British planners had called impassable jungle, using tanks, aircraft, infiltration and bicycles. The sinking of the Prince of Wales and the Repulse on 10 December took the sea from the defenders, and Allied units were beaten one by one until the last of them crossed to Singapore, the main British base in the region, on 31 January. On 8 February the Japanese followed, and on 15 February Arthur Percival surrendered a garrison of about 85,000 men, the largest capitulation in British history. From Singora to the island's south coast the Japanese had advanced about 1,050 kilometres.",
+ "outcome": "Singapore's garrison of some 85,000 surrendered on 15 February 1942 and about 80,000 became prisoners. Japan held the island until 1945, and British prestige in Asia was severely undermined.",
+ "uncertainty": "The Japanese advance line, the shaded areas and every unit position between the named towns are reconstructed. The sources do not say which Japanese division landed on which beach; the Imperial Guards at Muar and the 18th Division at Pasir Panjang follow the commanders named in those battles' articles. Sungai Petani, Seremban, Yong Peng, Endau, Gemas and Pasir Panjang are placed from general knowledge, the landing beaches near the Buloh and Murai rivers are approximate, and the Sook Ching point stands for the north-eastern beaches. One passage dates the Endau landings to 20 January, another has the invasion fleet there attacked on 26 January. Prisoners taken at Singapore are given as about 80,000 in one place and nearly 85,000 in another. Japanese losses on the island were 1,713 to 1,714 killed and 2,772 to 3,378 wounded, and civilian deaths in the battle and the Sook Ching are put at 31,000 to 57,000. A wartime report by Wavell, released in 1992, blamed the Australians; John Coates judged that it lacked substance.",
+ "legend": [
+  {
+   "swatch": "#dc2626",
+   "label": "Japanese advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#fca5a5",
+   "label": "Area taken by the Japanese",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Fall of Singapore - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Singapore",
+   "kind": "web"
+  },
+  {
+   "title": "Malayan campaign - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Malayan_campaign",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Muar - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Muar",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Pasir Panjang - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Pasir_Panjang",
+   "kind": "web"
+  },
+  {
+   "title": "Sook Ching - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sook_Ching",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "japan",
+   "name": "Empire of Japan",
+   "color": "#dc2626",
+   "polity": {
+    "name": "Empire of Japan",
+    "wikidata": "Q188712"
+   }
+  },
+  {
+   "id": "allies",
+   "name": "British Empire and Commonwealth",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United Kingdom",
+    "wikidata": "Q145"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "jp5",
+   "side": "japan",
+   "kind": "army",
+   "label": "Japanese 5th Division"
+  },
+  {
+   "id": "jpeast",
+   "side": "japan",
+   "kind": "army",
+   "label": "Japanese landing force, Kota Bharu"
+  },
+  {
+   "id": "jp18",
+   "side": "japan",
+   "kind": "army",
+   "label": "Japanese 18th Division"
+  },
+  {
+   "id": "jpguard",
+   "side": "japan",
+   "kind": "army",
+   "label": "Imperial Guards"
+  },
+  {
+   "id": "britn",
+   "side": "allies",
+   "kind": "army",
+   "label": "III Indian Corps"
+  },
+  {
+   "id": "aus8",
+   "side": "allies",
+   "kind": "army",
+   "label": "8th Australian Division"
+  },
+  {
+   "id": "brit18",
+   "side": "allies",
+   "kind": "army",
+   "label": "British 18th Division"
+  },
+  {
+   "id": "forcez",
+   "side": "allies",
+   "kind": "fleet",
+   "label": "Force Z"
+  }
+ ],
+ "features": [
+  {
+   "id": "kotabharu",
+   "kind": "town",
+   "label": "Kota Bharu",
+   "at": [
+    102.238,
+    6.125
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kota Bharu"
+   }
+  },
+  {
+   "id": "singora",
+   "kind": "town",
+   "label": "Singora",
+   "at": [
+    100.593,
+    7.197
+   ],
+   "active": false,
+   "entity": {
+    "name": "Songkhla"
+   }
+  },
+  {
+   "id": "jitra",
+   "kind": "town",
+   "label": "Jitra",
+   "at": [
+    100.42,
+    6.267
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jitra"
+   }
+  },
+  {
+   "id": "penang",
+   "kind": "port",
+   "label": "Penang",
+   "at": [
+    100.329,
+    5.414
+   ],
+   "active": false,
+   "entity": {
+    "name": "Penang"
+   }
+  },
+  {
+   "id": "slim",
+   "kind": "town",
+   "label": "Slim River",
+   "at": [
+    101.402,
+    3.827
+   ],
+   "active": false,
+   "entity": {
+    "name": "Slim River"
+   }
+  },
+  {
+   "id": "kl",
+   "kind": "city",
+   "label": "Kuala Lumpur",
+   "at": [
+    101.694,
+    3.152
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kuala Lumpur"
+   }
+  },
+  {
+   "id": "gemas",
+   "kind": "town",
+   "label": "Gemas",
+   "at": [
+    102.61,
+    2.58
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gemas"
+   }
+  },
+  {
+   "id": "muar",
+   "kind": "town",
+   "label": "Muar",
+   "at": [
+    102.567,
+    2.05
+   ],
+   "active": false,
+   "entity": {
+    "name": "Muar"
+   }
+  },
+  {
+   "id": "johorbahru",
+   "kind": "city",
+   "label": "Johor Bahru",
+   "at": [
+    103.765,
+    1.458
+   ],
+   "active": false,
+   "entity": {
+    "name": "Johor Bahru"
+   }
+  },
+  {
+   "id": "singapore",
+   "kind": "port",
+   "label": "Singapore",
+   "at": [
+    103.85,
+    1.29
+   ],
+   "active": false,
+   "entity": {
+    "name": "Singapore"
+   }
+  },
+  {
+   "id": "causeway",
+   "kind": "site",
+   "label": "Johor-Singapore Causeway",
+   "at": [
+    103.768,
+    1.462
+   ],
+   "active": false
+  },
+  {
+   "id": "tengah",
+   "kind": "site",
+   "label": "Tengah airfield",
+   "at": [
+    103.709,
+    1.387
+   ],
+   "active": false
+  },
+  {
+   "id": "bukittimah",
+   "kind": "site",
+   "label": "Bukit Timah",
+   "at": [
+    103.794,
+    1.328
+   ],
+   "active": false
+  },
+  {
+   "id": "alexandra",
+   "kind": "site",
+   "label": "Alexandra Hospital",
+   "at": [
+    103.801,
+    1.287
+   ],
+   "active": false
+  },
+  {
+   "id": "ford",
+   "kind": "site",
+   "label": "Ford factory, surrender, 15 Feb 1942",
+   "at": [
+    103.769,
+    1.3525
+   ],
+   "entity": {
+    "name": "Fall of Singapore",
+    "wikidata": "Q296754"
+   },
+   "active": false
+  },
+  {
+   "id": "sook",
+   "kind": "site",
+   "label": "Sook Ching killings",
+   "at": [
+    103.99,
+    1.389
+   ],
+   "entity": {
+    "name": "Sook Ching massacre",
+    "wikidata": "Q716144"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "jproute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance, Dec 1941 - Jan 1942",
+   "line": [
+    [
+     100.593,
+     7.197
+    ],
+    [
+     100.5353,
+     6.887
+    ],
+    [
+     100.4776,
+     6.577
+    ],
+    [
+     100.42,
+     6.267
+    ],
+    [
+     100.455,
+     5.9585
+    ],
+    [
+     100.49,
+     5.65
+    ],
+    [
+     100.6402,
+     5.3873
+    ],
+    [
+     100.7902,
+     5.1246
+    ],
+    [
+     100.9402,
+     4.8618
+    ],
+    [
+     101.09,
+     4.599
+    ],
+    [
+     101.1941,
+     4.3417
+    ],
+    [
+     101.2981,
+     4.0843
+    ],
+    [
+     101.402,
+     3.827
+    ],
+    [
+     101.4994,
+     3.602
+    ],
+    [
+     101.5967,
+     3.377
+    ],
+    [
+     101.694,
+     3.152
+    ],
+    [
+     101.817,
+     2.936
+    ],
+    [
+     101.94,
+     2.72
+    ],
+    [
+     102.275,
+     2.65
+    ],
+    [
+     102.61,
+     2.58
+    ],
+    [
+     102.76,
+     2.39
+    ],
+    [
+     102.91,
+     2.2
+    ],
+    [
+     103.06,
+     2.01
+    ],
+    [
+     103.295,
+     1.826
+    ],
+    [
+     103.53,
+     1.642
+    ],
+    [
+     103.765,
+     1.458
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Taken by the Japanese",
+   "area": [
+    [
+     101.1136,
+     6.6886
+    ],
+    [
+     101.0362,
+     6.7941
+    ],
+    [
+     101.0461,
+     6.9659
+    ],
+    [
+     101.1755,
+     7.0803
+    ],
+    [
+     101.3487,
+     7.0704
+    ],
+    [
+     102.4072,
+     6.2742
+    ],
+    [
+     102.462,
+     6.1556
+    ],
+    [
+     102.4413,
+     6.0267
+    ],
+    [
+     102.3119,
+     5.9125
+    ],
+    [
+     102.1392,
+     5.9228
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Fighting on the island",
+   "area": [
+    [
+     103.7306,
+     1.3806
+    ],
+    [
+     103.7191,
+     1.3669
+    ],
+    [
+     103.7012,
+     1.3659
+    ],
+    [
+     103.6565,
+     1.3937
+    ],
+    [
+     103.6499,
+     1.4056
+    ],
+    [
+     103.6514,
+     1.4191
+    ],
+    [
+     103.6875,
+     1.4543
+    ],
+    [
+     103.7232,
+     1.4663
+    ],
+    [
+     103.7362,
+     1.464
+    ],
+    [
+     103.7457,
+     1.4549
+    ],
+    [
+     103.7484,
+     1.4419
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  }
+ ],
+ "steps": [
+  {
+   "id": "landings",
+   "title": "Landings in Malaya and Thailand",
+   "time": "8 December 1941",
+   "narrative": "In the first hours of the Pacific War the Japanese 25th Army, under Tomoyuki Yamashita, landed at Kota Bharu on the north-east coast of Malaya and, with the 5th Division, at Singora and Pattani in Thailand. Thai troops resisted for some hours before agreeing a ceasefire. At about 04:00 seventeen bombers made the first raid on Singapore. Facing them was III Indian Corps, with no tanks and few modern fighters, convinced that the jungle was a barrier. From the first day the Japanese used air cover, light tanks and requisitioned bicycles to move faster than the defenders could form lines.",
+   "positions": {
+    "jp5": {
+     "at": [
+      100.593,
+      7.197
+     ]
+    },
+    "jpeast": {
+     "at": [
+      102.238,
+      6.125
+     ]
+    },
+    "britn": {
+     "at": [
+      100.42,
+      6.267
+     ]
+    },
+    "forcez": {
+     "at": [
+      103.85,
+      1.26
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      102.238,
+      6.665541
+     ],
+     "text": "Amphibious landing, 8 Dec",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 12,
+    "end": {
+     "year": 1941,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     102.0,
+     5.2
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "British Malaya",
+     "wikidata": "Q871091",
+     "role": "colony defended",
+     "show": true
+    },
+    {
+     "name": "Tomoyuki Yamashita",
+     "wikidata": "Q254004",
+     "role": "commander of the 25th Army"
+    },
+    {
+     "name": "Malayan campaign",
+     "wikidata": "Q696664",
+     "role": "the campaign of which this was the opening"
+    }
+   ],
+   "features": {
+    "kotabharu": {
+     "active": true
+    },
+    "singora": {
+     "active": true
+    },
+    "singapore": {
+     "active": true
+    },
+    "jproute": {
+     "active": true,
+     "line": [
+      [
+       100.593,
+       7.197
+      ],
+      [
+       100.5353,
+       6.887
+      ],
+      [
+       100.4776,
+       6.577
+      ],
+      [
+       100.42,
+       6.267
+      ]
+     ]
+    },
+    "held": {
+     "active": true,
+     "area": [
+      [
+       102.3747,
+       6.3041
+      ],
+      [
+       102.4615,
+       6.1593
+      ],
+      [
+       102.4226,
+       5.9951
+      ],
+      [
+       102.3216,
+       5.9161
+      ],
+      [
+       102.1521,
+       5.9171
+      ],
+      [
+       100.4691,
+       7.0088
+      ],
+      [
+       100.3702,
+       7.1558
+      ],
+      [
+       100.3862,
+       7.289
+      ],
+      [
+       100.5171,
+       7.4089
+      ],
+      [
+       100.695,
+       7.3978
+      ],
+      [
+       101.3865,
+       7.0474
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "forcez",
+   "title": "Prince of Wales and Repulse sunk",
+   "time": "10 December 1941",
+   "narrative": "Admiral Tom Phillips took the battleship Prince of Wales, the battlecruiser Repulse and four destroyers north from Singapore on 8 December to break up the expected landings. With no fighter cover they were found by Japanese land-based aircraft from Indochina, and both capital ships were sunk on 10 December off the east coast. The loss left the Malayan coast open to the invaders, who continued landing, while the British lost the only force that could have contested the sea around the peninsula.",
+   "positions": {
+    "forcez": {
+     "at": [
+      104.478,
+      3.56
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "forcez",
+     "type": "sail",
+     "path": [
+      [
+       103.85,
+       1.26
+      ],
+      [
+       104.3,
+       2.4
+      ],
+      [
+       104.478,
+       3.56
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 12,
+    "end": {
+     "year": 1941,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     103.0,
+     4.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Sinking of HMS Prince of Wales and HMS Repulse",
+     "wikidata": "Q700569",
+     "role": "naval battle",
+     "show": false
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "jitra",
+   "title": "Jitra and Penang",
+   "time": "11-17 December 1941",
+   "narrative": "The Japanese drove south from Thailand with tanks and beat the Allied defenders at Jitra on 11 December, while the force at Kota Bharu pushed inland. The British were repeatedly outflanked on roads and coastal tracks and fell back down the west coast. Penang, bombed daily from 8 December, was abandoned on 17 December with its stores, boats and radio station left to the enemy. The evacuation of Europeans alone damaged British standing among the island's people, and some historians count it as the real moral collapse of British rule in the region.",
+   "positions": {
+    "forcez": {
+     "state": "hidden"
+    },
+    "jpeast": {
+     "state": "hidden"
+    },
+    "jp5": {
+     "at": [
+      100.42,
+      6.267
+     ]
+    },
+    "britn": {
+     "at": [
+      100.49,
+      5.65
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp5",
+     "type": "advance",
+     "path": [
+      [
+       100.593,
+       7.197
+      ],
+      [
+       100.42,
+       6.267
+      ]
+     ]
+    },
+    {
+     "unit": "britn",
+     "type": "retreat",
+     "path": [
+      [
+       100.42,
+       6.267
+      ],
+      [
+       100.49,
+       5.65
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 12,
+    "end": {
+     "year": 1941,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     101.0,
+     5.8
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "British Raj",
+     "wikidata": "Q129286",
+     "role": "supplied III Indian Corps",
+     "show": true
+    }
+   ],
+   "features": {
+    "jproute": {
+     "line": [
+      [
+       100.593,
+       7.197
+      ],
+      [
+       100.5353,
+       6.887
+      ],
+      [
+       100.4776,
+       6.577
+      ],
+      [
+       100.42,
+       6.267
+      ],
+      [
+       100.3896,
+       5.9827
+      ],
+      [
+       100.3593,
+       5.6983
+      ],
+      [
+       100.329,
+       5.414
+      ]
+     ]
+    },
+    "penang": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "jitra": {
+     "active": true
+    },
+    "held": {
+     "area": [
+      [
+       102.3563,
+       5.9334
+      ],
+      [
+       100.3183,
+       5.1894
+      ],
+      [
+       100.1909,
+       5.2361
+      ],
+      [
+       100.1134,
+       5.3472
+      ],
+      [
+       100.1044,
+       5.4377
+      ],
+      [
+       100.1976,
+       6.3078
+      ],
+      [
+       100.3701,
+       7.2378
+      ],
+      [
+       100.4053,
+       7.323
+      ],
+      [
+       100.4719,
+       7.387
+      ],
+      [
+       100.5588,
+       7.4192
+      ],
+      [
+       100.6514,
+       7.4142
+      ],
+      [
+       101.3522,
+       7.0686
+      ],
+      [
+       102.4327,
+       6.2393
+      ],
+      [
+       102.4574,
+       6.0708
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "slimriver",
+   "title": "Slim River and Kuala Lumpur",
+   "time": "January 1942",
+   "narrative": "Down the west coast the Japanese met Allied positions one after another and passed round each. At Slim River in early January a night attack with tanks wiped out most of two Indian brigades and cleared the road to Kuala Lumpur. Kuala Lumpur was entered without opposition on 11 January. Percival replaced the worn 11th Indian Division with the 8th Australian Division as the front moved toward Johor. Singapore island now lay less than 320 kilometres from the Japanese vanguard.",
+   "positions": {
+    "jp5": {
+     "at": [
+      101.694,
+      3.152
+     ]
+    },
+    "britn": {
+     "at": [
+      101.94,
+      2.72
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp5",
+     "type": "advance",
+     "path": [
+      [
+       100.42,
+       6.267
+      ],
+      [
+       101.09,
+       4.599
+      ],
+      [
+       101.402,
+       3.827
+      ],
+      [
+       101.694,
+       3.152
+      ]
+     ]
+    },
+    {
+     "unit": "britn",
+     "type": "retreat",
+     "path": [
+      [
+       100.49,
+       5.65
+      ],
+      [
+       101.09,
+       4.599
+      ],
+      [
+       101.402,
+       3.827
+      ],
+      [
+       101.694,
+       3.152
+      ],
+      [
+       101.94,
+       2.72
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 1,
+    "end": {
+     "year": 1942,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     101.4,
+     4.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Arthur Percival",
+     "wikidata": "Q19175",
+     "role": "Malaya Command"
+    }
+   ],
+   "features": {
+    "jproute": {
+     "line": [
+      [
+       100.593,
+       7.197
+      ],
+      [
+       100.5353,
+       6.887
+      ],
+      [
+       100.4776,
+       6.577
+      ],
+      [
+       100.42,
+       6.267
+      ],
+      [
+       100.455,
+       5.9585
+      ],
+      [
+       100.49,
+       5.65
+      ],
+      [
+       100.6402,
+       5.3873
+      ],
+      [
+       100.7902,
+       5.1246
+      ],
+      [
+       100.9402,
+       4.8618
+      ],
+      [
+       101.09,
+       4.599
+      ],
+      [
+       101.1941,
+       4.3417
+      ],
+      [
+       101.2981,
+       4.0843
+      ],
+      [
+       101.402,
+       3.827
+      ],
+      [
+       101.4994,
+       3.602
+      ],
+      [
+       101.5967,
+       3.377
+      ],
+      [
+       101.694,
+       3.152
+      ]
+     ]
+    },
+    "slim": {
+     "active": true,
+     "state": "contested"
+    },
+    "kl": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "held": {
+     "area": [
+      [
+       101.7773,
+       2.9431
+      ],
+      [
+       101.6438,
+       2.9328
+      ],
+      [
+       101.501,
+       3.0362
+      ],
+      [
+       100.1357,
+       5.2979
+      ],
+      [
+       100.1094,
+       5.4667
+      ],
+      [
+       100.146,
+       5.5458
+      ],
+      [
+       100.2495,
+       5.6244
+      ],
+      [
+       102.159,
+       6.3357
+      ],
+      [
+       102.2836,
+       6.3452
+      ],
+      [
+       102.3612,
+       6.3135
+      ],
+      [
+       102.4431,
+       6.2197
+      ],
+      [
+       103.5265,
+       3.8914
+      ],
+      [
+       103.5438,
+       3.7575
+      ],
+      [
+       103.481,
+       3.6378
+      ],
+      [
+       103.4049,
+       3.588
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "muar",
+   "title": "Gemas and Muar",
+   "time": "14-22 January 1942",
+   "narrative": "In Johor the Japanese met the Australians for the first time. At Gemas on 14 January an ambush at the Gemencheh bridge cost the Japanese 5th Division heavy losses, though the bridge was repaired within six hours. Next day the fight shifted to the Muar River on the west coast, where Takuma Nishimura's Imperial Guards, landing from the sea, outflanked the half-trained 45th Indian Brigade and destroyed it. Two Australian battalions sent to help were cut off near Bakri, and the survivors under Charles Anderson fought a four-day withdrawal. The wounded left at Parit Sulong were killed. Muar cost the Allies an estimated 3,000 casualties.",
+   "positions": {
+    "aus8": {
+     "at": [
+      102.61,
+      2.58
+     ]
+    },
+    "jp5": {
+     "at": [
+      102.48,
+      2.66
+     ]
+    },
+    "jpguard": {
+     "at": [
+      102.567,
+      2.05
+     ]
+    },
+    "britn": {
+     "at": [
+      103.06,
+      2.01
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp5",
+     "type": "advance",
+     "path": [
+      [
+       101.694,
+       3.152
+      ],
+      [
+       101.94,
+       2.72
+      ],
+      [
+       102.48,
+       2.66
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jpguard",
+     "type": "advance",
+     "path": [
+      [
+       101.694,
+       3.152
+      ],
+      [
+       101.95,
+       2.55
+      ],
+      [
+       102.25,
+       2.22
+      ],
+      [
+       102.567,
+       2.05
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "britn",
+     "type": "retreat",
+     "path": [
+      [
+       101.94,
+       2.72
+      ],
+      [
+       102.61,
+       2.58
+      ],
+      [
+       103.06,
+       2.01
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 1,
+    "end": {
+     "year": 1942,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     102.7,
+     2.4
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Australia",
+     "wikidata": "Q408",
+     "role": "8th Division at Gemas and Muar",
+     "show": true
+    },
+    {
+     "name": "Gordon Bennett",
+     "wikidata": "Q1273653",
+     "role": "commander of the 8th Australian Division"
+    }
+   ],
+   "features": {
+    "jproute": {
+     "line": [
+      [
+       100.593,
+       7.197
+      ],
+      [
+       100.5353,
+       6.887
+      ],
+      [
+       100.4776,
+       6.577
+      ],
+      [
+       100.42,
+       6.267
+      ],
+      [
+       100.455,
+       5.9585
+      ],
+      [
+       100.49,
+       5.65
+      ],
+      [
+       100.6402,
+       5.3873
+      ],
+      [
+       100.7902,
+       5.1246
+      ],
+      [
+       100.9402,
+       4.8618
+      ],
+      [
+       101.09,
+       4.599
+      ],
+      [
+       101.1941,
+       4.3417
+      ],
+      [
+       101.2981,
+       4.0843
+      ],
+      [
+       101.402,
+       3.827
+      ],
+      [
+       101.4994,
+       3.602
+      ],
+      [
+       101.5967,
+       3.377
+      ],
+      [
+       101.694,
+       3.152
+      ],
+      [
+       101.817,
+       2.936
+      ],
+      [
+       101.94,
+       2.72
+      ],
+      [
+       102.275,
+       2.65
+      ],
+      [
+       102.61,
+       2.58
+      ]
+     ]
+    },
+    "muar": {
+     "active": true,
+     "state": "contested"
+    },
+    "gemas": {
+     "active": true,
+     "state": "contested"
+    },
+    "held": {
+     "area": [
+      [
+       103.504,
+       3.7185
+      ],
+      [
+       102.7074,
+       1.9105
+      ],
+      [
+       102.6112,
+       1.8571
+      ],
+      [
+       102.5013,
+       1.8634
+      ],
+      [
+       102.4374,
+       1.9005
+      ],
+      [
+       101.5387,
+       3.0291
+      ],
+      [
+       100.1589,
+       5.3118
+      ],
+      [
+       100.1358,
+       5.4604
+      ],
+      [
+       100.2243,
+       5.5822
+      ],
+      [
+       102.1685,
+       6.3104
+      ],
+      [
+       102.3136,
+       6.308
+      ],
+      [
+       102.3998,
+       6.2402
+      ],
+      [
+       103.5019,
+       3.8801
+      ],
+      [
+       103.5203,
+       3.7995
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "johor",
+   "title": "Withdrawal across the strait",
+   "time": "Late January 1942",
+   "narrative": "Late in January further landings at Endau on the east coast threatened the last defensive line in Johor, from Batu Pahat to Kluang and Mersing, and it was attacked along its whole length. On 27 January Percival won Wavell's permission to retreat to the island. The last organised forces crossed on 31 January, and engineers blew a gap about 21 metres wide in the causeway between Johor Bahru and Singapore. Fewer than two months after the first landings, the whole peninsula had been lost and the defenders were penned in the island fortress.",
+   "positions": {
+    "jp5": {
+     "at": [
+      103.765,
+      1.458
+     ]
+    },
+    "jpguard": {
+     "at": [
+      103.79,
+      1.51
+     ]
+    },
+    "britn": {
+     "at": [
+      103.82,
+      1.45
+     ]
+    },
+    "aus8": {
+     "at": [
+      103.709,
+      1.387
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp5",
+     "type": "advance",
+     "path": [
+      [
+       102.48,
+       2.66
+      ],
+      [
+       103.06,
+       2.01
+      ],
+      [
+       103.765,
+       1.458
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jpguard",
+     "type": "advance",
+     "path": [
+      [
+       102.567,
+       2.05
+      ],
+      [
+       102.935,
+       1.847
+      ],
+      [
+       103.79,
+       1.51
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "britn",
+     "type": "retreat",
+     "path": [
+      [
+       103.06,
+       2.01
+      ],
+      [
+       103.765,
+       1.458
+      ],
+      [
+       103.82,
+       1.45
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "aus8",
+     "type": "retreat",
+     "path": [
+      [
+       102.61,
+       2.58
+      ],
+      [
+       103.06,
+       2.01
+      ],
+      [
+       103.765,
+       1.458
+      ],
+      [
+       103.709,
+       1.387
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 1,
+    "end": {
+     "year": 1942,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     103.4,
+     2.0
+    ],
+    "zoom": 7.8
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Archibald Wavell",
+     "wikidata": "Q315540",
+     "role": "Allied supreme commander in the theatre"
+    }
+   ],
+   "features": {
+    "jproute": {
+     "line": [
+      [
+       100.593,
+       7.197
+      ],
+      [
+       100.5353,
+       6.887
+      ],
+      [
+       100.4776,
+       6.577
+      ],
+      [
+       100.42,
+       6.267
+      ],
+      [
+       100.455,
+       5.9585
+      ],
+      [
+       100.49,
+       5.65
+      ],
+      [
+       100.6402,
+       5.3873
+      ],
+      [
+       100.7902,
+       5.1246
+      ],
+      [
+       100.9402,
+       4.8618
+      ],
+      [
+       101.09,
+       4.599
+      ],
+      [
+       101.1941,
+       4.3417
+      ],
+      [
+       101.2981,
+       4.0843
+      ],
+      [
+       101.402,
+       3.827
+      ],
+      [
+       101.4994,
+       3.602
+      ],
+      [
+       101.5967,
+       3.377
+      ],
+      [
+       101.694,
+       3.152
+      ],
+      [
+       101.817,
+       2.936
+      ],
+      [
+       101.94,
+       2.72
+      ],
+      [
+       102.275,
+       2.65
+      ],
+      [
+       102.61,
+       2.58
+      ],
+      [
+       102.76,
+       2.39
+      ],
+      [
+       102.91,
+       2.2
+      ],
+      [
+       103.06,
+       2.01
+      ],
+      [
+       103.295,
+       1.826
+      ],
+      [
+       103.53,
+       1.642
+      ],
+      [
+       103.765,
+       1.458
+      ]
+     ]
+    },
+    "causeway": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "johorbahru": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "held": {
+     "area": [
+      [
+       103.8166,
+       2.6738
+      ],
+      [
+       103.9554,
+       1.4041
+      ],
+      [
+       103.8926,
+       1.3068
+      ],
+      [
+       103.786,
+       1.2613
+      ],
+      [
+       103.6722,
+       1.2833
+      ],
+      [
+       101.5442,
+       3.0225
+      ],
+      [
+       100.1589,
+       5.3118
+      ],
+      [
+       100.1358,
+       5.4604
+      ],
+      [
+       100.1936,
+       5.5588
+      ],
+      [
+       102.1685,
+       6.3104
+      ],
+      [
+       102.2781,
+       6.3188
+      ],
+      [
+       102.3755,
+       6.268
+      ],
+      [
+       103.5139,
+       3.8467
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bombardment",
+   "title": "The island braced",
+   "time": "3-8 February 1942",
+   "narrative": "From 3 February Japanese guns and aircraft hit the island, badly disrupting communications between units and their commanders. Yamashita planned the attack from the Sultan of Johor's palace and the state secretariat, sure the British would not shell the palace, and Gordon Bennett did refuse permission to fire on it. Percival had put the 8th Australian Division's two brigades in the north-west, in swamp and creek country, and the fresh but raw 18th Division in the north-east. He expected the landing in the north-east, and Japanese feints encouraged that belief. A final bombardment of some 88,000 shells along the strait cut telephone lines and isolated the Australian forward posts.",
+   "positions": {
+    "jp18": {
+     "at": [
+      103.68,
+      1.5
+     ]
+    },
+    "brit18": {
+     "at": [
+      103.87,
+      1.405
+     ]
+    }
+   },
+   "date": {
+    "year": 1942,
+    "month": 2,
+    "end": {
+     "year": 1942,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     103.78,
+     1.4
+    ],
+    "zoom": 10.4
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Straits Settlements",
+     "wikidata": "Q376178",
+     "role": "colony",
+     "show": true
+    },
+    {
+     "name": "Merton Beckwith-Smith",
+     "wikidata": "Q3544837",
+     "role": "commander of the 18th Division"
+    }
+   ],
+   "features": {
+    "held": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "crossing",
+   "title": "Crossing the Johor Strait",
+   "time": "8-9 February 1942",
+   "narrative": "Shortly before 20:30 on 8 February the first waves of the 5th and 18th Divisions crossed in barges and collapsible boats. About 13,000 men struck the thin 22nd Australian Brigade near the Buloh and Murai rivers, with a further 10,000 landing after first light. The defenders numbered about 3,000, spread over creeks and mangrove, with no reserve. The British searchlights had been damaged or were not switched on. By 01:00 the Japanese were established, and the Australians were pulled back toward Tengah airfield and Ama Keng. The beaches are placed here from the described river mouths.",
+   "positions": {
+    "jp5": {
+     "at": [
+      103.726,
+      1.444
+     ]
+    },
+    "jp18": {
+     "at": [
+      103.672,
+      1.41
+     ]
+    },
+    "aus8": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp5",
+     "type": "landing",
+     "path": [
+      [
+       103.765,
+       1.458
+      ],
+      [
+       103.726,
+       1.444
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jp18",
+     "type": "landing",
+     "path": [
+      [
+       103.68,
+       1.5
+      ],
+      [
+       103.672,
+       1.41
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 2,
+    "end": {
+     "year": 1942,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     103.76,
+     1.43
+    ],
+    "zoom": 11.1
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Australia",
+     "wikidata": "Q408",
+     "role": "22nd Brigade at the landing",
+     "show": true
+    },
+    {
+     "name": "Fall of Singapore",
+     "wikidata": "Q296754",
+     "role": "the battle"
+    }
+   ],
+   "features": {
+    "front": {
+     "active": true,
+     "area": [
+      [
+       103.7306,
+       1.3806
+      ],
+      [
+       103.7191,
+       1.3669
+      ],
+      [
+       103.7012,
+       1.3659
+      ],
+      [
+       103.6565,
+       1.3937
+      ],
+      [
+       103.6499,
+       1.4056
+      ],
+      [
+       103.6514,
+       1.4191
+      ],
+      [
+       103.6875,
+       1.4543
+      ],
+      [
+       103.7232,
+       1.4663
+      ],
+      [
+       103.7362,
+       1.464
+      ],
+      [
+       103.7457,
+       1.4549
+      ],
+      [
+       103.7484,
+       1.4419
+      ]
+     ]
+    },
+    "tengah": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "kranji",
+   "title": "Kranji and the Jurong line",
+   "time": "10-11 February 1942",
+   "narrative": "A gap near Kranji let the Imperial Guards land armour and guns unopposed. On 10 February the Jurong line collapsed through withdrawals made on misread orders. Churchill cabled Wavell that commanders should die with their troops. A hastily raised X Battalion of Australian replacements was camped near Bukit Timah when the Japanese struck in the early hours of 11 February, and two thirds were lost. That day the Japanese took Bukit Timah, with the garrison's main food and fuel depots. Yamashita, short of supplies, bluffed Percival with a call to end his resistance.",
+   "positions": {
+    "jpguard": {
+     "at": [
+      103.762,
+      1.425
+     ]
+    },
+    "jp18": {
+     "at": [
+      103.794,
+      1.328
+     ]
+    },
+    "jp5": {
+     "at": [
+      103.77,
+      1.38
+     ]
+    },
+    "aus8": {
+     "at": [
+      103.8,
+      1.36
+     ],
+     "state": "wavering"
+    },
+    "britn": {
+     "at": [
+      103.85,
+      1.39
+     ]
+    },
+    "brit18": {
+     "at": [
+      103.82,
+      1.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jpguard",
+     "type": "landing",
+     "path": [
+      [
+       103.79,
+       1.51
+      ],
+      [
+       103.765,
+       1.47
+      ],
+      [
+       103.762,
+       1.425
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jp18",
+     "type": "advance",
+     "path": [
+      [
+       103.672,
+       1.41
+      ],
+      [
+       103.709,
+       1.387
+      ],
+      [
+       103.794,
+       1.328
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jp5",
+     "type": "advance",
+     "path": [
+      [
+       103.726,
+       1.444
+      ],
+      [
+       103.77,
+       1.38
+      ]
+     ]
+    },
+    {
+     "unit": "aus8",
+     "type": "retreat",
+     "path": [
+      [
+       103.709,
+       1.387
+      ],
+      [
+       103.8,
+       1.36
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 2,
+    "end": {
+     "year": 1942,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     103.77,
+     1.37
+    ],
+    "zoom": 11.8
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Imperial Guard",
+     "wikidata": "Q707181",
+     "role": "landed at Kranji"
+    },
+    {
+     "name": "Winston Churchill",
+     "wikidata": "Q8016",
+     "role": "ordered a fight to the end"
+    }
+   ],
+   "features": {
+    "front": {
+     "area": [
+      [
+       103.8154,
+       1.335
+      ],
+      [
+       103.8158,
+       1.3223
+      ],
+      [
+       103.8092,
+       1.3115
+      ],
+      [
+       103.7978,
+       1.3058
+      ],
+      [
+       103.7852,
+       1.3073
+      ],
+      [
+       103.656,
+       1.3942
+      ],
+      [
+       103.6499,
+       1.406
+      ],
+      [
+       103.6515,
+       1.4192
+      ],
+      [
+       103.6875,
+       1.4543
+      ],
+      [
+       103.7233,
+       1.4663
+      ],
+      [
+       103.7365,
+       1.4639
+      ],
+      [
+       103.7725,
+       1.4449
+      ],
+      [
+       103.7816,
+       1.436
+      ]
+     ]
+    },
+    "bukittimah": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "tengah": {
+     "state": "captured",
+     "by": "japan"
+    }
+   }
+  },
+  {
+   "id": "perimeter",
+   "title": "The last perimeter",
+   "time": "12-14 February 1942",
+   "narrative": "On the night of 12 to 13 February the defenders drew a perimeter of about 45 kilometres around the city at the eastern end of the island. Water was failing, the reservoirs were threatened, petrol and ammunition were short, and air raids hit a crowded city with few shelters. On 14 February the Malay Regiment fought the last battle before the surrender at Bukit Candu, and Japanese troops entered Alexandra Hospital, where patients and staff were killed. The Japanese too were near the end of their supplies.",
+   "positions": {
+    "jpguard": {
+     "state": "hidden"
+    },
+    "brit18": {
+     "at": [
+      103.84,
+      1.34
+     ]
+    },
+    "jp18": {
+     "at": [
+      103.79,
+      1.28
+     ]
+    },
+    "jp5": {
+     "at": [
+      103.825,
+      1.362
+     ]
+    },
+    "britn": {
+     "at": [
+      103.85,
+      1.29
+     ]
+    },
+    "aus8": {
+     "at": [
+      103.814,
+      1.306
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jp18",
+     "type": "advance",
+     "path": [
+      [
+       103.794,
+       1.328
+      ],
+      [
+       103.78,
+       1.31
+      ],
+      [
+       103.79,
+       1.28
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jp5",
+     "type": "advance",
+     "path": [
+      [
+       103.77,
+       1.38
+      ],
+      [
+       103.825,
+       1.362
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "britn",
+     "type": "retreat",
+     "path": [
+      [
+       103.85,
+       1.39
+      ],
+      [
+       103.83,
+       1.38
+      ],
+      [
+       103.85,
+       1.29
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "aus8",
+     "type": "retreat",
+     "path": [
+      [
+       103.8,
+       1.36
+      ],
+      [
+       103.814,
+       1.306
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 2,
+    "end": {
+     "year": 1942,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     103.82,
+     1.32
+    ],
+    "zoom": 11.8
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Lewis Heath",
+     "wikidata": "Q2915988",
+     "role": "commander of III Indian Corps"
+    }
+   ],
+   "features": {
+    "front": {
+     "area": [
+      [
+       103.8003,
+       1.2713
+      ],
+      [
+       103.7931,
+       1.2669
+      ],
+      [
+       103.7847,
+       1.2676
+      ],
+      [
+       103.7107,
+       1.3003
+      ],
+      [
+       103.6598,
+       1.4042
+      ],
+      [
+       103.6587,
+       1.4123
+      ],
+      [
+       103.6625,
+       1.4196
+      ],
+      [
+       103.6698,
+       1.4233
+      ],
+      [
+       103.7622,
+       1.4385
+      ],
+      [
+       103.8592,
+       1.3999
+      ],
+      [
+       103.8622,
+       1.3958
+      ],
+      [
+       103.8634,
+       1.3885
+      ],
+      [
+       103.8568,
+       1.3385
+      ]
+     ]
+    },
+    "alexandra": {
+     "active": true,
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "surrender",
+   "title": "The surrender",
+   "time": "15 February 1942",
+   "narrative": "At 09:30 on 15 February Percival met his senior commanders at Fort Canning and offered two courses: counter-attack for the reservoirs and depots, or surrender. All agreed that no counter-attack was possible, though post-war analysis suggests it might have succeeded. A delegation went under a white flag, and Percival was summoned to the Ford Motor Factory, where he formally surrendered shortly after 17:15. Fighting stopped at 20:30. About 80,000 of the garrison became prisoners, on top of some 50,000 taken in Malaya. Churchill called it the worst disaster and largest capitulation in British history.",
+   "positions": {
+    "britn": {
+     "state": "captured",
+     "by": "japan"
+    },
+    "aus8": {
+     "state": "captured",
+     "by": "japan"
+    },
+    "brit18": {
+     "state": "captured",
+     "by": "japan"
+    }
+   },
+   "date": {
+    "year": 1942,
+    "month": 2,
+    "end": {
+     "year": 1942,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     103.82,
+     1.32
+    ],
+    "zoom": 11.8
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "victor",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "surrendered",
+     "show": true
+    },
+    {
+     "name": "Arthur Percival",
+     "wikidata": "Q19175",
+     "role": "surrendered the garrison"
+    },
+    {
+     "name": "Tomoyuki Yamashita",
+     "wikidata": "Q254004",
+     "role": "accepted the surrender"
+    }
+   ],
+   "features": {
+    "front": {
+     "active": false
+    },
+    "ford": {
+     "active": true,
+     "state": "held"
+    },
+    "singapore": {
+     "state": "captured",
+     "by": "japan"
+    }
+   }
+  },
+  {
+   "id": "sookching",
+   "title": "Occupation and Sook Ching",
+   "time": "18 February - 4 March 1942",
+   "narrative": "From 18 February the Japanese rounded up and screened Chinese men under arbitrary criteria. Those not cleared were killed in the Sook Ching, a purge carried out by Kempeitai and army detachments on Singapore's north-eastern beaches. Estimates of the civilian dead in the battle and the massacre run from 31,000 to 57,000, and for the whole campaign 20,000 to 83,000. Many prisoners were held at Changi, and thousands were shipped away as forced labour. Singapore stayed under Japanese rule until 1945, and Alan Warren writes that its fall shattered the British Empire's illusion of permanence.",
+   "date": {
+    "year": 1942,
+    "month": 2,
+    "end": {
+     "year": 1942,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     103.9,
+     1.34
+    ],
+    "zoom": 10.8
+   },
+   "entities": [
+    {
+     "name": "Sook Ching massacre",
+     "wikidata": "Q716144",
+     "role": "mass killing"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "occupier",
+     "show": true
+    },
+    {
+     "name": "Straits Settlements",
+     "wikidata": "Q376178",
+     "role": "occupied colony",
+     "show": true
+    }
+   ],
+   "features": {
+    "sook": {
+     "active": true,
+     "state": "peak"
+    }
+   }
+  }
+ ]
+}

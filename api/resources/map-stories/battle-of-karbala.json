@@ -1,0 +1,1301 @@
+{
+ "schema": 3,
+ "slug": "battle-of-karbala",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Karbala",
+  "wikidata": "Q626058"
+ },
+ "title": "Battle of Karbala",
+ "date_label": "10 October 680 (10 Muharram 61 AH)",
+ "year": 680,
+ "intro": "On 10 October 680, at Karbala in what is now southern Iraq, the forces of the Umayyad caliph Yazid I fought a small\n        army led by Husayn ibn Ali, a grandson of Muhammad. Husayn had refused to pledge allegiance to Yazid and had set out\n        from Mecca toward Kufa after its pro-Alid residents wrote inviting him to lead a revolt. Ubayd Allah ibn Ziyad, the new\n        governor of Kufa, had crushed the rising there before he arrived. A vanguard of about 1,000 stopped Husayn near\n        Qadisiyyah and forced him north to Karbala, where a further force of about 4,000 under Umar ibn Sa'd arrived.\n        Negotiations failed, water was denied to his camp, and the fighting on 10 October ended with the death of Husayn and\n        most of his family members and close companions. The battle gave the early pro-Alid party a distinct religious identity\n        and helped turn it into a separate sect.",
+ "outcome": "Umayyad victory: Husayn and most of his family members and close companions were killed; the surviving members of his family were taken captive.",
+ "uncertainty": "The numbers are disputed. Most accounts give Husayn thirty-two horsemen and forty foot soldiers; some\n        give forty-five horsemen and a hundred foot, or a few hundred men. Ibn Sa'd's army is given as 4,000, and as 30,000 in\n        Shi'a sources. Deaths are given as seventy or seventy-two on Husayn's side and eighty-eight on the Kufan side (the\n        infobox says 100 or more). From a brief official report to Yazid, Lammens concluded the fight was a massacre over in an\n        hour and the detailed accounts Iraqi fabrications; Vaglieri, Madelung and Wellhausen hold that it lasted from sunrise\n        to sunset and that the overall account is reliable. Most eyewitnesses were from Ibn Sa'd's army, and Wellhausen held\n        that most of them embellished their accounts in Husayn's favour. Madelung doubts the reported offers Husayn made in the night\n        talks; Abbas's death is told by al-Mufid, not al-Tabari or al-Baladhuri; Lammens suggests the story of Yazid poking\n        Husayn's mouth duplicates one about Ibn Ziyad. Wellhausen and Madelung hold Yazid rather than Ibn Ziyad responsible.\n        Historians differ on Husayn's motives: a premature political bid (Wellhausen, Lammens), religious conviction\n        (Vaglieri, Madelung) or a search for martyrdom (Jafri, Momen). The camp site, the Euphrates' course in 680, the water\n        road and every formation on the map are reconstructions.",
+ "sources": [
+  {
+   "title": "Battle of Karbala - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Karbala",
+   "kind": "web"
+  },
+  {
+   "title": "Al-Hurr ibn Yazid al-Tamimi - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Al-Hurr_ibn_Yazid_al-Tamimi",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "umayyad",
+   "name": "Umayyad forces",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Umayyad Caliphate",
+    "wikidata": "Q8575586"
+   },
+   "commanders": [
+    {
+     "name": "Ubayd Allah ibn Ziyad",
+     "wikidata": "Q2617539",
+     "role": "governor of Kufa"
+    },
+    {
+     "name": "Umar ibn Sa'd",
+     "wikidata": "Q618360",
+     "role": "field commander"
+    },
+    {
+     "name": "Shimr ibn Dhi al-Jawshan",
+     "wikidata": "Q4165720",
+     "role": "commander of the left wing"
+    }
+   ],
+   "strength": "4,000 (Shi'a sources: 30,000)",
+   "losses": "88 dead per the article (infobox: 100+)"
+  },
+  {
+   "id": "alid",
+   "name": "Husayn's party",
+   "color": "#15803d",
+   "polity": {
+    "name": "Alids",
+    "wikidata": "Q1263379"
+   },
+   "commanders": [
+    {
+     "name": "Husayn ibn Ali",
+     "wikidata": "Q112128",
+     "role": "leader"
+    },
+    {
+     "name": "Abbas ibn Ali",
+     "wikidata": "Q293538",
+     "role": "standard bearer"
+    },
+    {
+     "name": "Habib ibn Muzahir",
+     "wikidata": "Q4118309",
+     "role": "commander of the left flank"
+    },
+    {
+     "name": "Zuhayr ibn al-Qayn",
+     "wikidata": "Q5722046",
+     "role": "commander of the right flank"
+    }
+   ],
+   "strength": "72 to 145 (a few hundred in some sources)",
+   "losses": "70 or 72 killed"
+  }
+ ],
+ "units": [
+  {
+   "id": "h-camp",
+   "side": "alid",
+   "kind": "camp",
+   "label": "Husayn's camp and tents"
+  },
+  {
+   "id": "h-centre",
+   "side": "alid",
+   "kind": "infantry",
+   "label": "Husayn and companions"
+  },
+  {
+   "id": "h-right",
+   "side": "alid",
+   "kind": "cavalry",
+   "label": "Right flank (Zuhayr)"
+  },
+  {
+   "id": "h-left",
+   "side": "alid",
+   "kind": "infantry",
+   "label": "Left flank (Habib)"
+  },
+  {
+   "id": "h-abbas",
+   "side": "alid",
+   "kind": "standard",
+   "label": "Abbas, standard bearer"
+  },
+  {
+   "id": "h-husayn",
+   "side": "alid",
+   "kind": "commander",
+   "label": "Husayn ibn Ali"
+  },
+  {
+   "id": "h-water",
+   "side": "alid",
+   "kind": "infantry",
+   "label": "Abbas's water party",
+   "strength": "50"
+  },
+  {
+   "id": "hurr",
+   "side": "alid",
+   "kind": "commander",
+   "label": "Al-Hurr"
+  },
+  {
+   "id": "captives",
+   "side": "alid",
+   "kind": "group",
+   "label": "Captives and heads"
+  },
+  {
+   "id": "u-hurr",
+   "side": "umayyad",
+   "kind": "cavalry",
+   "label": "Al-Hurr's vanguard",
+   "strength": "c. 1,000"
+  },
+  {
+   "id": "u-centre",
+   "side": "umayyad",
+   "kind": "infantry",
+   "label": "Kufan centre (Ibn Sa'd)"
+  },
+  {
+   "id": "u-right",
+   "side": "umayyad",
+   "kind": "infantry",
+   "label": "Right wing (Amr)"
+  },
+  {
+   "id": "u-left",
+   "side": "umayyad",
+   "kind": "infantry",
+   "label": "Left wing (Shimr)"
+  },
+  {
+   "id": "u-ibnsaad",
+   "side": "umayyad",
+   "kind": "commander",
+   "label": "Umar ibn Sa'd"
+  },
+  {
+   "id": "u-shimr",
+   "side": "umayyad",
+   "kind": "commander",
+   "label": "Shimr"
+  },
+  {
+   "id": "u-amr",
+   "side": "umayyad",
+   "kind": "commander",
+   "label": "Amr ibn al-Hajjaj"
+  },
+  {
+   "id": "u-archers",
+   "side": "umayyad",
+   "kind": "archers",
+   "label": "Archers",
+   "strength": "500"
+  },
+  {
+   "id": "u-cav",
+   "side": "umayyad",
+   "kind": "heavy_cavalry",
+   "label": "Armoured cavalry"
+  },
+  {
+   "id": "u-river",
+   "side": "umayyad",
+   "kind": "light_cavalry",
+   "label": "Guard on the river road",
+   "strength": "500"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "shrine",
+   "kind": "building",
+   "label": "Imam Husayn Shrine (modern)",
+   "at": [
+    44.03322,
+    32.61629
+   ]
+  },
+  {
+   "id": "camp-area",
+   "kind": "camp",
+   "label": "Camp of Husayn (traditional site)",
+   "area": [
+    [
+     44.031832,
+     32.615481
+    ],
+    [
+     44.033647,
+     32.615481
+    ],
+    [
+     44.033647,
+     32.617099
+    ],
+    [
+     44.031832,
+     32.617099
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "ditch",
+   "kind": "wall",
+   "label": "Ditch filled with wood",
+   "line": [
+    [
+     44.031618,
+     32.615571
+    ],
+    [
+     44.031618,
+     32.617009
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "river-road",
+   "kind": "road",
+   "label": "Road to the Euphrates (direction)",
+   "line": [
+    [
+     44.034288,
+     32.61665
+    ],
+    [
+     44.042829,
+     32.61665
+    ],
+    [
+     44.065251,
+     32.618089
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "kufa-road",
+   "kind": "road",
+   "label": "Road toward Kufa (direction)",
+   "line": [
+    [
+     44.034288,
+     32.614941
+    ],
+    [
+     44.039626,
+     32.6028
+    ],
+    [
+     44.054574,
+     32.562331
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "arrival",
+   "title": "Husayn's party halts at Karbala",
+   "time": "2 October 680 (2 Muharram)",
+   "narrative": "Husayn left Mecca on 9 September with about fifty men and his family and took the northern desert road toward Kufa. South of Kufa his caravan was stopped by al-Hurr ibn Yazid al-Tamimi with a vanguard of about 1,000 men sent by Ibn Ziyad. Al-Hurr would not let him enter Kufa or turn back to Medina, and shadowed the caravan northward. On 2 October the party set up camp on the plain of Karbala, about 70 km north of Kufa. The position of the camp is a reconstruction from the traditional site.",
+   "positions": {
+    "h-camp": {
+     "at": [
+      44.032579,
+      32.61629
+     ],
+     "facing": 90,
+     "width": 140,
+     "depth": 40,
+     "conjectural": true
+    },
+    "h-centre": {
+     "at": [
+      44.03322,
+      32.61629
+     ],
+     "facing": 90,
+     "width": 40,
+     "depth": 10,
+     "conjectural": true
+    },
+    "u-hurr": {
+     "at": [
+      44.037704,
+      32.614671
+     ],
+     "facing": 270,
+     "width": 120,
+     "depth": 25,
+     "strength_n": 1000,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "ibn-saad",
+   "title": "Umar ibn Sa'd arrives",
+   "time": "3 October 680",
+   "narrative": "The next day another Kufan army of about 4,000 men arrived under Umar ibn Sa'd, governor of Ray, who had been sent to put down a local rebellion and was then recalled to deal with Husayn. By the article's account he was unwilling to fight, but gave way when Ibn Ziyad threatened to take his governorship away. Talks with Husayn followed, and Ibn Sa'd reported that Husayn was ready to go back. Shi'a sources say the Kufan army later grew to 30,000.",
+   "positions": {
+    "u-centre": {
+     "at": [
+      44.037704,
+      32.61629
+     ],
+     "facing": 270,
+     "width": 220,
+     "depth": 30,
+     "conjectural": true
+    },
+    "u-right": {
+     "at": [
+      44.037704,
+      32.618358
+     ],
+     "facing": 270,
+     "width": 200,
+     "depth": 30,
+     "conjectural": true
+    },
+    "u-left": {
+     "at": [
+      44.037704,
+      32.613322
+     ],
+     "facing": 270,
+     "width": 200,
+     "depth": 30,
+     "conjectural": true
+    },
+    "u-ibnsaad": {
+     "with": "u-centre"
+    }
+   }
+  },
+  {
+   "id": "water",
+   "title": "Water is cut off",
+   "time": "After 3 October 680",
+   "narrative": "Ibn Ziyad answered that Husayn must submit or be forced to, and that he and his companions should be kept from the Euphrates. Ibn Sa'd placed 500 horsemen on the road to the river. After three days without water, a group of fifty men under Husayn's half-brother Abbas reached the river and could fill only twenty water-skins. The direction of the river from the camp, and the course of the Euphrates in 680, are not fixed by the sources.",
+   "positions": {
+    "u-river": {
+     "at": [
+      44.042829,
+      32.61665
+     ],
+     "facing": 270,
+     "width": 100,
+     "depth": 20,
+     "strength_n": 500,
+     "conjectural": true
+    },
+    "h-water": {
+     "at": [
+      44.042295,
+      32.61602
+     ],
+     "facing": 90,
+     "width": 40,
+     "depth": 10,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "h-water",
+     "type": "advance",
+     "path": [
+      [
+       44.033647,
+       32.61629
+      ],
+      [
+       44.042295,
+       32.61602
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.043897,
+      32.617369
+     ],
+     "text": "Road to the river held by 500 horsemen",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "title": "Failed talks and the last night",
+   "time": "Up to the evening of 9 October 680",
+   "narrative": "Husayn and Ibn Sa'd met by night, but accounts differ on what Husayn offered; Madelung doubts the reports that he offered to submit to Yazid. Ibn Ziyad is reported to have accepted at first and then, persuaded by Shimr, sent him with orders to demand Husayn's allegiance once more and to attack if he refused, with command passing to Shimr if Ibn Sa'd would not carry out the attack. On the evening of 9 October the Kufans moved forward, and Abbas obtained a delay until morning. Husayn told his men they could leave under cover of night; few did. Tents were tied together and a ditch behind them was filled with wood.",
+   "positions": {
+    "h-water": {
+     "at": [
+      44.033647,
+      32.61629
+     ],
+     "state": "ready"
+    },
+    "u-centre": {
+     "at": [
+      44.036743,
+      32.61629
+     ]
+    },
+    "u-right": {
+     "at": [
+      44.036743,
+      32.618358
+     ]
+    },
+    "u-left": {
+     "at": [
+      44.036743,
+      32.613322
+     ]
+    },
+    "u-hurr": {
+     "at": [
+      44.036743,
+      32.614671
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-centre",
+     "type": "advance",
+     "path": [
+      [
+       44.037704,
+       32.61629
+      ],
+      [
+       44.036743,
+       32.61629
+      ]
+     ]
+    },
+    {
+     "unit": "u-right",
+     "type": "advance",
+     "path": [
+      [
+       44.037704,
+       32.618358
+      ],
+      [
+       44.036743,
+       32.618358
+      ]
+     ]
+    },
+    {
+     "unit": "u-left",
+     "type": "advance",
+     "path": [
+      [
+       44.037704,
+       32.613322
+      ],
+      [
+       44.036743,
+       32.613322
+      ]
+     ]
+    },
+    {
+     "unit": "u-hurr",
+     "type": "advance",
+     "path": [
+      [
+       44.037704,
+       32.614671
+      ],
+      [
+       44.036743,
+       32.614671
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.031618,
+      32.61629
+     ],
+     "text": "Ditch filled with wood",
+     "kind": "label",
+     "conjectural": true
+    }
+   ],
+   "light": "night"
+  },
+  {
+   "id": "deploy",
+   "title": "Battle positions on the morning of 10 October",
+   "time": "Morning, 10 October 680",
+   "narrative": "After the morning prayer both sides formed up. Husayn gave Zuhayr ibn al-Qayn the right flank, Habib ibn Muzahir the left, and his half-brother Abbas the standard. Most accounts give him thirty-two horsemen and forty foot soldiers; some sources report forty-five horsemen and a hundred foot soldiers, or a few hundred men in all. Ibn Sa'd had 4,000, or 30,000 in the Shi'a sources. The wood in the ditch behind the tents was set alight. The line positions are reconstructed.",
+   "positions": {
+    "h-water": {
+     "at": [
+      44.03322,
+      32.61629
+     ],
+     "state": "hidden"
+    },
+    "h-right": {
+     "at": [
+      44.03322,
+      32.61584
+     ],
+     "facing": 90,
+     "width": 40,
+     "depth": 10,
+     "label": "Right flank (Zuhayr)",
+     "conjectural": true
+    },
+    "h-left": {
+     "at": [
+      44.03322,
+      32.61674
+     ],
+     "facing": 90,
+     "width": 40,
+     "depth": 10,
+     "label": "Left flank (Habib)",
+     "conjectural": true
+    },
+    "h-abbas": {
+     "with": "h-centre"
+    },
+    "h-husayn": {
+     "with": "h-centre"
+    },
+    "u-centre": {
+     "at": [
+      44.036423,
+      32.61629
+     ]
+    },
+    "u-right": {
+     "at": [
+      44.036423,
+      32.618358
+     ]
+    },
+    "u-left": {
+     "at": [
+      44.036423,
+      32.613322
+     ]
+    },
+    "u-hurr": {
+     "at": [
+      44.036423,
+      32.614671
+     ]
+    },
+    "u-archers": {
+     "at": [
+      44.036957,
+      32.61629
+     ],
+     "facing": 270,
+     "width": 100,
+     "depth": 10,
+     "strength_n": 500,
+     "conjectural": true
+    },
+    "u-cav": {
+     "at": [
+      44.037277,
+      32.617459
+     ],
+     "facing": 270,
+     "width": 150,
+     "depth": 20,
+     "conjectural": true
+    },
+    "u-shimr": {
+     "with": "u-left"
+    },
+    "u-amr": {
+     "with": "u-right"
+    }
+   },
+   "light": "dawn"
+  },
+  {
+   "id": "defection",
+   "title": "Husayn's speech and al-Hurr's defection",
+   "time": "Morning, 10 October",
+   "narrative": "Husayn addressed the Kufans, recalling that he was Muhammad's grandson and reproaching those who had invited and then abandoned him. He asked to be allowed to leave and was told he must first submit to Yazid, which he refused. His speech moved al-Hurr ibn Yazid al-Tamimi, who had intercepted him near Qadisiyyah, to cross to his side. Zuhayr ibn al-Qayn then tried in vain to dissuade Ibn Sa'd's soldiers from killing Husayn.",
+   "positions": {
+    "hurr": {
+     "at": [
+      44.033487,
+      32.615436
+     ],
+     "label": "Al-Hurr",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "hurr",
+     "type": "advance",
+     "path": [
+      [
+       44.036423,
+       32.615031
+      ],
+      [
+       44.033487,
+       32.615436
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arrows",
+   "title": "Arrow volleys and duels",
+   "time": "Morning, 10 October",
+   "narrative": "Ibn Sa'd's army shot several volleys of arrows, which were followed by duels in which several of Husayn's companions were killed. Al-Hurr is reported to have killed two men in single combat and to have been one of the first on Husayn's side to fall. The line of the Kufan advance and the length of the exchange are not stated in the sources; the positions on the map are a reconstruction.",
+   "positions": {
+    "u-centre": {
+     "at": [
+      44.035142,
+      32.61629
+     ]
+    },
+    "hurr": {
+     "state": "killed"
+    },
+    "u-right": {
+     "at": [
+      44.035142,
+      32.618358
+     ]
+    },
+    "u-left": {
+     "at": [
+      44.035142,
+      32.613322
+     ]
+    },
+    "u-hurr": {
+     "at": [
+      44.035889,
+      32.614671
+     ]
+    },
+    "u-cav": {
+     "at": [
+      44.035996,
+      32.617459
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-centre",
+     "type": "advance",
+     "path": [
+      [
+       44.036423,
+       32.61629
+      ],
+      [
+       44.035142,
+       32.61629
+      ]
+     ]
+    },
+    {
+     "unit": "u-centre",
+     "type": "fire",
+     "path": [
+      [
+       44.035142,
+       32.61629
+      ],
+      [
+       44.033487,
+       32.61629
+      ]
+     ],
+     "label": "volleys"
+    },
+    {
+     "unit": "u-right",
+     "type": "advance",
+     "path": [
+      [
+       44.036423,
+       32.618358
+      ],
+      [
+       44.035142,
+       32.618358
+      ]
+     ]
+    },
+    {
+     "unit": "u-left",
+     "type": "advance",
+     "path": [
+      [
+       44.036423,
+       32.613322
+      ],
+      [
+       44.035142,
+       32.613322
+      ]
+     ]
+    },
+    {
+     "unit": "u-hurr",
+     "type": "advance",
+     "path": [
+      [
+       44.036423,
+       32.614671
+      ],
+      [
+       44.035889,
+       32.614671
+      ]
+     ]
+    },
+    {
+     "unit": "u-cav",
+     "type": "advance",
+     "path": [
+      [
+       44.037277,
+       32.617459
+      ],
+      [
+       44.035996,
+       32.617459
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.034074,
+      32.61665
+     ],
+     "text": "Duels between the lines",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "wings",
+   "title": "The two Kufan wings are repulsed",
+   "time": "Morning, 10 October",
+   "narrative": "The Kufan right wing under Amr ibn al-Hajjaj attacked Husayn's force and was repulsed. After a pause with more arrow fire, Shimr, who led the Umayyad left, attacked as well, and after losses on both sides he too was driven back. The size of these actions is not recorded; the small body of Husayn's men held its ground.",
+   "positions": {
+    "u-right": {
+     "at": [
+      44.033967,
+      32.617459
+     ],
+     "facing": 250,
+     "width": 120,
+     "depth": 25,
+     "state": "engaged"
+    },
+    "h-left": {
+     "state": "engaged"
+    },
+    "u-left": {
+     "at": [
+      44.033967,
+      32.614941
+     ],
+     "facing": 290,
+     "width": 120,
+     "depth": 25,
+     "state": "engaged"
+    },
+    "h-right": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-right",
+     "type": "attack",
+     "path": [
+      [
+       44.035142,
+       32.618358
+      ],
+      [
+       44.033967,
+       32.617459
+      ]
+     ]
+    },
+    {
+     "unit": "u-left",
+     "type": "attack",
+     "path": [
+      [
+       44.035142,
+       32.613322
+      ],
+      [
+       44.033967,
+       32.614941
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.033861,
+      32.61629
+     ],
+     "text": "Both attacks repulsed",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "cavalry",
+   "title": "Cavalry attacks and the fight on foot",
+   "time": "Before noon, 10 October",
+   "narrative": "Cavalry attacks followed. Husayn's horsemen resisted hard, and Ibn Sa'd sent in armoured cavalry together with five hundred archers. After their horses were hit by arrows, Husayn's cavalrymen dismounted and fought on foot.",
+   "positions": {
+    "u-right": {
+     "at": [
+      44.035355,
+      32.617459
+     ],
+     "state": "ready"
+    },
+    "u-left": {
+     "at": [
+      44.035355,
+      32.614941
+     ],
+     "state": "ready"
+    },
+    "u-cav": {
+     "at": [
+      44.033861,
+      32.61683
+     ],
+     "width": 100,
+     "state": "engaged"
+    },
+    "u-archers": {
+     "at": [
+      44.034501,
+      32.61629
+     ],
+     "state": "engaged"
+    },
+    "h-centre": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-right",
+     "type": "retreat",
+     "path": [
+      [
+       44.033967,
+       32.617459
+      ],
+      [
+       44.035355,
+       32.617459
+      ]
+     ]
+    },
+    {
+     "unit": "u-left",
+     "type": "retreat",
+     "path": [
+      [
+       44.033967,
+       32.614941
+      ],
+      [
+       44.035355,
+       32.614941
+      ]
+     ]
+    },
+    {
+     "unit": "u-cav",
+     "type": "charge",
+     "path": [
+      [
+       44.035996,
+       32.617459
+      ],
+      [
+       44.033861,
+       32.61683
+      ]
+     ]
+    },
+    {
+     "unit": "u-archers",
+     "type": "advance",
+     "path": [
+      [
+       44.036957,
+       32.61629
+      ],
+      [
+       44.034501,
+       32.61629
+      ]
+     ]
+    },
+    {
+     "unit": "u-archers",
+     "type": "fire",
+     "path": [
+      [
+       44.034501,
+       32.61629
+      ],
+      [
+       44.033273,
+       32.615885
+      ]
+     ],
+     "label": "arrows"
+    }
+   ]
+  },
+  {
+   "id": "tents",
+   "title": "The tents are burned and Husayn's companions are surrounded",
+   "time": "Around noon, 10 October",
+   "narrative": "The Kufans could come at Husayn's force only from the front, so Ibn Sa'd had every tent burned except the one Husayn and his family used. By the article's account the plan backfired, because the flames held up the Umayyad advance for a time. After the noon prayer Husayn's companions were surrounded and almost all were killed. His relatives, who had not yet fought, then went in: his son Ali al-Akbar, his half-brothers including Abbas, and sons of Aqil, Ja'far and Hasan were killed.",
+   "positions": {
+    "h-camp": {
+     "state": "burning"
+    },
+    "u-centre": {
+     "at": [
+      44.034181,
+      32.61629
+     ],
+     "state": "engaged"
+    },
+    "u-right": {
+     "at": [
+      44.034074,
+      32.617639
+     ],
+     "state": "engaged"
+    },
+    "u-left": {
+     "at": [
+      44.034074,
+      32.614941
+     ],
+     "state": "engaged"
+    },
+    "u-hurr": {
+     "at": [
+      44.034501,
+      32.615211
+     ],
+     "facing": 290,
+     "state": "engaged"
+    },
+    "h-left": {
+     "state": "wavering"
+    },
+    "h-right": {
+     "state": "wavering"
+    },
+    "h-abbas": {
+     "state": "killed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-centre",
+     "type": "advance",
+     "path": [
+      [
+       44.035142,
+       32.61629
+      ],
+      [
+       44.034181,
+       32.61629
+      ]
+     ]
+    },
+    {
+     "unit": "u-right",
+     "type": "attack",
+     "path": [
+      [
+       44.035355,
+       32.617459
+      ],
+      [
+       44.034074,
+       32.617639
+      ]
+     ]
+    },
+    {
+     "unit": "u-left",
+     "type": "attack",
+     "path": [
+      [
+       44.035355,
+       32.614941
+      ],
+      [
+       44.034074,
+       32.614941
+      ]
+     ]
+    },
+    {
+     "unit": "u-hurr",
+     "type": "advance",
+     "path": [
+      [
+       44.035889,
+       32.614671
+      ],
+      [
+       44.034501,
+       32.615211
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.032579,
+      32.61629
+     ],
+     "text": "Tents set on fire",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "husayn",
+   "title": "The death of Husayn",
+   "time": "Afternoon, 10 October",
+   "narrative": "The Umayyad soldiers hesitated to attack Husayn directly, but as he went toward the river to drink an arrow struck him in the mouth. Shimr advanced with foot soldiers and urged the hesitant men on; Husayn was wounded on the hand and shoulder, fell, and was stabbed and decapitated by Sinan ibn Anas. Al-Tabari and al-Baladhuri give no account of Abbas's death; al-Mufid says he went to the river with Husayn, became separated, and was surrounded and killed. Seventy or seventy-two died on Husayn's side and eighty-eight in Ibn Sa'd's army.",
+   "positions": {
+    "h-centre": {
+     "at": [
+      44.033006,
+      32.61629
+     ],
+     "state": "destroyed"
+    },
+    "h-left": {
+     "state": "destroyed"
+    },
+    "h-right": {
+     "state": "destroyed"
+    },
+    "h-husayn": {
+     "state": "killed"
+    },
+    "u-centre": {
+     "at": [
+      44.033434,
+      32.61629
+     ]
+    },
+    "u-shimr": {
+     "at": [
+      44.03322,
+      32.61611
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "u-centre",
+     "type": "advance",
+     "path": [
+      [
+       44.034181,
+       32.61629
+      ],
+      [
+       44.033434,
+       32.61629
+      ]
+     ]
+    },
+    {
+     "unit": "u-shimr",
+     "type": "advance",
+     "path": [
+      [
+       44.034074,
+       32.614941
+      ],
+      [
+       44.03322,
+       32.61611
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.033167,
+      32.61629
+     ],
+     "text": "Husayn killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "Captives sent to Kufa and Damascus",
+   "time": "After the battle, 680",
+   "narrative": "After the battle Husayn's possessions were taken, his body was trampled by horses as Ibn Ziyad had ordered, and the bodies of his companions were decapitated. Ibn Sa'd buried his own dead and left. Members of the Banu Asad of Ghadiriya buried the headless bodies of Husayn's companions. The women and Ali Zayn al-Abidin, Husayn's surviving son, were taken to Ibn Ziyad in Kufa with the heads and then on to Yazid in Damascus.",
+   "positions": {
+    "captives": {
+     "at": [
+      44.052439,
+      32.578519
+     ],
+     "label": "Captives and heads",
+     "conjectural": true,
+     "state": "captured",
+     "by": "umayyad"
+    },
+    "u-centre": {
+     "at": [
+      44.036423,
+      32.61629
+     ],
+     "state": "ready",
+     "facing": 90
+    },
+    "u-right": {
+     "at": [
+      44.036423,
+      32.618988
+     ],
+     "state": "ready"
+    },
+    "u-left": {
+     "at": [
+      44.036423,
+      32.613592
+     ],
+     "state": "ready"
+    },
+    "u-hurr": {
+     "at": [
+      44.036423,
+      32.611973
+     ],
+     "state": "ready"
+    },
+    "u-cav": {
+     "at": [
+      44.036423,
+      32.617819
+     ],
+     "state": "ready"
+    },
+    "u-archers": {
+     "at": [
+      44.037704,
+      32.61629
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "captives",
+     "type": "march",
+     "path": [
+      [
+       44.032579,
+       32.61629
+      ],
+      [
+       44.036423,
+       32.6028
+      ],
+      [
+       44.052439,
+       32.578519
+      ]
+     ]
+    },
+    {
+     "unit": "u-centre",
+     "type": "retreat",
+     "path": [
+      [
+       44.033434,
+       32.61629
+      ],
+      [
+       44.036423,
+       32.61629
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.052439,
+      32.580317
+     ],
+     "text": "Toward Kufa, then Damascus",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  }
+ ]
+}

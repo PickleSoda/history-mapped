@@ -1,0 +1,4545 @@
+{
+ "schema": 3,
+ "slug": "aurignacian",
+ "kind": "diffusion",
+ "entity": {
+  "name": "Aurignacian",
+  "wikidata": "Q221901"
+ },
+ "title": "The Aurignacian spreads across Europe, about 41,000-24,000 BCE",
+ "date_label": "c. 41,000-24,000 BCE",
+ "year": -41500,
+ "period": {
+  "start": {
+   "year": -41500
+  },
+  "end": {
+   "year": -24000
+  }
+ },
+ "camera": {
+  "center": [
+   15.0,
+   45.0
+  ],
+  "zoom": 3.6
+ },
+ "intro": "The Aurignacian is an Upper Palaeolithic stone, bone and art tradition, tied to the first modern humans in Europe. The sources read here date it to about 43,000 to 26,000 years ago, which is roughly 41,000 to 24,000 BCE after a conversion of 1950 minus the age and rounding to 500. Its roots lie in the first Upper Palaeolithic industries of the Levant, and the story follows a possible path through Anatolia, the Balkans and the Danube to the Swabian Jura, the French south-west and the Cantabrian coast, with a branch to Belgium. Every route and area here is reconstructed. It was the first European culture of modern humans, and a prelude to the Gravettian.",
+ "outcome": "In most areas the Aurignacian faded into the Gravettian about 26,000 years ago, though an Epi-Aurignacian lasted in Ukraine until about 17,000 years ago. Its people were ancestors of the later Gravettian groups and closely related to the Solutreans and Magdalenians.",
+ "uncertainty": "All routes and spread areas (Levant to the Balkans, the Danube corridor, the Rhine branch, the Pyrenees and Cantabria, and the eastern fringe) are reconstructed and conjectural, drawn between dated sites. No dated site in the sources fixes when the culture reached the Danube, Iberia or Belgium; those step dates are placed within the source's stage ranges. The conversion of ages to years is rounded. The order of Levantine and European Aurignacian is unsettled, and the maker, even the existence, of the Châtelperronian is debated. Approximate points: Bacho Kiro, Goyet, Chauvet, central Ukraine, and the Iberian coast. The Venus of Hohle Fels is assigned either to the Aurignacian or to the Proto-Gravettian. Population numbers are model estimates.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Presumed route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#d97706",
+   "label": "Area reached (reconstructed)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Aurignacian — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aurignacian",
+   "kind": "web"
+  },
+  {
+   "title": "Ahmarian — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ahmarian",
+   "kind": "web"
+  },
+  {
+   "title": "Ksar Akil — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ksar_Akil",
+   "kind": "web"
+  },
+  {
+   "title": "Vogelherd Cave — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vogelherd_Cave",
+   "kind": "web"
+  },
+  {
+   "title": "Châtelperronian — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Châtelperronian",
+   "kind": "web"
+  },
+  {
+   "title": "Prehistoric Sites and Decorated Caves of the Vézère Valley — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Prehistoric_Sites_and_Decorated_Caves_of_the_Vézère_Valley",
+   "kind": "web"
+  },
+  {
+   "title": "Potok Cave — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Potok_Cave",
+   "kind": "web"
+  },
+  {
+   "title": "Dolní Věstonice (archaeological site) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dolní_Věstonice_(archaeological_site)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "Aurignacian carriers",
+   "color": "#b45309"
+  }
+ ],
+ "units": [
+  {
+   "id": "glev",
+   "side": "a",
+   "kind": "group",
+   "label": "Aurignacian bands"
+  },
+  {
+   "id": "gnw",
+   "side": "a",
+   "kind": "group",
+   "label": "Rhine branch"
+  }
+ ],
+ "features": [
+  {
+   "id": "ksar",
+   "kind": "site",
+   "label": "Ksar Akil",
+   "at": [
+    35.6,
+    33.917
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ksar Akil",
+    "wikidata": "Q3817236"
+   }
+  },
+  {
+   "id": "levaur",
+   "kind": "site",
+   "label": "Levantine Aurignacian",
+   "at": [
+    36.318,
+    33.097
+   ],
+   "active": false,
+   "entity": {
+    "name": "Levantine Aurignacian",
+    "wikidata": "Q4771138"
+   }
+  },
+  {
+   "id": "oase",
+   "kind": "site",
+   "label": "Peștera cu Oase",
+   "at": [
+    21.833,
+    45.017
+   ],
+   "active": false,
+   "entity": {
+    "name": "Peștera cu Oase",
+    "wikidata": "Q946978"
+   }
+  },
+  {
+   "id": "hohle",
+   "kind": "site",
+   "label": "Hohle Fels",
+   "at": [
+    9.756,
+    48.379
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hohle Fels",
+    "wikidata": "Q875927"
+   }
+  },
+  {
+   "id": "vogel",
+   "kind": "site",
+   "label": "Vogelherd",
+   "at": [
+    10.194,
+    48.556
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vogelherd cave",
+    "wikidata": "Q2529989"
+   }
+  },
+  {
+   "id": "vezere",
+   "kind": "site",
+   "label": "Vézère valley",
+   "at": [
+    1.17,
+    45.058
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vézère Valley",
+    "wikidata": "Q463159"
+   }
+  },
+  {
+   "id": "aurignac",
+   "kind": "site",
+   "label": "Aurignac",
+   "at": [
+    0.865,
+    43.2225
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cave of Aurignac",
+    "wikidata": "Q3117113"
+   }
+  },
+  {
+   "id": "potok",
+   "kind": "site",
+   "label": "Potok Cave",
+   "at": [
+    14.669,
+    46.449
+   ],
+   "active": false,
+   "entity": {
+    "name": "Potok Cave",
+    "wikidata": "Q4863757"
+   }
+  },
+  {
+   "id": "chauvet",
+   "kind": "site",
+   "label": "Chauvet Cave (approx.)",
+   "at": [
+    4.415,
+    44.39
+   ],
+   "entity": {
+    "name": "Chauvet Cave (approx.)"
+   },
+   "active": false
+  },
+  {
+   "id": "mladec",
+   "kind": "site",
+   "label": "Mladeč Caves",
+   "at": [
+    17.0167,
+    49.7064
+   ],
+   "entity": {
+    "name": "Mladeč Caves",
+    "wikidata": "Q11087651"
+   },
+   "active": false
+  },
+  {
+   "id": "goyet",
+   "kind": "site",
+   "label": "Goyet (approx.)",
+   "at": [
+    5.0,
+    50.43
+   ],
+   "entity": {
+    "name": "Goyet (approx.)"
+   },
+   "active": false
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Presumed path of the Aurignacian carriers",
+   "line": [
+    [
+     35.6,
+     33.917
+    ],
+    [
+     35.7993,
+     34.2087
+    ],
+    [
+     36.0,
+     34.5
+    ],
+    [
+     36.0662,
+     34.7667
+    ],
+    [
+     36.1329,
+     35.0334
+    ],
+    [
+     36.2,
+     35.3
+    ],
+    [
+     36.299,
+     35.5751
+    ],
+    [
+     36.3986,
+     35.8502
+    ],
+    [
+     36.499,
+     36.1251
+    ],
+    [
+     36.6,
+     36.4
+    ],
+    [
+     36.6,
+     36.75
+    ],
+    [
+     36.6,
+     37.1
+    ],
+    [
+     36.2408,
+     37.1422
+    ],
+    [
+     35.8811,
+     37.1833
+    ],
+    [
+     35.5211,
+     37.2233
+    ],
+    [
+     35.1608,
+     37.2622
+    ],
+    [
+     34.8,
+     37.3
+    ],
+    [
+     34.476,
+     37.4741
+    ],
+    [
+     34.1505,
+     37.6474
+    ],
+    [
+     33.8235,
+     37.8198
+    ],
+    [
+     33.4949,
+     37.9912
+    ],
+    [
+     33.1648,
+     38.1617
+    ],
+    [
+     32.8332,
+     38.3313
+    ],
+    [
+     32.5,
+     38.5
+    ],
+    [
+     32.2352,
+     38.7876
+    ],
+    [
+     31.9682,
+     39.0746
+    ],
+    [
+     31.6991,
+     39.3609
+    ],
+    [
+     31.4277,
+     39.6467
+    ],
+    [
+     31.1541,
+     39.9318
+    ],
+    [
+     30.8782,
+     40.2162
+    ],
+    [
+     30.6,
+     40.5
+    ],
+    [
+     30.5003,
+     40.675
+    ],
+    [
+     30.4,
+     40.85
+    ],
+    [
+     30.1502,
+     40.9003
+    ],
+    [
+     29.9,
+     40.95
+    ],
+    [
+     29.4753,
+     41.0008
+    ],
+    [
+     29.05,
+     41.05
+    ],
+    [
+     28.7009,
+     41.1344
+    ],
+    [
+     28.3509,
+     41.2177
+    ],
+    [
+     28.0,
+     41.3
+    ],
+    [
+     27.7031,
+     41.5262
+    ],
+    [
+     27.4042,
+     41.7516
+    ],
+    [
+     27.1032,
+     41.9762
+    ],
+    [
+     26.8,
+     42.2
+    ],
+    [
+     26.4606,
+     42.389
+    ],
+    [
+     26.1191,
+     42.577
+    ],
+    [
+     25.7756,
+     42.764
+    ],
+    [
+     25.43,
+     42.95
+    ],
+    [
+     25.1139,
+     43.1606
+    ],
+    [
+     24.7955,
+     43.3703
+    ],
+    [
+     24.475,
+     43.5791
+    ],
+    [
+     24.1523,
+     43.787
+    ],
+    [
+     23.8273,
+     43.9939
+    ],
+    [
+     23.5,
+     44.2
+    ],
+    [
+     23.1703,
+     44.3653
+    ],
+    [
+     22.8388,
+     44.5297
+    ],
+    [
+     22.5054,
+     44.6931
+    ],
+    [
+     22.1702,
+     44.8556
+    ],
+    [
+     21.833,
+     45.017
+    ],
+    [
+     21.4898,
+     45.2686
+    ],
+    [
+     21.1436,
+     45.5192
+    ],
+    [
+     20.7943,
+     45.7688
+    ],
+    [
+     20.4419,
+     46.0172
+    ],
+    [
+     20.0863,
+     46.2646
+    ],
+    [
+     19.7275,
+     46.5109
+    ],
+    [
+     19.3654,
+     46.756
+    ],
+    [
+     19.0,
+     47.0
+    ],
+    [
+     18.5913,
+     47.2037
+    ],
+    [
+     18.1794,
+     47.406
+    ],
+    [
+     17.7643,
+     47.6068
+    ],
+    [
+     17.3461,
+     47.8061
+    ],
+    [
+     16.9247,
+     48.0038
+    ],
+    [
+     16.5,
+     48.2
+    ],
+    [
+     16.5745,
+     48.5415
+    ],
+    [
+     16.65,
+     48.883
+    ],
+    [
+     16.1869,
+     48.779
+    ],
+    [
+     15.7257,
+     48.6731
+    ],
+    [
+     15.2664,
+     48.5654
+    ],
+    [
+     14.8091,
+     48.4559
+    ],
+    [
+     14.3538,
+     48.3446
+    ],
+    [
+     13.9005,
+     48.2315
+    ],
+    [
+     13.4493,
+     48.1166
+    ],
+    [
+     13.0,
+     48.0
+    ],
+    [
+     12.5396,
+     48.0597
+    ],
+    [
+     12.0781,
+     48.1176
+    ],
+    [
+     11.6156,
+     48.1736
+    ],
+    [
+     11.1521,
+     48.2278
+    ],
+    [
+     10.6877,
+     48.28
+    ],
+    [
+     10.2223,
+     48.3305
+    ],
+    [
+     9.756,
+     48.379
+    ],
+    [
+     9.288,
+     48.3305
+    ],
+    [
+     8.8209,
+     48.2801
+    ],
+    [
+     8.3547,
+     48.2278
+    ],
+    [
+     7.8895,
+     48.1737
+    ],
+    [
+     7.4253,
+     48.1176
+    ],
+    [
+     6.9621,
+     48.0598
+    ],
+    [
+     6.5,
+     48.0
+    ],
+    [
+     6.0516,
+     47.8184
+    ],
+    [
+     5.6063,
+     47.6351
+    ],
+    [
+     5.1642,
+     47.45
+    ],
+    [
+     4.7252,
+     47.2633
+    ],
+    [
+     4.2893,
+     47.0749
+    ],
+    [
+     3.8565,
+     46.8849
+    ],
+    [
+     3.4267,
+     46.6932
+    ],
+    [
+     3.0,
+     46.5
+    ],
+    [
+     2.6884,
+     46.2617
+    ],
+    [
+     2.3794,
+     46.0226
+    ],
+    [
+     2.0732,
+     45.7827
+    ],
+    [
+     1.7695,
+     45.5419
+    ],
+    [
+     1.4685,
+     45.3003
+    ],
+    [
+     1.17,
+     45.058
+    ],
+    [
+     1.1178,
+     44.7521
+    ],
+    [
+     1.0662,
+     44.4463
+    ],
+    [
+     1.0151,
+     44.1404
+    ],
+    [
+     0.9646,
+     43.8344
+    ],
+    [
+     0.9145,
+     43.5285
+    ],
+    [
+     0.865,
+     43.2225
+    ],
+    [
+     0.3919,
+     43.2219
+    ],
+    [
+     -0.0812,
+     43.2193
+    ],
+    [
+     -0.5542,
+     43.2148
+    ],
+    [
+     -1.0272,
+     43.2084
+    ],
+    [
+     -1.5,
+     43.2
+    ],
+    [
+     -1.9161,
+     43.2204
+    ],
+    [
+     -2.3324,
+     43.2394
+    ],
+    [
+     -2.749,
+     43.2568
+    ],
+    [
+     -3.1658,
+     43.2727
+    ],
+    [
+     -3.5828,
+     43.2871
+    ],
+    [
+     -4.0,
+     43.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "branch",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Rhine branch (inferred)",
+   "line": [
+    [
+     9.756,
+     48.379
+    ],
+    [
+     9.4463,
+     48.6105
+    ],
+    [
+     9.1338,
+     48.8412
+    ],
+    [
+     8.8184,
+     49.071
+    ],
+    [
+     8.5,
+     49.3
+    ],
+    [
+     8.4007,
+     49.625
+    ],
+    [
+     8.3,
+     49.95
+    ],
+    [
+     7.9,
+     49.97
+    ],
+    [
+     7.7506,
+     50.1651
+    ],
+    [
+     7.6,
+     50.36
+    ],
+    [
+     7.351,
+     50.5453
+    ],
+    [
+     7.1,
+     50.73
+    ],
+    [
+     6.5501,
+     50.7413
+    ],
+    [
+     6.0,
+     50.75
+    ],
+    [
+     5.6,
+     50.6
+    ],
+    [
+     5.2995,
+     50.5154
+    ],
+    [
+     5.0,
+     50.43
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "levcore",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Levantine core",
+   "area": [
+    [
+     1.0899,
+     0.0
+    ],
+    [
+     1.0636,
+     -0.0636
+    ],
+    [
+     1.0,
+     -0.0899
+    ],
+    [
+     0.0,
+     -0.0899
+    ],
+    [
+     -0.0636,
+     -0.0636
+    ],
+    [
+     -0.0899,
+     -0.0
+    ],
+    [
+     -0.0636,
+     0.0636
+    ],
+    [
+     0.9364,
+     1.0636
+    ],
+    [
+     1.0,
+     1.0899
+    ],
+    [
+     1.0636,
+     1.0636
+    ],
+    [
+     1.0899,
+     1.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  },
+  {
+   "id": "balkan",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Balkan and lower Danube",
+   "area": [
+    [
+     1.0899,
+     0.0
+    ],
+    [
+     1.0636,
+     -0.0636
+    ],
+    [
+     1.0,
+     -0.0899
+    ],
+    [
+     0.0,
+     -0.0899
+    ],
+    [
+     -0.0636,
+     -0.0636
+    ],
+    [
+     -0.0899,
+     -0.0
+    ],
+    [
+     -0.0636,
+     0.0636
+    ],
+    [
+     0.9364,
+     1.0636
+    ],
+    [
+     1.0,
+     1.0899
+    ],
+    [
+     1.0636,
+     1.0636
+    ],
+    [
+     1.0899,
+     1.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  },
+  {
+   "id": "danubezone",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Upper Danube",
+   "area": [
+    [
+     1.0899,
+     0.0
+    ],
+    [
+     1.0636,
+     -0.0636
+    ],
+    [
+     1.0,
+     -0.0899
+    ],
+    [
+     0.0,
+     -0.0899
+    ],
+    [
+     -0.0636,
+     -0.0636
+    ],
+    [
+     -0.0899,
+     -0.0
+    ],
+    [
+     -0.0636,
+     0.0636
+    ],
+    [
+     0.9364,
+     1.0636
+    ],
+    [
+     1.0,
+     1.0899
+    ],
+    [
+     1.0636,
+     1.0636
+    ],
+    [
+     1.0899,
+     1.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  },
+  {
+   "id": "chatelzone",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Châtelperronian area",
+   "area": [
+    [
+     1.0899,
+     0.0
+    ],
+    [
+     1.0636,
+     -0.0636
+    ],
+    [
+     1.0,
+     -0.0899
+    ],
+    [
+     0.0,
+     -0.0899
+    ],
+    [
+     -0.0636,
+     -0.0636
+    ],
+    [
+     -0.0899,
+     -0.0
+    ],
+    [
+     -0.0636,
+     0.0636
+    ],
+    [
+     0.9364,
+     1.0636
+    ],
+    [
+     1.0,
+     1.0899
+    ],
+    [
+     1.0636,
+     1.0636
+    ],
+    [
+     1.0899,
+     1.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  },
+  {
+   "id": "westzone",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Aquitaine and Pyrenees",
+   "area": [
+    [
+     1.0899,
+     0.0
+    ],
+    [
+     1.0636,
+     -0.0636
+    ],
+    [
+     1.0,
+     -0.0899
+    ],
+    [
+     0.0,
+     -0.0899
+    ],
+    [
+     -0.0636,
+     -0.0636
+    ],
+    [
+     -0.0899,
+     -0.0
+    ],
+    [
+     -0.0636,
+     0.0636
+    ],
+    [
+     0.9364,
+     1.0636
+    ],
+    [
+     1.0,
+     1.0899
+    ],
+    [
+     1.0636,
+     1.0636
+    ],
+    [
+     1.0899,
+     1.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  },
+  {
+   "id": "iberiazone",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Cantabrian Iberia",
+   "area": [
+    [
+     1.0899,
+     0.0
+    ],
+    [
+     1.0636,
+     -0.0636
+    ],
+    [
+     1.0,
+     -0.0899
+    ],
+    [
+     0.0,
+     -0.0899
+    ],
+    [
+     -0.0636,
+     -0.0636
+    ],
+    [
+     -0.0899,
+     -0.0
+    ],
+    [
+     -0.0636,
+     0.0636
+    ],
+    [
+     0.9364,
+     1.0636
+    ],
+    [
+     1.0,
+     1.0899
+    ],
+    [
+     1.0636,
+     1.0636
+    ],
+    [
+     1.0899,
+     1.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  },
+  {
+   "id": "nwzone",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "North-west Europe",
+   "area": [
+    [
+     1.0899,
+     0.0
+    ],
+    [
+     1.0636,
+     -0.0636
+    ],
+    [
+     1.0,
+     -0.0899
+    ],
+    [
+     0.0,
+     -0.0899
+    ],
+    [
+     -0.0636,
+     -0.0636
+    ],
+    [
+     -0.0899,
+     -0.0
+    ],
+    [
+     -0.0636,
+     0.0636
+    ],
+    [
+     0.9364,
+     1.0636
+    ],
+    [
+     1.0,
+     1.0899
+    ],
+    [
+     1.0636,
+     1.0636
+    ],
+    [
+     1.0899,
+     1.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  },
+  {
+   "id": "centralzone",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Moravia and Alps",
+   "area": [
+    [
+     1.0899,
+     0.0
+    ],
+    [
+     1.0636,
+     -0.0636
+    ],
+    [
+     1.0,
+     -0.0899
+    ],
+    [
+     0.0,
+     -0.0899
+    ],
+    [
+     -0.0636,
+     -0.0636
+    ],
+    [
+     -0.0899,
+     -0.0
+    ],
+    [
+     -0.0636,
+     0.0636
+    ],
+    [
+     0.9364,
+     1.0636
+    ],
+    [
+     1.0,
+     1.0899
+    ],
+    [
+     1.0636,
+     1.0636
+    ],
+    [
+     1.0899,
+     1.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  },
+  {
+   "id": "wholezone",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Western and central Europe",
+   "area": [
+    [
+     1.0899,
+     0.0
+    ],
+    [
+     1.0636,
+     -0.0636
+    ],
+    [
+     1.0,
+     -0.0899
+    ],
+    [
+     0.0,
+     -0.0899
+    ],
+    [
+     -0.0636,
+     -0.0636
+    ],
+    [
+     -0.0899,
+     -0.0
+    ],
+    [
+     -0.0636,
+     0.0636
+    ],
+    [
+     0.9364,
+     1.0636
+    ],
+    [
+     1.0,
+     1.0899
+    ],
+    [
+     1.0636,
+     1.0636
+    ],
+    [
+     1.0899,
+     1.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  },
+  {
+   "id": "latezone",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Late Aurignacian transition",
+   "area": [
+    [
+     1.0899,
+     0.0
+    ],
+    [
+     1.0636,
+     -0.0636
+    ],
+    [
+     1.0,
+     -0.0899
+    ],
+    [
+     0.0,
+     -0.0899
+    ],
+    [
+     -0.0636,
+     -0.0636
+    ],
+    [
+     -0.0899,
+     -0.0
+    ],
+    [
+     -0.0636,
+     0.0636
+    ],
+    [
+     0.9364,
+     1.0636
+    ],
+    [
+     1.0,
+     1.0899
+    ],
+    [
+     1.0636,
+     1.0636
+    ],
+    [
+     1.0899,
+     1.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "a"
+  }
+ ],
+ "steps": [
+  {
+   "id": "levant",
+   "title": "Upper Palaeolithic in the Levant",
+   "time": "before 41,000 BCE",
+   "narrative": "Before any Aurignacian stood in Europe, the Upper Palaeolithic had taken shape in the Levant, where the Emiran and then the Ahmarian, the latter dated about 46,000 to 42,000 years ago, form its first periods and mark the first stages of modern humans spreading out of Africa. The deep stratified rock shelter of Ksar Akil in Lebanon holds Ahmarian finds; the Ahmarian was once called Ksar Akil Phase B. A Levantine Aurignacian with very similar blade technology followed them there. Whether it came before the European one or was an echo of it is unsettled, so the starting point on this map is a reading, not a proof.",
+   "positions": {
+    "glev": {
+     "at": [
+      36.318,
+      33.097
+     ]
+    }
+   },
+   "date": {
+    "year": -41500,
+    "end": {
+     "year": -41000
+    }
+   },
+   "camera": {
+    "center": [
+     35.9,
+     33.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Levant",
+     "wikidata": "Q81483",
+     "role": "homeland of the first Upper Palaeolithic"
+    },
+    {
+     "name": "Ahmarian",
+     "wikidata": "Q55649032",
+     "role": "early Upper Palaeolithic industry"
+    },
+    {
+     "name": "Levantine Aurignacian",
+     "wikidata": "Q4771138",
+     "role": "related blade technology"
+    },
+    {
+     "name": "Mousterian",
+     "wikidata": "Q259118",
+     "role": "Neanderthal industry that came before"
+    }
+   ],
+   "features": {
+    "levcore": {
+     "active": true,
+     "area": [
+      [
+       35.9297,
+       31.3711
+      ],
+      [
+       35.6158,
+       31.1311
+      ],
+      [
+       35.0622,
+       31.1041
+      ],
+      [
+       34.7186,
+       31.312
+      ],
+      [
+       34.563,
+       31.6466
+      ],
+      [
+       34.8769,
+       34.1094
+      ],
+      [
+       35.1331,
+       34.414
+      ],
+      [
+       35.5539,
+       34.5454
+      ],
+      [
+       35.8536,
+       34.5105
+      ],
+      [
+       36.2138,
+       34.2885
+      ],
+      [
+       36.929,
+       33.465
+      ],
+      [
+       37.0692,
+       33.117
+      ],
+      [
+       36.9537,
+       32.7629
+      ]
+     ]
+    },
+    "ksar": {
+     "active": true
+    },
+    "levaur": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "anatolia",
+   "title": "Towards the Bosphorus",
+   "time": "about 41,000 BCE",
+   "narrative": "The Proto-Aurignacian and Early Aurignacian stages together are dated to roughly 43,000 to 37,000 years ago, which is about 41,000 to 35,000 BCE. Their makers are thought to belong to a wave of modern humans spreading from Africa through West Asia into Europe. No excavated chain of sites links the Levant to the Balkans here, so the path through Anatolia and across the Bosphorus is a plausible line, not a trace. It ends at Bacho Kiro cave in Bulgaria, listed among Aurignacian sites, where an earlier human from before the Aurignacian is genetically closer to East Eurasian populations.",
+   "positions": {
+    "glev": {
+     "at": [
+      25.43,
+      42.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "glev",
+     "type": "migrate",
+     "path": [
+      [
+       36.318,
+       33.097
+      ],
+      [
+       36.0,
+       34.5
+      ],
+      [
+       36.2,
+       35.3
+      ],
+      [
+       36.6,
+       36.4
+      ],
+      [
+       36.6,
+       37.1
+      ],
+      [
+       34.8,
+       37.3
+      ],
+      [
+       32.5,
+       38.5
+      ],
+      [
+       30.6,
+       40.5
+      ],
+      [
+       30.4,
+       40.85
+      ],
+      [
+       29.9,
+       40.95
+      ],
+      [
+       29.05,
+       41.05
+      ],
+      [
+       28.0,
+       41.3
+      ],
+      [
+       26.8,
+       42.2
+      ],
+      [
+       25.43,
+       42.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -41000,
+    "end": {
+     "year": -40000
+    }
+   },
+   "camera": {
+    "center": [
+     30.0,
+     39.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Levant",
+     "wikidata": "Q81483",
+     "role": "starting region"
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       35.6,
+       33.917
+      ],
+      [
+       35.7993,
+       34.2087
+      ],
+      [
+       36.0,
+       34.5
+      ],
+      [
+       36.0662,
+       34.7667
+      ],
+      [
+       36.1329,
+       35.0334
+      ],
+      [
+       36.2,
+       35.3
+      ],
+      [
+       36.299,
+       35.5751
+      ],
+      [
+       36.3986,
+       35.8502
+      ],
+      [
+       36.499,
+       36.1251
+      ],
+      [
+       36.6,
+       36.4
+      ],
+      [
+       36.6,
+       36.75
+      ],
+      [
+       36.6,
+       37.1
+      ],
+      [
+       36.2408,
+       37.1422
+      ],
+      [
+       35.8811,
+       37.1833
+      ],
+      [
+       35.5211,
+       37.2233
+      ],
+      [
+       35.1608,
+       37.2622
+      ],
+      [
+       34.8,
+       37.3
+      ],
+      [
+       34.476,
+       37.4741
+      ],
+      [
+       34.1505,
+       37.6474
+      ],
+      [
+       33.8235,
+       37.8198
+      ],
+      [
+       33.4949,
+       37.9912
+      ],
+      [
+       33.1648,
+       38.1617
+      ],
+      [
+       32.8332,
+       38.3313
+      ],
+      [
+       32.5,
+       38.5
+      ],
+      [
+       32.2352,
+       38.7876
+      ],
+      [
+       31.9682,
+       39.0746
+      ],
+      [
+       31.6991,
+       39.3609
+      ],
+      [
+       31.4277,
+       39.6467
+      ],
+      [
+       31.1541,
+       39.9318
+      ],
+      [
+       30.8782,
+       40.2162
+      ],
+      [
+       30.6,
+       40.5
+      ],
+      [
+       30.5003,
+       40.675
+      ],
+      [
+       30.4,
+       40.85
+      ],
+      [
+       30.1502,
+       40.9003
+      ],
+      [
+       29.9,
+       40.95
+      ],
+      [
+       29.4753,
+       41.0008
+      ],
+      [
+       29.05,
+       41.05
+      ],
+      [
+       28.7009,
+       41.1344
+      ],
+      [
+       28.3509,
+       41.2177
+      ],
+      [
+       28.0,
+       41.3
+      ],
+      [
+       27.7031,
+       41.5262
+      ],
+      [
+       27.4042,
+       41.7516
+      ],
+      [
+       27.1032,
+       41.9762
+      ],
+      [
+       26.8,
+       42.2
+      ],
+      [
+       26.4606,
+       42.389
+      ],
+      [
+       26.1191,
+       42.577
+      ],
+      [
+       25.7756,
+       42.764
+      ],
+      [
+       25.43,
+       42.95
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "danube",
+   "title": "Up the Danube corridor",
+   "time": "about 40,000-38,000 BCE",
+   "narrative": "The story draws the next leg up the Danube valley from the Balkans into central Europe; the sources read here do not name this corridor. At Peștera cu Oase in Romania, at least three robust but typically modern individuals were dated directly to about 35,000 to 36,000 years ago, roughly 34,000 to 33,000 BCE, later than this step's span. They lack a direct tie to tools but lie within the range of the Early Aurignacian of south-eastern Europe. In Moravia the line meets Dolní Věstonice, a Gravettian site of about 26,000 years ago. No dated chain of sites marks this corridor in these sources, so the pace is a guess.",
+   "positions": {
+    "glev": {
+     "at": [
+      16.65,
+      48.883
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "glev",
+     "type": "migrate",
+     "path": [
+      [
+       25.43,
+       42.95
+      ],
+      [
+       23.5,
+       44.2
+      ],
+      [
+       21.833,
+       45.017
+      ],
+      [
+       19.0,
+       47.0
+      ],
+      [
+       16.5,
+       48.2
+      ],
+      [
+       16.65,
+       48.883
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -40000,
+    "end": {
+     "year": -38000
+    }
+   },
+   "camera": {
+    "center": [
+     20.0,
+     46.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Peștera cu Oase",
+     "wikidata": "Q946978",
+     "role": "human bones, about 35,000-36,000 years old"
+    },
+    {
+     "name": "Dolní Věstonice",
+     "wikidata": "Q2915044",
+     "role": "later Gravettian site"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       35.6,
+       33.917
+      ],
+      [
+       35.7993,
+       34.2087
+      ],
+      [
+       36.0,
+       34.5
+      ],
+      [
+       36.0662,
+       34.7667
+      ],
+      [
+       36.1329,
+       35.0334
+      ],
+      [
+       36.2,
+       35.3
+      ],
+      [
+       36.299,
+       35.5751
+      ],
+      [
+       36.3986,
+       35.8502
+      ],
+      [
+       36.499,
+       36.1251
+      ],
+      [
+       36.6,
+       36.4
+      ],
+      [
+       36.6,
+       36.75
+      ],
+      [
+       36.6,
+       37.1
+      ],
+      [
+       36.2408,
+       37.1422
+      ],
+      [
+       35.8811,
+       37.1833
+      ],
+      [
+       35.5211,
+       37.2233
+      ],
+      [
+       35.1608,
+       37.2622
+      ],
+      [
+       34.8,
+       37.3
+      ],
+      [
+       34.476,
+       37.4741
+      ],
+      [
+       34.1505,
+       37.6474
+      ],
+      [
+       33.8235,
+       37.8198
+      ],
+      [
+       33.4949,
+       37.9912
+      ],
+      [
+       33.1648,
+       38.1617
+      ],
+      [
+       32.8332,
+       38.3313
+      ],
+      [
+       32.5,
+       38.5
+      ],
+      [
+       32.2352,
+       38.7876
+      ],
+      [
+       31.9682,
+       39.0746
+      ],
+      [
+       31.6991,
+       39.3609
+      ],
+      [
+       31.4277,
+       39.6467
+      ],
+      [
+       31.1541,
+       39.9318
+      ],
+      [
+       30.8782,
+       40.2162
+      ],
+      [
+       30.6,
+       40.5
+      ],
+      [
+       30.5003,
+       40.675
+      ],
+      [
+       30.4,
+       40.85
+      ],
+      [
+       30.1502,
+       40.9003
+      ],
+      [
+       29.9,
+       40.95
+      ],
+      [
+       29.4753,
+       41.0008
+      ],
+      [
+       29.05,
+       41.05
+      ],
+      [
+       28.7009,
+       41.1344
+      ],
+      [
+       28.3509,
+       41.2177
+      ],
+      [
+       28.0,
+       41.3
+      ],
+      [
+       27.7031,
+       41.5262
+      ],
+      [
+       27.4042,
+       41.7516
+      ],
+      [
+       27.1032,
+       41.9762
+      ],
+      [
+       26.8,
+       42.2
+      ],
+      [
+       26.4606,
+       42.389
+      ],
+      [
+       26.1191,
+       42.577
+      ],
+      [
+       25.7756,
+       42.764
+      ],
+      [
+       25.43,
+       42.95
+      ],
+      [
+       25.1139,
+       43.1606
+      ],
+      [
+       24.7955,
+       43.3703
+      ],
+      [
+       24.475,
+       43.5791
+      ],
+      [
+       24.1523,
+       43.787
+      ],
+      [
+       23.8273,
+       43.9939
+      ],
+      [
+       23.5,
+       44.2
+      ],
+      [
+       23.1703,
+       44.3653
+      ],
+      [
+       22.8388,
+       44.5297
+      ],
+      [
+       22.5054,
+       44.6931
+      ],
+      [
+       22.1702,
+       44.8556
+      ],
+      [
+       21.833,
+       45.017
+      ],
+      [
+       21.4898,
+       45.2686
+      ],
+      [
+       21.1436,
+       45.5192
+      ],
+      [
+       20.7943,
+       45.7688
+      ],
+      [
+       20.4419,
+       46.0172
+      ],
+      [
+       20.0863,
+       46.2646
+      ],
+      [
+       19.7275,
+       46.5109
+      ],
+      [
+       19.3654,
+       46.756
+      ],
+      [
+       19.0,
+       47.0
+      ],
+      [
+       18.5913,
+       47.2037
+      ],
+      [
+       18.1794,
+       47.406
+      ],
+      [
+       17.7643,
+       47.6068
+      ],
+      [
+       17.3461,
+       47.8061
+      ],
+      [
+       16.9247,
+       48.0038
+      ],
+      [
+       16.5,
+       48.2
+      ],
+      [
+       16.5745,
+       48.5415
+      ],
+      [
+       16.65,
+       48.883
+      ]
+     ]
+    },
+    "oase": {
+     "active": true
+    },
+    "balkan": {
+     "active": true,
+     "area": [
+      [
+       26.1171,
+       43.4655
+      ],
+      [
+       26.4122,
+       42.9716
+      ],
+      [
+       26.1561,
+       42.4674
+      ],
+      [
+       25.5007,
+       42.2328
+      ],
+      [
+       24.8066,
+       42.3964
+      ],
+      [
+       21.1466,
+       44.4879
+      ],
+      [
+       15.828,
+       47.6396
+      ],
+      [
+       15.4311,
+       48.1065
+      ],
+      [
+       15.628,
+       48.6274
+      ],
+      [
+       16.3215,
+       48.9095
+      ],
+      [
+       17.1181,
+       48.7909
+      ],
+      [
+       19.6761,
+       47.5542
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "swabia",
+   "title": "The Swabian Jura",
+   "time": "about 38,000-33,000 BCE",
+   "narrative": "In the caves of the Swabian Jura in south-west Germany the Aurignacian left some of its most striking works. A female figurine from Hohle Fels, found in 2008, is dated to between 40,000 and 35,000 years ago, about 38,000 to 33,000 BCE, and the Lion-man from Hohlenstein-Stadel is given a similar range. At Vogelherd, in the eastern Swabian Jura, mammoth-ivory animal figurines found in 1931 are attributed to the Aurignacian. Ivory beads and pendants belong to the same culture. The Hohle Fels figurine itself is assigned either to the Aurignacian or to the Proto-Gravettian.",
+   "positions": {
+    "glev": {
+     "at": [
+      9.756,
+      48.379
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "glev",
+     "type": "migrate",
+     "path": [
+      [
+       16.65,
+       48.883
+      ],
+      [
+       13.0,
+       48.0
+      ],
+      [
+       9.756,
+       48.379
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -38000,
+    "end": {
+     "year": -33000
+    }
+   },
+   "camera": {
+    "center": [
+     11.0,
+     48.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Hohle Fels",
+     "wikidata": "Q875927",
+     "role": "figurine cave"
+    },
+    {
+     "name": "Vogelherd cave",
+     "wikidata": "Q2529989",
+     "role": "carved animal figures"
+    },
+    {
+     "name": "Hohlenstein-Stadel",
+     "wikidata": "Q1498134",
+     "role": "Lion-man find"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       35.6,
+       33.917
+      ],
+      [
+       35.7993,
+       34.2087
+      ],
+      [
+       36.0,
+       34.5
+      ],
+      [
+       36.0662,
+       34.7667
+      ],
+      [
+       36.1329,
+       35.0334
+      ],
+      [
+       36.2,
+       35.3
+      ],
+      [
+       36.299,
+       35.5751
+      ],
+      [
+       36.3986,
+       35.8502
+      ],
+      [
+       36.499,
+       36.1251
+      ],
+      [
+       36.6,
+       36.4
+      ],
+      [
+       36.6,
+       36.75
+      ],
+      [
+       36.6,
+       37.1
+      ],
+      [
+       36.2408,
+       37.1422
+      ],
+      [
+       35.8811,
+       37.1833
+      ],
+      [
+       35.5211,
+       37.2233
+      ],
+      [
+       35.1608,
+       37.2622
+      ],
+      [
+       34.8,
+       37.3
+      ],
+      [
+       34.476,
+       37.4741
+      ],
+      [
+       34.1505,
+       37.6474
+      ],
+      [
+       33.8235,
+       37.8198
+      ],
+      [
+       33.4949,
+       37.9912
+      ],
+      [
+       33.1648,
+       38.1617
+      ],
+      [
+       32.8332,
+       38.3313
+      ],
+      [
+       32.5,
+       38.5
+      ],
+      [
+       32.2352,
+       38.7876
+      ],
+      [
+       31.9682,
+       39.0746
+      ],
+      [
+       31.6991,
+       39.3609
+      ],
+      [
+       31.4277,
+       39.6467
+      ],
+      [
+       31.1541,
+       39.9318
+      ],
+      [
+       30.8782,
+       40.2162
+      ],
+      [
+       30.6,
+       40.5
+      ],
+      [
+       30.5003,
+       40.675
+      ],
+      [
+       30.4,
+       40.85
+      ],
+      [
+       30.1502,
+       40.9003
+      ],
+      [
+       29.9,
+       40.95
+      ],
+      [
+       29.4753,
+       41.0008
+      ],
+      [
+       29.05,
+       41.05
+      ],
+      [
+       28.7009,
+       41.1344
+      ],
+      [
+       28.3509,
+       41.2177
+      ],
+      [
+       28.0,
+       41.3
+      ],
+      [
+       27.7031,
+       41.5262
+      ],
+      [
+       27.4042,
+       41.7516
+      ],
+      [
+       27.1032,
+       41.9762
+      ],
+      [
+       26.8,
+       42.2
+      ],
+      [
+       26.4606,
+       42.389
+      ],
+      [
+       26.1191,
+       42.577
+      ],
+      [
+       25.7756,
+       42.764
+      ],
+      [
+       25.43,
+       42.95
+      ],
+      [
+       25.1139,
+       43.1606
+      ],
+      [
+       24.7955,
+       43.3703
+      ],
+      [
+       24.475,
+       43.5791
+      ],
+      [
+       24.1523,
+       43.787
+      ],
+      [
+       23.8273,
+       43.9939
+      ],
+      [
+       23.5,
+       44.2
+      ],
+      [
+       23.1703,
+       44.3653
+      ],
+      [
+       22.8388,
+       44.5297
+      ],
+      [
+       22.5054,
+       44.6931
+      ],
+      [
+       22.1702,
+       44.8556
+      ],
+      [
+       21.833,
+       45.017
+      ],
+      [
+       21.4898,
+       45.2686
+      ],
+      [
+       21.1436,
+       45.5192
+      ],
+      [
+       20.7943,
+       45.7688
+      ],
+      [
+       20.4419,
+       46.0172
+      ],
+      [
+       20.0863,
+       46.2646
+      ],
+      [
+       19.7275,
+       46.5109
+      ],
+      [
+       19.3654,
+       46.756
+      ],
+      [
+       19.0,
+       47.0
+      ],
+      [
+       18.5913,
+       47.2037
+      ],
+      [
+       18.1794,
+       47.406
+      ],
+      [
+       17.7643,
+       47.6068
+      ],
+      [
+       17.3461,
+       47.8061
+      ],
+      [
+       16.9247,
+       48.0038
+      ],
+      [
+       16.5,
+       48.2
+      ],
+      [
+       16.5745,
+       48.5415
+      ],
+      [
+       16.65,
+       48.883
+      ],
+      [
+       16.1869,
+       48.779
+      ],
+      [
+       15.7257,
+       48.6731
+      ],
+      [
+       15.2664,
+       48.5654
+      ],
+      [
+       14.8091,
+       48.4559
+      ],
+      [
+       14.3538,
+       48.3446
+      ],
+      [
+       13.9005,
+       48.2315
+      ],
+      [
+       13.4493,
+       48.1166
+      ],
+      [
+       13.0,
+       48.0
+      ],
+      [
+       12.5396,
+       48.0597
+      ],
+      [
+       12.0781,
+       48.1176
+      ],
+      [
+       11.6156,
+       48.1736
+      ],
+      [
+       11.1521,
+       48.2278
+      ],
+      [
+       10.6877,
+       48.28
+      ],
+      [
+       10.2223,
+       48.3305
+      ],
+      [
+       9.756,
+       48.379
+      ]
+     ]
+    },
+    "hohle": {
+     "active": true
+    },
+    "vogel": {
+     "active": true
+    },
+    "danubezone": {
+     "active": true,
+     "area": [
+      [
+       22.7095,
+       45.5392
+      ],
+      [
+       22.9731,
+       44.9506
+      ],
+      [
+       22.7288,
+       44.5164
+      ],
+      [
+       22.1914,
+       44.2495
+      ],
+      [
+       21.3311,
+       44.2922
+      ],
+      [
+       9.393,
+       47.6073
+      ],
+      [
+       8.6961,
+       47.9847
+      ],
+      [
+       8.5733,
+       48.5802
+      ],
+      [
+       8.9237,
+       48.973
+      ],
+      [
+       10.0466,
+       49.3593
+      ],
+      [
+       17.1152,
+       49.6332
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "chatel",
+   "title": "The Châtelperronian in the west",
+   "time": "about 37,000-34,000 BCE",
+   "narrative": "In central and south-western France and northern Spain the earliest Upper Palaeolithic industry is the Châtelperronian, dated from about 44,500 to 33,000 years ago, roughly 42,500 to 31,000 BCE. It followed the Mousterian and was followed by the Aurignacian, and on these dates the Châtelperronian and the Aurignacian overlap for a long time. It is attributed to Neanderthals, though the French palaeoanthropologist Ludovic Slimak argues it was made by Homo sapiens, and some scholars doubt it exists at all, reading it as a mix of Mousterian and Aurignacian layers. The western extent shown here is reconstructed and its leading edge could be millennia off.",
+   "positions": {
+    "glev": {
+     "at": [
+      1.17,
+      45.058
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "glev",
+     "type": "migrate",
+     "path": [
+      [
+       9.756,
+       48.379
+      ],
+      [
+       6.5,
+       48.0
+      ],
+      [
+       3.0,
+       46.5
+      ],
+      [
+       1.17,
+       45.058
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -37000,
+    "end": {
+     "year": -34000
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     45.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Châtelperronian",
+     "wikidata": "Q1090851",
+     "role": "contemporary western industry"
+    },
+    {
+     "name": "Mousterian",
+     "wikidata": "Q259118",
+     "role": "earlier industry"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       35.6,
+       33.917
+      ],
+      [
+       35.7993,
+       34.2087
+      ],
+      [
+       36.0,
+       34.5
+      ],
+      [
+       36.0662,
+       34.7667
+      ],
+      [
+       36.1329,
+       35.0334
+      ],
+      [
+       36.2,
+       35.3
+      ],
+      [
+       36.299,
+       35.5751
+      ],
+      [
+       36.3986,
+       35.8502
+      ],
+      [
+       36.499,
+       36.1251
+      ],
+      [
+       36.6,
+       36.4
+      ],
+      [
+       36.6,
+       36.75
+      ],
+      [
+       36.6,
+       37.1
+      ],
+      [
+       36.2408,
+       37.1422
+      ],
+      [
+       35.8811,
+       37.1833
+      ],
+      [
+       35.5211,
+       37.2233
+      ],
+      [
+       35.1608,
+       37.2622
+      ],
+      [
+       34.8,
+       37.3
+      ],
+      [
+       34.476,
+       37.4741
+      ],
+      [
+       34.1505,
+       37.6474
+      ],
+      [
+       33.8235,
+       37.8198
+      ],
+      [
+       33.4949,
+       37.9912
+      ],
+      [
+       33.1648,
+       38.1617
+      ],
+      [
+       32.8332,
+       38.3313
+      ],
+      [
+       32.5,
+       38.5
+      ],
+      [
+       32.2352,
+       38.7876
+      ],
+      [
+       31.9682,
+       39.0746
+      ],
+      [
+       31.6991,
+       39.3609
+      ],
+      [
+       31.4277,
+       39.6467
+      ],
+      [
+       31.1541,
+       39.9318
+      ],
+      [
+       30.8782,
+       40.2162
+      ],
+      [
+       30.6,
+       40.5
+      ],
+      [
+       30.5003,
+       40.675
+      ],
+      [
+       30.4,
+       40.85
+      ],
+      [
+       30.1502,
+       40.9003
+      ],
+      [
+       29.9,
+       40.95
+      ],
+      [
+       29.4753,
+       41.0008
+      ],
+      [
+       29.05,
+       41.05
+      ],
+      [
+       28.7009,
+       41.1344
+      ],
+      [
+       28.3509,
+       41.2177
+      ],
+      [
+       28.0,
+       41.3
+      ],
+      [
+       27.7031,
+       41.5262
+      ],
+      [
+       27.4042,
+       41.7516
+      ],
+      [
+       27.1032,
+       41.9762
+      ],
+      [
+       26.8,
+       42.2
+      ],
+      [
+       26.4606,
+       42.389
+      ],
+      [
+       26.1191,
+       42.577
+      ],
+      [
+       25.7756,
+       42.764
+      ],
+      [
+       25.43,
+       42.95
+      ],
+      [
+       25.1139,
+       43.1606
+      ],
+      [
+       24.7955,
+       43.3703
+      ],
+      [
+       24.475,
+       43.5791
+      ],
+      [
+       24.1523,
+       43.787
+      ],
+      [
+       23.8273,
+       43.9939
+      ],
+      [
+       23.5,
+       44.2
+      ],
+      [
+       23.1703,
+       44.3653
+      ],
+      [
+       22.8388,
+       44.5297
+      ],
+      [
+       22.5054,
+       44.6931
+      ],
+      [
+       22.1702,
+       44.8556
+      ],
+      [
+       21.833,
+       45.017
+      ],
+      [
+       21.4898,
+       45.2686
+      ],
+      [
+       21.1436,
+       45.5192
+      ],
+      [
+       20.7943,
+       45.7688
+      ],
+      [
+       20.4419,
+       46.0172
+      ],
+      [
+       20.0863,
+       46.2646
+      ],
+      [
+       19.7275,
+       46.5109
+      ],
+      [
+       19.3654,
+       46.756
+      ],
+      [
+       19.0,
+       47.0
+      ],
+      [
+       18.5913,
+       47.2037
+      ],
+      [
+       18.1794,
+       47.406
+      ],
+      [
+       17.7643,
+       47.6068
+      ],
+      [
+       17.3461,
+       47.8061
+      ],
+      [
+       16.9247,
+       48.0038
+      ],
+      [
+       16.5,
+       48.2
+      ],
+      [
+       16.5745,
+       48.5415
+      ],
+      [
+       16.65,
+       48.883
+      ],
+      [
+       16.1869,
+       48.779
+      ],
+      [
+       15.7257,
+       48.6731
+      ],
+      [
+       15.2664,
+       48.5654
+      ],
+      [
+       14.8091,
+       48.4559
+      ],
+      [
+       14.3538,
+       48.3446
+      ],
+      [
+       13.9005,
+       48.2315
+      ],
+      [
+       13.4493,
+       48.1166
+      ],
+      [
+       13.0,
+       48.0
+      ],
+      [
+       12.5396,
+       48.0597
+      ],
+      [
+       12.0781,
+       48.1176
+      ],
+      [
+       11.6156,
+       48.1736
+      ],
+      [
+       11.1521,
+       48.2278
+      ],
+      [
+       10.6877,
+       48.28
+      ],
+      [
+       10.2223,
+       48.3305
+      ],
+      [
+       9.756,
+       48.379
+      ],
+      [
+       9.288,
+       48.3305
+      ],
+      [
+       8.8209,
+       48.2801
+      ],
+      [
+       8.3547,
+       48.2278
+      ],
+      [
+       7.8895,
+       48.1737
+      ],
+      [
+       7.4253,
+       48.1176
+      ],
+      [
+       6.9621,
+       48.0598
+      ],
+      [
+       6.5,
+       48.0
+      ],
+      [
+       6.0516,
+       47.8184
+      ],
+      [
+       5.6063,
+       47.6351
+      ],
+      [
+       5.1642,
+       47.45
+      ],
+      [
+       4.7252,
+       47.2633
+      ],
+      [
+       4.2893,
+       47.0749
+      ],
+      [
+       3.8565,
+       46.8849
+      ],
+      [
+       3.4267,
+       46.6932
+      ],
+      [
+       3.0,
+       46.5
+      ],
+      [
+       2.6884,
+       46.2617
+      ],
+      [
+       2.3794,
+       46.0226
+      ],
+      [
+       2.0732,
+       45.7827
+      ],
+      [
+       1.7695,
+       45.5419
+      ],
+      [
+       1.4685,
+       45.3003
+      ],
+      [
+       1.17,
+       45.058
+      ]
+     ]
+    },
+    "vezere": {
+     "active": true
+    },
+    "chatelzone": {
+     "active": true,
+     "area": [
+      [
+       -0.9304,
+       42.8571
+      ],
+      [
+       -1.2871,
+       42.6835
+      ],
+      [
+       -1.7143,
+       42.6837
+      ],
+      [
+       -2.0705,
+       42.8577
+      ],
+      [
+       -2.2362,
+       43.1475
+      ],
+      [
+       -1.6832,
+       46.7666
+      ],
+      [
+       -1.332,
+       46.9893
+      ],
+      [
+       -1.0174,
+       47.0394
+      ],
+      [
+       2.5176,
+       47.0394
+      ],
+      [
+       2.9417,
+       46.9466
+      ],
+      [
+       3.2672,
+       46.6135
+      ],
+      [
+       3.167,
+       46.2186
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "aurignac",
+   "title": "The type site and the Vézère",
+   "time": "about 36,000-33,000 BCE",
+   "narrative": "The culture takes its name from its type site, the cave of Aurignac in Haute-Garonne in south-west France. About 200 km to the north, the Vézère valley in the Dordogne holds more than 150 prehistoric sites, including 25 decorated caves; its Cro-Magnon rock shelter, whose finds date to the Aurignacian, gave its name to Europe's early modern humans. The Aurignacians also made some of the earliest known cave art, such as the animal engravings at Trois Frères and the paintings at Chauvet Cave in southern France; the Chauvet paintings are dated to the Aurignacian. Chauvet is placed here by an approximate point.",
+   "positions": {
+    "glev": {
+     "at": [
+      0.865,
+      43.2225
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "glev",
+     "type": "migrate",
+     "path": [
+      [
+       1.17,
+       45.058
+      ],
+      [
+       1.0,
+       44.2
+      ],
+      [
+       0.865,
+       43.2225
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -36000,
+    "end": {
+     "year": -33000
+    }
+   },
+   "camera": {
+    "center": [
+     2.5,
+     44.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Cave of Aurignac",
+     "wikidata": "Q3117113",
+     "role": "type site"
+    },
+    {
+     "name": "Vézère Valley decorated caves",
+     "wikidata": "Q463159",
+     "role": "decorated caves"
+    }
+   ],
+   "features": {
+    "aurignac": {
+     "active": true
+    },
+    "chauvet": {
+     "active": true
+    },
+    "westzone": {
+     "active": true,
+     "area": [
+      [
+       1.2365,
+       42.6548
+      ],
+      [
+       0.8639,
+       42.593
+      ],
+      [
+       -1.6459,
+       42.5797
+      ],
+      [
+       -2.2061,
+       42.8397
+      ],
+      [
+       -2.3498,
+       43.3151
+      ],
+      [
+       -2.1154,
+       43.6431
+      ],
+      [
+       0.8635,
+       45.6495
+      ],
+      [
+       1.4035,
+       45.6658
+      ],
+      [
+       4.6797,
+       44.9906
+      ],
+      [
+       5.1153,
+       44.774
+      ],
+      [
+       5.2845,
+       44.2922
+      ],
+      [
+       4.9144,
+       43.8727
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "iberia",
+   "title": "Iberia and the north coast",
+   "time": "about 35,000-33,000 BCE",
+   "narrative": "From the Pyrenees the culture is drawn along the north coast of Spain to the Cantabrian shore. The sources read here date no single Iberian site, so the arrival is placed within the Aurignacian proper, about 37,000 to 33,000 years ago (roughly 35,000 to 31,000 BCE), and kept conjectural. What the source does say of northern Spain is that its hunters took a wide range of game from many habitats, including red and roe deer, boar, horse, bovids, ibex and chamois. By this step the area drawn on the map runs from the Bay of Biscay to the Danube.",
+   "positions": {
+    "glev": {
+     "at": [
+      -4.0,
+      43.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "glev",
+     "type": "migrate",
+     "path": [
+      [
+       0.865,
+       43.2225
+      ],
+      [
+       -1.5,
+       43.2
+      ],
+      [
+       -4.0,
+       43.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -35000,
+    "end": {
+     "year": -33000
+    }
+   },
+   "camera": {
+    "center": [
+     -2.0,
+     43.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Cave of Aurignac",
+     "wikidata": "Q3117113",
+     "role": "type site"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       35.6,
+       33.917
+      ],
+      [
+       35.7993,
+       34.2087
+      ],
+      [
+       36.0,
+       34.5
+      ],
+      [
+       36.0662,
+       34.7667
+      ],
+      [
+       36.1329,
+       35.0334
+      ],
+      [
+       36.2,
+       35.3
+      ],
+      [
+       36.299,
+       35.5751
+      ],
+      [
+       36.3986,
+       35.8502
+      ],
+      [
+       36.499,
+       36.1251
+      ],
+      [
+       36.6,
+       36.4
+      ],
+      [
+       36.6,
+       36.75
+      ],
+      [
+       36.6,
+       37.1
+      ],
+      [
+       36.2408,
+       37.1422
+      ],
+      [
+       35.8811,
+       37.1833
+      ],
+      [
+       35.5211,
+       37.2233
+      ],
+      [
+       35.1608,
+       37.2622
+      ],
+      [
+       34.8,
+       37.3
+      ],
+      [
+       34.476,
+       37.4741
+      ],
+      [
+       34.1505,
+       37.6474
+      ],
+      [
+       33.8235,
+       37.8198
+      ],
+      [
+       33.4949,
+       37.9912
+      ],
+      [
+       33.1648,
+       38.1617
+      ],
+      [
+       32.8332,
+       38.3313
+      ],
+      [
+       32.5,
+       38.5
+      ],
+      [
+       32.2352,
+       38.7876
+      ],
+      [
+       31.9682,
+       39.0746
+      ],
+      [
+       31.6991,
+       39.3609
+      ],
+      [
+       31.4277,
+       39.6467
+      ],
+      [
+       31.1541,
+       39.9318
+      ],
+      [
+       30.8782,
+       40.2162
+      ],
+      [
+       30.6,
+       40.5
+      ],
+      [
+       30.5003,
+       40.675
+      ],
+      [
+       30.4,
+       40.85
+      ],
+      [
+       30.1502,
+       40.9003
+      ],
+      [
+       29.9,
+       40.95
+      ],
+      [
+       29.4753,
+       41.0008
+      ],
+      [
+       29.05,
+       41.05
+      ],
+      [
+       28.7009,
+       41.1344
+      ],
+      [
+       28.3509,
+       41.2177
+      ],
+      [
+       28.0,
+       41.3
+      ],
+      [
+       27.7031,
+       41.5262
+      ],
+      [
+       27.4042,
+       41.7516
+      ],
+      [
+       27.1032,
+       41.9762
+      ],
+      [
+       26.8,
+       42.2
+      ],
+      [
+       26.4606,
+       42.389
+      ],
+      [
+       26.1191,
+       42.577
+      ],
+      [
+       25.7756,
+       42.764
+      ],
+      [
+       25.43,
+       42.95
+      ],
+      [
+       25.1139,
+       43.1606
+      ],
+      [
+       24.7955,
+       43.3703
+      ],
+      [
+       24.475,
+       43.5791
+      ],
+      [
+       24.1523,
+       43.787
+      ],
+      [
+       23.8273,
+       43.9939
+      ],
+      [
+       23.5,
+       44.2
+      ],
+      [
+       23.1703,
+       44.3653
+      ],
+      [
+       22.8388,
+       44.5297
+      ],
+      [
+       22.5054,
+       44.6931
+      ],
+      [
+       22.1702,
+       44.8556
+      ],
+      [
+       21.833,
+       45.017
+      ],
+      [
+       21.4898,
+       45.2686
+      ],
+      [
+       21.1436,
+       45.5192
+      ],
+      [
+       20.7943,
+       45.7688
+      ],
+      [
+       20.4419,
+       46.0172
+      ],
+      [
+       20.0863,
+       46.2646
+      ],
+      [
+       19.7275,
+       46.5109
+      ],
+      [
+       19.3654,
+       46.756
+      ],
+      [
+       19.0,
+       47.0
+      ],
+      [
+       18.5913,
+       47.2037
+      ],
+      [
+       18.1794,
+       47.406
+      ],
+      [
+       17.7643,
+       47.6068
+      ],
+      [
+       17.3461,
+       47.8061
+      ],
+      [
+       16.9247,
+       48.0038
+      ],
+      [
+       16.5,
+       48.2
+      ],
+      [
+       16.5745,
+       48.5415
+      ],
+      [
+       16.65,
+       48.883
+      ],
+      [
+       16.1869,
+       48.779
+      ],
+      [
+       15.7257,
+       48.6731
+      ],
+      [
+       15.2664,
+       48.5654
+      ],
+      [
+       14.8091,
+       48.4559
+      ],
+      [
+       14.3538,
+       48.3446
+      ],
+      [
+       13.9005,
+       48.2315
+      ],
+      [
+       13.4493,
+       48.1166
+      ],
+      [
+       13.0,
+       48.0
+      ],
+      [
+       12.5396,
+       48.0597
+      ],
+      [
+       12.0781,
+       48.1176
+      ],
+      [
+       11.6156,
+       48.1736
+      ],
+      [
+       11.1521,
+       48.2278
+      ],
+      [
+       10.6877,
+       48.28
+      ],
+      [
+       10.2223,
+       48.3305
+      ],
+      [
+       9.756,
+       48.379
+      ],
+      [
+       9.288,
+       48.3305
+      ],
+      [
+       8.8209,
+       48.2801
+      ],
+      [
+       8.3547,
+       48.2278
+      ],
+      [
+       7.8895,
+       48.1737
+      ],
+      [
+       7.4253,
+       48.1176
+      ],
+      [
+       6.9621,
+       48.0598
+      ],
+      [
+       6.5,
+       48.0
+      ],
+      [
+       6.0516,
+       47.8184
+      ],
+      [
+       5.6063,
+       47.6351
+      ],
+      [
+       5.1642,
+       47.45
+      ],
+      [
+       4.7252,
+       47.2633
+      ],
+      [
+       4.2893,
+       47.0749
+      ],
+      [
+       3.8565,
+       46.8849
+      ],
+      [
+       3.4267,
+       46.6932
+      ],
+      [
+       3.0,
+       46.5
+      ],
+      [
+       2.6884,
+       46.2617
+      ],
+      [
+       2.3794,
+       46.0226
+      ],
+      [
+       2.0732,
+       45.7827
+      ],
+      [
+       1.7695,
+       45.5419
+      ],
+      [
+       1.4685,
+       45.3003
+      ],
+      [
+       1.17,
+       45.058
+      ],
+      [
+       1.1178,
+       44.7521
+      ],
+      [
+       1.0662,
+       44.4463
+      ],
+      [
+       1.0151,
+       44.1404
+      ],
+      [
+       0.9646,
+       43.8344
+      ],
+      [
+       0.9145,
+       43.5285
+      ],
+      [
+       0.865,
+       43.2225
+      ],
+      [
+       0.3919,
+       43.2219
+      ],
+      [
+       -0.0812,
+       43.2193
+      ],
+      [
+       -0.5542,
+       43.2148
+      ],
+      [
+       -1.0272,
+       43.2084
+      ],
+      [
+       -1.5,
+       43.2
+      ],
+      [
+       -1.9161,
+       43.2204
+      ],
+      [
+       -2.3324,
+       43.2394
+      ],
+      [
+       -2.749,
+       43.2568
+      ],
+      [
+       -3.1658,
+       43.2727
+      ],
+      [
+       -3.5828,
+       43.2871
+      ],
+      [
+       -4.0,
+       43.3
+      ]
+     ]
+    },
+    "iberiazone": {
+     "active": true,
+     "area": [
+      [
+       -4.8936,
+       42.3572
+      ],
+      [
+       -5.2577,
+       42.3923
+      ],
+      [
+       -6.853,
+       42.9316
+      ],
+      [
+       -7.1065,
+       43.2158
+      ],
+      [
+       -7.0159,
+       43.5485
+      ],
+      [
+       -6.8486,
+       43.6718
+      ],
+      [
+       -6.5094,
+       43.7495
+      ],
+      [
+       -1.4566,
+       43.6485
+      ],
+      [
+       -1.1209,
+       43.5552
+      ],
+      [
+       -0.9142,
+       43.3424
+      ],
+      [
+       -0.9484,
+       43.0001
+      ],
+      [
+       -1.3015,
+       42.7745
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "goyet",
+   "title": "North-west Europe and Belgium",
+   "time": "about 35,000-33,000 BCE",
+   "narrative": "An early Aurignacian individual, Goyet Q116-1, comes from Belgium. Genetic work published in 2016 placed him in the paternal haplogroup C1a and the maternal haplogroup M. About 17 to 23 percent of his ancestry is Ancient East Eurasian, possibly represented by the earlier Bacho Kiro cave people. Aurignacian sites in the Rhineland hold small amounts of stone or fossils from sources 50 to over 200 km away. The branch here runs from the Swabian Jura down the Rhine and west to the Meuse; its date and course are inferred, not sourced.",
+   "positions": {
+    "gnw": {
+     "at": [
+      5.0,
+      50.43
+     ]
+    },
+    "glev": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "gnw",
+     "type": "migrate",
+     "path": [
+      [
+       9.756,
+       48.379
+      ],
+      [
+       8.5,
+       49.3
+      ],
+      [
+       8.3,
+       49.95
+      ],
+      [
+       7.9,
+       49.97
+      ],
+      [
+       7.6,
+       50.36
+      ],
+      [
+       7.1,
+       50.73
+      ],
+      [
+       6.0,
+       50.75
+      ],
+      [
+       5.6,
+       50.6
+      ],
+      [
+       5.0,
+       50.43
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -35000,
+    "end": {
+     "year": -33000
+    }
+   },
+   "camera": {
+    "center": [
+     7.0,
+     49.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Hohle Fels",
+     "wikidata": "Q875927",
+     "role": "Swabian source area"
+    }
+   ],
+   "features": {
+    "branch": {
+     "active": true,
+     "line": [
+      [
+       9.756,
+       48.379
+      ],
+      [
+       9.4463,
+       48.6105
+      ],
+      [
+       9.1338,
+       48.8412
+      ],
+      [
+       8.8184,
+       49.071
+      ],
+      [
+       8.5,
+       49.3
+      ],
+      [
+       8.4007,
+       49.625
+      ],
+      [
+       8.3,
+       49.95
+      ],
+      [
+       7.9,
+       49.97
+      ],
+      [
+       7.7506,
+       50.1651
+      ],
+      [
+       7.6,
+       50.36
+      ],
+      [
+       7.351,
+       50.5453
+      ],
+      [
+       7.1,
+       50.73
+      ],
+      [
+       6.5501,
+       50.7413
+      ],
+      [
+       6.0,
+       50.75
+      ],
+      [
+       5.6,
+       50.6
+      ],
+      [
+       5.2995,
+       50.5154
+      ],
+      [
+       5.0,
+       50.43
+      ]
+     ]
+    },
+    "goyet": {
+     "active": true
+    },
+    "nwzone": {
+     "active": true,
+     "area": [
+      [
+       10.4584,
+       48.6519
+      ],
+      [
+       10.5664,
+       48.3444
+      ],
+      [
+       10.3972,
+       48.0495
+      ],
+      [
+       10.0122,
+       47.8673
+      ],
+      [
+       9.6984,
+       47.8409
+      ],
+      [
+       5.646,
+       48.5135
+      ],
+      [
+       2.3746,
+       50.1373
+      ],
+      [
+       2.1609,
+       50.4236
+      ],
+      [
+       2.1781,
+       50.6365
+      ],
+      [
+       2.4405,
+       50.9069
+      ],
+      [
+       2.9008,
+       51.0358
+      ],
+      [
+       7.4059,
+       51.234
+      ],
+      [
+       9.0173,
+       50.2318
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "mladec",
+   "title": "Moravia, Slovenia and the east",
+   "time": "about 33,000-29,000 BCE",
+   "narrative": "The best dated link between Aurignacian industries and human bones comes from the Mladeč caves in the Czech Republic: at least five people, dated directly to at least 31,000 to 32,000 years ago, about 30,000 to 29,000 BCE or earlier. Potok Cave, a high-elevation site in northern Slovenia, was occupied by Aurignacian modern humans about 35,000 years ago, roughly 33,000 BCE. In eastern Europe the 38,000-year-old Kostenki-14 individual shows no sign of the older admixture seen in Goyet Q116-1. Aurignacian sites are also known in Siberia, around Lake Baikal, the Ob valley and Minusinsk, but the story does not trace them.",
+   "positions": {
+    "gnw": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": -33000,
+    "end": {
+     "year": -29000
+    }
+   },
+   "camera": {
+    "center": [
+     15.5,
+     47.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Potok Cave",
+     "wikidata": "Q4863757",
+     "role": "Slovenian site"
+    },
+    {
+     "name": "Dolní Věstonice",
+     "wikidata": "Q2915044",
+     "role": "later Gravettian site"
+    }
+   ],
+   "features": {
+    "mladec": {
+     "active": true
+    },
+    "potok": {
+     "active": true
+    },
+    "centralzone": {
+     "active": true,
+     "area": [
+      [
+       15.3571,
+       46.1936
+      ],
+      [
+       14.8752,
+       45.9286
+      ],
+      [
+       14.4097,
+       45.9401
+      ],
+      [
+       14.1407,
+       46.0519
+      ],
+      [
+       12.3582,
+       47.6751
+      ],
+      [
+       12.2032,
+       48.0857
+      ],
+      [
+       12.5411,
+       48.4445
+      ],
+      [
+       16.5788,
+       50.1665
+      ],
+      [
+       17.2288,
+       50.2285
+      ],
+      [
+       17.6507,
+       50.0589
+      ],
+      [
+       17.8465,
+       49.7656
+      ],
+      [
+       17.4362,
+       48.7312
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "population",
+   "title": "Small groups on a big continent",
+   "time": "about 31,000 BCE",
+   "narrative": "Numbers are very rough. A 2019 analysis gave a mean of 1,500 people (800 to 3,300) for western and central Europe over the Aurignacian years, about 42,000 to 33,000 years before the present. An earlier 2005 study put all of Upper Palaeolithic Europe, 40,000 to 30,000 years ago, at 1,738 to 28,359 people, with an average of 4,424. The two ranges differ in area and period. Either way the Aurignacian world was a thin network of bands linked by shared tools, ornaments and art.",
+   "date": {
+    "year": -31000,
+    "end": {
+     "year": -30000
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     47.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Cave of Aurignac",
+     "wikidata": "Q3117113",
+     "role": "type site"
+    }
+   ],
+   "features": {
+    "wholezone": {
+     "active": true,
+     "area": [
+      [
+       -3.7094,
+       42.7098
+      ],
+      [
+       -4.2101,
+       42.6907
+      ],
+      [
+       -4.6406,
+       42.8789
+      ],
+      [
+       -4.8553,
+       43.2111
+      ],
+      [
+       -4.7777,
+       43.5747
+      ],
+      [
+       4.6161,
+       51.0107
+      ],
+      [
+       17.1868,
+       50.325
+      ],
+      [
+       17.7173,
+       50.1451
+      ],
+      [
+       17.9308,
+       49.9265
+      ],
+      [
+       17.9879,
+       49.6712
+      ],
+      [
+       17.8815,
+       49.4224
+      ],
+      [
+       15.4951,
+       46.1832
+      ],
+      [
+       14.9534,
+       45.8519
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "late",
+   "title": "Late Aurignacian and the Gravettian",
+   "time": "about 31,000-24,000 BCE",
+   "narrative": "A Late Aurignacian phase from about 33,000 to 26,000 years ago (31,000 to 24,000 BCE) overlaps with the Gravettian and merges into it. Genetic work in 2023 found the Gravettian people in two clusters, Fournol in France and Spain and Věstonice in Czechia, Poland, Austria and Italy, both descended from earlier Aurignacian makers. The Aurignacian, Gravettian, Solutrean and later Magdalenian are then seen as a related line. In Ukraine an Epi-Aurignacian continued until about 17,000 years ago.",
+   "date": {
+    "year": -31000,
+    "end": {
+     "year": -24000
+    }
+   },
+   "camera": {
+    "center": [
+     12.0,
+     47.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Dolní Věstonice",
+     "wikidata": "Q2915044",
+     "role": "Gravettian site"
+    },
+    {
+     "name": "Solutrean",
+     "wikidata": "Q1121344",
+     "role": "later industry"
+    }
+   ],
+   "features": {
+    "latezone": {
+     "active": true,
+     "area": [
+      [
+       1.3979,
+       44.361
+      ],
+      [
+       0.6416,
+       44.4462
+      ],
+      [
+       0.2509,
+       44.7518
+      ],
+      [
+       0.1619,
+       45.1599
+      ],
+      [
+       0.5575,
+       45.6301
+      ],
+      [
+       16.3779,
+       49.5801
+      ],
+      [
+       31.1478,
+       49.2091
+      ],
+      [
+       31.8686,
+       48.9328
+      ],
+      [
+       32.0842,
+       48.5445
+      ],
+      [
+       31.8144,
+       48.0297
+      ],
+      [
+       31.0828,
+       47.7865
+      ],
+      [
+       14.9622,
+       45.7589
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

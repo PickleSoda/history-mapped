@@ -1,0 +1,3732 @@
+{
+ "schema": 3,
+ "slug": "haitian-revolution",
+ "kind": "war",
+ "entity": {
+  "name": "Haitian Revolution",
+  "wikidata": "Q689128"
+ },
+ "title": "The Haitian Revolution, 1791-1804",
+ "date_label": "1791–1804",
+ "year": 1791,
+ "period": {
+  "start": {
+   "year": 1791,
+   "month": 8
+  },
+  "end": {
+   "year": 1804,
+   "month": 1
+  }
+ },
+ "camera": {
+  "center": [
+   -72.6,
+   19.1
+  ],
+  "zoom": 6.4
+ },
+ "intro": "On the night of 21 August 1791 the enslaved people of the north of Saint-Domingue, the richest colony in\n        the Caribbean, rose against their masters. What followed was more than twelve years of war among rebels, free men of colour,\n        white planters, republican commissioners, and the armies of Spain, Britain and Napoleonic France. The story\n        follows the revolt from Bois Caïman, the emancipation decrees, the invasions and the rise of Toussaint Louverture\n        to the French expedition of 1802, the renewed rising under Dessalines, the victory at Vertières and the\n        declaration of independence at Gonaïves on 1 January 1804. It remains the only slave rebellion to have won a nation its independence.",
+ "outcome": "Haiti declared independence on 1 January 1804, the first independent nation in Latin America and the only one whose independence was won by a successful slave rebellion.",
+ "uncertainty": "Every unit path, the Atlantic crossings of Leclerc's fleet and of Toussaint, and all shaded areas\n        (the northern rising, the southern rising, the third of the colony in 1792, the British enclaves and Rigaud's\n        south) are reconstructed from named towns. The sources give no exact site for the Bois Caïman ceremony (the\n        woods near Le Cap, or the northern mountains); the mapped point is Wikidata's. Sources differ on the date of the ceremony (14, 21 or 24 August), one critic doubts it took place at all, and\n        casualty estimates vary widely.\n        Toussaint's position before May 1794 and the British enclave dates are approximate.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Rebels and Haitian army",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "France",
+   "style": "fill"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Britain",
+   "style": "fill"
+  },
+  {
+   "swatch": "#ca8a04",
+   "label": "Spain",
+   "style": "fill"
+  },
+  {
+   "swatch": "#475569",
+   "label": "Voyage (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Haitian Revolution — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Haitian_Revolution",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Crête-à-Pierrot — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%AAte-%C3%A0-Pierrot",
+   "kind": "web"
+  },
+  {
+   "title": "Bois Caïman — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bois_Ca%C3%AFman",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "rebels",
+   "name": "Insurgents and Haitian army",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Saint-Domingue",
+    "wikidata": "Q861551"
+   }
+  },
+  {
+   "id": "france",
+   "name": "France",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "French First Republic",
+    "wikidata": "Q58296"
+   }
+  },
+  {
+   "id": "britain",
+   "name": "Britain",
+   "color": "#dc2626",
+   "polity": {
+    "name": "Kingdom of Great Britain",
+    "wikidata": "Q161885"
+   }
+  },
+  {
+   "id": "spain",
+   "name": "Spain",
+   "color": "#ca8a04",
+   "polity": {
+    "name": "Spanish Empire",
+    "wikidata": "Q80702"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "rebels-n",
+   "side": "rebels",
+   "kind": "army",
+   "label": "Insurgents of the north"
+  },
+  {
+   "id": "rebels-s",
+   "side": "rebels",
+   "kind": "army",
+   "label": "Romaine's insurgents"
+  },
+  {
+   "id": "republic",
+   "side": "france",
+   "kind": "army",
+   "label": "Republican commissioners' troops"
+  },
+  {
+   "id": "british-fleet",
+   "side": "britain",
+   "kind": "fleet",
+   "label": "British fleet"
+  },
+  {
+   "id": "spain-army",
+   "side": "spain",
+   "kind": "army",
+   "label": "Spanish army"
+  },
+  {
+   "id": "toussaint",
+   "side": "rebels",
+   "kind": "army",
+   "label": "Toussaint's army"
+  },
+  {
+   "id": "rigaud",
+   "side": "france",
+   "kind": "army",
+   "label": "Rigaud's army"
+  },
+  {
+   "id": "french-fleet",
+   "side": "france",
+   "kind": "fleet",
+   "label": "Leclerc's fleet"
+  },
+  {
+   "id": "leclerc",
+   "side": "france",
+   "kind": "army",
+   "label": "Leclerc's army"
+  },
+  {
+   "id": "dessalines",
+   "side": "rebels",
+   "kind": "army",
+   "label": "Dessalines' army"
+  },
+  {
+   "id": "tou-ship",
+   "side": "france",
+   "kind": "ship",
+   "label": "Ship carrying Toussaint"
+  }
+ ],
+ "features": [
+  {
+   "id": "cap",
+   "kind": "port",
+   "label": "Le Cap",
+   "at": [
+    -72.2,
+    19.75
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cap-Haïtien",
+    "wikidata": "Q216835"
+   }
+  },
+  {
+   "id": "pap",
+   "kind": "port",
+   "label": "Port-au-Prince",
+   "at": [
+    -72.34,
+    18.547
+   ],
+   "active": false,
+   "entity": {
+    "name": "Port-au-Prince",
+    "wikidata": "Q34261"
+   }
+  },
+  {
+   "id": "jacmel",
+   "kind": "city",
+   "label": "Jacmel",
+   "at": [
+    -72.535,
+    18.234
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jacmel",
+    "wikidata": "Q923362"
+   }
+  },
+  {
+   "id": "leogane",
+   "kind": "city",
+   "label": "Léogâne",
+   "at": [
+    -72.633,
+    18.511
+   ],
+   "active": false
+  },
+  {
+   "id": "jeremie",
+   "kind": "port",
+   "label": "Jérémie",
+   "at": [
+    -74.114,
+    18.647
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jérémie",
+    "wikidata": "Q986301"
+   }
+  },
+  {
+   "id": "mole",
+   "kind": "port",
+   "label": "Môle-Saint-Nicolas",
+   "at": [
+    -73.377,
+    19.807
+   ],
+   "active": false
+  },
+  {
+   "id": "gonaives",
+   "kind": "city",
+   "label": "Gonaïves",
+   "at": [
+    -72.688,
+    19.446
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gonaïves",
+    "wikidata": "Q852550"
+   }
+  },
+  {
+   "id": "tiburon",
+   "kind": "city",
+   "label": "Tiburon",
+   "at": [
+    -74.396,
+    18.327
+   ],
+   "active": false
+  },
+  {
+   "id": "raphael",
+   "kind": "city",
+   "label": "Saint-Raphaël",
+   "at": [
+    -72.199,
+    19.439
+   ],
+   "active": false
+  },
+  {
+   "id": "boiscaiman",
+   "kind": "site",
+   "label": "Bois Caïman, 14 August 1791",
+   "at": [
+    -72.273,
+    19.723
+   ],
+   "entity": {
+    "name": "Bois Caïman",
+    "wikidata": "Q3010371"
+   },
+   "active": false
+  },
+  {
+   "id": "crete",
+   "kind": "site",
+   "label": "Crête-à-Pierrot, March 1802",
+   "at": [
+    -72.45,
+    19.117
+   ],
+   "entity": {
+    "name": "Battle of Crête-à-Pierrot",
+    "wikidata": "Q3486058"
+   },
+   "active": false
+  },
+  {
+   "id": "vertieres",
+   "kind": "site",
+   "label": "Vertières, 18 November 1803",
+   "at": [
+    -72.2244,
+    19.7333
+   ],
+   "entity": {
+    "name": "Battle of Vertières",
+    "wikidata": "Q2484240"
+   },
+   "active": false
+  },
+  {
+   "id": "joux",
+   "kind": "site",
+   "label": "Fort de Joux",
+   "at": [
+    6.374,
+    46.872
+   ],
+   "entity": {
+    "name": "Fort de Joux",
+    "wikidata": "Q1090706"
+   },
+   "active": false
+  },
+  {
+   "id": "north-rising",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Northern Province in revolt, 1791",
+   "area": [
+    [
+     -72.2863,
+     19.2305
+    ],
+    [
+     -72.3877,
+     19.2237
+    ],
+    [
+     -72.451,
+     19.2475
+    ],
+    [
+     -72.8529,
+     19.5922
+    ],
+    [
+     -72.8896,
+     19.722
+    ],
+    [
+     -72.8205,
+     19.8396
+    ],
+    [
+     -72.7205,
+     19.8788
+    ],
+    [
+     -72.1517,
+     19.924
+    ],
+    [
+     -71.7609,
+     19.6732
+    ],
+    [
+     -71.7093,
+     19.5427
+    ],
+    [
+     -71.772,
+     19.4167
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rebels"
+  },
+  {
+   "id": "south-rising",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Southern rising, 1791",
+   "area": [
+    [
+     -72.3734,
+     18.2854
+    ],
+    [
+     -72.3697,
+     18.1948
+    ],
+    [
+     -72.4179,
+     18.1165
+    ],
+    [
+     -72.5028,
+     18.075
+    ],
+    [
+     -72.5978,
+     18.0835
+    ],
+    [
+     -72.9835,
+     18.3166
+    ],
+    [
+     -73.0324,
+     18.4019
+    ],
+    [
+     -73.0318,
+     18.4672
+    ],
+    [
+     -72.9535,
+     18.5714
+    ],
+    [
+     -72.69,
+     18.6636
+    ],
+    [
+     -72.5899,
+     18.6676
+    ],
+    [
+     -72.485,
+     18.5917
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rebels"
+  },
+  {
+   "id": "rebel-third",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Rebel-held north, 1792 (a guess)",
+   "area": [
+    [
+     -71.8641,
+     19.1585
+    ],
+    [
+     -71.9383,
+     19.0784
+    ],
+    [
+     -72.0508,
+     19.0739
+    ],
+    [
+     -72.7638,
+     19.3316
+    ],
+    [
+     -72.8188,
+     19.3914
+    ],
+    [
+     -72.821,
+     19.4957
+    ],
+    [
+     -72.7437,
+     19.5703
+    ],
+    [
+     -72.3282,
+     19.6522
+    ],
+    [
+     -71.8353,
+     19.6782
+    ],
+    [
+     -71.7523,
+     19.6111
+    ],
+    [
+     -71.7378,
+     19.5342
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rebels"
+  },
+  {
+   "id": "brit-jeremie",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "British at Jérémie",
+   "area": [
+    [
+     -73.8414,
+     18.7172
+    ],
+    [
+     -73.7701,
+     18.6055
+    ],
+    [
+     -73.7653,
+     18.5178
+    ],
+    [
+     -73.8237,
+     18.3997
+    ],
+    [
+     -73.9414,
+     18.3321
+    ],
+    [
+     -74.1209,
+     18.3566
+    ],
+    [
+     -74.3037,
+     18.5121
+    ],
+    [
+     -74.3438,
+     18.5911
+    ],
+    [
+     -74.3183,
+     18.7615
+    ],
+    [
+     -74.1729,
+     18.8648
+    ],
+    [
+     -73.9929,
+     18.8404
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "britain"
+  },
+  {
+   "id": "brit-mole",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "British at Môle-Saint-Nicolas",
+   "area": [
+    [
+     -73.0862,
+     19.8664
+    ],
+    [
+     -73.0072,
+     19.7788
+    ],
+    [
+     -72.9932,
+     19.6647
+    ],
+    [
+     -73.0489,
+     19.5625
+    ],
+    [
+     -73.1554,
+     19.5067
+    ],
+    [
+     -73.3135,
+     19.5336
+    ],
+    [
+     -73.5228,
+     19.6645
+    ],
+    [
+     -73.5824,
+     19.7647
+    ],
+    [
+     -73.5541,
+     19.9138
+    ],
+    [
+     -73.4219,
+     20.0003
+    ],
+    [
+     -73.3001,
+     19.9912
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "britain"
+  },
+  {
+   "id": "brit-pap",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "British around Port-au-Prince",
+   "area": [
+    [
+     -72.5436,
+     18.6131
+    ],
+    [
+     -72.5621,
+     18.6895
+    ],
+    [
+     -72.5326,
+     18.7627
+    ],
+    [
+     -72.4651,
+     18.808
+    ],
+    [
+     -72.3824,
+     18.8101
+    ],
+    [
+     -72.2963,
+     18.7468
+    ],
+    [
+     -72.205,
+     18.5896
+    ],
+    [
+     -72.2028,
+     18.5113
+    ],
+    [
+     -72.2696,
+     18.4298
+    ],
+    [
+     -72.3776,
+     18.4169
+    ],
+    [
+     -72.4475,
+     18.4586
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "britain"
+  },
+  {
+   "id": "rigaud-south",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Rigaud's south",
+   "area": [
+    [
+     -73.7422,
+     17.9703
+    ],
+    [
+     -74.4906,
+     18.1209
+    ],
+    [
+     -74.6178,
+     18.2484
+    ],
+    [
+     -74.6098,
+     18.4239
+    ],
+    [
+     -74.5529,
+     18.4955
+    ],
+    [
+     -74.4246,
+     18.5502
+    ],
+    [
+     -73.2796,
+     18.674
+    ],
+    [
+     -72.4669,
+     18.4493
+    ],
+    [
+     -72.3834,
+     18.4067
+    ],
+    [
+     -72.3069,
+     18.2944
+    ],
+    [
+     -72.3313,
+     18.1196
+    ],
+    [
+     -72.4807,
+     18.0152
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "france"
+  },
+  {
+   "id": "voyage-fr",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Leclerc's expedition, 1802",
+   "line": [
+    [
+     -4.49,
+     48.39
+    ],
+    [
+     -5.4961,
+     47.8692
+    ],
+    [
+     -6.4821,
+     47.3398
+    ],
+    [
+     -7.4483,
+     46.8021
+    ],
+    [
+     -8.3953,
+     46.2564
+    ],
+    [
+     -9.3234,
+     45.7031
+    ],
+    [
+     -10.2333,
+     45.1424
+    ],
+    [
+     -11.1253,
+     44.5746
+    ],
+    [
+     -12.0,
+     44.0
+    ],
+    [
+     -13.1138,
+     43.6345
+    ],
+    [
+     -14.2139,
+     43.2584
+    ],
+    [
+     -15.3003,
+     42.8718
+    ],
+    [
+     -16.373,
+     42.4751
+    ],
+    [
+     -17.432,
+     42.0685
+    ],
+    [
+     -18.4774,
+     41.6523
+    ],
+    [
+     -19.5092,
+     41.2268
+    ],
+    [
+     -20.5275,
+     40.7921
+    ],
+    [
+     -21.5325,
+     40.3486
+    ],
+    [
+     -22.5241,
+     39.8966
+    ],
+    [
+     -23.5027,
+     39.4362
+    ],
+    [
+     -24.4683,
+     38.9677
+    ],
+    [
+     -25.4212,
+     38.4914
+    ],
+    [
+     -26.3614,
+     38.0074
+    ],
+    [
+     -27.2892,
+     37.5161
+    ],
+    [
+     -28.2047,
+     37.0176
+    ],
+    [
+     -29.1083,
+     36.5122
+    ],
+    [
+     -30.0,
+     36.0
+    ],
+    [
+     -31.0328,
+     35.696
+    ],
+    [
+     -32.0576,
+     35.3832
+    ],
+    [
+     -33.0744,
+     35.0618
+    ],
+    [
+     -34.0832,
+     34.732
+    ],
+    [
+     -35.0838,
+     34.3939
+    ],
+    [
+     -36.0763,
+     34.0478
+    ],
+    [
+     -37.0606,
+     33.6937
+    ],
+    [
+     -38.0367,
+     33.3319
+    ],
+    [
+     -39.0047,
+     32.9626
+    ],
+    [
+     -39.9646,
+     32.5858
+    ],
+    [
+     -40.9163,
+     32.2018
+    ],
+    [
+     -41.86,
+     31.8108
+    ],
+    [
+     -42.7956,
+     31.4128
+    ],
+    [
+     -43.7233,
+     31.0081
+    ],
+    [
+     -44.643,
+     30.5968
+    ],
+    [
+     -45.5549,
+     30.1791
+    ],
+    [
+     -46.4591,
+     29.7552
+    ],
+    [
+     -47.3556,
+     29.3251
+    ],
+    [
+     -48.2445,
+     28.8892
+    ],
+    [
+     -49.1259,
+     28.4474
+    ],
+    [
+     -50.0,
+     28.0
+    ],
+    [
+     -50.9204,
+     27.7207
+    ],
+    [
+     -51.836,
+     27.4354
+    ],
+    [
+     -52.7468,
+     27.1441
+    ],
+    [
+     -53.6529,
+     26.847
+    ],
+    [
+     -54.5541,
+     26.5441
+    ],
+    [
+     -55.4506,
+     26.2356
+    ],
+    [
+     -56.3423,
+     25.9216
+    ],
+    [
+     -57.2292,
+     25.6021
+    ],
+    [
+     -58.1114,
+     25.2773
+    ],
+    [
+     -58.9888,
+     24.9473
+    ],
+    [
+     -59.8614,
+     24.6122
+    ],
+    [
+     -60.7294,
+     24.272
+    ],
+    [
+     -61.5927,
+     23.927
+    ],
+    [
+     -62.4514,
+     23.5772
+    ],
+    [
+     -63.3055,
+     23.2227
+    ],
+    [
+     -64.155,
+     22.8636
+    ],
+    [
+     -65.0,
+     22.5
+    ],
+    [
+     -65.9246,
+     22.2628
+    ],
+    [
+     -66.8461,
+     22.0203
+    ],
+    [
+     -67.7644,
+     21.7727
+    ],
+    [
+     -68.6795,
+     21.5201
+    ],
+    [
+     -69.5913,
+     21.2625
+    ],
+    [
+     -70.5,
+     21.0
+    ],
+    [
+     -71.0693,
+     20.6518
+    ],
+    [
+     -71.6359,
+     20.3018
+    ],
+    [
+     -72.2,
+     19.95
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "france"
+  },
+  {
+   "id": "voyage-tou",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Toussaint taken to France, 1802",
+   "line": [
+    [
+     -72.2,
+     19.95
+    ],
+    [
+     -71.4799,
+     20.4794
+    ],
+    [
+     -70.7548,
+     21.0059
+    ],
+    [
+     -70.0246,
+     21.5293
+    ],
+    [
+     -69.2891,
+     22.0494
+    ],
+    [
+     -68.5482,
+     22.5663
+    ],
+    [
+     -67.8018,
+     23.0797
+    ],
+    [
+     -67.0496,
+     23.5896
+    ],
+    [
+     -66.2916,
+     24.0959
+    ],
+    [
+     -65.5276,
+     24.5984
+    ],
+    [
+     -64.7575,
+     25.097
+    ],
+    [
+     -63.9811,
+     25.5916
+    ],
+    [
+     -63.1983,
+     26.082
+    ],
+    [
+     -62.4089,
+     26.5682
+    ],
+    [
+     -61.6128,
+     27.0501
+    ],
+    [
+     -60.8099,
+     27.5274
+    ],
+    [
+     -60.0,
+     28.0
+    ],
+    [
+     -59.1061,
+     28.3522
+    ],
+    [
+     -58.2063,
+     28.6986
+    ],
+    [
+     -57.3005,
+     29.039
+    ],
+    [
+     -56.3889,
+     29.3732
+    ],
+    [
+     -55.4712,
+     29.7013
+    ],
+    [
+     -54.5477,
+     30.0229
+    ],
+    [
+     -53.6181,
+     30.3381
+    ],
+    [
+     -52.6827,
+     30.6466
+    ],
+    [
+     -51.7413,
+     30.9484
+    ],
+    [
+     -50.794,
+     31.2434
+    ],
+    [
+     -49.8408,
+     31.5313
+    ],
+    [
+     -48.8818,
+     31.8122
+    ],
+    [
+     -47.9171,
+     32.0858
+    ],
+    [
+     -46.9466,
+     32.352
+    ],
+    [
+     -45.9705,
+     32.6108
+    ],
+    [
+     -44.9888,
+     32.862
+    ],
+    [
+     -44.0016,
+     33.1055
+    ],
+    [
+     -43.0091,
+     33.3411
+    ],
+    [
+     -42.0112,
+     33.5688
+    ],
+    [
+     -41.0081,
+     33.7885
+    ],
+    [
+     -40.0,
+     34.0
+    ],
+    [
+     -39.0898,
+     34.4252
+    ],
+    [
+     -38.1703,
+     34.8435
+    ],
+    [
+     -37.2415,
+     35.2549
+    ],
+    [
+     -36.3033,
+     35.6591
+    ],
+    [
+     -35.3557,
+     36.0559
+    ],
+    [
+     -34.3986,
+     36.4453
+    ],
+    [
+     -33.4318,
+     36.8269
+    ],
+    [
+     -32.4556,
+     37.2006
+    ],
+    [
+     -31.4696,
+     37.5662
+    ],
+    [
+     -30.4741,
+     37.9235
+    ],
+    [
+     -29.469,
+     38.2724
+    ],
+    [
+     -28.4543,
+     38.6126
+    ],
+    [
+     -27.4301,
+     38.9439
+    ],
+    [
+     -26.3963,
+     39.2662
+    ],
+    [
+     -25.3532,
+     39.5793
+    ],
+    [
+     -24.3007,
+     39.883
+    ],
+    [
+     -23.239,
+     40.1771
+    ],
+    [
+     -22.1682,
+     40.4614
+    ],
+    [
+     -21.0885,
+     40.7358
+    ],
+    [
+     -20.0,
+     41.0
+    ],
+    [
+     -19.0666,
+     41.4509
+    ],
+    [
+     -18.1202,
+     41.8941
+    ],
+    [
+     -17.1608,
+     42.3294
+    ],
+    [
+     -16.1881,
+     42.7567
+    ],
+    [
+     -15.202,
+     43.1755
+    ],
+    [
+     -14.2024,
+     43.5858
+    ],
+    [
+     -13.1893,
+     43.9873
+    ],
+    [
+     -12.1625,
+     44.3797
+    ],
+    [
+     -11.1221,
+     44.7628
+    ],
+    [
+     -10.0679,
+     45.1363
+    ],
+    [
+     -9.0,
+     45.5
+    ],
+    [
+     -8.1927,
+     46.0421
+    ],
+    [
+     -7.3695,
+     46.5783
+    ],
+    [
+     -6.5299,
+     47.1085
+    ],
+    [
+     -5.6736,
+     47.6325
+    ],
+    [
+     -4.8,
+     48.15
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "france"
+  }
+ ],
+ "steps": [
+  {
+   "id": "bois-caiman",
+   "title": "Bois Caïman and the plain of the north",
+   "time": "August 1791",
+   "narrative": "Saint-Domingue produced sugar and coffee for France with the labour of several hundred thousand enslaved people, and a quarrel between white planters and free men of colour had already unsettled it. On 14 August a vodou ceremony at Bois Caïman, led by Dutty Boukman, is remembered as the signal. In the night of 21 August the plantations of the Northern Province rose. Within ten days the insurgents held the whole province and the whites kept only a few fortified camps. The rebels did not yet ask for independence: most claimed to fight for the king of France, who they believed had freed them.",
+   "positions": {
+    "rebels-n": {
+     "at": [
+      -72.2,
+      19.75
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rebels-n",
+     "type": "advance",
+     "path": [
+      [
+       -72.273,
+       19.723
+      ],
+      [
+       -72.2,
+       19.75
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1791,
+    "month": 8,
+    "end": {
+     "year": 1791,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -72.4,
+     19.4
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "role": "the colony",
+     "show": true
+    },
+    {
+     "name": "French constitutional monarchy",
+     "wikidata": "Q69323",
+     "role": "metropole",
+     "show": true
+    },
+    {
+     "name": "Dutty Boukman",
+     "wikidata": "Q1268017",
+     "role": "vodou priest and leader"
+    },
+    {
+     "name": "Bois Caïman",
+     "wikidata": "Q3010371",
+     "role": "ceremony site"
+    }
+   ],
+   "features": {
+    "north-rising": {
+     "active": true
+    },
+    "boiscaiman": {
+     "active": true
+    },
+    "cap": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "south-rising",
+   "title": "Fire in the south",
+   "time": "September to December 1791",
+   "narrative": "In the south, from September, some thirteen thousand slaves under Romaine-la-Prophétesse burned plantations, freed the enslaved and occupied Léogâne and Jacmel. In the north, within two months of the rising, the rebels killed some 4,000 whites and burned or destroyed 180 sugar estates and hundreds of coffee and indigo plantations; the surviving whites formed militias and struck back, killing about 15,000 Black people. Violence on both sides set a pattern that the war never lost. The uprising in the south was later put down, in 1792, by a coalition of whites, rich free Black groups and an official sent from France.",
+   "positions": {
+    "rebels-s": {
+     "at": [
+      -72.535,
+      18.234
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rebels-s",
+     "type": "advance",
+     "path": [
+      [
+       -72.865,
+       18.433
+      ],
+      [
+       -72.633,
+       18.511
+      ],
+      [
+       -72.6,
+       18.35
+      ],
+      [
+       -72.535,
+       18.234
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1791,
+    "month": 9,
+    "end": {
+     "year": 1791,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -72.6,
+     18.9
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "show": true
+    },
+    {
+     "name": "Jacmel",
+     "wikidata": "Q923362",
+     "role": "occupied and burned"
+    }
+   ],
+   "features": {
+    "south-rising": {
+     "active": true
+    },
+    "jacmel": {
+     "active": true,
+     "state": "burning"
+    },
+    "leogane": {
+     "active": true,
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "commissioners",
+   "title": "France concedes and sends troops",
+   "time": "1792",
+   "narrative": "By 1792 the rebels controlled about a third of Saint-Domingue. The National Assembly granted civil and political rights to free men of colour in March and sent some 6,000 soldiers. A new commissioner from Paris, Léger-Félicité Sonthonax, fell out with the planters, whom he took for royalists. Many rebel leaders still professed loyalty to the French king. The source does not say which third of the colony the rebels held, so the shaded area on the northern plain, which stops short of Le Cap, is only a guess.",
+   "positions": {
+    "rebels-s": {
+     "state": "hidden"
+    },
+    "rebels-n": {
+     "at": [
+      -72.688,
+      19.446
+     ]
+    },
+    "republic": {
+     "at": [
+      -72.2,
+      19.75
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rebels-n",
+     "type": "march",
+     "path": [
+      [
+       -72.2,
+       19.75
+      ],
+      [
+       -72.45,
+       19.6
+      ],
+      [
+       -72.6,
+       19.5
+      ],
+      [
+       -72.688,
+       19.446
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "republic",
+     "type": "landing",
+     "path": [
+      [
+       -71.9,
+       20.0
+      ],
+      [
+       -72.2,
+       19.75
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1792,
+    "month": 3,
+    "end": {
+     "year": 1792,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -72.3,
+     19.4
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "show": true
+    },
+    {
+     "name": "French constitutional monarchy",
+     "wikidata": "Q69323",
+     "role": "granted rights, sent troops",
+     "show": true
+    },
+    {
+     "name": "Léger-Félicité Sonthonax",
+     "wikidata": "Q1050194",
+     "role": "commissioner"
+    }
+   ],
+   "features": {
+    "north-rising": {
+     "active": false
+    },
+    "south-rising": {
+     "active": false
+    },
+    "jacmel": {
+     "state": "held"
+    },
+    "leogane": {
+     "state": "held"
+    },
+    "rebel-third": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "emancipation",
+   "title": "Freedom proclaimed in the colony",
+   "time": "August to October 1793",
+   "narrative": "To keep the colony for the republic against Britain, Spain and the French royalists, the commissioners offered freedom to slaves who would fight for them. On 29 August 1793 Sonthonax proclaimed the abolition of slavery in the Northern Province and on 31 October Étienne Polverel did the same in the west and south. Sonthonax later refused two ultimatums from a British commodore to surrender Port-au-Prince. The route of the republican troops between the north and the capital is not documented and is drawn only as a plausible line along the coast.",
+   "positions": {
+    "rebels-n": {
+     "state": "hidden"
+    },
+    "republic": {
+     "at": [
+      -72.34,
+      18.547
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "republic",
+     "type": "march",
+     "path": [
+      [
+       -72.2,
+       19.75
+      ],
+      [
+       -72.688,
+       19.446
+      ],
+      [
+       -72.7,
+       19.102
+      ],
+      [
+       -72.34,
+       18.547
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1793,
+    "month": 8,
+    "end": {
+     "year": 1793,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -72.4,
+     19.1
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "show": true
+    },
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "the commissioners' state",
+     "show": true
+    },
+    {
+     "name": "Étienne Polverel",
+     "wikidata": "Q3296729",
+     "role": "commissioner"
+    },
+    {
+     "name": "Léger-Félicité Sonthonax",
+     "wikidata": "Q1050194",
+     "role": "commissioner"
+    }
+   ],
+   "features": {
+    "rebel-third": {
+     "active": false
+    },
+    "pap": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "britain-spain",
+   "title": "Britain and Spain strike",
+   "time": "From September 1793",
+   "narrative": "France declared war on Britain in 1793. White planters begged Jamaica for help against the republican commissioners and London, which prized the colony's wealth and feared rebellion in its own islands, agreed. A small British force landed and could hold only a few coastal enclaves, including Jérémie and Môle-Saint-Nicolas. From the Spanish east a force under Captain-General García marched into the north, and Toussaint Louverture, the ablest rebel general, joined it as a Spanish officer. By August 1793 only about 3,500 French soldiers were left on the island.",
+   "positions": {
+    "british-fleet": {
+     "at": [
+      -73.9,
+      18.85
+     ]
+    },
+    "spain-army": {
+     "at": [
+      -71.726,
+      19.549
+     ]
+    },
+    "toussaint": {
+     "at": [
+      -71.726,
+      19.549
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "british-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -76.79,
+       17.97
+      ],
+      [
+       -75.0,
+       18.4
+      ],
+      [
+       -74.6,
+       18.8
+      ],
+      [
+       -73.9,
+       18.85
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "spain-army",
+     "type": "advance",
+     "path": [
+      [
+       -70.69,
+       19.45
+      ],
+      [
+       -71.1,
+       19.5
+      ],
+      [
+       -71.726,
+       19.549
+      ]
+     ]
+    },
+    {
+     "unit": "toussaint",
+     "type": "march",
+     "path": [
+      [
+       -71.9,
+       19.45
+      ],
+      [
+       -71.726,
+       19.549
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1793,
+    "month": 9,
+    "end": {
+     "year": 1793,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -73.0,
+     19.3
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "landed troops from Jamaica",
+     "show": true
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "invaded from the east",
+     "show": true
+    },
+    {
+     "name": "Toussaint Louverture",
+     "wikidata": "Q205783",
+     "role": "joined the Spanish"
+    },
+    {
+     "name": "Jérémie",
+     "wikidata": "Q986301",
+     "role": "British enclave"
+    },
+    {
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "show": true
+    }
+   ],
+   "features": {
+    "brit-jeremie": {
+     "active": true
+    },
+    "brit-mole": {
+     "active": true
+    },
+    "jeremie": {
+     "active": true,
+     "state": "captured",
+     "by": "britain"
+    },
+    "mole": {
+     "active": true,
+     "state": "captured",
+     "by": "britain"
+    }
+   }
+  },
+  {
+   "id": "toussaint-turns",
+   "title": "Toussaint changes sides",
+   "time": "February to December 1794",
+   "narrative": "On 4 February 1794 the Convention in Paris abolished slavery in all the colonies and made every man there a French citizen. In May Toussaint, who had been suspicious of the republic, turned on his Spanish allies, ambushing them as they left mass at Saint-Raphaël on 6 May, and soon drove them out. In the south André Rigaud held the British off, stormed Léogâne and retook Tiburon by surprise on Christmas Day. Yellow fever killed most of the British: of General Grey's 7,000 men sent to the West Indies, about 5,000 died of it.",
+   "positions": {
+    "republic": {
+     "state": "hidden"
+    },
+    "toussaint": {
+     "at": [
+      -72.199,
+      19.439
+     ]
+    },
+    "spain-army": {
+     "at": [
+      -70.69,
+      19.45
+     ]
+    },
+    "rigaud": {
+     "at": [
+      -74.396,
+      18.327
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "toussaint",
+     "type": "march",
+     "path": [
+      [
+       -71.726,
+       19.549
+      ],
+      [
+       -71.9,
+       19.4
+      ],
+      [
+       -72.199,
+       19.439
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "spain-army",
+     "type": "retreat",
+     "path": [
+      [
+       -71.726,
+       19.549
+      ],
+      [
+       -71.4,
+       19.5
+      ],
+      [
+       -70.69,
+       19.45
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "rigaud",
+     "type": "attack",
+     "path": [
+      [
+       -73.751,
+       18.195
+      ],
+      [
+       -74.1,
+       18.3
+      ],
+      [
+       -74.396,
+       18.327
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1794,
+    "month": 2,
+    "end": {
+     "year": 1794,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -73.0,
+     19.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "decreed abolition",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "show": true
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "show": true
+    },
+    {
+     "name": "André Rigaud",
+     "wikidata": "Q289738",
+     "role": "southern commander"
+    },
+    {
+     "name": "Yellow fever",
+     "wikidata": "Q154874",
+     "role": "killed the British army"
+    }
+   ],
+   "features": {
+    "rigaud-south": {
+     "active": true
+    },
+    "brit-pap": {
+     "active": true
+    },
+    "pap": {
+     "state": "captured",
+     "by": "britain"
+    },
+    "tiburon": {
+     "active": true,
+     "state": "captured",
+     "by": "france"
+    },
+    "raphael": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "great-push",
+   "title": "Britain's \"great push\"",
+   "time": "March to December 1796",
+   "narrative": "Pitt's government sent the largest expedition Britain had yet mounted, about 30,000 men in 200 ships. It sailed in November 1795, was wrecked by a storm and set out again. Under Abercromby it reached the West Indies in March 1796 and sent Major General Forbes to British-held Port-au-Prince. His attempt on French-held Léogâne ended in disaster against ditch and palisade, for he had not brought heavy guns. Sickness did the rest, and service in the islands was already known as a death sentence.",
+   "positions": {
+    "spain-army": {
+     "state": "hidden"
+    },
+    "british-fleet": {
+     "at": [
+      -72.34,
+      18.547
+     ]
+    },
+    "toussaint": {
+     "at": [
+      -72.688,
+      19.446
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "british-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -73.9,
+       18.85
+      ],
+      [
+       -73.4,
+       18.9
+      ],
+      [
+       -72.9,
+       18.7
+      ],
+      [
+       -72.34,
+       18.547
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "toussaint",
+     "type": "march",
+     "path": [
+      [
+       -72.199,
+       19.439
+      ],
+      [
+       -72.0,
+       19.3
+      ],
+      [
+       -72.4,
+       19.35
+      ],
+      [
+       -72.688,
+       19.446
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1796,
+    "month": 3,
+    "end": {
+     "year": 1796,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -72.8,
+     18.8
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "the great expedition",
+     "show": true
+    },
+    {
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "show": true
+    },
+    {
+     "name": "Port-au-Prince",
+     "wikidata": "Q34261",
+     "role": "British-held capital"
+    }
+   ],
+   "features": {
+    "leogane": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "withdrawal",
+   "title": "The British leave",
+   "time": "May to December 1798",
+   "narrative": "In July 1797 Simcoe and Maitland went to London to urge total withdrawal. Maitland returned with authority to leave Port-au-Prince at least, met Toussaint on 10 May 1798 for an armistice and left the city on 18 May. On 31 August the two men agreed that the British would quit all of Saint-Domingue, Toussaint promising not to meddle in Jamaica. Rigaud took Jérémie without a fight and Toussaint entered the fortress of Môle-Saint-Nicolas at the end of the year.",
+   "positions": {
+    "toussaint": {
+     "at": [
+      -72.34,
+      18.547
+     ]
+    },
+    "british-fleet": {
+     "at": [
+      -76.79,
+      17.97
+     ]
+    },
+    "rigaud": {
+     "at": [
+      -74.114,
+      18.647
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "toussaint",
+     "type": "march",
+     "path": [
+      [
+       -72.688,
+       19.446
+      ],
+      [
+       -72.7,
+       19.102
+      ],
+      [
+       -72.34,
+       18.547
+      ]
+     ]
+    },
+    {
+     "unit": "british-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -72.34,
+       18.547
+      ],
+      [
+       -74.6,
+       18.2
+      ],
+      [
+       -75.8,
+       17.9
+      ],
+      [
+       -76.79,
+       17.97
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "rigaud",
+     "type": "march",
+     "path": [
+      [
+       -74.396,
+       18.327
+      ],
+      [
+       -74.0,
+       18.35
+      ],
+      [
+       -74.114,
+       18.647
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798,
+    "month": 5,
+    "end": {
+     "year": 1798,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -73.2,
+     19.0
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Thomas Maitland",
+     "wikidata": "Q3104280",
+     "role": "British commander"
+    },
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "show": true
+    },
+    {
+     "name": "Toussaint Louverture",
+     "wikidata": "Q205783",
+     "role": "took the ports"
+    },
+    {
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "show": true
+    }
+   ],
+   "features": {
+    "brit-pap": {
+     "active": false
+    },
+    "brit-jeremie": {
+     "active": false
+    },
+    "brit-mole": {
+     "active": false
+    },
+    "pap": {
+     "state": "held"
+    },
+    "jeremie": {
+     "state": "captured",
+     "by": "france"
+    },
+    "mole": {
+     "state": "captured",
+     "by": "france"
+    }
+   }
+  },
+  {
+   "id": "war-of-south",
+   "title": "Toussaint against Rigaud",
+   "time": "June 1799 to March 1800",
+   "narrative": "With the British gone, Toussaint turned on Rigaud, who held the south. In June 1799 Rigaud opened the War of the South with a ruthless offensive at Petit-Goâve and Grand-Goâve. The United States, which saw Rigaud's French ties as a danger to its trade, backed Toussaint, and the frigate General Greene shelled Jacmel as he besieged it. Toussaint took Jacmel on 11 March 1800 and Rigaud escaped on a French schooner. Toussaint, still professing loyalty to France, now ruled the colony in everything but name.",
+   "positions": {
+    "rigaud": {
+     "at": [
+      -72.865,
+      18.433
+     ]
+    },
+    "toussaint": {
+     "at": [
+      -72.535,
+      18.234
+     ]
+    },
+    "british-fleet": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "rigaud",
+     "type": "attack",
+     "path": [
+      [
+       -74.114,
+       18.647
+      ],
+      [
+       -73.5,
+       18.4
+      ],
+      [
+       -73.0,
+       18.45
+      ],
+      [
+       -72.865,
+       18.433
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "toussaint",
+     "type": "advance",
+     "path": [
+      [
+       -72.34,
+       18.547
+      ],
+      [
+       -72.633,
+       18.511
+      ],
+      [
+       -72.6,
+       18.35
+      ],
+      [
+       -72.535,
+       18.234
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1799,
+    "month": 6,
+    "end": {
+     "year": 1800,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -73.0,
+     18.5
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "War of the South",
+     "wikidata": "Q4122570",
+     "role": "civil war"
+    },
+    {
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "show": true
+    },
+    {
+     "name": "Toussaint Louverture",
+     "wikidata": "Q205783",
+     "role": "victor"
+    },
+    {
+     "name": "André Rigaud",
+     "wikidata": "Q289738",
+     "role": "defeated"
+    }
+   ],
+   "features": {
+    "rigaud-south": {
+     "active": true
+    },
+    "jacmel": {
+     "active": true,
+     "state": "captured",
+     "by": "rebels"
+    }
+   }
+  },
+  {
+   "id": "leclerc",
+   "title": "Leclerc's expedition reaches Le Cap",
+   "time": "February 1802",
+   "narrative": "Napoleon Bonaparte, now ruler of France, sent a large army under his brother-in-law Charles Leclerc to restore French authority and, as many suspected, slavery. The fleet arrived off Le Cap on 2 February 1802. Henri Christophe, who held the town, refused to hand it over, and when the French attacked the Haitians set Le Cap on fire rather than yield it. On 17 February Leclerc outlawed Toussaint and Christophe. The French departure port and the course across the Atlantic are drawn as the usual passage.",
+   "positions": {
+    "toussaint": {
+     "state": "hidden"
+    },
+    "rigaud": {
+     "state": "hidden"
+    },
+    "french-fleet": {
+     "at": [
+      -72.2,
+      19.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "french-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -4.49,
+       48.39
+      ],
+      [
+       -12.0,
+       44.0
+      ],
+      [
+       -30.0,
+       36.0
+      ],
+      [
+       -50.0,
+       28.0
+      ],
+      [
+       -65.0,
+       22.5
+      ],
+      [
+       -70.5,
+       21.0
+      ],
+      [
+       -72.2,
+       19.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1802,
+    "month": 2
+   },
+   "camera": {
+    "center": [
+     -60.0,
+     30.0
+    ],
+    "zoom": 2.9
+   },
+   "entities": [
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "role": "sent the expedition",
+     "show": true
+    },
+    {
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "show": true
+    },
+    {
+     "name": "Charles Leclerc",
+     "wikidata": "Q503201",
+     "role": "expedition commander"
+    },
+    {
+     "name": "Henri Christophe",
+     "wikidata": "Q353458",
+     "role": "commander at Le Cap"
+    },
+    {
+     "name": "Cap-Haïtien",
+     "wikidata": "Q216835",
+     "role": "burned rather than surrendered"
+    }
+   ],
+   "features": {
+    "voyage-fr": {
+     "active": true,
+     "line": [
+      [
+       -4.49,
+       48.39
+      ],
+      [
+       -5.4961,
+       47.8692
+      ],
+      [
+       -6.4821,
+       47.3398
+      ],
+      [
+       -7.4483,
+       46.8021
+      ],
+      [
+       -8.3953,
+       46.2564
+      ],
+      [
+       -9.3234,
+       45.7031
+      ],
+      [
+       -10.2333,
+       45.1424
+      ],
+      [
+       -11.1253,
+       44.5746
+      ],
+      [
+       -12.0,
+       44.0
+      ],
+      [
+       -13.1138,
+       43.6345
+      ],
+      [
+       -14.2139,
+       43.2584
+      ],
+      [
+       -15.3003,
+       42.8718
+      ],
+      [
+       -16.373,
+       42.4751
+      ],
+      [
+       -17.432,
+       42.0685
+      ],
+      [
+       -18.4774,
+       41.6523
+      ],
+      [
+       -19.5092,
+       41.2268
+      ],
+      [
+       -20.5275,
+       40.7921
+      ],
+      [
+       -21.5325,
+       40.3486
+      ],
+      [
+       -22.5241,
+       39.8966
+      ],
+      [
+       -23.5027,
+       39.4362
+      ],
+      [
+       -24.4683,
+       38.9677
+      ],
+      [
+       -25.4212,
+       38.4914
+      ],
+      [
+       -26.3614,
+       38.0074
+      ],
+      [
+       -27.2892,
+       37.5161
+      ],
+      [
+       -28.2047,
+       37.0176
+      ],
+      [
+       -29.1083,
+       36.5122
+      ],
+      [
+       -30.0,
+       36.0
+      ],
+      [
+       -31.0328,
+       35.696
+      ],
+      [
+       -32.0576,
+       35.3832
+      ],
+      [
+       -33.0744,
+       35.0618
+      ],
+      [
+       -34.0832,
+       34.732
+      ],
+      [
+       -35.0838,
+       34.3939
+      ],
+      [
+       -36.0763,
+       34.0478
+      ],
+      [
+       -37.0606,
+       33.6937
+      ],
+      [
+       -38.0367,
+       33.3319
+      ],
+      [
+       -39.0047,
+       32.9626
+      ],
+      [
+       -39.9646,
+       32.5858
+      ],
+      [
+       -40.9163,
+       32.2018
+      ],
+      [
+       -41.86,
+       31.8108
+      ],
+      [
+       -42.7956,
+       31.4128
+      ],
+      [
+       -43.7233,
+       31.0081
+      ],
+      [
+       -44.643,
+       30.5968
+      ],
+      [
+       -45.5549,
+       30.1791
+      ],
+      [
+       -46.4591,
+       29.7552
+      ],
+      [
+       -47.3556,
+       29.3251
+      ],
+      [
+       -48.2445,
+       28.8892
+      ],
+      [
+       -49.1259,
+       28.4474
+      ],
+      [
+       -50.0,
+       28.0
+      ],
+      [
+       -50.9204,
+       27.7207
+      ],
+      [
+       -51.836,
+       27.4354
+      ],
+      [
+       -52.7468,
+       27.1441
+      ],
+      [
+       -53.6529,
+       26.847
+      ],
+      [
+       -54.5541,
+       26.5441
+      ],
+      [
+       -55.4506,
+       26.2356
+      ],
+      [
+       -56.3423,
+       25.9216
+      ],
+      [
+       -57.2292,
+       25.6021
+      ],
+      [
+       -58.1114,
+       25.2773
+      ],
+      [
+       -58.9888,
+       24.9473
+      ],
+      [
+       -59.8614,
+       24.6122
+      ],
+      [
+       -60.7294,
+       24.272
+      ],
+      [
+       -61.5927,
+       23.927
+      ],
+      [
+       -62.4514,
+       23.5772
+      ],
+      [
+       -63.3055,
+       23.2227
+      ],
+      [
+       -64.155,
+       22.8636
+      ],
+      [
+       -65.0,
+       22.5
+      ],
+      [
+       -65.9246,
+       22.2628
+      ],
+      [
+       -66.8461,
+       22.0203
+      ],
+      [
+       -67.7644,
+       21.7727
+      ],
+      [
+       -68.6795,
+       21.5201
+      ],
+      [
+       -69.5913,
+       21.2625
+      ],
+      [
+       -70.5,
+       21.0
+      ],
+      [
+       -71.0693,
+       20.6518
+      ],
+      [
+       -71.6359,
+       20.3018
+      ],
+      [
+       -72.2,
+       19.95
+      ]
+     ]
+    },
+    "cap": {
+     "state": "burning"
+    },
+    "rigaud-south": {
+     "active": false
+    },
+    "jacmel": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "crete",
+   "title": "Crête-à-Pierrot",
+   "time": "March 1802",
+   "narrative": "Toussaint took to the field and left Dessalines to hold Crête-à-Pierrot, a British-built hill fort, from which Dessalines saw three French columns converge. He threatened to blow up the fort rather than yield. Columns under Boudet, Dugua and Leclerc himself failed against a deep ditch and heavy fire: General Dugua was killed, Leclerc wounded and about 800 Frenchmen died. Rochambeau's artillery then silenced the Haitian guns, but the assaults still failed. After twenty days, with food and powder low, Dessalines led his men out on the night of 24 March.",
+   "positions": {
+    "french-fleet": {
+     "state": "hidden"
+    },
+    "leclerc": {
+     "at": [
+      -72.38,
+      19.2
+     ]
+    },
+    "dessalines": {
+     "at": [
+      -72.45,
+      19.117
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "leclerc",
+     "type": "advance",
+     "path": [
+      [
+       -72.2,
+       19.75
+      ],
+      [
+       -72.3,
+       19.5
+      ],
+      [
+       -72.45,
+       19.35
+      ],
+      [
+       -72.38,
+       19.2
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "dessalines",
+     "type": "advance",
+     "path": [
+      [
+       -72.45,
+       19.117
+      ],
+      [
+       -72.45,
+       19.117
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1802,
+    "month": 3,
+    "end": {
+     "year": 1802,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -72.4,
+     19.3
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Crête-à-Pierrot",
+     "wikidata": "Q3486058",
+     "role": "siege"
+    },
+    {
+     "name": "Jean-Jacques Dessalines",
+     "wikidata": "Q212068",
+     "role": "commanded the fort"
+    },
+    {
+     "name": "Donatien de Rochambeau",
+     "wikidata": "Q1240667",
+     "role": "French general"
+    },
+    {
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "show": true
+    }
+   ],
+   "features": {
+    "crete": {
+     "active": true,
+     "state": "captured",
+     "by": "france"
+    },
+    "cap": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "toussaint-captured",
+   "title": "Toussaint surrenders and is taken",
+   "time": "April to June 1802",
+   "narrative": "On 25 April 1802 Christophe went over to the French with much of the Haitian army. On 6 May Toussaint, promised his freedom and the integration of his troops, agreed to terms, and Leclerc gave his word that slavery would not be restored. Toussaint was soon seized by the French and shipped to France, where he died in the Fort de Joux in April 1803. Dessalines also submitted and was given a command at Saint-Marc. The Atlantic crossing and the French landfall are reconstructed.",
+   "positions": {
+    "dessalines": {
+     "at": [
+      -72.7,
+      19.102
+     ]
+    },
+    "tou-ship": {
+     "at": [
+      -4.8,
+      48.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "dessalines",
+     "type": "march",
+     "path": [
+      [
+       -72.45,
+       19.117
+      ],
+      [
+       -72.45,
+       19.12
+      ],
+      [
+       -72.6,
+       19.1
+      ],
+      [
+       -72.7,
+       19.102
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "tou-ship",
+     "type": "sail",
+     "path": [
+      [
+       -72.2,
+       19.95
+      ],
+      [
+       -60.0,
+       28.0
+      ],
+      [
+       -40.0,
+       34.0
+      ],
+      [
+       -20.0,
+       41.0
+      ],
+      [
+       -9.0,
+       45.5
+      ],
+      [
+       -4.8,
+       48.15
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1802,
+    "month": 4,
+    "end": {
+     "year": 1802,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -45.0,
+     32.0
+    ],
+    "zoom": 2.6
+   },
+   "entities": [
+    {
+     "name": "Toussaint Louverture",
+     "wikidata": "Q205783",
+     "role": "deported"
+    },
+    {
+     "name": "Henri Christophe",
+     "wikidata": "Q353458",
+     "role": "defected 25 April"
+    },
+    {
+     "name": "Fort de Joux",
+     "wikidata": "Q1090706",
+     "role": "where he died"
+    },
+    {
+     "name": "French First Republic",
+     "wikidata": "Q58296",
+     "show": true
+    }
+   ],
+   "features": {
+    "voyage-tou": {
+     "active": true,
+     "line": [
+      [
+       -72.2,
+       19.95
+      ],
+      [
+       -71.4799,
+       20.4794
+      ],
+      [
+       -70.7548,
+       21.0059
+      ],
+      [
+       -70.0246,
+       21.5293
+      ],
+      [
+       -69.2891,
+       22.0494
+      ],
+      [
+       -68.5482,
+       22.5663
+      ],
+      [
+       -67.8018,
+       23.0797
+      ],
+      [
+       -67.0496,
+       23.5896
+      ],
+      [
+       -66.2916,
+       24.0959
+      ],
+      [
+       -65.5276,
+       24.5984
+      ],
+      [
+       -64.7575,
+       25.097
+      ],
+      [
+       -63.9811,
+       25.5916
+      ],
+      [
+       -63.1983,
+       26.082
+      ],
+      [
+       -62.4089,
+       26.5682
+      ],
+      [
+       -61.6128,
+       27.0501
+      ],
+      [
+       -60.8099,
+       27.5274
+      ],
+      [
+       -60.0,
+       28.0
+      ],
+      [
+       -59.1061,
+       28.3522
+      ],
+      [
+       -58.2063,
+       28.6986
+      ],
+      [
+       -57.3005,
+       29.039
+      ],
+      [
+       -56.3889,
+       29.3732
+      ],
+      [
+       -55.4712,
+       29.7013
+      ],
+      [
+       -54.5477,
+       30.0229
+      ],
+      [
+       -53.6181,
+       30.3381
+      ],
+      [
+       -52.6827,
+       30.6466
+      ],
+      [
+       -51.7413,
+       30.9484
+      ],
+      [
+       -50.794,
+       31.2434
+      ],
+      [
+       -49.8408,
+       31.5313
+      ],
+      [
+       -48.8818,
+       31.8122
+      ],
+      [
+       -47.9171,
+       32.0858
+      ],
+      [
+       -46.9466,
+       32.352
+      ],
+      [
+       -45.9705,
+       32.6108
+      ],
+      [
+       -44.9888,
+       32.862
+      ],
+      [
+       -44.0016,
+       33.1055
+      ],
+      [
+       -43.0091,
+       33.3411
+      ],
+      [
+       -42.0112,
+       33.5688
+      ],
+      [
+       -41.0081,
+       33.7885
+      ],
+      [
+       -40.0,
+       34.0
+      ],
+      [
+       -39.0898,
+       34.4252
+      ],
+      [
+       -38.1703,
+       34.8435
+      ],
+      [
+       -37.2415,
+       35.2549
+      ],
+      [
+       -36.3033,
+       35.6591
+      ],
+      [
+       -35.3557,
+       36.0559
+      ],
+      [
+       -34.3986,
+       36.4453
+      ],
+      [
+       -33.4318,
+       36.8269
+      ],
+      [
+       -32.4556,
+       37.2006
+      ],
+      [
+       -31.4696,
+       37.5662
+      ],
+      [
+       -30.4741,
+       37.9235
+      ],
+      [
+       -29.469,
+       38.2724
+      ],
+      [
+       -28.4543,
+       38.6126
+      ],
+      [
+       -27.4301,
+       38.9439
+      ],
+      [
+       -26.3963,
+       39.2662
+      ],
+      [
+       -25.3532,
+       39.5793
+      ],
+      [
+       -24.3007,
+       39.883
+      ],
+      [
+       -23.239,
+       40.1771
+      ],
+      [
+       -22.1682,
+       40.4614
+      ],
+      [
+       -21.0885,
+       40.7358
+      ],
+      [
+       -20.0,
+       41.0
+      ],
+      [
+       -19.0666,
+       41.4509
+      ],
+      [
+       -18.1202,
+       41.8941
+      ],
+      [
+       -17.1608,
+       42.3294
+      ],
+      [
+       -16.1881,
+       42.7567
+      ],
+      [
+       -15.202,
+       43.1755
+      ],
+      [
+       -14.2024,
+       43.5858
+      ],
+      [
+       -13.1893,
+       43.9873
+      ],
+      [
+       -12.1625,
+       44.3797
+      ],
+      [
+       -11.1221,
+       44.7628
+      ],
+      [
+       -10.0679,
+       45.1363
+      ],
+      [
+       -9.0,
+       45.5
+      ],
+      [
+       -8.1927,
+       46.0421
+      ],
+      [
+       -7.3695,
+       46.5783
+      ],
+      [
+       -6.5299,
+       47.1085
+      ],
+      [
+       -5.6736,
+       47.6325
+      ],
+      [
+       -4.8,
+       48.15
+      ]
+     ]
+    },
+    "joux": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "renewed",
+   "title": "The war renewed",
+   "time": "July 1802 to May 1803",
+   "narrative": "When it became clear that France meant to restore slavery, as it had nearly done on Guadeloupe, Black cultivators rose again in the summer of 1802. Yellow fever was destroying the French army: by mid-July some 10,000 were dead and by September Leclerc counted only 8,000 men fit. Dessalines and Pétion left the French in October 1802. Leclerc died of the fever in November. His successor Rochambeau waged a more brutal war, and his atrocities rallied many former French loyalists to the rebel cause; Dessalines answered in kind.",
+   "positions": {
+    "tou-ship": {
+     "state": "hidden"
+    },
+    "dessalines": {
+     "at": [
+      -72.688,
+      19.446
+     ]
+    },
+    "leclerc": {
+     "at": [
+      -72.2,
+      19.75
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "dessalines",
+     "type": "march",
+     "path": [
+      [
+       -72.7,
+       19.102
+      ],
+      [
+       -72.7,
+       19.25
+      ],
+      [
+       -72.688,
+       19.446
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "leclerc",
+     "type": "retreat",
+     "path": [
+      [
+       -72.38,
+       19.2
+      ],
+      [
+       -72.35,
+       19.35
+      ],
+      [
+       -72.25,
+       19.6
+      ],
+      [
+       -72.2,
+       19.75
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1802,
+    "month": 7,
+    "end": {
+     "year": 1803,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -72.5,
+     19.2
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Alexandre Pétion",
+     "wikidata": "Q353464",
+     "role": "changed sides in October 1802"
+    },
+    {
+     "name": "Jean-Jacques Dessalines",
+     "wikidata": "Q212068",
+     "role": "took command"
+    },
+    {
+     "name": "Donatien de Rochambeau",
+     "wikidata": "Q1240667",
+     "role": "French commander"
+    },
+    {
+     "name": "Yellow fever",
+     "wikidata": "Q154874",
+     "role": "destroyed the French army"
+    },
+    {
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "show": true
+    }
+   ],
+   "features": {
+    "voyage-tou": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "blockade",
+   "title": "The Royal Navy closes the ports",
+   "time": "May to October 1803",
+   "narrative": "War between Britain and France resumed on 18 May 1803, and the Royal Navy sent a squadron from Jamaica. It blockaded Le Cap and Môle-Saint-Nicolas, cut the French off from reinforcement and began to arm the Haitians. By the summer Dessalines' forces had overrun almost all of the colony; in the north the French were shut in the two ports and a few smaller places. On 24 July the main French squadron tried to break out and one of its ships of the line was taken under Haitian batteries. On 8 October the French gave up Port-au-Prince.",
+   "positions": {
+    "leclerc": {
+     "state": "hidden"
+    },
+    "british-fleet": {
+     "at": [
+      -72.2,
+      19.95
+     ]
+    },
+    "dessalines": {
+     "at": [
+      -72.3,
+      19.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "british-fleet",
+     "type": "blockade",
+     "path": [
+      [
+       -76.79,
+       17.97
+      ],
+      [
+       -75.0,
+       19.0
+      ],
+      [
+       -74.2,
+       19.3
+      ],
+      [
+       -73.7,
+       20.1
+      ],
+      [
+       -72.6,
+       20.1
+      ],
+      [
+       -72.2,
+       19.95
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "dessalines",
+     "type": "advance",
+     "path": [
+      [
+       -72.688,
+       19.446
+      ],
+      [
+       -72.5,
+       19.4
+      ],
+      [
+       -72.3,
+       19.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1803,
+    "month": 5,
+    "end": {
+     "year": 1803,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -73.0,
+     19.7
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "blockaded the ports",
+     "show": true
+    },
+    {
+     "name": "Indigenous Army",
+     "wikidata": "Q55164990",
+     "role": "Haitian army"
+    },
+    {
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "show": true
+    }
+   ],
+   "features": {
+    "mole": {
+     "state": "captured",
+     "by": "france"
+    },
+    "pap": {
+     "state": "captured",
+     "by": "rebels"
+    }
+   }
+  },
+  {
+   "id": "vertieres",
+   "title": "Vertières",
+   "time": "November 1803",
+   "narrative": "On 18 November 1803 the Haitian army, with François Capois among its commanders, attacked the French lines at Vertières outside Le Cap, and Rochambeau pulled back knowing he was beaten. With his garrison starving he was forced to surrender to the British; Commodore Loring refused the French leave to sail and agreed terms with Dessalines for their evacuation by 1 December. On the night of 30 November some 8,000 French soldiers and hundreds of civilians boarded British ships. At Môle-Saint-Nicolas General Noailles sailed for Havana on 3 December and was mortally wounded in a chase.",
+   "positions": {
+    "dessalines": {
+     "at": [
+      -72.2244,
+      19.7333
+     ]
+    },
+    "british-fleet": {
+     "at": [
+      -72.3,
+      19.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "dessalines",
+     "type": "attack",
+     "path": [
+      [
+       -72.3,
+       19.6
+      ],
+      [
+       -72.2244,
+       19.7333
+      ]
+     ]
+    },
+    {
+     "unit": "british-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -72.2,
+       19.95
+      ],
+      [
+       -72.3,
+       19.9
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1803,
+    "month": 11,
+    "end": {
+     "year": 1803,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -72.4,
+     19.7
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Vertières",
+     "wikidata": "Q2484240",
+     "role": "decisive battle"
+    },
+    {
+     "name": "Jean-Jacques Dessalines",
+     "wikidata": "Q212068",
+     "role": "commander in chief"
+    },
+    {
+     "name": "Cap-Haïtien",
+     "wikidata": "Q216835",
+     "role": "French evacuation"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    }
+   ],
+   "features": {
+    "vertieres": {
+     "active": true,
+     "state": "peak"
+    },
+    "cap": {
+     "state": "captured",
+     "by": "rebels"
+    }
+   }
+  },
+  {
+   "id": "independence",
+   "title": "Independence, 1 January 1804",
+   "time": "1 January 1804",
+   "narrative": "On 1 January 1804, from Gonaïves, Dessalines declared the former colony independent and renamed it Haiti after the old Arawak name for the island. It became the first independent state in Latin America and the only one born of a successful slave rebellion. The proclamation was followed from February to April 1804 by a massacre of most of the remaining whites on Dessalines' order, killing some 3,000 to 5,000 people. The country, its farms wrecked, was to be rebuilt as a state of soldiers and bound plantation workers.",
+   "positions": {
+    "dessalines": {
+     "at": [
+      -72.688,
+      19.446
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "dessalines",
+     "type": "march",
+     "path": [
+      [
+       -72.2244,
+       19.7333
+      ],
+      [
+       -72.25,
+       19.55
+      ],
+      [
+       -72.5,
+       19.5
+      ],
+      [
+       -72.688,
+       19.446
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1804,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     -72.5,
+     19.2
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Haiti",
+     "wikidata": "Q790",
+     "role": "the new state",
+     "show": true
+    },
+    {
+     "name": "Jean-Jacques Dessalines",
+     "wikidata": "Q212068",
+     "role": "proclaimed independence"
+    },
+    {
+     "name": "Gonaïves",
+     "wikidata": "Q852550",
+     "role": "place of the declaration"
+    }
+   ],
+   "features": {
+    "gonaives": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1456 @@
+{
+ "schema": 2,
+ "slug": "battle-of-bosworth-field",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Bosworth Field",
+  "wikidata": "Q222013"
+ },
+ "title": "Battle of Bosworth Field",
+ "date_label": "22 August 1485",
+ "year": 1485,
+ "intro": "On 22 August 1485 Richard III, the last Yorkist king, faced Henry Tudor in Leicestershire in\n            the last significant battle of the Wars of the Roses. Henry had landed in Wales on 7 August with exiles and\n            French mercenaries, gathered Welsh and border recruits, and marched east. Richard met him with a\n            larger army, but the Stanleys held their men apart and Northumberland's large force never joined\n            the fight.\n            This story follows the site found by the Battlefields Trust survey near Fenn Lane Farm, which\n            replaced the older Ambion Hill siting. It follows Richard's ridge line, Oxford's advance round the\n            marsh, the king's desperate charge at Henry and the decision of William Stanley.",
+ "outcome": "Tudor victory: Richard III killed, Yorkist rule ended and Henry Tudor became king.",
+ "uncertainty": "The location of the battle was long disputed and the core site found by the 2005-2009\n            survey is still an interpretation. Every formation, the marsh, the ridge line and the road line\n            on this map are reconstructed, and the phase-by-phase account comes from historians who set the\n            fight at Ambion Hill; the sources give no times of day for the phases. Troop numbers vary\n            widely between sources, and Yorkist losses are known only from Vergil's figure of 1,000. The\n            Stanleys' exact position, Northumberland's motives, the number in Richard's charge and who\n            struck the fatal blow are all debated.",
+ "sources": [
+  {
+   "title": "Battle of Bosworth Field - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "york",
+   "name": "House of York",
+   "color": "#be123c",
+   "polity": {
+    "name": "House of York"
+   },
+   "commanders": [
+    {
+     "name": "Richard III",
+     "wikidata": "Q133028",
+     "role": "King of England"
+    },
+    {
+     "name": "John Howard, Duke of Norfolk",
+     "wikidata": "Q953120",
+     "role": "right wing"
+    },
+    {
+     "name": "Henry Percy, Earl of Northumberland",
+     "wikidata": "Q2705658",
+     "role": "left wing"
+    }
+   ],
+   "strength": "7,500-12,000",
+   "losses": "unknown (Vergil: 1,000); Richard III and Norfolk killed"
+  },
+  {
+   "id": "tudor",
+   "name": "Henry Tudor's army",
+   "color": "#15803d",
+   "polity": {
+    "name": "House of Lancaster"
+   },
+   "commanders": [
+    {
+     "name": "Henry Tudor",
+     "wikidata": "Q675493",
+     "role": "claimant"
+    },
+    {
+     "name": "John de Vere, Earl of Oxford",
+     "wikidata": "Q1332495",
+     "role": "field commander"
+    },
+    {
+     "name": "Rhys ap Thomas",
+     "wikidata": "Q7321859",
+     "role": "Welsh captain"
+    }
+   ],
+   "strength": "5,000-8,000, including c. 1,800 French (Mackie)",
+   "losses": "c. 100 (Vergil)"
+  },
+  {
+   "id": "stanley",
+   "name": "The Stanleys",
+   "color": "#b45309",
+   "polity": {
+    "name": "House of Stanley"
+   },
+   "commanders": [
+    {
+     "name": "Thomas, Lord Stanley",
+     "wikidata": "Q335295",
+     "role": "held back"
+    },
+    {
+     "name": "Sir William Stanley",
+     "wikidata": "Q2580640",
+     "role": "joined Henry"
+    }
+   ],
+   "strength": "4,000-6,000",
+   "losses": "unknown"
+  }
+ ],
+ "units": [
+  {
+   "id": "y-archers",
+   "side": "york",
+   "kind": "archers",
+   "label": "Norfolk's archers",
+   "strength": "c. 1,200",
+   "strength_n": 1200
+  },
+  {
+   "id": "y-guns",
+   "side": "york",
+   "kind": "artillery",
+   "label": "Yorkist cannon"
+  },
+  {
+   "id": "y-norfolk",
+   "side": "york",
+   "kind": "infantry",
+   "label": "Norfolk's spearmen"
+  },
+  {
+   "id": "y-centre",
+   "side": "york",
+   "kind": "infantry",
+   "label": "Richard's battle",
+   "strength": "c. 3,000",
+   "strength_n": 3000
+  },
+  {
+   "id": "y-household",
+   "side": "york",
+   "kind": "heavy_cavalry",
+   "label": "Richard's household"
+  },
+  {
+   "id": "y-richard",
+   "side": "york",
+   "kind": "commander",
+   "label": "Richard III"
+  },
+  {
+   "id": "y-northumberland",
+   "side": "york",
+   "kind": "infantry",
+   "label": "Northumberland",
+   "strength": "c. 4,000",
+   "strength_n": 4000
+  },
+  {
+   "id": "t-main",
+   "side": "tudor",
+   "kind": "infantry",
+   "label": "Oxford's mass"
+  },
+  {
+   "id": "t-french",
+   "side": "tudor",
+   "kind": "pikemen",
+   "label": "French mercenaries",
+   "strength": "c. 1,800",
+   "strength_n": 1800
+  },
+  {
+   "id": "t-horse-n",
+   "side": "tudor",
+   "kind": "cavalry",
+   "label": "Tudor horse (north)"
+  },
+  {
+   "id": "t-horse-s",
+   "side": "tudor",
+   "kind": "cavalry",
+   "label": "Tudor horse (south)"
+  },
+  {
+   "id": "t-reserve",
+   "side": "tudor",
+   "kind": "pikemen",
+   "label": "Pike reserve"
+  },
+  {
+   "id": "t-henry-guard",
+   "side": "tudor",
+   "kind": "infantry",
+   "label": "Henry's bodyguard"
+  },
+  {
+   "id": "t-henry",
+   "side": "tudor",
+   "kind": "commander",
+   "label": "Henry Tudor"
+  },
+  {
+   "id": "s-thomas",
+   "side": "stanley",
+   "kind": "infantry",
+   "label": "Lord Stanley's men"
+  },
+  {
+   "id": "s-william",
+   "side": "stanley",
+   "kind": "heavy_cavalry",
+   "label": "Sir William Stanley"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "road",
+   "kind": "road",
+   "label": "Fenn Lanes (Roman road)",
+   "line": [
+    [
+     -1.480228,
+     52.576621
+    ],
+    [
+     -1.459509,
+     52.57743
+    ],
+    [
+     -1.44175,
+     52.57797
+    ],
+    [
+     -1.423991,
+     52.57833
+    ],
+    [
+     -1.407712,
+     52.57851
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "ridge",
+   "kind": "ridge",
+   "label": "Yorkist ridge",
+   "line": [
+    [
+     -1.431095,
+     52.569426
+    ],
+    [
+     -1.431391,
+     52.574373
+    ],
+    [
+     -1.431539,
+     52.57797
+    ],
+    [
+     -1.431391,
+     52.582017
+    ],
+    [
+     -1.431095,
+     52.586514
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "marsh",
+   "kind": "marsh",
+   "label": "Marsh (postulated)",
+   "area": [
+    [
+     -1.434942,
+     52.575272
+    ],
+    [
+     -1.435074,
+     52.576319
+    ],
+    [
+     -1.435458,
+     52.577295
+    ],
+    [
+     -1.436069,
+     52.578134
+    ],
+    [
+     -1.436866,
+     52.578777
+    ],
+    [
+     -1.437794,
+     52.579181
+    ],
+    [
+     -1.43879,
+     52.579319
+    ],
+    [
+     -1.439786,
+     52.579181
+    ],
+    [
+     -1.440714,
+     52.578777
+    ],
+    [
+     -1.441511,
+     52.578134
+    ],
+    [
+     -1.442122,
+     52.577295
+    ],
+    [
+     -1.442506,
+     52.576319
+    ],
+    [
+     -1.442638,
+     52.575272
+    ],
+    [
+     -1.442506,
+     52.574225
+    ],
+    [
+     -1.442122,
+     52.573249
+    ],
+    [
+     -1.441511,
+     52.57241
+    ],
+    [
+     -1.440714,
+     52.571767
+    ],
+    [
+     -1.439786,
+     52.571363
+    ],
+    [
+     -1.43879,
+     52.571225
+    ],
+    [
+     -1.437794,
+     52.571363
+    ],
+    [
+     -1.436866,
+     52.571767
+    ],
+    [
+     -1.436069,
+     52.57241
+    ],
+    [
+     -1.435458,
+     52.573249
+    ],
+    [
+     -1.435074,
+     52.574225
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "farm",
+   "kind": "farm",
+   "label": "Fenn Lane Farm",
+   "at": [
+    -1.44175,
+    52.57797
+   ]
+  },
+  {
+   "id": "dadlington",
+   "kind": "village",
+   "label": "Dadlington",
+   "at": [
+    -1.40492,
+    52.57892
+   ]
+  },
+  {
+   "id": "stoke",
+   "kind": "village",
+   "label": "Stoke Golding",
+   "at": [
+    -1.40573,
+    52.56888
+   ]
+  },
+  {
+   "id": "ambion",
+   "kind": "hill",
+   "label": "Ambion Hill (older siting)",
+   "area": [
+    [
+     -1.403168,
+     52.59786
+    ],
+    [
+     -1.403344,
+     52.598442
+    ],
+    [
+     -1.403862,
+     52.598984
+    ],
+    [
+     -1.404686,
+     52.59945
+    ],
+    [
+     -1.405759,
+     52.599807
+    ],
+    [
+     -1.407009,
+     52.600032
+    ],
+    [
+     -1.40835,
+     52.600108
+    ],
+    [
+     -1.409691,
+     52.600032
+    ],
+    [
+     -1.410941,
+     52.599807
+    ],
+    [
+     -1.412014,
+     52.59945
+    ],
+    [
+     -1.412838,
+     52.598984
+    ],
+    [
+     -1.413356,
+     52.598442
+    ],
+    [
+     -1.413532,
+     52.59786
+    ],
+    [
+     -1.413356,
+     52.597278
+    ],
+    [
+     -1.412838,
+     52.596736
+    ],
+    [
+     -1.412014,
+     52.59627
+    ],
+    [
+     -1.410941,
+     52.595913
+    ],
+    [
+     -1.409691,
+     52.595688
+    ],
+    [
+     -1.40835,
+     52.595612
+    ],
+    [
+     -1.407009,
+     52.595688
+    ],
+    [
+     -1.405759,
+     52.595913
+    ],
+    [
+     -1.404686,
+     52.59627
+    ],
+    [
+     -1.403862,
+     52.596736
+    ],
+    [
+     -1.403344,
+     52.597278
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "yorkist-line",
+   "title": "Richard draws up on the ridge",
+   "time": "Morning, 22 August 1485",
+   "narrative": "King Richard's army has come out from its camp and taken ground on a low ridge, with a soft, reedy marsh lying in front of it to the west. On his right (north) stands the Duke of Norfolk with spearmen, about 1,200 archers and the cannon. Richard holds the centre with some 3,000 foot and a mounted household. On his left (south) is the Earl of Northumberland with about 4,000 men, many of them mounted. The position here follows the recent survey of the field; the older siting on Ambion Hill lies to the north-east.",
+   "positions": {
+    "y-archers": {
+     "at": [
+      -1.432279,
+      52.582467
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 20,
+     "state": "ready"
+    },
+    "y-guns": {
+     "at": [
+      -1.432574,
+      52.584265
+     ],
+     "facing": 270,
+     "width": 80,
+     "depth": 20
+    },
+    "y-norfolk": {
+     "at": [
+      -1.431095,
+      52.582467
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 40
+    },
+    "y-centre": {
+     "at": [
+      -1.431095,
+      52.57797
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 50
+    },
+    "y-household": {
+     "at": [
+      -1.429911,
+      52.57797
+     ],
+     "facing": 270,
+     "width": 140,
+     "depth": 40
+    },
+    "y-northumberland": {
+     "at": [
+      -1.431095,
+      52.572844
+     ],
+     "facing": 270,
+     "width": 600,
+     "depth": 50
+    },
+    "y-richard": {
+     "with": "y-household"
+    }
+   }
+  },
+  {
+   "id": "henry-arrives",
+   "title": "Henry's army comes up the Roman road",
+   "time": "The approach",
+   "narrative": "Henry Tudor's force marches in from the west along the line of the old Fenn Lanes, having come from the Merevale area. It is a mixed body: exiles and mercenaries who landed in Wales on 7 August, recruits from Wales and the border counties, and deserters from Richard's army; the historian John Mackie puts its French core at 1,800 men under Philibert de Chandee. Henry has no battle experience, so he gives command to the Earl of Oxford and stays with his bodyguard. Between the two armies lies the marsh. The Stanley brothers hold their men aloof from both; older accounts place them on and around Dadlington Hill, and their spot on this map is a guess.",
+   "positions": {
+    "t-main": {
+     "at": [
+      -1.463949,
+      52.57815
+     ],
+     "facing": 90,
+     "width": 420,
+     "depth": 50,
+     "frame": false,
+     "conjectural": true
+    },
+    "t-french": {
+     "at": [
+      -1.463949,
+      52.580938
+     ],
+     "facing": 90,
+     "width": 200,
+     "depth": 40,
+     "frame": false,
+     "conjectural": true
+    },
+    "t-horse-n": {
+     "at": [
+      -1.463949,
+      52.583816
+     ],
+     "facing": 90,
+     "width": 140,
+     "depth": 30,
+     "frame": false,
+     "conjectural": true
+    },
+    "t-horse-s": {
+     "at": [
+      -1.463949,
+      52.574193
+     ],
+     "facing": 90,
+     "width": 140,
+     "depth": 30,
+     "frame": false,
+     "conjectural": true
+    },
+    "t-reserve": {
+     "at": [
+      -1.467649,
+      52.57797
+     ],
+     "facing": 90,
+     "width": 100,
+     "depth": 30,
+     "frame": false,
+     "conjectural": true
+    },
+    "t-henry-guard": {
+     "at": [
+      -1.469869,
+      52.57797
+     ],
+     "facing": 90,
+     "width": 80,
+     "depth": 30,
+     "frame": false,
+     "conjectural": true
+    },
+    "t-henry": {
+     "with": "t-henry-guard"
+    },
+    "s-thomas": {
+     "at": [
+      -1.428431,
+      52.565829
+     ],
+     "facing": 270,
+     "width": 600,
+     "depth": 50,
+     "conjectural": true
+    },
+    "s-william": {
+     "at": [
+      -1.425471,
+      52.563131
+     ],
+     "facing": 270,
+     "width": 400,
+     "depth": 40,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "side": "tudor",
+     "type": "march",
+     "path": [
+      [
+       -1.480228,
+       52.576621
+      ],
+      [
+       -1.466909,
+       52.577251
+      ]
+     ],
+     "label": "Along the Fenn Lanes"
+    }
+   ]
+  },
+  {
+   "id": "stanley-message",
+   "title": "Messages to the Stanleys",
+   "time": "Before the clash",
+   "narrative": "Richard and Henry both court the Stanleys. Richard, holding Lord Strange as a hostage, orders Lord Stanley to join the attack or see his son beheaded; the reply is that Stanley has other sons. Richard's officers put off the execution because battle is about to begin. Henry's messengers get an evasive answer: the Stanleys will come once Henry has arrayed his men. He is left to face Richard alone. Oxford keeps the Tudor troops in one large mass, no more than about three metres from their banners, with horsemen on both wings.",
+   "positions": {
+    "t-main": {
+     "at": [
+      -1.457289,
+      52.57815
+     ],
+     "frame": true
+    },
+    "t-french": {
+     "at": [
+      -1.457289,
+      52.580938
+     ]
+    },
+    "t-horse-n": {
+     "at": [
+      -1.457289,
+      52.583816
+     ]
+    },
+    "t-horse-s": {
+     "at": [
+      -1.457289,
+      52.574193
+     ]
+    },
+    "t-reserve": {
+     "at": [
+      -1.460249,
+      52.57815
+     ]
+    },
+    "t-henry-guard": {
+     "at": [
+      -1.462469,
+      52.57815
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "t-main",
+     "type": "advance",
+     "path": [
+      [
+       -1.463949,
+       52.57815
+      ],
+      [
+       -1.457289,
+       52.57815
+      ]
+     ]
+    },
+    {
+     "unit": "t-french",
+     "type": "advance",
+     "path": [
+      [
+       -1.463949,
+       52.580938
+      ],
+      [
+       -1.457289,
+       52.580938
+      ]
+     ]
+    },
+    {
+     "unit": "t-horse-n",
+     "type": "advance",
+     "path": [
+      [
+       -1.463949,
+       52.583816
+      ],
+      [
+       -1.457289,
+       52.583816
+      ]
+     ]
+    },
+    {
+     "unit": "t-horse-s",
+     "type": "advance",
+     "path": [
+      [
+       -1.463949,
+       52.574193
+      ],
+      [
+       -1.457289,
+       52.574193
+      ]
+     ]
+    },
+    {
+     "unit": "t-reserve",
+     "type": "advance",
+     "path": [
+      [
+       -1.467649,
+       52.57797
+      ],
+      [
+       -1.460249,
+       52.57815
+      ]
+     ]
+    },
+    {
+     "unit": "t-henry-guard",
+     "type": "advance",
+     "path": [
+      [
+       -1.469869,
+       52.57797
+      ],
+      [
+       -1.462469,
+       52.57815
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -1.428431,
+      52.568977
+     ],
+     "text": "Stanleys hold back; Strange held hostage",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "skirt-the-marsh",
+   "title": "Oxford edges round the marsh",
+   "time": "The Tudor advance",
+   "narrative": "The Tudor mass moves forward but cannot cross the boggy ground directly. It works round the edge of the marsh, seeking firmer footing, while Richard's cannon fire on it as it goes. Henry, his guard and a small reserve of pikemen stay some way behind the advancing mass. The exact shape of the marsh is inferred from field names and the survey, so the route drawn here round its northern end is a reconstruction.",
+   "positions": {
+    "t-main": {
+     "at": [
+      -1.44545,
+      52.580938
+     ]
+    },
+    "t-french": {
+     "at": [
+      -1.44545,
+      52.583906
+     ]
+    },
+    "t-horse-n": {
+     "at": [
+      -1.44545,
+      52.586603
+     ]
+    },
+    "t-horse-s": {
+     "at": [
+      -1.446486,
+      52.575902
+     ]
+    },
+    "t-reserve": {
+     "at": [
+      -1.448114,
+      52.5786
+     ]
+    },
+    "t-henry-guard": {
+     "at": [
+      -1.44915,
+      52.5786
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "t-main",
+     "type": "advance",
+     "path": [
+      [
+       -1.457289,
+       52.57815
+      ],
+      [
+       -1.452109,
+       52.579049
+      ],
+      [
+       -1.44545,
+       52.580938
+      ]
+     ]
+    },
+    {
+     "unit": "t-french",
+     "type": "advance",
+     "path": [
+      [
+       -1.457289,
+       52.580938
+      ],
+      [
+       -1.44545,
+       52.583906
+      ]
+     ]
+    },
+    {
+     "unit": "t-horse-n",
+     "type": "advance",
+     "path": [
+      [
+       -1.457289,
+       52.583816
+      ],
+      [
+       -1.44545,
+       52.586603
+      ]
+     ]
+    },
+    {
+     "unit": "t-horse-s",
+     "type": "advance",
+     "path": [
+      [
+       -1.457289,
+       52.574193
+      ],
+      [
+       -1.446486,
+       52.575902
+      ]
+     ]
+    },
+    {
+     "unit": "t-reserve",
+     "type": "advance",
+     "path": [
+      [
+       -1.460249,
+       52.57815
+      ],
+      [
+       -1.448114,
+       52.5786
+      ]
+     ]
+    },
+    {
+     "unit": "t-henry-guard",
+     "type": "advance",
+     "path": [
+      [
+       -1.462469,
+       52.57815
+      ],
+      [
+       -1.44915,
+       52.5786
+      ]
+     ]
+    },
+    {
+     "unit": "y-guns",
+     "type": "fire",
+     "path": [
+      [
+       -1.432574,
+       52.584265
+      ],
+      [
+       -1.44471,
+       52.583366
+      ]
+     ],
+     "label": "Cannon fire"
+    }
+   ]
+  },
+  {
+   "id": "norfolk-clash",
+   "title": "Norfolk's battle meets Oxford",
+   "time": "The first clash",
+   "narrative": "Once Oxford's men are clear of the marsh, Norfolk's battle and part of Richard's centre under Sir Robert Brackenbury come forward. Arrows fly in both directions as the lines close, and then the fight becomes hand to hand. Oxford's men prove the steadier: they hold their ground and some of Norfolk's men break and run. Norfolk loses one of his senior officers, Walter Devereux, in this early fight.",
+   "positions": {
+    "y-archers": {
+     "at": [
+      -1.437606,
+      52.583726
+     ],
+     "state": "engaged"
+    },
+    "y-norfolk": {
+     "at": [
+      -1.444799,
+      52.583906
+     ],
+     "state": "engaged"
+    },
+    "t-french": {
+     "state": "engaged"
+    },
+    "t-main": {
+     "state": "engaged"
+    },
+    "y-centre": {
+     "at": [
+      -1.435534,
+      52.579769
+     ],
+     "state": "engaged",
+     "width": 420
+    }
+   },
+   "moves": [
+    {
+     "unit": "y-archers",
+     "type": "advance",
+     "path": [
+      [
+       -1.432279,
+       52.582467
+      ],
+      [
+       -1.437606,
+       52.583726
+      ]
+     ]
+    },
+    {
+     "unit": "y-norfolk",
+     "type": "attack",
+     "path": [
+      [
+       -1.431095,
+       52.582467
+      ],
+      [
+       -1.444799,
+       52.583906
+      ]
+     ]
+    },
+    {
+     "unit": "y-centre",
+     "type": "advance",
+     "path": [
+      [
+       -1.431095,
+       52.57797
+      ],
+      [
+       -1.435534,
+       52.579769
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -1.44249,
+      52.582467
+     ],
+     "text": "Walter Devereux killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "northumberland-idle",
+   "title": "Northumberland does not move",
+   "time": "The fight turns",
+   "narrative": "Richard signals Northumberland to join the fight, but the earl's large force on the left stays where it is. Historians such as Horrox and Pugh think he held back for his own reasons. Ross doubts the charge of disloyalty: on the narrow ridge of Ambion Hill, where older accounts set the battle, the earl could not reach Oxford's men without passing through his own side or making a wide flanking move that the drill of the day could hardly manage. Richard's own troops are meanwhile losing ground.",
+   "positions": {
+    "y-northumberland": {
+     "state": "ready"
+    },
+    "y-norfolk": {
+     "state": "wavering"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -1.431095,
+      52.571675
+     ],
+     "text": "Northumberland ignores Richard's signal",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "richard-charges",
+   "title": "Richard sees Henry and charges",
+   "time": "Richard's charge",
+   "narrative": "Richard spots Henry some way behind the main Tudor force and decides to end the battle by killing him. He leads a mounted charge round the edge of the melee and into Henry's group. Several accounts speak of 800 to 1,000 knights, though Ross thinks the king had only his household men and closest friends with him. He cuts down Henry's standard-bearer, Sir William Brandon, and unhorses John Cheyne. By the account of the French mercenaries around him, Henry dismounts and hides among them, and he makes no attempt to fight.",
+   "positions": {
+    "y-household": {
+     "at": [
+      -1.447522,
+      52.5786
+     ],
+     "state": "engaged"
+    },
+    "t-reserve": {
+     "state": "engaged"
+    },
+    "t-henry-guard": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "y-household",
+     "type": "charge",
+     "path": [
+      [
+       -1.429911,
+       52.57797
+      ],
+      [
+       -1.43435,
+       52.57833
+      ],
+      [
+       -1.43805,
+       52.579589
+      ],
+      [
+       -1.44101,
+       52.579049
+      ],
+      [
+       -1.447522,
+       52.5786
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -1.450038,
+      52.580128
+     ],
+     "text": "Brandon killed; Cheyne unhorsed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "pikes-and-stanley",
+   "title": "Pikemen hold; William Stanley arrives",
+   "time": "Richard's charge",
+   "narrative": "Oxford had left a small reserve of pikemen with Henry. They slow the charge and win him precious time while his guard closes round him. Seeing Richard cut off from his army, Sir William Stanley at last commits his men and rides to Henry's aid. With Stanley's men on the field the king's party is outnumbered, surrounded and slowly pressed back from Henry towards the edge of the marsh.",
+   "positions": {
+    "s-william": {
+     "at": [
+      -1.44471,
+      52.57761
+     ],
+     "state": "engaged",
+     "facing": 0,
+     "width": 200
+    },
+    "y-household": {
+     "at": [
+      -1.44397,
+      52.57851
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "s-william",
+     "type": "charge",
+     "path": [
+      [
+       -1.425471,
+       52.563131
+      ],
+      [
+       -1.43435,
+       52.568527
+      ],
+      [
+       -1.44545,
+       52.571675
+      ],
+      [
+       -1.44471,
+       52.57761
+      ]
+     ]
+    },
+    {
+     "unit": "y-household",
+     "type": "retreat",
+     "path": [
+      [
+       -1.447522,
+       52.5786
+      ],
+      [
+       -1.44397,
+       52.57851
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "richard-killed",
+   "title": "Richard dies at the marsh edge",
+   "time": "The king's death",
+   "narrative": "Richard's horse is trapped in the soft ground. He fights on foot and, reputedly, refuses to flee. His banner-bearer Sir Percival Thirlwall keeps the standard raised until he is killed, and Sir Richard Ratcliffe also dies. Polydore Vergil says the king was struck down fighting in the thickest press. Jean Molinet credits a Welshman with a halberd; the skeleton found in Leicester carries eleven wounds, nine to the head. A boar badge found in the survey may mark the place.",
+   "positions": {
+    "y-household": {
+     "at": [
+      -1.441158,
+      52.57851
+     ],
+     "state": "destroyed"
+    },
+    "s-william": {
+     "at": [
+      -1.441898,
+      52.57842
+     ],
+     "facing": 90
+    }
+   },
+   "moves": [
+    {
+     "unit": "y-household",
+     "type": "retreat",
+     "path": [
+      [
+       -1.44397,
+       52.57851
+      ],
+      [
+       -1.441158,
+       52.57851
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -1.440566,
+      52.57815
+     ],
+     "text": "Richard III killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "rout",
+   "title": "The Yorkist army dissolves",
+   "time": "After Richard's death",
+   "narrative": "As news of the king's death spreads, Richard's forces fall apart. Northumberland and his men ride off to the north. Norfolk is dead; the Ballad of Lady Bessy says Sir John Savage killed him in single combat. Polydore Vergil counts about 100 Tudor dead against 1,000 of Richard's, a ratio the historian Chrimes thinks exaggerated. Stanley losses are not recorded.",
+   "positions": {
+    "y-norfolk": {
+     "at": [
+      -1.428431,
+      52.583816
+     ],
+     "state": "routed",
+     "facing": 90
+    },
+    "y-archers": {
+     "at": [
+      -1.426951,
+      52.586963
+     ],
+     "state": "routed",
+     "facing": 90
+    },
+    "y-centre": {
+     "at": [
+      -1.425471,
+      52.579319
+     ],
+     "state": "routed",
+     "facing": 90
+    },
+    "y-northumberland": {
+     "at": [
+      -1.420291,
+      52.587863
+     ],
+     "state": "routed",
+     "facing": 0
+    },
+    "y-guns": {
+     "state": "routed"
+    },
+    "s-thomas": {
+     "at": [
+      -1.43435,
+      52.571675
+     ]
+    },
+    "t-main": {
+     "state": "ready"
+    },
+    "t-french": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "y-norfolk",
+     "type": "rout",
+     "path": [
+      [
+       -1.444799,
+       52.583906
+      ],
+      [
+       -1.428431,
+       52.583816
+      ]
+     ]
+    },
+    {
+     "unit": "y-archers",
+     "type": "rout",
+     "path": [
+      [
+       -1.437606,
+       52.583726
+      ],
+      [
+       -1.426951,
+       52.586963
+      ]
+     ]
+    },
+    {
+     "unit": "y-centre",
+     "type": "rout",
+     "path": [
+      [
+       -1.435534,
+       52.579769
+      ],
+      [
+       -1.425471,
+       52.579319
+      ]
+     ]
+    },
+    {
+     "unit": "y-northumberland",
+     "type": "rout",
+     "path": [
+      [
+       -1.431095,
+       52.572844
+      ],
+      [
+       -1.420291,
+       52.587863
+      ]
+     ]
+    },
+    {
+     "unit": "s-thomas",
+     "type": "advance",
+     "path": [
+      [
+       -1.428431,
+       52.565829
+      ],
+      [
+       -1.43435,
+       52.571675
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crown-hill",
+   "title": "Henry is proclaimed king",
+   "time": "After the battle",
+   "narrative": "Henry is proclaimed king at the top of Crown Hill, near the village of Stoke Golding. Richard's circlet is said to have been brought to him there, and Vergil says Lord Stanley found it; the tale that it lay in a hawthorn bush appears in no contemporary source, and historians such as Chrimes and Anglo reject it. The dead are carried to St James's church at Dadlington. Richard's naked body is taken on horseback to Leicester and displayed, then buried at Greyfriars; it was rediscovered under a car park in 2012.",
+   "positions": {
+    "t-henry-guard": {
+     "at": [
+      -1.407712,
+      52.568977
+     ],
+     "state": "ready",
+     "frame": true
+    },
+    "s-thomas": {
+     "at": [
+      -1.409192,
+      52.569876
+     ],
+     "facing": 180
+    }
+   },
+   "moves": [
+    {
+     "unit": "t-henry-guard",
+     "type": "march",
+     "path": [
+      [
+       -1.44915,
+       52.5786
+      ],
+      [
+       -1.44397,
+       52.579049
+      ],
+      [
+       -1.43805,
+       52.579769
+      ],
+      [
+       -1.426951,
+       52.576621
+      ],
+      [
+       -1.407712,
+       52.568977
+      ]
+     ]
+    },
+    {
+     "unit": "s-thomas",
+     "type": "march",
+     "path": [
+      [
+       -1.43435,
+       52.571675
+      ],
+      [
+       -1.409192,
+       52.569876
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -1.40573,
+      52.56888
+     ],
+     "text": "Crown Hill, Stoke Golding",
+     "kind": "event"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2940 @@
+{
+ "schema": 3,
+ "slug": "battles-of-lexington-and-concord",
+ "kind": "battle",
+ "entity": {
+  "name": "Battles of Lexington and Concord",
+  "wikidata": "Q778010"
+ },
+ "title": "Battles of Lexington and Concord",
+ "date_label": "19 April 1775",
+ "year": 1775,
+ "intro": "On the night of 18 April 1775 about 700 British regulars left Boston by boat to seize military\n        stores at Concord, and the next day's fighting opened the American Revolutionary War. At Lexington, at\n        sunrise on 19 April, a small militia company was swept from the Common in a brief and confused exchange\n        of fire. At Concord the Regulars searched the town while militia gathered on the heights, and at the Old\n        North Bridge militia companies advancing in column returned the Regulars' fire. The longest fighting\n        came on the road home, where thousands of militia from many towns harried the column all the way to\n        Charlestown, and Brigadier Percy's relief brigade reached it at Lexington at a crucial moment.",
+ "outcome": "The British reached Charlestown with heavy losses (73 killed, 174 wounded, 53 missing) against 49\n        Patriot dead, 39 wounded and 5 missing, and the militia then besieged Boston.",
+ "uncertainty": "Who fired the first shot at Lexington is unknown and disputed. The militia on the Common are\n        given as 77 and as about 80, while one British officer, Lieutenant John Barker, put them at 200 to 300.\n        Positions on the Common, at the North Bridge and along the Battle Road are reconstructed from narrative\n        descriptions and marked conjectural, as are Percy's route out by Boston Neck, the South Bridge on the\n        Sudbury River, the Charlestown Neck and Boston end points, and the size and place of the roving militia\n        bodies. British strength is given as about 1,700 when Percy joined Smith and about 1,500 at the end of\n        the day.",
+ "sources": [
+  {
+   "title": "Battles of Lexington and Concord - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battles_of_Lexington_and_Concord",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "Massachusetts militia",
+   "color": "#2563eb",
+   "polity": {
+    "name": "Thirteen Colonies",
+    "wikidata": "Q179997"
+   },
+   "commanders": [
+    {
+     "name": "John Parker",
+     "wikidata": "Q81148",
+     "role": "Lexington captain"
+    },
+    {
+     "name": "James Barrett",
+     "wikidata": "Q47541994",
+     "role": "Concord colonel"
+    },
+    {
+     "name": "John Buttrick",
+     "wikidata": "Q16230283",
+     "role": "major"
+    },
+    {
+     "name": "Isaac Davis",
+     "wikidata": "Q6076228",
+     "role": "Acton captain, killed"
+    },
+    {
+     "name": "William Heath",
+     "wikidata": "Q323758",
+     "role": "militia general"
+    },
+    {
+     "name": "Joseph Warren",
+     "wikidata": "Q590644",
+     "role": "Committee of Safety"
+    }
+   ],
+   "strength": "77 at Lexington, 400 at Concord, about 3,960 by the end",
+   "losses": "49 killed, 39 wounded, 5 missing"
+  },
+  {
+   "id": "b",
+   "name": "British Army",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of Great Britain",
+    "wikidata": "Q161885"
+   },
+   "commanders": [
+    {
+     "name": "Francis Smith",
+     "wikidata": "Q13580939",
+     "role": "expedition colonel"
+    },
+    {
+     "name": "John Pitcairn",
+     "wikidata": "Q321756",
+     "role": "Marine major"
+    },
+    {
+     "name": "Hugh Percy",
+     "wikidata": "Q335502",
+     "role": "relief brigadier"
+    }
+   ],
+   "strength": "about 700 leaving Boston, about 1,500 at the end",
+   "losses": "73 killed, 174 wounded, 53 missing"
+  }
+ ],
+ "units": [
+  {
+   "id": "lex-militia",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Lexington training band",
+   "strength": "77"
+  },
+  {
+   "id": "parker",
+   "side": "a",
+   "kind": "commander",
+   "label": "Capt. Parker"
+  },
+  {
+   "id": "br-van",
+   "side": "b",
+   "kind": "light_infantry",
+   "label": "Light infantry companies"
+  },
+  {
+   "id": "br-main",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Smith's main column"
+  },
+  {
+   "id": "smith",
+   "side": "b",
+   "kind": "commander",
+   "label": "Col. Smith"
+  },
+  {
+   "id": "pitcairn",
+   "side": "b",
+   "kind": "commander",
+   "label": "Maj. Pitcairn"
+  },
+  {
+   "id": "concord-militia",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Concord-area militia",
+   "strength": "250 to 400+"
+  },
+  {
+   "id": "acton",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Acton minutemen"
+  },
+  {
+   "id": "davis",
+   "side": "a",
+   "kind": "commander",
+   "label": "Capt. Davis"
+  },
+  {
+   "id": "br-laurie",
+   "side": "b",
+   "kind": "light_infantry",
+   "label": "Laurie's companies",
+   "strength": "90 to 95"
+  },
+  {
+   "id": "br-pole",
+   "side": "b",
+   "kind": "heavy_infantry",
+   "label": "Pole's grenadiers"
+  },
+  {
+   "id": "br-barrett",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Barrett's farm detachment"
+  },
+  {
+   "id": "percy-brigade",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Percy's 1st Brigade",
+   "strength": "about 1,000"
+  },
+  {
+   "id": "percy-guns",
+   "side": "b",
+   "kind": "artillery",
+   "label": "Two 6-pounders"
+  },
+  {
+   "id": "road-militia",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Militia of the road",
+   "strength": "500 to 4,000"
+  },
+  {
+   "id": "br-marines",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Marines (vanguard)"
+  },
+  {
+   "id": "menotomy-militia",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Militia at Menotomy"
+  },
+  {
+   "id": "salem-militia",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Salem and Marblehead men"
+  },
+  {
+   "id": "heath",
+   "side": "a",
+   "kind": "commander",
+   "label": "Gen. Heath"
+  },
+  {
+   "id": "warren",
+   "side": "a",
+   "kind": "commander",
+   "label": "Dr. Warren"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "concord-river",
+   "kind": "river",
+   "label": "Concord River",
+   "line": [
+    [
+     -71.35796,
+     42.46539
+    ],
+    [
+     -71.35374,
+     42.46799
+    ],
+    [
+     -71.3509,
+     42.46854
+    ],
+    [
+     -71.35108,
+     42.47115
+    ],
+    [
+     -71.3478,
+     42.47157
+    ],
+    [
+     -71.34439,
+     42.47412
+    ],
+    [
+     -71.33747,
+     42.47685
+    ],
+    [
+     -71.33627,
+     42.47877
+    ],
+    [
+     -71.33206,
+     42.48056
+    ],
+    [
+     -71.33326,
+     42.48188
+    ],
+    [
+     -71.33154,
+     42.48332
+    ],
+    [
+     -71.32987,
+     42.48339
+    ],
+    [
+     -71.3275,
+     42.48186
+    ],
+    [
+     -71.32487,
+     42.48284
+    ],
+    [
+     -71.31939,
+     42.48248
+    ]
+   ]
+  },
+  {
+   "id": "sudbury-river",
+   "kind": "river",
+   "label": "Sudbury River",
+   "line": [
+    [
+     -71.37343,
+     42.45136
+    ],
+    [
+     -71.36779,
+     42.4524
+    ],
+    [
+     -71.36597,
+     42.46021
+    ],
+    [
+     -71.35675,
+     42.46112
+    ],
+    [
+     -71.35796,
+     42.46539
+    ]
+   ]
+  },
+  {
+   "id": "south-bridge",
+   "kind": "bridge",
+   "label": "South Bridge",
+   "at": [
+    -71.3664,
+    42.4582
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "charles-river",
+   "kind": "river",
+   "label": "Charles River",
+   "line": [
+    [
+     -71.16582,
+     42.35979
+    ],
+    [
+     -71.14794,
+     42.36127
+    ],
+    [
+     -71.12954,
+     42.37394
+    ],
+    [
+     -71.11769,
+     42.36815
+    ],
+    [
+     -71.11409,
+     42.35345
+    ],
+    [
+     -71.08989,
+     42.35477
+    ]
+   ]
+  },
+  {
+   "id": "battle-road",
+   "kind": "road",
+   "label": "Road to Concord (Battle Road)",
+   "line": [
+    [
+     -71.3489,
+     42.46052
+    ],
+    [
+     -71.32441,
+     42.45945
+    ],
+    [
+     -71.30699,
+     42.45264
+    ],
+    [
+     -71.29795,
+     42.45538
+    ],
+    [
+     -71.27035,
+     42.45077
+    ],
+    [
+     -71.25871,
+     42.44802
+    ],
+    [
+     -71.23072,
+     42.4493
+    ],
+    [
+     -71.21636,
+     42.44135
+    ],
+    [
+     -71.1586,
+     42.41615
+    ],
+    [
+     -71.11915,
+     42.38825
+    ],
+    [
+     -71.09339,
+     42.38176
+    ],
+    [
+     -71.0735,
+     42.3815
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "boston-road",
+   "kind": "road",
+   "label": "Road from Boston",
+   "line": [
+    [
+     -71.06,
+     42.36
+    ],
+    [
+     -71.0625,
+     42.352
+    ],
+    [
+     -71.066,
+     42.3455
+    ],
+    [
+     -71.07352,
+     42.33966
+    ],
+    [
+     -71.08,
+     42.334
+    ],
+    [
+     -71.08506,
+     42.32889
+    ],
+    [
+     -71.096,
+     42.3315
+    ],
+    [
+     -71.117,
+     42.33254
+    ],
+    [
+     -71.1213,
+     42.34216
+    ],
+    [
+     -71.129,
+     42.354
+    ],
+    [
+     -71.127,
+     42.363
+    ],
+    [
+     -71.123,
+     42.369
+    ],
+    [
+     -71.11894,
+     42.37347
+    ],
+    [
+     -71.11915,
+     42.38825
+    ],
+    [
+     -71.1586,
+     42.41615
+    ],
+    [
+     -71.21636,
+     42.44135
+    ],
+    [
+     -71.23072,
+     42.4493
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "common",
+   "kind": "field",
+   "label": "Lexington Common",
+   "area": [
+    [
+     -71.229623,
+     42.4493
+    ],
+    [
+     -71.22966,
+     42.44944
+    ],
+    [
+     -71.22977,
+     42.44957
+    ],
+    [
+     -71.229944,
+     42.449682
+    ],
+    [
+     -71.230172,
+     42.449767
+    ],
+    [
+     -71.230436,
+     42.449821
+    ],
+    [
+     -71.23072,
+     42.44984
+    ],
+    [
+     -71.231004,
+     42.449821
+    ],
+    [
+     -71.231268,
+     42.449767
+    ],
+    [
+     -71.231496,
+     42.449682
+    ],
+    [
+     -71.23167,
+     42.44957
+    ],
+    [
+     -71.23178,
+     42.44944
+    ],
+    [
+     -71.231817,
+     42.4493
+    ],
+    [
+     -71.23178,
+     42.44916
+    ],
+    [
+     -71.23167,
+     42.44903
+    ],
+    [
+     -71.231496,
+     42.448918
+    ],
+    [
+     -71.231268,
+     42.448833
+    ],
+    [
+     -71.231004,
+     42.448779
+    ],
+    [
+     -71.23072,
+     42.44876
+    ],
+    [
+     -71.230436,
+     42.448779
+    ],
+    [
+     -71.230172,
+     42.448833
+    ],
+    [
+     -71.229944,
+     42.448918
+    ],
+    [
+     -71.22977,
+     42.44903
+    ],
+    [
+     -71.22966,
+     42.44916
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "punkatasset",
+   "kind": "hill",
+   "label": "Punkatasset Hill",
+   "area": [
+    [
+     -71.343681,
+     42.48148
+    ],
+    [
+     -71.343785,
+     42.481899
+    ],
+    [
+     -71.34409,
+     42.482289
+    ],
+    [
+     -71.344574,
+     42.482625
+    ],
+    [
+     -71.345206,
+     42.482882
+    ],
+    [
+     -71.345941,
+     42.483044
+    ],
+    [
+     -71.34673,
+     42.483099
+    ],
+    [
+     -71.347519,
+     42.483044
+    ],
+    [
+     -71.348254,
+     42.482882
+    ],
+    [
+     -71.348886,
+     42.482625
+    ],
+    [
+     -71.34937,
+     42.482289
+    ],
+    [
+     -71.349675,
+     42.481899
+    ],
+    [
+     -71.349779,
+     42.48148
+    ],
+    [
+     -71.349675,
+     42.481061
+    ],
+    [
+     -71.34937,
+     42.480671
+    ],
+    [
+     -71.348886,
+     42.480335
+    ],
+    [
+     -71.348254,
+     42.480078
+    ],
+    [
+     -71.347519,
+     42.479916
+    ],
+    [
+     -71.34673,
+     42.479861
+    ],
+    [
+     -71.345941,
+     42.479916
+    ],
+    [
+     -71.345206,
+     42.480078
+    ],
+    [
+     -71.344574,
+     42.480335
+    ],
+    [
+     -71.34409,
+     42.480671
+    ],
+    [
+     -71.343785,
+     42.481061
+    ]
+   ]
+  },
+  {
+   "id": "brooks-hill",
+   "kind": "hill",
+   "label": "Brooks Hill",
+   "area": [
+    [
+     -71.303423,
+     42.45137
+    ],
+    [
+     -71.303548,
+     42.451836
+    ],
+    [
+     -71.303913,
+     42.452269
+    ],
+    [
+     -71.304494,
+     42.452642
+    ],
+    [
+     -71.305252,
+     42.452928
+    ],
+    [
+     -71.306134,
+     42.453107
+    ],
+    [
+     -71.30708,
+     42.453169
+    ],
+    [
+     -71.308026,
+     42.453107
+    ],
+    [
+     -71.308908,
+     42.452928
+    ],
+    [
+     -71.309666,
+     42.452642
+    ],
+    [
+     -71.310247,
+     42.452269
+    ],
+    [
+     -71.310612,
+     42.451836
+    ],
+    [
+     -71.310737,
+     42.45137
+    ],
+    [
+     -71.310612,
+     42.450904
+    ],
+    [
+     -71.310247,
+     42.450471
+    ],
+    [
+     -71.309666,
+     42.450098
+    ],
+    [
+     -71.308908,
+     42.449812
+    ],
+    [
+     -71.308026,
+     42.449633
+    ],
+    [
+     -71.30708,
+     42.449571
+    ],
+    [
+     -71.306134,
+     42.449633
+    ],
+    [
+     -71.305252,
+     42.449812
+    ],
+    [
+     -71.304494,
+     42.450098
+    ],
+    [
+     -71.303913,
+     42.450471
+    ],
+    [
+     -71.303548,
+     42.450904
+    ]
+   ]
+  },
+  {
+   "id": "fiske-hill",
+   "kind": "hill",
+   "label": "Fiske Hill",
+   "area": [
+    [
+     -71.255663,
+     42.44802
+    ],
+    [
+     -71.255767,
+     42.448439
+    ],
+    [
+     -71.256071,
+     42.448829
+    ],
+    [
+     -71.256555,
+     42.449165
+    ],
+    [
+     -71.257187,
+     42.449422
+    ],
+    [
+     -71.257921,
+     42.449584
+    ],
+    [
+     -71.25871,
+     42.449639
+    ],
+    [
+     -71.259499,
+     42.449584
+    ],
+    [
+     -71.260233,
+     42.449422
+    ],
+    [
+     -71.260865,
+     42.449165
+    ],
+    [
+     -71.261349,
+     42.448829
+    ],
+    [
+     -71.261653,
+     42.448439
+    ],
+    [
+     -71.261757,
+     42.44802
+    ],
+    [
+     -71.261653,
+     42.447601
+    ],
+    [
+     -71.261349,
+     42.447211
+    ],
+    [
+     -71.260865,
+     42.446875
+    ],
+    [
+     -71.260233,
+     42.446618
+    ],
+    [
+     -71.259499,
+     42.446456
+    ],
+    [
+     -71.25871,
+     42.446401
+    ],
+    [
+     -71.257921,
+     42.446456
+    ],
+    [
+     -71.257187,
+     42.446618
+    ],
+    [
+     -71.256555,
+     42.446875
+    ],
+    [
+     -71.256071,
+     42.447211
+    ],
+    [
+     -71.255767,
+     42.447601
+    ]
+   ]
+  },
+  {
+   "id": "north-bridge",
+   "kind": "bridge",
+   "label": "Old North Bridge",
+   "at": [
+    -71.35062,
+    42.46904
+   ]
+  },
+  {
+   "id": "concord",
+   "kind": "town",
+   "label": "Concord",
+   "at": [
+    -71.3489,
+    42.46052
+   ]
+  },
+  {
+   "id": "meriam",
+   "kind": "village",
+   "label": "Meriam's Corner",
+   "at": [
+    -71.32441,
+    42.45945
+   ]
+  },
+  {
+   "id": "munroe",
+   "kind": "building",
+   "label": "Munroe Tavern",
+   "at": [
+    -71.21636,
+    42.44135
+   ]
+  },
+  {
+   "id": "russell",
+   "kind": "building",
+   "label": "Jason Russell House",
+   "at": [
+    -71.1586,
+    42.41615
+   ]
+  },
+  {
+   "id": "great-bridge",
+   "kind": "bridge",
+   "label": "Great Bridge",
+   "at": [
+    -71.123,
+    42.369
+   ]
+  },
+  {
+   "id": "prospect",
+   "kind": "hill",
+   "label": "Prospect Hill",
+   "area": [
+    [
+     -71.090346,
+     42.38176
+    ],
+    [
+     -71.09045,
+     42.382226
+    ],
+    [
+     -71.090754,
+     42.382659
+    ],
+    [
+     -71.091238,
+     42.383032
+    ],
+    [
+     -71.091868,
+     42.383318
+    ],
+    [
+     -71.092602,
+     42.383497
+    ],
+    [
+     -71.09339,
+     42.383559
+    ],
+    [
+     -71.094178,
+     42.383497
+    ],
+    [
+     -71.094912,
+     42.383318
+    ],
+    [
+     -71.095542,
+     42.383032
+    ],
+    [
+     -71.096026,
+     42.382659
+    ],
+    [
+     -71.09633,
+     42.382226
+    ],
+    [
+     -71.096434,
+     42.38176
+    ],
+    [
+     -71.09633,
+     42.381294
+    ],
+    [
+     -71.096026,
+     42.380861
+    ],
+    [
+     -71.095542,
+     42.380488
+    ],
+    [
+     -71.094912,
+     42.380202
+    ],
+    [
+     -71.094178,
+     42.380023
+    ],
+    [
+     -71.09339,
+     42.379961
+    ],
+    [
+     -71.092602,
+     42.380023
+    ],
+    [
+     -71.091868,
+     42.380202
+    ],
+    [
+     -71.091238,
+     42.380488
+    ],
+    [
+     -71.090754,
+     42.380861
+    ],
+    [
+     -71.09045,
+     42.381294
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "lexington-common",
+   "title": "The militia form on Lexington Common",
+   "time": "Dawn, 19 April",
+   "narrative": "About eighty men of the Lexington training band stood in ranks on the Common, in plain sight but not across the road to Concord, as Major Pitcairn's advance guard came in from the east. Captain Parker had no intention of blocking the march or of throwing his men away; he is recalled as telling them not to fire unless fired upon. Between forty and a hundred spectators watched from the road. Behind the van the rest of Colonel Smith's column was still strung out along the road.",
+   "positions": {
+    "lex-militia": {
+     "at": [
+      -71.23072,
+      42.4493
+     ],
+     "facing": 90,
+     "width": 45,
+     "depth": 8,
+     "shape": "block",
+     "state": "ready",
+     "strength_n": 77,
+     "conjectural": true
+    },
+    "br-van": {
+     "at": [
+      -71.226759,
+      42.448785
+     ],
+     "facing": 270,
+     "width": 14,
+     "depth": 120,
+     "shape": "column",
+     "state": "ready",
+     "conjectural": true
+    },
+    "br-main": {
+     "at": [
+      -71.216593,
+      42.446506
+     ],
+     "facing": 270,
+     "width": 14,
+     "depth": 250,
+     "shape": "column",
+     "state": "ready",
+     "conjectural": true
+    },
+    "parker": {
+     "with": "lex-militia"
+    },
+    "pitcairn": {
+     "with": "br-van"
+    },
+    "smith": {
+     "with": "br-main"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -71.22973,
+      42.4493
+     ],
+     "text": "Buckman Tavern",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "first-shots",
+   "title": "Shots on the Common",
+   "time": "About 5:00 a.m.",
+   "narrative": "Lieutenant Adair turned the advance companies onto the Common in a confused effort to surround and disarm the militia, and Pitcairn came up and led his three companies to the left. Parker ordered his men to disperse, though some did not hear him. A shot rang out from a source nobody has settled, the Regulars opened fire and charged with bayonets, and few if any militiamen managed to load and fire back. Eight Lexington men died and ten were wounded, against one British soldier hurt in the thigh. Smith rode up and had a drummer beat assembly to rein the companies in.",
+   "positions": {
+    "br-van": {
+     "at": [
+      -71.229867,
+      42.4493
+     ],
+     "width": 90,
+     "depth": 12,
+     "shape": "line",
+     "state": "engaged"
+    },
+    "lex-militia": {
+     "state": "wavering",
+     "at": [
+      -71.231086,
+      42.4493
+     ]
+    },
+    "br-main": {
+     "at": [
+      -71.225319,
+      42.448597
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-van",
+     "type": "charge",
+     "path": [
+      [
+       -71.226759,
+       42.448785
+      ],
+      [
+       -71.229867,
+       42.4493
+      ]
+     ]
+    },
+    {
+     "unit": "lex-militia",
+     "type": "rout",
+     "path": [
+      [
+       -71.23072,
+       42.4493
+      ],
+      [
+       -71.231086,
+       42.4493
+      ]
+     ],
+     "label": "scatter"
+    },
+    {
+     "unit": "br-main",
+     "type": "advance",
+     "path": [
+      [
+       -71.216593,
+       42.446506
+      ],
+      [
+       -71.225319,
+       42.448597
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.23072,
+      42.4493
+     ],
+     "text": "8 Lexington men killed, 10 wounded",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "to-concord",
+   "title": "The column marches on Concord",
+   "time": "After 5:00 a.m.",
+   "narrative": "Once order returned, the column re-formed and went on west. Alarm riders had already spread the news, and companies from Acton, Concord and Lincoln mustered at Concord. A body of about 250 militia went out about a mile and a half toward Lexington, saw roughly 700 Regulars approaching, and fell back to the town about 500 yards ahead of them. Colonel Barrett then led his men across the Old North Bridge to a hill about a mile to the north, where their ranks could grow before any clash.",
+   "positions": {
+    "lex-militia": {
+     "at": [
+      -71.231451,
+      42.4493
+     ],
+     "state": "ready",
+     "frame": false
+    },
+    "parker": {
+     "frame": false
+    },
+    "br-van": {
+     "at": [
+      -71.337929,
+      42.460519
+     ],
+     "width": 14,
+     "depth": 140,
+     "shape": "column",
+     "state": "ready"
+    },
+    "br-main": {
+     "at": [
+      -71.333662,
+      42.460519
+     ],
+     "depth": 260
+    },
+    "concord-militia": {
+     "at": [
+      -71.34673,
+      42.48148
+     ],
+     "facing": 135,
+     "width": 60,
+     "depth": 12,
+     "shape": "block",
+     "state": "ready",
+     "strength_n": 250,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-van",
+     "type": "march",
+     "path": [
+      [
+       -71.229867,
+       42.4493
+      ],
+      [
+       -71.337929,
+       42.460519
+      ]
+     ]
+    },
+    {
+     "unit": "br-main",
+     "type": "march",
+     "path": [
+      [
+       -71.225319,
+       42.448597
+      ],
+      [
+       -71.333662,
+       42.460519
+      ]
+     ]
+    },
+    {
+     "unit": "concord-militia",
+     "type": "retreat",
+     "path": [
+      [
+       -71.344098,
+       42.461145
+      ],
+      [
+       -71.34673,
+       42.48148
+      ]
+     ],
+     "label": "fall back"
+    }
+   ]
+  },
+  {
+   "id": "search-concord",
+   "title": "The Regulars search Concord",
+   "time": "Mid-morning",
+   "narrative": "Smith split his force to carry out Gage's orders. Captain Pole's grenadier company of the 10th held the South Bridge, about a hundred light infantry from seven companies under Captain Parsons took the North Bridge, and four companies went on to Barrett's farm to hunt for stores. In the town the troops burned gun carriages, and the smoke was visible to the militia, whose numbers kept growing on the hill as companies from the west arrived. Only a few light infantry stood directly below them.",
+   "positions": {
+    "br-van": {
+     "at": [
+      -71.348483,
+      42.461365
+     ],
+     "facing": 0,
+     "width": 40,
+     "depth": 40,
+     "shape": "block"
+    },
+    "br-main": {
+     "at": [
+      -71.349266,
+      42.46052
+     ],
+     "width": 40,
+     "depth": 40,
+     "shape": "block",
+     "facing": 0
+    },
+    "br-laurie": {
+     "at": [
+      -71.349157,
+      42.46904
+     ],
+     "facing": 270,
+     "width": 40,
+     "depth": 12,
+     "shape": "block",
+     "state": "ready",
+     "strength_n": 92,
+     "conjectural": true
+    },
+    "br-pole": {
+     "at": [
+      -71.36568,
+      42.458294
+     ],
+     "facing": 260,
+     "width": 30,
+     "depth": 10,
+     "shape": "block",
+     "state": "ready",
+     "conjectural": true
+    },
+    "br-barrett": {
+     "at": [
+      -71.3805,
+      42.47244
+     ],
+     "facing": 270,
+     "width": 60,
+     "depth": 20,
+     "shape": "block",
+     "state": "ready",
+     "conjectural": true
+    },
+    "concord-militia": {
+     "at": [
+      -71.347462,
+      42.48148
+     ],
+     "width": 90,
+     "depth": 15,
+     "strength_n": 400
+    },
+    "acton": {
+     "at": [
+      -71.351313,
+      42.48025
+     ],
+     "facing": 135,
+     "width": 40,
+     "depth": 10,
+     "shape": "block",
+     "state": "ready",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-van",
+     "type": "march",
+     "path": [
+      [
+       -71.337929,
+       42.460519
+      ],
+      [
+       -71.348483,
+       42.461365
+      ]
+     ]
+    },
+    {
+     "unit": "br-main",
+     "type": "march",
+     "path": [
+      [
+       -71.333662,
+       42.460519
+      ],
+      [
+       -71.349266,
+       42.46052
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.3489,
+      42.46052
+     ],
+     "text": "Gun carriages burned in the square",
+     "kind": "event"
+    },
+    {
+     "at": [
+      -71.3805,
+      42.47244
+     ],
+     "text": "Barrett's farm searched",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "percy-marches",
+   "title": "Percy's brigade leaves Boston",
+   "time": "About 8:45 a.m.",
+   "narrative": "Smith had realised the surprise was gone and sent a rider back for help, who reached Boston about 5 a.m. Gage's orders for the relief then went astray, with one copy sent to each commander, and the Marines' copy ended on Pitcairn's desk while he was already at Lexington. Brigadier Hugh Percy's brigade of about 1,000 men with two six-pounders finally marched about 8:45 by Boston Neck and the Great Bridge, which colonists had stripped of planking. Percy took no spare ammunition and only 36 rounds a man.",
+   "positions": {
+    "br-van": {
+     "frame": false
+    },
+    "br-main": {
+     "frame": false
+    },
+    "br-laurie": {
+     "frame": false
+    },
+    "br-pole": {
+     "frame": false
+    },
+    "br-barrett": {
+     "frame": false
+    },
+    "concord-militia": {
+     "frame": false
+    },
+    "acton": {
+     "frame": false
+    },
+    "smith": {
+     "frame": false
+    },
+    "pitcairn": {
+     "frame": false
+    },
+    "percy-guns": {
+     "at": [
+      -71.124041,
+      42.366887
+     ],
+     "facing": 15,
+     "width": 10,
+     "depth": 30,
+     "shape": "column",
+     "state": "ready",
+     "frame": true,
+     "conjectural": true
+    },
+    "percy-brigade": {
+     "at": [
+      -71.124873,
+      42.365197
+     ],
+     "facing": 15,
+     "width": 14,
+     "depth": 220,
+     "shape": "column",
+     "state": "ready",
+     "strength_n": 1000,
+     "frame": true,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "percy-brigade",
+     "type": "march",
+     "path": [
+      [
+       -71.064868,
+       42.36
+      ],
+      [
+       -71.0625,
+       42.352
+      ],
+      [
+       -71.066,
+       42.3455
+      ],
+      [
+       -71.07352,
+       42.33966
+      ],
+      [
+       -71.08,
+       42.334
+      ],
+      [
+       -71.08506,
+       42.32889
+      ],
+      [
+       -71.096,
+       42.3315
+      ],
+      [
+       -71.117,
+       42.33254
+      ],
+      [
+       -71.1213,
+       42.34216
+      ],
+      [
+       -71.129,
+       42.354
+      ],
+      [
+       -71.124873,
+       42.365197
+      ]
+     ]
+    },
+    {
+     "unit": "percy-guns",
+     "type": "march",
+     "path": [
+      [
+       -71.062434,
+       42.36
+      ],
+      [
+       -71.0625,
+       42.352
+      ],
+      [
+       -71.066,
+       42.3455
+      ],
+      [
+       -71.07352,
+       42.33966
+      ],
+      [
+       -71.08,
+       42.334
+      ],
+      [
+       -71.08506,
+       42.32889
+      ],
+      [
+       -71.096,
+       42.3315
+      ],
+      [
+       -71.117,
+       42.33254
+      ],
+      [
+       -71.1213,
+       42.34216
+      ],
+      [
+       -71.129,
+       42.354
+      ],
+      [
+       -71.127,
+       42.363
+      ],
+      [
+       -71.124041,
+       42.366887
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.123,
+      42.369
+     ],
+     "text": "Great Bridge planking stripped",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "north-bridge",
+   "title": "The fight at the North Bridge",
+   "time": "Late morning",
+   "narrative": "Seeing smoke, Barrett marched the militia down to a flat hilltop about 300 yards from the bridge. At least 400 Patriots faced Captain Laurie's roughly 90 to 95 light infantry, who withdrew across the bridge. The Acton minutemen under Isaac Davis, the only ones with bayonets, led the column two by two down the road, which the spring floodwaters of the river hemmed in. A shot rang out, by Laurie's later report probably a warning shot from a panicked British soldier, and a ragged British volley followed that killed Davis and another Acton man. Buttrick shouted for the militia to fire, and their return volley wounded four of the eight British officers and sergeants at the front.",
+   "positions": {
+    "br-van": {
+     "frame": true
+    },
+    "br-main": {
+     "frame": true
+    },
+    "br-laurie": {
+     "frame": true,
+     "at": [
+      -71.35014,
+      42.469102
+     ],
+     "width": 14,
+     "depth": 60,
+     "shape": "column",
+     "state": "engaged"
+    },
+    "br-pole": {
+     "frame": true
+    },
+    "br-barrett": {
+     "frame": true
+    },
+    "concord-militia": {
+     "frame": true,
+     "at": [
+      -71.355203,
+      42.47027
+     ],
+     "facing": 110,
+     "width": 70,
+     "depth": 14
+    },
+    "acton": {
+     "frame": true,
+     "at": [
+      -71.351349,
+      42.469087
+     ],
+     "facing": 90,
+     "width": 10,
+     "depth": 60,
+     "shape": "column",
+     "state": "engaged"
+    },
+    "smith": {
+     "frame": true
+    },
+    "pitcairn": {
+     "frame": true
+    },
+    "percy-brigade": {
+     "frame": false
+    },
+    "percy-guns": {
+     "frame": false
+    },
+    "davis": {
+     "with": "acton"
+    }
+   },
+   "moves": [
+    {
+     "unit": "concord-militia",
+     "type": "advance",
+     "path": [
+      [
+       -71.347462,
+       42.48148
+      ],
+      [
+       -71.355203,
+       42.47027
+      ]
+     ]
+    },
+    {
+     "unit": "acton",
+     "type": "charge",
+     "path": [
+      [
+       -71.351313,
+       42.48025
+      ],
+      [
+       -71.351349,
+       42.469087
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.35062,
+      42.46904
+     ],
+     "text": "Old North Bridge, about 50 yards between the lines",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "after-bridge",
+   "title": "Stalemate after the bridge",
+   "time": "11:00 a.m. to noon",
+   "narrative": "The shattered light companies fled to the grenadiers Smith was bringing up from the town. Barrett recovered control, moved some men back to the hilltop and sent Buttrick with others over the bridge to a stone wall on a hill. Smith, worried for the four companies at Barrett's farm, saw minutemen behind a wall and went forward with only his officers; the militia had no orders to fire and did not. The searchers returned across the bridge by 11:30, and the Regulars destroyed the few stores they found, ate and left after noon, which gave outlying companies time to reach the road to Boston ahead of them.",
+   "positions": {
+    "br-laurie": {
+     "at": [
+      -71.3494,
+      42.459506
+     ],
+     "state": "wavering",
+     "width": 40,
+     "depth": 12,
+     "shape": "block",
+     "facing": 180
+    },
+    "br-barrett": {
+     "at": [
+      -71.347618,
+      42.46865
+     ],
+     "facing": 90
+    },
+    "acton": {
+     "at": [
+      -71.351595,
+      42.46904
+     ],
+     "width": 40,
+     "depth": 14,
+     "shape": "block",
+     "state": "ready"
+    },
+    "concord-militia": {
+     "at": [
+      -71.354487,
+      42.47037
+     ],
+     "facing": 100
+    },
+    "br-pole": {
+     "at": [
+      -71.351396,
+      42.45923
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-laurie",
+     "type": "retreat",
+     "path": [
+      [
+       -71.35014,
+       42.469102
+      ],
+      [
+       -71.3494,
+       42.459506
+      ]
+     ]
+    },
+    {
+     "unit": "br-barrett",
+     "type": "march",
+     "path": [
+      [
+       -71.3805,
+       42.47244
+      ],
+      [
+       -71.347618,
+       42.46865
+      ]
+     ]
+    },
+    {
+     "unit": "acton",
+     "type": "retreat",
+     "path": [
+      [
+       -71.351349,
+       42.469087
+      ],
+      [
+       -71.351595,
+       42.46904
+      ]
+     ]
+    },
+    {
+     "unit": "br-pole",
+     "type": "march",
+     "path": [
+      [
+       -71.36568,
+       42.458294
+      ],
+      [
+       -71.351396,
+       42.45923
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.347232,
+      42.4639
+     ],
+     "text": "After noon: the column leaves Concord",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "meriams-corner",
+   "title": "Meriam's Corner and Brooks Hill",
+   "time": "Early afternoon",
+   "narrative": "About 1,000 militia now converged on the road. At Meriam's Corner the British had to pull their flankers into the column to cross the narrow Elm Brook bridge three abreast, and as the last men crossed their rear guard turned and fired. The militia, closing to musket range, returned a deadly volley that killed two Regulars and wounded perhaps six. Nearly 500 militia lined Brooks Hill south of the road; Smith's leading companies charged it and took heavy losses, then fell back to the column.",
+   "positions": {
+    "br-laurie": {
+     "state": "hidden"
+    },
+    "br-pole": {
+     "state": "hidden"
+    },
+    "br-barrett": {
+     "state": "hidden"
+    },
+    "acton": {
+     "state": "hidden"
+    },
+    "davis": {
+     "state": "hidden"
+    },
+    "br-main": {
+     "at": [
+      -71.321972,
+      42.45945
+     ],
+     "facing": 90,
+     "width": 14,
+     "depth": 260,
+     "shape": "column",
+     "state": "engaged"
+    },
+    "br-van": {
+     "at": [
+      -71.309281,
+      42.452025
+     ],
+     "facing": 150,
+     "width": 14,
+     "depth": 140,
+     "shape": "column",
+     "state": "engaged"
+    },
+    "road-militia": {
+     "at": [
+      -71.307205,
+      42.451116
+     ],
+     "facing": 15,
+     "width": 250,
+     "depth": 20,
+     "shape": "line",
+     "state": "engaged",
+     "strength_n": 500,
+     "conjectural": true
+    },
+    "concord-militia": {
+     "at": [
+      -71.32441,
+      42.460799
+     ],
+     "facing": 180,
+     "width": 100,
+     "depth": 20,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-main",
+     "type": "retreat",
+     "path": [
+      [
+       -71.349266,
+       42.46052
+      ],
+      [
+       -71.321972,
+       42.45945
+      ]
+     ]
+    },
+    {
+     "unit": "br-van",
+     "type": "march",
+     "path": [
+      [
+       -71.348483,
+       42.461365
+      ],
+      [
+       -71.32441,
+       42.45945
+      ],
+      [
+       -71.309281,
+       42.452025
+      ]
+     ]
+    },
+    {
+     "unit": "concord-militia",
+     "type": "march",
+     "path": [
+      [
+       -71.354487,
+       42.47037
+      ],
+      [
+       -71.32441,
+       42.460799
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.32441,
+      42.45945
+     ],
+     "text": "Meriam's Corner: volleys at the Elm Brook bridge",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      -71.30708,
+      42.45137
+     ],
+     "text": "Brooks Hill",
+     "kind": "label"
+    }
+   ],
+   "camera": {
+    "center": [
+     -71.316,
+     42.456
+    ],
+    "zoom": 14
+   }
+  },
+  {
+   "id": "bloody-angle",
+   "title": "The Bloody Angle and Fiske Hill",
+   "time": "Early afternoon",
+   "narrative": "East of Brooks Tavern the road rises and bends sharply through light woods. Woburn men on the south-east side, and militia who had moved parallel to the road from Meriam's Corner on the north-west side, caught the British in a crossfire at the Bloody Angle, and again at a second bend 500 yards on. About thirty British soldiers were killed or wounded at the two bends and four militiamen were killed; the column escaped only by breaking into a trot. Militia numbers rose toward 2,000, and the British were running out of ammunition. Near the Lexington line Parker's men, some bandaged from the morning, struck from a hill and Smith was shot in the thigh; as light infantry cleared the Bluff and Fiske Hill, Pitcairn was thrown from his bolting horse.",
+   "positions": {
+    "br-main": {
+     "at": [
+      -71.264804,
+      42.44802
+     ]
+    },
+    "br-van": {
+     "at": [
+      -71.257491,
+      42.44802
+     ],
+     "facing": 90
+    },
+    "road-militia": {
+     "at": [
+      -71.25871,
+      42.449819
+     ],
+     "facing": 180,
+     "width": 400,
+     "depth": 30,
+     "strength_n": 2000
+    },
+    "concord-militia": {
+     "at": [
+      -71.299243,
+      42.456334
+     ],
+     "facing": 135,
+     "width": 120
+    },
+    "lex-militia": {
+     "at": [
+      -71.270096,
+      42.451833
+     ],
+     "facing": 190,
+     "width": 60,
+     "depth": 10,
+     "state": "engaged",
+     "frame": true
+    },
+    "parker": {
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-main",
+     "type": "march",
+     "path": [
+      [
+       -71.321972,
+       42.45945
+      ],
+      [
+       -71.30699,
+       42.45264
+      ],
+      [
+       -71.29795,
+       42.45538
+      ],
+      [
+       -71.27035,
+       42.45077
+      ],
+      [
+       -71.264804,
+       42.44802
+      ]
+     ]
+    },
+    {
+     "unit": "br-van",
+     "type": "march",
+     "path": [
+      [
+       -71.309281,
+       42.452025
+      ],
+      [
+       -71.30699,
+       42.45264
+      ],
+      [
+       -71.29795,
+       42.45538
+      ],
+      [
+       -71.27035,
+       42.45077
+      ],
+      [
+       -71.257491,
+       42.44802
+      ]
+     ]
+    },
+    {
+     "unit": "road-militia",
+     "type": "march",
+     "path": [
+      [
+       -71.307205,
+       42.451116
+      ],
+      [
+       -71.25871,
+       42.449819
+      ]
+     ]
+    },
+    {
+     "unit": "concord-militia",
+     "type": "march",
+     "path": [
+      [
+       -71.32441,
+       42.460799
+      ],
+      [
+       -71.299243,
+       42.456334
+      ]
+     ]
+    },
+    {
+     "unit": "lex-militia",
+     "type": "march",
+     "path": [
+      [
+       -71.231451,
+       42.4493
+      ],
+      [
+       -71.270096,
+       42.451833
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.29795,
+      42.45538
+     ],
+     "text": "Bloody Angle: crossfire at two bends",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      -71.27035,
+      42.45077
+     ],
+     "text": "Parker's ambush: Smith wounded",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      -71.25871,
+      42.44802
+     ],
+     "text": "Fiske Hill: Pitcairn thrown from his horse",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "percy-arrives",
+   "title": "Percy's guns save the column",
+   "time": "About 2:00 to 2:30 p.m.",
+   "narrative": "Percy's brigade reached Lexington about 2 p.m., heard firing, and posted its guns and lines on high ground overlooking the town. Smith's men came in like a fleeing mob, with militia in close order behind them, and Percy ordered the guns to open fire at extreme range, which dispersed the pursuers. The exhausted Concord column, on the march since 2 a.m., collapsed behind his lines. The British now had about 1,700 men in one body, with Menotomy and Cambridge still between them and Charlestown.",
+   "positions": {
+    "percy-brigade": {
+     "at": [
+      -71.225235,
+      42.4493
+     ],
+     "facing": 270,
+     "width": 200,
+     "depth": 15,
+     "shape": "line",
+     "frame": true
+    },
+    "percy-guns": {
+     "at": [
+      -71.225863,
+      42.448986
+     ],
+     "facing": 270,
+     "width": 20,
+     "depth": 15,
+     "shape": "block",
+     "state": "engaged",
+     "frame": true
+    },
+    "br-van": {
+     "at": [
+      -71.222803,
+      42.449096
+     ],
+     "width": 40,
+     "depth": 30,
+     "shape": "block",
+     "state": "wavering"
+    },
+    "br-main": {
+     "at": [
+      -71.220438,
+      42.448368
+     ],
+     "width": 60,
+     "depth": 40,
+     "shape": "block",
+     "state": "wavering"
+    },
+    "road-militia": {
+     "at": [
+      -71.239122,
+      42.450393
+     ],
+     "facing": 90,
+     "width": 300,
+     "state": "ready"
+    },
+    "concord-militia": {
+     "at": [
+      -71.243923,
+      42.451017
+     ],
+     "facing": 90,
+     "state": "ready"
+    },
+    "lex-militia": {
+     "at": [
+      -71.235429,
+      42.450231
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "percy-brigade",
+     "type": "march",
+     "path": [
+      [
+       -71.124873,
+       42.365197
+      ],
+      [
+       -71.123,
+       42.369
+      ],
+      [
+       -71.11894,
+       42.37347
+      ],
+      [
+       -71.11915,
+       42.38825
+      ],
+      [
+       -71.1586,
+       42.41615
+      ],
+      [
+       -71.21636,
+       42.44135
+      ],
+      [
+       -71.225235,
+       42.4493
+      ]
+     ]
+    },
+    {
+     "unit": "percy-guns",
+     "type": "march",
+     "path": [
+      [
+       -71.124041,
+       42.366887
+      ],
+      [
+       -71.123,
+       42.369
+      ],
+      [
+       -71.11894,
+       42.37347
+      ],
+      [
+       -71.11915,
+       42.38825
+      ],
+      [
+       -71.1586,
+       42.41615
+      ],
+      [
+       -71.21636,
+       42.44135
+      ],
+      [
+       -71.225863,
+       42.448986
+      ]
+     ]
+    },
+    {
+     "unit": "br-van",
+     "type": "march",
+     "path": [
+      [
+       -71.257491,
+       42.44802
+      ],
+      [
+       -71.222803,
+       42.449096
+      ]
+     ]
+    },
+    {
+     "unit": "br-main",
+     "type": "march",
+     "path": [
+      [
+       -71.264804,
+       42.44802
+      ],
+      [
+       -71.220438,
+       42.448368
+      ]
+     ]
+    },
+    {
+     "unit": "road-militia",
+     "type": "retreat",
+     "path": [
+      [
+       -71.25871,
+       42.449819
+      ],
+      [
+       -71.239122,
+       42.450393
+      ]
+     ],
+     "label": "dispersed"
+    },
+    {
+     "unit": "concord-militia",
+     "type": "retreat",
+     "path": [
+      [
+       -71.299243,
+       42.456334
+      ],
+      [
+       -71.243923,
+       42.451017
+      ]
+     ]
+    },
+    {
+     "unit": "lex-militia",
+     "type": "march",
+     "path": [
+      [
+       -71.270096,
+       42.451833
+      ],
+      [
+       -71.235429,
+       42.450231
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.225863,
+      42.448986
+     ],
+     "text": "Percy's two six-pounders open fire",
+     "kind": "event"
+    }
+   ],
+   "camera": {
+    "center": [
+     -71.228892,
+     42.4493
+    ],
+    "zoom": 14
+   }
+  },
+  {
+   "id": "percy-withdraws",
+   "title": "The brigade fights its way east",
+   "time": "About 3:30 p.m.",
+   "narrative": "After a rest at the Munroe Tavern, Percy left about 3:30 with a column built for defence: Marines as vanguard, Smith's tired men in the middle, the 23rd Regiment as rear guard rotated about every mile, and flanking companies out on both sides. Heath and Joseph Warren, arrived from Watertown, told the militia to keep out of close formations that drew the guns and to ring the column with skirmishers, firing from distance and moving ahead to fire again. The historian David Hackett Fischer judged that effective leadership probably did more than anything else for the Patriots' tactical success.",
+   "positions": {
+    "lex-militia": {
+     "state": "hidden"
+    },
+    "parker": {
+     "state": "hidden"
+    },
+    "concord-militia": {
+     "state": "hidden"
+    },
+    "br-marines": {
+     "at": [
+      -71.206862,
+      42.437303
+     ],
+     "facing": 120,
+     "width": 14,
+     "depth": 120,
+     "shape": "column",
+     "state": "engaged",
+     "conjectural": true
+    },
+    "percy-guns": {
+     "at": [
+      -71.208762,
+      42.438112
+     ],
+     "facing": 120,
+     "width": 14,
+     "depth": 30,
+     "shape": "column"
+    },
+    "br-van": {
+     "at": [
+      -71.21045,
+      42.438832
+     ],
+     "facing": 120,
+     "width": 14,
+     "depth": 100,
+     "shape": "column",
+     "state": "engaged"
+    },
+    "br-main": {
+     "at": [
+      -71.212877,
+      42.439866
+     ],
+     "facing": 120,
+     "width": 14,
+     "depth": 200,
+     "shape": "column",
+     "state": "engaged"
+    },
+    "percy-brigade": {
+     "at": [
+      -71.216888,
+      42.441575
+     ],
+     "facing": 120,
+     "width": 14,
+     "depth": 250,
+     "shape": "column",
+     "state": "engaged"
+    },
+    "road-militia": {
+     "at": [
+      -71.21636,
+      42.444947
+     ],
+     "facing": 180,
+     "width": 500,
+     "depth": 40,
+     "state": "engaged"
+    },
+    "heath": {
+     "with": "road-militia"
+    },
+    "warren": {
+     "with": "road-militia"
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-marines",
+     "type": "march",
+     "path": [
+      [
+       -71.225235,
+       42.4493
+      ],
+      [
+       -71.206862,
+       42.437303
+      ]
+     ]
+    },
+    {
+     "unit": "percy-guns",
+     "type": "march",
+     "path": [
+      [
+       -71.225863,
+       42.448986
+      ],
+      [
+       -71.208762,
+       42.438112
+      ]
+     ]
+    },
+    {
+     "unit": "br-van",
+     "type": "march",
+     "path": [
+      [
+       -71.222803,
+       42.449096
+      ],
+      [
+       -71.21045,
+       42.438832
+      ]
+     ]
+    },
+    {
+     "unit": "br-main",
+     "type": "march",
+     "path": [
+      [
+       -71.220438,
+       42.448368
+      ],
+      [
+       -71.212877,
+       42.439866
+      ]
+     ]
+    },
+    {
+     "unit": "percy-brigade",
+     "type": "march",
+     "path": [
+      [
+       -71.225235,
+       42.4493
+      ],
+      [
+       -71.216888,
+       42.441575
+      ]
+     ]
+    },
+    {
+     "unit": "road-militia",
+     "type": "march",
+     "path": [
+      [
+       -71.239122,
+       42.450393
+      ],
+      [
+       -71.21636,
+       42.444947
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.21636,
+      42.44135
+     ],
+     "text": "Munroe Tavern: Percy's field headquarters",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "menotomy",
+   "title": "Menotomy: the bloodiest ground",
+   "time": "Late afternoon",
+   "narrative": "Fresh militia from further out waited at Menotomy, and householders fought from their own property. The largest fight of the day took place on Jason Russell's farm at the centre of the village, where eleven colonists, including Russell, and two Regulars died in or beside his house. British flank parties cleared houses one by one, and exhausted, furious soldiers killed people inside; taverns were ransacked. Menotomy and Cambridge together cost the colonists 25 killed and the British 40, about half the day's deaths on each side.",
+   "positions": {
+    "br-marines": {
+     "at": [
+      -71.15159,
+      42.411152
+     ],
+     "facing": 134
+    },
+    "percy-guns": {
+     "at": [
+      -71.153167,
+      42.412277
+     ],
+     "facing": 134
+    },
+    "br-van": {
+     "at": [
+      -71.154569,
+      42.413276
+     ],
+     "facing": 134
+    },
+    "br-main": {
+     "at": [
+      -71.156585,
+      42.414713
+     ],
+     "facing": 134
+    },
+    "percy-brigade": {
+     "at": [
+      -71.159476,
+      42.416775
+     ],
+     "facing": 134
+    },
+    "road-militia": {
+     "at": [
+      -71.1586,
+      42.418398
+     ],
+     "width": 300,
+     "depth": 30
+    },
+    "menotomy-militia": {
+     "at": [
+      -71.1586,
+      42.414351
+     ],
+     "facing": 0,
+     "width": 200,
+     "depth": 25,
+     "shape": "line",
+     "state": "engaged",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-marines",
+     "type": "march",
+     "path": [
+      [
+       -71.206862,
+       42.437303
+      ],
+      [
+       -71.15159,
+       42.411152
+      ]
+     ]
+    },
+    {
+     "unit": "percy-guns",
+     "type": "march",
+     "path": [
+      [
+       -71.208762,
+       42.438112
+      ],
+      [
+       -71.153167,
+       42.412277
+      ]
+     ]
+    },
+    {
+     "unit": "br-van",
+     "type": "march",
+     "path": [
+      [
+       -71.21045,
+       42.438832
+      ],
+      [
+       -71.154569,
+       42.413276
+      ]
+     ]
+    },
+    {
+     "unit": "br-main",
+     "type": "march",
+     "path": [
+      [
+       -71.212877,
+       42.439866
+      ],
+      [
+       -71.156585,
+       42.414713
+      ]
+     ]
+    },
+    {
+     "unit": "percy-brigade",
+     "type": "march",
+     "path": [
+      [
+       -71.216888,
+       42.441575
+      ],
+      [
+       -71.159476,
+       42.416775
+      ]
+     ]
+    },
+    {
+     "unit": "road-militia",
+     "type": "march",
+     "path": [
+      [
+       -71.21636,
+       42.444947
+      ],
+      [
+       -71.1586,
+       42.418398
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.1586,
+      42.41615
+     ],
+     "text": "Jason Russell House: 11 colonists, 2 Regulars killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "to-charlestown",
+   "title": "Percy turns off the road to Charlestown",
+   "time": "Evening",
+   "narrative": "In Cambridge the fight at Watson's Corner stayed hot, where fresh militia arriving in close order were raked by the guns and flankers. Heath had had the Great Bridge dismantled, and Percy, about to meet a broken bridge and a bank full of militia, turned down a narrow track near today's Porter Square onto the Charlestown road. The circle of fire broke; some 4,000 militia were caught unprepared. Percy ran his guns forward and used his last rounds to scatter men moving onto Prospect Hill. A large Salem and Marblehead force halted on Winter Hill, and the British reached Charlestown at dusk.",
+   "positions": {
+    "br-marines": {
+     "at": [
+      -71.07837,
+      42.3815
+     ],
+     "facing": 90,
+     "state": "ready"
+    },
+    "percy-guns": {
+     "at": [
+      -71.095825,
+      42.38176
+     ],
+     "facing": 100
+    },
+    "br-van": {
+     "at": [
+      -71.099477,
+      42.38176
+     ],
+     "facing": 100
+    },
+    "br-main": {
+     "at": [
+      -71.104347,
+      42.381759
+     ],
+     "facing": 100
+    },
+    "percy-brigade": {
+     "at": [
+      -71.115497,
+      42.38825
+     ],
+     "facing": 100
+    },
+    "road-militia": {
+     "at": [
+      -71.120976,
+      42.390586
+     ],
+     "facing": 135,
+     "width": 400,
+     "depth": 40,
+     "strength_n": 4000
+    },
+    "menotomy-militia": {
+     "state": "hidden"
+    },
+    "salem-militia": {
+     "at": [
+      -71.09894,
+      42.39593
+     ],
+     "facing": 200,
+     "width": 150,
+     "depth": 20,
+     "shape": "block",
+     "state": "ready",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-marines",
+     "type": "march",
+     "path": [
+      [
+       -71.15159,
+       42.411152
+      ],
+      [
+       -71.11915,
+       42.38825
+      ],
+      [
+       -71.09339,
+       42.38176
+      ],
+      [
+       -71.07837,
+       42.3815
+      ]
+     ]
+    },
+    {
+     "unit": "percy-guns",
+     "type": "march",
+     "path": [
+      [
+       -71.153167,
+       42.412277
+      ],
+      [
+       -71.11915,
+       42.38825
+      ],
+      [
+       -71.095825,
+       42.38176
+      ]
+     ]
+    },
+    {
+     "unit": "br-van",
+     "type": "march",
+     "path": [
+      [
+       -71.154569,
+       42.413276
+      ],
+      [
+       -71.11915,
+       42.38825
+      ],
+      [
+       -71.099477,
+       42.38176
+      ]
+     ]
+    },
+    {
+     "unit": "br-main",
+     "type": "march",
+     "path": [
+      [
+       -71.156585,
+       42.414713
+      ],
+      [
+       -71.11915,
+       42.38825
+      ],
+      [
+       -71.104347,
+       42.381759
+      ]
+     ]
+    },
+    {
+     "unit": "percy-brigade",
+     "type": "march",
+     "path": [
+      [
+       -71.159476,
+       42.416775
+      ],
+      [
+       -71.11915,
+       42.38825
+      ],
+      [
+       -71.115497,
+       42.38825
+      ]
+     ]
+    },
+    {
+     "unit": "road-militia",
+     "type": "march",
+     "path": [
+      [
+       -71.1586,
+       42.418398
+      ],
+      [
+       -71.120976,
+       42.390586
+      ]
+     ]
+    },
+    {
+     "unit": "salem-militia",
+     "type": "march",
+     "path": [
+      [
+       -71.086022,
+       42.405468
+      ],
+      [
+       -71.09894,
+       42.39593
+      ]
+     ],
+     "label": "halts"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -71.11915,
+      42.38825
+     ],
+     "text": "Percy leaves the road near Porter Square",
+     "kind": "event"
+    }
+   ]
+  }
+ ]
+}

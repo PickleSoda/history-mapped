@@ -1,0 +1,3479 @@
+{
+ "schema": 3,
+ "slug": "battle-of-moscow",
+ "kind": "campaign",
+ "entity": {
+  "name": "Battle of Moscow",
+  "wikidata": "Q151290"
+ },
+ "title": "Battle of Moscow, 1941-42: Operation Typhoon and the Soviet counter-offensive",
+ "date_label": "Oct 1941 – Jan 1942",
+ "year": 1941,
+ "period": {
+  "start": {
+   "year": 1941,
+   "month": 9
+  },
+  "end": {
+   "year": 1942,
+   "month": 1
+  }
+ },
+ "camera": {
+  "center": [
+   35.8,
+   55.0
+  ],
+  "zoom": 5.2
+ },
+ "intro": "In autumn 1941 Army Group Centre launched Operation Typhoon, the German offensive to take\n            Moscow. Panzer groups north, centre and south broke the Soviet fronts at Vyazma and Bryansk between\n            30 September and 10 October, taking hundreds of thousands of prisoners, then pushed through the\n            Mozhaisk line and on to within sight of the capital. Mud, fuel shortages, a rebuilt\n            Western Front under Zhukov and the Tula garrison slowed them, and in early December, in severe cold\n            and with both armies badly depleted, the German advance stopped. On 5 December Soviet armies,\n            strengthened by divisions from Siberia and the Far East, struck back and drove the Germans 100 to\n            250 km from the city by 7 January 1942.",
+ "outcome": "A Soviet victory: Moscow was held and the German armies thrown back, ending hopes of a quick\n            victory in the east.",
+ "uncertainty": "Unit start positions, every advance line and counter-offensive line, the front hulls, the pockets\n            and the Mozhaisk line are reconstructions from the narrative, not surveyed boundaries. German and\n            Soviet strength and loss figures differ widely between sources. Operation Typhoon is usually dated\n            from 30 September 1941, sometimes from 2 October. Sources disagree on the day the Germans resumed\n            their advance against the Mozhaisk line (13 or 15 October) and on how severe the Mtsensk reversal was.\n            Temperature records also vary. The story stops at the end of the counter-offensive and does not\n            follow later Rzhev fighting in detail.",
+ "legend": [
+  {
+   "swatch": "#444444",
+   "label": "German advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Soviet counter-offensive (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#9ca3af",
+   "label": "German-held ground (reconstructed)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Moscow — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Moscow",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "de",
+   "name": "Germany",
+   "color": "#444444",
+   "polity": {
+    "name": "Nazi Germany",
+    "wikidata": "Q7318"
+   }
+  },
+  {
+   "id": "su",
+   "name": "Soviet Union",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Soviet Union",
+    "wikidata": "Q15180"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "p3",
+   "side": "de",
+   "kind": "army",
+   "label": "3rd Panzer Group"
+  },
+  {
+   "id": "p4",
+   "side": "de",
+   "kind": "army",
+   "label": "4th Panzer Group"
+  },
+  {
+   "id": "p2",
+   "side": "de",
+   "kind": "army",
+   "label": "2nd Panzer Army"
+  },
+  {
+   "id": "swest",
+   "side": "su",
+   "kind": "army",
+   "label": "Western and Reserve Fronts"
+  },
+  {
+   "id": "sbry",
+   "side": "su",
+   "kind": "army",
+   "label": "Bryansk Front"
+  },
+  {
+   "id": "sline",
+   "side": "su",
+   "kind": "army",
+   "label": "16th, 5th and 43rd Armies"
+  },
+  {
+   "id": "stula",
+   "side": "su",
+   "kind": "army",
+   "label": "50th Army at Tula"
+  },
+  {
+   "id": "sshock",
+   "side": "su",
+   "kind": "army",
+   "label": "1st Shock Army"
+  },
+  {
+   "id": "scav",
+   "side": "su",
+   "kind": "army",
+   "label": "1st Guards Cavalry Corps"
+  }
+ ],
+ "features": [
+  {
+   "id": "moscow",
+   "kind": "city",
+   "label": "Moscow",
+   "at": [
+    37.6175,
+    55.7506
+   ],
+   "active": false,
+   "side": "su",
+   "entity": {
+    "name": "Moscow",
+    "wikidata": "Q649"
+   }
+  },
+  {
+   "id": "tula",
+   "kind": "city",
+   "label": "Tula",
+   "at": [
+    37.617,
+    54.2
+   ],
+   "active": false,
+   "side": "su",
+   "entity": {
+    "name": "Tula",
+    "wikidata": "Q2770"
+   }
+  },
+  {
+   "id": "vyazma",
+   "kind": "city",
+   "label": "Vyazma",
+   "at": [
+    34.285,
+    55.21
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vyazma",
+    "wikidata": "Q102307"
+   }
+  },
+  {
+   "id": "bryansk",
+   "kind": "city",
+   "label": "Bryansk",
+   "at": [
+    34.366,
+    53.279
+   ],
+   "active": false
+  },
+  {
+   "id": "mtsensk",
+   "kind": "town",
+   "label": "Mtsensk",
+   "at": [
+    36.576,
+    53.279
+   ],
+   "active": false
+  },
+  {
+   "id": "kalinin",
+   "kind": "city",
+   "label": "Kalinin",
+   "at": [
+    35.895,
+    56.86
+   ],
+   "active": false
+  },
+  {
+   "id": "mozhaisk",
+   "kind": "town",
+   "label": "Mozhaisk",
+   "at": [
+    36.021,
+    55.506
+   ],
+   "active": false
+  },
+  {
+   "id": "kaluga",
+   "kind": "city",
+   "label": "Kaluga",
+   "at": [
+    36.26,
+    54.51
+   ],
+   "active": false
+  },
+  {
+   "id": "klin",
+   "kind": "town",
+   "label": "Klin",
+   "at": [
+    36.735,
+    56.335
+   ],
+   "active": false
+  },
+  {
+   "id": "solnechnogorsk",
+   "kind": "town",
+   "label": "Solnechnogorsk",
+   "at": [
+    36.978,
+    56.185
+   ],
+   "active": false
+  },
+  {
+   "id": "istra",
+   "kind": "town",
+   "label": "Istra",
+   "at": [
+    36.86,
+    55.915
+   ],
+   "active": false
+  },
+  {
+   "id": "kashira",
+   "kind": "town",
+   "label": "Kashira",
+   "at": [
+    38.15,
+    54.837
+   ],
+   "active": false
+  },
+  {
+   "id": "stalinogorsk",
+   "kind": "town",
+   "label": "Stalinogorsk",
+   "at": [
+    38.29,
+    54.01
+   ],
+   "active": false
+  },
+  {
+   "id": "khimki",
+   "kind": "town",
+   "label": "Khimki",
+   "at": [
+    37.44,
+    55.892
+   ],
+   "active": false
+  },
+  {
+   "id": "kraspol",
+   "kind": "village",
+   "label": "Krasnaya Polyana",
+   "at": [
+    37.426,
+    56.024
+   ],
+   "active": false
+  },
+  {
+   "id": "maloya",
+   "kind": "town",
+   "label": "Maloyaroslavets",
+   "at": [
+    36.459,
+    55.012
+   ],
+   "active": false
+  },
+  {
+   "id": "rzhev",
+   "kind": "town",
+   "label": "Rzhev",
+   "at": [
+    34.329,
+    56.257
+   ],
+   "active": false
+  },
+  {
+   "id": "routen",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Third Panzer Group advance (reconstructed)",
+   "line": [
+    [
+     32.6,
+     55.2
+    ],
+    [
+     32.8633,
+     55.4506
+    ],
+    [
+     33.1299,
+     55.7006
+    ],
+    [
+     33.4,
+     55.95
+    ],
+    [
+     33.9511,
+     55.8762
+    ],
+    [
+     34.5,
+     55.8
+    ],
+    [
+     34.3917,
+     55.505
+    ],
+    [
+     34.285,
+     55.21
+    ],
+    [
+     34.2994,
+     55.559
+    ],
+    [
+     34.3141,
+     55.908
+    ],
+    [
+     34.329,
+     56.257
+    ],
+    [
+     34.8455,
+     56.4602
+    ],
+    [
+     35.3674,
+     56.6612
+    ],
+    [
+     35.895,
+     56.86
+    ],
+    [
+     36.2,
+     56.6
+    ],
+    [
+     36.4684,
+     56.4678
+    ],
+    [
+     36.735,
+     56.335
+    ],
+    [
+     36.978,
+     56.185
+    ],
+    [
+     37.426,
+     56.024
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "routec",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Fourth Panzer Group and 4th Army advance (reconstructed)",
+   "line": [
+    [
+     32.85,
+     53.95
+    ],
+    [
+     33.1975,
+     54.101
+    ],
+    [
+     33.5475,
+     54.251
+    ],
+    [
+     33.9,
+     54.4
+    ],
+    [
+     34.1742,
+     54.5253
+    ],
+    [
+     34.45,
+     54.65
+    ],
+    [
+     34.3681,
+     54.93
+    ],
+    [
+     34.285,
+     55.21
+    ],
+    [
+     34.8608,
+     55.3114
+    ],
+    [
+     35.4395,
+     55.4101
+    ],
+    [
+     36.021,
+     55.506
+    ],
+    [
+     36.373,
+     55.4455
+    ],
+    [
+     36.724,
+     55.384
+    ],
+    [
+     37.0,
+     55.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "routes",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Second Panzer Army advance (reconstructed)",
+   "line": [
+    [
+     33.9,
+     51.67
+    ],
+    [
+     34.1984,
+     51.9104
+    ],
+    [
+     34.5,
+     52.15
+    ],
+    [
+     34.4671,
+     52.4323
+    ],
+    [
+     34.4339,
+     52.7145
+    ],
+    [
+     34.4002,
+     52.9968
+    ],
+    [
+     34.366,
+     53.279
+    ],
+    [
+     34.9185,
+     53.2828
+    ],
+    [
+     35.471,
+     53.2841
+    ],
+    [
+     36.0235,
+     53.2828
+    ],
+    [
+     36.576,
+     53.279
+    ],
+    [
+     36.737,
+     53.5396
+    ],
+    [
+     36.9,
+     53.8
+    ],
+    [
+     37.1489,
+     53.9753
+    ],
+    [
+     37.4,
+     54.15
+    ],
+    [
+     37.8458,
+     54.0808
+    ],
+    [
+     38.29,
+     54.01
+    ],
+    [
+     38.266,
+     54.35
+    ],
+    [
+     38.2083,
+     54.5935
+    ],
+    [
+     38.15,
+     54.837
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "countern",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Soviet counter-offensive, north (reconstructed)",
+   "line": [
+    [
+     37.426,
+     56.024
+    ],
+    [
+     36.978,
+     56.185
+    ],
+    [
+     36.735,
+     56.335
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "su"
+  },
+  {
+   "id": "counters",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Soviet counter-offensive, south (reconstructed)",
+   "line": [
+    [
+     38.15,
+     54.837
+    ],
+    [
+     38.2083,
+     54.5935
+    ],
+    [
+     38.266,
+     54.35
+    ],
+    [
+     37.9324,
+     54.2755
+    ],
+    [
+     37.6,
+     54.2
+    ],
+    [
+     37.1556,
+     54.305
+    ],
+    [
+     36.7089,
+     54.4083
+    ],
+    [
+     36.26,
+     54.51
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "su"
+  },
+  {
+   "id": "front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Front line (reconstructed)",
+   "area": [
+    [
+     32.5022,
+     51.4651
+    ],
+    [
+     32.3513,
+     51.5018
+    ],
+    [
+     32.2893,
+     51.5678
+    ],
+    [
+     31.2714,
+     53.9883
+    ],
+    [
+     31.5597,
+     56.0116
+    ],
+    [
+     31.6362,
+     56.0992
+    ],
+    [
+     31.7988,
+     56.1349
+    ],
+    [
+     32.5466,
+     56.1324
+    ],
+    [
+     32.6665,
+     56.0977
+    ],
+    [
+     32.7342,
+     56.0325
+    ],
+    [
+     33.0823,
+     55.225
+    ],
+    [
+     34.167,
+     51.5968
+    ],
+    [
+     34.1007,
+     51.503
+    ],
+    [
+     33.9898,
+     51.4674
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "pocketv",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Vyazma pocket",
+   "area": [
+    [
+     33.4795,
+     54.7947
+    ],
+    [
+     33.2691,
+     54.8067
+    ],
+    [
+     33.1541,
+     54.8711
+    ],
+    [
+     32.917,
+     55.3164
+    ],
+    [
+     32.9884,
+     55.4083
+    ],
+    [
+     33.3881,
+     55.659
+    ],
+    [
+     33.5294,
+     55.7069
+    ],
+    [
+     33.6401,
+     55.7103
+    ],
+    [
+     34.1958,
+     55.5392
+    ],
+    [
+     34.3037,
+     55.4741
+    ],
+    [
+     34.334,
+     55.3865
+    ],
+    [
+     34.2816,
+     55.0366
+    ],
+    [
+     34.218,
+     54.9472
+    ],
+    [
+     34.1301,
+     54.9064
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "su"
+  },
+  {
+   "id": "pocketb",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Bryansk pocket",
+   "area": [
+    [
+     33.7791,
+     52.7391
+    ],
+    [
+     33.5864,
+     52.7718
+    ],
+    [
+     33.4846,
+     52.8761
+    ],
+    [
+     33.5278,
+     53.5572
+    ],
+    [
+     33.5835,
+     53.6484
+    ],
+    [
+     33.6666,
+     53.6912
+    ],
+    [
+     33.8271,
+     53.7111
+    ],
+    [
+     34.7283,
+     53.6428
+    ],
+    [
+     34.8375,
+     53.5793
+    ],
+    [
+     34.8717,
+     53.4908
+    ],
+    [
+     34.8182,
+     52.941
+    ],
+    [
+     34.7614,
+     52.8503
+    ],
+    [
+     34.5761,
+     52.7889
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "su"
+  },
+  {
+   "id": "mozhaiskline",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Mozhaisk defence line (reconstructed)",
+   "area": [
+    [
+     36.4713,
+     54.4819
+    ],
+    [
+     36.3754,
+     54.4035
+    ],
+    [
+     36.2544,
+     54.3841
+    ],
+    [
+     36.1353,
+     54.407
+    ],
+    [
+     36.0465,
+     54.4883
+    ],
+    [
+     35.3752,
+     56.5771
+    ],
+    [
+     35.4127,
+     56.6724
+    ],
+    [
+     35.563,
+     56.7243
+    ],
+    [
+     35.6966,
+     56.7142
+    ],
+    [
+     35.8158,
+     56.6419
+    ],
+    [
+     36.1752,
+     56.0699
+    ],
+    [
+     36.671,
+     55.045
+    ],
+    [
+     36.6728,
+     54.9836
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "su"
+  }
+ ],
+ "steps": [
+  {
+   "id": "plans",
+   "title": "Hitler turns back to Moscow",
+   "time": "September 1941",
+   "narrative": "After the Kiev pocket cost the Red Army nearly 700,000 men, Hitler turned his attention to Moscow and gave Army Group Centre the task of taking the capital. Operation Typhoon committed three infantry armies, three panzer groups and an air fleet; German strength is put at anywhere from about 1.2 to nearly 2 million men. Facing them, the Western, Reserve and Bryansk Fronts held a line based on Vyazma and Bryansk, with about 1,250,000 men. Guderian wrote that fuel was short at the start and that some of his destroyed tanks had not been replaced.",
+   "positions": {
+    "p3": {
+     "at": [
+      32.6,
+      55.2
+     ]
+    },
+    "p4": {
+     "at": [
+      32.85,
+      53.95
+     ]
+    },
+    "p2": {
+     "at": [
+      33.9,
+      51.67
+     ]
+    },
+    "swest": {
+     "at": [
+      33.6,
+      55.25
+     ]
+    },
+    "sbry": {
+     "at": [
+      33.95,
+      53.05
+     ]
+    }
+   },
+   "date": {
+    "year": 1941,
+    "month": 9,
+    "end": {
+     "year": 1941,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     35.0,
+     54.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Army Group Centre",
+     "wikidata": "Q158260",
+     "role": "German force for Typhoon"
+    },
+    {
+     "name": "Fedor von Bock",
+     "wikidata": "Q70534",
+     "role": "Army Group Centre commander"
+    },
+    {
+     "name": "Adolf Hitler",
+     "wikidata": "Q352",
+     "role": "overruled his generals earlier, then chose Moscow"
+    }
+   ],
+   "features": {
+    "front": {
+     "active": true,
+     "area": [
+      [
+       32.5022,
+       51.4651
+      ],
+      [
+       32.3513,
+       51.5018
+      ],
+      [
+       32.2893,
+       51.5678
+      ],
+      [
+       31.2714,
+       53.9883
+      ],
+      [
+       31.5597,
+       56.0116
+      ],
+      [
+       31.6362,
+       56.0992
+      ],
+      [
+       31.7988,
+       56.1349
+      ],
+      [
+       32.5466,
+       56.1324
+      ],
+      [
+       32.6665,
+       56.0977
+      ],
+      [
+       32.7342,
+       56.0325
+      ],
+      [
+       33.0823,
+       55.225
+      ],
+      [
+       34.167,
+       51.5968
+      ],
+      [
+       34.1007,
+       51.503
+      ],
+      [
+       33.9898,
+       51.4674
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "typhoon",
+   "title": "Typhoon opens: the pincers close",
+   "time": "30 September – 10 October 1941",
+   "narrative": "The German advance resumed on 30 September, though some accounts date Typhoon from 2 October. The Fourth Panzer Group drove through the middle almost unopposed and divided, part going north to join the Third, part south to meet the Second near Bryansk. The defences were still being built and were overrun. On 10 October the Third and Fourth Panzer Groups met at Vyazma, sealing several Soviet armies in a pocket just west of the city; a second ring formed around Bryansk. Surrounded units fought on and some broke out in small groups.",
+   "positions": {
+    "p3": {
+     "at": [
+      34.35,
+      55.32
+     ]
+    },
+    "p4": {
+     "at": [
+      34.4,
+      55.12
+     ]
+    },
+    "p2": {
+     "at": [
+      34.366,
+      53.279
+     ]
+    },
+    "swest": {
+     "state": "destroyed"
+    },
+    "sbry": {
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "p3",
+     "type": "advance",
+     "path": [
+      [
+       32.6,
+       55.2
+      ],
+      [
+       33.4,
+       55.95
+      ],
+      [
+       34.5,
+       55.8
+      ],
+      [
+       34.35,
+       55.32
+      ]
+     ]
+    },
+    {
+     "unit": "p4",
+     "type": "advance",
+     "path": [
+      [
+       32.85,
+       53.95
+      ],
+      [
+       33.9,
+       54.4
+      ],
+      [
+       34.45,
+       54.65
+      ],
+      [
+       34.4,
+       55.12
+      ]
+     ]
+    },
+    {
+     "unit": "p2",
+     "type": "advance",
+     "path": [
+      [
+       33.9,
+       51.67
+      ],
+      [
+       34.5,
+       52.15
+      ],
+      [
+       34.366,
+       53.279
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.0,
+      55.75
+     ],
+     "text": "Vyazma pocket sealed 10 Oct",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 9,
+    "end": {
+     "year": 1941,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     34.6,
+     54.4
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "3rd Panzer Army",
+     "wikidata": "Q223458",
+     "role": "northern pincer"
+    },
+    {
+     "name": "4th Panzer Army",
+     "wikidata": "Q168248",
+     "role": "central pincer"
+    },
+    {
+     "name": "2nd Panzer Army",
+     "wikidata": "Q210404",
+     "role": "southern pincer"
+    },
+    {
+     "name": "Western Front",
+     "wikidata": "Q848492",
+     "role": "encircled at Vyazma"
+    },
+    {
+     "name": "Bryansk Front",
+     "wikidata": "Q921618",
+     "role": "encircled at Bryansk"
+    },
+    {
+     "name": "Vyazma",
+     "wikidata": "Q102307",
+     "role": "site of the main pocket"
+    }
+   ],
+   "features": {
+    "routen": {
+     "active": true,
+     "line": [
+      [
+       32.6,
+       55.2
+      ],
+      [
+       32.8633,
+       55.4506
+      ],
+      [
+       33.1299,
+       55.7006
+      ],
+      [
+       33.4,
+       55.95
+      ],
+      [
+       33.9511,
+       55.8762
+      ],
+      [
+       34.5,
+       55.8
+      ],
+      [
+       34.3917,
+       55.505
+      ],
+      [
+       34.285,
+       55.21
+      ]
+     ]
+    },
+    "routec": {
+     "active": true,
+     "line": [
+      [
+       32.85,
+       53.95
+      ],
+      [
+       33.1975,
+       54.101
+      ],
+      [
+       33.5475,
+       54.251
+      ],
+      [
+       33.9,
+       54.4
+      ],
+      [
+       34.1742,
+       54.5253
+      ],
+      [
+       34.45,
+       54.65
+      ],
+      [
+       34.3681,
+       54.93
+      ],
+      [
+       34.285,
+       55.21
+      ]
+     ]
+    },
+    "routes": {
+     "active": true,
+     "line": [
+      [
+       33.9,
+       51.67
+      ],
+      [
+       34.1984,
+       51.9104
+      ],
+      [
+       34.5,
+       52.15
+      ],
+      [
+       34.4671,
+       52.4323
+      ],
+      [
+       34.4339,
+       52.7145
+      ],
+      [
+       34.4002,
+       52.9968
+      ],
+      [
+       34.366,
+       53.279
+      ]
+     ]
+    },
+    "vyazma": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "bryansk": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "pocketv": {
+     "active": true,
+     "area": [
+      [
+       33.4795,
+       54.7947
+      ],
+      [
+       33.2691,
+       54.8067
+      ],
+      [
+       33.1541,
+       54.8711
+      ],
+      [
+       32.917,
+       55.3164
+      ],
+      [
+       32.9884,
+       55.4083
+      ],
+      [
+       33.3881,
+       55.659
+      ],
+      [
+       33.5294,
+       55.7069
+      ],
+      [
+       33.6401,
+       55.7103
+      ],
+      [
+       34.1958,
+       55.5392
+      ],
+      [
+       34.3037,
+       55.4741
+      ],
+      [
+       34.334,
+       55.3865
+      ],
+      [
+       34.2816,
+       55.0366
+      ],
+      [
+       34.218,
+       54.9472
+      ],
+      [
+       34.1301,
+       54.9064
+      ]
+     ]
+    },
+    "pocketb": {
+     "active": true,
+     "area": [
+      [
+       33.7791,
+       52.7391
+      ],
+      [
+       33.5864,
+       52.7718
+      ],
+      [
+       33.4846,
+       52.8761
+      ],
+      [
+       33.5278,
+       53.5572
+      ],
+      [
+       33.5835,
+       53.6484
+      ],
+      [
+       33.6666,
+       53.6912
+      ],
+      [
+       33.8271,
+       53.7111
+      ],
+      [
+       34.7283,
+       53.6428
+      ],
+      [
+       34.8375,
+       53.5793
+      ],
+      [
+       34.8717,
+       53.4908
+      ],
+      [
+       34.8182,
+       52.941
+      ],
+      [
+       34.7614,
+       52.8503
+      ],
+      [
+       34.5761,
+       52.7889
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "mtsensk",
+   "title": "Mud, T-34s and a thin Soviet screen",
+   "time": "6–12 October 1941",
+   "narrative": "On 6 October the 4th Panzer Division ran into an ambush near Mtsensk, where T-34s hidden in woods hit Panzer IVs from the flanks. The shock was great enough for the Wehrmacht to order a special investigation, but in 2012 Niklas Zetterling argued that only one battlegroup was engaged and that the Germans lost just nine tanks. On 7 October the first snow melted into mud and slowed the panzers. The encircled armies tied down 28 German divisions, and Moscow gained time to bring in divisions from Siberia and the Far East.",
+   "positions": {
+    "swest": {
+     "state": "hidden"
+    },
+    "sbry": {
+     "state": "hidden"
+    },
+    "p2": {
+     "at": [
+      36.576,
+      53.279
+     ]
+    },
+    "sline": {
+     "at": [
+      36.0,
+      55.3
+     ]
+    },
+    "stula": {
+     "at": [
+      37.617,
+      54.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p2",
+     "type": "advance",
+     "path": [
+      [
+       34.366,
+       53.279
+      ],
+      [
+       36.576,
+       53.279
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 10,
+    "end": {
+     "year": 1941,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     36.2,
+     54.6
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "2nd Panzer Army",
+     "wikidata": "Q210404",
+     "role": "checked near Mtsensk"
+    },
+    {
+     "name": "Tula",
+     "wikidata": "Q2770",
+     "role": "next objective of Second Panzer"
+    }
+   ],
+   "features": {
+    "routes": {
+     "line": [
+      [
+       33.9,
+       51.67
+      ],
+      [
+       34.1984,
+       51.9104
+      ],
+      [
+       34.5,
+       52.15
+      ],
+      [
+       34.4671,
+       52.4323
+      ],
+      [
+       34.4339,
+       52.7145
+      ],
+      [
+       34.4002,
+       52.9968
+      ],
+      [
+       34.366,
+       53.279
+      ],
+      [
+       34.9185,
+       53.2828
+      ],
+      [
+       35.471,
+       53.2841
+      ],
+      [
+       36.0235,
+       53.2828
+      ],
+      [
+       36.576,
+       53.279
+      ]
+     ]
+    },
+    "mtsensk": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "zhukov",
+   "title": "Zhukov takes the capital's defence",
+   "time": "10–17 October 1941",
+   "narrative": "Zhukov, recalled from Leningrad on 6 October, took command of the Western and Reserve Fronts on 10 October and ordered all available forces onto a strengthened Mozhaisk line. On 15 October Stalin sent the party, the General Staff and government offices to Kuibyshev, now Samara, and on 16–17 October much of Moscow's population tried to flee by train and road. Stalin himself publicly stayed in the city, which somewhat calmed the panic.",
+   "positions": {
+    "sline": {
+     "at": [
+      36.021,
+      55.506
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sline",
+     "type": "march",
+     "path": [
+      [
+       36.0,
+       55.3
+      ],
+      [
+       36.021,
+       55.506
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 10,
+    "end": {
+     "year": 1941,
+     "month": 10
+    }
+   },
+   "entities": [
+    {
+     "name": "Georgy Zhukov",
+     "wikidata": "Q124617",
+     "role": "took command 10 October"
+    },
+    {
+     "name": "Joseph Stalin",
+     "wikidata": "Q855",
+     "role": "stayed in Moscow"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Moscow",
+     "wikidata": "Q649",
+     "role": "capital under threat",
+     "show": true
+    },
+    {
+     "name": "Reserve Front",
+     "wikidata": "Q2599920",
+     "role": "merged under Zhukov"
+    }
+   ],
+   "features": {
+    "front": {
+     "area": [
+      [
+       34.9917,
+       56.6688
+      ],
+      [
+       36.814,
+       53.9955
+      ],
+      [
+       36.7728,
+       53.9258
+      ],
+      [
+       36.7107,
+       53.8923
+      ],
+      [
+       36.5892,
+       53.8743
+      ],
+      [
+       35.1513,
+       54.0774
+      ],
+      [
+       35.068,
+       54.1006
+      ],
+      [
+       35.0089,
+       54.1422
+      ],
+      [
+       34.0672,
+       55.1899
+      ],
+      [
+       34.0719,
+       56.5006
+      ],
+      [
+       34.0906,
+       56.5501
+      ],
+      [
+       34.1797,
+       56.607
+      ],
+      [
+       34.7649,
+       56.7244
+      ],
+      [
+       34.8933,
+       56.715
+      ]
+     ]
+    },
+    "moscow": {
+     "active": true,
+     "state": "held"
+    },
+    "mozhaiskline": {
+     "active": true,
+     "area": [
+      [
+       36.4713,
+       54.4819
+      ],
+      [
+       36.3754,
+       54.4035
+      ],
+      [
+       36.2544,
+       54.3841
+      ],
+      [
+       36.1353,
+       54.407
+      ],
+      [
+       36.0465,
+       54.4883
+      ],
+      [
+       35.3752,
+       56.5771
+      ],
+      [
+       35.4127,
+       56.6724
+      ],
+      [
+       35.563,
+       56.7243
+      ],
+      [
+       35.6966,
+       56.7142
+      ],
+      [
+       35.8158,
+       56.6419
+      ],
+      [
+       36.1752,
+       56.0699
+      ],
+      [
+       36.671,
+       55.045
+      ],
+      [
+       36.6728,
+       54.9836
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "mozhaisk",
+   "title": "The Mozhaisk line is broken",
+   "time": "13–31 October 1941",
+   "narrative": "On 13 October the Germans resumed the advance. They first bypassed the line, reaching Kalinin and Kaluga by 14 October, then attacked it head-on and took Mozhaisk and Maloyaroslavets on 18 October, Naro-Fominsk on 21 October and Volokolamsk on 27 October. Only some 90,000 Soviet soldiers held the line. Zhukov fell back behind the Nara. Guderian reached the outskirts of Tula on 26 October, was beaten off on 29 October, and on 31 October the German army command halted offensive operations.",
+   "positions": {
+    "p3": {
+     "at": [
+      35.895,
+      56.86
+     ]
+    },
+    "p4": {
+     "at": [
+      36.724,
+      55.384
+     ]
+    },
+    "p2": {
+     "at": [
+      37.3,
+      54.2
+     ]
+    },
+    "sline": {
+     "at": [
+      37.0,
+      55.6
+     ]
+    },
+    "stula": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "p3",
+     "type": "advance",
+     "path": [
+      [
+       34.35,
+       55.32
+      ],
+      [
+       34.329,
+       56.257
+      ],
+      [
+       35.895,
+       56.86
+      ]
+     ]
+    },
+    {
+     "unit": "p4",
+     "type": "advance",
+     "path": [
+      [
+       34.4,
+       55.12
+      ],
+      [
+       36.021,
+       55.506
+      ],
+      [
+       36.724,
+       55.384
+      ]
+     ]
+    },
+    {
+     "unit": "p2",
+     "type": "attack",
+     "path": [
+      [
+       36.576,
+       53.279
+      ],
+      [
+       36.9,
+       53.8
+      ],
+      [
+       37.3,
+       54.2
+      ]
+     ]
+    },
+    {
+     "unit": "sline",
+     "type": "retreat",
+     "path": [
+      [
+       36.021,
+       55.506
+      ],
+      [
+       37.0,
+       55.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 10,
+    "end": {
+     "year": 1941,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     36.5,
+     55.4
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "3rd Panzer Army",
+     "wikidata": "Q223458",
+     "role": "northern pincer"
+    },
+    {
+     "name": "4th Panzer Army",
+     "wikidata": "Q168248",
+     "role": "broke the line"
+    },
+    {
+     "name": "2nd Panzer Army",
+     "wikidata": "Q210404",
+     "role": "stopped at Tula"
+    },
+    {
+     "name": "50th Army",
+     "wikidata": "Q4031673",
+     "role": "defended Tula with civilians"
+    },
+    {
+     "name": "49th Army",
+     "wikidata": "Q4031542",
+     "role": "defended Kaluga"
+    },
+    {
+     "name": "Tula",
+     "wikidata": "Q2770",
+     "role": "held",
+     "show": true
+    }
+   ],
+   "features": {
+    "routen": {
+     "line": [
+      [
+       32.6,
+       55.2
+      ],
+      [
+       32.8633,
+       55.4506
+      ],
+      [
+       33.1299,
+       55.7006
+      ],
+      [
+       33.4,
+       55.95
+      ],
+      [
+       33.9511,
+       55.8762
+      ],
+      [
+       34.5,
+       55.8
+      ],
+      [
+       34.3917,
+       55.505
+      ],
+      [
+       34.285,
+       55.21
+      ],
+      [
+       34.2994,
+       55.559
+      ],
+      [
+       34.3141,
+       55.908
+      ],
+      [
+       34.329,
+       56.257
+      ],
+      [
+       34.8455,
+       56.4602
+      ],
+      [
+       35.3674,
+       56.6612
+      ],
+      [
+       35.895,
+       56.86
+      ]
+     ]
+    },
+    "routec": {
+     "line": [
+      [
+       32.85,
+       53.95
+      ],
+      [
+       33.1975,
+       54.101
+      ],
+      [
+       33.5475,
+       54.251
+      ],
+      [
+       33.9,
+       54.4
+      ],
+      [
+       34.1742,
+       54.5253
+      ],
+      [
+       34.45,
+       54.65
+      ],
+      [
+       34.3681,
+       54.93
+      ],
+      [
+       34.285,
+       55.21
+      ],
+      [
+       34.8608,
+       55.3114
+      ],
+      [
+       35.4395,
+       55.4101
+      ],
+      [
+       36.021,
+       55.506
+      ],
+      [
+       36.373,
+       55.4455
+      ],
+      [
+       36.724,
+       55.384
+      ]
+     ]
+    },
+    "routes": {
+     "line": [
+      [
+       33.9,
+       51.67
+      ],
+      [
+       34.1984,
+       51.9104
+      ],
+      [
+       34.5,
+       52.15
+      ],
+      [
+       34.4671,
+       52.4323
+      ],
+      [
+       34.4339,
+       52.7145
+      ],
+      [
+       34.4002,
+       52.9968
+      ],
+      [
+       34.366,
+       53.279
+      ],
+      [
+       34.9185,
+       53.2828
+      ],
+      [
+       35.471,
+       53.2841
+      ],
+      [
+       36.0235,
+       53.2828
+      ],
+      [
+       36.576,
+       53.279
+      ],
+      [
+       36.737,
+       53.5396
+      ],
+      [
+       36.9,
+       53.8
+      ],
+      [
+       37.1489,
+       53.9753
+      ],
+      [
+       37.4,
+       54.15
+      ]
+     ]
+    },
+    "pocketv": {
+     "active": false
+    },
+    "pocketb": {
+     "active": false
+    },
+    "kalinin": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "mozhaisk": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "kaluga": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "tula": {
+     "active": true,
+     "state": "held"
+    },
+    "front": {
+     "area": [
+      [
+       37.0271,
+       55.4363
+      ],
+      [
+       37.2912,
+       53.8465
+      ],
+      [
+       37.1871,
+       53.758
+      ],
+      [
+       37.0166,
+       53.7204
+      ],
+      [
+       36.8401,
+       53.7469
+      ],
+      [
+       35.9726,
+       54.4432
+      ],
+      [
+       35.7042,
+       55.4937
+      ],
+      [
+       35.5664,
+       56.8519
+      ],
+      [
+       35.6478,
+       56.9789
+      ],
+      [
+       35.8062,
+       57.0332
+      ],
+      [
+       35.9936,
+       57.0316
+      ],
+      [
+       36.1842,
+       56.9461
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pause",
+   "title": "A pause, a parade and frozen ground",
+   "time": "31 October – 15 November 1941",
+   "narrative": "The German command stood down to prepare a second offensive. Only a third of German motor vehicles ran, infantry divisions stood at a third to a half of strength, and warm clothing had not arrived. Stalin ordered the traditional parade in Red Square on 7 November, and the troops marched from it to the front. His preemptive counterattacks, made over Zhukov's objections, mostly failed and cost reserves. Soviet defence now stood in three rings around the city. By 15 November the mud had frozen.",
+   "positions": {
+    "p2": {
+     "state": "ready"
+    },
+    "stula": {
+     "state": "ready"
+    },
+    "sshock": {
+     "at": [
+      38.0,
+      56.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sshock",
+     "type": "march",
+     "path": [
+      [
+       38.5,
+       56.5
+      ],
+      [
+       38.0,
+       56.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 10,
+    "end": {
+     "year": 1941,
+     "month": 11
+    }
+   },
+   "entities": [
+    {
+     "name": "Moscow",
+     "wikidata": "Q649",
+     "role": "parade held 7 November",
+     "show": true
+    },
+    {
+     "name": "Joseph Stalin",
+     "wikidata": "Q855",
+     "role": "ordered the parade"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "front": {
+     "area": [
+      [
+       37.2429,
+       53.9149
+      ],
+      [
+       37.1907,
+       53.8103
+      ],
+      [
+       37.0756,
+       53.7632
+      ],
+      [
+       36.9357,
+       53.7612
+      ],
+      [
+       36.7892,
+       53.8276
+      ],
+      [
+       35.7822,
+       55.457
+      ],
+      [
+       35.6321,
+       56.8536
+      ],
+      [
+       35.6678,
+       56.9328
+      ],
+      [
+       35.8241,
+       56.9986
+      ],
+      [
+       36.0204,
+       56.9866
+      ],
+      [
+       36.146,
+       56.9036
+      ],
+      [
+       36.9664,
+       55.4259
+      ]
+     ]
+    },
+    "mozhaiskline": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "north",
+   "title": "The northern pincer reaches Klin",
+   "time": "15–28 November 1941",
+   "narrative": "On 15 November the German tank armies attacked toward Klin, where reserves had been moved away for Stalin's counterattack at Volokolamsk. The front split between the 16th and 30th Armies. Klin fell on 23 November, Solnechnogorsk by 24 November, and Istra by 24 or 25 November. On 24 November the Istra reservoir dam was blown, and on 28 November six reservoirs and the Ivankovo reservoir were drained, partly flooding some 30 to 40 villages. A bridgehead over the Moscow-Volga Canal was thrown back by the 1st Shock Army.",
+   "positions": {
+    "p3": {
+     "at": [
+      37.426,
+      56.024
+     ]
+    },
+    "p4": {
+     "at": [
+      36.86,
+      55.915
+     ]
+    },
+    "sshock": {
+     "at": [
+      37.65,
+      56.25
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p3",
+     "type": "advance",
+     "path": [
+      [
+       35.895,
+       56.86
+      ],
+      [
+       36.735,
+       56.335
+      ],
+      [
+       36.978,
+       56.185
+      ],
+      [
+       37.426,
+       56.024
+      ]
+     ]
+    },
+    {
+     "unit": "p4",
+     "type": "advance",
+     "path": [
+      [
+       36.724,
+       55.384
+      ],
+      [
+       36.86,
+       55.915
+      ]
+     ]
+    },
+    {
+     "unit": "sshock",
+     "type": "attack",
+     "path": [
+      [
+       38.0,
+       56.0
+      ],
+      [
+       37.65,
+       56.25
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 11,
+    "end": {
+     "year": 1941,
+     "month": 11
+    }
+   },
+   "entities": [
+    {
+     "name": "3rd Panzer Army",
+     "wikidata": "Q223458",
+     "role": "advanced on Klin"
+    },
+    {
+     "name": "4th Panzer Army",
+     "wikidata": "Q168248",
+     "role": "northern pincer"
+    },
+    {
+     "name": "Georgy Zhukov",
+     "wikidata": "Q124617",
+     "role": "held the front"
+    }
+   ],
+   "features": {
+    "routen": {
+     "line": [
+      [
+       32.6,
+       55.2
+      ],
+      [
+       32.8633,
+       55.4506
+      ],
+      [
+       33.1299,
+       55.7006
+      ],
+      [
+       33.4,
+       55.95
+      ],
+      [
+       33.9511,
+       55.8762
+      ],
+      [
+       34.5,
+       55.8
+      ],
+      [
+       34.3917,
+       55.505
+      ],
+      [
+       34.285,
+       55.21
+      ],
+      [
+       34.2994,
+       55.559
+      ],
+      [
+       34.3141,
+       55.908
+      ],
+      [
+       34.329,
+       56.257
+      ],
+      [
+       34.8455,
+       56.4602
+      ],
+      [
+       35.3674,
+       56.6612
+      ],
+      [
+       35.895,
+       56.86
+      ],
+      [
+       36.2,
+       56.6
+      ],
+      [
+       36.4684,
+       56.4678
+      ],
+      [
+       36.735,
+       56.335
+      ],
+      [
+       36.978,
+       56.185
+      ],
+      [
+       37.426,
+       56.024
+      ]
+     ]
+    },
+    "klin": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "solnechnogorsk": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "istra": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "front": {
+     "area": [
+      [
+       [
+        37.1907,
+        53.8103
+       ],
+       [
+        37.0756,
+        53.7632
+       ],
+       [
+        36.9357,
+        53.7612
+       ],
+       [
+        36.7892,
+        53.8276
+       ],
+       [
+        35.7822,
+        55.457
+       ],
+       [
+        35.6321,
+        56.8536
+       ],
+       [
+        35.6678,
+        56.9328
+       ],
+       [
+        35.8241,
+        56.9986
+       ],
+       [
+        36.0204,
+        56.9866
+       ],
+       [
+        36.146,
+        56.9036
+       ],
+       [
+        36.2093,
+        56.7896
+       ],
+       [
+        37.5339,
+        56.0633
+       ],
+       [
+        37.5513,
+        56.0074
+       ],
+       [
+        37.4909,
+        55.9619
+       ],
+       [
+        36.9022,
+        55.8471
+       ],
+       [
+        36.8293,
+        55.8451
+       ],
+       [
+        36.726,
+        55.859
+       ],
+       [
+        36.9664,
+        55.4259
+       ],
+       [
+        37.2429,
+        53.9149
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "south",
+   "title": "The southern pincer stalls at Tula and Kashira",
+   "time": "18 November – 1 December 1941",
+   "narrative": "On 18 November Guderian's Second Panzer Army resumed the drive to encircle Tula, but its tired, unwarmed troops made only 5 to 10 km a day and were exposed to flank attacks from the 49th and 50th Armies. It took Stalinogorsk on 22 November and moved toward Kashira from 25 November. The 1st Guards Cavalry Corps, with armour and rocket launchers, threw it back about 40 km. Tula held. On 1 December a thrust along the Minsk highway near Naro-Fominsk also failed.",
+   "positions": {
+    "p2": {
+     "at": [
+      38.266,
+      54.35
+     ]
+    },
+    "scav": {
+     "at": [
+      38.15,
+      54.837
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p2",
+     "type": "advance",
+     "path": [
+      [
+       37.3,
+       54.2
+      ],
+      [
+       38.29,
+       54.01
+      ],
+      [
+       38.266,
+       54.35
+      ]
+     ]
+    },
+    {
+     "unit": "scav",
+     "type": "attack",
+     "path": [
+      [
+       38.9,
+       54.9
+      ],
+      [
+       38.15,
+       54.837
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 11,
+    "end": {
+     "year": 1941,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "2nd Panzer Army",
+     "wikidata": "Q210404",
+     "role": "southern pincer"
+    },
+    {
+     "name": "50th Army",
+     "wikidata": "Q4031673",
+     "role": "held Tula"
+    },
+    {
+     "name": "49th Army",
+     "wikidata": "Q4031542",
+     "role": "flank attacks"
+    },
+    {
+     "name": "Tula",
+     "wikidata": "Q2770",
+     "role": "never taken",
+     "show": true
+    }
+   ],
+   "features": {
+    "routes": {
+     "line": [
+      [
+       33.9,
+       51.67
+      ],
+      [
+       34.1984,
+       51.9104
+      ],
+      [
+       34.5,
+       52.15
+      ],
+      [
+       34.4671,
+       52.4323
+      ],
+      [
+       34.4339,
+       52.7145
+      ],
+      [
+       34.4002,
+       52.9968
+      ],
+      [
+       34.366,
+       53.279
+      ],
+      [
+       34.9185,
+       53.2828
+      ],
+      [
+       35.471,
+       53.2841
+      ],
+      [
+       36.0235,
+       53.2828
+      ],
+      [
+       36.576,
+       53.279
+      ],
+      [
+       36.737,
+       53.5396
+      ],
+      [
+       36.9,
+       53.8
+      ],
+      [
+       37.1489,
+       53.9753
+      ],
+      [
+       37.4,
+       54.15
+      ],
+      [
+       37.8458,
+       54.0808
+      ],
+      [
+       38.29,
+       54.01
+      ],
+      [
+       38.266,
+       54.35
+      ],
+      [
+       38.2083,
+       54.5935
+      ],
+      [
+       38.15,
+       54.837
+      ]
+     ]
+    },
+    "stalinogorsk": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "kashira": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "closest",
+   "title": "Within sight of Moscow",
+   "time": "27 November – 5 December 1941",
+   "narrative": "Just northwest of Moscow the Germans reached Krasnaya Polyana, little more than 29 km from the Kremlin, where officers could make out some of the capital's buildings through binoculars. On 2 December a reconnaissance battalion reached Khimki, the closest approach of the campaign. Both armies were badly depleted, some regiments down to 150 to 200 riflemen. Europe's winter of 1941–42 was the coldest of the century, more than 130,000 frostbite cases were reported among German soldiers, and on 5 December Guderian halted his troops, writing that the offensive had failed.",
+   "notes": [
+    {
+     "at": [
+      37.44,
+      55.86
+     ],
+     "text": "Reconnaissance battalion at Khimki, 2 Dec",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 11,
+    "end": {
+     "year": 1941,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Moscow",
+     "wikidata": "Q649",
+     "role": "closest approach 2 December",
+     "show": true
+    },
+    {
+     "name": "3rd Panzer Army",
+     "wikidata": "Q223458",
+     "role": "northern pincer"
+    },
+    {
+     "name": "Fedor von Bock",
+     "wikidata": "Q70534",
+     "role": "reported −45 °C on 30 November"
+    }
+   ],
+   "features": {
+    "khimki": {
+     "active": true,
+     "state": "contested"
+    },
+    "kraspol": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "counter",
+   "title": "The Soviet counter-offensive begins",
+   "time": "5–15 December 1941",
+   "narrative": "Stalin had moved over 18 divisions, 1,700 tanks and 1,500 aircraft west after Richard Sorge reported that Japan was not about to invade. On 5 December the Kalinin Front attacked, and the Western and North-Western Fronts followed the next day. German intelligence had judged the Soviet reserves exhausted. Soviet forces retook Solnechnogorsk on 12 December and Klin on 15 December, while Guderian fell back toward Venev and Sukhinichi. Hitler's Directive 39 on 8 December ordered a defensive stance.",
+   "positions": {
+    "p3": {
+     "at": [
+      36.35,
+      56.28
+     ]
+    },
+    "p4": {
+     "at": [
+      35.958,
+      56.036
+     ]
+    },
+    "p2": {
+     "at": [
+      35.339,
+      54.101
+     ]
+    },
+    "sshock": {
+     "at": [
+      36.978,
+      56.185
+     ]
+    },
+    "scav": {
+     "at": [
+      38.266,
+      54.35
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p3",
+     "type": "retreat",
+     "path": [
+      [
+       37.426,
+       56.024
+      ],
+      [
+       36.978,
+       56.185
+      ],
+      [
+       36.735,
+       56.335
+      ],
+      [
+       36.35,
+       56.28
+      ]
+     ]
+    },
+    {
+     "unit": "p4",
+     "type": "retreat",
+     "path": [
+      [
+       36.86,
+       55.915
+      ],
+      [
+       36.86,
+       55.915
+      ],
+      [
+       35.958,
+       56.036
+      ]
+     ]
+    },
+    {
+     "unit": "p2",
+     "type": "retreat",
+     "path": [
+      [
+       38.266,
+       54.35
+      ],
+      [
+       37.0,
+       54.2
+      ],
+      [
+       36.0,
+       54.1
+      ],
+      [
+       35.339,
+       54.101
+      ]
+     ]
+    },
+    {
+     "unit": "sshock",
+     "type": "attack",
+     "path": [
+      [
+       37.65,
+       56.25
+      ],
+      [
+       36.978,
+       56.185
+      ]
+     ]
+    },
+    {
+     "unit": "scav",
+     "type": "attack",
+     "path": [
+      [
+       38.15,
+       54.837
+      ],
+      [
+       38.266,
+       54.35
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 12,
+    "end": {
+     "year": 1941,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Georgy Zhukov",
+     "wikidata": "Q124617",
+     "role": "planned the offensive"
+    },
+    {
+     "name": "Western Front",
+     "wikidata": "Q848492",
+     "role": "attacked 6 December"
+    },
+    {
+     "name": "Adolf Hitler",
+     "wikidata": "Q352",
+     "role": "ordered a defence 8 December"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "counterattacking",
+     "show": true
+    }
+   ],
+   "features": {
+    "klin": {
+     "state": "held"
+    },
+    "solnechnogorsk": {
+     "state": "held"
+    },
+    "khimki": {
+     "active": false
+    },
+    "kraspol": {
+     "active": false
+    },
+    "kashira": {
+     "state": "held"
+    },
+    "front": {
+     "area": [
+      [
+       37.1526,
+       54.0065
+      ],
+      [
+       37.1178,
+       53.9427
+      ],
+      [
+       37.0463,
+       53.9143
+      ],
+      [
+       36.9329,
+       53.9192
+      ],
+      [
+       36.8692,
+       53.9535
+      ],
+      [
+       35.866,
+       55.4866
+      ],
+      [
+       35.7972,
+       56.0321
+      ],
+      [
+       35.7307,
+       56.8561
+      ],
+      [
+       35.7727,
+       56.9202
+      ],
+      [
+       35.8536,
+       56.9471
+      ],
+      [
+       35.9774,
+       56.9379
+      ],
+      [
+       36.0422,
+       56.9002
+      ],
+      [
+       36.9049,
+       55.9234
+      ]
+     ]
+    },
+    "countern": {
+     "active": true,
+     "line": [
+      [
+       37.426,
+       56.024
+      ],
+      [
+       36.978,
+       56.185
+      ],
+      [
+       36.735,
+       56.335
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "relief",
+   "title": "Tula relieved, Hitler forbids retreat",
+   "time": "14–28 December 1941",
+   "narrative": "Tula was relieved on 16 December and the German XXXV Corps, covering Guderian's southern flank, was encircled and destroyed. On 14 December Halder and Kluge allowed a limited withdrawal west of the Oka, but on 20 December Hitler cancelled it and ordered every patch of ground held. Brauchitsch was removed on 19 December, Guderian and Hoepner by 25 December, and Bock officially for medical reasons. Soviet armies took Naro-Fominsk on 26 December and Kaluga on 28 December.",
+   "positions": {
+    "p3": {
+     "at": [
+      35.85,
+      56.3
+     ]
+    },
+    "p4": {
+     "at": [
+      35.4,
+      55.6
+     ]
+    },
+    "stula": {
+     "at": [
+      37.3,
+      54.2
+     ]
+    },
+    "sline": {
+     "at": [
+      36.724,
+      55.384
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p3",
+     "type": "retreat",
+     "path": [
+      [
+       36.35,
+       56.28
+      ],
+      [
+       35.85,
+       56.3
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "p4",
+     "type": "retreat",
+     "path": [
+      [
+       35.958,
+       56.036
+      ],
+      [
+       35.4,
+       55.6
+      ]
+     ]
+    },
+    {
+     "unit": "stula",
+     "type": "attack",
+     "path": [
+      [
+       37.617,
+       54.2
+      ],
+      [
+       37.3,
+       54.2
+      ]
+     ]
+    },
+    {
+     "unit": "sline",
+     "type": "attack",
+     "path": [
+      [
+       37.0,
+       55.6
+      ],
+      [
+       36.724,
+       55.384
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 12,
+    "end": {
+     "year": 1941,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     37.0,
+     54.9
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Adolf Hitler",
+     "wikidata": "Q352",
+     "role": "took personal command"
+    },
+    {
+     "name": "Walther von Brauchitsch",
+     "wikidata": "Q57140",
+     "role": "dismissed 19 December"
+    },
+    {
+     "name": "Tula",
+     "wikidata": "Q2770",
+     "role": "relieved 16 December",
+     "show": true
+    },
+    {
+     "name": "2nd Panzer Army",
+     "wikidata": "Q210404",
+     "role": "Guderian dismissed"
+    }
+   ],
+   "features": {
+    "kaluga": {
+     "state": "held"
+    },
+    "tula": {
+     "state": "recovered"
+    },
+    "mozhaisk": {
+     "state": "contested"
+    },
+    "counters": {
+     "active": true,
+     "line": [
+      [
+       38.15,
+       54.837
+      ],
+      [
+       38.2083,
+       54.5935
+      ],
+      [
+       38.266,
+       54.35
+      ],
+      [
+       37.9324,
+       54.2755
+      ],
+      [
+       37.6,
+       54.2
+      ],
+      [
+       37.1556,
+       54.305
+      ],
+      [
+       36.7089,
+       54.4083
+      ],
+      [
+       36.26,
+       54.51
+      ]
+     ]
+    },
+    "kalinin": {
+     "state": "recovered"
+    },
+    "istra": {
+     "state": "recovered"
+    },
+    "front": {
+     "area": [
+      [
+       36.6364,
+       54.938
+      ],
+      [
+       35.4535,
+       53.9946
+      ],
+      [
+       35.3329,
+       53.9751
+      ],
+      [
+       35.2144,
+       53.9985
+      ],
+      [
+       35.138,
+       54.0568
+      ],
+      [
+       34.7791,
+       55.3064
+      ],
+      [
+       35.3804,
+       56.5343
+      ],
+      [
+       35.4481,
+       56.594
+      ],
+      [
+       35.6067,
+       56.6259
+      ],
+      [
+       35.7284,
+       56.6041
+      ],
+      [
+       35.8096,
+       56.5498
+      ],
+      [
+       36.3068,
+       55.899
+      ],
+      [
+       36.5175,
+       55.4755
+      ],
+      [
+       36.6786,
+       55.0112
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "halt",
+   "title": "The offensive runs out of strength",
+   "time": "1–7 January 1942",
+   "narrative": "In the centre Soviet progress was slow: Maloyaroslavets fell on 2 January after ten days of fighting. Reserves ran low, and the offensive halted on 7 January, having pushed the Germans back 100 to 250 km from Moscow. A thrust to outflank the northern wing met strong opposition near Rzhev and formed a salient that lasted until March 1943. On 5 January Stalin announced a general spring offensive on several fronts, against Zhukov's objections.",
+   "positions": {
+    "p3": {
+     "at": [
+      34.95,
+      56.0
+     ]
+    },
+    "sline": {
+     "at": [
+      36.459,
+      55.012
+     ]
+    },
+    "sshock": {
+     "at": [
+      35.6,
+      56.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p3",
+     "type": "retreat",
+     "path": [
+      [
+       35.85,
+       56.3
+      ],
+      [
+       34.95,
+       56.0
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "sline",
+     "type": "attack",
+     "path": [
+      [
+       36.724,
+       55.384
+      ],
+      [
+       36.459,
+       55.012
+      ]
+     ]
+    },
+    {
+     "unit": "sshock",
+     "type": "attack",
+     "path": [
+      [
+       36.978,
+       56.185
+      ],
+      [
+       35.958,
+       56.036
+      ],
+      [
+       35.6,
+       56.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 1,
+    "end": {
+     "year": 1942,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     35.8,
+     55.2
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Battles of Rzhev",
+     "wikidata": "Q261776",
+     "role": "followed on the northern flank"
+    },
+    {
+     "name": "Joseph Stalin",
+     "wikidata": "Q855",
+     "role": "ordered further offensives"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "held Moscow",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "driven back 100 to 250 km",
+     "show": true
+    }
+   ],
+   "features": {
+    "maloya": {
+     "active": true,
+     "state": "held"
+    },
+    "rzhev": {
+     "active": true,
+     "state": "contested"
+    },
+    "front": {
+     "area": [
+      [
+       35.5459,
+       54.0675
+      ],
+      [
+       35.4428,
+       53.9908
+      ],
+      [
+       35.3619,
+       53.9758
+      ],
+      [
+       35.2381,
+       53.9899
+      ],
+      [
+       34.3644,
+       54.4018
+      ],
+      [
+       34.2967,
+       54.4565
+      ],
+      [
+       34.0644,
+       55.2127
+      ],
+      [
+       34.1024,
+       56.2598
+      ],
+      [
+       34.1471,
+       56.3322
+      ],
+      [
+       34.2594,
+       56.3768
+      ],
+      [
+       34.3977,
+       56.377
+      ],
+      [
+       35.3474,
+       56.1954
+      ],
+      [
+       36.2348,
+       55.5408
+      ],
+      [
+       36.2346,
+       55.4713
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

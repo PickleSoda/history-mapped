@@ -1,0 +1,2510 @@
+{
+ "schema": 3,
+ "slug": "battle-of-leyte-gulf",
+ "kind": "campaign",
+ "entity": {
+  "name": "Battle of Leyte Gulf",
+  "wikidata": "Q308999"
+ },
+ "title": "Battle of Leyte Gulf, October 1944",
+ "date_label": "October 1944",
+ "year": 1944,
+ "period": {
+  "start": {
+   "year": 1944,
+   "month": 10,
+   "day": 1
+  },
+  "end": {
+   "year": 1944,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   122.0,
+   14.0
+  ],
+  "zoom": 4.3
+ },
+ "intro": "In October 1944 the Imperial Japanese Navy staked nearly all it had left on stopping the American return to the Philippines. The battle of Leyte Gulf, fought from 23 to 26 October, is counted the largest naval battle of the Second World War, with over 200,000 sailors engaged. Japan's plan used a nearly empty carrier force as a lure and sent two surface fleets at the Leyte landings through the Sibuyan Sea, San Bernardino Strait and Surigao Strait. The Americans had two fleets under separate chains of command, and that split, with failures in communication, nearly let Kurita's battleships reach the transports. This story follows the four engagements in order: the Sibuyan Sea, Surigao Strait, off Samar and Cape Engaño.",
+ "outcome": "Allied victory: the Japanese surface fleet was broken, the Leyte beachheads were secure and Japan's loss of the Philippines became inevitable.",
+ "uncertainty": "All ship tracks and fleet positions are reconstructed from times and named waters in the account: the Center Force, Southern Force, Northern Force and Third Fleet routes, and the Taffy 3 and Seventh Fleet positions. The Leyte landing area is a rough hull, not a mapped front. Sources differ on details such as how Fusō sank, and accounts of the losses vary; the ship counts given follow Morison's list. The Ozawa article dates Ozawa's carrier strike (76 planes against Sherman's group) to the morning of 24 October, the Leyte Gulf article (75 planes) to dawn on the 25th; the story follows the latter. Why Kurita turned north is disputed: his report cites carriers reported to the north, while Clifton Sprague held that he was taking too much damage. The Wikidata point for the battle (125.355, 10.37) is a single mark for a battle spread across the Philippines. Shima's second Southern Force group is not shown.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Japanese fleets (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "American fleets (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Leyte landing area",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Leyte Gulf - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf",
+   "kind": "web"
+  },
+  {
+   "title": "Jisaburō Ozawa - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jisabur%C5%8D_Ozawa",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "us",
+   "name": "United States and Allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   }
+  },
+  {
+   "id": "jp",
+   "name": "Empire of Japan",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Empire of Japan",
+    "wikidata": "Q188712"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "kurita",
+   "side": "jp",
+   "kind": "fleet",
+   "label": "Center Force (Kurita)"
+  },
+  {
+   "id": "nishimura",
+   "side": "jp",
+   "kind": "fleet",
+   "label": "Southern Force (Nishimura)"
+  },
+  {
+   "id": "ozawa",
+   "side": "jp",
+   "kind": "fleet",
+   "label": "Northern Force (Ozawa)"
+  },
+  {
+   "id": "tf38",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Third Fleet, Task Force 38"
+  },
+  {
+   "id": "seventh",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Seventh Fleet"
+  },
+  {
+   "id": "oldendorf",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Oldendorf's battle line"
+  },
+  {
+   "id": "taffy3",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Taffy 3"
+  }
+ ],
+ "features": [
+  {
+   "id": "palawansite",
+   "kind": "site",
+   "label": "Palawan Passage, 23 Oct",
+   "at": [
+    117.6,
+    9.8
+   ],
+   "active": false
+  },
+  {
+   "id": "sibuyansite",
+   "kind": "site",
+   "label": "Sibuyan Sea, 24 Oct",
+   "at": [
+    122.5,
+    12.667
+   ],
+   "active": false
+  },
+  {
+   "id": "surigaosite",
+   "kind": "site",
+   "label": "Surigao Strait, 25 Oct",
+   "at": [
+    125.374,
+    10.135
+   ],
+   "active": false
+  },
+  {
+   "id": "samarsite",
+   "kind": "site",
+   "label": "Off Samar, 25 Oct",
+   "at": [
+    126.0,
+    11.5
+   ],
+   "active": false
+  },
+  {
+   "id": "enganosite",
+   "kind": "site",
+   "label": "Off Cape Engaño, 25 Oct",
+   "at": [
+    125.6,
+    19.4
+   ],
+   "active": false
+  },
+  {
+   "id": "brunei",
+   "kind": "port",
+   "label": "Brunei",
+   "at": [
+    114.92,
+    4.92
+   ],
+   "active": false
+  },
+  {
+   "id": "tacloban",
+   "kind": "port",
+   "label": "Tacloban",
+   "at": [
+    125.008,
+    11.243
+   ],
+   "active": false
+  },
+  {
+   "id": "beachhead",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Leyte landing area",
+   "area": [
+    [
+     125.1822,
+     10.2853
+    ],
+    [
+     125.1447,
+     10.1901
+    ],
+    [
+     125.0606,
+     10.1303
+    ],
+    [
+     124.9917,
+     10.1203
+    ],
+    [
+     124.8937,
+     10.1537
+    ],
+    [
+     124.8299,
+     10.2342
+    ],
+    [
+     124.6203,
+     10.7654
+    ],
+    [
+     124.6281,
+     10.862
+    ],
+    [
+     124.7779,
+     11.2621
+    ],
+    [
+     124.8137,
+     11.3204
+    ],
+    [
+     124.9016,
+     11.3735
+    ],
+    [
+     125.0048,
+     11.3716
+    ],
+    [
+     125.0907,
+     11.3154
+    ],
+    [
+     125.2241,
+     10.9558
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "kuritaroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Center Force, Brunei to Samar and back",
+   "line": [
+    [
+     114.92,
+     4.92
+    ],
+    [
+     115.189,
+     5.5652
+    ],
+    [
+     115.4587,
+     6.2103
+    ],
+    [
+     115.729,
+     6.8552
+    ],
+    [
+     116.0,
+     7.5
+    ],
+    [
+     116.3982,
+     8.0756
+    ],
+    [
+     116.7976,
+     8.6508
+    ],
+    [
+     117.1981,
+     9.2256
+    ],
+    [
+     117.6,
+     9.8
+    ],
+    [
+     118.1312,
+     10.4009
+    ],
+    [
+     118.6645,
+     11.0009
+    ],
+    [
+     119.2,
+     11.6
+    ],
+    [
+     119.8991,
+     11.9509
+    ],
+    [
+     120.6,
+     12.3
+    ],
+    [
+     121.2327,
+     12.4238
+    ],
+    [
+     121.8661,
+     12.5461
+    ],
+    [
+     122.5,
+     12.667
+    ],
+    [
+     123.4,
+     12.6
+    ],
+    [
+     124.239,
+     12.649
+    ],
+    [
+     124.8197,
+     12.5751
+    ],
+    [
+     125.4,
+     12.5
+    ],
+    [
+     125.8008,
+     11.9503
+    ],
+    [
+     126.2,
+     11.4
+    ],
+    [
+     126.0503,
+     11.9
+    ],
+    [
+     125.9,
+     12.4
+    ],
+    [
+     125.0699,
+     12.5258
+    ],
+    [
+     124.239,
+     12.649
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "jp"
+  },
+  {
+   "id": "nishimuraroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Southern Force to Surigao Strait",
+   "line": [
+    [
+     114.92,
+     4.92
+    ],
+    [
+     115.4306,
+     5.5907
+    ],
+    [
+     115.9424,
+     6.261
+    ],
+    [
+     116.4555,
+     6.9308
+    ],
+    [
+     116.97,
+     7.6
+    ],
+    [
+     117.6743,
+     7.8424
+    ],
+    [
+     118.3795,
+     8.0837
+    ],
+    [
+     119.0854,
+     8.3237
+    ],
+    [
+     119.7923,
+     8.5625
+    ],
+    [
+     120.5,
+     8.8
+    ],
+    [
+     121.2242,
+     8.9271
+    ],
+    [
+     121.949,
+     9.0529
+    ],
+    [
+     122.6742,
+     9.1771
+    ],
+    [
+     123.4,
+     9.3
+    ],
+    [
+     124.1995,
+     9.5009
+    ],
+    [
+     125.0,
+     9.7
+    ],
+    [
+     125.374,
+     10.135
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "jp"
+  },
+  {
+   "id": "ozawaroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Northern Force from Japan",
+   "line": [
+    [
+     132.56,
+     34.25
+    ],
+    [
+     132.3532,
+     33.4698
+    ],
+    [
+     132.1501,
+     32.6893
+    ],
+    [
+     131.9505,
+     31.9085
+    ],
+    [
+     131.7543,
+     31.1273
+    ],
+    [
+     131.5613,
+     30.3459
+    ],
+    [
+     131.3713,
+     29.5642
+    ],
+    [
+     131.1843,
+     28.7822
+    ],
+    [
+     131.0,
+     28.0
+    ],
+    [
+     130.556,
+     27.2544
+    ],
+    [
+     130.1179,
+     26.5075
+    ],
+    [
+     129.6855,
+     25.7592
+    ],
+    [
+     129.2584,
+     25.0097
+    ],
+    [
+     128.8366,
+     24.2589
+    ],
+    [
+     128.4197,
+     23.507
+    ],
+    [
+     128.0076,
+     22.754
+    ],
+    [
+     127.6,
+     22.0
+    ],
+    [
+     127.3611,
+     21.2674
+    ],
+    [
+     127.1246,
+     20.5346
+    ],
+    [
+     126.8903,
+     19.8014
+    ],
+    [
+     126.6582,
+     19.0679
+    ],
+    [
+     126.4281,
+     18.3341
+    ],
+    [
+     126.2,
+     17.6
+    ],
+    [
+     125.9512,
+     18.4502
+    ],
+    [
+     125.7,
+     19.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "jp"
+  },
+  {
+   "id": "tf38route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Third Fleet north to Cape Engaño",
+   "line": [
+    [
+     125.7,
+     14.5
+    ],
+    [
+     125.6006,
+     15.1
+    ],
+    [
+     125.5006,
+     15.7
+    ],
+    [
+     125.4,
+     16.3
+    ],
+    [
+     125.3502,
+     16.95
+    ],
+    [
+     125.3,
+     17.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  }
+ ],
+ "steps": [
+  {
+   "id": "plan",
+   "title": "Shō-Gō 1: a decoy and two jaws",
+   "time": "Early October 1944",
+   "narrative": "After the defeat in the Philippine Sea, the Japanese Combined Fleet chief Soemu Toyoda drew up four victory plans. Shō-Gō 1 answered an American invasion of the Philippines: Ozawa's carriers, nearly stripped of aircraft, would draw the American fast carriers away, while Kurita's powerful Center Force and the Southern Force of Nishimura and Shima struck the landing area from two directions. Kurita's force lay at the Lingga anchorage, nearer its fuel, while Ozawa's carriers stayed in Japan to train new pilots. American bombardments in early October left little doubt that the invasion was near.",
+   "positions": {
+    "kurita": {
+     "at": [
+      104.606,
+      -0.155
+     ]
+    },
+    "ozawa": {
+     "at": [
+      132.56,
+      34.25
+     ]
+    },
+    "tf38": {
+     "at": [
+      139.79,
+      10.02
+     ]
+    }
+   },
+   "date": {
+    "year": 1944,
+    "month": 10,
+    "day": 1,
+    "end": {
+     "year": 1944,
+     "month": 10,
+     "day": 11
+    }
+   },
+   "camera": {
+    "center": [
+     120.0,
+     11.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "prepared to invade the Philippines",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "defended them",
+     "show": true
+    },
+    {
+     "name": "Combined Fleet",
+     "wikidata": "Q697037",
+     "role": "Japanese main fleet"
+    },
+    {
+     "name": "Soemu Toyoda",
+     "wikidata": "Q467127",
+     "role": "Combined Fleet chief"
+    }
+   ]
+  },
+  {
+   "id": "formosa",
+   "title": "Carrier raids on Formosa",
+   "time": "From 12 October 1944",
+   "narrative": "On 12 October Halsey began carrier raids on Formosa and the Ryukyus so that Japanese aircraft there could not interfere with the Leyte landings. Tokyo put Shō-Gō 2 into action and sent waves of air attacks against Third Fleet's carriers. Halsey called it a knock-down, drag-out fight between carrier-based and land-based air. The Japanese lost roughly 600 aircraft in three days, almost their whole air strength in the region.",
+   "positions": {
+    "tf38": {
+     "at": [
+      123.8,
+      23.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tf38",
+     "type": "sail",
+     "path": [
+      [
+       139.79,
+       10.02
+      ],
+      [
+       132.0,
+       14.0
+      ],
+      [
+       127.0,
+       19.0
+      ],
+      [
+       123.8,
+       23.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 10,
+    "day": 12,
+    "end": {
+     "year": 1944,
+     "month": 10,
+     "day": 14
+    }
+   },
+   "camera": {
+    "center": [
+     125.0,
+     19.0
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "United States Third Fleet",
+     "wikidata": "Q2463761",
+     "role": "raiding Formosa",
+     "show": false
+    },
+    {
+     "name": "William Halsey",
+     "wikidata": "Q439984",
+     "role": "Third Fleet commander"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "lost most of its regional air strength",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "landing",
+   "title": "The landings and the Japanese sortie",
+   "time": "20-22 October 1944",
+   "narrative": "American forces landed on Leyte on 20 October, the start of the Philippines campaign. Two of Third Fleet's carrier groups left for Ulithi to rearm and supply. Kinkaid's Seventh Fleet, with American and Royal Australian units, covered the beachhead, while Halsey's Third Fleet was to give distant cover. The Japanese turned to Shō-Gō 1. Kurita, up from Lingga, left Brunei with five battleships, ten heavy cruisers, two light cruisers and fifteen destroyers, and Ozawa's Northern Force left the Inland Sea.",
+   "positions": {
+    "kurita": {
+     "at": [
+      114.92,
+      4.92
+     ]
+    },
+    "nishimura": {
+     "at": [
+      114.92,
+      4.92
+     ]
+    },
+    "seventh": {
+     "at": [
+      125.5,
+      10.7
+     ]
+    },
+    "tf38": {
+     "at": [
+      126.5,
+      15.5
+     ]
+    },
+    "ozawa": {
+     "at": [
+      131.0,
+      28.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kurita",
+     "type": "sail",
+     "path": [
+      [
+       104.606,
+       -0.155
+      ],
+      [
+       107.5,
+       1.5
+      ],
+      [
+       110.5,
+       3.6
+      ],
+      [
+       114.92,
+       4.92
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "seventh",
+     "type": "sail",
+     "path": [
+      [
+       126.5,
+       10.0
+      ],
+      [
+       126.0,
+       10.3
+      ],
+      [
+       125.5,
+       10.7
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "tf38",
+     "type": "sail",
+     "path": [
+      [
+       123.8,
+       23.0
+      ],
+      [
+       125.0,
+       20.0
+      ],
+      [
+       126.5,
+       15.5
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ozawa",
+     "type": "sail",
+     "path": [
+      [
+       132.56,
+       34.25
+      ],
+      [
+       131.0,
+       28.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 10,
+    "day": 20,
+    "end": {
+     "year": 1944,
+     "month": 10,
+     "day": 22
+    }
+   },
+   "camera": {
+    "center": [
+     118.0,
+     9.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Philippines campaign of 1944–1945",
+     "wikidata": "Q371573",
+     "role": "the invasion",
+     "show": false
+    },
+    {
+     "name": "United States Seventh Fleet",
+     "wikidata": "Q484950",
+     "role": "covered the landings"
+    },
+    {
+     "name": "Thomas Kinkaid",
+     "wikidata": "Q202365",
+     "role": "Seventh Fleet commander"
+    },
+    {
+     "name": "Takeo Kurita",
+     "wikidata": "Q187698",
+     "role": "Center Force commander"
+    }
+   ],
+   "features": {
+    "beachhead": {
+     "active": true
+    },
+    "tacloban": {
+     "active": true
+    },
+    "brunei": {
+     "active": true
+    },
+    "ozawaroute": {
+     "active": true,
+     "line": [
+      [
+       132.56,
+       34.25
+      ],
+      [
+       132.3532,
+       33.4698
+      ],
+      [
+       132.1501,
+       32.6893
+      ],
+      [
+       131.9505,
+       31.9085
+      ],
+      [
+       131.7543,
+       31.1273
+      ],
+      [
+       131.5613,
+       30.3459
+      ],
+      [
+       131.3713,
+       29.5642
+      ],
+      [
+       131.1843,
+       28.7822
+      ],
+      [
+       131.0,
+       28.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "palawan",
+   "title": "Submarines strike in Palawan Passage",
+   "time": "23 October 1944",
+   "narrative": "Around midnight Kurita's ships passed Palawan, where the American submarines Darter and Dace lay on the surface. Darter's radar picked them up at 01:16 and the pair raced ahead for a dawn attack. Darter put at least four torpedoes into Kurita's flagship Atago and hit Takao; Dace hit Maya. Atago and Maya sank fast, Kurita swam until a destroyer picked him up, and he moved his flag to Yamato. Takao limped back to Brunei, and Darter later ran aground on Bombay Shoal and was abandoned.",
+   "positions": {
+    "kurita": {
+     "at": [
+      119.2,
+      11.6
+     ]
+    },
+    "nishimura": {
+     "at": [
+      116.97,
+      7.6
+     ]
+    },
+    "ozawa": {
+     "at": [
+      127.6,
+      22.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kurita",
+     "type": "sail",
+     "path": [
+      [
+       114.92,
+       4.92
+      ],
+      [
+       116.0,
+       7.5
+      ],
+      [
+       117.6,
+       9.8
+      ],
+      [
+       119.2,
+       11.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "nishimura",
+     "type": "sail",
+     "path": [
+      [
+       114.92,
+       4.92
+      ],
+      [
+       116.97,
+       7.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ozawa",
+     "type": "sail",
+     "path": [
+      [
+       131.0,
+       28.0
+      ],
+      [
+       127.6,
+       22.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 10,
+    "day": 23
+   },
+   "camera": {
+    "center": [
+     118.0,
+     9.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Takeo Kurita",
+     "wikidata": "Q187698",
+     "role": "swam, then shifted to Yamato"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "lost two heavy cruisers",
+     "show": true
+    }
+   ],
+   "features": {
+    "kuritaroute": {
+     "active": true,
+     "line": [
+      [
+       114.92,
+       4.92
+      ],
+      [
+       115.189,
+       5.5652
+      ],
+      [
+       115.4587,
+       6.2103
+      ],
+      [
+       115.729,
+       6.8552
+      ],
+      [
+       116.0,
+       7.5
+      ],
+      [
+       116.3982,
+       8.0756
+      ],
+      [
+       116.7976,
+       8.6508
+      ],
+      [
+       117.1981,
+       9.2256
+      ],
+      [
+       117.6,
+       9.8
+      ],
+      [
+       118.1312,
+       10.4009
+      ],
+      [
+       118.6645,
+       11.0009
+      ],
+      [
+       119.2,
+       11.6
+      ]
+     ]
+    },
+    "palawansite": {
+     "active": true
+    },
+    "nishimuraroute": {
+     "active": true,
+     "line": [
+      [
+       114.92,
+       4.92
+      ],
+      [
+       115.4306,
+       5.5907
+      ],
+      [
+       115.9424,
+       6.261
+      ],
+      [
+       116.4555,
+       6.9308
+      ],
+      [
+       116.97,
+       7.6
+      ]
+     ]
+    },
+    "ozawaroute": {
+     "line": [
+      [
+       132.56,
+       34.25
+      ],
+      [
+       132.3532,
+       33.4698
+      ],
+      [
+       132.1501,
+       32.6893
+      ],
+      [
+       131.9505,
+       31.9085
+      ],
+      [
+       131.7543,
+       31.1273
+      ],
+      [
+       131.5613,
+       30.3459
+      ],
+      [
+       131.3713,
+       29.5642
+      ],
+      [
+       131.1843,
+       28.7822
+      ],
+      [
+       131.0,
+       28.0
+      ],
+      [
+       130.556,
+       27.2544
+      ],
+      [
+       130.1179,
+       26.5075
+      ],
+      [
+       129.6855,
+       25.7592
+      ],
+      [
+       129.2584,
+       25.0097
+      ],
+      [
+       128.8366,
+       24.2589
+      ],
+      [
+       128.4197,
+       23.507
+      ],
+      [
+       128.0076,
+       22.754
+      ],
+      [
+       127.6,
+       22.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sibuyan",
+   "title": "Air strikes in the Sibuyan Sea",
+   "time": "24 October 1944",
+   "narrative": "On 24 October Third Fleet's carriers struck Center Force in the Sibuyan Sea while Luzon-based aircraft attacked Sherman's group. A single bomber hit the light carrier Princeton, whose armed and fuelled torpedo bombers exploded; she was scuttled at 17:50. Waves of American planes put at least 17 bombs and 19 torpedoes into Musashi, which capsized around 19:35, and crippled the cruiser Myōkō. Every other ship in Kurita's force stayed fit to fight, and Kurita briefly turned back.",
+   "positions": {
+    "kurita": {
+     "at": [
+      122.5,
+      12.667
+     ]
+    },
+    "nishimura": {
+     "at": [
+      120.5,
+      8.8
+     ]
+    },
+    "tf38": {
+     "at": [
+      125.7,
+      14.5
+     ]
+    },
+    "ozawa": {
+     "at": [
+      126.2,
+      17.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kurita",
+     "type": "sail",
+     "path": [
+      [
+       119.2,
+       11.6
+      ],
+      [
+       120.6,
+       12.3
+      ],
+      [
+       122.5,
+       12.667
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "nishimura",
+     "type": "sail",
+     "path": [
+      [
+       116.97,
+       7.6
+      ],
+      [
+       119.0,
+       8.3
+      ],
+      [
+       120.5,
+       8.8
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "tf38",
+     "type": "sail",
+     "path": [
+      [
+       126.5,
+       15.5
+      ],
+      [
+       126.4,
+       15.0
+      ],
+      [
+       125.7,
+       14.5
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ozawa",
+     "type": "sail",
+     "path": [
+      [
+       127.6,
+       22.0
+      ],
+      [
+       126.2,
+       17.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 10,
+    "day": 24
+   },
+   "camera": {
+    "center": [
+     123.0,
+     12.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Takeo Kurita",
+     "wikidata": "Q187698",
+     "role": "Center Force commander"
+    }
+   ],
+   "features": {
+    "kuritaroute": {
+     "line": [
+      [
+       114.92,
+       4.92
+      ],
+      [
+       115.189,
+       5.5652
+      ],
+      [
+       115.4587,
+       6.2103
+      ],
+      [
+       115.729,
+       6.8552
+      ],
+      [
+       116.0,
+       7.5
+      ],
+      [
+       116.3982,
+       8.0756
+      ],
+      [
+       116.7976,
+       8.6508
+      ],
+      [
+       117.1981,
+       9.2256
+      ],
+      [
+       117.6,
+       9.8
+      ],
+      [
+       118.1312,
+       10.4009
+      ],
+      [
+       118.6645,
+       11.0009
+      ],
+      [
+       119.2,
+       11.6
+      ],
+      [
+       119.8991,
+       11.9509
+      ],
+      [
+       120.6,
+       12.3
+      ],
+      [
+       121.2327,
+       12.4238
+      ],
+      [
+       121.8661,
+       12.5461
+      ],
+      [
+       122.5,
+       12.667
+      ]
+     ]
+    },
+    "sibuyansite": {
+     "active": true
+    },
+    "nishimuraroute": {
+     "line": [
+      [
+       114.92,
+       4.92
+      ],
+      [
+       115.4306,
+       5.5907
+      ],
+      [
+       115.9424,
+       6.261
+      ],
+      [
+       116.4555,
+       6.9308
+      ],
+      [
+       116.97,
+       7.6
+      ],
+      [
+       117.6743,
+       7.8424
+      ],
+      [
+       118.3795,
+       8.0837
+      ],
+      [
+       119.0854,
+       8.3237
+      ],
+      [
+       119.7923,
+       8.5625
+      ],
+      [
+       120.5,
+       8.8
+      ]
+     ]
+    },
+    "ozawaroute": {
+     "line": [
+      [
+       132.56,
+       34.25
+      ],
+      [
+       132.3532,
+       33.4698
+      ],
+      [
+       132.1501,
+       32.6893
+      ],
+      [
+       131.9505,
+       31.9085
+      ],
+      [
+       131.7543,
+       31.1273
+      ],
+      [
+       131.5613,
+       30.3459
+      ],
+      [
+       131.3713,
+       29.5642
+      ],
+      [
+       131.1843,
+       28.7822
+      ],
+      [
+       131.0,
+       28.0
+      ],
+      [
+       130.556,
+       27.2544
+      ],
+      [
+       130.1179,
+       26.5075
+      ],
+      [
+       129.6855,
+       25.7592
+      ],
+      [
+       129.2584,
+       25.0097
+      ],
+      [
+       128.8366,
+       24.2589
+      ],
+      [
+       128.4197,
+       23.507
+      ],
+      [
+       128.0076,
+       22.754
+      ],
+      [
+       127.6,
+       22.0
+      ],
+      [
+       127.3611,
+       21.2674
+      ],
+      [
+       127.1246,
+       20.5346
+      ],
+      [
+       126.8903,
+       19.8014
+      ],
+      [
+       126.6582,
+       19.0679
+      ],
+      [
+       126.4281,
+       18.3341
+      ],
+      [
+       126.2,
+       17.6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "decision",
+   "title": "Halsey goes north",
+   "time": "24-25 October 1944",
+   "narrative": "Ozawa's decoy was found only at 16:40 on 24 October. Halsey took it for the main threat, believed Center Force crippled, and signalled that he was going north with three groups. His earlier message that Task Force 34 'will be formed' was read by Kinkaid as done: he assumed Lee's battleships guarded San Bernardino Strait. In fact they sailed north with the carriers. Kurita turned around again at 17:15 and steamed through the unguarded strait that night.",
+   "positions": {
+    "kurita": {
+     "at": [
+      124.239,
+      12.649
+     ]
+    },
+    "tf38": {
+     "at": [
+      125.4,
+      16.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kurita",
+     "type": "sail",
+     "path": [
+      [
+       122.5,
+       12.667
+      ],
+      [
+       123.4,
+       12.6
+      ],
+      [
+       124.239,
+       12.649
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "tf38",
+     "type": "sail",
+     "path": [
+      [
+       125.7,
+       14.5
+      ],
+      [
+       125.4,
+       16.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 10,
+    "day": 24,
+    "end": {
+     "year": 1944,
+     "month": 10,
+     "day": 25
+    }
+   },
+   "camera": {
+    "center": [
+     125.0,
+     15.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "William Halsey",
+     "wikidata": "Q439984",
+     "role": "chose to chase the carriers"
+    },
+    {
+     "name": "Jisaburō Ozawa",
+     "wikidata": "Q354197",
+     "role": "commanded the decoy Northern Force"
+    }
+   ],
+   "features": {
+    "kuritaroute": {
+     "line": [
+      [
+       114.92,
+       4.92
+      ],
+      [
+       115.189,
+       5.5652
+      ],
+      [
+       115.4587,
+       6.2103
+      ],
+      [
+       115.729,
+       6.8552
+      ],
+      [
+       116.0,
+       7.5
+      ],
+      [
+       116.3982,
+       8.0756
+      ],
+      [
+       116.7976,
+       8.6508
+      ],
+      [
+       117.1981,
+       9.2256
+      ],
+      [
+       117.6,
+       9.8
+      ],
+      [
+       118.1312,
+       10.4009
+      ],
+      [
+       118.6645,
+       11.0009
+      ],
+      [
+       119.2,
+       11.6
+      ],
+      [
+       119.8991,
+       11.9509
+      ],
+      [
+       120.6,
+       12.3
+      ],
+      [
+       121.2327,
+       12.4238
+      ],
+      [
+       121.8661,
+       12.5461
+      ],
+      [
+       122.5,
+       12.667
+      ],
+      [
+       123.4,
+       12.6
+      ],
+      [
+       124.239,
+       12.649
+      ]
+     ]
+    },
+    "tf38route": {
+     "active": true,
+     "line": [
+      [
+       125.7,
+       14.5
+      ],
+      [
+       125.6006,
+       15.1
+      ],
+      [
+       125.5006,
+       15.7
+      ],
+      [
+       125.4,
+       16.3
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "surigao",
+   "title": "Surigao Strait: the last battleship duel",
+   "time": "25 October 1944",
+   "narrative": "Nishimura's Southern Force steamed into a trap. PT boats harried it from 22:36 on the 24th without scoring, then Oldendorf's destroyers torpedoed both Japanese battleships around 03:00. Fusō fell out and sank; two of four destroyers went down and Asagumo later sank. Yamashiro pressed on into the line of six battleships, heavy and light cruisers across the strait's far mouth. Nishimura died and the southern jaw of the plan was destroyed. It was the last battle between battleships in history.",
+   "positions": {
+    "nishimura": {
+     "at": [
+      125.3,
+      10.2
+     ],
+     "state": "sunk"
+    },
+    "oldendorf": {
+     "at": [
+      125.35,
+      10.35
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nishimura",
+     "type": "sail",
+     "path": [
+      [
+       120.5,
+       8.8
+      ],
+      [
+       123.4,
+       9.3
+      ],
+      [
+       125.0,
+       9.7
+      ],
+      [
+       125.3,
+       10.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 10,
+    "day": 25
+   },
+   "camera": {
+    "center": [
+     125.3,
+     10.3
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Jesse B. Oldendorf",
+     "wikidata": "Q1356563",
+     "role": "Task Group 77.2 commander"
+    },
+    {
+     "name": "Shōji Nishimura",
+     "wikidata": "Q935282",
+     "role": "Southern Force commander, killed"
+    },
+    {
+     "name": "Battle of Leyte Gulf",
+     "wikidata": "Q308999",
+     "role": "the battle",
+     "show": false
+    }
+   ],
+   "features": {
+    "nishimuraroute": {
+     "line": [
+      [
+       114.92,
+       4.92
+      ],
+      [
+       115.4306,
+       5.5907
+      ],
+      [
+       115.9424,
+       6.261
+      ],
+      [
+       116.4555,
+       6.9308
+      ],
+      [
+       116.97,
+       7.6
+      ],
+      [
+       117.6743,
+       7.8424
+      ],
+      [
+       118.3795,
+       8.0837
+      ],
+      [
+       119.0854,
+       8.3237
+      ],
+      [
+       119.7923,
+       8.5625
+      ],
+      [
+       120.5,
+       8.8
+      ],
+      [
+       121.2242,
+       8.9271
+      ],
+      [
+       121.949,
+       9.0529
+      ],
+      [
+       122.6742,
+       9.1771
+      ],
+      [
+       123.4,
+       9.3
+      ],
+      [
+       124.1995,
+       9.5009
+      ],
+      [
+       125.0,
+       9.7
+      ],
+      [
+       125.374,
+       10.135
+      ]
+     ]
+    },
+    "surigaosite": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "samar",
+   "title": "Off Samar: the small boys attack",
+   "time": "25 October 1944",
+   "narrative": "At 03:00 Kurita emerged unopposed from San Bernardino Strait and turned south along Samar, where only the sixteen escort carriers of Seventh Fleet's three Taffy units and their screens stood in his way. He caught Taffy 3 by surprise; Sprague ran for a rain squall and ordered smoke. Johnston, Hoel, Heermann and Samuel B. Roberts charged the Japanese line; Johnston, Hoel and Roberts were lost. Gambier Bay was sunk by gunfire at 09:07, and kamikaze attacks began that day against other escort carriers. Kurita's General Attack order scattered his fleet.",
+   "positions": {
+    "kurita": {
+     "at": [
+      126.2,
+      11.4
+     ]
+    },
+    "taffy3": {
+     "at": [
+      126.4,
+      10.8
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "kurita",
+     "type": "sail",
+     "path": [
+      [
+       124.239,
+       12.649
+      ],
+      [
+       125.4,
+       12.5
+      ],
+      [
+       126.2,
+       11.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 10,
+    "day": 25
+   },
+   "camera": {
+    "center": [
+     126.0,
+     11.8
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Clifton Sprague",
+     "wikidata": "Q347178",
+     "role": "Taffy 3 commander"
+    },
+    {
+     "name": "Ernest E. Evans",
+     "wikidata": "Q5393004",
+     "role": "commanded USS Johnston, killed"
+    }
+   ],
+   "features": {
+    "kuritaroute": {
+     "line": [
+      [
+       114.92,
+       4.92
+      ],
+      [
+       115.189,
+       5.5652
+      ],
+      [
+       115.4587,
+       6.2103
+      ],
+      [
+       115.729,
+       6.8552
+      ],
+      [
+       116.0,
+       7.5
+      ],
+      [
+       116.3982,
+       8.0756
+      ],
+      [
+       116.7976,
+       8.6508
+      ],
+      [
+       117.1981,
+       9.2256
+      ],
+      [
+       117.6,
+       9.8
+      ],
+      [
+       118.1312,
+       10.4009
+      ],
+      [
+       118.6645,
+       11.0009
+      ],
+      [
+       119.2,
+       11.6
+      ],
+      [
+       119.8991,
+       11.9509
+      ],
+      [
+       120.6,
+       12.3
+      ],
+      [
+       121.2327,
+       12.4238
+      ],
+      [
+       121.8661,
+       12.5461
+      ],
+      [
+       122.5,
+       12.667
+      ],
+      [
+       123.4,
+       12.6
+      ],
+      [
+       124.239,
+       12.649
+      ],
+      [
+       124.8197,
+       12.5751
+      ],
+      [
+       125.4,
+       12.5
+      ],
+      [
+       125.8008,
+       11.9503
+      ],
+      [
+       126.2,
+       11.4
+      ]
+     ]
+    },
+    "samarsite": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "engano",
+   "title": "Cape Engaño: the decoy is destroyed",
+   "time": "25 October 1944",
+   "narrative": "Ozawa launched most of his 108 aircraft at dawn without effect. American search planes found his force at 07:10 and Third Fleet flew 527 sorties by evening, sinking Zuikaku and the light carriers Chitose and Zuihō, and the destroyer Akizuki. Kinkaid's desperate calls reached Halsey from shortly after 08:00; at 11:15 he turned Task Force 34 south. A cruiser group under DuBose stayed to finish Chiyoda around 17:00 and Hatsuzuki that night. The submarine Jallao sank Tama at 23:10.",
+   "positions": {
+    "ozawa": {
+     "at": [
+      125.7,
+      19.3
+     ],
+     "state": "burning"
+    },
+    "tf38": {
+     "at": [
+      125.3,
+      17.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ozawa",
+     "type": "sail",
+     "path": [
+      [
+       126.2,
+       17.6
+      ],
+      [
+       125.7,
+       19.3
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "tf38",
+     "type": "sail",
+     "path": [
+      [
+       125.4,
+       16.3
+      ],
+      [
+       125.3,
+       17.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 10,
+    "day": 25,
+    "end": {
+     "year": 1944,
+     "month": 10,
+     "day": 26
+    }
+   },
+   "camera": {
+    "center": [
+     125.5,
+     18.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Jisaburō Ozawa",
+     "wikidata": "Q354197",
+     "role": "Northern Force commander"
+    },
+    {
+     "name": "Fast Carrier Task Force",
+     "wikidata": "Q496770",
+     "role": "Task Force 38"
+    }
+   ],
+   "features": {
+    "ozawaroute": {
+     "line": [
+      [
+       132.56,
+       34.25
+      ],
+      [
+       132.3532,
+       33.4698
+      ],
+      [
+       132.1501,
+       32.6893
+      ],
+      [
+       131.9505,
+       31.9085
+      ],
+      [
+       131.7543,
+       31.1273
+      ],
+      [
+       131.5613,
+       30.3459
+      ],
+      [
+       131.3713,
+       29.5642
+      ],
+      [
+       131.1843,
+       28.7822
+      ],
+      [
+       131.0,
+       28.0
+      ],
+      [
+       130.556,
+       27.2544
+      ],
+      [
+       130.1179,
+       26.5075
+      ],
+      [
+       129.6855,
+       25.7592
+      ],
+      [
+       129.2584,
+       25.0097
+      ],
+      [
+       128.8366,
+       24.2589
+      ],
+      [
+       128.4197,
+       23.507
+      ],
+      [
+       128.0076,
+       22.754
+      ],
+      [
+       127.6,
+       22.0
+      ],
+      [
+       127.3611,
+       21.2674
+      ],
+      [
+       127.1246,
+       20.5346
+      ],
+      [
+       126.8903,
+       19.8014
+      ],
+      [
+       126.6582,
+       19.0679
+      ],
+      [
+       126.4281,
+       18.3341
+      ],
+      [
+       126.2,
+       17.6
+      ],
+      [
+       125.9512,
+       18.4502
+      ],
+      [
+       125.7,
+       19.3
+      ]
+     ]
+    },
+    "enganosite": {
+     "active": true
+    },
+    "tf38route": {
+     "line": [
+      [
+       125.7,
+       14.5
+      ],
+      [
+       125.6006,
+       15.1
+      ],
+      [
+       125.5006,
+       15.7
+      ],
+      [
+       125.4,
+       16.3
+      ],
+      [
+       125.3502,
+       16.95
+      ],
+      [
+       125.3,
+       17.6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "withdraw",
+   "title": "Kurita breaks off",
+   "time": "25-26 October 1944",
+   "narrative": "Yamato turned away to dodge torpedoes and lost touch; Kurita broke off, ordering his ships north. By his own battle report he went after a carrier group reported to the north, believing he had met fleet carriers, and so lost the chance to reach the transports in Leyte Gulf. When he failed to find it he turned back for San Bernardino Strait and withdrew. The last act of the battle was a final round of air strikes on retreating Japanese ships on 26 October.",
+   "positions": {
+    "kurita": {
+     "at": [
+      124.239,
+      12.649
+     ]
+    },
+    "taffy3": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "kurita",
+     "type": "sail",
+     "path": [
+      [
+       126.2,
+       11.4
+      ],
+      [
+       125.9,
+       12.4
+      ],
+      [
+       124.239,
+       12.649
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 10,
+    "day": 25,
+    "end": {
+     "year": 1944,
+     "month": 10,
+     "day": 26
+    }
+   },
+   "camera": {
+    "center": [
+     125.0,
+     12.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Takeo Kurita",
+     "wikidata": "Q187698",
+     "role": "withdrew",
+     "show": false
+    }
+   ],
+   "features": {
+    "kuritaroute": {
+     "line": [
+      [
+       114.92,
+       4.92
+      ],
+      [
+       115.189,
+       5.5652
+      ],
+      [
+       115.4587,
+       6.2103
+      ],
+      [
+       115.729,
+       6.8552
+      ],
+      [
+       116.0,
+       7.5
+      ],
+      [
+       116.3982,
+       8.0756
+      ],
+      [
+       116.7976,
+       8.6508
+      ],
+      [
+       117.1981,
+       9.2256
+      ],
+      [
+       117.6,
+       9.8
+      ],
+      [
+       118.1312,
+       10.4009
+      ],
+      [
+       118.6645,
+       11.0009
+      ],
+      [
+       119.2,
+       11.6
+      ],
+      [
+       119.8991,
+       11.9509
+      ],
+      [
+       120.6,
+       12.3
+      ],
+      [
+       121.2327,
+       12.4238
+      ],
+      [
+       121.8661,
+       12.5461
+      ],
+      [
+       122.5,
+       12.667
+      ],
+      [
+       123.4,
+       12.6
+      ],
+      [
+       124.239,
+       12.649
+      ],
+      [
+       124.8197,
+       12.5751
+      ],
+      [
+       125.4,
+       12.5
+      ],
+      [
+       125.8008,
+       11.9503
+      ],
+      [
+       126.2,
+       11.4
+      ],
+      [
+       126.0503,
+       11.9
+      ],
+      [
+       125.9,
+       12.4
+      ],
+      [
+       125.0699,
+       12.5258
+      ],
+      [
+       124.239,
+       12.649
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "A broken fleet",
+   "time": "26 October 1944 and after",
+   "narrative": "The battle secured the American beachheads on Leyte against attack from the sea, though fighting on the island lasted to the end of December, and made the loss of the Philippines inevitable for Japan. Accounts of the losses vary: Samuel Morison's list has Japan losing 26 warships, among them four carriers, three battleships and ten cruisers, and the United States at least eleven, and the dead are put at some 12,000 Japanese and 3,000 Allied. The surviving Japanese surface ships returned to base and, apart from the April 1945 sortie of Yamato, did little more.",
+   "date": {
+    "year": 1944,
+    "month": 10,
+    "day": 26,
+    "end": {
+     "year": 1944,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     123.5,
+     13.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "won the battle",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "lost its surface fleet",
+     "show": true
+    },
+    {
+     "name": "Battle of Leyte Gulf",
+     "wikidata": "Q308999",
+     "role": "the battle",
+     "show": false
+    }
+   ]
+  }
+ ]
+}

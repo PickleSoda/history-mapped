@@ -36,18 +36,22 @@ flowchart TB
 
 ## What exists
 
-There are 215 stories (2026-11-28). 70 are battlefield maps: 59 battles, 7 naval battles and 4
-sieges, from Megiddo to Dien Bien Phu. The other 145 are wide stories, from Homo erectus leaving
+There are 324 stories (2026-11-29). 88 are battlefield maps: 75 battles, 8 naval battles and 5
+sieges, from Megiddo to Dien Bien Phu. The other 236 are wide stories, from Homo erectus leaving
 Africa (about 2 million years ago) to the Chernobyl disaster. They end by 2000:
 
 | Kind | Examples |
 |---|---|
-| `war`, `campaign`, `expansion` | the Punic, Napoleonic and world wars; Alexander's wars, the First Crusade, the Mongol conquests; pirates and outlaws (Henry Morgan, the Barbary corsairs, the wokou, Koxinga, Jesse James, Pancho Villa); the 1982 Lebanon War |
-| `exploration` | Zheng He, Columbus, da Gama, Magellan, Cook's three voyages, Tasman, Bougainville, Marco Polo, Ibn Battuta, Xuanzang, Livingstone, Franklin, Scott, Shackleton |
-| `migration` | out of Africa, the peopling of the Americas, Lapita and Polynesia, the Sea Peoples, the Slavs, the Great Famine, the Trail of Tears, the partition of India, the 1948 Palestinian exodus, the Chechen and Crimean Tatar deportations |
-| `trade_route` | the Silk Road, the Amber Road, trans-Saharan trade, the Manila galleon, the Dutch East India Company, the French Connection, rum-running |
-| `diffusion` | the chariot, the alphabet, tea, coffee, sugar, gunpowder, the printing press, the Reformation, the Natufian villages |
-| `event`, `epidemic` | the Late Bronze Age collapse, the Armenian genocide, the 1755 Lisbon earthquake, the year without a summer, Chernobyl; the Antonine and Justinian plagues, the Black Death, cholera, the 1918 influenza |
+| `war`, `campaign` | the Punic, Gallic, Napoleonic and world wars; the English Civil, Great Northern, Crimean, Franco-Prussian, Korean and Vietnam wars; the Battle of Britain, the siege of Leningrad, Leyte Gulf; the 1948, Six-Day, Bangladesh, Nigerian and Bosnian wars; pirates and outlaws (Henry Morgan, the Barbary corsairs, Koxinga, Jesse James) |
+| `expansion` | Assyria, the Achaemenid, Maurya, Qin, Inca and Aztec empires, the Roman Republic, Charlemagne, Timur, the Reconquista, the Ostsiedlung, the East India and Hudson's Bay companies, the Trans-Siberian Railway |
+| `exploration` | Zheng He, Columbus, da Gama, Magellan, Drake, Cook's three voyages, Tasman, Flinders, Marco Polo, Ibn Battuta, Livingstone, Scott, Shackleton, Amelia Earhart |
+| `migration` | out of Africa, the Neanderthals, the Austronesians, Lapita and Polynesia, the Vandals, the Slavs, the Trail of Tears, the Mormon trail, the gold rush, the partition of India, the 1948 Palestinian exodus, the flight and expulsion of Germans |
+| `trade_route` | the Silk Road, the Amber Road, trans-Saharan trade, the Manila galleon, the opium trade, the French Connection |
+| `diffusion` | the chariot, the alphabet, farming in Neolithic Europe, maize, rice, the potato, cotton, tea, sugar, chocolate, tobacco, paper, printing, early Christianity, the Jesuits, the Industrial Revolution |
+| `event`, `epidemic` | the Last Glacial Maximum, the Late Bronze Age collapse, the Peasants' Revolt, the Armenian genocide, the Holocaust, the 1905 Russian Revolution, Chernobyl; the Justinian plague, the Black Death, cholera, the 1918, 1957 and 1968 influenza pandemics |
+
+Every story from wave 4 on, and eleven earlier ones, has had an independent fact-check after its
+review ([Story waves](../implementation-docs/story-waves.md#the-fact-check)).
 
 Four are ambient: the Black Death, the 1918 influenza, the Hanseatic League and the dhow trade.
 17 stories are a

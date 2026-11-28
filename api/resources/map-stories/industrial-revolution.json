@@ -1,0 +1,1330 @@
+{
+ "schema": 3,
+ "slug": "industrial-revolution",
+ "kind": "diffusion",
+ "entity": {
+  "name": "Industrial Revolution",
+  "wikidata": "Q2269"
+ },
+ "title": "The Industrial Revolution spreads from Britain, 1760-1900",
+ "date_label": "1760-1900",
+ "year": 1760,
+ "period": {
+  "start": {
+   "year": 1760
+  },
+  "end": {
+   "year": 1900
+  }
+ },
+ "camera": {
+  "center": [
+   -20.0,
+   48.0
+  ],
+  "zoom": 2.6
+ },
+ "intro": "Around 1760 Great Britain began to move from hand production to machines, new ways of making iron and chemicals, water and steam power, and the factory. The change spread, unevenly, to continental Europe and the United States by about 1840 and to Japan from about 1870. This story follows that spread on the map: the English cotton and coal districts, the passage of Samuel Slater to Rhode Island, the Walloon coalfield, the German railways and Ruhr, the American system of manufacturing and the Meiji state's drive to catch up. Historians still debate when the revolution began and ended and how fast it moved, so the shaded areas show reach rather than fixed borders.",
+ "outcome": "By 1900 mechanised industry had taken root in Britain, Belgium, Germany, the United States and Japan; the United States had risen to be the world's leading industrial nation, and Germany dominated the world's chemical industry.",
+ "uncertainty": "The extent areas for each country are reconstructed hulls around named centres, not measured borders, and the dates of each step are approximate bands. Slater's crossing is not drawn, only his mill at Pawtucket: the source gives only his leaving for New York in 1789 and the founding of Slater Mill in 1793. John Cockerill is shown only at Seraing, because the source does not say when he came from England. Which countries count as industrialised and when is disputed: most French historians argue that France went through no clear take-off, so France is left unshaded, although the article has continental industrialisation starting in Belgium and France. Sources disagree on the revolution's own span; Wikidata dates it 1760-1820 while the article follows its spread to about 1840 and beyond.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Area of mechanised industry (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Route",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Industrial Revolution, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+   "kind": "web"
+  },
+  {
+   "title": "Boulton & Watt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boulton_%26_Watt",
+   "kind": "web"
+  },
+  {
+   "title": "Lowell, Massachusetts, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lowell,_Massachusetts",
+   "kind": "web"
+  },
+  {
+   "title": "Rail transport in Japan, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rail_transport_in_Japan",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "gb",
+   "name": "Britain",
+   "color": "#b45309",
+   "polity": {
+    "name": "United Kingdom of Great Britain and Ireland",
+    "wikidata": "Q174193"
+   }
+  },
+  {
+   "id": "be",
+   "name": "Belgium",
+   "color": "#ca8a04",
+   "polity": {
+    "name": "Belgium",
+    "wikidata": "Q31"
+   }
+  },
+  {
+   "id": "de",
+   "name": "Germany",
+   "color": "#475569",
+   "polity": {
+    "name": "German Empire",
+    "wikidata": "Q43287"
+   }
+  },
+  {
+   "id": "us",
+   "name": "United States",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   }
+  },
+  {
+   "id": "jp",
+   "name": "Japan",
+   "color": "#be123c",
+   "polity": {
+    "name": "Empire of Japan",
+    "wikidata": "Q188712"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "slater",
+   "side": "us",
+   "kind": "expedition",
+   "label": "Samuel Slater"
+  },
+  {
+   "id": "cockerill",
+   "side": "be",
+   "kind": "expedition",
+   "label": "John Cockerill"
+  }
+ ],
+ "features": [
+  {
+   "id": "cromford",
+   "kind": "town",
+   "label": "Cromford",
+   "at": [
+    -1.56,
+    53.109
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cromford"
+   }
+  },
+  {
+   "id": "manchester",
+   "kind": "city",
+   "label": "Manchester",
+   "at": [
+    -2.245,
+    53.479
+   ],
+   "active": false,
+   "entity": {
+    "name": "Manchester",
+    "wikidata": "Q18125"
+   }
+  },
+  {
+   "id": "birmingham",
+   "kind": "city",
+   "label": "Birmingham",
+   "at": [
+    -1.903,
+    52.48
+   ],
+   "active": false,
+   "entity": {
+    "name": "Birmingham",
+    "wikidata": "Q2256"
+   }
+  },
+  {
+   "id": "coalbrookdale",
+   "kind": "town",
+   "label": "Coalbrookdale",
+   "at": [
+    -2.491,
+    52.64
+   ],
+   "active": false,
+   "entity": {
+    "name": "Coalbrookdale"
+   }
+  },
+  {
+   "id": "glasgow",
+   "kind": "city",
+   "label": "Glasgow",
+   "at": [
+    -4.25,
+    55.861
+   ],
+   "active": false,
+   "entity": {
+    "name": "Glasgow"
+   }
+  },
+  {
+   "id": "stockton",
+   "kind": "town",
+   "label": "Stockton",
+   "at": [
+    -1.318,
+    54.57
+   ],
+   "active": false,
+   "entity": {
+    "name": "Stockton-on-Tees"
+   }
+  },
+  {
+   "id": "liverpool",
+   "kind": "port",
+   "label": "Liverpool",
+   "at": [
+    -2.992,
+    53.407
+   ],
+   "active": false,
+   "entity": {
+    "name": "Liverpool"
+   }
+  },
+  {
+   "id": "seraing",
+   "kind": "town",
+   "label": "Seraing",
+   "at": [
+    5.509,
+    50.615
+   ],
+   "active": false,
+   "entity": {
+    "name": "Seraing"
+   }
+  },
+  {
+   "id": "charleroi",
+   "kind": "town",
+   "label": "Charleroi",
+   "at": [
+    4.445,
+    50.412
+   ],
+   "active": false,
+   "entity": {
+    "name": "Charleroi"
+   }
+  },
+  {
+   "id": "ghent",
+   "kind": "city",
+   "label": "Ghent",
+   "at": [
+    3.725,
+    51.054
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ghent"
+   }
+  },
+  {
+   "id": "liege",
+   "kind": "city",
+   "label": "Liege",
+   "at": [
+    5.574,
+    50.645
+   ],
+   "active": false,
+   "entity": {
+    "name": "Liege"
+   }
+  },
+  {
+   "id": "hamburg",
+   "kind": "port",
+   "label": "Hamburg",
+   "at": [
+    10.001,
+    53.55
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hamburg"
+   }
+  },
+  {
+   "id": "bremen",
+   "kind": "port",
+   "label": "Bremen",
+   "at": [
+    8.807,
+    53.076
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bremen"
+   }
+  },
+  {
+   "id": "pawtucket",
+   "kind": "town",
+   "label": "Pawtucket",
+   "at": [
+    -71.382,
+    41.879
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pawtucket"
+   }
+  },
+  {
+   "id": "beverly",
+   "kind": "town",
+   "label": "Beverly",
+   "at": [
+    -70.878,
+    42.549
+   ],
+   "active": false,
+   "entity": {
+    "name": "Beverly"
+   }
+  },
+  {
+   "id": "waltham",
+   "kind": "town",
+   "label": "Waltham",
+   "at": [
+    -71.236,
+    42.376
+   ],
+   "active": false,
+   "entity": {
+    "name": "Waltham"
+   }
+  },
+  {
+   "id": "lowell",
+   "kind": "town",
+   "label": "Lowell",
+   "at": [
+    -71.309,
+    42.641
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lowell"
+   }
+  },
+  {
+   "id": "tokyo",
+   "kind": "city",
+   "label": "Tokyo",
+   "at": [
+    139.764,
+    35.677
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tokyo"
+   }
+  },
+  {
+   "id": "yokohama",
+   "kind": "port",
+   "label": "Yokohama",
+   "at": [
+    139.634,
+    35.45
+   ],
+   "active": false,
+   "entity": {
+    "name": "Yokohama"
+   }
+  },
+  {
+   "id": "routelm",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Liverpool and Manchester Railway, 1830",
+   "line": [
+    [
+     -2.992,
+     53.407
+    ],
+    [
+     -2.6188,
+     53.4436
+    ],
+    [
+     -2.245,
+     53.479
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rltokyo",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Tokyo-Yokohama railway, 1872",
+   "line": [
+    [
+     139.764,
+     35.677
+    ],
+    [
+     139.634,
+     35.45
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "britcore",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Mechanised districts of Britain",
+   "area": [
+    [
+     -2.5459,
+     53.2776
+    ],
+    [
+     -2.6366,
+     53.6156
+    ],
+    [
+     -2.094,
+     53.7335
+    ],
+    [
+     -1.1109,
+     53.1205
+    ],
+    [
+     -1.3703,
+     52.8646
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "gb"
+  },
+  {
+   "id": "belgiumind",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Walloon industrial belt",
+   "area": [
+    [
+     4.4947,
+     50.3088
+    ],
+    [
+     4.2961,
+     50.3606
+    ],
+    [
+     4.3644,
+     50.5069
+    ],
+    [
+     5.5909,
+     50.7096
+    ],
+    [
+     5.6711,
+     50.5825
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "be"
+  },
+  {
+   "id": "germanyind",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "The Ruhr",
+   "area": [
+    [
+     6.8015,
+     51.257
+    ],
+    [
+     6.4901,
+     51.3717
+    ],
+    [
+     6.6036,
+     51.5862
+    ],
+    [
+     7.6304,
+     51.6616
+    ],
+    [
+     7.7477,
+     51.4768
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "neus",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "New England mill valleys",
+   "area": [
+    [
+     -71.0912,
+     42.6368
+    ],
+    [
+     -70.8022,
+     42.72
+    ],
+    [
+     -70.6461,
+     42.4931
+    ],
+    [
+     -71.3154,
+     41.7061
+    ],
+    [
+     -71.5964,
+     41.7963
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "midwest",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Steam industry in the Midwest",
+   "area": [
+    [
+     -87.6481,
+     41.5168
+    ],
+    [
+     -88.1066,
+     41.893
+    ],
+    [
+     -87.5997,
+     42.2352
+    ],
+    [
+     -81.3151,
+     41.7217
+    ],
+    [
+     -81.3984,
+     41.2169
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  }
+ ],
+ "steps": [
+  {
+   "id": "spinning",
+   "title": "Machines for the cotton thread",
+   "time": "1760s-1771",
+   "narrative": "In the 1760s Britain was already the leading commercial nation, and its textile trade was ready for machines. James Hargreaves built the spinning jenny at Oswaldtwistle in Lancashire in 1764, a simple wooden frame with many spindles. Richard Arkwright patented the water frame in 1769 and in 1771 put it to work with water power at Cromford in Derbyshire, which made the mill, rather than the cottage, the place where cotton was made. In the early nineteenth century Manchester would earn the name Cottonopolis. Here the story starts: a small knot of districts in the English Midlands and north.",
+   "date": {
+    "year": 1760,
+    "end": {
+     "year": 1771,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -2.5,
+     53.3
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "home of the first mechanised industry",
+     "show": true
+    },
+    {
+     "name": "Manchester",
+     "wikidata": "Q18125",
+     "role": "Cottonopolis"
+    },
+    {
+     "name": "James Hargreaves",
+     "wikidata": "Q140696",
+     "role": "inventor of the spinning jenny"
+    }
+   ],
+   "features": {
+    "britcore": {
+     "active": true,
+     "area": [
+      [
+       -1.2047,
+       53.2748
+      ],
+      [
+       -1.2247,
+       52.9298
+      ],
+      [
+       -1.7903,
+       52.8776
+      ],
+      [
+       -2.8504,
+       53.7022
+      ],
+      [
+       -2.4477,
+       54.0083
+      ]
+     ]
+    },
+    "cromford": {
+     "active": true,
+     "state": "founded"
+    },
+    "manchester": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "steam",
+   "title": "Watt and Boulton's engine",
+   "time": "1775-1778",
+   "narrative": "The steam engine was the second pillar. Newcomen engines, first built before 1712, had long drained mines, but by 1778 the Scottish engineer James Watt, with financial support from the English manufacturer Matthew Boulton, had perfected an engine with a separate condenser that used only a fifth to a quarter as much coal per horsepower-hour. Their firm, Boulton and Watt, was founded around Birmingham in 1775. From 1783 the engine could drive a mill's machinery directly, and by 1800 the firm had built 496 engines, 308 of them for mills. At Coalbrookdale Abraham Darby had begun firing blast furnaces with coke in 1709.",
+   "date": {
+    "year": 1775,
+    "end": {
+     "year": 1778,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -2.5,
+     53.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "show": true
+    },
+    {
+     "name": "James Watt",
+     "wikidata": "Q9041",
+     "role": "engine designer"
+    },
+    {
+     "name": "Matthew Boulton",
+     "wikidata": "Q469269",
+     "role": "partner and financier"
+    },
+    {
+     "name": "Boulton and Watt",
+     "wikidata": "Q895118",
+     "role": "engine firm"
+    },
+    {
+     "name": "Birmingham",
+     "wikidata": "Q2256",
+     "role": "seat of the partnership"
+    }
+   ],
+   "features": {
+    "birmingham": {
+     "active": true
+    },
+    "coalbrookdale": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "slater",
+   "title": "Slater carries the secret across",
+   "time": "1785-1793",
+   "narrative": "In Britain Edmund Cartwright patented a power loom in 1785, and laws forbade skilled workers to emigrate. Samuel Slater, who had learned the new textile technologies as a boy apprentice in Derbyshire, defied those laws and left for New York in 1789, hoping to make money with his knowledge. In 1793 he founded Slater Mill at Pawtucket, Rhode Island, and he went on to own 13 textile mills. America's first cotton mill, the Beverly Cotton Manufactory in Massachusetts, founded in 1787, had been designed for horse power and lost money for years, but it helped develop the water-powered mill design used at Slater's.",
+   "positions": {
+    "slater": {
+     "at": [
+      -71.382,
+      41.879
+     ]
+    }
+   },
+   "date": {
+    "year": 1785,
+    "end": {
+     "year": 1793,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -71.3,
+     42.2
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "first transatlantic recipient",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "show": true
+    }
+   ],
+   "features": {
+    "pawtucket": {
+     "active": true,
+     "state": "founded"
+    },
+    "beverly": {
+     "active": true,
+     "state": "founded"
+    },
+    "neus": {
+     "active": true,
+     "area": [
+      [
+       -71.0912,
+       42.6368
+      ],
+      [
+       -70.8022,
+       42.72
+      ],
+      [
+       -70.6461,
+       42.4931
+      ],
+      [
+       -71.3154,
+       41.7061
+      ],
+      [
+       -71.5964,
+       41.7963
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "steamage",
+   "title": "Steam takes over from the water wheel",
+   "time": "1800-1815",
+   "narrative": "Most industrial power still came from water and wind, but steam grew fast: an estimated 10,000 horsepower in Britain in 1800 became 210,000 by 1815. Around 1800, when the Boulton and Watt patent expired, Richard Trevithick and Oliver Evans began building high-pressure engines, compact enough for locomotives and steamboats. Manchester sprawled with textile factories. In 1800 Charles Tennant developed bleaching powder, and his St Rollox works in Glasgow became the world's largest chemical plant. Samuel Horrocks patented a power loom in 1813; Richard Roberts would improve it in 1822.",
+   "positions": {
+    "slater": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1800,
+    "end": {
+     "year": 1815,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     54.4
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "industrial heartland",
+     "show": true
+    },
+    {
+     "name": "Richard Roberts",
+     "wikidata": "Q329017",
+     "role": "improved the Horrocks loom in 1822"
+    }
+   ],
+   "features": {
+    "glasgow": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "lowell",
+   "title": "Mills on the Merrimack",
+   "time": "1810-1826",
+   "narrative": "Francis Cabot Lowell memorised the design of textile machines on a tour of British factories in 1810. The War of 1812 ruined his import business, but he saw demand for home-finished cloth emerging, set up the Boston Manufacturing Company and with partners built America's second cotton-to-cloth mill at Waltham. After his death in 1817 his associates built America's first planned factory town, incorporated in 1826 and named Lowell, with canals drawing 10,000 horsepower from the Merrimack River. American mills had begun with horse power; water power from fast rivers concentrated industry in New England and the north-east.",
+   "date": {
+    "year": 1810,
+    "end": {
+     "year": 1826,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -71.4,
+     42.3
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "waltham": {
+     "active": true
+    },
+    "lowell": {
+     "active": true,
+     "state": "founded"
+    },
+    "neus": {
+     "area": [
+      [
+       -71.1709,
+       41.7917
+      ],
+      [
+       -71.4504,
+       41.7065
+      ],
+      [
+       -71.6217,
+       41.8567
+      ],
+      [
+       -71.4685,
+       42.7774
+      ],
+      [
+       -70.764,
+       42.7081
+      ],
+      [
+       -70.6347,
+       42.5645
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "rails",
+   "title": "The railway and the iron road",
+   "time": "1825-1830",
+   "narrative": "Steam-hauled public railways began with the Stockton and Darlington in 1825. On 15 September 1830 the Liverpool and Manchester, engineered by Joseph Locke and George Stephenson, opened as the first inter-city line in the world, after the Rainhill trials had shown a workable locomotive. Cheap puddled iron, rolled rails and the high-pressure engine made it possible. Britain now exported something new: a transport system that other countries would copy and, in time, build for themselves.",
+   "date": {
+    "year": 1825,
+    "end": {
+     "year": 1830,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -2.0,
+     54.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "show": true
+    },
+    {
+     "name": "George Stephenson",
+     "wikidata": "Q133614",
+     "role": "railway engineer"
+    }
+   ],
+   "features": {
+    "britcore": {
+     "area": [
+      [
+       -1.4828,
+       52.3954
+      ],
+      [
+       -2.0069,
+       52.2178
+      ],
+      [
+       -2.9044,
+       52.5415
+      ],
+      [
+       -3.4347,
+       53.4639
+      ],
+      [
+       -2.5526,
+       53.9941
+      ],
+      [
+       -2.1076,
+       53.9479
+      ],
+      [
+       -1.1344,
+       53.0231
+      ]
+     ]
+    },
+    "stockton": {
+     "active": true,
+     "state": "founded"
+    },
+    "liverpool": {
+     "active": true
+    },
+    "routelm": {
+     "active": true,
+     "line": [
+      [
+       -2.992,
+       53.407
+      ],
+      [
+       -2.6188,
+       53.4436
+      ],
+      [
+       -2.245,
+       53.479
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "belgium",
+   "title": "Belgium, the second industrial country",
+   "time": "1825-1830s",
+   "narrative": "Belgium was the second country in which the Industrial Revolution took place, and thanks to coal Wallonia, in the south, took the lead. John Cockerill, a transplanted Englishman, had integrated every stage of production, from engineering to raw materials, in his works at Seraing as early as 1825. From the 1820s, and especially after independence in 1830, coke blast furnaces, puddling and rolling mills went up in the coal areas around Liege and Charleroi, in the Haine, Sambre and Meuse valleys. The historian Philippe Raxhon wrote that the Walloon regions were becoming the second industrial power after Britain. Old cloth-making Ghent was the one industrial centre outside them, and industry grew as villages and towns around mines rather than large cities.",
+   "positions": {
+    "cockerill": {
+     "at": [
+      5.509,
+      50.615
+     ]
+    }
+   },
+   "date": {
+    "year": 1825,
+    "end": {
+     "year": 1835,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     4.5,
+     50.8
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Belgium",
+     "wikidata": "Q31",
+     "role": "first continental follower",
+     "show": true
+    }
+   ],
+   "features": {
+    "belgiumind": {
+     "active": true,
+     "area": [
+      [
+       4.5071,
+       50.2831
+      ],
+      [
+       3.8828,
+       50.3275
+      ],
+      [
+       3.7544,
+       50.5039
+      ],
+      [
+       3.9112,
+       50.5874
+      ],
+      [
+       5.6578,
+       50.769
+      ],
+      [
+       5.7834,
+       50.6213
+      ],
+      [
+       5.6025,
+       50.4939
+      ]
+     ]
+    },
+    "seraing": {
+     "active": true,
+     "state": "founded"
+    },
+    "charleroi": {
+     "active": true
+    },
+    "liege": {
+     "active": true
+    },
+    "ghent": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "germany",
+   "title": "German railways and the Ruhr",
+   "time": "1830s-1850",
+   "narrative": "Germany, divided into three dozen states and marked by a pervasive conservatism, found railways hard to build in the 1830s. By the 1840s trunk lines linked the major cities, each state responsible for the track inside its borders. The Germans imported engineering and hardware from Britain at first, but railway shops became centres of training, and by 1850 Germany was self-sufficient in railway construction. The railways in turn drove the growth of the new steel industry. The Ruhr had a head start: as early as 1809 part of it, in Westphalia, was called 'Miniature England'.",
+   "positions": {
+    "cockerill": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1835,
+    "end": {
+     "year": 1850,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     7.6,
+     51.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "German Confederation",
+     "wikidata": "Q151624",
+     "role": "the three dozen German states"
+    },
+    {
+     "name": "Belgium",
+     "wikidata": "Q31",
+     "show": true
+    }
+   ],
+   "features": {
+    "germanyind": {
+     "active": true,
+     "area": [
+      [
+       6.8015,
+       51.257
+      ],
+      [
+       6.4901,
+       51.3717
+      ],
+      [
+       6.6036,
+       51.5862
+      ],
+      [
+       7.6304,
+       51.6616
+      ],
+      [
+       7.7477,
+       51.4768
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "usmachine",
+   "title": "The American system",
+   "time": "1850-1860",
+   "narrative": "By the 1850s the United States was no longer just copying British mills. The War Department had developed precision metal machining to make interchangeable parts for firearms, aided by the milling machine, believed to have been invented by the gun contractor Eli Whitney, and by Thomas Blanchard's lathe for copying gun stocks. Machinery and standard parts became known as the American system of manufacturing, and precision methods mechanised shoes and watches: watchmaking was industrialised from 1854 at the Waltham Watch Company. By 1850, especially after the Great Irish Famine, poor immigrant labour had replaced the Waltham-Lowell system.",
+   "date": {
+    "year": 1850,
+    "end": {
+     "year": 1860,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -71.6,
+     42.3
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Eli Whitney",
+     "wikidata": "Q280930",
+     "role": "believed to have invented the milling machine"
+    },
+    {
+     "name": "Great Famine (Ireland)",
+     "wikidata": "Q188371",
+     "role": "sent immigrant labour"
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "title": "Meiji Japan decides to catch up",
+   "time": "c. 1870-1872",
+   "narrative": "Japan's industrial revolution began about 1870, when Meiji leaders decided to catch up with the West. The government built railways, improved roads and began a land reform; Japan's first railway, between Tokyo and Yokohama, opened in 1872. It set up a Western-based school system, sent thousands of students to the United States and Europe, and hired more than 3,000 Westerners to teach modern science, mathematics, technology and languages. In 1871 the Iwakura Mission toured Europe and the United States to learn Western ways, and the result was a deliberate state-led policy of catching up.",
+   "date": {
+    "year": 1870,
+    "end": {
+     "year": 1872,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     139.65,
+     35.56
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "state-led industrialiser",
+     "show": true
+    }
+   ],
+   "features": {
+    "rltokyo": {
+     "active": true,
+     "line": [
+      [
+       139.764,
+       35.677
+      ],
+      [
+       139.634,
+       35.45
+      ]
+     ]
+    },
+    "tokyo": {
+     "active": true
+    },
+    "yokohama": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "unified",
+   "title": "Unification and the chemical lead",
+   "time": "1871-1890",
+   "narrative": "German unification in 1871 brought consolidation of the railways, nationalisation into state-owned companies and further rapid growth. The aim was to support industry, so heavy lines crisscrossed the Ruhr and other industrial districts and gave good connections to the major ports of Hamburg and Bremen. By 1880 Germany had 9,400 locomotives and had pulled ahead of France. Building on its lead in chemical research in universities and industrial laboratories, it became dominant in the world's chemical industry in the late nineteenth century. Even in 1890, though, observers found German engineering inferior to Britain's.",
+   "date": {
+    "year": 1871,
+    "end": {
+     "year": 1890,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     8.4,
+     52.4
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "unified industrial power",
+     "show": true
+    }
+   ],
+   "features": {
+    "germanyind": {
+     "area": [
+      [
+       6.8221,
+       51.168
+      ],
+      [
+       6.3926,
+       51.293
+      ],
+      [
+       6.4591,
+       51.6293
+      ],
+      [
+       7.3899,
+       51.7797
+      ],
+      [
+       7.7778,
+       51.7012
+      ],
+      [
+       7.7685,
+       51.3217
+      ]
+     ]
+    },
+    "hamburg": {
+     "active": true
+    },
+    "bremen": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "midwest",
+   "title": "Steam carries industry west",
+   "time": "1880-1900",
+   "narrative": "In the late nineteenth century steam-powered manufacturing overtook water-powered manufacturing, which allowed American industry to spread from the river valleys of the north-east to the Midwest. Machine tools and the system of interchangeable parts were the basis for the rise of the United States as the world's leading industrial nation in the late nineteenth century. In Japan the Bank of Japan, founded in 1882, used taxes to fund model steel and textile factories; modern industry appeared first in textiles, cotton and especially silk, which was based in home workshops in rural areas.",
+   "date": {
+    "year": 1880,
+    "end": {
+     "year": 1900,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -79.0,
+     41.8
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    }
+   ],
+   "features": {
+    "midwest": {
+     "active": true,
+     "area": [
+      [
+       -87.6541,
+       41.427
+      ],
+      [
+       -88.2208,
+       41.809
+      ],
+      [
+       -87.7126,
+       42.3207
+      ],
+      [
+       -81.22,
+       41.7769
+      ],
+      [
+       -81.24,
+       41.2067
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

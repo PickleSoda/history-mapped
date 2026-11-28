@@ -1,0 +1,4286 @@
+{
+ "schema": 3,
+ "slug": "attila",
+ "kind": "campaign",
+ "entity": {
+  "name": "Attila",
+  "wikidata": "Q36724"
+ },
+ "title": "Attila's invasions of the Balkans, Gaul and Italy, 441–453",
+ "date_label": "441–453",
+ "year": 441,
+ "period": {
+  "start": {
+   "year": 441
+  },
+  "end": {
+   "year": 454
+  }
+ },
+ "camera": {
+  "center": [
+   14.0,
+   46.0
+  ],
+  "zoom": 3.9
+ },
+ "intro": "Attila ruled the Huns from 434, first with his brother Bleda and from about 445 alone. After the treaty of Margus in 435 the Huns turned on the Sassanid Empire and were beaten in Armenia; in 441 the brothers led their host across the Danube into the Eastern Roman Balkans. In campaigns of 441, 443 and 447 the Huns reached the walls of Constantinople, forced the empire to triple its yearly tribute and ravaged the Balkans as far as Thermopylae. In 451 Attila turned west, crossed the Rhine into Gaul and was checked at the Catalaunian Plains by a Roman and Visigothic army. In 452 he invaded northern Italy, razed Aquileia and halted at the Po, where an embassy of two officials and Pope Leo I won his promise to withdraw. He died early in 453, and the empire he had built did not long outlast him.",
+ "outcome": "The Balkans were plundered and Constantinople kept; Gaul and Italy were not conquered, and Hun power broke up after Attila died in 453.",
+ "uncertainty": "All marching lines, the Hun heartland, the Utus field, the Rhine crossing, the muster area and the lagoon refuge are reconstructions, marked conjectural; the sources give towns and few routes, and the 451 road by Strasbourg, Worms, Mainz, Trier and Metz is one modern reconstruction. Jordanes's half million is exaggerated, and no source gives sound army sizes. Which Gallic cities fell rests partly on saints' lives, and Schultheis doubts even the sack of Metz. Accounts differ on whether the allies reached Orléans ahead of Attila or broke off his siege there. The battle's date (c. 20 June, proposed by Bury; others argue for early July or 27 September) and its site, near Châlons or near Troyes, are disputed. The cause of Attila's death is contested (Priscus's haemorrhage against Marcellinus's stabbing), and the burial place is unknown. Reasons for leaving Italy vary between sources: Leo's embassy, famine, plague, Eastern attack on the Hun homeland and fear of Alaric's fate.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Attila's marches (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Hun-held or mustering area",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Roman and allied forces",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Attila — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Attila",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Catalaunian Plains — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Catalaunian_Plains",
+   "kind": "web"
+  },
+  {
+   "title": "Marcian — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marcian",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "huns",
+   "name": "Huns and subject peoples",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Huns",
+    "wikidata": "Q45813"
+   }
+  },
+  {
+   "id": "west",
+   "name": "Rome and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Western Roman Empire",
+    "wikidata": "Q42834"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "huns",
+   "side": "huns",
+   "kind": "army",
+   "label": "Attila's host"
+  },
+  {
+   "id": "romans",
+   "side": "west",
+   "kind": "army",
+   "label": "Aetius and the Visigoths"
+  }
+ ],
+ "features": [
+  {
+   "id": "margus",
+   "kind": "city",
+   "label": "Margus",
+   "at": [
+    21.185,
+    44.62
+   ],
+   "active": false,
+   "entity": {
+    "name": "Požarevac"
+   }
+  },
+  {
+   "id": "viminacium",
+   "kind": "city",
+   "label": "Viminacium",
+   "at": [
+    21.171,
+    44.715
+   ],
+   "active": false,
+   "entity": {
+    "name": "Viminacium"
+   }
+  },
+  {
+   "id": "singidunum",
+   "kind": "city",
+   "label": "Singidunum (Belgrade)",
+   "at": [
+    20.446,
+    44.815
+   ],
+   "active": false,
+   "entity": {
+    "name": "Belgrade"
+   }
+  },
+  {
+   "id": "sirmium",
+   "kind": "city",
+   "label": "Sirmium",
+   "at": [
+    19.608,
+    44.969
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sremska Mitrovica"
+   }
+  },
+  {
+   "id": "ratiara",
+   "kind": "city",
+   "label": "Ratiaria",
+   "at": [
+    22.917,
+    43.817
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ratiaria",
+    "wikidata": "Q1309702"
+   }
+  },
+  {
+   "id": "naissus",
+   "kind": "city",
+   "label": "Naissus (Niš)",
+   "at": [
+    21.896,
+    43.321
+   ],
+   "active": false,
+   "entity": {
+    "name": "Niš"
+   }
+  },
+  {
+   "id": "serdica",
+   "kind": "city",
+   "label": "Serdica (Sofia)",
+   "at": [
+    23.322,
+    42.698
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sofia"
+   }
+  },
+  {
+   "id": "philippopolis",
+   "kind": "city",
+   "label": "Philippopolis",
+   "at": [
+    24.75,
+    42.142
+   ],
+   "active": false,
+   "entity": {
+    "name": "Plovdiv"
+   }
+  },
+  {
+   "id": "arcadiopolis",
+   "kind": "city",
+   "label": "Arcadiopolis",
+   "at": [
+    27.355,
+    41.404
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lüleburgaz"
+   }
+  },
+  {
+   "id": "constantinople",
+   "kind": "city",
+   "label": "Constantinople",
+   "at": [
+    28.976,
+    41.012
+   ],
+   "active": false,
+   "entity": {
+    "name": "Constantinople",
+    "wikidata": "Q16869"
+   }
+  },
+  {
+   "id": "thermopylae",
+   "kind": "site",
+   "label": "Thermopylae",
+   "at": [
+    22.51,
+    38.796
+   ],
+   "active": false,
+   "entity": {
+    "name": "Thermopylae"
+   }
+  },
+  {
+   "id": "metz",
+   "kind": "city",
+   "label": "Metz",
+   "at": [
+    6.176,
+    49.12
+   ],
+   "active": false,
+   "entity": {
+    "name": "Metz"
+   }
+  },
+  {
+   "id": "strasbourg",
+   "kind": "city",
+   "label": "Strasbourg",
+   "at": [
+    7.751,
+    48.585
+   ],
+   "active": false,
+   "entity": {
+    "name": "Strasbourg"
+   }
+  },
+  {
+   "id": "reims",
+   "kind": "city",
+   "label": "Reims",
+   "at": [
+    4.032,
+    49.258
+   ],
+   "active": false,
+   "entity": {
+    "name": "Reims"
+   }
+  },
+  {
+   "id": "orleans",
+   "kind": "city",
+   "label": "Orléans",
+   "at": [
+    1.909,
+    47.903
+   ],
+   "active": false,
+   "entity": {
+    "name": "Orléans",
+    "wikidata": "Q6548"
+   }
+  },
+  {
+   "id": "aquileia",
+   "kind": "city",
+   "label": "Aquileia",
+   "at": [
+    13.37,
+    45.77
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aquileia"
+   }
+  },
+  {
+   "id": "ravenna",
+   "kind": "city",
+   "label": "Ravenna",
+   "at": [
+    12.202,
+    44.416
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ravenna",
+    "wikidata": "Q13364"
+   }
+  },
+  {
+   "id": "utus",
+   "kind": "site",
+   "label": "Battle of the Utus, 447 (site conjectural)",
+   "at": [
+    24.616,
+    43.533
+   ],
+   "entity": {
+    "name": "Battle of the Utus"
+   },
+   "active": false
+  },
+  {
+   "id": "catal",
+   "kind": "site",
+   "label": "Battle of the Catalaunian Plains, 451 (site disputed)",
+   "at": [
+    4.5,
+    49.0
+   ],
+   "entity": {
+    "name": "Battle of the Catalaunian Plains",
+    "wikidata": "Q139808"
+   },
+   "active": false
+  },
+  {
+   "id": "mincio",
+   "kind": "site",
+   "label": "Meeting at the Mincio, 452",
+   "at": [
+    10.8,
+    45.17
+   ],
+   "entity": {
+    "name": "Mincio meeting"
+   },
+   "active": false
+  },
+  {
+   "id": "death",
+   "kind": "site",
+   "label": "Attila's death, 453 (place unknown)",
+   "at": [
+    20.0,
+    47.0
+   ],
+   "entity": {
+    "name": "Death of Attila"
+   },
+   "active": false
+  },
+  {
+   "id": "nedao",
+   "kind": "site",
+   "label": "Battle of Nedao, 454",
+   "at": [
+    19.017,
+    44.933
+   ],
+   "entity": {
+    "name": "Battle of Nedao",
+    "wikidata": "Q841211"
+   },
+   "active": false
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Attila's marches (reconstructed)",
+   "line": [
+    [
+     20.0,
+     47.0
+    ],
+    [
+     20.2223,
+     46.7177
+    ],
+    [
+     20.4423,
+     46.435
+    ],
+    [
+     20.66,
+     46.1518
+    ],
+    [
+     20.8755,
+     45.8683
+    ],
+    [
+     21.0888,
+     45.5843
+    ],
+    [
+     21.3,
+     45.3
+    ],
+    [
+     21.2422,
+     44.96
+    ],
+    [
+     21.185,
+     44.62
+    ],
+    [
+     21.171,
+     44.715
+    ],
+    [
+     20.8088,
+     44.7656
+    ],
+    [
+     20.446,
+     44.815
+    ],
+    [
+     20.0276,
+     44.8928
+    ],
+    [
+     19.608,
+     44.969
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "assembly",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Hun muster ground, 450",
+   "area": [
+    [
+     22.4664,
+     47.8221
+    ],
+    [
+     20.3232,
+     45.221
+    ],
+    [
+     20.0459,
+     45.1417
+    ],
+    [
+     19.7531,
+     45.1849
+    ],
+    [
+     19.5991,
+     45.2762
+    ],
+    [
+     16.5933,
+     47.7655
+    ],
+    [
+     16.4652,
+     48.038
+    ],
+    [
+     16.5946,
+     48.2369
+    ],
+    [
+     16.9825,
+     48.3595
+    ],
+    [
+     22.0175,
+     48.3595
+    ],
+    [
+     22.407,
+     48.2358
+    ],
+    [
+     22.5352,
+     48.0352
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "huns"
+  },
+  {
+   "id": "venice-lagoon",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Refuge in the Venetian Lagoon",
+   "area": [
+    [
+     12.4995,
+     45.2336
+    ],
+    [
+     12.4537,
+     45.1888
+    ],
+    [
+     12.3763,
+     45.18
+    ],
+    [
+     12.0578,
+     45.2345
+    ],
+    [
+     12.0134,
+     45.2618
+    ],
+    [
+     11.9977,
+     45.3018
+    ],
+    [
+     12.0162,
+     45.3413
+    ],
+    [
+     12.1272,
+     45.4506
+    ],
+    [
+     12.4404,
+     45.6086
+    ],
+    [
+     12.4987,
+     45.6219
+    ],
+    [
+     12.5733,
+     45.6004
+    ],
+    [
+     12.6027,
+     45.5479
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "west"
+  }
+ ],
+ "steps": [
+  {
+   "id": "balkans-441",
+   "title": "Across the Danube, 441",
+   "time": "441–442",
+   "narrative": "Peace had held since the treaty of Margus in 435. In 440 the Huns struck the Danube market, and in 441, with Roman troops sent off towards Sicily and the Vandals in Africa, Attila and his brother Bleda crossed in force. Margus fell, helped by a bishop who slipped away to betray it, and Viminacium followed. Singidunum (Belgrade) and Sirmium were taken. The Eastern court recalled its army in 442 and refused further demands, which set up a larger campaign.",
+   "positions": {
+    "huns": {
+     "at": [
+      19.608,
+      44.969
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "march",
+     "path": [
+      [
+       20.0,
+       47.0
+      ],
+      [
+       21.3,
+       45.3
+      ],
+      [
+       21.185,
+       44.62
+      ],
+      [
+       21.171,
+       44.715
+      ],
+      [
+       20.446,
+       44.815
+      ],
+      [
+       19.608,
+       44.969
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 441,
+    "month": 1,
+    "end": {
+     "year": 442,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     21.0,
+     45.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "role": "invaders",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "victim",
+     "show": true
+    },
+    {
+     "name": "Attila",
+     "wikidata": "Q36724",
+     "role": "king of the Huns"
+    },
+    {
+     "name": "Theodosius II",
+     "wikidata": "Q160353",
+     "role": "Eastern emperor"
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       20.0,
+       47.0
+      ],
+      [
+       20.2223,
+       46.7177
+      ],
+      [
+       20.4423,
+       46.435
+      ],
+      [
+       20.66,
+       46.1518
+      ],
+      [
+       20.8755,
+       45.8683
+      ],
+      [
+       21.0888,
+       45.5843
+      ],
+      [
+       21.3,
+       45.3
+      ],
+      [
+       21.2422,
+       44.96
+      ],
+      [
+       21.185,
+       44.62
+      ],
+      [
+       21.171,
+       44.715
+      ],
+      [
+       20.8088,
+       44.7656
+      ],
+      [
+       20.446,
+       44.815
+      ],
+      [
+       20.0276,
+       44.8928
+      ],
+      [
+       19.608,
+       44.969
+      ]
+     ]
+    },
+    "margus": {
+     "active": true,
+     "state": "captured",
+     "by": "huns"
+    },
+    "viminacium": {
+     "active": true,
+     "state": "captured",
+     "by": "huns"
+    },
+    "singidunum": {
+     "active": true,
+     "state": "captured",
+     "by": "huns"
+    },
+    "sirmium": {
+     "active": true,
+     "state": "captured",
+     "by": "huns"
+    }
+   }
+  },
+  {
+   "id": "balkans-443",
+   "title": "Siege engines to Constantinople, 443",
+   "time": "443",
+   "narrative": "In 443 the Huns came back with battering rams and rolling towers, which the Romans had not met from them before. Ratiaria and Naissus were stormed and their people massacred; Priscus later found Naissus empty and the riverbank strewn with bones. Moving up the Nisava they took Serdica, Philippopolis and Arcadiopolis, destroyed one Roman army outside Constantinople and beat another near Callipolis. The double walls held. Theodosius bought peace on harsher terms: 6,000 pounds of gold at once and tribute tripled.",
+   "positions": {
+    "huns": {
+     "at": [
+      26.67,
+      40.414
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "march",
+     "path": [
+      [
+       19.608,
+       44.969
+      ],
+      [
+       20.446,
+       44.815
+      ],
+      [
+       21.185,
+       44.62
+      ],
+      [
+       22.917,
+       43.817
+      ],
+      [
+       21.896,
+       43.321
+      ],
+      [
+       23.322,
+       42.698
+      ],
+      [
+       24.75,
+       42.142
+      ],
+      [
+       27.355,
+       41.404
+      ],
+      [
+       28.0,
+       41.1
+      ],
+      [
+       27.4,
+       41.1
+      ],
+      [
+       26.902,
+       40.893
+      ],
+      [
+       26.881,
+       40.665
+      ],
+      [
+       26.86,
+       40.56
+      ],
+      [
+       26.757,
+       40.516
+      ],
+      [
+       26.67,
+       40.414
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 443
+   },
+   "camera": {
+    "center": [
+     24.5,
+     43.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "paid tribute",
+     "show": true
+    },
+    {
+     "name": "Constantinople",
+     "wikidata": "Q16869",
+     "role": "held by its walls"
+    },
+    {
+     "name": "Gelibolu",
+     "wikidata": "Q216907",
+     "role": "Roman army beaten nearby"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       20.0,
+       47.0
+      ],
+      [
+       20.2223,
+       46.7177
+      ],
+      [
+       20.4423,
+       46.435
+      ],
+      [
+       20.66,
+       46.1518
+      ],
+      [
+       20.8755,
+       45.8683
+      ],
+      [
+       21.0888,
+       45.5843
+      ],
+      [
+       21.3,
+       45.3
+      ],
+      [
+       21.2422,
+       44.96
+      ],
+      [
+       21.185,
+       44.62
+      ],
+      [
+       21.171,
+       44.715
+      ],
+      [
+       20.8088,
+       44.7656
+      ],
+      [
+       20.446,
+       44.815
+      ],
+      [
+       20.0276,
+       44.8928
+      ],
+      [
+       19.608,
+       44.969
+      ],
+      [
+       20.0276,
+       44.8928
+      ],
+      [
+       20.446,
+       44.815
+      ],
+      [
+       20.8161,
+       44.7181
+      ],
+      [
+       21.185,
+       44.62
+      ],
+      [
+       21.5352,
+       44.4615
+      ],
+      [
+       21.8835,
+       44.3019
+      ],
+      [
+       22.2299,
+       44.1413
+      ],
+      [
+       22.5744,
+       43.9797
+      ],
+      [
+       22.917,
+       43.817
+      ],
+      [
+       22.5748,
+       43.6527
+      ],
+      [
+       22.2345,
+       43.4873
+      ],
+      [
+       21.896,
+       43.321
+      ],
+      [
+       22.2552,
+       43.1669
+      ],
+      [
+       22.6126,
+       43.0117
+      ],
+      [
+       22.9682,
+       42.8554
+      ],
+      [
+       23.322,
+       42.698
+      ],
+      [
+       23.6814,
+       42.5607
+      ],
+      [
+       24.0392,
+       42.4222
+      ],
+      [
+       24.3954,
+       42.2827
+      ],
+      [
+       24.75,
+       42.142
+      ],
+      [
+       25.1883,
+       42.0231
+      ],
+      [
+       25.625,
+       41.9026
+      ],
+      [
+       26.06,
+       41.7804
+      ],
+      [
+       26.4933,
+       41.6565
+      ],
+      [
+       26.925,
+       41.5311
+      ],
+      [
+       27.355,
+       41.404
+      ],
+      [
+       27.6783,
+       41.2524
+      ],
+      [
+       28.0,
+       41.1
+      ],
+      [
+       27.7,
+       41.1004
+      ],
+      [
+       27.4,
+       41.1
+      ],
+      [
+       27.1506,
+       40.9968
+      ],
+      [
+       26.902,
+       40.893
+      ],
+      [
+       26.881,
+       40.665
+      ],
+      [
+       26.86,
+       40.56
+      ],
+      [
+       26.757,
+       40.516
+      ],
+      [
+       26.67,
+       40.414
+      ]
+     ]
+    },
+    "naissus": {
+     "active": true,
+     "state": "captured",
+     "by": "huns"
+    },
+    "ratiara": {
+     "active": true,
+     "state": "captured",
+     "by": "huns"
+    },
+    "serdica": {
+     "active": true,
+     "state": "captured",
+     "by": "huns"
+    },
+    "philippopolis": {
+     "active": true,
+     "state": "captured",
+     "by": "huns"
+    },
+    "arcadiopolis": {
+     "active": true,
+     "state": "captured",
+     "by": "huns"
+    },
+    "constantinople": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "utus-447",
+   "title": "Utus and Thermopylae, 447",
+   "time": "447",
+   "narrative": "After Bleda's death, probably about 445, Attila ruled alone. In 447 he rode into Moesia again. The Roman army under the Gothic general Arnegisclus met him at the Utus and was beaten, though it cost the Huns heavily. With no field force left, the Huns ravaged the Balkans as far south as Thermopylae. Constantinople was saved by Isaurian troops under Zeno and by prefect Constantinus, who rebuilt the walls after earthquakes and added a new outer line. Callinicus, in his Life of Saint Hypatius, wrote that more than a hundred cities were captured.",
+   "positions": {
+    "huns": {
+     "at": [
+      22.51,
+      38.796
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "march",
+     "path": [
+      [
+       26.67,
+       40.414
+      ],
+      [
+       26.757,
+       40.516
+      ],
+      [
+       26.86,
+       40.56
+      ],
+      [
+       26.881,
+       40.665
+      ],
+      [
+       26.902,
+       40.893
+      ],
+      [
+       20.0,
+       47.0
+      ],
+      [
+       20.446,
+       44.815
+      ],
+      [
+       22.8,
+       44.0
+      ],
+      [
+       24.616,
+       43.533
+      ],
+      [
+       24.5,
+       42.5
+      ],
+      [
+       23.3,
+       41.6
+      ],
+      [
+       22.95,
+       40.75
+      ],
+      [
+       22.445,
+       40.628
+      ],
+      [
+       22.5,
+       40.27
+      ],
+      [
+       22.42,
+       39.64
+      ],
+      [
+       22.434,
+       38.899
+      ],
+      [
+       22.51,
+       38.796
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 447
+   },
+   "camera": {
+    "center": [
+     23.5,
+     42.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    },
+    {
+     "name": "Attila",
+     "wikidata": "Q36724",
+     "role": "sole king"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       20.0,
+       47.0
+      ],
+      [
+       20.0659,
+       46.688
+      ],
+      [
+       20.1311,
+       46.3759
+      ],
+      [
+       20.1955,
+       46.0638
+      ],
+      [
+       20.2591,
+       45.7516
+      ],
+      [
+       20.3221,
+       45.4395
+      ],
+      [
+       20.3844,
+       45.1272
+      ],
+      [
+       20.446,
+       44.815
+      ],
+      [
+       20.8429,
+       44.6825
+      ],
+      [
+       21.238,
+       44.5487
+      ],
+      [
+       21.6312,
+       44.4135
+      ],
+      [
+       22.0226,
+       44.277
+      ],
+      [
+       22.4122,
+       44.1392
+      ],
+      [
+       22.8,
+       44.0
+      ],
+      [
+       23.2567,
+       43.886
+      ],
+      [
+       23.7115,
+       43.7701
+      ],
+      [
+       24.1647,
+       43.6524
+      ],
+      [
+       24.616,
+       43.533
+      ],
+      [
+       24.5769,
+       43.1887
+      ],
+      [
+       24.5382,
+       42.8443
+      ],
+      [
+       24.5,
+       42.5
+      ],
+      [
+       24.1968,
+       42.2762
+      ],
+      [
+       23.8957,
+       42.0516
+      ],
+      [
+       23.5968,
+       41.8262
+      ],
+      [
+       23.3,
+       41.6
+      ],
+      [
+       23.1823,
+       41.3168
+      ],
+      [
+       23.0657,
+       41.0335
+      ],
+      [
+       22.95,
+       40.75
+      ],
+      [
+       22.6973,
+       40.6893
+      ],
+      [
+       22.445,
+       40.628
+      ],
+      [
+       22.4726,
+       40.449
+      ],
+      [
+       22.5,
+       40.27
+      ],
+      [
+       22.4598,
+       39.955
+      ],
+      [
+       22.42,
+       39.64
+      ],
+      [
+       22.4247,
+       39.393
+      ],
+      [
+       22.4294,
+       39.146
+      ],
+      [
+       22.434,
+       38.899
+      ],
+      [
+       22.51,
+       38.796
+      ]
+     ]
+    },
+    "utus": {
+     "active": true,
+     "state": "contested"
+    },
+    "thermopylae": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "honoria-450",
+   "title": "A ring and a claim, 450",
+   "time": "450",
+   "narrative": "Attila had long been on good terms with the West, and Aetius, who had spent time among the Huns, had used Hun troops against Goths and Bagaudae. In 450 Attila announced a move against the Visigoths of Toulouse. But that spring Honoria, Valentinian III's sister, had sent him a plea and her ring to escape a forced betrothal. Attila took it as a proposal and asked half the Western empire as dowry. In the East, Marcian, emperor from August 450, revoked the treaties and ended the tribute. A Frankish succession quarrel gave a second pretext, with Attila backing the elder son and Aetius the younger. He gathered his subject peoples for a march west.",
+   "positions": {
+    "huns": {
+     "state": "hidden",
+     "at": [
+      20.0,
+      47.0
+     ],
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "march",
+     "path": [
+      [
+       22.51,
+       38.796
+      ],
+      [
+       22.5,
+       41.5
+      ],
+      [
+       22.0,
+       44.0
+      ],
+      [
+       20.0,
+       47.0
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 450
+   },
+   "camera": {
+    "center": [
+     14.0,
+     46.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "show": true
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "role": "target",
+     "show": true
+    },
+    {
+     "name": "Valentinian III",
+     "wikidata": "Q170026",
+     "role": "Western emperor"
+    },
+    {
+     "name": "Aëtius",
+     "wikidata": "Q185476",
+     "role": "Western general"
+    },
+    {
+     "name": "Ravenna",
+     "wikidata": "Q13364",
+     "role": "imperial court"
+    },
+    {
+     "name": "Gepids",
+     "wikidata": "Q201706",
+     "role": "subject people"
+    },
+    {
+     "name": "Ostrogoths",
+     "wikidata": "Q103122",
+     "role": "subject people"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "ended the tribute under Marcian"
+    }
+   ],
+   "features": {
+    "ravenna": {
+     "active": true
+    },
+    "assembly": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       22.4664,
+       47.8221
+      ],
+      [
+       20.3232,
+       45.221
+      ],
+      [
+       20.0459,
+       45.1417
+      ],
+      [
+       19.7531,
+       45.1849
+      ],
+      [
+       19.5991,
+       45.2762
+      ],
+      [
+       16.5933,
+       47.7655
+      ],
+      [
+       16.4652,
+       48.038
+      ],
+      [
+       16.5946,
+       48.2369
+      ],
+      [
+       16.9825,
+       48.3595
+      ],
+      [
+       22.0175,
+       48.3595
+      ],
+      [
+       22.407,
+       48.2358
+      ],
+      [
+       22.5352,
+       48.0352
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "rhine-451",
+   "title": "Over the Rhine, 451",
+   "time": "April 451",
+   "narrative": "In 451 the host, which Jordanes inflated to half a million, crossed the Rhine and took Strasbourg; one reconstruction has it follow the Roman roads by Worms, Mainz and Trier into Belgica. Metz fell on 7 April, though Schultheis warns that this sack may be a literary trope. Other towns are known from saints' lives: Nicasius is said to have died at the altar in Reims, prayers were credited with sparing Tongeren and Paris, and Bishop Lupus with saving Troyes by meeting Attila. Archaeology has found no destruction layer from the invasion. Aetius gathered Franks, Burgundians and Celts.",
+   "positions": {
+    "huns": {
+     "at": [
+      6.176,
+      49.12
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "march",
+     "path": [
+      [
+       20.0,
+       47.0
+      ],
+      [
+       16.0,
+       48.0
+      ],
+      [
+       12.0,
+       48.8
+      ],
+      [
+       7.751,
+       48.585
+      ],
+      [
+       8.362,
+       49.63
+      ],
+      [
+       8.274,
+       50.0
+      ],
+      [
+       6.644,
+       49.76
+      ],
+      [
+       6.176,
+       49.12
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 451,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     6.0,
+     49.2
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "show": true
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "show": true
+    },
+    {
+     "name": "Burgundians",
+     "wikidata": "Q150412",
+     "role": "levied by Aetius"
+    },
+    {
+     "name": "Aëtius",
+     "wikidata": "Q185476",
+     "role": "Roman commander"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       20.0,
+       47.0
+      ],
+      [
+       19.5631,
+       47.1179
+      ],
+      [
+       19.1244,
+       47.2342
+      ],
+      [
+       18.6837,
+       47.3487
+      ],
+      [
+       18.2411,
+       47.4616
+      ],
+      [
+       17.7966,
+       47.5728
+      ],
+      [
+       17.3502,
+       47.6822
+      ],
+      [
+       16.902,
+       47.7899
+      ],
+      [
+       16.4519,
+       47.8958
+      ],
+      [
+       16.0,
+       48.0
+      ],
+      [
+       15.507,
+       48.1075
+      ],
+      [
+       15.0119,
+       48.2129
+      ],
+      [
+       14.5148,
+       48.3162
+      ],
+      [
+       14.0157,
+       48.4173
+      ],
+      [
+       13.5147,
+       48.5163
+      ],
+      [
+       13.0117,
+       48.6131
+      ],
+      [
+       12.5068,
+       48.7076
+      ],
+      [
+       12.0,
+       48.8
+      ],
+      [
+       11.4671,
+       48.7817
+      ],
+      [
+       10.9345,
+       48.7609
+      ],
+      [
+       10.4025,
+       48.7377
+      ],
+      [
+       9.871,
+       48.712
+      ],
+      [
+       9.34,
+       48.6839
+      ],
+      [
+       8.8096,
+       48.6534
+      ],
+      [
+       8.28,
+       48.6204
+      ],
+      [
+       7.751,
+       48.585
+      ],
+      [
+       7.9014,
+       48.8466
+      ],
+      [
+       8.0533,
+       49.1079
+      ],
+      [
+       8.2068,
+       49.3691
+      ],
+      [
+       8.362,
+       49.63
+      ],
+      [
+       8.3182,
+       49.815
+      ],
+      [
+       8.274,
+       50.0
+      ],
+      [
+       7.7289,
+       49.9225
+      ],
+      [
+       7.1855,
+       49.8425
+      ],
+      [
+       6.644,
+       49.76
+      ],
+      [
+       6.4085,
+       49.4402
+      ],
+      [
+       6.176,
+       49.12
+      ]
+     ]
+    },
+    "metz": {
+     "active": true,
+     "state": "captured",
+     "by": "huns"
+    },
+    "strasbourg": {
+     "active": true,
+     "state": "captured",
+     "by": "huns"
+    }
+   }
+  },
+  {
+   "id": "orleans-451",
+   "title": "The siege of Orléans, 451",
+   "time": "May–June 451",
+   "narrative": "From Metz the main column probably went on by Reims towards the Loire, while a detachment plundered the Frankish north, and Attila reached Orléans before June. Avitus's mission and the Hun advance brought the Visigothic king Theodoric I into alliance with Rome; the coalition gathered at Arles and joined the Goths at Toulouse. The Life of Saint Anianus and Gregory of Tours tell of a siege; Attila's final assault on 14 June was broken off as the coalition came up. Aetius gave chase and caught the Huns at a place usually put near Catalaunum, now Châlons-en-Champagne, where Attila chose plains for his horsemen.",
+   "positions": {
+    "huns": {
+     "at": [
+      4.5,
+      49.0
+     ]
+    },
+    "romans": {
+     "at": [
+      1.909,
+      47.903
+     ],
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "march",
+     "path": [
+      [
+       6.176,
+       49.12
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       1.909,
+       47.903
+      ],
+      [
+       4.075,
+       48.297
+      ],
+      [
+       4.5,
+       49.0
+      ]
+     ]
+    },
+    {
+     "unit": "romans",
+     "type": "march",
+     "path": [
+      [
+       4.631,
+       43.678
+      ],
+      [
+       1.444,
+       43.604
+      ],
+      [
+       1.909,
+       47.903
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 451,
+    "month": 5,
+    "end": {
+     "year": 451,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     3.2,
+     46.4
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "show": true
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "show": true
+    },
+    {
+     "name": "Orléans",
+     "wikidata": "Q6548",
+     "role": "city relieved"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       20.0,
+       47.0
+      ],
+      [
+       19.5631,
+       47.1179
+      ],
+      [
+       19.1244,
+       47.2342
+      ],
+      [
+       18.6837,
+       47.3487
+      ],
+      [
+       18.2411,
+       47.4616
+      ],
+      [
+       17.7966,
+       47.5728
+      ],
+      [
+       17.3502,
+       47.6822
+      ],
+      [
+       16.902,
+       47.7899
+      ],
+      [
+       16.4519,
+       47.8958
+      ],
+      [
+       16.0,
+       48.0
+      ],
+      [
+       15.507,
+       48.1075
+      ],
+      [
+       15.0119,
+       48.2129
+      ],
+      [
+       14.5148,
+       48.3162
+      ],
+      [
+       14.0157,
+       48.4173
+      ],
+      [
+       13.5147,
+       48.5163
+      ],
+      [
+       13.0117,
+       48.6131
+      ],
+      [
+       12.5068,
+       48.7076
+      ],
+      [
+       12.0,
+       48.8
+      ],
+      [
+       11.4671,
+       48.7817
+      ],
+      [
+       10.9345,
+       48.7609
+      ],
+      [
+       10.4025,
+       48.7377
+      ],
+      [
+       9.871,
+       48.712
+      ],
+      [
+       9.34,
+       48.6839
+      ],
+      [
+       8.8096,
+       48.6534
+      ],
+      [
+       8.28,
+       48.6204
+      ],
+      [
+       7.751,
+       48.585
+      ],
+      [
+       7.9014,
+       48.8466
+      ],
+      [
+       8.0533,
+       49.1079
+      ],
+      [
+       8.2068,
+       49.3691
+      ],
+      [
+       8.362,
+       49.63
+      ],
+      [
+       8.3182,
+       49.815
+      ],
+      [
+       8.274,
+       50.0
+      ],
+      [
+       7.7289,
+       49.9225
+      ],
+      [
+       7.1855,
+       49.8425
+      ],
+      [
+       6.644,
+       49.76
+      ],
+      [
+       6.4085,
+       49.4402
+      ],
+      [
+       6.176,
+       49.12
+      ],
+      [
+       5.6411,
+       49.1582
+      ],
+      [
+       5.1055,
+       49.194
+      ],
+      [
+       4.5691,
+       49.2272
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       3.6702,
+       49.0349
+      ],
+      [
+       3.3116,
+       48.8107
+      ],
+      [
+       2.9563,
+       48.5854
+      ],
+      [
+       2.6041,
+       48.359
+      ],
+      [
+       2.255,
+       48.1315
+      ],
+      [
+       1.909,
+       47.903
+      ],
+      [
+       2.3395,
+       47.985
+      ],
+      [
+       2.7714,
+       48.0655
+      ],
+      [
+       3.2046,
+       48.1443
+      ],
+      [
+       3.6392,
+       48.2215
+      ],
+      [
+       4.075,
+       48.297
+      ],
+      [
+       4.2154,
+       48.5315
+      ],
+      [
+       4.357,
+       48.7658
+      ],
+      [
+       4.5,
+       49.0
+      ]
+     ]
+    },
+    "orleans": {
+     "active": true,
+     "state": "held"
+    },
+    "reims": {
+     "active": true,
+     "state": "captured",
+     "by": "huns"
+    }
+   }
+  },
+  {
+   "id": "catalaunian-451",
+   "title": "Catalaunian Plains, June 451",
+   "time": "c. 20 June 451",
+   "narrative": "On the plains, the Huns and their subjects met the Romans, Visigoths and allied levies, and Jordanes says the field was left piled high with bodies. Contemporary sources call the battle inconclusive; it is commonly judged a strategic victory for the Roman-Gothic side. Theodoric was killed in the fighting. Attila held out in his wagon camp, and Aetius did not press home the advantage; Gibbon and Creasy suggested he feared a Gothic triumph as much as a defeat. The Huns left the field in retreat and disarray.",
+   "positions": {
+    "romans": {
+     "at": [
+      4.2,
+      48.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "romans",
+     "type": "march",
+     "path": [
+      [
+       1.909,
+       47.903
+      ],
+      [
+       4.075,
+       48.297
+      ],
+      [
+       4.2,
+       48.9
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 451,
+    "month": 6,
+    "end": {
+     "year": 451,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     4.5,
+     49.0
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Battle of the Catalaunian Plains",
+     "wikidata": "Q139808",
+     "role": "the battle"
+    },
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "show": true
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "show": true
+    },
+    {
+     "name": "Aëtius",
+     "wikidata": "Q185476",
+     "role": "Roman commander"
+    }
+   ],
+   "features": {
+    "catal": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "retreat-451",
+   "title": "Withdrawal and a new claim",
+   "time": "Summer 451 – 452",
+   "narrative": "The Huns withdrew across the Rhine to their lands and the coalition broke up: Thorismund hurried home to Toulouse to take the Visigothic throne, and Gregory of Tours says Aetius sent his Franks away too. Attila did not abandon his demand for Honoria and half the empire. Italy had suffered a famine in 451 and the harvest of 452 was only a little better, a fact that mattered for his next move. With the Eastern tribute already cut off by Marcian, Attila prepared another strike, this time into northern Italy.",
+   "positions": {
+    "romans": {
+     "state": "hidden"
+    },
+    "huns": {
+     "at": [
+      20.0,
+      47.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "march",
+     "path": [
+      [
+       4.5,
+       49.0
+      ],
+      [
+       7.0,
+       49.3
+      ],
+      [
+       11.0,
+       49.0
+      ],
+      [
+       20.0,
+       47.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 451,
+    "month": 7,
+    "end": {
+     "year": 452,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     48.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "stopped tribute under Marcian",
+     "show": true
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       20.0,
+       47.0
+      ],
+      [
+       19.5631,
+       47.1179
+      ],
+      [
+       19.1244,
+       47.2342
+      ],
+      [
+       18.6837,
+       47.3487
+      ],
+      [
+       18.2411,
+       47.4616
+      ],
+      [
+       17.7966,
+       47.5728
+      ],
+      [
+       17.3502,
+       47.6822
+      ],
+      [
+       16.902,
+       47.7899
+      ],
+      [
+       16.4519,
+       47.8958
+      ],
+      [
+       16.0,
+       48.0
+      ],
+      [
+       15.507,
+       48.1075
+      ],
+      [
+       15.0119,
+       48.2129
+      ],
+      [
+       14.5148,
+       48.3162
+      ],
+      [
+       14.0157,
+       48.4173
+      ],
+      [
+       13.5147,
+       48.5163
+      ],
+      [
+       13.0117,
+       48.6131
+      ],
+      [
+       12.5068,
+       48.7076
+      ],
+      [
+       12.0,
+       48.8
+      ],
+      [
+       11.4671,
+       48.7817
+      ],
+      [
+       10.9345,
+       48.7609
+      ],
+      [
+       10.4025,
+       48.7377
+      ],
+      [
+       9.871,
+       48.712
+      ],
+      [
+       9.34,
+       48.6839
+      ],
+      [
+       8.8096,
+       48.6534
+      ],
+      [
+       8.28,
+       48.6204
+      ],
+      [
+       7.751,
+       48.585
+      ],
+      [
+       7.9014,
+       48.8466
+      ],
+      [
+       8.0533,
+       49.1079
+      ],
+      [
+       8.2068,
+       49.3691
+      ],
+      [
+       8.362,
+       49.63
+      ],
+      [
+       8.3182,
+       49.815
+      ],
+      [
+       8.274,
+       50.0
+      ],
+      [
+       7.7289,
+       49.9225
+      ],
+      [
+       7.1855,
+       49.8425
+      ],
+      [
+       6.644,
+       49.76
+      ],
+      [
+       6.4085,
+       49.4402
+      ],
+      [
+       6.176,
+       49.12
+      ],
+      [
+       5.6411,
+       49.1582
+      ],
+      [
+       5.1055,
+       49.194
+      ],
+      [
+       4.5691,
+       49.2272
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       3.6702,
+       49.0349
+      ],
+      [
+       3.3116,
+       48.8107
+      ],
+      [
+       2.9563,
+       48.5854
+      ],
+      [
+       2.6041,
+       48.359
+      ],
+      [
+       2.255,
+       48.1315
+      ],
+      [
+       1.909,
+       47.903
+      ],
+      [
+       2.3395,
+       47.985
+      ],
+      [
+       2.7714,
+       48.0655
+      ],
+      [
+       3.2046,
+       48.1443
+      ],
+      [
+       3.6392,
+       48.2215
+      ],
+      [
+       4.075,
+       48.297
+      ],
+      [
+       4.2154,
+       48.5315
+      ],
+      [
+       4.357,
+       48.7658
+      ],
+      [
+       4.5,
+       49.0
+      ],
+      [
+       4.9975,
+       49.0643
+      ],
+      [
+       5.4963,
+       49.1265
+      ],
+      [
+       5.9964,
+       49.1865
+      ],
+      [
+       6.4976,
+       49.2443
+      ],
+      [
+       7.0,
+       49.3
+      ],
+      [
+       7.5025,
+       49.2701
+      ],
+      [
+       8.0044,
+       49.238
+      ],
+      [
+       8.5056,
+       49.2037
+      ],
+      [
+       9.0061,
+       49.1673
+      ],
+      [
+       9.5058,
+       49.1287
+      ],
+      [
+       10.0047,
+       49.0879
+      ],
+      [
+       10.5028,
+       49.045
+      ],
+      [
+       11.0,
+       49.0
+      ],
+      [
+       11.5177,
+       48.9077
+      ],
+      [
+       12.0335,
+       48.8132
+      ],
+      [
+       12.5474,
+       48.7163
+      ],
+      [
+       13.0592,
+       48.6172
+      ],
+      [
+       13.569,
+       48.5158
+      ],
+      [
+       14.0768,
+       48.4121
+      ],
+      [
+       14.5825,
+       48.3063
+      ],
+      [
+       15.086,
+       48.1982
+      ],
+      [
+       15.5874,
+       48.0879
+      ],
+      [
+       16.0867,
+       47.9755
+      ],
+      [
+       16.5837,
+       47.8609
+      ],
+      [
+       17.0786,
+       47.7442
+      ],
+      [
+       17.5712,
+       47.6253
+      ],
+      [
+       18.0615,
+       47.5044
+      ],
+      [
+       18.5496,
+       47.3814
+      ],
+      [
+       19.0354,
+       47.2563
+      ],
+      [
+       19.5188,
+       47.1292
+      ],
+      [
+       20.0,
+       47.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "aquileia-452",
+   "title": "Aquileia razed, 452",
+   "time": "452",
+   "narrative": "Attila's army entered Italy in 452 and razed Aquileia so completely that its site was later hard to recognise. Other cities of the north fell as well. Aetius lacked the strength to offer battle and could only harass and slow the invaders with a screening force. The flight of inhabitants to the small islands of the Venetian Lagoon is said to have helped start the community that became Venice. The army advanced across the plain towards the Po.",
+   "positions": {
+    "huns": {
+     "at": [
+      13.37,
+      45.77
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "march",
+     "path": [
+      [
+       20.0,
+       47.0
+      ],
+      [
+       17.0,
+       46.5
+      ],
+      [
+       13.37,
+       45.77
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 452,
+    "month": 6,
+    "end": {
+     "year": 452,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     12.0,
+     45.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "show": true
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "show": true
+    },
+    {
+     "name": "Aëtius",
+     "wikidata": "Q185476",
+     "role": "harassed the Huns"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       20.0,
+       47.0
+      ],
+      [
+       19.5631,
+       47.1179
+      ],
+      [
+       19.1244,
+       47.2342
+      ],
+      [
+       18.6837,
+       47.3487
+      ],
+      [
+       18.2411,
+       47.4616
+      ],
+      [
+       17.7966,
+       47.5728
+      ],
+      [
+       17.3502,
+       47.6822
+      ],
+      [
+       16.902,
+       47.7899
+      ],
+      [
+       16.4519,
+       47.8958
+      ],
+      [
+       16.0,
+       48.0
+      ],
+      [
+       15.507,
+       48.1075
+      ],
+      [
+       15.0119,
+       48.2129
+      ],
+      [
+       14.5148,
+       48.3162
+      ],
+      [
+       14.0157,
+       48.4173
+      ],
+      [
+       13.5147,
+       48.5163
+      ],
+      [
+       13.0117,
+       48.6131
+      ],
+      [
+       12.5068,
+       48.7076
+      ],
+      [
+       12.0,
+       48.8
+      ],
+      [
+       11.4671,
+       48.7817
+      ],
+      [
+       10.9345,
+       48.7609
+      ],
+      [
+       10.4025,
+       48.7377
+      ],
+      [
+       9.871,
+       48.712
+      ],
+      [
+       9.34,
+       48.6839
+      ],
+      [
+       8.8096,
+       48.6534
+      ],
+      [
+       8.28,
+       48.6204
+      ],
+      [
+       7.751,
+       48.585
+      ],
+      [
+       7.9014,
+       48.8466
+      ],
+      [
+       8.0533,
+       49.1079
+      ],
+      [
+       8.2068,
+       49.3691
+      ],
+      [
+       8.362,
+       49.63
+      ],
+      [
+       8.3182,
+       49.815
+      ],
+      [
+       8.274,
+       50.0
+      ],
+      [
+       7.7289,
+       49.9225
+      ],
+      [
+       7.1855,
+       49.8425
+      ],
+      [
+       6.644,
+       49.76
+      ],
+      [
+       6.4085,
+       49.4402
+      ],
+      [
+       6.176,
+       49.12
+      ],
+      [
+       5.6411,
+       49.1582
+      ],
+      [
+       5.1055,
+       49.194
+      ],
+      [
+       4.5691,
+       49.2272
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       3.6702,
+       49.0349
+      ],
+      [
+       3.3116,
+       48.8107
+      ],
+      [
+       2.9563,
+       48.5854
+      ],
+      [
+       2.6041,
+       48.359
+      ],
+      [
+       2.255,
+       48.1315
+      ],
+      [
+       1.909,
+       47.903
+      ],
+      [
+       2.3395,
+       47.985
+      ],
+      [
+       2.7714,
+       48.0655
+      ],
+      [
+       3.2046,
+       48.1443
+      ],
+      [
+       3.6392,
+       48.2215
+      ],
+      [
+       4.075,
+       48.297
+      ],
+      [
+       4.2154,
+       48.5315
+      ],
+      [
+       4.357,
+       48.7658
+      ],
+      [
+       4.5,
+       49.0
+      ],
+      [
+       4.9975,
+       49.0643
+      ],
+      [
+       5.4963,
+       49.1265
+      ],
+      [
+       5.9964,
+       49.1865
+      ],
+      [
+       6.4976,
+       49.2443
+      ],
+      [
+       7.0,
+       49.3
+      ],
+      [
+       7.5025,
+       49.2701
+      ],
+      [
+       8.0044,
+       49.238
+      ],
+      [
+       8.5056,
+       49.2037
+      ],
+      [
+       9.0061,
+       49.1673
+      ],
+      [
+       9.5058,
+       49.1287
+      ],
+      [
+       10.0047,
+       49.0879
+      ],
+      [
+       10.5028,
+       49.045
+      ],
+      [
+       11.0,
+       49.0
+      ],
+      [
+       11.5177,
+       48.9077
+      ],
+      [
+       12.0335,
+       48.8132
+      ],
+      [
+       12.5474,
+       48.7163
+      ],
+      [
+       13.0592,
+       48.6172
+      ],
+      [
+       13.569,
+       48.5158
+      ],
+      [
+       14.0768,
+       48.4121
+      ],
+      [
+       14.5825,
+       48.3063
+      ],
+      [
+       15.086,
+       48.1982
+      ],
+      [
+       15.5874,
+       48.0879
+      ],
+      [
+       16.0867,
+       47.9755
+      ],
+      [
+       16.5837,
+       47.8609
+      ],
+      [
+       17.0786,
+       47.7442
+      ],
+      [
+       17.5712,
+       47.6253
+      ],
+      [
+       18.0615,
+       47.5044
+      ],
+      [
+       18.5496,
+       47.3814
+      ],
+      [
+       19.0354,
+       47.2563
+      ],
+      [
+       19.5188,
+       47.1292
+      ],
+      [
+       20.0,
+       47.0
+      ],
+      [
+       19.4962,
+       46.9221
+      ],
+      [
+       18.9939,
+       46.8421
+      ],
+      [
+       18.493,
+       46.7598
+      ],
+      [
+       17.9938,
+       46.6754
+      ],
+      [
+       17.4961,
+       46.5888
+      ],
+      [
+       17.0,
+       46.5
+      ],
+      [
+       16.5411,
+       46.4151
+      ],
+      [
+       16.0836,
+       46.3283
+      ],
+      [
+       15.6275,
+       46.2397
+      ],
+      [
+       15.173,
+       46.1494
+      ],
+      [
+       14.7199,
+       46.0572
+      ],
+      [
+       14.2684,
+       45.9632
+      ],
+      [
+       13.8184,
+       45.8675
+      ],
+      [
+       13.37,
+       45.77
+      ]
+     ]
+    },
+    "aquileia": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "venice-lagoon": {
+     "active": true,
+     "state": "founded",
+     "area": [
+      [
+       12.4995,
+       45.2336
+      ],
+      [
+       12.4537,
+       45.1888
+      ],
+      [
+       12.3763,
+       45.18
+      ],
+      [
+       12.0578,
+       45.2345
+      ],
+      [
+       12.0134,
+       45.2618
+      ],
+      [
+       11.9977,
+       45.3018
+      ],
+      [
+       12.0162,
+       45.3413
+      ],
+      [
+       12.1272,
+       45.4506
+      ],
+      [
+       12.4404,
+       45.6086
+      ],
+      [
+       12.4987,
+       45.6219
+      ],
+      [
+       12.5733,
+       45.6004
+      ],
+      [
+       12.6027,
+       45.5479
+      ]
+     ]
+    },
+    "ravenna": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "mincio-452",
+   "title": "Leo at the Mincio, 452",
+   "time": "452",
+   "narrative": "The Huns reached the Po plain and halted there; disease and hunger may have struck the camp. Valentinian sent envoys, the officials Gennadius Avienus and Trigetius together with Pope Leo I, to meet Attila at the Mincio near Mantua. Attila promised to leave Italy and negotiate. Prosper credits Leo; Priscus adds Attila's dread of Alaric's fate after taking Rome. Supplies were short, and an Eastern force under another Aetius had crossed the Danube and beaten the Huns left at home. He never went south of the Po.",
+   "positions": {
+    "huns": {
+     "at": [
+      10.79,
+      45.157
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "march",
+     "path": [
+      [
+       13.37,
+       45.77
+      ],
+      [
+       10.986,
+       45.442
+      ],
+      [
+       10.79,
+       45.157
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 452,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     11.0,
+     45.2
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "show": true
+    },
+    {
+     "name": "Western Roman Empire",
+     "wikidata": "Q42834",
+     "show": true
+    },
+    {
+     "name": "Valentinian III",
+     "wikidata": "Q170026",
+     "role": "sent the embassy"
+    },
+    {
+     "name": "Ravenna",
+     "wikidata": "Q13364",
+     "role": "court of the emperor"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       20.0,
+       47.0
+      ],
+      [
+       19.5631,
+       47.1179
+      ],
+      [
+       19.1244,
+       47.2342
+      ],
+      [
+       18.6837,
+       47.3487
+      ],
+      [
+       18.2411,
+       47.4616
+      ],
+      [
+       17.7966,
+       47.5728
+      ],
+      [
+       17.3502,
+       47.6822
+      ],
+      [
+       16.902,
+       47.7899
+      ],
+      [
+       16.4519,
+       47.8958
+      ],
+      [
+       16.0,
+       48.0
+      ],
+      [
+       15.507,
+       48.1075
+      ],
+      [
+       15.0119,
+       48.2129
+      ],
+      [
+       14.5148,
+       48.3162
+      ],
+      [
+       14.0157,
+       48.4173
+      ],
+      [
+       13.5147,
+       48.5163
+      ],
+      [
+       13.0117,
+       48.6131
+      ],
+      [
+       12.5068,
+       48.7076
+      ],
+      [
+       12.0,
+       48.8
+      ],
+      [
+       11.4671,
+       48.7817
+      ],
+      [
+       10.9345,
+       48.7609
+      ],
+      [
+       10.4025,
+       48.7377
+      ],
+      [
+       9.871,
+       48.712
+      ],
+      [
+       9.34,
+       48.6839
+      ],
+      [
+       8.8096,
+       48.6534
+      ],
+      [
+       8.28,
+       48.6204
+      ],
+      [
+       7.751,
+       48.585
+      ],
+      [
+       7.9014,
+       48.8466
+      ],
+      [
+       8.0533,
+       49.1079
+      ],
+      [
+       8.2068,
+       49.3691
+      ],
+      [
+       8.362,
+       49.63
+      ],
+      [
+       8.3182,
+       49.815
+      ],
+      [
+       8.274,
+       50.0
+      ],
+      [
+       7.7289,
+       49.9225
+      ],
+      [
+       7.1855,
+       49.8425
+      ],
+      [
+       6.644,
+       49.76
+      ],
+      [
+       6.4085,
+       49.4402
+      ],
+      [
+       6.176,
+       49.12
+      ],
+      [
+       5.6411,
+       49.1582
+      ],
+      [
+       5.1055,
+       49.194
+      ],
+      [
+       4.5691,
+       49.2272
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       3.6702,
+       49.0349
+      ],
+      [
+       3.3116,
+       48.8107
+      ],
+      [
+       2.9563,
+       48.5854
+      ],
+      [
+       2.6041,
+       48.359
+      ],
+      [
+       2.255,
+       48.1315
+      ],
+      [
+       1.909,
+       47.903
+      ],
+      [
+       2.3395,
+       47.985
+      ],
+      [
+       2.7714,
+       48.0655
+      ],
+      [
+       3.2046,
+       48.1443
+      ],
+      [
+       3.6392,
+       48.2215
+      ],
+      [
+       4.075,
+       48.297
+      ],
+      [
+       4.2154,
+       48.5315
+      ],
+      [
+       4.357,
+       48.7658
+      ],
+      [
+       4.5,
+       49.0
+      ],
+      [
+       4.9975,
+       49.0643
+      ],
+      [
+       5.4963,
+       49.1265
+      ],
+      [
+       5.9964,
+       49.1865
+      ],
+      [
+       6.4976,
+       49.2443
+      ],
+      [
+       7.0,
+       49.3
+      ],
+      [
+       7.5025,
+       49.2701
+      ],
+      [
+       8.0044,
+       49.238
+      ],
+      [
+       8.5056,
+       49.2037
+      ],
+      [
+       9.0061,
+       49.1673
+      ],
+      [
+       9.5058,
+       49.1287
+      ],
+      [
+       10.0047,
+       49.0879
+      ],
+      [
+       10.5028,
+       49.045
+      ],
+      [
+       11.0,
+       49.0
+      ],
+      [
+       11.5177,
+       48.9077
+      ],
+      [
+       12.0335,
+       48.8132
+      ],
+      [
+       12.5474,
+       48.7163
+      ],
+      [
+       13.0592,
+       48.6172
+      ],
+      [
+       13.569,
+       48.5158
+      ],
+      [
+       14.0768,
+       48.4121
+      ],
+      [
+       14.5825,
+       48.3063
+      ],
+      [
+       15.086,
+       48.1982
+      ],
+      [
+       15.5874,
+       48.0879
+      ],
+      [
+       16.0867,
+       47.9755
+      ],
+      [
+       16.5837,
+       47.8609
+      ],
+      [
+       17.0786,
+       47.7442
+      ],
+      [
+       17.5712,
+       47.6253
+      ],
+      [
+       18.0615,
+       47.5044
+      ],
+      [
+       18.5496,
+       47.3814
+      ],
+      [
+       19.0354,
+       47.2563
+      ],
+      [
+       19.5188,
+       47.1292
+      ],
+      [
+       20.0,
+       47.0
+      ],
+      [
+       19.4962,
+       46.9221
+      ],
+      [
+       18.9939,
+       46.8421
+      ],
+      [
+       18.493,
+       46.7598
+      ],
+      [
+       17.9938,
+       46.6754
+      ],
+      [
+       17.4961,
+       46.5888
+      ],
+      [
+       17.0,
+       46.5
+      ],
+      [
+       16.5411,
+       46.4151
+      ],
+      [
+       16.0836,
+       46.3283
+      ],
+      [
+       15.6275,
+       46.2397
+      ],
+      [
+       15.173,
+       46.1494
+      ],
+      [
+       14.7199,
+       46.0572
+      ],
+      [
+       14.2684,
+       45.9632
+      ],
+      [
+       13.8184,
+       45.8675
+      ],
+      [
+       13.37,
+       45.77
+      ],
+      [
+       12.891,
+       45.7084
+      ],
+      [
+       12.4131,
+       45.6448
+      ],
+      [
+       11.9362,
+       45.5791
+      ],
+      [
+       11.4605,
+       45.5116
+      ],
+      [
+       10.986,
+       45.442
+      ],
+      [
+       10.79,
+       45.157
+      ]
+     ]
+    },
+    "mincio": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "death-453",
+   "title": "Death at the wedding feast, 453",
+   "time": "Early 453",
+   "narrative": "Attila led his army out of Italy to his palace beyond the Danube and planned a new blow at Constantinople to recover the tribute Marcian had cut off. In the early months of 453 he died at the feast for his marriage to Ildico. Priscus, through Jordanes, says he died of an effusion of blood without any wound; a nosebleed or burst veins in the gullet have been suggested. Marcellinus Comes, writing decades later, said his wife stabbed him; most reject this as hearsay. He was buried in secret, in coffins bound with gold, silver and iron.",
+   "positions": {
+    "huns": {
+     "at": [
+      20.0,
+      47.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "huns",
+     "type": "march",
+     "path": [
+      [
+       10.79,
+       45.157
+      ],
+      [
+       10.986,
+       45.442
+      ],
+      [
+       13.37,
+       45.77
+      ],
+      [
+       17.5,
+       46.5
+      ],
+      [
+       20.0,
+       47.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 453,
+    "month": 1,
+    "end": {
+     "year": 453,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     18.0,
+     46.5
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Attila",
+     "wikidata": "Q36724",
+     "role": "died"
+    },
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       20.0,
+       47.0
+      ],
+      [
+       19.5631,
+       47.1179
+      ],
+      [
+       19.1244,
+       47.2342
+      ],
+      [
+       18.6837,
+       47.3487
+      ],
+      [
+       18.2411,
+       47.4616
+      ],
+      [
+       17.7966,
+       47.5728
+      ],
+      [
+       17.3502,
+       47.6822
+      ],
+      [
+       16.902,
+       47.7899
+      ],
+      [
+       16.4519,
+       47.8958
+      ],
+      [
+       16.0,
+       48.0
+      ],
+      [
+       15.507,
+       48.1075
+      ],
+      [
+       15.0119,
+       48.2129
+      ],
+      [
+       14.5148,
+       48.3162
+      ],
+      [
+       14.0157,
+       48.4173
+      ],
+      [
+       13.5147,
+       48.5163
+      ],
+      [
+       13.0117,
+       48.6131
+      ],
+      [
+       12.5068,
+       48.7076
+      ],
+      [
+       12.0,
+       48.8
+      ],
+      [
+       11.4671,
+       48.7817
+      ],
+      [
+       10.9345,
+       48.7609
+      ],
+      [
+       10.4025,
+       48.7377
+      ],
+      [
+       9.871,
+       48.712
+      ],
+      [
+       9.34,
+       48.6839
+      ],
+      [
+       8.8096,
+       48.6534
+      ],
+      [
+       8.28,
+       48.6204
+      ],
+      [
+       7.751,
+       48.585
+      ],
+      [
+       7.9014,
+       48.8466
+      ],
+      [
+       8.0533,
+       49.1079
+      ],
+      [
+       8.2068,
+       49.3691
+      ],
+      [
+       8.362,
+       49.63
+      ],
+      [
+       8.3182,
+       49.815
+      ],
+      [
+       8.274,
+       50.0
+      ],
+      [
+       7.7289,
+       49.9225
+      ],
+      [
+       7.1855,
+       49.8425
+      ],
+      [
+       6.644,
+       49.76
+      ],
+      [
+       6.4085,
+       49.4402
+      ],
+      [
+       6.176,
+       49.12
+      ],
+      [
+       5.6411,
+       49.1582
+      ],
+      [
+       5.1055,
+       49.194
+      ],
+      [
+       4.5691,
+       49.2272
+      ],
+      [
+       4.032,
+       49.258
+      ],
+      [
+       3.6702,
+       49.0349
+      ],
+      [
+       3.3116,
+       48.8107
+      ],
+      [
+       2.9563,
+       48.5854
+      ],
+      [
+       2.6041,
+       48.359
+      ],
+      [
+       2.255,
+       48.1315
+      ],
+      [
+       1.909,
+       47.903
+      ],
+      [
+       2.3395,
+       47.985
+      ],
+      [
+       2.7714,
+       48.0655
+      ],
+      [
+       3.2046,
+       48.1443
+      ],
+      [
+       3.6392,
+       48.2215
+      ],
+      [
+       4.075,
+       48.297
+      ],
+      [
+       4.2154,
+       48.5315
+      ],
+      [
+       4.357,
+       48.7658
+      ],
+      [
+       4.5,
+       49.0
+      ],
+      [
+       4.9975,
+       49.0643
+      ],
+      [
+       5.4963,
+       49.1265
+      ],
+      [
+       5.9964,
+       49.1865
+      ],
+      [
+       6.4976,
+       49.2443
+      ],
+      [
+       7.0,
+       49.3
+      ],
+      [
+       7.5025,
+       49.2701
+      ],
+      [
+       8.0044,
+       49.238
+      ],
+      [
+       8.5056,
+       49.2037
+      ],
+      [
+       9.0061,
+       49.1673
+      ],
+      [
+       9.5058,
+       49.1287
+      ],
+      [
+       10.0047,
+       49.0879
+      ],
+      [
+       10.5028,
+       49.045
+      ],
+      [
+       11.0,
+       49.0
+      ],
+      [
+       11.5177,
+       48.9077
+      ],
+      [
+       12.0335,
+       48.8132
+      ],
+      [
+       12.5474,
+       48.7163
+      ],
+      [
+       13.0592,
+       48.6172
+      ],
+      [
+       13.569,
+       48.5158
+      ],
+      [
+       14.0768,
+       48.4121
+      ],
+      [
+       14.5825,
+       48.3063
+      ],
+      [
+       15.086,
+       48.1982
+      ],
+      [
+       15.5874,
+       48.0879
+      ],
+      [
+       16.0867,
+       47.9755
+      ],
+      [
+       16.5837,
+       47.8609
+      ],
+      [
+       17.0786,
+       47.7442
+      ],
+      [
+       17.5712,
+       47.6253
+      ],
+      [
+       18.0615,
+       47.5044
+      ],
+      [
+       18.5496,
+       47.3814
+      ],
+      [
+       19.0354,
+       47.2563
+      ],
+      [
+       19.5188,
+       47.1292
+      ],
+      [
+       20.0,
+       47.0
+      ],
+      [
+       19.4962,
+       46.9221
+      ],
+      [
+       18.9939,
+       46.8421
+      ],
+      [
+       18.493,
+       46.7598
+      ],
+      [
+       17.9938,
+       46.6754
+      ],
+      [
+       17.4961,
+       46.5888
+      ],
+      [
+       17.0,
+       46.5
+      ],
+      [
+       16.5411,
+       46.4151
+      ],
+      [
+       16.0836,
+       46.3283
+      ],
+      [
+       15.6275,
+       46.2397
+      ],
+      [
+       15.173,
+       46.1494
+      ],
+      [
+       14.7199,
+       46.0572
+      ],
+      [
+       14.2684,
+       45.9632
+      ],
+      [
+       13.8184,
+       45.8675
+      ],
+      [
+       13.37,
+       45.77
+      ],
+      [
+       12.891,
+       45.7084
+      ],
+      [
+       12.4131,
+       45.6448
+      ],
+      [
+       11.9362,
+       45.5791
+      ],
+      [
+       11.4605,
+       45.5116
+      ],
+      [
+       10.986,
+       45.442
+      ],
+      [
+       10.79,
+       45.157
+      ],
+      [
+       10.986,
+       45.442
+      ],
+      [
+       11.4605,
+       45.5116
+      ],
+      [
+       11.9362,
+       45.5791
+      ],
+      [
+       12.4131,
+       45.6448
+      ],
+      [
+       12.891,
+       45.7084
+      ],
+      [
+       13.37,
+       45.77
+      ],
+      [
+       13.8234,
+       45.8584
+      ],
+      [
+       14.2782,
+       45.945
+      ],
+      [
+       14.7344,
+       46.0298
+      ],
+      [
+       15.192,
+       46.1128
+      ],
+      [
+       15.651,
+       46.1939
+      ],
+      [
+       16.1113,
+       46.2732
+      ],
+      [
+       16.5729,
+       46.3507
+      ],
+      [
+       17.0358,
+       46.4263
+      ],
+      [
+       17.5,
+       46.5
+      ],
+      [
+       17.9963,
+       46.6043
+      ],
+      [
+       18.4944,
+       46.7065
+      ],
+      [
+       18.9944,
+       46.8065
+      ],
+      [
+       19.4963,
+       46.9044
+      ],
+      [
+       20.0,
+       47.0
+      ]
+     ]
+    },
+    "death": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "aftermath-454",
+   "title": "The empire breaks up",
+   "time": "454",
+   "narrative": "Without Attila, the Hunnic empire fell apart within a short time. His sons quarrelled over dividing the subject peoples among them, and Ardaric of the Gepids, once Attila's close adviser, led a Germanic alliance in revolt. The Huns lost to it at Nedao in Pannonia in 454, where Attila's eldest son Ellac was killed. Another son, Dengizich, crossed the Danube in 468 and was beaten at Bassianae; he was killed the next year, and Hun dominion ended. Attila lived on as a figure of Germanic heroic legend.",
+   "date": {
+    "year": 454
+   },
+   "camera": {
+    "center": [
+     19.0,
+     45.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Nedao",
+     "wikidata": "Q841211",
+     "role": "Gepid revolt"
+    },
+    {
+     "name": "Huns",
+     "wikidata": "Q45813",
+     "role": "empire collapsed",
+     "show": true
+    },
+    {
+     "name": "Gepids",
+     "wikidata": "Q201706",
+     "role": "led the revolt"
+    }
+   ],
+   "features": {
+    "nedao": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  }
+ ]
+}

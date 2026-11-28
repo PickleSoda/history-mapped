@@ -1,0 +1,1876 @@
+{
+ "schema": 3,
+ "slug": "battle-of-okinawa",
+ "kind": "campaign",
+ "entity": {
+  "name": "Battle of Okinawa",
+  "wikidata": "Q192660"
+ },
+ "title": "The Battle of Okinawa, April-June 1945",
+ "date_label": "March-June 1945",
+ "year": 1945,
+ "period": {
+  "start": {
+   "year": 1945,
+   "month": 3
+  },
+  "end": {
+   "year": 1945,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   127.8,
+   26.4
+  ],
+  "zoom": 8.4
+ },
+ "intro": "Okinawa was the bloodiest battle of the Pacific War, and its opening landing the largest amphibious assault of the theatre. In the spring of 1945 the\n        United States wanted the island as an airbase and staging area for the invasion of Japan, about 550 km to the north. Tenth Army,\n        a joint Army and Marine force of more than 182,000, landed on the west coast on 1 April, backed by a vast fleet. General\n        Ushijima's 32nd Army, with Okinawan conscripts, chose to fight underground in the south, while the Japanese navy and air forces\n        threw kamikaze aircraft and the battleship Yamato at the fleet. The land fight lasted 82 days and killed tens of thousands of\n        civilians.",
+ "outcome": "Allied victory on 22 June 1945: Okinawa became the base for the planned invasion of Japan, at the cost of about 12,500 American and some 94,000 to 110,000 Japanese military dead.",
+ "uncertainty": "All unit paths, the Yamato track, the kamikaze raid line from Kyushu, the Sakishima station of the British carriers and the front and zone hulls are schematic reconstructions; Kakazu Ridge, Conical Hill, Sugar Loaf Hill and the Yamato sinking point use the coordinates given in the Wikipedia articles. Casualty figures vary: Japanese military dead from 94,136 to a US military estimate of 110,071 that includes Okinawan conscripts, and civilian dead from about 42,000 (Tenth Army) to over 100,000 (Okinawa Prefecture); local authorities count at least 149,425 Okinawans killed, dead by coerced suicide or missing. The article dates the end of the last Japanese resistance to 21 June and the flag-raising marking the end of organised resistance to 22 June, and gives no date for the deaths of Ushijima and Cho.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Ground held by Tenth Army (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Japanese defensive line (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Yamato's sortie (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Okinawa - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Okinawa",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Ten-Go - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Ten-Go",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "us",
+   "name": "United States and Allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   }
+  },
+  {
+   "id": "jp",
+   "name": "Japan",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Empire of Japan",
+    "wikidata": "Q188712"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "usfleet",
+   "side": "us",
+   "kind": "fleet",
+   "label": "US amphibious fleet"
+  },
+  {
+   "id": "tf58",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Task Force 58 carriers"
+  },
+  {
+   "id": "bpf",
+   "side": "us",
+   "kind": "fleet",
+   "label": "British Pacific Fleet"
+  },
+  {
+   "id": "tenth",
+   "side": "us",
+   "kind": "army",
+   "label": "Tenth Army"
+  },
+  {
+   "id": "m6",
+   "side": "us",
+   "kind": "army",
+   "label": "6th Marine Division"
+  },
+  {
+   "id": "j32",
+   "side": "jp",
+   "kind": "army",
+   "label": "32nd Army"
+  },
+  {
+   "id": "jnav",
+   "side": "jp",
+   "kind": "army",
+   "label": "Naval garrison, Oroku"
+  },
+  {
+   "id": "jair",
+   "side": "jp",
+   "kind": "group",
+   "label": "Kamikaze raid from Kyushu"
+  },
+  {
+   "id": "yamato",
+   "side": "jp",
+   "kind": "fleet",
+   "label": "Yamato task force"
+  }
+ ],
+ "features": [
+  {
+   "id": "kerama",
+   "kind": "site",
+   "label": "Kerama Islands",
+   "at": [
+    127.37,
+    26.23
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kerama Islands"
+   }
+  },
+  {
+   "id": "kadena",
+   "kind": "site",
+   "label": "Kadena airfield",
+   "at": [
+    127.774,
+    26.349
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kadena"
+   }
+  },
+  {
+   "id": "hedo",
+   "kind": "site",
+   "label": "Hedo Point",
+   "at": [
+    128.264,
+    26.873
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hedo Point"
+   }
+  },
+  {
+   "id": "ieshima",
+   "kind": "site",
+   "label": "Ie Shima",
+   "at": [
+    127.79,
+    26.722
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ie Shima"
+   }
+  },
+  {
+   "id": "naha",
+   "kind": "city",
+   "label": "Naha",
+   "at": [
+    127.679,
+    26.212
+   ],
+   "active": false,
+   "entity": {
+    "name": "Naha"
+   }
+  },
+  {
+   "id": "shuri",
+   "kind": "site",
+   "label": "Shuri Castle",
+   "at": [
+    127.719,
+    26.217
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shuri Castle"
+   }
+  },
+  {
+   "id": "itoman",
+   "kind": "town",
+   "label": "Itoman",
+   "at": [
+    127.666,
+    26.123
+   ],
+   "active": false,
+   "entity": {
+    "name": "Itoman"
+   }
+  },
+  {
+   "id": "mabuni",
+   "kind": "site",
+   "label": "Mabuni",
+   "at": [
+    127.721,
+    26.097
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mabuni"
+   }
+  },
+  {
+   "id": "kakazu",
+   "kind": "site",
+   "label": "Kakazu Ridge",
+   "at": [
+    127.737,
+    26.259
+   ],
+   "entity": {
+    "name": "Kakazu Ridge"
+   },
+   "active": false
+  },
+  {
+   "id": "sugar",
+   "kind": "site",
+   "label": "Sugar Loaf Hill",
+   "at": [
+    127.696,
+    26.222
+   ],
+   "entity": {
+    "name": "Sugar Loaf Hill"
+   },
+   "active": false
+  },
+  {
+   "id": "conical",
+   "kind": "site",
+   "label": "Conical Hill",
+   "at": [
+    127.75,
+    26.21
+   ],
+   "entity": {
+    "name": "Conical Hill"
+   },
+   "active": false
+  },
+  {
+   "id": "oroku",
+   "kind": "site",
+   "label": "Oroku naval base",
+   "at": [
+    127.655,
+    26.19
+   ],
+   "entity": {
+    "name": "Oroku naval base"
+   },
+   "active": false
+  },
+  {
+   "id": "yamatoroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Yamato's sortie, 6-7 April",
+   "line": [
+    [
+     131.8,
+     34.0
+    ],
+    [
+     131.95,
+     33.32
+    ],
+    [
+     132.25,
+     32.95
+    ],
+    [
+     131.8,
+     32.2
+    ],
+    [
+     131.55,
+     31.35
+    ],
+    [
+     131.1,
+     30.95
+    ],
+    [
+     130.8,
+     30.88
+    ],
+    [
+     130.0,
+     30.62
+    ],
+    [
+     129.0322,
+     30.4971
+    ],
+    [
+     128.067,
+     30.367
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "uszone",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Ground held by Tenth Army",
+   "area": [
+    [
+     127.7992,
+     26.2825
+    ],
+    [
+     127.7876,
+     26.2639
+    ],
+    [
+     127.7663,
+     26.2545
+    ],
+    [
+     127.7428,
+     26.2575
+    ],
+    [
+     127.722,
+     26.2785
+    ],
+    [
+     127.7049,
+     26.3986
+    ],
+    [
+     127.7133,
+     26.4181
+    ],
+    [
+     127.7325,
+     26.4302
+    ],
+    [
+     127.756,
+     26.4306
+    ],
+    [
+     127.7757,
+     26.4192
+    ],
+    [
+     127.812,
+     26.3605
+    ],
+    [
+     127.8133,
+     26.3415
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "shuriline",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Shuri defensive line",
+   "area": [
+    [
+     127.8194,
+     26.2045
+    ],
+    [
+     127.817,
+     26.1905
+    ],
+    [
+     127.8114,
+     26.1852
+    ],
+    [
+     127.8,
+     26.182
+    ],
+    [
+     127.6561,
+     26.1823
+    ],
+    [
+     127.646,
+     26.1871
+    ],
+    [
+     127.64,
+     26.1996
+    ],
+    [
+     127.6731,
+     26.2797
+    ],
+    [
+     127.6822,
+     26.2866
+    ],
+    [
+     127.69,
+     26.288
+    ],
+    [
+     127.78,
+     26.288
+    ],
+    [
+     127.7908,
+     26.2852
+    ],
+    [
+     127.7994,
+     26.2745
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "jp"
+  },
+  {
+   "id": "pocket",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Last Japanese pocket",
+   "area": [
+    [
+     127.777,
+     26.1082
+    ],
+    [
+     127.7305,
+     26.0714
+    ],
+    [
+     127.7126,
+     26.0711
+    ],
+    [
+     127.6472,
+     26.102
+    ],
+    [
+     127.6362,
+     26.1197
+    ],
+    [
+     127.642,
+     26.1393
+    ],
+    [
+     127.6506,
+     26.1462
+    ],
+    [
+     127.6672,
+     26.15
+    ],
+    [
+     127.7512,
+     26.147
+    ],
+    [
+     127.7678,
+     26.1417
+    ],
+    [
+     127.7797,
+     26.1239
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "jp"
+  }
+ ],
+ "steps": [
+  {
+   "id": "kerama",
+   "title": "The Kerama Islands",
+   "time": "26-31 March 1945",
+   "narrative": "The campaign opens a week before the main landing. On 26 March the 77th Infantry Division went ashore on the Kerama Islands, a group of small islands about 24 km west of Okinawa, and secured them over the next five days, giving the fleet a protected anchorage and removing the threat from suicide boats. Behind the fleet stood Tenth Army, a joint Army and Marine force of more than 182,000 men under Lieutenant General Buckner, with Raymond Spruance's Fifth Fleet providing the ships. The aim was to turn Okinawa into an airbase and staging point for the invasion of Japan, some 550 km further north.",
+   "positions": {
+    "usfleet": {
+     "at": [
+      127.22,
+      26.2
+     ]
+    },
+    "j32": {
+     "at": [
+      127.719,
+      26.217
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      127.2,
+      26.05
+     ],
+     "text": "Kerama Islands taken 26 March",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 3,
+    "end": {
+     "year": 1945,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     127.7,
+     26.4
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Tenth Army",
+     "wikidata": "Q1775742",
+     "role": "US ground force"
+    },
+    {
+     "name": "United States Fifth Fleet",
+     "wikidata": "Q537291",
+     "role": "naval force"
+    }
+   ],
+   "features": {
+    "kerama": {
+     "active": true
+    },
+    "naha": {
+     "active": true
+    },
+    "shuri": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "landing",
+   "title": "Landing at Hagushi",
+   "time": "1 April 1945",
+   "narrative": "The largest amphibious assault of the Pacific war came ashore on the Hagushi beaches of the west coast, with the Army's XXIV Corps and the Marines' III Amphibious Corps landing side by side. Opposition was weak: the Japanese 32nd Army under General Ushijima planned to make its main resistance in the south, so Tenth Army swept across the south-central part of the island with relative ease and took Kadena and Yomitan airfields within hours. Off the Minatoga beaches in the south-east the 2nd Marine Division made a feint to deceive the Japanese and delay the movement of their reserves.",
+   "positions": {
+    "usfleet": {
+     "at": [
+      127.6,
+      26.37
+     ]
+    },
+    "tenth": {
+     "at": [
+      127.745,
+      26.37
+     ]
+    },
+    "tf58": {
+     "at": [
+      129.0,
+      26.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "usfleet",
+     "type": "sail",
+     "path": [
+      [
+       127.22,
+       26.2
+      ],
+      [
+       127.6,
+       26.37
+      ]
+     ]
+    },
+    {
+     "unit": "tenth",
+     "type": "landing",
+     "path": [
+      [
+       127.6,
+       26.37
+      ],
+      [
+       127.745,
+       26.37
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      127.95,
+      26.1
+     ],
+     "text": "2nd Marine Division feint at Minatoga",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "end": {
+     "year": 1945,
+     "month": 4
+    }
+   },
+   "entities": [
+    {
+     "name": "Thirty-Second Army",
+     "wikidata": "Q6143392",
+     "role": "Japanese garrison"
+    },
+    {
+     "name": "Mitsuru Ushijima",
+     "wikidata": "Q1050388",
+     "role": "Japanese commander"
+    },
+    {
+     "name": "Simon Bolivar Buckner",
+     "wikidata": "Q704763",
+     "role": "Tenth Army commander"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    }
+   ],
+   "features": {
+    "kadena": {
+     "active": true
+    },
+    "uszone": {
+     "active": true,
+     "area": [
+      [
+       127.7992,
+       26.2825
+      ],
+      [
+       127.7876,
+       26.2639
+      ],
+      [
+       127.7663,
+       26.2545
+      ],
+      [
+       127.7428,
+       26.2575
+      ],
+      [
+       127.722,
+       26.2785
+      ],
+      [
+       127.7049,
+       26.3986
+      ],
+      [
+       127.7133,
+       26.4181
+      ],
+      [
+       127.7325,
+       26.4302
+      ],
+      [
+       127.756,
+       26.4306
+      ],
+      [
+       127.7757,
+       26.4192
+      ],
+      [
+       127.812,
+       26.3605
+      ],
+      [
+       127.8133,
+       26.3415
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kamikaze",
+   "title": "Kikusui and the picket line",
+   "time": "6 April-22 June 1945",
+   "narrative": "Japanese air opposition was light until 6 April, when about 400 aircraft flew from Kyushu in the first of a series of mass raids the Japanese called Kikusui. Between 6 April and 22 June they flew 1,465 kamikaze aircraft in large raids, plus several hundred single sorties. Radar picket destroyers stationed around the island took the brunt of it. Task Force 58 held its carriers east of Okinawa, while the British Pacific Fleet worked against the Sakishima airfields to the south-west. No major Allied warship was lost, though several fleet carriers were badly damaged.",
+   "positions": {
+    "jair": {
+     "at": [
+      128.6,
+      26.8
+     ]
+    },
+    "bpf": {
+     "at": [
+      124.4,
+      24.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jair",
+     "type": "attack",
+     "path": [
+      [
+       130.8,
+       31.4
+      ],
+      [
+       129.7,
+       29.4
+      ],
+      [
+       128.6,
+       26.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      129.2,
+      27.3
+     ],
+     "text": "20 ships sunk and 157 damaged by 30 April",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "end": {
+     "year": 1945,
+     "month": 6
+    }
+   },
+   "entities": [
+    {
+     "name": "Combined Fleet",
+     "wikidata": "Q697037",
+     "role": "Japanese naval forces"
+    },
+    {
+     "name": "British Pacific Fleet",
+     "wikidata": "Q2417872",
+     "role": "Task Force 57"
+    }
+   ]
+  },
+  {
+   "id": "yamato",
+   "title": "Yamato's last sortie",
+   "time": "7 April 1945",
+   "narrative": "On 6 April the battleship Yamato, the light cruiser Yahagi and eight destroyers departed Tokuyama on a one-way mission: to fight their way to Okinawa, beach themselves and fight as shore batteries until destroyed. Shadowed by American submarines and flying boats, they were attacked the next day south-west of Kyushu by aircraft from the carriers of Task Force 58. Yamato blew up and sank less than two hours after the first wave arrived, and five other ships were sunk or scuttled, for the loss of ten American aircraft. Ten-Go was the last major Japanese naval operation of the war, and the surviving warships saw little more combat.",
+   "positions": {
+    "jair": {
+     "state": "hidden"
+    },
+    "bpf": {
+     "state": "hidden"
+    },
+    "yamato": {
+     "at": [
+      128.067,
+      30.367
+     ],
+     "state": "sunk"
+    }
+   },
+   "moves": [
+    {
+     "unit": "yamato",
+     "type": "sail",
+     "path": [
+      [
+       131.8,
+       34.0
+      ],
+      [
+       131.95,
+       33.32
+      ],
+      [
+       132.25,
+       32.95
+      ],
+      [
+       131.8,
+       32.2
+      ],
+      [
+       131.55,
+       31.35
+      ],
+      [
+       131.1,
+       30.95
+      ],
+      [
+       130.8,
+       30.88
+      ],
+      [
+       130.0,
+       30.62
+      ],
+      [
+       128.067,
+       30.367
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      127.441607,
+      30.546864
+     ],
+     "text": "Yamato sunk 7 April",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "end": {
+     "year": 1945,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     129.5,
+     29.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Combined Fleet",
+     "wikidata": "Q697037",
+     "role": "Yamato's parent fleet"
+    }
+   ]
+  },
+  {
+   "id": "north",
+   "title": "Clearing the north",
+   "time": "7-21 April 1945",
+   "narrative": "In light of the weak opposition, General Buckner moved at once to the next phase of his plan, the seizure of the north, and sent the 6th Marine Division up the Ishikawa isthmus. By 7 April it had sealed off the Motobu peninsula, and on 13 April a Marine battalion reached Hedo Point at the island's tip. Colonel Udo's northern force was cornered on Motobu and held Mount Yaedake until 18 April. The 77th Infantry Division assaulted Ie Shima, off Motobu, on 16 April; it was secured on 21 April and became another airbase. Ground combat in the north was not quite over: on 24 May Japanese commandos flew in on a suicide raid against Yomitan airfield.",
+   "positions": {
+    "yamato": {
+     "state": "hidden"
+    },
+    "tf58": {
+     "state": "hidden"
+    },
+    "m6": {
+     "at": [
+      128.264,
+      26.873
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "m6",
+     "type": "advance",
+     "path": [
+      [
+       127.74,
+       26.4
+      ],
+      [
+       127.85,
+       26.5
+      ],
+      [
+       128.0,
+       26.7
+      ],
+      [
+       128.264,
+       26.873
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      127.928,
+      26.636
+     ],
+     "text": "Mount Yaedake cleared 18 April",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "end": {
+     "year": 1945,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     127.95,
+     26.6
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "6th Marine Division",
+     "wikidata": "Q194578",
+     "role": "northern drive"
+    },
+    {
+     "name": "77th Infantry Division",
+     "wikidata": "Q2052362",
+     "role": "took Ie Shima"
+    }
+   ],
+   "features": {
+    "hedo": {
+     "active": true
+    },
+    "ieshima": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "uszone": {
+     "area": [
+      [
+       127.7838,
+       26.2735
+      ],
+      [
+       127.7696,
+       26.2644
+      ],
+      [
+       127.7579,
+       26.2631
+      ],
+      [
+       127.7416,
+       26.2687
+      ],
+      [
+       127.7339,
+       26.2766
+      ],
+      [
+       127.7151,
+       26.3926
+      ],
+      [
+       127.7164,
+       26.4046
+      ],
+      [
+       127.9042,
+       26.6811
+      ],
+      [
+       128.2468,
+       26.8952
+      ],
+      [
+       128.2641,
+       26.9
+      ],
+      [
+       128.2814,
+       26.8951
+      ],
+      [
+       128.2939,
+       26.877
+      ],
+      [
+       128.2879,
+       26.8565
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kakazu",
+   "title": "The Shuri line holds",
+   "time": "8-19 April 1945",
+   "narrative": "Moving south, the Army divisions cleared outposts such as Cactus Ridge and the Pinnacle by 8 April, then met Kakazu Ridge, two hills joined by a saddle in the outer defences of the Shuri line. Japanese troops waited out bombardments in caves and on reverse slopes, then emerged to meet the infantry. Ushijima attacked across the whole front on the nights of 12 and 13 April and again on 14 April, and was repulsed each time. The offensive launched on 19 April behind 324 guns, the largest barrage of the Pacific war, still failed to break through, and the tank force sent around Kakazu lost 22 vehicles.",
+   "positions": {
+    "m6": {
+     "state": "hidden"
+    },
+    "tenth": {
+     "at": [
+      127.73,
+      26.29
+     ]
+    },
+    "j32": {
+     "at": [
+      127.71,
+      26.235
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tenth",
+     "type": "attack",
+     "path": [
+      [
+       127.745,
+       26.37
+      ],
+      [
+       127.73,
+       26.29
+      ]
+     ]
+    },
+    {
+     "unit": "j32",
+     "type": "attack",
+     "path": [
+      [
+       127.719,
+       26.217
+      ],
+      [
+       127.71,
+       26.235
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 4,
+    "end": {
+     "year": 1945,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     127.72,
+     26.25
+    ],
+    "zoom": 10.4
+   },
+   "entities": [
+    {
+     "name": "Thirty-Second Army",
+     "wikidata": "Q6143392",
+     "role": "defenders of the Shuri line"
+    }
+   ],
+   "features": {
+    "kakazu": {
+     "active": true,
+     "state": "contested"
+    },
+    "shuriline": {
+     "active": true,
+     "area": [
+      [
+       127.8194,
+       26.2045
+      ],
+      [
+       127.817,
+       26.1905
+      ],
+      [
+       127.8114,
+       26.1852
+      ],
+      [
+       127.8,
+       26.182
+      ],
+      [
+       127.6561,
+       26.1823
+      ],
+      [
+       127.646,
+       26.1871
+      ],
+      [
+       127.64,
+       26.1996
+      ],
+      [
+       127.6731,
+       26.2797
+      ],
+      [
+       127.6822,
+       26.2866
+      ],
+      [
+       127.69,
+       26.288
+      ],
+      [
+       127.78,
+       26.288
+      ],
+      [
+       127.7908,
+       26.2852
+      ],
+      [
+       127.7994,
+       26.2745
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "counter",
+   "title": "A counteroffensive fails",
+   "time": "Early May 1945",
+   "narrative": "On 4 May the 32nd Army struck again, this time attempting amphibious landings on the coasts behind the American lines and moving its artillery into the open to support the attack. The guns fired 13,000 rounds, but American counter-battery fire destroyed dozens of them, and the attack failed. By then the 1st Marine Division had relieved the 27th Division and the III Amphibious Corps was taking over the right flank. The British carriers, withdrawn to San Pedro Bay on 23 April, were back in action from 1 May, now bombarding the airfields from the sea as well as from the air.",
+   "positions": {
+    "j32": {
+     "at": [
+      127.72,
+      26.24
+     ]
+    },
+    "tenth": {
+     "at": [
+      127.73,
+      26.28
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j32",
+     "type": "attack",
+     "path": [
+      [
+       127.71,
+       26.235
+      ],
+      [
+       127.72,
+       26.24
+      ]
+     ]
+    },
+    {
+     "unit": "tenth",
+     "type": "advance",
+     "path": [
+      [
+       127.73,
+       26.29
+      ],
+      [
+       127.73,
+       26.28
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 5,
+    "end": {
+     "year": 1945,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     127.75,
+     26.25
+    ],
+    "zoom": 10.0
+   },
+   "entities": [
+    {
+     "name": "1st Marine Division",
+     "wikidata": "Q163669",
+     "role": "relieved the 27th Division"
+    }
+   ]
+  },
+  {
+   "id": "sugarloaf",
+   "title": "Conical Hill and Sugar Loaf",
+   "time": "11-21 May 1945",
+   "narrative": "Buckner launched another attack on 11 May, and ten days of fierce fighting followed. On the 13th soldiers of the 96th Infantry Division and the 763rd Tank Battalion took Conical Hill, the eastern anchor of the main Japanese defences, while on the opposite coast the 1st and 6th Marine Divisions fought for Sugar Loaf Hill. Taking the two positions exposed the Japanese around Shuri on both sides. By the end of May monsoon rains had turned hills and roads into mud, flooded roads hampered the evacuation of the wounded, and the dead lay unburied.",
+   "positions": {
+    "usfleet": {
+     "state": "hidden"
+    },
+    "m6": {
+     "at": [
+      127.7,
+      26.26
+     ]
+    },
+    "tenth": {
+     "at": [
+      127.74,
+      26.23
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "m6",
+     "type": "march",
+     "path": [
+      [
+       127.95,
+       26.6
+      ],
+      [
+       127.8,
+       26.4
+      ],
+      [
+       127.7,
+       26.26
+      ]
+     ]
+    },
+    {
+     "unit": "tenth",
+     "type": "attack",
+     "path": [
+      [
+       127.73,
+       26.28
+      ],
+      [
+       127.74,
+       26.23
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 5,
+    "end": {
+     "year": 1945,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     127.71,
+     26.23
+    ],
+    "zoom": 11.0
+   },
+   "entities": [
+    {
+     "name": "6th Marine Division",
+     "wikidata": "Q194578",
+     "role": "Sugar Loaf Hill"
+    }
+   ],
+   "features": {
+    "kakazu": {
+     "state": "held"
+    },
+    "sugar": {
+     "active": true,
+     "state": "contested"
+    },
+    "conical": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    }
+   }
+  },
+  {
+   "id": "shuri",
+   "title": "Naha and Shuri Castle",
+   "time": "24-31 May 1945",
+   "narrative": "The 6th Marine Division moved cautiously into the largely deserted ruins of Naha between 24 and 27 May. On 29 May Marines occupied Shuri Castle, shelled for three days by the battleship Mississippi, and found it undefended. The 32nd Army had withdrawn to the south, at night, with great skill and aided by the monsoon storms, and moved nearly 30,000 men into its last defence line on the Kiyan peninsula. The fighting there led to the greatest slaughter of the battle, including the deaths of thousands of civilians.",
+   "positions": {
+    "j32": {
+     "at": [
+      127.7,
+      26.12
+     ]
+    },
+    "m6": {
+     "at": [
+      127.679,
+      26.212
+     ]
+    },
+    "tenth": {
+     "at": [
+      127.719,
+      26.217
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j32",
+     "type": "retreat",
+     "path": [
+      [
+       127.72,
+       26.24
+      ],
+      [
+       127.71,
+       26.17
+      ],
+      [
+       127.7,
+       26.12
+      ]
+     ]
+    },
+    {
+     "unit": "m6",
+     "type": "advance",
+     "path": [
+      [
+       127.7,
+       26.26
+      ],
+      [
+       127.679,
+       26.212
+      ]
+     ]
+    },
+    {
+     "unit": "tenth",
+     "type": "advance",
+     "path": [
+      [
+       127.74,
+       26.23
+      ],
+      [
+       127.719,
+       26.217
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 5,
+    "end": {
+     "year": 1945,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     127.7,
+     26.17
+    ],
+    "zoom": 10.8
+   },
+   "entities": [
+    {
+     "name": "Mitsuru Ushijima",
+     "wikidata": "Q1050388",
+     "role": "32nd Army commander"
+    }
+   ],
+   "features": {
+    "naha": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "shuri": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "shuriline": {
+     "active": false
+    },
+    "uszone": {
+     "area": [
+      [
+       127.6832,
+       26.1853
+      ],
+      [
+       127.6603,
+       26.1908
+      ],
+      [
+       127.6502,
+       26.2041
+      ],
+      [
+       127.6491,
+       26.2149
+      ],
+      [
+       127.7163,
+       26.4043
+      ],
+      [
+       127.9042,
+       26.6811
+      ],
+      [
+       128.2468,
+       26.8952
+      ],
+      [
+       128.264,
+       26.9
+      ],
+      [
+       128.2812,
+       26.8952
+      ],
+      [
+       128.2938,
+       26.8774
+      ],
+      [
+       128.2882,
+       26.8569
+      ],
+      [
+       127.7432,
+       26.2009
+      ],
+      [
+       127.7289,
+       26.1915
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "oroku",
+   "title": "The naval base at Oroku",
+   "time": "4-13 June 1945",
+   "narrative": "On 4 June elements of the 6th Marine Division landed from the sea on the Oroku peninsula, south of Naha, where about 4,000 naval troops under Rear Admiral Ota held tunnels beneath the base. The sailors had few trained infantry among them, and the fighting ended on 13 June when Ota and many of his men took their own lives in the headquarters tunnels. Away from the tunnels the rest of the 32nd Army was being pushed back into a smaller pocket in the far south of the island.",
+   "positions": {
+    "jnav": {
+     "at": [
+      127.655,
+      26.19
+     ],
+     "state": "destroyed"
+    },
+    "m6": {
+     "at": [
+      127.66,
+      26.19
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "m6",
+     "type": "landing",
+     "path": [
+      [
+       127.62,
+       26.22
+      ],
+      [
+       127.66,
+       26.19
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 6,
+    "end": {
+     "year": 1945,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     127.68,
+     26.17
+    ],
+    "zoom": 11.2
+   },
+   "entities": [
+    {
+     "name": "Minoru Ota",
+     "wikidata": "Q4664847",
+     "role": "naval commander at Oroku"
+    }
+   ],
+   "features": {
+    "oroku": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    }
+   }
+  },
+  {
+   "id": "mabuni",
+   "title": "The last pocket",
+   "time": "17-22 June 1945",
+   "narrative": "By 17 June the remnants of the 32nd Army had been pushed into a small pocket in the far south, south-east of Itoman. General Buckner was killed by Japanese artillery fire on 18 June, and Roy Geiger briefly took command of Tenth Army. Ushijima and his chief of staff Isamu Cho took their own lives in their headquarters on Hill 89 in the closing hours of the battle. Colonel Yahara, ordered to live because no one else would know the truth of the battle, survived and later wrote a book about it. On 22 June Tenth Army held a flag-raising to mark the end of organised resistance.",
+   "positions": {
+    "jnav": {
+     "state": "hidden"
+    },
+    "j32": {
+     "at": [
+      127.721,
+      26.097
+     ],
+     "state": "destroyed"
+    },
+    "tenth": {
+     "at": [
+      127.7,
+      26.17
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "j32",
+     "type": "retreat",
+     "path": [
+      [
+       127.7,
+       26.12
+      ],
+      [
+       127.721,
+       26.097
+      ]
+     ]
+    },
+    {
+     "unit": "tenth",
+     "type": "advance",
+     "path": [
+      [
+       127.719,
+       26.217
+      ],
+      [
+       127.7,
+       26.17
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      127.8,
+      26.04
+     ],
+     "text": "Ushijima and Cho die on Hill 89",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 6,
+    "end": {
+     "year": 1945,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     127.7,
+     26.13
+    ],
+    "zoom": 11.4
+   },
+   "entities": [
+    {
+     "name": "Hiromichi Yahara",
+     "wikidata": "Q1041039",
+     "role": "surviving senior staff officer"
+    },
+    {
+     "name": "Simon Bolivar Buckner",
+     "wikidata": "Q704763",
+     "role": "killed 18 June"
+    }
+   ],
+   "features": {
+    "itoman": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "pocket": {
+     "active": true,
+     "area": [
+      [
+       127.777,
+       26.1082
+      ],
+      [
+       127.7305,
+       26.0714
+      ],
+      [
+       127.7126,
+       26.0711
+      ],
+      [
+       127.6472,
+       26.102
+      ],
+      [
+       127.6362,
+       26.1197
+      ],
+      [
+       127.642,
+       26.1393
+      ],
+      [
+       127.6506,
+       26.1462
+      ],
+      [
+       127.6672,
+       26.15
+      ],
+      [
+       127.7512,
+       26.147
+      ],
+      [
+       127.7678,
+       26.1417
+      ],
+      [
+       127.7797,
+       26.1239
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "after",
+   "title": "Mopping up and aftermath",
+   "time": "23 June-7 September 1945",
+   "narrative": "A mopping-up operation ran from 23 to 30 June, though some Japanese hid longer, and the surrender ceremony was held on 7 September near Kadena. About 12,500 Americans were killed. Japanese military dead are given as 94,136, while a US military estimate of 110,071 includes Okinawan conscripts. Tenth Army reckoned about 42,000 civilians killed, Okinawa Prefecture over 100,000. At least 90% of the island's buildings were destroyed. The US occupied Okinawa as a fleet anchorage and airbase, and in 1995 the Okinawa government erected the Cornerstone of Peace at Mabuni, listing the dead of every side.",
+   "positions": {
+    "j32": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1945,
+    "month": 6,
+    "end": {
+     "year": 1945,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     127.8,
+     26.4
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Pacific War",
+     "wikidata": "Q184425",
+     "role": "wider war"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "show": true
+    }
+   ],
+   "features": {
+    "pocket": {
+     "active": false
+    },
+    "uszone": {
+     "area": [
+      [
+       127.7465,
+       26.0827
+      ],
+      [
+       127.7288,
+       26.071
+      ],
+      [
+       127.7122,
+       26.0712
+      ],
+      [
+       127.6472,
+       26.1019
+      ],
+      [
+       127.6362,
+       26.1195
+      ],
+      [
+       127.7193,
+       26.41
+      ],
+      [
+       127.9081,
+       26.6855
+      ],
+      [
+       128.2468,
+       26.8952
+      ],
+      [
+       128.2635,
+       26.9
+      ],
+      [
+       128.2803,
+       26.8957
+      ],
+      [
+       128.2935,
+       26.8789
+      ],
+      [
+       128.2896,
+       26.8586
+      ]
+     ]
+    },
+    "mabuni": {
+     "active": true
+    },
+    "yamatoroute": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

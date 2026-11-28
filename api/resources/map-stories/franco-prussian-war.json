@@ -1,0 +1,2934 @@
+{
+ "schema": 3,
+ "slug": "franco-prussian-war",
+ "kind": "war",
+ "entity": {
+  "name": "Franco-Prussian War",
+  "wikidata": "Q46083"
+ },
+ "title": "The Franco-Prussian War, 1870–1871",
+ "date_label": "July 1870 – February 1871",
+ "year": 1870,
+ "period": {
+  "start": {
+   "year": 1870,
+   "month": 7
+  },
+  "end": {
+   "year": 1871,
+   "month": 5
+  }
+ },
+ "camera": {
+  "center": [
+   4.4,
+   48.8
+  ],
+  "zoom": 5.2
+ },
+ "intro": "In July 1870 France declared war on Prussia after a quarrel over the Spanish throne that Bismarck turned to his advantage. In a month of fighting from 4 August the German armies, joined by Bavaria, Württemberg and Baden, drove the French from the frontier, shut Marshal Bazaine's army in Metz and captured Napoleon III with the Army of Châlons at Sedan. The Second Empire fell, but the new republic fought on: Paris was besieged from September, and armies raised on the Loire, in the north and in the east were beaten in turn through January 1871. The war ended with an armistice, the German Empire proclaimed at Versailles and most of Alsace and part of Lorraine annexed.",
+ "outcome": "Germany won. The German Empire was proclaimed, France became a republic and lost most of Alsace and part of Lorraine, and the Paris Commune followed.",
+ "uncertainty": "Unit positions between battles, march routes (the Third Army, the Second Army, the Army of Châlons, the Loire army and Bourbaki's army) and the shaded areas of German-held and annexed territory are reconstructions. Coulmiers is marked conjectural because its point is uncertain. The unit labels simplify the armies: the Third and Meuse Armies are shown as one force, and German army and corps moves after Metz are indicative. Where Wikipedia's war article and its battle articles disagree, the battle articles are followed: Spicheren on 6 August (the war article says 5 August) and St. Quentin on 19 January (it says 13 January). Historians disagree whether Bismarck deliberately provoked the French declaration of war or exploited events as they unfolded. The figure of 450,000 French civilian dead comes only from the war article's casualty table.",
+ "legend": [
+  {
+   "swatch": "#475569",
+   "label": "German march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "French march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#475569",
+   "label": "German-held area (reconstructed)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Franco-Prussian War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Franco-Prussian_War",
+   "kind": "web"
+  },
+  {
+   "title": "Army of Châlons — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Army_of_Ch%C3%A2lons",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Spicheren — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Spicheren",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Coulmiers — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Coulmiers",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Amiens (1870) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Amiens_(1870)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Bapaume (1871) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bapaume_(1871)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of St. Quentin (1871) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_St._Quentin_(1871)",
+   "kind": "web"
+  },
+  {
+   "title": "Proclamation of the German Empire — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Proclamation_of_the_German_Empire",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "g",
+   "name": "Germany",
+   "color": "#475569",
+   "polity": {
+    "name": "North German Confederation",
+    "wikidata": "Q150981"
+   }
+  },
+  {
+   "id": "f",
+   "name": "France",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Second French Empire",
+    "wikidata": "Q71092"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "g1",
+   "side": "g",
+   "kind": "army",
+   "label": "First Army (Steinmetz, later Manteuffel, Goeben)"
+  },
+  {
+   "id": "gsouth",
+   "side": "g",
+   "kind": "army",
+   "label": "Southern Army (Manteuffel)"
+  },
+  {
+   "id": "g2",
+   "side": "g",
+   "kind": "army",
+   "label": "Second Army (Friedrich Karl)"
+  },
+  {
+   "id": "g3",
+   "side": "g",
+   "kind": "army",
+   "label": "Third and Meuse Armies"
+  },
+  {
+   "id": "frrhine",
+   "side": "f",
+   "kind": "army",
+   "label": "Army of the Rhine (Bazaine)"
+  },
+  {
+   "id": "fralsace",
+   "side": "f",
+   "kind": "army",
+   "label": "MacMahon: Alsace, then Châlons"
+  },
+  {
+   "id": "frloire",
+   "side": "f",
+   "kind": "army",
+   "label": "Army of the Loire"
+  },
+  {
+   "id": "frnorth",
+   "side": "f",
+   "kind": "army",
+   "label": "Army of the North"
+  },
+  {
+   "id": "freast",
+   "side": "f",
+   "kind": "army",
+   "label": "Army of the East (Bourbaki)"
+  }
+ ],
+ "features": [
+  {
+   "id": "berlin",
+   "kind": "city",
+   "label": "Berlin",
+   "at": [
+    13.3951,
+    52.5174
+   ],
+   "active": false,
+   "entity": {
+    "name": "Berlin"
+   }
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.3484,
+    48.8535
+   ],
+   "active": false,
+   "entity": {
+    "name": "Paris",
+    "wikidata": "Q90"
+   }
+  },
+  {
+   "id": "versailles",
+   "kind": "city",
+   "label": "Versailles",
+   "at": [
+    2.1267,
+    48.8035
+   ],
+   "active": false,
+   "entity": {
+    "name": "Versailles"
+   }
+  },
+  {
+   "id": "metz",
+   "kind": "city",
+   "label": "Metz",
+   "at": [
+    6.1764,
+    49.1197
+   ],
+   "active": false,
+   "entity": {
+    "name": "Metz",
+    "wikidata": "Q22690"
+   }
+  },
+  {
+   "id": "strasbourg",
+   "kind": "city",
+   "label": "Strasbourg",
+   "at": [
+    7.7507,
+    48.5846
+   ],
+   "active": false,
+   "entity": {
+    "name": "Strasbourg",
+    "wikidata": "Q6602"
+   }
+  },
+  {
+   "id": "orleans",
+   "kind": "city",
+   "label": "Orléans",
+   "at": [
+    1.9086,
+    47.9027
+   ],
+   "active": false,
+   "entity": {
+    "name": "Orléans"
+   }
+  },
+  {
+   "id": "amiens",
+   "kind": "city",
+   "label": "Amiens",
+   "at": [
+    2.2957,
+    49.8942
+   ],
+   "active": false,
+   "entity": {
+    "name": "Amiens"
+   }
+  },
+  {
+   "id": "belfort",
+   "kind": "city",
+   "label": "Belfort",
+   "at": [
+    6.8629,
+    47.638
+   ],
+   "active": false,
+   "entity": {
+    "name": "Belfort"
+   }
+  },
+  {
+   "id": "pontarlier",
+   "kind": "town",
+   "label": "Pontarlier",
+   "at": [
+    6.3546,
+    46.904
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pontarlier"
+   }
+  },
+  {
+   "id": "bordeaux",
+   "kind": "city",
+   "label": "Bordeaux",
+   "at": [
+    -0.58,
+    44.8412
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bordeaux"
+   }
+  },
+  {
+   "id": "wissembourg",
+   "kind": "site",
+   "label": "Wissembourg, 4 Aug 1870",
+   "at": [
+    7.9445,
+    49.0366
+   ],
+   "entity": {
+    "name": "Battle of Wissembourg"
+   },
+   "active": false
+  },
+  {
+   "id": "worth",
+   "kind": "site",
+   "label": "Wörth, 6 Aug 1870",
+   "at": [
+    7.7433,
+    48.94
+   ],
+   "entity": {
+    "name": "Battle of Wörth"
+   },
+   "active": false
+  },
+  {
+   "id": "spicheren",
+   "kind": "site",
+   "label": "Spicheren, 6 Aug 1870",
+   "at": [
+    6.9678,
+    49.1924
+   ],
+   "entity": {
+    "name": "Battle of Spicheren"
+   },
+   "active": false
+  },
+  {
+   "id": "mars",
+   "kind": "site",
+   "label": "Mars-la-Tour, 16 Aug 1870",
+   "at": [
+    5.886,
+    49.0999
+   ],
+   "entity": {
+    "name": "Battle of Mars-la-Tour"
+   },
+   "active": false
+  },
+  {
+   "id": "gravelotte",
+   "kind": "site",
+   "label": "Gravelotte, 18 Aug 1870",
+   "at": [
+    6.0305,
+    49.1105
+   ],
+   "entity": {
+    "name": "Battle of Gravelotte"
+   },
+   "active": false
+  },
+  {
+   "id": "sedan",
+   "kind": "site",
+   "label": "Sedan, 1 Sep 1870",
+   "at": [
+    4.9433,
+    49.7034
+   ],
+   "entity": {
+    "name": "Battle of Sedan"
+   },
+   "active": false
+  },
+  {
+   "id": "coulmiers",
+   "kind": "site",
+   "label": "Coulmiers, 9 Nov 1870",
+   "at": [
+    1.6637,
+    47.9315
+   ],
+   "entity": {
+    "name": "Battle of Coulmiers"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lemans",
+   "kind": "site",
+   "label": "Le Mans, 10–12 Jan 1871",
+   "at": [
+    0.1968,
+    48.0074
+   ],
+   "entity": {
+    "name": "Battle of Le Mans"
+   },
+   "active": false
+  },
+  {
+   "id": "stquentin",
+   "kind": "site",
+   "label": "St. Quentin, 19 Jan 1871",
+   "at": [
+    3.2877,
+    49.8465
+   ],
+   "entity": {
+    "name": "Battle of St. Quentin"
+   },
+   "active": false
+  },
+  {
+   "id": "occ",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "German-held territory, reconstructed",
+   "area": [
+    [
+     8.0297,
+     49.2076
+    ],
+    [
+     8.1883,
+     49.1194
+    ],
+    [
+     8.2173,
+     49.018
+    ],
+    [
+     8.1192,
+     48.8981
+    ],
+    [
+     7.9747,
+     48.8578
+    ],
+    [
+     6.1084,
+     48.9455
+    ],
+    [
+     5.9752,
+     48.9974
+    ],
+    [
+     5.9059,
+     49.0883
+    ],
+    [
+     5.9229,
+     49.1894
+    ],
+    [
+     6.0672,
+     49.2848
+    ],
+    [
+     6.9864,
+     49.414
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "g"
+  },
+  {
+   "id": "alsace",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Most of Alsace and part of Lorraine, annexed",
+   "area": [
+    [
+     5.92,
+     49.48
+    ],
+    [
+     6.37,
+     49.47
+    ],
+    [
+     6.55,
+     49.42
+    ],
+    [
+     6.72,
+     49.23
+    ],
+    [
+     6.93,
+     49.22
+    ],
+    [
+     7.1,
+     49.12
+    ],
+    [
+     7.55,
+     49.09
+    ],
+    [
+     7.94,
+     49.05
+    ],
+    [
+     8.23,
+     48.97
+    ],
+    [
+     7.8,
+     48.58
+    ],
+    [
+     7.58,
+     48.05
+    ],
+    [
+     7.57,
+     47.58
+    ],
+    [
+     7.35,
+     47.44
+    ],
+    [
+     7.08,
+     47.5
+    ],
+    [
+     6.95,
+     47.7
+    ],
+    [
+     6.84,
+     47.82
+    ],
+    [
+     7.0,
+     48.05
+    ],
+    [
+     7.12,
+     48.33
+    ],
+    [
+     7.08,
+     48.52
+    ],
+    [
+     6.85,
+     48.62
+    ],
+    [
+     6.6,
+     48.75
+    ],
+    [
+     6.3,
+     48.9
+    ],
+    [
+     6.04,
+     48.99
+    ],
+    [
+     5.98,
+     49.1
+    ],
+    [
+     5.95,
+     49.25
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "g"
+  },
+  {
+   "id": "routeg3",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Third Army's advance",
+   "line": [
+    [
+     8.35,
+     49.2
+    ],
+    [
+     7.9445,
+     49.0366
+    ],
+    [
+     7.7433,
+     48.94
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "g"
+  },
+  {
+   "id": "routeg2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Second Army's advance",
+   "line": [
+    [
+     7.9,
+     49.45
+    ],
+    [
+     7.4,
+     49.3
+    ],
+    [
+     6.9964,
+     49.2343
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "g"
+  },
+  {
+   "id": "routefr",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Army of Châlons to Sedan",
+   "line": [
+    [
+     4.3629,
+     48.9566
+    ],
+    [
+     4.197,
+     49.1084
+    ],
+    [
+     4.03,
+     49.26
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "f"
+  },
+  {
+   "id": "routeloire",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Army of the Loire",
+   "line": [
+    [
+     0.6889,
+     47.3901
+    ],
+    [
+     0.9938,
+     47.4955
+    ],
+    [
+     1.3,
+     47.6
+    ],
+    [
+     1.4813,
+     47.7659
+    ],
+    [
+     1.6637,
+     47.9315
+    ],
+    [
+     1.9086,
+     47.9027
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "f"
+  },
+  {
+   "id": "routeeast",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Army of the East to Pontarlier",
+   "line": [
+    [
+     6.0,
+     47.25
+    ],
+    [
+     6.1995,
+     47.3752
+    ],
+    [
+     6.4,
+     47.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "f"
+  }
+ ],
+ "steps": [
+  {
+   "id": "mobilisation",
+   "title": "Ems, and the armies gather",
+   "time": "July 1870",
+   "narrative": "A Spanish offer of the throne to a Hohenzollern prince, then its withdrawal, ended in a French demand at Ems that King Wilhelm refused. Bismarck made the Ems telegram of 13 July public in altered wording, crowds in Paris called for war, and France mobilised on 15 July. War was declared on 19 July, and the southern German states sided with Prussia at once. Moltke massed three armies along the Saar and the Palatinate border. Napoleon III took command of the Army of the Rhine at Metz, with MacMahon's corps in northern Alsace near Wissembourg and Canrobert's in reserve at Châlons.",
+   "positions": {
+    "g1": {
+     "at": [
+      6.65,
+      49.75
+     ]
+    },
+    "g2": {
+     "at": [
+      7.9,
+      49.45
+     ]
+    },
+    "g3": {
+     "at": [
+      8.35,
+      49.2
+     ]
+    },
+    "frrhine": {
+     "at": [
+      6.1764,
+      49.1197
+     ]
+    },
+    "fralsace": {
+     "at": [
+      7.8,
+      48.88
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      7.7129,
+      50.3352
+     ],
+     "text": "Ems dispatch, 13 July",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1870,
+    "month": 7,
+    "end": {
+     "year": 1870,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     6.6,
+     49.3
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Second French Empire",
+     "wikidata": "Q71092",
+     "role": "declared war",
+     "show": true
+    },
+    {
+     "name": "North German Confederation",
+     "wikidata": "Q150981",
+     "role": "led by Prussia",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "dominant German state",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Bavaria",
+     "wikidata": "Q154195",
+     "role": "southern ally",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Württemberg",
+     "wikidata": "Q159631",
+     "role": "southern ally",
+     "show": true
+    },
+    {
+     "name": "Grand Duchy of Baden",
+     "wikidata": "Q186320",
+     "role": "southern ally",
+     "show": true
+    },
+    {
+     "name": "Otto von Bismarck",
+     "wikidata": "Q8442",
+     "role": "chancellor of the North German Confederation"
+    },
+    {
+     "name": "Napoleon III",
+     "wikidata": "Q7721",
+     "role": "French emperor"
+    }
+   ],
+   "features": {
+    "metz": {
+     "active": true
+    },
+    "strasbourg": {
+     "active": true
+    },
+    "paris": {
+     "active": true
+    },
+    "berlin": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "wissembourg",
+   "title": "Wissembourg, the first blow",
+   "time": "4 August 1870",
+   "narrative": "The French offensive never got beyond Saarbrücken. Learning that the Crown Prince's Third Army stood near Wissembourg, to the south-east, Napoleon III and Le Bœuf chose to retreat to defensive positions, and Frossard pulled back from Saarbrücken to Spicheren and Forbach. On 4 August Bavarian and Prussian corps of the Third Army fell on General Douay's unsupported division at Wissembourg. Chassepot fire made the German attacks costly, but Douay was killed, the town was encircled, and the French left about a thousand dead and wounded and as many prisoners.",
+   "positions": {
+    "g3": {
+     "at": [
+      7.9445,
+      49.0366
+     ]
+    },
+    "frrhine": {
+     "at": [
+      6.9678,
+      49.1924
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g3",
+     "type": "advance",
+     "path": [
+      [
+       8.35,
+       49.2
+      ],
+      [
+       7.9445,
+       49.0366
+      ]
+     ]
+    },
+    {
+     "unit": "frrhine",
+     "type": "march",
+     "path": [
+      [
+       6.1764,
+       49.1197
+      ],
+      [
+       6.9964,
+       49.2343
+      ],
+      [
+       6.9678,
+       49.1924
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1870,
+    "month": 8,
+    "end": {
+     "year": 1870,
+     "month": 8
+    }
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "Third Army",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Bavaria",
+     "wikidata": "Q154195",
+     "role": "Bavarian corps",
+     "show": true
+    },
+    {
+     "name": "Abel Douay",
+     "wikidata": "Q318402",
+     "role": "killed at Wissembourg"
+    },
+    {
+     "name": "Charles Auguste Frossard",
+     "wikidata": "Q573644",
+     "role": "commander, French II Corps"
+    }
+   ],
+   "features": {
+    "routeg3": {
+     "active": true,
+     "line": [
+      [
+       8.35,
+       49.2
+      ],
+      [
+       7.9445,
+       49.0366
+      ]
+     ]
+    },
+    "wissembourg": {
+     "active": true,
+     "state": "captured",
+     "by": "g"
+    }
+   }
+  },
+  {
+   "id": "spicheren-worth",
+   "title": "Spicheren and Wörth",
+   "time": "6 August 1870",
+   "narrative": "Two days later two more defeats fell on the same day. At Spicheren the German First and Second Armies, ignoring Moltke's plan, stormed the heights held by Frossard's II Corps, and he withdrew after dusk because poor communications had kept Bazaine's reserves away. At Wörth the Third Army, about 140,000 strong, defeated MacMahon's roughly 35,000, taking Frœschwiller; the French lost about half their force. MacMahon's survivors fell back west toward Bitche and Saverne, hoping to join French forces beyond the Vosges, while the Third Army stayed in Alsace and moved slowly south against the French garrisons.",
+   "positions": {
+    "g3": {
+     "at": [
+      7.7433,
+      48.94
+     ]
+    },
+    "g1": {
+     "at": [
+      7.05,
+      49.28
+     ]
+    },
+    "g2": {
+     "at": [
+      7.1,
+      49.27
+     ]
+    },
+    "frrhine": {
+     "at": [
+      6.5,
+      49.05
+     ]
+    },
+    "fralsace": {
+     "at": [
+      7.7433,
+      48.94
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "g3",
+     "type": "attack",
+     "path": [
+      [
+       7.9445,
+       49.0366
+      ],
+      [
+       7.7433,
+       48.94
+      ]
+     ]
+    },
+    {
+     "unit": "g1",
+     "type": "advance",
+     "path": [
+      [
+       6.65,
+       49.75
+      ],
+      [
+       6.9,
+       49.55
+      ],
+      [
+       7.05,
+       49.28
+      ]
+     ]
+    },
+    {
+     "unit": "g2",
+     "type": "advance",
+     "path": [
+      [
+       7.9,
+       49.45
+      ],
+      [
+       6.9964,
+       49.2343
+      ],
+      [
+       7.1,
+       49.27
+      ]
+     ]
+    },
+    {
+     "unit": "frrhine",
+     "type": "retreat",
+     "path": [
+      [
+       6.9678,
+       49.1924
+      ],
+      [
+       6.8,
+       49.1
+      ],
+      [
+       6.5,
+       49.05
+      ]
+     ]
+    },
+    {
+     "unit": "fralsace",
+     "type": "advance",
+     "path": [
+      [
+       7.8,
+       48.88
+      ],
+      [
+       7.7433,
+       48.94
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1870,
+    "month": 8,
+    "end": {
+     "year": 1870,
+     "month": 8
+    }
+   },
+   "entities": [
+    {
+     "name": "Karl Friedrich von Steinmetz",
+     "wikidata": "Q61474",
+     "role": "First Army"
+    },
+    {
+     "name": "Prince Friedrich Karl of Prussia",
+     "wikidata": "Q60505",
+     "role": "Second Army"
+    },
+    {
+     "name": "Frederick III, German Emperor",
+     "wikidata": "Q58600",
+     "role": "Crown Prince, Third Army"
+    },
+    {
+     "name": "Patrice de MacMahon",
+     "wikidata": "Q158838",
+     "role": "commander at Wörth"
+    }
+   ],
+   "features": {
+    "routeg3": {
+     "line": [
+      [
+       8.35,
+       49.2
+      ],
+      [
+       7.9445,
+       49.0366
+      ],
+      [
+       7.7433,
+       48.94
+      ]
+     ]
+    },
+    "routeg2": {
+     "active": true,
+     "line": [
+      [
+       7.9,
+       49.45
+      ],
+      [
+       7.4,
+       49.3
+      ],
+      [
+       6.9964,
+       49.2343
+      ],
+      [
+       6.9678,
+       49.1924
+      ]
+     ]
+    },
+    "spicheren": {
+     "active": true,
+     "state": "captured",
+     "by": "g"
+    },
+    "worth": {
+     "active": true,
+     "state": "captured",
+     "by": "g"
+    }
+   }
+  },
+  {
+   "id": "mars-la-tour",
+   "title": "Mars-la-Tour, the road west is shut",
+   "time": "16 August 1870",
+   "narrative": "The Army of the Rhine, some 160,000 men, was ordered to leave Metz for Châlons on 15 August. A Prussian cavalry patrol saw it go, and next day von Alvensleben's III Corps, 30,000 strong, attacked near Vionville, east of Mars-la-Tour. His corps lost over half its men in the last great cavalry clash in western Europe, but it took Vionville, and with a second corps it held the whole French army all day while French indecision squandered the chance to break out. The road west was now blocked. Meanwhile, on 17 August, a new army was formed at the camp of Châlons from elements of the Army of the Rhine.",
+   "positions": {
+    "g2": {
+     "at": [
+      5.886,
+      49.0999
+     ]
+    },
+    "frrhine": {
+     "at": [
+      5.98,
+      49.09
+     ]
+    },
+    "g1": {
+     "at": [
+      6.4,
+      49.2
+     ]
+    },
+    "fralsace": {
+     "at": [
+      4.3629,
+      48.9566
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g2",
+     "type": "advance",
+     "path": [
+      [
+       7.1,
+       49.27
+      ],
+      [
+       6.6,
+       49.12
+      ],
+      [
+       6.2,
+       49.0
+      ],
+      [
+       5.886,
+       49.0999
+      ]
+     ]
+    },
+    {
+     "unit": "frrhine",
+     "type": "march",
+     "path": [
+      [
+       6.5,
+       49.05
+      ],
+      [
+       6.1764,
+       49.1197
+      ],
+      [
+       5.98,
+       49.09
+      ]
+     ]
+    },
+    {
+     "unit": "g1",
+     "type": "advance",
+     "path": [
+      [
+       7.05,
+       49.28
+      ],
+      [
+       6.4,
+       49.2
+      ]
+     ]
+    },
+    {
+     "unit": "fralsace",
+     "type": "retreat",
+     "path": [
+      [
+       7.7433,
+       48.94
+      ],
+      [
+       7.36,
+       48.74
+      ],
+      [
+       6.18,
+       48.69
+      ],
+      [
+       5.8942,
+       48.6763
+      ],
+      [
+       4.3629,
+       48.9566
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1870,
+    "month": 8,
+    "end": {
+     "year": 1870,
+     "month": 8
+    }
+   },
+   "entities": [
+    {
+     "name": "François Achille Bazaine",
+     "wikidata": "Q81518",
+     "role": "commands the Army of the Rhine"
+    },
+    {
+     "name": "Kingdom of Prussia",
+     "wikidata": "Q27306",
+     "role": "III Corps",
+     "show": true
+    }
+   ],
+   "features": {
+    "routeg2": {
+     "line": [
+      [
+       7.9,
+       49.45
+      ],
+      [
+       7.4,
+       49.3
+      ],
+      [
+       6.9964,
+       49.2343
+      ],
+      [
+       6.9678,
+       49.1924
+      ],
+      [
+       6.6333,
+       49.0967
+      ],
+      [
+       6.3,
+       49.0
+      ],
+      [
+       5.886,
+       49.0999
+      ]
+     ]
+    },
+    "mars": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "gravelotte",
+   "title": "Gravelotte–St. Privat and the siege of Metz",
+   "time": "18 August 1870",
+   "narrative": "The war's largest battle opened on 18 August west of Metz, where about 188,000 Germans attacked some 112,800 French dug in along a ridge between Rozérieulles and St. Privat. Steinmetz's attacks across the Mance ravine failed, but the Guard and Prince Friedrich Karl's artillery crushed the French right at St. Privat. The Germans lost over 20,000 men, the French about 12,000, yet Bazaine pulled back into Metz. More than 150,000 Prussian troops of the First and Second Armies then closed round the fortress, and Bazaine's army was shut away.",
+   "positions": {
+    "g1": {
+     "at": [
+      6.0,
+      49.09
+     ]
+    },
+    "g2": {
+     "at": [
+      6.03,
+      49.19
+     ]
+    },
+    "frrhine": {
+     "at": [
+      6.1764,
+      49.1197
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g1",
+     "type": "attack",
+     "path": [
+      [
+       6.4,
+       49.2
+      ],
+      [
+       6.0,
+       49.09
+      ]
+     ]
+    },
+    {
+     "unit": "g2",
+     "type": "attack",
+     "path": [
+      [
+       5.886,
+       49.0999
+      ],
+      [
+       6.03,
+       49.19
+      ]
+     ]
+    },
+    {
+     "unit": "frrhine",
+     "type": "retreat",
+     "path": [
+      [
+       5.98,
+       49.09
+      ],
+      [
+       6.1764,
+       49.1197
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1870,
+    "month": 8,
+    "end": {
+     "year": 1870,
+     "month": 8
+    }
+   },
+   "entities": [
+    {
+     "name": "Helmuth von Moltke the Elder",
+     "wikidata": "Q44205",
+     "role": "chief of the general staff"
+    }
+   ],
+   "features": {
+    "metz": {
+     "state": "contested"
+    },
+    "gravelotte": {
+     "active": true,
+     "state": "captured",
+     "by": "g"
+    }
+   }
+  },
+  {
+   "id": "chalons-army",
+   "title": "The Army of Châlons marches to relieve Metz",
+   "time": "late August 1870",
+   "narrative": "Napoleon III and MacMahon formed the new Army of Châlons and set out to rescue Bazaine, marching northeast toward the Belgian border to avoid the Prussians before striking south. Moltke left the First and Second Armies round Metz, less three corps detached as the Army of the Meuse, and marched north with it and the Third Army to catch the French in a pincer. At Beaumont on 30 August the French lost 5,000 men and 40 guns and withdrew toward Sedan, where the converging German armies at once isolated them. The siege lines at Metz held.",
+   "positions": {
+    "fralsace": {
+     "at": [
+      4.75,
+      49.6
+     ]
+    },
+    "g3": {
+     "at": [
+      5.06,
+      49.52
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fralsace",
+     "type": "march",
+     "path": [
+      [
+       4.3629,
+       48.9566
+      ],
+      [
+       4.03,
+       49.26
+      ],
+      [
+       4.37,
+       49.52
+      ],
+      [
+       4.75,
+       49.6
+      ]
+     ]
+    },
+    {
+     "unit": "g3",
+     "type": "march",
+     "path": [
+      [
+       7.7433,
+       48.94
+      ],
+      [
+       7.2,
+       48.85
+      ],
+      [
+       6.18,
+       48.69
+      ],
+      [
+       5.5,
+       48.9
+      ],
+      [
+       5.0,
+       49.3
+      ],
+      [
+       5.06,
+       49.52
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1870,
+    "month": 8,
+    "end": {
+     "year": 1870,
+     "month": 9
+    }
+   },
+   "entities": [
+    {
+     "name": "Napoleon III",
+     "wikidata": "Q7721",
+     "role": "with the army"
+    },
+    {
+     "name": "Patrice de MacMahon",
+     "wikidata": "Q158838",
+     "role": "commands the Army of Châlons"
+    }
+   ],
+   "features": {
+    "routefr": {
+     "active": true,
+     "line": [
+      [
+       4.3629,
+       48.9566
+      ],
+      [
+       4.197,
+       49.1084
+      ],
+      [
+       4.03,
+       49.26
+      ],
+      [
+       4.37,
+       49.52
+      ],
+      [
+       4.75,
+       49.6
+      ]
+     ]
+    },
+    "routeg3": {
+     "line": [
+      [
+       8.35,
+       49.2
+      ],
+      [
+       7.9445,
+       49.0366
+      ],
+      [
+       7.7433,
+       48.94
+      ],
+      [
+       7.4714,
+       48.8953
+      ],
+      [
+       7.2,
+       48.85
+      ],
+      [
+       6.6892,
+       48.7711
+      ],
+      [
+       6.18,
+       48.69
+      ],
+      [
+       5.8407,
+       48.7955
+      ],
+      [
+       5.5,
+       48.9
+      ],
+      [
+       5.251,
+       49.1003
+      ],
+      [
+       5.0,
+       49.3
+      ],
+      [
+       4.95,
+       49.55
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sedan",
+   "title": "Sedan, an emperor in the net",
+   "time": "1–2 September 1870",
+   "narrative": "On 1 September the Army of Châlons, encircled at Sedan, tried to break out against the Third and Meuse Armies, which had more guns and fired into its front from three sides. General Margueritte was mortally wounded leading the first of three cavalry charges at Floing, and none broke through. By evening the French had lost over 17,000 killed or wounded and 21,000 captured, against some 9,000 casualties the Prussians reported. Napoleon III called off the attacks and on 2 September surrendered with 104,000 men. Within a month one French field army was besieged in Metz and the other captured.",
+   "positions": {
+    "g3": {
+     "at": [
+      4.95,
+      49.6
+     ]
+    },
+    "fralsace": {
+     "at": [
+      4.9433,
+      49.7034
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g3",
+     "type": "attack",
+     "path": [
+      [
+       5.06,
+       49.52
+      ],
+      [
+       4.95,
+       49.6
+      ]
+     ]
+    },
+    {
+     "unit": "fralsace",
+     "type": "attack",
+     "path": [
+      [
+       4.75,
+       49.6
+      ],
+      [
+       4.9433,
+       49.7034
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1870,
+    "month": 9,
+    "end": {
+     "year": 1870,
+     "month": 9
+    }
+   },
+   "entities": [
+    {
+     "name": "Napoleon III",
+     "wikidata": "Q7721",
+     "role": "surrenders"
+    },
+    {
+     "name": "Jean Auguste Margueritte",
+     "wikidata": "Q1235620",
+     "role": "cavalry commander, mortally wounded"
+    },
+    {
+     "name": "Emmanuel Wimpffen",
+     "wikidata": "Q569420",
+     "role": "V Corps"
+    }
+   ],
+   "features": {
+    "routefr": {
+     "line": [
+      [
+       4.3629,
+       48.9566
+      ],
+      [
+       4.197,
+       49.1084
+      ],
+      [
+       4.03,
+       49.26
+      ],
+      [
+       4.37,
+       49.52
+      ],
+      [
+       4.75,
+       49.6
+      ],
+      [
+       4.9433,
+       49.7034
+      ]
+     ]
+    },
+    "routeg3": {
+     "line": [
+      [
+       8.35,
+       49.2
+      ],
+      [
+       7.9445,
+       49.0366
+      ],
+      [
+       7.7433,
+       48.94
+      ],
+      [
+       7.4714,
+       48.8953
+      ],
+      [
+       7.2,
+       48.85
+      ],
+      [
+       6.6892,
+       48.7711
+      ],
+      [
+       6.18,
+       48.69
+      ],
+      [
+       5.8407,
+       48.7955
+      ],
+      [
+       5.5,
+       48.9
+      ],
+      [
+       5.251,
+       49.1003
+      ],
+      [
+       5.0,
+       49.3
+      ],
+      [
+       4.95,
+       49.55
+      ]
+     ]
+    },
+    "sedan": {
+     "active": true,
+     "state": "captured",
+     "by": "g"
+    }
+   }
+  },
+  {
+   "id": "paris-siege",
+   "title": "A republic, and the siege of Paris",
+   "time": "September 1870",
+   "narrative": "News of Sedan brought down the Second Empire on 4 September and a Government of National Defence took power. The Germans marched on Paris and began the siege on 19 September. The new government called for armies in the provinces and for francs-tireurs to raid German supply lines. Bismarck pressed for bombardment, against the objections of the commanders. Paris was left isolated; to organise the provinces Gambetta left the city in a balloon. Metz stayed invested by the other German armies.",
+   "positions": {
+    "fralsace": {
+     "state": "hidden"
+    },
+    "g3": {
+     "at": [
+      2.6,
+      48.9
+     ]
+    },
+    "frloire": {
+     "at": [
+      0.6889,
+      47.3901
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g3",
+     "type": "march",
+     "path": [
+      [
+       4.95,
+       49.6
+      ],
+      [
+       3.7,
+       49.3
+      ],
+      [
+       3.0,
+       49.0
+      ],
+      [
+       2.6,
+       48.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1870,
+    "month": 9,
+    "end": {
+     "year": 1870,
+     "month": 10
+    }
+   },
+   "entities": [
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "role": "proclaimed 4 September",
+     "show": true
+    },
+    {
+     "name": "Léon Gambetta",
+     "wikidata": "Q295090",
+     "role": "leaves Paris by balloon"
+    },
+    {
+     "name": "Louis Jules Trochu",
+     "wikidata": "Q441235",
+     "role": "head of the government"
+    }
+   ],
+   "features": {
+    "paris": {
+     "state": "contested"
+    },
+    "sedan": {
+     "state": "captured",
+     "by": "g"
+    },
+    "occ": {
+     "active": true,
+     "area": [
+      [
+       5.9861,
+       48.4599
+      ],
+      [
+       2.5724,
+       48.6759
+      ],
+      [
+       2.3395,
+       48.7546
+      ],
+      [
+       2.2591,
+       48.9189
+      ],
+      [
+       2.2961,
+       49.0035
+      ],
+      [
+       2.4355,
+       49.0972
+      ],
+      [
+       4.9154,
+       49.9275
+      ],
+      [
+       8.0621,
+       49.2478
+      ],
+      [
+       8.2555,
+       49.1317
+      ],
+      [
+       8.2668,
+       48.9603
+      ],
+      [
+       8.091,
+       48.8334
+      ]
+     ]
+    },
+    "routeg3": {
+     "line": [
+      [
+       8.35,
+       49.2
+      ],
+      [
+       7.9445,
+       49.0366
+      ],
+      [
+       7.7433,
+       48.94
+      ],
+      [
+       7.4714,
+       48.8953
+      ],
+      [
+       7.2,
+       48.85
+      ],
+      [
+       6.6892,
+       48.7711
+      ],
+      [
+       6.18,
+       48.69
+      ],
+      [
+       5.8407,
+       48.7955
+      ],
+      [
+       5.5,
+       48.9
+      ],
+      [
+       5.251,
+       49.1003
+      ],
+      [
+       5.0,
+       49.3
+      ],
+      [
+       4.95,
+       49.55
+      ],
+      [
+       4.5319,
+       49.4682
+      ],
+      [
+       4.1152,
+       49.3848
+      ],
+      [
+       3.7,
+       49.3
+      ],
+      [
+       3.3489,
+       49.1505
+      ],
+      [
+       3.0,
+       49.0
+      ],
+      [
+       2.5,
+       48.88
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "loire-first",
+   "title": "The Army of the Loire and Coulmiers",
+   "time": "October–November 1870",
+   "narrative": "Gambetta raised five new armies, more than 500,000 men, in a few weeks. Hostilities with the republican forces began near Orléans on 10 October, and the first rounds went to the Germans. At Metz, Bazaine's inactivity and his illusory political plans kept the army passive, and in late October it surrendered, some 173,000 men. Then, on 9 November, the Army of the Loire surprised a Bavarian force at Coulmiers, west of Orléans, and drove it off. It was one of the very few French victories of the war, but the army halted in Orléans instead of pressing on to Paris.",
+   "positions": {
+    "frloire": {
+     "at": [
+      1.9086,
+      47.9027
+     ]
+    },
+    "frrhine": {
+     "state": "hidden"
+    },
+    "g2": {
+     "at": [
+      4.0,
+      48.3
+     ]
+    },
+    "g1": {
+     "at": [
+      2.8,
+      49.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "frloire",
+     "type": "advance",
+     "path": [
+      [
+       0.6889,
+       47.3901
+      ],
+      [
+       1.3,
+       47.6
+      ],
+      [
+       1.6637,
+       47.9315
+      ],
+      [
+       1.9086,
+       47.9027
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "g2",
+     "type": "march",
+     "path": [
+      [
+       6.03,
+       49.19
+      ],
+      [
+       5.5,
+       48.7
+      ],
+      [
+       4.0,
+       48.3
+      ]
+     ]
+    },
+    {
+     "unit": "g1",
+     "type": "march",
+     "path": [
+      [
+       6.0,
+       49.09
+      ],
+      [
+       5.0,
+       49.4
+      ],
+      [
+       3.8,
+       49.6
+      ],
+      [
+       2.8,
+       49.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1870,
+    "month": 10,
+    "end": {
+     "year": 1870,
+     "month": 11
+    }
+   },
+   "entities": [
+    {
+     "name": "Léon Gambetta",
+     "wikidata": "Q295090",
+     "role": "raises the provincial armies"
+    },
+    {
+     "name": "Kingdom of Bavaria",
+     "wikidata": "Q154195",
+     "role": "beaten at Coulmiers",
+     "show": true
+    }
+   ],
+   "features": {
+    "routeloire": {
+     "active": true,
+     "line": [
+      [
+       0.6889,
+       47.3901
+      ],
+      [
+       0.9938,
+       47.4955
+      ],
+      [
+       1.3,
+       47.6
+      ],
+      [
+       1.4813,
+       47.7659
+      ],
+      [
+       1.6637,
+       47.9315
+      ],
+      [
+       1.9086,
+       47.9027
+      ]
+     ]
+    },
+    "metz": {
+     "state": "captured",
+     "by": "g"
+    },
+    "coulmiers": {
+     "active": true,
+     "state": "contested"
+    },
+    "orleans": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "loire-lost",
+   "title": "Orléans lost, the north stirs",
+   "time": "27 November–December 1870",
+   "narrative": "With Metz taken, over 100,000 seasoned German troops were freed, and the French were forced to abandon Orléans on 4 December. North of Paris a second French army was turned back at Amiens on 27 November, and the Prussians took the city. Under Faidherbe it then sheltered behind the belt of northern fortresses, striking at isolated Prussian units and winning small fights such as Ham and La Hallue. The republic's hope of breaking the ring round Paris from outside faded, while inside the city the poor suffered most from cold and hunger.",
+   "positions": {
+    "frloire": {
+     "at": [
+      1.0,
+      47.65
+     ]
+    },
+    "frnorth": {
+     "at": [
+      2.5,
+      50.0
+     ]
+    },
+    "g1": {
+     "at": [
+      2.2957,
+      49.8942
+     ]
+    },
+    "g2": {
+     "at": [
+      1.7,
+      48.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "frloire",
+     "type": "retreat",
+     "path": [
+      [
+       1.9086,
+       47.9027
+      ],
+      [
+       1.5,
+       47.8
+      ],
+      [
+       1.0,
+       47.65
+      ]
+     ]
+    },
+    {
+     "unit": "frnorth",
+     "type": "advance",
+     "path": [
+      [
+       3.0635,
+       50.6366
+      ],
+      [
+       2.8,
+       50.4
+      ],
+      [
+       2.5,
+       50.0
+      ]
+     ]
+    },
+    {
+     "unit": "g1",
+     "type": "attack",
+     "path": [
+      [
+       2.8,
+       49.7
+      ],
+      [
+       2.2957,
+       49.8942
+      ]
+     ]
+    },
+    {
+     "unit": "g2",
+     "type": "attack",
+     "path": [
+      [
+       4.0,
+       48.3
+      ],
+      [
+       3.0,
+       48.4
+      ],
+      [
+       1.7,
+       48.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1870,
+    "month": 11,
+    "end": {
+     "year": 1870,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Louis Faidherbe",
+     "wikidata": "Q545751",
+     "role": "Army of the North"
+    }
+   ],
+   "features": {
+    "routeloire": {
+     "line": [
+      [
+       0.6889,
+       47.3901
+      ],
+      [
+       0.9938,
+       47.4955
+      ],
+      [
+       1.3,
+       47.6
+      ],
+      [
+       1.4813,
+       47.7659
+      ],
+      [
+       1.6637,
+       47.9315
+      ],
+      [
+       1.9086,
+       47.9027
+      ]
+     ]
+    },
+    "orleans": {
+     "state": "captured",
+     "by": "g"
+    },
+    "amiens": {
+     "active": true,
+     "state": "captured",
+     "by": "g"
+    },
+    "occ": {
+     "area": [
+      [
+       2.0104,
+       47.6886
+      ],
+      [
+       1.8125,
+       47.6874
+      ],
+      [
+       1.6951,
+       47.7295
+      ],
+      [
+       1.6112,
+       47.7991
+      ],
+      [
+       1.5757,
+       47.9302
+      ],
+      [
+       1.9494,
+       49.9227
+      ],
+      [
+       2.0291,
+       50.0396
+      ],
+      [
+       2.1954,
+       50.1096
+      ],
+      [
+       5.0495,
+       49.9175
+      ],
+      [
+       8.0621,
+       49.2478
+      ],
+      [
+       8.1766,
+       49.2023
+      ],
+      [
+       8.2777,
+       49.0902
+      ],
+      [
+       8.238,
+       48.9206
+      ],
+      [
+       8.0282,
+       48.8186
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "jan-north-loire",
+   "title": "Bapaume, St. Quentin and Le Mans",
+   "time": "January 1871",
+   "narrative": "In January two more French armies were beaten in turn. The Army of the Loire was defeated at Le Mans on 10 to 12 January. In the north Gambetta forced Faidherbe, in poor health and short of supplies, to leave his fortresses and fight in the open. At Bapaume on 3 January his raw troops held their own but did not follow up, and on 19 January at St. Quentin the First Army, now under Goeben, routed and scattered the Army of the North. That released thousands of German troops for the east, where Bourbaki's army was still in the field.",
+   "positions": {
+    "frloire": {
+     "at": [
+      0.1968,
+      48.0074
+     ]
+    },
+    "frnorth": {
+     "at": [
+      3.2877,
+      49.8465
+     ]
+    },
+    "g1": {
+     "at": [
+      3.15,
+      49.8
+     ]
+    },
+    "g2": {
+     "at": [
+      0.6,
+      48.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "frloire",
+     "type": "retreat",
+     "path": [
+      [
+       1.0,
+       47.65
+      ],
+      [
+       1.1,
+       47.9
+      ],
+      [
+       0.1968,
+       48.0074
+      ]
+     ]
+    },
+    {
+     "unit": "frnorth",
+     "type": "advance",
+     "path": [
+      [
+       2.5,
+       50.0
+      ],
+      [
+       2.8494,
+       50.1036
+      ],
+      [
+       3.2877,
+       49.8465
+      ]
+     ]
+    },
+    {
+     "unit": "g1",
+     "type": "attack",
+     "path": [
+      [
+       2.2957,
+       49.8942
+      ],
+      [
+       2.8,
+       49.85
+      ],
+      [
+       3.15,
+       49.8
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "g2",
+     "type": "attack",
+     "path": [
+      [
+       1.7,
+       48.1
+      ],
+      [
+       1.2,
+       48.1
+      ],
+      [
+       0.6,
+       48.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1871,
+    "month": 1,
+    "end": {
+     "year": 1871,
+     "month": 1
+    }
+   },
+   "entities": [
+    {
+     "name": "Louis Faidherbe",
+     "wikidata": "Q545751",
+     "role": "Army of the North"
+    },
+    {
+     "name": "August Karl von Goeben",
+     "wikidata": "Q65591",
+     "role": "First Army at St. Quentin"
+    }
+   ],
+   "features": {
+    "routeloire": {
+     "line": [
+      [
+       0.6889,
+       47.3901
+      ],
+      [
+       0.9938,
+       47.4955
+      ],
+      [
+       1.3,
+       47.6
+      ],
+      [
+       1.4813,
+       47.7659
+      ],
+      [
+       1.6637,
+       47.9315
+      ],
+      [
+       1.9086,
+       47.9027
+      ],
+      [
+       1.4543,
+       47.9022
+      ],
+      [
+       1.0,
+       47.9
+      ],
+      [
+       0.5988,
+       47.9544
+      ],
+      [
+       0.1968,
+       48.0074
+      ]
+     ]
+    },
+    "lemans": {
+     "active": true,
+     "state": "captured",
+     "by": "g"
+    },
+    "stquentin": {
+     "active": true,
+     "state": "captured",
+     "by": "g"
+    },
+    "occ": {
+     "area": [
+      [
+       2.0104,
+       47.6886
+      ],
+      [
+       0.107,
+       47.7908
+      ],
+      [
+       -0.0921,
+       47.8929
+      ],
+      [
+       -0.139,
+       48.0164
+      ],
+      [
+       -0.0779,
+       48.1371
+      ],
+      [
+       2.0159,
+       50.0289
+      ],
+      [
+       2.1821,
+       50.1068
+      ],
+      [
+       3.316,
+       50.0706
+      ],
+      [
+       5.0495,
+       49.9175
+      ],
+      [
+       8.0621,
+       49.2478
+      ],
+      [
+       8.1766,
+       49.2023
+      ],
+      [
+       8.2777,
+       49.0902
+      ],
+      [
+       8.238,
+       48.9207
+      ],
+      [
+       8.0282,
+       48.8187
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "armistice",
+   "title": "The empire proclaimed at Versailles; the armistice",
+   "time": "18–28 January 1871",
+   "narrative": "On 18 January Wilhelm I was proclaimed German Emperor at the Palace of Versailles, outside the besieged capital; the southern states had joined the confederation on 1 January. No relief army had reached Paris and the city was starving, so Favre went to Versailles on 24 January to negotiate with Bismarck. The government agreed to hand over several forts outside Paris, and a 21-day truce took effect at midnight on 28 January. Gambetta at Bordeaux refused at first and then yielded, standing down on 6 February. Fighting went on in the east, which the French had asked to keep outside the truce.",
+   "positions": {
+    "frnorth": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      1.9267,
+      48.9535
+     ],
+     "text": "German Empire proclaimed",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1871,
+    "month": 1,
+    "end": {
+     "year": 1871,
+     "month": 2
+    }
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "proclaimed 18 January",
+     "show": true
+    },
+    {
+     "name": "Wilhelm I",
+     "wikidata": "Q150652",
+     "role": "proclaimed emperor"
+    },
+    {
+     "name": "Otto von Bismarck",
+     "wikidata": "Q8442",
+     "role": "negotiates the armistice"
+    }
+   ],
+   "features": {
+    "paris": {
+     "state": "captured",
+     "by": "g"
+    },
+    "versailles": {
+     "active": true,
+     "state": "held",
+     "by": "g"
+    },
+    "bordeaux": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "east",
+   "title": "Bourbaki's army and the Swiss border",
+   "time": "January–February 1871",
+   "narrative": "The Army of the East, assembled from Loire remnants under Bourbaki, marched north to relieve Belfort, outnumbering the Germans about 110,000 to 40,000. It reached the Lisaine in mid-January but could not break von Werder's line. The German Southern Army under Manteuffel then drove it into the mountains near the Swiss frontier. Bourbaki tried to kill himself, and on 1 February Clinchant led the last 87,000 across the border near Pontarlier, to be disarmed and interned by the Swiss. Belfort held until the armistice.",
+   "positions": {
+    "freast": {
+     "at": [
+      6.3546,
+      46.904
+     ]
+    },
+    "gsouth": {
+     "at": [
+      6.1,
+      47.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "freast",
+     "type": "advance",
+     "path": [
+      [
+       6.0,
+       47.25
+      ],
+      [
+       6.4,
+       47.5
+      ],
+      [
+       6.75,
+       47.55
+      ],
+      [
+       6.5,
+       47.2
+      ],
+      [
+       6.3546,
+       46.904
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "gsouth",
+     "type": "advance",
+     "path": [
+      [
+       5.33,
+       47.86
+      ],
+      [
+       5.6,
+       47.4
+      ],
+      [
+       6.1,
+       47.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1871,
+    "month": 1,
+    "end": {
+     "year": 1871,
+     "month": 2
+    }
+   },
+   "entities": [
+    {
+     "name": "Justin Clinchant",
+     "wikidata": "Q541546",
+     "role": "takes the army into Switzerland"
+    },
+    {
+     "name": "Edwin von Manteuffel",
+     "wikidata": "Q63558",
+     "role": "Southern Army"
+    }
+   ],
+   "features": {
+    "routeeast": {
+     "active": true,
+     "line": [
+      [
+       6.0,
+       47.25
+      ],
+      [
+       6.1995,
+       47.3752
+      ],
+      [
+       6.4,
+       47.5
+      ],
+      [
+       6.75,
+       47.55
+      ],
+      [
+       6.6246,
+       47.3751
+      ],
+      [
+       6.5,
+       47.2
+      ],
+      [
+       6.3546,
+       46.904
+      ]
+     ]
+    },
+    "belfort": {
+     "active": true,
+     "state": "held",
+     "by": "f"
+    },
+    "pontarlier": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "A new Europe",
+   "time": "February–May 1871",
+   "narrative": "By the Treaty of Frankfurt of 10 May France lost most of Alsace and part of Lorraine to the new empire and agreed to pay a five-billion-franc indemnity, and the Third Republic became France's first lasting republican government. In Paris, after a brief German victory parade on 1 March, resentment at the government's handling of the war fed the Commune, which rose on 18 March. The war showed how railways, the telegraph and staff planning favoured the German armies, and it gave birth to French revanchism, which faded after 1880. Some 44,781 German soldiers died against 138,871 French; one estimate puts French civilian deaths at 450,000.",
+   "positions": {
+    "freast": {
+     "state": "hidden"
+    },
+    "frloire": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1871,
+    "month": 2,
+    "end": {
+     "year": 1871,
+     "month": 5
+    }
+   },
+   "entities": [
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "annexes Alsace-Lorraine",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "role": "survives",
+     "show": true
+    },
+    {
+     "name": "Paris Commune",
+     "wikidata": "Q133132",
+     "role": "rises in March 1871"
+    }
+   ],
+   "features": {
+    "alsace": {
+     "active": true,
+     "state": "captured",
+     "by": "g",
+     "area": [
+      [
+       5.92,
+       49.48
+      ],
+      [
+       6.37,
+       49.47
+      ],
+      [
+       6.55,
+       49.42
+      ],
+      [
+       6.72,
+       49.23
+      ],
+      [
+       6.93,
+       49.22
+      ],
+      [
+       7.1,
+       49.12
+      ],
+      [
+       7.55,
+       49.09
+      ],
+      [
+       7.94,
+       49.05
+      ],
+      [
+       8.23,
+       48.97
+      ],
+      [
+       7.8,
+       48.58
+      ],
+      [
+       7.58,
+       48.05
+      ],
+      [
+       7.57,
+       47.58
+      ],
+      [
+       7.35,
+       47.44
+      ],
+      [
+       7.08,
+       47.5
+      ],
+      [
+       6.95,
+       47.7
+      ],
+      [
+       6.84,
+       47.82
+      ],
+      [
+       7.0,
+       48.05
+      ],
+      [
+       7.12,
+       48.33
+      ],
+      [
+       7.08,
+       48.52
+      ],
+      [
+       6.85,
+       48.62
+      ],
+      [
+       6.6,
+       48.75
+      ],
+      [
+       6.3,
+       48.9
+      ],
+      [
+       6.04,
+       48.99
+      ],
+      [
+       5.98,
+       49.1
+      ],
+      [
+       5.95,
+       49.25
+      ]
+     ]
+    },
+    "strasbourg": {
+     "state": "captured",
+     "by": "g"
+    },
+    "belfort": {
+     "state": "held",
+     "by": "f"
+    }
+   }
+  }
+ ]
+}

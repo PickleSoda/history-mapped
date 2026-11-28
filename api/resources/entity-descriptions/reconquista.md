@@ -1,0 +1,13 @@
+---
+wikidata: Q79791
+name: Reconquista
+---
+The Reconquista, Spanish and Portuguese for reconquest, was the long series of campaigns by northern Iberian Christian realms against Muslim-ruled al-Andalus, which had been part of the Visigothic kingdom before the Muslim conquest that began in 711. It is traditionally dated from the Battle of Covadonga, about 718 or 722, and ended on 2 January 1492, when the Emirate of Granada, the last Muslim state in the peninsula, surrendered to Ferdinand and Isabella.
+
+The background was the collapse of Visigothic rule and the rapid Umayyad conquest. In the far north, in Asturias, a rebel named Pelagius defeated a Muslim force at Covadonga. The Umayyad rulers, based in Cordoba, raided the mountains from time to time but saw little profit in conquering them, and his dynasty slowly extended its control over the north-west, Galicia included. To the east, Charlemagne and his son Louis set up a Frankish march along the Pyrenees: Barcelona fell in 801, and the vassal regions of Pamplona, Aragon and Catalonia formed behind the passes.
+
+The advance was uneven. The kingdom of León grew out of Asturias and settled the Douro basin by presura, a system by which peasants worked and defended abandoned land, and later by fueros, charters that tied frontier towns to the crown. The caliphate of Cordoba checked it for a time, though León and Castile won at Simancas in 939. After the caliphate fell apart into taifa kingdoms, the north demanded tribute and in 1085 Alfonso VI took Toledo. The taifa rulers appealed to the Almoravids, who beat him at Sagrajas in 1086 and halted the southward drive; the Almohads later took their place. Portugal, meanwhile, won independence under Afonso Henriques after Ourique in 1139 and took Lisbon in 1147.
+
+The decisive blow came at Las Navas de Tolosa in 1212, when Castile, Navarre and Aragon together beat the Almohad caliph. Within decades Majorca and Valencia fell to James I of Aragon, Cordoba in 1236 and Seville in 1248 to Ferdinand III of Castile, and the Algarve to Portugal in 1249. By 1252 only Granada survived, as a vassal of Castile. It held out until the Granada War of 1482 to 1492.
+
+The consequences were large: Christian repopulation, the end of Muslim rule, and in the following years conversions and expulsions of Muslims and Jews. Historians still debate the name itself, since the idea of a single continuous reconquest was shaped later, and how far religion, rather than land and tribute, drove the kings. Christian infighting and Muslim infighting both set the pace, and the story told on this map is a simplified outline of a process that lasted nearly eight centuries.

@@ -1,0 +1,13 @@
+---
+wikidata: Q8740
+name: Vietnam War
+---
+The Vietnam War was fought from about 1955 until 30 April 1975 in Vietnam, Laos and Cambodia. It was at once a postcolonial war of national liberation, a civil war and a theatre of the Cold War. On one side stood the communist Democratic Republic of Vietnam in the north, the southern insurgents of the National Liberation Front, and their backers China and the Soviet Union. On the other stood the Republic of Vietnam in the south, the United States, and allies such as South Korea, Australia, Thailand and the Philippines.
+
+The roots lay in the French defeat of 1954. The Geneva settlement divided Vietnam at the 17th parallel, with Ho Chi Minh's communists in Hanoi and the American-backed Ngo Dinh Diem in the south. Hanoi at first held back, then in 1959 approved a people's war and began upgrading the Ho Chi Minh Trail through Laos. In 1960 the National Liberation Front was founded in the borderlands of Tay Ninh, and by the early 1960s the southern government was losing ground to the insurgency.
+
+American involvement escalated sharply in 1964 and 1965. After the Gulf of Tonkin incident of August 1964, Congress authorised the president to widen the war, bombing of the north began under Operation Rolling Thunder, and in March 1965 Marines landed near Da Nang. American strength peaked at 543,400 in April 1969. The Tet Offensive of early 1968 failed to spark a general uprising and cost the communists heavily, but it shocked the American public and fed growing opposition to the war, and peace talks opened in Paris that May.
+
+From 1969 Richard Nixon pursued Vietnamization, handing the ground war to the South Vietnamese army as American troops withdrew. The secret bombing of Cambodia, the 1970 incursion into Cambodia and the failed Lam Son 719 operation in Laos in 1971 were followed by the conventional Easter Offensive of 1972. The Paris Peace Accords of January 1973 ended direct US involvement but left communist troops in the south. In March 1975 the North Vietnamese attacked the Central Highlands at Ban Me Thuot, the South Vietnamese front collapsed within weeks, and Saigon fell on 30 April. Vietnam was reunified in 1976, and Laos and Cambodia also passed under communist rule.
+
+Casualty figures remain debated. Vietnamese dead are estimated between about 966,000 and over 3 million, American dead at 58,281, and more than 3 million people left Indochina as refugees after 1975. The account of a second attack in the Gulf of Tonkin on 4 August 1964 was revised after a document declassified in 2005 showed that it never took place.

@@ -1,0 +1,6148 @@
+{
+ "schema": 3,
+ "slug": "1911-revolution",
+ "kind": "war",
+ "entity": {
+  "name": "1911 Revolution",
+  "wikidata": "Q190517"
+ },
+ "title": "The 1911 Revolution, October 1911 - February 1912",
+ "date_label": "1911-1912",
+ "year": 1911,
+ "period": {
+  "start": {
+   "year": 1911,
+   "month": 10
+  },
+  "end": {
+   "year": 1912,
+   "month": 2
+  }
+ },
+ "camera": {
+  "center": [
+   112.0,
+   33.0
+  ],
+  "zoom": 4.0
+ },
+ "intro": "On 10 October 1911 New Army soldiers in Wuchang rose against the Qing dynasty, the last imperial house of China. Within weeks, province after province renounced the court: Hunan, Shaanxi, Jiangxi, Shanxi and Yunnan in October, Shanghai, Jiangsu and Guangdong in November, Sichuan late that month. The Qing recalled Yuan Shikai, whose Beiyang Army retook Hankou and Hanyang, but the revolutionaries took Nanjing on 2 December. Rather than a long civil war, both sides negotiated. Sun Yat-sen was elected provisional president and the Republic of China began on 1 January 1912, but it was Yuan who brought the six-year-old Puyi to abdicate on 12 February 1912. The story follows the risings, the war around Wuhan and Nanjing, and the bargain that ended the empire.",
+ "outcome": "The Qing dynasty fell on 12 February 1912 and the Republic of China replaced it, with Yuan Shikai set to take power in Beijing.",
+ "uncertainty": "The army movements (the Beiyang advance south by rail, Ma Anliang's column, the united army's approach to Nanjing) are reconstructed from the dated events. Ma's march is not dated in the sources: its start at Lanzhou is assumed, and it is drawn only in the last step, when news of the abdication stopped it. The shaded areas of provinces that renounced the Qing are joined circles round the named cities, plus Hangzhou (Zhejiang, 4 November) and Fuzhou (Fujian, 11 November), not real borders; the Mongolian area is likewise approximate. The 1911 Revolution article says Wuchang and Hanyang fell back to the Qing by 28 November; the Battle of Yangxia article, followed here, has Hankou taken by 1 November and Hanyang on 27 November, with Wuchang still held. Estimates of the Manchus killed at Xi'an run from 10,000 to about 20,000. Where Zhao Erfeng was killed is not stated beyond Sichuan; the marker near Chengdu is a rough placement.",
+ "legend": [
+  {
+   "swatch": "#dc2626",
+   "label": "Provinces turned republican (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Qing and Beiyang movements (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "1911 Revolution - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1911_Revolution",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Yangxia - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Yangxia",
+   "kind": "web"
+  },
+  {
+   "title": "Zhao Erfeng - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zhao_Erfeng",
+   "kind": "web"
+  },
+  {
+   "title": "Ma Anliang - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ma_Anliang",
+   "kind": "web"
+  },
+  {
+   "title": "Li Yuanhong - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Li_Yuanhong",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "q",
+   "name": "Qing court",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Qing dynasty",
+    "wikidata": "Q8733"
+   }
+  },
+  {
+   "id": "r",
+   "name": "Revolutionaries",
+   "color": "#dc2626",
+   "polity": {
+    "name": "Republic of China",
+    "wikidata": "Q13426199"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "wuchang-rev",
+   "side": "r",
+   "kind": "army",
+   "label": "Wuchang rebels"
+  },
+  {
+   "id": "beiyang",
+   "side": "q",
+   "kind": "army",
+   "label": "Beiyang Army"
+  },
+  {
+   "id": "ma",
+   "side": "q",
+   "kind": "army",
+   "label": "Ma Anliang's Gansu troops"
+  },
+  {
+   "id": "united",
+   "side": "r",
+   "kind": "army",
+   "label": "United army (Xu Shaozhen)"
+  }
+ ],
+ "features": [
+  {
+   "id": "wuchang",
+   "kind": "site",
+   "label": "Wuchang",
+   "at": [
+    114.306,
+    30.539
+   ],
+   "entity": {
+    "name": "Wuchang Uprising, 10 October 1911",
+    "wikidata": "Q339291"
+   },
+   "active": false
+  },
+  {
+   "id": "hanyang",
+   "kind": "city",
+   "label": "Hanyang",
+   "at": [
+    114.213,
+    30.557
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hanyang"
+   }
+  },
+  {
+   "id": "changsha",
+   "kind": "city",
+   "label": "Changsha",
+   "at": [
+    112.97,
+    28.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Changsha"
+   }
+  },
+  {
+   "id": "xian",
+   "kind": "city",
+   "label": "Xi'an",
+   "at": [
+    108.942,
+    34.261
+   ],
+   "active": false,
+   "entity": {
+    "name": "Xi'an"
+   }
+  },
+  {
+   "id": "jiujiang",
+   "kind": "city",
+   "label": "Jiujiang",
+   "at": [
+    115.947,
+    29.665
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jiujiang"
+   }
+  },
+  {
+   "id": "taiyuan",
+   "kind": "city",
+   "label": "Taiyuan",
+   "at": [
+    112.544,
+    37.87
+   ],
+   "active": false,
+   "entity": {
+    "name": "Taiyuan"
+   }
+  },
+  {
+   "id": "kunming",
+   "kind": "city",
+   "label": "Kunming",
+   "at": [
+    102.717,
+    25.04
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kunming"
+   }
+  },
+  {
+   "id": "shanghai",
+   "kind": "port",
+   "label": "Shanghai",
+   "at": [
+    121.47,
+    31.231
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shanghai"
+   }
+  },
+  {
+   "id": "zhenjiang",
+   "kind": "city",
+   "label": "Zhenjiang",
+   "at": [
+    119.42,
+    32.19
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zhenjiang"
+   }
+  },
+  {
+   "id": "guangzhou",
+   "kind": "port",
+   "label": "Guangzhou",
+   "at": [
+    113.259,
+    23.129
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guangzhou"
+   }
+  },
+  {
+   "id": "chengdu",
+   "kind": "city",
+   "label": "Chengdu",
+   "at": [
+    104.063,
+    30.66
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chengdu",
+    "wikidata": "Q30002"
+   }
+  },
+  {
+   "id": "nanjing",
+   "kind": "city",
+   "label": "Nanjing",
+   "at": [
+    118.779,
+    32.044
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nanjing"
+   }
+  },
+  {
+   "id": "beijing",
+   "kind": "city",
+   "label": "Beijing",
+   "at": [
+    116.391,
+    39.906
+   ],
+   "active": false,
+   "entity": {
+    "name": "Beijing"
+   }
+  },
+  {
+   "id": "lhasa",
+   "kind": "city",
+   "label": "Lhasa",
+   "at": [
+    91.117,
+    29.654
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lhasa"
+   }
+  },
+  {
+   "id": "urga",
+   "kind": "city",
+   "label": "Urga",
+   "at": [
+    106.92,
+    47.92
+   ],
+   "active": false,
+   "entity": {
+    "name": "Urga"
+   }
+  },
+  {
+   "id": "donghuamen",
+   "kind": "site",
+   "label": "Donghuamen",
+   "at": [
+    116.41,
+    39.91
+   ],
+   "active": false,
+   "entity": {
+    "name": "Donghuamen"
+   }
+  },
+  {
+   "id": "beiyang-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Beiyang Army south by rail, Oct 1911 (reconstructed)",
+   "line": [
+    [
+     116.391,
+     39.906
+    ],
+    [
+     116.1635,
+     39.6447
+    ],
+    [
+     115.9376,
+     39.3829
+    ],
+    [
+     115.7135,
+     39.1206
+    ],
+    [
+     115.491,
+     38.858
+    ],
+    [
+     115.2434,
+     38.655
+    ],
+    [
+     114.9972,
+     38.4515
+    ],
+    [
+     114.7524,
+     38.2475
+    ],
+    [
+     114.509,
+     38.043
+    ],
+    [
+     114.4165,
+     37.7137
+    ],
+    [
+     114.3248,
+     37.3843
+    ],
+    [
+     114.234,
+     37.0549
+    ],
+    [
+     114.1439,
+     36.7254
+    ],
+    [
+     114.0546,
+     36.3958
+    ],
+    [
+     113.966,
+     36.0662
+    ],
+    [
+     113.8782,
+     35.7365
+    ],
+    [
+     113.7911,
+     35.4067
+    ],
+    [
+     113.7047,
+     35.0769
+    ],
+    [
+     113.619,
+     34.747
+    ],
+    [
+     113.6788,
+     34.422
+    ],
+    [
+     113.7382,
+     34.0969
+    ],
+    [
+     113.797,
+     33.7718
+    ],
+    [
+     113.8555,
+     33.4467
+    ],
+    [
+     113.9135,
+     33.1216
+    ],
+    [
+     113.9711,
+     32.7964
+    ],
+    [
+     114.0282,
+     32.4712
+    ],
+    [
+     114.085,
+     32.146
+    ],
+    [
+     114.1225,
+     31.8368
+    ],
+    [
+     114.1597,
+     31.5276
+    ],
+    [
+     114.1967,
+     31.2184
+    ],
+    [
+     114.2335,
+     30.9092
+    ],
+    [
+     114.27,
+     30.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "united-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "United army to Nanjing",
+   "line": [
+    [
+     119.42,
+     32.19
+    ],
+    [
+     119.2099,
+     32.1452
+    ],
+    [
+     119.0,
+     32.1
+    ],
+    [
+     118.779,
+     32.044
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rebel-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Provinces renouncing the Qing (approximate)",
+   "area": [
+    [
+     [
+      115.5589,
+      30.533
+     ],
+     [
+      115.5322,
+      30.3227
+     ],
+     [
+      115.4587,
+      30.1209
+     ],
+     [
+      115.3414,
+      29.9353
+     ],
+     [
+      115.1851,
+      29.7729
+     ],
+     [
+      114.9958,
+      29.6399
+     ],
+     [
+      114.7807,
+      29.5411
+     ],
+     [
+      114.5478,
+      29.4803
+     ],
+     [
+      114.306,
+      29.4598
+     ],
+     [
+      114.0642,
+      29.4803
+     ],
+     [
+      113.8313,
+      29.5411
+     ],
+     [
+      113.6162,
+      29.6399
+     ],
+     [
+      113.4269,
+      29.7729
+     ],
+     [
+      113.2706,
+      29.9353
+     ],
+     [
+      113.1533,
+      30.1209
+     ],
+     [
+      113.0798,
+      30.3227
+     ],
+     [
+      113.0531,
+      30.533
+     ],
+     [
+      113.0745,
+      30.7437
+     ],
+     [
+      113.1435,
+      30.9468
+     ],
+     [
+      113.2577,
+      31.1344
+     ],
+     [
+      113.4129,
+      31.2991
+     ],
+     [
+      113.6033,
+      31.4344
+     ],
+     [
+      113.8215,
+      31.5351
+     ],
+     [
+      114.0588,
+      31.5972
+     ],
+     [
+      114.306,
+      31.6182
+     ],
+     [
+      114.5532,
+      31.5972
+     ],
+     [
+      114.7905,
+      31.5351
+     ],
+     [
+      115.0087,
+      31.4344
+     ],
+     [
+      115.1991,
+      31.2991
+     ],
+     [
+      115.3543,
+      31.1344
+     ],
+     [
+      115.4685,
+      30.9468
+     ],
+     [
+      115.5375,
+      30.7437
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "r"
+  },
+  {
+   "id": "mongol-area",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Bogd Khanate (approximate)",
+   "area": [
+    [
+     99.767,
+     48.9825
+    ],
+    [
+     99.366,
+     49.1531
+    ],
+    [
+     99.1718,
+     49.5461
+    ],
+    [
+     99.4637,
+     49.9133
+    ],
+    [
+     100.0762,
+     50.0372
+    ],
+    [
+     107.2202,
+     48.4209
+    ],
+    [
+     107.6623,
+     48.1312
+    ],
+    [
+     107.7104,
+     47.8197
+    ],
+    [
+     107.3733,
+     47.475
+    ],
+    [
+     106.7761,
+     47.3893
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "r"
+  }
+ ],
+ "steps": [
+  {
+   "id": "wuchang",
+   "title": "The Wuchang Uprising",
+   "time": "10-11 October 1911",
+   "narrative": "Since the late summer, some Hubei New Army units had been sent to neighbouring Sichuan to put down the Railway Protection Movement. A bomb went off by accident among the conspirators on 9 October and the Viceroy Rui Cheng began to hunt them. Squad leader Xiong Bingkun and others refused to wait and rose at seven in the evening of 10 October. By the morning of the 11th the whole of Wuchang was in their hands, and that evening a Hubei military government was announced, with Li Yuanhong, a high-ranking officer reportedly forced into the post, as its governor.",
+   "positions": {
+    "wuchang-rev": {
+     "at": [
+      114.306,
+      30.539
+     ]
+    },
+    "beiyang": {
+     "at": [
+      116.391,
+      39.906
+     ]
+    }
+   },
+   "date": {
+    "year": 1911,
+    "month": 10,
+    "end": {
+     "year": 1911,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     114.3,
+     30.6
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "ruling dynasty",
+     "show": true
+    },
+    {
+     "name": "Wuchang Uprising",
+     "wikidata": "Q339291",
+     "role": "the flashpoint"
+    },
+    {
+     "name": "New Army",
+     "wikidata": "Q1186887",
+     "role": "the mutineers"
+    },
+    {
+     "name": "Li Yuanhong",
+     "wikidata": "Q716136",
+     "role": "first revolutionary governor"
+    }
+   ],
+   "features": {
+    "wuchang": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    }
+   }
+  },
+  {
+   "id": "hunan-shaanxi",
+   "title": "Changsha and Xi'an follow",
+   "time": "22-24 October 1911",
+   "narrative": "On 22 October the revolution spread on two fronts at once. In Hunan, Tongmenghui men and defecting New Army units took Changsha and killed the Qing general. In Shaanxi, the Tongmenghui and the Gelaohui secret society took Xi'an after two days of fighting. Its walled Manchu quarter was stormed and set on fire, and after it fell on 24 October the Manchus of the city were killed; estimates of the dead run from 10,000 to about 20,000.",
+   "date": {
+    "year": 1911,
+    "month": 10,
+    "end": {
+     "year": 1911,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     111.0,
+     32.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Tongmenghui",
+     "wikidata": "Q950326",
+     "role": "organised both risings"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "changsha": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "xian": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "rebel-area": {
+     "active": true,
+     "area": [
+      [
+       [
+        114.1686,
+        27.9842
+       ],
+       [
+        114.097,
+        27.7824
+       ],
+       [
+        113.9825,
+        27.5967
+       ],
+       [
+        113.8298,
+        27.4342
+       ],
+       [
+        113.6447,
+        27.301
+       ],
+       [
+        113.4343,
+        27.2022
+       ],
+       [
+        113.2066,
+        27.1413
+       ],
+       [
+        112.97,
+        27.1208
+       ],
+       [
+        112.7334,
+        27.1413
+       ],
+       [
+        112.5057,
+        27.2022
+       ],
+       [
+        112.2953,
+        27.301
+       ],
+       [
+        112.1102,
+        27.4342
+       ],
+       [
+        111.9575,
+        27.5967
+       ],
+       [
+        111.843,
+        27.7824
+       ],
+       [
+        111.7714,
+        27.9842
+       ],
+       [
+        111.7455,
+        28.1946
+       ],
+       [
+        111.7667,
+        28.4053
+       ],
+       [
+        111.8343,
+        28.6083
+       ],
+       [
+        111.9461,
+        28.7957
+       ],
+       [
+        112.0979,
+        28.9603
+       ],
+       [
+        112.2839,
+        29.0956
+       ],
+       [
+        112.4969,
+        29.1962
+       ],
+       [
+        112.7287,
+        29.2582
+       ],
+       [
+        112.97,
+        29.2792
+       ],
+       [
+        113.2113,
+        29.2582
+       ],
+       [
+        113.4431,
+        29.1962
+       ],
+       [
+        113.6561,
+        29.0956
+       ],
+       [
+        113.8421,
+        28.9603
+       ],
+       [
+        113.9939,
+        28.7957
+       ],
+       [
+        114.1057,
+        28.6083
+       ],
+       [
+        114.1733,
+        28.4053
+       ],
+       [
+        114.1945,
+        28.1946
+       ]
+      ],
+      [
+       [
+        115.4587,
+        30.1209
+       ],
+       [
+        115.3414,
+        29.9353
+       ],
+       [
+        115.1851,
+        29.7729
+       ],
+       [
+        114.9958,
+        29.6399
+       ],
+       [
+        114.7807,
+        29.5411
+       ],
+       [
+        114.5478,
+        29.4803
+       ],
+       [
+        114.306,
+        29.4598
+       ],
+       [
+        114.0642,
+        29.4803
+       ],
+       [
+        113.8313,
+        29.5411
+       ],
+       [
+        113.6162,
+        29.6399
+       ],
+       [
+        113.4269,
+        29.7729
+       ],
+       [
+        113.2706,
+        29.9353
+       ],
+       [
+        113.1533,
+        30.1209
+       ],
+       [
+        113.0798,
+        30.3227
+       ],
+       [
+        113.0531,
+        30.533
+       ],
+       [
+        113.0745,
+        30.7437
+       ],
+       [
+        113.1435,
+        30.9468
+       ],
+       [
+        113.2577,
+        31.1344
+       ],
+       [
+        113.4129,
+        31.2991
+       ],
+       [
+        113.6033,
+        31.4344
+       ],
+       [
+        113.8215,
+        31.5351
+       ],
+       [
+        114.0588,
+        31.5972
+       ],
+       [
+        114.306,
+        31.6182
+       ],
+       [
+        114.5532,
+        31.5972
+       ],
+       [
+        114.7905,
+        31.5351
+       ],
+       [
+        115.0087,
+        31.4344
+       ],
+       [
+        115.1991,
+        31.2991
+       ],
+       [
+        115.3543,
+        31.1344
+       ],
+       [
+        115.4685,
+        30.9468
+       ],
+       [
+        115.5375,
+        30.7437
+       ],
+       [
+        115.5589,
+        30.533
+       ],
+       [
+        115.5322,
+        30.3227
+       ]
+      ],
+      [
+       [
+        110.1424,
+        33.8422
+       ],
+       [
+        110.02,
+        33.6567
+       ],
+       [
+        109.857,
+        33.4945
+       ],
+       [
+        109.6598,
+        33.3616
+       ],
+       [
+        109.4359,
+        33.263
+       ],
+       [
+        109.1936,
+        33.2023
+       ],
+       [
+        108.942,
+        33.1818
+       ],
+       [
+        108.6904,
+        33.2023
+       ],
+       [
+        108.4481,
+        33.263
+       ],
+       [
+        108.2242,
+        33.3616
+       ],
+       [
+        108.027,
+        33.4945
+       ],
+       [
+        107.864,
+        33.6567
+       ],
+       [
+        107.7416,
+        33.8422
+       ],
+       [
+        107.6646,
+        34.0438
+       ],
+       [
+        107.6363,
+        34.2541
+       ],
+       [
+        107.6582,
+        34.4649
+       ],
+       [
+        107.7297,
+        34.668
+       ],
+       [
+        107.8485,
+        34.8557
+       ],
+       [
+        108.0102,
+        35.0206
+       ],
+       [
+        108.2087,
+        35.1561
+       ],
+       [
+        108.4363,
+        35.257
+       ],
+       [
+        108.684,
+        35.3192
+       ],
+       [
+        108.942,
+        35.3402
+       ],
+       [
+        109.2,
+        35.3192
+       ],
+       [
+        109.4477,
+        35.257
+       ],
+       [
+        109.6753,
+        35.1561
+       ],
+       [
+        109.8738,
+        35.0206
+       ],
+       [
+        110.0355,
+        34.8557
+       ],
+       [
+        110.1543,
+        34.668
+       ],
+       [
+        110.2258,
+        34.4649
+       ],
+       [
+        110.2477,
+        34.2541
+       ],
+       [
+        110.2194,
+        34.0438
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "jiangxi-shanxi-yunnan",
+   "title": "Jiujiang, Taiyuan and Kunming",
+   "time": "23-31 October 1911",
+   "narrative": "Garrison after garrison turned. On 23 October Lin Sen and other Tongmenghui members in Jiangxi plotted a revolt of New Army units, a Qing naval fleet also rose against the state, and the Jiujiang Military Government was set up. On 26 October the Beiyang Army, brought south by rail, attacked the northern suburbs of Hankou. On 29 October Yan Xishan led a New Army rising in Taiyuan, where the Manchus and the Qing governor of Shanxi were killed. On 30 October Cai E, Li Genyuan and other officers rose in Yunnan, took Kunming the next day and chose Cai as military governor.",
+   "positions": {
+    "beiyang": {
+     "at": [
+      114.27,
+      30.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "beiyang",
+     "type": "march",
+     "path": [
+      [
+       116.391,
+       39.906
+      ],
+      [
+       115.491,
+       38.858
+      ],
+      [
+       114.509,
+       38.043
+      ],
+      [
+       113.619,
+       34.747
+      ],
+      [
+       114.085,
+       32.146
+      ],
+      [
+       114.27,
+       30.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1911,
+    "month": 10,
+    "end": {
+     "year": 1911,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     110.0,
+     32.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Cai E",
+     "wikidata": "Q702808",
+     "role": "Yunnan military governor"
+    },
+    {
+     "name": "New Army",
+     "wikidata": "Q1186887",
+     "role": "the mutinous troops"
+    },
+    {
+     "name": "Beiyang Army",
+     "wikidata": "Q1144627",
+     "role": "attacked Hankou"
+    }
+   ],
+   "features": {
+    "jiujiang": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "taiyuan": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "kunming": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "rebel-area": {
+     "area": [
+      [
+       [
+        103.8138,
+        24.623
+       ],
+       [
+        103.7026,
+        24.4372
+       ],
+       [
+        103.5541,
+        24.2746
+       ],
+       [
+        103.374,
+        24.1413
+       ],
+       [
+        103.1692,
+        24.0423
+       ],
+       [
+        102.9474,
+        23.9814
+       ],
+       [
+        102.717,
+        23.9608
+       ],
+       [
+        102.4866,
+        23.9814
+       ],
+       [
+        102.2648,
+        24.0423
+       ],
+       [
+        102.06,
+        24.1413
+       ],
+       [
+        101.8799,
+        24.2746
+       ],
+       [
+        101.7314,
+        24.4372
+       ],
+       [
+        101.6202,
+        24.623
+       ],
+       [
+        101.5508,
+        24.8249
+       ],
+       [
+        101.5259,
+        25.0353
+       ],
+       [
+        101.5468,
+        25.246
+       ],
+       [
+        101.6128,
+        25.4489
+       ],
+       [
+        101.7217,
+        25.6362
+       ],
+       [
+        101.8694,
+        25.8007
+       ],
+       [
+        102.0503,
+        25.9358
+       ],
+       [
+        102.2574,
+        26.0363
+       ],
+       [
+        102.4826,
+        26.0983
+       ],
+       [
+        102.717,
+        26.1192
+       ],
+       [
+        102.9514,
+        26.0983
+       ],
+       [
+        103.1766,
+        26.0363
+       ],
+       [
+        103.3837,
+        25.9358
+       ],
+       [
+        103.5646,
+        25.8007
+       ],
+       [
+        103.7123,
+        25.6362
+       ],
+       [
+        103.8212,
+        25.4489
+       ],
+       [
+        103.8872,
+        25.246
+       ],
+       [
+        103.9081,
+        25.0353
+       ],
+       [
+        103.8832,
+        24.8249
+       ]
+      ],
+      [
+       [
+        113.9825,
+        27.5967
+       ],
+       [
+        113.8298,
+        27.4342
+       ],
+       [
+        113.6447,
+        27.301
+       ],
+       [
+        113.4343,
+        27.2022
+       ],
+       [
+        113.2066,
+        27.1413
+       ],
+       [
+        112.97,
+        27.1208
+       ],
+       [
+        112.7334,
+        27.1413
+       ],
+       [
+        112.5057,
+        27.2022
+       ],
+       [
+        112.2953,
+        27.301
+       ],
+       [
+        112.1102,
+        27.4342
+       ],
+       [
+        111.9575,
+        27.5967
+       ],
+       [
+        111.843,
+        27.7824
+       ],
+       [
+        111.7714,
+        27.9842
+       ],
+       [
+        111.7455,
+        28.1946
+       ],
+       [
+        111.7667,
+        28.4053
+       ],
+       [
+        111.8343,
+        28.6083
+       ],
+       [
+        111.9461,
+        28.7957
+       ],
+       [
+        112.0979,
+        28.9603
+       ],
+       [
+        112.2839,
+        29.0956
+       ],
+       [
+        112.4969,
+        29.1962
+       ],
+       [
+        112.7287,
+        29.2582
+       ],
+       [
+        112.97,
+        29.2792
+       ],
+       [
+        113.2113,
+        29.2582
+       ],
+       [
+        113.4431,
+        29.1962
+       ],
+       [
+        113.6561,
+        29.0956
+       ],
+       [
+        113.8421,
+        28.9603
+       ],
+       [
+        113.9939,
+        28.7957
+       ],
+       [
+        114.1057,
+        28.6083
+       ],
+       [
+        114.1733,
+        28.4053
+       ],
+       [
+        114.1945,
+        28.1946
+       ],
+       [
+        114.1686,
+        27.9842
+       ],
+       [
+        114.097,
+        27.7824
+       ]
+      ],
+      [
+       [
+        116.9735,
+        29.0615
+       ],
+       [
+        116.8186,
+        28.8991
+       ],
+       [
+        116.6309,
+        28.7659
+       ],
+       [
+        116.4177,
+        28.6671
+       ],
+       [
+        116.1868,
+        28.6063
+       ],
+       [
+        115.947,
+        28.5858
+       ],
+       [
+        115.7072,
+        28.6063
+       ],
+       [
+        115.4763,
+        28.6671
+       ],
+       [
+        115.2631,
+        28.7659
+       ],
+       [
+        115.0754,
+        28.8991
+       ],
+       [
+        114.9205,
+        29.0615
+       ],
+       [
+        114.8043,
+        29.2471
+       ],
+       [
+        114.7315,
+        29.4489
+       ],
+       [
+        114.7219,
+        29.5257
+       ],
+       [
+        114.5478,
+        29.4803
+       ],
+       [
+        114.306,
+        29.4598
+       ],
+       [
+        114.0642,
+        29.4803
+       ],
+       [
+        113.8313,
+        29.5411
+       ],
+       [
+        113.6162,
+        29.6399
+       ],
+       [
+        113.4269,
+        29.7729
+       ],
+       [
+        113.2706,
+        29.9353
+       ],
+       [
+        113.1533,
+        30.1209
+       ],
+       [
+        113.0798,
+        30.3227
+       ],
+       [
+        113.0531,
+        30.533
+       ],
+       [
+        113.0745,
+        30.7437
+       ],
+       [
+        113.1435,
+        30.9468
+       ],
+       [
+        113.2577,
+        31.1344
+       ],
+       [
+        113.4129,
+        31.2991
+       ],
+       [
+        113.6033,
+        31.4344
+       ],
+       [
+        113.8215,
+        31.5351
+       ],
+       [
+        114.0588,
+        31.5972
+       ],
+       [
+        114.306,
+        31.6182
+       ],
+       [
+        114.5532,
+        31.5972
+       ],
+       [
+        114.7905,
+        31.5351
+       ],
+       [
+        115.0087,
+        31.4344
+       ],
+       [
+        115.1991,
+        31.2991
+       ],
+       [
+        115.3543,
+        31.1344
+       ],
+       [
+        115.4685,
+        30.9468
+       ],
+       [
+        115.5375,
+        30.7437
+       ],
+       [
+        115.5438,
+        30.6815
+       ],
+       [
+        115.7021,
+        30.7232
+       ],
+       [
+        115.947,
+        30.7442
+       ],
+       [
+        116.1919,
+        30.7232
+       ],
+       [
+        116.4271,
+        30.6612
+       ],
+       [
+        116.6433,
+        30.5605
+       ],
+       [
+        116.8319,
+        30.4252
+       ],
+       [
+        116.9859,
+        30.2605
+       ],
+       [
+        117.0991,
+        30.073
+       ],
+       [
+        117.1676,
+        29.8699
+       ],
+       [
+        117.1889,
+        29.6592
+       ],
+       [
+        117.1625,
+        29.4489
+       ],
+       [
+        117.0897,
+        29.2471
+       ]
+      ],
+      [
+       [
+        110.02,
+        33.6567
+       ],
+       [
+        109.857,
+        33.4945
+       ],
+       [
+        109.6598,
+        33.3616
+       ],
+       [
+        109.4359,
+        33.263
+       ],
+       [
+        109.1936,
+        33.2023
+       ],
+       [
+        108.942,
+        33.1818
+       ],
+       [
+        108.6904,
+        33.2023
+       ],
+       [
+        108.4481,
+        33.263
+       ],
+       [
+        108.2242,
+        33.3616
+       ],
+       [
+        108.027,
+        33.4945
+       ],
+       [
+        107.864,
+        33.6567
+       ],
+       [
+        107.7416,
+        33.8422
+       ],
+       [
+        107.6646,
+        34.0438
+       ],
+       [
+        107.6363,
+        34.2541
+       ],
+       [
+        107.6582,
+        34.4649
+       ],
+       [
+        107.7297,
+        34.668
+       ],
+       [
+        107.8485,
+        34.8557
+       ],
+       [
+        108.0102,
+        35.0206
+       ],
+       [
+        108.2087,
+        35.1561
+       ],
+       [
+        108.4363,
+        35.257
+       ],
+       [
+        108.684,
+        35.3192
+       ],
+       [
+        108.942,
+        35.3402
+       ],
+       [
+        109.2,
+        35.3192
+       ],
+       [
+        109.4477,
+        35.257
+       ],
+       [
+        109.6753,
+        35.1561
+       ],
+       [
+        109.8738,
+        35.0206
+       ],
+       [
+        110.0355,
+        34.8557
+       ],
+       [
+        110.1543,
+        34.668
+       ],
+       [
+        110.2258,
+        34.4649
+       ],
+       [
+        110.2477,
+        34.2541
+       ],
+       [
+        110.2194,
+        34.0438
+       ],
+       [
+        110.1424,
+        33.8422
+       ]
+      ],
+      [
+       [
+        113.6715,
+        37.265
+       ],
+       [
+        113.5008,
+        37.103
+       ],
+       [
+        113.2944,
+        36.9703
+       ],
+       [
+        113.0602,
+        36.8718
+       ],
+       [
+        112.807,
+        36.8113
+       ],
+       [
+        112.544,
+        36.7908
+       ],
+       [
+        112.281,
+        36.8113
+       ],
+       [
+        112.0278,
+        36.8718
+       ],
+       [
+        111.7936,
+        36.9703
+       ],
+       [
+        111.5872,
+        37.103
+       ],
+       [
+        111.4165,
+        37.265
+       ],
+       [
+        111.2881,
+        37.4503
+       ],
+       [
+        111.2071,
+        37.6519
+       ],
+       [
+        111.177,
+        37.8621
+       ],
+       [
+        111.1994,
+        38.0729
+       ],
+       [
+        111.2739,
+        38.2762
+       ],
+       [
+        111.398,
+        38.464
+       ],
+       [
+        111.5672,
+        38.6291
+       ],
+       [
+        111.7751,
+        38.7648
+       ],
+       [
+        112.0136,
+        38.8659
+       ],
+       [
+        112.2734,
+        38.9281
+       ],
+       [
+        112.544,
+        38.9492
+       ],
+       [
+        112.8146,
+        38.9281
+       ],
+       [
+        113.0744,
+        38.8659
+       ],
+       [
+        113.3129,
+        38.7648
+       ],
+       [
+        113.5208,
+        38.6291
+       ],
+       [
+        113.69,
+        38.464
+       ],
+       [
+        113.8141,
+        38.2762
+       ],
+       [
+        113.8886,
+        38.0729
+       ],
+       [
+        113.911,
+        37.8621
+       ],
+       [
+        113.8809,
+        37.6519
+       ],
+       [
+        113.7999,
+        37.4503
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "qing-reaction",
+   "title": "Yuan Shikai becomes prime minister",
+   "time": "1-3 November 1911",
+   "narrative": "The Qing court answered in two ways. On 1 November it named Yuan Shikai, leader of the Beiyang Army, prime minister in place of Prince Qing. On 3 November, after a proposal from the constitutional monarchist Cen Chunxuan, it adopted the Nineteen Articles, turning the absolute monarchy into a constitutional one. Huang Xing even cabled Yuan on 9 November to invite him to join the republic. The changes came too late. In the field, Feng Guozhang had ordered Hankou razed, it burned for three days, and by 1 November the Beiyang Army held it.",
+   "date": {
+    "year": 1911,
+    "month": 11,
+    "end": {
+     "year": 1911,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     115.0,
+     35.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Yuan Shikai",
+     "wikidata": "Q210329",
+     "role": "new prime minister"
+    },
+    {
+     "name": "Beiyang Army",
+     "wikidata": "Q1144627",
+     "role": "took Hankou"
+    },
+    {
+     "name": "Puyi",
+     "wikidata": "Q185152",
+     "role": "child emperor"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "shanghai-jiangsu",
+   "title": "Shanghai and Jiangsu",
+   "time": "3-11 November 1911",
+   "narrative": "The lower Yangtze followed. On 3 November Tongmenghui and Guangfuhui members and merchants led by Chen Qimei, Song Jiaoren and others rose in Shanghai with help from local police and took the Jiangnan Workshop on the 4th; on 8 November Chen became military governor. On 5 November the Qing governor Cheng Dequan declared Jiangsu independent under gentry pressure. In Zhenjiang, from 7 November, revolutionaries sacked the Manchu quarter and General Zaimu killed himself. On 11 November a united army under Xu Shaozhen formed there, aimed at Nanjing.",
+   "positions": {
+    "united": {
+     "at": [
+      119.42,
+      32.19
+     ]
+    }
+   },
+   "date": {
+    "year": 1911,
+    "month": 11,
+    "end": {
+     "year": 1911,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     119.8,
+     31.4
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Chen Qimei",
+     "wikidata": "Q715393",
+     "role": "Shanghai military governor"
+    },
+    {
+     "name": "Song Jiaoren",
+     "wikidata": "Q532587",
+     "role": "Tongmenghui leader"
+    },
+    {
+     "name": "Tongmenghui",
+     "wikidata": "Q950326"
+    }
+   ],
+   "features": {
+    "shanghai": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "zhenjiang": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "rebel-area": {
+     "area": [
+      [
+       [
+        103.7026,
+        24.4372
+       ],
+       [
+        103.5541,
+        24.2746
+       ],
+       [
+        103.374,
+        24.1413
+       ],
+       [
+        103.1692,
+        24.0423
+       ],
+       [
+        102.9474,
+        23.9814
+       ],
+       [
+        102.717,
+        23.9608
+       ],
+       [
+        102.4866,
+        23.9814
+       ],
+       [
+        102.2648,
+        24.0423
+       ],
+       [
+        102.06,
+        24.1413
+       ],
+       [
+        101.8799,
+        24.2746
+       ],
+       [
+        101.7314,
+        24.4372
+       ],
+       [
+        101.6202,
+        24.623
+       ],
+       [
+        101.5508,
+        24.8249
+       ],
+       [
+        101.5259,
+        25.0353
+       ],
+       [
+        101.5468,
+        25.246
+       ],
+       [
+        101.6128,
+        25.4489
+       ],
+       [
+        101.7217,
+        25.6362
+       ],
+       [
+        101.8694,
+        25.8007
+       ],
+       [
+        102.0503,
+        25.9358
+       ],
+       [
+        102.2574,
+        26.0363
+       ],
+       [
+        102.4826,
+        26.0983
+       ],
+       [
+        102.717,
+        26.1192
+       ],
+       [
+        102.9514,
+        26.0983
+       ],
+       [
+        103.1766,
+        26.0363
+       ],
+       [
+        103.3837,
+        25.9358
+       ],
+       [
+        103.5646,
+        25.8007
+       ],
+       [
+        103.7123,
+        25.6362
+       ],
+       [
+        103.8212,
+        25.4489
+       ],
+       [
+        103.8872,
+        25.246
+       ],
+       [
+        103.9081,
+        25.0353
+       ],
+       [
+        103.8832,
+        24.8249
+       ],
+       [
+        103.8138,
+        24.623
+       ]
+      ],
+      [
+       [
+        113.9825,
+        27.5967
+       ],
+       [
+        113.8298,
+        27.4342
+       ],
+       [
+        113.6447,
+        27.301
+       ],
+       [
+        113.4343,
+        27.2022
+       ],
+       [
+        113.2066,
+        27.1413
+       ],
+       [
+        112.97,
+        27.1208
+       ],
+       [
+        112.7334,
+        27.1413
+       ],
+       [
+        112.5057,
+        27.2022
+       ],
+       [
+        112.2953,
+        27.301
+       ],
+       [
+        112.1102,
+        27.4342
+       ],
+       [
+        111.9575,
+        27.5967
+       ],
+       [
+        111.843,
+        27.7824
+       ],
+       [
+        111.7714,
+        27.9842
+       ],
+       [
+        111.7455,
+        28.1946
+       ],
+       [
+        111.7667,
+        28.4053
+       ],
+       [
+        111.8343,
+        28.6083
+       ],
+       [
+        111.9461,
+        28.7957
+       ],
+       [
+        112.0979,
+        28.9603
+       ],
+       [
+        112.2839,
+        29.0956
+       ],
+       [
+        112.4969,
+        29.1962
+       ],
+       [
+        112.7287,
+        29.2582
+       ],
+       [
+        112.97,
+        29.2792
+       ],
+       [
+        113.2113,
+        29.2582
+       ],
+       [
+        113.4431,
+        29.1962
+       ],
+       [
+        113.6561,
+        29.0956
+       ],
+       [
+        113.8421,
+        28.9603
+       ],
+       [
+        113.9939,
+        28.7957
+       ],
+       [
+        114.1057,
+        28.6083
+       ],
+       [
+        114.1733,
+        28.4053
+       ],
+       [
+        114.1945,
+        28.1946
+       ],
+       [
+        114.1686,
+        27.9842
+       ],
+       [
+        114.097,
+        27.7824
+       ]
+      ],
+      [
+       [
+        116.9735,
+        29.0615
+       ],
+       [
+        116.8186,
+        28.8991
+       ],
+       [
+        116.6309,
+        28.7659
+       ],
+       [
+        116.4177,
+        28.6671
+       ],
+       [
+        116.1868,
+        28.6063
+       ],
+       [
+        115.947,
+        28.5858
+       ],
+       [
+        115.7072,
+        28.6063
+       ],
+       [
+        115.4763,
+        28.6671
+       ],
+       [
+        115.2631,
+        28.7659
+       ],
+       [
+        115.0754,
+        28.8991
+       ],
+       [
+        114.9205,
+        29.0615
+       ],
+       [
+        114.8043,
+        29.2471
+       ],
+       [
+        114.7315,
+        29.4489
+       ],
+       [
+        114.7219,
+        29.5257
+       ],
+       [
+        114.5478,
+        29.4803
+       ],
+       [
+        114.306,
+        29.4598
+       ],
+       [
+        114.0642,
+        29.4803
+       ],
+       [
+        113.8313,
+        29.5411
+       ],
+       [
+        113.6162,
+        29.6399
+       ],
+       [
+        113.4269,
+        29.7729
+       ],
+       [
+        113.2706,
+        29.9353
+       ],
+       [
+        113.1533,
+        30.1209
+       ],
+       [
+        113.0798,
+        30.3227
+       ],
+       [
+        113.0531,
+        30.533
+       ],
+       [
+        113.0745,
+        30.7437
+       ],
+       [
+        113.1435,
+        30.9468
+       ],
+       [
+        113.2577,
+        31.1344
+       ],
+       [
+        113.4129,
+        31.2991
+       ],
+       [
+        113.6033,
+        31.4344
+       ],
+       [
+        113.8215,
+        31.5351
+       ],
+       [
+        114.0588,
+        31.5972
+       ],
+       [
+        114.306,
+        31.6182
+       ],
+       [
+        114.5532,
+        31.5972
+       ],
+       [
+        114.7905,
+        31.5351
+       ],
+       [
+        115.0087,
+        31.4344
+       ],
+       [
+        115.1991,
+        31.2991
+       ],
+       [
+        115.3543,
+        31.1344
+       ],
+       [
+        115.4685,
+        30.9468
+       ],
+       [
+        115.5375,
+        30.7437
+       ],
+       [
+        115.5438,
+        30.6815
+       ],
+       [
+        115.7021,
+        30.7232
+       ],
+       [
+        115.947,
+        30.7442
+       ],
+       [
+        116.1919,
+        30.7232
+       ],
+       [
+        116.4271,
+        30.6612
+       ],
+       [
+        116.6433,
+        30.5605
+       ],
+       [
+        116.8319,
+        30.4252
+       ],
+       [
+        116.9859,
+        30.2605
+       ],
+       [
+        117.0991,
+        30.073
+       ],
+       [
+        117.1676,
+        29.8699
+       ],
+       [
+        117.1889,
+        29.6592
+       ],
+       [
+        117.1625,
+        29.4489
+       ],
+       [
+        117.0897,
+        29.2471
+       ]
+      ],
+      [
+       [
+        121.2325,
+        29.6464
+       ],
+       [
+        121.0766,
+        29.484
+       ],
+       [
+        120.8878,
+        29.3509
+       ],
+       [
+        120.6733,
+        29.2521
+       ],
+       [
+        120.4412,
+        29.1913
+       ],
+       [
+        120.2,
+        29.1708
+       ],
+       [
+        119.9588,
+        29.1913
+       ],
+       [
+        119.7267,
+        29.2521
+       ],
+       [
+        119.5122,
+        29.3509
+       ],
+       [
+        119.3234,
+        29.484
+       ],
+       [
+        119.1675,
+        29.6464
+       ],
+       [
+        119.0507,
+        29.832
+       ],
+       [
+        118.9774,
+        30.0338
+       ],
+       [
+        118.9508,
+        30.2441
+       ],
+       [
+        118.9721,
+        30.4548
+       ],
+       [
+        119.041,
+        30.6579
+       ],
+       [
+        119.1549,
+        30.8454
+       ],
+       [
+        119.3097,
+        31.0101
+       ],
+       [
+        119.4551,
+        31.1137
+       ],
+       [
+        119.42,
+        31.1108
+       ],
+       [
+        119.1741,
+        31.1313
+       ],
+       [
+        118.9372,
+        31.192
+       ],
+       [
+        118.7184,
+        31.2908
+       ],
+       [
+        118.5258,
+        31.4238
+       ],
+       [
+        118.3666,
+        31.5861
+       ],
+       [
+        118.2472,
+        31.7716
+       ],
+       [
+        118.1722,
+        31.9733
+       ],
+       [
+        118.1449,
+        32.1836
+       ],
+       [
+        118.1665,
+        32.3944
+       ],
+       [
+        118.2365,
+        32.5975
+       ],
+       [
+        118.3527,
+        32.7851
+       ],
+       [
+        118.5106,
+        32.9498
+       ],
+       [
+        118.7044,
+        33.0853
+       ],
+       [
+        118.9266,
+        33.1861
+       ],
+       [
+        119.1683,
+        33.2482
+       ],
+       [
+        119.42,
+        33.2692
+       ],
+       [
+        119.6717,
+        33.2482
+       ],
+       [
+        119.9134,
+        33.1861
+       ],
+       [
+        120.1356,
+        33.0853
+       ],
+       [
+        120.3294,
+        32.9498
+       ],
+       [
+        120.4873,
+        32.7851
+       ],
+       [
+        120.6035,
+        32.5975
+       ],
+       [
+        120.6735,
+        32.3944
+       ],
+       [
+        120.6951,
+        32.1836
+       ],
+       [
+        120.6802,
+        32.0686
+       ],
+       [
+        120.7621,
+        32.1264
+       ],
+       [
+        120.9818,
+        32.2271
+       ],
+       [
+        121.221,
+        32.2892
+       ],
+       [
+        121.47,
+        32.3102
+       ],
+       [
+        121.719,
+        32.2892
+       ],
+       [
+        121.9582,
+        32.2271
+       ],
+       [
+        122.1779,
+        32.1264
+       ],
+       [
+        122.3697,
+        31.991
+       ],
+       [
+        122.5261,
+        31.8263
+       ],
+       [
+        122.6411,
+        31.6387
+       ],
+       [
+        122.7105,
+        31.4356
+       ],
+       [
+        122.732,
+        31.2248
+       ],
+       [
+        122.705,
+        31.0146
+       ],
+       [
+        122.6309,
+        30.8128
+       ],
+       [
+        122.5128,
+        30.6272
+       ],
+       [
+        122.3553,
+        30.4649
+       ],
+       [
+        122.1646,
+        30.3318
+       ],
+       [
+        121.948,
+        30.2331
+       ],
+       [
+        121.7135,
+        30.1723
+       ],
+       [
+        121.47,
+        30.1518
+       ],
+       [
+        121.4379,
+        30.1545
+       ],
+       [
+        121.4226,
+        30.0338
+       ],
+       [
+        121.3493,
+        29.832
+       ]
+      ],
+      [
+       [
+        109.857,
+        33.4945
+       ],
+       [
+        109.6598,
+        33.3616
+       ],
+       [
+        109.4359,
+        33.263
+       ],
+       [
+        109.1936,
+        33.2023
+       ],
+       [
+        108.942,
+        33.1818
+       ],
+       [
+        108.6904,
+        33.2023
+       ],
+       [
+        108.4481,
+        33.263
+       ],
+       [
+        108.2242,
+        33.3616
+       ],
+       [
+        108.027,
+        33.4945
+       ],
+       [
+        107.864,
+        33.6567
+       ],
+       [
+        107.7416,
+        33.8422
+       ],
+       [
+        107.6646,
+        34.0438
+       ],
+       [
+        107.6363,
+        34.2541
+       ],
+       [
+        107.6582,
+        34.4649
+       ],
+       [
+        107.7297,
+        34.668
+       ],
+       [
+        107.8485,
+        34.8557
+       ],
+       [
+        108.0102,
+        35.0206
+       ],
+       [
+        108.2087,
+        35.1561
+       ],
+       [
+        108.4363,
+        35.257
+       ],
+       [
+        108.684,
+        35.3192
+       ],
+       [
+        108.942,
+        35.3402
+       ],
+       [
+        109.2,
+        35.3192
+       ],
+       [
+        109.4477,
+        35.257
+       ],
+       [
+        109.6753,
+        35.1561
+       ],
+       [
+        109.8738,
+        35.0206
+       ],
+       [
+        110.0355,
+        34.8557
+       ],
+       [
+        110.1543,
+        34.668
+       ],
+       [
+        110.2258,
+        34.4649
+       ],
+       [
+        110.2477,
+        34.2541
+       ],
+       [
+        110.2194,
+        34.0438
+       ],
+       [
+        110.1424,
+        33.8422
+       ],
+       [
+        110.02,
+        33.6567
+       ]
+      ],
+      [
+       [
+        113.5008,
+        37.103
+       ],
+       [
+        113.2944,
+        36.9703
+       ],
+       [
+        113.0602,
+        36.8718
+       ],
+       [
+        112.807,
+        36.8113
+       ],
+       [
+        112.544,
+        36.7908
+       ],
+       [
+        112.281,
+        36.8113
+       ],
+       [
+        112.0278,
+        36.8718
+       ],
+       [
+        111.7936,
+        36.9703
+       ],
+       [
+        111.5872,
+        37.103
+       ],
+       [
+        111.4165,
+        37.265
+       ],
+       [
+        111.2881,
+        37.4503
+       ],
+       [
+        111.2071,
+        37.6519
+       ],
+       [
+        111.177,
+        37.8621
+       ],
+       [
+        111.1994,
+        38.0729
+       ],
+       [
+        111.2739,
+        38.2762
+       ],
+       [
+        111.398,
+        38.464
+       ],
+       [
+        111.5672,
+        38.6291
+       ],
+       [
+        111.7751,
+        38.7648
+       ],
+       [
+        112.0136,
+        38.8659
+       ],
+       [
+        112.2734,
+        38.9281
+       ],
+       [
+        112.544,
+        38.9492
+       ],
+       [
+        112.8146,
+        38.9281
+       ],
+       [
+        113.0744,
+        38.8659
+       ],
+       [
+        113.3129,
+        38.7648
+       ],
+       [
+        113.5208,
+        38.6291
+       ],
+       [
+        113.69,
+        38.464
+       ],
+       [
+        113.8141,
+        38.2762
+       ],
+       [
+        113.8886,
+        38.0729
+       ],
+       [
+        113.911,
+        37.8621
+       ],
+       [
+        113.8809,
+        37.6519
+       ],
+       [
+        113.7999,
+        37.4503
+       ],
+       [
+        113.6715,
+        37.265
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "guangdong",
+   "title": "Guangdong declares independence",
+   "time": "8-9 November 1911",
+   "narrative": "In the far south, near the end of October, the Tongmenghui's Chen Jiongming and others raised local militias in Huazhou, Nanhai, Sunde and Sanshui. On 8 November Hu Hanmin persuaded Generals Li Zhun and Long Jiguang of the Guangdong Navy to back the revolution, and the Qing viceroy Zhang Mingqi had to negotiate with local representatives. On 9 November Guangdong declared independence and elected Hu Hanmin and Chen Jiongming chief and vice-governor; Chen also captured Huizhou. Whether the European colonies of Hong Kong and Macau would pass to the new government was not yet known.",
+   "date": {
+    "year": 1911,
+    "month": 11,
+    "end": {
+     "year": 1911,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     112.0,
+     25.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Hu Hanmin",
+     "wikidata": "Q709979",
+     "role": "Guangdong chief governor"
+    },
+    {
+     "name": "Tongmenghui",
+     "wikidata": "Q950326"
+    }
+   ],
+   "features": {
+    "guangzhou": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "rebel-area": {
+     "area": [
+      [
+       [
+        114.2304,
+        22.5265
+       ],
+       [
+        114.0841,
+        22.3638
+       ],
+       [
+        113.9067,
+        22.2304
+       ],
+       [
+        113.7048,
+        22.1313
+       ],
+       [
+        113.4862,
+        22.0704
+       ],
+       [
+        113.259,
+        22.0498
+       ],
+       [
+        113.0318,
+        22.0704
+       ],
+       [
+        112.8132,
+        22.1313
+       ],
+       [
+        112.6113,
+        22.2304
+       ],
+       [
+        112.4339,
+        22.3638
+       ],
+       [
+        112.2876,
+        22.5265
+       ],
+       [
+        112.1781,
+        22.7123
+       ],
+       [
+        112.1099,
+        22.9143
+       ],
+       [
+        112.0855,
+        23.1247
+       ],
+       [
+        112.1063,
+        23.3353
+       ],
+       [
+        112.1715,
+        23.5382
+       ],
+       [
+        112.2789,
+        23.7255
+       ],
+       [
+        112.4244,
+        23.8899
+       ],
+       [
+        112.6026,
+        24.0249
+       ],
+       [
+        112.8065,
+        24.1254
+       ],
+       [
+        113.0282,
+        24.1873
+       ],
+       [
+        113.259,
+        24.2082
+       ],
+       [
+        113.4898,
+        24.1873
+       ],
+       [
+        113.7115,
+        24.1254
+       ],
+       [
+        113.9154,
+        24.0249
+       ],
+       [
+        114.0936,
+        23.8899
+       ],
+       [
+        114.2391,
+        23.7255
+       ],
+       [
+        114.3465,
+        23.5382
+       ],
+       [
+        114.4117,
+        23.3353
+       ],
+       [
+        114.4325,
+        23.1247
+       ],
+       [
+        114.4081,
+        22.9143
+       ],
+       [
+        114.3399,
+        22.7123
+       ]
+      ],
+      [
+       [
+        103.7026,
+        24.4372
+       ],
+       [
+        103.5541,
+        24.2746
+       ],
+       [
+        103.374,
+        24.1413
+       ],
+       [
+        103.1692,
+        24.0423
+       ],
+       [
+        102.9474,
+        23.9814
+       ],
+       [
+        102.717,
+        23.9608
+       ],
+       [
+        102.4866,
+        23.9814
+       ],
+       [
+        102.2648,
+        24.0423
+       ],
+       [
+        102.06,
+        24.1413
+       ],
+       [
+        101.8799,
+        24.2746
+       ],
+       [
+        101.7314,
+        24.4372
+       ],
+       [
+        101.6202,
+        24.623
+       ],
+       [
+        101.5508,
+        24.8249
+       ],
+       [
+        101.5259,
+        25.0353
+       ],
+       [
+        101.5468,
+        25.246
+       ],
+       [
+        101.6128,
+        25.4489
+       ],
+       [
+        101.7217,
+        25.6362
+       ],
+       [
+        101.8694,
+        25.8007
+       ],
+       [
+        102.0503,
+        25.9358
+       ],
+       [
+        102.2574,
+        26.0363
+       ],
+       [
+        102.4826,
+        26.0983
+       ],
+       [
+        102.717,
+        26.1192
+       ],
+       [
+        102.9514,
+        26.0983
+       ],
+       [
+        103.1766,
+        26.0363
+       ],
+       [
+        103.3837,
+        25.9358
+       ],
+       [
+        103.5646,
+        25.8007
+       ],
+       [
+        103.7123,
+        25.6362
+       ],
+       [
+        103.8212,
+        25.4489
+       ],
+       [
+        103.8872,
+        25.246
+       ],
+       [
+        103.9081,
+        25.0353
+       ],
+       [
+        103.8832,
+        24.8249
+       ],
+       [
+        103.8138,
+        24.623
+       ]
+      ],
+      [
+       [
+        113.9825,
+        27.5967
+       ],
+       [
+        113.8298,
+        27.4342
+       ],
+       [
+        113.6447,
+        27.301
+       ],
+       [
+        113.4343,
+        27.2022
+       ],
+       [
+        113.2066,
+        27.1413
+       ],
+       [
+        112.97,
+        27.1208
+       ],
+       [
+        112.7334,
+        27.1413
+       ],
+       [
+        112.5057,
+        27.2022
+       ],
+       [
+        112.2953,
+        27.301
+       ],
+       [
+        112.1102,
+        27.4342
+       ],
+       [
+        111.9575,
+        27.5967
+       ],
+       [
+        111.843,
+        27.7824
+       ],
+       [
+        111.7714,
+        27.9842
+       ],
+       [
+        111.7455,
+        28.1946
+       ],
+       [
+        111.7667,
+        28.4053
+       ],
+       [
+        111.8343,
+        28.6083
+       ],
+       [
+        111.9461,
+        28.7957
+       ],
+       [
+        112.0979,
+        28.9603
+       ],
+       [
+        112.2839,
+        29.0956
+       ],
+       [
+        112.4969,
+        29.1962
+       ],
+       [
+        112.7287,
+        29.2582
+       ],
+       [
+        112.97,
+        29.2792
+       ],
+       [
+        113.2113,
+        29.2582
+       ],
+       [
+        113.4431,
+        29.1962
+       ],
+       [
+        113.6561,
+        29.0956
+       ],
+       [
+        113.8421,
+        28.9603
+       ],
+       [
+        113.9939,
+        28.7957
+       ],
+       [
+        114.1057,
+        28.6083
+       ],
+       [
+        114.1733,
+        28.4053
+       ],
+       [
+        114.1945,
+        28.1946
+       ],
+       [
+        114.1686,
+        27.9842
+       ],
+       [
+        114.097,
+        27.7824
+       ]
+      ],
+      [
+       [
+        116.8186,
+        28.8991
+       ],
+       [
+        116.6309,
+        28.7659
+       ],
+       [
+        116.4177,
+        28.6671
+       ],
+       [
+        116.1868,
+        28.6063
+       ],
+       [
+        115.947,
+        28.5858
+       ],
+       [
+        115.7072,
+        28.6063
+       ],
+       [
+        115.4763,
+        28.6671
+       ],
+       [
+        115.2631,
+        28.7659
+       ],
+       [
+        115.0754,
+        28.8991
+       ],
+       [
+        114.9205,
+        29.0615
+       ],
+       [
+        114.8043,
+        29.2471
+       ],
+       [
+        114.7315,
+        29.4489
+       ],
+       [
+        114.7219,
+        29.5257
+       ],
+       [
+        114.5478,
+        29.4803
+       ],
+       [
+        114.306,
+        29.4598
+       ],
+       [
+        114.0642,
+        29.4803
+       ],
+       [
+        113.8313,
+        29.5411
+       ],
+       [
+        113.6162,
+        29.6399
+       ],
+       [
+        113.4269,
+        29.7729
+       ],
+       [
+        113.2706,
+        29.9353
+       ],
+       [
+        113.1533,
+        30.1209
+       ],
+       [
+        113.0798,
+        30.3227
+       ],
+       [
+        113.0531,
+        30.533
+       ],
+       [
+        113.0745,
+        30.7437
+       ],
+       [
+        113.1435,
+        30.9468
+       ],
+       [
+        113.2577,
+        31.1344
+       ],
+       [
+        113.4129,
+        31.2991
+       ],
+       [
+        113.6033,
+        31.4344
+       ],
+       [
+        113.8215,
+        31.5351
+       ],
+       [
+        114.0588,
+        31.5972
+       ],
+       [
+        114.306,
+        31.6182
+       ],
+       [
+        114.5532,
+        31.5972
+       ],
+       [
+        114.7905,
+        31.5351
+       ],
+       [
+        115.0087,
+        31.4344
+       ],
+       [
+        115.1991,
+        31.2991
+       ],
+       [
+        115.3543,
+        31.1344
+       ],
+       [
+        115.4685,
+        30.9468
+       ],
+       [
+        115.5375,
+        30.7437
+       ],
+       [
+        115.5438,
+        30.6815
+       ],
+       [
+        115.7021,
+        30.7232
+       ],
+       [
+        115.947,
+        30.7442
+       ],
+       [
+        116.1919,
+        30.7232
+       ],
+       [
+        116.4271,
+        30.6612
+       ],
+       [
+        116.6433,
+        30.5605
+       ],
+       [
+        116.8319,
+        30.4252
+       ],
+       [
+        116.9859,
+        30.2605
+       ],
+       [
+        117.0991,
+        30.073
+       ],
+       [
+        117.1676,
+        29.8699
+       ],
+       [
+        117.1889,
+        29.6592
+       ],
+       [
+        117.1625,
+        29.4489
+       ],
+       [
+        117.0897,
+        29.2471
+       ],
+       [
+        116.9735,
+        29.0615
+       ]
+      ],
+      [
+       [
+        121.0766,
+        29.484
+       ],
+       [
+        120.8878,
+        29.3509
+       ],
+       [
+        120.6733,
+        29.2521
+       ],
+       [
+        120.4412,
+        29.1913
+       ],
+       [
+        120.2,
+        29.1708
+       ],
+       [
+        119.9588,
+        29.1913
+       ],
+       [
+        119.7267,
+        29.2521
+       ],
+       [
+        119.5122,
+        29.3509
+       ],
+       [
+        119.3234,
+        29.484
+       ],
+       [
+        119.1675,
+        29.6464
+       ],
+       [
+        119.0507,
+        29.832
+       ],
+       [
+        118.9774,
+        30.0338
+       ],
+       [
+        118.9508,
+        30.2441
+       ],
+       [
+        118.9721,
+        30.4548
+       ],
+       [
+        119.041,
+        30.6579
+       ],
+       [
+        119.1549,
+        30.8454
+       ],
+       [
+        119.3097,
+        31.0101
+       ],
+       [
+        119.4551,
+        31.1137
+       ],
+       [
+        119.42,
+        31.1108
+       ],
+       [
+        119.1741,
+        31.1313
+       ],
+       [
+        118.9372,
+        31.192
+       ],
+       [
+        118.7184,
+        31.2908
+       ],
+       [
+        118.5258,
+        31.4238
+       ],
+       [
+        118.3666,
+        31.5861
+       ],
+       [
+        118.2472,
+        31.7716
+       ],
+       [
+        118.1722,
+        31.9733
+       ],
+       [
+        118.1449,
+        32.1836
+       ],
+       [
+        118.1665,
+        32.3944
+       ],
+       [
+        118.2365,
+        32.5975
+       ],
+       [
+        118.3527,
+        32.7851
+       ],
+       [
+        118.5106,
+        32.9498
+       ],
+       [
+        118.7044,
+        33.0853
+       ],
+       [
+        118.9266,
+        33.1861
+       ],
+       [
+        119.1683,
+        33.2482
+       ],
+       [
+        119.42,
+        33.2692
+       ],
+       [
+        119.6717,
+        33.2482
+       ],
+       [
+        119.9134,
+        33.1861
+       ],
+       [
+        120.1356,
+        33.0853
+       ],
+       [
+        120.3294,
+        32.9498
+       ],
+       [
+        120.4873,
+        32.7851
+       ],
+       [
+        120.6035,
+        32.5975
+       ],
+       [
+        120.6735,
+        32.3944
+       ],
+       [
+        120.6951,
+        32.1836
+       ],
+       [
+        120.6802,
+        32.0686
+       ],
+       [
+        120.7621,
+        32.1264
+       ],
+       [
+        120.9818,
+        32.2271
+       ],
+       [
+        121.221,
+        32.2892
+       ],
+       [
+        121.47,
+        32.3102
+       ],
+       [
+        121.719,
+        32.2892
+       ],
+       [
+        121.9582,
+        32.2271
+       ],
+       [
+        122.1779,
+        32.1264
+       ],
+       [
+        122.3697,
+        31.991
+       ],
+       [
+        122.5261,
+        31.8263
+       ],
+       [
+        122.6411,
+        31.6387
+       ],
+       [
+        122.7105,
+        31.4356
+       ],
+       [
+        122.732,
+        31.2248
+       ],
+       [
+        122.705,
+        31.0146
+       ],
+       [
+        122.6309,
+        30.8128
+       ],
+       [
+        122.5128,
+        30.6272
+       ],
+       [
+        122.3553,
+        30.4649
+       ],
+       [
+        122.1646,
+        30.3318
+       ],
+       [
+        121.948,
+        30.2331
+       ],
+       [
+        121.7135,
+        30.1723
+       ],
+       [
+        121.47,
+        30.1518
+       ],
+       [
+        121.4379,
+        30.1545
+       ],
+       [
+        121.4226,
+        30.0338
+       ],
+       [
+        121.3493,
+        29.832
+       ],
+       [
+        121.2325,
+        29.6464
+       ]
+      ],
+      [
+       [
+        109.857,
+        33.4945
+       ],
+       [
+        109.6598,
+        33.3616
+       ],
+       [
+        109.4359,
+        33.263
+       ],
+       [
+        109.1936,
+        33.2023
+       ],
+       [
+        108.942,
+        33.1818
+       ],
+       [
+        108.6904,
+        33.2023
+       ],
+       [
+        108.4481,
+        33.263
+       ],
+       [
+        108.2242,
+        33.3616
+       ],
+       [
+        108.027,
+        33.4945
+       ],
+       [
+        107.864,
+        33.6567
+       ],
+       [
+        107.7416,
+        33.8422
+       ],
+       [
+        107.6646,
+        34.0438
+       ],
+       [
+        107.6363,
+        34.2541
+       ],
+       [
+        107.6582,
+        34.4649
+       ],
+       [
+        107.7297,
+        34.668
+       ],
+       [
+        107.8485,
+        34.8557
+       ],
+       [
+        108.0102,
+        35.0206
+       ],
+       [
+        108.2087,
+        35.1561
+       ],
+       [
+        108.4363,
+        35.257
+       ],
+       [
+        108.684,
+        35.3192
+       ],
+       [
+        108.942,
+        35.3402
+       ],
+       [
+        109.2,
+        35.3192
+       ],
+       [
+        109.4477,
+        35.257
+       ],
+       [
+        109.6753,
+        35.1561
+       ],
+       [
+        109.8738,
+        35.0206
+       ],
+       [
+        110.0355,
+        34.8557
+       ],
+       [
+        110.1543,
+        34.668
+       ],
+       [
+        110.2258,
+        34.4649
+       ],
+       [
+        110.2477,
+        34.2541
+       ],
+       [
+        110.2194,
+        34.0438
+       ],
+       [
+        110.1424,
+        33.8422
+       ],
+       [
+        110.02,
+        33.6567
+       ]
+      ],
+      [
+       [
+        113.5008,
+        37.103
+       ],
+       [
+        113.2944,
+        36.9703
+       ],
+       [
+        113.0602,
+        36.8718
+       ],
+       [
+        112.807,
+        36.8113
+       ],
+       [
+        112.544,
+        36.7908
+       ],
+       [
+        112.281,
+        36.8113
+       ],
+       [
+        112.0278,
+        36.8718
+       ],
+       [
+        111.7936,
+        36.9703
+       ],
+       [
+        111.5872,
+        37.103
+       ],
+       [
+        111.4165,
+        37.265
+       ],
+       [
+        111.2881,
+        37.4503
+       ],
+       [
+        111.2071,
+        37.6519
+       ],
+       [
+        111.177,
+        37.8621
+       ],
+       [
+        111.1994,
+        38.0729
+       ],
+       [
+        111.2739,
+        38.2762
+       ],
+       [
+        111.398,
+        38.464
+       ],
+       [
+        111.5672,
+        38.6291
+       ],
+       [
+        111.7751,
+        38.7648
+       ],
+       [
+        112.0136,
+        38.8659
+       ],
+       [
+        112.2734,
+        38.9281
+       ],
+       [
+        112.544,
+        38.9492
+       ],
+       [
+        112.8146,
+        38.9281
+       ],
+       [
+        113.0744,
+        38.8659
+       ],
+       [
+        113.3129,
+        38.7648
+       ],
+       [
+        113.5208,
+        38.6291
+       ],
+       [
+        113.69,
+        38.464
+       ],
+       [
+        113.8141,
+        38.2762
+       ],
+       [
+        113.8886,
+        38.0729
+       ],
+       [
+        113.911,
+        37.8621
+       ],
+       [
+        113.8809,
+        37.6519
+       ],
+       [
+        113.7999,
+        37.4503
+       ],
+       [
+        113.6715,
+        37.265
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sichuan",
+   "title": "Sichuan breaks away",
+   "time": "21-27 November 1911",
+   "narrative": "Sichuan, home of the railway protests that had drawn Hubei's troops west, broke away in late November. On 21 November Guang'an organised the Great Han Shu Northern Military Government. On 22 November Chengdu and Sichuan declared independence, and by the 27th the Great Han Sichuan Military Government stood, headed by Pu Dianzun. Duanfang, the railway superintendent and banner officer who had led New Army troops against the protests, was also killed.",
+   "date": {
+    "year": 1911,
+    "month": 11,
+    "end": {
+     "year": 1911,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     106.0,
+     30.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Chengdu",
+     "wikidata": "Q30002",
+     "role": "provincial capital"
+    }
+   ],
+   "features": {
+    "chengdu": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "rebel-area": {
+     "area": [
+      [
+       [
+        114.2304,
+        22.5265
+       ],
+       [
+        114.0841,
+        22.3638
+       ],
+       [
+        113.9067,
+        22.2304
+       ],
+       [
+        113.7048,
+        22.1313
+       ],
+       [
+        113.4862,
+        22.0704
+       ],
+       [
+        113.259,
+        22.0498
+       ],
+       [
+        113.0318,
+        22.0704
+       ],
+       [
+        112.8132,
+        22.1313
+       ],
+       [
+        112.6113,
+        22.2304
+       ],
+       [
+        112.4339,
+        22.3638
+       ],
+       [
+        112.2876,
+        22.5265
+       ],
+       [
+        112.1781,
+        22.7123
+       ],
+       [
+        112.1099,
+        22.9143
+       ],
+       [
+        112.0855,
+        23.1247
+       ],
+       [
+        112.1063,
+        23.3353
+       ],
+       [
+        112.1715,
+        23.5382
+       ],
+       [
+        112.2789,
+        23.7255
+       ],
+       [
+        112.4244,
+        23.8899
+       ],
+       [
+        112.6026,
+        24.0249
+       ],
+       [
+        112.8065,
+        24.1254
+       ],
+       [
+        113.0282,
+        24.1873
+       ],
+       [
+        113.259,
+        24.2082
+       ],
+       [
+        113.4898,
+        24.1873
+       ],
+       [
+        113.7115,
+        24.1254
+       ],
+       [
+        113.9154,
+        24.0249
+       ],
+       [
+        114.0936,
+        23.8899
+       ],
+       [
+        114.2391,
+        23.7255
+       ],
+       [
+        114.3465,
+        23.5382
+       ],
+       [
+        114.4117,
+        23.3353
+       ],
+       [
+        114.4325,
+        23.1247
+       ],
+       [
+        114.4081,
+        22.9143
+       ],
+       [
+        114.3399,
+        22.7123
+       ]
+      ],
+      [
+       [
+        103.5541,
+        24.2746
+       ],
+       [
+        103.374,
+        24.1413
+       ],
+       [
+        103.1692,
+        24.0423
+       ],
+       [
+        102.9474,
+        23.9814
+       ],
+       [
+        102.717,
+        23.9608
+       ],
+       [
+        102.4866,
+        23.9814
+       ],
+       [
+        102.2648,
+        24.0423
+       ],
+       [
+        102.06,
+        24.1413
+       ],
+       [
+        101.8799,
+        24.2746
+       ],
+       [
+        101.7314,
+        24.4372
+       ],
+       [
+        101.6202,
+        24.623
+       ],
+       [
+        101.5508,
+        24.8249
+       ],
+       [
+        101.5259,
+        25.0353
+       ],
+       [
+        101.5468,
+        25.246
+       ],
+       [
+        101.6128,
+        25.4489
+       ],
+       [
+        101.7217,
+        25.6362
+       ],
+       [
+        101.8694,
+        25.8007
+       ],
+       [
+        102.0503,
+        25.9358
+       ],
+       [
+        102.2574,
+        26.0363
+       ],
+       [
+        102.4826,
+        26.0983
+       ],
+       [
+        102.717,
+        26.1192
+       ],
+       [
+        102.9514,
+        26.0983
+       ],
+       [
+        103.1766,
+        26.0363
+       ],
+       [
+        103.3837,
+        25.9358
+       ],
+       [
+        103.5646,
+        25.8007
+       ],
+       [
+        103.7123,
+        25.6362
+       ],
+       [
+        103.8212,
+        25.4489
+       ],
+       [
+        103.8872,
+        25.246
+       ],
+       [
+        103.9081,
+        25.0353
+       ],
+       [
+        103.8832,
+        24.8249
+       ],
+       [
+        103.8138,
+        24.623
+       ],
+       [
+        103.7026,
+        24.4372
+       ]
+      ],
+      [
+       [
+        113.8298,
+        27.4342
+       ],
+       [
+        113.6447,
+        27.301
+       ],
+       [
+        113.4343,
+        27.2022
+       ],
+       [
+        113.2066,
+        27.1413
+       ],
+       [
+        112.97,
+        27.1208
+       ],
+       [
+        112.7334,
+        27.1413
+       ],
+       [
+        112.5057,
+        27.2022
+       ],
+       [
+        112.2953,
+        27.301
+       ],
+       [
+        112.1102,
+        27.4342
+       ],
+       [
+        111.9575,
+        27.5967
+       ],
+       [
+        111.843,
+        27.7824
+       ],
+       [
+        111.7714,
+        27.9842
+       ],
+       [
+        111.7455,
+        28.1946
+       ],
+       [
+        111.7667,
+        28.4053
+       ],
+       [
+        111.8343,
+        28.6083
+       ],
+       [
+        111.9461,
+        28.7957
+       ],
+       [
+        112.0979,
+        28.9603
+       ],
+       [
+        112.2839,
+        29.0956
+       ],
+       [
+        112.4969,
+        29.1962
+       ],
+       [
+        112.7287,
+        29.2582
+       ],
+       [
+        112.97,
+        29.2792
+       ],
+       [
+        113.2113,
+        29.2582
+       ],
+       [
+        113.4431,
+        29.1962
+       ],
+       [
+        113.6561,
+        29.0956
+       ],
+       [
+        113.8421,
+        28.9603
+       ],
+       [
+        113.9939,
+        28.7957
+       ],
+       [
+        114.1057,
+        28.6083
+       ],
+       [
+        114.1733,
+        28.4053
+       ],
+       [
+        114.1945,
+        28.1946
+       ],
+       [
+        114.1686,
+        27.9842
+       ],
+       [
+        114.097,
+        27.7824
+       ],
+       [
+        113.9825,
+        27.5967
+       ]
+      ],
+      [
+       [
+        105.0997,
+        30.0563
+       ],
+       [
+        104.9432,
+        29.8939
+       ],
+       [
+        104.7536,
+        29.7609
+       ],
+       [
+        104.5382,
+        29.6621
+       ],
+       [
+        104.3051,
+        29.6013
+       ],
+       [
+        104.063,
+        29.5808
+       ],
+       [
+        103.8209,
+        29.6013
+       ],
+       [
+        103.5878,
+        29.6621
+       ],
+       [
+        103.3724,
+        29.7609
+       ],
+       [
+        103.1828,
+        29.8939
+       ],
+       [
+        103.0263,
+        30.0563
+       ],
+       [
+        102.9089,
+        30.2419
+       ],
+       [
+        102.8353,
+        30.4437
+       ],
+       [
+        102.8085,
+        30.654
+       ],
+       [
+        102.8299,
+        30.8647
+       ],
+       [
+        102.899,
+        31.0678
+       ],
+       [
+        103.0134,
+        31.2553
+       ],
+       [
+        103.1688,
+        31.42
+       ],
+       [
+        103.3594,
+        31.5554
+       ],
+       [
+        103.5778,
+        31.6561
+       ],
+       [
+        103.8155,
+        31.7182
+       ],
+       [
+        104.063,
+        31.7392
+       ],
+       [
+        104.3105,
+        31.7182
+       ],
+       [
+        104.5482,
+        31.6561
+       ],
+       [
+        104.7666,
+        31.5554
+       ],
+       [
+        104.9572,
+        31.42
+       ],
+       [
+        105.1126,
+        31.2553
+       ],
+       [
+        105.227,
+        31.0678
+       ],
+       [
+        105.2961,
+        30.8647
+       ],
+       [
+        105.3175,
+        30.654
+       ],
+       [
+        105.2907,
+        30.4437
+       ],
+       [
+        105.2171,
+        30.2419
+       ]
+      ],
+      [
+       [
+        109.857,
+        33.4945
+       ],
+       [
+        109.6598,
+        33.3616
+       ],
+       [
+        109.4359,
+        33.263
+       ],
+       [
+        109.1936,
+        33.2023
+       ],
+       [
+        108.942,
+        33.1818
+       ],
+       [
+        108.6904,
+        33.2023
+       ],
+       [
+        108.4481,
+        33.263
+       ],
+       [
+        108.2242,
+        33.3616
+       ],
+       [
+        108.027,
+        33.4945
+       ],
+       [
+        107.864,
+        33.6567
+       ],
+       [
+        107.7416,
+        33.8422
+       ],
+       [
+        107.6646,
+        34.0438
+       ],
+       [
+        107.6363,
+        34.2541
+       ],
+       [
+        107.6582,
+        34.4649
+       ],
+       [
+        107.7297,
+        34.668
+       ],
+       [
+        107.8485,
+        34.8557
+       ],
+       [
+        108.0102,
+        35.0206
+       ],
+       [
+        108.2087,
+        35.1561
+       ],
+       [
+        108.4363,
+        35.257
+       ],
+       [
+        108.684,
+        35.3192
+       ],
+       [
+        108.942,
+        35.3402
+       ],
+       [
+        109.2,
+        35.3192
+       ],
+       [
+        109.4477,
+        35.257
+       ],
+       [
+        109.6753,
+        35.1561
+       ],
+       [
+        109.8738,
+        35.0206
+       ],
+       [
+        110.0355,
+        34.8557
+       ],
+       [
+        110.1543,
+        34.668
+       ],
+       [
+        110.2258,
+        34.4649
+       ],
+       [
+        110.2477,
+        34.2541
+       ],
+       [
+        110.2194,
+        34.0438
+       ],
+       [
+        110.1424,
+        33.8422
+       ],
+       [
+        110.02,
+        33.6567
+       ]
+      ],
+      [
+       [
+        113.5008,
+        37.103
+       ],
+       [
+        113.2944,
+        36.9703
+       ],
+       [
+        113.0602,
+        36.8718
+       ],
+       [
+        112.807,
+        36.8113
+       ],
+       [
+        112.544,
+        36.7908
+       ],
+       [
+        112.281,
+        36.8113
+       ],
+       [
+        112.0278,
+        36.8718
+       ],
+       [
+        111.7936,
+        36.9703
+       ],
+       [
+        111.5872,
+        37.103
+       ],
+       [
+        111.4165,
+        37.265
+       ],
+       [
+        111.2881,
+        37.4503
+       ],
+       [
+        111.2071,
+        37.6519
+       ],
+       [
+        111.177,
+        37.8621
+       ],
+       [
+        111.1994,
+        38.0729
+       ],
+       [
+        111.2739,
+        38.2762
+       ],
+       [
+        111.398,
+        38.464
+       ],
+       [
+        111.5672,
+        38.6291
+       ],
+       [
+        111.7751,
+        38.7648
+       ],
+       [
+        112.0136,
+        38.8659
+       ],
+       [
+        112.2734,
+        38.9281
+       ],
+       [
+        112.544,
+        38.9492
+       ],
+       [
+        112.8146,
+        38.9281
+       ],
+       [
+        113.0744,
+        38.8659
+       ],
+       [
+        113.3129,
+        38.7648
+       ],
+       [
+        113.5208,
+        38.6291
+       ],
+       [
+        113.69,
+        38.464
+       ],
+       [
+        113.8141,
+        38.2762
+       ],
+       [
+        113.8886,
+        38.0729
+       ],
+       [
+        113.911,
+        37.8621
+       ],
+       [
+        113.8809,
+        37.6519
+       ],
+       [
+        113.7999,
+        37.4503
+       ],
+       [
+        113.6715,
+        37.265
+       ]
+      ],
+      [
+       [
+        120.2859,
+        25.475
+       ],
+       [
+        120.1361,
+        25.3125
+       ],
+       [
+        119.9545,
+        25.1792
+       ],
+       [
+        119.748,
+        25.0802
+       ],
+       [
+        119.5243,
+        25.0194
+       ],
+       [
+        119.292,
+        24.9988
+       ],
+       [
+        119.0597,
+        25.0194
+       ],
+       [
+        118.836,
+        25.0802
+       ],
+       [
+        118.6295,
+        25.1792
+       ],
+       [
+        118.4479,
+        25.3125
+       ],
+       [
+        118.2981,
+        25.475
+       ],
+       [
+        118.1859,
+        25.6608
+       ],
+       [
+        118.1157,
+        25.8627
+       ],
+       [
+        118.0905,
+        26.073
+       ],
+       [
+        118.1115,
+        26.2837
+       ],
+       [
+        118.178,
+        26.4867
+       ],
+       [
+        118.2878,
+        26.6741
+       ],
+       [
+        118.4368,
+        26.8386
+       ],
+       [
+        118.6193,
+        26.9737
+       ],
+       [
+        118.8282,
+        27.0743
+       ],
+       [
+        119.0554,
+        27.1363
+       ],
+       [
+        119.292,
+        27.1572
+       ],
+       [
+        119.5286,
+        27.1363
+       ],
+       [
+        119.7558,
+        27.0743
+       ],
+       [
+        119.9647,
+        26.9737
+       ],
+       [
+        120.1472,
+        26.8386
+       ],
+       [
+        120.2962,
+        26.6741
+       ],
+       [
+        120.406,
+        26.4867
+       ],
+       [
+        120.4725,
+        26.2837
+       ],
+       [
+        120.4935,
+        26.073
+       ],
+       [
+        120.4683,
+        25.8627
+       ],
+       [
+        120.3981,
+        25.6608
+       ]
+      ],
+      [
+       [
+        116.8186,
+        28.8991
+       ],
+       [
+        116.6309,
+        28.7659
+       ],
+       [
+        116.4177,
+        28.6671
+       ],
+       [
+        116.1868,
+        28.6063
+       ],
+       [
+        115.947,
+        28.5858
+       ],
+       [
+        115.7072,
+        28.6063
+       ],
+       [
+        115.4763,
+        28.6671
+       ],
+       [
+        115.2631,
+        28.7659
+       ],
+       [
+        115.0754,
+        28.8991
+       ],
+       [
+        114.9205,
+        29.0615
+       ],
+       [
+        114.8043,
+        29.2471
+       ],
+       [
+        114.7315,
+        29.4489
+       ],
+       [
+        114.7219,
+        29.5257
+       ],
+       [
+        114.5478,
+        29.4803
+       ],
+       [
+        114.306,
+        29.4598
+       ],
+       [
+        114.0642,
+        29.4803
+       ],
+       [
+        113.8313,
+        29.5411
+       ],
+       [
+        113.6162,
+        29.6399
+       ],
+       [
+        113.4269,
+        29.7729
+       ],
+       [
+        113.2706,
+        29.9353
+       ],
+       [
+        113.1533,
+        30.1209
+       ],
+       [
+        113.0798,
+        30.3227
+       ],
+       [
+        113.0531,
+        30.533
+       ],
+       [
+        113.0745,
+        30.7437
+       ],
+       [
+        113.1435,
+        30.9468
+       ],
+       [
+        113.2577,
+        31.1344
+       ],
+       [
+        113.4129,
+        31.2991
+       ],
+       [
+        113.6033,
+        31.4344
+       ],
+       [
+        113.8215,
+        31.5351
+       ],
+       [
+        114.0588,
+        31.5972
+       ],
+       [
+        114.306,
+        31.6182
+       ],
+       [
+        114.5532,
+        31.5972
+       ],
+       [
+        114.7905,
+        31.5351
+       ],
+       [
+        115.0087,
+        31.4344
+       ],
+       [
+        115.1991,
+        31.2991
+       ],
+       [
+        115.3543,
+        31.1344
+       ],
+       [
+        115.4685,
+        30.9468
+       ],
+       [
+        115.5375,
+        30.7437
+       ],
+       [
+        115.5438,
+        30.6815
+       ],
+       [
+        115.7021,
+        30.7232
+       ],
+       [
+        115.947,
+        30.7442
+       ],
+       [
+        116.1919,
+        30.7232
+       ],
+       [
+        116.4271,
+        30.6612
+       ],
+       [
+        116.6433,
+        30.5605
+       ],
+       [
+        116.8319,
+        30.4252
+       ],
+       [
+        116.9859,
+        30.2605
+       ],
+       [
+        117.0991,
+        30.073
+       ],
+       [
+        117.1676,
+        29.8699
+       ],
+       [
+        117.1889,
+        29.6592
+       ],
+       [
+        117.1625,
+        29.4489
+       ],
+       [
+        117.0897,
+        29.2471
+       ],
+       [
+        116.9735,
+        29.0615
+       ]
+      ],
+      [
+       [
+        121.0766,
+        29.484
+       ],
+       [
+        120.8878,
+        29.3509
+       ],
+       [
+        120.6733,
+        29.2521
+       ],
+       [
+        120.4412,
+        29.1913
+       ],
+       [
+        120.2,
+        29.1708
+       ],
+       [
+        119.9588,
+        29.1913
+       ],
+       [
+        119.7267,
+        29.2521
+       ],
+       [
+        119.5122,
+        29.3509
+       ],
+       [
+        119.3234,
+        29.484
+       ],
+       [
+        119.1675,
+        29.6464
+       ],
+       [
+        119.0507,
+        29.832
+       ],
+       [
+        118.9774,
+        30.0338
+       ],
+       [
+        118.9508,
+        30.2441
+       ],
+       [
+        118.9721,
+        30.4548
+       ],
+       [
+        119.041,
+        30.6579
+       ],
+       [
+        119.1549,
+        30.8454
+       ],
+       [
+        119.3097,
+        31.0101
+       ],
+       [
+        119.4551,
+        31.1137
+       ],
+       [
+        119.42,
+        31.1108
+       ],
+       [
+        119.1741,
+        31.1313
+       ],
+       [
+        118.9372,
+        31.192
+       ],
+       [
+        118.7184,
+        31.2908
+       ],
+       [
+        118.5258,
+        31.4238
+       ],
+       [
+        118.3666,
+        31.5861
+       ],
+       [
+        118.2472,
+        31.7716
+       ],
+       [
+        118.1722,
+        31.9733
+       ],
+       [
+        118.1449,
+        32.1836
+       ],
+       [
+        118.1665,
+        32.3944
+       ],
+       [
+        118.2365,
+        32.5975
+       ],
+       [
+        118.3527,
+        32.7851
+       ],
+       [
+        118.5106,
+        32.9498
+       ],
+       [
+        118.7044,
+        33.0853
+       ],
+       [
+        118.9266,
+        33.1861
+       ],
+       [
+        119.1683,
+        33.2482
+       ],
+       [
+        119.42,
+        33.2692
+       ],
+       [
+        119.6717,
+        33.2482
+       ],
+       [
+        119.9134,
+        33.1861
+       ],
+       [
+        120.1356,
+        33.0853
+       ],
+       [
+        120.3294,
+        32.9498
+       ],
+       [
+        120.4873,
+        32.7851
+       ],
+       [
+        120.6035,
+        32.5975
+       ],
+       [
+        120.6735,
+        32.3944
+       ],
+       [
+        120.6951,
+        32.1836
+       ],
+       [
+        120.6802,
+        32.0686
+       ],
+       [
+        120.7621,
+        32.1264
+       ],
+       [
+        120.9818,
+        32.2271
+       ],
+       [
+        121.221,
+        32.2892
+       ],
+       [
+        121.47,
+        32.3102
+       ],
+       [
+        121.719,
+        32.2892
+       ],
+       [
+        121.9582,
+        32.2271
+       ],
+       [
+        122.1779,
+        32.1264
+       ],
+       [
+        122.3697,
+        31.991
+       ],
+       [
+        122.5261,
+        31.8263
+       ],
+       [
+        122.6411,
+        31.6387
+       ],
+       [
+        122.7105,
+        31.4356
+       ],
+       [
+        122.732,
+        31.2248
+       ],
+       [
+        122.705,
+        31.0146
+       ],
+       [
+        122.6309,
+        30.8128
+       ],
+       [
+        122.5128,
+        30.6272
+       ],
+       [
+        122.3553,
+        30.4649
+       ],
+       [
+        122.1646,
+        30.3318
+       ],
+       [
+        121.948,
+        30.2331
+       ],
+       [
+        121.7135,
+        30.1723
+       ],
+       [
+        121.47,
+        30.1518
+       ],
+       [
+        121.4379,
+        30.1545
+       ],
+       [
+        121.4226,
+        30.0338
+       ],
+       [
+        121.3493,
+        29.832
+       ],
+       [
+        121.2325,
+        29.6464
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "nanjing",
+   "title": "Hanyang lost, Nanjing won",
+   "time": "21 November - 3 December 1911",
+   "narrative": "Fortunes split. Around Wuhan the Beiyang Army, in Hankou since 1 November, crossed the Han River into Hanyang, and on 27 November, after a week of house-to-house fighting, the revolutionaries gave it up. For safety, their delegates met on 30 November in the British Concession at Hankou. In the east, Xu Shaozhen's united army took the Wulongshan, Mufushan and Yuhuatai strongholds between 24 November and 1 December and entered Nanjing on 2 December. Troops under Su Liangbi massacred Manchus there on the 3rd, and he was arrested. Nanjing was chosen as seat of the provisional government.",
+   "positions": {
+    "united": {
+     "at": [
+      118.779,
+      32.044
+     ]
+    },
+    "wuchang-rev": {
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "united",
+     "type": "attack",
+     "path": [
+      [
+       119.42,
+       32.19
+      ],
+      [
+       119.1,
+       32.1
+      ],
+      [
+       118.779,
+       32.044
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1911,
+    "month": 11,
+    "end": {
+     "year": 1911,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     116.5,
+     31.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Beiyang Army",
+     "wikidata": "Q1144627",
+     "role": "took Hanyang"
+    },
+    {
+     "name": "Tongmenghui",
+     "wikidata": "Q950326"
+    }
+   ],
+   "features": {
+    "nanjing": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "hanyang": {
+     "active": true,
+     "state": "captured",
+     "by": "q"
+    }
+   }
+  },
+  {
+   "id": "conference",
+   "title": "North-South Conference",
+   "time": "18 December 1911",
+   "narrative": "On 1 December Yuan Shikai agreed a cease-fire and began talks with the revolutionaries in Hankou, and the reluctance of foreign financiers to back either side helped bring both to the table. On 18 December the North-South Conference opened in Shanghai, with Tang Shaoyi for Yuan and Wu Tingfang for the revolutionaries; six foreign powers intervened, and the businessman Edward Selby Little acted as go-between. The outline agreed was that Yuan would force the emperor to abdicate and the southern provinces would accept him as president. Sun Yat-sen, weighing the risk that the republic might lose a civil war or face foreign invasion, agreed.",
+   "positions": {
+    "beiyang": {
+     "state": "ready"
+    }
+   },
+   "date": {
+    "year": 1911,
+    "month": 12,
+    "end": {
+     "year": 1911,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     118.0,
+     33.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Yuan Shikai",
+     "wikidata": "Q210329",
+     "role": "sent Tang Shaoyi to negotiate"
+    },
+    {
+     "name": "Wu Tingfang",
+     "wikidata": "Q696704",
+     "role": "southern delegate"
+    },
+    {
+     "name": "Sun Yat-sen",
+     "wikidata": "Q8573",
+     "role": "revolutionary leader"
+    }
+   ],
+   "features": {
+    "shanghai": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "frontier",
+   "title": "Tibet and Mongolia",
+   "time": "December 1911",
+   "narrative": "The fall of the Qing loosened its hold on the frontier. Zhao Erfeng, who had campaigned across Kham and served as an amban in Tibet, and was viceroy of Sichuan in 1911, was captured and beheaded in Sichuan by republican revolutionaries in December 1911. By the end of 1912 the last Qing troops had been forced out of Tibet through India, and the 13th Dalai Lama, back in January 1913, told the new government he wanted no Chinese rank and was taking up the leadership of Tibet. In Outer Mongolia, whose independence Russia broadly supported, the Bogd Khan became ruler of the Bogd Khanate on 29 December 1911.",
+   "notes": [
+    {
+     "at": [
+      104.063,
+      30.255306
+     ],
+     "text": "Zhao Erfeng beheaded, Dec 1911",
+     "kind": "death",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1911,
+    "month": 12,
+    "end": {
+     "year": 1911,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     100.0,
+     38.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Zhao Erfeng",
+     "wikidata": "Q197432",
+     "role": "viceroy of Sichuan in 1911"
+    },
+    {
+     "name": "Bogd Khanate of Mongolia",
+     "wikidata": "Q2475921",
+     "role": "Bogd Khan became ruler",
+     "show": true
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "lhasa": {
+     "active": true
+    },
+    "urga": {
+     "active": true,
+     "state": "founded"
+    },
+    "mongol-area": {
+     "active": true,
+     "area": [
+      [
+       108.6528,
+       44.2295
+      ],
+      [
+       108.1715,
+       43.9746
+      ],
+      [
+       107.867,
+       43.9689
+      ],
+      [
+       107.4649,
+       44.1201
+      ],
+      [
+       99.4765,
+       49.0829
+      ],
+      [
+       99.1719,
+       49.4599
+      ],
+      [
+       99.3835,
+       49.8632
+      ],
+      [
+       99.9869,
+       50.039
+      ],
+      [
+       112.1179,
+       49.5338
+      ],
+      [
+       112.5609,
+       49.3959
+      ],
+      [
+       112.8223,
+       49.0118
+      ],
+      [
+       112.6867,
+       48.7054
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "republic",
+   "title": "Sun Yat-sen and the new republic",
+   "time": "29 December 1911 - 1 January 1912",
+   "narrative": "On 29 December Sun Yat-sen was elected first provisional president, and 1 January 1912 was fixed as the first day of year one of the Republic of China. On 3 January the delegates recommended Li Yuanhong as provisional vice-president. The assembly settled the flag by compromise: five horizontal stripes for Han, Manchus, Mongols, Muslims and Tibetans, the Five Races Under One Union. The republic now held Nanjing, but Beijing and the Beiyang Army, still loyal to a Qing court, lay outside its control.",
+   "date": {
+    "year": 1911,
+    "month": 12,
+    "end": {
+     "year": 1912,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     117.0,
+     34.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "proclaimed 1 January 1912",
+     "show": true
+    },
+    {
+     "name": "Sun Yat-sen",
+     "wikidata": "Q8573",
+     "role": "provisional president"
+    },
+    {
+     "name": "Li Yuanhong",
+     "wikidata": "Q716136",
+     "role": "vice-president"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "nanjing": {
+     "state": "held",
+     "by": "r"
+    }
+   }
+  },
+  {
+   "id": "donghuamen",
+   "title": "The Donghuamen bomb",
+   "time": "16 January 1912",
+   "narrative": "Yuan Shikai was now the key to a settlement, and also a target. On 16 January 1912, as he was returning to his residence, he was ambushed in Beijing by a bomb attack organised by the Tongmenghui at Donghuamen, with eighteen revolutionaries taking part. About ten guards died, but Yuan himself was not seriously injured. The next day he sent a message to the revolutionaries pledging his loyalty and asking them to organise no more attempts on his life.",
+   "date": {
+    "year": 1912,
+    "month": 1,
+    "end": {
+     "year": 1912,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     116.4,
+     39.9
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Yuan Shikai",
+     "wikidata": "Q210329",
+     "role": "target of the attack"
+    },
+    {
+     "name": "Tongmenghui",
+     "wikidata": "Q950326",
+     "role": "organised the attack"
+    }
+   ],
+   "features": {
+    "donghuamen": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "abdication",
+   "title": "The emperor abdicates",
+   "time": "20 January - 15 February 1912",
+   "narrative": "The abdication was prepared in January. On 20 January Wu Tingfang delivered the edict of abdication to Yuan, and on 22 January Sun announced he would resign in Yuan's favour if Yuan supported the abdication. Yuan pressed Empress Dowager Longyu, who on 3 February gave him full authority to negotiate. On 12 February the six-year-old Puyi and Longyu accepted Yuan's terms, ending over two thousand years of imperial rule. In the north-west, news of it reached Ma Anliang's Gansu Hui troops, sent by the Qing against revolutionary Shaanxi, before they attacked Xi'an, and Ma went over to the republic. On 14 February the Provisional Senate voted 20 to 5 for Beijing as capital, then 19 to 6 for Nanjing the next day.",
+   "positions": {
+    "ma": {
+     "at": [
+      107.5,
+      34.4
+     ]
+    },
+    "united": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ma",
+     "type": "march",
+     "path": [
+      [
+       103.83,
+       36.05
+      ],
+      [
+       105.7,
+       35.0
+      ],
+      [
+       107.5,
+       34.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1912,
+    "month": 1,
+    "end": {
+     "year": 1912,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     116.5,
+     36.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Empress Dowager Longyu",
+     "wikidata": "Q1370907",
+     "role": "accepted the abdication terms"
+    },
+    {
+     "name": "Puyi",
+     "wikidata": "Q185152",
+     "role": "the last emperor"
+    },
+    {
+     "name": "Yuan Shikai",
+     "wikidata": "Q210329",
+     "role": "future president"
+    },
+    {
+     "name": "Ma Anliang",
+     "wikidata": "Q9026427",
+     "role": "Qing general in Gansu, halted"
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "show": true
+    }
+   ],
+   "features": {
+    "beijing": {
+     "active": true
+    }
+   }
+  }
+ ]
+}
