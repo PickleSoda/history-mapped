@@ -68,8 +68,6 @@ def _area(clusters: list[str]):
     return merge_rings(*[_ring(c) for c in clusters])
 
 
-CHRONICLE = "the-columbian-exchange-1492-1750-c-1350-1750-ce"
-CHRONICLE_ENTRIES = {"hispaniola": 14, "cocoliztli": 30}
 
 
 def build() -> dict:
@@ -286,12 +284,8 @@ def build() -> dict:
             f["entity"] = ent(*e)
         features.append(f)
 
-    for step in st.steps:
-        if step["id"] in CHRONICLE_ENTRIES:
-            step["entry"] = CHRONICLE_ENTRIES[step["id"]]
 
     return st.doc(
-        chronicle={"slug": CHRONICLE},
         schema=3, slug="smallpox-in-the-americas", kind="epidemic",
         entity={"name": "Smallpox", "wikidata": "Q12214"},
         title="Smallpox in the Americas, 1518–1650", date_label="1518–1650", year=1518,

@@ -37,8 +37,6 @@ S2 = hull_region([KWALE, [39.2, -9.5], [40.0, -12.5], [29.5, -11.5], [28.3, -15.
 S3 = hull_region([[28.3, -15.5], [36.5, -17.5], [34.5, -22.0], [31.0, -29.3], [28.5, -24.0], [28.5, -19.5]], 60)
 
 
-CHRONICLE = "bantu-iron-age-and-azania-c-30-bce-500-ce"
-CHRONICLE_ENTRIES = {"urewe": 4, "southern-africa": 18, "limpopo": 35}
 
 
 def build() -> dict:
@@ -200,12 +198,8 @@ def build() -> dict:
         feat("limpopo", "site", "Limpopo Province", at=[29.5, -23.9]),
     ]
     # route/region ids start inactive; steps switch them on
-    for step in st.steps:
-        if step["id"] in CHRONICLE_ENTRIES:
-            step["entry"] = CHRONICLE_ENTRIES[step["id"]]
 
     return st.doc(
-        chronicle={"slug": CHRONICLE},
         schema=3, slug="bantu-expansion", kind="migration",
         entity={"name": "Bantu expansion", "wikidata": "Q130251"},
         title="The Bantu expansion, c. 1500 BC to AD 500",

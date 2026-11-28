@@ -50,9 +50,11 @@ Africa (about 2 million years ago) to the Chernobyl disaster. They end by 2000:
 | `event`, `epidemic` | the Late Bronze Age collapse, the Armenian genocide, the 1755 Lisbon earthquake, the year without a summer, Chernobyl; the Antonine and Justinian plagues, the Black Death, cholera, the 1918 influenza |
 
 Four are ambient: the Black Death, the 1918 influenza, the Hanseatic League and the dhow trade.
-20 stories are a
-chronicle's map layer, among them the dhow trade, the Punic, Napoleonic and world wars and the
-Mongol conquests; each keys only the steps that match an entry. The curated sets
+17 stories are a
+chronicle's map layer, among them the dhow trade, the Punic, Napoleonic and world wars, the
+Mongol conquests, Alexander's wars and the First Crusade; each keys only the steps that match an
+entry. A layer that keys under about 30% of its steps is better left standalone (`layer` reports
+THIN): the Bantu expansion, da Gama, smallpox and the Plague of Justinian were detached for that. The curated sets
 `wars-and-conquests`, `voyages-trade-and-migration`, `revolutions` and `great-battles` list them.
 Candidates for more are ranked in `pipeline/map_stories/catalogue.tsv`; see
 [Story waves](../implementation-docs/story-waves.md).

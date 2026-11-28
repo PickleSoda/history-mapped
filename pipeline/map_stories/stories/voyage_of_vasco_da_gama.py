@@ -70,8 +70,6 @@ AZORES_LEG = [CV_SEA, (-24.5, 18.0), (-26.5, 28.0), (-27.4, 38.5)]
 AZORES_HOME = [(-27.4, 38.5), (-20.0, 38.4), (-13.0, 38.5), LISBON_SEA]
 
 
-CHRONICLE = "portugal-and-its-seaborne-empire-c-1385-1750-ce"
-CHRONICLE_ENTRIES = {"crossing": 30}
 
 
 def _sea(*segments: list) -> list:
@@ -365,14 +363,10 @@ def build() -> dict:
         lane("homeward", "Homeward voyage, 1498-99", "portugal", _sea(BACK_INDIA)),
     ]
 
-    for step in st.steps:
-        if step["id"] in CHRONICLE_ENTRIES:
-            step["entry"] = CHRONICLE_ENTRIES[step["id"]]
 
     return st.doc(
         schema=3,
         slug="voyage-of-vasco-da-gama",
-        chronicle={"slug": CHRONICLE},
         kind="exploration",
         entity={"name": "Vasco da Gama", "wikidata": "Q7328"},
         title="Vasco da Gama's voyage to India, 1497–1499",

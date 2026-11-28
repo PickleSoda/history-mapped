@@ -97,8 +97,6 @@ WEST = route((28.976, 41.012), (27.5, 40.6), (26.4, 40.2), (25.6, 39.4), (24.0, 
              (9.0, 38.3), (7.8, 40.5), (7.8, 42.5), (5.5, 43.0), (4.63, 43.55), sea=True)
 
 
-CHRONICLE = "justinian-heraclius-and-the-lombards-c-518-643-ce"
-CHRONICLE_ENTRIES = {"pelusium": 50, "constantinople": 51}
 
 
 def build() -> dict:
@@ -332,12 +330,8 @@ def build() -> dict:
             f["conjectural"] = True
         features.append(f)
 
-    for step in st.steps:
-        if step["id"] in CHRONICLE_ENTRIES:
-            step["entry"] = CHRONICLE_ENTRIES[step["id"]]
 
     return st.doc(
-        chronicle={"slug": CHRONICLE},
         schema=3,
         slug="plague-of-justinian",
         kind="epidemic",
