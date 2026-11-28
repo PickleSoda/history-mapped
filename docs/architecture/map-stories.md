@@ -180,7 +180,9 @@ sequenceDiagram
   (labelled) or come close to it (faint). "Close" widens with distance from the present: ten years
   in the modern age, a century around 3000 BCE, a millennium in the Ice Age. They come from
   `GET /map-stories/pins` (every story's kind, title, years and home point, ETag-cached) and sit
-  over the entity markers; a click opens a card with "Play the story". Code:
+  over the entity markers; a click opens a card with "Play the story". A pin's years are the
+  story's core: a prologue or epilogue of one or two steps that stands apart (the Whydah found in
+  1982, Crimean Tatars returning in 1989) is left out, so a pin does not stand for centuries. Code:
   `web/src/lib/map-story/pins.ts`, `StoryPinLayer.tsx`.
 - **The Stories tab** is the first tab of the atlas sidebar and the phone sheet, and opens by
   default. It lists the 14 stories closest in time to the timeline's year, those it falls inside
