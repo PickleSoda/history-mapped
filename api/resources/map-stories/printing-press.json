@@ -1,0 +1,2084 @@
+{
+ "schema": 3,
+ "slug": "printing-press",
+ "kind": "diffusion",
+ "entity": {
+  "name": "Printing press",
+  "wikidata": "Q144334"
+ },
+ "title": "The spread of the printing press, 1450 to 1500",
+ "date_label": "1450–1500",
+ "year": 1450,
+ "period": {
+  "start": {
+   "year": 1450
+  },
+  "end": {
+   "year": 1500
+  }
+ },
+ "camera": {
+  "center": [
+   10.0,
+   47.0
+  ],
+  "zoom": 4.0
+ },
+ "intro": "In the middle of the fifteenth century Johannes Gutenberg's movable-type press began to work in Mainz, then the only\n        print shop in Europe. Within fifty years around 270 European cities had taken part in printing, and Western presses had\n        produced more than 20 million copies. This story follows the spread along its recorded dates, from the Gutenberg\n        Bible and the Fust and Schöffer Psalter through Strasbourg, Venice, Paris, Kraków, Aalst, Westminster and the Hebrew\n        press of Constantinople. Printers were mobile craftsmen with portable equipment, and that is much of why the trade could not\n        be contained.",
+ "outcome": "By 1500 printing was a pan-European trade: about 270 towns, over 20 million copies and some 30,000 known editions.",
+ "uncertainty": "The routes between towns and the shaded spread regions are reconstructions drawn from town points, not documented\n        itineraries or territories. The sources give years for presses but not who travelled where. Dates around Bamberg (1458 to\n        1460) are probable, and its 36-line Bible's printer is uncertain. Evidence of earlier movable type in Mainz (about\n        1444 to 1446) and rival claims for other inventors are not mapped. The sources do not tie dispersal to the 1462 sack.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Printers' routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#fbbf24",
+   "label": "Towns with presses (approximate area)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Printing press - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Printing_press",
+   "kind": "web"
+  },
+  {
+   "title": "History of printing - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_printing",
+   "kind": "web"
+  },
+  {
+   "title": "Incunable - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Incunable",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "p",
+   "name": "Printing",
+   "color": "#b45309"
+  }
+ ],
+ "units": [
+  {
+   "id": "printers",
+   "side": "p",
+   "kind": "group",
+   "label": "Printers carrying the craft"
+  }
+ ],
+ "features": [
+  {
+   "id": "mainz",
+   "kind": "city",
+   "label": "Mainz",
+   "at": [
+    8.2736,
+    49.9995
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mainz",
+    "wikidata": "Q1720"
+   }
+  },
+  {
+   "id": "strasbourg",
+   "kind": "city",
+   "label": "Strasbourg",
+   "at": [
+    7.7507,
+    48.5846
+   ],
+   "active": false,
+   "entity": {
+    "name": "Strasbourg"
+   }
+  },
+  {
+   "id": "bamberg",
+   "kind": "city",
+   "label": "Bamberg",
+   "at": [
+    10.8869,
+    49.8916
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bamberg"
+   }
+  },
+  {
+   "id": "cologne",
+   "kind": "city",
+   "label": "Cologne",
+   "at": [
+    6.96,
+    50.9384
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cologne"
+   }
+  },
+  {
+   "id": "venice",
+   "kind": "city",
+   "label": "Venice",
+   "at": [
+    12.3346,
+    45.4372
+   ],
+   "active": false,
+   "entity": {
+    "name": "Venice",
+    "wikidata": "Q641"
+   }
+  },
+  {
+   "id": "basel",
+   "kind": "city",
+   "label": "Basel",
+   "at": [
+    7.5878,
+    47.5581
+   ],
+   "active": false,
+   "entity": {
+    "name": "Basel"
+   }
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.3484,
+    48.8535
+   ],
+   "active": false,
+   "entity": {
+    "name": "Paris"
+   }
+  },
+  {
+   "id": "krakow",
+   "kind": "city",
+   "label": "Kraków",
+   "at": [
+    19.9369,
+    50.062
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kraków"
+   }
+  },
+  {
+   "id": "aalst",
+   "kind": "city",
+   "label": "Aalst",
+   "at": [
+    4.0392,
+    50.9383
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aalst"
+   }
+  },
+  {
+   "id": "bruges",
+   "kind": "city",
+   "label": "Bruges",
+   "at": [
+    3.2268,
+    51.2086
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bruges"
+   }
+  },
+  {
+   "id": "westminster",
+   "kind": "city",
+   "label": "Westminster",
+   "at": [
+    -0.1265,
+    51.5004
+   ],
+   "active": false,
+   "entity": {
+    "name": "Westminster"
+   }
+  },
+  {
+   "id": "lyon",
+   "kind": "city",
+   "label": "Lyon",
+   "at": [
+    4.832,
+    45.7578
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lyon"
+   }
+  },
+  {
+   "id": "nuremberg",
+   "kind": "city",
+   "label": "Nuremberg",
+   "at": [
+    11.0773,
+    49.4539
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nuremberg"
+   }
+  },
+  {
+   "id": "constantinople",
+   "kind": "city",
+   "label": "Constantinople",
+   "at": [
+    28.9759,
+    41.0064
+   ],
+   "active": false,
+   "entity": {
+    "name": "Constantinople",
+    "wikidata": "Q16869"
+   }
+  },
+  {
+   "id": "seville",
+   "kind": "city",
+   "label": "Seville",
+   "at": [
+    -5.9953,
+    37.3886
+   ],
+   "active": false,
+   "entity": {
+    "name": "Seville"
+   }
+  },
+  {
+   "id": "milan",
+   "kind": "city",
+   "label": "Milan",
+   "at": [
+    9.1896,
+    45.4642
+   ],
+   "active": false,
+   "entity": {
+    "name": "Milan"
+   }
+  },
+  {
+   "id": "florence",
+   "kind": "city",
+   "label": "Florence",
+   "at": [
+    11.2556,
+    43.7698
+   ],
+   "active": false,
+   "entity": {
+    "name": "Florence"
+   }
+  },
+  {
+   "id": "route1",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Mainz to Strasbourg",
+   "line": [
+    [
+     8.2736,
+     49.9995
+    ],
+    [
+     8.1815,
+     49.7664
+    ],
+    [
+     8.0903,
+     49.5332
+    ],
+    [
+     8.0,
+     49.3
+    ],
+    [
+     7.9161,
+     49.0616
+    ],
+    [
+     7.833,
+     48.8231
+    ],
+    [
+     7.7507,
+     48.5846
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route2",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Mainz to Cologne",
+   "line": [
+    [
+     8.2736,
+     49.9995
+    ],
+    [
+     8.0876,
+     50.1999
+    ],
+    [
+     7.9,
+     50.4
+    ],
+    [
+     7.5891,
+     50.5803
+    ],
+    [
+     7.2757,
+     50.7598
+    ],
+    [
+     6.96,
+     50.9384
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route3",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Rhine to Venice",
+   "line": [
+    [
+     7.7507,
+     48.5846
+    ],
+    [
+     7.941,
+     48.3139
+    ],
+    [
+     8.1293,
+     48.0429
+    ],
+    [
+     8.3156,
+     47.7716
+    ],
+    [
+     8.5,
+     47.5
+    ],
+    [
+     8.678,
+     47.2004
+    ],
+    [
+     8.8539,
+     46.9005
+    ],
+    [
+     9.0279,
+     46.6004
+    ],
+    [
+     9.2,
+     46.3
+    ],
+    [
+     9.6537,
+     46.182
+    ],
+    [
+     10.1055,
+     46.0623
+    ],
+    [
+     10.5553,
+     45.9407
+    ],
+    [
+     11.0031,
+     45.8175
+    ],
+    [
+     11.449,
+     45.6924
+    ],
+    [
+     11.8928,
+     45.5657
+    ],
+    [
+     12.3346,
+     45.4372
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route4",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Strasbourg to Paris",
+   "line": [
+    [
+     7.7507,
+     48.5846
+    ],
+    [
+     7.2939,
+     48.625
+    ],
+    [
+     6.8365,
+     48.6637
+    ],
+    [
+     6.3783,
+     48.7005
+    ],
+    [
+     5.9195,
+     48.7355
+    ],
+    [
+     5.46,
+     48.7687
+    ],
+    [
+     5.0,
+     48.8
+    ],
+    [
+     4.4702,
+     48.8156
+    ],
+    [
+     3.9401,
+     48.8287
+    ],
+    [
+     3.4097,
+     48.8394
+    ],
+    [
+     2.8791,
+     48.8477
+    ],
+    [
+     2.3484,
+     48.8535
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route5",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Cologne to Bruges",
+   "line": [
+    [
+     6.96,
+     50.9384
+    ],
+    [
+     6.4733,
+     50.9434
+    ],
+    [
+     5.9865,
+     50.9465
+    ],
+    [
+     5.4996,
+     50.9475
+    ],
+    [
+     5.0127,
+     50.9464
+    ],
+    [
+     4.5259,
+     50.9434
+    ],
+    [
+     4.0392,
+     50.9383
+    ],
+    [
+     3.6342,
+     51.0742
+    ],
+    [
+     3.2268,
+     51.2086
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route6",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Nuremberg to Kraków",
+   "line": [
+    [
+     11.0773,
+     49.4539
+    ],
+    [
+     11.56,
+     49.5668
+    ],
+    [
+     12.045,
+     49.6778
+    ],
+    [
+     12.5321,
+     49.7867
+    ],
+    [
+     13.0215,
+     49.8935
+    ],
+    [
+     13.5129,
+     49.9983
+    ],
+    [
+     14.0065,
+     50.1009
+    ],
+    [
+     14.5022,
+     50.2015
+    ],
+    [
+     15.0,
+     50.3
+    ],
+    [
+     15.5507,
+     50.2839
+    ],
+    [
+     16.101,
+     50.2652
+    ],
+    [
+     16.6508,
+     50.2439
+    ],
+    [
+     17.2002,
+     50.2201
+    ],
+    [
+     17.7489,
+     50.1936
+    ],
+    [
+     18.297,
+     50.1646
+    ],
+    [
+     18.8444,
+     50.1329
+    ],
+    [
+     19.3911,
+     50.0988
+    ],
+    [
+     19.9369,
+     50.062
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route7",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Mainz to Bamberg",
+   "line": [
+    [
+     8.2736,
+     49.9995
+    ],
+    [
+     8.6824,
+     50.0011
+    ],
+    [
+     9.0912,
+     50.0013
+    ],
+    [
+     9.5,
+     50.0
+    ],
+    [
+     9.963,
+     49.9657
+    ],
+    [
+     10.4253,
+     49.9296
+    ],
+    [
+     10.8869,
+     49.8916
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "spread1",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Rhine and Main, to 1466",
+   "area": [
+    [
+     11.1756,
+     49.5841
+    ],
+    [
+     7.8572,
+     48.2319
+    ],
+    [
+     7.5469,
+     48.2513
+    ],
+    [
+     7.3033,
+     48.381
+    ],
+    [
+     7.2195,
+     48.509
+    ],
+    [
+     6.3894,
+     50.9289
+    ],
+    [
+     6.545,
+     51.1862
+    ],
+    [
+     6.8349,
+     51.2894
+    ],
+    [
+     7.1678,
+     51.2736
+    ],
+    [
+     11.1174,
+     50.2194
+    ],
+    [
+     11.2962,
+     50.137
+    ],
+    [
+     11.4387,
+     49.948
+    ],
+    [
+     11.3926,
+     49.7401
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "spread2",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Central Europe, to 1473",
+   "area": [
+    [
+     13.0891,
+     45.5421
+    ],
+    [
+     13.0475,
+     45.2375
+    ],
+    [
+     12.7787,
+     44.9975
+    ],
+    [
+     12.3698,
+     44.8984
+    ],
+    [
+     11.9499,
+     44.9712
+    ],
+    [
+     2.032,
+     48.3565
+    ],
+    [
+     1.5986,
+     48.6376
+    ],
+    [
+     1.5769,
+     49.039
+    ],
+    [
+     1.853,
+     49.2843
+    ],
+    [
+     6.485,
+     51.3883
+    ],
+    [
+     7.0106,
+     51.477
+    ],
+    [
+     7.3635,
+     51.4149
+    ],
+    [
+     11.7556,
+     49.7669
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "spread3",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Main printing places, 1480",
+   "area": [
+    [
+     13.0537,
+     44.9266
+    ],
+    [
+     12.3697,
+     44.7183
+    ],
+    [
+     11.8228,
+     44.8155
+    ],
+    [
+     1.7334,
+     48.2607
+    ],
+    [
+     1.3264,
+     48.6024
+    ],
+    [
+     1.2894,
+     49.0371
+    ],
+    [
+     3.1598,
+     51.4005
+    ],
+    [
+     3.542,
+     51.5868
+    ],
+    [
+     4.0156,
+     51.6572
+    ],
+    [
+     20.1547,
+     50.7661
+    ],
+    [
+     20.855,
+     50.4774
+    ],
+    [
+     21.0456,
+     49.9627
+    ],
+    [
+     20.6369,
+     49.5039
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "spread4",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Printing towns, 1500",
+   "area": [
+    [
+     -5.5346,
+     36.8843
+    ],
+    [
+     -5.9812,
+     36.7621
+    ],
+    [
+     -6.4325,
+     36.8646
+    ],
+    [
+     -6.7287,
+     37.1555
+    ],
+    [
+     -6.709,
+     37.6517
+    ],
+    [
+     1.7753,
+     49.3589
+    ],
+    [
+     12.2426,
+     51.9643
+    ],
+    [
+     20.2421,
+     50.6589
+    ],
+    [
+     20.8124,
+     50.3487
+    ],
+    [
+     20.8692,
+     49.8733
+    ],
+    [
+     20.55,
+     49.5751
+    ],
+    [
+     12.8374,
+     44.9171
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  }
+ ],
+ "steps": [
+  {
+   "id": "mainz",
+   "title": "A press at work in Mainz",
+   "time": "About 1450",
+   "narrative": "Johannes Gutenberg had spent years in Strasbourg and Mainz perfecting type cast from a lead, tin and antimony alloy, a punch-made matrix and an oil-based ink. By 1450 his press was running in Mainz, apparently first on a German poem and Latin grammars, financed by a loan of 800 guilders from the moneylender Johann Fust. Peter Schöffer, a scribe who had worked in Paris, joined the enterprise. At this point it is the only printing shop in Europe, in a city of the Holy Roman Empire on the Rhine.",
+   "positions": {
+    "printers": {
+     "at": [
+      8.2736,
+      49.9995
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "printers",
+     "type": "spread",
+     "path": [
+      [
+       8.2736,
+       49.9995
+      ],
+      [
+       8.2736,
+       49.9995
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1450
+   },
+   "camera": {
+    "center": [
+     8.3,
+     49.9
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Printing press",
+     "wikidata": "Q144334",
+     "role": "the technology",
+     "show": false
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "role": "home of the first press",
+     "show": true
+    },
+    {
+     "name": "Johannes Gutenberg",
+     "wikidata": "Q8958",
+     "role": "inventor"
+    },
+    {
+     "name": "Johann Fust",
+     "wikidata": "Q64390",
+     "role": "financier"
+    },
+    {
+     "name": "Peter Schöffer",
+     "wikidata": "Q62560",
+     "role": "associate"
+    },
+    {
+     "name": "Mainz",
+     "wikidata": "Q1720",
+     "role": "first press"
+    }
+   ],
+   "features": {
+    "mainz": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "bible",
+   "title": "The 42-line Bible",
+   "time": "1452 to 1455",
+   "narrative": "Work on the Bible began in 1452, backed by a second 800 guilders from Fust, while the press kept earning from indulgences and other cheaper jobs. About 180 copies were finished by 1455, three quarters on paper and the rest on vellum. In March 1455 the future Pius II described pages shown at Frankfurt to advertise the edition. At around 30 florins a copy it was dear, yet far cheaper than a scribe's year of work, and every copy was identical.",
+   "date": {
+    "year": 1452,
+    "end": {
+     "year": 1455,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     8.3,
+     49.9
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "role": "home of the first press",
+     "show": true
+    },
+    {
+     "name": "Johannes Gutenberg",
+     "wikidata": "Q8958",
+     "role": "printer"
+    }
+   ]
+  },
+  {
+   "id": "split",
+   "title": "Fust and Schöffer print the Psalter",
+   "time": "1456 to 1457",
+   "narrative": "In 1456 Fust demanded his money back and sued Gutenberg at the archbishop's court. With the debt at 2,026 guilders the court found for Fust, who took the Bible workshop. In August 1457 Fust and Schöffer issued the Mainz Psalter, the first printed book to carry its date, a colophon and a printer's mark, with decorative initials in three colours, and no mention of Gutenberg. Printing was already a business with partners and customers, not one man's secret.",
+   "date": {
+    "year": 1456,
+    "end": {
+     "year": 1457,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     8.3,
+     49.9
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Johann Fust",
+     "wikidata": "Q64390",
+     "role": "won the workshop"
+    },
+    {
+     "name": "Peter Schöffer",
+     "wikidata": "Q62560",
+     "role": "printer"
+    },
+    {
+     "name": "Johannes Gutenberg",
+     "wikidata": "Q8958",
+     "role": "bankrupted"
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "bamberg",
+   "title": "Bamberg and the sack of Mainz",
+   "time": "1458 to 1462",
+   "narrative": "A 36-line Bible, probably printed at Bamberg in 1458 to 1460, is thought to have been set from a copy of Gutenberg's Bible, and he may have supplied or used its type. In 1462 Archbishop Adolph von Nassau sacked Mainz in the Diocesan Feud. The sources read here describe printing as spreading by emigrating German printers and by foreign apprentices who went home; they do not tie the exodus to the sack, so the arrows here show only that printing left Mainz.",
+   "positions": {
+    "printers": {
+     "at": [
+      7.7507,
+      48.5846
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "printers",
+     "type": "spread",
+     "path": [
+      [
+       8.2736,
+       49.9995
+      ],
+      [
+       8.0,
+       49.3
+      ],
+      [
+       7.7507,
+       48.5846
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1458,
+    "end": {
+     "year": 1462,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Mainz",
+     "wikidata": "Q1720",
+     "role": "sacked 1462"
+    }
+   ],
+   "features": {
+    "bamberg": {
+     "active": true
+    },
+    "route7": {
+     "active": true,
+     "line": [
+      [
+       8.2736,
+       49.9995
+      ],
+      [
+       8.6824,
+       50.0011
+      ],
+      [
+       9.0912,
+       50.0013
+      ],
+      [
+       9.5,
+       50.0
+      ],
+      [
+       9.963,
+       49.9657
+      ],
+      [
+       10.4253,
+       49.9296
+      ],
+      [
+       10.8869,
+       49.8916
+      ]
+     ]
+    },
+    "spread1": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       11.1756,
+       49.5841
+      ],
+      [
+       7.8572,
+       48.2319
+      ],
+      [
+       7.5469,
+       48.2513
+      ],
+      [
+       7.3033,
+       48.381
+      ],
+      [
+       7.2195,
+       48.509
+      ],
+      [
+       6.3894,
+       50.9289
+      ],
+      [
+       6.545,
+       51.1862
+      ],
+      [
+       6.8349,
+       51.2894
+      ],
+      [
+       7.1678,
+       51.2736
+      ],
+      [
+       11.1174,
+       50.2194
+      ],
+      [
+       11.2962,
+       50.137
+      ],
+      [
+       11.4387,
+       49.948
+      ],
+      [
+       11.3926,
+       49.7401
+      ]
+     ]
+    },
+    "route1": {
+     "active": true,
+     "line": [
+      [
+       8.2736,
+       49.9995
+      ],
+      [
+       8.1815,
+       49.7664
+      ],
+      [
+       8.0903,
+       49.5332
+      ],
+      [
+       8.0,
+       49.3
+      ],
+      [
+       7.9161,
+       49.0616
+      ],
+      [
+       7.833,
+       48.8231
+      ],
+      [
+       7.7507,
+       48.5846
+      ]
+     ]
+    },
+    "route2": {
+     "active": true,
+     "line": [
+      [
+       8.2736,
+       49.9995
+      ],
+      [
+       8.0876,
+       50.1999
+      ],
+      [
+       7.9,
+       50.4
+      ],
+      [
+       7.5891,
+       50.5803
+      ],
+      [
+       7.2757,
+       50.7598
+      ],
+      [
+       6.96,
+       50.9384
+      ]
+     ]
+    },
+    "strasbourg": {
+     "active": true
+    },
+    "cologne": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "rhine",
+   "title": "Strasbourg and Cologne",
+   "time": "1466",
+   "narrative": "Johannes Mentelin, born at Schlettstadt and later buried in Strasbourg, printed the first Bible in German in 1466. Cologne was another early Rhine centre: William Caxton, travelling on business, watched its new printing industry before he started a press of his own. Presses were light enough to be moved, so when a city's authorities, or its churchmen, grew hostile, printers simply took their trade to a neighbouring town, and that made the spread hard to stop.",
+   "date": {
+    "year": 1466
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "venice",
+   "title": "Printing crosses the Alps to Venice",
+   "time": "1469",
+   "narrative": "A press was built in Venice in 1469, and the city grew into Europe's great printing centre. By 1500 it held 417 printers, and about a third of all Italian printers worked there. Nicolas Jenson, a Frenchman, did most of his work here and created one of the finest early roman typefaces. Italy as a whole had print shops in 77 cities and towns by 1500. The route over the Alps from the Rhine is a reconstruction; the sources give the dates, not the roads.",
+   "positions": {
+    "printers": {
+     "at": [
+      12.3346,
+      45.4372
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "printers",
+     "type": "spread",
+     "path": [
+      [
+       7.7507,
+       48.5846
+      ],
+      [
+       7.6,
+       47.6
+      ],
+      [
+       9.2,
+       46.3
+      ],
+      [
+       12.3346,
+       45.4372
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1469
+   },
+   "camera": {
+    "center": [
+     10.0,
+     47.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Venice",
+     "wikidata": "Q641",
+     "role": "print capital"
+    }
+   ],
+   "features": {
+    "venice": {
+     "active": true
+    },
+    "basel": {
+     "active": true
+    },
+    "route3": {
+     "active": true,
+     "line": [
+      [
+       7.7507,
+       48.5846
+      ],
+      [
+       7.941,
+       48.3139
+      ],
+      [
+       8.1293,
+       48.0429
+      ],
+      [
+       8.3156,
+       47.7716
+      ],
+      [
+       8.5,
+       47.5
+      ],
+      [
+       8.678,
+       47.2004
+      ],
+      [
+       8.8539,
+       46.9005
+      ],
+      [
+       9.0279,
+       46.6004
+      ],
+      [
+       9.2,
+       46.3
+      ],
+      [
+       9.6537,
+       46.182
+      ],
+      [
+       10.1055,
+       46.0623
+      ],
+      [
+       10.5553,
+       45.9407
+      ],
+      [
+       11.0031,
+       45.8175
+      ],
+      [
+       11.449,
+       45.6924
+      ],
+      [
+       11.8928,
+       45.5657
+      ],
+      [
+       12.3346,
+       45.4372
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "paris",
+   "title": "Paris, 1470",
+   "time": "1470",
+   "narrative": "In 1470 Johann Heynlin set up a press in Paris. Peter Schöffer himself had once worked there as a scribe, so the city already knew the book trades of the age of manuscripts. France became one of the largest producers of incunabula, after Italy and Germany. Printing houses of the time were run by master printers who chose and edited texts, raised capital and sold the books, with apprentices and journeymen who moved between cities.",
+   "positions": {
+    "printers": {
+     "at": [
+      2.3484,
+      48.8535
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "printers",
+     "type": "spread",
+     "path": [
+      [
+       12.3346,
+       45.4372
+      ],
+      [
+       5.0,
+       48.8
+      ],
+      [
+       2.3484,
+       48.8535
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1470
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ],
+   "features": {
+    "paris": {
+     "active": true
+    },
+    "route4": {
+     "active": true,
+     "line": [
+      [
+       7.7507,
+       48.5846
+      ],
+      [
+       7.2939,
+       48.625
+      ],
+      [
+       6.8365,
+       48.6637
+      ],
+      [
+       6.3783,
+       48.7005
+      ],
+      [
+       5.9195,
+       48.7355
+      ],
+      [
+       5.46,
+       48.7687
+      ],
+      [
+       5.0,
+       48.8
+      ],
+      [
+       4.4702,
+       48.8156
+      ],
+      [
+       3.9401,
+       48.8287
+      ],
+      [
+       3.4097,
+       48.8394
+      ],
+      [
+       2.8791,
+       48.8477
+      ],
+      [
+       2.3484,
+       48.8535
+      ]
+     ]
+    },
+    "spread1": {
+     "active": false
+    },
+    "spread2": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       13.0891,
+       45.5421
+      ],
+      [
+       13.0475,
+       45.2375
+      ],
+      [
+       12.7787,
+       44.9975
+      ],
+      [
+       12.3698,
+       44.8984
+      ],
+      [
+       11.9499,
+       44.9712
+      ],
+      [
+       2.032,
+       48.3565
+      ],
+      [
+       1.5986,
+       48.6376
+      ],
+      [
+       1.5769,
+       49.039
+      ],
+      [
+       1.853,
+       49.2843
+      ],
+      [
+       6.485,
+       51.3883
+      ],
+      [
+       7.0106,
+       51.477
+      ],
+      [
+       7.3635,
+       51.4149
+      ],
+      [
+       11.7556,
+       49.7669
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "east",
+   "title": "Kraków and Aalst, 1473",
+   "time": "1473",
+   "narrative": "In 1473 Kasper Straube published an almanac for the year 1474 at Kraków, bringing the press to Poland. In the same year Dirk Martens set up a press at Aalst in Flanders, where he printed a tale of two lovers by Enea Piccolomini, by then Pope Pius II. The press had passed the Rhine and Alps and reached the Vistula and the Scheldt within two decades of the first Bible.",
+   "positions": {
+    "printers": {
+     "at": [
+      19.9369,
+      50.062
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "printers",
+     "type": "spread",
+     "path": [
+      [
+       2.3484,
+       48.8535
+      ],
+      [
+       11.0,
+       49.4
+      ],
+      [
+       15.0,
+       50.3
+      ],
+      [
+       19.9369,
+       50.062
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1473
+   },
+   "camera": {
+    "center": [
+     11.0,
+     49.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ],
+   "features": {
+    "krakow": {
+     "active": true
+    },
+    "aalst": {
+     "active": true
+    },
+    "route6": {
+     "active": true,
+     "line": [
+      [
+       11.0773,
+       49.4539
+      ],
+      [
+       11.56,
+       49.5668
+      ],
+      [
+       12.045,
+       49.6778
+      ],
+      [
+       12.5321,
+       49.7867
+      ],
+      [
+       13.0215,
+       49.8935
+      ],
+      [
+       13.5129,
+       49.9983
+      ],
+      [
+       14.0065,
+       50.1009
+      ],
+      [
+       14.5022,
+       50.2015
+      ],
+      [
+       15.0,
+       50.3
+      ],
+      [
+       15.5507,
+       50.2839
+      ],
+      [
+       16.101,
+       50.2652
+      ],
+      [
+       16.6508,
+       50.2439
+      ],
+      [
+       17.2002,
+       50.2201
+      ],
+      [
+       17.7489,
+       50.1936
+      ],
+      [
+       18.297,
+       50.1646
+      ],
+      [
+       18.8444,
+       50.1329
+      ],
+      [
+       19.3911,
+       50.0988
+      ],
+      [
+       19.9369,
+       50.062
+      ]
+     ]
+    },
+    "route5": {
+     "active": true,
+     "line": [
+      [
+       6.96,
+       50.9384
+      ],
+      [
+       6.4733,
+       50.9434
+      ],
+      [
+       5.9865,
+       50.9465
+      ],
+      [
+       5.4996,
+       50.9475
+      ],
+      [
+       5.0127,
+       50.9464
+      ],
+      [
+       4.5259,
+       50.9434
+      ],
+      [
+       4.0392,
+       50.9383
+      ],
+      [
+       3.6342,
+       51.0742
+      ],
+      [
+       3.2268,
+       51.2086
+      ]
+     ]
+    },
+    "bruges": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "caxton",
+   "title": "Caxton brings the press to England",
+   "time": "1476",
+   "narrative": "William Caxton, an English merchant and diplomat settled in Bruges by 1450, had seen printing at Cologne and began a press at Bruges with Colard Mansion. He finished his translation of the Troy romance in 1471. Back in England he set up a press at Westminster in 1476, and went on to print romances, classics and histories, helping to fix the London dialect as the standard. Printing now covered the North Sea coasts too.",
+   "positions": {
+    "printers": {
+     "at": [
+      -0.1265,
+      51.5004
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "printers",
+     "type": "spread",
+     "path": [
+      [
+       19.9369,
+       50.062
+      ],
+      [
+       3.2,
+       51.2
+      ],
+      [
+       1.5,
+       51.4
+      ],
+      [
+       -0.1265,
+       51.5004
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1476
+   },
+   "camera": {
+    "center": [
+     4.0,
+     50.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "role": "Channel trade ties",
+     "show": false
+    }
+   ],
+   "features": {
+    "westminster": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "eighty",
+   "title": "A book trade across Europe",
+   "time": "1480",
+   "narrative": "By 1480 printers were active in 110 places across Germany, Italy, France, Spain, the Netherlands, Belgium, Switzerland, England, Bohemia and Poland. Lucien Febvre and Henri-Jean Martin conclude that the printed book was used all over Europe by this date. The shaded area is only a loose envelope around the main places, drawn from town points, and leaves many of the 110 unmarked.",
+   "date": {
+    "year": 1480
+   },
+   "camera": {
+    "center": [
+     10.0,
+     47.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ],
+   "features": {
+    "spread2": {
+     "active": false
+    },
+    "spread3": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       13.0537,
+       44.9266
+      ],
+      [
+       12.3697,
+       44.7183
+      ],
+      [
+       11.8228,
+       44.8155
+      ],
+      [
+       1.7334,
+       48.2607
+      ],
+      [
+       1.3264,
+       48.6024
+      ],
+      [
+       1.2894,
+       49.0371
+      ],
+      [
+       3.1598,
+       51.4005
+      ],
+      [
+       3.542,
+       51.5868
+      ],
+      [
+       4.0156,
+       51.6572
+      ],
+      [
+       20.1547,
+       50.7661
+      ],
+      [
+       20.855,
+       50.4774
+      ],
+      [
+       21.0456,
+       49.9627
+      ],
+      [
+       20.6369,
+       49.5039
+      ]
+     ]
+    },
+    "lyon": {
+     "active": true
+    },
+    "nuremberg": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "constantinople",
+   "title": "Hebrew presses in the Ottoman capital",
+   "time": "1493",
+   "narrative": "In 1493 Sephardi Jews, newly settled in the Ottoman realm, quickly established a Hebrew press at Constantinople. It was the first in the empire, though the Armenian press followed only in 1567 and the Greek in 1627. In the same year Nuremberg published Schedel's Chronicle, the most heavily illustrated incunable, with some 1,250 surviving copies. The press had now reached across the Christian-Muslim frontier.",
+   "date": {
+    "year": 1493
+   },
+   "camera": {
+    "center": [
+     20.0,
+     45.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "home of the Hebrew press",
+     "show": true
+    },
+    {
+     "name": "Sephardi Jews",
+     "wikidata": "Q102251",
+     "role": "founders"
+    },
+    {
+     "name": "Constantinople",
+     "wikidata": "Q16869",
+     "role": "Hebrew press"
+    }
+   ],
+   "features": {
+    "constantinople": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "1500",
+   "title": "About 270 printing cities",
+   "time": "1499 to 1500",
+   "narrative": "The earliest known picture of a printing shop, a Dance of Death by Matthias Huss, was made at Lyon in 1499. Around 270 European cities had taken part in printing by 1500, and presses in Western Europe had produced over 20 million copies. Incunabula, books printed up to 1500, number about 30,000 known editions. Latin dominated, but German, Italian and French followed, and the rapid growth of vernacular printing was only starting.",
+   "date": {
+    "year": 1499,
+    "end": {
+     "year": 1500,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     46.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Printing press",
+     "wikidata": "Q144334",
+     "role": "the technology"
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ],
+   "features": {
+    "spread3": {
+     "active": false
+    },
+    "spread4": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       -5.5346,
+       36.8843
+      ],
+      [
+       -5.9812,
+       36.7621
+      ],
+      [
+       -6.4325,
+       36.8646
+      ],
+      [
+       -6.7287,
+       37.1555
+      ],
+      [
+       -6.709,
+       37.6517
+      ],
+      [
+       1.7753,
+       49.3589
+      ],
+      [
+       12.2426,
+       51.9643
+      ],
+      [
+       20.2421,
+       50.6589
+      ],
+      [
+       20.8124,
+       50.3487
+      ],
+      [
+       20.8692,
+       49.8733
+      ],
+      [
+       20.55,
+       49.5751
+      ],
+      [
+       12.8374,
+       44.9171
+      ]
+     ]
+    },
+    "seville": {
+     "active": true
+    },
+    "milan": {
+     "active": true
+    },
+    "florence": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

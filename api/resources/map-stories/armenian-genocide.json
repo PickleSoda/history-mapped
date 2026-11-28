@@ -1,0 +1,2306 @@
+{
+ "schema": 3,
+ "slug": "armenian-genocide",
+ "kind": "event",
+ "entity": {
+  "name": "Armenian genocide",
+  "wikidata": "Q80034"
+ },
+ "title": "The Armenian genocide: deportations to the Syrian desert, 1915-1917",
+ "date_label": "1914-1923",
+ "year": 1914,
+ "period": {
+  "start": {
+   "year": 1914,
+   "month": 12
+  },
+  "end": {
+   "year": 1923,
+   "month": 7
+  }
+ },
+ "camera": {
+  "center": [
+   38.0,
+   38.5
+  ],
+  "zoom": 4.4
+ },
+ "intro": "The Armenian genocide was the systematic destruction of the Armenian people and identity in the Ottoman Empire during the First World War. Led by the ruling Committee of Union and Progress, it was carried out mainly through the mass murder of around one million Armenians on death marches from Anatolia to the Syrian desert, and through the forced Islamization of others, mostly women and children. Men were usually separated from the convoys and killed; women and children were driven on without food or water. The survivors were held in camps in Syria and Upper Mesopotamia and moved repeatedly, ending at Deir ez-Zor. This story follows the sequence from the winter of 1914-15 to the postwar settlement, tracing the main convoy routes and camp zones as the sources describe them.",
+ "outcome": "Around one million Armenians were killed or died (estimates range from 600,000 to 1.5 million), and more than two thousand years of Armenian civilization in eastern Anatolia was destroyed.",
+ "uncertainty": "Convoy routes, the camp zone, the eastern-provinces region and the Kemah gorge position are reconstructed from towns named in the article; no line is traced in the sources. The death toll is given by contemporaries and historians as 600,000 to 1.5 million, around one million; deportee counts as 800,000 to 1.2 million; Islamized Armenians as 100,000 to 200,000. Almost all historians outside Turkey, and a growing number of Turkish scholars, recognise the events as genocide; the Turkish government holds that the deportation was a legitimate wartime measure without intent to exterminate, and opposes recognition. Unit positions on a given date are schematic.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Deportation routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#7c2d12",
+   "label": "Camp zone and ordered regions",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Armenian deportees",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Armenian genocide - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Armenian_genocide",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ott",
+   "name": "Ottoman Empire",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ottoman Empire",
+    "wikidata": "Q12560"
+   }
+  },
+  {
+   "id": "arm",
+   "name": "Armenians",
+   "color": "#1d4ed8"
+  }
+ ],
+ "units": [
+  {
+   "id": "cilicia",
+   "side": "arm",
+   "kind": "group",
+   "label": "Deportees from Cilicia"
+  },
+  {
+   "id": "east",
+   "side": "arm",
+   "kind": "group",
+   "label": "Eastern convoys"
+  },
+  {
+   "id": "west",
+   "side": "arm",
+   "kind": "group",
+   "label": "Western convoys"
+  }
+ ],
+ "features": [
+  {
+   "id": "istanbul",
+   "kind": "city",
+   "label": "Constantinople",
+   "at": [
+    28.976,
+    41.006
+   ],
+   "active": false,
+   "entity": {
+    "name": "Istanbul",
+    "wikidata": "Q406"
+   }
+  },
+  {
+   "id": "adrianople",
+   "kind": "city",
+   "label": "Adrianople",
+   "at": [
+    26.559,
+    41.676
+   ],
+   "active": false,
+   "entity": {
+    "name": "Edirne"
+   }
+  },
+  {
+   "id": "van",
+   "kind": "city",
+   "label": "Van",
+   "at": [
+    43.395,
+    38.501
+   ],
+   "active": false,
+   "entity": {
+    "name": "Van"
+   }
+  },
+  {
+   "id": "bitlis",
+   "kind": "city",
+   "label": "Bitlis",
+   "at": [
+    42.108,
+    38.402
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bitlis"
+   }
+  },
+  {
+   "id": "erzurum",
+   "kind": "city",
+   "label": "Erzurum",
+   "at": [
+    41.273,
+    39.906
+   ],
+   "active": false,
+   "entity": {
+    "name": "Erzurum"
+   }
+  },
+  {
+   "id": "erzincan",
+   "kind": "city",
+   "label": "Erzincan",
+   "at": [
+    39.491,
+    39.747
+   ],
+   "active": false,
+   "entity": {
+    "name": "Erzincan"
+   }
+  },
+  {
+   "id": "malatya",
+   "kind": "city",
+   "label": "Malatya",
+   "at": [
+    38.319,
+    38.349
+   ],
+   "active": false,
+   "entity": {
+    "name": "Malatya"
+   }
+  },
+  {
+   "id": "adana",
+   "kind": "city",
+   "label": "Adana",
+   "at": [
+    35.325,
+    36.986
+   ],
+   "active": false,
+   "entity": {
+    "name": "Adana"
+   }
+  },
+  {
+   "id": "konya",
+   "kind": "city",
+   "label": "Konya",
+   "at": [
+    32.492,
+    37.873
+   ],
+   "active": false,
+   "entity": {
+    "name": "Konya"
+   }
+  },
+  {
+   "id": "ankara",
+   "kind": "city",
+   "label": "Ankara",
+   "at": [
+    32.854,
+    39.921
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ankara"
+   }
+  },
+  {
+   "id": "aleppo",
+   "kind": "city",
+   "label": "Aleppo",
+   "at": [
+    37.164,
+    36.199
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aleppo"
+   }
+  },
+  {
+   "id": "meskene",
+   "kind": "town",
+   "label": "Meskene",
+   "at": [
+    38.11,
+    35.987
+   ],
+   "active": false,
+   "entity": {
+    "name": "Meskene"
+   }
+  },
+  {
+   "id": "rasayn",
+   "kind": "town",
+   "label": "Ras al-Ayn",
+   "at": [
+    40.07,
+    36.85
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ras al-Ayn"
+   }
+  },
+  {
+   "id": "deir",
+   "kind": "city",
+   "label": "Deir ez-Zor",
+   "at": [
+    40.15,
+    35.333
+   ],
+   "active": false,
+   "entity": {
+    "name": "Deir ez-Zor"
+   }
+  },
+  {
+   "id": "yerevan",
+   "kind": "city",
+   "label": "Yerevan",
+   "at": [
+    44.513,
+    40.178
+   ],
+   "active": false,
+   "entity": {
+    "name": "Yerevan"
+   }
+  },
+  {
+   "id": "mudros",
+   "kind": "port",
+   "label": "Mudros",
+   "at": [
+    25.202,
+    39.873
+   ],
+   "active": false,
+   "entity": {
+    "name": "Moudros"
+   }
+  },
+  {
+   "id": "kemah",
+   "kind": "site",
+   "label": "Kemah gorge",
+   "at": [
+    38.97,
+    39.36
+   ],
+   "entity": {
+    "name": "Kemah gorge"
+   },
+   "active": false
+  },
+  {
+   "id": "firincilar",
+   "kind": "site",
+   "label": "Firincilar plain",
+   "at": [
+    38.1,
+    38.15
+   ],
+   "entity": {
+    "name": "Firincilar plain"
+   },
+   "active": false
+  },
+  {
+   "id": "cilroute",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Cilicia to Konya, and onward (reconstructed)",
+   "line": [
+    [
+     35.325,
+     36.986
+    ],
+    [
+     34.9948,
+     37.0659
+    ],
+    [
+     34.6639,
+     37.1448
+    ],
+    [
+     34.3323,
+     37.2229
+    ],
+    [
+     34.0,
+     37.3
+    ],
+    [
+     33.6252,
+     37.445
+    ],
+    [
+     33.2489,
+     37.5889
+    ],
+    [
+     32.8712,
+     37.7316
+    ],
+    [
+     32.492,
+     37.873
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routeeast",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Eastern convoys toward Malatya (reconstructed)",
+   "line": [
+    [
+     41.273,
+     39.906
+    ],
+    [
+     40.8267,
+     39.8688
+    ],
+    [
+     40.381,
+     39.8299
+    ],
+    [
+     39.9357,
+     39.7893
+    ],
+    [
+     39.491,
+     39.747
+    ],
+    [
+     39.2949,
+     39.5237
+    ],
+    [
+     39.1,
+     39.3
+    ],
+    [
+     39.1763,
+     39.0025
+    ],
+    [
+     39.252,
+     38.705
+    ],
+    [
+     38.94,
+     38.5872
+    ],
+    [
+     38.629,
+     38.4685
+    ],
+    [
+     38.319,
+     38.349
+    ],
+    [
+     38.2131,
+     38.0869
+    ],
+    [
+     38.108,
+     37.8247
+    ],
+    [
+     38.0036,
+     37.5624
+    ],
+    [
+     37.9,
+     37.3
+    ],
+    [
+     37.714,
+     37.0252
+    ],
+    [
+     37.5294,
+     36.7501
+    ],
+    [
+     37.346,
+     36.4747
+    ],
+    [
+     37.164,
+     36.199
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routewest",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Western convoys by road and rail (reconstructed)",
+   "line": [
+    [
+     32.854,
+     39.921
+    ],
+    [
+     32.8022,
+     39.5807
+    ],
+    [
+     32.7508,
+     39.2404
+    ],
+    [
+     32.7,
+     38.9
+    ],
+    [
+     32.63,
+     38.5577
+    ],
+    [
+     32.5607,
+     38.2154
+    ],
+    [
+     32.492,
+     37.873
+    ],
+    [
+     32.8206,
+     37.7561
+    ],
+    [
+     33.1481,
+     37.6383
+    ],
+    [
+     33.4746,
+     37.5196
+    ],
+    [
+     33.8,
+     37.4
+    ],
+    [
+     34.1828,
+     37.2983
+    ],
+    [
+     34.5646,
+     37.1954
+    ],
+    [
+     34.9453,
+     37.0913
+    ],
+    [
+     35.325,
+     36.986
+    ],
+    [
+     35.6842,
+     36.8917
+    ],
+    [
+     36.0426,
+     36.7964
+    ],
+    [
+     36.4,
+     36.7
+    ],
+    [
+     36.6558,
+     36.5335
+    ],
+    [
+     36.9104,
+     36.3665
+    ],
+    [
+     37.164,
+     36.199
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routedesert",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Aleppo to the desert camps (reconstructed)",
+   "line": [
+    [
+     37.164,
+     36.199
+    ],
+    [
+     37.4799,
+     36.1292
+    ],
+    [
+     37.7952,
+     36.0585
+    ],
+    [
+     38.11,
+     35.987
+    ],
+    [
+     38.4098,
+     35.9754
+    ],
+    [
+     38.7094,
+     35.9631
+    ],
+    [
+     39.009,
+     35.95
+    ],
+    [
+     39.2959,
+     35.7968
+    ],
+    [
+     39.5817,
+     35.6428
+    ],
+    [
+     39.8664,
+     35.4883
+    ],
+    [
+     40.15,
+     35.333
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "regioneast",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Eastern provinces, deportation ordered May 1915",
+   "area": [
+    [
+     40.403,
+     37.3929
+    ],
+    [
+     39.9044,
+     37.4445
+    ],
+    [
+     39.5846,
+     37.7533
+    ],
+    [
+     38.7946,
+     39.6825
+    ],
+    [
+     38.8629,
+     39.9894
+    ],
+    [
+     39.1424,
+     40.2158
+    ],
+    [
+     41.4789,
+     40.4221
+    ],
+    [
+     44.0177,
+     38.7343
+    ],
+    [
+     44.0404,
+     38.3129
+    ],
+    [
+     43.6712,
+     38.007
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ott"
+  },
+  {
+   "id": "front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Caucasus front, winter 1914-15",
+   "area": [
+    [
+     43.9283,
+     39.9977
+    ],
+    [
+     43.8735,
+     38.3485
+    ],
+    [
+     43.6921,
+     38.1702
+    ],
+    [
+     43.4174,
+     38.0967
+    ],
+    [
+     43.1357,
+     38.1512
+    ],
+    [
+     40.8668,
+     39.6485
+    ],
+    [
+     40.7463,
+     39.931
+    ],
+    [
+     40.8449,
+     40.1433
+    ],
+    [
+     41.0774,
+     40.282
+    ],
+    [
+     42.5154,
+     40.6995
+    ],
+    [
+     42.8328,
+     40.6639
+    ],
+    [
+     43.7196,
+     40.3227
+    ],
+    [
+     43.8507,
+     40.212
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ott"
+  },
+  {
+   "id": "camps",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Camp zone, Syria and Upper Mesopotamia",
+   "area": [
+    [
+     40.6457,
+     35.3491
+    ],
+    [
+     40.572,
+     35.121
+    ],
+    [
+     40.44,
+     35.005
+    ],
+    [
+     40.264,
+     34.9392
+    ],
+    [
+     39.9768,
+     34.9539
+    ],
+    [
+     36.9149,
+     35.848
+    ],
+    [
+     36.7169,
+     36.0166
+    ],
+    [
+     36.686,
+     36.3223
+    ],
+    [
+     36.7794,
+     36.4593
+    ],
+    [
+     37.0214,
+     36.587
+    ],
+    [
+     39.9409,
+     37.2413
+    ],
+    [
+     40.2386,
+     37.2316
+    ],
+    [
+     40.4104,
+     37.1498
+    ],
+    [
+     40.5617,
+     36.9457
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "arm"
+  },
+  {
+   "id": "armenia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "First Republic of Armenia, 1918",
+   "area": [
+    [
+     44.156,
+     39.2611
+    ],
+    [
+     43.8133,
+     39.2704
+    ],
+    [
+     43.6691,
+     39.3467
+    ],
+    [
+     43.5441,
+     39.5233
+    ],
+    [
+     43.1235,
+     40.9924
+    ],
+    [
+     43.1994,
+     41.1956
+    ],
+    [
+     43.505,
+     41.3526
+    ],
+    [
+     43.8682,
+     41.2977
+    ],
+    [
+     45.7725,
+     40.2932
+    ],
+    [
+     45.9644,
+     40.0545
+    ],
+    [
+     45.9229,
+     39.8443
+    ],
+    [
+     45.7346,
+     39.6886
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "arm"
+  }
+ ],
+ "steps": [
+  {
+   "id": "sarikamish",
+   "title": "Defeat and first massacres",
+   "time": "December 1914 - January 1915",
+   "narrative": "The Ottoman Empire entered the First World War in October 1914. In the winter forces under Enver Pasha, the Minister of War, tried to encircle the Russian Caucasus Army and were routed at Sarikamish, losing more than 60,000 men. Retreating troops destroyed dozens of Armenian villages in Bitlis vilayet and massacred their inhabitants. Enver publicly blamed Armenians for the defeat, a view that became a consensus among CUP leaders; discounting reports that most Armenians were loyal, they decided that the Armenians had to be eliminated to save the empire. Massacres of Armenian men near Baskale in Van vilayet began in December.",
+   "notes": [
+    {
+     "at": [
+      42.0,
+      40.6
+     ],
+     "text": "Sarikamish: Ottoman rout, over 60,000 lost",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 12,
+    "end": {
+     "year": 1915,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     41.5,
+     39.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "state under the CUP",
+     "show": true
+    },
+    {
+     "name": "Committee of Union and Progress",
+     "wikidata": "Q1559352",
+     "role": "ruling party"
+    },
+    {
+     "name": "World War I",
+     "wikidata": "Q361",
+     "role": "wider war"
+    },
+    {
+     "name": "Caucasus campaign",
+     "wikidata": "Q523154",
+     "role": "front in the east"
+    }
+   ],
+   "features": {
+    "van": {
+     "active": true
+    },
+    "bitlis": {
+     "active": true
+    },
+    "erzurum": {
+     "active": true
+    },
+    "front": {
+     "active": true,
+     "area": [
+      [
+       43.9283,
+       39.9977
+      ],
+      [
+       43.8735,
+       38.3485
+      ],
+      [
+       43.6921,
+       38.1702
+      ],
+      [
+       43.4174,
+       38.0967
+      ],
+      [
+       43.1357,
+       38.1512
+      ],
+      [
+       40.8668,
+       39.6485
+      ],
+      [
+       40.7463,
+       39.931
+      ],
+      [
+       40.8449,
+       40.1433
+      ],
+      [
+       41.0774,
+       40.282
+      ],
+      [
+       42.5154,
+       40.6995
+      ],
+      [
+       42.8328,
+       40.6639
+      ],
+      [
+       43.7196,
+       40.3227
+      ],
+      [
+       43.8507,
+       40.212
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cilicia",
+   "title": "Cilicia: the first deportations",
+   "time": "February - April 1915",
+   "narrative": "In February 1915 Djemal Pasha, commander of the Fourth Army, proposed removing Armenians from Cilicia, naming Alexandretta, Dortyol, Adana, Hadjin, Zeytun and Sis. They were relocated to the area around Konya in central Anatolia. That month the CUP leaders also decided to disarm Armenians serving in the army and move them into labour battalions, where they were systematically executed, although many skilled workers were spared until 1916. In late March or early April the CUP Central Committee decided on the large-scale removal of Armenians from areas near the front lines.",
+   "positions": {
+    "cilicia": {
+     "at": [
+      32.492,
+      37.873
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cilicia",
+     "type": "march",
+     "path": [
+      [
+       35.325,
+       36.986
+      ],
+      [
+       34.0,
+       37.3
+      ],
+      [
+       32.492,
+       37.873
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 2,
+    "end": {
+     "year": 1915,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     34.0,
+     37.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "Armenians",
+     "wikidata": "Q79797",
+     "role": "deported community"
+    }
+   ],
+   "features": {
+    "cilroute": {
+     "active": true,
+     "line": [
+      [
+       35.325,
+       36.986
+      ],
+      [
+       34.9948,
+       37.0659
+      ],
+      [
+       34.6639,
+       37.1448
+      ],
+      [
+       34.3323,
+       37.2229
+      ],
+      [
+       34.0,
+       37.3
+      ],
+      [
+       33.6252,
+       37.445
+      ],
+      [
+       33.2489,
+       37.5889
+      ],
+      [
+       32.8712,
+       37.7316
+      ],
+      [
+       32.492,
+       37.873
+      ]
+     ]
+    },
+    "adana": {
+     "active": true
+    },
+    "konya": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "van",
+   "title": "Van and the arrests of 24 April",
+   "time": "April 1915",
+   "narrative": "On 18 April the governor of Van, Djevdet Bey, ordered Armenians to hand over their arms. Armenians fortified themselves in Van and repelled the Ottoman attack that began on 20 April, while Armenians in surrounding villages were massacred on Djevdet's orders. Russian forces took Van on 18 May and found 55,000 corpses in the province, around half its prewar Armenian population. During the night of 23-24 April hundreds of Armenian political activists, intellectuals and community leaders were arrested in Constantinople and across the empire on Talaat's order; most were later killed. Talaat also ordered the Armenians moved from Cilicia deported again, to the Syrian desert.",
+   "positions": {
+    "cilicia": {
+     "at": [
+      37.164,
+      36.199
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cilicia",
+     "type": "march",
+     "path": [
+      [
+       32.492,
+       37.873
+      ],
+      [
+       33.8,
+       37.4
+      ],
+      [
+       35.325,
+       36.986
+      ],
+      [
+       36.4,
+       36.7
+      ],
+      [
+       37.164,
+       36.199
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      29.6,
+      41.5
+     ],
+     "text": "24 April: leaders arrested in the capital",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 4,
+    "end": {
+     "year": 1915,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     37.0,
+     39.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "Talaat Pasha",
+     "wikidata": "Q315888",
+     "role": "Interior Minister"
+    },
+    {
+     "name": "Van vilayet",
+     "wikidata": "Q3975923",
+     "role": "site of the siege",
+     "show": true
+    },
+    {
+     "name": "Istanbul",
+     "wikidata": "Q406",
+     "role": "arrests of 23-24 April"
+    }
+   ],
+   "features": {
+    "istanbul": {
+     "active": true,
+     "state": "contested"
+    },
+    "van": {
+     "state": "contested"
+    },
+    "cilroute": {
+     "line": [
+      [
+       35.325,
+       36.986
+      ],
+      [
+       34.9948,
+       37.0659
+      ],
+      [
+       34.6639,
+       37.1448
+      ],
+      [
+       34.3323,
+       37.2229
+      ],
+      [
+       34.0,
+       37.3
+      ],
+      [
+       33.6252,
+       37.445
+      ],
+      [
+       33.2489,
+       37.5889
+      ],
+      [
+       32.8712,
+       37.7316
+      ],
+      [
+       32.492,
+       37.873
+      ],
+      [
+       32.8206,
+       37.7561
+      ],
+      [
+       33.1481,
+       37.6383
+      ],
+      [
+       33.4746,
+       37.5196
+      ],
+      [
+       33.8,
+       37.4
+      ],
+      [
+       34.1828,
+       37.2983
+      ],
+      [
+       34.5646,
+       37.1954
+      ],
+      [
+       34.9453,
+       37.0913
+      ],
+      [
+       35.325,
+       36.986
+      ],
+      [
+       35.6842,
+       36.8917
+      ],
+      [
+       36.0426,
+       36.7964
+      ],
+      [
+       36.4,
+       36.7
+      ],
+      [
+       36.6558,
+       36.5335
+      ],
+      [
+       36.9104,
+       36.3665
+      ],
+      [
+       37.164,
+       36.199
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "orders",
+   "title": "Orders for the eastern provinces",
+   "time": "23 - 24 May 1915",
+   "narrative": "On 23 May 1915 Talaat ordered the deportation of all Armenians in Van, Bitlis and Erzerum. To give the measure a legal cover the Council of Ministers approved the Temporary Law of Deportation, which allowed authorities to deport anyone deemed suspect. The next day, 24 May, Russia, Britain and France jointly condemned the Ottoman Empire for what they called crimes against humanity and civilization and warned that perpetrators would be held accountable. The Ottoman government tried to keep journalists and photographers away, yet substantiated reports reached Western newspapers.",
+   "date": {
+    "year": 1915,
+    "month": 5,
+    "end": {
+     "year": 1915,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     41.5,
+     39.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "Talaat Pasha",
+     "wikidata": "Q315888",
+     "role": "issued the orders"
+    },
+    {
+     "name": "Erzurum vilayet",
+     "wikidata": "Q1366246",
+     "show": true
+    },
+    {
+     "name": "Bitlis vilayet",
+     "wikidata": "Q1587075",
+     "show": true
+    }
+   ],
+   "features": {
+    "regioneast": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       40.403,
+       37.3929
+      ],
+      [
+       39.9044,
+       37.4445
+      ],
+      [
+       39.5846,
+       37.7533
+      ],
+      [
+       38.7946,
+       39.6825
+      ],
+      [
+       38.8629,
+       39.9894
+      ],
+      [
+       39.1424,
+       40.2158
+      ],
+      [
+       41.4789,
+       40.4221
+      ],
+      [
+       44.0177,
+       38.7343
+      ],
+      [
+       44.0404,
+       38.3129
+      ],
+      [
+       43.6712,
+       38.007
+      ]
+     ]
+    },
+    "erzurum": {
+     "state": "contested"
+    },
+    "bitlis": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "marches-east",
+   "title": "The marches from the east",
+   "time": "June - July 1915",
+   "narrative": "On 21 June Talaat ordered the deportation of Armenians throughout the empire. Men were usually separated from the convoys within the first days and executed at sites near roads, in gorges or by water. At least 150,000 Armenians passed through Erzindjan, where transit camps fed a killing site at the Kemah gorge. More than 500,000 passed the Firincilar plain south of Malatya, among the deadliest places. Women and children, the great majority of deportees, were driven on hard marches through the mountains without food or water; those who could not keep up were left to die or shot. Around 99 percent of those deported from Erzerum did not reach their destination.",
+   "positions": {
+    "east": {
+     "at": [
+      38.319,
+      38.349
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "east",
+     "type": "march",
+     "path": [
+      [
+       41.273,
+       39.906
+      ],
+      [
+       39.491,
+       39.747
+      ],
+      [
+       39.1,
+       39.3
+      ],
+      [
+       39.252,
+       38.705
+      ],
+      [
+       38.319,
+       38.349
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 6,
+    "end": {
+     "year": 1915,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     39.5,
+     38.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "Ottoman Special Organization",
+     "wikidata": "Q1815654",
+     "role": "units at killing sites"
+    },
+    {
+     "name": "Ottoman Gendarmerie",
+     "wikidata": "Q11955532",
+     "role": "escorts"
+    }
+   ],
+   "features": {
+    "routeeast": {
+     "active": true,
+     "line": [
+      [
+       41.273,
+       39.906
+      ],
+      [
+       40.8267,
+       39.8688
+      ],
+      [
+       40.381,
+       39.8299
+      ],
+      [
+       39.9357,
+       39.7893
+      ],
+      [
+       39.491,
+       39.747
+      ],
+      [
+       39.2949,
+       39.5237
+      ],
+      [
+       39.1,
+       39.3
+      ],
+      [
+       39.1763,
+       39.0025
+      ],
+      [
+       39.252,
+       38.705
+      ],
+      [
+       38.94,
+       38.5872
+      ],
+      [
+       38.629,
+       38.4685
+      ],
+      [
+       38.319,
+       38.349
+      ],
+      [
+       38.2131,
+       38.0869
+      ],
+      [
+       38.108,
+       37.8247
+      ],
+      [
+       38.0036,
+       37.5624
+      ],
+      [
+       37.9,
+       37.3
+      ],
+      [
+       37.714,
+       37.0252
+      ],
+      [
+       37.5294,
+       36.7501
+      ],
+      [
+       37.346,
+       36.4747
+      ],
+      [
+       37.164,
+       36.199
+      ]
+     ]
+    },
+    "erzincan": {
+     "active": true
+    },
+    "malatya": {
+     "active": true
+    },
+    "kemah": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "firincilar": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "west",
+   "title": "Deportation from the west",
+   "time": "August - September 1915",
+   "narrative": "After the Armenian population of eastern Anatolia had been removed, in August 1915 Armenians of western Anatolia and European Turkey were targeted. Some areas with very few Armenians, and some cities including Constantinople, were partly spared. Some deportees from the west travelled part of the way by rail, and their convoys fared differently from those of the east, which were almost wholly destroyed: most of the survivors who reached Syria came from farther west. Adrianople, about 2,000 kilometres from the Russian front, was among the places covered by the order of 21 June.",
+   "positions": {
+    "west": {
+     "at": [
+      37.164,
+      36.199
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "west",
+     "type": "migrate",
+     "path": [
+      [
+       32.854,
+       39.921
+      ],
+      [
+       32.7,
+       38.9
+      ],
+      [
+       32.492,
+       37.873
+      ],
+      [
+       33.8,
+       37.4
+      ],
+      [
+       35.325,
+       36.986
+      ],
+      [
+       36.4,
+       36.7
+      ],
+      [
+       37.164,
+       36.199
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 8,
+    "end": {
+     "year": 1915,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     32.0,
+     39.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "Committee of Union and Progress",
+     "wikidata": "Q1559352",
+     "role": "Central Committee"
+    }
+   ],
+   "features": {
+    "routewest": {
+     "active": true,
+     "line": [
+      [
+       32.854,
+       39.921
+      ],
+      [
+       32.8022,
+       39.5807
+      ],
+      [
+       32.7508,
+       39.2404
+      ],
+      [
+       32.7,
+       38.9
+      ],
+      [
+       32.63,
+       38.5577
+      ],
+      [
+       32.5607,
+       38.2154
+      ],
+      [
+       32.492,
+       37.873
+      ],
+      [
+       32.8206,
+       37.7561
+      ],
+      [
+       33.1481,
+       37.6383
+      ],
+      [
+       33.4746,
+       37.5196
+      ],
+      [
+       33.8,
+       37.4
+      ],
+      [
+       34.1828,
+       37.2983
+      ],
+      [
+       34.5646,
+       37.1954
+      ],
+      [
+       34.9453,
+       37.0913
+      ],
+      [
+       35.325,
+       36.986
+      ],
+      [
+       35.6842,
+       36.8917
+      ],
+      [
+       36.0426,
+       36.7964
+      ],
+      [
+       36.4,
+       36.7
+      ],
+      [
+       36.6558,
+       36.5335
+      ],
+      [
+       36.9104,
+       36.3665
+      ],
+      [
+       37.164,
+       36.199
+      ]
+     ]
+    },
+    "adrianople": {
+     "active": true
+    },
+    "ankara": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "aleppo",
+   "title": "Aleppo and the transit camps",
+   "time": "Summer - October 1915",
+   "narrative": "The first arrivals in mid-1915 were housed in Aleppo. From mid-November convoys were denied entry and sent along the Baghdad Railway or the Euphrates towards Mosul. Sibil, east of Aleppo, was the first transit camp, with one convoy arriving daily and another leaving for Meskene or Deir ez-Zor. By October 1915 about 870,000 deportees had reached Syria and Upper Mesopotamia, where dozens of camps were set up. Most were moved repeatedly between camps, held a few weeks in each. Food and water were withheld, and many died of starvation, exhaustion, dysentery, typhus and pneumonia.",
+   "positions": {
+    "east": {
+     "at": [
+      38.11,
+      35.987
+     ]
+    },
+    "west": {
+     "at": [
+      39.009,
+      35.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "east",
+     "type": "march",
+     "path": [
+      [
+       38.319,
+       38.349
+      ],
+      [
+       37.9,
+       37.3
+      ],
+      [
+       37.164,
+       36.199
+      ],
+      [
+       38.11,
+       35.987
+      ]
+     ]
+    },
+    {
+     "unit": "west",
+     "type": "march",
+     "path": [
+      [
+       37.164,
+       36.199
+      ],
+      [
+       38.11,
+       35.987
+      ],
+      [
+       39.009,
+       35.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 10,
+    "end": {
+     "year": 1915,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     39.0,
+     36.2
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "aleppo": {
+     "active": true
+    },
+    "meskene": {
+     "active": true
+    },
+    "camps": {
+     "active": true,
+     "state": "peak",
+     "area": [
+      [
+       40.6457,
+       35.3491
+      ],
+      [
+       40.572,
+       35.121
+      ],
+      [
+       40.44,
+       35.005
+      ],
+      [
+       40.264,
+       34.9392
+      ],
+      [
+       39.9768,
+       34.9539
+      ],
+      [
+       36.9149,
+       35.848
+      ],
+      [
+       36.7169,
+       36.0166
+      ],
+      [
+       36.686,
+       36.3223
+      ],
+      [
+       36.7794,
+       36.4593
+      ],
+      [
+       37.0214,
+       36.587
+      ],
+      [
+       39.9409,
+       37.2413
+      ],
+      [
+       40.2386,
+       37.2316
+      ],
+      [
+       40.4104,
+       37.1498
+      ],
+      [
+       40.5617,
+       36.9457
+      ]
+     ]
+    },
+    "routedesert": {
+     "active": true,
+     "line": [
+      [
+       37.164,
+       36.199
+      ],
+      [
+       37.4799,
+       36.1292
+      ],
+      [
+       37.7952,
+       36.0585
+      ],
+      [
+       38.11,
+       35.987
+      ],
+      [
+       38.4098,
+       35.9754
+      ],
+      [
+       38.7094,
+       35.9631
+      ],
+      [
+       39.009,
+       35.95
+      ],
+      [
+       39.2959,
+       35.7968
+      ],
+      [
+       39.5817,
+       35.6428
+      ],
+      [
+       39.8664,
+       35.4883
+      ],
+      [
+       40.15,
+       35.333
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "deir",
+   "title": "Ras al-Ayn and Deir ez-Zor",
+   "time": "Late 1915 - 1916",
+   "narrative": "In late 1915 the camps around Aleppo were liquidated and survivors sent on to Ras al-Ayn; those camps closed in early 1916 and survivors were sent to Deir ez-Zor, which became the end of the line. Some camps were shut because disease threatened to spread to the Ottoman army. Some officials gave food, others took bribes for it, and aid groups were officially barred from feeding the deportees. Fearing that survivors would return home after the war, Talaat ordered a second wave of massacres in February 1916; more than 200,000 Armenians were killed between March and October, often near Deir ez-Zor and in the Khabur valley. By late 1916, contemporaries estimated, only about 200,000 deportees were alive.",
+   "positions": {
+    "east": {
+     "at": [
+      40.15,
+      35.333
+     ]
+    },
+    "west": {
+     "at": [
+      40.07,
+      36.85
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "east",
+     "type": "march",
+     "path": [
+      [
+       38.11,
+       35.987
+      ],
+      [
+       39.009,
+       35.95
+      ],
+      [
+       40.15,
+       35.333
+      ]
+     ]
+    },
+    {
+     "unit": "west",
+     "type": "march",
+     "path": [
+      [
+       39.009,
+       35.95
+      ],
+      [
+       38.6,
+       36.5
+      ],
+      [
+       40.07,
+       36.85
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 1,
+    "end": {
+     "year": 1916,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     40.0,
+     36.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "routedesert": {
+     "line": [
+      [
+       37.164,
+       36.199
+      ],
+      [
+       37.4799,
+       36.1292
+      ],
+      [
+       37.7952,
+       36.0585
+      ],
+      [
+       38.11,
+       35.987
+      ],
+      [
+       38.4098,
+       35.9754
+      ],
+      [
+       38.7094,
+       35.9631
+      ],
+      [
+       39.009,
+       35.95
+      ],
+      [
+       39.2959,
+       35.7968
+      ],
+      [
+       39.5817,
+       35.6428
+      ],
+      [
+       39.8664,
+       35.4883
+      ],
+      [
+       40.15,
+       35.333
+      ],
+      [
+       39.8436,
+       35.568
+      ],
+      [
+       39.5355,
+       35.8022
+      ],
+      [
+       39.2255,
+       36.0356
+      ],
+      [
+       38.9137,
+       36.2682
+      ],
+      [
+       38.6,
+       36.5
+      ],
+      [
+       38.9662,
+       36.5892
+      ],
+      [
+       39.3333,
+       36.6773
+      ],
+      [
+       39.7012,
+       36.7642
+      ],
+      [
+       40.07,
+       36.85
+      ],
+      [
+       40.0349,
+       36.525
+      ],
+      [
+       40.0,
+       36.2
+      ],
+      [
+       40.0504,
+       35.911
+      ],
+      [
+       40.1004,
+       35.622
+      ],
+      [
+       40.15,
+       35.333
+      ]
+     ]
+    },
+    "deir": {
+     "active": true,
+     "state": "peak"
+    },
+    "rasayn": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "end-killing",
+   "title": "State-ordered killing ebbs",
+   "time": "January 1917",
+   "narrative": "Intentional, state-sponsored killing mostly ceased by the end of January 1917, though sporadic massacres and starvation continued. Contemporaries and later historians put the dead at around one million, with figures from 600,000 to 1.5 million; between 800,000 and 1.2 million Armenians were deported. An estimated 100,000 to 200,000, mostly women and children, were forcibly converted to Islam and absorbed into Muslim households. Armenian property was confiscated, and killers were entitled to a third of the victims' movable goods.",
+   "date": {
+    "year": 1917,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     39.0,
+     38.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "Armenians",
+     "wikidata": "Q79797",
+     "role": "victim group"
+    }
+   ],
+   "features": {
+    "camps": {
+     "state": "recovered"
+    },
+    "regioneast": {
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "liberation",
+   "title": "British advance and the Republic of Armenia",
+   "time": "1917 - 1918",
+   "narrative": "As the British Army moved north through the Levant in 1917 and 1918, it freed between 100,000 and 150,000 Armenians working for the Ottoman military in harsh conditions, not counting those held by Arab tribes. After the Russian withdrawal, Ottoman forces advanced into eastern Anatolia. The First Republic of Armenia was proclaimed in May 1918, half its population refugees and 60 percent of its territory under Ottoman occupation. At least 200,000 people in the republic, mostly refugees, died of hunger or disease in 1918, in part because of a Turkish blockade of food supplies. From 1918 to 1920 Armenian militants killed thousands of Muslims in revenge. Armenian groups later reclaimed thousands of orphans and women, an effort called the gathering of orphans.",
+   "date": {
+    "year": 1918,
+    "month": 5,
+    "end": {
+     "year": 1918,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     40.5,
+     38.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "Ottoman ally"
+    }
+   ],
+   "features": {
+    "yerevan": {
+     "active": true
+    },
+    "armenia": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       44.156,
+       39.2611
+      ],
+      [
+       43.8133,
+       39.2704
+      ],
+      [
+       43.6691,
+       39.3467
+      ],
+      [
+       43.5441,
+       39.5233
+      ],
+      [
+       43.1235,
+       40.9924
+      ],
+      [
+       43.1994,
+       41.1956
+      ],
+      [
+       43.505,
+       41.3526
+      ],
+      [
+       43.8682,
+       41.2977
+      ],
+      [
+       45.7725,
+       40.2932
+      ],
+      [
+       45.9644,
+       40.0545
+      ],
+      [
+       45.9229,
+       39.8443
+      ],
+      [
+       45.7346,
+       39.6886
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Armistice, trials and Lausanne",
+   "time": "1918 - 1923",
+   "narrative": "After the Armistice of Mudros in October 1918, Ottoman troops withdrew from parts of Armenia. A postwar Ottoman military tribunal ruled that the mass murder of Armenians had been organised by the CUP's top leaders and sentenced eighteen perpetrators, Talaat, Enver and Djemal among them, to death; only three were executed, as the rest had fled. The nationalist movement that fought the Turkish War of Independence blocked the return of survivors, and thousands who tried were murdered. The Republic of Turkey was declared in 1923, perpetrators were granted immunity, and the Treaty of Lausanne that year set Turkey's borders; prosecution ended.",
+   "date": {
+    "year": 1919,
+    "month": 5,
+    "end": {
+     "year": 1923,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     34.0,
+     39.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Turkish War of Independence",
+     "wikidata": "Q234738",
+     "role": "war of 1919-1923"
+    },
+    {
+     "name": "Treaty of Lausanne",
+     "wikidata": "Q193258",
+     "role": "1923 settlement"
+    },
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "role": "successor republic",
+     "show": true
+    }
+   ],
+   "features": {
+    "mudros": {
+     "active": true
+    },
+    "ankara": {
+     "state": "new"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2985 @@
+{
+ "schema": 3,
+ "slug": "calico-jack",
+ "kind": "campaign",
+ "entity": {
+  "name": "John Rackham",
+  "wikidata": "Q312905"
+ },
+ "title": "Calico Jack's cruise, 1718–1720",
+ "date_label": "1718–1720",
+ "year": 1718,
+ "period": {
+  "start": {
+   "year": 1718,
+   "month": 11
+  },
+  "end": {
+   "year": 1720,
+   "month": 11
+  }
+ },
+ "camera": {
+  "center": [
+   -77.5,
+   22.5
+  ],
+  "zoom": 4.2
+ },
+ "intro": "John Rackham, remembered as Calico Jack, was an English pirate of the Bahamas and Jamaica at the end of the Golden Age of Piracy. He is famed for the two women in his crew, Anne Bonny and Mary Read. The record is thin. Almost all of his earlier life comes from Charles Johnson's General History of 1724, a book of doubtful reliability, and Rackham first shows up in documents in August 1720, when he stole a sloop from Nassau harbour. Sixty-one days later Jonathan Barnet took him off Negril. A Jamaican court tried him at Spanish Town and he was hanged at Port Royal on 18 November 1720. This story separates Johnson's tale from the documented final cruise.",
+ "outcome": "Rackham and several of his crew were hanged in Jamaica in November 1720; Bonny and Read were stayed for pregnancy, and the Bahamas pirates lost another band.",
+ "uncertainty": "Everything before August 1720 rests on Johnson's General History, which the sources call greatly unreliable; Rackham is absent from records before then and the Kingston prize is credited to Joseph Thompson. All sailing lines (Vane's brigantine, Cuban escape, 1720 cruise, Barnet's sloops) are reconstructed, as are the New York offshore point, the Cuban harbour (unplaced in the sources), Barnet's departure from Port Royal and the Davis's Cove landing beside Lucea. The nickname Calico Jack is likely fictional. Cuban birth is unclear: he said he was 'from Cuba'.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Rackham's sailing (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Barnet's sloops (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "John Rackham — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Rackham",
+   "kind": "web"
+  },
+  {
+   "title": "Capture of John Rackham — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Capture_of_John_Rackham",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "p",
+   "name": "Rackham's crew",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Republic of Pirates",
+    "wikidata": "Q18085321"
+   }
+  },
+  {
+   "id": "j",
+   "name": "Jamaica",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Colony of Jamaica",
+    "wikidata": "Q2526023"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "rackham",
+   "side": "p",
+   "kind": "ship",
+   "label": "Rackham's sloop"
+  },
+  {
+   "id": "barnet",
+   "side": "j",
+   "kind": "ship",
+   "label": "Barnet's sloop"
+  }
+ ],
+ "features": [
+  {
+   "id": "nassau",
+   "kind": "port",
+   "label": "Nassau",
+   "at": [
+    -77.339,
+    25.078
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nassau",
+    "wikidata": "Q2467"
+   }
+  },
+  {
+   "id": "portroyal",
+   "kind": "port",
+   "label": "Port Royal",
+   "at": [
+    -76.841,
+    17.9375
+   ],
+   "active": false,
+   "entity": {
+    "name": "Port Royal",
+    "wikidata": "Q685357"
+   }
+  },
+  {
+   "id": "spanishtown",
+   "kind": "city",
+   "label": "Spanish Town",
+   "at": [
+    -76.955,
+    17.996
+   ],
+   "active": false,
+   "entity": {
+    "name": "Spanish Town",
+    "wikidata": "Q846939"
+   }
+  },
+  {
+   "id": "lucea",
+   "kind": "town",
+   "label": "Lucea",
+   "at": [
+    -78.174,
+    18.451
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lucea",
+    "wikidata": "Q1632220"
+   }
+  },
+  {
+   "id": "capturesite",
+   "kind": "site",
+   "label": "Capture off Negril, 22 Oct 1720",
+   "at": [
+    -78.35,
+    18.316
+   ],
+   "entity": {
+    "name": "Capture of John Rackham",
+    "wikidata": "Q107104697"
+   },
+   "active": false
+  },
+  {
+   "id": "cubasite",
+   "kind": "site",
+   "label": "Cuban harbour (unlocated)",
+   "at": [
+    -82.0,
+    22.0
+   ],
+   "entity": {
+    "name": "Cuban harbour"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Rackham's early cruises (Johnson)",
+   "line": [
+    [
+     -73.6,
+     40.2
+    ],
+    [
+     -73.7088,
+     39.4004
+    ],
+    [
+     -73.8152,
+     38.6006
+    ],
+    [
+     -73.9192,
+     37.8008
+    ],
+    [
+     -74.0209,
+     37.0008
+    ],
+    [
+     -74.1206,
+     36.2008
+    ],
+    [
+     -74.2182,
+     35.4007
+    ],
+    [
+     -74.314,
+     34.6006
+    ],
+    [
+     -74.4078,
+     33.8003
+    ],
+    [
+     -74.5,
+     33.0
+    ],
+    [
+     -74.8735,
+     32.2887
+    ],
+    [
+     -75.2411,
+     31.5764
+    ],
+    [
+     -75.6031,
+     30.863
+    ],
+    [
+     -75.9598,
+     30.1487
+    ],
+    [
+     -76.3114,
+     29.4333
+    ],
+    [
+     -76.6581,
+     28.7171
+    ],
+    [
+     -77.0,
+     28.0
+    ],
+    [
+     -77.0864,
+     27.2696
+    ],
+    [
+     -77.1717,
+     26.5391
+    ],
+    [
+     -77.2558,
+     25.8086
+    ],
+    [
+     -77.339,
+     25.078
+    ],
+    [
+     -77.42,
+     24.289
+    ],
+    [
+     -77.5,
+     23.5
+    ],
+    [
+     -78.1696,
+     23.2028
+    ],
+    [
+     -78.8363,
+     22.9028
+    ],
+    [
+     -79.5,
+     22.6
+    ],
+    [
+     -80.3357,
+     22.4043
+    ],
+    [
+     -81.1691,
+     22.2042
+    ],
+    [
+     -82.0,
+     22.0
+    ],
+    [
+     -81.1691,
+     22.2042
+    ],
+    [
+     -80.3357,
+     22.4043
+    ],
+    [
+     -79.5,
+     22.6
+    ],
+    [
+     -78.8363,
+     22.9028
+    ],
+    [
+     -78.1696,
+     23.2028
+    ],
+    [
+     -77.5,
+     23.5
+    ],
+    [
+     -77.42,
+     24.289
+    ],
+    [
+     -77.339,
+     25.078
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "cruise",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "The cruise of 1720 to Jamaica",
+   "line": [
+    [
+     -77.339,
+     25.078
+    ],
+    [
+     -76.7209,
+     24.5545
+    ],
+    [
+     -76.1079,
+     24.0284
+    ],
+    [
+     -75.5,
+     23.5
+    ],
+    [
+     -75.1536,
+     22.8414
+    ],
+    [
+     -74.8105,
+     22.1821
+    ],
+    [
+     -74.4706,
+     21.5221
+    ],
+    [
+     -74.1338,
+     20.8614
+    ],
+    [
+     -73.8,
+     20.2
+    ],
+    [
+     -74.4049,
+     19.7655
+    ],
+    [
+     -75.0064,
+     19.3289
+    ],
+    [
+     -75.6048,
+     18.8904
+    ],
+    [
+     -76.2,
+     18.45
+    ],
+    [
+     -76.6999,
+     18.5007
+    ],
+    [
+     -77.2,
+     18.55
+    ],
+    [
+     -77.7754,
+     18.4339
+    ],
+    [
+     -78.35,
+     18.316
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "barnetroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Barnet's sloops",
+   "line": [
+    [
+     -76.841,
+     17.9375
+    ],
+    [
+     -76.5,
+     17.75
+    ],
+    [
+     -77.0998,
+     17.8009
+    ],
+    [
+     -77.7,
+     17.85
+    ],
+    [
+     -78.4,
+     18.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "vane",
+   "title": "Vane deposed",
+   "time": "24 November 1718",
+   "narrative": "The only account of Rackham's rise is Charles Johnson's General History of the Pyrates, a book historians treat with caution. It says Rackham was quartermaster on Charles Vane's brigantine, working out of New Providence after robbing ships off New York. When a big French man-of-war gave chase and Vane ran, the crew voted him out and made Rackham captain. A trial transcript confirms that Vane lost a crew vote, but it never names the quartermaster, so Rackham's part is unproven.",
+   "positions": {
+    "rackham": {
+     "at": [
+      -77.339,
+      25.078
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rackham",
+     "type": "sail",
+     "path": [
+      [
+       -73.6,
+       40.2
+      ],
+      [
+       -74.5,
+       33.0
+      ],
+      [
+       -77.0,
+       28.0
+      ],
+      [
+       -77.339,
+       25.078
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1718,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     31.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "John Rackham",
+     "wikidata": "Q312905",
+     "role": "pirate captain"
+    },
+    {
+     "name": "Charles Vane",
+     "wikidata": "Q739652",
+     "role": "deposed captain"
+    },
+    {
+     "name": "Republic of Pirates",
+     "wikidata": "Q18085321",
+     "role": "the pirate haven at Nassau",
+     "show": true
+    }
+   ],
+   "features": {
+    "nassau": {
+     "active": true
+    },
+    "route": {
+     "active": true,
+     "line": [
+      [
+       -73.6,
+       40.2
+      ],
+      [
+       -73.6469,
+       39.8573
+      ],
+      [
+       -73.6934,
+       39.5146
+      ],
+      [
+       -73.7394,
+       39.1719
+      ],
+      [
+       -73.785,
+       38.8291
+      ],
+      [
+       -73.8302,
+       38.4864
+      ],
+      [
+       -73.8749,
+       38.1436
+      ],
+      [
+       -73.9192,
+       37.8008
+      ],
+      [
+       -73.963,
+       37.458
+      ],
+      [
+       -74.0065,
+       37.1151
+      ],
+      [
+       -74.0496,
+       36.7723
+      ],
+      [
+       -74.0923,
+       36.4294
+      ],
+      [
+       -74.1347,
+       36.0865
+      ],
+      [
+       -74.1766,
+       35.7436
+      ],
+      [
+       -74.2182,
+       35.4007
+      ],
+      [
+       -74.2595,
+       35.0578
+      ],
+      [
+       -74.3004,
+       34.7149
+      ],
+      [
+       -74.341,
+       34.3719
+      ],
+      [
+       -74.3812,
+       34.029
+      ],
+      [
+       -74.4211,
+       33.686
+      ],
+      [
+       -74.4607,
+       33.343
+      ],
+      [
+       -74.5,
+       33.0
+      ],
+      [
+       -74.6641,
+       32.689
+      ],
+      [
+       -74.8271,
+       32.3777
+      ],
+      [
+       -74.989,
+       32.0662
+      ],
+      [
+       -75.1497,
+       31.7546
+      ],
+      [
+       -75.3094,
+       31.4427
+      ],
+      [
+       -75.468,
+       31.1307
+      ],
+      [
+       -75.6256,
+       30.8184
+      ],
+      [
+       -75.7822,
+       30.506
+      ],
+      [
+       -75.9377,
+       30.1933
+      ],
+      [
+       -76.0923,
+       29.8805
+      ],
+      [
+       -76.2459,
+       29.5675
+      ],
+      [
+       -76.3985,
+       29.2544
+      ],
+      [
+       -76.5503,
+       28.941
+      ],
+      [
+       -76.7011,
+       28.6275
+      ],
+      [
+       -76.851,
+       28.3138
+      ],
+      [
+       -77.0,
+       28.0
+      ],
+      [
+       -77.0385,
+       27.6754
+      ],
+      [
+       -77.0769,
+       27.3507
+      ],
+      [
+       -77.1149,
+       27.0261
+      ],
+      [
+       -77.1528,
+       26.7014
+      ],
+      [
+       -77.1905,
+       26.3768
+      ],
+      [
+       -77.2279,
+       26.0521
+      ],
+      [
+       -77.2651,
+       25.7274
+      ],
+      [
+       -77.3022,
+       25.4027
+      ],
+      [
+       -77.339,
+       25.078
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pardon",
+   "title": "Pardon from Woodes Rogers",
+   "time": "1719",
+   "narrative": "Johnson says Rackham came into Nassau in 1719 and took the royal pardon that Governor Woodes Rogers offered to pirates, claiming Vane had forced him into the trade. Rogers hated Vane and chose to believe him. Yet Rackham appears on no surrender list and in no newspaper before August 1720, so this honest interlude may be part of Johnson's telling rather than the record. Nassau, on New Providence, had been a pirate base under Benjamin Hornigold since 1713.",
+   "date": {
+    "year": 1719
+   },
+   "camera": {
+    "center": [
+     -77.3,
+     24.5
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "John Rackham",
+     "wikidata": "Q312905",
+     "role": "pirate captain"
+    },
+    {
+     "name": "Woodes Rogers",
+     "wikidata": "Q114206",
+     "role": "governor"
+    },
+    {
+     "name": "Bahamas",
+     "role": "colony of the governor"
+    }
+   ],
+   "features": {
+    "nassau": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "cuba",
+   "title": "A sloop stolen in Cuba",
+   "time": "1719",
+   "narrative": "In Johnson's story Rackham took a rich prize, the Kingston, within sight of Port Royal, and bounty hunters hunted him down. He and his men were refitting at a Cuban harbour when a Spanish coast-guard ship came in with a captured English sloop. At night they rowed over, overpowered the guards and slipped out in the prize while the Spaniards shelled their abandoned vessel at dawn. The article notes that the Kingston was really taken by Captain Joseph Thompson, so the tale is shaky.",
+   "positions": {
+    "rackham": {
+     "at": [
+      -82.0,
+      22.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rackham",
+     "type": "sail",
+     "path": [
+      [
+       -77.339,
+       25.078
+      ],
+      [
+       -77.5,
+       23.5
+      ],
+      [
+       -79.5,
+       22.6
+      ],
+      [
+       -82.0,
+       22.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1719,
+    "end": {
+     "year": 1719,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -79.8,
+     23.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "John Rackham",
+     "wikidata": "Q312905",
+     "role": "pirate captain"
+    },
+    {
+     "name": "Cuba",
+     "wikidata": "Q241",
+     "role": "where the escape happened"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       -73.6,
+       40.2
+      ],
+      [
+       -73.6469,
+       39.8573
+      ],
+      [
+       -73.6934,
+       39.5146
+      ],
+      [
+       -73.7394,
+       39.1719
+      ],
+      [
+       -73.785,
+       38.8291
+      ],
+      [
+       -73.8302,
+       38.4864
+      ],
+      [
+       -73.8749,
+       38.1436
+      ],
+      [
+       -73.9192,
+       37.8008
+      ],
+      [
+       -73.963,
+       37.458
+      ],
+      [
+       -74.0065,
+       37.1151
+      ],
+      [
+       -74.0496,
+       36.7723
+      ],
+      [
+       -74.0923,
+       36.4294
+      ],
+      [
+       -74.1347,
+       36.0865
+      ],
+      [
+       -74.1766,
+       35.7436
+      ],
+      [
+       -74.2182,
+       35.4007
+      ],
+      [
+       -74.2595,
+       35.0578
+      ],
+      [
+       -74.3004,
+       34.7149
+      ],
+      [
+       -74.341,
+       34.3719
+      ],
+      [
+       -74.3812,
+       34.029
+      ],
+      [
+       -74.4211,
+       33.686
+      ],
+      [
+       -74.4607,
+       33.343
+      ],
+      [
+       -74.5,
+       33.0
+      ],
+      [
+       -74.6641,
+       32.689
+      ],
+      [
+       -74.8271,
+       32.3777
+      ],
+      [
+       -74.989,
+       32.0662
+      ],
+      [
+       -75.1497,
+       31.7546
+      ],
+      [
+       -75.3094,
+       31.4427
+      ],
+      [
+       -75.468,
+       31.1307
+      ],
+      [
+       -75.6256,
+       30.8184
+      ],
+      [
+       -75.7822,
+       30.506
+      ],
+      [
+       -75.9377,
+       30.1933
+      ],
+      [
+       -76.0923,
+       29.8805
+      ],
+      [
+       -76.2459,
+       29.5675
+      ],
+      [
+       -76.3985,
+       29.2544
+      ],
+      [
+       -76.5503,
+       28.941
+      ],
+      [
+       -76.7011,
+       28.6275
+      ],
+      [
+       -76.851,
+       28.3138
+      ],
+      [
+       -77.0,
+       28.0
+      ],
+      [
+       -77.0385,
+       27.6754
+      ],
+      [
+       -77.0769,
+       27.3507
+      ],
+      [
+       -77.1149,
+       27.0261
+      ],
+      [
+       -77.1528,
+       26.7014
+      ],
+      [
+       -77.1905,
+       26.3768
+      ],
+      [
+       -77.2279,
+       26.0521
+      ],
+      [
+       -77.2651,
+       25.7274
+      ],
+      [
+       -77.3022,
+       25.4027
+      ],
+      [
+       -77.339,
+       25.078
+      ],
+      [
+       -77.3715,
+       24.7624
+      ],
+      [
+       -77.4039,
+       24.4468
+      ],
+      [
+       -77.4361,
+       24.1312
+      ],
+      [
+       -77.4681,
+       23.8156
+      ],
+      [
+       -77.5,
+       23.5
+      ],
+      [
+       -77.8352,
+       23.3518
+      ],
+      [
+       -78.1696,
+       23.2028
+      ],
+      [
+       -78.5033,
+       23.0531
+      ],
+      [
+       -78.8363,
+       22.9028
+      ],
+      [
+       -79.1685,
+       22.7517
+      ],
+      [
+       -79.5,
+       22.6
+      ],
+      [
+       -79.8585,
+       22.5166
+      ],
+      [
+       -80.2165,
+       22.4325
+      ],
+      [
+       -80.5741,
+       22.3476
+      ],
+      [
+       -80.9312,
+       22.2618
+      ],
+      [
+       -81.2879,
+       22.1753
+      ],
+      [
+       -81.6442,
+       22.088
+      ],
+      [
+       -82.0,
+       22.0
+      ]
+     ]
+    },
+    "cubasite": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "home",
+   "title": "Back to Nassau",
+   "time": "1719",
+   "narrative": "After the escape, Johnson has Rackham and his men sail back to Nassau, where they asked Rogers for a pardon and got it. The general account therefore ends 1719 with a pirate legally forgiven and living quietly among a harbour full of former colleagues. The history that can be checked starts only in the next year, when Rackham is named in a theft in the same harbour. Everything before that rests on a single book printed four years afterwards.",
+   "positions": {
+    "rackham": {
+     "at": [
+      -77.339,
+      25.078
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rackham",
+     "type": "sail",
+     "path": [
+      [
+       -82.0,
+       22.0
+      ],
+      [
+       -79.5,
+       22.6
+      ],
+      [
+       -77.5,
+       23.5
+      ],
+      [
+       -77.339,
+       25.078
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1719,
+    "end": {
+     "year": 1720,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -78.5,
+     23.8
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "John Rackham",
+     "wikidata": "Q312905",
+     "role": "pirate captain"
+    },
+    {
+     "name": "Bahamas"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       -73.6,
+       40.2
+      ],
+      [
+       -73.6469,
+       39.8573
+      ],
+      [
+       -73.6934,
+       39.5146
+      ],
+      [
+       -73.7394,
+       39.1719
+      ],
+      [
+       -73.785,
+       38.8291
+      ],
+      [
+       -73.8302,
+       38.4864
+      ],
+      [
+       -73.8749,
+       38.1436
+      ],
+      [
+       -73.9192,
+       37.8008
+      ],
+      [
+       -73.963,
+       37.458
+      ],
+      [
+       -74.0065,
+       37.1151
+      ],
+      [
+       -74.0496,
+       36.7723
+      ],
+      [
+       -74.0923,
+       36.4294
+      ],
+      [
+       -74.1347,
+       36.0865
+      ],
+      [
+       -74.1766,
+       35.7436
+      ],
+      [
+       -74.2182,
+       35.4007
+      ],
+      [
+       -74.2595,
+       35.0578
+      ],
+      [
+       -74.3004,
+       34.7149
+      ],
+      [
+       -74.341,
+       34.3719
+      ],
+      [
+       -74.3812,
+       34.029
+      ],
+      [
+       -74.4211,
+       33.686
+      ],
+      [
+       -74.4607,
+       33.343
+      ],
+      [
+       -74.5,
+       33.0
+      ],
+      [
+       -74.6641,
+       32.689
+      ],
+      [
+       -74.8271,
+       32.3777
+      ],
+      [
+       -74.989,
+       32.0662
+      ],
+      [
+       -75.1497,
+       31.7546
+      ],
+      [
+       -75.3094,
+       31.4427
+      ],
+      [
+       -75.468,
+       31.1307
+      ],
+      [
+       -75.6256,
+       30.8184
+      ],
+      [
+       -75.7822,
+       30.506
+      ],
+      [
+       -75.9377,
+       30.1933
+      ],
+      [
+       -76.0923,
+       29.8805
+      ],
+      [
+       -76.2459,
+       29.5675
+      ],
+      [
+       -76.3985,
+       29.2544
+      ],
+      [
+       -76.5503,
+       28.941
+      ],
+      [
+       -76.7011,
+       28.6275
+      ],
+      [
+       -76.851,
+       28.3138
+      ],
+      [
+       -77.0,
+       28.0
+      ],
+      [
+       -77.0385,
+       27.6754
+      ],
+      [
+       -77.0769,
+       27.3507
+      ],
+      [
+       -77.1149,
+       27.0261
+      ],
+      [
+       -77.1528,
+       26.7014
+      ],
+      [
+       -77.1905,
+       26.3768
+      ],
+      [
+       -77.2279,
+       26.0521
+      ],
+      [
+       -77.2651,
+       25.7274
+      ],
+      [
+       -77.3022,
+       25.4027
+      ],
+      [
+       -77.339,
+       25.078
+      ],
+      [
+       -77.3715,
+       24.7624
+      ],
+      [
+       -77.4039,
+       24.4468
+      ],
+      [
+       -77.4361,
+       24.1312
+      ],
+      [
+       -77.4681,
+       23.8156
+      ],
+      [
+       -77.5,
+       23.5
+      ],
+      [
+       -77.8352,
+       23.3518
+      ],
+      [
+       -78.1696,
+       23.2028
+      ],
+      [
+       -78.5033,
+       23.0531
+      ],
+      [
+       -78.8363,
+       22.9028
+      ],
+      [
+       -79.1685,
+       22.7517
+      ],
+      [
+       -79.5,
+       22.6
+      ],
+      [
+       -79.8585,
+       22.5166
+      ],
+      [
+       -80.2165,
+       22.4325
+      ],
+      [
+       -80.5741,
+       22.3476
+      ],
+      [
+       -80.9312,
+       22.2618
+      ],
+      [
+       -81.2879,
+       22.1753
+      ],
+      [
+       -81.6442,
+       22.088
+      ],
+      [
+       -82.0,
+       22.0
+      ],
+      [
+       -81.6442,
+       22.088
+      ],
+      [
+       -81.2879,
+       22.1753
+      ],
+      [
+       -80.9312,
+       22.2618
+      ],
+      [
+       -80.5741,
+       22.3476
+      ],
+      [
+       -80.2165,
+       22.4325
+      ],
+      [
+       -79.8585,
+       22.5166
+      ],
+      [
+       -79.5,
+       22.6
+      ],
+      [
+       -79.1685,
+       22.7517
+      ],
+      [
+       -78.8363,
+       22.9028
+      ],
+      [
+       -78.5033,
+       23.0531
+      ],
+      [
+       -78.1696,
+       23.2028
+      ],
+      [
+       -77.8352,
+       23.3518
+      ],
+      [
+       -77.5,
+       23.5
+      ],
+      [
+       -77.4681,
+       23.8156
+      ],
+      [
+       -77.4361,
+       24.1312
+      ],
+      [
+       -77.4039,
+       24.4468
+      ],
+      [
+       -77.3715,
+       24.7624
+      ],
+      [
+       -77.339,
+       25.078
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "theft",
+   "title": "The William is taken",
+   "time": "22 August 1720",
+   "narrative": "On 22 August 1720 Rackham, Anne Bonny and a crew that included Mary Read took the sloop William, owned by the merchant and former pirate John Ham, from Nassau harbour. He got out of the harbour with ease. This is the first point at which Rackham appears in the records, and it begins a career of only 61 days. Johnson links Bonny to him as a lover, but her trial calls her a spinster, so what bound the two is unclear.",
+   "positions": {
+    "rackham": {
+     "at": [
+      -77.2,
+      25.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rackham",
+     "type": "sail",
+     "path": [
+      [
+       -77.339,
+       25.078
+      ],
+      [
+       -77.2,
+       25.15
+      ]
+     ],
+     "label": "the stolen William",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1720,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     -77.3,
+     24.8
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "John Rackham",
+     "wikidata": "Q312905",
+     "role": "pirate captain"
+    },
+    {
+     "name": "Anne Bonny",
+     "wikidata": "Q231549",
+     "role": "crew member"
+    },
+    {
+     "name": "Nassau",
+     "wikidata": "Q2467",
+     "role": "harbour of the theft"
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       -73.6,
+       40.2
+      ],
+      [
+       -73.6469,
+       39.8573
+      ],
+      [
+       -73.6934,
+       39.5146
+      ],
+      [
+       -73.7394,
+       39.1719
+      ],
+      [
+       -73.785,
+       38.8291
+      ],
+      [
+       -73.8302,
+       38.4864
+      ],
+      [
+       -73.8749,
+       38.1436
+      ],
+      [
+       -73.9192,
+       37.8008
+      ],
+      [
+       -73.963,
+       37.458
+      ],
+      [
+       -74.0065,
+       37.1151
+      ],
+      [
+       -74.0496,
+       36.7723
+      ],
+      [
+       -74.0923,
+       36.4294
+      ],
+      [
+       -74.1347,
+       36.0865
+      ],
+      [
+       -74.1766,
+       35.7436
+      ],
+      [
+       -74.2182,
+       35.4007
+      ],
+      [
+       -74.2595,
+       35.0578
+      ],
+      [
+       -74.3004,
+       34.7149
+      ],
+      [
+       -74.341,
+       34.3719
+      ],
+      [
+       -74.3812,
+       34.029
+      ],
+      [
+       -74.4211,
+       33.686
+      ],
+      [
+       -74.4607,
+       33.343
+      ],
+      [
+       -74.5,
+       33.0
+      ],
+      [
+       -74.6641,
+       32.689
+      ],
+      [
+       -74.8271,
+       32.3777
+      ],
+      [
+       -74.989,
+       32.0662
+      ],
+      [
+       -75.1497,
+       31.7546
+      ],
+      [
+       -75.3094,
+       31.4427
+      ],
+      [
+       -75.468,
+       31.1307
+      ],
+      [
+       -75.6256,
+       30.8184
+      ],
+      [
+       -75.7822,
+       30.506
+      ],
+      [
+       -75.9377,
+       30.1933
+      ],
+      [
+       -76.0923,
+       29.8805
+      ],
+      [
+       -76.2459,
+       29.5675
+      ],
+      [
+       -76.3985,
+       29.2544
+      ],
+      [
+       -76.5503,
+       28.941
+      ],
+      [
+       -76.7011,
+       28.6275
+      ],
+      [
+       -76.851,
+       28.3138
+      ],
+      [
+       -77.0,
+       28.0
+      ],
+      [
+       -77.0385,
+       27.6754
+      ],
+      [
+       -77.0769,
+       27.3507
+      ],
+      [
+       -77.1149,
+       27.0261
+      ],
+      [
+       -77.1528,
+       26.7014
+      ],
+      [
+       -77.1905,
+       26.3768
+      ],
+      [
+       -77.2279,
+       26.0521
+      ],
+      [
+       -77.2651,
+       25.7274
+      ],
+      [
+       -77.3022,
+       25.4027
+      ],
+      [
+       -77.339,
+       25.078
+      ],
+      [
+       -77.3715,
+       24.7624
+      ],
+      [
+       -77.4039,
+       24.4468
+      ],
+      [
+       -77.4361,
+       24.1312
+      ],
+      [
+       -77.4681,
+       23.8156
+      ],
+      [
+       -77.5,
+       23.5
+      ],
+      [
+       -77.8352,
+       23.3518
+      ],
+      [
+       -78.1696,
+       23.2028
+      ],
+      [
+       -78.5033,
+       23.0531
+      ],
+      [
+       -78.8363,
+       22.9028
+      ],
+      [
+       -79.1685,
+       22.7517
+      ],
+      [
+       -79.5,
+       22.6
+      ],
+      [
+       -79.8585,
+       22.5166
+      ],
+      [
+       -80.2165,
+       22.4325
+      ],
+      [
+       -80.5741,
+       22.3476
+      ],
+      [
+       -80.9312,
+       22.2618
+      ],
+      [
+       -81.2879,
+       22.1753
+      ],
+      [
+       -81.6442,
+       22.088
+      ],
+      [
+       -82.0,
+       22.0
+      ],
+      [
+       -81.6442,
+       22.088
+      ],
+      [
+       -81.2879,
+       22.1753
+      ],
+      [
+       -80.9312,
+       22.2618
+      ],
+      [
+       -80.5741,
+       22.3476
+      ],
+      [
+       -80.2165,
+       22.4325
+      ],
+      [
+       -79.8585,
+       22.5166
+      ],
+      [
+       -79.5,
+       22.6
+      ],
+      [
+       -79.1685,
+       22.7517
+      ],
+      [
+       -78.8363,
+       22.9028
+      ],
+      [
+       -78.5033,
+       23.0531
+      ],
+      [
+       -78.1696,
+       23.2028
+      ],
+      [
+       -77.8352,
+       23.3518
+      ],
+      [
+       -77.5,
+       23.5
+      ],
+      [
+       -77.4681,
+       23.8156
+      ],
+      [
+       -77.4361,
+       24.1312
+      ],
+      [
+       -77.4039,
+       24.4468
+      ],
+      [
+       -77.3715,
+       24.7624
+      ],
+      [
+       -77.339,
+       25.078
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "proclaim",
+   "title": "Declared pirates",
+   "time": "September 1720",
+   "narrative": "In September Governor Rogers issued a proclamation naming Rackham and his crew pirates, though the American colonies did not see it in print until October. The crew went on cruising regardless. Johnson's route and the later capture imply a passage from the Bahamas through the Windward Passage to the north coast of Jamaica, where they stopped small fishing boats and frightened the fishermen. The exact track is not recorded.",
+   "positions": {
+    "rackham": {
+     "at": [
+      -76.2,
+      18.45
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rackham",
+     "type": "sail",
+     "path": [
+      [
+       -77.2,
+       25.15
+      ],
+      [
+       -75.5,
+       23.5
+      ],
+      [
+       -73.8,
+       20.2
+      ],
+      [
+       -76.2,
+       18.45
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1720,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     -76.5,
+     21.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "John Rackham",
+     "wikidata": "Q312905",
+     "role": "pirate captain"
+    },
+    {
+     "name": "Woodes Rogers",
+     "wikidata": "Q114206",
+     "role": "issued the proclamation"
+    },
+    {
+     "name": "Bahamas"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       -73.6,
+       40.2
+      ],
+      [
+       -73.6469,
+       39.8573
+      ],
+      [
+       -73.6934,
+       39.5146
+      ],
+      [
+       -73.7394,
+       39.1719
+      ],
+      [
+       -73.785,
+       38.8291
+      ],
+      [
+       -73.8302,
+       38.4864
+      ],
+      [
+       -73.8749,
+       38.1436
+      ],
+      [
+       -73.9192,
+       37.8008
+      ],
+      [
+       -73.963,
+       37.458
+      ],
+      [
+       -74.0065,
+       37.1151
+      ],
+      [
+       -74.0496,
+       36.7723
+      ],
+      [
+       -74.0923,
+       36.4294
+      ],
+      [
+       -74.1347,
+       36.0865
+      ],
+      [
+       -74.1766,
+       35.7436
+      ],
+      [
+       -74.2182,
+       35.4007
+      ],
+      [
+       -74.2595,
+       35.0578
+      ],
+      [
+       -74.3004,
+       34.7149
+      ],
+      [
+       -74.341,
+       34.3719
+      ],
+      [
+       -74.3812,
+       34.029
+      ],
+      [
+       -74.4211,
+       33.686
+      ],
+      [
+       -74.4607,
+       33.343
+      ],
+      [
+       -74.5,
+       33.0
+      ],
+      [
+       -74.6641,
+       32.689
+      ],
+      [
+       -74.8271,
+       32.3777
+      ],
+      [
+       -74.989,
+       32.0662
+      ],
+      [
+       -75.1497,
+       31.7546
+      ],
+      [
+       -75.3094,
+       31.4427
+      ],
+      [
+       -75.468,
+       31.1307
+      ],
+      [
+       -75.6256,
+       30.8184
+      ],
+      [
+       -75.7822,
+       30.506
+      ],
+      [
+       -75.9377,
+       30.1933
+      ],
+      [
+       -76.0923,
+       29.8805
+      ],
+      [
+       -76.2459,
+       29.5675
+      ],
+      [
+       -76.3985,
+       29.2544
+      ],
+      [
+       -76.5503,
+       28.941
+      ],
+      [
+       -76.7011,
+       28.6275
+      ],
+      [
+       -76.851,
+       28.3138
+      ],
+      [
+       -77.0,
+       28.0
+      ],
+      [
+       -77.0385,
+       27.6754
+      ],
+      [
+       -77.0769,
+       27.3507
+      ],
+      [
+       -77.1149,
+       27.0261
+      ],
+      [
+       -77.1528,
+       26.7014
+      ],
+      [
+       -77.1905,
+       26.3768
+      ],
+      [
+       -77.2279,
+       26.0521
+      ],
+      [
+       -77.2651,
+       25.7274
+      ],
+      [
+       -77.3022,
+       25.4027
+      ],
+      [
+       -77.339,
+       25.078
+      ],
+      [
+       -77.3715,
+       24.7624
+      ],
+      [
+       -77.4039,
+       24.4468
+      ],
+      [
+       -77.4361,
+       24.1312
+      ],
+      [
+       -77.4681,
+       23.8156
+      ],
+      [
+       -77.5,
+       23.5
+      ],
+      [
+       -77.8352,
+       23.3518
+      ],
+      [
+       -78.1696,
+       23.2028
+      ],
+      [
+       -78.5033,
+       23.0531
+      ],
+      [
+       -78.8363,
+       22.9028
+      ],
+      [
+       -79.1685,
+       22.7517
+      ],
+      [
+       -79.5,
+       22.6
+      ],
+      [
+       -79.8585,
+       22.5166
+      ],
+      [
+       -80.2165,
+       22.4325
+      ],
+      [
+       -80.5741,
+       22.3476
+      ],
+      [
+       -80.9312,
+       22.2618
+      ],
+      [
+       -81.2879,
+       22.1753
+      ],
+      [
+       -81.6442,
+       22.088
+      ],
+      [
+       -82.0,
+       22.0
+      ],
+      [
+       -81.6442,
+       22.088
+      ],
+      [
+       -81.2879,
+       22.1753
+      ],
+      [
+       -80.9312,
+       22.2618
+      ],
+      [
+       -80.5741,
+       22.3476
+      ],
+      [
+       -80.2165,
+       22.4325
+      ],
+      [
+       -79.8585,
+       22.5166
+      ],
+      [
+       -79.5,
+       22.6
+      ],
+      [
+       -79.1685,
+       22.7517
+      ],
+      [
+       -78.8363,
+       22.9028
+      ],
+      [
+       -78.5033,
+       23.0531
+      ],
+      [
+       -78.1696,
+       23.2028
+      ],
+      [
+       -77.8352,
+       23.3518
+      ],
+      [
+       -77.5,
+       23.5
+      ],
+      [
+       -77.4681,
+       23.8156
+      ],
+      [
+       -77.4361,
+       24.1312
+      ],
+      [
+       -77.4039,
+       24.4468
+      ],
+      [
+       -77.3715,
+       24.7624
+      ],
+      [
+       -77.339,
+       25.078
+      ]
+     ]
+    },
+    "cruise": {
+     "active": true,
+     "line": [
+      [
+       -77.339,
+       25.078
+      ],
+      [
+       -77.0735,
+       24.8539
+      ],
+      [
+       -76.8089,
+       24.6294
+      ],
+      [
+       -76.5452,
+       24.4044
+      ],
+      [
+       -76.2826,
+       24.179
+      ],
+      [
+       -76.0208,
+       23.9531
+      ],
+      [
+       -75.7599,
+       23.7268
+      ],
+      [
+       -75.5,
+       23.5
+      ],
+      [
+       -75.3421,
+       23.2007
+      ],
+      [
+       -75.1849,
+       22.9013
+      ],
+      [
+       -75.0285,
+       22.6018
+      ],
+      [
+       -74.8726,
+       22.302
+      ],
+      [
+       -74.7175,
+       22.0022
+      ],
+      [
+       -74.563,
+       21.7022
+      ],
+      [
+       -74.4092,
+       21.402
+      ],
+      [
+       -74.256,
+       21.1017
+      ],
+      [
+       -74.1034,
+       20.8013
+      ],
+      [
+       -73.9514,
+       20.5007
+      ],
+      [
+       -73.8,
+       20.2
+      ],
+      [
+       -74.1028,
+       19.983
+      ],
+      [
+       -74.4049,
+       19.7655
+      ],
+      [
+       -74.7061,
+       19.5474
+      ],
+      [
+       -75.0064,
+       19.3289
+      ],
+      [
+       -75.306,
+       19.1099
+      ],
+      [
+       -75.6048,
+       18.8904
+      ],
+      [
+       -75.9028,
+       18.6704
+      ],
+      [
+       -76.2,
+       18.45
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "coast",
+   "title": "Raiding the Jamaican coast",
+   "time": "early October 1720",
+   "narrative": "Along northern Jamaica the pirates seized small fishing vessels and unsettled the coast, working westward toward Negril, the island's far western tip. They were few and their prizes small: this was a petty cruise, not a fleet action. The authorities in Port Royal were by now alert to the proclamation, and news of the raiders was reaching Jamaican shipowners. The sources give no dated sequence of seizures, so the sailing line here is drawn along the coast only to show direction.",
+   "positions": {
+    "rackham": {
+     "at": [
+      -77.9,
+      18.55
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rackham",
+     "type": "sail",
+     "path": [
+      [
+       -76.2,
+       18.45
+      ],
+      [
+       -77.2,
+       18.55
+      ],
+      [
+       -77.9,
+       18.55
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1720,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     -77.2,
+     18.6
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "John Rackham",
+     "wikidata": "Q312905",
+     "role": "pirate captain"
+    },
+    {
+     "name": "Colony of Jamaica",
+     "wikidata": "Q2526023",
+     "role": "island under attack",
+     "show": true
+    }
+   ],
+   "features": {
+    "cruise": {
+     "line": [
+      [
+       -77.339,
+       25.078
+      ],
+      [
+       -77.0735,
+       24.8539
+      ],
+      [
+       -76.8089,
+       24.6294
+      ],
+      [
+       -76.5452,
+       24.4044
+      ],
+      [
+       -76.2826,
+       24.179
+      ],
+      [
+       -76.0208,
+       23.9531
+      ],
+      [
+       -75.7599,
+       23.7268
+      ],
+      [
+       -75.5,
+       23.5
+      ],
+      [
+       -75.3421,
+       23.2007
+      ],
+      [
+       -75.1849,
+       22.9013
+      ],
+      [
+       -75.0285,
+       22.6018
+      ],
+      [
+       -74.8726,
+       22.302
+      ],
+      [
+       -74.7175,
+       22.0022
+      ],
+      [
+       -74.563,
+       21.7022
+      ],
+      [
+       -74.4092,
+       21.402
+      ],
+      [
+       -74.256,
+       21.1017
+      ],
+      [
+       -74.1034,
+       20.8013
+      ],
+      [
+       -73.9514,
+       20.5007
+      ],
+      [
+       -73.8,
+       20.2
+      ],
+      [
+       -74.1028,
+       19.983
+      ],
+      [
+       -74.4049,
+       19.7655
+      ],
+      [
+       -74.7061,
+       19.5474
+      ],
+      [
+       -75.0064,
+       19.3289
+      ],
+      [
+       -75.306,
+       19.1099
+      ],
+      [
+       -75.6048,
+       18.8904
+      ],
+      [
+       -75.9028,
+       18.6704
+      ],
+      [
+       -76.2,
+       18.45
+      ],
+      [
+       -76.5332,
+       18.4839
+      ],
+      [
+       -76.8665,
+       18.5173
+      ],
+      [
+       -77.2,
+       18.55
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "barnet",
+   "title": "Barnet puts to sea",
+   "time": "mid October 1720",
+   "narrative": "In mid October Jonathan Barnet, a former privateer, and a captain named Bonadvis left Jamaica in two trading sloops. They were not on a naval mission so much as hunting the pirates the Governor's proclamation had named. The sources do not give their departure port, so Port Royal is a guess and the course west along the south coast is conjectural. The two sloops were heading for the island's western end, where Rackham was believed to be.",
+   "positions": {
+    "barnet": {
+     "at": [
+      -78.4,
+      18.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "barnet",
+     "type": "sail",
+     "path": [
+      [
+       -76.841,
+       17.9375
+      ],
+      [
+       -76.5,
+       17.75
+      ],
+      [
+       -77.7,
+       17.85
+      ],
+      [
+       -78.4,
+       18.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1720,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     -77.4,
+     18.2
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Colony of Jamaica",
+     "wikidata": "Q2526023",
+     "show": true
+    }
+   ],
+   "features": {
+    "barnetroute": {
+     "active": true,
+     "line": [
+      [
+       -76.841,
+       17.9375
+      ],
+      [
+       -76.6704,
+       17.8438
+      ],
+      [
+       -76.5,
+       17.75
+      ],
+      [
+       -76.7999,
+       17.7757
+      ],
+      [
+       -77.0998,
+       17.8009
+      ],
+      [
+       -77.3999,
+       17.8257
+      ],
+      [
+       -77.7,
+       17.85
+      ],
+      [
+       -77.933,
+       17.9669
+      ],
+      [
+       -78.1664,
+       18.0836
+      ],
+      [
+       -78.4,
+       18.2
+      ]
+     ]
+    },
+    "portroyal": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "capture",
+   "title": "Taken off Negril",
+   "time": "22 October 1720",
+   "narrative": "At anchor off Negril on the night of 22 October, Rackham's sloop fired a gun that drew Bonadvis's attention, and Barnet came to look. Hailed at ten o'clock, the answer was 'John Rackham from Cuba'. Told to strike his colours, someone shouted back that they would not, and a swivel gun fired and missed. Barnet's broadside brought down the boom on Rackham's sloop and the crew called for quarter. The fight was brief.",
+   "positions": {
+    "barnet": {
+     "at": [
+      -78.33,
+      18.29
+     ]
+    },
+    "rackham": {
+     "at": [
+      -78.35,
+      18.316
+     ],
+     "state": "captured",
+     "by": "j"
+    }
+   },
+   "moves": [
+    {
+     "unit": "barnet",
+     "type": "attack",
+     "path": [
+      [
+       -78.4,
+       18.2
+      ],
+      [
+       -78.33,
+       18.29
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1720,
+    "month": 10,
+    "end": {
+     "year": 1720,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -78.35,
+     18.3
+    ],
+    "zoom": 9.0
+   },
+   "entities": [
+    {
+     "name": "John Rackham",
+     "wikidata": "Q312905",
+     "role": "pirate captain"
+    },
+    {
+     "name": "Capture of John Rackham",
+     "wikidata": "Q107104697",
+     "role": "the action"
+    },
+    {
+     "name": "Anne Bonny",
+     "wikidata": "Q231549",
+     "role": "crew member"
+    }
+   ],
+   "features": {
+    "capturesite": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "lucea",
+   "title": "Ashore at Lucea",
+   "time": "late October 1720",
+   "narrative": "Barnet put the prisoners ashore at Davis's Cove near Lucea. There Major Richard James, a militia officer, took them into custody. Lucea is the nearest recorded town, so the landing is placed beside it. From the north-west of Jamaica the prisoners were then taken across the island towards the capital. The record does not trace their route or its dates, and the overland track is not drawn here.",
+   "positions": {
+    "rackham": {
+     "at": [
+      -78.18,
+      18.47
+     ]
+    },
+    "barnet": {
+     "at": [
+      -78.22,
+      18.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rackham",
+     "type": "sail",
+     "path": [
+      [
+       -78.35,
+       18.316
+      ],
+      [
+       -78.18,
+       18.47
+      ]
+     ]
+    },
+    {
+     "unit": "barnet",
+     "type": "sail",
+     "path": [
+      [
+       -78.33,
+       18.29
+      ],
+      [
+       -78.22,
+       18.5
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1720,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     -78.2,
+     18.4
+    ],
+    "zoom": 9.2
+   },
+   "entities": [
+    {
+     "name": "John Rackham",
+     "wikidata": "Q312905",
+     "role": "pirate captain"
+    },
+    {
+     "name": "Lucea",
+     "wikidata": "Q1632220",
+     "role": "where the prisoners were held"
+    }
+   ],
+   "features": {
+    "lucea": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "trial",
+   "title": "Trial at Spanish Town",
+   "time": "November 1720",
+   "narrative": "The crew were brought to Spanish Town in November 1720. They were tried for piracy under Governor Sir Nicholas Lawes, convicted, and sentenced to hang. Spanish Town was the island's capital and seat of government. Besides Rackham, the court dealt with the men who had sailed with him: the master George Fetherston, quartermaster Richard Corner, John Davis and John Howell were among those sentenced. The two women pleaded pregnancy once they had been tried.",
+   "positions": {
+    "rackham": {
+     "at": [
+      -76.955,
+      17.996
+     ]
+    },
+    "barnet": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "rackham",
+     "type": "march",
+     "path": [
+      [
+       -78.18,
+       18.47
+      ],
+      [
+       -77.7,
+       18.3
+      ],
+      [
+       -77.2,
+       18.1
+      ],
+      [
+       -76.955,
+       17.996
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1720,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     -77.4,
+     18.2
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "John Rackham",
+     "wikidata": "Q312905",
+     "role": "pirate captain"
+    },
+    {
+     "name": "Nicholas Lawes",
+     "wikidata": "Q7025754",
+     "role": "governor of Jamaica"
+    },
+    {
+     "name": "Spanish Town",
+     "wikidata": "Q846939",
+     "role": "seat of the trial"
+    }
+   ],
+   "features": {
+    "spanishtown": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "hanged",
+   "title": "Execution at Port Royal",
+   "time": "18 November 1720",
+   "narrative": "Rackham was hanged at Port Royal on 18 November 1720, together with George Fetherston, Richard Corner, John Davis and John Howell. Four more men were hanged at Kingston the next day. According to James Knight his body was gibbeted on a small cay at the harbour entrance, afterwards called Rackham's Cay. Anne Bonny and Mary Read pleaded pregnancy ten days later and were stayed; Read died in April 1721, and no record shows what became of Bonny.",
+   "positions": {
+    "rackham": {
+     "at": [
+      -76.841,
+      17.9375
+     ],
+     "state": "killed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "rackham",
+     "type": "march",
+     "path": [
+      [
+       -76.955,
+       17.996
+      ],
+      [
+       -76.9,
+       17.97
+      ],
+      [
+       -76.841,
+       17.9375
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1720,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     -76.9,
+     17.95
+    ],
+    "zoom": 10.0
+   },
+   "entities": [
+    {
+     "name": "John Rackham",
+     "wikidata": "Q312905",
+     "role": "pirate captain"
+    },
+    {
+     "name": "Port Royal",
+     "wikidata": "Q685357",
+     "role": "place of execution"
+    },
+    {
+     "name": "Colony of Jamaica",
+     "wikidata": "Q2526023",
+     "show": true
+    }
+   ],
+   "features": {
+    "portroyal": {
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

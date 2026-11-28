@@ -1,0 +1,1651 @@
+{
+ "schema": 3,
+ "slug": "chernobyl-disaster",
+ "kind": "event",
+ "entity": {
+  "name": "Chernobyl disaster",
+  "wikidata": "Q486"
+ },
+ "title": "The Chernobyl disaster, 1986–2000",
+ "date_label": "1986–2000",
+ "year": 1986,
+ "period": {
+  "start": {
+   "year": 1986,
+   "month": 4,
+   "day": 25
+  },
+  "end": {
+   "year": 2000,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   28.0,
+   52.0
+  ],
+  "zoom": 4.6
+ },
+ "intro": "On 26 April 1986 reactor 4 of the Chernobyl power plant, next to Pripyat in the Ukrainian SSR, exploded during a badly planned safety test. A reactor-design flaw let power surge out of control, and a fire in the graphite core burned for days, throwing radioactive material over the Soviet Union and Europe. This story follows the night of the explosion, the firefighters, the evacuation of Pripyat, the cloud that set off alarms in Sweden before Moscow admitted anything, the sealing of the reactor, the resettlement of hundreds of thousands, and the closing of the plant in 2000. Plume and zone outlines are reconstructions.",
+ "outcome": "Reactor 4 was sealed in a short-lived shelter, a 30 km zone was closed for good, and about 350,000 people were resettled by 2000.",
+ "uncertainty": "The plume regions, the Pripyat evacuation road, the 10 km and 30 km zone outlines and the hotspot belt are conjectural reconstructions; the sources name countries and the Forsmark alarm but trace no exact paths or borders. Events within the night of 26 April are given to the sources' precision. The full sequence of the second explosion is not reconstructable. Death toll estimates differ widely: 30 undisputed direct deaths, up to 4,000 projected by the Chernobyl Forum, far more in other studies.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Fallout (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#d97706",
+   "label": "Exclusion zones and hotspots",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Evacuation road (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Chernobyl disaster — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ussr",
+   "name": "Soviet Union",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Soviet Union",
+    "wikidata": "Q15180"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "crew",
+   "side": "ussr",
+   "kind": "group",
+   "label": "Plant crew and firefighters"
+  },
+  {
+   "id": "evacuees",
+   "side": "ussr",
+   "kind": "group",
+   "label": "Evacuees from Pripyat"
+  },
+  {
+   "id": "helicopters",
+   "side": "ussr",
+   "kind": "group",
+   "label": "Helicopter crews"
+  },
+  {
+   "id": "liquidators",
+   "side": "ussr",
+   "kind": "group",
+   "label": "Liquidators"
+  }
+ ],
+ "features": [
+  {
+   "id": "plant",
+   "kind": "site",
+   "label": "Chernobyl Nuclear Power Plant",
+   "at": [
+    30.09915,
+    51.38955
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chernobyl Nuclear Power Plant",
+    "wikidata": "Q215419"
+   }
+  },
+  {
+   "id": "pripyat",
+   "kind": "city",
+   "label": "Pripyat",
+   "at": [
+    30.05722,
+    51.40611
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pripyat",
+    "wikidata": "Q170456"
+   }
+  },
+  {
+   "id": "kyiv",
+   "kind": "city",
+   "label": "Kyiv",
+   "at": [
+    30.52361,
+    50.45
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kyiv",
+    "wikidata": "Q1899"
+   }
+  },
+  {
+   "id": "forsmark",
+   "kind": "site",
+   "label": "Forsmark",
+   "at": [
+    18.16667,
+    60.40333
+   ],
+   "active": false,
+   "entity": {
+    "name": "Forsmark Nuclear Power Plant",
+    "wikidata": "Q1575435"
+   }
+  },
+  {
+   "id": "slavutych",
+   "kind": "town",
+   "label": "Slavutych",
+   "at": [
+    30.75623,
+    51.52014
+   ],
+   "active": false,
+   "entity": {
+    "name": "Slavutych"
+   }
+  },
+  {
+   "id": "evacroad",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Pripyat evacuation, 27 April 1986 (reconstructed)",
+   "line": [
+    [
+     30.0572,
+     51.4061
+    ],
+    [
+     30.1289,
+     51.2281
+    ],
+    [
+     30.2,
+     51.05
+    ],
+    [
+     30.4,
+     50.75
+    ],
+    [
+     30.52,
+     50.55
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "plumenear",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Plume over Belarus and Ukraine (reconstructed)",
+   "area": [
+    [
+     34.7916,
+     53.0255
+    ],
+    [
+     30.2378,
+     51.0405
+    ],
+    [
+     30.0043,
+     51.0348
+    ],
+    [
+     29.7862,
+     51.0878
+    ],
+    [
+     29.6195,
+     51.191
+    ],
+    [
+     28.9831,
+     51.7936
+    ],
+    [
+     28.9546,
+     52.0124
+    ],
+    [
+     29.1387,
+     52.2006
+    ],
+    [
+     30.7693,
+     52.7517
+    ],
+    [
+     34.1433,
+     53.6132
+    ],
+    [
+     34.4912,
+     53.6308
+    ],
+    [
+     34.7967,
+     53.5308
+    ],
+    [
+     34.9675,
+     53.2774
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ussr"
+  },
+  {
+   "id": "plumeeu",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Fallout over Europe (reconstructed)",
+   "area": [
+    [
+     16.7105,
+     47.7194
+    ],
+    [
+     16.2656,
+     47.6738
+    ],
+    [
+     15.8536,
+     47.7953
+    ],
+    [
+     15.6019,
+     48.0465
+    ],
+    [
+     15.5659,
+     48.2486
+    ],
+    [
+     17.0191,
+     59.3751
+    ],
+    [
+     17.4074,
+     59.7469
+    ],
+    [
+     18.2123,
+     59.8596
+    ],
+    [
+     18.7863,
+     59.7232
+    ],
+    [
+     28.2679,
+     54.2481
+    ],
+    [
+     30.8484,
+     51.6605
+    ],
+    [
+     30.9586,
+     51.4509
+    ],
+    [
+     30.9245,
+     51.2315
+    ],
+    [
+     30.6255,
+     50.9628
+    ],
+    [
+     30.3105,
+     50.8669
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ussr"
+  },
+  {
+   "id": "zone10",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "10 km zone",
+   "area": [
+    [
+     30.1195,
+     51.2959
+    ],
+    [
+     30.0992,
+     51.2906
+    ],
+    [
+     30.0788,
+     51.2959
+    ],
+    [
+     29.9491,
+     51.3768
+    ],
+    [
+     29.9406,
+     51.3895
+    ],
+    [
+     29.949,
+     51.4023
+    ],
+    [
+     30.0787,
+     51.4832
+    ],
+    [
+     30.0992,
+     51.4885
+    ],
+    [
+     30.1196,
+     51.4832
+    ],
+    [
+     30.2493,
+     51.4023
+    ],
+    [
+     30.2577,
+     51.3895
+    ],
+    [
+     30.2492,
+     51.3768
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ussr"
+  },
+  {
+   "id": "zone30",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "30 km exclusion zone (approximate)",
+   "area": [
+    [
+     30.1194,
+     51.125
+    ],
+    [
+     30.0992,
+     51.1198
+    ],
+    [
+     30.0789,
+     51.125
+    ],
+    [
+     29.6753,
+     51.3768
+    ],
+    [
+     29.6668,
+     51.3895
+    ],
+    [
+     29.6752,
+     51.4022
+    ],
+    [
+     30.0787,
+     51.6541
+    ],
+    [
+     30.0992,
+     51.6593
+    ],
+    [
+     30.1196,
+     51.6541
+    ],
+    [
+     30.5231,
+     51.4022
+    ],
+    [
+     30.5315,
+     51.3895
+    ],
+    [
+     30.523,
+     51.3768
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ussr"
+  },
+  {
+   "id": "hotspots",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Contaminated hotspot belt (reconstructed)",
+   "area": [
+    [
+     34.925,
+     52.9796
+    ],
+    [
+     30.8581,
+     50.0545
+    ],
+    [
+     30.4511,
+     50.0027
+    ],
+    [
+     30.1848,
+     50.056
+    ],
+    [
+     29.8948,
+     50.2471
+    ],
+    [
+     26.8367,
+     53.7646
+    ],
+    [
+     26.8838,
+     54.1108
+    ],
+    [
+     27.1995,
+     54.2988
+    ],
+    [
+     27.643,
+     54.3495
+    ],
+    [
+     34.5173,
+     53.7194
+    ],
+    [
+     34.7826,
+     53.6539
+    ],
+    [
+     35.0561,
+     53.4595
+    ],
+    [
+     35.1079,
+     53.208
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ussr"
+  }
+ ],
+ "steps": [
+  {
+   "id": "test",
+   "title": "A safety test planned",
+   "time": "25 April 1986",
+   "narrative": "Reactor 4 of the Chernobyl plant, beside the new town of Pripyat in the Ukrainian SSR, was due to stop for maintenance. Operators meant to use the pause for a test of how long a coasting turbine could power the cooling pumps during a blackout. Earlier tries in 1982, 1984 and 1985 had failed. The programme was treated as a purely electrical exercise, needed no sign-off from the reactor's designers, and required the emergency core cooling to be switched off. A delay and a shift change pushed the test into the night.",
+   "positions": {
+    "crew": {
+     "at": [
+      30.09915,
+      51.38955
+     ]
+    }
+   },
+   "date": {
+    "year": 1986,
+    "month": 4,
+    "day": 25
+   },
+   "camera": {
+    "center": [
+     30.08,
+     51.395
+    ],
+    "zoom": 10.5
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "ran the plant",
+     "show": true
+    },
+    {
+     "name": "Ukrainian SSR",
+     "wikidata": "Q133356",
+     "role": "republic of the plant",
+     "show": true
+    },
+    {
+     "name": "Chernobyl Nuclear Power Plant",
+     "wikidata": "Q215419",
+     "role": "site of the test"
+    },
+    {
+     "name": "Pripyat",
+     "wikidata": "Q170456",
+     "role": "plant town"
+    }
+   ],
+   "features": {
+    "plant": {
+     "active": true
+    },
+    "pripyat": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "explosion",
+   "title": "The reactor explodes",
+   "time": "26 April 1986, 01:23",
+   "narrative": "The reactor had been brought down to an unstable, low power. When the test ran and the operators pressed the emergency shutdown, a design flaw sent power up instead, to around ten times the normal level on the last reading. Steam explosions tore off the upper shield and ripped through the roof of the building. Burning graphite and fuel were thrown across the site. Two engineers died at once. Instruments could not read the true radiation, and the shift chief assumed the core was still intact.",
+   "notes": [
+    {
+     "at": [
+      30.110679,
+      51.397644
+     ],
+     "text": "Reactor 4 destroyed, about 01:23",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1986,
+    "month": 4,
+    "day": 26
+   },
+   "camera": {
+    "center": [
+     30.09,
+     51.39
+    ],
+    "zoom": 12.5
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "ran the plant",
+     "show": true
+    },
+    {
+     "name": "Chernobyl Nuclear Power Plant",
+     "wikidata": "Q215419",
+     "role": "reactor 4 destroyed"
+    }
+   ],
+   "features": {
+    "plant": {
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "fire",
+   "title": "Firefighters on the roof",
+   "time": "26 April 1986, night",
+   "narrative": "Ejected debris started at least five fires on the roof of reactor 3, which was still running. The plant's own fire brigade under Lieutenant Volodymyr Pravyk arrived within minutes and had the roof fires out by about 05:00. The men were not told how radioactive the smoke and graphite were, and many received huge doses; Pravyk died two weeks later. The fire inside reactor 4 itself went on burning until 10 May. By evening two people were dead and 52 hospitalised.",
+   "positions": {
+    "crew": {
+     "at": [
+      30.103474,
+      51.392248
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "crew",
+     "type": "advance",
+     "path": [
+      [
+       30.09915,
+       51.38955
+      ],
+      [
+       30.103474,
+       51.392248
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      30.077532,
+      51.379657
+     ],
+     "text": "Reactor 4 fire burns until 10 May",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1986,
+    "month": 4,
+    "day": 26
+   },
+   "camera": {
+    "center": [
+     30.09,
+     51.39
+    ],
+    "zoom": 12.5
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "ran the plant",
+     "show": true
+    },
+    {
+     "name": "Chernobyl Nuclear Power Plant",
+     "wikidata": "Q215419",
+     "role": "fires on the roofs"
+    }
+   ],
+   "features": {
+    "plant": {
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "evacuation",
+   "title": "Pripyat is emptied",
+   "time": "27 April 1986",
+   "narrative": "Pripyat was not alerted overnight, and Moscow, which ran the plant, told Kyiv little. A government commission led by Boris Shcherbina, with the scientist Valery Legasov, flew in on the evening of the 26th, saw the damage and early in the 27th ordered the town evacuated. Buses came from 14:00 and by 15:00 some 53,000 people had left for the Kyiv region. Residents were told to take documents and food and that they would be away about three days; they never returned to live there.",
+   "positions": {
+    "crew": {
+     "state": "hidden"
+    },
+    "evacuees": {
+     "at": [
+      30.52,
+      50.55
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "evacuees",
+     "type": "migrate",
+     "path": [
+      [
+       30.05722,
+       51.40611
+      ],
+      [
+       30.2,
+       51.05
+      ],
+      [
+       30.4,
+       50.75
+      ],
+      [
+       30.52,
+       50.55
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      27.894686,
+      51.765838
+     ],
+     "text": "53,000 leave by 15:00",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1986,
+    "month": 4,
+    "day": 27
+   },
+   "camera": {
+    "center": [
+     30.3,
+     50.95
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "ran the plant",
+     "show": true
+    },
+    {
+     "name": "Pripyat",
+     "wikidata": "Q170456",
+     "role": "evacuated",
+     "show": true
+    },
+    {
+     "name": "Valery Legasov",
+     "wikidata": "Q377461",
+     "role": "head of the investigating commission"
+    },
+    {
+     "name": "Kyiv",
+     "wikidata": "Q1899",
+     "role": "reception area"
+    }
+   ],
+   "features": {
+    "plant": {
+     "state": "burning"
+    },
+    "kyiv": {
+     "active": true
+    },
+    "evacroad": {
+     "active": true,
+     "line": [
+      [
+       30.0572,
+       51.4061
+      ],
+      [
+       30.1289,
+       51.2281
+      ],
+      [
+       30.2,
+       51.05
+      ],
+      [
+       30.4,
+       50.75
+      ],
+      [
+       30.52,
+       50.55
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sweden",
+   "title": "Alarms in Sweden",
+   "time": "28 April 1986",
+   "narrative": "Soviet authorities said nothing, but on the morning of the 28th radiation set off alarms at the Forsmark power plant in Sweden, more than 1,000 km away. Staff first suspected their own reactor; the Swedish radiation authority then judged that the source lay elsewhere. Sweden asked Moscow whether there had been an accident and was denied, until it hinted it would alert the International Atomic Energy Agency. The wind had carried the cloud north-west over Belarus and the Baltic within two days.",
+   "notes": [
+    {
+     "at": [
+      12.704009,
+      59.324146
+     ],
+     "text": "Forsmark alarms, 28 April",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1986,
+    "month": 4,
+    "day": 28
+   },
+   "camera": {
+    "center": [
+     24.0,
+     55.5
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Sweden",
+     "wikidata": "Q34",
+     "role": "first to detect the fallout abroad",
+     "show": true
+    },
+    {
+     "name": "Forsmark Nuclear Power Plant",
+     "wikidata": "Q1575435",
+     "role": "alarm raised"
+    },
+    {
+     "name": "Byelorussian SSR",
+     "wikidata": "Q2895",
+     "role": "downwind"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "ran the plant",
+     "show": true
+    }
+   ],
+   "features": {
+    "forsmark": {
+     "active": true
+    },
+    "plumenear": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       34.7916,
+       53.0255
+      ],
+      [
+       30.2378,
+       51.0405
+      ],
+      [
+       30.0043,
+       51.0348
+      ],
+      [
+       29.7862,
+       51.0878
+      ],
+      [
+       29.6195,
+       51.191
+      ],
+      [
+       28.9831,
+       51.7936
+      ],
+      [
+       28.9546,
+       52.0124
+      ],
+      [
+       29.1387,
+       52.2006
+      ],
+      [
+       30.7693,
+       52.7517
+      ],
+      [
+       34.1433,
+       53.6132
+      ],
+      [
+       34.4912,
+       53.6308
+      ],
+      [
+       34.7967,
+       53.5308
+      ],
+      [
+       34.9675,
+       53.2774
+      ]
+     ]
+    },
+    "plumeeu": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       28.3242,
+       54.2038
+      ],
+      [
+       30.9555,
+       51.4647
+      ],
+      [
+       30.8802,
+       51.1607
+      ],
+      [
+       30.554,
+       50.9316
+      ],
+      [
+       30.0837,
+       50.8504
+      ],
+      [
+       20.9327,
+       51.6944
+      ],
+      [
+       20.3573,
+       51.8691
+      ],
+      [
+       20.1402,
+       52.1383
+      ],
+      [
+       17.1044,
+       60.2861
+      ],
+      [
+       17.152,
+       60.6061
+      ],
+      [
+       17.393,
+       60.7865
+      ],
+      [
+       18.1988,
+       60.9423
+      ],
+      [
+       18.9841,
+       60.762
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "announcement",
+   "title": "Moscow admits an accident",
+   "time": "28–30 April 1986",
+   "narrative": "At 21:02 on 28 April the Soviet evening news read a twenty-second statement: an accident had occurred at Chernobyl, one reactor was damaged, a commission was at work. It was the first time the Soviet Union had publicly acknowledged a nuclear accident. Evacuation had been under way for a day and a half. Moscow still said the May Day parade in Kyiv need not be postponed; on 30 April the Politburo only shortened the celebration to under two hours, while scientists reported normal background in Kyiv.",
+   "date": {
+    "year": 1986,
+    "month": 4,
+    "day": 28,
+    "end": {
+     "year": 1986,
+     "month": 4,
+     "day": 30
+    }
+   },
+   "camera": {
+    "center": [
+     30.4,
+     50.8
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "ran the plant",
+     "show": true
+    },
+    {
+     "name": "Kyiv",
+     "wikidata": "Q1899",
+     "role": "held its May Day celebration"
+    },
+    {
+     "name": "Ukrainian SSR",
+     "wikidata": "Q133356",
+     "role": "republic",
+     "show": true
+    }
+   ],
+   "features": {
+    "kyiv": {
+     "state": "held"
+    },
+    "plumeeu": {
+     "area": [
+      [
+       16.7105,
+       47.7194
+      ],
+      [
+       16.2656,
+       47.6738
+      ],
+      [
+       15.8536,
+       47.7953
+      ],
+      [
+       15.6019,
+       48.0465
+      ],
+      [
+       15.5659,
+       48.2486
+      ],
+      [
+       17.0191,
+       59.3751
+      ],
+      [
+       17.4074,
+       59.7469
+      ],
+      [
+       18.2123,
+       59.8596
+      ],
+      [
+       18.7863,
+       59.7232
+      ],
+      [
+       28.2679,
+       54.2481
+      ],
+      [
+       30.8484,
+       51.6605
+      ],
+      [
+       30.9586,
+       51.4509
+      ],
+      [
+       30.9245,
+       51.2315
+      ],
+      [
+       30.6255,
+       50.9628
+      ],
+      [
+       30.3105,
+       50.8669
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "plume",
+   "title": "Fallout over Europe",
+   "time": "late April – May 1986",
+   "narrative": "The release is put at several hundred times that of the Hiroshima and Nagasaki bombs together. Wind and rain scattered it unevenly over Ukraine, Belarus, western Russia and much of Europe, leaving some 100,000 square kilometres contaminated, mostly in those three countries. The forest just downwind of the plant, the Red Forest, was killed outright. The shaded plume here is a broad reconstruction: the sources trace no exact path, and real deposition was patchy, with isolated hotspots.",
+   "date": {
+    "year": 1986,
+    "month": 4,
+    "day": 29,
+    "end": {
+     "year": 1986,
+     "month": 5,
+     "day": 10
+    }
+   },
+   "camera": {
+    "center": [
+     22.0,
+     53.0
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "source of the release",
+     "show": true
+    },
+    {
+     "name": "Byelorussian SSR",
+     "wikidata": "Q2895",
+     "role": "worst-hit republic",
+     "show": true
+    },
+    {
+     "name": "Ukraine",
+     "wikidata": "Q212",
+     "role": "site of the plant"
+    }
+   ],
+   "features": {
+    "plumeeu": {
+     "state": "peak",
+     "area": [
+      [
+       30.5176,
+       50.344
+      ],
+      [
+       16.4606,
+       47.1317
+      ],
+      [
+       15.5921,
+       47.2654
+      ],
+      [
+       14.958,
+       47.6923
+      ],
+      [
+       14.7581,
+       48.2828
+      ],
+      [
+       15.9642,
+       59.4169
+      ],
+      [
+       16.727,
+       60.1652
+      ],
+      [
+       18.3578,
+       60.394
+      ],
+      [
+       19.5181,
+       60.1175
+      ],
+      [
+       28.986,
+       54.5895
+      ],
+      [
+       31.6067,
+       51.9265
+      ],
+      [
+       31.8202,
+       51.5058
+      ],
+      [
+       31.744,
+       51.0676
+      ],
+      [
+       31.1425,
+       50.5339
+      ]
+     ]
+    },
+    "plumenear": {
+     "state": "peak"
+    },
+    "forsmark": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "zone",
+   "title": "Helicopters, sand and a 30 km zone",
+   "time": "May 1986",
+   "narrative": "The evacuation area was widened ten days after the accident, first to a 10 km ring and then to 30 km, and a zone has remained closed ever since. Around 600 pilots flew thousands of sorties dropping more than 5,000 tonnes of sand, lead, clay and boron on the burning core, though later checks found hardly any of it reached the fuel. The fire inside was finally out on 10 May. Molten fuel dripped into the flooded bubbler pools beneath, which spared the site a feared second explosion.",
+   "positions": {
+    "evacuees": {
+     "state": "hidden"
+    },
+    "helicopters": {
+     "at": [
+      30.102032,
+      51.391349
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "helicopters",
+     "type": "advance",
+     "path": [
+      [
+       30.52361,
+       50.45
+      ],
+      [
+       30.3,
+       50.9
+      ],
+      [
+       30.102032,
+       51.391349
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1986,
+    "month": 5,
+    "end": {
+     "year": 1986,
+     "month": 5,
+     "day": 10
+    }
+   },
+   "camera": {
+    "center": [
+     30.1,
+     51.39
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "ran the plant",
+     "show": true
+    },
+    {
+     "name": "Chernobyl Nuclear Power Plant",
+     "wikidata": "Q215419",
+     "role": "the stricken plant"
+    },
+    {
+     "name": "Pripyat",
+     "wikidata": "Q170456",
+     "role": "inside the zone"
+    }
+   ],
+   "features": {
+    "zone30": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       30.1194,
+       51.125
+      ],
+      [
+       30.0992,
+       51.1198
+      ],
+      [
+       30.0789,
+       51.125
+      ],
+      [
+       29.6753,
+       51.3768
+      ],
+      [
+       29.6668,
+       51.3895
+      ],
+      [
+       29.6752,
+       51.4022
+      ],
+      [
+       30.0787,
+       51.6541
+      ],
+      [
+       30.0992,
+       51.6593
+      ],
+      [
+       30.1196,
+       51.6541
+      ],
+      [
+       30.5231,
+       51.4022
+      ],
+      [
+       30.5315,
+       51.3895
+      ],
+      [
+       30.523,
+       51.3768
+      ]
+     ]
+    },
+    "zone10": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       30.1195,
+       51.2959
+      ],
+      [
+       30.0992,
+       51.2906
+      ],
+      [
+       30.0788,
+       51.2959
+      ],
+      [
+       29.9491,
+       51.3768
+      ],
+      [
+       29.9406,
+       51.3895
+      ],
+      [
+       29.949,
+       51.4023
+      ],
+      [
+       30.0787,
+       51.4832
+      ],
+      [
+       30.0992,
+       51.4885
+      ],
+      [
+       30.1196,
+       51.4832
+      ],
+      [
+       30.2493,
+       51.4023
+      ],
+      [
+       30.2577,
+       51.3895
+      ],
+      [
+       30.2492,
+       51.3768
+      ]
+     ]
+    },
+    "plant": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "liquidators",
+   "title": "Liquidators and the sarcophagus",
+   "time": "June–November 1986",
+   "narrative": "More than half a million people worked on the response, many of them conscripted liquidators who got a clean-up medal and often little protection. Land was scraped and sprayed with a sticky fluid to trap dust, and contaminated vehicles were buried or left standing in fields. Design of a concrete and steel shelter began on 20 May, and construction ran from June to late November, with crane drivers in lead-lined cabs. Unit 3 kept working beside it. The shelter was meant to last thirty years.",
+   "positions": {
+    "helicopters": {
+     "state": "hidden"
+    },
+    "liquidators": {
+     "at": [
+      30.104915,
+      51.387751
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "liquidators",
+     "type": "march",
+     "path": [
+      [
+       30.21956,
+       51.27055
+      ],
+      [
+       30.104915,
+       51.387751
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1986,
+    "month": 6,
+    "end": {
+     "year": 1986,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     30.1,
+     51.39
+    ],
+    "zoom": 11.0
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "ran the plant",
+     "show": true
+    },
+    {
+     "name": "Chernobyl Nuclear Power Plant",
+     "wikidata": "Q215419",
+     "role": "entombed in the sarcophagus"
+    },
+    {
+     "name": "Evgeny Velikhov",
+     "wikidata": "Q4106859",
+     "role": "commission scientist"
+    }
+   ],
+   "features": {
+    "plant": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "resettle",
+   "title": "Hotspots and resettlement",
+   "time": "1986–1990",
+   "narrative": "Surveys over the following year found isolated fallout hotspots far outside the 30 km zone, mostly in Belarus, Ukraine and Russia, and brought long-term evacuees to 135,000. From 1986 to 2000 the number of people permanently resettled from the worst-contaminated areas almost tripled, to about 350,000. Within fifteen months three quarters of the cleaned land was back under cultivation, although only a third of the emptied villages were resettled. The ruling in Moscow was weakened by the cost and the secrecy; the article links the strain to the Union's end.",
+   "positions": {
+    "liquidators": {
+     "state": "hidden"
+    },
+    "evacuees": {
+     "at": [
+      30.75623,
+      51.52014
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "evacuees",
+     "type": "migrate",
+     "path": [
+      [
+       30.52,
+       50.55
+      ],
+      [
+       30.55,
+       51.05
+      ],
+      [
+       30.75623,
+       51.52014
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1986,
+    "month": 12,
+    "end": {
+     "year": 1990,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     30.5,
+     52.3
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "governing authority",
+     "show": true
+    },
+    {
+     "name": "Byelorussian SSR",
+     "wikidata": "Q2895",
+     "role": "heavily contaminated",
+     "show": true
+    },
+    {
+     "name": "Ukraine",
+     "wikidata": "Q212",
+     "role": "contaminated and resettled"
+    }
+   ],
+   "features": {
+    "hotspots": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       34.925,
+       52.9796
+      ],
+      [
+       30.8581,
+       50.0545
+      ],
+      [
+       30.4511,
+       50.0027
+      ],
+      [
+       30.1848,
+       50.056
+      ],
+      [
+       29.8948,
+       50.2471
+      ],
+      [
+       26.8367,
+       53.7646
+      ],
+      [
+       26.8838,
+       54.1108
+      ],
+      [
+       27.1995,
+       54.2988
+      ],
+      [
+       27.643,
+       54.3495
+      ],
+      [
+       34.5173,
+       53.7194
+      ],
+      [
+       34.7826,
+       53.6539
+      ],
+      [
+       35.0561,
+       53.4595
+      ],
+      [
+       35.1079,
+       53.208
+      ]
+     ]
+    },
+    "plumeeu": {
+     "active": false
+    },
+    "plumenear": {
+     "active": false
+    },
+    "slavutych": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "legacy",
+   "title": "Shelter fund and closure",
+   "time": "1997–2000",
+   "narrative": "In 1997 an international Chernobyl Shelter Fund was founded to design and pay for a more durable cover for the unstable sarcophagus, which had never been built for long. Slavutych, a new town on the Dnieper marshes with a direct rail link to the plant, took over from Pripyat as home for the staff. Chernobyl's last working reactor was shut on 15 December 2000. Effects on the wider population remain contested: the 2005 Chernobyl Forum projects up to 4,000 eventual deaths, while other studies give far larger figures.",
+   "date": {
+    "year": 1997,
+    "month": 1,
+    "end": {
+     "year": 2000,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     30.4,
+     51.4
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Ukrainian SSR",
+     "wikidata": "Q133356",
+     "role": "state of the closed plant"
+    },
+    {
+     "name": "Ukraine",
+     "wikidata": "Q212",
+     "role": "independent owner of the site",
+     "show": true
+    },
+    {
+     "name": "United Nations",
+     "wikidata": "Q1065",
+     "role": "international assessment"
+    }
+   ],
+   "features": {
+    "slavutych": {
+     "state": "held"
+    },
+    "zone30": {
+     "state": "recovered"
+    },
+    "plant": {
+     "state": "abandoned"
+    }
+   }
+  }
+ ]
+}

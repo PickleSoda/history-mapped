@@ -1,0 +1,2854 @@
+{
+ "schema": 3,
+ "slug": "partition-of-india",
+ "kind": "migration",
+ "entity": {
+  "name": "partition of India",
+  "wikidata": "Q129053"
+ },
+ "title": "Partition of India, 1947 and after",
+ "date_label": "1947–2000",
+ "year": 1947,
+ "period": {
+  "start": {
+   "year": 1947,
+   "month": 6
+  },
+  "end": {
+   "year": 1998,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   79.0,
+   27.0
+  ],
+  "zoom": 4.0
+ },
+ "intro": "In August 1947 British India was divided into the Union of India and the Dominion of Pakistan, itself in two parts, and the provinces of Punjab and Bengal were each split by a line drawn under a London barrister, Sir Cyril Radcliffe. The division followed district-wide Muslim and non-Muslim majorities, leaving millions of Hindus, Sikhs and Muslims as minorities on either side. Between 12 and 20 million people were displaced; about 14.5 million crossed the new borders, and the 1951 censuses counted 7.2 million displaced in Pakistan and 7.3 million in India. Amid large-scale violence on both sides, estimates of the dead range from 200,000 to 2 million, and most scholars accept about one million. This map follows the plan of June 1947, the commissions, the line, the flight across Punjab and Bengal, the violence in Delhi and Jammu, the later Sindh exodus, camps and resettlement, and migration up to 1998.",
+ "outcome": "Two states formed; between 12 and 20 million people were displaced and about 14.5 million crossed the new borders. Estimates of the dead range from 200,000 to 2 million, and most scholars accept about one million.",
+ "uncertainty": "All refugee routes are reconstructed from settlement patterns and census figures, not recorded paths. The Radcliffe Line is drawn as a coarse generalisation, not the surveyed boundary. Regions of violence and settlement are conjectural hulls around named places. Death tolls are disputed: as of 2009 estimates ranged from 200,000 to 2 million, and most scholars accept about one million; Mountbatten and his partisans claimed 200,000, while Francis Mudie estimated 500,000 Muslims died entering West Punjab and the British High Commissioner in Karachi put the total at 800,000. Delhi casualties range from Nehru's 1,000 to Pandey's 20,000 to 25,000. Some scholars question calling the partition massacres genocide; others describe the Punjab violence as a retributive genocide. Historians differ over whether British haste caused the scale of the slaughter (Wolpert) or Mountbatten had no alternative (Lawrence James), and over allegations that he influenced the line in India's favour. Kingsway Camp's point is approximate. Late-century flows are given as totals and are not mapped route by route.",
+ "legend": [
+  {
+   "swatch": "#ea580c",
+   "label": "Flight toward India (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Flight toward Pakistan (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Areas of violence and displacement",
+   "style": "fill"
+  },
+  {
+   "swatch": "#111827",
+   "label": "Radcliffe Line (generalised)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Partition of India — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Partition_of_India",
+   "kind": "web"
+  },
+  {
+   "title": "Radcliffe Line — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Radcliffe_Line",
+   "kind": "web"
+  },
+  {
+   "title": "Direct Action Day — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Direct_Action_Day",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "in",
+   "name": "Dominion of India",
+   "color": "#ea580c",
+   "polity": {
+    "name": "Dominion of India",
+    "wikidata": "Q1775277"
+   }
+  },
+  {
+   "id": "pk",
+   "name": "Dominion of Pakistan",
+   "color": "#15803d",
+   "polity": {
+    "name": "Dominion of Pakistan",
+    "wikidata": "Q2006542"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "hs-punjab",
+   "side": "in",
+   "kind": "group",
+   "label": "Hindu and Sikh refugees from West Punjab"
+  },
+  {
+   "id": "mus-punjab",
+   "side": "pk",
+   "kind": "group",
+   "label": "Muslim refugees from East Punjab"
+  },
+  {
+   "id": "hind-bengal",
+   "side": "in",
+   "kind": "group",
+   "label": "Hindu refugees from East Bengal"
+  },
+  {
+   "id": "mus-bengal",
+   "side": "pk",
+   "kind": "group",
+   "label": "Muslims moving to East Bengal"
+  },
+  {
+   "id": "hind-sindh",
+   "side": "in",
+   "kind": "ship",
+   "label": "Sindhi Hindus by sea"
+  },
+  {
+   "id": "mus-delhi",
+   "side": "pk",
+   "kind": "group",
+   "label": "Muslims leaving Delhi for Karachi"
+  }
+ ],
+ "features": [
+  {
+   "id": "delhi",
+   "kind": "city",
+   "label": "Delhi",
+   "at": [
+    77.22,
+    28.63
+   ],
+   "active": false,
+   "entity": {
+    "name": "Delhi",
+    "wikidata": "Q1353"
+   }
+  },
+  {
+   "id": "karachi",
+   "kind": "port",
+   "label": "Karachi",
+   "at": [
+    67.021,
+    24.855
+   ],
+   "active": false,
+   "entity": {
+    "name": "Karachi",
+    "wikidata": "Q8660"
+   }
+  },
+  {
+   "id": "kolkata",
+   "kind": "city",
+   "label": "Calcutta (Kolkata)",
+   "at": [
+    88.364,
+    22.573
+   ],
+   "active": false,
+   "entity": {
+    "name": "Calcutta",
+    "wikidata": "Q1348"
+   }
+  },
+  {
+   "id": "dhaka",
+   "kind": "city",
+   "label": "Dhaka",
+   "at": [
+    90.389,
+    23.764
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dhaka",
+    "wikidata": "Q1354"
+   }
+  },
+  {
+   "id": "khulna",
+   "kind": "city",
+   "label": "Khulna",
+   "at": [
+    89.564,
+    22.817
+   ],
+   "active": false
+  },
+  {
+   "id": "lahore",
+   "kind": "city",
+   "label": "Lahore",
+   "at": [
+    74.314,
+    31.566
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lahore",
+    "wikidata": "Q11739"
+   }
+  },
+  {
+   "id": "amritsar",
+   "kind": "city",
+   "label": "Amritsar",
+   "at": [
+    74.877,
+    31.627
+   ],
+   "active": false,
+   "entity": {
+    "name": "Amritsar",
+    "wikidata": "Q48403"
+   }
+  },
+  {
+   "id": "panipat",
+   "kind": "city",
+   "label": "Panipat",
+   "at": [
+    76.977,
+    29.391
+   ],
+   "active": false
+  },
+  {
+   "id": "jammu",
+   "kind": "city",
+   "label": "Jammu",
+   "at": [
+    74.858,
+    32.719
+   ],
+   "active": false
+  },
+  {
+   "id": "rajouri",
+   "kind": "city",
+   "label": "Rajouri",
+   "at": [
+    74.3,
+    33.38
+   ],
+   "active": false
+  },
+  {
+   "id": "mirpur",
+   "kind": "city",
+   "label": "Mirpur",
+   "at": [
+    73.748,
+    33.149
+   ],
+   "active": false
+  },
+  {
+   "id": "sialkot",
+   "kind": "city",
+   "label": "Sialkot",
+   "at": [
+    74.542,
+    32.494
+   ],
+   "active": false
+  },
+  {
+   "id": "mumbai",
+   "kind": "port",
+   "label": "Bombay (Mumbai)",
+   "at": [
+    72.87,
+    19.055
+   ],
+   "active": false
+  },
+  {
+   "id": "hyderabad",
+   "kind": "city",
+   "label": "Hyderabad, Sindh",
+   "at": [
+    68.361,
+    25.408
+   ],
+   "active": false
+  },
+  {
+   "id": "ajmer",
+   "kind": "city",
+   "label": "Ajmer",
+   "at": [
+    74.639,
+    26.469
+   ],
+   "active": false
+  },
+  {
+   "id": "dir-action",
+   "kind": "site",
+   "label": "Direct Action Day, 1946",
+   "at": [
+    88.364,
+    22.573
+   ],
+   "entity": {
+    "name": "Direct Action Day",
+    "wikidata": "Q2096814"
+   },
+   "active": false,
+   "conjectural": false
+  },
+  {
+   "id": "kingsway",
+   "kind": "city",
+   "label": "Kingsway Camp (site approximate)",
+   "at": [
+    77.2,
+    28.69
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kurukshetra",
+   "kind": "city",
+   "label": "Kurukshetra camp",
+   "at": [
+    76.848,
+    29.969
+   ],
+   "active": false
+  },
+  {
+   "id": "line-punjab",
+   "kind": "wall",
+   "label": "Radcliffe Line, Punjab (generalised)",
+   "line": [
+    [
+     75.4,
+     32.38
+    ],
+    [
+     75.22,
+     32.15
+    ],
+    [
+     74.98,
+     32.02
+    ],
+    [
+     74.78,
+     31.8
+    ],
+    [
+     74.577,
+     31.59
+    ],
+    [
+     74.5635,
+     31.395
+    ],
+    [
+     74.55,
+     31.2
+    ],
+    [
+     74.5,
+     30.95
+    ],
+    [
+     74.3159,
+     30.7503
+    ],
+    [
+     74.1326,
+     30.5503
+    ],
+    [
+     73.95,
+     30.35
+    ],
+    [
+     73.88,
+     30.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "line-bengal",
+   "kind": "wall",
+   "label": "Radcliffe Line, Bengal (generalised)",
+   "line": [
+    [
+     88.35,
+     26.45
+    ],
+    [
+     88.3668,
+     26.1333
+    ],
+    [
+     88.3834,
+     25.8167
+    ],
+    [
+     88.4,
+     25.5
+    ],
+    [
+     88.3331,
+     25.2667
+    ],
+    [
+     88.2664,
+     25.0334
+    ],
+    [
+     88.2,
+     24.8
+    ],
+    [
+     88.3004,
+     24.5334
+    ],
+    [
+     88.4004,
+     24.2667
+    ],
+    [
+     88.5,
+     24.0
+    ],
+    [
+     88.6172,
+     23.7001
+    ],
+    [
+     88.7339,
+     23.4001
+    ],
+    [
+     88.85,
+     23.1
+    ],
+    [
+     88.9001,
+     22.75
+    ],
+    [
+     88.95,
+     22.4
+    ],
+    [
+     89.0001,
+     22.15
+    ],
+    [
+     89.05,
+     21.9
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "punjab-div",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Punjab, to be divided",
+   "area": [
+    [
+     76.7753,
+     30.1143
+    ],
+    [
+     71.3691,
+     29.9434
+    ],
+    [
+     71.2206,
+     30.0383
+    ],
+    [
+     71.16,
+     30.1892
+    ],
+    [
+     71.1807,
+     30.2952
+    ],
+    [
+     72.7534,
+     33.6927
+    ],
+    [
+     72.8713,
+     33.8149
+    ],
+    [
+     73.0512,
+     33.8618
+    ],
+    [
+     73.2815,
+     33.7841
+    ],
+    [
+     76.9971,
+     30.5696
+    ],
+    [
+     77.0827,
+     30.3805
+    ],
+    [
+     76.9913,
+     30.1936
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "bengal-div",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Bengal, to be divided",
+   "area": [
+    [
+     91.257,
+     23.2466
+    ],
+    [
+     88.3478,
+     22.3487
+    ],
+    [
+     88.2119,
+     22.3975
+    ],
+    [
+     88.1214,
+     22.5541
+    ],
+    [
+     87.8929,
+     24.9807
+    ],
+    [
+     87.9223,
+     25.108
+    ],
+    [
+     88.0248,
+     25.1992
+    ],
+    [
+     88.166,
+     25.2236
+    ],
+    [
+     88.2583,
+     25.1976
+    ],
+    [
+     91.3015,
+     23.6553
+    ],
+    [
+     91.3979,
+     23.5631
+    ],
+    [
+     91.4147,
+     23.3954
+    ],
+    [
+     91.3712,
+     23.3194
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "punjab-aff",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Punjab: main zone of displacement",
+   "area": [
+    [
+     71.492,
+     29.9288
+    ],
+    [
+     71.3126,
+     29.9661
+    ],
+    [
+     71.2206,
+     30.0383
+    ],
+    [
+     71.1684,
+     30.1357
+    ],
+    [
+     71.1807,
+     30.2952
+    ],
+    [
+     72.7534,
+     33.6927
+    ],
+    [
+     72.8663,
+     33.812
+    ],
+    [
+     73.039,
+     33.8615
+    ],
+    [
+     73.2667,
+     33.7956
+    ],
+    [
+     74.778,
+     32.6764
+    ],
+    [
+     77.0048,
+     30.5623
+    ],
+    [
+     77.0791,
+     30.425
+    ],
+    [
+     77.0268,
+     30.2303
+    ],
+    [
+     76.9426,
+     30.1592
+    ],
+    [
+     76.7753,
+     30.1143
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "bengal-aff",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Bengal: districts of displacement",
+   "area": [
+    [
+     88.4173,
+     22.3536
+    ],
+    [
+     88.2393,
+     22.3799
+    ],
+    [
+     88.1463,
+     22.4724
+    ],
+    [
+     88.1214,
+     22.5541
+    ],
+    [
+     87.8929,
+     24.9807
+    ],
+    [
+     87.9223,
+     25.108
+    ],
+    [
+     88.0248,
+     25.1992
+    ],
+    [
+     88.166,
+     25.2236
+    ],
+    [
+     88.2583,
+     25.1976
+    ],
+    [
+     91.3015,
+     23.6553
+    ],
+    [
+     91.4011,
+     23.5571
+    ],
+    [
+     91.4092,
+     23.3806
+    ],
+    [
+     91.2759,
+     23.2532
+    ],
+    [
+     89.662,
+     22.6111
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "delhi-aff",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Delhi and its camps",
+   "area": [
+    [
+     77.4669,
+     28.69
+    ],
+    [
+     77.4432,
+     28.5199
+    ],
+    [
+     77.3366,
+     28.4298
+    ],
+    [
+     77.1423,
+     28.4158
+    ],
+    [
+     76.993,
+     28.526
+    ],
+    [
+     76.7197,
+     29.3737
+    ],
+    [
+     76.7519,
+     29.5011
+    ],
+    [
+     76.8601,
+     29.5915
+    ],
+    [
+     77.0574,
+     29.6047
+    ],
+    [
+     77.2073,
+     29.4926
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "jammu-aff",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Jammu, Rajouri, Mirpur",
+   "area": [
+    [
+     75.033,
+     32.8224
+    ],
+    [
+     75.0718,
+     32.7203
+    ],
+    [
+     75.0346,
+     32.6178
+    ],
+    [
+     74.935,
+     32.5512
+    ],
+    [
+     74.8081,
+     32.5441
+    ],
+    [
+     73.6214,
+     33.0038
+    ],
+    [
+     73.5446,
+     33.0912
+    ],
+    [
+     73.5418,
+     33.1997
+    ],
+    [
+     73.6512,
+     33.3096
+    ],
+    [
+     74.2039,
+     33.541
+    ],
+    [
+     74.3733,
+     33.5492
+    ],
+    [
+     74.4757,
+     33.4842
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sindh-aff",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Sindh towns",
+   "area": [
+    [
+     69.1581,
+     25.1999
+    ],
+    [
+     68.2885,
+     25.0543
+    ],
+    [
+     68.0829,
+     25.1508
+    ],
+    [
+     67.9713,
+     25.3346
+    ],
+    [
+     67.9697,
+     25.4756
+    ],
+    [
+     68.4833,
+     27.8352
+    ],
+    [
+     68.628,
+     27.9955
+    ],
+    [
+     68.9267,
+     28.0549
+    ],
+    [
+     69.1353,
+     27.9648
+    ],
+    [
+     69.2539,
+     27.7887
+    ],
+    [
+     69.3942,
+     25.4771
+    ],
+    [
+     69.3388,
+     25.3409
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "settle-in",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Main settlement areas in India",
+   "area": [
+    [
+     78.3841,
+     27.313
+    ],
+    [
+     78.3576,
+     27.0324
+    ],
+    [
+     78.1877,
+     26.8815
+    ],
+    [
+     77.9521,
+     26.8428
+    ],
+    [
+     77.7333,
+     26.9299
+    ],
+    [
+     76.8519,
+     28.4723
+    ],
+    [
+     76.5719,
+     29.3221
+    ],
+    [
+     76.3587,
+     30.3256
+    ],
+    [
+     76.4326,
+     30.5958
+    ],
+    [
+     76.6283,
+     30.7224
+    ],
+    [
+     76.9507,
+     30.7083
+    ],
+    [
+     77.1647,
+     30.5005
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "in"
+  },
+  {
+   "id": "settle-pk",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Main settlement areas in Pakistan",
+   "area": [
+    [
+     68.6695,
+     25.1818
+    ],
+    [
+     68.4067,
+     25.0509
+    ],
+    [
+     68.118,
+     25.1232
+    ],
+    [
+     67.9852,
+     25.2903
+    ],
+    [
+     68.0014,
+     25.5616
+    ],
+    [
+     72.6711,
+     33.7586
+    ],
+    [
+     72.9267,
+     33.9357
+    ],
+    [
+     73.2582,
+     33.9091
+    ],
+    [
+     73.4359,
+     33.7603
+    ],
+    [
+     74.6897,
+     31.7307
+    ],
+    [
+     74.7326,
+     31.52
+    ],
+    [
+     74.6777,
+     31.384
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "pk"
+  },
+  {
+   "id": "r-hs",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Hindu and Sikh flight from West Punjab",
+   "line": [
+    [
+     73.054,
+     33.592
+    ],
+    [
+     73.2375,
+     33.3034
+    ],
+    [
+     73.4199,
+     33.0144
+    ],
+    [
+     73.601,
+     32.7253
+    ],
+    [
+     73.781,
+     32.4358
+    ],
+    [
+     73.9598,
+     32.1461
+    ],
+    [
+     74.1374,
+     31.8562
+    ],
+    [
+     74.314,
+     31.566
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "in"
+  },
+  {
+   "id": "r-mus",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Muslim flight from East Punjab",
+   "line": [
+    [
+     76.77,
+     30.384
+    ],
+    [
+     76.4229,
+     30.5557
+    ],
+    [
+     76.0745,
+     30.7264
+    ],
+    [
+     75.7249,
+     30.8963
+    ],
+    [
+     75.374,
+     31.0651
+    ],
+    [
+     75.0219,
+     31.2331
+    ],
+    [
+     74.6686,
+     31.4
+    ],
+    [
+     74.314,
+     31.566
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "pk"
+  },
+  {
+   "id": "r-bengal",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Movement between East and West Bengal",
+   "line": [
+    [
+     90.389,
+     23.764
+    ],
+    [
+     90.0975,
+     23.5955
+    ],
+    [
+     89.8067,
+     23.4264
+    ],
+    [
+     89.5167,
+     23.2567
+    ],
+    [
+     89.2275,
+     23.0866
+    ],
+    [
+     88.9389,
+     22.9159
+    ],
+    [
+     88.6511,
+     22.7447
+    ],
+    [
+     88.364,
+     22.573
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "bidirectional": true
+  },
+  {
+   "id": "r-delhi",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Refugee route to Delhi",
+   "line": [
+    [
+     74.877,
+     31.627
+    ],
+    [
+     75.096,
+     31.3563
+    ],
+    [
+     75.3138,
+     31.0852
+    ],
+    [
+     75.5303,
+     30.8138
+    ],
+    [
+     75.7456,
+     30.542
+    ],
+    [
+     75.9597,
+     30.2699
+    ],
+    [
+     76.1726,
+     29.9974
+    ],
+    [
+     76.3843,
+     29.7246
+    ],
+    [
+     76.5949,
+     29.4514
+    ],
+    [
+     76.8044,
+     29.1779
+    ],
+    [
+     77.0127,
+     28.9041
+    ],
+    [
+     77.22,
+     28.63
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "in"
+  },
+  {
+   "id": "r-sea",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Sea passage, Karachi to Bombay",
+   "line": [
+    [
+     67.021,
+     24.855
+    ],
+    [
+     67.6956,
+     24.2213
+    ],
+    [
+     68.3634,
+     23.5846
+    ],
+    [
+     69.0248,
+     22.9452
+    ],
+    [
+     69.68,
+     22.303
+    ],
+    [
+     70.3291,
+     21.6582
+    ],
+    [
+     70.9725,
+     21.0109
+    ],
+    [
+     71.6103,
+     20.3612
+    ],
+    [
+     72.2427,
+     19.7092
+    ],
+    [
+     72.87,
+     19.055
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "in"
+  },
+  {
+   "id": "r-mus-delhi",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Muslim route, Delhi to Karachi",
+   "line": [
+    [
+     77.22,
+     28.63
+    ],
+    [
+     76.844,
+     28.5082
+    ],
+    [
+     76.4689,
+     28.3854
+    ],
+    [
+     76.0947,
+     28.2616
+    ],
+    [
+     75.7213,
+     28.1367
+    ],
+    [
+     75.3488,
+     28.0108
+    ],
+    [
+     74.9772,
+     27.884
+    ],
+    [
+     74.6064,
+     27.7561
+    ],
+    [
+     74.2365,
+     27.6273
+    ],
+    [
+     73.8675,
+     27.4974
+    ],
+    [
+     73.4994,
+     27.3666
+    ],
+    [
+     73.1321,
+     27.2349
+    ],
+    [
+     72.7658,
+     27.1022
+    ],
+    [
+     72.4002,
+     26.9685
+    ],
+    [
+     72.0356,
+     26.8339
+    ],
+    [
+     71.6718,
+     26.6984
+    ],
+    [
+     71.3089,
+     26.5619
+    ],
+    [
+     70.9469,
+     26.4245
+    ],
+    [
+     70.5857,
+     26.2862
+    ],
+    [
+     70.2254,
+     26.147
+    ],
+    [
+     69.8659,
+     26.007
+    ],
+    [
+     69.5073,
+     25.866
+    ],
+    [
+     69.1496,
+     25.7241
+    ],
+    [
+     68.7927,
+     25.5814
+    ],
+    [
+     68.4367,
+     25.4378
+    ],
+    [
+     68.0815,
+     25.2934
+    ],
+    [
+     67.7271,
+     25.1481
+    ],
+    [
+     67.3736,
+     25.002
+    ],
+    [
+     67.021,
+     24.855
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "pk"
+  }
+ ],
+ "steps": [
+  {
+   "id": "plan",
+   "title": "The 3 June Plan",
+   "time": "June 1947",
+   "narrative": "The Cabinet Mission had failed in 1946. On the Muslim League's Direct Action Day, 16 August, returning Muslim celebrants attacked Hindus in Calcutta, and Hindus struck back the next day; by official accounts about 4,000 Hindus and Muslims died in three days. Violence spread to Bihar and Garhmukteshwar, where Hindus attacked Muslims, and to Noakhali and Rawalpindi, where Muslims attacked Hindus and Sikhs. On 3 June 1947 Lord Mountbatten announced that independence would come on 14 August and set out the plan: the Punjab and Bengal assemblies would vote on dividing their provinces, Sind, Baluchistan, the North-West Frontier Province and Sylhet would decide by vote or referendum, and a boundary commission would draw the lines. Indian political leaders had accepted the plan on 2 June.",
+   "date": {
+    "year": 1947,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     79.0,
+     27.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "British Raj",
+     "wikidata": "Q129286",
+     "role": "outgoing colonial state",
+     "show": true
+    },
+    {
+     "name": "Indian National Congress",
+     "wikidata": "Q10225",
+     "role": "accepted the plan"
+    },
+    {
+     "name": "All-India Muslim League",
+     "wikidata": "Q223898",
+     "role": "demanded Pakistan"
+    },
+    {
+     "name": "Lord Mountbatten",
+     "wikidata": "Q157068",
+     "role": "Viceroy; announced the plan"
+    },
+    {
+     "name": "Muhammad Ali Jinnah",
+     "wikidata": "Q160554",
+     "role": "Muslim League leader"
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "wikidata": "Q1047",
+     "role": "Congress leader"
+    },
+    {
+     "name": "Direct Action Day",
+     "wikidata": "Q2096814",
+     "role": "1946 violence in Calcutta"
+    }
+   ],
+   "features": {
+    "delhi": {
+     "active": true
+    },
+    "karachi": {
+     "active": true
+    },
+    "kolkata": {
+     "active": true
+    },
+    "dir-action": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "commissions",
+   "title": "The boundary commissions",
+   "time": "July 1947",
+   "narrative": "The Indian Independence Act, passed by the British Parliament on 18 July 1947, set out the arrangements for partition and ended British suzerainty over the princely states, which could accede to either dominion or stay outside both. For Punjab and Bengal, a boundary commission was formed in each, with two Muslim and two non-Muslim judges and Sir Cyril Radcliffe as common chairman. The judges divided two against two on the major questions, which left Radcliffe to decide. In Punjab the main disputed areas lay in the Bari and Bist doabs; in the Bari doab, Gurdaspur, Amritsar, Lahore and Montgomery districts were all disputed. Provisional governments for East and West Punjab were set up on a notional split by district majority.",
+   "date": {
+    "year": 1947,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     82.0,
+     27.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Indian Independence Act 1947",
+     "wikidata": "Q1661579",
+     "role": "legal basis"
+    },
+    {
+     "name": "Cyril Radcliffe",
+     "wikidata": "Q472691",
+     "role": "chairman of both commissions"
+    },
+    {
+     "name": "British Raj",
+     "wikidata": "Q129286",
+     "show": true
+    }
+   ],
+   "features": {
+    "punjab-div": {
+     "active": true
+    },
+    "bengal-div": {
+     "active": true
+    },
+    "lahore": {
+     "active": true
+    },
+    "amritsar": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "independence",
+   "title": "Two dominions",
+   "time": "14–15 August 1947",
+   "narrative": "Pakistan came into being on 14 August 1947, with Muhammad Ali Jinnah sworn in as Governor-General at Karachi. India followed on 15 August, with ceremonies in New Delhi and Jawaharlal Nehru as prime minister. Pakistan took two non-contiguous parts, East and West, with India lying between them. Mountbatten stayed in Delhi as India's first Governor-General until June 1948, and Gandhi remained in Bengal to work with refugees. The boundary award itself was not yet public, so many people in Punjab and Bengal did not know on which side of the line their districts would fall.",
+   "date": {
+    "year": 1947,
+    "month": 8,
+    "end": {
+     "year": 1947,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     79.0,
+     27.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Dominion of India",
+     "wikidata": "Q1775277",
+     "role": "independent 15 August",
+     "show": true
+    },
+    {
+     "name": "Dominion of Pakistan",
+     "wikidata": "Q2006542",
+     "role": "independent 14 August",
+     "show": true
+    },
+    {
+     "name": "Mohandas Karamchand Gandhi",
+     "wikidata": "Q1001",
+     "role": "in Bengal with refugees"
+    }
+   ],
+   "features": {
+    "punjab-div": {
+     "active": false
+    },
+    "bengal-div": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "award",
+   "title": "The Radcliffe Line",
+   "time": "August 1947",
+   "narrative": "The line was made public on 17 August, two days after independence. In Punjab the west went to Pakistan and the east to India. Gurdaspur, with a slender Muslim majority, was split along the Ravi: Shakargarh tehsil went to Pakistan and the three eastern tehsils to India. Pakistanis allege that Mountbatten manipulated that award, and Indian historians now accept that he probably influenced the Ferozepur award. In Bengal, Muslim-majority Murshidabad and Malda went to India, and Hindu-majority Khulna and the Buddhist-majority Chittagong Hill Tracts to Pakistan. Its publication was accompanied by even worse violence; Talbot and Singh call the partition massacres unprecedented in scale and brutality. The line is drawn here only as a coarse generalisation.",
+   "date": {
+    "year": 1947,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     82.0,
+     27.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Radcliffe Line",
+     "wikidata": "Q1419358",
+     "role": "the boundary",
+     "show": false
+    },
+    {
+     "name": "Dominion of India",
+     "wikidata": "Q1775277",
+     "show": true
+    },
+    {
+     "name": "Dominion of Pakistan",
+     "wikidata": "Q2006542",
+     "show": true
+    }
+   ],
+   "features": {
+    "line-punjab": {
+     "active": true,
+     "line": [
+      [
+       75.4,
+       32.38
+      ],
+      [
+       75.22,
+       32.15
+      ],
+      [
+       74.98,
+       32.02
+      ],
+      [
+       74.78,
+       31.8
+      ],
+      [
+       74.577,
+       31.59
+      ],
+      [
+       74.5635,
+       31.395
+      ],
+      [
+       74.55,
+       31.2
+      ],
+      [
+       74.5,
+       30.95
+      ],
+      [
+       74.3159,
+       30.7503
+      ],
+      [
+       74.1326,
+       30.5503
+      ],
+      [
+       73.95,
+       30.35
+      ],
+      [
+       73.88,
+       30.0
+      ]
+     ]
+    },
+    "line-bengal": {
+     "active": true,
+     "line": [
+      [
+       88.35,
+       26.45
+      ],
+      [
+       88.3668,
+       26.1333
+      ],
+      [
+       88.3834,
+       25.8167
+      ],
+      [
+       88.4,
+       25.5
+      ],
+      [
+       88.3331,
+       25.2667
+      ],
+      [
+       88.2664,
+       25.0334
+      ],
+      [
+       88.2,
+       24.8
+      ],
+      [
+       88.3004,
+       24.5334
+      ],
+      [
+       88.4004,
+       24.2667
+      ],
+      [
+       88.5,
+       24.0
+      ],
+      [
+       88.6172,
+       23.7001
+      ],
+      [
+       88.7339,
+       23.4001
+      ],
+      [
+       88.85,
+       23.1
+      ],
+      [
+       88.9001,
+       22.75
+      ],
+      [
+       88.95,
+       22.4
+      ],
+      [
+       89.0001,
+       22.15
+      ],
+      [
+       89.05,
+       21.9
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "punjab",
+   "title": "Flight across Punjab",
+   "time": "August–December 1947",
+   "narrative": "Massive violence struck both sides of the new border; in Punjab alone the exchange of populations was organised because of it. About 12 million people crossed the province: around 6.5 million Muslims into West Punjab and 4.7 million Hindus and Sikhs into East Punjab. Virtually no Muslim remained in East Punjab apart from Malerkotla and Nuh, and virtually no Hindu or Sikh in West Punjab apart from Rahim Yar Khan and Bahawalpur. Deaths are disputed: Mountbatten and his partisans claimed 200,000; Sir Francis Mudie, governor of West Punjab, estimated that 500,000 Muslims died trying to enter his province, and the British High Commissioner in Karachi gave 800,000 in all. Nehru wrote on 22 August that twice as many Muslims had been killed in East Punjab as Hindus and Sikhs in West Punjab.",
+   "positions": {
+    "hs-punjab": {
+     "at": [
+      74.877,
+      31.627
+     ]
+    },
+    "mus-punjab": {
+     "at": [
+      74.314,
+      31.566
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hs-punjab",
+     "type": "migrate",
+     "path": [
+      [
+       73.054,
+       33.592
+      ],
+      [
+       74.542,
+       32.494
+      ],
+      [
+       74.314,
+       31.566
+      ],
+      [
+       74.877,
+       31.627
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "mus-punjab",
+     "type": "migrate",
+     "path": [
+      [
+       76.77,
+       30.384
+      ],
+      [
+       75.85,
+       30.9
+      ],
+      [
+       74.877,
+       31.627
+      ],
+      [
+       74.314,
+       31.566
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      75.88,
+      30.75
+     ],
+     "text": "Malerkotla: Muslims remained",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1947,
+    "month": 8,
+    "end": {
+     "year": 1947,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     75.0,
+     31.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Dominion of India",
+     "wikidata": "Q1775277",
+     "show": true
+    },
+    {
+     "name": "Dominion of Pakistan",
+     "wikidata": "Q2006542",
+     "show": true
+    }
+   ],
+   "features": {
+    "lahore": {
+     "active": true
+    },
+    "amritsar": {
+     "active": true
+    },
+    "r-hs": {
+     "active": true,
+     "line": [
+      [
+       73.054,
+       33.592
+      ],
+      [
+       73.3546,
+       33.3738
+      ],
+      [
+       73.6537,
+       33.1549
+      ],
+      [
+       73.9512,
+       32.9353
+      ],
+      [
+       74.2474,
+       32.715
+      ],
+      [
+       74.542,
+       32.494
+      ],
+      [
+       74.4655,
+       32.1847
+      ],
+      [
+       74.3895,
+       31.8754
+      ],
+      [
+       74.314,
+       31.566
+      ],
+      [
+       74.5954,
+       31.5968
+      ],
+      [
+       74.877,
+       31.627
+      ]
+     ]
+    },
+    "r-mus": {
+     "active": true,
+     "line": [
+      [
+       76.77,
+       30.384
+      ],
+      [
+       76.4644,
+       30.5567
+      ],
+      [
+       76.1578,
+       30.7287
+      ],
+      [
+       75.85,
+       30.9
+      ],
+      [
+       75.6082,
+       31.0824
+      ],
+      [
+       75.3654,
+       31.2644
+      ],
+      [
+       75.1217,
+       31.4459
+      ],
+      [
+       74.877,
+       31.627
+      ],
+      [
+       74.5954,
+       31.5968
+      ],
+      [
+       74.314,
+       31.566
+      ]
+     ]
+    },
+    "punjab-aff": {
+     "active": true,
+     "state": "disrupted"
+    }
+   }
+  },
+  {
+   "id": "bengal",
+   "title": "Bengal: a slower movement",
+   "time": "August 1947 – 1948",
+   "narrative": "In Bengal, East Bengal went to Pakistan and West Bengal to India. Hindus in the districts awarded to Pakistan were attacked, and this persecution drove hundreds of thousands to India; Calcutta took in a mass of Hindu refugees, who occupied some homes left by Muslims departing for East Pakistan. Migration across Bengal at partition is estimated at 3.3 million: 2.6 million Hindus to India and 0.7 million Muslims to East Pakistan. The movement came in waves rather than at once: refugees from East Pakistan in India passed 6 million by 1973, and crude estimates give 1.5 million Muslims moving from West Bengal and Bihar to East Bengal in the two decades after partition.",
+   "positions": {
+    "hs-punjab": {
+     "state": "hidden"
+    },
+    "mus-punjab": {
+     "state": "hidden"
+    },
+    "hind-bengal": {
+     "at": [
+      88.364,
+      22.573
+     ]
+    },
+    "mus-bengal": {
+     "at": [
+      90.389,
+      23.764
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hind-bengal",
+     "type": "migrate",
+     "path": [
+      [
+       90.389,
+       23.764
+      ],
+      [
+       89.2,
+       23.17
+      ],
+      [
+       88.364,
+       22.573
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "mus-bengal",
+     "type": "migrate",
+     "path": [
+      [
+       88.364,
+       22.573
+      ],
+      [
+       89.2,
+       23.17
+      ],
+      [
+       90.389,
+       23.764
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1947,
+    "month": 8,
+    "end": {
+     "year": 1948,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     89.2,
+     23.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "West Bengal",
+     "wikidata": "Q1356",
+     "role": "Indian side",
+     "show": true
+    },
+    {
+     "name": "East Pakistan",
+     "wikidata": "Q842931",
+     "role": "Pakistani side",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-hs": {
+     "active": false
+    },
+    "r-mus": {
+     "active": false
+    },
+    "punjab-aff": {
+     "active": false
+    },
+    "kolkata": {
+     "active": true
+    },
+    "dhaka": {
+     "active": true
+    },
+    "khulna": {
+     "active": true
+    },
+    "r-bengal": {
+     "active": true,
+     "line": [
+      [
+       90.389,
+       23.764
+      ],
+      [
+       90.0907,
+       23.6163
+      ],
+      [
+       89.7932,
+       23.4681
+      ],
+      [
+       89.4962,
+       23.3193
+      ],
+      [
+       89.2,
+       23.17
+      ],
+      [
+       88.9205,
+       22.9715
+      ],
+      [
+       88.6419,
+       22.7725
+      ],
+      [
+       88.364,
+       22.573
+      ]
+     ]
+    },
+    "bengal-aff": {
+     "active": true,
+     "state": "disrupted"
+    }
+   }
+  },
+  {
+   "id": "delhi",
+   "title": "Delhi and its camps",
+   "time": "September 1947",
+   "narrative": "Hindu and Sikh refugees from West Punjab and the North-West Frontier Province poured into Delhi, and communal pogroms rocked the city. Nehru estimated 1,000 casualties, other sources twenty times as many, and Gyanendra Pandey's 2010 account gives 20,000 to 25,000 Muslim casualties. Tens of thousands of Muslims were driven to camps at Purana Qila, the Idgah and Nizamuddin; about 330,000 left for Pakistan and about 500,000 Hindus and Sikhs arrived, and the Muslim share of the city fell from 33.2 per cent in 1941 to 5.7 per cent in 1951. Hindu and Sikh refugees were housed in Kingsway Camp, which held more than 35,000 people at a time, and at Kurukshetra near Panipat.",
+   "positions": {
+    "hind-bengal": {
+     "state": "hidden"
+    },
+    "mus-bengal": {
+     "state": "hidden"
+    },
+    "hs-punjab": {
+     "at": [
+      77.22,
+      28.63
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hs-punjab",
+     "type": "migrate",
+     "path": [
+      [
+       74.877,
+       31.627
+      ],
+      [
+       75.85,
+       30.9
+      ],
+      [
+       76.77,
+       30.384
+      ],
+      [
+       76.848,
+       29.969
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "hs-punjab",
+     "type": "migrate",
+     "path": [
+      [
+       76.848,
+       29.969
+      ],
+      [
+       76.977,
+       29.391
+      ],
+      [
+       77.22,
+       28.63
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1947,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     76.8,
+     29.3
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Dominion of India",
+     "wikidata": "Q1775277",
+     "show": true
+    },
+    {
+     "name": "Delhi",
+     "wikidata": "Q1353",
+     "role": "capital of India"
+    }
+   ],
+   "features": {
+    "r-bengal": {
+     "active": false
+    },
+    "bengal-aff": {
+     "active": false
+    },
+    "delhi": {
+     "active": true
+    },
+    "panipat": {
+     "active": true
+    },
+    "kingsway": {
+     "active": true
+    },
+    "kurukshetra": {
+     "active": true
+    },
+    "r-delhi": {
+     "active": true,
+     "line": [
+      [
+       74.877,
+       31.627
+      ],
+      [
+       75.1959,
+       31.4218
+      ],
+      [
+       75.5135,
+       31.2157
+      ],
+      [
+       75.8297,
+       31.009
+      ],
+      [
+       76.1445,
+       30.8014
+      ],
+      [
+       76.4579,
+       30.5931
+      ],
+      [
+       76.77,
+       30.384
+      ],
+      [
+       76.8091,
+       30.1765
+      ],
+      [
+       76.848,
+       29.969
+      ],
+      [
+       76.9127,
+       29.68
+      ],
+      [
+       76.977,
+       29.391
+      ],
+      [
+       77.0584,
+       29.1374
+      ],
+      [
+       77.1394,
+       28.8837
+      ],
+      [
+       77.22,
+       28.63
+      ]
+     ]
+    },
+    "delhi-aff": {
+     "active": true,
+     "state": "disrupted"
+    }
+   }
+  },
+  {
+   "id": "jammu",
+   "title": "Jammu, Rajouri and Mirpur",
+   "time": "September–November 1947",
+   "narrative": "In the princely state of Jammu and Kashmir, whose ruler had chosen independence, a large number of Muslims in the Jammu region were killed from September to November 1947 and others driven to West Punjab, partly in response to stories of Muslim atrocities brought by Hindu and Sikh refugees. The killings were carried out by extremist Hindus and Sikhs, aided by the state's forces under the Maharaja, Hari Singh, who observers say aimed to change the region's demographics. From November, Hindus and Sikhs, many of them refugees from West Punjab, were massacred in Rajouri and Mirpur by Pashtun tribal militias and Pakistani soldiers, and women there were raped and sexually assaulted.",
+   "date": {
+    "year": 1947,
+    "month": 9,
+    "end": {
+     "year": 1947,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     74.4,
+     32.9
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Jammu and Kashmir",
+     "wikidata": "Q2571484",
+     "role": "princely state",
+     "show": true
+    }
+   ],
+   "features": {
+    "delhi-aff": {
+     "active": false
+    },
+    "r-delhi": {
+     "active": false
+    },
+    "kurukshetra": {
+     "active": false
+    },
+    "panipat": {
+     "active": false
+    },
+    "kingsway": {
+     "active": false
+    },
+    "delhi": {
+     "active": false
+    },
+    "jammu": {
+     "active": true
+    },
+    "rajouri": {
+     "active": true
+    },
+    "mirpur": {
+     "active": true
+    },
+    "jammu-aff": {
+     "active": true,
+     "state": "disrupted"
+    },
+    "sialkot": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sindh",
+   "title": "Sindh: a later exodus",
+   "time": "December 1947 – 1948",
+   "narrative": "Sindh saw no mass violence like Punjab and Bengal, and at first only some Hindus left; Hindus formed most of the population of Hyderabad, Karachi, Shikarpur and Sukkur. From late 1947 Muslim refugees from India crowded into camps. In December violence at Ajmer, mostly against Muslims, sent many across the Thar Desert to Sindh and sparked anti-Hindu riots in Hyderabad. Anti-Hindu riots in Karachi on 6 January 1948, with an estimated 1,100 casualties, helped trigger a large exodus: 1.2 to 1.4 million Hindus went to India, mainly by ship or train, settling chiefly in Gujarat, Maharashtra and Rajasthan. Many Muslims from Delhi and the United Provinces went to Karachi. The sea and rail routes are reconstructions.",
+   "positions": {
+    "hind-sindh": {
+     "at": [
+      72.87,
+      19.055
+     ]
+    },
+    "mus-delhi": {
+     "at": [
+      67.021,
+      24.855
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hind-sindh",
+     "type": "sail",
+     "path": [
+      [
+       67.021,
+       24.855
+      ],
+      [
+       66.8,
+       24.2
+      ],
+      [
+       68.6,
+       22.1
+      ],
+      [
+       69.2,
+       21.4
+      ],
+      [
+       70.2,
+       20.5
+      ],
+      [
+       71.2,
+       20.2
+      ],
+      [
+       72.4,
+       19.6
+      ],
+      [
+       72.87,
+       19.055
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "mus-delhi",
+     "type": "migrate",
+     "path": [
+      [
+       77.22,
+       28.63
+      ],
+      [
+       74.639,
+       26.469
+      ],
+      [
+       73.02,
+       26.29
+      ],
+      [
+       68.361,
+       25.408
+      ],
+      [
+       67.021,
+       24.855
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1947,
+    "month": 12,
+    "end": {
+     "year": 1948,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     71.0,
+     24.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Sindh",
+     "wikidata": "Q37211",
+     "role": "province of Pakistan",
+     "show": true
+    },
+    {
+     "name": "Karachi",
+     "wikidata": "Q8660",
+     "role": "main port of departure and arrival"
+    }
+   ],
+   "features": {
+    "jammu-aff": {
+     "active": false
+    },
+    "jammu": {
+     "active": false
+    },
+    "rajouri": {
+     "active": false
+    },
+    "mirpur": {
+     "active": false
+    },
+    "sialkot": {
+     "active": false
+    },
+    "karachi": {
+     "active": true
+    },
+    "mumbai": {
+     "active": true
+    },
+    "hyderabad": {
+     "active": true
+    },
+    "ajmer": {
+     "active": true
+    },
+    "sindh-aff": {
+     "active": true,
+     "state": "disrupted"
+    },
+    "r-sea": {
+     "active": true,
+     "line": [
+      [
+       67.021,
+       24.855
+      ],
+      [
+       66.8,
+       24.2
+      ],
+      [
+       67.4063,
+       23.5023
+      ],
+      [
+       68.0062,
+       22.8023
+      ],
+      [
+       68.6,
+       22.1
+      ],
+      [
+       69.2,
+       21.4
+      ],
+      [
+       69.7015,
+       20.9507
+      ],
+      [
+       70.2,
+       20.5
+      ],
+      [
+       70.7005,
+       20.3507
+      ],
+      [
+       71.2,
+       20.2
+      ],
+      [
+       71.8011,
+       19.901
+      ],
+      [
+       72.4,
+       19.6
+      ],
+      [
+       72.87,
+       19.055
+      ]
+     ]
+    },
+    "r-mus-delhi": {
+     "active": true,
+     "line": [
+      [
+       77.22,
+       28.63
+      ],
+      [
+       76.9281,
+       28.3923
+      ],
+      [
+       76.6376,
+       28.1539
+      ],
+      [
+       76.3483,
+       27.915
+      ],
+      [
+       76.0603,
+       27.6755
+      ],
+      [
+       75.7736,
+       27.4353
+      ],
+      [
+       75.4881,
+       27.1946
+      ],
+      [
+       75.2039,
+       26.9533
+      ],
+      [
+       74.9208,
+       26.7114
+      ],
+      [
+       74.639,
+       26.469
+      ],
+      [
+       74.3148,
+       26.4347
+      ],
+      [
+       73.9908,
+       26.3996
+      ],
+      [
+       73.667,
+       26.3638
+      ],
+      [
+       73.3434,
+       26.3273
+      ],
+      [
+       73.02,
+       26.29
+      ],
+      [
+       72.6291,
+       26.2222
+      ],
+      [
+       72.2387,
+       26.1534
+      ],
+      [
+       71.8488,
+       26.0835
+      ],
+      [
+       71.4593,
+       26.0126
+      ],
+      [
+       71.0703,
+       25.9406
+      ],
+      [
+       70.6818,
+       25.8676
+      ],
+      [
+       70.2938,
+       25.7935
+      ],
+      [
+       69.9062,
+       25.7185
+      ],
+      [
+       69.5192,
+       25.6424
+      ],
+      [
+       69.1326,
+       25.5653
+      ],
+      [
+       68.7466,
+       25.4871
+      ],
+      [
+       68.361,
+       25.408
+      ],
+      [
+       68.0249,
+       25.2709
+      ],
+      [
+       67.6895,
+       25.133
+      ],
+      [
+       67.3549,
+       24.9944
+      ],
+      [
+       67.021,
+       24.855
+      ]
+     ]
+    },
+    "delhi": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "resettle",
+   "title": "Camps and resettlement",
+   "time": "1948 – 1951",
+   "narrative": "The 1951 censuses are the main count: Pakistan identified 7,226,600 displaced people and India 7,295,870. Of Muslim refugees in Pakistan, 80.1 per cent came from East Punjab and neighbouring Rajputana states, and West Punjab took 73.1 per cent of all arrivals. In India, refugees were 2 per cent of the population; Delhi's population grew from 917,939 in 1941 to 1,744,072 in 1951, and camps became colonies such as Lajpat Nagar, Rajinder Nagar and Punjabi Bagh. Bengali refugees went to West Bengal, Assam, Tripura and beyond, and Sindhi Hindus to Gujarat, Maharashtra and Rajasthan. The article cites about 14.5 million crossing in all, and a Punjab-wide figure of 2.3 to 3.2 million missing in one study.",
+   "positions": {
+    "hind-sindh": {
+     "state": "hidden"
+    },
+    "mus-delhi": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1948,
+    "month": 1,
+    "end": {
+     "year": 1951,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     78.0,
+     26.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Dominion of India",
+     "wikidata": "Q1775277",
+     "show": true
+    },
+    {
+     "name": "Dominion of Pakistan",
+     "wikidata": "Q2006542",
+     "show": true
+    },
+    {
+     "name": "Delhi",
+     "wikidata": "Q1353",
+     "role": "largest single-city intake"
+    }
+   ],
+   "features": {
+    "r-sea": {
+     "active": false
+    },
+    "r-mus-delhi": {
+     "active": false
+    },
+    "sindh-aff": {
+     "active": false
+    },
+    "hyderabad": {
+     "active": false
+    },
+    "ajmer": {
+     "active": false
+    },
+    "delhi": {
+     "active": true
+    },
+    "karachi": {
+     "active": true
+    },
+    "lahore": {
+     "active": true
+    },
+    "kolkata": {
+     "active": true
+    },
+    "settle-in": {
+     "active": true
+    },
+    "settle-pk": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "women",
+   "title": "Missing people and recovered women",
+   "time": "1949 – 1954",
+   "narrative": "Both governments promised to recover women abducted and raped during the riots. The Indian government claimed 33,000 Hindu and Sikh women had been abducted and the Pakistani government claimed 50,000 Muslim women. Legal claims by 1949 listed about 12,000 women recovered in India and 6,000 in Pakistan; by 1954 the counts were 20,728 Muslim women recovered from India and 9,032 Hindu and Sikh women from Pakistan. Most Hindu and Sikh women refused to go back to India, fearing their families would not accept them, a fear Muslim women shared. Separately, a study of the 1931 and 1951 censuses estimates 2.2 million people missing along the Punjab border, and another, adding the 1941 census, 2.3 to 3.2 million. These are estimates from gaps in census counts, not recorded deaths.",
+   "date": {
+    "year": 1949,
+    "month": 1,
+    "end": {
+     "year": 1954,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     75.5,
+     30.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Dominion of India",
+     "wikidata": "Q1775277",
+     "show": true
+    },
+    {
+     "name": "Dominion of Pakistan",
+     "wikidata": "Q2006542",
+     "show": true
+    }
+   ],
+   "features": {
+    "settle-in": {
+     "active": false
+    },
+    "settle-pk": {
+     "active": false
+    },
+    "kolkata": {
+     "active": false
+    },
+    "karachi": {
+     "active": false
+    },
+    "delhi": {
+     "active": false
+    },
+    "lahore": {
+     "active": true
+    },
+    "amritsar": {
+     "active": true
+    },
+    "punjab-aff": {
+     "active": true,
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "after",
+   "title": "Continuing movement to 2000",
+   "time": "1950s – 1998",
+   "narrative": "Migration did not end in 1948. Because of persecution of Muslims in India, many Muslim families kept moving to Pakistan through the 1950s and early 1960s; a 1959 International Labour Organization report counted 650,000 relocating to West Pakistan in 1951 to 1956, a figure Visaria (1969) doubted, and later migrants went to Karachi up to the 1990s. East Pakistan became independent Bangladesh in 1971. Pakistan's 1998 census recorded about 2.3 million Hindus in Sindh, and because of religious persecution in Pakistan Hindus kept moving to India: India gave citizenship to 55,000 Pakistani Hindus in 1978, and about 70,000 Hindus migrated after attacks that followed the demolition of the Babri Masjid. These later flows are totals, not mapped routes.",
+   "date": {
+    "year": 1951,
+    "month": 1,
+    "end": {
+     "year": 1998,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     78.0,
+     25.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Bangladesh",
+     "wikidata": "Q902",
+     "role": "independent 1971",
+     "show": true
+    },
+    {
+     "name": "Dominion of Pakistan",
+     "wikidata": "Q2006542",
+     "show": true
+    },
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "role": "republic",
+     "show": true
+    }
+   ],
+   "features": {
+    "lahore": {
+     "active": false
+    },
+    "amritsar": {
+     "active": false
+    },
+    "punjab-aff": {
+     "active": false
+    },
+    "karachi": {
+     "active": true
+    },
+    "delhi": {
+     "active": true
+    },
+    "dhaka": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

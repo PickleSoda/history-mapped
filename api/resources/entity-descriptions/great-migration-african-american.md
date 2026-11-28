@@ -1,0 +1,13 @@
+---
+wikidata: Q1506365
+name: Great Migration
+---
+The Great Migration was the movement of about six million Black Americans out of the rural South to cities of the Northeast, Midwest and West between 1910 and 1970. Until 1910 more than nine in ten Black Americans lived in the South, and they were the majority in Louisiana, South Carolina and Mississippi for decades. By the end of the movement a little under half lived in the North and West.
+
+The reasons for leaving were many. Segregation and Jim Crow law, convict leasing, lynching, exclusion from political power and the sharecropping system closed off life in the South, and cotton farming suffered from boll weevil and flood. The pull came from labour shortages in Northern steel mills, railroads, packing plants and car factories, which grew acute when the First World War cut European immigration sharply. The Chicago Defender urged readers north, printing job listings and train schedules and naming 15 May 1917 a Great Northern Drive.
+
+Historians speak of two waves. The first, to about 1940, took Black Southerners above all to New York, Chicago, Philadelphia, St. Louis, Detroit, Kansas City, Pittsburgh and Indianapolis. Particular states fed particular cities: almost half of Mississippi's first-wave migrants went to Chicago, while Virginians tended to go to Philadelphia. By 1930 some 1.3 million former Southerners lived elsewhere. The Depression slowed the flow, but the mechanisation of farming was ending sharecropping, and war industry and postwar prosperity revived the movement. About 1.4 million left in the 1940s, 1.1 million in the 1950s and a further 2.4 million in the 1960s and early 1970s. The second wave added western cities such as Los Angeles, San Francisco, Oakland, Phoenix, Denver and Seattle, with Texas and Louisiana sending many people to California.
+
+The newcomers met hostility. The East St. Louis riot of 1917 killed between 40 and 200 Black residents, and the Red Summer of 1919 brought riots to Chicago, Washington, Omaha, Knoxville and Elaine, Arkansas; in Chicago 38 people died. Exclusionary housing policy kept many Black families out of the suburbs. Yet the migrants also built influential communities, and the Harlem Renaissance is counted among the cultural results.
+
+The movement faded in the late 1970s as deindustrialisation emptied the northern industrial belt. Its exact boundaries are debated: the start is often placed at 1910 or 1916, and sources differ on the effect of individual causes. The map story reconstructs the migration lines, since the sources give pairings of origin and destination rather than paths.

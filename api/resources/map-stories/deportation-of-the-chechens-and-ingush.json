@@ -1,0 +1,2990 @@
+{
+ "schema": 3,
+ "slug": "deportation-of-the-chechens-and-ingush",
+ "kind": "migration",
+ "entity": {
+  "name": "Deportation of the Chechens and Ingush",
+  "wikidata": "Q654363"
+ },
+ "title": "Operation Lentil: the deportation of the Chechens and Ingush, 1944",
+ "date_label": "1944–1991",
+ "year": 1944,
+ "period": {
+  "start": {
+   "year": 1944,
+   "month": 2
+  },
+  "end": {
+   "year": 1991,
+   "month": 4
+  }
+ },
+ "camera": {
+  "center": [
+   55.0,
+   46.0
+  ],
+  "zoom": 3.0
+ },
+ "intro": "On 23 February 1944, during the Second World War, the Soviet government began deporting the whole Chechen and Ingush population of the North Caucasus to Central Asia. The order came from NKVD chief Lavrentiy Beria with Stalin's approval, and the operation, code-named Lentil, was prepared from at least October 1943. The article records 478,479 people carried on 180 special trains, mostly to the Kazakh and Kirghiz republics, and the Checheno-Ingush ASSR was dissolved. The Soviet government accused the two peoples of collaborating with Germany, a charge never proven in a Soviet court; officially the repression answered \"armed resistance to Soviet power\". The story follows the round-up, the rail journey, the years of special settlement, the return after 1956 and the 1991 rehabilitation law.",
+ "outcome": "About 478,000 to 496,000 people were deported and at least a quarter died: most archival and scholarly counts give 100,000 to 150,000 deaths; Chechen sources claim 400,000. Return began after 1956; the republic was restored in 1958 within altered borders.",
+ "uncertainty": "The rail routes, the Kazakh and Kyrgyz settlement areas, the approximate extent of the republic, the lowland round-up zone, Grozny Oblast and the return routes are reconstructed; the article names only the origin, the roughly month-long transit and the receiving republics. Death figures differ: NKVD archives and scholars such as Pohl and Ediev give roughly 100,000 to 150,000 deaths, Dunlop's 200,000 includes lost births, and Chechen historians claim 400,000 from a higher estimate of deportees. The Khaibakh massacre was affirmed by a 1990 commission but is doubted by Pavel Polyan, who questions the Gveshiani telegram, and denied by Russia's Ministry of Culture. Historians such as Moshe Gammer, Ben Fowkes and Tony Wood reject the charge of collaboration with Germany, which was never proven in a Soviet court.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Deportation route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Area of the Chechens and Ingush",
+   "style": "fill"
+  },
+  {
+   "swatch": "#475569",
+   "label": "Soviet operation",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Deportation of the Chechens and Ingush — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deportation_of_the_Chechens_and_Ingush",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "s",
+   "name": "Soviet state (NKVD)",
+   "color": "#475569",
+   "polity": {
+    "name": "Soviet Union",
+    "wikidata": "Q15180"
+   }
+  },
+  {
+   "id": "v",
+   "name": "Chechens and Ingush",
+   "color": "#1d4ed8"
+  }
+ ],
+ "units": [
+  {
+   "id": "nkvd",
+   "side": "s",
+   "kind": "army",
+   "label": "NKVD troops"
+  },
+  {
+   "id": "home",
+   "side": "v",
+   "kind": "group",
+   "label": "Chechen and Ingush population"
+  },
+  {
+   "id": "trainkz",
+   "side": "v",
+   "kind": "group",
+   "label": "Trains to the Kazakh SSR"
+  },
+  {
+   "id": "trainkg",
+   "side": "v",
+   "kind": "group",
+   "label": "Trains to the Kirghiz SSR"
+  },
+  {
+   "id": "returnees",
+   "side": "v",
+   "kind": "group",
+   "label": "Returnees"
+  }
+ ],
+ "features": [
+  {
+   "id": "grozny",
+   "kind": "city",
+   "label": "Grozny",
+   "at": [
+    45.693,
+    43.32
+   ],
+   "active": false,
+   "entity": {
+    "name": "Grozny"
+   }
+  },
+  {
+   "id": "nazran",
+   "kind": "town",
+   "label": "Nazran",
+   "at": [
+    44.754,
+    43.232
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nazran"
+   }
+  },
+  {
+   "id": "mozdok",
+   "kind": "town",
+   "label": "Mozdok",
+   "at": [
+    44.654,
+    43.736
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mozdok"
+   }
+  },
+  {
+   "id": "kizlyar",
+   "kind": "town",
+   "label": "Kizlyar",
+   "at": [
+    46.714,
+    43.855
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kizlyar"
+   }
+  },
+  {
+   "id": "astrakhan",
+   "kind": "city",
+   "label": "Astrakhan",
+   "at": [
+    48.033,
+    46.35
+   ],
+   "active": false,
+   "entity": {
+    "name": "Astrakhan"
+   }
+  },
+  {
+   "id": "aralsk",
+   "kind": "town",
+   "label": "Aralsk",
+   "at": [
+    61.661,
+    46.798
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aralsk"
+   }
+  },
+  {
+   "id": "karaganda",
+   "kind": "city",
+   "label": "Karaganda",
+   "at": [
+    73.106,
+    49.842
+   ],
+   "active": false,
+   "entity": {
+    "name": "Karaganda"
+   }
+  },
+  {
+   "id": "bishkek",
+   "kind": "city",
+   "label": "Frunze (Bishkek)",
+   "at": [
+    74.604,
+    42.869
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bishkek"
+   }
+  },
+  {
+   "id": "khaibakh",
+   "kind": "site",
+   "label": "Khaibakh, 27 February 1944",
+   "at": [
+    45.35,
+    42.883
+   ],
+   "entity": {
+    "name": "Khaibakh massacre",
+    "wikidata": "Q776377"
+   },
+   "active": false
+  },
+  {
+   "id": "rail1",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Special trains from Grozny to Aralsk (reconstructed)",
+   "line": [
+    [
+     45.693,
+     43.32
+    ],
+    [
+     46.096,
+     43.349
+    ],
+    [
+     46.4037,
+     43.6024
+    ],
+    [
+     46.714,
+     43.855
+    ],
+    [
+     46.8832,
+     44.1166
+    ],
+    [
+     47.0539,
+     44.378
+    ],
+    [
+     47.2262,
+     44.6391
+    ],
+    [
+     47.4,
+     44.9
+    ],
+    [
+     47.524,
+     45.1903
+    ],
+    [
+     47.6493,
+     45.4804
+    ],
+    [
+     47.7759,
+     45.7704
+    ],
+    [
+     47.9038,
+     46.0603
+    ],
+    [
+     48.033,
+     46.35
+    ],
+    [
+     48.523,
+     46.4157
+    ],
+    [
+     49.0142,
+     46.4792
+    ],
+    [
+     49.5066,
+     46.5407
+    ],
+    [
+     50.0,
+     46.6
+    ],
+    [
+     50.4751,
+     46.7297
+    ],
+    [
+     50.9525,
+     46.8575
+    ],
+    [
+     51.4321,
+     46.9833
+    ],
+    [
+     51.914,
+     47.107
+    ],
+    [
+     52.4204,
+     47.1765
+    ],
+    [
+     52.9282,
+     47.2438
+    ],
+    [
+     53.4372,
+     47.3089
+    ],
+    [
+     53.9475,
+     47.3717
+    ],
+    [
+     54.4589,
+     47.4322
+    ],
+    [
+     54.9715,
+     47.4904
+    ],
+    [
+     55.4852,
+     47.5464
+    ],
+    [
+     56.0,
+     47.6
+    ],
+    [
+     56.5214,
+     47.5387
+    ],
+    [
+     57.0416,
+     47.4751
+    ],
+    [
+     57.5605,
+     47.4091
+    ],
+    [
+     58.0781,
+     47.3407
+    ],
+    [
+     58.5943,
+     47.2701
+    ],
+    [
+     59.1091,
+     47.1971
+    ],
+    [
+     59.6225,
+     47.1218
+    ],
+    [
+     60.1344,
+     47.0443
+    ],
+    [
+     60.6448,
+     46.9644
+    ],
+    [
+     61.1537,
+     46.8823
+    ],
+    [
+     61.661,
+     46.798
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "railkz",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Branch to the Kazakh steppe (reconstructed)",
+   "line": [
+    [
+     61.661,
+     46.798
+    ],
+    [
+     62.1465,
+     46.8259
+    ],
+    [
+     62.6325,
+     46.8518
+    ],
+    [
+     63.119,
+     46.8756
+    ],
+    [
+     63.6058,
+     46.8974
+    ],
+    [
+     64.093,
+     46.9171
+    ],
+    [
+     64.5806,
+     46.9347
+    ],
+    [
+     65.0685,
+     46.9503
+    ],
+    [
+     65.5566,
+     46.9638
+    ],
+    [
+     66.045,
+     46.9752
+    ],
+    [
+     66.5336,
+     46.9845
+    ],
+    [
+     67.0223,
+     46.9917
+    ],
+    [
+     67.5111,
+     46.9969
+    ],
+    [
+     68.0,
+     47.0
+    ],
+    [
+     68.3729,
+     47.2264
+    ],
+    [
+     68.7489,
+     47.4516
+    ],
+    [
+     69.1282,
+     47.6755
+    ],
+    [
+     69.5107,
+     47.8982
+    ],
+    [
+     69.8966,
+     48.1196
+    ],
+    [
+     70.2857,
+     48.3397
+    ],
+    [
+     70.6783,
+     48.5584
+    ],
+    [
+     71.0742,
+     48.7759
+    ],
+    [
+     71.4735,
+     48.9919
+    ],
+    [
+     71.8764,
+     49.2066
+    ],
+    [
+     72.2827,
+     49.4198
+    ],
+    [
+     72.6926,
+     49.6316
+    ],
+    [
+     73.106,
+     49.842
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "railkg",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Branch to Frunze (reconstructed)",
+   "line": [
+    [
+     61.661,
+     46.798
+    ],
+    [
+     62.0576,
+     46.6084
+    ],
+    [
+     62.4514,
+     46.4174
+    ],
+    [
+     62.8424,
+     46.2252
+    ],
+    [
+     63.2307,
+     46.0315
+    ],
+    [
+     63.6163,
+     45.8366
+    ],
+    [
+     63.9991,
+     45.6404
+    ],
+    [
+     64.3793,
+     45.4429
+    ],
+    [
+     64.7568,
+     45.2442
+    ],
+    [
+     65.1317,
+     45.0442
+    ],
+    [
+     65.504,
+     44.843
+    ],
+    [
+     65.9688,
+     44.7044
+    ],
+    [
+     66.4313,
+     44.5639
+    ],
+    [
+     66.8916,
+     44.4216
+    ],
+    [
+     67.3496,
+     44.2774
+    ],
+    [
+     67.8054,
+     44.1314
+    ],
+    [
+     68.2589,
+     43.9836
+    ],
+    [
+     68.7102,
+     43.834
+    ],
+    [
+     69.1592,
+     43.6826
+    ],
+    [
+     69.6059,
+     43.5295
+    ],
+    [
+     70.0503,
+     43.3747
+    ],
+    [
+     70.4925,
+     43.2182
+    ],
+    [
+     70.9324,
+     43.0599
+    ],
+    [
+     71.37,
+     42.9
+    ],
+    [
+     71.8321,
+     42.9011
+    ],
+    [
+     72.2943,
+     42.9004
+    ],
+    [
+     72.7564,
+     42.8979
+    ],
+    [
+     73.2184,
+     42.8934
+    ],
+    [
+     73.6804,
+     42.8871
+    ],
+    [
+     74.1423,
+     42.879
+    ],
+    [
+     74.604,
+     42.869
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "railback",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Return routes 1956-59 (reconstructed)",
+   "line": [
+    [
+     48.033,
+     46.35
+    ],
+    [
+     48.523,
+     46.4157
+    ],
+    [
+     49.0142,
+     46.4792
+    ],
+    [
+     49.5066,
+     46.5407
+    ],
+    [
+     50.0,
+     46.6
+    ],
+    [
+     50.4751,
+     46.7297
+    ],
+    [
+     50.9525,
+     46.8575
+    ],
+    [
+     51.4321,
+     46.9833
+    ],
+    [
+     51.914,
+     47.107
+    ],
+    [
+     52.4204,
+     47.1765
+    ],
+    [
+     52.9282,
+     47.2438
+    ],
+    [
+     53.4372,
+     47.3089
+    ],
+    [
+     53.9475,
+     47.3717
+    ],
+    [
+     54.4589,
+     47.4322
+    ],
+    [
+     54.9715,
+     47.4904
+    ],
+    [
+     55.4852,
+     47.5464
+    ],
+    [
+     56.0,
+     47.6
+    ],
+    [
+     56.5214,
+     47.5387
+    ],
+    [
+     57.0416,
+     47.4751
+    ],
+    [
+     57.5605,
+     47.4091
+    ],
+    [
+     58.0781,
+     47.3407
+    ],
+    [
+     58.5943,
+     47.2701
+    ],
+    [
+     59.1091,
+     47.1971
+    ],
+    [
+     59.6225,
+     47.1218
+    ],
+    [
+     60.1344,
+     47.0443
+    ],
+    [
+     60.6448,
+     46.9644
+    ],
+    [
+     61.1537,
+     46.8823
+    ],
+    [
+     61.661,
+     46.798
+    ],
+    [
+     61.1551,
+     46.7627
+    ],
+    [
+     60.6499,
+     46.7252
+    ],
+    [
+     60.1454,
+     46.6855
+    ],
+    [
+     59.6417,
+     46.6435
+    ],
+    [
+     59.1388,
+     46.5993
+    ],
+    [
+     58.6367,
+     46.553
+    ],
+    [
+     58.1355,
+     46.5044
+    ],
+    [
+     57.6353,
+     46.4537
+    ],
+    [
+     57.1359,
+     46.4008
+    ],
+    [
+     56.6376,
+     46.3457
+    ],
+    [
+     56.1403,
+     46.2885
+    ],
+    [
+     55.644,
+     46.2291
+    ],
+    [
+     55.1488,
+     46.1675
+    ],
+    [
+     54.6548,
+     46.1039
+    ],
+    [
+     54.1619,
+     46.0381
+    ],
+    [
+     53.6702,
+     45.9702
+    ],
+    [
+     53.1797,
+     45.9002
+    ],
+    [
+     52.6905,
+     45.8281
+    ],
+    [
+     52.2026,
+     45.7539
+    ],
+    [
+     51.716,
+     45.6776
+    ],
+    [
+     51.2307,
+     45.5993
+    ],
+    [
+     50.7468,
+     45.5189
+    ],
+    [
+     50.2643,
+     45.4365
+    ],
+    [
+     49.7832,
+     45.3521
+    ],
+    [
+     49.3035,
+     45.2657
+    ],
+    [
+     48.8254,
+     45.1772
+    ],
+    [
+     48.3487,
+     45.0868
+    ],
+    [
+     47.8736,
+     44.9944
+    ],
+    [
+     47.4,
+     44.9
+    ],
+    [
+     47.524,
+     45.1903
+    ],
+    [
+     47.6493,
+     45.4804
+    ],
+    [
+     47.7759,
+     45.7704
+    ],
+    [
+     47.9038,
+     46.0603
+    ],
+    [
+     48.033,
+     46.35
+    ],
+    [
+     47.83,
+     46.0514
+    ],
+    [
+     47.6291,
+     45.7525
+    ],
+    [
+     47.4304,
+     45.4532
+    ],
+    [
+     47.2338,
+     45.1536
+    ],
+    [
+     47.0393,
+     44.8536
+    ],
+    [
+     46.8467,
+     44.5533
+    ],
+    [
+     46.6562,
+     44.2527
+    ],
+    [
+     46.4676,
+     43.9518
+    ],
+    [
+     46.2808,
+     43.6505
+    ],
+    [
+     46.096,
+     43.349
+    ],
+    [
+     46.4037,
+     43.6024
+    ],
+    [
+     46.714,
+     43.855
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "republic",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Checheno-Ingush ASSR (approximate extent)",
+   "area": [
+    [
+     45.566,
+     42.7235
+    ],
+    [
+     45.3977,
+     42.6609
+    ],
+    [
+     45.2114,
+     42.6825
+    ],
+    [
+     44.5205,
+     43.0853
+    ],
+    [
+     44.4487,
+     43.1997
+    ],
+    [
+     44.3462,
+     43.7034
+    ],
+    [
+     44.409,
+     43.8749
+    ],
+    [
+     44.6252,
+     43.9599
+    ],
+    [
+     46.6929,
+     44.0793
+    ],
+    [
+     46.8756,
+     44.0474
+    ],
+    [
+     47.0189,
+     43.9023
+    ],
+    [
+     46.9708,
+     43.7278
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "lowland",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Lowland round-up zone (approximate)",
+   "area": [
+    [
+     44.7883,
+     43.0357
+    ],
+    [
+     44.59,
+     43.0744
+    ],
+    [
+     44.4853,
+     43.2036
+    ],
+    [
+     44.3807,
+     43.748
+    ],
+    [
+     44.4407,
+     43.8603
+    ],
+    [
+     44.5801,
+     43.9265
+    ],
+    [
+     44.7471,
+     43.9221
+    ],
+    [
+     46.193,
+     43.5339
+    ],
+    [
+     46.2808,
+     43.4944
+    ],
+    [
+     46.3595,
+     43.3986
+    ],
+    [
+     46.3335,
+     43.2527
+    ],
+    [
+     46.1766,
+     43.1601
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "groblast",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Grozny Oblast, 1944 (approximate)",
+   "area": [
+    [
+     45.5919,
+     42.7044
+    ],
+    [
+     45.3409,
+     42.6313
+    ],
+    [
+     45.0956,
+     42.714
+    ],
+    [
+     44.3257,
+     43.652
+    ],
+    [
+     44.3175,
+     43.802
+    ],
+    [
+     44.3804,
+     43.8923
+    ],
+    [
+     44.6217,
+     43.9867
+    ],
+    [
+     46.6904,
+     44.1062
+    ],
+    [
+     46.8951,
+     44.0704
+    ],
+    [
+     47.0556,
+     43.9079
+    ],
+    [
+     47.0015,
+     43.7124
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "kazzone",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Settlement zone, Kazakh SSR (illustrative)",
+   "area": [
+    [
+     77.7712,
+     52.4791
+    ],
+    [
+     77.6231,
+     43.0203
+    ],
+    [
+     77.3314,
+     42.7758
+    ],
+    [
+     76.7549,
+     42.7154
+    ],
+    [
+     65.4131,
+     44.3078
+    ],
+    [
+     64.9189,
+     44.4995
+    ],
+    [
+     64.7804,
+     44.6787
+    ],
+    [
+     64.7693,
+     44.9833
+    ],
+    [
+     68.5206,
+     53.4499
+    ],
+    [
+     68.8317,
+     53.7144
+    ],
+    [
+     69.529,
+     53.8172
+    ],
+    [
+     77.1808,
+     52.8062
+    ],
+    [
+     77.5998,
+     52.65
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  },
+  {
+   "id": "kyrzone",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Settlement zone, Kirghiz SSR (illustrative)",
+   "area": [
+    [
+     76.8242,
+     43.6769
+    ],
+    [
+     77.1833,
+     43.6513
+    ],
+    [
+     77.5176,
+     43.407
+    ],
+    [
+     77.5148,
+     43.0629
+    ],
+    [
+     77.1811,
+     42.8205
+    ],
+    [
+     74.6215,
+     42.4195
+    ],
+    [
+     74.28,
+     42.4876
+    ],
+    [
+     74.0458,
+     42.6837
+    ],
+    [
+     74.0292,
+     43.0276
+    ],
+    [
+     74.3513,
+     43.279
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "v"
+  }
+ ],
+ "steps": [
+  {
+   "id": "republic",
+   "title": "A republic under watch",
+   "time": "February 1944",
+   "narrative": "By early 1944 the Chechens and Ingush, about 408,000 and 92,000 people in the 1939 census, lived in the Checheno-Ingush ASSR, formed in 1936 from two autonomous oblasts. Soviet authorities had faced a rising led by Khasan Israilov since 1940 and accused the two peoples of collaboration with Germany, a charge never proven in a Soviet court and rejected by several historians. German troops never reached Grozny. Since October 1943 about a hundred thousand troops and operatives had been moved in, officially to repair roads and bridges, and lodged in homes.",
+   "positions": {
+    "nkvd": {
+     "at": [
+      45.693,
+      43.32
+     ]
+    },
+    "home": {
+     "at": [
+      45.693,
+      43.32
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nkvd",
+     "type": "march",
+     "path": [
+      [
+       44.654,
+       43.736
+      ],
+      [
+       45.693,
+       43.32
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      44.013398,
+      43.771592
+     ],
+     "text": "Troops billeted since Oct 1943",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 2
+   },
+   "camera": {
+    "center": [
+     45.6,
+     43.3
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "issued the order",
+     "show": true
+    },
+    {
+     "name": "Chechens",
+     "wikidata": "Q31230",
+     "role": "deported people"
+    },
+    {
+     "name": "Ingush people",
+     "wikidata": "Q485010",
+     "role": "deported people"
+    },
+    {
+     "name": "NKVD",
+     "wikidata": "Q182449",
+     "role": "carried out the operation"
+    }
+   ],
+   "features": {
+    "grozny": {
+     "active": true
+    },
+    "nazran": {
+     "active": true
+    },
+    "mozdok": {
+     "active": true
+    },
+    "republic": {
+     "active": true,
+     "state": "held",
+     "area": [
+      [
+       45.566,
+       42.7235
+      ],
+      [
+       45.3977,
+       42.6609
+      ],
+      [
+       45.2114,
+       42.6825
+      ],
+      [
+       44.5205,
+       43.0853
+      ],
+      [
+       44.4487,
+       43.1997
+      ],
+      [
+       44.3462,
+       43.7034
+      ],
+      [
+       44.409,
+       43.8749
+      ],
+      [
+       44.6252,
+       43.9599
+      ],
+      [
+       46.6929,
+       44.0793
+      ],
+      [
+       46.8756,
+       44.0474
+      ],
+      [
+       47.0189,
+       43.9023
+      ],
+      [
+       46.9708,
+       43.7278
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "roundup",
+   "title": "Operation Lentil begins",
+   "time": "23 February 1944",
+   "narrative": "On 23 February 1944, Red Army Day, the NKVD began Operation Lentil, called Aardakh, the Exodus, by many Chechens. Beria, who had arrived in Grozny on 20 February, supervised it, with Ivan Serov and Bogdan Kobulov. Troops went house to house and gave families 15 to 30 minutes to pack. The plan called for 300,000 people from the lowlands in three days and 150,000 from the mountains afterwards. Beria reported that 94,741 people had been removed by 11 p.m. on the first day. About 19,000 officers and 100,000 soldiers took part, and some 500 people were deported by mistake.",
+   "positions": {
+    "nkvd": {
+     "at": [
+      44.754,
+      43.232
+     ]
+    },
+    "home": {
+     "at": [
+      46.096,
+      43.349
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nkvd",
+     "type": "march",
+     "path": [
+      [
+       45.693,
+       43.32
+      ],
+      [
+       44.754,
+       43.232
+      ]
+     ]
+    },
+    {
+     "unit": "home",
+     "type": "migrate",
+     "path": [
+      [
+       45.693,
+       43.32
+      ],
+      [
+       46.096,
+       43.349
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 2,
+    "end": {
+     "year": 1944,
+     "month": 2
+    }
+   },
+   "entities": [
+    {
+     "name": "Lavrentiy Beria",
+     "wikidata": "Q141829",
+     "role": "supervised the operation"
+    },
+    {
+     "name": "Joseph Stalin",
+     "wikidata": "Q855",
+     "role": "approved the operation"
+    },
+    {
+     "name": "NKVD",
+     "wikidata": "Q182449",
+     "role": "carried it out"
+    }
+   ],
+   "features": {
+    "lowland": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       44.7883,
+       43.0357
+      ],
+      [
+       44.59,
+       43.0744
+      ],
+      [
+       44.4853,
+       43.2036
+      ],
+      [
+       44.3807,
+       43.748
+      ],
+      [
+       44.4407,
+       43.8603
+      ],
+      [
+       44.5801,
+       43.9265
+      ],
+      [
+       44.7471,
+       43.9221
+      ],
+      [
+       46.193,
+       43.5339
+      ],
+      [
+       46.2808,
+       43.4944
+      ],
+      [
+       46.3595,
+       43.3986
+      ],
+      [
+       46.3335,
+       43.2527
+      ],
+      [
+       46.1766,
+       43.1601
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "khaibakh",
+   "title": "Khaibakh",
+   "time": "27 February 1944",
+   "narrative": "In the mountain village of Khaibakh about 700 people were locked in a barn and burned to death on the orders of NKVD General Mikheil Gveshiani, whom Beria reportedly praised and promised a medal. Under Beria's verbal order that anyone deemed untransportable be killed on the spot, the old, the ill and the infirm were shot or left to starve. Some 6,000 people were stuck in the snow in the Galanchozh district. Soldiers also shot people who resisted, protested or walked too slowly. A 1990 commission concluded that the Khaibakh massacre took place; the historian Pavel Polyan later judged the key telegram doubtful and the event unproven, and Russia's Ministry of Culture has called it a falsification.",
+   "positions": {
+    "nkvd": {
+     "at": [
+      45.35,
+      42.883
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nkvd",
+     "type": "march",
+     "path": [
+      [
+       44.754,
+       43.232
+      ],
+      [
+       45.35,
+       42.883
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 2,
+    "end": {
+     "year": 1944,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     45.4,
+     42.95
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Khaibakh massacre",
+     "wikidata": "Q776377",
+     "role": "massacre site"
+    }
+   ],
+   "features": {
+    "khaibakh": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "loading",
+   "title": "Onto the freight cars",
+   "time": "23 February to 13 March 1944",
+   "narrative": "People were taken by truck to railheads and loaded into unheated freight cars, 40 to 45 to a car. The deportation used 180 special trains and about 14,200 freight cars plus 1,000 flat cars over 23 February to 13 March, almost 350 cars a day. The article gives 478,479 people resettled in the Aardakh, 387,229 Chechens and 91,250 Ingush; 40 to 50 percent were children. Each family could take up to 500 kg. Livestock went to collective farms elsewhere.",
+   "positions": {
+    "trainkz": {
+     "at": [
+      48.033,
+      46.35
+     ]
+    },
+    "trainkg": {
+     "at": [
+      48.033,
+      46.35
+     ]
+    },
+    "home": {
+     "state": "hidden"
+    },
+    "nkvd": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "trainkz",
+     "type": "migrate",
+     "path": [
+      [
+       45.693,
+       43.32
+      ],
+      [
+       46.096,
+       43.349
+      ],
+      [
+       46.714,
+       43.855
+      ],
+      [
+       47.4,
+       44.9
+      ],
+      [
+       48.033,
+       46.35
+      ]
+     ]
+    },
+    {
+     "unit": "trainkg",
+     "type": "migrate",
+     "path": [
+      [
+       45.693,
+       43.32
+      ],
+      [
+       46.096,
+       43.349
+      ],
+      [
+       46.714,
+       43.855
+      ],
+      [
+       47.4,
+       44.9
+      ],
+      [
+       48.033,
+       46.35
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 2,
+    "end": {
+     "year": 1944,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     47.5,
+     44.6
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Chechens",
+     "wikidata": "Q31230",
+     "role": "deported"
+    },
+    {
+     "name": "Ingush people",
+     "wikidata": "Q485010",
+     "role": "deported"
+    }
+   ],
+   "features": {
+    "rail1": {
+     "active": true,
+     "line": [
+      [
+       45.693,
+       43.32
+      ],
+      [
+       46.096,
+       43.349
+      ],
+      [
+       46.4037,
+       43.6024
+      ],
+      [
+       46.714,
+       43.855
+      ],
+      [
+       46.8832,
+       44.1166
+      ],
+      [
+       47.0539,
+       44.378
+      ],
+      [
+       47.2262,
+       44.6391
+      ],
+      [
+       47.4,
+       44.9
+      ],
+      [
+       47.524,
+       45.1903
+      ],
+      [
+       47.6493,
+       45.4804
+      ],
+      [
+       47.7759,
+       45.7704
+      ],
+      [
+       47.9038,
+       46.0603
+      ],
+      [
+       48.033,
+       46.35
+      ]
+     ]
+    },
+    "kizlyar": {
+     "active": true
+    },
+    "astrakhan": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "transit",
+   "title": "A month on the rails",
+   "time": "March 1944",
+   "narrative": "The transit lasted almost a month and covered nearly 2,000 miles. Wagons were locked from outside, without light, heating or water. Food came only sporadically, the dead were buried in the snow at stops, and typhus spread. Local people at stations were reportedly forbidden to help. Some Russian sources give 1,272 deaths in transit; the article gives no overall transit figure. The exact lines are not recorded in the article: the routes drawn here are a reconstruction through Astrakhan, Atyrau and Aralsk, with one branch to the Kazakh steppe and one towards Frunze, now Bishkek.",
+   "positions": {
+    "trainkz": {
+     "at": [
+      61.661,
+      46.798
+     ]
+    },
+    "trainkg": {
+     "at": [
+      61.661,
+      46.798
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "trainkz",
+     "type": "migrate",
+     "path": [
+      [
+       48.033,
+       46.35
+      ],
+      [
+       50.0,
+       46.6
+      ],
+      [
+       51.914,
+       47.107
+      ],
+      [
+       56.0,
+       47.6
+      ],
+      [
+       61.661,
+       46.798
+      ]
+     ]
+    },
+    {
+     "unit": "trainkg",
+     "type": "migrate",
+     "path": [
+      [
+       48.033,
+       46.35
+      ],
+      [
+       50.0,
+       46.6
+      ],
+      [
+       51.914,
+       47.107
+      ],
+      [
+       56.0,
+       47.6
+      ],
+      [
+       61.661,
+       46.798
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     62.0,
+     46.0
+    ],
+    "zoom": 3.9
+   },
+   "features": {
+    "rail1": {
+     "line": [
+      [
+       45.693,
+       43.32
+      ],
+      [
+       46.096,
+       43.349
+      ],
+      [
+       46.4037,
+       43.6024
+      ],
+      [
+       46.714,
+       43.855
+      ],
+      [
+       46.8832,
+       44.1166
+      ],
+      [
+       47.0539,
+       44.378
+      ],
+      [
+       47.2262,
+       44.6391
+      ],
+      [
+       47.4,
+       44.9
+      ],
+      [
+       47.524,
+       45.1903
+      ],
+      [
+       47.6493,
+       45.4804
+      ],
+      [
+       47.7759,
+       45.7704
+      ],
+      [
+       47.9038,
+       46.0603
+      ],
+      [
+       48.033,
+       46.35
+      ],
+      [
+       48.523,
+       46.4157
+      ],
+      [
+       49.0142,
+       46.4792
+      ],
+      [
+       49.5066,
+       46.5407
+      ],
+      [
+       50.0,
+       46.6
+      ],
+      [
+       50.4751,
+       46.7297
+      ],
+      [
+       50.9525,
+       46.8575
+      ],
+      [
+       51.4321,
+       46.9833
+      ],
+      [
+       51.914,
+       47.107
+      ],
+      [
+       52.4204,
+       47.1765
+      ],
+      [
+       52.9282,
+       47.2438
+      ],
+      [
+       53.4372,
+       47.3089
+      ],
+      [
+       53.9475,
+       47.3717
+      ],
+      [
+       54.4589,
+       47.4322
+      ],
+      [
+       54.9715,
+       47.4904
+      ],
+      [
+       55.4852,
+       47.5464
+      ],
+      [
+       56.0,
+       47.6
+      ],
+      [
+       56.5214,
+       47.5387
+      ],
+      [
+       57.0416,
+       47.4751
+      ],
+      [
+       57.5605,
+       47.4091
+      ],
+      [
+       58.0781,
+       47.3407
+      ],
+      [
+       58.5943,
+       47.2701
+      ],
+      [
+       59.1091,
+       47.1971
+      ],
+      [
+       59.6225,
+       47.1218
+      ],
+      [
+       60.1344,
+       47.0443
+      ],
+      [
+       60.6448,
+       46.9644
+      ],
+      [
+       61.1537,
+       46.8823
+      ],
+      [
+       61.661,
+       46.798
+      ]
+     ]
+    },
+    "railkz": {
+     "active": true,
+     "line": [
+      [
+       61.661,
+       46.798
+      ],
+      [
+       62.1465,
+       46.8259
+      ],
+      [
+       62.6325,
+       46.8518
+      ],
+      [
+       63.119,
+       46.8756
+      ],
+      [
+       63.6058,
+       46.8974
+      ],
+      [
+       64.093,
+       46.9171
+      ],
+      [
+       64.5806,
+       46.9347
+      ],
+      [
+       65.0685,
+       46.9503
+      ],
+      [
+       65.5566,
+       46.9638
+      ],
+      [
+       66.045,
+       46.9752
+      ],
+      [
+       66.5336,
+       46.9845
+      ],
+      [
+       67.0223,
+       46.9917
+      ],
+      [
+       67.5111,
+       46.9969
+      ],
+      [
+       68.0,
+       47.0
+      ],
+      [
+       68.3729,
+       47.2264
+      ],
+      [
+       68.7489,
+       47.4516
+      ],
+      [
+       69.1282,
+       47.6755
+      ],
+      [
+       69.5107,
+       47.8982
+      ],
+      [
+       69.8966,
+       48.1196
+      ],
+      [
+       70.2857,
+       48.3397
+      ],
+      [
+       70.6783,
+       48.5584
+      ],
+      [
+       71.0742,
+       48.7759
+      ],
+      [
+       71.4735,
+       48.9919
+      ],
+      [
+       71.8764,
+       49.2066
+      ],
+      [
+       72.2827,
+       49.4198
+      ],
+      [
+       72.6926,
+       49.6316
+      ],
+      [
+       73.106,
+       49.842
+      ]
+     ]
+    },
+    "railkg": {
+     "active": true,
+     "line": [
+      [
+       61.661,
+       46.798
+      ],
+      [
+       62.0576,
+       46.6084
+      ],
+      [
+       62.4514,
+       46.4174
+      ],
+      [
+       62.8424,
+       46.2252
+      ],
+      [
+       63.2307,
+       46.0315
+      ],
+      [
+       63.6163,
+       45.8366
+      ],
+      [
+       63.9991,
+       45.6404
+      ],
+      [
+       64.3793,
+       45.4429
+      ],
+      [
+       64.7568,
+       45.2442
+      ],
+      [
+       65.1317,
+       45.0442
+      ],
+      [
+       65.504,
+       44.843
+      ],
+      [
+       65.9688,
+       44.7044
+      ],
+      [
+       66.4313,
+       44.5639
+      ],
+      [
+       66.8916,
+       44.4216
+      ],
+      [
+       67.3496,
+       44.2774
+      ],
+      [
+       67.8054,
+       44.1314
+      ],
+      [
+       68.2589,
+       43.9836
+      ],
+      [
+       68.7102,
+       43.834
+      ],
+      [
+       69.1592,
+       43.6826
+      ],
+      [
+       69.6059,
+       43.5295
+      ],
+      [
+       70.0503,
+       43.3747
+      ],
+      [
+       70.4925,
+       43.2182
+      ],
+      [
+       70.9324,
+       43.0599
+      ],
+      [
+       71.37,
+       42.9
+      ],
+      [
+       71.8321,
+       42.9011
+      ],
+      [
+       72.2943,
+       42.9004
+      ],
+      [
+       72.7564,
+       42.8979
+      ],
+      [
+       73.2184,
+       42.8934
+      ],
+      [
+       73.6804,
+       42.8871
+      ],
+      [
+       74.1423,
+       42.879
+      ],
+      [
+       74.604,
+       42.869
+      ]
+     ]
+    },
+    "aralsk": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "arrival",
+   "title": "Kazakhstan and Kyrgyzstan",
+   "time": "March 1944",
+   "narrative": "The trains discharged people in places with little shelter or food. The article gives 239,768 Chechens and 78,479 Ingush sent to the Kazakh SSR, and 70,089 Chechens and 2,278 Ingush to the Kirghiz SSR, with smaller numbers to the Uzbek SSR, the Tajik SSR and the Russian SFSR. In Kirghizia only 5,000 of 31,000 families had housing by 1 September 1944, and some lived in tents. The shaded areas below are rough, conjectural illustrations of the settlement zones; the sources name republics, not districts.",
+   "positions": {
+    "trainkz": {
+     "at": [
+      73.106,
+      49.842
+     ]
+    },
+    "trainkg": {
+     "at": [
+      74.604,
+      42.869
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "trainkz",
+     "type": "migrate",
+     "path": [
+      [
+       61.661,
+       46.798
+      ],
+      [
+       68.0,
+       47.0
+      ],
+      [
+       73.106,
+       49.842
+      ]
+     ]
+    },
+    {
+     "unit": "trainkg",
+     "type": "migrate",
+     "path": [
+      [
+       61.661,
+       46.798
+      ],
+      [
+       65.504,
+       44.843
+      ],
+      [
+       71.37,
+       42.9
+      ],
+      [
+       74.604,
+       42.869
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 3,
+    "end": {
+     "year": 1944,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     70.0,
+     46.5
+    ],
+    "zoom": 3.7
+   },
+   "entities": [
+    {
+     "name": "Kazakh Soviet Socialist Republic",
+     "wikidata": "Q168811",
+     "role": "main receiving republic",
+     "show": true
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "role": "some deportees settled"
+    }
+   ],
+   "features": {
+    "kazzone": {
+     "active": true,
+     "state": "held",
+     "area": [
+      [
+       77.7712,
+       52.4791
+      ],
+      [
+       77.6231,
+       43.0203
+      ],
+      [
+       77.3314,
+       42.7758
+      ],
+      [
+       76.7549,
+       42.7154
+      ],
+      [
+       65.4131,
+       44.3078
+      ],
+      [
+       64.9189,
+       44.4995
+      ],
+      [
+       64.7804,
+       44.6787
+      ],
+      [
+       64.7693,
+       44.9833
+      ],
+      [
+       68.5206,
+       53.4499
+      ],
+      [
+       68.8317,
+       53.7144
+      ],
+      [
+       69.529,
+       53.8172
+      ],
+      [
+       77.1808,
+       52.8062
+      ],
+      [
+       77.5998,
+       52.65
+      ]
+     ]
+    },
+    "kyrzone": {
+     "active": true,
+     "state": "held",
+     "area": [
+      [
+       76.8242,
+       43.6769
+      ],
+      [
+       77.1833,
+       43.6513
+      ],
+      [
+       77.5176,
+       43.407
+      ],
+      [
+       77.5148,
+       43.0629
+      ],
+      [
+       77.1811,
+       42.8205
+      ],
+      [
+       74.6215,
+       42.4195
+      ],
+      [
+       74.28,
+       42.4876
+      ],
+      [
+       74.0458,
+       42.6837
+      ],
+      [
+       74.0292,
+       43.0276
+      ],
+      [
+       74.3513,
+       43.279
+      ]
+     ]
+    },
+    "karaganda": {
+     "active": true
+    },
+    "bishkek": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "dissolved",
+   "title": "A republic erased",
+   "time": "March 1944",
+   "narrative": "With the population gone, the Checheno-Ingush ASSR was dissolved and became Grozny Oblast, which also took the Kizlyar and Naur districts. Parts went to North Ossetia (part of the Prigorodny District), the Georgian SSR and Dagestan; the article says Georgia grew from 69,300 to 76,400 square kilometres. Many Chechen and Ingush place names were replaced with Russian ones, mosques were destroyed, books and manuscripts were burned, villages were razed and cemeteries bulldozed. Oil output fell more than tenfold in 1944 compared with 1943.",
+   "positions": {
+    "trainkz": {
+     "state": "hidden"
+    },
+    "trainkg": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1944,
+    "month": 3,
+    "end": {
+     "year": 1944,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     45.7,
+     43.4
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Dagestan",
+     "wikidata": "Q5118",
+     "role": "received land"
+    },
+    {
+     "name": "Georgian SSR",
+     "wikidata": "Q130229",
+     "role": "received land"
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "role": "Grozny Oblast formed",
+     "show": true
+    }
+   ],
+   "features": {
+    "republic": {
+     "state": "destroyed"
+    },
+    "groblast": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       45.5919,
+       42.7044
+      ],
+      [
+       45.3409,
+       42.6313
+      ],
+      [
+       45.0956,
+       42.714
+      ],
+      [
+       44.3257,
+       43.652
+      ],
+      [
+       44.3175,
+       43.802
+      ],
+      [
+       44.3804,
+       43.8923
+      ],
+      [
+       44.6217,
+       43.9867
+      ],
+      [
+       46.6904,
+       44.1062
+      ],
+      [
+       46.8951,
+       44.0704
+      ],
+      [
+       47.0556,
+       43.9079
+      ],
+      [
+       47.0015,
+       43.7124
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sweeps",
+   "title": "Searching the rest of the USSR",
+   "time": "May 1944",
+   "narrative": "In May 1944 Beria ordered the NKVD to search the whole Soviet Union for remaining Chechens and Ingush, 'not leaving a single one'. A further 4,146 were found in Dagestan, Azerbaijan, Georgia, Krasnodar Krai and the Rostov and Astrakhan oblasts. Chechens and Ingush serving in the Red Army were discharged and sent to Central Asia. With these additions, the article gives a total of 493,269 deportees, while Beria told Stalin in July 1944 that 496,460 had been deported. Only Chechen and Ingush women married to members of other peoples were spared, though Russian wives of Chechen or Ingush men were deported unless they divorced.",
+   "positions": {
+    "nkvd": {
+     "at": [
+      46.714,
+      43.855
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nkvd",
+     "type": "march",
+     "path": [
+      [
+       45.693,
+       43.32
+      ],
+      [
+       46.714,
+       43.855
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 5,
+    "end": {
+     "year": 1944,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     46.5,
+     43.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Lavrentiy Beria",
+     "wikidata": "Q141829",
+     "role": "ordered the search"
+    }
+   ],
+   "features": {
+    "kizlyar": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "settlement",
+   "title": "Special settlement",
+   "time": "1944 to 1948",
+   "narrative": "Deportees were placed under the regime of special settlement: no wire, but anyone aged 16 or over reported monthly to the NKVD, and escape meant the gulag. Heavy labour on construction sites, mines and factories was paid in food coupons. Estimates of deaths differ widely: the NKVD records 144,704 deaths among Chechens, Ingush, Karachays and Balkars in 1944-48, Pohl estimates 123,000 Chechen and Ingush deaths by 1949, Ediev gives 125,500 Chechens and 20,300 Ingush, and Chechen historians claim 400,000 from a higher number of deportees. Dunlop's 200,000 measures population loss, including births that did not happen. By any of these counts at least a quarter of the deportees died.",
+   "date": {
+    "year": 1944,
+    "month": 8,
+    "end": {
+     "year": 1948,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     70.0,
+     46.5
+    ],
+    "zoom": 3.7
+   },
+   "features": {
+    "kazzone": {
+     "state": "infected"
+    },
+    "kyrzone": {
+     "state": "infected"
+    }
+   }
+  },
+  {
+   "id": "decree",
+   "title": "Permanent exile",
+   "time": "26 November 1948",
+   "narrative": "On 26 November 1948 the Presidium of the Supreme Soviet decreed permanent exile for the deported peoples, among them the Chechens and Ingush, Crimean Tatars, Germans, Balkars and Kalmyks. Settlers could not travel beyond three kilometres of their place of residence, and public mention of the deportations was prohibited. Tensions with neighbours flared: in 1955 a fight in a coal mine at Ekibastuz grew into a pogrom in which attackers hit a police station sheltering Chechens. By April 1957 about 415,000 Chechens and Ingush lived in the Kazakh and Kirghiz republics.",
+   "date": {
+    "year": 1948,
+    "month": 11,
+    "end": {
+     "year": 1955,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     70.0,
+     46.5
+    ],
+    "zoom": 3.7
+   }
+  },
+  {
+   "id": "thaw",
+   "title": "Stalin's death and rehabilitation",
+   "time": "1953 to 1957",
+   "narrative": "Stalin died on 5 March 1953; Beria and Kobulov were arrested in June and executed that December on unrelated charges. Khrushchev condemned the mass deportations in his secret speech of February 1956. On 16 July 1956 the Presidium lifted the special-settlement restrictions, and in January 1957 the Council of Ministers allowed free travel. Some people had begun returning in 1954 and were sent back; between 25,000 and 30,000 returned in 1956 alone. The exile had lasted 13 years.",
+   "date": {
+    "year": 1953,
+    "month": 3,
+    "end": {
+     "year": 1957,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     60.0,
+     46.0
+    ],
+    "zoom": 3.2
+   },
+   "entities": [
+    {
+     "name": "Nikita Khrushchev",
+     "wikidata": "Q35314",
+     "role": "denounced the deportations"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "return",
+   "title": "The return",
+   "time": "1957 to 1959",
+   "narrative": "More than 50,000 families returned in 1957. They found homes and farms run down and often occupied by other peoples, and mountain areas still restricted, so many settled in the lowlands. Conflict with Ossetians over the Prigorodny District began. The authorities paused the flow in summer 1957. By 1959, 58.2 percent of Chechens and 45.3 percent of Ingush had come back, and by 1970 the figures reached 83.0 and 72.1 percent living in the republic. Many Chechens stayed in Kazakhstan and Kyrgyzstan; about 100,000 still lived in Kazakhstan in 2010.",
+   "positions": {
+    "returnees": {
+     "at": [
+      45.693,
+      43.32
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "returnees",
+     "type": "migrate",
+     "path": [
+      [
+       61.661,
+       46.798
+      ],
+      [
+       51.914,
+       47.107
+      ],
+      [
+       48.033,
+       46.35
+      ],
+      [
+       46.714,
+       43.855
+      ],
+      [
+       45.693,
+       43.32
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1957,
+    "month": 2,
+    "end": {
+     "year": 1959,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     58.0,
+     46.0
+    ],
+    "zoom": 3.3
+   },
+   "features": {
+    "railback": {
+     "active": true,
+     "line": [
+      [
+       61.661,
+       46.798
+      ],
+      [
+       61.1537,
+       46.8823
+      ],
+      [
+       60.6448,
+       46.9644
+      ],
+      [
+       60.1344,
+       47.0443
+      ],
+      [
+       59.6225,
+       47.1218
+      ],
+      [
+       59.1091,
+       47.1971
+      ],
+      [
+       58.5943,
+       47.2701
+      ],
+      [
+       58.0781,
+       47.3407
+      ],
+      [
+       57.5605,
+       47.4091
+      ],
+      [
+       57.0416,
+       47.4751
+      ],
+      [
+       56.5214,
+       47.5387
+      ],
+      [
+       56.0,
+       47.6
+      ],
+      [
+       55.4852,
+       47.5464
+      ],
+      [
+       54.9715,
+       47.4904
+      ],
+      [
+       54.4589,
+       47.4322
+      ],
+      [
+       53.9475,
+       47.3717
+      ],
+      [
+       53.4372,
+       47.3089
+      ],
+      [
+       52.9282,
+       47.2438
+      ],
+      [
+       52.4204,
+       47.1765
+      ],
+      [
+       51.914,
+       47.107
+      ],
+      [
+       51.4321,
+       46.9833
+      ],
+      [
+       50.9525,
+       46.8575
+      ],
+      [
+       50.4751,
+       46.7297
+      ],
+      [
+       50.0,
+       46.6
+      ],
+      [
+       49.5066,
+       46.5407
+      ],
+      [
+       49.0142,
+       46.4792
+      ],
+      [
+       48.523,
+       46.4157
+      ],
+      [
+       48.033,
+       46.35
+      ],
+      [
+       47.9038,
+       46.0603
+      ],
+      [
+       47.7759,
+       45.7704
+      ],
+      [
+       47.6493,
+       45.4804
+      ],
+      [
+       47.524,
+       45.1903
+      ],
+      [
+       47.4,
+       44.9
+      ],
+      [
+       47.2262,
+       44.6391
+      ],
+      [
+       47.0539,
+       44.378
+      ],
+      [
+       46.8832,
+       44.1166
+      ],
+      [
+       46.714,
+       43.855
+      ],
+      [
+       46.4037,
+       43.6024
+      ],
+      [
+       46.096,
+       43.349
+      ],
+      [
+       45.693,
+       43.32
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "restored",
+   "title": "The republic restored, 1958",
+   "time": "1958",
+   "narrative": "In 1958 the Chechen-Ingush ASSR was formally restored by decree, but North Ossetia kept the Prigorodny District and Psedakh, and the Georgian SSR kept the Darial Gorge, about a sixth of Ingushetia's former land. The republic received the Itum-Kalinsky district from Georgia as compensation, according to the article. A riot by Russians in Grozny that year, after a fatal fight, demanded the restoration of Grozny Oblast or the re-deportation of Chechens and Ingush, and was put down. Russians made up 49 percent of the republic by 1959.",
+   "date": {
+    "year": 1958,
+    "month": 1,
+    "end": {
+     "year": 1958,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     45.6,
+     43.3
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    },
+    {
+     "name": "Georgian SSR",
+     "wikidata": "Q130229",
+     "role": "kept the Darial Gorge"
+    }
+   ],
+   "features": {
+    "groblast": {
+     "state": "recovered"
+    },
+    "republic": {
+     "active": true,
+     "state": "recovered"
+    },
+    "grozny": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "recognition",
+   "title": "Rehabilitation law",
+   "time": "26 April 1991",
+   "narrative": "On 26 April 1991 the Supreme Soviet of the Russian Soviet Federative Socialist Republic, under Boris Yeltsin, passed the law On the Rehabilitation of Repressed Peoples. Its second article condemned mass deportations as Stalin's policy of defamation and genocide. Scholars including Nicolas Werth, Philipp Ther and Adam Jones describe the deportation as genocide, and the European Parliament recognised it as an act of genocide in 2004, after the span of this story. The Chechen separatist government also recognised it as genocide.",
+   "date": {
+    "year": 1991,
+    "month": 4,
+    "end": {
+     "year": 1991,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     45.6,
+     43.3
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "role": "passed the rehabilitation law",
+     "show": true
+    }
+   ]
+  }
+ ]
+}

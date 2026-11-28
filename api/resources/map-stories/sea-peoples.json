@@ -1,0 +1,2150 @@
+{
+ "schema": 3,
+ "slug": "sea-peoples",
+ "kind": "migration",
+ "entity": {
+  "name": "Sea Peoples",
+  "wikidata": "Q193850"
+ },
+ "title": "The Sea Peoples, c. 1208-1175 BC",
+ "date_label": "c. 1208-1175 BC",
+ "year": -1208,
+ "period": {
+  "start": {
+   "year": -1208,
+   "month": 7
+  },
+  "end": {
+   "year": -1175
+  }
+ },
+ "camera": {
+  "center": [
+   32.0,
+   34.5
+  ],
+  "zoom": 4.6
+ },
+ "intro": "Around 1200 BC the eastern Mediterranean lost most of its Late Bronze Age order. Egyptian temple\n        inscriptions name a string of peoples who came by land and sea: Sherden, Shekelesh, Lukka, Ekwesh, Teresh,\n        Peleset, Tjeker, Denyen and Weshesh. This story follows the written trail from a Libyan coalition at the\n        Delta in about 1208 BC, through the letters of doomed Ugarit, to Ramesses III's victories at Djahy and in\n        the Nile mouths. The name Sea Peoples is a modern coinage, and many of the groups moved by land. The\n        story starts in the first year the sources can date, though the span begins earlier.",
+ "outcome": "Ramesses III halted the invasion at Egypt's frontier, while the Hittite empire, Ugarit and other coastal states did not survive.",
+ "uncertainty": "Every march and voyage is reconstructed, as are the Libyan and western Anatolian starting\n        points, the Perire battlefield, the Djahy field (a regional point), the Delta fleet approach and the regions\n        marked. The sources disagree on the date of Ramesses III's Year 8 (about 1179, 1178 or 1175 BC), on whether\n        the Year 5 and Year 8 accounts describe one campaign, and on whether the Sea Peoples caused the collapse or\n        were part of it. Egyptian claims of numbers and victories come from royal inscriptions.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Sea Peoples routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Areas (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Egyptian forces",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sea Peoples — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sea_Peoples",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Djahy — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Djahy",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Perire — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Perire",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "sea",
+   "name": "Sea Peoples",
+   "color": "#b45309",
+   "polity": {
+    "name": "Sea Peoples",
+    "wikidata": "Q193850"
+   }
+  },
+  {
+   "id": "egypt",
+   "name": "Egypt",
+   "color": "#1d4ed8"
+  },
+  {
+   "id": "hatti",
+   "name": "Hittite world",
+   "color": "#6b7280",
+   "polity": {
+    "name": "Hittites",
+    "wikidata": "Q5406"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "libyans",
+   "side": "sea",
+   "kind": "group",
+   "label": "Libyan coalition with Sherden, Ekwesh and others"
+  },
+  {
+   "id": "egypt-army",
+   "side": "egypt",
+   "kind": "army",
+   "label": "Egyptian army"
+  },
+  {
+   "id": "anatolians",
+   "side": "sea",
+   "kind": "group",
+   "label": "Displaced western groups"
+  },
+  {
+   "id": "sea-fleet",
+   "side": "sea",
+   "kind": "fleet",
+   "label": "Raiding fleet"
+  },
+  {
+   "id": "sea-land",
+   "side": "sea",
+   "kind": "group",
+   "label": "Land column with ox-carts"
+  },
+  {
+   "id": "sea-fleet2",
+   "side": "sea",
+   "kind": "fleet",
+   "label": "Invasion fleet"
+  },
+  {
+   "id": "egypt-fleet",
+   "side": "egypt",
+   "kind": "fleet",
+   "label": "Egyptian fleet"
+  }
+ ],
+ "features": [
+  {
+   "id": "ugarit",
+   "kind": "port",
+   "label": "Ugarit",
+   "at": [
+    35.786,
+    35.602
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ugarit",
+    "wikidata": "Q191369"
+   }
+  },
+  {
+   "id": "hattusa",
+   "kind": "city",
+   "label": "Hattusa",
+   "at": [
+    34.615,
+    40.02
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hattusa",
+    "wikidata": "Q181007"
+   }
+  },
+  {
+   "id": "carchemish",
+   "kind": "city",
+   "label": "Carchemish",
+   "at": [
+    38.015,
+    36.83
+   ],
+   "active": false,
+   "entity": {
+    "name": "Carchemish",
+    "wikidata": "Q283680"
+   }
+  },
+  {
+   "id": "byblos",
+   "kind": "port",
+   "label": "Byblos",
+   "at": [
+    35.65,
+    34.117
+   ],
+   "active": false,
+   "entity": {
+    "name": "Byblos",
+    "wikidata": "Q173532"
+   }
+  },
+  {
+   "id": "ascalon",
+   "kind": "port",
+   "label": "Ascalon",
+   "at": [
+    34.546,
+    31.662
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ascalon",
+    "wikidata": "Q104664899"
+   }
+  },
+  {
+   "id": "pelusium",
+   "kind": "city",
+   "label": "Pelusium",
+   "at": [
+    32.6,
+    31.05
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pelusium",
+    "wikidata": "Q1145715"
+   }
+  },
+  {
+   "id": "alashiya",
+   "kind": "port",
+   "label": "Alashiya",
+   "at": [
+    33.433,
+    35.1
+   ],
+   "active": false,
+   "entity": {
+    "name": "Alashiya",
+    "wikidata": "Q1760729"
+   }
+  },
+  {
+   "id": "amurru",
+   "kind": "city",
+   "label": "Amurru",
+   "at": [
+    36.232,
+    34.57
+   ],
+   "active": false,
+   "entity": {
+    "name": "Amurru",
+    "wikidata": "Q481766"
+   }
+  },
+  {
+   "id": "athribis",
+   "kind": "city",
+   "label": "Athribis",
+   "at": [
+    31.183,
+    30.467
+   ],
+   "active": false,
+   "entity": {
+    "name": "Athribis",
+    "wikidata": "Q755734"
+   }
+  },
+  {
+   "id": "medinet",
+   "kind": "site",
+   "label": "Medinet Habu",
+   "at": [
+    32.601,
+    25.72
+   ],
+   "active": false,
+   "entity": {
+    "name": "Medinet Habu",
+    "wikidata": "Q932622"
+   }
+  },
+  {
+   "id": "perire",
+   "kind": "site",
+   "label": "Battle of Perire, c. 1208 BC",
+   "at": [
+    30.4,
+    30.9
+   ],
+   "entity": {
+    "name": "Battle of Perire",
+    "wikidata": "Q1152668"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "djahy",
+   "kind": "site",
+   "label": "Battle of Djahy, c. 1178 BC",
+   "at": [
+    35.333,
+    32.767
+   ],
+   "entity": {
+    "name": "Battle of Djahy",
+    "wikidata": "Q844639"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "delta",
+   "kind": "site",
+   "label": "Battle of the Delta, c. 1175 BC",
+   "at": [
+    32.1,
+    31.48
+   ],
+   "entity": {
+    "name": "Battle of the Delta",
+    "wikidata": "Q1036947"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "libya-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Libyan coalition to Perire",
+   "line": [
+    [
+     22.0,
+     32.2
+    ],
+    [
+     22.4102,
+     32.1793
+    ],
+    [
+     22.8203,
+     32.1573
+    ],
+    [
+     23.2301,
+     32.134
+    ],
+    [
+     23.6397,
+     32.1093
+    ],
+    [
+     24.0491,
+     32.0834
+    ],
+    [
+     24.4582,
+     32.0561
+    ],
+    [
+     24.8671,
+     32.0275
+    ],
+    [
+     25.2758,
+     31.9976
+    ],
+    [
+     25.6841,
+     31.9664
+    ],
+    [
+     26.0922,
+     31.9338
+    ],
+    [
+     26.5,
+     31.9
+    ],
+    [
+     26.8588,
+     31.8316
+    ],
+    [
+     27.217,
+     31.7621
+    ],
+    [
+     27.5747,
+     31.6917
+    ],
+    [
+     27.9319,
+     31.6202
+    ],
+    [
+     28.2885,
+     31.5478
+    ],
+    [
+     28.6445,
+     31.4744
+    ],
+    [
+     29.0,
+     31.4
+    ],
+    [
+     29.3514,
+     31.2764
+    ],
+    [
+     29.7018,
+     31.1519
+    ],
+    [
+     30.0514,
+     31.0264
+    ],
+    [
+     30.4,
+     30.9
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "anat-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Westerners toward Cilicia",
+   "line": [
+    [
+     28.0,
+     38.2
+    ],
+    [
+     28.3926,
+     38.1163
+    ],
+    [
+     28.7843,
+     38.0312
+    ],
+    [
+     29.1751,
+     37.9449
+    ],
+    [
+     29.5649,
+     37.8572
+    ],
+    [
+     29.9538,
+     37.7683
+    ],
+    [
+     30.3418,
+     37.6781
+    ],
+    [
+     30.7288,
+     37.5867
+    ],
+    [
+     31.1149,
+     37.494
+    ],
+    [
+     31.5,
+     37.4
+    ],
+    [
+     31.9166,
+     37.4037
+    ],
+    [
+     32.3333,
+     37.4058
+    ],
+    [
+     32.75,
+     37.4066
+    ],
+    [
+     33.1667,
+     37.4058
+    ],
+    [
+     33.5834,
+     37.4037
+    ],
+    [
+     34.0,
+     37.4
+    ],
+    [
+     34.3354,
+     37.1676
+    ],
+    [
+     34.6687,
+     36.9343
+    ],
+    [
+     35.0,
+     36.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sea-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Sea Peoples fleet",
+   "line": [
+    [
+     34.5,
+     36.4
+    ],
+    [
+     35.3,
+     36.0
+    ],
+    [
+     35.786,
+     35.602
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "land-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Land column down the coast",
+   "line": [
+    [
+     36.232,
+     34.57
+    ],
+    [
+     35.9402,
+     34.3438
+    ],
+    [
+     35.65,
+     34.117
+    ],
+    [
+     35.4821,
+     33.8116
+    ],
+    [
+     35.3155,
+     33.5059
+    ],
+    [
+     35.15,
+     33.2
+    ],
+    [
+     35.2417,
+     32.9835
+    ],
+    [
+     35.333,
+     32.767
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "anatolia-unrest",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Hittite lands in upheaval, c. 1200 BC",
+   "area": [
+    [
+     38.0122,
+     36.5605
+    ],
+    [
+     29.703,
+     36.3418
+    ],
+    [
+     29.5477,
+     36.422
+    ],
+    [
+     27.7469,
+     38.0181
+    ],
+    [
+     27.6612,
+     38.1568
+    ],
+    [
+     27.7189,
+     38.3551
+    ],
+    [
+     27.8734,
+     38.4507
+    ],
+    [
+     34.5759,
+     40.2881
+    ],
+    [
+     34.7752,
+     40.2604
+    ],
+    [
+     34.8821,
+     40.1963
+    ],
+    [
+     38.278,
+     36.9987
+    ],
+    [
+     38.3515,
+     36.8463
+    ],
+    [
+     38.2591,
+     36.6443
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hatti"
+  },
+  {
+   "id": "amor-area",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Camp in Amurru",
+   "area": [
+    [
+     35.8365,
+     33.9537
+    ],
+    [
+     35.6428,
+     33.8922
+    ],
+    [
+     35.4935,
+     33.9334
+    ],
+    [
+     35.3967,
+     34.0363
+    ],
+    [
+     35.4017,
+     34.2083
+    ],
+    [
+     36.0874,
+     34.7608
+    ],
+    [
+     36.2409,
+     34.7947
+    ],
+    [
+     36.3449,
+     34.7748
+    ],
+    [
+     36.4877,
+     34.649
+    ],
+    [
+     36.4805,
+     34.477
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sea"
+  },
+  {
+   "id": "philistia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Southern coast later held by the Philistines",
+   "area": [
+    [
+     34.7334,
+     32.6676
+    ],
+    [
+     34.8294,
+     32.7615
+    ],
+    [
+     34.9395,
+     32.7777
+    ],
+    [
+     35.0676,
+     32.7165
+    ],
+    [
+     35.1067,
+     32.5971
+    ],
+    [
+     34.7117,
+     31.5826
+    ],
+    [
+     34.632,
+     31.5177
+    ],
+    [
+     34.5235,
+     31.5013
+    ],
+    [
+     34.3967,
+     31.5618
+    ],
+    [
+     34.3571,
+     31.6811
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sea"
+  }
+ ],
+ "steps": [
+  {
+   "id": "perire",
+   "title": "A Libyan coalition at the Delta",
+   "time": "c. 1208 BC",
+   "narrative": "In the fifth year of Merneptah the Libyan chief Meryey crossed Tehenu with his bowmen, his wife and his children. With him came Sherden, Shekelesh, Ekwesh, Lukka and Teresh, whom the Great Karnak Inscription calls northerners coming from all lands. They reached the fields of Perire on the western edge of the Delta, where Egyptian bowmen broke them after about six hours. The king claimed 6,000 dead and 9,000 prisoners. This is the first Egyptian record to set several later Sea Peoples names side by side. The exact site of Perire is unknown, so it is placed here by the reconstruction.",
+   "positions": {
+    "libyans": {
+     "at": [
+      30.4,
+      30.9
+     ]
+    },
+    "egypt-army": {
+     "at": [
+      31.028848,
+      30.720136
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "libyans",
+     "type": "march",
+     "path": [
+      [
+       22.0,
+       32.2
+      ],
+      [
+       26.5,
+       31.9
+      ],
+      [
+       29.0,
+       31.4
+      ],
+      [
+       30.4,
+       30.9
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "egypt-army",
+     "type": "march",
+     "path": [
+      [
+       31.183,
+       30.467
+      ],
+      [
+       31.028848,
+       30.720136
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": -1208,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     27.0,
+     31.4
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Merneptah",
+     "wikidata": "Q158043",
+     "role": "pharaoh"
+    },
+    {
+     "name": "Battle of Perire",
+     "wikidata": "Q1152668",
+     "role": "Egyptian victory"
+    },
+    {
+     "name": "Sea Peoples",
+     "wikidata": "Q193850",
+     "role": "named among the allies"
+    }
+   ],
+   "features": {
+    "libya-route": {
+     "active": true,
+     "line": [
+      [
+       22.0,
+       32.2
+      ],
+      [
+       22.4102,
+       32.1793
+      ],
+      [
+       22.8203,
+       32.1573
+      ],
+      [
+       23.2301,
+       32.134
+      ],
+      [
+       23.6397,
+       32.1093
+      ],
+      [
+       24.0491,
+       32.0834
+      ],
+      [
+       24.4582,
+       32.0561
+      ],
+      [
+       24.8671,
+       32.0275
+      ],
+      [
+       25.2758,
+       31.9976
+      ],
+      [
+       25.6841,
+       31.9664
+      ],
+      [
+       26.0922,
+       31.9338
+      ],
+      [
+       26.5,
+       31.9
+      ],
+      [
+       26.8588,
+       31.8316
+      ],
+      [
+       27.217,
+       31.7621
+      ],
+      [
+       27.5747,
+       31.6917
+      ],
+      [
+       27.9319,
+       31.6202
+      ],
+      [
+       28.2885,
+       31.5478
+      ],
+      [
+       28.6445,
+       31.4744
+      ],
+      [
+       29.0,
+       31.4
+      ],
+      [
+       29.3514,
+       31.2764
+      ],
+      [
+       29.7018,
+       31.1519
+      ],
+      [
+       30.0514,
+       31.0264
+      ],
+      [
+       30.4,
+       30.9
+      ]
+     ]
+    },
+    "perire": {
+     "active": true
+    },
+    "athribis": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "anatolia",
+   "title": "Upheaval in the Hittite world",
+   "time": "c. 1200 BC",
+   "narrative": "Around 1200 BC Hattusa, the Hittite capital, was abandoned or destroyed, and the lands once tied to the Hittite king were cut off from one another. Later Egyptian texts name Hatti, Kode, Carchemish, Arzawa and Alashiya among the countries that could not stand. Hittite and Egyptian records show that peoples such as the Lukka were highly mobile, and recent work sees the Sea Peoples as refugees from a crisis already under way rather than its cause. Carchemish survived under its viceroys. The movement marked here, from the west of Anatolia toward Cilicia, is a reconstruction.",
+   "positions": {
+    "libyans": {
+     "state": "hidden"
+    },
+    "egypt-army": {
+     "state": "hidden"
+    },
+    "anatolians": {
+     "at": [
+      35.0,
+      36.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "anatolians",
+     "type": "migrate",
+     "path": [
+      [
+       28.0,
+       38.2
+      ],
+      [
+       31.5,
+       37.4
+      ],
+      [
+       34.0,
+       37.4
+      ],
+      [
+       35.0,
+       36.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1200,
+    "end": {
+     "year": -1190
+    }
+   },
+   "camera": {
+    "center": [
+     33.0,
+     37.8
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Hittites",
+     "wikidata": "Q5406",
+     "role": "empire in collapse",
+     "show": true
+    },
+    {
+     "name": "Hattusa",
+     "wikidata": "Q181007",
+     "role": "Hittite capital"
+    },
+    {
+     "name": "Arzawa",
+     "wikidata": "Q649262",
+     "role": "western Anatolian land"
+    },
+    {
+     "name": "Lukka",
+     "wikidata": "Q1194390",
+     "role": "people of Lycia"
+    }
+   ],
+   "features": {
+    "anatolia-unrest": {
+     "active": true,
+     "area": [
+      [
+       38.0122,
+       36.5605
+      ],
+      [
+       29.703,
+       36.3418
+      ],
+      [
+       29.5477,
+       36.422
+      ],
+      [
+       27.7469,
+       38.0181
+      ],
+      [
+       27.6612,
+       38.1568
+      ],
+      [
+       27.7189,
+       38.3551
+      ],
+      [
+       27.8734,
+       38.4507
+      ],
+      [
+       34.5759,
+       40.2881
+      ],
+      [
+       34.7752,
+       40.2604
+      ],
+      [
+       34.8821,
+       40.1963
+      ],
+      [
+       38.278,
+       36.9987
+      ],
+      [
+       38.3515,
+       36.8463
+      ],
+      [
+       38.2591,
+       36.6443
+      ]
+     ]
+    },
+    "hattusa": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "carchemish": {
+     "active": true
+    },
+    "anat-route": {
+     "active": true,
+     "line": [
+      [
+       28.0,
+       38.2
+      ],
+      [
+       28.3926,
+       38.1163
+      ],
+      [
+       28.7843,
+       38.0312
+      ],
+      [
+       29.1751,
+       37.9449
+      ],
+      [
+       29.5649,
+       37.8572
+      ],
+      [
+       29.9538,
+       37.7683
+      ],
+      [
+       30.3418,
+       37.6781
+      ],
+      [
+       30.7288,
+       37.5867
+      ],
+      [
+       31.1149,
+       37.494
+      ],
+      [
+       31.5,
+       37.4
+      ],
+      [
+       31.9166,
+       37.4037
+      ],
+      [
+       32.3333,
+       37.4058
+      ],
+      [
+       32.75,
+       37.4066
+      ],
+      [
+       33.1667,
+       37.4058
+      ],
+      [
+       33.5834,
+       37.4037
+      ],
+      [
+       34.0,
+       37.4
+      ],
+      [
+       34.3354,
+       37.1676
+      ],
+      [
+       34.6687,
+       36.9343
+      ],
+      [
+       35.0,
+       36.7
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "shikala",
+   "title": "People who lived on ships",
+   "time": "c. 1192 BC",
+   "narrative": "Early in the twelfth century a Hittite great king, probably Suppiluliuma II, wrote to the prefect of Ugarit about a man named Ibnadushu, who had been kidnapped by and lived among the Shikala, probably the Shekelesh, a people the letter says lived on ships. The king wanted him sent for questioning. The young Ammurapi, last king of Ugarit, was apparently too immature to reply. The letter is the earliest sign that seafaring raiders from the Aegean world were working the Syrian coast, and some scholars read it as a request for military intelligence.",
+   "positions": {
+    "anatolians": {
+     "state": "hidden"
+    },
+    "sea-fleet": {
+     "at": [
+      35.3,
+      36.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sea-fleet",
+     "type": "sail",
+     "path": [
+      [
+       34.2,
+       36.5
+      ],
+      [
+       34.8,
+       36.3
+      ],
+      [
+       35.3,
+       36.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1192,
+    "end": {
+     "year": -1188
+    }
+   },
+   "camera": {
+    "center": [
+     35.0,
+     36.2
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Ugarit",
+     "wikidata": "Q191369",
+     "role": "coastal city-state",
+     "show": true
+    },
+    {
+     "name": "Shekelesh",
+     "wikidata": "Q391390",
+     "role": "the Shikala of the letter"
+    },
+    {
+     "name": "Hittites",
+     "wikidata": "Q5406",
+     "role": "writer of the letter",
+     "show": true
+    }
+   ],
+   "features": {
+    "ugarit": {
+     "active": true
+    },
+    "sea-route": {
+     "active": true,
+     "line": [
+      [
+       34.5,
+       36.4
+      ],
+      [
+       35.3,
+       36.0
+      ],
+      [
+       35.786,
+       35.602
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ugarit-fleet",
+   "title": "Twenty enemy ships",
+   "time": "c. 1190 BC",
+   "narrative": "The last letters from Ugarit read as a countdown. Ammurapi told Eshuwara, the grand supervisor of Alashiya, that an enemy fleet of twenty ships had been sighted at sea. Eshuwara answered by asking where Ugarit's own troops and ships were. Another letter from the king describes the plight of the city, with its army away in Hatti and its fleet in the Lukka lands, and begs for help. The viceroy of Carchemish, which survived, had only advice to give. Ugarit's fall followed, about 1180 BC.",
+   "positions": {
+    "sea-fleet": {
+     "at": [
+      35.786,
+      35.602
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sea-fleet",
+     "type": "sail",
+     "path": [
+      [
+       35.3,
+       36.0
+      ],
+      [
+       35.786,
+       35.602
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      36.228426,
+      34.972476
+     ],
+     "text": "Enemy fleet of 20 ships sighted",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1190,
+    "end": {
+     "year": -1185
+    }
+   },
+   "camera": {
+    "center": [
+     34.8,
+     35.6
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Ugarit",
+     "wikidata": "Q191369",
+     "role": "appealing for help",
+     "show": true
+    },
+    {
+     "name": "Alashiya",
+     "wikidata": "Q1760729",
+     "role": "asked about the fleet",
+     "show": true
+    },
+    {
+     "name": "Carchemish",
+     "wikidata": "Q283680",
+     "role": "viceroy gave only counsel"
+    }
+   ],
+   "features": {
+    "sea-route": {
+     "line": [
+      [
+       34.5,
+       36.4
+      ],
+      [
+       35.3,
+       36.0
+      ],
+      [
+       35.786,
+       35.602
+      ],
+      [
+       34.8,
+       35.5
+      ],
+      [
+       34.1148,
+       35.3019
+      ],
+      [
+       33.433,
+       35.1
+      ]
+     ]
+    },
+    "alashiya": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ugarit-falls",
+   "title": "Ugarit and Alashiya fall",
+   "time": "c. 1180 BC",
+   "narrative": "Neither Ugarit nor Alashiya, the copper kingdom of Cyprus, held out. Excavation shows Ugarit burnt and never rebuilt as a city, and the letters left in its kilns were never sent. Alashiya is named with the lands that could not stand, though how it ended is less clear. Pottery of Sardinian type found at a fortified Cypriot settlement has led some scholars to link the Sherden with the Nuragic world. The fleet's path from Ugarit to Cyprus below is a reconstruction.",
+   "positions": {
+    "sea-fleet": {
+     "at": [
+      33.433,
+      35.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sea-fleet",
+     "type": "sail",
+     "path": [
+      [
+       35.786,
+       35.602
+      ],
+      [
+       34.8,
+       35.5
+      ],
+      [
+       33.433,
+       35.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1180
+   },
+   "camera": {
+    "center": [
+     34.6,
+     35.4
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Ugarit",
+     "wikidata": "Q191369",
+     "role": "destroyed",
+     "show": true
+    },
+    {
+     "name": "Alashiya",
+     "wikidata": "Q1760729",
+     "role": "raided",
+     "show": true
+    },
+    {
+     "name": "Sherden",
+     "wikidata": "Q1894673",
+     "role": "possible Sardinian link"
+    }
+   ],
+   "features": {
+    "ugarit": {
+     "state": "destroyed"
+    },
+    "alashiya": {
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "amor",
+   "title": "A camp in Amurru",
+   "time": "c. 1179 BC",
+   "narrative": "In the eighth year of Ramesses III, the Medinet Habu text says, a conspiracy in the isles moved the lands. A camp was set up in one place in Amor, the land of Amurru on the Syrian coast, and its people were laid waste. The confederation named is the Peleset, Tjeker, Shekelesh, Denyen and Weshesh. The reliefs show women and children riding in ox-carts beside the warriors, so this was a movement of whole peoples by land and sea, not only a raid. The dating of Year 8 varies between about 1179 and 1175 BC in the sources.",
+   "positions": {
+    "sea-fleet": {
+     "state": "hidden"
+    },
+    "sea-land": {
+     "at": [
+      36.232,
+      34.57
+     ]
+    },
+    "sea-fleet2": {
+     "at": [
+      35.4,
+      34.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sea-land",
+     "type": "march",
+     "path": [
+      [
+       38.015,
+       36.83
+      ],
+      [
+       37.2,
+       35.7
+      ],
+      [
+       36.232,
+       34.57
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "sea-fleet2",
+     "type": "sail",
+     "path": [
+      [
+       35.786,
+       35.602
+      ],
+      [
+       35.3,
+       35.0
+      ],
+      [
+       35.4,
+       34.3
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": -1179,
+    "end": {
+     "year": -1178
+    }
+   },
+   "camera": {
+    "center": [
+     35.4,
+     34.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Sea Peoples",
+     "wikidata": "Q193850",
+     "role": "confederation",
+     "show": true
+    },
+    {
+     "name": "Amurru",
+     "wikidata": "Q481766",
+     "role": "where the camp stood",
+     "show": true
+    },
+    {
+     "name": "Tjeker",
+     "wikidata": "Q2142852",
+     "role": "confederate"
+    },
+    {
+     "name": "Denyen",
+     "wikidata": "Q901929",
+     "role": "confederate"
+    },
+    {
+     "name": "Weshesh",
+     "wikidata": "Q25384507",
+     "role": "confederate"
+    }
+   ],
+   "features": {
+    "amor-area": {
+     "active": true,
+     "area": [
+      [
+       35.7349,
+       33.9035
+      ],
+      [
+       35.5803,
+       33.8997
+      ],
+      [
+       35.4483,
+       33.9666
+      ],
+      [
+       35.3817,
+       34.0825
+      ],
+      [
+       35.3856,
+       34.1687
+      ],
+      [
+       35.4628,
+       34.28
+      ],
+      [
+       36.0888,
+       34.7615
+      ],
+      [
+       36.1922,
+       34.7924
+      ],
+      [
+       36.3538,
+       34.7713
+      ],
+      [
+       36.7914,
+       34.591
+      ],
+      [
+       36.9065,
+       34.5004
+      ],
+      [
+       36.9308,
+       34.3287
+      ],
+      [
+       36.8006,
+       34.1934
+      ]
+     ]
+    },
+    "amurru": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "march-south",
+   "title": "Toward Egypt, by land and sea",
+   "time": "c. 1178 BC",
+   "narrative": "The Egyptian record says the invaders came on toward Egypt with fire prepared before them. The land force pressed south along the Levantine coast and the fleet kept pace offshore. The reliefs show Peleset and Tjeker with their families on ox-carts, so the column was slow and encumbered. Byblos, Ascalon and Hazor were among the places that fell in these years, though the archaeology of each destruction does not agree on one date. Ramesses III used the delay to build a fleet and prepare the frontier. The coastal route drawn here is reconstructed.",
+   "positions": {
+    "sea-land": {
+     "at": [
+      35.2,
+      33.3
+     ]
+    },
+    "sea-fleet2": {
+     "at": [
+      34.7,
+      33.3
+     ]
+    },
+    "egypt-army": {
+     "at": [
+      34.546,
+      31.662
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sea-land",
+     "type": "march",
+     "path": [
+      [
+       36.232,
+       34.57
+      ],
+      [
+       35.65,
+       34.117
+      ],
+      [
+       35.2,
+       33.3
+      ]
+     ]
+    },
+    {
+     "unit": "sea-fleet2",
+     "type": "sail",
+     "path": [
+      [
+       35.4,
+       34.3
+      ],
+      [
+       35.0,
+       33.9
+      ],
+      [
+       34.7,
+       33.3
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "egypt-army",
+     "type": "march",
+     "path": [
+      [
+       32.6,
+       31.05
+      ],
+      [
+       33.6,
+       31.3
+      ],
+      [
+       34.546,
+       31.662
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": -1178
+   },
+   "camera": {
+    "center": [
+     34.8,
+     33.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Sea Peoples",
+     "wikidata": "Q193850",
+     "role": "advancing",
+     "show": true
+    },
+    {
+     "name": "Byblos",
+     "wikidata": "Q173532",
+     "role": "coastal city on the route"
+    },
+    {
+     "name": "Ramesses III",
+     "wikidata": "Q1528",
+     "role": "pharaoh preparing the frontier"
+    }
+   ],
+   "features": {
+    "land-route": {
+     "active": true,
+     "line": [
+      [
+       36.232,
+       34.57
+      ],
+      [
+       35.9402,
+       34.3438
+      ],
+      [
+       35.65,
+       34.117
+      ],
+      [
+       35.4821,
+       33.8116
+      ],
+      [
+       35.3155,
+       33.5059
+      ],
+      [
+       35.15,
+       33.2
+      ],
+      [
+       35.2417,
+       32.9835
+      ],
+      [
+       35.333,
+       32.767
+      ]
+     ]
+    },
+    "byblos": {
+     "active": true
+    },
+    "ascalon": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "djahy",
+   "title": "The land battle in Djahy",
+   "time": "c. 1178 BC",
+   "narrative": "Ramesses III met the land army on the eastern frontier of his empire, in Djahy, the Egyptian name for the coast of Canaan and southern Lebanon. The Medinet Habu reliefs show the Egyptians routing the ox-cart columns and taking many bound prisoners, among them chiefs of Hatti, Amor and the Shasu, as well as Tjeker, Peleset and Sherden and Teresh described as of the sea. Almost everything known comes from the temple walls, which are royal propaganda. The battle is placed on a regional point, so the exact field is unknown.",
+   "positions": {
+    "egypt-army": {
+     "at": [
+      35.065625,
+      32.497204
+     ]
+    },
+    "sea-land": {
+     "at": [
+      35.333,
+      32.767
+     ],
+     "state": "routed"
+    },
+    "sea-fleet2": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "egypt-army",
+     "type": "march",
+     "path": [
+      [
+       34.546,
+       31.662
+      ],
+      [
+       34.916,
+       32.617
+      ],
+      [
+       35.065625,
+       32.497204
+      ]
+     ]
+    },
+    {
+     "unit": "sea-land",
+     "type": "attack",
+     "path": [
+      [
+       35.2,
+       33.3
+      ],
+      [
+       35.333,
+       32.767
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": -1178
+   },
+   "camera": {
+    "center": [
+     34.9,
+     32.6
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Djahy",
+     "wikidata": "Q844639",
+     "role": "land battle",
+     "show": false
+    },
+    {
+     "name": "Ramesses III",
+     "wikidata": "Q1528",
+     "role": "victorious pharaoh"
+    },
+    {
+     "name": "Peleset",
+     "wikidata": "Q193776",
+     "role": "defeated"
+    },
+    {
+     "name": "Tjeker",
+     "wikidata": "Q2142852",
+     "role": "defeated"
+    }
+   ],
+   "features": {
+    "djahy": {
+     "active": true
+    },
+    "land-route": {
+     "line": [
+      [
+       36.232,
+       34.57
+      ],
+      [
+       35.9402,
+       34.3438
+      ],
+      [
+       35.65,
+       34.117
+      ],
+      [
+       35.4821,
+       33.8116
+      ],
+      [
+       35.3155,
+       33.5059
+      ],
+      [
+       35.15,
+       33.2
+      ],
+      [
+       35.2417,
+       32.9835
+      ],
+      [
+       35.333,
+       32.767
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "delta",
+   "title": "The ambush in the Nile mouths",
+   "time": "c. 1178-1175 BC",
+   "narrative": "The inscriptions say Ramesses built a fleet for the occasion, hid it in the mouths of the Nile and set coast watchers. When the enemy fleet entered, it was ambushed, its ships were overturned, and the crews were dragged ashore and killed. Papyrus Harris I suggests a punitive voyage as well: the king claims he killed the Denyen in their isles and burned Tjeker and Peleset. The fighting was on the eastern Delta shore and on the Syrian frontier; the sources give no precise site, so the fleet's approach is a reconstruction.",
+   "positions": {
+    "sea-fleet2": {
+     "at": [
+      32.1,
+      31.48
+     ],
+     "state": "sunk"
+    },
+    "sea-land": {
+     "state": "hidden"
+    },
+    "egypt-fleet": {
+     "at": [
+      32.416357,
+      31.569932
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sea-fleet2",
+     "type": "sail",
+     "path": [
+      [
+       34.7,
+       33.3
+      ],
+      [
+       34.9,
+       35.2
+      ],
+      [
+       33.8,
+       33.9
+      ],
+      [
+       32.7,
+       32.4
+      ],
+      [
+       31.6,
+       31.9
+      ],
+      [
+       32.1,
+       31.48
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "egypt-fleet",
+     "type": "sail",
+     "path": [
+      [
+       32.6,
+       31.05
+      ],
+      [
+       31.95,
+       31.5
+      ],
+      [
+       32.416357,
+       31.569932
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": -1178,
+    "end": {
+     "year": -1175
+    }
+   },
+   "camera": {
+    "center": [
+     32.6,
+     31.6
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Battle of the Delta",
+     "wikidata": "Q1036947",
+     "role": "naval battle"
+    },
+    {
+     "name": "Ramesses III",
+     "wikidata": "Q1528",
+     "role": "pharaoh"
+    },
+    {
+     "name": "Pelusium",
+     "wikidata": "Q1145715",
+     "role": "frontier fortress"
+    }
+   ],
+   "features": {
+    "delta": {
+     "active": true
+    },
+    "pelusium": {
+     "active": true
+    },
+    "sea-route": {
+     "line": [
+      [
+       34.5,
+       36.4
+      ],
+      [
+       35.3,
+       36.0
+      ],
+      [
+       35.786,
+       35.602
+      ],
+      [
+       34.8,
+       35.5
+      ],
+      [
+       34.1148,
+       35.3019
+      ],
+      [
+       33.433,
+       35.1
+      ],
+      [
+       33.6178,
+       34.5001
+      ],
+      [
+       33.8,
+       33.9
+      ],
+      [
+       33.2453,
+       33.1512
+      ],
+      [
+       32.7,
+       32.4
+      ],
+      [
+       32.1485,
+       32.1512
+      ],
+      [
+       31.6,
+       31.9
+      ],
+      [
+       31.1,
+       31.45
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Prisoners, settlers and a changed coast",
+   "time": "c. 1175 BC",
+   "narrative": "Ramesses had the victory carved at Medinet Habu in Upper Egypt, and Papyrus Harris I says he settled captured Sherden and Weshesh in Egypt. The Peleset are generally linked with the Philistines of the southern Levantine coast, though the sources do not say Ramesses planted them there. Hatti, Ugarit, Ascalon and Hazor had all gone under, yet Egypt and Carchemish survived. The Egyptians recorded further campaigns in later years, and modern scholars debate whether the Sea Peoples caused the Bronze Age collapse or were swept up in it.",
+   "positions": {
+    "sea-fleet2": {
+     "state": "hidden"
+    },
+    "egypt-fleet": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": -1175
+   },
+   "camera": {
+    "center": [
+     34.5,
+     31.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Ramesses III",
+     "wikidata": "Q1528",
+     "role": "pharaoh",
+     "show": true
+    },
+    {
+     "name": "Medinet Habu",
+     "wikidata": "Q932622",
+     "role": "temple recording the victory"
+    },
+    {
+     "name": "Peleset",
+     "wikidata": "Q193776",
+     "role": "Philistines of the southern coast"
+    },
+    {
+     "name": "Sea Peoples",
+     "wikidata": "Q193850",
+     "role": "confederation"
+    }
+   ],
+   "features": {
+    "medinet": {
+     "active": true
+    },
+    "philistia": {
+     "active": true,
+     "area": [
+      [
+       34.9242,
+       31.5311
+      ],
+      [
+       34.8467,
+       31.4225
+      ],
+      [
+       34.7013,
+       31.395
+      ],
+      [
+       34.4134,
+       31.546
+      ],
+      [
+       34.3561,
+       31.6528
+      ],
+      [
+       34.7334,
+       32.6676
+      ],
+      [
+       34.7982,
+       32.7449
+      ],
+      [
+       34.9034,
+       32.7785
+      ],
+      [
+       35.0437,
+       32.7381
+      ],
+      [
+       35.1079,
+       32.6257
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

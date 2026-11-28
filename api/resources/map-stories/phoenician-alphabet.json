@@ -1,0 +1,4039 @@
+{
+ "schema": 3,
+ "slug": "phoenician-alphabet",
+ "kind": "diffusion",
+ "entity": {
+  "name": "Phoenician alphabet",
+  "wikidata": "Q26752"
+ },
+ "title": "The Phoenician alphabet and its offspring, 1050–500 BC",
+ "date_label": "1100–500 BC",
+ "year": -1100,
+ "period": {
+  "start": {
+   "year": -1100
+  },
+  "end": {
+   "year": -500
+  }
+ },
+ "camera": {
+  "center": [
+   22.0,
+   37.0
+  ],
+  "zoom": 3.6
+ },
+ "intro": "The Phoenician alphabet, of 22 consonant letters written from right to left, took shape on the coast of present-day Lebanon in the\n            centuries after the Bronze Age collapse, as a direct heir to the Proto-Canaanite scratchings of Sinai and Canaan. It\n            was one of the first alphabets, and its simplicity let ordinary people learn to write at a time when other scripts\n            needed years of training. Carried by merchants along the sea lanes of the Mediterranean, it was reshaped by Greeks, who\n            added vowels, and by Aramaic speakers who took it inland. This story follows the main steps of that spread to about\n            500 BC, using the finds the sources name.",
+ "outcome": "By 500 BC the letters had travelled from Byblos to Cadiz and Etruria, and given rise to the Greek and Aramaic lines from which most alphabets descend.",
+ "uncertainty": "All sea lanes, the lane inland to the Syro-Hittite courts, and every shaded area of use are reconstructions, drawn\n            between the named find-spots; the sources give no routes. The 1050 BC start is a convention (no 11th-century inscription is\n            secure; the oldest are 10th-century), and the date of the Ahiram sarcophagus is disputed. The place where Greeks first took\n            the script is not known, and Euboea is only a likely centre. The kinship of Anatolian, Etruscan and Paleohispanic scripts\n            with the Greek and Phoenician ones is argued. A possible Aramaic origin of Brahmi is unproven, so the story stops short\n            of India.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Phoenician use",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Greek-derived use",
+   "style": "fill"
+  },
+  {
+   "swatch": "#047857",
+   "label": "Etruscan, Iberian and Aramaic use",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Sea lane (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Phoenician alphabet — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Phoenician_alphabet",
+   "kind": "web"
+  },
+  {
+   "title": "Greek alphabet — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Greek_alphabet",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ph",
+   "name": "Phoenician",
+   "color": "#b45309",
+   "polity": {
+    "name": "Phoenicia",
+    "wikidata": "Q41642"
+   }
+  },
+  {
+   "id": "gr",
+   "name": "Greek",
+   "color": "#1d4ed8"
+  },
+  {
+   "id": "et",
+   "name": "Etruscan",
+   "color": "#047857"
+  },
+  {
+   "id": "ib",
+   "name": "Iberian",
+   "color": "#7c3aed"
+  },
+  {
+   "id": "ar",
+   "name": "Aramaic",
+   "color": "#be123c"
+  }
+ ],
+ "units": [
+  {
+   "id": "traders",
+   "side": "ph",
+   "kind": "merchant_ship",
+   "label": "Phoenician traders"
+  },
+  {
+   "id": "greeks",
+   "side": "gr",
+   "kind": "merchant_ship",
+   "label": "Greek seafarers"
+  }
+ ],
+ "features": [
+  {
+   "id": "sinai",
+   "kind": "site",
+   "label": "Sinai (Proto-Sinaitic)",
+   "at": [
+    33.45819,
+    29.03053
+   ],
+   "active": false,
+   "entity": {
+    "name": "Proto-Sinaitic script",
+    "wikidata": "Q1065250"
+   }
+  },
+  {
+   "id": "alkhader",
+   "kind": "site",
+   "label": "al-Khader arrowheads",
+   "at": [
+    35.16644,
+    31.69274
+   ],
+   "active": false,
+   "entity": {
+    "name": "al-Khader",
+    "wikidata": "Q1996562"
+   }
+  },
+  {
+   "id": "byblos",
+   "kind": "city",
+   "label": "Byblos",
+   "at": [
+    35.65,
+    34.11667
+   ],
+   "active": false,
+   "entity": {
+    "name": "Byblos",
+    "wikidata": "Q173532"
+   }
+  },
+  {
+   "id": "ahiram",
+   "kind": "site",
+   "label": "Ahiram sarcophagus",
+   "at": [
+    35.736902,
+    34.170629
+   ],
+   "entity": {
+    "name": "Sarcophagus of Ahiram",
+    "wikidata": "Q1972397"
+   },
+   "active": false
+  },
+  {
+   "id": "sidon",
+   "kind": "port",
+   "label": "Sidon",
+   "at": [
+    35.37583,
+    33.56056
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sidon",
+    "wikidata": "Q163490"
+   }
+  },
+  {
+   "id": "tyre",
+   "kind": "port",
+   "label": "Tyre",
+   "at": [
+    35.1964,
+    33.27212
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tyre"
+   }
+  },
+  {
+   "id": "kition",
+   "kind": "port",
+   "label": "Kition",
+   "at": [
+    33.5615,
+    34.91991
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kition"
+   }
+  },
+  {
+   "id": "zincirli",
+   "kind": "site",
+   "label": "Zincirli (Kilamuwa stela)",
+   "at": [
+    36.67673,
+    37.10392
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zincirli"
+   }
+  },
+  {
+   "id": "karatepe",
+   "kind": "site",
+   "label": "Karatepe",
+   "at": [
+    36.25375,
+    37.29585
+   ],
+   "active": false,
+   "entity": {
+    "name": "Karatepe"
+   }
+  },
+  {
+   "id": "nora",
+   "kind": "port",
+   "label": "Nora",
+   "at": [
+    9.01638,
+    38.98442
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nora"
+   }
+  },
+  {
+   "id": "tharros",
+   "kind": "port",
+   "label": "Tharros",
+   "at": [
+    8.44112,
+    39.87466
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tharros"
+   }
+  },
+  {
+   "id": "motya",
+   "kind": "port",
+   "label": "Motya",
+   "at": [
+    12.46864,
+    37.86715
+   ],
+   "active": false,
+   "entity": {
+    "name": "Motya"
+   }
+  },
+  {
+   "id": "carthage",
+   "kind": "port",
+   "label": "Carthage",
+   "at": [
+    10.32346,
+    36.85256
+   ],
+   "active": false,
+   "entity": {
+    "name": "Carthage",
+    "wikidata": "Q6343"
+   }
+  },
+  {
+   "id": "cadiz",
+   "kind": "port",
+   "label": "Cadiz",
+   "at": [
+    -6.2929,
+    36.52974
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cadiz"
+   }
+  },
+  {
+   "id": "chalcis",
+   "kind": "port",
+   "label": "Chalcis",
+   "at": [
+    23.59461,
+    38.46227
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chalcis"
+   }
+  },
+  {
+   "id": "athens",
+   "kind": "city",
+   "label": "Athens (Dipylon vase)",
+   "at": [
+    23.73483,
+    37.97556
+   ],
+   "active": false,
+   "entity": {
+    "name": "Athens"
+   }
+  },
+  {
+   "id": "ischia",
+   "kind": "port",
+   "label": "Ischia",
+   "at": [
+    13.89556,
+    40.73111
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ischia",
+    "wikidata": "Q189387"
+   }
+  },
+  {
+   "id": "cumae",
+   "kind": "port",
+   "label": "Cumae",
+   "at": [
+    14.05361,
+    40.84861
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cumae"
+   }
+  },
+  {
+   "id": "gordion",
+   "kind": "city",
+   "label": "Gordion",
+   "at": [
+    31.9782,
+    39.65051
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gordion"
+   }
+  },
+  {
+   "id": "sardis",
+   "kind": "city",
+   "label": "Sardis",
+   "at": [
+    28.04017,
+    38.48845
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sardis"
+   }
+  },
+  {
+   "id": "damascus",
+   "kind": "city",
+   "label": "Damascus",
+   "at": [
+    36.30958,
+    33.51307
+   ],
+   "active": false,
+   "entity": {
+    "name": "Damascus"
+   }
+  },
+  {
+   "id": "pyrgi",
+   "kind": "site",
+   "label": "Pyrgi tablets",
+   "at": [
+    11.96242,
+    42.01582
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pyrgi"
+   }
+  },
+  {
+   "id": "lanew",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Phoenician sea lane west (reconstructed)",
+   "line": [
+    [
+     35.1964,
+     33.2721
+    ],
+    [
+     34.6,
+     33.9
+    ],
+    [
+     34.0,
+     34.6
+    ],
+    [
+     33.5615,
+     34.9199
+    ],
+    [
+     32.6662,
+     34.7747
+    ],
+    [
+     31.7741,
+     34.6229
+    ],
+    [
+     30.8853,
+     34.4647
+    ],
+    [
+     30.0,
+     34.3
+    ],
+    [
+     29.0002,
+     34.3163
+    ],
+    [
+     28.0001,
+     34.3244
+    ],
+    [
+     26.9999,
+     34.3244
+    ],
+    [
+     25.9998,
+     34.3163
+    ],
+    [
+     25.0,
+     34.3
+    ],
+    [
+     24.0053,
+     34.4037
+    ],
+    [
+     23.0083,
+     34.4992
+    ],
+    [
+     22.009,
+     34.5867
+    ],
+    [
+     21.0078,
+     34.666
+    ],
+    [
+     20.0047,
+     34.7371
+    ],
+    [
+     19.0,
+     34.8
+    ],
+    [
+     18.0883,
+     34.9939
+    ],
+    [
+     17.1723,
+     35.1809
+    ],
+    [
+     16.2522,
+     35.3609
+    ],
+    [
+     15.3281,
+     35.534
+    ],
+    [
+     14.4,
+     35.7
+    ],
+    [
+     13.8038,
+     36.2015
+    ],
+    [
+     13.2,
+     36.7
+    ],
+    [
+     12.8372,
+     37.2841
+    ],
+    [
+     12.4686,
+     37.8672
+    ],
+    [
+     11.4866,
+     38.0377
+    ],
+    [
+     10.5,
+     38.2
+    ],
+    [
+     9.9021,
+     38.4515
+    ],
+    [
+     9.3,
+     38.7
+    ],
+    [
+     9.4008,
+     38.15
+    ],
+    [
+     9.5,
+     37.6
+    ],
+    [
+     9.9138,
+     37.227
+    ],
+    [
+     10.3235,
+     36.8526
+    ],
+    [
+     9.2629,
+     36.941
+    ],
+    [
+     8.2001,
+     37.0201
+    ],
+    [
+     7.1351,
+     37.0896
+    ],
+    [
+     6.0683,
+     37.1496
+    ],
+    [
+     5.0,
+     37.2
+    ],
+    [
+     3.9939,
+     37.0968
+    ],
+    [
+     2.9907,
+     36.9852
+    ],
+    [
+     1.9905,
+     36.8651
+    ],
+    [
+     0.9935,
+     36.7367
+    ],
+    [
+     0.0,
+     36.6
+    ],
+    [
+     -1.0034,
+     36.475
+    ],
+    [
+     -2.0035,
+     36.3417
+    ],
+    [
+     -3.0,
+     36.2
+    ],
+    [
+     -3.8685,
+     36.1229
+    ],
+    [
+     -4.7352,
+     36.0396
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -6.2929,
+     36.5297
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "laneg",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Greek letters to Italy (reconstructed)",
+   "line": [
+    [
+     33.5615,
+     34.9199
+    ],
+    [
+     32.6751,
+     35.0497
+    ],
+    [
+     31.786,
+     35.173
+    ],
+    [
+     30.8943,
+     35.2898
+    ],
+    [
+     30.0,
+     35.4
+    ],
+    [
+     29.1543,
+     35.803
+    ],
+    [
+     28.3,
+     36.2
+    ],
+    [
+     27.335,
+     36.2744
+    ],
+    [
+     26.3683,
+     36.3411
+    ],
+    [
+     25.4,
+     36.4
+    ],
+    [
+     24.9039,
+     37.001
+    ],
+    [
+     24.4,
+     37.6
+    ],
+    [
+     23.9997,
+     38.0318
+    ],
+    [
+     23.5946,
+     38.4623
+    ],
+    [
+     23.8993,
+     37.9815
+    ],
+    [
+     24.2,
+     37.5
+    ],
+    [
+     23.6961,
+     36.901
+    ],
+    [
+     23.2,
+     36.3
+    ],
+    [
+     22.3495,
+     36.253
+    ],
+    [
+     21.5,
+     36.2
+    ],
+    [
+     20.7143,
+     36.5506
+    ],
+    [
+     19.9215,
+     36.8961
+    ],
+    [
+     19.1215,
+     37.2362
+    ],
+    [
+     18.3144,
+     37.5709
+    ],
+    [
+     17.5,
+     37.9
+    ],
+    [
+     16.5519,
+     38.0538
+    ],
+    [
+     15.6,
+     38.2
+    ],
+    [
+     15.4017,
+     38.8002
+    ],
+    [
+     15.2,
+     39.4
+    ],
+    [
+     14.7036,
+     39.9011
+    ],
+    [
+     14.2,
+     40.4
+    ],
+    [
+     13.8956,
+     40.7311
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lanen",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Letters to the Syro-Hittite courts (reconstructed)",
+   "line": [
+    [
+     35.65,
+     34.1167
+    ],
+    [
+     35.7072,
+     34.4306
+    ],
+    [
+     35.7649,
+     34.7446
+    ],
+    [
+     35.823,
+     35.0585
+    ],
+    [
+     35.8815,
+     35.3723
+    ],
+    [
+     35.9405,
+     35.6862
+    ],
+    [
+     36.0,
+     36.0
+    ],
+    [
+     36.0626,
+     36.324
+    ],
+    [
+     36.1258,
+     36.648
+    ],
+    [
+     36.1895,
+     36.9719
+    ],
+    [
+     36.2537,
+     37.2959
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "canaan",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Early alphabetic finds",
+   "area": [
+    [
+     33.9987,
+     28.7716
+    ],
+    [
+     33.7392,
+     28.5506
+    ],
+    [
+     33.2647,
+     28.5183
+    ],
+    [
+     32.905,
+     28.7926
+    ],
+    [
+     32.876,
+     29.2101
+    ],
+    [
+     35.0393,
+     34.3063
+    ],
+    [
+     35.3812,
+     34.6085
+    ],
+    [
+     35.883,
+     34.6208
+    ],
+    [
+     36.1831,
+     34.4282
+    ],
+    [
+     36.3014,
+     34.1303
+    ],
+    [
+     35.7635,
+     31.5122
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ph"
+  },
+  {
+   "id": "coast",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Phoenician coast",
+   "area": [
+    [
+     35.4825,
+     33.1477
+    ],
+    [
+     35.3549,
+     33.0372
+    ],
+    [
+     35.1151,
+     33.0111
+    ],
+    [
+     34.9209,
+     33.132
+    ],
+    [
+     34.8817,
+     33.332
+    ],
+    [
+     35.3837,
+     34.2724
+    ],
+    [
+     35.5315,
+     34.368
+    ],
+    [
+     35.7188,
+     34.3804
+    ],
+    [
+     35.9228,
+     34.2646
+    ],
+    [
+     35.9695,
+     34.0638
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ph"
+  },
+  {
+   "id": "cyprus",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Cyprus",
+   "area": [
+    [
+     34.6346,
+     34.8042
+    ],
+    [
+     33.1874,
+     34.4254
+    ],
+    [
+     33.0459,
+     34.4644
+    ],
+    [
+     32.1729,
+     35.173
+    ],
+    [
+     32.1288,
+     35.3396
+    ],
+    [
+     32.2407,
+     35.4835
+    ],
+    [
+     32.4447,
+     35.5219
+    ],
+    [
+     34.5502,
+     35.221
+    ],
+    [
+     34.731,
+     35.1216
+    ],
+    [
+     34.7663,
+     34.9458
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ph"
+  },
+  {
+   "id": "syro",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Syro-Hittite texts",
+   "area": [
+    [
+     36.0685,
+     34.021
+    ],
+    [
+     35.933,
+     33.8441
+    ],
+    [
+     35.7023,
+     33.7596
+    ],
+    [
+     35.3822,
+     33.8337
+    ],
+    [
+     35.2372,
+     34.0052
+    ],
+    [
+     34.8117,
+     36.8236
+    ],
+    [
+     34.8963,
+     37.0118
+    ],
+    [
+     35.0189,
+     37.1038
+    ],
+    [
+     36.0151,
+     37.6016
+    ],
+    [
+     36.2937,
+     37.6542
+    ],
+    [
+     36.9717,
+     37.3764
+    ],
+    [
+     37.0774,
+     37.2698
+    ],
+    [
+     37.1258,
+     37.0715
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ph"
+  },
+  {
+   "id": "aegean",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Aegean Greek use",
+   "area": [
+    [
+     25.8392,
+     35.9931
+    ],
+    [
+     25.3466,
+     35.8621
+    ],
+    [
+     24.9809,
+     35.9797
+    ],
+    [
+     23.2176,
+     37.6233
+    ],
+    [
+     23.0682,
+     37.855
+    ],
+    [
+     22.906,
+     38.4438
+    ],
+    [
+     22.9468,
+     38.648
+    ],
+    [
+     23.1818,
+     38.8951
+    ],
+    [
+     23.4213,
+     38.9846
+    ],
+    [
+     23.8168,
+     38.9732
+    ],
+    [
+     27.2428,
+     38.0042
+    ],
+    [
+     27.5472,
+     37.8217
+    ],
+    [
+     27.6786,
+     37.5386
+    ],
+    [
+     27.5265,
+     37.1596
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "gr"
+  },
+  {
+   "id": "etruria",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Etruscan use",
+   "area": [
+    [
+     12.5692,
+     41.5215
+    ],
+    [
+     12.3462,
+     41.2912
+    ],
+    [
+     12.0665,
+     41.2412
+    ],
+    [
+     11.7988,
+     41.3199
+    ],
+    [
+     11.2995,
+     41.6186
+    ],
+    [
+     10.7433,
+     42.2758
+    ],
+    [
+     10.7234,
+     42.4754
+    ],
+    [
+     10.8515,
+     42.6519
+    ],
+    [
+     11.0886,
+     42.7502
+    ],
+    [
+     12.295,
+     42.9514
+    ],
+    [
+     12.5853,
+     42.933
+    ],
+    [
+     12.7479,
+     42.8531
+    ],
+    [
+     12.8885,
+     42.5917
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "et"
+  },
+  {
+   "id": "anat",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Alphabets of Asia Minor",
+   "area": [
+    [
+     31.0953,
+     37.1
+    ],
+    [
+     30.7927,
+     36.8539
+    ],
+    [
+     30.3745,
+     36.7708
+    ],
+    [
+     27.1549,
+     37.2811
+    ],
+    [
+     26.6448,
+     37.5426
+    ],
+    [
+     26.5147,
+     38.0137
+    ],
+    [
+     26.727,
+     38.3393
+    ],
+    [
+     27.5921,
+     39.0121
+    ],
+    [
+     31.7022,
+     40.2432
+    ],
+    [
+     32.1938,
+     40.2579
+    ],
+    [
+     32.6993,
+     39.9495
+    ],
+    [
+     32.7549,
+     39.4569
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "gr"
+  },
+  {
+   "id": "westphoen",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Phoenician west",
+   "area": [
+    [
+     10.7312,
+     36.3151
+    ],
+    [
+     10.2741,
+     36.2246
+    ],
+    [
+     -6.2075,
+     35.9073
+    ],
+    [
+     -6.7839,
+     36.042
+    ],
+    [
+     -7.072,
+     36.4661
+    ],
+    [
+     -6.897,
+     36.9291
+    ],
+    [
+     -6.5111,
+     37.1312
+    ],
+    [
+     9.054,
+     39.6131
+    ],
+    [
+     12.7894,
+     38.4433
+    ],
+    [
+     13.2177,
+     38.0853
+    ],
+    [
+     13.241,
+     37.7133
+    ],
+    [
+     12.9948,
+     37.3958
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ph"
+  },
+  {
+   "id": "iberia",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Paleohispanic scripts",
+   "area": [
+    [
+     -6.0115,
+     36.0405
+    ],
+    [
+     -6.2824,
+     35.9904
+    ],
+    [
+     -6.5551,
+     36.0333
+    ],
+    [
+     -7.9811,
+     36.8212
+    ],
+    [
+     -8.1773,
+     37.1987
+    ],
+    [
+     -7.9842,
+     37.5778
+    ],
+    [
+     -1.8592,
+     42.0684
+    ],
+    [
+     -1.421,
+     42.1364
+    ],
+    [
+     0.7968,
+     41.9345
+    ],
+    [
+     1.1759,
+     41.8056
+    ],
+    [
+     1.3947,
+     41.5418
+    ],
+    [
+     1.3821,
+     41.2315
+    ],
+    [
+     0.1573,
+     38.3388
+    ],
+    [
+     -0.0415,
+     38.098
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ib"
+  },
+  {
+   "id": "aramaic",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Aramaic in use",
+   "area": [
+    [
+     35.607,
+     31.1961
+    ],
+    [
+     35.0794,
+     31.2742
+    ],
+    [
+     34.6837,
+     31.5832
+    ],
+    [
+     34.5461,
+     32.0257
+    ],
+    [
+     34.6252,
+     32.3259
+    ],
+    [
+     35.4682,
+     33.9196
+    ],
+    [
+     37.6382,
+     36.9212
+    ],
+    [
+     38.2231,
+     37.2785
+    ],
+    [
+     38.7825,
+     37.2772
+    ],
+    [
+     39.1167,
+     37.1412
+    ],
+    [
+     45.05,
+     33.1513
+    ],
+    [
+     45.3788,
+     32.5845
+    ],
+    [
+     45.1244,
+     31.9923
+    ],
+    [
+     44.4482,
+     31.7319
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ar"
+  }
+ ],
+ "steps": [
+  {
+   "id": "proto",
+   "title": "From Sinai to Canaan",
+   "time": "about 1100 BC",
+   "narrative": "Before the Phoenician script there was a cruder alphabet. Workers in the Sinai and in Canaan had scratched simple letter signs, loosely based on Egyptian hieroglyphs, from the Middle Bronze Age on, but the habit stayed rare until the small states of Syria and the Levant grew up in the 13th and 12th centuries BC. Arrowheads found at al-Khader near Bethlehem, about 1100 BC, are the missing link between that Proto-Canaanite writing and the Phoenician letters proper. The story starts with these scattered scratches.",
+   "date": {
+    "year": -1100,
+    "end": {
+     "year": -1051
+    }
+   },
+   "camera": {
+    "center": [
+     34.8,
+     32.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Phoenician alphabet",
+     "wikidata": "Q26752",
+     "role": "the script"
+    },
+    {
+     "name": "Canaan",
+     "wikidata": "Q163329",
+     "role": "homeland of the script"
+    },
+    {
+     "name": "Proto-Canaanite script",
+     "wikidata": "Q1065250",
+     "role": "ancestor script"
+    }
+   ],
+   "features": {
+    "sinai": {
+     "active": true
+    },
+    "alkhader": {
+     "active": true
+    },
+    "canaan": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       33.9987,
+       28.7716
+      ],
+      [
+       33.7392,
+       28.5506
+      ],
+      [
+       33.2647,
+       28.5183
+      ],
+      [
+       32.905,
+       28.7926
+      ],
+      [
+       32.876,
+       29.2101
+      ],
+      [
+       35.0393,
+       34.3063
+      ],
+      [
+       35.3812,
+       34.6085
+      ],
+      [
+       35.883,
+       34.6208
+      ],
+      [
+       36.1831,
+       34.4282
+      ],
+      [
+       36.3014,
+       34.1303
+      ],
+      [
+       35.7635,
+       31.5122
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "byblos",
+   "title": "The script takes shape at Byblos",
+   "time": "about 1050–1000 BC",
+   "narrative": "By convention the Phoenician alphabet begins about 1050 BC, although no inscription is securely dated to the 11th century and the oldest belong to the 10th. Its 22 letters stood only for consonants and ran from right to left. The Ahiram sarcophagus at Byblos, around 1000 BC, already shows the fully formed script, though its date is argued over. Some early Byblian texts were cut over an older, still undeciphered local syllabary, so Proto-Canaanite may not be the whole ancestry.",
+   "date": {
+    "year": -1050,
+    "end": {
+     "year": -1000
+    }
+   },
+   "camera": {
+    "center": [
+     35.2,
+     33.2
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Phoenician alphabet",
+     "wikidata": "Q26752",
+     "role": "the script"
+    },
+    {
+     "name": "Phoenicia",
+     "wikidata": "Q41642",
+     "role": "the cities of the script",
+     "show": true
+    },
+    {
+     "name": "Byblos",
+     "wikidata": "Q173532",
+     "role": "oldest royal inscriptions"
+    },
+    {
+     "name": "Sarcophagus of Ahiram",
+     "wikidata": "Q1972397",
+     "role": "earliest long text"
+    }
+   ],
+   "features": {
+    "byblos": {
+     "active": true
+    },
+    "ahiram": {
+     "active": true
+    },
+    "coast": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       35.4825,
+       33.1477
+      ],
+      [
+       35.3549,
+       33.0372
+      ],
+      [
+       35.1151,
+       33.0111
+      ],
+      [
+       34.9209,
+       33.132
+      ],
+      [
+       34.8817,
+       33.332
+      ],
+      [
+       35.3837,
+       34.2724
+      ],
+      [
+       35.5315,
+       34.368
+      ],
+      [
+       35.7188,
+       34.3804
+      ],
+      [
+       35.9228,
+       34.2646
+      ],
+      [
+       35.9695,
+       34.0638
+      ]
+     ]
+    },
+    "sinai": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "sea",
+   "title": "Traders carry it to Cyprus",
+   "time": "10th–9th centuries BC",
+   "narrative": "The alphabet's reach followed the ships of the coastal cities. Only a few dozen signs had to be learned, against hundreds in cuneiform or hieroglyphs, and that made it easy to take up wherever merchants called. Cyprus, a few days' sail west of Tyre, was the first great stage on the route. The sources trace the lanes only in outline, so the line drawn here is a plausible track, not a documented one.",
+   "positions": {
+    "traders": {
+     "at": [
+      33.5615,
+      34.91991
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "traders",
+     "type": "sail",
+     "path": [
+      [
+       35.1964,
+       33.27212
+      ],
+      [
+       34.6,
+       33.9
+      ],
+      [
+       34.0,
+       34.6
+      ],
+      [
+       33.5615,
+       34.91991
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -950,
+    "end": {
+     "year": -850
+    }
+   },
+   "camera": {
+    "center": [
+     34.4,
+     34.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Phoenician alphabet",
+     "wikidata": "Q26752",
+     "role": "the script"
+    },
+    {
+     "name": "Phoenicia",
+     "wikidata": "Q41642",
+     "role": "seafaring merchants",
+     "show": true
+    },
+    {
+     "name": "Sidon",
+     "wikidata": "Q163490",
+     "role": "Phoenician city"
+    }
+   ],
+   "features": {
+    "tyre": {
+     "active": true
+    },
+    "sidon": {
+     "active": true
+    },
+    "kition": {
+     "active": true
+    },
+    "lanew": {
+     "active": true,
+     "line": [
+      [
+       35.1964,
+       33.2721
+      ],
+      [
+       34.9986,
+       33.4817
+      ],
+      [
+       34.7998,
+       33.691
+      ],
+      [
+       34.6,
+       33.9
+      ],
+      [
+       34.4011,
+       34.1337
+      ],
+      [
+       34.2011,
+       34.367
+      ],
+      [
+       34.0,
+       34.6
+      ],
+      [
+       33.7812,
+       34.7602
+      ],
+      [
+       33.5615,
+       34.9199
+      ]
+     ]
+    },
+    "cyprus": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       34.6346,
+       34.8042
+      ],
+      [
+       33.1874,
+       34.4254
+      ],
+      [
+       33.0459,
+       34.4644
+      ],
+      [
+       32.1729,
+       35.173
+      ],
+      [
+       32.1288,
+       35.3396
+      ],
+      [
+       32.2407,
+       35.4835
+      ],
+      [
+       32.4447,
+       35.5219
+      ],
+      [
+       34.5502,
+       35.221
+      ],
+      [
+       34.731,
+       35.1216
+      ],
+      [
+       34.7663,
+       34.9458
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "anatolia",
+   "title": "Inscriptions in the Syro-Hittite states",
+   "time": "9th–8th centuries BC",
+   "narrative": "North of Phoenicia the script was cut into the stone of local rulers. The Kilamuwa stela from Zincirli is dated to the 9th century BC, and the bilingual from Karatepe and the Phoenician-Luwian text from Cineköy to the 8th. Kings who spoke other languages used the new letters because they were already the way scribes in the cities of the coast wrote. These finds show the alphabet working at a royal court far from its home.",
+   "date": {
+    "year": -850,
+    "end": {
+     "year": -700
+    }
+   },
+   "camera": {
+    "center": [
+     35.8,
+     36.2
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Phoenician alphabet",
+     "wikidata": "Q26752",
+     "role": "the script"
+    },
+    {
+     "name": "Neo-Hittite states",
+     "wikidata": "Q770281",
+     "role": "rulers who commissioned texts"
+    }
+   ],
+   "features": {
+    "zincirli": {
+     "active": true
+    },
+    "karatepe": {
+     "active": true
+    },
+    "syro": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       36.0685,
+       34.021
+      ],
+      [
+       35.933,
+       33.8441
+      ],
+      [
+       35.7023,
+       33.7596
+      ],
+      [
+       35.3822,
+       33.8337
+      ],
+      [
+       35.2372,
+       34.0052
+      ],
+      [
+       34.8117,
+       36.8236
+      ],
+      [
+       34.8963,
+       37.0118
+      ],
+      [
+       35.0189,
+       37.1038
+      ],
+      [
+       36.0151,
+       37.6016
+      ],
+      [
+       36.2937,
+       37.6542
+      ],
+      [
+       36.9717,
+       37.3764
+      ],
+      [
+       37.0774,
+       37.2698
+      ],
+      [
+       37.1258,
+       37.0715
+      ]
+     ]
+    },
+    "lanen": {
+     "active": true,
+     "line": [
+      [
+       35.65,
+       34.1167
+      ],
+      [
+       35.7072,
+       34.4306
+      ],
+      [
+       35.7649,
+       34.7446
+      ],
+      [
+       35.823,
+       35.0585
+      ],
+      [
+       35.8815,
+       35.3723
+      ],
+      [
+       35.9405,
+       35.6862
+      ],
+      [
+       36.0,
+       36.0
+      ],
+      [
+       36.0626,
+       36.324
+      ],
+      [
+       36.1258,
+       36.648
+      ],
+      [
+       36.1895,
+       36.9719
+      ],
+      [
+       36.2537,
+       37.2959
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "west1",
+   "title": "Sardinia and the central sea",
+   "time": "about 800–700 BC",
+   "narrative": "The Nora stone from Sardinia, around 800 BC, is one of the earliest Phoenician inscriptions in the west. Traders working the metal routes left texts at Nora and, later, at Tharros, and Motya off Sicily became a Phoenician base in the same sea. The line drawn here, from Cyprus past Crete and Malta to Sardinia and Sicily, is a reconstruction of where ships would have gone, anchored by the finds.",
+   "positions": {
+    "traders": {
+     "at": [
+      10.32346,
+      36.85256
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "traders",
+     "type": "sail",
+     "path": [
+      [
+       33.5615,
+       34.91991
+      ],
+      [
+       30.0,
+       34.3
+      ],
+      [
+       25.0,
+       34.3
+      ],
+      [
+       19.0,
+       34.8
+      ],
+      [
+       14.4,
+       35.7
+      ],
+      [
+       13.2,
+       36.7
+      ],
+      [
+       12.46864,
+       37.86715
+      ],
+      [
+       10.5,
+       38.2
+      ],
+      [
+       9.3,
+       38.7
+      ],
+      [
+       9.5,
+       37.6
+      ],
+      [
+       10.32346,
+       36.85256
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -800,
+    "end": {
+     "year": -700
+    }
+   },
+   "camera": {
+    "center": [
+     16.0,
+     37.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Phoenician alphabet",
+     "wikidata": "Q26752",
+     "role": "the script"
+    },
+    {
+     "name": "Phoenicia",
+     "wikidata": "Q41642",
+     "role": "trading cities",
+     "show": true
+    }
+   ],
+   "features": {
+    "lanew": {
+     "line": [
+      [
+       35.1964,
+       33.2721
+      ],
+      [
+       34.9986,
+       33.4817
+      ],
+      [
+       34.7998,
+       33.691
+      ],
+      [
+       34.6,
+       33.9
+      ],
+      [
+       34.4011,
+       34.1337
+      ],
+      [
+       34.2011,
+       34.367
+      ],
+      [
+       34.0,
+       34.6
+      ],
+      [
+       33.7812,
+       34.7602
+      ],
+      [
+       33.5615,
+       34.9199
+      ],
+      [
+       33.1632,
+       34.8562
+      ],
+      [
+       32.7655,
+       34.7911
+      ],
+      [
+       32.3685,
+       34.7248
+      ],
+      [
+       31.9721,
+       34.6572
+      ],
+      [
+       31.5763,
+       34.5883
+      ],
+      [
+       31.1812,
+       34.5181
+      ],
+      [
+       30.7868,
+       34.4467
+      ],
+      [
+       30.3931,
+       34.374
+      ],
+      [
+       30.0,
+       34.3
+      ],
+      [
+       29.5835,
+       34.3078
+      ],
+      [
+       29.1669,
+       34.3141
+      ],
+      [
+       28.7502,
+       34.3191
+      ],
+      [
+       28.3335,
+       34.3226
+      ],
+      [
+       27.9167,
+       34.3247
+      ],
+      [
+       27.5,
+       34.3254
+      ],
+      [
+       27.0833,
+       34.3247
+      ],
+      [
+       26.6665,
+       34.3226
+      ],
+      [
+       26.2498,
+       34.3191
+      ],
+      [
+       25.8331,
+       34.3141
+      ],
+      [
+       25.4165,
+       34.3078
+      ],
+      [
+       25.0,
+       34.3
+      ],
+      [
+       24.574,
+       34.3454
+      ],
+      [
+       24.1476,
+       34.3893
+      ],
+      [
+       23.7207,
+       34.4318
+      ],
+      [
+       23.2934,
+       34.4728
+      ],
+      [
+       22.8656,
+       34.5122
+      ],
+      [
+       22.4375,
+       34.5502
+      ],
+      [
+       22.009,
+       34.5867
+      ],
+      [
+       21.5801,
+       34.6217
+      ],
+      [
+       21.1509,
+       34.6552
+      ],
+      [
+       20.7214,
+       34.6872
+      ],
+      [
+       20.2915,
+       34.7177
+      ],
+      [
+       19.8613,
+       34.7466
+      ],
+      [
+       19.4308,
+       34.7741
+      ],
+      [
+       19.0,
+       34.8
+      ],
+      [
+       18.5861,
+       34.889
+      ],
+      [
+       18.1713,
+       34.9765
+      ],
+      [
+       17.7557,
+       35.0627
+      ],
+      [
+       17.3392,
+       35.1474
+      ],
+      [
+       16.9218,
+       35.2307
+      ],
+      [
+       16.5036,
+       35.3125
+      ],
+      [
+       16.0845,
+       35.3929
+      ],
+      [
+       15.6646,
+       35.4719
+      ],
+      [
+       15.2439,
+       35.5494
+      ],
+      [
+       14.8223,
+       35.6254
+      ],
+      [
+       14.4,
+       35.7
+      ],
+      [
+       14.1029,
+       35.9511
+      ],
+      [
+       13.8038,
+       36.2015
+      ],
+      [
+       13.5029,
+       36.4511
+      ],
+      [
+       13.2,
+       36.7
+      ],
+      [
+       13.0193,
+       36.9922
+      ],
+      [
+       12.8372,
+       37.2841
+      ],
+      [
+       12.6536,
+       37.5758
+      ],
+      [
+       12.4686,
+       37.8672
+      ],
+      [
+       12.0764,
+       37.9363
+      ],
+      [
+       11.6833,
+       38.0042
+      ],
+      [
+       11.2896,
+       38.0708
+      ],
+      [
+       10.8951,
+       38.1361
+      ],
+      [
+       10.5,
+       38.2
+      ],
+      [
+       10.1018,
+       38.368
+      ],
+      [
+       9.7018,
+       38.5347
+      ],
+      [
+       9.3,
+       38.7
+      ],
+      [
+       9.3506,
+       38.425
+      ],
+      [
+       9.4008,
+       38.15
+      ],
+      [
+       9.4506,
+       37.875
+      ],
+      [
+       9.5,
+       37.6
+      ],
+      [
+       9.7763,
+       37.3515
+      ],
+      [
+       10.0508,
+       37.1023
+      ],
+      [
+       10.3235,
+       36.8526
+      ]
+     ]
+    },
+    "nora": {
+     "active": true
+    },
+    "tharros": {
+     "active": true
+    },
+    "motya": {
+     "active": true
+    },
+    "carthage": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "euboea",
+   "title": "Greeks adopt the letters",
+   "time": "about 800–750 BC",
+   "narrative": "Greeks took the Phoenician letters, which they called Phoenician letters themselves, around 800 BC, probably in the Aegean world of Euboea, and adapted them. Letters for sounds that Greek lacked were given vowel values, so that the script could mark vowels for the first time. The earliest samples reach back to about 775 BC, and the substantial texts on the Dipylon vase at Athens and the cup of Nestor from about 740 or 730. Herodotus later credited the prince Cadmus with bringing the letters.",
+   "positions": {
+    "traders": {
+     "state": "hidden"
+    },
+    "greeks": {
+     "at": [
+      23.59461,
+      38.46227
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "greeks",
+     "type": "sail",
+     "path": [
+      [
+       33.5615,
+       34.91991
+      ],
+      [
+       30.0,
+       35.4
+      ],
+      [
+       28.3,
+       36.2
+      ],
+      [
+       25.4,
+       36.4
+      ],
+      [
+       24.4,
+       37.6
+      ],
+      [
+       23.59461,
+       38.46227
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -800,
+    "end": {
+     "year": -740
+    }
+   },
+   "camera": {
+    "center": [
+     27.0,
+     37.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Phoenician alphabet",
+     "wikidata": "Q26752",
+     "role": "the script"
+    },
+    {
+     "name": "Greek alphabet",
+     "wikidata": "Q8216",
+     "role": "the adapted script"
+    },
+    {
+     "name": "Euboea",
+     "wikidata": "Q173096",
+     "role": "likely early centre"
+    },
+    {
+     "name": "Herodotus",
+     "wikidata": "Q26825",
+     "role": "gave the Cadmus tradition"
+    }
+   ],
+   "features": {
+    "laneg": {
+     "active": true,
+     "line": [
+      [
+       33.5615,
+       34.9199
+      ],
+      [
+       33.1679,
+       34.9784
+      ],
+      [
+       32.7738,
+       35.0356
+      ],
+      [
+       32.3791,
+       35.0915
+      ],
+      [
+       31.9838,
+       35.1461
+      ],
+      [
+       31.5881,
+       35.1995
+      ],
+      [
+       31.1918,
+       35.2516
+      ],
+      [
+       30.795,
+       35.3023
+      ],
+      [
+       30.3977,
+       35.3518
+      ],
+      [
+       30.0,
+       35.4
+      ],
+      [
+       29.6627,
+       35.5619
+      ],
+      [
+       29.3241,
+       35.7229
+      ],
+      [
+       28.9841,
+       35.8829
+      ],
+      [
+       28.6427,
+       36.0419
+      ],
+      [
+       28.3,
+       36.2
+      ],
+      [
+       27.8867,
+       36.2329
+      ],
+      [
+       27.473,
+       36.2643
+      ],
+      [
+       27.059,
+       36.2943
+      ],
+      [
+       26.6447,
+       36.3229
+      ],
+      [
+       26.2301,
+       36.35
+      ],
+      [
+       25.8152,
+       36.3757
+      ],
+      [
+       25.4,
+       36.4
+      ],
+      [
+       25.2025,
+       36.6407
+      ],
+      [
+       25.0038,
+       36.881
+      ],
+      [
+       24.8038,
+       37.121
+      ],
+      [
+       24.6025,
+       37.3607
+      ],
+      [
+       24.4,
+       37.6
+      ],
+      [
+       24.1336,
+       37.888
+      ],
+      [
+       23.8652,
+       38.1755
+      ],
+      [
+       23.5946,
+       38.4623
+      ]
+     ]
+    },
+    "chalcis": {
+     "active": true
+    },
+    "athens": {
+     "active": true
+    },
+    "aegean": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       25.8392,
+       35.9931
+      ],
+      [
+       25.3466,
+       35.8621
+      ],
+      [
+       24.9809,
+       35.9797
+      ],
+      [
+       23.2176,
+       37.6233
+      ],
+      [
+       23.0682,
+       37.855
+      ],
+      [
+       22.906,
+       38.4438
+      ],
+      [
+       22.9468,
+       38.648
+      ],
+      [
+       23.1818,
+       38.8951
+      ],
+      [
+       23.4213,
+       38.9846
+      ],
+      [
+       23.8168,
+       38.9732
+      ],
+      [
+       27.2428,
+       38.0042
+      ],
+      [
+       27.5472,
+       37.8217
+      ],
+      [
+       27.6786,
+       37.5386
+      ],
+      [
+       27.5265,
+       37.1596
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "italy",
+   "title": "Greeks carry it to Italy",
+   "time": "about 775–700 BC",
+   "narrative": "The Greek alphabet then moved west. Early Greek texts turn up in the Bay of Naples, where settlers from Euboea were established on Ischia and at Cumae, and from there the letters were adopted by the Etruscans, whose earliest known alphabet tablet dates from about 700 BC. The Etruscan script and its Old Italic relatives later gave rise to the Latin alphabet. Which Greek dialect and which place passed the letters on is argued, so the route shown is a likely one.",
+   "positions": {
+    "greeks": {
+     "at": [
+      13.89556,
+      40.73111
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "greeks",
+     "type": "sail",
+     "path": [
+      [
+       23.59461,
+       38.46227
+      ],
+      [
+       24.2,
+       37.5
+      ],
+      [
+       23.2,
+       36.3
+      ],
+      [
+       21.5,
+       36.2
+      ],
+      [
+       17.5,
+       37.9
+      ],
+      [
+       15.6,
+       38.2
+      ],
+      [
+       15.2,
+       39.4
+      ],
+      [
+       14.2,
+       40.4
+      ],
+      [
+       13.89556,
+       40.73111
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -775,
+    "end": {
+     "year": -700
+    }
+   },
+   "camera": {
+    "center": [
+     17.0,
+     39.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Phoenician alphabet",
+     "wikidata": "Q26752",
+     "role": "the script"
+    },
+    {
+     "name": "Greek alphabet",
+     "wikidata": "Q8216",
+     "role": "source of the Italian scripts"
+    },
+    {
+     "name": "Etruscan alphabet",
+     "wikidata": "Q271565",
+     "role": "first Italian adaptation"
+    },
+    {
+     "name": "Ischia",
+     "wikidata": "Q189387",
+     "role": "Greek settlement"
+    }
+   ],
+   "features": {
+    "laneg": {
+     "line": [
+      [
+       33.5615,
+       34.9199
+      ],
+      [
+       33.1679,
+       34.9784
+      ],
+      [
+       32.7738,
+       35.0356
+      ],
+      [
+       32.3791,
+       35.0915
+      ],
+      [
+       31.9838,
+       35.1461
+      ],
+      [
+       31.5881,
+       35.1995
+      ],
+      [
+       31.1918,
+       35.2516
+      ],
+      [
+       30.795,
+       35.3023
+      ],
+      [
+       30.3977,
+       35.3518
+      ],
+      [
+       30.0,
+       35.4
+      ],
+      [
+       29.6627,
+       35.5619
+      ],
+      [
+       29.3241,
+       35.7229
+      ],
+      [
+       28.9841,
+       35.8829
+      ],
+      [
+       28.6427,
+       36.0419
+      ],
+      [
+       28.3,
+       36.2
+      ],
+      [
+       27.8867,
+       36.2329
+      ],
+      [
+       27.473,
+       36.2643
+      ],
+      [
+       27.059,
+       36.2943
+      ],
+      [
+       26.6447,
+       36.3229
+      ],
+      [
+       26.2301,
+       36.35
+      ],
+      [
+       25.8152,
+       36.3757
+      ],
+      [
+       25.4,
+       36.4
+      ],
+      [
+       25.2025,
+       36.6407
+      ],
+      [
+       25.0038,
+       36.881
+      ],
+      [
+       24.8038,
+       37.121
+      ],
+      [
+       24.6025,
+       37.3607
+      ],
+      [
+       24.4,
+       37.6
+      ],
+      [
+       24.1336,
+       37.888
+      ],
+      [
+       23.8652,
+       38.1755
+      ],
+      [
+       23.5946,
+       38.4623
+      ],
+      [
+       23.7982,
+       38.1419
+      ],
+      [
+       24.0,
+       37.8211
+      ],
+      [
+       24.2,
+       37.5
+      ],
+      [
+       23.9975,
+       37.2607
+      ],
+      [
+       23.7962,
+       37.021
+      ],
+      [
+       23.5962,
+       36.781
+      ],
+      [
+       23.3975,
+       36.5407
+      ],
+      [
+       23.2,
+       36.3
+      ],
+      [
+       22.7746,
+       36.2773
+      ],
+      [
+       22.3495,
+       36.253
+      ],
+      [
+       21.9246,
+       36.2273
+      ],
+      [
+       21.5,
+       36.2
+      ],
+      [
+       21.1437,
+       36.36
+      ],
+      [
+       20.786,
+       36.519
+      ],
+      [
+       20.4268,
+       36.6768
+      ],
+      [
+       20.0662,
+       36.8336
+      ],
+      [
+       19.704,
+       36.9893
+      ],
+      [
+       19.3404,
+       37.1439
+      ],
+      [
+       18.9753,
+       37.2974
+      ],
+      [
+       18.6087,
+       37.4498
+      ],
+      [
+       18.2406,
+       37.601
+      ],
+      [
+       17.8711,
+       37.7511
+      ],
+      [
+       17.5,
+       37.9
+      ],
+      [
+       17.1213,
+       37.9624
+      ],
+      [
+       16.7419,
+       38.0237
+      ],
+      [
+       16.3619,
+       38.0837
+      ],
+      [
+       15.9812,
+       38.1425
+      ],
+      [
+       15.6,
+       38.2
+      ],
+      [
+       15.5013,
+       38.5001
+      ],
+      [
+       15.4017,
+       38.8002
+      ],
+      [
+       15.3013,
+       39.1001
+      ],
+      [
+       15.2,
+       39.4
+      ],
+      [
+       14.9527,
+       39.6508
+      ],
+      [
+       14.7036,
+       39.9011
+      ],
+      [
+       14.4527,
+       40.1508
+      ],
+      [
+       14.2,
+       40.4
+      ],
+      [
+       14.0482,
+       40.5657
+      ],
+      [
+       13.8956,
+       40.7311
+      ]
+     ]
+    },
+    "ischia": {
+     "active": true
+    },
+    "cumae": {
+     "active": true
+    },
+    "etruria": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       12.5692,
+       41.5215
+      ],
+      [
+       12.3462,
+       41.2912
+      ],
+      [
+       12.0665,
+       41.2412
+      ],
+      [
+       11.7988,
+       41.3199
+      ],
+      [
+       11.2995,
+       41.6186
+      ],
+      [
+       10.7433,
+       42.2758
+      ],
+      [
+       10.7234,
+       42.4754
+      ],
+      [
+       10.8515,
+       42.6519
+      ],
+      [
+       11.0886,
+       42.7502
+      ],
+      [
+       12.295,
+       42.9514
+      ],
+      [
+       12.5853,
+       42.933
+      ],
+      [
+       12.7479,
+       42.8531
+      ],
+      [
+       12.8885,
+       42.5917
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "anatoliagr",
+   "title": "Alphabets of Asia Minor",
+   "time": "8th–7th centuries BC",
+   "narrative": "Further east the Greek letters were reshaped into the alphabets of Asia Minor, which are generally taken to be offshoots of archaic Greek forms. Phrygia, with its capital near Gordion, and Lydia, with Sardis, belong in that belt. The sources give no single line of descent, and the shaded belt only marks the region where such scripts are found.",
+   "positions": {
+    "greeks": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": -725,
+    "end": {
+     "year": -650
+    }
+   },
+   "camera": {
+    "center": [
+     29.5,
+     38.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Phoenician alphabet",
+     "wikidata": "Q26752",
+     "role": "the script"
+    },
+    {
+     "name": "Phrygia",
+     "wikidata": "Q32579",
+     "role": "Anatolian kingdom",
+     "show": true
+    },
+    {
+     "name": "Greek alphabet",
+     "wikidata": "Q8216",
+     "role": "the model"
+    }
+   ],
+   "features": {
+    "gordion": {
+     "active": true
+    },
+    "sardis": {
+     "active": true
+    },
+    "anat": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       31.0953,
+       37.1
+      ],
+      [
+       30.7927,
+       36.8539
+      ],
+      [
+       30.3745,
+       36.7708
+      ],
+      [
+       27.1549,
+       37.2811
+      ],
+      [
+       26.6448,
+       37.5426
+      ],
+      [
+       26.5147,
+       38.0137
+      ],
+      [
+       26.727,
+       38.3393
+      ],
+      [
+       27.5921,
+       39.0121
+      ],
+      [
+       31.7022,
+       40.2432
+      ],
+      [
+       32.1938,
+       40.2579
+      ],
+      [
+       32.6993,
+       39.9495
+      ],
+      [
+       32.7549,
+       39.4569
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "carthage",
+   "title": "Carthage and the far west",
+   "time": "7th–6th centuries BC",
+   "narrative": "The Phoenician colony of Carthage, with Cadiz at the Atlantic gate and Motya in Sicily, became a western centre of writing. Its script drew away from the Levantine hand over time and ended in the cursive Neo-Punic of Roman Africa. Texts from these ports show how a merchant script moved by sea along a chain of harbours, each a day or two from the next. Dates for individual finds differ, so the track from Carthage to Cadiz is a reconstruction.",
+   "positions": {
+    "traders": {
+     "at": [
+      -6.2929,
+      36.52974
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "traders",
+     "type": "sail",
+     "path": [
+      [
+       10.32346,
+       36.85256
+      ],
+      [
+       5.0,
+       37.2
+      ],
+      [
+       0.0,
+       36.6
+      ],
+      [
+       -3.0,
+       36.2
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -6.2929,
+       36.52974
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -700,
+    "end": {
+     "year": -550
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     37.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Phoenician alphabet",
+     "wikidata": "Q26752",
+     "role": "the script"
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "role": "western centre",
+     "show": true
+    },
+    {
+     "name": "Carthage",
+     "wikidata": "Q6343",
+     "role": "port city"
+    }
+   ],
+   "features": {
+    "lanew": {
+     "line": [
+      [
+       35.1964,
+       33.2721
+      ],
+      [
+       34.9986,
+       33.4817
+      ],
+      [
+       34.7998,
+       33.691
+      ],
+      [
+       34.6,
+       33.9
+      ],
+      [
+       34.4011,
+       34.1337
+      ],
+      [
+       34.2011,
+       34.367
+      ],
+      [
+       34.0,
+       34.6
+      ],
+      [
+       33.7812,
+       34.7602
+      ],
+      [
+       33.5615,
+       34.9199
+      ],
+      [
+       33.1632,
+       34.8562
+      ],
+      [
+       32.7655,
+       34.7911
+      ],
+      [
+       32.3685,
+       34.7248
+      ],
+      [
+       31.9721,
+       34.6572
+      ],
+      [
+       31.5763,
+       34.5883
+      ],
+      [
+       31.1812,
+       34.5181
+      ],
+      [
+       30.7868,
+       34.4467
+      ],
+      [
+       30.3931,
+       34.374
+      ],
+      [
+       30.0,
+       34.3
+      ],
+      [
+       29.5835,
+       34.3078
+      ],
+      [
+       29.1669,
+       34.3141
+      ],
+      [
+       28.7502,
+       34.3191
+      ],
+      [
+       28.3335,
+       34.3226
+      ],
+      [
+       27.9167,
+       34.3247
+      ],
+      [
+       27.5,
+       34.3254
+      ],
+      [
+       27.0833,
+       34.3247
+      ],
+      [
+       26.6665,
+       34.3226
+      ],
+      [
+       26.2498,
+       34.3191
+      ],
+      [
+       25.8331,
+       34.3141
+      ],
+      [
+       25.4165,
+       34.3078
+      ],
+      [
+       25.0,
+       34.3
+      ],
+      [
+       24.574,
+       34.3454
+      ],
+      [
+       24.1476,
+       34.3893
+      ],
+      [
+       23.7207,
+       34.4318
+      ],
+      [
+       23.2934,
+       34.4728
+      ],
+      [
+       22.8656,
+       34.5122
+      ],
+      [
+       22.4375,
+       34.5502
+      ],
+      [
+       22.009,
+       34.5867
+      ],
+      [
+       21.5801,
+       34.6217
+      ],
+      [
+       21.1509,
+       34.6552
+      ],
+      [
+       20.7214,
+       34.6872
+      ],
+      [
+       20.2915,
+       34.7177
+      ],
+      [
+       19.8613,
+       34.7466
+      ],
+      [
+       19.4308,
+       34.7741
+      ],
+      [
+       19.0,
+       34.8
+      ],
+      [
+       18.5861,
+       34.889
+      ],
+      [
+       18.1713,
+       34.9765
+      ],
+      [
+       17.7557,
+       35.0627
+      ],
+      [
+       17.3392,
+       35.1474
+      ],
+      [
+       16.9218,
+       35.2307
+      ],
+      [
+       16.5036,
+       35.3125
+      ],
+      [
+       16.0845,
+       35.3929
+      ],
+      [
+       15.6646,
+       35.4719
+      ],
+      [
+       15.2439,
+       35.5494
+      ],
+      [
+       14.8223,
+       35.6254
+      ],
+      [
+       14.4,
+       35.7
+      ],
+      [
+       14.1029,
+       35.9511
+      ],
+      [
+       13.8038,
+       36.2015
+      ],
+      [
+       13.5029,
+       36.4511
+      ],
+      [
+       13.2,
+       36.7
+      ],
+      [
+       13.0193,
+       36.9922
+      ],
+      [
+       12.8372,
+       37.2841
+      ],
+      [
+       12.6536,
+       37.5758
+      ],
+      [
+       12.4686,
+       37.8672
+      ],
+      [
+       12.0764,
+       37.9363
+      ],
+      [
+       11.6833,
+       38.0042
+      ],
+      [
+       11.2896,
+       38.0708
+      ],
+      [
+       10.8951,
+       38.1361
+      ],
+      [
+       10.5,
+       38.2
+      ],
+      [
+       10.1018,
+       38.368
+      ],
+      [
+       9.7018,
+       38.5347
+      ],
+      [
+       9.3,
+       38.7
+      ],
+      [
+       9.3506,
+       38.425
+      ],
+      [
+       9.4008,
+       38.15
+      ],
+      [
+       9.4506,
+       37.875
+      ],
+      [
+       9.5,
+       37.6
+      ],
+      [
+       9.7763,
+       37.3515
+      ],
+      [
+       10.0508,
+       37.1023
+      ],
+      [
+       10.3235,
+       36.8526
+      ],
+      [
+       9.8819,
+       36.8906
+      ],
+      [
+       9.4398,
+       36.9269
+      ],
+      [
+       8.9974,
+       36.9617
+      ],
+      [
+       8.5546,
+       36.9948
+      ],
+      [
+       8.1114,
+       37.0262
+      ],
+      [
+       7.6678,
+       37.056
+      ],
+      [
+       7.2239,
+       37.0842
+      ],
+      [
+       6.7797,
+       37.1107
+      ],
+      [
+       6.3352,
+       37.1355
+      ],
+      [
+       5.8904,
+       37.1587
+      ],
+      [
+       5.4453,
+       37.1802
+      ],
+      [
+       5.0,
+       37.2
+      ],
+      [
+       4.5805,
+       37.158
+      ],
+      [
+       4.1614,
+       37.1146
+      ],
+      [
+       3.7428,
+       37.0697
+      ],
+      [
+       3.3247,
+       37.0233
+      ],
+      [
+       2.9072,
+       36.9755
+      ],
+      [
+       2.4902,
+       36.9262
+      ],
+      [
+       2.0737,
+       36.8754
+      ],
+      [
+       1.6578,
+       36.8232
+      ],
+      [
+       1.2424,
+       36.7696
+      ],
+      [
+       0.8277,
+       36.7145
+      ],
+      [
+       0.4135,
+       36.658
+      ],
+      [
+       0.0,
+       36.6
+      ],
+      [
+       -0.4304,
+       36.5475
+      ],
+      [
+       -0.8603,
+       36.4934
+      ],
+      [
+       -1.2895,
+       36.4378
+      ],
+      [
+       -1.7181,
+       36.3806
+      ],
+      [
+       -2.146,
+       36.3219
+      ],
+      [
+       -2.5734,
+       36.2617
+      ],
+      [
+       -3.0,
+       36.2
+      ],
+      [
+       -3.4345,
+       36.1622
+      ],
+      [
+       -3.8685,
+       36.1229
+      ],
+      [
+       -4.3021,
+       36.082
+      ],
+      [
+       -4.7352,
+       36.0396
+      ],
+      [
+       -5.1678,
+       35.9956
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -5.8298,
+       36.1437
+      ],
+      [
+       -6.0608,
+       36.3369
+      ],
+      [
+       -6.2929,
+       36.5297
+      ]
+     ]
+    },
+    "cadiz": {
+     "active": true
+    },
+    "westphoen": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       10.7312,
+       36.3151
+      ],
+      [
+       10.2741,
+       36.2246
+      ],
+      [
+       -6.2075,
+       35.9073
+      ],
+      [
+       -6.7839,
+       36.042
+      ],
+      [
+       -7.072,
+       36.4661
+      ],
+      [
+       -6.897,
+       36.9291
+      ],
+      [
+       -6.5111,
+       37.1312
+      ],
+      [
+       9.054,
+       39.6131
+      ],
+      [
+       12.7894,
+       38.4433
+      ],
+      [
+       13.2177,
+       38.0853
+      ],
+      [
+       13.241,
+       37.7133
+      ],
+      [
+       12.9948,
+       37.3958
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "iberia",
+   "title": "A script of its own in Iberia",
+   "time": "6th century BC",
+   "narrative": "In the Iberian peninsula the Paleohispanic scripts took a different turn. They are semisyllabaries, half of whose signs stand for a consonant plus a vowel, and they fit the Tartessian, Iberian and Celtiberian languages. Their link to the Phoenician or the Greek letters is argued: the first scholar to decipher them saw a joint Phoenician-Greek origin, but later authors see no tie to Greek. They are shown here as scripts of a region in touch with the Phoenician west, not as direct copies.",
+   "date": {
+    "year": -600,
+    "end": {
+     "year": -500
+    }
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     39.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Phoenician alphabet",
+     "wikidata": "Q26752",
+     "role": "the script"
+    }
+   ],
+   "features": {
+    "iberia": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       -6.0115,
+       36.0405
+      ],
+      [
+       -6.2824,
+       35.9904
+      ],
+      [
+       -6.5551,
+       36.0333
+      ],
+      [
+       -7.9811,
+       36.8212
+      ],
+      [
+       -8.1773,
+       37.1987
+      ],
+      [
+       -7.9842,
+       37.5778
+      ],
+      [
+       -1.8592,
+       42.0684
+      ],
+      [
+       -1.421,
+       42.1364
+      ],
+      [
+       0.7968,
+       41.9345
+      ],
+      [
+       1.1759,
+       41.8056
+      ],
+      [
+       1.3947,
+       41.5418
+      ],
+      [
+       1.3821,
+       41.2315
+      ],
+      [
+       0.1573,
+       38.3388
+      ],
+      [
+       -0.0415,
+       38.098
+      ]
+     ]
+    },
+    "aegean": {
+     "active": false
+    },
+    "syro": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "aramaic",
+   "title": "Aramaic and the Persian world",
+   "time": "6th–5th centuries BC",
+   "narrative": "Another branch ran inland. Aramaic, an early descendant of Phoenician, became the common language of the Middle East and the working script of the Persian empire. Assyria, Babylonia and Adiabene kept cuneiform for law and ritual long after, but by the 5th century BC the Jews had mostly changed from the Phoenician hand to the Aramaic script, from which the later Hebrew square letters came. Whether Brahmi came from it is unproven.",
+   "date": {
+    "year": -550,
+    "end": {
+     "year": -500
+    }
+   },
+   "camera": {
+    "center": [
+     40.0,
+     34.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Phoenician alphabet",
+     "wikidata": "Q26752",
+     "role": "the script"
+    },
+    {
+     "name": "Aramaic script",
+     "wikidata": "Q26978",
+     "role": "inland descendant"
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "used Aramaic officially",
+     "show": true
+    },
+    {
+     "name": "Assyria",
+     "wikidata": "Q41137",
+     "role": "kept cuneiform",
+     "show": false
+    }
+   ],
+   "features": {
+    "damascus": {
+     "active": true
+    },
+    "aramaic": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       35.607,
+       31.1961
+      ],
+      [
+       35.0794,
+       31.2742
+      ],
+      [
+       34.6837,
+       31.5832
+      ],
+      [
+       34.5461,
+       32.0257
+      ],
+      [
+       34.6252,
+       32.3259
+      ],
+      [
+       35.4682,
+       33.9196
+      ],
+      [
+       37.6382,
+       36.9212
+      ],
+      [
+       38.2231,
+       37.2785
+      ],
+      [
+       38.7825,
+       37.2772
+      ],
+      [
+       39.1167,
+       37.1412
+      ],
+      [
+       45.05,
+       33.1513
+      ],
+      [
+       45.3788,
+       32.5845
+      ],
+      [
+       45.1244,
+       31.9923
+      ],
+      [
+       44.4482,
+       31.7319
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pyrgi",
+   "title": "Phoenician and Etruscan side by side",
+   "time": "about 500 BC",
+   "narrative": "About 500 BC the Pyrgi tablets from the coast of Etruria set a Phoenician text beside an Etruscan one. They show the circle closing: the script that the Phoenicians had spread by sea lay on an Italian shore next to a descendant of its own Greek offspring. Carthaginians and Etruscans were then in contact on the Tyrrhenian coast. From Italy came the Latin letters, and from Greek and Aramaic most of the writing systems that followed.",
+   "date": {
+    "year": -500,
+    "end": {
+     "year": -500
+    }
+   },
+   "camera": {
+    "center": [
+     11.5,
+     41.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Phoenician alphabet",
+     "wikidata": "Q26752",
+     "role": "the script"
+    },
+    {
+     "name": "Etruscan alphabet",
+     "wikidata": "Q271565",
+     "role": "beside Phoenician at Pyrgi"
+    },
+    {
+     "name": "Ancient Carthage",
+     "wikidata": "Q2429397",
+     "role": "Phoenician partner",
+     "show": true
+    }
+   ],
+   "features": {
+    "pyrgi": {
+     "active": true
+    },
+    "etruria": {
+     "state": "peak"
+    },
+    "aramaic": {
+     "state": "peak"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,5360 @@
+{
+ "schema": 3,
+ "slug": "hayreddin-barbarossa",
+ "kind": "campaign",
+ "entity": {
+  "name": "Hayreddin Barbarossa",
+  "wikidata": "Q200582"
+ },
+ "title": "Hayreddin Barbarossa, corsair admiral, 1504–1546",
+ "date_label": "1504–1546",
+ "year": 1504,
+ "period": {
+  "start": {
+   "year": 1504
+  },
+  "end": {
+   "year": 1546,
+   "month": 7
+  }
+ },
+ "camera": {
+  "center": [
+   14.0,
+   38.0
+  ],
+  "zoom": 3.6
+ },
+ "intro": "Hayreddin Barbarossa was born on Lesbos and began as a sea trader and privateer with his brothers. From Djerba and La Goulette, then Algiers, they raided the Christian coasts of Spain, Italy and France, and in 1516 took Algiers, which they offered to the Ottoman sultan the next year. After Oruç died at Tlemcen in 1518, Khizr took the name Barbarossa, ran the western Mediterranean for fifteen years, and in 1533 became Suleiman's grand admiral. This story follows him from his first base on Djerba through Tunis, Preveza and Nice to his death at Constantinople in 1546, with the raiding years, the Habsburg counter-strokes and the French alliance in between. Every sailing line is a reconstruction around the ports and years the sources give.",
+ "outcome": "Barbarossa made Algiers an Ottoman province and led the navy to command of the Mediterranean, which held until Lepanto in 1571.",
+ "uncertainty": "Every sailing line is reconstructed: the sources name raids, ports and years, not tracks, so the waypoints at capes and straits are conjectural. The area held from Algiers is an outline around the named towns, not a border. The article gives birth as c. 1466 or 1483. Many dates are year-level only, and the Preveza command is credited to Sinan Reis in the article, with Barbarossa as admiral. Details like the Gibraltar sack and the 1541 siege of Algiers come from one article and are unverified here. No leg of this story crosses the 180th meridian.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Fleet route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Land held from Algiers",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hayreddin Barbarossa — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hayreddin_Barbarossa",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "o",
+   "name": "Barbarossa and the Ottomans",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ottoman Empire",
+    "wikidata": "Q12560"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "fleet",
+   "side": "o",
+   "kind": "fleet",
+   "label": "Barbarossa's fleet"
+  }
+ ],
+ "features": [
+  {
+   "id": "djerba",
+   "kind": "port",
+   "label": "Djerba",
+   "at": [
+    10.886,
+    33.774
+   ],
+   "active": false,
+   "entity": {
+    "name": "Djerba"
+   }
+  },
+  {
+   "id": "goulette",
+   "kind": "port",
+   "label": "La Goulette",
+   "at": [
+    10.304,
+    36.816
+   ],
+   "active": false,
+   "entity": {
+    "name": "La Goulette"
+   }
+  },
+  {
+   "id": "tunis",
+   "kind": "city",
+   "label": "Tunis",
+   "at": [
+    10.167,
+    36.8
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tunis"
+   }
+  },
+  {
+   "id": "bejaia",
+   "kind": "port",
+   "label": "Bougie",
+   "at": [
+    5.064,
+    36.751
+   ],
+   "active": false,
+   "entity": {
+    "name": "Béjaïa"
+   }
+  },
+  {
+   "id": "jijel",
+   "kind": "port",
+   "label": "Jijel",
+   "at": [
+    5.771,
+    36.817
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jijel"
+   }
+  },
+  {
+   "id": "cherchell",
+   "kind": "port",
+   "label": "Cherchell",
+   "at": [
+    2.19,
+    36.608
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cherchell"
+   }
+  },
+  {
+   "id": "algiers",
+   "kind": "city",
+   "label": "Algiers",
+   "at": [
+    3.059,
+    36.773
+   ],
+   "active": false,
+   "entity": {
+    "name": "Algiers"
+   }
+  },
+  {
+   "id": "penon",
+   "kind": "site",
+   "label": "Peñón",
+   "at": [
+    3.068,
+    36.787
+   ],
+   "active": false,
+   "entity": {
+    "name": "Peñón of Algiers",
+    "wikidata": "Q7179708"
+   }
+  },
+  {
+   "id": "tlemcen",
+   "kind": "city",
+   "label": "Tlemcen",
+   "at": [
+    -1.317,
+    34.883
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tlemcen",
+    "wikidata": "Q185134"
+   }
+  },
+  {
+   "id": "oran",
+   "kind": "port",
+   "label": "Oran",
+   "at": [
+    -0.633,
+    35.697
+   ],
+   "active": false,
+   "entity": {
+    "name": "Oran",
+    "wikidata": "Q131818"
+   }
+  },
+  {
+   "id": "reggio",
+   "kind": "port",
+   "label": "Reggio",
+   "at": [
+    15.64,
+    38.104
+   ],
+   "active": false,
+   "entity": {
+    "name": "Reggio Calabria"
+   }
+  },
+  {
+   "id": "cabrera",
+   "kind": "port",
+   "label": "Cabrera",
+   "at": [
+    2.947,
+    39.145
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cabrera"
+   }
+  },
+  {
+   "id": "istanbul",
+   "kind": "city",
+   "label": "Constantinople",
+   "at": [
+    28.96,
+    41.01
+   ],
+   "active": false,
+   "entity": {
+    "name": "Istanbul",
+    "wikidata": "Q406"
+   }
+  },
+  {
+   "id": "coron",
+   "kind": "port",
+   "label": "Coron",
+   "at": [
+    21.956,
+    36.796
+   ],
+   "active": false,
+   "entity": {
+    "name": "Coron"
+   }
+  },
+  {
+   "id": "otranto",
+   "kind": "port",
+   "label": "Otranto",
+   "at": [
+    18.491,
+    40.146
+   ],
+   "active": false,
+   "entity": {
+    "name": "Otranto"
+   }
+  },
+  {
+   "id": "corfu",
+   "kind": "port",
+   "label": "Corfu",
+   "at": [
+    19.918,
+    39.622
+   ],
+   "active": false,
+   "entity": {
+    "name": "Corfu"
+   }
+  },
+  {
+   "id": "nice",
+   "kind": "port",
+   "label": "Nice",
+   "at": [
+    7.267,
+    43.7
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nice"
+   }
+  },
+  {
+   "id": "toulon",
+   "kind": "port",
+   "label": "Toulon",
+   "at": [
+    5.93,
+    43.126
+   ],
+   "active": false,
+   "entity": {
+    "name": "Toulon"
+   }
+  },
+  {
+   "id": "gibraltar",
+   "kind": "port",
+   "label": "Gibraltar",
+   "at": [
+    -5.347,
+    36.129
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gibraltar"
+   }
+  },
+  {
+   "id": "lipari",
+   "kind": "port",
+   "label": "Lipari",
+   "at": [
+    14.955,
+    38.467
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lipari",
+    "wikidata": "Q496389"
+   }
+  },
+  {
+   "id": "preveza",
+   "kind": "site",
+   "label": "Battle of Preveza, 1538",
+   "at": [
+    20.75,
+    38.959
+   ],
+   "entity": {
+    "name": "Battle of Preveza",
+    "wikidata": "Q1054975"
+   },
+   "active": false
+  },
+  {
+   "id": "r1",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Corsair voyages, 1503–1514",
+   "line": [
+    [
+     10.886,
+     33.774
+    ],
+    [
+     10.9424,
+     34.587
+    ],
+    [
+     11.0,
+     35.4
+    ],
+    [
+     11.4,
+     36.2
+    ],
+    [
+     11.251,
+     36.7001
+    ],
+    [
+     11.1,
+     37.2
+    ],
+    [
+     10.304,
+     36.816
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r2",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Raids and the call to Constantinople, 1526–1532",
+   "line": [
+    [
+     3.059,
+     36.773
+    ],
+    [
+     3.2359,
+     37.4823
+    ],
+    [
+     3.4162,
+     38.1913
+    ],
+    [
+     3.6,
+     38.9
+    ],
+    [
+     4.6845,
+     38.8399
+    ],
+    [
+     5.7671,
+     38.7698
+    ],
+    [
+     6.8474,
+     38.6898
+    ],
+    [
+     7.9251,
+     38.5998
+    ],
+    [
+     9.0,
+     38.5
+    ],
+    [
+     10.003,
+     38.4378
+    ],
+    [
+     11.0041,
+     38.367
+    ],
+    [
+     12.0032,
+     38.2877
+    ],
+    [
+     13.0,
+     38.2
+    ],
+    [
+     13.8749,
+     38.1398
+    ],
+    [
+     14.7483,
+     38.0731
+    ],
+    [
+     15.62,
+     38.0
+    ],
+    [
+     16.2,
+     37.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r3",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "To Constantinople, 1532–33",
+   "line": [
+    [
+     3.059,
+     36.773
+    ],
+    [
+     4.0298,
+     37.0813
+    ],
+    [
+     5.0085,
+     37.3816
+    ],
+    [
+     5.9949,
+     37.6738
+    ],
+    [
+     6.9891,
+     37.9576
+    ],
+    [
+     7.9908,
+     38.2331
+    ],
+    [
+     9.0,
+     38.5
+    ],
+    [
+     9.0485,
+     39.2
+    ],
+    [
+     9.098,
+     39.9
+    ],
+    [
+     9.1484,
+     40.6
+    ],
+    [
+     9.2,
+     41.3
+    ],
+    [
+     9.7934,
+     42.0016
+    ],
+    [
+     10.4,
+     42.7
+    ],
+    [
+     10.7346,
+     41.9618
+    ],
+    [
+     11.0616,
+     41.2227
+    ],
+    [
+     11.3813,
+     40.4826
+    ],
+    [
+     11.694,
+     39.7417
+    ],
+    [
+     12.0,
+     39.0
+    ],
+    [
+     12.9144,
+     38.7605
+    ],
+    [
+     13.8226,
+     38.5139
+    ],
+    [
+     14.7245,
+     38.2604
+    ],
+    [
+     15.62,
+     38.0
+    ],
+    [
+     16.607,
+     37.7811
+    ],
+    [
+     17.588,
+     37.554
+    ],
+    [
+     18.563,
+     37.3189
+    ],
+    [
+     19.5318,
+     37.0758
+    ],
+    [
+     20.4943,
+     36.8248
+    ],
+    [
+     21.4504,
+     36.5662
+    ],
+    [
+     22.4,
+     36.3
+    ],
+    [
+     23.2568,
+     36.7396
+    ],
+    [
+     24.1234,
+     37.173
+    ],
+    [
+     25.0,
+     37.6
+    ],
+    [
+     25.6337,
+     38.1774
+    ],
+    [
+     26.2775,
+     38.7514
+    ],
+    [
+     26.9317,
+     39.3218
+    ],
+    [
+     27.5967,
+     39.8884
+    ],
+    [
+     28.2726,
+     40.4512
+    ],
+    [
+     28.96,
+     41.01
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r4",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "The 1534–35 campaign",
+   "line": [
+    [
+     28.96,
+     41.01
+    ],
+    [
+     28.2726,
+     40.4512
+    ],
+    [
+     27.5967,
+     39.8884
+    ],
+    [
+     26.9317,
+     39.3218
+    ],
+    [
+     26.2775,
+     38.7514
+    ],
+    [
+     25.6337,
+     38.1774
+    ],
+    [
+     25.0,
+     37.6
+    ],
+    [
+     24.3937,
+     37.203
+    ],
+    [
+     23.7937,
+     36.803
+    ],
+    [
+     23.2,
+     36.4
+    ],
+    [
+     22.5796,
+     36.5996
+    ],
+    [
+     21.956,
+     36.796
+    ],
+    [
+     21.8466,
+     37.5211
+    ],
+    [
+     21.735,
+     38.246
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r5",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Otranto, Corfu, Preveza, 1537–38",
+   "line": [
+    [
+     3.059,
+     36.773
+    ],
+    [
+     3.3594,
+     37.556
+    ],
+    [
+     3.6661,
+     38.3381
+    ],
+    [
+     3.9795,
+     39.1195
+    ],
+    [
+     4.3,
+     39.9
+    ],
+    [
+     5.4248,
+     39.66
+    ],
+    [
+     6.5417,
+     39.4093
+    ],
+    [
+     7.6505,
+     39.1479
+    ],
+    [
+     8.7508,
+     38.8761
+    ],
+    [
+     9.8426,
+     38.5941
+    ],
+    [
+     10.9257,
+     38.302
+    ],
+    [
+     12.0,
+     38.0
+    ],
+    [
+     12.9049,
+     38.0104
+    ],
+    [
+     13.81,
+     38.0139
+    ],
+    [
+     14.7151,
+     38.0104
+    ],
+    [
+     15.62,
+     38.0
+    ],
+    [
+     16.3215,
+     38.543
+    ],
+    [
+     17.0337,
+     39.0818
+    ],
+    [
+     17.7567,
+     39.6162
+    ],
+    [
+     18.491,
+     40.146
+    ],
+    [
+     18.8474,
+     39.7735
+    ],
+    [
+     19.2,
+     39.4
+    ],
+    [
+     19.918,
+     39.622
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r6",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "The French alliance, 1543–44",
+   "line": [
+    [
+     20.75,
+     38.959
+    ],
+    [
+     21.1737,
+     38.2964
+    ],
+    [
+     21.5898,
+     37.6324
+    ],
+    [
+     21.9984,
+     36.9669
+    ],
+    [
+     22.4,
+     36.3
+    ],
+    [
+     21.4504,
+     36.5662
+    ],
+    [
+     20.4943,
+     36.8248
+    ],
+    [
+     19.5318,
+     37.0758
+    ],
+    [
+     18.563,
+     37.3189
+    ],
+    [
+     17.588,
+     37.554
+    ],
+    [
+     16.607,
+     37.7811
+    ],
+    [
+     15.62,
+     38.0
+    ],
+    [
+     15.0875,
+     38.5025
+    ],
+    [
+     14.5476,
+     39.0025
+    ],
+    [
+     14.0,
+     39.5
+    ],
+    [
+     13.4215,
+     40.1061
+    ],
+    [
+     12.8326,
+     40.7093
+    ],
+    [
+     12.233,
+     41.3094
+    ],
+    [
+     11.6222,
+     41.9063
+    ],
+    [
+     11.0,
+     42.5
+    ],
+    [
+     10.0076,
+     42.742
+    ],
+    [
+     9.0075,
+     42.9754
+    ],
+    [
+     8.0,
+     43.2
+    ],
+    [
+     7.267,
+     43.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "oruc-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Oruç to Tlemcen, 1517–18",
+   "line": [
+    [
+     3.059,
+     36.773
+    ],
+    [
+     2.6863,
+     36.6217
+    ],
+    [
+     2.3151,
+     36.4692
+    ],
+    [
+     1.9454,
+     36.3155
+    ],
+    [
+     1.5771,
+     36.1607
+    ],
+    [
+     1.2103,
+     36.0048
+    ],
+    [
+     0.8449,
+     35.8478
+    ],
+    [
+     0.481,
+     35.6897
+    ],
+    [
+     0.1185,
+     35.5305
+    ],
+    [
+     -0.2425,
+     35.3702
+    ],
+    [
+     -0.6021,
+     35.2089
+    ],
+    [
+     -0.9603,
+     35.0465
+    ],
+    [
+     -1.317,
+     34.883
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "regency",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Land held from Algiers",
+   "area": [
+    [
+     3.1306,
+     35.6519
+    ],
+    [
+     2.9299,
+     35.6363
+    ],
+    [
+     2.8059,
+     35.6809
+    ],
+    [
+     1.9445,
+     36.424
+    ],
+    [
+     1.8596,
+     36.5589
+    ],
+    [
+     1.8602,
+     36.6605
+    ],
+    [
+     1.9953,
+     36.8281
+    ],
+    [
+     3.0474,
+     37.0426
+    ],
+    [
+     5.769,
+     37.0867
+    ],
+    [
+     5.9585,
+     37.0413
+    ],
+    [
+     6.0833,
+     36.9188
+    ],
+    [
+     6.1007,
+     36.7616
+    ],
+    [
+     5.9533,
+     36.5903
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "o"
+  }
+ ],
+ "steps": [
+  {
+   "id": "djerba",
+   "title": "Djerba and La Goulette",
+   "time": "1504",
+   "narrative": "Khizr began as a seaman in the Aegean, working out of Thessaloniki, while his brother Oruç raided in the Levant. In 1503 Oruç took Djerba as a base in the western Mediterranean and Khizr joined him there. In 1504 the brothers asked the Hafsid ruler of Tunis for the port of La Goulette and were allowed it on condition of a third of their spoils. From there they took papal galleys near Elba and a Sicilian warship near Lipari, and raided Calabria in 1505.",
+   "positions": {
+    "fleet": {
+     "at": [
+      10.304,
+      36.869959
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       10.886,
+       33.774
+      ],
+      [
+       11.0,
+       35.4
+      ],
+      [
+       11.4,
+       36.2
+      ],
+      [
+       11.1,
+       37.2
+      ],
+      [
+       10.304,
+       36.869959
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1504,
+    "end": {
+     "year": 1505
+    }
+   },
+   "camera": {
+    "center": [
+     12.5,
+     36.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Hayreddin Barbarossa",
+     "wikidata": "Q200582",
+     "role": "corsair captain"
+    },
+    {
+     "name": "Oruç Reis",
+     "wikidata": "Q470634",
+     "role": "elder brother"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "later patron"
+    }
+   ],
+   "features": {
+    "djerba": {
+     "active": true
+    },
+    "goulette": {
+     "active": true
+    },
+    "r1": {
+     "active": true,
+     "line": [
+      [
+       10.886,
+       33.774
+      ],
+      [
+       10.9084,
+       34.0992
+      ],
+      [
+       10.9311,
+       34.4244
+      ],
+      [
+       10.9539,
+       34.7496
+      ],
+      [
+       10.9768,
+       35.0748
+      ],
+      [
+       11.0,
+       35.4
+      ],
+      [
+       11.1324,
+       35.6668
+      ],
+      [
+       11.2658,
+       35.9335
+      ],
+      [
+       11.4,
+       36.2
+      ],
+      [
+       11.3009,
+       36.5334
+      ],
+      [
+       11.2009,
+       36.8668
+      ],
+      [
+       11.1,
+       37.2
+      ],
+      [
+       10.8338,
+       37.0726
+      ],
+      [
+       10.5684,
+       36.9446
+      ],
+      [
+       10.304,
+       36.816
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bougie",
+   "title": "Raids and a move to the west",
+   "time": "1510–1514",
+   "narrative": "Through the 1510s the brothers raided Sicily, Calabria, Liguria and the Spanish coast, and in 1512 helped the exiled ruler of Bougie against the Spaniards, where Oruç lost an arm. Their fame grew with each haul of ships; the tale goes that the name Barbarossa came from Baba Oruç, Father Oruç, for ferrying Muslims out of Spain. In 1513 and 1514 they shifted their base to Cherchell, east of Algiers, destroyed two Spanish forts at Bougie and took Jijel, then Mahdia.",
+   "positions": {
+    "fleet": {
+     "at": [
+      2.19,
+      36.652966
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       10.304,
+       36.869959
+      ],
+      [
+       9.9,
+       37.5
+      ],
+      [
+       7.5,
+       37.5
+      ],
+      [
+       5.064,
+       36.751
+      ],
+      [
+       5.771,
+       36.817
+      ],
+      [
+       3.8,
+       37.0
+      ],
+      [
+       2.19,
+       36.652966
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1510,
+    "end": {
+     "year": 1514
+    }
+   },
+   "camera": {
+    "center": [
+     6.0,
+     37.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Hayreddin Barbarossa",
+     "wikidata": "Q200582",
+     "role": "co-commander"
+    },
+    {
+     "name": "Oruç Reis",
+     "wikidata": "Q470634",
+     "role": "Silver Arm"
+    },
+    {
+     "name": "Republic of Genoa",
+     "wikidata": "Q174306",
+     "role": "victim of raids"
+    }
+   ],
+   "features": {
+    "r1": {
+     "line": [
+      [
+       10.886,
+       33.774
+      ],
+      [
+       10.9084,
+       34.0992
+      ],
+      [
+       10.9311,
+       34.4244
+      ],
+      [
+       10.9539,
+       34.7496
+      ],
+      [
+       10.9768,
+       35.0748
+      ],
+      [
+       11.0,
+       35.4
+      ],
+      [
+       11.1324,
+       35.6668
+      ],
+      [
+       11.2658,
+       35.9335
+      ],
+      [
+       11.4,
+       36.2
+      ],
+      [
+       11.3009,
+       36.5334
+      ],
+      [
+       11.2009,
+       36.8668
+      ],
+      [
+       11.1,
+       37.2
+      ],
+      [
+       10.8338,
+       37.0726
+      ],
+      [
+       10.5684,
+       36.9446
+      ],
+      [
+       10.304,
+       36.816
+      ],
+      [
+       10.1701,
+       37.0442
+      ],
+      [
+       10.0355,
+       37.2722
+      ],
+      [
+       9.9,
+       37.5
+      ],
+      [
+       9.5,
+       37.5034
+      ],
+      [
+       9.1,
+       37.5054
+      ],
+      [
+       8.7,
+       37.5061
+      ],
+      [
+       8.3,
+       37.5054
+      ],
+      [
+       7.9,
+       37.5034
+      ],
+      [
+       7.5,
+       37.5
+      ],
+      [
+       7.0907,
+       37.3786
+      ],
+      [
+       6.6826,
+       37.2559
+      ],
+      [
+       6.276,
+       37.1317
+      ],
+      [
+       5.8706,
+       37.0062
+      ],
+      [
+       5.4666,
+       36.8793
+      ],
+      [
+       5.064,
+       36.751
+      ],
+      [
+       5.4173,
+       36.7845
+      ],
+      [
+       5.771,
+       36.817
+      ],
+      [
+       5.3776,
+       36.8562
+      ],
+      [
+       4.9837,
+       36.8941
+      ],
+      [
+       4.5895,
+       36.9307
+      ],
+      [
+       4.1949,
+       36.966
+      ],
+      [
+       3.8,
+       37.0
+      ],
+      [
+       3.396,
+       36.904
+      ],
+      [
+       2.9929,
+       36.8067
+      ],
+      [
+       2.591,
+       36.708
+      ],
+      [
+       2.19,
+       36.608
+      ]
+     ]
+    },
+    "cherchell": {
+     "active": true
+    },
+    "bejaia": {
+     "active": true
+    },
+    "jijel": {
+     "active": true,
+     "state": "captured",
+     "by": "o"
+    }
+   }
+  },
+  {
+   "id": "algiers1516",
+   "title": "Algiers taken",
+   "time": "1516–1517",
+   "narrative": "In 1516 the brothers took Jijel and Algiers from the Spaniards, and the previous ruler, Abu Hamo Musa, fled. The Spanish garrison retreated to the Peñón, the fortified islet off the town, and Charles V's fleet failed to dislodge the brothers. Seeking protection from Spain's chief rival, Oruç offered Algiers to Selim I in 1517; the sultan accepted it as a province and named him its governor and chief sea governor of the western Mediterranean.",
+   "positions": {
+    "fleet": {
+     "at": [
+      3.059,
+      36.808973
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       2.19,
+       36.652966
+      ],
+      [
+       3.9,
+       37.0
+      ],
+      [
+       3.059,
+       36.808973
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1516,
+    "month": 9,
+    "end": {
+     "year": 1517
+    }
+   },
+   "camera": {
+    "center": [
+     3.5,
+     36.9
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Capture of Algiers",
+     "wikidata": "Q4188858",
+     "role": "1516"
+    },
+    {
+     "name": "Oruç Reis",
+     "wikidata": "Q470634",
+     "role": "sultan, then governor"
+    },
+    {
+     "name": "Selim I",
+     "wikidata": "Q494660",
+     "role": "accepted Algiers"
+    }
+   ],
+   "features": {
+    "algiers": {
+     "active": true,
+     "state": "captured",
+     "by": "o"
+    },
+    "penon": {
+     "active": true,
+     "state": "contested"
+    },
+    "regency": {
+     "active": true,
+     "area": [
+      [
+       3.1306,
+       35.6519
+      ],
+      [
+       2.9299,
+       35.6363
+      ],
+      [
+       2.8059,
+       35.6809
+      ],
+      [
+       1.9445,
+       36.424
+      ],
+      [
+       1.8596,
+       36.5589
+      ],
+      [
+       1.8602,
+       36.6605
+      ],
+      [
+       1.9953,
+       36.8281
+      ],
+      [
+       3.0474,
+       37.0426
+      ],
+      [
+       5.769,
+       37.0867
+      ],
+      [
+       5.9585,
+       37.0413
+      ],
+      [
+       6.0833,
+       36.9188
+      ],
+      [
+       6.1007,
+       36.7616
+      ],
+      [
+       5.9533,
+       36.5903
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "tlemcen",
+   "title": "Tlemcen and the loss of Oruç",
+   "time": "1518–1519",
+   "narrative": "Oruç took Tlemcen and had its ruler executed, but in 1518 a Spanish force from Oran with local allies marched on the city, and Oruç and Ishak were killed after a defence of about twenty days. Khizr, now the senior brother, took the name Barbarossa and in 1519 sought the sultan's backing. Selim named him beylerbey and sent janissaries, galleys and cannon. He retook Tlemcen in December 1518, took Bône and beat a Spanish-Italian army before Algiers in 1519.",
+   "date": {
+    "year": 1518,
+    "month": 5,
+    "end": {
+     "year": 1519
+    }
+   },
+   "camera": {
+    "center": [
+     1.0,
+     36.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Oruç Reis",
+     "wikidata": "Q470634",
+     "role": "killed at Tlemcen"
+    },
+    {
+     "name": "Selim I",
+     "wikidata": "Q494660",
+     "role": "named him beylerbey"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "Tlemcen",
+     "wikidata": "Q185134",
+     "role": "city"
+    },
+    {
+     "name": "Oran",
+     "wikidata": "Q131818",
+     "role": "Spanish base"
+    }
+   ],
+   "features": {
+    "tlemcen": {
+     "active": true,
+     "state": "captured",
+     "by": "o"
+    },
+    "oran": {
+     "active": true,
+     "state": "held"
+    },
+    "regency": {
+     "area": [
+      [
+       -1.2687,
+       34.5257
+      ],
+      [
+       -1.5841,
+       34.5981
+      ],
+      [
+       -1.7303,
+       34.7634
+      ],
+      [
+       -1.7434,
+       34.9675
+      ],
+      [
+       -1.6183,
+       35.1445
+      ],
+      [
+       1.9637,
+       36.9187
+      ],
+      [
+       3.0436,
+       37.1325
+      ],
+      [
+       5.7683,
+       37.1766
+      ],
+      [
+       6.018,
+       37.1177
+      ],
+      [
+       6.1846,
+       36.9583
+      ],
+      [
+       6.1884,
+       36.6847
+      ],
+      [
+       6.0276,
+       36.5221
+      ],
+      [
+       3.1902,
+       34.8757
+      ]
+     ]
+    },
+    "oruc-route": {
+     "active": true,
+     "line": [
+      [
+       3.059,
+       36.773
+      ],
+      [
+       2.7321,
+       36.608
+      ],
+      [
+       2.4066,
+       36.4422
+      ],
+      [
+       2.0826,
+       36.2755
+      ],
+      [
+       1.7599,
+       36.1079
+      ],
+      [
+       1.4385,
+       35.9395
+      ],
+      [
+       1.1186,
+       35.7701
+      ],
+      [
+       0.8,
+       35.6
+      ],
+      [
+       0.4446,
+       35.4831
+      ],
+      [
+       0.0902,
+       35.3651
+      ],
+      [
+       -0.2632,
+       35.2461
+      ],
+      [
+       -0.6155,
+       35.1261
+      ],
+      [
+       -0.9668,
+       35.005
+      ],
+      [
+       -1.317,
+       34.883
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "raids",
+   "title": "Raiding Italy and Spain",
+   "time": "1526–1530",
+   "narrative": "For years the Algiers fleet raided the Christian coasts. In 1526 Barbarossa landed at Crotone in Calabria and sacked it, then fell on Reggio and the Messina fort before turning off Piombino when Doria's galleys and the Knights appeared. In May 1529 he took the Peñón from its Spanish garrison. In August 1529 he carried tens of thousands of Andalusian Muslims across the strait to Algiers, in seven crossings. He raided Marseilles and the Balearics in 1530 and took Cabrera as a supply base.",
+   "positions": {
+    "fleet": {
+     "at": [
+      15.502855,
+      38.050041
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       3.059,
+       36.808973
+      ],
+      [
+       3.6,
+       38.9
+      ],
+      [
+       9.0,
+       38.5
+      ],
+      [
+       13.0,
+       38.2
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       15.502855,
+       38.050041
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1526,
+    "end": {
+     "year": 1530
+    }
+   },
+   "camera": {
+    "center": [
+     8.5,
+     38.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Capture of Algiers",
+     "wikidata": "Q3403025",
+     "role": "Peñón, 1529"
+    },
+    {
+     "name": "Peñón of Algiers",
+     "wikidata": "Q7179708",
+     "role": "islet fortress"
+    },
+    {
+     "name": "Andrea Doria",
+     "wikidata": "Q156521",
+     "role": "Genoese admiral"
+    },
+    {
+     "name": "Piombino",
+     "wikidata": "Q157824",
+     "role": "turned back off here"
+    }
+   ],
+   "features": {
+    "r2": {
+     "active": true,
+     "line": [
+      [
+       3.059,
+       36.773
+      ],
+      [
+       3.1344,
+       37.077
+      ],
+      [
+       3.2104,
+       37.381
+      ],
+      [
+       3.287,
+       37.6849
+      ],
+      [
+       3.3643,
+       37.9887
+      ],
+      [
+       3.4422,
+       38.2925
+      ],
+      [
+       3.5208,
+       38.5963
+      ],
+      [
+       3.6,
+       38.9
+      ],
+      [
+       4.0521,
+       38.8762
+      ],
+      [
+       4.5039,
+       38.8506
+      ],
+      [
+       4.9554,
+       38.8233
+      ],
+      [
+       5.4065,
+       38.7943
+      ],
+      [
+       5.8572,
+       38.7635
+      ],
+      [
+       6.3076,
+       38.7311
+      ],
+      [
+       6.7575,
+       38.6968
+      ],
+      [
+       7.2069,
+       38.6609
+      ],
+      [
+       7.6559,
+       38.6232
+      ],
+      [
+       8.1045,
+       38.5839
+      ],
+      [
+       8.5525,
+       38.5428
+      ],
+      [
+       9.0,
+       38.5
+      ],
+      [
+       9.446,
+       38.4734
+      ],
+      [
+       9.8916,
+       38.4451
+      ],
+      [
+       10.3369,
+       38.4151
+      ],
+      [
+       10.7818,
+       38.3835
+      ],
+      [
+       11.2263,
+       38.3501
+      ],
+      [
+       11.6704,
+       38.3151
+      ],
+      [
+       12.1141,
+       38.2784
+      ],
+      [
+       12.5573,
+       38.24
+      ],
+      [
+       13.0,
+       38.2
+      ],
+      [
+       13.4376,
+       38.1707
+      ],
+      [
+       13.8749,
+       38.1398
+      ],
+      [
+       14.3118,
+       38.1073
+      ],
+      [
+       14.7483,
+       38.0731
+      ],
+      [
+       15.1844,
+       38.0374
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       15.9104,
+       37.9004
+      ],
+      [
+       16.2,
+       37.8
+      ]
+     ]
+    },
+    "penon": {
+     "state": "captured",
+     "by": "o"
+    },
+    "reggio": {
+     "active": true
+    },
+    "cabrera": {
+     "active": true,
+     "state": "captured",
+     "by": "o"
+    }
+   }
+  },
+  {
+   "id": "doria1531",
+   "title": "Doria repulsed; the sultan's summons",
+   "time": "1531–1532",
+   "narrative": "Charles V sent Andrea Doria in 1531 to retake Jijel and the Peñón, and Barbarossa repulsed his Spanish-Genoese fleet of forty galleys. That year he also faced the flagship of the Maltese Knights off Favignana and assaulted Tripoli, which Charles had given the Order. When Doria seized Coron, Patras and Lepanto in 1532, Suleiman saw the need for a strong sea commander and summoned Barbarossa, who sailed in August, raided Sardinia, Corsica and Elba on the way, and took eighteen galleys near Messina.",
+   "positions": {
+    "fleet": {
+     "at": [
+      3.059,
+      36.808973
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       15.502855,
+       38.050041
+      ],
+      [
+       15.0,
+       37.0
+      ],
+      [
+       12.5,
+       36.2
+      ],
+      [
+       9.5,
+       37.4
+      ],
+      [
+       3.059,
+       36.808973
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1531,
+    "end": {
+     "year": 1532,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     10.5,
+     37.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Andrea Doria",
+     "wikidata": "Q156521",
+     "role": "sent against Algiers"
+    },
+    {
+     "name": "Charles V",
+     "wikidata": "Q32500",
+     "role": "emperor"
+    },
+    {
+     "name": "Knights Hospitaller",
+     "wikidata": "Q187549",
+     "role": "Knights of Malta"
+    },
+    {
+     "name": "Suleiman the Magnificent",
+     "wikidata": "Q8474",
+     "role": "summoned him"
+    }
+   ],
+   "features": {
+    "r2": {
+     "line": [
+      [
+       3.059,
+       36.773
+      ],
+      [
+       3.1344,
+       37.077
+      ],
+      [
+       3.2104,
+       37.381
+      ],
+      [
+       3.287,
+       37.6849
+      ],
+      [
+       3.3643,
+       37.9887
+      ],
+      [
+       3.4422,
+       38.2925
+      ],
+      [
+       3.5208,
+       38.5963
+      ],
+      [
+       3.6,
+       38.9
+      ],
+      [
+       4.0521,
+       38.8762
+      ],
+      [
+       4.5039,
+       38.8506
+      ],
+      [
+       4.9554,
+       38.8233
+      ],
+      [
+       5.4065,
+       38.7943
+      ],
+      [
+       5.8572,
+       38.7635
+      ],
+      [
+       6.3076,
+       38.7311
+      ],
+      [
+       6.7575,
+       38.6968
+      ],
+      [
+       7.2069,
+       38.6609
+      ],
+      [
+       7.6559,
+       38.6232
+      ],
+      [
+       8.1045,
+       38.5839
+      ],
+      [
+       8.5525,
+       38.5428
+      ],
+      [
+       9.0,
+       38.5
+      ],
+      [
+       9.446,
+       38.4734
+      ],
+      [
+       9.8916,
+       38.4451
+      ],
+      [
+       10.3369,
+       38.4151
+      ],
+      [
+       10.7818,
+       38.3835
+      ],
+      [
+       11.2263,
+       38.3501
+      ],
+      [
+       11.6704,
+       38.3151
+      ],
+      [
+       12.1141,
+       38.2784
+      ],
+      [
+       12.5573,
+       38.24
+      ],
+      [
+       13.0,
+       38.2
+      ],
+      [
+       13.4376,
+       38.1707
+      ],
+      [
+       13.8749,
+       38.1398
+      ],
+      [
+       14.3118,
+       38.1073
+      ],
+      [
+       14.7483,
+       38.0731
+      ],
+      [
+       15.1844,
+       38.0374
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       15.9104,
+       37.9004
+      ],
+      [
+       16.2,
+       37.8
+      ],
+      [
+       15.8976,
+       37.6011
+      ],
+      [
+       15.5968,
+       37.4015
+      ],
+      [
+       15.2976,
+       37.2011
+      ],
+      [
+       15.0,
+       37.0
+      ],
+      [
+       14.6397,
+       36.8889
+      ],
+      [
+       14.2804,
+       36.7768
+      ],
+      [
+       13.9222,
+       36.6635
+      ],
+      [
+       13.5651,
+       36.5492
+      ],
+      [
+       13.209,
+       36.4339
+      ],
+      [
+       12.854,
+       36.3175
+      ],
+      [
+       12.5,
+       36.2
+      ],
+      [
+       12.1301,
+       36.3541
+      ],
+      [
+       11.7588,
+       36.507
+      ],
+      [
+       11.386,
+       36.6588
+      ],
+      [
+       11.0118,
+       36.8094
+      ],
+      [
+       10.636,
+       36.9589
+      ],
+      [
+       10.2588,
+       37.1071
+      ],
+      [
+       9.8801,
+       37.2542
+      ],
+      [
+       9.5,
+       37.4
+      ],
+      [
+       9.0675,
+       37.3691
+      ],
+      [
+       8.6354,
+       37.3366
+      ],
+      [
+       8.2037,
+       37.3026
+      ],
+      [
+       7.7724,
+       37.267
+      ],
+      [
+       7.3415,
+       37.2298
+      ],
+      [
+       6.911,
+       37.1911
+      ],
+      [
+       6.481,
+       37.1508
+      ],
+      [
+       6.0514,
+       37.109
+      ],
+      [
+       5.6224,
+       37.0656
+      ],
+      [
+       5.1938,
+       37.0206
+      ],
+      [
+       4.7658,
+       36.9742
+      ],
+      [
+       4.3382,
+       36.9262
+      ],
+      [
+       3.9113,
+       36.8766
+      ],
+      [
+       3.4848,
+       36.8256
+      ],
+      [
+       3.059,
+       36.773
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "istanbul1533",
+   "title": "Kapudan Pasha",
+   "time": "1532–1533",
+   "narrative": "After raids on the islands, Barbarossa met a Genoese force near Preveza, which fled after a short fight, leaving him seven galleys. He came to Constantinople with nineteen ships of the forty-four he started with, and Suleiman received him at Topkapi and made him Kapudan-i Derya of the navy and governor of North Africa, with the sanjaks of Rhodes, Euboea and Chios. In 1533 he sent an embassy to Francis I, the start of an alliance against the Habsburgs.",
+   "positions": {
+    "fleet": {
+     "at": [
+      28.852739,
+      40.884095
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       3.059,
+       36.808973
+      ],
+      [
+       9.0,
+       38.5
+      ],
+      [
+       9.2,
+       41.3
+      ],
+      [
+       10.4,
+       42.7
+      ],
+      [
+       12.0,
+       39.0
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       25.0,
+       37.6
+      ],
+      [
+       28.852739,
+       40.884095
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1532,
+    "month": 9,
+    "end": {
+     "year": 1533
+    }
+   },
+   "camera": {
+    "center": [
+     18.0,
+     39.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Suleiman the Magnificent",
+     "wikidata": "Q8474",
+     "role": "appointed him"
+    },
+    {
+     "name": "Francis I of France",
+     "wikidata": "Q129857",
+     "role": "ally"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "his sultanate",
+     "show": true
+    },
+    {
+     "name": "Istanbul",
+     "wikidata": "Q406",
+     "role": "seat of the admiral"
+    }
+   ],
+   "features": {
+    "r3": {
+     "active": true,
+     "line": [
+      [
+       3.059,
+       36.773
+      ],
+      [
+       3.4741,
+       36.9061
+      ],
+      [
+       3.8907,
+       37.0377
+      ],
+      [
+       4.3087,
+       37.1679
+      ],
+      [
+       4.7281,
+       37.2966
+      ],
+      [
+       5.149,
+       37.4238
+      ],
+      [
+       5.5712,
+       37.5495
+      ],
+      [
+       5.9949,
+       37.6738
+      ],
+      [
+       6.4201,
+       37.7964
+      ],
+      [
+       6.8466,
+       37.9176
+      ],
+      [
+       7.2745,
+       38.0372
+      ],
+      [
+       7.7038,
+       38.1553
+      ],
+      [
+       8.1345,
+       38.2718
+      ],
+      [
+       8.5666,
+       38.3867
+      ],
+      [
+       9.0,
+       38.5
+      ],
+      [
+       9.0241,
+       38.85
+      ],
+      [
+       9.0485,
+       39.2
+      ],
+      [
+       9.0731,
+       39.55
+      ],
+      [
+       9.098,
+       39.9
+      ],
+      [
+       9.1231,
+       40.25
+      ],
+      [
+       9.1484,
+       40.6
+      ],
+      [
+       9.1741,
+       40.95
+      ],
+      [
+       9.2,
+       41.3
+      ],
+      [
+       9.4358,
+       41.581
+      ],
+      [
+       9.6737,
+       41.8615
+      ],
+      [
+       9.9136,
+       42.1415
+      ],
+      [
+       10.1557,
+       42.421
+      ],
+      [
+       10.4,
+       42.7
+      ],
+      [
+       10.5531,
+       42.3646
+      ],
+      [
+       10.7045,
+       42.029
+      ],
+      [
+       10.8544,
+       41.6931
+      ],
+      [
+       11.0027,
+       41.3571
+      ],
+      [
+       11.1495,
+       41.0209
+      ],
+      [
+       11.2948,
+       40.6845
+      ],
+      [
+       11.4386,
+       40.348
+      ],
+      [
+       11.5811,
+       40.0112
+      ],
+      [
+       11.7221,
+       39.6743
+      ],
+      [
+       11.8617,
+       39.3372
+      ],
+      [
+       12.0,
+       39.0
+      ],
+      [
+       12.4072,
+       38.8944
+      ],
+      [
+       12.8131,
+       38.7875
+      ],
+      [
+       13.2178,
+       38.6791
+      ],
+      [
+       13.6213,
+       38.5693
+      ],
+      [
+       14.0235,
+       38.4582
+      ],
+      [
+       14.4245,
+       38.3457
+      ],
+      [
+       14.8243,
+       38.2318
+      ],
+      [
+       15.2228,
+       38.1166
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       16.0525,
+       37.9052
+      ],
+      [
+       16.4839,
+       37.8089
+      ],
+      [
+       16.9142,
+       37.711
+      ],
+      [
+       17.3433,
+       37.6115
+      ],
+      [
+       17.7713,
+       37.5105
+      ],
+      [
+       18.1981,
+       37.408
+      ],
+      [
+       18.6237,
+       37.3039
+      ],
+      [
+       19.0482,
+       37.1983
+      ],
+      [
+       19.4714,
+       37.0912
+      ],
+      [
+       19.8934,
+       36.9826
+      ],
+      [
+       20.3143,
+       36.8725
+      ],
+      [
+       20.7339,
+       36.7609
+      ],
+      [
+       21.1523,
+       36.6479
+      ],
+      [
+       21.5694,
+       36.5333
+      ],
+      [
+       21.9853,
+       36.4174
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       22.766,
+       36.4892
+      ],
+      [
+       23.1338,
+       36.6772
+      ],
+      [
+       23.5034,
+       36.8641
+      ],
+      [
+       23.8748,
+       37.0498
+      ],
+      [
+       24.2481,
+       37.2344
+      ],
+      [
+       24.6231,
+       37.4178
+      ],
+      [
+       25.0,
+       37.6
+      ],
+      [
+       25.2912,
+       37.8669
+      ],
+      [
+       25.5846,
+       38.1331
+      ],
+      [
+       25.8801,
+       38.3986
+      ],
+      [
+       26.1778,
+       38.6633
+      ],
+      [
+       26.4777,
+       38.9273
+      ],
+      [
+       26.7798,
+       39.1905
+      ],
+      [
+       27.0842,
+       39.4529
+      ],
+      [
+       27.3909,
+       39.7145
+      ],
+      [
+       27.6999,
+       39.9753
+      ],
+      [
+       28.0113,
+       40.2352
+      ],
+      [
+       28.3251,
+       40.4943
+      ],
+      [
+       28.6413,
+       40.7526
+      ],
+      [
+       28.96,
+       41.01
+      ]
+     ]
+    },
+    "istanbul": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "tunis1534",
+   "title": "From the Morea to Tunis",
+   "time": "1534",
+   "narrative": "Barbarossa sailed from Constantinople with eighty galleys in spring 1534 and retook Coron, Patras and Lepanto. In July he crossed the Strait of Messina, plundered Calabria, raided Capri and the Gulf of Naples and struck Fondi and Sperlonga, which sent alarm bells through Rome. In August he took Tunis and its Hafsid sultan, Mulay Hassan, fled. Charles V reportedly sent an agent with an offer of North African lordship, which Barbarossa refused.",
+   "positions": {
+    "fleet": {
+     "at": [
+      10.304,
+      36.869959
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       28.852739,
+       40.884095
+      ],
+      [
+       25.0,
+       37.6
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       21.956,
+       36.796
+      ],
+      [
+       21.735,
+       38.246
+      ],
+      [
+       21.735,
+       38.246
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       17.0,
+       37.0
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       14.2,
+       39.2
+      ],
+      [
+       14.2,
+       40.5
+      ],
+      [
+       13.947,
+       40.734
+      ],
+      [
+       11.0,
+       40.2
+      ],
+      [
+       10.304,
+       36.869959
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1534,
+    "month": 4,
+    "end": {
+     "year": 1534,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     17.0,
+     38.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Conquest of Tunis (1534)",
+     "wikidata": "Q5245689",
+     "role": "August 1534"
+    },
+    {
+     "name": "Charles V",
+     "wikidata": "Q32500",
+     "role": "Habsburg emperor"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "r4": {
+     "active": true,
+     "line": [
+      [
+       28.96,
+       41.01
+      ],
+      [
+       28.6413,
+       40.7526
+      ],
+      [
+       28.3251,
+       40.4943
+      ],
+      [
+       28.0113,
+       40.2352
+      ],
+      [
+       27.6999,
+       39.9753
+      ],
+      [
+       27.3909,
+       39.7145
+      ],
+      [
+       27.0842,
+       39.4529
+      ],
+      [
+       26.7798,
+       39.1905
+      ],
+      [
+       26.4777,
+       38.9273
+      ],
+      [
+       26.1778,
+       38.6633
+      ],
+      [
+       25.8801,
+       38.3986
+      ],
+      [
+       25.5846,
+       38.1331
+      ],
+      [
+       25.2912,
+       37.8669
+      ],
+      [
+       25.0,
+       37.6
+      ],
+      [
+       24.696,
+       37.4019
+      ],
+      [
+       24.3937,
+       37.203
+      ],
+      [
+       24.0929,
+       37.0034
+      ],
+      [
+       23.7937,
+       36.803
+      ],
+      [
+       23.4961,
+       36.6019
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       22.7868,
+       36.5334
+      ],
+      [
+       22.3721,
+       36.6654
+      ],
+      [
+       21.956,
+       36.796
+      ],
+      [
+       21.9125,
+       37.086
+      ],
+      [
+       21.8686,
+       37.376
+      ],
+      [
+       21.8244,
+       37.666
+      ],
+      [
+       21.7799,
+       37.956
+      ],
+      [
+       21.735,
+       38.246
+      ],
+      [
+       21.8483,
+       37.9219
+      ],
+      [
+       21.9605,
+       37.5977
+      ],
+      [
+       22.0718,
+       37.2735
+      ],
+      [
+       22.1821,
+       36.9491
+      ],
+      [
+       22.2915,
+       36.6246
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       21.9883,
+       36.3624
+      ],
+      [
+       21.5758,
+       36.4235
+      ],
+      [
+       21.1628,
+       36.4831
+      ],
+      [
+       20.7491,
+       36.5413
+      ],
+      [
+       20.3348,
+       36.598
+      ],
+      [
+       19.9199,
+       36.6534
+      ],
+      [
+       19.5045,
+       36.7072
+      ],
+      [
+       19.0884,
+       36.7597
+      ],
+      [
+       18.6718,
+       36.8107
+      ],
+      [
+       18.2546,
+       36.8602
+      ],
+      [
+       17.8369,
+       36.9083
+      ],
+      [
+       17.4187,
+       36.9549
+      ],
+      [
+       17.0,
+       37.0
+      ],
+      [
+       16.7269,
+       37.2013
+      ],
+      [
+       16.4524,
+       37.4019
+      ],
+      [
+       16.1764,
+       37.6019
+      ],
+      [
+       15.899,
+       37.8013
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       15.3398,
+       38.2414
+      ],
+      [
+       15.0577,
+       38.4821
+      ],
+      [
+       14.7737,
+       38.7221
+      ],
+      [
+       14.4878,
+       38.9614
+      ],
+      [
+       14.2,
+       39.2
+      ],
+      [
+       14.2,
+       39.525
+      ],
+      [
+       14.2,
+       39.85
+      ],
+      [
+       14.2,
+       40.175
+      ],
+      [
+       14.2,
+       40.5
+      ],
+      [
+       13.947,
+       40.734
+      ],
+      [
+       13.5232,
+       40.6623
+      ],
+      [
+       13.1003,
+       40.5891
+      ],
+      [
+       12.6783,
+       40.5143
+      ],
+      [
+       12.2572,
+       40.438
+      ],
+      [
+       11.8372,
+       40.3602
+      ],
+      [
+       11.4181,
+       40.2808
+      ],
+      [
+       11.0,
+       40.2
+      ],
+      [
+       10.9131,
+       39.8603
+      ],
+      [
+       10.827,
+       39.5205
+      ],
+      [
+       10.7417,
+       39.1806
+      ],
+      [
+       10.6573,
+       38.8407
+      ],
+      [
+       10.5737,
+       38.5007
+      ],
+      [
+       10.4908,
+       38.1607
+      ],
+      [
+       10.4088,
+       37.8206
+      ],
+      [
+       10.3274,
+       37.4805
+      ],
+      [
+       10.2469,
+       37.1403
+      ],
+      [
+       10.167,
+       36.8
+      ]
+     ]
+    },
+    "tunis": {
+     "active": true,
+     "state": "captured",
+     "by": "o"
+    },
+    "coron": {
+     "active": true,
+     "state": "captured",
+     "by": "o"
+    }
+   }
+  },
+  {
+   "id": "tunis1535",
+   "title": "Tunis lost, Algiers kept",
+   "time": "1535",
+   "narrative": "Mulay Hassan appealed to Charles V, whose force of about three hundred galleys and 24,000 soldiers recaptured Tunis, Bône and Mahdia in 1535. The article says Barbarossa left Tunis well before the landing, sailing into the Tyrrhenian Sea, where he bombarded ports and fortified Capri again. He then went home to Algiers, raided Mallorca and Menorca and freed Muslim oarsmen from captured galleys. In September 1535 he repulsed a further Spanish attack on Tlemcen.",
+   "positions": {
+    "fleet": {
+     "at": [
+      3.059,
+      36.808973
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       10.304,
+       36.869959
+      ],
+      [
+       10.5,
+       38.5
+      ],
+      [
+       9.0,
+       39.0
+      ],
+      [
+       4.3,
+       39.9
+      ],
+      [
+       3.5,
+       38.2
+      ],
+      [
+       3.059,
+       36.808973
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1535,
+    "month": 6,
+    "end": {
+     "year": 1535,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     9.0,
+     38.5
+    ],
+    "zoom": 4.5
+   },
+   "entities": [
+    {
+     "name": "Conquest of Tunis (1535)",
+     "wikidata": "Q700893",
+     "role": "Habsburg recapture"
+    },
+    {
+     "name": "Charles V",
+     "wikidata": "Q32500",
+     "role": "led the landing"
+    },
+    {
+     "name": "Tlemcen",
+     "wikidata": "Q185134",
+     "role": "attack repulsed"
+    }
+   ],
+   "features": {
+    "tunis": {
+     "state": "recovered"
+    },
+    "r4": {
+     "line": [
+      [
+       28.96,
+       41.01
+      ],
+      [
+       28.6413,
+       40.7526
+      ],
+      [
+       28.3251,
+       40.4943
+      ],
+      [
+       28.0113,
+       40.2352
+      ],
+      [
+       27.6999,
+       39.9753
+      ],
+      [
+       27.3909,
+       39.7145
+      ],
+      [
+       27.0842,
+       39.4529
+      ],
+      [
+       26.7798,
+       39.1905
+      ],
+      [
+       26.4777,
+       38.9273
+      ],
+      [
+       26.1778,
+       38.6633
+      ],
+      [
+       25.8801,
+       38.3986
+      ],
+      [
+       25.5846,
+       38.1331
+      ],
+      [
+       25.2912,
+       37.8669
+      ],
+      [
+       25.0,
+       37.6
+      ],
+      [
+       24.696,
+       37.4019
+      ],
+      [
+       24.3937,
+       37.203
+      ],
+      [
+       24.0929,
+       37.0034
+      ],
+      [
+       23.7937,
+       36.803
+      ],
+      [
+       23.4961,
+       36.6019
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       22.7868,
+       36.5334
+      ],
+      [
+       22.3721,
+       36.6654
+      ],
+      [
+       21.956,
+       36.796
+      ],
+      [
+       21.9125,
+       37.086
+      ],
+      [
+       21.8686,
+       37.376
+      ],
+      [
+       21.8244,
+       37.666
+      ],
+      [
+       21.7799,
+       37.956
+      ],
+      [
+       21.735,
+       38.246
+      ],
+      [
+       21.8483,
+       37.9219
+      ],
+      [
+       21.9605,
+       37.5977
+      ],
+      [
+       22.0718,
+       37.2735
+      ],
+      [
+       22.1821,
+       36.9491
+      ],
+      [
+       22.2915,
+       36.6246
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       21.9883,
+       36.3624
+      ],
+      [
+       21.5758,
+       36.4235
+      ],
+      [
+       21.1628,
+       36.4831
+      ],
+      [
+       20.7491,
+       36.5413
+      ],
+      [
+       20.3348,
+       36.598
+      ],
+      [
+       19.9199,
+       36.6534
+      ],
+      [
+       19.5045,
+       36.7072
+      ],
+      [
+       19.0884,
+       36.7597
+      ],
+      [
+       18.6718,
+       36.8107
+      ],
+      [
+       18.2546,
+       36.8602
+      ],
+      [
+       17.8369,
+       36.9083
+      ],
+      [
+       17.4187,
+       36.9549
+      ],
+      [
+       17.0,
+       37.0
+      ],
+      [
+       16.7269,
+       37.2013
+      ],
+      [
+       16.4524,
+       37.4019
+      ],
+      [
+       16.1764,
+       37.6019
+      ],
+      [
+       15.899,
+       37.8013
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       15.3398,
+       38.2414
+      ],
+      [
+       15.0577,
+       38.4821
+      ],
+      [
+       14.7737,
+       38.7221
+      ],
+      [
+       14.4878,
+       38.9614
+      ],
+      [
+       14.2,
+       39.2
+      ],
+      [
+       14.2,
+       39.525
+      ],
+      [
+       14.2,
+       39.85
+      ],
+      [
+       14.2,
+       40.175
+      ],
+      [
+       14.2,
+       40.5
+      ],
+      [
+       13.947,
+       40.734
+      ],
+      [
+       13.5232,
+       40.6623
+      ],
+      [
+       13.1003,
+       40.5891
+      ],
+      [
+       12.6783,
+       40.5143
+      ],
+      [
+       12.2572,
+       40.438
+      ],
+      [
+       11.8372,
+       40.3602
+      ],
+      [
+       11.4181,
+       40.2808
+      ],
+      [
+       11.0,
+       40.2
+      ],
+      [
+       10.9131,
+       39.8603
+      ],
+      [
+       10.827,
+       39.5205
+      ],
+      [
+       10.7417,
+       39.1806
+      ],
+      [
+       10.6573,
+       38.8407
+      ],
+      [
+       10.5737,
+       38.5007
+      ],
+      [
+       10.4908,
+       38.1607
+      ],
+      [
+       10.4088,
+       37.8206
+      ],
+      [
+       10.3274,
+       37.4805
+      ],
+      [
+       10.2469,
+       37.1403
+      ],
+      [
+       10.167,
+       36.8
+      ],
+      [
+       10.1258,
+       37.15
+      ],
+      [
+       10.0843,
+       37.5
+      ],
+      [
+       10.0423,
+       37.85
+      ],
+      [
+       10.0,
+       38.2
+      ],
+      [
+       9.7529,
+       38.4758
+      ],
+      [
+       9.5039,
+       38.7511
+      ],
+      [
+       9.2529,
+       39.0258
+      ],
+      [
+       9.0,
+       39.3
+      ],
+      [
+       9.4263,
+       39.4088
+      ],
+      [
+       9.8539,
+       39.516
+      ],
+      [
+       10.2828,
+       39.6216
+      ],
+      [
+       10.713,
+       39.7257
+      ],
+      [
+       11.1444,
+       39.8282
+      ],
+      [
+       11.5772,
+       39.929
+      ],
+      [
+       12.0113,
+       40.0283
+      ],
+      [
+       12.4465,
+       40.1259
+      ],
+      [
+       12.8831,
+       40.2219
+      ],
+      [
+       13.3208,
+       40.3163
+      ],
+      [
+       13.7598,
+       40.409
+      ],
+      [
+       14.2,
+       40.5
+      ],
+      [
+       13.7964,
+       40.4173
+      ],
+      [
+       13.3939,
+       40.3333
+      ],
+      [
+       12.9923,
+       40.2478
+      ],
+      [
+       12.5918,
+       40.161
+      ],
+      [
+       12.1922,
+       40.0728
+      ],
+      [
+       11.7938,
+       39.9832
+      ],
+      [
+       11.3964,
+       39.8923
+      ],
+      [
+       11.0,
+       39.8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "otranto1537",
+   "title": "Otranto and Corfu",
+   "time": "1536–1537",
+   "narrative": "In 1536 Barbarossa was recalled to take command of 200 ships against the Kingdom of Naples. In July 1537 he landed at Otranto and took the town, the fortress of Castro and Ugento in Apulia. In August he and Lutfi Pasha took the Venetian islands of Syros, Aegina, Ios, Paros, Tinos, Karpathos, Kasos, Kythira and Naxos. At Corfu he stripped the countryside, but a garrison of 4,000 with 700 guns repelled assaults on the Old Fortress. These losses pushed Venice toward a Holy League.",
+   "positions": {
+    "fleet": {
+     "at": [
+      19.742869,
+      39.639986
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       3.059,
+       36.808973
+      ],
+      [
+       4.3,
+       39.9
+      ],
+      [
+       12.0,
+       38.0
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       18.491,
+       40.146
+      ],
+      [
+       19.2,
+       39.4
+      ],
+      [
+       19.742869,
+       39.639986
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1537,
+    "month": 7,
+    "end": {
+     "year": 1537,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     20.0,
+     39.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "Suleiman the Magnificent",
+     "wikidata": "Q8474",
+     "role": "sultan"
+    }
+   ],
+   "features": {
+    "r5": {
+     "active": true,
+     "line": [
+      [
+       3.059,
+       36.773
+      ],
+      [
+       3.1784,
+       37.0863
+      ],
+      [
+       3.2988,
+       37.3994
+      ],
+      [
+       3.4202,
+       37.7125
+      ],
+      [
+       3.5426,
+       38.0254
+      ],
+      [
+       3.6661,
+       38.3381
+      ],
+      [
+       3.7907,
+       38.6508
+      ],
+      [
+       3.9163,
+       38.9633
+      ],
+      [
+       4.0431,
+       39.2757
+      ],
+      [
+       4.171,
+       39.5879
+      ],
+      [
+       4.3,
+       39.9
+      ],
+      [
+       4.7384,
+       39.808
+      ],
+      [
+       5.1756,
+       39.7143
+      ],
+      [
+       5.6116,
+       39.619
+      ],
+      [
+       6.0463,
+       39.522
+      ],
+      [
+       6.4799,
+       39.4235
+      ],
+      [
+       6.9122,
+       39.3233
+      ],
+      [
+       7.3433,
+       39.2215
+      ],
+      [
+       7.7731,
+       39.1182
+      ],
+      [
+       8.2017,
+       39.0133
+      ],
+      [
+       8.629,
+       38.9068
+      ],
+      [
+       9.0549,
+       38.7988
+      ],
+      [
+       9.4796,
+       38.6892
+      ],
+      [
+       9.903,
+       38.5781
+      ],
+      [
+       10.3251,
+       38.4655
+      ],
+      [
+       10.7458,
+       38.3513
+      ],
+      [
+       11.1652,
+       38.2357
+      ],
+      [
+       11.5833,
+       38.1186
+      ],
+      [
+       12.0,
+       38.0
+      ],
+      [
+       12.4524,
+       38.0061
+      ],
+      [
+       12.9049,
+       38.0104
+      ],
+      [
+       13.3574,
+       38.013
+      ],
+      [
+       13.81,
+       38.0139
+      ],
+      [
+       14.2626,
+       38.013
+      ],
+      [
+       14.7151,
+       38.0104
+      ],
+      [
+       15.1676,
+       38.0061
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       15.9305,
+       38.2419
+      ],
+      [
+       16.2431,
+       38.4829
+      ],
+      [
+       16.5577,
+       38.7231
+      ],
+      [
+       16.8745,
+       38.9624
+      ],
+      [
+       17.1934,
+       39.2009
+      ],
+      [
+       17.5145,
+       39.4385
+      ],
+      [
+       17.8378,
+       39.6753
+      ],
+      [
+       18.1633,
+       39.9111
+      ],
+      [
+       18.491,
+       40.146
+      ],
+      [
+       18.729,
+       39.8978
+      ],
+      [
+       18.9654,
+       39.6491
+      ],
+      [
+       19.2,
+       39.4
+      ],
+      [
+       19.5584,
+       39.5116
+      ],
+      [
+       19.918,
+       39.622
+      ]
+     ]
+    },
+    "otranto": {
+     "active": true,
+     "state": "captured",
+     "by": "o"
+    },
+    "corfu": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "preveza",
+   "title": "Preveza",
+   "time": "September 1538",
+   "narrative": "In February 1538 Pope Paul III assembled a Holy League of the papacy, Spain, the Empire, Venice and the Knights. At Preveza on 28 September the Ottoman fleet beat the League's combined fleet under Andrea Doria. The article credits Sinan Reis with leading the forces here. The victory gave the Ottomans command of the Mediterranean for about thirty-three years, until Lepanto in 1571.",
+   "positions": {
+    "fleet": {
+     "at": [
+      20.576519,
+      38.93202
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       19.742869,
+       39.639986
+      ],
+      [
+       20.5,
+       37.6
+      ],
+      [
+       20.576519,
+       38.93202
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1538,
+    "month": 9,
+    "day": 28
+   },
+   "camera": {
+    "center": [
+     20.6,
+     38.8
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Preveza",
+     "wikidata": "Q1054975",
+     "role": "decisive victory"
+    },
+    {
+     "name": "Andrea Doria",
+     "wikidata": "Q156521",
+     "role": "League commander"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "r5": {
+     "line": [
+      [
+       3.059,
+       36.773
+      ],
+      [
+       3.1784,
+       37.0863
+      ],
+      [
+       3.2988,
+       37.3994
+      ],
+      [
+       3.4202,
+       37.7125
+      ],
+      [
+       3.5426,
+       38.0254
+      ],
+      [
+       3.6661,
+       38.3381
+      ],
+      [
+       3.7907,
+       38.6508
+      ],
+      [
+       3.9163,
+       38.9633
+      ],
+      [
+       4.0431,
+       39.2757
+      ],
+      [
+       4.171,
+       39.5879
+      ],
+      [
+       4.3,
+       39.9
+      ],
+      [
+       4.7384,
+       39.808
+      ],
+      [
+       5.1756,
+       39.7143
+      ],
+      [
+       5.6116,
+       39.619
+      ],
+      [
+       6.0463,
+       39.522
+      ],
+      [
+       6.4799,
+       39.4235
+      ],
+      [
+       6.9122,
+       39.3233
+      ],
+      [
+       7.3433,
+       39.2215
+      ],
+      [
+       7.7731,
+       39.1182
+      ],
+      [
+       8.2017,
+       39.0133
+      ],
+      [
+       8.629,
+       38.9068
+      ],
+      [
+       9.0549,
+       38.7988
+      ],
+      [
+       9.4796,
+       38.6892
+      ],
+      [
+       9.903,
+       38.5781
+      ],
+      [
+       10.3251,
+       38.4655
+      ],
+      [
+       10.7458,
+       38.3513
+      ],
+      [
+       11.1652,
+       38.2357
+      ],
+      [
+       11.5833,
+       38.1186
+      ],
+      [
+       12.0,
+       38.0
+      ],
+      [
+       12.4524,
+       38.0061
+      ],
+      [
+       12.9049,
+       38.0104
+      ],
+      [
+       13.3574,
+       38.013
+      ],
+      [
+       13.81,
+       38.0139
+      ],
+      [
+       14.2626,
+       38.013
+      ],
+      [
+       14.7151,
+       38.0104
+      ],
+      [
+       15.1676,
+       38.0061
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       15.9305,
+       38.2419
+      ],
+      [
+       16.2431,
+       38.4829
+      ],
+      [
+       16.5577,
+       38.7231
+      ],
+      [
+       16.8745,
+       38.9624
+      ],
+      [
+       17.1934,
+       39.2009
+      ],
+      [
+       17.5145,
+       39.4385
+      ],
+      [
+       17.8378,
+       39.6753
+      ],
+      [
+       18.1633,
+       39.9111
+      ],
+      [
+       18.491,
+       40.146
+      ],
+      [
+       18.729,
+       39.8978
+      ],
+      [
+       18.9654,
+       39.6491
+      ],
+      [
+       19.2,
+       39.4
+      ],
+      [
+       19.5584,
+       39.5116
+      ],
+      [
+       19.918,
+       39.622
+      ],
+      [
+       20.0173,
+       39.2852
+      ],
+      [
+       20.1157,
+       38.9483
+      ],
+      [
+       20.2131,
+       38.6114
+      ],
+      [
+       20.3096,
+       38.2743
+      ],
+      [
+       20.4052,
+       37.9372
+      ],
+      [
+       20.5,
+       37.6
+      ],
+      [
+       20.5616,
+       37.9398
+      ],
+      [
+       20.6238,
+       38.2796
+      ],
+      [
+       20.6866,
+       38.6193
+      ],
+      [
+       20.75,
+       38.959
+      ]
+     ]
+    },
+    "preveza": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "aegean1539",
+   "title": "Mopping up the Aegean",
+   "time": "1539–1541",
+   "narrative": "In summer 1539 Barbarossa took Skiathos, Skyros, Andros and Serifos, retook Castelnuovo and Risan, and with Sinan Reis assailed Cattaro and Santa Veneranda near Pesaro. Venice signed peace in October 1540, accepting the Ottoman gains and paying 300,000 ducats. In 1540 he is said to have sacked Gibraltar, taking 75 prisoners. Charles V offered him the Admiralty and North African command; he refused, and in October 1541 the emperor himself besieged Algiers, but a storm wrecked the landing and he withdrew.",
+   "date": {
+    "year": 1539,
+    "month": 6,
+    "end": {
+     "year": 1541,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     12.0,
+     37.8
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Charles V",
+     "wikidata": "Q32500",
+     "role": "siege of Algiers"
+    },
+    {
+     "name": "Andrea Doria",
+     "wikidata": "Q156521",
+     "role": "commanded the fleet"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "algiers": {
+     "state": "held"
+    },
+    "gibraltar": {
+     "active": true,
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "nice1543",
+   "title": "Nice and Toulon",
+   "time": "1543–1544",
+   "narrative": "In 1543 Barbarossa led 210 ships carrying some 30,000 men west to aid France. He rebuffed a Reggio Calabria governor who refused to yield, and on 5 August took Nice for Francis I; the siege ran from June to September. Francis ordered Toulon evacuated and handed it over, and the town served as a Turkish base for about six months, with a mosque and a slave market. He sacked San Remo and Ligurian ports, and left in 1544 after Charles and Suleiman agreed a truce.",
+   "positions": {
+    "fleet": {
+     "at": [
+      7.291879,
+      43.619061
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       20.576519,
+       38.93202
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       14.0,
+       39.5
+      ],
+      [
+       11.0,
+       42.5
+      ],
+      [
+       8.0,
+       43.2
+      ],
+      [
+       7.291879,
+       43.619061
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1543,
+    "month": 6,
+    "end": {
+     "year": 1544,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     8.0,
+     41.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Siege of Nice",
+     "wikidata": "Q815184",
+     "role": "1543"
+    },
+    {
+     "name": "Francis I of France",
+     "wikidata": "Q129857",
+     "role": "French ally"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "r6": {
+     "active": true,
+     "line": [
+      [
+       20.75,
+       38.959
+      ],
+      [
+       20.9393,
+       38.6647
+      ],
+      [
+       21.127,
+       38.3701
+      ],
+      [
+       21.3132,
+       38.0752
+      ],
+      [
+       21.498,
+       37.7801
+      ],
+      [
+       21.6812,
+       37.4846
+      ],
+      [
+       21.863,
+       37.1889
+      ],
+      [
+       22.0434,
+       36.8928
+      ],
+      [
+       22.2224,
+       36.5966
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       21.9853,
+       36.4174
+      ],
+      [
+       21.5694,
+       36.5333
+      ],
+      [
+       21.1523,
+       36.6479
+      ],
+      [
+       20.7339,
+       36.7609
+      ],
+      [
+       20.3143,
+       36.8725
+      ],
+      [
+       19.8934,
+       36.9826
+      ],
+      [
+       19.4714,
+       37.0912
+      ],
+      [
+       19.0482,
+       37.1983
+      ],
+      [
+       18.6237,
+       37.3039
+      ],
+      [
+       18.1981,
+       37.408
+      ],
+      [
+       17.7713,
+       37.5105
+      ],
+      [
+       17.3433,
+       37.6115
+      ],
+      [
+       16.9142,
+       37.711
+      ],
+      [
+       16.4839,
+       37.8089
+      ],
+      [
+       16.0525,
+       37.9052
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       15.3547,
+       38.2515
+      ],
+      [
+       15.0875,
+       38.5025
+      ],
+      [
+       14.8185,
+       38.7528
+      ],
+      [
+       14.5476,
+       39.0025
+      ],
+      [
+       14.2748,
+       39.2516
+      ],
+      [
+       14.0,
+       39.5
+      ],
+      [
+       13.7383,
+       39.7759
+      ],
+      [
+       13.4745,
+       40.0511
+      ],
+      [
+       13.2086,
+       40.3258
+      ],
+      [
+       12.9405,
+       40.5998
+      ],
+      [
+       12.6701,
+       40.8732
+      ],
+      [
+       12.3976,
+       41.146
+      ],
+      [
+       12.1228,
+       41.4182
+      ],
+      [
+       11.8456,
+       41.6896
+      ],
+      [
+       11.5661,
+       41.9605
+      ],
+      [
+       11.2843,
+       42.2306
+      ],
+      [
+       11.0,
+       42.5
+      ],
+      [
+       10.5756,
+       42.6048
+      ],
+      [
+       10.1498,
+       42.708
+      ],
+      [
+       9.7226,
+       42.8096
+      ],
+      [
+       9.294,
+       42.9096
+      ],
+      [
+       8.8641,
+       43.008
+      ],
+      [
+       8.4327,
+       43.1048
+      ],
+      [
+       8.0,
+       43.2
+      ],
+      [
+       7.757,
+       43.3672
+      ],
+      [
+       7.5127,
+       43.5339
+      ],
+      [
+       7.267,
+       43.7
+      ]
+     ]
+    },
+    "nice": {
+     "active": true,
+     "state": "captured",
+     "by": "o"
+    },
+    "toulon": {
+     "active": true,
+     "state": "captured",
+     "by": "o"
+    }
+   }
+  },
+  {
+   "id": "ischia1544",
+   "title": "The last Italian landings",
+   "time": "1544",
+   "narrative": "Leaving Provence in May 1544, Barbarossa hit San Remo a third time and took money from Genoa to spare its other towns. At Elba he threatened Piombino until its lord freed Sinan Reis's captured son. In July he landed at Ischia and Procida, driving off thirty galleys under Giannettino Doria, then crossed the strait for landings near Reggio and at Cariati. At Lipari he shelled the citadel for fifteen days until it fell, his last landing on the Italian mainland and islands.",
+   "positions": {
+    "fleet": {
+     "at": [
+      28.852739,
+      40.884095
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       7.291879,
+       43.619061
+      ],
+      [
+       10.4,
+       42.7
+      ],
+      [
+       11.0,
+       40.2
+      ],
+      [
+       13.947,
+       40.734
+      ],
+      [
+       14.955,
+       38.467
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       25.0,
+       37.6
+      ],
+      [
+       28.852739,
+       40.884095
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1544,
+    "month": 5,
+    "end": {
+     "year": 1544,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     20.0,
+     39.8
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Lipari",
+     "wikidata": "Q496389",
+     "role": "last landing"
+    },
+    {
+     "name": "Piombino",
+     "wikidata": "Q157824",
+     "role": "threatened"
+    },
+    {
+     "name": "Republic of Genoa",
+     "wikidata": "Q174306",
+     "role": "paid him off"
+    }
+   ],
+   "features": {
+    "r6": {
+     "line": [
+      [
+       20.75,
+       38.959
+      ],
+      [
+       20.9393,
+       38.6647
+      ],
+      [
+       21.127,
+       38.3701
+      ],
+      [
+       21.3132,
+       38.0752
+      ],
+      [
+       21.498,
+       37.7801
+      ],
+      [
+       21.6812,
+       37.4846
+      ],
+      [
+       21.863,
+       37.1889
+      ],
+      [
+       22.0434,
+       36.8928
+      ],
+      [
+       22.2224,
+       36.5966
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       21.9853,
+       36.4174
+      ],
+      [
+       21.5694,
+       36.5333
+      ],
+      [
+       21.1523,
+       36.6479
+      ],
+      [
+       20.7339,
+       36.7609
+      ],
+      [
+       20.3143,
+       36.8725
+      ],
+      [
+       19.8934,
+       36.9826
+      ],
+      [
+       19.4714,
+       37.0912
+      ],
+      [
+       19.0482,
+       37.1983
+      ],
+      [
+       18.6237,
+       37.3039
+      ],
+      [
+       18.1981,
+       37.408
+      ],
+      [
+       17.7713,
+       37.5105
+      ],
+      [
+       17.3433,
+       37.6115
+      ],
+      [
+       16.9142,
+       37.711
+      ],
+      [
+       16.4839,
+       37.8089
+      ],
+      [
+       16.0525,
+       37.9052
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       15.3547,
+       38.2515
+      ],
+      [
+       15.0875,
+       38.5025
+      ],
+      [
+       14.8185,
+       38.7528
+      ],
+      [
+       14.5476,
+       39.0025
+      ],
+      [
+       14.2748,
+       39.2516
+      ],
+      [
+       14.0,
+       39.5
+      ],
+      [
+       13.7383,
+       39.7759
+      ],
+      [
+       13.4745,
+       40.0511
+      ],
+      [
+       13.2086,
+       40.3258
+      ],
+      [
+       12.9405,
+       40.5998
+      ],
+      [
+       12.6701,
+       40.8732
+      ],
+      [
+       12.3976,
+       41.146
+      ],
+      [
+       12.1228,
+       41.4182
+      ],
+      [
+       11.8456,
+       41.6896
+      ],
+      [
+       11.5661,
+       41.9605
+      ],
+      [
+       11.2843,
+       42.2306
+      ],
+      [
+       11.0,
+       42.5
+      ],
+      [
+       10.5756,
+       42.6048
+      ],
+      [
+       10.1498,
+       42.708
+      ],
+      [
+       9.7226,
+       42.8096
+      ],
+      [
+       9.294,
+       42.9096
+      ],
+      [
+       8.8641,
+       43.008
+      ],
+      [
+       8.4327,
+       43.1048
+      ],
+      [
+       8.0,
+       43.2
+      ],
+      [
+       7.757,
+       43.3672
+      ],
+      [
+       7.5127,
+       43.5339
+      ],
+      [
+       7.267,
+       43.7
+      ],
+      [
+       7.7208,
+       43.5624
+      ],
+      [
+       8.1726,
+       43.4231
+      ],
+      [
+       8.6223,
+       43.2819
+      ],
+      [
+       9.0699,
+       43.139
+      ],
+      [
+       9.5154,
+       42.9944
+      ],
+      [
+       9.9587,
+       42.848
+      ],
+      [
+       10.4,
+       42.7
+      ],
+      [
+       10.4776,
+       42.3877
+      ],
+      [
+       10.5544,
+       42.0753
+      ],
+      [
+       10.6305,
+       41.7629
+      ],
+      [
+       10.7058,
+       41.4504
+      ],
+      [
+       10.7804,
+       41.1379
+      ],
+      [
+       10.8543,
+       40.8253
+      ],
+      [
+       10.9275,
+       40.5127
+      ],
+      [
+       11.0,
+       40.2
+      ],
+      [
+       11.4181,
+       40.2808
+      ],
+      [
+       11.8372,
+       40.3602
+      ],
+      [
+       12.2572,
+       40.438
+      ],
+      [
+       12.6783,
+       40.5143
+      ],
+      [
+       13.1003,
+       40.5891
+      ],
+      [
+       13.5232,
+       40.6623
+      ],
+      [
+       13.947,
+       40.734
+      ],
+      [
+       14.0951,
+       40.4107
+      ],
+      [
+       14.2418,
+       40.0872
+      ],
+      [
+       14.3871,
+       39.7635
+      ],
+      [
+       14.5311,
+       39.4396
+      ],
+      [
+       14.6737,
+       39.1156
+      ],
+      [
+       14.815,
+       38.7914
+      ],
+      [
+       14.955,
+       38.467
+      ],
+      [
+       15.2886,
+       38.234
+      ],
+      [
+       15.62,
+       38.0
+      ],
+      [
+       16.0525,
+       37.9052
+      ],
+      [
+       16.4839,
+       37.8089
+      ],
+      [
+       16.9142,
+       37.711
+      ],
+      [
+       17.3433,
+       37.6115
+      ],
+      [
+       17.7713,
+       37.5105
+      ],
+      [
+       18.1981,
+       37.408
+      ],
+      [
+       18.6237,
+       37.3039
+      ],
+      [
+       19.0482,
+       37.1983
+      ],
+      [
+       19.4714,
+       37.0912
+      ],
+      [
+       19.8934,
+       36.9826
+      ],
+      [
+       20.3143,
+       36.8725
+      ],
+      [
+       20.7339,
+       36.7609
+      ],
+      [
+       21.1523,
+       36.6479
+      ],
+      [
+       21.5694,
+       36.5333
+      ],
+      [
+       21.9853,
+       36.4174
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       22.766,
+       36.4892
+      ],
+      [
+       23.1338,
+       36.6772
+      ],
+      [
+       23.5034,
+       36.8641
+      ],
+      [
+       23.8748,
+       37.0498
+      ],
+      [
+       24.2481,
+       37.2344
+      ],
+      [
+       24.6231,
+       37.4178
+      ],
+      [
+       25.0,
+       37.6
+      ],
+      [
+       25.2912,
+       37.8669
+      ],
+      [
+       25.5846,
+       38.1331
+      ],
+      [
+       25.8801,
+       38.3986
+      ],
+      [
+       26.1778,
+       38.6633
+      ],
+      [
+       26.4777,
+       38.9273
+      ],
+      [
+       26.7798,
+       39.1905
+      ],
+      [
+       27.0842,
+       39.4529
+      ],
+      [
+       27.3909,
+       39.7145
+      ],
+      [
+       27.6999,
+       39.9753
+      ],
+      [
+       28.0113,
+       40.2352
+      ],
+      [
+       28.3251,
+       40.4943
+      ],
+      [
+       28.6413,
+       40.7526
+      ],
+      [
+       28.96,
+       41.01
+      ]
+     ]
+    },
+    "lipari": {
+     "active": true,
+     "state": "captured",
+     "by": "o"
+    }
+   }
+  },
+  {
+   "id": "death1546",
+   "title": "Retirement and death",
+   "time": "1545–1546",
+   "narrative": "In 1545 Barbarossa sailed on his last campaign, shelling Spanish mainland ports and landing at Mallorca and Menorca for the final time. He went back to Constantinople and retired, leaving his son Hasan Pasha as his successor at Algiers. He dictated his memoirs to Muradi Sinan Reis. He died in 1546 in his seaside palace at Büyükdere on the Bosphorus and lies in a mausoleum built by the architect Sinan near the ferry port of Besiktas.",
+   "date": {
+    "year": 1545,
+    "end": {
+     "year": 1546,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     22.0,
+     39.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Hasan Pasha",
+     "wikidata": "Q3128171",
+     "role": "son, ruler of Algiers"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "istanbul": {
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

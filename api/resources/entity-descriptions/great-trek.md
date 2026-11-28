@@ -1,0 +1,13 @@
+---
+wikidata: Q338949
+name: Great Trek
+---
+The Great Trek was a migration of Dutch-speaking Boers who left the Cape Colony in ox-drawn wagon trains from the mid-1830s and moved into the interior of what is now South Africa. The emigrants called themselves voortrekkers, pioneers. About 12,000 people took part, roughly a fifth of the colony's Dutch-speaking white population, and the first wave from 1835 to 1840 involved around 6,000.
+
+The background was a long souring of relations with the British administration that took over the Cape. The Boers resented the ban on slavery, abolished across the empire in 1834, with compensation payable only in London; the rule that gave non-slave inhabitants equal rights as citizens; the imposition of English in the courts; and the demand that the colony pay its own way through taxes. Semi-nomadic trekboers also wanted more pasture than the frontier allowed. The Dutch Reformed Church did not endorse the movement, and many Boers and most of the urbanised Cape Dutch stayed.
+
+Scouting led the way. A commission of about forty men set out from Grahamstown in September 1834 and reached Port Natal in February 1835. Its report on Natal as a well-watered and thinly peopled land helped start the movement. The first parties, under Louis Tregardt and Hans van Rensburg, left in September 1835 and went far north; van Rensburg's party was killed in 1836 and Tregardt's was wrecked by fever at Delagoa Bay. Hendrik Potgieter and Gerrit Maritz led larger groups to the highveld, where the laager at Vegkop withstood an Ndebele attack in October 1836. Punitive commandos then sacked the Ndebele settlement at Mosega and drove Mzilikazi's people north toward modern Zimbabwe.
+
+In Natal the trekkers met the Zulu kingdom. Piet Retief and about seventy followers were killed by Dingane at uMgungundlovu in early 1838, and Zulu armies destroyed trekker camps around Weenen. After a failed Boer raid, Andries Pretorius led the trekkers to victory at Blood River on 16 December 1838. Dingane's half-brother Mpande then took the throne with trekker support. The Natalia Republic that followed lasted from 1839 until Britain annexed it in 1843, and many trekkers moved back inland.
+
+The Trek led to the later Boer republics, the South African Republic and the Orange Free State, and it did great harm to the Ndebele and contributed to the Zulu kingdom's decline. Afrikaner nationalists later made it a founding myth, notably in the 1938 centenary, and the Day of the Vow was renamed the Day of Reconciliation after apartheid. Historians still differ on Dingane's intentions at uMgungundlovu, and the exact routes of most wagon trains are reconstructed rather than documented.

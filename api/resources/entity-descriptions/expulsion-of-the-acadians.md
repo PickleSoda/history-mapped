@@ -1,0 +1,13 @@
+---
+wikidata: Q2723587
+name: Expulsion of the Acadians
+---
+The Expulsion of the Acadians was the forced removal, between 1755 and 1764, of the French-speaking colonists of Acadia by Great Britain. Acadia covered the modern Maritime provinces of Canada and part of Maine. The removal took place during the French and Indian War, the North American theatre of the Seven Years' War. Of about 14,100 Acadians, roughly 11,500 were deported, and some 5,000 of them died of disease, hunger or shipwreck.
+
+Britain had taken Port Royal in 1710 and received Acadia at the Peace of Utrecht in 1713. The settlers were allowed to keep their land but refused an unconditional oath of allegiance, negotiating a conditional promise of neutrality instead. They feared being forced to fight France and angering their Mi'kmaq allies, with whom they had intermarried. Over the following decades some took part in French military operations or supplied Louisbourg and Fort Beauséjour. After Beauséjour fell, Governor Charles Lawrence and his council decided to remove the Acadians, partly to deny the French fortress its food.
+
+The first wave began on 10 August 1755 at Chignecto and moved on to Grand-Pré, Piziquid and Annapolis Royal. Families were loaded onto ships and scattered among colonies from Massachusetts to Georgia, where many refused to stay in the places assigned and drifted into port cities. Some escaped to the Saint John and Petitcodiac rivers, the Miramichi and the Gulf coast, and Boishébert, with Mi'kmaq allies, waged a guerrilla war. After the fall of Louisbourg in 1758 a second wave deported thousands from Île Saint-Jean and Île Royale directly to France, and ships such as the Violet and Duke William were lost with hundreds aboard. Campaigns on the Petitcodiac and Saint John rivers and along the Gulf of St. Lawrence in 1758 and 1759 cleared most of the refuges, and the last camp at Restigouche was captured in 1761.
+
+After the Treaty of Paris, exiles held in Britain were released and about 3,000 gathered in French ports, particularly Nantes. Resettlement on Belle-Île and in Poitou had limited success. On 11 July 1764 an order-in-council allowed Acadians to return in small groups if they took an unqualified oath, but their land had been forfeited and often granted to New England Planters, so many became fishermen. Others reached Spanish Louisiana, from where the modern Cajun population descends.
+
+The event is widely regarded as a crime against humanity. Scholars disagree on whether to call it genocide, and on how far the Acadians were neutral or took part in the resistance, an argument that shapes the telling of the story still.

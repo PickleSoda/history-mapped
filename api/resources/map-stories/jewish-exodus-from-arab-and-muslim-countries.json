@@ -1,0 +1,3422 @@
+{
+ "schema": 3,
+ "slug": "jewish-exodus-from-arab-and-muslim-countries",
+ "kind": "migration",
+ "entity": {
+  "name": "Jewish exodus from the Muslim world",
+  "wikidata": "Q276172"
+ },
+ "title": "Jewish exodus from Arab and Muslim countries, 1948-1972",
+ "date_label": "1948-1972",
+ "year": 1948,
+ "period": {
+  "start": {
+   "year": 1948,
+   "month": 5
+  },
+  "end": {
+   "year": 2000,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   27.0,
+   29.0
+  ],
+  "zoom": 2.9
+ },
+ "intro": "From the founding of Israel in 1948 to the early 1970s, with a final wave after the Iranian revolution of 1979, about 900,000 Jews left, fled or were expelled from Muslim-majority countries in Africa and Asia. The causes differed place by place: organised Zionist and Israeli emigration schemes, state decrees, riots, war and uncertainty about the future. About 650,000 settled in Israel and about 235,000 in France. This story follows Libya, Yemen, Iraq, Egypt, Morocco and Algeria, with the 1967 war and the aftermath, and ends by 2000. Most routes are reconstructions between named cities; the sources give numbers and destinations, not paths, and the Jewish communities of Syria, Lebanon, Tunisia and Iran are mentioned only in passing.",
+ "outcome": "Most of a community of about 800,000 left within a generation; about 650,000 settled in Israel and 235,000 in France, and the old communities shrank to a few thousand.",
+ "uncertainty": "Every migration line and group position is reconstructed: the article gives origins, destinations and head-counts, not paths. The Moroccan and Egyptian lines end in Marseille as one example of several destinations. Scholars dispute who planted the Baghdad bombs of 1950 to 1951, whether the Farhud or the years 1948 to 1951 were the turning point for Iraq, and whether to describe the exodus as expulsion or voluntary migration. Syria, Lebanon, Tunisia and the Americas are not mapped.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Migration route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Community group",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Jewish exodus from the Muslim world — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jewish_exodus_from_the_Muslim_world",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "j",
+   "name": "Jewish communities",
+   "color": "#1d4ed8"
+  }
+ ],
+ "units": [
+  {
+   "id": "gmor",
+   "side": "j",
+   "kind": "group",
+   "label": "Moroccan Jews"
+  },
+  {
+   "id": "glib",
+   "side": "j",
+   "kind": "group",
+   "label": "Libyan Jews"
+  },
+  {
+   "id": "giraq",
+   "side": "j",
+   "kind": "group",
+   "label": "Iraqi Jews"
+  },
+  {
+   "id": "gegy",
+   "side": "j",
+   "kind": "group",
+   "label": "Egyptian Jews"
+  },
+  {
+   "id": "gyem",
+   "side": "j",
+   "kind": "group",
+   "label": "Yemeni Jews"
+  },
+  {
+   "id": "galg",
+   "side": "j",
+   "kind": "group",
+   "label": "Algerian Jews"
+  },
+  {
+   "id": "glib2",
+   "side": "j",
+   "kind": "group",
+   "label": "Libyan Jews, 1967"
+  },
+  {
+   "id": "giraq2",
+   "side": "j",
+   "kind": "group",
+   "label": "Iraqi Jews, 1968-72"
+  }
+ ],
+ "features": [
+  {
+   "id": "casa",
+   "kind": "city",
+   "label": "Casablanca",
+   "at": [
+    -7.62,
+    33.59
+   ],
+   "active": false,
+   "entity": {
+    "name": "Casablanca"
+   }
+  },
+  {
+   "id": "oujda",
+   "kind": "town",
+   "label": "Oujda",
+   "at": [
+    -1.93,
+    34.68
+   ],
+   "active": false,
+   "entity": {
+    "name": "Oujda"
+   }
+  },
+  {
+   "id": "tripoli",
+   "kind": "city",
+   "label": "Tripoli",
+   "at": [
+    13.178,
+    32.897
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tripoli"
+   }
+  },
+  {
+   "id": "baghdad",
+   "kind": "city",
+   "label": "Baghdad",
+   "at": [
+    44.387,
+    33.306
+   ],
+   "active": false,
+   "entity": {
+    "name": "Baghdad"
+   }
+  },
+  {
+   "id": "cairo",
+   "kind": "city",
+   "label": "Cairo",
+   "at": [
+    31.236,
+    30.044
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cairo"
+   }
+  },
+  {
+   "id": "alex",
+   "kind": "port",
+   "label": "Alexandria",
+   "at": [
+    29.895,
+    31.199
+   ],
+   "active": false,
+   "entity": {
+    "name": "Alexandria"
+   }
+  },
+  {
+   "id": "aden",
+   "kind": "port",
+   "label": "Aden",
+   "at": [
+    45.0285,
+    12.7896
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aden",
+    "wikidata": "Q131694"
+   }
+  },
+  {
+   "id": "sanaa",
+   "kind": "city",
+   "label": "Sanaa",
+   "at": [
+    44.2,
+    15.35
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sanaa"
+   }
+  },
+  {
+   "id": "algiers",
+   "kind": "port",
+   "label": "Algiers",
+   "at": [
+    3.059,
+    36.773
+   ],
+   "active": false,
+   "entity": {
+    "name": "Algiers",
+    "wikidata": "Q3561"
+   }
+  },
+  {
+   "id": "israel",
+   "kind": "city",
+   "label": "Lod airport and Haifa port, Israel",
+   "at": [
+    34.881,
+    32.003
+   ],
+   "active": false,
+   "entity": {
+    "name": "Israel"
+   }
+  },
+  {
+   "id": "rome",
+   "kind": "city",
+   "label": "Rome",
+   "at": [
+    12.483,
+    41.893
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rome"
+   }
+  },
+  {
+   "id": "tehran",
+   "kind": "city",
+   "label": "Tehran",
+   "at": [
+    51.39,
+    35.689
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tehran"
+   }
+  },
+  {
+   "id": "rlibya",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Libya to Haifa, 1948-51",
+   "line": [
+    [
+     13.178,
+     32.897
+    ],
+    [
+     14.1464,
+     33.0058
+    ],
+    [
+     15.1171,
+     33.1072
+    ],
+    [
+     16.09,
+     33.201
+    ],
+    [
+     17.0649,
+     33.2872
+    ],
+    [
+     18.0417,
+     33.3658
+    ],
+    [
+     19.0201,
+     33.4368
+    ],
+    [
+     20.0,
+     33.5
+    ],
+    [
+     20.9963,
+     33.5656
+    ],
+    [
+     21.994,
+     33.6233
+    ],
+    [
+     22.993,
+     33.6729
+    ],
+    [
+     23.993,
+     33.7145
+    ],
+    [
+     24.9939,
+     33.748
+    ],
+    [
+     25.9955,
+     33.7734
+    ],
+    [
+     26.9976,
+     33.7908
+    ],
+    [
+     28.0,
+     33.8
+    ],
+    [
+     29.042,
+     33.6715
+    ],
+    [
+     30.0807,
+     33.5344
+    ],
+    [
+     31.116,
+     33.3885
+    ],
+    [
+     32.1478,
+     33.2342
+    ],
+    [
+     33.1759,
+     33.0713
+    ],
+    [
+     34.2,
+     32.9
+    ],
+    [
+     34.998,
+     32.819
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ryemen",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Yemen to Aden to Israel, 1949-50",
+   "line": [
+    [
+     44.2,
+     15.35
+    ],
+    [
+     44.1498,
+     15.0625
+    ],
+    [
+     44.0997,
+     14.775
+    ],
+    [
+     44.0498,
+     14.4875
+    ],
+    [
+     44.0,
+     14.2
+    ],
+    [
+     44.2067,
+     13.9183
+    ],
+    [
+     44.4129,
+     13.6363
+    ],
+    [
+     44.6186,
+     13.3543
+    ],
+    [
+     44.8238,
+     13.072
+    ],
+    [
+     45.0285,
+     12.7896
+    ],
+    [
+     44.8278,
+     13.0614
+    ],
+    [
+     44.6266,
+     13.333
+    ],
+    [
+     44.425,
+     13.6045
+    ],
+    [
+     44.2229,
+     13.8758
+    ],
+    [
+     44.0203,
+     14.1469
+    ],
+    [
+     43.8172,
+     14.4179
+    ],
+    [
+     43.6137,
+     14.6887
+    ],
+    [
+     43.4097,
+     14.9593
+    ],
+    [
+     43.2051,
+     15.2297
+    ],
+    [
+     43.0,
+     15.5
+    ],
+    [
+     42.7901,
+     15.7852
+    ],
+    [
+     42.5796,
+     16.0702
+    ],
+    [
+     42.3686,
+     16.355
+    ],
+    [
+     42.1569,
+     16.6395
+    ],
+    [
+     41.9446,
+     16.9239
+    ],
+    [
+     41.7316,
+     17.208
+    ],
+    [
+     41.518,
+     17.4919
+    ],
+    [
+     41.3037,
+     17.7756
+    ],
+    [
+     41.0887,
+     18.059
+    ],
+    [
+     40.873,
+     18.3423
+    ],
+    [
+     40.6567,
+     18.6252
+    ],
+    [
+     40.4396,
+     18.9079
+    ],
+    [
+     40.2218,
+     19.1904
+    ],
+    [
+     40.0032,
+     19.4726
+    ],
+    [
+     39.7838,
+     19.7545
+    ],
+    [
+     39.5637,
+     20.0362
+    ],
+    [
+     39.3428,
+     20.3176
+    ],
+    [
+     39.1211,
+     20.5987
+    ],
+    [
+     38.8986,
+     20.8796
+    ],
+    [
+     38.6752,
+     21.1601
+    ],
+    [
+     38.451,
+     21.4404
+    ],
+    [
+     38.2259,
+     21.7203
+    ],
+    [
+     38.0,
+     22.0
+    ],
+    [
+     37.8781,
+     22.3344
+    ],
+    [
+     37.7557,
+     22.6687
+    ],
+    [
+     37.6326,
+     23.0029
+    ],
+    [
+     37.509,
+     23.337
+    ],
+    [
+     37.3847,
+     23.671
+    ],
+    [
+     37.2598,
+     24.0049
+    ],
+    [
+     37.1342,
+     24.3387
+    ],
+    [
+     37.008,
+     24.6724
+    ],
+    [
+     36.8811,
+     25.006
+    ],
+    [
+     36.7535,
+     25.3395
+    ],
+    [
+     36.6251,
+     25.6728
+    ],
+    [
+     36.4961,
+     26.0061
+    ],
+    [
+     36.3664,
+     26.3393
+    ],
+    [
+     36.2359,
+     26.6723
+    ],
+    [
+     36.1046,
+     27.0052
+    ],
+    [
+     35.9725,
+     27.338
+    ],
+    [
+     35.8397,
+     27.6707
+    ],
+    [
+     35.706,
+     28.0032
+    ],
+    [
+     35.5715,
+     28.3356
+    ],
+    [
+     35.4362,
+     28.6679
+    ],
+    [
+     35.3,
+     29.0
+    ],
+    [
+     35.2547,
+     29.3337
+    ],
+    [
+     35.2091,
+     29.6674
+    ],
+    [
+     35.1632,
+     30.0011
+    ],
+    [
+     35.117,
+     30.3348
+    ],
+    [
+     35.0704,
+     30.6685
+    ],
+    [
+     35.0236,
+     31.0022
+    ],
+    [
+     34.9764,
+     31.3358
+    ],
+    [
+     34.9289,
+     31.6694
+    ],
+    [
+     34.881,
+     32.003
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "riraq",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Iraq to Israel, 1950-52",
+   "line": [
+    [
+     44.387,
+     33.306
+    ],
+    [
+     43.9887,
+     33.3209
+    ],
+    [
+     43.5902,
+     33.3346
+    ],
+    [
+     43.1916,
+     33.3469
+    ],
+    [
+     42.7929,
+     33.358
+    ],
+    [
+     42.3941,
+     33.3679
+    ],
+    [
+     41.9952,
+     33.3764
+    ],
+    [
+     41.5963,
+     33.3837
+    ],
+    [
+     41.1973,
+     33.3897
+    ],
+    [
+     40.7982,
+     33.3944
+    ],
+    [
+     40.3991,
+     33.3978
+    ],
+    [
+     40.0,
+     33.4
+    ],
+    [
+     39.622,
+     33.3039
+    ],
+    [
+     39.2449,
+     33.2068
+    ],
+    [
+     38.8686,
+     33.1084
+    ],
+    [
+     38.4932,
+     33.009
+    ],
+    [
+     38.1186,
+     32.9084
+    ],
+    [
+     37.7449,
+     32.8067
+    ],
+    [
+     37.372,
+     32.7039
+    ],
+    [
+     37.0,
+     32.6
+    ],
+    [
+     36.6449,
+     32.503
+    ],
+    [
+     36.2906,
+     32.4049
+    ],
+    [
+     35.937,
+     32.3059
+    ],
+    [
+     35.5842,
+     32.2059
+    ],
+    [
+     35.2322,
+     32.1049
+    ],
+    [
+     34.881,
+     32.003
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "regypt",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Egypt to Europe, 1956-57",
+   "line": [
+    [
+     29.895,
+     31.199
+    ],
+    [
+     29.1352,
+     31.7687
+    ],
+    [
+     28.3661,
+     32.3337
+    ],
+    [
+     27.5874,
+     32.8941
+    ],
+    [
+     26.7987,
+     33.4496
+    ],
+    [
+     26.0,
+     34.0
+    ],
+    [
+     25.0128,
+     34.1957
+    ],
+    [
+     24.021,
+     34.3835
+    ],
+    [
+     23.025,
+     34.5632
+    ],
+    [
+     22.0246,
+     34.7348
+    ],
+    [
+     21.0203,
+     34.8982
+    ],
+    [
+     20.012,
+     35.0533
+    ],
+    [
+     19.0,
+     35.2
+    ],
+    [
+     18.0221,
+     35.5103
+    ],
+    [
+     17.0367,
+     35.8127
+    ],
+    [
+     16.0439,
+     36.1069
+    ],
+    [
+     15.0438,
+     36.393
+    ],
+    [
+     14.0363,
+     36.6706
+    ],
+    [
+     13.0217,
+     36.9396
+    ],
+    [
+     12.0,
+     37.2
+    ],
+    [
+     11.0102,
+     37.4626
+    ],
+    [
+     10.0135,
+     37.7169
+    ],
+    [
+     9.0101,
+     37.9627
+    ],
+    [
+     8.0,
+     38.2
+    ],
+    [
+     7.5122,
+     38.7782
+    ],
+    [
+     7.0165,
+     39.3543
+    ],
+    [
+     6.5125,
+     39.9282
+    ],
+    [
+     6.0,
+     40.5
+    ],
+    [
+     5.8495,
+     41.1993
+    ],
+    [
+     5.6958,
+     41.8984
+    ],
+    [
+     5.5387,
+     42.5973
+    ],
+    [
+     5.378,
+     43.296
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rmor",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Morocco to France, 1956-64",
+   "line": [
+    [
+     -7.62,
+     33.59
+    ],
+    [
+     -8.0715,
+     34.3617
+    ],
+    [
+     -8.5314,
+     35.1317
+    ],
+    [
+     -9.0,
+     35.9
+    ],
+    [
+     -8.1509,
+     35.934
+    ],
+    [
+     -7.3011,
+     35.962
+    ],
+    [
+     -6.4507,
+     35.984
+    ],
+    [
+     -5.6,
+     36.0
+    ],
+    [
+     -4.682,
+     36.268
+    ],
+    [
+     -3.7578,
+     36.529
+    ],
+    [
+     -2.8274,
+     36.7828
+    ],
+    [
+     -1.8909,
+     37.0293
+    ],
+    [
+     -0.9484,
+     37.2684
+    ],
+    [
+     0.0,
+     37.5
+    ],
+    [
+     0.6395,
+     38.0926
+    ],
+    [
+     1.2894,
+     38.6817
+    ],
+    [
+     1.9501,
+     39.2671
+    ],
+    [
+     2.6218,
+     39.8487
+    ],
+    [
+     3.305,
+     40.4264
+    ],
+    [
+     4.0,
+     41.0
+    ],
+    [
+     4.4483,
+     41.7671
+    ],
+    [
+     4.9075,
+     42.5325
+    ],
+    [
+     5.378,
+     43.296
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ralg",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Algeria to France, 1961-62",
+   "line": [
+    [
+     3.059,
+     36.773
+    ],
+    [
+     3.2769,
+     37.6367
+    ],
+    [
+     3.5,
+     38.5
+    ],
+    [
+     3.8649,
+     39.1268
+    ],
+    [
+     4.2364,
+     39.7524
+    ],
+    [
+     4.6147,
+     40.3768
+    ],
+    [
+     5.0,
+     41.0
+    ],
+    [
+     5.123,
+     41.7655
+    ],
+    [
+     5.2489,
+     42.5308
+    ],
+    [
+     5.378,
+     43.296
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rlibya2",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Libya to Italy, 1967",
+   "line": [
+    [
+     13.178,
+     32.897
+    ],
+    [
+     13.1347,
+     33.6728
+    ],
+    [
+     13.0907,
+     34.4485
+    ],
+    [
+     13.0458,
+     35.2243
+    ],
+    [
+     13.0,
+     36.0
+    ],
+    [
+     13.0,
+     36.75
+    ],
+    [
+     13.0,
+     37.5
+    ],
+    [
+     13.0,
+     38.25
+    ],
+    [
+     13.0,
+     39.0
+    ],
+    [
+     12.8749,
+     39.7235
+    ],
+    [
+     12.7471,
+     40.4468
+    ],
+    [
+     12.6165,
+     41.17
+    ],
+    [
+     12.483,
+     41.893
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "riraq2",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Iraq to Iran, 1968-72",
+   "line": [
+    [
+     44.387,
+     33.306
+    ],
+    [
+     44.6636,
+     33.4804
+    ],
+    [
+     44.9413,
+     33.6542
+    ],
+    [
+     45.2201,
+     33.8274
+    ],
+    [
+     45.5,
+     34.0
+    ],
+    [
+     45.9146,
+     34.0868
+    ],
+    [
+     46.33,
+     34.1723
+    ],
+    [
+     46.7463,
+     34.2563
+    ],
+    [
+     47.1634,
+     34.339
+    ],
+    [
+     47.5813,
+     34.4202
+    ],
+    [
+     48.0,
+     34.5
+    ],
+    [
+     48.3718,
+     34.6367
+    ],
+    [
+     48.7448,
+     34.7723
+    ],
+    [
+     49.119,
+     34.9068
+    ],
+    [
+     49.4945,
+     35.0401
+    ],
+    [
+     49.8711,
+     35.1722
+    ],
+    [
+     50.249,
+     35.3032
+    ],
+    [
+     50.6281,
+     35.433
+    ],
+    [
+     51.0085,
+     35.5616
+    ],
+    [
+     51.39,
+     35.689
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "home",
+   "title": "Communities in 1948",
+   "time": "May 1948",
+   "narrative": "About 800,000 Jews lived in the lands that are now the Arab world, nearly two thirds of them in French and Italian North Africa, with large communities in Iraq, Egypt and the Yemeni highlands and Aden. Few had gone to Palestine before 1948. Israel's declaration of independence and the first Arab-Israeli war changed that: Zionist agencies set up offices and emissaries, while anti-Jewish violence and new laws made many families consider leaving. This story follows six communities, each shown as one group, from their homes to their destinations.",
+   "positions": {
+    "gmor": {
+     "at": [
+      -7.62,
+      33.59
+     ]
+    },
+    "glib": {
+     "at": [
+      13.178,
+      32.897
+     ]
+    },
+    "giraq": {
+     "at": [
+      44.387,
+      33.306
+     ]
+    },
+    "gegy": {
+     "at": [
+      29.895,
+      31.199
+     ]
+    },
+    "gyem": {
+     "at": [
+      44.2,
+      15.35
+     ]
+    },
+    "galg": {
+     "at": [
+      3.059,
+      36.773
+     ]
+    }
+   },
+   "date": {
+    "year": 1948,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     27.0,
+     29.0
+    ],
+    "zoom": 2.9
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "destination of most emigrants",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Iraq",
+     "wikidata": "Q149805",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Egypt",
+     "wikidata": "Q124943",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Yemen",
+     "wikidata": "Q580188",
+     "show": true
+    },
+    {
+     "name": "French protectorate in Morocco",
+     "wikidata": "Q907234",
+     "show": true
+    }
+   ],
+   "features": {
+    "casa": {
+     "active": true
+    },
+    "tripoli": {
+     "active": true
+    },
+    "baghdad": {
+     "active": true
+    },
+    "alex": {
+     "active": true
+    },
+    "sanaa": {
+     "active": true
+    },
+    "algiers": {
+     "active": true
+    },
+    "israel": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "libya",
+   "title": "Libya and Morocco: first departures",
+   "time": "1948 to 1951",
+   "narrative": "In Libya the November 1945 Tripoli pogrom, which killed more than 140 Jews, and renewed violence in June 1948 prepared the ground; a Jewish Agency office opened in Tripoli and emigration began in 1949. Between Israel's founding and Libyan independence in December 1951 over 30,000 Libyan Jews left for Israel. Morocco saw riots at Oujda and Djerada in June 1948 that killed 44 Jews, and about 18,000 Moroccan Jews left in 1948 and 1949 before the flow slowed to a few thousand a year.",
+   "positions": {
+    "glib": {
+     "at": [
+      34.998,
+      32.819
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "glib",
+     "type": "sail",
+     "path": [
+      [
+       13.178,
+       32.897
+      ],
+      [
+       20.0,
+       33.5
+      ],
+      [
+       28.0,
+       33.8
+      ],
+      [
+       34.2,
+       32.9
+      ],
+      [
+       34.998,
+       32.819
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1948,
+    "month": 6,
+    "end": {
+     "year": 1951,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "French protectorate in Morocco",
+     "wikidata": "Q907234",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "rlibya": {
+     "active": true,
+     "line": [
+      [
+       13.178,
+       32.897
+      ],
+      [
+       13.6014,
+       32.9455
+      ],
+      [
+       14.0252,
+       32.9926
+      ],
+      [
+       14.4495,
+       33.0383
+      ],
+      [
+       14.8743,
+       33.0826
+      ],
+      [
+       15.2994,
+       33.1254
+      ],
+      [
+       15.725,
+       33.1667
+      ],
+      [
+       16.1509,
+       33.2066
+      ],
+      [
+       16.5772,
+       33.2451
+      ],
+      [
+       17.0039,
+       33.2821
+      ],
+      [
+       17.431,
+       33.3176
+      ],
+      [
+       17.8584,
+       33.3517
+      ],
+      [
+       18.2861,
+       33.3843
+      ],
+      [
+       18.7141,
+       33.4154
+      ],
+      [
+       19.1425,
+       33.4451
+      ],
+      [
+       19.5711,
+       33.4733
+      ],
+      [
+       20.0,
+       33.5
+      ],
+      [
+       20.4193,
+       33.5286
+      ],
+      [
+       20.8389,
+       33.5558
+      ],
+      [
+       21.2587,
+       33.5816
+      ],
+      [
+       21.6788,
+       33.6059
+      ],
+      [
+       22.0991,
+       33.6289
+      ],
+      [
+       22.5197,
+       33.6504
+      ],
+      [
+       22.9404,
+       33.6705
+      ],
+      [
+       23.3613,
+       33.6892
+      ],
+      [
+       23.7824,
+       33.7064
+      ],
+      [
+       24.2037,
+       33.7222
+      ],
+      [
+       24.6251,
+       33.7366
+      ],
+      [
+       25.0466,
+       33.7495
+      ],
+      [
+       25.4683,
+       33.7611
+      ],
+      [
+       25.8901,
+       33.7711
+      ],
+      [
+       26.3119,
+       33.7798
+      ],
+      [
+       26.7339,
+       33.787
+      ],
+      [
+       27.1559,
+       33.7928
+      ],
+      [
+       27.5779,
+       33.7971
+      ],
+      [
+       28.0,
+       33.8
+      ],
+      [
+       28.4172,
+       33.7497
+      ],
+      [
+       28.8338,
+       33.6979
+      ],
+      [
+       29.25,
+       33.6448
+      ],
+      [
+       29.6656,
+       33.5903
+      ],
+      [
+       30.0807,
+       33.5344
+      ],
+      [
+       30.4952,
+       33.4771
+      ],
+      [
+       30.9093,
+       33.4184
+      ],
+      [
+       31.3227,
+       33.3583
+      ],
+      [
+       31.7355,
+       33.2969
+      ],
+      [
+       32.1478,
+       33.2342
+      ],
+      [
+       32.5595,
+       33.17
+      ],
+      [
+       32.9706,
+       33.1045
+      ],
+      [
+       33.381,
+       33.0377
+      ],
+      [
+       33.7908,
+       32.9695
+      ],
+      [
+       34.2,
+       32.9
+      ],
+      [
+       34.5992,
+       32.8601
+      ],
+      [
+       34.998,
+       32.819
+      ]
+     ]
+    },
+    "oujda": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "yemen",
+   "title": "Operation Magic Carpet from Yemen",
+   "time": "June 1949 to 1950",
+   "narrative": "In 1948 the new Imam Ahmad unexpectedly let his Jewish subjects leave, and tens of thousands made their way to Aden, then a British colony. About 63,000 Jews lived in Yemen and Aden that year, and anti-Jewish rioting had killed at least 80 in Aden in 1947. Israel's Operation Magic Carpet flew around 44,000 Jews from Aden to Israel in 1949 and 1950. Emigration continued until the civil war of 1962, and a small community stayed until 1976.",
+   "positions": {
+    "glib": {
+     "state": "hidden"
+    },
+    "gyem": {
+     "at": [
+      34.881,
+      32.003
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gyem",
+     "type": "migrate",
+     "path": [
+      [
+       44.2,
+       15.35
+      ],
+      [
+       44.0,
+       14.2
+      ],
+      [
+       45.0285,
+       12.7896
+      ],
+      [
+       43.0,
+       15.5
+      ],
+      [
+       38.0,
+       22.0
+      ],
+      [
+       35.3,
+       29.0
+      ],
+      [
+       34.881,
+       32.003
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1949,
+    "month": 6,
+    "end": {
+     "year": 1950,
+     "month": 9
+    }
+   },
+   "entities": [
+    {
+     "name": "Operation Magic Carpet",
+     "wikidata": "Q113016",
+     "role": "airlift",
+     "show": false
+    },
+    {
+     "name": "Kingdom of Yemen",
+     "wikidata": "Q580188",
+     "show": true
+    },
+    {
+     "name": "Colony of Aden",
+     "wikidata": "Q49910",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "ryemen": {
+     "active": true,
+     "line": [
+      [
+       44.2,
+       15.35
+      ],
+      [
+       44.1498,
+       15.0625
+      ],
+      [
+       44.0997,
+       14.775
+      ],
+      [
+       44.0498,
+       14.4875
+      ],
+      [
+       44.0,
+       14.2
+      ],
+      [
+       44.2067,
+       13.9183
+      ],
+      [
+       44.4129,
+       13.6363
+      ],
+      [
+       44.6186,
+       13.3543
+      ],
+      [
+       44.8238,
+       13.072
+      ],
+      [
+       45.0285,
+       12.7896
+      ],
+      [
+       44.8278,
+       13.0614
+      ],
+      [
+       44.6266,
+       13.333
+      ],
+      [
+       44.425,
+       13.6045
+      ],
+      [
+       44.2229,
+       13.8758
+      ],
+      [
+       44.0203,
+       14.1469
+      ],
+      [
+       43.8172,
+       14.4179
+      ],
+      [
+       43.6137,
+       14.6887
+      ],
+      [
+       43.4097,
+       14.9593
+      ],
+      [
+       43.2051,
+       15.2297
+      ],
+      [
+       43.0,
+       15.5
+      ],
+      [
+       42.7901,
+       15.7852
+      ],
+      [
+       42.5796,
+       16.0702
+      ],
+      [
+       42.3686,
+       16.355
+      ],
+      [
+       42.1569,
+       16.6395
+      ],
+      [
+       41.9446,
+       16.9239
+      ],
+      [
+       41.7316,
+       17.208
+      ],
+      [
+       41.518,
+       17.4919
+      ],
+      [
+       41.3037,
+       17.7756
+      ],
+      [
+       41.0887,
+       18.059
+      ],
+      [
+       40.873,
+       18.3423
+      ],
+      [
+       40.6567,
+       18.6252
+      ],
+      [
+       40.4396,
+       18.9079
+      ],
+      [
+       40.2218,
+       19.1904
+      ],
+      [
+       40.0032,
+       19.4726
+      ],
+      [
+       39.7838,
+       19.7545
+      ],
+      [
+       39.5637,
+       20.0362
+      ],
+      [
+       39.3428,
+       20.3176
+      ],
+      [
+       39.1211,
+       20.5987
+      ],
+      [
+       38.8986,
+       20.8796
+      ],
+      [
+       38.6752,
+       21.1601
+      ],
+      [
+       38.451,
+       21.4404
+      ],
+      [
+       38.2259,
+       21.7203
+      ],
+      [
+       38.0,
+       22.0
+      ],
+      [
+       37.8781,
+       22.3344
+      ],
+      [
+       37.7557,
+       22.6687
+      ],
+      [
+       37.6326,
+       23.0029
+      ],
+      [
+       37.509,
+       23.337
+      ],
+      [
+       37.3847,
+       23.671
+      ],
+      [
+       37.2598,
+       24.0049
+      ],
+      [
+       37.1342,
+       24.3387
+      ],
+      [
+       37.008,
+       24.6724
+      ],
+      [
+       36.8811,
+       25.006
+      ],
+      [
+       36.7535,
+       25.3395
+      ],
+      [
+       36.6251,
+       25.6728
+      ],
+      [
+       36.4961,
+       26.0061
+      ],
+      [
+       36.3664,
+       26.3393
+      ],
+      [
+       36.2359,
+       26.6723
+      ],
+      [
+       36.1046,
+       27.0052
+      ],
+      [
+       35.9725,
+       27.338
+      ],
+      [
+       35.8397,
+       27.6707
+      ],
+      [
+       35.706,
+       28.0032
+      ],
+      [
+       35.5715,
+       28.3356
+      ],
+      [
+       35.4362,
+       28.6679
+      ],
+      [
+       35.3,
+       29.0
+      ],
+      [
+       35.2547,
+       29.3337
+      ],
+      [
+       35.2091,
+       29.6674
+      ],
+      [
+       35.1632,
+       30.0011
+      ],
+      [
+       35.117,
+       30.3348
+      ],
+      [
+       35.0704,
+       30.6685
+      ],
+      [
+       35.0236,
+       31.0022
+      ],
+      [
+       34.9764,
+       31.3358
+      ],
+      [
+       34.9289,
+       31.6694
+      ],
+      [
+       34.881,
+       32.003
+      ]
+     ]
+    },
+    "aden": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "iraq",
+   "title": "Iraq: Operation Ezra and Nehemiah",
+   "time": "March 1950 to 1952",
+   "narrative": "In March 1950 Iraq passed a one-year law letting Jews leave if they gave up citizenship. By September only 10,000 of 70,000 registrants had gone; after bombings in Baghdad, which scholars still dispute the authorship of, nearly all the rest registered. The 1951 law froze the assets of those leaving. Israeli airlifts under Operation Ezra and Nehemiah carried most of the roughly 120,000 who left, from about 150,000 in 1948.",
+   "positions": {
+    "gyem": {
+     "state": "hidden"
+    },
+    "giraq": {
+     "at": [
+      34.881,
+      32.003
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "giraq",
+     "type": "migrate",
+     "path": [
+      [
+       44.387,
+       33.306
+      ],
+      [
+       40.0,
+       33.4
+      ],
+      [
+       37.0,
+       32.6
+      ],
+      [
+       34.881,
+       32.003
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 3,
+    "end": {
+     "year": 1952,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Operation Ezra and Nehemiah",
+     "wikidata": "Q2915021",
+     "role": "airlift",
+     "show": false
+    },
+    {
+     "name": "Kingdom of Iraq",
+     "wikidata": "Q149805",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "riraq": {
+     "active": true,
+     "line": [
+      [
+       44.387,
+       33.306
+      ],
+      [
+       43.9887,
+       33.3209
+      ],
+      [
+       43.5902,
+       33.3346
+      ],
+      [
+       43.1916,
+       33.3469
+      ],
+      [
+       42.7929,
+       33.358
+      ],
+      [
+       42.3941,
+       33.3679
+      ],
+      [
+       41.9952,
+       33.3764
+      ],
+      [
+       41.5963,
+       33.3837
+      ],
+      [
+       41.1973,
+       33.3897
+      ],
+      [
+       40.7982,
+       33.3944
+      ],
+      [
+       40.3991,
+       33.3978
+      ],
+      [
+       40.0,
+       33.4
+      ],
+      [
+       39.622,
+       33.3039
+      ],
+      [
+       39.2449,
+       33.2068
+      ],
+      [
+       38.8686,
+       33.1084
+      ],
+      [
+       38.4932,
+       33.009
+      ],
+      [
+       38.1186,
+       32.9084
+      ],
+      [
+       37.7449,
+       32.8067
+      ],
+      [
+       37.372,
+       32.7039
+      ],
+      [
+       37.0,
+       32.6
+      ],
+      [
+       36.6449,
+       32.503
+      ],
+      [
+       36.2906,
+       32.4049
+      ],
+      [
+       35.937,
+       32.3059
+      ],
+      [
+       35.5842,
+       32.2059
+      ],
+      [
+       35.2322,
+       32.1049
+      ],
+      [
+       34.881,
+       32.003
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cadima",
+   "title": "Morocco and Algeria in the 1950s",
+   "time": "1951 to 1955",
+   "narrative": "Moroccan departures to Israel were organised from 1949 by the Cadima programme, which recruited especially in the poorer Berber south and counted the rural Jews as good settlers. Violence continued: four Jews died at Oujda in August 1953 and six merchants from Marrakesh at Petitjean in 1954. Algeria produced few emigrants to Israel: only 580 in 1954 and 1955. In both countries there was no mass expulsion or confiscation, and Zionist agents worked with relative freedom.",
+   "positions": {
+    "giraq": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1951,
+    "month": 6,
+    "end": {
+     "year": 1955,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "French protectorate in Morocco",
+     "wikidata": "Q907234",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "yachin",
+   "title": "Morocco: independence and Operation Yachin",
+   "time": "1956 to 1964",
+   "narrative": "After independence in 1956 a new wave of Moroccan Jews left for South America, Israel, France and Spain. Emigration was run through the Framework from 1956 to 1964 and then Operation Yachin from 1961 to 1964, financed by the Hebrew Immigrant Aid Society. By 1963 Interior Minister Oufkir and Mossad chief Meir Amit had agreed training and intelligence in return for continued emigration. Of 250,000 to 265,000 Jews in 1948, only about 50,000 remained by 1967.",
+   "positions": {
+    "gmor": {
+     "at": [
+      5.378,
+      43.296
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gmor",
+     "type": "sail",
+     "path": [
+      [
+       -7.62,
+       33.59
+      ],
+      [
+       -9.0,
+       35.9
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       0.0,
+       37.5
+      ],
+      [
+       4.0,
+       41.0
+      ],
+      [
+       5.378,
+       43.296
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1956,
+    "month": 3,
+    "end": {
+     "year": 1964,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "French protectorate in Morocco",
+     "wikidata": "Q907234",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "rmor": {
+     "active": true,
+     "line": [
+      [
+       -7.62,
+       33.59
+      ],
+      [
+       -7.7883,
+       33.8796
+      ],
+      [
+       -7.9578,
+       34.1689
+      ],
+      [
+       -8.1285,
+       34.4581
+      ],
+      [
+       -8.3004,
+       34.7469
+      ],
+      [
+       -8.4734,
+       35.0356
+      ],
+      [
+       -8.6477,
+       35.324
+      ],
+      [
+       -8.8232,
+       35.6121
+      ],
+      [
+       -9.0,
+       35.9
+      ],
+      [
+       -8.5755,
+       35.9177
+      ],
+      [
+       -8.1509,
+       35.934
+      ],
+      [
+       -7.726,
+       35.9487
+      ],
+      [
+       -7.3011,
+       35.962
+      ],
+      [
+       -6.876,
+       35.9737
+      ],
+      [
+       -6.4507,
+       35.984
+      ],
+      [
+       -6.0254,
+       35.9927
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       -5.2073,
+       36.1157
+      ],
+      [
+       -4.8135,
+       36.2302
+      ],
+      [
+       -4.4186,
+       36.3433
+      ],
+      [
+       -4.0225,
+       36.4552
+      ],
+      [
+       -3.6253,
+       36.5657
+      ],
+      [
+       -3.2269,
+       36.6749
+      ],
+      [
+       -2.8274,
+       36.7828
+      ],
+      [
+       -2.4268,
+       36.8894
+      ],
+      [
+       -2.0251,
+       36.9946
+      ],
+      [
+       -1.6222,
+       37.0984
+      ],
+      [
+       -1.2183,
+       37.2009
+      ],
+      [
+       -0.8133,
+       37.302
+      ],
+      [
+       -0.4072,
+       37.4017
+      ],
+      [
+       0.0,
+       37.5
+      ],
+      [
+       0.2939,
+       37.7739
+      ],
+      [
+       0.5899,
+       38.0471
+      ],
+      [
+       0.8882,
+       38.3196
+      ],
+      [
+       1.1887,
+       38.5913
+      ],
+      [
+       1.4915,
+       38.8622
+      ],
+      [
+       1.7966,
+       39.1323
+      ],
+      [
+       2.1041,
+       39.4017
+      ],
+      [
+       2.4139,
+       39.6702
+      ],
+      [
+       2.7262,
+       39.9379
+      ],
+      [
+       3.0409,
+       40.2047
+      ],
+      [
+       3.358,
+       40.4707
+      ],
+      [
+       3.6777,
+       40.7358
+      ],
+      [
+       4.0,
+       41.0
+      ],
+      [
+       4.1908,
+       41.329
+      ],
+      [
+       4.3836,
+       41.6577
+      ],
+      [
+       4.5784,
+       41.986
+      ],
+      [
+       4.7751,
+       42.314
+      ],
+      [
+       4.974,
+       42.6417
+      ],
+      [
+       5.1749,
+       42.969
+      ],
+      [
+       5.378,
+       43.296
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "suez",
+   "title": "Egypt after Suez",
+   "time": "October 1956 to 1957",
+   "narrative": "The Suez crisis of October 1956 turned Egypt's Jewish community into a target. About 1,000 Jews were arrested, 500 businesses seized, and thousands ordered to leave with one suitcase and a small sum, after signing papers donating their property. Some 25,000 people, almost half the community, left, mainly for Europe, the United States, South America and Israel. By 1957 about 15,000 remained. The line shown ends in Marseille as one example of the European destinations.",
+   "positions": {
+    "gmor": {
+     "state": "hidden"
+    },
+    "gegy": {
+     "at": [
+      5.378,
+      43.296
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gegy",
+     "type": "sail",
+     "path": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       26.0,
+       34.0
+      ],
+      [
+       19.0,
+       35.2
+      ],
+      [
+       12.0,
+       37.2
+      ],
+      [
+       8.0,
+       38.2
+      ],
+      [
+       6.0,
+       40.5
+      ],
+      [
+       5.378,
+       43.296
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1956,
+    "month": 10,
+    "end": {
+     "year": 1957,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Suez Crisis",
+     "wikidata": "Q49101",
+     "role": "trigger",
+     "show": false
+    },
+    {
+     "name": "Kingdom of Egypt",
+     "wikidata": "Q124943",
+     "show": false
+    }
+   ],
+   "features": {
+    "regypt": {
+     "active": true,
+     "line": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       29.5796,
+       31.4369
+      ],
+      [
+       29.2625,
+       31.674
+      ],
+      [
+       28.9439,
+       31.9104
+      ],
+      [
+       28.6236,
+       32.1459
+      ],
+      [
+       28.3016,
+       32.3806
+      ],
+      [
+       27.978,
+       32.6145
+      ],
+      [
+       27.6526,
+       32.8476
+      ],
+      [
+       27.3256,
+       33.0798
+      ],
+      [
+       26.9968,
+       33.3112
+      ],
+      [
+       26.6663,
+       33.5417
+      ],
+      [
+       26.3341,
+       33.7713
+      ],
+      [
+       26.0,
+       34.0
+      ],
+      [
+       25.594,
+       34.0815
+      ],
+      [
+       25.1873,
+       34.1617
+      ],
+      [
+       24.7798,
+       34.2406
+      ],
+      [
+       24.3716,
+       34.3181
+      ],
+      [
+       23.9626,
+       34.3943
+      ],
+      [
+       23.5528,
+       34.469
+      ],
+      [
+       23.1424,
+       34.5425
+      ],
+      [
+       22.7312,
+       34.6145
+      ],
+      [
+       22.3193,
+       34.6852
+      ],
+      [
+       21.9067,
+       34.7544
+      ],
+      [
+       21.4934,
+       34.8223
+      ],
+      [
+       21.0795,
+       34.8888
+      ],
+      [
+       20.6649,
+       34.9539
+      ],
+      [
+       20.2496,
+       35.0175
+      ],
+      [
+       19.8337,
+       35.0798
+      ],
+      [
+       19.4171,
+       35.1406
+      ],
+      [
+       19.0,
+       35.2
+      ],
+      [
+       18.5983,
+       35.3287
+      ],
+      [
+       18.1952,
+       35.4561
+      ],
+      [
+       17.7909,
+       35.5822
+      ],
+      [
+       17.3854,
+       35.7069
+      ],
+      [
+       16.9785,
+       35.8302
+      ],
+      [
+       16.5705,
+       35.9522
+      ],
+      [
+       16.1611,
+       36.0727
+      ],
+      [
+       15.7505,
+       36.1919
+      ],
+      [
+       15.3387,
+       36.3097
+      ],
+      [
+       14.9256,
+       36.426
+      ],
+      [
+       14.5113,
+       36.541
+      ],
+      [
+       14.0958,
+       36.6545
+      ],
+      [
+       13.679,
+       36.7665
+      ],
+      [
+       13.2611,
+       36.8771
+      ],
+      [
+       12.8419,
+       36.9862
+      ],
+      [
+       12.4215,
+       37.0938
+      ],
+      [
+       12.0,
+       37.2
+      ],
+      [
+       11.6049,
+       37.306
+      ],
+      [
+       11.2087,
+       37.4107
+      ],
+      [
+       10.8114,
+       37.5141
+      ],
+      [
+       10.413,
+       37.6162
+      ],
+      [
+       10.0135,
+       37.7169
+      ],
+      [
+       9.6129,
+       37.8163
+      ],
+      [
+       9.2113,
+       37.9143
+      ],
+      [
+       8.8086,
+       38.0109
+      ],
+      [
+       8.4048,
+       38.1061
+      ],
+      [
+       8.0,
+       38.2
+      ],
+      [
+       7.7571,
+       38.4893
+      ],
+      [
+       7.5122,
+       38.7782
+      ],
+      [
+       7.2653,
+       39.0665
+      ],
+      [
+       7.0165,
+       39.3543
+      ],
+      [
+       6.7655,
+       39.6415
+      ],
+      [
+       6.5125,
+       39.9282
+      ],
+      [
+       6.2573,
+       40.2144
+      ],
+      [
+       6.0,
+       40.5
+      ],
+      [
+       5.9252,
+       40.8497
+      ],
+      [
+       5.8495,
+       41.1993
+      ],
+      [
+       5.7731,
+       41.5489
+      ],
+      [
+       5.6958,
+       41.8984
+      ],
+      [
+       5.6177,
+       42.2479
+      ],
+      [
+       5.5387,
+       42.5973
+      ],
+      [
+       5.4588,
+       42.9467
+      ],
+      [
+       5.378,
+       43.296
+      ]
+     ]
+    },
+    "cairo": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "algeria",
+   "title": "Algeria: the 1962 departure",
+   "time": "Late 1961 to summer 1962",
+   "narrative": "In the Algerian war of independence, about 140,000 Jews, mainly in Algiers, Blida, Constantine and Oran, faced the end of French rule. Between late 1961 and late summer 1962, 130,000 left for France and about 10,000 for Israel. As French citizens they described it as a return, not a flight as refugees. The move gave French Jewry a North African majority, and Algiers' Great Synagogue was abandoned in 1994.",
+   "positions": {
+    "gegy": {
+     "state": "hidden"
+    },
+    "galg": {
+     "at": [
+      5.378,
+      43.296
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "galg",
+     "type": "sail",
+     "path": [
+      [
+       3.059,
+       36.773
+      ],
+      [
+       3.5,
+       38.5
+      ],
+      [
+       5.0,
+       41.0
+      ],
+      [
+       5.378,
+       43.296
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1961,
+    "month": 10,
+    "end": {
+     "year": 1962,
+     "month": 9
+    }
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "ralg": {
+     "active": true,
+     "line": [
+      [
+       3.059,
+       36.773
+      ],
+      [
+       3.1456,
+       37.1185
+      ],
+      [
+       3.2329,
+       37.464
+      ],
+      [
+       3.3211,
+       37.8094
+      ],
+      [
+       3.4101,
+       38.1547
+      ],
+      [
+       3.5,
+       38.5
+      ],
+      [
+       3.6817,
+       38.8135
+      ],
+      [
+       3.8649,
+       39.1268
+      ],
+      [
+       4.0498,
+       39.4397
+      ],
+      [
+       4.2364,
+       39.7524
+      ],
+      [
+       4.4247,
+       40.0648
+      ],
+      [
+       4.6147,
+       40.3768
+      ],
+      [
+       4.8064,
+       40.6886
+      ],
+      [
+       5.0,
+       41.0
+      ],
+      [
+       5.0524,
+       41.3281
+      ],
+      [
+       5.1052,
+       41.6561
+      ],
+      [
+       5.1587,
+       41.9842
+      ],
+      [
+       5.2126,
+       42.3122
+      ],
+      [
+       5.2672,
+       42.6401
+      ],
+      [
+       5.3223,
+       42.9681
+      ],
+      [
+       5.378,
+       43.296
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sixday",
+   "title": "The Six-Day War and its aftermath",
+   "time": "June 1967",
+   "narrative": "The war of June 1967 brought fresh riots. In Libya 18 Jews were killed, and the roughly 4,000 left were airlifted and shipped to Italy: 1,300 went on to Israel, 2,200 stayed in Italy and most of the rest reached the United States. By September only 100 remained. Egyptian men without foreign passports were detained and the community shrank to 2,500. Morocco's Jews fell from 50,000 to about 25,000 by the early 1970s, mostly to France, Belgium, Spain and Canada.",
+   "positions": {
+    "galg": {
+     "state": "hidden"
+    },
+    "glib2": {
+     "at": [
+      12.483,
+      41.893
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "glib2",
+     "type": "sail",
+     "path": [
+      [
+       13.178,
+       32.897
+      ],
+      [
+       13.0,
+       36.0
+      ],
+      [
+       13.0,
+       39.0
+      ],
+      [
+       12.483,
+       41.893
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1967,
+    "month": 6,
+    "end": {
+     "year": 1967,
+     "month": 9
+    }
+   },
+   "entities": [
+    {
+     "name": "Six-Day War",
+     "wikidata": "Q49077",
+     "role": "trigger",
+     "show": false
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "rlibya2": {
+     "active": true,
+     "line": [
+      [
+       13.178,
+       32.897
+      ],
+      [
+       13.1589,
+       33.2418
+      ],
+      [
+       13.1396,
+       33.5866
+      ],
+      [
+       13.1201,
+       33.9314
+      ],
+      [
+       13.1005,
+       34.2761
+      ],
+      [
+       13.0808,
+       34.6209
+      ],
+      [
+       13.0608,
+       34.9657
+      ],
+      [
+       13.0407,
+       35.3105
+      ],
+      [
+       13.0204,
+       35.6552
+      ],
+      [
+       13.0,
+       36.0
+      ],
+      [
+       13.0,
+       36.3333
+      ],
+      [
+       13.0,
+       36.6667
+      ],
+      [
+       13.0,
+       37.0
+      ],
+      [
+       13.0,
+       37.3333
+      ],
+      [
+       13.0,
+       37.6667
+      ],
+      [
+       13.0,
+       38.0
+      ],
+      [
+       13.0,
+       38.3333
+      ],
+      [
+       13.0,
+       38.6667
+      ],
+      [
+       13.0,
+       39.0
+      ],
+      [
+       12.9447,
+       39.3216
+      ],
+      [
+       12.8889,
+       39.6431
+      ],
+      [
+       12.8326,
+       39.9646
+      ],
+      [
+       12.7757,
+       40.2861
+      ],
+      [
+       12.7183,
+       40.6075
+      ],
+      [
+       12.6603,
+       40.9289
+      ],
+      [
+       12.6018,
+       41.2503
+      ],
+      [
+       12.5427,
+       41.5717
+      ],
+      [
+       12.483,
+       41.893
+      ]
+     ]
+    },
+    "rome": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "iraq68",
+   "title": "Iraq: trials and flight",
+   "time": "1968 to early 1970s",
+   "narrative": "After the Ba'ath came to power in 1963 and especially after 1967, Iraq's few remaining Jews lost property and bank accounts and were placed under house arrest. In 1968 scores were imprisoned for spying for Israel, and in 1969 about 50 were executed after show trials, including a public hanging of 14 men, nine of them Jews. Some crossed the border into Iran, from where they went on to Israel or Britain. In the early 1970s the government allowed emigration and most of the remainder left.",
+   "positions": {
+    "glib2": {
+     "state": "hidden"
+    },
+    "giraq2": {
+     "at": [
+      51.39,
+      35.689
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "giraq2",
+     "type": "migrate",
+     "path": [
+      [
+       44.387,
+       33.306
+      ],
+      [
+       45.5,
+       34.0
+      ],
+      [
+       48.0,
+       34.5
+      ],
+      [
+       51.39,
+       35.689
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1968,
+    "month": 1,
+    "end": {
+     "year": 1972,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "riraq2": {
+     "active": true,
+     "line": [
+      [
+       44.387,
+       33.306
+      ],
+      [
+       44.6636,
+       33.4804
+      ],
+      [
+       44.9413,
+       33.6542
+      ],
+      [
+       45.2201,
+       33.8274
+      ],
+      [
+       45.5,
+       34.0
+      ],
+      [
+       45.9146,
+       34.0868
+      ],
+      [
+       46.33,
+       34.1723
+      ],
+      [
+       46.7463,
+       34.2563
+      ],
+      [
+       47.1634,
+       34.339
+      ],
+      [
+       47.5813,
+       34.4202
+      ],
+      [
+       48.0,
+       34.5
+      ],
+      [
+       48.3718,
+       34.6367
+      ],
+      [
+       48.7448,
+       34.7723
+      ],
+      [
+       49.119,
+       34.9068
+      ],
+      [
+       49.4945,
+       35.0401
+      ],
+      [
+       49.8711,
+       35.1722
+      ],
+      [
+       50.249,
+       35.3032
+      ],
+      [
+       50.6281,
+       35.433
+      ],
+      [
+       51.0085,
+       35.5616
+      ],
+      [
+       51.39,
+       35.689
+      ]
+     ]
+    },
+    "tehran": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "iran",
+   "title": "The last exodus: Iran, 1979",
+   "time": "1979 to 1980",
+   "narrative": "The movement's final large departure came from Iran. After the Islamic Revolution of 1979 many Iranian Jews left in 1979 and 1980. The article gives no routes or destinations for them, so the map marks only Tehran, where the Iraqi stragglers of the earlier step also passed, and draws no line. Elsewhere the old communities dwindled: only 16 Jews were left in Libya by 1977.",
+   "positions": {
+    "giraq2": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1979,
+    "month": 2,
+    "end": {
+     "year": 1980,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     40.0,
+     33.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Iranian Revolution",
+     "wikidata": "Q126065",
+     "role": "trigger",
+     "show": false
+    }
+   ],
+   "features": {
+    "tehran": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "tally",
+   "title": "Where they went, to 2000",
+   "time": "1980 to 2000",
+   "narrative": "About 900,000 Jews left Muslim-majority countries, and about 650,000 settled in Israel, where hundreds of thousands lived first in camps and then in the tin-hut ma'abarot, which housed up to 220,000 until 1963. France took around 235,000 North African Jews between 1956 and 1967; the rest went to other European countries and the Americas. By 2000 the old communities were tiny. Israel, France, Italy and the Americas now hold their descendants.",
+   "date": {
+    "year": 1980,
+    "month": 6,
+    "end": {
+     "year": 2000,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     27.0,
+     29.0
+    ],
+    "zoom": 2.9
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2420 @@
+{
+ "schema": 3,
+ "slug": "population-exchange-between-greece-and-turkey",
+ "kind": "migration",
+ "entity": {
+  "name": "Population exchange between Greece and Turkey",
+  "wikidata": "Q131017"
+ },
+ "title": "Population exchange between Greece and Turkey, 1923-1930",
+ "date_label": "1923-1930",
+ "year": 1923,
+ "period": {
+  "start": {
+   "year": 1923,
+   "month": 1
+  },
+  "end": {
+   "year": 1930,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   27.0,
+   39.5
+  ],
+  "zoom": 4.6
+ },
+ "intro": "On 30 January 1923 the governments of Greece and Turkey, meeting at Lausanne after the Greco-Turkish War, agreed to a compulsory exchange of populations, defined by religion. About 1.2 million Greek Orthodox Christians from Asia Minor, Eastern Thrace, Pontus and the Caucasus and some 355,000 to 400,000 Muslims from Greece were made refugees. Most of the Greeks had in fact fled before the convention took effect on 1 May 1923, while most of the Muslims left in 1923 and 1924. Nansen of the League of Nations designed it. This story follows who moved from where to where, who was exempted, and how the two countries absorbed the newcomers.",
+ "outcome": "Greece took in 1,221,489 Orthodox refugees and Turkey about 355,000 Muslims; both states became far more religiously uniform, and Turkey's non-Muslim share fell to 2.6 percent by 1927.",
+ "uncertainty": "Every route here is conjectural: the sources name origins and destinations (Kayseri, Trabzon, Kars, Thessaloniki, Crete) but not itineraries or ports, so the inland, Black Sea, Kars, Macedonian and Cretan lines are reconstructions. The three shaded areas (Aegean Turkey, Western Thrace, Macedonian settlement) are hulls around named towns, not boundaries. Numbers differ by source: the Mixed Commission counts about 190,000 Greeks under the formal exchange, others 1.2 to 1.3 million arrivals in total, and Muslim figures run from 354,647 to 400,000. Estimates of Greek deaths range from 289,000 to 900,000.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Orthodox Christians' routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Muslims' routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Area affected",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Population exchange between Greece and Turkey - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Population_exchange_between_Greece_and_Turkey",
+   "kind": "web"
+  },
+  {
+   "title": "Convention Concerning the Exchange of Greek and Turkish Populations - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Convention_Concerning_the_Exchange_of_Greek_and_Turkish_Populations",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ort",
+   "name": "Greek Orthodox of Turkey",
+   "color": "#1d4ed8"
+  },
+  {
+   "id": "mus",
+   "name": "Muslims of Greece",
+   "color": "#b91c1c"
+  }
+ ],
+ "units": [
+  {
+   "id": "ortinland",
+   "side": "ort",
+   "kind": "group",
+   "label": "Inland Orthodox families"
+  },
+  {
+   "id": "ortpontus",
+   "side": "ort",
+   "kind": "group",
+   "label": "Pontic Greeks"
+  },
+  {
+   "id": "ortkars",
+   "side": "ort",
+   "kind": "group",
+   "label": "Greeks of Kars"
+  },
+  {
+   "id": "musmac",
+   "side": "mus",
+   "kind": "group",
+   "label": "Muslims of Macedonia"
+  },
+  {
+   "id": "muscrete",
+   "side": "mus",
+   "kind": "group",
+   "label": "Cretan Muslims"
+  }
+ ],
+ "features": [
+  {
+   "id": "lausanne",
+   "kind": "city",
+   "label": "Lausanne",
+   "at": [
+    6.633,
+    46.533
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lausanne",
+    "wikidata": "Q807"
+   }
+  },
+  {
+   "id": "ankara",
+   "kind": "city",
+   "label": "Ankara",
+   "at": [
+    32.839,
+    39.936
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ankara",
+    "wikidata": "Q3640"
+   }
+  },
+  {
+   "id": "athens",
+   "kind": "city",
+   "label": "Athens",
+   "at": [
+    23.735,
+    37.976
+   ],
+   "active": false,
+   "entity": {
+    "name": "Athens"
+   }
+  },
+  {
+   "id": "izmir",
+   "kind": "port",
+   "label": "Smyrna (Izmir)",
+   "at": [
+    27.138,
+    38.413
+   ],
+   "active": false,
+   "entity": {
+    "name": "İzmir",
+    "wikidata": "Q35997"
+   }
+  },
+  {
+   "id": "istanbul",
+   "kind": "city",
+   "label": "Istanbul",
+   "at": [
+    28.96,
+    41.01
+   ],
+   "active": false,
+   "entity": {
+    "name": "Istanbul",
+    "wikidata": "Q406"
+   }
+  },
+  {
+   "id": "ayvalik",
+   "kind": "port",
+   "label": "Aivali (Ayvalık)",
+   "at": [
+    26.692,
+    39.318
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ayvalık"
+   }
+  },
+  {
+   "id": "edirne",
+   "kind": "city",
+   "label": "Edirne",
+   "at": [
+    26.559,
+    41.676
+   ],
+   "active": false,
+   "entity": {
+    "name": "Edirne"
+   }
+  },
+  {
+   "id": "kayseri",
+   "kind": "city",
+   "label": "Cappadocia (Kayseri)",
+   "at": [
+    35.487,
+    38.722
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kayseri"
+   }
+  },
+  {
+   "id": "trabzon",
+   "kind": "port",
+   "label": "Trabzon",
+   "at": [
+    39.73,
+    41.005
+   ],
+   "active": false,
+   "entity": {
+    "name": "Trabzon"
+   }
+  },
+  {
+   "id": "samsun",
+   "kind": "port",
+   "label": "Samsun",
+   "at": [
+    36.33,
+    41.287
+   ],
+   "active": false,
+   "entity": {
+    "name": "Samsun",
+    "wikidata": "Q160450"
+   }
+  },
+  {
+   "id": "kars",
+   "kind": "city",
+   "label": "Kars",
+   "at": [
+    43.09,
+    40.6
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kars"
+   }
+  },
+  {
+   "id": "piraeus",
+   "kind": "port",
+   "label": "Piraeus",
+   "at": [
+    23.647,
+    37.943
+   ],
+   "active": false,
+   "entity": {
+    "name": "Piraeus"
+   }
+  },
+  {
+   "id": "thess",
+   "kind": "port",
+   "label": "Thessaloniki",
+   "at": [
+    22.936,
+    40.64
+   ],
+   "active": false,
+   "entity": {
+    "name": "Thessaloniki",
+    "wikidata": "Q17151"
+   }
+  },
+  {
+   "id": "kavala",
+   "kind": "port",
+   "label": "Kavala",
+   "at": [
+    24.412,
+    40.937
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kavala"
+   }
+  },
+  {
+   "id": "heraklion",
+   "kind": "port",
+   "label": "Heraklion",
+   "at": [
+    25.133,
+    35.339
+   ],
+   "active": false,
+   "entity": {
+    "name": "Heraklion"
+   }
+  },
+  {
+   "id": "ioannina",
+   "kind": "city",
+   "label": "Ioannina (Epirus)",
+   "at": [
+    20.852,
+    39.664
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ioannina"
+   }
+  },
+  {
+   "id": "komotini",
+   "kind": "city",
+   "label": "Komotini (Western Thrace)",
+   "at": [
+    25.404,
+    41.118
+   ],
+   "active": false,
+   "entity": {
+    "name": "Komotini"
+   }
+  },
+  {
+   "id": "rinland",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Inland Greeks to Smyrna (conjectural)",
+   "line": [
+    [
+     35.487,
+     38.722
+    ],
+    [
+     35.0546,
+     38.605
+    ],
+    [
+     34.6235,
+     38.4864
+    ],
+    [
+     34.194,
+     38.3662
+    ],
+    [
+     33.7658,
+     38.2445
+    ],
+    [
+     33.3391,
+     38.1212
+    ],
+    [
+     32.9138,
+     37.9964
+    ],
+    [
+     32.49,
+     37.87
+    ],
+    [
+     32.1038,
+     38.0506
+    ],
+    [
+     31.7157,
+     38.2299
+    ],
+    [
+     31.3257,
+     38.4079
+    ],
+    [
+     30.9338,
+     38.5846
+    ],
+    [
+     30.54,
+     38.76
+    ],
+    [
+     30.113,
+     38.722
+    ],
+    [
+     29.6865,
+     38.6825
+    ],
+    [
+     29.2604,
+     38.6414
+    ],
+    [
+     28.8349,
+     38.5988
+    ],
+    [
+     28.4099,
+     38.5547
+    ],
+    [
+     27.9853,
+     38.509
+    ],
+    [
+     27.5614,
+     38.4617
+    ],
+    [
+     27.138,
+     38.413
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "raegean",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Smyrna to Piraeus (conjectural)",
+   "line": [
+    [
+     27.138,
+     38.413
+    ],
+    [
+     26.45,
+     38.5
+    ],
+    [
+     26.3,
+     38.0
+    ],
+    [
+     25.7485,
+     37.8013
+    ],
+    [
+     25.2,
+     37.6
+    ],
+    [
+     24.2,
+     37.55
+    ],
+    [
+     23.647,
+     37.943
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rpontus",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Pontic Greeks by sea (conjectural)",
+   "line": [
+    [
+     39.73,
+     41.005
+    ],
+    [
+     38.8669,
+     41.1557
+    ],
+    [
+     38.0,
+     41.3
+    ],
+    [
+     37.1649,
+     41.2965
+    ],
+    [
+     36.33,
+     41.287
+    ],
+    [
+     35.8185,
+     41.7196
+    ],
+    [
+     35.3,
+     42.15
+    ],
+    [
+     34.3662,
+     42.1409
+    ],
+    [
+     33.4328,
+     42.1242
+    ],
+    [
+     32.5,
+     42.1
+    ],
+    [
+     31.6615,
+     41.906
+    ],
+    [
+     30.8281,
+     41.706
+    ],
+    [
+     30.0,
+     41.5
+    ],
+    [
+     29.15,
+     41.25
+    ],
+    [
+     28.96,
+     41.01
+    ],
+    [
+     27.9,
+     40.75
+    ],
+    [
+     27.3226,
+     40.4764
+    ],
+    [
+     26.75,
+     40.2
+    ],
+    [
+     26.2,
+     40.0
+    ],
+    [
+     25.5978,
+     39.7515
+    ],
+    [
+     25.0,
+     39.5
+    ],
+    [
+     24.7986,
+     39.0002
+    ],
+    [
+     24.6,
+     38.5
+    ],
+    [
+     24.3485,
+     38.0503
+    ],
+    [
+     24.1,
+     37.6
+    ],
+    [
+     23.647,
+     37.943
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rkars",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Kars to the Black Sea (conjectural)",
+   "line": [
+    [
+     43.09,
+     40.6
+    ],
+    [
+     42.7256,
+     40.5011
+    ],
+    [
+     42.3623,
+     40.4011
+    ],
+    [
+     42.0,
+     40.3
+    ],
+    [
+     41.6339,
+     40.1031
+    ],
+    [
+     41.27,
+     39.905
+    ],
+    [
+     40.9489,
+     40.1376
+    ],
+    [
+     40.6256,
+     40.3692
+    ],
+    [
+     40.3,
+     40.6
+    ],
+    [
+     40.0159,
+     40.8029
+    ],
+    [
+     39.73,
+     41.005
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rmac",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Macedonian Muslims to Smyrna (conjectural)",
+   "line": [
+    [
+     22.936,
+     40.64
+    ],
+    [
+     23.0,
+     40.3
+    ],
+    [
+     23.45,
+     39.85
+    ],
+    [
+     24.0,
+     39.3
+    ],
+    [
+     24.6,
+     39.3
+    ],
+    [
+     25.4,
+     38.9
+    ],
+    [
+     26.0,
+     38.75
+    ],
+    [
+     26.5703,
+     38.5829
+    ],
+    [
+     27.138,
+     38.413
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rcrete",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Cretan Muslims to Smyrna (conjectural)",
+   "line": [
+    [
+     25.133,
+     35.339
+    ],
+    [
+     24.9,
+     36.2
+    ],
+    [
+     25.2979,
+     36.6007
+    ],
+    [
+     25.7,
+     37.0
+    ],
+    [
+     25.998,
+     37.5004
+    ],
+    [
+     26.3,
+     38.0
+    ],
+    [
+     26.45,
+     38.5
+    ],
+    [
+     27.138,
+     38.413
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "emptied",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Aegean Turkey emptied of Greeks by 1922",
+   "area": [
+    [
+     27.5222,
+     38.1432
+    ],
+    [
+     27.1498,
+     38.0084
+    ],
+    [
+     26.9441,
+     38.0381
+    ],
+    [
+     26.7042,
+     38.1942
+    ],
+    [
+     26.1769,
+     39.2485
+    ],
+    [
+     26.2669,
+     39.5545
+    ],
+    [
+     29.6891,
+     41.125
+    ],
+    [
+     30.0042,
+     41.1747
+    ],
+    [
+     30.2999,
+     41.079
+    ],
+    [
+     30.4689,
+     40.8729
+    ],
+    [
+     30.4033,
+     40.5575
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ort"
+  },
+  {
+   "id": "exemptthrace",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Western Thrace, exempted",
+   "area": [
+    [
+     26.2926,
+     40.9582
+    ],
+    [
+     26.2065,
+     40.8381
+    ],
+    [
+     26.0447,
+     40.7777
+    ],
+    [
+     25.3294,
+     40.9003
+    ],
+    [
+     24.5516,
+     41.1049
+    ],
+    [
+     24.4335,
+     41.1981
+    ],
+    [
+     24.4143,
+     41.3673
+    ],
+    [
+     24.5104,
+     41.4741
+    ],
+    [
+     24.6691,
+     41.5236
+    ],
+    [
+     26.1955,
+     41.6132
+    ],
+    [
+     26.3421,
+     41.5328
+    ],
+    [
+     26.3997,
+     41.4037
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mus"
+  },
+  {
+   "id": "macsettle",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Macedonia: first refugee settlement",
+   "area": [
+    [
+     23.0298,
+     40.3798
+    ],
+    [
+     21.2907,
+     40.5233
+    ],
+    [
+     21.0796,
+     40.6624
+    ],
+    [
+     21.066,
+     40.8744
+    ],
+    [
+     21.1966,
+     41.0017
+    ],
+    [
+     21.3286,
+     41.0443
+    ],
+    [
+     23.559,
+     41.3597
+    ],
+    [
+     24.56,
+     41.1826
+    ],
+    [
+     24.7433,
+     41.0383
+    ],
+    [
+     24.7443,
+     40.8386
+    ],
+    [
+     24.5639,
+     40.6929
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ort"
+  }
+ ],
+ "steps": [
+  {
+   "id": "lausanne",
+   "title": "Signed at Lausanne",
+   "time": "30 January 1923",
+   "narrative": "The compulsory exchange begins on paper in Lausanne, where the Ankara government and Greece sign a convention on 30 January 1923. Fridtjof Nansen, working for the League of Nations, is its architect; Eleftherios Venizelos had asked for such an exchange after Greece's defeat. The text names Turkish nationals of the Greek Orthodox religion and Greek nationals of the Muslim religion, so faith, not language, decides who must go. Article 3 reaches back to people who left after 18 October 1912, the first day of the First Balkan War. Property left behind is to be listed and valued, and the two states are to settle the balance.",
+   "date": {
+    "year": 1923,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     16.0,
+     42.5
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Convention Concerning the Exchange of Greek and Turkish Populations",
+     "wikidata": "Q5166224",
+     "role": "signed 30 January 1923"
+    },
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "architect of the exchange"
+    },
+    {
+     "name": "Eleftherios Venizelos",
+     "wikidata": "Q205545",
+     "role": "requested the exchange"
+    },
+    {
+     "name": "Kingdom of Greece",
+     "wikidata": "Q209065",
+     "role": "party",
+     "show": true
+    },
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "role": "party",
+     "show": true
+    },
+    {
+     "name": "Lausanne",
+     "wikidata": "Q807",
+     "role": "conference city"
+    }
+   ],
+   "features": {
+    "lausanne": {
+     "active": true
+    },
+    "ankara": {
+     "active": true
+    },
+    "athens": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "already",
+   "title": "The Greeks who had already fled",
+   "time": "February-April 1923",
+   "narrative": "When the convention is signed, most of the Greeks of Aegean Turkey are already gone. After the capture of Smyrna in September 1922 over a million Orthodox subjects had left their homes, and about 900,000 reached Greece in the autumn of 1922, a third of them from Eastern Thrace by Nansen's count. The coast around Smyrna, Aivali, Bursa and Nicomedia stands half empty. The treaty therefore turns a flight that has already happened into law, and it bars the refugees from coming back.",
+   "date": {
+    "year": 1923,
+    "month": 2,
+    "end": {
+     "year": 1923,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     27.5,
+     39.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Greece",
+     "wikidata": "Q209065",
+     "show": true
+    },
+    {
+     "name": "İzmir",
+     "wikidata": "Q35997",
+     "role": "Smyrna, taken September 1922"
+    },
+    {
+     "name": "Greco-Turkish War",
+     "wikidata": "Q87138",
+     "role": "preceded the exchange"
+    }
+   ],
+   "features": {
+    "izmir": {
+     "active": true
+    },
+    "istanbul": {
+     "active": true
+    },
+    "ayvalik": {
+     "active": true
+    },
+    "emptied": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       27.5222,
+       38.1432
+      ],
+      [
+       27.1498,
+       38.0084
+      ],
+      [
+       26.9441,
+       38.0381
+      ],
+      [
+       26.7042,
+       38.1942
+      ],
+      [
+       26.1769,
+       39.2485
+      ],
+      [
+       26.2669,
+       39.5545
+      ],
+      [
+       29.6891,
+       41.125
+      ],
+      [
+       30.0042,
+       41.1747
+      ],
+      [
+       30.2999,
+       41.079
+      ],
+      [
+       30.4689,
+       40.8729
+      ],
+      [
+       30.4033,
+       40.5575
+      ]
+     ]
+    },
+    "edirne": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "effect",
+   "title": "The exchange takes effect",
+   "time": "1 May 1923",
+   "narrative": "The compulsory exchange formally starts on 1 May 1923. What remains to be moved are the Greeks of central Anatolia, whether they speak Greek or Turkish, those of Pontus and those of the Kars region of the Caucasus. The Mixed Commission records about 190,000 Greeks moved under the formal scheme against roughly 355,000 Muslims from Greece, a count far smaller than the earlier flight. In Greece the whole sequence is remembered as the Asia Minor Catastrophe. Turkey and Greece both exempt some communities.",
+   "date": {
+    "year": 1923,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     28.0,
+     39.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Convention Concerning the Exchange of Greek and Turkish Populations",
+     "wikidata": "Q5166224",
+     "role": "in force from 1 May 1923"
+    },
+    {
+     "name": "Kingdom of Greece",
+     "wikidata": "Q209065",
+     "show": true
+    },
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "show": true
+    }
+   ],
+   "features": {
+    "emptied": {
+     "state": "disrupted"
+    },
+    "kayseri": {
+     "active": true
+    },
+    "trabzon": {
+     "active": true
+    },
+    "kars": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "inland",
+   "title": "From inner Anatolia to the coast",
+   "time": "Summer 1923",
+   "narrative": "From Cappadocia and other inland districts, Greek- and Turkish-speaking Orthodox families are moved towards the western ports and then by ship to Greece. The sources name the origins and the destination but not the roads or the sailings, so the line on the map is a reconstruction through Konya, Afyon and Smyrna. Abandoned houses were often occupied or looted before any organised settlement, as the property left behind passed to the Turkish state.",
+   "positions": {
+    "ortinland": {
+     "at": [
+      23.647,
+      37.943
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ortinland",
+     "type": "migrate",
+     "path": [
+      [
+       35.487,
+       38.722
+      ],
+      [
+       32.49,
+       37.87
+      ],
+      [
+       30.54,
+       38.76
+      ],
+      [
+       27.138,
+       38.413
+      ],
+      [
+       26.45,
+       38.5
+      ],
+      [
+       26.3,
+       38.0
+      ],
+      [
+       25.2,
+       37.6
+      ],
+      [
+       24.2,
+       37.55
+      ],
+      [
+       23.647,
+       37.943
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1923,
+    "month": 6,
+    "end": {
+     "year": 1923,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     29.0,
+     38.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "show": true
+    },
+    {
+     "name": "İzmir",
+     "wikidata": "Q35997",
+     "role": "port of embarkation"
+    }
+   ],
+   "features": {
+    "rinland": {
+     "active": true,
+     "line": [
+      [
+       35.487,
+       38.722
+      ],
+      [
+       35.0546,
+       38.605
+      ],
+      [
+       34.6235,
+       38.4864
+      ],
+      [
+       34.194,
+       38.3662
+      ],
+      [
+       33.7658,
+       38.2445
+      ],
+      [
+       33.3391,
+       38.1212
+      ],
+      [
+       32.9138,
+       37.9964
+      ],
+      [
+       32.49,
+       37.87
+      ],
+      [
+       32.1038,
+       38.0506
+      ],
+      [
+       31.7157,
+       38.2299
+      ],
+      [
+       31.3257,
+       38.4079
+      ],
+      [
+       30.9338,
+       38.5846
+      ],
+      [
+       30.54,
+       38.76
+      ],
+      [
+       30.113,
+       38.722
+      ],
+      [
+       29.6865,
+       38.6825
+      ],
+      [
+       29.2604,
+       38.6414
+      ],
+      [
+       28.8349,
+       38.5988
+      ],
+      [
+       28.4099,
+       38.5547
+      ],
+      [
+       27.9853,
+       38.509
+      ],
+      [
+       27.5614,
+       38.4617
+      ],
+      [
+       27.138,
+       38.413
+      ]
+     ]
+    },
+    "raegean": {
+     "active": true,
+     "line": [
+      [
+       27.138,
+       38.413
+      ],
+      [
+       26.7942,
+       38.457
+      ],
+      [
+       26.45,
+       38.5
+      ],
+      [
+       26.3747,
+       38.25
+      ],
+      [
+       26.3,
+       38.0
+      ],
+      [
+       25.932,
+       37.8678
+      ],
+      [
+       25.5653,
+       37.7345
+      ],
+      [
+       25.2,
+       37.6
+      ],
+      [
+       24.8665,
+       37.5843
+      ],
+      [
+       24.5332,
+       37.5676
+      ],
+      [
+       24.2,
+       37.55
+      ],
+      [
+       23.9242,
+       37.7468
+      ],
+      [
+       23.647,
+       37.943
+      ]
+     ]
+    },
+    "piraeus": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "pontus",
+   "title": "Pontic Greeks leave the Black Sea",
+   "time": "Summer-autumn 1923",
+   "narrative": "The Greek Orthodox people of the Pontic coast, such as Trabzon and Samsun, are exchanged too. About 280,000 Pontic Greeks are counted among the arrivals in Greece. Their natural way out is the Black Sea, through the Bosporus, past Istanbul and down the Dardanelles into the Aegean. That itinerary is inferred from geography; the article names the regions of origin, not the ships or ports.",
+   "positions": {
+    "ortinland": {
+     "state": "hidden"
+    },
+    "ortpontus": {
+     "at": [
+      23.647,
+      37.943
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ortpontus",
+     "type": "sail",
+     "path": [
+      [
+       39.73,
+       41.005
+      ],
+      [
+       38.0,
+       41.3
+      ],
+      [
+       36.33,
+       41.287
+      ],
+      [
+       35.3,
+       42.15
+      ],
+      [
+       32.5,
+       42.1
+      ],
+      [
+       30.0,
+       41.5
+      ],
+      [
+       29.15,
+       41.25
+      ],
+      [
+       29.15,
+       41.25
+      ],
+      [
+       28.96,
+       41.01
+      ],
+      [
+       27.9,
+       40.75
+      ],
+      [
+       26.75,
+       40.2
+      ],
+      [
+       26.2,
+       40.0
+      ],
+      [
+       25.0,
+       39.5
+      ],
+      [
+       24.6,
+       38.5
+      ],
+      [
+       24.1,
+       37.6
+      ],
+      [
+       23.647,
+       37.943
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1923,
+    "month": 7,
+    "end": {
+     "year": 1923,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     32.0,
+     40.2
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Greece",
+     "wikidata": "Q209065",
+     "show": true
+    },
+    {
+     "name": "Samsun",
+     "wikidata": "Q160450",
+     "role": "Pontic port"
+    },
+    {
+     "name": "Istanbul",
+     "wikidata": "Q406",
+     "role": "straits"
+    }
+   ],
+   "features": {
+    "samsun": {
+     "active": true
+    },
+    "rpontus": {
+     "active": true,
+     "line": [
+      [
+       39.73,
+       41.005
+      ],
+      [
+       39.2989,
+       41.0812
+      ],
+      [
+       38.8669,
+       41.1557
+      ],
+      [
+       38.4339,
+       41.2287
+      ],
+      [
+       38.0,
+       41.3
+      ],
+      [
+       37.5824,
+       41.299
+      ],
+      [
+       37.1649,
+       41.2965
+      ],
+      [
+       36.7474,
+       41.2925
+      ],
+      [
+       36.33,
+       41.287
+      ],
+      [
+       36.0751,
+       41.5036
+      ],
+      [
+       35.8185,
+       41.7196
+      ],
+      [
+       35.5601,
+       41.9351
+      ],
+      [
+       35.3,
+       42.15
+      ],
+      [
+       34.8331,
+       42.1464
+      ],
+      [
+       34.3662,
+       42.1409
+      ],
+      [
+       33.8994,
+       42.1335
+      ],
+      [
+       33.4328,
+       42.1242
+      ],
+      [
+       32.9663,
+       42.113
+      ],
+      [
+       32.5,
+       42.1
+      ],
+      [
+       32.0801,
+       42.0038
+      ],
+      [
+       31.6615,
+       41.906
+      ],
+      [
+       31.2441,
+       41.8068
+      ],
+      [
+       30.8281,
+       41.706
+      ],
+      [
+       30.4134,
+       41.6037
+      ],
+      [
+       30.0,
+       41.5
+      ],
+      [
+       29.5742,
+       41.3758
+      ],
+      [
+       29.15,
+       41.25
+      ],
+      [
+       28.96,
+       41.01
+      ],
+      [
+       28.6057,
+       40.9244
+      ],
+      [
+       28.2524,
+       40.8377
+      ],
+      [
+       27.9,
+       40.75
+      ],
+      [
+       27.6107,
+       40.6136
+      ],
+      [
+       27.3226,
+       40.4764
+      ],
+      [
+       27.0357,
+       40.3386
+      ],
+      [
+       26.75,
+       40.2
+      ],
+      [
+       26.4746,
+       40.1003
+      ],
+      [
+       26.2,
+       40.0
+      ],
+      [
+       25.8984,
+       39.8761
+      ],
+      [
+       25.5978,
+       39.7515
+      ],
+      [
+       25.2984,
+       39.6261
+      ],
+      [
+       25.0,
+       39.5
+      ],
+      [
+       24.8989,
+       39.2501
+      ],
+      [
+       24.7986,
+       39.0002
+      ],
+      [
+       24.699,
+       38.7501
+      ],
+      [
+       24.6,
+       38.5
+      ],
+      [
+       24.4739,
+       38.2752
+      ],
+      [
+       24.3485,
+       38.0503
+      ],
+      [
+       24.2239,
+       37.8252
+      ],
+      [
+       24.1,
+       37.6
+      ],
+      [
+       23.874,
+       37.7717
+      ],
+      [
+       23.647,
+       37.943
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kars",
+   "title": "From the Kars region",
+   "time": "1923",
+   "narrative": "A smaller stream comes from the former Russian province of Kars in the south Caucasus, whose Orthodox population is likewise covered by the convention. Of the Greeks who reached Greece from outside Anatolia, some 50,000 are counted from the Caucasus. No source traces their journey here; the line to the Black Sea coast at Trabzon, where they would have taken ship, is conjectural.",
+   "positions": {
+    "ortpontus": {
+     "state": "hidden"
+    },
+    "ortkars": {
+     "at": [
+      39.73,
+      41.005
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ortkars",
+     "type": "migrate",
+     "path": [
+      [
+       43.09,
+       40.6
+      ],
+      [
+       42.0,
+       40.3
+      ],
+      [
+       41.27,
+       39.905
+      ],
+      [
+       40.3,
+       40.6
+      ],
+      [
+       39.73,
+       41.005
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1923,
+    "month": 8,
+    "end": {
+     "year": 1923,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     40.0,
+     40.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "show": true
+    }
+   ],
+   "features": {
+    "rkars": {
+     "active": true,
+     "line": [
+      [
+       43.09,
+       40.6
+      ],
+      [
+       42.7256,
+       40.5011
+      ],
+      [
+       42.3623,
+       40.4011
+      ],
+      [
+       42.0,
+       40.3
+      ],
+      [
+       41.6339,
+       40.1031
+      ],
+      [
+       41.27,
+       39.905
+      ],
+      [
+       40.9489,
+       40.1376
+      ],
+      [
+       40.6256,
+       40.3692
+      ],
+      [
+       40.3,
+       40.6
+      ],
+      [
+       40.0159,
+       40.8029
+      ],
+      [
+       39.73,
+       41.005
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "macedonia",
+   "title": "Muslims leave Macedonia",
+   "time": "1923-1924",
+   "narrative": "The traffic runs the other way for the Muslims of Greece, who were almost untouched by the war and so left in 1923 and 1924. About 354,647 moved to Turkey after the agreement, most from northern Greece. Thessaloniki and Kavala are the best documented gathering points. The sea lane to Smyrna on the map is reconstructed; the sources do not give the ports or ships. Their houses and fields would shelter the farm families arriving from Anatolia.",
+   "positions": {
+    "ortkars": {
+     "state": "hidden"
+    },
+    "musmac": {
+     "at": [
+      27.138,
+      38.413
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "musmac",
+     "type": "sail",
+     "path": [
+      [
+       22.936,
+       40.64
+      ],
+      [
+       23.0,
+       40.3
+      ],
+      [
+       23.45,
+       39.85
+      ],
+      [
+       24.0,
+       39.3
+      ],
+      [
+       24.6,
+       39.3
+      ],
+      [
+       25.4,
+       38.9
+      ],
+      [
+       26.0,
+       38.75
+      ],
+      [
+       27.138,
+       38.413
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1923,
+    "month": 10,
+    "end": {
+     "year": 1924,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     25.0,
+     39.8
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Greece",
+     "wikidata": "Q209065",
+     "show": true
+    },
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "show": true
+    },
+    {
+     "name": "Thessaloniki",
+     "wikidata": "Q17151",
+     "role": "main port of Macedonia"
+    }
+   ],
+   "features": {
+    "thess": {
+     "active": true
+    },
+    "kavala": {
+     "active": true
+    },
+    "rmac": {
+     "active": true,
+     "line": [
+      [
+       22.936,
+       40.64
+      ],
+      [
+       23.0,
+       40.3
+      ],
+      [
+       23.2257,
+       40.0752
+      ],
+      [
+       23.45,
+       39.85
+      ],
+      [
+       23.7261,
+       39.5753
+      ],
+      [
+       24.0,
+       39.3
+      ],
+      [
+       24.3,
+       39.3004
+      ],
+      [
+       24.6,
+       39.3
+      ],
+      [
+       24.8677,
+       39.1673
+      ],
+      [
+       25.1343,
+       39.0339
+      ],
+      [
+       25.4,
+       38.9
+      ],
+      [
+       25.7003,
+       38.8254
+      ],
+      [
+       26.0,
+       38.75
+      ],
+      [
+       26.2855,
+       38.6668
+      ],
+      [
+       26.5703,
+       38.5829
+      ],
+      [
+       26.8545,
+       38.4983
+      ],
+      [
+       27.138,
+       38.413
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "crete",
+   "title": "Cretan and Epirote Muslims",
+   "time": "1923-1924",
+   "narrative": "The exchange also takes Cretan Muslims, one of whom later said that migrants were born in one place and grew old in another, strangers in both. In Epirus the Muslim Albanians of Chameria raised a hard question at Lausanne about who counted as Greek, Turkish or Albanian, because the convention sorted people by religion, not ethnicity. The Cretan sea route to Izmir is a conjecture, as is the Epirote point at Ioannina, used here only as the region's town.",
+   "positions": {
+    "musmac": {
+     "state": "hidden"
+    },
+    "muscrete": {
+     "at": [
+      27.138,
+      38.413
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "muscrete",
+     "type": "sail",
+     "path": [
+      [
+       25.133,
+       35.339
+      ],
+      [
+       24.9,
+       36.2
+      ],
+      [
+       25.7,
+       37.0
+      ],
+      [
+       26.3,
+       38.0
+      ],
+      [
+       26.45,
+       38.5
+      ],
+      [
+       27.138,
+       38.413
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1923,
+    "month": 11,
+    "end": {
+     "year": 1924,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     24.0,
+     37.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Greece",
+     "wikidata": "Q209065",
+     "show": true
+    },
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "show": true
+    }
+   ],
+   "features": {
+    "heraklion": {
+     "active": true
+    },
+    "ioannina": {
+     "active": true
+    },
+    "rcrete": {
+     "active": true,
+     "line": [
+      [
+       25.133,
+       35.339
+      ],
+      [
+       25.0559,
+       35.626
+      ],
+      [
+       24.9782,
+       35.9131
+      ],
+      [
+       24.9,
+       36.2
+      ],
+      [
+       25.0984,
+       36.4005
+      ],
+      [
+       25.2979,
+       36.6007
+      ],
+      [
+       25.4984,
+       36.8005
+      ],
+      [
+       25.7,
+       37.0
+      ],
+      [
+       25.8485,
+       37.2503
+      ],
+      [
+       25.998,
+       37.5004
+      ],
+      [
+       26.1485,
+       37.7503
+      ],
+      [
+       26.3,
+       38.0
+      ],
+      [
+       26.3747,
+       38.25
+      ],
+      [
+       26.45,
+       38.5
+      ],
+      [
+       26.7942,
+       38.457
+      ],
+      [
+       27.138,
+       38.413
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "exempt",
+   "title": "Who was allowed to stay",
+   "time": "1923-1924",
+   "narrative": "The Muslims of Western Thrace were exempted, as were the Greeks of Constantinople and of the islands of Imbros and Tenedos. Yet Greeks who had fled Istanbul before the Turkish army entered were not allowed back. About 340,000 Greeks remained in Turkey, 220,000 of them in Istanbul in 1924. Turkish measures such as the 1932 law closing thirty trades to Greek citizens later pushed the figure lower.",
+   "positions": {
+    "muscrete": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1924,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     27.0,
+     40.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Greece",
+     "wikidata": "Q209065",
+     "show": true
+    },
+    {
+     "name": "Istanbul",
+     "wikidata": "Q406",
+     "role": "Greeks allowed to stay"
+    }
+   ],
+   "features": {
+    "komotini": {
+     "active": true
+    },
+    "exemptthrace": {
+     "active": true,
+     "state": "held",
+     "area": [
+      [
+       26.2926,
+       40.9582
+      ],
+      [
+       26.2065,
+       40.8381
+      ],
+      [
+       26.0447,
+       40.7777
+      ],
+      [
+       25.3294,
+       40.9003
+      ],
+      [
+       24.5516,
+       41.1049
+      ],
+      [
+       24.4335,
+       41.1981
+      ],
+      [
+       24.4143,
+       41.3673
+      ],
+      [
+       24.5104,
+       41.4741
+      ],
+      [
+       24.6691,
+       41.5236
+      ],
+      [
+       26.1955,
+       41.6132
+      ],
+      [
+       26.3421,
+       41.5328
+      ],
+      [
+       26.3997,
+       41.4037
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "greece",
+   "title": "Settling a million newcomers in Greece",
+   "time": "1923-1924",
+   "narrative": "Greece, with just over five million people, has to take in 1,221,489 new citizens. When the Refugee Settlement Commission arrives it has no statistics on the number of refugees or on the available acres. The government has already placed 72,581 farming families provisionally, almost all in Macedonia, where the houses of the exchanged Muslims make settlement practicable. The shaded area is an approximation of that zone.",
+   "date": {
+    "year": 1924,
+    "month": 3,
+    "end": {
+     "year": 1925,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     23.0,
+     39.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Greece",
+     "wikidata": "Q209065",
+     "role": "host state",
+     "show": true
+    },
+    {
+     "name": "Thessaloniki",
+     "wikidata": "Q17151",
+     "role": "refugee city"
+    }
+   ],
+   "features": {
+    "piraeus": {
+     "active": true
+    },
+    "macsettle": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       23.0298,
+       40.3798
+      ],
+      [
+       21.2907,
+       40.5233
+      ],
+      [
+       21.0796,
+       40.6624
+      ],
+      [
+       21.066,
+       40.8744
+      ],
+      [
+       21.1966,
+       41.0017
+      ],
+      [
+       21.3286,
+       41.0443
+      ],
+      [
+       23.559,
+       41.3597
+      ],
+      [
+       24.56,
+       41.1826
+      ],
+      [
+       24.7433,
+       41.0383
+      ],
+      [
+       24.7443,
+       40.8386
+      ],
+      [
+       24.5639,
+       40.6929
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "turkey",
+   "title": "Resettling Anatolia",
+   "time": "1924-1925",
+   "narrative": "In Turkey the Muslim newcomers find that many Greek homes have been looted or taken over by people displaced by the war before the state can seize them, so settling the exchange population is hard. Property left by the Greek elite exceeded that left by the Muslim farmers of Greece, and the two sides drew up claims for a mixed commission to balance. The towns of the west had been emptied of their Christians and now fill with Muslims.",
+   "date": {
+    "year": 1924,
+    "month": 6,
+    "end": {
+     "year": 1925,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     29.5,
+     39.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "role": "host state",
+     "show": true
+    },
+    {
+     "name": "Ankara",
+     "wikidata": "Q3640",
+     "role": "seat of government"
+    }
+   ],
+   "features": {
+    "emptied": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "thess27",
+   "title": "Newcomers and neighbours in Thessaloniki",
+   "time": "1927",
+   "narrative": "Thessaloniki, then the Balkans' largest Jewish city, takes in many refugees, who compete with the Ladino-speaking Sephardic community for jobs and trade. Refugees tended to vote for Venizelos's Liberals while Jews and the remaining Muslims leaned to his opponents. In 1927 a group of refugee merchants founded the antisemitic National Union of Greece, which never became a major party. Many Jews turned to Zionism and emigrated to Palestine in the interwar years.",
+   "date": {
+    "year": 1927,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     23.0,
+     40.6
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Greece",
+     "wikidata": "Q209065",
+     "show": true
+    },
+    {
+     "name": "Thessaloniki",
+     "wikidata": "Q17151",
+     "role": "city where tension grew"
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "title": "What the exchange left",
+   "time": "1927-1930",
+   "narrative": "By 1927 the non-Muslim share of Turkey's population had fallen from about 20 percent in 1906 to 2.6 percent, and the Muslim minority of Greece outside Thrace was largely gone. Both states had achieved the religious homogeneity they sought, at the cost of about 1.2 million Orthodox and 400,000 Muslim lives uprooted. Estimates of Greek deaths in Anatolia from 1914 to 1923 range from 289,000 to 900,000, and scholars still argue about how to classify the exchange.",
+   "date": {
+    "year": 1927,
+    "month": 6,
+    "end": {
+     "year": 1930,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     26.0,
+     39.8
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Greece",
+     "wikidata": "Q209065",
+     "show": true
+    },
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "show": true
+    }
+   ]
+  }
+ ]
+}

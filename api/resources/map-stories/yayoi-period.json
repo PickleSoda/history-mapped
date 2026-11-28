@@ -1,0 +1,1992 @@
+{
+ "schema": 3,
+ "slug": "yayoi-period",
+ "kind": "migration",
+ "entity": {
+  "name": "Yayoi period",
+  "wikidata": "Q207858"
+ },
+ "title": "Yayoi rice farmers spreading across Japan, c. 1000 BC - AD 300",
+ "date_label": "c. 1000 BC - AD 300",
+ "year": -1000,
+ "period": {
+  "start": {
+   "year": -1000
+  },
+  "end": {
+   "year": 300
+  }
+ },
+ "camera": {
+  "center": [
+   132.0,
+   34.5
+  ],
+  "zoom": 5.0
+ },
+ "intro": "The Yayoi period is the span in which the Japanese archipelago passed from the hunting and gathering of the Jomon age to wet-rice farming. It is generally dated about 300 BC to AD 300, though contested radiocarbon dates would push the start back by up to 500 years. The first sites lie on the north coast of Kyushu, closest to Korea, and the culture then spread across Honshu and to Shikoku, mixing with local Jomon people. Whether it came mainly by migration from the Korean peninsula, by a second link to the Chinese coast, or by local growth in numbers is still debated. This story follows the movement from southern Korea to Kyushu and then east to the Kanto, and ends with the Chinese records of the Wa and the rise of the Kofun age.",
+ "outcome": "By about AD 300 rice farming, metal, and a Japonic-speaking society reached across Japan from Kyushu to the Kanto, and the Kofun age began.",
+ "uncertainty": "Every route, area and unit position is reconstructed: the crossing from Korea, the Inland Sea and Kinki spread, and the branches to Tokai, Kanto and Hokuriku. The sources give the order, not dates, for each region, so those dates are rounded guesses. Town points stand in for named regions. The origin is argued (Korea, Jiangsu, or growth at home), the start is dated 300 BC or up to 1000-800 BC, and Yamatai is placed at Yoshinogari or Makimuku. The civil war is dated 146-189 or 200. No trans-Pacific leg is shown.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Spread route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#d97706",
+   "label": "Area of rice farming (reconstructed)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yayoi period - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yayoi_period",
+   "kind": "web"
+  },
+  {
+   "title": "Mumun pottery period - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mumun_pottery_period",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "y",
+   "name": "Yayoi farmers",
+   "color": "#b45309"
+  }
+ ],
+ "units": [
+  {
+   "id": "farmers",
+   "side": "y",
+   "kind": "group",
+   "label": "Yayoi farmers"
+  }
+ ],
+ "features": [
+  {
+   "id": "busan",
+   "kind": "port",
+   "label": "Southern Korean coast",
+   "at": [
+    129.04,
+    35.15
+   ],
+   "active": false,
+   "entity": {
+    "name": "Busan"
+   }
+  },
+  {
+   "id": "tokyo",
+   "kind": "city",
+   "label": "Tokyo",
+   "at": [
+    139.69,
+    35.69
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tokyo",
+    "wikidata": "Q1490"
+   }
+  },
+  {
+   "id": "yoshinogari",
+   "kind": "site",
+   "label": "Yoshinogari",
+   "at": [
+    130.384,
+    33.325
+   ],
+   "entity": {
+    "name": "Yoshinogari site",
+    "wikidata": "Q1049645"
+   },
+   "active": false
+  },
+  {
+   "id": "makimuku",
+   "kind": "site",
+   "label": "Makimuku",
+   "at": [
+    135.84,
+    34.546
+   ],
+   "entity": {
+    "name": "Makimuku ruins",
+    "wikidata": "Q11608507"
+   },
+   "active": false
+  },
+  {
+   "id": "na",
+   "kind": "site",
+   "label": "Na (Nakoku), approx.",
+   "at": [
+    130.4,
+    33.6
+   ],
+   "entity": {
+    "name": "Nakoku",
+    "wikidata": "Q600473"
+   },
+   "active": false
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Yayoi spread, main line",
+   "line": [
+    [
+     129.04,
+     35.15
+    ],
+    [
+     129.2613,
+     34.9004
+    ],
+    [
+     129.4813,
+     34.6504
+    ],
+    [
+     129.7,
+     34.4
+    ],
+    [
+     129.9516,
+     34.1238
+    ],
+    [
+     130.2016,
+     33.8472
+    ],
+    [
+     130.45,
+     33.57
+    ],
+    [
+     130.384,
+     33.325
+    ],
+    [
+     130.6411,
+     33.6128
+    ],
+    [
+     130.9,
+     33.9
+    ],
+    [
+     131.1845,
+     34.0403
+    ],
+    [
+     131.47,
+     34.18
+    ],
+    [
+     131.7994,
+     34.2509
+    ],
+    [
+     132.1295,
+     34.3209
+    ],
+    [
+     132.46,
+     34.39
+    ],
+    [
+     132.8241,
+     34.4591
+    ],
+    [
+     133.1888,
+     34.5272
+    ],
+    [
+     133.5541,
+     34.5941
+    ],
+    [
+     133.92,
+     34.66
+    ],
+    [
+     134.3101,
+     34.6306
+    ],
+    [
+     134.7,
+     34.6
+    ],
+    [
+     135.0802,
+     34.5832
+    ],
+    [
+     135.4602,
+     34.5652
+    ],
+    [
+     135.84,
+     34.546
+    ],
+    [
+     135.9696,
+     34.7731
+    ],
+    [
+     136.1,
+     35.0
+    ],
+    [
+     136.4996,
+     35.0907
+    ],
+    [
+     136.9,
+     35.18
+    ],
+    [
+     137.2666,
+     35.1878
+    ],
+    [
+     137.6333,
+     35.1944
+    ],
+    [
+     138.0,
+     35.2
+    ],
+    [
+     138.3364,
+     35.2999
+    ],
+    [
+     138.6735,
+     35.3988
+    ],
+    [
+     139.0115,
+     35.4968
+    ],
+    [
+     139.3504,
+     35.5939
+    ],
+    [
+     139.69,
+     35.69
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-n",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Branch to Hokuriku",
+   "line": [
+    [
+     135.84,
+     34.546
+    ],
+    [
+     135.8548,
+     34.8345
+    ],
+    [
+     135.8698,
+     35.123
+    ],
+    [
+     135.8848,
+     35.4115
+    ],
+    [
+     135.9,
+     35.7
+    ],
+    [
+     136.1482,
+     35.9872
+    ],
+    [
+     136.3982,
+     36.2739
+    ],
+    [
+     136.65,
+     36.56
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kyushu-north",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Northern Kyushu farming core",
+   "area": [
+    [
+     130.6464,
+     33.2755
+    ],
+    [
+     130.5692,
+     33.162
+    ],
+    [
+     130.4299,
+     33.1035
+    ],
+    [
+     130.2752,
+     33.1194
+    ],
+    [
+     130.157,
+     33.2045
+    ],
+    [
+     130.1213,
+     33.374
+    ],
+    [
+     130.2031,
+     33.661
+    ],
+    [
+     130.3054,
+     33.7599
+    ],
+    [
+     130.5094,
+     33.7893
+    ],
+    [
+     130.6784,
+     33.69
+    ],
+    [
+     130.7197,
+     33.5641
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "y"
+  },
+  {
+   "id": "spread1",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Area of rice farming",
+   "area": [
+    [
+     131.2167,
+     34.4727
+    ],
+    [
+     131.4568,
+     34.5396
+    ],
+    [
+     131.769,
+     34.4416
+    ],
+    [
+     131.8941,
+     34.2601
+    ],
+    [
+     131.8379,
+     33.9887
+    ],
+    [
+     130.6304,
+     33.2433
+    ],
+    [
+     130.4672,
+     33.2106
+    ],
+    [
+     130.2255,
+     33.2629
+    ],
+    [
+     130.0307,
+     33.485
+    ],
+    [
+     130.0809,
+     33.7571
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "y"
+  }
+ ],
+ "steps": [
+  {
+   "id": "mumun",
+   "title": "Rice farmers in southern Korea",
+   "time": "about 1000 BC",
+   "narrative": "Before the first paddy reached Japan, wet-rice farming had taken hold on the southern Korean coast during the Mumun pottery period. Fishing communities there and on the northern Kyushu shore had traded fishhooks and obsidian since Jomon times. Some scholars hold that the farmers who later crossed spoke a Japonic language already present on the peninsula. The story starts here, with a group on the Korean side of the strait.",
+   "positions": {
+    "farmers": {
+     "at": [
+      129.04,
+      35.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmers",
+     "type": "migrate",
+     "path": [
+      [
+       129.04,
+       35.15
+      ],
+      [
+       129.04,
+       35.15
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": -1000
+   },
+   "camera": {
+    "center": [
+     130.5,
+     34.3
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Mumun pottery period",
+     "wikidata": "Q721164",
+     "role": "farming background"
+    },
+    {
+     "name": "Jomon period",
+     "wikidata": "Q52824",
+     "role": "hunter-gatherers of the islands"
+    }
+   ],
+   "features": {
+    "busan": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "crossing",
+   "title": "Across the strait to Kyushu",
+   "time": "800-300 BC",
+   "narrative": "Radiocarbon dates on pottery residues, still hotly disputed, would put the first rice in northern Kyushu as early as 1000-800 BC. Linguists who favour a Japonic migration place the crossing between 700 and 300 BC. The old view puts the start at the Itazuke and Nabata sites on the north coast, where Japan lies closest to Korea. Contact was not new, but now it brought farmers, rice and millet, stone harvesting knives like those of the peninsula, and ditched villages.",
+   "positions": {
+    "farmers": {
+     "at": [
+      130.45,
+      33.57
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmers",
+     "type": "migrate",
+     "path": [
+      [
+       129.04,
+       35.15
+      ],
+      [
+       129.7,
+       34.4
+      ],
+      [
+       130.45,
+       33.57
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -800,
+    "end": {
+     "year": -300
+    }
+   },
+   "camera": {
+    "center": [
+     130.3,
+     34.3
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Mumun pottery period",
+     "wikidata": "Q721164",
+     "role": "source of the farming package"
+    },
+    {
+     "name": "Jomon period",
+     "wikidata": "Q52824",
+     "role": "host population"
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       129.04,
+       35.15
+      ],
+      [
+       129.2613,
+       34.9004
+      ],
+      [
+       129.4813,
+       34.6504
+      ],
+      [
+       129.7,
+       34.4
+      ],
+      [
+       129.9516,
+       34.1238
+      ],
+      [
+       130.2016,
+       33.8472
+      ],
+      [
+       130.45,
+       33.57
+      ]
+     ]
+    },
+    "kyushu-north": {
+     "active": true,
+     "area": [
+      [
+       130.6464,
+       33.2755
+      ],
+      [
+       130.5692,
+       33.162
+      ],
+      [
+       130.4299,
+       33.1035
+      ],
+      [
+       130.2752,
+       33.1194
+      ],
+      [
+       130.157,
+       33.2045
+      ],
+      [
+       130.1213,
+       33.374
+      ],
+      [
+       130.2031,
+       33.661
+      ],
+      [
+       130.3054,
+       33.7599
+      ],
+      [
+       130.5094,
+       33.7893
+      ],
+      [
+       130.6784,
+       33.69
+      ],
+      [
+       130.7197,
+       33.5641
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kyushu",
+   "title": "The conventional start, 300 BC",
+   "time": "about 300 BC",
+   "narrative": "The period named Yayoi is usually dated from about 300 BC, and its earliest sites lie in northern Kyushu, though that is still debated. This was a time of mixing between incomers and the local Jomon population. Yayoi pots were plain and coiled, as Jomon pots had been, and people still lived in pit dwellings. Researchers who compared Yayoi remains in Fukuoka and Yamaguchi with finds from Jiangsu in China also saw likenesses, so a second source is argued.",
+   "positions": {
+    "farmers": {
+     "at": [
+      130.384,
+      33.325
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmers",
+     "type": "migrate",
+     "path": [
+      [
+       130.45,
+       33.57
+      ],
+      [
+       130.384,
+       33.325
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -300
+   },
+   "camera": {
+    "center": [
+     131.0,
+     34.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Yoshinogari site",
+     "wikidata": "Q1049645",
+     "role": "moated settlement"
+    },
+    {
+     "name": "Jomon period",
+     "wikidata": "Q52824",
+     "role": "mixed with the newcomers"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       129.04,
+       35.15
+      ],
+      [
+       129.2613,
+       34.9004
+      ],
+      [
+       129.4813,
+       34.6504
+      ],
+      [
+       129.7,
+       34.4
+      ],
+      [
+       129.9516,
+       34.1238
+      ],
+      [
+       130.2016,
+       33.8472
+      ],
+      [
+       130.45,
+       33.57
+      ],
+      [
+       130.384,
+       33.325
+      ]
+     ]
+    },
+    "kyushu-north": {
+     "area": [
+      [
+       130.6447,
+       32.9842
+      ],
+      [
+       130.3745,
+       32.9204
+      ],
+      [
+       130.0353,
+       33.0447
+      ],
+      [
+       129.9073,
+       33.2544
+      ],
+      [
+       129.9757,
+       33.658
+      ],
+      [
+       130.1302,
+       33.875
+      ],
+      [
+       130.309,
+       33.9573
+      ],
+      [
+       131.0449,
+       33.9864
+      ],
+      [
+       131.3247,
+       33.7973
+      ],
+      [
+       131.3706,
+       33.5003
+      ],
+      [
+       131.232,
+       33.305
+      ]
+     ]
+    },
+    "yoshinogari": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "west-honshu",
+   "title": "Into western Honshu",
+   "time": "300-200 BC",
+   "narrative": "The sources say only that Yayoi culture quickly spread to the main island of Honshu, mixing with the native Jomon way of life. The western tip of Honshu faces Kyushu across a narrow strait, so the farmers are shown following the Inland Sea coast through Yamaguchi toward Hiroshima and Okayama. Where and when each valley took up paddies is a matter of excavation, and the pace drawn here is a simplified reading, not a dated sequence.",
+   "positions": {
+    "farmers": {
+     "at": [
+      132.46,
+      34.39
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmers",
+     "type": "migrate",
+     "path": [
+      [
+       130.384,
+       33.325
+      ],
+      [
+       130.9,
+       33.9
+      ],
+      [
+       131.47,
+       34.18
+      ],
+      [
+       132.46,
+       34.39
+      ],
+      [
+       132.46,
+       34.39
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -300,
+    "end": {
+     "year": -200
+    }
+   },
+   "camera": {
+    "center": [
+     132.0,
+     34.2
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Jomon period",
+     "wikidata": "Q52824",
+     "role": "mixed with the newcomers"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       129.04,
+       35.15
+      ],
+      [
+       129.2613,
+       34.9004
+      ],
+      [
+       129.4813,
+       34.6504
+      ],
+      [
+       129.7,
+       34.4
+      ],
+      [
+       129.9516,
+       34.1238
+      ],
+      [
+       130.2016,
+       33.8472
+      ],
+      [
+       130.45,
+       33.57
+      ],
+      [
+       130.384,
+       33.325
+      ],
+      [
+       130.6411,
+       33.6128
+      ],
+      [
+       130.9,
+       33.9
+      ],
+      [
+       131.1845,
+       34.0403
+      ],
+      [
+       131.47,
+       34.18
+      ],
+      [
+       131.7994,
+       34.2509
+      ],
+      [
+       132.1295,
+       34.3209
+      ],
+      [
+       132.46,
+       34.39
+      ],
+      [
+       132.8241,
+       34.4591
+      ],
+      [
+       133.1888,
+       34.5272
+      ],
+      [
+       133.5541,
+       34.5941
+      ],
+      [
+       133.92,
+       34.66
+      ]
+     ]
+    },
+    "spread1": {
+     "active": true,
+     "area": [
+      [
+       130.6416,
+       32.9826
+      ],
+      [
+       130.278,
+       32.9302
+      ],
+      [
+       129.9758,
+       33.1079
+      ],
+      [
+       129.911,
+       33.4127
+      ],
+      [
+       130.0021,
+       33.7273
+      ],
+      [
+       130.0973,
+       33.8487
+      ],
+      [
+       131.2618,
+       34.5464
+      ],
+      [
+       132.4387,
+       34.7943
+      ],
+      [
+       132.8024,
+       34.6802
+      ],
+      [
+       132.9503,
+       34.3844
+      ],
+      [
+       132.7918,
+       34.0925
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "shikoku",
+   "title": "Across the Inland Sea",
+   "time": "about 200 BC",
+   "narrative": "From the Inland Sea shore the new way of farming reached Shikoku and the coast toward Okayama. The Inland Sea region later shows stone arrowheads among grave goods, a sign of the conflict that came with settled, competing villages. The dating of arrival on each island is not given in the sources used here, so this step marks the rough order of the spread and nothing finer.",
+   "positions": {
+    "farmers": {
+     "at": [
+      133.92,
+      34.66
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmers",
+     "type": "migrate",
+     "path": [
+      [
+       132.46,
+       34.39
+      ],
+      [
+       133.0,
+       34.5
+      ],
+      [
+       133.92,
+       34.66
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -200
+   },
+   "camera": {
+    "center": [
+     133.2,
+     34.3
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Wa",
+     "wikidata": "Q1378053",
+     "role": "the later name for the islands' people"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       129.04,
+       35.15
+      ],
+      [
+       129.2613,
+       34.9004
+      ],
+      [
+       129.4813,
+       34.6504
+      ],
+      [
+       129.7,
+       34.4
+      ],
+      [
+       129.9516,
+       34.1238
+      ],
+      [
+       130.2016,
+       33.8472
+      ],
+      [
+       130.45,
+       33.57
+      ],
+      [
+       130.384,
+       33.325
+      ],
+      [
+       130.6411,
+       33.6128
+      ],
+      [
+       130.9,
+       33.9
+      ],
+      [
+       131.1845,
+       34.0403
+      ],
+      [
+       131.47,
+       34.18
+      ],
+      [
+       131.7994,
+       34.2509
+      ],
+      [
+       132.1295,
+       34.3209
+      ],
+      [
+       132.46,
+       34.39
+      ],
+      [
+       132.8241,
+       34.4591
+      ],
+      [
+       133.1888,
+       34.5272
+      ],
+      [
+       133.5541,
+       34.5941
+      ],
+      [
+       133.92,
+       34.66
+      ]
+     ]
+    },
+    "spread1": {
+     "area": [
+      [
+       133.7749,
+       33.2615
+      ],
+      [
+       130.251,
+       33.0567
+      ],
+      [
+       129.9392,
+       33.2394
+      ],
+      [
+       129.8247,
+       33.431
+      ],
+      [
+       129.8386,
+       33.7494
+      ],
+      [
+       130.0669,
+       34.0056
+      ],
+      [
+       131.1951,
+       34.6696
+      ],
+      [
+       133.9037,
+       35.1994
+      ],
+      [
+       134.2726,
+       35.1155
+      ],
+      [
+       134.5211,
+       34.8777
+      ],
+      [
+       134.5309,
+       34.4651
+      ],
+      [
+       134.0499,
+       33.4647
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kinki",
+   "title": "Toward the Nara basin",
+   "time": "200-100 BC",
+   "narrative": "Moving east, the farmers entered the Kinki lowlands around the Nara basin, the area where Makimuku and the great burial mounds of a later age would stand. As the population grew, society became stratified and complex, with permanent farming villages, weaving and specialist craftsmen who made bronze bells, mirrors and weapons. Settlements were ditched or set on hilltops.",
+   "positions": {
+    "farmers": {
+     "at": [
+      135.84,
+      34.546
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmers",
+     "type": "migrate",
+     "path": [
+      [
+       133.92,
+       34.66
+      ],
+      [
+       134.7,
+       34.6
+      ],
+      [
+       135.84,
+       34.546
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -200,
+    "end": {
+     "year": -100
+    }
+   },
+   "camera": {
+    "center": [
+     134.3,
+     34.6
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Makimuku ruins",
+     "wikidata": "Q11608507",
+     "role": "later centre"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       129.04,
+       35.15
+      ],
+      [
+       129.2613,
+       34.9004
+      ],
+      [
+       129.4813,
+       34.6504
+      ],
+      [
+       129.7,
+       34.4
+      ],
+      [
+       129.9516,
+       34.1238
+      ],
+      [
+       130.2016,
+       33.8472
+      ],
+      [
+       130.45,
+       33.57
+      ],
+      [
+       130.384,
+       33.325
+      ],
+      [
+       130.6411,
+       33.6128
+      ],
+      [
+       130.9,
+       33.9
+      ],
+      [
+       131.1845,
+       34.0403
+      ],
+      [
+       131.47,
+       34.18
+      ],
+      [
+       131.7994,
+       34.2509
+      ],
+      [
+       132.1295,
+       34.3209
+      ],
+      [
+       132.46,
+       34.39
+      ],
+      [
+       132.8241,
+       34.4591
+      ],
+      [
+       133.1888,
+       34.5272
+      ],
+      [
+       133.5541,
+       34.5941
+      ],
+      [
+       133.92,
+       34.66
+      ],
+      [
+       134.3101,
+       34.6306
+      ],
+      [
+       134.7,
+       34.6
+      ],
+      [
+       135.0802,
+       34.5832
+      ],
+      [
+       135.4602,
+       34.5652
+      ],
+      [
+       135.84,
+       34.546
+      ]
+     ]
+    },
+    "spread1": {
+     "area": [
+      [
+       130.5049,
+       33.0325
+      ],
+      [
+       130.1333,
+       33.0998
+      ],
+      [
+       129.9392,
+       33.2394
+      ],
+      [
+       129.8247,
+       33.431
+      ],
+      [
+       129.8387,
+       33.7494
+      ],
+      [
+       130.0669,
+       34.0055
+      ],
+      [
+       131.1951,
+       34.6696
+      ],
+      [
+       133.9613,
+       35.1985
+      ],
+      [
+       136.0179,
+       35.0653
+      ],
+      [
+       136.3333,
+       34.902
+      ],
+      [
+       136.4589,
+       34.7244
+      ],
+      [
+       136.4762,
+       34.419
+      ],
+      [
+       136.1916,
+       34.0914
+      ],
+      [
+       133.7522,
+       33.2531
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "east",
+   "title": "Tokai, Hokuriku and the Kanto",
+   "time": "100 BC - AD 100",
+   "narrative": "The route east is drawn through Ise Bay to the Tokyo region, whose Yayoi district gave the period its name when pottery was first found there in the nineteenth century. A branch is drawn to Hokuriku on the Sea of Japan. Large regional powers arose in western Japan, including Tokai and Hokuriku, in the second half of the late Yayoi, around the first century AD. The farming frontier now reached the Kanto plain.",
+   "positions": {
+    "farmers": {
+     "at": [
+      139.69,
+      35.69
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmers",
+     "type": "migrate",
+     "path": [
+      [
+       135.84,
+       34.546
+      ],
+      [
+       136.1,
+       35.0
+      ],
+      [
+       136.9,
+       35.18
+      ],
+      [
+       138.0,
+       35.2
+      ],
+      [
+       139.69,
+       35.69
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -100,
+    "end": {
+     "year": 100
+    }
+   },
+   "camera": {
+    "center": [
+     137.0,
+     35.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Tokyo",
+     "wikidata": "Q1490",
+     "role": "where Yayoi pottery was named"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       129.04,
+       35.15
+      ],
+      [
+       129.2613,
+       34.9004
+      ],
+      [
+       129.4813,
+       34.6504
+      ],
+      [
+       129.7,
+       34.4
+      ],
+      [
+       129.9516,
+       34.1238
+      ],
+      [
+       130.2016,
+       33.8472
+      ],
+      [
+       130.45,
+       33.57
+      ],
+      [
+       130.384,
+       33.325
+      ],
+      [
+       130.6411,
+       33.6128
+      ],
+      [
+       130.9,
+       33.9
+      ],
+      [
+       131.1845,
+       34.0403
+      ],
+      [
+       131.47,
+       34.18
+      ],
+      [
+       131.7994,
+       34.2509
+      ],
+      [
+       132.1295,
+       34.3209
+      ],
+      [
+       132.46,
+       34.39
+      ],
+      [
+       132.8241,
+       34.4591
+      ],
+      [
+       133.1888,
+       34.5272
+      ],
+      [
+       133.5541,
+       34.5941
+      ],
+      [
+       133.92,
+       34.66
+      ],
+      [
+       134.3101,
+       34.6306
+      ],
+      [
+       134.7,
+       34.6
+      ],
+      [
+       135.0802,
+       34.5832
+      ],
+      [
+       135.4602,
+       34.5652
+      ],
+      [
+       135.84,
+       34.546
+      ],
+      [
+       135.9696,
+       34.7731
+      ],
+      [
+       136.1,
+       35.0
+      ],
+      [
+       136.4996,
+       35.0907
+      ],
+      [
+       136.9,
+       35.18
+      ],
+      [
+       137.2666,
+       35.1878
+      ],
+      [
+       137.6333,
+       35.1944
+      ],
+      [
+       138.0,
+       35.2
+      ],
+      [
+       138.3364,
+       35.2999
+      ],
+      [
+       138.6735,
+       35.3988
+      ],
+      [
+       139.0115,
+       35.4968
+      ],
+      [
+       139.3504,
+       35.5939
+      ],
+      [
+       139.69,
+       35.69
+      ]
+     ]
+    },
+    "route-n": {
+     "active": true,
+     "line": [
+      [
+       135.84,
+       34.546
+      ],
+      [
+       135.8548,
+       34.8345
+      ],
+      [
+       135.8698,
+       35.123
+      ],
+      [
+       135.8848,
+       35.4115
+      ],
+      [
+       135.9,
+       35.7
+      ],
+      [
+       136.1482,
+       35.9872
+      ],
+      [
+       136.3982,
+       36.2739
+      ],
+      [
+       136.65,
+       36.56
+      ]
+     ]
+    },
+    "spread1": {
+     "area": [
+      [
+       130.5139,
+       32.9431
+      ],
+      [
+       130.0807,
+       33.0215
+      ],
+      [
+       129.7208,
+       33.4075
+      ],
+      [
+       129.7365,
+       33.7788
+      ],
+      [
+       130.0027,
+       34.0778
+      ],
+      [
+       131.077,
+       34.7196
+      ],
+      [
+       136.281,
+       37.1157
+      ],
+      [
+       136.8666,
+       37.1651
+      ],
+      [
+       137.3293,
+       36.8759
+      ],
+      [
+       137.6506,
+       35.0411
+      ],
+      [
+       137.453,
+       34.7433
+      ],
+      [
+       136.2909,
+       34.0386
+      ],
+      [
+       133.6703,
+       33.1367
+      ]
+     ]
+    },
+    "tokyo": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "iron",
+   "title": "Iron and war",
+   "time": "about AD 1-100",
+   "narrative": "By the first century AD Yayoi people used iron farm tools and weapons. Many excavated settlements were moated or on hilltops, and headless skeletons from Yoshinogari are read as signs of frequent fighting among small statelets. The islands were a patchwork of hundreds of communities rather than the unified land the Nihon Shoki later described. Yoshinogari, in Saga, is the best-known excavated example.",
+   "positions": {
+    "farmers": {
+     "at": [
+      130.384,
+      33.325
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmers",
+     "type": "migrate",
+     "path": [
+      [
+       139.69,
+       35.69
+      ],
+      [
+       135.0,
+       34.5
+      ],
+      [
+       132.0,
+       34.2
+      ],
+      [
+       130.384,
+       33.325
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1,
+    "end": {
+     "year": 100
+    }
+   },
+   "camera": {
+    "center": [
+     131.0,
+     34.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Yoshinogari site",
+     "wikidata": "Q1049645",
+     "role": "moated settlement"
+    }
+   ],
+   "features": {
+    "yoshinogari": {
+     "state": "held"
+    },
+    "kyushu-north": {
+     "area": [
+      [
+       130.6447,
+       32.9842
+      ],
+      [
+       130.3745,
+       32.9204
+      ],
+      [
+       130.0353,
+       33.0447
+      ],
+      [
+       129.9073,
+       33.2544
+      ],
+      [
+       129.9757,
+       33.658
+      ],
+      [
+       130.1302,
+       33.875
+      ],
+      [
+       130.309,
+       33.9573
+      ],
+      [
+       131.0449,
+       33.9864
+      ],
+      [
+       131.3247,
+       33.7973
+      ],
+      [
+       131.3706,
+       33.5003
+      ],
+      [
+       131.232,
+       33.305
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "seal",
+   "title": "A golden seal for Na, AD 57",
+   "time": "AD 57",
+   "narrative": "In AD 57 the Na state of Wo, in northern Kyushu, received a golden seal from Emperor Guangwu of the Later Han, as the Book of the Later Han, compiled by Fan Ye in the fifth century, records. The seal itself turned up in northern Kyushu in the eighteenth century. These are the first written words about the people of the islands, and they come from a Chinese court.",
+   "date": {
+    "year": 57
+   },
+   "camera": {
+    "center": [
+     130.8,
+     34.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Nakoku",
+     "wikidata": "Q600473",
+     "role": "received the seal"
+    },
+    {
+     "name": "Han dynasty",
+     "wikidata": "Q7209",
+     "role": "sent the seal",
+     "show": true
+    },
+    {
+     "name": "Emperor Guangwu of Han",
+     "wikidata": "Q7268",
+     "role": "emperor"
+    }
+   ],
+   "features": {
+    "na": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "war",
+   "title": "A civil war in Wa",
+   "time": "about 146-189",
+   "narrative": "Chinese sources describe a long civil war among the communities of Wa before the end of the second century. It is dated to about 146-189, with 200 given in one reckoning. Himiko, the story goes, was set on the throne as a spiritual leader to end it. The war's centre and extent are not placed by the sources, so no front is drawn.",
+   "date": {
+    "year": 146,
+    "end": {
+     "year": 189
+    }
+   },
+   "camera": {
+    "center": [
+     133.0,
+     34.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Civil War of Wa",
+     "wikidata": "Q5124705",
+     "role": "the conflict"
+    },
+    {
+     "name": "Wa",
+     "wikidata": "Q1378053",
+     "role": "the warring communities",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "himiko",
+   "title": "Himiko and Yamatai",
+   "time": "about AD 240-250",
+   "narrative": "The Wei zhi, part of the Records of the Three Kingdoms by Chen Shou, first names Queen Himiko of Yamatai. Her younger brother ran affairs of state and dealt with the Wei court. When Wei envoys asked about their origins, the people of Wa claimed descent from Taibo of Wu, in the Yangtze delta. Yamatai's place is still argued: Yoshinogari in Saga and Makimuku in Nara are the two candidates, and recent work at Makimuku favours the Nara basin.",
+   "date": {
+    "year": 240,
+    "end": {
+     "year": 250
+    }
+   },
+   "camera": {
+    "center": [
+     133.0,
+     34.3
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Himiko",
+     "wikidata": "Q234451",
+     "role": "queen of Wa"
+    },
+    {
+     "name": "Cao Wei",
+     "wikidata": "Q320930",
+     "role": "sent envoys",
+     "show": true
+    },
+    {
+     "name": "Makimuku ruins",
+     "wikidata": "Q11608507",
+     "role": "candidate for Yamatai"
+    },
+    {
+     "name": "Yoshinogari site",
+     "wikidata": "Q1049645",
+     "role": "other candidate"
+    }
+   ],
+   "features": {
+    "makimuku": {
+     "active": true,
+     "state": "contested"
+    },
+    "yoshinogari": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "kofun",
+   "title": "Toward the Kofun period",
+   "time": "about AD 250-300",
+   "narrative": "Around the middle of the third century the Yayoi period gives way to the Kofun, the age of keyhole-shaped burial mounds, though scholars still dispute exactly where one ends. Hashihaka Kofun at Makimuku is by some taken as Himiko's tomb, and its tie to the later Yamato polity is also debated. By now rice farming, bronze and iron, and Japonic speech were spread across the islands from Kyushu to the Kanto.",
+   "positions": {
+    "farmers": {
+     "at": [
+      135.84,
+      34.546
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmers",
+     "type": "migrate",
+     "path": [
+      [
+       130.384,
+       33.325
+      ],
+      [
+       132.0,
+       34.2
+      ],
+      [
+       134.0,
+       34.6
+      ],
+      [
+       135.84,
+       34.546
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 250,
+    "end": {
+     "year": 300
+    }
+   },
+   "camera": {
+    "center": [
+     135.0,
+     34.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Wakoku",
+     "wikidata": "Q10888424",
+     "role": "the Wa polity",
+     "show": true
+    },
+    {
+     "name": "Hashihaka Kofun",
+     "wikidata": "Q11603420",
+     "role": "possible tomb"
+    }
+   ]
+  }
+ ]
+}

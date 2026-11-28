@@ -1,0 +1,13 @@
+---
+wikidata: Q862312
+name: Oregon Trail
+---
+The Oregon Trail was a wagon road of about 2,170 miles that joined the Missouri River to the valleys of Oregon Territory in the Pacific Northwest. Its eastern half crossed what are now Kansas, Nebraska and Wyoming, and its western half Idaho and Oregon. From the Missouri towns, above all Independence, the routes met on the lower Platte near Fort Kearny, climbed the Platte and Sweetwater valleys past Fort Laramie and Independence Rock, crossed the Continental Divide at South Pass, and followed the Bear and Snake rivers by Fort Hall and Fort Boise before the hard country of the Blue Mountains and the Columbia.
+
+The road was laid out by fur traders and trappers from about 1811 to 1840, when it served only people on foot or horseback. The first emigrant wagons followed. In 1840 Robert Newell and Joseph Meek drove three wagons from Fort Hall to Fort Walla Walla, the first to reach the Columbia overland. A California-bound party in 1841 sent half its members on to the Willamette Valley, and Elijah White led a second organized train of more than 100 people in 1842.
+
+The Great Migration of 1843 brought between 700 and 1,000 emigrants under guides such as John Gantt, and Marcus Whitman helped lead the wagons on past Fort Hall, where Hudson's Bay Company agents had urged them to turn to pack animals. They cut a road through the Blue Mountains and floated their dismantled wagons down the Columbia from The Dalles. In 1846 the Barlow Road around Mount Hood gave a complete wagon road from the Missouri to the Willamette Valley. Traffic was thickest from 1846 to 1869, swelled by the Mormon vanguard of 1847, by the gold rush of 1849, which drew almost 200,000 people to California by 1860, and by people fleeing the Civil War. Cutoffs, ferries and bridges shortened the trip and spread the crowds.
+
+The journey was dangerous. Disease was the chief killer, and cholera took up to 3 percent of travellers in the epidemic years of 1849 to 1855. Drowning, accidents and, after the army withdrew in 1860, conflict with Native Americans also took lives. No reliable death count exists, because many graves were hidden or trampled and army records from Fort Laramie are lost.
+
+The transcontinental railroad, finished in 1869, cut the trip to a week and ended the trail's main era. About 400,000 settlers, miners, farmers and others used it and its offshoots, though some wagons rolled on into the 1890s. Highways such as US 26 and Interstates 80 and 84 now parallel it, and the National Park Service and the states keep its ruts, forts and emigrant registers.

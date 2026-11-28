@@ -1,0 +1,3003 @@
+{
+ "schema": 3,
+ "slug": "great-trek",
+ "kind": "migration",
+ "entity": {
+  "name": "Great Trek",
+  "wikidata": "Q338949"
+ },
+ "title": "The Great Trek, 1835–1843",
+ "date_label": "1835–1843",
+ "year": 1835,
+ "period": {
+  "start": {
+   "year": 1835,
+   "month": 2
+  },
+  "end": {
+   "year": 1843,
+   "month": 5
+  }
+ },
+ "camera": {
+  "center": [
+   28.0,
+   -29.5
+  ],
+  "zoom": 4.8
+ },
+ "intro": "From the 1830s thousands of Dutch-speaking Boers left the Cape Colony in wagon trains and went north and east into the South African interior, calling themselves voortrekkers. Their quarrel with Britain ran over slavery abolished in 1834, English made the language of the courts, taxes and a frontier policy they thought weak. About 12,000 took part, roughly a fifth of the colony's Dutch-speaking whites. The map follows the first wave: the 1834–35 scouting party to Natal, the separate treks to the highveld and the north, the fights with the Ndebele and the Zulu, the Natalia Republic and its annexation by Britain in 1843. It is a story of founding for the Boers and of dispossession and war for the Ndebele and the Zulu kingdom.",
+ "outcome": "The trek led to the Boer republics of the Transvaal and the Orange Free State and pushed the Ndebele north, while Natal passed to Britain in 1843 and the Zulu kingdom began its decline.",
+ "uncertainty": "Every wagon route is conjectural: the article names only a few waypoints (Grahamstown, Ixopo, the Vaal crossing, Port Natal). The Soutpansberg, the Drakensberg crossing, Mosega, the Ithaleni site and the starting points of Potgieter's and Pretorius's columns are placed approximately. The regions for the highveld colonies and Natalia are hulls, not borders. The Vegkop date is 20 October 1836 in the article text but 16 October in Wikidata; the 1838 Weenen and Ithaleni events carry year-level dates only. Retief's death date, 6 February 1838, comes from Wikidata. Accounts of Dingane's intentions differ.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Trekker route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Trekker-held area (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Ndebele flight",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Great Trek — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Trek",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Blood River — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Blood_River",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Vegkop — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Vegkop",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "boer",
+   "name": "Voortrekkers",
+   "color": "#b45309",
+   "polity": {
+    "name": "Boer",
+    "wikidata": "Q188201"
+   }
+  },
+  {
+   "id": "zulu",
+   "name": "Zulu Kingdom",
+   "color": "#16a34a",
+   "polity": {
+    "name": "Zulu Kingdom",
+    "wikidata": "Q729768"
+   }
+  },
+  {
+   "id": "ndebele",
+   "name": "Ndebele",
+   "color": "#1d4ed8"
+  },
+  {
+   "id": "brit",
+   "name": "British Empire",
+   "color": "#dc2626",
+   "polity": {
+    "name": "British Empire",
+    "wikidata": "Q8680"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "kommissie",
+   "side": "boer",
+   "kind": "group",
+   "label": "Kommissietrek"
+  },
+  {
+   "id": "tregardt",
+   "side": "boer",
+   "kind": "group",
+   "label": "Tregardt's party"
+  },
+  {
+   "id": "potgieter",
+   "side": "boer",
+   "kind": "group",
+   "label": "Potgieter's party"
+  },
+  {
+   "id": "maritz",
+   "side": "boer",
+   "kind": "group",
+   "label": "Maritz's party"
+  },
+  {
+   "id": "retief",
+   "side": "boer",
+   "kind": "group",
+   "label": "Retief's delegation"
+  },
+  {
+   "id": "commando",
+   "side": "boer",
+   "kind": "army",
+   "label": "Flight Commando"
+  },
+  {
+   "id": "pretorius",
+   "side": "boer",
+   "kind": "army",
+   "label": "Pretorius's commando"
+  },
+  {
+   "id": "ndebele",
+   "side": "ndebele",
+   "kind": "group",
+   "label": "Mzilikazi's Ndebele"
+  },
+  {
+   "id": "impi",
+   "side": "zulu",
+   "kind": "army",
+   "label": "Zulu army"
+  }
+ ],
+ "features": [
+  {
+   "id": "grahamstown",
+   "kind": "city",
+   "label": "Grahamstown",
+   "at": [
+    26.533,
+    -33.3
+   ],
+   "active": false,
+   "entity": {
+    "name": "Makhanda",
+    "wikidata": "Q951161"
+   }
+  },
+  {
+   "id": "durban",
+   "kind": "port",
+   "label": "Port Natal (Durban)",
+   "at": [
+    31.025,
+    -29.858
+   ],
+   "active": false,
+   "entity": {
+    "name": "Durban",
+    "wikidata": "Q5468"
+   }
+  },
+  {
+   "id": "maputo",
+   "kind": "port",
+   "label": "Delagoa Bay",
+   "at": [
+    32.573,
+    -25.969
+   ],
+   "active": false,
+   "entity": {
+    "name": "Maputo",
+    "wikidata": "Q3889"
+   }
+  },
+  {
+   "id": "thaba",
+   "kind": "city",
+   "label": "Thaba 'Nchu",
+   "at": [
+    26.833,
+    -29.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Thaba 'Nchu",
+    "wikidata": "Q1256430"
+   }
+  },
+  {
+   "id": "winburg",
+   "kind": "city",
+   "label": "Winburg",
+   "at": [
+    27.017,
+    -28.533
+   ],
+   "active": false,
+   "entity": {
+    "name": "Winburg",
+    "wikidata": "Q238991"
+   }
+  },
+  {
+   "id": "umg",
+   "kind": "city",
+   "label": "uMgungundlovu",
+   "at": [
+    31.268,
+    -28.436
+   ],
+   "active": false,
+   "side": "zulu",
+   "entity": {
+    "name": "uMgungundlovu",
+    "wikidata": "Q2467337"
+   }
+  },
+  {
+   "id": "pmb",
+   "kind": "city",
+   "label": "Pietermaritzburg",
+   "at": [
+    30.38,
+    -29.601
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pietermaritzburg",
+    "wikidata": "Q185591"
+   }
+  },
+  {
+   "id": "weenen",
+   "kind": "city",
+   "label": "Weenen",
+   "at": [
+    30.0725,
+    -28.854
+   ],
+   "active": false,
+   "entity": {
+    "name": "Weenen",
+    "wikidata": "Q2096873"
+   }
+  },
+  {
+   "id": "mosega",
+   "kind": "city",
+   "label": "Mosega (approx.)",
+   "at": [
+    26.1,
+    -25.85
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "vegkop",
+   "kind": "site",
+   "label": "Battle of Vegkop, 1836",
+   "at": [
+    27.914,
+    -27.478
+   ],
+   "entity": {
+    "name": "Battle of Vegkop",
+    "wikidata": "Q2890303"
+   },
+   "active": false
+  },
+  {
+   "id": "blood",
+   "kind": "site",
+   "label": "Battle of Blood River, 1838",
+   "at": [
+    30.542,
+    -28.105
+   ],
+   "entity": {
+    "name": "Battle of Blood River",
+    "wikidata": "Q1392699"
+   },
+   "active": false
+  },
+  {
+   "id": "kom-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Kommissietrek, 1834–35",
+   "line": [
+    [
+     26.533,
+     -33.3
+    ],
+    [
+     26.802,
+     -33.0509
+    ],
+    [
+     27.0695,
+     -32.8011
+    ],
+    [
+     27.3355,
+     -32.5508
+    ],
+    [
+     27.6,
+     -32.3
+    ],
+    [
+     27.8225,
+     -32.0408
+    ],
+    [
+     28.0437,
+     -31.7811
+    ],
+    [
+     28.2637,
+     -31.5211
+    ],
+    [
+     28.4824,
+     -31.2607
+    ],
+    [
+     28.7,
+     -31.0
+    ],
+    [
+     29.0015,
+     -30.7674
+    ],
+    [
+     29.3014,
+     -30.534
+    ],
+    [
+     29.6,
+     -30.3
+    ],
+    [
+     29.9574,
+     -30.1909
+    ],
+    [
+     30.3141,
+     -30.0809
+    ],
+    [
+     30.6699,
+     -29.9699
+    ],
+    [
+     31.025,
+     -29.858
+    ],
+    [
+     30.6699,
+     -29.9699
+    ],
+    [
+     30.3141,
+     -30.0809
+    ],
+    [
+     29.9574,
+     -30.1909
+    ],
+    [
+     29.6,
+     -30.3
+    ],
+    [
+     29.3014,
+     -30.534
+    ],
+    [
+     29.0015,
+     -30.7674
+    ],
+    [
+     28.7,
+     -31.0
+    ],
+    [
+     28.4824,
+     -31.2607
+    ],
+    [
+     28.2637,
+     -31.5211
+    ],
+    [
+     28.0437,
+     -31.7811
+    ],
+    [
+     27.8225,
+     -32.0408
+    ],
+    [
+     27.6,
+     -32.3
+    ],
+    [
+     27.3355,
+     -32.5508
+    ],
+    [
+     27.0695,
+     -32.8011
+    ],
+    [
+     26.802,
+     -33.0509
+    ],
+    [
+     26.533,
+     -33.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "boer"
+  },
+  {
+   "id": "treg-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Tregardt's and van Rensburg's trek",
+   "line": [
+    [
+     24.541,
+     -32.252
+    ],
+    [
+     24.6745,
+     -31.9619
+    ],
+    [
+     24.8071,
+     -31.6716
+    ],
+    [
+     24.9389,
+     -31.3812
+    ],
+    [
+     25.0698,
+     -31.0907
+    ],
+    [
+     25.2,
+     -30.8
+    ],
+    [
+     25.4021,
+     -30.5406
+    ],
+    [
+     25.6032,
+     -30.2809
+    ],
+    [
+     25.8032,
+     -30.0209
+    ],
+    [
+     26.0021,
+     -29.7606
+    ],
+    [
+     26.2,
+     -29.5
+    ],
+    [
+     26.3743,
+     -29.2149
+    ],
+    [
+     26.5475,
+     -28.9297
+    ],
+    [
+     26.7199,
+     -28.6442
+    ],
+    [
+     26.8913,
+     -28.3584
+    ],
+    [
+     27.0617,
+     -28.0725
+    ],
+    [
+     27.2313,
+     -27.7864
+    ],
+    [
+     27.4,
+     -27.5
+    ],
+    [
+     27.5004,
+     -27.2667
+    ],
+    [
+     27.6004,
+     -27.0334
+    ],
+    [
+     27.7,
+     -26.8
+    ],
+    [
+     27.8688,
+     -26.5005
+    ],
+    [
+     28.0367,
+     -26.2008
+    ],
+    [
+     28.2038,
+     -25.9009
+    ],
+    [
+     28.37,
+     -25.6008
+    ],
+    [
+     28.5354,
+     -25.3005
+    ],
+    [
+     28.7,
+     -25.0
+    ],
+    [
+     28.8687,
+     -24.6838
+    ],
+    [
+     29.0366,
+     -24.3674
+    ],
+    [
+     29.2037,
+     -24.0508
+    ],
+    [
+     29.3699,
+     -23.7341
+    ],
+    [
+     29.5354,
+     -23.4171
+    ],
+    [
+     29.7,
+     -23.1
+    ],
+    [
+     29.9548,
+     -23.3013
+    ],
+    [
+     30.2103,
+     -23.5021
+    ],
+    [
+     30.4667,
+     -23.7026
+    ],
+    [
+     30.7238,
+     -23.9026
+    ],
+    [
+     30.9817,
+     -24.1021
+    ],
+    [
+     31.2405,
+     -24.3013
+    ],
+    [
+     31.5,
+     -24.5
+    ],
+    [
+     31.7125,
+     -24.7944
+    ],
+    [
+     31.9261,
+     -25.0885
+    ],
+    [
+     32.1407,
+     -25.3823
+    ],
+    [
+     32.3563,
+     -25.6758
+    ],
+    [
+     32.573,
+     -25.969
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "boer"
+  },
+  {
+   "id": "pot-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Potgieter's trek",
+   "line": [
+    [
+     26.0,
+     -32.0
+    ],
+    [
+     25.8737,
+     -31.6752
+    ],
+    [
+     25.7483,
+     -31.3502
+    ],
+    [
+     25.6237,
+     -31.0252
+    ],
+    [
+     25.5,
+     -30.7
+    ],
+    [
+     25.7023,
+     -30.4206
+    ],
+    [
+     25.9034,
+     -30.1409
+    ],
+    [
+     26.1034,
+     -29.8609
+    ],
+    [
+     26.3022,
+     -29.5806
+    ],
+    [
+     26.5,
+     -29.3
+    ],
+    [
+     26.705,
+     -29.0406
+    ],
+    [
+     26.909,
+     -28.7809
+    ],
+    [
+     27.112,
+     -28.5209
+    ],
+    [
+     27.3139,
+     -28.2606
+    ],
+    [
+     27.5149,
+     -28.0
+    ],
+    [
+     27.7149,
+     -27.7392
+    ],
+    [
+     27.914,
+     -27.478
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "boer"
+  },
+  {
+   "id": "mar-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Maritz's trek",
+   "line": [
+    [
+     24.541,
+     -32.252
+    ],
+    [
+     24.6947,
+     -31.962
+    ],
+    [
+     24.8474,
+     -31.6717
+    ],
+    [
+     24.9992,
+     -31.3813
+    ],
+    [
+     25.1501,
+     -31.0908
+    ],
+    [
+     25.3,
+     -30.8
+    ],
+    [
+     25.559,
+     -30.5346
+    ],
+    [
+     25.8165,
+     -30.2687
+    ],
+    [
+     26.0727,
+     -30.0022
+    ],
+    [
+     26.3275,
+     -29.7353
+    ],
+    [
+     26.5809,
+     -29.4679
+    ],
+    [
+     26.833,
+     -29.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "boer"
+  },
+  {
+   "id": "nd-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Ndebele flight north",
+   "line": [
+    [
+     26.1,
+     -25.85
+    ],
+    [
+     26.3029,
+     -25.558
+    ],
+    [
+     26.5048,
+     -25.2656
+    ],
+    [
+     26.7057,
+     -24.973
+    ],
+    [
+     26.9057,
+     -24.6802
+    ],
+    [
+     27.1047,
+     -24.387
+    ],
+    [
+     27.3028,
+     -24.0936
+    ],
+    [
+     27.5,
+     -23.8
+    ],
+    [
+     27.6124,
+     -23.4703
+    ],
+    [
+     27.7242,
+     -23.1406
+    ],
+    [
+     27.8355,
+     -22.8108
+    ],
+    [
+     27.9462,
+     -22.4809
+    ],
+    [
+     28.0564,
+     -22.1509
+    ],
+    [
+     28.1661,
+     -21.8209
+    ],
+    [
+     28.2753,
+     -21.4908
+    ],
+    [
+     28.384,
+     -21.1606
+    ],
+    [
+     28.4923,
+     -20.8303
+    ],
+    [
+     28.6,
+     -20.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ndebele"
+  },
+  {
+   "id": "retief-route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Retief to uMgungundlovu",
+   "line": [
+    [
+     27.017,
+     -28.533
+    ],
+    [
+     27.3374,
+     -28.5759
+    ],
+    [
+     27.658,
+     -28.618
+    ],
+    [
+     27.9789,
+     -28.6594
+    ],
+    [
+     28.3,
+     -28.7
+    ],
+    [
+     28.5996,
+     -28.7673
+    ],
+    [
+     28.8996,
+     -28.834
+    ],
+    [
+     29.2,
+     -28.9
+    ],
+    [
+     29.4909,
+     -28.8853
+    ],
+    [
+     29.7818,
+     -28.87
+    ],
+    [
+     30.0725,
+     -28.854
+    ],
+    [
+     30.3155,
+     -28.7364
+    ],
+    [
+     30.558,
+     -28.6184
+    ],
+    [
+     30.8,
+     -28.5
+    ],
+    [
+     31.0341,
+     -28.4682
+    ],
+    [
+     31.268,
+     -28.436
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "boer"
+  },
+  {
+   "id": "highveld",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Trekker colonies, 1837",
+   "area": [
+    [
+     28.494,
+     -27.6415
+    ],
+    [
+     27.2124,
+     -29.6265
+    ],
+    [
+     26.8651,
+     -29.7389
+    ],
+    [
+     26.6186,
+     -29.7063
+    ],
+    [
+     26.3257,
+     -29.5093
+    ],
+    [
+     25.4041,
+     -27.6095
+    ],
+    [
+     25.437,
+     -27.2967
+    ],
+    [
+     25.6599,
+     -27.053
+    ],
+    [
+     25.9968,
+     -26.9604
+    ],
+    [
+     27.9015,
+     -26.9385
+    ],
+    [
+     28.1271,
+     -26.9728
+    ],
+    [
+     28.4002,
+     -27.1546
+    ],
+    [
+     28.501,
+     -27.3379
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "boer"
+  },
+  {
+   "id": "natal-area",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Natalia (approx.)",
+   "area": [
+    [
+     31.102,
+     -30.1194
+    ],
+    [
+     29.7926,
+     -30.1533
+    ],
+    [
+     29.6491,
+     -30.0599
+    ],
+    [
+     29.5921,
+     -29.8611
+    ],
+    [
+     29.7818,
+     -28.7651
+    ],
+    [
+     29.8845,
+     -28.6404
+    ],
+    [
+     30.1071,
+     -28.5859
+    ],
+    [
+     30.3103,
+     -28.6827
+    ],
+    [
+     31.2635,
+     -29.685
+    ],
+    [
+     31.3342,
+     -29.8877
+    ],
+    [
+     31.26,
+     -30.035
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "boer"
+  }
+ ],
+ "steps": [
+  {
+   "id": "natal",
+   "title": "The commission reaches Port Natal",
+   "time": "February 1835",
+   "narrative": "The story opens at the bay later called Durban. A Kommissietrek of 40 men, one woman and a retinue of servants, with 14 wagons, had left Grahamstown in September 1834 under Petrus Lafras Uys to judge whether Natal could be a new homeland for Boers tired of British rule. They kept to the flat inland country, crossing swollen rivers in the rainy season, and reached Port Natal after some 650 kilometres, to be welcomed by the few British hunters and traders there. They camped in a laager and sent the guide Dick King to Dingane.",
+   "positions": {
+    "kommissie": {
+     "at": [
+      31.025,
+      -29.858
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kommissie",
+     "type": "migrate",
+     "path": [
+      [
+       26.533,
+       -33.3
+      ],
+      [
+       27.6,
+       -32.3
+      ],
+      [
+       28.7,
+       -31.0
+      ],
+      [
+       29.6,
+       -30.3
+      ],
+      [
+       31.025,
+       -29.858
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1835,
+    "month": 2
+   },
+   "camera": {
+    "center": [
+     28.0,
+     -31.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Cape Colony",
+     "wikidata": "Q370736",
+     "role": "colony they wished to leave",
+     "show": true
+    },
+    {
+     "name": "Zulu Kingdom",
+     "wikidata": "Q729768",
+     "role": "power whose land lay beyond",
+     "show": true
+    },
+    {
+     "name": "Piet Uys",
+     "wikidata": "Q3903506",
+     "role": "Kommissietrek leader (the brief gives the name; the article names Petrus Lafras Uys)"
+    },
+    {
+     "name": "Durban",
+     "wikidata": "Q5468",
+     "role": "Port Natal"
+    }
+   ],
+   "features": {
+    "kom-route": {
+     "active": true,
+     "line": [
+      [
+       26.533,
+       -33.3
+      ],
+      [
+       26.802,
+       -33.0509
+      ],
+      [
+       27.0695,
+       -32.8011
+      ],
+      [
+       27.3355,
+       -32.5508
+      ],
+      [
+       27.6,
+       -32.3
+      ],
+      [
+       27.8225,
+       -32.0408
+      ],
+      [
+       28.0437,
+       -31.7811
+      ],
+      [
+       28.2637,
+       -31.5211
+      ],
+      [
+       28.4824,
+       -31.2607
+      ],
+      [
+       28.7,
+       -31.0
+      ],
+      [
+       29.0015,
+       -30.7674
+      ],
+      [
+       29.3014,
+       -30.534
+      ],
+      [
+       29.6,
+       -30.3
+      ],
+      [
+       29.9574,
+       -30.1909
+      ],
+      [
+       30.3141,
+       -30.0809
+      ],
+      [
+       30.6699,
+       -29.9699
+      ],
+      [
+       31.025,
+       -29.858
+      ]
+     ]
+    },
+    "durban": {
+     "active": true
+    },
+    "grahamstown": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "report",
+   "title": "Home with the Natalia report",
+   "time": "June–October 1835",
+   "narrative": "The commission left Port Natal in early June 1835 with a load of ivory, retraced its route, and reached Grahamstown in October. Jan Gerritze Bantjes, whose pen had recorded the journey, wrote up the report on Natalia, or Natal Land, from the notes and rough harbour maps made at the bay. Presented in meetings, it painted Natal as watered, fertile and almost empty. The article calls it the catalyst for the Great Trek: the first sparks of trek fever began to take hold, and the first parties set out within months.",
+   "positions": {
+    "kommissie": {
+     "at": [
+      26.533,
+      -33.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kommissie",
+     "type": "migrate",
+     "path": [
+      [
+       31.025,
+       -29.858
+      ],
+      [
+       29.6,
+       -30.3
+      ],
+      [
+       28.7,
+       -31.0
+      ],
+      [
+       27.6,
+       -32.3
+      ],
+      [
+       26.533,
+       -33.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1835,
+    "month": 6,
+    "end": {
+     "year": 1835,
+     "month": 10
+    }
+   },
+   "entities": [
+    {
+     "name": "Cape Colony",
+     "wikidata": "Q370736",
+     "show": true
+    }
+   ],
+   "features": {
+    "kom-route": {
+     "line": [
+      [
+       26.533,
+       -33.3
+      ],
+      [
+       26.802,
+       -33.0509
+      ],
+      [
+       27.0695,
+       -32.8011
+      ],
+      [
+       27.3355,
+       -32.5508
+      ],
+      [
+       27.6,
+       -32.3
+      ],
+      [
+       27.8225,
+       -32.0408
+      ],
+      [
+       28.0437,
+       -31.7811
+      ],
+      [
+       28.2637,
+       -31.5211
+      ],
+      [
+       28.4824,
+       -31.2607
+      ],
+      [
+       28.7,
+       -31.0
+      ],
+      [
+       29.0015,
+       -30.7674
+      ],
+      [
+       29.3014,
+       -30.534
+      ],
+      [
+       29.6,
+       -30.3
+      ],
+      [
+       29.9574,
+       -30.1909
+      ],
+      [
+       30.3141,
+       -30.0809
+      ],
+      [
+       30.6699,
+       -29.9699
+      ],
+      [
+       31.025,
+       -29.858
+      ],
+      [
+       30.6699,
+       -29.9699
+      ],
+      [
+       30.3141,
+       -30.0809
+      ],
+      [
+       29.9574,
+       -30.1909
+      ],
+      [
+       29.6,
+       -30.3
+      ],
+      [
+       29.3014,
+       -30.534
+      ],
+      [
+       29.0015,
+       -30.7674
+      ],
+      [
+       28.7,
+       -31.0
+      ],
+      [
+       28.4824,
+       -31.2607
+      ],
+      [
+       28.2637,
+       -31.5211
+      ],
+      [
+       28.0437,
+       -31.7811
+      ],
+      [
+       27.8225,
+       -32.0408
+      ],
+      [
+       27.6,
+       -32.3
+      ],
+      [
+       27.3355,
+       -32.5508
+      ],
+      [
+       27.0695,
+       -32.8011
+      ],
+      [
+       26.802,
+       -33.0509
+      ],
+      [
+       26.533,
+       -33.3
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "first-parties",
+   "title": "Tregardt and van Rensburg set out",
+   "time": "September 1835 – January 1836",
+   "narrative": "The first two parties of Voortrekkers left in September 1835, led by Louis Tregardt and Hans van Rensburg. They went north, away from the colony's frontier and the British administration, and crossed the Vaal river at Robert's Drift in January 1836. The Great Trek was never one column: some 6,000 people, roughly a tenth of the colony's white population, left in the first wave from 1835 to 1840, in separate parties with different leaders and no agreed destination beyond a wish to live beyond British rule.",
+   "positions": {
+    "kommissie": {
+     "state": "hidden"
+    },
+    "tregardt": {
+     "at": [
+      27.7,
+      -26.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tregardt",
+     "type": "migrate",
+     "path": [
+      [
+       24.541,
+       -32.252
+      ],
+      [
+       25.2,
+       -30.8
+      ],
+      [
+       26.2,
+       -29.5
+      ],
+      [
+       27.4,
+       -27.5
+      ],
+      [
+       27.7,
+       -26.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1835,
+    "month": 9,
+    "end": {
+     "year": 1836,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     28.0,
+     -29.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Boer",
+     "wikidata": "Q188201",
+     "role": "the trekkers",
+     "show": true
+    },
+    {
+     "name": "Cape Colony",
+     "wikidata": "Q370736",
+     "role": "colony they left",
+     "show": true
+    },
+    {
+     "name": "Louis Tregardt",
+     "wikidata": "Q3263213"
+    },
+    {
+     "name": "Lang Hans van Rensburg",
+     "wikidata": "Q19661184"
+    }
+   ],
+   "features": {
+    "treg-route": {
+     "active": true,
+     "line": [
+      [
+       24.541,
+       -32.252
+      ],
+      [
+       24.6745,
+       -31.9619
+      ],
+      [
+       24.8071,
+       -31.6716
+      ],
+      [
+       24.9389,
+       -31.3812
+      ],
+      [
+       25.0698,
+       -31.0907
+      ],
+      [
+       25.2,
+       -30.8
+      ],
+      [
+       25.4021,
+       -30.5406
+      ],
+      [
+       25.6032,
+       -30.2809
+      ],
+      [
+       25.8032,
+       -30.0209
+      ],
+      [
+       26.0021,
+       -29.7606
+      ],
+      [
+       26.2,
+       -29.5
+      ],
+      [
+       26.3743,
+       -29.2149
+      ],
+      [
+       26.5475,
+       -28.9297
+      ],
+      [
+       26.7199,
+       -28.6442
+      ],
+      [
+       26.8913,
+       -28.3584
+      ],
+      [
+       27.0617,
+       -28.0725
+      ],
+      [
+       27.2313,
+       -27.7864
+      ],
+      [
+       27.4,
+       -27.5
+      ],
+      [
+       27.5004,
+       -27.2667
+      ],
+      [
+       27.6004,
+       -27.0334
+      ],
+      [
+       27.7,
+       -26.8
+      ]
+     ]
+    },
+    "grahamstown": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "main-treks",
+   "title": "Potgieter and Maritz leave",
+   "time": "Late 1835 – September 1836",
+   "narrative": "A party under Hendrik Potgieter left the Tarka area in late 1835 or early 1836, and Gerrit Maritz began his trek from Graaff-Reinet in September 1836. Unlike the northern pioneers, these groups made for the high interior between the Orange and Vaal rivers. Nobody agreed where to settle, though all wanted a route to the sea. They moved slowly, in ox-drawn wagon trains that could be drawn up into a laager, and they were soon among the lands of Mzilikazi's Ndebele.",
+   "positions": {
+    "potgieter": {
+     "at": [
+      27.914,
+      -27.478
+     ]
+    },
+    "maritz": {
+     "at": [
+      26.833,
+      -29.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "potgieter",
+     "type": "migrate",
+     "path": [
+      [
+       26.0,
+       -32.0
+      ],
+      [
+       25.5,
+       -30.7
+      ],
+      [
+       26.5,
+       -29.3
+      ],
+      [
+       27.914,
+       -27.478
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "maritz",
+     "type": "migrate",
+     "path": [
+      [
+       24.541,
+       -32.252
+      ],
+      [
+       25.3,
+       -30.8
+      ],
+      [
+       26.833,
+       -29.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1836,
+    "month": 1,
+    "end": {
+     "year": 1836,
+     "month": 9
+    }
+   },
+   "entities": [
+    {
+     "name": "Boer",
+     "wikidata": "Q188201",
+     "show": true
+    },
+    {
+     "name": "Hendrik Potgieter",
+     "wikidata": "Q510522"
+    },
+    {
+     "name": "Gerrit Maritz",
+     "wikidata": "Q3642733"
+    },
+    {
+     "name": "Thaba 'Nchu",
+     "wikidata": "Q1256430"
+    }
+   ],
+   "features": {
+    "pot-route": {
+     "active": true,
+     "line": [
+      [
+       26.0,
+       -32.0
+      ],
+      [
+       25.8737,
+       -31.6752
+      ],
+      [
+       25.7483,
+       -31.3502
+      ],
+      [
+       25.6237,
+       -31.0252
+      ],
+      [
+       25.5,
+       -30.7
+      ],
+      [
+       25.7023,
+       -30.4206
+      ],
+      [
+       25.9034,
+       -30.1409
+      ],
+      [
+       26.1034,
+       -29.8609
+      ],
+      [
+       26.3022,
+       -29.5806
+      ],
+      [
+       26.5,
+       -29.3
+      ],
+      [
+       26.705,
+       -29.0406
+      ],
+      [
+       26.909,
+       -28.7809
+      ],
+      [
+       27.112,
+       -28.5209
+      ],
+      [
+       27.3139,
+       -28.2606
+      ],
+      [
+       27.5149,
+       -28.0
+      ],
+      [
+       27.7149,
+       -27.7392
+      ],
+      [
+       27.914,
+       -27.478
+      ]
+     ]
+    },
+    "mar-route": {
+     "active": true,
+     "line": [
+      [
+       24.541,
+       -32.252
+      ],
+      [
+       24.6947,
+       -31.962
+      ],
+      [
+       24.8474,
+       -31.6717
+      ],
+      [
+       24.9992,
+       -31.3813
+      ],
+      [
+       25.1501,
+       -31.0908
+      ],
+      [
+       25.3,
+       -30.8
+      ],
+      [
+       25.559,
+       -30.5346
+      ],
+      [
+       25.8165,
+       -30.2687
+      ],
+      [
+       26.0727,
+       -30.0022
+      ],
+      [
+       26.3275,
+       -29.7353
+      ],
+      [
+       26.5809,
+       -29.4679
+      ],
+      [
+       26.833,
+       -29.2
+      ]
+     ]
+    },
+    "thaba": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "split",
+   "title": "Split and disaster in the north",
+   "time": "April–July 1836",
+   "narrative": "In April 1836, about 110 kilometres short of the Soutpansberg, the two parties split after a quarrel between their leaders. In late July van Rensburg's whole party of 49 was killed at Inhambane by an impi of Manukosi, apart from two children saved by a Zulu warrior. Tregardt's people settled around the Soutpansberg and then went on to Delagoa Bay, where most of the party, Tregardt among them, died of fever. The northern road, much the longest, ended without a Boer settlement.",
+   "positions": {
+    "tregardt": {
+     "at": [
+      32.573,
+      -25.969
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tregardt",
+     "type": "migrate",
+     "path": [
+      [
+       27.7,
+       -26.8
+      ],
+      [
+       28.7,
+       -25.0
+      ],
+      [
+       29.7,
+       -23.1
+      ],
+      [
+       31.5,
+       -24.5
+      ],
+      [
+       32.573,
+       -25.969
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1836,
+    "month": 4,
+    "end": {
+     "year": 1836,
+     "month": 7
+    }
+   },
+   "entities": [
+    {
+     "name": "Boer",
+     "wikidata": "Q188201",
+     "show": true
+    },
+    {
+     "name": "Louis Tregardt",
+     "wikidata": "Q3263213"
+    },
+    {
+     "name": "Maputo",
+     "wikidata": "Q3889",
+     "role": "Delagoa Bay"
+    }
+   ],
+   "features": {
+    "treg-route": {
+     "line": [
+      [
+       24.541,
+       -32.252
+      ],
+      [
+       24.6745,
+       -31.9619
+      ],
+      [
+       24.8071,
+       -31.6716
+      ],
+      [
+       24.9389,
+       -31.3812
+      ],
+      [
+       25.0698,
+       -31.0907
+      ],
+      [
+       25.2,
+       -30.8
+      ],
+      [
+       25.4021,
+       -30.5406
+      ],
+      [
+       25.6032,
+       -30.2809
+      ],
+      [
+       25.8032,
+       -30.0209
+      ],
+      [
+       26.0021,
+       -29.7606
+      ],
+      [
+       26.2,
+       -29.5
+      ],
+      [
+       26.3743,
+       -29.2149
+      ],
+      [
+       26.5475,
+       -28.9297
+      ],
+      [
+       26.7199,
+       -28.6442
+      ],
+      [
+       26.8913,
+       -28.3584
+      ],
+      [
+       27.0617,
+       -28.0725
+      ],
+      [
+       27.2313,
+       -27.7864
+      ],
+      [
+       27.4,
+       -27.5
+      ],
+      [
+       27.5004,
+       -27.2667
+      ],
+      [
+       27.6004,
+       -27.0334
+      ],
+      [
+       27.7,
+       -26.8
+      ],
+      [
+       27.8688,
+       -26.5005
+      ],
+      [
+       28.0367,
+       -26.2008
+      ],
+      [
+       28.2038,
+       -25.9009
+      ],
+      [
+       28.37,
+       -25.6008
+      ],
+      [
+       28.5354,
+       -25.3005
+      ],
+      [
+       28.7,
+       -25.0
+      ],
+      [
+       28.8687,
+       -24.6838
+      ],
+      [
+       29.0366,
+       -24.3674
+      ],
+      [
+       29.2037,
+       -24.0508
+      ],
+      [
+       29.3699,
+       -23.7341
+      ],
+      [
+       29.5354,
+       -23.4171
+      ],
+      [
+       29.7,
+       -23.1
+      ],
+      [
+       29.9548,
+       -23.3013
+      ],
+      [
+       30.2103,
+       -23.5021
+      ],
+      [
+       30.4667,
+       -23.7026
+      ],
+      [
+       30.7238,
+       -23.9026
+      ],
+      [
+       30.9817,
+       -24.1021
+      ],
+      [
+       31.2405,
+       -24.3013
+      ],
+      [
+       31.5,
+       -24.5
+      ],
+      [
+       31.7125,
+       -24.7944
+      ],
+      [
+       31.9261,
+       -25.0885
+      ],
+      [
+       32.1407,
+       -25.3823
+      ],
+      [
+       32.3563,
+       -25.6758
+      ],
+      [
+       32.573,
+       -25.969
+      ]
+     ]
+    },
+    "maputo": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "vegkop",
+   "title": "Vegkop: the laager holds",
+   "time": "August–October 1836",
+   "narrative": "In August 1836 an Ndebele patrol killed six men, two women and six children of the Liebenberg family, part of Potgieter's party, probably to take cattle. On 20 October an army of 4,600 Ndebele attacked Potgieter's laager at Vegkop. Thirty-five armed trekkers beat it off, at a cost of two men and almost all their cattle. The wagon circle, with its guns, showed the trekkers' main defensive method for the rest of the migration.",
+   "positions": {
+    "tregardt": {
+     "state": "hidden"
+    },
+    "maritz": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1836,
+    "month": 8,
+    "end": {
+     "year": 1836,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     27.8,
+     -27.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Boer",
+     "wikidata": "Q188201",
+     "show": true
+    },
+    {
+     "name": "Battle of Vegkop",
+     "wikidata": "Q2890303",
+     "role": "the laager attacked"
+    },
+    {
+     "name": "Hendrik Potgieter",
+     "wikidata": "Q510522"
+    }
+   ],
+   "features": {
+    "vegkop": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "mosega",
+   "title": "Mosega and the Ndebele flight",
+   "time": "Late 1836 – 1837",
+   "narrative": "Potgieter, Uys and Maritz answered with two punitive commandos. The first sacked the Ndebele settlement at Mosega, killing 400 and taking 7,000 cattle. The second forced Mzilikazi and his followers to flee, ending up in what is now Zimbabwe. The Ndebele had themselves been uprooted by the Mfecane. By spring 1837 five or six large Voortrekker colonies stood between the Vaal and Orange rivers, with about 2,000 people. The trekkers held this ground by force rather than by treaty.",
+   "positions": {
+    "potgieter": {
+     "at": [
+      26.1,
+      -25.85
+     ]
+    },
+    "ndebele": {
+     "at": [
+      28.6,
+      -20.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "potgieter",
+     "type": "attack",
+     "path": [
+      [
+       27.914,
+       -27.478
+      ],
+      [
+       26.8,
+       -26.6
+      ],
+      [
+       26.1,
+       -25.85
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ndebele",
+     "type": "retreat",
+     "path": [
+      [
+       26.1,
+       -25.85
+      ],
+      [
+       27.5,
+       -23.8
+      ],
+      [
+       28.6,
+       -20.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1836,
+    "month": 11,
+    "end": {
+     "year": 1837,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     28.0,
+     -25.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Boer",
+     "wikidata": "Q188201",
+     "show": true
+    },
+    {
+     "name": "Hendrik Potgieter",
+     "wikidata": "Q510522"
+    },
+    {
+     "name": "Winburg",
+     "wikidata": "Q238991"
+    }
+   ],
+   "features": {
+    "nd-route": {
+     "active": true,
+     "line": [
+      [
+       26.1,
+       -25.85
+      ],
+      [
+       26.3029,
+       -25.558
+      ],
+      [
+       26.5048,
+       -25.2656
+      ],
+      [
+       26.7057,
+       -24.973
+      ],
+      [
+       26.9057,
+       -24.6802
+      ],
+      [
+       27.1047,
+       -24.387
+      ],
+      [
+       27.3028,
+       -24.0936
+      ],
+      [
+       27.5,
+       -23.8
+      ],
+      [
+       27.6124,
+       -23.4703
+      ],
+      [
+       27.7242,
+       -23.1406
+      ],
+      [
+       27.8355,
+       -22.8108
+      ],
+      [
+       27.9462,
+       -22.4809
+      ],
+      [
+       28.0564,
+       -22.1509
+      ],
+      [
+       28.1661,
+       -21.8209
+      ],
+      [
+       28.2753,
+       -21.4908
+      ],
+      [
+       28.384,
+       -21.1606
+      ],
+      [
+       28.4923,
+       -20.8303
+      ],
+      [
+       28.6,
+       -20.5
+      ]
+     ]
+    },
+    "winburg": {
+     "active": true
+    },
+    "highveld": {
+     "active": true
+    },
+    "mosega": {
+     "active": true,
+     "state": "captured",
+     "by": "boer"
+    }
+   }
+  },
+  {
+   "id": "retief-talks",
+   "title": "Retief seeks land from Dingane",
+   "time": "October 1837",
+   "narrative": "Piet Retief, a leader of the Boers gathered on the highveld, went to Dingane in October 1837 to negotiate a treaty for land in what is now KwaZulu-Natal. The king was suspicious, because of earlier Voortrekker arrivals over the Drakensberg, and demanded that the Boers first return cattle stolen by a rival chief, Sekonyela. They did. Retief's written land request, and the Boers' demand for a signed contract guaranteeing private property, clashed with Zulu custom, in which a chief could only lend communal land for a time.",
+   "positions": {
+    "ndebele": {
+     "state": "hidden"
+    },
+    "potgieter": {
+     "state": "hidden"
+    },
+    "retief": {
+     "at": [
+      31.268,
+      -28.436
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "retief",
+     "type": "migrate",
+     "path": [
+      [
+       27.017,
+       -28.533
+      ],
+      [
+       28.3,
+       -28.7
+      ],
+      [
+       29.2,
+       -28.9
+      ],
+      [
+       30.0725,
+       -28.854
+      ],
+      [
+       30.8,
+       -28.5
+      ],
+      [
+       31.268,
+       -28.436
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1837,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     29.5,
+     -28.5
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Boer",
+     "wikidata": "Q188201",
+     "show": true
+    },
+    {
+     "name": "Zulu Kingdom",
+     "wikidata": "Q729768",
+     "role": "Dingane's kingdom",
+     "show": true
+    },
+    {
+     "name": "Piet Retief",
+     "wikidata": "Q982129"
+    },
+    {
+     "name": "Dingane kaSenzangakhona",
+     "wikidata": "Q470145"
+    },
+    {
+     "name": "uMgungundlovu",
+     "wikidata": "Q2467337",
+     "role": "the royal capital"
+    }
+   ],
+   "features": {
+    "retief-route": {
+     "active": true,
+     "line": [
+      [
+       27.017,
+       -28.533
+      ],
+      [
+       27.3374,
+       -28.5759
+      ],
+      [
+       27.658,
+       -28.618
+      ],
+      [
+       27.9789,
+       -28.6594
+      ],
+      [
+       28.3,
+       -28.7
+      ],
+      [
+       28.5996,
+       -28.7673
+      ],
+      [
+       28.8996,
+       -28.834
+      ],
+      [
+       29.2,
+       -28.9
+      ],
+      [
+       29.4909,
+       -28.8853
+      ],
+      [
+       29.7818,
+       -28.87
+      ],
+      [
+       30.0725,
+       -28.854
+      ],
+      [
+       30.3155,
+       -28.7364
+      ],
+      [
+       30.558,
+       -28.6184
+      ],
+      [
+       30.8,
+       -28.5
+      ],
+      [
+       31.0341,
+       -28.4682
+      ],
+      [
+       31.268,
+       -28.436
+      ]
+     ]
+    },
+    "umg": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "massacre",
+   "title": "The killing at uMgungundlovu",
+   "time": "February 1838",
+   "narrative": "After the cattle were returned, Dingane invited Retief to his residence at uMgungundlovu to finalise the treaty. There he had Retief and seventy of his followers killed. Only the missionary Francis Owen left a written eyewitness account, so interpretations differ: the article notes that the king may have planned it beforehand or decided on it once the Boers arrived. His reported cry was to kill the witches. The date follows Retief's death in Wikidata, 6 February 1838. The treaty was later recovered from Retief's body.",
+   "positions": {
+    "retief": {
+     "state": "killed"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      31.268,
+      -28.436
+     ],
+     "text": "Retief and about 70 men killed",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1838,
+    "month": 2
+   },
+   "entities": [
+    {
+     "name": "Zulu Kingdom",
+     "wikidata": "Q729768",
+     "show": true
+    },
+    {
+     "name": "Piet Retief",
+     "wikidata": "Q982129"
+    },
+    {
+     "name": "Dingane kaSenzangakhona",
+     "wikidata": "Q470145"
+    },
+    {
+     "name": "uMgungundlovu",
+     "wikidata": "Q2467337"
+    }
+   ],
+   "features": {
+    "retief-route": {
+     "line": [
+      [
+       27.017,
+       -28.533
+      ],
+      [
+       27.3374,
+       -28.5759
+      ],
+      [
+       27.658,
+       -28.618
+      ],
+      [
+       27.9789,
+       -28.6594
+      ],
+      [
+       28.3,
+       -28.7
+      ],
+      [
+       28.5996,
+       -28.7673
+      ],
+      [
+       28.8996,
+       -28.834
+      ],
+      [
+       29.2,
+       -28.9
+      ],
+      [
+       29.4909,
+       -28.8853
+      ],
+      [
+       29.7818,
+       -28.87
+      ],
+      [
+       30.0725,
+       -28.854
+      ],
+      [
+       30.3155,
+       -28.7364
+      ],
+      [
+       30.558,
+       -28.6184
+      ],
+      [
+       30.8,
+       -28.5
+      ],
+      [
+       31.0341,
+       -28.4682
+      ],
+      [
+       31.268,
+       -28.436
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "weenen",
+   "title": "The Weenen massacre",
+   "time": "February 1838",
+   "narrative": "A Zulu army of some 7,000 immediately attacked the Voortrekker camps in the Drakensberg foothills, at the places later called Blaauwkrans and Weenen. In what became the Weenen massacre 532 people died, including 282 Voortrekkers, 185 of them children, and 250 Khoikhoi and Basuto who travelled with them. Unlike on the eastern Cape frontier, women and children were killed along with men. Half of the Natal contingent of Voortrekkers was wiped out.",
+   "positions": {
+    "retief": {
+     "state": "hidden"
+    },
+    "impi": {
+     "at": [
+      30.0725,
+      -28.854
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "impi",
+     "type": "attack",
+     "path": [
+      [
+       31.268,
+       -28.436
+      ],
+      [
+       30.6,
+       -28.7
+      ],
+      [
+       30.0725,
+       -28.854
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1838,
+    "month": 2,
+    "end": {
+     "year": 1838,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     30.4,
+     -28.7
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Zulu Kingdom",
+     "wikidata": "Q729768",
+     "show": true
+    },
+    {
+     "name": "Boer",
+     "wikidata": "Q188201",
+     "show": true
+    },
+    {
+     "name": "Weenen",
+     "wikidata": "Q2096873"
+    }
+   ],
+   "features": {
+    "weenen": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "flight",
+   "title": "The Flight Commando fails",
+   "time": "1838",
+   "narrative": "The Voortrekkers hit back with a punitive raid of 347 men, later called the Flight Commando, supported by newcomers from the highveld. About 7,000 Zulu warriors beat it at Ithaleni, southwest of uMgungundlovu. The article blames the Afrikaner leaders' reluctance to take orders from one another, a weakness that, it says, later hindered sustained success in the Anglo-Boer Wars. The Zulu victory left the Natal trekkers cornered in their laagers, and help had to come from elsewhere.",
+   "positions": {
+    "impi": {
+     "state": "hidden"
+    },
+    "commando": {
+     "at": [
+      31.0,
+      -28.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "commando",
+     "type": "attack",
+     "path": [
+      [
+       30.2,
+       -28.9
+      ],
+      [
+       30.6,
+       -28.8
+      ],
+      [
+       31.0,
+       -28.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1838,
+    "month": 4,
+    "end": {
+     "year": 1838,
+     "month": 10
+    }
+   },
+   "entities": [
+    {
+     "name": "Zulu Kingdom",
+     "wikidata": "Q729768",
+     "show": true
+    },
+    {
+     "name": "Boer",
+     "wikidata": "Q188201",
+     "show": true
+    },
+    {
+     "name": "Piet Uys",
+     "wikidata": "Q3903506"
+    }
+   ]
+  },
+  {
+   "id": "blood-river",
+   "title": "Blood River",
+   "time": "16 December 1838",
+   "narrative": "Andries Pretorius arrived to help in November 1838, and a few days before the battle the trekkers met Zulu impis at the Ncome river, which they call Blood River. Pretorius's laager beat the Zulu army, and the guns gave the trekkers a clear advantage over short stabbing spears and cattle-hide shields. The Boers credited a vow to God to keep the day as a Sabbath, so 16 December became a public holiday, later Dingane's Day, then the Day of the Vow, and after apartheid the Day of Reconciliation.",
+   "positions": {
+    "commando": {
+     "state": "hidden"
+    },
+    "pretorius": {
+     "at": [
+      30.542,
+      -28.105
+     ]
+    },
+    "impi": {
+     "at": [
+      30.75,
+      -28.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pretorius",
+     "type": "advance",
+     "path": [
+      [
+       29.9,
+       -29.0
+      ],
+      [
+       30.3,
+       -28.5
+      ],
+      [
+       30.542,
+       -28.105
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "impi",
+     "type": "attack",
+     "path": [
+      [
+       31.268,
+       -28.436
+      ],
+      [
+       31.0,
+       -28.2
+      ],
+      [
+       30.75,
+       -28.15
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1838,
+    "month": 12,
+    "day": 16
+   },
+   "camera": {
+    "center": [
+     30.5,
+     -28.2
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Blood River",
+     "wikidata": "Q1392699",
+     "role": "the battle"
+    },
+    {
+     "name": "Andries Pretorius",
+     "wikidata": "Q440155"
+    },
+    {
+     "name": "Zulu Kingdom",
+     "wikidata": "Q729768",
+     "show": true
+    },
+    {
+     "name": "Boer",
+     "wikidata": "Q188201",
+     "show": true
+    }
+   ],
+   "features": {
+    "blood": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "natalia",
+   "title": "The Natalia Republic",
+   "time": "1839",
+   "narrative": "After the victory and the recovery of the treaty from Retief's body, the Voortrekkers proclaimed the Natalia Republic. Its capital was Pietermaritzburg, founded in 1839 (the Wikidata date for the republic is 12 October 1839). Dingane's half-brother Mpande, who sided with the trekkers, sent 10,000 men to join their follow-up expeditions, and a civil war split the Zulu nation. The republic claimed the lands between the Drakensberg and the sea, a region the shading here marks only roughly.",
+   "positions": {
+    "pretorius": {
+     "state": "hidden"
+    },
+    "maritz": {
+     "at": [
+      30.38,
+      -29.601
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "maritz",
+     "type": "migrate",
+     "path": [
+      [
+       26.833,
+       -29.2
+      ],
+      [
+       28.5,
+       -29.0
+      ],
+      [
+       29.2,
+       -28.9
+      ],
+      [
+       30.38,
+       -29.601
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1839,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     30.4,
+     -29.0
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Natalia Republic",
+     "wikidata": "Q1029847",
+     "show": true
+    },
+    {
+     "name": "Zulu Kingdom",
+     "wikidata": "Q729768",
+     "show": true
+    },
+    {
+     "name": "Pietermaritzburg",
+     "wikidata": "Q185591"
+    }
+   ],
+   "features": {
+    "pmb": {
+     "active": true
+    },
+    "natal-area": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "mpande",
+   "title": "Mpande becomes king",
+   "time": "1840",
+   "narrative": "Dingane died in 1840 and Mpande kaSenzangakhona was proclaimed king. The Zulu nation, under him, allied with the short-lived Natalia Republic. For the trekkers this was the closest they came to a secure settlement; for the Zulu it ended a reign that had begun after Shaka. The article ties the Zulu kingdom's later decline and eventual collapse to the conflicts of these years, a long process stretching well beyond the Trek itself.",
+   "date": {
+    "year": 1840
+   },
+   "camera": {
+    "center": [
+     30.6,
+     -28.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Zulu Kingdom",
+     "wikidata": "Q729768",
+     "show": true
+    },
+    {
+     "name": "Natalia Republic",
+     "wikidata": "Q1029847",
+     "show": true
+    },
+    {
+     "name": "Dingane kaSenzangakhona",
+     "wikidata": "Q470145"
+    }
+   ]
+  },
+  {
+   "id": "annexed",
+   "title": "Britain annexes Natal",
+   "time": "May 1843",
+   "narrative": "The Natalia Republic lasted from October 1839 to May 1843, when the British Empire annexed it. The trekkers had escaped the Cape's rules only to see them follow them to the coast. Many then moved back inland, toward the Orange and Vaal country, where the republics of the Orange Free State and the South African Republic (Transvaal) later arose. Those states are outside this window: the Wikidata dates are 1852 for Transvaal and 1854 for the Free State.",
+   "positions": {
+    "maritz": {
+     "at": [
+      27.017,
+      -28.533
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "maritz",
+     "type": "migrate",
+     "path": [
+      [
+       30.38,
+       -29.601
+      ],
+      [
+       29.2,
+       -28.9
+      ],
+      [
+       27.5,
+       -28.7
+      ],
+      [
+       27.017,
+       -28.533
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1843,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     28.0,
+     -28.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "role": "annexed the republic",
+     "show": true
+    },
+    {
+     "name": "Natalia Republic",
+     "wikidata": "Q1029847",
+     "show": true
+    },
+    {
+     "name": "Boer",
+     "wikidata": "Q188201",
+     "show": true
+    }
+   ],
+   "features": {
+    "natal-area": {
+     "state": "captured",
+     "by": "brit"
+    },
+    "pmb": {
+     "state": "captured",
+     "by": "brit"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,3099 @@
+{
+ "schema": 3,
+ "slug": "rum-running",
+ "kind": "trade_route",
+ "entity": {
+  "name": "rum-running",
+  "wikidata": "Q1977245"
+ },
+ "title": "Rum-running in the Prohibition era, 1920-1933",
+ "date_label": "1920-1933",
+ "year": 1920,
+ "period": {
+  "start": {
+   "year": 1920,
+   "month": 1
+  },
+  "end": {
+   "year": 1933,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   -78.0,
+   36.0
+  ],
+  "zoom": 3.4
+ },
+ "intro": "When the United States banned alcohol in 1920, the sea and the border became the supply line. Ships\n            loaded in the Bahamas, Saint-Pierre and Canadian ports and waited outside American jurisdiction, selling to\n            small boats that ran the cargo ashore. This story follows that trade: first Bimini and Nassau, then Rum Row\n            off New Jersey, the whisky route across the Detroit River from Ontario, and the French islands off\n            Newfoundland. It also looks at the coasts of the Gulf and the Pacific, and at the Baltic where Finland's\n            ban fed a similar trade. The story ends with the beer act and the repeal of 1933.",
+ "outcome": "Repeal in 1933 removed the legal ground of the trade, and many smugglers moved into legal liquor.",
+ "uncertainty": "Every sea lane and the Detroit River crossing is reconstructed: the sources give the two ends of a\n            run, not its track. The Rum Row areas off New Jersey are drawn from the 3-mile and 12-mile limits and the\n            coast, not from a source map. The capture of the Tomoka has a date but no stated position, and the rum-running article gives 15 November 1923 where the McCoy article gives 23 November. The sources\n            date McCoy's rum-running only to Prohibition, so steps 2 to 6 carry ranges, and say the Pacific\n            trade ran by way of Canada without a route. Sources disagree on nothing material, but they give no years for McCoy's schooners or the Saint-Pierre trade.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Smuggling lane (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Rum Row (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Port or city",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Rum-running — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rum-running",
+   "kind": "web"
+  },
+  {
+   "title": "Prohibition in the United States — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Prohibition_in_the_United_States",
+   "kind": "web"
+  },
+  {
+   "title": "Prohibition in Canada — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Prohibition_in_Canada",
+   "kind": "web"
+  },
+  {
+   "title": "William McCoy (rum runner) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/William_McCoy_(rum_runner)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "runners",
+   "name": "Rum-runners",
+   "color": "#b45309"
+  },
+  {
+   "id": "law",
+   "name": "United States enforcement",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "bimini-boat",
+   "side": "runners",
+   "kind": "merchant_ship",
+   "label": "Bimini rum boat"
+  },
+  {
+   "id": "mccoy",
+   "side": "runners",
+   "kind": "merchant_ship",
+   "label": "McCoy's Tomoka"
+  },
+  {
+   "id": "cutter",
+   "side": "law",
+   "kind": "ship",
+   "label": "Coast Guard cutter"
+  },
+  {
+   "id": "shore-boat",
+   "side": "runners",
+   "kind": "merchant_ship",
+   "label": "Contact boat"
+  },
+  {
+   "id": "river-boats",
+   "side": "runners",
+   "kind": "merchant_ship",
+   "label": "Detroit River boats"
+  },
+  {
+   "id": "spm-ship",
+   "side": "runners",
+   "kind": "merchant_ship",
+   "label": "Saint-Pierre ship"
+  },
+  {
+   "id": "gulf-ship",
+   "side": "runners",
+   "kind": "merchant_ship",
+   "label": "Gulf runner"
+  },
+  {
+   "id": "west-ship",
+   "side": "runners",
+   "kind": "merchant_ship",
+   "label": "Pacific runner"
+  },
+  {
+   "id": "spirit-ship",
+   "side": "runners",
+   "kind": "merchant_ship",
+   "label": "Danzig spirit ship"
+  }
+ ],
+ "features": [
+  {
+   "id": "bimini",
+   "kind": "port",
+   "label": "Bimini",
+   "at": [
+    -79.25,
+    25.733
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bimini",
+    "wikidata": "Q863476"
+   }
+  },
+  {
+   "id": "nassau",
+   "kind": "port",
+   "label": "Nassau",
+   "at": [
+    -77.339,
+    25.078
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nassau",
+    "wikidata": "Q2467"
+   }
+  },
+  {
+   "id": "miami",
+   "kind": "port",
+   "label": "Miami",
+   "at": [
+    -80.194,
+    25.774
+   ],
+   "active": false
+  },
+  {
+   "id": "newyork",
+   "kind": "port",
+   "label": "New York",
+   "at": [
+    -74.006,
+    40.713
+   ],
+   "active": false,
+   "entity": {
+    "name": "New York",
+    "wikidata": "Q60"
+   }
+  },
+  {
+   "id": "freeport",
+   "kind": "port",
+   "label": "Freeport Point Shipyard",
+   "at": [
+    -73.584,
+    40.658
+   ],
+   "active": false
+  },
+  {
+   "id": "spm",
+   "kind": "port",
+   "label": "Saint-Pierre",
+   "at": [
+    -56.178,
+    46.778
+   ],
+   "active": false,
+   "entity": {
+    "name": "Saint-Pierre",
+    "wikidata": "Q185678"
+   }
+  },
+  {
+   "id": "windsor",
+   "kind": "city",
+   "label": "Windsor",
+   "at": [
+    -83.035,
+    42.317
+   ],
+   "active": false,
+   "entity": {
+    "name": "Windsor",
+    "wikidata": "Q182625"
+   }
+  },
+  {
+   "id": "detroit",
+   "kind": "city",
+   "label": "Detroit",
+   "at": [
+    -83.047,
+    42.332
+   ],
+   "active": false,
+   "entity": {
+    "name": "Detroit",
+    "wikidata": "Q12439"
+   }
+  },
+  {
+   "id": "galveston",
+   "kind": "port",
+   "label": "Galveston",
+   "at": [
+    -94.795,
+    29.301
+   ],
+   "active": false,
+   "entity": {
+    "name": "Galveston",
+    "wikidata": "Q135744"
+   }
+  },
+  {
+   "id": "sanfran",
+   "kind": "port",
+   "label": "San Francisco",
+   "at": [
+    -122.419,
+    37.775
+   ],
+   "active": false,
+   "entity": {
+    "name": "San Francisco",
+    "wikidata": "Q62"
+   }
+  },
+  {
+   "id": "losang",
+   "kind": "port",
+   "label": "Los Angeles",
+   "at": [
+    -118.244,
+    34.052
+   ],
+   "active": false,
+   "entity": {
+    "name": "Los Angeles",
+    "wikidata": "Q65"
+   }
+  },
+  {
+   "id": "hamburg",
+   "kind": "port",
+   "label": "Hamburg",
+   "at": [
+    10.0,
+    53.55
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hamburg",
+    "wikidata": "Q1055"
+   }
+  },
+  {
+   "id": "kiel",
+   "kind": "port",
+   "label": "Kiel",
+   "at": [
+    10.14,
+    54.33
+   ],
+   "active": false
+  },
+  {
+   "id": "danzig",
+   "kind": "port",
+   "label": "Danzig",
+   "at": [
+    18.67,
+    54.4
+   ],
+   "active": false
+  },
+  {
+   "id": "tallinn",
+   "kind": "port",
+   "label": "Tallinn",
+   "at": [
+    24.757,
+    59.437
+   ],
+   "active": false
+  },
+  {
+   "id": "capture",
+   "kind": "site",
+   "label": "Tomoka taken by the Seneca, 1923 (position conjectural)",
+   "at": [
+    -73.5,
+    40.0
+   ],
+   "entity": {
+    "name": "Capture of the Tomoka"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-bimini",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Bimini to Miami",
+   "line": [
+    [
+     -79.25,
+     25.733
+    ],
+    [
+     -79.9,
+     25.76
+    ],
+    [
+     -80.06,
+     25.77
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-nassau",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Nassau to Rum Row",
+   "line": [
+    [
+     -77.32,
+     25.12
+    ],
+    [
+     -77.559,
+     25.6102
+    ],
+    [
+     -77.8,
+     26.1
+    ],
+    [
+     -78.2978,
+     26.6009
+    ],
+    [
+     -78.8,
+     27.1
+    ],
+    [
+     -79.1477,
+     27.8004
+    ],
+    [
+     -79.5,
+     28.5
+    ],
+    [
+     -79.3361,
+     29.3335
+    ],
+    [
+     -79.1695,
+     30.1669
+    ],
+    [
+     -79.0,
+     31.0
+    ],
+    [
+     -78.3974,
+     31.646
+    ],
+    [
+     -77.7864,
+     32.2891
+    ],
+    [
+     -77.1667,
+     32.9292
+    ],
+    [
+     -76.538,
+     33.5662
+    ],
+    [
+     -75.9,
+     34.2
+    ],
+    [
+     -75.2038,
+     34.652
+    ],
+    [
+     -74.5,
+     35.1
+    ],
+    [
+     -74.3367,
+     35.9002
+    ],
+    [
+     -74.1701,
+     36.7002
+    ],
+    [
+     -74.0,
+     37.5
+    ],
+    [
+     -73.9017,
+     38.1334
+    ],
+    [
+     -73.8018,
+     38.7668
+    ],
+    [
+     -73.7,
+     39.4
+    ],
+    [
+     -73.9,
+     40.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-spm",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Saint-Pierre to Rum Row",
+   "line": [
+    [
+     -56.2,
+     46.7
+    ],
+    [
+     -57.1082,
+     46.2035
+    ],
+    [
+     -58.0,
+     45.7
+    ],
+    [
+     -58.3399,
+     45.1343
+    ],
+    [
+     -58.6732,
+     44.5676
+    ],
+    [
+     -59.0,
+     44.0
+    ],
+    [
+     -60.0132,
+     43.6088
+    ],
+    [
+     -61.0132,
+     43.2087
+    ],
+    [
+     -62.0,
+     42.8
+    ],
+    [
+     -63.2051,
+     42.6792
+    ],
+    [
+     -64.4052,
+     42.5458
+    ],
+    [
+     -65.6,
+     42.4
+    ],
+    [
+     -66.2413,
+     42.0035
+    ],
+    [
+     -66.8746,
+     41.6035
+    ],
+    [
+     -67.5,
+     41.2
+    ],
+    [
+     -68.34,
+     40.9393
+    ],
+    [
+     -69.1734,
+     40.6726
+    ],
+    [
+     -70.0,
+     40.4
+    ],
+    [
+     -70.835,
+     40.3393
+    ],
+    [
+     -71.6683,
+     40.2726
+    ],
+    [
+     -72.5,
+     40.2
+    ],
+    [
+     -73.2,
+     40.2021
+    ],
+    [
+     -73.9,
+     40.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-detroit",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Windsor to Detroit",
+   "line": [
+    [
+     -83.035,
+     42.317
+    ],
+    [
+     -83.041,
+     42.324
+    ],
+    [
+     -83.047,
+     42.332
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-gulf",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Bahamas to Galveston",
+   "line": [
+    [
+     -77.32,
+     25.12
+    ],
+    [
+     -77.31,
+     24.66
+    ],
+    [
+     -77.3,
+     24.2
+    ],
+    [
+     -78.2,
+     24.2053
+    ],
+    [
+     -79.1,
+     24.2053
+    ],
+    [
+     -80.0,
+     24.2
+    ],
+    [
+     -80.9,
+     24.2026
+    ],
+    [
+     -81.8,
+     24.2
+    ],
+    [
+     -82.5302,
+     24.4702
+    ],
+    [
+     -83.2635,
+     24.7369
+    ],
+    [
+     -84.0,
+     25.0
+    ],
+    [
+     -84.4897,
+     25.6034
+    ],
+    [
+     -84.9844,
+     26.2052
+    ],
+    [
+     -85.4842,
+     26.8053
+    ],
+    [
+     -85.9894,
+     27.4035
+    ],
+    [
+     -86.5,
+     28.0
+    ],
+    [
+     -87.2457,
+     28.6021
+    ],
+    [
+     -88.0,
+     29.2
+    ],
+    [
+     -88.7522,
+     28.9021
+    ],
+    [
+     -89.5,
+     28.6
+    ],
+    [
+     -90.499,
+     28.7037
+    ],
+    [
+     -91.5,
+     28.8
+    ],
+    [
+     -92.1645,
+     28.97
+    ],
+    [
+     -92.8312,
+     29.1366
+    ],
+    [
+     -93.5,
+     29.3
+    ],
+    [
+     -94.1475,
+     29.3021
+    ],
+    [
+     -94.795,
+     29.301
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-mex",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Mexico to Galveston",
+   "line": [
+    [
+     -96.5,
+     26.0
+    ],
+    [
+     -96.1706,
+     26.6674
+    ],
+    [
+     -95.8373,
+     27.3341
+    ],
+    [
+     -95.5,
+     28.0
+    ],
+    [
+     -95.2017,
+     28.6003
+    ],
+    [
+     -94.9,
+     29.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-west",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "California coast",
+   "line": [
+    [
+     -118.6,
+     33.7
+    ],
+    [
+     -119.5965,
+     34.004
+    ],
+    [
+     -120.6,
+     34.3
+    ],
+    [
+     -121.0586,
+     35.0018
+    ],
+    [
+     -121.5252,
+     35.7018
+    ],
+    [
+     -122.0,
+     36.4
+    ],
+    [
+     -122.347,
+     37.0505
+    ],
+    [
+     -122.7,
+     37.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-kiel",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Kiel to Danzig",
+   "line": [
+    [
+     10.28,
+     54.45
+    ],
+    [
+     11.2,
+     54.55
+    ],
+    [
+     12.344,
+     54.7654
+    ],
+    [
+     13.5,
+     54.97
+    ],
+    [
+     14.748,
+     55.0414
+    ],
+    [
+     16.0,
+     55.1
+    ],
+    [
+     17.2547,
+     54.9564
+    ],
+    [
+     18.5,
+     54.8
+    ],
+    [
+     18.72,
+     54.45
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-baltic",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Danzig to Finland",
+   "line": [
+    [
+     18.72,
+     54.45
+    ],
+    [
+     19.2,
+     55.0
+    ],
+    [
+     19.5541,
+     55.6677
+    ],
+    [
+     19.9206,
+     56.3344
+    ],
+    [
+     20.3,
+     57.0
+    ],
+    [
+     21.0397,
+     57.5022
+    ],
+    [
+     21.8,
+     58.0
+    ],
+    [
+     22.3406,
+     58.6012
+    ],
+    [
+     22.9,
+     59.2
+    ],
+    [
+     24.0,
+     59.9
+    ],
+    [
+     24.9,
+     60.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rowrow",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Rum Row off New Jersey",
+   "area": [
+    [
+     -74.1246,
+     39.4698
+    ],
+    [
+     -74.1507,
+     39.464
+    ],
+    [
+     -74.1766,
+     39.4705
+    ],
+    [
+     -74.1934,
+     39.4869
+    ],
+    [
+     -74.1955,
+     39.5078
+    ],
+    [
+     -73.9261,
+     40.4279
+    ],
+    [
+     -73.9045,
+     40.4508
+    ],
+    [
+     -73.868,
+     40.4548
+    ],
+    [
+     -73.8442,
+     40.4435
+    ],
+    [
+     -73.833,
+     40.4239
+    ],
+    [
+     -73.7735,
+     39.9952
+    ],
+    [
+     -74.0066,
+     39.5369
+    ],
+    [
+     -74.0247,
+     39.5198
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "runners"
+  }
+ ],
+ "steps": [
+  {
+   "id": "dry-law",
+   "title": "A dry nation and a wet sea",
+   "time": "January 1920",
+   "narrative": "The Eighteenth Amendment, ratified in January 1919, took effect a year later and the Volstead Act defined what counted as intoxicating drink. Within days a market worth millions had no legal supplier. The nearest wet ground was the Bahamas, a British colony whose merchants could legally sell to anyone. From Bimini, in the western islands, ships ran cheap Caribbean rum across the Florida Straits to Miami and its speakeasies. Rum was bulky and cheap, though, so the profit was thin, and the trade soon moved to better goods.",
+   "positions": {
+    "bimini-boat": {
+     "at": [
+      -80.06,
+      25.77
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bimini-boat",
+     "type": "trade",
+     "path": [
+      [
+       -79.25,
+       25.733
+      ],
+      [
+       -79.9,
+       25.76
+      ],
+      [
+       -80.06,
+       25.77
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1920,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     -79.0,
+     26.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "prohibited alcohol",
+     "show": true
+    },
+    {
+     "name": "The Bahamas",
+     "wikidata": "Q778",
+     "role": "legal source of supply"
+    },
+    {
+     "name": "Eighteenth Amendment",
+     "wikidata": "Q156784",
+     "role": "began national prohibition"
+    },
+    {
+     "name": "Volstead Act",
+     "wikidata": "Q1613068",
+     "role": "defined intoxicating liquor"
+    },
+    {
+     "name": "Bimini",
+     "wikidata": "Q863476",
+     "role": "first smuggling base"
+    }
+   ],
+   "features": {
+    "lane-bimini": {
+     "active": true,
+     "line": [
+      [
+       -79.25,
+       25.733
+      ],
+      [
+       -79.575,
+       25.7469
+      ],
+      [
+       -79.9,
+       25.76
+      ],
+      [
+       -80.06,
+       25.77
+      ]
+     ]
+    },
+    "bimini": {
+     "active": true
+    },
+    "miami": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "rum-row",
+   "title": "Rum Row off New Jersey",
+   "time": "1920 onward",
+   "narrative": "Rum-runners soon traded for whisky, gin and champagne, which sold dearly in New York, Boston and Chicago. The trick credited to Bill McCoy was to keep a large ship just outside the three-mile limit and sell to local fishermen and small boat captains who slipped ashore in any creek. McCoy worked from Nassau and Bimini and spent most of his time off New Jersey. The line of waiting ships was called Rum Row, and it grew biggest off New York and Philadelphia, where as many as sixty ships lay at once.",
+   "positions": {
+    "bimini-boat": {
+     "state": "hidden"
+    },
+    "mccoy": {
+     "at": [
+      -73.9,
+      40.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mccoy",
+     "type": "trade",
+     "path": [
+      [
+       -77.339,
+       25.078
+      ],
+      [
+       -77.32,
+       25.12
+      ],
+      [
+       -77.8,
+       26.1
+      ],
+      [
+       -78.8,
+       27.1
+      ],
+      [
+       -79.5,
+       28.5
+      ],
+      [
+       -79.5,
+       28.5
+      ],
+      [
+       -79.0,
+       31.0
+      ],
+      [
+       -75.9,
+       34.2
+      ],
+      [
+       -74.5,
+       35.1
+      ],
+      [
+       -74.0,
+       37.5
+      ],
+      [
+       -73.7,
+       39.4
+      ],
+      [
+       -73.9,
+       40.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -73.193539,
+      40.2
+     ],
+     "text": "Up to 60 ships at once",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1920,
+    "end": {
+     "year": 1924,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     32.5
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "William McCoy",
+     "wikidata": "Q1658466",
+     "role": "rum-runner"
+    },
+    {
+     "name": "New Jersey",
+     "wikidata": "Q1408",
+     "role": "coast of the Row",
+     "show": true
+    },
+    {
+     "name": "Nassau",
+     "wikidata": "Q2467",
+     "role": "loading port"
+    },
+    {
+     "name": "New York",
+     "wikidata": "Q60",
+     "role": "main market"
+    }
+   ],
+   "features": {
+    "lane-nassau": {
+     "active": true,
+     "line": [
+      [
+       -77.32,
+       25.12
+      ],
+      [
+       -77.4791,
+       25.4468
+      ],
+      [
+       -77.6391,
+       25.7735
+      ],
+      [
+       -77.8,
+       26.1
+      ],
+      [
+       -78.0484,
+       26.3507
+      ],
+      [
+       -78.2978,
+       26.6009
+      ],
+      [
+       -78.5484,
+       26.8507
+      ],
+      [
+       -78.8,
+       27.1
+      ],
+      [
+       -78.9386,
+       27.3803
+      ],
+      [
+       -79.0778,
+       27.6604
+      ],
+      [
+       -79.2178,
+       27.9404
+      ],
+      [
+       -79.3585,
+       28.2203
+      ],
+      [
+       -79.5,
+       28.5
+      ],
+      [
+       -79.4388,
+       28.8126
+      ],
+      [
+       -79.3773,
+       29.1252
+      ],
+      [
+       -79.3154,
+       29.4377
+      ],
+      [
+       -79.2531,
+       29.7502
+      ],
+      [
+       -79.1904,
+       30.0627
+      ],
+      [
+       -79.1274,
+       30.3752
+      ],
+      [
+       -79.0639,
+       30.6876
+      ],
+      [
+       -79.0,
+       31.0
+      ],
+      [
+       -78.7499,
+       31.2695
+      ],
+      [
+       -78.4984,
+       31.5385
+      ],
+      [
+       -78.2455,
+       31.807
+      ],
+      [
+       -77.9911,
+       32.075
+      ],
+      [
+       -77.7351,
+       32.3425
+      ],
+      [
+       -77.4777,
+       32.6095
+      ],
+      [
+       -77.2187,
+       32.876
+      ],
+      [
+       -76.9582,
+       33.1419
+      ],
+      [
+       -76.6961,
+       33.4073
+      ],
+      [
+       -76.4323,
+       33.6721
+      ],
+      [
+       -76.167,
+       33.9363
+      ],
+      [
+       -75.9,
+       34.2
+      ],
+      [
+       -75.6224,
+       34.3813
+      ],
+      [
+       -75.3436,
+       34.5619
+      ],
+      [
+       -75.0637,
+       34.7419
+      ],
+      [
+       -74.7824,
+       34.9213
+      ],
+      [
+       -74.5,
+       35.1
+      ],
+      [
+       -74.4304,
+       35.443
+      ],
+      [
+       -74.3603,
+       35.7859
+      ],
+      [
+       -74.2895,
+       36.1288
+      ],
+      [
+       -74.2181,
+       36.4717
+      ],
+      [
+       -74.146,
+       36.8145
+      ],
+      [
+       -74.0733,
+       37.1573
+      ],
+      [
+       -74.0,
+       37.5
+      ],
+      [
+       -73.9511,
+       37.8167
+      ],
+      [
+       -73.9017,
+       38.1334
+      ],
+      [
+       -73.852,
+       38.4501
+      ],
+      [
+       -73.8018,
+       38.7668
+      ],
+      [
+       -73.7511,
+       39.0834
+      ],
+      [
+       -73.7,
+       39.4
+      ],
+      [
+       -73.7662,
+       39.6667
+      ],
+      [
+       -73.8328,
+       39.9334
+      ],
+      [
+       -73.9,
+       40.2
+      ]
+     ]
+    },
+    "nassau": {
+     "active": true
+    },
+    "newyork": {
+     "active": true
+    },
+    "rowrow": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "fleets",
+   "title": "Ships built for the trade",
+   "time": "1920s",
+   "narrative": "The first rum-runners were fishing schooners, excursion boats and small coasters, among them the schooner Nellie J. Banks. As the stakes rose the vessels became specialised: motor freighters with low grey hulls and hidden holds were built in Nova Scotia, and fast shore boats used aircraft engines, armour and machine guns. Yards such as the Freeport Point Shipyard in New York built for both sides. Against them stood the Coast Guard's chasers, mostly 75-foot craft of about twelve knots, and a crew might earn a captain's pay many times over.",
+   "positions": {
+    "cutter": {
+     "at": [
+      -73.723385,
+      40.020136
+     ]
+    },
+    "shore-boat": {
+     "at": [
+      -73.911083,
+      40.443204
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "shore-boat",
+     "type": "trade",
+     "path": [
+      [
+       -73.958872,
+       40.289932
+      ],
+      [
+       -74.111938,
+       40.379864
+      ],
+      [
+       -73.911083,
+       40.443204
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1920,
+    "end": {
+     "year": 1924,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -73.8,
+     40.2
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "United States Coast Guard",
+     "wikidata": "Q11224",
+     "role": "enforcement at sea",
+     "show": false
+    },
+    {
+     "name": "William McCoy",
+     "wikidata": "Q1658466",
+     "role": "rum-runner"
+    }
+   ],
+   "features": {
+    "freeport": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "detroit",
+   "title": "Whisky across the Detroit River",
+   "time": "1920-1927",
+   "narrative": "Canada was the biggest single source. Ontario had its own prohibition from 1916, yet it let distilleries and breweries keep working for export, and a boat from Windsor across the river to Detroit counted as an export. Hiram Walker's distillery made Canadian Club, and Rocco Perri of Hamilton moved liquor from old distilleries to American buyers. Rum-runners also used the Great Lakes and the Saint Lawrence. Ontario's own law lasted until 1927.",
+   "positions": {
+    "mccoy": {
+     "state": "hidden"
+    },
+    "cutter": {
+     "state": "hidden"
+    },
+    "shore-boat": {
+     "state": "hidden"
+    },
+    "river-boats": {
+     "at": [
+      -83.047,
+      42.332
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "river-boats",
+     "type": "trade",
+     "path": [
+      [
+       -83.035,
+       42.317
+      ],
+      [
+       -83.041,
+       42.324
+      ],
+      [
+       -83.047,
+       42.332
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1920,
+    "end": {
+     "year": 1927,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -83.04,
+     42.32
+    ],
+    "zoom": 10.0
+   },
+   "entities": [
+    {
+     "name": "Canada",
+     "wikidata": "Q16",
+     "role": "source of whisky",
+     "show": true
+    },
+    {
+     "name": "Windsor",
+     "wikidata": "Q182625",
+     "role": "export point"
+    },
+    {
+     "name": "Detroit",
+     "wikidata": "Q12439",
+     "role": "importing city"
+    },
+    {
+     "name": "Hiram Walker",
+     "wikidata": "Q3308917",
+     "role": "distiller"
+    }
+   ],
+   "features": {
+    "lane-detroit": {
+     "active": true,
+     "line": [
+      [
+       -83.035,
+       42.317
+      ],
+      [
+       -83.041,
+       42.324
+      ],
+      [
+       -83.047,
+       42.332
+      ]
+     ]
+    },
+    "windsor": {
+     "active": true
+    },
+    "detroit": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "saint-pierre",
+   "title": "The French islands",
+   "time": "1920s",
+   "narrative": "Saint-Pierre and Miquelon, a French possession just south of Newfoundland, was an important base for smugglers, and McCoy also ran liquor from there. Cargoes made the long passage down past Nova Scotia and Cape Cod to the same Rum Row off New Jersey. The islands were outside American law and outside Canadian provincial prohibition, and Halifax's seaport culture made Nova Scotia's own ban hard to enforce.",
+   "positions": {
+    "river-boats": {
+     "state": "hidden"
+    },
+    "spm-ship": {
+     "at": [
+      -73.9,
+      40.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "spm-ship",
+     "type": "trade",
+     "path": [
+      [
+       -56.178,
+       46.778
+      ],
+      [
+       -58.0,
+       45.7
+      ],
+      [
+       -59.0,
+       44.0
+      ],
+      [
+       -62.0,
+       42.8
+      ],
+      [
+       -65.6,
+       42.4
+      ],
+      [
+       -67.5,
+       41.2
+      ],
+      [
+       -70.0,
+       40.4
+      ],
+      [
+       -72.5,
+       40.2
+      ],
+      [
+       -73.9,
+       40.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1920,
+    "end": {
+     "year": 1933,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -64.0,
+     43.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "French colonial empire",
+     "wikidata": "Q179023",
+     "role": "owner of the islands",
+     "show": true
+    },
+    {
+     "name": "Saint-Pierre",
+     "wikidata": "Q185678",
+     "role": "smuggling base"
+    },
+    {
+     "name": "Newfoundland",
+     "wikidata": "Q38610",
+     "role": "neighbouring dominion",
+     "show": true
+    }
+   ],
+   "features": {
+    "lane-spm": {
+     "active": true,
+     "line": [
+      [
+       -56.2,
+       46.7
+      ],
+      [
+       -56.5653,
+       46.5023
+      ],
+      [
+       -56.9279,
+       46.3034
+      ],
+      [
+       -57.2879,
+       46.1034
+      ],
+      [
+       -57.6452,
+       45.9022
+      ],
+      [
+       -58.0,
+       45.7
+      ],
+      [
+       -58.1708,
+       45.4173
+      ],
+      [
+       -58.3399,
+       45.1343
+      ],
+      [
+       -58.5074,
+       44.8511
+      ],
+      [
+       -58.6732,
+       44.5676
+      ],
+      [
+       -58.8374,
+       44.2839
+      ],
+      [
+       -59.0,
+       44.0
+      ],
+      [
+       -59.4359,
+       43.8334
+      ],
+      [
+       -59.8693,
+       43.6652
+      ],
+      [
+       -60.3003,
+       43.4953
+      ],
+      [
+       -60.7288,
+       43.3239
+      ],
+      [
+       -61.155,
+       43.1508
+      ],
+      [
+       -61.5787,
+       42.9762
+      ],
+      [
+       -62.0,
+       42.8
+      ],
+      [
+       -62.4524,
+       42.7562
+      ],
+      [
+       -62.9042,
+       42.7106
+      ],
+      [
+       -63.3554,
+       42.6632
+      ],
+      [
+       -63.8058,
+       42.6141
+      ],
+      [
+       -64.2555,
+       42.5632
+      ],
+      [
+       -64.7044,
+       42.5105
+      ],
+      [
+       -65.1526,
+       42.4561
+      ],
+      [
+       -65.6,
+       42.4
+      ],
+      [
+       -65.9216,
+       42.2022
+      ],
+      [
+       -66.2413,
+       42.0035
+      ],
+      [
+       -66.5589,
+       41.8039
+      ],
+      [
+       -66.8746,
+       41.6035
+      ],
+      [
+       -67.1882,
+       41.4022
+      ],
+      [
+       -67.5,
+       41.2
+      ],
+      [
+       -67.9208,
+       41.0704
+      ],
+      [
+       -68.34,
+       40.9393
+      ],
+      [
+       -68.7575,
+       40.8067
+      ],
+      [
+       -69.1734,
+       40.6726
+      ],
+      [
+       -69.5875,
+       40.5371
+      ],
+      [
+       -70.0,
+       40.4
+      ],
+      [
+       -70.4177,
+       40.3704
+      ],
+      [
+       -70.835,
+       40.3393
+      ],
+      [
+       -71.2519,
+       40.3067
+      ],
+      [
+       -71.6683,
+       40.2726
+      ],
+      [
+       -72.0844,
+       40.2371
+      ],
+      [
+       -72.5,
+       40.2
+      ],
+      [
+       -72.9667,
+       40.2019
+      ],
+      [
+       -73.4333,
+       40.2019
+      ],
+      [
+       -73.9,
+       40.2
+      ]
+     ]
+    },
+    "spm": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "other-coasts",
+   "title": "The Gulf and the Pacific coasts",
+   "time": "1920s",
+   "narrative": "The Atlantic was not the only front. The Gulf of Mexico teemed with ships bringing liquor from Mexico and the Bahamas to Galveston, the Louisiana swamps and the Alabama coast. On the Pacific, rum-runners also served San Francisco and Los Angeles, the sources say by way of Canada. The long, broken shores of bayou, bay and inlet were more than a thin Coast Guard could watch, and the geography of America's borders was one reason enforcement failed.",
+   "positions": {
+    "spm-ship": {
+     "state": "hidden"
+    },
+    "gulf-ship": {
+     "at": [
+      -94.795,
+      29.301
+     ]
+    },
+    "west-ship": {
+     "at": [
+      -122.7,
+      37.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gulf-ship",
+     "type": "trade",
+     "path": [
+      [
+       -77.339,
+       25.078
+      ],
+      [
+       -77.3,
+       24.2
+      ],
+      [
+       -80.0,
+       24.2
+      ],
+      [
+       -81.8,
+       24.2
+      ],
+      [
+       -84.0,
+       25.0
+      ],
+      [
+       -86.5,
+       28.0
+      ],
+      [
+       -88.0,
+       29.2
+      ],
+      [
+       -89.5,
+       28.6
+      ],
+      [
+       -91.5,
+       28.8
+      ],
+      [
+       -93.5,
+       29.3
+      ],
+      [
+       -94.795,
+       29.301
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "west-ship",
+     "type": "trade",
+     "path": [
+      [
+       -118.6,
+       33.7
+      ],
+      [
+       -120.6,
+       34.3
+      ],
+      [
+       -122.0,
+       36.4
+      ],
+      [
+       -122.7,
+       37.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1920,
+    "end": {
+     "year": 1933,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -100.0,
+     30.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "long coast to guard",
+     "show": true
+    },
+    {
+     "name": "Galveston",
+     "wikidata": "Q135744",
+     "role": "Gulf landing"
+    }
+   ],
+   "features": {
+    "lane-gulf": {
+     "active": true,
+     "line": [
+      [
+       -77.32,
+       25.12
+      ],
+      [
+       -77.3133,
+       24.8133
+      ],
+      [
+       -77.3066,
+       24.5067
+      ],
+      [
+       -77.3,
+       24.2
+      ],
+      [
+       -77.6857,
+       24.2029
+      ],
+      [
+       -78.0714,
+       24.2049
+      ],
+      [
+       -78.4571,
+       24.2058
+      ],
+      [
+       -78.8429,
+       24.2058
+      ],
+      [
+       -79.2286,
+       24.2049
+      ],
+      [
+       -79.6143,
+       24.2029
+      ],
+      [
+       -80.0,
+       24.2
+      ],
+      [
+       -80.36,
+       24.2017
+      ],
+      [
+       -80.72,
+       24.2025
+      ],
+      [
+       -81.08,
+       24.2025
+      ],
+      [
+       -81.44,
+       24.2017
+      ],
+      [
+       -81.8,
+       24.2
+      ],
+      [
+       -82.1647,
+       24.3355
+      ],
+      [
+       -82.5302,
+       24.4702
+      ],
+      [
+       -82.8965,
+       24.604
+      ],
+      [
+       -83.2635,
+       24.7369
+      ],
+      [
+       -83.6314,
+       24.8689
+      ],
+      [
+       -84.0,
+       25.0
+      ],
+      [
+       -84.222,
+       25.2745
+      ],
+      [
+       -84.445,
+       25.5486
+      ],
+      [
+       -84.669,
+       25.8224
+      ],
+      [
+       -84.8941,
+       26.0959
+      ],
+      [
+       -85.1202,
+       26.369
+      ],
+      [
+       -85.3474,
+       26.6418
+      ],
+      [
+       -85.5757,
+       26.9142
+      ],
+      [
+       -85.8051,
+       27.1862
+      ],
+      [
+       -86.0356,
+       27.4578
+      ],
+      [
+       -86.2672,
+       27.7291
+      ],
+      [
+       -86.5,
+       28.0
+      ],
+      [
+       -86.7973,
+       28.2413
+      ],
+      [
+       -87.0959,
+       28.482
+      ],
+      [
+       -87.3959,
+       28.722
+      ],
+      [
+       -87.6972,
+       28.9613
+      ],
+      [
+       -88.0,
+       29.2
+      ],
+      [
+       -88.3014,
+       29.0813
+      ],
+      [
+       -88.6021,
+       28.962
+      ],
+      [
+       -88.9021,
+       28.842
+      ],
+      [
+       -89.2014,
+       28.7213
+      ],
+      [
+       -89.5,
+       28.6
+      ],
+      [
+       -89.8994,
+       28.6423
+      ],
+      [
+       -90.2991,
+       28.6835
+      ],
+      [
+       -90.6991,
+       28.7235
+      ],
+      [
+       -91.0994,
+       28.7624
+      ],
+      [
+       -91.5,
+       28.8
+      ],
+      [
+       -91.832,
+       28.8854
+      ],
+      [
+       -92.1645,
+       28.97
+      ],
+      [
+       -92.4976,
+       29.0537
+      ],
+      [
+       -92.8312,
+       29.1366
+      ],
+      [
+       -93.1653,
+       29.2187
+      ],
+      [
+       -93.5,
+       29.3
+      ],
+      [
+       -93.8237,
+       29.3014
+      ],
+      [
+       -94.1475,
+       29.3021
+      ],
+      [
+       -94.4713,
+       29.3019
+      ],
+      [
+       -94.795,
+       29.301
+      ]
+     ]
+    },
+    "lane-mex": {
+     "active": true,
+     "line": [
+      [
+       -96.5,
+       26.0
+      ],
+      [
+       -96.3593,
+       26.2861
+      ],
+      [
+       -96.2179,
+       26.5721
+      ],
+      [
+       -96.0758,
+       26.858
+      ],
+      [
+       -95.9329,
+       27.1437
+      ],
+      [
+       -95.7894,
+       27.4293
+      ],
+      [
+       -95.6451,
+       27.7147
+      ],
+      [
+       -95.5,
+       28.0
+      ],
+      [
+       -95.3513,
+       28.3002
+      ],
+      [
+       -95.2017,
+       28.6003
+      ],
+      [
+       -95.0513,
+       28.9002
+      ],
+      [
+       -94.9,
+       29.2
+      ]
+     ]
+    },
+    "lane-west": {
+     "active": true,
+     "line": [
+      [
+       -118.6,
+       33.7
+      ],
+      [
+       -118.9977,
+       33.8226
+      ],
+      [
+       -119.3966,
+       33.9439
+      ],
+      [
+       -119.7966,
+       34.0639
+      ],
+      [
+       -120.1977,
+       34.1826
+      ],
+      [
+       -120.6,
+       34.3
+      ],
+      [
+       -120.7956,
+       34.601
+      ],
+      [
+       -120.9926,
+       34.9016
+      ],
+      [
+       -121.1911,
+       35.202
+      ],
+      [
+       -121.3911,
+       35.502
+      ],
+      [
+       -121.5925,
+       35.8017
+      ],
+      [
+       -121.7955,
+       36.101
+      ],
+      [
+       -122.0,
+       36.4
+      ],
+      [
+       -122.1728,
+       36.7254
+      ],
+      [
+       -122.347,
+       37.0505
+      ],
+      [
+       -122.5227,
+       37.3754
+      ],
+      [
+       -122.7,
+       37.7
+      ]
+     ]
+    },
+    "galveston": {
+     "active": true
+    },
+    "sanfran": {
+     "active": true
+    },
+    "losang": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "seneca",
+   "title": "The Seneca takes the Tomoka",
+   "time": "23 November 1923",
+   "narrative": "By 1923 McCoy had become a main target of Assistant Attorney General Mabel Walker Willebrandt. On 23 November the Coast Guard cutter Seneca, with orders to take him even in international waters, boarded the Tomoka, a schooner under British registry. McCoy briefly sailed off with the boarding party aboard, then surrendered after the cutter fired four-inch shells. He pleaded guilty and served nine months in a New Jersey jail. The sources do not fix the place, so the site here is conjectural.",
+   "positions": {
+    "gulf-ship": {
+     "state": "hidden"
+    },
+    "west-ship": {
+     "state": "hidden"
+    },
+    "mccoy": {
+     "at": [
+      -73.5,
+      40.0
+     ],
+     "state": "captured",
+     "by": "law"
+    },
+    "cutter": {
+     "at": [
+      -73.453041,
+      39.97302
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mccoy",
+     "type": "trade",
+     "path": [
+      [
+       -77.339,
+       25.078
+      ],
+      [
+       -77.32,
+       25.12
+      ],
+      [
+       -77.8,
+       26.1
+      ],
+      [
+       -78.8,
+       27.1
+      ],
+      [
+       -79.5,
+       28.5
+      ],
+      [
+       -79.5,
+       28.5
+      ],
+      [
+       -79.0,
+       31.0
+      ],
+      [
+       -75.9,
+       34.2
+      ],
+      [
+       -74.5,
+       35.1
+      ],
+      [
+       -74.0,
+       37.5
+      ],
+      [
+       -73.7,
+       39.4
+      ],
+      [
+       -73.5,
+       40.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1923,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     -73.8,
+     40.1
+    ],
+    "zoom": 7.5
+   },
+   "entities": [
+    {
+     "name": "William McCoy",
+     "wikidata": "Q1658466",
+     "role": "captain of the Tomoka"
+    },
+    {
+     "name": "United States Coast Guard",
+     "wikidata": "Q11224",
+     "role": "cutter Seneca",
+     "show": false
+    }
+   ],
+   "features": {
+    "capture": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "twelve-miles",
+   "title": "Twelve miles out",
+   "time": "21 April 1924",
+   "narrative": "An act of Congress of 21 April 1924 pushed the American limit from three miles to twelve. The move made the run harder for smaller, less seaworthy craft, and the Row had to anchor farther out, while a trade that still paid well went on with faster boats and wireless sets. Some ships were captured three or four times, and were sold back to their owners at auction after the trial, so the cost of getting caught was a business expense.",
+   "positions": {
+    "mccoy": {
+     "state": "hidden"
+    },
+    "cutter": {
+     "at": [
+      -73.65,
+      39.970136
+     ]
+    },
+    "spm-ship": {
+     "at": [
+      -73.65,
+      40.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "spm-ship",
+     "type": "trade",
+     "path": [
+      [
+       -56.178,
+       46.778
+      ],
+      [
+       -58.0,
+       45.7
+      ],
+      [
+       -59.0,
+       44.0
+      ],
+      [
+       -62.0,
+       42.8
+      ],
+      [
+       -65.6,
+       42.4
+      ],
+      [
+       -67.5,
+       41.2
+      ],
+      [
+       -70.0,
+       40.4
+      ],
+      [
+       -72.5,
+       40.2
+      ],
+      [
+       -73.65,
+       40.15
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1924,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     -73.8,
+     40.1
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "United States Congress",
+     "wikidata": "Q11268",
+     "role": "extended the limit"
+    },
+    {
+     "name": "United States Coast Guard",
+     "wikidata": "Q11224",
+     "role": "patrols"
+    }
+   ],
+   "features": {
+    "rowrow": {
+     "area": [
+      [
+       -73.9269,
+       39.3087
+      ],
+      [
+       -73.9594,
+       39.3056
+      ],
+      [
+       -73.9889,
+       39.3166
+      ],
+      [
+       -74.0061,
+       39.3381
+      ],
+      [
+       -74.0055,
+       39.3633
+      ],
+      [
+       -73.5563,
+       40.4636
+      ],
+      [
+       -73.528,
+       40.4896
+      ],
+      [
+       -73.4839,
+       40.4933
+      ],
+      [
+       -73.4554,
+       40.4795
+      ],
+      [
+       -73.4415,
+       40.4562
+      ],
+      [
+       -73.3427,
+       39.8907
+      ],
+      [
+       -73.7576,
+       39.3692
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "baltic",
+   "title": "The Baltic's Rum Row",
+   "time": "1925",
+   "narrative": "Spirit smuggling had a second centre in northern Europe. Finland banned alcohol totally from 1919 to 1931, Norway restricted liquor over 20 per cent from 1917 to 1927, and Sweden's Bratt system made drink scarce. Rectified spirit from Germany, Poland and the Netherlands left legally and tax-free on large ships from Hamburg, Tallinn, Kiel and especially the Free City of Danzig. The ships stayed in international waters and small boats landed the cargo. The 1925 Helsinki Convention failed to stop flags of convenience.",
+   "positions": {
+    "spirit-ship": {
+     "at": [
+      24.9,
+      60.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "spirit-ship",
+     "type": "trade",
+     "path": [
+      [
+       18.67,
+       54.4
+      ],
+      [
+       19.2,
+       55.0
+      ],
+      [
+       20.3,
+       57.0
+      ],
+      [
+       21.8,
+       58.0
+      ],
+      [
+       22.9,
+       59.2
+      ],
+      [
+       24.0,
+       59.9
+      ],
+      [
+       24.9,
+       60.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1925
+   },
+   "camera": {
+    "center": [
+     17.0,
+     57.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "role": "total ban 1919-1931",
+     "show": true
+    },
+    {
+     "name": "Free City of Danzig",
+     "wikidata": "Q216173",
+     "role": "main export port",
+     "show": true
+    },
+    {
+     "name": "Hamburg",
+     "wikidata": "Q1055",
+     "role": "spirit port"
+    }
+   ],
+   "features": {
+    "lane-kiel": {
+     "active": true,
+     "line": [
+      [
+       10.28,
+       54.45
+      ],
+      [
+       10.7394,
+       54.5009
+      ],
+      [
+       11.2,
+       54.55
+      ],
+      [
+       11.7705,
+       54.6591
+      ],
+      [
+       12.344,
+       54.7654
+      ],
+      [
+       12.9206,
+       54.8691
+      ],
+      [
+       13.5,
+       54.97
+      ],
+      [
+       14.1234,
+       55.0073
+      ],
+      [
+       14.748,
+       55.0414
+      ],
+      [
+       15.3735,
+       55.0723
+      ],
+      [
+       16.0,
+       55.1
+      ],
+      [
+       16.5029,
+       55.0441
+      ],
+      [
+       17.0045,
+       54.9862
+      ],
+      [
+       17.5045,
+       54.9261
+      ],
+      [
+       18.003,
+       54.8641
+      ],
+      [
+       18.5,
+       54.8
+      ],
+      [
+       18.6105,
+       54.625
+      ],
+      [
+       18.72,
+       54.45
+      ]
+     ]
+    },
+    "lane-baltic": {
+     "active": true,
+     "line": [
+      [
+       18.72,
+       54.45
+      ],
+      [
+       18.9584,
+       54.7252
+      ],
+      [
+       19.2,
+       55.0
+      ],
+      [
+       19.3756,
+       55.334
+      ],
+      [
+       19.5541,
+       55.6677
+      ],
+      [
+       19.7358,
+       56.0012
+      ],
+      [
+       19.9206,
+       56.3344
+      ],
+      [
+       20.1086,
+       56.6674
+      ],
+      [
+       20.3,
+       57.0
+      ],
+      [
+       20.6673,
+       57.2517
+      ],
+      [
+       21.0397,
+       57.5022
+      ],
+      [
+       21.4172,
+       57.7517
+      ],
+      [
+       21.8,
+       58.0
+      ],
+      [
+       22.068,
+       58.3009
+      ],
+      [
+       22.3406,
+       58.6012
+      ],
+      [
+       22.6179,
+       58.9009
+      ],
+      [
+       22.9,
+       59.2
+      ],
+      [
+       23.2616,
+       59.4344
+      ],
+      [
+       23.6282,
+       59.6677
+      ],
+      [
+       24.0,
+       59.9
+      ],
+      [
+       24.4493,
+       59.9508
+      ],
+      [
+       24.9,
+       60.0
+      ]
+     ]
+    },
+    "hamburg": {
+     "active": true
+    },
+    "kiel": {
+     "active": true
+    },
+    "danzig": {
+     "active": true
+    },
+    "tallinn": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ontario",
+   "title": "Ontario ends its law",
+   "time": "1927",
+   "narrative": "In 1927, after the Ferguson government won re-election on a promise to scrap the Ontario Temperance Act, the province replaced it with the Liquor Control Act and created the Liquor Control Board of Ontario. New Brunswick also dropped prohibition that year. The change did not close the export trade, since American buyers across the Detroit River still wanted whisky. From 1921 to 1925 five provinces had already repealed, and Quebec had legalised spirits in government stores.",
+   "positions": {
+    "spirit-ship": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "river-boats",
+     "type": "trade",
+     "path": [
+      [
+       -83.035,
+       42.317
+      ],
+      [
+       -83.041,
+       42.324
+      ],
+      [
+       -83.047,
+       42.332
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1927
+   },
+   "camera": {
+    "center": [
+     -83.04,
+     42.32
+    ],
+    "zoom": 10.0
+   },
+   "entities": [
+    {
+     "name": "Canada",
+     "wikidata": "Q16",
+     "role": "provinces repealing",
+     "show": true
+    },
+    {
+     "name": "Windsor",
+     "wikidata": "Q182625",
+     "role": "export point"
+    }
+   ]
+  },
+  {
+   "id": "wet-tide",
+   "title": "The wet tide rises",
+   "time": "1930-1931",
+   "narrative": "Nova Scotia dropped prohibition in 1930 after a referendum, and the Wickersham Commission's report of 7 January 1931 documented the widespread evasion of the law. In the same year Finland ended its total ban. The Depression made the case for taxed liquor, since alcohol had supplied about 14 per cent of public revenue before 1920. The rum-runners' ships had for years carried the news of how little the law could control.",
+   "date": {
+    "year": 1930,
+    "end": {
+     "year": 1931,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -62.0,
+     44.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Halifax",
+     "wikidata": "Q2141",
+     "role": "Nova Scotia's port"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "Wickersham report",
+     "show": true
+    }
+   ],
+   "features": {
+    "lane-baltic": {
+     "active": false
+    },
+    "lane-kiel": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "beer",
+   "title": "Beer and light wine return",
+   "time": "22 March 1933",
+   "narrative": "On 22 March 1933 Franklin Roosevelt signed the Cullen-Harrison Act, which let the United States make and sell 3.2 per cent beer and light wines, against the 0.5 per cent limit of the Volstead Act. Roosevelt had been elected in 1932 partly on a promise to end prohibition. Brewers such as the one in St Louis had 50,000 barrels ready on the first day. The smuggler's margin, which rested on a scarce legal supply, began to close.",
+   "date": {
+    "year": 1933,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     -90.0,
+     38.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Cullen-Harrison Act",
+     "wikidata": "Q4880101",
+     "role": "legalised 3.2% beer"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "repealing",
+     "show": true
+    }
+   ],
+   "features": {
+    "rowrow": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "repeal",
+   "title": "Repeal and what remained",
+   "time": "5 December 1933",
+   "narrative": "The Twenty-first Amendment was ratified on 5 December 1933, with Utah as the 36th state, and ended national prohibition. Many bootleggers and suppliers moved into legal liquor, and some crime syndicates took their protection rackets into the legal trade. The Rum Row off New Jersey emptied, the Saint-Pierre trade lost its main buyer, and the Detroit River lost its brisk night traffic. In the north of Europe, controls on alcohol went on with their own cycles.",
+   "date": {
+    "year": 1933,
+    "month": 12
+   },
+   "camera": {
+    "center": [
+     -77.0,
+     36.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Twenty-first Amendment",
+     "wikidata": "Q213443",
+     "role": "repealed prohibition"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "end of prohibition",
+     "show": true
+    }
+   ],
+   "features": {
+    "lane-bimini": {
+     "active": false
+    },
+    "lane-nassau": {
+     "active": false
+    },
+    "lane-spm": {
+     "active": false
+    },
+    "lane-detroit": {
+     "active": false
+    },
+    "lane-gulf": {
+     "active": false
+    },
+    "lane-mex": {
+     "active": false
+    },
+    "lane-west": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

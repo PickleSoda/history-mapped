@@ -1,0 +1,3406 @@
+{
+ "schema": 3,
+ "slug": "french-connection",
+ "kind": "trade_route",
+ "entity": {
+  "name": "French Connection",
+  "wikidata": "Q1083386"
+ },
+ "title": "The French Connection, 1937-1982",
+ "date_label": "1937-1982",
+ "year": 1937,
+ "period": {
+  "start": {
+   "year": 1937
+  },
+  "end": {
+   "year": 1982,
+   "month": 1
+  }
+ },
+ "camera": {
+  "center": [
+   10.0,
+   40.0
+  ],
+  "zoom": 3.0
+ },
+ "intro": "The French Connection was the smuggling chain that took heroin from Indochina and then Turkey to Marseille, where Corsican gangs refined it, and on to the United States and Canada. Heroin laboratories were first found near Marseille in 1937. The trade reached its peak in the 1960s, when French traffickers supplied the United States with 80 percent of its heroin, and was dismantled in the early 1970s after Turkey banned the poppy and French and American police shut the laboratories. The story follows the route, the seizures that mark it, the gangs and the roundups, to the death of Marcel Francisci in 1982.",
+ "outcome": "Turkey's poppy ban of 1971 and the 1972-73 raids on Marseille laboratories broke the chain; the Corsican old guard faded by 1982.",
+ "uncertainty": "Every sea lane (Istanbul, Beirut or Marseille to New York or Miami) is reconstructed; the sources name ports and ships, not courses. The Turkish poppy area, the Marseille laboratory area and the gang-war zone are rough areas drawn around named places. Step dates for the late 1940s supply are an approximation of the article's undated account. The part played by Jean Jehan rests on the testimony of Sonny Grosso and William Friedkin, and the Wikipedia article gives no firm date for the end of the network.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Smuggling lane (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Poppy, laboratory and gang-war areas",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "French Connection - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/French_Connection",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "c",
+   "name": "The Corsican network",
+   "color": "#b91c1c"
+  }
+ ],
+ "units": [
+  {
+   "id": "base",
+   "side": "c",
+   "kind": "caravan",
+   "label": "Morphine base"
+  },
+  {
+   "id": "liner",
+   "side": "c",
+   "kind": "merchant_ship",
+   "label": "Heroin crossing by liner"
+  },
+  {
+   "id": "boat",
+   "side": "c",
+   "kind": "ship",
+   "label": "Shrimp boat Caprice des Temps"
+  }
+ ],
+ "features": [
+  {
+   "id": "marseille",
+   "kind": "port",
+   "label": "Marseille",
+   "at": [
+    5.376,
+    43.297
+   ],
+   "active": false,
+   "entity": {
+    "name": "Marseille",
+    "wikidata": "Q23482"
+   }
+  },
+  {
+   "id": "ajaccio",
+   "kind": "city",
+   "label": "Corsica (Ajaccio)",
+   "at": [
+    8.74,
+    41.92
+   ],
+   "active": false
+  },
+  {
+   "id": "istanbul",
+   "kind": "port",
+   "label": "Istanbul",
+   "at": [
+    28.98,
+    41.01
+   ],
+   "active": false
+  },
+  {
+   "id": "beirut",
+   "kind": "port",
+   "label": "Beirut",
+   "at": [
+    35.513,
+    33.887
+   ],
+   "active": false,
+   "entity": {
+    "name": "Beirut",
+    "wikidata": "Q3820"
+   }
+  },
+  {
+   "id": "saigon",
+   "kind": "port",
+   "label": "Saigon",
+   "at": [
+    106.7,
+    10.78
+   ],
+   "active": false
+  },
+  {
+   "id": "palermo",
+   "kind": "city",
+   "label": "Palermo",
+   "at": [
+    13.361,
+    38.116
+   ],
+   "active": false,
+   "entity": {
+    "name": "Palermo",
+    "wikidata": "Q2656"
+   }
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.352,
+    48.857
+   ],
+   "active": false,
+   "entity": {
+    "name": "Paris",
+    "wikidata": "Q90"
+   }
+  },
+  {
+   "id": "newyork",
+   "kind": "port",
+   "label": "New York",
+   "at": [
+    -74.006,
+    40.713
+   ],
+   "active": false,
+   "entity": {
+    "name": "New York City",
+    "wikidata": "Q60"
+   }
+  },
+  {
+   "id": "miami",
+   "kind": "port",
+   "label": "Miami",
+   "at": [
+    -80.194,
+    25.774
+   ],
+   "active": false,
+   "entity": {
+    "name": "Miami",
+    "wikidata": "Q8652"
+   }
+  },
+  {
+   "id": "atlanta",
+   "kind": "city",
+   "label": "Atlanta",
+   "at": [
+    -84.39,
+    33.754
+   ],
+   "active": false,
+   "entity": {
+    "name": "Atlanta",
+    "wikidata": "Q23556"
+   }
+  },
+  {
+   "id": "r-turkey",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Istanbul to Marseille (reconstructed)",
+   "line": [
+    [
+     28.98,
+     41.01
+    ],
+    [
+     28.1118,
+     40.6964
+    ],
+    [
+     27.2518,
+     40.3764
+    ],
+    [
+     26.4,
+     40.05
+    ],
+    [
+     26.0394,
+     39.3391
+    ],
+    [
+     25.6861,
+     38.6271
+    ],
+    [
+     25.3397,
+     37.914
+    ],
+    [
+     25.0,
+     37.2
+    ],
+    [
+     24.3275,
+     36.8704
+    ],
+    [
+     23.6609,
+     36.537
+    ],
+    [
+     23.0,
+     36.2
+    ],
+    [
+     22.0144,
+     36.4374
+    ],
+    [
+     21.0229,
+     36.6667
+    ],
+    [
+     20.0255,
+     36.8877
+    ],
+    [
+     19.0225,
+     37.1003
+    ],
+    [
+     18.0139,
+     37.3045
+    ],
+    [
+     17.0,
+     37.5
+    ],
+    [
+     15.9949,
+     37.4169
+    ],
+    [
+     14.9921,
+     37.3253
+    ],
+    [
+     13.9919,
+     37.2252
+    ],
+    [
+     12.9945,
+     37.1168
+    ],
+    [
+     12.0,
+     37.0
+    ],
+    [
+     11.1741,
+     37.3392
+    ],
+    [
+     10.3408,
+     37.6725
+    ],
+    [
+     9.5,
+     38.0
+    ],
+    [
+     9.0132,
+     38.6282
+    ],
+    [
+     8.5178,
+     39.2543
+    ],
+    [
+     8.0135,
+     39.8782
+    ],
+    [
+     7.5,
+     40.5
+    ],
+    [
+     6.9443,
+     41.1361
+    ],
+    [
+     6.3778,
+     41.7695
+    ],
+    [
+     5.8,
+     42.4
+    ],
+    [
+     5.5895,
+     42.8487
+    ],
+    [
+     5.376,
+     43.297
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "r-beirut",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Beirut to Marseille (reconstructed)",
+   "line": [
+    [
+     35.513,
+     33.887
+    ],
+    [
+     34.6781,
+     34.0303
+    ],
+    [
+     33.8404,
+     34.168
+    ],
+    [
+     33.0,
+     34.3
+    ],
+    [
+     31.9974,
+     34.2703
+    ],
+    [
+     30.9955,
+     34.2325
+    ],
+    [
+     29.9947,
+     34.1865
+    ],
+    [
+     28.995,
+     34.1324
+    ],
+    [
+     27.9967,
+     34.0702
+    ],
+    [
+     27.0,
+     34.0
+    ],
+    [
+     26.0021,
+     34.0562
+    ],
+    [
+     25.0029,
+     34.1043
+    ],
+    [
+     24.0027,
+     34.1443
+    ],
+    [
+     23.0017,
+     34.1762
+    ],
+    [
+     22.0,
+     34.2
+    ],
+    [
+     21.0177,
+     34.5762
+    ],
+    [
+     20.0265,
+     34.9445
+    ],
+    [
+     19.0265,
+     35.3047
+    ],
+    [
+     18.0177,
+     35.6566
+    ],
+    [
+     17.0,
+     36.0
+    ],
+    [
+     16.0105,
+     36.2166
+    ],
+    [
+     15.0156,
+     36.425
+    ],
+    [
+     14.0154,
+     36.6251
+    ],
+    [
+     13.0102,
+     36.8168
+    ],
+    [
+     12.0,
+     37.0
+    ],
+    [
+     11.1741,
+     37.3392
+    ],
+    [
+     10.3408,
+     37.6725
+    ],
+    [
+     9.5,
+     38.0
+    ],
+    [
+     9.0132,
+     38.6282
+    ],
+    [
+     8.5178,
+     39.2543
+    ],
+    [
+     8.0135,
+     39.8782
+    ],
+    [
+     7.5,
+     40.5
+    ],
+    [
+     6.9443,
+     41.1361
+    ],
+    [
+     6.3778,
+     41.7695
+    ],
+    [
+     5.8,
+     42.4
+    ],
+    [
+     5.5895,
+     42.8487
+    ],
+    [
+     5.376,
+     43.297
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "r-atl",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Marseille to New York (reconstructed)",
+   "line": [
+    [
+     5.376,
+     43.297
+    ],
+    [
+     5.3094,
+     42.4976
+    ],
+    [
+     5.2445,
+     41.6981
+    ],
+    [
+     5.1812,
+     40.8987
+    ],
+    [
+     5.1194,
+     40.0991
+    ],
+    [
+     5.059,
+     39.2996
+    ],
+    [
+     5.0,
+     38.5
+    ],
+    [
+     3.9839,
+     38.2171
+    ],
+    [
+     2.9757,
+     37.9254
+    ],
+    [
+     1.9756,
+     37.6253
+    ],
+    [
+     0.9837,
+     37.3167
+    ],
+    [
+     0.0,
+     37.0
+    ],
+    [
+     -0.9432,
+     36.8516
+    ],
+    [
+     -1.8826,
+     36.6959
+    ],
+    [
+     -2.8181,
+     36.5327
+    ],
+    [
+     -3.7496,
+     36.3623
+    ],
+    [
+     -4.6769,
+     36.1847
+    ],
+    [
+     -5.6,
+     36.0
+    ],
+    [
+     -6.4417,
+     36.259
+    ],
+    [
+     -7.289,
+     36.5121
+    ],
+    [
+     -8.1418,
+     36.7591
+    ],
+    [
+     -9.0,
+     37.0
+    ],
+    [
+     -10.0548,
+     37.2491
+    ],
+    [
+     -11.1165,
+     37.4887
+    ],
+    [
+     -12.1849,
+     37.7188
+    ],
+    [
+     -13.2598,
+     37.9392
+    ],
+    [
+     -14.341,
+     38.1497
+    ],
+    [
+     -15.4284,
+     38.3503
+    ],
+    [
+     -16.5216,
+     38.5408
+    ],
+    [
+     -17.6205,
+     38.7211
+    ],
+    [
+     -18.7247,
+     38.891
+    ],
+    [
+     -19.8341,
+     39.0505
+    ],
+    [
+     -20.9484,
+     39.1994
+    ],
+    [
+     -22.0672,
+     39.3377
+    ],
+    [
+     -23.1903,
+     39.4652
+    ],
+    [
+     -24.3173,
+     39.5818
+    ],
+    [
+     -25.448,
+     39.6876
+    ],
+    [
+     -26.5819,
+     39.7824
+    ],
+    [
+     -27.7188,
+     39.866
+    ],
+    [
+     -28.8583,
+     39.9386
+    ],
+    [
+     -30.0,
+     40.0
+    ],
+    [
+     -31.1258,
+     40.1625
+    ],
+    [
+     -32.2569,
+     40.314
+    ],
+    [
+     -33.3928,
+     40.4545
+    ],
+    [
+     -34.5333,
+     40.5838
+    ],
+    [
+     -35.6781,
+     40.7019
+    ],
+    [
+     -36.8267,
+     40.8086
+    ],
+    [
+     -37.9788,
+     40.9038
+    ],
+    [
+     -39.1341,
+     40.9876
+    ],
+    [
+     -40.292,
+     41.0598
+    ],
+    [
+     -41.4524,
+     41.1204
+    ],
+    [
+     -42.6146,
+     41.1694
+    ],
+    [
+     -43.7784,
+     41.2066
+    ],
+    [
+     -44.9433,
+     41.2322
+    ],
+    [
+     -46.1089,
+     41.2459
+    ],
+    [
+     -47.2748,
+     41.2479
+    ],
+    [
+     -48.4405,
+     41.2382
+    ],
+    [
+     -49.6057,
+     41.2167
+    ],
+    [
+     -50.7699,
+     41.1835
+    ],
+    [
+     -51.9327,
+     41.1385
+    ],
+    [
+     -53.0938,
+     41.0819
+    ],
+    [
+     -54.2526,
+     41.0136
+    ],
+    [
+     -55.4088,
+     40.9338
+    ],
+    [
+     -56.562,
+     40.8424
+    ],
+    [
+     -57.7119,
+     40.7396
+    ],
+    [
+     -58.858,
+     40.6255
+    ],
+    [
+     -60.0,
+     40.5
+    ],
+    [
+     -61.1521,
+     40.4339
+    ],
+    [
+     -62.3017,
+     40.3564
+    ],
+    [
+     -63.4484,
+     40.2675
+    ],
+    [
+     -64.592,
+     40.1674
+    ],
+    [
+     -65.732,
+     40.056
+    ],
+    [
+     -66.8681,
+     39.9335
+    ],
+    [
+     -68.0,
+     39.8
+    ],
+    [
+     -69.0932,
+     39.9207
+    ],
+    [
+     -70.1902,
+     40.0312
+    ],
+    [
+     -71.2905,
+     40.1313
+    ],
+    [
+     -72.3939,
+     40.2209
+    ],
+    [
+     -73.5,
+     40.3
+    ],
+    [
+     -74.006,
+     40.713
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "r-miami",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Marseille to Miami (reconstructed)",
+   "line": [
+    [
+     5.376,
+     43.297
+    ],
+    [
+     5.3094,
+     42.4976
+    ],
+    [
+     5.2445,
+     41.6981
+    ],
+    [
+     5.1812,
+     40.8987
+    ],
+    [
+     5.1194,
+     40.0991
+    ],
+    [
+     5.059,
+     39.2996
+    ],
+    [
+     5.0,
+     38.5
+    ],
+    [
+     3.9839,
+     38.2171
+    ],
+    [
+     2.9757,
+     37.9254
+    ],
+    [
+     1.9756,
+     37.6253
+    ],
+    [
+     0.9837,
+     37.3167
+    ],
+    [
+     0.0,
+     37.0
+    ],
+    [
+     -0.9432,
+     36.8516
+    ],
+    [
+     -1.8826,
+     36.6959
+    ],
+    [
+     -2.8181,
+     36.5327
+    ],
+    [
+     -3.7496,
+     36.3623
+    ],
+    [
+     -4.6769,
+     36.1847
+    ],
+    [
+     -5.6,
+     36.0
+    ],
+    [
+     -6.4417,
+     36.259
+    ],
+    [
+     -7.289,
+     36.5121
+    ],
+    [
+     -8.1418,
+     36.7591
+    ],
+    [
+     -9.0,
+     37.0
+    ],
+    [
+     -10.1047,
+     36.9009
+    ],
+    [
+     -11.2064,
+     36.7917
+    ],
+    [
+     -12.3048,
+     36.6723
+    ],
+    [
+     -13.3996,
+     36.5429
+    ],
+    [
+     -14.4907,
+     36.4035
+    ],
+    [
+     -15.5777,
+     36.2542
+    ],
+    [
+     -16.6604,
+     36.0951
+    ],
+    [
+     -17.7386,
+     35.9263
+    ],
+    [
+     -18.8121,
+     35.7479
+    ],
+    [
+     -19.8807,
+     35.56
+    ],
+    [
+     -20.9442,
+     35.3628
+    ],
+    [
+     -22.0023,
+     35.1562
+    ],
+    [
+     -23.055,
+     34.9405
+    ],
+    [
+     -24.102,
+     34.7158
+    ],
+    [
+     -25.1432,
+     34.4822
+    ],
+    [
+     -26.1785,
+     34.2398
+    ],
+    [
+     -27.2078,
+     33.9887
+    ],
+    [
+     -28.2309,
+     33.7291
+    ],
+    [
+     -29.2477,
+     33.4612
+    ],
+    [
+     -30.2582,
+     33.185
+    ],
+    [
+     -31.2622,
+     32.9006
+    ],
+    [
+     -32.2597,
+     32.6083
+    ],
+    [
+     -33.2506,
+     32.3082
+    ],
+    [
+     -34.2349,
+     32.0004
+    ],
+    [
+     -35.2126,
+     31.685
+    ],
+    [
+     -36.1835,
+     31.3623
+    ],
+    [
+     -37.1477,
+     31.0322
+    ],
+    [
+     -38.1052,
+     30.6951
+    ],
+    [
+     -39.056,
+     30.351
+    ],
+    [
+     -40.0,
+     30.0
+    ],
+    [
+     -41.0089,
+     30.0441
+    ],
+    [
+     -42.0187,
+     30.0805
+    ],
+    [
+     -43.0291,
+     30.1092
+    ],
+    [
+     -44.04,
+     30.1302
+    ],
+    [
+     -45.0513,
+     30.1434
+    ],
+    [
+     -46.0628,
+     30.1488
+    ],
+    [
+     -47.0743,
+     30.1465
+    ],
+    [
+     -48.0857,
+     30.1365
+    ],
+    [
+     -49.0968,
+     30.1187
+    ],
+    [
+     -50.1074,
+     30.0931
+    ],
+    [
+     -51.1175,
+     30.0599
+    ],
+    [
+     -52.1268,
+     30.0189
+    ],
+    [
+     -53.1351,
+     29.9702
+    ],
+    [
+     -54.1424,
+     29.9138
+    ],
+    [
+     -55.1485,
+     29.8498
+    ],
+    [
+     -56.1533,
+     29.7782
+    ],
+    [
+     -57.1565,
+     29.699
+    ],
+    [
+     -58.1581,
+     29.6123
+    ],
+    [
+     -59.1578,
+     29.518
+    ],
+    [
+     -60.1556,
+     29.4163
+    ],
+    [
+     -61.1514,
+     29.3072
+    ],
+    [
+     -62.145,
+     29.1906
+    ],
+    [
+     -63.1362,
+     29.0668
+    ],
+    [
+     -64.125,
+     28.9357
+    ],
+    [
+     -65.1112,
+     28.7974
+    ],
+    [
+     -66.0948,
+     28.652
+    ],
+    [
+     -67.0755,
+     28.4994
+    ],
+    [
+     -68.0534,
+     28.3399
+    ],
+    [
+     -69.0282,
+     28.1734
+    ],
+    [
+     -70.0,
+     28.0
+    ],
+    [
+     -71.0035,
+     27.9734
+    ],
+    [
+     -72.0064,
+     27.9395
+    ],
+    [
+     -73.0086,
+     27.8983
+    ],
+    [
+     -74.01,
+     27.8499
+    ],
+    [
+     -75.0104,
+     27.7942
+    ],
+    [
+     -76.0098,
+     27.7314
+    ],
+    [
+     -77.0079,
+     27.6614
+    ],
+    [
+     -78.0047,
+     27.5843
+    ],
+    [
+     -79.0,
+     27.5
+    ],
+    [
+     -79.303,
+     26.934
+    ],
+    [
+     -79.603,
+     26.3673
+    ],
+    [
+     -79.9,
+     25.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "poppy",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Turkish poppy lands (rough)",
+   "area": [
+    [
+     29.7012,
+     37.2846
+    ],
+    [
+     29.2992,
+     37.2845
+    ],
+    [
+     29.0616,
+     37.3871
+    ],
+    [
+     28.8426,
+     37.6557
+    ],
+    [
+     28.8226,
+     37.8701
+    ],
+    [
+     29.8355,
+     40.1808
+    ],
+    [
+     30.1693,
+     40.4769
+    ],
+    [
+     30.6794,
+     40.5219
+    ],
+    [
+     35.2102,
+     39.5143
+    ],
+    [
+     35.5482,
+     39.3323
+    ],
+    [
+     35.671,
+     39.1407
+    ],
+    [
+     35.6549,
+     38.8227
+    ],
+    [
+     35.2944,
+     38.5119
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "labs",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Marseille laboratory area",
+   "area": [
+    [
+     6.095,
+     43.3293
+    ],
+    [
+     6.2346,
+     43.2149
+    ],
+    [
+     6.2497,
+     43.0134
+    ],
+    [
+     6.0697,
+     42.8605
+    ],
+    [
+     5.7956,
+     42.8412
+    ],
+    [
+     5.2078,
+     43.0567
+    ],
+    [
+     4.7796,
+     43.2829
+    ],
+    [
+     4.6528,
+     43.4038
+    ],
+    [
+     4.6358,
+     43.5554
+    ],
+    [
+     4.7892,
+     43.7225
+    ],
+    [
+     5.0602,
+     43.7663
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "war",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Marseille gang war",
+   "area": [
+    [
+     6.095,
+     43.3293
+    ],
+    [
+     6.2346,
+     43.2149
+    ],
+    [
+     6.2497,
+     43.0134
+    ],
+    [
+     6.0697,
+     42.8605
+    ],
+    [
+     5.7956,
+     42.8412
+    ],
+    [
+     5.2078,
+     43.0567
+    ],
+    [
+     4.7796,
+     43.2829
+    ],
+    [
+     4.6528,
+     43.4038
+    ],
+    [
+     4.6358,
+     43.5554
+    ],
+    [
+     4.7892,
+     43.7225
+    ],
+    [
+     5.0602,
+     43.7663
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  }
+ ],
+ "steps": [
+  {
+   "id": "labs",
+   "title": "Heroin labs found at Marseille",
+   "time": "1937",
+   "narrative": "In 1937 French police found illegal heroin laboratories near Marseille. They were run by the Corsican gang leader Paul Carbone, and the discovery named the city as a refining centre. Corsican underworld figures had already made and sold heroin for years, chiefly for the United States. Marseille suited the trade: it was one of the busiest ports of the western Mediterranean, ships came in from poppy-growing lands, and its heroin was reckoned to be of high quality. The network later took the name the French Connection.",
+   "date": {
+    "year": 1937
+   },
+   "camera": {
+    "center": [
+     6.5,
+     42.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "France",
+     "wikidata": "Q142",
+     "role": "home of the laboratories",
+     "show": false
+    },
+    {
+     "name": "Marseille",
+     "wikidata": "Q23482",
+     "role": "refining port"
+    },
+    {
+     "name": "Paul Carbone",
+     "wikidata": "Q457565",
+     "role": "Corsican gang leader"
+    },
+    {
+     "name": "Corsica",
+     "wikidata": "Q14112",
+     "role": "home of the gangs"
+    }
+   ],
+   "features": {
+    "marseille": {
+     "active": true
+    },
+    "ajaccio": {
+     "active": true
+    },
+    "labs": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "guerini",
+   "title": "Carbone's death and the Guérini clan",
+   "time": "December 1943",
+   "narrative": "Paul Carbone died on 16 December 1943. His partner François Spirito is named beside him as a head of the operation. The Guérini clan then became the ruling dynasty of the Corsican Unione Corse and organised the smuggling of opium from Turkey and other Middle Eastern countries. After the Second World War the Corsican gang was protected by the CIA and the French SDECE, in return for helping keep French Communists from taking the Old Port of Marseille.",
+   "date": {
+    "year": 1943,
+    "month": 12,
+    "end": {
+     "year": 1947,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     6.5,
+     42.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "France",
+     "wikidata": "Q142",
+     "show": false
+    },
+    {
+     "name": "Marseille",
+     "wikidata": "Q23482",
+     "role": "Old Port, contested"
+    },
+    {
+     "name": "Paul Carbone",
+     "wikidata": "Q457565",
+     "role": "died 1943"
+    },
+    {
+     "name": "François Spirito",
+     "wikidata": "Q1451196",
+     "role": "associate of Carbone"
+    },
+    {
+     "name": "Central Intelligence Agency",
+     "wikidata": "Q37230",
+     "role": "protected the gang after the war"
+    }
+   ],
+   "features": {
+    "marseille": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "supply",
+   "title": "Opium from Turkey and the Near East",
+   "time": "Late 1940s",
+   "narrative": "Raw material for American heroin came from Indochina, then Turkey. Turkish farmers held licences to grow poppies for legal drug firms, but many sold their surplus to the underworld. Morphine base was carried to Marseille from the Near East and the Far East, by ships calling at the port, and refined in the Corsican laboratories. The courses drawn here, from Istanbul and Beirut, are reconstructions: the sources name the ports and not the sea lanes. The poppy area is shown only roughly.",
+   "positions": {
+    "base": {
+     "at": [
+      28.98,
+      41.01
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "base",
+     "type": "trade",
+     "path": [
+      [
+       30.54,
+       38.76
+      ],
+      [
+       30.0,
+       39.8
+      ],
+      [
+       28.98,
+       41.01
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      106.7,
+      10.78
+     ],
+     "text": "Indochina: the earlier source",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "end": {
+     "year": 1950
+    }
+   },
+   "camera": {
+    "center": [
+     20.0,
+     38.0
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "role": "source of the opium",
+     "show": true
+    },
+    {
+     "name": "Beirut",
+     "wikidata": "Q3820",
+     "role": "morphine base port"
+    },
+    {
+     "name": "Marseille",
+     "wikidata": "Q23482",
+     "role": "refining port"
+    },
+    {
+     "name": "Near East",
+     "wikidata": "Q48214",
+     "role": "supply region"
+    }
+   ],
+   "features": {
+    "istanbul": {
+     "active": true
+    },
+    "beirut": {
+     "active": true
+    },
+    "saigon": {
+     "active": true
+    },
+    "poppy": {
+     "active": true,
+     "area": [
+      [
+       29.7012,
+       37.2846
+      ],
+      [
+       29.2992,
+       37.2845
+      ],
+      [
+       29.0616,
+       37.3871
+      ],
+      [
+       28.8426,
+       37.6557
+      ],
+      [
+       28.8226,
+       37.8701
+      ],
+      [
+       29.8355,
+       40.1808
+      ],
+      [
+       30.1693,
+       40.4769
+      ],
+      [
+       30.6794,
+       40.5219
+      ],
+      [
+       35.2102,
+       39.5143
+      ],
+      [
+       35.5482,
+       39.3323
+      ],
+      [
+       35.671,
+       39.1407
+      ],
+      [
+       35.6549,
+       38.8227
+      ],
+      [
+       35.2944,
+       38.5119
+      ]
+     ]
+    },
+    "r-turkey": {
+     "active": true,
+     "line": [
+      [
+       28.98,
+       41.01
+      ],
+      [
+       28.1118,
+       40.6964
+      ],
+      [
+       27.2518,
+       40.3764
+      ],
+      [
+       26.4,
+       40.05
+      ],
+      [
+       26.0394,
+       39.3391
+      ],
+      [
+       25.6861,
+       38.6271
+      ],
+      [
+       25.3397,
+       37.914
+      ],
+      [
+       25.0,
+       37.2
+      ],
+      [
+       24.3275,
+       36.8704
+      ],
+      [
+       23.6609,
+       36.537
+      ],
+      [
+       23.0,
+       36.2
+      ],
+      [
+       22.0144,
+       36.4374
+      ],
+      [
+       21.0229,
+       36.6667
+      ],
+      [
+       20.0255,
+       36.8877
+      ],
+      [
+       19.0225,
+       37.1003
+      ],
+      [
+       18.0139,
+       37.3045
+      ],
+      [
+       17.0,
+       37.5
+      ],
+      [
+       15.9949,
+       37.4169
+      ],
+      [
+       14.9921,
+       37.3253
+      ],
+      [
+       13.9919,
+       37.2252
+      ],
+      [
+       12.9945,
+       37.1168
+      ],
+      [
+       12.0,
+       37.0
+      ],
+      [
+       11.1741,
+       37.3392
+      ],
+      [
+       10.3408,
+       37.6725
+      ],
+      [
+       9.5,
+       38.0
+      ],
+      [
+       9.0132,
+       38.6282
+      ],
+      [
+       8.5178,
+       39.2543
+      ],
+      [
+       8.0135,
+       39.8782
+      ],
+      [
+       7.5,
+       40.5
+      ],
+      [
+       6.9443,
+       41.1361
+      ],
+      [
+       6.3778,
+       41.7695
+      ],
+      [
+       5.8,
+       42.4
+      ],
+      [
+       5.5895,
+       42.8487
+      ],
+      [
+       5.376,
+       43.297
+      ]
+     ]
+    },
+    "r-beirut": {
+     "active": true,
+     "line": [
+      [
+       35.513,
+       33.887
+      ],
+      [
+       34.6781,
+       34.0303
+      ],
+      [
+       33.8404,
+       34.168
+      ],
+      [
+       33.0,
+       34.3
+      ],
+      [
+       31.9974,
+       34.2703
+      ],
+      [
+       30.9955,
+       34.2325
+      ],
+      [
+       29.9947,
+       34.1865
+      ],
+      [
+       28.995,
+       34.1324
+      ],
+      [
+       27.9967,
+       34.0702
+      ],
+      [
+       27.0,
+       34.0
+      ],
+      [
+       26.0021,
+       34.0562
+      ],
+      [
+       25.0029,
+       34.1043
+      ],
+      [
+       24.0027,
+       34.1443
+      ],
+      [
+       23.0017,
+       34.1762
+      ],
+      [
+       22.0,
+       34.2
+      ],
+      [
+       21.0177,
+       34.5762
+      ],
+      [
+       20.0265,
+       34.9445
+      ],
+      [
+       19.0265,
+       35.3047
+      ],
+      [
+       18.0177,
+       35.6566
+      ],
+      [
+       17.0,
+       36.0
+      ],
+      [
+       16.0105,
+       36.2166
+      ],
+      [
+       15.0156,
+       36.425
+      ],
+      [
+       14.0154,
+       36.6251
+      ],
+      [
+       13.0102,
+       36.8168
+      ],
+      [
+       12.0,
+       37.0
+      ],
+      [
+       11.1741,
+       37.3392
+      ],
+      [
+       10.3408,
+       37.6725
+      ],
+      [
+       9.5,
+       38.0
+      ],
+      [
+       9.0132,
+       38.6282
+      ],
+      [
+       8.5178,
+       39.2543
+      ],
+      [
+       8.0135,
+       39.8782
+      ],
+      [
+       7.5,
+       40.5
+      ],
+      [
+       6.9443,
+       41.1361
+      ],
+      [
+       6.3778,
+       41.7695
+      ],
+      [
+       5.8,
+       42.4
+      ],
+      [
+       5.5895,
+       42.8487
+      ],
+      [
+       5.376,
+       43.297
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "seizures",
+   "title": "Seizures reach New York",
+   "time": "February 1947 - January 1949",
+   "narrative": "The first notable post-war seizure came in New York on 5 February 1947: seven pounds of heroin, taken from a Corsican sailor leaving a ship from France. On 17 March 1947 officers found 28 pounds on the French liner St. Tropez, and on 7 January 1949 more than 50 pounds of opium and heroin on the French ship Batista. The finds showed the French underworld growing in skill and volume, and they fixed the Marseille to New York crossing as the trade's main artery.",
+   "positions": {
+    "base": {
+     "state": "hidden"
+    },
+    "liner": {
+     "at": [
+      -74.006,
+      40.713
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "liner",
+     "type": "sail",
+     "path": [
+      [
+       5.376,
+       43.297
+      ],
+      [
+       5.0,
+       38.5
+      ],
+      [
+       0.0,
+       37.0
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       -9.0,
+       37.0
+      ],
+      [
+       -30.0,
+       40.0
+      ],
+      [
+       -60.0,
+       40.5
+      ],
+      [
+       -68.0,
+       39.8
+      ],
+      [
+       -73.5,
+       40.3
+      ],
+      [
+       -74.006,
+       40.713
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1947,
+    "month": 2,
+    "end": {
+     "year": 1949,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -35.0,
+     40.0
+    ],
+    "zoom": 2.6
+   },
+   "entities": [
+    {
+     "name": "New York City",
+     "wikidata": "Q60",
+     "role": "port of arrival",
+     "show": false
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "destination",
+     "show": true
+    },
+    {
+     "name": "France",
+     "wikidata": "Q142",
+     "show": false
+    }
+   ],
+   "features": {
+    "newyork": {
+     "active": true
+    },
+    "r-atl": {
+     "active": true,
+     "line": [
+      [
+       5.376,
+       43.297
+      ],
+      [
+       5.3094,
+       42.4976
+      ],
+      [
+       5.2445,
+       41.6981
+      ],
+      [
+       5.1812,
+       40.8987
+      ],
+      [
+       5.1194,
+       40.0991
+      ],
+      [
+       5.059,
+       39.2996
+      ],
+      [
+       5.0,
+       38.5
+      ],
+      [
+       3.9839,
+       38.2171
+      ],
+      [
+       2.9757,
+       37.9254
+      ],
+      [
+       1.9756,
+       37.6253
+      ],
+      [
+       0.9837,
+       37.3167
+      ],
+      [
+       0.0,
+       37.0
+      ],
+      [
+       -0.9432,
+       36.8516
+      ],
+      [
+       -1.8826,
+       36.6959
+      ],
+      [
+       -2.8181,
+       36.5327
+      ],
+      [
+       -3.7496,
+       36.3623
+      ],
+      [
+       -4.6769,
+       36.1847
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       -6.4417,
+       36.259
+      ],
+      [
+       -7.289,
+       36.5121
+      ],
+      [
+       -8.1418,
+       36.7591
+      ],
+      [
+       -9.0,
+       37.0
+      ],
+      [
+       -10.0548,
+       37.2491
+      ],
+      [
+       -11.1165,
+       37.4887
+      ],
+      [
+       -12.1849,
+       37.7188
+      ],
+      [
+       -13.2598,
+       37.9392
+      ],
+      [
+       -14.341,
+       38.1497
+      ],
+      [
+       -15.4284,
+       38.3503
+      ],
+      [
+       -16.5216,
+       38.5408
+      ],
+      [
+       -17.6205,
+       38.7211
+      ],
+      [
+       -18.7247,
+       38.891
+      ],
+      [
+       -19.8341,
+       39.0505
+      ],
+      [
+       -20.9484,
+       39.1994
+      ],
+      [
+       -22.0672,
+       39.3377
+      ],
+      [
+       -23.1903,
+       39.4652
+      ],
+      [
+       -24.3173,
+       39.5818
+      ],
+      [
+       -25.448,
+       39.6876
+      ],
+      [
+       -26.5819,
+       39.7824
+      ],
+      [
+       -27.7188,
+       39.866
+      ],
+      [
+       -28.8583,
+       39.9386
+      ],
+      [
+       -30.0,
+       40.0
+      ],
+      [
+       -31.1258,
+       40.1625
+      ],
+      [
+       -32.2569,
+       40.314
+      ],
+      [
+       -33.3928,
+       40.4545
+      ],
+      [
+       -34.5333,
+       40.5838
+      ],
+      [
+       -35.6781,
+       40.7019
+      ],
+      [
+       -36.8267,
+       40.8086
+      ],
+      [
+       -37.9788,
+       40.9038
+      ],
+      [
+       -39.1341,
+       40.9876
+      ],
+      [
+       -40.292,
+       41.0598
+      ],
+      [
+       -41.4524,
+       41.1204
+      ],
+      [
+       -42.6146,
+       41.1694
+      ],
+      [
+       -43.7784,
+       41.2066
+      ],
+      [
+       -44.9433,
+       41.2322
+      ],
+      [
+       -46.1089,
+       41.2459
+      ],
+      [
+       -47.2748,
+       41.2479
+      ],
+      [
+       -48.4405,
+       41.2382
+      ],
+      [
+       -49.6057,
+       41.2167
+      ],
+      [
+       -50.7699,
+       41.1835
+      ],
+      [
+       -51.9327,
+       41.1385
+      ],
+      [
+       -53.0938,
+       41.0819
+      ],
+      [
+       -54.2526,
+       41.0136
+      ],
+      [
+       -55.4088,
+       40.9338
+      ],
+      [
+       -56.562,
+       40.8424
+      ],
+      [
+       -57.7119,
+       40.7396
+      ],
+      [
+       -58.858,
+       40.6255
+      ],
+      [
+       -60.0,
+       40.5
+      ],
+      [
+       -61.1521,
+       40.4339
+      ],
+      [
+       -62.3017,
+       40.3564
+      ],
+      [
+       -63.4484,
+       40.2675
+      ],
+      [
+       -64.592,
+       40.1674
+      ],
+      [
+       -65.732,
+       40.056
+      ],
+      [
+       -66.8681,
+       39.9335
+      ],
+      [
+       -68.0,
+       39.8
+      ],
+      [
+       -69.0932,
+       39.9207
+      ],
+      [
+       -70.1902,
+       40.0312
+      ],
+      [
+       -71.2905,
+       40.1313
+      ],
+      [
+       -72.3939,
+       40.2209
+      ],
+      [
+       -73.5,
+       40.3
+      ],
+      [
+       -74.006,
+       40.713
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "palermo",
+   "title": "Mafia meeting in Palermo",
+   "time": "October 1957",
+   "narrative": "In October 1957 members of the Sicilian Mafia and the American Mafia met at the Grand Hotel et des Palmes in Palermo to talk over the international heroin trade, the French Connection among it. The meeting links the Corsican supply chain to American crime families, who handled the drug on the New York side. What was agreed there is not recorded in the sources used here, so the story shows the meeting only as a place and a date.",
+   "positions": {
+    "liner": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1957,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     6.0,
+     40.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Sicilian Mafia",
+     "wikidata": "Q1458155",
+     "role": "met American Mafia members"
+    },
+    {
+     "name": "Palermo",
+     "wikidata": "Q2656",
+     "role": "meeting place"
+    }
+   ],
+   "features": {
+    "palermo": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "rosal",
+   "title": "A Guatemalan ambassador carries the base",
+   "time": "June 1960",
+   "narrative": "In June 1960 an informant told an American drug agent in Lebanon that Mauricio Rosal, Guatemala's ambassador to Belgium, the Netherlands and Luxembourg, was smuggling morphine base from Beirut to Marseille. Rosal used diplomatic cover to bring in about 440 pounds in one year. Agents had been seizing about 200 pounds in a typical year, while Corsican traffickers were moving that much every other week. The Federal Bureau of Narcotics estimated that 2,600 to 5,000 pounds a year entered the United States from France.",
+   "positions": {
+    "base": {
+     "at": [
+      5.376,
+      43.297
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "base",
+     "type": "trade",
+     "path": [
+      [
+       35.513,
+       33.887
+      ],
+      [
+       33.0,
+       34.3
+      ],
+      [
+       27.0,
+       34.0
+      ],
+      [
+       22.0,
+       34.2
+      ],
+      [
+       17.0,
+       36.0
+      ],
+      [
+       12.0,
+       37.0
+      ],
+      [
+       9.5,
+       38.0
+      ],
+      [
+       7.5,
+       40.5
+      ],
+      [
+       5.8,
+       42.4
+      ],
+      [
+       5.376,
+       43.297
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1960,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     20.0,
+     38.5
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Lebanon",
+     "wikidata": "Q822",
+     "role": "transit country",
+     "show": true
+    },
+    {
+     "name": "Guatemala",
+     "wikidata": "Q774",
+     "role": "the ambassador's country"
+    },
+    {
+     "name": "Beirut",
+     "wikidata": "Q3820",
+     "role": "departure of the base"
+    }
+   ]
+  },
+  {
+   "id": "jehan",
+   "title": "The 1962 deal and its unarrested kingpin",
+   "time": "1962",
+   "narrative": "In 1962 a deal of 64 pounds of pure heroin went wrong in New York. The former New York detective Sonny Grosso names the Corsican Jean Jehan as the kingpin of the ring through the 1950s and into the 1960s, and as the man behind that deal. Jehan was never arrested, and warrants against him stayed open. William Friedkin, who directed the 1971 film, was told Jehan had been in the French Resistance and later died at home in Corsica. These claims come from Grosso and Friedkin alone.",
+   "moves": [
+    {
+     "unit": "liner",
+     "type": "sail",
+     "path": [
+      [
+       5.376,
+       43.297
+      ],
+      [
+       5.0,
+       38.5
+      ],
+      [
+       0.0,
+       37.0
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       -9.0,
+       37.0
+      ],
+      [
+       -30.0,
+       40.0
+      ],
+      [
+       -60.0,
+       40.5
+      ],
+      [
+       -68.0,
+       39.8
+      ],
+      [
+       -73.5,
+       40.3
+      ],
+      [
+       -74.006,
+       40.713
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1962
+   },
+   "camera": {
+    "center": [
+     -30.0,
+     42.0
+    ],
+    "zoom": 2.6
+   },
+   "entities": [
+    {
+     "name": "New York City",
+     "wikidata": "Q60",
+     "role": "where the deal went wrong"
+    },
+    {
+     "name": "Corsica",
+     "wikidata": "Q14112",
+     "role": "Jehan's home"
+    }
+   ]
+  },
+  {
+   "id": "ssfrance",
+   "title": "A car on the liner France",
+   "time": "26 April 1968",
+   "narrative": "On 26 April 1968 customs agents in New York made a record seizure of 246 pounds of heroin, packed inside a Citroën DS that had crossed on the ocean liner SS France. The arrested smuggler Jacques Bousquet said the car had carried 1,606 pounds in all over many Atlantic crossings. The same year American officials negotiated with Turkey, and Ankara agreed to limit opium production beginning with the 1968 crop. The pressure now fell on the supply end.",
+   "moves": [
+    {
+     "unit": "liner",
+     "type": "sail",
+     "path": [
+      [
+       5.376,
+       43.297
+      ],
+      [
+       5.0,
+       38.5
+      ],
+      [
+       0.0,
+       37.0
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       -9.0,
+       37.0
+      ],
+      [
+       -30.0,
+       40.0
+      ],
+      [
+       -60.0,
+       40.5
+      ],
+      [
+       -68.0,
+       39.8
+      ],
+      [
+       -73.5,
+       40.3
+      ],
+      [
+       -74.006,
+       40.713
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1968,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     -30.0,
+     42.0
+    ],
+    "zoom": 2.6
+   },
+   "entities": [
+    {
+     "name": "New York City",
+     "wikidata": "Q60",
+     "role": "seizure",
+     "show": false
+    },
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "role": "agreed to limit opium",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "gangwar",
+   "title": "A gang war in Marseille",
+   "time": "1969",
+   "narrative": "At the end of the 1960s Antoine Guérini killed Robert Blemant, and a gang war broke out in Marseille over casino revenue. Marcel Francisci, Blemant's associate, carried the war on over the next years. The Guérini clan was in the end wiped out in the fighting inside the French underworld. By 1969 French traffickers were supplying the United States with 80 percent of its heroin, so the feud broke out when the trade was at its height.",
+   "date": {
+    "year": 1969
+   },
+   "camera": {
+    "center": [
+     6.5,
+     42.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Marseille",
+     "wikidata": "Q23482",
+     "role": "scene of the gang war",
+     "show": false
+    },
+    {
+     "name": "Marcel Francisci",
+     "wikidata": "Q457554",
+     "role": "carried on the war"
+    },
+    {
+     "name": "France",
+     "wikidata": "Q142",
+     "show": true
+    }
+   ],
+   "features": {
+    "war": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       6.095,
+       43.3293
+      ],
+      [
+       6.2346,
+       43.2149
+      ],
+      [
+       6.2497,
+       43.0134
+      ],
+      [
+       6.0697,
+       42.8605
+      ],
+      [
+       5.7956,
+       42.8412
+      ],
+      [
+       5.2078,
+       43.0567
+      ],
+      [
+       4.7796,
+       43.2829
+      ],
+      [
+       4.6528,
+       43.4038
+      ],
+      [
+       4.6358,
+       43.5554
+      ],
+      [
+       4.7892,
+       43.7225
+      ],
+      [
+       5.0602,
+       43.7663
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ban",
+   "title": "Turkey bans the poppy",
+   "time": "29 June 1971",
+   "narrative": "After five years of concessions and international cooperation, the Turkish government agreed in 1971 to a complete ban on growing poppies for opium, effective 29 June 1971. This cut off the nearest source of supply to the Corsican laboratories. The ban followed the partial limits begun with the 1968 crop. Meanwhile the Bureau of Narcotics accused Marcel Francisci in 1971 of trafficking heroin between Marseille and New York.",
+   "date": {
+    "year": 1971,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     25.0,
+     39.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Turkey",
+     "wikidata": "Q43",
+     "role": "banned opium poppies",
+     "show": true
+    },
+    {
+     "name": "Marcel Francisci",
+     "wikidata": "Q457554",
+     "role": "accused in 1971"
+    }
+   ],
+   "features": {
+    "poppy": {
+     "state": "disrupted"
+    },
+    "war": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "paris",
+   "title": "Paris airport and the Marseille arrests",
+   "time": "January 1972",
+   "narrative": "On 4 January 1972 agents of the American Bureau of Narcotics and Dangerous Drugs and French authorities seized 110 pounds of heroin at a Paris airport. It began one of the major roundups of the period. The traffickers Jean-Baptiste Croce and Joseph Mari were then arrested in Marseille. French drug arrests rose from 57 in 1970 to 3,016 in 1972. A further French seizure in 1973 netted 210 pounds of heroin, worth 38 million dollars.",
+   "date": {
+    "year": 1972,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     4.0,
+     46.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Paris",
+     "wikidata": "Q90",
+     "role": "airport seizure"
+    },
+    {
+     "name": "Marseille",
+     "wikidata": "Q23482",
+     "role": "arrests of Croce and Mari",
+     "show": false
+    },
+    {
+     "name": "France",
+     "wikidata": "Q142",
+     "show": true
+    }
+   ],
+   "features": {
+    "paris": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sergeant",
+   "title": "A sergeant, a shrimp boat and Miami",
+   "time": "February 1972",
+   "narrative": "In February 1972 French traffickers offered a United States Army sergeant 96,000 dollars to carry 240 pounds of heroin home. He told his superior, who told the narcotics bureau, and the case ended in arrests of five men in New York and two in Paris with 264 pounds. On 29 February French authorities seized the shrimp boat Caprice des Temps as it left Marseille for Miami, with 915 pounds aboard. The Miami course is a reconstruction.",
+   "positions": {
+    "boat": {
+     "at": [
+      -80.194,
+      25.774
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "boat",
+     "type": "sail",
+     "path": [
+      [
+       5.376,
+       43.297
+      ],
+      [
+       5.0,
+       38.5
+      ],
+      [
+       0.0,
+       37.0
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       -9.0,
+       37.0
+      ],
+      [
+       -40.0,
+       30.0
+      ],
+      [
+       -70.0,
+       28.0
+      ],
+      [
+       -79.0,
+       27.5
+      ],
+      [
+       -79.9,
+       25.8
+      ],
+      [
+       -80.194,
+       25.774
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1972,
+    "month": 2
+   },
+   "camera": {
+    "center": [
+     -35.0,
+     36.0
+    ],
+    "zoom": 2.4
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "destination",
+     "show": true
+    },
+    {
+     "name": "Miami",
+     "wikidata": "Q8652",
+     "role": "intended landfall"
+    },
+    {
+     "name": "New York City",
+     "wikidata": "Q60",
+     "role": "arrests"
+    }
+   ],
+   "features": {
+    "miami": {
+     "active": true
+    },
+    "r-miami": {
+     "active": true,
+     "line": [
+      [
+       5.376,
+       43.297
+      ],
+      [
+       5.3094,
+       42.4976
+      ],
+      [
+       5.2445,
+       41.6981
+      ],
+      [
+       5.1812,
+       40.8987
+      ],
+      [
+       5.1194,
+       40.0991
+      ],
+      [
+       5.059,
+       39.2996
+      ],
+      [
+       5.0,
+       38.5
+      ],
+      [
+       3.9839,
+       38.2171
+      ],
+      [
+       2.9757,
+       37.9254
+      ],
+      [
+       1.9756,
+       37.6253
+      ],
+      [
+       0.9837,
+       37.3167
+      ],
+      [
+       0.0,
+       37.0
+      ],
+      [
+       -0.9432,
+       36.8516
+      ],
+      [
+       -1.8826,
+       36.6959
+      ],
+      [
+       -2.8181,
+       36.5327
+      ],
+      [
+       -3.7496,
+       36.3623
+      ],
+      [
+       -4.6769,
+       36.1847
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       -6.4417,
+       36.259
+      ],
+      [
+       -7.289,
+       36.5121
+      ],
+      [
+       -8.1418,
+       36.7591
+      ],
+      [
+       -9.0,
+       37.0
+      ],
+      [
+       -10.1047,
+       36.9009
+      ],
+      [
+       -11.2064,
+       36.7917
+      ],
+      [
+       -12.3048,
+       36.6723
+      ],
+      [
+       -13.3996,
+       36.5429
+      ],
+      [
+       -14.4907,
+       36.4035
+      ],
+      [
+       -15.5777,
+       36.2542
+      ],
+      [
+       -16.6604,
+       36.0951
+      ],
+      [
+       -17.7386,
+       35.9263
+      ],
+      [
+       -18.8121,
+       35.7479
+      ],
+      [
+       -19.8807,
+       35.56
+      ],
+      [
+       -20.9442,
+       35.3628
+      ],
+      [
+       -22.0023,
+       35.1562
+      ],
+      [
+       -23.055,
+       34.9405
+      ],
+      [
+       -24.102,
+       34.7158
+      ],
+      [
+       -25.1432,
+       34.4822
+      ],
+      [
+       -26.1785,
+       34.2398
+      ],
+      [
+       -27.2078,
+       33.9887
+      ],
+      [
+       -28.2309,
+       33.7291
+      ],
+      [
+       -29.2477,
+       33.4612
+      ],
+      [
+       -30.2582,
+       33.185
+      ],
+      [
+       -31.2622,
+       32.9006
+      ],
+      [
+       -32.2597,
+       32.6083
+      ],
+      [
+       -33.2506,
+       32.3082
+      ],
+      [
+       -34.2349,
+       32.0004
+      ],
+      [
+       -35.2126,
+       31.685
+      ],
+      [
+       -36.1835,
+       31.3623
+      ],
+      [
+       -37.1477,
+       31.0322
+      ],
+      [
+       -38.1052,
+       30.6951
+      ],
+      [
+       -39.056,
+       30.351
+      ],
+      [
+       -40.0,
+       30.0
+      ],
+      [
+       -41.0089,
+       30.0441
+      ],
+      [
+       -42.0187,
+       30.0805
+      ],
+      [
+       -43.0291,
+       30.1092
+      ],
+      [
+       -44.04,
+       30.1302
+      ],
+      [
+       -45.0513,
+       30.1434
+      ],
+      [
+       -46.0628,
+       30.1488
+      ],
+      [
+       -47.0743,
+       30.1465
+      ],
+      [
+       -48.0857,
+       30.1365
+      ],
+      [
+       -49.0968,
+       30.1187
+      ],
+      [
+       -50.1074,
+       30.0931
+      ],
+      [
+       -51.1175,
+       30.0599
+      ],
+      [
+       -52.1268,
+       30.0189
+      ],
+      [
+       -53.1351,
+       29.9702
+      ],
+      [
+       -54.1424,
+       29.9138
+      ],
+      [
+       -55.1485,
+       29.8498
+      ],
+      [
+       -56.1533,
+       29.7782
+      ],
+      [
+       -57.1565,
+       29.699
+      ],
+      [
+       -58.1581,
+       29.6123
+      ],
+      [
+       -59.1578,
+       29.518
+      ],
+      [
+       -60.1556,
+       29.4163
+      ],
+      [
+       -61.1514,
+       29.3072
+      ],
+      [
+       -62.145,
+       29.1906
+      ],
+      [
+       -63.1362,
+       29.0668
+      ],
+      [
+       -64.125,
+       28.9357
+      ],
+      [
+       -65.1112,
+       28.7974
+      ],
+      [
+       -66.0948,
+       28.652
+      ],
+      [
+       -67.0755,
+       28.4994
+      ],
+      [
+       -68.0534,
+       28.3399
+      ],
+      [
+       -69.0282,
+       28.1734
+      ],
+      [
+       -70.0,
+       28.0
+      ],
+      [
+       -71.0035,
+       27.9734
+      ],
+      [
+       -72.0064,
+       27.9395
+      ],
+      [
+       -73.0086,
+       27.8983
+      ],
+      [
+       -74.01,
+       27.8499
+      ],
+      [
+       -75.0104,
+       27.7942
+      ],
+      [
+       -76.0098,
+       27.7314
+      ],
+      [
+       -77.0079,
+       27.6614
+      ],
+      [
+       -78.0047,
+       27.5843
+      ],
+      [
+       -79.0,
+       27.5
+      ],
+      [
+       -79.303,
+       26.934
+      ],
+      [
+       -79.603,
+       26.3673
+      ],
+      [
+       -79.9,
+       25.8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "labsend",
+   "title": "Six laboratories dismantled",
+   "time": "February 1972 - April 1973",
+   "narrative": "In the 14 months after February 1972, French narcotics police working with American agents seized and dismantled six major illicit heroin laboratories in the suburbs of Marseille. With the Turkish supply cut, the refining end of the chain fell too. The same inquiry broke up the New York crew of the Lucchese mobster Vincent Papa, whose men had been stealing seized French Connection heroin from the police property room and replacing it with flour and corn starch. Papa was later murdered in a federal prison in Atlanta.",
+   "positions": {
+    "boat": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1972,
+    "month": 2,
+    "end": {
+     "year": 1973,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -45.0,
+     38.0
+    ],
+    "zoom": 2.4
+   },
+   "entities": [
+    {
+     "name": "Marseille",
+     "wikidata": "Q23482",
+     "role": "laboratories",
+     "show": false
+    },
+    {
+     "name": "New York City",
+     "wikidata": "Q60",
+     "role": "police evidence room"
+    },
+    {
+     "name": "Atlanta",
+     "wikidata": "Q23556",
+     "role": "Papa's death"
+    }
+   ],
+   "features": {
+    "atlanta": {
+     "active": true
+    },
+    "labs": {
+     "state": "destroyed"
+    },
+    "poppy": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "francisci",
+   "title": "The last of the old chiefs",
+   "time": "16 January 1982",
+   "narrative": "On 16 January 1982 Marcel Francisci was shot dead as he entered his car in the car park of his Paris home. The Bureau of Narcotics had accused him in 1971 of moving heroin between Marseille and New York. His death came ten years after the roundups of 1972 and has no part in what the sources tie to the dismantling itself, but it marks the close of the generation that had run the Corsican network. The trade did not end with the French Connection, and other routes took over supply.",
+   "date": {
+    "year": 1982,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     4.0,
+     46.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Marcel Francisci",
+     "wikidata": "Q457554",
+     "role": "shot in Paris"
+    },
+    {
+     "name": "Paris",
+     "wikidata": "Q90",
+     "role": "scene"
+    }
+   ],
+   "features": {
+    "paris": {
+     "state": "new"
+    }
+   }
+  }
+ ]
+}

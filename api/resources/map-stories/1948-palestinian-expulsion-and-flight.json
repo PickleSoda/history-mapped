@@ -1,0 +1,1730 @@
+{
+ "schema": 3,
+ "slug": "1948-palestinian-expulsion-and-flight",
+ "kind": "migration",
+ "entity": {
+  "name": "1948 Palestinian exodus",
+  "wikidata": "Q13220089"
+ },
+ "title": "1948 Palestinian expulsion and flight, 1947-1954",
+ "date_label": "1947-1954",
+ "year": 1947,
+ "period": {
+  "start": {
+   "year": 1947,
+   "month": 12
+  },
+  "end": {
+   "year": 1954,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   35.2,
+   32.0
+  ],
+  "zoom": 6.8
+ },
+ "intro": "During the 1948 Palestine war, more than 700,000 Palestinian Arabs, about half of Mandatory Palestine's Arab population, were expelled or fled from their homes. The expulsion and flight was a central part of the dispossession of Palestinian society known as the Nakba. Expulsions and attacks were carried out by the Zionist paramilitaries Haganah, Irgun and Lehi, which merged into the Israel Defense Forces after Israel was established part way through the war. Most scholarship today holds that expulsions and violence, and the fear of them, were the primary causes, with massacres, psychological warfare and the collapse of Palestinian leadership among the factors. Scholars widely describe the events as ethnic cleansing, though some disagree; a few historians, such as Efraim Karsh, argue that most Arabs left of their own accord or under Arab pressure. The story follows the main waves from the civil war of late 1947 through Haifa, Jaffa, Lydda and Ramla, the Galilee and the Negev to the laws that blocked return.",
+ "outcome": "Roughly 700,000 people, about 80 percent of the Arab inhabitants of what became Israel, became refugees, and the laws of the new state prevented their return. Their status remains a central issue of the Israeli-Palestinian conflict.",
+ "uncertainty": "The overall number is disputed: the article says around 700,000, UNRWA's final 1949 estimate was 726,000 and its registered number 914,000. Stage figures come from Benny Morris (250,000-300,000 before 15 May; about 100,000 in July; 200,000-230,000 in Yoav and Hiram) and Keesing's (300,000 before 15 May). The causes remain controversial in public and political debate, though most scholarship names expulsion, violence and fear of them as primary; Karsh is among the few who hold that most left voluntarily or at Arab urging. Whether Plan Dalet was a master plan for expulsion (Pappe) or ordered expulsion only where villages resisted (Gelber) is disputed, as is the Haifa evidence (Karsh, Khalidi, Morris, Pappe). Every flight route (Haifa by sea to Acre, Lydda to Ramallah, Galilee to Tyre, Beersheba to Gaza) is a schematic reconstruction, and all affected areas are conjectural hulls around named places.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Flight route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Area emptied (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Town or village",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "1948 Palestinian expulsion and flight - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1948_Palestinian_expulsion_and_flight",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "pal",
+   "name": "Palestinian civilians",
+   "color": "#b45309"
+  },
+  {
+   "id": "zionist",
+   "name": "Zionist and Israeli forces",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Israel",
+    "wikidata": "Q801"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "g-haifa",
+   "side": "pal",
+   "kind": "group",
+   "label": "Haifa residents"
+  },
+  {
+   "id": "g-lydda",
+   "side": "pal",
+   "kind": "group",
+   "label": "Lydda and Ramla, about 60,000"
+  },
+  {
+   "id": "g-galilee",
+   "side": "pal",
+   "kind": "group",
+   "label": "Galilee villagers"
+  },
+  {
+   "id": "g-negev",
+   "side": "pal",
+   "kind": "group",
+   "label": "Southern flight"
+  }
+ ],
+ "features": [
+  {
+   "id": "haifa",
+   "kind": "port",
+   "label": "Haifa",
+   "at": [
+    34.99917,
+    32.81917
+   ],
+   "active": false,
+   "entity": {
+    "name": "Haifa",
+    "wikidata": "Q41621"
+   }
+  },
+  {
+   "id": "acre",
+   "kind": "port",
+   "label": "Acre",
+   "at": [
+    35.07564,
+    32.92817
+   ],
+   "active": false,
+   "entity": {
+    "name": "Acre"
+   }
+  },
+  {
+   "id": "jaffa",
+   "kind": "port",
+   "label": "Jaffa",
+   "at": [
+    34.75099,
+    32.04434
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jaffa"
+   }
+  },
+  {
+   "id": "lydda",
+   "kind": "city",
+   "label": "Lydda",
+   "at": [
+    34.88849,
+    31.9489
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lod"
+   }
+  },
+  {
+   "id": "ramla",
+   "kind": "city",
+   "label": "Ramla",
+   "at": [
+    34.86235,
+    31.928
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ramla"
+   }
+  },
+  {
+   "id": "tiberias",
+   "kind": "city",
+   "label": "Tiberias",
+   "at": [
+    35.52472,
+    32.78972
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tiberias",
+    "wikidata": "Q151920"
+   }
+  },
+  {
+   "id": "nazareth",
+   "kind": "city",
+   "label": "Nazareth",
+   "at": [
+    35.30485,
+    32.70663
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nazareth"
+   }
+  },
+  {
+   "id": "beersheba",
+   "kind": "city",
+   "label": "Beersheba",
+   "at": [
+    34.79252,
+    31.24574
+   ],
+   "active": false,
+   "entity": {
+    "name": "Beersheba"
+   }
+  },
+  {
+   "id": "gaza",
+   "kind": "city",
+   "label": "Gaza",
+   "at": [
+    34.45814,
+    31.51287
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gaza"
+   }
+  },
+  {
+   "id": "amman",
+   "kind": "city",
+   "label": "Amman",
+   "at": [
+    35.92396,
+    31.95157
+   ],
+   "active": false,
+   "entity": {
+    "name": "Amman"
+   }
+  },
+  {
+   "id": "deir",
+   "kind": "site",
+   "label": "Deir Yassin, 9 April 1948",
+   "at": [
+    35.17803,
+    31.78647
+   ],
+   "entity": {
+    "name": "Deir Yassin massacre",
+    "wikidata": "Q1126268"
+   },
+   "active": false
+  },
+  {
+   "id": "balad",
+   "kind": "site",
+   "label": "Balad al-Shaykh, 31 December 1947",
+   "at": [
+    35.0427,
+    32.7725
+   ],
+   "entity": {
+    "name": "Balad al-Shaykh massacre",
+    "wikidata": "Q4115104"
+   },
+   "active": false
+  },
+  {
+   "id": "qisarya",
+   "kind": "site",
+   "label": "Qisarya",
+   "at": [
+    34.89127,
+    32.49878
+   ],
+   "entity": {
+    "name": "Qisarya"
+   },
+   "active": false
+  },
+  {
+   "id": "tantura",
+   "kind": "site",
+   "label": "Tantura",
+   "at": [
+    34.92305,
+    32.60757
+   ],
+   "entity": {
+    "name": "Tantura"
+   },
+   "active": false
+  },
+  {
+   "id": "route-haifa",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Haifa by sea (reconstructed)",
+   "line": [
+    [
+     34.9992,
+     32.8192
+    ],
+    [
+     34.97,
+     32.86
+    ],
+    [
+     35.0756,
+     32.9282
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-lydda",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Lydda to Ramallah (reconstructed)",
+   "line": [
+    [
+     34.8885,
+     31.9489
+    ],
+    [
+     35.0,
+     31.95
+    ],
+    [
+     35.1,
+     31.93
+    ],
+    [
+     35.1924,
+     31.8978
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-hiram",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Galilee to Lebanon (reconstructed)",
+   "line": [
+    [
+     35.395,
+     33.0269
+    ],
+    [
+     35.45,
+     33.05
+    ],
+    [
+     35.4328,
+     33.1195
+    ],
+    [
+     35.3,
+     33.2
+    ],
+    [
+     35.1964,
+     33.2721
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-negev",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Negev to Gaza (reconstructed)",
+   "line": [
+    [
+     34.7925,
+     31.2457
+    ],
+    [
+     34.7,
+     31.4
+    ],
+    [
+     34.4581,
+     31.5129
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "fl-north",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Haifa area emptied, early 1948",
+   "area": [
+    [
+     34.9017,
+     32.0012
+    ],
+    [
+     34.8241,
+     31.9245
+    ],
+    [
+     34.7355,
+     31.9101
+    ],
+    [
+     34.6299,
+     31.9568
+    ],
+    [
+     34.5921,
+     32.0527
+    ],
+    [
+     34.8565,
+     32.881
+    ],
+    [
+     34.9229,
+     32.9379
+    ],
+    [
+     35.0161,
+     32.9533
+    ],
+    [
+     35.1256,
+     32.9024
+    ],
+    [
+     35.1861,
+     32.8331
+    ],
+    [
+     35.2018,
+     32.755
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "pal"
+  },
+  {
+   "id": "fl-central",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Central and Tiberias areas, April 1948",
+   "area": [
+    [
+     35.3797,
+     31.7462
+    ],
+    [
+     35.335,
+     31.681
+    ],
+    [
+     35.2263,
+     31.644
+    ],
+    [
+     35.0938,
+     31.6722
+    ],
+    [
+     35.0247,
+     31.7517
+    ],
+    [
+     35.1456,
+     32.7222
+    ],
+    [
+     35.1663,
+     32.7746
+    ],
+    [
+     35.2104,
+     32.8156
+    ],
+    [
+     35.459,
+     32.9128
+    ],
+    [
+     35.5549,
+     32.9222
+    ],
+    [
+     35.6601,
+     32.8622
+    ],
+    [
+     35.685,
+     32.7838
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "pal"
+  },
+  {
+   "id": "fl-coast",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Coastal plain, April-May 1948",
+   "area": [
+    [
+     34.8726,
+     32.0125
+    ],
+    [
+     34.8118,
+     31.9495
+    ],
+    [
+     34.7164,
+     31.9405
+    ],
+    [
+     34.6407,
+     31.9905
+    ],
+    [
+     34.6277,
+     32.0712
+    ],
+    [
+     34.799,
+     32.6346
+    ],
+    [
+     34.9563,
+     32.9683
+    ],
+    [
+     35.0014,
+     33.0163
+    ],
+    [
+     35.0949,
+     33.0349
+    ],
+    [
+     35.1777,
+     32.9939
+    ],
+    [
+     35.2034,
+     32.9162
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "pal"
+  },
+  {
+   "id": "fl-south",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "South, autumn 1948",
+   "area": [
+    [
+     34.9655,
+     31.1435
+    ],
+    [
+     34.8347,
+     31.0695
+    ],
+    [
+     34.6805,
+     31.0935
+    ],
+    [
+     34.3144,
+     31.3813
+    ],
+    [
+     34.2511,
+     31.4784
+    ],
+    [
+     34.2668,
+     31.5888
+    ],
+    [
+     34.5588,
+     32.1207
+    ],
+    [
+     34.6379,
+     32.1966
+    ],
+    [
+     34.7128,
+     32.2213
+    ],
+    [
+     34.8675,
+     32.1947
+    ],
+    [
+     35.3428,
+     31.9288
+    ],
+    [
+     35.4337,
+     31.8125
+    ],
+    [
+     35.3993,
+     31.676
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "pal"
+  },
+  {
+   "id": "fl-galilee",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Upper Galilee, October 1948",
+   "area": [
+    [
+     35.7123,
+     32.8264
+    ],
+    [
+     35.7049,
+     32.7328
+    ],
+    [
+     35.6655,
+     32.6793
+    ],
+    [
+     35.6048,
+     32.6425
+    ],
+    [
+     35.4945,
+     32.6299
+    ],
+    [
+     34.9747,
+     32.7903
+    ],
+    [
+     34.8991,
+     32.863
+    ],
+    [
+     34.8863,
+     32.959
+    ],
+    [
+     34.9713,
+     33.0644
+    ],
+    [
+     35.3617,
+     33.2701
+    ],
+    [
+     35.4705,
+     33.2783
+    ],
+    [
+     35.5385,
+     33.2551
+    ],
+    [
+     35.6093,
+     33.1856
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "pal"
+  }
+ ],
+ "steps": [
+  {
+   "id": "civil-war",
+   "title": "The civil war and the first departures",
+   "time": "December 1947 - March 1948",
+   "narrative": "After the UN partition vote, Mandatory Palestine slid into civil war. Benny Morris describes Arab attacks and Jewish defence increasingly punctuated by Jewish reprisals against villages and quarters thought to be the source of attacks; Simha Flapan writes that Irgun and Lehi attacks drew Arab retaliation. On the night of 31 December 1947 the Haganah raided Balad al-Shaykh, near Haifa, in retaliation for the Haifa Oil Refinery massacre, killing between 21 and about 70 villagers by Haganah reports. On 19-20 February 1948 the people of Qisarya were evicted and their houses destroyed, the only authorised expulsion of the period. By the end of March about thirty villages had been emptied and some 100,000 Arabs had fled, many of them better-off urban families; other sources give 30,000.",
+   "notes": [
+    {
+     "at": [
+      34.89127,
+      32.49878
+     ],
+     "text": "Qisarya evicted, 19-20 Feb 1948",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1947,
+    "month": 12,
+    "end": {
+     "year": 1948,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     35.1,
+     32.3
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Mandatory Palestine",
+     "wikidata": "Q193714",
+     "role": "British-administered territory",
+     "show": true
+    },
+    {
+     "name": "1947-1948 Civil War in Mandatory Palestine",
+     "wikidata": "Q2379101",
+     "role": "context"
+    },
+    {
+     "name": "Balad al-Shaykh massacre",
+     "wikidata": "Q4115104",
+     "role": "attack of 31 December 1947"
+    },
+    {
+     "name": "Haganah",
+     "wikidata": "Q252054",
+     "role": "Zionist paramilitary"
+    }
+   ],
+   "features": {
+    "fl-north": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       34.9017,
+       32.0012
+      ],
+      [
+       34.8241,
+       31.9245
+      ],
+      [
+       34.7355,
+       31.9101
+      ],
+      [
+       34.6299,
+       31.9568
+      ],
+      [
+       34.5921,
+       32.0527
+      ],
+      [
+       34.8565,
+       32.881
+      ],
+      [
+       34.9229,
+       32.9379
+      ],
+      [
+       35.0161,
+       32.9533
+      ],
+      [
+       35.1256,
+       32.9024
+      ],
+      [
+       35.1861,
+       32.8331
+      ],
+      [
+       35.2018,
+       32.755
+      ]
+     ]
+    },
+    "balad": {
+     "active": true,
+     "state": "contested"
+    },
+    "qisarya": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "deir-yassin",
+   "title": "Deir Yassin and Tiberias",
+   "time": "April 1948",
+   "narrative": "On 9 April 1948 Irgun and Lehi fighters, supported by the Haganah, attacked the village of Deir Yassin near Jerusalem and killed at least 107 villagers, including women and children. Accounts on all sides stress its weight: Meron Benvenisti called it a turning point in the destruction of the Arab landscape, and news and rumours of the massacre spread fear. In the same weeks the Haganah defeated the local militia in Tiberias. By 1 May nearly 175,000 Palestinians, about a quarter, had already left their homes. Combined with the fear Deir Yassin inspired, each of these assaults set off panicked evacuations.",
+   "date": {
+    "year": 1948,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     35.3,
+     32.2
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Deir Yassin massacre",
+     "wikidata": "Q1126268",
+     "role": "9 April 1948"
+    },
+    {
+     "name": "Irgun",
+     "wikidata": "Q207913",
+     "role": "attackers"
+    },
+    {
+     "name": "Lehi",
+     "wikidata": "Q293332",
+     "role": "attackers"
+    },
+    {
+     "name": "Tiberias",
+     "wikidata": "Q151920",
+     "role": "town taken by the Haganah"
+    },
+    {
+     "name": "Mandatory Palestine",
+     "wikidata": "Q193714",
+     "show": true
+    }
+   ],
+   "features": {
+    "deir": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "tiberias": {
+     "active": true,
+     "state": "captured",
+     "by": "zionist"
+    },
+    "fl-central": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       35.3797,
+       31.7462
+      ],
+      [
+       35.335,
+       31.681
+      ],
+      [
+       35.2263,
+       31.644
+      ],
+      [
+       35.0938,
+       31.6722
+      ],
+      [
+       35.0247,
+       31.7517
+      ],
+      [
+       35.1456,
+       32.7222
+      ],
+      [
+       35.1663,
+       32.7746
+      ],
+      [
+       35.2104,
+       32.8156
+      ],
+      [
+       35.459,
+       32.9128
+      ],
+      [
+       35.5549,
+       32.9222
+      ],
+      [
+       35.6601,
+       32.8622
+      ],
+      [
+       35.685,
+       32.7838
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "haifa",
+   "title": "Haifa, 21-22 April",
+   "time": "21-22 April 1948",
+   "narrative": "After a day and a half of fighting on 21-22 April the Arab population of Haifa left in large numbers. The Haganah mortared the market area and broadcast warnings to evacuate women and children. Benny Morris writes that the offensive, especially the mortaring, precipitated the exodus, with crowds pressing into the port to board boats. Ilan Pappe says the barrage was aimed at civilians to force flight, which Morris denies. Efraim Karsh writes that half the Arab community had left before the battle, 5,000-15,000 left during it and 15,000-25,000 were ordered out by the Arab Higher Committee; Walid Khalidi, citing studies of radio intercepts, says no such order was given. By mid-May about 4,000 Arabs remained, moved to Wadi Nisnas.",
+   "positions": {
+    "g-haifa": {
+     "at": [
+      35.07564,
+      32.92817
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-haifa",
+     "type": "sail",
+     "path": [
+      [
+       34.99917,
+       32.81917
+      ],
+      [
+       34.97,
+       32.86
+      ],
+      [
+       35.07564,
+       32.92817
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.99917,
+      32.81917
+     ],
+     "text": "About 4,000 Arabs remained by mid-May",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1948,
+    "month": 4,
+    "end": {
+     "year": 1948,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     35.1,
+     32.85
+    ],
+    "zoom": 9.2
+   },
+   "entities": [
+    {
+     "name": "Haifa",
+     "wikidata": "Q41621",
+     "role": "city"
+    },
+    {
+     "name": "Haganah",
+     "wikidata": "Q252054",
+     "role": "attacking force"
+    }
+   ],
+   "features": {
+    "haifa": {
+     "active": true,
+     "state": "captured",
+     "by": "zionist"
+    },
+    "route-haifa": {
+     "active": true,
+     "line": [
+      [
+       34.9992,
+       32.8192
+      ],
+      [
+       34.97,
+       32.86
+      ],
+      [
+       35.0756,
+       32.9282
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "jaffa-acre",
+   "title": "Jaffa, the Carmel villages and Acre",
+   "time": "April - May 1948",
+   "narrative": "In late April the Irgun fired mortars at the infrastructure of Jaffa, and, combined with the fear left by Deir Yassin, the bombardment set off a panicked evacuation. From April Israel waged biological warfare, poisoning the water supplies of some villages and causing a typhoid epidemic in Acre in early May; an attempt in Gaza was foiled by the Egyptians in late May. On 9 May a decision was taken to expel or subdue Kafr Saba, al-Tira, Qaqun, Qalansuwa and Tantura; coastal Tantura was then chosen as the point from which to surround the Mount Carmel villages.",
+   "date": {
+    "year": 1948,
+    "month": 4,
+    "end": {
+     "year": 1948,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     35.0,
+     32.4
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Irgun",
+     "wikidata": "Q207913",
+     "role": "mortared Jaffa"
+    },
+    {
+     "name": "Mandatory Palestine",
+     "wikidata": "Q193714",
+     "show": true
+    }
+   ],
+   "features": {
+    "jaffa": {
+     "active": true,
+     "state": "contested"
+    },
+    "acre": {
+     "active": true,
+     "state": "disrupted"
+    },
+    "fl-coast": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       34.8726,
+       32.0125
+      ],
+      [
+       34.8118,
+       31.9495
+      ],
+      [
+       34.7164,
+       31.9405
+      ],
+      [
+       34.6407,
+       31.9905
+      ],
+      [
+       34.6277,
+       32.0712
+      ],
+      [
+       34.799,
+       32.6346
+      ],
+      [
+       34.9563,
+       32.9683
+      ],
+      [
+       35.0014,
+       33.0163
+      ],
+      [
+       35.0949,
+       33.0349
+      ],
+      [
+       35.1777,
+       32.9939
+      ],
+      [
+       35.2034,
+       32.9162
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "tantura",
+   "title": "Israel declared; the coast cleared",
+   "time": "14 - 23 May 1948",
+   "narrative": "The British Mandate ended on 14 May 1948 and Israel declared independence. By then, by Benny Morris's estimate, 250,000-300,000 Palestinians had left (Keesing's gives 300,000), and the Haganah's own intelligence report of 30 June attributed at least 55 percent of the exodus to Haganah and IDF operations, about 15 percent to Irgun and Lehi, 22 percent to fears and 5 percent to Arab calls to leave. Arab states intervened on 15 May. On the night of 22-23 May the 33rd Battalion occupied the coastal village of Tantura; the village was not given the option of surrender, the initial report spoke of dozens of villagers killed, and many fled.",
+   "notes": [
+    {
+     "at": [
+      34.92305,
+      32.60757
+     ],
+     "text": "Tantura taken, 22-23 May",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1948,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     34.9,
+     32.5
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "declared 14 May 1948",
+     "show": true
+    },
+    {
+     "name": "1948 Arab-Israeli War",
+     "wikidata": "Q49092",
+     "role": "war"
+    },
+    {
+     "name": "Plan Dalet",
+     "wikidata": "Q1443243",
+     "role": "Haganah plan"
+    }
+   ],
+   "features": {
+    "tantura": {
+     "active": true,
+     "state": "captured",
+     "by": "zionist"
+    }
+   }
+  },
+  {
+   "id": "lydda-ramla",
+   "title": "Lydda and Ramla",
+   "time": "14 July 1948",
+   "narrative": "The largest single expulsion of the war began on 14 July during Operation Dani, when about 60,000 inhabitants of Lydda and Ramla were forcibly expelled on the orders of David Ben-Gurion and Yitzhak Rabin, in what is remembered as the Lydda death march. In Ramla the army provided buses and trucks; in Lydda people went on foot. Yitzhak Rabin's memoir, quoted in the article, recalls that Ben-Gurion's gesture meant 'drive them out' and that the people marched ten to fifteen miles to meet the Arab Legion. The line toward Ramallah here is a reconstruction; sources name the destination area, not the path.",
+   "positions": {
+    "g-haifa": {
+     "state": "hidden"
+    },
+    "g-lydda": {
+     "at": [
+      35.19242,
+      31.8978
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-lydda",
+     "type": "migrate",
+     "path": [
+      [
+       34.88849,
+       31.9489
+      ],
+      [
+       35.0,
+       31.95
+      ],
+      [
+       35.1,
+       31.93
+      ],
+      [
+       35.19242,
+       31.8978
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.86235,
+      31.928
+     ],
+     "text": "About 60,000 expelled from both towns",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1948,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     35.05,
+     31.95
+    ],
+    "zoom": 9.6
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Arab Legion",
+     "wikidata": "Q44202",
+     "role": "met the expelled at its lines"
+    },
+    {
+     "name": "David Ben-Gurion",
+     "wikidata": "Q37610",
+     "role": "prime minister"
+    }
+   ],
+   "features": {
+    "lydda": {
+     "active": true,
+     "state": "captured",
+     "by": "zionist"
+    },
+    "ramla": {
+     "active": true,
+     "state": "captured",
+     "by": "zionist"
+    },
+    "route-lydda": {
+     "active": true,
+     "line": [
+      [
+       34.8885,
+       31.9489
+      ],
+      [
+       35.0,
+       31.95
+      ],
+      [
+       35.1,
+       31.93
+      ],
+      [
+       35.1924,
+       31.8978
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "nazareth",
+   "title": "Nazareth and the summer total",
+   "time": "16 July 1948",
+   "narrative": "Nazareth surrendered on 16 July. The surrender agreement, signed by Ben Dunkelman and Chaim Laskov, promised that civilians would not be harmed; the next day Laskov ordered the population evacuated, which Dunkelman refused. Simha Flapan reads this as evidence of a pattern of expulsion even where the ending differed. Morris puts the number of new refugees in this stage, from the July fighting, at about 100,000. UN mediator Count Folke Bernadotte reported that almost the whole Arab population had fled or been expelled from the area under Jewish occupation, citing panic, rumours of terrorism, and expulsion.",
+   "positions": {
+    "g-lydda": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1948,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     35.2,
+     32.3
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Mandatory Palestine",
+     "wikidata": "Q193714",
+     "show": false
+    }
+   ],
+   "features": {
+    "nazareth": {
+     "active": true,
+     "state": "captured",
+     "by": "zionist"
+    }
+   }
+  },
+  {
+   "id": "autumn",
+   "title": "Mediation and the Negev",
+   "time": "September - October 1948",
+   "narrative": "On 16 September Bernadotte wrote that no settlement was just if the refugees' right to return was denied. On 26 September Yosef Weitz urged Ben-Gurion to answer attempts to return with a policy of continuous harassment. In October Operation Yoav opened the road to the Negev and ended with the capture of Beersheba, and Operation Ha-Har cleared pockets in the Jerusalem corridor. Morris counts 200,000-230,000 Palestinians who fled during Operations Yoav and Hiram together.",
+   "date": {
+    "year": 1948,
+    "month": 9,
+    "end": {
+     "year": 1948,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     34.9,
+     31.6
+    ],
+    "zoom": 7.8
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "United Nations",
+     "wikidata": "Q1065",
+     "role": "mediator"
+    }
+   ],
+   "features": {
+    "beersheba": {
+     "active": true,
+     "state": "captured",
+     "by": "zionist"
+    },
+    "fl-south": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       34.9655,
+       31.1435
+      ],
+      [
+       34.8347,
+       31.0695
+      ],
+      [
+       34.6805,
+       31.0935
+      ],
+      [
+       34.3144,
+       31.3813
+      ],
+      [
+       34.2511,
+       31.4784
+      ],
+      [
+       34.2668,
+       31.5888
+      ],
+      [
+       34.5588,
+       32.1207
+      ],
+      [
+       34.6379,
+       32.1966
+      ],
+      [
+       34.7128,
+       32.2213
+      ],
+      [
+       34.8675,
+       32.1947
+      ],
+      [
+       35.3428,
+       31.9288
+      ],
+      [
+       35.4337,
+       31.8125
+      ],
+      [
+       35.3993,
+       31.676
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hiram",
+   "title": "Operation Hiram and Lebanon",
+   "time": "29 - 31 October 1948",
+   "narrative": "Operation Hiram at the end of October captured the Upper Galilee. Commander Moshe Carmel's order of 31 October told units to clear conquered areas of hostile elements and to assist the inhabitants to leave. Acting UN Mediator Ralph Bunche reported systematic looting of Galilee villages and a new influx of refugees into Lebanon, with Israeli detachments holding about fifteen Lebanese villages. Morris argues that far fewer Galilee villages emptied of their own accord than earlier, because return was clearly not near; most departures came from expulsion and harassment. The route toward Tyre is a schematic reconstruction.",
+   "positions": {
+    "g-galilee": {
+     "at": [
+      35.1964,
+      33.27212
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-galilee",
+     "type": "migrate",
+     "path": [
+      [
+       35.39499,
+       33.02691
+      ],
+      [
+       35.45,
+       33.05
+      ],
+      [
+       35.43279,
+       33.11954
+      ],
+      [
+       35.3,
+       33.2
+      ],
+      [
+       35.1964,
+       33.27212
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.43279,
+      33.11954
+     ],
+     "text": "Refugees cross into Lebanon",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1948,
+    "month": 10,
+    "end": {
+     "year": 1948,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     35.3,
+     33.0
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "1948 Arab-Israeli War",
+     "wikidata": "Q49092",
+     "role": "war"
+    }
+   ],
+   "features": {
+    "fl-galilee": {
+     "active": true,
+     "state": "peak",
+     "area": [
+      [
+       35.7123,
+       32.8264
+      ],
+      [
+       35.7049,
+       32.7328
+      ],
+      [
+       35.6655,
+       32.6793
+      ],
+      [
+       35.6048,
+       32.6425
+      ],
+      [
+       35.4945,
+       32.6299
+      ],
+      [
+       34.9747,
+       32.7903
+      ],
+      [
+       34.8991,
+       32.863
+      ],
+      [
+       34.8863,
+       32.959
+      ],
+      [
+       34.9713,
+       33.0644
+      ],
+      [
+       35.3617,
+       33.2701
+      ],
+      [
+       35.4705,
+       33.2783
+      ],
+      [
+       35.5385,
+       33.2551
+      ],
+      [
+       35.6093,
+       33.1856
+      ]
+     ]
+    },
+    "route-hiram": {
+     "active": true,
+     "line": [
+      [
+       35.395,
+       33.0269
+      ],
+      [
+       35.45,
+       33.05
+      ],
+      [
+       35.4328,
+       33.1195
+      ],
+      [
+       35.3,
+       33.2
+      ],
+      [
+       35.1964,
+       33.2721
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "winter",
+   "title": "Resolution 194 and the end of the Negev campaign",
+   "time": "December 1948 - March 1949",
+   "narrative": "On 11 December 1948 the UN General Assembly passed Resolution 194, the first to call for refugees wishing to return and live at peace to be allowed to do so, with compensation for the rest. Operation Horev in December and Operation Uvda in March 1949 completed Israel's capture of the Negev. The article records Gaza among the places that received those who had fled earlier in 1948; the arrow here from Beersheba toward Gaza is a schematic reconstruction of southern flight, not a documented path.",
+   "positions": {
+    "g-galilee": {
+     "state": "hidden"
+    },
+    "g-negev": {
+     "at": [
+      34.45814,
+      31.51287
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-negev",
+     "type": "migrate",
+     "path": [
+      [
+       34.79252,
+       31.24574
+      ],
+      [
+       34.7,
+       31.4
+      ],
+      [
+       34.45814,
+       31.51287
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1948,
+    "month": 12,
+    "end": {
+     "year": 1949,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     34.8,
+     31.5
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "United Nations",
+     "wikidata": "Q1065",
+     "role": "General Assembly Resolution 194"
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-negev": {
+     "active": true,
+     "line": [
+      [
+       34.7925,
+       31.2457
+      ],
+      [
+       34.7,
+       31.4
+      ],
+      [
+       34.4581,
+       31.5129
+      ]
+     ]
+    },
+    "gaza": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "lausanne",
+   "title": "Lausanne and UNRWA",
+   "time": "May - December 1949",
+   "narrative": "At the Lausanne Conference, opened on 12 May 1949, Israel offered to let 100,000 refugees return, though not necessarily to their homes, including 25,000 who had come back unofficially and 10,000 family-reunion cases, if a peace treaty let it keep the territory it had captured and the Arab states absorbed the remaining 550,000-650,000; the Arab states rejected this and Israel withdrew it. Morris calls Lausanne perhaps the only chance of a settlement. UNRWA was created on 8 December 1949. Its final 1949 estimate was 726,000 refugees; the number registered was 914,000, a gap the UN Conciliation Commission put down to duplicate cards and others in need.",
+   "date": {
+    "year": 1949,
+    "month": 5,
+    "end": {
+     "year": 1949,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     35.5,
+     32.0
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "United Nations",
+     "wikidata": "Q1065",
+     "role": "UNRWA, Conciliation Commission"
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "features": {
+    "amman": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "closed-return",
+   "title": "Laws that kept the border closed",
+   "time": "1948 - 1954",
+   "narrative": "Israel enacted laws that governed the property and return of the displaced. The Absentees' Property Law of 1950 replaced a December 1948 emergency regulation and defined people who had left or been forced to flee as absentees. By 1954 over a third of Israel's Jewish population lived on absentee property and 250,000 new immigrants settled in urban areas abandoned by Arabs. Sabri Jiryis states that the Prevention of Infiltration Law of 1954 was meant to stop Palestinians returning, who were treated as infiltrators. Between 400 and 600 Palestinian villages were destroyed.",
+   "date": {
+    "year": 1950,
+    "month": 1,
+    "end": {
+     "year": 1954,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     35.0,
+     32.0
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "The Knesset",
+     "wikidata": "Q133396",
+     "role": "legislature"
+    }
+   ],
+   "features": {
+    "fl-central": {
+     "state": "recovered"
+    },
+    "fl-coast": {
+     "state": "recovered"
+    }
+   }
+  }
+ ]
+}

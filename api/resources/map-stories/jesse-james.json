@@ -1,0 +1,3277 @@
+{
+ "schema": 3,
+ "slug": "jesse-james",
+ "kind": "campaign",
+ "entity": {
+  "name": "Jesse James",
+  "wikidata": "Q213626"
+ },
+ "title": "Jesse James and the James-Younger Gang, 1866-1882",
+ "date_label": "1866-1882",
+ "year": 1866,
+ "period": {
+  "start": {
+   "year": 1866,
+   "month": 2
+  },
+  "end": {
+   "year": 1882,
+   "month": 4
+  }
+ },
+ "camera": {
+  "center": [
+   -91.5,
+   38.5
+  ],
+  "zoom": 4.4
+ },
+ "intro": "Jesse James was a Confederate guerrilla at sixteen and, for the next sixteen years, the most famous robber in America. After the Civil War, Missouri stayed split between Unionists and ex-secessionists, and bands of former bushwhackers turned to robbing banks, a fair, stagecoaches and trains. With his brother Frank and the Younger brothers, he ranged from Minnesota to Alabama, though his heartland remained the counties along the Missouri River. This story follows the robberies the sources can name, from Liberty in 1866 and the failed raid on Northfield in 1876 to his shooting by Robert Ford at St. Joseph in 1882.",
+ "outcome": "Jesse James was shot dead on 3 April 1882 by Robert Ford, who was pardoned the same day.",
+ "uncertainty": "Every riding route and both regions are reconstructed: the sources name robberies, not roads. Whether Jesse and Frank took part in the Liberty (1866) and Richmond (1867) robberies is unknown, and Russellville (1868) is only 'allegedly'. The Glendale point is a guess among several places of that name. The 1879-81 southern robberies are given loosely in the source, so their order and dates are approximate. Who shot Heywood at Northfield is not settled.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Riding route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Area of operations (reconstructed)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Jesse James - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jesse_James",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "outlaws",
+   "name": "James-Younger Gang",
+   "color": "#b91c1c"
+  },
+  {
+   "id": "law",
+   "name": "Lawmen and Pinkertons",
+   "color": "#1d4ed8"
+  }
+ ],
+ "units": [
+  {
+   "id": "gang",
+   "side": "outlaws",
+   "kind": "group",
+   "label": "The James brothers and gang"
+  },
+  {
+   "id": "youngers",
+   "side": "outlaws",
+   "kind": "group",
+   "label": "The Youngers, fleeing"
+  },
+  {
+   "id": "posse",
+   "side": "law",
+   "kind": "group",
+   "label": "Posse and detectives"
+  }
+ ],
+ "features": [
+  {
+   "id": "liberty",
+   "kind": "town",
+   "label": "Liberty",
+   "at": [
+    -94.419,
+    39.246
+   ],
+   "active": false,
+   "entity": {
+    "name": "Liberty, Missouri"
+   }
+  },
+  {
+   "id": "kearney",
+   "kind": "town",
+   "label": "Kearney",
+   "at": [
+    -94.362,
+    39.373
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kearney, Missouri"
+   }
+  },
+  {
+   "id": "lexington",
+   "kind": "town",
+   "label": "Lexington",
+   "at": [
+    -93.883,
+    39.185
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lexington, Missouri"
+   }
+  },
+  {
+   "id": "richmond",
+   "kind": "town",
+   "label": "Richmond",
+   "at": [
+    -93.977,
+    39.279
+   ],
+   "active": false,
+   "entity": {
+    "name": "Richmond, Missouri"
+   }
+  },
+  {
+   "id": "russellville",
+   "kind": "town",
+   "label": "Russellville",
+   "at": [
+    -86.887,
+    36.845
+   ],
+   "active": false,
+   "entity": {
+    "name": "Russellville, Kentucky"
+   }
+  },
+  {
+   "id": "gallatin",
+   "kind": "town",
+   "label": "Gallatin",
+   "at": [
+    -93.962,
+    39.915
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gallatin, Missouri"
+   }
+  },
+  {
+   "id": "adair",
+   "kind": "town",
+   "label": "Adair",
+   "at": [
+    -94.644,
+    41.501
+   ],
+   "active": false,
+   "entity": {
+    "name": "Adair, Iowa"
+   }
+  },
+  {
+   "id": "northfield",
+   "kind": "town",
+   "label": "Northfield",
+   "at": [
+    -93.161,
+    44.458
+   ],
+   "active": false,
+   "entity": {
+    "name": "Northfield, Minnesota"
+   }
+  },
+  {
+   "id": "nashville",
+   "kind": "city",
+   "label": "Nashville",
+   "at": [
+    -86.774,
+    36.162
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nashville, Tennessee"
+   }
+  },
+  {
+   "id": "glendale",
+   "kind": "town",
+   "label": "Glendale (Independence)",
+   "at": [
+    -94.382,
+    39.066
+   ],
+   "active": false,
+   "entity": {
+    "name": "Glendale, Missouri"
+   }
+  },
+  {
+   "id": "killen",
+   "kind": "town",
+   "label": "Killen",
+   "at": [
+    -87.538,
+    34.863
+   ],
+   "active": false,
+   "entity": {
+    "name": "Killen, Alabama"
+   }
+  },
+  {
+   "id": "washington",
+   "kind": "village",
+   "label": "Washington",
+   "at": [
+    -91.299,
+    31.579
+   ],
+   "active": false,
+   "entity": {
+    "name": "Washington, Mississippi"
+   }
+  },
+  {
+   "id": "fayette",
+   "kind": "town",
+   "label": "Fayette",
+   "at": [
+    -91.061,
+    31.712
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fayette, Mississippi"
+   }
+  },
+  {
+   "id": "stjoseph",
+   "kind": "city",
+   "label": "St. Joseph",
+   "at": [
+    -94.847,
+    39.769
+   ],
+   "active": false,
+   "entity": {
+    "name": "St. Joseph, Missouri"
+   }
+  },
+  {
+   "id": "farm",
+   "kind": "farm",
+   "label": "James family farm",
+   "at": [
+    -94.396901,
+    39.39998
+   ],
+   "active": false,
+   "entity": {
+    "name": "James-Samuel farm"
+   }
+  },
+  {
+   "id": "trailmo",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Missouri raids, 1866-69",
+   "line": [
+    [
+     -94.362,
+     39.373
+    ],
+    [
+     -94.419,
+     39.246
+    ],
+    [
+     -94.1,
+     39.2
+    ],
+    [
+     -93.883,
+     39.185
+    ],
+    [
+     -93.977,
+     39.279
+    ],
+    [
+     -94.0,
+     39.6
+    ],
+    [
+     -93.962,
+     39.915
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "trailky",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Ride to Kentucky, 1868",
+   "line": [
+    [
+     -94.362,
+     39.373
+    ],
+    [
+     -93.9474,
+     39.2813
+    ],
+    [
+     -93.5339,
+     39.1882
+    ],
+    [
+     -93.1215,
+     39.0936
+    ],
+    [
+     -92.7102,
+     38.9975
+    ],
+    [
+     -92.3,
+     38.9
+    ],
+    [
+     -91.8787,
+     38.849
+    ],
+    [
+     -91.4581,
+     38.7965
+    ],
+    [
+     -91.0381,
+     38.7425
+    ],
+    [
+     -90.6187,
+     38.687
+    ],
+    [
+     -90.2,
+     38.63
+    ],
+    [
+     -89.8286,
+     38.4445
+    ],
+    [
+     -89.4591,
+     38.2579
+    ],
+    [
+     -89.0915,
+     38.0701
+    ],
+    [
+     -88.7258,
+     37.8812
+    ],
+    [
+     -88.362,
+     37.6912
+    ],
+    [
+     -88.0,
+     37.5
+    ],
+    [
+     -87.7199,
+     37.3372
+    ],
+    [
+     -87.4411,
+     37.1738
+    ],
+    [
+     -87.1634,
+     37.0097
+    ],
+    [
+     -86.887,
+     36.845
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "trailia",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Ride to Iowa, 1873",
+   "line": [
+    [
+     -94.362,
+     39.373
+    ],
+    [
+     -94.4703,
+     39.6299
+    ],
+    [
+     -94.5794,
+     39.8867
+    ],
+    [
+     -94.6893,
+     40.1434
+    ],
+    [
+     -94.8,
+     40.4
+    ],
+    [
+     -94.7502,
+     40.7
+    ],
+    [
+     -94.7,
+     41.0
+    ],
+    [
+     -94.6721,
+     41.2505
+    ],
+    [
+     -94.644,
+     41.501
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "trailmn",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "To Northfield and back, 1876",
+   "line": [
+    [
+     -94.362,
+     39.373
+    ],
+    [
+     -94.2908,
+     39.6585
+    ],
+    [
+     -94.219,
+     39.9439
+    ],
+    [
+     -94.1466,
+     40.2293
+    ],
+    [
+     -94.0736,
+     40.5147
+    ],
+    [
+     -94.0,
+     40.8
+    ],
+    [
+     -93.9259,
+     41.0751
+    ],
+    [
+     -93.8513,
+     41.3501
+    ],
+    [
+     -93.776,
+     41.6251
+    ],
+    [
+     -93.7,
+     41.9
+    ],
+    [
+     -93.6261,
+     42.2001
+    ],
+    [
+     -93.5514,
+     42.5001
+    ],
+    [
+     -93.4761,
+     42.8001
+    ],
+    [
+     -93.4,
+     43.1
+    ],
+    [
+     -93.3413,
+     43.4395
+    ],
+    [
+     -93.2819,
+     43.7791
+    ],
+    [
+     -93.2218,
+     44.1185
+    ],
+    [
+     -93.161,
+     44.458
+    ],
+    [
+     -93.4496,
+     44.1946
+    ],
+    [
+     -93.7356,
+     43.9304
+    ],
+    [
+     -94.019,
+     43.6656
+    ],
+    [
+     -94.3,
+     43.4
+    ],
+    [
+     -94.3612,
+     43.1001
+    ],
+    [
+     -94.4217,
+     42.8001
+    ],
+    [
+     -94.4817,
+     42.5001
+    ],
+    [
+     -94.5411,
+     42.2001
+    ],
+    [
+     -94.6,
+     41.9
+    ],
+    [
+     -94.6,
+     41.55
+    ],
+    [
+     -94.6,
+     41.2
+    ],
+    [
+     -94.6,
+     40.85
+    ],
+    [
+     -94.6,
+     40.5
+    ],
+    [
+     -94.5398,
+     40.2183
+    ],
+    [
+     -94.48,
+     39.9366
+    ],
+    [
+     -94.4208,
+     39.6548
+    ],
+    [
+     -94.362,
+     39.373
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "trailtn",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "To Tennessee and back, 1876-79",
+   "line": [
+    [
+     -94.362,
+     39.373
+    ],
+    [
+     -93.9474,
+     39.2813
+    ],
+    [
+     -93.5339,
+     39.1882
+    ],
+    [
+     -93.1215,
+     39.0936
+    ],
+    [
+     -92.7102,
+     38.9975
+    ],
+    [
+     -92.3,
+     38.9
+    ],
+    [
+     -91.8787,
+     38.849
+    ],
+    [
+     -91.4581,
+     38.7965
+    ],
+    [
+     -91.0381,
+     38.7425
+    ],
+    [
+     -90.6187,
+     38.687
+    ],
+    [
+     -90.2,
+     38.63
+    ],
+    [
+     -89.9114,
+     38.36
+    ],
+    [
+     -89.625,
+     38.0894
+    ],
+    [
+     -89.3406,
+     37.8181
+    ],
+    [
+     -89.0584,
+     37.546
+    ],
+    [
+     -88.7782,
+     37.2733
+    ],
+    [
+     -88.5,
+     37.0
+    ],
+    [
+     -88.1518,
+     36.8344
+    ],
+    [
+     -87.8051,
+     36.6678
+    ],
+    [
+     -87.4599,
+     36.5002
+    ],
+    [
+     -87.1162,
+     36.3316
+    ],
+    [
+     -86.774,
+     36.162
+    ],
+    [
+     -87.1162,
+     36.3316
+    ],
+    [
+     -87.4599,
+     36.5002
+    ],
+    [
+     -87.8051,
+     36.6678
+    ],
+    [
+     -88.1518,
+     36.8344
+    ],
+    [
+     -88.5,
+     37.0
+    ],
+    [
+     -88.7782,
+     37.2733
+    ],
+    [
+     -89.0584,
+     37.546
+    ],
+    [
+     -89.3406,
+     37.8181
+    ],
+    [
+     -89.625,
+     38.0894
+    ],
+    [
+     -89.9114,
+     38.36
+    ],
+    [
+     -90.2,
+     38.63
+    ],
+    [
+     -90.6158,
+     38.6803
+    ],
+    [
+     -91.0322,
+     38.7291
+    ],
+    [
+     -91.4491,
+     38.7764
+    ],
+    [
+     -91.8666,
+     38.8223
+    ],
+    [
+     -92.2846,
+     38.8666
+    ],
+    [
+     -92.7031,
+     38.9095
+    ],
+    [
+     -93.1221,
+     38.9509
+    ],
+    [
+     -93.5416,
+     38.9908
+    ],
+    [
+     -93.9616,
+     39.0291
+    ],
+    [
+     -94.382,
+     39.066
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "trailsouth",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "The southern spree, 1879-81",
+   "line": [
+    [
+     -86.774,
+     36.162
+    ],
+    [
+     -86.9168,
+     35.9415
+    ],
+    [
+     -87.0588,
+     35.7208
+    ],
+    [
+     -87.2,
+     35.5
+    ],
+    [
+     -87.3697,
+     35.1816
+    ],
+    [
+     -87.538,
+     34.863
+    ],
+    [
+     -87.8694,
+     34.638
+    ],
+    [
+     -88.1991,
+     34.4122
+    ],
+    [
+     -88.5269,
+     34.1854
+    ],
+    [
+     -88.853,
+     33.9578
+    ],
+    [
+     -89.1774,
+     33.7293
+    ],
+    [
+     -89.5,
+     33.5
+    ],
+    [
+     -89.7618,
+     33.2272
+    ],
+    [
+     -90.0219,
+     32.9538
+    ],
+    [
+     -90.2804,
+     32.6799
+    ],
+    [
+     -90.5374,
+     32.4054
+    ],
+    [
+     -90.7928,
+     32.1304
+    ],
+    [
+     -91.0467,
+     31.855
+    ],
+    [
+     -91.299,
+     31.579
+    ],
+    [
+     -91.061,
+     31.712
+    ],
+    [
+     -90.8923,
+     32.0227
+    ],
+    [
+     -90.7225,
+     32.3332
+    ],
+    [
+     -90.5516,
+     32.6435
+    ],
+    [
+     -90.3794,
+     32.9535
+    ],
+    [
+     -90.206,
+     33.2633
+    ],
+    [
+     -90.0314,
+     33.5728
+    ],
+    [
+     -89.8556,
+     33.8822
+    ],
+    [
+     -89.6784,
+     34.1912
+    ],
+    [
+     -89.5,
+     34.5
+    ],
+    [
+     -89.7446,
+     34.7518
+    ],
+    [
+     -89.9907,
+     35.0031
+    ],
+    [
+     -90.2384,
+     35.2538
+    ],
+    [
+     -90.4875,
+     35.5041
+    ],
+    [
+     -90.7383,
+     35.7539
+    ],
+    [
+     -90.9906,
+     36.0031
+    ],
+    [
+     -91.2445,
+     36.2518
+    ],
+    [
+     -91.5,
+     36.5
+    ],
+    [
+     -91.7442,
+     36.7518
+    ],
+    [
+     -91.99,
+     37.0031
+    ],
+    [
+     -92.2375,
+     37.2539
+    ],
+    [
+     -92.4866,
+     37.5042
+    ],
+    [
+     -92.7374,
+     37.754
+    ],
+    [
+     -92.9899,
+     38.0032
+    ],
+    [
+     -93.2441,
+     38.2519
+    ],
+    [
+     -93.5,
+     38.5
+    ],
+    [
+     -93.7655,
+     38.755
+    ],
+    [
+     -94.033,
+     39.0095
+    ],
+    [
+     -94.3024,
+     39.2633
+    ],
+    [
+     -94.5737,
+     39.5165
+    ],
+    [
+     -94.847,
+     39.769
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "core",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Home ground: Clay, Jackson and Ray counties",
+   "area": [
+    [
+     -93.6517,
+     39.1996
+    ],
+    [
+     -93.7086,
+     39.0665
+    ],
+    [
+     -93.8711,
+     39.0054
+    ],
+    [
+     -94.496,
+     39.0763
+    ],
+    [
+     -94.5736,
+     39.1119
+    ],
+    [
+     -94.6437,
+     39.2007
+    ],
+    [
+     -94.6491,
+     39.2705
+    ],
+    [
+     -94.5648,
+     39.4613
+    ],
+    [
+     -94.1659,
+     40.004
+    ],
+    [
+     -94.0248,
+     40.0883
+    ],
+    [
+     -93.8471,
+     40.0719
+    ],
+    [
+     -93.7364,
+     39.9643
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "outlaws"
+  },
+  {
+   "id": "range",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Range of the robberies, 1866-81",
+   "area": [
+    [
+     -90.7485,
+     31.4706
+    ],
+    [
+     -90.9472,
+     31.3656
+    ],
+    [
+     -91.1806,
+     31.3671
+    ],
+    [
+     -91.3201,
+     31.4284
+    ],
+    [
+     -91.4576,
+     31.5899
+    ],
+    [
+     -95.3094,
+     39.7149
+    ],
+    [
+     -95.0968,
+     41.6217
+    ],
+    [
+     -93.6327,
+     44.5841
+    ],
+    [
+     -93.4524,
+     44.7518
+    ],
+    [
+     -93.2698,
+     44.8093
+    ],
+    [
+     -92.9735,
+     44.7918
+    ],
+    [
+     -92.7429,
+     44.6585
+    ],
+    [
+     -86.4411,
+     36.8909
+    ],
+    [
+     -87.177,
+     34.6595
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "outlaws"
+  }
+ ],
+ "steps": [
+  {
+   "id": "liberty",
+   "title": "A bank in Liberty",
+   "time": "February 1866",
+   "narrative": "The war was over, but Missouri was not at peace. In Clay County, a band of former bushwhackers under Archie Clement stayed together and harassed the Republican authorities. On 13 February 1866 armed men took the Clay County Savings Association in Liberty, widely called the first daylight armed bank robbery in the United States in peacetime, and shot a student dead in the street. Whether Frank and Jesse James rode in it is unknown: Jesse was recovering from a chest wound at Harlem, and later admirers simply credited the brothers.",
+   "positions": {
+    "gang": {
+     "at": [
+      -94.419,
+      39.246
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -94.419,
+       39.246
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -94.767377,
+      39.605728
+     ],
+     "text": "Liberty bank robbed, 13 Feb 1866",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1866,
+    "month": 2
+   },
+   "camera": {
+    "center": [
+     -93.9,
+     39.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Missouri",
+     "wikidata": "Q1581",
+     "role": "state still split by the war",
+     "show": true
+    },
+    {
+     "name": "Archie Clement",
+     "wikidata": "Q4786652",
+     "role": "bushwhacker leader"
+    },
+    {
+     "name": "Jesse James",
+     "wikidata": "Q213626",
+     "role": "outlaw"
+    }
+   ],
+   "features": {
+    "liberty": {
+     "active": true,
+     "state": "captured",
+     "by": "outlaws"
+    },
+    "kearney": {
+     "active": true
+    },
+    "core": {
+     "active": true,
+     "area": [
+      [
+       -93.6517,
+       39.1996
+      ],
+      [
+       -93.7086,
+       39.0665
+      ],
+      [
+       -93.8711,
+       39.0054
+      ],
+      [
+       -94.496,
+       39.0763
+      ],
+      [
+       -94.5736,
+       39.1119
+      ],
+      [
+       -94.6437,
+       39.2007
+      ],
+      [
+       -94.6491,
+       39.2705
+      ],
+      [
+       -94.5648,
+       39.4613
+      ],
+      [
+       -94.1659,
+       40.004
+      ],
+      [
+       -94.0248,
+       40.0883
+      ],
+      [
+       -93.8471,
+       40.0719
+      ],
+      [
+       -93.7364,
+       39.9643
+      ]
+     ]
+    },
+    "trailmo": {
+     "active": true,
+     "line": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -94.419,
+       39.246
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "lexington",
+   "title": "Clement's end at Lexington",
+   "time": "Late 1866",
+   "narrative": "Violence in the state kept rising, and the governor sent militia into Johnson County against the guerrillas. Clement carried the provocation to Lexington, which his men occupied on election day in 1866. Soon afterwards state militia shot him dead; the exact date is not given here. Jesse wrote bitterly about it a decade later. With Clement gone, the survivors drifted into small robberies, and the James brothers emerge from the record as the best known of them.",
+   "positions": {
+    "gang": {
+     "at": [
+      -93.883,
+      39.185
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -94.419,
+       39.246
+      ],
+      [
+       -94.1,
+       39.2
+      ],
+      [
+       -93.883,
+       39.185
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1866,
+    "month": 11,
+    "end": {
+     "year": 1866,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Missouri",
+     "wikidata": "Q1581",
+     "role": "militia against the guerrillas",
+     "show": true
+    },
+    {
+     "name": "Archie Clement",
+     "wikidata": "Q4786652",
+     "role": "killed by militia"
+    }
+   ],
+   "features": {
+    "lexington": {
+     "active": true,
+     "state": "contested"
+    },
+    "trailmo": {
+     "line": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -94.419,
+       39.246
+      ],
+      [
+       -94.1,
+       39.2
+      ],
+      [
+       -93.883,
+       39.185
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "richmond",
+   "title": "Killing in Richmond",
+   "time": "May 1867",
+   "narrative": "On 23 May 1867 the survivors of Clement's gang robbed a bank in Richmond, Missouri, and killed the mayor and two other men. Their numbers were shrinking through arrests, gunfights and lynchings. Whether Jesse or Frank was among the robbers is uncertain, although an eyewitness who knew them told a newspaper seven years afterwards that he recognised both. Most of the banks hit in these years were small and local, and the robberies cost the very neighbours the raiders claimed to defend.",
+   "positions": {
+    "gang": {
+     "at": [
+      -93.977,
+      39.279
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -93.883,
+       39.185
+      ],
+      [
+       -93.977,
+       39.279
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1867,
+    "month": 5
+   },
+   "entities": [
+    {
+     "name": "Missouri",
+     "wikidata": "Q1581",
+     "show": true
+    }
+   ],
+   "features": {
+    "richmond": {
+     "active": true,
+     "state": "captured",
+     "by": "outlaws"
+    },
+    "trailmo": {
+     "line": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -94.419,
+       39.246
+      ],
+      [
+       -94.1,
+       39.2
+      ],
+      [
+       -93.883,
+       39.185
+      ],
+      [
+       -93.977,
+       39.279
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "russellville",
+   "title": "Out of state: Russellville",
+   "time": "1868",
+   "narrative": "In 1868 the brothers allegedly joined Cole Younger in robbing a bank in Russellville, Kentucky. It was the first raid outside Missouri attributed to them, and the first sign of the loose alliance with the Younger family that would become the James-Younger Gang. The source gives only the year and says 'allegedly', so the ride from Clay County, which must have crossed the Mississippi near St. Louis, is a plain reconstruction.",
+   "positions": {
+    "gang": {
+     "at": [
+      -86.887,
+      36.845
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -93.977,
+       39.279
+      ],
+      [
+       -92.3,
+       38.9
+      ],
+      [
+       -90.2,
+       38.63
+      ],
+      [
+       -88.0,
+       37.5
+      ],
+      [
+       -86.887,
+       36.845
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1868
+   },
+   "camera": {
+    "center": [
+     -90.5,
+     38.2
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Missouri",
+     "wikidata": "Q1581",
+     "show": true
+    }
+   ],
+   "features": {
+    "russellville": {
+     "active": true,
+     "state": "captured",
+     "by": "outlaws"
+    },
+    "trailky": {
+     "active": true,
+     "line": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -93.9474,
+       39.2813
+      ],
+      [
+       -93.5339,
+       39.1882
+      ],
+      [
+       -93.1215,
+       39.0936
+      ],
+      [
+       -92.7102,
+       38.9975
+      ],
+      [
+       -92.3,
+       38.9
+      ],
+      [
+       -91.8787,
+       38.849
+      ],
+      [
+       -91.4581,
+       38.7965
+      ],
+      [
+       -91.0381,
+       38.7425
+      ],
+      [
+       -90.6187,
+       38.687
+      ],
+      [
+       -90.2,
+       38.63
+      ],
+      [
+       -89.8286,
+       38.4445
+      ],
+      [
+       -89.4591,
+       38.2579
+      ],
+      [
+       -89.0915,
+       38.0701
+      ],
+      [
+       -88.7258,
+       37.8812
+      ],
+      [
+       -88.362,
+       37.6912
+      ],
+      [
+       -88.0,
+       37.5
+      ],
+      [
+       -87.7199,
+       37.3372
+      ],
+      [
+       -87.4411,
+       37.1738
+      ],
+      [
+       -87.1634,
+       37.0097
+      ],
+      [
+       -86.887,
+       36.845
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "gallatin",
+   "title": "Gallatin and the outlaw's name",
+   "time": "7 December 1869",
+   "narrative": "Jesse's name reached the newspapers on 7 December 1869, when he and most likely Frank robbed the Daviess County Savings Association in Gallatin. The haul was small. Jesse is believed to have shot the cashier, John Sheets, mistaking him for the militia officer who had killed Bloody Bill Anderson. Their escape through the middle of a posse made the papers, and the governor set a reward. Editor John Newman Edwards then began printing Jesse's letters, turning a killer into a symbol of Confederate defiance.",
+   "positions": {
+    "gang": {
+     "at": [
+      -93.962,
+      39.915
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -86.887,
+       36.845
+      ],
+      [
+       -90.2,
+       38.63
+      ],
+      [
+       -92.3,
+       39.2
+      ],
+      [
+       -93.962,
+       39.915
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1869,
+    "month": 12
+   },
+   "camera": {
+    "center": [
+     -93.8,
+     39.5
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Missouri",
+     "wikidata": "Q1581",
+     "role": "set a reward",
+     "show": true
+    },
+    {
+     "name": "Jesse James",
+     "wikidata": "Q213626",
+     "role": "named an outlaw"
+    }
+   ],
+   "features": {
+    "gallatin": {
+     "active": true,
+     "state": "captured",
+     "by": "outlaws"
+    },
+    "trailmo": {
+     "line": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -94.419,
+       39.246
+      ],
+      [
+       -94.1,
+       39.2
+      ],
+      [
+       -93.883,
+       39.185
+      ],
+      [
+       -93.977,
+       39.279
+      ],
+      [
+       -94.0,
+       39.6
+      ],
+      [
+       -93.962,
+       39.915
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "adair",
+   "title": "The first train: Adair",
+   "time": "21 July 1873",
+   "narrative": "By now the brothers rode with the Younger brothers John, Jim and Bob, Clell Miller and other ex-Confederates: the James-Younger Gang. On 21 July 1873 they derailed a Rock Island Line train west of Adair, Iowa, and took about three thousand dollars, wearing Ku Klux Klan masks. Former rebels often cast the railroads as symbols of a threatening central power. Later train robberies were gentler: the gang took the express safe and held up passengers only twice. Edwards used that restraint to paint Jesse as a Robin Hood, though nothing shows the money was shared outside the gang.",
+   "positions": {
+    "gang": {
+     "at": [
+      -94.644,
+      41.501
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -93.962,
+       39.915
+      ],
+      [
+       -94.8,
+       40.4
+      ],
+      [
+       -94.7,
+       41.0
+      ],
+      [
+       -94.644,
+       41.501
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1873,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     -93.5,
+     40.6
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Jesse James",
+     "wikidata": "Q213626",
+     "role": "gang figurehead"
+    },
+    {
+     "name": "Frank James",
+     "wikidata": "Q711243",
+     "role": "brother"
+    }
+   ],
+   "features": {
+    "adair": {
+     "active": true,
+     "state": "captured",
+     "by": "outlaws"
+    },
+    "trailia": {
+     "active": true,
+     "line": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -94.4703,
+       39.6299
+      ],
+      [
+       -94.5794,
+       39.8867
+      ],
+      [
+       -94.6893,
+       40.1434
+      ],
+      [
+       -94.8,
+       40.4
+      ],
+      [
+       -94.7502,
+       40.7
+      ],
+      [
+       -94.7,
+       41.0
+      ],
+      [
+       -94.6721,
+       41.2505
+      ],
+      [
+       -94.644,
+       41.501
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pinkerton",
+   "title": "The Pinkertons and the farm",
+   "time": "1874 - January 1875",
+   "narrative": "In 1874 the Adams Express Company hired the Pinkerton agency. Missouri's ex-Confederates sheltered the gang, so the detectives fared badly: one infiltrator was found dead, and a second pair clashed with the Youngers on 17 March 1874, leaving agent Lull and John Younger dead. Allan Pinkerton made it a personal vendetta. On the night of 25 January 1875 his men threw an incendiary into the James family house, killing Jesse's young half-brother Archie and blowing off their mother's arm. Public anger was fierce, and the legislature came close to praising the outlaws.",
+   "positions": {
+    "gang": {
+     "at": [
+      -94.362,
+      39.373
+     ]
+    },
+    "posse": {
+     "at": [
+      -94.3,
+      39.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -94.644,
+       41.501
+      ],
+      [
+       -94.7,
+       41.0
+      ],
+      [
+       -94.8,
+       40.4
+      ],
+      [
+       -94.362,
+       39.373
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "posse",
+     "type": "march",
+     "path": [
+      [
+       -94.419,
+       39.246
+      ],
+      [
+       -94.3,
+       39.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1874,
+    "month": 3,
+    "end": {
+     "year": 1875,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -94.2,
+     39.4
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Missouri",
+     "wikidata": "Q1581",
+     "role": "legislature narrowly refused amnesty",
+     "show": true
+    },
+    {
+     "name": "Jesse James",
+     "wikidata": "Q213626",
+     "role": "target of the hunt"
+    }
+   ],
+   "features": {
+    "farm": {
+     "active": true,
+     "state": "burning"
+    }
+   }
+  },
+  {
+   "id": "northfield",
+   "title": "Disaster at Northfield",
+   "time": "7 September 1876",
+   "narrative": "On 7 September 1876 eight men tried the First National Bank of Northfield, Minnesota, a bank the Youngers linked to Republican leaders of Reconstruction. Three entered, two guarded the door and three waited near the bridge. Acting cashier Joseph Heywood refused to open the safe and was shot dead; townspeople took cover and fired back, killing two of the bandits and wounding the rest. A bystander, Nicholas Gustafson, also died. Who fired the shot at Heywood has never been settled.",
+   "positions": {
+    "posse": {
+     "state": "hidden",
+     "at": [
+      -93.261797,
+      44.440014
+     ]
+    },
+    "gang": {
+     "at": [
+      -93.161,
+      44.458
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -94.0,
+       40.8
+      ],
+      [
+       -93.7,
+       41.9
+      ],
+      [
+       -93.4,
+       43.1
+      ],
+      [
+       -93.161,
+       44.458
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1876,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     -93.9,
+     42.8
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Jesse James",
+     "wikidata": "Q213626",
+     "role": "gang leader"
+    },
+    {
+     "name": "Frank James",
+     "wikidata": "Q711243",
+     "role": "gang member"
+    }
+   ],
+   "features": {
+    "northfield": {
+     "active": true,
+     "state": "contested"
+    },
+    "trailmn": {
+     "active": true,
+     "line": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -94.2908,
+       39.6585
+      ],
+      [
+       -94.219,
+       39.9439
+      ],
+      [
+       -94.1466,
+       40.2293
+      ],
+      [
+       -94.0736,
+       40.5147
+      ],
+      [
+       -94.0,
+       40.8
+      ],
+      [
+       -93.9259,
+       41.0751
+      ],
+      [
+       -93.8513,
+       41.3501
+      ],
+      [
+       -93.776,
+       41.6251
+      ],
+      [
+       -93.7,
+       41.9
+      ],
+      [
+       -93.6261,
+       42.2001
+      ],
+      [
+       -93.5514,
+       42.5001
+      ],
+      [
+       -93.4761,
+       42.8001
+      ],
+      [
+       -93.4,
+       43.1
+      ],
+      [
+       -93.3413,
+       43.4395
+      ],
+      [
+       -93.2819,
+       43.7791
+      ],
+      [
+       -93.2218,
+       44.1185
+      ],
+      [
+       -93.161,
+       44.458
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "flight",
+   "title": "The manhunt and the break-up",
+   "time": "September 1876",
+   "narrative": "A manhunt closed in across southern Minnesota, and the sources say the gang is believed to have burned fourteen Rice County mills in the aftermath. The brothers split from the rest and slipped back to Missouri. Militia caught up with the Youngers and one more man; Charlie Pitts died in a gunfight and the Youngers were taken prisoner. Only Frank and Jesse remained free. The James-Younger Gang, as a force, was finished. The brothers' line of retreat is reconstructed, since the source gives only the outcome.",
+   "positions": {
+    "gang": {
+     "at": [
+      -94.362,
+      39.373
+     ]
+    },
+    "youngers": {
+     "at": [
+      -93.916981,
+      44.00834
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -93.161,
+       44.458
+      ],
+      [
+       -94.3,
+       43.4
+      ],
+      [
+       -94.6,
+       41.9
+      ],
+      [
+       -94.6,
+       40.5
+      ],
+      [
+       -94.362,
+       39.373
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "youngers",
+     "type": "march",
+     "path": [
+      [
+       -93.161,
+       44.458
+      ],
+      [
+       -93.916981,
+       44.00834
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1876,
+    "month": 9,
+    "end": {
+     "year": 1876,
+     "month": 10
+    }
+   },
+   "entities": [
+    {
+     "name": "Jesse James",
+     "wikidata": "Q213626",
+     "role": "escaped"
+    },
+    {
+     "name": "Frank James",
+     "wikidata": "Q711243",
+     "role": "escaped"
+    }
+   ],
+   "features": {
+    "trailmn": {
+     "line": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -94.2908,
+       39.6585
+      ],
+      [
+       -94.219,
+       39.9439
+      ],
+      [
+       -94.1466,
+       40.2293
+      ],
+      [
+       -94.0736,
+       40.5147
+      ],
+      [
+       -94.0,
+       40.8
+      ],
+      [
+       -93.9259,
+       41.0751
+      ],
+      [
+       -93.8513,
+       41.3501
+      ],
+      [
+       -93.776,
+       41.6251
+      ],
+      [
+       -93.7,
+       41.9
+      ],
+      [
+       -93.6261,
+       42.2001
+      ],
+      [
+       -93.5514,
+       42.5001
+      ],
+      [
+       -93.4761,
+       42.8001
+      ],
+      [
+       -93.4,
+       43.1
+      ],
+      [
+       -93.3413,
+       43.4395
+      ],
+      [
+       -93.2819,
+       43.7791
+      ],
+      [
+       -93.2218,
+       44.1185
+      ],
+      [
+       -93.161,
+       44.458
+      ],
+      [
+       -93.4496,
+       44.1946
+      ],
+      [
+       -93.7356,
+       43.9304
+      ],
+      [
+       -94.019,
+       43.6656
+      ],
+      [
+       -94.3,
+       43.4
+      ],
+      [
+       -94.3612,
+       43.1001
+      ],
+      [
+       -94.4217,
+       42.8001
+      ],
+      [
+       -94.4817,
+       42.5001
+      ],
+      [
+       -94.5411,
+       42.2001
+      ],
+      [
+       -94.6,
+       41.9
+      ],
+      [
+       -94.6,
+       41.55
+      ],
+      [
+       -94.6,
+       41.2
+      ],
+      [
+       -94.6,
+       40.85
+      ],
+      [
+       -94.6,
+       40.5
+      ],
+      [
+       -94.5398,
+       40.2183
+      ],
+      [
+       -94.48,
+       39.9366
+      ],
+      [
+       -94.4208,
+       39.6548
+      ],
+      [
+       -94.362,
+       39.373
+      ]
+     ]
+    },
+    "northfield": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "nashville",
+   "title": "Hiding as Howard and Woodson",
+   "time": "Late 1876 - 1879",
+   "narrative": "Later in 1876 Jesse and Frank surfaced near Nashville, Tennessee, living as Thomas Howard and B. J. Woodson. Frank seemed to settle into a quiet life, but Jesse stayed restless. Over the next years Tennessee became their home base, until local authorities grew suspicious and the brothers returned to Missouri in 1881. The route south is conjectural, and the source does not give the dates of the move.",
+   "positions": {
+    "youngers": {
+     "state": "hidden"
+    },
+    "gang": {
+     "at": [
+      -86.774,
+      36.162
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -92.3,
+       38.9
+      ],
+      [
+       -90.2,
+       38.63
+      ],
+      [
+       -88.5,
+       37.0
+      ],
+      [
+       -86.774,
+       36.162
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1876,
+    "month": 11,
+    "end": {
+     "year": 1879,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -91.0,
+     37.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Tennessee",
+     "wikidata": "Q1509",
+     "role": "hiding place",
+     "show": true
+    },
+    {
+     "name": "Jesse James",
+     "wikidata": "Q213626",
+     "role": "as Thomas Howard"
+    },
+    {
+     "name": "Frank James",
+     "wikidata": "Q711243",
+     "role": "as B. J. Woodson"
+    }
+   ],
+   "features": {
+    "nashville": {
+     "active": true
+    },
+    "trailtn": {
+     "active": true,
+     "line": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -93.9474,
+       39.2813
+      ],
+      [
+       -93.5339,
+       39.1882
+      ],
+      [
+       -93.1215,
+       39.0936
+      ],
+      [
+       -92.7102,
+       38.9975
+      ],
+      [
+       -92.3,
+       38.9
+      ],
+      [
+       -91.8787,
+       38.849
+      ],
+      [
+       -91.4581,
+       38.7965
+      ],
+      [
+       -91.0381,
+       38.7425
+      ],
+      [
+       -90.6187,
+       38.687
+      ],
+      [
+       -90.2,
+       38.63
+      ],
+      [
+       -89.9114,
+       38.36
+      ],
+      [
+       -89.625,
+       38.0894
+      ],
+      [
+       -89.3406,
+       37.8181
+      ],
+      [
+       -89.0584,
+       37.546
+      ],
+      [
+       -88.7782,
+       37.2733
+      ],
+      [
+       -88.5,
+       37.0
+      ],
+      [
+       -88.1518,
+       36.8344
+      ],
+      [
+       -87.8051,
+       36.6678
+      ],
+      [
+       -87.4599,
+       36.5002
+      ],
+      [
+       -87.1162,
+       36.3316
+      ],
+      [
+       -86.774,
+       36.162
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "glendale",
+   "title": "A new gang at Glendale",
+   "time": "8 October 1879",
+   "narrative": "In 1879 Jesse recruited a new gang and went back to crime. On 8 October they held up a train at Glendale, Missouri, today part of Independence. Unlike the old guerrillas, the recruits were not battle-hardened; they soon turned on one another or were captured. Jesse grew suspicious, scared one man away, and some believe he killed another. The Glendale point is a best guess, because several places carry the name and the article does not give coordinates.",
+   "positions": {
+    "gang": {
+     "at": [
+      -94.382,
+      39.066
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -86.774,
+       36.162
+      ],
+      [
+       -88.5,
+       37.0
+      ],
+      [
+       -90.2,
+       38.63
+      ],
+      [
+       -94.382,
+       39.066
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1879,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     -90.5,
+     37.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Missouri",
+     "wikidata": "Q1581",
+     "show": true
+    },
+    {
+     "name": "Jesse James",
+     "wikidata": "Q213626",
+     "role": "leader of a new gang"
+    }
+   ],
+   "features": {
+    "glendale": {
+     "active": true,
+     "state": "captured",
+     "by": "outlaws"
+    },
+    "trailtn": {
+     "line": [
+      [
+       -94.362,
+       39.373
+      ],
+      [
+       -93.9474,
+       39.2813
+      ],
+      [
+       -93.5339,
+       39.1882
+      ],
+      [
+       -93.1215,
+       39.0936
+      ],
+      [
+       -92.7102,
+       38.9975
+      ],
+      [
+       -92.3,
+       38.9
+      ],
+      [
+       -91.8787,
+       38.849
+      ],
+      [
+       -91.4581,
+       38.7965
+      ],
+      [
+       -91.0381,
+       38.7425
+      ],
+      [
+       -90.6187,
+       38.687
+      ],
+      [
+       -90.2,
+       38.63
+      ],
+      [
+       -89.9114,
+       38.36
+      ],
+      [
+       -89.625,
+       38.0894
+      ],
+      [
+       -89.3406,
+       37.8181
+      ],
+      [
+       -89.0584,
+       37.546
+      ],
+      [
+       -88.7782,
+       37.2733
+      ],
+      [
+       -88.5,
+       37.0
+      ],
+      [
+       -88.1518,
+       36.8344
+      ],
+      [
+       -87.8051,
+       36.6678
+      ],
+      [
+       -87.4599,
+       36.5002
+      ],
+      [
+       -87.1162,
+       36.3316
+      ],
+      [
+       -86.774,
+       36.162
+      ],
+      [
+       -87.1162,
+       36.3316
+      ],
+      [
+       -87.4599,
+       36.5002
+      ],
+      [
+       -87.8051,
+       36.6678
+      ],
+      [
+       -88.1518,
+       36.8344
+      ],
+      [
+       -88.5,
+       37.0
+      ],
+      [
+       -88.7782,
+       37.2733
+      ],
+      [
+       -89.0584,
+       37.546
+      ],
+      [
+       -89.3406,
+       37.8181
+      ],
+      [
+       -89.625,
+       38.0894
+      ],
+      [
+       -89.9114,
+       38.36
+      ],
+      [
+       -90.2,
+       38.63
+      ],
+      [
+       -90.6158,
+       38.6803
+      ],
+      [
+       -91.0322,
+       38.7291
+      ],
+      [
+       -91.4491,
+       38.7764
+      ],
+      [
+       -91.8666,
+       38.8223
+      ],
+      [
+       -92.2846,
+       38.8666
+      ],
+      [
+       -92.7031,
+       38.9095
+      ],
+      [
+       -93.1221,
+       38.9509
+      ],
+      [
+       -93.5416,
+       38.9908
+      ],
+      [
+       -93.9616,
+       39.0291
+      ],
+      [
+       -94.382,
+       39.066
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "south",
+   "title": "Alabama and Mississippi",
+   "time": "1879 - 1881",
+   "narrative": "The Glendale hold-up opened a spree: the federal paymaster of a canal project was robbed at Killen, Alabama, and two more trains were held up. In 1879 the gang also robbed stores at Washington and Fayette in far western Mississippi and sheltered in abandoned cabins on a plantation near St. Joseph, Louisiana. A posse attacked there, killing two outlaws, though the rest got away. The scattered dates are as the source gives them, so this step spans the later robberies as one move south.",
+   "positions": {
+    "gang": {
+     "at": [
+      -91.061,
+      31.712
+     ]
+    },
+    "posse": {
+     "at": [
+      -91.27243,
+      31.397238
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -94.382,
+       39.066
+      ],
+      [
+       -86.774,
+       36.162
+      ],
+      [
+       -87.538,
+       34.863
+      ],
+      [
+       -91.299,
+       31.579
+      ],
+      [
+       -91.061,
+       31.712
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "posse",
+     "type": "march",
+     "path": [
+      [
+       -91.378146,
+       31.352272
+      ],
+      [
+       -91.27243,
+       31.397238
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1879,
+    "month": 10,
+    "end": {
+     "year": 1881,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -89.5,
+     34.5
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Mississippi",
+     "wikidata": "Q1494",
+     "role": "stores robbed",
+     "show": true
+    },
+    {
+     "name": "Tennessee",
+     "wikidata": "Q1509",
+     "show": true
+    }
+   ],
+   "features": {
+    "killen": {
+     "active": true,
+     "state": "captured",
+     "by": "outlaws"
+    },
+    "fayette": {
+     "active": true,
+     "state": "captured",
+     "by": "outlaws"
+    },
+    "washington": {
+     "active": true,
+     "state": "captured",
+     "by": "outlaws"
+    },
+    "trailsouth": {
+     "active": true,
+     "line": [
+      [
+       -86.774,
+       36.162
+      ],
+      [
+       -86.9168,
+       35.9415
+      ],
+      [
+       -87.0588,
+       35.7208
+      ],
+      [
+       -87.2,
+       35.5
+      ],
+      [
+       -87.3697,
+       35.1816
+      ],
+      [
+       -87.538,
+       34.863
+      ],
+      [
+       -87.8694,
+       34.638
+      ],
+      [
+       -88.1991,
+       34.4122
+      ],
+      [
+       -88.5269,
+       34.1854
+      ],
+      [
+       -88.853,
+       33.9578
+      ],
+      [
+       -89.1774,
+       33.7293
+      ],
+      [
+       -89.5,
+       33.5
+      ],
+      [
+       -89.7618,
+       33.2272
+      ],
+      [
+       -90.0219,
+       32.9538
+      ],
+      [
+       -90.2804,
+       32.6799
+      ],
+      [
+       -90.5374,
+       32.4054
+      ],
+      [
+       -90.7928,
+       32.1304
+      ],
+      [
+       -91.0467,
+       31.855
+      ],
+      [
+       -91.299,
+       31.579
+      ],
+      [
+       -91.061,
+       31.712
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "stjoseph",
+   "title": "Home to St. Joseph",
+   "time": "November 1881",
+   "narrative": "By 1881 the Tennessee authorities were growing suspicious, and the brothers went back to Missouri, where they felt safer. In November Jesse moved his family to St. Joseph, not far from where he had been born. Frank went east to settle in Virginia. Both meant to give up crime, and the gang was now just the two of them. For Jesse, who trusted few men by then, that left an opening for anyone he let into the house.",
+   "positions": {
+    "gang": {
+     "at": [
+      -94.847,
+      39.769
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gang",
+     "type": "march",
+     "path": [
+      [
+       -91.061,
+       31.712
+      ],
+      [
+       -89.5,
+       34.5
+      ],
+      [
+       -91.5,
+       36.5
+      ],
+      [
+       -93.5,
+       38.5
+      ],
+      [
+       -94.847,
+       39.769
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1881,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     -92.0,
+     36.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Missouri",
+     "wikidata": "Q1581",
+     "show": true
+    },
+    {
+     "name": "Jesse James",
+     "wikidata": "Q213626",
+     "role": "moved his family"
+    }
+   ],
+   "features": {
+    "stjoseph": {
+     "active": true
+    },
+    "trailsouth": {
+     "line": [
+      [
+       -86.774,
+       36.162
+      ],
+      [
+       -86.9168,
+       35.9415
+      ],
+      [
+       -87.0588,
+       35.7208
+      ],
+      [
+       -87.2,
+       35.5
+      ],
+      [
+       -87.3697,
+       35.1816
+      ],
+      [
+       -87.538,
+       34.863
+      ],
+      [
+       -87.8694,
+       34.638
+      ],
+      [
+       -88.1991,
+       34.4122
+      ],
+      [
+       -88.5269,
+       34.1854
+      ],
+      [
+       -88.853,
+       33.9578
+      ],
+      [
+       -89.1774,
+       33.7293
+      ],
+      [
+       -89.5,
+       33.5
+      ],
+      [
+       -89.7618,
+       33.2272
+      ],
+      [
+       -90.0219,
+       32.9538
+      ],
+      [
+       -90.2804,
+       32.6799
+      ],
+      [
+       -90.5374,
+       32.4054
+      ],
+      [
+       -90.7928,
+       32.1304
+      ],
+      [
+       -91.0467,
+       31.855
+      ],
+      [
+       -91.299,
+       31.579
+      ],
+      [
+       -91.061,
+       31.712
+      ],
+      [
+       -90.8923,
+       32.0227
+      ],
+      [
+       -90.7225,
+       32.3332
+      ],
+      [
+       -90.5516,
+       32.6435
+      ],
+      [
+       -90.3794,
+       32.9535
+      ],
+      [
+       -90.206,
+       33.2633
+      ],
+      [
+       -90.0314,
+       33.5728
+      ],
+      [
+       -89.8556,
+       33.8822
+      ],
+      [
+       -89.6784,
+       34.1912
+      ],
+      [
+       -89.5,
+       34.5
+      ],
+      [
+       -89.7446,
+       34.7518
+      ],
+      [
+       -89.9907,
+       35.0031
+      ],
+      [
+       -90.2384,
+       35.2538
+      ],
+      [
+       -90.4875,
+       35.5041
+      ],
+      [
+       -90.7383,
+       35.7539
+      ],
+      [
+       -90.9906,
+       36.0031
+      ],
+      [
+       -91.2445,
+       36.2518
+      ],
+      [
+       -91.5,
+       36.5
+      ],
+      [
+       -91.7442,
+       36.7518
+      ],
+      [
+       -91.99,
+       37.0031
+      ],
+      [
+       -92.2375,
+       37.2539
+      ],
+      [
+       -92.4866,
+       37.5042
+      ],
+      [
+       -92.7374,
+       37.754
+      ],
+      [
+       -92.9899,
+       38.0032
+      ],
+      [
+       -93.2441,
+       38.2519
+      ],
+      [
+       -93.5,
+       38.5
+      ],
+      [
+       -93.7655,
+       38.755
+      ],
+      [
+       -94.033,
+       39.0095
+      ],
+      [
+       -94.3024,
+       39.2633
+      ],
+      [
+       -94.5737,
+       39.5165
+      ],
+      [
+       -94.847,
+       39.769
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "death",
+   "title": "Killed by Robert Ford",
+   "time": "3 April 1882",
+   "narrative": "With his gang nearly gone, Jesse trusted only Charley and Robert Ford, who lived with his family. Robert had already bargained with Governor Crittenden, who had turned to the railroads and express companies for a bounty of five thousand dollars on each brother. On 3 April 1882, as Jesse stood on a chair to straighten a picture, Robert shot him in the back of the head. The Fords were sentenced to hang and pardoned the same day, which hinted that the governor knew a killing was planned. Jesse's death became a national sensation.",
+   "positions": {
+    "gang": {
+     "state": "killed"
+    }
+   },
+   "date": {
+    "year": 1882,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     -94.5,
+     39.6
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Thomas T. Crittenden",
+     "wikidata": "Q183059",
+     "role": "offered the bounty",
+     "show": false
+    },
+    {
+     "name": "Robert Ford",
+     "wikidata": "Q918943",
+     "role": "killed Jesse James"
+    },
+    {
+     "name": "Missouri",
+     "wikidata": "Q1581",
+     "role": "state",
+     "show": true
+    }
+   ],
+   "features": {
+    "stjoseph": {
+     "state": "held"
+    },
+    "range": {
+     "active": true,
+     "area": [
+      [
+       -90.7485,
+       31.4706
+      ],
+      [
+       -90.9472,
+       31.3656
+      ],
+      [
+       -91.1806,
+       31.3671
+      ],
+      [
+       -91.3201,
+       31.4284
+      ],
+      [
+       -91.4576,
+       31.5899
+      ],
+      [
+       -95.3094,
+       39.7149
+      ],
+      [
+       -95.0968,
+       41.6217
+      ],
+      [
+       -93.6327,
+       44.5841
+      ],
+      [
+       -93.4524,
+       44.7518
+      ],
+      [
+       -93.2698,
+       44.8093
+      ],
+      [
+       -92.9735,
+       44.7918
+      ],
+      [
+       -92.7429,
+       44.6585
+      ],
+      [
+       -86.4411,
+       36.8909
+      ],
+      [
+       -87.177,
+       34.6595
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2589 @@
+{
+ "schema": 3,
+ "slug": "amber-road",
+ "kind": "trade_route",
+ "entity": {
+  "name": "Amber Road",
+  "wikidata": "Q239574"
+ },
+ "title": "The Amber Road, c. 1600 BC to AD 200",
+ "date_label": "c. 1600 BC to AD 200",
+ "year": -1600,
+ "period": {
+  "start": {
+   "year": -1600
+  },
+  "end": {
+   "year": 200
+  }
+ },
+ "camera": {
+  "center": [
+   18.0,
+   46.0
+  ],
+  "zoom": 3.6
+ },
+ "intro": "For thousands of years amber, the gold of the north, was carried from the Baltic and North Sea coasts to the Mediterranean. The article sets the first Baltic shipments at least as early as the sixteenth century BC, when beads reached Mycenae. Later, amber was set in a pharaoh's ornament and stored in a Syrian royal tomb, and in Roman times a road ran from the Baltic through Poland and the Boii lands to Aquileia on the Adriatic. Amber was only a small share of the goods, and no single merchant is thought to have made the whole trip. This story follows the line in ten steps, from the Bronze Age to about AD 200, as a chain of hands.",
+ "outcome": "The road became a Roman trading and military axis to the Adriatic, and its line still guides modern roads and a cycle route.",
+ "uncertainty": "No Bronze Age route is traced in the sources. The land line, the sea lane to Greece and Syria, the Sava-Kupa branch, the regions of the Boii and the Roman lands, and the Sicilian and Baltic hulls are reconstructions on later town names. Step dates are round: Biskupin is dated only to the Iron Age, and the Delphi offering, the Boii and the forts are undated in the article. Other branches from Hamburg over the Brenner Pass to Brindisi, and the Iberian and Pyrenean finds, are in the text but not drawn. The Wikipedia article is short; it is the single source.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Overland road (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Sea lane (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#f59e0b",
+   "label": "Amber coast, Sicily",
+   "style": "fill"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Boii and Roman lands",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Amber Road — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Amber_Road",
+   "kind": "web"
+  },
+  {
+   "title": "Aquileia — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aquileia",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "n",
+   "name": "Amber suppliers",
+   "color": "#b45309"
+  },
+  {
+   "id": "s",
+   "name": "Mediterranean buyers",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Roman Empire",
+    "wikidata": "Q2277"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "caravan",
+   "side": "n",
+   "kind": "caravan",
+   "label": "Amber caravan"
+  },
+  {
+   "id": "ship",
+   "side": "s",
+   "kind": "merchant_ship",
+   "label": "Amber cargo by sea"
+  }
+ ],
+ "features": [
+  {
+   "id": "truso",
+   "kind": "port",
+   "label": "Truso",
+   "at": [
+    19.264,
+    54.267
+   ],
+   "active": false,
+   "entity": {
+    "name": "Truso",
+    "wikidata": "Q1752073"
+   }
+  },
+  {
+   "id": "kaup",
+   "kind": "port",
+   "label": "Kaup",
+   "at": [
+    20.473,
+    54.933
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kaup",
+    "wikidata": "Q4217616"
+   }
+  },
+  {
+   "id": "gdansk",
+   "kind": "port",
+   "label": "Gdansk",
+   "at": [
+    18.654,
+    54.348
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gdańsk",
+    "wikidata": "Q1792"
+   }
+  },
+  {
+   "id": "biskupin",
+   "kind": "town",
+   "label": "Biskupin",
+   "at": [
+    17.745,
+    52.788
+   ],
+   "active": false,
+   "entity": {
+    "name": "Biskupin",
+    "wikidata": "Q866393"
+   }
+  },
+  {
+   "id": "wroclaw",
+   "kind": "town",
+   "label": "Wroclaw",
+   "at": [
+    17.0325,
+    51.11
+   ],
+   "active": false,
+   "entity": {
+    "name": "Wrocław",
+    "wikidata": "Q1799"
+   }
+  },
+  {
+   "id": "carnuntum",
+   "kind": "city",
+   "label": "Carnuntum",
+   "at": [
+    16.861,
+    48.113
+   ],
+   "active": false,
+   "entity": {
+    "name": "Carnuntum",
+    "wikidata": "Q508815"
+   }
+  },
+  {
+   "id": "emona",
+   "kind": "town",
+   "label": "Emona",
+   "at": [
+    14.501,
+    46.048
+   ],
+   "active": false,
+   "entity": {
+    "name": "Emona",
+    "wikidata": "Q148327"
+   }
+  },
+  {
+   "id": "aquileia",
+   "kind": "port",
+   "label": "Aquileia",
+   "at": [
+    13.37,
+    45.77
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aquileia"
+   }
+  },
+  {
+   "id": "rijeka",
+   "kind": "port",
+   "label": "Tarsatica",
+   "at": [
+    14.442,
+    45.327
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tarsatica"
+   }
+  },
+  {
+   "id": "mycenae",
+   "kind": "city",
+   "label": "Mycenae",
+   "at": [
+    22.756,
+    37.731
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mycenae",
+    "wikidata": "Q132564"
+   }
+  },
+  {
+   "id": "qatna",
+   "kind": "city",
+   "label": "Qatna",
+   "at": [
+    36.866,
+    34.835
+   ],
+   "active": false,
+   "entity": {
+    "name": "Qatna",
+    "wikidata": "Q113540761"
+   }
+  },
+  {
+   "id": "land",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Overland amber road (reconstructed)",
+   "line": [
+    [
+     19.264,
+     54.267
+    ],
+    [
+     19.1074,
+     54.0115
+    ],
+    [
+     18.9528,
+     53.7559
+    ],
+    [
+     18.8,
+     53.5
+    ],
+    [
+     18.6994,
+     53.25
+    ],
+    [
+     18.6,
+     53.0
+    ],
+    [
+     18.1715,
+     52.8948
+    ],
+    [
+     17.745,
+     52.788
+    ],
+    [
+     17.5947,
+     52.4922
+    ],
+    [
+     17.4464,
+     52.1962
+    ],
+    [
+     17.3,
+     51.9
+    ],
+    [
+     17.2098,
+     51.6367
+    ],
+    [
+     17.1206,
+     51.3734
+    ],
+    [
+     17.0325,
+     51.11
+    ],
+    [
+     16.9,
+     50.8
+    ],
+    [
+     16.7705,
+     50.6171
+    ],
+    [
+     16.642,
+     50.434
+    ],
+    [
+     16.6209,
+     50.167
+    ],
+    [
+     16.6,
+     49.9
+    ],
+    [
+     16.701,
+     49.6668
+    ],
+    [
+     16.801,
+     49.4334
+    ],
+    [
+     16.9,
+     49.2
+    ],
+    [
+     16.8901,
+     48.9283
+    ],
+    [
+     16.8803,
+     48.6565
+    ],
+    [
+     16.8706,
+     48.3848
+    ],
+    [
+     16.861,
+     48.113
+    ],
+    [
+     16.729,
+     47.8966
+    ],
+    [
+     16.598,
+     47.68
+    ],
+    [
+     16.4133,
+     47.3654
+    ],
+    [
+     16.2307,
+     47.0506
+    ],
+    [
+     16.0503,
+     46.7354
+    ],
+    [
+     15.872,
+     46.42
+    ],
+    [
+     15.5665,
+     46.3249
+    ],
+    [
+     15.262,
+     46.229
+    ],
+    [
+     14.8809,
+     46.1391
+    ],
+    [
+     14.501,
+     46.048
+    ],
+    [
+     14.288,
+     45.948
+    ],
+    [
+     13.8283,
+     45.8599
+    ],
+    [
+     13.37,
+     45.77
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sea",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Sea lane to Greece and Syria (reconstructed)",
+   "line": [
+    [
+     13.37,
+     45.77
+    ],
+    [
+     13.0,
+     45.0
+    ],
+    [
+     13.6803,
+     44.4039
+    ],
+    [
+     14.3468,
+     43.8038
+    ],
+    [
+     15.0,
+     43.2
+    ],
+    [
+     15.705,
+     42.6282
+    ],
+    [
+     16.3971,
+     42.0521
+    ],
+    [
+     17.0767,
+     41.4719
+    ],
+    [
+     17.7442,
+     40.8879
+    ],
+    [
+     18.4,
+     40.3
+    ],
+    [
+     18.9426,
+     39.7025
+    ],
+    [
+     19.4758,
+     39.1024
+    ],
+    [
+     20.0,
+     38.5
+    ],
+    [
+     20.6122,
+     38.0046
+    ],
+    [
+     21.2161,
+     37.5061
+    ],
+    [
+     21.812,
+     37.0045
+    ],
+    [
+     22.4,
+     36.5
+    ],
+    [
+     23.2,
+     36.43
+    ],
+    [
+     23.0,
+     37.2
+    ],
+    [
+     22.8,
+     37.55
+    ],
+    [
+     23.4936,
+     36.8433
+    ],
+    [
+     24.1745,
+     36.1326
+    ],
+    [
+     24.8432,
+     35.4181
+    ],
+    [
+     25.5,
+     34.7
+    ],
+    [
+     26.4033,
+     34.6332
+    ],
+    [
+     27.3051,
+     34.5598
+    ],
+    [
+     28.2053,
+     34.4798
+    ],
+    [
+     29.1036,
+     34.3932
+    ],
+    [
+     30.0,
+     34.3
+    ],
+    [
+     30.8749,
+     34.3093
+    ],
+    [
+     31.75,
+     34.3124
+    ],
+    [
+     32.6251,
+     34.3093
+    ],
+    [
+     33.5,
+     34.3
+    ],
+    [
+     34.2961,
+     34.5052
+    ],
+    [
+     35.0962,
+     34.7052
+    ],
+    [
+     35.9,
+     34.9
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "branch",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Sava-Kupa branch to Tarsatica",
+   "line": [
+    [
+     15.872,
+     46.42
+    ],
+    [
+     15.9364,
+     46.11
+    ],
+    [
+     16.0,
+     45.8
+    ],
+    [
+     15.7744,
+     45.6452
+    ],
+    [
+     15.55,
+     45.49
+    ],
+    [
+     15.18,
+     45.4369
+    ],
+    [
+     14.8106,
+     45.3825
+    ],
+    [
+     14.442,
+     45.327
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sicily",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Sicily, source of the older amber",
+   "area": [
+    [
+     15.4009,
+     37.0538
+    ],
+    [
+     15.3539,
+     36.9959
+    ],
+    [
+     15.2695,
+     36.9816
+    ],
+    [
+     13.5196,
+     37.234
+    ],
+    [
+     13.4695,
+     37.2912
+    ],
+    [
+     13.2483,
+     38.101
+    ],
+    [
+     13.2629,
+     38.1675
+    ],
+    [
+     13.2926,
+     38.1927
+    ],
+    [
+     13.354,
+     38.2098
+    ],
+    [
+     15.5467,
+     38.2799
+    ],
+    [
+     15.6114,
+     38.2659
+    ],
+    [
+     15.6549,
+     38.2259
+    ],
+    [
+     15.6625,
+     38.1736
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "baltic",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Baltic amber coast",
+   "area": [
+    [
+     19.5306,
+     54.1051
+    ],
+    [
+     19.253,
+     54.0423
+    ],
+    [
+     18.4976,
+     54.1426
+    ],
+    [
+     18.2924,
+     54.2703
+    ],
+    [
+     18.3059,
+     54.4453
+    ],
+    [
+     18.4614,
+     54.5429
+    ],
+    [
+     20.2865,
+     55.1308
+    ],
+    [
+     20.5055,
+     55.1571
+    ],
+    [
+     20.7138,
+     55.1105
+    ],
+    [
+     20.8607,
+     54.9643
+    ],
+    [
+     20.7889,
+     54.8007
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "boii",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Land of the Boii",
+   "area": [
+    [
+     17.2083,
+     47.8883
+    ],
+    [
+     16.9902,
+     47.8924
+    ],
+    [
+     16.8069,
+     47.9719
+    ],
+    [
+     14.1149,
+     49.9048
+    ],
+    [
+     13.9995,
+     50.0926
+    ],
+    [
+     14.1196,
+     50.2792
+    ],
+    [
+     14.4096,
+     50.3597
+    ],
+    [
+     14.6411,
+     50.3196
+    ],
+    [
+     16.8372,
+     49.4155
+    ],
+    [
+     18.4186,
+     48.4686
+    ],
+    [
+     18.4904,
+     48.2673
+    ],
+    [
+     18.3271,
+     48.0914
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "roman-provinces",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Roman lands along the road",
+   "area": [
+    [
+     13.5008,
+     45.5162
+    ],
+    [
+     13.2123,
+     45.5238
+    ],
+    [
+     13.0458,
+     45.6233
+    ],
+    [
+     12.9832,
+     45.7703
+    ],
+    [
+     13.0919,
+     45.9578
+    ],
+    [
+     16.5832,
+     48.3092
+    ],
+    [
+     16.869,
+     48.3827
+    ],
+    [
+     17.1501,
+     48.3019
+    ],
+    [
+     17.2577,
+     48.1651
+    ],
+    [
+     17.2349,
+     48.0114
+    ],
+    [
+     16.147,
+     46.2283
+    ],
+    [
+     14.6454,
+     45.7976
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "sicily-baltic",
+   "title": "Sicilian amber, then Baltic",
+   "time": "from about 1600 BC",
+   "narrative": "The article places the oldest amber trade in Sicily, whose amber went to Greece, North Africa and Spain, and was found at Mycenae and in southern Iberia. A decline around 2000 BC opened the way for the north. From at least the sixteenth century BC, Baltic amber was moved south to the Mediterranean. On the amber coast near the later Old Prussian places of Truso and Kaup, caravans gathered the gem and took it up the Vistula toward the Oder lands. Every line here is a reconstruction.",
+   "positions": {
+    "caravan": {
+     "at": [
+      17.0325,
+      51.11
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caravan",
+     "type": "trade",
+     "path": [
+      [
+       19.264,
+       54.267
+      ],
+      [
+       18.8,
+       53.5
+      ],
+      [
+       18.6,
+       53.0
+      ],
+      [
+       17.745,
+       52.788
+      ],
+      [
+       17.3,
+       51.9
+      ],
+      [
+       17.0325,
+       51.11
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.3,
+      36.151019
+     ],
+     "text": "Sicilian amber: the older trade",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": -1600,
+    "end": {
+     "year": -1550
+    }
+   },
+   "camera": {
+    "center": [
+     16.5,
+     46.5
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Amber Road",
+     "wikidata": "Q239574",
+     "role": "the subject"
+    }
+   ],
+   "features": {
+    "sicily": {
+     "active": true
+    },
+    "baltic": {
+     "active": true
+    },
+    "truso": {
+     "active": true
+    },
+    "kaup": {
+     "active": true
+    },
+    "land": {
+     "active": true,
+     "line": [
+      [
+       19.264,
+       54.267
+      ],
+      [
+       19.1074,
+       54.0115
+      ],
+      [
+       18.9528,
+       53.7559
+      ],
+      [
+       18.8,
+       53.5
+      ],
+      [
+       18.6994,
+       53.25
+      ],
+      [
+       18.6,
+       53.0
+      ],
+      [
+       18.1715,
+       52.8948
+      ],
+      [
+       17.745,
+       52.788
+      ],
+      [
+       17.5947,
+       52.4922
+      ],
+      [
+       17.4464,
+       52.1962
+      ],
+      [
+       17.3,
+       51.9
+      ],
+      [
+       17.2098,
+       51.6367
+      ],
+      [
+       17.1206,
+       51.3734
+      ],
+      [
+       17.0325,
+       51.11
+      ],
+      [
+       16.9,
+       50.8
+      ],
+      [
+       16.7705,
+       50.6171
+      ],
+      [
+       16.642,
+       50.434
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "mycenae",
+   "title": "Baltic beads at Mycenae",
+   "time": "16th century BC",
+   "narrative": "Spectroscopic work on beads from Mycenae, found by Heinrich Schliemann, showed that they were Baltic amber. The gem had crossed the continent and then the Adriatic. Here the road runs on from Silesia over Moravia to the Danube at the later Carnuntum, down to the head of the Adriatic, and by sea toward the Peloponnese. Which towns served the Bronze Age trade is unknown, so the stations are later names set on a plausible line.",
+   "positions": {
+    "caravan": {
+     "at": [
+      13.37,
+      45.77
+     ]
+    },
+    "ship": {
+     "at": [
+      22.8,
+      37.55
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caravan",
+     "type": "trade",
+     "path": [
+      [
+       17.0325,
+       51.11
+      ],
+      [
+       16.642,
+       50.434
+      ],
+      [
+       16.9,
+       49.2
+      ],
+      [
+       16.861,
+       48.113
+      ],
+      [
+       15.872,
+       46.42
+      ],
+      [
+       14.501,
+       46.048
+      ],
+      [
+       13.37,
+       45.77
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ship",
+     "type": "sail",
+     "path": [
+      [
+       13.37,
+       45.77
+      ],
+      [
+       13.0,
+       45.0
+      ],
+      [
+       15.0,
+       43.2
+      ],
+      [
+       18.4,
+       40.3
+      ],
+      [
+       20.0,
+       38.5
+      ],
+      [
+       22.4,
+       36.5
+      ],
+      [
+       23.2,
+       36.43
+      ],
+      [
+       23.0,
+       37.2
+      ],
+      [
+       22.8,
+       37.55
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1550,
+    "end": {
+     "year": -1334
+    }
+   },
+   "camera": {
+    "center": [
+     18.0,
+     44.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Mycenae",
+     "wikidata": "Q132564",
+     "role": "amber found by Schliemann"
+    },
+    {
+     "name": "Heinrich Schliemann",
+     "wikidata": "Q57106",
+     "role": "excavator"
+    }
+   ],
+   "features": {
+    "land": {
+     "line": [
+      [
+       19.264,
+       54.267
+      ],
+      [
+       19.1074,
+       54.0115
+      ],
+      [
+       18.9528,
+       53.7559
+      ],
+      [
+       18.8,
+       53.5
+      ],
+      [
+       18.6994,
+       53.25
+      ],
+      [
+       18.6,
+       53.0
+      ],
+      [
+       18.1715,
+       52.8948
+      ],
+      [
+       17.745,
+       52.788
+      ],
+      [
+       17.5947,
+       52.4922
+      ],
+      [
+       17.4464,
+       52.1962
+      ],
+      [
+       17.3,
+       51.9
+      ],
+      [
+       17.2098,
+       51.6367
+      ],
+      [
+       17.1206,
+       51.3734
+      ],
+      [
+       17.0325,
+       51.11
+      ],
+      [
+       16.9,
+       50.8
+      ],
+      [
+       16.7705,
+       50.6171
+      ],
+      [
+       16.642,
+       50.434
+      ],
+      [
+       16.6209,
+       50.167
+      ],
+      [
+       16.6,
+       49.9
+      ],
+      [
+       16.701,
+       49.6668
+      ],
+      [
+       16.801,
+       49.4334
+      ],
+      [
+       16.9,
+       49.2
+      ],
+      [
+       16.8901,
+       48.9283
+      ],
+      [
+       16.8803,
+       48.6565
+      ],
+      [
+       16.8706,
+       48.3848
+      ],
+      [
+       16.861,
+       48.113
+      ],
+      [
+       16.729,
+       47.8966
+      ],
+      [
+       16.598,
+       47.68
+      ],
+      [
+       16.4133,
+       47.3654
+      ],
+      [
+       16.2307,
+       47.0506
+      ],
+      [
+       16.0503,
+       46.7354
+      ],
+      [
+       15.872,
+       46.42
+      ],
+      [
+       15.5665,
+       46.3249
+      ],
+      [
+       15.262,
+       46.229
+      ],
+      [
+       14.8809,
+       46.1391
+      ],
+      [
+       14.501,
+       46.048
+      ],
+      [
+       14.288,
+       45.948
+      ],
+      [
+       13.8283,
+       45.8599
+      ],
+      [
+       13.37,
+       45.77
+      ]
+     ]
+    },
+    "sea": {
+     "active": true,
+     "line": [
+      [
+       13.37,
+       45.77
+      ],
+      [
+       13.0,
+       45.0
+      ],
+      [
+       13.6803,
+       44.4039
+      ],
+      [
+       14.3468,
+       43.8038
+      ],
+      [
+       15.0,
+       43.2
+      ],
+      [
+       15.705,
+       42.6282
+      ],
+      [
+       16.3971,
+       42.0521
+      ],
+      [
+       17.0767,
+       41.4719
+      ],
+      [
+       17.7442,
+       40.8879
+      ],
+      [
+       18.4,
+       40.3
+      ],
+      [
+       18.9426,
+       39.7025
+      ],
+      [
+       19.4758,
+       39.1024
+      ],
+      [
+       20.0,
+       38.5
+      ],
+      [
+       20.6122,
+       38.0046
+      ],
+      [
+       21.2161,
+       37.5061
+      ],
+      [
+       21.812,
+       37.0045
+      ],
+      [
+       22.4,
+       36.5
+      ],
+      [
+       23.2,
+       36.43
+      ],
+      [
+       23.0,
+       37.2
+      ],
+      [
+       22.8,
+       37.55
+      ]
+     ]
+    },
+    "aquileia": {
+     "active": true
+    },
+    "mycenae": {
+     "active": true
+    },
+    "carnuntum": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "pharaoh-qatna",
+   "title": "Amber for a pharaoh and a king",
+   "time": "about 1333 BC",
+   "narrative": "The breast ornament of Tutankhamun, who reigned about 1333 to 1324 BC, holds large beads of Baltic amber. In Syria the royal hypogeum of Qatna holds more amber than any other second-millennium site in the Levant and Near East. The beads reached these courts over a chain of hands, so no merchant is known to have made the whole journey. The Levant leg is drawn along the coast of the Aegean, Crete and Cyprus. Egypt itself lies off this frame, and no route to it is traced.",
+   "positions": {
+    "ship": {
+     "at": [
+      35.9,
+      34.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ship",
+     "type": "sail",
+     "path": [
+      [
+       22.8,
+       37.55
+      ],
+      [
+       23.2,
+       36.43
+      ],
+      [
+       25.5,
+       34.7
+      ],
+      [
+       30.0,
+       34.3
+      ],
+      [
+       33.5,
+       34.3
+      ],
+      [
+       35.9,
+       34.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1333,
+    "end": {
+     "year": -1324
+    }
+   },
+   "camera": {
+    "center": [
+     28.0,
+     37.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Tutankhamun",
+     "wikidata": "Q12154",
+     "role": "amber on his breast ornament"
+    },
+    {
+     "name": "Royal Hypogeum of Qatna",
+     "wikidata": "Q113540761",
+     "role": "amber in quantity"
+    }
+   ],
+   "features": {
+    "sea": {
+     "line": [
+      [
+       13.37,
+       45.77
+      ],
+      [
+       13.0,
+       45.0
+      ],
+      [
+       13.6803,
+       44.4039
+      ],
+      [
+       14.3468,
+       43.8038
+      ],
+      [
+       15.0,
+       43.2
+      ],
+      [
+       15.705,
+       42.6282
+      ],
+      [
+       16.3971,
+       42.0521
+      ],
+      [
+       17.0767,
+       41.4719
+      ],
+      [
+       17.7442,
+       40.8879
+      ],
+      [
+       18.4,
+       40.3
+      ],
+      [
+       18.9426,
+       39.7025
+      ],
+      [
+       19.4758,
+       39.1024
+      ],
+      [
+       20.0,
+       38.5
+      ],
+      [
+       20.6122,
+       38.0046
+      ],
+      [
+       21.2161,
+       37.5061
+      ],
+      [
+       21.812,
+       37.0045
+      ],
+      [
+       22.4,
+       36.5
+      ],
+      [
+       23.2,
+       36.43
+      ],
+      [
+       23.0,
+       37.2
+      ],
+      [
+       22.8,
+       37.55
+      ],
+      [
+       23.4936,
+       36.8433
+      ],
+      [
+       24.1745,
+       36.1326
+      ],
+      [
+       24.8432,
+       35.4181
+      ],
+      [
+       25.5,
+       34.7
+      ],
+      [
+       26.4033,
+       34.6332
+      ],
+      [
+       27.3051,
+       34.5598
+      ],
+      [
+       28.2053,
+       34.4798
+      ],
+      [
+       29.1036,
+       34.3932
+      ],
+      [
+       30.0,
+       34.3
+      ],
+      [
+       30.8749,
+       34.3093
+      ],
+      [
+       31.75,
+       34.3124
+      ],
+      [
+       32.6251,
+       34.3093
+      ],
+      [
+       33.5,
+       34.3
+      ],
+      [
+       34.2961,
+       34.5052
+      ],
+      [
+       35.0962,
+       34.7052
+      ],
+      [
+       35.9,
+       34.9
+      ]
+     ]
+    },
+    "qatna": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "iberia",
+   "title": "Baltic amber reaches Iberia",
+   "time": "from about 1000 BC",
+   "narrative": "From about 1000 BC, Baltic amber gradually took the place of Sicilian amber across the Iberian Peninsula, according to finds there. In Scandinavia the amber road probably fed the Nordic Bronze Age culture and brought it influences from the Mediterranean. The northern end thus drew goods and ideas in as well as sending amber out. No overland path to Iberia is traced in the article, so none is drawn: the arrow shows only that the stream spread west.",
+   "positions": {
+    "ship": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -4.24,
+      40.24
+     ],
+     "text": "Baltic amber replaces Sicilian",
+     "kind": "event",
+     "conjectural": true
+    },
+    {
+     "at": [
+      18.654,
+      56.596301
+     ],
+     "text": "Nordic Bronze Age gains Mediterranean ideas",
+     "kind": "label",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1000,
+    "end": {
+     "year": -800
+    }
+   },
+   "camera": {
+    "center": [
+     6.0,
+     44.0
+    ],
+    "zoom": 3.2
+   },
+   "entities": [
+    {
+     "name": "Iberian Peninsula",
+     "wikidata": "Q12837",
+     "role": "region reached by Baltic amber"
+    }
+   ]
+  },
+  {
+   "id": "iron-age-biskupin",
+   "title": "Iron Age: through Biskupin",
+   "time": "Iron Age, about 800 BC",
+   "narrative": "In the Iron Age the northern road is tied to the settlement of Biskupin, which the article names as a likely stop on the main north-south line through Poland. Truso and Kaup, towns of the Old Prussians on the Baltic coast, were the starting points of the route south. The article gives no date for the stop, so the year used here is a round placeholder.",
+   "positions": {
+    "caravan": {
+     "at": [
+      17.745,
+      52.788
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caravan",
+     "type": "trade",
+     "path": [
+      [
+       19.264,
+       54.267
+      ],
+      [
+       18.8,
+       53.5
+      ],
+      [
+       18.6,
+       53.0
+      ],
+      [
+       17.745,
+       52.788
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -800,
+    "end": {
+     "year": -181
+    }
+   },
+   "camera": {
+    "center": [
+     18.5,
+     53.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Biskupin",
+     "wikidata": "Q866393",
+     "role": "Iron Age settlement on the road"
+    },
+    {
+     "name": "Old Prussians",
+     "wikidata": "Q109073",
+     "role": "people of Kaup and Truso"
+    },
+    {
+     "name": "Iron Age",
+     "wikidata": "Q11764",
+     "role": "the period"
+    }
+   ],
+   "features": {
+    "biskupin": {
+     "active": true
+    },
+    "land": {
+     "line": [
+      [
+       19.264,
+       54.267
+      ],
+      [
+       19.1074,
+       54.0115
+      ],
+      [
+       18.9528,
+       53.7559
+      ],
+      [
+       18.8,
+       53.5
+      ],
+      [
+       18.6994,
+       53.25
+      ],
+      [
+       18.6,
+       53.0
+      ],
+      [
+       18.1715,
+       52.8948
+      ],
+      [
+       17.745,
+       52.788
+      ],
+      [
+       17.5947,
+       52.4922
+      ],
+      [
+       17.4464,
+       52.1962
+      ],
+      [
+       17.3,
+       51.9
+      ],
+      [
+       17.2098,
+       51.6367
+      ],
+      [
+       17.1206,
+       51.3734
+      ],
+      [
+       17.0325,
+       51.11
+      ],
+      [
+       16.9,
+       50.8
+      ],
+      [
+       16.7705,
+       50.6171
+      ],
+      [
+       16.642,
+       50.434
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "aquileia",
+   "title": "Aquileia founded",
+   "time": "181 BC",
+   "narrative": "Rome founded Aquileia in 181 BC as a military colony at the head of the Adriatic. It stood on the Natiso, about ten kilometres from the sea, and became the Adriatic end of the amber road, where the amber was found and worked into goods. From here Mediterranean trade lines led west to Italy and east across the sea. For the story the town marks the date at which the southern terminus gets a fixed, Roman name.",
+   "positions": {
+    "caravan": {
+     "at": [
+      13.37,
+      45.77
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caravan",
+     "type": "trade",
+     "path": [
+      [
+       17.745,
+       52.788
+      ],
+      [
+       17.0325,
+       51.11
+      ],
+      [
+       16.642,
+       50.434
+      ],
+      [
+       16.9,
+       49.2
+      ],
+      [
+       16.861,
+       48.113
+      ],
+      [
+       15.872,
+       46.42
+      ],
+      [
+       14.501,
+       46.048
+      ],
+      [
+       13.37,
+       45.77
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -181
+   },
+   "camera": {
+    "center": [
+     14.0,
+     46.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Roman Republic",
+     "wikidata": "Q17167",
+     "role": "founder of the colony",
+     "show": true
+    }
+   ],
+   "features": {
+    "aquileia": {
+     "state": "founded"
+    },
+    "land": {
+     "line": [
+      [
+       19.264,
+       54.267
+      ],
+      [
+       19.1074,
+       54.0115
+      ],
+      [
+       18.9528,
+       53.7559
+      ],
+      [
+       18.8,
+       53.5
+      ],
+      [
+       18.6994,
+       53.25
+      ],
+      [
+       18.6,
+       53.0
+      ],
+      [
+       18.1715,
+       52.8948
+      ],
+      [
+       17.745,
+       52.788
+      ],
+      [
+       17.5947,
+       52.4922
+      ],
+      [
+       17.4464,
+       52.1962
+      ],
+      [
+       17.3,
+       51.9
+      ],
+      [
+       17.2098,
+       51.6367
+      ],
+      [
+       17.1206,
+       51.3734
+      ],
+      [
+       17.0325,
+       51.11
+      ],
+      [
+       16.9,
+       50.8
+      ],
+      [
+       16.7705,
+       50.6171
+      ],
+      [
+       16.642,
+       50.434
+      ],
+      [
+       16.6209,
+       50.167
+      ],
+      [
+       16.6,
+       49.9
+      ],
+      [
+       16.701,
+       49.6668
+      ],
+      [
+       16.801,
+       49.4334
+      ],
+      [
+       16.9,
+       49.2
+      ],
+      [
+       16.8901,
+       48.9283
+      ],
+      [
+       16.8803,
+       48.6565
+      ],
+      [
+       16.8706,
+       48.3848
+      ],
+      [
+       16.861,
+       48.113
+      ],
+      [
+       16.729,
+       47.8966
+      ],
+      [
+       16.598,
+       47.68
+      ],
+      [
+       16.4133,
+       47.3654
+      ],
+      [
+       16.2307,
+       47.0506
+      ],
+      [
+       16.0503,
+       46.7354
+      ],
+      [
+       15.872,
+       46.42
+      ],
+      [
+       15.5665,
+       46.3249
+      ],
+      [
+       15.262,
+       46.229
+      ],
+      [
+       14.8809,
+       46.1391
+      ],
+      [
+       14.501,
+       46.048
+      ],
+      [
+       14.288,
+       45.948
+      ],
+      [
+       13.8283,
+       45.8599
+      ],
+      [
+       13.37,
+       45.77
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "boii",
+   "title": "Through the land of the Boii",
+   "time": "from 27 BC",
+   "narrative": "In Roman times the main road ran south from the Baltic coast, along the length of modern Poland, through the land of the Boii in what are now Czechia and Slovakia, to the head of the Adriatic. The Roman Empire counted its own beginning in 27 BC, and the trade now fed a rich market. The shortest, possibly oldest line crossed Silesia by Wroclaw and the Klodzko valley, less often by the Moravian Gate.",
+   "positions": {
+    "caravan": {
+     "at": [
+      16.642,
+      50.434
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caravan",
+     "type": "trade",
+     "path": [
+      [
+       19.264,
+       54.267
+      ],
+      [
+       17.745,
+       52.788
+      ],
+      [
+       17.0325,
+       51.11
+      ],
+      [
+       16.642,
+       50.434
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -27,
+    "end": {
+     "year": 14
+    }
+   },
+   "camera": {
+    "center": [
+     17.0,
+     50.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Boii",
+     "wikidata": "Q157676",
+     "role": "people of the middle stretch"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "market and later ruler of the south",
+     "show": true
+    },
+    {
+     "name": "Wrocław",
+     "wikidata": "Q1799",
+     "role": "town on the Silesian leg"
+    }
+   ],
+   "features": {
+    "boii": {
+     "active": true
+    },
+    "wroclaw": {
+     "active": true
+    },
+    "gdansk": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "danube-noricum",
+   "title": "Danube, Noricum and the Sava",
+   "time": "Roman imperial era",
+   "narrative": "South of the Boii the road crossed the Danube near Carnuntum, a major trading site that also stood on the Limes road. It then went past Poetovio, Celeia and Emona to Nauportus, with Patavium and Aquileia beyond. An older direction of the final stage, linked to the Argonaut myth, followed the Sava and Kupa and ended with a short road from Nauportus to Tarsatica, now Rijeka. The branch is drawn from this single text description.",
+   "positions": {
+    "caravan": {
+     "at": [
+      16.861,
+      48.113
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caravan",
+     "type": "trade",
+     "path": [
+      [
+       16.642,
+       50.434
+      ],
+      [
+       16.642,
+       50.434
+      ],
+      [
+       16.9,
+       49.2
+      ],
+      [
+       16.861,
+       48.113
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1,
+    "end": {
+     "year": 100
+    }
+   },
+   "camera": {
+    "center": [
+     15.5,
+     47.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Carnuntum",
+     "wikidata": "Q508815",
+     "role": "Danube crossing"
+    },
+    {
+     "name": "Emona",
+     "wikidata": "Q148327",
+     "role": "station near Ljubljana"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "ruler of Noricum",
+     "show": true
+    }
+   ],
+   "features": {
+    "roman-provinces": {
+     "active": true
+    },
+    "carnuntum": {
+     "state": "peak"
+    },
+    "emona": {
+     "active": true
+    },
+    "branch": {
+     "active": true,
+     "line": [
+      [
+       15.872,
+       46.42
+      ],
+      [
+       15.9364,
+       46.11
+      ],
+      [
+       16.0,
+       45.8
+      ],
+      [
+       15.7744,
+       45.6452
+      ],
+      [
+       15.55,
+       45.49
+      ],
+      [
+       15.18,
+       45.4369
+      ],
+      [
+       14.8106,
+       45.3825
+      ],
+      [
+       14.442,
+       45.327
+      ]
+     ]
+    },
+    "rijeka": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "goods-aquileia",
+   "title": "More than amber",
+   "time": "2nd century AD",
+   "narrative": "The gem was the smallest share of what moved. From the north came furs and hides, honey and wax. Rome sent back glass, brass, gold and non-ferrous metals such as tin and copper to the early Baltic region. In the second century AD, Aquileia is estimated at close to 100,000 people and was the capital of Augustus's tenth region. The caravan completes the journey at the Adriatic, where the amber was shaped, and ships take it on.",
+   "positions": {
+    "caravan": {
+     "at": [
+      13.37,
+      45.77
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caravan",
+     "type": "trade",
+     "path": [
+      [
+       16.861,
+       48.113
+      ],
+      [
+       16.598,
+       47.68
+      ],
+      [
+       15.872,
+       46.42
+      ],
+      [
+       15.262,
+       46.229
+      ],
+      [
+       14.501,
+       46.048
+      ],
+      [
+       14.288,
+       45.948
+      ],
+      [
+       13.37,
+       45.77
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      10.146816,
+      44.690816
+     ],
+     "text": "Glass, brass, gold, tin, copper go north",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 100,
+    "end": {
+     "year": 150
+    }
+   },
+   "camera": {
+    "center": [
+     14.5,
+     45.8
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "trading partner and ruler",
+     "show": true
+    },
+    {
+     "name": "Italy",
+     "wikidata": "Q38",
+     "role": "modern country of Aquileia"
+    }
+   ],
+   "features": {
+    "aquileia": {
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "fortified-road",
+   "title": "A road guarded from raids",
+   "time": "AD 150 to 200",
+   "narrative": "As the road became a lucrative link between the Baltic and the Mediterranean, the Romans built military fortifications along it to shield merchants and traders from Germanic raids. The article does not say when or where each work stood, so the stations shown, Carnuntum, Poetovio and Emona, are only the places it names on the road. By the end of the second century the road was a trading and military axis, and later cycling routes follow it again.",
+   "positions": {
+    "caravan": {
+     "at": [
+      16.861,
+      48.113
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caravan",
+     "type": "trade",
+     "path": [
+      [
+       13.37,
+       45.77
+      ],
+      [
+       14.288,
+       45.948
+      ],
+      [
+       14.501,
+       46.048
+      ],
+      [
+       15.262,
+       46.229
+      ],
+      [
+       15.872,
+       46.42
+      ],
+      [
+       16.598,
+       47.68
+      ],
+      [
+       16.861,
+       48.113
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      20.228415,
+      48.113
+     ],
+     "text": "Forts guard merchants from Germanic raids",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 150,
+    "end": {
+     "year": 200
+    }
+   },
+   "camera": {
+    "center": [
+     15.5,
+     47.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "builder of the fortifications",
+     "show": true
+    }
+   ],
+   "features": {
+    "land": {
+     "line": [
+      [
+       19.264,
+       54.267
+      ],
+      [
+       19.1074,
+       54.0115
+      ],
+      [
+       18.9528,
+       53.7559
+      ],
+      [
+       18.8,
+       53.5
+      ],
+      [
+       18.6994,
+       53.25
+      ],
+      [
+       18.6,
+       53.0
+      ],
+      [
+       18.1715,
+       52.8948
+      ],
+      [
+       17.745,
+       52.788
+      ],
+      [
+       17.5947,
+       52.4922
+      ],
+      [
+       17.4464,
+       52.1962
+      ],
+      [
+       17.3,
+       51.9
+      ],
+      [
+       17.2098,
+       51.6367
+      ],
+      [
+       17.1206,
+       51.3734
+      ],
+      [
+       17.0325,
+       51.11
+      ],
+      [
+       16.9,
+       50.8
+      ],
+      [
+       16.7705,
+       50.6171
+      ],
+      [
+       16.642,
+       50.434
+      ],
+      [
+       16.6209,
+       50.167
+      ],
+      [
+       16.6,
+       49.9
+      ],
+      [
+       16.701,
+       49.6668
+      ],
+      [
+       16.801,
+       49.4334
+      ],
+      [
+       16.9,
+       49.2
+      ],
+      [
+       16.8901,
+       48.9283
+      ],
+      [
+       16.8803,
+       48.6565
+      ],
+      [
+       16.8706,
+       48.3848
+      ],
+      [
+       16.861,
+       48.113
+      ],
+      [
+       16.729,
+       47.8966
+      ],
+      [
+       16.598,
+       47.68
+      ],
+      [
+       16.4133,
+       47.3654
+      ],
+      [
+       16.2307,
+       47.0506
+      ],
+      [
+       16.0503,
+       46.7354
+      ],
+      [
+       15.872,
+       46.42
+      ],
+      [
+       15.5665,
+       46.3249
+      ],
+      [
+       15.262,
+       46.229
+      ],
+      [
+       14.8809,
+       46.1391
+      ],
+      [
+       14.501,
+       46.048
+      ],
+      [
+       14.288,
+       45.948
+      ],
+      [
+       13.8283,
+       45.8599
+      ],
+      [
+       13.37,
+       45.77
+      ]
+     ]
+    },
+    "carnuntum": {
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

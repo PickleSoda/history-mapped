@@ -1,0 +1,1861 @@
+{
+ "schema": 3,
+ "slug": "koxinga",
+ "kind": "campaign",
+ "entity": {
+  "name": "Koxinga",
+  "wikidata": "Q197615"
+ },
+ "title": "Koxinga and the Zheng fleet, 1646–1662",
+ "date_label": "1646–1662",
+ "year": 1646,
+ "period": {
+  "start": {
+   "year": 1646,
+   "month": 9
+  },
+  "end": {
+   "year": 1662,
+   "month": 6
+  }
+ },
+ "camera": {
+  "center": [
+   119.5,
+   26.0
+  ],
+  "zoom": 5.0
+ },
+ "intro": "When the Qing swept into Fujian in 1646 the Zheng family held the coast through its ships, and its heir, known as Koxinga, kept the fleet while his father surrendered. For sixteen years he fought the Qing from the sea: raids on the mainland, the victory at Kinmen, and a failed drive up the Yangtze to Nanjing in 1659. Then he turned to Taiwan, landed in 1661, outlasted two Dutch relief fleets and took Fort Zeelandia on 1 February 1662. The story follows these moves to his death that June, with a last threat to Manila. It is a story of a maritime regime that lost the mainland and found an island, and its sources are mostly Chinese and Dutch accounts that disagree on details.",
+ "outcome": "Koxinga drove the Dutch from Taiwan and founded the Kingdom of Tungning, which his heirs held until 1683, but he died in 1662 before his planned invasion of Luzon.",
+ "uncertainty": "All sea and land routes, the Xianxia Pass position, the Zheng-held coastal zone and the Taiwan area are reconstructed from the narrative, not traced by the sources. The Yangtze expedition is dated 1659 from general knowledge, as the section read gives only the day. Radis's defection rests on Coyett's account alone and Chinese records do not mention it. Accounts of Koxinga's death differ: illness, probably malaria, or a fit of madness in Qing history. Unit positions are schematic, and no trans-Pacific leg is drawn.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Zheng fleet and routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Qing",
+   "style": "dot"
+  },
+  {
+   "swatch": "#ea580c",
+   "label": "Dutch",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Koxinga — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Koxinga",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Fort Zeelandia — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "z",
+   "name": "Zheng family",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Southern Ming",
+    "wikidata": "Q1198163"
+   }
+  },
+  {
+   "id": "q",
+   "name": "Qing",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Qing dynasty",
+    "wikidata": "Q8733"
+   }
+  },
+  {
+   "id": "d",
+   "name": "Dutch East India Company",
+   "color": "#ea580c",
+   "polity": {
+    "name": "Dutch East India Company",
+    "wikidata": "Q159766"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "zheng-fleet",
+   "side": "z",
+   "kind": "fleet",
+   "label": "Zheng fleet"
+  },
+  {
+   "id": "zheng-army",
+   "side": "z",
+   "kind": "army",
+   "label": "Koxinga's army"
+  },
+  {
+   "id": "envoy",
+   "side": "z",
+   "kind": "ship",
+   "label": "Riccio's mission"
+  },
+  {
+   "id": "qing",
+   "side": "q",
+   "kind": "army",
+   "label": "Qing army"
+  },
+  {
+   "id": "qing-fleet",
+   "side": "q",
+   "kind": "fleet",
+   "label": "Qing fleet"
+  },
+  {
+   "id": "dutch-fleet",
+   "side": "d",
+   "kind": "fleet",
+   "label": "Dutch ships"
+  }
+ ],
+ "features": [
+  {
+   "id": "fuzhou",
+   "kind": "city",
+   "label": "Fuzhou",
+   "at": [
+    119.292,
+    26.077
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fuzhou"
+   }
+  },
+  {
+   "id": "xiamen",
+   "kind": "port",
+   "label": "Xiamen",
+   "at": [
+    118.085,
+    24.48
+   ],
+   "active": false,
+   "entity": {
+    "name": "Xiamen",
+    "wikidata": "Q68744"
+   }
+  },
+  {
+   "id": "tongan",
+   "kind": "town",
+   "label": "Tong'an",
+   "at": [
+    118.15,
+    24.73
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tong'an"
+   }
+  },
+  {
+   "id": "kinmen",
+   "kind": "port",
+   "label": "Kinmen",
+   "at": [
+    118.386,
+    24.448
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kinmen"
+   }
+  },
+  {
+   "id": "zhoushan",
+   "kind": "port",
+   "label": "Zhoushan",
+   "at": [
+    122.203,
+    29.987
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zhoushan"
+   }
+  },
+  {
+   "id": "nanjing",
+   "kind": "city",
+   "label": "Nanjing",
+   "at": [
+    118.779,
+    32.044
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nanjing",
+    "wikidata": "Q16666"
+   }
+  },
+  {
+   "id": "tainan",
+   "kind": "city",
+   "label": "Tainan",
+   "at": [
+    120.185,
+    22.991
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tainan"
+   }
+  },
+  {
+   "id": "manila",
+   "kind": "city",
+   "label": "Manila",
+   "at": [
+    120.98,
+    14.59
+   ],
+   "active": false,
+   "entity": {
+    "name": "Manila"
+   }
+  },
+  {
+   "id": "provintia",
+   "kind": "site",
+   "label": "Fort Provintia",
+   "at": [
+    120.2,
+    23.0
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Provintia"
+   }
+  },
+  {
+   "id": "zeelandia",
+   "kind": "site",
+   "label": "Siege of Fort Zeelandia, 1661–62",
+   "at": [
+    120.161,
+    23.002
+   ],
+   "entity": {
+    "name": "Siege of Fort Zeelandia",
+    "wikidata": "Q697621"
+   },
+   "active": false
+  },
+  {
+   "id": "qing-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Qing advance on Fuzhou, 1646",
+   "line": [
+    [
+     118.0,
+     27.3
+    ],
+    [
+     118.2606,
+     27.0563
+    ],
+    [
+     118.5201,
+     26.8122
+    ],
+    [
+     118.7785,
+     26.5676
+    ],
+    [
+     119.0358,
+     26.3225
+    ],
+    [
+     119.292,
+     26.077
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "yangtze-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Yangtze expedition, 1659",
+   "line": [
+    [
+     118.085,
+     24.48
+    ],
+    [
+     118.6812,
+     24.9887
+    ],
+    [
+     119.2823,
+     25.4949
+    ],
+    [
+     119.8886,
+     25.9987
+    ],
+    [
+     120.5,
+     26.5
+    ],
+    [
+     120.8686,
+     27.1265
+    ],
+    [
+     121.2414,
+     27.752
+    ],
+    [
+     121.6185,
+     28.3765
+    ],
+    [
+     122.0,
+     29.0
+    ],
+    [
+     122.101,
+     29.4935
+    ],
+    [
+     122.203,
+     29.987
+    ],
+    [
+     122.2,
+     30.8
+    ],
+    [
+     121.8267,
+     31.2255
+    ],
+    [
+     121.45,
+     31.65
+    ],
+    [
+     120.7264,
+     31.8271
+    ],
+    [
+     120.0,
+     32.0
+    ],
+    [
+     119.3896,
+     32.0235
+    ],
+    [
+     118.779,
+     32.044
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "taiwan-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Crossing to Taiwan, 1661",
+   "line": [
+    [
+     118.085,
+     24.48
+    ],
+    [
+     118.9,
+     24.0
+    ],
+    [
+     119.566,
+     23.57
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "manila-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Envoy to Manila, 1662",
+   "line": [
+    [
+     120.185,
+     22.991
+    ],
+    [
+     120.2931,
+     22.2455
+    ],
+    [
+     120.4,
+     21.5
+    ],
+    [
+     120.3492,
+     20.625
+    ],
+    [
+     120.2989,
+     19.75
+    ],
+    [
+     120.2492,
+     18.875
+    ],
+    [
+     120.2,
+     18.0
+    ],
+    [
+     120.3976,
+     17.1478
+    ],
+    [
+     120.5934,
+     16.2954
+    ],
+    [
+     120.7875,
+     15.4428
+    ],
+    [
+     120.98,
+     14.59
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "fujian-zone",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Zheng-held coast, c. 1650",
+   "area": [
+    [
+     118.7235,
+     24.2612
+    ],
+    [
+     118.4888,
+     24.1007
+    ],
+    [
+     117.9633,
+     24.1378
+    ],
+    [
+     117.7316,
+     24.3194
+    ],
+    [
+     117.7112,
+     24.5973
+    ],
+    [
+     117.8482,
+     24.7682
+    ],
+    [
+     118.4358,
+     25.1651
+    ],
+    [
+     118.5763,
+     25.2251
+    ],
+    [
+     118.8073,
+     25.2142
+    ],
+    [
+     119.0317,
+     25.0278
+    ],
+    [
+     119.0637,
+     24.8205
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "z"
+  },
+  {
+   "id": "tungning",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Zheng rule on Taiwan, 1662",
+   "area": [
+    [
+     120.0523,
+     22.8007
+    ],
+    [
+     119.9295,
+     22.9304
+    ],
+    [
+     119.9173,
+     23.0174
+    ],
+    [
+     119.9676,
+     23.1394
+    ],
+    [
+     120.13,
+     23.225
+    ],
+    [
+     120.2252,
+     23.2189
+    ],
+    [
+     120.3346,
+     23.1688
+    ],
+    [
+     120.4273,
+     23.0193
+    ],
+    [
+     120.378,
+     22.8533
+    ],
+    [
+     120.2159,
+     22.768
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "z"
+  }
+ ],
+ "steps": [
+  {
+   "id": "fall-of-fujian",
+   "title": "The Qing break into Fujian",
+   "time": "September–October 1646",
+   "narrative": "The Southern Ming court at Fuzhou lived under the protection of the Zheng family fleet and army. Koxinga, young and newly honoured with the imperial surname, had begun to lead Ming troops. His father Zheng Zhilong would not back a counteroffensive and ordered the defender of the Xianxia Pass to fall back, so the Qing columns crossed the mountains of northern Fujian almost unopposed. The Longwu Emperor was captured and executed in October. The family's strength lay at sea and on the coast, not in the passes the court relied on.",
+   "positions": {
+    "qing": {
+     "at": [
+      119.292,
+      26.077
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "qing",
+     "type": "advance",
+     "path": [
+      [
+       118.0,
+       27.3
+      ],
+      [
+       119.292,
+       26.077
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1646,
+    "month": 9,
+    "end": {
+     "year": 1646,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     119.0,
+     26.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Southern Ming",
+     "wikidata": "Q1198163",
+     "role": "court at Fuzhou",
+     "show": true
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "invaders",
+     "show": true
+    },
+    {
+     "name": "Zhu Yujian",
+     "wikidata": "Q45697",
+     "role": "Longwu Emperor"
+    },
+    {
+     "name": "Zheng Zhilong",
+     "wikidata": "Q652211",
+     "role": "withheld support"
+    }
+   ],
+   "features": {
+    "qing-route": {
+     "active": true,
+     "line": [
+      [
+       118.0,
+       27.3
+      ],
+      [
+       118.2606,
+       27.0563
+      ],
+      [
+       118.5201,
+       26.8122
+      ],
+      [
+       118.7785,
+       26.5676
+      ],
+      [
+       119.0358,
+       26.3225
+      ],
+      [
+       119.292,
+       26.077
+      ]
+     ]
+    },
+    "fuzhou": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "surrender",
+   "title": "Zheng Zhilong surrenders",
+   "time": "November 1646",
+   "narrative": "Qing envoys offered Zheng Zhilong the governorship of Fujian and Guangdong, and on 21 November 1646 he gave himself up at Fuzhou against his family's wishes. His son did not follow. Koxinga and his uncles inherited the family's military forces, and Koxinga worked from the Xiamen area, recruiting men for several months. The surrender split the house of Zheng: the father went north into Qing service, the son kept the ships.",
+   "positions": {
+    "zheng-fleet": {
+     "at": [
+      118.085,
+      24.48
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "zheng-fleet",
+     "type": "sail",
+     "path": [
+      [
+       119.292,
+       26.077
+      ],
+      [
+       119.6,
+       25.5
+      ],
+      [
+       119.0,
+       24.9
+      ],
+      [
+       118.085,
+       24.48
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1646,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     118.9,
+     25.3
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Zheng Zhilong",
+     "wikidata": "Q652211",
+     "role": "surrendered"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    },
+    {
+     "name": "Koxinga",
+     "wikidata": "Q197615",
+     "role": "took the fleet"
+    },
+    {
+     "name": "Xiamen",
+     "wikidata": "Q68744",
+     "role": "his base"
+    }
+   ],
+   "features": {
+    "xiamen": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "raids",
+   "title": "Amphibious raids and the loss of Anping",
+   "time": "1647",
+   "narrative": "With naval superiority Koxinga raided Manchu-held Fujian from the sea and took Tong'an in Quanzhou prefecture in early 1647, but his troops could not hold what they had won. A Qing counterattack in the spring stormed Anping, the family's home town. His mother, Lady Tagawa, who had come from Japan in 1645 and had refused to follow her husband into surrender, was caught there and died by her own hand according to the traditional account.",
+   "positions": {
+    "zheng-fleet": {
+     "at": [
+      118.15,
+      24.73
+     ]
+    },
+    "qing": {
+     "at": [
+      118.672,
+      24.876
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "zheng-fleet",
+     "type": "attack",
+     "path": [
+      [
+       118.085,
+       24.48
+      ],
+      [
+       118.1,
+       24.55
+      ],
+      [
+       118.15,
+       24.73
+      ]
+     ]
+    },
+    {
+     "unit": "qing",
+     "type": "advance",
+     "path": [
+      [
+       119.292,
+       26.077
+      ],
+      [
+       118.672,
+       24.876
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1647,
+    "month": 1,
+    "end": {
+     "year": 1647,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     118.4,
+     24.8
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Tagawa Matsu",
+     "wikidata": "Q699779",
+     "role": "his mother"
+    },
+    {
+     "name": "Hirado",
+     "wikidata": "Q328601",
+     "role": "his birthplace"
+    }
+   ],
+   "features": {
+    "tongan": {
+     "active": true,
+     "state": "captured",
+     "by": "z"
+    }
+   }
+  },
+  {
+   "id": "yanping",
+   "title": "Prince of Yanping",
+   "time": "1650–1654",
+   "narrative": "By 1650 Koxinga headed the Zheng family and pledged himself to the Yongli Emperor, who named him Prince of Yanping. He could do nothing for the fugitive court and turned instead to making his own position on the southeast coast secure, winning a run of successes in southern Fujian in 1651 and 1652. Zheng Zhilong, writing from Beijing, urged talks, and the negotiations dragged on until November 1654 before failing. The Qing then named Prince Jidu to lead an attack on his territory.",
+   "positions": {
+    "zheng-fleet": {
+     "at": [
+      118.085,
+      24.48
+     ]
+    },
+    "qing": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "zheng-fleet",
+     "type": "sail",
+     "path": [
+      [
+       118.15,
+       24.73
+      ],
+      [
+       118.2,
+       24.6
+      ],
+      [
+       118.085,
+       24.48
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1650,
+    "month": 1,
+    "end": {
+     "year": 1654,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     118.2,
+     24.8
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Zhu Youlang",
+     "wikidata": "Q1326844",
+     "role": "Yongli Emperor"
+    },
+    {
+     "name": "Southern Ming",
+     "wikidata": "Q1198163",
+     "show": true
+    },
+    {
+     "name": "Ming Zheng",
+     "wikidata": "Q11088223",
+     "role": "the Zheng regime"
+    }
+   ],
+   "features": {
+    "fujian-zone": {
+     "active": true,
+     "area": [
+      [
+       118.7235,
+       24.2612
+      ],
+      [
+       118.559,
+       24.1247
+      ],
+      [
+       118.4148,
+       24.0892
+      ],
+      [
+       118.0397,
+       24.1227
+      ],
+      [
+       117.8377,
+       24.1996
+      ],
+      [
+       117.7421,
+       24.3015
+      ],
+      [
+       117.6901,
+       24.4954
+      ],
+      [
+       117.8335,
+       24.9466
+      ],
+      [
+       118.0323,
+       25.0735
+      ],
+      [
+       118.5556,
+       25.2199
+      ],
+      [
+       118.7139,
+       25.2337
+      ],
+      [
+       118.9308,
+       25.1488
+      ],
+      [
+       119.0279,
+       25.035
+      ],
+      [
+       119.0642,
+       24.8237
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kinmen",
+   "title": "Defeat of the Qing fleet at Kinmen",
+   "time": "May 1656",
+   "narrative": "On 9 May 1656 Prince Jidu attacked Kinmen, the island off Xiamen where Koxinga trained his troops. A great storm helped the defenders, and the Manchus lost most of their fleet. Koxinga had already sent a naval commander to take Zhoushan, and with Qing sea power in Fujian briefly gone he could send a large army there as a base for an advance on Nanjing. The clash made the Zheng fleet the strongest force on the coast.",
+   "positions": {
+    "qing-fleet": {
+     "at": [
+      118.386,
+      24.448
+     ]
+    },
+    "zheng-fleet": {
+     "at": [
+      118.386,
+      24.448
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "qing-fleet",
+     "type": "attack",
+     "path": [
+      [
+       119.2,
+       24.0
+      ],
+      [
+       118.8,
+       24.2
+      ],
+      [
+       118.386,
+       24.448
+      ]
+     ]
+    },
+    {
+     "unit": "zheng-fleet",
+     "type": "back_water",
+     "path": [
+      [
+       118.085,
+       24.48
+      ],
+      [
+       118.386,
+       24.448
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1656,
+    "month": 5,
+    "end": {
+     "year": 1656,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     119.5,
+     26.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "kinmen": {
+     "active": true,
+     "state": "held"
+    },
+    "zhoushan": {
+     "active": true,
+     "state": "captured",
+     "by": "z"
+    }
+   }
+  },
+  {
+   "id": "nanjing",
+   "title": "The Yangtze campaign and Nanjing",
+   "time": "August–September 1659",
+   "narrative": "Koxinga's fleet sailed from the Zhoushan base up the Yangtze and, after taking many counties by surprise, laid siege to Nanjing from 24 August. He had announced the decisive battle in advance, which gave the Qing time to prepare. The siege lasted almost three weeks, his troops never closed the encirclement, and Qing cavalry sorties beat his men. A threat to the Grand Canal supply line had alarmed Beijing, but the army was defeated and slipped back to its ships.",
+   "positions": {
+    "qing-fleet": {
+     "state": "hidden"
+    },
+    "zheng-fleet": {
+     "at": [
+      118.779,
+      32.044
+     ]
+    },
+    "zheng-army": {
+     "at": [
+      118.779,
+      32.044
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "zheng-fleet",
+     "type": "sail",
+     "path": [
+      [
+       118.386,
+       24.448
+      ],
+      [
+       120.5,
+       26.5
+      ],
+      [
+       122.0,
+       29.0
+      ],
+      [
+       122.203,
+       29.987
+      ],
+      [
+       122.2,
+       30.8
+      ],
+      [
+       121.45,
+       31.65
+      ],
+      [
+       120.0,
+       32.0
+      ],
+      [
+       118.779,
+       32.044
+      ]
+     ]
+    },
+    {
+     "unit": "zheng-army",
+     "type": "march",
+     "path": [
+      [
+       122.203,
+       29.987
+      ],
+      [
+       121.45,
+       31.65
+      ],
+      [
+       118.779,
+       32.044
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1659,
+    "month": 8,
+    "end": {
+     "year": 1659,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     120.0,
+     30.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Nanjing",
+     "wikidata": "Q16666",
+     "role": "besieged city"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "show": true
+    }
+   ],
+   "features": {
+    "yangtze-route": {
+     "active": true,
+     "line": [
+      [
+       118.085,
+       24.48
+      ],
+      [
+       118.6812,
+       24.9887
+      ],
+      [
+       119.2823,
+       25.4949
+      ],
+      [
+       119.8886,
+       25.9987
+      ],
+      [
+       120.5,
+       26.5
+      ],
+      [
+       120.8686,
+       27.1265
+      ],
+      [
+       121.2414,
+       27.752
+      ],
+      [
+       121.6185,
+       28.3765
+      ],
+      [
+       122.0,
+       29.0
+      ],
+      [
+       122.101,
+       29.4935
+      ],
+      [
+       122.203,
+       29.987
+      ],
+      [
+       122.2,
+       30.8
+      ],
+      [
+       121.8267,
+       31.2255
+      ],
+      [
+       121.45,
+       31.65
+      ],
+      [
+       120.7264,
+       31.8271
+      ],
+      [
+       120.0,
+       32.0
+      ],
+      [
+       119.3896,
+       32.0235
+      ],
+      [
+       118.779,
+       32.044
+      ]
+     ]
+    },
+    "nanjing": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "retreat",
+   "title": "Back to the coast and a new horizon",
+   "time": "Autumn 1659–1660",
+   "narrative": "After the defeat the Zheng forces withdrew down the river to their ships, and the hold on the Zhoushan and Fujian coast grew harder to keep. The attempt to reach the Ming's old capital had failed, and the Qing were pressing the coast. Koxinga began to look for a base beyond reach of the mainland armies. Taiwan, held by the Dutch East India Company's colony, lay across the strait from Xiamen.",
+   "positions": {
+    "zheng-fleet": {
+     "at": [
+      118.085,
+      24.48
+     ]
+    },
+    "zheng-army": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "zheng-fleet",
+     "type": "sail",
+     "path": [
+      [
+       118.779,
+       32.044
+      ],
+      [
+       121.5,
+       30.5
+      ],
+      [
+       122.0,
+       29.0
+      ],
+      [
+       120.5,
+       26.5
+      ],
+      [
+       118.085,
+       24.48
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1659,
+    "month": 9,
+    "end": {
+     "year": 1660,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     120.3,
+     28.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Dutch Formosa",
+     "wikidata": "Q699446",
+     "role": "the island's colonists",
+     "show": true
+    }
+   ],
+   "features": {
+    "nanjing": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "landing",
+   "title": "Landing on Taiwan",
+   "time": "March–May 1661",
+   "narrative": "In spring 1661 Koxinga took a large fleet from Kinmen, off Xiamen, by way of the Penghu islands and landed at Lakjemuyse near Fort Zeelandia. Aboriginal groups who had stood with the Dutch against the Guo Huaiyi rising of 1652 now went over to him, and he had a musketeer regiment of former Portuguese and Dutch slaves. On 4 April Valentyn surrendered Fort Provintia, and on 7 April the Chinese army surrounded Fort Zeelandia. Koxinga's claim was that the island had always belonged to China.",
+   "positions": {
+    "zheng-fleet": {
+     "at": [
+      120.05,
+      23.05
+     ]
+    },
+    "zheng-army": {
+     "at": [
+      120.17,
+      23.0
+     ]
+    },
+    "dutch-fleet": {
+     "at": [
+      120.161,
+      23.002
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "zheng-fleet",
+     "type": "sail",
+     "path": [
+      [
+       118.085,
+       24.48
+      ],
+      [
+       118.9,
+       24.0
+      ],
+      [
+       119.566,
+       23.57
+      ],
+      [
+       119.9,
+       23.3
+      ],
+      [
+       120.05,
+       23.05
+      ]
+     ]
+    },
+    {
+     "unit": "zheng-army",
+     "type": "landing",
+     "path": [
+      [
+       120.05,
+       23.05
+      ],
+      [
+       120.17,
+       23.0
+      ]
+     ]
+    },
+    {
+     "unit": "dutch-fleet",
+     "type": "back_water",
+     "path": [
+      [
+       120.12,
+       22.95
+      ],
+      [
+       120.161,
+       23.002
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1661,
+    "month": 3,
+    "end": {
+     "year": 1661,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     120.3,
+     23.3
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Dutch Formosa",
+     "wikidata": "Q699446",
+     "show": true
+    },
+    {
+     "name": "Dutch East India Company",
+     "wikidata": "Q159766",
+     "role": "colonial power"
+    },
+    {
+     "name": "Siege of Fort Zeelandia",
+     "wikidata": "Q697621",
+     "role": "the siege begins"
+    }
+   ],
+   "features": {
+    "taiwan-route": {
+     "active": true,
+     "line": [
+      [
+       118.085,
+       24.48
+      ],
+      [
+       118.9,
+       24.0
+      ],
+      [
+       119.566,
+       23.57
+      ],
+      [
+       120.0,
+       23.3
+      ],
+      [
+       120.161,
+       23.002
+      ]
+     ]
+    },
+    "fujian-zone": {
+     "active": false
+    },
+    "provintia": {
+     "active": true,
+     "state": "captured",
+     "by": "z"
+    },
+    "zeelandia": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "blockade",
+   "title": "Assault repelled, blockade and relief fleets",
+   "time": "April–December 1661",
+   "narrative": "Koxinga's first night bombardment and assault on Zeelandia was driven back with the loss of hundreds of his best soldiers, so he chose to starve the fort out. A relief fleet of twelve ships and 700 men sent from Batavia reached Taiwan on 5 July, and on 23 July it fought a major action against his blockade. A second attempt in October also failed, with the flagship Koukercken aground and sunk. In December deserting German mercenaries reported low morale, and a new assault was beaten off.",
+   "positions": {
+    "dutch-fleet": {
+     "at": [
+      120.07,
+      22.95
+     ]
+    },
+    "zheng-army": {
+     "at": [
+      120.18,
+      23.01
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "dutch-fleet",
+     "type": "attack",
+     "path": [
+      [
+       120.161,
+       23.002
+      ],
+      [
+       120.1,
+       22.98
+      ],
+      [
+       120.07,
+       22.95
+      ]
+     ]
+    },
+    {
+     "unit": "zheng-army",
+     "type": "march",
+     "path": [
+      [
+       120.17,
+       23.0
+      ],
+      [
+       120.18,
+       23.01
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1661,
+    "month": 4,
+    "end": {
+     "year": 1661,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     120.1,
+     23.0
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Frederick Coyett",
+     "wikidata": "Q704384",
+     "role": "Dutch governor"
+    },
+    {
+     "name": "Dutch East India Company",
+     "wikidata": "Q159766",
+     "show": true
+    }
+   ],
+   "features": {
+    "zeelandia": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "surrender-fort",
+   "title": "Fall of Fort Zeelandia",
+   "time": "January–February 1662",
+   "narrative": "In January 1662 a German sergeant, Hans Jurgen Radis, is said to have told Koxinga that a redoubt held the key to the fort, and it fell within a day. This comes from Governor Coyett's own account, which Chinese records do not support. A bombardment began on 12 January, and on 1 February 1662 Coyett surrendered. Thirty-eight years of Dutch rule ended, and the Kingdom of Tungning took over the island.",
+   "positions": {
+    "dutch-fleet": {
+     "state": "hidden"
+    },
+    "zheng-army": {
+     "at": [
+      120.161,
+      23.002
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "zheng-army",
+     "type": "attack",
+     "path": [
+      [
+       120.18,
+       23.01
+      ],
+      [
+       120.161,
+       23.002
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1662,
+    "month": 1,
+    "end": {
+     "year": 1662,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     120.15,
+     23.0
+    ],
+    "zoom": 9.0
+   },
+   "entities": [
+    {
+     "name": "Siege of Fort Zeelandia",
+     "wikidata": "Q697621",
+     "role": "siege ends"
+    },
+    {
+     "name": "Kingdom of Tungning",
+     "wikidata": "Q152855",
+     "role": "successor state"
+    },
+    {
+     "name": "Frederick Coyett",
+     "wikidata": "Q704384",
+     "role": "surrendered"
+    }
+   ],
+   "features": {
+    "zeelandia": {
+     "state": "captured",
+     "by": "z"
+    },
+    "tainan": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "manila",
+   "title": "The demand on Manila",
+   "time": "1662",
+   "narrative": "Koxinga's forces raided several towns in the Philippines in 1662. His chief adviser, the Italian friar Vittorio Riccio, went to Manila to demand tribute from the Spanish colonial government, with a threat of expulsion if it was refused. The Spaniards would not pay and reinforced the garrisons around Manila. They also withdrew from their fort at Zamboanga on Mindanao and gave up the Moluccas. No attack was launched, since he died that year.",
+   "positions": {
+    "envoy": {
+     "at": [
+      120.98,
+      14.59
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "envoy",
+     "type": "sail",
+     "path": [
+      [
+       120.185,
+       22.991
+      ],
+      [
+       120.4,
+       21.5
+      ],
+      [
+       120.2,
+       18.0
+      ],
+      [
+       120.98,
+       14.59
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1662,
+    "month": 3,
+    "end": {
+     "year": 1662,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     120.5,
+     18.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Captaincy General of the Philippines",
+     "wikidata": "Q2721139",
+     "show": true
+    },
+    {
+     "name": "Luzon",
+     "wikidata": "Q125384",
+     "role": "the planned target"
+    }
+   ],
+   "features": {
+    "manila-route": {
+     "active": true,
+     "line": [
+      [
+       120.185,
+       22.991
+      ],
+      [
+       120.2931,
+       22.2455
+      ],
+      [
+       120.4,
+       21.5
+      ],
+      [
+       120.3492,
+       20.625
+      ],
+      [
+       120.2989,
+       19.75
+      ],
+      [
+       120.2492,
+       18.875
+      ],
+      [
+       120.2,
+       18.0
+      ],
+      [
+       120.3976,
+       17.1478
+      ],
+      [
+       120.5934,
+       16.2954
+      ],
+      [
+       120.7875,
+       15.4428
+      ],
+      [
+       120.98,
+       14.59
+      ]
+     ]
+    },
+    "manila": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "death",
+   "title": "Death of Koxinga",
+   "time": "June 1662",
+   "narrative": "Koxinga died of an unspecified illness in June 1662, at 37, a few months after taking Taiwan. Contemporaries named heat stroke and cold, and modern historians suspect malaria. Qing history claimed he went mad when officers refused to execute his son Zheng Jing for an affair. Zheng Jing succeeded as Prince of Yanping, and Tungning survived until 1683. The invasion of Luzon never took place.",
+   "positions": {
+    "envoy": {
+     "state": "hidden"
+    },
+    "zheng-fleet": {
+     "at": [
+      120.185,
+      22.991
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "zheng-fleet",
+     "type": "sail",
+     "path": [
+      [
+       120.05,
+       23.05
+      ],
+      [
+       120.0,
+       23.1
+      ],
+      [
+       120.185,
+       22.991
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1662,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     120.3,
+     23.5
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Zheng Jing",
+     "wikidata": "Q84018",
+     "role": "successor"
+    },
+    {
+     "name": "Kingdom of Tungning",
+     "wikidata": "Q152855"
+    }
+   ],
+   "features": {
+    "tungning": {
+     "active": true,
+     "area": [
+      [
+       120.4416,
+       22.6706
+      ],
+      [
+       120.351,
+       22.5236
+      ],
+      [
+       120.1751,
+       22.4763
+      ],
+      [
+       120.0468,
+       22.5253
+      ],
+      [
+       119.958,
+       22.6733
+      ],
+      [
+       119.9283,
+       23.0704
+      ],
+      [
+       120.0858,
+       23.5093
+      ],
+      [
+       120.234,
+       23.6165
+      ],
+      [
+       120.4213,
+       23.5954
+      ],
+      [
+       120.5366,
+       23.4585
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

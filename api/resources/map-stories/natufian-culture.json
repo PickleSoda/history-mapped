@@ -1,0 +1,2192 @@
+{
+ "schema": 3,
+ "slug": "natufian-culture",
+ "kind": "diffusion",
+ "entity": {
+  "name": "Natufian culture",
+  "wikidata": "Q733489"
+ },
+ "title": "The Natufians and the first villages, 12,500-9,500 BC",
+ "date_label": "12,500–9,500 BC",
+ "year": -12500,
+ "period": {
+  "start": {
+   "year": -12500
+  },
+  "end": {
+   "year": -9500
+  }
+ },
+ "camera": {
+  "center": [
+   36.0,
+   33.0
+  ],
+  "zoom": 5.5
+ },
+ "intro": "Between about 12,500 and 9,500 BC, in the last millennia of the Ice Age and the first of the present warm period, the Natufians of the Levant built some of the earliest permanent settlements known. They were hunter-gatherers, yet they lived in stone-built houses at Ain Mallaha and Wadi Hammeh, stored food, buried their dead in villages and caves, and gathered wild cereals, perhaps even brewing from them. This story follows them from the Mediterranean woodland, through contacts with Anatolia, Egypt and Cyprus, to Abu Hureyra on the Euphrates, the Younger Dryas cold snap and the Neolithic villages that followed. Dates are radiocarbon estimates and shift between sources.",
+ "outcome": "The Natufian world gave way to the Pre-Pottery Neolithic villages of the Levant and Upper Mesopotamia, whose people carried much of its ancestry and its habits of settled life.",
+ "uncertainty": "All regions, the obsidian, Nile and Cyprus routes, the route toward the Euphrates and the movements of the marker are reconstructions; the sources give sites, not paths. Shubayqa 1 has no point in the sources used and is placed approximately in north-eastern Jordan. Radiocarbon dates differ: Wadi Hammeh is dated 14,500 to 14,000 years ago, earlier than the usual Early Natufian start. Whether the Younger Dryas drove the origins of farming is controversial, and whether Abu Hureyra's inhabitants should be called Natufian is not settled in the sources used.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Natufian area (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Exchange and settlement routes (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Natufian culture — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Natufian_culture",
+   "kind": "web"
+  },
+  {
+   "title": "Tell Abu Hureyra — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tell_Abu_Hureyra",
+   "kind": "web"
+  },
+  {
+   "title": "Younger Dryas — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Younger_Dryas",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "n",
+   "name": "Natufians and neighbours",
+   "color": "#b45309"
+  }
+ ],
+ "units": [
+  {
+   "id": "nat",
+   "side": "n",
+   "kind": "group",
+   "label": "Natufian communities"
+  }
+ ],
+ "features": [
+  {
+   "id": "ohalo",
+   "kind": "site",
+   "label": "Ohalo II",
+   "at": [
+    35.572,
+    32.722
+   ],
+   "entity": {
+    "name": "Ohalo II",
+    "wikidata": "Q1517652"
+   },
+   "active": false
+  },
+  {
+   "id": "hammeh",
+   "kind": "site",
+   "label": "Wadi Hammeh 27",
+   "at": [
+    35.644,
+    32.605
+   ],
+   "entity": {
+    "name": "Wadi Hammeh 27",
+    "wikidata": "Q2538721"
+   },
+   "active": false
+  },
+  {
+   "id": "mallaha",
+   "kind": "site",
+   "label": "Ain Mallaha",
+   "at": [
+    35.579,
+    33.087
+   ],
+   "entity": {
+    "name": "ʿAin Mallaha",
+    "wikidata": "Q2915013"
+   },
+   "active": false
+  },
+  {
+   "id": "elwad",
+   "kind": "site",
+   "label": "El Wad",
+   "at": [
+    34.966,
+    32.671
+   ],
+   "entity": {
+    "name": "El Wad",
+    "wikidata": "Q9252252"
+   },
+   "active": false
+  },
+  {
+   "id": "hayonim",
+   "kind": "site",
+   "label": "Hayonim Cave",
+   "at": [
+    35.218,
+    32.92
+   ],
+   "entity": {
+    "name": "HaYonim Cave",
+    "wikidata": "Q3128874"
+   },
+   "active": false
+  },
+  {
+   "id": "raqefet",
+   "kind": "site",
+   "label": "Raqefet Cave",
+   "at": [
+    35.077,
+    32.654
+   ],
+   "entity": {
+    "name": "Raqefet Cave",
+    "wikidata": "Q13581163"
+   },
+   "active": false
+  },
+  {
+   "id": "shubayqa",
+   "kind": "site",
+   "label": "Shubayqa 1 (approx.)",
+   "at": [
+    37.1,
+    32.1
+   ],
+   "entity": {
+    "name": "Shubayqa 1"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "aetokremnos",
+   "kind": "site",
+   "label": "Aetokremnos",
+   "at": [
+    32.991,
+    34.571
+   ],
+   "entity": {
+    "name": "Aetokremnos",
+    "wikidata": "Q1752701"
+   },
+   "active": false
+  },
+  {
+   "id": "abu",
+   "kind": "village",
+   "label": "Abu Hureyra",
+   "at": [
+    38.4,
+    35.867
+   ],
+   "active": false,
+   "entity": {
+    "name": "Abu Hureyra",
+    "wikidata": "Q1754526"
+   }
+  },
+  {
+   "id": "mureybet",
+   "kind": "site",
+   "label": "Mureybet",
+   "at": [
+    38.129,
+    36.043
+   ],
+   "entity": {
+    "name": "Mureybet",
+    "wikidata": "Q1427189"
+   },
+   "active": false
+  },
+  {
+   "id": "qaramel",
+   "kind": "site",
+   "label": "Tell Qaramel",
+   "at": [
+    37.275,
+    36.378
+   ],
+   "entity": {
+    "name": "Tell Qaramel",
+    "wikidata": "Q4178402"
+   },
+   "active": false
+  },
+  {
+   "id": "jericho",
+   "kind": "village",
+   "label": "Jericho",
+   "at": [
+    35.446,
+    31.872
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jericho",
+    "wikidata": "Q5687"
+   }
+  },
+  {
+   "id": "gobekli",
+   "kind": "site",
+   "label": "Göbekli Tepe",
+   "at": [
+    38.9225,
+    37.223
+   ],
+   "entity": {
+    "name": "Göbekli Tepe",
+    "wikidata": "Q214944"
+   },
+   "active": false
+  },
+  {
+   "id": "obs",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Obsidian from Anatolia",
+   "line": [
+    [
+     34.6,
+     38.5
+    ],
+    [
+     34.884,
+     38.2413
+    ],
+    [
+     35.1659,
+     37.982
+    ],
+    [
+     35.4459,
+     37.722
+    ],
+    [
+     35.7239,
+     37.4613
+    ],
+    [
+     36.0,
+     37.2
+    ],
+    [
+     36.0585,
+     36.8858
+    ],
+    [
+     36.1166,
+     36.5716
+    ],
+    [
+     36.1742,
+     36.2573
+    ],
+    [
+     36.2313,
+     35.943
+    ],
+    [
+     36.288,
+     35.6287
+    ],
+    [
+     36.3442,
+     35.3144
+    ],
+    [
+     36.4,
+     35.0
+    ],
+    [
+     36.2486,
+     34.7503
+    ],
+    [
+     36.0982,
+     34.5004
+    ],
+    [
+     35.9487,
+     34.2503
+    ],
+    [
+     35.8,
+     34.0
+    ],
+    [
+     35.7258,
+     33.6957
+    ],
+    [
+     35.6521,
+     33.3914
+    ],
+    [
+     35.579,
+     33.087
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "nile",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Nile shellfish",
+   "line": [
+    [
+     31.5,
+     30.8
+    ],
+    [
+     31.8744,
+     30.8516
+    ],
+    [
+     32.2492,
+     30.9022
+    ],
+    [
+     32.6244,
+     30.9516
+    ],
+    [
+     33.0,
+     31.0
+    ],
+    [
+     33.3242,
+     31.0762
+    ],
+    [
+     33.649,
+     31.1516
+    ],
+    [
+     33.9742,
+     31.2262
+    ],
+    [
+     34.3,
+     31.3
+    ],
+    [
+     34.4736,
+     31.5504
+    ],
+    [
+     34.6481,
+     31.8005
+    ],
+    [
+     34.8236,
+     32.0504
+    ],
+    [
+     35.0,
+     32.3
+    ],
+    [
+     35.1919,
+     32.5626
+    ],
+    [
+     35.3849,
+     32.825
+    ],
+    [
+     35.579,
+     33.087
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "cyprus",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Crossing to Cyprus",
+   "line": [
+    [
+     34.95,
+     32.8
+    ],
+    [
+     34.2,
+     33.0
+    ],
+    [
+     33.7515,
+     33.3008
+    ],
+    [
+     33.3,
+     33.6
+    ],
+    [
+     33.1464,
+     34.0856
+    ],
+    [
+     32.991,
+     34.571
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "euph",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Settlement toward the Euphrates",
+   "line": [
+    [
+     35.6,
+     33.2
+    ],
+    [
+     35.7976,
+     33.4606
+    ],
+    [
+     35.9964,
+     33.721
+    ],
+    [
+     36.1963,
+     33.981
+    ],
+    [
+     36.3975,
+     34.2407
+    ],
+    [
+     36.6,
+     34.5
+    ],
+    [
+     36.8479,
+     34.7258
+    ],
+    [
+     37.0973,
+     34.951
+    ],
+    [
+     37.3479,
+     35.1758
+    ],
+    [
+     37.6,
+     35.4
+    ],
+    [
+     37.8656,
+     35.5563
+    ],
+    [
+     38.1323,
+     35.7119
+    ],
+    [
+     38.4,
+     35.867
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "woodland",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Mediterranean woodland foragers",
+   "area": [
+    [
+     36.0239,
+     32.7698
+    ],
+    [
+     36.0697,
+     32.6344
+    ],
+    [
+     36.0165,
+     32.4297
+    ],
+    [
+     35.9082,
+     32.3227
+    ],
+    [
+     35.6774,
+     32.2464
+    ],
+    [
+     34.8367,
+     32.3282
+    ],
+    [
+     34.6325,
+     32.4465
+    ],
+    [
+     34.5403,
+     32.6406
+    ],
+    [
+     34.5917,
+     32.8452
+    ],
+    [
+     34.8911,
+     33.153
+    ],
+    [
+     35.0308,
+     33.2437
+    ],
+    [
+     35.2025,
+     33.2795
+    ],
+    [
+     35.3769,
+     33.2542
+    ],
+    [
+     35.8103,
+     33.0209
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  },
+  {
+   "id": "core",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Natufian core zone",
+   "area": [
+    [
+     36.0154,
+     32.6398
+    ],
+    [
+     35.9735,
+     32.457
+    ],
+    [
+     35.879,
+     32.3605
+    ],
+    [
+     35.6001,
+     32.2924
+    ],
+    [
+     34.7856,
+     32.3954
+    ],
+    [
+     34.6342,
+     32.5264
+    ],
+    [
+     34.5944,
+     32.7062
+    ],
+    [
+     34.6803,
+     32.8743
+    ],
+    [
+     34.98,
+     33.1635
+    ],
+    [
+     35.3975,
+     33.3627
+    ],
+    [
+     35.6113,
+     33.4006
+    ],
+    [
+     35.7523,
+     33.3664
+    ],
+    [
+     35.9083,
+     33.2389
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  },
+  {
+   "id": "diet",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Gathering and hunting range",
+   "area": [
+    [
+     35.2253,
+     30.1951
+    ],
+    [
+     34.983,
+     30.0994
+    ],
+    [
+     34.8044,
+     30.1072
+    ],
+    [
+     34.5745,
+     30.2235
+    ],
+    [
+     34.4547,
+     30.4294
+    ],
+    [
+     34.4853,
+     32.6779
+    ],
+    [
+     34.5331,
+     32.8477
+    ],
+    [
+     34.6617,
+     32.9847
+    ],
+    [
+     35.3519,
+     33.4444
+    ],
+    [
+     35.6182,
+     33.4904
+    ],
+    [
+     35.8721,
+     33.409
+    ],
+    [
+     37.3952,
+     32.4185
+    ],
+    [
+     37.5549,
+     32.2243
+    ],
+    [
+     37.576,
+     32.0663
+    ],
+    [
+     37.4063,
+     31.7898
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  },
+  {
+   "id": "steppe",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Euphrates villages",
+   "area": [
+    [
+     38.6442,
+     36.112
+    ],
+    [
+     38.7867,
+     35.8972
+    ],
+    [
+     38.7405,
+     35.7161
+    ],
+    [
+     38.5774,
+     35.5871
+    ],
+    [
+     38.2786,
+     35.5681
+    ],
+    [
+     37.0242,
+     36.1368
+    ],
+    [
+     36.9012,
+     36.2864
+    ],
+    [
+     36.8993,
+     36.4658
+    ],
+    [
+     37.0816,
+     36.6517
+    ],
+    [
+     37.3742,
+     36.6825
+    ],
+    [
+     38.3014,
+     36.3253
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  },
+  {
+   "id": "drought",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Younger Dryas drought zone",
+   "area": [
+    [
+     35.4705,
+     30.2492
+    ],
+    [
+     35.2239,
+     30.0302
+    ],
+    [
+     34.7626,
+     29.9772
+    ],
+    [
+     34.4589,
+     30.1329
+    ],
+    [
+     34.3008,
+     30.4062
+    ],
+    [
+     34.9975,
+     33.3203
+    ],
+    [
+     37.8934,
+     36.2178
+    ],
+    [
+     38.2208,
+     36.3867
+    ],
+    [
+     38.7296,
+     36.3363
+    ],
+    [
+     39.0425,
+     36.0098
+    ],
+    [
+     38.9774,
+     35.6003
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  },
+  {
+   "id": "neolithic",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Early Neolithic villages",
+   "area": [
+    [
+     35.8543,
+     31.6646
+    ],
+    [
+     35.5698,
+     31.4814
+    ],
+    [
+     35.2162,
+     31.5177
+    ],
+    [
+     34.9909,
+     31.7532
+    ],
+    [
+     35.0215,
+     32.056
+    ],
+    [
+     38.4776,
+     37.4193
+    ],
+    [
+     38.7819,
+     37.6119
+    ],
+    [
+     39.169,
+     37.5772
+    ],
+    [
+     39.3744,
+     37.409
+    ],
+    [
+     39.4274,
+     37.1787
+    ],
+    [
+     38.8206,
+     35.6495
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "n"
+  }
+ ],
+ "steps": [
+  {
+   "id": "kebaran",
+   "title": "Foragers of the Mediterranean woodland",
+   "time": "about 12,500 BC",
+   "narrative": "Before the Natufians, the Levant belonged to mobile Kebaran and related foragers. At Ohalo II on the Sea of Galilee, a camp some 23,000 years old already shows brushwood huts and the gathering of wild cereals. The Natufian is generally seen as growing out of Kebaran roots in the Mediterranean woodland belt, with the Mushabian of the Negev and Sinai also discussed as contributors. Scholars argue about outside influence: some point to North African parallels, while others note that the supposed novelties were already present earlier in the Levant.",
+   "positions": {
+    "nat": {
+     "at": [
+      35.572,
+      32.722
+     ]
+    }
+   },
+   "date": {
+    "year": -12500,
+    "end": {
+     "year": -12000
+    }
+   },
+   "camera": {
+    "center": [
+     35.6,
+     32.5
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Natufian culture",
+     "wikidata": "Q733489",
+     "role": "emerging culture"
+    }
+   ],
+   "features": {
+    "woodland": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       36.0239,
+       32.7698
+      ],
+      [
+       36.0697,
+       32.6344
+      ],
+      [
+       36.0165,
+       32.4297
+      ],
+      [
+       35.9082,
+       32.3227
+      ],
+      [
+       35.6774,
+       32.2464
+      ],
+      [
+       34.8367,
+       32.3282
+      ],
+      [
+       34.6325,
+       32.4465
+      ],
+      [
+       34.5403,
+       32.6406
+      ],
+      [
+       34.5917,
+       32.8452
+      ],
+      [
+       34.8911,
+       33.153
+      ],
+      [
+       35.0308,
+       33.2437
+      ],
+      [
+       35.2025,
+       33.2795
+      ],
+      [
+       35.3769,
+       33.2542
+      ],
+      [
+       35.8103,
+       33.0209
+      ]
+     ]
+    },
+    "ohalo": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "hammeh",
+   "title": "A base camp at Wadi Hammeh",
+   "time": "about 12,500 to 12,000 BC",
+   "narrative": "At Wadi Hammeh 27, in the Jordan valley near Pella, an Early Natufian camp was occupied for roughly five centuries. Its builders put up large, durable dwellings that were kept up and revisited over generations, which the excavators read as a forerunner of the first villages. Recent digs there found a large burial ground, begun around 12,500 BC, over which houses were later built. The site is dated to about 14,500 to 14,000 years ago, a little earlier than the usual start of the Early Natufian.",
+   "positions": {
+    "nat": {
+     "at": [
+      35.644,
+      32.605
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nat",
+     "type": "migrate",
+     "path": [
+      [
+       35.572,
+       32.722
+      ],
+      [
+       35.644,
+       32.605
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -12500,
+    "end": {
+     "year": -12000
+    }
+   },
+   "entities": [
+    {
+     "name": "Natufian culture",
+     "wikidata": "Q733489",
+     "role": "builders"
+    }
+   ],
+   "features": {
+    "hammeh": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "bread",
+   "title": "Wild cereals, gazelle and early bread",
+   "time": "about 12,500 to 11,000 BC",
+   "narrative": "The Natufians lived by gathering and hunting. Mountain gazelle was the main prey, with deer, aurochs, boar and ibex in the steppe and fish and waterfowl in the Jordan valley. Wild cereals, legumes, almonds, acorns and pistachios were collected across the Levant. Bread-like food from wild seeds and tubers has been found at Shubayqa 1, a 14,400-year-old site in the Jordanian desert, and a flatbread is also attributed to the Natufians at about 12,500 BC. The exact position drawn here for Shubayqa 1 is only approximate.",
+   "positions": {
+    "nat": {
+     "at": [
+      35.579,
+      33.087
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nat",
+     "type": "migrate",
+     "path": [
+      [
+       35.644,
+       32.605
+      ],
+      [
+       35.579,
+       33.087
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -12500,
+    "end": {
+     "year": -11000
+    }
+   },
+   "camera": {
+    "center": [
+     36.0,
+     32.6
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Natufian culture",
+     "wikidata": "Q733489",
+     "role": "gatherers"
+    }
+   ],
+   "features": {
+    "shubayqa": {
+     "active": true,
+     "state": "founded"
+    },
+    "diet": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       35.2253,
+       30.1951
+      ],
+      [
+       34.983,
+       30.0994
+      ],
+      [
+       34.8044,
+       30.1072
+      ],
+      [
+       34.5745,
+       30.2235
+      ],
+      [
+       34.4547,
+       30.4294
+      ],
+      [
+       34.4853,
+       32.6779
+      ],
+      [
+       34.5331,
+       32.8477
+      ],
+      [
+       34.6617,
+       32.9847
+      ],
+      [
+       35.3519,
+       33.4444
+      ],
+      [
+       35.6182,
+       33.4904
+      ],
+      [
+       35.8721,
+       33.409
+      ],
+      [
+       37.3952,
+       32.4185
+      ],
+      [
+       37.5549,
+       32.2243
+      ],
+      [
+       37.576,
+       32.0663
+      ],
+      [
+       37.4063,
+       31.7898
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "mallaha",
+   "title": "Ain Mallaha, a village of stone houses",
+   "time": "about 12,000 BC",
+   "narrative": "Ain Mallaha, also called Eynan, lies in the Hula valley and was occupied between about 14,300 and 12,200 years ago. Its round stone-built houses make it the classic Natufian village. Here the first signs of storage appear, though not every Natufian site had stores. A burial held an elderly person with a puppy of four to five months, one of the earliest hints of dog domestication. Hunting and gathering still fed the community, so sedentism came before farming.",
+   "date": {
+    "year": -12000,
+    "end": {
+     "year": -11000
+    }
+   },
+   "camera": {
+    "center": [
+     35.5,
+     33.0
+    ],
+    "zoom": 7
+   },
+   "entities": [
+    {
+     "name": "Natufian culture",
+     "wikidata": "Q733489",
+     "role": "villagers",
+     "show": true
+    }
+   ],
+   "features": {
+    "mallaha": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "caves",
+   "title": "Caves and terraces of Mount Carmel and Galilee",
+   "time": "about 12,000 to 11,000 BC",
+   "narrative": "Alongside open villages the Natufians used caves, especially in the Carmel range and western Galilee. At El Wad the occupation lay on the terrace in front of the cave, and Hayonim Cave held burials, two of them with canids. Garrod named the culture after her work at Shuqba Cave in Wadi Natuf. Most known sites lie in present-day Israel and Palestine, but that partly reflects where excavation has been heaviest, not the true limits of the culture.",
+   "positions": {
+    "nat": {
+     "at": [
+      35.218,
+      32.92
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nat",
+     "type": "migrate",
+     "path": [
+      [
+       35.579,
+       33.087
+      ],
+      [
+       35.4,
+       33.0
+      ],
+      [
+       35.218,
+       32.92
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -12000,
+    "end": {
+     "year": -11000
+    }
+   },
+   "camera": {
+    "center": [
+     35.2,
+     32.8
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Natufian culture",
+     "wikidata": "Q733489",
+     "role": "cave users"
+    },
+    {
+     "name": "El Wad",
+     "wikidata": "Q9252252",
+     "role": "terrace site"
+    },
+    {
+     "name": "HaYonim Cave",
+     "wikidata": "Q3128874",
+     "role": "burial cave"
+    }
+   ],
+   "features": {
+    "elwad": {
+     "active": true
+    },
+    "hayonim": {
+     "active": true
+    },
+    "core": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       36.0154,
+       32.6398
+      ],
+      [
+       35.9735,
+       32.457
+      ],
+      [
+       35.879,
+       32.3605
+      ],
+      [
+       35.6001,
+       32.2924
+      ],
+      [
+       34.7856,
+       32.3954
+      ],
+      [
+       34.6342,
+       32.5264
+      ],
+      [
+       34.5944,
+       32.7062
+      ],
+      [
+       34.6803,
+       32.8743
+      ],
+      [
+       34.98,
+       33.1635
+      ],
+      [
+       35.3975,
+       33.3627
+      ],
+      [
+       35.6113,
+       33.4006
+      ],
+      [
+       35.7523,
+       33.3664
+      ],
+      [
+       35.9083,
+       33.2389
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "exchange",
+   "title": "Obsidian, shells and a crossing to Cyprus",
+   "time": "about 12,000 to 10,000 BC",
+   "narrative": "Ain Mallaha yielded Anatolian obsidian and shellfish from the Nile valley, evidence of exchange over hundreds of kilometres. Parthenocarpic figs from Africa were carried to the south-eastern Fertile Crescent around 10,000 BC, according to the article. Natufians are also suggested to have visited Cyprus, which needed a sea crossing; Aetokremnos on the south coast of Cyprus is dated to around 12,000 years ago. The routes drawn are reconstructions between the known source regions and sites.",
+   "positions": {
+    "nat": {
+     "at": [
+      32.991,
+      34.571
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nat",
+     "type": "sail",
+     "path": [
+      [
+       35.218,
+       32.92
+      ],
+      [
+       35.0,
+       32.8
+      ],
+      [
+       34.2,
+       33.0
+      ],
+      [
+       33.3,
+       33.6
+      ],
+      [
+       32.991,
+       34.571
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -12000,
+    "end": {
+     "year": -10000
+    }
+   },
+   "camera": {
+    "center": [
+     34.0,
+     33.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Natufian culture",
+     "wikidata": "Q733489",
+     "role": "exchange partners"
+    }
+   ],
+   "features": {
+    "obs": {
+     "active": true,
+     "line": [
+      [
+       34.6,
+       38.5
+      ],
+      [
+       34.884,
+       38.2413
+      ],
+      [
+       35.1659,
+       37.982
+      ],
+      [
+       35.4459,
+       37.722
+      ],
+      [
+       35.7239,
+       37.4613
+      ],
+      [
+       36.0,
+       37.2
+      ],
+      [
+       36.0585,
+       36.8858
+      ],
+      [
+       36.1166,
+       36.5716
+      ],
+      [
+       36.1742,
+       36.2573
+      ],
+      [
+       36.2313,
+       35.943
+      ],
+      [
+       36.288,
+       35.6287
+      ],
+      [
+       36.3442,
+       35.3144
+      ],
+      [
+       36.4,
+       35.0
+      ],
+      [
+       36.2486,
+       34.7503
+      ],
+      [
+       36.0982,
+       34.5004
+      ],
+      [
+       35.9487,
+       34.2503
+      ],
+      [
+       35.8,
+       34.0
+      ],
+      [
+       35.7258,
+       33.6957
+      ],
+      [
+       35.6521,
+       33.3914
+      ],
+      [
+       35.579,
+       33.087
+      ]
+     ]
+    },
+    "nile": {
+     "active": true,
+     "line": [
+      [
+       31.5,
+       30.8
+      ],
+      [
+       31.8744,
+       30.8516
+      ],
+      [
+       32.2492,
+       30.9022
+      ],
+      [
+       32.6244,
+       30.9516
+      ],
+      [
+       33.0,
+       31.0
+      ],
+      [
+       33.3242,
+       31.0762
+      ],
+      [
+       33.649,
+       31.1516
+      ],
+      [
+       33.9742,
+       31.2262
+      ],
+      [
+       34.3,
+       31.3
+      ],
+      [
+       34.4736,
+       31.5504
+      ],
+      [
+       34.6481,
+       31.8005
+      ],
+      [
+       34.8236,
+       32.0504
+      ],
+      [
+       35.0,
+       32.3
+      ],
+      [
+       35.1919,
+       32.5626
+      ],
+      [
+       35.3849,
+       32.825
+      ],
+      [
+       35.579,
+       33.087
+      ]
+     ]
+    },
+    "cyprus": {
+     "active": true,
+     "line": [
+      [
+       34.95,
+       32.8
+      ],
+      [
+       34.2,
+       33.0
+      ],
+      [
+       33.7515,
+       33.3008
+      ],
+      [
+       33.3,
+       33.6
+      ],
+      [
+       33.1464,
+       34.0856
+      ],
+      [
+       32.991,
+       34.571
+      ]
+     ]
+    },
+    "aetokremnos": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "hureyra",
+   "title": "Abu Hureyra on the Euphrates",
+   "time": "about 11,300 BC",
+   "narrative": "Far from the Mediterranean woodland, Tell Abu Hureyra in the upper Euphrates valley of Syria was first settled around 13,300 years ago by sedentary hunter-gatherers. This Abu Hureyra 1 village, whose people are often linked with the Natufian world, left the best plant remains of the period because flotation recovered them. Gazelle and wild plants fed the people, and the settlement lasted through the move to farming. The area drawn along the route from the Levant is a reconstruction.",
+   "positions": {
+    "nat": {
+     "state": "hidden",
+     "at": [
+      38.4,
+      35.867
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nat",
+     "type": "migrate",
+     "path": [
+      [
+       32.991,
+       34.571
+      ],
+      [
+       36.6,
+       34.5
+      ],
+      [
+       37.6,
+       35.4
+      ],
+      [
+       38.4,
+       35.867
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -11300,
+    "end": {
+     "year": -10900
+    }
+   },
+   "camera": {
+    "center": [
+     37.0,
+     34.8
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Natufian culture",
+     "wikidata": "Q733489",
+     "role": "related settlers"
+    },
+    {
+     "name": "Tell Abu Hureyra",
+     "wikidata": "Q1754526",
+     "role": "village"
+    }
+   ],
+   "features": {
+    "abu": {
+     "active": true,
+     "state": "founded"
+    },
+    "euph": {
+     "active": true,
+     "line": [
+      [
+       35.6,
+       33.2
+      ],
+      [
+       35.7976,
+       33.4606
+      ],
+      [
+       35.9964,
+       33.721
+      ],
+      [
+       36.1963,
+       33.981
+      ],
+      [
+       36.3975,
+       34.2407
+      ],
+      [
+       36.6,
+       34.5
+      ],
+      [
+       36.8479,
+       34.7258
+      ],
+      [
+       37.0973,
+       34.951
+      ],
+      [
+       37.3479,
+       35.1758
+      ],
+      [
+       37.6,
+       35.4
+      ],
+      [
+       37.8656,
+       35.5563
+      ],
+      [
+       38.1323,
+       35.7119
+      ],
+      [
+       38.4,
+       35.867
+      ]
+     ]
+    },
+    "steppe": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       38.6442,
+       36.112
+      ],
+      [
+       38.7867,
+       35.8972
+      ],
+      [
+       38.7405,
+       35.7161
+      ],
+      [
+       38.5774,
+       35.5871
+      ],
+      [
+       38.2786,
+       35.5681
+      ],
+      [
+       37.0242,
+       36.1368
+      ],
+      [
+       36.9012,
+       36.2864
+      ],
+      [
+       36.8993,
+       36.4658
+      ],
+      [
+       37.0816,
+       36.6517
+      ],
+      [
+       37.3742,
+       36.6825
+      ],
+      [
+       38.3014,
+       36.3253
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "beer",
+   "title": "Brewing at Raqefet Cave",
+   "time": "about 11,000 BC",
+   "narrative": "In Raqefet Cave on Mount Carmel, residues dated to about 13,000 years ago are the oldest known evidence of possible beer brewing. The article cautions that they could result from spontaneous fermentation. The Natufian bone industry made harpoons and fish hooks, and stone and bone pendants and limestone figurines were also made at El Wad, Ain Mallaha and Ain Sakhri. Cereals mattered for more than hunger, and the settled life had social and ritual aspects.",
+   "positions": {
+    "nat": {
+     "at": [
+      35.077,
+      32.654
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nat",
+     "type": "migrate",
+     "path": [
+      [
+       38.4,
+       35.867
+      ],
+      [
+       37.6,
+       35.4
+      ],
+      [
+       36.6,
+       34.5
+      ],
+      [
+       35.6,
+       33.2
+      ],
+      [
+       35.077,
+       32.654
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -11000,
+    "end": {
+     "year": -10800
+    }
+   },
+   "camera": {
+    "center": [
+     35.1,
+     32.7
+    ],
+    "zoom": 8
+   },
+   "entities": [
+    {
+     "name": "Natufian culture",
+     "wikidata": "Q733489",
+     "role": "brewers"
+    },
+    {
+     "name": "Raqefet Cave",
+     "wikidata": "Q13581163",
+     "role": "site"
+    }
+   ],
+   "features": {
+    "raqefet": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "dryas",
+   "title": "The Younger Dryas turns cold and dry",
+   "time": "about 10,800 BC",
+   "narrative": "The Younger Dryas, about 12,900 to 11,700 years ago, was a sudden return to cold across the north Atlantic world. In the Levant the Late Natufian is thought to coincide with it, and one theory holds that drought endangered the wild cereals on which large settled groups depended. The article calls that theory controversial. The Late Natufian is often seen as a time of reduced settlement and greater mobility, though that is not stated in the sources used here, so treat the shrinking area drawn as an illustration.",
+   "positions": {
+    "nat": {
+     "at": [
+      35.218,
+      32.92
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nat",
+     "type": "migrate",
+     "path": [
+      [
+       35.077,
+       32.654
+      ],
+      [
+       35.218,
+       32.92
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -10800,
+    "end": {
+     "year": -9700
+    }
+   },
+   "camera": {
+    "center": [
+     36.0,
+     33.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Natufian culture",
+     "wikidata": "Q733489",
+     "role": "Late Natufian"
+    },
+    {
+     "name": "Fertile Crescent",
+     "wikidata": "Q170526",
+     "role": "region"
+    }
+   ],
+   "features": {
+    "woodland": {
+     "state": "recovered"
+    },
+    "core": {
+     "state": "peak"
+    },
+    "drought": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       35.4705,
+       30.2492
+      ],
+      [
+       35.2239,
+       30.0302
+      ],
+      [
+       34.7626,
+       29.9772
+      ],
+      [
+       34.4589,
+       30.1329
+      ],
+      [
+       34.3008,
+       30.4062
+      ],
+      [
+       34.9975,
+       33.3203
+      ],
+      [
+       37.8934,
+       36.2178
+      ],
+      [
+       38.2208,
+       36.3867
+      ],
+      [
+       38.7296,
+       36.3363
+      ],
+      [
+       39.0425,
+       36.0098
+      ],
+      [
+       38.9774,
+       35.6003
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "rye",
+   "title": "Rye cultivation at Abu Hureyra",
+   "time": "about 10,800 BC",
+   "narrative": "At Abu Hureyra, cultivation began at the start of the Younger Dryas, and rye appears to be the first cereal crop systematically grown there, perhaps around 13,000 years ago. Where local wild stands failed, people may have cleared scrub and sown seed. Evidence is scattered; a Natufian origin for farming is debated, and Ohalo II shows plant use thousands of years earlier. The site later became a village of the first farmers.",
+   "positions": {
+    "nat": {
+     "at": [
+      38.4,
+      35.867
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nat",
+     "type": "migrate",
+     "path": [
+      [
+       35.218,
+       32.92
+      ],
+      [
+       36.6,
+       34.5
+      ],
+      [
+       37.6,
+       35.4
+      ],
+      [
+       38.4,
+       35.867
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -10800,
+    "end": {
+     "year": -10000
+    }
+   },
+   "camera": {
+    "center": [
+     38.4,
+     35.9
+    ],
+    "zoom": 7.5
+   },
+   "entities": [
+    {
+     "name": "Tell Abu Hureyra",
+     "wikidata": "Q1754526",
+     "role": "site of early cultivation"
+    }
+   ],
+   "features": {
+    "abu": {
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "villages",
+   "title": "Mureybet and Tell Qaramel",
+   "time": "about 10,200 BC",
+   "narrative": "North of the Natufian heartland, villages grew in northern Syria. Mureybet on the Euphrates, now drowned by a reservoir, was occupied from about 10,200 BC. Hunters first gathered and later cultivated crops that stayed wild, and domestic animals appeared by the end. Tell Qaramel, near Aleppo, is dated roughly 10,900 to 8700 BC. These sites belong to the Pre-Pottery Neolithic A cultural sphere which followed the Natufian, rather than to the Natufian proper.",
+   "positions": {
+    "nat": {
+     "at": [
+      38.129,
+      36.043
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nat",
+     "type": "migrate",
+     "path": [
+      [
+       38.4,
+       35.867
+      ],
+      [
+       38.129,
+       36.043
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -10200,
+    "end": {
+     "year": -9700
+    }
+   },
+   "camera": {
+    "center": [
+     37.8,
+     36.0
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Mureybet",
+     "wikidata": "Q1427189",
+     "role": "village"
+    },
+    {
+     "name": "Tell Qaramel",
+     "wikidata": "Q4178402",
+     "role": "village"
+    }
+   ],
+   "features": {
+    "mureybet": {
+     "active": true,
+     "state": "founded"
+    },
+    "qaramel": {
+     "active": true,
+     "state": "founded"
+    },
+    "steppe": {
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "jericho",
+   "title": "Jericho and the Neolithic",
+   "time": "about 9600 BC",
+   "narrative": "The Pre-Pottery Neolithic A, taken as roughly 10,000 to 8800 BC, followed the Natufian. It brought small round mud-brick houses, crop cultivation, hunting and burial under house floors. Kenyon defined the stage at Jericho, where the Jericho article puts the first permanent settlement between 9600 and 9000 BC; sources differ. Natufian ancestry appears in later Levantines, with further gene flow from Anatolia. Göbekli Tepe in south-eastern Anatolia, dated to about 10,000 BC, shows how widely the new way of life developed.",
+   "positions": {
+    "nat": {
+     "at": [
+      35.446,
+      31.872
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nat",
+     "type": "migrate",
+     "path": [
+      [
+       38.129,
+       36.043
+      ],
+      [
+       36.5,
+       33.2
+      ],
+      [
+       35.446,
+       31.872
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -9600,
+    "end": {
+     "year": -9500
+    }
+   },
+   "camera": {
+    "center": [
+     36.5,
+     34.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Jericho",
+     "wikidata": "Q5687",
+     "role": "PPNA type site"
+    },
+    {
+     "name": "Göbekli Tepe",
+     "wikidata": "Q214944",
+     "role": "contemporary site"
+    }
+   ],
+   "features": {
+    "jericho": {
+     "active": true,
+     "state": "founded"
+    },
+    "gobekli": {
+     "active": true
+    },
+    "neolithic": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       35.8543,
+       31.6646
+      ],
+      [
+       35.5698,
+       31.4814
+      ],
+      [
+       35.2162,
+       31.5177
+      ],
+      [
+       34.9909,
+       31.7532
+      ],
+      [
+       35.0215,
+       32.056
+      ],
+      [
+       38.4776,
+       37.4193
+      ],
+      [
+       38.7819,
+       37.6119
+      ],
+      [
+       39.169,
+       37.5772
+      ],
+      [
+       39.3744,
+       37.409
+      ],
+      [
+       39.4274,
+       37.1787
+      ],
+      [
+       38.8206,
+       35.6495
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

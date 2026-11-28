@@ -1,0 +1,3680 @@
+{
+ "schema": 3,
+ "slug": "great-migration-african-american",
+ "kind": "migration",
+ "entity": {
+  "name": "Great Migration",
+  "wikidata": "Q1506365"
+ },
+ "title": "The Great Migration of African Americans, 1916-1970",
+ "date_label": "1916–1970",
+ "year": 1916,
+ "period": {
+  "start": {
+   "year": 1916
+  },
+  "end": {
+   "year": 1970
+  }
+ },
+ "camera": {
+  "center": [
+   -92.0,
+   38.5
+  ],
+  "zoom": 3.4
+ },
+ "intro": "Between 1910 and 1970 some six million Black Americans left the rural South for cities of the Northeast, Midwest and West. Pushed by segregation, lynching, sharecropping and failed cotton, and pulled by factory work that opened when European immigration collapsed, they moved along regional pairings: Mississippi to Chicago, Virginia to Philadelphia, Texas and Louisiana to California. Historians distinguish a first wave to about 1940 and a second from the mid-1940s. The story replays both, with the riots they met, the newspaper that urged them on and the Black urban populations they built, until the movement ran out in the 1970s.",
+ "outcome": "Just over half of Black Americans still lived in the South by 1970, a little under half in the North and West; the movement faded in the late 1970s with deindustrialisation.",
+ "uncertainty": "Every migration line and the three shaded areas are conjectural: the sources give origin-destination pairings and decade totals, not paths, and the origin points in Mississippi and Virginia are representative. Dates of waves are approximate, and the Wikipedia account dates the movement from 1910 while the story starts at 1916. East St. Louis is placed at St. Louis. The East St. Louis death toll is given only as a wide range of 40 to 200.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Migration stream (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Area of origin or settlement (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Great Migration (African American) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Migration_(African_American)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "m",
+   "name": "Black migrants",
+   "color": "#b45309"
+  }
+ ],
+ "units": [
+  {
+   "id": "gdelta",
+   "side": "m",
+   "kind": "group",
+   "label": "Mississippi migrants"
+  },
+  {
+   "id": "gala",
+   "side": "m",
+   "kind": "group",
+   "label": "Alabama migrants"
+  },
+  {
+   "id": "geast",
+   "side": "m",
+   "kind": "group",
+   "label": "Virginia migrants"
+  },
+  {
+   "id": "gwest",
+   "side": "m",
+   "kind": "group",
+   "label": "Texas migrants"
+  },
+  {
+   "id": "gmiss2",
+   "side": "m",
+   "kind": "group",
+   "label": "Mississippi migrants, 1950s"
+  },
+  {
+   "id": "gla",
+   "side": "m",
+   "kind": "group",
+   "label": "Louisiana migrants"
+  }
+ ],
+ "features": [
+  {
+   "id": "chicago",
+   "kind": "city",
+   "label": "Chicago",
+   "at": [
+    -87.628,
+    41.882
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chicago",
+    "wikidata": "Q1297"
+   }
+  },
+  {
+   "id": "detroit",
+   "kind": "city",
+   "label": "Detroit",
+   "at": [
+    -83.048,
+    42.332
+   ],
+   "active": false,
+   "entity": {
+    "name": "Detroit",
+    "wikidata": "Q12439"
+   }
+  },
+  {
+   "id": "cleveland",
+   "kind": "city",
+   "label": "Cleveland",
+   "at": [
+    -81.695,
+    41.499
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cleveland",
+    "wikidata": "Q37320"
+   }
+  },
+  {
+   "id": "phila",
+   "kind": "city",
+   "label": "Philadelphia",
+   "at": [
+    -75.164,
+    39.953
+   ],
+   "active": false,
+   "entity": {
+    "name": "Philadelphia",
+    "wikidata": "Q1345"
+   }
+  },
+  {
+   "id": "nyc",
+   "kind": "city",
+   "label": "New York",
+   "at": [
+    -74.006,
+    40.713
+   ],
+   "active": false,
+   "entity": {
+    "name": "New York",
+    "wikidata": "Q60"
+   }
+  },
+  {
+   "id": "harlem",
+   "kind": "city",
+   "label": "Harlem",
+   "at": [
+    -73.948,
+    40.809
+   ],
+   "active": false,
+   "entity": {
+    "name": "Harlem",
+    "wikidata": "Q189074"
+   }
+  },
+  {
+   "id": "dc",
+   "kind": "city",
+   "label": "Washington, D.C.",
+   "at": [
+    -77.037,
+    38.895
+   ],
+   "active": false,
+   "entity": {
+    "name": "Washington, D.C.",
+    "wikidata": "Q61"
+   }
+  },
+  {
+   "id": "stl",
+   "kind": "city",
+   "label": "St. Louis",
+   "at": [
+    -90.199,
+    38.626
+   ],
+   "active": false,
+   "entity": {
+    "name": "St. Louis",
+    "wikidata": "Q38022"
+   }
+  },
+  {
+   "id": "memphis",
+   "kind": "city",
+   "label": "Memphis",
+   "at": [
+    -90.052,
+    35.146
+   ],
+   "active": false,
+   "entity": {
+    "name": "Memphis",
+    "wikidata": "Q16563"
+   }
+  },
+  {
+   "id": "la",
+   "kind": "port",
+   "label": "Los Angeles",
+   "at": [
+    -118.244,
+    34.052
+   ],
+   "active": false,
+   "entity": {
+    "name": "Los Angeles",
+    "wikidata": "Q65"
+   }
+  },
+  {
+   "id": "sf",
+   "kind": "port",
+   "label": "San Francisco",
+   "at": [
+    -122.419,
+    37.775
+   ],
+   "active": false,
+   "entity": {
+    "name": "San Francisco",
+    "wikidata": "Q62"
+   }
+  },
+  {
+   "id": "baltimore",
+   "kind": "city",
+   "label": "Baltimore",
+   "at": [
+    -76.611,
+    39.291
+   ],
+   "active": false
+  },
+  {
+   "id": "omaha",
+   "kind": "city",
+   "label": "Omaha",
+   "at": [
+    -95.938,
+    41.259
+   ],
+   "active": false
+  },
+  {
+   "id": "pitt",
+   "kind": "city",
+   "label": "Pittsburgh",
+   "at": [
+    -80.003,
+    40.441
+   ],
+   "active": false
+  },
+  {
+   "id": "kc",
+   "kind": "city",
+   "label": "Kansas City",
+   "at": [
+    -94.578,
+    39.1
+   ],
+   "active": false
+  },
+  {
+   "id": "indy",
+   "kind": "city",
+   "label": "Indianapolis",
+   "at": [
+    -86.158,
+    39.769
+   ],
+   "active": false
+  },
+  {
+   "id": "oakland",
+   "kind": "city",
+   "label": "Oakland",
+   "at": [
+    -122.271,
+    37.804
+   ],
+   "active": false
+  },
+  {
+   "id": "houston",
+   "kind": "city",
+   "label": "Houston",
+   "at": [
+    -95.368,
+    29.759
+   ],
+   "active": false
+  },
+  {
+   "id": "atlanta",
+   "kind": "city",
+   "label": "Atlanta",
+   "at": [
+    -84.39,
+    33.754
+   ],
+   "active": false
+  },
+  {
+   "id": "rchi",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Mississippi to Chicago",
+   "line": [
+    [
+     -90.6,
+     33.4
+    ],
+    [
+     -90.4948,
+     33.1251
+    ],
+    [
+     -90.3902,
+     32.8502
+    ],
+    [
+     -90.2863,
+     32.5751
+    ],
+    [
+     -90.183,
+     32.3
+    ],
+    [
+     -90.1671,
+     32.6558
+    ],
+    [
+     -90.1511,
+     33.0115
+    ],
+    [
+     -90.1349,
+     33.3673
+    ],
+    [
+     -90.1186,
+     33.723
+    ],
+    [
+     -90.1022,
+     34.0788
+    ],
+    [
+     -90.0856,
+     34.4345
+    ],
+    [
+     -90.0689,
+     34.7903
+    ],
+    [
+     -90.052,
+     35.146
+    ],
+    [
+     -89.9128,
+     35.4554
+    ],
+    [
+     -89.7724,
+     35.7647
+    ],
+    [
+     -89.631,
+     36.0738
+    ],
+    [
+     -89.4885,
+     36.3827
+    ],
+    [
+     -89.3448,
+     36.6914
+    ],
+    [
+     -89.2,
+     37.0
+    ],
+    [
+     -89.0534,
+     37.3338
+    ],
+    [
+     -88.9054,
+     37.6674
+    ],
+    [
+     -88.7561,
+     38.0009
+    ],
+    [
+     -88.6055,
+     38.3341
+    ],
+    [
+     -88.4535,
+     38.6671
+    ],
+    [
+     -88.3,
+     39.0
+    ],
+    [
+     -88.2281,
+     39.3204
+    ],
+    [
+     -88.1556,
+     39.6408
+    ],
+    [
+     -88.0823,
+     39.9611
+    ],
+    [
+     -88.0084,
+     40.2814
+    ],
+    [
+     -87.9338,
+     40.6016
+    ],
+    [
+     -87.8585,
+     40.9218
+    ],
+    [
+     -87.7824,
+     41.2419
+    ],
+    [
+     -87.7056,
+     41.562
+    ],
+    [
+     -87.628,
+     41.882
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "reast",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Virginia to Philadelphia and New York",
+   "line": [
+    [
+     -78.0,
+     37.2
+    ],
+    [
+     -77.8426,
+     37.483
+    ],
+    [
+     -77.6839,
+     37.7659
+    ],
+    [
+     -77.5241,
+     38.0485
+    ],
+    [
+     -77.363,
+     38.3309
+    ],
+    [
+     -77.2006,
+     38.6131
+    ],
+    [
+     -77.037,
+     38.895
+    ],
+    [
+     -76.8246,
+     39.0932
+    ],
+    [
+     -76.611,
+     39.291
+    ],
+    [
+     -76.2518,
+     39.4582
+    ],
+    [
+     -75.891,
+     39.6242
+    ],
+    [
+     -75.5283,
+     39.7892
+    ],
+    [
+     -75.164,
+     39.953
+    ],
+    [
+     -74.8769,
+     40.1441
+    ],
+    [
+     -74.5883,
+     40.3344
+    ],
+    [
+     -74.298,
+     40.5241
+    ],
+    [
+     -74.006,
+     40.713
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rala",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Alabama to Detroit",
+   "line": [
+    [
+     -86.802,
+     33.521
+    ],
+    [
+     -86.7315,
+     33.8593
+    ],
+    [
+     -86.6604,
+     34.1975
+    ],
+    [
+     -86.5887,
+     34.5357
+    ],
+    [
+     -86.5165,
+     34.8739
+    ],
+    [
+     -86.4436,
+     35.212
+    ],
+    [
+     -86.3702,
+     35.5501
+    ],
+    [
+     -86.2961,
+     35.8881
+    ],
+    [
+     -86.2214,
+     36.2261
+    ],
+    [
+     -86.146,
+     36.564
+    ],
+    [
+     -86.07,
+     36.9019
+    ],
+    [
+     -85.9933,
+     37.2398
+    ],
+    [
+     -85.9159,
+     37.5776
+    ],
+    [
+     -85.8378,
+     37.9153
+    ],
+    [
+     -85.759,
+     38.253
+    ],
+    [
+     -85.45,
+     38.4667
+    ],
+    [
+     -85.1392,
+     38.6797
+    ],
+    [
+     -84.8265,
+     38.8917
+    ],
+    [
+     -84.512,
+     39.103
+    ],
+    [
+     -84.4129,
+     39.4028
+    ],
+    [
+     -84.313,
+     39.7026
+    ],
+    [
+     -84.2122,
+     40.0022
+    ],
+    [
+     -84.1105,
+     40.3018
+    ],
+    [
+     -84.008,
+     40.6013
+    ],
+    [
+     -83.9045,
+     40.9007
+    ],
+    [
+     -83.8,
+     41.2
+    ],
+    [
+     -83.6145,
+     41.4835
+    ],
+    [
+     -83.4273,
+     41.7666
+    ],
+    [
+     -83.2385,
+     42.0495
+    ],
+    [
+     -83.048,
+     42.332
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rwest",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Texas to California",
+   "line": [
+    [
+     -95.368,
+     29.759
+    ],
+    [
+     -95.7184,
+     29.8987
+    ],
+    [
+     -96.0698,
+     30.0374
+    ],
+    [
+     -96.4221,
+     30.1752
+    ],
+    [
+     -96.7755,
+     30.3121
+    ],
+    [
+     -97.1298,
+     30.448
+    ],
+    [
+     -97.4851,
+     30.5829
+    ],
+    [
+     -97.8414,
+     30.7169
+    ],
+    [
+     -98.1987,
+     30.8499
+    ],
+    [
+     -98.557,
+     30.9819
+    ],
+    [
+     -98.9163,
+     31.1129
+    ],
+    [
+     -99.2765,
+     31.243
+    ],
+    [
+     -99.6378,
+     31.372
+    ],
+    [
+     -100.0,
+     31.5
+    ],
+    [
+     -100.4048,
+     31.5284
+    ],
+    [
+     -100.8099,
+     31.5555
+    ],
+    [
+     -101.2152,
+     31.5813
+    ],
+    [
+     -101.6207,
+     31.6059
+    ],
+    [
+     -102.0264,
+     31.6291
+    ],
+    [
+     -102.4324,
+     31.6511
+    ],
+    [
+     -102.8385,
+     31.6718
+    ],
+    [
+     -103.2447,
+     31.6912
+    ],
+    [
+     -103.6512,
+     31.7093
+    ],
+    [
+     -104.0578,
+     31.7262
+    ],
+    [
+     -104.4645,
+     31.7417
+    ],
+    [
+     -104.8714,
+     31.756
+    ],
+    [
+     -105.2784,
+     31.7689
+    ],
+    [
+     -105.6855,
+     31.7806
+    ],
+    [
+     -106.0927,
+     31.7909
+    ],
+    [
+     -106.5,
+     31.8
+    ],
+    [
+     -106.8913,
+     31.9258
+    ],
+    [
+     -107.2836,
+     32.0503
+    ],
+    [
+     -107.6771,
+     32.1737
+    ],
+    [
+     -108.0715,
+     32.2958
+    ],
+    [
+     -108.4671,
+     32.4167
+    ],
+    [
+     -108.8637,
+     32.5364
+    ],
+    [
+     -109.2613,
+     32.6548
+    ],
+    [
+     -109.66,
+     32.772
+    ],
+    [
+     -110.0598,
+     32.8878
+    ],
+    [
+     -110.4605,
+     33.0025
+    ],
+    [
+     -110.8624,
+     33.1158
+    ],
+    [
+     -111.2652,
+     33.2278
+    ],
+    [
+     -111.6691,
+     33.3386
+    ],
+    [
+     -112.074,
+     33.448
+    ],
+    [
+     -112.4824,
+     33.4978
+    ],
+    [
+     -112.8914,
+     33.5462
+    ],
+    [
+     -113.3007,
+     33.5933
+    ],
+    [
+     -113.7105,
+     33.639
+    ],
+    [
+     -114.1207,
+     33.6834
+    ],
+    [
+     -114.5314,
+     33.7264
+    ],
+    [
+     -114.9424,
+     33.7681
+    ],
+    [
+     -115.3539,
+     33.8084
+    ],
+    [
+     -115.7657,
+     33.8473
+    ],
+    [
+     -116.1779,
+     33.8849
+    ],
+    [
+     -116.5905,
+     33.9211
+    ],
+    [
+     -117.0034,
+     33.9559
+    ],
+    [
+     -117.4166,
+     33.9893
+    ],
+    [
+     -117.8301,
+     34.0213
+    ],
+    [
+     -118.244,
+     34.052
+    ],
+    [
+     -118.5202,
+     34.2977
+    ],
+    [
+     -118.798,
+     34.5429
+    ],
+    [
+     -119.0774,
+     34.7874
+    ],
+    [
+     -119.3586,
+     35.0312
+    ],
+    [
+     -119.6413,
+     35.2744
+    ],
+    [
+     -119.9258,
+     35.517
+    ],
+    [
+     -120.212,
+     35.7588
+    ],
+    [
+     -120.5,
+     36.0
+    ],
+    [
+     -120.7479,
+     36.2593
+    ],
+    [
+     -120.9975,
+     36.5181
+    ],
+    [
+     -121.2488,
+     36.7764
+    ],
+    [
+     -121.5017,
+     37.0341
+    ],
+    [
+     -121.7564,
+     37.2913
+    ],
+    [
+     -122.0128,
+     37.5479
+    ],
+    [
+     -122.271,
+     37.804
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rmiss2",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Mississippi to Chicago, 1950s",
+   "line": [
+    [
+     -90.183,
+     32.3
+    ],
+    [
+     -90.1671,
+     32.6558
+    ],
+    [
+     -90.1511,
+     33.0115
+    ],
+    [
+     -90.1349,
+     33.3673
+    ],
+    [
+     -90.1186,
+     33.723
+    ],
+    [
+     -90.1022,
+     34.0788
+    ],
+    [
+     -90.0856,
+     34.4345
+    ],
+    [
+     -90.0689,
+     34.7903
+    ],
+    [
+     -90.052,
+     35.146
+    ],
+    [
+     -90.0661,
+     35.494
+    ],
+    [
+     -90.0804,
+     35.842
+    ],
+    [
+     -90.0947,
+     36.19
+    ],
+    [
+     -90.1092,
+     36.538
+    ],
+    [
+     -90.1238,
+     36.886
+    ],
+    [
+     -90.1386,
+     37.234
+    ],
+    [
+     -90.1535,
+     37.582
+    ],
+    [
+     -90.1685,
+     37.93
+    ],
+    [
+     -90.1837,
+     38.278
+    ],
+    [
+     -90.199,
+     38.626
+    ],
+    [
+     -89.9752,
+     38.9243
+    ],
+    [
+     -89.7496,
+     39.2221
+    ],
+    [
+     -89.522,
+     39.5196
+    ],
+    [
+     -89.2925,
+     39.8165
+    ],
+    [
+     -89.061,
+     40.113
+    ],
+    [
+     -88.8274,
+     40.4091
+    ],
+    [
+     -88.5918,
+     40.7046
+    ],
+    [
+     -88.3541,
+     40.9997
+    ],
+    [
+     -88.1142,
+     41.2943
+    ],
+    [
+     -87.8722,
+     41.5884
+    ],
+    [
+     -87.628,
+     41.882
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rla",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Louisiana to Los Angeles",
+   "line": [
+    [
+     -90.063,
+     29.957
+    ],
+    [
+     -90.4717,
+     29.9493
+    ],
+    [
+     -90.8804,
+     29.9404
+    ],
+    [
+     -91.2889,
+     29.9302
+    ],
+    [
+     -91.6974,
+     29.9187
+    ],
+    [
+     -92.1058,
+     29.906
+    ],
+    [
+     -92.514,
+     29.892
+    ],
+    [
+     -92.9222,
+     29.8768
+    ],
+    [
+     -93.3302,
+     29.8603
+    ],
+    [
+     -93.7381,
+     29.8425
+    ],
+    [
+     -94.1458,
+     29.8235
+    ],
+    [
+     -94.5534,
+     29.8033
+    ],
+    [
+     -94.9608,
+     29.7818
+    ],
+    [
+     -95.368,
+     29.759
+    ],
+    [
+     -95.7514,
+     29.8731
+    ],
+    [
+     -96.1358,
+     29.986
+    ],
+    [
+     -96.5209,
+     30.0978
+    ],
+    [
+     -96.907,
+     30.2085
+    ],
+    [
+     -97.2939,
+     30.3181
+    ],
+    [
+     -97.6817,
+     30.4265
+    ],
+    [
+     -98.0704,
+     30.5338
+    ],
+    [
+     -98.4598,
+     30.6399
+    ],
+    [
+     -98.8502,
+     30.7448
+    ],
+    [
+     -99.2414,
+     30.8486
+    ],
+    [
+     -99.6334,
+     30.9512
+    ],
+    [
+     -100.0263,
+     31.0526
+    ],
+    [
+     -100.42,
+     31.1529
+    ],
+    [
+     -100.8145,
+     31.2519
+    ],
+    [
+     -101.2099,
+     31.3497
+    ],
+    [
+     -101.6061,
+     31.4463
+    ],
+    [
+     -102.0031,
+     31.5417
+    ],
+    [
+     -102.4009,
+     31.6358
+    ],
+    [
+     -102.7995,
+     31.7287
+    ],
+    [
+     -103.1989,
+     31.8204
+    ],
+    [
+     -103.599,
+     31.9108
+    ],
+    [
+     -104.0,
+     32.0
+    ],
+    [
+     -104.3972,
+     32.0845
+    ],
+    [
+     -104.7952,
+     32.1678
+    ],
+    [
+     -105.1938,
+     32.2499
+    ],
+    [
+     -105.5932,
+     32.3307
+    ],
+    [
+     -105.9933,
+     32.4102
+    ],
+    [
+     -106.3941,
+     32.4885
+    ],
+    [
+     -106.7956,
+     32.5655
+    ],
+    [
+     -107.1978,
+     32.6412
+    ],
+    [
+     -107.6006,
+     32.7156
+    ],
+    [
+     -108.0042,
+     32.7888
+    ],
+    [
+     -108.4083,
+     32.8606
+    ],
+    [
+     -108.8132,
+     32.9312
+    ],
+    [
+     -109.2186,
+     33.0004
+    ],
+    [
+     -109.6247,
+     33.0683
+    ],
+    [
+     -110.0314,
+     33.1349
+    ],
+    [
+     -110.4388,
+     33.2002
+    ],
+    [
+     -110.8467,
+     33.2642
+    ],
+    [
+     -111.2552,
+     33.3268
+    ],
+    [
+     -111.6643,
+     33.3881
+    ],
+    [
+     -112.074,
+     33.448
+    ],
+    [
+     -112.4824,
+     33.4978
+    ],
+    [
+     -112.8914,
+     33.5462
+    ],
+    [
+     -113.3007,
+     33.5933
+    ],
+    [
+     -113.7105,
+     33.639
+    ],
+    [
+     -114.1207,
+     33.6834
+    ],
+    [
+     -114.5314,
+     33.7264
+    ],
+    [
+     -114.9424,
+     33.7681
+    ],
+    [
+     -115.3539,
+     33.8084
+    ],
+    [
+     -115.7657,
+     33.8473
+    ],
+    [
+     -116.1779,
+     33.8849
+    ],
+    [
+     -116.5905,
+     33.9211
+    ],
+    [
+     -117.0034,
+     33.9559
+    ],
+    [
+     -117.4166,
+     33.9893
+    ],
+    [
+     -117.8301,
+     34.0213
+    ],
+    [
+     -118.244,
+     34.052
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "delta",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Mississippi Delta and neighbouring origin areas",
+   "area": [
+    [
+     -89.9228,
+     31.8076
+    ],
+    [
+     -90.2715,
+     31.7657
+    ],
+    [
+     -90.677,
+     31.9592
+    ],
+    [
+     -91.2409,
+     33.332
+    ],
+    [
+     -90.6446,
+     35.3847
+    ],
+    [
+     -90.4793,
+     35.5579
+    ],
+    [
+     -90.1089,
+     35.6836
+    ],
+    [
+     -89.7174,
+     35.6115
+    ],
+    [
+     -86.4563,
+     33.9775
+    ],
+    [
+     -86.2077,
+     33.7361
+    ],
+    [
+     -86.1548,
+     33.5271
+    ],
+    [
+     -86.2636,
+     33.2228
+    ],
+    [
+     -86.5573,
+     33.0218
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "m"
+  },
+  {
+   "id": "firstwave",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "First-wave northern cities",
+   "area": [
+    [
+     -90.0875,
+     38.186
+    ],
+    [
+     -90.4101,
+     38.2085
+    ],
+    [
+     -90.666,
+     38.3642
+    ],
+    [
+     -90.7736,
+     38.6037
+    ],
+    [
+     -90.743,
+     38.7727
+    ],
+    [
+     -88.1433,
+     42.1176
+    ],
+    [
+     -87.9647,
+     42.2555
+    ],
+    [
+     -87.7241,
+     42.3255
+    ],
+    [
+     -82.9368,
+     42.7741
+    ],
+    [
+     -73.8374,
+     41.1435
+    ],
+    [
+     -73.5495,
+     41.0005
+    ],
+    [
+     -73.416,
+     40.7614
+    ],
+    [
+     -73.4368,
+     40.5877
+    ],
+    [
+     -73.6236,
+     40.3704
+    ],
+    [
+     -74.7797,
+     39.6142
+    ],
+    [
+     -75.0474,
+     39.5129
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "m"
+  },
+  {
+   "id": "westwave",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "California destinations",
+   "area": [
+    [
+     -117.8679,
+     34.3104
+    ],
+    [
+     -117.7577,
+     34.0166
+    ],
+    [
+     -117.9283,
+     33.7436
+    ],
+    [
+     -118.2799,
+     33.6485
+    ],
+    [
+     -118.611,
+     33.7859
+    ],
+    [
+     -122.789,
+     37.496
+    ],
+    [
+     -122.931,
+     37.7737
+    ],
+    [
+     -122.7922,
+     38.0526
+    ],
+    [
+     -122.6352,
+     38.142
+    ],
+    [
+     -122.2849,
+     38.2085
+    ],
+    [
+     -122.0688,
+     38.176
+    ],
+    [
+     -121.8902,
+     38.0752
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "m"
+  }
+ ],
+ "steps": [
+  {
+   "id": "roots",
+   "title": "Leaving the cotton South",
+   "time": "1916",
+   "narrative": "By 1910 more than nine in ten Black Americans still lived in the South, and in Mississippi they were the majority. The reasons for leaving ran together: Jim Crow segregation, convict leasing, lynching, exclusion from politics, the sharecropping system and cotton lost to boll weevil and flood. The pull came from the North, where war in Europe cut immigration from 1.2 million in 1914 to 300,000 the next year, and steel mills, railroads, packing plants and car factories were short of hands.",
+   "positions": {
+    "gdelta": {
+     "at": [
+      -90.6,
+      33.4
+     ]
+    }
+   },
+   "date": {
+    "year": 1916,
+    "month": 1,
+    "end": {
+     "year": 1916,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -88.0,
+     36.5
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Mississippi",
+     "wikidata": "Q1494",
+     "role": "largest Black-majority origin state",
+     "show": true
+    },
+    {
+     "name": "Alabama",
+     "wikidata": "Q173",
+     "role": "origin state",
+     "show": true
+    },
+    {
+     "name": "Louisiana (U.S. state)",
+     "wikidata": "Q1588",
+     "role": "origin state",
+     "show": true
+    }
+   ],
+   "features": {
+    "delta": {
+     "active": true,
+     "area": [
+      [
+       -89.9228,
+       31.8076
+      ],
+      [
+       -90.2715,
+       31.7657
+      ],
+      [
+       -90.677,
+       31.9592
+      ],
+      [
+       -91.2409,
+       33.332
+      ],
+      [
+       -90.6446,
+       35.3847
+      ],
+      [
+       -90.4793,
+       35.5579
+      ],
+      [
+       -90.1089,
+       35.6836
+      ],
+      [
+       -89.7174,
+       35.6115
+      ],
+      [
+       -86.4563,
+       33.9775
+      ],
+      [
+       -86.2077,
+       33.7361
+      ],
+      [
+       -86.1548,
+       33.5271
+      ],
+      [
+       -86.2636,
+       33.2228
+      ],
+      [
+       -86.5573,
+       33.0218
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "drive",
+   "title": "The Defender calls the Great Northern Drive",
+   "time": "May 1917",
+   "narrative": "The Chicago Defender, a Black newspaper, urged Southerners north, calling the North a promised land and printing job listings and train timetables, plus the names of churches that would help with housing. It named 15 May 1917 the Great Northern Drive, hoping for at least 110,000 arrivals in Chicago alone. Mississippians went there above all: in the first wave almost half of those leaving that state ended up in the city.",
+   "positions": {
+    "gdelta": {
+     "at": [
+      -87.628,
+      41.882
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gdelta",
+     "type": "migrate",
+     "path": [
+      [
+       -90.6,
+       33.4
+      ],
+      [
+       -90.183,
+       32.3
+      ],
+      [
+       -90.052,
+       35.146
+      ],
+      [
+       -89.2,
+       37.0
+      ],
+      [
+       -88.3,
+       39.0
+      ],
+      [
+       -87.628,
+       41.882
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1917,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     -88.5,
+     37.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Mississippi",
+     "wikidata": "Q1494",
+     "role": "origin of the Chicago stream",
+     "show": true
+    },
+    {
+     "name": "Chicago",
+     "wikidata": "Q1297",
+     "role": "destination"
+    }
+   ],
+   "features": {
+    "rchi": {
+     "active": true,
+     "line": [
+      [
+       -90.6,
+       33.4
+      ],
+      [
+       -90.4948,
+       33.1251
+      ],
+      [
+       -90.3902,
+       32.8502
+      ],
+      [
+       -90.2863,
+       32.5751
+      ],
+      [
+       -90.183,
+       32.3
+      ],
+      [
+       -90.1671,
+       32.6558
+      ],
+      [
+       -90.1511,
+       33.0115
+      ],
+      [
+       -90.1349,
+       33.3673
+      ],
+      [
+       -90.1186,
+       33.723
+      ],
+      [
+       -90.1022,
+       34.0788
+      ],
+      [
+       -90.0856,
+       34.4345
+      ],
+      [
+       -90.0689,
+       34.7903
+      ],
+      [
+       -90.052,
+       35.146
+      ],
+      [
+       -89.9128,
+       35.4554
+      ],
+      [
+       -89.7724,
+       35.7647
+      ],
+      [
+       -89.631,
+       36.0738
+      ],
+      [
+       -89.4885,
+       36.3827
+      ],
+      [
+       -89.3448,
+       36.6914
+      ],
+      [
+       -89.2,
+       37.0
+      ],
+      [
+       -89.0534,
+       37.3338
+      ],
+      [
+       -88.9054,
+       37.6674
+      ],
+      [
+       -88.7561,
+       38.0009
+      ],
+      [
+       -88.6055,
+       38.3341
+      ],
+      [
+       -88.4535,
+       38.6671
+      ],
+      [
+       -88.3,
+       39.0
+      ],
+      [
+       -88.2281,
+       39.3204
+      ],
+      [
+       -88.1556,
+       39.6408
+      ],
+      [
+       -88.0823,
+       39.9611
+      ],
+      [
+       -88.0084,
+       40.2814
+      ],
+      [
+       -87.9338,
+       40.6016
+      ],
+      [
+       -87.8585,
+       40.9218
+      ],
+      [
+       -87.7824,
+       41.2419
+      ],
+      [
+       -87.7056,
+       41.562
+      ],
+      [
+       -87.628,
+       41.882
+      ]
+     ]
+    },
+    "chicago": {
+     "active": true
+    },
+    "delta": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "eaststl",
+   "title": "Riot in East St. Louis",
+   "time": "July 1917",
+   "narrative": "Northern jobs did not mean welcome. White workers resented Black newcomers in the factories, and the American Federation of Labor pushed for separation at work. In 1917 the East St. Louis riot, one of the bloodiest workplace riots of the era, killed somewhere between 40 and 200 Black residents and drove more than 6,000 from their homes. The NAACP answered with a Silent March in Harlem of over 10,000 men and women.",
+   "notes": [
+    {
+     "at": [
+      -90.199,
+      38.626
+     ],
+     "text": "East St. Louis riot: 40 to 200 killed",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1917,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     -82.0,
+     39.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "St. Louis",
+     "wikidata": "Q38022",
+     "role": "riot in neighbouring East St. Louis"
+    },
+    {
+     "name": "Harlem",
+     "wikidata": "Q189074",
+     "role": "Silent March"
+    }
+   ],
+   "features": {
+    "stl": {
+     "active": true,
+     "state": "contested"
+    },
+    "harlem": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "east",
+   "title": "The Atlantic stream to Philadelphia and New York",
+   "time": "1917 – 1920s",
+   "narrative": "A second current ran along the East Coast. Migrants from Virginia tended to settle in Philadelphia, which with New York, Chicago, Detroit, Cleveland and Baltimore saw the largest early gains. Tens of thousands were recruited directly for industrial work, such as the Pennsylvania Railroad's expansion. Between 1910 and 1930 the Black population of the Northern states grew by about 40 percent through migration, and new neighbourhoods filled in the older cities.",
+   "positions": {
+    "geast": {
+     "at": [
+      -75.164,
+      39.953
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "geast",
+     "type": "migrate",
+     "path": [
+      [
+       -78.0,
+       37.2
+      ],
+      [
+       -77.037,
+       38.895
+      ],
+      [
+       -76.611,
+       39.291
+      ],
+      [
+       -75.164,
+       39.953
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1917,
+    "month": 8,
+    "end": {
+     "year": 1929,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -77.5,
+     39.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Philadelphia",
+     "wikidata": "Q1345",
+     "role": "Virginia migrants' destination"
+    },
+    {
+     "name": "New York",
+     "wikidata": "Q60",
+     "role": "destination"
+    },
+    {
+     "name": "South Carolina",
+     "wikidata": "Q1456",
+     "role": "origin state",
+     "show": true
+    }
+   ],
+   "features": {
+    "reast": {
+     "active": true,
+     "line": [
+      [
+       -78.0,
+       37.2
+      ],
+      [
+       -77.8426,
+       37.483
+      ],
+      [
+       -77.6839,
+       37.7659
+      ],
+      [
+       -77.5241,
+       38.0485
+      ],
+      [
+       -77.363,
+       38.3309
+      ],
+      [
+       -77.2006,
+       38.6131
+      ],
+      [
+       -77.037,
+       38.895
+      ],
+      [
+       -76.8246,
+       39.0932
+      ],
+      [
+       -76.611,
+       39.291
+      ],
+      [
+       -76.2518,
+       39.4582
+      ],
+      [
+       -75.891,
+       39.6242
+      ],
+      [
+       -75.5283,
+       39.7892
+      ],
+      [
+       -75.164,
+       39.953
+      ],
+      [
+       -74.8769,
+       40.1441
+      ],
+      [
+       -74.5883,
+       40.3344
+      ],
+      [
+       -74.298,
+       40.5241
+      ],
+      [
+       -74.006,
+       40.713
+      ]
+     ]
+    },
+    "phila": {
+     "active": true
+    },
+    "nyc": {
+     "active": true
+    },
+    "baltimore": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "redsummer",
+   "title": "The Red Summer of 1919",
+   "time": "Summer – autumn 1919",
+   "narrative": "As soldiers came home in 1918 many found Black workers in their old jobs, often at lower pay. Through the late summer and autumn of 1919 violence between Black and white Americans swept Washington, Chicago, Omaha, Knoxville and Elaine, Arkansas. Chicago was the worst: 38 people died, 500 were injured and over a thousand lost their homes. The Red Summer showed how tense race relations were in the cities that Black Southerners had chosen.",
+   "notes": [
+    {
+     "at": [
+      -87.628,
+      41.882
+     ],
+     "text": "Chicago: 38 dead, 500 injured",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1919,
+    "month": 7,
+    "end": {
+     "year": 1919,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -86.0,
+     40.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Chicago",
+     "wikidata": "Q1297",
+     "role": "deadliest riot"
+    },
+    {
+     "name": "Washington, D.C.",
+     "wikidata": "Q61",
+     "role": "riot"
+    },
+    {
+     "name": "Memphis",
+     "wikidata": "Q16563",
+     "role": "nearest city to Elaine, Arkansas"
+    }
+   ],
+   "features": {
+    "chicago": {
+     "active": true,
+     "state": "contested"
+    },
+    "dc": {
+     "active": true,
+     "state": "contested"
+    },
+    "omaha": {
+     "active": true,
+     "state": "contested"
+    },
+    "memphis": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "twenties",
+   "title": "A Black North takes shape",
+   "time": "1920s – 1930",
+   "narrative": "The pace of leaving, which began with 204,000 in the first decade of the century, quickened with the First World War and carried through the 1920s. By 1930 there were 1.3 million former Southerners living in other regions. Eight cities took two thirds of the first wave: New York and Chicago first, then Philadelphia, St. Louis, Detroit, Kansas City, Pittsburgh and Indianapolis. The Harlem Renaissance of the 1920s is described as the cultural result.",
+   "positions": {
+    "gala": {
+     "at": [
+      -83.048,
+      42.332
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gala",
+     "type": "migrate",
+     "path": [
+      [
+       -86.802,
+       33.521
+      ],
+      [
+       -85.759,
+       38.253
+      ],
+      [
+       -84.512,
+       39.103
+      ],
+      [
+       -83.8,
+       41.2
+      ],
+      [
+       -83.048,
+       42.332
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1920,
+    "month": 1,
+    "end": {
+     "year": 1930,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -84.0,
+     40.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Detroit",
+     "wikidata": "Q12439",
+     "role": "first-wave destination"
+    },
+    {
+     "name": "Cleveland",
+     "wikidata": "Q37320",
+     "role": "first-wave destination"
+    },
+    {
+     "name": "Harlem",
+     "wikidata": "Q189074",
+     "role": "cultural centre"
+    }
+   ],
+   "features": {
+    "firstwave": {
+     "active": true,
+     "area": [
+      [
+       -90.0875,
+       38.186
+      ],
+      [
+       -90.4101,
+       38.2085
+      ],
+      [
+       -90.666,
+       38.3642
+      ],
+      [
+       -90.7736,
+       38.6037
+      ],
+      [
+       -90.743,
+       38.7727
+      ],
+      [
+       -88.1433,
+       42.1176
+      ],
+      [
+       -87.9647,
+       42.2555
+      ],
+      [
+       -87.7241,
+       42.3255
+      ],
+      [
+       -82.9368,
+       42.7741
+      ],
+      [
+       -73.8374,
+       41.1435
+      ],
+      [
+       -73.5495,
+       41.0005
+      ],
+      [
+       -73.416,
+       40.7614
+      ],
+      [
+       -73.4368,
+       40.5877
+      ],
+      [
+       -73.6236,
+       40.3704
+      ],
+      [
+       -74.7797,
+       39.6142
+      ],
+      [
+       -75.0474,
+       39.5129
+      ]
+     ]
+    },
+    "detroit": {
+     "active": true
+    },
+    "cleveland": {
+     "active": true
+    },
+    "pitt": {
+     "active": true
+    },
+    "stl": {
+     "active": true
+    },
+    "kc": {
+     "active": true
+    },
+    "indy": {
+     "active": true
+    },
+    "harlem": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "depression",
+   "title": "The Depression stops the trains",
+   "time": "1930s",
+   "narrative": "The Great Depression wiped out jobs in the northern industrial belt, hitting Black workers hardest, and migration fell sharply for a time. At the same time the mechanisation of farming was beginning to end the sharecropping that had held landless Black farmers on the land since the Civil War, which stored up pressure for the next wave. Those who still left in these years went mostly to the same cities, so the lines of the first wave stay on the map.",
+   "positions": {
+    "gala": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1931,
+    "month": 1,
+    "end": {
+     "year": 1939,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -86.0,
+     38.5
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Great Depression",
+     "wikidata": "Q8698",
+     "role": "halts the northward flow"
+    }
+   ],
+   "features": {
+    "firstwave": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "west",
+   "title": "War industry pulls Black Southerners west",
+   "time": "1941 – 1945",
+   "narrative": "With the defence build-up for World War II, migration revived, and the West joined the destinations. The closest big cities drew the most people, so Texas and Louisiana sent a disproportionate share to Los Angeles and San Francisco, with Oakland, Phoenix, Denver, Seattle and Portland also gaining. War work also drew Black migrants to Southern industrial cities such as Louisville.",
+   "positions": {
+    "gwest": {
+     "at": [
+      -122.271,
+      37.804
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gwest",
+     "type": "migrate",
+     "path": [
+      [
+       -95.368,
+       29.759
+      ],
+      [
+       -100.0,
+       31.5
+      ],
+      [
+       -106.5,
+       31.8
+      ],
+      [
+       -112.074,
+       33.448
+      ],
+      [
+       -118.244,
+       34.052
+      ],
+      [
+       -120.5,
+       36.0
+      ],
+      [
+       -122.271,
+       37.804
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 1,
+    "end": {
+     "year": 1945,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -106.0,
+     35.5
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Texas",
+     "wikidata": "Q1439",
+     "role": "origin state",
+     "show": true
+    },
+    {
+     "name": "Louisiana (U.S. state)",
+     "wikidata": "Q1588",
+     "role": "origin state",
+     "show": true
+    },
+    {
+     "name": "California",
+     "wikidata": "Q99",
+     "role": "destination state",
+     "show": true
+    },
+    {
+     "name": "Los Angeles",
+     "wikidata": "Q65",
+     "role": "destination"
+    },
+    {
+     "name": "San Francisco",
+     "wikidata": "Q62",
+     "role": "destination"
+    }
+   ],
+   "features": {
+    "rwest": {
+     "active": true,
+     "line": [
+      [
+       -95.368,
+       29.759
+      ],
+      [
+       -95.7184,
+       29.8987
+      ],
+      [
+       -96.0698,
+       30.0374
+      ],
+      [
+       -96.4221,
+       30.1752
+      ],
+      [
+       -96.7755,
+       30.3121
+      ],
+      [
+       -97.1298,
+       30.448
+      ],
+      [
+       -97.4851,
+       30.5829
+      ],
+      [
+       -97.8414,
+       30.7169
+      ],
+      [
+       -98.1987,
+       30.8499
+      ],
+      [
+       -98.557,
+       30.9819
+      ],
+      [
+       -98.9163,
+       31.1129
+      ],
+      [
+       -99.2765,
+       31.243
+      ],
+      [
+       -99.6378,
+       31.372
+      ],
+      [
+       -100.0,
+       31.5
+      ],
+      [
+       -100.4048,
+       31.5284
+      ],
+      [
+       -100.8099,
+       31.5555
+      ],
+      [
+       -101.2152,
+       31.5813
+      ],
+      [
+       -101.6207,
+       31.6059
+      ],
+      [
+       -102.0264,
+       31.6291
+      ],
+      [
+       -102.4324,
+       31.6511
+      ],
+      [
+       -102.8385,
+       31.6718
+      ],
+      [
+       -103.2447,
+       31.6912
+      ],
+      [
+       -103.6512,
+       31.7093
+      ],
+      [
+       -104.0578,
+       31.7262
+      ],
+      [
+       -104.4645,
+       31.7417
+      ],
+      [
+       -104.8714,
+       31.756
+      ],
+      [
+       -105.2784,
+       31.7689
+      ],
+      [
+       -105.6855,
+       31.7806
+      ],
+      [
+       -106.0927,
+       31.7909
+      ],
+      [
+       -106.5,
+       31.8
+      ],
+      [
+       -106.8913,
+       31.9258
+      ],
+      [
+       -107.2836,
+       32.0503
+      ],
+      [
+       -107.6771,
+       32.1737
+      ],
+      [
+       -108.0715,
+       32.2958
+      ],
+      [
+       -108.4671,
+       32.4167
+      ],
+      [
+       -108.8637,
+       32.5364
+      ],
+      [
+       -109.2613,
+       32.6548
+      ],
+      [
+       -109.66,
+       32.772
+      ],
+      [
+       -110.0598,
+       32.8878
+      ],
+      [
+       -110.4605,
+       33.0025
+      ],
+      [
+       -110.8624,
+       33.1158
+      ],
+      [
+       -111.2652,
+       33.2278
+      ],
+      [
+       -111.6691,
+       33.3386
+      ],
+      [
+       -112.074,
+       33.448
+      ],
+      [
+       -112.4824,
+       33.4978
+      ],
+      [
+       -112.8914,
+       33.5462
+      ],
+      [
+       -113.3007,
+       33.5933
+      ],
+      [
+       -113.7105,
+       33.639
+      ],
+      [
+       -114.1207,
+       33.6834
+      ],
+      [
+       -114.5314,
+       33.7264
+      ],
+      [
+       -114.9424,
+       33.7681
+      ],
+      [
+       -115.3539,
+       33.8084
+      ],
+      [
+       -115.7657,
+       33.8473
+      ],
+      [
+       -116.1779,
+       33.8849
+      ],
+      [
+       -116.5905,
+       33.9211
+      ],
+      [
+       -117.0034,
+       33.9559
+      ],
+      [
+       -117.4166,
+       33.9893
+      ],
+      [
+       -117.8301,
+       34.0213
+      ],
+      [
+       -118.244,
+       34.052
+      ],
+      [
+       -118.5202,
+       34.2977
+      ],
+      [
+       -118.798,
+       34.5429
+      ],
+      [
+       -119.0774,
+       34.7874
+      ],
+      [
+       -119.3586,
+       35.0312
+      ],
+      [
+       -119.6413,
+       35.2744
+      ],
+      [
+       -119.9258,
+       35.517
+      ],
+      [
+       -120.212,
+       35.7588
+      ],
+      [
+       -120.5,
+       36.0
+      ],
+      [
+       -120.7479,
+       36.2593
+      ],
+      [
+       -120.9975,
+       36.5181
+      ],
+      [
+       -121.2488,
+       36.7764
+      ],
+      [
+       -121.5017,
+       37.0341
+      ],
+      [
+       -121.7564,
+       37.2913
+      ],
+      [
+       -122.0128,
+       37.5479
+      ],
+      [
+       -122.271,
+       37.804
+      ]
+     ]
+    },
+    "westwave": {
+     "active": true,
+     "area": [
+      [
+       -117.8679,
+       34.3104
+      ],
+      [
+       -117.7577,
+       34.0166
+      ],
+      [
+       -117.9283,
+       33.7436
+      ],
+      [
+       -118.2799,
+       33.6485
+      ],
+      [
+       -118.611,
+       33.7859
+      ],
+      [
+       -122.789,
+       37.496
+      ],
+      [
+       -122.931,
+       37.7737
+      ],
+      [
+       -122.7922,
+       38.0526
+      ],
+      [
+       -122.6352,
+       38.142
+      ],
+      [
+       -122.2849,
+       38.2085
+      ],
+      [
+       -122.0688,
+       38.176
+      ],
+      [
+       -121.8902,
+       38.0752
+      ]
+     ]
+    },
+    "la": {
+     "active": true
+    },
+    "sf": {
+     "active": true
+    },
+    "oakland": {
+     "active": true
+    },
+    "houston": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "forties",
+   "title": "1.4 million in the 1940s",
+   "time": "1946 – 1949",
+   "narrative": "Postwar prosperity kept the flow going: about 1.4 million Black Southerners moved north or west in the 1940s. Chain migration steered them, with each newcomer following relatives and neighbours along established paths. The new arrivals crowded into urban districts because exclusionary housing policy kept Black families out of the growing suburbs: in the New York and northern New Jersey suburbs, fewer than 100 of 67,000 GI Bill mortgages went to non-whites.",
+   "positions": {
+    "gwest": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "gala",
+     "type": "migrate",
+     "path": [
+      [
+       -86.802,
+       33.521
+      ],
+      [
+       -85.759,
+       38.253
+      ],
+      [
+       -84.512,
+       39.103
+      ],
+      [
+       -83.8,
+       41.2
+      ],
+      [
+       -83.048,
+       42.332
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1946,
+    "month": 1,
+    "end": {
+     "year": 1949,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -86.0,
+     39.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Alabama",
+     "wikidata": "Q173",
+     "role": "origin state",
+     "show": true
+    },
+    {
+     "name": "Detroit",
+     "wikidata": "Q12439",
+     "role": "destination"
+    }
+   ],
+   "features": {
+    "rala": {
+     "active": true,
+     "line": [
+      [
+       -86.802,
+       33.521
+      ],
+      [
+       -86.7315,
+       33.8593
+      ],
+      [
+       -86.6604,
+       34.1975
+      ],
+      [
+       -86.5887,
+       34.5357
+      ],
+      [
+       -86.5165,
+       34.8739
+      ],
+      [
+       -86.4436,
+       35.212
+      ],
+      [
+       -86.3702,
+       35.5501
+      ],
+      [
+       -86.2961,
+       35.8881
+      ],
+      [
+       -86.2214,
+       36.2261
+      ],
+      [
+       -86.146,
+       36.564
+      ],
+      [
+       -86.07,
+       36.9019
+      ],
+      [
+       -85.9933,
+       37.2398
+      ],
+      [
+       -85.9159,
+       37.5776
+      ],
+      [
+       -85.8378,
+       37.9153
+      ],
+      [
+       -85.759,
+       38.253
+      ],
+      [
+       -85.45,
+       38.4667
+      ],
+      [
+       -85.1392,
+       38.6797
+      ],
+      [
+       -84.8265,
+       38.8917
+      ],
+      [
+       -84.512,
+       39.103
+      ],
+      [
+       -84.4129,
+       39.4028
+      ],
+      [
+       -84.313,
+       39.7026
+      ],
+      [
+       -84.2122,
+       40.0022
+      ],
+      [
+       -84.1105,
+       40.3018
+      ],
+      [
+       -84.008,
+       40.6013
+      ],
+      [
+       -83.9045,
+       40.9007
+      ],
+      [
+       -83.8,
+       41.2
+      ],
+      [
+       -83.6145,
+       41.4835
+      ],
+      [
+       -83.4273,
+       41.7666
+      ],
+      [
+       -83.2385,
+       42.0495
+      ],
+      [
+       -83.048,
+       42.332
+      ]
+     ]
+    },
+    "atlanta": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "fifties",
+   "title": "1.1 million in the 1950s",
+   "time": "1950 – 1959",
+   "narrative": "Another 1.1 million left in the 1950s. Mississippi and Chicago remained joined by the oldest pattern, and the migrant streams kept swelling the Black populations of the Great Lakes cities. Racial violence in Chicago and Detroit, the sources note, returned in the 1940s and after, as housing and job discrimination fed new conflicts in Northern cities.",
+   "positions": {
+    "gmiss2": {
+     "at": [
+      -87.628,
+      41.882
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gmiss2",
+     "type": "migrate",
+     "path": [
+      [
+       -90.183,
+       32.3
+      ],
+      [
+       -90.052,
+       35.146
+      ],
+      [
+       -90.199,
+       38.626
+      ],
+      [
+       -87.628,
+       41.882
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 1,
+    "end": {
+     "year": 1959,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -88.0,
+     38.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Mississippi",
+     "wikidata": "Q1494",
+     "role": "origin state",
+     "show": true
+    },
+    {
+     "name": "Chicago",
+     "wikidata": "Q1297",
+     "role": "destination"
+    }
+   ],
+   "features": {
+    "rmiss2": {
+     "active": true,
+     "line": [
+      [
+       -90.183,
+       32.3
+      ],
+      [
+       -90.1671,
+       32.6558
+      ],
+      [
+       -90.1511,
+       33.0115
+      ],
+      [
+       -90.1349,
+       33.3673
+      ],
+      [
+       -90.1186,
+       33.723
+      ],
+      [
+       -90.1022,
+       34.0788
+      ],
+      [
+       -90.0856,
+       34.4345
+      ],
+      [
+       -90.0689,
+       34.7903
+      ],
+      [
+       -90.052,
+       35.146
+      ],
+      [
+       -90.0661,
+       35.494
+      ],
+      [
+       -90.0804,
+       35.842
+      ],
+      [
+       -90.0947,
+       36.19
+      ],
+      [
+       -90.1092,
+       36.538
+      ],
+      [
+       -90.1238,
+       36.886
+      ],
+      [
+       -90.1386,
+       37.234
+      ],
+      [
+       -90.1535,
+       37.582
+      ],
+      [
+       -90.1685,
+       37.93
+      ],
+      [
+       -90.1837,
+       38.278
+      ],
+      [
+       -90.199,
+       38.626
+      ],
+      [
+       -89.9752,
+       38.9243
+      ],
+      [
+       -89.7496,
+       39.2221
+      ],
+      [
+       -89.522,
+       39.5196
+      ],
+      [
+       -89.2925,
+       39.8165
+      ],
+      [
+       -89.061,
+       40.113
+      ],
+      [
+       -88.8274,
+       40.4091
+      ],
+      [
+       -88.5918,
+       40.7046
+      ],
+      [
+       -88.3541,
+       40.9997
+      ],
+      [
+       -88.1142,
+       41.2943
+      ],
+      [
+       -87.8722,
+       41.5884
+      ],
+      [
+       -87.628,
+       41.882
+      ]
+     ]
+    },
+    "chicago": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sixties",
+   "title": "2.4 million in the 1960s and early 1970s",
+   "time": "1960 – 1970",
+   "narrative": "The last and largest decade-block saw about 2.4 million people leave, the 1960s and early 1970s together. The West went on gaining, with Los Angeles taking migrants from Louisiana as well as Texas. By then the migration had changed where Black Americans lived: just over half remained in the South, a little under half now lived in the North and West.",
+   "positions": {
+    "gla": {
+     "at": [
+      -118.244,
+      34.052
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gla",
+     "type": "migrate",
+     "path": [
+      [
+       -90.063,
+       29.957
+      ],
+      [
+       -95.368,
+       29.759
+      ],
+      [
+       -104.0,
+       32.0
+      ],
+      [
+       -112.074,
+       33.448
+      ],
+      [
+       -118.244,
+       34.052
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1960,
+    "month": 1,
+    "end": {
+     "year": 1970,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -102.0,
+     34.5
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Louisiana (U.S. state)",
+     "wikidata": "Q1588",
+     "role": "origin state",
+     "show": true
+    },
+    {
+     "name": "Los Angeles",
+     "wikidata": "Q65",
+     "role": "destination"
+    }
+   ],
+   "features": {
+    "rla": {
+     "active": true,
+     "line": [
+      [
+       -90.063,
+       29.957
+      ],
+      [
+       -90.4717,
+       29.9493
+      ],
+      [
+       -90.8804,
+       29.9404
+      ],
+      [
+       -91.2889,
+       29.9302
+      ],
+      [
+       -91.6974,
+       29.9187
+      ],
+      [
+       -92.1058,
+       29.906
+      ],
+      [
+       -92.514,
+       29.892
+      ],
+      [
+       -92.9222,
+       29.8768
+      ],
+      [
+       -93.3302,
+       29.8603
+      ],
+      [
+       -93.7381,
+       29.8425
+      ],
+      [
+       -94.1458,
+       29.8235
+      ],
+      [
+       -94.5534,
+       29.8033
+      ],
+      [
+       -94.9608,
+       29.7818
+      ],
+      [
+       -95.368,
+       29.759
+      ],
+      [
+       -95.7514,
+       29.8731
+      ],
+      [
+       -96.1358,
+       29.986
+      ],
+      [
+       -96.5209,
+       30.0978
+      ],
+      [
+       -96.907,
+       30.2085
+      ],
+      [
+       -97.2939,
+       30.3181
+      ],
+      [
+       -97.6817,
+       30.4265
+      ],
+      [
+       -98.0704,
+       30.5338
+      ],
+      [
+       -98.4598,
+       30.6399
+      ],
+      [
+       -98.8502,
+       30.7448
+      ],
+      [
+       -99.2414,
+       30.8486
+      ],
+      [
+       -99.6334,
+       30.9512
+      ],
+      [
+       -100.0263,
+       31.0526
+      ],
+      [
+       -100.42,
+       31.1529
+      ],
+      [
+       -100.8145,
+       31.2519
+      ],
+      [
+       -101.2099,
+       31.3497
+      ],
+      [
+       -101.6061,
+       31.4463
+      ],
+      [
+       -102.0031,
+       31.5417
+      ],
+      [
+       -102.4009,
+       31.6358
+      ],
+      [
+       -102.7995,
+       31.7287
+      ],
+      [
+       -103.1989,
+       31.8204
+      ],
+      [
+       -103.599,
+       31.9108
+      ],
+      [
+       -104.0,
+       32.0
+      ],
+      [
+       -104.3972,
+       32.0845
+      ],
+      [
+       -104.7952,
+       32.1678
+      ],
+      [
+       -105.1938,
+       32.2499
+      ],
+      [
+       -105.5932,
+       32.3307
+      ],
+      [
+       -105.9933,
+       32.4102
+      ],
+      [
+       -106.3941,
+       32.4885
+      ],
+      [
+       -106.7956,
+       32.5655
+      ],
+      [
+       -107.1978,
+       32.6412
+      ],
+      [
+       -107.6006,
+       32.7156
+      ],
+      [
+       -108.0042,
+       32.7888
+      ],
+      [
+       -108.4083,
+       32.8606
+      ],
+      [
+       -108.8132,
+       32.9312
+      ],
+      [
+       -109.2186,
+       33.0004
+      ],
+      [
+       -109.6247,
+       33.0683
+      ],
+      [
+       -110.0314,
+       33.1349
+      ],
+      [
+       -110.4388,
+       33.2002
+      ],
+      [
+       -110.8467,
+       33.2642
+      ],
+      [
+       -111.2552,
+       33.3268
+      ],
+      [
+       -111.6643,
+       33.3881
+      ],
+      [
+       -112.074,
+       33.448
+      ],
+      [
+       -112.4824,
+       33.4978
+      ],
+      [
+       -112.8914,
+       33.5462
+      ],
+      [
+       -113.3007,
+       33.5933
+      ],
+      [
+       -113.7105,
+       33.639
+      ],
+      [
+       -114.1207,
+       33.6834
+      ],
+      [
+       -114.5314,
+       33.7264
+      ],
+      [
+       -114.9424,
+       33.7681
+      ],
+      [
+       -115.3539,
+       33.8084
+      ],
+      [
+       -115.7657,
+       33.8473
+      ],
+      [
+       -116.1779,
+       33.8849
+      ],
+      [
+       -116.5905,
+       33.9211
+      ],
+      [
+       -117.0034,
+       33.9559
+      ],
+      [
+       -117.4166,
+       33.9893
+      ],
+      [
+       -117.8301,
+       34.0213
+      ],
+      [
+       -118.244,
+       34.052
+      ]
+     ]
+    },
+    "la": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "The movement ends",
+   "time": "1970 and after",
+   "narrative": "By the late 1970s deindustrialisation and the Rust Belt crisis had taken the work out of the northern cities, and the Great Migration came to an end. In total some six million Black Americans had left the rural South, moving into the largest cities of the day, where they built communities of lasting cultural and political weight. Later decades brought a reverse flow back to the South, outside this story.",
+   "date": {
+    "year": 1970,
+    "month": 7,
+    "end": {
+     "year": 1970,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -95.0,
+     38.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Chicago",
+     "wikidata": "Q1297",
+     "role": "chief destination"
+    },
+    {
+     "name": "Detroit",
+     "wikidata": "Q12439",
+     "role": "destination"
+    }
+   ],
+   "features": {
+    "firstwave": {
+     "active": true
+    },
+    "westwave": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

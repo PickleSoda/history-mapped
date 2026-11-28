@@ -1,0 +1,11 @@
+---
+wikidata: Q2519192
+name: Indian removal
+---
+Indian removal was the United States policy, carried out mainly between 1830 and the early 1840s, of moving the self-governing nations of the Southeast and many northern tribes from their homelands to land west of the Mississippi River, in what is now Oklahoma. About 60,000 members of the Cherokee, Muscogee (Creek), Seminole, Chickasaw and Choctaw nations, together with thousands of enslaved Black people, were moved. The best-known episode is the Cherokee removal of 1838 and 1839, the Trail of Tears.
+
+The policy grew out of conflicts between settlers and Native nations that had run since the seventeenth century and sharpened as settlers pushed west. Andrew Jackson, president from 1829, took a hard line, and Congress passed the Indian Removal Act in May 1830 by narrow votes. The act did not order anyone to leave; it allowed the president to negotiate exchanges of eastern land for land in the west. Officials often used pressure, fraud and the support of states such as Georgia to obtain the treaties they wanted. Gold found near Dahlonega in 1829 added to the demand for Cherokee land.
+
+The Choctaw signed the Treaty of Dancing Rabbit Creek in September 1830 and went first, with parties crossing Arkansas from 1831. The Creek ceded their land in 1832 and were marched west in five detachments from 1836. The Seminole refused, and the Second Seminole War lasted from 1835 to 1842. The Chickasaw were paid in money and mostly crossed in 1837 and 1838. The Cherokee were divided over the Treaty of New Echota, signed in 1835 by a small faction and passed by Congress by a single vote. In 1838 General Winfield Scott gathered about 13,000 people into camps, and they began a march of roughly a thousand miles in the winter, with ice stopping them at the Ohio and Mississippi rivers. Around 4,000 Cherokee died, mostly of disease, hunger and cold. Smaller northern nations, among them the Potawatomi, Shawnee and Seneca, were moved in a more piecemeal way.
+
+The removals opened the Southeast to settlers and put the five nations in Indian Territory, where the Cherokee held the northeast corner. Historians now generally describe the policy as ethnic cleansing, and some call it genocide. Death tolls vary by source, and the exact routes of many parties are not documented, so maps of them are reconstructions.

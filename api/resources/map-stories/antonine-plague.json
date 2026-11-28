@@ -1,0 +1,1851 @@
+{
+ "schema": 3,
+ "slug": "antonine-plague",
+ "kind": "epidemic",
+ "entity": {
+  "name": "Antonine Plague",
+  "wikidata": "Q599141"
+ },
+ "title": "The Antonine Plague, 165-180",
+ "date_label": "165-180",
+ "year": 165,
+ "period": {
+  "start": {
+   "year": 165
+  },
+  "end": {
+   "year": 180
+  }
+ },
+ "camera": {
+  "center": [
+   22.0,
+   41.0
+  ],
+  "zoom": 3.2
+ },
+ "intro": "The Antonine Plague, also called the Plague of Galen, was the first known pandemic of the Roman Empire. It appeared in 165 at Smyrna and, by the ancient account, among the army besieging Seleucia in the winter of 165-166, then travelled west with the troops returning from the Parthian war of Lucius Verus. It reached Rome in 166, struck the army on the Danube and at Aquileia, killed Verus in 169, and by 172 had touched almost every part of the empire before fading about 180. The cause is uncertain, with smallpox the usual guess; the death toll of five to ten million, about a tenth of the empire, is an estimate.",
+ "outcome": "The epidemic faded around 180 after killing millions and weakening the army; its place in Rome's decline is still debated.",
+ "uncertainty": "The army's route home and every infected region are reconstructions from general statements in the sources, which give no town-by-town dates; the Rhine, Danube, Egypt and Spain areas are assumptions around named towns. Sources differ on the origin (Seleucia tradition versus the earlier case at Smyrna), on the disease (smallpox, measles or another) and on the death toll, from 2 to 33 per cent of the population. No genetic evidence exists. Dio's 189 outbreak at Rome may or may not be a return of the same disease.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Infected area (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Army's return (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Antonine Plague - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Antonine_Plague",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "rome",
+   "name": "Roman Empire",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Roman Empire",
+    "wikidata": "Q2277"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "army",
+   "side": "rome",
+   "kind": "army",
+   "label": "Verus's returning army"
+  },
+  {
+   "id": "danubearmy",
+   "side": "rome",
+   "kind": "army",
+   "label": "Army of the Danube"
+  }
+ ],
+ "features": [
+  {
+   "id": "seleucia",
+   "kind": "city",
+   "label": "Seleucia",
+   "at": [
+    44.52,
+    33.1
+   ],
+   "active": false,
+   "entity": {
+    "name": "Seleucia on the Tigris",
+    "wikidata": "Q1136681"
+   }
+  },
+  {
+   "id": "smyrna",
+   "kind": "port",
+   "label": "Smyrna",
+   "at": [
+    27.128,
+    38.419
+   ],
+   "active": false,
+   "entity": {
+    "name": "Smyrna",
+    "wikidata": "Q1379299"
+   }
+  },
+  {
+   "id": "rome",
+   "kind": "city",
+   "label": "Rome",
+   "at": [
+    12.483,
+    41.893
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rome",
+    "wikidata": "Q220"
+   }
+  },
+  {
+   "id": "aquileia",
+   "kind": "city",
+   "label": "Aquileia",
+   "at": [
+    13.37,
+    45.77
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aquileia"
+   }
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Return of the army, 166 (reconstructed)",
+   "line": [
+    [
+     44.52,
+     33.1
+    ],
+    [
+     44.1814,
+     33.2904
+    ],
+    [
+     43.8413,
+     33.4799
+    ],
+    [
+     43.4997,
+     33.6684
+    ],
+    [
+     43.1566,
+     33.856
+    ],
+    [
+     42.812,
+     34.0426
+    ],
+    [
+     42.4659,
+     34.2283
+    ],
+    [
+     42.1183,
+     34.413
+    ],
+    [
+     41.7691,
+     34.5967
+    ],
+    [
+     41.4184,
+     34.7794
+    ],
+    [
+     41.0662,
+     34.9611
+    ],
+    [
+     40.7124,
+     35.1418
+    ],
+    [
+     40.357,
+     35.3214
+    ],
+    [
+     40.0,
+     35.5
+    ],
+    [
+     39.5772,
+     35.5842
+    ],
+    [
+     39.1535,
+     35.6669
+    ],
+    [
+     38.729,
+     35.7482
+    ],
+    [
+     38.3035,
+     35.8279
+    ],
+    [
+     37.8773,
+     35.9062
+    ],
+    [
+     37.4502,
+     35.9829
+    ],
+    [
+     37.0223,
+     36.0581
+    ],
+    [
+     36.5935,
+     36.1318
+    ],
+    [
+     36.164,
+     36.204
+    ],
+    [
+     35.754,
+     36.3401
+    ],
+    [
+     35.3425,
+     36.4747
+    ],
+    [
+     34.9297,
+     36.608
+    ],
+    [
+     34.5154,
+     36.7398
+    ],
+    [
+     34.0997,
+     36.8702
+    ],
+    [
+     33.6825,
+     36.9991
+    ],
+    [
+     33.264,
+     37.1265
+    ],
+    [
+     32.8441,
+     37.2525
+    ],
+    [
+     32.4227,
+     37.377
+    ],
+    [
+     32.0,
+     37.5
+    ],
+    [
+     31.5651,
+     37.5681
+    ],
+    [
+     31.1295,
+     37.6347
+    ],
+    [
+     30.6931,
+     37.6996
+    ],
+    [
+     30.2559,
+     37.7629
+    ],
+    [
+     29.818,
+     37.8246
+    ],
+    [
+     29.3794,
+     37.8847
+    ],
+    [
+     28.94,
+     37.9432
+    ],
+    [
+     28.5,
+     38.0
+    ],
+    [
+     28.1585,
+     38.1062
+    ],
+    [
+     27.816,
+     38.2115
+    ],
+    [
+     27.4725,
+     38.3158
+    ],
+    [
+     27.128,
+     38.419
+    ],
+    [
+     26.7204,
+     38.3224
+    ],
+    [
+     26.314,
+     38.2245
+    ],
+    [
+     25.9086,
+     38.1251
+    ],
+    [
+     25.5044,
+     38.0243
+    ],
+    [
+     25.1012,
+     37.9222
+    ],
+    [
+     24.6992,
+     37.8187
+    ],
+    [
+     24.2983,
+     37.7138
+    ],
+    [
+     23.8986,
+     37.6076
+    ],
+    [
+     23.5,
+     37.5
+    ],
+    [
+     23.1173,
+     37.6512
+    ],
+    [
+     22.733,
+     37.8012
+    ],
+    [
+     22.3472,
+     37.95
+    ],
+    [
+     21.9598,
+     38.0974
+    ],
+    [
+     21.5708,
+     38.2436
+    ],
+    [
+     21.1803,
+     38.3886
+    ],
+    [
+     20.7882,
+     38.5322
+    ],
+    [
+     20.3946,
+     38.6745
+    ],
+    [
+     19.9994,
+     38.8154
+    ],
+    [
+     19.6026,
+     38.9551
+    ],
+    [
+     19.2043,
+     39.0934
+    ],
+    [
+     18.8044,
+     39.2303
+    ],
+    [
+     18.403,
+     39.3658
+    ],
+    [
+     18.0,
+     39.5
+    ],
+    [
+     17.6473,
+     39.6461
+    ],
+    [
+     17.2932,
+     39.7912
+    ],
+    [
+     16.9375,
+     39.9351
+    ],
+    [
+     16.5804,
+     40.078
+    ],
+    [
+     16.2218,
+     40.2198
+    ],
+    [
+     15.8616,
+     40.3605
+    ],
+    [
+     15.5,
+     40.5
+    ],
+    [
+     15.1299,
+     40.6784
+    ],
+    [
+     14.7578,
+     40.8556
+    ],
+    [
+     14.3837,
+     41.0316
+    ],
+    [
+     14.0076,
+     41.2063
+    ],
+    [
+     13.6294,
+     41.3799
+    ],
+    [
+     13.2493,
+     41.5522
+    ],
+    [
+     12.8672,
+     41.7232
+    ],
+    [
+     12.483,
+     41.893
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "reast",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Mesopotamia and Syria",
+   "area": [
+    [
+     44.9209,
+     33.6565
+    ],
+    [
+     45.3001,
+     33.2838
+    ],
+    [
+     45.2446,
+     32.7973
+    ],
+    [
+     44.7933,
+     32.4899
+    ],
+    [
+     44.1854,
+     32.537
+    ],
+    [
+     35.8755,
+     35.6203
+    ],
+    [
+     35.4491,
+     35.955
+    ],
+    [
+     35.4376,
+     36.4358
+    ],
+    [
+     35.8537,
+     36.7816
+    ],
+    [
+     36.4546,
+     36.7877
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rome"
+  },
+  {
+   "id": "ranat",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Aegean Anatolia",
+   "area": [
+    [
+     27.8498,
+     37.9795
+    ],
+    [
+     27.7927,
+     37.7517
+    ],
+    [
+     27.4964,
+     37.5549
+    ],
+    [
+     27.2036,
+     37.5497
+    ],
+    [
+     26.8965,
+     37.7359
+    ],
+    [
+     26.6123,
+     38.4425
+    ],
+    [
+     26.6791,
+     39.234
+    ],
+    [
+     26.925,
+     39.4826
+    ],
+    [
+     27.3277,
+     39.5201
+    ],
+    [
+     27.6433,
+     39.3239
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rome"
+  },
+  {
+   "id": "ritaly",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Italy",
+   "area": [
+    [
+     12.6064,
+     45.8582
+    ],
+    [
+     12.9194,
+     46.2094
+    ],
+    [
+     13.3487,
+     46.3094
+    ],
+    [
+     13.9055,
+     46.1606
+    ],
+    [
+     14.1433,
+     45.7822
+    ],
+    [
+     13.1977,
+     41.8057
+    ],
+    [
+     13.0115,
+     41.525
+    ],
+    [
+     12.5103,
+     41.3538
+    ],
+    [
+     11.9935,
+     41.4961
+    ],
+    [
+     11.759,
+     41.8701
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rome"
+  },
+  {
+   "id": "rdanube",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Danube frontier",
+   "area": [
+    [
+     16.3034,
+     48.5048
+    ],
+    [
+     16.8864,
+     48.6523
+    ],
+    [
+     17.3347,
+     48.5512
+    ],
+    [
+     17.6595,
+     48.1991
+    ],
+    [
+     17.5147,
+     47.7977
+    ],
+    [
+     13.8048,
+     45.3246
+    ],
+    [
+     13.3802,
+     45.2305
+    ],
+    [
+     12.9523,
+     45.3166
+    ],
+    [
+     12.615,
+     45.655
+    ],
+    [
+     12.7177,
+     46.0617
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rome"
+  },
+  {
+   "id": "rrhine",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Gaul and the Rhine",
+   "area": [
+    [
+     5.5158,
+     45.5086
+    ],
+    [
+     5.0701,
+     45.245
+    ],
+    [
+     4.6296,
+     45.2374
+    ],
+    [
+     4.1664,
+     45.4853
+    ],
+    [
+     4.0818,
+     45.8904
+    ],
+    [
+     6.1347,
+     51.0845
+    ],
+    [
+     6.5319,
+     51.406
+    ],
+    [
+     7.178,
+     51.46
+    ],
+    [
+     7.5989,
+     51.2989
+    ],
+    [
+     8.91,
+     50.3539
+    ],
+    [
+     9.0771,
+     50.1598
+    ],
+    [
+     9.1075,
+     49.9392
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rome"
+  },
+  {
+   "id": "regypt",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Egypt",
+   "area": [
+    [
+     31.5739,
+     30.3875
+    ],
+    [
+     31.7251,
+     30.0462
+    ],
+    [
+     31.5496,
+     29.5891
+    ],
+    [
+     31.1949,
+     29.3937
+    ],
+    [
+     30.6456,
+     29.4508
+    ],
+    [
+     29.2439,
+     30.9071
+    ],
+    [
+     29.1622,
+     31.1426
+    ],
+    [
+     29.248,
+     31.5006
+    ],
+    [
+     29.6882,
+     31.8033
+    ],
+    [
+     30.2515,
+     31.7502
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rome"
+  },
+  {
+   "id": "riberia",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Hispania",
+   "area": [
+    [
+     -1.4854,
+     42.089
+    ],
+    [
+     -0.8882,
+     42.2794
+    ],
+    [
+     -0.2861,
+     42.098
+    ],
+    [
+     -0.0377,
+     41.6534
+    ],
+    [
+     -0.1788,
+     41.3036
+    ],
+    [
+     -5.3973,
+     36.9741
+    ],
+    [
+     -5.786,
+     36.7821
+    ],
+    [
+     -6.3825,
+     36.8438
+    ],
+    [
+     -6.7532,
+     37.2237
+    ],
+    [
+     -6.6794,
+     37.7018
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rome"
+  }
+ ],
+ "steps": [
+  {
+   "id": "smyrna",
+   "title": "A near-fatal fever at Smyrna",
+   "time": "165",
+   "narrative": "The first documented case of the plague is placed at Smyrna, a great Anatolian city of the Roman province of Asia, in 165. The orator Aelius Aristides fell so ill that he nearly died, and his writings preserve the episode. Roman tradition looked elsewhere for the origin and told of an outrage in the east, but the surviving evidence points to the Aegean coast already being touched before the army returned from Mesopotamia. Nothing more can be said of the first victims, and the cause of the sickness is still disputed.",
+   "date": {
+    "year": 165
+   },
+   "camera": {
+    "center": [
+     27.5,
+     38.4
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "the empire struck",
+     "show": true
+    },
+    {
+     "name": "Aelius Aristides",
+     "wikidata": "Q354431",
+     "role": "orator who fell ill"
+    },
+    {
+     "name": "Smyrna",
+     "wikidata": "Q1379299",
+     "role": "first documented case"
+    }
+   ],
+   "features": {
+    "ranat": {
+     "active": true,
+     "state": "infected"
+    },
+    "smyrna": {
+     "active": true,
+     "state": "infected"
+    }
+   }
+  },
+  {
+   "id": "seleucia",
+   "title": "Winter outbreak at Seleucia",
+   "time": "Winter 165-166",
+   "narrative": "Ancient writers agree that the epidemic broke out among the Roman army besieging Seleucia on the Tigris in the winter of 165-166, during the Parthian war of Lucius Verus. The Romans later explained it as divine punishment for soldiers who violated a temple in the city. Seleucia fell and Ctesiphon, the Parthian capital close by, was sacked, and the war ended in 166. Whether the disease started here or reached the army from the Aegean coast, the soldiers were about to carry it west.",
+   "positions": {
+    "army": {
+     "at": [
+      44.52,
+      33.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       44.52,
+       33.1
+      ],
+      [
+       44.52,
+       33.1
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 165,
+    "month": 12,
+    "end": {
+     "year": 166,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     40.0,
+     35.5
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Parthian Empire",
+     "wikidata": "Q1986139",
+     "role": "the enemy",
+     "show": true
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    },
+    {
+     "name": "Lucius Verus",
+     "wikidata": "Q1433",
+     "role": "co-emperor on campaign"
+    },
+    {
+     "name": "Seleucia",
+     "wikidata": "Q1136681",
+     "role": "the traditional starting point"
+    },
+    {
+     "name": "Roman-Parthian War of 161-166",
+     "wikidata": "Q1790268",
+     "role": "the war"
+    }
+   ],
+   "features": {
+    "reast": {
+     "active": true,
+     "state": "infected"
+    },
+    "seleucia": {
+     "active": true,
+     "state": "infected"
+    }
+   }
+  },
+  {
+   "id": "return",
+   "title": "The army carries it west",
+   "time": "Early 166",
+   "narrative": "The returning troops are the usual explanation for how the disease crossed the empire. From Mesopotamia the army went by way of Syria and Anatolia to Italy, and the sickness travelled with it. The line drawn here is a reconstruction from the general direction the sources give, with a sea leg from the Aegean to Italy; no ancient writer traces the march town by town. In the eastern cities the first wave of illness had already begun to kill.",
+   "positions": {
+    "army": {
+     "at": [
+      12.483,
+      41.893
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       44.52,
+       33.1
+      ],
+      [
+       40.0,
+       35.5
+      ],
+      [
+       36.164,
+       36.204
+      ],
+      [
+       32.0,
+       37.5
+      ],
+      [
+       27.128,
+       38.419
+      ],
+      [
+       23.5,
+       37.5
+      ],
+      [
+       18.0,
+       39.5
+      ],
+      [
+       12.483,
+       41.893
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 166,
+    "month": 1,
+    "end": {
+     "year": 166,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     28.0,
+     38.0
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    },
+    {
+     "name": "Anatolia",
+     "wikidata": "Q51614",
+     "role": "crossed by the returning army"
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       44.52,
+       33.1
+      ],
+      [
+       44.1814,
+       33.2904
+      ],
+      [
+       43.8413,
+       33.4799
+      ],
+      [
+       43.4997,
+       33.6684
+      ],
+      [
+       43.1566,
+       33.856
+      ],
+      [
+       42.812,
+       34.0426
+      ],
+      [
+       42.4659,
+       34.2283
+      ],
+      [
+       42.1183,
+       34.413
+      ],
+      [
+       41.7691,
+       34.5967
+      ],
+      [
+       41.4184,
+       34.7794
+      ],
+      [
+       41.0662,
+       34.9611
+      ],
+      [
+       40.7124,
+       35.1418
+      ],
+      [
+       40.357,
+       35.3214
+      ],
+      [
+       40.0,
+       35.5
+      ],
+      [
+       39.5772,
+       35.5842
+      ],
+      [
+       39.1535,
+       35.6669
+      ],
+      [
+       38.729,
+       35.7482
+      ],
+      [
+       38.3035,
+       35.8279
+      ],
+      [
+       37.8773,
+       35.9062
+      ],
+      [
+       37.4502,
+       35.9829
+      ],
+      [
+       37.0223,
+       36.0581
+      ],
+      [
+       36.5935,
+       36.1318
+      ],
+      [
+       36.164,
+       36.204
+      ],
+      [
+       35.754,
+       36.3401
+      ],
+      [
+       35.3425,
+       36.4747
+      ],
+      [
+       34.9297,
+       36.608
+      ],
+      [
+       34.5154,
+       36.7398
+      ],
+      [
+       34.0997,
+       36.8702
+      ],
+      [
+       33.6825,
+       36.9991
+      ],
+      [
+       33.264,
+       37.1265
+      ],
+      [
+       32.8441,
+       37.2525
+      ],
+      [
+       32.4227,
+       37.377
+      ],
+      [
+       32.0,
+       37.5
+      ],
+      [
+       31.5651,
+       37.5681
+      ],
+      [
+       31.1295,
+       37.6347
+      ],
+      [
+       30.6931,
+       37.6996
+      ],
+      [
+       30.2559,
+       37.7629
+      ],
+      [
+       29.818,
+       37.8246
+      ],
+      [
+       29.3794,
+       37.8847
+      ],
+      [
+       28.94,
+       37.9432
+      ],
+      [
+       28.5,
+       38.0
+      ],
+      [
+       28.1585,
+       38.1062
+      ],
+      [
+       27.816,
+       38.2115
+      ],
+      [
+       27.4725,
+       38.3158
+      ],
+      [
+       27.128,
+       38.419
+      ],
+      [
+       26.7204,
+       38.3224
+      ],
+      [
+       26.314,
+       38.2245
+      ],
+      [
+       25.9086,
+       38.1251
+      ],
+      [
+       25.5044,
+       38.0243
+      ],
+      [
+       25.1012,
+       37.9222
+      ],
+      [
+       24.6992,
+       37.8187
+      ],
+      [
+       24.2983,
+       37.7138
+      ],
+      [
+       23.8986,
+       37.6076
+      ],
+      [
+       23.5,
+       37.5
+      ],
+      [
+       23.1173,
+       37.6512
+      ],
+      [
+       22.733,
+       37.8012
+      ],
+      [
+       22.3472,
+       37.95
+      ],
+      [
+       21.9598,
+       38.0974
+      ],
+      [
+       21.5708,
+       38.2436
+      ],
+      [
+       21.1803,
+       38.3886
+      ],
+      [
+       20.7882,
+       38.5322
+      ],
+      [
+       20.3946,
+       38.6745
+      ],
+      [
+       19.9994,
+       38.8154
+      ],
+      [
+       19.6026,
+       38.9551
+      ],
+      [
+       19.2043,
+       39.0934
+      ],
+      [
+       18.8044,
+       39.2303
+      ],
+      [
+       18.403,
+       39.3658
+      ],
+      [
+       18.0,
+       39.5
+      ],
+      [
+       17.6473,
+       39.6461
+      ],
+      [
+       17.2932,
+       39.7912
+      ],
+      [
+       16.9375,
+       39.9351
+      ],
+      [
+       16.5804,
+       40.078
+      ],
+      [
+       16.2218,
+       40.2198
+      ],
+      [
+       15.8616,
+       40.3605
+      ],
+      [
+       15.5,
+       40.5
+      ],
+      [
+       15.1299,
+       40.6784
+      ],
+      [
+       14.7578,
+       40.8556
+      ],
+      [
+       14.3837,
+       41.0316
+      ],
+      [
+       14.0076,
+       41.2063
+      ],
+      [
+       13.6294,
+       41.3799
+      ],
+      [
+       13.2493,
+       41.5522
+      ],
+      [
+       12.8672,
+       41.7232
+      ],
+      [
+       12.483,
+       41.893
+      ]
+     ]
+    },
+    "reast": {
+     "active": true,
+     "state": "peak"
+    },
+    "ranat": {
+     "active": true,
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "rome",
+   "title": "Rome and the physician Galen",
+   "time": "166-168",
+   "narrative": "The plague reached Rome in 166. The Greek physician Galen left the city for his home in Asia Minor in that year and was recalled in 168 by the two emperors. His brief account is the best medical record, naming fever, diarrhea, a sore throat and a skin eruption, dry or pustular, on about the ninth day. It does not settle what the illness was: most scholars lean to smallpox, but his description does not fit it completely, and measles has also been suggested.",
+   "date": {
+    "year": 166,
+    "end": {
+     "year": 168,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     20.0,
+     40.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Galen",
+     "wikidata": "Q8778",
+     "role": "physician who described it"
+    },
+    {
+     "name": "Rome",
+     "wikidata": "Q220",
+     "role": "the capital, struck in 166"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    },
+    {
+     "name": "Marcus Aurelius",
+     "wikidata": "Q1430",
+     "role": "co-emperor"
+    },
+    {
+     "name": "Lucius Verus",
+     "wikidata": "Q1433",
+     "role": "co-emperor"
+    }
+   ],
+   "features": {
+    "ritaly": {
+     "active": true,
+     "state": "infected"
+    },
+    "rome": {
+     "active": true,
+     "state": "infected"
+    }
+   }
+  },
+  {
+   "id": "danube",
+   "title": "Plague and war on the Danube",
+   "time": "166-168",
+   "narrative": "Just as the disease spread, Germanic peoples began invading Roman land south of the middle Danube, and the Marcomannic Wars opened in about 166. Ancient writers describe the army as nearly wiped out; the empire's manpower shortage left Marcus Aurelius unable to attack for two years. The Danube area drawn here marks the frontier belt where army and war met the epidemic, and its exact reach is an assumption. The sickness may also have hurt the tribes across the river.",
+   "positions": {
+    "army": {
+     "state": "hidden"
+    },
+    "danubearmy": {
+     "at": [
+      16.861,
+      48.113
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "danubearmy",
+     "type": "march",
+     "path": [
+      [
+       16.861,
+       48.113
+      ],
+      [
+       16.861,
+       48.113
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 166,
+    "month": 9,
+    "end": {
+     "year": 168,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     15.5,
+     46.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Marcomannic Wars",
+     "wikidata": "Q933963",
+     "role": "the war on the Danube"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ],
+   "features": {
+    "rdanube": {
+     "active": true,
+     "state": "infected"
+    }
+   }
+  },
+  {
+   "id": "aquileia",
+   "title": "Winter camp at Aquileia",
+   "time": "Winter 168-169",
+   "narrative": "In the winter of 168-169 Galen was with troops at Aquileia, the gateway to north-eastern Italy, when the plague broke out among them, and he watched it at first hand. The two emperors were there as well. Moving the Danube force back toward Italy is a reconstruction; the sources place Galen and the emperors at Aquileia but say little of the army's wider moves. The outbreak at the army's winter base shows how the camps themselves served as crowded places where infection could spread.",
+   "positions": {
+    "danubearmy": {
+     "at": [
+      13.37,
+      45.77
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "danubearmy",
+     "type": "march",
+     "path": [
+      [
+       16.861,
+       48.113
+      ],
+      [
+       15.5,
+       46.8
+      ],
+      [
+       13.37,
+       45.77
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 168,
+    "month": 12,
+    "end": {
+     "year": 169,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     14.0,
+     45.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Galen",
+     "wikidata": "Q8778",
+     "role": "eyewitness at the camp"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ],
+   "features": {
+    "aquileia": {
+     "active": true,
+     "state": "infected"
+    },
+    "ritaly": {
+     "active": true,
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "verus",
+   "title": "Death of Lucius Verus",
+   "time": "169",
+   "narrative": "Lucius Verus, who had led the eastern war whose army was the traditional carrier, died in 169, and the sources name the plague as a cause. Marcus Aurelius, now sole emperor, had to rebuild an army reduced by sickness and, according to the ancient writers, recruited gladiators, slaves and bandits. His own later death at the end of the plague years is also put down by some to the same disease. Rome, the empire's greatest city, was hard hit at the heart of the crisis.",
+   "date": {
+    "year": 169
+   },
+   "camera": {
+    "center": [
+     14.0,
+     44.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Lucius Verus",
+     "wikidata": "Q1433",
+     "role": "died of the plague"
+    },
+    {
+     "name": "Marcus Aurelius",
+     "wikidata": "Q1430",
+     "role": "sole emperor"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ],
+   "features": {
+    "ritaly": {
+     "active": true,
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "offensive",
+   "title": "The army rebuilt, the offensive",
+   "time": "169-171",
+   "narrative": "After the two-year pause the emperor attacked the Germanic tribes in 169, and by 171 the Roman army had driven the invaders from imperial territory. The war went on in fits until 180. Instability along the frontier, together with the disease, left the middle Danube a region of constant loss and recovery. The movement back to the Danube is reconstructed, since the sources describe the offensive but give no marching line.",
+   "positions": {
+    "danubearmy": {
+     "at": [
+      16.861,
+      48.113
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "danubearmy",
+     "type": "march",
+     "path": [
+      [
+       13.37,
+       45.77
+      ],
+      [
+       15.5,
+       46.8
+      ],
+      [
+       16.861,
+       48.113
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 169,
+    "month": 6,
+    "end": {
+     "year": 171,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     15.5,
+     47.0
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Marcomannic Wars",
+     "wikidata": "Q933963",
+     "role": "the war"
+    },
+    {
+     "name": "Marcus Aurelius",
+     "wikidata": "Q1430",
+     "role": "leads the offensive"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "everywhere",
+   "title": "Nearly every corner of the empire",
+   "time": "172",
+   "narrative": "By 172 the plague had reached almost every corner of the empire, according to the traditional account, and Ammianus Marcellinus wrote that it spread to Gaul and to the legions on the Rhine. These areas, along with Egypt and Spain, are drawn as infected in a general way: the sources give the reach, not a dated town-by-town spread. Estimates of the dead vary widely, from 2 to 33 per cent of the empire's population, with about ten per cent the common figure, and higher losses in cities and the army.",
+   "date": {
+    "year": 172
+   },
+   "camera": {
+    "center": [
+     14.0,
+     41.0
+    ],
+    "zoom": 3.3
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    },
+    {
+     "name": "Gaul",
+     "wikidata": "Q38060",
+     "role": "reached by the plague"
+    },
+    {
+     "name": "Roman Egypt",
+     "wikidata": "Q202311",
+     "role": "province drawn infected"
+    }
+   ],
+   "features": {
+    "rrhine": {
+     "active": true,
+     "state": "infected"
+    },
+    "regypt": {
+     "active": true,
+     "state": "infected"
+    },
+    "riberia": {
+     "active": true,
+     "state": "infected"
+    },
+    "reast": {
+     "active": true,
+     "state": "recovered"
+    },
+    "ranat": {
+     "active": true,
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "tail",
+   "title": "A long tail",
+   "time": "173-179",
+   "narrative": "The sickness did not end quickly. It lasted, in waves, until about 180, with the Marcomannic fighting dragging on along the Danube. Historians disagree on how much it mattered: some, following Niebuhr, saw the start of decline, while a team of six historians has questioned that extreme view and pointed to a less catastrophic result. Recent work links the epidemic with a cooler, drier phase, and some have suggested a rise in the cult of Asclepius, which the inscriptions do not support.",
+   "date": {
+    "year": 173,
+    "end": {
+     "year": 179,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     14.0,
+     43.5
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ],
+   "features": {
+    "ritaly": {
+     "active": true,
+     "state": "peak"
+    },
+    "rdanube": {
+     "active": true,
+     "state": "peak"
+    },
+    "rrhine": {
+     "active": true,
+     "state": "peak"
+    },
+    "regypt": {
+     "active": true,
+     "state": "peak"
+    },
+    "riberia": {
+     "active": true,
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "The end of the plague, 180",
+   "time": "180",
+   "narrative": "The epidemic is reckoned to have ended around 180, the year Marcus Aurelius died, perhaps of the disease. Cassius Dio reports that another outbreak followed in Rome in 189, killing up to 2,000 people a day, though whether that was the same illness returning, and whether it reached beyond the capital, is unknown. The total death toll is put at five to ten million, roughly a tenth of the empire.",
+   "date": {
+    "year": 180
+   },
+   "camera": {
+    "center": [
+     14.0,
+     43.5
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Marcus Aurelius",
+     "wikidata": "Q1430",
+     "role": "died in 180"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ],
+   "features": {
+    "ritaly": {
+     "active": true,
+     "state": "recovered"
+    },
+    "rdanube": {
+     "active": true,
+     "state": "recovered"
+    },
+    "rrhine": {
+     "active": true,
+     "state": "recovered"
+    },
+    "regypt": {
+     "active": true,
+     "state": "recovered"
+    },
+    "riberia": {
+     "active": true,
+     "state": "recovered"
+    }
+   }
+  }
+ ]
+}

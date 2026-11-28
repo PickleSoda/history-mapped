@@ -1,0 +1,3853 @@
+{
+ "schema": 3,
+ "slug": "imperial-trans-antarctic-expedition",
+ "kind": "exploration",
+ "entity": {
+  "name": "Imperial Trans-Antarctic Expedition",
+  "wikidata": "Q1162294"
+ },
+ "title": "Shackleton's Endurance expedition, 1914-1917",
+ "date_label": "1914-1917",
+ "year": 1914,
+ "period": {
+  "start": {
+   "year": 1914,
+   "month": 8
+  },
+  "end": {
+   "year": 1917,
+   "month": 1
+  }
+ },
+ "camera": {
+  "center": [
+   -45.0,
+   -62.0
+  ],
+  "zoom": 2.6
+ },
+ "intro": "Ernest Shackleton meant to make the first crossing of the Antarctic continent, from the Weddell Sea by way of the Pole to the\n            Ross Sea, with a second ship laying supply depots from the other side. Endurance sailed in August 1914 and was beset in the\n            Weddell pack before she could land a shore party. She drifted with the ice for ten months and was crushed. The men\n            then lived on floes, took three lifeboats to Elephant Island, and sent six men in the James Caird to South Georgia. Three of\n            them crossed the island on foot to reach help. After four attempts the Chilean tug Yelcho took everyone off the island in\n            August 1916. The Ross Sea party carried out its own ordeal on the other side of the continent.",
+ "outcome": "The crossing was never made, but every man of the Weddell Sea party survived. The Ross Sea party laid its depots at the cost\n            of three lives and was relieved in January 1917.",
+ "uncertainty": "The outward sea lanes, the drift line between the dated fixes, Ocean and Patience Camp, the boat passage, the James\n            Caird's track, the South Georgia walking line and the rescue ships' courses are reconstructed. The Ross Sea party is shown as\n            sites only: its depot journeys and Aurora's drift are not traced, and no leg is drawn between the two sectors.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Ship and boat voyages (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Crossing on foot (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#94a3b8",
+   "label": "Pack ice that held the ship (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Imperial Trans-Antarctic Expedition - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "p",
+   "name": "Shackleton's expedition",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "British Empire",
+    "wikidata": "Q8680"
+   }
+  },
+  {
+   "id": "c",
+   "name": "Chilean Navy",
+   "color": "#b91c1c"
+  }
+ ],
+ "units": [
+  {
+   "id": "endurance",
+   "side": "p",
+   "kind": "ship",
+   "label": "Endurance"
+  },
+  {
+   "id": "party",
+   "side": "p",
+   "kind": "expedition",
+   "label": "Shackleton's party on the ice"
+  },
+  {
+   "id": "wildgroup",
+   "side": "p",
+   "kind": "group",
+   "label": "Wild's party on Elephant Island"
+  },
+  {
+   "id": "caird",
+   "side": "p",
+   "kind": "ship",
+   "label": "James Caird"
+  },
+  {
+   "id": "crossing",
+   "side": "p",
+   "kind": "expedition",
+   "label": "Shackleton, Worsley and Crean"
+  },
+  {
+   "id": "rescue",
+   "side": "p",
+   "kind": "ship",
+   "label": "Southern Sky"
+  },
+  {
+   "id": "yelcho",
+   "side": "c",
+   "kind": "ship",
+   "label": "Yelcho"
+  },
+  {
+   "id": "rossparty",
+   "side": "p",
+   "kind": "expedition",
+   "label": "Ross Sea party"
+  },
+  {
+   "id": "aurora",
+   "side": "p",
+   "kind": "ship",
+   "label": "Aurora"
+  }
+ ],
+ "features": [
+  {
+   "id": "plymouth",
+   "kind": "port",
+   "label": "Plymouth",
+   "at": [
+    -4.142,
+    50.371
+   ],
+   "active": false,
+   "entity": {
+    "name": "Plymouth"
+   }
+  },
+  {
+   "id": "buenosaires",
+   "kind": "port",
+   "label": "Buenos Aires",
+   "at": [
+    -58.389,
+    -34.61
+   ],
+   "active": false,
+   "entity": {
+    "name": "Buenos Aires"
+   }
+  },
+  {
+   "id": "grytviken",
+   "kind": "port",
+   "label": "Grytviken",
+   "at": [
+    -36.51,
+    -54.281
+   ],
+   "active": false,
+   "entity": {
+    "name": "Grytviken",
+    "wikidata": "Q185672"
+   }
+  },
+  {
+   "id": "stromness",
+   "kind": "port",
+   "label": "Stromness",
+   "at": [
+    -36.712,
+    -54.16
+   ],
+   "active": false,
+   "entity": {
+    "name": "Stromness"
+   }
+  },
+  {
+   "id": "stanley",
+   "kind": "port",
+   "label": "Port Stanley",
+   "at": [
+    -57.857,
+    -51.693
+   ],
+   "active": false,
+   "entity": {
+    "name": "Port Stanley",
+    "wikidata": "Q12245"
+   }
+  },
+  {
+   "id": "puntaarenas",
+   "kind": "port",
+   "label": "Punta Arenas",
+   "at": [
+    -70.908,
+    -53.163
+   ],
+   "active": false,
+   "entity": {
+    "name": "Punta Arenas",
+    "wikidata": "Q51599"
+   }
+  },
+  {
+   "id": "vahsel",
+   "kind": "site",
+   "label": "Vahsel Bay, intended base",
+   "at": [
+    -35.117,
+    -77.817
+   ],
+   "entity": {
+    "name": "Vahsel Bay"
+   },
+   "active": false
+  },
+  {
+   "id": "paulet",
+   "kind": "site",
+   "label": "Paulet Island",
+   "at": [
+    -55.791,
+    -63.58
+   ],
+   "entity": {
+    "name": "Paulet Island"
+   },
+   "active": false
+  },
+  {
+   "id": "elephant",
+   "kind": "site",
+   "label": "Cape Wild, Elephant Island",
+   "at": [
+    -54.861,
+    -61.098
+   ],
+   "entity": {
+    "name": "Elephant Island",
+    "wikidata": "Q988689"
+   },
+   "active": false
+  },
+  {
+   "id": "kinghaakon",
+   "kind": "site",
+   "label": "King Haakon Bay",
+   "at": [
+    -37.353,
+    -54.166
+   ],
+   "entity": {
+    "name": "King Haakon Bay"
+   },
+   "active": false
+  },
+  {
+   "id": "capeevans",
+   "kind": "site",
+   "label": "Cape Evans",
+   "at": [
+    166.412,
+    -77.639
+   ],
+   "entity": {
+    "name": "Cape Evans"
+   },
+   "active": false
+  },
+  {
+   "id": "hutpoint",
+   "kind": "site",
+   "label": "Hut Point",
+   "at": [
+    166.639,
+    -77.846
+   ],
+   "entity": {
+    "name": "Hut Point"
+   },
+   "active": false
+  },
+  {
+   "id": "outward",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Endurance, Plymouth to South Georgia",
+   "line": [
+    [
+     -4.142,
+     50.371
+    ],
+    [
+     -4.9653,
+     49.7624
+    ],
+    [
+     -5.768,
+     49.1481
+    ],
+    [
+     -6.551,
+     48.5284
+    ],
+    [
+     -7.315,
+     47.9035
+    ],
+    [
+     -8.0607,
+     47.2736
+    ],
+    [
+     -8.7888,
+     46.6391
+    ],
+    [
+     -9.5,
+     46.0
+    ],
+    [
+     -10.0286,
+     45.2169
+    ],
+    [
+     -10.5428,
+     44.4314
+    ],
+    [
+     -11.0433,
+     43.6436
+    ],
+    [
+     -11.5309,
+     42.8538
+    ],
+    [
+     -12.0061,
+     42.0619
+    ],
+    [
+     -12.4697,
+     41.2681
+    ],
+    [
+     -12.922,
+     40.4725
+    ],
+    [
+     -13.3638,
+     39.6751
+    ],
+    [
+     -13.7954,
+     38.8762
+    ],
+    [
+     -14.2175,
+     38.0756
+    ],
+    [
+     -14.6304,
+     37.2736
+    ],
+    [
+     -15.0346,
+     36.4702
+    ],
+    [
+     -15.4305,
+     35.6655
+    ],
+    [
+     -15.8185,
+     34.8595
+    ],
+    [
+     -16.199,
+     34.0523
+    ],
+    [
+     -16.5722,
+     33.2439
+    ],
+    [
+     -16.9387,
+     32.4344
+    ],
+    [
+     -17.2986,
+     31.6239
+    ],
+    [
+     -17.6522,
+     30.8124
+    ],
+    [
+     -18.0,
+     30.0
+    ],
+    [
+     -18.4304,
+     29.1972
+    ],
+    [
+     -18.8541,
+     28.3931
+    ],
+    [
+     -19.2714,
+     27.5877
+    ],
+    [
+     -19.6826,
+     26.7811
+    ],
+    [
+     -20.088,
+     25.9733
+    ],
+    [
+     -20.4879,
+     25.1643
+    ],
+    [
+     -20.8825,
+     24.3544
+    ],
+    [
+     -21.2721,
+     23.5434
+    ],
+    [
+     -21.6569,
+     22.7314
+    ],
+    [
+     -22.0372,
+     21.9186
+    ],
+    [
+     -22.4131,
+     21.1048
+    ],
+    [
+     -22.785,
+     20.2903
+    ],
+    [
+     -23.1529,
+     19.475
+    ],
+    [
+     -23.5172,
+     18.6589
+    ],
+    [
+     -23.878,
+     17.8422
+    ],
+    [
+     -24.2354,
+     17.0248
+    ],
+    [
+     -24.5898,
+     16.2067
+    ],
+    [
+     -24.9412,
+     15.3881
+    ],
+    [
+     -25.2899,
+     14.569
+    ],
+    [
+     -25.636,
+     13.7493
+    ],
+    [
+     -25.9797,
+     12.9292
+    ],
+    [
+     -26.3211,
+     12.1086
+    ],
+    [
+     -26.6605,
+     11.2876
+    ],
+    [
+     -26.9979,
+     10.4662
+    ],
+    [
+     -27.3335,
+     9.6444
+    ],
+    [
+     -27.6675,
+     8.8224
+    ],
+    [
+     -28.0,
+     8.0
+    ],
+    [
+     -28.3165,
+     7.1883
+    ],
+    [
+     -28.6318,
+     6.3763
+    ],
+    [
+     -28.9462,
+     5.5642
+    ],
+    [
+     -29.2596,
+     4.7518
+    ],
+    [
+     -29.5724,
+     3.9394
+    ],
+    [
+     -29.8845,
+     3.1268
+    ],
+    [
+     -30.1962,
+     2.3142
+    ],
+    [
+     -30.5075,
+     1.5014
+    ],
+    [
+     -30.8185,
+     0.6887
+    ],
+    [
+     -31.1295,
+     -0.1241
+    ],
+    [
+     -31.4405,
+     -0.9369
+    ],
+    [
+     -31.7516,
+     -1.7497
+    ],
+    [
+     -32.063,
+     -2.5624
+    ],
+    [
+     -32.3747,
+     -3.375
+    ],
+    [
+     -32.687,
+     -4.1876
+    ],
+    [
+     -33.0,
+     -5.0
+    ],
+    [
+     -33.2837,
+     -5.8527
+    ],
+    [
+     -33.5683,
+     -6.7052
+    ],
+    [
+     -33.8539,
+     -7.5576
+    ],
+    [
+     -34.1406,
+     -8.4098
+    ],
+    [
+     -34.4286,
+     -9.2618
+    ],
+    [
+     -34.7179,
+     -10.1136
+    ],
+    [
+     -35.0089,
+     -10.9651
+    ],
+    [
+     -35.3015,
+     -11.8163
+    ],
+    [
+     -35.5959,
+     -12.6672
+    ],
+    [
+     -35.8923,
+     -13.5178
+    ],
+    [
+     -36.1908,
+     -14.3681
+    ],
+    [
+     -36.4916,
+     -15.2179
+    ],
+    [
+     -36.7948,
+     -16.0674
+    ],
+    [
+     -37.1006,
+     -16.9165
+    ],
+    [
+     -37.4092,
+     -17.765
+    ],
+    [
+     -37.7208,
+     -18.6131
+    ],
+    [
+     -38.0354,
+     -19.4607
+    ],
+    [
+     -38.3534,
+     -20.3077
+    ],
+    [
+     -38.6748,
+     -21.1542
+    ],
+    [
+     -39.0,
+     -22.0
+    ],
+    [
+     -39.5467,
+     -22.7429
+    ],
+    [
+     -40.0993,
+     -23.484
+    ],
+    [
+     -40.6582,
+     -24.223
+    ],
+    [
+     -41.2236,
+     -24.96
+    ],
+    [
+     -41.7959,
+     -25.6949
+    ],
+    [
+     -42.3752,
+     -26.4275
+    ],
+    [
+     -42.9619,
+     -27.1577
+    ],
+    [
+     -43.5563,
+     -27.8854
+    ],
+    [
+     -44.1587,
+     -28.6106
+    ],
+    [
+     -44.7695,
+     -29.333
+    ],
+    [
+     -45.389,
+     -30.0527
+    ],
+    [
+     -46.0176,
+     -30.7694
+    ],
+    [
+     -46.6555,
+     -31.483
+    ],
+    [
+     -47.3033,
+     -32.1934
+    ],
+    [
+     -47.9612,
+     -32.9005
+    ],
+    [
+     -48.6297,
+     -33.604
+    ],
+    [
+     -49.3092,
+     -34.3039
+    ],
+    [
+     -50.0,
+     -35.0
+    ],
+    [
+     -51.0829,
+     -35.0241
+    ],
+    [
+     -52.1663,
+     -35.0385
+    ],
+    [
+     -53.25,
+     -35.0433
+    ],
+    [
+     -54.3337,
+     -35.0385
+    ],
+    [
+     -55.4171,
+     -35.0241
+    ],
+    [
+     -56.5,
+     -35.0
+    ],
+    [
+     -57.4467,
+     -34.8086
+    ],
+    [
+     -58.389,
+     -34.61
+    ],
+    [
+     -57.7344,
+     -35.2955
+    ],
+    [
+     -57.0686,
+     -35.9774
+    ],
+    [
+     -56.3912,
+     -36.6556
+    ],
+    [
+     -55.7018,
+     -37.3298
+    ],
+    [
+     -55.0,
+     -38.0
+    ],
+    [
+     -54.4227,
+     -38.7612
+    ],
+    [
+     -53.833,
+     -39.5196
+    ],
+    [
+     -53.2303,
+     -40.2749
+    ],
+    [
+     -52.614,
+     -41.027
+    ],
+    [
+     -51.9835,
+     -41.7757
+    ],
+    [
+     -51.3381,
+     -42.5209
+    ],
+    [
+     -50.6772,
+     -43.2624
+    ],
+    [
+     -50.0,
+     -44.0
+    ],
+    [
+     -49.3968,
+     -44.6813
+    ],
+    [
+     -48.7793,
+     -45.3593
+    ],
+    [
+     -48.1469,
+     -46.0339
+    ],
+    [
+     -47.4988,
+     -46.7049
+    ],
+    [
+     -46.8345,
+     -47.3722
+    ],
+    [
+     -46.1532,
+     -48.0356
+    ],
+    [
+     -45.4543,
+     -48.6948
+    ],
+    [
+     -44.7368,
+     -49.3497
+    ],
+    [
+     -44.0,
+     -50.0
+    ],
+    [
+     -42.8631,
+     -50.522
+    ],
+    [
+     -41.7011,
+     -51.0328
+    ],
+    [
+     -40.5135,
+     -51.5317
+    ],
+    [
+     -39.2999,
+     -52.0184
+    ],
+    [
+     -38.06,
+     -52.4923
+    ],
+    [
+     -36.7934,
+     -52.953
+    ],
+    [
+     -35.5,
+     -53.4
+    ],
+    [
+     -35.9997,
+     -53.8416
+    ],
+    [
+     -36.51,
+     -54.281
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "packroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Endurance into the Weddell pack",
+   "line": [
+    [
+     -36.51,
+     -54.281
+    ],
+    [
+     -35.6972,
+     -54.8597
+    ],
+    [
+     -34.8609,
+     -55.4328
+    ],
+    [
+     -34.0,
+     -56.0
+    ],
+    [
+     -33.3931,
+     -56.675
+    ],
+    [
+     -32.7642,
+     -57.3469
+    ],
+    [
+     -32.1118,
+     -58.0156
+    ],
+    [
+     -31.4347,
+     -58.6809
+    ],
+    [
+     -30.7313,
+     -59.3424
+    ],
+    [
+     -30.0,
+     -60.0
+    ],
+    [
+     -29.4605,
+     -60.805
+    ],
+    [
+     -28.8933,
+     -61.6077
+    ],
+    [
+     -28.2959,
+     -62.4079
+    ],
+    [
+     -27.6658,
+     -63.2054
+    ],
+    [
+     -27.0,
+     -64.0
+    ],
+    [
+     -26.8594,
+     -64.8337
+    ],
+    [
+     -26.7098,
+     -65.6673
+    ],
+    [
+     -26.5502,
+     -66.5008
+    ],
+    [
+     -26.3796,
+     -67.3341
+    ],
+    [
+     -26.1967,
+     -68.1671
+    ],
+    [
+     -26.0,
+     -69.0
+    ],
+    [
+     -26.4236,
+     -69.8025
+    ],
+    [
+     -26.8808,
+     -70.6039
+    ],
+    [
+     -27.3757,
+     -71.4041
+    ],
+    [
+     -27.9135,
+     -72.2028
+    ],
+    [
+     -28.5,
+     -73.0
+    ],
+    [
+     -28.9972,
+     -73.7163
+    ],
+    [
+     -29.5388,
+     -74.4314
+    ],
+    [
+     -30.1312,
+     -75.145
+    ],
+    [
+     -30.7819,
+     -75.857
+    ],
+    [
+     -31.5,
+     -76.567
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "drift",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Drift of the ship and floe (conjectural)",
+   "line": [
+    [
+     -31.5,
+     -76.567
+    ],
+    [
+     -32.4852,
+     -76.7689
+    ],
+    [
+     -33.5,
+     -76.967
+    ],
+    [
+     -34.701,
+     -76.7866
+    ],
+    [
+     -35.8698,
+     -76.6007
+    ],
+    [
+     -37.0067,
+     -76.4096
+    ],
+    [
+     -38.1123,
+     -76.2135
+    ],
+    [
+     -39.187,
+     -76.0126
+    ],
+    [
+     -40.2317,
+     -75.807
+    ],
+    [
+     -41.2467,
+     -75.5971
+    ],
+    [
+     -42.233,
+     -75.383
+    ],
+    [
+     -42.7529,
+     -75.0802
+    ],
+    [
+     -43.2525,
+     -74.7763
+    ],
+    [
+     -43.733,
+     -74.4714
+    ],
+    [
+     -44.1954,
+     -74.1654
+    ],
+    [
+     -44.6407,
+     -73.8585
+    ],
+    [
+     -45.0698,
+     -73.5507
+    ],
+    [
+     -45.4835,
+     -73.2421
+    ],
+    [
+     -45.8827,
+     -72.9327
+    ],
+    [
+     -46.268,
+     -72.6225
+    ],
+    [
+     -46.6402,
+     -72.3116
+    ],
+    [
+     -47.0,
+     -72.0
+    ],
+    [
+     -47.5118,
+     -71.7136
+    ],
+    [
+     -48.0083,
+     -71.4258
+    ],
+    [
+     -48.4901,
+     -71.1369
+    ],
+    [
+     -48.9579,
+     -70.8467
+    ],
+    [
+     -49.4122,
+     -70.5553
+    ],
+    [
+     -49.8536,
+     -70.2629
+    ],
+    [
+     -50.2826,
+     -69.9694
+    ],
+    [
+     -50.6997,
+     -69.6749
+    ],
+    [
+     -51.1053,
+     -69.3794
+    ],
+    [
+     -51.5,
+     -69.083
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "camps",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Ocean and Patience Camp drift (conjectural)",
+   "line": [
+    [
+     -51.5,
+     -69.083
+    ],
+    [
+     -51.5898,
+     -68.7359
+    ],
+    [
+     -51.6768,
+     -68.3888
+    ],
+    [
+     -51.7613,
+     -68.0417
+    ],
+    [
+     -51.8432,
+     -67.6945
+    ],
+    [
+     -51.9227,
+     -67.3473
+    ],
+    [
+     -52.0,
+     -67.0
+    ],
+    [
+     -52.1797,
+     -66.6608
+    ],
+    [
+     -52.3544,
+     -66.3214
+    ],
+    [
+     -52.5246,
+     -65.9818
+    ],
+    [
+     -52.6902,
+     -65.6421
+    ],
+    [
+     -52.8516,
+     -65.3021
+    ],
+    [
+     -53.0089,
+     -64.962
+    ],
+    [
+     -53.1622,
+     -64.6217
+    ],
+    [
+     -53.3117,
+     -64.2813
+    ],
+    [
+     -53.4576,
+     -63.9407
+    ],
+    [
+     -53.6,
+     -63.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "boatroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "The three boats to Elephant Island",
+   "line": [
+    [
+     -53.6,
+     -63.6
+    ],
+    [
+     -53.7021,
+     -63.0
+    ],
+    [
+     -53.8,
+     -62.4
+    ],
+    [
+     -54.1552,
+     -61.9504
+    ],
+    [
+     -54.5,
+     -61.5
+    ],
+    [
+     -54.861,
+     -61.098
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "cairdroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "The James Caird to South Georgia",
+   "line": [
+    [
+     -54.861,
+     -61.098
+    ],
+    [
+     -53.9147,
+     -60.5522
+    ],
+    [
+     -53.0,
+     -60.0
+    ],
+    [
+     -51.73,
+     -59.5228
+    ],
+    [
+     -50.4959,
+     -59.0337
+    ],
+    [
+     -49.2968,
+     -58.5331
+    ],
+    [
+     -48.1318,
+     -58.0217
+    ],
+    [
+     -47.0,
+     -57.5
+    ],
+    [
+     -45.5839,
+     -57.1479
+    ],
+    [
+     -44.195,
+     -56.7803
+    ],
+    [
+     -42.8337,
+     -56.3974
+    ],
+    [
+     -41.5,
+     -56.0
+    ],
+    [
+     -40.5847,
+     -55.6733
+    ],
+    [
+     -39.6848,
+     -55.3399
+    ],
+    [
+     -38.8,
+     -55.0
+    ],
+    [
+     -38.0691,
+     -54.5852
+    ],
+    [
+     -37.353,
+     -54.166
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "crossroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Crossing South Georgia on foot",
+   "line": [
+    [
+     -37.05,
+     -54.19
+    ],
+    [
+     -36.92,
+     -54.17
+    ],
+    [
+     -36.8,
+     -54.14
+    ],
+    [
+     -36.712,
+     -54.16
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "attemptroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "First rescue attempt, Southern Sky",
+   "line": [
+    [
+     -36.712,
+     -54.16
+    ],
+    [
+     -37.8281,
+     -53.7834
+    ],
+    [
+     -38.924,
+     -53.3966
+    ],
+    [
+     -40.0,
+     -53.0
+    ],
+    [
+     -41.0475,
+     -53.6022
+    ],
+    [
+     -42.1252,
+     -54.195
+    ],
+    [
+     -43.2339,
+     -54.7779
+    ],
+    [
+     -44.3747,
+     -55.3504
+    ],
+    [
+     -45.5487,
+     -55.9119
+    ],
+    [
+     -46.7568,
+     -56.462
+    ],
+    [
+     -48.0,
+     -57.0
+    ],
+    [
+     -48.8399,
+     -57.6122
+    ],
+    [
+     -49.7084,
+     -58.2187
+    ],
+    [
+     -50.6069,
+     -58.819
+    ],
+    [
+     -51.537,
+     -59.4129
+    ],
+    [
+     -52.5,
+     -60.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "yelchoroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Yelcho's rescue run",
+   "line": [
+    [
+     -70.908,
+     -53.163
+    ],
+    [
+     -70.2501,
+     -52.9083
+    ],
+    [
+     -69.6,
+     -52.65
+    ],
+    [
+     -68.8976,
+     -52.5021
+    ],
+    [
+     -68.2,
+     -52.35
+    ],
+    [
+     -67.4372,
+     -53.0203
+    ],
+    [
+     -66.6503,
+     -53.6857
+    ],
+    [
+     -65.8384,
+     -54.3456
+    ],
+    [
+     -65.0,
+     -55.0
+    ],
+    [
+     -64.0727,
+     -55.7155
+    ],
+    [
+     -63.1109,
+     -56.4237
+    ],
+    [
+     -62.1129,
+     -57.1242
+    ],
+    [
+     -61.0766,
+     -57.8165
+    ],
+    [
+     -60.0,
+     -58.5
+    ],
+    [
+     -59.0462,
+     -59.0362
+    ],
+    [
+     -58.0624,
+     -59.5652
+    ],
+    [
+     -57.0474,
+     -60.0866
+    ],
+    [
+     -56.0,
+     -60.6
+    ],
+    [
+     -54.861,
+     -61.098
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "pack",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Weddell Sea pack that held the ship",
+   "area": [
+    [
+     -34.0286,
+     -71.8509
+    ],
+    [
+     -28.7946,
+     -76.6169
+    ],
+    [
+     -29.3709,
+     -76.9655
+    ],
+    [
+     -30.7533,
+     -77.1732
+    ],
+    [
+     -31.88,
+     -77.1903
+    ],
+    [
+     -44.2177,
+     -75.7728
+    ],
+    [
+     -53.1725,
+     -69.2879
+    ],
+    [
+     -53.1974,
+     -68.9222
+    ],
+    [
+     -52.3855,
+     -68.5409
+    ],
+    [
+     -51.4165,
+     -68.4546
+    ],
+    [
+     -50.4736,
+     -68.5753
+    ],
+    [
+     -34.617,
+     -71.5426
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "outbound",
+   "title": "Endurance sails south",
+   "time": "August - December 1914",
+   "narrative": "Shackleton's plan was to land a party on the Weddell Sea coast and march across the continent by way of the Pole, while a second ship laid supply depots from the Ross Sea. Endurance left Plymouth on 8 August 1914 without him, reached Buenos Aires, where he joined, and took on Hurley, Bakewell and the stowaway Blackborow. She arrived at South Georgia on 5 November, and after a month at the Grytviken whaling station she sailed for the ice on 5 December.",
+   "positions": {
+    "endurance": {
+     "at": [
+      -36.51,
+      -54.281
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "endurance",
+     "type": "sail",
+     "path": [
+      [
+       -4.142,
+       50.371
+      ],
+      [
+       -18.0,
+       30.0
+      ],
+      [
+       -33.0,
+       -5.0
+      ],
+      [
+       -50.0,
+       -35.0
+      ],
+      [
+       -58.389,
+       -34.61
+      ],
+      [
+       -50.0,
+       -44.0
+      ],
+      [
+       -44.0,
+       -50.0
+      ],
+      [
+       -36.51,
+       -54.281
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 8,
+    "end": {
+     "year": 1914,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -35.0,
+     -20.0
+    ],
+    "zoom": 2.2
+   },
+   "entities": [
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "role": "home of the expedition",
+     "show": true
+    },
+    {
+     "name": "Ernest Shackleton",
+     "wikidata": "Q957543",
+     "role": "leader"
+    },
+    {
+     "name": "Grytviken",
+     "wikidata": "Q185672",
+     "role": "last port before the ice"
+    },
+    {
+     "name": "Perce Blackborow",
+     "wikidata": "Q599469",
+     "role": "stowaway"
+    }
+   ],
+   "features": {
+    "outward": {
+     "active": true,
+     "line": [
+      [
+       -4.142,
+       50.371
+      ],
+      [
+       -4.9653,
+       49.7624
+      ],
+      [
+       -5.768,
+       49.1481
+      ],
+      [
+       -6.551,
+       48.5284
+      ],
+      [
+       -7.315,
+       47.9035
+      ],
+      [
+       -8.0607,
+       47.2736
+      ],
+      [
+       -8.7888,
+       46.6391
+      ],
+      [
+       -9.5,
+       46.0
+      ],
+      [
+       -10.0286,
+       45.2169
+      ],
+      [
+       -10.5428,
+       44.4314
+      ],
+      [
+       -11.0433,
+       43.6436
+      ],
+      [
+       -11.5309,
+       42.8538
+      ],
+      [
+       -12.0061,
+       42.0619
+      ],
+      [
+       -12.4697,
+       41.2681
+      ],
+      [
+       -12.922,
+       40.4725
+      ],
+      [
+       -13.3638,
+       39.6751
+      ],
+      [
+       -13.7954,
+       38.8762
+      ],
+      [
+       -14.2175,
+       38.0756
+      ],
+      [
+       -14.6304,
+       37.2736
+      ],
+      [
+       -15.0346,
+       36.4702
+      ],
+      [
+       -15.4305,
+       35.6655
+      ],
+      [
+       -15.8185,
+       34.8595
+      ],
+      [
+       -16.199,
+       34.0523
+      ],
+      [
+       -16.5722,
+       33.2439
+      ],
+      [
+       -16.9387,
+       32.4344
+      ],
+      [
+       -17.2986,
+       31.6239
+      ],
+      [
+       -17.6522,
+       30.8124
+      ],
+      [
+       -18.0,
+       30.0
+      ],
+      [
+       -18.4304,
+       29.1972
+      ],
+      [
+       -18.8541,
+       28.3931
+      ],
+      [
+       -19.2714,
+       27.5877
+      ],
+      [
+       -19.6826,
+       26.7811
+      ],
+      [
+       -20.088,
+       25.9733
+      ],
+      [
+       -20.4879,
+       25.1643
+      ],
+      [
+       -20.8825,
+       24.3544
+      ],
+      [
+       -21.2721,
+       23.5434
+      ],
+      [
+       -21.6569,
+       22.7314
+      ],
+      [
+       -22.0372,
+       21.9186
+      ],
+      [
+       -22.4131,
+       21.1048
+      ],
+      [
+       -22.785,
+       20.2903
+      ],
+      [
+       -23.1529,
+       19.475
+      ],
+      [
+       -23.5172,
+       18.6589
+      ],
+      [
+       -23.878,
+       17.8422
+      ],
+      [
+       -24.2354,
+       17.0248
+      ],
+      [
+       -24.5898,
+       16.2067
+      ],
+      [
+       -24.9412,
+       15.3881
+      ],
+      [
+       -25.2899,
+       14.569
+      ],
+      [
+       -25.636,
+       13.7493
+      ],
+      [
+       -25.9797,
+       12.9292
+      ],
+      [
+       -26.3211,
+       12.1086
+      ],
+      [
+       -26.6605,
+       11.2876
+      ],
+      [
+       -26.9979,
+       10.4662
+      ],
+      [
+       -27.3335,
+       9.6444
+      ],
+      [
+       -27.6675,
+       8.8224
+      ],
+      [
+       -28.0,
+       8.0
+      ],
+      [
+       -28.3165,
+       7.1883
+      ],
+      [
+       -28.6318,
+       6.3763
+      ],
+      [
+       -28.9462,
+       5.5642
+      ],
+      [
+       -29.2596,
+       4.7518
+      ],
+      [
+       -29.5724,
+       3.9394
+      ],
+      [
+       -29.8845,
+       3.1268
+      ],
+      [
+       -30.1962,
+       2.3142
+      ],
+      [
+       -30.5075,
+       1.5014
+      ],
+      [
+       -30.8185,
+       0.6887
+      ],
+      [
+       -31.1295,
+       -0.1241
+      ],
+      [
+       -31.4405,
+       -0.9369
+      ],
+      [
+       -31.7516,
+       -1.7497
+      ],
+      [
+       -32.063,
+       -2.5624
+      ],
+      [
+       -32.3747,
+       -3.375
+      ],
+      [
+       -32.687,
+       -4.1876
+      ],
+      [
+       -33.0,
+       -5.0
+      ],
+      [
+       -33.2837,
+       -5.8527
+      ],
+      [
+       -33.5683,
+       -6.7052
+      ],
+      [
+       -33.8539,
+       -7.5576
+      ],
+      [
+       -34.1406,
+       -8.4098
+      ],
+      [
+       -34.4286,
+       -9.2618
+      ],
+      [
+       -34.7179,
+       -10.1136
+      ],
+      [
+       -35.0089,
+       -10.9651
+      ],
+      [
+       -35.3015,
+       -11.8163
+      ],
+      [
+       -35.5959,
+       -12.6672
+      ],
+      [
+       -35.8923,
+       -13.5178
+      ],
+      [
+       -36.1908,
+       -14.3681
+      ],
+      [
+       -36.4916,
+       -15.2179
+      ],
+      [
+       -36.7948,
+       -16.0674
+      ],
+      [
+       -37.1006,
+       -16.9165
+      ],
+      [
+       -37.4092,
+       -17.765
+      ],
+      [
+       -37.7208,
+       -18.6131
+      ],
+      [
+       -38.0354,
+       -19.4607
+      ],
+      [
+       -38.3534,
+       -20.3077
+      ],
+      [
+       -38.6748,
+       -21.1542
+      ],
+      [
+       -39.0,
+       -22.0
+      ],
+      [
+       -39.5467,
+       -22.7429
+      ],
+      [
+       -40.0993,
+       -23.484
+      ],
+      [
+       -40.6582,
+       -24.223
+      ],
+      [
+       -41.2236,
+       -24.96
+      ],
+      [
+       -41.7959,
+       -25.6949
+      ],
+      [
+       -42.3752,
+       -26.4275
+      ],
+      [
+       -42.9619,
+       -27.1577
+      ],
+      [
+       -43.5563,
+       -27.8854
+      ],
+      [
+       -44.1587,
+       -28.6106
+      ],
+      [
+       -44.7695,
+       -29.333
+      ],
+      [
+       -45.389,
+       -30.0527
+      ],
+      [
+       -46.0176,
+       -30.7694
+      ],
+      [
+       -46.6555,
+       -31.483
+      ],
+      [
+       -47.3033,
+       -32.1934
+      ],
+      [
+       -47.9612,
+       -32.9005
+      ],
+      [
+       -48.6297,
+       -33.604
+      ],
+      [
+       -49.3092,
+       -34.3039
+      ],
+      [
+       -50.0,
+       -35.0
+      ],
+      [
+       -51.0829,
+       -35.0241
+      ],
+      [
+       -52.1663,
+       -35.0385
+      ],
+      [
+       -53.25,
+       -35.0433
+      ],
+      [
+       -54.3337,
+       -35.0385
+      ],
+      [
+       -55.4171,
+       -35.0241
+      ],
+      [
+       -56.5,
+       -35.0
+      ],
+      [
+       -57.4467,
+       -34.8086
+      ],
+      [
+       -58.389,
+       -34.61
+      ],
+      [
+       -57.7344,
+       -35.2955
+      ],
+      [
+       -57.0686,
+       -35.9774
+      ],
+      [
+       -56.3912,
+       -36.6556
+      ],
+      [
+       -55.7018,
+       -37.3298
+      ],
+      [
+       -55.0,
+       -38.0
+      ],
+      [
+       -54.4227,
+       -38.7612
+      ],
+      [
+       -53.833,
+       -39.5196
+      ],
+      [
+       -53.2303,
+       -40.2749
+      ],
+      [
+       -52.614,
+       -41.027
+      ],
+      [
+       -51.9835,
+       -41.7757
+      ],
+      [
+       -51.3381,
+       -42.5209
+      ],
+      [
+       -50.6772,
+       -43.2624
+      ],
+      [
+       -50.0,
+       -44.0
+      ],
+      [
+       -49.3968,
+       -44.6813
+      ],
+      [
+       -48.7793,
+       -45.3593
+      ],
+      [
+       -48.1469,
+       -46.0339
+      ],
+      [
+       -47.4988,
+       -46.7049
+      ],
+      [
+       -46.8345,
+       -47.3722
+      ],
+      [
+       -46.1532,
+       -48.0356
+      ],
+      [
+       -45.4543,
+       -48.6948
+      ],
+      [
+       -44.7368,
+       -49.3497
+      ],
+      [
+       -44.0,
+       -50.0
+      ],
+      [
+       -42.8631,
+       -50.522
+      ],
+      [
+       -41.7011,
+       -51.0328
+      ],
+      [
+       -40.5135,
+       -51.5317
+      ],
+      [
+       -39.2999,
+       -52.0184
+      ],
+      [
+       -38.06,
+       -52.4923
+      ],
+      [
+       -36.7934,
+       -52.953
+      ],
+      [
+       -35.5,
+       -53.4
+      ],
+      [
+       -35.9997,
+       -53.8416
+      ],
+      [
+       -36.51,
+       -54.281
+      ]
+     ]
+    },
+    "plymouth": {
+     "active": true
+    },
+    "buenosaires": {
+     "active": true
+    },
+    "grytviken": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "pack",
+   "title": "Into the Weddell pack",
+   "time": "December 1914 - January 1915",
+   "narrative": "Pack ice appeared as far north as 57 degrees south, earlier than Shackleton had hoped, and the ship spent days stopped or threading leads. From 22 December the way opened and she ran deep into the Weddell Sea. In the second week of January she skirted the ice cliffs of Coats Land and named the Caird Coast. Vahsel Bay, the intended base, lay beyond; a glacier bay passed on 15 January was judged too far north, a choice Shackleton later regretted.",
+   "positions": {
+    "endurance": {
+     "at": [
+      -31.5,
+      -76.567
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "endurance",
+     "type": "sail",
+     "path": [
+      [
+       -36.51,
+       -54.281
+      ],
+      [
+       -34.0,
+       -56.0
+      ],
+      [
+       -30.0,
+       -60.0
+      ],
+      [
+       -27.0,
+       -64.0
+      ],
+      [
+       -26.0,
+       -69.0
+      ],
+      [
+       -28.5,
+       -73.0
+      ],
+      [
+       -31.5,
+       -76.567
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 12,
+    "end": {
+     "year": 1915,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -31.0,
+     -69.0
+    ],
+    "zoom": 2.9
+   },
+   "entities": [
+    {
+     "name": "Weddell Sea",
+     "wikidata": "Q173343",
+     "role": "sea of the attempt"
+    },
+    {
+     "name": "Ernest Shackleton",
+     "wikidata": "Q957543",
+     "role": "leader"
+    }
+   ],
+   "features": {
+    "packroute": {
+     "active": true,
+     "line": [
+      [
+       -36.51,
+       -54.281
+      ],
+      [
+       -35.6972,
+       -54.8597
+      ],
+      [
+       -34.8609,
+       -55.4328
+      ],
+      [
+       -34.0,
+       -56.0
+      ],
+      [
+       -33.3931,
+       -56.675
+      ],
+      [
+       -32.7642,
+       -57.3469
+      ],
+      [
+       -32.1118,
+       -58.0156
+      ],
+      [
+       -31.4347,
+       -58.6809
+      ],
+      [
+       -30.7313,
+       -59.3424
+      ],
+      [
+       -30.0,
+       -60.0
+      ],
+      [
+       -29.4605,
+       -60.805
+      ],
+      [
+       -28.8933,
+       -61.6077
+      ],
+      [
+       -28.2959,
+       -62.4079
+      ],
+      [
+       -27.6658,
+       -63.2054
+      ],
+      [
+       -27.0,
+       -64.0
+      ],
+      [
+       -26.8594,
+       -64.8337
+      ],
+      [
+       -26.7098,
+       -65.6673
+      ],
+      [
+       -26.5502,
+       -66.5008
+      ],
+      [
+       -26.3796,
+       -67.3341
+      ],
+      [
+       -26.1967,
+       -68.1671
+      ],
+      [
+       -26.0,
+       -69.0
+      ],
+      [
+       -26.4236,
+       -69.8025
+      ],
+      [
+       -26.8808,
+       -70.6039
+      ],
+      [
+       -27.3757,
+       -71.4041
+      ],
+      [
+       -27.9135,
+       -72.2028
+      ],
+      [
+       -28.5,
+       -73.0
+      ],
+      [
+       -28.9972,
+       -73.7163
+      ],
+      [
+       -29.5388,
+       -74.4314
+      ],
+      [
+       -30.1312,
+       -75.145
+      ],
+      [
+       -30.7819,
+       -75.857
+      ],
+      [
+       -31.5,
+       -76.567
+      ]
+     ]
+    },
+    "vahsel": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ross",
+   "title": "The Ross Sea party across the continent",
+   "time": "January 1915 - January 1917",
+   "narrative": "On the far side of Antarctica a second ship, Aurora, reached McMurdo Sound on 15 January 1915 to lay depots for a crossing that was never to happen. In May she broke from her moorings in a gale and drifted away in the ice, leaving the shore party short of supplies. They still laid the depots to the foot of the Beardmore Glacier. Chaplain Spencer-Smith died, and Mackintosh and Hayward vanished on the sea ice in May 1916. The survivors were taken off by Aurora in January 1917.",
+   "positions": {
+    "endurance": {
+     "state": "hidden"
+    },
+    "rossparty": {
+     "at": [
+      166.639,
+      -77.846
+     ]
+    },
+    "aurora": {
+     "at": [
+      166.412,
+      -77.639
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rossparty",
+     "type": "march",
+     "path": [
+      [
+       166.412,
+       -77.639
+      ],
+      [
+       166.639,
+       -77.846
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 1,
+    "end": {
+     "year": 1917,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     166.5,
+     -76.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Ross Sea party",
+     "wikidata": "Q1514447",
+     "role": "supply depot party"
+    },
+    {
+     "name": "Aeneas Mackintosh",
+     "wikidata": "Q380910",
+     "role": "commander of the Ross Sea party"
+    }
+   ],
+   "features": {
+    "capeevans": {
+     "active": true
+    },
+    "hutpoint": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "trapped",
+   "title": "Beset, and drifting north",
+   "time": "February - August 1915",
+   "narrative": "On 18 January 1915 the ship stopped for good at 76 degrees 34 minutes south, and by 24 February Shackleton accepted a winter in the pack. The dogs went into ice kennels and the ship became winter quarters. At the end of March the drift had carried them just 95 miles since January, but it quickened with the season. By May the position was 75 degrees 23 minutes south, 42 degrees 14 minutes west. On 1 August the floe began to break up around the hull.",
+   "positions": {
+    "rossparty": {
+     "state": "hidden"
+    },
+    "aurora": {
+     "state": "hidden"
+    },
+    "endurance": {
+     "at": [
+      -42.233,
+      -75.383
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "endurance",
+     "type": "sail",
+     "path": [
+      [
+       -31.5,
+       -76.567
+      ],
+      [
+       -33.5,
+       -76.967
+      ],
+      [
+       -42.233,
+       -75.383
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 2,
+    "end": {
+     "year": 1915,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -40.0,
+     -73.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Weddell Sea",
+     "wikidata": "Q173343",
+     "role": "the drifting pack"
+    },
+    {
+     "name": "Frank Worsley",
+     "wikidata": "Q1230344",
+     "role": "captain of Endurance"
+    }
+   ],
+   "features": {
+    "drift": {
+     "active": true,
+     "line": [
+      [
+       -31.5,
+       -76.567
+      ],
+      [
+       -32.4852,
+       -76.7689
+      ],
+      [
+       -33.5,
+       -76.967
+      ],
+      [
+       -34.701,
+       -76.7866
+      ],
+      [
+       -35.8698,
+       -76.6007
+      ],
+      [
+       -37.0067,
+       -76.4096
+      ],
+      [
+       -38.1123,
+       -76.2135
+      ],
+      [
+       -39.187,
+       -76.0126
+      ],
+      [
+       -40.2317,
+       -75.807
+      ],
+      [
+       -41.2467,
+       -75.5971
+      ],
+      [
+       -42.233,
+       -75.383
+      ]
+     ]
+    },
+    "pack": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "crushed",
+   "title": "The ship is crushed",
+   "time": "September - November 1915",
+   "narrative": "The worst squeeze came on 30 September. On 24 October the starboard side was forced against a floe, the hull bent and splintered, and sea water poured in. Stores and three lifeboats were lowered onto the ice. On 27 October, at 69 degrees 05 minutes south, 51 degrees 30 minutes west, with temperatures below minus 26 degrees Celsius, Shackleton ordered the ship abandoned. A first march west with two boats on sledges gained about two miles in three days, and they settled at Ocean Camp. Endurance sank on 21 November.",
+   "positions": {
+    "endurance": {
+     "at": [
+      -51.5,
+      -69.083
+     ],
+     "state": "sunk"
+    },
+    "party": {
+     "at": [
+      -51.5,
+      -69.083
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "endurance",
+     "type": "sail",
+     "path": [
+      [
+       -42.233,
+       -75.383
+      ],
+      [
+       -47.0,
+       -72.0
+      ],
+      [
+       -51.5,
+       -69.083
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 9,
+    "end": {
+     "year": 1915,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -48.0,
+     -70.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Endurance",
+     "wikidata": "Q911858",
+     "role": "the ship"
+    },
+    {
+     "name": "Ernest Shackleton",
+     "wikidata": "Q957543",
+     "role": "leader"
+    },
+    {
+     "name": "Frank Hurley",
+     "wikidata": "Q958587",
+     "role": "photographer"
+    }
+   ],
+   "features": {
+    "drift": {
+     "line": [
+      [
+       -31.5,
+       -76.567
+      ],
+      [
+       -32.4852,
+       -76.7689
+      ],
+      [
+       -33.5,
+       -76.967
+      ],
+      [
+       -34.701,
+       -76.7866
+      ],
+      [
+       -35.8698,
+       -76.6007
+      ],
+      [
+       -37.0067,
+       -76.4096
+      ],
+      [
+       -38.1123,
+       -76.2135
+      ],
+      [
+       -39.187,
+       -76.0126
+      ],
+      [
+       -40.2317,
+       -75.807
+      ],
+      [
+       -41.2467,
+       -75.5971
+      ],
+      [
+       -42.233,
+       -75.383
+      ],
+      [
+       -42.7529,
+       -75.0802
+      ],
+      [
+       -43.2525,
+       -74.7763
+      ],
+      [
+       -43.733,
+       -74.4714
+      ],
+      [
+       -44.1954,
+       -74.1654
+      ],
+      [
+       -44.6407,
+       -73.8585
+      ],
+      [
+       -45.0698,
+       -73.5507
+      ],
+      [
+       -45.4835,
+       -73.2421
+      ],
+      [
+       -45.8827,
+       -72.9327
+      ],
+      [
+       -46.268,
+       -72.6225
+      ],
+      [
+       -46.6402,
+       -72.3116
+      ],
+      [
+       -47.0,
+       -72.0
+      ],
+      [
+       -47.5118,
+       -71.7136
+      ],
+      [
+       -48.0083,
+       -71.4258
+      ],
+      [
+       -48.4901,
+       -71.1369
+      ],
+      [
+       -48.9579,
+       -70.8467
+      ],
+      [
+       -49.4122,
+       -70.5553
+      ],
+      [
+       -49.8536,
+       -70.2629
+      ],
+      [
+       -50.2826,
+       -69.9694
+      ],
+      [
+       -50.6997,
+       -69.6749
+      ],
+      [
+       -51.1053,
+       -69.3794
+      ],
+      [
+       -51.5,
+       -69.083
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "camps",
+   "title": "Ocean Camp and Patience Camp",
+   "time": "November 1915 - April 1916",
+   "narrative": "The ice carried the camp north at times seven miles a day. A second march began on 23 December, but twelve miles of hauling cost a week and Shackleton halted it on 29 December: three hundred days to reach land. Patience Camp became home for over three months. The dogs were shot, seal meat became the staple, and by 17 March the floe lay level with Paulet Island but about 60 nautical miles to its east, too far across broken ice to reach.",
+   "positions": {
+    "party": {
+     "at": [
+      -53.6,
+      -63.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "party",
+     "type": "sail",
+     "path": [
+      [
+       -51.5,
+       -69.083
+      ],
+      [
+       -52.0,
+       -67.0
+      ],
+      [
+       -53.6,
+       -63.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 11,
+    "end": {
+     "year": 1916,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -53.0,
+     -66.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Ernest Shackleton",
+     "wikidata": "Q957543",
+     "role": "leader"
+    },
+    {
+     "name": "Harry McNish",
+     "wikidata": "Q1379316",
+     "role": "carpenter"
+    }
+   ],
+   "features": {
+    "camps": {
+     "active": true,
+     "line": [
+      [
+       -51.5,
+       -69.083
+      ],
+      [
+       -51.5898,
+       -68.7359
+      ],
+      [
+       -51.6768,
+       -68.3888
+      ],
+      [
+       -51.7613,
+       -68.0417
+      ],
+      [
+       -51.8432,
+       -67.6945
+      ],
+      [
+       -51.9227,
+       -67.3473
+      ],
+      [
+       -52.0,
+       -67.0
+      ],
+      [
+       -52.1797,
+       -66.6608
+      ],
+      [
+       -52.3544,
+       -66.3214
+      ],
+      [
+       -52.5246,
+       -65.9818
+      ],
+      [
+       -52.6902,
+       -65.6421
+      ],
+      [
+       -52.8516,
+       -65.3021
+      ],
+      [
+       -53.0089,
+       -64.962
+      ],
+      [
+       -53.1622,
+       -64.6217
+      ],
+      [
+       -53.3117,
+       -64.2813
+      ],
+      [
+       -53.4576,
+       -63.9407
+      ],
+      [
+       -53.6,
+       -63.6
+      ]
+     ]
+    },
+    "paulet": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "boats",
+   "title": "Three boats to Elephant Island",
+   "time": "April 1916",
+   "narrative": "On 8 April the floe split under the camp. Next afternoon three boats were launched: Shackleton in the James Caird, Worsley in the Dudley Docker and Crean effectively commanding the Stancomb Wills. They worked through leads, hauled out onto floes at night and soaked in icy water. On 14 April they lay off Elephant Island, whose south-east shore was cliff and glacier. They rounded to a narrow beach on the north side, then moved a few miles west to a spit later named Cape Wild.",
+   "positions": {
+    "endurance": {
+     "state": "hidden"
+    },
+    "party": {
+     "at": [
+      -54.861,
+      -61.098
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "party",
+     "type": "sail",
+     "path": [
+      [
+       -53.6,
+       -63.6
+      ],
+      [
+       -53.8,
+       -62.4
+      ],
+      [
+       -54.5,
+       -61.5
+      ],
+      [
+       -54.861,
+       -61.098
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 4,
+    "end": {
+     "year": 1916,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -54.0,
+     -62.2
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Elephant Island",
+     "wikidata": "Q988689",
+     "role": "first landfall"
+    },
+    {
+     "name": "Thomas Crean",
+     "wikidata": "Q470767",
+     "role": "commanded the Stancomb Wills"
+    },
+    {
+     "name": "Frank Wild",
+     "wikidata": "Q591807",
+     "role": "found the Cape Wild site"
+    }
+   ],
+   "features": {
+    "boatroute": {
+     "active": true,
+     "line": [
+      [
+       -53.6,
+       -63.6
+      ],
+      [
+       -53.7021,
+       -63.0
+      ],
+      [
+       -53.8,
+       -62.4
+      ],
+      [
+       -54.1552,
+       -61.9504
+      ],
+      [
+       -54.5,
+       -61.5
+      ],
+      [
+       -54.861,
+       -61.098
+      ]
+     ]
+    },
+    "elephant": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "island",
+   "title": "Waiting under the boats",
+   "time": "April - August 1916",
+   "narrative": "With winter closing in the men upturned two boats on stone walls to make a hut some five feet high. Wild took command and kept the men to routines of lookout, cooking, hunting and Saturday concerts. Blackborow's frostbitten toes were amputated on 15 June. By 23 August the pack lay dense around the island, food was short and Wild was considering a boat trip to Deception Island in October.",
+   "positions": {
+    "party": {
+     "state": "hidden"
+    },
+    "wildgroup": {
+     "at": [
+      -54.861,
+      -61.098
+     ]
+    }
+   },
+   "date": {
+    "year": 1916,
+    "month": 4,
+    "end": {
+     "year": 1916,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -54.9,
+     -61.1
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Elephant Island",
+     "wikidata": "Q988689",
+     "role": "refuge"
+    },
+    {
+     "name": "Frank Wild",
+     "wikidata": "Q591807",
+     "role": "in command"
+    },
+    {
+     "name": "Perce Blackborow",
+     "wikidata": "Q599469",
+     "role": "lost toes to frostbite"
+    }
+   ]
+  },
+  {
+   "id": "caird",
+   "title": "The voyage of the James Caird",
+   "time": "April - May 1916",
+   "narrative": "Shackleton chose Worsley, Crean, McNish, Vincent and McCarthy for an 800-mile run to South Georgia in the 22.5-foot James Caird, launched 24 April with four weeks of food. Worsley's navigation depended on rare sights of the sun. Ice built up on the hull, a gale on 5 May brought the largest waves Shackleton had seen in 26 years at sea, and South Georgia was sighted on 8 May. Hurricane winds delayed the landing at King Haakon Bay until 10 May.",
+   "positions": {
+    "caird": {
+     "at": [
+      -37.353,
+      -54.166
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caird",
+     "type": "sail",
+     "path": [
+      [
+       -54.861,
+       -61.098
+      ],
+      [
+       -53.0,
+       -60.0
+      ],
+      [
+       -47.0,
+       -57.5
+      ],
+      [
+       -41.5,
+       -56.0
+      ],
+      [
+       -38.8,
+       -55.0
+      ],
+      [
+       -37.353,
+       -54.166
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 4,
+    "end": {
+     "year": 1916,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -46.0,
+     -57.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Voyage of the James Caird",
+     "wikidata": "Q2143633",
+     "role": "the boat journey"
+    },
+    {
+     "name": "Frank Worsley",
+     "wikidata": "Q1230344",
+     "role": "navigator"
+    },
+    {
+     "name": "South Georgia",
+     "wikidata": "Q1137202",
+     "role": "destination",
+     "show": true
+    }
+   ],
+   "features": {
+    "cairdroute": {
+     "active": true,
+     "line": [
+      [
+       -54.861,
+       -61.098
+      ],
+      [
+       -53.9147,
+       -60.5522
+      ],
+      [
+       -53.0,
+       -60.0
+      ],
+      [
+       -51.73,
+       -59.5228
+      ],
+      [
+       -50.4959,
+       -59.0337
+      ],
+      [
+       -49.2968,
+       -58.5331
+      ],
+      [
+       -48.1318,
+       -58.0217
+      ],
+      [
+       -47.0,
+       -57.5
+      ],
+      [
+       -45.5839,
+       -57.1479
+      ],
+      [
+       -44.195,
+       -56.7803
+      ],
+      [
+       -42.8337,
+       -56.3974
+      ],
+      [
+       -41.5,
+       -56.0
+      ],
+      [
+       -40.5847,
+       -55.6733
+      ],
+      [
+       -39.6848,
+       -55.3399
+      ],
+      [
+       -38.8,
+       -55.0
+      ],
+      [
+       -38.0691,
+       -54.5852
+      ],
+      [
+       -37.353,
+       -54.166
+      ]
+     ]
+    },
+    "kinghaakon": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "crossing",
+   "title": "Across South Georgia",
+   "time": "May 1916",
+   "narrative": "The boat was no longer fit for another sea passage, so Shackleton, Worsley and Crean left the others at Peggotty Camp and crossed the island's unmapped interior on foot, setting out about 3 a.m. on 19 May in clear weather. The goal was Stromness, the whaling station where Endurance had last called, about 26 miles away over the Allardyce Range. Prince Olav Harbour lay nearer, but was thought empty in winter.",
+   "positions": {
+    "caird": {
+     "state": "hidden"
+    },
+    "wildgroup": {
+     "state": "hidden"
+    },
+    "crossing": {
+     "at": [
+      -36.712,
+      -54.16
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "crossing",
+     "type": "march",
+     "path": [
+      [
+       -37.05,
+       -54.19
+      ],
+      [
+       -36.92,
+       -54.17
+      ],
+      [
+       -36.8,
+       -54.14
+      ],
+      [
+       -36.712,
+       -54.16
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 5,
+    "end": {
+     "year": 1916,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -37.2,
+     -54.2
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Thomas Crean",
+     "wikidata": "Q470767",
+     "role": "crossed the island"
+    },
+    {
+     "name": "Frank Worsley",
+     "wikidata": "Q1230344",
+     "role": "crossed the island"
+    },
+    {
+     "name": "South Georgia",
+     "wikidata": "Q1137202",
+     "role": "the island",
+     "show": true
+    }
+   ],
+   "features": {
+    "crossroute": {
+     "active": true,
+     "line": [
+      [
+       -37.05,
+       -54.19
+      ],
+      [
+       -36.92,
+       -54.17
+      ],
+      [
+       -36.8,
+       -54.14
+      ],
+      [
+       -36.712,
+       -54.16
+      ]
+     ]
+    },
+    "stromness": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "attempts",
+   "title": "Three failed rescue attempts",
+   "time": "May - July 1916",
+   "narrative": "Worsley guided a whaler to Peggotty Camp, and all six of the James Caird party were safe by 21 May. Shackleton then needed a ship. The whaler Southern Sky left on 22 May but met pack 70 miles short of Elephant Island and went to Port Stanley. A trawler lent by Uruguay sailed on 10 June, and the schooner Emma left Punta Arenas on 12 July. The pack turned both back, and the Admiralty offered nothing before October.",
+   "positions": {
+    "rescue": {
+     "at": [
+      -52.5,
+      -60.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rescue",
+     "type": "sail",
+     "path": [
+      [
+       -36.712,
+       -54.16
+      ],
+      [
+       -40.0,
+       -53.0
+      ],
+      [
+       -48.0,
+       -57.0
+      ],
+      [
+       -52.5,
+       -60.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 5,
+    "end": {
+     "year": 1916,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -52.0,
+     -56.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Port Stanley",
+     "wikidata": "Q12245",
+     "role": "refuge of the first attempt"
+    },
+    {
+     "name": "Punta Arenas",
+     "wikidata": "Q51599",
+     "role": "base of later attempts"
+    },
+    {
+     "name": "Ernest Shackleton",
+     "wikidata": "Q957543",
+     "role": "organised the rescue"
+    }
+   ],
+   "features": {
+    "attemptroute": {
+     "active": true,
+     "line": [
+      [
+       -36.712,
+       -54.16
+      ],
+      [
+       -37.8281,
+       -53.7834
+      ],
+      [
+       -38.924,
+       -53.3966
+      ],
+      [
+       -40.0,
+       -53.0
+      ],
+      [
+       -41.0475,
+       -53.6022
+      ],
+      [
+       -42.1252,
+       -54.195
+      ],
+      [
+       -43.2339,
+       -54.7779
+      ],
+      [
+       -44.3747,
+       -55.3504
+      ],
+      [
+       -45.5487,
+       -55.9119
+      ],
+      [
+       -46.7568,
+       -56.462
+      ],
+      [
+       -48.0,
+       -57.0
+      ],
+      [
+       -48.8399,
+       -57.6122
+      ],
+      [
+       -49.7084,
+       -58.2187
+      ],
+      [
+       -50.6069,
+       -58.819
+      ],
+      [
+       -51.537,
+       -59.4129
+      ],
+      [
+       -52.5,
+       -60.0
+      ]
+     ]
+    },
+    "stanley": {
+     "active": true
+    },
+    "puntaarenas": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "yelcho",
+   "title": "Yelcho reaches the island",
+   "time": "August 1916",
+   "narrative": "After more than three months Shackleton persuaded the Chilean Navy to lend the small steam tug Yelcho. Captain Luis Pardo sailed from Punta Arenas on 25 August 1916. This time the seas were open. In thick fog the ship came up to Elephant Island, and at 11:40 a.m. on 30 August the fog lifted and the camp was seen. Within an hour all the men on the island were aboard and bound for Punta Arenas.",
+   "positions": {
+    "rescue": {
+     "state": "hidden"
+    },
+    "crossing": {
+     "state": "hidden"
+    },
+    "yelcho": {
+     "at": [
+      -54.861,
+      -61.098
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "yelcho",
+     "type": "sail",
+     "path": [
+      [
+       -70.908,
+       -53.163
+      ],
+      [
+       -69.6,
+       -52.65
+      ],
+      [
+       -68.2,
+       -52.35
+      ],
+      [
+       -65.0,
+       -55.0
+      ],
+      [
+       -60.0,
+       -58.5
+      ],
+      [
+       -56.0,
+       -60.6
+      ],
+      [
+       -54.861,
+       -61.098
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 8,
+    "end": {
+     "year": 1916,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -62.0,
+     -57.5
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Luis Pardo",
+     "wikidata": "Q927454",
+     "role": "captain of Yelcho"
+    },
+    {
+     "name": "Chilean Navy",
+     "wikidata": "Q208711",
+     "role": "lent the Yelcho"
+    },
+    {
+     "name": "Elephant Island",
+     "wikidata": "Q988689",
+     "role": "the rescue",
+     "show": true
+    }
+   ],
+   "features": {
+    "yelchoroute": {
+     "active": true,
+     "line": [
+      [
+       -70.908,
+       -53.163
+      ],
+      [
+       -70.2501,
+       -52.9083
+      ],
+      [
+       -69.6,
+       -52.65
+      ],
+      [
+       -68.8976,
+       -52.5021
+      ],
+      [
+       -68.2,
+       -52.35
+      ],
+      [
+       -67.4372,
+       -53.0203
+      ],
+      [
+       -66.6503,
+       -53.6857
+      ],
+      [
+       -65.8384,
+       -54.3456
+      ],
+      [
+       -65.0,
+       -55.0
+      ],
+      [
+       -64.0727,
+       -55.7155
+      ],
+      [
+       -63.1109,
+       -56.4237
+      ],
+      [
+       -62.1129,
+       -57.1242
+      ],
+      [
+       -61.0766,
+       -57.8165
+      ],
+      [
+       -60.0,
+       -58.5
+      ],
+      [
+       -59.0462,
+       -59.0362
+      ],
+      [
+       -58.0624,
+       -59.5652
+      ],
+      [
+       -57.0474,
+       -60.0866
+      ],
+      [
+       -56.0,
+       -60.6
+      ],
+      [
+       -54.861,
+       -61.098
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "Home, and the end of the Ross Sea party",
+   "time": "January 1917",
+   "narrative": "Every man of the Weddell Sea party had come through alive. Elsewhere the cost was heavier. On 10 January 1917 the refitted Aurora reached Cape Evans to take off the Ross Sea party, having been held back by lack of money. Shackleton sailed in her as a supernumerary officer, since the governments that financed the relief had denied him command. Three men of that party had died. The crossing was never attempted, but the survival is the expedition's lasting record.",
+   "positions": {
+    "yelcho": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "aurora",
+     "type": "sail",
+     "path": [
+      [
+       166.3,
+       -77.2
+      ],
+      [
+       166.412,
+       -77.639
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1917,
+    "month": 1,
+    "end": {
+     "year": 1917,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     166.5,
+     -76.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Ross Sea party",
+     "wikidata": "Q1514447",
+     "role": "relieved"
+    },
+    {
+     "name": "Ernest Shackleton",
+     "wikidata": "Q957543",
+     "role": "joined the relief ship"
+    }
+   ]
+  }
+ ]
+}

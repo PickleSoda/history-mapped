@@ -1,0 +1,4488 @@
+{
+ "schema": 3,
+ "slug": "protestant-reformation",
+ "kind": "diffusion",
+ "entity": {
+  "name": "Reformation",
+  "wikidata": "Q12562"
+ },
+ "title": "The Protestant Reformation, 1517-1648",
+ "date_label": "1517-1648",
+ "year": 1517,
+ "period": {
+  "start": {
+   "year": 1517,
+   "month": 10
+  },
+  "end": {
+   "year": 1648,
+   "month": 10
+  }
+ },
+ "camera": {
+  "center": [
+   10.0,
+   50.0
+  ],
+  "zoom": 4.0
+ },
+ "intro": "On 31 October 1517 a Saxon theology professor sent a letter against indulgences to his archbishop, and within a generation Western Christianity had split. This story follows how the movement travelled: from Wittenberg to the Rhine and the princes of the Empire, to Zurich and then Calvin's Geneva, up to Denmark and Sweden under their kings, across the Channel to England, and by Geneva's influence to France, the Netherlands and Scotland. It also marks the Catholic answer at Trent, the peace of Augsburg, and the Peace of Westphalia of 1648, which many take as the end of the era. The shaded areas are schematic zones, not borders.",
+ "outcome": "By 1648 Western Europe was divided into Catholic, Lutheran, Reformed and Anglican territories, and princes largely decided their subjects' religion.",
+ "uncertainty": "Every spread route is a schematic line from a source city to a destination, not a travelled road, except Luther's trip to Worms and Calvin's flight to Basel, whose waypoints are reconstructed. All shaded regions are conjectural hulls around named towns, not borders. The Kappel battle point is approximate. Scholars disagree on when the Reformation era ends; 1648 is one convention. Trans-Pacific or overseas spread is left out of this story.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Lutheran",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Reformed",
+   "style": "fill"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Anglican",
+   "style": "fill"
+  },
+  {
+   "swatch": "#6b7280",
+   "label": "Catholic (schematic)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Spread route (schematic)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Reformation - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reformation",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "lu",
+   "name": "Lutheran",
+   "color": "#b45309"
+  },
+  {
+   "id": "rf",
+   "name": "Reformed",
+   "color": "#1d4ed8"
+  },
+  {
+   "id": "an",
+   "name": "Anglican",
+   "color": "#7c3aed"
+  },
+  {
+   "id": "ca",
+   "name": "Catholic",
+   "color": "#6b7280"
+  }
+ ],
+ "units": [
+  {
+   "id": "luther",
+   "side": "lu",
+   "kind": "group",
+   "label": "Luther"
+  },
+  {
+   "id": "calvin",
+   "side": "rf",
+   "kind": "group",
+   "label": "Calvin"
+  }
+ ],
+ "features": [
+  {
+   "id": "wittenberg",
+   "kind": "city",
+   "label": "Wittenberg",
+   "at": [
+    12.643,
+    51.866
+   ],
+   "active": false,
+   "entity": {
+    "name": "Wittenberg"
+   }
+  },
+  {
+   "id": "rome",
+   "kind": "city",
+   "label": "Rome",
+   "at": [
+    12.483,
+    41.893
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rome"
+   }
+  },
+  {
+   "id": "worms",
+   "kind": "city",
+   "label": "Worms",
+   "at": [
+    8.362,
+    49.63
+   ],
+   "active": false,
+   "entity": {
+    "name": "Worms"
+   }
+  },
+  {
+   "id": "zurich",
+   "kind": "city",
+   "label": "Zurich",
+   "at": [
+    8.541,
+    47.374
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zurich"
+   }
+  },
+  {
+   "id": "konigsberg",
+   "kind": "city",
+   "label": "Konigsberg",
+   "at": [
+    20.51,
+    54.71
+   ],
+   "active": false,
+   "entity": {
+    "name": "Konigsberg"
+   }
+  },
+  {
+   "id": "marburg",
+   "kind": "city",
+   "label": "Marburg",
+   "at": [
+    8.77,
+    50.809
+   ],
+   "active": false,
+   "entity": {
+    "name": "Marburg"
+   }
+  },
+  {
+   "id": "speyer",
+   "kind": "city",
+   "label": "Speyer",
+   "at": [
+    8.434,
+    49.317
+   ],
+   "active": false,
+   "entity": {
+    "name": "Speyer"
+   }
+  },
+  {
+   "id": "copenhagen",
+   "kind": "city",
+   "label": "Copenhagen",
+   "at": [
+    12.57,
+    55.687
+   ],
+   "active": false,
+   "entity": {
+    "name": "Copenhagen"
+   }
+  },
+  {
+   "id": "viborg",
+   "kind": "city",
+   "label": "Viborg",
+   "at": [
+    9.4,
+    56.45
+   ],
+   "active": false,
+   "entity": {
+    "name": "Viborg"
+   }
+  },
+  {
+   "id": "stockholm",
+   "kind": "city",
+   "label": "Stockholm",
+   "at": [
+    18.071,
+    59.325
+   ],
+   "active": false,
+   "entity": {
+    "name": "Stockholm"
+   }
+  },
+  {
+   "id": "nidaros",
+   "kind": "city",
+   "label": "Nidaros",
+   "at": [
+    10.4,
+    63.43
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nidaros"
+   }
+  },
+  {
+   "id": "kappel",
+   "kind": "site",
+   "label": "Kappel, 1531",
+   "at": [
+    8.46,
+    47.24
+   ],
+   "entity": {
+    "name": "Kappel"
+   },
+   "active": false
+  },
+  {
+   "id": "london",
+   "kind": "city",
+   "label": "London",
+   "at": [
+    -0.128,
+    51.507
+   ],
+   "active": false,
+   "entity": {
+    "name": "London"
+   }
+  },
+  {
+   "id": "cambridge",
+   "kind": "city",
+   "label": "Cambridge",
+   "at": [
+    0.12,
+    52.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cambridge"
+   }
+  },
+  {
+   "id": "munster",
+   "kind": "city",
+   "label": "Munster",
+   "at": [
+    7.625,
+    51.963
+   ],
+   "active": false,
+   "entity": {
+    "name": "Munster"
+   }
+  },
+  {
+   "id": "strasbourg",
+   "kind": "city",
+   "label": "Strasbourg",
+   "at": [
+    7.751,
+    48.585
+   ],
+   "active": false,
+   "entity": {
+    "name": "Strasbourg"
+   }
+  },
+  {
+   "id": "noyon",
+   "kind": "city",
+   "label": "Noyon",
+   "at": [
+    3.0,
+    49.58
+   ],
+   "active": false,
+   "entity": {
+    "name": "Noyon"
+   }
+  },
+  {
+   "id": "basel",
+   "kind": "city",
+   "label": "Basel",
+   "at": [
+    7.588,
+    47.558
+   ],
+   "active": false,
+   "entity": {
+    "name": "Basel"
+   }
+  },
+  {
+   "id": "geneva",
+   "kind": "city",
+   "label": "Geneva",
+   "at": [
+    6.15,
+    46.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Geneva",
+    "wikidata": "Q71"
+   }
+  },
+  {
+   "id": "trent",
+   "kind": "city",
+   "label": "Trent",
+   "at": [
+    11.126,
+    46.066
+   ],
+   "active": false,
+   "entity": {
+    "name": "Trent"
+   }
+  },
+  {
+   "id": "augsburg",
+   "kind": "city",
+   "label": "Augsburg",
+   "at": [
+    10.898,
+    48.369
+   ],
+   "active": false,
+   "entity": {
+    "name": "Augsburg",
+    "wikidata": "Q2749"
+   }
+  },
+  {
+   "id": "sibiu",
+   "kind": "city",
+   "label": "Hermannstadt (Sibiu)",
+   "at": [
+    24.15,
+    45.8
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sibiu"
+   }
+  },
+  {
+   "id": "prague",
+   "kind": "city",
+   "label": "Prague",
+   "at": [
+    14.421,
+    50.087
+   ],
+   "active": false,
+   "entity": {
+    "name": "Prague"
+   }
+  },
+  {
+   "id": "edinburgh",
+   "kind": "city",
+   "label": "Edinburgh",
+   "at": [
+    -3.188,
+    55.953
+   ],
+   "active": false,
+   "entity": {
+    "name": "Edinburgh"
+   }
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.35,
+    48.86
+   ],
+   "active": false,
+   "entity": {
+    "name": "Paris"
+   }
+  },
+  {
+   "id": "la-rochelle",
+   "kind": "city",
+   "label": "La Rochelle",
+   "at": [
+    -1.15,
+    46.16
+   ],
+   "active": false,
+   "entity": {
+    "name": "La Rochelle"
+   }
+  },
+  {
+   "id": "antwerp",
+   "kind": "city",
+   "label": "Antwerp",
+   "at": [
+    4.4,
+    51.221
+   ],
+   "active": false,
+   "entity": {
+    "name": "Antwerp"
+   }
+  },
+  {
+   "id": "westphalia",
+   "kind": "site",
+   "label": "Westphalia peace, 1648",
+   "at": [
+    7.628,
+    51.962
+   ],
+   "entity": {
+    "name": "Peace of Westphalia",
+    "wikidata": "Q150995"
+   },
+   "active": false
+  },
+  {
+   "id": "route-worms",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Luther to Worms, 1521",
+   "line": [
+    [
+     12.643,
+     51.866
+    ],
+    [
+     12.5057,
+     51.6031
+    ],
+    [
+     12.37,
+     51.34
+    ],
+    [
+     11.921,
+     51.2217
+    ],
+    [
+     11.4743,
+     51.1017
+    ],
+    [
+     11.03,
+     50.98
+    ],
+    [
+     10.584,
+     50.8384
+    ],
+    [
+     10.1406,
+     50.695
+    ],
+    [
+     9.7,
+     50.55
+    ],
+    [
+     9.3607,
+     50.3215
+    ],
+    [
+     9.0246,
+     50.0919
+    ],
+    [
+     8.6917,
+     49.8614
+    ],
+    [
+     8.362,
+     49.63
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-zurich",
+   "kind": "route",
+   "route_kind": "pilgrimage",
+   "label": "Wittenberg to Zurich",
+   "line": [
+    [
+     12.643,
+     51.866
+    ],
+    [
+     12.4284,
+     51.5715
+    ],
+    [
+     12.2165,
+     51.2767
+    ],
+    [
+     12.0073,
+     50.9815
+    ],
+    [
+     11.8008,
+     50.6859
+    ],
+    [
+     11.5968,
+     50.3899
+    ],
+    [
+     11.3954,
+     50.0936
+    ],
+    [
+     11.1965,
+     49.797
+    ],
+    [
+     11.0,
+     49.5
+    ],
+    [
+     10.6937,
+     49.2416
+    ],
+    [
+     10.3906,
+     48.9823
+    ],
+    [
+     10.0907,
+     48.7223
+    ],
+    [
+     9.7938,
+     48.4615
+    ],
+    [
+     9.5,
+     48.2
+    ],
+    [
+     9.1769,
+     47.9256
+    ],
+    [
+     8.8573,
+     47.6502
+    ],
+    [
+     8.541,
+     47.374
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-prussia",
+   "kind": "route",
+   "route_kind": "pilgrimage",
+   "label": "Wittenberg to Prussia",
+   "line": [
+    [
+     12.643,
+     51.866
+    ],
+    [
+     13.1148,
+     51.9909
+    ],
+    [
+     13.5892,
+     52.114
+    ],
+    [
+     14.0662,
+     52.2351
+    ],
+    [
+     14.5458,
+     52.3542
+    ],
+    [
+     15.028,
+     52.4715
+    ],
+    [
+     15.5127,
+     52.5867
+    ],
+    [
+     16.0,
+     52.7
+    ],
+    [
+     16.4318,
+     52.9084
+    ],
+    [
+     16.8678,
+     53.1153
+    ],
+    [
+     17.308,
+     53.3206
+    ],
+    [
+     17.7524,
+     53.5242
+    ],
+    [
+     18.2011,
+     53.7262
+    ],
+    [
+     18.6541,
+     53.9264
+    ],
+    [
+     19.1115,
+     54.125
+    ],
+    [
+     19.5732,
+     54.3218
+    ],
+    [
+     20.0394,
+     54.5168
+    ],
+    [
+     20.51,
+     54.71
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-north",
+   "kind": "route",
+   "route_kind": "pilgrimage",
+   "label": "Wittenberg to Denmark and Sweden",
+   "line": [
+    [
+     12.643,
+     51.866
+    ],
+    [
+     12.3211,
+     52.0946
+    ],
+    [
+     11.9959,
+     52.3223
+    ],
+    [
+     11.6674,
+     52.5491
+    ],
+    [
+     11.3354,
+     52.775
+    ],
+    [
+     11.0,
+     53.0
+    ],
+    [
+     10.6662,
+     53.1843
+    ],
+    [
+     10.3296,
+     53.3676
+    ],
+    [
+     9.99,
+     53.55
+    ],
+    [
+     10.0308,
+     53.84
+    ],
+    [
+     10.0722,
+     54.13
+    ],
+    [
+     10.1142,
+     54.42
+    ],
+    [
+     10.1568,
+     54.71
+    ],
+    [
+     10.2,
+     55.0
+    ],
+    [
+     10.6674,
+     55.141
+    ],
+    [
+     11.1381,
+     55.2803
+    ],
+    [
+     11.6121,
+     55.4177
+    ],
+    [
+     12.0894,
+     55.5533
+    ],
+    [
+     12.57,
+     55.687
+    ],
+    [
+     12.8482,
+     55.9509
+    ],
+    [
+     13.1302,
+     56.2142
+    ],
+    [
+     13.4161,
+     56.4768
+    ],
+    [
+     13.706,
+     56.7387
+    ],
+    [
+     14.0,
+     57.0
+    ],
+    [
+     14.3878,
+     57.2825
+    ],
+    [
+     14.7815,
+     57.5638
+    ],
+    [
+     15.1814,
+     57.8438
+    ],
+    [
+     15.5875,
+     58.1226
+    ],
+    [
+     16.0,
+     58.4
+    ],
+    [
+     16.5074,
+     58.6343
+    ],
+    [
+     17.0217,
+     58.8666
+    ],
+    [
+     17.5428,
+     59.0969
+    ],
+    [
+     18.071,
+     59.325
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-england",
+   "kind": "route",
+   "route_kind": "pilgrimage",
+   "label": "Luther's books to England",
+   "line": [
+    [
+     12.643,
+     51.866
+    ],
+    [
+     12.126,
+     51.9206
+    ],
+    [
+     11.6078,
+     51.9729
+    ],
+    [
+     11.0884,
+     52.0229
+    ],
+    [
+     10.5679,
+     52.0706
+    ],
+    [
+     10.0463,
+     52.1161
+    ],
+    [
+     9.5236,
+     52.1592
+    ],
+    [
+     9.0,
+     52.2
+    ],
+    [
+     8.4265,
+     52.1797
+    ],
+    [
+     7.8537,
+     52.1567
+    ],
+    [
+     7.2814,
+     52.1309
+    ],
+    [
+     6.7098,
+     52.1023
+    ],
+    [
+     6.139,
+     52.0709
+    ],
+    [
+     5.5691,
+     52.0368
+    ],
+    [
+     5.0,
+     52.0
+    ],
+    [
+     4.4658,
+     51.9894
+    ],
+    [
+     3.9318,
+     51.9763
+    ],
+    [
+     3.3982,
+     51.9608
+    ],
+    [
+     2.865,
+     51.943
+    ],
+    [
+     2.3322,
+     51.9227
+    ],
+    [
+     1.8,
+     51.9
+    ],
+    [
+     1.2425,
+     52.0027
+    ],
+    [
+     0.6825,
+     52.1027
+    ],
+    [
+     0.12,
+     52.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-calvin",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Calvin to Basel, 1534-36",
+   "line": [
+    [
+     3.0,
+     49.58
+    ],
+    [
+     3.3364,
+     49.3543
+    ],
+    [
+     3.6697,
+     49.1276
+    ],
+    [
+     4.0,
+     48.9
+    ],
+    [
+     4.454,
+     48.7526
+    ],
+    [
+     4.9053,
+     48.6035
+    ],
+    [
+     5.354,
+     48.4526
+    ],
+    [
+     5.8,
+     48.3
+    ],
+    [
+     6.1355,
+     48.1343
+    ],
+    [
+     6.4688,
+     47.9676
+    ],
+    [
+     6.8,
+     47.8
+    ],
+    [
+     7.1949,
+     47.6797
+    ],
+    [
+     7.588,
+     47.558
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-geneva",
+   "kind": "route",
+   "route_kind": "pilgrimage",
+   "label": "Basel to Geneva",
+   "line": [
+    [
+     7.588,
+     47.558
+    ],
+    [
+     7.2924,
+     47.2794
+    ],
+    [
+     7.0,
+     47.0
+    ],
+    [
+     6.7139,
+     46.734
+    ],
+    [
+     6.4306,
+     46.4674
+    ],
+    [
+     6.15,
+     46.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-hungary",
+   "kind": "route",
+   "route_kind": "pilgrimage",
+   "label": "Wittenberg to Transylvania",
+   "line": [
+    [
+     12.643,
+     51.866
+    ],
+    [
+     13.0639,
+     51.6323
+    ],
+    [
+     13.4804,
+     51.3972
+    ],
+    [
+     13.8926,
+     51.1606
+    ],
+    [
+     14.3007,
+     50.9225
+    ],
+    [
+     14.7045,
+     50.683
+    ],
+    [
+     15.1043,
+     50.4422
+    ],
+    [
+     15.5,
+     50.2
+    ],
+    [
+     15.9508,
+     49.9934
+    ],
+    [
+     16.3978,
+     49.785
+    ],
+    [
+     16.8409,
+     49.5749
+    ],
+    [
+     17.2802,
+     49.3632
+    ],
+    [
+     17.7158,
+     49.1498
+    ],
+    [
+     18.1476,
+     48.9348
+    ],
+    [
+     18.5756,
+     48.7182
+    ],
+    [
+     19.0,
+     48.5
+    ],
+    [
+     19.4002,
+     48.3165
+    ],
+    [
+     19.7976,
+     48.1315
+    ],
+    [
+     20.1921,
+     47.9452
+    ],
+    [
+     20.5837,
+     47.7576
+    ],
+    [
+     20.9726,
+     47.5687
+    ],
+    [
+     21.3586,
+     47.3784
+    ],
+    [
+     21.7418,
+     47.1869
+    ],
+    [
+     22.1223,
+     46.9941
+    ],
+    [
+     22.5,
+     46.8
+    ],
+    [
+     22.8348,
+     46.6019
+    ],
+    [
+     23.1672,
+     46.4029
+    ],
+    [
+     23.4972,
+     46.2028
+    ],
+    [
+     23.8248,
+     46.0019
+    ],
+    [
+     24.15,
+     45.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-scot",
+   "kind": "route",
+   "route_kind": "pilgrimage",
+   "label": "Geneva to Scotland",
+   "line": [
+    [
+     6.15,
+     46.2
+    ],
+    [
+     5.7678,
+     46.4296
+    ],
+    [
+     5.3823,
+     46.658
+    ],
+    [
+     4.9936,
+     46.8851
+    ],
+    [
+     4.6016,
+     47.1108
+    ],
+    [
+     4.2063,
+     47.3352
+    ],
+    [
+     3.8076,
+     47.5582
+    ],
+    [
+     3.4055,
+     47.7798
+    ],
+    [
+     3.0,
+     48.0
+    ],
+    [
+     2.7863,
+     48.3103
+    ],
+    [
+     2.5699,
+     48.6202
+    ],
+    [
+     2.3509,
+     48.9297
+    ],
+    [
+     2.1292,
+     49.2388
+    ],
+    [
+     1.9046,
+     49.5475
+    ],
+    [
+     1.6772,
+     49.8557
+    ],
+    [
+     1.4469,
+     50.1635
+    ],
+    [
+     1.2136,
+     50.4708
+    ],
+    [
+     0.9773,
+     50.7776
+    ],
+    [
+     0.7378,
+     51.084
+    ],
+    [
+     0.4952,
+     51.3898
+    ],
+    [
+     0.2493,
+     51.6952
+    ],
+    [
+     0.0,
+     52.0
+    ],
+    [
+     -0.2247,
+     52.3069
+    ],
+    [
+     -0.4524,
+     52.6134
+    ],
+    [
+     -0.6834,
+     52.9195
+    ],
+    [
+     -0.9177,
+     53.2251
+    ],
+    [
+     -1.1554,
+     53.5302
+    ],
+    [
+     -1.3965,
+     53.8349
+    ],
+    [
+     -1.6411,
+     54.139
+    ],
+    [
+     -1.8893,
+     54.4427
+    ],
+    [
+     -2.1413,
+     54.7459
+    ],
+    [
+     -2.397,
+     55.0485
+    ],
+    [
+     -2.6567,
+     55.3505
+    ],
+    [
+     -2.9203,
+     55.6521
+    ],
+    [
+     -3.188,
+     55.953
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-france",
+   "kind": "route",
+   "route_kind": "pilgrimage",
+   "label": "Geneva to France",
+   "line": [
+    [
+     6.15,
+     46.2
+    ],
+    [
+     5.7667,
+     46.2013
+    ],
+    [
+     5.3833,
+     46.2013
+    ],
+    [
+     5.0,
+     46.2
+    ],
+    [
+     4.6302,
+     46.4518
+    ],
+    [
+     4.2569,
+     46.7024
+    ],
+    [
+     3.8802,
+     46.9518
+    ],
+    [
+     3.5,
+     47.2
+    ],
+    [
+     3.3134,
+     47.4775
+    ],
+    [
+     3.1248,
+     47.7546
+    ],
+    [
+     2.9343,
+     48.0314
+    ],
+    [
+     2.7416,
+     48.308
+    ],
+    [
+     2.5469,
+     48.5841
+    ],
+    [
+     2.35,
+     48.86
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-nl",
+   "kind": "route",
+   "route_kind": "pilgrimage",
+   "label": "Geneva to the Netherlands",
+   "line": [
+    [
+     6.15,
+     46.2
+    ],
+    [
+     6.0447,
+     46.5003
+    ],
+    [
+     5.9382,
+     46.8004
+    ],
+    [
+     5.8305,
+     47.1005
+    ],
+    [
+     5.7216,
+     47.4004
+    ],
+    [
+     5.6114,
+     47.7003
+    ],
+    [
+     5.5,
+     48.0
+    ],
+    [
+     5.4194,
+     48.3335
+    ],
+    [
+     5.3378,
+     48.6669
+    ],
+    [
+     5.255,
+     49.0003
+    ],
+    [
+     5.1712,
+     49.3336
+    ],
+    [
+     5.0862,
+     49.6668
+    ],
+    [
+     5.0,
+     50.0
+    ],
+    [
+     4.8529,
+     50.3055
+    ],
+    [
+     4.7039,
+     50.6109
+    ],
+    [
+     4.5529,
+     50.916
+    ],
+    [
+     4.4,
+     51.221
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lutheran",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Lutheran lands",
+   "area": [
+    [
+     11.2581,
+     50.6504
+    ],
+    [
+     10.813,
+     50.6474
+    ],
+    [
+     10.5521,
+     50.7839
+    ],
+    [
+     10.4588,
+     50.9899
+    ],
+    [
+     10.5683,
+     51.1928
+    ],
+    [
+     12.3559,
+     52.1793
+    ],
+    [
+     12.6944,
+     52.2243
+    ],
+    [
+     13.0146,
+     52.1436
+    ],
+    [
+     13.2033,
+     51.9659
+    ],
+    [
+     13.2212,
+     51.8237
+    ],
+    [
+     12.792,
+     51.096
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "lu"
+  },
+  {
+   "id": "reformed",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Reformed (Swiss) lands",
+   "area": [
+    [
+     7.4811,
+     47.2981
+    ],
+    [
+     7.2406,
+     47.425
+    ],
+    [
+     7.1892,
+     47.5777
+    ],
+    [
+     7.3265,
+     47.7624
+    ],
+    [
+     7.5396,
+     47.8258
+    ],
+    [
+     8.726,
+     47.6131
+    ],
+    [
+     8.8913,
+     47.5031
+    ],
+    [
+     8.9373,
+     47.4025
+    ],
+    [
+     8.8505,
+     47.2046
+    ],
+    [
+     8.5839,
+     47.1058
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rf"
+  },
+  {
+   "id": "nordic",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Danish Lutheran church",
+   "area": [
+    [
+     11.1563,
+     54.9215
+    ],
+    [
+     10.8637,
+     54.8859
+    ],
+    [
+     10.505,
+     54.981
+    ],
+    [
+     8.9334,
+     56.2704
+    ],
+    [
+     8.8392,
+     56.5061
+    ],
+    [
+     9.0761,
+     56.7093
+    ],
+    [
+     9.2823,
+     56.758
+    ],
+    [
+     9.615,
+     56.7416
+    ],
+    [
+     12.8045,
+     55.9729
+    ],
+    [
+     13.0544,
+     55.8445
+    ],
+    [
+     13.1038,
+     55.5958
+    ],
+    [
+     12.9134,
+     55.4393
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "lu"
+  },
+  {
+   "id": "sweden",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Swedish church",
+   "area": [
+    [
+     16.9054,
+     58.3673
+    ],
+    [
+     16.5925,
+     58.289
+    ],
+    [
+     16.2494,
+     58.3138
+    ],
+    [
+     15.9358,
+     58.4887
+    ],
+    [
+     15.9105,
+     58.6702
+    ],
+    [
+     17.1323,
+     60.0456
+    ],
+    [
+     17.4178,
+     60.1545
+    ],
+    [
+     17.777,
+     60.1672
+    ],
+    [
+     17.9983,
+     60.1187
+    ],
+    [
+     18.2218,
+     59.9785
+    ],
+    [
+     18.645,
+     59.4416
+    ],
+    [
+     18.6698,
+     59.2506
+    ],
+    [
+     18.4742,
+     59.0874
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "lu"
+  },
+  {
+   "id": "england-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Church of England",
+   "area": [
+    [
+     -1.4048,
+     50.9543
+    ],
+    [
+     -1.8197,
+     50.9974
+    ],
+    [
+     -2.1264,
+     51.1792
+    ],
+    [
+     -2.2185,
+     51.4377
+    ],
+    [
+     -2.0609,
+     51.6837
+    ],
+    [
+     -0.2075,
+     52.6028
+    ],
+    [
+     0.0833,
+     52.6491
+    ],
+    [
+     0.5154,
+     52.5794
+    ],
+    [
+     0.8001,
+     52.3706
+    ],
+    [
+     0.8534,
+     52.1911
+    ],
+    [
+     0.4527,
+     51.241
+    ],
+    [
+     0.0984,
+     51.0802
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "an"
+  },
+  {
+   "id": "scotland-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Scottish Reformation",
+   "area": [
+    [
+     -2.567,
+     55.7474
+    ],
+    [
+     -2.8701,
+     55.59
+    ],
+    [
+     -3.1368,
+     55.5493
+    ],
+    [
+     -4.118,
+     55.6143
+    ],
+    [
+     -4.5407,
+     55.8134
+    ],
+    [
+     -4.6197,
+     56.0447
+    ],
+    [
+     -4.3519,
+     56.3169
+    ],
+    [
+     -2.9473,
+     56.922
+    ],
+    [
+     -2.3962,
+     57.0007
+    ],
+    [
+     -1.9079,
+     56.8413
+    ],
+    [
+     -1.7736,
+     56.5396
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rf"
+  },
+  {
+   "id": "france-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Huguenot strongholds",
+   "area": [
+    [
+     5.6453,
+     46.0467
+    ],
+    [
+     5.7349,
+     45.6829
+    ],
+    [
+     5.518,
+     45.3466
+    ],
+    [
+     5.2381,
+     45.1958
+    ],
+    [
+     4.7214,
+     45.1361
+    ],
+    [
+     -1.3705,
+     45.5497
+    ],
+    [
+     -1.8074,
+     45.7273
+    ],
+    [
+     -2.0589,
+     46.1593
+    ],
+    [
+     -1.9181,
+     46.499
+    ],
+    [
+     -1.5312,
+     46.7319
+    ],
+    [
+     3.5414,
+     48.1289
+    ],
+    [
+     3.9154,
+     48.0643
+    ],
+    [
+     4.2175,
+     47.9039
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rf"
+  },
+  {
+   "id": "nl-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Reformed Netherlands",
+   "area": [
+    [
+     5.7861,
+     50.8885
+    ],
+    [
+     3.6787,
+     50.4405
+    ],
+    [
+     3.3705,
+     50.5071
+    ],
+    [
+     3.1698,
+     50.6704
+    ],
+    [
+     3.1309,
+     50.8074
+    ],
+    [
+     3.2309,
+     51.0047
+    ],
+    [
+     4.0915,
+     51.5248
+    ],
+    [
+     4.4133,
+     51.5806
+    ],
+    [
+     5.522,
+     51.5595
+    ],
+    [
+     5.7434,
+     51.526
+    ],
+    [
+     5.994,
+     51.3843
+    ],
+    [
+     6.0549,
+     51.109
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rf"
+  },
+  {
+   "id": "hungary",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Transylvanian Saxons",
+   "area": [
+    [
+     23.0632,
+     46.3033
+    ],
+    [
+     22.9774,
+     46.5036
+    ],
+    [
+     23.1337,
+     46.7571
+    ],
+    [
+     23.4042,
+     46.8537
+    ],
+    [
+     23.7977,
+     46.796
+    ],
+    [
+     24.632,
+     45.9295
+    ],
+    [
+     24.6531,
+     45.7211
+    ],
+    [
+     24.5712,
+     45.593
+    ],
+    [
+     24.2392,
+     45.4457
+    ],
+    [
+     23.8557,
+     45.5049
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "lu"
+  },
+  {
+   "id": "catholic",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Catholic south (schematic)",
+   "area": [
+    [
+     10.8314,
+     48.155
+    ],
+    [
+     11.0852,
+     48.4549
+    ],
+    [
+     11.4529,
+     48.5486
+    ],
+    [
+     11.9448,
+     48.4384
+    ],
+    [
+     12.172,
+     48.1292
+    ],
+    [
+     11.7399,
+     45.9235
+    ],
+    [
+     11.5224,
+     45.711
+    ],
+    [
+     11.1736,
+     45.6176
+    ],
+    [
+     10.7056,
+     45.7246
+    ],
+    [
+     10.4801,
+     46.0308
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ca"
+  }
+ ],
+ "steps": [
+  {
+   "id": "theses",
+   "title": "Wittenberg, 1517",
+   "time": "Autumn 1517",
+   "narrative": "A theology professor at Wittenberg, Martin Luther, was shocked by the sale of indulgences to pay for St. Peter's in Rome, which the Dominican Johann Tetzel pushed with unusual zeal. In September 1517 he attacked the idea that people earn justification, and on 31 October he sent his Ninety-five Theses to Archbishop Albert of Brandenburg. Rome at first treated it as a quarrel among friars. The map starts at one small Saxon university town.",
+   "positions": {
+    "luther": {
+     "at": [
+      12.643,
+      51.866
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "luther",
+     "type": "march",
+     "path": [
+      [
+       12.643,
+       51.866
+      ],
+      [
+       12.643,
+       51.866
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.0,
+      52.2
+     ],
+     "text": "Ninety-five Theses, 31 Oct 1517",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1517,
+    "month": 10,
+    "end": {
+     "year": 1517,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     11.0,
+     50.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Martin Luther",
+     "wikidata": "Q9554",
+     "role": "professor at Wittenberg"
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "role": "the realm of Luther's Saxony",
+     "show": true
+    },
+    {
+     "name": "Catholic Church",
+     "wikidata": "Q9592",
+     "role": "the church he challenged"
+    }
+   ],
+   "features": {
+    "wittenberg": {
+     "active": true,
+     "state": "founded"
+    },
+    "rome": {
+     "active": true
+    },
+    "lutheran": {
+     "active": true,
+     "area": [
+      [
+       11.2581,
+       50.6504
+      ],
+      [
+       10.813,
+       50.6474
+      ],
+      [
+       10.5521,
+       50.7839
+      ],
+      [
+       10.4588,
+       50.9899
+      ],
+      [
+       10.5683,
+       51.1928
+      ],
+      [
+       12.3559,
+       52.1793
+      ],
+      [
+       12.6944,
+       52.2243
+      ],
+      [
+       13.0146,
+       52.1436
+      ],
+      [
+       13.2033,
+       51.9659
+      ],
+      [
+       13.2212,
+       51.8237
+      ],
+      [
+       12.792,
+       51.096
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "worms",
+   "title": "A message in print",
+   "time": "1518-1522",
+   "narrative": "Printing carried Luther's ideas beyond Saxony faster than Rome could answer. Luther's case went to the Roman Curia, and in 1521 he was brought before the emperor and the Diet at Worms, a town on the Rhine far from his own prince's lands. The reformer's ideas had already reached preachers in the cities, and in the German-speaking south a second voice was rising: Zwingli, who said he had preached the Gospel at Zurich since 1516 and who broke the Lenten fast there in 1522.",
+   "positions": {
+    "luther": {
+     "at": [
+      8.362,
+      49.63
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "luther",
+     "type": "march",
+     "path": [
+      [
+       12.643,
+       51.866
+      ],
+      [
+       12.37,
+       51.34
+      ],
+      [
+       11.03,
+       50.98
+      ],
+      [
+       9.7,
+       50.55
+      ],
+      [
+       8.362,
+       49.63
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1518,
+    "month": 1,
+    "end": {
+     "year": 1522,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     49.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Martin Luther",
+     "wikidata": "Q9554",
+     "role": "summoned before the Diet"
+    },
+    {
+     "name": "Charles V, Holy Roman Emperor",
+     "wikidata": "Q32500",
+     "role": "emperor"
+    },
+    {
+     "name": "Huldrych Zwingli",
+     "wikidata": "Q123034",
+     "role": "preacher at Zurich"
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ],
+   "features": {
+    "worms": {
+     "active": true
+    },
+    "zurich": {
+     "active": true
+    },
+    "route-worms": {
+     "active": true,
+     "line": [
+      [
+       12.643,
+       51.866
+      ],
+      [
+       12.5057,
+       51.6031
+      ],
+      [
+       12.37,
+       51.34
+      ],
+      [
+       11.921,
+       51.2217
+      ],
+      [
+       11.4743,
+       51.1017
+      ],
+      [
+       11.03,
+       50.98
+      ],
+      [
+       10.584,
+       50.8384
+      ],
+      [
+       10.1406,
+       50.695
+      ],
+      [
+       9.7,
+       50.55
+      ],
+      [
+       9.3607,
+       50.3215
+      ],
+      [
+       9.0246,
+       50.0919
+      ],
+      [
+       8.6917,
+       49.8614
+      ],
+      [
+       8.362,
+       49.63
+      ]
+     ]
+    },
+    "route-zurich": {
+     "active": true,
+     "line": [
+      [
+       12.643,
+       51.866
+      ],
+      [
+       12.4284,
+       51.5715
+      ],
+      [
+       12.2165,
+       51.2767
+      ],
+      [
+       12.0073,
+       50.9815
+      ],
+      [
+       11.8008,
+       50.6859
+      ],
+      [
+       11.5968,
+       50.3899
+      ],
+      [
+       11.3954,
+       50.0936
+      ],
+      [
+       11.1965,
+       49.797
+      ],
+      [
+       11.0,
+       49.5
+      ],
+      [
+       10.6937,
+       49.2416
+      ],
+      [
+       10.3906,
+       48.9823
+      ],
+      [
+       10.0907,
+       48.7223
+      ],
+      [
+       9.7938,
+       48.4615
+      ],
+      [
+       9.5,
+       48.2
+      ],
+      [
+       9.1769,
+       47.9256
+      ],
+      [
+       8.8573,
+       47.6502
+      ],
+      [
+       8.541,
+       47.374
+      ]
+     ]
+    },
+    "lutheran": {
+     "area": [
+      [
+       8.8552,
+       50.408
+      ],
+      [
+       8.4802,
+       50.4485
+      ],
+      [
+       8.1572,
+       50.6931
+      ],
+      [
+       8.1608,
+       50.9354
+      ],
+      [
+       8.3844,
+       51.1327
+      ],
+      [
+       12.5141,
+       52.2628
+      ],
+      [
+       12.8828,
+       52.2429
+      ],
+      [
+       13.2374,
+       52.038
+      ],
+      [
+       13.2646,
+       51.7395
+      ],
+      [
+       12.9853,
+       51.215
+      ],
+      [
+       12.7395,
+       51.0082
+      ],
+      [
+       11.1932,
+       50.5887
+      ]
+     ]
+    },
+    "reformed": {
+     "active": true,
+     "area": [
+      [
+       8.7245,
+       47.1347
+      ],
+      [
+       8.4298,
+       47.115
+      ],
+      [
+       7.4088,
+       47.317
+      ],
+      [
+       7.2095,
+       47.4717
+      ],
+      [
+       7.2284,
+       47.6765
+      ],
+      [
+       7.3223,
+       47.7599
+      ],
+      [
+       7.5327,
+       47.8252
+      ],
+      [
+       9.0826,
+       47.7401
+      ],
+      [
+       9.282,
+       47.5793
+      ],
+      [
+       9.2813,
+       47.4204
+      ],
+      [
+       9.1488,
+       47.2892
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "princes",
+   "title": "The princes take over",
+   "time": "1525-1527",
+   "narrative": "The first prince to leave Catholicism was Albert of Brandenburg-Ansbach, Grand Master of the Teutonic Knights, who made Prussia a hereditary duchy in April 1525 under an Evangelical state church. Electoral Saxony introduced the Reformation on Christmas Day 1525, and Hesse followed; Philip of Hesse founded the first Evangelical university at Marburg in 1527. At Speyer in 1526 the princes agreed to act as each could answer to God and the emperor, which in practice let them choose their subjects' religion.",
+   "positions": {
+    "luther": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1525,
+    "month": 4,
+    "end": {
+     "year": 1527,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     13.0,
+     51.5
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "role": "princes took charge of the church",
+     "show": true
+    },
+    {
+     "name": "Martin Luther",
+     "wikidata": "Q9554",
+     "role": "the theologian they followed"
+    },
+    {
+     "name": "Charles V, Holy Roman Emperor",
+     "wikidata": "Q32500",
+     "role": "busy with war against France"
+    }
+   ],
+   "features": {
+    "konigsberg": {
+     "active": true
+    },
+    "marburg": {
+     "active": true
+    },
+    "speyer": {
+     "active": true
+    },
+    "route-prussia": {
+     "active": true,
+     "line": [
+      [
+       12.643,
+       51.866
+      ],
+      [
+       13.1148,
+       51.9909
+      ],
+      [
+       13.5892,
+       52.114
+      ],
+      [
+       14.0662,
+       52.2351
+      ],
+      [
+       14.5458,
+       52.3542
+      ],
+      [
+       15.028,
+       52.4715
+      ],
+      [
+       15.5127,
+       52.5867
+      ],
+      [
+       16.0,
+       52.7
+      ],
+      [
+       16.4318,
+       52.9084
+      ],
+      [
+       16.8678,
+       53.1153
+      ],
+      [
+       17.308,
+       53.3206
+      ],
+      [
+       17.7524,
+       53.5242
+      ],
+      [
+       18.2011,
+       53.7262
+      ],
+      [
+       18.6541,
+       53.9264
+      ],
+      [
+       19.1115,
+       54.125
+      ],
+      [
+       19.5732,
+       54.3218
+      ],
+      [
+       20.0394,
+       54.5168
+      ],
+      [
+       20.51,
+       54.71
+      ]
+     ]
+    },
+    "lutheran": {
+     "area": [
+      [
+       8.93,
+       50.4174
+      ],
+      [
+       8.5547,
+       50.4282
+      ],
+      [
+       8.1885,
+       50.6409
+      ],
+      [
+       8.1726,
+       50.9561
+      ],
+      [
+       8.4092,
+       51.1437
+      ],
+      [
+       14.166,
+       53.3517
+      ],
+      [
+       20.2309,
+       55.0809
+      ],
+      [
+       20.7819,
+       55.083
+      ],
+      [
+       21.164,
+       54.8568
+      ],
+      [
+       21.1911,
+       54.6182
+      ],
+      [
+       20.8698,
+       54.3639
+      ],
+      [
+       12.7639,
+       51.0194
+      ],
+      [
+       12.5013,
+       50.9438
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "north",
+   "title": "The royal Reformation in the North",
+   "time": "1526-1538",
+   "narrative": "In Scandinavia the kings led. Denmark's parliament in 1526 barred bishops from seeking confirmation from the pope, and Hans Tausen preached Evangelical sermons at Viborg under royal protection. After a war known as the Count's Feud, Christian III was crowned king in 1534 by Bugenhagen, a seven-superintendent church replaced the bishops, and in 1538 the Augsburg Confession was declared the kingdom's rule of faith. Norway and Iceland, Danish dependencies, needed firmer government pressure; the last archbishop at Nidaros, Olav Engelbrektsson, resisted until his death in 1538. Sweden's Gustav I likewise named his own bishops.",
+   "date": {
+    "year": 1526,
+    "month": 1,
+    "end": {
+     "year": 1538,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     11.0,
+     57.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Lutheranism",
+     "wikidata": "Q75809",
+     "role": "the faith adopted"
+    }
+   ],
+   "features": {
+    "copenhagen": {
+     "active": true
+    },
+    "viborg": {
+     "active": true
+    },
+    "stockholm": {
+     "active": true
+    },
+    "nidaros": {
+     "active": true
+    },
+    "route-north": {
+     "active": true,
+     "line": [
+      [
+       12.643,
+       51.866
+      ],
+      [
+       12.3211,
+       52.0946
+      ],
+      [
+       11.9959,
+       52.3223
+      ],
+      [
+       11.6674,
+       52.5491
+      ],
+      [
+       11.3354,
+       52.775
+      ],
+      [
+       11.0,
+       53.0
+      ],
+      [
+       10.6662,
+       53.1843
+      ],
+      [
+       10.3296,
+       53.3676
+      ],
+      [
+       9.99,
+       53.55
+      ],
+      [
+       10.0308,
+       53.84
+      ],
+      [
+       10.0722,
+       54.13
+      ],
+      [
+       10.1142,
+       54.42
+      ],
+      [
+       10.1568,
+       54.71
+      ],
+      [
+       10.2,
+       55.0
+      ],
+      [
+       10.6674,
+       55.141
+      ],
+      [
+       11.1381,
+       55.2803
+      ],
+      [
+       11.6121,
+       55.4177
+      ],
+      [
+       12.0894,
+       55.5533
+      ],
+      [
+       12.57,
+       55.687
+      ],
+      [
+       12.8482,
+       55.9509
+      ],
+      [
+       13.1302,
+       56.2142
+      ],
+      [
+       13.4161,
+       56.4768
+      ],
+      [
+       13.706,
+       56.7387
+      ],
+      [
+       14.0,
+       57.0
+      ],
+      [
+       14.3878,
+       57.2825
+      ],
+      [
+       14.7815,
+       57.5638
+      ],
+      [
+       15.1814,
+       57.8438
+      ],
+      [
+       15.5875,
+       58.1226
+      ],
+      [
+       16.0,
+       58.4
+      ],
+      [
+       16.5074,
+       58.6343
+      ],
+      [
+       17.0217,
+       58.8666
+      ],
+      [
+       17.5428,
+       59.0969
+      ],
+      [
+       18.071,
+       59.325
+      ]
+     ]
+    },
+    "nordic": {
+     "active": true,
+     "area": [
+      [
+       11.1563,
+       54.9215
+      ],
+      [
+       10.8637,
+       54.8859
+      ],
+      [
+       10.505,
+       54.981
+      ],
+      [
+       8.9334,
+       56.2704
+      ],
+      [
+       8.8392,
+       56.5061
+      ],
+      [
+       9.0761,
+       56.7093
+      ],
+      [
+       9.2823,
+       56.758
+      ],
+      [
+       9.615,
+       56.7416
+      ],
+      [
+       12.8045,
+       55.9729
+      ],
+      [
+       13.0544,
+       55.8445
+      ],
+      [
+       13.1038,
+       55.5958
+      ],
+      [
+       12.9134,
+       55.4393
+      ]
+     ]
+    },
+    "sweden": {
+     "active": true,
+     "area": [
+      [
+       16.9054,
+       58.3673
+      ],
+      [
+       16.5925,
+       58.289
+      ],
+      [
+       16.2494,
+       58.3138
+      ],
+      [
+       15.9358,
+       58.4887
+      ],
+      [
+       15.9105,
+       58.6702
+      ],
+      [
+       17.1323,
+       60.0456
+      ],
+      [
+       17.4178,
+       60.1545
+      ],
+      [
+       17.777,
+       60.1672
+      ],
+      [
+       17.9983,
+       60.1187
+      ],
+      [
+       18.2218,
+       59.9785
+      ],
+      [
+       18.645,
+       59.4416
+      ],
+      [
+       18.6698,
+       59.2506
+      ],
+      [
+       18.4742,
+       59.0874
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "swiss",
+   "title": "Zurich, Cappel and the stalemate",
+   "time": "1522-1531",
+   "narrative": "Zurich's council backed Zwingli: images came out of the churches in 1524, and in 1526 a German communion service replaced the Latin Mass. In 1529 Protestant and Catholic cantons formed rival alliances, and after a bloodless confrontation each jointly ruled community could choose by majority vote. Zurich then blockaded the Catholic cantons, whose army routed Zurich's in 1531; Zwingli was killed in the field and Heinrich Bullinger succeeded him. The defeat halted Protestant expansion in Switzerland. The battlefield point at Kappel is approximate.",
+   "date": {
+    "year": 1529,
+    "month": 1,
+    "end": {
+     "year": 1531,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     8.3,
+     47.2
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Huldrych Zwingli",
+     "wikidata": "Q123034",
+     "role": "killed in the battle, 1531"
+    },
+    {
+     "name": "Reformed Christianity",
+     "wikidata": "Q101849",
+     "role": "the Zurich church"
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ],
+   "features": {
+    "kappel": {
+     "active": true,
+     "state": "contested"
+    },
+    "reformed": {
+     "area": [
+      [
+       9.7212,
+       47.2585
+      ],
+      [
+       9.7961,
+       47.1093
+      ],
+      [
+       9.7358,
+       46.9571
+      ],
+      [
+       9.6292,
+       46.8801
+      ],
+      [
+       9.4105,
+       46.8303
+      ],
+      [
+       7.3238,
+       47.3558
+      ],
+      [
+       7.2038,
+       47.484
+      ],
+      [
+       7.1902,
+       47.5855
+      ],
+      [
+       7.3453,
+       48.613
+      ],
+      [
+       7.4387,
+       48.7589
+      ],
+      [
+       7.7208,
+       48.8541
+      ],
+      [
+       8.0213,
+       48.7873
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "england",
+   "title": "Henry VIII breaks with Rome",
+   "time": "1530-1535",
+   "narrative": "In England, scholars at Cambridge and Oxford read Luther, and William Tyndale's New Testament, printed abroad, was in some 15,000 copies by about 1535. The reformation proper began from the king's wish to annul his marriage to Catherine of Aragon. Wolsey failed to get the annulment; Thomas Cranmer helped collect arguments that kings had always held authority over the clergy; in 1530 Parliament limited the church courts. Henry made himself head of the English church, a state-led break more than a theological one.",
+   "date": {
+    "year": 1530,
+    "month": 1,
+    "end": {
+     "year": 1535,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -1.5,
+     52.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Thomas Cranmer",
+     "wikidata": "Q199894",
+     "role": "argued the king's case"
+    },
+    {
+     "name": "Catholic Church",
+     "wikidata": "Q9592",
+     "role": "the authority repudiated"
+    }
+   ],
+   "features": {
+    "london": {
+     "active": true
+    },
+    "cambridge": {
+     "active": true
+    },
+    "route-england": {
+     "active": true,
+     "line": [
+      [
+       12.643,
+       51.866
+      ],
+      [
+       12.126,
+       51.9206
+      ],
+      [
+       11.6078,
+       51.9729
+      ],
+      [
+       11.0884,
+       52.0229
+      ],
+      [
+       10.5679,
+       52.0706
+      ],
+      [
+       10.0463,
+       52.1161
+      ],
+      [
+       9.5236,
+       52.1592
+      ],
+      [
+       9.0,
+       52.2
+      ],
+      [
+       8.4265,
+       52.1797
+      ],
+      [
+       7.8537,
+       52.1567
+      ],
+      [
+       7.2814,
+       52.1309
+      ],
+      [
+       6.7098,
+       52.1023
+      ],
+      [
+       6.139,
+       52.0709
+      ],
+      [
+       5.5691,
+       52.0368
+      ],
+      [
+       5.0,
+       52.0
+      ],
+      [
+       4.4658,
+       51.9894
+      ],
+      [
+       3.9318,
+       51.9763
+      ],
+      [
+       3.3982,
+       51.9608
+      ],
+      [
+       2.865,
+       51.943
+      ],
+      [
+       2.3322,
+       51.9227
+      ],
+      [
+       1.8,
+       51.9
+      ],
+      [
+       1.2425,
+       52.0027
+      ],
+      [
+       0.6825,
+       52.1027
+      ],
+      [
+       0.12,
+       52.2
+      ]
+     ]
+    },
+    "england-area": {
+     "active": true,
+     "area": [
+      [
+       -1.4047,
+       50.9543
+      ],
+      [
+       -1.9311,
+       51.0404
+      ],
+      [
+       -2.1176,
+       51.1698
+      ],
+      [
+       -2.2201,
+       51.4214
+      ],
+      [
+       -1.6668,
+       52.7973
+      ],
+      [
+       -1.3577,
+       52.9942
+      ],
+      [
+       -0.9154,
+       53.0467
+      ],
+      [
+       0.6217,
+       52.5292
+      ],
+      [
+       0.8407,
+       52.2864
+      ],
+      [
+       0.8345,
+       52.1
+      ],
+      [
+       0.5762,
+       51.4086
+      ],
+      [
+       0.353,
+       51.1724
+      ],
+      [
+       -0.0458,
+       51.0603
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "munster",
+   "title": "Anabaptist Munster",
+   "time": "1534-1535",
+   "narrative": "Radicals took a different road. Melchior Hoffman's followers gathered in Strasbourg expecting Christ's return in 1533; when it passed, many followed the Dutch baker Jan Matthijszoon, who declared Munster the New Jerusalem. The radicals took the town in February 1534 and held out against the bishop and his allies, among them Philip of Hesse. Matthijszoon died in a sortie and John of Leiden proclaimed himself king. The episode, also marked by the placards posted against the Mass in France in October 1534, hardened both Catholic and mainstream Protestant opinion against Anabaptists.",
+   "positions": {
+    "calvin": {
+     "at": [
+      3.0,
+      49.58
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "calvin",
+     "type": "march",
+     "path": [
+      [
+       3.0,
+       49.58
+      ],
+      [
+       3.0,
+       49.58
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1534,
+    "month": 2,
+    "end": {
+     "year": 1535,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     7.8,
+     50.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ],
+   "features": {
+    "munster": {
+     "active": true,
+     "state": "contested"
+    },
+    "strasbourg": {
+     "active": true
+    },
+    "noyon": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "calvin",
+   "title": "Calvin and Geneva",
+   "time": "1536",
+   "narrative": "Calvin, a French lawyer and humanist from Noyon, joined the Protestants and had to flee when the persecution grew after the Placards. He settled in Basel and in 1536 published the first version of the Institutes of the Christian Religion, which he went on rewriting until 1559. Geneva, a Swiss city on the lake, became the centre from which his Reformed teaching reached France, the Netherlands and Scotland. The flight route through Lorraine and the Jura is reconstructed.",
+   "positions": {
+    "calvin": {
+     "at": [
+      7.588,
+      47.558
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "calvin",
+     "type": "march",
+     "path": [
+      [
+       3.0,
+       49.58
+      ],
+      [
+       4.0,
+       48.9
+      ],
+      [
+       5.8,
+       48.3
+      ],
+      [
+       6.8,
+       47.8
+      ],
+      [
+       7.588,
+       47.558
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1536,
+    "month": 1,
+    "end": {
+     "year": 1536,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     6.0,
+     47.6
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "John Calvin",
+     "wikidata": "Q37577",
+     "role": "author of the Institutes"
+    },
+    {
+     "name": "Reformed Christianity",
+     "wikidata": "Q101849",
+     "role": "the Genevan model"
+    }
+   ],
+   "features": {
+    "geneva": {
+     "active": true
+    },
+    "basel": {
+     "active": true
+    },
+    "route-calvin": {
+     "active": true,
+     "line": [
+      [
+       3.0,
+       49.58
+      ],
+      [
+       3.3364,
+       49.3543
+      ],
+      [
+       3.6697,
+       49.1276
+      ],
+      [
+       4.0,
+       48.9
+      ],
+      [
+       4.454,
+       48.7526
+      ],
+      [
+       4.9053,
+       48.6035
+      ],
+      [
+       5.354,
+       48.4526
+      ],
+      [
+       5.8,
+       48.3
+      ],
+      [
+       6.1355,
+       48.1343
+      ],
+      [
+       6.4688,
+       47.9676
+      ],
+      [
+       6.8,
+       47.8
+      ],
+      [
+       7.1949,
+       47.6797
+      ],
+      [
+       7.588,
+       47.558
+      ]
+     ]
+    },
+    "route-geneva": {
+     "active": true,
+     "line": [
+      [
+       7.588,
+       47.558
+      ],
+      [
+       7.2924,
+       47.2794
+      ],
+      [
+       7.0,
+       47.0
+      ],
+      [
+       6.7139,
+       46.734
+      ],
+      [
+       6.4306,
+       46.4674
+      ],
+      [
+       6.15,
+       46.2
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "empire",
+   "title": "War, interims and Trent",
+   "time": "1544-1555",
+   "narrative": "Charles V built a coalition against Hesse and Electoral Saxony and won the Schmalkaldic War; the Augsburg Interim then allowed clerical marriage and communion in both kinds but little more, and Maurice of Saxony got John Frederick's electoral title. Meanwhile Pope Paul III called the Council of Trent, which met in sessions between 1545 and 1563, reaffirmed tradition and good works, and set up seminaries. The Peace of Augsburg of 1555 gave the German princes the choice of religion. In the east the Transylvanian Saxons took the Augsburg Confession in 1544.",
+   "positions": {
+    "calvin": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1544,
+    "month": 1,
+    "end": {
+     "year": 1555,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     13.0,
+     48.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Charles V, Holy Roman Emperor",
+     "wikidata": "Q32500",
+     "role": "won the Schmalkaldic War"
+    },
+    {
+     "name": "Peace of Augsburg",
+     "wikidata": "Q154577",
+     "role": "1555 settlement"
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Catholic Church",
+     "wikidata": "Q9592",
+     "role": "answered through Trent"
+    }
+   ],
+   "features": {
+    "trent": {
+     "active": true
+    },
+    "augsburg": {
+     "active": true
+    },
+    "sibiu": {
+     "active": true
+    },
+    "prague": {
+     "active": true
+    },
+    "route-hungary": {
+     "active": true,
+     "line": [
+      [
+       12.643,
+       51.866
+      ],
+      [
+       13.0639,
+       51.6323
+      ],
+      [
+       13.4804,
+       51.3972
+      ],
+      [
+       13.8926,
+       51.1606
+      ],
+      [
+       14.3007,
+       50.9225
+      ],
+      [
+       14.7045,
+       50.683
+      ],
+      [
+       15.1043,
+       50.4422
+      ],
+      [
+       15.5,
+       50.2
+      ],
+      [
+       15.9508,
+       49.9934
+      ],
+      [
+       16.3978,
+       49.785
+      ],
+      [
+       16.8409,
+       49.5749
+      ],
+      [
+       17.2802,
+       49.3632
+      ],
+      [
+       17.7158,
+       49.1498
+      ],
+      [
+       18.1476,
+       48.9348
+      ],
+      [
+       18.5756,
+       48.7182
+      ],
+      [
+       19.0,
+       48.5
+      ],
+      [
+       19.4002,
+       48.3165
+      ],
+      [
+       19.7976,
+       48.1315
+      ],
+      [
+       20.1921,
+       47.9452
+      ],
+      [
+       20.5837,
+       47.7576
+      ],
+      [
+       20.9726,
+       47.5687
+      ],
+      [
+       21.3586,
+       47.3784
+      ],
+      [
+       21.7418,
+       47.1869
+      ],
+      [
+       22.1223,
+       46.9941
+      ],
+      [
+       22.5,
+       46.8
+      ],
+      [
+       22.8348,
+       46.6019
+      ],
+      [
+       23.1672,
+       46.4029
+      ],
+      [
+       23.4972,
+       46.2028
+      ],
+      [
+       23.8248,
+       46.0019
+      ],
+      [
+       24.15,
+       45.8
+      ]
+     ]
+    },
+    "lutheran": {
+     "area": [
+      [
+       11.514,
+       48.0194
+      ],
+      [
+       11.1258,
+       47.8514
+      ],
+      [
+       10.8173,
+       47.8321
+      ],
+      [
+       10.2782,
+       48.022
+      ],
+      [
+       7.9659,
+       50.6301
+      ],
+      [
+       7.9421,
+       50.9439
+      ],
+      [
+       9.2836,
+       53.8912
+      ],
+      [
+       9.7546,
+       54.0713
+      ],
+      [
+       20.4053,
+       55.2455
+      ],
+      [
+       20.7655,
+       55.2289
+      ],
+      [
+       21.2178,
+       55.0641
+      ],
+      [
+       21.4419,
+       54.6811
+      ],
+      [
+       21.1426,
+       54.3157
+      ]
+     ]
+    },
+    "catholic": {
+     "active": true,
+     "area": [
+      [
+       16.4523,
+       47.8674
+      ],
+      [
+       11.2664,
+       45.6271
+      ],
+      [
+       10.9031,
+       45.644
+      ],
+      [
+       10.6099,
+       45.7952
+      ],
+      [
+       10.4799,
+       46.0331
+      ],
+      [
+       10.8314,
+       48.1549
+      ],
+      [
+       11.0872,
+       48.456
+      ],
+      [
+       11.4576,
+       48.5488
+      ],
+      [
+       15.9973,
+       48.6496
+      ],
+      [
+       16.3822,
+       48.5711
+      ],
+      [
+       16.5697,
+       48.4423
+      ],
+      [
+       16.6742,
+       48.1853
+      ]
+     ]
+    },
+    "hungary": {
+     "active": true,
+     "area": [
+      [
+       24.5866,
+       45.9925
+      ],
+      [
+       24.666,
+       45.7997
+      ],
+      [
+       24.5849,
+       45.6073
+      ],
+      [
+       24.3699,
+       45.4748
+      ],
+      [
+       24.1839,
+       45.4411
+      ],
+      [
+       22.751,
+       45.5556
+      ],
+      [
+       22.5107,
+       45.664
+      ],
+      [
+       22.3894,
+       45.8453
+      ],
+      [
+       22.4255,
+       46.0437
+      ],
+      [
+       23.0698,
+       46.705
+      ],
+      [
+       23.4064,
+       46.8539
+      ],
+      [
+       23.7086,
+       46.83
+      ],
+      [
+       23.8764,
+       46.7502
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "france",
+   "title": "The Huguenots and civil war",
+   "time": "1547-1562",
+   "narrative": "In France, Protestants were called Huguenots; Henry II set up a heresy court in 1547, the chambre ardente, and the Waldensians of the Luberon were massacred in 1545. After about 1555 noble converts such as Jeanne d'Albret, Antoine de Bourbon and Admiral Coligny gave the Huguenots public confidence, and the conflict became a long series of wars between the crown's Catholic party and Protestant lords. Calvin's Geneva trained ministers and shipped them across the border.",
+   "date": {
+    "year": 1547,
+    "month": 1,
+    "end": {
+     "year": 1562,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     2.5,
+     47.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "John Calvin",
+     "wikidata": "Q37577",
+     "role": "the Genevan source"
+    },
+    {
+     "name": "Reformed Christianity",
+     "wikidata": "Q101849",
+     "role": "French Calvinists"
+    }
+   ],
+   "features": {
+    "paris": {
+     "active": true
+    },
+    "la-rochelle": {
+     "active": true
+    },
+    "route-france": {
+     "active": true,
+     "line": [
+      [
+       6.15,
+       46.2
+      ],
+      [
+       5.7667,
+       46.2013
+      ],
+      [
+       5.3833,
+       46.2013
+      ],
+      [
+       5.0,
+       46.2
+      ],
+      [
+       4.6302,
+       46.4518
+      ],
+      [
+       4.2569,
+       46.7024
+      ],
+      [
+       3.8802,
+       46.9518
+      ],
+      [
+       3.5,
+       47.2
+      ],
+      [
+       3.3134,
+       47.4775
+      ],
+      [
+       3.1248,
+       47.7546
+      ],
+      [
+       2.9343,
+       48.0314
+      ],
+      [
+       2.7416,
+       48.308
+      ],
+      [
+       2.5469,
+       48.5841
+      ],
+      [
+       2.35,
+       48.86
+      ]
+     ]
+    },
+    "france-area": {
+     "active": true,
+     "area": [
+      [
+       2.032,
+       43.5015
+      ],
+      [
+       1.4077,
+       43.374
+      ],
+      [
+       0.8338,
+       43.5938
+      ],
+      [
+       -1.8218,
+       45.7381
+      ],
+      [
+       -1.9985,
+       45.9376
+      ],
+      [
+       -2.0417,
+       46.2854
+      ],
+      [
+       -1.8089,
+       46.5954
+      ],
+      [
+       -1.5311,
+       46.732
+      ],
+      [
+       3.1601,
+       48.0866
+      ],
+      [
+       3.7335,
+       48.1097
+      ],
+      [
+       4.079,
+       47.9947
+      ],
+      [
+       4.3246,
+       47.796
+      ],
+      [
+       5.6453,
+       46.0468
+      ],
+      [
+       5.6877,
+       45.5474
+      ],
+      [
+       5.3585,
+       45.246
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "scotland",
+   "title": "Scotland and the Calvinist church",
+   "time": "1560",
+   "narrative": "The Reformation Parliament of 1560 repudiated the pope's authority, forbade the Mass and approved a Protestant confession. It followed a revolution against French influence under the regent Mary of Guise, who governed for her absent daughter Mary, Queen of Scots. John Knox is regarded as the leader of the Scottish reformation. Protestantism triumphed there comparatively easily, but its form, Presbyterian or episcopal, was settled only through a long struggle in the seventeenth century.",
+   "date": {
+    "year": 1560,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     55.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "John Knox",
+     "wikidata": "Q189937",
+     "role": "leader of the Scottish reformation"
+    },
+    {
+     "name": "Reformed Christianity",
+     "wikidata": "Q101849",
+     "role": "the Genevan model"
+    }
+   ],
+   "features": {
+    "edinburgh": {
+     "active": true
+    },
+    "route-scot": {
+     "active": true,
+     "line": [
+      [
+       6.15,
+       46.2
+      ],
+      [
+       5.7678,
+       46.4296
+      ],
+      [
+       5.3823,
+       46.658
+      ],
+      [
+       4.9936,
+       46.8851
+      ],
+      [
+       4.6016,
+       47.1108
+      ],
+      [
+       4.2063,
+       47.3352
+      ],
+      [
+       3.8076,
+       47.5582
+      ],
+      [
+       3.4055,
+       47.7798
+      ],
+      [
+       3.0,
+       48.0
+      ],
+      [
+       2.7863,
+       48.3103
+      ],
+      [
+       2.5699,
+       48.6202
+      ],
+      [
+       2.3509,
+       48.9297
+      ],
+      [
+       2.1292,
+       49.2388
+      ],
+      [
+       1.9046,
+       49.5475
+      ],
+      [
+       1.6772,
+       49.8557
+      ],
+      [
+       1.4469,
+       50.1635
+      ],
+      [
+       1.2136,
+       50.4708
+      ],
+      [
+       0.9773,
+       50.7776
+      ],
+      [
+       0.7378,
+       51.084
+      ],
+      [
+       0.4952,
+       51.3898
+      ],
+      [
+       0.2493,
+       51.6952
+      ],
+      [
+       0.0,
+       52.0
+      ],
+      [
+       -0.2247,
+       52.3069
+      ],
+      [
+       -0.4524,
+       52.6134
+      ],
+      [
+       -0.6834,
+       52.9195
+      ],
+      [
+       -0.9177,
+       53.2251
+      ],
+      [
+       -1.1554,
+       53.5302
+      ],
+      [
+       -1.3965,
+       53.8349
+      ],
+      [
+       -1.6411,
+       54.139
+      ],
+      [
+       -1.8893,
+       54.4427
+      ],
+      [
+       -2.1413,
+       54.7459
+      ],
+      [
+       -2.397,
+       55.0485
+      ],
+      [
+       -2.6567,
+       55.3505
+      ],
+      [
+       -2.9203,
+       55.6521
+      ],
+      [
+       -3.188,
+       55.953
+      ]
+     ]
+    },
+    "scotland-area": {
+     "active": true,
+     "area": [
+      [
+       -2.567,
+       55.7474
+      ],
+      [
+       -2.8701,
+       55.59
+      ],
+      [
+       -3.1368,
+       55.5493
+      ],
+      [
+       -4.118,
+       55.6143
+      ],
+      [
+       -4.5407,
+       55.8134
+      ],
+      [
+       -4.6197,
+       56.0447
+      ],
+      [
+       -4.3519,
+       56.3169
+      ],
+      [
+       -2.9473,
+       56.922
+      ],
+      [
+       -2.3962,
+       57.0007
+      ],
+      [
+       -1.9079,
+       56.8413
+      ],
+      [
+       -1.7736,
+       56.5396
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "netherlands",
+   "title": "Iconoclasm in the Netherlands",
+   "time": "1566-1567",
+   "narrative": "In the seventeen provinces of the Habsburg Netherlands more Protestants were persecuted between 1523 and 1555 than in any other country. Reformed teaching spread among the Walloons through letters with Calvin and the Genevan academy. In August 1566 a mob sacked Antwerp Cathedral, and an iconoclastic movement ran across the provinces. Philip II then sent the Duke of Alba with an army of 20,000 who put thousands to death, and the uprising that followed became the Dutch Revolt.",
+   "date": {
+    "year": 1566,
+    "month": 8,
+    "end": {
+     "year": 1567,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     4.8,
+     51.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Reformed Christianity",
+     "wikidata": "Q101849",
+     "role": "Calvinist congregations"
+    },
+    {
+     "name": "John Calvin",
+     "wikidata": "Q37577",
+     "role": "correspondent of the Walloons"
+    }
+   ],
+   "features": {
+    "antwerp": {
+     "active": true,
+     "state": "burning"
+    },
+    "route-nl": {
+     "active": true,
+     "line": [
+      [
+       6.15,
+       46.2
+      ],
+      [
+       6.0447,
+       46.5003
+      ],
+      [
+       5.9382,
+       46.8004
+      ],
+      [
+       5.8305,
+       47.1005
+      ],
+      [
+       5.7216,
+       47.4004
+      ],
+      [
+       5.6114,
+       47.7003
+      ],
+      [
+       5.5,
+       48.0
+      ],
+      [
+       5.4194,
+       48.3335
+      ],
+      [
+       5.3378,
+       48.6669
+      ],
+      [
+       5.255,
+       49.0003
+      ],
+      [
+       5.1712,
+       49.3336
+      ],
+      [
+       5.0862,
+       49.6668
+      ],
+      [
+       5.0,
+       50.0
+      ],
+      [
+       4.8529,
+       50.3055
+      ],
+      [
+       4.7039,
+       50.6109
+      ],
+      [
+       4.5529,
+       50.916
+      ],
+      [
+       4.4,
+       51.221
+      ]
+     ]
+    },
+    "nl-area": {
+     "active": true,
+     "area": [
+      [
+       5.7813,
+       50.8868
+      ],
+      [
+       3.6789,
+       50.4405
+      ],
+      [
+       3.3709,
+       50.5069
+      ],
+      [
+       3.1701,
+       50.6699
+      ],
+      [
+       3.1433,
+       50.8762
+      ],
+      [
+       4.2234,
+       52.4109
+      ],
+      [
+       4.5099,
+       52.5405
+      ],
+      [
+       4.8672,
+       52.5449
+      ],
+      [
+       5.2263,
+       52.3604
+      ],
+      [
+       6.0175,
+       51.3569
+      ],
+      [
+       6.0472,
+       51.0924
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "thirty",
+   "title": "Thirty Years' War and Westphalia",
+   "time": "1618-1648",
+   "narrative": "Confessional rivalry inside the Holy Roman Empire ended in the Thirty Years' War, which began in 1618 in the Bohemian lands. The Peace of Westphalia, signed in 1648, closed the war and settled the Empire's religious map, which scholars take as one end date for the Reformation era. Others date the end differently, and the era's end is disputed among modern scholars. By then the Lutheran north, the Reformed pockets and the Catholic south each had a settled shape that the map shows only schematically.",
+   "date": {
+    "year": 1618,
+    "month": 5,
+    "end": {
+     "year": 1648,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     11.0,
+     50.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Thirty Years' War",
+     "wikidata": "Q2487",
+     "role": "the last great confessional war",
+     "show": false
+    },
+    {
+     "name": "Peace of Westphalia",
+     "wikidata": "Q150995",
+     "role": "1648 settlement"
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    }
+   ],
+   "features": {
+    "prague": {
+     "active": true,
+     "state": "contested"
+    },
+    "westphalia": {
+     "active": true
+    },
+    "catholic": {
+     "area": [
+      [
+       16.5359,
+       47.7969
+      ],
+      [
+       11.2937,
+       45.5393
+      ],
+      [
+       10.8579,
+       45.5598
+      ],
+      [
+       10.6062,
+       45.6658
+      ],
+      [
+       10.3759,
+       45.9262
+      ],
+      [
+       10.0883,
+       48.3291
+      ],
+      [
+       10.1802,
+       48.6237
+      ],
+      [
+       10.3719,
+       48.7813
+      ],
+      [
+       11.5581,
+       49.0382
+      ],
+      [
+       16.1055,
+       48.7349
+      ],
+      [
+       16.6333,
+       48.5379
+      ],
+      [
+       16.8063,
+       48.1542
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

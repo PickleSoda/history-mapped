@@ -190,7 +190,7 @@ def build() -> dict:
         twenty days at sea. It went north along the Chilean coast, turned west-north-west in mid-December and met only two
         small uninhabited islands it could not land on, which it called the Unfortunate Islands. The first, sighted on 24
         January, is likely Puka-Puka. Food and water ran short, and the men ate rats, sawdust and softened ox hides. The
-        equator was crossed on 13 February. The line stops at 179.5 degrees west and resumes beyond the antimeridian.""",
+        equator was crossed on 13 February.""",
         date=when(1520, 11, 28, end=(1521, 2, 13)), camera={"center": [-125.0, -22.0], "zoom": 2.6},
         entities=[ent("Pacific Ocean", "Q98", role="named Mar Pacifico"), ent("Puka-Puka", "Q1471237", role="probably San Pablo, 24 January 1521")])
     st.hide("san-antonio")

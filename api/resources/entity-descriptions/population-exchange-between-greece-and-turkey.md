@@ -1,0 +1,13 @@
+---
+wikidata: Q131017
+name: Population exchange between Greece and Turkey
+---
+The population exchange between Greece and Turkey was a compulsory transfer of people, decided by religion rather than language or ethnicity, that followed the Greco-Turkish War of 1919 to 1922. A convention signed at Lausanne on 30 January 1923 required Turkish nationals of the Greek Orthodox faith to leave Turkey for Greece, and Greek nationals of the Muslim faith to leave Greece for Turkey. About 1.2 million Orthodox Christians and between 355,000 and 400,000 Muslims were affected.
+
+The background was a long unravelling of the Ottoman order. The Balkan Wars almost doubled the territory of Greece and left it with large Muslim populations, while the First World War, the Armenian genocide and the Turkish War of Independence brought massacres and expulsions in Anatolia. The Greek occupation of Smyrna in 1919 and its recapture by the Turkish nationalists in September 1922 sent over a million Orthodox subjects fleeing. Eleftherios Venizelos asked the League of Nations for an exchange in October 1922, and Fridtjof Nansen, the League's high commissioner for refugees, designed and supervised it, with a Balkan precedent in the Greek-Bulgarian exchange of 1919.
+
+The convention took effect on 1 May 1923, but by then most Greeks of Aegean Turkey had already left. The formal exchange moved the Orthodox of central Anatolia, Cappadocia, Pontus and the Kars region, about 190,000 people according to the Mixed Commission, and some 355,000 Muslims, mostly from northern Greece, who left in 1923 and 1924. Muslims of Western Thrace, and Greeks of Istanbul, Imbros and Tenedos, were exempted, though Greeks who had fled Istanbul were not allowed back. The sources name origins and destinations but rarely itineraries, so the routes on the map are reconstructions.
+
+Greece, with just over five million people, absorbed 1,221,489 newcomers and settled tens of thousands of farming families in Macedonia, often in the houses of the departed Muslims. In Turkey, abandoned Greek property was frequently looted or occupied before it could be allotted. In Thessaloniki the arrivals competed with the Sephardic Jewish community, and political tensions followed. Turkey's Christian share fell to 2.6 percent by 1927.
+
+Historians still debate how to classify the exchange, since it legalised a displacement that had largely already happened and was set up by states rather than chosen by the people moved. Estimates of Greek deaths in Anatolia between 1914 and 1923 range from about 289,000 to 900,000, and the totals of exchanged people differ between sources.

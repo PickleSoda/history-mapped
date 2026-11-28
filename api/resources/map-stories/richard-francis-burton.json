@@ -1,0 +1,4091 @@
+{
+ "schema": 3,
+ "slug": "richard-francis-burton",
+ "kind": "exploration",
+ "entity": {
+  "name": "Richard Francis Burton",
+  "wikidata": "Q125057"
+ },
+ "title": "Richard Francis Burton: Mecca, Harar and Lake Tanganyika, 1853–1859",
+ "date_label": "1853–1859",
+ "year": 1853,
+ "period": {
+  "start": {
+   "year": 1853,
+   "month": 4
+  },
+  "end": {
+   "year": 1859,
+   "month": 3
+  }
+ },
+ "camera": {
+  "center": [
+   38.0,
+   12.0
+  ],
+  "zoom": 3.2
+ },
+ "intro": "Between 1853 and 1859 the Bombay Army officer Richard Francis Burton made three journeys that made him famous. In 1853 he\n        reached Medina and Mecca disguised as a Muslim pilgrim. In 1854 and 1855 he was the first European known to enter the forbidden Somali\n        city of Harar. In 1857 and 1858 he and John Hanning Speke led an RGS expedition from Zanzibar inland to Lake Tanganyika, which Burton was\n        the first European known to see. Speke, travelling north without him, found Lake Victoria. The story follows these three journeys and the\n        quarrel over the Nile that came out of the last one.",
+ "outcome": "Burton became famous for the Hajj, Harar and Tanganyika, but Speke's claim for Lake Victoria opened a bitter feud over the source of the Nile.",
+ "uncertainty": "Every route line is a reconstruction: the sources give dates and stops, not tracks. That covers the Alexandria–Cairo,\n        Suez–Yanbu–Medina–Mecca legs, the Zeila–Harar road past Sagharrah, the Harar–Berbera return, the inland caravan track from Zanzibar through\n        Kazeh to Ujiji, Speke's line to Lake Victoria and the sea lane back to Aden. The coastal landing opposite Zanzibar and Speke's lake-shore\n        point are conjectural. The Crimean War episode and the Indian stays are left off the map. The dates follow Wikipedia; other accounts may differ in detail.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Burton's routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Speke's side trip and sea lanes",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Richard Francis Burton — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Richard_Francis_Burton",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "b",
+   "name": "Burton's expeditions",
+   "color": "#b45309",
+   "polity": {
+    "name": "East India Company",
+    "wikidata": "Q83164"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "hajj",
+   "side": "b",
+   "kind": "group",
+   "label": "Burton as a pilgrim"
+  },
+  {
+   "id": "somali",
+   "side": "b",
+   "kind": "expedition",
+   "label": "Somaliland expedition"
+  },
+  {
+   "id": "lakes",
+   "side": "b",
+   "kind": "expedition",
+   "label": "Burton and Speke"
+  },
+  {
+   "id": "speke",
+   "side": "b",
+   "kind": "group",
+   "label": "Speke's northern journey"
+  }
+ ],
+ "features": [
+  {
+   "id": "alexandria",
+   "kind": "port",
+   "label": "Alexandria",
+   "at": [
+    29.895,
+    31.199
+   ],
+   "active": false,
+   "entity": {
+    "name": "Alexandria"
+   }
+  },
+  {
+   "id": "cairo",
+   "kind": "city",
+   "label": "Cairo",
+   "at": [
+    31.236,
+    30.044
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cairo",
+    "wikidata": "Q85"
+   }
+  },
+  {
+   "id": "suez",
+   "kind": "port",
+   "label": "Suez",
+   "at": [
+    32.537,
+    29.975
+   ],
+   "active": false,
+   "entity": {
+    "name": "Suez"
+   }
+  },
+  {
+   "id": "yanbu",
+   "kind": "port",
+   "label": "Yanbu",
+   "at": [
+    38.069,
+    24.089
+   ],
+   "active": false,
+   "entity": {
+    "name": "Yanbu"
+   }
+  },
+  {
+   "id": "medina",
+   "kind": "city",
+   "label": "Medina",
+   "at": [
+    39.611,
+    24.471
+   ],
+   "active": false,
+   "entity": {
+    "name": "Medina",
+    "wikidata": "Q35484"
+   }
+  },
+  {
+   "id": "mecca",
+   "kind": "city",
+   "label": "Mecca",
+   "at": [
+    39.826,
+    21.4225
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mecca",
+    "wikidata": "Q5806"
+   }
+  },
+  {
+   "id": "arafat",
+   "kind": "site",
+   "label": "Mount Arafat",
+   "at": [
+    39.984,
+    21.355
+   ],
+   "entity": {
+    "name": "Mount Arafat"
+   },
+   "active": false
+  },
+  {
+   "id": "jeddah",
+   "kind": "port",
+   "label": "Jeddah",
+   "at": [
+    39.174,
+    21.55
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jeddah"
+   }
+  },
+  {
+   "id": "aden",
+   "kind": "port",
+   "label": "Aden",
+   "at": [
+    45.0285,
+    12.79
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aden",
+    "wikidata": "Q131694"
+   }
+  },
+  {
+   "id": "zeila",
+   "kind": "port",
+   "label": "Zeila",
+   "at": [
+    43.475,
+    11.353
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zeila",
+    "wikidata": "Q157800"
+   }
+  },
+  {
+   "id": "harar",
+   "kind": "city",
+   "label": "Harar",
+   "at": [
+    42.128,
+    9.312
+   ],
+   "active": false,
+   "entity": {
+    "name": "Harar",
+    "wikidata": "Q190184"
+   }
+  },
+  {
+   "id": "berbera",
+   "kind": "port",
+   "label": "Berbera",
+   "at": [
+    45.013,
+    10.44
+   ],
+   "active": false,
+   "entity": {
+    "name": "Berbera",
+    "wikidata": "Q191718"
+   }
+  },
+  {
+   "id": "zanzibar",
+   "kind": "port",
+   "label": "Zanzibar",
+   "at": [
+    39.207,
+    -6.166
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zanzibar",
+    "wikidata": "Q1774"
+   }
+  },
+  {
+   "id": "kazeh",
+   "kind": "city",
+   "label": "Kazeh (Tabora)",
+   "at": [
+    32.81,
+    -5.02
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tabora",
+    "wikidata": "Q643112"
+   }
+  },
+  {
+   "id": "ujiji",
+   "kind": "city",
+   "label": "Ujiji",
+   "at": [
+    29.692,
+    -4.908
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ujiji",
+    "wikidata": "Q526169"
+   }
+  },
+  {
+   "id": "tanganyika",
+   "kind": "site",
+   "label": "Lake Tanganyika",
+   "at": [
+    29.9,
+    -6.0
+   ],
+   "entity": {
+    "name": "Lake Tanganyika",
+    "wikidata": "Q5511"
+   },
+   "active": false
+  },
+  {
+   "id": "victoria",
+   "kind": "site",
+   "label": "Lake Victoria",
+   "at": [
+    32.95,
+    -2.55
+   ],
+   "entity": {
+    "name": "Lake Victoria",
+    "wikidata": "Q5505"
+   },
+   "active": false
+  },
+  {
+   "id": "hajj",
+   "kind": "route",
+   "route_kind": "pilgrimage",
+   "label": "Burton's Hajj, 1853",
+   "line": [
+    [
+     29.895,
+     31.199
+    ],
+    [
+     30.131,
+     30.9998
+    ],
+    [
+     30.366,
+     30.8001
+    ],
+    [
+     30.6,
+     30.6
+    ],
+    [
+     30.8128,
+     30.415
+    ],
+    [
+     31.0248,
+     30.2297
+    ],
+    [
+     31.236,
+     30.044
+    ],
+    [
+     31.6181,
+     30.0226
+    ],
+    [
+     32.0,
+     30.0
+    ],
+    [
+     32.2685,
+     29.9878
+    ],
+    [
+     32.537,
+     29.975
+    ],
+    [
+     32.6921,
+     29.7168
+    ],
+    [
+     32.8465,
+     29.4585
+    ],
+    [
+     33.0,
+     29.2
+    ],
+    [
+     33.2191,
+     28.9675
+    ],
+    [
+     33.4372,
+     28.7347
+    ],
+    [
+     33.6543,
+     28.5015
+    ],
+    [
+     33.8705,
+     28.268
+    ],
+    [
+     34.0857,
+     28.0342
+    ],
+    [
+     34.3,
+     27.8
+    ],
+    [
+     34.5418,
+     27.5139
+    ],
+    [
+     34.7823,
+     27.2274
+    ],
+    [
+     35.0216,
+     26.9405
+    ],
+    [
+     35.2596,
+     26.6532
+    ],
+    [
+     35.4964,
+     26.3654
+    ],
+    [
+     35.7321,
+     26.0773
+    ],
+    [
+     35.9666,
+     25.7888
+    ],
+    [
+     36.2,
+     25.5
+    ],
+    [
+     36.4098,
+     25.3444
+    ],
+    [
+     36.619,
+     25.1885
+    ],
+    [
+     36.8277,
+     25.0323
+    ],
+    [
+     37.0359,
+     24.8758
+    ],
+    [
+     37.2436,
+     24.719
+    ],
+    [
+     37.4507,
+     24.5619
+    ],
+    [
+     37.6573,
+     24.4045
+    ],
+    [
+     37.8634,
+     24.2469
+    ],
+    [
+     38.069,
+     24.089
+    ],
+    [
+     38.4342,
+     24.1949
+    ],
+    [
+     38.8,
+     24.3
+    ],
+    [
+     39.0701,
+     24.3575
+    ],
+    [
+     39.3404,
+     24.4145
+    ],
+    [
+     39.611,
+     24.471
+    ],
+    [
+     39.7089,
+     24.1783
+    ],
+    [
+     39.8064,
+     23.8856
+    ],
+    [
+     39.9034,
+     23.5928
+    ],
+    [
+     40.0,
+     23.3
+    ],
+    [
+     40.0,
+     23.025
+    ],
+    [
+     40.0,
+     22.75
+    ],
+    [
+     40.0,
+     22.475
+    ],
+    [
+     40.0,
+     22.2
+    ],
+    [
+     39.9418,
+     21.9409
+    ],
+    [
+     39.8838,
+     21.6817
+    ],
+    [
+     39.826,
+     21.4225
+    ],
+    [
+     39.984,
+     21.355
+    ],
+    [
+     39.826,
+     21.4225
+    ],
+    [
+     39.5001,
+     21.4866
+    ],
+    [
+     39.174,
+     21.55
+    ],
+    [
+     38.9567,
+     21.8129
+    ],
+    [
+     38.7386,
+     22.0756
+    ],
+    [
+     38.5197,
+     22.3379
+    ],
+    [
+     38.3,
+     22.6
+    ],
+    [
+     38.1285,
+     22.8427
+    ],
+    [
+     37.9565,
+     23.0853
+    ],
+    [
+     37.7838,
+     23.3276
+    ],
+    [
+     37.6105,
+     23.5698
+    ],
+    [
+     37.4365,
+     23.8118
+    ],
+    [
+     37.2619,
+     24.0536
+    ],
+    [
+     37.0866,
+     24.2952
+    ],
+    [
+     36.9106,
+     24.5365
+    ],
+    [
+     36.734,
+     24.7777
+    ],
+    [
+     36.5567,
+     25.0187
+    ],
+    [
+     36.3787,
+     25.2594
+    ],
+    [
+     36.2,
+     25.5
+    ],
+    [
+     35.9666,
+     25.7888
+    ],
+    [
+     35.7321,
+     26.0773
+    ],
+    [
+     35.4964,
+     26.3654
+    ],
+    [
+     35.2596,
+     26.6532
+    ],
+    [
+     35.0216,
+     26.9405
+    ],
+    [
+     34.7823,
+     27.2274
+    ],
+    [
+     34.5418,
+     27.5139
+    ],
+    [
+     34.3,
+     27.8
+    ],
+    [
+     34.0857,
+     28.0342
+    ],
+    [
+     33.8705,
+     28.268
+    ],
+    [
+     33.6543,
+     28.5015
+    ],
+    [
+     33.4372,
+     28.7347
+    ],
+    [
+     33.2191,
+     28.9675
+    ],
+    [
+     33.0,
+     29.2
+    ],
+    [
+     32.8465,
+     29.4585
+    ],
+    [
+     32.6921,
+     29.7168
+    ],
+    [
+     32.537,
+     29.975
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "somali",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Somaliland, 1854–55",
+   "line": [
+    [
+     45.0285,
+     12.79
+    ],
+    [
+     44.7709,
+     12.6179
+    ],
+    [
+     44.5136,
+     12.4455
+    ],
+    [
+     44.2566,
+     12.2729
+    ],
+    [
+     44.0,
+     12.1
+    ],
+    [
+     43.8499,
+     11.85
+    ],
+    [
+     43.7,
+     11.6
+    ],
+    [
+     43.475,
+     11.353
+    ],
+    [
+     43.3498,
+     11.1021
+    ],
+    [
+     43.2248,
+     10.8511
+    ],
+    [
+     43.1,
+     10.6
+    ],
+    [
+     42.9331,
+     10.3668
+    ],
+    [
+     42.7664,
+     10.1334
+    ],
+    [
+     42.6,
+     9.9
+    ],
+    [
+     42.4425,
+     9.7041
+    ],
+    [
+     42.2852,
+     9.5081
+    ],
+    [
+     42.128,
+     9.312
+    ],
+    [
+     42.4457,
+     9.4094
+    ],
+    [
+     42.7636,
+     9.5066
+    ],
+    [
+     43.0817,
+     9.6034
+    ],
+    [
+     43.4,
+     9.7
+    ],
+    [
+     43.6998,
+     9.8003
+    ],
+    [
+     43.9998,
+     9.9003
+    ],
+    [
+     44.3,
+     10.0
+    ],
+    [
+     44.5374,
+     10.1468
+    ],
+    [
+     44.7751,
+     10.2935
+    ],
+    [
+     45.013,
+     10.44
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lakes",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Burton and Speke to the lakes, 1857–59",
+   "line": [
+    [
+     39.207,
+     -6.166
+    ],
+    [
+     39.0,
+     -6.3
+    ],
+    [
+     38.906,
+     -6.442
+    ],
+    [
+     38.5794,
+     -6.4068
+    ],
+    [
+     38.2529,
+     -6.3714
+    ],
+    [
+     37.9264,
+     -6.3358
+    ],
+    [
+     37.6,
+     -6.3
+    ],
+    [
+     37.2799,
+     -6.2404
+    ],
+    [
+     36.9598,
+     -6.1806
+    ],
+    [
+     36.6398,
+     -6.1206
+    ],
+    [
+     36.3199,
+     -6.0604
+    ],
+    [
+     36.0,
+     -6.0
+    ],
+    [
+     35.6798,
+     -5.9204
+    ],
+    [
+     35.3597,
+     -5.8405
+    ],
+    [
+     35.0397,
+     -5.7605
+    ],
+    [
+     34.7198,
+     -5.6804
+    ],
+    [
+     34.4,
+     -5.6
+    ],
+    [
+     34.0818,
+     -5.4843
+    ],
+    [
+     33.7636,
+     -5.3685
+    ],
+    [
+     33.4456,
+     -5.2525
+    ],
+    [
+     33.1278,
+     -5.1363
+    ],
+    [
+     32.81,
+     -5.02
+    ],
+    [
+     32.4825,
+     -5.0152
+    ],
+    [
+     32.155,
+     -5.0103
+    ],
+    [
+     31.8275,
+     -5.0052
+    ],
+    [
+     31.5,
+     -5.0
+    ],
+    [
+     31.2,
+     -4.9752
+    ],
+    [
+     30.9,
+     -4.9503
+    ],
+    [
+     30.6,
+     -4.9252
+    ],
+    [
+     30.3,
+     -4.9
+    ],
+    [
+     29.996,
+     -4.9041
+    ],
+    [
+     29.692,
+     -4.908
+    ],
+    [
+     29.996,
+     -4.9041
+    ],
+    [
+     30.3,
+     -4.9
+    ],
+    [
+     30.6,
+     -4.9252
+    ],
+    [
+     30.9,
+     -4.9503
+    ],
+    [
+     31.2,
+     -4.9752
+    ],
+    [
+     31.5,
+     -5.0
+    ],
+    [
+     31.8275,
+     -5.0052
+    ],
+    [
+     32.155,
+     -5.0103
+    ],
+    [
+     32.4825,
+     -5.0152
+    ],
+    [
+     32.81,
+     -5.02
+    ],
+    [
+     33.1278,
+     -5.1363
+    ],
+    [
+     33.4456,
+     -5.2525
+    ],
+    [
+     33.7636,
+     -5.3685
+    ],
+    [
+     34.0818,
+     -5.4843
+    ],
+    [
+     34.4,
+     -5.6
+    ],
+    [
+     34.7198,
+     -5.6804
+    ],
+    [
+     35.0397,
+     -5.7605
+    ],
+    [
+     35.3597,
+     -5.8405
+    ],
+    [
+     35.6798,
+     -5.9204
+    ],
+    [
+     36.0,
+     -6.0
+    ],
+    [
+     36.3199,
+     -6.0604
+    ],
+    [
+     36.6398,
+     -6.1206
+    ],
+    [
+     36.9598,
+     -6.1806
+    ],
+    [
+     37.2799,
+     -6.2404
+    ],
+    [
+     37.6,
+     -6.3
+    ],
+    [
+     37.9264,
+     -6.3358
+    ],
+    [
+     38.2529,
+     -6.3714
+    ],
+    [
+     38.5794,
+     -6.4068
+    ],
+    [
+     38.906,
+     -6.442
+    ],
+    [
+     39.0565,
+     -6.304
+    ],
+    [
+     39.207,
+     -6.166
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "speke",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Speke to Lake Victoria, 1858",
+   "line": [
+    [
+     32.81,
+     -5.02
+    ],
+    [
+     32.8734,
+     -4.68
+    ],
+    [
+     32.9367,
+     -4.34
+    ],
+    [
+     33.0,
+     -4.0
+    ],
+    [
+     32.99,
+     -3.71
+    ],
+    [
+     32.98,
+     -3.42
+    ],
+    [
+     32.97,
+     -3.13
+    ],
+    [
+     32.96,
+     -2.84
+    ],
+    [
+     32.95,
+     -2.55
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "home",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Zanzibar to Aden, 1859",
+   "line": [
+    [
+     39.207,
+     -6.166
+    ],
+    [
+     39.6673,
+     -5.5334
+    ],
+    [
+     40.1267,
+     -4.9005
+    ],
+    [
+     40.5852,
+     -4.2673
+    ],
+    [
+     41.0429,
+     -3.6337
+    ],
+    [
+     41.5,
+     -3.0
+    ],
+    [
+     41.9504,
+     -2.3001
+    ],
+    [
+     42.4003,
+     -1.6001
+    ],
+    [
+     42.8499,
+     -0.9
+    ],
+    [
+     43.2994,
+     -0.1998
+    ],
+    [
+     43.7488,
+     0.5004
+    ],
+    [
+     44.1983,
+     1.2005
+    ],
+    [
+     44.648,
+     1.9006
+    ],
+    [
+     45.0982,
+     2.6006
+    ],
+    [
+     45.5488,
+     3.3004
+    ],
+    [
+     46.0,
+     4.0
+    ],
+    [
+     46.4257,
+     4.6438
+    ],
+    [
+     46.8522,
+     5.2874
+    ],
+    [
+     47.2795,
+     5.9306
+    ],
+    [
+     47.7079,
+     6.5735
+    ],
+    [
+     48.1373,
+     7.2161
+    ],
+    [
+     48.568,
+     7.8583
+    ],
+    [
+     49.0,
+     8.5
+    ],
+    [
+     49.4951,
+     9.1352
+    ],
+    [
+     49.9921,
+     9.7697
+    ],
+    [
+     50.4909,
+     10.4035
+    ],
+    [
+     50.9917,
+     11.0365
+    ],
+    [
+     51.4947,
+     11.6687
+    ],
+    [
+     52.0,
+     12.3
+    ],
+    [
+     51.2498,
+     12.2781
+    ],
+    [
+     50.4997,
+     12.2541
+    ],
+    [
+     49.7498,
+     12.2281
+    ],
+    [
+     49.0,
+     12.2
+    ],
+    [
+     48.1671,
+     12.2692
+    ],
+    [
+     47.3338,
+     12.3359
+    ],
+    [
+     46.5,
+     12.4
+    ],
+    [
+     45.7648,
+     12.596
+    ],
+    [
+     45.0285,
+     12.79
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "cairo",
+   "title": "Disguised for the Hajj",
+   "time": "April–June 1853",
+   "narrative": "Captain Burton took leave from the Bombay Army with the approval of the Royal Geographical Society and the East India Company directors. After years among Muslims in India and Sindh he had prepared for the pilgrimage to Mecca and Medina, down to circumcision. In April 1853 he landed at Alexandria as a Persian mirza, later a Sunni sheikh, doctor and dervish, with an Indian boy, Nur, as his companion. By May he was in Cairo, where he spent Ramadan in June and fitted out a Quran case that hid a watch, compass and notebook papers.",
+   "positions": {
+    "hajj": {
+     "at": [
+      31.236,
+      30.044
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hajj",
+     "type": "march",
+     "path": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       30.6,
+       30.6
+      ],
+      [
+       31.236,
+       30.044
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1853,
+    "month": 4,
+    "end": {
+     "year": 1853,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     30.8,
+     30.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "the pilgrim"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "ruled Egypt and the Hijaz",
+     "show": true
+    },
+    {
+     "name": "Cairo",
+     "wikidata": "Q85",
+     "role": "base for the preparations"
+    }
+   ],
+   "features": {
+    "hajj": {
+     "active": true,
+     "line": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       30.131,
+       30.9998
+      ],
+      [
+       30.366,
+       30.8001
+      ],
+      [
+       30.6,
+       30.6
+      ],
+      [
+       30.8128,
+       30.415
+      ],
+      [
+       31.0248,
+       30.2297
+      ],
+      [
+       31.236,
+       30.044
+      ]
+     ]
+    },
+    "alexandria": {
+     "active": true
+    },
+    "cairo": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "yanbu",
+   "title": "By sea to Yanbu",
+   "time": "June–July 1853",
+   "narrative": "From Cairo Burton went on with a group of nomads to Suez, then sailed down the Red Sea to Yanbu, the port of the Hijaz coast. There he joined a caravan heading inland. The caravan reached Medina on 27 July. The sources give only these stages, so the lines on the map are straight reconstructions: the desert road to Suez, the Red Sea crossing and the track east over the coastal plain.",
+   "positions": {
+    "hajj": {
+     "at": [
+      39.611,
+      24.471
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hajj",
+     "type": "march",
+     "path": [
+      [
+       31.236,
+       30.044
+      ],
+      [
+       32.537,
+       29.975
+      ],
+      [
+       34.3,
+       27.8
+      ],
+      [
+       38.069,
+       24.089
+      ],
+      [
+       38.8,
+       24.3
+      ],
+      [
+       39.611,
+       24.471
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1853,
+    "month": 6,
+    "end": {
+     "year": 1853,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     35.5,
+     27.3
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "pilgrim"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "hajj": {
+     "line": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       30.131,
+       30.9998
+      ],
+      [
+       30.366,
+       30.8001
+      ],
+      [
+       30.6,
+       30.6
+      ],
+      [
+       30.8128,
+       30.415
+      ],
+      [
+       31.0248,
+       30.2297
+      ],
+      [
+       31.236,
+       30.044
+      ],
+      [
+       31.6181,
+       30.0226
+      ],
+      [
+       32.0,
+       30.0
+      ],
+      [
+       32.2685,
+       29.9878
+      ],
+      [
+       32.537,
+       29.975
+      ],
+      [
+       32.6921,
+       29.7168
+      ],
+      [
+       32.8465,
+       29.4585
+      ],
+      [
+       33.0,
+       29.2
+      ],
+      [
+       33.2191,
+       28.9675
+      ],
+      [
+       33.4372,
+       28.7347
+      ],
+      [
+       33.6543,
+       28.5015
+      ],
+      [
+       33.8705,
+       28.268
+      ],
+      [
+       34.0857,
+       28.0342
+      ],
+      [
+       34.3,
+       27.8
+      ],
+      [
+       34.5418,
+       27.5139
+      ],
+      [
+       34.7823,
+       27.2274
+      ],
+      [
+       35.0216,
+       26.9405
+      ],
+      [
+       35.2596,
+       26.6532
+      ],
+      [
+       35.4964,
+       26.3654
+      ],
+      [
+       35.7321,
+       26.0773
+      ],
+      [
+       35.9666,
+       25.7888
+      ],
+      [
+       36.2,
+       25.5
+      ],
+      [
+       36.4098,
+       25.3444
+      ],
+      [
+       36.619,
+       25.1885
+      ],
+      [
+       36.8277,
+       25.0323
+      ],
+      [
+       37.0359,
+       24.8758
+      ],
+      [
+       37.2436,
+       24.719
+      ],
+      [
+       37.4507,
+       24.5619
+      ],
+      [
+       37.6573,
+       24.4045
+      ],
+      [
+       37.8634,
+       24.2469
+      ],
+      [
+       38.069,
+       24.089
+      ],
+      [
+       38.4342,
+       24.1949
+      ],
+      [
+       38.8,
+       24.3
+      ],
+      [
+       39.0701,
+       24.3575
+      ],
+      [
+       39.3404,
+       24.4145
+      ],
+      [
+       39.611,
+       24.471
+      ]
+     ]
+    },
+    "suez": {
+     "active": true
+    },
+    "yanbu": {
+     "active": true
+    },
+    "medina": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "mecca",
+   "title": "Medina to Mecca",
+   "time": "August–September 1853",
+   "narrative": "Burton left Medina with a caravan on 31 August and entered Mecca on 11 September. There he took part in the Tawaf, then travelled to Mount Arafat and joined the stoning of the Devil, taking notes on the Kaaba, the Black Stone and the Zamzam Well. The danger was real: he later wrote that nothing could save a European detected by the crowd. Bandits attacked his caravan, which was a common experience at the time. He was not the first European there, but his is the best documented.",
+   "positions": {
+    "hajj": {
+     "at": [
+      39.984,
+      21.355
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hajj",
+     "type": "march",
+     "path": [
+      [
+       39.611,
+       24.471
+      ],
+      [
+       40.0,
+       23.3
+      ],
+      [
+       40.0,
+       22.2
+      ],
+      [
+       39.826,
+       21.4225
+      ],
+      [
+       39.984,
+       21.355
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1853,
+    "month": 8,
+    "end": {
+     "year": 1853,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     39.8,
+     23.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "pilgrim"
+    },
+    {
+     "name": "Mecca",
+     "wikidata": "Q5806",
+     "role": "destination of the Hajj"
+    },
+    {
+     "name": "Medina",
+     "wikidata": "Q35484",
+     "role": "stop on the road"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "hajj": {
+     "line": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       30.131,
+       30.9998
+      ],
+      [
+       30.366,
+       30.8001
+      ],
+      [
+       30.6,
+       30.6
+      ],
+      [
+       30.8128,
+       30.415
+      ],
+      [
+       31.0248,
+       30.2297
+      ],
+      [
+       31.236,
+       30.044
+      ],
+      [
+       31.6181,
+       30.0226
+      ],
+      [
+       32.0,
+       30.0
+      ],
+      [
+       32.2685,
+       29.9878
+      ],
+      [
+       32.537,
+       29.975
+      ],
+      [
+       32.6921,
+       29.7168
+      ],
+      [
+       32.8465,
+       29.4585
+      ],
+      [
+       33.0,
+       29.2
+      ],
+      [
+       33.2191,
+       28.9675
+      ],
+      [
+       33.4372,
+       28.7347
+      ],
+      [
+       33.6543,
+       28.5015
+      ],
+      [
+       33.8705,
+       28.268
+      ],
+      [
+       34.0857,
+       28.0342
+      ],
+      [
+       34.3,
+       27.8
+      ],
+      [
+       34.5418,
+       27.5139
+      ],
+      [
+       34.7823,
+       27.2274
+      ],
+      [
+       35.0216,
+       26.9405
+      ],
+      [
+       35.2596,
+       26.6532
+      ],
+      [
+       35.4964,
+       26.3654
+      ],
+      [
+       35.7321,
+       26.0773
+      ],
+      [
+       35.9666,
+       25.7888
+      ],
+      [
+       36.2,
+       25.5
+      ],
+      [
+       36.4098,
+       25.3444
+      ],
+      [
+       36.619,
+       25.1885
+      ],
+      [
+       36.8277,
+       25.0323
+      ],
+      [
+       37.0359,
+       24.8758
+      ],
+      [
+       37.2436,
+       24.719
+      ],
+      [
+       37.4507,
+       24.5619
+      ],
+      [
+       37.6573,
+       24.4045
+      ],
+      [
+       37.8634,
+       24.2469
+      ],
+      [
+       38.069,
+       24.089
+      ],
+      [
+       38.4342,
+       24.1949
+      ],
+      [
+       38.8,
+       24.3
+      ],
+      [
+       39.0701,
+       24.3575
+      ],
+      [
+       39.3404,
+       24.4145
+      ],
+      [
+       39.611,
+       24.471
+      ],
+      [
+       39.7089,
+       24.1783
+      ],
+      [
+       39.8064,
+       23.8856
+      ],
+      [
+       39.9034,
+       23.5928
+      ],
+      [
+       40.0,
+       23.3
+      ],
+      [
+       40.0,
+       23.025
+      ],
+      [
+       40.0,
+       22.75
+      ],
+      [
+       40.0,
+       22.475
+      ],
+      [
+       40.0,
+       22.2
+      ],
+      [
+       39.9418,
+       21.9409
+      ],
+      [
+       39.8838,
+       21.6817
+      ],
+      [
+       39.826,
+       21.4225
+      ],
+      [
+       39.984,
+       21.355
+      ]
+     ]
+    },
+    "mecca": {
+     "active": true
+    },
+    "arafat": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "jeddah",
+   "title": "Home through Jeddah",
+   "time": "Autumn 1853",
+   "narrative": "Leaving Mecca, Burton went to Jeddah and then back to Cairo. He returned to duty in Bombay, where he wrote his Personal Narrative of a Pilgrimage to Al-Medinah and Meccah. The pilgrimage entitled him to be called Hajji and wear the green turban. In India the examiner Robert Lambert Playfair recommended failing him in the East India Company's Arabic examination, although the scholar George Percy Badger rated his Arabic highly. The Indian leg lies off this map.",
+   "positions": {
+    "hajj": {
+     "at": [
+      32.537,
+      29.975
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hajj",
+     "type": "sail",
+     "path": [
+      [
+       39.984,
+       21.355
+      ],
+      [
+       39.174,
+       21.55
+      ],
+      [
+       38.3,
+       22.6
+      ],
+      [
+       36.2,
+       25.5
+      ],
+      [
+       34.3,
+       27.8
+      ],
+      [
+       33.0,
+       29.2
+      ],
+      [
+       32.537,
+       29.975
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1853,
+    "month": 10,
+    "end": {
+     "year": 1853,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     36.0,
+     25.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "Hajji"
+    },
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "role": "employer",
+     "show": true
+    }
+   ],
+   "features": {
+    "hajj": {
+     "line": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       30.131,
+       30.9998
+      ],
+      [
+       30.366,
+       30.8001
+      ],
+      [
+       30.6,
+       30.6
+      ],
+      [
+       30.8128,
+       30.415
+      ],
+      [
+       31.0248,
+       30.2297
+      ],
+      [
+       31.236,
+       30.044
+      ],
+      [
+       31.6181,
+       30.0226
+      ],
+      [
+       32.0,
+       30.0
+      ],
+      [
+       32.2685,
+       29.9878
+      ],
+      [
+       32.537,
+       29.975
+      ],
+      [
+       32.6921,
+       29.7168
+      ],
+      [
+       32.8465,
+       29.4585
+      ],
+      [
+       33.0,
+       29.2
+      ],
+      [
+       33.2191,
+       28.9675
+      ],
+      [
+       33.4372,
+       28.7347
+      ],
+      [
+       33.6543,
+       28.5015
+      ],
+      [
+       33.8705,
+       28.268
+      ],
+      [
+       34.0857,
+       28.0342
+      ],
+      [
+       34.3,
+       27.8
+      ],
+      [
+       34.5418,
+       27.5139
+      ],
+      [
+       34.7823,
+       27.2274
+      ],
+      [
+       35.0216,
+       26.9405
+      ],
+      [
+       35.2596,
+       26.6532
+      ],
+      [
+       35.4964,
+       26.3654
+      ],
+      [
+       35.7321,
+       26.0773
+      ],
+      [
+       35.9666,
+       25.7888
+      ],
+      [
+       36.2,
+       25.5
+      ],
+      [
+       36.4098,
+       25.3444
+      ],
+      [
+       36.619,
+       25.1885
+      ],
+      [
+       36.8277,
+       25.0323
+      ],
+      [
+       37.0359,
+       24.8758
+      ],
+      [
+       37.2436,
+       24.719
+      ],
+      [
+       37.4507,
+       24.5619
+      ],
+      [
+       37.6573,
+       24.4045
+      ],
+      [
+       37.8634,
+       24.2469
+      ],
+      [
+       38.069,
+       24.089
+      ],
+      [
+       38.4342,
+       24.1949
+      ],
+      [
+       38.8,
+       24.3
+      ],
+      [
+       39.0701,
+       24.3575
+      ],
+      [
+       39.3404,
+       24.4145
+      ],
+      [
+       39.611,
+       24.471
+      ],
+      [
+       39.7089,
+       24.1783
+      ],
+      [
+       39.8064,
+       23.8856
+      ],
+      [
+       39.9034,
+       23.5928
+      ],
+      [
+       40.0,
+       23.3
+      ],
+      [
+       40.0,
+       23.025
+      ],
+      [
+       40.0,
+       22.75
+      ],
+      [
+       40.0,
+       22.475
+      ],
+      [
+       40.0,
+       22.2
+      ],
+      [
+       39.9418,
+       21.9409
+      ],
+      [
+       39.8838,
+       21.6817
+      ],
+      [
+       39.826,
+       21.4225
+      ],
+      [
+       39.984,
+       21.355
+      ],
+      [
+       39.826,
+       21.4225
+      ],
+      [
+       39.5001,
+       21.4866
+      ],
+      [
+       39.174,
+       21.55
+      ],
+      [
+       38.9567,
+       21.8129
+      ],
+      [
+       38.7386,
+       22.0756
+      ],
+      [
+       38.5197,
+       22.3379
+      ],
+      [
+       38.3,
+       22.6
+      ],
+      [
+       38.1285,
+       22.8427
+      ],
+      [
+       37.9565,
+       23.0853
+      ],
+      [
+       37.7838,
+       23.3276
+      ],
+      [
+       37.6105,
+       23.5698
+      ],
+      [
+       37.4365,
+       23.8118
+      ],
+      [
+       37.2619,
+       24.0536
+      ],
+      [
+       37.0866,
+       24.2952
+      ],
+      [
+       36.9106,
+       24.5365
+      ],
+      [
+       36.734,
+       24.7777
+      ],
+      [
+       36.5567,
+       25.0187
+      ],
+      [
+       36.3787,
+       25.2594
+      ],
+      [
+       36.2,
+       25.5
+      ],
+      [
+       35.9666,
+       25.7888
+      ],
+      [
+       35.7321,
+       26.0773
+      ],
+      [
+       35.4964,
+       26.3654
+      ],
+      [
+       35.2596,
+       26.6532
+      ],
+      [
+       35.0216,
+       26.9405
+      ],
+      [
+       34.7823,
+       27.2274
+      ],
+      [
+       34.5418,
+       27.5139
+      ],
+      [
+       34.3,
+       27.8
+      ],
+      [
+       34.0857,
+       28.0342
+      ],
+      [
+       33.8705,
+       28.268
+      ],
+      [
+       33.6543,
+       28.5015
+      ],
+      [
+       33.4372,
+       28.7347
+      ],
+      [
+       33.2191,
+       28.9675
+      ],
+      [
+       33.0,
+       29.2
+      ],
+      [
+       32.8465,
+       29.4585
+      ],
+      [
+       32.6921,
+       29.7168
+      ],
+      [
+       32.537,
+       29.975
+      ]
+     ]
+    },
+    "jeddah": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "aden",
+   "title": "Aden and Zeila",
+   "time": "May–November 1854",
+   "narrative": "In May 1854 Burton went to Aden to prepare an RGS-backed expedition to Somaliland that included John Hanning Speke. It ran from 29 October 1854 to 9 February 1855. Burton crossed the Gulf of Aden and spent much of the time at Zeila as guest of its governor Sharmarke Ali Saleh, in the guise of an Arab merchant, Hajji Mirza Abdullah, waiting for word that the road to Harar was safe.",
+   "positions": {
+    "hajj": {
+     "state": "hidden"
+    },
+    "somali": {
+     "at": [
+      43.475,
+      11.353
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "somali",
+     "type": "sail",
+     "path": [
+      [
+       45.0285,
+       12.79
+      ],
+      [
+       44.0,
+       12.1
+      ],
+      [
+       43.7,
+       11.6
+      ],
+      [
+       43.475,
+       11.353
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1854,
+    "month": 5,
+    "end": {
+     "year": 1854,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     44.2,
+     11.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "leader"
+    },
+    {
+     "name": "John Hanning Speke",
+     "wikidata": "Q125084",
+     "role": "companion"
+    },
+    {
+     "name": "Aden",
+     "wikidata": "Q131694",
+     "role": "base"
+    },
+    {
+     "name": "Zeila",
+     "wikidata": "Q157800",
+     "role": "staging post"
+    },
+    {
+     "name": "East India Company",
+     "wikidata": "Q83164",
+     "show": true
+    }
+   ],
+   "features": {
+    "hajj": {
+     "active": false
+    },
+    "somali": {
+     "active": true,
+     "line": [
+      [
+       45.0285,
+       12.79
+      ],
+      [
+       44.7709,
+       12.6179
+      ],
+      [
+       44.5136,
+       12.4455
+      ],
+      [
+       44.2566,
+       12.2729
+      ],
+      [
+       44.0,
+       12.1
+      ],
+      [
+       43.8499,
+       11.85
+      ],
+      [
+       43.7,
+       11.6
+      ],
+      [
+       43.475,
+       11.353
+      ]
+     ]
+    },
+    "aden": {
+     "active": true
+    },
+    "zeila": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "harar",
+   "title": "The forbidden city of Harar",
+   "time": "December 1854–January 1855",
+   "narrative": "Having waited for a safe road, Burton met Gerard Adan at the village of Sagharrah on 29 December and openly declared himself a British officer carrying a letter for the Emir of Harar. On 3 January 1855 he entered Harar, where the Emir received him kindly, though he was in effect a prisoner. He stayed ten days. A local tradition held that Harar would fall when the first Christian entered, and Burton's visit broke it. The track here is reconstructed; the sources do not trace it.",
+   "positions": {
+    "somali": {
+     "at": [
+      42.128,
+      9.312
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "somali",
+     "type": "march",
+     "path": [
+      [
+       43.475,
+       11.353
+      ],
+      [
+       43.1,
+       10.6
+      ],
+      [
+       42.6,
+       9.9
+      ],
+      [
+       42.128,
+       9.312
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1854,
+    "month": 12,
+    "end": {
+     "year": 1855,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     43.0,
+     10.4
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "first European known to enter"
+    },
+    {
+     "name": "Harar",
+     "wikidata": "Q190184",
+     "role": "walled city of the Emir"
+    }
+   ],
+   "features": {
+    "somali": {
+     "line": [
+      [
+       45.0285,
+       12.79
+      ],
+      [
+       44.7709,
+       12.6179
+      ],
+      [
+       44.5136,
+       12.4455
+      ],
+      [
+       44.2566,
+       12.2729
+      ],
+      [
+       44.0,
+       12.1
+      ],
+      [
+       43.8499,
+       11.85
+      ],
+      [
+       43.7,
+       11.6
+      ],
+      [
+       43.475,
+       11.353
+      ],
+      [
+       43.3498,
+       11.1021
+      ],
+      [
+       43.2248,
+       10.8511
+      ],
+      [
+       43.1,
+       10.6
+      ],
+      [
+       42.9331,
+       10.3668
+      ],
+      [
+       42.7664,
+       10.1334
+      ],
+      [
+       42.6,
+       9.9
+      ],
+      [
+       42.4425,
+       9.7041
+      ],
+      [
+       42.2852,
+       9.5081
+      ],
+      [
+       42.128,
+       9.312
+      ]
+     ]
+    },
+    "harar": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "berbera",
+   "title": "Attack at Berbera",
+   "time": "January–April 1855",
+   "narrative": "The return from Harar was short of supplies, and Burton said he would have died of thirst if desert birds had not led him to water. He reached Berbera on 31 January 1855. Then the Indian Navy schooner Mahi carried the party back to Berbera on 7 April for the Nile expedition. The camp was attacked by Somali warriors of the Isaaq clan, put at 200 by the British. Speke was wounded eleven times, and Burton took a javelin through both cheeks. The failure led to a two-year inquiry that damaged his prospects.",
+   "positions": {
+    "somali": {
+     "at": [
+      45.013,
+      10.44
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "somali",
+     "type": "march",
+     "path": [
+      [
+       42.128,
+       9.312
+      ],
+      [
+       43.4,
+       9.7
+      ],
+      [
+       44.3,
+       10.0
+      ],
+      [
+       45.013,
+       10.44
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      45.6,
+      10.9
+     ],
+     "text": "Attack on the camp, 1855",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1855,
+    "month": 1,
+    "end": {
+     "year": 1855,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     44.0,
+     10.3
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "wounded"
+    },
+    {
+     "name": "John Hanning Speke",
+     "wikidata": "Q125084",
+     "role": "wounded eleven times"
+    },
+    {
+     "name": "Berbera",
+     "wikidata": "Q191718",
+     "role": "camp attacked"
+    }
+   ],
+   "features": {
+    "somali": {
+     "line": [
+      [
+       45.0285,
+       12.79
+      ],
+      [
+       44.7709,
+       12.6179
+      ],
+      [
+       44.5136,
+       12.4455
+      ],
+      [
+       44.2566,
+       12.2729
+      ],
+      [
+       44.0,
+       12.1
+      ],
+      [
+       43.8499,
+       11.85
+      ],
+      [
+       43.7,
+       11.6
+      ],
+      [
+       43.475,
+       11.353
+      ],
+      [
+       43.3498,
+       11.1021
+      ],
+      [
+       43.2248,
+       10.8511
+      ],
+      [
+       43.1,
+       10.6
+      ],
+      [
+       42.9331,
+       10.3668
+      ],
+      [
+       42.7664,
+       10.1334
+      ],
+      [
+       42.6,
+       9.9
+      ],
+      [
+       42.4425,
+       9.7041
+      ],
+      [
+       42.2852,
+       9.5081
+      ],
+      [
+       42.128,
+       9.312
+      ],
+      [
+       42.4457,
+       9.4094
+      ],
+      [
+       42.7636,
+       9.5066
+      ],
+      [
+       43.0817,
+       9.6034
+      ],
+      [
+       43.4,
+       9.7
+      ],
+      [
+       43.6998,
+       9.8003
+      ],
+      [
+       43.9998,
+       9.9003
+      ],
+      [
+       44.3,
+       10.0
+      ],
+      [
+       44.5374,
+       10.1468
+      ],
+      [
+       44.7751,
+       10.2935
+      ],
+      [
+       45.013,
+       10.44
+      ]
+     ]
+    },
+    "berbera": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "zanzibar",
+   "title": "The Great Journey begins",
+   "time": "June 1857",
+   "narrative": "After the inquiry, a stint at Constantinople in the Crimean War and a spell in England, Burton and Speke were funded by the RGS in 1856 for the unknown lake regions of Central Africa. They would follow a caravan route from Zanzibar to Ujiji set up in 1825 by an Arab ivory and slave merchant. They left Zanzibar on 5 June 1857, after staying with the British consul Atkins Hamerton. The caravan had Baluchi mercenaries under Ramji, 36 porters and eventually 132 people, led by Said bin Salim.",
+   "positions": {
+    "somali": {
+     "state": "hidden"
+    },
+    "lakes": {
+     "at": [
+      38.906,
+      -6.442
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lakes",
+     "type": "sail",
+     "path": [
+      [
+       39.207,
+       -6.166
+      ],
+      [
+       39.0,
+       -6.3
+      ],
+      [
+       38.906,
+       -6.442
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1857,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     37.5,
+     -6.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "leader"
+    },
+    {
+     "name": "John Hanning Speke",
+     "wikidata": "Q125084",
+     "role": "co-leader"
+    },
+    {
+     "name": "Zanzibar",
+     "wikidata": "Q1774",
+     "role": "starting point"
+    },
+    {
+     "name": "Sultanate of Zanzibar",
+     "wikidata": "Q157904",
+     "role": "coastal power",
+     "show": true
+    }
+   ],
+   "features": {
+    "somali": {
+     "active": false
+    },
+    "lakes": {
+     "active": true,
+     "line": [
+      [
+       39.207,
+       -6.166
+      ],
+      [
+       39.0,
+       -6.3
+      ],
+      [
+       38.906,
+       -6.442
+      ]
+     ]
+    },
+    "zanzibar": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "kazeh",
+   "title": "Fever on the caravan road",
+   "time": "June–November 1857",
+   "narrative": "From the start malaria and other fevers struck both men, who were at times carried in hammocks. Pack animals died and porters deserted, taking supplies with them. The caravan struggled westward over the plateau and reached Kazeh, the Arab trading settlement at Tabora, on 7 November 1857. There the party rested. The track on the map is reconstructed from the caravan route; the sources name only the start and Kazeh.",
+   "positions": {
+    "lakes": {
+     "at": [
+      32.81,
+      -5.02
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lakes",
+     "type": "explore",
+     "path": [
+      [
+       38.906,
+       -6.442
+      ],
+      [
+       37.6,
+       -6.3
+      ],
+      [
+       36.0,
+       -6.0
+      ],
+      [
+       34.4,
+       -5.6
+      ],
+      [
+       32.81,
+       -5.02
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1857,
+    "month": 6,
+    "end": {
+     "year": 1857,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     35.8,
+     -5.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "leader"
+    },
+    {
+     "name": "John Hanning Speke",
+     "wikidata": "Q125084",
+     "role": "co-leader"
+    },
+    {
+     "name": "Tabora",
+     "wikidata": "Q643112",
+     "role": "Kazeh, halfway point"
+    }
+   ],
+   "features": {
+    "lakes": {
+     "line": [
+      [
+       39.207,
+       -6.166
+      ],
+      [
+       39.0,
+       -6.3
+      ],
+      [
+       38.906,
+       -6.442
+      ],
+      [
+       38.5794,
+       -6.4068
+      ],
+      [
+       38.2529,
+       -6.3714
+      ],
+      [
+       37.9264,
+       -6.3358
+      ],
+      [
+       37.6,
+       -6.3
+      ],
+      [
+       37.2799,
+       -6.2404
+      ],
+      [
+       36.9598,
+       -6.1806
+      ],
+      [
+       36.6398,
+       -6.1206
+      ],
+      [
+       36.3199,
+       -6.0604
+      ],
+      [
+       36.0,
+       -6.0
+      ],
+      [
+       35.6798,
+       -5.9204
+      ],
+      [
+       35.3597,
+       -5.8405
+      ],
+      [
+       35.0397,
+       -5.7605
+      ],
+      [
+       34.7198,
+       -5.6804
+      ],
+      [
+       34.4,
+       -5.6
+      ],
+      [
+       34.0818,
+       -5.4843
+      ],
+      [
+       33.7636,
+       -5.3685
+      ],
+      [
+       33.4456,
+       -5.2525
+      ],
+      [
+       33.1278,
+       -5.1363
+      ],
+      [
+       32.81,
+       -5.02
+      ]
+     ]
+    },
+    "kazeh": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "tanganyika",
+   "title": "Lake Tanganyika",
+   "time": "December 1857–February 1858",
+   "narrative": "They left Kazeh for Ujiji on 14 December. Speke wanted to turn north, sure that the Nile rose in a great lake, but Burton insisted on going west. The expedition reached Lake Tanganyika on 13 February 1858. Burton was awestruck, becoming the first European known to have seen it, though Speke, temporarily blinded, could not see the water. Much surveying equipment had been lost, ruined or stolen, so the lake could not be properly surveyed.",
+   "positions": {
+    "lakes": {
+     "at": [
+      29.692,
+      -4.908
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lakes",
+     "type": "explore",
+     "path": [
+      [
+       32.81,
+       -5.02
+      ],
+      [
+       31.5,
+       -5.0
+      ],
+      [
+       30.3,
+       -4.9
+      ],
+      [
+       29.692,
+       -4.908
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1857,
+    "month": 12,
+    "end": {
+     "year": 1858,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     31.3,
+     -5.0
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "first European known to see the lake"
+    },
+    {
+     "name": "John Hanning Speke",
+     "wikidata": "Q125084",
+     "role": "temporarily blind"
+    },
+    {
+     "name": "Lake Tanganyika",
+     "wikidata": "Q5511",
+     "role": "goal"
+    },
+    {
+     "name": "Ujiji",
+     "wikidata": "Q526169",
+     "role": "lakeside town"
+    }
+   ],
+   "features": {
+    "lakes": {
+     "line": [
+      [
+       39.207,
+       -6.166
+      ],
+      [
+       39.0,
+       -6.3
+      ],
+      [
+       38.906,
+       -6.442
+      ],
+      [
+       38.5794,
+       -6.4068
+      ],
+      [
+       38.2529,
+       -6.3714
+      ],
+      [
+       37.9264,
+       -6.3358
+      ],
+      [
+       37.6,
+       -6.3
+      ],
+      [
+       37.2799,
+       -6.2404
+      ],
+      [
+       36.9598,
+       -6.1806
+      ],
+      [
+       36.6398,
+       -6.1206
+      ],
+      [
+       36.3199,
+       -6.0604
+      ],
+      [
+       36.0,
+       -6.0
+      ],
+      [
+       35.6798,
+       -5.9204
+      ],
+      [
+       35.3597,
+       -5.8405
+      ],
+      [
+       35.0397,
+       -5.7605
+      ],
+      [
+       34.7198,
+       -5.6804
+      ],
+      [
+       34.4,
+       -5.6
+      ],
+      [
+       34.0818,
+       -5.4843
+      ],
+      [
+       33.7636,
+       -5.3685
+      ],
+      [
+       33.4456,
+       -5.2525
+      ],
+      [
+       33.1278,
+       -5.1363
+      ],
+      [
+       32.81,
+       -5.02
+      ],
+      [
+       32.4825,
+       -5.0152
+      ],
+      [
+       32.155,
+       -5.0103
+      ],
+      [
+       31.8275,
+       -5.0052
+      ],
+      [
+       31.5,
+       -5.0
+      ],
+      [
+       31.2,
+       -4.9752
+      ],
+      [
+       30.9,
+       -4.9503
+      ],
+      [
+       30.6,
+       -4.9252
+      ],
+      [
+       30.3,
+       -4.9
+      ],
+      [
+       29.996,
+       -4.9041
+      ],
+      [
+       29.692,
+       -4.908
+      ]
+     ]
+    },
+    "ujiji": {
+     "active": true
+    },
+    "tanganyika": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "victoria",
+   "title": "Speke goes north",
+   "time": "March–August 1858",
+   "narrative": "Burton fell ill again on the way back, and Speke went on without him on a journey to the north. On 3 August 1858 he reached the great Lake Victoria, or Victoria Nyanza. Short of supplies and instruments, he could not survey it, but was privately convinced that it was the long-sought source of the Nile. Burton disagreed. This is the root of the quarrel that later marked both men; the map shows Speke's side trip as a reconstructed line from Kazeh to the lake.",
+   "positions": {
+    "lakes": {
+     "state": "hidden",
+     "at": [
+      32.81,
+      -5.02
+     ]
+    },
+    "speke": {
+     "at": [
+      32.95,
+      -2.55
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lakes",
+     "type": "march",
+     "path": [
+      [
+       29.692,
+       -4.908
+      ],
+      [
+       30.3,
+       -4.9
+      ],
+      [
+       31.5,
+       -5.0
+      ],
+      [
+       32.81,
+       -5.02
+      ]
+     ]
+    },
+    {
+     "unit": "speke",
+     "type": "explore",
+     "path": [
+      [
+       32.81,
+       -5.02
+      ],
+      [
+       33.0,
+       -4.0
+      ],
+      [
+       32.95,
+       -2.55
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1858,
+    "month": 3,
+    "end": {
+     "year": 1858,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     32.0,
+     -4.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "John Hanning Speke",
+     "wikidata": "Q125084",
+     "role": "reached Lake Victoria"
+    },
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "ill at Kazeh"
+    },
+    {
+     "name": "Tabora",
+     "wikidata": "Q643112",
+     "role": "Kazeh"
+    }
+   ],
+   "features": {
+    "speke": {
+     "active": true,
+     "line": [
+      [
+       32.81,
+       -5.02
+      ],
+      [
+       32.8734,
+       -4.68
+      ],
+      [
+       32.9367,
+       -4.34
+      ],
+      [
+       33.0,
+       -4.0
+      ],
+      [
+       32.99,
+       -3.71
+      ],
+      [
+       32.98,
+       -3.42
+      ],
+      [
+       32.97,
+       -3.13
+      ],
+      [
+       32.96,
+       -2.84
+      ],
+      [
+       32.95,
+       -2.55
+      ]
+     ]
+    },
+    "victoria": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "return",
+   "title": "Back to Zanzibar",
+   "time": "September 1858–March 1859",
+   "narrative": "After Speke's return from the north, the two men went back along the caravan road towards the coast. Burton was ill again, and the party had already lost much of its equipment on the way up. They made it back to Zanzibar on 4 March 1859. The track shown simply retraces the outward caravan route; the sources do not describe the return path in detail, so the line is a reconstruction.",
+   "positions": {
+    "speke": {
+     "state": "hidden"
+    },
+    "lakes": {
+     "at": [
+      39.207,
+      -6.166
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lakes",
+     "type": "march",
+     "path": [
+      [
+       32.81,
+       -5.02
+      ],
+      [
+       34.4,
+       -5.6
+      ],
+      [
+       36.0,
+       -6.0
+      ],
+      [
+       37.6,
+       -6.3
+      ],
+      [
+       38.906,
+       -6.442
+      ],
+      [
+       39.207,
+       -6.166
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1858,
+    "month": 9,
+    "end": {
+     "year": 1859,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     37.0,
+     -5.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "returned ill"
+    },
+    {
+     "name": "John Hanning Speke",
+     "wikidata": "Q125084",
+     "role": "rejoined for the return"
+    },
+    {
+     "name": "Sultanate of Zanzibar",
+     "wikidata": "Q157904",
+     "show": true
+    }
+   ],
+   "features": {
+    "speke": {
+     "active": false
+    },
+    "lakes": {
+     "line": [
+      [
+       39.207,
+       -6.166
+      ],
+      [
+       39.0,
+       -6.3
+      ],
+      [
+       38.906,
+       -6.442
+      ],
+      [
+       38.5794,
+       -6.4068
+      ],
+      [
+       38.2529,
+       -6.3714
+      ],
+      [
+       37.9264,
+       -6.3358
+      ],
+      [
+       37.6,
+       -6.3
+      ],
+      [
+       37.2799,
+       -6.2404
+      ],
+      [
+       36.9598,
+       -6.1806
+      ],
+      [
+       36.6398,
+       -6.1206
+      ],
+      [
+       36.3199,
+       -6.0604
+      ],
+      [
+       36.0,
+       -6.0
+      ],
+      [
+       35.6798,
+       -5.9204
+      ],
+      [
+       35.3597,
+       -5.8405
+      ],
+      [
+       35.0397,
+       -5.7605
+      ],
+      [
+       34.7198,
+       -5.6804
+      ],
+      [
+       34.4,
+       -5.6
+      ],
+      [
+       34.0818,
+       -5.4843
+      ],
+      [
+       33.7636,
+       -5.3685
+      ],
+      [
+       33.4456,
+       -5.2525
+      ],
+      [
+       33.1278,
+       -5.1363
+      ],
+      [
+       32.81,
+       -5.02
+      ],
+      [
+       32.4825,
+       -5.0152
+      ],
+      [
+       32.155,
+       -5.0103
+      ],
+      [
+       31.8275,
+       -5.0052
+      ],
+      [
+       31.5,
+       -5.0
+      ],
+      [
+       31.2,
+       -4.9752
+      ],
+      [
+       30.9,
+       -4.9503
+      ],
+      [
+       30.6,
+       -4.9252
+      ],
+      [
+       30.3,
+       -4.9
+      ],
+      [
+       29.996,
+       -4.9041
+      ],
+      [
+       29.692,
+       -4.908
+      ],
+      [
+       29.996,
+       -4.9041
+      ],
+      [
+       30.3,
+       -4.9
+      ],
+      [
+       30.6,
+       -4.9252
+      ],
+      [
+       30.9,
+       -4.9503
+      ],
+      [
+       31.2,
+       -4.9752
+      ],
+      [
+       31.5,
+       -5.0
+      ],
+      [
+       31.8275,
+       -5.0052
+      ],
+      [
+       32.155,
+       -5.0103
+      ],
+      [
+       32.4825,
+       -5.0152
+      ],
+      [
+       32.81,
+       -5.02
+      ],
+      [
+       33.1278,
+       -5.1363
+      ],
+      [
+       33.4456,
+       -5.2525
+      ],
+      [
+       33.7636,
+       -5.3685
+      ],
+      [
+       34.0818,
+       -5.4843
+      ],
+      [
+       34.4,
+       -5.6
+      ],
+      [
+       34.7198,
+       -5.6804
+      ],
+      [
+       35.0397,
+       -5.7605
+      ],
+      [
+       35.3597,
+       -5.8405
+      ],
+      [
+       35.6798,
+       -5.9204
+      ],
+      [
+       36.0,
+       -6.0
+      ],
+      [
+       36.3199,
+       -6.0604
+      ],
+      [
+       36.6398,
+       -6.1206
+      ],
+      [
+       36.9598,
+       -6.1806
+      ],
+      [
+       37.2799,
+       -6.2404
+      ],
+      [
+       37.6,
+       -6.3
+      ],
+      [
+       37.9264,
+       -6.3358
+      ],
+      [
+       38.2529,
+       -6.3714
+      ],
+      [
+       38.5794,
+       -6.4068
+      ],
+      [
+       38.906,
+       -6.442
+      ],
+      [
+       39.0565,
+       -6.304
+      ],
+      [
+       39.207,
+       -6.166
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "aden2",
+   "title": "Sailing for Aden",
+   "time": "March 1859",
+   "narrative": "They left Zanzibar for Aden on 22 March 1859. Speke at once boarded HMS Furious for London, where he gave lectures and claimed Lake Victoria as the Nile's source. Burton described the journey in Lake Regions of Equatorial Africa (1860), and Speke gave his own account in 1863. The sea track shown is only the usual lane round Cape Guardafui, not a recorded route.",
+   "positions": {
+    "lakes": {
+     "at": [
+      45.0285,
+      12.79
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lakes",
+     "type": "sail",
+     "path": [
+      [
+       39.207,
+       -6.166
+      ],
+      [
+       41.5,
+       -3.0
+      ],
+      [
+       46.0,
+       4.0
+      ],
+      [
+       49.0,
+       8.5
+      ],
+      [
+       52.0,
+       12.3
+      ],
+      [
+       49.0,
+       12.2
+      ],
+      [
+       46.5,
+       12.4
+      ],
+      [
+       45.0285,
+       12.79
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1859,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     46.0,
+     4.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Richard Francis Burton",
+     "wikidata": "Q125057",
+     "role": "returned ill"
+    },
+    {
+     "name": "John Hanning Speke",
+     "wikidata": "Q125084",
+     "role": "went home first"
+    },
+    {
+     "name": "Aden",
+     "wikidata": "Q131694",
+     "role": "end of the journey"
+    }
+   ],
+   "features": {
+    "home": {
+     "active": true,
+     "line": [
+      [
+       39.207,
+       -6.166
+      ],
+      [
+       39.6673,
+       -5.5334
+      ],
+      [
+       40.1267,
+       -4.9005
+      ],
+      [
+       40.5852,
+       -4.2673
+      ],
+      [
+       41.0429,
+       -3.6337
+      ],
+      [
+       41.5,
+       -3.0
+      ],
+      [
+       41.9504,
+       -2.3001
+      ],
+      [
+       42.4003,
+       -1.6001
+      ],
+      [
+       42.8499,
+       -0.9
+      ],
+      [
+       43.2994,
+       -0.1998
+      ],
+      [
+       43.7488,
+       0.5004
+      ],
+      [
+       44.1983,
+       1.2005
+      ],
+      [
+       44.648,
+       1.9006
+      ],
+      [
+       45.0982,
+       2.6006
+      ],
+      [
+       45.5488,
+       3.3004
+      ],
+      [
+       46.0,
+       4.0
+      ],
+      [
+       46.4257,
+       4.6438
+      ],
+      [
+       46.8522,
+       5.2874
+      ],
+      [
+       47.2795,
+       5.9306
+      ],
+      [
+       47.7079,
+       6.5735
+      ],
+      [
+       48.1373,
+       7.2161
+      ],
+      [
+       48.568,
+       7.8583
+      ],
+      [
+       49.0,
+       8.5
+      ],
+      [
+       49.4951,
+       9.1352
+      ],
+      [
+       49.9921,
+       9.7697
+      ],
+      [
+       50.4909,
+       10.4035
+      ],
+      [
+       50.9917,
+       11.0365
+      ],
+      [
+       51.4947,
+       11.6687
+      ],
+      [
+       52.0,
+       12.3
+      ],
+      [
+       51.2498,
+       12.2781
+      ],
+      [
+       50.4997,
+       12.2541
+      ],
+      [
+       49.7498,
+       12.2281
+      ],
+      [
+       49.0,
+       12.2
+      ],
+      [
+       48.1671,
+       12.2692
+      ],
+      [
+       47.3338,
+       12.3359
+      ],
+      [
+       46.5,
+       12.4
+      ],
+      [
+       45.7648,
+       12.596
+      ],
+      [
+       45.0285,
+       12.79
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

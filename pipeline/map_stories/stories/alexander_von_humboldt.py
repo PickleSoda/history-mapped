@@ -1,0 +1,248 @@
+"""Alexander von Humboldt's Spanish American expedition (1799-1804) and Russian journey (1829) - map story (schema 3, exploration).
+Sources: the Wikipedia article on Alexander von Humboldt (lead, "Spanish American expedition" and "Expedition in Russia" sections), read through brief and research.
+Anchors: town and volcano points from OpenStreetMap/Wikidata via `places`; Havana, Quito, Mexico City, Caripe, Cuernavaca, New Spain from the brief.
+Reconstructed: every route line (waypoints are named stops joined by straight or coastal legs), the Orinoco waypoints, the 1804 sea legs, the Siberian road.
+Left out: nothing crosses the 180th meridian; the Pacific legs of the 1803 voyage run along the American coast."""
+from pipeline.map_stories.geo import offset
+from pipeline.map_stories.layout import Story, ent, when
+from pipeline.map_stories.wide import chain, city, conj, hull, march, region, sea_chain
+
+MADRID = (-3.70, 40.42)
+CORUNA = (-8.414, 43.345)
+TENERIFE = (-16.251, 28.467)
+CUMANA = (-64.158, 10.450)
+CARACAS = (-66.915, 10.506)
+VALENCIA = (-67.725, 10.183)
+CARIPE = (-63.505, 10.172)
+APURE = (-67.471, 7.884)
+ATURES = (-67.60, 5.66)
+ESMERALDA = (-65.543, 3.177)
+ANGOSTURA = (-63.547, 8.103)
+HAVANA = (-82.359, 23.135)
+CARTAGENA = (-75.544, 10.427)
+HONDA = (-74.736, 5.210)
+BOGOTA = (-74.084, 4.653)
+QUITO = (-78.512, -0.220)
+CHIMBORAZO = (-78.816, -1.469)
+LIMA = (-77.031, -12.046)
+CALLAO = (-77.139, -12.052)
+GUAYAQUIL = (-79.887, -2.190)
+ACAPULCO = (-99.894, 16.868)
+TAXCO = (-99.605, 18.557)
+CUERNAVACA = (-99.234, 18.919)
+MEXICO = (-99.136, 19.354)
+GUANAJUATO = (-101.253, 21.016)
+VERACRUZ = (-96.138, 19.200)
+PHILA = (-75.164, 39.953)
+WASH = (-77.036, 38.895)
+DELAWARE = (-74.95, 38.75)
+BORDEAUX = (-0.580, 44.841)
+SPB = (30.316, 59.939)
+MOSCOW = (37.617, 55.751)
+YEKAT = (60.601, 56.838)
+TOBOLSK = (68.251, 58.200)
+OMSK = (73.372, 54.991)
+YENISEI = (92.85, 56.01)
+
+SPAIN = ("Spanish Empire", "Q80702")
+NSPAIN = ("New Spain", "Q170603")
+USA = ("United States", "Q30")
+RUSSIA = ("Russian Empire", "Q34266")
+PRUSSIA = ("Kingdom of Prussia", "Q27306")
+HUMBOLDT = ("Alexander von Humboldt", "Q6694")
+BONPLAND = ("Aimé Bonpland", "Q405702")
+
+L_ATL = [CORUNA, (-12.0, 36.0), TENERIFE, (-40.0, 19.0), CUMANA]
+L_VEN = [CUMANA, CARIPE, CARACAS, VALENCIA]
+L_ORI = [VALENCIA, APURE, ATURES, ESMERALDA, ANGOSTURA]
+L_CUBA = [ANGOSTURA, CUMANA, (-70.0, 14.5), (-79.0, 19.5), (-82.2, 22.6), HAVANA]
+L_MAG = [HAVANA, (-80.0, 20.5), (-76.0, 14.0), CARTAGENA, HONDA, BOGOTA]
+L_AND = [BOGOTA, QUITO, CHIMBORAZO, QUITO, (-78.5, -7.2), LIMA, CALLAO]
+L_PAC = [CALLAO, (-80.8, -6.0), (-80.5, -3.0), GUAYAQUIL, (-82.5, -1.5), (-86.0, 5.0), (-93.0, 12.0), ACAPULCO]
+L_MEX1 = [ACAPULCO, TAXCO, CUERNAVACA, MEXICO]
+L_MEX2 = [MEXICO, GUANAJUATO, MEXICO, VERACRUZ]
+L_GULF = [VERACRUZ, (-93.0, 21.8), (-89.5, 23.0), (-85.5, 23.2), HAVANA]
+L_USA = [HAVANA, (-80.0, 26.0), (-77.5, 32.0), (-74.5, 37.0), DELAWARE, PHILA, WASH]
+L_HOME = [WASH, PHILA, DELAWARE, (-60.0, 41.0), (-30.0, 43.5), (-10.0, 44.8), (-1.2, 45.6), BORDEAUX]
+L_RU1 = [SPB, MOSCOW, YEKAT]
+L_RU2 = [YEKAT, TOBOLSK, OMSK, YENISEI]
+
+
+def build() -> dict:
+    st = Story()
+    st.step("madrid", "A permit in Madrid", "Spring 1799",
+        """Humboldt, a Prussian mining official turned private scholar, had wanted a berth on a French voyage round the world, but the voyage was postponed. A plan to join the French in Egypt also failed. With the botanist Aimé Bonpland he went to Madrid instead. There, helped by the Saxon envoy, he was presented to the Spanish king in March 1799 and received leave to travel in Spain's American realms at his own cost. The Bourbon crown, unlike its Habsburg predecessors, welcomed foreign scientists and opened its records to him.""",
+        date=when(1799, 3, end=(1799, 5)), camera={"center": [-5.0, 41.5], "zoom": 5.0},
+        entities=[ent(*HUMBOLDT, role="traveller"), ent(*BONPLAND, role="botanist and companion"),
+                  ent(*SPAIN, role="granted the permit", show=True), ent(*PRUSSIA, role="Humboldt's home state")])
+    st.state("madrid", active=True)
+
+    st.step("crossing", "Across the Atlantic", "June-July 1799",
+        """The two men sailed from La Coruna on the ship Pizarro on 5 June 1799. They spent six days at Tenerife, where Humboldt climbed the Teide volcano, then crossed to South America. Typhoid on board made the captain give up Havana and land in northern Venezuela instead, at Cumana on 16 July. The change of course was lucky: it led Humboldt to the Orinoco country that he had not planned to visit. A local pilot, Carlos del Pino, was hired as guide.""",
+        date=when(1799, 6, end=(1799, 7)), camera={"center": [-38.0, 28.0], "zoom": 3.2},
+        entities=[ent(*SPAIN, role="realm they entered", show=True)])
+    st.state("route", active=True, line=chain(L_ATL))
+    st.state("coruna", active=True); st.state("tenerife", active=True); st.state("cumana", active=True)
+    st.put("exp", start=list(CORUNA), at=list(CUMANA), move="sail", via=L_ATL[1:-1]); conj(st)
+
+    st.step("aragua", "Cumana, Caracas and the Aragua valley", "July 1799 - February 1800",
+        """After landing, Humboldt worked on the Venezuelan coast. He visited the mission at Caripe and the Guacharo cave, where he found the oilbird, watched the Leonid meteors on the night of 11-12 November, and spent about two months in Caracas as guest of the captain general. In the valley of Aragua he studied Lake Valencia and concluded that clearing the forest had lowered its waters, an early statement of human-made climate change. He climbed the Avila with the young poet Andres Bello.""",
+        date=when(1799, 7, end=(1800, 2)), camera={"center": [-65.5, 10.0], "zoom": 6.0},
+        entities=[ent(*SPAIN, role="ruling Venezuela", show=True), ent("Caripe", "Q1912111", role="mission visited")])
+    st.state("route", line=chain(L_ATL, L_VEN))
+    st.state("caracas", active=True); st.state("caripe", active=True); st.state("valencia", active=True)
+    st.put("exp", at=list(VALENCIA), move="march", via=L_VEN[1:-1]); conj(st)
+
+    st.step("orinoco", "Up the Orinoco", "February - June 1800",
+        """In February 1800 the pair set out inland on a four-month trip of some 2,776 km, hoping to establish the link between the Orinoco and Amazon systems through the Casiquiare channel. It had been known for decades, but Humboldt fixed the exact point where the rivers divide, recorded the Maipure and the vanished Atures peoples, and in March met the electric eels. He also dismissed the myth of Raleigh's Lake Parime. They came down to Angostura, now Ciudad Bolivar, to end the trip.""",
+        date=when(1800, 2, end=(1800, 6)), camera={"center": [-65.5, 6.5], "zoom": 6.0},
+        entities=[ent(*SPAIN, role="claimed the region", show=True), ent(*BONPLAND, role="companion")])
+    st.state("route", line=chain(L_ATL, L_VEN, L_ORI))
+    st.state("orinocoarea", active=True, area=hull(APURE, ATURES, ESMERALDA, ANGOSTURA, km=45))
+    st.state("apure", active=True); st.state("esmeralda", active=True); st.state("angostura", active=True)
+    st.put("exp", at=list(ANGOSTURA), move="explore", via=L_ORI[1:-1]); conj(st)
+
+    st.step("cuba1", "The second discoverer of Cuba", "November 1800 - March 1801",
+        """Humboldt and Bonpland left Cumana on 24 November 1800 and reached Cuba on 19 December. At Havana Humboldt surveyed the city and nearby towns, befriended the planter Francisco de Arango y Parreno, and travelled with him through the sugar districts of Guines, Matanzas and Trinidad, gathering figures on population, production and trade. He also helped the shipwrecked botanist John Fraser win leave to stay and trusted him with specimen cases bound for Berlin. They sailed for the mainland on 5 March 1801.""",
+        date=when(1800, 11, end=(1801, 3)), camera={"center": [-76.0, 17.0], "zoom": 4.4},
+        entities=[ent("Havana", "Q1563", role="base in Cuba"), ent(*SPAIN, role="ruling Cuba", show=True)])
+    st.state("route", line=chain(L_ATL, L_VEN, L_ORI, L_CUBA))
+    st.state("havana", active=True)
+    st.put("exp", start=list(ANGOSTURA), at=list(HAVANA), move="sail", via=L_CUBA[1:-1]); conj(st)
+
+    st.step("mutis", "Cartagena, the Magdalena and Bogota", "March - September 1801",
+        """Back on the mainland at Cartagena de Indias on 30 March 1801, they went up the swollen Magdalena to Honda and reached Bogota on 6 July. There they stayed until 8 September with the botanist Jose Celestino Mutis, who let Humboldt study the great collection of plant paintings made by the Royal Botanical Expedition of New Granada. Humboldt was so impressed that he dedicated his first botanical volume to Mutis. Word that the French Baudin expedition was at last under way then pushed them south in haste.""",
+        date=when(1801, 3, end=(1801, 9)), camera={"center": [-76.5, 8.0], "zoom": 5.4},
+        entities=[ent(*SPAIN, role="ruling New Granada", show=True)])
+    st.state("route", line=chain(L_ATL, L_VEN, L_ORI, L_CUBA, L_MAG))
+    st.state("cartagena", active=True); st.state("bogota", active=True)
+    st.put("exp", start=list(HAVANA), at=list(BOGOTA), move="sail", via=L_MAG[1:-1]); conj(st)
+
+    st.step("quito", "Quito, the volcanoes and Chimborazo", "January - late 1802",
+        """They crossed the frozen ridges of the Cordillera Real and reached Quito on 6 January 1802. From there Humboldt climbed the active volcano Pichincha and, with Bonpland and the Ecuadorian noble Carlos Montufar, tried Chimborazo. The party reached 5,878 m, about 300 m below the top, then a record altitude for a Westerner. Humboldt used these heights to link plant zones to altitude and climate, the basis of his later work on plant geography. The exact date of the climb is not given in the source used here.""",
+        date=when(1802, 1, end=(1802, 12)), camera={"center": [-78.3, -1.0], "zoom": 6.4},
+        entities=[ent("Quito", "Q2900", role="base in Ecuador"), ent(*SPAIN, role="ruling the Audiencia of Quito", show=True)])
+    st.state("route", line=chain(L_ATL, L_VEN, L_ORI, L_CUBA, L_MAG, [BOGOTA, QUITO, CHIMBORAZO]))
+    st.state("quito", active=True); st.state("chimborazo", active=True)
+    st.put("exp", at=list(CHIMBORAZO), move="explore", via=[QUITO]); conj(st)
+
+    st.step("lima", "Down to Lima and Callao", "Late 1802",
+        """Humboldt's Andean journey ended with a trip towards the headwaters of the Amazon on the way to Lima. At Callao, the port of Peru, he observed the transit of Mercury across the sun on 9 November 1802 and studied guano, whose nitrogen made it a fertiliser; his writing later helped bring it to Europe. Since he could not join a voyage across the Pacific, the pair chose to head instead for Mexico. The intermediate stop at Cajamarca on the map is only a plausible waypoint, not one named by the source.""",
+        date=when(1802, 9, end=(1802, 12)), camera={"center": [-77.5, -7.0], "zoom": 5.0},
+        entities=[ent(*SPAIN, role="ruling the Viceroyalty of Peru", show=True)])
+    st.state("route", line=chain(L_ATL, L_VEN, L_ORI, L_CUBA, L_MAG, L_AND))
+    st.state("lima", active=True); st.state("callao", active=True)
+    st.put("exp", at=list(CALLAO), move="march", via=[QUITO, (-78.5, -7.2), LIMA]); conj(st)
+
+    st.step("acapulco", "By sea to Acapulco, then up to Mexico City", "January - spring 1803",
+        """Sailing by way of Guayaquil, they landed at Acapulco on 15 February 1803. Humboldt noticed that the ship's captain had misplaced the port and measured its longitude with his instruments. Then they rode the mule road inland through Taxco, a silver town, and in April to Cuernavaca, which he called the city of eternal spring. At every stage he recorded heights, which later became a profile chart of the road. They arrived in Mexico City with a letter of welcome from the viceroy.""",
+        date=when(1803, 1, end=(1803, 4)), camera={"center": [-92.0, 12.0], "zoom": 3.6},
+        entities=[ent(*NSPAIN, role="viceroyalty entered", show=True), ent("Cuernavaca", "Q204245", role="visited April 1803"),
+                  ent("Mexico City", "Q1489", role="capital of New Spain")])
+    st.state("route", line=chain(L_ATL, L_VEN, L_ORI, L_CUBA, L_MAG, L_AND, L_PAC, L_MEX1))
+    st.state("acapulco", active=True); st.state("taxco", active=True); st.state("cuernavaca", active=True); st.state("mexico", active=True)
+    st.put("exp", start=list(CALLAO), at=list(MEXICO), move="sail", via=L_PAC[1:] + L_MEX1[1:-1]); conj(st)
+
+    st.step("mexico", "Mexico City and the Guanajuato silver mines", "1803 - early 1804",
+        """Humboldt spent about a year in New Spain, working with a passport that opened crown records, mines and old monuments. He called Mexico City the largest and most modern city of the Americas, praising its Royal College of Mines, Botanical Garden and Academy of San Carlos. At the Valenciana mine in Guanajuato, the richest of the empire, he studied the whole mining operation and its output; this became the strongest part of his Political Essay on New Spain. He left for the Gulf through Veracruz.""",
+        date=when(1803, 5, end=(1804, 1)), camera={"center": [-99.0, 19.8], "zoom": 6.0},
+        entities=[ent(*NSPAIN, role="host viceroyalty", show=True), ent("Mexico City", "Q1489", role="base for the year")])
+    st.state("route", line=chain(L_ATL, L_VEN, L_ORI, L_CUBA, L_MAG, L_AND, L_PAC, L_MEX1, L_MEX2))
+    st.state("newspain", active=True, area=hull(TAXCO, MEXICO, GUANAJUATO, VERACRUZ, km=40))
+    st.state("guanajuato", active=True); st.state("veracruz", active=True)
+    st.put("exp", at=list(VERACRUZ), move="march", via=[GUANAJUATO, MEXICO]); conj(st)
+
+    st.step("cuba2", "A second stay in Cuba", "January - April 1804",
+        """From Veracruz the travellers returned to Cuba, arriving on 7 January 1804 and staying until 29 April. Humboldt collected plants, took notes, did mineral surveys, met his scientific and landowner friends and finished the material on the island's plants, animals and economy that went into his Political Essay on Cuba. Because the Spanish Empire's records were open to him, his Cuban and Mexican data were used by officials and statesmen for decades.""",
+        date=when(1804, 1, end=(1804, 4)), camera={"center": [-90.0, 22.0], "zoom": 4.8},
+        entities=[ent(*SPAIN, role="ruling Cuba", show=True), ent("Havana", "Q1563", role="base in Cuba")])
+    st.state("route", line=chain(L_ATL, L_VEN, L_ORI, L_CUBA, L_MAG, L_AND, L_PAC, L_MEX1, L_MEX2, L_GULF))
+    st.put("exp", start=list(VERACRUZ), at=list(HAVANA), move="sail", via=L_GULF[1:-1]); conj(st)
+
+    st.step("usa", "An unplanned visit to Jefferson", "May - June 1804",
+        """Leaving Cuba, Humboldt chose to visit the United States and wrote to President Thomas Jefferson, who invited him to Washington. He met scientists in Philadelphia, including Caspar Wistar, Benjamin Smith Barton and Benjamin Rush, then talked at length with Jefferson and Albert Gallatin. He gave Jefferson detailed figures on the population, trade and army of New Spain and a short report on the disputed border of the Louisiana Purchase. The source gives a stay of six weeks; the dates here are inferred from that.""",
+        date=when(1804, 5, end=(1804, 6)), camera={"center": [-77.0, 33.0], "zoom": 4.4},
+        entities=[ent("Thomas Jefferson", "Q11812", role="host and president"), ent(*USA, role="visited", show=True)])
+    st.state("route", line=chain(L_ATL, L_VEN, L_ORI, L_CUBA, L_MAG, L_AND, L_PAC, L_MEX1, L_MEX2, L_GULF, L_USA))
+    st.state("phila", active=True); st.state("wash", active=True)
+    st.put("exp", start=list(HAVANA), at=list(WASH), move="sail", via=L_USA[1:-1]); conj(st)
+
+    st.step("home", "Home to Bordeaux", "3 August 1804",
+        """After about six weeks in the United States Humboldt sailed from the mouth of the Delaware and landed at Bordeaux on 3 August 1804, five years after leaving Spain. He brought back thousands of plant specimens, notebooks, instrument readings and a vast body of data on geography, climate and the economies of the Spanish colonies. Writing it up filled much of the rest of his life; the volumes appeared in Paris over some three decades.""",
+        date=when(1804, 8), camera={"center": [-38.0, 40.0], "zoom": 3.2},
+        entities=[ent(*HUMBOLDT, role="returned"), ent(*PRUSSIA, role="his home state")])
+    st.state("route", line=chain(L_ATL, L_VEN, L_ORI, L_CUBA, L_MAG, L_AND, L_PAC, L_MEX1, L_MEX2, L_GULF, L_USA, L_HOME))
+    st.state("bordeaux", active=True)
+    st.put("exp", at=list(BORDEAUX), move="sail", via=L_HOME[1:-1]); conj(st)
+
+    st.step("russia1", "Twenty-five years later: to the Urals", "May - July 1829",
+        """In 1829, aged almost sixty, Humboldt made the Asian journey he had long dreamed of, at the invitation and expense of the Russian government, whose finance minister wanted his view on Ural mining and platinum. With the mineralogist Gustav Rose and others, travelling by coach with an iron-free tent for magnetic readings, he went from the Neva towards the Ural Mountains over post roads, changing horses at stations. The Russians controlled the programme closely at each stop.""",
+        date=when(1829, 5, end=(1829, 7)), camera={"center": [42.0, 57.5], "zoom": 3.6},
+        entities=[ent(*RUSSIA, role="host and sponsor", show=True)])
+    st.state("russia", active=True, line=chain(L_RU1))
+    st.state("spb", active=True); st.state("moscow", active=True); st.state("yekat", active=True)
+    st.put("exp", at=list(SPB))
+    st.put("exp", at=list(YEKAT), move="march", via=[MOSCOW]); conj(st)
+
+    st.step("russia2", "On to Tobolsk and the Yenisei", "August - November 1829",
+        """Tobolsk was meant to be the farthest point, but Humboldt wrote that he was extending the trip and went on east along the Siberian highway, sometimes covering 160 km in a day. Officials had warned him of an anthrax outbreak at the end of July, but he went on. Between May and November the party crossed the empire from the Neva to the Yenisei, some 15,500 km, in eight months, with 658 post stations and 12,244 horses. The journey was fast but of limited scientific use; it did correct estimates of the height of the Central Asian plateau.""",
+        date=when(1829, 8, end=(1829, 11)), camera={"center": [65.0, 57.0], "zoom": 3.2},
+        entities=[ent(*RUSSIA, role="host and sponsor", show=True)])
+    st.state("russia", line=chain(L_RU1, L_RU2))
+    st.state("tobolsk", active=True); st.state("yenisei", active=True)
+    st.put("exp", at=list(YENISEI), move="march", via=L_RU2[1:-1]); conj(st)
+
+    features = [
+        city("madrid", MADRID, "Madrid", name="Madrid", kind="city"),
+        city("coruna", CORUNA, "La Coruna", name="A Coruña", kind="port"),
+        city("tenerife", TENERIFE, "Tenerife", name="Santa Cruz de Tenerife", kind="port"),
+        city("cumana", CUMANA, "Cumana", name="Cumaná", kind="port"),
+        city("caracas", CARACAS, "Caracas", name="Caracas", kind="city"),
+        city("caripe", CARIPE, "Caripe", name="Caripe", qid="Q1912111", kind="town"),
+        city("valencia", VALENCIA, "Lake Valencia", name="Lake Valencia", kind="site"),
+        city("apure", APURE, "San Fernando de Apure", name="San Fernando de Apure", kind="town"),
+        city("esmeralda", ESMERALDA, "Esmeralda", name="Esmeralda", kind="town"),
+        city("angostura", ANGOSTURA, "Angostura", name="Ciudad Bolívar", kind="port"),
+        city("havana", HAVANA, "Havana", name="Havana", qid="Q1563", kind="port"),
+        city("cartagena", CARTAGENA, "Cartagena", name="Cartagena", kind="port"),
+        city("bogota", BOGOTA, "Bogota", name="Bogotá", kind="city"),
+        city("quito", QUITO, "Quito", name="Quito", qid="Q2900", kind="city"),
+        city("chimborazo", CHIMBORAZO, "Chimborazo", name="Chimborazo", kind="site"),
+        city("lima", LIMA, "Lima", name="Lima", kind="city"),
+        city("callao", CALLAO, "Callao", name="Callao", kind="port"),
+        city("acapulco", ACAPULCO, "Acapulco", name="Acapulco", kind="port"),
+        city("taxco", TAXCO, "Taxco", name="Taxco", kind="town"),
+        city("cuernavaca", CUERNAVACA, "Cuernavaca", name="Cuernavaca", qid="Q204245", kind="town"),
+        city("mexico", MEXICO, "Mexico City", name="Mexico City", qid="Q1489", kind="city"),
+        city("guanajuato", GUANAJUATO, "Guanajuato", name="Guanajuato", kind="city"),
+        city("veracruz", VERACRUZ, "Veracruz", name="Veracruz", kind="port"),
+        city("phila", PHILA, "Philadelphia", name="Philadelphia", kind="city"),
+        city("wash", WASH, "Washington", name="Washington, D.C.", kind="city"),
+        city("bordeaux", BORDEAUX, "Bordeaux", name="Bordeaux", kind="port"),
+        city("spb", SPB, "Saint Petersburg", name="Saint Petersburg", kind="city"),
+        city("moscow", MOSCOW, "Moscow", name="Moscow", kind="city"),
+        city("yekat", YEKAT, "Urals (Yekaterinburg)", name="Yekaterinburg", kind="city"),
+        city("tobolsk", TOBOLSK, "Tobolsk", name="Tobolsk", kind="city"),
+        city("yenisei", YENISEI, "Yenisei", name="Krasnoyarsk", kind="city"),
+        march("route", "Humboldt's route, 1799-1804", chain(L_ATL, L_VEN, L_ORI, L_CUBA, L_MAG, L_AND, L_PAC, L_MEX1, L_MEX2, L_GULF, L_USA, L_HOME), route_kind="voyage"),
+        march("russia", "Humboldt's Russian road, 1829", chain(L_RU1, L_RU2), route_kind="road"),
+        region("orinocoarea", "extent", "Orinoco country surveyed", hull(APURE, ATURES, ESMERALDA, ANGOSTURA, km=45), side="h"),
+        region("newspain", "extent", "New Spain, the central plateau", hull(TAXCO, MEXICO, GUANAJUATO, VERACRUZ, km=40), side="h"),
+    ]
+    return st.doc(
+        schema=3, slug="alexander-von-humboldt", kind="exploration",
+        entity={"name": "Alexander von Humboldt", "wikidata": "Q6694"},
+        title="Alexander von Humboldt in the Americas, 1799-1804, and Russia, 1829",
+        date_label="1799-1804, 1829", year=1799,
+        period={"start": {"year": 1799, "month": 3}, "end": {"year": 1829, "month": 11}},
+        camera={"center": [-70.0, 12.0], "zoom": 2.6},
+        intro="""In 1799 a Prussian mining official and polymath, Alexander von Humboldt, received an unusual permit from the Spanish crown: leave to travel at his own cost through its American realms. With the botanist Aime Bonpland he spent five years on the road, from the Venezuelan coast and the Orinoco to Cuba, the Colombian and Ecuadorian Andes, Lima, Mexico and, last, the young United States. He measured heights, magnetism, temperature and plant zones everywhere and linked them. Twenty-five years later, at nearly sixty, he made a state-sponsored journey from Saint Petersburg across the Urals into Siberia. The story follows both journeys.""",
+        outcome="""Humboldt came home with a huge body of measurements and specimens, from which he helped found biogeography and the study of the climate-vegetation link; the Russian trip added comparative data.""",
+        uncertainty="""All route lines are reconstructions: stops named by the source are joined by straight or coastal legs, and the sea legs (Cumana to Havana, Callao to Acapulco, Veracruz to Havana, the Atlantic crossings) are conjectural. The Orinoco waypoints (Apure, the Maipure rapids near Atures, Esmeralda, Angostura) and the hull of the surveyed area are approximate. Cajamarca is an assumed waypoint between Quito and Lima. The Chimborazo climb is dated only to 1802, the US visit only from the stay of six weeks. In Russia, the Urals stop (Yekaterinburg), Omsk and Krasnoyarsk as the Yenisei point are inferred, not named by the source used. Nothing crosses the 180th meridian.""",
+        legend=[{"swatch": "#b45309", "label": "Route (reconstructed)", "style": "line"},
+                {"swatch": "#2563eb", "label": "Area explored (approximate)", "style": "fill"}],
+        sources=[{"title": "Alexander von Humboldt - Wikipedia", "url": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt", "kind": "web"}],
+        sides=[{"id": "h", "name": "Humboldt's expedition", "color": "#b45309"}],
+        units=[{"id": "exp", "side": "h", "kind": "expedition", "label": "Humboldt and Bonpland"}],
+        features=features,
+    )

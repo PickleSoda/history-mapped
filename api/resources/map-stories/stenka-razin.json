@@ -1,0 +1,5267 @@
+{
+ "schema": 3,
+ "slug": "stenka-razin",
+ "kind": "campaign",
+ "entity": {
+  "name": "Stenka Razin",
+  "wikidata": "Q193175"
+ },
+ "title": "Stenka Razin: Caspian raids and the Volga rebellion, 1667-1671",
+ "date_label": "1667-1671",
+ "year": 1667,
+ "period": {
+  "start": {
+   "year": 1667,
+   "month": 4
+  },
+  "end": {
+   "year": 1671,
+   "month": 6
+  }
+ },
+ "camera": {
+  "center": [
+   46.0,
+   47.0
+  ],
+  "zoom": 4.2
+ },
+ "intro": "Stenka Razin was a Don Cossack who turned from river piracy into the leader of the largest popular rising of seventeenth-century\n        Russia. From 1667 he took a Cossack band down the Volga into the Caspian, held Yaitsk for a season, and for two years plundered the\n        Persian coast from Derbent to Farahabad. After a pardon at Astrakhan he rose openly in 1670, seized Tsaritsyn and Astrakhan and took\n        his army up the Volga until the walls of Simbirsk broke it. Serfdom, heavy wartime taxes and a centralising tsar fed his following;\n        the story follows his routes and the places the sources name.",
+ "outcome": "Razin was betrayed by Cossack elders at Kagalnik and executed in Moscow on 16 June 1671. The revolt was crushed with great brutality,\n        the Cossacks lost autonomy, and the tsar drew closer to the nobility.",
+ "uncertainty": "The sea and river routes, the exact landings at Farahabad and Miankaleh, the east-coast base and the island of Suina, the\n        site of Kagalnik, and the rebel-zone shading are reconstructions (conjectural). The sources give approximate seasons, not days, for\n        the Persian expedition; the Wikipedia account of Razin's early life and the number of men (almost 7,000) are the only figures used.\n        Accounts differ on how far Razin's aims were political or plunder.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Razin's route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Area of revolt (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Stenka Razin — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stenka_Razin",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "cossacks",
+   "name": "Razin's Cossacks",
+   "color": "#b91c1c"
+  },
+  {
+   "id": "tsar",
+   "name": "Tsardom of Russia",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Tsardom of Russia",
+    "wikidata": "Q186096"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "razin",
+   "side": "cossacks",
+   "kind": "fleet",
+   "label": "Razin's flotilla"
+  },
+  {
+   "id": "army",
+   "side": "cossacks",
+   "kind": "army",
+   "label": "Rebel army"
+  },
+  {
+   "id": "tsarmy",
+   "side": "tsar",
+   "kind": "army",
+   "label": "Baryatinsky's army"
+  }
+ ],
+ "features": [
+  {
+   "id": "starocherkassk",
+   "kind": "city",
+   "label": "Starocherkassk (Cherkassk)",
+   "at": [
+    40.037,
+    47.242
+   ],
+   "active": false,
+   "entity": {
+    "name": "Starocherkasskaya",
+    "wikidata": "Q2373220"
+   }
+  },
+  {
+   "id": "tsaritsyn",
+   "kind": "city",
+   "label": "Tsaritsyn",
+   "at": [
+    44.515,
+    48.708
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tsaritsyn",
+    "wikidata": "Q914"
+   }
+  },
+  {
+   "id": "astrakhan",
+   "kind": "port",
+   "label": "Astrakhan",
+   "at": [
+    48.035,
+    46.35
+   ],
+   "active": false,
+   "entity": {
+    "name": "Astrakhan",
+    "wikidata": "Q3927"
+   }
+  },
+  {
+   "id": "yaitsk",
+   "kind": "city",
+   "label": "Yaitsk",
+   "at": [
+    51.372,
+    51.222
+   ],
+   "active": false,
+   "entity": {
+    "name": "Oral",
+    "wikidata": "Q487439"
+   }
+  },
+  {
+   "id": "derbent",
+   "kind": "port",
+   "label": "Derbent",
+   "at": [
+    48.289,
+    42.058
+   ],
+   "active": false,
+   "entity": {
+    "name": "Derbent",
+    "wikidata": "Q131416"
+   }
+  },
+  {
+   "id": "baku",
+   "kind": "port",
+   "label": "Baku",
+   "at": [
+    49.835,
+    40.367
+   ],
+   "active": false,
+   "entity": {
+    "name": "Baku",
+    "wikidata": "Q9248"
+   }
+  },
+  {
+   "id": "rasht",
+   "kind": "city",
+   "label": "Rasht",
+   "at": [
+    49.589,
+    37.276
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rasht",
+    "wikidata": "Q178373"
+   }
+  },
+  {
+   "id": "farahabad",
+   "kind": "site",
+   "label": "Farahabad (approx.)",
+   "at": [
+    53.3,
+    36.8
+   ],
+   "entity": {
+    "name": "Farahabad"
+   },
+   "active": false
+  },
+  {
+   "id": "miankaleh",
+   "kind": "site",
+   "label": "Miankaleh peninsula",
+   "at": [
+    53.75,
+    36.87
+   ],
+   "entity": {
+    "name": "Miankaleh"
+   },
+   "active": false
+  },
+  {
+   "id": "suina",
+   "kind": "site",
+   "label": "Suina (uncertain)",
+   "at": [
+    52.9,
+    38.0
+   ],
+   "entity": {
+    "name": "Suina"
+   },
+   "active": false
+  },
+  {
+   "id": "chernyyar",
+   "kind": "site",
+   "label": "Chyorny Yar",
+   "at": [
+    46.109,
+    48.06
+   ],
+   "entity": {
+    "name": "Chyorny Yar"
+   },
+   "active": false
+  },
+  {
+   "id": "saratov",
+   "kind": "city",
+   "label": "Saratov",
+   "at": [
+    46.035,
+    51.53
+   ],
+   "active": false,
+   "entity": {
+    "name": "Saratov"
+   }
+  },
+  {
+   "id": "samara",
+   "kind": "city",
+   "label": "Samara",
+   "at": [
+    50.101,
+    53.196
+   ],
+   "active": false,
+   "entity": {
+    "name": "Samara"
+   }
+  },
+  {
+   "id": "simbirsk",
+   "kind": "city",
+   "label": "Simbirsk",
+   "at": [
+    48.403,
+    54.315
+   ],
+   "active": false,
+   "entity": {
+    "name": "Simbirsk"
+   }
+  },
+  {
+   "id": "nizhny",
+   "kind": "city",
+   "label": "Nizhny Novgorod",
+   "at": [
+    44.005,
+    56.326
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nizhny Novgorod"
+   }
+  },
+  {
+   "id": "penza",
+   "kind": "city",
+   "label": "Penza",
+   "at": [
+    45.019,
+    53.195
+   ],
+   "active": false,
+   "entity": {
+    "name": "Penza"
+   }
+  },
+  {
+   "id": "kagalnik",
+   "kind": "site",
+   "label": "Kagalnik (approx.)",
+   "at": [
+    39.95,
+    47.12
+   ],
+   "entity": {
+    "name": "Kagalnik"
+   },
+   "active": false
+  },
+  {
+   "id": "moscow",
+   "kind": "city",
+   "label": "Moscow",
+   "at": [
+    37.618,
+    55.751
+   ],
+   "active": false,
+   "entity": {
+    "name": "Moscow",
+    "wikidata": "Q649"
+   }
+  },
+  {
+   "id": "c-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Razin's Caspian raids, 1667-69",
+   "line": [
+    [
+     40.037,
+     47.242
+    ],
+    [
+     41.0123,
+     47.5752
+    ],
+    [
+     42.0,
+     47.9
+    ],
+    [
+     42.7463,
+     48.1524
+    ],
+    [
+     43.5,
+     48.4
+    ],
+    [
+     44.515,
+     48.708
+    ],
+    [
+     44.515,
+     48.708
+    ],
+    [
+     45.0133,
+     48.1051
+    ],
+    [
+     45.5,
+     47.5
+    ],
+    [
+     46.109,
+     48.06
+    ],
+    [
+     46.7616,
+     47.4818
+    ],
+    [
+     47.4,
+     46.9
+    ],
+    [
+     48.035,
+     46.35
+    ],
+    [
+     48.035,
+     46.35
+    ],
+    [
+     48.4,
+     45.8
+    ],
+    [
+     49.495,
+     46.0553
+    ],
+    [
+     50.6,
+     46.3
+    ],
+    [
+     51.147,
+     46.6013
+    ],
+    [
+     51.7,
+     46.9
+    ],
+    [
+     51.5031,
+     47.7002
+    ],
+    [
+     51.3,
+     48.5
+    ],
+    [
+     51.1523,
+     49.2501
+    ],
+    [
+     51.0,
+     50.0
+    ],
+    [
+     51.1836,
+     50.6111
+    ],
+    [
+     51.372,
+     51.222
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "c-route2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Rebel march up the Volga, 1670",
+   "line": [
+    [
+     40.037,
+     47.242
+    ],
+    [
+     40.4257,
+     47.3763
+    ],
+    [
+     40.8163,
+     47.5092
+    ],
+    [
+     41.2089,
+     47.6408
+    ],
+    [
+     41.6035,
+     47.7711
+    ],
+    [
+     42.0,
+     47.9
+    ],
+    [
+     42.3723,
+     48.0268
+    ],
+    [
+     42.7463,
+     48.1524
+    ],
+    [
+     43.1223,
+     48.2768
+    ],
+    [
+     43.5,
+     48.4
+    ],
+    [
+     43.837,
+     48.5037
+    ],
+    [
+     44.1753,
+     48.6063
+    ],
+    [
+     44.515,
+     48.708
+    ],
+    [
+     44.7656,
+     48.4068
+    ],
+    [
+     45.0133,
+     48.1051
+    ],
+    [
+     45.2581,
+     47.8028
+    ],
+    [
+     45.5,
+     47.5
+    ],
+    [
+     45.8029,
+     47.7804
+    ],
+    [
+     46.109,
+     48.06
+    ],
+    [
+     46.3718,
+     47.8292
+    ],
+    [
+     46.6323,
+     47.5977
+    ],
+    [
+     46.8904,
+     47.3657
+    ],
+    [
+     47.1463,
+     47.1331
+    ],
+    [
+     47.4,
+     46.9
+    ],
+    [
+     47.7191,
+     46.6254
+    ],
+    [
+     48.035,
+     46.35
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "c-route3",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "To Moscow in chains, 1671",
+   "line": [
+    [
+     39.95,
+     47.12
+    ],
+    [
+     39.8496,
+     47.4404
+    ],
+    [
+     39.7481,
+     47.7607
+    ],
+    [
+     39.6452,
+     48.0809
+    ],
+    [
+     39.5411,
+     48.401
+    ],
+    [
+     39.4356,
+     48.721
+    ],
+    [
+     39.3288,
+     49.0409
+    ],
+    [
+     39.2206,
+     49.3607
+    ],
+    [
+     39.111,
+     49.6804
+    ],
+    [
+     39.0,
+     50.0
+    ],
+    [
+     38.8808,
+     50.313
+    ],
+    [
+     38.76,
+     50.6258
+    ],
+    [
+     38.6376,
+     50.9385
+    ],
+    [
+     38.5136,
+     51.2511
+    ],
+    [
+     38.3878,
+     51.5635
+    ],
+    [
+     38.2604,
+     51.8758
+    ],
+    [
+     38.1311,
+     52.188
+    ],
+    [
+     38.0,
+     52.5
+    ],
+    [
+     37.9644,
+     52.8252
+    ],
+    [
+     37.9283,
+     53.1503
+    ],
+    [
+     37.8916,
+     53.4754
+    ],
+    [
+     37.8543,
+     53.8005
+    ],
+    [
+     37.8165,
+     54.1257
+    ],
+    [
+     37.7781,
+     54.4507
+    ],
+    [
+     37.739,
+     54.7758
+    ],
+    [
+     37.6993,
+     55.1009
+    ],
+    [
+     37.659,
+     55.426
+    ],
+    [
+     37.618,
+     55.751
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "zone",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Rebel zone, 1670-71",
+   "area": [
+    [
+     48.7966,
+     46.4732
+    ],
+    [
+     48.7619,
+     46.154
+    ],
+    [
+     48.4738,
+     45.9043
+    ],
+    [
+     48.0345,
+     45.8104
+    ],
+    [
+     47.5954,
+     45.9049
+    ],
+    [
+     43.7765,
+     48.4787
+    ],
+    [
+     43.7369,
+     48.8765
+    ],
+    [
+     45.2151,
+     51.7085
+    ],
+    [
+     45.6559,
+     52.0159
+    ],
+    [
+     46.3219,
+     52.0395
+    ],
+    [
+     46.8172,
+     51.7654
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "cossacks"
+  }
+ ],
+ "steps": [
+  {
+   "id": "leaves-don",
+   "title": "Leaving the Don",
+   "time": "Spring 1667",
+   "narrative": "In 1667 Stenka Razin gathered a band of Don Cossacks and left the Don for the Volga. The tsar's government paid the Cossacks to guard the southern frontier, but wars with Poland and Sweden had raised taxes and conscription, and runaway peasants and the poor were drifting south to join men like him. His goal was a base on the Yaik River from which to raid the Caspian. Moscow had heard of the plan, and the voivodes of Astrakhan warned the governor of Tsaritsyn to bar the way.",
+   "positions": {
+    "razin": {
+     "at": [
+      44.515,
+      48.708
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "razin",
+     "type": "sail",
+     "path": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       44.515,
+       48.708
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1667,
+    "month": 4,
+    "end": {
+     "year": 1667,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     44.0,
+     48.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "the government he defied",
+     "show": true
+    },
+    {
+     "name": "Stenka Razin",
+     "wikidata": "Q193175",
+     "role": "Cossack leader"
+    }
+   ],
+   "features": {
+    "c-route": {
+     "active": true,
+     "line": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       40.4257,
+       47.3763
+      ],
+      [
+       40.8163,
+       47.5092
+      ],
+      [
+       41.2089,
+       47.6408
+      ],
+      [
+       41.6035,
+       47.7711
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       42.3723,
+       48.0268
+      ],
+      [
+       42.7463,
+       48.1524
+      ],
+      [
+       43.1223,
+       48.2768
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       43.837,
+       48.5037
+      ],
+      [
+       44.1753,
+       48.6063
+      ],
+      [
+       44.515,
+       48.708
+      ]
+     ]
+    },
+    "starocherkassk": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "yaitsk",
+   "title": "Past Tsaritsyn to Yaitsk",
+   "time": "Summer 1667",
+   "narrative": "At Tsaritsyn the governor, Unkovsky, argued with Razin and was threatened with fire, then let the boats go by, either from fear or because his garrison sympathised. Razin took the legend of an invincible man from the episode. He went down the Volga, beat several detachments of musketeers, and in July took the fortress of Yaitsk by a trick: his men entered dressed as pilgrims going to the cathedral, then opened the gates to the rest.",
+   "positions": {
+    "razin": {
+     "at": [
+      51.372,
+      51.222
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "razin",
+     "type": "sail",
+     "path": [
+      [
+       44.515,
+       48.708
+      ],
+      [
+       45.5,
+       47.5
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       48.035,
+       46.35
+      ],
+      [
+       48.4,
+       45.8
+      ],
+      [
+       50.6,
+       46.3
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.372,
+       51.222
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1667,
+    "month": 6,
+    "end": {
+     "year": 1667,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     48.5,
+     48.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "show": true
+    },
+    {
+     "name": "Stenka Razin",
+     "wikidata": "Q193175",
+     "role": "Cossack leader"
+    }
+   ],
+   "features": {
+    "c-route": {
+     "line": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       40.4257,
+       47.3763
+      ],
+      [
+       40.8163,
+       47.5092
+      ],
+      [
+       41.2089,
+       47.6408
+      ],
+      [
+       41.6035,
+       47.7711
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       42.3723,
+       48.0268
+      ],
+      [
+       42.7463,
+       48.1524
+      ],
+      [
+       43.1223,
+       48.2768
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       43.837,
+       48.5037
+      ],
+      [
+       44.1753,
+       48.6063
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       44.7656,
+       48.4068
+      ],
+      [
+       45.0133,
+       48.1051
+      ],
+      [
+       45.2581,
+       47.8028
+      ],
+      [
+       45.5,
+       47.5
+      ],
+      [
+       45.8029,
+       47.7804
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       46.3718,
+       47.8292
+      ],
+      [
+       46.6323,
+       47.5977
+      ],
+      [
+       46.8904,
+       47.3657
+      ],
+      [
+       47.1463,
+       47.1331
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       47.7191,
+       46.6254
+      ],
+      [
+       48.035,
+       46.35
+      ],
+      [
+       48.2184,
+       46.0751
+      ],
+      [
+       48.4,
+       45.8
+      ],
+      [
+       48.8368,
+       45.9034
+      ],
+      [
+       49.2752,
+       46.0051
+      ],
+      [
+       49.7152,
+       46.1051
+      ],
+      [
+       50.1568,
+       46.2034
+      ],
+      [
+       50.6,
+       46.3
+      ],
+      [
+       50.964,
+       46.5012
+      ],
+      [
+       51.3306,
+       46.7012
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       51.6219,
+       47.2201
+      ],
+      [
+       51.5429,
+       47.5402
+      ],
+      [
+       51.463,
+       47.8602
+      ],
+      [
+       51.382,
+       48.1801
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.2414,
+       48.8001
+      ],
+      [
+       51.1822,
+       49.1001
+      ],
+      [
+       51.1222,
+       49.4001
+      ],
+      [
+       51.0615,
+       49.7001
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.0912,
+       50.3056
+      ],
+      [
+       51.1836,
+       50.6111
+      ],
+      [
+       51.2772,
+       50.9166
+      ],
+      [
+       51.372,
+       51.222
+      ]
+     ]
+    },
+    "tsaritsyn": {
+     "active": true
+    },
+    "astrakhan": {
+     "active": true
+    },
+    "yaitsk": {
+     "active": true,
+     "state": "captured",
+     "by": "cossacks"
+    }
+   }
+  },
+  {
+   "id": "south",
+   "title": "Yaitsk lost, the sea to Derbent",
+   "time": "Spring 1668",
+   "narrative": "In spring 1668 Razin took most of his men down the Yaik while a few held Yaitsk. Government forces beat that garrison and the base was gone. He sailed south along the Caspian shore, looking for plunder in Persia. The strong fortress port of Derbent in Dagestan held out against him, so his boats went on towards the Absheron peninsula. The tsar's own men were reluctant to fight him, and in Persian eyes he was simply a pirate from the north.",
+   "positions": {
+    "razin": {
+     "at": [
+      48.289,
+      42.058
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "razin",
+     "type": "sail",
+     "path": [
+      [
+       51.372,
+       51.222
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       50.3,
+       45.9
+      ],
+      [
+       49.3,
+       44.2
+      ],
+      [
+       48.9,
+       42.6
+      ],
+      [
+       48.289,
+       42.058
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1668,
+    "month": 3,
+    "end": {
+     "year": 1668,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     50.0,
+     44.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Safavid Empire",
+     "wikidata": "Q18234383",
+     "role": "the shah's coast, raided",
+     "show": true
+    },
+    {
+     "name": "Stenka Razin",
+     "wikidata": "Q193175",
+     "role": "Cossack leader"
+    }
+   ],
+   "features": {
+    "c-route": {
+     "line": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       40.4257,
+       47.3763
+      ],
+      [
+       40.8163,
+       47.5092
+      ],
+      [
+       41.2089,
+       47.6408
+      ],
+      [
+       41.6035,
+       47.7711
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       42.3723,
+       48.0268
+      ],
+      [
+       42.7463,
+       48.1524
+      ],
+      [
+       43.1223,
+       48.2768
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       43.837,
+       48.5037
+      ],
+      [
+       44.1753,
+       48.6063
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       44.7656,
+       48.4068
+      ],
+      [
+       45.0133,
+       48.1051
+      ],
+      [
+       45.2581,
+       47.8028
+      ],
+      [
+       45.5,
+       47.5
+      ],
+      [
+       45.8029,
+       47.7804
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       46.3718,
+       47.8292
+      ],
+      [
+       46.6323,
+       47.5977
+      ],
+      [
+       46.8904,
+       47.3657
+      ],
+      [
+       47.1463,
+       47.1331
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       47.7191,
+       46.6254
+      ],
+      [
+       48.035,
+       46.35
+      ],
+      [
+       48.2184,
+       46.0751
+      ],
+      [
+       48.4,
+       45.8
+      ],
+      [
+       48.8368,
+       45.9034
+      ],
+      [
+       49.2752,
+       46.0051
+      ],
+      [
+       49.7152,
+       46.1051
+      ],
+      [
+       50.1568,
+       46.2034
+      ],
+      [
+       50.6,
+       46.3
+      ],
+      [
+       50.964,
+       46.5012
+      ],
+      [
+       51.3306,
+       46.7012
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       51.6219,
+       47.2201
+      ],
+      [
+       51.5429,
+       47.5402
+      ],
+      [
+       51.463,
+       47.8602
+      ],
+      [
+       51.382,
+       48.1801
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.2414,
+       48.8001
+      ],
+      [
+       51.1822,
+       49.1001
+      ],
+      [
+       51.1222,
+       49.4001
+      ],
+      [
+       51.0615,
+       49.7001
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.0912,
+       50.3056
+      ],
+      [
+       51.1836,
+       50.6111
+      ],
+      [
+       51.2772,
+       50.9166
+      ],
+      [
+       51.372,
+       51.222
+      ],
+      [
+       51.2772,
+       50.9166
+      ],
+      [
+       51.1836,
+       50.6111
+      ],
+      [
+       51.0912,
+       50.3056
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.0615,
+       49.7001
+      ],
+      [
+       51.1222,
+       49.4001
+      ],
+      [
+       51.1822,
+       49.1001
+      ],
+      [
+       51.2414,
+       48.8001
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.382,
+       48.1801
+      ],
+      [
+       51.463,
+       47.8602
+      ],
+      [
+       51.5429,
+       47.5402
+      ],
+      [
+       51.6219,
+       47.2201
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       51.3452,
+       46.6516
+      ],
+      [
+       50.9936,
+       46.4021
+      ],
+      [
+       50.6452,
+       46.1516
+      ],
+      [
+       50.3,
+       45.9
+      ],
+      [
+       50.1292,
+       45.6173
+      ],
+      [
+       49.96,
+       45.3343
+      ],
+      [
+       49.7926,
+       45.0511
+      ],
+      [
+       49.6268,
+       44.7676
+      ],
+      [
+       49.4626,
+       44.4839
+      ],
+      [
+       49.3,
+       44.2
+      ],
+      [
+       49.2183,
+       43.8801
+      ],
+      [
+       49.1375,
+       43.5602
+      ],
+      [
+       49.0575,
+       43.2402
+      ],
+      [
+       48.9783,
+       42.9201
+      ],
+      [
+       48.9,
+       42.6
+      ],
+      [
+       48.5932,
+       42.3294
+      ],
+      [
+       48.289,
+       42.058
+      ]
+     ]
+    },
+    "yaitsk": {
+     "state": "held",
+     "by": "tsar"
+    },
+    "derbent": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "baku-rasht",
+   "title": "Baku, Rasht and the shah",
+   "time": "Summer 1668",
+   "narrative": "Razin's flotilla went on to the small port of Baku. At Rasht, on the south-west Caspian, Persians struck by surprise and killed roughly four hundred Cossacks. Razin is said to have gone to Isfahan to ask the shah for land in return for loyalty, but he left on his boats and raided again before a bargain could be struck. The sources give no date for each stop, so the order within the season is approximate.",
+   "positions": {
+    "razin": {
+     "at": [
+      49.589,
+      37.276
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "razin",
+     "type": "sail",
+     "path": [
+      [
+       48.289,
+       42.058
+      ],
+      [
+       49.2,
+       41.5
+      ],
+      [
+       49.835,
+       40.367
+      ],
+      [
+       50.2,
+       39.5
+      ],
+      [
+       50.1,
+       38.0
+      ],
+      [
+       49.6,
+       37.4
+      ],
+      [
+       49.589,
+       37.276
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      49.589,
+      37.276
+     ],
+     "text": "About 400 Cossacks killed",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1668,
+    "month": 6,
+    "end": {
+     "year": 1668,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     50.0,
+     39.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Safavid Empire",
+     "wikidata": "Q18234383",
+     "role": "raided, then asked for land",
+     "show": true
+    },
+    {
+     "name": "Stenka Razin",
+     "wikidata": "Q193175",
+     "role": "Cossack leader"
+    }
+   ],
+   "features": {
+    "c-route": {
+     "line": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       40.4257,
+       47.3763
+      ],
+      [
+       40.8163,
+       47.5092
+      ],
+      [
+       41.2089,
+       47.6408
+      ],
+      [
+       41.6035,
+       47.7711
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       42.3723,
+       48.0268
+      ],
+      [
+       42.7463,
+       48.1524
+      ],
+      [
+       43.1223,
+       48.2768
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       43.837,
+       48.5037
+      ],
+      [
+       44.1753,
+       48.6063
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       44.7656,
+       48.4068
+      ],
+      [
+       45.0133,
+       48.1051
+      ],
+      [
+       45.2581,
+       47.8028
+      ],
+      [
+       45.5,
+       47.5
+      ],
+      [
+       45.8029,
+       47.7804
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       46.3718,
+       47.8292
+      ],
+      [
+       46.6323,
+       47.5977
+      ],
+      [
+       46.8904,
+       47.3657
+      ],
+      [
+       47.1463,
+       47.1331
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       47.7191,
+       46.6254
+      ],
+      [
+       48.035,
+       46.35
+      ],
+      [
+       48.2184,
+       46.0751
+      ],
+      [
+       48.4,
+       45.8
+      ],
+      [
+       48.8368,
+       45.9034
+      ],
+      [
+       49.2752,
+       46.0051
+      ],
+      [
+       49.7152,
+       46.1051
+      ],
+      [
+       50.1568,
+       46.2034
+      ],
+      [
+       50.6,
+       46.3
+      ],
+      [
+       50.964,
+       46.5012
+      ],
+      [
+       51.3306,
+       46.7012
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       51.6219,
+       47.2201
+      ],
+      [
+       51.5429,
+       47.5402
+      ],
+      [
+       51.463,
+       47.8602
+      ],
+      [
+       51.382,
+       48.1801
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.2414,
+       48.8001
+      ],
+      [
+       51.1822,
+       49.1001
+      ],
+      [
+       51.1222,
+       49.4001
+      ],
+      [
+       51.0615,
+       49.7001
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.0912,
+       50.3056
+      ],
+      [
+       51.1836,
+       50.6111
+      ],
+      [
+       51.2772,
+       50.9166
+      ],
+      [
+       51.372,
+       51.222
+      ],
+      [
+       51.2772,
+       50.9166
+      ],
+      [
+       51.1836,
+       50.6111
+      ],
+      [
+       51.0912,
+       50.3056
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.0615,
+       49.7001
+      ],
+      [
+       51.1222,
+       49.4001
+      ],
+      [
+       51.1822,
+       49.1001
+      ],
+      [
+       51.2414,
+       48.8001
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.382,
+       48.1801
+      ],
+      [
+       51.463,
+       47.8602
+      ],
+      [
+       51.5429,
+       47.5402
+      ],
+      [
+       51.6219,
+       47.2201
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       51.3452,
+       46.6516
+      ],
+      [
+       50.9936,
+       46.4021
+      ],
+      [
+       50.6452,
+       46.1516
+      ],
+      [
+       50.3,
+       45.9
+      ],
+      [
+       50.1292,
+       45.6173
+      ],
+      [
+       49.96,
+       45.3343
+      ],
+      [
+       49.7926,
+       45.0511
+      ],
+      [
+       49.6268,
+       44.7676
+      ],
+      [
+       49.4626,
+       44.4839
+      ],
+      [
+       49.3,
+       44.2
+      ],
+      [
+       49.2183,
+       43.8801
+      ],
+      [
+       49.1375,
+       43.5602
+      ],
+      [
+       49.0575,
+       43.2402
+      ],
+      [
+       48.9783,
+       42.9201
+      ],
+      [
+       48.9,
+       42.6
+      ],
+      [
+       48.5932,
+       42.3294
+      ],
+      [
+       48.289,
+       42.058
+      ],
+      [
+       48.5944,
+       41.8728
+      ],
+      [
+       48.8981,
+       41.6868
+      ],
+      [
+       49.2,
+       41.5
+      ],
+      [
+       49.3608,
+       41.2171
+      ],
+      [
+       49.5202,
+       40.9339
+      ],
+      [
+       49.6783,
+       40.6506
+      ],
+      [
+       49.835,
+       40.367
+      ],
+      [
+       49.9577,
+       40.0781
+      ],
+      [
+       50.0794,
+       39.7891
+      ],
+      [
+       50.2,
+       39.5
+      ],
+      [
+       50.1797,
+       39.2
+      ],
+      [
+       50.1595,
+       38.9
+      ],
+      [
+       50.1395,
+       38.6
+      ],
+      [
+       50.1197,
+       38.3
+      ],
+      [
+       50.1,
+       38.0
+      ],
+      [
+       49.849,
+       37.7003
+      ],
+      [
+       49.6,
+       37.4
+      ],
+      [
+       49.589,
+       37.276
+      ]
+     ]
+    },
+    "baku": {
+     "active": true
+    },
+    "rasht": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "farahabad",
+   "title": "Farahabad and a hungry winter",
+   "time": "Autumn 1668 to winter",
+   "narrative": "Arriving at Farahabad on the southern shore, Razin passed himself off as a merchant for several days, then he and his men plundered the town for two days. The band spent the winter on the Miankaleh peninsula, where starvation and disease thinned it. The exact positions of Farahabad's landing and the winter camp are not fixed by the sources, so the points on the map are the modern places.",
+   "positions": {
+    "razin": {
+     "at": [
+      53.75,
+      36.87
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "razin",
+     "type": "sail",
+     "path": [
+      [
+       49.589,
+       37.276
+      ],
+      [
+       50.4,
+       37.5
+      ],
+      [
+       52.0,
+       37.0
+      ],
+      [
+       53.3,
+       36.8
+      ],
+      [
+       53.75,
+       36.87
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1668,
+    "month": 10,
+    "end": {
+     "year": 1669,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     52.0,
+     37.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Safavid Empire",
+     "wikidata": "Q18234383",
+     "show": true
+    },
+    {
+     "name": "Stenka Razin",
+     "wikidata": "Q193175",
+     "role": "Cossack leader"
+    }
+   ],
+   "features": {
+    "c-route": {
+     "line": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       40.4257,
+       47.3763
+      ],
+      [
+       40.8163,
+       47.5092
+      ],
+      [
+       41.2089,
+       47.6408
+      ],
+      [
+       41.6035,
+       47.7711
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       42.3723,
+       48.0268
+      ],
+      [
+       42.7463,
+       48.1524
+      ],
+      [
+       43.1223,
+       48.2768
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       43.837,
+       48.5037
+      ],
+      [
+       44.1753,
+       48.6063
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       44.7656,
+       48.4068
+      ],
+      [
+       45.0133,
+       48.1051
+      ],
+      [
+       45.2581,
+       47.8028
+      ],
+      [
+       45.5,
+       47.5
+      ],
+      [
+       45.8029,
+       47.7804
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       46.3718,
+       47.8292
+      ],
+      [
+       46.6323,
+       47.5977
+      ],
+      [
+       46.8904,
+       47.3657
+      ],
+      [
+       47.1463,
+       47.1331
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       47.7191,
+       46.6254
+      ],
+      [
+       48.035,
+       46.35
+      ],
+      [
+       48.2184,
+       46.0751
+      ],
+      [
+       48.4,
+       45.8
+      ],
+      [
+       48.8368,
+       45.9034
+      ],
+      [
+       49.2752,
+       46.0051
+      ],
+      [
+       49.7152,
+       46.1051
+      ],
+      [
+       50.1568,
+       46.2034
+      ],
+      [
+       50.6,
+       46.3
+      ],
+      [
+       50.964,
+       46.5012
+      ],
+      [
+       51.3306,
+       46.7012
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       51.6219,
+       47.2201
+      ],
+      [
+       51.5429,
+       47.5402
+      ],
+      [
+       51.463,
+       47.8602
+      ],
+      [
+       51.382,
+       48.1801
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.2414,
+       48.8001
+      ],
+      [
+       51.1822,
+       49.1001
+      ],
+      [
+       51.1222,
+       49.4001
+      ],
+      [
+       51.0615,
+       49.7001
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.0912,
+       50.3056
+      ],
+      [
+       51.1836,
+       50.6111
+      ],
+      [
+       51.2772,
+       50.9166
+      ],
+      [
+       51.372,
+       51.222
+      ],
+      [
+       51.2772,
+       50.9166
+      ],
+      [
+       51.1836,
+       50.6111
+      ],
+      [
+       51.0912,
+       50.3056
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.0615,
+       49.7001
+      ],
+      [
+       51.1222,
+       49.4001
+      ],
+      [
+       51.1822,
+       49.1001
+      ],
+      [
+       51.2414,
+       48.8001
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.382,
+       48.1801
+      ],
+      [
+       51.463,
+       47.8602
+      ],
+      [
+       51.5429,
+       47.5402
+      ],
+      [
+       51.6219,
+       47.2201
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       51.3452,
+       46.6516
+      ],
+      [
+       50.9936,
+       46.4021
+      ],
+      [
+       50.6452,
+       46.1516
+      ],
+      [
+       50.3,
+       45.9
+      ],
+      [
+       50.1292,
+       45.6173
+      ],
+      [
+       49.96,
+       45.3343
+      ],
+      [
+       49.7926,
+       45.0511
+      ],
+      [
+       49.6268,
+       44.7676
+      ],
+      [
+       49.4626,
+       44.4839
+      ],
+      [
+       49.3,
+       44.2
+      ],
+      [
+       49.2183,
+       43.8801
+      ],
+      [
+       49.1375,
+       43.5602
+      ],
+      [
+       49.0575,
+       43.2402
+      ],
+      [
+       48.9783,
+       42.9201
+      ],
+      [
+       48.9,
+       42.6
+      ],
+      [
+       48.5932,
+       42.3294
+      ],
+      [
+       48.289,
+       42.058
+      ],
+      [
+       48.5944,
+       41.8728
+      ],
+      [
+       48.8981,
+       41.6868
+      ],
+      [
+       49.2,
+       41.5
+      ],
+      [
+       49.3608,
+       41.2171
+      ],
+      [
+       49.5202,
+       40.9339
+      ],
+      [
+       49.6783,
+       40.6506
+      ],
+      [
+       49.835,
+       40.367
+      ],
+      [
+       49.9577,
+       40.0781
+      ],
+      [
+       50.0794,
+       39.7891
+      ],
+      [
+       50.2,
+       39.5
+      ],
+      [
+       50.1797,
+       39.2
+      ],
+      [
+       50.1595,
+       38.9
+      ],
+      [
+       50.1395,
+       38.6
+      ],
+      [
+       50.1197,
+       38.3
+      ],
+      [
+       50.1,
+       38.0
+      ],
+      [
+       49.849,
+       37.7003
+      ],
+      [
+       49.6,
+       37.4
+      ],
+      [
+       49.589,
+       37.276
+      ],
+      [
+       49.9939,
+       37.3887
+      ],
+      [
+       50.4,
+       37.5
+      ],
+      [
+       50.802,
+       37.377
+      ],
+      [
+       51.2027,
+       37.2527
+      ],
+      [
+       51.602,
+       37.127
+      ],
+      [
+       52.0,
+       37.0
+      ],
+      [
+       52.4341,
+       36.9349
+      ],
+      [
+       52.8674,
+       36.8682
+      ],
+      [
+       53.3,
+       36.8
+      ],
+      [
+       53.5249,
+       36.8352
+      ],
+      [
+       53.75,
+       36.87
+      ]
+     ]
+    },
+    "farahabad": {
+     "active": true,
+     "state": "captured",
+     "by": "cossacks"
+    },
+    "miankaleh": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "suina",
+   "title": "East-coast base and the Persian fleet",
+   "time": "Spring-July 1669",
+   "narrative": "In spring 1669 Razin built a base on the eastern shore and began raiding Turkmen villages. He then settled on the island of Suina, and off it in July he destroyed a Persian fleet sent against him. Princes now treated with him as a power. The island's identity is uncertain, so the map shows only a reconstructed point in the south-east Caspian, not a located battle.",
+   "positions": {
+    "razin": {
+     "at": [
+      52.9,
+      38.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "razin",
+     "type": "sail",
+     "path": [
+      [
+       53.75,
+       36.87
+      ],
+      [
+       53.9,
+       38.4
+      ],
+      [
+       52.9,
+       38.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      52.9,
+      38.0
+     ],
+     "text": "Persian fleet destroyed",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1669,
+    "month": 4,
+    "end": {
+     "year": 1669,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     52.5,
+     38.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Safavid Empire",
+     "wikidata": "Q18234383",
+     "role": "its fleet destroyed",
+     "show": true
+    },
+    {
+     "name": "Stenka Razin",
+     "wikidata": "Q193175",
+     "role": "Cossack leader"
+    }
+   ],
+   "features": {
+    "c-route": {
+     "line": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       40.4257,
+       47.3763
+      ],
+      [
+       40.8163,
+       47.5092
+      ],
+      [
+       41.2089,
+       47.6408
+      ],
+      [
+       41.6035,
+       47.7711
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       42.3723,
+       48.0268
+      ],
+      [
+       42.7463,
+       48.1524
+      ],
+      [
+       43.1223,
+       48.2768
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       43.837,
+       48.5037
+      ],
+      [
+       44.1753,
+       48.6063
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       44.7656,
+       48.4068
+      ],
+      [
+       45.0133,
+       48.1051
+      ],
+      [
+       45.2581,
+       47.8028
+      ],
+      [
+       45.5,
+       47.5
+      ],
+      [
+       45.8029,
+       47.7804
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       46.3718,
+       47.8292
+      ],
+      [
+       46.6323,
+       47.5977
+      ],
+      [
+       46.8904,
+       47.3657
+      ],
+      [
+       47.1463,
+       47.1331
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       47.7191,
+       46.6254
+      ],
+      [
+       48.035,
+       46.35
+      ],
+      [
+       48.2184,
+       46.0751
+      ],
+      [
+       48.4,
+       45.8
+      ],
+      [
+       48.8368,
+       45.9034
+      ],
+      [
+       49.2752,
+       46.0051
+      ],
+      [
+       49.7152,
+       46.1051
+      ],
+      [
+       50.1568,
+       46.2034
+      ],
+      [
+       50.6,
+       46.3
+      ],
+      [
+       50.964,
+       46.5012
+      ],
+      [
+       51.3306,
+       46.7012
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       51.6219,
+       47.2201
+      ],
+      [
+       51.5429,
+       47.5402
+      ],
+      [
+       51.463,
+       47.8602
+      ],
+      [
+       51.382,
+       48.1801
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.2414,
+       48.8001
+      ],
+      [
+       51.1822,
+       49.1001
+      ],
+      [
+       51.1222,
+       49.4001
+      ],
+      [
+       51.0615,
+       49.7001
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.0912,
+       50.3056
+      ],
+      [
+       51.1836,
+       50.6111
+      ],
+      [
+       51.2772,
+       50.9166
+      ],
+      [
+       51.372,
+       51.222
+      ],
+      [
+       51.2772,
+       50.9166
+      ],
+      [
+       51.1836,
+       50.6111
+      ],
+      [
+       51.0912,
+       50.3056
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.0615,
+       49.7001
+      ],
+      [
+       51.1222,
+       49.4001
+      ],
+      [
+       51.1822,
+       49.1001
+      ],
+      [
+       51.2414,
+       48.8001
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.382,
+       48.1801
+      ],
+      [
+       51.463,
+       47.8602
+      ],
+      [
+       51.5429,
+       47.5402
+      ],
+      [
+       51.6219,
+       47.2201
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       51.3452,
+       46.6516
+      ],
+      [
+       50.9936,
+       46.4021
+      ],
+      [
+       50.6452,
+       46.1516
+      ],
+      [
+       50.3,
+       45.9
+      ],
+      [
+       50.1292,
+       45.6173
+      ],
+      [
+       49.96,
+       45.3343
+      ],
+      [
+       49.7926,
+       45.0511
+      ],
+      [
+       49.6268,
+       44.7676
+      ],
+      [
+       49.4626,
+       44.4839
+      ],
+      [
+       49.3,
+       44.2
+      ],
+      [
+       49.2183,
+       43.8801
+      ],
+      [
+       49.1375,
+       43.5602
+      ],
+      [
+       49.0575,
+       43.2402
+      ],
+      [
+       48.9783,
+       42.9201
+      ],
+      [
+       48.9,
+       42.6
+      ],
+      [
+       48.5932,
+       42.3294
+      ],
+      [
+       48.289,
+       42.058
+      ],
+      [
+       48.5944,
+       41.8728
+      ],
+      [
+       48.8981,
+       41.6868
+      ],
+      [
+       49.2,
+       41.5
+      ],
+      [
+       49.3608,
+       41.2171
+      ],
+      [
+       49.5202,
+       40.9339
+      ],
+      [
+       49.6783,
+       40.6506
+      ],
+      [
+       49.835,
+       40.367
+      ],
+      [
+       49.9577,
+       40.0781
+      ],
+      [
+       50.0794,
+       39.7891
+      ],
+      [
+       50.2,
+       39.5
+      ],
+      [
+       50.1797,
+       39.2
+      ],
+      [
+       50.1595,
+       38.9
+      ],
+      [
+       50.1395,
+       38.6
+      ],
+      [
+       50.1197,
+       38.3
+      ],
+      [
+       50.1,
+       38.0
+      ],
+      [
+       49.849,
+       37.7003
+      ],
+      [
+       49.6,
+       37.4
+      ],
+      [
+       49.589,
+       37.276
+      ],
+      [
+       49.9939,
+       37.3887
+      ],
+      [
+       50.4,
+       37.5
+      ],
+      [
+       50.802,
+       37.377
+      ],
+      [
+       51.2027,
+       37.2527
+      ],
+      [
+       51.602,
+       37.127
+      ],
+      [
+       52.0,
+       37.0
+      ],
+      [
+       52.4341,
+       36.9349
+      ],
+      [
+       52.8674,
+       36.8682
+      ],
+      [
+       53.3,
+       36.8
+      ],
+      [
+       53.5249,
+       36.8352
+      ],
+      [
+       53.75,
+       36.87
+      ],
+      [
+       53.7795,
+       37.176
+      ],
+      [
+       53.8093,
+       37.482
+      ],
+      [
+       53.8393,
+       37.788
+      ],
+      [
+       53.8695,
+       38.094
+      ],
+      [
+       53.9,
+       38.4
+      ],
+      [
+       53.5654,
+       38.2676
+      ],
+      [
+       53.2321,
+       38.1343
+      ],
+      [
+       52.9,
+       38.0
+      ]
+     ]
+    },
+    "suina": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "pardon",
+   "title": "Home to Astrakhan, pardoned",
+   "time": "August 1669",
+   "narrative": "In August 1669 Razin came back to Astrakhan and took a fresh pardon from Tsar Alexei Mikhailovich. The common people were fascinated by his tales and his loot. The lawless border country of the lower Volga, half nomadic and used to plunder, was the natural soil for the uprising that followed. The pardon did not hold, and the next move came from Razin himself.",
+   "positions": {
+    "razin": {
+     "at": [
+      48.035,
+      46.35
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "razin",
+     "type": "sail",
+     "path": [
+      [
+       52.9,
+       38.0
+      ],
+      [
+       52.8,
+       40.0
+      ],
+      [
+       51.8,
+       43.0
+      ],
+      [
+       50.5,
+       45.5
+      ],
+      [
+       48.4,
+       45.8
+      ],
+      [
+       48.035,
+       46.35
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1669,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     49.0,
+     44.5
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "gave the pardon",
+     "show": true
+    },
+    {
+     "name": "Alexei I of Russia",
+     "wikidata": "Q7731",
+     "role": "tsar"
+    },
+    {
+     "name": "Stenka Razin",
+     "wikidata": "Q193175",
+     "role": "Cossack leader"
+    }
+   ],
+   "features": {
+    "c-route": {
+     "line": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       40.4257,
+       47.3763
+      ],
+      [
+       40.8163,
+       47.5092
+      ],
+      [
+       41.2089,
+       47.6408
+      ],
+      [
+       41.6035,
+       47.7711
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       42.3723,
+       48.0268
+      ],
+      [
+       42.7463,
+       48.1524
+      ],
+      [
+       43.1223,
+       48.2768
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       43.837,
+       48.5037
+      ],
+      [
+       44.1753,
+       48.6063
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       44.7656,
+       48.4068
+      ],
+      [
+       45.0133,
+       48.1051
+      ],
+      [
+       45.2581,
+       47.8028
+      ],
+      [
+       45.5,
+       47.5
+      ],
+      [
+       45.8029,
+       47.7804
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       46.3718,
+       47.8292
+      ],
+      [
+       46.6323,
+       47.5977
+      ],
+      [
+       46.8904,
+       47.3657
+      ],
+      [
+       47.1463,
+       47.1331
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       47.7191,
+       46.6254
+      ],
+      [
+       48.035,
+       46.35
+      ],
+      [
+       48.2184,
+       46.0751
+      ],
+      [
+       48.4,
+       45.8
+      ],
+      [
+       48.8368,
+       45.9034
+      ],
+      [
+       49.2752,
+       46.0051
+      ],
+      [
+       49.7152,
+       46.1051
+      ],
+      [
+       50.1568,
+       46.2034
+      ],
+      [
+       50.6,
+       46.3
+      ],
+      [
+       50.964,
+       46.5012
+      ],
+      [
+       51.3306,
+       46.7012
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       51.6219,
+       47.2201
+      ],
+      [
+       51.5429,
+       47.5402
+      ],
+      [
+       51.463,
+       47.8602
+      ],
+      [
+       51.382,
+       48.1801
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.2414,
+       48.8001
+      ],
+      [
+       51.1822,
+       49.1001
+      ],
+      [
+       51.1222,
+       49.4001
+      ],
+      [
+       51.0615,
+       49.7001
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.0912,
+       50.3056
+      ],
+      [
+       51.1836,
+       50.6111
+      ],
+      [
+       51.2772,
+       50.9166
+      ],
+      [
+       51.372,
+       51.222
+      ],
+      [
+       51.2772,
+       50.9166
+      ],
+      [
+       51.1836,
+       50.6111
+      ],
+      [
+       51.0912,
+       50.3056
+      ],
+      [
+       51.0,
+       50.0
+      ],
+      [
+       51.0615,
+       49.7001
+      ],
+      [
+       51.1222,
+       49.4001
+      ],
+      [
+       51.1822,
+       49.1001
+      ],
+      [
+       51.2414,
+       48.8001
+      ],
+      [
+       51.3,
+       48.5
+      ],
+      [
+       51.382,
+       48.1801
+      ],
+      [
+       51.463,
+       47.8602
+      ],
+      [
+       51.5429,
+       47.5402
+      ],
+      [
+       51.6219,
+       47.2201
+      ],
+      [
+       51.7,
+       46.9
+      ],
+      [
+       51.3452,
+       46.6516
+      ],
+      [
+       50.9936,
+       46.4021
+      ],
+      [
+       50.6452,
+       46.1516
+      ],
+      [
+       50.3,
+       45.9
+      ],
+      [
+       50.1292,
+       45.6173
+      ],
+      [
+       49.96,
+       45.3343
+      ],
+      [
+       49.7926,
+       45.0511
+      ],
+      [
+       49.6268,
+       44.7676
+      ],
+      [
+       49.4626,
+       44.4839
+      ],
+      [
+       49.3,
+       44.2
+      ],
+      [
+       49.2183,
+       43.8801
+      ],
+      [
+       49.1375,
+       43.5602
+      ],
+      [
+       49.0575,
+       43.2402
+      ],
+      [
+       48.9783,
+       42.9201
+      ],
+      [
+       48.9,
+       42.6
+      ],
+      [
+       48.5932,
+       42.3294
+      ],
+      [
+       48.289,
+       42.058
+      ],
+      [
+       48.5944,
+       41.8728
+      ],
+      [
+       48.8981,
+       41.6868
+      ],
+      [
+       49.2,
+       41.5
+      ],
+      [
+       49.3608,
+       41.2171
+      ],
+      [
+       49.5202,
+       40.9339
+      ],
+      [
+       49.6783,
+       40.6506
+      ],
+      [
+       49.835,
+       40.367
+      ],
+      [
+       49.9577,
+       40.0781
+      ],
+      [
+       50.0794,
+       39.7891
+      ],
+      [
+       50.2,
+       39.5
+      ],
+      [
+       50.1797,
+       39.2
+      ],
+      [
+       50.1595,
+       38.9
+      ],
+      [
+       50.1395,
+       38.6
+      ],
+      [
+       50.1197,
+       38.3
+      ],
+      [
+       50.1,
+       38.0
+      ],
+      [
+       49.849,
+       37.7003
+      ],
+      [
+       49.6,
+       37.4
+      ],
+      [
+       49.589,
+       37.276
+      ],
+      [
+       49.9939,
+       37.3887
+      ],
+      [
+       50.4,
+       37.5
+      ],
+      [
+       50.802,
+       37.377
+      ],
+      [
+       51.2027,
+       37.2527
+      ],
+      [
+       51.602,
+       37.127
+      ],
+      [
+       52.0,
+       37.0
+      ],
+      [
+       52.4341,
+       36.9349
+      ],
+      [
+       52.8674,
+       36.8682
+      ],
+      [
+       53.3,
+       36.8
+      ],
+      [
+       53.5249,
+       36.8352
+      ],
+      [
+       53.75,
+       36.87
+      ],
+      [
+       53.7795,
+       37.176
+      ],
+      [
+       53.8093,
+       37.482
+      ],
+      [
+       53.8393,
+       37.788
+      ],
+      [
+       53.8695,
+       38.094
+      ],
+      [
+       53.9,
+       38.4
+      ],
+      [
+       53.5654,
+       38.2676
+      ],
+      [
+       53.2321,
+       38.1343
+      ],
+      [
+       52.9,
+       38.0
+      ],
+      [
+       52.8837,
+       38.3333
+      ],
+      [
+       52.8673,
+       38.6667
+      ],
+      [
+       52.8507,
+       39.0
+      ],
+      [
+       52.834,
+       39.3333
+      ],
+      [
+       52.8171,
+       39.6667
+      ],
+      [
+       52.8,
+       40.0
+      ],
+      [
+       52.6934,
+       40.3338
+      ],
+      [
+       52.5856,
+       40.6674
+      ],
+      [
+       52.4769,
+       41.001
+      ],
+      [
+       52.367,
+       41.3344
+      ],
+      [
+       52.2559,
+       41.6677
+      ],
+      [
+       52.1437,
+       42.001
+      ],
+      [
+       52.0304,
+       42.3341
+      ],
+      [
+       51.9158,
+       42.6671
+      ],
+      [
+       51.8,
+       43.0
+      ],
+      [
+       51.6434,
+       43.3133
+      ],
+      [
+       51.4852,
+       43.6264
+      ],
+      [
+       51.3254,
+       43.9392
+      ],
+      [
+       51.1638,
+       44.2518
+      ],
+      [
+       51.0005,
+       44.5642
+      ],
+      [
+       50.8355,
+       44.8764
+      ],
+      [
+       50.6687,
+       45.1883
+      ],
+      [
+       50.5,
+       45.5
+      ],
+      [
+       50.0818,
+       45.5631
+      ],
+      [
+       49.6627,
+       45.6246
+      ],
+      [
+       49.2427,
+       45.6846
+      ],
+      [
+       48.8218,
+       45.7431
+      ],
+      [
+       48.4,
+       45.8
+      ],
+      [
+       48.2184,
+       46.0751
+      ],
+      [
+       48.035,
+       46.35
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "rebellion",
+   "title": "Open revolt on the Don and Volga",
+   "time": "Spring 1670",
+   "narrative": "In 1670, supposedly on his way to report at the Cossack headquarters on the Don, Razin rose openly against the government. He took Cherkassk and then Tsaritsyn. Now the rebellion was no longer a raid: he said he was against the traitor boyars and the officials, not the tsar, and the poor of the region came to him. He set off down the Volga with an army of almost seven thousand.",
+   "positions": {
+    "razin": {
+     "state": "hidden"
+    },
+    "army": {
+     "at": [
+      44.515,
+      48.708
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       44.515,
+       48.708
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1670,
+    "month": 4,
+    "end": {
+     "year": 1670,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     43.0,
+     48.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "the government he rose against",
+     "show": true
+    },
+    {
+     "name": "Stenka Razin",
+     "wikidata": "Q193175",
+     "role": "Cossack leader"
+    }
+   ],
+   "features": {
+    "starocherkassk": {
+     "state": "captured",
+     "by": "cossacks"
+    },
+    "tsaritsyn": {
+     "state": "captured",
+     "by": "cossacks"
+    },
+    "c-route2": {
+     "active": true,
+     "line": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       40.4257,
+       47.3763
+      ],
+      [
+       40.8163,
+       47.5092
+      ],
+      [
+       41.2089,
+       47.6408
+      ],
+      [
+       41.6035,
+       47.7711
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       42.3723,
+       48.0268
+      ],
+      [
+       42.7463,
+       48.1524
+      ],
+      [
+       43.1223,
+       48.2768
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       43.837,
+       48.5037
+      ],
+      [
+       44.1753,
+       48.6063
+      ],
+      [
+       44.515,
+       48.708
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "astrakhan",
+   "title": "Astrakhan falls",
+   "time": "June 1670",
+   "narrative": "At Chyorny Yar the garrison of musketeers rose against its officers and went over to Razin in June. On 24 June he reached Astrakhan, the rich gateway to the East, which was ringed by stone walls and heavy guns. He took it, killed those who resisted, including two Prozorovsky princes, and gave the bazaars to plunder. Razin had the city run as a Cossack republic, its people organised into thousands, hundreds and tens under an assembly that named him sovereign.",
+   "positions": {
+    "army": {
+     "at": [
+      48.035,
+      46.35
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       44.515,
+       48.708
+      ],
+      [
+       45.5,
+       47.5
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       48.035,
+       46.35
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1670,
+    "month": 6,
+    "end": {
+     "year": 1670,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     47.0,
+     47.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "show": true
+    },
+    {
+     "name": "Stenka Razin",
+     "wikidata": "Q193175",
+     "role": "Cossack leader"
+    }
+   ],
+   "features": {
+    "c-route2": {
+     "line": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       40.4257,
+       47.3763
+      ],
+      [
+       40.8163,
+       47.5092
+      ],
+      [
+       41.2089,
+       47.6408
+      ],
+      [
+       41.6035,
+       47.7711
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       42.3723,
+       48.0268
+      ],
+      [
+       42.7463,
+       48.1524
+      ],
+      [
+       43.1223,
+       48.2768
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       43.837,
+       48.5037
+      ],
+      [
+       44.1753,
+       48.6063
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       44.7656,
+       48.4068
+      ],
+      [
+       45.0133,
+       48.1051
+      ],
+      [
+       45.2581,
+       47.8028
+      ],
+      [
+       45.5,
+       47.5
+      ],
+      [
+       45.8029,
+       47.7804
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       46.3718,
+       47.8292
+      ],
+      [
+       46.6323,
+       47.5977
+      ],
+      [
+       46.8904,
+       47.3657
+      ],
+      [
+       47.1463,
+       47.1331
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       47.7191,
+       46.6254
+      ],
+      [
+       48.035,
+       46.35
+      ]
+     ]
+    },
+    "chernyyar": {
+     "active": true,
+     "state": "captured",
+     "by": "cossacks"
+    },
+    "astrakhan": {
+     "active": true,
+     "state": "captured",
+     "by": "cossacks"
+    }
+   }
+  },
+  {
+   "id": "upvolga",
+   "title": "Up the Volga: Saratov and Samara",
+   "time": "Late July-September 1670",
+   "narrative": "After about three weeks Razin left Astrakhan with two hundred barges of troops. His plan was a Cossack republic along the whole Volga and then a march on Moscow. Saratov and Samara fell to him as he went north, and his agents spread proclamations ahead of him. The size of the host and the timing of each stop are not precisely recorded, so the dates are given only for the season.",
+   "positions": {
+    "army": {
+     "at": [
+      50.101,
+      53.196
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       48.035,
+       46.35
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       45.4,
+       50.07
+      ],
+      [
+       46.035,
+       51.53
+      ],
+      [
+       46.9,
+       52.3
+      ],
+      [
+       50.101,
+       53.196
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1670,
+    "month": 7,
+    "end": {
+     "year": 1670,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     47.5,
+     51.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "show": true
+    },
+    {
+     "name": "Stenka Razin",
+     "wikidata": "Q193175",
+     "role": "Cossack leader"
+    }
+   ],
+   "features": {
+    "c-route2": {
+     "line": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       40.4257,
+       47.3763
+      ],
+      [
+       40.8163,
+       47.5092
+      ],
+      [
+       41.2089,
+       47.6408
+      ],
+      [
+       41.6035,
+       47.7711
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       42.3723,
+       48.0268
+      ],
+      [
+       42.7463,
+       48.1524
+      ],
+      [
+       43.1223,
+       48.2768
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       43.837,
+       48.5037
+      ],
+      [
+       44.1753,
+       48.6063
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       44.7656,
+       48.4068
+      ],
+      [
+       45.0133,
+       48.1051
+      ],
+      [
+       45.2581,
+       47.8028
+      ],
+      [
+       45.5,
+       47.5
+      ],
+      [
+       45.8029,
+       47.7804
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       46.3718,
+       47.8292
+      ],
+      [
+       46.6323,
+       47.5977
+      ],
+      [
+       46.8904,
+       47.3657
+      ],
+      [
+       47.1463,
+       47.1331
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       47.7191,
+       46.6254
+      ],
+      [
+       48.035,
+       46.35
+      ],
+      [
+       47.7191,
+       46.6254
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       47.1463,
+       47.1331
+      ],
+      [
+       46.8904,
+       47.3657
+      ],
+      [
+       46.6323,
+       47.5977
+      ],
+      [
+       46.3718,
+       47.8292
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       45.7143,
+       48.2241
+      ],
+      [
+       45.3171,
+       48.3868
+      ],
+      [
+       44.9173,
+       48.5481
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       44.6881,
+       48.9809
+      ],
+      [
+       44.8631,
+       49.2536
+      ],
+      [
+       45.0401,
+       49.526
+      ],
+      [
+       45.219,
+       49.7981
+      ],
+      [
+       45.4,
+       50.07
+      ],
+      [
+       45.5239,
+       50.3623
+      ],
+      [
+       45.6493,
+       50.6544
+      ],
+      [
+       45.7762,
+       50.9464
+      ],
+      [
+       45.9048,
+       51.2383
+      ],
+      [
+       46.035,
+       51.53
+      ],
+      [
+       46.32,
+       51.7874
+      ],
+      [
+       46.6084,
+       52.044
+      ],
+      [
+       46.9,
+       52.3
+      ],
+      [
+       47.4243,
+       52.4553
+      ],
+      [
+       47.9524,
+       52.6082
+      ],
+      [
+       48.484,
+       52.7588
+      ],
+      [
+       49.0194,
+       52.9069
+      ],
+      [
+       49.5584,
+       53.0527
+      ],
+      [
+       50.101,
+       53.196
+      ],
+      [
+       49.9029,
+       53.431
+      ],
+      [
+       49.7026,
+       53.6657
+      ],
+      [
+       49.5,
+       53.9
+      ],
+      [
+       49.1368,
+       54.0394
+      ],
+      [
+       48.7711,
+       54.1778
+      ],
+      [
+       48.403,
+       54.315
+      ]
+     ]
+    },
+    "saratov": {
+     "active": true,
+     "state": "captured",
+     "by": "cossacks"
+    },
+    "samara": {
+     "active": true,
+     "state": "captured",
+     "by": "cossacks"
+    },
+    "zone": {
+     "active": true,
+     "area": [
+      [
+       48.8025,
+       46.2516
+      ],
+      [
+       48.588,
+       45.9701
+      ],
+      [
+       48.3322,
+       45.8513
+      ],
+      [
+       48.0309,
+       45.8104
+      ],
+      [
+       47.5947,
+       45.9052
+      ],
+      [
+       43.9572,
+       48.3148
+      ],
+      [
+       43.7766,
+       48.4785
+      ],
+      [
+       43.7035,
+       48.7768
+      ],
+      [
+       45.3948,
+       51.8958
+      ],
+      [
+       49.6158,
+       53.6512
+      ],
+      [
+       50.2979,
+       53.7227
+      ],
+      [
+       50.8626,
+       53.4864
+      ],
+      [
+       50.9797,
+       53.0821
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "simbirsk",
+   "title": "Defeat at Simbirsk",
+   "time": "1-4 October 1670",
+   "narrative": "Simbirsk refused every assault. On the Sviyaga River, near the town, two hard fights on 1 and 4 October ended with Razin routed by Prince Yuri Baryatinsky's army. He fled down the Volga and left most of his followers to be cut down. His prestige was broken: Saratov and Samara would not open their gates to him, and the Don Cossacks, told that the Patriarch had cursed him, turned against him.",
+   "positions": {
+    "army": {
+     "at": [
+      48.403,
+      54.315
+     ]
+    },
+    "tsarmy": {
+     "at": [
+      48.55,
+      54.25
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       50.101,
+       53.196
+      ],
+      [
+       49.5,
+       53.9
+      ],
+      [
+       48.403,
+       54.315
+      ]
+     ]
+    },
+    {
+     "unit": "tsarmy",
+     "type": "march",
+     "path": [
+      [
+       47.0,
+       54.0
+      ],
+      [
+       48.55,
+       54.25
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      48.403,
+      54.315
+     ],
+     "text": "Razin routed, 4 Oct",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1670,
+    "month": 10,
+    "end": {
+     "year": 1670,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     48.5,
+     53.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "the army of Baryatinsky",
+     "show": true
+    },
+    {
+     "name": "Stenka Razin",
+     "wikidata": "Q193175",
+     "role": "Cossack leader"
+    }
+   ],
+   "features": {
+    "simbirsk": {
+     "active": true,
+     "state": "held",
+     "by": "tsar"
+    },
+    "saratov": {
+     "state": "held",
+     "by": "tsar"
+    },
+    "samara": {
+     "state": "held",
+     "by": "tsar"
+    },
+    "c-route2": {
+     "line": [
+      [
+       40.037,
+       47.242
+      ],
+      [
+       40.4257,
+       47.3763
+      ],
+      [
+       40.8163,
+       47.5092
+      ],
+      [
+       41.2089,
+       47.6408
+      ],
+      [
+       41.6035,
+       47.7711
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       42.3723,
+       48.0268
+      ],
+      [
+       42.7463,
+       48.1524
+      ],
+      [
+       43.1223,
+       48.2768
+      ],
+      [
+       43.5,
+       48.4
+      ],
+      [
+       43.837,
+       48.5037
+      ],
+      [
+       44.1753,
+       48.6063
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       44.7656,
+       48.4068
+      ],
+      [
+       45.0133,
+       48.1051
+      ],
+      [
+       45.2581,
+       47.8028
+      ],
+      [
+       45.5,
+       47.5
+      ],
+      [
+       45.8029,
+       47.7804
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       46.3718,
+       47.8292
+      ],
+      [
+       46.6323,
+       47.5977
+      ],
+      [
+       46.8904,
+       47.3657
+      ],
+      [
+       47.1463,
+       47.1331
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       47.7191,
+       46.6254
+      ],
+      [
+       48.035,
+       46.35
+      ],
+      [
+       47.7191,
+       46.6254
+      ],
+      [
+       47.4,
+       46.9
+      ],
+      [
+       47.1463,
+       47.1331
+      ],
+      [
+       46.8904,
+       47.3657
+      ],
+      [
+       46.6323,
+       47.5977
+      ],
+      [
+       46.3718,
+       47.8292
+      ],
+      [
+       46.109,
+       48.06
+      ],
+      [
+       45.7143,
+       48.2241
+      ],
+      [
+       45.3171,
+       48.3868
+      ],
+      [
+       44.9173,
+       48.5481
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       44.6881,
+       48.9809
+      ],
+      [
+       44.8631,
+       49.2536
+      ],
+      [
+       45.0401,
+       49.526
+      ],
+      [
+       45.219,
+       49.7981
+      ],
+      [
+       45.4,
+       50.07
+      ],
+      [
+       45.5239,
+       50.3623
+      ],
+      [
+       45.6493,
+       50.6544
+      ],
+      [
+       45.7762,
+       50.9464
+      ],
+      [
+       45.9048,
+       51.2383
+      ],
+      [
+       46.035,
+       51.53
+      ],
+      [
+       46.32,
+       51.7874
+      ],
+      [
+       46.6084,
+       52.044
+      ],
+      [
+       46.9,
+       52.3
+      ],
+      [
+       47.4243,
+       52.4553
+      ],
+      [
+       47.9524,
+       52.6082
+      ],
+      [
+       48.484,
+       52.7588
+      ],
+      [
+       49.0194,
+       52.9069
+      ],
+      [
+       49.5584,
+       53.0527
+      ],
+      [
+       50.101,
+       53.196
+      ],
+      [
+       49.9029,
+       53.431
+      ],
+      [
+       49.7026,
+       53.6657
+      ],
+      [
+       49.5,
+       53.9
+      ],
+      [
+       49.1368,
+       54.0394
+      ],
+      [
+       48.7711,
+       54.1778
+      ],
+      [
+       48.403,
+       54.315
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "spread",
+   "title": "The revolt spreads, then burns out",
+   "time": "Winter 1670-71",
+   "narrative": "The rising was not over. Razin's emissaries had stirred the districts that became the governorates of Nizhny Novgorod, Tambov and Penza, and agitation reached as far as Moscow. Eight battles were fought before the movement weakened, and it went on for months after his capture. The tsar's troops answered with great brutality, and displayed mutilated bodies in public. The shaded area is only a rough picture of where unrest was reported.",
+   "positions": {
+    "army": {
+     "state": "hidden"
+    },
+    "tsarmy": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1670,
+    "month": 11,
+    "end": {
+     "year": 1671,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     44.0,
+     53.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "sent troops against the rebels",
+     "show": true
+    }
+   ],
+   "features": {
+    "zone": {
+     "area": [
+      [
+       46.6158,
+       51.0159
+      ],
+      [
+       46.022,
+       50.9005
+      ],
+      [
+       45.6142,
+       50.9583
+      ],
+      [
+       41.078,
+       52.1429
+      ],
+      [
+       40.5034,
+       52.4735
+      ],
+      [
+       40.4771,
+       52.9556
+      ],
+      [
+       42.9569,
+       56.572
+      ],
+      [
+       43.6187,
+       56.9186
+      ],
+      [
+       44.0838,
+       56.954
+      ],
+      [
+       44.731,
+       56.8119
+      ],
+      [
+       50.84,
+       53.6456
+      ],
+      [
+       51.1342,
+       53.3153
+      ],
+      [
+       51.0612,
+       52.9441
+      ],
+      [
+       50.82,
+       52.7392
+      ]
+     ]
+    },
+    "nizhny": {
+     "active": true
+    },
+    "penza": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "Kagalnik and Red Square",
+   "time": "April-June 1671",
+   "narrative": "In 1671 Stepan and his brother Frol were seized at the fortress of Kagalnik by Cossack elders, who handed them to the tsar's officials. They were taken to Moscow, and on 16 June 1671 Razin was quartered on a scaffold on Red Square, after bowing to the church and the Kremlin and saying 'Forgive me.' His brother was executed five years later. The repression of the countryside, by contrast, was longer and bloodier than anything the rebels had done.",
+   "positions": {
+    "razin": {
+     "at": [
+      37.618,
+      55.751
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "razin",
+     "type": "sail",
+     "path": [
+      [
+       48.403,
+       54.315
+      ],
+      [
+       50.101,
+       53.196
+      ],
+      [
+       46.035,
+       51.53
+      ],
+      [
+       44.515,
+       48.708
+      ],
+      [
+       42.0,
+       47.9
+      ],
+      [
+       39.95,
+       47.12
+      ]
+     ]
+    },
+    {
+     "unit": "razin",
+     "type": "march",
+     "path": [
+      [
+       39.95,
+       47.12
+      ],
+      [
+       39.0,
+       50.0
+      ],
+      [
+       38.0,
+       52.5
+      ],
+      [
+       37.618,
+       55.751
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1671,
+    "month": 4,
+    "end": {
+     "year": 1671,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     39.5,
+     51.5
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Tsardom of Russia",
+     "wikidata": "Q186096",
+     "role": "executed him",
+     "show": true
+    },
+    {
+     "name": "Alexei I of Russia",
+     "wikidata": "Q7731",
+     "role": "tsar"
+    },
+    {
+     "name": "Stenka Razin",
+     "wikidata": "Q193175",
+     "role": "Cossack leader"
+    }
+   ],
+   "features": {
+    "kagalnik": {
+     "active": true,
+     "state": "captured",
+     "by": "tsar"
+    },
+    "moscow": {
+     "active": true
+    },
+    "c-route3": {
+     "active": true,
+     "line": [
+      [
+       39.95,
+       47.12
+      ],
+      [
+       39.8496,
+       47.4404
+      ],
+      [
+       39.7481,
+       47.7607
+      ],
+      [
+       39.6452,
+       48.0809
+      ],
+      [
+       39.5411,
+       48.401
+      ],
+      [
+       39.4356,
+       48.721
+      ],
+      [
+       39.3288,
+       49.0409
+      ],
+      [
+       39.2206,
+       49.3607
+      ],
+      [
+       39.111,
+       49.6804
+      ],
+      [
+       39.0,
+       50.0
+      ],
+      [
+       38.8808,
+       50.313
+      ],
+      [
+       38.76,
+       50.6258
+      ],
+      [
+       38.6376,
+       50.9385
+      ],
+      [
+       38.5136,
+       51.2511
+      ],
+      [
+       38.3878,
+       51.5635
+      ],
+      [
+       38.2604,
+       51.8758
+      ],
+      [
+       38.1311,
+       52.188
+      ],
+      [
+       38.0,
+       52.5
+      ],
+      [
+       37.9644,
+       52.8252
+      ],
+      [
+       37.9283,
+       53.1503
+      ],
+      [
+       37.8916,
+       53.4754
+      ],
+      [
+       37.8543,
+       53.8005
+      ],
+      [
+       37.8165,
+       54.1257
+      ],
+      [
+       37.7781,
+       54.4507
+      ],
+      [
+       37.739,
+       54.7758
+      ],
+      [
+       37.6993,
+       55.1009
+      ],
+      [
+       37.659,
+       55.426
+      ],
+      [
+       37.618,
+       55.751
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

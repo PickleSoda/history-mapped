@@ -1,0 +1,4394 @@
+{
+ "schema": 3,
+ "slug": "fridtjof-nansen",
+ "kind": "exploration",
+ "entity": {
+  "name": "Fridtjof Nansen",
+  "wikidata": "Q72292"
+ },
+ "title": "Nansen: Greenland crossing and the Fram drift, 1888–1896",
+ "date_label": "1888–1896",
+ "year": 1888,
+ "period": {
+  "start": {
+   "year": 1888,
+   "month": 6
+  },
+  "end": {
+   "year": 1896,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   30.0,
+   72.0
+  ],
+  "zoom": 2.2
+ },
+ "intro": "Between 1888 and 1896 the Norwegian Fridtjof Nansen carried out two bold polar ventures built on one idea: use the movement of ice and the lack of any line of retreat. In 1888 he led five companions on skis from the icebound east coast of Greenland to the west coast, the first crossing of the interior. In 1893 he had the ship Fram frozen into the pack off Siberia to drift with the current, then left her with Hjalmar Johansen to push toward the pole, reaching 86°13′N, the farthest north then recorded. A winter in a stone hut on Franz Josef Land and a chance meeting with a British expedition led to their rescue, and Fram herself emerged from the ice near Spitsbergen as Nansen had forecast.",
+ "outcome": "Greenland was crossed in 1888, Fram came out of the ice as predicted, and Nansen's 86°13′N record stood until the 20th century.",
+ "uncertainty": "All routes are reconstructions: the Greenland track after Umivik, the Fram drift (known only at a few dated positions such as 78°49′N 132°53′E and 83°34′N), the sledge track, the kayak leg and the position of the wintering hut. Cape Flora and Umivik are approximate. Because the chronometers were unwound, the pair's own longitude after 13 April 1895 was a guess. Nansen's route to Godthaab was a change of plan, not the first aim. Trans-Pacific legs are not part of the story.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Sledge track",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Fridtjof Nansen — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fridtjof_Nansen",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "n",
+   "name": "Nansen's expeditions",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Union between Sweden and Norway",
+    "wikidata": "Q62589"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "gl",
+   "side": "n",
+   "kind": "expedition",
+   "label": "Greenland party"
+  },
+  {
+   "id": "fram",
+   "side": "n",
+   "kind": "ship",
+   "label": "Fram"
+  },
+  {
+   "id": "sledge",
+   "side": "n",
+   "kind": "group",
+   "label": "Nansen and Johansen"
+  },
+  {
+   "id": "windward",
+   "side": "n",
+   "kind": "ship",
+   "label": "Windward"
+  }
+ ],
+ "features": [
+  {
+   "id": "isafjordur",
+   "kind": "port",
+   "label": "Ísafjörður",
+   "at": [
+    -23.12,
+    66.07
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ísafjörður"
+   }
+  },
+  {
+   "id": "godthaab",
+   "kind": "town",
+   "label": "Godthaab (Nuuk)",
+   "at": [
+    -51.74,
+    64.18
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nuuk",
+    "wikidata": "Q226"
+   }
+  },
+  {
+   "id": "kristiania",
+   "kind": "port",
+   "label": "Christiania (Oslo)",
+   "at": [
+    10.74,
+    59.91
+   ],
+   "active": false,
+   "entity": {
+    "name": "Oslo",
+    "wikidata": "Q585"
+   }
+  },
+  {
+   "id": "vardo",
+   "kind": "port",
+   "label": "Vardø",
+   "at": [
+    31.1,
+    70.37
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vardø"
+   }
+  },
+  {
+   "id": "tromso",
+   "kind": "port",
+   "label": "Tromsø",
+   "at": [
+    18.96,
+    69.65
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tromsø"
+   }
+  },
+  {
+   "id": "umivik",
+   "kind": "site",
+   "label": "Umivik Bay, start of the crossing",
+   "at": [
+    -40.0,
+    64.0
+   ],
+   "entity": {
+    "name": "Umivik Bay"
+   },
+   "active": false
+  },
+  {
+   "id": "chelyuskin",
+   "kind": "site",
+   "label": "Cape Chelyuskin",
+   "at": [
+    104.26,
+    77.72
+   ],
+   "entity": {
+    "name": "Cape Chelyuskin"
+   },
+   "active": false
+  },
+  {
+   "id": "hut",
+   "kind": "site",
+   "label": "Winter hut (approximate)",
+   "at": [
+    55.0,
+    80.3
+   ],
+   "entity": {
+    "name": "Winter hut"
+   },
+   "active": false
+  },
+  {
+   "id": "flora",
+   "kind": "site",
+   "label": "Cape Flora",
+   "at": [
+    50.0,
+    79.95
+   ],
+   "entity": {
+    "name": "Cape Flora"
+   },
+   "active": false
+  },
+  {
+   "id": "glroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Greenland route, 1888",
+   "line": [
+    [
+     -23.12,
+     66.07
+    ],
+    [
+     -24.7407,
+     66.1304
+    ],
+    [
+     -26.3681,
+     66.1738
+    ],
+    [
+     -28.0,
+     66.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "framroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Fram's voyage to the ice, 1893",
+   "line": [
+    [
+     10.74,
+     59.91
+    ],
+    [
+     9.7926,
+     59.2798
+    ],
+    [
+     8.8799,
+     58.643
+    ],
+    [
+     8.0,
+     58.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "drift",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Fram's drift, 1893–96",
+   "line": [
+    [
+     132.9,
+     78.8
+    ],
+    [
+     130.0748,
+     78.3914
+    ],
+    [
+     127.4449,
+     77.9571
+    ],
+    [
+     125.0,
+     77.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "dashroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Nansen and Johansen's track, 1895–96",
+   "line": [
+    [
+     102.0,
+     84.07
+    ],
+    [
+     100.6575,
+     84.6368
+    ],
+    [
+     99.0,
+     85.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "homeroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Return to Vardø, 1896",
+   "line": [
+    [
+     50.0,
+     79.95
+    ],
+    [
+     47.5973,
+     79.234
+    ],
+    [
+     45.4941,
+     78.5019
+    ],
+    [
+     43.6415,
+     77.7564
+    ],
+    [
+     42.0,
+     77.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "framhome",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Fram's way to Tromsø, 1896",
+   "line": [
+    [
+     5.0,
+     80.5
+    ],
+    [
+     6.1335,
+     79.7567
+    ],
+    [
+     7.1148,
+     79.01
+    ],
+    [
+     7.9725,
+     78.2605
+    ],
+    [
+     8.7285,
+     77.5088
+    ],
+    [
+     9.3998,
+     76.7552
+    ],
+    [
+     10.0,
+     76.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "jason",
+   "title": "By sealer to the ice coast",
+   "time": "June 1888",
+   "narrative": "Nansen's plan was to cross Greenland from east to west, so that his party of six could not turn back: no ship could be relied on to fetch them from the dangerous eastern shore, and the only way left was forward to the settled west. The parliament refused money; a Danish businessman and student collections paid. The sealer Jason took the party from Ísafjörður on 3 June 1888 and sighted Greenland a week later, but pack ice kept the coast out of reach for weeks.",
+   "positions": {
+    "gl": {
+     "at": [
+      -37.84,
+      65.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gl",
+     "type": "sail",
+     "path": [
+      [
+       -23.12,
+       66.07
+      ],
+      [
+       -28.0,
+       66.2
+      ],
+      [
+       -34.5,
+       66.2
+      ],
+      [
+       -37.84,
+       65.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -28.662872,
+      67.868641
+     ],
+     "text": "Jason, 3 June 1888",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1888,
+    "month": 6,
+    "end": {
+     "year": 1888,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -30.0,
+     65.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "leader"
+    },
+    {
+     "name": "Otto Sverdrup",
+     "wikidata": "Q321261",
+     "role": "second member of the party"
+    },
+    {
+     "name": "Denmark",
+     "wikidata": "Q35",
+     "role": "ruled Greenland",
+     "show": true
+    }
+   ],
+   "features": {
+    "glroute": {
+     "active": true,
+     "line": [
+      [
+       -23.12,
+       66.07
+      ],
+      [
+       -23.9294,
+       66.1023
+      ],
+      [
+       -24.7407,
+       66.1304
+      ],
+      [
+       -25.5537,
+       66.1542
+      ],
+      [
+       -26.3681,
+       66.1738
+      ],
+      [
+       -27.1836,
+       66.189
+      ],
+      [
+       -28.0,
+       66.2
+      ],
+      [
+       -28.8115,
+       66.2149
+      ],
+      [
+       -29.6239,
+       66.2255
+      ],
+      [
+       -30.4368,
+       66.2319
+      ],
+      [
+       -31.25,
+       66.234
+      ],
+      [
+       -32.0632,
+       66.2319
+      ],
+      [
+       -32.8761,
+       66.2255
+      ],
+      [
+       -33.6885,
+       66.2149
+      ],
+      [
+       -34.5,
+       66.2
+      ],
+      [
+       -35.341,
+       66.1443
+      ],
+      [
+       -36.1782,
+       66.084
+      ],
+      [
+       -37.0113,
+       66.0192
+      ],
+      [
+       -37.84,
+       65.95
+      ]
+     ]
+    },
+    "isafjordur": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "boats",
+   "title": "Adrift on the floes, rowing north",
+   "time": "July–August 1888",
+   "narrative": "On 17 July the party left Jason in small boats within sight of Sermilik Fjord, which Nansen hoped would lead up onto the icecap. The ice carried them south instead, and by 29 July they stood 380 kilometres below their starting point. They rowed north through the floes for twelve days, meeting an Inuit camp near Cape Steen Bille, and reached Umivik Bay on 11 August, far south of the intended start but late in the season.",
+   "positions": {
+    "gl": {
+     "at": [
+      -40.0,
+      64.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gl",
+     "type": "sail",
+     "path": [
+      [
+       -37.84,
+       65.95
+      ],
+      [
+       -39.0,
+       64.8
+      ],
+      [
+       -40.0,
+       64.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1888,
+    "month": 7,
+    "end": {
+     "year": 1888,
+     "month": 8
+    }
+   },
+   "entities": [
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "leader"
+    },
+    {
+     "name": "Denmark",
+     "wikidata": "Q35",
+     "role": "ruled Greenland",
+     "show": true
+    }
+   ],
+   "features": {
+    "glroute": {
+     "line": [
+      [
+       -23.12,
+       66.07
+      ],
+      [
+       -23.9294,
+       66.1023
+      ],
+      [
+       -24.7407,
+       66.1304
+      ],
+      [
+       -25.5537,
+       66.1542
+      ],
+      [
+       -26.3681,
+       66.1738
+      ],
+      [
+       -27.1836,
+       66.189
+      ],
+      [
+       -28.0,
+       66.2
+      ],
+      [
+       -28.8115,
+       66.2149
+      ],
+      [
+       -29.6239,
+       66.2255
+      ],
+      [
+       -30.4368,
+       66.2319
+      ],
+      [
+       -31.25,
+       66.234
+      ],
+      [
+       -32.0632,
+       66.2319
+      ],
+      [
+       -32.8761,
+       66.2255
+      ],
+      [
+       -33.6885,
+       66.2149
+      ],
+      [
+       -34.5,
+       66.2
+      ],
+      [
+       -35.341,
+       66.1443
+      ],
+      [
+       -36.1782,
+       66.084
+      ],
+      [
+       -37.0113,
+       66.0192
+      ],
+      [
+       -37.84,
+       65.95
+      ],
+      [
+       -38.1396,
+       65.6633
+      ],
+      [
+       -38.4327,
+       65.3761
+      ],
+      [
+       -38.7194,
+       65.0883
+      ],
+      [
+       -39.0,
+       64.8
+      ],
+      [
+       -39.2712,
+       64.5672
+      ],
+      [
+       -39.5379,
+       64.3338
+      ],
+      [
+       -39.8,
+       64.1
+      ]
+     ]
+    },
+    "umivik": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ascent",
+   "title": "Up onto the icecap",
+   "time": "15 August – 11 September 1888",
+   "narrative": "The party set out from Umivik on the evening of 15 August, aiming at Christianhaab on Disko Bay, 600 kilometres away, hauling their gear on light sledges through crevasses, storms and rain. On 26 August Nansen saw they could not reach the last ship in time and turned due west for Godthaab, saving at least 150 kilometres. They climbed until 11 September, reaching 2,719 metres, with night temperatures near minus 45 degrees.",
+   "positions": {
+    "gl": {
+     "at": [
+      -45.5,
+      64.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gl",
+     "type": "explore",
+     "path": [
+      [
+       -40.0,
+       64.0
+      ],
+      [
+       -43.0,
+       64.4
+      ],
+      [
+       -45.5,
+       64.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -45.920875,
+      65.779184
+     ],
+     "text": "Summit, 2,719 m",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1888,
+    "month": 8,
+    "end": {
+     "year": 1888,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -45.0,
+     65.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "leader"
+    },
+    {
+     "name": "Otto Sverdrup",
+     "wikidata": "Q321261",
+     "role": "inventor of the sledge boat"
+    }
+   ],
+   "features": {
+    "glroute": {
+     "line": [
+      [
+       -23.12,
+       66.07
+      ],
+      [
+       -23.9294,
+       66.1023
+      ],
+      [
+       -24.7407,
+       66.1304
+      ],
+      [
+       -25.5537,
+       66.1542
+      ],
+      [
+       -26.3681,
+       66.1738
+      ],
+      [
+       -27.1836,
+       66.189
+      ],
+      [
+       -28.0,
+       66.2
+      ],
+      [
+       -28.8115,
+       66.2149
+      ],
+      [
+       -29.6239,
+       66.2255
+      ],
+      [
+       -30.4368,
+       66.2319
+      ],
+      [
+       -31.25,
+       66.234
+      ],
+      [
+       -32.0632,
+       66.2319
+      ],
+      [
+       -32.8761,
+       66.2255
+      ],
+      [
+       -33.6885,
+       66.2149
+      ],
+      [
+       -34.5,
+       66.2
+      ],
+      [
+       -35.341,
+       66.1443
+      ],
+      [
+       -36.1782,
+       66.084
+      ],
+      [
+       -37.0113,
+       66.0192
+      ],
+      [
+       -37.84,
+       65.95
+      ],
+      [
+       -38.1396,
+       65.6633
+      ],
+      [
+       -38.4327,
+       65.3761
+      ],
+      [
+       -38.7194,
+       65.0883
+      ],
+      [
+       -39.0,
+       64.8
+      ],
+      [
+       -39.2712,
+       64.5672
+      ],
+      [
+       -39.5379,
+       64.3338
+      ],
+      [
+       -39.8,
+       64.1
+      ],
+      [
+       -40.5934,
+       64.1815
+      ],
+      [
+       -41.3913,
+       64.2587
+      ],
+      [
+       -42.1936,
+       64.3316
+      ],
+      [
+       -43.0,
+       64.4
+      ],
+      [
+       -43.6198,
+       64.479
+      ],
+      [
+       -44.2431,
+       64.5553
+      ],
+      [
+       -44.8699,
+       64.629
+      ],
+      [
+       -45.5,
+       64.7
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "godthaab",
+   "title": "Down to Godthaab",
+   "time": "September–October 1888",
+   "narrative": "From the summit the slope eased, but fresh snow made the sledges drag like loads in sand. On 26 September they reached a fjord edge, and Sverdrup built a makeshift boat from sledge parts, willows and the tent. Nansen and Sverdrup rowed the last stage, reaching Godthaab on 3 October after 49 days; the rest followed on 12 October. Waiting for a ship, they stayed seven months, and the Danish vessel Hvidbjørnen took them off on 15 April 1889.",
+   "positions": {
+    "gl": {
+     "at": [
+      -51.74,
+      64.18
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gl",
+     "type": "explore",
+     "path": [
+      [
+       -45.5,
+       64.7
+      ],
+      [
+       -48.5,
+       64.5
+      ],
+      [
+       -51.74,
+       64.18
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1888,
+    "month": 9,
+    "end": {
+     "year": 1889,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -48.0,
+     64.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "leader"
+    },
+    {
+     "name": "Denmark",
+     "wikidata": "Q35",
+     "role": "ruled Greenland",
+     "show": true
+    }
+   ],
+   "features": {
+    "glroute": {
+     "line": [
+      [
+       -23.12,
+       66.07
+      ],
+      [
+       -23.9294,
+       66.1023
+      ],
+      [
+       -24.7407,
+       66.1304
+      ],
+      [
+       -25.5537,
+       66.1542
+      ],
+      [
+       -26.3681,
+       66.1738
+      ],
+      [
+       -27.1836,
+       66.189
+      ],
+      [
+       -28.0,
+       66.2
+      ],
+      [
+       -28.8115,
+       66.2149
+      ],
+      [
+       -29.6239,
+       66.2255
+      ],
+      [
+       -30.4368,
+       66.2319
+      ],
+      [
+       -31.25,
+       66.234
+      ],
+      [
+       -32.0632,
+       66.2319
+      ],
+      [
+       -32.8761,
+       66.2255
+      ],
+      [
+       -33.6885,
+       66.2149
+      ],
+      [
+       -34.5,
+       66.2
+      ],
+      [
+       -35.341,
+       66.1443
+      ],
+      [
+       -36.1782,
+       66.084
+      ],
+      [
+       -37.0113,
+       66.0192
+      ],
+      [
+       -37.84,
+       65.95
+      ],
+      [
+       -38.1396,
+       65.6633
+      ],
+      [
+       -38.4327,
+       65.3761
+      ],
+      [
+       -38.7194,
+       65.0883
+      ],
+      [
+       -39.0,
+       64.8
+      ],
+      [
+       -39.2712,
+       64.5672
+      ],
+      [
+       -39.5379,
+       64.3338
+      ],
+      [
+       -39.8,
+       64.1
+      ],
+      [
+       -40.5934,
+       64.1815
+      ],
+      [
+       -41.3913,
+       64.2587
+      ],
+      [
+       -42.1936,
+       64.3316
+      ],
+      [
+       -43.0,
+       64.4
+      ],
+      [
+       -43.6198,
+       64.479
+      ],
+      [
+       -44.2431,
+       64.5553
+      ],
+      [
+       -44.8699,
+       64.629
+      ],
+      [
+       -45.5,
+       64.7
+      ],
+      [
+       -46.254,
+       64.6557
+      ],
+      [
+       -47.0055,
+       64.6076
+      ],
+      [
+       -47.7542,
+       64.5557
+      ],
+      [
+       -48.5,
+       64.5
+      ],
+      [
+       -49.317,
+       64.4267
+      ],
+      [
+       -50.1294,
+       64.3489
+      ],
+      [
+       -50.9372,
+       64.2667
+      ],
+      [
+       -51.74,
+       64.18
+      ]
+     ]
+    },
+    "godthaab": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "framplan",
+   "title": "A ship built to be frozen in",
+   "time": "1890 – June 1893",
+   "narrative": "In 1890 Nansen proposed to ride the current that Henrik Mohn thought ran across the polar sea: wreckage of the sunken Jeannette had turned up off Greenland. Experts such as Greely called the scheme suicidal, yet parliament and a public appeal paid. Colin Archer built Fram with a rounded hull meant to be squeezed upward by the ice, launched 6 October 1892. Nansen picked twelve men; Hjalmar Johansen took the only place left, as stoker. Fram sailed from Christiania on 24 June 1893.",
+   "positions": {
+    "gl": {
+     "state": "hidden"
+    },
+    "fram": {
+     "at": [
+      14.0,
+      67.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fram",
+     "type": "sail",
+     "path": [
+      [
+       10.74,
+       59.91
+      ],
+      [
+       8.0,
+       58.0
+      ],
+      [
+       5.0,
+       62.0
+      ],
+      [
+       14.0,
+       67.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1893,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     14.0,
+     66.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Nansen's Fram expedition",
+     "wikidata": "Q1964751",
+     "role": "the expedition",
+     "show": false
+    },
+    {
+     "name": "Union between Sweden and Norway",
+     "wikidata": "Q62589",
+     "role": "home country",
+     "show": true
+    },
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "leader"
+    },
+    {
+     "name": "Hjalmar Johansen",
+     "wikidata": "Q201189",
+     "role": "stoker and dog driver"
+    }
+   ],
+   "features": {
+    "glroute": {
+     "active": false
+    },
+    "framroute": {
+     "active": true,
+     "line": [
+      [
+       10.74,
+       59.91
+      ],
+      [
+       10.3296,
+       59.6408
+      ],
+      [
+       9.9258,
+       59.3703
+      ],
+      [
+       9.5284,
+       59.0985
+      ],
+      [
+       9.1373,
+       58.8256
+      ],
+      [
+       8.7522,
+       58.5515
+      ],
+      [
+       8.3732,
+       58.2763
+      ],
+      [
+       8.0,
+       58.0
+      ],
+      [
+       7.7763,
+       58.3358
+      ],
+      [
+       7.5483,
+       58.6712
+      ],
+      [
+       7.3159,
+       59.0061
+      ],
+      [
+       7.079,
+       59.3407
+      ],
+      [
+       6.8373,
+       59.6748
+      ],
+      [
+       6.5907,
+       60.0085
+      ],
+      [
+       6.3392,
+       60.3417
+      ],
+      [
+       6.0824,
+       60.6744
+      ],
+      [
+       5.8203,
+       61.0066
+      ],
+      [
+       5.5527,
+       61.3383
+      ],
+      [
+       5.2793,
+       61.6694
+      ],
+      [
+       5.0,
+       62.0
+      ],
+      [
+       5.3893,
+       62.3017
+      ],
+      [
+       5.7864,
+       62.6023
+      ],
+      [
+       6.1917,
+       62.9018
+      ],
+      [
+       6.6053,
+       63.2001
+      ],
+      [
+       7.0275,
+       63.4971
+      ],
+      [
+       7.4585,
+       63.7929
+      ],
+      [
+       7.8987,
+       64.0874
+      ],
+      [
+       8.3482,
+       64.3805
+      ],
+      [
+       8.8074,
+       64.6722
+      ],
+      [
+       9.2766,
+       64.9624
+      ],
+      [
+       9.7561,
+       65.2512
+      ],
+      [
+       10.2461,
+       65.5383
+      ],
+      [
+       10.747,
+       65.8239
+      ],
+      [
+       11.2591,
+       66.1078
+      ],
+      [
+       11.7828,
+       66.39
+      ],
+      [
+       12.3183,
+       66.6703
+      ],
+      [
+       12.8661,
+       66.9489
+      ],
+      [
+       13.4266,
+       67.2254
+      ],
+      [
+       14.0,
+       67.5
+      ]
+     ]
+    },
+    "kristiania": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "vardo",
+   "title": "Along the Siberian coast",
+   "time": "July–September 1893",
+   "narrative": "Fram left Vardø, her last Norwegian port of call, on 21 July, following the north-east passage route Nordenskiöld had opened in 1878–79. Fog and ice slowed her across the little-charted Kara Sea, and the crew met dead water, a layer of fresh water that drags at a ship's progress. They passed Cape Chelyuskin, the northern tip of Eurasia, on 10 September, with the ice edge ten days ahead.",
+   "positions": {
+    "fram": {
+     "at": [
+      104.26,
+      77.72
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fram",
+     "type": "sail",
+     "path": [
+      [
+       14.0,
+       67.5
+      ],
+      [
+       45.0,
+       71.0
+      ],
+      [
+       58.0,
+       70.2
+      ],
+      [
+       70.0,
+       73.0
+      ],
+      [
+       85.0,
+       76.0
+      ],
+      [
+       104.26,
+       77.72
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1893,
+    "month": 7,
+    "end": {
+     "year": 1893,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     70.0,
+     74.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Nansen's Fram expedition",
+     "wikidata": "Q1964751",
+     "role": "the expedition"
+    },
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "leader"
+    }
+   ],
+   "features": {
+    "framroute": {
+     "line": [
+      [
+       10.74,
+       59.91
+      ],
+      [
+       10.3296,
+       59.6408
+      ],
+      [
+       9.9258,
+       59.3703
+      ],
+      [
+       9.5284,
+       59.0985
+      ],
+      [
+       9.1373,
+       58.8256
+      ],
+      [
+       8.7522,
+       58.5515
+      ],
+      [
+       8.3732,
+       58.2763
+      ],
+      [
+       8.0,
+       58.0
+      ],
+      [
+       7.7763,
+       58.3358
+      ],
+      [
+       7.5483,
+       58.6712
+      ],
+      [
+       7.3159,
+       59.0061
+      ],
+      [
+       7.079,
+       59.3407
+      ],
+      [
+       6.8373,
+       59.6748
+      ],
+      [
+       6.5907,
+       60.0085
+      ],
+      [
+       6.3392,
+       60.3417
+      ],
+      [
+       6.0824,
+       60.6744
+      ],
+      [
+       5.8203,
+       61.0066
+      ],
+      [
+       5.5527,
+       61.3383
+      ],
+      [
+       5.2793,
+       61.6694
+      ],
+      [
+       5.0,
+       62.0
+      ],
+      [
+       5.3893,
+       62.3017
+      ],
+      [
+       5.7864,
+       62.6023
+      ],
+      [
+       6.1917,
+       62.9018
+      ],
+      [
+       6.6053,
+       63.2001
+      ],
+      [
+       7.0275,
+       63.4971
+      ],
+      [
+       7.4585,
+       63.7929
+      ],
+      [
+       7.8987,
+       64.0874
+      ],
+      [
+       8.3482,
+       64.3805
+      ],
+      [
+       8.8074,
+       64.6722
+      ],
+      [
+       9.2766,
+       64.9624
+      ],
+      [
+       9.7561,
+       65.2512
+      ],
+      [
+       10.2461,
+       65.5383
+      ],
+      [
+       10.747,
+       65.8239
+      ],
+      [
+       11.2591,
+       66.1078
+      ],
+      [
+       11.7828,
+       66.39
+      ],
+      [
+       12.3183,
+       66.6703
+      ],
+      [
+       12.8661,
+       66.9489
+      ],
+      [
+       13.4266,
+       67.2254
+      ],
+      [
+       14.0,
+       67.5
+      ],
+      [
+       14.4788,
+       67.7968
+      ],
+      [
+       14.9699,
+       68.0922
+      ],
+      [
+       15.4738,
+       68.3861
+      ],
+      [
+       15.9908,
+       68.6784
+      ],
+      [
+       16.5215,
+       68.9691
+      ],
+      [
+       17.0663,
+       69.2581
+      ],
+      [
+       17.6258,
+       69.5454
+      ],
+      [
+       18.2005,
+       69.8308
+      ],
+      [
+       18.7909,
+       70.1143
+      ],
+      [
+       19.3977,
+       70.3958
+      ],
+      [
+       20.0213,
+       70.6752
+      ],
+      [
+       20.6625,
+       70.9525
+      ],
+      [
+       21.3219,
+       71.2274
+      ],
+      [
+       22.0,
+       71.5
+      ],
+      [
+       23.0609,
+       71.397
+      ],
+      [
+       24.1102,
+       71.288
+      ],
+      [
+       25.1475,
+       71.1733
+      ],
+      [
+       26.1724,
+       71.053
+      ],
+      [
+       27.1846,
+       70.9271
+      ],
+      [
+       28.1836,
+       70.7957
+      ],
+      [
+       29.1694,
+       70.659
+      ],
+      [
+       30.1416,
+       70.5171
+      ],
+      [
+       31.1,
+       70.37
+      ],
+      [
+       32.1315,
+       70.4552
+      ],
+      [
+       33.1715,
+       70.5345
+      ],
+      [
+       34.2192,
+       70.6078
+      ],
+      [
+       35.2743,
+       70.6751
+      ],
+      [
+       36.3362,
+       70.7363
+      ],
+      [
+       37.4043,
+       70.7913
+      ],
+      [
+       38.4779,
+       70.8401
+      ],
+      [
+       39.5565,
+       70.8826
+      ],
+      [
+       40.6393,
+       70.9188
+      ],
+      [
+       41.7258,
+       70.9487
+      ],
+      [
+       42.8152,
+       70.9722
+      ],
+      [
+       43.9068,
+       70.9893
+      ],
+      [
+       45.0,
+       71.0
+      ],
+      [
+       46.0311,
+       70.9718
+      ],
+      [
+       47.059,
+       70.9378
+      ],
+      [
+       48.0831,
+       70.8982
+      ],
+      [
+       49.1028,
+       70.8529
+      ],
+      [
+       50.1176,
+       70.8021
+      ],
+      [
+       51.1269,
+       70.7457
+      ],
+      [
+       52.1303,
+       70.6838
+      ],
+      [
+       53.1273,
+       70.6164
+      ],
+      [
+       54.1174,
+       70.5437
+      ],
+      [
+       55.1001,
+       70.4656
+      ],
+      [
+       56.075,
+       70.3822
+      ],
+      [
+       57.0418,
+       70.2937
+      ],
+      [
+       58.0,
+       70.2
+      ],
+      [
+       58.7433,
+       70.4233
+      ],
+      [
+       59.503,
+       70.6434
+      ],
+      [
+       60.2793,
+       70.8603
+      ],
+      [
+       61.0726,
+       71.0739
+      ],
+      [
+       61.8833,
+       71.2841
+      ],
+      [
+       62.7115,
+       71.4906
+      ],
+      [
+       63.5576,
+       71.6936
+      ],
+      [
+       64.4218,
+       71.8926
+      ],
+      [
+       65.3044,
+       72.0878
+      ],
+      [
+       66.2056,
+       72.2789
+      ],
+      [
+       67.1256,
+       72.4658
+      ],
+      [
+       68.0646,
+       72.6484
+      ],
+      [
+       69.0227,
+       72.8265
+      ],
+      [
+       70.0,
+       73.0
+      ],
+      [
+       70.89,
+       73.2449
+      ],
+      [
+       71.8055,
+       73.4858
+      ],
+      [
+       72.7471,
+       73.7226
+      ],
+      [
+       73.7155,
+       73.9552
+      ],
+      [
+       74.7113,
+       74.1832
+      ],
+      [
+       75.7352,
+       74.4066
+      ],
+      [
+       76.7878,
+       74.6252
+      ],
+      [
+       77.8697,
+       74.8386
+      ],
+      [
+       78.9813,
+       75.0468
+      ],
+      [
+       80.1232,
+       75.2494
+      ],
+      [
+       81.2957,
+       75.4463
+      ],
+      [
+       82.4992,
+       75.6372
+      ],
+      [
+       83.734,
+       75.8218
+      ],
+      [
+       85.0,
+       76.0
+      ],
+      [
+       86.2023,
+       76.1674
+      ],
+      [
+       87.433,
+       76.3287
+      ],
+      [
+       88.6919,
+       76.4839
+      ],
+      [
+       89.979,
+       76.6326
+      ],
+      [
+       91.2938,
+       76.7747
+      ],
+      [
+       92.6359,
+       76.91
+      ],
+      [
+       94.0049,
+       77.0381
+      ],
+      [
+       95.4,
+       77.159
+      ],
+      [
+       96.8203,
+       77.2724
+      ],
+      [
+       98.2648,
+       77.378
+      ],
+      [
+       99.7324,
+       77.4758
+      ],
+      [
+       101.2219,
+       77.5655
+      ],
+      [
+       102.7316,
+       77.647
+      ],
+      [
+       104.26,
+       77.72
+      ]
+     ]
+    },
+    "vardo": {
+     "active": true
+    },
+    "chelyuskin": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "beset",
+   "title": "Into the pack",
+   "time": "September 1893 – 1894",
+   "narrative": "Heavy pack ice appeared near 78 degrees north, where the Jeannette had been crushed. Nansen followed the ice edge to 78°49′N 132°53′E, stopped the engine and raised the rudder: the drift began. It wandered north and south at first, and by 19 November Fram lay south of her entry latitude. Only in January 1894 did the northward set steady, and 80°N fell on 22 March. At a pace rarely above 1.5 kilometres a day, Nansen began to doubt the ship would reach the pole in under five years.",
+   "positions": {
+    "fram": {
+     "at": [
+      118.0,
+      79.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fram",
+     "type": "sail",
+     "path": [
+      [
+       104.26,
+       77.72
+      ],
+      [
+       125.0,
+       77.5
+      ],
+      [
+       118.0,
+       79.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      132.9,
+      76.551699
+     ],
+     "text": "Beset, 78°49′N 132°53′E",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1893,
+    "month": 9,
+    "end": {
+     "year": 1894,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     120.0,
+     79.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Nansen's Fram expedition",
+     "wikidata": "Q1964751",
+     "role": "the expedition"
+    },
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "leader"
+    }
+   ],
+   "features": {
+    "framroute": {
+     "line": [
+      [
+       10.74,
+       59.91
+      ],
+      [
+       10.3296,
+       59.6408
+      ],
+      [
+       9.9258,
+       59.3703
+      ],
+      [
+       9.5284,
+       59.0985
+      ],
+      [
+       9.1373,
+       58.8256
+      ],
+      [
+       8.7522,
+       58.5515
+      ],
+      [
+       8.3732,
+       58.2763
+      ],
+      [
+       8.0,
+       58.0
+      ],
+      [
+       7.7763,
+       58.3358
+      ],
+      [
+       7.5483,
+       58.6712
+      ],
+      [
+       7.3159,
+       59.0061
+      ],
+      [
+       7.079,
+       59.3407
+      ],
+      [
+       6.8373,
+       59.6748
+      ],
+      [
+       6.5907,
+       60.0085
+      ],
+      [
+       6.3392,
+       60.3417
+      ],
+      [
+       6.0824,
+       60.6744
+      ],
+      [
+       5.8203,
+       61.0066
+      ],
+      [
+       5.5527,
+       61.3383
+      ],
+      [
+       5.2793,
+       61.6694
+      ],
+      [
+       5.0,
+       62.0
+      ],
+      [
+       5.3893,
+       62.3017
+      ],
+      [
+       5.7864,
+       62.6023
+      ],
+      [
+       6.1917,
+       62.9018
+      ],
+      [
+       6.6053,
+       63.2001
+      ],
+      [
+       7.0275,
+       63.4971
+      ],
+      [
+       7.4585,
+       63.7929
+      ],
+      [
+       7.8987,
+       64.0874
+      ],
+      [
+       8.3482,
+       64.3805
+      ],
+      [
+       8.8074,
+       64.6722
+      ],
+      [
+       9.2766,
+       64.9624
+      ],
+      [
+       9.7561,
+       65.2512
+      ],
+      [
+       10.2461,
+       65.5383
+      ],
+      [
+       10.747,
+       65.8239
+      ],
+      [
+       11.2591,
+       66.1078
+      ],
+      [
+       11.7828,
+       66.39
+      ],
+      [
+       12.3183,
+       66.6703
+      ],
+      [
+       12.8661,
+       66.9489
+      ],
+      [
+       13.4266,
+       67.2254
+      ],
+      [
+       14.0,
+       67.5
+      ],
+      [
+       14.4788,
+       67.7968
+      ],
+      [
+       14.9699,
+       68.0922
+      ],
+      [
+       15.4738,
+       68.3861
+      ],
+      [
+       15.9908,
+       68.6784
+      ],
+      [
+       16.5215,
+       68.9691
+      ],
+      [
+       17.0663,
+       69.2581
+      ],
+      [
+       17.6258,
+       69.5454
+      ],
+      [
+       18.2005,
+       69.8308
+      ],
+      [
+       18.7909,
+       70.1143
+      ],
+      [
+       19.3977,
+       70.3958
+      ],
+      [
+       20.0213,
+       70.6752
+      ],
+      [
+       20.6625,
+       70.9525
+      ],
+      [
+       21.3219,
+       71.2274
+      ],
+      [
+       22.0,
+       71.5
+      ],
+      [
+       23.0609,
+       71.397
+      ],
+      [
+       24.1102,
+       71.288
+      ],
+      [
+       25.1475,
+       71.1733
+      ],
+      [
+       26.1724,
+       71.053
+      ],
+      [
+       27.1846,
+       70.9271
+      ],
+      [
+       28.1836,
+       70.7957
+      ],
+      [
+       29.1694,
+       70.659
+      ],
+      [
+       30.1416,
+       70.5171
+      ],
+      [
+       31.1,
+       70.37
+      ],
+      [
+       32.1315,
+       70.4552
+      ],
+      [
+       33.1715,
+       70.5345
+      ],
+      [
+       34.2192,
+       70.6078
+      ],
+      [
+       35.2743,
+       70.6751
+      ],
+      [
+       36.3362,
+       70.7363
+      ],
+      [
+       37.4043,
+       70.7913
+      ],
+      [
+       38.4779,
+       70.8401
+      ],
+      [
+       39.5565,
+       70.8826
+      ],
+      [
+       40.6393,
+       70.9188
+      ],
+      [
+       41.7258,
+       70.9487
+      ],
+      [
+       42.8152,
+       70.9722
+      ],
+      [
+       43.9068,
+       70.9893
+      ],
+      [
+       45.0,
+       71.0
+      ],
+      [
+       46.0311,
+       70.9718
+      ],
+      [
+       47.059,
+       70.9378
+      ],
+      [
+       48.0831,
+       70.8982
+      ],
+      [
+       49.1028,
+       70.8529
+      ],
+      [
+       50.1176,
+       70.8021
+      ],
+      [
+       51.1269,
+       70.7457
+      ],
+      [
+       52.1303,
+       70.6838
+      ],
+      [
+       53.1273,
+       70.6164
+      ],
+      [
+       54.1174,
+       70.5437
+      ],
+      [
+       55.1001,
+       70.4656
+      ],
+      [
+       56.075,
+       70.3822
+      ],
+      [
+       57.0418,
+       70.2937
+      ],
+      [
+       58.0,
+       70.2
+      ],
+      [
+       58.7433,
+       70.4233
+      ],
+      [
+       59.503,
+       70.6434
+      ],
+      [
+       60.2793,
+       70.8603
+      ],
+      [
+       61.0726,
+       71.0739
+      ],
+      [
+       61.8833,
+       71.2841
+      ],
+      [
+       62.7115,
+       71.4906
+      ],
+      [
+       63.5576,
+       71.6936
+      ],
+      [
+       64.4218,
+       71.8926
+      ],
+      [
+       65.3044,
+       72.0878
+      ],
+      [
+       66.2056,
+       72.2789
+      ],
+      [
+       67.1256,
+       72.4658
+      ],
+      [
+       68.0646,
+       72.6484
+      ],
+      [
+       69.0227,
+       72.8265
+      ],
+      [
+       70.0,
+       73.0
+      ],
+      [
+       70.89,
+       73.2449
+      ],
+      [
+       71.8055,
+       73.4858
+      ],
+      [
+       72.7471,
+       73.7226
+      ],
+      [
+       73.7155,
+       73.9552
+      ],
+      [
+       74.7113,
+       74.1832
+      ],
+      [
+       75.7352,
+       74.4066
+      ],
+      [
+       76.7878,
+       74.6252
+      ],
+      [
+       77.8697,
+       74.8386
+      ],
+      [
+       78.9813,
+       75.0468
+      ],
+      [
+       80.1232,
+       75.2494
+      ],
+      [
+       81.2957,
+       75.4463
+      ],
+      [
+       82.4992,
+       75.6372
+      ],
+      [
+       83.734,
+       75.8218
+      ],
+      [
+       85.0,
+       76.0
+      ],
+      [
+       86.2023,
+       76.1674
+      ],
+      [
+       87.433,
+       76.3287
+      ],
+      [
+       88.6919,
+       76.4839
+      ],
+      [
+       89.979,
+       76.6326
+      ],
+      [
+       91.2938,
+       76.7747
+      ],
+      [
+       92.6359,
+       76.91
+      ],
+      [
+       94.0049,
+       77.0381
+      ],
+      [
+       95.4,
+       77.159
+      ],
+      [
+       96.8203,
+       77.2724
+      ],
+      [
+       98.2648,
+       77.378
+      ],
+      [
+       99.7324,
+       77.4758
+      ],
+      [
+       101.2219,
+       77.5655
+      ],
+      [
+       102.7316,
+       77.647
+      ],
+      [
+       104.26,
+       77.72
+      ],
+      [
+       105.7683,
+       77.7624
+      ],
+      [
+       107.286,
+       77.7966
+      ],
+      [
+       108.8109,
+       77.8223
+      ],
+      [
+       110.3413,
+       77.8397
+      ],
+      [
+       111.8749,
+       77.8487
+      ],
+      [
+       113.4096,
+       77.8492
+      ],
+      [
+       114.9435,
+       77.8412
+      ],
+      [
+       116.4743,
+       77.8248
+      ],
+      [
+       118.0,
+       77.8
+      ],
+      [
+       119.5237,
+       77.9477
+      ],
+      [
+       121.0835,
+       78.0869
+      ],
+      [
+       122.6785,
+       78.2173
+      ],
+      [
+       124.3075,
+       78.3387
+      ],
+      [
+       125.969,
+       78.4507
+      ],
+      [
+       127.6611,
+       78.5531
+      ],
+      [
+       129.3819,
+       78.6456
+      ],
+      [
+       131.1291,
+       78.728
+      ],
+      [
+       132.9,
+       78.8
+      ]
+     ]
+    },
+    "drift": {
+     "active": true,
+     "line": [
+      [
+       132.9,
+       78.8
+      ],
+      [
+       131.4624,
+       78.5991
+      ],
+      [
+       130.0748,
+       78.3914
+      ],
+      [
+       128.7361,
+       78.1773
+      ],
+      [
+       127.4449,
+       77.9571
+      ],
+      [
+       126.2,
+       77.7313
+      ],
+      [
+       125.0,
+       77.5
+      ],
+      [
+       124.1398,
+       77.7953
+      ],
+      [
+       123.2379,
+       78.0877
+      ],
+      [
+       122.2915,
+       78.3772
+      ],
+      [
+       121.2976,
+       78.6634
+      ],
+      [
+       120.2533,
+       78.9461
+      ],
+      [
+       119.1553,
+       79.2251
+      ],
+      [
+       118.0,
+       79.5
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "record",
+   "title": "Drifting north, planning a sledge dash",
+   "time": "1894 – January 1895",
+   "narrative": "Watching the slow drift, Nansen practised with dog teams and in November 1894 announced a new plan: at 83°N he and Johansen would leave the ship and make for the pole, then for Franz Josef Land and Spitsbergen, while Sverdrup kept Fram drifting. Kayaks were built for open water. Violent ice tremors in January 1895 sent the crew onto the floe, but the hull held, and on 8 January Fram reached 83°34′N, beyond Greely's record.",
+   "positions": {
+    "fram": {
+     "at": [
+      102.0,
+      83.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fram",
+     "type": "sail",
+     "path": [
+      [
+       118.0,
+       79.5
+      ],
+      [
+       110.0,
+       81.0
+      ],
+      [
+       102.0,
+       83.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1894,
+    "month": 11,
+    "end": {
+     "year": 1895,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     105.0,
+     82.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Nansen's Fram expedition",
+     "wikidata": "Q1964751",
+     "role": "the expedition"
+    },
+    {
+     "name": "Otto Sverdrup",
+     "wikidata": "Q321261",
+     "role": "second-in-command"
+    },
+    {
+     "name": "Hjalmar Johansen",
+     "wikidata": "Q201189",
+     "role": "chosen for the dash"
+    }
+   ],
+   "features": {
+    "drift": {
+     "line": [
+      [
+       132.9,
+       78.8
+      ],
+      [
+       131.4624,
+       78.5991
+      ],
+      [
+       130.0748,
+       78.3914
+      ],
+      [
+       128.7361,
+       78.1773
+      ],
+      [
+       127.4449,
+       77.9571
+      ],
+      [
+       126.2,
+       77.7313
+      ],
+      [
+       125.0,
+       77.5
+      ],
+      [
+       124.1398,
+       77.7953
+      ],
+      [
+       123.2379,
+       78.0877
+      ],
+      [
+       122.2915,
+       78.3772
+      ],
+      [
+       121.2976,
+       78.6634
+      ],
+      [
+       120.2533,
+       78.9461
+      ],
+      [
+       119.1553,
+       79.2251
+      ],
+      [
+       118.0,
+       79.5
+      ],
+      [
+       116.8299,
+       79.7622
+      ],
+      [
+       115.5996,
+       80.0201
+      ],
+      [
+       114.3052,
+       80.2732
+      ],
+      [
+       112.9431,
+       80.5211
+      ],
+      [
+       111.5094,
+       80.7636
+      ],
+      [
+       110.0,
+       81.0
+      ],
+      [
+       109.2521,
+       81.3196
+      ],
+      [
+       108.4476,
+       81.6376
+      ],
+      [
+       107.5801,
+       81.9539
+      ],
+      [
+       106.6423,
+       82.2682
+      ],
+      [
+       105.6259,
+       82.5803
+      ],
+      [
+       104.5212,
+       82.8898
+      ],
+      [
+       103.3168,
+       83.1965
+      ],
+      [
+       102.0,
+       83.5
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "dash",
+   "title": "The dash for the pole",
+   "time": "March–April 1895",
+   "narrative": "With the ship at 84°04′N, Nansen and Johansen left on 14 March 1895 after two false starts, with dogs, sledges and kayaks. They allowed 50 days for 660 kilometres, but broken ice slowed them and the floes drifted south under their feet. On 7 April, facing a chaos of ice blocks, Nansen fixed 86°13′N, almost three degrees beyond the old record, and turned back. Neither the pole nor Fram's own course was reached.",
+   "positions": {
+    "sledge": {
+     "at": [
+      95.0,
+      86.22
+     ]
+    },
+    "fram": {
+     "at": [
+      100.0,
+      84.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sledge",
+     "type": "march",
+     "path": [
+      [
+       102.0,
+       84.07
+      ],
+      [
+       99.0,
+       85.2
+      ],
+      [
+       95.0,
+       86.22
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fram",
+     "type": "sail",
+     "path": [
+      [
+       102.0,
+       83.5
+      ],
+      [
+       101.0,
+       84.0
+      ],
+      [
+       100.0,
+       84.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      99.092433,
+      86.22
+     ],
+     "text": "Farthest north, 86°13′N",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1895,
+    "month": 3,
+    "end": {
+     "year": 1895,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     98.0,
+     85.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "leader of the sledge party"
+    },
+    {
+     "name": "Hjalmar Johansen",
+     "wikidata": "Q201189",
+     "role": "dog driver"
+    }
+   ],
+   "features": {
+    "dashroute": {
+     "active": true,
+     "line": [
+      [
+       102.0,
+       84.07
+      ],
+      [
+       101.3624,
+       84.3538
+      ],
+      [
+       100.6575,
+       84.6368
+      ],
+      [
+       99.8746,
+       84.9189
+      ],
+      [
+       99.0,
+       85.2
+      ],
+      [
+       97.8699,
+       85.5422
+      ],
+      [
+       96.5528,
+       85.8824
+      ],
+      [
+       95.0,
+       86.22
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "retreat",
+   "title": "South with unwound watches",
+   "time": "April–August 1895",
+   "narrative": "The turn south went well until 13 April, when both men forgot to wind their chronometers, so their longitude was lost; Nansen restarted them on a guess of 86°E. Fox, bear and seal tracks marked the months, and by 31 May he judged Cape Fligely 93 kilometres off. They rested a month on a floe from 22 June, then glimpsed land. At the ice edge on 6 August they shot the last dogs, lashed the kayaks together, rigged a sail and made for the unknown coast.",
+   "positions": {
+    "sledge": {
+     "at": [
+      62.0,
+      81.4
+     ]
+    },
+    "fram": {
+     "at": [
+      66.0,
+      85.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sledge",
+     "type": "march",
+     "path": [
+      [
+       95.0,
+       86.22
+      ],
+      [
+       85.0,
+       84.0
+      ],
+      [
+       72.0,
+       82.5
+      ],
+      [
+       62.0,
+       81.4
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fram",
+     "type": "sail",
+     "path": [
+      [
+       100.0,
+       84.5
+      ],
+      [
+       85.0,
+       85.0
+      ],
+      [
+       66.0,
+       85.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1895,
+    "month": 4,
+    "end": {
+     "year": 1895,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     75.0,
+     83.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "leader"
+    },
+    {
+     "name": "Hjalmar Johansen",
+     "wikidata": "Q201189",
+     "role": "companion"
+    },
+    {
+     "name": "Franz Josef Land",
+     "wikidata": "Q185018",
+     "role": "their goal"
+    }
+   ],
+   "features": {
+    "dashroute": {
+     "line": [
+      [
+       102.0,
+       84.07
+      ],
+      [
+       101.3624,
+       84.3538
+      ],
+      [
+       100.6575,
+       84.6368
+      ],
+      [
+       99.8746,
+       84.9189
+      ],
+      [
+       99.0,
+       85.2
+      ],
+      [
+       97.8699,
+       85.5422
+      ],
+      [
+       96.5528,
+       85.8824
+      ],
+      [
+       95.0,
+       86.22
+      ],
+      [
+       92.9143,
+       85.9131
+      ],
+      [
+       91.1215,
+       85.6016
+      ],
+      [
+       89.5668,
+       85.2864
+      ],
+      [
+       88.2074,
+       84.9681
+      ],
+      [
+       87.0099,
+       84.6473
+      ],
+      [
+       85.9478,
+       84.3245
+      ],
+      [
+       85.0,
+       84.0
+      ],
+      [
+       82.4126,
+       83.7755
+      ],
+      [
+       80.0091,
+       83.5392
+      ],
+      [
+       77.778,
+       83.2925
+      ],
+      [
+       75.7074,
+       83.0364
+      ],
+      [
+       73.7853,
+       82.7719
+      ],
+      [
+       72.0,
+       82.5
+      ],
+      [
+       69.7783,
+       82.3001
+      ],
+      [
+       67.6713,
+       82.0893
+      ],
+      [
+       65.6755,
+       81.8685
+      ],
+      [
+       63.7866,
+       81.6385
+      ],
+      [
+       62.0,
+       81.4
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hut",
+   "title": "Eight months in a stone hut",
+   "time": "August 1895 – May 1896",
+   "narrative": "Among the islands Nansen tentatively named a headland Cape Felder on the archipelago's western edge. Late in August, with the cold coming on, they camped in a sheltered cove and built a hut from stones and moss, roofed with walrus hide. Bear, walrus and seal filled the larder, so the enemy was idleness rather than hunger. After a muted Christmas, they could not leave until 19 May 1896. The wintering site is placed only approximately here.",
+   "positions": {
+    "sledge": {
+     "at": [
+      55.0,
+      80.3
+     ]
+    },
+    "fram": {
+     "at": [
+      40.0,
+      83.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sledge",
+     "type": "sail",
+     "path": [
+      [
+       62.0,
+       81.4
+      ],
+      [
+       57.0,
+       80.7
+      ],
+      [
+       55.0,
+       80.3
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fram",
+     "type": "sail",
+     "path": [
+      [
+       66.0,
+       85.9
+      ],
+      [
+       55.0,
+       84.5
+      ],
+      [
+       40.0,
+       83.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1895,
+    "month": 8,
+    "end": {
+     "year": 1896,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     48.0,
+     82.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "leader"
+    },
+    {
+     "name": "Hjalmar Johansen",
+     "wikidata": "Q201189",
+     "role": "companion"
+    },
+    {
+     "name": "Franz Josef Land",
+     "wikidata": "Q185018",
+     "role": "where they wintered",
+     "show": false
+    }
+   ],
+   "features": {
+    "dashroute": {
+     "line": [
+      [
+       102.0,
+       84.07
+      ],
+      [
+       101.3624,
+       84.3538
+      ],
+      [
+       100.6575,
+       84.6368
+      ],
+      [
+       99.8746,
+       84.9189
+      ],
+      [
+       99.0,
+       85.2
+      ],
+      [
+       97.8699,
+       85.5422
+      ],
+      [
+       96.5528,
+       85.8824
+      ],
+      [
+       95.0,
+       86.22
+      ],
+      [
+       92.9143,
+       85.9131
+      ],
+      [
+       91.1215,
+       85.6016
+      ],
+      [
+       89.5668,
+       85.2864
+      ],
+      [
+       88.2074,
+       84.9681
+      ],
+      [
+       87.0099,
+       84.6473
+      ],
+      [
+       85.9478,
+       84.3245
+      ],
+      [
+       85.0,
+       84.0
+      ],
+      [
+       82.4126,
+       83.7755
+      ],
+      [
+       80.0091,
+       83.5392
+      ],
+      [
+       77.778,
+       83.2925
+      ],
+      [
+       75.7074,
+       83.0364
+      ],
+      [
+       73.7853,
+       82.7719
+      ],
+      [
+       72.0,
+       82.5
+      ],
+      [
+       69.7783,
+       82.3001
+      ],
+      [
+       67.6713,
+       82.0893
+      ],
+      [
+       65.6755,
+       81.8685
+      ],
+      [
+       63.7866,
+       81.6385
+      ],
+      [
+       62.0,
+       81.4
+      ],
+      [
+       60.2464,
+       81.1742
+      ],
+      [
+       58.5811,
+       80.9407
+      ],
+      [
+       57.0,
+       80.7
+      ],
+      [
+       55.9791,
+       80.5014
+      ],
+      [
+       55.0,
+       80.3
+      ]
+     ]
+    },
+    "hut": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "jackson",
+   "title": "A chance meeting at Cape Flora",
+   "time": "May–August 1896",
+   "narrative": "On 19 May they resumed the journey south by kayak and sledge. On 17 June, repairing kayaks damaged by a walrus, Nansen heard a dog and human voices; the figure who approached was the British explorer Frederick Jackson, camped at Cape Flora on Northbrook Island. Nansen thought that without the walrus delay the two parties might never have met. After weeks of rest, the pair boarded Jackson's supply ship Windward on 7 August and reached Vardø on 13 August.",
+   "positions": {
+    "fram": {
+     "state": "hidden"
+    },
+    "sledge": {
+     "at": [
+      50.0,
+      79.95
+     ]
+    },
+    "windward": {
+     "at": [
+      31.1,
+      70.37
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sledge",
+     "type": "sail",
+     "path": [
+      [
+       55.0,
+       80.3
+      ],
+      [
+       53.0,
+       80.1
+      ],
+      [
+       50.0,
+       79.95
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "windward",
+     "type": "sail",
+     "path": [
+      [
+       50.0,
+       79.95
+      ],
+      [
+       42.0,
+       77.0
+      ],
+      [
+       31.0,
+       72.5
+      ],
+      [
+       31.1,
+       70.37
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1896,
+    "month": 5,
+    "end": {
+     "year": 1896,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     42.0,
+     75.5
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "leader"
+    },
+    {
+     "name": "Hjalmar Johansen",
+     "wikidata": "Q201189",
+     "role": "companion"
+    },
+    {
+     "name": "Union between Sweden and Norway",
+     "wikidata": "Q62589",
+     "role": "home country",
+     "show": true
+    }
+   ],
+   "features": {
+    "dashroute": {
+     "line": [
+      [
+       102.0,
+       84.07
+      ],
+      [
+       101.3624,
+       84.3538
+      ],
+      [
+       100.6575,
+       84.6368
+      ],
+      [
+       99.8746,
+       84.9189
+      ],
+      [
+       99.0,
+       85.2
+      ],
+      [
+       97.8699,
+       85.5422
+      ],
+      [
+       96.5528,
+       85.8824
+      ],
+      [
+       95.0,
+       86.22
+      ],
+      [
+       92.9143,
+       85.9131
+      ],
+      [
+       91.1215,
+       85.6016
+      ],
+      [
+       89.5668,
+       85.2864
+      ],
+      [
+       88.2074,
+       84.9681
+      ],
+      [
+       87.0099,
+       84.6473
+      ],
+      [
+       85.9478,
+       84.3245
+      ],
+      [
+       85.0,
+       84.0
+      ],
+      [
+       82.4126,
+       83.7755
+      ],
+      [
+       80.0091,
+       83.5392
+      ],
+      [
+       77.778,
+       83.2925
+      ],
+      [
+       75.7074,
+       83.0364
+      ],
+      [
+       73.7853,
+       82.7719
+      ],
+      [
+       72.0,
+       82.5
+      ],
+      [
+       69.7783,
+       82.3001
+      ],
+      [
+       67.6713,
+       82.0893
+      ],
+      [
+       65.6755,
+       81.8685
+      ],
+      [
+       63.7866,
+       81.6385
+      ],
+      [
+       62.0,
+       81.4
+      ],
+      [
+       60.2464,
+       81.1742
+      ],
+      [
+       58.5811,
+       80.9407
+      ],
+      [
+       57.0,
+       80.7
+      ],
+      [
+       55.9791,
+       80.5014
+      ],
+      [
+       55.0,
+       80.3
+      ],
+      [
+       53.9899,
+       80.2015
+      ],
+      [
+       53.0,
+       80.1
+      ],
+      [
+       51.4888,
+       80.0283
+      ],
+      [
+       50.0,
+       79.95
+      ]
+     ]
+    },
+    "flora": {
+     "active": true
+    },
+    "homeroute": {
+     "active": true,
+     "line": [
+      [
+       50.0,
+       79.95
+      ],
+      [
+       48.9995,
+       79.6658
+      ],
+      [
+       48.0522,
+       79.3786
+      ],
+      [
+       47.1544,
+       79.0888
+      ],
+      [
+       46.3028,
+       78.7965
+      ],
+      [
+       45.4941,
+       78.5019
+      ],
+      [
+       44.7254,
+       78.2052
+      ],
+      [
+       43.994,
+       77.9065
+      ],
+      [
+       43.2975,
+       77.606
+      ],
+      [
+       42.6335,
+       77.3038
+      ],
+      [
+       42.0,
+       77.0
+      ],
+      [
+       41.0446,
+       76.7187
+      ],
+      [
+       40.1283,
+       76.434
+      ],
+      [
+       39.2493,
+       76.146
+      ],
+      [
+       38.4055,
+       75.8551
+      ],
+      [
+       37.5952,
+       75.5613
+      ],
+      [
+       36.8167,
+       75.2649
+      ],
+      [
+       36.0683,
+       74.9659
+      ],
+      [
+       35.3486,
+       74.6646
+      ],
+      [
+       34.6561,
+       74.3611
+      ],
+      [
+       33.9893,
+       74.0555
+      ],
+      [
+       33.3471,
+       73.7479
+      ],
+      [
+       32.7282,
+       73.4385
+      ],
+      [
+       32.1314,
+       73.1273
+      ],
+      [
+       31.5557,
+       72.8144
+      ],
+      [
+       31.0,
+       72.5
+      ],
+      [
+       31.0183,
+       72.145
+      ],
+      [
+       31.0358,
+       71.79
+      ],
+      [
+       31.0528,
+       71.435
+      ],
+      [
+       31.0691,
+       71.08
+      ],
+      [
+       31.0848,
+       70.725
+      ],
+      [
+       31.1,
+       70.37
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "framout",
+   "title": "Fram comes home",
+   "time": "August–September 1896",
+   "narrative": "Reaching Hammerfest on 18 August, Nansen learned that Fram had been sighted: she had come out of the ice north and west of Spitsbergen, just as he had predicted, and was heading for Tromsø. She had not crossed the pole nor beaten his northern mark. The two parties met in Tromsø, and on 9 September Fram entered Christiania harbour to the largest crowds the city had seen. King Oscar II received the crew and tributes came from the world.",
+   "positions": {
+    "sledge": {
+     "state": "hidden"
+    },
+    "windward": {
+     "state": "hidden"
+    },
+    "fram": {
+     "at": [
+      18.96,
+      69.65
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fram",
+     "type": "sail",
+     "path": [
+      [
+       5.0,
+       80.5
+      ],
+      [
+       5.0,
+       80.5
+      ],
+      [
+       10.0,
+       76.0
+      ],
+      [
+       15.0,
+       71.0
+      ],
+      [
+       18.96,
+       69.65
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1896,
+    "month": 8,
+    "end": {
+     "year": 1896,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     14.0,
+     68.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Nansen's Fram expedition",
+     "wikidata": "Q1964751",
+     "role": "the expedition"
+    },
+    {
+     "name": "Union between Sweden and Norway",
+     "wikidata": "Q62589",
+     "role": "home country",
+     "show": true
+    },
+    {
+     "name": "Fridtjof Nansen",
+     "wikidata": "Q72292",
+     "role": "leader"
+    }
+   ],
+   "features": {
+    "drift": {
+     "line": [
+      [
+       132.9,
+       78.8
+      ],
+      [
+       131.4624,
+       78.5991
+      ],
+      [
+       130.0748,
+       78.3914
+      ],
+      [
+       128.7361,
+       78.1773
+      ],
+      [
+       127.4449,
+       77.9571
+      ],
+      [
+       126.2,
+       77.7313
+      ],
+      [
+       125.0,
+       77.5
+      ],
+      [
+       124.1398,
+       77.7953
+      ],
+      [
+       123.2379,
+       78.0877
+      ],
+      [
+       122.2915,
+       78.3772
+      ],
+      [
+       121.2976,
+       78.6634
+      ],
+      [
+       120.2533,
+       78.9461
+      ],
+      [
+       119.1553,
+       79.2251
+      ],
+      [
+       118.0,
+       79.5
+      ],
+      [
+       116.8299,
+       79.7622
+      ],
+      [
+       115.5996,
+       80.0201
+      ],
+      [
+       114.3052,
+       80.2732
+      ],
+      [
+       112.9431,
+       80.5211
+      ],
+      [
+       111.5094,
+       80.7636
+      ],
+      [
+       110.0,
+       81.0
+      ],
+      [
+       109.2521,
+       81.3196
+      ],
+      [
+       108.4476,
+       81.6376
+      ],
+      [
+       107.5801,
+       81.9539
+      ],
+      [
+       106.6423,
+       82.2682
+      ],
+      [
+       105.6259,
+       82.5803
+      ],
+      [
+       104.5212,
+       82.8898
+      ],
+      [
+       103.3168,
+       83.1965
+      ],
+      [
+       102.0,
+       83.5
+      ],
+      [
+       100.0858,
+       83.7418
+      ],
+      [
+       98.0209,
+       83.9762
+      ],
+      [
+       95.7925,
+       84.2022
+      ],
+      [
+       93.388,
+       84.4187
+      ],
+      [
+       90.795,
+       84.6247
+      ],
+      [
+       88.0021,
+       84.819
+      ],
+      [
+       85.0,
+       85.0
+      ],
+      [
+       81.7988,
+       85.2171
+      ],
+      [
+       78.3061,
+       85.4179
+      ],
+      [
+       74.5094,
+       85.6003
+      ],
+      [
+       70.4047,
+       85.7618
+      ],
+      [
+       66.0,
+       85.9
+      ],
+      [
+       62.637,
+       85.6946
+      ],
+      [
+       59.589,
+       85.4758
+      ],
+      [
+       56.8285,
+       85.2455
+      ],
+      [
+       54.3278,
+       85.0052
+      ],
+      [
+       52.06,
+       84.7563
+      ],
+      [
+       50.0,
+       84.5
+      ],
+      [
+       46.9616,
+       84.357
+      ],
+      [
+       44.0805,
+       84.199
+      ],
+      [
+       41.358,
+       84.0272
+      ],
+      [
+       38.7926,
+       83.8429
+      ],
+      [
+       36.3802,
+       83.6469
+      ],
+      [
+       34.1153,
+       83.4405
+      ],
+      [
+       31.9911,
+       83.2246
+      ],
+      [
+       30.0,
+       83.0
+      ],
+      [
+       27.4932,
+       82.8198
+      ],
+      [
+       25.1127,
+       82.6267
+      ],
+      [
+       22.8568,
+       82.4216
+      ],
+      [
+       20.722,
+       82.2056
+      ],
+      [
+       18.7043,
+       81.9794
+      ],
+      [
+       16.7988,
+       81.7439
+      ],
+      [
+       15.0,
+       81.5
+      ],
+      [
+       13.1791,
+       81.3527
+      ],
+      [
+       11.4204,
+       81.1971
+      ],
+      [
+       9.7238,
+       81.0336
+      ],
+      [
+       8.0888,
+       80.8626
+      ],
+      [
+       6.5146,
+       80.6846
+      ],
+      [
+       5.0,
+       80.5
+      ]
+     ]
+    },
+    "framhome": {
+     "active": true,
+     "line": [
+      [
+       5.0,
+       80.5
+      ],
+      [
+       5.5442,
+       80.1574
+      ],
+      [
+       6.0521,
+       79.814
+      ],
+      [
+       6.5272,
+       79.4698
+      ],
+      [
+       6.9725,
+       79.125
+      ],
+      [
+       7.3908,
+       78.7796
+      ],
+      [
+       7.7843,
+       78.4337
+      ],
+      [
+       8.1553,
+       78.0872
+      ],
+      [
+       8.5056,
+       77.7403
+      ],
+      [
+       8.8369,
+       77.3929
+      ],
+      [
+       9.1507,
+       77.0452
+      ],
+      [
+       9.4483,
+       76.6971
+      ],
+      [
+       9.7311,
+       76.3487
+      ],
+      [
+       10.0,
+       76.0
+      ],
+      [
+       10.4385,
+       75.6708
+      ],
+      [
+       10.8578,
+       75.3409
+      ],
+      [
+       11.2589,
+       75.0102
+      ],
+      [
+       11.6431,
+       74.6789
+      ],
+      [
+       12.0114,
+       74.3469
+      ],
+      [
+       12.3648,
+       74.0144
+      ],
+      [
+       12.7041,
+       73.6813
+      ],
+      [
+       13.0302,
+       73.3477
+      ],
+      [
+       13.3438,
+       73.0135
+      ],
+      [
+       13.6457,
+       72.679
+      ],
+      [
+       13.9364,
+       72.3439
+      ],
+      [
+       14.2167,
+       72.0085
+      ],
+      [
+       14.487,
+       71.6727
+      ],
+      [
+       14.748,
+       71.3365
+      ],
+      [
+       15.0,
+       71.0
+      ],
+      [
+       15.6968,
+       70.7812
+      ],
+      [
+       16.3785,
+       70.5597
+      ],
+      [
+       17.0453,
+       70.3358
+      ],
+      [
+       17.6976,
+       70.1095
+      ],
+      [
+       18.3357,
+       69.8809
+      ],
+      [
+       18.96,
+       69.65
+      ]
+     ]
+    },
+    "tromso": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

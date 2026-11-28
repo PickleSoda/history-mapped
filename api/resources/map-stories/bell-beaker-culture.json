@@ -1,0 +1,4349 @@
+{
+ "schema": 3,
+ "slug": "bell-beaker-culture",
+ "kind": "diffusion",
+ "entity": {
+  "name": "Bell Beaker culture",
+  "wikidata": "Q470867"
+ },
+ "title": "The Bell Beaker network, 2800-1800 BCE",
+ "date_label": "2800-1800 BCE",
+ "year": -2800,
+ "period": {
+  "start": {
+   "year": -2800
+  },
+  "end": {
+   "year": -1800
+  }
+ },
+ "camera": {
+  "center": [
+   3.0,
+   47.0
+  ],
+  "zoom": 3.6
+ },
+ "intro": "The Bell Beaker phenomenon takes its name from an inverted-bell drinking vessel and appears in Europe from about 2800 BCE. Its pots are found not in one connected territory but in clusters scattered from Iberia to Britain, Ireland, Central Europe and the islands of the western Mediterranean. The earliest dated examples come from the Tagus estuary in Portugal. From there, and along the Rhine, the network carried a package of pots, daggers, bows, buttons and early copper working. Archaeologists have argued for generations whether it was an idea, a trading elite or a migration, and genetic work now points to a mix of all three, with strong population change in Britain.",
+ "outcome": "By about 1800 BCE the typical Beaker features had faded everywhere into local Bronze Age cultures such as Unetice and the Nordic Bronze Age.",
+ "uncertainty": "Every route and area is reconstructed from the distribution of pottery and burials, not recorded. The Atlantic sea leg, the Loire to Rhine corridor, the Channel and Irish Sea crossings, the Danube and Vistula lines, the Jutland leg and the tin route are conjectural. Whether the spread was migration, trade or imitation is debated, with the genetic evidence differing by region. Dates are the article's rounded radiocarbon ranges. Regional centres such as the Veluwe, Lake Garda and Csepel stand for wider areas. No trans-Pacific or other date-line legs are needed.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Beaker spread (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Beaker zone",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Bell Beaker culture: Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bell_Beaker_culture",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "b",
+   "name": "Bell Beaker network",
+   "color": "#b45309",
+   "polity": {
+    "name": "Bell Beaker culture",
+    "wikidata": "Q470867"
+   }
+  },
+  {
+   "id": "c",
+   "name": "Unetice",
+   "color": "#2563eb",
+   "polity": {
+    "name": "Unetice culture",
+    "wikidata": "Q773818"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "w",
+   "side": "b",
+   "kind": "group",
+   "label": "Iberian Beaker users"
+  },
+  {
+   "id": "n",
+   "side": "b",
+   "kind": "group",
+   "label": "Atlantic and Rhine network"
+  },
+  {
+   "id": "s",
+   "side": "b",
+   "kind": "group",
+   "label": "Mediterranean network"
+  },
+  {
+   "id": "e",
+   "side": "b",
+   "kind": "group",
+   "label": "Central European network"
+  },
+  {
+   "id": "b",
+   "side": "b",
+   "kind": "group",
+   "label": "Britain and Ireland"
+  }
+ ],
+ "features": [
+  {
+   "id": "tagus",
+   "kind": "port",
+   "label": "Tagus estuary",
+   "at": [
+    -9.139,
+    38.722
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lisbon",
+    "wikidata": "Q597"
+   }
+  },
+  {
+   "id": "vnsp",
+   "kind": "site",
+   "label": "Vila Nova de Sao Pedro",
+   "at": [
+    -8.84,
+    39.22
+   ],
+   "entity": {
+    "name": "Castro de Vila Nova de São Pedro",
+    "wikidata": "Q1792866"
+   },
+   "active": false
+  },
+  {
+   "id": "millares",
+   "kind": "town",
+   "label": "Los Millares",
+   "at": [
+    -2.522,
+    36.963
+   ],
+   "active": false,
+   "entity": {
+    "name": "Los Millares",
+    "wikidata": "Q1579766"
+   }
+  },
+  {
+   "id": "brittany",
+   "kind": "site",
+   "label": "Brittany",
+   "at": [
+    -3.0,
+    48.0
+   ],
+   "active": false,
+   "entity": {
+    "name": "Brittany",
+    "wikidata": "Q327"
+   }
+  },
+  {
+   "id": "veluwe",
+   "kind": "site",
+   "label": "Lower Rhine (Veluwe)",
+   "at": [
+    5.9,
+    52.15
+   ],
+   "active": false,
+   "entity": {
+    "name": "Veluwe"
+   }
+  },
+  {
+   "id": "garda",
+   "kind": "site",
+   "label": "Lake Garda",
+   "at": [
+    10.7,
+    45.6
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lake Garda"
+   }
+  },
+  {
+   "id": "csepel",
+   "kind": "site",
+   "label": "Csepel Island",
+   "at": [
+    19.07,
+    47.4
+   ],
+   "active": false,
+   "entity": {
+    "name": "Csepel Island"
+   }
+  },
+  {
+   "id": "stonehenge",
+   "kind": "site",
+   "label": "Stonehenge",
+   "at": [
+    -1.826,
+    51.179
+   ],
+   "entity": {
+    "name": "Stonehenge",
+    "wikidata": "Q39671"
+   },
+   "active": false
+  },
+  {
+   "id": "newgrange",
+   "kind": "site",
+   "label": "Newgrange",
+   "at": [
+    -6.476,
+    53.695
+   ],
+   "entity": {
+    "name": "Newgrange",
+    "wikidata": "Q339503"
+   },
+   "active": false
+  },
+  {
+   "id": "ross",
+   "kind": "site",
+   "label": "Ross Island",
+   "at": [
+    -9.537,
+    52.038
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ross Island",
+    "wikidata": "Q379254"
+   }
+  },
+  {
+   "id": "pommelte",
+   "kind": "site",
+   "label": "Pommelte enclosure",
+   "at": [
+    11.85,
+    51.95
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pommelte"
+   }
+  },
+  {
+   "id": "sardinia",
+   "kind": "site",
+   "label": "Sardinia",
+   "at": [
+    9.0,
+    40.0
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sardinia",
+    "wikidata": "Q1462"
+   }
+  },
+  {
+   "id": "mallorca",
+   "kind": "site",
+   "label": "Mallorca",
+   "at": [
+    2.95,
+    39.6
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mallorca"
+   }
+  },
+  {
+   "id": "tiel",
+   "kind": "site",
+   "label": "Tiel enclosure",
+   "at": [
+    5.43,
+    51.89
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tiel"
+   }
+  },
+  {
+   "id": "cornwall",
+   "kind": "site",
+   "label": "Cornwall tin",
+   "at": [
+    -4.8,
+    50.4
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cornwall"
+   }
+  },
+  {
+   "id": "vistula-pt",
+   "kind": "site",
+   "label": "Vistula",
+   "at": [
+    20.0,
+    50.0
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vistula"
+   }
+  },
+  {
+   "id": "route-ib",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Into Andalusia",
+   "line": [
+    [
+     -9.139,
+     38.722
+    ],
+    [
+     -8.8521,
+     38.5425
+    ],
+    [
+     -8.5667,
+     38.3624
+    ],
+    [
+     -8.2826,
+     38.1815
+    ],
+    [
+     -8.0,
+     38.0
+    ],
+    [
+     -7.5805,
+     37.9037
+    ],
+    [
+     -7.1622,
+     37.8059
+    ],
+    [
+     -6.7449,
+     37.7066
+    ],
+    [
+     -6.3288,
+     37.6059
+    ],
+    [
+     -5.9138,
+     37.5037
+    ],
+    [
+     -5.5,
+     37.4
+    ],
+    [
+     -5.0725,
+     37.3421
+    ],
+    [
+     -4.6457,
+     37.2828
+    ],
+    [
+     -4.2195,
+     37.2218
+    ],
+    [
+     -3.7941,
+     37.1594
+    ],
+    [
+     -3.3693,
+     37.0954
+    ],
+    [
+     -2.9453,
+     37.03
+    ],
+    [
+     -2.522,
+     36.963
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-atl",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Atlantic sea leg",
+   "line": [
+    [
+     -9.139,
+     38.722
+    ],
+    [
+     -9.1596,
+     39.0619
+    ],
+    [
+     -9.1803,
+     39.4017
+    ],
+    [
+     -9.2013,
+     39.7416
+    ],
+    [
+     -9.2225,
+     40.0814
+    ],
+    [
+     -9.2439,
+     40.4212
+    ],
+    [
+     -9.2655,
+     40.7611
+    ],
+    [
+     -9.2873,
+     41.1009
+    ],
+    [
+     -9.3094,
+     41.4407
+    ],
+    [
+     -9.3317,
+     41.7806
+    ],
+    [
+     -9.3542,
+     42.1204
+    ],
+    [
+     -9.377,
+     42.4602
+    ],
+    [
+     -9.4,
+     42.8
+    ],
+    [
+     -9.0317,
+     42.9938
+    ],
+    [
+     -8.661,
+     43.1864
+    ],
+    [
+     -8.288,
+     43.3778
+    ],
+    [
+     -7.9126,
+     43.568
+    ],
+    [
+     -7.5349,
+     43.7569
+    ],
+    [
+     -7.1548,
+     43.9446
+    ],
+    [
+     -6.7723,
+     44.131
+    ],
+    [
+     -6.3874,
+     44.3162
+    ],
+    [
+     -6.0,
+     44.5
+    ],
+    [
+     -5.7119,
+     44.7534
+    ],
+    [
+     -5.4212,
+     45.0062
+    ],
+    [
+     -5.128,
+     45.2581
+    ],
+    [
+     -4.8321,
+     45.5094
+    ],
+    [
+     -4.5336,
+     45.7598
+    ],
+    [
+     -4.2324,
+     46.0095
+    ],
+    [
+     -3.9285,
+     46.2583
+    ],
+    [
+     -3.6218,
+     46.5064
+    ],
+    [
+     -3.3123,
+     46.7536
+    ],
+    [
+     -3.0,
+     47.0
+    ],
+    [
+     -2.9503,
+     47.3
+    ],
+    [
+     -2.9,
+     47.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-loire",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Loire, Seine and Rhine",
+   "line": [
+    [
+     -2.9,
+     47.6
+    ],
+    [
+     -2.431,
+     47.4686
+    ],
+    [
+     -1.9643,
+     47.3352
+    ],
+    [
+     -1.5,
+     47.2
+    ],
+    [
+     -1.0207,
+     47.3204
+    ],
+    [
+     -0.5392,
+     47.4388
+    ],
+    [
+     -0.0556,
+     47.5551
+    ],
+    [
+     0.4301,
+     47.6695
+    ],
+    [
+     0.918,
+     47.7817
+    ],
+    [
+     1.408,
+     47.8919
+    ],
+    [
+     1.9,
+     48.0
+    ],
+    [
+     2.0483,
+     48.2835
+    ],
+    [
+     2.1983,
+     48.5669
+    ],
+    [
+     2.35,
+     48.85
+    ],
+    [
+     2.6739,
+     49.0819
+    ],
+    [
+     3.0007,
+     49.3128
+    ],
+    [
+     3.3307,
+     49.5428
+    ],
+    [
+     3.6638,
+     49.7719
+    ],
+    [
+     4.0,
+     50.0
+    ],
+    [
+     4.1754,
+     50.3005
+    ],
+    [
+     4.3531,
+     50.6008
+    ],
+    [
+     4.5331,
+     50.9008
+    ],
+    [
+     4.7153,
+     51.2006
+    ],
+    [
+     4.9,
+     51.5
+    ],
+    [
+     5.2301,
+     51.7176
+    ],
+    [
+     5.5635,
+     51.9343
+    ],
+    [
+     5.9,
+     52.15
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-med",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Mediterranean to the Po",
+   "line": [
+    [
+     -2.522,
+     36.963
+    ],
+    [
+     -2.2068,
+     37.2046
+    ],
+    [
+     -1.8896,
+     37.4454
+    ],
+    [
+     -1.5703,
+     37.6854
+    ],
+    [
+     -1.249,
+     37.9245
+    ],
+    [
+     -0.9255,
+     38.1627
+    ],
+    [
+     -0.6,
+     38.4
+    ],
+    [
+     -0.3293,
+     38.663
+    ],
+    [
+     -0.0566,
+     38.9253
+    ],
+    [
+     0.218,
+     39.187
+    ],
+    [
+     0.4948,
+     39.448
+    ],
+    [
+     0.7736,
+     39.7084
+    ],
+    [
+     1.0546,
+     39.9681
+    ],
+    [
+     1.3376,
+     40.2271
+    ],
+    [
+     1.6229,
+     40.4855
+    ],
+    [
+     1.9103,
+     40.7431
+    ],
+    [
+     2.2,
+     41.0
+    ],
+    [
+     2.3941,
+     41.3153
+    ],
+    [
+     2.5902,
+     41.6303
+    ],
+    [
+     2.7881,
+     41.9449
+    ],
+    [
+     2.9881,
+     42.2592
+    ],
+    [
+     3.19,
+     42.5732
+    ],
+    [
+     3.394,
+     42.8868
+    ],
+    [
+     3.6,
+     43.2
+    ],
+    [
+     3.897,
+     43.4012
+    ],
+    [
+     4.196,
+     43.6016
+    ],
+    [
+     4.497,
+     43.8012
+    ],
+    [
+     4.8,
+     44.0
+    ],
+    [
+     5.1609,
+     44.1862
+    ],
+    [
+     5.5241,
+     44.3713
+    ],
+    [
+     5.8896,
+     44.5553
+    ],
+    [
+     6.2574,
+     44.738
+    ],
+    [
+     6.6275,
+     44.9196
+    ],
+    [
+     7.0,
+     45.1
+    ],
+    [
+     7.4486,
+     45.1377
+    ],
+    [
+     7.8979,
+     45.1737
+    ],
+    [
+     8.3476,
+     45.208
+    ],
+    [
+     8.7979,
+     45.2404
+    ],
+    [
+     9.2487,
+     45.2711
+    ],
+    [
+     9.7,
+     45.3
+    ],
+    [
+     10.0322,
+     45.401
+    ],
+    [
+     10.3655,
+     45.501
+    ],
+    [
+     10.7,
+     45.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-east",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Rhine to the Danube",
+   "line": [
+    [
+     5.9,
+     52.15
+    ],
+    [
+     6.2378,
+     51.897
+    ],
+    [
+     6.5719,
+     51.643
+    ],
+    [
+     6.9022,
+     51.388
+    ],
+    [
+     7.2289,
+     51.1322
+    ],
+    [
+     7.5519,
+     50.8755
+    ],
+    [
+     7.8714,
+     50.6178
+    ],
+    [
+     8.1874,
+     50.3593
+    ],
+    [
+     8.5,
+     50.1
+    ],
+    [
+     8.8858,
+     49.9043
+    ],
+    [
+     9.2684,
+     49.7074
+    ],
+    [
+     9.6479,
+     49.5091
+    ],
+    [
+     10.0244,
+     49.3097
+    ],
+    [
+     10.3978,
+     49.1091
+    ],
+    [
+     10.7682,
+     48.9072
+    ],
+    [
+     11.1356,
+     48.7042
+    ],
+    [
+     11.5,
+     48.5
+    ],
+    [
+     11.9036,
+     48.7187
+    ],
+    [
+     12.3107,
+     48.9359
+    ],
+    [
+     12.7213,
+     49.1517
+    ],
+    [
+     13.1355,
+     49.3661
+    ],
+    [
+     13.5534,
+     49.5789
+    ],
+    [
+     13.9748,
+     49.7902
+    ],
+    [
+     14.4,
+     50.0
+    ],
+    [
+     14.8393,
+     49.8707
+    ],
+    [
+     15.2761,
+     49.7398
+    ],
+    [
+     15.7107,
+     49.6073
+    ],
+    [
+     16.1428,
+     49.4731
+    ],
+    [
+     16.5726,
+     49.3373
+    ],
+    [
+     17.0,
+     49.2
+    ],
+    [
+     17.3048,
+     48.9452
+    ],
+    [
+     17.6064,
+     48.6895
+    ],
+    [
+     17.9051,
+     48.4331
+    ],
+    [
+     18.2007,
+     48.176
+    ],
+    [
+     18.4934,
+     47.918
+    ],
+    [
+     18.7831,
+     47.6594
+    ],
+    [
+     19.07,
+     47.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-chan",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Rhine to Wessex",
+   "line": [
+    [
+     5.9,
+     52.15
+    ],
+    [
+     5.3749,
+     52.0446
+    ],
+    [
+     4.8524,
+     51.9369
+    ],
+    [
+     4.3324,
+     51.8269
+    ],
+    [
+     3.8149,
+     51.7146
+    ],
+    [
+     3.3,
+     51.6
+    ],
+    [
+     2.7572,
+     51.545
+    ],
+    [
+     2.2158,
+     51.4874
+    ],
+    [
+     1.6757,
+     51.4274
+    ],
+    [
+     1.1371,
+     51.3649
+    ],
+    [
+     0.6,
+     51.3
+    ],
+    [
+     0.0651,
+     51.2358
+    ],
+    [
+     -0.4682,
+     51.1691
+    ],
+    [
+     -1.0,
+     51.1
+    ],
+    [
+     -1.4126,
+     51.1402
+    ],
+    [
+     -1.826,
+     51.179
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-irl",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Britain to Ireland",
+   "line": [
+    [
+     -1.826,
+     51.179
+    ],
+    [
+     -2.2155,
+     51.2873
+    ],
+    [
+     -2.6068,
+     51.3943
+    ],
+    [
+     -3.0,
+     51.5
+    ],
+    [
+     -3.3922,
+     51.7227
+    ],
+    [
+     -3.7882,
+     51.9441
+    ],
+    [
+     -4.1882,
+     52.1641
+    ],
+    [
+     -4.5921,
+     52.3827
+    ],
+    [
+     -5.0,
+     52.6
+    ],
+    [
+     -5.3957,
+     52.8347
+    ],
+    [
+     -5.7957,
+     53.068
+    ],
+    [
+     -6.2,
+     53.3
+    ],
+    [
+     -6.3374,
+     53.4976
+    ],
+    [
+     -6.476,
+     53.695
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-vis",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "To the Vistula",
+   "line": [
+    [
+     17.0,
+     49.2
+    ],
+    [
+     17.3716,
+     49.3518
+    ],
+    [
+     17.7454,
+     49.5024
+    ],
+    [
+     18.1215,
+     49.6518
+    ],
+    [
+     18.5,
+     49.8
+    ],
+    [
+     18.9986,
+     49.8688
+    ],
+    [
+     19.4986,
+     49.9355
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-cork",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "To Ross Island",
+   "line": [
+    [
+     -6.2,
+     53.3
+    ],
+    [
+     -6.6555,
+     53.1276
+    ],
+    [
+     -7.1073,
+     52.9534
+    ],
+    [
+     -7.5555,
+     52.7775
+    ],
+    [
+     -8.0,
+     52.6
+    ],
+    [
+     -8.3879,
+     52.4614
+    ],
+    [
+     -8.7734,
+     52.3215
+    ],
+    [
+     -9.1564,
+     52.1804
+    ],
+    [
+     -9.537,
+     52.038
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-north",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "To Jutland",
+   "line": [
+    [
+     5.9,
+     52.15
+    ],
+    [
+     6.2121,
+     52.4217
+    ],
+    [
+     6.5281,
+     52.6926
+    ],
+    [
+     6.848,
+     52.9626
+    ],
+    [
+     7.172,
+     53.2317
+    ],
+    [
+     7.5,
+     53.5
+    ],
+    [
+     7.6066,
+     53.8129
+    ],
+    [
+     7.7148,
+     54.1256
+    ],
+    [
+     7.8246,
+     54.4383
+    ],
+    [
+     7.9361,
+     54.7508
+    ],
+    [
+     8.0494,
+     55.0633
+    ],
+    [
+     8.1644,
+     55.3756
+    ],
+    [
+     8.2813,
+     55.6879
+    ],
+    [
+     8.4,
+     56.0
+    ],
+    [
+     8.7431,
+     56.2515
+    ],
+    [
+     9.0908,
+     56.502
+    ],
+    [
+     9.443,
+     56.7515
+    ],
+    [
+     9.8,
+     57.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-cornwall",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Tin to Wessex",
+   "line": [
+    [
+     -1.826,
+     51.179
+    ],
+    [
+     -2.2183,
+     51.1206
+    ],
+    [
+     -2.6097,
+     51.061
+    ],
+    [
+     -3.0,
+     51.0
+    ],
+    [
+     -3.4543,
+     50.8526
+    ],
+    [
+     -3.9058,
+     50.7035
+    ],
+    [
+     -4.3543,
+     50.5526
+    ],
+    [
+     -4.8,
+     50.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-isles",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "To Sardinia",
+   "line": [
+    [
+     3.6,
+     43.2
+    ],
+    [
+     3.8448,
+     42.9267
+    ],
+    [
+     4.0875,
+     42.653
+    ],
+    [
+     4.328,
+     42.3787
+    ],
+    [
+     4.5665,
+     42.1039
+    ],
+    [
+     4.8029,
+     41.8286
+    ],
+    [
+     5.0372,
+     41.5529
+    ],
+    [
+     5.2696,
+     41.2767
+    ],
+    [
+     5.5,
+     41.0
+    ],
+    [
+     5.9432,
+     40.8808
+    ],
+    [
+     6.3848,
+     40.76
+    ],
+    [
+     6.8247,
+     40.6374
+    ],
+    [
+     7.263,
+     40.5132
+    ],
+    [
+     7.6998,
+     40.3873
+    ],
+    [
+     8.1348,
+     40.2598
+    ],
+    [
+     8.5682,
+     40.1307
+    ],
+    [
+     9.0,
+     40.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "origin",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Early Iberian zone",
+   "area": [
+    [
+     -9.1558,
+     39.3341
+    ],
+    [
+     -9.0206,
+     39.4508
+    ],
+    [
+     -8.7562,
+     39.4819
+    ],
+    [
+     -8.5821,
+     39.4016
+    ],
+    [
+     -8.4922,
+     39.2072
+    ],
+    [
+     -8.8605,
+     38.5624
+    ],
+    [
+     -8.9598,
+     38.4914
+    ],
+    [
+     -9.1536,
+     38.4524
+    ],
+    [
+     -9.393,
+     38.5392
+    ],
+    [
+     -9.4846,
+     38.7329
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "b"
+  },
+  {
+   "id": "po",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Po Valley Beaker zone",
+   "area": [
+    [
+     8.6006,
+     44.9397
+    ],
+    [
+     8.3111,
+     44.9655
+    ],
+    [
+     8.1311,
+     45.1282
+    ],
+    [
+     8.1363,
+     45.2848
+    ],
+    [
+     8.3281,
+     45.4412
+    ],
+    [
+     10.6832,
+     45.8695
+    ],
+    [
+     10.901,
+     45.8304
+    ],
+    [
+     11.0502,
+     45.7134
+    ],
+    [
+     11.0617,
+     45.5071
+    ],
+    [
+     10.8622,
+     45.3553
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "b"
+  },
+  {
+   "id": "rhine",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Lower Rhine contact zone",
+   "area": [
+    [
+     5.4016,
+     50.4138
+    ],
+    [
+     5.1885,
+     50.2585
+    ],
+    [
+     4.947,
+     50.2323
+    ],
+    [
+     4.6659,
+     50.3342
+    ],
+    [
+     4.5789,
+     50.5331
+    ],
+    [
+     5.5197,
+     52.286
+    ],
+    [
+     5.7074,
+     52.3927
+    ],
+    [
+     5.961,
+     52.4172
+    ],
+    [
+     6.2521,
+     52.3121
+    ],
+    [
+     6.3351,
+     52.112
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "b"
+  },
+  {
+   "id": "central",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Central European Beaker zone",
+   "area": [
+    [
+     19.1739,
+     47.6604
+    ],
+    [
+     19.4162,
+     47.5342
+    ],
+    [
+     19.4544,
+     47.3294
+    ],
+    [
+     19.2683,
+     47.1662
+    ],
+    [
+     18.9672,
+     47.1395
+    ],
+    [
+     11.4338,
+     48.2339
+    ],
+    [
+     11.1699,
+     48.3426
+    ],
+    [
+     11.098,
+     48.5434
+    ],
+    [
+     11.262,
+     48.7191
+    ],
+    [
+     11.5669,
+     48.7661
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "b"
+  },
+  {
+   "id": "britain",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Britain",
+   "area": [
+    [
+     -2.4341,
+     51.9637
+    ],
+    [
+     -2.3493,
+     52.1635
+    ],
+    [
+     -2.1422,
+     52.2553
+    ],
+    [
+     -1.8864,
+     52.2606
+    ],
+    [
+     -1.6196,
+     52.1346
+    ],
+    [
+     -1.3968,
+     51.1603
+    ],
+    [
+     -1.4861,
+     51.014
+    ],
+    [
+     -1.6123,
+     50.945
+    ],
+    [
+     -1.9372,
+     50.9184
+    ],
+    [
+     -2.1979,
+     51.0438
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "b"
+  },
+  {
+   "id": "vistula",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Eastern edge, Vistula",
+   "area": [
+    [
+     19.8473,
+     50.2514
+    ],
+    [
+     20.0916,
+     50.2633
+    ],
+    [
+     20.3552,
+     50.1443
+    ],
+    [
+     20.4092,
+     49.9407
+    ],
+    [
+     20.2243,
+     49.7722
+    ],
+    [
+     17.1638,
+     48.9525
+    ],
+    [
+     16.8494,
+     48.9489
+    ],
+    [
+     16.6618,
+     49.0457
+    ],
+    [
+     16.5933,
+     49.2473
+    ],
+    [
+     16.7636,
+     49.4214
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "b"
+  },
+  {
+   "id": "unetice-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Unetice area",
+   "area": [
+    [
+     17.1844,
+     49.4415
+    ],
+    [
+     17.392,
+     49.2855
+    ],
+    [
+     17.369,
+     49.0795
+    ],
+    [
+     17.2047,
+     48.9659
+    ],
+    [
+     16.8928,
+     48.9395
+    ],
+    [
+     14.2275,
+     49.7542
+    ],
+    [
+     14.0445,
+     49.8571
+    ],
+    [
+     13.9908,
+     50.0607
+    ],
+    [
+     14.1775,
+     50.229
+    ],
+    [
+     14.496,
+     50.2627
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "njut",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Jutland Beaker zone",
+   "area": [
+    [
+     9.4094,
+     57.1665
+    ],
+    [
+     9.7416,
+     57.2679
+    ],
+    [
+     10.1086,
+     57.2114
+    ],
+    [
+     10.2722,
+     57.0824
+    ],
+    [
+     10.2398,
+     56.8766
+    ],
+    [
+     8.7189,
+     55.798
+    ],
+    [
+     8.4657,
+     55.7327
+    ],
+    [
+     8.1909,
+     55.757
+    ],
+    [
+     7.9452,
+     55.9107
+    ],
+    [
+     7.9645,
+     56.1169
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "b"
+  }
+ ],
+ "steps": [
+  {
+   "id": "tagus",
+   "title": "The Tagus estuary",
+   "time": "About 2800 BCE",
+   "narrative": "The earliest maritime Beaker pots come from the Tagus estuary in Portugal, with radiocarbon dates in the twenty-eighth century BCE and some at about 2750. Researchers differ on what lay behind them. One view derives the style from small impressed Copoz beakers around the estuary; another sees seaborne contact with Morocco. Newer work treats the Beaker phenomenon as an idea and a style that joined different traditions, not one people. Fortified Copper Age places such as Vila Nova de Sao Pedro stood nearby.",
+   "positions": {
+    "w": {
+     "at": [
+      -9.139,
+      38.722
+     ]
+    }
+   },
+   "date": {
+    "year": -2800,
+    "end": {
+     "year": -2700
+    }
+   },
+   "camera": {
+    "center": [
+     -7.0,
+     39.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    }
+   ],
+   "features": {
+    "tagus": {
+     "active": true,
+     "state": "founded"
+    },
+    "vnsp": {
+     "active": true
+    },
+    "origin": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       -8.5,
+       38.185
+      ],
+      [
+       -8.5785,
+       38.0127
+      ],
+      [
+       -8.6941,
+       37.9302
+      ],
+      [
+       -8.9191,
+       37.8856
+      ],
+      [
+       -9.0704,
+       37.9153
+      ],
+      [
+       -9.2429,
+       38.0378
+      ],
+      [
+       -9.518,
+       38.6148
+      ],
+      [
+       -9.5313,
+       38.7961
+      ],
+      [
+       -9.2086,
+       39.353
+      ],
+      [
+       -8.9787,
+       39.5159
+      ],
+      [
+       -8.6667,
+       39.5048
+      ],
+      [
+       -8.4573,
+       39.3263
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "iberia",
+   "title": "Into the Iberian interior",
+   "time": "About 2500 BCE",
+   "narrative": "Later dates come from Andalusia, c. 2500 to 2200 BCE, so the style reached the south and east of the peninsula after Portugal. Corded beakers turn up near the coasts, in three zones: the western Pyrenees, the lower Ebro with the east coast, and the north-west. Los Millares, a large Copper Age settlement in the south-east, is one of the places where Beaker material is found. Beaker use here marks the late Chalcolithic and runs into the first centuries of the Bronze Age.",
+   "positions": {
+    "w": {
+     "at": [
+      -2.522,
+      36.963
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "w",
+     "type": "spread",
+     "path": [
+      [
+       -9.139,
+       38.722
+      ],
+      [
+       -8.0,
+       38.0
+      ],
+      [
+       -5.5,
+       37.4
+      ],
+      [
+       -2.522,
+       36.963
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -2600,
+    "end": {
+     "year": -2200
+    }
+   },
+   "camera": {
+    "center": [
+     -5.0,
+     39.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    }
+   ],
+   "features": {
+    "origin": {
+     "area": [
+      [
+       -0.3061,
+       41.3575
+      ],
+      [
+       -1.9745,
+       36.6484
+      ],
+      [
+       -2.2673,
+       36.4636
+      ],
+      [
+       -2.7582,
+       36.4581
+      ],
+      [
+       -9.5769,
+       38.3052
+      ],
+      [
+       -9.8028,
+       38.5723
+      ],
+      [
+       -9.8258,
+       38.787
+      ],
+      [
+       -9.2262,
+       42.5683
+      ],
+      [
+       -9.0527,
+       42.855
+      ],
+      [
+       -8.8248,
+       42.984
+      ],
+      [
+       -8.4013,
+       43.0346
+      ],
+      [
+       -0.8411,
+       42.0261
+      ],
+      [
+       -0.4674,
+       41.8645
+      ],
+      [
+       -0.2858,
+       41.5731
+      ]
+     ]
+    },
+    "route-ib": {
+     "active": true,
+     "line": [
+      [
+       -9.139,
+       38.722
+      ],
+      [
+       -8.8521,
+       38.5425
+      ],
+      [
+       -8.5667,
+       38.3624
+      ],
+      [
+       -8.2826,
+       38.1815
+      ],
+      [
+       -8.0,
+       38.0
+      ],
+      [
+       -7.5805,
+       37.9037
+      ],
+      [
+       -7.1622,
+       37.8059
+      ],
+      [
+       -6.7449,
+       37.7066
+      ],
+      [
+       -6.3288,
+       37.6059
+      ],
+      [
+       -5.9138,
+       37.5037
+      ],
+      [
+       -5.5,
+       37.4
+      ],
+      [
+       -5.0725,
+       37.3421
+      ],
+      [
+       -4.6457,
+       37.2828
+      ],
+      [
+       -4.2195,
+       37.2218
+      ],
+      [
+       -3.7941,
+       37.1594
+      ],
+      [
+       -3.3693,
+       37.0954
+      ],
+      [
+       -2.9453,
+       37.03
+      ],
+      [
+       -2.522,
+       36.963
+      ]
+     ]
+    },
+    "millares": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "brittany",
+   "title": "By sea to Brittany and up the Loire",
+   "time": "About 2600 BCE",
+   "narrative": "The first moves out of the Tagus were by sea. A northern move reached the southern coast of Armorica, where an enclave formed in what is now Brittany. From there the Beaker network followed an old axe-exchange corridor: the Loire, then across the Gatinais to the Seine, then to the lower Rhine. Maritime Beakers are thought to have reached the lower Rhine around 2600 BCE. The line shown is a reconstruction of that corridor, not an attested track.",
+   "positions": {
+    "n": {
+     "at": [
+      5.9,
+      52.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "n",
+     "type": "spread",
+     "path": [
+      [
+       -9.139,
+       38.722
+      ],
+      [
+       -9.4,
+       42.8
+      ],
+      [
+       -6.0,
+       44.5
+      ],
+      [
+       -3.0,
+       47.0
+      ],
+      [
+       -2.9,
+       47.6
+      ],
+      [
+       -1.5,
+       47.2
+      ],
+      [
+       1.9,
+       48.0
+      ],
+      [
+       2.35,
+       48.85
+      ],
+      [
+       4.0,
+       50.0
+      ],
+      [
+       4.9,
+       51.5
+      ],
+      [
+       5.9,
+       52.15
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -2600,
+    "end": {
+     "year": -2500
+    }
+   },
+   "camera": {
+    "center": [
+     -1.0,
+     46.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-atl": {
+     "active": true,
+     "line": [
+      [
+       -9.139,
+       38.722
+      ],
+      [
+       -9.1596,
+       39.0619
+      ],
+      [
+       -9.1803,
+       39.4017
+      ],
+      [
+       -9.2013,
+       39.7416
+      ],
+      [
+       -9.2225,
+       40.0814
+      ],
+      [
+       -9.2439,
+       40.4212
+      ],
+      [
+       -9.2655,
+       40.7611
+      ],
+      [
+       -9.2873,
+       41.1009
+      ],
+      [
+       -9.3094,
+       41.4407
+      ],
+      [
+       -9.3317,
+       41.7806
+      ],
+      [
+       -9.3542,
+       42.1204
+      ],
+      [
+       -9.377,
+       42.4602
+      ],
+      [
+       -9.4,
+       42.8
+      ],
+      [
+       -9.0317,
+       42.9938
+      ],
+      [
+       -8.661,
+       43.1864
+      ],
+      [
+       -8.288,
+       43.3778
+      ],
+      [
+       -7.9126,
+       43.568
+      ],
+      [
+       -7.5349,
+       43.7569
+      ],
+      [
+       -7.1548,
+       43.9446
+      ],
+      [
+       -6.7723,
+       44.131
+      ],
+      [
+       -6.3874,
+       44.3162
+      ],
+      [
+       -6.0,
+       44.5
+      ],
+      [
+       -5.7119,
+       44.7534
+      ],
+      [
+       -5.4212,
+       45.0062
+      ],
+      [
+       -5.128,
+       45.2581
+      ],
+      [
+       -4.8321,
+       45.5094
+      ],
+      [
+       -4.5336,
+       45.7598
+      ],
+      [
+       -4.2324,
+       46.0095
+      ],
+      [
+       -3.9285,
+       46.2583
+      ],
+      [
+       -3.6218,
+       46.5064
+      ],
+      [
+       -3.3123,
+       46.7536
+      ],
+      [
+       -3.0,
+       47.0
+      ],
+      [
+       -2.9503,
+       47.3
+      ],
+      [
+       -2.9,
+       47.6
+      ]
+     ]
+    },
+    "brittany": {
+     "active": true
+    },
+    "route-loire": {
+     "active": true,
+     "line": [
+      [
+       -2.9,
+       47.6
+      ],
+      [
+       -2.431,
+       47.4686
+      ],
+      [
+       -1.9643,
+       47.3352
+      ],
+      [
+       -1.5,
+       47.2
+      ],
+      [
+       -1.0207,
+       47.3204
+      ],
+      [
+       -0.5392,
+       47.4388
+      ],
+      [
+       -0.0556,
+       47.5551
+      ],
+      [
+       0.4301,
+       47.6695
+      ],
+      [
+       0.918,
+       47.7817
+      ],
+      [
+       1.408,
+       47.8919
+      ],
+      [
+       1.9,
+       48.0
+      ],
+      [
+       2.0483,
+       48.2835
+      ],
+      [
+       2.1983,
+       48.5669
+      ],
+      [
+       2.35,
+       48.85
+      ],
+      [
+       2.6739,
+       49.0819
+      ],
+      [
+       3.0007,
+       49.3128
+      ],
+      [
+       3.3307,
+       49.5428
+      ],
+      [
+       3.6638,
+       49.7719
+      ],
+      [
+       4.0,
+       50.0
+      ],
+      [
+       4.1754,
+       50.3005
+      ],
+      [
+       4.3531,
+       50.6008
+      ],
+      [
+       4.5331,
+       50.9008
+      ],
+      [
+       4.7153,
+       51.2006
+      ],
+      [
+       4.9,
+       51.5
+      ],
+      [
+       5.2301,
+       51.7176
+      ],
+      [
+       5.5635,
+       51.9343
+      ],
+      [
+       5.9,
+       52.15
+      ]
+     ]
+    },
+    "veluwe": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "med",
+   "title": "The Mediterranean enclaves",
+   "time": "About 2500 BCE",
+   "narrative": "A southern move reached the Mediterranean. Enclaves appeared in south-western Spain and in southern France around the Gulf of Lion, and Beaker material reached the Po Valley, probably along the western Alpine routes once used to distribute jadeite axes. In Italy the style, from about 2500 to 2200 BCE, was adopted selectively beside the older Remedello and Rinaldone cultures. It is strongest around Lake Garda and in Tuscany. The north-west shows links to the Rhone, the east to Central Europe.",
+   "positions": {
+    "s": {
+     "at": [
+      10.7,
+      45.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "s",
+     "type": "spread",
+     "path": [
+      [
+       -2.522,
+       36.963
+      ],
+      [
+       -0.6,
+       38.4
+      ],
+      [
+       2.2,
+       41.0
+      ],
+      [
+       3.6,
+       43.2
+      ],
+      [
+       4.8,
+       44.0
+      ],
+      [
+       7.0,
+       45.1
+      ],
+      [
+       9.7,
+       45.3
+      ],
+      [
+       10.7,
+       45.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -2500,
+    "end": {
+     "year": -2200
+    }
+   },
+   "camera": {
+    "center": [
+     5.0,
+     42.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-med": {
+     "active": true,
+     "line": [
+      [
+       -2.522,
+       36.963
+      ],
+      [
+       -2.2068,
+       37.2046
+      ],
+      [
+       -1.8896,
+       37.4454
+      ],
+      [
+       -1.5703,
+       37.6854
+      ],
+      [
+       -1.249,
+       37.9245
+      ],
+      [
+       -0.9255,
+       38.1627
+      ],
+      [
+       -0.6,
+       38.4
+      ],
+      [
+       -0.3293,
+       38.663
+      ],
+      [
+       -0.0566,
+       38.9253
+      ],
+      [
+       0.218,
+       39.187
+      ],
+      [
+       0.4948,
+       39.448
+      ],
+      [
+       0.7736,
+       39.7084
+      ],
+      [
+       1.0546,
+       39.9681
+      ],
+      [
+       1.3376,
+       40.2271
+      ],
+      [
+       1.6229,
+       40.4855
+      ],
+      [
+       1.9103,
+       40.7431
+      ],
+      [
+       2.2,
+       41.0
+      ],
+      [
+       2.3941,
+       41.3153
+      ],
+      [
+       2.5902,
+       41.6303
+      ],
+      [
+       2.7881,
+       41.9449
+      ],
+      [
+       2.9881,
+       42.2592
+      ],
+      [
+       3.19,
+       42.5732
+      ],
+      [
+       3.394,
+       42.8868
+      ],
+      [
+       3.6,
+       43.2
+      ],
+      [
+       3.897,
+       43.4012
+      ],
+      [
+       4.196,
+       43.6016
+      ],
+      [
+       4.497,
+       43.8012
+      ],
+      [
+       4.8,
+       44.0
+      ],
+      [
+       5.1609,
+       44.1862
+      ],
+      [
+       5.5241,
+       44.3713
+      ],
+      [
+       5.8896,
+       44.5553
+      ],
+      [
+       6.2574,
+       44.738
+      ],
+      [
+       6.6275,
+       44.9196
+      ],
+      [
+       7.0,
+       45.1
+      ],
+      [
+       7.4486,
+       45.1377
+      ],
+      [
+       7.8979,
+       45.1737
+      ],
+      [
+       8.3476,
+       45.208
+      ],
+      [
+       8.7979,
+       45.2404
+      ],
+      [
+       9.2487,
+       45.2711
+      ],
+      [
+       9.7,
+       45.3
+      ],
+      [
+       10.0322,
+       45.401
+      ],
+      [
+       10.3655,
+       45.501
+      ],
+      [
+       10.7,
+       45.6
+      ]
+     ]
+    },
+    "garda": {
+     "active": true
+    },
+    "po": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       12.0814,
+       44.7007
+      ],
+      [
+       10.5011,
+       44.2403
+      ],
+      [
+       10.2984,
+       44.2703
+      ],
+      [
+       8.2219,
+       44.8987
+      ],
+      [
+       8.0032,
+       45.1182
+      ],
+      [
+       8.0604,
+       45.3837
+      ],
+      [
+       8.3645,
+       45.5469
+      ],
+      [
+       10.5772,
+       45.9494
+      ],
+      [
+       10.9362,
+       45.9198
+      ],
+      [
+       12.1854,
+       45.2354
+      ],
+      [
+       12.3082,
+       44.9851
+      ],
+      [
+       12.2172,
+       44.7949
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "rhine",
+   "title": "Where Beaker met Corded Ware",
+   "time": "About 2500 BCE",
+   "narrative": "The Rhine formed the western edge of the great Corded Ware zone, and the two traditions met there. Beaker settlements are hard to find and the pots mostly survive in graves. Single burials with weapons, often under barrows, differ from the collective, weaponless burials of earlier western Europe. A 2014 review found that single and communal burial both occur across the Beaker zone, which undercuts the older idea that single burial was borrowed from Corded Ware and carried west.",
+   "date": {
+    "year": -2500
+   },
+   "camera": {
+    "center": [
+     6.0,
+     51.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    },
+    {
+     "name": "Corded Ware",
+     "wikidata": "Q933996",
+     "role": "eastern neighbour",
+     "show": true
+    }
+   ],
+   "features": {
+    "rhine": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       7.5718,
+       53.1061
+      ],
+      [
+       8.0372,
+       49.9006
+      ],
+      [
+       7.8709,
+       49.7312
+      ],
+      [
+       7.4869,
+       49.6404
+      ],
+      [
+       3.908,
+       49.6452
+      ],
+      [
+       3.6264,
+       49.7327
+      ],
+      [
+       3.4611,
+       49.9044
+      ],
+      [
+       3.5056,
+       50.1695
+      ],
+      [
+       5.3891,
+       52.3276
+      ],
+      [
+       6.5307,
+       53.2236
+      ],
+      [
+       6.8183,
+       53.3428
+      ],
+      [
+       7.2783,
+       53.3187
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "danube",
+   "title": "Up the rivers to Hungary",
+   "time": "About 2500 BCE",
+   "narrative": "Radiocarbon work puts the start of Beaker in Central Europe at about 2500 BCE, and the culture reached Csepel Island in Hungary by about that time. The great river systems shaped the spread. In the Carpathian Basin the Beaker people met the Vucedol and Makó-Kosihy-Caka communities, and took up local forms such as the polypod cup. Southern Germany and Bohemia show Beaker house pottery with no local ancestor, which is why some see an intrusion there.",
+   "positions": {
+    "e": {
+     "at": [
+      19.07,
+      47.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "e",
+     "type": "spread",
+     "path": [
+      [
+       5.9,
+       52.15
+      ],
+      [
+       8.5,
+       50.1
+      ],
+      [
+       11.5,
+       48.5
+      ],
+      [
+       14.4,
+       50.0
+      ],
+      [
+       17.0,
+       49.2
+      ],
+      [
+       19.07,
+       47.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -2500,
+    "end": {
+     "year": -2300
+    }
+   },
+   "camera": {
+    "center": [
+     13.0,
+     49.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    },
+    {
+     "name": "Corded Ware",
+     "wikidata": "Q933996",
+     "role": "neighbour",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-east": {
+     "active": true,
+     "line": [
+      [
+       5.9,
+       52.15
+      ],
+      [
+       6.2378,
+       51.897
+      ],
+      [
+       6.5719,
+       51.643
+      ],
+      [
+       6.9022,
+       51.388
+      ],
+      [
+       7.2289,
+       51.1322
+      ],
+      [
+       7.5519,
+       50.8755
+      ],
+      [
+       7.8714,
+       50.6178
+      ],
+      [
+       8.1874,
+       50.3593
+      ],
+      [
+       8.5,
+       50.1
+      ],
+      [
+       8.8858,
+       49.9043
+      ],
+      [
+       9.2684,
+       49.7074
+      ],
+      [
+       9.6479,
+       49.5091
+      ],
+      [
+       10.0244,
+       49.3097
+      ],
+      [
+       10.3978,
+       49.1091
+      ],
+      [
+       10.7682,
+       48.9072
+      ],
+      [
+       11.1356,
+       48.7042
+      ],
+      [
+       11.5,
+       48.5
+      ],
+      [
+       11.9036,
+       48.7187
+      ],
+      [
+       12.3107,
+       48.9359
+      ],
+      [
+       12.7213,
+       49.1517
+      ],
+      [
+       13.1355,
+       49.3661
+      ],
+      [
+       13.5534,
+       49.5789
+      ],
+      [
+       13.9748,
+       49.7902
+      ],
+      [
+       14.4,
+       50.0
+      ],
+      [
+       14.8393,
+       49.8707
+      ],
+      [
+       15.2761,
+       49.7398
+      ],
+      [
+       15.7107,
+       49.6073
+      ],
+      [
+       16.1428,
+       49.4731
+      ],
+      [
+       16.5726,
+       49.3373
+      ],
+      [
+       17.0,
+       49.2
+      ],
+      [
+       17.3048,
+       48.9452
+      ],
+      [
+       17.6064,
+       48.6895
+      ],
+      [
+       17.9051,
+       48.4331
+      ],
+      [
+       18.2007,
+       48.176
+      ],
+      [
+       18.4934,
+       47.918
+      ],
+      [
+       18.7831,
+       47.6594
+      ],
+      [
+       19.07,
+       47.4
+      ]
+     ]
+    },
+    "csepel": {
+     "active": true
+    },
+    "central": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       19.6056,
+       47.667
+      ],
+      [
+       19.733,
+       47.4294
+      ],
+      [
+       19.701,
+       47.2611
+      ],
+      [
+       19.4908,
+       47.0529
+      ],
+      [
+       19.1499,
+       46.9538
+      ],
+      [
+       11.3879,
+       47.0569
+      ],
+      [
+       11.0391,
+       47.1765
+      ],
+      [
+       10.8488,
+       47.4088
+      ],
+      [
+       10.8214,
+       48.4979
+      ],
+      [
+       10.8839,
+       48.6902
+      ],
+      [
+       11.0656,
+       48.8462
+      ],
+      [
+       13.9729,
+       50.3569
+      ],
+      [
+       14.2458,
+       50.4387
+      ],
+      [
+       14.5476,
+       50.4396
+      ],
+      [
+       17.4371,
+       49.5481
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "britain",
+   "title": "Across the Channel",
+   "time": "About 2500 BCE",
+   "narrative": "Beakers reached Britain in about 2500 BCE. The earliest British types resemble those of the Rhine, and later ones those of Ireland. Genetic work reports arrivals of Corded Ware related people that ended in a near total turnover of the British population, though the pots themselves mostly come from graves. In Ireland the beakers also arrive in about 2500 BCE, and there they appear more in houses than in graves. The routes drawn are inferred from pottery styles.",
+   "positions": {
+    "b": {
+     "at": [
+      -6.476,
+      53.695
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b",
+     "type": "sail",
+     "path": [
+      [
+       5.9,
+       52.15
+      ],
+      [
+       3.3,
+       51.6
+      ],
+      [
+       0.6,
+       51.3
+      ],
+      [
+       -1.0,
+       51.1
+      ],
+      [
+       -1.826,
+       51.179
+      ],
+      [
+       -3.0,
+       51.5
+      ],
+      [
+       -5.0,
+       52.6
+      ],
+      [
+       -6.2,
+       53.3
+      ],
+      [
+       -6.476,
+       53.695
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -2500,
+    "end": {
+     "year": -2400
+    }
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     52.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-chan": {
+     "active": true,
+     "line": [
+      [
+       5.9,
+       52.15
+      ],
+      [
+       5.3749,
+       52.0446
+      ],
+      [
+       4.8524,
+       51.9369
+      ],
+      [
+       4.3324,
+       51.8269
+      ],
+      [
+       3.8149,
+       51.7146
+      ],
+      [
+       3.3,
+       51.6
+      ],
+      [
+       2.7572,
+       51.545
+      ],
+      [
+       2.2158,
+       51.4874
+      ],
+      [
+       1.6757,
+       51.4274
+      ],
+      [
+       1.1371,
+       51.3649
+      ],
+      [
+       0.6,
+       51.3
+      ],
+      [
+       0.0651,
+       51.2358
+      ],
+      [
+       -0.4682,
+       51.1691
+      ],
+      [
+       -1.0,
+       51.1
+      ],
+      [
+       -1.4126,
+       51.1402
+      ],
+      [
+       -1.826,
+       51.179
+      ]
+     ]
+    },
+    "route-irl": {
+     "active": true,
+     "line": [
+      [
+       -1.826,
+       51.179
+      ],
+      [
+       -2.2155,
+       51.2873
+      ],
+      [
+       -2.6068,
+       51.3943
+      ],
+      [
+       -3.0,
+       51.5
+      ],
+      [
+       -3.3922,
+       51.7227
+      ],
+      [
+       -3.7882,
+       51.9441
+      ],
+      [
+       -4.1882,
+       52.1641
+      ],
+      [
+       -4.5921,
+       52.3827
+      ],
+      [
+       -5.0,
+       52.6
+      ],
+      [
+       -5.3957,
+       52.8347
+      ],
+      [
+       -5.7957,
+       53.068
+      ],
+      [
+       -6.2,
+       53.3
+      ],
+      [
+       -6.3374,
+       53.4976
+      ],
+      [
+       -6.476,
+       53.695
+      ]
+     ]
+    },
+    "stonehenge": {
+     "active": true
+    },
+    "newgrange": {
+     "active": true
+    },
+    "britain": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       -2.2724,
+       50.3742
+      ],
+      [
+       -2.6684,
+       50.3632
+      ],
+      [
+       -2.9108,
+       50.4336
+      ],
+      [
+       -3.0959,
+       50.5559
+      ],
+      [
+       -3.2114,
+       50.7978
+      ],
+      [
+       -3.2267,
+       52.5826
+      ],
+      [
+       -2.9341,
+       52.8646
+      ],
+      [
+       -2.5397,
+       52.949
+      ],
+      [
+       -2.1323,
+       52.8905
+      ],
+      [
+       0.8843,
+       51.781
+      ],
+      [
+       1.155,
+       51.5895
+      ],
+      [
+       1.22,
+       51.4233
+      ],
+      [
+       1.1234,
+       51.176
+      ],
+      [
+       0.8295,
+       51.0006
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "eastward",
+   "title": "Eastward into the Corded Ware horizon",
+   "time": "From about 2400 BCE",
+   "narrative": "From about 2400 BCE the Beaker network spread east into the Corded Ware horizon. According to the article it replaced Corded Ware as far as the Vistula in Poland. Heyd concluded in 1998 that Beaker was intrusive in southern Germany and lived alongside local Corded Ware for a time. Meanwhile the Single Grave tradition of the north shared this period. The Vistula leg is a conjectural extension of the Danube line.",
+   "positions": {
+    "e": {
+     "at": [
+      20.0,
+      50.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "e",
+     "type": "spread",
+     "path": [
+      [
+       19.07,
+       47.4
+      ],
+      [
+       18.5,
+       49.8
+      ],
+      [
+       20.0,
+       50.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -2400
+   },
+   "camera": {
+    "center": [
+     16.0,
+     50.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    },
+    {
+     "name": "Corded Ware",
+     "wikidata": "Q933996",
+     "role": "displaced",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-vis": {
+     "active": true,
+     "line": [
+      [
+       17.0,
+       49.2
+      ],
+      [
+       17.3716,
+       49.3518
+      ],
+      [
+       17.7454,
+       49.5024
+      ],
+      [
+       18.1215,
+       49.6518
+      ],
+      [
+       18.5,
+       49.8
+      ],
+      [
+       18.9986,
+       49.8688
+      ],
+      [
+       19.4986,
+       49.9355
+      ],
+      [
+       20.0,
+       50.0
+      ]
+     ]
+    },
+    "vistula": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       17.2181,
+       48.8699
+      ],
+      [
+       16.7994,
+       48.8652
+      ],
+      [
+       16.5493,
+       48.9943
+      ],
+      [
+       14.5412,
+       50.7864
+      ],
+      [
+       14.4331,
+       51.0476
+      ],
+      [
+       14.5656,
+       51.2346
+      ],
+      [
+       14.8405,
+       51.3455
+      ],
+      [
+       18.073,
+       51.8569
+      ],
+      [
+       18.4389,
+       51.7348
+      ],
+      [
+       20.4346,
+       50.2274
+      ],
+      [
+       20.5342,
+       50.1084
+      ],
+      [
+       20.5403,
+       49.9074
+      ],
+      [
+       20.4488,
+       49.786
+      ],
+      [
+       20.2011,
+       49.6645
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ross",
+   "title": "Copper in Ireland",
+   "time": "2400 to 2200 BCE",
+   "narrative": "The earliest copper production in Ireland, found at Ross Island in the south-west and dated to 2400 to 2200 BCE, goes with early Beaker pottery. Local sulpharsenide ores were smelted to make the first copper axes of Britain and Ireland. The same techniques were in use around the Tagus and in western and southern France, so the technology can be set against the same western network. The path shown from the Irish Sea coast to Ross Island is a simple reconstruction.",
+   "positions": {
+    "b": {
+     "at": [
+      -9.537,
+      52.038
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b",
+     "type": "spread",
+     "path": [
+      [
+       -6.476,
+       53.695
+      ],
+      [
+       -8.0,
+       52.6
+      ],
+      [
+       -9.537,
+       52.038
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -2400,
+    "end": {
+     "year": -2200
+    }
+   },
+   "camera": {
+    "center": [
+     -7.0,
+     52.8
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-cork": {
+     "active": true,
+     "line": [
+      [
+       -6.2,
+       53.3
+      ],
+      [
+       -6.6555,
+       53.1276
+      ],
+      [
+       -7.1073,
+       52.9534
+      ],
+      [
+       -7.5555,
+       52.7775
+      ],
+      [
+       -8.0,
+       52.6
+      ],
+      [
+       -8.3879,
+       52.4614
+      ],
+      [
+       -8.7734,
+       52.3215
+      ],
+      [
+       -9.1564,
+       52.1804
+      ],
+      [
+       -9.537,
+       52.038
+      ]
+     ]
+    },
+    "ross": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "amesbury",
+   "title": "Beaker burials near Stonehenge",
+   "time": "About 2400 to 2300 BCE",
+   "narrative": "In Wessex, rich Beaker burials gather around Stonehenge, whose Neolithic form was elaborated at this time. The Amesbury Archer is one example, and the later Bush Barrow another. Similar circular enclosures were built in central Germany, and Pommelte, made by Beaker people about 2300 BCE, resembles Stonehenge closely. Both show a shared ritual world across the network, though the sources do not say how the two were linked.",
+   "date": {
+    "year": -2380,
+    "end": {
+     "year": -2300
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     52.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    }
+   ],
+   "features": {
+    "pommelte": {
+     "active": true
+    },
+    "stonehenge": {
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "unetice",
+   "title": "Central Europe's Beaker ends",
+   "time": "About 2300 BCE",
+   "narrative": "In Central Europe the distinct Beaker culture was over by about 2300 BCE, when the Unetice culture took its place. The Beaker elements had merged with local Late Neolithic tradition, and the eastern group's links with early Unetice intensified, bringing new social change and metallurgy. The sources note that the culture had a short life where it was absorbed: in the Netherlands and Denmark typical Beaker features were gone within 200 to 300 years.",
+   "date": {
+    "year": -2300
+   },
+   "camera": {
+    "center": [
+     13.0,
+     50.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Unetice culture",
+     "wikidata": "Q773818",
+     "role": "successor",
+     "show": true
+    },
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "fading here",
+     "show": true
+    }
+   ],
+   "features": {
+    "central": {
+     "state": "recovered"
+    },
+    "unetice-area": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       16.5386,
+       51.1218
+      ],
+      [
+       17.5493,
+       49.1775
+      ],
+      [
+       17.4362,
+       48.9813
+      ],
+      [
+       17.1764,
+       48.8594
+      ],
+      [
+       16.8578,
+       48.8526
+      ],
+      [
+       14.071,
+       49.7095
+      ],
+      [
+       12.5073,
+       51.3132
+      ],
+      [
+       12.4226,
+       51.515
+      ],
+      [
+       12.5322,
+       51.7121
+      ],
+      [
+       12.8011,
+       51.8379
+      ],
+      [
+       13.1383,
+       51.8493
+      ],
+      [
+       16.3513,
+       51.2843
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "jutland",
+   "title": "Flint daggers in Jutland",
+   "time": "About 2300 to 2000 BCE",
+   "narrative": "Beaker reached Denmark by way of the lower Rhine. Western Jutland linked the Veluwe group with northern Jutland, where Beaker people made lanceolate flint daggers from the area's high quality flint, a new form modelled on daggers circulating across Beaker Europe. Early copper and gold work in Denmark, flat axes and gold sheet ornaments, shows western Beaker influence. These Danish Beakers are contemporary with the earliest Early Bronze Age of the eastern group.",
+   "positions": {
+    "n": {
+     "at": [
+      9.8,
+      57.0
+     ]
+    },
+    "e": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "n",
+     "type": "spread",
+     "path": [
+      [
+       5.9,
+       52.15
+      ],
+      [
+       7.5,
+       53.5
+      ],
+      [
+       8.4,
+       56.0
+      ],
+      [
+       9.8,
+       57.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -2300,
+    "end": {
+     "year": -2000
+    }
+   },
+   "camera": {
+    "center": [
+     9.0,
+     55.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-north": {
+     "active": true,
+     "line": [
+      [
+       5.9,
+       52.15
+      ],
+      [
+       6.2121,
+       52.4217
+      ],
+      [
+       6.5281,
+       52.6926
+      ],
+      [
+       6.848,
+       52.9626
+      ],
+      [
+       7.172,
+       53.2317
+      ],
+      [
+       7.5,
+       53.5
+      ],
+      [
+       7.6066,
+       53.8129
+      ],
+      [
+       7.7148,
+       54.1256
+      ],
+      [
+       7.8246,
+       54.4383
+      ],
+      [
+       7.9361,
+       54.7508
+      ],
+      [
+       8.0494,
+       55.0633
+      ],
+      [
+       8.1644,
+       55.3756
+      ],
+      [
+       8.2813,
+       55.6879
+      ],
+      [
+       8.4,
+       56.0
+      ],
+      [
+       8.7431,
+       56.2515
+      ],
+      [
+       9.0908,
+       56.502
+      ],
+      [
+       9.443,
+       56.7515
+      ],
+      [
+       9.8,
+       57.0
+      ]
+     ]
+    },
+    "njut": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       8.5823,
+       55.6552
+      ],
+      [
+       8.2183,
+       55.6551
+      ],
+      [
+       7.9122,
+       55.7665
+      ],
+      [
+       7.7624,
+       55.9538
+      ],
+      [
+       7.8197,
+       56.1566
+      ],
+      [
+       9.3652,
+       57.2715
+      ],
+      [
+       9.7065,
+       57.3561
+      ],
+      [
+       10.0783,
+       57.3265
+      ],
+      [
+       10.3596,
+       57.1924
+      ],
+      [
+       10.9064,
+       56.4288
+      ],
+      [
+       10.9356,
+       56.2308
+      ],
+      [
+       10.8458,
+       56.107
+      ],
+      [
+       10.4667,
+       55.9525
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "tin",
+   "title": "Tin and bronze",
+   "time": "2200 to 2100 BCE",
+   "narrative": "Britain's one distinctive export of the time was probably tin, taken from streams in Cornwall and Devon as raw cassiterite pebbles. Tin turned copper into bronze from about 2200 BCE, and Britain was the first region of Europe to move all its metalwork to full tin-bronze, between 2200 and 2100 BCE. The metal travelled across Britain, into Ireland and over to the continent. Central Europe and Scandinavia adopted full tin-bronze about 2000 to 1800 BCE.",
+   "positions": {
+    "b": {
+     "at": [
+      -4.8,
+      50.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b",
+     "type": "trade",
+     "path": [
+      [
+       -9.537,
+       52.038
+      ],
+      [
+       -6.476,
+       53.695
+      ],
+      [
+       -1.826,
+       51.179
+      ],
+      [
+       -4.8,
+       50.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -2200,
+    "end": {
+     "year": -2100
+    }
+   },
+   "camera": {
+    "center": [
+     -2.5,
+     51.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-cornwall": {
+     "active": true,
+     "line": [
+      [
+       -1.826,
+       51.179
+      ],
+      [
+       -2.2183,
+       51.1206
+      ],
+      [
+       -2.6097,
+       51.061
+      ],
+      [
+       -3.0,
+       51.0
+      ],
+      [
+       -3.4543,
+       50.8526
+      ],
+      [
+       -3.9058,
+       50.7035
+      ],
+      [
+       -4.3543,
+       50.5526
+      ],
+      [
+       -4.8,
+       50.4
+      ]
+     ]
+    },
+    "cornwall": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sardinia",
+   "title": "Islands and the late phase",
+   "time": "2100 to 1800 BCE",
+   "narrative": "In Sardinia Beaker influence was stronger and longer-lasting than on the Italian mainland, and fed into the Bonnanaro culture. The island's Beaker phase is dated 2100 to 1800 BCE, with typical banded pots, V-pierced buttons and brassards, and gold items for the first time, such as the torc of Bingia 'e Monti. On Mallorca pottery spans about 2475 to 1300 BCE. Near Tiel in the Netherlands a large ring enclosure of about 2000 BCE shows the tradition still at work.",
+   "positions": {
+    "s": {
+     "at": [
+      9.0,
+      40.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "s",
+     "type": "sail",
+     "path": [
+      [
+       10.7,
+       45.6
+      ],
+      [
+       5.5,
+       41.0
+      ],
+      [
+       9.0,
+       40.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -2100,
+    "end": {
+     "year": -1800
+    }
+   },
+   "camera": {
+    "center": [
+     6.0,
+     43.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-isles": {
+     "active": true,
+     "line": [
+      [
+       3.6,
+       43.2
+      ],
+      [
+       3.8448,
+       42.9267
+      ],
+      [
+       4.0875,
+       42.653
+      ],
+      [
+       4.328,
+       42.3787
+      ],
+      [
+       4.5665,
+       42.1039
+      ],
+      [
+       4.8029,
+       41.8286
+      ],
+      [
+       5.0372,
+       41.5529
+      ],
+      [
+       5.2696,
+       41.2767
+      ],
+      [
+       5.5,
+       41.0
+      ],
+      [
+       5.9432,
+       40.8808
+      ],
+      [
+       6.3848,
+       40.76
+      ],
+      [
+       6.8247,
+       40.6374
+      ],
+      [
+       7.263,
+       40.5132
+      ],
+      [
+       7.6998,
+       40.3873
+      ],
+      [
+       8.1348,
+       40.2598
+      ],
+      [
+       8.5682,
+       40.1307
+      ],
+      [
+       9.0,
+       40.0
+      ]
+     ]
+    },
+    "sardinia": {
+     "active": true
+    },
+    "mallorca": {
+     "active": true
+    },
+    "tiel": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "The end of the Beaker world",
+   "time": "To 1800 BCE",
+   "narrative": "The Beaker phenomenon faded unevenly. It disappeared as early as 2300 BCE in some areas and lasted to about 1650 in others. In Britain it declined about 2200 to 2100 as food vessels and cinerary urns replaced beakers, and it was out of use by about 1700 BCE. Ireland shows a similar end about 1700. As the Beaker packages disappeared, the Nordic Bronze Age and the Unetice world took over the networks.",
+   "positions": {
+    "w": {
+     "state": "hidden"
+    },
+    "n": {
+     "state": "hidden"
+    },
+    "s": {
+     "state": "hidden"
+    },
+    "b": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": -1800
+   },
+   "camera": {
+    "center": [
+     3.0,
+     50.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "ended",
+     "show": true
+    }
+   ],
+   "features": {
+    "britain": {
+     "state": "recovered"
+    },
+    "rhine": {
+     "state": "recovered"
+    },
+    "origin": {
+     "state": "recovered"
+    }
+   }
+  }
+ ]
+}

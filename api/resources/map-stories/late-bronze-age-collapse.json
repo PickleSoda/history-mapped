@@ -1,0 +1,1889 @@
+{
+ "schema": 3,
+ "slug": "late-bronze-age-collapse",
+ "kind": "event",
+ "entity": {
+  "name": "Late Bronze Age collapse",
+  "wikidata": "Q1059758"
+ },
+ "title": "Late Bronze Age collapse, 1200–1150 BC",
+ "date_label": "1200–1150 BC",
+ "year": -1200,
+ "period": {
+  "start": {
+   "year": -1200
+  },
+  "end": {
+   "year": -1150
+  }
+ },
+ "camera": {
+  "center": [
+   30.0,
+   36.0
+  ],
+  "zoom": 3.4
+ },
+ "intro": "Between about 1200 and 1150 BC the palace world of the eastern Mediterranean broke apart. Anatolia's Hittite capital burned, the Mycenaean palaces of Greece were destroyed, Ugarit and other Syrian cities were sacked, and Egypt survived only after costly wars against seaborne invaders and withdrew from Canaan. Assyria endured and the Phoenician cities gained freedom. This story replays the sequence region by region, from drought and burning to the new map of the Iron Age. The causes are still argued: climate, earthquakes, famine, migration and war all have advocates, and the map shows effects, not a single cause.",
+ "outcome": "By 1150 BC the Hittite kingdom and Mycenaean palace system were gone and Egypt had receded, while Assyria, Phoenicia and the coastal Philistines took new roles.",
+ "uncertainty": "The Sea Peoples' route and moves are reconstructions from Egyptian and Ugaritic texts, as are the shaded damage zones and the Egyptian army's moves. Hattusa may have been abandoned before burning; dates of destruction at Ugarit and Emar span a decade or more; the causes of the fires at Mycenae and Tiryns are disputed; Cyprus shows little destruction. The Elamite sack of Babylon is dated from reign years, not a fixed year.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Sea Peoples' route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Destruction or stress zone",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Surviving heartland",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Late Bronze Age collapse — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "sp",
+   "name": "Sea Peoples",
+   "color": "#b45309",
+   "polity": {
+    "name": "Sea Peoples",
+    "wikidata": "Q193850"
+   }
+  },
+  {
+   "id": "hi",
+   "name": "Hittites",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Hittites",
+    "wikidata": "Q5406"
+   }
+  },
+  {
+   "id": "my",
+   "name": "Mycenaean Greece",
+   "color": "#0d9488",
+   "polity": {
+    "name": "Mycenaean Greece",
+    "wikidata": "Q181264"
+   }
+  },
+  {
+   "id": "eg",
+   "name": "Egypt",
+   "color": "#ca8a04",
+   "polity": {
+    "name": "Egyptian Empire",
+    "wikidata": "Q180568"
+   }
+  },
+  {
+   "id": "as",
+   "name": "Assyria",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Middle Assyrian Empire",
+    "wikidata": "Q12642600"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "seap",
+   "side": "sp",
+   "kind": "fleet",
+   "label": "Sea Peoples (conjectural)"
+  },
+  {
+   "id": "egypt",
+   "side": "eg",
+   "kind": "army",
+   "label": "Egyptian army"
+  }
+ ],
+ "features": [
+  {
+   "id": "hattusa",
+   "kind": "city",
+   "label": "Hattusa",
+   "at": [
+    34.615,
+    40.02
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hattusa",
+    "wikidata": "Q181007"
+   }
+  },
+  {
+   "id": "karaoglan",
+   "kind": "site",
+   "label": "Karaoglan",
+   "at": [
+    32.83,
+    39.74
+   ],
+   "active": false,
+   "entity": {
+    "name": "Karaoglan"
+   }
+  },
+  {
+   "id": "mycenae",
+   "kind": "city",
+   "label": "Mycenae",
+   "at": [
+    22.756,
+    37.731
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mycenae",
+    "wikidata": "Q132564"
+   }
+  },
+  {
+   "id": "thebes",
+   "kind": "city",
+   "label": "Thebes",
+   "at": [
+    23.318,
+    38.32
+   ],
+   "active": false,
+   "entity": {
+    "name": "Thebes"
+   }
+  },
+  {
+   "id": "ugarit",
+   "kind": "port",
+   "label": "Ugarit",
+   "at": [
+    35.786,
+    35.602
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ugarit",
+    "wikidata": "Q191369"
+   }
+  },
+  {
+   "id": "emar",
+   "kind": "city",
+   "label": "Emar",
+   "at": [
+    38.11,
+    35.987
+   ],
+   "active": false,
+   "entity": {
+    "name": "Emar"
+   }
+  },
+  {
+   "id": "ashkelon",
+   "kind": "port",
+   "label": "Ashkelon",
+   "at": [
+    34.566,
+    31.666
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ashkelon",
+    "wikidata": "Q60956"
+   }
+  },
+  {
+   "id": "enkomi",
+   "kind": "port",
+   "label": "Enkomi",
+   "at": [
+    33.87,
+    35.166
+   ],
+   "active": false,
+   "entity": {
+    "name": "Enkomi"
+   }
+  },
+  {
+   "id": "maa",
+   "kind": "site",
+   "label": "Maa Palaeokastro",
+   "at": [
+    32.363,
+    34.855
+   ],
+   "active": false,
+   "entity": {
+    "name": "Maa Palaeokastro"
+   }
+  },
+  {
+   "id": "aphek",
+   "kind": "site",
+   "label": "Aphek",
+   "at": [
+    34.883,
+    32.083
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aphek"
+   }
+  },
+  {
+   "id": "jaffa",
+   "kind": "port",
+   "label": "Jaffa",
+   "at": [
+    34.751,
+    32.044
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jaffa"
+   }
+  },
+  {
+   "id": "deiralla",
+   "kind": "site",
+   "label": "Deir Alla",
+   "at": [
+    35.621,
+    32.198
+   ],
+   "active": false,
+   "entity": {
+    "name": "Deir Alla"
+   }
+  },
+  {
+   "id": "babylon",
+   "kind": "city",
+   "label": "Babylon",
+   "at": [
+    44.432,
+    32.545
+   ],
+   "active": false,
+   "entity": {
+    "name": "Babylon"
+   }
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Sea Peoples' route (reconstructed)",
+   "line": [
+    [
+     30.0,
+     36.3
+    ],
+    [
+     30.7529,
+     36.0023
+    ],
+    [
+     31.5,
+     35.7
+    ],
+    [
+     32.2523,
+     35.4523
+    ],
+    [
+     33.0,
+     35.2
+    ],
+    [
+     33.87,
+     35.166
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "stress",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Drought-stressed Anatolia and Levant",
+   "area": [
+    [
+     35.5733,
+     36.9358
+    ],
+    [
+     35.474,
+     36.6177
+    ],
+    [
+     35.2853,
+     36.4576
+    ],
+    [
+     35.0332,
+     36.3711
+    ],
+    [
+     34.7594,
+     36.3724
+    ],
+    [
+     30.7583,
+     36.9959
+    ],
+    [
+     30.3812,
+     37.2777
+    ],
+    [
+     30.3285,
+     37.5874
+    ],
+    [
+     32.3251,
+     40.1158
+    ],
+    [
+     32.6816,
+     40.2675
+    ],
+    [
+     34.7448,
+     40.5504
+    ],
+    [
+     35.0965,
+     40.4149
+    ],
+    [
+     35.2971,
+     40.157
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sp"
+  },
+  {
+   "id": "anatoliazone",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Anatolian destruction zone",
+   "area": [
+    [
+     35.5733,
+     36.9358
+    ],
+    [
+     35.4883,
+     36.6372
+    ],
+    [
+     35.2154,
+     36.4234
+    ],
+    [
+     34.8425,
+     36.3626
+    ],
+    [
+     34.5965,
+     36.4187
+    ],
+    [
+     25.9829,
+     39.4562
+    ],
+    [
+     25.5987,
+     39.736
+    ],
+    [
+     25.5766,
+     40.1426
+    ],
+    [
+     25.8175,
+     40.3906
+    ],
+    [
+     26.1988,
+     40.4962
+    ],
+    [
+     34.9266,
+     40.5043
+    ],
+    [
+     35.1572,
+     40.3658
+    ],
+    [
+     35.3181,
+     40.057
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hi"
+  },
+  {
+   "id": "greecezone",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Aegean palace zone",
+   "area": [
+    [
+     22.0712,
+     36.643
+    ],
+    [
+     21.723,
+     36.5099
+    ],
+    [
+     21.3591,
+     36.6124
+    ],
+    [
+     21.2062,
+     36.8129
+    ],
+    [
+     21.2595,
+     37.1197
+    ],
+    [
+     23.0147,
+     38.6477
+    ],
+    [
+     23.2992,
+     38.7244
+    ],
+    [
+     23.5901,
+     38.6641
+    ],
+    [
+     23.8206,
+     38.4123
+    ],
+    [
+     23.7557,
+     38.1067
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "my"
+  },
+  {
+   "id": "syriazone",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Syrian destruction zone",
+   "area": [
+    [
+     38.0047,
+     36.4285
+    ],
+    [
+     38.3273,
+     36.401
+    ],
+    [
+     38.626,
+     36.1551
+    ],
+    [
+     38.6208,
+     35.8111
+    ],
+    [
+     38.3181,
+     35.5703
+    ],
+    [
+     35.7953,
+     35.1524
+    ],
+    [
+     35.488,
+     35.2236
+    ],
+    [
+     35.2799,
+     35.4219
+    ],
+    [
+     35.2705,
+     35.7659
+    ],
+    [
+     35.5646,
+     36.0142
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sp"
+  },
+  {
+   "id": "philistia",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Philistine coast",
+   "area": [
+    [
+     34.559,
+     32.1206
+    ],
+    [
+     34.6792,
+     32.2133
+    ],
+    [
+     34.8417,
+     32.2066
+    ],
+    [
+     34.9331,
+     32.1365
+    ],
+    [
+     34.9568,
+     32.0003
+    ],
+    [
+     34.6197,
+     31.3932
+    ],
+    [
+     34.5216,
+     31.3308
+    ],
+    [
+     34.3995,
+     31.3254
+    ],
+    [
+     34.2696,
+     31.4069
+    ],
+    [
+     34.2451,
+     31.5429
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sp"
+  },
+  {
+   "id": "dan",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Denyen and Tjeker coast",
+   "area": [
+    [
+     34.9162,
+     32.9693
+    ],
+    [
+     34.9944,
+     33.0491
+    ],
+    [
+     35.0861,
+     33.0642
+    ],
+    [
+     35.1945,
+     33.0153
+    ],
+    [
+     35.2299,
+     32.9164
+    ],
+    [
+     34.9033,
+     32.0049
+    ],
+    [
+     34.852,
+     31.9398
+    ],
+    [
+     34.7356,
+     31.9097
+    ],
+    [
+     34.6282,
+     31.9582
+    ],
+    [
+     34.5926,
+     32.057
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sp"
+  },
+  {
+   "id": "assyriacore",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Assyrian heartland",
+   "area": [
+    [
+     42.384,
+     36.2974
+    ],
+    [
+     42.4733,
+     36.6557
+    ],
+    [
+     42.94,
+     36.9598
+    ],
+    [
+     43.3974,
+     36.9565
+    ],
+    [
+     43.7737,
+     36.7495
+    ],
+    [
+     43.9411,
+     36.4096
+    ],
+    [
+     44.0313,
+     35.508
+    ],
+    [
+     43.9364,
+     35.1509
+    ],
+    [
+     43.7424,
+     34.9635
+    ],
+    [
+     43.1783,
+     34.8291
+    ],
+    [
+     42.6617,
+     35.059
+    ],
+    [
+     42.4917,
+     35.3971
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "as"
+  },
+  {
+   "id": "egyptzone",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Egyptian garrison zone",
+   "area": [
+    [
+     35.5642,
+     32.4635
+    ],
+    [
+     35.7486,
+     32.4453
+    ],
+    [
+     35.918,
+     32.2965
+    ],
+    [
+     35.9323,
+     32.1403
+    ],
+    [
+     35.793,
+     31.9709
+    ],
+    [
+     34.8795,
+     31.8132
+    ],
+    [
+     34.7036,
+     31.8602
+    ],
+    [
+     34.6167,
+     31.9353
+    ],
+    [
+     34.5712,
+     32.1381
+    ],
+    [
+     34.7086,
+     32.3088
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "eg"
+  }
+ ],
+ "steps": [
+  {
+   "id": "world",
+   "title": "A connected world",
+   "time": "About 1200 BC",
+   "narrative": "Around 1200 BC the eastern Mediterranean was bound together by palaces, treaties and shipping. The Hittite kingdom held Anatolia and part of northern Syria. Mycenaean palaces ruled the Aegean and the Peloponnese. Egypt's New Kingdom still claimed Canaan, and Assyria was growing in the upper Tigris. Cyprus exported copper, Ugarit ran a busy port. Within about fifty years most of these arrangements would be gone, and this story follows the sequence of failures and what survived, region by region.",
+   "date": {
+    "year": -1200,
+    "end": {
+     "year": -1200,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     30.0,
+     36.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Hittites",
+     "wikidata": "Q5406",
+     "role": "Anatolian great kingdom",
+     "show": true
+    },
+    {
+     "name": "Mycenaean Greece",
+     "wikidata": "Q181264",
+     "role": "palace states of the Aegean",
+     "show": true
+    },
+    {
+     "name": "Egyptian Empire",
+     "wikidata": "Q180568",
+     "role": "held Canaan",
+     "show": true
+    },
+    {
+     "name": "Middle Assyrian Empire",
+     "wikidata": "Q12642600",
+     "role": "rising power",
+     "show": true
+    }
+   ],
+   "features": {
+    "hattusa": {
+     "active": true
+    },
+    "mycenae": {
+     "active": true
+    },
+    "ugarit": {
+     "active": true
+    },
+    "ashkelon": {
+     "active": true
+    },
+    "enkomi": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "anatolia",
+   "title": "Hattusa burns",
+   "time": "About 1200 BC",
+   "narrative": "The Hittite state was already fraying under famine, plague and civil strife when its capital Hattusa was burned at a date the evidence does not fix; it may have been abandoned first. Karaoglan, near Ankara, burned with its dead left unburied. Many Anatolian sites show destruction layers of this age. Troy was rebuilt at once, while Kaymakci was abandoned. Some sources suggest the Phrygians entered Anatolia in these years, but the route is unsettled.",
+   "date": {
+    "year": -1200,
+    "month": 6,
+    "end": {
+     "year": -1190
+    }
+   },
+   "camera": {
+    "center": [
+     31.0,
+     38.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Hittites",
+     "wikidata": "Q5406",
+     "role": "kingdom dissolving",
+     "show": true
+    },
+    {
+     "name": "Hattusa",
+     "wikidata": "Q181007",
+     "role": "capital"
+    },
+    {
+     "name": "Troy",
+     "wikidata": "Q22647",
+     "role": "rebuilt after damage"
+    }
+   ],
+   "features": {
+    "hattusa": {
+     "active": true,
+     "state": "burning"
+    },
+    "karaoglan": {
+     "active": true,
+     "state": "burning"
+    },
+    "anatoliazone": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       35.3181,
+       40.0569
+      ],
+      [
+       35.5376,
+       36.7252
+      ],
+      [
+       35.3058,
+       36.4696
+      ],
+      [
+       34.804,
+       36.3662
+      ],
+      [
+       27.1054,
+       37.0088
+      ],
+      [
+       26.768,
+       37.1758
+      ],
+      [
+       26.6348,
+       37.3604
+      ],
+      [
+       25.5745,
+       39.7821
+      ],
+      [
+       25.5621,
+       40.1081
+      ],
+      [
+       25.7986,
+       40.3796
+      ],
+      [
+       26.1989,
+       40.4963
+      ],
+      [
+       34.9266,
+       40.5043
+      ],
+      [
+       35.1573,
+       40.3657
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cyprus",
+   "title": "Cyprus and the Lukka coast",
+   "time": "About 1200 BC",
+   "narrative": "Cyprus shows a mixed picture. Hittite forces had briefly invaded the island under Tudhaliya IV, and his son Suppiluliuma II is said to have retaken it around 1200 BC. Only Maa Palaeokastro bears clear signs of attack, by raiders the excavators could not name. Pyla Kokkinokremmos and other sites were left without destruction, and Kition and Paphos prospered after 1200. In the story the Sea Peoples are first shown off the Lukka coast, a reconstruction from Egyptian and Ugaritic texts.",
+   "positions": {
+    "seap": {
+     "at": [
+      33.87,
+      35.166
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "seap",
+     "type": "sail",
+     "path": [
+      [
+       30.0,
+       36.3
+      ],
+      [
+       31.5,
+       35.7
+      ],
+      [
+       33.0,
+       35.2
+      ],
+      [
+       33.87,
+       35.166
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1200,
+    "month": 9,
+    "end": {
+     "year": -1185
+    }
+   },
+   "entities": [
+    {
+     "name": "Cyprus",
+     "wikidata": "Q229",
+     "role": "copper island"
+    },
+    {
+     "name": "Sea Peoples",
+     "wikidata": "Q193850",
+     "role": "seaborne raiders and migrants"
+    }
+   ],
+   "features": {
+    "maa": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "route": {
+     "active": true,
+     "line": [
+      [
+       30.0,
+       36.3
+      ],
+      [
+       30.7529,
+       36.0023
+      ],
+      [
+       31.5,
+       35.7
+      ],
+      [
+       32.2523,
+       35.4523
+      ],
+      [
+       33.0,
+       35.2
+      ],
+      [
+       33.87,
+       35.166
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "drought",
+   "title": "Dry years",
+   "time": "About 1198 BC",
+   "narrative": "Several kinds of evidence point to a run of dry years around the end of the thirteenth century. Juniper tree rings in Anatolia show a severe dry spell from about 1198 to 1196 BC, and the Dead Sea's groundwater level fell by more than fifty metres by the close of the millennium. Drought, famine and plague are among the causes scholars weigh, alongside earthquakes, invasion and changes in warfare. None of them is proven to have acted alone, and the shaded zone only marks where such stress is argued to have fallen.",
+   "date": {
+    "year": -1198,
+    "end": {
+     "year": -1196
+    }
+   },
+   "camera": {
+    "center": [
+     30.0,
+     37.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Hittites",
+     "wikidata": "Q5406",
+     "role": "strained by famine"
+    }
+   ],
+   "features": {
+    "stress": {
+     "active": true,
+     "state": "disrupted"
+    }
+   }
+  },
+  {
+   "id": "greece",
+   "title": "The palaces fall",
+   "time": "About 1190 BC",
+   "narrative": "In Greece no Mycenaean palace survived. Thebes was sacked and burned. Mycenae burned in 1190 BC after an earlier earthquake, and Tiryns suffered a quake near 1200; fire is certain there, its cause is not, since archaeologists find little proof of attack. Athens shrank and up to ninety percent of small Peloponnesian sites were abandoned. Earthquakes, drought and conflict all have advocates, and the Greek Dark Ages began.",
+   "date": {
+    "year": -1190,
+    "end": {
+     "year": -1150
+    }
+   },
+   "entities": [
+    {
+     "name": "Mycenaean Greece",
+     "wikidata": "Q181264",
+     "role": "palace system ends",
+     "show": true
+    },
+    {
+     "name": "Mycenae",
+     "wikidata": "Q132564",
+     "role": "burned"
+    },
+    {
+     "name": "Tiryns",
+     "wikidata": "Q217379",
+     "role": "damaged"
+    },
+    {
+     "name": "Pylos",
+     "wikidata": "Q7263152",
+     "role": "palace centre"
+    }
+   ],
+   "features": {
+    "stress": {
+     "active": false
+    },
+    "mycenae": {
+     "active": true,
+     "state": "burning"
+    },
+    "thebes": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "greecezone": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       21.9769,
+       36.5777
+      ],
+      [
+       21.7023,
+       36.5094
+      ],
+      [
+       21.3489,
+       36.6199
+      ],
+      [
+       21.2041,
+       36.8196
+      ],
+      [
+       21.2604,
+       37.1208
+      ],
+      [
+       23.0177,
+       38.6494
+      ],
+      [
+       23.3142,
+       38.7247
+      ],
+      [
+       23.6121,
+       38.6528
+      ],
+      [
+       24.215,
+       38.1206
+      ],
+      [
+       24.2356,
+       37.8871
+      ],
+      [
+       24.1545,
+       37.7435
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ugarit",
+   "title": "Ugarit's last letters",
+   "time": "About 1190 BC",
+   "narrative": "At Ugarit the last king Ammurapi wrote that enemy ships had come, cities were burned, his army was in Hatti and his fleet in Lukka. Cyprus's governor replied with warnings. Ugarit was sacked, with arrowheads strewn in the streets, and it had fallen by about 1178 BC, the eighth year of Ramesses III. Emar on the Euphrates was emptied and its monuments destroyed between 1187 and 1175. Who attacked Ugarit is unknown; the map shows the fleet there by reconstruction.",
+   "positions": {
+    "seap": {
+     "at": [
+      35.786,
+      35.602
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "seap",
+     "type": "sail",
+     "path": [
+      [
+       33.87,
+       35.166
+      ],
+      [
+       34.8,
+       35.3
+      ],
+      [
+       35.786,
+       35.602
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1190,
+    "end": {
+     "year": -1178
+    }
+   },
+   "entities": [
+    {
+     "name": "Ugarit",
+     "wikidata": "Q191369",
+     "role": "sacked port"
+    },
+    {
+     "name": "Sea Peoples",
+     "wikidata": "Q193850",
+     "role": "alleged attackers"
+    }
+   ],
+   "features": {
+    "ugarit": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "emar": {
+     "active": true,
+     "state": "abandoned"
+    },
+    "route": {
+     "line": [
+      [
+       30.0,
+       36.3
+      ],
+      [
+       30.7529,
+       36.0023
+      ],
+      [
+       31.5,
+       35.7
+      ],
+      [
+       32.2523,
+       35.4523
+      ],
+      [
+       33.0,
+       35.2
+      ],
+      [
+       33.87,
+       35.166
+      ],
+      [
+       34.8,
+       35.3
+      ],
+      [
+       35.786,
+       35.602
+      ]
+     ]
+    },
+    "syriazone": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       35.9024,
+       35.1625
+      ],
+      [
+       35.5933,
+       35.1807
+      ],
+      [
+       35.4152,
+       35.2689
+      ],
+      [
+       35.2896,
+       35.4048
+      ],
+      [
+       35.2366,
+       35.6544
+      ],
+      [
+       35.3582,
+       35.8877
+      ],
+      [
+       36.0537,
+       36.5528
+      ],
+      [
+       37.8746,
+       37.2655
+      ],
+      [
+       38.1959,
+       37.2558
+      ],
+      [
+       38.4577,
+       37.1077
+      ],
+      [
+       38.5747,
+       36.8695
+      ],
+      [
+       38.6637,
+       36.0261
+      ],
+      [
+       38.6347,
+       35.84
+      ],
+      [
+       38.5148,
+       35.6796
+      ],
+      [
+       38.2141,
+       35.5454
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "babylon",
+   "title": "Assyria holds, Babylon falls back",
+   "time": "About 1185 BC",
+   "narrative": "Assyria came through intact. Its provinces in Anatolia and the Levant were pressed by Mushki and Arameans, and Tiglath-Pileser I repelled these attacks. Babylonia fared worse: Elamites under Shutruk-Nahhunte sacked Babylon, and Arameans and Suteans spread into it. Assyria withdrew toward its heartland only after 1056, and later rose again. The Elamite attack is placed from the reign dates given as 1185 to 1155.",
+   "date": {
+    "year": -1185,
+    "end": {
+     "year": -1155
+    }
+   },
+   "camera": {
+    "center": [
+     40.0,
+     34.5
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Middle Assyrian Empire",
+     "wikidata": "Q12642600",
+     "role": "survived",
+     "show": true
+    },
+    {
+     "name": "Tiglath-Pileser I",
+     "wikidata": "Q296295",
+     "role": "king, later"
+    },
+    {
+     "name": "Babylonia",
+     "wikidata": "Q47690",
+     "role": "sacked"
+    }
+   ],
+   "features": {
+    "babylon": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "assyriacore": {
+     "active": true,
+     "state": "held",
+     "area": [
+      [
+       43.9102,
+       36.5407
+      ],
+      [
+       43.9999,
+       35.2728
+      ],
+      [
+       43.764,
+       34.9781
+      ],
+      [
+       43.3731,
+       34.8322
+      ],
+      [
+       42.9477,
+       34.8799
+      ],
+      [
+       40.4499,
+       36.2522
+      ],
+      [
+       40.232,
+       36.5714
+      ],
+      [
+       40.2702,
+       36.9344
+      ],
+      [
+       40.5546,
+       37.2192
+      ],
+      [
+       40.9909,
+       37.3294
+      ],
+      [
+       43.4825,
+       36.9306
+      ],
+      [
+       43.7494,
+       36.7728
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "egypt",
+   "title": "Ramesses III and the Delta",
+   "time": "About 1178 BC",
+   "narrative": "Egyptian records of Ramesses III describe attacks by Peleset, Tjeker, Shardana and Denyen in what are called the Battle of Djahy and the Battle of the Delta. The pharaoh claimed victory, and the defence kept Egypt's frontiers, yet the wars strained the treasury. The Egyptian inscriptions give the land and sea approach but not a mapped path, so the army and the fleet are drawn on conjectural lines through Djahy to the Nile mouths.",
+   "positions": {
+    "seap": {
+     "at": [
+      32.3,
+      31.55
+     ]
+    },
+    "egypt": {
+     "at": [
+      31.7,
+      31.45
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "seap",
+     "type": "sail",
+     "path": [
+      [
+       35.786,
+       35.602
+      ],
+      [
+       34.6,
+       34.0
+      ],
+      [
+       33.5,
+       32.8
+      ],
+      [
+       32.0,
+       31.6
+      ],
+      [
+       32.3,
+       31.55
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "egypt",
+     "type": "march",
+     "path": [
+      [
+       31.3,
+       31.3
+      ],
+      [
+       31.7,
+       31.45
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": -1178,
+    "end": {
+     "year": -1175
+    }
+   },
+   "entities": [
+    {
+     "name": "Ramesses III",
+     "wikidata": "Q1528",
+     "role": "pharaoh"
+    },
+    {
+     "name": "Egyptian Empire",
+     "wikidata": "Q180568",
+     "role": "survived",
+     "show": true
+    },
+    {
+     "name": "Sea Peoples",
+     "wikidata": "Q193850",
+     "role": "invaders in Egyptian record"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       30.0,
+       36.3
+      ],
+      [
+       30.7529,
+       36.0023
+      ],
+      [
+       31.5,
+       35.7
+      ],
+      [
+       32.2523,
+       35.4523
+      ],
+      [
+       33.0,
+       35.2
+      ],
+      [
+       33.87,
+       35.166
+      ],
+      [
+       34.8,
+       35.3
+      ],
+      [
+       35.786,
+       35.602
+      ],
+      [
+       35.3855,
+       35.0693
+      ],
+      [
+       34.9902,
+       34.5353
+      ],
+      [
+       34.6,
+       34.0
+      ],
+      [
+       34.0462,
+       33.4012
+      ],
+      [
+       33.5,
+       32.8
+      ],
+      [
+       32.7451,
+       32.2022
+      ],
+      [
+       32.0,
+       31.6
+      ],
+      [
+       31.3,
+       31.3
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "settle",
+   "title": "Settlement on the coast",
+   "time": "About 1170 BC",
+   "narrative": "After the victories, the Egyptian account has Philistines allowed to settle the coastal strip from Gaza to Joppa, Denyen from Joppa to Acre and Tjekker at Acre. Several settlements soon acted independently, as the story of Wenamun shows. Ashkelon and many other southern Levantine towns show no great burning around 1200, and trade with other regions appears to have continued. The shaded strips are approximations of the Egyptian text.",
+   "positions": {
+    "seap": {
+     "state": "hidden"
+    },
+    "egypt": {
+     "at": [
+      34.45,
+      31.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "egypt",
+     "type": "march",
+     "path": [
+      [
+       31.7,
+       31.45
+      ],
+      [
+       32.7,
+       31.3
+      ],
+      [
+       34.45,
+       31.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1170,
+    "end": {
+     "year": -1150
+    }
+   },
+   "entities": [
+    {
+     "name": "Philistines",
+     "wikidata": "Q193776",
+     "role": "settled Gaza to Joppa"
+    },
+    {
+     "name": "Ashkelon",
+     "wikidata": "Q60956",
+     "role": "coastal city"
+    }
+   ],
+   "features": {
+    "philistia": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       34.6311,
+       31.4079
+      ],
+      [
+       34.5419,
+       31.3381
+      ],
+      [
+       34.3827,
+       31.3295
+      ],
+      [
+       34.2839,
+       31.3892
+      ],
+      [
+       34.2404,
+       31.5203
+      ],
+      [
+       34.4157,
+       31.9889
+      ],
+      [
+       34.6237,
+       32.1879
+      ],
+      [
+       34.7849,
+       32.2216
+      ],
+      [
+       34.9253,
+       32.1467
+      ],
+      [
+       34.9591,
+       32.0091
+      ],
+      [
+       34.7611,
+       31.5969
+      ]
+     ]
+    },
+    "dan": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       34.8955,
+       31.9875
+      ],
+      [
+       34.8325,
+       31.9282
+      ],
+      [
+       34.7098,
+       31.9137
+      ],
+      [
+       34.612,
+       31.9784
+      ],
+      [
+       34.5925,
+       32.0564
+      ],
+      [
+       34.9162,
+       32.9693
+      ],
+      [
+       34.9958,
+       33.0497
+      ],
+      [
+       35.0888,
+       33.064
+      ],
+      [
+       35.1753,
+       33.032
+      ],
+      [
+       35.2304,
+       32.9383
+      ],
+      [
+       35.1584,
+       32.4816
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "withdraw",
+   "title": "Egypt leaves Canaan",
+   "time": "About 1150 BC",
+   "narrative": "Over about a century Egypt withdrew from the southern Levant. Many garrisons such as Deir al-Balah, Tel Mor and Tell Jemmeh were abandoned without destruction. Others fell: the garrison at Aphek was destroyed by warfare about 1200, the Jaffa gate between 1134 and 1115, and Beit She'an was partly destroyed in the mid-twelfth century, perhaps by earthquake. Deir Alla fell about 1150, probably to a quake. Lachish and Megiddo show no general destruction.",
+   "positions": {
+    "egypt": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": -1150
+   },
+   "camera": {
+    "center": [
+     35.2,
+     32.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Egyptian Empire",
+     "wikidata": "Q180568",
+     "role": "withdrawing",
+     "show": true
+    },
+    {
+     "name": "Canaan",
+     "wikidata": "Q163329",
+     "role": "former province"
+    },
+    {
+     "name": "Ashkelon",
+     "wikidata": "Q60956",
+     "role": "garrison abandoned"
+    }
+   ],
+   "features": {
+    "aphek": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "jaffa": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "deiralla": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "egyptzone": {
+     "active": true,
+     "state": "disrupted",
+     "area": [
+      [
+       34.6327,
+       31.2799
+      ],
+      [
+       34.4535,
+       31.2302
+      ],
+      [
+       34.3292,
+       31.2507
+      ],
+      [
+       34.1843,
+       31.3537
+      ],
+      [
+       34.1382,
+       31.4546
+      ],
+      [
+       34.1631,
+       31.6142
+      ],
+      [
+       34.5376,
+       32.2443
+      ],
+      [
+       34.8241,
+       32.3482
+      ],
+      [
+       35.5642,
+       32.4635
+      ],
+      [
+       35.7464,
+       32.4461
+      ],
+      [
+       35.8481,
+       32.3876
+      ],
+      [
+       35.9398,
+       32.1989
+      ],
+      [
+       35.8493,
+       32.0099
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "after",
+   "title": "A new map",
+   "time": "About 1150 BC",
+   "narrative": "By 1150 BC the old order had gone: no Hittite state, no Mycenaean palaces, Egypt shrunk, Ugarit and Emar in ruins. Phoenician cities gained autonomy as Egypt and Assyria drew back. Arameans spread across Syria and the Philistines held the coast. Assyria and Egypt endured in weakened form. Theories of the cause range widely and the sources do not settle among them.",
+   "date": {
+    "year": -1150,
+    "end": {
+     "year": -1150,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     32.0,
+     36.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Phoenicia",
+     "wikidata": "Q41642",
+     "role": "gained autonomy",
+     "show": true
+    },
+    {
+     "name": "Greek Dark Ages",
+     "wikidata": "Q210443",
+     "role": "Aegean aftermath"
+    },
+    {
+     "name": "Middle Assyrian Empire",
+     "wikidata": "Q12642600",
+     "show": true
+    },
+    {
+     "name": "Egyptian Empire",
+     "wikidata": "Q180568",
+     "show": true
+    }
+   ]
+  }
+ ]
+}

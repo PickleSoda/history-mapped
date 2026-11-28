@@ -1,0 +1,4216 @@
+{
+ "schema": 3,
+ "slug": "barbary-pirates",
+ "kind": "campaign",
+ "entity": {
+  "name": "Barbary corsairs",
+  "wikidata": "Q899359"
+ },
+ "title": "The Barbary corsairs, 1502–1830",
+ "date_label": "1502–1830",
+ "year": 1502,
+ "period": {
+  "start": {
+   "year": 1502
+  },
+  "end": {
+   "year": 1830,
+   "month": 7
+  }
+ },
+ "camera": {
+  "center": [
+   3.0,
+   40.0
+  ],
+  "zoom": 3.4
+ },
+ "intro": "From the early sixteenth century to 1830 corsairs based in Algiers, Tunis, Tripoli and Salé seized ships and raided coastal towns from Italy and Spain to Ireland, England and Iceland, selling their captives at North African slave markets. Their captains were often the sultan's admirals, later private entrepreneurs paying a tenth of their prizes to the ruler. This story follows the best documented raids and the Christian answers, from the Barbarossa brothers through the Turkish Abductions of 1627 and the sack of Baltimore in 1631 to the Barbary Wars of the United States and the end of Algiers as a corsair base.",
+ "outcome": "Treaties, ransom funds, the Barbary Wars and the 1816 bombardment weakened the corsairs; France's conquest of Algiers in 1830 finally ended their main base.",
+ "uncertainty": "Casualty and captive figures are the article's and vary widely; the claim of 1 to 1.25 million Europeans enslaved is one scholar's estimate. Every sea route is a reconstructed line through named straits and capes; the home port of each fleet in each raid, the position of Kerkennah and the East Fjords, and the extent of the regencies are conjectural. Janszoon's exact part in the 1627 Iceland raid is only 'widely believed', and the order of the Iceland landings is not given. The Atlantic raids are not mapped beyond Penzance. Ottoman-era Tripolitania appears as Tripoli.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Corsair raid route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Regency territory (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "European and American fleets",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Barbary corsairs — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Barbary_corsairs",
+   "kind": "web"
+  },
+  {
+   "title": "Turkish Abductions — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Turkish_Abductions",
+   "kind": "web"
+  },
+  {
+   "title": "Barbary Wars — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Barbary_Wars",
+   "kind": "web"
+  },
+  {
+   "title": "Bombardment of Algiers (1816) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombardment_of_Algiers_(1816)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "corsairs",
+   "name": "Barbary corsairs",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Regency of Algiers",
+    "wikidata": "Q3045696"
+   }
+  },
+  {
+   "id": "christians",
+   "name": "European and American navies",
+   "color": "#1d4ed8"
+  },
+  {
+   "id": "french",
+   "name": "France",
+   "color": "#0e7490"
+  }
+ ],
+ "units": [
+  {
+   "id": "algiers-fleet",
+   "side": "corsairs",
+   "kind": "fleet",
+   "label": "Algiers corsairs"
+  },
+  {
+   "id": "tripoli-fleet",
+   "side": "corsairs",
+   "kind": "fleet",
+   "label": "Turgut's corsairs"
+  },
+  {
+   "id": "sale-fleet",
+   "side": "corsairs",
+   "kind": "fleet",
+   "label": "Salé corsairs"
+  },
+  {
+   "id": "stephen-fleet",
+   "side": "christians",
+   "kind": "fleet",
+   "label": "Knights of Saint Stephen"
+  },
+  {
+   "id": "rn-fleet",
+   "side": "christians",
+   "kind": "fleet",
+   "label": "Narborough's squadron"
+  },
+  {
+   "id": "us-fleet",
+   "side": "christians",
+   "kind": "fleet",
+   "label": "US squadron"
+  },
+  {
+   "id": "us2-fleet",
+   "side": "christians",
+   "kind": "fleet",
+   "label": "US squadron, 1815"
+  },
+  {
+   "id": "allied-fleet",
+   "side": "christians",
+   "kind": "fleet",
+   "label": "Anglo-Dutch fleet"
+  },
+  {
+   "id": "french-fleet",
+   "side": "french",
+   "kind": "fleet",
+   "label": "French fleet"
+  }
+ ],
+ "features": [
+  {
+   "id": "algiers",
+   "kind": "port",
+   "label": "Algiers",
+   "at": [
+    3.059,
+    36.776
+   ],
+   "active": false,
+   "entity": {
+    "name": "Algiers",
+    "wikidata": "Q3561"
+   }
+  },
+  {
+   "id": "tunis",
+   "kind": "port",
+   "label": "Tunis",
+   "at": [
+    10.186,
+    36.8
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tunis"
+   }
+  },
+  {
+   "id": "tripoli",
+   "kind": "port",
+   "label": "Tripoli",
+   "at": [
+    13.178,
+    32.897
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tripoli"
+   }
+  },
+  {
+   "id": "sale",
+   "kind": "port",
+   "label": "Salé",
+   "at": [
+    -6.814,
+    34.045
+   ],
+   "active": false,
+   "entity": {
+    "name": "Salé"
+   }
+  },
+  {
+   "id": "bejaia",
+   "kind": "port",
+   "label": "Béjaïa",
+   "at": [
+    5.064,
+    36.751
+   ],
+   "active": false,
+   "entity": {
+    "name": "Béjaïa"
+   }
+  },
+  {
+   "id": "djerba",
+   "kind": "port",
+   "label": "Djerba",
+   "at": [
+    10.886,
+    33.774
+   ],
+   "active": false,
+   "entity": {
+    "name": "Djerba"
+   }
+  },
+  {
+   "id": "annaba",
+   "kind": "port",
+   "label": "Bona (Annaba)",
+   "at": [
+    7.755,
+    36.898
+   ],
+   "active": false,
+   "entity": {
+    "name": "Annaba"
+   }
+  },
+  {
+   "id": "kerkennah",
+   "kind": "site",
+   "label": "Kerkennah Islands",
+   "at": [
+    11.15,
+    34.72
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kerkennah Islands"
+   }
+  },
+  {
+   "id": "ischia",
+   "kind": "port",
+   "label": "Ischia",
+   "at": [
+    13.947,
+    40.734
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ischia"
+   }
+  },
+  {
+   "id": "lipari",
+   "kind": "port",
+   "label": "Lipari",
+   "at": [
+    14.956,
+    38.469
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lipari"
+   }
+  },
+  {
+   "id": "gozo",
+   "kind": "port",
+   "label": "Gozo",
+   "at": [
+    14.258,
+    36.047
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gozo"
+   }
+  },
+  {
+   "id": "vieste",
+   "kind": "port",
+   "label": "Vieste",
+   "at": [
+    16.179,
+    41.883
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vieste"
+   }
+  },
+  {
+   "id": "grindavik",
+   "kind": "port",
+   "label": "Grindavík",
+   "at": [
+    -22.432,
+    63.844
+   ],
+   "active": false,
+   "entity": {
+    "name": "Grindavík"
+   }
+  },
+  {
+   "id": "vestmann",
+   "kind": "port",
+   "label": "Westman Islands",
+   "at": [
+    -20.27,
+    63.427
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vestmannaeyjar"
+   }
+  },
+  {
+   "id": "eastfjords",
+   "kind": "site",
+   "label": "East Fjords",
+   "at": [
+    -14.2,
+    64.7
+   ],
+   "active": false,
+   "entity": {
+    "name": "East Fjords"
+   }
+  },
+  {
+   "id": "baltimore",
+   "kind": "port",
+   "label": "Baltimore",
+   "at": [
+    -9.372,
+    51.483
+   ],
+   "active": false,
+   "entity": {
+    "name": "Baltimore",
+    "wikidata": "Q805740"
+   }
+  },
+  {
+   "id": "penzance",
+   "kind": "port",
+   "label": "Penzance",
+   "at": [
+    -5.535,
+    50.119
+   ],
+   "active": false,
+   "entity": {
+    "name": "Penzance"
+   }
+  },
+  {
+   "id": "lundy",
+   "kind": "site",
+   "label": "Lundy",
+   "at": [
+    -4.669,
+    51.18
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lundy"
+   }
+  },
+  {
+   "id": "regencies",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "The three regencies",
+   "area": [
+    [
+     13.7282,
+     33.1761
+    ],
+    [
+     13.8193,
+     32.866
+    ],
+    [
+     13.5977,
+     32.4891
+    ],
+    [
+     13.2512,
+     32.3612
+    ],
+    [
+     12.8794,
+     32.4201
+    ],
+    [
+     2.8078,
+     36.2763
+    ],
+    [
+     2.443,
+     36.5598
+    ],
+    [
+     2.4283,
+     36.9673
+    ],
+    [
+     2.6635,
+     37.2131
+    ],
+    [
+     3.0308,
+     37.3145
+    ],
+    [
+     10.461,
+     37.2929
+    ],
+    [
+     10.7533,
+     37.0926
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "corsairs"
+  },
+  {
+   "id": "route-b",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Barbarossa's route, 1502–1516",
+   "line": [
+    [
+     10.886,
+     33.774
+    ],
+    [
+     10.265,
+     34.2859
+    ],
+    [
+     9.6364,
+     34.7946
+    ],
+    [
+     9.0,
+     35.3
+    ],
+    [
+     8.3875,
+     35.8298
+    ],
+    [
+     7.7669,
+     36.3565
+    ],
+    [
+     7.1378,
+     36.8799
+    ],
+    [
+     6.5,
+     37.4
+    ],
+    [
+     5.7789,
+     37.0777
+    ],
+    [
+     5.064,
+     36.751
+    ],
+    [
+     4.0617,
+     36.7677
+    ],
+    [
+     3.059,
+     36.776
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-i",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Hayreddin's raid, 1544",
+   "line": [
+    [
+     3.059,
+     36.776
+    ],
+    [
+     4.0322,
+     37.0942
+    ],
+    [
+     5.0134,
+     37.4044
+    ],
+    [
+     6.0027,
+     37.7063
+    ],
+    [
+     7.0,
+     38.0
+    ],
+    [
+     7.9895,
+     38.2627
+    ],
+    [
+     8.9861,
+     38.517
+    ],
+    [
+     9.9896,
+     38.7628
+    ],
+    [
+     11.0,
+     39.0
+    ],
+    [
+     11.6871,
+     39.4313
+    ],
+    [
+     12.3827,
+     39.8584
+    ],
+    [
+     13.0869,
+     40.2814
+    ],
+    [
+     13.8,
+     40.7
+    ],
+    [
+     14.1531,
+     40.1005
+    ],
+    [
+     14.5,
+     39.5
+    ],
+    [
+     14.7517,
+     39.0303
+    ],
+    [
+     15.0,
+     38.56
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-g",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Turgut's raids, 1551–54",
+   "line": [
+    [
+     13.2,
+     33.1
+    ],
+    [
+     13.4974,
+     33.8504
+    ],
+    [
+     13.8,
+     34.6
+    ],
+    [
+     14.0476,
+     35.3753
+    ],
+    [
+     14.3,
+     36.15
+    ],
+    [
+     14.9443,
+     36.8268
+    ],
+    [
+     15.6,
+     37.5
+    ],
+    [
+     16.0581,
+     38.1685
+    ],
+    [
+     16.5246,
+     38.8352
+    ],
+    [
+     17.0,
+     39.5
+    ],
+    [
+     17.9964,
+     39.7543
+    ],
+    [
+     19.0,
+     40.0
+    ],
+    [
+     18.6064,
+     40.5347
+    ],
+    [
+     18.2065,
+     41.0681
+    ],
+    [
+     17.8,
+     41.6
+    ],
+    [
+     17.0768,
+     41.7623
+    ],
+    [
+     16.35,
+     41.92
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-ice",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "To Iceland, 1627",
+   "line": [
+    [
+     -6.9,
+     34.1
+    ],
+    [
+     -7.6031,
+     34.5884
+    ],
+    [
+     -8.3145,
+     35.0727
+    ],
+    [
+     -9.0343,
+     35.5529
+    ],
+    [
+     -9.7627,
+     36.0287
+    ],
+    [
+     -10.5,
+     36.5
+    ],
+    [
+     -10.6339,
+     37.3508
+    ],
+    [
+     -10.7709,
+     38.2015
+    ],
+    [
+     -10.9111,
+     39.052
+    ],
+    [
+     -11.0547,
+     39.9023
+    ],
+    [
+     -11.202,
+     40.7524
+    ],
+    [
+     -11.353,
+     41.6024
+    ],
+    [
+     -11.5081,
+     42.4521
+    ],
+    [
+     -11.6675,
+     43.3016
+    ],
+    [
+     -11.8313,
+     44.1509
+    ],
+    [
+     -12.0,
+     45.0
+    ],
+    [
+     -12.1379,
+     45.8345
+    ],
+    [
+     -12.28,
+     46.6688
+    ],
+    [
+     -12.4265,
+     47.503
+    ],
+    [
+     -12.5778,
+     48.337
+    ],
+    [
+     -12.7341,
+     49.1707
+    ],
+    [
+     -12.8957,
+     50.0043
+    ],
+    [
+     -13.0631,
+     50.8376
+    ],
+    [
+     -13.2365,
+     51.6706
+    ],
+    [
+     -13.4165,
+     52.5034
+    ],
+    [
+     -13.6034,
+     53.3359
+    ],
+    [
+     -13.7977,
+     54.1681
+    ],
+    [
+     -14.0,
+     55.0
+    ],
+    [
+     -14.4182,
+     55.7849
+    ],
+    [
+     -14.8535,
+     56.5682
+    ],
+    [
+     -15.3073,
+     57.35
+    ],
+    [
+     -15.7807,
+     58.1301
+    ],
+    [
+     -16.2754,
+     58.9084
+    ],
+    [
+     -16.7928,
+     59.6847
+    ],
+    [
+     -17.3347,
+     60.4588
+    ],
+    [
+     -17.9031,
+     61.2307
+    ],
+    [
+     -18.5,
+     62.0
+    ],
+    [
+     -19.7484,
+     62.5985
+    ],
+    [
+     -21.0476,
+     63.1854
+    ],
+    [
+     -22.4,
+     63.76
+    ],
+    [
+     -21.3919,
+     63.5335
+    ],
+    [
+     -20.4,
+     63.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-ire",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "To Baltimore and Penzance",
+   "line": [
+    [
+     3.1,
+     36.9
+    ],
+    [
+     2.1957,
+     36.7852
+    ],
+    [
+     1.2942,
+     36.6635
+    ],
+    [
+     0.3955,
+     36.5351
+    ],
+    [
+     -0.5,
+     36.4
+    ],
+    [
+     -1.3511,
+     36.303
+    ],
+    [
+     -2.2,
+     36.2
+    ],
+    [
+     -3.052,
+     36.1465
+    ],
+    [
+     -3.9027,
+     36.087
+    ],
+    [
+     -4.7521,
+     36.0215
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -6.5473,
+     36.1788
+    ],
+    [
+     -7.5,
+     36.4
+    ],
+    [
+     -8.4469,
+     36.6538
+    ],
+    [
+     -9.4,
+     36.9
+    ],
+    [
+     -9.5725,
+     37.7507
+    ],
+    [
+     -9.7491,
+     38.6011
+    ],
+    [
+     -9.9298,
+     39.4513
+    ],
+    [
+     -10.1151,
+     40.3012
+    ],
+    [
+     -10.305,
+     41.1507
+    ],
+    [
+     -10.5,
+     42.0
+    ],
+    [
+     -10.6552,
+     42.8339
+    ],
+    [
+     -10.8146,
+     43.6676
+    ],
+    [
+     -10.9785,
+     44.5011
+    ],
+    [
+     -11.1472,
+     45.3343
+    ],
+    [
+     -11.3209,
+     46.1673
+    ],
+    [
+     -11.5,
+     47.0
+    ],
+    [
+     -11.183,
+     47.7424
+    ],
+    [
+     -10.8569,
+     48.4839
+    ],
+    [
+     -10.5211,
+     49.2245
+    ],
+    [
+     -10.175,
+     49.9641
+    ],
+    [
+     -9.8182,
+     50.7026
+    ],
+    [
+     -9.45,
+     51.44
+    ],
+    [
+     -8.7139,
+     50.7222
+    ],
+    [
+     -8.0,
+     50.0
+    ],
+    [
+     -6.7507,
+     50.0317
+    ],
+    [
+     -5.5,
+     50.05
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-us",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "The American squadron, 1801",
+   "line": [
+    [
+     -5.8,
+     36.0
+    ],
+    [
+     -4.8461,
+     36.2194
+    ],
+    [
+     -3.8869,
+     36.4311
+    ],
+    [
+     -2.9226,
+     36.6351
+    ],
+    [
+     -1.9532,
+     36.8314
+    ],
+    [
+     -0.979,
+     37.0197
+    ],
+    [
+     0.0,
+     37.2
+    ],
+    [
+     0.9899,
+     37.3294
+    ],
+    [
+     1.983,
+     37.4505
+    ],
+    [
+     2.9793,
+     37.5632
+    ],
+    [
+     3.9785,
+     37.6676
+    ],
+    [
+     4.9803,
+     37.7635
+    ],
+    [
+     5.9847,
+     37.8509
+    ],
+    [
+     6.9913,
+     37.9297
+    ],
+    [
+     8.0,
+     38.0
+    ],
+    [
+     8.8767,
+     37.9597
+    ],
+    [
+     9.7524,
+     37.913
+    ],
+    [
+     10.6269,
+     37.8597
+    ],
+    [
+     11.5,
+     37.8
+    ],
+    [
+     11.7569,
+     37.1008
+    ],
+    [
+     12.009,
+     36.401
+    ],
+    [
+     12.2567,
+     35.7008
+    ],
+    [
+     12.5,
+     35.0
+    ],
+    [
+     12.7706,
+     34.3839
+    ],
+    [
+     13.0372,
+     33.7672
+    ],
+    [
+     13.3,
+     33.15
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-us2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Second Barbary War, 1815",
+   "line": [
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -4.6794,
+     36.1764
+    ],
+    [
+     -3.7536,
+     36.3957
+    ],
+    [
+     -2.8227,
+     36.6078
+    ],
+    [
+     -1.8867,
+     36.8126
+    ],
+    [
+     -0.9457,
+     37.01
+    ],
+    [
+     0.0,
+     37.2
+    ],
+    [
+     1.0356,
+     37.1256
+    ],
+    [
+     2.069,
+     37.0423
+    ],
+    [
+     3.1,
+     36.95
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "barbarossas",
+   "title": "The Barbarossa brothers",
+   "time": "1502–1518",
+   "narrative": "Before the regencies existed, the red-bearded brothers Oruç and Hayreddin showed what a corsair captain could become. Oruç made Djerba his base in 1503 and lost his left arm fighting the Spaniards at Béjaïa in 1512. In 1516 he seized Algiers with Berber allies from Kuku, beat a Spanish expedition and ruled as Sultan of Algiers. The Spanish captured and killed him at Tlemcen in 1518, leaving the Algerian base to his brother.",
+   "positions": {
+    "algiers-fleet": {
+     "at": [
+      3.059,
+      36.776
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "algiers-fleet",
+     "type": "sail",
+     "path": [
+      [
+       10.886,
+       33.774
+      ],
+      [
+       9.0,
+       35.3
+      ],
+      [
+       6.5,
+       37.4
+      ],
+      [
+       5.064,
+       36.751
+      ],
+      [
+       3.059,
+       36.776
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      5.064,
+      35.941612
+     ],
+     "text": "Béjaïa 1512: Oruç loses his arm",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1502,
+    "month": 1,
+    "end": {
+     "year": 1518,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     6.0,
+     36.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Oruç Reis",
+     "wikidata": "Q470634",
+     "role": "corsair, took Algiers"
+    },
+    {
+     "name": "Hayreddin Barbarossa",
+     "wikidata": "Q200582",
+     "role": "his brother"
+    },
+    {
+     "name": "Capture of Algiers (1516)",
+     "wikidata": "Q4188858",
+     "role": "the seizure of the city"
+    },
+    {
+     "name": "Regency of Algiers",
+     "wikidata": "Q3045696",
+     "role": "state that grew from the seizure",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-b": {
+     "active": true,
+     "line": [
+      [
+       10.886,
+       33.774
+      ],
+      [
+       10.6208,
+       33.9938
+      ],
+      [
+       10.3542,
+       34.2129
+      ],
+      [
+       10.0862,
+       34.4315
+      ],
+      [
+       9.8168,
+       34.6496
+      ],
+      [
+       9.546,
+       34.867
+      ],
+      [
+       9.2737,
+       35.0838
+      ],
+      [
+       9.0,
+       35.3
+      ],
+      [
+       8.7288,
+       35.5359
+      ],
+      [
+       8.456,
+       35.7711
+      ],
+      [
+       8.1816,
+       36.0057
+      ],
+      [
+       7.9055,
+       36.2397
+      ],
+      [
+       7.6278,
+       36.4731
+      ],
+      [
+       7.3484,
+       36.7058
+      ],
+      [
+       7.0673,
+       36.9379
+      ],
+      [
+       6.7845,
+       37.1693
+      ],
+      [
+       6.5,
+       37.4
+      ],
+      [
+       6.1387,
+       37.2394
+      ],
+      [
+       5.7789,
+       37.0777
+      ],
+      [
+       5.4207,
+       36.9149
+      ],
+      [
+       5.064,
+       36.751
+      ],
+      [
+       4.6631,
+       36.7587
+      ],
+      [
+       4.2622,
+       36.765
+      ],
+      [
+       3.8611,
+       36.77
+      ],
+      [
+       3.4601,
+       36.7737
+      ],
+      [
+       3.059,
+       36.776
+      ]
+     ]
+    },
+    "algiers": {
+     "active": true
+    },
+    "bejaia": {
+     "active": true
+    },
+    "djerba": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ischia",
+   "title": "Ischia and Lipari",
+   "time": "1544",
+   "narrative": "By the middle of the century the corsair fleets served the Ottoman sultan directly. In 1544 Hayreddin, by then admiral-in-chief of the sultan's fleet, captured the island of Ischia and took 4,000 prisoners. He also enslaved some 2,000 to 7,000 inhabitants of Lipari. The raiders ranged far from Algiers, up the Italian coast, and the Italian south learned to watch its horizon. The article gives the totals but not the order of the two blows.",
+   "positions": {
+    "algiers-fleet": {
+     "at": [
+      15.0,
+      38.56
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "algiers-fleet",
+     "type": "sail",
+     "path": [
+      [
+       3.059,
+       36.776
+      ],
+      [
+       7.0,
+       38.0
+      ],
+      [
+       11.0,
+       39.0
+      ],
+      [
+       13.8,
+       40.7
+      ],
+      [
+       14.5,
+       39.5
+      ],
+      [
+       15.0,
+       38.56
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1544
+   },
+   "camera": {
+    "center": [
+     11.0,
+     38.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Hayreddin Barbarossa",
+     "wikidata": "Q200582",
+     "role": "admiral-in-chief"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "the corsairs' sovereign",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-b": {
+     "line": [
+      [
+       10.886,
+       33.774
+      ],
+      [
+       10.6208,
+       33.9938
+      ],
+      [
+       10.3542,
+       34.2129
+      ],
+      [
+       10.0862,
+       34.4315
+      ],
+      [
+       9.8168,
+       34.6496
+      ],
+      [
+       9.546,
+       34.867
+      ],
+      [
+       9.2737,
+       35.0838
+      ],
+      [
+       9.0,
+       35.3
+      ],
+      [
+       8.7288,
+       35.5359
+      ],
+      [
+       8.456,
+       35.7711
+      ],
+      [
+       8.1816,
+       36.0057
+      ],
+      [
+       7.9055,
+       36.2397
+      ],
+      [
+       7.6278,
+       36.4731
+      ],
+      [
+       7.3484,
+       36.7058
+      ],
+      [
+       7.0673,
+       36.9379
+      ],
+      [
+       6.7845,
+       37.1693
+      ],
+      [
+       6.5,
+       37.4
+      ],
+      [
+       6.1387,
+       37.2394
+      ],
+      [
+       5.7789,
+       37.0777
+      ],
+      [
+       5.4207,
+       36.9149
+      ],
+      [
+       5.064,
+       36.751
+      ],
+      [
+       4.6631,
+       36.7587
+      ],
+      [
+       4.2622,
+       36.765
+      ],
+      [
+       3.8611,
+       36.77
+      ],
+      [
+       3.4601,
+       36.7737
+      ],
+      [
+       3.059,
+       36.776
+      ]
+     ]
+    },
+    "route-i": {
+     "active": true,
+     "line": [
+      [
+       3.059,
+       36.776
+      ],
+      [
+       3.4473,
+       36.9042
+      ],
+      [
+       3.8369,
+       37.0312
+      ],
+      [
+       4.2278,
+       37.1569
+      ],
+      [
+       4.6199,
+       37.2813
+      ],
+      [
+       5.0134,
+       37.4044
+      ],
+      [
+       5.4082,
+       37.5261
+      ],
+      [
+       5.8042,
+       37.6466
+      ],
+      [
+       6.2015,
+       37.7657
+      ],
+      [
+       6.6001,
+       37.8835
+      ],
+      [
+       7.0,
+       38.0
+      ],
+      [
+       7.395,
+       38.1061
+      ],
+      [
+       7.791,
+       38.2108
+      ],
+      [
+       8.1883,
+       38.3142
+      ],
+      [
+       8.5866,
+       38.4163
+      ],
+      [
+       8.9861,
+       38.517
+      ],
+      [
+       9.3867,
+       38.6164
+      ],
+      [
+       9.7884,
+       38.7143
+      ],
+      [
+       10.1912,
+       38.811
+      ],
+      [
+       10.5951,
+       38.9062
+      ],
+      [
+       11.0,
+       39.0
+      ],
+      [
+       11.3425,
+       39.2161
+      ],
+      [
+       11.6871,
+       39.4313
+      ],
+      [
+       12.0338,
+       39.6454
+      ],
+      [
+       12.3827,
+       39.8584
+      ],
+      [
+       12.7337,
+       40.0704
+      ],
+      [
+       13.0869,
+       40.2814
+      ],
+      [
+       13.4423,
+       40.4912
+      ],
+      [
+       13.8,
+       40.7
+      ],
+      [
+       13.9773,
+       40.4004
+      ],
+      [
+       14.1531,
+       40.1005
+      ],
+      [
+       14.3273,
+       39.8004
+      ],
+      [
+       14.5,
+       39.5
+      ],
+      [
+       14.6681,
+       39.1869
+      ],
+      [
+       14.8348,
+       38.8736
+      ],
+      [
+       15.0,
+       38.56
+      ]
+     ]
+    },
+    "ischia": {
+     "active": true,
+     "state": "captured",
+     "by": "corsairs"
+    },
+    "lipari": {
+     "active": true,
+     "state": "captured",
+     "by": "corsairs"
+    }
+   }
+  },
+  {
+   "id": "gozo-vieste",
+   "title": "Gozo and Vieste",
+   "time": "1551–1554",
+   "narrative": "Turgut Reis, working from Tripolitania, carried the war to Malta's neighbour. In 1551 he enslaved the whole population of the island of Gozo, between 5,000 and 6,000 people, and sent them to Tripolitania. In 1554 his corsairs sacked Vieste on the Adriatic coast of Italy, beheading 5,000 of its inhabitants and carrying off another 6,000. The numbers come from the corsair literature and are large for such small places, but they show the scale of the razzia.",
+   "positions": {
+    "algiers-fleet": {
+     "state": "hidden"
+    },
+    "tripoli-fleet": {
+     "at": [
+      16.35,
+      41.92
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tripoli-fleet",
+     "type": "sail",
+     "path": [
+      [
+       13.2,
+       33.1
+      ],
+      [
+       13.8,
+       34.6
+      ],
+      [
+       14.3,
+       36.15
+      ],
+      [
+       15.6,
+       37.5
+      ],
+      [
+       17.0,
+       39.5
+      ],
+      [
+       19.0,
+       40.0
+      ],
+      [
+       17.8,
+       41.6
+      ],
+      [
+       16.35,
+       41.92
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1551,
+    "end": {
+     "year": 1554,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     15.2,
+     38.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Turgut Reis",
+     "wikidata": "Q367350",
+     "role": "corsair commander"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "the corsairs' sovereign",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-i": {
+     "active": false
+    },
+    "route-g": {
+     "active": true,
+     "line": [
+      [
+       13.2,
+       33.1
+      ],
+      [
+       13.3183,
+       33.4002
+      ],
+      [
+       13.4375,
+       33.7003
+      ],
+      [
+       13.5575,
+       34.0003
+      ],
+      [
+       13.6783,
+       34.3002
+      ],
+      [
+       13.8,
+       34.6
+      ],
+      [
+       13.8985,
+       34.9102
+      ],
+      [
+       13.9977,
+       35.2202
+      ],
+      [
+       14.0977,
+       35.5302
+      ],
+      [
+       14.1984,
+       35.8402
+      ],
+      [
+       14.3,
+       36.15
+      ],
+      [
+       14.5564,
+       36.4211
+      ],
+      [
+       14.8145,
+       36.6917
+      ],
+      [
+       15.0745,
+       36.9617
+      ],
+      [
+       15.3363,
+       37.2311
+      ],
+      [
+       15.6,
+       37.5
+      ],
+      [
+       15.7953,
+       37.7867
+      ],
+      [
+       15.9921,
+       38.0731
+      ],
+      [
+       16.1905,
+       38.3592
+      ],
+      [
+       16.3905,
+       38.6449
+      ],
+      [
+       16.592,
+       38.9303
+      ],
+      [
+       16.7952,
+       39.2153
+      ],
+      [
+       17.0,
+       39.5
+      ],
+      [
+       17.3977,
+       39.6027
+      ],
+      [
+       17.7965,
+       39.7041
+      ],
+      [
+       18.1965,
+       39.8041
+      ],
+      [
+       18.5977,
+       39.9028
+      ],
+      [
+       19.0,
+       40.0
+      ],
+      [
+       18.804,
+       40.2675
+      ],
+      [
+       18.6064,
+       40.5347
+      ],
+      [
+       18.4072,
+       40.8016
+      ],
+      [
+       18.2065,
+       41.0681
+      ],
+      [
+       18.0041,
+       41.3342
+      ],
+      [
+       17.8,
+       41.6
+      ],
+      [
+       17.4389,
+       41.6817
+      ],
+      [
+       17.0768,
+       41.7623
+      ],
+      [
+       16.7139,
+       41.8417
+      ],
+      [
+       16.35,
+       41.92
+      ]
+     ]
+    },
+    "gozo": {
+     "active": true,
+     "state": "captured",
+     "by": "corsairs"
+    },
+    "vieste": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "regencies",
+   "title": "Three autonomous regencies",
+   "time": "1559–1587",
+   "narrative": "From 1559 Algiers, Tunis and Tripoli, though nominally Ottoman, were autonomous military republics that chose their rulers and lived on booty taken from Spain and Portugal. In the first period, to 1587, the beylerbeys were the sultan's admirals who commanded great fleets for political ends. After 1587 their successors cared only for plunder. Cruisers were fitted out by investors and commanded by reises, who paid a tenth of each prize to the pasha, agha, dey or bey.",
+   "positions": {
+    "tripoli-fleet": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      7.265878,
+      33.382583
+     ],
+     "text": "10% of each prize to the ruler",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1559,
+    "end": {
+     "year": 1587,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     8.5,
+     35.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Regency of Algiers",
+     "wikidata": "Q3045696",
+     "role": "Algiers",
+     "show": true
+    },
+    {
+     "name": "Tunis eyalet",
+     "wikidata": "Q20018403",
+     "role": "Tunis, from 1574",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "nominal sovereign",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-g": {
+     "active": false
+    },
+    "regencies": {
+     "active": true
+    },
+    "tunis": {
+     "active": true
+    },
+    "tripoli": {
+     "active": true
+    },
+    "algiers": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "counterstrikes",
+   "title": "Christian counterstrokes",
+   "time": "1607–1611",
+   "narrative": "The sea war cut both ways. In 1607 the Knights of Saint Stephen, led by Jacopo Inghirami, sacked Bona in what is now Algeria, killing 470 and taking 1,464 captives; Florence celebrated it in frescoes in the Palazzo Pitti. In 1611 Spanish galleys from Naples with the Knights of Malta raided the Kerkennah Islands off Tunisia and took almost 500 Muslim captives. The Knights of Saint Stephen may have captured about 14,000 Muslims between 1568 and 1634.",
+   "positions": {
+    "stephen-fleet": {
+     "at": [
+      7.9,
+      37.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "stephen-fleet",
+     "type": "attack",
+     "path": [
+      [
+       10.0,
+       38.6
+      ],
+      [
+       8.8,
+       37.9
+      ],
+      [
+       7.9,
+       37.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      6.405523,
+      36.178544
+     ],
+     "text": "Bona 1607: 470 killed, 1,464 taken",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1607,
+    "end": {
+     "year": 1611,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     36.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Order of Saint Stephen",
+     "wikidata": "Q426575",
+     "role": "sacked Bona in 1607"
+    }
+   ],
+   "features": {
+    "annaba": {
+     "active": true,
+     "state": "captured",
+     "by": "christians"
+    },
+    "kerkennah": {
+     "active": true,
+     "state": "captured",
+     "by": "christians"
+    }
+   }
+  },
+  {
+   "id": "sale",
+   "title": "Salé and Janszoon",
+   "time": "1618–1627",
+   "narrative": "Out on the Atlantic the Republic of Salé was a second base. Jan Janszoon, a Dutch privateer taken at the Canaries by Algerian corsairs in 1618, converted, took the name Murat Reis, and settled at Salé in 1619, where he became its pirate president, though largely ceremonially. English pirates unwelcome under James I also found markets and repair yards on the Barbary coast, and many converted. Salé's ships worked the Atlantic as Algiers' worked the Mediterranean.",
+   "positions": {
+    "stephen-fleet": {
+     "state": "hidden"
+    },
+    "sale-fleet": {
+     "at": [
+      -6.9,
+      34.1
+     ]
+    }
+   },
+   "date": {
+    "year": 1618,
+    "end": {
+     "year": 1627,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     40.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Jan Mourad Janszoon",
+     "wikidata": "Q544509",
+     "role": "Murat Reis"
+    },
+    {
+     "name": "Republic of Salé",
+     "wikidata": "Q2412900",
+     "role": "pirate city-state",
+     "show": true
+    }
+   ],
+   "features": {
+    "sale": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "iceland",
+   "title": "The Turkish Abductions",
+   "time": "June–July 1627",
+   "narrative": "In the summer of 1627 pirates from Algiers and Salé reached the farthest north any Barbary raiders are known to have gone. They struck Grindavík, the East Fjords and the Westman Islands of Iceland. About 51 people were killed and close to 400 were carried off to slavery. Ransoms were eventually paid, nine to eighteen years later, for the release of just 50 captives. Iceland remembers the event as Tyrkjaránið, though Turkish here meant Muslim of the Mediterranean in general. Janszoon is widely thought to have played a leading part.",
+   "positions": {
+    "sale-fleet": {
+     "at": [
+      -20.4,
+      63.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sale-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -6.9,
+       34.1
+      ],
+      [
+       -10.5,
+       36.5
+      ],
+      [
+       -12.0,
+       45.0
+      ],
+      [
+       -14.0,
+       55.0
+      ],
+      [
+       -18.5,
+       62.0
+      ],
+      [
+       -22.4,
+       63.76
+      ],
+      [
+       -20.4,
+       63.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -11.04344,
+      65.239592
+     ],
+     "text": "About 400 taken, 51 killed",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1627,
+    "month": 6,
+    "end": {
+     "year": 1627,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -17.0,
+     60.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Turkish Abductions",
+     "wikidata": "Q2149737",
+     "role": "the raid"
+    },
+    {
+     "name": "Iceland",
+     "wikidata": "Q189",
+     "role": "raided country"
+    },
+    {
+     "name": "Jan Mourad Janszoon",
+     "wikidata": "Q544509",
+     "role": "widely thought a leader"
+    }
+   ],
+   "features": {
+    "route-ice": {
+     "active": true,
+     "line": [
+      [
+       -6.9,
+       34.1
+      ],
+      [
+       -7.2186,
+       34.3225
+      ],
+      [
+       -7.5388,
+       34.5442
+      ],
+      [
+       -7.8608,
+       34.765
+      ],
+      [
+       -8.1845,
+       34.985
+      ],
+      [
+       -8.5099,
+       35.2041
+      ],
+      [
+       -8.8371,
+       35.4223
+      ],
+      [
+       -9.1661,
+       35.6397
+      ],
+      [
+       -9.4968,
+       35.8562
+      ],
+      [
+       -9.8294,
+       36.0717
+      ],
+      [
+       -10.1638,
+       36.2863
+      ],
+      [
+       -10.5,
+       36.5
+      ],
+      [
+       -10.5554,
+       36.8545
+      ],
+      [
+       -10.6114,
+       37.209
+      ],
+      [
+       -10.6679,
+       37.5635
+      ],
+      [
+       -10.7249,
+       37.9179
+      ],
+      [
+       -10.7824,
+       38.2723
+      ],
+      [
+       -10.8406,
+       38.6267
+      ],
+      [
+       -10.8993,
+       38.9811
+      ],
+      [
+       -10.9586,
+       39.3354
+      ],
+      [
+       -11.0185,
+       39.6897
+      ],
+      [
+       -11.079,
+       40.044
+      ],
+      [
+       -11.1402,
+       40.3982
+      ],
+      [
+       -11.202,
+       40.7524
+      ],
+      [
+       -11.2644,
+       41.1066
+      ],
+      [
+       -11.3276,
+       41.4607
+      ],
+      [
+       -11.3914,
+       41.8148
+      ],
+      [
+       -11.456,
+       42.1689
+      ],
+      [
+       -11.5212,
+       42.5229
+      ],
+      [
+       -11.5872,
+       42.8769
+      ],
+      [
+       -11.654,
+       43.2309
+      ],
+      [
+       -11.7216,
+       43.5848
+      ],
+      [
+       -11.7899,
+       43.9386
+      ],
+      [
+       -11.8591,
+       44.2925
+      ],
+      [
+       -11.9291,
+       44.6463
+      ],
+      [
+       -12.0,
+       45.0
+      ],
+      [
+       -12.0566,
+       45.3453
+      ],
+      [
+       -12.1138,
+       45.6906
+      ],
+      [
+       -12.1718,
+       46.0359
+      ],
+      [
+       -12.2305,
+       46.3812
+      ],
+      [
+       -12.2899,
+       46.7264
+      ],
+      [
+       -12.3501,
+       47.0716
+      ],
+      [
+       -12.4111,
+       47.4167
+      ],
+      [
+       -12.4729,
+       47.7618
+      ],
+      [
+       -12.5356,
+       48.1069
+      ],
+      [
+       -12.599,
+       48.452
+      ],
+      [
+       -12.6634,
+       48.797
+      ],
+      [
+       -12.7286,
+       49.142
+      ],
+      [
+       -12.7947,
+       49.4869
+      ],
+      [
+       -12.8618,
+       49.8318
+      ],
+      [
+       -12.9299,
+       50.1767
+      ],
+      [
+       -12.9989,
+       50.5215
+      ],
+      [
+       -13.069,
+       50.8663
+      ],
+      [
+       -13.1401,
+       51.211
+      ],
+      [
+       -13.2122,
+       51.5557
+      ],
+      [
+       -13.2855,
+       51.9004
+      ],
+      [
+       -13.3599,
+       52.245
+      ],
+      [
+       -13.4355,
+       52.5895
+      ],
+      [
+       -13.5122,
+       52.9341
+      ],
+      [
+       -13.5902,
+       53.2785
+      ],
+      [
+       -13.6695,
+       53.6229
+      ],
+      [
+       -13.7501,
+       53.9673
+      ],
+      [
+       -13.832,
+       54.3116
+      ],
+      [
+       -13.9153,
+       54.6558
+      ],
+      [
+       -14.0,
+       55.0
+      ],
+      [
+       -14.1772,
+       55.3365
+      ],
+      [
+       -14.3574,
+       55.6728
+      ],
+      [
+       -14.5408,
+       56.0088
+      ],
+      [
+       -14.7273,
+       56.3446
+      ],
+      [
+       -14.9172,
+       56.68
+      ],
+      [
+       -15.1105,
+       57.0152
+      ],
+      [
+       -15.3073,
+       57.35
+      ],
+      [
+       -15.5077,
+       57.6846
+      ],
+      [
+       -15.7118,
+       58.0188
+      ],
+      [
+       -15.9198,
+       58.3527
+      ],
+      [
+       -16.1318,
+       58.6862
+      ],
+      [
+       -16.3479,
+       59.0194
+      ],
+      [
+       -16.5682,
+       59.3522
+      ],
+      [
+       -16.7928,
+       59.6847
+      ],
+      [
+       -17.0219,
+       60.0167
+      ],
+      [
+       -17.2557,
+       60.3484
+      ],
+      [
+       -17.4943,
+       60.6796
+      ],
+      [
+       -17.7379,
+       61.0104
+      ],
+      [
+       -17.9866,
+       61.3407
+      ],
+      [
+       -18.2405,
+       61.6706
+      ],
+      [
+       -18.5,
+       62.0
+      ],
+      [
+       -19.0289,
+       62.2579
+      ],
+      [
+       -19.567,
+       62.5137
+      ],
+      [
+       -20.1143,
+       62.7674
+      ],
+      [
+       -20.6711,
+       63.019
+      ],
+      [
+       -21.2375,
+       63.2683
+      ],
+      [
+       -21.8137,
+       63.5153
+      ],
+      [
+       -22.4,
+       63.76
+      ],
+      [
+       -21.7262,
+       63.6098
+      ],
+      [
+       -21.0595,
+       63.4564
+      ],
+      [
+       -20.4,
+       63.3
+      ]
+     ]
+    },
+    "grindavik": {
+     "active": true,
+     "state": "captured",
+     "by": "corsairs"
+    },
+    "vestmann": {
+     "active": true,
+     "state": "captured",
+     "by": "corsairs"
+    },
+    "eastfjords": {
+     "active": true,
+     "state": "captured",
+     "by": "corsairs"
+    }
+   }
+  },
+  {
+   "id": "baltimore",
+   "title": "Baltimore",
+   "time": "June 1631",
+   "narrative": "In June 1631 Murat Reis, with corsairs from Algiers and armed Ottoman troops, stormed ashore at the little harbour village of Baltimore in County Cork. They took almost all the villagers away to slavery in North Africa. Some of the prisoners ended their days chained to galley oars, while women spent long years in harems. Only two of the captives ever returned to Ireland. Janszoon's career ran on: he held Lundy in the Bristol Channel as a base until 1632, until the Knights of Malta captured him off Tunis in 1635. He escaped in 1640.",
+   "positions": {
+    "sale-fleet": {
+     "state": "hidden"
+    },
+    "algiers-fleet": {
+     "at": [
+      -9.45,
+      51.44
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "algiers-fleet",
+     "type": "sail",
+     "path": [
+      [
+       3.059,
+       36.776
+      ],
+      [
+       -0.5,
+       36.4
+      ],
+      [
+       -2.2,
+       36.2
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -7.5,
+       36.4
+      ],
+      [
+       -9.4,
+       36.9
+      ],
+      [
+       -10.5,
+       42.0
+      ],
+      [
+       -11.5,
+       47.0
+      ],
+      [
+       -9.45,
+       51.44
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1631,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     -6.0,
+     46.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Sack of Baltimore",
+     "wikidata": "Q4118844",
+     "role": "the raid"
+    },
+    {
+     "name": "Jan Mourad Janszoon",
+     "wikidata": "Q544509",
+     "role": "Murat Reis"
+    },
+    {
+     "name": "Regency of Algiers",
+     "wikidata": "Q3045696",
+     "role": "home port of the raiders",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-ice": {
+     "active": false
+    },
+    "route-ire": {
+     "active": true,
+     "line": [
+      [
+       3.1,
+       36.9
+      ],
+      [
+       2.6977,
+       36.8498
+      ],
+      [
+       2.296,
+       36.7983
+      ],
+      [
+       1.8949,
+       36.7454
+      ],
+      [
+       1.4942,
+       36.6912
+      ],
+      [
+       1.0942,
+       36.6356
+      ],
+      [
+       0.6948,
+       36.5787
+      ],
+      [
+       0.2959,
+       36.5204
+      ],
+      [
+       -0.1024,
+       36.4609
+      ],
+      [
+       -0.5,
+       36.4
+      ],
+      [
+       -0.9258,
+       36.3523
+      ],
+      [
+       -1.3511,
+       36.303
+      ],
+      [
+       -1.7758,
+       36.2523
+      ],
+      [
+       -2.2,
+       36.2
+      ],
+      [
+       -2.6261,
+       36.174
+      ],
+      [
+       -3.052,
+       36.1465
+      ],
+      [
+       -3.4775,
+       36.1175
+      ],
+      [
+       -3.9027,
+       36.087
+      ],
+      [
+       -4.3276,
+       36.055
+      ],
+      [
+       -4.7521,
+       36.0215
+      ],
+      [
+       -5.1762,
+       35.9865
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -5.9782,
+       36.0424
+      ],
+      [
+       -6.3574,
+       36.1336
+      ],
+      [
+       -6.7374,
+       36.2236
+      ],
+      [
+       -7.1183,
+       36.3124
+      ],
+      [
+       -7.5,
+       36.4
+      ],
+      [
+       -7.878,
+       36.5024
+      ],
+      [
+       -8.257,
+       36.6036
+      ],
+      [
+       -8.637,
+       36.7036
+      ],
+      [
+       -9.018,
+       36.8024
+      ],
+      [
+       -9.4,
+       36.9
+      ],
+      [
+       -9.4685,
+       37.2403
+      ],
+      [
+       -9.5377,
+       37.5806
+      ],
+      [
+       -9.6075,
+       37.9208
+      ],
+      [
+       -9.678,
+       38.261
+      ],
+      [
+       -9.7491,
+       38.6011
+      ],
+      [
+       -9.8209,
+       38.9412
+      ],
+      [
+       -9.8933,
+       39.2813
+      ],
+      [
+       -9.9665,
+       39.6213
+      ],
+      [
+       -10.0404,
+       39.9613
+      ],
+      [
+       -10.1151,
+       40.3012
+      ],
+      [
+       -10.1905,
+       40.641
+      ],
+      [
+       -10.2667,
+       40.9809
+      ],
+      [
+       -10.3436,
+       41.3206
+      ],
+      [
+       -10.4214,
+       41.6603
+      ],
+      [
+       -10.5,
+       42.0
+      ],
+      [
+       -10.5616,
+       42.3336
+      ],
+      [
+       -10.6238,
+       42.6671
+      ],
+      [
+       -10.6867,
+       43.0007
+      ],
+      [
+       -10.7503,
+       43.3342
+      ],
+      [
+       -10.8146,
+       43.6676
+      ],
+      [
+       -10.8796,
+       44.001
+      ],
+      [
+       -10.9454,
+       44.3344
+      ],
+      [
+       -11.0119,
+       44.6678
+      ],
+      [
+       -11.0792,
+       45.0011
+      ],
+      [
+       -11.1472,
+       45.3343
+      ],
+      [
+       -11.2161,
+       45.6675
+      ],
+      [
+       -11.2858,
+       46.0007
+      ],
+      [
+       -11.3563,
+       46.3339
+      ],
+      [
+       -11.4277,
+       46.667
+      ],
+      [
+       -11.5,
+       47.0
+      ],
+      [
+       -11.3548,
+       47.3428
+      ],
+      [
+       -11.2077,
+       47.6853
+      ],
+      [
+       -11.0587,
+       48.0277
+      ],
+      [
+       -10.9077,
+       48.3699
+      ],
+      [
+       -10.7546,
+       48.7119
+      ],
+      [
+       -10.5995,
+       49.0537
+      ],
+      [
+       -10.4421,
+       49.3953
+      ],
+      [
+       -10.2826,
+       49.7366
+      ],
+      [
+       -10.1209,
+       50.0778
+      ],
+      [
+       -9.9568,
+       50.4187
+      ],
+      [
+       -9.7903,
+       50.7594
+      ],
+      [
+       -9.6214,
+       51.0998
+      ],
+      [
+       -9.45,
+       51.44
+      ]
+     ]
+    },
+    "baltimore": {
+     "active": true,
+     "state": "captured",
+     "by": "corsairs"
+    },
+    "lundy": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "penzance",
+   "title": "Penzance and the ransom economy",
+   "time": "1640",
+   "narrative": "England was hit as well. In 1640 Algerian corsairs raided Penzance and enslaved 60 men, women and children. Algiers held more than 20,000 captives at the time; the rich could buy release by ransom, the poor were condemned, and masters sometimes allowed freedom to those who professed Islam. Morocco's Sultan Moulay Ismail, the second Alawi ruler, did not take to the sea himself but encouraged and profited from the corsairs, especially the slaves they delivered.",
+   "positions": {
+    "algiers-fleet": {
+     "at": [
+      -5.5,
+      50.05
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "algiers-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -9.45,
+       51.44
+      ],
+      [
+       -8.0,
+       50.0
+      ],
+      [
+       -5.5,
+       50.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1640
+   },
+   "camera": {
+    "center": [
+     -6.0,
+     47.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Regency of Algiers",
+     "wikidata": "Q3045696",
+     "role": "home port of the raiders",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-ire": {
+     "line": [
+      [
+       3.1,
+       36.9
+      ],
+      [
+       2.6977,
+       36.8498
+      ],
+      [
+       2.296,
+       36.7983
+      ],
+      [
+       1.8949,
+       36.7454
+      ],
+      [
+       1.4942,
+       36.6912
+      ],
+      [
+       1.0942,
+       36.6356
+      ],
+      [
+       0.6948,
+       36.5787
+      ],
+      [
+       0.2959,
+       36.5204
+      ],
+      [
+       -0.1024,
+       36.4609
+      ],
+      [
+       -0.5,
+       36.4
+      ],
+      [
+       -0.9258,
+       36.3523
+      ],
+      [
+       -1.3511,
+       36.303
+      ],
+      [
+       -1.7758,
+       36.2523
+      ],
+      [
+       -2.2,
+       36.2
+      ],
+      [
+       -2.6261,
+       36.174
+      ],
+      [
+       -3.052,
+       36.1465
+      ],
+      [
+       -3.4775,
+       36.1175
+      ],
+      [
+       -3.9027,
+       36.087
+      ],
+      [
+       -4.3276,
+       36.055
+      ],
+      [
+       -4.7521,
+       36.0215
+      ],
+      [
+       -5.1762,
+       35.9865
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -5.9782,
+       36.0424
+      ],
+      [
+       -6.3574,
+       36.1336
+      ],
+      [
+       -6.7374,
+       36.2236
+      ],
+      [
+       -7.1183,
+       36.3124
+      ],
+      [
+       -7.5,
+       36.4
+      ],
+      [
+       -7.878,
+       36.5024
+      ],
+      [
+       -8.257,
+       36.6036
+      ],
+      [
+       -8.637,
+       36.7036
+      ],
+      [
+       -9.018,
+       36.8024
+      ],
+      [
+       -9.4,
+       36.9
+      ],
+      [
+       -9.4685,
+       37.2403
+      ],
+      [
+       -9.5377,
+       37.5806
+      ],
+      [
+       -9.6075,
+       37.9208
+      ],
+      [
+       -9.678,
+       38.261
+      ],
+      [
+       -9.7491,
+       38.6011
+      ],
+      [
+       -9.8209,
+       38.9412
+      ],
+      [
+       -9.8933,
+       39.2813
+      ],
+      [
+       -9.9665,
+       39.6213
+      ],
+      [
+       -10.0404,
+       39.9613
+      ],
+      [
+       -10.1151,
+       40.3012
+      ],
+      [
+       -10.1905,
+       40.641
+      ],
+      [
+       -10.2667,
+       40.9809
+      ],
+      [
+       -10.3436,
+       41.3206
+      ],
+      [
+       -10.4214,
+       41.6603
+      ],
+      [
+       -10.5,
+       42.0
+      ],
+      [
+       -10.5616,
+       42.3336
+      ],
+      [
+       -10.6238,
+       42.6671
+      ],
+      [
+       -10.6867,
+       43.0007
+      ],
+      [
+       -10.7503,
+       43.3342
+      ],
+      [
+       -10.8146,
+       43.6676
+      ],
+      [
+       -10.8796,
+       44.001
+      ],
+      [
+       -10.9454,
+       44.3344
+      ],
+      [
+       -11.0119,
+       44.6678
+      ],
+      [
+       -11.0792,
+       45.0011
+      ],
+      [
+       -11.1472,
+       45.3343
+      ],
+      [
+       -11.2161,
+       45.6675
+      ],
+      [
+       -11.2858,
+       46.0007
+      ],
+      [
+       -11.3563,
+       46.3339
+      ],
+      [
+       -11.4277,
+       46.667
+      ],
+      [
+       -11.5,
+       47.0
+      ],
+      [
+       -11.3548,
+       47.3428
+      ],
+      [
+       -11.2077,
+       47.6853
+      ],
+      [
+       -11.0587,
+       48.0277
+      ],
+      [
+       -10.9077,
+       48.3699
+      ],
+      [
+       -10.7546,
+       48.7119
+      ],
+      [
+       -10.5995,
+       49.0537
+      ],
+      [
+       -10.4421,
+       49.3953
+      ],
+      [
+       -10.2826,
+       49.7366
+      ],
+      [
+       -10.1209,
+       50.0778
+      ],
+      [
+       -9.9568,
+       50.4187
+      ],
+      [
+       -9.7903,
+       50.7594
+      ],
+      [
+       -9.6214,
+       51.0998
+      ],
+      [
+       -9.45,
+       51.44
+      ],
+      [
+       -9.1528,
+       51.1535
+      ],
+      [
+       -8.8593,
+       50.8662
+      ],
+      [
+       -8.5693,
+       50.5781
+      ],
+      [
+       -8.2829,
+       50.2894
+      ],
+      [
+       -8.0,
+       50.0
+      ],
+      [
+       -7.5005,
+       50.0143
+      ],
+      [
+       -7.0006,
+       50.0264
+      ],
+      [
+       -6.5006,
+       50.0364
+      ],
+      [
+       -6.0004,
+       50.0443
+      ],
+      [
+       -5.5,
+       50.05
+      ]
+     ]
+    },
+    "penzance": {
+     "active": true,
+     "state": "captured",
+     "by": "corsairs"
+    }
+   }
+  },
+  {
+   "id": "narborough",
+   "title": "Narborough's treaty",
+   "time": "1675",
+   "narrative": "The European answer was slow and mostly diplomatic. In 1675 a Royal Navy squadron under Sir John Narborough negotiated a lasting peace with Tunis, and after bombarding the city to induce compliance, with Tripoli. Peace with one regency did not bind another, nor stop captains who were at war on their own account. Through the following century, states such as Denmark-Norway ran redemption funds instead: its slave fund of 1715 ransomed 165 captives between 1716 and 1736.",
+   "positions": {
+    "rn-fleet": {
+     "at": [
+      10.5,
+      37.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "rn-fleet",
+     "type": "sail",
+     "path": [
+      [
+       0.0,
+       37.3
+      ],
+      [
+       5.0,
+       37.9
+      ],
+      [
+       10.5,
+       37.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1675
+   },
+   "camera": {
+    "center": [
+     10.0,
+     36.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Royal Navy",
+     "wikidata": "Q172771",
+     "role": "squadron under Narborough"
+    },
+    {
+     "name": "Tunis eyalet",
+     "wikidata": "Q20018403",
+     "role": "treaty with Britain",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-ire": {
+     "active": false
+    },
+    "tunis": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "portugal-treaty",
+   "title": "Portugal makes peace with Morocco",
+   "time": "1774–1798",
+   "narrative": "In 1774 the Portuguese crown signed a treaty with Morocco that ended raids from that country and opened Moroccan ports to the Portuguese Navy, which had been created in part against such attacks. Portugal then blocked the Strait of Gibraltar to corsair ships until it signed a truce with Algiers in 1793, which exposed American ships to attack. Raids on land went on: in 1798 Tunisians attacked an islet near Sardinia and took over 900 people into slavery.",
+   "positions": {
+    "rn-fleet": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1774,
+    "end": {
+     "year": 1798,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     0.0,
+     37.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Portugal",
+     "wikidata": "Q45",
+     "role": "treaty with Morocco, 1774",
+     "show": true
+    },
+    {
+     "name": "Sardinia",
+     "wikidata": "Q1462",
+     "role": "islet raided 1798"
+    }
+   ],
+   "features": {
+    "sale": {
+     "state": "held"
+    },
+    "tunis": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "us-tribute",
+   "title": "American tribute and the First Barbary War",
+   "time": "1794–1805",
+   "narrative": "Until 1776 British treaties had shielded American ships. After independence the corsairs attacked them, though Morocco recognised the United States in 1777 and signed a treaty in 1786. The threat led to the founding of the United States Navy in 1794. From 1795 the annual tribute to Algiers equalled 20% of federal expenditure. When Jefferson took office he sent a fleet in 1801 that bombarded fortified cities in what are now Libya, Tunisia and Algeria, extracting safe conduct. The First Barbary War ended in June 1805.",
+   "positions": {
+    "us-fleet": {
+     "at": [
+      13.3,
+      33.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -5.8,
+       36.0
+      ],
+      [
+       0.0,
+       37.2
+      ],
+      [
+       8.0,
+       38.0
+      ],
+      [
+       11.5,
+       37.8
+      ],
+      [
+       12.5,
+       35.0
+      ],
+      [
+       13.3,
+       33.15
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1794,
+    "end": {
+     "year": 1805,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     5.0,
+     36.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "First Barbary War",
+     "wikidata": "Q468293",
+     "role": "1801–1805"
+    },
+    {
+     "name": "Barbary Wars",
+     "wikidata": "Q807741",
+     "role": "series of two wars"
+    }
+   ],
+   "features": {
+    "route-us": {
+     "active": true,
+     "line": [
+      [
+       -5.8,
+       36.0
+      ],
+      [
+       -5.3918,
+       36.0949
+      ],
+      [
+       -4.9827,
+       36.1885
+      ],
+      [
+       -4.5726,
+       36.2806
+      ],
+      [
+       -4.1615,
+       36.3714
+      ],
+      [
+       -3.7495,
+       36.4607
+      ],
+      [
+       -3.3365,
+       36.5487
+      ],
+      [
+       -2.9226,
+       36.6351
+      ],
+      [
+       -2.5077,
+       36.7202
+      ],
+      [
+       -2.092,
+       36.8038
+      ],
+      [
+       -1.6754,
+       36.886
+      ],
+      [
+       -1.2578,
+       36.9667
+      ],
+      [
+       -0.8394,
+       37.0459
+      ],
+      [
+       -0.4201,
+       37.1237
+      ],
+      [
+       0.0,
+       37.2
+      ],
+      [
+       0.4395,
+       37.2585
+      ],
+      [
+       0.8797,
+       37.3154
+      ],
+      [
+       1.3205,
+       37.3707
+      ],
+      [
+       1.762,
+       37.4243
+      ],
+      [
+       2.2041,
+       37.4762
+      ],
+      [
+       2.6469,
+       37.5266
+      ],
+      [
+       3.0902,
+       37.5752
+      ],
+      [
+       3.534,
+       37.6222
+      ],
+      [
+       3.9785,
+       37.6676
+      ],
+      [
+       4.4234,
+       37.7112
+      ],
+      [
+       4.8689,
+       37.7532
+      ],
+      [
+       5.3149,
+       37.7936
+      ],
+      [
+       5.7613,
+       37.8322
+      ],
+      [
+       6.2082,
+       37.8691
+      ],
+      [
+       6.6555,
+       37.9044
+      ],
+      [
+       7.1033,
+       37.938
+      ],
+      [
+       7.5515,
+       37.9698
+      ],
+      [
+       8.0,
+       38.0
+      ],
+      [
+       8.4385,
+       37.9807
+      ],
+      [
+       8.8767,
+       37.9597
+      ],
+      [
+       9.3147,
+       37.9372
+      ],
+      [
+       9.7524,
+       37.913
+      ],
+      [
+       10.1898,
+       37.8871
+      ],
+      [
+       10.6269,
+       37.8597
+      ],
+      [
+       11.0636,
+       37.8307
+      ],
+      [
+       11.5,
+       37.8
+      ],
+      [
+       11.6148,
+       37.4893
+      ],
+      [
+       11.7286,
+       37.1785
+      ],
+      [
+       11.8414,
+       36.8676
+      ],
+      [
+       11.9534,
+       36.5566
+      ],
+      [
+       12.0644,
+       36.2455
+      ],
+      [
+       12.1746,
+       35.9343
+      ],
+      [
+       12.2839,
+       35.6229
+      ],
+      [
+       12.3924,
+       35.3115
+      ],
+      [
+       12.5,
+       35.0
+      ],
+      [
+       12.6358,
+       34.692
+      ],
+      [
+       12.7706,
+       34.3839
+      ],
+      [
+       12.9044,
+       34.0756
+      ],
+      [
+       13.0372,
+       33.7672
+      ],
+      [
+       13.1691,
+       33.4587
+      ],
+      [
+       13.3,
+       33.15
+      ]
+     ]
+    },
+    "tripoli": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "second-war",
+   "title": "The Second Barbary War",
+   "time": "June 1815",
+   "narrative": "The corsairs resumed attacks on American vessels during the War of 1812, with British encouragement. Once peace with Britain returned, President Madison directed forces against the Barbary states in the Second Barbary War. It lasted only three days and ended on 19 June 1815. The United States no longer owed tribute and gained full shipping rights in the Mediterranean, and incidents of piracy fell sharply. With the Napoleonic Wars over, Britain also no longer needed the regencies as a source of supplies for Gibraltar and its fleet.",
+   "positions": {
+    "us-fleet": {
+     "state": "hidden"
+    },
+    "us2-fleet": {
+     "at": [
+      3.1,
+      36.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us2-fleet",
+     "type": "attack",
+     "path": [
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       0.0,
+       37.2
+      ],
+      [
+       3.1,
+       36.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1815,
+    "month": 6,
+    "end": {
+     "year": 1815,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     36.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Second Barbary War",
+     "wikidata": "Q233505",
+     "role": "June 1815"
+    },
+    {
+     "name": "Regency of Algiers",
+     "wikidata": "Q3045696",
+     "role": "the target",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-us": {
+     "active": false
+    },
+    "tripoli": {
+     "state": "held"
+    },
+    "route-us2": {
+     "active": true,
+     "line": [
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -5.1758,
+       36.0554
+      ],
+      [
+       -4.7504,
+       36.1592
+      ],
+      [
+       -4.324,
+       36.2616
+      ],
+      [
+       -3.8964,
+       36.3624
+      ],
+      [
+       -3.4677,
+       36.4617
+      ],
+      [
+       -3.038,
+       36.5595
+      ],
+      [
+       -2.6071,
+       36.6557
+      ],
+      [
+       -2.1752,
+       36.7503
+      ],
+      [
+       -1.7422,
+       36.8434
+      ],
+      [
+       -1.3082,
+       36.935
+      ],
+      [
+       -0.8732,
+       37.0249
+      ],
+      [
+       -0.4371,
+       37.1133
+      ],
+      [
+       0.0,
+       37.2
+      ],
+      [
+       0.4441,
+       37.1692
+      ],
+      [
+       0.8878,
+       37.1368
+      ],
+      [
+       1.3311,
+       37.1027
+      ],
+      [
+       1.774,
+       37.067
+      ],
+      [
+       2.2164,
+       37.0297
+      ],
+      [
+       2.6584,
+       36.9906
+      ],
+      [
+       3.1,
+       36.95
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "exmouth",
+   "title": "Exmouth at Algiers",
+   "time": "27 August 1816",
+   "narrative": "The dey's treaty broke down when Algiers massacred 200 Corsican, Sicilian and Sardinian fishermen under British protection. On 27 August 1816 an Anglo-Dutch fleet under Admiral Edward Pellew, Lord Exmouth, bombarded the ships and harbour defences. Allied casualties were about 900 dead and wounded, and the fight was reckoned fiercer than Trafalgar. After a second bombardment was threatened the dey capitulated, freed around 3,000 slaves and signed against enslaving Europeans. Raiding resumed on a smaller scale until a British fleet under Neale threatened Algiers again in 1824.",
+   "positions": {
+    "us2-fleet": {
+     "state": "hidden"
+    },
+    "allied-fleet": {
+     "at": [
+      3.1,
+      36.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "allied-fleet",
+     "type": "attack",
+     "path": [
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       0.0,
+       37.2
+      ],
+      [
+       3.1,
+       36.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1816,
+    "month": 8,
+    "end": {
+     "year": 1816,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     36.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Bombardment of Algiers (1816)",
+     "wikidata": "Q891806",
+     "role": "the bombardment"
+    },
+    {
+     "name": "Edward Pellew, 1st Viscount Exmouth",
+     "wikidata": "Q335338",
+     "role": "commander"
+    },
+    {
+     "name": "Royal Navy",
+     "wikidata": "Q172771",
+     "role": "British share of the fleet"
+    },
+    {
+     "name": "Regency of Algiers",
+     "wikidata": "Q3045696",
+     "role": "bombarded",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-us2": {
+     "active": false
+    },
+    "algiers": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "french",
+   "title": "France ends the Algerian base",
+   "time": "1830",
+   "narrative": "Corsair activity based at Algiers did not entirely cease until France conquered the regency in 1830. The conquest began in June and the regency's sovereign period ended on 5 July 1830. Some later pressure fell on Morocco: Sweden-Norway and Denmark forced a treaty in 1843–45 to end the annual tribute they paid, and the last bombardment of a Moroccan city for piracy was at Salé in 1851, after this story's span. Historians estimate 1 to 1.25 million Europeans were enslaved across the whole period, a figure contested.",
+   "positions": {
+    "allied-fleet": {
+     "state": "hidden"
+    },
+    "french-fleet": {
+     "at": [
+      2.9,
+      36.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "french-fleet",
+     "type": "landing",
+     "path": [
+      [
+       0.0,
+       38.0
+      ],
+      [
+       2.9,
+       36.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1830,
+    "month": 6,
+    "end": {
+     "year": 1830,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     36.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "French conquest of Algeria",
+     "wikidata": "Q2629782",
+     "role": "ended corsair Algiers"
+    },
+    {
+     "name": "France",
+     "wikidata": "Q142",
+     "role": "conqueror"
+    },
+    {
+     "name": "Regency of Algiers",
+     "wikidata": "Q3045696",
+     "role": "ended 5 July 1830",
+     "show": true
+    }
+   ],
+   "features": {
+    "algiers": {
+     "state": "captured",
+     "by": "french"
+    }
+   }
+  }
+ ]
+}

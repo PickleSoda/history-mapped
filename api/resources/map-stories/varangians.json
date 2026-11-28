@@ -1,0 +1,4913 @@
+{
+ "schema": 3,
+ "slug": "varangians",
+ "kind": "migration",
+ "entity": {
+  "name": "Varangians",
+  "wikidata": "Q48343"
+ },
+ "title": "The Varangians on the Eastern Rivers, c. 800-1050",
+ "date_label": "c. 800-1050",
+ "year": 800,
+ "period": {
+  "start": {
+   "year": 800
+  },
+  "end": {
+   "year": 1050
+  }
+ },
+ "camera": {
+  "center": [
+   32.0,
+   52.0
+  ],
+  "zoom": 3.2
+ },
+ "intro": "From about the 750s Scandinavian settlers, mostly Swedes, moved east across the Baltic and up the rivers of what is now\n        Russia, Belarus and Ukraine. They traded furs, honey, slaves and amber, raided when the chance came, and served as\n        mercenaries. Two river systems carried them. The Volga led to the Caspian and the silver of the Abbasid world. The\n        Dnieper led to the Black Sea and Constantinople. Over these centuries they helped form the Rus' and the state of Kievan\n        Rus', and some became guardsmen of the Byzantine emperors. The story follows the routes step by step, from the first\n        settlement at Ladoga to the last Scandinavian attempt to reopen the Caspian road in 1041.",
+ "outcome": "The Varangians merged with Slavic society and gave Kievan Rus' its ruling line, while the Volga route faded and the\n        Dnieper became the main road to Byzantium.",
+ "uncertainty": "All routes are reconstructed and conjectural: the Baltic and Neva leg, the Volga and Caspian lines, the Dnieper\n        and Black Sea lines, the Barda, Danube and Sasireti legs. Itil and Sasireti are placed approximately. The trade, tribute and\n        Rus' regions are rough hulls. The Primary Chronicle was written in the 12th century, so dates such as 859, 862, 882 and 907 are\n        traditional. Whether a Rus' Khaganate existed is disputed. The Varangians and Rus' were not always separate in the\n        sources. The Guard step uses a rounded date.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Trade route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Raid or campaign route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Area of influence (approx.)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Varangians - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Varangians",
+   "kind": "web"
+  },
+  {
+   "title": "Volga trade route - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Volga_trade_route",
+   "kind": "web"
+  },
+  {
+   "title": "Rus' Khaganate - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rus%27_Khaganate",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "rus",
+   "name": "Varangians and Rus'",
+   "color": "#b45309",
+   "polity": {
+    "name": "Kievan Rus'",
+    "wikidata": "Q1108445"
+   }
+  },
+  {
+   "id": "byz",
+   "name": "Byzantine Empire",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Byzantine Empire",
+    "wikidata": "Q12544"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "traders",
+   "side": "rus",
+   "kind": "caravan",
+   "label": "Rus' merchants"
+  },
+  {
+   "id": "fleet",
+   "side": "rus",
+   "kind": "fleet",
+   "label": "Rus' fleet"
+  },
+  {
+   "id": "raiders",
+   "side": "rus",
+   "kind": "fleet",
+   "label": "Caspian raiders"
+  },
+  {
+   "id": "host",
+   "side": "rus",
+   "kind": "army",
+   "label": "Sviatoslav's host"
+  },
+  {
+   "id": "guard",
+   "side": "byz",
+   "kind": "group",
+   "label": "Varangian Guard"
+  },
+  {
+   "id": "ingvar",
+   "side": "rus",
+   "kind": "expedition",
+   "label": "Ingvar's expedition"
+  }
+ ],
+ "features": [
+  {
+   "id": "ladoga",
+   "kind": "town",
+   "label": "Staraya Ladoga",
+   "at": [
+    32.296,
+    59.999
+   ],
+   "active": false,
+   "entity": {
+    "name": "Staraya Ladoga",
+    "wikidata": "Q216794"
+   }
+  },
+  {
+   "id": "novgorod",
+   "kind": "city",
+   "label": "Novgorod",
+   "at": [
+    31.276,
+    58.521
+   ],
+   "active": false,
+   "entity": {
+    "name": "Veliky Novgorod",
+    "wikidata": "Q2235"
+   }
+  },
+  {
+   "id": "kyiv",
+   "kind": "city",
+   "label": "Kyiv",
+   "at": [
+    30.524,
+    50.45
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kyiv",
+    "wikidata": "Q1899"
+   }
+  },
+  {
+   "id": "cpl",
+   "kind": "city",
+   "label": "Constantinople",
+   "at": [
+    28.976,
+    41.012
+   ],
+   "active": false,
+   "entity": {
+    "name": "Constantinople",
+    "wikidata": "Q16869"
+   }
+  },
+  {
+   "id": "birka",
+   "kind": "market",
+   "label": "Birka",
+   "at": [
+    17.545,
+    59.333
+   ],
+   "active": false,
+   "entity": {
+    "name": "Birka"
+   }
+  },
+  {
+   "id": "visby",
+   "kind": "port",
+   "label": "Gotland (Visby)",
+   "at": [
+    18.298,
+    57.638
+   ],
+   "active": false,
+   "entity": {
+    "name": "Visby"
+   }
+  },
+  {
+   "id": "gnezdovo",
+   "kind": "market",
+   "label": "Gnyozdovo",
+   "at": [
+    31.864,
+    54.783
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gnyozdovo"
+   }
+  },
+  {
+   "id": "bulgar",
+   "kind": "market",
+   "label": "Bulgar",
+   "at": [
+    49.054,
+    54.977
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bulgar"
+   }
+  },
+  {
+   "id": "itil",
+   "kind": "market",
+   "label": "Itil (approximate)",
+   "at": [
+    47.6,
+    46.3
+   ],
+   "active": false,
+   "entity": {
+    "name": "Itil"
+   }
+  },
+  {
+   "id": "baghdad",
+   "kind": "market",
+   "label": "Baghdad",
+   "at": [
+    44.387,
+    33.306
+   ],
+   "active": false,
+   "entity": {
+    "name": "Baghdad"
+   }
+  },
+  {
+   "id": "gorgan",
+   "kind": "port",
+   "label": "Gorgan",
+   "at": [
+    54.439,
+    36.838
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gorgan"
+   }
+  },
+  {
+   "id": "barda",
+   "kind": "town",
+   "label": "Barda",
+   "at": [
+    47.125,
+    40.381
+   ],
+   "active": false,
+   "entity": {
+    "name": "Barda"
+   }
+  },
+  {
+   "id": "ingelheim",
+   "kind": "town",
+   "label": "Ingelheim",
+   "at": [
+    8.055,
+    49.975
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ingelheim"
+   }
+  },
+  {
+   "id": "amastris",
+   "kind": "port",
+   "label": "Amastris",
+   "at": [
+    32.387,
+    41.749
+   ],
+   "active": false,
+   "entity": {
+    "name": "Amastris"
+   }
+  },
+  {
+   "id": "sasireti",
+   "kind": "site",
+   "label": "Sasireti (approximate)",
+   "at": [
+    43.1,
+    42.0
+   ],
+   "entity": {
+    "name": "Battle of Sasireti"
+   },
+   "active": false
+  },
+  {
+   "id": "routebaltic",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Baltic and Neva leg",
+   "line": [
+    [
+     17.545,
+     59.333
+    ],
+    [
+     18.8717,
+     59.2354
+    ],
+    [
+     20.1904,
+     59.1243
+    ],
+    [
+     21.5,
+     59.0
+    ],
+    [
+     22.6483,
+     59.277
+    ],
+    [
+     23.815,
+     59.5438
+    ],
+    [
+     25.0,
+     59.8
+    ],
+    [
+     26.6264,
+     59.8868
+    ],
+    [
+     28.2604,
+     59.9536
+    ],
+    [
+     29.9,
+     60.0
+    ],
+    [
+     31.0,
+     60.2
+    ],
+    [
+     32.296,
+     59.999
+    ],
+    [
+     32.0,
+     59.2
+    ],
+    [
+     31.276,
+     58.521
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routevolga",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Volga route to the Caspian",
+   "line": [
+    [
+     31.276,
+     58.521
+    ],
+    [
+     31.73,
+     58.3399
+    ],
+    [
+     32.1794,
+     58.1573
+    ],
+    [
+     32.6241,
+     57.973
+    ],
+    [
+     33.0643,
+     57.7873
+    ],
+    [
+     33.5,
+     57.6
+    ],
+    [
+     33.9873,
+     57.4637
+    ],
+    [
+     34.4709,
+     57.3255
+    ],
+    [
+     34.9509,
+     57.1855
+    ],
+    [
+     35.4273,
+     57.0436
+    ],
+    [
+     35.9,
+     56.9
+    ],
+    [
+     36.462,
+     57.0077
+    ],
+    [
+     37.0272,
+     57.1129
+    ],
+    [
+     37.5956,
+     57.2155
+    ],
+    [
+     38.1672,
+     57.3156
+    ],
+    [
+     38.7418,
+     57.413
+    ],
+    [
+     39.3194,
+     57.5078
+    ],
+    [
+     39.9,
+     57.6
+    ],
+    [
+     40.4282,
+     57.4449
+    ],
+    [
+     40.9519,
+     57.2877
+    ],
+    [
+     41.471,
+     57.1283
+    ],
+    [
+     41.9858,
+     56.9668
+    ],
+    [
+     42.496,
+     56.8031
+    ],
+    [
+     43.0018,
+     56.6374
+    ],
+    [
+     43.5031,
+     56.4697
+    ],
+    [
+     44.0,
+     56.3
+    ],
+    [
+     44.5783,
+     56.1634
+    ],
+    [
+     45.1525,
+     56.0241
+    ],
+    [
+     45.7225,
+     55.8822
+    ],
+    [
+     46.2884,
+     55.7377
+    ],
+    [
+     46.85,
+     55.5906
+    ],
+    [
+     47.4074,
+     55.4409
+    ],
+    [
+     47.9605,
+     55.2888
+    ],
+    [
+     48.5094,
+     55.1341
+    ],
+    [
+     49.054,
+     54.977
+    ],
+    [
+     49.1666,
+     54.6618
+    ],
+    [
+     49.2774,
+     54.3465
+    ],
+    [
+     49.3866,
+     54.0311
+    ],
+    [
+     49.4941,
+     53.7156
+    ],
+    [
+     49.6,
+     53.4
+    ],
+    [
+     49.4165,
+     53.1009
+    ],
+    [
+     49.2356,
+     52.8016
+    ],
+    [
+     49.0571,
+     52.502
+    ],
+    [
+     48.8811,
+     52.2021
+    ],
+    [
+     48.7074,
+     51.9019
+    ],
+    [
+     48.536,
+     51.6015
+    ],
+    [
+     48.3669,
+     51.3009
+    ],
+    [
+     48.2,
+     51.0
+    ],
+    [
+     48.0005,
+     50.6679
+    ],
+    [
+     47.8038,
+     50.3355
+    ],
+    [
+     47.6099,
+     50.0028
+    ],
+    [
+     47.4186,
+     49.6698
+    ],
+    [
+     47.2299,
+     49.3364
+    ],
+    [
+     47.0438,
+     49.0027
+    ],
+    [
+     46.8601,
+     48.6688
+    ],
+    [
+     46.6789,
+     48.3345
+    ],
+    [
+     46.5,
+     48.0
+    ],
+    [
+     46.6883,
+     47.7174
+    ],
+    [
+     46.8745,
+     47.4345
+    ],
+    [
+     47.0588,
+     47.1513
+    ],
+    [
+     47.2411,
+     46.8678
+    ],
+    [
+     47.4215,
+     46.5841
+    ],
+    [
+     47.6,
+     46.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routednieper",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Dnieper route",
+   "line": [
+    [
+     31.276,
+     58.521
+    ],
+    [
+     31.2487,
+     58.1758
+    ],
+    [
+     31.222,
+     57.8305
+    ],
+    [
+     31.1957,
+     57.4853
+    ],
+    [
+     31.17,
+     57.14
+    ],
+    [
+     31.4447,
+     56.8332
+    ],
+    [
+     31.715,
+     56.5257
+    ],
+    [
+     31.9808,
+     56.2177
+    ],
+    [
+     32.2425,
+     55.9091
+    ],
+    [
+     32.5,
+     55.6
+    ],
+    [
+     32.2851,
+     55.328
+    ],
+    [
+     32.0731,
+     55.0557
+    ],
+    [
+     31.864,
+     54.783
+    ],
+    [
+     31.3737,
+     54.6906
+    ],
+    [
+     30.8857,
+     54.5963
+    ],
+    [
+     30.4,
+     54.5
+    ],
+    [
+     30.3472,
+     54.1626
+    ],
+    [
+     30.2952,
+     53.8251
+    ],
+    [
+     30.244,
+     53.4877
+    ],
+    [
+     30.1937,
+     53.1502
+    ],
+    [
+     30.1442,
+     52.8127
+    ],
+    [
+     30.0954,
+     52.4751
+    ],
+    [
+     30.0473,
+     52.1376
+    ],
+    [
+     30.0,
+     51.8
+    ],
+    [
+     30.1339,
+     51.4627
+    ],
+    [
+     30.2658,
+     51.1253
+    ],
+    [
+     30.3958,
+     50.7877
+    ],
+    [
+     30.524,
+     50.45
+    ],
+    [
+     30.8616,
+     50.2107
+    ],
+    [
+     31.1958,
+     49.9704
+    ],
+    [
+     31.5268,
+     49.7292
+    ],
+    [
+     31.8544,
+     49.487
+    ],
+    [
+     32.1788,
+     49.244
+    ],
+    [
+     32.5,
+     49.0
+    ],
+    [
+     32.9246,
+     48.8121
+    ],
+    [
+     33.3459,
+     48.6227
+    ],
+    [
+     33.7641,
+     48.4318
+    ],
+    [
+     34.1792,
+     48.2393
+    ],
+    [
+     34.5912,
+     48.0454
+    ],
+    [
+     35.0,
+     47.85
+    ],
+    [
+     34.6601,
+     47.6441
+    ],
+    [
+     34.3228,
+     47.4372
+    ],
+    [
+     33.9882,
+     47.2293
+    ],
+    [
+     33.6562,
+     47.0205
+    ],
+    [
+     33.3268,
+     46.8107
+    ],
+    [
+     33.0,
+     46.6
+    ],
+    [
+     32.4988,
+     46.5355
+    ],
+    [
+     31.9988,
+     46.4688
+    ],
+    [
+     31.5,
+     46.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routecpl",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Black Sea to Constantinople",
+   "line": [
+    [
+     30.524,
+     50.45
+    ],
+    [
+     31.1958,
+     49.9704
+    ],
+    [
+     31.8544,
+     49.487
+    ],
+    [
+     32.5,
+     49.0
+    ],
+    [
+     33.3459,
+     48.6227
+    ],
+    [
+     34.1792,
+     48.2393
+    ],
+    [
+     35.0,
+     47.85
+    ],
+    [
+     34.3228,
+     47.4372
+    ],
+    [
+     33.6562,
+     47.0205
+    ],
+    [
+     33.0,
+     46.6
+    ],
+    [
+     32.2486,
+     46.5025
+    ],
+    [
+     31.5,
+     46.4
+    ],
+    [
+     30.945,
+     45.9013
+    ],
+    [
+     30.4,
+     45.4
+    ],
+    [
+     30.0969,
+     44.8004
+    ],
+    [
+     29.8,
+     44.2
+    ],
+    [
+     28.992,
+     43.6028
+    ],
+    [
+     28.2,
+     43.0
+    ],
+    [
+     28.1496,
+     42.5
+    ],
+    [
+     28.1,
+     42.0
+    ],
+    [
+     28.6031,
+     41.6011
+    ],
+    [
+     29.1,
+     41.2
+    ],
+    [
+     28.976,
+     41.012
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routebarda",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Raid to Barda",
+   "line": [
+    [
+     47.6,
+     46.3
+    ],
+    [
+     48.0761,
+     45.7352
+    ],
+    [
+     48.5427,
+     45.1686
+    ],
+    [
+     49.0,
+     44.6
+    ],
+    [
+     48.7563,
+     43.7532
+    ],
+    [
+     48.5194,
+     42.9058
+    ],
+    [
+     48.289,
+     42.058
+    ],
+    [
+     49.0378,
+     41.5434
+    ],
+    [
+     49.7747,
+     41.024
+    ],
+    [
+     50.5,
+     40.5
+    ],
+    [
+     49.4985,
+     40.4043
+    ],
+    [
+     48.5,
+     40.3
+    ],
+    [
+     47.8129,
+     40.3425
+    ],
+    [
+     47.125,
+     40.381
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routebalkans",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Sviatoslav to the Danube",
+   "line": [
+    [
+     30.524,
+     50.45
+    ],
+    [
+     30.7239,
+     50.1607
+    ],
+    [
+     30.9214,
+     49.871
+    ],
+    [
+     31.1166,
+     49.581
+    ],
+    [
+     31.3094,
+     49.2906
+    ],
+    [
+     31.5,
+     49.0
+    ],
+    [
+     31.6482,
+     48.6863
+    ],
+    [
+     31.7945,
+     48.3723
+    ],
+    [
+     31.939,
+     48.0582
+    ],
+    [
+     32.0818,
+     47.7439
+    ],
+    [
+     32.2229,
+     47.4294
+    ],
+    [
+     32.3623,
+     47.1148
+    ],
+    [
+     32.5,
+     46.8
+    ],
+    [
+     32.1046,
+     46.5754
+    ],
+    [
+     31.7125,
+     46.3494
+    ],
+    [
+     31.3237,
+     46.1221
+    ],
+    [
+     30.9381,
+     45.8935
+    ],
+    [
+     30.5556,
+     45.6636
+    ],
+    [
+     30.1762,
+     45.4324
+    ],
+    [
+     29.8,
+     45.2
+    ],
+    [
+     29.4599,
+     44.9691
+    ],
+    [
+     29.1226,
+     44.7372
+    ],
+    [
+     28.788,
+     44.5044
+    ],
+    [
+     28.456,
+     44.2705
+    ],
+    [
+     28.1267,
+     44.0357
+    ],
+    [
+     27.8,
+     43.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routeingvar",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Ingvar's voyage",
+   "line": [
+    [
+     47.6,
+     46.3
+    ],
+    [
+     48.0761,
+     45.7352
+    ],
+    [
+     48.5427,
+     45.1686
+    ],
+    [
+     49.0,
+     44.6
+    ],
+    [
+     48.7563,
+     43.7532
+    ],
+    [
+     48.5194,
+     42.9058
+    ],
+    [
+     48.289,
+     42.058
+    ],
+    [
+     49.0378,
+     41.5434
+    ],
+    [
+     49.7747,
+     41.024
+    ],
+    [
+     50.5,
+     40.5
+    ],
+    [
+     49.4985,
+     40.4043
+    ],
+    [
+     48.5,
+     40.3
+    ],
+    [
+     47.8129,
+     40.3425
+    ],
+    [
+     47.125,
+     40.381
+    ],
+    [
+     46.0674,
+     40.6954
+    ],
+    [
+     45.0,
+     41.0
+    ],
+    [
+     44.0573,
+     41.5039
+    ],
+    [
+     43.1,
+     42.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "tributezone",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Lands paying tribute (approx.)",
+   "area": [
+    [
+     36.1091,
+     58.8254
+    ],
+    [
+     33.9213,
+     56.7237
+    ],
+    [
+     33.5635,
+     56.642
+    ],
+    [
+     33.3045,
+     56.6566
+    ],
+    [
+     32.9841,
+     56.7765
+    ],
+    [
+     28.4728,
+     59.5581
+    ],
+    [
+     28.2855,
+     59.8167
+    ],
+    [
+     28.5172,
+     60.0663
+    ],
+    [
+     28.8958,
+     60.1559
+    ],
+    [
+     32.5243,
+     60.3403
+    ],
+    [
+     36.0713,
+     59.2082
+    ],
+    [
+     36.1976,
+     59.0195
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rus"
+  },
+  {
+   "id": "tradezone",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Volga trade reach (approx.)",
+   "area": [
+    [
+     44.8263,
+     33.0521
+    ],
+    [
+     44.5945,
+     32.892
+    ],
+    [
+     44.2977,
+     32.8627
+    ],
+    [
+     44.0288,
+     32.9734
+    ],
+    [
+     43.8724,
+     33.1894
+    ],
+    [
+     30.5085,
+     58.3291
+    ],
+    [
+     30.4726,
+     58.6824
+    ],
+    [
+     30.9431,
+     58.9357
+    ],
+    [
+     31.4605,
+     58.9574
+    ],
+    [
+     49.4097,
+     55.3781
+    ],
+    [
+     49.8027,
+     55.1082
+    ],
+    [
+     51.5633,
+     40.3663
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rus"
+  },
+  {
+   "id": "ruscore",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Rus' lands (approx.)",
+   "area": [
+    [
+     31.29,
+     50.2227
+    ],
+    [
+     30.9618,
+     49.989
+    ],
+    [
+     30.3253,
+     49.9256
+    ],
+    [
+     29.8031,
+     50.169
+    ],
+    [
+     29.6778,
+     50.4732
+    ],
+    [
+     30.2445,
+     58.5489
+    ],
+    [
+     30.4578,
+     58.8528
+    ],
+    [
+     31.1809,
+     59.0583
+    ],
+    [
+     31.6007,
+     59.0336
+    ],
+    [
+     32.1075,
+     58.8435
+    ],
+    [
+     34.8092,
+     56.8054
+    ],
+    [
+     34.9769,
+     56.5215
+    ],
+    [
+     32.1217,
+     51.3375
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rus"
+  },
+  {
+   "id": "guardzone",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Constantinople and the Guard",
+   "area": [
+    [
+     29.2557,
+     40.8442
+    ],
+    [
+     29.0056,
+     40.7431
+    ],
+    [
+     28.7958,
+     40.7791
+    ],
+    [
+     28.6881,
+     40.8524
+    ],
+    [
+     27.6734,
+     41.8826
+    ],
+    [
+     27.6401,
+     42.0358
+    ],
+    [
+     27.7773,
+     42.2133
+    ],
+    [
+     27.9728,
+     42.269
+    ],
+    [
+     28.1127,
+     42.2565
+    ],
+    [
+     29.7184,
+     41.8549
+    ],
+    [
+     29.885,
+     41.7658
+    ],
+    [
+     29.9595,
+     41.6235
+    ],
+    [
+     29.9185,
+     41.4737
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "byz"
+  }
+ ],
+ "steps": [
+  {
+   "id": "ladoga",
+   "title": "Norse colonists on the Volkhov",
+   "time": "From about 800",
+   "narrative": "Scandinavian settlers, mostly from the Swedish lands, pushed across the Baltic and up the Neva into Lake Ladoga. The sources date the first settlement at Aldeigja, now Staraya Ladoga, to the 750s, so the story opens with that foothold already in place. It was the first node on a chain that would link the Baltic with the Caspian and Black seas. Colonists mixed with Slavic and Finnic neighbours, and the people later called Rus' took shape in these settlements. Some historians posit a Rus' Khaganate in the 800s; others reject it as a historiographical phantom.",
+   "positions": {
+    "traders": {
+     "at": [
+      32.296,
+      59.999
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "traders",
+     "type": "migrate",
+     "path": [
+      [
+       17.545,
+       59.333
+      ],
+      [
+       21.5,
+       59.0
+      ],
+      [
+       25.0,
+       59.8
+      ],
+      [
+       29.9,
+       60.0
+      ],
+      [
+       31.0,
+       60.2
+      ],
+      [
+       32.296,
+       59.999
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 800,
+    "end": {
+     "year": 850
+    }
+   },
+   "camera": {
+    "center": [
+     27.0,
+     59.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Varangians",
+     "wikidata": "Q48343",
+     "role": "Norse settlers and traders",
+     "show": false
+    },
+    {
+     "name": "Rus' Khaganate",
+     "wikidata": "Q1618896",
+     "role": "hypothetical polity"
+    },
+    {
+     "name": "Staraya Ladoga",
+     "wikidata": "Q216794",
+     "role": "first node"
+    }
+   ],
+   "features": {
+    "routebaltic": {
+     "active": true,
+     "line": [
+      [
+       17.545,
+       59.333
+      ],
+      [
+       18.2093,
+       59.2859
+      ],
+      [
+       18.8717,
+       59.2354
+      ],
+      [
+       19.5321,
+       59.1815
+      ],
+      [
+       20.1904,
+       59.1243
+      ],
+      [
+       20.8464,
+       59.0638
+      ],
+      [
+       21.5,
+       59.0
+      ],
+      [
+       22.0718,
+       59.1398
+      ],
+      [
+       22.6483,
+       59.277
+      ],
+      [
+       23.2293,
+       59.4117
+      ],
+      [
+       23.815,
+       59.5438
+      ],
+      [
+       24.4052,
+       59.6732
+      ],
+      [
+       25.0,
+       59.8
+      ],
+      [
+       25.696,
+       59.8397
+      ],
+      [
+       26.3936,
+       59.8757
+      ],
+      [
+       27.0926,
+       59.908
+      ],
+      [
+       27.7929,
+       59.9366
+      ],
+      [
+       28.4944,
+       59.9614
+      ],
+      [
+       29.1968,
+       59.9826
+      ],
+      [
+       29.9,
+       60.0
+      ],
+      [
+       30.4483,
+       60.1011
+      ],
+      [
+       31.0,
+       60.2
+      ],
+      [
+       31.65,
+       60.1011
+      ],
+      [
+       32.296,
+       59.999
+      ]
+     ]
+    },
+    "ladoga": {
+     "active": true
+    },
+    "birka": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ingelheim",
+   "title": "Rhos before Louis the Pious",
+   "time": "839",
+   "narrative": "The Annals of St Bertin record a Byzantine embassy at the court of Louis the Pious at Ingelheim in 839. Two of its men called themselves Rhos. Questioned about their origins, they proved to be Swedes, and the emperor, fearing they were spies for their Danish kinsmen, held them. It is the earliest firm sign that the Rus' were already known in Constantinople. A Greek saint's life, possibly written before 842, tells of a raid reaching Paphlagonia.",
+   "positions": {
+    "traders": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 839
+   },
+   "camera": {
+    "center": [
+     18.0,
+     48.0
+    ],
+    "zoom": 3.2
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "sent the embassy",
+     "show": true
+    },
+    {
+     "name": "Varangians",
+     "wikidata": "Q48343",
+     "role": "the Rhos"
+    }
+   ],
+   "features": {
+    "ingelheim": {
+     "active": true
+    },
+    "amastris": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "gotland",
+   "title": "Silver and furs across the Baltic",
+   "time": "9th century",
+   "narrative": "From the 800s the traders carried furs, honey and slaves east, along with amber, walrus ivory and Frankish swords. They took Arabic silver dirhams in return. Hoards of Baghdad-minted coins have turned up in Sweden, above all on Gotland, and their size shows phases of heavy import and decades with almost none. Gotland and Ladoga became ends of one trading system. By the late 800s Novgorod had replaced Ladoga as its main hub.",
+   "positions": {
+    "traders": {
+     "at": [
+      31.276,
+      58.521
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "traders",
+     "type": "trade",
+     "path": [
+      [
+       32.296,
+       59.999
+      ],
+      [
+       32.0,
+       59.2
+      ],
+      [
+       31.276,
+       58.521
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 850,
+    "end": {
+     "year": 899
+    }
+   },
+   "camera": {
+    "center": [
+     25.0,
+     58.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Varangians",
+     "wikidata": "Q48343",
+     "role": "traders"
+    },
+    {
+     "name": "Veliky Novgorod",
+     "wikidata": "Q2235",
+     "role": "later hub"
+    }
+   ],
+   "features": {
+    "routebaltic": {
+     "line": [
+      [
+       17.545,
+       59.333
+      ],
+      [
+       18.2093,
+       59.2859
+      ],
+      [
+       18.8717,
+       59.2354
+      ],
+      [
+       19.5321,
+       59.1815
+      ],
+      [
+       20.1904,
+       59.1243
+      ],
+      [
+       20.8464,
+       59.0638
+      ],
+      [
+       21.5,
+       59.0
+      ],
+      [
+       22.0718,
+       59.1398
+      ],
+      [
+       22.6483,
+       59.277
+      ],
+      [
+       23.2293,
+       59.4117
+      ],
+      [
+       23.815,
+       59.5438
+      ],
+      [
+       24.4052,
+       59.6732
+      ],
+      [
+       25.0,
+       59.8
+      ],
+      [
+       25.696,
+       59.8397
+      ],
+      [
+       26.3936,
+       59.8757
+      ],
+      [
+       27.0926,
+       59.908
+      ],
+      [
+       27.7929,
+       59.9366
+      ],
+      [
+       28.4944,
+       59.9614
+      ],
+      [
+       29.1968,
+       59.9826
+      ],
+      [
+       29.9,
+       60.0
+      ],
+      [
+       30.4483,
+       60.1011
+      ],
+      [
+       31.0,
+       60.2
+      ],
+      [
+       31.65,
+       60.1011
+      ],
+      [
+       32.296,
+       59.999
+      ],
+      [
+       32.1958,
+       59.7327
+      ],
+      [
+       32.0971,
+       59.4664
+      ],
+      [
+       32.0,
+       59.2
+      ],
+      [
+       31.7555,
+       58.9741
+      ],
+      [
+       31.5142,
+       58.7478
+      ],
+      [
+       31.276,
+       58.521
+      ]
+     ]
+    },
+    "visby": {
+     "active": true
+    },
+    "novgorod": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "tribute",
+   "title": "Tribute and Rurik at Novgorod",
+   "time": "859-862",
+   "narrative": "The Primary Chronicle says Varangians took tribute from Slavic and Finnic tribes in 859, the same years England began paying Danegeld. In 862 a group called the Rus' under Rurik settled at Novgorod. The chronicle was written in the 12th century and the dates are tradition. The word Varangian itself is rare in sources before the 11th century, and Rus' seems to have been the broader earlier name for Scandinavians in the east.",
+   "date": {
+    "year": 859,
+    "end": {
+     "year": 862
+    }
+   },
+   "camera": {
+    "center": [
+     31.0,
+     58.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Rurik",
+     "wikidata": "Q7990",
+     "role": "leader of the Rus'"
+    },
+    {
+     "name": "Varangians",
+     "wikidata": "Q48343",
+     "role": "tribute-takers"
+    },
+    {
+     "name": "Veliky Novgorod",
+     "wikidata": "Q2235",
+     "role": "seat"
+    }
+   ],
+   "features": {
+    "tributezone": {
+     "active": true,
+     "area": [
+      [
+       36.1091,
+       58.8254
+      ],
+      [
+       33.9213,
+       56.7237
+      ],
+      [
+       33.5635,
+       56.642
+      ],
+      [
+       33.3045,
+       56.6566
+      ],
+      [
+       32.9841,
+       56.7765
+      ],
+      [
+       28.4728,
+       59.5581
+      ],
+      [
+       28.2855,
+       59.8167
+      ],
+      [
+       28.5172,
+       60.0663
+      ],
+      [
+       28.8958,
+       60.1559
+      ],
+      [
+       32.5243,
+       60.3403
+      ],
+      [
+       36.0713,
+       59.2082
+      ],
+      [
+       36.1976,
+       59.0195
+      ]
+     ]
+    },
+    "novgorod": {
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "volga",
+   "title": "Down the Volga to the Caspian",
+   "time": "9th century",
+   "narrative": "The Volga route was the first great artery. Rus' merchants went from Ladoga and Novgorod over the portages to the upper Volga, through the Volga Bulgars' land near Bulgar, and down to the Caspian, where they sold to markets of the Abbasid world. Some reached Baghdad itself. The leg through Itil and along the Caspian coast is the standard reconstruction rather than a traced path. Raiding was a minor business here, used mostly to win control of towns that then became trading centres.",
+   "positions": {
+    "traders": {
+     "at": [
+      48.289,
+      42.058
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "traders",
+     "type": "trade",
+     "path": [
+      [
+       31.276,
+       58.521
+      ],
+      [
+       33.5,
+       57.6
+      ],
+      [
+       35.9,
+       56.9
+      ],
+      [
+       39.9,
+       57.6
+      ],
+      [
+       44.0,
+       56.3
+      ],
+      [
+       49.054,
+       54.977
+      ],
+      [
+       49.6,
+       53.4
+      ],
+      [
+       48.2,
+       51.0
+      ],
+      [
+       46.5,
+       48.0
+      ],
+      [
+       47.6,
+       46.3
+      ],
+      [
+       49.0,
+       44.6
+      ],
+      [
+       48.289,
+       42.058
+      ],
+      [
+       48.289,
+       42.058
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 860,
+    "end": {
+     "year": 899
+    }
+   },
+   "camera": {
+    "center": [
+     42.0,
+     52.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Abbasid Caliphate",
+     "wikidata": "Q12536",
+     "role": "silver-minting market",
+     "show": true
+    },
+    {
+     "name": "Varangians",
+     "wikidata": "Q48343",
+     "role": "merchants"
+    },
+    {
+     "name": "Volga trade route",
+     "wikidata": "Q2661187",
+     "role": "the lane"
+    }
+   ],
+   "features": {
+    "routevolga": {
+     "active": true,
+     "line": [
+      [
+       31.276,
+       58.521
+      ],
+      [
+       31.73,
+       58.3399
+      ],
+      [
+       32.1794,
+       58.1573
+      ],
+      [
+       32.6241,
+       57.973
+      ],
+      [
+       33.0643,
+       57.7873
+      ],
+      [
+       33.5,
+       57.6
+      ],
+      [
+       33.9873,
+       57.4637
+      ],
+      [
+       34.4709,
+       57.3255
+      ],
+      [
+       34.9509,
+       57.1855
+      ],
+      [
+       35.4273,
+       57.0436
+      ],
+      [
+       35.9,
+       56.9
+      ],
+      [
+       36.462,
+       57.0077
+      ],
+      [
+       37.0272,
+       57.1129
+      ],
+      [
+       37.5956,
+       57.2155
+      ],
+      [
+       38.1672,
+       57.3156
+      ],
+      [
+       38.7418,
+       57.413
+      ],
+      [
+       39.3194,
+       57.5078
+      ],
+      [
+       39.9,
+       57.6
+      ],
+      [
+       40.4282,
+       57.4449
+      ],
+      [
+       40.9519,
+       57.2877
+      ],
+      [
+       41.471,
+       57.1283
+      ],
+      [
+       41.9858,
+       56.9668
+      ],
+      [
+       42.496,
+       56.8031
+      ],
+      [
+       43.0018,
+       56.6374
+      ],
+      [
+       43.5031,
+       56.4697
+      ],
+      [
+       44.0,
+       56.3
+      ],
+      [
+       44.5783,
+       56.1634
+      ],
+      [
+       45.1525,
+       56.0241
+      ],
+      [
+       45.7225,
+       55.8822
+      ],
+      [
+       46.2884,
+       55.7377
+      ],
+      [
+       46.85,
+       55.5906
+      ],
+      [
+       47.4074,
+       55.4409
+      ],
+      [
+       47.9605,
+       55.2888
+      ],
+      [
+       48.5094,
+       55.1341
+      ],
+      [
+       49.054,
+       54.977
+      ],
+      [
+       49.1666,
+       54.6618
+      ],
+      [
+       49.2774,
+       54.3465
+      ],
+      [
+       49.3866,
+       54.0311
+      ],
+      [
+       49.4941,
+       53.7156
+      ],
+      [
+       49.6,
+       53.4
+      ],
+      [
+       49.4165,
+       53.1009
+      ],
+      [
+       49.2356,
+       52.8016
+      ],
+      [
+       49.0571,
+       52.502
+      ],
+      [
+       48.8811,
+       52.2021
+      ],
+      [
+       48.7074,
+       51.9019
+      ],
+      [
+       48.536,
+       51.6015
+      ],
+      [
+       48.3669,
+       51.3009
+      ],
+      [
+       48.2,
+       51.0
+      ],
+      [
+       48.0005,
+       50.6679
+      ],
+      [
+       47.8038,
+       50.3355
+      ],
+      [
+       47.6099,
+       50.0028
+      ],
+      [
+       47.4186,
+       49.6698
+      ],
+      [
+       47.2299,
+       49.3364
+      ],
+      [
+       47.0438,
+       49.0027
+      ],
+      [
+       46.8601,
+       48.6688
+      ],
+      [
+       46.6789,
+       48.3345
+      ],
+      [
+       46.5,
+       48.0
+      ],
+      [
+       46.6883,
+       47.7174
+      ],
+      [
+       46.8745,
+       47.4345
+      ],
+      [
+       47.0588,
+       47.1513
+      ],
+      [
+       47.2411,
+       46.8678
+      ],
+      [
+       47.4215,
+       46.5841
+      ],
+      [
+       47.6,
+       46.3
+      ],
+      [
+       47.8393,
+       46.0179
+      ],
+      [
+       48.0761,
+       45.7352
+      ],
+      [
+       48.3106,
+       45.4521
+      ],
+      [
+       48.5427,
+       45.1686
+      ],
+      [
+       48.7725,
+       44.8845
+      ],
+      [
+       49.0,
+       44.6
+      ],
+      [
+       48.9078,
+       44.2825
+      ],
+      [
+       48.8166,
+       43.9649
+      ],
+      [
+       48.7263,
+       43.6473
+      ],
+      [
+       48.6371,
+       43.3296
+      ],
+      [
+       48.5487,
+       43.0118
+      ],
+      [
+       48.4612,
+       42.6939
+      ],
+      [
+       48.3747,
+       42.376
+      ],
+      [
+       48.289,
+       42.058
+      ],
+      [
+       48.6114,
+       41.8381
+      ],
+      [
+       48.9315,
+       41.6172
+      ],
+      [
+       49.2495,
+       41.3955
+      ],
+      [
+       49.5653,
+       41.1729
+      ],
+      [
+       49.879,
+       40.9494
+      ],
+      [
+       50.1905,
+       40.7251
+      ],
+      [
+       50.5,
+       40.5
+      ],
+      [
+       50.73,
+       40.2017
+      ],
+      [
+       50.9579,
+       39.903
+      ],
+      [
+       51.1839,
+       39.6038
+      ],
+      [
+       51.4079,
+       39.3042
+      ],
+      [
+       51.63,
+       39.0042
+      ],
+      [
+       51.8502,
+       38.7038
+      ],
+      [
+       52.0686,
+       38.4029
+      ],
+      [
+       52.2852,
+       38.1017
+      ],
+      [
+       52.5,
+       37.8
+      ],
+      [
+       52.8266,
+       37.6419
+      ],
+      [
+       53.1519,
+       37.4829
+      ],
+      [
+       53.4757,
+       37.323
+      ],
+      [
+       53.7982,
+       37.1622
+      ],
+      [
+       54.1193,
+       37.0005
+      ],
+      [
+       54.439,
+       36.838
+      ]
+     ]
+    },
+    "bulgar": {
+     "active": true
+    },
+    "baghdad": {
+     "active": true
+    },
+    "tradezone": {
+     "active": true,
+     "area": [
+      [
+       44.8263,
+       33.0521
+      ],
+      [
+       44.5945,
+       32.892
+      ],
+      [
+       44.2977,
+       32.8627
+      ],
+      [
+       44.0288,
+       32.9734
+      ],
+      [
+       43.8724,
+       33.1894
+      ],
+      [
+       30.5085,
+       58.3291
+      ],
+      [
+       30.4726,
+       58.6824
+      ],
+      [
+       30.9431,
+       58.9357
+      ],
+      [
+       31.4605,
+       58.9574
+      ],
+      [
+       49.4097,
+       55.3781
+      ],
+      [
+       49.8027,
+       55.1082
+      ],
+      [
+       51.5633,
+       40.3663
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "constantinople860",
+   "title": "The first strike at Constantinople",
+   "time": "860",
+   "narrative": "In 860 a Rus' force under Askold and Dir attacked Constantinople from Kiev, sailing down the Dnieper in monoxyla, dugout canoes, into the Black Sea. Accounts of the outcome conflict, and the sources disagree on how much damage was done. The raid showed that the Black Sea was now within reach of the northern traders. After it the Rus' kept sending boats down the river, mostly to sell.",
+   "positions": {
+    "fleet": {
+     "at": [
+      28.976,
+      41.012
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       30.524,
+       50.45
+      ],
+      [
+       32.5,
+       49.0
+      ],
+      [
+       35.0,
+       47.85
+      ],
+      [
+       33.0,
+       46.6
+      ],
+      [
+       31.5,
+       46.4
+      ],
+      [
+       30.4,
+       45.4
+      ],
+      [
+       29.8,
+       44.2
+      ],
+      [
+       28.2,
+       43.0
+      ],
+      [
+       28.1,
+       42.0
+      ],
+      [
+       29.1,
+       41.2
+      ],
+      [
+       28.976,
+       41.012
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 860
+   },
+   "camera": {
+    "center": [
+     31.0,
+     45.5
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "target",
+     "show": true
+    },
+    {
+     "name": "Constantinople",
+     "wikidata": "Q16869",
+     "role": "target"
+    },
+    {
+     "name": "Kyiv",
+     "wikidata": "Q1899",
+     "role": "base"
+    }
+   ],
+   "features": {
+    "routednieper": {
+     "active": true,
+     "line": [
+      [
+       31.276,
+       58.521
+      ],
+      [
+       31.2487,
+       58.1758
+      ],
+      [
+       31.222,
+       57.8305
+      ],
+      [
+       31.1957,
+       57.4853
+      ],
+      [
+       31.17,
+       57.14
+      ],
+      [
+       31.4447,
+       56.8332
+      ],
+      [
+       31.715,
+       56.5257
+      ],
+      [
+       31.9808,
+       56.2177
+      ],
+      [
+       32.2425,
+       55.9091
+      ],
+      [
+       32.5,
+       55.6
+      ],
+      [
+       32.2851,
+       55.328
+      ],
+      [
+       32.0731,
+       55.0557
+      ],
+      [
+       31.864,
+       54.783
+      ],
+      [
+       31.3737,
+       54.6906
+      ],
+      [
+       30.8857,
+       54.5963
+      ],
+      [
+       30.4,
+       54.5
+      ],
+      [
+       30.3472,
+       54.1626
+      ],
+      [
+       30.2952,
+       53.8251
+      ],
+      [
+       30.244,
+       53.4877
+      ],
+      [
+       30.1937,
+       53.1502
+      ],
+      [
+       30.1442,
+       52.8127
+      ],
+      [
+       30.0954,
+       52.4751
+      ],
+      [
+       30.0473,
+       52.1376
+      ],
+      [
+       30.0,
+       51.8
+      ],
+      [
+       30.1339,
+       51.4627
+      ],
+      [
+       30.2658,
+       51.1253
+      ],
+      [
+       30.3958,
+       50.7877
+      ],
+      [
+       30.524,
+       50.45
+      ],
+      [
+       30.8616,
+       50.2107
+      ],
+      [
+       31.1958,
+       49.9704
+      ],
+      [
+       31.5268,
+       49.7292
+      ],
+      [
+       31.8544,
+       49.487
+      ],
+      [
+       32.1788,
+       49.244
+      ],
+      [
+       32.5,
+       49.0
+      ],
+      [
+       32.9246,
+       48.8121
+      ],
+      [
+       33.3459,
+       48.6227
+      ],
+      [
+       33.7641,
+       48.4318
+      ],
+      [
+       34.1792,
+       48.2393
+      ],
+      [
+       34.5912,
+       48.0454
+      ],
+      [
+       35.0,
+       47.85
+      ],
+      [
+       34.6601,
+       47.6441
+      ],
+      [
+       34.3228,
+       47.4372
+      ],
+      [
+       33.9882,
+       47.2293
+      ],
+      [
+       33.6562,
+       47.0205
+      ],
+      [
+       33.3268,
+       46.8107
+      ],
+      [
+       33.0,
+       46.6
+      ],
+      [
+       32.4988,
+       46.5355
+      ],
+      [
+       31.9988,
+       46.4688
+      ],
+      [
+       31.5,
+       46.4
+      ]
+     ]
+    },
+    "kyiv": {
+     "active": true
+    },
+    "cpl": {
+     "active": true
+    },
+    "routecpl": {
+     "active": true,
+     "line": [
+      [
+       30.524,
+       50.45
+      ],
+      [
+       31.1958,
+       49.9704
+      ],
+      [
+       31.8544,
+       49.487
+      ],
+      [
+       32.5,
+       49.0
+      ],
+      [
+       33.3459,
+       48.6227
+      ],
+      [
+       34.1792,
+       48.2393
+      ],
+      [
+       35.0,
+       47.85
+      ],
+      [
+       34.3228,
+       47.4372
+      ],
+      [
+       33.6562,
+       47.0205
+      ],
+      [
+       33.0,
+       46.6
+      ],
+      [
+       32.2486,
+       46.5025
+      ],
+      [
+       31.5,
+       46.4
+      ],
+      [
+       30.945,
+       45.9013
+      ],
+      [
+       30.4,
+       45.4
+      ],
+      [
+       30.0969,
+       44.8004
+      ],
+      [
+       29.8,
+       44.2
+      ],
+      [
+       28.992,
+       43.6028
+      ],
+      [
+       28.2,
+       43.0
+      ],
+      [
+       28.1496,
+       42.5
+      ],
+      [
+       28.1,
+       42.0
+      ],
+      [
+       28.6031,
+       41.6011
+      ],
+      [
+       29.1,
+       41.2
+      ],
+      [
+       28.976,
+       41.012
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "oleg",
+   "title": "Oleg takes Kiev",
+   "time": "882",
+   "narrative": "The Primary Chronicle credits Oleg, a relative of Rurik, with seizing Kiev in 882 and founding what became Kievan Rus'. As the Volga route faded by the end of the 800s, the Dnieper and Dniester routes, the way from the Varangians to the Greeks, overtook it. Gnyozdovo near Smolensk and Gotland became major centres of the trade. The date comes from the chronicle, written long after.",
+   "positions": {
+    "fleet": {
+     "state": "hidden"
+    },
+    "traders": {
+     "at": [
+      30.524,
+      50.45
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "traders",
+     "type": "trade",
+     "path": [
+      [
+       31.276,
+       58.521
+      ],
+      [
+       31.17,
+       57.14
+      ],
+      [
+       32.5,
+       55.6
+      ],
+      [
+       31.864,
+       54.783
+      ],
+      [
+       30.4,
+       54.5
+      ],
+      [
+       30.0,
+       51.8
+      ],
+      [
+       30.524,
+       50.45
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 882
+   },
+   "camera": {
+    "center": [
+     31.0,
+     54.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Oleg the Wise",
+     "wikidata": "Q6131983",
+     "role": "conqueror of Kiev"
+    },
+    {
+     "name": "Kievan Rus'",
+     "wikidata": "Q1108445",
+     "role": "state formed",
+     "show": true
+    },
+    {
+     "name": "Kyiv",
+     "wikidata": "Q1899",
+     "role": "capital"
+    }
+   ],
+   "features": {
+    "gnezdovo": {
+     "active": true
+    },
+    "kyiv": {
+     "state": "captured",
+     "by": "rus"
+    },
+    "ruscore": {
+     "active": true,
+     "area": [
+      [
+       31.29,
+       50.2227
+      ],
+      [
+       30.9618,
+       49.989
+      ],
+      [
+       30.3253,
+       49.9256
+      ],
+      [
+       29.8031,
+       50.169
+      ],
+      [
+       29.6778,
+       50.4732
+      ],
+      [
+       30.2445,
+       58.5489
+      ],
+      [
+       30.4578,
+       58.8528
+      ],
+      [
+       31.1809,
+       59.0583
+      ],
+      [
+       31.6007,
+       59.0336
+      ],
+      [
+       32.1075,
+       58.8435
+      ],
+      [
+       34.8092,
+       56.8054
+      ],
+      [
+       34.9769,
+       56.5215
+      ],
+      [
+       32.1217,
+       51.3375
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "raid907",
+   "title": "The fleet of 907",
+   "time": "907",
+   "narrative": "The rulers of Kiev launched what the sources call a relatively successful naval expedition against Constantinople in 907. The Byzantines then rearranged their trading terms with the Rus'. The Rus' were militarily outmatched at sea, above all by Greek fire, but the raids still won trade concessions. The chronicle tradition on 907 is late and details like the size of the fleet are not given in this story.",
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       30.524,
+       50.45
+      ],
+      [
+       32.5,
+       49.0
+      ],
+      [
+       35.0,
+       47.85
+      ],
+      [
+       33.0,
+       46.6
+      ],
+      [
+       31.5,
+       46.4
+      ],
+      [
+       30.4,
+       45.4
+      ],
+      [
+       29.8,
+       44.2
+      ],
+      [
+       28.2,
+       43.0
+      ],
+      [
+       28.1,
+       42.0
+      ],
+      [
+       29.1,
+       41.2
+      ],
+      [
+       28.976,
+       41.012
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 907
+   },
+   "camera": {
+    "center": [
+     30.0,
+     44.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Kievan Rus'",
+     "wikidata": "Q1108445",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "routecpl": {
+     "line": [
+      [
+       30.524,
+       50.45
+      ],
+      [
+       31.1958,
+       49.9704
+      ],
+      [
+       31.8544,
+       49.487
+      ],
+      [
+       32.5,
+       49.0
+      ],
+      [
+       33.3459,
+       48.6227
+      ],
+      [
+       34.1792,
+       48.2393
+      ],
+      [
+       35.0,
+       47.85
+      ],
+      [
+       34.3228,
+       47.4372
+      ],
+      [
+       33.6562,
+       47.0205
+      ],
+      [
+       33.0,
+       46.6
+      ],
+      [
+       32.2486,
+       46.5025
+      ],
+      [
+       31.5,
+       46.4
+      ],
+      [
+       30.945,
+       45.9013
+      ],
+      [
+       30.4,
+       45.4
+      ],
+      [
+       30.0969,
+       44.8004
+      ],
+      [
+       29.8,
+       44.2
+      ],
+      [
+       28.992,
+       43.6028
+      ],
+      [
+       28.2,
+       43.0
+      ],
+      [
+       28.1496,
+       42.5
+      ],
+      [
+       28.1,
+       42.0
+      ],
+      [
+       28.6031,
+       41.6011
+      ],
+      [
+       29.1,
+       41.2
+      ],
+      [
+       28.976,
+       41.012
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "gorgan913",
+   "title": "The 913 Caspian raid",
+   "time": "913",
+   "narrative": "In 913 the Rus' mounted their first large expedition on the Caspian, arriving on 500 ships by the account the sources give, and plundering Gorgan in what is now Iran and the lands beside it, taking slaves and goods. On the way home the raiders were attacked and beaten by Khazar Muslims in the Volga delta, and the survivors were killed by local tribes on the middle Volga. Smaller raids had come in the late 800s and early 900s.",
+   "positions": {
+    "raiders": {
+     "at": [
+      54.439,
+      36.838
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "raiders",
+     "type": "sail",
+     "path": [
+      [
+       47.6,
+       46.3
+      ],
+      [
+       49.0,
+       44.6
+      ],
+      [
+       48.289,
+       42.058
+      ],
+      [
+       50.5,
+       40.5
+      ],
+      [
+       52.5,
+       37.8
+      ],
+      [
+       54.439,
+       36.838
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      51.629796,
+      35.039359
+     ],
+     "text": "Gorgan plundered",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 913
+   },
+   "camera": {
+    "center": [
+     49.5,
+     43.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Abbasid Caliphate",
+     "wikidata": "Q12536",
+     "role": "victim world",
+     "show": true
+    },
+    {
+     "name": "Varangians",
+     "wikidata": "Q48343",
+     "role": "raiders"
+    }
+   ],
+   "features": {
+    "routevolga": {
+     "line": [
+      [
+       31.276,
+       58.521
+      ],
+      [
+       31.73,
+       58.3399
+      ],
+      [
+       32.1794,
+       58.1573
+      ],
+      [
+       32.6241,
+       57.973
+      ],
+      [
+       33.0643,
+       57.7873
+      ],
+      [
+       33.5,
+       57.6
+      ],
+      [
+       33.9873,
+       57.4637
+      ],
+      [
+       34.4709,
+       57.3255
+      ],
+      [
+       34.9509,
+       57.1855
+      ],
+      [
+       35.4273,
+       57.0436
+      ],
+      [
+       35.9,
+       56.9
+      ],
+      [
+       36.462,
+       57.0077
+      ],
+      [
+       37.0272,
+       57.1129
+      ],
+      [
+       37.5956,
+       57.2155
+      ],
+      [
+       38.1672,
+       57.3156
+      ],
+      [
+       38.7418,
+       57.413
+      ],
+      [
+       39.3194,
+       57.5078
+      ],
+      [
+       39.9,
+       57.6
+      ],
+      [
+       40.4282,
+       57.4449
+      ],
+      [
+       40.9519,
+       57.2877
+      ],
+      [
+       41.471,
+       57.1283
+      ],
+      [
+       41.9858,
+       56.9668
+      ],
+      [
+       42.496,
+       56.8031
+      ],
+      [
+       43.0018,
+       56.6374
+      ],
+      [
+       43.5031,
+       56.4697
+      ],
+      [
+       44.0,
+       56.3
+      ],
+      [
+       44.5783,
+       56.1634
+      ],
+      [
+       45.1525,
+       56.0241
+      ],
+      [
+       45.7225,
+       55.8822
+      ],
+      [
+       46.2884,
+       55.7377
+      ],
+      [
+       46.85,
+       55.5906
+      ],
+      [
+       47.4074,
+       55.4409
+      ],
+      [
+       47.9605,
+       55.2888
+      ],
+      [
+       48.5094,
+       55.1341
+      ],
+      [
+       49.054,
+       54.977
+      ],
+      [
+       49.1666,
+       54.6618
+      ],
+      [
+       49.2774,
+       54.3465
+      ],
+      [
+       49.3866,
+       54.0311
+      ],
+      [
+       49.4941,
+       53.7156
+      ],
+      [
+       49.6,
+       53.4
+      ],
+      [
+       49.4165,
+       53.1009
+      ],
+      [
+       49.2356,
+       52.8016
+      ],
+      [
+       49.0571,
+       52.502
+      ],
+      [
+       48.8811,
+       52.2021
+      ],
+      [
+       48.7074,
+       51.9019
+      ],
+      [
+       48.536,
+       51.6015
+      ],
+      [
+       48.3669,
+       51.3009
+      ],
+      [
+       48.2,
+       51.0
+      ],
+      [
+       48.0005,
+       50.6679
+      ],
+      [
+       47.8038,
+       50.3355
+      ],
+      [
+       47.6099,
+       50.0028
+      ],
+      [
+       47.4186,
+       49.6698
+      ],
+      [
+       47.2299,
+       49.3364
+      ],
+      [
+       47.0438,
+       49.0027
+      ],
+      [
+       46.8601,
+       48.6688
+      ],
+      [
+       46.6789,
+       48.3345
+      ],
+      [
+       46.5,
+       48.0
+      ],
+      [
+       46.6883,
+       47.7174
+      ],
+      [
+       46.8745,
+       47.4345
+      ],
+      [
+       47.0588,
+       47.1513
+      ],
+      [
+       47.2411,
+       46.8678
+      ],
+      [
+       47.4215,
+       46.5841
+      ],
+      [
+       47.6,
+       46.3
+      ],
+      [
+       47.8393,
+       46.0179
+      ],
+      [
+       48.0761,
+       45.7352
+      ],
+      [
+       48.3106,
+       45.4521
+      ],
+      [
+       48.5427,
+       45.1686
+      ],
+      [
+       48.7725,
+       44.8845
+      ],
+      [
+       49.0,
+       44.6
+      ],
+      [
+       48.9078,
+       44.2825
+      ],
+      [
+       48.8166,
+       43.9649
+      ],
+      [
+       48.7263,
+       43.6473
+      ],
+      [
+       48.6371,
+       43.3296
+      ],
+      [
+       48.5487,
+       43.0118
+      ],
+      [
+       48.4612,
+       42.6939
+      ],
+      [
+       48.3747,
+       42.376
+      ],
+      [
+       48.289,
+       42.058
+      ],
+      [
+       48.6114,
+       41.8381
+      ],
+      [
+       48.9315,
+       41.6172
+      ],
+      [
+       49.2495,
+       41.3955
+      ],
+      [
+       49.5653,
+       41.1729
+      ],
+      [
+       49.879,
+       40.9494
+      ],
+      [
+       50.1905,
+       40.7251
+      ],
+      [
+       50.5,
+       40.5
+      ],
+      [
+       50.73,
+       40.2017
+      ],
+      [
+       50.9579,
+       39.903
+      ],
+      [
+       51.1839,
+       39.6038
+      ],
+      [
+       51.4079,
+       39.3042
+      ],
+      [
+       51.63,
+       39.0042
+      ],
+      [
+       51.8502,
+       38.7038
+      ],
+      [
+       52.0686,
+       38.4029
+      ],
+      [
+       52.2852,
+       38.1017
+      ],
+      [
+       52.5,
+       37.8
+      ],
+      [
+       52.8266,
+       37.6419
+      ],
+      [
+       53.1519,
+       37.4829
+      ],
+      [
+       53.4757,
+       37.323
+      ],
+      [
+       53.7982,
+       37.1622
+      ],
+      [
+       54.1193,
+       37.0005
+      ],
+      [
+       54.439,
+       36.838
+      ]
+     ]
+    },
+    "gorgan": {
+     "active": true
+    },
+    "itil": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "fadlan",
+   "title": "Ibn Fadlan meets the Rus'",
+   "time": "921-922",
+   "narrative": "The envoy Ahmad ibn Fadlan travelled from Baghdad to Bulghar in 921-922 and saw the Rus' camped on the Itil, the Volga. He wrote of tall men armed with axe, sword and knife, and left the only known first-person account of a Rus' ship-burning funeral. His text shows the two sides knew one another's customs well. It is the best eyewitness evidence of the trade at its height.",
+   "positions": {
+    "raiders": {
+     "state": "hidden"
+    },
+    "traders": {
+     "at": [
+      49.054,
+      54.977
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "traders",
+     "type": "explore",
+     "path": [
+      [
+       44.387,
+       33.306
+      ],
+      [
+       46.0,
+       38.0
+      ],
+      [
+       48.0,
+       43.0
+      ],
+      [
+       47.6,
+       46.3
+      ],
+      [
+       49.054,
+       54.977
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 921,
+    "end": {
+     "year": 922
+    }
+   },
+   "camera": {
+    "center": [
+     46.0,
+     47.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Ahmad ibn Fadlan",
+     "wikidata": "Q200947",
+     "role": "observer"
+    },
+    {
+     "name": "Abbasid Caliphate",
+     "wikidata": "Q12536",
+     "role": "his sender",
+     "show": true
+    }
+   ],
+   "features": {
+    "routevolga": {
+     "line": [
+      [
+       31.276,
+       58.521
+      ],
+      [
+       31.73,
+       58.3399
+      ],
+      [
+       32.1794,
+       58.1573
+      ],
+      [
+       32.6241,
+       57.973
+      ],
+      [
+       33.0643,
+       57.7873
+      ],
+      [
+       33.5,
+       57.6
+      ],
+      [
+       33.9873,
+       57.4637
+      ],
+      [
+       34.4709,
+       57.3255
+      ],
+      [
+       34.9509,
+       57.1855
+      ],
+      [
+       35.4273,
+       57.0436
+      ],
+      [
+       35.9,
+       56.9
+      ],
+      [
+       36.462,
+       57.0077
+      ],
+      [
+       37.0272,
+       57.1129
+      ],
+      [
+       37.5956,
+       57.2155
+      ],
+      [
+       38.1672,
+       57.3156
+      ],
+      [
+       38.7418,
+       57.413
+      ],
+      [
+       39.3194,
+       57.5078
+      ],
+      [
+       39.9,
+       57.6
+      ],
+      [
+       40.4282,
+       57.4449
+      ],
+      [
+       40.9519,
+       57.2877
+      ],
+      [
+       41.471,
+       57.1283
+      ],
+      [
+       41.9858,
+       56.9668
+      ],
+      [
+       42.496,
+       56.8031
+      ],
+      [
+       43.0018,
+       56.6374
+      ],
+      [
+       43.5031,
+       56.4697
+      ],
+      [
+       44.0,
+       56.3
+      ],
+      [
+       44.5783,
+       56.1634
+      ],
+      [
+       45.1525,
+       56.0241
+      ],
+      [
+       45.7225,
+       55.8822
+      ],
+      [
+       46.2884,
+       55.7377
+      ],
+      [
+       46.85,
+       55.5906
+      ],
+      [
+       47.4074,
+       55.4409
+      ],
+      [
+       47.9605,
+       55.2888
+      ],
+      [
+       48.5094,
+       55.1341
+      ],
+      [
+       49.054,
+       54.977
+      ],
+      [
+       49.1666,
+       54.6618
+      ],
+      [
+       49.2774,
+       54.3465
+      ],
+      [
+       49.3866,
+       54.0311
+      ],
+      [
+       49.4941,
+       53.7156
+      ],
+      [
+       49.6,
+       53.4
+      ],
+      [
+       49.4165,
+       53.1009
+      ],
+      [
+       49.2356,
+       52.8016
+      ],
+      [
+       49.0571,
+       52.502
+      ],
+      [
+       48.8811,
+       52.2021
+      ],
+      [
+       48.7074,
+       51.9019
+      ],
+      [
+       48.536,
+       51.6015
+      ],
+      [
+       48.3669,
+       51.3009
+      ],
+      [
+       48.2,
+       51.0
+      ],
+      [
+       48.0005,
+       50.6679
+      ],
+      [
+       47.8038,
+       50.3355
+      ],
+      [
+       47.6099,
+       50.0028
+      ],
+      [
+       47.4186,
+       49.6698
+      ],
+      [
+       47.2299,
+       49.3364
+      ],
+      [
+       47.0438,
+       49.0027
+      ],
+      [
+       46.8601,
+       48.6688
+      ],
+      [
+       46.6789,
+       48.3345
+      ],
+      [
+       46.5,
+       48.0
+      ],
+      [
+       46.6883,
+       47.7174
+      ],
+      [
+       46.8745,
+       47.4345
+      ],
+      [
+       47.0588,
+       47.1513
+      ],
+      [
+       47.2411,
+       46.8678
+      ],
+      [
+       47.4215,
+       46.5841
+      ],
+      [
+       47.6,
+       46.3
+      ],
+      [
+       47.8393,
+       46.0179
+      ],
+      [
+       48.0761,
+       45.7352
+      ],
+      [
+       48.3106,
+       45.4521
+      ],
+      [
+       48.5427,
+       45.1686
+      ],
+      [
+       48.7725,
+       44.8845
+      ],
+      [
+       49.0,
+       44.6
+      ],
+      [
+       48.9078,
+       44.2825
+      ],
+      [
+       48.8166,
+       43.9649
+      ],
+      [
+       48.7263,
+       43.6473
+      ],
+      [
+       48.6371,
+       43.3296
+      ],
+      [
+       48.5487,
+       43.0118
+      ],
+      [
+       48.4612,
+       42.6939
+      ],
+      [
+       48.3747,
+       42.376
+      ],
+      [
+       48.289,
+       42.058
+      ],
+      [
+       48.6114,
+       41.8381
+      ],
+      [
+       48.9315,
+       41.6172
+      ],
+      [
+       49.2495,
+       41.3955
+      ],
+      [
+       49.5653,
+       41.1729
+      ],
+      [
+       49.879,
+       40.9494
+      ],
+      [
+       50.1905,
+       40.7251
+      ],
+      [
+       50.5,
+       40.5
+      ],
+      [
+       50.73,
+       40.2017
+      ],
+      [
+       50.9579,
+       39.903
+      ],
+      [
+       51.1839,
+       39.6038
+      ],
+      [
+       51.4079,
+       39.3042
+      ],
+      [
+       51.63,
+       39.0042
+      ],
+      [
+       51.8502,
+       38.7038
+      ],
+      [
+       52.0686,
+       38.4029
+      ],
+      [
+       52.2852,
+       38.1017
+      ],
+      [
+       52.5,
+       37.8
+      ],
+      [
+       52.8266,
+       37.6419
+      ],
+      [
+       53.1519,
+       37.4829
+      ],
+      [
+       53.4757,
+       37.323
+      ],
+      [
+       53.7982,
+       37.1622
+      ],
+      [
+       54.1193,
+       37.0005
+      ],
+      [
+       54.439,
+       36.838
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "barda943",
+   "title": "Barda and the failed 941 campaign",
+   "time": "941-943",
+   "narrative": "In 941 the Kievan rulers tried Constantinople again and the campaign failed. In 943 the Rus' took Barda, capital of Arran in modern Azerbaijan, and held it for several months, killing many and gathering plunder. Dysentery among them forced the withdrawal. The two expeditions show how the same river system fed both the Greek and the Muslim frontiers. Barda is placed here from its modern town.",
+   "positions": {
+    "raiders": {
+     "at": [
+      47.125,
+      40.381
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "raiders",
+     "type": "sail",
+     "path": [
+      [
+       48.289,
+       42.058
+      ],
+      [
+       50.5,
+       40.5
+      ],
+      [
+       48.5,
+       40.3
+      ],
+      [
+       47.125,
+       40.381
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 941,
+    "end": {
+     "year": 943
+    }
+   },
+   "camera": {
+    "center": [
+     40.0,
+     43.5
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Kievan Rus'",
+     "wikidata": "Q1108445",
+     "role": "raiders",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "repelled 941",
+     "show": true
+    }
+   ],
+   "features": {
+    "routebarda": {
+     "active": true,
+     "line": [
+      [
+       47.6,
+       46.3
+      ],
+      [
+       48.0761,
+       45.7352
+      ],
+      [
+       48.5427,
+       45.1686
+      ],
+      [
+       49.0,
+       44.6
+      ],
+      [
+       48.7563,
+       43.7532
+      ],
+      [
+       48.5194,
+       42.9058
+      ],
+      [
+       48.289,
+       42.058
+      ],
+      [
+       49.0378,
+       41.5434
+      ],
+      [
+       49.7747,
+       41.024
+      ],
+      [
+       50.5,
+       40.5
+      ],
+      [
+       49.4985,
+       40.4043
+      ],
+      [
+       48.5,
+       40.3
+      ],
+      [
+       47.8129,
+       40.3425
+      ],
+      [
+       47.125,
+       40.381
+      ]
+     ]
+    },
+    "barda": {
+     "active": true,
+     "state": "captured",
+     "by": "rus"
+    }
+   }
+  },
+  {
+   "id": "sviatoslav",
+   "title": "Sviatoslav breaks the Khazars",
+   "time": "965-971",
+   "narrative": "Sviatoslav, prince of Kiev, led the next attack, which destroyed the Khazar state in 965 and gave the Rus' command of the north-south trade routes. From 968 to 971 he invaded the Balkans. With Khazaria gone and the Volga route fading, the Rus' of Kiev were now a power of the steppe rim and the Danube. The sources name no routes for these campaigns, so the lines here are schematic: one from Kiev down toward the Danube, with no battle sites claimed.",
+   "positions": {
+    "host": {
+     "at": [
+      27.8,
+      43.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "host",
+     "type": "march",
+     "path": [
+      [
+       30.524,
+       50.45
+      ],
+      [
+       31.5,
+       49.0
+      ],
+      [
+       32.5,
+       46.8
+      ],
+      [
+       29.8,
+       45.2
+      ],
+      [
+       27.8,
+       43.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 965,
+    "end": {
+     "year": 971
+    }
+   },
+   "camera": {
+    "center": [
+     37.0,
+     46.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Kievan Rus'",
+     "wikidata": "Q1108445",
+     "role": "expanding state",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "opponent in the Balkans",
+     "show": true
+    }
+   ],
+   "features": {
+    "routebalkans": {
+     "active": true,
+     "line": [
+      [
+       30.524,
+       50.45
+      ],
+      [
+       30.7239,
+       50.1607
+      ],
+      [
+       30.9214,
+       49.871
+      ],
+      [
+       31.1166,
+       49.581
+      ],
+      [
+       31.3094,
+       49.2906
+      ],
+      [
+       31.5,
+       49.0
+      ],
+      [
+       31.6482,
+       48.6863
+      ],
+      [
+       31.7945,
+       48.3723
+      ],
+      [
+       31.939,
+       48.0582
+      ],
+      [
+       32.0818,
+       47.7439
+      ],
+      [
+       32.2229,
+       47.4294
+      ],
+      [
+       32.3623,
+       47.1148
+      ],
+      [
+       32.5,
+       46.8
+      ],
+      [
+       32.1046,
+       46.5754
+      ],
+      [
+       31.7125,
+       46.3494
+      ],
+      [
+       31.3237,
+       46.1221
+      ],
+      [
+       30.9381,
+       45.8935
+      ],
+      [
+       30.5556,
+       45.6636
+      ],
+      [
+       30.1762,
+       45.4324
+      ],
+      [
+       29.8,
+       45.2
+      ],
+      [
+       29.4599,
+       44.9691
+      ],
+      [
+       29.1226,
+       44.7372
+      ],
+      [
+       28.788,
+       44.5044
+      ],
+      [
+       28.456,
+       44.2705
+      ],
+      [
+       28.1267,
+       44.0357
+      ],
+      [
+       27.8,
+       43.8
+      ]
+     ]
+    },
+    "ruscore": {
+     "area": [
+      [
+       30.3348,
+       44.6982
+      ],
+      [
+       29.8706,
+       44.5726
+      ],
+      [
+       29.3847,
+       44.6435
+      ],
+      [
+       29.0268,
+       44.8891
+      ],
+      [
+       28.9099,
+       45.2333
+      ],
+      [
+       30.0749,
+       58.5645
+      ],
+      [
+       30.5017,
+       59.0053
+      ],
+      [
+       31.42,
+       59.146
+      ],
+      [
+       32.2461,
+       58.8968
+      ],
+      [
+       35.0806,
+       56.7049
+      ],
+      [
+       38.954,
+       48.9392
+      ],
+      [
+       38.7559,
+       48.6147
+      ],
+      [
+       38.4895,
+       48.4596
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "guard",
+   "title": "Varangians in imperial service",
+   "time": "About 1000",
+   "narrative": "Norse and Rus' fighters found work as Byzantine bodyguards. The Varangian Guard served the emperors from the 10th to the 14th centuries. At first its men came from Kievan Rus'. Later arrivals from Scandinavia, mostly Sweden but also Denmark and Norway, kept it almost wholly Norse until the late 11th century. Harald Hardrada, later king of Norway, is among its best-known members. The start date here is rounded.",
+   "positions": {
+    "host": {
+     "state": "hidden"
+    },
+    "guard": {
+     "at": [
+      28.976,
+      41.012
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "guard",
+     "type": "march",
+     "path": [
+      [
+       30.524,
+       50.45
+      ],
+      [
+       32.5,
+       48.0
+      ],
+      [
+       31.5,
+       46.4
+      ],
+      [
+       29.8,
+       44.2
+      ],
+      [
+       28.1,
+       42.0
+      ],
+      [
+       29.1,
+       41.2
+      ],
+      [
+       28.976,
+       41.012
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1000,
+    "end": {
+     "year": 1050
+    }
+   },
+   "camera": {
+    "center": [
+     28.0,
+     45.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "employer",
+     "show": true
+    },
+    {
+     "name": "Harald Hardrada",
+     "wikidata": "Q203647",
+     "role": "Varangian guardsman"
+    },
+    {
+     "name": "Constantinople",
+     "wikidata": "Q16869",
+     "role": "seat"
+    }
+   ],
+   "features": {
+    "guardzone": {
+     "active": true,
+     "area": [
+      [
+       29.2557,
+       40.8442
+      ],
+      [
+       29.0056,
+       40.7431
+      ],
+      [
+       28.7958,
+       40.7791
+      ],
+      [
+       28.6881,
+       40.8524
+      ],
+      [
+       27.6734,
+       41.8826
+      ],
+      [
+       27.6401,
+       42.0358
+      ],
+      [
+       27.7773,
+       42.2133
+      ],
+      [
+       27.9728,
+       42.269
+      ],
+      [
+       28.1127,
+       42.2565
+      ],
+      [
+       29.7184,
+       41.8549
+      ],
+      [
+       29.885,
+       41.7658
+      ],
+      [
+       29.9595,
+       41.6235
+      ],
+      [
+       29.9185,
+       41.4737
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ingvar",
+   "title": "Ingvar's last Caspian voyage",
+   "time": "1041-1043",
+   "narrative": "The last Scandinavian attempt to reopen the Caspian route was led by Ingvar the Far-Travelled in 1041. His men are linked to the Battle of Sasireti in Georgia in 1042, where Varangians took part on the Georgian-Byzantine side. The Swedish runestones commemorate the dead of such journeys. In 1043 Yaroslav sent his son Vladimir against Constantinople and the Byzantines destroyed the attacking vessels.",
+   "positions": {
+    "guard": {
+     "state": "hidden"
+    },
+    "ingvar": {
+     "at": [
+      43.1,
+      42.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ingvar",
+     "type": "sail",
+     "path": [
+      [
+       48.289,
+       42.058
+      ],
+      [
+       50.5,
+       40.5
+      ],
+      [
+       48.5,
+       40.3
+      ],
+      [
+       47.125,
+       40.381
+      ],
+      [
+       45.0,
+       41.0
+      ],
+      [
+       43.1,
+       42.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1041,
+    "end": {
+     "year": 1043
+    }
+   },
+   "camera": {
+    "center": [
+     40.0,
+     44.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Kievan Rus'",
+     "wikidata": "Q1108445",
+     "role": "home of the expedition",
+     "show": true
+    },
+    {
+     "name": "Georgia",
+     "wikidata": "Q230",
+     "role": "theatre"
+    }
+   ],
+   "features": {
+    "routeingvar": {
+     "active": true,
+     "line": [
+      [
+       47.6,
+       46.3
+      ],
+      [
+       48.0761,
+       45.7352
+      ],
+      [
+       48.5427,
+       45.1686
+      ],
+      [
+       49.0,
+       44.6
+      ],
+      [
+       48.7563,
+       43.7532
+      ],
+      [
+       48.5194,
+       42.9058
+      ],
+      [
+       48.289,
+       42.058
+      ],
+      [
+       49.0378,
+       41.5434
+      ],
+      [
+       49.7747,
+       41.024
+      ],
+      [
+       50.5,
+       40.5
+      ],
+      [
+       49.4985,
+       40.4043
+      ],
+      [
+       48.5,
+       40.3
+      ],
+      [
+       47.8129,
+       40.3425
+      ],
+      [
+       47.125,
+       40.381
+      ],
+      [
+       46.0674,
+       40.6954
+      ],
+      [
+       45.0,
+       41.0
+      ],
+      [
+       44.0573,
+       41.5039
+      ],
+      [
+       43.1,
+       42.0
+      ]
+     ]
+    },
+    "sasireti": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

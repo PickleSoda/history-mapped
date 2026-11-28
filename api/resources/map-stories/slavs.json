@@ -1,0 +1,4567 @@
+{
+ "schema": 3,
+ "slug": "slavs",
+ "kind": "migration",
+ "entity": {
+  "name": "Slavs",
+  "wikidata": "Q40477"
+ },
+ "title": "The Slavic expansion, 500-700",
+ "date_label": "500-700",
+ "year": 500,
+ "period": {
+  "start": {
+   "year": 500
+  },
+  "end": {
+   "year": 700
+  }
+ },
+ "camera": {
+  "center": [
+   24.0,
+   47.0
+  ],
+  "zoom": 4.0
+ },
+ "intro": "Within two centuries the Slavs went from an obscure forest people, first named by Byzantine writers in the early sixth century, to the majority population of central, eastern and south-eastern Europe. The story starts in Polesia, the marshy country around the Pripet, follows the raids that crossed the Danube under Justinian, the arrival of the Avars, the steady settlement westward to the Elbe and the Alps, and the collapse of the Balkan frontier after 602. It ends around 700, with Slavs settled across the Balkans and the Bulgarian state about to form. Almost every route here is reconstructed from scattered references and archaeology.",
+ "outcome": "By 700 Slavs held much of the Balkans, central Europe and the upper Dnieper; their princedoms, from Carantania to Bulgaria, grew out of these settlements.",
+ "uncertainty": "The homeland in Polesia is debated. Every route, every spread area (Oder-Elbe, Eastern Alps, upper Dnieper, Danube, the Balkans by 700) and most unit positions are reconstructions, not traced by sources; the east and west movements are not dated closely. The sources disagree about how far Slavs entered as invaders and how far as settlers, and about where the Hildigis Slavs lived. Samo's centre is unplaced and the Croat and Serb arrival date and nature are uncertain.",
+ "legend": [
+  {
+   "swatch": "#16a34a",
+   "label": "Slavic routes and areas (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Byzantine Empire",
+   "style": "dot"
+  },
+  {
+   "swatch": "#ea580c",
+   "label": "Avars",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Slavs - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Slavs",
+   "kind": "web"
+  },
+  {
+   "title": "Early Slavs - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Early_Slavs",
+   "kind": "web"
+  },
+  {
+   "title": "Slavic migrations to the Balkans - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Slavic_migrations_to_the_Balkans",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "slavs",
+   "name": "Slavs",
+   "color": "#16a34a",
+   "polity": {
+    "name": "Slavs",
+    "wikidata": "Q40477"
+   }
+  },
+  {
+   "id": "byz",
+   "name": "Byzantine Empire",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Byzantine Empire",
+    "wikidata": "Q12544"
+   }
+  },
+  {
+   "id": "avars",
+   "name": "Avars",
+   "color": "#ea580c",
+   "polity": {
+    "name": "Pannonian Avars",
+    "wikidata": "Q68962"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "slavs-se",
+   "side": "slavs",
+   "kind": "group",
+   "label": "Slavs, Middle Danube and Balkans"
+  },
+  {
+   "id": "slavs-th",
+   "side": "slavs",
+   "kind": "group",
+   "label": "Slavs, Lower Danube and Thrace"
+  },
+  {
+   "id": "slavs-w",
+   "side": "slavs",
+   "kind": "group",
+   "label": "Slavs, west"
+  },
+  {
+   "id": "slavs-e",
+   "side": "slavs",
+   "kind": "group",
+   "label": "Slavs, east"
+  },
+  {
+   "id": "croats",
+   "side": "slavs",
+   "kind": "group",
+   "label": "Croats and Serbs"
+  },
+  {
+   "id": "byz",
+   "side": "byz",
+   "kind": "army",
+   "label": "Byzantine army"
+  },
+  {
+   "id": "avars",
+   "side": "avars",
+   "kind": "army",
+   "label": "Avars"
+  }
+ ],
+ "features": [
+  {
+   "id": "c-cpl",
+   "kind": "city",
+   "label": "Constantinople",
+   "at": [
+    28.976,
+    41.006
+   ],
+   "active": false,
+   "entity": {
+    "name": "Constantinople"
+   }
+  },
+  {
+   "id": "c-nis",
+   "kind": "town",
+   "label": "Naissus",
+   "at": [
+    21.896,
+    43.321
+   ],
+   "active": false,
+   "entity": {
+    "name": "Niš"
+   }
+  },
+  {
+   "id": "c-adr",
+   "kind": "town",
+   "label": "Adrianople",
+   "at": [
+    26.559,
+    41.676
+   ],
+   "active": false,
+   "entity": {
+    "name": "Edirne"
+   }
+  },
+  {
+   "id": "c-zoll",
+   "kind": "town",
+   "label": "Virunum (Zollfeld)",
+   "at": [
+    14.349,
+    46.697
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zollfeld"
+   }
+  },
+  {
+   "id": "c-vim",
+   "kind": "town",
+   "label": "Viminacium",
+   "at": [
+    21.171,
+    44.715
+   ],
+   "active": false,
+   "entity": {
+    "name": "Viminacium"
+   }
+  },
+  {
+   "id": "c-dur",
+   "kind": "port",
+   "label": "Epidamnus",
+   "at": [
+    19.446,
+    41.313
+   ],
+   "active": false,
+   "entity": {
+    "name": "Durrës"
+   }
+  },
+  {
+   "id": "salona",
+   "kind": "port",
+   "label": "Salona",
+   "at": [
+    16.485,
+    43.544
+   ],
+   "active": false,
+   "entity": {
+    "name": "Salona"
+   }
+  },
+  {
+   "id": "topirus",
+   "kind": "town",
+   "label": "Topirus",
+   "at": [
+    24.886,
+    41.138
+   ],
+   "active": false,
+   "entity": {
+    "name": "Xanthi"
+   }
+  },
+  {
+   "id": "thessalonica",
+   "kind": "city",
+   "label": "Thessalonica",
+   "at": [
+    22.935,
+    40.64
+   ],
+   "active": false,
+   "entity": {
+    "name": "Thessaloniki"
+   }
+  },
+  {
+   "id": "sirmium",
+   "kind": "town",
+   "label": "Sirmium",
+   "at": [
+    19.608,
+    44.969
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sremska Mitrovica"
+   }
+  },
+  {
+   "id": "pripet",
+   "kind": "site",
+   "label": "Polesia, the Pripet marshes",
+   "at": [
+    28.0,
+    52.0
+   ],
+   "active": false,
+   "entity": {
+    "name": "Polesia"
+   }
+  },
+  {
+   "id": "route-se",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Lower Danube route (reconstructed)",
+   "line": [
+    [
+     28.0,
+     52.0
+    ],
+    [
+     27.7882,
+     51.7016
+    ],
+    [
+     27.5792,
+     51.4028
+    ],
+    [
+     27.3729,
+     51.1037
+    ],
+    [
+     27.1693,
+     50.8041
+    ],
+    [
+     26.9682,
+     50.5043
+    ],
+    [
+     26.7697,
+     50.2041
+    ],
+    [
+     26.5737,
+     49.9035
+    ],
+    [
+     26.3801,
+     49.6027
+    ],
+    [
+     26.1889,
+     49.3015
+    ],
+    [
+     26.0,
+     49.0
+    ],
+    [
+     25.9139,
+     48.6668
+    ],
+    [
+     25.829,
+     48.3336
+    ],
+    [
+     25.7452,
+     48.0003
+    ],
+    [
+     25.6624,
+     47.6669
+    ],
+    [
+     25.5807,
+     47.3335
+    ],
+    [
+     25.5,
+     47.0
+    ],
+    [
+     25.6374,
+     46.6671
+    ],
+    [
+     25.7731,
+     46.334
+    ],
+    [
+     25.9072,
+     46.0007
+    ],
+    [
+     26.0397,
+     45.6673
+    ],
+    [
+     26.1706,
+     45.3337
+    ],
+    [
+     26.3,
+     45.0
+    ],
+    [
+     26.4006,
+     44.65
+    ],
+    [
+     26.5,
+     44.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-mid",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Middle Danube and Balkan routes (reconstructed)",
+   "line": [
+    [
+     24.0,
+     49.5
+    ],
+    [
+     23.5604,
+     49.2905
+    ],
+    [
+     23.1245,
+     49.0794
+    ],
+    [
+     22.6923,
+     48.8667
+    ],
+    [
+     22.2638,
+     48.6524
+    ],
+    [
+     21.8389,
+     48.4365
+    ],
+    [
+     21.4177,
+     48.219
+    ],
+    [
+     21.0,
+     48.0
+    ],
+    [
+     20.823,
+     47.7151
+    ],
+    [
+     20.6479,
+     47.4299
+    ],
+    [
+     20.4747,
+     47.1444
+    ],
+    [
+     20.3033,
+     46.8587
+    ],
+    [
+     20.1338,
+     46.5727
+    ],
+    [
+     19.966,
+     46.2865
+    ],
+    [
+     19.8,
+     46.0
+    ],
+    [
+     19.7352,
+     45.6564
+    ],
+    [
+     19.6712,
+     45.3127
+    ],
+    [
+     19.608,
+     44.969
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-w",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Westward route (reconstructed)",
+   "line": [
+    [
+     28.0,
+     52.0
+    ],
+    [
+     27.4377,
+     52.0094
+    ],
+    [
+     26.8753,
+     52.0161
+    ],
+    [
+     26.3127,
+     52.0201
+    ],
+    [
+     25.75,
+     52.0214
+    ],
+    [
+     25.1873,
+     52.0201
+    ],
+    [
+     24.6247,
+     52.0161
+    ],
+    [
+     24.0623,
+     52.0094
+    ],
+    [
+     23.5,
+     52.0
+    ],
+    [
+     22.9309,
+     52.0368
+    ],
+    [
+     22.361,
+     52.0709
+    ],
+    [
+     21.7902,
+     52.1023
+    ],
+    [
+     21.2186,
+     52.1309
+    ],
+    [
+     20.6463,
+     52.1567
+    ],
+    [
+     20.0735,
+     52.1797
+    ],
+    [
+     19.5,
+     52.2
+    ],
+    [
+     18.9265,
+     52.1797
+    ],
+    [
+     18.3537,
+     52.1567
+    ],
+    [
+     17.7814,
+     52.1309
+    ],
+    [
+     17.2098,
+     52.1023
+    ],
+    [
+     16.639,
+     52.0709
+    ],
+    [
+     16.0691,
+     52.0368
+    ],
+    [
+     15.5,
+     52.0
+    ],
+    [
+     14.9954,
+     51.922
+    ],
+    [
+     14.4927,
+     51.8418
+    ],
+    [
+     13.9917,
+     51.7595
+    ],
+    [
+     13.4926,
+     51.6751
+    ],
+    [
+     12.9953,
+     51.5886
+    ],
+    [
+     12.5,
+     51.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-alps",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Route into the Eastern Alps (reconstructed)",
+   "line": [
+    [
+     12.5,
+     51.5
+    ],
+    [
+     12.8247,
+     51.2688
+    ],
+    [
+     13.146,
+     51.0368
+    ],
+    [
+     13.4642,
+     50.8039
+    ],
+    [
+     13.7793,
+     50.5701
+    ],
+    [
+     14.0912,
+     50.3355
+    ],
+    [
+     14.4,
+     50.1
+    ],
+    [
+     14.6733,
+     49.8146
+    ],
+    [
+     14.9434,
+     49.5286
+    ],
+    [
+     15.2103,
+     49.242
+    ],
+    [
+     15.4742,
+     48.9548
+    ],
+    [
+     15.735,
+     48.6669
+    ],
+    [
+     15.9929,
+     48.3785
+    ],
+    [
+     16.2479,
+     48.0895
+    ],
+    [
+     16.5,
+     47.8
+    ],
+    [
+     16.1352,
+     47.619
+    ],
+    [
+     15.773,
+     47.4368
+    ],
+    [
+     15.4133,
+     47.2535
+    ],
+    [
+     15.0561,
+     47.0691
+    ],
+    [
+     14.7013,
+     46.8836
+    ],
+    [
+     14.349,
+     46.697
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-e",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Eastward route (reconstructed)",
+   "line": [
+    [
+     28.0,
+     52.0
+    ],
+    [
+     28.4088,
+     52.1703
+    ],
+    [
+     28.8207,
+     52.3392
+    ],
+    [
+     29.2358,
+     52.5066
+    ],
+    [
+     29.654,
+     52.6725
+    ],
+    [
+     30.0754,
+     52.837
+    ],
+    [
+     30.5,
+     53.0
+    ],
+    [
+     30.8235,
+     53.2523
+    ],
+    [
+     31.1509,
+     53.5037
+    ],
+    [
+     31.4821,
+     53.7542
+    ],
+    [
+     31.8174,
+     54.0037
+    ],
+    [
+     32.1566,
+     54.2523
+    ],
+    [
+     32.5,
+     54.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "home",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Probable homeland (Polesia)",
+   "area": [
+    [
+     23.8574,
+     49.7328
+    ],
+    [
+     23.5444,
+     49.7863
+    ],
+    [
+     23.3834,
+     49.9679
+    ],
+    [
+     23.5817,
+     51.5714
+    ],
+    [
+     23.7054,
+     51.6982
+    ],
+    [
+     25.7745,
+     52.8327
+    ],
+    [
+     26.0139,
+     52.8697
+    ],
+    [
+     31.0445,
+     52.6684
+    ],
+    [
+     31.216,
+     52.6356
+    ],
+    [
+     31.3987,
+     52.5173
+    ],
+    [
+     31.4362,
+     52.3567
+    ],
+    [
+     30.9181,
+     50.3587
+    ],
+    [
+     30.8613,
+     50.26
+    ],
+    [
+     30.6793,
+     50.1558
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "slavs"
+  },
+  {
+   "id": "danube-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Slavs on the Danube, 6th century",
+   "area": [
+    [
+     26.8158,
+     44.2525
+    ],
+    [
+     26.6643,
+     44.1572
+    ],
+    [
+     26.4662,
+     44.1313
+    ],
+    [
+     21.987,
+     44.3304
+    ],
+    [
+     21.7818,
+     44.3796
+    ],
+    [
+     21.6477,
+     44.5012
+    ],
+    [
+     19.6293,
+     47.8946
+    ],
+    [
+     19.6047,
+     48.0538
+    ],
+    [
+     19.6673,
+     48.1529
+    ],
+    [
+     19.9341,
+     48.2661
+    ],
+    [
+     25.9649,
+     48.7688
+    ],
+    [
+     26.2525,
+     48.7119
+    ],
+    [
+     28.8043,
+     46.6704
+    ],
+    [
+     28.8887,
+     46.5353
+    ],
+    [
+     28.8222,
+     46.3468
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "slavs"
+  },
+  {
+   "id": "west-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Oder-Elbe settlement",
+   "area": [
+    [
+     13.5997,
+     48.785
+    ],
+    [
+     13.401,
+     48.7848
+    ],
+    [
+     13.1981,
+     48.8941
+    ],
+    [
+     11.4615,
+     50.9286
+    ],
+    [
+     11.6271,
+     53.0135
+    ],
+    [
+     11.6634,
+     53.098
+    ],
+    [
+     11.8098,
+     53.1937
+    ],
+    [
+     14.8192,
+     54.1982
+    ],
+    [
+     15.0473,
+     54.2231
+    ],
+    [
+     19.2055,
+     52.6869
+    ],
+    [
+     19.3444,
+     52.5816
+    ],
+    [
+     19.3587,
+     52.447
+    ],
+    [
+     18.3395,
+     49.7502
+    ],
+    [
+     18.2474,
+     49.642
+    ],
+    [
+     18.0812,
+     49.5814
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "slavs"
+  },
+  {
+   "id": "alps-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Eastern Alps settlement",
+   "area": [
+    [
+     14.6199,
+     45.8407
+    ],
+    [
+     14.5136,
+     45.8204
+    ],
+    [
+     14.4049,
+     45.8327
+    ],
+    [
+     12.9088,
+     46.2315
+    ],
+    [
+     12.7629,
+     46.3254
+    ],
+    [
+     12.7425,
+     46.429
+    ],
+    [
+     13.2521,
+     47.3641
+    ],
+    [
+     13.3348,
+     47.4409
+    ],
+    [
+     15.3788,
+     48.1606
+    ],
+    [
+     15.5776,
+     48.1722
+    ],
+    [
+     15.7042,
+     48.1171
+    ],
+    [
+     15.7545,
+     48.0582
+    ],
+    [
+     16.4485,
+     46.6567
+    ],
+    [
+     16.4505,
+     46.5481
+    ],
+    [
+     16.3162,
+     46.4389
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "slavs"
+  },
+  {
+   "id": "east-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Upper Dnieper settlement",
+   "area": [
+    [
+     33.3073,
+     51.3102
+    ],
+    [
+     33.0173,
+     51.2304
+    ],
+    [
+     32.7843,
+     51.2662
+    ],
+    [
+     32.6618,
+     51.3318
+    ],
+    [
+     30.6581,
+     52.826
+    ],
+    [
+     30.5537,
+     53.0265
+    ],
+    [
+     30.6562,
+     53.1737
+    ],
+    [
+     33.6523,
+     55.1822
+    ],
+    [
+     33.8896,
+     55.2623
+    ],
+    [
+     34.075,
+     55.2664
+    ],
+    [
+     34.3224,
+     55.1969
+    ],
+    [
+     34.4295,
+     55.1107
+    ],
+    [
+     35.9131,
+     53.1055
+    ],
+    [
+     35.9384,
+     52.9445
+    ],
+    [
+     35.8067,
+     52.8037
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "slavs"
+  },
+  {
+   "id": "balk-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Slavic Balkans by 700",
+   "area": [
+    [
+     22.2766,
+     37.8416
+    ],
+    [
+     22.1118,
+     37.7451
+    ],
+    [
+     21.9752,
+     37.7309
+    ],
+    [
+     21.8426,
+     37.7606
+    ],
+    [
+     21.6972,
+     37.875
+    ],
+    [
+     16.1733,
+     45.1596
+    ],
+    [
+     16.1291,
+     45.3692
+    ],
+    [
+     16.3146,
+     45.5363
+    ],
+    [
+     19.9005,
+     46.2608
+    ],
+    [
+     20.1093,
+     46.2589
+    ],
+    [
+     24.2347,
+     44.7118
+    ],
+    [
+     26.8179,
+     42.634
+    ],
+    [
+     26.8647,
+     42.4783
+    ],
+    [
+     26.784,
+     42.3303
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "slavs"
+  }
+ ],
+ "steps": [
+  {
+   "id": "homeland",
+   "title": "Marsh and forest homeland",
+   "time": "About 500",
+   "narrative": "Before the Slavs appear under their own name, Roman writers speak of Veneti living between the upper Vistula and the Dnieper, east of the Suebi and west of the Sarmatians. Scholars still argue about the original homeland, but most place it in Polesia around the Pripet marshes. Sixth-century Byzantine writers describe people with no cities, living scattered in swamps, forests and river country, fighting on foot with spears and bows. The same Veneti are the ancestors, in Jordanes' account, of the Antes and Sclaveni who soon reach the Danube.",
+   "positions": {
+    "slavs-se": {
+     "at": [
+      28.0,
+      52.0
+     ]
+    },
+    "slavs-w": {
+     "at": [
+      28.0,
+      52.0
+     ]
+    },
+    "slavs-e": {
+     "at": [
+      28.0,
+      52.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "slavs-se",
+     "type": "migrate",
+     "path": [
+      [
+       28.0,
+       52.0
+      ],
+      [
+       28.0,
+       52.0
+      ]
+     ]
+    },
+    {
+     "unit": "slavs-w",
+     "type": "migrate",
+     "path": [
+      [
+       28.0,
+       52.0
+      ],
+      [
+       28.0,
+       52.0
+      ]
+     ]
+    },
+    {
+     "unit": "slavs-e",
+     "type": "migrate",
+     "path": [
+      [
+       28.0,
+       52.0
+      ],
+      [
+       28.0,
+       52.0
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 500,
+    "end": {
+     "year": 517
+    }
+   },
+   "camera": {
+    "center": [
+     28.0,
+     49.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Slavs",
+     "wikidata": "Q40477",
+     "role": "the people described"
+    },
+    {
+     "name": "Jordanes",
+     "wikidata": "Q131548",
+     "role": "6th-century historian"
+    },
+    {
+     "name": "Sclaveni",
+     "wikidata": "Q1257426",
+     "role": "one of two early branches"
+    }
+   ],
+   "features": {
+    "home": {
+     "active": true,
+     "area": [
+      [
+       23.8574,
+       49.7328
+      ],
+      [
+       23.5444,
+       49.7863
+      ],
+      [
+       23.3834,
+       49.9679
+      ],
+      [
+       23.5817,
+       51.5714
+      ],
+      [
+       23.7054,
+       51.6982
+      ],
+      [
+       25.7745,
+       52.8327
+      ],
+      [
+       26.0139,
+       52.8697
+      ],
+      [
+       31.0445,
+       52.6684
+      ],
+      [
+       31.216,
+       52.6356
+      ],
+      [
+       31.3987,
+       52.5173
+      ],
+      [
+       31.4362,
+       52.3567
+      ],
+      [
+       30.9181,
+       50.3587
+      ],
+      [
+       30.8613,
+       50.26
+      ],
+      [
+       30.6793,
+       50.1558
+      ]
+     ]
+    },
+    "pripet": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "antae",
+   "title": "Antae cross the Danube",
+   "time": "518",
+   "narrative": "The first certain Slavic raids on the Roman Danube fall under Emperor Justin I. Procopius records that in 518 a large army of the Antae, neighbours of the Sclaveni, crossed the river into imperial territory and was badly beaten by the general Germanus. It is a small event, but it opens two centuries of pressure on a frontier that was already thinly manned. The path from the Pripet country to the lower Danube is reconstructed; the sources name only the crossing.",
+   "positions": {
+    "slavs-se": {
+     "at": [
+      26.5,
+      44.3
+     ]
+    },
+    "byz": {
+     "at": [
+      26.5,
+      44.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "slavs-se",
+     "type": "migrate",
+     "path": [
+      [
+       28.0,
+       52.0
+      ],
+      [
+       26.0,
+       49.0
+      ],
+      [
+       25.5,
+       47.0
+      ],
+      [
+       26.3,
+       45.0
+      ],
+      [
+       26.5,
+       44.3
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "byz",
+     "type": "attack",
+     "path": [
+      [
+       26.0,
+       42.8
+      ],
+      [
+       26.5,
+       44.3
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      24.3,
+      44.9
+     ],
+     "text": "Antae defeated by Germanus",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 518
+   },
+   "camera": {
+    "center": [
+     26.0,
+     47.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "defended the Danube",
+     "show": true
+    },
+    {
+     "name": "Slavs",
+     "wikidata": "Q40477",
+     "role": "raiders"
+    }
+   ],
+   "features": {
+    "route-se": {
+     "active": true,
+     "line": [
+      [
+       28.0,
+       52.0
+      ],
+      [
+       27.7882,
+       51.7016
+      ],
+      [
+       27.5792,
+       51.4028
+      ],
+      [
+       27.3729,
+       51.1037
+      ],
+      [
+       27.1693,
+       50.8041
+      ],
+      [
+       26.9682,
+       50.5043
+      ],
+      [
+       26.7697,
+       50.2041
+      ],
+      [
+       26.5737,
+       49.9035
+      ],
+      [
+       26.3801,
+       49.6027
+      ],
+      [
+       26.1889,
+       49.3015
+      ],
+      [
+       26.0,
+       49.0
+      ],
+      [
+       25.9139,
+       48.6668
+      ],
+      [
+       25.829,
+       48.3336
+      ],
+      [
+       25.7452,
+       48.0003
+      ],
+      [
+       25.6624,
+       47.6669
+      ],
+      [
+       25.5807,
+       47.3335
+      ],
+      [
+       25.5,
+       47.0
+      ],
+      [
+       25.6374,
+       46.6671
+      ],
+      [
+       25.7731,
+       46.334
+      ],
+      [
+       25.9072,
+       46.0007
+      ],
+      [
+       26.0397,
+       45.6673
+      ],
+      [
+       26.1706,
+       45.3337
+      ],
+      [
+       26.3,
+       45.0
+      ],
+      [
+       26.4006,
+       44.65
+      ],
+      [
+       26.5,
+       44.3
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "illyricum",
+   "title": "Raids in Illyricum and Thrace",
+   "time": "Late 530s-540",
+   "narrative": "Under Justinian the whole of Illyricum and Thrace is raided almost every year by Huns, Sclaveni and Antae, and Procopius calls the region a Scythian desert. In 536 some 1,600 Slavic, Hunnic and Antean horsemen even reach Italy as Byzantine allies. Between 535 and 540 the Sclaveni shelter the Lombard exile Hildigis and help him raise a mixed army, though where those Slavs lived is disputed. The group in the story drifts to the Middle Danube, the frontier of the Gepids.",
+   "positions": {
+    "slavs-se": {
+     "at": [
+      19.608,
+      44.969
+     ]
+    },
+    "byz": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "slavs-se",
+     "type": "migrate",
+     "path": [
+      [
+       26.5,
+       44.3
+      ],
+      [
+       24.5,
+       46.5
+      ],
+      [
+       21.5,
+       46.0
+      ],
+      [
+       19.608,
+       44.969
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 535,
+    "end": {
+     "year": 540
+    }
+   },
+   "camera": {
+    "center": [
+     22.0,
+     46.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "victim of the raids",
+     "show": true
+    },
+    {
+     "name": "Slavs",
+     "wikidata": "Q40477",
+     "role": "raiders"
+    }
+   ],
+   "features": {
+    "route-mid": {
+     "active": true,
+     "line": [
+      [
+       24.0,
+       49.5
+      ],
+      [
+       23.5604,
+       49.2905
+      ],
+      [
+       23.1245,
+       49.0794
+      ],
+      [
+       22.6923,
+       48.8667
+      ],
+      [
+       22.2638,
+       48.6524
+      ],
+      [
+       21.8389,
+       48.4365
+      ],
+      [
+       21.4177,
+       48.219
+      ],
+      [
+       21.0,
+       48.0
+      ],
+      [
+       20.823,
+       47.7151
+      ],
+      [
+       20.6479,
+       47.4299
+      ],
+      [
+       20.4747,
+       47.1444
+      ],
+      [
+       20.3033,
+       46.8587
+      ],
+      [
+       20.1338,
+       46.5727
+      ],
+      [
+       19.966,
+       46.2865
+      ],
+      [
+       19.8,
+       46.0
+      ],
+      [
+       19.7352,
+       45.6564
+      ],
+      [
+       19.6712,
+       45.3127
+      ],
+      [
+       19.608,
+       44.969
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "illyricum548",
+   "title": "To the Adriatic and the Aegean",
+   "time": "548-549",
+   "narrative": "In 548 an army of Sclaveni crosses the Danube and ravages Illyricum as far as Epidamnus on the Adriatic, taking undefended forts while a Roman force of 15,000 follows without daring to close. The next year some 3,000 cross, split in two, and beat the Roman commanders in Illyricum and Thrace, among them the cavalry of Tzurullum. Together they storm the coastal city of Topirus and kill about 15,000 men. Afterwards they take prisoners instead and go home laden with captives.",
+   "positions": {
+    "slavs-se": {
+     "at": [
+      19.446,
+      41.313
+     ]
+    },
+    "slavs-th": {
+     "at": [
+      24.886,
+      41.138
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "slavs-se",
+     "type": "attack",
+     "path": [
+      [
+       19.608,
+       44.969
+      ],
+      [
+       20.5,
+       44.2
+      ],
+      [
+       21.896,
+       43.321
+      ],
+      [
+       20.5,
+       42.0
+      ],
+      [
+       19.446,
+       41.313
+      ]
+     ]
+    },
+    {
+     "unit": "slavs-th",
+     "type": "attack",
+     "path": [
+      [
+       26.5,
+       44.3
+      ],
+      [
+       25.6,
+       42.8
+      ],
+      [
+       25.3,
+       41.5
+      ],
+      [
+       24.886,
+       41.138
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 548,
+    "end": {
+     "year": 549
+    }
+   },
+   "camera": {
+    "center": [
+     22.5,
+     42.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "defeated",
+     "show": true
+    },
+    {
+     "name": "Slavs",
+     "wikidata": "Q40477",
+     "role": "raiders"
+    }
+   ],
+   "features": {
+    "route-mid": {
+     "line": [
+      [
+       24.0,
+       49.5
+      ],
+      [
+       23.5604,
+       49.2905
+      ],
+      [
+       23.1245,
+       49.0794
+      ],
+      [
+       22.6923,
+       48.8667
+      ],
+      [
+       22.2638,
+       48.6524
+      ],
+      [
+       21.8389,
+       48.4365
+      ],
+      [
+       21.4177,
+       48.219
+      ],
+      [
+       21.0,
+       48.0
+      ],
+      [
+       20.823,
+       47.7151
+      ],
+      [
+       20.6479,
+       47.4299
+      ],
+      [
+       20.4747,
+       47.1444
+      ],
+      [
+       20.3033,
+       46.8587
+      ],
+      [
+       20.1338,
+       46.5727
+      ],
+      [
+       19.966,
+       46.2865
+      ],
+      [
+       19.8,
+       46.0
+      ],
+      [
+       19.7352,
+       45.6564
+      ],
+      [
+       19.6712,
+       45.3127
+      ],
+      [
+       19.608,
+       44.969
+      ],
+      [
+       19.908,
+       44.7134
+      ],
+      [
+       20.2053,
+       44.4571
+      ],
+      [
+       20.5,
+       44.2
+      ],
+      [
+       20.8529,
+       43.9819
+      ],
+      [
+       21.2031,
+       43.7626
+      ],
+      [
+       21.5508,
+       43.5423
+      ],
+      [
+       21.896,
+       43.321
+      ],
+      [
+       21.612,
+       43.0582
+      ],
+      [
+       21.3305,
+       42.7946
+      ],
+      [
+       21.0513,
+       42.5304
+      ],
+      [
+       20.7745,
+       42.2655
+      ],
+      [
+       20.5,
+       42.0
+      ],
+      [
+       20.1462,
+       41.7721
+      ],
+      [
+       19.7948,
+       41.5431
+      ],
+      [
+       19.446,
+       41.313
+      ]
+     ]
+    },
+    "route-se": {
+     "line": [
+      [
+       28.0,
+       52.0
+      ],
+      [
+       27.7882,
+       51.7016
+      ],
+      [
+       27.5792,
+       51.4028
+      ],
+      [
+       27.3729,
+       51.1037
+      ],
+      [
+       27.1693,
+       50.8041
+      ],
+      [
+       26.9682,
+       50.5043
+      ],
+      [
+       26.7697,
+       50.2041
+      ],
+      [
+       26.5737,
+       49.9035
+      ],
+      [
+       26.3801,
+       49.6027
+      ],
+      [
+       26.1889,
+       49.3015
+      ],
+      [
+       26.0,
+       49.0
+      ],
+      [
+       25.9139,
+       48.6668
+      ],
+      [
+       25.829,
+       48.3336
+      ],
+      [
+       25.7452,
+       48.0003
+      ],
+      [
+       25.6624,
+       47.6669
+      ],
+      [
+       25.5807,
+       47.3335
+      ],
+      [
+       25.5,
+       47.0
+      ],
+      [
+       25.6374,
+       46.6671
+      ],
+      [
+       25.7731,
+       46.334
+      ],
+      [
+       25.9072,
+       46.0007
+      ],
+      [
+       26.0397,
+       45.6673
+      ],
+      [
+       26.1706,
+       45.3337
+      ],
+      [
+       26.3,
+       45.0
+      ],
+      [
+       26.4006,
+       44.65
+      ],
+      [
+       26.5,
+       44.3
+      ],
+      [
+       26.3164,
+       44.0006
+      ],
+      [
+       26.1346,
+       43.7008
+      ],
+      [
+       25.9546,
+       43.4008
+      ],
+      [
+       25.7765,
+       43.1006
+      ],
+      [
+       25.6,
+       42.8
+      ],
+      [
+       25.5238,
+       42.4751
+      ],
+      [
+       25.4485,
+       42.1501
+      ],
+      [
+       25.3739,
+       41.8251
+      ],
+      [
+       25.3,
+       41.5
+      ],
+      [
+       25.0924,
+       41.3192
+      ],
+      [
+       24.886,
+       41.138
+      ]
+     ]
+    },
+    "topirus": {
+     "active": true,
+     "state": "captured",
+     "by": "slavs"
+    }
+   }
+  },
+  {
+   "id": "adrianople",
+   "title": "Three groups winter in the empire",
+   "time": "550-551",
+   "narrative": "In 550 a vast host reaches the Naissus country meaning to besiege Thessalonica, but turns away when Germanus gathers an army at Serdica. They cross into Dalmatia, are joined by a second throng, divide in three and spend the winter as though in their own land. In spring 551 one group routs Justinian's generals near Adrianople and takes a standard. The emperor's reply is diplomatic and structural: the Lombards are backed against the Gepids who ferry raiders, and some 600 forts are built.",
+   "positions": {
+    "slavs-se": {
+     "at": [
+      16.485,
+      43.544
+     ]
+    },
+    "slavs-th": {
+     "at": [
+      26.559,
+      41.676
+     ]
+    },
+    "byz": {
+     "at": [
+      26.3,
+      41.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "slavs-se",
+     "type": "attack",
+     "path": [
+      [
+       19.446,
+       41.313
+      ],
+      [
+       20.5,
+       42.0
+      ],
+      [
+       21.896,
+       43.321
+      ],
+      [
+       19.0,
+       43.9
+      ],
+      [
+       16.485,
+       43.544
+      ]
+     ]
+    },
+    {
+     "unit": "slavs-th",
+     "type": "attack",
+     "path": [
+      [
+       24.886,
+       41.138
+      ],
+      [
+       25.6,
+       41.4
+      ],
+      [
+       26.559,
+       41.676
+      ]
+     ]
+    },
+    {
+     "unit": "byz",
+     "type": "attack",
+     "path": [
+      [
+       28.976,
+       41.006
+      ],
+      [
+       27.8,
+       41.3
+      ],
+      [
+       26.3,
+       41.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 550,
+    "end": {
+     "year": 551
+    }
+   },
+   "camera": {
+    "center": [
+     21.5,
+     43.2
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "defeated at Adrianople",
+     "show": true
+    },
+    {
+     "name": "Slavs",
+     "wikidata": "Q40477",
+     "role": "raiders"
+    }
+   ],
+   "features": {
+    "route-mid": {
+     "line": [
+      [
+       24.0,
+       49.5
+      ],
+      [
+       23.5604,
+       49.2905
+      ],
+      [
+       23.1245,
+       49.0794
+      ],
+      [
+       22.6923,
+       48.8667
+      ],
+      [
+       22.2638,
+       48.6524
+      ],
+      [
+       21.8389,
+       48.4365
+      ],
+      [
+       21.4177,
+       48.219
+      ],
+      [
+       21.0,
+       48.0
+      ],
+      [
+       20.823,
+       47.7151
+      ],
+      [
+       20.6479,
+       47.4299
+      ],
+      [
+       20.4747,
+       47.1444
+      ],
+      [
+       20.3033,
+       46.8587
+      ],
+      [
+       20.1338,
+       46.5727
+      ],
+      [
+       19.966,
+       46.2865
+      ],
+      [
+       19.8,
+       46.0
+      ],
+      [
+       19.7352,
+       45.6564
+      ],
+      [
+       19.6712,
+       45.3127
+      ],
+      [
+       19.608,
+       44.969
+      ],
+      [
+       19.908,
+       44.7134
+      ],
+      [
+       20.2053,
+       44.4571
+      ],
+      [
+       20.5,
+       44.2
+      ],
+      [
+       20.8529,
+       43.9819
+      ],
+      [
+       21.2031,
+       43.7626
+      ],
+      [
+       21.5508,
+       43.5423
+      ],
+      [
+       21.896,
+       43.321
+      ],
+      [
+       21.612,
+       43.0582
+      ],
+      [
+       21.3305,
+       42.7946
+      ],
+      [
+       21.0513,
+       42.5304
+      ],
+      [
+       20.7745,
+       42.2655
+      ],
+      [
+       20.5,
+       42.0
+      ],
+      [
+       20.1462,
+       41.7721
+      ],
+      [
+       19.7948,
+       41.5431
+      ],
+      [
+       19.446,
+       41.313
+      ],
+      [
+       19.3922,
+       41.6365
+      ],
+      [
+       19.3379,
+       41.9599
+      ],
+      [
+       19.2831,
+       42.2833
+      ],
+      [
+       19.2276,
+       42.6067
+      ],
+      [
+       19.1716,
+       42.9301
+      ],
+      [
+       19.115,
+       43.2534
+      ],
+      [
+       19.0578,
+       43.5767
+      ],
+      [
+       19.0,
+       43.9
+      ],
+      [
+       18.5788,
+       43.8445
+      ],
+      [
+       18.1584,
+       43.7875
+      ],
+      [
+       17.7388,
+       43.7289
+      ],
+      [
+       17.32,
+       43.6688
+      ],
+      [
+       16.9021,
+       43.6072
+      ],
+      [
+       16.485,
+       43.544
+      ]
+     ]
+    },
+    "topirus": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "avars",
+   "title": "Avars arrive, forts hold",
+   "time": "552-577",
+   "narrative": "For a quarter-century there are no recorded independent Sclavene raids: the forts, the ruin of the Gepids at Lombard hands and Byzantine subsidies hold the line. Then the Pannonian Avars arrive in the mid-sixth century, subject the Antae from 562 and, between 571 and 578, the Slavs of the Middle Danube. The Lower Danube Slavs stay on their own, and Avar rule never covers all Slavs at once. The Slavs now fight under Avar leadership or beside it.",
+   "positions": {
+    "avars": {
+     "at": [
+      19.5,
+      46.8
+     ]
+    },
+    "slavs-se": {
+     "at": [
+      19.608,
+      44.969
+     ]
+    },
+    "slavs-th": {
+     "at": [
+      26.5,
+      44.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "avars",
+     "type": "march",
+     "path": [
+      [
+       34.0,
+       47.0
+      ],
+      [
+       27.0,
+       46.8
+      ],
+      [
+       19.5,
+       46.8
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "slavs-se",
+     "type": "migrate",
+     "path": [
+      [
+       16.485,
+       43.544
+      ],
+      [
+       18.0,
+       44.2
+      ],
+      [
+       19.608,
+       44.969
+      ]
+     ]
+    },
+    {
+     "unit": "slavs-th",
+     "type": "migrate",
+     "path": [
+      [
+       26.559,
+       41.676
+      ],
+      [
+       25.6,
+       42.8
+      ],
+      [
+       26.5,
+       44.3
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 552,
+    "end": {
+     "year": 577
+    }
+   },
+   "camera": {
+    "center": [
+     23.0,
+     46.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Pannonian Avars",
+     "wikidata": "Q68962",
+     "role": "new overlords on the Middle Danube"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "paid subsidies",
+     "show": true
+    }
+   ],
+   "features": {
+    "danube-area": {
+     "active": true,
+     "area": [
+      [
+       26.8158,
+       44.2525
+      ],
+      [
+       26.6643,
+       44.1572
+      ],
+      [
+       26.4662,
+       44.1313
+      ],
+      [
+       21.987,
+       44.3304
+      ],
+      [
+       21.7818,
+       44.3796
+      ],
+      [
+       21.6477,
+       44.5012
+      ],
+      [
+       19.6293,
+       47.8946
+      ],
+      [
+       19.6047,
+       48.0538
+      ],
+      [
+       19.6673,
+       48.1529
+      ],
+      [
+       19.9341,
+       48.2661
+      ],
+      [
+       25.9649,
+       48.7688
+      ],
+      [
+       26.2525,
+       48.7119
+      ],
+      [
+       28.8043,
+       46.6704
+      ],
+      [
+       28.8887,
+       46.5353
+      ],
+      [
+       28.8222,
+       46.3468
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "westeast",
+   "title": "Westward and eastward",
+   "time": "560-600",
+   "narrative": "While the south draws the Byzantine writers, other Slavs move out over land the Germanic tribes had left. By the account the article follows they spread west into the country between the Oder and the Elbe-Saale line, south into Bohemia, Moravia and the Pannonian plain, and north and east along the upper Dnieper, later toward the Volga. Here these movements are shown as one reconstruction from the 6th and 7th centuries; no source dates them closely.",
+   "positions": {
+    "slavs-w": {
+     "at": [
+      12.5,
+      51.5
+     ]
+    },
+    "slavs-e": {
+     "at": [
+      32.5,
+      54.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "slavs-w",
+     "type": "migrate",
+     "path": [
+      [
+       28.0,
+       52.0
+      ],
+      [
+       23.5,
+       52.0
+      ],
+      [
+       19.5,
+       52.2
+      ],
+      [
+       15.5,
+       52.0
+      ],
+      [
+       12.5,
+       51.5
+      ]
+     ]
+    },
+    {
+     "unit": "slavs-e",
+     "type": "migrate",
+     "path": [
+      [
+       28.0,
+       52.0
+      ],
+      [
+       30.5,
+       53.0
+      ],
+      [
+       32.5,
+       54.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 560,
+    "end": {
+     "year": 600
+    }
+   },
+   "camera": {
+    "center": [
+     22.0,
+     51.5
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Slavs",
+     "wikidata": "Q40477",
+     "role": "settlers"
+    },
+    {
+     "name": "Migration Period",
+     "wikidata": "Q131192",
+     "role": "the wider age of movement"
+    }
+   ],
+   "features": {
+    "route-w": {
+     "active": true,
+     "line": [
+      [
+       28.0,
+       52.0
+      ],
+      [
+       27.4377,
+       52.0094
+      ],
+      [
+       26.8753,
+       52.0161
+      ],
+      [
+       26.3127,
+       52.0201
+      ],
+      [
+       25.75,
+       52.0214
+      ],
+      [
+       25.1873,
+       52.0201
+      ],
+      [
+       24.6247,
+       52.0161
+      ],
+      [
+       24.0623,
+       52.0094
+      ],
+      [
+       23.5,
+       52.0
+      ],
+      [
+       22.9309,
+       52.0368
+      ],
+      [
+       22.361,
+       52.0709
+      ],
+      [
+       21.7902,
+       52.1023
+      ],
+      [
+       21.2186,
+       52.1309
+      ],
+      [
+       20.6463,
+       52.1567
+      ],
+      [
+       20.0735,
+       52.1797
+      ],
+      [
+       19.5,
+       52.2
+      ],
+      [
+       18.9265,
+       52.1797
+      ],
+      [
+       18.3537,
+       52.1567
+      ],
+      [
+       17.7814,
+       52.1309
+      ],
+      [
+       17.2098,
+       52.1023
+      ],
+      [
+       16.639,
+       52.0709
+      ],
+      [
+       16.0691,
+       52.0368
+      ],
+      [
+       15.5,
+       52.0
+      ],
+      [
+       14.9954,
+       51.922
+      ],
+      [
+       14.4927,
+       51.8418
+      ],
+      [
+       13.9917,
+       51.7595
+      ],
+      [
+       13.4926,
+       51.6751
+      ],
+      [
+       12.9953,
+       51.5886
+      ],
+      [
+       12.5,
+       51.5
+      ]
+     ]
+    },
+    "route-e": {
+     "active": true,
+     "line": [
+      [
+       28.0,
+       52.0
+      ],
+      [
+       28.4088,
+       52.1703
+      ],
+      [
+       28.8207,
+       52.3392
+      ],
+      [
+       29.2358,
+       52.5066
+      ],
+      [
+       29.654,
+       52.6725
+      ],
+      [
+       30.0754,
+       52.837
+      ],
+      [
+       30.5,
+       53.0
+      ],
+      [
+       30.8235,
+       53.2523
+      ],
+      [
+       31.1509,
+       53.5037
+      ],
+      [
+       31.4821,
+       53.7542
+      ],
+      [
+       31.8174,
+       54.0037
+      ],
+      [
+       32.1566,
+       54.2523
+      ],
+      [
+       32.5,
+       54.5
+      ]
+     ]
+    },
+    "west-area": {
+     "active": true,
+     "area": [
+      [
+       13.5997,
+       48.785
+      ],
+      [
+       13.401,
+       48.7848
+      ],
+      [
+       13.1981,
+       48.8941
+      ],
+      [
+       11.4615,
+       50.9286
+      ],
+      [
+       11.6271,
+       53.0135
+      ],
+      [
+       11.6634,
+       53.098
+      ],
+      [
+       11.8098,
+       53.1937
+      ],
+      [
+       14.8192,
+       54.1982
+      ],
+      [
+       15.0473,
+       54.2231
+      ],
+      [
+       19.2055,
+       52.6869
+      ],
+      [
+       19.3444,
+       52.5816
+      ],
+      [
+       19.3587,
+       52.447
+      ],
+      [
+       18.3395,
+       49.7502
+      ],
+      [
+       18.2474,
+       49.642
+      ],
+      [
+       18.0812,
+       49.5814
+      ]
+     ]
+    },
+    "east-area": {
+     "active": true,
+     "area": [
+      [
+       33.3073,
+       51.3102
+      ],
+      [
+       33.0173,
+       51.2304
+      ],
+      [
+       32.7843,
+       51.2662
+      ],
+      [
+       32.6618,
+       51.3318
+      ],
+      [
+       30.6581,
+       52.826
+      ],
+      [
+       30.5537,
+       53.0265
+      ],
+      [
+       30.6562,
+       53.1737
+      ],
+      [
+       33.6523,
+       55.1822
+      ],
+      [
+       33.8896,
+       55.2623
+      ],
+      [
+       34.075,
+       55.2664
+      ],
+      [
+       34.3224,
+       55.1969
+      ],
+      [
+       34.4295,
+       55.1107
+      ],
+      [
+       35.9131,
+       53.1055
+      ],
+      [
+       35.9384,
+       52.9445
+      ],
+      [
+       35.8067,
+       52.8037
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "daurentius",
+   "title": "Daurentius and the 100,000",
+   "time": "577-579",
+   "narrative": "In 578 some 100,000 Lower Danube Sclaveni, by Menander's figure, ravage Thrace, and a chronicler places their plundering near the walls of Constantinople. The emperor turns to the Avar khagan Bayan, whose envoy asks the Slavic chief Daurentius to accept Avar suzerainty and is killed for it. Daurentius is reported to have said that others do not conquer their land, they conquer other men's. Some 60,000 Avar horsemen with Byzantine help then burn Slavic settlements, whose people hide in the woods.",
+   "positions": {
+    "slavs-th": {
+     "at": [
+      28.3,
+      41.2
+     ]
+    },
+    "avars": {
+     "at": [
+      26.5,
+      44.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "slavs-th",
+     "type": "attack",
+     "path": [
+      [
+       26.5,
+       44.3
+      ],
+      [
+       27.2,
+       42.7
+      ],
+      [
+       28.3,
+       41.2
+      ]
+     ]
+    },
+    {
+     "unit": "avars",
+     "type": "attack",
+     "path": [
+      [
+       19.5,
+       46.8
+      ],
+      [
+       22.5,
+       45.0
+      ],
+      [
+       26.5,
+       44.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 577,
+    "end": {
+     "year": 579
+    }
+   },
+   "camera": {
+    "center": [
+     25.5,
+     43.5
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Pannonian Avars",
+     "wikidata": "Q68962",
+     "role": "khagan Bayan's horsemen"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "victim, then ally",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "alps",
+   "title": "Sirmium falls; the Alps fill",
+   "time": "579-591",
+   "narrative": "Avar pressure takes Sirmium after a siege from 580 to 582, while the Slavs themselves acquire siege skills around 587, after which no fort can stand against them. West of the Danube the church records show the damage: the bishoprics of Virunum and Poetovio vanish from the sources by 579, Celeia and Emona by 588, Teurnia and Aguntum by 591. By the end of the century Slavs hold the Eastern Alps, the ancestors of the Carantanians and later Slovenes.",
+   "positions": {
+    "slavs-w": {
+     "at": [
+      14.349,
+      46.697
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "slavs-w",
+     "type": "migrate",
+     "path": [
+      [
+       12.5,
+       51.5
+      ],
+      [
+       14.4,
+       50.1
+      ],
+      [
+       16.5,
+       47.8
+      ],
+      [
+       14.349,
+       46.697
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 579,
+    "end": {
+     "year": 591
+    }
+   },
+   "camera": {
+    "center": [
+     17.5,
+     46.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Slavs",
+     "wikidata": "Q40477",
+     "role": "settlers in the Alps"
+    },
+    {
+     "name": "Pannonian Avars",
+     "wikidata": "Q68962",
+     "role": "took Sirmium"
+    }
+   ],
+   "features": {
+    "route-alps": {
+     "active": true,
+     "line": [
+      [
+       12.5,
+       51.5
+      ],
+      [
+       12.8247,
+       51.2688
+      ],
+      [
+       13.146,
+       51.0368
+      ],
+      [
+       13.4642,
+       50.8039
+      ],
+      [
+       13.7793,
+       50.5701
+      ],
+      [
+       14.0912,
+       50.3355
+      ],
+      [
+       14.4,
+       50.1
+      ],
+      [
+       14.6733,
+       49.8146
+      ],
+      [
+       14.9434,
+       49.5286
+      ],
+      [
+       15.2103,
+       49.242
+      ],
+      [
+       15.4742,
+       48.9548
+      ],
+      [
+       15.735,
+       48.6669
+      ],
+      [
+       15.9929,
+       48.3785
+      ],
+      [
+       16.2479,
+       48.0895
+      ],
+      [
+       16.5,
+       47.8
+      ],
+      [
+       16.1352,
+       47.619
+      ],
+      [
+       15.773,
+       47.4368
+      ],
+      [
+       15.4133,
+       47.2535
+      ],
+      [
+       15.0561,
+       47.0691
+      ],
+      [
+       14.7013,
+       46.8836
+      ],
+      [
+       14.349,
+       46.697
+      ]
+     ]
+    },
+    "alps-area": {
+     "active": true,
+     "area": [
+      [
+       14.6199,
+       45.8407
+      ],
+      [
+       14.5136,
+       45.8204
+      ],
+      [
+       14.4049,
+       45.8327
+      ],
+      [
+       12.9088,
+       46.2315
+      ],
+      [
+       12.7629,
+       46.3254
+      ],
+      [
+       12.7425,
+       46.429
+      ],
+      [
+       13.2521,
+       47.3641
+      ],
+      [
+       13.3348,
+       47.4409
+      ],
+      [
+       15.3788,
+       48.1606
+      ],
+      [
+       15.5776,
+       48.1722
+      ],
+      [
+       15.7042,
+       48.1171
+      ],
+      [
+       15.7545,
+       48.0582
+      ],
+      [
+       16.4485,
+       46.6567
+      ],
+      [
+       16.4505,
+       46.5481
+      ],
+      [
+       16.3162,
+       46.4389
+      ]
+     ]
+    },
+    "sirmium": {
+     "active": true,
+     "state": "captured",
+     "by": "avars"
+    }
+   }
+  },
+  {
+   "id": "maurice",
+   "title": "Maurice reasserts the Danube",
+   "time": "593-599",
+   "narrative": "Emperor Maurice campaigns in the Balkans for twenty years. His generals beat the Lower Danube king Musokios and the chieftains Ardagast and Peiragastus in 593 and 594, and at Viminacium in 599 take 8,000 Sclaveni captive. In the same year the general Priscus wins four victories over the Avars in their homeland. By 602 the Danube is again the border, yet the Roman gains are held only by constant fighting and are about to unravel.",
+   "positions": {
+    "byz": {
+     "at": [
+      21.171,
+      44.715
+     ]
+    },
+    "slavs-th": {
+     "at": [
+      26.3,
+      44.2
+     ]
+    },
+    "slavs-se": {
+     "at": [
+      21.0,
+      44.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "byz",
+     "type": "attack",
+     "path": [
+      [
+       28.976,
+       41.006
+      ],
+      [
+       26.5,
+       42.0
+      ],
+      [
+       23.3,
+       42.7
+      ],
+      [
+       21.171,
+       44.715
+      ]
+     ]
+    },
+    {
+     "unit": "slavs-th",
+     "type": "retreat",
+     "path": [
+      [
+       28.3,
+       41.2
+      ],
+      [
+       27.4,
+       42.7
+      ],
+      [
+       26.3,
+       44.2
+      ]
+     ]
+    },
+    {
+     "unit": "slavs-se",
+     "type": "march",
+     "path": [
+      [
+       19.608,
+       44.969
+      ],
+      [
+       21.0,
+       44.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      22.4,
+      45.5
+     ],
+     "text": "Viminacium, 599: 8,000 Sclaveni taken",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 593,
+    "end": {
+     "year": 599
+    }
+   },
+   "camera": {
+    "center": [
+     23.0,
+     44.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "Maurice's army",
+     "show": true
+    },
+    {
+     "name": "Pannonian Avars",
+     "wikidata": "Q68962",
+     "role": "defeated at home"
+    }
+   ]
+  },
+  {
+   "id": "istria",
+   "title": "Pope Gregory sees them at Istria",
+   "time": "600",
+   "narrative": "In July 600 Pope Gregory I writes to Maximus, bishop of Salona, that he is troubled by the Slavs pressing hard on Dalmatia, and that they have already begun to enter Italy by way of Istria. It is among the earliest sources that places Slavs on the Adriatic rim and at the doorway to Italy. Slavic groups in the western Balkans reach the head of the Adriatic by following river valleys rather than roads; the exact paths are inferred.",
+   "positions": {
+    "slavs-se": {
+     "at": [
+      13.9,
+      45.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "slavs-se",
+     "type": "migrate",
+     "path": [
+      [
+       21.0,
+       44.9
+      ],
+      [
+       17.0,
+       45.1
+      ],
+      [
+       13.9,
+       45.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 600
+   },
+   "camera": {
+    "center": [
+     15.5,
+     44.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Slavs",
+     "wikidata": "Q40477",
+     "role": "entering Istria"
+    }
+   ],
+   "features": {
+    "route-mid": {
+     "line": [
+      [
+       24.0,
+       49.5
+      ],
+      [
+       23.5604,
+       49.2905
+      ],
+      [
+       23.1245,
+       49.0794
+      ],
+      [
+       22.6923,
+       48.8667
+      ],
+      [
+       22.2638,
+       48.6524
+      ],
+      [
+       21.8389,
+       48.4365
+      ],
+      [
+       21.4177,
+       48.219
+      ],
+      [
+       21.0,
+       48.0
+      ],
+      [
+       20.823,
+       47.7151
+      ],
+      [
+       20.6479,
+       47.4299
+      ],
+      [
+       20.4747,
+       47.1444
+      ],
+      [
+       20.3033,
+       46.8587
+      ],
+      [
+       20.1338,
+       46.5727
+      ],
+      [
+       19.966,
+       46.2865
+      ],
+      [
+       19.8,
+       46.0
+      ],
+      [
+       19.7352,
+       45.6564
+      ],
+      [
+       19.6712,
+       45.3127
+      ],
+      [
+       19.608,
+       44.969
+      ],
+      [
+       19.908,
+       44.7134
+      ],
+      [
+       20.2053,
+       44.4571
+      ],
+      [
+       20.5,
+       44.2
+      ],
+      [
+       20.8529,
+       43.9819
+      ],
+      [
+       21.2031,
+       43.7626
+      ],
+      [
+       21.5508,
+       43.5423
+      ],
+      [
+       21.896,
+       43.321
+      ],
+      [
+       21.612,
+       43.0582
+      ],
+      [
+       21.3305,
+       42.7946
+      ],
+      [
+       21.0513,
+       42.5304
+      ],
+      [
+       20.7745,
+       42.2655
+      ],
+      [
+       20.5,
+       42.0
+      ],
+      [
+       20.1462,
+       41.7721
+      ],
+      [
+       19.7948,
+       41.5431
+      ],
+      [
+       19.446,
+       41.313
+      ],
+      [
+       19.3922,
+       41.6365
+      ],
+      [
+       19.3379,
+       41.9599
+      ],
+      [
+       19.2831,
+       42.2833
+      ],
+      [
+       19.2276,
+       42.6067
+      ],
+      [
+       19.1716,
+       42.9301
+      ],
+      [
+       19.115,
+       43.2534
+      ],
+      [
+       19.0578,
+       43.5767
+      ],
+      [
+       19.0,
+       43.9
+      ],
+      [
+       18.5788,
+       43.8445
+      ],
+      [
+       18.1584,
+       43.7875
+      ],
+      [
+       17.7388,
+       43.7289
+      ],
+      [
+       17.32,
+       43.6688
+      ],
+      [
+       16.9021,
+       43.6072
+      ],
+      [
+       16.485,
+       43.544
+      ],
+      [
+       16.4879,
+       43.8752
+      ],
+      [
+       16.4909,
+       44.2064
+      ],
+      [
+       16.4939,
+       44.5376
+      ],
+      [
+       16.4969,
+       44.8688
+      ],
+      [
+       16.5,
+       45.2
+      ],
+      [
+       16.068,
+       45.2374
+      ],
+      [
+       15.6354,
+       45.2732
+      ],
+      [
+       15.2023,
+       45.3074
+      ],
+      [
+       14.7687,
+       45.3399
+      ],
+      [
+       14.3346,
+       45.3708
+      ],
+      [
+       13.9,
+       45.4
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "thessalonica",
+   "title": "Collapse of the frontier",
+   "time": "602-623",
+   "narrative": "After Maurice is overthrown in 602 and war with Persia resumes, Byzantine control of the Balkans declines. A siege of Thessalonica in 617 coincides with the end of minting there, and cities such as Justiniana Prima and Salona are destroyed. A chronicle notes that in 623 Slavs invaded Crete and other islands, though settlement on Crete is dated only to the mid-tenth century. The Slavs now come not to raid and leave but to stay, settling in autumn when winter stores were secured.",
+   "positions": {
+    "slavs-th": {
+     "at": [
+      22.935,
+      40.64
+     ]
+    },
+    "slavs-se": {
+     "at": [
+      16.485,
+      43.544
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "slavs-th",
+     "type": "attack",
+     "path": [
+      [
+       26.3,
+       44.2
+      ],
+      [
+       25.5,
+       42.4
+      ],
+      [
+       24.0,
+       41.2
+      ],
+      [
+       22.935,
+       40.64
+      ]
+     ]
+    },
+    {
+     "unit": "slavs-se",
+     "type": "attack",
+     "path": [
+      [
+       13.9,
+       45.4
+      ],
+      [
+       15.0,
+       44.4
+      ],
+      [
+       16.485,
+       43.544
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 602,
+    "end": {
+     "year": 623
+    }
+   },
+   "camera": {
+    "center": [
+     21.0,
+     42.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "losing the Balkans",
+     "show": true
+    },
+    {
+     "name": "Slavs",
+     "wikidata": "Q40477",
+     "role": "besiegers and settlers"
+    }
+   ],
+   "features": {
+    "salona": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "thessalonica": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "constantinople626",
+   "title": "Beneath the walls of Constantinople",
+   "time": "626",
+   "narrative": "In summer 626 Persians and Avars besiege Constantinople, with great numbers of allied Slavs among the Avar host. The siege fails and the empire is saved, a strategic victory that, with Heraclius's campaigns, ends the Persian war. For the Slavs it is a turning point of another kind: soon after, in about 628 or 629, a poet reports that Slavs and Avars are fighting each other, which shows that the Pannonian Slavs had thrown off Avar rule.",
+   "positions": {
+    "byz": {
+     "at": [
+      28.95,
+      41.0
+     ]
+    },
+    "avars": {
+     "at": [
+      28.55,
+      41.15
+     ]
+    },
+    "slavs-th": {
+     "at": [
+      28.45,
+      40.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "byz",
+     "type": "attack",
+     "path": [
+      [
+       28.95,
+       41.0
+      ],
+      [
+       28.95,
+       41.0
+      ]
+     ]
+    },
+    {
+     "unit": "avars",
+     "type": "attack",
+     "path": [
+      [
+       26.5,
+       44.3
+      ],
+      [
+       24.0,
+       44.5
+      ],
+      [
+       26.5,
+       42.4
+      ],
+      [
+       28.55,
+       41.15
+      ]
+     ]
+    },
+    {
+     "unit": "slavs-th",
+     "type": "attack",
+     "path": [
+      [
+       22.935,
+       40.64
+      ],
+      [
+       26.5,
+       41.8
+      ],
+      [
+       28.45,
+       40.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 626
+   },
+   "camera": {
+    "center": [
+     27.0,
+     42.0
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "defenders",
+     "show": true
+    },
+    {
+     "name": "Pannonian Avars",
+     "wikidata": "Q68962",
+     "role": "besiegers"
+    },
+    {
+     "name": "Slavs",
+     "wikidata": "Q40477",
+     "role": "allied host"
+    }
+   ]
+  },
+  {
+   "id": "revolt",
+   "title": "Slavs break free: Samo and the Croats",
+   "time": "About 628-640",
+   "narrative": "After 626 the Pannonian Slavs free themselves. In central Europe the Frankish merchant Samo leads West Slavs against their Avar masters and becomes ruler of the first known Slavic state there, which probably did not outlast him; its centre is not securely placed. In the south Heraclius accepts the settlement of Croats and Serbs in Dalmatia, in part as a barrier against the Avars. The Dalmatian arrival is sometimes read as the movement of a warrior elite rather than a whole people.",
+   "positions": {
+    "avars": {
+     "at": [
+      19.5,
+      46.8
+     ]
+    },
+    "croats": {
+     "at": [
+      17.0,
+      43.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "avars",
+     "type": "retreat",
+     "path": [
+      [
+       28.55,
+       41.15
+      ],
+      [
+       24.0,
+       44.5
+      ],
+      [
+       19.5,
+       46.8
+      ]
+     ]
+    },
+    {
+     "unit": "croats",
+     "type": "migrate",
+     "path": [
+      [
+       19.5,
+       49.8
+      ],
+      [
+       18.5,
+       46.5
+      ],
+      [
+       17.5,
+       44.8
+      ],
+      [
+       17.0,
+       43.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      15.5,
+      49.5
+     ],
+     "text": "Samo's rising (centre uncertain)",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 628,
+    "end": {
+     "year": 640
+    }
+   },
+   "camera": {
+    "center": [
+     17.5,
+     46.8
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "accepted the settlement",
+     "show": true
+    },
+    {
+     "name": "Pannonian Avars",
+     "wikidata": "Q68962",
+     "role": "losing their subjects"
+    },
+    {
+     "name": "Duchy of Croatia",
+     "wikidata": "Q2576305",
+     "role": "later state"
+    }
+   ]
+  },
+  {
+   "id": "settled",
+   "title": "A Slavic Balkans",
+   "time": "650-700",
+   "narrative": "By the middle of the seventh century Slavs have settled all of the Balkans and the Peloponnese. Along the river valleys, and in the south along the mountain ranges where Greek resistance was stronger, they have formed Sklavinias, small realms influenced by Francia and Byzantium. In the east the Sklavinias come to be ruled by the First Bulgarian Empire, founded in 681 as an alliance of Bulgars and Slavs. Later centuries reverse the south: Byzantium retakes Greece, and local Slavs there are assimilated.",
+   "positions": {
+    "slavs-se": {
+     "at": [
+      22.0,
+      37.6
+     ]
+    },
+    "slavs-th": {
+     "at": [
+      22.5,
+      41.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "slavs-se",
+     "type": "migrate",
+     "path": [
+      [
+       16.485,
+       43.544
+      ],
+      [
+       19.8,
+       41.0
+      ],
+      [
+       22.935,
+       40.64
+      ],
+      [
+       22.0,
+       37.6
+      ]
+     ]
+    },
+    {
+     "unit": "slavs-th",
+     "type": "migrate",
+     "path": [
+      [
+       28.45,
+       40.9
+      ],
+      [
+       25.5,
+       41.9
+      ],
+      [
+       22.5,
+       41.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 650,
+    "end": {
+     "year": 700
+    }
+   },
+   "camera": {
+    "center": [
+     22.5,
+     42.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "holding the coasts",
+     "show": true
+    },
+    {
+     "name": "First Bulgarian Empire",
+     "wikidata": "Q203817",
+     "role": "founded 681",
+     "show": true
+    },
+    {
+     "name": "Slavs",
+     "wikidata": "Q40477",
+     "role": "now settled across the peninsula"
+    }
+   ],
+   "features": {
+    "route-mid": {
+     "line": [
+      [
+       24.0,
+       49.5
+      ],
+      [
+       23.5604,
+       49.2905
+      ],
+      [
+       23.1245,
+       49.0794
+      ],
+      [
+       22.6923,
+       48.8667
+      ],
+      [
+       22.2638,
+       48.6524
+      ],
+      [
+       21.8389,
+       48.4365
+      ],
+      [
+       21.4177,
+       48.219
+      ],
+      [
+       21.0,
+       48.0
+      ],
+      [
+       20.823,
+       47.7151
+      ],
+      [
+       20.6479,
+       47.4299
+      ],
+      [
+       20.4747,
+       47.1444
+      ],
+      [
+       20.3033,
+       46.8587
+      ],
+      [
+       20.1338,
+       46.5727
+      ],
+      [
+       19.966,
+       46.2865
+      ],
+      [
+       19.8,
+       46.0
+      ],
+      [
+       19.7352,
+       45.6564
+      ],
+      [
+       19.6712,
+       45.3127
+      ],
+      [
+       19.608,
+       44.969
+      ],
+      [
+       19.908,
+       44.7134
+      ],
+      [
+       20.2053,
+       44.4571
+      ],
+      [
+       20.5,
+       44.2
+      ],
+      [
+       20.8529,
+       43.9819
+      ],
+      [
+       21.2031,
+       43.7626
+      ],
+      [
+       21.5508,
+       43.5423
+      ],
+      [
+       21.896,
+       43.321
+      ],
+      [
+       21.9172,
+       42.9968
+      ],
+      [
+       21.9382,
+       42.6726
+      ],
+      [
+       21.959,
+       42.3484
+      ],
+      [
+       21.9796,
+       42.0242
+      ],
+      [
+       22.0,
+       41.7
+      ],
+      [
+       22.2366,
+       41.4357
+      ],
+      [
+       22.4713,
+       41.1709
+      ],
+      [
+       22.7041,
+       40.9057
+      ],
+      [
+       22.935,
+       40.64
+      ],
+      [
+       22.8609,
+       40.3334
+      ],
+      [
+       22.7874,
+       40.0268
+      ],
+      [
+       22.7146,
+       39.7202
+      ],
+      [
+       22.6424,
+       39.4135
+      ],
+      [
+       22.5709,
+       39.1068
+      ],
+      [
+       22.5,
+       38.8
+      ],
+      [
+       22.3734,
+       38.5002
+      ],
+      [
+       22.2479,
+       38.2003
+      ],
+      [
+       22.1235,
+       37.9002
+      ],
+      [
+       22.0,
+       37.6
+      ],
+      [
+       21.9281,
+       37.9478
+      ],
+      [
+       21.8555,
+       38.2956
+      ],
+      [
+       21.7821,
+       38.6433
+      ],
+      [
+       21.7081,
+       38.991
+      ],
+      [
+       21.6334,
+       39.3387
+      ],
+      [
+       21.5579,
+       39.6863
+      ],
+      [
+       21.4816,
+       40.0338
+      ],
+      [
+       21.4045,
+       40.3813
+      ],
+      [
+       21.3267,
+       40.7287
+      ],
+      [
+       21.248,
+       41.0761
+      ],
+      [
+       21.1685,
+       41.4234
+      ],
+      [
+       21.0882,
+       41.7707
+      ],
+      [
+       21.0069,
+       42.1179
+      ],
+      [
+       20.9248,
+       42.4651
+      ],
+      [
+       20.8418,
+       42.8122
+      ],
+      [
+       20.7578,
+       43.1593
+      ],
+      [
+       20.6728,
+       43.5062
+      ],
+      [
+       20.5869,
+       43.8531
+      ],
+      [
+       20.5,
+       44.2
+      ],
+      [
+       20.8529,
+       43.9819
+      ],
+      [
+       21.2031,
+       43.7626
+      ],
+      [
+       21.5508,
+       43.5423
+      ],
+      [
+       21.896,
+       43.321
+      ],
+      [
+       21.612,
+       43.0582
+      ],
+      [
+       21.3305,
+       42.7946
+      ],
+      [
+       21.0513,
+       42.5304
+      ],
+      [
+       20.7745,
+       42.2655
+      ],
+      [
+       20.5,
+       42.0
+      ],
+      [
+       20.1462,
+       41.7721
+      ],
+      [
+       19.7948,
+       41.5431
+      ],
+      [
+       19.446,
+       41.313
+      ],
+      [
+       19.3922,
+       41.6365
+      ],
+      [
+       19.3379,
+       41.9599
+      ],
+      [
+       19.2831,
+       42.2833
+      ],
+      [
+       19.2276,
+       42.6067
+      ],
+      [
+       19.1716,
+       42.9301
+      ],
+      [
+       19.115,
+       43.2534
+      ],
+      [
+       19.0578,
+       43.5767
+      ],
+      [
+       19.0,
+       43.9
+      ],
+      [
+       18.5788,
+       43.8445
+      ],
+      [
+       18.1584,
+       43.7875
+      ],
+      [
+       17.7388,
+       43.7289
+      ],
+      [
+       17.32,
+       43.6688
+      ],
+      [
+       16.9021,
+       43.6072
+      ],
+      [
+       16.485,
+       43.544
+      ],
+      [
+       16.4879,
+       43.8752
+      ],
+      [
+       16.4909,
+       44.2064
+      ],
+      [
+       16.4939,
+       44.5376
+      ],
+      [
+       16.4969,
+       44.8688
+      ],
+      [
+       16.5,
+       45.2
+      ],
+      [
+       16.068,
+       45.2374
+      ],
+      [
+       15.6354,
+       45.2732
+      ],
+      [
+       15.2023,
+       45.3074
+      ],
+      [
+       14.7687,
+       45.3399
+      ],
+      [
+       14.3346,
+       45.3708
+      ],
+      [
+       13.9,
+       45.4
+      ]
+     ]
+    },
+    "balk-area": {
+     "active": true,
+     "area": [
+      [
+       22.2766,
+       37.8416
+      ],
+      [
+       22.1118,
+       37.7451
+      ],
+      [
+       21.9752,
+       37.7309
+      ],
+      [
+       21.8426,
+       37.7606
+      ],
+      [
+       21.6972,
+       37.875
+      ],
+      [
+       16.1733,
+       45.1596
+      ],
+      [
+       16.1291,
+       45.3692
+      ],
+      [
+       16.3146,
+       45.5363
+      ],
+      [
+       19.9005,
+       46.2608
+      ],
+      [
+       20.1093,
+       46.2589
+      ],
+      [
+       24.2347,
+       44.7118
+      ],
+      [
+       26.8179,
+       42.634
+      ],
+      [
+       26.8647,
+       42.4783
+      ],
+      [
+       26.784,
+       42.3303
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

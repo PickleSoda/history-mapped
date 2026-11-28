@@ -1,0 +1,4492 @@
+{
+ "schema": 3,
+ "slug": "rene-robert-cavelier-sieur-de-la-salle",
+ "kind": "exploration",
+ "entity": {
+  "name": "René-Robert Cavelier, Sieur de La Salle",
+  "wikidata": "Q298156"
+ },
+ "title": "La Salle: the Mississippi to the Gulf, and the Texas colony, 1669–1687",
+ "date_label": "1669–1687",
+ "year": 1669,
+ "period": {
+  "start": {
+   "year": 1669,
+   "month": 7
+  },
+  "end": {
+   "year": 1689,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   -87.0,
+   38.0
+  ],
+  "zoom": 3.9
+ },
+ "intro": "René-Robert Cavelier, Sieur de La Salle, was a French fur trader and explorer who spent two decades pushing New France's reach west and south from the St. Lawrence. This story follows him from his first western venture in 1669, through Fort Frontenac and the Great Lakes forts, to the 1682 canoe journey down the Mississippi and his claim of the whole river basin for Louis XIV. It then follows his ill-fated 1684 attempt to found a colony at the river's mouth, which missed it by hundreds of miles, landed on the Texas coast, and ended with his murder in 1687. Much of the early record is thin or disputed, so the routes shown are reconstructions from the places the sources name.",
+ "outcome": "La Salle claimed the Mississippi basin as Louisiana for France, but his Texas colony failed and he was killed in 1687.",
+ "uncertainty": "Every river and lake line, the Atlantic and Caribbean course, the Texas treks and the site of his death are reconstructed from the places the sources name, not traced. La Salle's own journal of 1669 is lost, so the Ohio claims are not shown; only the documented Lake Ontario landing is. Wikipedia places the Texas settlement on Garcitas Creek, near Victoria, and its coordinates are approximate. The article does not name La Rochelle as the port of departure. Dates inside 1682 to 1683 are loose.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "La Salle's routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Forts and sites",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "René-Robert Cavelier, Sieur de La Salle — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ren%C3%A9-Robert_Cavelier,_Sieur_de_La_Salle",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "fr",
+   "name": "France",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Kingdom of France",
+    "wikidata": "Q70972"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "canoes",
+   "side": "fr",
+   "kind": "expedition",
+   "label": "La Salle's party"
+  },
+  {
+   "id": "fleet",
+   "side": "fr",
+   "kind": "fleet",
+   "label": "La Salle's four ships"
+  },
+  {
+   "id": "colony",
+   "side": "fr",
+   "kind": "group",
+   "label": "The Texas colonists"
+  }
+ ],
+ "features": [
+  {
+   "id": "lachine",
+   "kind": "town",
+   "label": "Lachine",
+   "at": [
+    -73.68,
+    45.435
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lachine"
+   }
+  },
+  {
+   "id": "irondequoit",
+   "kind": "site",
+   "label": "Irondequoit Bay landing, 1669",
+   "at": [
+    -77.529,
+    43.207
+   ],
+   "entity": {
+    "name": "Irondequoit Bay"
+   },
+   "active": false
+  },
+  {
+   "id": "frontenac",
+   "kind": "site",
+   "label": "Fort Frontenac, 1673",
+   "at": [
+    -76.479,
+    44.233
+   ],
+   "entity": {
+    "name": "Fort Frontenac",
+    "wikidata": "Q515965"
+   },
+   "active": false
+  },
+  {
+   "id": "fortconti",
+   "kind": "site",
+   "label": "Fort Conti, 1679",
+   "at": [
+    -79.06,
+    43.26
+   ],
+   "entity": {
+    "name": "Fort Conti"
+   },
+   "active": false
+  },
+  {
+   "id": "lewiston",
+   "kind": "town",
+   "label": "Lewiston portage",
+   "at": [
+    -79.036,
+    43.173
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lewiston"
+   }
+  },
+  {
+   "id": "mackinac",
+   "kind": "town",
+   "label": "Michilimackinac",
+   "at": [
+    -84.73,
+    45.86
+   ],
+   "active": false,
+   "entity": {
+    "name": "Michilimackinac"
+   }
+  },
+  {
+   "id": "greenbay",
+   "kind": "town",
+   "label": "Green Bay",
+   "at": [
+    -88.013,
+    44.513
+   ],
+   "active": false,
+   "entity": {
+    "name": "Green Bay",
+    "wikidata": "Q47430"
+   }
+  },
+  {
+   "id": "fortmiami",
+   "kind": "site",
+   "label": "Fort Miami, 1679",
+   "at": [
+    -86.482,
+    42.111
+   ],
+   "entity": {
+    "name": "Fort Miami",
+    "wikidata": "Q430020"
+   },
+   "active": false
+  },
+  {
+   "id": "crevecoeur",
+   "kind": "site",
+   "label": "Fort Crèvecoeur, 1680",
+   "at": [
+    -89.607,
+    40.649
+   ],
+   "entity": {
+    "name": "Fort Crèvecoeur",
+    "wikidata": "Q3077830"
+   },
+   "active": false
+  },
+  {
+   "id": "memphis",
+   "kind": "site",
+   "label": "Fort Prudhomme, 1682",
+   "at": [
+    -90.052,
+    35.146
+   ],
+   "entity": {
+    "name": "Fort Prudhomme"
+   },
+   "active": false
+  },
+  {
+   "id": "mouth",
+   "kind": "site",
+   "label": "Mouth of the Mississippi, 1682",
+   "at": [
+    -89.2,
+    29.0
+   ],
+   "entity": {
+    "name": "Mississippi delta"
+   },
+   "active": false
+  },
+  {
+   "id": "starved",
+   "kind": "site",
+   "label": "Fort Saint-Louis, Starved Rock",
+   "at": [
+    -88.99,
+    41.321
+   ],
+   "entity": {
+    "name": "Fort Saint-Louis of Illinois"
+   },
+   "active": false
+  },
+  {
+   "id": "larochelle",
+   "kind": "port",
+   "label": "La Rochelle",
+   "at": [
+    -1.152,
+    46.16
+   ],
+   "active": false,
+   "entity": {
+    "name": "La Rochelle"
+   }
+  },
+  {
+   "id": "fortstlouis",
+   "kind": "site",
+   "label": "Fort Saint-Louis, Garcitas Creek",
+   "at": [
+    -96.85,
+    28.89
+   ],
+   "entity": {
+    "name": "Fort Saint-Louis (Texas)"
+   },
+   "active": false
+  },
+  {
+   "id": "death",
+   "kind": "site",
+   "label": "La Salle killed, 1687",
+   "at": [
+    -95.7,
+    30.95
+   ],
+   "entity": {
+    "name": "Death of La Salle"
+   },
+   "active": false
+  },
+  {
+   "id": "route-lakes",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Great Lakes route, 1669-80",
+   "line": [
+    [
+     -73.68,
+     45.435
+    ],
+    [
+     -74.2923,
+     45.2191
+    ],
+    [
+     -74.9,
+     45.0
+    ],
+    [
+     -75.6947,
+     44.6192
+    ],
+    [
+     -76.479,
+     44.233
+    ],
+    [
+     -76.9,
+     43.5
+    ],
+    [
+     -77.529,
+     43.207
+    ],
+    [
+     -77.0085,
+     43.7212
+    ],
+    [
+     -76.479,
+     44.233
+    ],
+    [
+     -76.9922,
+     43.9176
+    ],
+    [
+     -77.5,
+     43.6
+    ],
+    [
+     -78.2822,
+     43.4327
+    ],
+    [
+     -79.06,
+     43.26
+    ],
+    [
+     -79.036,
+     43.173
+    ],
+    [
+     -78.96,
+     43.05
+    ],
+    [
+     -78.96,
+     43.05
+    ],
+    [
+     -78.9,
+     42.85
+    ],
+    [
+     -79.9538,
+     42.6298
+    ],
+    [
+     -81.0,
+     42.4
+    ],
+    [
+     -82.0256,
+     42.3696
+    ],
+    [
+     -83.05,
+     42.33
+    ],
+    [
+     -82.4,
+     43.0
+    ],
+    [
+     -82.3013,
+     43.75
+    ],
+    [
+     -82.2,
+     44.5
+    ],
+    [
+     -82.5962,
+     45.0507
+    ],
+    [
+     -83.0,
+     45.6
+    ],
+    [
+     -83.863,
+     45.7333
+    ],
+    [
+     -84.73,
+     45.86
+    ],
+    [
+     -85.5,
+     45.85
+    ],
+    [
+     -86.3,
+     45.35
+    ],
+    [
+     -87.3,
+     45.2
+    ],
+    [
+     -88.013,
+     44.513
+    ],
+    [
+     -88.013,
+     44.513
+    ],
+    [
+     -87.4,
+     44.5
+    ],
+    [
+     -87.5,
+     43.8
+    ],
+    [
+     -87.8,
+     43.0
+    ],
+    [
+     -87.6487,
+     42.4501
+    ],
+    [
+     -87.5,
+     41.9
+    ],
+    [
+     -87.1,
+     41.85
+    ],
+    [
+     -86.482,
+     42.111
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-miss",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Mississippi descent, 1682",
+   "line": [
+    [
+     -89.607,
+     40.649
+    ],
+    [
+     -89.8733,
+     40.3999
+    ],
+    [
+     -90.1376,
+     40.1503
+    ],
+    [
+     -90.4,
+     39.9
+    ],
+    [
+     -90.4101,
+     39.59
+    ],
+    [
+     -90.4201,
+     39.28
+    ],
+    [
+     -90.43,
+     38.97
+    ],
+    [
+     -90.3832,
+     38.676
+    ],
+    [
+     -90.3369,
+     38.3821
+    ],
+    [
+     -90.2909,
+     38.0881
+    ],
+    [
+     -90.2453,
+     37.794
+    ],
+    [
+     -90.2,
+     37.5
+    ],
+    [
+     -89.8652,
+     37.3343
+    ],
+    [
+     -89.5319,
+     37.1676
+    ],
+    [
+     -89.2,
+     37.0
+    ],
+    [
+     -89.3448,
+     36.6914
+    ],
+    [
+     -89.4885,
+     36.3827
+    ],
+    [
+     -89.631,
+     36.0738
+    ],
+    [
+     -89.7724,
+     35.7647
+    ],
+    [
+     -89.9128,
+     35.4554
+    ],
+    [
+     -90.052,
+     35.146
+    ],
+    [
+     -90.052,
+     35.146
+    ],
+    [
+     -90.2641,
+     34.8975
+    ],
+    [
+     -90.475,
+     34.6487
+    ],
+    [
+     -90.6846,
+     34.3995
+    ],
+    [
+     -90.8929,
+     34.1499
+    ],
+    [
+     -91.1,
+     33.9
+    ],
+    [
+     -91.1438,
+     33.5658
+    ],
+    [
+     -91.1873,
+     33.2315
+    ],
+    [
+     -91.2305,
+     32.8972
+    ],
+    [
+     -91.2734,
+     32.5629
+    ],
+    [
+     -91.3159,
+     32.2286
+    ],
+    [
+     -91.3581,
+     31.8943
+    ],
+    [
+     -91.4,
+     31.56
+    ],
+    [
+     -91.3496,
+     31.2825
+    ],
+    [
+     -91.2994,
+     31.005
+    ],
+    [
+     -91.2496,
+     30.7275
+    ],
+    [
+     -91.2,
+     30.45
+    ],
+    [
+     -90.8321,
+     30.2844
+    ],
+    [
+     -90.4654,
+     30.1177
+    ],
+    [
+     -90.1,
+     29.95
+    ],
+    [
+     -89.8862,
+     29.7505
+    ],
+    [
+     -89.6733,
+     29.5507
+    ],
+    [
+     -89.4612,
+     29.3505
+    ],
+    [
+     -89.25,
+     29.15
+    ],
+    [
+     -89.2,
+     29.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-sea",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Atlantic crossing, 1684-85",
+   "line": [
+    [
+     -1.152,
+     46.16
+    ],
+    [
+     -2.3961,
+     45.9717
+    ],
+    [
+     -3.6315,
+     45.7701
+    ],
+    [
+     -4.8577,
+     45.5552
+    ],
+    [
+     -6.0743,
+     45.3273
+    ],
+    [
+     -7.2808,
+     45.0866
+    ],
+    [
+     -8.477,
+     44.8333
+    ],
+    [
+     -9.6625,
+     44.5676
+    ],
+    [
+     -10.8369,
+     44.2897
+    ],
+    [
+     -12.0,
+     44.0
+    ],
+    [
+     -13.1494,
+     43.7356
+    ],
+    [
+     -14.2885,
+     43.4598
+    ],
+    [
+     -15.417,
+     43.1728
+    ],
+    [
+     -16.5348,
+     42.8748
+    ],
+    [
+     -17.6416,
+     42.566
+    ],
+    [
+     -18.7374,
+     42.2467
+    ],
+    [
+     -19.8219,
+     41.917
+    ],
+    [
+     -20.8952,
+     41.5773
+    ],
+    [
+     -21.957,
+     41.2277
+    ],
+    [
+     -23.0074,
+     40.8684
+    ],
+    [
+     -24.0463,
+     40.4997
+    ],
+    [
+     -25.0737,
+     40.1218
+    ],
+    [
+     -26.0896,
+     39.735
+    ],
+    [
+     -27.094,
+     39.3393
+    ],
+    [
+     -28.087,
+     38.9352
+    ],
+    [
+     -29.0687,
+     38.5227
+    ],
+    [
+     -30.039,
+     38.1021
+    ],
+    [
+     -30.9982,
+     37.6737
+    ],
+    [
+     -31.9462,
+     37.2375
+    ],
+    [
+     -32.8832,
+     36.7939
+    ],
+    [
+     -33.8094,
+     36.343
+    ],
+    [
+     -34.7248,
+     35.8851
+    ],
+    [
+     -35.6296,
+     35.4203
+    ],
+    [
+     -36.5239,
+     34.9488
+    ],
+    [
+     -37.408,
+     34.4709
+    ],
+    [
+     -38.2819,
+     33.9866
+    ],
+    [
+     -39.1458,
+     33.4963
+    ],
+    [
+     -40.0,
+     33.0
+    ],
+    [
+     -40.9936,
+     32.7024
+    ],
+    [
+     -41.9804,
+     32.397
+    ],
+    [
+     -42.9606,
+     32.084
+    ],
+    [
+     -43.9339,
+     31.7635
+    ],
+    [
+     -44.9005,
+     31.4356
+    ],
+    [
+     -45.8602,
+     31.1006
+    ],
+    [
+     -46.8132,
+     30.7584
+    ],
+    [
+     -47.7593,
+     30.4094
+    ],
+    [
+     -48.6986,
+     30.0536
+    ],
+    [
+     -49.6311,
+     29.6911
+    ],
+    [
+     -50.5569,
+     29.3222
+    ],
+    [
+     -51.4759,
+     28.9469
+    ],
+    [
+     -52.3882,
+     28.5655
+    ],
+    [
+     -53.2939,
+     28.178
+    ],
+    [
+     -54.193,
+     27.7845
+    ],
+    [
+     -55.0856,
+     27.3853
+    ],
+    [
+     -55.9717,
+     26.9805
+    ],
+    [
+     -56.8515,
+     26.5701
+    ],
+    [
+     -57.7249,
+     26.1544
+    ],
+    [
+     -58.592,
+     25.7334
+    ],
+    [
+     -59.453,
+     25.3074
+    ],
+    [
+     -60.308,
+     24.8764
+    ],
+    [
+     -61.1569,
+     24.4405
+    ],
+    [
+     -62.0,
+     24.0
+    ],
+    [
+     -62.9315,
+     23.7235
+    ],
+    [
+     -63.859,
+     23.4414
+    ],
+    [
+     -64.7826,
+     23.1538
+    ],
+    [
+     -65.7021,
+     22.8609
+    ],
+    [
+     -66.6177,
+     22.5628
+    ],
+    [
+     -67.5292,
+     22.2594
+    ],
+    [
+     -68.4368,
+     21.9511
+    ],
+    [
+     -69.3405,
+     21.6377
+    ],
+    [
+     -70.2402,
+     21.3195
+    ],
+    [
+     -71.1359,
+     20.9965
+    ],
+    [
+     -72.0278,
+     20.6689
+    ],
+    [
+     -72.9158,
+     20.3367
+    ],
+    [
+     -73.8,
+     20.0
+    ],
+    [
+     -74.4972,
+     20.4604
+    ],
+    [
+     -75.1985,
+     20.918
+    ],
+    [
+     -75.9041,
+     21.3727
+    ],
+    [
+     -76.6141,
+     21.8245
+    ],
+    [
+     -77.3286,
+     22.2732
+    ],
+    [
+     -78.0477,
+     22.7187
+    ],
+    [
+     -78.7715,
+     23.161
+    ],
+    [
+     -79.5,
+     23.6
+    ],
+    [
+     -80.2483,
+     23.7054
+    ],
+    [
+     -80.9977,
+     23.8073
+    ],
+    [
+     -81.7483,
+     23.9054
+    ],
+    [
+     -82.5,
+     24.0
+    ],
+    [
+     -83.3698,
+     24.2575
+    ],
+    [
+     -84.243,
+     24.5101
+    ],
+    [
+     -85.1198,
+     24.7576
+    ],
+    [
+     -86.0,
+     25.0
+    ],
+    [
+     -86.8245,
+     25.2617
+    ],
+    [
+     -87.6526,
+     25.5189
+    ],
+    [
+     -88.4842,
+     25.7714
+    ],
+    [
+     -89.3193,
+     26.0191
+    ],
+    [
+     -90.1579,
+     26.262
+    ],
+    [
+     -91.0,
+     26.5
+    ],
+    [
+     -91.8916,
+     26.7714
+    ],
+    [
+     -92.7874,
+     27.0372
+    ],
+    [
+     -93.6874,
+     27.2973
+    ],
+    [
+     -94.5916,
+     27.5516
+    ],
+    [
+     -95.5,
+     27.8
+    ],
+    [
+     -95.9239,
+     28.0757
+    ],
+    [
+     -96.35,
+     28.35
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-tx",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Texas treks, 1685-87",
+   "line": [
+    [
+     -96.85,
+     28.89
+    ],
+    [
+     -96.7339,
+     29.1268
+    ],
+    [
+     -96.6172,
+     29.3634
+    ],
+    [
+     -96.5,
+     29.6
+    ],
+    [
+     -96.3634,
+     29.8631
+    ],
+    [
+     -96.2261,
+     30.1261
+    ],
+    [
+     -96.088,
+     30.389
+    ],
+    [
+     -95.9942,
+     30.5945
+    ],
+    [
+     -95.9,
+     30.8
+    ],
+    [
+     -95.7,
+     30.95
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "ohio",
+   "title": "Up the St. Lawrence",
+   "time": "July–September 1669",
+   "narrative": "La Salle sold his Lachine holdings to pay for a search for a western passage to China, a plan fed by Seneca talk of a great river flowing to a Vermilion Sea. With permission from Governor Courcelle and Intendant Talon, he left Lachine on 6 July 1669 with nine canoes and 24 men, among them two Sulpician priests. After 35 days on the St. Lawrence and Lake Ontario they reached Irondequoit Bay. The Seneca tried to talk them out of entering enemy country, and finding a guide cost a month.",
+   "positions": {
+    "canoes": {
+     "at": [
+      -77.529,
+      43.207
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "canoes",
+     "type": "explore",
+     "path": [
+      [
+       -73.68,
+       45.435
+      ],
+      [
+       -74.9,
+       45.0
+      ],
+      [
+       -76.479,
+       44.233
+      ],
+      [
+       -76.9,
+       43.5
+      ],
+      [
+       -77.529,
+       43.207
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1669,
+    "month": 7,
+    "end": {
+     "year": 1669,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     44.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "role": "home colony",
+     "show": true
+    },
+    {
+     "name": "Fort Ville-Marie",
+     "wikidata": "Q1438794",
+     "role": "Montreal, the starting base"
+    }
+   ],
+   "features": {
+    "route-lakes": {
+     "active": true,
+     "line": [
+      [
+       -73.68,
+       45.435
+      ],
+      [
+       -74.0887,
+       45.2914
+      ],
+      [
+       -74.4954,
+       45.1464
+      ],
+      [
+       -74.9,
+       45.0
+      ],
+      [
+       -75.2987,
+       44.8103
+      ],
+      [
+       -75.6947,
+       44.6192
+      ],
+      [
+       -76.0882,
+       44.4268
+      ],
+      [
+       -76.479,
+       44.233
+      ],
+      [
+       -76.6205,
+       43.9888
+      ],
+      [
+       -76.7608,
+       43.7445
+      ],
+      [
+       -76.9,
+       43.5
+      ],
+      [
+       -77.2153,
+       43.3539
+      ],
+      [
+       -77.529,
+       43.207
+      ]
+     ]
+    },
+    "lachine": {
+     "active": true
+    },
+    "irondequoit": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "fever",
+   "title": "Fever and obscurity",
+   "time": "September 1669 – 1670",
+   "narrative": "In September 1669, at a Native village, La Salle fell to a violent fever and said he meant to go back to Ville-Marie. He parted from the Sulpicians and Jesuit narrative, who went on to upper Lake Erie. After that the documented record stops. The next certain sighting is by Nicolas Perrot on the Ottawa River in early summer 1670. La Salle's own journal was lost in 1756, so claims that he reached the Ohio rest on later reports and are doubted.",
+   "positions": {
+    "canoes": {
+     "at": [
+      -73.68,
+      45.435
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "canoes",
+     "type": "retreat",
+     "path": [
+      [
+       -77.529,
+       43.207
+      ],
+      [
+       -76.9,
+       43.5
+      ],
+      [
+       -76.479,
+       44.233
+      ],
+      [
+       -74.9,
+       45.0
+      ],
+      [
+       -73.68,
+       45.435
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1669,
+    "month": 9,
+    "end": {
+     "year": 1670,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     44.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "frontenac",
+   "title": "Fort Cataraqui",
+   "time": "July 1673",
+   "narrative": "On 12 July 1673 Governor Frontenac met the Five Nations at the mouth of the Cataraqui River, and while gifts were exchanged his men, led by La Salle, threw up a rough wooden palisade. It became Fort Frontenac and was meant to control the Great Lakes fur trade and block English and Dutch rivals. La Salle was left in command. A voyage to France in 1674 to 1675 won him the fort as a grant and letters of nobility, and he rebuilt it in stone.",
+   "positions": {
+    "canoes": {
+     "at": [
+      -76.479,
+      44.233
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "canoes",
+     "type": "march",
+     "path": [
+      [
+       -73.68,
+       45.435
+      ],
+      [
+       -74.9,
+       45.0
+      ],
+      [
+       -76.479,
+       44.233
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1673,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     -76.5,
+     44.2
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "show": true
+    },
+    {
+     "name": "Louis de Buade de Frontenac",
+     "wikidata": "Q125029",
+     "role": "governor and patron"
+    }
+   ],
+   "features": {
+    "frontenac": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "niagara",
+   "title": "Niagara and the Griffon",
+   "time": "December 1678 – August 1679",
+   "narrative": "From Fort Frontenac La Salle and his lieutenant Tonti went to Niagara, where in December 1678 they were the first Europeans on record to see the falls, and built Fort Conti at the river's mouth. Supplies went up the Niagara by small boat to the Iroquois portage at Lewiston. His first vessel, the Frontenac, was lost in January 1679. Le Griffon, a 45-ton barque, was launched on 7 August 1679 near Cayuga Creek on the upper river.",
+   "positions": {
+    "canoes": {
+     "at": [
+      -78.96,
+      43.05
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "canoes",
+     "type": "explore",
+     "path": [
+      [
+       -77.529,
+       43.207
+      ],
+      [
+       -77.5,
+       43.6
+      ],
+      [
+       -79.06,
+       43.26
+      ],
+      [
+       -79.036,
+       43.173
+      ],
+      [
+       -78.96,
+       43.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1678,
+    "month": 12,
+    "end": {
+     "year": 1679,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -78.0,
+     43.6
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Henri de Tonti",
+     "wikidata": "Q2711731",
+     "role": "lieutenant"
+    }
+   ],
+   "features": {
+    "route-lakes": {
+     "line": [
+      [
+       -73.68,
+       45.435
+      ],
+      [
+       -74.0887,
+       45.2914
+      ],
+      [
+       -74.4954,
+       45.1464
+      ],
+      [
+       -74.9,
+       45.0
+      ],
+      [
+       -75.2987,
+       44.8103
+      ],
+      [
+       -75.6947,
+       44.6192
+      ],
+      [
+       -76.0882,
+       44.4268
+      ],
+      [
+       -76.479,
+       44.233
+      ],
+      [
+       -76.6205,
+       43.9888
+      ],
+      [
+       -76.7608,
+       43.7445
+      ],
+      [
+       -76.9,
+       43.5
+      ],
+      [
+       -77.2153,
+       43.3539
+      ],
+      [
+       -77.529,
+       43.207
+      ],
+      [
+       -77.5145,
+       43.4035
+      ],
+      [
+       -77.5,
+       43.6
+      ],
+      [
+       -77.8916,
+       43.517
+      ],
+      [
+       -78.2822,
+       43.4327
+      ],
+      [
+       -78.6716,
+       43.347
+      ],
+      [
+       -79.06,
+       43.26
+      ],
+      [
+       -79.036,
+       43.173
+      ],
+      [
+       -78.96,
+       43.05
+      ]
+     ]
+    },
+    "fortconti": {
+     "active": true,
+     "state": "founded"
+    },
+    "lewiston": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "griffon",
+   "title": "Up the lakes to Green Bay",
+   "time": "August–September 1679",
+   "narrative": "La Salle sailed the Griffon up Lake Erie into Lake Huron, then to Michilimackinac and on to Green Bay. There the ship was loaded with furs and sent back toward Niagara. She was never seen again, and what sank her is unknown. La Salle, with his men, went on by canoe. The route through the Detroit River, Lake St. Clair and the Straits of Mackinac is the usual reconstruction rather than a recorded track.",
+   "positions": {
+    "canoes": {
+     "at": [
+      -88.013,
+      44.513
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "canoes",
+     "type": "sail",
+     "path": [
+      [
+       -78.96,
+       43.05
+      ],
+      [
+       -78.9,
+       42.85
+      ],
+      [
+       -81.0,
+       42.4
+      ],
+      [
+       -83.05,
+       42.33
+      ],
+      [
+       -82.4,
+       43.0
+      ],
+      [
+       -82.2,
+       44.5
+      ],
+      [
+       -83.0,
+       45.6
+      ],
+      [
+       -84.73,
+       45.86
+      ],
+      [
+       -85.5,
+       45.85
+      ],
+      [
+       -86.3,
+       45.35
+      ],
+      [
+       -87.3,
+       45.2
+      ],
+      [
+       -88.013,
+       44.513
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1679,
+    "month": 8,
+    "end": {
+     "year": 1679,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -83.5,
+     44.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-lakes": {
+     "line": [
+      [
+       -73.68,
+       45.435
+      ],
+      [
+       -74.0887,
+       45.2914
+      ],
+      [
+       -74.4954,
+       45.1464
+      ],
+      [
+       -74.9,
+       45.0
+      ],
+      [
+       -75.2987,
+       44.8103
+      ],
+      [
+       -75.6947,
+       44.6192
+      ],
+      [
+       -76.0882,
+       44.4268
+      ],
+      [
+       -76.479,
+       44.233
+      ],
+      [
+       -76.6205,
+       43.9888
+      ],
+      [
+       -76.7608,
+       43.7445
+      ],
+      [
+       -76.9,
+       43.5
+      ],
+      [
+       -77.2153,
+       43.3539
+      ],
+      [
+       -77.529,
+       43.207
+      ],
+      [
+       -77.5145,
+       43.4035
+      ],
+      [
+       -77.5,
+       43.6
+      ],
+      [
+       -77.8916,
+       43.517
+      ],
+      [
+       -78.2822,
+       43.4327
+      ],
+      [
+       -78.6716,
+       43.347
+      ],
+      [
+       -79.06,
+       43.26
+      ],
+      [
+       -79.036,
+       43.173
+      ],
+      [
+       -78.96,
+       43.05
+      ],
+      [
+       -78.9,
+       42.85
+      ],
+      [
+       -79.3224,
+       42.7631
+      ],
+      [
+       -79.7436,
+       42.6746
+      ],
+      [
+       -80.1637,
+       42.5846
+      ],
+      [
+       -80.5824,
+       42.4931
+      ],
+      [
+       -81.0,
+       42.4
+      ],
+      [
+       -81.4103,
+       42.3889
+      ],
+      [
+       -81.8205,
+       42.3764
+      ],
+      [
+       -82.2306,
+       42.3624
+      ],
+      [
+       -82.6404,
+       42.3469
+      ],
+      [
+       -83.05,
+       42.33
+      ],
+      [
+       -82.8349,
+       42.5537
+      ],
+      [
+       -82.6182,
+       42.7771
+      ],
+      [
+       -82.4,
+       43.0
+      ],
+      [
+       -82.3608,
+       43.3
+      ],
+      [
+       -82.3212,
+       43.6
+      ],
+      [
+       -82.2812,
+       43.9
+      ],
+      [
+       -82.2408,
+       44.2
+      ],
+      [
+       -82.2,
+       44.5
+      ],
+      [
+       -82.3971,
+       44.7755
+      ],
+      [
+       -82.5962,
+       45.0507
+      ],
+      [
+       -82.7971,
+       45.3255
+      ],
+      [
+       -83.0,
+       45.6
+      ],
+      [
+       -83.431,
+       45.6674
+      ],
+      [
+       -83.863,
+       45.7333
+      ],
+      [
+       -84.296,
+       45.7975
+      ],
+      [
+       -84.73,
+       45.86
+      ],
+      [
+       -85.115,
+       45.8556
+      ],
+      [
+       -85.5,
+       45.85
+      ],
+      [
+       -85.7683,
+       45.684
+      ],
+      [
+       -86.0349,
+       45.5173
+      ],
+      [
+       -86.3,
+       45.35
+      ],
+      [
+       -86.6339,
+       45.301
+      ],
+      [
+       -86.9673,
+       45.251
+      ],
+      [
+       -87.3,
+       45.2
+      ],
+      [
+       -87.5396,
+       44.9715
+      ],
+      [
+       -87.7772,
+       44.7425
+      ],
+      [
+       -88.013,
+       44.513
+      ]
+     ]
+    },
+    "mackinac": {
+     "active": true
+    },
+    "greenbay": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "miami",
+   "title": "Fort Miami",
+   "time": "October–November 1679",
+   "narrative": "La Salle continued by canoe down the western shore of Lake Michigan, rounded its southern end and reached the mouth of the St. Joseph River, then called the Miami. In November 1679 his party built a stockade there, Fort Miami, and waited for Tonti and his group, who had crossed the Lower Peninsula of Michigan on foot. It was the first fixed base on Lake Michigan for the push toward the Illinois country.",
+   "positions": {
+    "canoes": {
+     "at": [
+      -86.482,
+      42.111
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "canoes",
+     "type": "explore",
+     "path": [
+      [
+       -88.013,
+       44.513
+      ],
+      [
+       -87.4,
+       44.5
+      ],
+      [
+       -87.5,
+       43.8
+      ],
+      [
+       -87.8,
+       43.0
+      ],
+      [
+       -87.5,
+       41.9
+      ],
+      [
+       -87.1,
+       41.85
+      ],
+      [
+       -86.482,
+       42.111
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1679,
+    "month": 10,
+    "end": {
+     "year": 1679,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -87.0,
+     43.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "show": true
+    },
+    {
+     "name": "Fort Miami",
+     "wikidata": "Q430020",
+     "role": "stockade"
+    },
+    {
+     "name": "Henri de Tonti",
+     "wikidata": "Q2711731",
+     "role": "lieutenant"
+    }
+   ],
+   "features": {
+    "route-lakes": {
+     "line": [
+      [
+       -73.68,
+       45.435
+      ],
+      [
+       -74.0887,
+       45.2914
+      ],
+      [
+       -74.4954,
+       45.1464
+      ],
+      [
+       -74.9,
+       45.0
+      ],
+      [
+       -75.2987,
+       44.8103
+      ],
+      [
+       -75.6947,
+       44.6192
+      ],
+      [
+       -76.0882,
+       44.4268
+      ],
+      [
+       -76.479,
+       44.233
+      ],
+      [
+       -76.6205,
+       43.9888
+      ],
+      [
+       -76.7608,
+       43.7445
+      ],
+      [
+       -76.9,
+       43.5
+      ],
+      [
+       -77.2153,
+       43.3539
+      ],
+      [
+       -77.529,
+       43.207
+      ],
+      [
+       -77.5145,
+       43.4035
+      ],
+      [
+       -77.5,
+       43.6
+      ],
+      [
+       -77.8916,
+       43.517
+      ],
+      [
+       -78.2822,
+       43.4327
+      ],
+      [
+       -78.6716,
+       43.347
+      ],
+      [
+       -79.06,
+       43.26
+      ],
+      [
+       -79.036,
+       43.173
+      ],
+      [
+       -78.96,
+       43.05
+      ],
+      [
+       -78.9,
+       42.85
+      ],
+      [
+       -79.3224,
+       42.7631
+      ],
+      [
+       -79.7436,
+       42.6746
+      ],
+      [
+       -80.1637,
+       42.5846
+      ],
+      [
+       -80.5824,
+       42.4931
+      ],
+      [
+       -81.0,
+       42.4
+      ],
+      [
+       -81.4103,
+       42.3889
+      ],
+      [
+       -81.8205,
+       42.3764
+      ],
+      [
+       -82.2306,
+       42.3624
+      ],
+      [
+       -82.6404,
+       42.3469
+      ],
+      [
+       -83.05,
+       42.33
+      ],
+      [
+       -82.8349,
+       42.5537
+      ],
+      [
+       -82.6182,
+       42.7771
+      ],
+      [
+       -82.4,
+       43.0
+      ],
+      [
+       -82.3608,
+       43.3
+      ],
+      [
+       -82.3212,
+       43.6
+      ],
+      [
+       -82.2812,
+       43.9
+      ],
+      [
+       -82.2408,
+       44.2
+      ],
+      [
+       -82.2,
+       44.5
+      ],
+      [
+       -82.3971,
+       44.7755
+      ],
+      [
+       -82.5962,
+       45.0507
+      ],
+      [
+       -82.7971,
+       45.3255
+      ],
+      [
+       -83.0,
+       45.6
+      ],
+      [
+       -83.431,
+       45.6674
+      ],
+      [
+       -83.863,
+       45.7333
+      ],
+      [
+       -84.296,
+       45.7975
+      ],
+      [
+       -84.73,
+       45.86
+      ],
+      [
+       -85.115,
+       45.8556
+      ],
+      [
+       -85.5,
+       45.85
+      ],
+      [
+       -85.7683,
+       45.684
+      ],
+      [
+       -86.0349,
+       45.5173
+      ],
+      [
+       -86.3,
+       45.35
+      ],
+      [
+       -86.6339,
+       45.301
+      ],
+      [
+       -86.9673,
+       45.251
+      ],
+      [
+       -87.3,
+       45.2
+      ],
+      [
+       -87.5396,
+       44.9715
+      ],
+      [
+       -87.7772,
+       44.7425
+      ],
+      [
+       -88.013,
+       44.513
+      ],
+      [
+       -87.7065,
+       44.5069
+      ],
+      [
+       -87.4,
+       44.5
+      ],
+      [
+       -87.4503,
+       44.15
+      ],
+      [
+       -87.5,
+       43.8
+      ],
+      [
+       -87.6009,
+       43.5334
+      ],
+      [
+       -87.7009,
+       43.2668
+      ],
+      [
+       -87.8,
+       43.0
+      ],
+      [
+       -87.724,
+       42.7251
+      ],
+      [
+       -87.6487,
+       42.4501
+      ],
+      [
+       -87.574,
+       42.1751
+      ],
+      [
+       -87.5,
+       41.9
+      ],
+      [
+       -87.1,
+       41.85
+      ],
+      [
+       -86.7916,
+       41.9809
+      ],
+      [
+       -86.482,
+       42.111
+      ]
+     ]
+    },
+    "fortmiami": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "crevecoeur",
+   "title": "Fort Crèvecoeur",
+   "time": "December 1679 – January 1680",
+   "narrative": "On 3 December 1679 La Salle and Tonti set out south from Fort Miami with a party of 40. They canoed up the St. Joseph to a portage near present South Bend, crossed to the Kankakee River and followed it to the Illinois. In January 1680, near modern Peoria, they built a stockade, Fort Crèvecoeur, partly to help the local Peoria people against Iroquois raiders. The exact stretches of river are inferred from the places named.",
+   "positions": {
+    "canoes": {
+     "at": [
+      -89.607,
+      40.649
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "canoes",
+     "type": "explore",
+     "path": [
+      [
+       -86.482,
+       42.111
+      ],
+      [
+       -86.25,
+       41.676
+      ],
+      [
+       -86.9,
+       41.4
+      ],
+      [
+       -87.8,
+       41.2
+      ],
+      [
+       -88.25,
+       41.38
+      ],
+      [
+       -88.99,
+       41.321
+      ],
+      [
+       -89.607,
+       40.649
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1679,
+    "month": 12,
+    "end": {
+     "year": 1680,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -88.0,
+     41.2
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "show": true
+    },
+    {
+     "name": "South Bend",
+     "wikidata": "Q486877",
+     "role": "portage"
+    },
+    {
+     "name": "Fort Crèvecoeur",
+     "wikidata": "Q3077830",
+     "role": "stockade"
+    }
+   ],
+   "features": {
+    "route-lakes": {
+     "line": [
+      [
+       -73.68,
+       45.435
+      ],
+      [
+       -74.0887,
+       45.2914
+      ],
+      [
+       -74.4954,
+       45.1464
+      ],
+      [
+       -74.9,
+       45.0
+      ],
+      [
+       -75.2987,
+       44.8103
+      ],
+      [
+       -75.6947,
+       44.6192
+      ],
+      [
+       -76.0882,
+       44.4268
+      ],
+      [
+       -76.479,
+       44.233
+      ],
+      [
+       -76.6205,
+       43.9888
+      ],
+      [
+       -76.7608,
+       43.7445
+      ],
+      [
+       -76.9,
+       43.5
+      ],
+      [
+       -77.2153,
+       43.3539
+      ],
+      [
+       -77.529,
+       43.207
+      ],
+      [
+       -77.5145,
+       43.4035
+      ],
+      [
+       -77.5,
+       43.6
+      ],
+      [
+       -77.8916,
+       43.517
+      ],
+      [
+       -78.2822,
+       43.4327
+      ],
+      [
+       -78.6716,
+       43.347
+      ],
+      [
+       -79.06,
+       43.26
+      ],
+      [
+       -79.036,
+       43.173
+      ],
+      [
+       -78.96,
+       43.05
+      ],
+      [
+       -78.9,
+       42.85
+      ],
+      [
+       -79.3224,
+       42.7631
+      ],
+      [
+       -79.7436,
+       42.6746
+      ],
+      [
+       -80.1637,
+       42.5846
+      ],
+      [
+       -80.5824,
+       42.4931
+      ],
+      [
+       -81.0,
+       42.4
+      ],
+      [
+       -81.4103,
+       42.3889
+      ],
+      [
+       -81.8205,
+       42.3764
+      ],
+      [
+       -82.2306,
+       42.3624
+      ],
+      [
+       -82.6404,
+       42.3469
+      ],
+      [
+       -83.05,
+       42.33
+      ],
+      [
+       -82.8349,
+       42.5537
+      ],
+      [
+       -82.6182,
+       42.7771
+      ],
+      [
+       -82.4,
+       43.0
+      ],
+      [
+       -82.3608,
+       43.3
+      ],
+      [
+       -82.3212,
+       43.6
+      ],
+      [
+       -82.2812,
+       43.9
+      ],
+      [
+       -82.2408,
+       44.2
+      ],
+      [
+       -82.2,
+       44.5
+      ],
+      [
+       -82.3971,
+       44.7755
+      ],
+      [
+       -82.5962,
+       45.0507
+      ],
+      [
+       -82.7971,
+       45.3255
+      ],
+      [
+       -83.0,
+       45.6
+      ],
+      [
+       -83.431,
+       45.6674
+      ],
+      [
+       -83.863,
+       45.7333
+      ],
+      [
+       -84.296,
+       45.7975
+      ],
+      [
+       -84.73,
+       45.86
+      ],
+      [
+       -85.115,
+       45.8556
+      ],
+      [
+       -85.5,
+       45.85
+      ],
+      [
+       -85.7683,
+       45.684
+      ],
+      [
+       -86.0349,
+       45.5173
+      ],
+      [
+       -86.3,
+       45.35
+      ],
+      [
+       -86.6339,
+       45.301
+      ],
+      [
+       -86.9673,
+       45.251
+      ],
+      [
+       -87.3,
+       45.2
+      ],
+      [
+       -87.5396,
+       44.9715
+      ],
+      [
+       -87.7772,
+       44.7425
+      ],
+      [
+       -88.013,
+       44.513
+      ],
+      [
+       -87.7065,
+       44.5069
+      ],
+      [
+       -87.4,
+       44.5
+      ],
+      [
+       -87.4503,
+       44.15
+      ],
+      [
+       -87.5,
+       43.8
+      ],
+      [
+       -87.6009,
+       43.5334
+      ],
+      [
+       -87.7009,
+       43.2668
+      ],
+      [
+       -87.8,
+       43.0
+      ],
+      [
+       -87.724,
+       42.7251
+      ],
+      [
+       -87.6487,
+       42.4501
+      ],
+      [
+       -87.574,
+       42.1751
+      ],
+      [
+       -87.5,
+       41.9
+      ],
+      [
+       -87.1,
+       41.85
+      ],
+      [
+       -86.7916,
+       41.9809
+      ],
+      [
+       -86.482,
+       42.111
+      ],
+      [
+       -86.3656,
+       41.8936
+      ],
+      [
+       -86.25,
+       41.676
+      ],
+      [
+       -86.5757,
+       41.5385
+      ],
+      [
+       -86.9,
+       41.4
+      ],
+      [
+       -87.3507,
+       41.3009
+      ],
+      [
+       -87.8,
+       41.2
+      ],
+      [
+       -88.0247,
+       41.2902
+      ],
+      [
+       -88.25,
+       41.38
+      ],
+      [
+       -88.6202,
+       41.3511
+      ],
+      [
+       -88.99,
+       41.321
+      ],
+      [
+       -89.1971,
+       41.0974
+      ],
+      [
+       -89.4027,
+       40.8734
+      ],
+      [
+       -89.607,
+       40.649
+      ]
+     ]
+    },
+    "crevecoeur": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "mutiny",
+   "title": "Mutiny and return",
+   "time": "March–April 1680",
+   "narrative": "In March 1680 La Salle set off on foot for Fort Frontenac to fetch supplies. When he got there he learned that about a month after he left, soldiers at Fort Crèvecoeur under Martin Chartier had mutinied, wrecked the fort and driven out Tonti, whom he had left in charge. The venture's first base in the Illinois country had lasted only a few months. The overland path home is not traced in the sources, so no line is drawn.",
+   "positions": {
+    "canoes": {
+     "at": [
+      -76.479,
+      44.233
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "canoes",
+     "type": "march",
+     "path": [
+      [
+       -89.607,
+       40.649
+      ],
+      [
+       -87.0,
+       41.5
+      ],
+      [
+       -83.0,
+       42.3
+      ],
+      [
+       -79.5,
+       43.0
+      ],
+      [
+       -76.479,
+       44.233
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1680,
+    "month": 3,
+    "end": {
+     "year": 1680,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -82.0,
+     43.0
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "show": true
+    },
+    {
+     "name": "Henri de Tonti",
+     "wikidata": "Q2711731",
+     "role": "driven out of the fort"
+    }
+   ],
+   "features": {
+    "crevecoeur": {
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "mississippi",
+   "title": "Down the Mississippi",
+   "time": "February–April 1682",
+   "narrative": "La Salle's party traveled along the Illinois River and came to the Mississippi in February 1682, where they built canoes. They went south as far as the area of modern Memphis, where La Salle had a small fort built, Fort Prudhomme. From there the river carried them on to the Gulf of Mexico. The sources give no dates for the stages between the confluence and the delta, so the stops along the river are reconstructed.",
+   "positions": {
+    "canoes": {
+     "at": [
+      -90.052,
+      35.146
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "canoes",
+     "type": "explore",
+     "path": [
+      [
+       -76.479,
+       44.233
+      ],
+      [
+       -80.0,
+       43.0
+      ],
+      [
+       -88.0,
+       41.8
+      ],
+      [
+       -90.4,
+       39.9
+      ],
+      [
+       -90.43,
+       38.97
+      ],
+      [
+       -90.2,
+       37.5
+      ],
+      [
+       -89.2,
+       37.0
+      ],
+      [
+       -90.052,
+       35.146
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1682,
+    "month": 2,
+    "end": {
+     "year": 1682,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -90.0,
+     34.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-miss": {
+     "active": true,
+     "line": [
+      [
+       -89.607,
+       40.649
+      ],
+      [
+       -89.8733,
+       40.3999
+      ],
+      [
+       -90.1376,
+       40.1503
+      ],
+      [
+       -90.4,
+       39.9
+      ],
+      [
+       -90.4101,
+       39.59
+      ],
+      [
+       -90.4201,
+       39.28
+      ],
+      [
+       -90.43,
+       38.97
+      ],
+      [
+       -90.3832,
+       38.676
+      ],
+      [
+       -90.3369,
+       38.3821
+      ],
+      [
+       -90.2909,
+       38.0881
+      ],
+      [
+       -90.2453,
+       37.794
+      ],
+      [
+       -90.2,
+       37.5
+      ],
+      [
+       -89.8652,
+       37.3343
+      ],
+      [
+       -89.5319,
+       37.1676
+      ],
+      [
+       -89.2,
+       37.0
+      ],
+      [
+       -89.3448,
+       36.6914
+      ],
+      [
+       -89.4885,
+       36.3827
+      ],
+      [
+       -89.631,
+       36.0738
+      ],
+      [
+       -89.7724,
+       35.7647
+      ],
+      [
+       -89.9128,
+       35.4554
+      ],
+      [
+       -90.052,
+       35.146
+      ]
+     ]
+    },
+    "memphis": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "gulf",
+   "title": "Louisiana claimed",
+   "time": "9 April 1682",
+   "narrative": "In April 1682 the expedition reached the Gulf of Mexico. On 9 April La Salle named the whole Mississippi basin La Louisiane, in honor of Louis XIV and Saint Louis, and claimed it for France. It was a vast claim covering the lands drained by the river and its tributaries, and it later underpinned the French colony of Louisiana. What he had completed was the descent from the Illinois to the river's mouth, building on Jolliet and Marquette's earlier trip to the upper river.",
+   "positions": {
+    "canoes": {
+     "at": [
+      -89.2,
+      29.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "canoes",
+     "type": "explore",
+     "path": [
+      [
+       -90.052,
+       35.146
+      ],
+      [
+       -91.1,
+       33.9
+      ],
+      [
+       -91.4,
+       31.56
+      ],
+      [
+       -91.2,
+       30.45
+      ],
+      [
+       -90.1,
+       29.95
+      ],
+      [
+       -89.25,
+       29.15
+      ],
+      [
+       -89.2,
+       29.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1682,
+    "month": 4,
+    "day": 9
+   },
+   "camera": {
+    "center": [
+     -90.5,
+     31.5
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Louisiana",
+     "wikidata": "Q658054",
+     "role": "named for the king",
+     "show": true
+    },
+    {
+     "name": "Louis XIV of France",
+     "wikidata": "Q7742",
+     "role": "honored by the name"
+    }
+   ],
+   "features": {
+    "route-miss": {
+     "line": [
+      [
+       -89.607,
+       40.649
+      ],
+      [
+       -89.8733,
+       40.3999
+      ],
+      [
+       -90.1376,
+       40.1503
+      ],
+      [
+       -90.4,
+       39.9
+      ],
+      [
+       -90.4101,
+       39.59
+      ],
+      [
+       -90.4201,
+       39.28
+      ],
+      [
+       -90.43,
+       38.97
+      ],
+      [
+       -90.3832,
+       38.676
+      ],
+      [
+       -90.3369,
+       38.3821
+      ],
+      [
+       -90.2909,
+       38.0881
+      ],
+      [
+       -90.2453,
+       37.794
+      ],
+      [
+       -90.2,
+       37.5
+      ],
+      [
+       -89.8652,
+       37.3343
+      ],
+      [
+       -89.5319,
+       37.1676
+      ],
+      [
+       -89.2,
+       37.0
+      ],
+      [
+       -89.3448,
+       36.6914
+      ],
+      [
+       -89.4885,
+       36.3827
+      ],
+      [
+       -89.631,
+       36.0738
+      ],
+      [
+       -89.7724,
+       35.7647
+      ],
+      [
+       -89.9128,
+       35.4554
+      ],
+      [
+       -90.052,
+       35.146
+      ],
+      [
+       -90.2641,
+       34.8975
+      ],
+      [
+       -90.475,
+       34.6487
+      ],
+      [
+       -90.6846,
+       34.3995
+      ],
+      [
+       -90.8929,
+       34.1499
+      ],
+      [
+       -91.1,
+       33.9
+      ],
+      [
+       -91.1438,
+       33.5658
+      ],
+      [
+       -91.1873,
+       33.2315
+      ],
+      [
+       -91.2305,
+       32.8972
+      ],
+      [
+       -91.2734,
+       32.5629
+      ],
+      [
+       -91.3159,
+       32.2286
+      ],
+      [
+       -91.3581,
+       31.8943
+      ],
+      [
+       -91.4,
+       31.56
+      ],
+      [
+       -91.3496,
+       31.2825
+      ],
+      [
+       -91.2994,
+       31.005
+      ],
+      [
+       -91.2496,
+       30.7275
+      ],
+      [
+       -91.2,
+       30.45
+      ],
+      [
+       -90.8321,
+       30.2844
+      ],
+      [
+       -90.4654,
+       30.1177
+      ],
+      [
+       -90.1,
+       29.95
+      ],
+      [
+       -89.8862,
+       29.7505
+      ],
+      [
+       -89.6733,
+       29.5507
+      ],
+      [
+       -89.4612,
+       29.3505
+      ],
+      [
+       -89.25,
+       29.15
+      ],
+      [
+       -89.2,
+       29.0
+      ]
+     ]
+    },
+    "mouth": {
+     "active": true,
+     "state": "captured",
+     "by": "fr"
+    }
+   }
+  },
+  {
+   "id": "starved",
+   "title": "Fort Saint-Louis",
+   "time": "1682–1683",
+   "narrative": "In 1682 and 1683 La Salle and Tonti established Fort Saint-Louis of Illinois at Starved Rock on the Illinois River, to hold the region for France. La Salle then returned to Montreal and later went on to France. The route back up the river and across the lakes is not described in the sources used here, so the unit is shown only reaching the new fort; the journey on to Canada and France is not drawn.",
+   "positions": {
+    "canoes": {
+     "at": [
+      -88.99,
+      41.321
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "canoes",
+     "type": "march",
+     "path": [
+      [
+       -89.2,
+       29.0
+      ],
+      [
+       -89.25,
+       29.15
+      ],
+      [
+       -90.1,
+       29.95
+      ],
+      [
+       -91.2,
+       30.45
+      ],
+      [
+       -91.4,
+       31.56
+      ],
+      [
+       -91.1,
+       33.9
+      ],
+      [
+       -90.052,
+       35.146
+      ],
+      [
+       -89.2,
+       37.0
+      ],
+      [
+       -90.43,
+       38.97
+      ],
+      [
+       -90.4,
+       39.9
+      ],
+      [
+       -89.607,
+       40.649
+      ],
+      [
+       -88.99,
+       41.321
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1682,
+    "month": 12,
+    "end": {
+     "year": 1683,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -89.5,
+     38.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "New France",
+     "wikidata": "Q170604",
+     "show": true
+    },
+    {
+     "name": "Henri de Tonti",
+     "wikidata": "Q2711731",
+     "role": "co-founder"
+    }
+   ],
+   "features": {
+    "starved": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "sail",
+   "title": "Sailing for the Gulf",
+   "time": "July 1684 – January 1685",
+   "narrative": "On 24 July 1684 La Salle left France with four ships and 300 colonists, intending to found a French colony at the mouth of the Mississippi. The voyage went badly: pirates took one ship in the West Indies, and poor navigation carried the fleet past its target. The ships crossed the Atlantic and Caribbean on a reconstructed course, then entered the Gulf. The west of France, La Rochelle, is shown as the port of departure by convention; the article does not name it.",
+   "positions": {
+    "canoes": {
+     "state": "hidden"
+    },
+    "fleet": {
+     "at": [
+      -79.5,
+      23.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       -1.152,
+       46.16
+      ],
+      [
+       -12.0,
+       44.0
+      ],
+      [
+       -40.0,
+       33.0
+      ],
+      [
+       -62.0,
+       24.0
+      ],
+      [
+       -73.8,
+       20.0
+      ],
+      [
+       -79.5,
+       23.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1684,
+    "month": 7,
+    "end": {
+     "year": 1685,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -45.0,
+     30.0
+    ],
+    "zoom": 2.7
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "sponsor",
+     "show": true
+    }
+   ],
+   "features": {
+    "larochelle": {
+     "active": true
+    },
+    "route-sea": {
+     "active": true,
+     "line": [
+      [
+       -1.152,
+       46.16
+      ],
+      [
+       -2.3961,
+       45.9717
+      ],
+      [
+       -3.6315,
+       45.7701
+      ],
+      [
+       -4.8577,
+       45.5552
+      ],
+      [
+       -6.0743,
+       45.3273
+      ],
+      [
+       -7.2808,
+       45.0866
+      ],
+      [
+       -8.477,
+       44.8333
+      ],
+      [
+       -9.6625,
+       44.5676
+      ],
+      [
+       -10.8369,
+       44.2897
+      ],
+      [
+       -12.0,
+       44.0
+      ],
+      [
+       -13.1494,
+       43.7356
+      ],
+      [
+       -14.2885,
+       43.4598
+      ],
+      [
+       -15.417,
+       43.1728
+      ],
+      [
+       -16.5348,
+       42.8748
+      ],
+      [
+       -17.6416,
+       42.566
+      ],
+      [
+       -18.7374,
+       42.2467
+      ],
+      [
+       -19.8219,
+       41.917
+      ],
+      [
+       -20.8952,
+       41.5773
+      ],
+      [
+       -21.957,
+       41.2277
+      ],
+      [
+       -23.0074,
+       40.8684
+      ],
+      [
+       -24.0463,
+       40.4997
+      ],
+      [
+       -25.0737,
+       40.1218
+      ],
+      [
+       -26.0896,
+       39.735
+      ],
+      [
+       -27.094,
+       39.3393
+      ],
+      [
+       -28.087,
+       38.9352
+      ],
+      [
+       -29.0687,
+       38.5227
+      ],
+      [
+       -30.039,
+       38.1021
+      ],
+      [
+       -30.9982,
+       37.6737
+      ],
+      [
+       -31.9462,
+       37.2375
+      ],
+      [
+       -32.8832,
+       36.7939
+      ],
+      [
+       -33.8094,
+       36.343
+      ],
+      [
+       -34.7248,
+       35.8851
+      ],
+      [
+       -35.6296,
+       35.4203
+      ],
+      [
+       -36.5239,
+       34.9488
+      ],
+      [
+       -37.408,
+       34.4709
+      ],
+      [
+       -38.2819,
+       33.9866
+      ],
+      [
+       -39.1458,
+       33.4963
+      ],
+      [
+       -40.0,
+       33.0
+      ],
+      [
+       -40.9936,
+       32.7024
+      ],
+      [
+       -41.9804,
+       32.397
+      ],
+      [
+       -42.9606,
+       32.084
+      ],
+      [
+       -43.9339,
+       31.7635
+      ],
+      [
+       -44.9005,
+       31.4356
+      ],
+      [
+       -45.8602,
+       31.1006
+      ],
+      [
+       -46.8132,
+       30.7584
+      ],
+      [
+       -47.7593,
+       30.4094
+      ],
+      [
+       -48.6986,
+       30.0536
+      ],
+      [
+       -49.6311,
+       29.6911
+      ],
+      [
+       -50.5569,
+       29.3222
+      ],
+      [
+       -51.4759,
+       28.9469
+      ],
+      [
+       -52.3882,
+       28.5655
+      ],
+      [
+       -53.2939,
+       28.178
+      ],
+      [
+       -54.193,
+       27.7845
+      ],
+      [
+       -55.0856,
+       27.3853
+      ],
+      [
+       -55.9717,
+       26.9805
+      ],
+      [
+       -56.8515,
+       26.5701
+      ],
+      [
+       -57.7249,
+       26.1544
+      ],
+      [
+       -58.592,
+       25.7334
+      ],
+      [
+       -59.453,
+       25.3074
+      ],
+      [
+       -60.308,
+       24.8764
+      ],
+      [
+       -61.1569,
+       24.4405
+      ],
+      [
+       -62.0,
+       24.0
+      ],
+      [
+       -62.9315,
+       23.7235
+      ],
+      [
+       -63.859,
+       23.4414
+      ],
+      [
+       -64.7826,
+       23.1538
+      ],
+      [
+       -65.7021,
+       22.8609
+      ],
+      [
+       -66.6177,
+       22.5628
+      ],
+      [
+       -67.5292,
+       22.2594
+      ],
+      [
+       -68.4368,
+       21.9511
+      ],
+      [
+       -69.3405,
+       21.6377
+      ],
+      [
+       -70.2402,
+       21.3195
+      ],
+      [
+       -71.1359,
+       20.9965
+      ],
+      [
+       -72.0278,
+       20.6689
+      ],
+      [
+       -72.9158,
+       20.3367
+      ],
+      [
+       -73.8,
+       20.0
+      ],
+      [
+       -74.4972,
+       20.4604
+      ],
+      [
+       -75.1985,
+       20.918
+      ],
+      [
+       -75.9041,
+       21.3727
+      ],
+      [
+       -76.6141,
+       21.8245
+      ],
+      [
+       -77.3286,
+       22.2732
+      ],
+      [
+       -78.0477,
+       22.7187
+      ],
+      [
+       -78.7715,
+       23.161
+      ],
+      [
+       -79.5,
+       23.6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "matagorda",
+   "title": "Landfall in Texas",
+   "time": "February 1685",
+   "narrative": "The fleet missed the Mississippi by hundreds of miles to the west. One ship sank in the inlets of Matagorda Bay, and La Belle made landfall in February 1685. The colonists founded a settlement near the Bay of Saint Louis on Garcitas Creek, in the vicinity of present-day Victoria, Texas. The place chosen was on the coast of Spanish-claimed territory. This is the claim that later gave the United States a putative foothold on Texas in 1803.",
+   "positions": {
+    "fleet": {
+     "at": [
+      -96.35,
+      28.35
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       -79.5,
+       23.6
+      ],
+      [
+       -82.5,
+       24.0
+      ],
+      [
+       -86.0,
+       25.0
+      ],
+      [
+       -91.0,
+       26.5
+      ],
+      [
+       -95.5,
+       27.8
+      ],
+      [
+       -96.35,
+       28.35
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1685,
+    "month": 2
+   },
+   "camera": {
+    "center": [
+     -93.0,
+     27.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "show": true
+    },
+    {
+     "name": "Texas",
+     "role": "where the colony landed",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-sea": {
+     "line": [
+      [
+       -1.152,
+       46.16
+      ],
+      [
+       -2.3961,
+       45.9717
+      ],
+      [
+       -3.6315,
+       45.7701
+      ],
+      [
+       -4.8577,
+       45.5552
+      ],
+      [
+       -6.0743,
+       45.3273
+      ],
+      [
+       -7.2808,
+       45.0866
+      ],
+      [
+       -8.477,
+       44.8333
+      ],
+      [
+       -9.6625,
+       44.5676
+      ],
+      [
+       -10.8369,
+       44.2897
+      ],
+      [
+       -12.0,
+       44.0
+      ],
+      [
+       -13.1494,
+       43.7356
+      ],
+      [
+       -14.2885,
+       43.4598
+      ],
+      [
+       -15.417,
+       43.1728
+      ],
+      [
+       -16.5348,
+       42.8748
+      ],
+      [
+       -17.6416,
+       42.566
+      ],
+      [
+       -18.7374,
+       42.2467
+      ],
+      [
+       -19.8219,
+       41.917
+      ],
+      [
+       -20.8952,
+       41.5773
+      ],
+      [
+       -21.957,
+       41.2277
+      ],
+      [
+       -23.0074,
+       40.8684
+      ],
+      [
+       -24.0463,
+       40.4997
+      ],
+      [
+       -25.0737,
+       40.1218
+      ],
+      [
+       -26.0896,
+       39.735
+      ],
+      [
+       -27.094,
+       39.3393
+      ],
+      [
+       -28.087,
+       38.9352
+      ],
+      [
+       -29.0687,
+       38.5227
+      ],
+      [
+       -30.039,
+       38.1021
+      ],
+      [
+       -30.9982,
+       37.6737
+      ],
+      [
+       -31.9462,
+       37.2375
+      ],
+      [
+       -32.8832,
+       36.7939
+      ],
+      [
+       -33.8094,
+       36.343
+      ],
+      [
+       -34.7248,
+       35.8851
+      ],
+      [
+       -35.6296,
+       35.4203
+      ],
+      [
+       -36.5239,
+       34.9488
+      ],
+      [
+       -37.408,
+       34.4709
+      ],
+      [
+       -38.2819,
+       33.9866
+      ],
+      [
+       -39.1458,
+       33.4963
+      ],
+      [
+       -40.0,
+       33.0
+      ],
+      [
+       -40.9936,
+       32.7024
+      ],
+      [
+       -41.9804,
+       32.397
+      ],
+      [
+       -42.9606,
+       32.084
+      ],
+      [
+       -43.9339,
+       31.7635
+      ],
+      [
+       -44.9005,
+       31.4356
+      ],
+      [
+       -45.8602,
+       31.1006
+      ],
+      [
+       -46.8132,
+       30.7584
+      ],
+      [
+       -47.7593,
+       30.4094
+      ],
+      [
+       -48.6986,
+       30.0536
+      ],
+      [
+       -49.6311,
+       29.6911
+      ],
+      [
+       -50.5569,
+       29.3222
+      ],
+      [
+       -51.4759,
+       28.9469
+      ],
+      [
+       -52.3882,
+       28.5655
+      ],
+      [
+       -53.2939,
+       28.178
+      ],
+      [
+       -54.193,
+       27.7845
+      ],
+      [
+       -55.0856,
+       27.3853
+      ],
+      [
+       -55.9717,
+       26.9805
+      ],
+      [
+       -56.8515,
+       26.5701
+      ],
+      [
+       -57.7249,
+       26.1544
+      ],
+      [
+       -58.592,
+       25.7334
+      ],
+      [
+       -59.453,
+       25.3074
+      ],
+      [
+       -60.308,
+       24.8764
+      ],
+      [
+       -61.1569,
+       24.4405
+      ],
+      [
+       -62.0,
+       24.0
+      ],
+      [
+       -62.9315,
+       23.7235
+      ],
+      [
+       -63.859,
+       23.4414
+      ],
+      [
+       -64.7826,
+       23.1538
+      ],
+      [
+       -65.7021,
+       22.8609
+      ],
+      [
+       -66.6177,
+       22.5628
+      ],
+      [
+       -67.5292,
+       22.2594
+      ],
+      [
+       -68.4368,
+       21.9511
+      ],
+      [
+       -69.3405,
+       21.6377
+      ],
+      [
+       -70.2402,
+       21.3195
+      ],
+      [
+       -71.1359,
+       20.9965
+      ],
+      [
+       -72.0278,
+       20.6689
+      ],
+      [
+       -72.9158,
+       20.3367
+      ],
+      [
+       -73.8,
+       20.0
+      ],
+      [
+       -74.4972,
+       20.4604
+      ],
+      [
+       -75.1985,
+       20.918
+      ],
+      [
+       -75.9041,
+       21.3727
+      ],
+      [
+       -76.6141,
+       21.8245
+      ],
+      [
+       -77.3286,
+       22.2732
+      ],
+      [
+       -78.0477,
+       22.7187
+      ],
+      [
+       -78.7715,
+       23.161
+      ],
+      [
+       -79.5,
+       23.6
+      ],
+      [
+       -80.2483,
+       23.7054
+      ],
+      [
+       -80.9977,
+       23.8073
+      ],
+      [
+       -81.7483,
+       23.9054
+      ],
+      [
+       -82.5,
+       24.0
+      ],
+      [
+       -83.3698,
+       24.2575
+      ],
+      [
+       -84.243,
+       24.5101
+      ],
+      [
+       -85.1198,
+       24.7576
+      ],
+      [
+       -86.0,
+       25.0
+      ],
+      [
+       -86.8245,
+       25.2617
+      ],
+      [
+       -87.6526,
+       25.5189
+      ],
+      [
+       -88.4842,
+       25.7714
+      ],
+      [
+       -89.3193,
+       26.0191
+      ],
+      [
+       -90.1579,
+       26.262
+      ],
+      [
+       -91.0,
+       26.5
+      ],
+      [
+       -91.8916,
+       26.7714
+      ],
+      [
+       -92.7874,
+       27.0372
+      ],
+      [
+       -93.6874,
+       27.2973
+      ],
+      [
+       -94.5916,
+       27.5516
+      ],
+      [
+       -95.5,
+       27.8
+      ],
+      [
+       -95.9239,
+       28.0757
+      ],
+      [
+       -96.35,
+       28.35
+      ]
+     ]
+    },
+    "fortstlouis": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "treks",
+   "title": "Searching for the river",
+   "time": "1685 onward",
+   "narrative": "From the settlement La Salle led parties eastward on foot three times, hoping to find the mouth of the Mississippi, which he called the Colbert. Meanwhile the flagship La Belle, the colony's last ship, ran aground and sank in the mud, stranding the settlers on the coast. The treks' routes are not recorded, so the line shown toward the Navasota area is only a general direction. Mutiny broke out among some of his men near the site of present Navasota.",
+   "positions": {
+    "fleet": {
+     "state": "hidden"
+    },
+    "colony": {
+     "at": [
+      -96.088,
+      30.389
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "colony",
+     "type": "explore",
+     "path": [
+      [
+       -96.85,
+       28.89
+      ],
+      [
+       -96.5,
+       29.6
+      ],
+      [
+       -96.088,
+       30.389
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1685,
+    "month": 6,
+    "end": {
+     "year": 1686,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -95.5,
+     29.6
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Texas",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-tx": {
+     "active": true,
+     "line": [
+      [
+       -96.85,
+       28.89
+      ],
+      [
+       -96.7339,
+       29.1268
+      ],
+      [
+       -96.6172,
+       29.3634
+      ],
+      [
+       -96.5,
+       29.6
+      ],
+      [
+       -96.3634,
+       29.8631
+      ],
+      [
+       -96.2261,
+       30.1261
+      ],
+      [
+       -96.088,
+       30.389
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "death",
+   "title": "Death on the trail",
+   "time": "19 March 1687",
+   "narrative": "On 19 March 1687 La Salle was shot dead by Pierre Duhaut in an ambush, while talking to Duhaut's decoy, Jean L'Archevêque. They were about six leagues from the westernmost village of the Hasinai, or Tejas, people. One source calls Duhaut a disenchanted follower. Duhaut was later killed by James Hiems to avenge La Salle, and over the following week others died amid confusion about who had killed whom. The exact spot is not known; the marker here is conjectural.",
+   "positions": {
+    "colony": {
+     "at": [
+      -95.7,
+      30.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "colony",
+     "type": "explore",
+     "path": [
+      [
+       -96.088,
+       30.389
+      ],
+      [
+       -95.9,
+       30.8
+      ],
+      [
+       -95.7,
+       30.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1687,
+    "month": 3,
+    "day": 19
+   },
+   "camera": {
+    "center": [
+     -95.8,
+     30.4
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Texas",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-tx": {
+     "line": [
+      [
+       -96.85,
+       28.89
+      ],
+      [
+       -96.7339,
+       29.1268
+      ],
+      [
+       -96.6172,
+       29.3634
+      ],
+      [
+       -96.5,
+       29.6
+      ],
+      [
+       -96.3634,
+       29.8631
+      ],
+      [
+       -96.2261,
+       30.1261
+      ],
+      [
+       -96.088,
+       30.389
+      ],
+      [
+       -95.9942,
+       30.5945
+      ],
+      [
+       -95.9,
+       30.8
+      ],
+      [
+       -95.7,
+       30.95
+      ]
+     ]
+    },
+    "death": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "end",
+   "title": "The colony ends",
+   "time": "1688–1689",
+   "narrative": "The colony lasted only until 1688, when Karankawa-speaking people killed the 20 adults who remained and took five children captive. Tonti, learning of the fate of the colonists, sent a search party in 1689, but it ran out of supplies in northern Texas and never reached the site. Only 15 of about 180 settlers at the fort are now known to have survived: five children taken captive and ten adults, later released by the Spanish. Six eventually made it to Canada and then to France.",
+   "positions": {
+    "colony": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1688,
+    "month": 1,
+    "end": {
+     "year": 1689,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -96.5,
+     29.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Texas",
+     "show": true
+    },
+    {
+     "name": "Henri de Tonti",
+     "wikidata": "Q2711731",
+     "role": "sent a search party"
+    }
+   ],
+   "features": {
+    "fortstlouis": {
+     "state": "destroyed"
+    }
+   }
+  }
+ ]
+}

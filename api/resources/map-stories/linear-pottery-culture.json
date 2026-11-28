@@ -1,0 +1,2680 @@
+{
+ "schema": 3,
+ "slug": "linear-pottery-culture",
+ "kind": "expansion",
+ "entity": {
+  "name": "Linear Pottery culture",
+  "wikidata": "Q806348"
+ },
+ "title": "The Linear Pottery farmers, from the Danube to the Rhine and Paris Basin",
+ "date_label": "c. 5600-4500 BC",
+ "year": -5600,
+ "period": {
+  "start": {
+   "year": -5600
+  },
+  "end": {
+   "year": -4500
+  }
+ },
+ "camera": {
+  "center": [
+   14.0,
+   49.5
+  ],
+  "zoom": 4.4
+ },
+ "intro": "Around 5500 BC farming families on the middle Danube began a spread that carried cereals, cattle and long timber houses across central Europe. The Linear Pottery culture, in German Linearbandkeramik, took its name from the incised line decoration of its pots. In about 360 years it covered roughly 1,500 kilometres along river valleys, from Hungary and Moravia to the Rhine and the edge of the Paris Basin, and eastwards towards the Dniester. This replay follows the western, eastern and northern branches in turn, with the pottery phases and a few named sites, and ends with the successor cultures. Dates come from radiocarbon models whose confidence limits are wide, so every route and boundary shown is a reconstruction.",
+ "outcome": "Farming became the norm across central Europe, and the culture broke into regional successors by about 4500 BC.",
+ "uncertainty": "All routes and areas are conjectural hulls drawn round named sites; the sources give no tracks or dates for the Elbe, upper Danube and Paris Basin advances, so those steps only bracket them by the Dutch arrival at 5200 BC and the SBK start at 5000 BC. Origin is disputed between a Starčevo-Kőrös source and a local Mesolithic one. The 95.4% interval for the LBK is 5600-4750 BC; Belgian survival to 4100 BC; the Herxheim victims' fate (captives or sacrifice) is unclear.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Farming spread (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Spread route (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Linear Pottery culture — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Linear_Pottery_culture",
+   "kind": "web"
+  },
+  {
+   "title": "Herxheim — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Herxheim_(archaeological_site)",
+   "kind": "web"
+  },
+  {
+   "title": "Talheim Death Pit — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Talheim_Death_Pit",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "lbk",
+   "name": "Linear Pottery farmers",
+   "color": "#b45309"
+  }
+ ],
+ "units": [
+  {
+   "id": "farmersw",
+   "side": "lbk",
+   "kind": "group",
+   "label": "Western Danube farmers"
+  },
+  {
+   "id": "farmerse",
+   "side": "lbk",
+   "kind": "group",
+   "label": "Alföld farmers"
+  },
+  {
+   "id": "farmersr",
+   "side": "lbk",
+   "kind": "group",
+   "label": "Rhine farmers"
+  },
+  {
+   "id": "farmersn",
+   "side": "lbk",
+   "kind": "group",
+   "label": "Music Note groups"
+  },
+  {
+   "id": "farmersv",
+   "side": "lbk",
+   "kind": "group",
+   "label": "Vistula farmers"
+  }
+ ],
+ "features": [
+  {
+   "id": "brunn",
+   "kind": "site",
+   "label": "Brunn am Gebirge",
+   "at": [
+    16.28,
+    48.1
+   ],
+   "active": false,
+   "entity": {
+    "name": "Brunn am Gebirge"
+   }
+  },
+  {
+   "id": "nitra",
+   "kind": "site",
+   "label": "Nitra",
+   "at": [
+    18.0875,
+    48.31472
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nitra",
+    "wikidata": "Q26397"
+   }
+  },
+  {
+   "id": "vrable",
+   "kind": "site",
+   "label": "Vráble",
+   "at": [
+    18.31667,
+    48.25
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vráble",
+    "wikidata": "Q264708"
+   }
+  },
+  {
+   "id": "bylany",
+   "kind": "site",
+   "label": "Bylany",
+   "at": [
+    15.24172,
+    49.93529
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bylany",
+    "wikidata": "Q28152342"
+   }
+  },
+  {
+   "id": "zwenkau",
+   "kind": "site",
+   "label": "Zwenkau",
+   "at": [
+    12.324,
+    51.218
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zwenkau"
+   }
+  },
+  {
+   "id": "flomborn",
+   "kind": "site",
+   "label": "Flomborn",
+   "at": [
+    8.151,
+    49.692
+   ],
+   "active": false,
+   "entity": {
+    "name": "Flomborn"
+   }
+  },
+  {
+   "id": "herxheim",
+   "kind": "site",
+   "label": "Herxheim",
+   "at": [
+    8.19065,
+    49.14533
+   ],
+   "active": false,
+   "entity": {
+    "name": "Herxheim",
+    "wikidata": "Q5745145"
+   }
+  },
+  {
+   "id": "talheim",
+   "kind": "site",
+   "label": "Talheim Death Pit",
+   "at": [
+    9.18604,
+    49.0826
+   ],
+   "entity": {
+    "name": "Talheim Death Pit",
+    "wikidata": "Q1907404"
+   },
+   "active": false
+  },
+  {
+   "id": "elsloo",
+   "kind": "site",
+   "label": "Elsloo",
+   "at": [
+    5.771,
+    50.95
+   ],
+   "active": false,
+   "entity": {
+    "name": "Elsloo"
+   }
+  },
+  {
+   "id": "langweiler",
+   "kind": "site",
+   "label": "Langweiler",
+   "at": [
+    6.25278,
+    50.88167
+   ],
+   "active": false,
+   "entity": {
+    "name": "Langweiler",
+    "wikidata": "Q316372"
+   }
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Western spread, Danube to Bohemia and Elbe",
+   "line": [
+    [
+     17.6,
+     47.0
+    ],
+    [
+     17.2752,
+     47.2764
+    ],
+    [
+     16.9469,
+     47.5519
+    ],
+    [
+     16.6152,
+     47.8264
+    ],
+    [
+     16.28,
+     48.1
+    ],
+    [
+     16.1621,
+     48.4002
+    ],
+    [
+     16.0429,
+     48.7002
+    ],
+    [
+     15.9222,
+     49.0002
+    ],
+    [
+     15.8,
+     49.3
+    ],
+    [
+     15.6155,
+     49.5121
+    ],
+    [
+     15.4294,
+     49.7238
+    ],
+    [
+     15.2417,
+     49.9353
+    ],
+    [
+     14.8362,
+     50.1286
+    ],
+    [
+     14.4275,
+     50.3205
+    ],
+    [
+     14.0154,
+     50.511
+    ],
+    [
+     13.6,
+     50.7
+    ],
+    [
+     13.1778,
+     50.8742
+    ],
+    [
+     12.7525,
+     51.0469
+    ],
+    [
+     12.324,
+     51.218
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route2",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Rhine, Meuse and Seine",
+   "line": [
+    [
+     14.5,
+     48.7
+    ],
+    [
+     14.0015,
+     48.7532
+    ],
+    [
+     13.502,
+     48.8043
+    ],
+    [
+     13.0015,
+     48.8532
+    ],
+    [
+     12.5,
+     48.9
+    ],
+    [
+     12.0008,
+     48.9243
+    ],
+    [
+     11.5012,
+     48.9465
+    ],
+    [
+     11.0012,
+     48.9665
+    ],
+    [
+     10.5008,
+     48.9843
+    ],
+    [
+     10.0,
+     49.0
+    ],
+    [
+     9.5426,
+     49.1758
+    ],
+    [
+     9.082,
+     49.3497
+    ],
+    [
+     8.6181,
+     49.5218
+    ],
+    [
+     8.151,
+     49.692
+    ],
+    [
+     7.8367,
+     49.8955
+    ],
+    [
+     7.5197,
+     50.0982
+    ],
+    [
+     7.2,
+     50.3
+    ],
+    [
+     6.8869,
+     50.4947
+    ],
+    [
+     6.5711,
+     50.6886
+    ],
+    [
+     6.2528,
+     50.8817
+    ],
+    [
+     5.771,
+     50.95
+    ],
+    [
+     5.4484,
+     50.7138
+    ],
+    [
+     5.1291,
+     50.4767
+    ],
+    [
+     4.813,
+     50.2388
+    ],
+    [
+     4.5,
+     50.0
+    ],
+    [
+     4.0631,
+     49.8016
+    ],
+    [
+     3.6298,
+     49.6016
+    ],
+    [
+     3.2,
+     49.4
+    ],
+    [
+     2.8991,
+     49.2504
+    ],
+    [
+     2.6,
+     49.1
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route3",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Music Note spread to the Dniester",
+   "line": [
+    [
+     16.28,
+     48.1
+    ],
+    [
+     16.7345,
+     48.2055
+    ],
+    [
+     17.1909,
+     48.3091
+    ],
+    [
+     17.6491,
+     48.411
+    ],
+    [
+     18.1091,
+     48.511
+    ],
+    [
+     18.571,
+     48.6092
+    ],
+    [
+     19.0346,
+     48.7055
+    ],
+    [
+     19.5,
+     48.8
+    ],
+    [
+     19.9991,
+     48.8221
+    ],
+    [
+     20.4986,
+     48.842
+    ],
+    [
+     20.9985,
+     48.8597
+    ],
+    [
+     21.4987,
+     48.8753
+    ],
+    [
+     21.9992,
+     48.8887
+    ],
+    [
+     22.5,
+     48.9
+    ],
+    [
+     23.0033,
+     48.8698
+    ],
+    [
+     23.506,
+     48.8374
+    ],
+    [
+     24.0081,
+     48.8028
+    ],
+    [
+     24.5094,
+     48.766
+    ],
+    [
+     25.0099,
+     48.7271
+    ],
+    [
+     25.5097,
+     48.6859
+    ],
+    [
+     26.0086,
+     48.6427
+    ],
+    [
+     26.5067,
+     48.5973
+    ],
+    [
+     27.0038,
+     48.5497
+    ],
+    [
+     27.5,
+     48.5
+    ],
+    [
+     27.2953,
+     48.2007
+    ],
+    [
+     27.0931,
+     47.901
+    ],
+    [
+     26.8931,
+     47.601
+    ],
+    [
+     26.6954,
+     47.3007
+    ],
+    [
+     26.5,
+     47.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route4",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Bohemia to the Vistula",
+   "line": [
+    [
+     15.2417,
+     49.9353
+    ],
+    [
+     15.551,
+     50.2027
+    ],
+    [
+     15.8638,
+     50.4693
+    ],
+    [
+     16.1801,
+     50.7351
+    ],
+    [
+     16.5,
+     51.0
+    ],
+    [
+     16.7459,
+     51.2508
+    ],
+    [
+     16.9945,
+     51.5011
+    ],
+    [
+     17.2459,
+     51.7508
+    ],
+    [
+     17.5,
+     52.0
+    ],
+    [
+     17.7703,
+     52.2509
+    ],
+    [
+     18.0437,
+     52.5013
+    ],
+    [
+     18.3203,
+     52.751
+    ],
+    [
+     18.6,
+     53.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "core",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Middle Danube core",
+   "area": [
+    [
+     18.4937,
+     46.8459
+    ],
+    [
+     18.2044,
+     46.5258
+    ],
+    [
+     17.8842,
+     46.4014
+    ],
+    [
+     17.3382,
+     46.3966
+    ],
+    [
+     17.0135,
+     46.5154
+    ],
+    [
+     15.458,
+     47.7947
+    ],
+    [
+     15.3386,
+     48.1365
+    ],
+    [
+     15.5124,
+     48.4679
+    ],
+    [
+     15.9294,
+     48.6849
+    ],
+    [
+     17.9305,
+     48.9356
+    ],
+    [
+     18.6498,
+     48.8225
+    ],
+    [
+     18.9814,
+     48.5254
+    ],
+    [
+     19.0323,
+     48.2797
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "lbk"
+  },
+  {
+   "id": "east",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Alföld branch",
+   "area": [
+    [
+     20.891,
+     48.5571
+    ],
+    [
+     21.4524,
+     48.7387
+    ],
+    [
+     21.9136,
+     48.6646
+    ],
+    [
+     22.232,
+     48.4328
+    ],
+    [
+     22.262,
+     48.0204
+    ],
+    [
+     20.6855,
+     46.774
+    ],
+    [
+     20.2589,
+     46.6619
+    ],
+    [
+     19.9543,
+     46.6872
+    ],
+    [
+     19.4944,
+     46.9546
+    ],
+    [
+     19.4432,
+     47.3661
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "lbk"
+  },
+  {
+   "id": "west",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Rhine and Neckar groups",
+   "area": [
+    [
+     9.015,
+     49.1677
+    ],
+    [
+     8.8933,
+     48.8648
+    ],
+    [
+     8.5383,
+     48.6565
+    ],
+    [
+     8.0691,
+     48.6117
+    ],
+    [
+     7.6398,
+     48.745
+    ],
+    [
+     7.3671,
+     49.1171
+    ],
+    [
+     7.3248,
+     49.7691
+    ],
+    [
+     7.5293,
+     50.0534
+    ],
+    [
+     8.111,
+     50.231
+    ],
+    [
+     8.7168,
+     50.0898
+    ],
+    [
+     8.9626,
+     49.8194
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "lbk"
+  },
+  {
+   "id": "eastfar",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Dniester and Moldavian groups",
+   "area": [
+    [
+     27.3407,
+     46.7431
+    ],
+    [
+     26.8305,
+     46.4127
+    ],
+    [
+     26.3021,
+     46.3853
+    ],
+    [
+     25.8384,
+     46.5629
+    ],
+    [
+     25.577,
+     47.0103
+    ],
+    [
+     26.7235,
+     48.8654
+    ],
+    [
+     27.1637,
+     49.0892
+    ],
+    [
+     27.5339,
+     49.1291
+    ],
+    [
+     28.2009,
+     48.9271
+    ],
+    [
+     28.449,
+     48.474
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "lbk"
+  },
+  {
+   "id": "north",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Oder, Elbe and Vistula groups",
+   "area": [
+    [
+     18.054,
+     53.4292
+    ],
+    [
+     18.5472,
+     53.5386
+    ],
+    [
+     19.2016,
+     53.4016
+    ],
+    [
+     19.4957,
+     53.0281
+    ],
+    [
+     19.2643,
+     52.6395
+    ],
+    [
+     15.9065,
+     51.0242
+    ],
+    [
+     15.4184,
+     50.9629
+    ],
+    [
+     14.957,
+     51.0807
+    ],
+    [
+     14.6387,
+     51.4424
+    ],
+    [
+     14.8233,
+     51.8391
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "lbk"
+  }
+ ],
+ "steps": [
+  {
+   "id": "roots",
+   "title": "Farmers on the middle Danube",
+   "time": "about 5600-5500 BC",
+   "narrative": "The Linear Pottery culture begins in the densest early-farming zone of the middle Danube, in western Hungary and nearby Moravia and Austria. One long-standing view derives it from the Starčevo-Kőrös farmers to the south, whose contact with local foragers produced pottery decorated by incising instead of painting. A rival view makes it a home-grown development out of the local Mesolithic. At Brunn am Gebirge, south of Vienna, plain Starčevo-type pottery lies beneath the first incised wares, and the stone tools gradually change.",
+   "positions": {
+    "farmersw": {
+     "at": [
+      17.6,
+      47.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmersw",
+     "type": "migrate",
+     "path": [
+      [
+       17.6,
+       47.0
+      ],
+      [
+       17.6,
+       47.0
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": -5600,
+    "end": {
+     "year": -5500
+    }
+   },
+   "camera": {
+    "center": [
+     17.0,
+     47.8
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Linear Pottery culture",
+     "wikidata": "Q806348",
+     "role": "the farming culture",
+     "show": false
+    },
+    {
+     "name": "Starčevo–Kőrös–Criş culture",
+     "wikidata": "Q7602903",
+     "role": "southern farming neighbour"
+    }
+   ],
+   "features": {
+    "core": {
+     "active": true,
+     "area": [
+      [
+       18.4937,
+       46.8459
+      ],
+      [
+       18.2044,
+       46.5258
+      ],
+      [
+       17.8842,
+       46.4014
+      ],
+      [
+       17.3382,
+       46.3966
+      ],
+      [
+       17.0135,
+       46.5154
+      ],
+      [
+       15.458,
+       47.7947
+      ],
+      [
+       15.3386,
+       48.1365
+      ],
+      [
+       15.5124,
+       48.4679
+      ],
+      [
+       15.9294,
+       48.6849
+      ],
+      [
+       17.9305,
+       48.9356
+      ],
+      [
+       18.6498,
+       48.8225
+      ],
+      [
+       18.9814,
+       48.5254
+      ],
+      [
+       19.0323,
+       48.2797
+      ]
+     ]
+    },
+    "brunn": {
+     "active": true
+    },
+    "nitra": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "moravia",
+   "title": "Up into Moravia and Slovakia",
+   "time": "about 5500 BC",
+   "narrative": "By the conventional start date of 5500 BC the early, Western phase holds Transdanubia and spreads north along the river valleys into Slovakia, Moravia and Bohemia. Houses are long timber buildings, and the settlers prefer fertile loess valleys. Sites such as Nitra and Vráble in Slovakia and Bylany in Bohemia stand for this first wave. Nothing suggests a rush: the article estimates an average advance of only about four kilometres a year over 360 years.",
+   "positions": {
+    "farmersw": {
+     "at": [
+      15.24172,
+      49.93529
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmersw",
+     "type": "migrate",
+     "path": [
+      [
+       17.6,
+       47.0
+      ],
+      [
+       16.28,
+       48.1
+      ],
+      [
+       15.8,
+       49.3
+      ],
+      [
+       15.24172,
+       49.93529
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -5500,
+    "end": {
+     "year": -5400
+    }
+   },
+   "entities": [
+    {
+     "name": "Linear Pottery culture",
+     "wikidata": "Q806348",
+     "role": "the farming culture",
+     "show": false
+    }
+   ],
+   "camera": {
+    "center": [
+     16.5,
+     48.8
+    ],
+    "zoom": 5.4
+   },
+   "features": {
+    "core": {
+     "area": [
+      [
+       18.5809,
+       46.7395
+      ],
+      [
+       18.045,
+       46.3486
+      ],
+      [
+       17.2681,
+       46.3176
+      ],
+      [
+       16.7816,
+       46.549
+      ],
+      [
+       15.456,
+       47.6394
+      ],
+      [
+       14.1413,
+       49.8146
+      ],
+      [
+       14.1523,
+       50.1013
+      ],
+      [
+       14.4891,
+       50.4697
+      ],
+      [
+       15.0985,
+       50.6489
+      ],
+      [
+       15.7603,
+       50.5737
+      ],
+      [
+       19.1846,
+       48.6817
+      ],
+      [
+       19.3792,
+       48.1242
+      ]
+     ]
+    },
+    "route": {
+     "active": true,
+     "line": [
+      [
+       17.6,
+       47.0
+      ],
+      [
+       17.2752,
+       47.2764
+      ],
+      [
+       16.9469,
+       47.5519
+      ],
+      [
+       16.6152,
+       47.8264
+      ],
+      [
+       16.28,
+       48.1
+      ],
+      [
+       16.1621,
+       48.4002
+      ],
+      [
+       16.0429,
+       48.7002
+      ],
+      [
+       15.9222,
+       49.0002
+      ],
+      [
+       15.8,
+       49.3
+      ],
+      [
+       15.6155,
+       49.5121
+      ],
+      [
+       15.4294,
+       49.7238
+      ],
+      [
+       15.2417,
+       49.9353
+      ]
+     ]
+    },
+    "vrable": {
+     "active": true
+    },
+    "bylany": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "alfold",
+   "title": "A parallel eastern branch",
+   "time": "about 5330-4940 BC",
+   "narrative": "East of the Danube, the Eastern Linear Pottery culture takes shape on the Hungarian Alföld and in Transylvania. Around 5330 BC the Alföld group appears north of the Körös farmers, whose territory ended near the upper Tisza, and lasts until about 4940. It keeps cattle and pigs, with fewer sheep than the Balkan tradition, and paints white bands with incised edges on its pots. Whether it grew out of the Körös is disputed; the article stresses that no major population movement crossed that border.",
+   "positions": {
+    "farmerse": {
+     "at": [
+      20.2,
+      47.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmerse",
+     "type": "migrate",
+     "path": [
+      [
+       18.0875,
+       48.31472
+      ],
+      [
+       19.0,
+       48.0
+      ],
+      [
+       20.2,
+       47.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -5330,
+    "end": {
+     "year": -4940
+    }
+   },
+   "entities": [
+    {
+     "name": "Linear Pottery culture",
+     "wikidata": "Q806348",
+     "role": "the farming culture",
+     "show": false
+    },
+    {
+     "name": "Bükk culture",
+     "wikidata": "Q855546",
+     "role": "mountain group of the eastern complex"
+    }
+   ],
+   "camera": {
+    "center": [
+     19.5,
+     47.6
+    ],
+    "zoom": 5.4
+   },
+   "features": {
+    "east": {
+     "active": true,
+     "area": [
+      [
+       21.7672,
+       46.4875
+      ],
+      [
+       21.4167,
+       46.1434
+      ],
+      [
+       20.8179,
+       46.0753
+      ],
+      [
+       20.4207,
+       46.2372
+      ],
+      [
+       19.6197,
+       46.8331
+      ],
+      [
+       19.4346,
+       47.0585
+      ],
+      [
+       18.9926,
+       48.1634
+      ],
+      [
+       19.0349,
+       48.3789
+      ],
+      [
+       19.3259,
+       48.6384
+      ],
+      [
+       19.791,
+       48.7396
+      ],
+      [
+       21.509,
+       48.7396
+      ],
+      [
+       21.9621,
+       48.644
+      ],
+      [
+       22.183,
+       48.4917
+      ],
+      [
+       22.2897,
+       48.0839
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "elbe",
+   "title": "Down the Elbe",
+   "time": "before 5200 BC",
+   "narrative": "Settlers follow the Elbe and its tributaries north-west from Bohemia. Zwenkau on the middle Elbe is one of the sites named for this stretch, and the Rössen culture later holds the same area. LBK groups keep inland, on loess, and avoid the northern coastal strips, where Mesolithic fishers living on salmon runs hold on. The evidence points to neighbours who coexisted rather than excluded one another.",
+   "positions": {
+    "farmersw": {
+     "at": [
+      12.324,
+      51.218
+     ]
+    },
+    "farmerse": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmersw",
+     "type": "migrate",
+     "path": [
+      [
+       15.24172,
+       49.93529
+      ],
+      [
+       13.6,
+       50.7
+      ],
+      [
+       12.324,
+       51.218
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -5330,
+    "end": {
+     "year": -5200
+    }
+   },
+   "entities": [
+    {
+     "name": "Linear Pottery culture",
+     "wikidata": "Q806348",
+     "role": "the farming culture",
+     "show": false
+    }
+   ],
+   "camera": {
+    "center": [
+     13.5,
+     50.5
+    ],
+    "zoom": 5.3
+   },
+   "features": {
+    "route": {
+     "line": [
+      [
+       17.6,
+       47.0
+      ],
+      [
+       17.2752,
+       47.2764
+      ],
+      [
+       16.9469,
+       47.5519
+      ],
+      [
+       16.6152,
+       47.8264
+      ],
+      [
+       16.28,
+       48.1
+      ],
+      [
+       16.1621,
+       48.4002
+      ],
+      [
+       16.0429,
+       48.7002
+      ],
+      [
+       15.9222,
+       49.0002
+      ],
+      [
+       15.8,
+       49.3
+      ],
+      [
+       15.6155,
+       49.5121
+      ],
+      [
+       15.4294,
+       49.7238
+      ],
+      [
+       15.2417,
+       49.9353
+      ],
+      [
+       14.8362,
+       50.1286
+      ],
+      [
+       14.4275,
+       50.3205
+      ],
+      [
+       14.0154,
+       50.511
+      ],
+      [
+       13.6,
+       50.7
+      ],
+      [
+       13.1778,
+       50.8742
+      ],
+      [
+       12.7525,
+       51.0469
+      ],
+      [
+       12.324,
+       51.218
+      ]
+     ]
+    },
+    "core": {
+     "area": [
+      [
+       18.6208,
+       46.8232
+      ],
+      [
+       18.1141,
+       46.3729
+      ],
+      [
+       17.5017,
+       46.2838
+      ],
+      [
+       17.0989,
+       46.3681
+      ],
+      [
+       13.6734,
+       48.2339
+      ],
+      [
+       11.2435,
+       50.9797
+      ],
+      [
+       11.2053,
+       51.3862
+      ],
+      [
+       11.529,
+       51.74
+      ],
+      [
+       12.3373,
+       51.9372
+      ],
+      [
+       12.9668,
+       51.8156
+      ],
+      [
+       15.9677,
+       50.4846
+      ],
+      [
+       18.9526,
+       48.7499
+      ],
+      [
+       19.1658,
+       48.2611
+      ]
+     ]
+    },
+    "zwenkau": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "danube",
+   "title": "To the upper Danube and the Rhine",
+   "time": "before 5200 BC",
+   "narrative": "A second thread runs west along the upper Danube to the Rhine basin. Flomborn on the Rhine gives its name to an early western pottery style, and Herxheim in the Palatinate is dated to 5300-4950 BC. The site held the scattered, processed remains of more than a thousand people from different regions. Whether they were captives or sacrificial victims is unclear, and the evidence suggests they were cut up, roasted and eaten. Talheim, near Heilbronn, holds 34 bodies in a pit from around 5000 BC and is read as organised violence.",
+   "positions": {
+    "farmersr": {
+     "at": [
+      8.151,
+      49.692
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmersr",
+     "type": "migrate",
+     "path": [
+      [
+       16.28,
+       48.1
+      ],
+      [
+       14.5,
+       48.7
+      ],
+      [
+       12.5,
+       48.9
+      ],
+      [
+       10.0,
+       49.0
+      ],
+      [
+       8.151,
+       49.692
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -5300,
+    "end": {
+     "year": -5200
+    }
+   },
+   "entities": [
+    {
+     "name": "Linear Pottery culture",
+     "wikidata": "Q806348",
+     "role": "the farming culture",
+     "show": false
+    }
+   ],
+   "camera": {
+    "center": [
+     10.5,
+     49.5
+    ],
+    "zoom": 5.5
+   },
+   "features": {
+    "route2": {
+     "active": true,
+     "line": [
+      [
+       14.5,
+       48.7
+      ],
+      [
+       14.0015,
+       48.7532
+      ],
+      [
+       13.502,
+       48.8043
+      ],
+      [
+       13.0015,
+       48.8532
+      ],
+      [
+       12.5,
+       48.9
+      ],
+      [
+       12.0008,
+       48.9243
+      ],
+      [
+       11.5012,
+       48.9465
+      ],
+      [
+       11.0012,
+       48.9665
+      ],
+      [
+       10.5008,
+       48.9843
+      ],
+      [
+       10.0,
+       49.0
+      ],
+      [
+       9.5426,
+       49.1758
+      ],
+      [
+       9.082,
+       49.3497
+      ],
+      [
+       8.6181,
+       49.5218
+      ],
+      [
+       8.151,
+       49.692
+      ]
+     ]
+    },
+    "west": {
+     "active": true,
+     "area": [
+      [
+       10.2412,
+       47.9849
+      ],
+      [
+       9.6073,
+       48.028
+      ],
+      [
+       7.5487,
+       48.8083
+      ],
+      [
+       7.3671,
+       49.1171
+      ],
+      [
+       7.325,
+       49.7702
+      ],
+      [
+       7.6575,
+       50.1281
+      ],
+      [
+       7.9588,
+       50.2172
+      ],
+      [
+       8.452,
+       50.1956
+      ],
+      [
+       11.8294,
+       49.2945
+      ],
+      [
+       12.2026,
+       49.0796
+      ],
+      [
+       12.317,
+       48.7633
+      ],
+      [
+       12.0185,
+       48.3834
+      ]
+     ]
+    },
+    "flomborn": {
+     "active": true
+    },
+    "herxheim": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "netherlands",
+   "title": "The Lower Rhine and the Meuse",
+   "time": "about 5200 BC",
+   "narrative": "The early phase reaches the Netherlands and the lower Rhine by about 5200 BC. Elsloo, Langweiler and Aldenhoven are among the best-known settlement sites in the region, and the Belgian groups at Darion, Remicourt and Waremme belong to the same push. The population here was already food-producing to some extent, so incoming farmers met neighbours who partly shared their way of life. The Rhine and Meuse valleys now form the north-western edge of the culture.",
+   "positions": {
+    "farmersr": {
+     "at": [
+      5.771,
+      50.95
+     ],
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmersr",
+     "type": "migrate",
+     "path": [
+      [
+       8.151,
+       49.692
+      ],
+      [
+       7.2,
+       50.3
+      ],
+      [
+       6.25278,
+       50.88167
+      ],
+      [
+       5.771,
+       50.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -5200,
+    "end": {
+     "year": -5150
+    }
+   },
+   "entities": [
+    {
+     "name": "Linear Pottery culture",
+     "wikidata": "Q806348",
+     "role": "the farming culture",
+     "show": false
+    }
+   ],
+   "camera": {
+    "center": [
+     7.5,
+     50.4
+    ],
+    "zoom": 5.8
+   },
+   "features": {
+    "route2": {
+     "line": [
+      [
+       14.5,
+       48.7
+      ],
+      [
+       14.0015,
+       48.7532
+      ],
+      [
+       13.502,
+       48.8043
+      ],
+      [
+       13.0015,
+       48.8532
+      ],
+      [
+       12.5,
+       48.9
+      ],
+      [
+       12.0008,
+       48.9243
+      ],
+      [
+       11.5012,
+       48.9465
+      ],
+      [
+       11.0012,
+       48.9665
+      ],
+      [
+       10.5008,
+       48.9843
+      ],
+      [
+       10.0,
+       49.0
+      ],
+      [
+       9.5426,
+       49.1758
+      ],
+      [
+       9.082,
+       49.3497
+      ],
+      [
+       8.6181,
+       49.5218
+      ],
+      [
+       8.151,
+       49.692
+      ],
+      [
+       7.8367,
+       49.8955
+      ],
+      [
+       7.5197,
+       50.0982
+      ],
+      [
+       7.2,
+       50.3
+      ],
+      [
+       6.8869,
+       50.4947
+      ],
+      [
+       6.5711,
+       50.6886
+      ],
+      [
+       6.2528,
+       50.8817
+      ],
+      [
+       5.771,
+       50.95
+      ]
+     ]
+    },
+    "west": {
+     "area": [
+      [
+       10.6064,
+       48.8616
+      ],
+      [
+       10.7714,
+       48.6753
+      ],
+      [
+       10.783,
+       48.3546
+      ],
+      [
+       10.5199,
+       48.0859
+      ],
+      [
+       10.0769,
+       47.9629
+      ],
+      [
+       9.6075,
+       48.028
+      ],
+      [
+       7.6762,
+       48.7247
+      ],
+      [
+       5.038,
+       50.6733
+      ],
+      [
+       4.9151,
+       50.9723
+      ],
+      [
+       5.073,
+       51.2648
+      ],
+      [
+       5.3143,
+       51.4074
+      ],
+      [
+       5.792,
+       51.4894
+      ],
+      [
+       6.7184,
+       51.3352
+      ]
+     ]
+    },
+    "elsloo": {
+     "active": true
+    },
+    "langweiler": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "notes",
+   "title": "Music Note pottery turns east",
+   "time": "about 5200 BC",
+   "narrative": "As the western edge reaches the Dutch lowlands, a new fashion appears in Austria: Music Note pottery, whose incised lines end in punctures that look like musical notes. This Middle phase moves eastward into Romania and Ukraine. A variant on the Dniester and Southern Bug, the later Bug-Dniester group, shows how far the style travels east of the Carpathians. The Linear Pottery culture reaches its greatest extent in this phase.",
+   "positions": {
+    "farmersn": {
+     "at": [
+      26.5,
+      47.0
+     ],
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmersn",
+     "type": "migrate",
+     "path": [
+      [
+       16.28,
+       48.1
+      ],
+      [
+       19.5,
+       48.8
+      ],
+      [
+       22.5,
+       48.9
+      ],
+      [
+       27.5,
+       48.5
+      ],
+      [
+       26.5,
+       47.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -5200,
+    "end": {
+     "year": -5000
+    }
+   },
+   "entities": [
+    {
+     "name": "Linear Pottery culture",
+     "wikidata": "Q806348",
+     "role": "the farming culture",
+     "show": false
+    }
+   ],
+   "camera": {
+    "center": [
+     22.0,
+     48.4
+    ],
+    "zoom": 5.0
+   },
+   "features": {
+    "route3": {
+     "active": true,
+     "line": [
+      [
+       16.28,
+       48.1
+      ],
+      [
+       16.7345,
+       48.2055
+      ],
+      [
+       17.1909,
+       48.3091
+      ],
+      [
+       17.6491,
+       48.411
+      ],
+      [
+       18.1091,
+       48.511
+      ],
+      [
+       18.571,
+       48.6092
+      ],
+      [
+       19.0346,
+       48.7055
+      ],
+      [
+       19.5,
+       48.8
+      ],
+      [
+       19.9991,
+       48.8221
+      ],
+      [
+       20.4986,
+       48.842
+      ],
+      [
+       20.9985,
+       48.8597
+      ],
+      [
+       21.4987,
+       48.8753
+      ],
+      [
+       21.9992,
+       48.8887
+      ],
+      [
+       22.5,
+       48.9
+      ],
+      [
+       23.0033,
+       48.8698
+      ],
+      [
+       23.506,
+       48.8374
+      ],
+      [
+       24.0081,
+       48.8028
+      ],
+      [
+       24.5094,
+       48.766
+      ],
+      [
+       25.0099,
+       48.7271
+      ],
+      [
+       25.5097,
+       48.6859
+      ],
+      [
+       26.0086,
+       48.6427
+      ],
+      [
+       26.5067,
+       48.5973
+      ],
+      [
+       27.0038,
+       48.5497
+      ],
+      [
+       27.5,
+       48.5
+      ],
+      [
+       27.2953,
+       48.2007
+      ],
+      [
+       27.0931,
+       47.901
+      ],
+      [
+       26.8931,
+       47.601
+      ],
+      [
+       26.6954,
+       47.3007
+      ],
+      [
+       26.5,
+       47.0
+      ]
+     ]
+    },
+    "eastfar": {
+     "active": true,
+     "area": [
+      [
+       26.8152,
+       46.0217
+      ],
+      [
+       26.4695,
+       45.7614
+      ],
+      [
+       25.9788,
+       45.6706
+      ],
+      [
+       25.4946,
+       45.7773
+      ],
+      [
+       25.2508,
+       45.9442
+      ],
+      [
+       23.5742,
+       48.4575
+      ],
+      [
+       23.6139,
+       48.8334
+      ],
+      [
+       23.975,
+       49.1263
+      ],
+      [
+       24.5296,
+       49.2292
+      ],
+      [
+       27.5672,
+       49.1279
+      ],
+      [
+       27.9228,
+       49.0645
+      ],
+      [
+       28.3217,
+       48.8189
+      ],
+      [
+       28.4409,
+       48.5908
+      ],
+      [
+       28.3599,
+       48.2356
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "paris",
+   "title": "The Paris Basin edge",
+   "time": "by about 5000 BC",
+   "narrative": "Farmers press on to the line of the Seine and Oise, the south-western limit of the culture in the Paris Basin. The article places the maximum extent here, from that line east to the Dnieper and south to the upper Danube. Behind the frontier, settlement fills up: a detailed study of the Wetterau in Hesse finds an early 14 settlements and 318 people growing to 47 settlements and 732 people. Cattle grazing appears to have been the limiting factor, which drove people to look for new land.",
+   "positions": {
+    "farmersr": {
+     "at": [
+      2.6,
+      49.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmersr",
+     "type": "migrate",
+     "path": [
+      [
+       5.771,
+       50.95
+      ],
+      [
+       4.5,
+       50.0
+      ],
+      [
+       3.2,
+       49.4
+      ],
+      [
+       2.6,
+       49.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -5100,
+    "end": {
+     "year": -5000
+    }
+   },
+   "entities": [
+    {
+     "name": "Linear Pottery culture",
+     "wikidata": "Q806348",
+     "role": "the farming culture",
+     "show": false
+    }
+   ],
+   "camera": {
+    "center": [
+     4.5,
+     49.8
+    ],
+    "zoom": 5.6
+   },
+   "features": {
+    "route2": {
+     "line": [
+      [
+       14.5,
+       48.7
+      ],
+      [
+       14.0015,
+       48.7532
+      ],
+      [
+       13.502,
+       48.8043
+      ],
+      [
+       13.0015,
+       48.8532
+      ],
+      [
+       12.5,
+       48.9
+      ],
+      [
+       12.0008,
+       48.9243
+      ],
+      [
+       11.5012,
+       48.9465
+      ],
+      [
+       11.0012,
+       48.9665
+      ],
+      [
+       10.5008,
+       48.9843
+      ],
+      [
+       10.0,
+       49.0
+      ],
+      [
+       9.5426,
+       49.1758
+      ],
+      [
+       9.082,
+       49.3497
+      ],
+      [
+       8.6181,
+       49.5218
+      ],
+      [
+       8.151,
+       49.692
+      ],
+      [
+       7.8367,
+       49.8955
+      ],
+      [
+       7.5197,
+       50.0982
+      ],
+      [
+       7.2,
+       50.3
+      ],
+      [
+       6.8869,
+       50.4947
+      ],
+      [
+       6.5711,
+       50.6886
+      ],
+      [
+       6.2528,
+       50.8817
+      ],
+      [
+       5.771,
+       50.95
+      ],
+      [
+       5.4484,
+       50.7138
+      ],
+      [
+       5.1291,
+       50.4767
+      ],
+      [
+       4.813,
+       50.2388
+      ],
+      [
+       4.5,
+       50.0
+      ],
+      [
+       4.0631,
+       49.8016
+      ],
+      [
+       3.6298,
+       49.6016
+      ],
+      [
+       3.2,
+       49.4
+      ],
+      [
+       2.8991,
+       49.2504
+      ],
+      [
+       2.6,
+       49.1
+      ]
+     ]
+    },
+    "west": {
+     "area": [
+      [
+       9.7706,
+       49.4642
+      ],
+      [
+       9.997,
+       49.1803
+      ],
+      [
+       9.9368,
+       48.8629
+      ],
+      [
+       9.6158,
+       48.6231
+      ],
+      [
+       9.1473,
+       48.5437
+      ],
+      [
+       2.6321,
+       48.561
+      ],
+      [
+       2.0407,
+       48.7051
+      ],
+      [
+       1.7983,
+       48.9778
+      ],
+      [
+       1.9019,
+       49.3887
+      ],
+      [
+       2.8971,
+       50.377
+      ],
+      [
+       5.6209,
+       51.4813
+      ],
+      [
+       6.7185,
+       51.3351
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "vistula",
+   "title": "Along the Vistula and Oder",
+   "time": "about 5000 BC",
+   "narrative": "The late phase, Stroke-ornamented ware, evolves in central Europe and goes eastward, down the Vistula and Elbe. Its lines of punctures replace the incised lines of earlier pots. LBK settlement is also thicker at the mouths of the Oder and Vistula, though the coasts remain thinly occupied. In 2019 two large rondel complexes were found east of the Vistula near Toruń in Poland, a reminder that new finds keep reshaping the northern picture.",
+   "positions": {
+    "farmersv": {
+     "at": [
+      18.6,
+      53.0
+     ],
+     "state": "hidden"
+    },
+    "farmersw": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "farmersv",
+     "type": "migrate",
+     "path": [
+      [
+       15.24172,
+       49.93529
+      ],
+      [
+       16.5,
+       51.0
+      ],
+      [
+       17.5,
+       52.0
+      ],
+      [
+       18.6,
+       53.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -5000,
+    "end": {
+     "year": -4900
+    }
+   },
+   "entities": [
+    {
+     "name": "Linear Pottery culture",
+     "wikidata": "Q806348",
+     "role": "the farming culture",
+     "show": false
+    },
+    {
+     "name": "Stichbandkeramik",
+     "wikidata": "Q1932196",
+     "role": "late pottery phase"
+    }
+   ],
+   "camera": {
+    "center": [
+     16.0,
+     51.8
+    ],
+    "zoom": 5.2
+   },
+   "features": {
+    "route4": {
+     "active": true,
+     "line": [
+      [
+       15.2417,
+       49.9353
+      ],
+      [
+       15.551,
+       50.2027
+      ],
+      [
+       15.8638,
+       50.4693
+      ],
+      [
+       16.1801,
+       50.7351
+      ],
+      [
+       16.5,
+       51.0
+      ],
+      [
+       16.7459,
+       51.2508
+      ],
+      [
+       16.9945,
+       51.5011
+      ],
+      [
+       17.2459,
+       51.7508
+      ],
+      [
+       17.5,
+       52.0
+      ],
+      [
+       17.7703,
+       52.2509
+      ],
+      [
+       18.0437,
+       52.5013
+      ],
+      [
+       18.3203,
+       52.751
+      ],
+      [
+       18.6,
+       53.0
+      ]
+     ]
+    },
+    "north": {
+     "active": true,
+     "area": [
+      [
+       15.8219,
+       49.5473
+      ],
+      [
+       15.2521,
+       49.3957
+      ],
+      [
+       14.6768,
+       49.538
+      ],
+      [
+       12.3181,
+       51.4654
+      ],
+      [
+       12.1288,
+       51.7727
+      ],
+      [
+       12.1825,
+       51.9915
+      ],
+      [
+       12.3754,
+       52.1784
+      ],
+      [
+       12.6759,
+       52.3014
+      ],
+      [
+       18.3329,
+       53.5153
+      ],
+      [
+       19.0192,
+       53.4777
+      ],
+      [
+       19.4568,
+       53.162
+      ],
+      [
+       19.4601,
+       52.8511
+      ],
+      [
+       17.7695,
+       50.7645
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "break",
+   "title": "A crowded frontier",
+   "time": "about 5000-4900 BC",
+   "narrative": "By around 5000 BC violence is visible in the record. Talheim's pit of 34 bodies and the mass deposit at Herxheim, which dates between 5300 and 4950 BC, mark an end to the apparent calm. A demographic reading suggests the population rise was reversed at the end of the culture: higher mortality, perhaps from new infections spread by closer contact, cut growth. In the Wetterau study the population dropped back to its starting level even though arable land remained.",
+   "date": {
+    "year": -5000,
+    "end": {
+     "year": -4900
+    }
+   },
+   "entities": [
+    {
+     "name": "Linear Pottery culture",
+     "wikidata": "Q806348",
+     "role": "the farming culture",
+     "show": false
+    }
+   ],
+   "camera": {
+    "center": [
+     9.5,
+     49.3
+    ],
+    "zoom": 6.0
+   },
+   "features": {
+    "talheim": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "herxheim": {
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "successors",
+   "title": "Successor cultures",
+   "time": "about 4900-4500 BC",
+   "narrative": "The Linear Pottery culture does not so much end as turn into regional successors, without a one-to-one match between its variants and the cultures that follow. Stroke-ornamented ware runs until about 4500 BC, and the Hinkelstein, Großgartach and Rössen groups appear in the west and centre. In the east the Lengyel, Tisza and Boian cultures follow, while in Belgium a late survival reaches as late as 4100 BC.",
+   "date": {
+    "year": -4900,
+    "end": {
+     "year": -4500
+    }
+   },
+   "entities": [
+    {
+     "name": "Linear Pottery culture",
+     "wikidata": "Q806348",
+     "role": "the farming culture",
+     "show": false
+    },
+    {
+     "name": "Rössen culture",
+     "wikidata": "Q1886212",
+     "role": "successor"
+    },
+    {
+     "name": "Hinkelstein culture",
+     "wikidata": "Q1619406",
+     "role": "successor"
+    }
+   ],
+   "camera": {
+    "center": [
+     13.0,
+     49.5
+    ],
+    "zoom": 4.3
+   },
+   "features": {
+    "zwenkau": {
+     "state": "founded"
+    }
+   }
+  }
+ ]
+}

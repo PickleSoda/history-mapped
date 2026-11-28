@@ -1,0 +1,2514 @@
+{
+ "schema": 3,
+ "slug": "cilician-pirates",
+ "kind": "campaign",
+ "entity": {
+  "name": "Cilician pirates",
+  "wikidata": "Q1741306"
+ },
+ "title": "Cilician pirates and Pompey's sweep, c. 100-67 BC",
+ "date_label": "c. 100-67 BC",
+ "year": -100,
+ "period": {
+  "start": {
+   "year": -100
+  },
+  "end": {
+   "year": -67
+  }
+ },
+ "camera": {
+  "center": [
+   25.0,
+   37.0
+  ],
+  "zoom": 3.4
+ },
+ "intro": "From the late second century BC the Mediterranean had no fleet strong enough to keep order. Carthage was destroyed, the Seleucids and Ptolemies were failing, and Rome relied on hired ships. Pirate fleets grew out of Cilicia, on the rugged south coast of Asia Minor, and out of independent Crete. They fed the Roman slave markets, plundered coasts and temples, ransomed notables and, by 68 BC, burned ships in Rome's own port of Ostia. Rome's earlier expeditions, under Antonius and Servilius, pushed them back without ending the threat. Then Pompey, with a command that covered the whole sea, cleared the west and cornered the east in a campaign the sources reckon at eighty-nine days.",
+ "outcome": "Pompey broke the Cilician pirates' power in a single campaign and resettled many of them on the southern coast of Asia Minor.",
+ "uncertainty": "Every sea route, the Cilician and Cretan strongholds, the pirate-reach region, Servilius's coast, the district map and the resettlement area are reconstructions drawn from the article's prose, not traced by the sources. The place of Caesar's capture and of Clodius's capture is not given; Pompey's start from Ostia and his eastern start from Brundisium are conjectural. Sources conflict on dating: the article gives Pompey's campaign as 66 BC but the command and sweep are usually placed in 67 BC; here they are shown at 67 BC. Plutarch's 1,000 ships and 400 towns, and Strabo's 1,300 destroyed ships, are ancient figures. The Sertorius episode is left out because the sources give no date.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Pirate coast and reach (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Roman action and Pompey's routes",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cilician pirates - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cilician_pirates",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "pirates",
+   "name": "Pirates",
+   "color": "#b91c1c"
+  },
+  {
+   "id": "rome",
+   "name": "Rome",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Roman Republic",
+    "wikidata": "Q17167"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "piratescil",
+   "side": "pirates",
+   "kind": "fleet",
+   "label": "Cilician pirate fleet"
+  },
+  {
+   "id": "piratescrete",
+   "side": "pirates",
+   "kind": "fleet",
+   "label": "Cretan pirate fleet"
+  },
+  {
+   "id": "servilius",
+   "side": "rome",
+   "kind": "fleet",
+   "label": "Servilius's fleet"
+  },
+  {
+   "id": "caesar",
+   "side": "rome",
+   "kind": "ship",
+   "label": "Caesar's ship"
+  },
+  {
+   "id": "pompey",
+   "side": "rome",
+   "kind": "fleet",
+   "label": "Pompey's fleet (west)"
+  },
+  {
+   "id": "pompeyeast",
+   "side": "rome",
+   "kind": "fleet",
+   "label": "Pompey's fleet (east)"
+  }
+ ],
+ "features": [
+  {
+   "id": "alanya",
+   "kind": "port",
+   "label": "Coracesium",
+   "at": [
+    31.9997,
+    36.5436
+   ],
+   "active": false,
+   "entity": {
+    "name": "Alanya",
+    "wikidata": "Q171810"
+   }
+  },
+  {
+   "id": "delos",
+   "kind": "port",
+   "label": "Delos",
+   "at": [
+    25.2711,
+    37.3911
+   ],
+   "active": false,
+   "entity": {
+    "name": "Delos",
+    "wikidata": "Q173148"
+   }
+  },
+  {
+   "id": "alex",
+   "kind": "port",
+   "label": "Alexandria",
+   "at": [
+    29.8925,
+    31.1975
+   ],
+   "active": false,
+   "entity": {
+    "name": "Alexandria",
+    "wikidata": "Q87"
+   }
+  },
+  {
+   "id": "rhodes",
+   "kind": "port",
+   "label": "Rhodes",
+   "at": [
+    28.227,
+    36.444
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rhodes"
+   }
+  },
+  {
+   "id": "ostia",
+   "kind": "port",
+   "label": "Ostia",
+   "at": [
+    12.2857,
+    41.7536
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ostia"
+   }
+  },
+  {
+   "id": "syracuse",
+   "kind": "port",
+   "label": "Sicily (Syracuse)",
+   "at": [
+    15.28,
+    37.07
+   ],
+   "active": false,
+   "entity": {
+    "name": "Syracuse"
+   }
+  },
+  {
+   "id": "soli",
+   "kind": "city",
+   "label": "Soli (Pompeiopolis)",
+   "at": [
+    34.514,
+    36.731
+   ],
+   "active": false,
+   "entity": {
+    "name": "Soli"
+   }
+  },
+  {
+   "id": "adana",
+   "kind": "city",
+   "label": "Adana",
+   "at": [
+    35.325,
+    36.986
+   ],
+   "active": false,
+   "entity": {
+    "name": "Adana"
+   }
+  },
+  {
+   "id": "creteh",
+   "kind": "site",
+   "label": "Crete, pirate haven",
+   "at": [
+    24.893,
+    35.31
+   ],
+   "entity": {
+    "name": "Crete",
+    "wikidata": "Q34374"
+   },
+   "active": false
+  },
+  {
+   "id": "slavelane",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Slave-trade lane to Delos (reconstructed)",
+   "line": [
+    [
+     31.9997,
+     36.5436
+    ],
+    [
+     30.9969,
+     36.4374
+    ],
+    [
+     29.9969,
+     36.3229
+    ],
+    [
+     29.0,
+     36.2
+    ],
+    [
+     28.0032,
+     36.4542
+    ],
+    [
+     27.0,
+     36.7
+    ],
+    [
+     26.1395,
+     37.0487
+    ],
+    [
+     25.2711,
+     37.3911
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sweepwest",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Pompey's western sweep (reconstructed)",
+   "line": [
+    [
+     12.2857,
+     41.7536
+    ],
+    [
+     12.5447,
+     41.2771
+    ],
+    [
+     12.8,
+     40.8
+    ],
+    [
+     13.3756,
+     40.2694
+    ],
+    [
+     13.9421,
+     39.7361
+    ],
+    [
+     14.5,
+     39.2
+    ],
+    [
+     15.0794,
+     38.6514
+    ],
+    [
+     15.65,
+     38.1
+    ],
+    [
+     15.45,
+     37.4
+    ],
+    [
+     15.28,
+     37.07
+    ],
+    [
+     15.3,
+     36.4
+    ],
+    [
+     14.6463,
+     35.9518
+    ],
+    [
+     14.0,
+     35.5
+    ],
+    [
+     13.3864,
+     35.9798
+    ],
+    [
+     12.7653,
+     36.4565
+    ],
+    [
+     12.1366,
+     36.9299
+    ],
+    [
+     11.5,
+     37.4
+    ],
+    [
+     10.6712,
+     37.6059
+    ],
+    [
+     9.8378,
+     37.8059
+    ],
+    [
+     9.0,
+     38.0
+    ],
+    [
+     8.0001,
+     38.0127
+    ],
+    [
+     7.0,
+     38.0169
+    ],
+    [
+     5.9999,
+     38.0127
+    ],
+    [
+     5.0,
+     38.0
+    ],
+    [
+     3.9927,
+     37.877
+    ],
+    [
+     2.9888,
+     37.7454
+    ],
+    [
+     1.9886,
+     37.6053
+    ],
+    [
+     0.9923,
+     37.4568
+    ],
+    [
+     0.0,
+     37.3
+    ],
+    [
+     -0.8413,
+     36.9392
+    ],
+    [
+     -1.6746,
+     36.5725
+    ],
+    [
+     -2.5,
+     36.2
+    ],
+    [
+     -3.5013,
+     36.1042
+    ],
+    [
+     -4.5,
+     36.0
+    ],
+    [
+     -5.1003,
+     35.9615
+    ],
+    [
+     -5.7,
+     35.92
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sweepeast",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Pompey's eastern advance (reconstructed)",
+   "line": [
+    [
+     17.946,
+     40.638
+    ],
+    [
+     18.3766,
+     40.0698
+    ],
+    [
+     18.8,
+     39.5
+    ],
+    [
+     19.2766,
+     38.7352
+    ],
+    [
+     19.7431,
+     37.9685
+    ],
+    [
+     20.2,
+     37.2
+    ],
+    [
+     20.8551,
+     36.6018
+    ],
+    [
+     21.5,
+     36.0
+    ],
+    [
+     22.2547,
+     35.5023
+    ],
+    [
+     23.0,
+     35.0
+    ],
+    [
+     24.0024,
+     34.8041
+    ],
+    [
+     25.0,
+     34.6
+    ],
+    [
+     25.9982,
+     34.7541
+    ],
+    [
+     27.0,
+     34.9
+    ],
+    [
+     27.7975,
+     35.1526
+    ],
+    [
+     28.6,
+     35.4
+    ],
+    [
+     29.5476,
+     35.6037
+    ],
+    [
+     30.5,
+     35.8
+    ],
+    [
+     31.2477,
+     36.0423
+    ],
+    [
+     32.0,
+     36.28
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ciliciacoast",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Rugged Cilicia, pirate coast",
+   "area": [
+    [
+     32.0209,
+     36.3826
+    ],
+    [
+     31.8744,
+     36.4169
+    ],
+    [
+     31.7997,
+     36.5241
+    ],
+    [
+     31.8402,
+     36.6426
+    ],
+    [
+     31.9728,
+     36.704
+    ],
+    [
+     34.6085,
+     36.959
+    ],
+    [
+     34.7606,
+     36.9216
+    ],
+    [
+     34.8252,
+     36.8401
+    ],
+    [
+     34.8204,
+     36.7437
+    ],
+    [
+     34.7784,
+     36.6882
+    ],
+    [
+     34.5661,
+     36.5746
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "pirates"
+  },
+  {
+   "id": "reach",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Pirate reach (reconstructed)",
+   "area": [
+    [
+     33.3347,
+     34.7675
+    ],
+    [
+     33.1273,
+     34.6558
+    ],
+    [
+     32.9617,
+     34.6418
+    ],
+    [
+     24.7279,
+     34.9768
+    ],
+    [
+     24.534,
+     35.1018
+    ],
+    [
+     24.4528,
+     35.2926
+    ],
+    [
+     24.8451,
+     37.5137
+    ],
+    [
+     25.0105,
+     37.6854
+    ],
+    [
+     25.271,
+     37.7506
+    ],
+    [
+     35.3375,
+     37.3
+    ],
+    [
+     35.5543,
+     37.0809
+    ],
+    [
+     35.5088,
+     36.8044
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "pirates"
+  },
+  {
+   "id": "lycia",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Coast taken by Servilius",
+   "area": [
+    [
+     29.4752,
+     36.1117
+    ],
+    [
+     29.3294,
+     36.1105
+    ],
+    [
+     29.2084,
+     36.1764
+    ],
+    [
+     29.1551,
+     36.2861
+    ],
+    [
+     29.2179,
+     36.4329
+    ],
+    [
+     30.3993,
+     36.8807
+    ],
+    [
+     31.4163,
+     36.9974
+    ],
+    [
+     31.5523,
+     36.9559
+    ],
+    [
+     31.6354,
+     36.8604
+    ],
+    [
+     31.6369,
+     36.7441
+    ],
+    [
+     31.5161,
+     36.6254
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rome"
+  },
+  {
+   "id": "districts",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Thirteen districts of the sea",
+   "area": [
+    [
+     30.8291,
+     31.3008
+    ],
+    [
+     30.7305,
+     30.8243
+    ],
+    [
+     30.4911,
+     30.5727
+    ],
+    [
+     30.1557,
+     30.4227
+    ],
+    [
+     29.5924,
+     30.4354
+    ],
+    [
+     -5.7751,
+     34.9748
+    ],
+    [
+     -6.4687,
+     35.1752
+    ],
+    [
+     -6.7979,
+     35.7051
+    ],
+    [
+     -6.681,
+     36.1457
+    ],
+    [
+     -6.2792,
+     36.4661
+    ],
+    [
+     12.3856,
+     42.5585
+    ],
+    [
+     29.6257,
+     37.1331
+    ],
+    [
+     29.9987,
+     36.6063
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rome"
+  },
+  {
+   "id": "resettled",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Resettlement coast",
+   "area": [
+    [
+     34.5885,
+     36.5806
+    ],
+    [
+     34.4367,
+     36.5815
+    ],
+    [
+     34.3473,
+     36.6397
+    ],
+    [
+     34.3167,
+     36.6967
+    ],
+    [
+     34.3426,
+     36.8168
+    ],
+    [
+     34.5117,
+     36.9293
+    ],
+    [
+     35.2989,
+     37.1465
+    ],
+    [
+     35.4135,
+     37.1317
+    ],
+    [
+     35.499,
+     37.0691
+    ],
+    [
+     35.522,
+     36.9483
+    ],
+    [
+     35.4331,
+     36.8491
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rome"
+  }
+ ],
+ "steps": [
+  {
+   "id": "havens",
+   "title": "Cilicia and Crete as havens",
+   "time": "c. 100 BC",
+   "narrative": "By 100 BC no sea power was left in the Mediterranean to police it. Carthage was gone, the Seleucids were weak and Rome, a land power, kept only the nearer Tyrrhenian and Adriatic. Pirates organised themselves into fleets from the rugged coast of Cilicia, where good harbours were easy to defend, and from independent Crete. Marcus Antonius had led Rome's first expedition against Cilicia in 102 BC and won a triumph, but the pirates only withdrew to Crete and soon came back. Rome looked away again for more than two decades.",
+   "positions": {
+    "piratescil": {
+     "at": [
+      31.9997,
+      36.5436
+     ]
+    },
+    "piratescrete": {
+     "at": [
+      24.893,
+      35.31
+     ]
+    }
+   },
+   "date": {
+    "year": -100
+   },
+   "camera": {
+    "center": [
+     28.0,
+     36.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Cilicia",
+     "wikidata": "Q620864",
+     "role": "pirate coast",
+     "show": true
+    },
+    {
+     "name": "Crete",
+     "wikidata": "Q34374",
+     "role": "second haven"
+    },
+    {
+     "name": "Seleucid Empire",
+     "wikidata": "Q93180",
+     "role": "too weak to act",
+     "show": true
+    },
+    {
+     "name": "Marcus Antonius",
+     "wikidata": "Q176122",
+     "role": "led the 102 BC expedition"
+    }
+   ],
+   "features": {
+    "ciliciacoast": {
+     "active": true,
+     "area": [
+      [
+       32.0209,
+       36.3826
+      ],
+      [
+       31.8744,
+       36.4169
+      ],
+      [
+       31.7997,
+       36.5241
+      ],
+      [
+       31.8402,
+       36.6426
+      ],
+      [
+       31.9728,
+       36.704
+      ],
+      [
+       34.6085,
+       36.959
+      ],
+      [
+       34.7606,
+       36.9216
+      ],
+      [
+       34.8252,
+       36.8401
+      ],
+      [
+       34.8204,
+       36.7437
+      ],
+      [
+       34.7784,
+       36.6882
+      ],
+      [
+       34.5661,
+       36.5746
+      ]
+     ]
+    },
+    "creteh": {
+     "active": true
+    },
+    "alanya": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "delos",
+   "title": "Slaves for Rome",
+   "time": "from c. 100 BC",
+   "narrative": "Slaving paid for the pirates' fleets. Roman estates, above all in Sicily, ran on bought labour, and when Rome was not at war the pirates were its steadiest supplier. Delos became the centre of the trade, with Rhodes and Alexandria as other markets; at its height the sources say ten thousand people could pass through Delos in a single day. Business interests in Rome profited and lobbied for inaction, one reason the Senate let the problem grow.",
+   "positions": {
+    "piratescil": {
+     "at": [
+      25.2711,
+      37.3911
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "piratescil",
+     "type": "sail",
+     "path": [
+      [
+       31.9997,
+       36.5436
+      ],
+      [
+       29.0,
+       36.2
+      ],
+      [
+       27.0,
+       36.7
+      ],
+      [
+       25.2711,
+       37.3911
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -100,
+    "end": {
+     "year": -67
+    }
+   },
+   "camera": {
+    "center": [
+     27.0,
+     35.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Delos",
+     "wikidata": "Q173148",
+     "role": "main slave market"
+    },
+    {
+     "name": "Alexandria",
+     "wikidata": "Q87",
+     "role": "slave market"
+    },
+    {
+     "name": "Ptolemaic Kingdom",
+     "wikidata": "Q2320005",
+     "role": "market and victim",
+     "show": true
+    }
+   ],
+   "features": {
+    "delos": {
+     "active": true
+    },
+    "alex": {
+     "active": true
+    },
+    "rhodes": {
+     "active": true
+    },
+    "slavelane": {
+     "active": true,
+     "line": [
+      [
+       31.9997,
+       36.5436
+      ],
+      [
+       31.5696,
+       36.4991
+      ],
+      [
+       31.14,
+       36.4531
+      ],
+      [
+       30.7109,
+       36.4055
+      ],
+      [
+       30.2823,
+       36.3564
+      ],
+      [
+       29.8543,
+       36.3058
+      ],
+      [
+       29.4269,
+       36.2537
+      ],
+      [
+       29.0,
+       36.2
+      ],
+      [
+       28.6021,
+       36.3027
+      ],
+      [
+       28.2031,
+       36.404
+      ],
+      [
+       27.8031,
+       36.504
+      ],
+      [
+       27.4021,
+       36.6027
+      ],
+      [
+       27.0,
+       36.7
+      ],
+      [
+       26.6567,
+       36.8402
+      ],
+      [
+       26.3122,
+       36.9794
+      ],
+      [
+       25.9664,
+       37.1177
+      ],
+      [
+       25.6194,
+       37.2549
+      ],
+      [
+       25.2711,
+       37.3911
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "mithridates",
+   "title": "War feeds the pirates",
+   "time": "89-85 BC",
+   "narrative": "The First Mithridatic War stripped Asia of its livelihoods, and Appian said that ruined people took to the sea, first in small boats and then in larger ships. When the war ended the piracy did not. Squadrons besieged towns, kidnapped the wealthy for ransom and used the Crags of Cilicia at Coracesium as their chief anchorage, drawing men from Pamphylia, Pontus, Cyprus and Syria. Plutarch added that Mithridates later encouraged them, and that Roman civil wars left the sea unguarded.",
+   "date": {
+    "year": -89,
+    "end": {
+     "year": -85
+    }
+   },
+   "camera": {
+    "center": [
+     31.0,
+     37.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Mithridates VI of Pontus",
+     "wikidata": "Q185126",
+     "role": "king whose wars fed piracy"
+    },
+    {
+     "name": "First Mithridatic War",
+     "wikidata": "Q1647768",
+     "role": "started the escalation"
+    },
+    {
+     "name": "Kingdom of Pontus",
+     "wikidata": "Q7380487",
+     "role": "source of recruits",
+     "show": true
+    }
+   ],
+   "features": {
+    "reach": {
+     "active": true,
+     "area": [
+      [
+       33.3347,
+       34.7675
+      ],
+      [
+       33.1273,
+       34.6558
+      ],
+      [
+       32.9617,
+       34.6418
+      ],
+      [
+       24.7279,
+       34.9768
+      ],
+      [
+       24.534,
+       35.1018
+      ],
+      [
+       24.4528,
+       35.2926
+      ],
+      [
+       24.8451,
+       37.5137
+      ],
+      [
+       25.0105,
+       37.6854
+      ],
+      [
+       25.271,
+       37.7506
+      ],
+      [
+       35.3375,
+       37.3
+      ],
+      [
+       35.5543,
+       37.0809
+      ],
+      [
+       35.5088,
+       36.8044
+      ]
+     ]
+    },
+    "ciliciacoast": {
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "servilius",
+   "title": "Servilius against the coast",
+   "time": "78-74 BC",
+   "narrative": "Publius Servilius Vatia was given Cilicia and a command against the pirates in 79 BC and spent the next years on it. He won several naval victories off Cilicia and took the coasts of nearby Lycia and Pamphylia. He earned the name Isauricus by defeating the Isauri in the Taurus and joining Isauria to the province. Appian judged that he and Murena before him achieved nothing lasting: much of the flat Cilicia belonged to Armenia and rugged Cilicia stayed in pirate hands.",
+   "positions": {
+    "servilius": {
+     "at": [
+      30.6,
+      36.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "servilius",
+     "type": "sail",
+     "path": [
+      [
+       28.9,
+       36.1
+      ],
+      [
+       29.8,
+       36.2
+      ],
+      [
+       30.6,
+       36.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -78,
+    "end": {
+     "year": -74
+    }
+   },
+   "camera": {
+    "center": [
+     31.0,
+     36.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Publius Servilius Vatia Isauricus",
+     "wikidata": "Q392647",
+     "role": "Roman commander"
+    },
+    {
+     "name": "Rome",
+     "wikidata": "Q17167",
+     "role": "sent him",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Armenia",
+     "wikidata": "Q208404",
+     "role": "held flat Cilicia",
+     "show": true
+    },
+    {
+     "name": "Lycia",
+     "wikidata": "Q18927",
+     "role": "coast he occupied"
+    }
+   ],
+   "features": {
+    "lycia": {
+     "active": true,
+     "area": [
+      [
+       29.4752,
+       36.1117
+      ],
+      [
+       29.3294,
+       36.1105
+      ],
+      [
+       29.2084,
+       36.1764
+      ],
+      [
+       29.1551,
+       36.2861
+      ],
+      [
+       29.2179,
+       36.4329
+      ],
+      [
+       30.3993,
+       36.8807
+      ],
+      [
+       31.4163,
+       36.9974
+      ],
+      [
+       31.5523,
+       36.9559
+      ],
+      [
+       31.6354,
+       36.8604
+      ],
+      [
+       31.6369,
+       36.7441
+      ],
+      [
+       31.5161,
+       36.6254
+      ]
+     ]
+    },
+    "ciliciacoast": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "caesar",
+   "title": "Caesar taken for ransom",
+   "time": "75 BC",
+   "narrative": "On his way to study oratory at Rhodes, the young Julius Caesar was seized by pirates in 75 BC. They asked twenty talents; he told them he was worth fifty, and his retinue raised the sum in nearby cities. Once freed he gathered ships and men, caught the pirates and had them crucified, as he had promised in jest during his captivity, merciful only in cutting their throats first. The story shows how freely the pirates took Roman prisoners and how Rome's elite answered them privately.",
+   "positions": {
+    "servilius": {
+     "state": "hidden"
+    },
+    "caesar": {
+     "at": [
+      27.6,
+      36.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "caesar",
+     "type": "sail",
+     "path": [
+      [
+       27.28,
+       37.53
+      ],
+      [
+       27.1,
+       37.1
+      ],
+      [
+       27.6,
+       36.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      26.5,
+      36.9
+     ],
+     "text": "Ransom 50 talents (not 20)",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -75
+   },
+   "camera": {
+    "center": [
+     27.5,
+     37.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Julius Caesar",
+     "wikidata": "Q1048",
+     "role": "captive, later avenger"
+    }
+   ],
+   "features": {
+    "rhodes": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "spartacus",
+   "title": "The deal with Spartacus",
+   "time": "71 BC",
+   "narrative": "During the Third Servile War the rebel leader Spartacus is said to have bargained with the pirates to ferry his men to Sicily, the island of the great slave estates. In 71 BC the pirates abandoned him and the plan collapsed. The anecdote shows pirates acting as an independent naval power that could be bought, and it hints at how far their dealings reached from Cilicia into Italian waters. The place of the bargain is not given, so the arrow is only a general sketch.",
+   "positions": {
+    "caesar": {
+     "state": "hidden"
+    },
+    "piratescrete": {
+     "at": [
+      15.0,
+      36.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "piratescrete",
+     "type": "sail",
+     "path": [
+      [
+       24.893,
+       35.31
+      ],
+      [
+       22.0,
+       35.0
+      ],
+      [
+       18.0,
+       36.0
+      ],
+      [
+       15.0,
+       36.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -71
+   },
+   "camera": {
+    "center": [
+     16.0,
+     37.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Rome",
+     "wikidata": "Q17167",
+     "role": "faced the revolt",
+     "show": true
+    }
+   ],
+   "features": {
+    "syracuse": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ostia",
+   "title": "Ostia burned",
+   "time": "68 BC",
+   "narrative": "In 68 BC the pirates sailed into the harbour of Ostia, barely fifteen miles from Rome, and burned the consular war fleet at its moorings. The port went up in flames and grain shortage tightened its grip on the city, and hungry citizens crowded the Forum demanding action. Ostia had been plundered before, but this raid on Rome's own harbour made the sea war a political emergency and opened the way for an extraordinary command.",
+   "positions": {
+    "piratescil": {
+     "state": "hidden"
+    },
+    "piratescrete": {
+     "at": [
+      12.2857,
+      41.7536
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "piratescrete",
+     "type": "sail",
+     "path": [
+      [
+       15.0,
+       36.5
+      ],
+      [
+       15.0,
+       38.0
+      ],
+      [
+       13.5,
+       40.6
+      ],
+      [
+       12.2857,
+       41.7536
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -68
+   },
+   "camera": {
+    "center": [
+     14.0,
+     40.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Rome",
+     "wikidata": "Q17167",
+     "role": "harbour burned",
+     "show": true
+    }
+   ],
+   "features": {
+    "ostia": {
+     "active": true,
+     "state": "burning"
+    },
+    "reach": {
+     "area": [
+      [
+       30.4932,
+       31.0348
+      ],
+      [
+       30.1773,
+       30.7171
+      ],
+      [
+       29.6911,
+       30.6889
+      ],
+      [
+       -5.7846,
+       35.241
+      ],
+      [
+       -6.2482,
+       35.3744
+      ],
+      [
+       -6.4668,
+       35.7272
+      ],
+      [
+       -6.3875,
+       36.0201
+      ],
+      [
+       -6.1195,
+       36.2327
+      ],
+      [
+       12.0619,
+       42.2664
+      ],
+      [
+       12.4438,
+       42.2789
+      ],
+      [
+       32.2818,
+       37.0311
+      ],
+      [
+       32.507,
+       36.8964
+      ],
+      [
+       32.669,
+       36.5896
+      ],
+      [
+       32.6336,
+       36.3675
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "clodius",
+   "title": "A Roman governor's kin captured",
+   "time": "67 BC",
+   "narrative": "Quintus Marcius Rex, governor of Cilicia, sent his brother-in-law Publius Clodius Pulcher with a fleet to patrol the coast. The pirates seized the patrol commander instead. They asked ransom from the Ptolemy of Cyprus, who offered only two talents, so little that the amused pirates let Clodius go anyway. The episode shows the pirates at their boldest, taking a Roman officer from a hunting fleet, only months before the law that finally dealt with them.",
+   "positions": {
+    "piratescrete": {
+     "state": "hidden"
+    },
+    "piratescil": {
+     "at": [
+      32.4,
+      36.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "piratescil",
+     "type": "sail",
+     "path": [
+      [
+       31.0,
+       36.1
+      ],
+      [
+       32.4,
+       36.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -67
+   },
+   "camera": {
+    "center": [
+     32.5,
+     36.3
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Cyprus",
+     "wikidata": "Q229",
+     "role": "ransom sought from its ruler"
+    }
+   ],
+   "features": {
+    "alanya": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "gabinia",
+   "title": "Pompey's command",
+   "time": "67 BC",
+   "narrative": "Under the lex Gabinia, Pompey was given extraordinary powers to end the piracy. He planned a two-stage campaign: first clear the western Mediterranean, then crush the pirates trapped in the east. To keep any pirate from slipping away he divided the whole sea into thirteen districts and gave each its own fleet and commander, an unusually thorough and costly dragnet. Pompey kept the strongest fleet for himself and began from the Italian coast.",
+   "positions": {
+    "pompey": {
+     "at": [
+      12.2857,
+      41.7536
+     ]
+    }
+   },
+   "date": {
+    "year": -67
+   },
+   "camera": {
+    "center": [
+     14.0,
+     38.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Pompey",
+     "wikidata": "Q125414",
+     "role": "commander with extraordinary powers"
+    },
+    {
+     "name": "Rome",
+     "wikidata": "Q17167",
+     "role": "granted the command",
+     "show": true
+    }
+   ],
+   "features": {
+    "districts": {
+     "active": true,
+     "area": [
+      [
+       30.8291,
+       31.3008
+      ],
+      [
+       30.7305,
+       30.8243
+      ],
+      [
+       30.4911,
+       30.5727
+      ],
+      [
+       30.1557,
+       30.4227
+      ],
+      [
+       29.5924,
+       30.4354
+      ],
+      [
+       -5.7751,
+       34.9748
+      ],
+      [
+       -6.4687,
+       35.1752
+      ],
+      [
+       -6.7979,
+       35.7051
+      ],
+      [
+       -6.681,
+       36.1457
+      ],
+      [
+       -6.2792,
+       36.4661
+      ],
+      [
+       12.3856,
+       42.5585
+      ],
+      [
+       29.6257,
+       37.1331
+      ],
+      [
+       29.9987,
+       36.6063
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "west",
+   "title": "The western sweep",
+   "time": "67 BC",
+   "narrative": "Pompey swept through the western Mediterranean with his own fleet, driving pirates out or into the paths of his other commanders. Because every district was watched at the same time there was nowhere to run or hide, and the pirates who did escape fled east. The sources record that this first stage took forty days. Pompey's own track is reconstructed here from Ostia through the Strait of Messina and the south of Sicily to the Strait of Gibraltar, only a plausible line for a sweep of the whole west.",
+   "positions": {
+    "pompey": {
+     "at": [
+      -5.7,
+      35.92
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pompey",
+     "type": "sail",
+     "path": [
+      [
+       12.2857,
+       41.7536
+      ],
+      [
+       12.8,
+       40.8
+      ],
+      [
+       14.5,
+       39.2
+      ],
+      [
+       15.65,
+       38.1
+      ],
+      [
+       15.45,
+       37.4
+      ],
+      [
+       15.28,
+       37.07
+      ],
+      [
+       15.3,
+       36.4
+      ],
+      [
+       14.0,
+       35.5
+      ],
+      [
+       11.5,
+       37.4
+      ],
+      [
+       9.0,
+       38.0
+      ],
+      [
+       5.0,
+       38.0
+      ],
+      [
+       0.0,
+       37.3
+      ],
+      [
+       -2.5,
+       36.2
+      ],
+      [
+       -4.5,
+       36.0
+      ],
+      [
+       -5.7,
+       35.92
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -67
+   },
+   "camera": {
+    "center": [
+     5.0,
+     38.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Pompey",
+     "wikidata": "Q125414",
+     "role": "led the sweep"
+    }
+   ],
+   "features": {
+    "sweepwest": {
+     "active": true,
+     "line": [
+      [
+       12.2857,
+       41.7536
+      ],
+      [
+       12.4588,
+       41.436
+      ],
+      [
+       12.6302,
+       41.1181
+      ],
+      [
+       12.8,
+       40.8
+      ],
+      [
+       13.0889,
+       40.5351
+      ],
+      [
+       13.3756,
+       40.2694
+      ],
+      [
+       13.66,
+       40.0031
+      ],
+      [
+       13.9421,
+       39.7361
+      ],
+      [
+       14.2221,
+       39.4684
+      ],
+      [
+       14.5,
+       39.2
+      ],
+      [
+       14.7908,
+       38.9261
+      ],
+      [
+       15.0794,
+       38.6514
+      ],
+      [
+       15.3658,
+       38.376
+      ],
+      [
+       15.65,
+       38.1
+      ],
+      [
+       15.5495,
+       37.75
+      ],
+      [
+       15.45,
+       37.4
+      ],
+      [
+       15.28,
+       37.07
+      ],
+      [
+       15.29,
+       36.735
+      ],
+      [
+       15.3,
+       36.4
+      ],
+      [
+       14.9722,
+       36.1763
+      ],
+      [
+       14.6463,
+       35.9518
+      ],
+      [
+       14.3222,
+       35.7263
+      ],
+      [
+       14.0,
+       35.5
+      ],
+      [
+       13.6941,
+       35.7403
+      ],
+      [
+       13.3864,
+       35.9798
+      ],
+      [
+       13.0768,
+       36.2186
+      ],
+      [
+       12.7653,
+       36.4565
+      ],
+      [
+       12.4519,
+       36.6936
+      ],
+      [
+       12.1366,
+       36.9299
+      ],
+      [
+       11.8193,
+       37.1654
+      ],
+      [
+       11.5,
+       37.4
+      ],
+      [
+       11.0862,
+       37.5037
+      ],
+      [
+       10.6712,
+       37.6059
+      ],
+      [
+       10.2551,
+       37.7066
+      ],
+      [
+       9.8378,
+       37.8059
+      ],
+      [
+       9.4195,
+       37.9037
+      ],
+      [
+       9.0,
+       38.0
+      ],
+      [
+       8.5557,
+       38.0067
+      ],
+      [
+       8.1112,
+       38.0117
+      ],
+      [
+       7.6668,
+       38.0151
+      ],
+      [
+       7.2223,
+       38.0167
+      ],
+      [
+       6.7777,
+       38.0167
+      ],
+      [
+       6.3332,
+       38.0151
+      ],
+      [
+       5.8888,
+       38.0117
+      ],
+      [
+       5.4443,
+       38.0067
+      ],
+      [
+       5.0,
+       38.0
+      ],
+      [
+       4.5799,
+       37.9498
+      ],
+      [
+       4.1603,
+       37.8981
+      ],
+      [
+       3.7413,
+       37.8449
+      ],
+      [
+       3.323,
+       37.7902
+      ],
+      [
+       2.9053,
+       37.734
+      ],
+      [
+       2.4882,
+       37.6764
+      ],
+      [
+       2.0718,
+       37.6173
+      ],
+      [
+       1.656,
+       37.5567
+      ],
+      [
+       1.241,
+       37.4947
+      ],
+      [
+       0.8266,
+       37.4313
+      ],
+      [
+       0.4129,
+       37.3663
+      ],
+      [
+       0.0,
+       37.3
+      ],
+      [
+       -0.3615,
+       37.1461
+      ],
+      [
+       -0.7216,
+       36.9911
+      ],
+      [
+       -1.0802,
+       36.835
+      ],
+      [
+       -1.4373,
+       36.6778
+      ],
+      [
+       -1.793,
+       36.5196
+      ],
+      [
+       -2.1472,
+       36.3603
+      ],
+      [
+       -2.5,
+       36.2
+      ],
+      [
+       -2.9008,
+       36.1627
+      ],
+      [
+       -3.3012,
+       36.124
+      ],
+      [
+       -3.7012,
+       36.084
+      ],
+      [
+       -4.1008,
+       36.0427
+      ],
+      [
+       -4.5,
+       36.0
+      ],
+      [
+       -4.9003,
+       35.9747
+      ],
+      [
+       -5.3003,
+       35.948
+      ],
+      [
+       -5.7,
+       35.92
+      ]
+     ]
+    },
+    "districts": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "coracesium",
+   "title": "Coracesium and the surrender",
+   "time": "67 BC",
+   "narrative": "Pompey turned east. Pirates who surrendered to him in person got mild terms, and some handed over ships, families and themselves and told him where others hid. Many fell back to their strongholds in Asia Minor and waited for him there. At Coracesium Pompey won a decisive victory and blockaded the town, after which the pirates gave up all their harbours and fortified islands. The east took forty-nine days; with the west, eighty-nine days in all.",
+   "positions": {
+    "pompey": {
+     "state": "hidden"
+    },
+    "pompeyeast": {
+     "at": [
+      32.0,
+      36.28
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pompeyeast",
+     "type": "sail",
+     "path": [
+      [
+       17.946,
+       40.638
+      ],
+      [
+       18.8,
+       39.5
+      ],
+      [
+       20.2,
+       37.2
+      ],
+      [
+       21.5,
+       36.0
+      ],
+      [
+       23.0,
+       35.0
+      ],
+      [
+       25.0,
+       34.6
+      ],
+      [
+       27.0,
+       34.9
+      ],
+      [
+       28.6,
+       35.4
+      ],
+      [
+       30.5,
+       35.8
+      ],
+      [
+       32.0,
+       36.28
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -67
+   },
+   "camera": {
+    "center": [
+     27.0,
+     36.3
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Pompey",
+     "wikidata": "Q125414",
+     "role": "besieged the stronghold"
+    },
+    {
+     "name": "Alanya",
+     "wikidata": "Q171810",
+     "role": "site of Coracesium"
+    }
+   ],
+   "features": {
+    "sweepeast": {
+     "active": true,
+     "line": [
+      [
+       17.946,
+       40.638
+      ],
+      [
+       18.1622,
+       40.3541
+      ],
+      [
+       18.3766,
+       40.0698
+      ],
+      [
+       18.5892,
+       39.7851
+      ],
+      [
+       18.8,
+       39.5
+      ],
+      [
+       18.9799,
+       39.2134
+      ],
+      [
+       19.1584,
+       38.9266
+      ],
+      [
+       19.3355,
+       38.6395
+      ],
+      [
+       19.5111,
+       38.3521
+      ],
+      [
+       19.6854,
+       38.0644
+      ],
+      [
+       19.8582,
+       37.7765
+      ],
+      [
+       20.0298,
+       37.4884
+      ],
+      [
+       20.2,
+       37.2
+      ],
+      [
+       20.4633,
+       36.9611
+      ],
+      [
+       20.7249,
+       36.7217
+      ],
+      [
+       20.9848,
+       36.4817
+      ],
+      [
+       21.2432,
+       36.2411
+      ],
+      [
+       21.5,
+       36.0
+      ],
+      [
+       21.803,
+       35.8015
+      ],
+      [
+       22.1045,
+       35.6022
+      ],
+      [
+       22.4045,
+       35.4022
+      ],
+      [
+       22.703,
+       35.2015
+      ],
+      [
+       23.0,
+       35.0
+      ],
+      [
+       23.4015,
+       34.9226
+      ],
+      [
+       23.8023,
+       34.8439
+      ],
+      [
+       24.2023,
+       34.7639
+      ],
+      [
+       24.6016,
+       34.6826
+      ],
+      [
+       25.0,
+       34.6
+      ],
+      [
+       25.3988,
+       34.6626
+      ],
+      [
+       25.7983,
+       34.7239
+      ],
+      [
+       26.1983,
+       34.7839
+      ],
+      [
+       26.5988,
+       34.8426
+      ],
+      [
+       27.0,
+       34.9
+      ],
+      [
+       27.3982,
+       35.027
+      ],
+      [
+       27.7975,
+       35.1526
+      ],
+      [
+       28.1982,
+       35.277
+      ],
+      [
+       28.6,
+       35.4
+      ],
+      [
+       28.9785,
+       35.4824
+      ],
+      [
+       29.3577,
+       35.5636
+      ],
+      [
+       29.7377,
+       35.6436
+      ],
+      [
+       30.1185,
+       35.7224
+      ],
+      [
+       30.5,
+       35.8
+      ],
+      [
+       30.8733,
+       35.9217
+      ],
+      [
+       31.2477,
+       36.0423
+      ],
+      [
+       31.6233,
+       36.1618
+      ],
+      [
+       32.0,
+       36.28
+      ]
+     ]
+    },
+    "alanya": {
+     "state": "captured",
+     "by": "rome"
+    },
+    "ciliciacoast": {
+     "state": "captured",
+     "by": "rome"
+    },
+    "reach": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "resettle",
+   "title": "Resettlement on the coast",
+   "time": "67 BC",
+   "narrative": "The victors took the wealth the pirates had gathered and freed many captives held for ransom, though others were sold as slaves. Strabo says Pompey destroyed 1,300 pirate vessels of every size. He spared many prisoners, judging that desperation had driven them to the sea, and settled those who surrendered in thinly peopled parts of the southern coast: at Soli, renamed Pompeiopolis, and at Mallus, Adana and Epiphaneia.",
+   "positions": {
+    "pompeyeast": {
+     "at": [
+      34.514,
+      36.731
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pompeyeast",
+     "type": "sail",
+     "path": [
+      [
+       32.0,
+       36.28
+      ],
+      [
+       33.2,
+       36.4
+      ],
+      [
+       34.514,
+       36.731
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -67
+   },
+   "camera": {
+    "center": [
+     34.0,
+     36.6
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Pompey",
+     "wikidata": "Q125414",
+     "role": "settled the captives"
+    },
+    {
+     "name": "Cilicia",
+     "wikidata": "Q620864",
+     "role": "resettlement lands",
+     "show": true
+    }
+   ],
+   "features": {
+    "soli": {
+     "active": true,
+     "state": "founded"
+    },
+    "adana": {
+     "active": true,
+     "state": "founded"
+    },
+    "resettled": {
+     "active": true,
+     "area": [
+      [
+       34.5885,
+       36.5806
+      ],
+      [
+       34.4367,
+       36.5815
+      ],
+      [
+       34.3473,
+       36.6397
+      ],
+      [
+       34.3167,
+       36.6967
+      ],
+      [
+       34.3426,
+       36.8168
+      ],
+      [
+       34.5117,
+       36.9293
+      ],
+      [
+       35.2989,
+       37.1465
+      ],
+      [
+       35.4135,
+       37.1317
+      ],
+      [
+       35.499,
+       37.0691
+      ],
+      [
+       35.522,
+       36.9483
+      ],
+      [
+       35.4331,
+       36.8491
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

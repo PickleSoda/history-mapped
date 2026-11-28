@@ -1,0 +1,2800 @@
+{
+ "schema": 3,
+ "slug": "oregon-trail",
+ "kind": "migration",
+ "entity": {
+  "name": "Oregon Trail",
+  "wikidata": "Q862312"
+ },
+ "title": "The Oregon Trail, 1840–1869",
+ "date_label": "1840–1869",
+ "year": 1840,
+ "period": {
+  "start": {
+   "year": 1840,
+   "month": 9
+  },
+  "end": {
+   "year": 1869,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   -108.0,
+   42.5
+  ],
+  "zoom": 3.9
+ },
+ "intro": "The Oregon Trail was a wagon road of about 2,170 miles that joined the Missouri River to the valleys of Oregon Territory. Fur traders and trappers marked it from about 1811 to 1840, when it could be used only on foot or horseback. From Independence, Missouri it climbed the Platte and Sweetwater valleys, crossed the Continental Divide at South Pass, followed the Bear and Snake rivers by Fort Hall and Fort Boise, and went over the Blue Mountains to the Columbia and Oregon City. Wagons reached the Willamette Valley in 1843, the Barlow Road finished the road in 1846, and the transcontinental railroad closed the story in 1869. About 400,000 people used the trail and its offshoots.",
+ "outcome": "The trail carried about 400,000 settlers west until the 1869 railroad made it obsolete. Its ruts and landmarks are now preserved.",
+ "uncertainty": "Every route line is a reconstruction: waypoints are those the sources name, joined loosely, and variants, cutoffs and ferry sites are simplified to one main road. The Mormon branch and the Barlow and Columbia river lines are likewise approximate. The cholera and Willamette Valley areas are hulls around named places, not surveyed limits. Party starting points (Independence, Elm Grove) and unit positions are conjectural, and no source gives exact departure months for 1843. Death tolls are only estimates, as the sources note, since army records from Fort Laramie are lost.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Trail (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Mormon branch",
+   "style": "line"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Cholera area",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Oregon Trail — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oregon_Trail",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "e",
+   "name": "Emigrants",
+   "color": "#b45309"
+  },
+  {
+   "id": "m",
+   "name": "Latter-day Saints",
+   "color": "#7c3aed"
+  }
+ ],
+ "units": [
+  {
+   "id": "parties",
+   "side": "e",
+   "kind": "group",
+   "label": "1841–42 parties"
+  },
+  {
+   "id": "early",
+   "side": "e",
+   "kind": "group",
+   "label": "Early parties"
+  },
+  {
+   "id": "train",
+   "side": "e",
+   "kind": "group",
+   "label": "The 1843 wagon train"
+  },
+  {
+   "id": "late",
+   "side": "e",
+   "kind": "group",
+   "label": "Emigrant wagons"
+  },
+  {
+   "id": "mormon",
+   "side": "m",
+   "kind": "group",
+   "label": "Mormon vanguard, 1847"
+  }
+ ],
+ "features": [
+  {
+   "id": "independence",
+   "kind": "city",
+   "label": "Independence",
+   "at": [
+    -94.414,
+    39.0925
+   ],
+   "active": false,
+   "entity": {
+    "name": "Independence",
+    "wikidata": "Q24603"
+   }
+  },
+  {
+   "id": "kearny",
+   "kind": "site",
+   "label": "Fort Kearny",
+   "at": [
+    -99.0,
+    40.65
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Kearny",
+    "wikidata": "Q5471425"
+   }
+  },
+  {
+   "id": "laramie",
+   "kind": "site",
+   "label": "Fort Laramie",
+   "at": [
+    -104.518,
+    42.213
+   ],
+   "active": false
+  },
+  {
+   "id": "spass",
+   "kind": "pass",
+   "label": "South Pass",
+   "at": [
+    -108.914,
+    42.37
+   ],
+   "active": false
+  },
+  {
+   "id": "hall",
+   "kind": "site",
+   "label": "Fort Hall",
+   "at": [
+    -112.635,
+    43.02
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Hall",
+    "wikidata": "Q5471267"
+   }
+  },
+  {
+   "id": "walla",
+   "kind": "site",
+   "label": "Fort Walla Walla",
+   "at": [
+    -118.91,
+    46.08
+   ],
+   "active": false
+  },
+  {
+   "id": "dalles",
+   "kind": "port",
+   "label": "The Dalles",
+   "at": [
+    -121.184,
+    45.602
+   ],
+   "active": false
+  },
+  {
+   "id": "orcity",
+   "kind": "city",
+   "label": "Oregon City",
+   "at": [
+    -122.607,
+    45.357
+   ],
+   "active": false
+  },
+  {
+   "id": "whitman",
+   "kind": "site",
+   "label": "Whitman Mission",
+   "at": [
+    -118.464,
+    46.041
+   ],
+   "active": false
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Oregon Trail main road",
+   "line": [
+    [
+     -94.414,
+     39.0925
+    ],
+    [
+     -94.8428,
+     39.0799
+    ],
+    [
+     -95.2715,
+     39.0657
+    ],
+    [
+     -95.7,
+     39.05
+    ],
+    [
+     -96.0313,
+     39.2676
+    ],
+    [
+     -96.3646,
+     39.4843
+    ],
+    [
+     -96.7,
+     39.7
+    ],
+    [
+     -97.0789,
+     39.8615
+    ],
+    [
+     -97.4595,
+     40.0217
+    ],
+    [
+     -97.8419,
+     40.1807
+    ],
+    [
+     -98.2262,
+     40.3384
+    ],
+    [
+     -98.6122,
+     40.4948
+    ],
+    [
+     -99.0,
+     40.65
+    ],
+    [
+     -99.4463,
+     40.7627
+    ],
+    [
+     -99.8941,
+     40.8736
+    ],
+    [
+     -100.3433,
+     40.9829
+    ],
+    [
+     -100.7941,
+     41.0903
+    ],
+    [
+     -101.2463,
+     41.1961
+    ],
+    [
+     -101.7,
+     41.3
+    ],
+    [
+     -102.1101,
+     41.4032
+    ],
+    [
+     -102.5214,
+     41.5049
+    ],
+    [
+     -102.9341,
+     41.6052
+    ],
+    [
+     -103.348,
+     41.704
+    ],
+    [
+     -103.7359,
+     41.875
+    ],
+    [
+     -104.1259,
+     42.0447
+    ],
+    [
+     -104.518,
+     42.213
+    ],
+    [
+     -104.9522,
+     42.264
+    ],
+    [
+     -105.387,
+     42.3133
+    ],
+    [
+     -105.8226,
+     42.3609
+    ],
+    [
+     -106.2588,
+     42.4069
+    ],
+    [
+     -106.6956,
+     42.4513
+    ],
+    [
+     -107.133,
+     42.494
+    ],
+    [
+     -107.5789,
+     42.4656
+    ],
+    [
+     -108.0244,
+     42.4354
+    ],
+    [
+     -108.4694,
+     42.4036
+    ],
+    [
+     -108.914,
+     42.37
+    ],
+    [
+     -109.2135,
+     42.1609
+    ],
+    [
+     -109.511,
+     41.9511
+    ],
+    [
+     -109.8066,
+     41.7405
+    ],
+    [
+     -110.1003,
+     41.5291
+    ],
+    [
+     -110.392,
+     41.317
+    ],
+    [
+     -110.6163,
+     41.5684
+    ],
+    [
+     -110.8424,
+     41.8194
+    ],
+    [
+     -111.0703,
+     42.0699
+    ],
+    [
+     -111.3,
+     42.32
+    ],
+    [
+     -111.4516,
+     42.4876
+    ],
+    [
+     -111.604,
+     42.655
+    ],
+    [
+     -111.9463,
+     42.7777
+    ],
+    [
+     -112.29,
+     42.8994
+    ],
+    [
+     -112.635,
+     43.02
+    ],
+    [
+     -112.85,
+     42.77
+    ],
+    [
+     -113.2573,
+     42.8036
+    ],
+    [
+     -113.6651,
+     42.8358
+    ],
+    [
+     -114.0732,
+     42.8665
+    ],
+    [
+     -114.4818,
+     42.8958
+    ],
+    [
+     -114.8907,
+     42.9236
+    ],
+    [
+     -115.3,
+     42.95
+    ],
+    [
+     -115.64,
+     43.1268
+    ],
+    [
+     -115.9821,
+     43.3027
+    ],
+    [
+     -116.326,
+     43.4775
+    ],
+    [
+     -116.672,
+     43.6513
+    ],
+    [
+     -117.02,
+     43.824
+    ],
+    [
+     -117.1246,
+     44.052
+    ],
+    [
+     -117.23,
+     44.28
+    ],
+    [
+     -117.4446,
+     44.5406
+    ],
+    [
+     -117.6611,
+     44.8008
+    ],
+    [
+     -117.8795,
+     45.0606
+    ],
+    [
+     -118.1,
+     45.32
+    ],
+    [
+     -118.2203,
+     45.5605
+    ],
+    [
+     -118.3416,
+     45.8008
+    ],
+    [
+     -118.464,
+     46.041
+    ],
+    [
+     -118.91,
+     46.08
+    ],
+    [
+     -119.2844,
+     45.9868
+    ],
+    [
+     -119.6575,
+     45.8924
+    ],
+    [
+     -120.0294,
+     45.7968
+    ],
+    [
+     -120.4,
+     45.7
+    ],
+    [
+     -120.7923,
+     45.6517
+    ],
+    [
+     -121.184,
+     45.602
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "barlow",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Barlow Road, 1846",
+   "line": [
+    [
+     -121.184,
+     45.602
+    ],
+    [
+     -121.4678,
+     45.4513
+    ],
+    [
+     -121.75,
+     45.3
+    ],
+    [
+     -122.1783,
+     45.3293
+    ],
+    [
+     -122.607,
+     45.357
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "mormon",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Mormon branch, 1847",
+   "line": [
+    [
+     -95.938,
+     41.259
+    ],
+    [
+     -96.3666,
+     41.2115
+    ],
+    [
+     -96.7947,
+     41.1623
+    ],
+    [
+     -97.222,
+     41.1116
+    ],
+    [
+     -97.6487,
+     41.0593
+    ],
+    [
+     -98.0747,
+     41.0054
+    ],
+    [
+     -98.5,
+     40.95
+    ],
+    [
+     -98.9153,
+     40.9954
+    ],
+    [
+     -99.3312,
+     41.0393
+    ],
+    [
+     -99.7476,
+     41.0818
+    ],
+    [
+     -100.1646,
+     41.1227
+    ],
+    [
+     -100.582,
+     41.1621
+    ],
+    [
+     -101.0,
+     41.2
+    ],
+    [
+     -101.4337,
+     41.3324
+    ],
+    [
+     -101.8691,
+     41.4633
+    ],
+    [
+     -102.3062,
+     41.5924
+    ],
+    [
+     -102.7451,
+     41.7199
+    ],
+    [
+     -103.1858,
+     41.8457
+    ],
+    [
+     -103.6281,
+     41.9699
+    ],
+    [
+     -104.0722,
+     42.0923
+    ],
+    [
+     -104.518,
+     42.213
+    ],
+    [
+     -104.9522,
+     42.264
+    ],
+    [
+     -105.387,
+     42.3133
+    ],
+    [
+     -105.8226,
+     42.3609
+    ],
+    [
+     -106.2588,
+     42.4069
+    ],
+    [
+     -106.6956,
+     42.4513
+    ],
+    [
+     -107.133,
+     42.494
+    ],
+    [
+     -107.5789,
+     42.4656
+    ],
+    [
+     -108.0244,
+     42.4354
+    ],
+    [
+     -108.4694,
+     42.4036
+    ],
+    [
+     -108.914,
+     42.37
+    ],
+    [
+     -109.2135,
+     42.1609
+    ],
+    [
+     -109.511,
+     41.9511
+    ],
+    [
+     -109.8066,
+     41.7405
+    ],
+    [
+     -110.1003,
+     41.5291
+    ],
+    [
+     -110.392,
+     41.317
+    ],
+    [
+     -110.7689,
+     41.1796
+    ],
+    [
+     -111.1442,
+     41.0409
+    ],
+    [
+     -111.5179,
+     40.9011
+    ],
+    [
+     -111.89,
+     40.76
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "cholera",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Cholera along the Platte, 1849–55",
+   "area": [
+    [
+     -98.7257,
+     41.148
+    ],
+    [
+     -98.3448,
+     40.8614
+    ],
+    [
+     -98.3375,
+     40.4557
+    ],
+    [
+     -98.7024,
+     40.1604
+    ],
+    [
+     -99.2328,
+     40.1406
+    ],
+    [
+     -103.7146,
+     41.2396
+    ],
+    [
+     -104.9948,
+     41.8061
+    ],
+    [
+     -105.2201,
+     42.0711
+    ],
+    [
+     -105.2411,
+     42.2812
+    ],
+    [
+     -104.9641,
+     42.6405
+    ],
+    [
+     -104.421,
+     42.7477
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "willamette",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Willamette Valley settlement",
+   "area": [
+    [
+     -122.7271,
+     43.9817
+    ],
+    [
+     -122.8401,
+     43.8489
+    ],
+    [
+     -123.0357,
+     43.7831
+    ],
+    [
+     -123.2491,
+     43.8057
+    ],
+    [
+     -123.4101,
+     43.9095
+    ],
+    [
+     -123.4651,
+     44.0601
+    ],
+    [
+     -123.4209,
+     44.9503
+    ],
+    [
+     -123.349,
+     45.0984
+    ],
+    [
+     -122.917,
+     45.5166
+    ],
+    [
+     -122.7368,
+     45.611
+    ],
+    [
+     -122.5869,
+     45.6264
+    ],
+    [
+     -122.3195,
+     45.5362
+    ],
+    [
+     -122.2239,
+     45.3396
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "e"
+  }
+ ],
+ "steps": [
+  {
+   "id": "first-wagons",
+   "title": "Wagons to the Columbia",
+   "time": "1840",
+   "narrative": "The trail was first worn by fur traders and trappers who travelled on foot or horseback from about 1811. In September 1840 Robert Newell and Joseph Meek brought their families and three wagons from Fort Hall to Fort Walla Walla, the first wagons to reach the Columbia River overland. The last leg of what became the Oregon Trail was now open to wheels, though only for the stretch west of Fort Hall. Everything east of it was still a pack and saddle road.",
+   "positions": {
+    "early": {
+     "at": [
+      -118.91,
+      46.08
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "early",
+     "type": "migrate",
+     "path": [
+      [
+       -112.635,
+       43.02
+      ],
+      [
+       -112.85,
+       42.77
+      ],
+      [
+       -115.3,
+       42.95
+      ],
+      [
+       -117.02,
+       43.824
+      ],
+      [
+       -117.23,
+       44.28
+      ],
+      [
+       -118.1,
+       45.32
+      ],
+      [
+       -118.464,
+       46.041
+      ],
+      [
+       -118.91,
+       46.08
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1840,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     -114.0,
+     44.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Fort Hall",
+     "wikidata": "Q5471267",
+     "role": "trading post where the wagons set out"
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       -112.635,
+       43.02
+      ],
+      [
+       -112.85,
+       42.77
+      ],
+      [
+       -113.2573,
+       42.8036
+      ],
+      [
+       -113.6651,
+       42.8358
+      ],
+      [
+       -114.0732,
+       42.8665
+      ],
+      [
+       -114.4818,
+       42.8958
+      ],
+      [
+       -114.8907,
+       42.9236
+      ],
+      [
+       -115.3,
+       42.95
+      ],
+      [
+       -115.64,
+       43.1268
+      ],
+      [
+       -115.9821,
+       43.3027
+      ],
+      [
+       -116.326,
+       43.4775
+      ],
+      [
+       -116.672,
+       43.6513
+      ],
+      [
+       -117.02,
+       43.824
+      ],
+      [
+       -117.1246,
+       44.052
+      ],
+      [
+       -117.23,
+       44.28
+      ],
+      [
+       -117.4446,
+       44.5406
+      ],
+      [
+       -117.6611,
+       44.8008
+      ],
+      [
+       -117.8795,
+       45.0606
+      ],
+      [
+       -118.1,
+       45.32
+      ],
+      [
+       -118.2203,
+       45.5605
+      ],
+      [
+       -118.3416,
+       45.8008
+      ],
+      [
+       -118.464,
+       46.041
+      ],
+      [
+       -118.91,
+       46.08
+      ]
+     ]
+    },
+    "mormon": {
+     "active": false
+    },
+    "barlow": {
+     "active": false
+    },
+    "hall": {
+     "active": true
+    },
+    "walla": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "first-parties",
+   "title": "The first emigrant parties",
+   "time": "1841–1842",
+   "narrative": "In 1841 the Bartleson-Bidwell Party became the first emigrant group credited with using the trail. It was bound for California, but about half the party left it at Soda Springs, Idaho, and went on to the Willamette Valley, leaving their wagons at Fort Hall. On 16 May 1842 a second organized train of more than 100 pioneers, led by Elijah White, set out from Elm Grove, Missouri. It broke up after Fort Hall, the single men hurrying ahead and the families following. Independence, Missouri was the classic starting point.",
+   "positions": {
+    "early": {
+     "state": "hidden"
+    },
+    "parties": {
+     "at": [
+      -112.635,
+      43.02
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "parties",
+     "type": "migrate",
+     "path": [
+      [
+       -94.414,
+       39.0925
+      ],
+      [
+       -95.7,
+       39.05
+      ],
+      [
+       -96.7,
+       39.7
+      ],
+      [
+       -99.0,
+       40.65
+      ],
+      [
+       -101.7,
+       41.3
+      ],
+      [
+       -103.348,
+       41.704
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -111.3,
+       42.32
+      ],
+      [
+       -111.604,
+       42.655
+      ],
+      [
+       -112.635,
+       43.02
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1841,
+    "month": 5,
+    "end": {
+     "year": 1842,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -104.0,
+     42.0
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Independence",
+     "wikidata": "Q24603",
+     "role": "jumping-off town"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       -94.414,
+       39.0925
+      ],
+      [
+       -94.8428,
+       39.0799
+      ],
+      [
+       -95.2715,
+       39.0657
+      ],
+      [
+       -95.7,
+       39.05
+      ],
+      [
+       -96.0313,
+       39.2676
+      ],
+      [
+       -96.3646,
+       39.4843
+      ],
+      [
+       -96.7,
+       39.7
+      ],
+      [
+       -97.0789,
+       39.8615
+      ],
+      [
+       -97.4595,
+       40.0217
+      ],
+      [
+       -97.8419,
+       40.1807
+      ],
+      [
+       -98.2262,
+       40.3384
+      ],
+      [
+       -98.6122,
+       40.4948
+      ],
+      [
+       -99.0,
+       40.65
+      ],
+      [
+       -99.4463,
+       40.7627
+      ],
+      [
+       -99.8941,
+       40.8736
+      ],
+      [
+       -100.3433,
+       40.9829
+      ],
+      [
+       -100.7941,
+       41.0903
+      ],
+      [
+       -101.2463,
+       41.1961
+      ],
+      [
+       -101.7,
+       41.3
+      ],
+      [
+       -102.1101,
+       41.4032
+      ],
+      [
+       -102.5214,
+       41.5049
+      ],
+      [
+       -102.9341,
+       41.6052
+      ],
+      [
+       -103.348,
+       41.704
+      ],
+      [
+       -103.7359,
+       41.875
+      ],
+      [
+       -104.1259,
+       42.0447
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -104.9522,
+       42.264
+      ],
+      [
+       -105.387,
+       42.3133
+      ],
+      [
+       -105.8226,
+       42.3609
+      ],
+      [
+       -106.2588,
+       42.4069
+      ],
+      [
+       -106.6956,
+       42.4513
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -107.5789,
+       42.4656
+      ],
+      [
+       -108.0244,
+       42.4354
+      ],
+      [
+       -108.4694,
+       42.4036
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -109.2135,
+       42.1609
+      ],
+      [
+       -109.511,
+       41.9511
+      ],
+      [
+       -109.8066,
+       41.7405
+      ],
+      [
+       -110.1003,
+       41.5291
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -110.6163,
+       41.5684
+      ],
+      [
+       -110.8424,
+       41.8194
+      ],
+      [
+       -111.0703,
+       42.0699
+      ],
+      [
+       -111.3,
+       42.32
+      ],
+      [
+       -111.4516,
+       42.4876
+      ],
+      [
+       -111.604,
+       42.655
+      ],
+      [
+       -111.9463,
+       42.7777
+      ],
+      [
+       -112.29,
+       42.8994
+      ],
+      [
+       -112.635,
+       43.02
+      ],
+      [
+       -112.85,
+       42.77
+      ],
+      [
+       -113.2573,
+       42.8036
+      ],
+      [
+       -113.6651,
+       42.8358
+      ],
+      [
+       -114.0732,
+       42.8665
+      ],
+      [
+       -114.4818,
+       42.8958
+      ],
+      [
+       -114.8907,
+       42.9236
+      ],
+      [
+       -115.3,
+       42.95
+      ],
+      [
+       -115.64,
+       43.1268
+      ],
+      [
+       -115.9821,
+       43.3027
+      ],
+      [
+       -116.326,
+       43.4775
+      ],
+      [
+       -116.672,
+       43.6513
+      ],
+      [
+       -117.02,
+       43.824
+      ],
+      [
+       -117.1246,
+       44.052
+      ],
+      [
+       -117.23,
+       44.28
+      ],
+      [
+       -117.4446,
+       44.5406
+      ],
+      [
+       -117.6611,
+       44.8008
+      ],
+      [
+       -117.8795,
+       45.0606
+      ],
+      [
+       -118.1,
+       45.32
+      ],
+      [
+       -118.2203,
+       45.5605
+      ],
+      [
+       -118.3416,
+       45.8008
+      ],
+      [
+       -118.464,
+       46.041
+      ],
+      [
+       -118.91,
+       46.08
+      ],
+      [
+       -119.2844,
+       45.9868
+      ],
+      [
+       -119.6575,
+       45.8924
+      ],
+      [
+       -120.0294,
+       45.7968
+      ],
+      [
+       -120.4,
+       45.7
+      ],
+      [
+       -120.7923,
+       45.6517
+      ],
+      [
+       -121.184,
+       45.602
+      ]
+     ]
+    },
+    "independence": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "train-1843",
+   "title": "The Great Migration departs",
+   "time": "1843",
+   "narrative": "In 1843 an estimated 700 to 1,000 emigrants left for Oregon, the first large train, in what was later called the Great Migration. John Gantt, a former army captain and fur trader, was contracted to guide them to Fort Hall for one dollar a person. The wagons followed the Kansas country towards the Platte valley and the army post later named Fort Kearny, about 200 miles from the Missouri River, where the many feeder trails converged.",
+   "positions": {
+    "parties": {
+     "state": "hidden"
+    },
+    "train": {
+     "at": [
+      -99.0,
+      40.65
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "train",
+     "type": "migrate",
+     "path": [
+      [
+       -94.414,
+       39.0925
+      ],
+      [
+       -95.7,
+       39.05
+      ],
+      [
+       -96.7,
+       39.7
+      ],
+      [
+       -99.0,
+       40.65
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1843,
+    "end": {
+     "year": 1843,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -99.0,
+     40.6
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Fort Kearny",
+     "wikidata": "Q5471425",
+     "role": "convergence point on the Platte"
+    }
+   ],
+   "features": {
+    "kearny": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "platte-pass",
+   "title": "Up the Platte to South Pass",
+   "time": "1843",
+   "narrative": "From Kearny the wagons went up the braided Platte and the North Platte, past landmarks such as Chimney Rock, to Fort Laramie. Marcus Whitman, who had ridden east in midwinter to defend the Oregon missions, joined the train on the Platte. Beyond Fort Laramie the trail followed the Sweetwater past Independence Rock, crossing it as many as nine times, and went over the Continental Divide at South Pass, the one easy gap for wheels through the Rockies.",
+   "positions": {
+    "train": {
+     "at": [
+      -108.914,
+      42.37
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "train",
+     "type": "migrate",
+     "path": [
+      [
+       -99.0,
+       40.65
+      ],
+      [
+       -101.7,
+       41.3
+      ],
+      [
+       -103.348,
+       41.704
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -108.914,
+       42.37
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1843
+   },
+   "camera": {
+    "center": [
+     -105.0,
+     42.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Fort Kearny",
+     "wikidata": "Q5471425",
+     "role": "last supply point before the Platte"
+    }
+   ],
+   "features": {
+    "laramie": {
+     "active": true
+    },
+    "spass": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "blue-mountains",
+   "title": "Fort Hall and the Blue Mountains",
+   "time": "1843",
+   "narrative": "At Fort Hall agents of the Hudson's Bay Company urged the emigrants to abandon their wagons for pack animals. Whitman disagreed and volunteered to lead the wagons through. The worst obstacle was the Blue Mountains of Oregon, where a road had to be cut through heavy timber. At The Dalles no road passed Mount Hood, so wagons were dismantled and floated down the Columbia while the animals went over a rough track. Nearly all arrived in the Willamette Valley by early October.",
+   "positions": {
+    "train": {
+     "at": [
+      -122.607,
+      45.357
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "train",
+     "type": "migrate",
+     "path": [
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -111.3,
+       42.32
+      ],
+      [
+       -111.604,
+       42.655
+      ],
+      [
+       -112.635,
+       43.02
+      ],
+      [
+       -112.85,
+       42.77
+      ],
+      [
+       -115.3,
+       42.95
+      ],
+      [
+       -117.02,
+       43.824
+      ],
+      [
+       -117.23,
+       44.28
+      ],
+      [
+       -118.1,
+       45.32
+      ],
+      [
+       -118.464,
+       46.041
+      ],
+      [
+       -118.91,
+       46.08
+      ],
+      [
+       -120.4,
+       45.7
+      ],
+      [
+       -121.184,
+       45.602
+      ],
+      [
+       -121.9,
+       45.68
+      ],
+      [
+       -122.607,
+       45.357
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1843,
+    "month": 9,
+    "end": {
+     "year": 1843,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -116.0,
+     44.8
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Fort Hall",
+     "wikidata": "Q5471267",
+     "role": "where the Hudson's Bay Company urged leaving the wagons"
+    },
+    {
+     "name": "Pacific Northwest",
+     "wikidata": "Q12603",
+     "role": "destination"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       -94.414,
+       39.0925
+      ],
+      [
+       -94.8428,
+       39.0799
+      ],
+      [
+       -95.2715,
+       39.0657
+      ],
+      [
+       -95.7,
+       39.05
+      ],
+      [
+       -96.0313,
+       39.2676
+      ],
+      [
+       -96.3646,
+       39.4843
+      ],
+      [
+       -96.7,
+       39.7
+      ],
+      [
+       -97.0789,
+       39.8615
+      ],
+      [
+       -97.4595,
+       40.0217
+      ],
+      [
+       -97.8419,
+       40.1807
+      ],
+      [
+       -98.2262,
+       40.3384
+      ],
+      [
+       -98.6122,
+       40.4948
+      ],
+      [
+       -99.0,
+       40.65
+      ],
+      [
+       -99.4463,
+       40.7627
+      ],
+      [
+       -99.8941,
+       40.8736
+      ],
+      [
+       -100.3433,
+       40.9829
+      ],
+      [
+       -100.7941,
+       41.0903
+      ],
+      [
+       -101.2463,
+       41.1961
+      ],
+      [
+       -101.7,
+       41.3
+      ],
+      [
+       -102.1101,
+       41.4032
+      ],
+      [
+       -102.5214,
+       41.5049
+      ],
+      [
+       -102.9341,
+       41.6052
+      ],
+      [
+       -103.348,
+       41.704
+      ],
+      [
+       -103.7359,
+       41.875
+      ],
+      [
+       -104.1259,
+       42.0447
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -104.9522,
+       42.264
+      ],
+      [
+       -105.387,
+       42.3133
+      ],
+      [
+       -105.8226,
+       42.3609
+      ],
+      [
+       -106.2588,
+       42.4069
+      ],
+      [
+       -106.6956,
+       42.4513
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -107.5789,
+       42.4656
+      ],
+      [
+       -108.0244,
+       42.4354
+      ],
+      [
+       -108.4694,
+       42.4036
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -109.2135,
+       42.1609
+      ],
+      [
+       -109.511,
+       41.9511
+      ],
+      [
+       -109.8066,
+       41.7405
+      ],
+      [
+       -110.1003,
+       41.5291
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -110.6163,
+       41.5684
+      ],
+      [
+       -110.8424,
+       41.8194
+      ],
+      [
+       -111.0703,
+       42.0699
+      ],
+      [
+       -111.3,
+       42.32
+      ],
+      [
+       -111.4516,
+       42.4876
+      ],
+      [
+       -111.604,
+       42.655
+      ],
+      [
+       -111.9463,
+       42.7777
+      ],
+      [
+       -112.29,
+       42.8994
+      ],
+      [
+       -112.635,
+       43.02
+      ],
+      [
+       -112.85,
+       42.77
+      ],
+      [
+       -113.2573,
+       42.8036
+      ],
+      [
+       -113.6651,
+       42.8358
+      ],
+      [
+       -114.0732,
+       42.8665
+      ],
+      [
+       -114.4818,
+       42.8958
+      ],
+      [
+       -114.8907,
+       42.9236
+      ],
+      [
+       -115.3,
+       42.95
+      ],
+      [
+       -115.64,
+       43.1268
+      ],
+      [
+       -115.9821,
+       43.3027
+      ],
+      [
+       -116.326,
+       43.4775
+      ],
+      [
+       -116.672,
+       43.6513
+      ],
+      [
+       -117.02,
+       43.824
+      ],
+      [
+       -117.1246,
+       44.052
+      ],
+      [
+       -117.23,
+       44.28
+      ],
+      [
+       -117.4446,
+       44.5406
+      ],
+      [
+       -117.6611,
+       44.8008
+      ],
+      [
+       -117.8795,
+       45.0606
+      ],
+      [
+       -118.1,
+       45.32
+      ],
+      [
+       -118.2203,
+       45.5605
+      ],
+      [
+       -118.3416,
+       45.8008
+      ],
+      [
+       -118.464,
+       46.041
+      ],
+      [
+       -118.91,
+       46.08
+      ],
+      [
+       -119.2844,
+       45.9868
+      ],
+      [
+       -119.6575,
+       45.8924
+      ],
+      [
+       -120.0294,
+       45.7968
+      ],
+      [
+       -120.4,
+       45.7
+      ],
+      [
+       -120.7923,
+       45.6517
+      ],
+      [
+       -121.184,
+       45.602
+      ],
+      [
+       -121.5418,
+       45.6416
+      ],
+      [
+       -121.9,
+       45.68
+      ],
+      [
+       -122.2545,
+       45.519
+      ],
+      [
+       -122.607,
+       45.357
+      ]
+     ]
+    },
+    "hall": {
+     "state": "held"
+    },
+    "dalles": {
+     "active": true
+    },
+    "orcity": {
+     "active": true
+    },
+    "willamette": {
+     "active": true,
+     "state": "new"
+    }
+   }
+  },
+  {
+   "id": "barlow",
+   "title": "The Barlow Road",
+   "time": "1846",
+   "narrative": "In 1846 the Barlow Road was finished around Mount Hood. It was a toll road, five dollars a wagon and ten cents a head of stock, rough and steep with poor grass, but cheaper and safer than rafting the Columbia gorge and its rapids. With it a passable wagon road ran the whole way from the Missouri to the Willamette Valley, about 2,000 miles. Settlers from then on drove their wagons in and the trail's busiest years began.",
+   "positions": {
+    "train": {
+     "state": "hidden"
+    },
+    "late": {
+     "at": [
+      -122.607,
+      45.357
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "late",
+     "type": "migrate",
+     "path": [
+      [
+       -121.184,
+       45.602
+      ],
+      [
+       -121.75,
+       45.3
+      ],
+      [
+       -122.607,
+       45.357
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1846
+   },
+   "camera": {
+    "center": [
+     -121.8,
+     45.5
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Oregon",
+     "wikidata": "Q824",
+     "role": "destination"
+    }
+   ],
+   "features": {
+    "barlow": {
+     "active": true,
+     "line": [
+      [
+       -121.184,
+       45.602
+      ],
+      [
+       -121.4678,
+       45.4513
+      ],
+      [
+       -121.75,
+       45.3
+      ],
+      [
+       -122.1783,
+       45.3293
+      ],
+      [
+       -122.607,
+       45.357
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "mormons",
+   "title": "The Mormon branch",
+   "time": "1847",
+   "narrative": "After persecution in Missouri and Illinois and the killing of Joseph Smith in 1844, the Latter Day Saints looked west. In 1847 Brigham Young led a small, fast-moving group from the Winter Quarters camps near Omaha and the Iowa settlements around Council Bluffs. They shared the Platte valley and the road to Fort Bridger with Oregon emigrants, then left it by the Wasatch Mountains for the Salt Lake Valley in present Utah. Later Mormon emigration used the same trail for two decades.",
+   "positions": {
+    "late": {
+     "state": "hidden"
+    },
+    "mormon": {
+     "at": [
+      -111.89,
+      40.76
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mormon",
+     "type": "migrate",
+     "path": [
+      [
+       -95.938,
+       41.259
+      ],
+      [
+       -98.5,
+       40.95
+      ],
+      [
+       -101.0,
+       41.2
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -111.89,
+       40.76
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1847,
+    "end": {
+     "year": 1847,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -103.0,
+     41.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Brigham Young",
+     "wikidata": "Q203559",
+     "role": "led the vanguard"
+    },
+    {
+     "name": "Utah",
+     "wikidata": "Q829",
+     "role": "destination"
+    }
+   ],
+   "features": {
+    "mormon": {
+     "active": true,
+     "line": [
+      [
+       -95.938,
+       41.259
+      ],
+      [
+       -96.3666,
+       41.2115
+      ],
+      [
+       -96.7947,
+       41.1623
+      ],
+      [
+       -97.222,
+       41.1116
+      ],
+      [
+       -97.6487,
+       41.0593
+      ],
+      [
+       -98.0747,
+       41.0054
+      ],
+      [
+       -98.5,
+       40.95
+      ],
+      [
+       -98.9153,
+       40.9954
+      ],
+      [
+       -99.3312,
+       41.0393
+      ],
+      [
+       -99.7476,
+       41.0818
+      ],
+      [
+       -100.1646,
+       41.1227
+      ],
+      [
+       -100.582,
+       41.1621
+      ],
+      [
+       -101.0,
+       41.2
+      ],
+      [
+       -101.4337,
+       41.3324
+      ],
+      [
+       -101.8691,
+       41.4633
+      ],
+      [
+       -102.3062,
+       41.5924
+      ],
+      [
+       -102.7451,
+       41.7199
+      ],
+      [
+       -103.1858,
+       41.8457
+      ],
+      [
+       -103.6281,
+       41.9699
+      ],
+      [
+       -104.0722,
+       42.0923
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -104.9522,
+       42.264
+      ],
+      [
+       -105.387,
+       42.3133
+      ],
+      [
+       -105.8226,
+       42.3609
+      ],
+      [
+       -106.2588,
+       42.4069
+      ],
+      [
+       -106.6956,
+       42.4513
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -107.5789,
+       42.4656
+      ],
+      [
+       -108.0244,
+       42.4354
+      ],
+      [
+       -108.4694,
+       42.4036
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -109.2135,
+       42.1609
+      ],
+      [
+       -109.511,
+       41.9511
+      ],
+      [
+       -109.8066,
+       41.7405
+      ],
+      [
+       -110.1003,
+       41.5291
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -110.7689,
+       41.1796
+      ],
+      [
+       -111.1442,
+       41.0409
+      ],
+      [
+       -111.5179,
+       40.9011
+      ],
+      [
+       -111.89,
+       40.76
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "whitman",
+   "title": "Whitman Mission and the forts",
+   "time": "1847–1848",
+   "narrative": "In 1847 the Whitmans were killed by Native Americans and the mission near Fort Nez Perces closed. The trail then bypassed it and ran almost due west by present Pendleton, across the Umatilla, John Day and Deschutes rivers to The Dalles. In 1848 the army bought Fort Laramie, formerly Fort John, and founded Fort Kearny to protect travellers. Fort Laramie was the last army outpost until the coast, and Kearny the first place on the trail to buy emergency supplies or send mail.",
+   "positions": {
+    "mormon": {
+     "state": "hidden"
+    },
+    "late": {
+     "at": [
+      -121.184,
+      45.602
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "late",
+     "type": "migrate",
+     "path": [
+      [
+       -118.91,
+       46.08
+      ],
+      [
+       -120.4,
+       45.7
+      ],
+      [
+       -121.184,
+       45.602
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1847,
+    "month": 11,
+    "end": {
+     "year": 1848,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -108.0,
+     43.8
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Fort Kearny",
+     "wikidata": "Q5471425",
+     "role": "army post founded 1848"
+    }
+   ],
+   "features": {
+    "whitman": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "cholera",
+   "title": "Gold rush and cholera on the Platte",
+   "time": "1849–1855",
+   "narrative": "The 1849 gold rush swung most emigrants to California; almost 200,000 went there between 1849 and 1860. The California Trail left the main road near the Raft River and Snake River junction. Those who stayed on the Oregon road shared the crowded Platte camps, and cholera spread from the freshwater streams that thousands of travellers used with no sewage treatment. Between 1849 and 1855 it killed up to 3 percent of all travellers. The true toll of all causes is unknown, because graves were hidden or trampled.",
+   "positions": {
+    "late": {
+     "at": [
+      -104.518,
+      42.213
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "late",
+     "type": "migrate",
+     "path": [
+      [
+       -94.414,
+       39.0925
+      ],
+      [
+       -95.7,
+       39.05
+      ],
+      [
+       -96.7,
+       39.7
+      ],
+      [
+       -99.0,
+       40.65
+      ],
+      [
+       -101.7,
+       41.3
+      ],
+      [
+       -103.348,
+       41.704
+      ],
+      [
+       -104.518,
+       42.213
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1849,
+    "end": {
+     "year": 1855,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -103.0,
+     41.8
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Cholera",
+     "wikidata": "Q12090",
+     "role": "main killer on the trail"
+    }
+   ],
+   "features": {
+    "cholera": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       -98.7257,
+       41.148
+      ],
+      [
+       -98.3448,
+       40.8614
+      ],
+      [
+       -98.3375,
+       40.4557
+      ],
+      [
+       -98.7024,
+       40.1604
+      ],
+      [
+       -99.2328,
+       40.1406
+      ],
+      [
+       -103.7146,
+       41.2396
+      ],
+      [
+       -104.9948,
+       41.8061
+      ],
+      [
+       -105.2201,
+       42.0711
+      ],
+      [
+       -105.2411,
+       42.2812
+      ],
+      [
+       -104.9641,
+       42.6405
+      ],
+      [
+       -104.421,
+       42.7477
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cutoffs",
+   "title": "Cutoffs, ferries and bridges",
+   "time": "1844–1862",
+   "narrative": "Travellers improved the road to spread the traffic and save days. The Sublette-Greenwood Cutoff of 1844 left the main trail west of South Pass and cut about 70 miles, at the price of 45 waterless miles. Hudspeth's Cutoff of 1849 skirted Fort Hall, and the McAuley Cutoff of 1852 bypassed the climb over Big Hill. The Lander Road of 1858 and the Goodall Cutoff of 1862 opened new lines west of South Pass and through Idaho. Ferries on the Green River carried wagons in peak season.",
+   "positions": {
+    "late": {
+     "at": [
+      -112.635,
+      43.02
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "late",
+     "type": "migrate",
+     "path": [
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -111.3,
+       42.32
+      ],
+      [
+       -111.604,
+       42.655
+      ],
+      [
+       -112.635,
+       43.02
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1852,
+    "end": {
+     "year": 1862,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -111.0,
+     42.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Idaho",
+     "wikidata": "Q1221",
+     "role": "where the western cutoffs lay"
+    }
+   ],
+   "features": {
+    "cholera": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "civil-war",
+   "title": "The Civil War years",
+   "time": "1861–1865",
+   "narrative": "Travel fell after 1860. The Civil War disrupted the trail, though many travellers in 1861 to 1863 were fleeing the war and its drafts, in both North and South. Native attacks rose after most army troops were withdrawn, as miners and ranchers pushed into native lands. The Goodall Cutoff, developed in Idaho in 1862, kept Oregon-bound travellers away from much of the trouble near the Snake River. Meanwhile the trail now ran across Nebraska Territory and Idaho, and Oregon had been a state since 1859.",
+   "positions": {
+    "late": {
+     "at": [
+      -117.02,
+      43.824
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "late",
+     "type": "migrate",
+     "path": [
+      [
+       -112.635,
+       43.02
+      ],
+      [
+       -112.85,
+       42.77
+      ],
+      [
+       -115.3,
+       42.95
+      ],
+      [
+       -117.02,
+       43.824
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1861,
+    "end": {
+     "year": 1865,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -108.0,
+     42.5
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Nebraska Territory",
+     "wikidata": "Q751536",
+     "role": "territory the Platte road crossed",
+     "show": true
+    },
+    {
+     "name": "American Civil War",
+     "wikidata": "Q8676",
+     "role": "disrupted travel"
+    },
+    {
+     "name": "Oregon",
+     "wikidata": "Q824",
+     "role": "destination state",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "railroad",
+   "title": "The railroad ends the wagon road",
+   "time": "1869",
+   "narrative": "In 1869 the first transcontinental railroad was completed. The trip took seven days and cost as little as 65 dollars, far less than months in a wagon. The trail's years of heaviest traffic, 1846 to 1869, were over, and about 400,000 settlers, farmers, miners, ranchers and business people had used it and its offshoots. Some still drove wagons west into the 1890s. Highways and railroads, among them US 26 and Interstates 80 and 84, later ran beside long stretches of it, and wagon ruts and names carved at registers are preserved.",
+   "positions": {
+    "late": {
+     "at": [
+      -122.607,
+      45.357
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "late",
+     "type": "migrate",
+     "path": [
+      [
+       -117.02,
+       43.824
+      ],
+      [
+       -117.23,
+       44.28
+      ],
+      [
+       -118.1,
+       45.32
+      ],
+      [
+       -118.464,
+       46.041
+      ],
+      [
+       -118.91,
+       46.08
+      ],
+      [
+       -120.4,
+       45.7
+      ],
+      [
+       -121.9,
+       45.68
+      ],
+      [
+       -122.607,
+       45.357
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1869
+   },
+   "camera": {
+    "center": [
+     -108.0,
+     42.5
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "First Transcontinental Railroad",
+     "wikidata": "Q1753108",
+     "role": "replaced the trail"
+    },
+    {
+     "name": "Oregon",
+     "wikidata": "Q824",
+     "role": "where the trail ended"
+    }
+   ]
+  }
+ ]
+}

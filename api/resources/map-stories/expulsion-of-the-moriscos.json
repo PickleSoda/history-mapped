@@ -1,0 +1,2963 @@
+{
+ "schema": 3,
+ "slug": "expulsion-of-the-moriscos",
+ "kind": "migration",
+ "entity": {
+  "name": "Morisco expulsion",
+  "wikidata": "Q2345573"
+ },
+ "title": "The Expulsion of the Moriscos, 1609–1614",
+ "date_label": "1609–1614",
+ "year": 1609,
+ "period": {
+  "start": {
+   "year": 1609,
+   "month": 4
+  },
+  "end": {
+   "year": 1614,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   -1.5,
+   38.8
+  ],
+  "zoom": 4.8
+ },
+ "intro": "On 9 April 1609 Philip III of Spain decreed the expulsion of the Moriscos, the baptised descendants of the country's Muslims, who numbered perhaps half a million to a million in a population of about 8.5 million. Driven by the Duke of Lerma, Archbishop Ribera of Valencia and fears of an enemy within, the Crown began with Valencia, where Moriscos were a third of the people, and over the next five years moved through Aragon, Catalonia, Andalusia and Castile. Most were shipped to the Maghreb, Morocco and the Oran coast above all, while others were sent over the Pyrenees to France. How many truly left, and how many came back, is now much disputed.",
+ "outcome": "A large part of the Morisco population was sent to North Africa and France, and Valencia and Aragon were left economically weakened; recent studies find the expulsion far less complete than once thought.",
+ "uncertainty": "All sea lanes, overland columns and the shaded areas of Morisco settlement and the rebel pockets are conjectural reconstructions between named ports and towns. Population numbers vary widely: the older figure of about 270,000 expelled with only 15,000 remaining is contradicted by Dadson's estimate that around 40 percent never left and up to 70,000 returned. Rebel numbers in 1609 are round figures from the traditional account. Destinations beyond Morocco and Oran, such as Tunis or the Ottoman lands, are not drawn.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Morisco lands before 1609",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Sailing lane or column (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Rebel valley, 1609",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Expulsion of the Moriscos — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Expulsion_of_the_Moriscos",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "crown",
+   "name": "Spanish Crown",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Spanish Empire",
+    "wikidata": "Q80702"
+   }
+  },
+  {
+   "id": "mor",
+   "name": "Moriscos",
+   "color": "#b45309"
+  }
+ ],
+ "units": [
+  {
+   "id": "tercio-dn",
+   "side": "crown",
+   "kind": "army",
+   "label": "Tercios at Dénia"
+  },
+  {
+   "id": "tercio-al",
+   "side": "crown",
+   "kind": "army",
+   "label": "Tercios at Alicante"
+  },
+  {
+   "id": "tercio-af",
+   "side": "crown",
+   "kind": "army",
+   "label": "Tercios at the Alfaques"
+  },
+  {
+   "id": "exiles-dn",
+   "side": "mor",
+   "kind": "group",
+   "label": "Exiles from Dénia"
+  },
+  {
+   "id": "exiles-al",
+   "side": "mor",
+   "kind": "group",
+   "label": "Exiles from Alicante"
+  },
+  {
+   "id": "exiles-ar",
+   "side": "mor",
+   "kind": "group",
+   "label": "Aragonese exiles"
+  },
+  {
+   "id": "exiles-fr",
+   "side": "mor",
+   "kind": "group",
+   "label": "Exiles to France"
+  },
+  {
+   "id": "exiles-an",
+   "side": "mor",
+   "kind": "group",
+   "label": "Andalusian exiles"
+  },
+  {
+   "id": "exiles-ca",
+   "side": "mor",
+   "kind": "group",
+   "label": "Castilian exiles"
+  },
+  {
+   "id": "exiles-ca2",
+   "side": "mor",
+   "kind": "group",
+   "label": "Castilian exiles at sea"
+  },
+  {
+   "id": "returnees",
+   "side": "mor",
+   "kind": "group",
+   "label": "Returnees"
+  }
+ ],
+ "features": [
+  {
+   "id": "madrid",
+   "kind": "city",
+   "label": "Madrid",
+   "at": [
+    -3.704,
+    40.417
+   ],
+   "active": false,
+   "entity": {
+    "name": "Madrid"
+   }
+  },
+  {
+   "id": "dn",
+   "kind": "port",
+   "label": "Dénia",
+   "at": [
+    0.106,
+    38.841
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dénia",
+    "wikidata": "Q646725"
+   }
+  },
+  {
+   "id": "al",
+   "kind": "port",
+   "label": "Alicante",
+   "at": [
+    -0.488,
+    38.344
+   ],
+   "active": false,
+   "entity": {
+    "name": "Alicante",
+    "wikidata": "Q11959"
+   }
+  },
+  {
+   "id": "alfaques",
+   "kind": "port",
+   "label": "Alfaques",
+   "at": [
+    0.664,
+    40.611
+   ],
+   "active": false,
+   "entity": {
+    "name": "Los Alfaques"
+   }
+  },
+  {
+   "id": "oran",
+   "kind": "port",
+   "label": "Oran",
+   "at": [
+    -0.65,
+    35.704
+   ],
+   "active": false,
+   "entity": {
+    "name": "Oran"
+   }
+  },
+  {
+   "id": "tetouan",
+   "kind": "port",
+   "label": "Tetouan",
+   "at": [
+    -5.376,
+    35.57
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tetouan"
+   }
+  },
+  {
+   "id": "agde",
+   "kind": "port",
+   "label": "Agde",
+   "at": [
+    3.471,
+    43.312
+   ],
+   "active": false,
+   "entity": {
+    "name": "Agde"
+   }
+  },
+  {
+   "id": "seville",
+   "kind": "port",
+   "label": "Seville",
+   "at": [
+    -5.995,
+    37.389
+   ],
+   "active": false,
+   "entity": {
+    "name": "Seville"
+   }
+  },
+  {
+   "id": "plasencia",
+   "kind": "city",
+   "label": "Plasencia",
+   "at": [
+    -6.09,
+    40.03
+   ],
+   "active": false,
+   "entity": {
+    "name": "Plasencia"
+   }
+  },
+  {
+   "id": "lane-dn",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Dénia to Oran (reconstructed)",
+   "line": [
+    [
+     0.106,
+     38.841
+    ],
+    [
+     0.0,
+     38.2
+    ],
+    [
+     -0.3032,
+     37.4004
+    ],
+    [
+     -0.6,
+     36.6
+    ],
+    [
+     -0.65,
+     35.704
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-al",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Alicante to Oran (reconstructed)",
+   "line": [
+    [
+     -0.488,
+     38.344
+    ],
+    [
+     -0.5947,
+     37.872
+    ],
+    [
+     -0.7,
+     37.4
+    ],
+    [
+     -0.6497,
+     36.9
+    ],
+    [
+     -0.6,
+     36.4
+    ],
+    [
+     -0.65,
+     35.704
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-af",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Alfaques to Tetouan (reconstructed)",
+   "line": [
+    [
+     0.664,
+     40.611
+    ],
+    [
+     1.1,
+     40.0
+    ],
+    [
+     0.7465,
+     39.3005
+    ],
+    [
+     0.4,
+     38.6
+    ],
+    [
+     -0.2453,
+     37.9034
+    ],
+    [
+     -0.8785,
+     37.2034
+    ],
+    [
+     -1.5,
+     36.5
+    ],
+    [
+     -2.3362,
+     36.3725
+    ],
+    [
+     -3.1695,
+     36.2391
+    ],
+    [
+     -4.0,
+     36.1
+    ],
+    [
+     -4.8008,
+     36.0277
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -5.28,
+     35.62
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-af-oran",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Alfaques to Oran (reconstructed)",
+   "line": [
+    [
+     0.664,
+     40.611
+    ],
+    [
+     1.1,
+     40.0
+    ],
+    [
+     0.848,
+     39.4503
+    ],
+    [
+     0.6,
+     38.9
+    ],
+    [
+     0.3292,
+     38.3339
+    ],
+    [
+     0.0626,
+     37.7673
+    ],
+    [
+     -0.2,
+     37.2
+    ],
+    [
+     -0.4012,
+     36.7502
+    ],
+    [
+     -0.6,
+     36.3
+    ],
+    [
+     -0.65,
+     35.704
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-se",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Seville to Tetouan (reconstructed)",
+   "line": [
+    [
+     -5.995,
+     37.389
+    ],
+    [
+     -6.1987,
+     36.9447
+    ],
+    [
+     -6.4,
+     36.5
+    ],
+    [
+     -6.1,
+     36.0
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -5.28,
+     35.62
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lane-ca",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Cartagena to Oran (reconstructed)",
+   "line": [
+    [
+     -0.988,
+     37.615
+    ],
+    [
+     -0.9437,
+     37.1075
+    ],
+    [
+     -0.9,
+     36.6
+    ],
+    [
+     -0.7743,
+     36.1521
+    ],
+    [
+     -0.65,
+     35.704
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "road-aragon",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Aragon to the Alfaques (reconstructed)",
+   "line": [
+    [
+     -0.881,
+     41.652
+    ],
+    [
+     -0.4396,
+     41.5268
+    ],
+    [
+     0.0,
+     41.4
+    ],
+    [
+     0.2617,
+     41.1058
+    ],
+    [
+     0.521,
+     40.811
+    ],
+    [
+     0.664,
+     40.611
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "road-pyr",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Aragon over the Pyrenees to Agde (reconstructed)",
+   "line": [
+    [
+     -0.881,
+     41.652
+    ],
+    [
+     -0.5417,
+     41.8765
+    ],
+    [
+     -0.2,
+     42.1
+    ],
+    [
+     0.1489,
+     42.3005
+    ],
+    [
+     0.5,
+     42.5
+    ],
+    [
+     0.9329,
+     42.535
+    ],
+    [
+     1.3662,
+     42.5683
+    ],
+    [
+     1.8,
+     42.6
+    ],
+    [
+     2.1646,
+     42.6342
+    ],
+    [
+     2.5296,
+     42.6672
+    ],
+    [
+     2.895,
+     42.699
+    ],
+    [
+     3.0857,
+     42.9037
+    ],
+    [
+     3.2777,
+     43.108
+    ],
+    [
+     3.471,
+     43.312
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "road-castile",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Castile to Cartagena (reconstructed)",
+   "line": [
+    [
+     -6.09,
+     40.03
+    ],
+    [
+     -5.6942,
+     40.0979
+    ],
+    [
+     -5.2977,
+     40.1644
+    ],
+    [
+     -4.9004,
+     40.2296
+    ],
+    [
+     -4.5023,
+     40.2935
+    ],
+    [
+     -4.1035,
+     40.3559
+    ],
+    [
+     -3.704,
+     40.417
+    ],
+    [
+     -3.4151,
+     40.1826
+    ],
+    [
+     -3.1282,
+     39.9474
+    ],
+    [
+     -2.8432,
+     39.7116
+    ],
+    [
+     -2.5603,
+     39.4751
+    ],
+    [
+     -2.2792,
+     39.2379
+    ],
+    [
+     -2.0,
+     39.0
+    ],
+    [
+     -1.7989,
+     38.8003
+    ],
+    [
+     -1.5989,
+     38.6003
+    ],
+    [
+     -1.4,
+     38.4
+    ],
+    [
+     -1.2617,
+     38.1385
+    ],
+    [
+     -1.1244,
+     37.8768
+    ],
+    [
+     -0.988,
+     37.615
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "return-lane",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Returnees from Morocco (schematic)",
+   "line": [
+    [
+     -5.28,
+     35.62
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -6.1,
+     36.0
+    ],
+    [
+     -6.4,
+     36.5
+    ],
+    [
+     -6.1987,
+     36.9447
+    ],
+    [
+     -5.995,
+     37.389
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "mor-valencia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Morisco lands of Valencia",
+   "area": [
+    [
+     0.4547,
+     39.0006
+    ],
+    [
+     0.5094,
+     38.8235
+    ],
+    [
+     0.4701,
+     38.705
+    ],
+    [
+     0.3126,
+     38.5707
+    ],
+    [
+     0.0866,
+     38.5266
+    ],
+    [
+     -1.2273,
+     38.7745
+    ],
+    [
+     -1.4074,
+     38.9023
+    ],
+    [
+     -1.4609,
+     39.0874
+    ],
+    [
+     -1.3079,
+     39.3075
+    ],
+    [
+     -0.5612,
+     39.7506
+    ],
+    [
+     -0.3377,
+     39.7834
+    ],
+    [
+     -0.0703,
+     39.6787
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mor"
+  },
+  {
+   "id": "mor-aragon",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Morisco lands of Aragon",
+   "area": [
+    [
+     0.7839,
+     41.0552
+    ],
+    [
+     0.9188,
+     40.9035
+    ],
+    [
+     0.8881,
+     40.6637
+    ],
+    [
+     0.6435,
+     40.5103
+    ],
+    [
+     0.3279,
+     40.5324
+    ],
+    [
+     -1.1997,
+     41.4466
+    ],
+    [
+     -1.299,
+     41.6135
+    ],
+    [
+     -1.2576,
+     41.7936
+    ],
+    [
+     -1.0128,
+     41.951
+    ],
+    [
+     -0.6898,
+     41.9326
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mor"
+  },
+  {
+   "id": "mor-catalonia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Morisco lands of the Ebro",
+   "area": [
+    [
+     0.7074,
+     41.3067
+    ],
+    [
+     0.8644,
+     41.3779
+    ],
+    [
+     1.002,
+     41.3627
+    ],
+    [
+     1.1051,
+     41.2926
+    ],
+    [
+     1.1318,
+     41.1564
+    ],
+    [
+     0.6814,
+     40.6784
+    ],
+    [
+     0.5573,
+     40.6332
+    ],
+    [
+     0.4649,
+     40.6362
+    ],
+    [
+     0.3182,
+     40.7174
+    ],
+    [
+     0.29,
+     40.8534
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mor"
+  },
+  {
+   "id": "mor-andalusia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Morisco lands of Andalusia",
+   "area": [
+    [
+     -3.5437,
+     37.5319
+    ],
+    [
+     -3.2425,
+     37.3953
+    ],
+    [
+     -3.1523,
+     37.1295
+    ],
+    [
+     -3.3239,
+     36.8907
+    ],
+    [
+     -3.5677,
+     36.8162
+    ],
+    [
+     -6.1263,
+     37.0448
+    ],
+    [
+     -6.3442,
+     37.1606
+    ],
+    [
+     -6.4454,
+     37.3532
+    ],
+    [
+     -6.3458,
+     37.617
+    ],
+    [
+     -6.0392,
+     37.747
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mor"
+  },
+  {
+   "id": "mor-castile",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Morisco lands of Castile",
+   "area": [
+    [
+     -3.808,
+     40.8139
+    ],
+    [
+     -3.4992,
+     40.7906
+    ],
+    [
+     -3.2117,
+     40.5706
+    ],
+    [
+     -3.2141,
+     40.2609
+    ],
+    [
+     -3.5019,
+     40.0429
+    ],
+    [
+     -6.0762,
+     39.6255
+    ],
+    [
+     -6.3705,
+     39.6874
+    ],
+    [
+     -6.5716,
+     39.8643
+    ],
+    [
+     -6.5845,
+     40.1739
+    ],
+    [
+     -6.3063,
+     40.3994
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mor"
+  },
+  {
+   "id": "rebels-ayora",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Rebels of Ayora, 1609",
+   "area": [
+    [
+     -1.0169,
+     39.3327
+    ],
+    [
+     -0.8951,
+     39.3778
+    ],
+    [
+     -0.7614,
+     39.3629
+    ],
+    [
+     -0.6612,
+     39.293
+    ],
+    [
+     -0.6282,
+     39.1917
+    ],
+    [
+     -0.7037,
+     39.0671
+    ],
+    [
+     -0.9369,
+     38.9063
+    ],
+    [
+     -1.0669,
+     38.8803
+    ],
+    [
+     -1.2273,
+     38.9382
+    ],
+    [
+     -1.2885,
+     39.0674
+    ],
+    [
+     -1.2442,
+     39.1661
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mor"
+  },
+  {
+   "id": "rebels-laguar",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Rebels of Laguar, 1609",
+   "area": [
+    [
+     0.0337,
+     38.7309
+    ],
+    [
+     -0.1149,
+     38.5826
+    ],
+    [
+     -0.2126,
+     38.5655
+    ],
+    [
+     -0.3061,
+     38.5936
+    ],
+    [
+     -0.364,
+     38.6575
+    ],
+    [
+     -0.3546,
+     38.7605
+    ],
+    [
+     -0.2461,
+     38.8691
+    ],
+    [
+     -0.1873,
+     38.8951
+    ],
+    [
+     -0.0551,
+     38.8875
+    ],
+    [
+     0.0314,
+     38.8092
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mor"
+  }
+ ],
+ "steps": [
+  {
+   "id": "edict",
+   "title": "The edict of April 1609",
+   "time": "9 April 1609",
+   "narrative": "King Philip III signs the decree of expulsion, pressed by his favourite the Duke of Lerma and, in Valencia, by Archbishop Juan de Ribera, who also pointed out that the Moriscos' goods would fill the royal treasury. The Moriscos were baptised descendants of Spain's Muslims; perhaps 500,000 to a million lived in a Spain of about 8.5 million, thickest in Valencia, where they were a third of the people, and in Aragon. The plan is kept secret and begins with Valencia, where the Morisco share is largest.",
+   "date": {
+    "year": 1609,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     -2.0,
+     39.8
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "issued the edict",
+     "show": true
+    },
+    {
+     "name": "Philip III of Spain",
+     "wikidata": "Q34464",
+     "role": "king"
+    },
+    {
+     "name": "Francisco Gómez de Sandoval",
+     "wikidata": "Q691678",
+     "role": "Duke of Lerma"
+    },
+    {
+     "name": "Juan de Ribera",
+     "wikidata": "Q1650331",
+     "role": "Archbishop of Valencia"
+    },
+    {
+     "name": "Kingdom of Valencia",
+     "wikidata": "Q142417",
+     "show": true
+    }
+   ],
+   "features": {
+    "mor-valencia": {
+     "active": true,
+     "area": [
+      [
+       -0.3925,
+       40.1088
+      ],
+      [
+       0.5066,
+       38.8833
+      ],
+      [
+       0.4694,
+       38.7039
+      ],
+      [
+       0.3752,
+       38.6065
+      ],
+      [
+       0.1647,
+       38.5296
+      ],
+      [
+       -1.1495,
+       38.7536
+      ],
+      [
+       -1.3611,
+       38.8523
+      ],
+      [
+       -1.4602,
+       39.0283
+      ],
+      [
+       -1.4429,
+       39.1569
+      ],
+      [
+       -1.0147,
+       40.1024
+      ],
+      [
+       -0.8215,
+       40.2007
+      ],
+      [
+       -0.6663,
+       40.2137
+      ]
+     ]
+    },
+    "madrid": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "tercios",
+   "title": "Troops take the ports",
+   "time": "September 1609",
+   "narrative": "Through September, tercio battalions from Italy arrive and take positions at the main ports of the Valencian coast: the Alfaques, Dénia and Alicante. The Valencian nobles, who stand to lose their tenants, protest; the government offers them some of the confiscated land, which is far from enough. The Moriscos may carry what they can bear, but their houses and fields pass to their lords, and destroying them is a capital crime. Six families in every hundred may stay to keep the villages running.",
+   "positions": {
+    "tercio-dn": {
+     "at": [
+      0.106,
+      38.841
+     ]
+    },
+    "tercio-al": {
+     "at": [
+      -0.488,
+      38.344
+     ]
+    },
+    "tercio-af": {
+     "at": [
+      0.664,
+      40.611
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tercio-dn",
+     "type": "march",
+     "path": [
+      [
+       -0.933157,
+       38.751068
+      ],
+      [
+       0.106,
+       38.841
+      ]
+     ]
+    },
+    {
+     "unit": "tercio-al",
+     "type": "march",
+     "path": [
+      [
+       -0.029339,
+       37.804408
+      ],
+      [
+       -0.488,
+       38.344
+      ]
+     ]
+    },
+    {
+     "unit": "tercio-af",
+     "type": "march",
+     "path": [
+      [
+       1.611718,
+       40.071408
+      ],
+      [
+       0.664,
+       40.611
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1609,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     -0.2,
+     39.3
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Valencia",
+     "wikidata": "Q142417",
+     "show": true
+    },
+    {
+     "name": "Spanish tercios",
+     "wikidata": "Q749150",
+     "role": "garrisoned the ports"
+    }
+   ],
+   "features": {
+    "dn": {
+     "active": true
+    },
+    "al": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sail-val",
+   "title": "The first Valencian sailings",
+   "time": "30 September – December 1609",
+   "narrative": "On 30 September the first exiles are marched to the ports and made to pay their own passage. Ships carry them to the northern Maghreb, mainly Morocco and the Oran coast. Some voyages end in fighting when passengers rise against the crews, and in Africa the newcomers are sometimes attacked as intruders. Within three months about 116,000 Moriscos leave the Kingdom of Valencia. The sailing lanes drawn here are the plausible short crossings from Dénia and Alicante, not recorded tracks.",
+   "positions": {
+    "tercio-af": {
+     "state": "hidden"
+    },
+    "exiles-dn": {
+     "at": [
+      -0.65,
+      35.704
+     ]
+    },
+    "exiles-al": {
+     "at": [
+      -0.65,
+      35.704
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "exiles-dn",
+     "type": "sail",
+     "path": [
+      [
+       0.106,
+       38.841
+      ],
+      [
+       0.0,
+       38.2
+      ],
+      [
+       -0.6,
+       36.6
+      ],
+      [
+       -0.65,
+       35.704
+      ]
+     ]
+    },
+    {
+     "unit": "exiles-al",
+     "type": "sail",
+     "path": [
+      [
+       -0.488,
+       38.344
+      ],
+      [
+       -0.7,
+       37.4
+      ],
+      [
+       -0.6,
+       36.4
+      ],
+      [
+       -0.65,
+       35.704
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1609,
+    "month": 9,
+    "end": {
+     "year": 1609,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -1.0,
+     37.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Valencia",
+     "wikidata": "Q142417",
+     "show": true
+    },
+    {
+     "name": "Dénia",
+     "wikidata": "Q646725",
+     "role": "port of embarkation"
+    },
+    {
+     "name": "Alicante",
+     "wikidata": "Q11959",
+     "role": "port of embarkation"
+    }
+   ],
+   "features": {
+    "lane-dn": {
+     "active": true,
+     "line": [
+      [
+       0.106,
+       38.841
+      ],
+      [
+       0.0528,
+       38.5205
+      ],
+      [
+       0.0,
+       38.2
+      ],
+      [
+       -0.1221,
+       37.8802
+      ],
+      [
+       -0.2431,
+       37.5604
+      ],
+      [
+       -0.3631,
+       37.2404
+      ],
+      [
+       -0.482,
+       36.9202
+      ],
+      [
+       -0.6,
+       36.6
+      ],
+      [
+       -0.6168,
+       36.3013
+      ],
+      [
+       -0.6335,
+       36.0027
+      ],
+      [
+       -0.65,
+       35.704
+      ]
+     ]
+    },
+    "lane-al": {
+     "active": true,
+     "line": [
+      [
+       -0.488,
+       38.344
+      ],
+      [
+       -0.5593,
+       38.0294
+      ],
+      [
+       -0.6299,
+       37.7147
+      ],
+      [
+       -0.7,
+       37.4
+      ],
+      [
+       -0.6664,
+       37.0667
+      ],
+      [
+       -0.633,
+       36.7333
+      ],
+      [
+       -0.6,
+       36.4
+      ],
+      [
+       -0.6251,
+       36.052
+      ],
+      [
+       -0.65,
+       35.704
+      ]
+     ]
+    },
+    "oran": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "revolt",
+   "title": "Rebellion in the mountains",
+   "time": "20 October – November 1609",
+   "narrative": "The ships' troubles frighten those still waiting, and on 20 October a rebellion begins. About 6,000 men hold the remote valley of Ayora and the Muela de Cortes; five days later some 15,000 more rise in the Valley of Laguar on the southern coast. Both pockets are crushed by November. Source figures for the rebels are round and come from the traditional account, so treat them as orders of magnitude, and the rebel areas shown are drawn around the named valleys only.",
+   "positions": {
+    "exiles-dn": {
+     "state": "hidden"
+    },
+    "exiles-al": {
+     "state": "hidden"
+    },
+    "tercio-dn": {
+     "at": [
+      0.040013,
+      38.659082
+     ]
+    },
+    "tercio-al": {
+     "at": [
+      -0.941181,
+      38.83517
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tercio-dn",
+     "type": "march",
+     "path": [
+      [
+       0.106,
+       38.841
+      ],
+      [
+       0.040013,
+       38.659082
+      ]
+     ]
+    },
+    {
+     "unit": "tercio-al",
+     "type": "march",
+     "path": [
+      [
+       -0.488,
+       38.344
+      ],
+      [
+       -0.941181,
+       38.83517
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1609,
+    "month": 10,
+    "end": {
+     "year": 1609,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -0.6,
+     38.9
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Valencia",
+     "wikidata": "Q142417",
+     "show": true
+    },
+    {
+     "name": "Spanish tercios",
+     "wikidata": "Q749150",
+     "role": "put down the risings"
+    }
+   ],
+   "features": {
+    "rebels-ayora": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       -0.6289,
+       39.1161
+      ],
+      [
+       -0.9695,
+       38.8742
+      ],
+      [
+       -1.1161,
+       38.8676
+      ],
+      [
+       -1.2059,
+       38.8996
+      ],
+      [
+       -1.2954,
+       38.9904
+      ],
+      [
+       -1.3054,
+       39.1045
+      ],
+      [
+       -1.2329,
+       39.3315
+      ],
+      [
+       -1.0895,
+       39.4354
+      ],
+      [
+       -0.8929,
+       39.4297
+      ],
+      [
+       -0.7093,
+       39.3598
+      ],
+      [
+       -0.62,
+       39.2677
+      ]
+     ]
+    },
+    "rebels-laguar": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       -0.0653,
+       38.577
+      ],
+      [
+       -0.1752,
+       38.5393
+      ],
+      [
+       -0.2934,
+       38.5555
+      ],
+      [
+       -0.3804,
+       38.6202
+      ],
+      [
+       -0.4069,
+       38.7118
+      ],
+      [
+       -0.3855,
+       38.7726
+      ],
+      [
+       -0.2654,
+       38.8918
+      ],
+      [
+       -0.107,
+       38.9557
+      ],
+      [
+       -0.0271,
+       38.9609
+      ],
+      [
+       0.111,
+       38.9024
+      ],
+      [
+       0.1568,
+       38.7854
+      ],
+      [
+       0.1125,
+       38.6993
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "valencia-done",
+   "title": "Valencia emptied",
+   "time": "Winter 1609–10",
+   "narrative": "With the rebels beaten, the Valencian expulsion is completed. A third of the kingdom's people is gone and some districts in the north of Alicante province lose almost everyone. The Moriscos are overwhelmingly landless peasants, so the loss falls on their lords, who find their rents collapsing; the Valencia area holds the harshest expulsion of all. The shading marks the lands that were settled by Moriscos before 1609 and emptied by 1610.",
+   "positions": {
+    "tercio-dn": {
+     "state": "hidden"
+    },
+    "tercio-al": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1609,
+    "month": 12,
+    "end": {
+     "year": 1610,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -0.4,
+     39.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Valencia",
+     "wikidata": "Q142417",
+     "show": true
+    }
+   ],
+   "features": {
+    "rebels-ayora": {
+     "active": false
+    },
+    "rebels-laguar": {
+     "active": false
+    },
+    "mor-valencia": {
+     "state": "abandoned"
+    }
+   }
+  },
+  {
+   "id": "aragon",
+   "title": "Aragon follows",
+   "time": "January – 1610",
+   "narrative": "At the start of 1610 the Moriscos of Aragon proper are expelled: 41,952 are sent to Morocco by way of the Alfaques, and 13,470 cross the Pyrenees into France. Frustrated French officials direct most of the overland party to the port of Agde, and those on foot pay both the road toll and the sea fare. The route from Zaragoza to the Alfaques and the Pyrenees road to Agde are drawn as plausible lines, not documented itineraries.",
+   "positions": {
+    "exiles-ar": {
+     "at": [
+      0.664,
+      40.611
+     ]
+    },
+    "exiles-fr": {
+     "at": [
+      3.471,
+      43.312
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "exiles-ar",
+     "type": "migrate",
+     "path": [
+      [
+       -0.881,
+       41.652
+      ],
+      [
+       0.0,
+       41.4
+      ],
+      [
+       0.521,
+       40.811
+      ],
+      [
+       0.664,
+       40.611
+      ]
+     ]
+    },
+    {
+     "unit": "exiles-fr",
+     "type": "migrate",
+     "path": [
+      [
+       -0.881,
+       41.652
+      ],
+      [
+       -0.2,
+       42.1
+      ],
+      [
+       0.5,
+       42.5
+      ],
+      [
+       1.8,
+       42.6
+      ],
+      [
+       2.895,
+       42.699
+      ],
+      [
+       3.471,
+       43.312
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1610,
+    "month": 1,
+    "end": {
+     "year": 1610,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     1.0,
+     41.2
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Crown of Aragon",
+     "wikidata": "Q204920",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Aragon",
+     "wikidata": "Q199442",
+     "role": "expelled its Moriscos"
+    }
+   ],
+   "features": {
+    "mor-aragon": {
+     "active": true,
+     "area": [
+      [
+       0.9696,
+       40.9307
+      ],
+      [
+       0.9776,
+       40.712
+      ],
+      [
+       0.8869,
+       40.582
+      ],
+      [
+       0.6448,
+       40.4638
+      ],
+      [
+       0.4518,
+       40.4551
+      ],
+      [
+       -1.447,
+       40.6579
+      ],
+      [
+       -1.7175,
+       40.8272
+      ],
+      [
+       -1.7757,
+       41.0238
+      ],
+      [
+       -1.2078,
+       41.9166
+      ],
+      [
+       0.0189,
+       42.2595
+      ],
+      [
+       0.2864,
+       42.1901
+      ],
+      [
+       0.4145,
+       42.0858
+      ]
+     ]
+    },
+    "road-aragon": {
+     "active": true,
+     "line": [
+      [
+       -0.881,
+       41.652
+      ],
+      [
+       -0.4396,
+       41.5268
+      ],
+      [
+       0.0,
+       41.4
+      ],
+      [
+       0.2617,
+       41.1058
+      ],
+      [
+       0.521,
+       40.811
+      ],
+      [
+       0.664,
+       40.611
+      ]
+     ]
+    },
+    "road-pyr": {
+     "active": true,
+     "line": [
+      [
+       -0.881,
+       41.652
+      ],
+      [
+       -0.5417,
+       41.8765
+      ],
+      [
+       -0.2,
+       42.1
+      ],
+      [
+       0.1489,
+       42.3005
+      ],
+      [
+       0.5,
+       42.5
+      ],
+      [
+       0.9329,
+       42.535
+      ],
+      [
+       1.3662,
+       42.5683
+      ],
+      [
+       1.8,
+       42.6
+      ],
+      [
+       2.1646,
+       42.6342
+      ],
+      [
+       2.5296,
+       42.6672
+      ],
+      [
+       2.895,
+       42.699
+      ],
+      [
+       3.0857,
+       42.9037
+      ],
+      [
+       3.2777,
+       43.108
+      ],
+      [
+       3.471,
+       43.312
+      ]
+     ]
+    },
+    "agde": {
+     "active": true
+    },
+    "alfaques": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "morocco-lane",
+   "title": "Across to Morocco",
+   "time": "1610",
+   "narrative": "From the Alfaques the exiles from Aragon sail south and west for Morocco. The sea route to Oran is the shortest, but the northern Moroccan coast is named as the main destination of the expulsion, and the lane to Tetouan passes the Strait of Gibraltar. The Maghreb receives the Moriscos unevenly; some groups are welcomed, others robbed or attacked, and many later move on to Tunis or Istanbul and the Ottoman lands, where some settle in Galata. These later settlements fall outside the lanes drawn.",
+   "positions": {
+    "exiles-ar": {
+     "at": [
+      -5.376,
+      35.57
+     ]
+    },
+    "exiles-fr": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "exiles-ar",
+     "type": "sail",
+     "path": [
+      [
+       0.664,
+       40.611
+      ],
+      [
+       1.1,
+       40.0
+      ],
+      [
+       0.4,
+       38.6
+      ],
+      [
+       -1.5,
+       36.5
+      ],
+      [
+       -4.0,
+       36.1
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -5.376,
+       35.57
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1610,
+    "month": 4,
+    "end": {
+     "year": 1610,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -2.5,
+     37.8
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Crown of Aragon",
+     "wikidata": "Q204920",
+     "show": true
+    },
+    {
+     "name": "Morocco",
+     "wikidata": "Q1028",
+     "role": "receiving country"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "later place of refuge"
+    }
+   ],
+   "features": {
+    "lane-af": {
+     "active": true,
+     "line": [
+      [
+       0.664,
+       40.611
+      ],
+      [
+       0.883,
+       40.3057
+      ],
+      [
+       1.1,
+       40.0
+      ],
+      [
+       0.9577,
+       39.7203
+      ],
+      [
+       0.8166,
+       39.4405
+      ],
+      [
+       0.6766,
+       39.1605
+      ],
+      [
+       0.5378,
+       38.8803
+      ],
+      [
+       0.4,
+       38.6
+      ],
+      [
+       0.1566,
+       38.3392
+      ],
+      [
+       -0.0851,
+       38.0779
+      ],
+      [
+       -0.3251,
+       37.8161
+      ],
+      [
+       -0.5634,
+       37.5538
+      ],
+      [
+       -0.8,
+       37.291
+      ],
+      [
+       -1.0349,
+       37.0278
+      ],
+      [
+       -1.2683,
+       36.7641
+      ],
+      [
+       -1.5,
+       36.5
+      ],
+      [
+       -1.9184,
+       36.437
+      ],
+      [
+       -2.3362,
+       36.3725
+      ],
+      [
+       -2.7532,
+       36.3065
+      ],
+      [
+       -3.1695,
+       36.2391
+      ],
+      [
+       -3.5851,
+       36.1703
+      ],
+      [
+       -4.0,
+       36.1
+      ],
+      [
+       -4.4006,
+       36.0645
+      ],
+      [
+       -4.8008,
+       36.0277
+      ],
+      [
+       -5.2006,
+       35.9895
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -5.4397,
+       35.7851
+      ],
+      [
+       -5.28,
+       35.62
+      ]
+     ]
+    },
+    "lane-af-oran": {
+     "active": true,
+     "line": [
+      [
+       0.664,
+       40.611
+      ],
+      [
+       0.883,
+       40.3057
+      ],
+      [
+       1.1,
+       40.0
+      ],
+      [
+       0.9735,
+       39.7252
+      ],
+      [
+       0.848,
+       39.4503
+      ],
+      [
+       0.7235,
+       39.1752
+      ],
+      [
+       0.6,
+       38.9
+      ],
+      [
+       0.4641,
+       38.617
+      ],
+      [
+       0.3292,
+       38.3339
+      ],
+      [
+       0.1954,
+       38.0507
+      ],
+      [
+       0.0626,
+       37.7673
+      ],
+      [
+       -0.0692,
+       37.4837
+      ],
+      [
+       -0.2,
+       37.2
+      ],
+      [
+       -0.3344,
+       36.9001
+      ],
+      [
+       -0.4677,
+       36.6001
+      ],
+      [
+       -0.6,
+       36.3
+      ],
+      [
+       -0.6251,
+       36.002
+      ],
+      [
+       -0.65,
+       35.704
+      ]
+     ]
+    },
+    "tetouan": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "catalonia",
+   "title": "Catalonia and the Ebro",
+   "time": "September 1610",
+   "narrative": "In September 1610 the Moriscos of Catalonia are expelled. The Principality never had large Morisco populations like Valencia or Aragon, and the Moriscos of the Low Ebro, well integrated into Catalan society, were largely excused or soon came back. As a result Catalonia's nobles lost little income and rose in weight inside the old Crown of Aragon, while Valencia's declined. The area is drawn around the Ebro lands near Tortosa, as an approximate extent of the Catalan communities.",
+   "positions": {
+    "exiles-ar": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1610,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     1.0,
+     41.2
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Principality of Catalonia",
+     "wikidata": "Q15581",
+     "show": true
+    }
+   ],
+   "features": {
+    "mor-catalonia": {
+     "active": true,
+     "area": [
+      [
+       0.7602,
+       40.678
+      ],
+      [
+       0.6184,
+       40.5986
+      ],
+      [
+       0.4424,
+       40.5942
+      ],
+      [
+       0.294,
+       40.6662
+      ],
+      [
+       0.2255,
+       40.8346
+      ],
+      [
+       0.6374,
+       41.8103
+      ],
+      [
+       0.7686,
+       41.9024
+      ],
+      [
+       0.947,
+       41.9221
+      ],
+      [
+       1.1085,
+       41.8624
+      ],
+      [
+       1.1952,
+       41.7448
+      ],
+      [
+       1.1919,
+       41.1523
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "andalusia",
+   "title": "Andalusia: some 32,000",
+   "time": "1610",
+   "narrative": "Andalusia expels about 32,000 Moriscos. Many were descendants of the Granada Moriscos dispersed after the Alpujarras war of 1568 to 1571, scattered through the south rather than gathered in one district. Local authorities and neighbours often dragged their feet, and returnees would filter back from North Africa for years. The lane from Seville through the Strait to Tetouan, and a Cartagena lane to Oran, are plausible Mediterranean and Atlantic crossings, not recorded tracks.",
+   "positions": {
+    "exiles-an": {
+     "at": [
+      -5.376,
+      35.57
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "exiles-an",
+     "type": "sail",
+     "path": [
+      [
+       -5.995,
+       37.389
+      ],
+      [
+       -6.4,
+       36.5
+      ],
+      [
+       -6.1,
+       36.0
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -5.376,
+       35.57
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1610,
+    "month": 10,
+    "end": {
+     "year": 1610,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -4.0,
+     36.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Crown of Castile",
+     "wikidata": "Q217196",
+     "show": true
+    },
+    {
+     "name": "Rebellion of the Alpujarras",
+     "wikidata": "Q685757",
+     "role": "earlier dispersal of Granada's Moriscos"
+    },
+    {
+     "name": "Granada",
+     "wikidata": "Q8810",
+     "role": "region of earlier dispersal"
+    }
+   ],
+   "features": {
+    "mor-andalusia": {
+     "active": true,
+     "area": [
+      [
+       -3.476,
+       36.7364
+      ],
+      [
+       -6.1551,
+       36.9579
+      ],
+      [
+       -6.4833,
+       37.1627
+      ],
+      [
+       -6.5465,
+       37.4913
+      ],
+      [
+       -6.3071,
+       37.7644
+      ],
+      [
+       -4.2904,
+       38.7441
+      ],
+      [
+       -0.8295,
+       38.0468
+      ],
+      [
+       -0.5589,
+       37.9101
+      ],
+      [
+       -0.4513,
+       37.7627
+      ],
+      [
+       -0.4719,
+       37.429
+      ],
+      [
+       -0.7757,
+       37.1982
+      ]
+     ]
+    },
+    "lane-se": {
+     "active": true,
+     "line": [
+      [
+       -5.995,
+       37.389
+      ],
+      [
+       -6.1311,
+       37.0928
+      ],
+      [
+       -6.266,
+       36.7965
+      ],
+      [
+       -6.4,
+       36.5
+      ],
+      [
+       -6.2495,
+       36.2501
+      ],
+      [
+       -6.1,
+       36.0
+      ],
+      [
+       -5.8499,
+       35.9753
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -5.4397,
+       35.7851
+      ],
+      [
+       -5.28,
+       35.62
+      ]
+     ]
+    },
+    "lane-ca": {
+     "active": true,
+     "line": [
+      [
+       -0.988,
+       37.615
+      ],
+      [
+       -0.9584,
+       37.2767
+      ],
+      [
+       -0.9291,
+       36.9383
+      ],
+      [
+       -0.9,
+       36.6
+      ],
+      [
+       -0.816,
+       36.3014
+      ],
+      [
+       -0.7327,
+       36.0027
+      ],
+      [
+       -0.65,
+       35.704
+      ]
+     ]
+    },
+    "seville": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "castile",
+   "title": "Castile: slow and half-hearted",
+   "time": "1611–1614",
+   "narrative": "Castile, Extremadura and La Mancha are the hardest cases. Moriscos there lived scattered, were largely former Mudéjar families deeply integrated in local society, and often had Old Christian neighbours who sheltered them; at Plasencia the officials sent to deport them were jailed. The Moriscos were offered voluntary departure first with their valuables. The Castilian expulsion lasted from 1611 until 1614, and the trail drawn from Plasencia through Madrid towards Cartagena is a reconstruction of where columns would have gone.",
+   "positions": {
+    "exiles-an": {
+     "state": "hidden"
+    },
+    "exiles-ca": {
+     "at": [
+      -0.988,
+      37.615
+     ]
+    },
+    "exiles-ca2": {
+     "at": [
+      -0.65,
+      35.704
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "exiles-ca",
+     "type": "migrate",
+     "path": [
+      [
+       -6.09,
+       40.03
+      ],
+      [
+       -3.704,
+       40.417
+      ],
+      [
+       -2.0,
+       39.0
+      ],
+      [
+       -1.4,
+       38.4
+      ],
+      [
+       -0.988,
+       37.615
+      ]
+     ]
+    },
+    {
+     "unit": "exiles-ca2",
+     "type": "sail",
+     "path": [
+      [
+       -0.988,
+       37.615
+      ],
+      [
+       -0.9,
+       36.6
+      ],
+      [
+       -0.65,
+       35.704
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1611,
+    "month": 1,
+    "end": {
+     "year": 1614,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -3.8,
+     38.8
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Crown of Castile",
+     "wikidata": "Q217196",
+     "show": true
+    },
+    {
+     "name": "Philip III of Spain",
+     "wikidata": "Q34464",
+     "role": "king"
+    }
+   ],
+   "features": {
+    "mor-castile": {
+     "active": true,
+     "area": [
+      [
+       -3.0681,
+       40.5201
+      ],
+      [
+       -2.5767,
+       38.5158
+      ],
+      [
+       -2.731,
+       38.2688
+      ],
+      [
+       -3.1446,
+       38.1073
+      ],
+      [
+       -5.2898,
+       38.56
+      ],
+      [
+       -6.659,
+       39.7972
+      ],
+      [
+       -6.7315,
+       40.0898
+      ],
+      [
+       -6.6486,
+       40.2798
+      ],
+      [
+       -6.2337,
+       40.5123
+      ],
+      [
+       -3.8314,
+       40.9021
+      ],
+      [
+       -3.4574,
+       40.8749
+      ],
+      [
+       -3.2471,
+       40.7695
+      ]
+     ]
+    },
+    "road-castile": {
+     "active": true,
+     "line": [
+      [
+       -6.09,
+       40.03
+      ],
+      [
+       -5.6942,
+       40.0979
+      ],
+      [
+       -5.2977,
+       40.1644
+      ],
+      [
+       -4.9004,
+       40.2296
+      ],
+      [
+       -4.5023,
+       40.2935
+      ],
+      [
+       -4.1035,
+       40.3559
+      ],
+      [
+       -3.704,
+       40.417
+      ],
+      [
+       -3.4151,
+       40.1826
+      ],
+      [
+       -3.1282,
+       39.9474
+      ],
+      [
+       -2.8432,
+       39.7116
+      ],
+      [
+       -2.5603,
+       39.4751
+      ],
+      [
+       -2.2792,
+       39.2379
+      ],
+      [
+       -2.0,
+       39.0
+      ],
+      [
+       -1.7989,
+       38.8003
+      ],
+      [
+       -1.5989,
+       38.6003
+      ],
+      [
+       -1.4,
+       38.4
+      ],
+      [
+       -1.2617,
+       38.1385
+      ],
+      [
+       -1.1244,
+       37.8768
+      ],
+      [
+       -0.988,
+       37.615
+      ]
+     ]
+    },
+    "plasencia": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "stayers",
+   "title": "Those who stayed or came back",
+   "time": "1611–1628",
+   "narrative": "The traditional tally of about 270,000 expelled, with only 15,000 left, has been challenged. Trevor Dadson estimated that perhaps 40 percent, around 200,000, never left, and that up to 70,000 of the expelled returned, hidden by neighbours at places like Villarubia de los Ojos. In 1628, under Philip IV, the Inquisition at Seville was told not to prosecute returned Moriscos unless they caused a stir. Crypto-Muslim families lasted in Granada until the 1727 Inquisition trials. The return arrow is a schematic of that debated flow.",
+   "positions": {
+    "exiles-ca": {
+     "state": "hidden"
+    },
+    "exiles-ca2": {
+     "state": "hidden"
+    },
+    "returnees": {
+     "at": [
+      -5.995,
+      37.389
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "returnees",
+     "type": "migrate",
+     "path": [
+      [
+       -5.376,
+       35.57
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -6.1,
+       36.0
+      ],
+      [
+       -6.4,
+       36.5
+      ],
+      [
+       -5.995,
+       37.389
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1611,
+    "month": 6,
+    "end": {
+     "year": 1614,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     37.8
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Crown of Castile",
+     "wikidata": "Q217196",
+     "show": true
+    },
+    {
+     "name": "Spanish Inquisition",
+     "wikidata": "Q184725",
+     "role": "late tolerance of returnees"
+    }
+   ],
+   "features": {
+    "return-lane": {
+     "active": true,
+     "line": [
+      [
+       -5.28,
+       35.62
+      ],
+      [
+       -5.4397,
+       35.7851
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -5.8499,
+       35.9753
+      ],
+      [
+       -6.1,
+       36.0
+      ],
+      [
+       -6.2495,
+       36.2501
+      ],
+      [
+       -6.4,
+       36.5
+      ],
+      [
+       -6.266,
+       36.7965
+      ],
+      [
+       -6.1311,
+       37.0928
+      ],
+      [
+       -5.995,
+       37.389
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "A hollowed-out Valencia",
+   "time": "1614 and after",
+   "narrative": "By 1614 the expulsion is formally complete. The Council of Castile reckoned in 1619 that it had no economic effect on Castile, and that was largely true; in Valencia, though, fields lay abandoned, landlords fell behind on debts and raised rents on the Christian tenants who remained, which drove off any new settlers. The expulsion hit Aragon and Valencia hard and tilted weight toward Catalonia. Many exiles settled in northern Morocco and around Oran, and others reached the Ottoman world.",
+   "positions": {
+    "returnees": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1614,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     -1.5,
+     38.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Valencia",
+     "wikidata": "Q142417",
+     "show": true
+    },
+    {
+     "name": "Principality of Catalonia",
+     "wikidata": "Q15581",
+     "role": "gained relative weight"
+    },
+    {
+     "name": "Algeria",
+     "wikidata": "Q262",
+     "role": "modern country of Oran"
+    },
+    {
+     "name": "Morocco",
+     "wikidata": "Q1028",
+     "role": "modern country of Tetouan"
+    }
+   ],
+   "features": {
+    "mor-valencia": {
+     "state": "abandoned"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2540 @@
+{
+ "schema": 3,
+ "slug": "deportation-of-the-crimean-tatars",
+ "kind": "migration",
+ "entity": {
+  "name": "deportation of the Crimean Tatars",
+  "wikidata": "Q1775286"
+ },
+ "title": "Deportation of the Crimean Tatars, 1944",
+ "date_label": "1944 (aftermath to 1992)",
+ "year": 1944,
+ "period": {
+  "start": {
+   "year": 1944,
+   "month": 4
+  },
+  "end": {
+   "year": 1992,
+   "month": 1
+  }
+ },
+ "camera": {
+  "center": [
+   45.0,
+   46.0
+  ],
+  "zoom": 3.4
+ },
+ "intro": "Between 18 and 20 May 1944 the Soviet security services deported the entire Crimean Tatar population of the peninsula, at least 191,044 people, in sealed freight cars to Uzbekistan and other remote regions, some 3,200 km away. Moscow justified it as punishment for wartime collaboration, though about 40,000 Tatars fought in the Red Army against roughly 20,000 who served the Axis, and most collaborators had left with the Germans. Some historians see strategic motives instead, such as concern over Turkey and border minorities. Thousands died on the trains and more in exile, and the survivors were allowed home only from 1989. This map follows the operation from the roundup to the return.",
+ "outcome": "Crimea was emptied of Tatars in three days; they stayed in exile until 1989, when more than 166,000 began going home by 1992.",
+ "uncertainty": "The rail lines, the northern branch, the cordon movements and the return line are reconstructions from the rail network and the destinations the article lists. The Arabat Spit and the Azov sinking positions are approximate, as the article gives none. The exile-era death toll is disputed. Deportee counts differ between categories (191,044 Tatars; 228,392 total deportees from Crimea; 183,155 registered on arrival). Regions are conjectural hulls around named towns, not borders.",
+ "legend": [
+  {
+   "swatch": "#15803d",
+   "label": "Crimean Tatars: route and homeland (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Soviet state and NKVD",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Deportation of the Crimean Tatars — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deportation_of_the_Crimean_Tatars",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "tatars",
+   "name": "Crimean Tatars",
+   "color": "#15803d",
+   "polity": {
+    "name": "Crimean Tatars",
+    "wikidata": "Q117458"
+   }
+  },
+  {
+   "id": "soviet",
+   "name": "Soviet state",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Soviet Union",
+    "wikidata": "Q15180"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "tatars",
+   "side": "tatars",
+   "kind": "group",
+   "label": "Crimean Tatar deportees"
+  },
+  {
+   "id": "north",
+   "side": "tatars",
+   "kind": "group",
+   "label": "Northern branch"
+  },
+  {
+   "id": "nkvd",
+   "side": "soviet",
+   "kind": "army",
+   "label": "NKVD and NKGB force"
+  }
+ ],
+ "features": [
+  {
+   "id": "simferopol",
+   "kind": "city",
+   "label": "Simferopol",
+   "at": [
+    34.102,
+    44.952
+   ],
+   "active": false,
+   "entity": {
+    "name": "Simferopol"
+   }
+  },
+  {
+   "id": "sevastopol",
+   "kind": "port",
+   "label": "Sevastopol",
+   "at": [
+    33.522,
+    44.605
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sevastopol"
+   }
+  },
+  {
+   "id": "yalta",
+   "kind": "port",
+   "label": "Yalta",
+   "at": [
+    34.169,
+    44.499
+   ],
+   "active": false,
+   "entity": {
+    "name": "Yalta"
+   }
+  },
+  {
+   "id": "bakhchysarai",
+   "kind": "town",
+   "label": "Bakhchysarai",
+   "at": [
+    33.849,
+    44.745
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bakhchysarai"
+   }
+  },
+  {
+   "id": "dzhankoy",
+   "kind": "town",
+   "label": "Dzhankoy",
+   "at": [
+    34.393,
+    45.712
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dzhankoy"
+   }
+  },
+  {
+   "id": "saratov",
+   "kind": "city",
+   "label": "Saratov",
+   "at": [
+    46.035,
+    51.53
+   ],
+   "active": false,
+   "entity": {
+    "name": "Saratov"
+   }
+  },
+  {
+   "id": "tashkent",
+   "kind": "city",
+   "label": "Tashkent",
+   "at": [
+    69.279,
+    41.312
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tashkent"
+   }
+  },
+  {
+   "id": "samarkand",
+   "kind": "city",
+   "label": "Samarkand",
+   "at": [
+    66.976,
+    39.655
+   ],
+   "active": false,
+   "entity": {
+    "name": "Samarkand"
+   }
+  },
+  {
+   "id": "fergana",
+   "kind": "city",
+   "label": "Fergana",
+   "at": [
+    71.791,
+    40.376
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fergana"
+   }
+  },
+  {
+   "id": "arabat",
+   "kind": "site",
+   "label": "Arabat Spit",
+   "at": [
+    35.2,
+    45.6
+   ],
+   "active": false,
+   "entity": {
+    "name": "Arabat Spit"
+   }
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Deportation rail route, 1944 (reconstructed)",
+   "line": [
+    [
+     34.393,
+     45.712
+    ],
+    [
+     34.197,
+     45.8562
+    ],
+    [
+     34.0,
+     46.0
+    ],
+    [
+     33.694,
+     46.162
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-north",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Northern branch to the Mari republic (reconstructed)",
+   "line": [
+    [
+     46.035,
+     51.53
+    ],
+    [
+     46.2716,
+     51.8096
+    ],
+    [
+     46.5111,
+     52.0887
+    ],
+    [
+     46.7537,
+     52.3673
+    ],
+    [
+     46.9993,
+     52.6454
+    ],
+    [
+     47.248,
+     52.9229
+    ],
+    [
+     47.5,
+     53.2
+    ],
+    [
+     47.6904,
+     53.5249
+    ],
+    [
+     47.8837,
+     53.8495
+    ],
+    [
+     48.08,
+     54.1737
+    ],
+    [
+     48.2795,
+     54.4977
+    ],
+    [
+     48.4821,
+     54.8213
+    ],
+    [
+     48.688,
+     55.1445
+    ],
+    [
+     48.8973,
+     55.4675
+    ],
+    [
+     49.11,
+     55.79
+    ],
+    [
+     48.8093,
+     56.0016
+    ],
+    [
+     48.5052,
+     56.2125
+    ],
+    [
+     48.1978,
+     56.4226
+    ],
+    [
+     47.887,
+     56.632
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-return",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Return to Crimea, 1989–92 (reconstructed)",
+   "line": [
+    [
+     34.393,
+     45.712
+    ],
+    [
+     34.197,
+     45.8562
+    ],
+    [
+     34.0,
+     46.0
+    ],
+    [
+     33.694,
+     46.162
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "crimea-region",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Crimea, Tatar homeland",
+   "area": [
+    [
+     34.3493,
+     44.262
+    ],
+    [
+     34.151,
+     44.2295
+    ],
+    [
+     33.4389,
+     44.3418
+    ],
+    [
+     33.2998,
+     44.3867
+    ],
+    [
+     33.1641,
+     44.5168
+    ],
+    [
+     33.3055,
+     46.1825
+    ],
+    [
+     33.4291,
+     46.3601
+    ],
+    [
+     33.6226,
+     46.4272
+    ],
+    [
+     33.8382,
+     46.4127
+    ],
+    [
+     36.6214,
+     45.6031
+    ],
+    [
+     36.786,
+     45.5066
+    ],
+    [
+     36.8423,
+     45.4136
+    ],
+    [
+     36.8274,
+     45.2636
+    ],
+    [
+     36.7012,
+     45.1425
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "tatars"
+  },
+  {
+   "id": "uzbek-region",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Main area of exile in Uzbekistan",
+   "area": [
+    [
+     72.523,
+     39.4545
+    ],
+    [
+     66.7305,
+     38.5929
+    ],
+    [
+     66.0044,
+     38.8812
+    ],
+    [
+     65.6055,
+     39.4363
+    ],
+    [
+     65.5987,
+     39.8635
+    ],
+    [
+     65.9885,
+     40.4249
+    ],
+    [
+     68.5215,
+     42.2315
+    ],
+    [
+     69.3482,
+     42.39
+    ],
+    [
+     69.9047,
+     42.2852
+    ],
+    [
+     72.4445,
+     41.3352
+    ],
+    [
+     73.0295,
+     40.9065
+    ],
+    [
+     73.1583,
+     40.1017
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "soviet"
+  }
+ ],
+ "steps": [
+  {
+   "id": "crimea-1944",
+   "title": "Crimea after the Axis retreat",
+   "time": "April 1944",
+   "narrative": "The Crimean Tatars had held their own khanate until 1783, and by 1944 they were about a fifth of the peninsula's people, roughly 218,000 in 1940. Through the occupation they were split: thousands served in the Red Army and the partisans, while others joined German-sponsored units or Muslim Committees. In April 1944 the Red Army drove the Axis out of Crimea. Most collaborators had by then left with the Wehrmacht, but the Soviet leadership, already wary of Turkey and of a Turkic border population, began to treat the Tatars as a single guilty people.",
+   "positions": {
+    "tatars": {
+     "at": [
+      33.849,
+      44.745
+     ]
+    }
+   },
+   "date": {
+    "year": 1944,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     34.4,
+     45.3
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Crimea",
+     "wikidata": "Q7835",
+     "role": "the peninsula",
+     "show": true
+    },
+    {
+     "name": "Crimean Tatars",
+     "wikidata": "Q117458",
+     "role": "the people targeted"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "ordered the deportation",
+     "show": true
+    },
+    {
+     "name": "World War II",
+     "wikidata": "Q362",
+     "role": "the war's Crimean campaign"
+    }
+   ],
+   "features": {
+    "crimea-region": {
+     "active": true,
+     "area": [
+      [
+       34.3493,
+       44.262
+      ],
+      [
+       34.151,
+       44.2295
+      ],
+      [
+       33.4389,
+       44.3418
+      ],
+      [
+       33.2998,
+       44.3867
+      ],
+      [
+       33.1641,
+       44.5168
+      ],
+      [
+       33.3055,
+       46.1825
+      ],
+      [
+       33.4291,
+       46.3601
+      ],
+      [
+       33.6226,
+       46.4272
+      ],
+      [
+       33.8382,
+       46.4127
+      ],
+      [
+       36.6214,
+       45.6031
+      ],
+      [
+       36.786,
+       45.5066
+      ],
+      [
+       36.8423,
+       45.4136
+      ],
+      [
+       36.8274,
+       45.2636
+      ],
+      [
+       36.7012,
+       45.1425
+      ]
+     ]
+    },
+    "simferopol": {
+     "active": true
+    },
+    "sevastopol": {
+     "active": true
+    },
+    "yalta": {
+     "active": true
+    },
+    "bakhchysarai": {
+     "active": true
+    },
+    "dzhankoy": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "order",
+   "title": "The order",
+   "time": "May 1944",
+   "narrative": "On 10 May 1944 Lavrentiy Beria recommended to Stalin that the Crimean Tatars be removed from the border zone for their supposed treason. Stalin answered with the State Defence Committee order No. 5859ss, which provided for their resettlement. Planners set aside rolling stock and money, and the NKVD gathered some 5,000 of its own agents, 20,000 armed security men from the NKGB and a few thousand soldiers. The scale of the machinery shows how much of the Soviet state was drawn into a three-day operation.",
+   "positions": {
+    "nkvd": {
+     "at": [
+      34.102,
+      44.952
+     ]
+    }
+   },
+   "date": {
+    "year": 1944,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     34.4,
+     45.3
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Lavrentiy Beria",
+     "wikidata": "Q141829",
+     "role": "proposed and supervised it"
+    },
+    {
+     "name": "Joseph Stalin",
+     "wikidata": "Q855",
+     "role": "signed the order"
+    },
+    {
+     "name": "NKVD",
+     "wikidata": "Q182449",
+     "role": "carried it out",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "roundup",
+   "title": "Dawn on 18 May",
+   "time": "18 May 1944",
+   "narrative": "Beginning on 18 May, NKVD and NKGB men went from house to house, mostly in villages, and gave families minutes to leave, with up to 500 kg of belongings each. Party members and Red Army soldiers were taken along with everyone else. Only Tatar women married to men of other nationalities escaped. Villagers made up most of those seized: just 18,983 of the exiles came from towns. The men and women who had fought for the Soviet side, six of them Heroes of the Soviet Union, were not spared.",
+   "positions": {
+    "nkvd": {
+     "at": [
+      33.849,
+      44.745
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nkvd",
+     "type": "march",
+     "path": [
+      [
+       34.102,
+       44.952
+      ],
+      [
+       33.95,
+       44.85
+      ],
+      [
+       33.849,
+       44.745
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.991537,
+      44.862068
+     ],
+     "text": "Families given minutes to pack",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     34.4,
+     45.3
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "NKVD",
+     "wikidata": "Q182449",
+     "role": "rounded up families",
+     "show": true
+    },
+    {
+     "name": "Crimean Tatars",
+     "wikidata": "Q117458",
+     "role": "deported"
+    }
+   ],
+   "features": {
+    "crimea-region": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "loading",
+   "title": "Loading the trains",
+   "time": "19–20 May 1944",
+   "narrative": "Families were driven to railway stations such as Dzhankoy and packed into sealed freight cars, officially fifty to a wagon, though one witness counted 133 in hers. A single hole in the floor served as the toilet, and the doors were opened only rarely. By 20 May the operation was declared finished, and no Tatar remained on the peninsula. In all at least 228,392 people were deported, 191,044 of them Crimean Tatars in about 47,000 families. Around 80,000 homes and 360,000 acres were left behind.",
+   "positions": {
+    "tatars": {
+     "at": [
+      34.393,
+      45.712
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tatars",
+     "type": "march",
+     "path": [
+      [
+       33.849,
+       44.745
+      ],
+      [
+       34.0,
+       45.2
+      ],
+      [
+       34.393,
+       45.712
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     34.4,
+     45.5
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "NKVD",
+     "wikidata": "Q182449",
+     "role": "guarded the stations",
+     "show": true
+    }
+   ],
+   "features": {
+    "dzhankoy": {
+     "state": "captured",
+     "by": "soviet"
+    }
+   }
+  },
+  {
+   "id": "leaving-crimea",
+   "title": "North across Perekop",
+   "time": "Late May 1944",
+   "narrative": "The trains left the peninsula over the narrow Perekop isthmus and ran north and east along the Sea of Azov coast towards Rostov. The route is not documented in detail here; this line follows the railway network of the time and is a reconstruction. Whole journeys took weeks, with almost no food or water, and typhus spread through the wagons. The deportees remembered the wagons as crematoria on wheels. The article counts 7,889 who died in transit before arrival.",
+   "positions": {
+    "tatars": {
+     "at": [
+      39.725,
+      47.261
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tatars",
+     "type": "migrate",
+     "path": [
+      [
+       34.393,
+       45.712
+      ],
+      [
+       34.0,
+       46.0
+      ],
+      [
+       33.694,
+       46.162
+      ],
+      [
+       34.6,
+       46.5
+      ],
+      [
+       35.37,
+       46.84
+      ],
+      [
+       37.5,
+       47.1
+      ],
+      [
+       39.725,
+       47.261
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 5,
+    "end": {
+     "year": 1944,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     37.0,
+     47.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "ran the transport",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       34.393,
+       45.712
+      ],
+      [
+       34.197,
+       45.8562
+      ],
+      [
+       34.0,
+       46.0
+      ],
+      [
+       33.694,
+       46.162
+      ],
+      [
+       34.1456,
+       46.3319
+      ],
+      [
+       34.6,
+       46.5
+      ],
+      [
+       34.9838,
+       46.6706
+      ],
+      [
+       35.37,
+       46.84
+      ],
+      [
+       35.7943,
+       46.8952
+      ],
+      [
+       36.2195,
+       46.9487
+      ],
+      [
+       36.6455,
+       47.0007
+      ],
+      [
+       37.0724,
+       47.0512
+      ],
+      [
+       37.5,
+       47.1
+      ],
+      [
+       37.9439,
+       47.1356
+      ],
+      [
+       38.3884,
+       47.1696
+      ],
+      [
+       38.8334,
+       47.2018
+      ],
+      [
+       39.2789,
+       47.2323
+      ],
+      [
+       39.725,
+       47.261
+      ]
+     ]
+    },
+    "crimea-region": {
+     "state": "abandoned"
+    }
+   }
+  },
+  {
+   "id": "across-russia",
+   "title": "Across the Volga steppe",
+   "time": "June 1944",
+   "narrative": "From Rostov the trains turned east towards the Volga at Saratov, then the line forked. Most wagons kept to the south-east, through Orenburg and across Kazakhstan, while others went north to the Mari Autonomous Republic and further regions of the Russian republic. In Kazakhstan the guards unlocked doors only to throw out the dead beside the track. Some deportees were routed on to other destinations and had to continue travelling. The lines drawn here are a reconstruction from the rail map.",
+   "positions": {
+    "tatars": {
+     "at": [
+      55.098,
+      51.767
+     ]
+    },
+    "north": {
+     "at": [
+      47.887,
+      56.632
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tatars",
+     "type": "migrate",
+     "path": [
+      [
+       39.725,
+       47.261
+      ],
+      [
+       42.0,
+       48.6
+      ],
+      [
+       44.0,
+       49.8
+      ],
+      [
+       46.035,
+       51.53
+      ],
+      [
+       50.0,
+       51.8
+      ],
+      [
+       55.098,
+       51.767
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "north",
+     "type": "migrate",
+     "path": [
+      [
+       46.035,
+       51.53
+      ],
+      [
+       47.5,
+       53.2
+      ],
+      [
+       49.11,
+       55.79
+      ],
+      [
+       47.887,
+       56.632
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     48.0,
+     50.0
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "role": "took the northern deportees",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.393,
+       45.712
+      ],
+      [
+       34.197,
+       45.8562
+      ],
+      [
+       34.0,
+       46.0
+      ],
+      [
+       33.694,
+       46.162
+      ],
+      [
+       34.1456,
+       46.3319
+      ],
+      [
+       34.6,
+       46.5
+      ],
+      [
+       34.9838,
+       46.6706
+      ],
+      [
+       35.37,
+       46.84
+      ],
+      [
+       35.7943,
+       46.8952
+      ],
+      [
+       36.2195,
+       46.9487
+      ],
+      [
+       36.6455,
+       47.0007
+      ],
+      [
+       37.0724,
+       47.0512
+      ],
+      [
+       37.5,
+       47.1
+      ],
+      [
+       37.9439,
+       47.1356
+      ],
+      [
+       38.3884,
+       47.1696
+      ],
+      [
+       38.8334,
+       47.2018
+      ],
+      [
+       39.2789,
+       47.2323
+      ],
+      [
+       39.725,
+       47.261
+      ],
+      [
+       40.096,
+       47.4873
+      ],
+      [
+       40.4703,
+       47.7123
+      ],
+      [
+       40.8478,
+       47.9361
+      ],
+      [
+       41.2285,
+       48.1587
+      ],
+      [
+       41.6126,
+       48.38
+      ],
+      [
+       42.0,
+       48.6
+      ],
+      [
+       42.3923,
+       48.8427
+      ],
+      [
+       42.7884,
+       49.0841
+      ],
+      [
+       43.1883,
+       49.3242
+      ],
+      [
+       43.5922,
+       49.5628
+      ],
+      [
+       44.0,
+       49.8
+      ],
+      [
+       44.3289,
+       50.0908
+      ],
+      [
+       44.6618,
+       50.3806
+      ],
+      [
+       44.9988,
+       50.6694
+      ],
+      [
+       45.3399,
+       50.9573
+      ],
+      [
+       45.6853,
+       51.2442
+      ],
+      [
+       46.035,
+       51.53
+      ],
+      [
+       46.5984,
+       51.5767
+      ],
+      [
+       47.1629,
+       51.6207
+      ],
+      [
+       47.7284,
+       51.6621
+      ],
+      [
+       48.295,
+       51.7006
+      ],
+      [
+       48.8625,
+       51.7365
+      ],
+      [
+       49.4308,
+       51.7696
+      ],
+      [
+       50.0,
+       51.8
+      ],
+      [
+       50.5665,
+       51.8072
+      ],
+      [
+       51.1331,
+       51.8117
+      ],
+      [
+       51.6999,
+       51.8135
+      ],
+      [
+       52.2666,
+       51.8126
+      ],
+      [
+       52.8333,
+       51.8089
+      ],
+      [
+       53.3998,
+       51.8025
+      ],
+      [
+       53.9662,
+       51.7934
+      ],
+      [
+       54.5322,
+       51.7816
+      ],
+      [
+       55.098,
+       51.767
+      ]
+     ]
+    },
+    "route-north": {
+     "active": true,
+     "line": [
+      [
+       46.035,
+       51.53
+      ],
+      [
+       46.2716,
+       51.8096
+      ],
+      [
+       46.5111,
+       52.0887
+      ],
+      [
+       46.7537,
+       52.3673
+      ],
+      [
+       46.9993,
+       52.6454
+      ],
+      [
+       47.248,
+       52.9229
+      ],
+      [
+       47.5,
+       53.2
+      ],
+      [
+       47.6904,
+       53.5249
+      ],
+      [
+       47.8837,
+       53.8495
+      ],
+      [
+       48.08,
+       54.1737
+      ],
+      [
+       48.2795,
+       54.4977
+      ],
+      [
+       48.4821,
+       54.8213
+      ],
+      [
+       48.688,
+       55.1445
+      ],
+      [
+       48.8973,
+       55.4675
+      ],
+      [
+       49.11,
+       55.79
+      ],
+      [
+       48.8093,
+       56.0016
+      ],
+      [
+       48.5052,
+       56.2125
+      ],
+      [
+       48.1978,
+       56.4226
+      ],
+      [
+       47.887,
+       56.632
+      ]
+     ]
+    },
+    "saratov": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "central-asia",
+   "title": "Arrival in Uzbekistan",
+   "time": "29 May–8 June 1944",
+   "narrative": "The first trains reached the Uzbek republic on 29 May, and most had arrived by 8 June. Of the Tatars deported, 151,136 were sent to Uzbekistan, 8,597 to the Mari republic, 4,286 to Kazakhstan and 29,846 to other remote parts of the Russian republic. Transit had killed 7,889, so the NKVD registered 183,155 living arrivals. Many were hosted in mud huts, and local people, told they were fascist traitors, sometimes threw stones at the newcomers.",
+   "positions": {
+    "tatars": {
+     "at": [
+      69.279,
+      41.312
+     ]
+    },
+    "north": {
+     "state": "hidden"
+    },
+    "nkvd": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "tatars",
+     "type": "migrate",
+     "path": [
+      [
+       55.098,
+       51.767
+      ],
+      [
+       57.2,
+       50.28
+      ],
+      [
+       59.5,
+       48.5
+      ],
+      [
+       61.67,
+       46.8
+      ],
+      [
+       65.5,
+       44.85
+      ],
+      [
+       68.25,
+       43.3
+      ],
+      [
+       69.279,
+       41.312
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     64.0,
+     43.0
+    ],
+    "zoom": 4.7
+   },
+   "entities": [
+    {
+     "name": "Uzbek Soviet Socialist Republic",
+     "wikidata": "Q484578",
+     "role": "main place of exile",
+     "show": true
+    },
+    {
+     "name": "Crimean Tatars",
+     "wikidata": "Q117458",
+     "role": "settled as special settlers"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       34.393,
+       45.712
+      ],
+      [
+       34.197,
+       45.8562
+      ],
+      [
+       34.0,
+       46.0
+      ],
+      [
+       33.694,
+       46.162
+      ],
+      [
+       34.1456,
+       46.3319
+      ],
+      [
+       34.6,
+       46.5
+      ],
+      [
+       34.9838,
+       46.6706
+      ],
+      [
+       35.37,
+       46.84
+      ],
+      [
+       35.7943,
+       46.8952
+      ],
+      [
+       36.2195,
+       46.9487
+      ],
+      [
+       36.6455,
+       47.0007
+      ],
+      [
+       37.0724,
+       47.0512
+      ],
+      [
+       37.5,
+       47.1
+      ],
+      [
+       37.9439,
+       47.1356
+      ],
+      [
+       38.3884,
+       47.1696
+      ],
+      [
+       38.8334,
+       47.2018
+      ],
+      [
+       39.2789,
+       47.2323
+      ],
+      [
+       39.725,
+       47.261
+      ],
+      [
+       40.096,
+       47.4873
+      ],
+      [
+       40.4703,
+       47.7123
+      ],
+      [
+       40.8478,
+       47.9361
+      ],
+      [
+       41.2285,
+       48.1587
+      ],
+      [
+       41.6126,
+       48.38
+      ],
+      [
+       42.0,
+       48.6
+      ],
+      [
+       42.3923,
+       48.8427
+      ],
+      [
+       42.7884,
+       49.0841
+      ],
+      [
+       43.1883,
+       49.3242
+      ],
+      [
+       43.5922,
+       49.5628
+      ],
+      [
+       44.0,
+       49.8
+      ],
+      [
+       44.3289,
+       50.0908
+      ],
+      [
+       44.6618,
+       50.3806
+      ],
+      [
+       44.9988,
+       50.6694
+      ],
+      [
+       45.3399,
+       50.9573
+      ],
+      [
+       45.6853,
+       51.2442
+      ],
+      [
+       46.035,
+       51.53
+      ],
+      [
+       46.5984,
+       51.5767
+      ],
+      [
+       47.1629,
+       51.6207
+      ],
+      [
+       47.7284,
+       51.6621
+      ],
+      [
+       48.295,
+       51.7006
+      ],
+      [
+       48.8625,
+       51.7365
+      ],
+      [
+       49.4308,
+       51.7696
+      ],
+      [
+       50.0,
+       51.8
+      ],
+      [
+       50.5665,
+       51.8072
+      ],
+      [
+       51.1331,
+       51.8117
+      ],
+      [
+       51.6999,
+       51.8135
+      ],
+      [
+       52.2666,
+       51.8126
+      ],
+      [
+       52.8333,
+       51.8089
+      ],
+      [
+       53.3998,
+       51.8025
+      ],
+      [
+       53.9662,
+       51.7934
+      ],
+      [
+       54.5322,
+       51.7816
+      ],
+      [
+       55.098,
+       51.767
+      ],
+      [
+       55.4578,
+       51.5218
+      ],
+      [
+       55.8137,
+       51.2755
+      ],
+      [
+       56.1659,
+       51.0282
+      ],
+      [
+       56.5142,
+       50.7798
+      ],
+      [
+       56.8589,
+       50.5304
+      ],
+      [
+       57.2,
+       50.28
+      ],
+      [
+       57.5389,
+       50.0286
+      ],
+      [
+       57.8743,
+       49.7761
+      ],
+      [
+       58.2062,
+       49.5227
+      ],
+      [
+       58.5346,
+       49.2684
+      ],
+      [
+       58.8597,
+       49.0132
+      ],
+      [
+       59.1815,
+       48.757
+      ],
+      [
+       59.5,
+       48.5
+      ],
+      [
+       59.8188,
+       48.2597
+      ],
+      [
+       60.1345,
+       48.0185
+      ],
+      [
+       60.4473,
+       47.7765
+      ],
+      [
+       60.7573,
+       47.5336
+      ],
+      [
+       61.0643,
+       47.2899
+      ],
+      [
+       61.3685,
+       47.0453
+      ],
+      [
+       61.67,
+       46.8
+      ],
+      [
+       62.0652,
+       46.6109
+      ],
+      [
+       62.4576,
+       46.4204
+      ],
+      [
+       62.8473,
+       46.2286
+      ],
+      [
+       63.2343,
+       46.0354
+      ],
+      [
+       63.6186,
+       45.841
+      ],
+      [
+       64.0001,
+       45.6453
+      ],
+      [
+       64.379,
+       45.4483
+      ],
+      [
+       64.7553,
+       45.2501
+      ],
+      [
+       65.129,
+       45.0507
+      ],
+      [
+       65.5,
+       44.85
+      ],
+      [
+       65.9017,
+       44.6327
+      ],
+      [
+       66.3005,
+       44.4139
+      ],
+      [
+       66.6962,
+       44.1938
+      ],
+      [
+       67.089,
+       43.9723
+      ],
+      [
+       67.4789,
+       43.7495
+      ],
+      [
+       67.8659,
+       43.5254
+      ],
+      [
+       68.25,
+       43.3
+      ],
+      [
+       68.4261,
+       42.9693
+      ],
+      [
+       68.6003,
+       42.6384
+      ],
+      [
+       68.7726,
+       42.3071
+      ],
+      [
+       68.9432,
+       41.9757
+      ],
+      [
+       69.112,
+       41.644
+      ],
+      [
+       69.279,
+       41.312
+      ]
+     ]
+    },
+    "uzbek-region": {
+     "active": true,
+     "area": [
+      [
+       72.523,
+       39.4545
+      ],
+      [
+       66.7305,
+       38.5929
+      ],
+      [
+       66.0044,
+       38.8812
+      ],
+      [
+       65.6055,
+       39.4363
+      ],
+      [
+       65.5987,
+       39.8635
+      ],
+      [
+       65.9885,
+       40.4249
+      ],
+      [
+       68.5215,
+       42.2315
+      ],
+      [
+       69.3482,
+       42.39
+      ],
+      [
+       69.9047,
+       42.2852
+      ],
+      [
+       72.4445,
+       41.3352
+      ],
+      [
+       73.0295,
+       40.9065
+      ],
+      [
+       73.1583,
+       40.1017
+      ]
+     ]
+    },
+    "tashkent": {
+     "active": true
+    },
+    "samarkand": {
+     "active": true
+    },
+    "fergana": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "special-settlers",
+   "title": "Special settlers",
+   "time": "Summer 1944",
+   "narrative": "On arrival the deportees became special settlers: they could not leave their district, had to report to a commandant and were barred from prestigious schools. Many worked twelve-hour days in mines and construction under NKVD watch for 200 to 400 grams of bread a day. The mortality of the exile years is disputed because the NKVD kept incomplete records. In Crimea the authorities confiscated about 500,000 cattle and 40,000 tons of food, and the Tatar place names were later replaced with Russian ones.",
+   "positions": {
+    "tatars": {
+     "at": [
+      66.976,
+      39.655
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tatars",
+     "type": "migrate",
+     "path": [
+      [
+       69.279,
+       41.312
+      ],
+      [
+       68.0,
+       40.3
+      ],
+      [
+       66.976,
+       39.655
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     67.5,
+     41.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Uzbek Soviet Socialist Republic",
+     "wikidata": "Q484578",
+     "role": "the exile republic",
+     "show": true
+    },
+    {
+     "name": "NKVD",
+     "wikidata": "Q182449",
+     "role": "administered the settlements"
+    }
+   ]
+  },
+  {
+   "id": "azov",
+   "title": "The Arabat Spit and the Azov boat",
+   "time": "20 July 1944",
+   "narrative": "On 4 July the NKVD told Stalin the resettlement was complete, but one unit had overlooked the Arabat Spit. Rather than arrange more trains, on 20 July the NKVD put hundreds of Crimean Tatars on an old boat, took it out into the Sea of Azov and sank it. Those who did not drown were shot with machine guns. The article gives no exact position, so the marker is conjectural. Around the same time, on 14 July, the State Defence Committee approved moving 51,000 settlers, mostly Russians, into the emptied collective farms.",
+   "positions": {
+    "tatars": {
+     "state": "hidden"
+    },
+    "nkvd": {
+     "at": [
+      35.2,
+      45.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nkvd",
+     "type": "march",
+     "path": [
+      [
+       33.849,
+       44.745
+      ],
+      [
+       34.6,
+       45.2
+      ],
+      [
+       35.2,
+       45.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.75,
+      45.7
+     ],
+     "text": "Boat sunk, 20 July (approximate)",
+     "kind": "death",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     35.4,
+     45.6
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "NKVD",
+     "wikidata": "Q182449",
+     "role": "sank the boat",
+     "show": true
+    }
+   ],
+   "features": {
+    "arabat": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "crimea-region": {
+     "state": "abandoned"
+    }
+   }
+  },
+  {
+   "id": "abolished",
+   "title": "A people erased from the map",
+   "time": "1945–1950s",
+   "narrative": "On 30 June 1945 the Crimean Autonomous Republic was abolished, and the name Crimean Tatar vanished from the Soviet vocabulary: mosques and cemeteries were demolished or repurposed, and in the censuses of 1959, 1970 and 1979 Crimean Tatars could register only as Tatars. In 1954 Khrushchev transferred Crimea to the Ukrainian republic. When he condemned Stalin's deportations in 1956 and most exiled peoples were allowed home, the Crimean Tatars, with Soviet Germans and Meskhetian Turks, were kept in exile.",
+   "date": {
+    "year": 1945,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     40.0,
+     46.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Nikita Khrushchev",
+     "wikidata": "Q35314",
+     "role": "released others, not them"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "abolished the autonomy",
+     "show": true
+    }
+   ],
+   "features": {
+    "crimea-region": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "petitions",
+   "title": "Petitions and the 1967 decree",
+   "time": "1957–1968",
+   "narrative": "From the 1950s the exiles petitioned for return, collecting 6,000 signatures in 1957 and 25,000 in 1961. Mustafa Dzhemilev, an infant at the deportation, became the movement's best-known activist and spent about seventeen years in Soviet custody. In September 1967 a decree called the treason charge unfounded, yet spoke only of Tatars who had taken root in Uzbekistan and gave no right of return. Groups who went back to Crimea in 1968 were turned away, and about 6,000 were deported again; 577 families won permission to stay.",
+   "positions": {
+    "tatars": {
+     "at": [
+      69.279,
+      41.312
+     ]
+    }
+   },
+   "date": {
+    "year": 1957
+   },
+   "camera": {
+    "center": [
+     48.0,
+     44.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Crimean Tatars",
+     "wikidata": "Q117458",
+     "role": "petitioned to return"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "refused return",
+     "show": true
+    }
+   ],
+   "features": {
+    "tashkent": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "return",
+   "title": "The return, 1989–1992",
+   "time": "1989–1992",
+   "narrative": "After Gorbachev's reforms a Tatar protest near the Kremlin in 1987 led to two commissions, the second recommending a renewed autonomy. In 1989 the ban on the return of deported peoples was voided and the Supreme Soviet declared the deportations criminal. Dzhemilev came back that year, and at least 166,000 others had followed by January 1992. In 1991 a Russian law rehabilitated all repressed peoples. Returning families met poor housing, hostile local authorities and, with the end of the Soviet Union, citizenship obstacles under Ukraine.",
+   "positions": {
+    "tatars": {
+     "at": [
+      34.102,
+      44.952
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tatars",
+     "type": "migrate",
+     "path": [
+      [
+       69.279,
+       41.312
+      ],
+      [
+       61.67,
+       46.8
+      ],
+      [
+       55.098,
+       51.767
+      ],
+      [
+       46.035,
+       51.53
+      ],
+      [
+       39.725,
+       47.261
+      ],
+      [
+       33.694,
+       46.162
+      ],
+      [
+       34.102,
+       44.952
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1989,
+    "month": 1,
+    "end": {
+     "year": 1992,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     50.0,
+     44.5
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Crimean Tatars",
+     "wikidata": "Q117458",
+     "role": "returned home"
+    },
+    {
+     "name": "Crimea",
+     "wikidata": "Q7835",
+     "role": "the homeland",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-return": {
+     "active": true,
+     "line": [
+      [
+       69.279,
+       41.312
+      ],
+      [
+       69.112,
+       41.644
+      ],
+      [
+       68.9432,
+       41.9757
+      ],
+      [
+       68.7726,
+       42.3071
+      ],
+      [
+       68.6003,
+       42.6384
+      ],
+      [
+       68.4261,
+       42.9693
+      ],
+      [
+       68.25,
+       43.3
+      ],
+      [
+       67.8659,
+       43.5254
+      ],
+      [
+       67.4789,
+       43.7495
+      ],
+      [
+       67.089,
+       43.9723
+      ],
+      [
+       66.6962,
+       44.1938
+      ],
+      [
+       66.3005,
+       44.4139
+      ],
+      [
+       65.9017,
+       44.6327
+      ],
+      [
+       65.5,
+       44.85
+      ],
+      [
+       65.129,
+       45.0507
+      ],
+      [
+       64.7553,
+       45.2501
+      ],
+      [
+       64.379,
+       45.4483
+      ],
+      [
+       64.0001,
+       45.6453
+      ],
+      [
+       63.6186,
+       45.841
+      ],
+      [
+       63.2343,
+       46.0354
+      ],
+      [
+       62.8473,
+       46.2286
+      ],
+      [
+       62.4576,
+       46.4204
+      ],
+      [
+       62.0652,
+       46.6109
+      ],
+      [
+       61.67,
+       46.8
+      ],
+      [
+       61.3685,
+       47.0453
+      ],
+      [
+       61.0643,
+       47.2899
+      ],
+      [
+       60.7573,
+       47.5336
+      ],
+      [
+       60.4473,
+       47.7765
+      ],
+      [
+       60.1345,
+       48.0185
+      ],
+      [
+       59.8188,
+       48.2597
+      ],
+      [
+       59.5,
+       48.5
+      ],
+      [
+       59.1815,
+       48.757
+      ],
+      [
+       58.8597,
+       49.0132
+      ],
+      [
+       58.5346,
+       49.2684
+      ],
+      [
+       58.2062,
+       49.5227
+      ],
+      [
+       57.8743,
+       49.7761
+      ],
+      [
+       57.5389,
+       50.0286
+      ],
+      [
+       57.2,
+       50.28
+      ],
+      [
+       56.8589,
+       50.5304
+      ],
+      [
+       56.5142,
+       50.7798
+      ],
+      [
+       56.1659,
+       51.0282
+      ],
+      [
+       55.8137,
+       51.2755
+      ],
+      [
+       55.4578,
+       51.5218
+      ],
+      [
+       55.098,
+       51.767
+      ],
+      [
+       54.5322,
+       51.7816
+      ],
+      [
+       53.9662,
+       51.7934
+      ],
+      [
+       53.3998,
+       51.8025
+      ],
+      [
+       52.8333,
+       51.8089
+      ],
+      [
+       52.2666,
+       51.8126
+      ],
+      [
+       51.6999,
+       51.8135
+      ],
+      [
+       51.1331,
+       51.8117
+      ],
+      [
+       50.5665,
+       51.8072
+      ],
+      [
+       50.0,
+       51.8
+      ],
+      [
+       49.4308,
+       51.7696
+      ],
+      [
+       48.8625,
+       51.7365
+      ],
+      [
+       48.295,
+       51.7006
+      ],
+      [
+       47.7284,
+       51.6621
+      ],
+      [
+       47.1629,
+       51.6207
+      ],
+      [
+       46.5984,
+       51.5767
+      ],
+      [
+       46.035,
+       51.53
+      ],
+      [
+       45.6853,
+       51.2442
+      ],
+      [
+       45.3399,
+       50.9573
+      ],
+      [
+       44.9988,
+       50.6694
+      ],
+      [
+       44.6618,
+       50.3806
+      ],
+      [
+       44.3289,
+       50.0908
+      ],
+      [
+       44.0,
+       49.8
+      ],
+      [
+       43.5922,
+       49.5628
+      ],
+      [
+       43.1883,
+       49.3242
+      ],
+      [
+       42.7884,
+       49.0841
+      ],
+      [
+       42.3923,
+       48.8427
+      ],
+      [
+       42.0,
+       48.6
+      ],
+      [
+       41.6126,
+       48.38
+      ],
+      [
+       41.2285,
+       48.1587
+      ],
+      [
+       40.8478,
+       47.9361
+      ],
+      [
+       40.4703,
+       47.7123
+      ],
+      [
+       40.096,
+       47.4873
+      ],
+      [
+       39.725,
+       47.261
+      ],
+      [
+       39.2789,
+       47.2323
+      ],
+      [
+       38.8334,
+       47.2018
+      ],
+      [
+       38.3884,
+       47.1696
+      ],
+      [
+       37.9439,
+       47.1356
+      ],
+      [
+       37.5,
+       47.1
+      ],
+      [
+       37.0724,
+       47.0512
+      ],
+      [
+       36.6455,
+       47.0007
+      ],
+      [
+       36.2195,
+       46.9487
+      ],
+      [
+       35.7943,
+       46.8952
+      ],
+      [
+       35.37,
+       46.84
+      ],
+      [
+       34.9838,
+       46.6706
+      ],
+      [
+       34.6,
+       46.5
+      ],
+      [
+       34.1456,
+       46.3319
+      ],
+      [
+       33.694,
+       46.162
+      ],
+      [
+       34.0,
+       46.0
+      ],
+      [
+       34.197,
+       45.8562
+      ],
+      [
+       34.393,
+       45.712
+      ]
+     ]
+    },
+    "crimea-region": {
+     "state": "recovered"
+    }
+   }
+  }
+ ]
+}

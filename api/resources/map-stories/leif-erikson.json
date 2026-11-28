@@ -1,0 +1,2887 @@
+{
+ "schema": 3,
+ "slug": "leif-erikson",
+ "kind": "exploration",
+ "entity": {
+  "name": "Leif Erikson",
+  "wikidata": "Q42838"
+ },
+ "title": "Leif Erikson's voyage to Vinland, 1000-1003",
+ "date_label": "1000-1003",
+ "year": 1000,
+ "period": {
+  "start": {
+   "year": 1000,
+   "month": 1
+  },
+  "end": {
+   "year": 1003,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   -35.0,
+   60.0
+  ],
+  "zoom": 2.8
+ },
+ "intro": "Around the year 1000 a Greenland chief's son named Leif Erikson sailed west from the Norse colony his father had\n        founded and reached the American coast, five centuries before Columbus. The two sagas that tell the story were written\n        down around 1200 and disagree on its shape: in one he finds the land by being blown off course on the way from Norway,\n        in the other he deliberately retraces the route of the trader Bjarni Herjolfsson, touching Helluland, Markland and a\n        wooded, grape-bearing country he calls Vinland. Archaeology at L'Anse aux Meadows in Newfoundland confirms a Norse\n        presence there around 1000. This map follows the second account and shows the Norway passage as an alternative.",
+ "outcome": "Leif wintered in Vinland, returned to Greenland the next spring and became its chief. The sagas record no further\n        voyage by him, and Norse contact with the continent remained small and short-lived.",
+ "uncertainty": "Every sailing line and the area called Vinland are reconstructed; the sagas give directions and day counts,\n        not coordinates. Helluland (Baffin Island or northern Labrador), Markland (near Cape Porcupine) and the Belle Isle and\n        Cape Bauld identifications are tentative, and L'Anse aux Meadows may be one base rather than Leifsbudir itself. The two\n        sagas conflict on whether Leif was blown off course from Norway or sought the land on purpose; the Norway leg is drawn as\n        an alternative. Whether Tyrker, Freydis or the missionary errand are historical is debated. Timing within the years is approximate.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Voyage (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#16a34a",
+   "label": "Vinland area (conjectural)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Leif Erikson — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Leif_Erikson",
+   "kind": "web"
+  },
+  {
+   "title": "L'Anse aux Meadows — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "norse",
+   "name": "Norse Greenlanders",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Norse settlements in Greenland",
+    "wikidata": "Q16488964"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "leif",
+   "side": "norse",
+   "kind": "fleet",
+   "label": "Leif's ship, 35 men"
+  }
+ ],
+ "features": [
+  {
+   "id": "trondheim",
+   "kind": "port",
+   "label": "Trondheim (Nidaros)",
+   "at": [
+    10.395,
+    63.43
+   ],
+   "active": false,
+   "entity": {
+    "name": "Trondheim"
+   }
+  },
+  {
+   "id": "brattahlid",
+   "kind": "site",
+   "label": "Brattahlid",
+   "at": [
+    -45.516,
+    61.156
+   ],
+   "active": false,
+   "entity": {
+    "name": "Eastern Settlement",
+    "wikidata": "Q513705"
+   }
+  },
+  {
+   "id": "helluland",
+   "kind": "site",
+   "label": "Helluland (uncertain)",
+   "at": [
+    -62.0,
+    66.2
+   ],
+   "active": false
+  },
+  {
+   "id": "markland",
+   "kind": "site",
+   "label": "Markland (uncertain)",
+   "at": [
+    -57.0,
+    53.9
+   ],
+   "active": false
+  },
+  {
+   "id": "bauld",
+   "kind": "site",
+   "label": "Belle Isle and Cape Bauld (tentative)",
+   "at": [
+    -55.43,
+    51.64
+   ],
+   "active": false
+  },
+  {
+   "id": "lanse",
+   "kind": "site",
+   "label": "L'Anse aux Meadows",
+   "at": [
+    -55.531,
+    51.595
+   ],
+   "entity": {
+    "name": "L'Anse aux Meadows",
+    "wikidata": "Q189113"
+   },
+   "active": false
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Leif's outward voyage (reconstructed)",
+   "line": [
+    [
+     10.395,
+     63.43
+    ],
+    [
+     8.4259,
+     63.3475
+    ],
+    [
+     6.4699,
+     63.2379
+    ],
+    [
+     4.5305,
+     63.1018
+    ],
+    [
+     2.6109,
+     62.9394
+    ],
+    [
+     0.7141,
+     62.7513
+    ],
+    [
+     -1.157,
+     62.538
+    ],
+    [
+     -3.0,
+     62.3
+    ],
+    [
+     -4.8794,
+     62.3914
+    ],
+    [
+     -6.7687,
+     62.4574
+    ],
+    [
+     -8.6647,
+     62.4977
+    ],
+    [
+     -10.5642,
+     62.5123
+    ],
+    [
+     -12.4639,
+     62.5011
+    ],
+    [
+     -14.3605,
+     62.4641
+    ],
+    [
+     -16.2509,
+     62.4015
+    ],
+    [
+     -18.1317,
+     62.3134
+    ],
+    [
+     -20.0,
+     62.2
+    ],
+    [
+     -21.7338,
+     62.1054
+    ],
+    [
+     -23.4557,
+     61.9892
+    ],
+    [
+     -25.1632,
+     61.8517
+    ],
+    [
+     -26.8544,
+     61.6933
+    ],
+    [
+     -28.5272,
+     61.5142
+    ],
+    [
+     -30.1797,
+     61.3149
+    ],
+    [
+     -31.8103,
+     61.0958
+    ],
+    [
+     -33.4175,
+     60.8573
+    ],
+    [
+     -35.0,
+     60.6
+    ],
+    [
+     -36.4433,
+     60.37
+    ],
+    [
+     -37.8656,
+     60.1247
+    ],
+    [
+     -39.2663,
+     59.8643
+    ],
+    [
+     -40.6446,
+     59.5893
+    ],
+    [
+     -42.0,
+     59.3
+    ],
+    [
+     -43.3854,
+     59.6575
+    ],
+    [
+     -44.8,
+     60.0
+    ],
+    [
+     -45.1516,
+     60.5785
+    ],
+    [
+     -45.516,
+     61.156
+    ],
+    [
+     -47.0164,
+     60.9862
+    ],
+    [
+     -48.5,
+     60.8
+    ],
+    [
+     -49.8185,
+     61.2454
+    ],
+    [
+     -51.1743,
+     61.6776
+    ],
+    [
+     -52.568,
+     62.096
+    ],
+    [
+     -54.0,
+     62.5
+    ],
+    [
+     -55.1166,
+     63.0193
+    ],
+    [
+     -56.2733,
+     63.5296
+    ],
+    [
+     -57.4717,
+     64.0301
+    ],
+    [
+     -58.7134,
+     64.5205
+    ],
+    [
+     -60.0,
+     65.0
+    ],
+    [
+     -61.2261,
+     65.5051
+    ],
+    [
+     -62.5,
+     66.0
+    ],
+    [
+     -62.0578,
+     65.3023
+    ],
+    [
+     -61.6384,
+     64.6033
+    ],
+    [
+     -61.24,
+     63.9032
+    ],
+    [
+     -60.861,
+     63.2021
+    ],
+    [
+     -60.5,
+     62.5
+    ],
+    [
+     -59.9397,
+     61.7549
+    ],
+    [
+     -59.406,
+     61.0077
+    ],
+    [
+     -58.8969,
+     60.2584
+    ],
+    [
+     -58.4105,
+     59.5073
+    ],
+    [
+     -57.9454,
+     58.7545
+    ],
+    [
+     -57.5,
+     58.0
+    ],
+    [
+     -57.1755,
+     57.2415
+    ],
+    [
+     -56.8641,
+     56.4822
+    ],
+    [
+     -56.5648,
+     55.7222
+    ],
+    [
+     -56.2771,
+     54.9614
+    ],
+    [
+     -56.0,
+     54.2
+    ],
+    [
+     -55.3887,
+     53.4015
+    ],
+    [
+     -54.8,
+     52.6
+    ],
+    [
+     -54.9,
+     51.9
+    ],
+    [
+     -55.3,
+     51.7
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route2",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Return voyage (reconstructed)",
+   "line": [
+    [
+     -55.3,
+     51.7
+    ],
+    [
+     -54.3849,
+     52.1406
+    ],
+    [
+     -53.4517,
+     52.5741
+    ],
+    [
+     -52.5,
+     53.0
+    ],
+    [
+     -51.8869,
+     53.6754
+    ],
+    [
+     -51.2538,
+     54.3476
+    ],
+    [
+     -50.5998,
+     55.0164
+    ],
+    [
+     -49.9236,
+     55.6815
+    ],
+    [
+     -49.2241,
+     56.3428
+    ],
+    [
+     -48.5,
+     57.0
+    ],
+    [
+     -47.6724,
+     57.6588
+    ],
+    [
+     -46.8143,
+     58.3119
+    ],
+    [
+     -45.9241,
+     58.9591
+    ],
+    [
+     -45.0,
+     59.6
+    ],
+    [
+     -44.8,
+     60.0
+    ],
+    [
+     -45.1516,
+     60.5785
+    ],
+    [
+     -45.516,
+     61.156
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "vinland",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Vinland (conjectural area)",
+   "area": [
+    [
+     -55.2788,
+     51.3756
+    ],
+    [
+     -55.43,
+     51.3326
+    ],
+    [
+     -55.6768,
+     51.341
+    ],
+    [
+     -55.8766,
+     51.4321
+    ],
+    [
+     -55.9642,
+     51.5765
+    ],
+    [
+     -55.7302,
+     52.0642
+    ],
+    [
+     -55.6159,
+     52.1446
+    ],
+    [
+     -55.3729,
+     52.1994
+    ],
+    [
+     -55.0522,
+     52.128
+    ],
+    [
+     -54.9126,
+     51.9372
+    ],
+    [
+     -55.0246,
+     51.5433
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "norway",
+   "title": "At the court of Olaf",
+   "time": "Early 1000",
+   "narrative": "One saga has Leif at the Norwegian court of King Olaf Tryggvason, where he took the new faith and was sent to bring it to Greenland. On that way home a storm drove him off course to an unknown shore. This version is the Saga of Erik the Red; the other main source tells it differently, and some scholars doubt the missionary commission altogether. The line from Trondheim to Greenland is drawn only as the usual passage.",
+   "positions": {
+    "leif": {
+     "at": [
+      10.395,
+      63.43
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -3.0,
+      63.4
+     ],
+     "text": "Alternative account: sails from Norway",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1000,
+    "month": 1,
+    "end": {
+     "year": 1000,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -15.0,
+     62.0
+    ],
+    "zoom": 3.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Norway",
+     "wikidata": "Q2196956",
+     "role": "Olaf's kingdom",
+     "show": true
+    },
+    {
+     "name": "Leif Erikson",
+     "wikidata": "Q42838",
+     "role": "Greenland chief's son"
+    }
+   ],
+   "features": {
+    "trondheim": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "greenland",
+   "title": "Home in the Eastern Settlement",
+   "time": "Summer 1000",
+   "narrative": "Leif grew up at his father's estate of Brattahlid in the Eastern Settlement, the colony Erik the Red had founded in Greenland. In the Saga of the Greenlanders he buys the ship of Bjarni Herjolfsson, who had sighted unknown coasts years before, and gathers thirty-five men. Erik was meant to go too but fell from his horse on the way to the ship, which was read as a bad omen, so Leif sailed without him.",
+   "positions": {
+    "leif": {
+     "at": [
+      -45.516,
+      61.156
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "leif",
+     "type": "sail",
+     "path": [
+      [
+       10.395,
+       63.43
+      ],
+      [
+       -3.0,
+       62.3
+      ],
+      [
+       -20.0,
+       62.2
+      ],
+      [
+       -35.0,
+       60.6
+      ],
+      [
+       -42.0,
+       59.3
+      ],
+      [
+       -44.8,
+       60.0
+      ],
+      [
+       -45.516,
+       61.156
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1000,
+    "month": 6,
+    "end": {
+     "year": 1000,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -35.0,
+     61.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Norse settlements in Greenland",
+     "wikidata": "Q16488964",
+     "role": "the colony",
+     "show": true
+    },
+    {
+     "name": "Erik the Red",
+     "wikidata": "Q172345",
+     "role": "father, stayed behind"
+    },
+    {
+     "name": "Bjarni Herjólfsson",
+     "wikidata": "Q355228",
+     "role": "sold the ship"
+    },
+    {
+     "name": "Leif Erikson",
+     "wikidata": "Q42838",
+     "role": "leader"
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       10.395,
+       63.43
+      ],
+      [
+       8.4259,
+       63.3475
+      ],
+      [
+       6.4699,
+       63.2379
+      ],
+      [
+       4.5305,
+       63.1018
+      ],
+      [
+       2.6109,
+       62.9394
+      ],
+      [
+       0.7141,
+       62.7513
+      ],
+      [
+       -1.157,
+       62.538
+      ],
+      [
+       -3.0,
+       62.3
+      ],
+      [
+       -4.8794,
+       62.3914
+      ],
+      [
+       -6.7687,
+       62.4574
+      ],
+      [
+       -8.6647,
+       62.4977
+      ],
+      [
+       -10.5642,
+       62.5123
+      ],
+      [
+       -12.4639,
+       62.5011
+      ],
+      [
+       -14.3605,
+       62.4641
+      ],
+      [
+       -16.2509,
+       62.4015
+      ],
+      [
+       -18.1317,
+       62.3134
+      ],
+      [
+       -20.0,
+       62.2
+      ],
+      [
+       -21.7338,
+       62.1054
+      ],
+      [
+       -23.4557,
+       61.9892
+      ],
+      [
+       -25.1632,
+       61.8517
+      ],
+      [
+       -26.8544,
+       61.6933
+      ],
+      [
+       -28.5272,
+       61.5142
+      ],
+      [
+       -30.1797,
+       61.3149
+      ],
+      [
+       -31.8103,
+       61.0958
+      ],
+      [
+       -33.4175,
+       60.8573
+      ],
+      [
+       -35.0,
+       60.6
+      ],
+      [
+       -36.4433,
+       60.37
+      ],
+      [
+       -37.8656,
+       60.1247
+      ],
+      [
+       -39.2663,
+       59.8643
+      ],
+      [
+       -40.6446,
+       59.5893
+      ],
+      [
+       -42.0,
+       59.3
+      ],
+      [
+       -43.3854,
+       59.6575
+      ],
+      [
+       -44.8,
+       60.0
+      ],
+      [
+       -45.1516,
+       60.5785
+      ],
+      [
+       -45.516,
+       61.156
+      ]
+     ]
+    },
+    "trondheim": {
+     "active": true
+    },
+    "brattahlid": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "helluland",
+   "title": "Flat-Rock Land",
+   "time": "Summer 1000",
+   "narrative": "Following Bjarni's course in reverse, Leif crossed the open sea to a coast of bare rock and ice that he named Helluland, Flat-Rock Land. He went ashore, found no grass, and judged the country of little use. Which coast this was is unsettled: southern Baffin Island is the usual guess, northern Labrador the other. The marker below is a stand-in for that uncertainty, not a surveyed landing.",
+   "positions": {
+    "leif": {
+     "at": [
+      -62.5,
+      66.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "leif",
+     "type": "sail",
+     "path": [
+      [
+       -45.516,
+       61.156
+      ],
+      [
+       -48.5,
+       60.8
+      ],
+      [
+       -54.0,
+       62.5
+      ],
+      [
+       -60.0,
+       65.0
+      ],
+      [
+       -62.5,
+       66.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1000,
+    "month": 8,
+    "end": {
+     "year": 1000,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -52.0,
+     62.5
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Leif Erikson",
+     "wikidata": "Q42838",
+     "role": "leader"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       10.395,
+       63.43
+      ],
+      [
+       8.4259,
+       63.3475
+      ],
+      [
+       6.4699,
+       63.2379
+      ],
+      [
+       4.5305,
+       63.1018
+      ],
+      [
+       2.6109,
+       62.9394
+      ],
+      [
+       0.7141,
+       62.7513
+      ],
+      [
+       -1.157,
+       62.538
+      ],
+      [
+       -3.0,
+       62.3
+      ],
+      [
+       -4.8794,
+       62.3914
+      ],
+      [
+       -6.7687,
+       62.4574
+      ],
+      [
+       -8.6647,
+       62.4977
+      ],
+      [
+       -10.5642,
+       62.5123
+      ],
+      [
+       -12.4639,
+       62.5011
+      ],
+      [
+       -14.3605,
+       62.4641
+      ],
+      [
+       -16.2509,
+       62.4015
+      ],
+      [
+       -18.1317,
+       62.3134
+      ],
+      [
+       -20.0,
+       62.2
+      ],
+      [
+       -21.7338,
+       62.1054
+      ],
+      [
+       -23.4557,
+       61.9892
+      ],
+      [
+       -25.1632,
+       61.8517
+      ],
+      [
+       -26.8544,
+       61.6933
+      ],
+      [
+       -28.5272,
+       61.5142
+      ],
+      [
+       -30.1797,
+       61.3149
+      ],
+      [
+       -31.8103,
+       61.0958
+      ],
+      [
+       -33.4175,
+       60.8573
+      ],
+      [
+       -35.0,
+       60.6
+      ],
+      [
+       -36.4433,
+       60.37
+      ],
+      [
+       -37.8656,
+       60.1247
+      ],
+      [
+       -39.2663,
+       59.8643
+      ],
+      [
+       -40.6446,
+       59.5893
+      ],
+      [
+       -42.0,
+       59.3
+      ],
+      [
+       -43.3854,
+       59.6575
+      ],
+      [
+       -44.8,
+       60.0
+      ],
+      [
+       -45.1516,
+       60.5785
+      ],
+      [
+       -45.516,
+       61.156
+      ],
+      [
+       -47.0164,
+       60.9862
+      ],
+      [
+       -48.5,
+       60.8
+      ],
+      [
+       -49.8185,
+       61.2454
+      ],
+      [
+       -51.1743,
+       61.6776
+      ],
+      [
+       -52.568,
+       62.096
+      ],
+      [
+       -54.0,
+       62.5
+      ],
+      [
+       -55.1166,
+       63.0193
+      ],
+      [
+       -56.2733,
+       63.5296
+      ],
+      [
+       -57.4717,
+       64.0301
+      ],
+      [
+       -58.7134,
+       64.5205
+      ],
+      [
+       -60.0,
+       65.0
+      ],
+      [
+       -61.2261,
+       65.5051
+      ],
+      [
+       -62.5,
+       66.0
+      ]
+     ]
+    },
+    "helluland": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "markland",
+   "title": "Forest Land",
+   "time": "Late summer 1000",
+   "narrative": "Turning south, the ship made a second landfall on a low, wooded coast with white sand beaches. Leif called it Markland, Forest Land. The saga stresses the timber, a resource Greenland lacked, but he did not stay. The usual reading places it on the Labrador coast near Cape Porcupine, though the sagas give no bearings that would let anyone fix it more tightly.",
+   "positions": {
+    "leif": {
+     "at": [
+      -56.0,
+      54.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "leif",
+     "type": "sail",
+     "path": [
+      [
+       -62.5,
+       66.0
+      ],
+      [
+       -60.5,
+       62.5
+      ],
+      [
+       -57.5,
+       58.0
+      ],
+      [
+       -56.0,
+       54.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1000,
+    "month": 8,
+    "end": {
+     "year": 1000,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -57.0,
+     58.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Leif Erikson",
+     "wikidata": "Q42838",
+     "role": "leader"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       10.395,
+       63.43
+      ],
+      [
+       8.4259,
+       63.3475
+      ],
+      [
+       6.4699,
+       63.2379
+      ],
+      [
+       4.5305,
+       63.1018
+      ],
+      [
+       2.6109,
+       62.9394
+      ],
+      [
+       0.7141,
+       62.7513
+      ],
+      [
+       -1.157,
+       62.538
+      ],
+      [
+       -3.0,
+       62.3
+      ],
+      [
+       -4.8794,
+       62.3914
+      ],
+      [
+       -6.7687,
+       62.4574
+      ],
+      [
+       -8.6647,
+       62.4977
+      ],
+      [
+       -10.5642,
+       62.5123
+      ],
+      [
+       -12.4639,
+       62.5011
+      ],
+      [
+       -14.3605,
+       62.4641
+      ],
+      [
+       -16.2509,
+       62.4015
+      ],
+      [
+       -18.1317,
+       62.3134
+      ],
+      [
+       -20.0,
+       62.2
+      ],
+      [
+       -21.7338,
+       62.1054
+      ],
+      [
+       -23.4557,
+       61.9892
+      ],
+      [
+       -25.1632,
+       61.8517
+      ],
+      [
+       -26.8544,
+       61.6933
+      ],
+      [
+       -28.5272,
+       61.5142
+      ],
+      [
+       -30.1797,
+       61.3149
+      ],
+      [
+       -31.8103,
+       61.0958
+      ],
+      [
+       -33.4175,
+       60.8573
+      ],
+      [
+       -35.0,
+       60.6
+      ],
+      [
+       -36.4433,
+       60.37
+      ],
+      [
+       -37.8656,
+       60.1247
+      ],
+      [
+       -39.2663,
+       59.8643
+      ],
+      [
+       -40.6446,
+       59.5893
+      ],
+      [
+       -42.0,
+       59.3
+      ],
+      [
+       -43.3854,
+       59.6575
+      ],
+      [
+       -44.8,
+       60.0
+      ],
+      [
+       -45.1516,
+       60.5785
+      ],
+      [
+       -45.516,
+       61.156
+      ],
+      [
+       -47.0164,
+       60.9862
+      ],
+      [
+       -48.5,
+       60.8
+      ],
+      [
+       -49.8185,
+       61.2454
+      ],
+      [
+       -51.1743,
+       61.6776
+      ],
+      [
+       -52.568,
+       62.096
+      ],
+      [
+       -54.0,
+       62.5
+      ],
+      [
+       -55.1166,
+       63.0193
+      ],
+      [
+       -56.2733,
+       63.5296
+      ],
+      [
+       -57.4717,
+       64.0301
+      ],
+      [
+       -58.7134,
+       64.5205
+      ],
+      [
+       -60.0,
+       65.0
+      ],
+      [
+       -61.2261,
+       65.5051
+      ],
+      [
+       -62.5,
+       66.0
+      ],
+      [
+       -62.0578,
+       65.3023
+      ],
+      [
+       -61.6384,
+       64.6033
+      ],
+      [
+       -61.24,
+       63.9032
+      ],
+      [
+       -60.861,
+       63.2021
+      ],
+      [
+       -60.5,
+       62.5
+      ],
+      [
+       -59.9397,
+       61.7549
+      ],
+      [
+       -59.406,
+       61.0077
+      ],
+      [
+       -58.8969,
+       60.2584
+      ],
+      [
+       -58.4105,
+       59.5073
+      ],
+      [
+       -57.9454,
+       58.7545
+      ],
+      [
+       -57.5,
+       58.0
+      ],
+      [
+       -57.1755,
+       57.2415
+      ],
+      [
+       -56.8641,
+       56.4822
+      ],
+      [
+       -56.5648,
+       55.7222
+      ],
+      [
+       -56.2771,
+       54.9614
+      ],
+      [
+       -56.0,
+       54.2
+      ]
+     ]
+    },
+    "helluland": {
+     "active": true
+    },
+    "markland": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "belle-isle",
+   "title": "Island and cape",
+   "time": "September 1000",
+   "narrative": "After two more days at sea with a north-east wind, the crew reached an island lying north of the mainland. They landed, drank the dew from the grass and found it sweet. Then they sailed into the sound between the island and a cape that stretched north from the mainland, and steered west around it. The article's tentative matches are Belle Isle and Cape Bauld, at the mouth of the Strait of Belle Isle.",
+   "positions": {
+    "leif": {
+     "at": [
+      -55.3,
+      51.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "leif",
+     "type": "sail",
+     "path": [
+      [
+       -56.0,
+       54.2
+      ],
+      [
+       -54.8,
+       52.6
+      ],
+      [
+       -54.9,
+       51.9
+      ],
+      [
+       -55.3,
+       51.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1000,
+    "month": 9,
+    "end": {
+     "year": 1000,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -55.5,
+     52.4
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Leif Erikson",
+     "wikidata": "Q42838",
+     "role": "leader"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       10.395,
+       63.43
+      ],
+      [
+       8.4259,
+       63.3475
+      ],
+      [
+       6.4699,
+       63.2379
+      ],
+      [
+       4.5305,
+       63.1018
+      ],
+      [
+       2.6109,
+       62.9394
+      ],
+      [
+       0.7141,
+       62.7513
+      ],
+      [
+       -1.157,
+       62.538
+      ],
+      [
+       -3.0,
+       62.3
+      ],
+      [
+       -4.8794,
+       62.3914
+      ],
+      [
+       -6.7687,
+       62.4574
+      ],
+      [
+       -8.6647,
+       62.4977
+      ],
+      [
+       -10.5642,
+       62.5123
+      ],
+      [
+       -12.4639,
+       62.5011
+      ],
+      [
+       -14.3605,
+       62.4641
+      ],
+      [
+       -16.2509,
+       62.4015
+      ],
+      [
+       -18.1317,
+       62.3134
+      ],
+      [
+       -20.0,
+       62.2
+      ],
+      [
+       -21.7338,
+       62.1054
+      ],
+      [
+       -23.4557,
+       61.9892
+      ],
+      [
+       -25.1632,
+       61.8517
+      ],
+      [
+       -26.8544,
+       61.6933
+      ],
+      [
+       -28.5272,
+       61.5142
+      ],
+      [
+       -30.1797,
+       61.3149
+      ],
+      [
+       -31.8103,
+       61.0958
+      ],
+      [
+       -33.4175,
+       60.8573
+      ],
+      [
+       -35.0,
+       60.6
+      ],
+      [
+       -36.4433,
+       60.37
+      ],
+      [
+       -37.8656,
+       60.1247
+      ],
+      [
+       -39.2663,
+       59.8643
+      ],
+      [
+       -40.6446,
+       59.5893
+      ],
+      [
+       -42.0,
+       59.3
+      ],
+      [
+       -43.3854,
+       59.6575
+      ],
+      [
+       -44.8,
+       60.0
+      ],
+      [
+       -45.1516,
+       60.5785
+      ],
+      [
+       -45.516,
+       61.156
+      ],
+      [
+       -47.0164,
+       60.9862
+      ],
+      [
+       -48.5,
+       60.8
+      ],
+      [
+       -49.8185,
+       61.2454
+      ],
+      [
+       -51.1743,
+       61.6776
+      ],
+      [
+       -52.568,
+       62.096
+      ],
+      [
+       -54.0,
+       62.5
+      ],
+      [
+       -55.1166,
+       63.0193
+      ],
+      [
+       -56.2733,
+       63.5296
+      ],
+      [
+       -57.4717,
+       64.0301
+      ],
+      [
+       -58.7134,
+       64.5205
+      ],
+      [
+       -60.0,
+       65.0
+      ],
+      [
+       -61.2261,
+       65.5051
+      ],
+      [
+       -62.5,
+       66.0
+      ],
+      [
+       -62.0578,
+       65.3023
+      ],
+      [
+       -61.6384,
+       64.6033
+      ],
+      [
+       -61.24,
+       63.9032
+      ],
+      [
+       -60.861,
+       63.2021
+      ],
+      [
+       -60.5,
+       62.5
+      ],
+      [
+       -59.9397,
+       61.7549
+      ],
+      [
+       -59.406,
+       61.0077
+      ],
+      [
+       -58.8969,
+       60.2584
+      ],
+      [
+       -58.4105,
+       59.5073
+      ],
+      [
+       -57.9454,
+       58.7545
+      ],
+      [
+       -57.5,
+       58.0
+      ],
+      [
+       -57.1755,
+       57.2415
+      ],
+      [
+       -56.8641,
+       56.4822
+      ],
+      [
+       -56.5648,
+       55.7222
+      ],
+      [
+       -56.2771,
+       54.9614
+      ],
+      [
+       -56.0,
+       54.2
+      ],
+      [
+       -55.3887,
+       53.4015
+      ],
+      [
+       -54.8,
+       52.6
+      ],
+      [
+       -54.9,
+       51.9
+      ],
+      [
+       -55.3,
+       51.7
+      ]
+     ]
+    },
+    "markland": {
+     "active": true
+    },
+    "bauld": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "landfall",
+   "title": "Leif's Booths",
+   "time": "Autumn 1000",
+   "narrative": "Where a river came down from a lake into the sea, the crew beached the ship, carried their sleeping skins ashore and decided to winter, since the land was mild and the water full of salmon. They built large houses, later remembered by Greenlanders as Leifsbudir, Leif's Booths. The Norse site at L'Anse aux Meadows on Newfoundland, dated to about 990 to 1050, is the leading candidate, perhaps one base among several.",
+   "positions": {
+    "leif": {
+     "at": [
+      -55.531,
+      51.595
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "leif",
+     "type": "sail",
+     "path": [
+      [
+       -55.3,
+       51.7
+      ],
+      [
+       -55.45,
+       51.68
+      ],
+      [
+       -55.531,
+       51.595
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1000,
+    "month": 10,
+    "end": {
+     "year": 1000,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -55.5,
+     51.9
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "L'Anse aux Meadows",
+     "wikidata": "Q189113",
+     "role": "likely site",
+     "show": false
+    },
+    {
+     "name": "Leif Erikson",
+     "wikidata": "Q42838",
+     "role": "leader"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       10.395,
+       63.43
+      ],
+      [
+       8.4259,
+       63.3475
+      ],
+      [
+       6.4699,
+       63.2379
+      ],
+      [
+       4.5305,
+       63.1018
+      ],
+      [
+       2.6109,
+       62.9394
+      ],
+      [
+       0.7141,
+       62.7513
+      ],
+      [
+       -1.157,
+       62.538
+      ],
+      [
+       -3.0,
+       62.3
+      ],
+      [
+       -4.8794,
+       62.3914
+      ],
+      [
+       -6.7687,
+       62.4574
+      ],
+      [
+       -8.6647,
+       62.4977
+      ],
+      [
+       -10.5642,
+       62.5123
+      ],
+      [
+       -12.4639,
+       62.5011
+      ],
+      [
+       -14.3605,
+       62.4641
+      ],
+      [
+       -16.2509,
+       62.4015
+      ],
+      [
+       -18.1317,
+       62.3134
+      ],
+      [
+       -20.0,
+       62.2
+      ],
+      [
+       -21.7338,
+       62.1054
+      ],
+      [
+       -23.4557,
+       61.9892
+      ],
+      [
+       -25.1632,
+       61.8517
+      ],
+      [
+       -26.8544,
+       61.6933
+      ],
+      [
+       -28.5272,
+       61.5142
+      ],
+      [
+       -30.1797,
+       61.3149
+      ],
+      [
+       -31.8103,
+       61.0958
+      ],
+      [
+       -33.4175,
+       60.8573
+      ],
+      [
+       -35.0,
+       60.6
+      ],
+      [
+       -36.4433,
+       60.37
+      ],
+      [
+       -37.8656,
+       60.1247
+      ],
+      [
+       -39.2663,
+       59.8643
+      ],
+      [
+       -40.6446,
+       59.5893
+      ],
+      [
+       -42.0,
+       59.3
+      ],
+      [
+       -43.3854,
+       59.6575
+      ],
+      [
+       -44.8,
+       60.0
+      ],
+      [
+       -45.1516,
+       60.5785
+      ],
+      [
+       -45.516,
+       61.156
+      ],
+      [
+       -47.0164,
+       60.9862
+      ],
+      [
+       -48.5,
+       60.8
+      ],
+      [
+       -49.8185,
+       61.2454
+      ],
+      [
+       -51.1743,
+       61.6776
+      ],
+      [
+       -52.568,
+       62.096
+      ],
+      [
+       -54.0,
+       62.5
+      ],
+      [
+       -55.1166,
+       63.0193
+      ],
+      [
+       -56.2733,
+       63.5296
+      ],
+      [
+       -57.4717,
+       64.0301
+      ],
+      [
+       -58.7134,
+       64.5205
+      ],
+      [
+       -60.0,
+       65.0
+      ],
+      [
+       -61.2261,
+       65.5051
+      ],
+      [
+       -62.5,
+       66.0
+      ],
+      [
+       -62.0578,
+       65.3023
+      ],
+      [
+       -61.6384,
+       64.6033
+      ],
+      [
+       -61.24,
+       63.9032
+      ],
+      [
+       -60.861,
+       63.2021
+      ],
+      [
+       -60.5,
+       62.5
+      ],
+      [
+       -59.9397,
+       61.7549
+      ],
+      [
+       -59.406,
+       61.0077
+      ],
+      [
+       -58.8969,
+       60.2584
+      ],
+      [
+       -58.4105,
+       59.5073
+      ],
+      [
+       -57.9454,
+       58.7545
+      ],
+      [
+       -57.5,
+       58.0
+      ],
+      [
+       -57.1755,
+       57.2415
+      ],
+      [
+       -56.8641,
+       56.4822
+      ],
+      [
+       -56.5648,
+       55.7222
+      ],
+      [
+       -56.2771,
+       54.9614
+      ],
+      [
+       -56.0,
+       54.2
+      ],
+      [
+       -55.3887,
+       53.4015
+      ],
+      [
+       -54.8,
+       52.6
+      ],
+      [
+       -54.9,
+       51.9
+      ],
+      [
+       -55.3,
+       51.7
+      ]
+     ]
+    },
+    "lanse": {
+     "active": true
+    },
+    "vinland": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "winter",
+   "title": "Vines and the foster father",
+   "time": "Winter 1000-1001",
+   "narrative": "Leif split the men into parties that explored by day and came home by night, never going so far that they could not return. One evening his foster father Tyrker was missing. He turned up laughing and speaking in his native tongue, and then announced that he had found vines and grapes. Leif named the country Vinland. Some scholars regard Tyrker, like Leif's missionary errand, as a literary figure rather than a recorded person.",
+   "notes": [
+    {
+     "at": [
+      -55.2,
+      52.05
+     ],
+     "text": "Grapes, timber, salmon",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1000,
+    "month": 11,
+    "end": {
+     "year": 1001,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -55.5,
+     51.9
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Leif Erikson",
+     "wikidata": "Q42838",
+     "role": "leader"
+    }
+   ],
+   "features": {
+    "vinland": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "departure",
+   "title": "Back across the sea",
+   "time": "Spring 1001",
+   "narrative": "In spring Leif loaded the ship with timber and vines and sailed for Greenland. On the way he sighted a reef with men clinging to it, a shipwrecked Icelander and his crew, and took them aboard. The saga says this rescue, together with the later Christian mission, earned him the name Leif the Lucky. He never went back to Vinland, though other Greenlanders and Icelanders did.",
+   "positions": {
+    "leif": {
+     "at": [
+      -48.5,
+      57.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "leif",
+     "type": "sail",
+     "path": [
+      [
+       -55.531,
+       51.595
+      ],
+      [
+       -52.5,
+       53.0
+      ],
+      [
+       -48.5,
+       57.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -51.5,
+      53.9
+     ],
+     "text": "Castaways rescued",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1001,
+    "month": 4,
+    "end": {
+     "year": 1001,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -50.0,
+     56.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Leif Erikson",
+     "wikidata": "Q42838",
+     "role": "leader"
+    }
+   ],
+   "features": {
+    "route2": {
+     "active": true,
+     "line": [
+      [
+       -55.3,
+       51.7
+      ],
+      [
+       -54.3849,
+       52.1406
+      ],
+      [
+       -53.4517,
+       52.5741
+      ],
+      [
+       -52.5,
+       53.0
+      ],
+      [
+       -51.8869,
+       53.6754
+      ],
+      [
+       -51.2538,
+       54.3476
+      ],
+      [
+       -50.5998,
+       55.0164
+      ],
+      [
+       -49.9236,
+       55.6815
+      ],
+      [
+       -49.2241,
+       56.3428
+      ],
+      [
+       -48.5,
+       57.0
+      ],
+      [
+       -47.6724,
+       57.6588
+      ],
+      [
+       -46.8143,
+       58.3119
+      ],
+      [
+       -45.9241,
+       58.9591
+      ],
+      [
+       -45.0,
+       59.6
+      ],
+      [
+       -44.8,
+       60.0
+      ],
+      [
+       -45.1516,
+       60.5785
+      ],
+      [
+       -45.516,
+       61.156
+      ]
+     ]
+    },
+    "vinland": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "home",
+   "title": "Return to Brattahlid",
+   "time": "Summer 1001",
+   "narrative": "The ship came back into Eiriksfjord and Leif brought his cargo and the rescued crew to the family farm. The news of a mild, wooded land to the west spread through the colony and prompted further voyages by others, among them his brother Thorvald and later Thorfinn Karlsefni; the dates and order of those expeditions are not tied down here and lie outside this story.",
+   "positions": {
+    "leif": {
+     "at": [
+      -45.516,
+      61.156
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "leif",
+     "type": "sail",
+     "path": [
+      [
+       -48.5,
+       57.0
+      ],
+      [
+       -45.0,
+       59.6
+      ],
+      [
+       -44.8,
+       60.0
+      ],
+      [
+       -45.516,
+       61.156
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1001,
+    "month": 6,
+    "end": {
+     "year": 1001,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -45.0,
+     60.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Norse settlements in Greenland",
+     "wikidata": "Q16488964",
+     "role": "the colony",
+     "show": true
+    },
+    {
+     "name": "Leif Erikson",
+     "wikidata": "Q42838",
+     "role": "returned chief's son"
+    }
+   ],
+   "features": {
+    "route2": {
+     "active": true,
+     "line": [
+      [
+       -55.3,
+       51.7
+      ],
+      [
+       -54.3849,
+       52.1406
+      ],
+      [
+       -53.4517,
+       52.5741
+      ],
+      [
+       -52.5,
+       53.0
+      ],
+      [
+       -51.8869,
+       53.6754
+      ],
+      [
+       -51.2538,
+       54.3476
+      ],
+      [
+       -50.5998,
+       55.0164
+      ],
+      [
+       -49.9236,
+       55.6815
+      ],
+      [
+       -49.2241,
+       56.3428
+      ],
+      [
+       -48.5,
+       57.0
+      ],
+      [
+       -47.6724,
+       57.6588
+      ],
+      [
+       -46.8143,
+       58.3119
+      ],
+      [
+       -45.9241,
+       58.9591
+      ],
+      [
+       -45.0,
+       59.6
+      ],
+      [
+       -44.8,
+       60.0
+      ],
+      [
+       -45.1516,
+       60.5785
+      ],
+      [
+       -45.516,
+       61.156
+      ]
+     ]
+    },
+    "brattahlid": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "chief",
+   "title": "Chief of Greenland",
+   "time": "Winter 1001 to 1003",
+   "narrative": "The winter after the voyage Erik the Red died, shortly after 1000 by the article's reckoning, and Leif became paramount chief of the Greenland settlements. He is last mentioned alive in 1018 and by 1025 his son Thorkell held the chieftaincy, so Leif probably died in Greenland between those dates. The sources place no later voyage by him, and the grave and exact death are unknown.",
+   "positions": {
+    "leif": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1001,
+    "month": 12,
+    "end": {
+     "year": 1003,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -45.5,
+     61.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Norse settlements in Greenland",
+     "wikidata": "Q16488964",
+     "role": "his chiefdom",
+     "show": true
+    },
+    {
+     "name": "Erik the Red",
+     "wikidata": "Q172345",
+     "role": "died"
+    },
+    {
+     "name": "Leif Erikson",
+     "wikidata": "Q42838",
+     "role": "paramount chief"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       10.395,
+       63.43
+      ],
+      [
+       8.4259,
+       63.3475
+      ],
+      [
+       6.4699,
+       63.2379
+      ],
+      [
+       4.5305,
+       63.1018
+      ],
+      [
+       2.6109,
+       62.9394
+      ],
+      [
+       0.7141,
+       62.7513
+      ],
+      [
+       -1.157,
+       62.538
+      ],
+      [
+       -3.0,
+       62.3
+      ],
+      [
+       -4.8794,
+       62.3914
+      ],
+      [
+       -6.7687,
+       62.4574
+      ],
+      [
+       -8.6647,
+       62.4977
+      ],
+      [
+       -10.5642,
+       62.5123
+      ],
+      [
+       -12.4639,
+       62.5011
+      ],
+      [
+       -14.3605,
+       62.4641
+      ],
+      [
+       -16.2509,
+       62.4015
+      ],
+      [
+       -18.1317,
+       62.3134
+      ],
+      [
+       -20.0,
+       62.2
+      ],
+      [
+       -21.7338,
+       62.1054
+      ],
+      [
+       -23.4557,
+       61.9892
+      ],
+      [
+       -25.1632,
+       61.8517
+      ],
+      [
+       -26.8544,
+       61.6933
+      ],
+      [
+       -28.5272,
+       61.5142
+      ],
+      [
+       -30.1797,
+       61.3149
+      ],
+      [
+       -31.8103,
+       61.0958
+      ],
+      [
+       -33.4175,
+       60.8573
+      ],
+      [
+       -35.0,
+       60.6
+      ],
+      [
+       -36.4433,
+       60.37
+      ],
+      [
+       -37.8656,
+       60.1247
+      ],
+      [
+       -39.2663,
+       59.8643
+      ],
+      [
+       -40.6446,
+       59.5893
+      ],
+      [
+       -42.0,
+       59.3
+      ],
+      [
+       -43.3854,
+       59.6575
+      ],
+      [
+       -44.8,
+       60.0
+      ],
+      [
+       -45.1516,
+       60.5785
+      ],
+      [
+       -45.516,
+       61.156
+      ],
+      [
+       -47.0164,
+       60.9862
+      ],
+      [
+       -48.5,
+       60.8
+      ],
+      [
+       -49.8185,
+       61.2454
+      ],
+      [
+       -51.1743,
+       61.6776
+      ],
+      [
+       -52.568,
+       62.096
+      ],
+      [
+       -54.0,
+       62.5
+      ],
+      [
+       -55.1166,
+       63.0193
+      ],
+      [
+       -56.2733,
+       63.5296
+      ],
+      [
+       -57.4717,
+       64.0301
+      ],
+      [
+       -58.7134,
+       64.5205
+      ],
+      [
+       -60.0,
+       65.0
+      ],
+      [
+       -61.2261,
+       65.5051
+      ],
+      [
+       -62.5,
+       66.0
+      ],
+      [
+       -62.0578,
+       65.3023
+      ],
+      [
+       -61.6384,
+       64.6033
+      ],
+      [
+       -61.24,
+       63.9032
+      ],
+      [
+       -60.861,
+       63.2021
+      ],
+      [
+       -60.5,
+       62.5
+      ],
+      [
+       -59.9397,
+       61.7549
+      ],
+      [
+       -59.406,
+       61.0077
+      ],
+      [
+       -58.8969,
+       60.2584
+      ],
+      [
+       -58.4105,
+       59.5073
+      ],
+      [
+       -57.9454,
+       58.7545
+      ],
+      [
+       -57.5,
+       58.0
+      ],
+      [
+       -57.1755,
+       57.2415
+      ],
+      [
+       -56.8641,
+       56.4822
+      ],
+      [
+       -56.5648,
+       55.7222
+      ],
+      [
+       -56.2771,
+       54.9614
+      ],
+      [
+       -56.0,
+       54.2
+      ],
+      [
+       -55.3887,
+       53.4015
+      ],
+      [
+       -54.8,
+       52.6
+      ],
+      [
+       -54.9,
+       51.9
+      ],
+      [
+       -55.3,
+       51.7
+      ]
+     ]
+    },
+    "route2": {
+     "active": true,
+     "line": [
+      [
+       -55.3,
+       51.7
+      ],
+      [
+       -54.3849,
+       52.1406
+      ],
+      [
+       -53.4517,
+       52.5741
+      ],
+      [
+       -52.5,
+       53.0
+      ],
+      [
+       -51.8869,
+       53.6754
+      ],
+      [
+       -51.2538,
+       54.3476
+      ],
+      [
+       -50.5998,
+       55.0164
+      ],
+      [
+       -49.9236,
+       55.6815
+      ],
+      [
+       -49.2241,
+       56.3428
+      ],
+      [
+       -48.5,
+       57.0
+      ],
+      [
+       -47.6724,
+       57.6588
+      ],
+      [
+       -46.8143,
+       58.3119
+      ],
+      [
+       -45.9241,
+       58.9591
+      ],
+      [
+       -45.0,
+       59.6
+      ],
+      [
+       -44.8,
+       60.0
+      ],
+      [
+       -45.1516,
+       60.5785
+      ],
+      [
+       -45.516,
+       61.156
+      ]
+     ]
+    },
+    "brattahlid": {
+     "active": true
+    },
+    "vinland": {
+     "active": true
+    },
+    "lanse": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

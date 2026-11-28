@@ -1,0 +1,4001 @@
+{
+ "schema": 3,
+ "slug": "francisco-vazquez-de-coronado",
+ "kind": "exploration",
+ "entity": {
+  "name": "Francisco Vázquez de Coronado",
+  "wikidata": "Q271974"
+ },
+ "title": "Coronado's expedition to Cíbola and Quivira, 1540–1542",
+ "date_label": "1540–1542",
+ "year": 1540,
+ "period": {
+  "start": {
+   "year": 1540,
+   "month": 2
+  },
+  "end": {
+   "year": 1542,
+   "month": 4
+  }
+ },
+ "camera": {
+  "center": [
+   -105.0,
+   31.0
+  ],
+  "zoom": 4.0
+ },
+ "intro": "In February 1540 Francisco Vázquez de Coronado, governor of Nueva Galicia, led a large expedition north from Compostela to find the Seven Cities of Cíbola, reported by Friar Marcos de Niza. It marched through Sonora and southern Arizona to the Zuni pueblo of Hawikuh and found only a village. Detachments reached the Grand Canyon and the Colorado River, the army wintered on the Rio Grande, and a Native guide called the Turk led it across the Llano Estacado to Quivira in central Kansas. There too he found no gold. Coronado returned to Mexico in 1542, ruined, and he was later charged over the treatment of the Tiguex pueblos. The story follows the army and its detachments.",
+ "outcome": "The expedition found no wealthy cities, ruined Coronado financially, and produced the first European accounts of the Grand Canyon, the Pueblos and the southern Plains.",
+ "uncertainty": "Every route line is reconstructed, as are Chichilticalli, the valley of Corazones, Tusayan, the Tiguex/Coofor site and the Colorado mouth; the dates of the scouting parties are loose. Historians disagree on the final leg to Zuni (Arizona or New Mexico side) and on where the Teyas camp was; this map uses Blanco Canyon, Texas. Quivira is placed around Lyons, Kansas, from archaeology. The Quivira region and Alarcón's sea track are generalised. The Wikipedia article does not date Hawikuh, so the step is given as a summer span.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Expedition route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#2563eb",
+   "label": "Alarcón's sea voyage",
+   "style": "line"
+  },
+  {
+   "swatch": "#16a34a",
+   "label": "Quivira (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Francisco Vázquez de Coronado — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Francisco_V%C3%A1zquez_de_Coronado",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "s",
+   "name": "Spanish expedition",
+   "color": "#b45309",
+   "polity": {
+    "name": "New Spain",
+    "wikidata": "Q170603"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "army",
+   "side": "s",
+   "kind": "army",
+   "label": "Coronado's army"
+  },
+  {
+   "id": "fleet",
+   "side": "s",
+   "kind": "fleet",
+   "label": "Alarcón's ships"
+  },
+  {
+   "id": "cardenas",
+   "side": "s",
+   "kind": "expedition",
+   "label": "Cárdenas's party"
+  },
+  {
+   "id": "diaz",
+   "side": "s",
+   "kind": "expedition",
+   "label": "Díaz's party"
+  }
+ ],
+ "features": [
+  {
+   "id": "compostela",
+   "kind": "town",
+   "label": "Compostela",
+   "at": [
+    -104.899,
+    21.238
+   ],
+   "active": false,
+   "entity": {
+    "name": "Compostela"
+   }
+  },
+  {
+   "id": "culiacan",
+   "kind": "town",
+   "label": "San Miguel de Culiacán",
+   "at": [
+    -107.393,
+    24.798
+   ],
+   "active": false,
+   "entity": {
+    "name": "Culiacán",
+    "wikidata": "Q211760"
+   }
+  },
+  {
+   "id": "mexico",
+   "kind": "city",
+   "label": "Mexico City",
+   "at": [
+    -99.133,
+    19.433
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mexico City",
+    "wikidata": "Q1489"
+   }
+  },
+  {
+   "id": "hawikuh",
+   "kind": "town",
+   "label": "Hawikuh (Cíbola)",
+   "at": [
+    -108.984,
+    34.932
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hawikuh"
+   }
+  },
+  {
+   "id": "tiguex",
+   "kind": "town",
+   "label": "Tiguex pueblos (Coofor)",
+   "at": [
+    -106.55,
+    35.3
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tiguex"
+   }
+  },
+  {
+   "id": "pecos",
+   "kind": "town",
+   "label": "Cicuye (Pecos)",
+   "at": [
+    -105.69,
+    35.551
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pecos Pueblo"
+   }
+  },
+  {
+   "id": "quivira",
+   "kind": "town",
+   "label": "Quivira",
+   "at": [
+    -98.202,
+    38.345
+   ],
+   "active": false,
+   "entity": {
+    "name": "Quivira"
+   }
+  },
+  {
+   "id": "tabas",
+   "kind": "town",
+   "label": "Tabas / Harahey",
+   "at": [
+    -97.6,
+    38.55
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tabas"
+   }
+  },
+  {
+   "id": "chichil",
+   "kind": "site",
+   "label": "Chichilticalli",
+   "at": [
+    -109.4,
+    32.0
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chichilticalli"
+   }
+  },
+  {
+   "id": "corazones",
+   "kind": "site",
+   "label": "Valley of Corazones",
+   "at": [
+    -110.6,
+    29.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Corazones"
+   }
+  },
+  {
+   "id": "canyon",
+   "kind": "site",
+   "label": "South Rim of the Grand Canyon",
+   "at": [
+    -112.096,
+    36.098
+   ],
+   "active": false,
+   "entity": {
+    "name": "Grand Canyon"
+   }
+  },
+  {
+   "id": "blanco",
+   "kind": "site",
+   "label": "Teyas camp (Blanco Canyon?)",
+   "at": [
+    -101.242,
+    33.802
+   ],
+   "active": false,
+   "entity": {
+    "name": "Blanco Canyon"
+   }
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Coronado's march to Cíbola and the Rio Grande",
+   "line": [
+    [
+     -104.899,
+     21.238
+    ],
+    [
+     -105.0381,
+     21.5106
+    ],
+    [
+     -105.1778,
+     21.7832
+    ],
+    [
+     -105.318,
+     22.0556
+    ],
+    [
+     -105.4587,
+     22.3278
+    ],
+    [
+     -105.6,
+     22.6
+    ],
+    [
+     -105.8236,
+     22.8755
+    ],
+    [
+     -106.0482,
+     23.1506
+    ],
+    [
+     -106.2736,
+     23.4255
+    ],
+    [
+     -106.5,
+     23.7
+    ],
+    [
+     -106.7218,
+     23.975
+    ],
+    [
+     -106.9446,
+     24.2497
+    ],
+    [
+     -107.1683,
+     24.524
+    ],
+    [
+     -107.393,
+     24.798
+    ],
+    [
+     -107.5423,
+     25.0987
+    ],
+    [
+     -107.6923,
+     25.3993
+    ],
+    [
+     -107.8431,
+     25.6997
+    ],
+    [
+     -107.9946,
+     26.0
+    ],
+    [
+     -108.1469,
+     26.3001
+    ],
+    [
+     -108.3,
+     26.6
+    ],
+    [
+     -108.4152,
+     26.8836
+    ],
+    [
+     -108.5309,
+     27.1671
+    ],
+    [
+     -108.6473,
+     27.4504
+    ],
+    [
+     -108.7643,
+     27.7337
+    ],
+    [
+     -108.8818,
+     28.0169
+    ],
+    [
+     -109.0,
+     28.3
+    ],
+    [
+     -109.2632,
+     28.568
+    ],
+    [
+     -109.5278,
+     28.8354
+    ],
+    [
+     -109.7938,
+     29.1024
+    ],
+    [
+     -110.0611,
+     29.3688
+    ],
+    [
+     -110.3298,
+     29.6347
+    ],
+    [
+     -110.6,
+     29.9
+    ],
+    [
+     -110.5256,
+     30.1751
+    ],
+    [
+     -110.4508,
+     30.4501
+    ],
+    [
+     -110.3756,
+     30.7251
+    ],
+    [
+     -110.3,
+     31.0
+    ],
+    [
+     -110.1504,
+     31.2501
+    ],
+    [
+     -110.0,
+     31.5
+    ],
+    [
+     -109.7008,
+     31.7504
+    ],
+    [
+     -109.4,
+     32.0
+    ],
+    [
+     -109.3211,
+     32.3001
+    ],
+    [
+     -109.2416,
+     32.6002
+    ],
+    [
+     -109.1616,
+     32.9002
+    ],
+    [
+     -109.0811,
+     33.2001
+    ],
+    [
+     -109.0,
+     33.5
+    ],
+    [
+     -108.9961,
+     33.858
+    ],
+    [
+     -108.9921,
+     34.216
+    ],
+    [
+     -108.9881,
+     34.574
+    ],
+    [
+     -108.984,
+     34.932
+    ],
+    [
+     -108.5899,
+     34.9893
+    ],
+    [
+     -108.1952,
+     35.0453
+    ],
+    [
+     -107.8,
+     35.1
+    ],
+    [
+     -107.384,
+     35.1681
+    ],
+    [
+     -106.9673,
+     35.2348
+    ],
+    [
+     -106.55,
+     35.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Cárdenas to the Grand Canyon",
+   "line": [
+    [
+     -108.984,
+     34.932
+    ],
+    [
+     -109.2887,
+     35.0221
+    ],
+    [
+     -109.594,
+     35.1114
+    ],
+    [
+     -109.9,
+     35.2
+    ],
+    [
+     -110.1322,
+     35.4004
+    ],
+    [
+     -110.3655,
+     35.6005
+    ],
+    [
+     -110.6,
+     35.8
+    ],
+    [
+     -110.9995,
+     35.9007
+    ],
+    [
+     -111.4,
+     36.0
+    ],
+    [
+     -111.7478,
+     36.0495
+    ],
+    [
+     -112.096,
+     36.098
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route3",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Díaz to the Colorado",
+   "line": [
+    [
+     -110.6,
+     29.9
+    ],
+    [
+     -110.8775,
+     30.1212
+    ],
+    [
+     -111.1562,
+     30.3418
+    ],
+    [
+     -111.4362,
+     30.5618
+    ],
+    [
+     -111.7175,
+     30.7812
+    ],
+    [
+     -112.0,
+     31.0
+    ],
+    [
+     -112.2578,
+     31.201
+    ],
+    [
+     -112.5167,
+     31.4016
+    ],
+    [
+     -112.7767,
+     31.6016
+    ],
+    [
+     -113.0378,
+     31.8011
+    ],
+    [
+     -113.3,
+     32.0
+    ],
+    [
+     -113.623,
+     32.1837
+    ],
+    [
+     -113.9474,
+     32.3667
+    ],
+    [
+     -114.273,
+     32.5488
+    ],
+    [
+     -114.6,
+     32.73
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route4",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "To Quivira",
+   "line": [
+    [
+     -106.55,
+     35.3
+    ],
+    [
+     -106.2639,
+     35.3843
+    ],
+    [
+     -105.9773,
+     35.468
+    ],
+    [
+     -105.69,
+     35.551
+    ],
+    [
+     -105.3502,
+     35.4427
+    ],
+    [
+     -105.0112,
+     35.3334
+    ],
+    [
+     -104.6732,
+     35.2232
+    ],
+    [
+     -104.3362,
+     35.1121
+    ],
+    [
+     -104.0,
+     35.0
+    ],
+    [
+     -103.6494,
+     34.9515
+    ],
+    [
+     -103.2991,
+     34.902
+    ],
+    [
+     -102.9494,
+     34.8515
+    ],
+    [
+     -102.6,
+     34.8
+    ],
+    [
+     -102.3258,
+     34.6016
+    ],
+    [
+     -102.0529,
+     34.4026
+    ],
+    [
+     -101.7813,
+     34.203
+    ],
+    [
+     -101.511,
+     34.0028
+    ],
+    [
+     -101.242,
+     33.802
+    ],
+    [
+     -101.1515,
+     34.1354
+    ],
+    [
+     -101.0602,
+     34.4687
+    ],
+    [
+     -100.9682,
+     34.802
+    ],
+    [
+     -100.8755,
+     35.1352
+    ],
+    [
+     -100.782,
+     35.4683
+    ],
+    [
+     -100.6877,
+     35.8013
+    ],
+    [
+     -100.5926,
+     36.1343
+    ],
+    [
+     -100.4967,
+     36.4672
+    ],
+    [
+     -100.4,
+     36.8
+    ],
+    [
+     -100.2734,
+     37.1178
+    ],
+    [
+     -100.1457,
+     37.4355
+    ],
+    [
+     -100.017,
+     37.753
+    ],
+    [
+     -99.6564,
+     37.8736
+    ],
+    [
+     -99.2945,
+     37.9931
+    ],
+    [
+     -98.9315,
+     38.1116
+    ],
+    [
+     -98.5673,
+     38.2288
+    ],
+    [
+     -98.202,
+     38.345
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route5",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Return to Tiguex",
+   "line": [
+    [
+     -98.202,
+     38.345
+    ],
+    [
+     -98.5673,
+     38.2288
+    ],
+    [
+     -98.9315,
+     38.1116
+    ],
+    [
+     -99.2945,
+     37.9931
+    ],
+    [
+     -99.6564,
+     37.8736
+    ],
+    [
+     -100.017,
+     37.753
+    ],
+    [
+     -100.3059,
+     37.5046
+    ],
+    [
+     -100.5929,
+     37.2555
+    ],
+    [
+     -100.878,
+     37.0058
+    ],
+    [
+     -101.1613,
+     36.7553
+    ],
+    [
+     -101.4427,
+     36.5042
+    ],
+    [
+     -101.7222,
+     36.2524
+    ],
+    [
+     -102.0,
+     36.0
+    ],
+    [
+     -102.412,
+     35.9557
+    ],
+    [
+     -102.8235,
+     35.91
+    ],
+    [
+     -103.2346,
+     35.8629
+    ],
+    [
+     -103.6451,
+     35.8144
+    ],
+    [
+     -104.0552,
+     35.7645
+    ],
+    [
+     -104.4647,
+     35.7132
+    ],
+    [
+     -104.8737,
+     35.6605
+    ],
+    [
+     -105.2821,
+     35.6064
+    ],
+    [
+     -105.69,
+     35.551
+    ],
+    [
+     -105.9773,
+     35.468
+    ],
+    [
+     -106.2639,
+     35.3843
+    ],
+    [
+     -106.55,
+     35.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route6",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Home to Mexico",
+   "line": [
+    [
+     -106.55,
+     35.3
+    ],
+    [
+     -106.9572,
+     35.2421
+    ],
+    [
+     -107.3638,
+     35.1827
+    ],
+    [
+     -107.7697,
+     35.1221
+    ],
+    [
+     -108.1751,
+     35.0601
+    ],
+    [
+     -108.5799,
+     34.9967
+    ],
+    [
+     -108.984,
+     34.932
+    ],
+    [
+     -109.0316,
+     34.6063
+    ],
+    [
+     -109.0789,
+     34.2806
+    ],
+    [
+     -109.1258,
+     33.9548
+    ],
+    [
+     -109.1724,
+     33.6291
+    ],
+    [
+     -109.2186,
+     33.3033
+    ],
+    [
+     -109.2644,
+     32.9775
+    ],
+    [
+     -109.3099,
+     32.6517
+    ],
+    [
+     -109.3551,
+     32.3258
+    ],
+    [
+     -109.4,
+     32.0
+    ],
+    [
+     -109.5747,
+     31.7007
+    ],
+    [
+     -109.7483,
+     31.4011
+    ],
+    [
+     -109.9208,
+     31.1014
+    ],
+    [
+     -110.0922,
+     30.8014
+    ],
+    [
+     -110.2625,
+     30.5011
+    ],
+    [
+     -110.4318,
+     30.2007
+    ],
+    [
+     -110.6,
+     29.9
+    ],
+    [
+     -110.4028,
+     29.602
+    ],
+    [
+     -110.2068,
+     29.3037
+    ],
+    [
+     -110.0119,
+     29.0052
+    ],
+    [
+     -109.8181,
+     28.7063
+    ],
+    [
+     -109.6254,
+     28.4072
+    ],
+    [
+     -109.4339,
+     28.1078
+    ],
+    [
+     -109.2433,
+     27.8081
+    ],
+    [
+     -109.0539,
+     27.5082
+    ],
+    [
+     -108.8655,
+     27.208
+    ],
+    [
+     -108.678,
+     26.9076
+    ],
+    [
+     -108.4916,
+     26.6069
+    ],
+    [
+     -108.3062,
+     26.306
+    ],
+    [
+     -108.1217,
+     26.0049
+    ],
+    [
+     -107.9381,
+     25.7035
+    ],
+    [
+     -107.7555,
+     25.4019
+    ],
+    [
+     -107.5738,
+     25.1001
+    ],
+    [
+     -107.393,
+     24.798
+    ],
+    [
+     -107.18,
+     24.5029
+    ],
+    [
+     -106.968,
+     24.2074
+    ],
+    [
+     -106.7569,
+     23.9117
+    ],
+    [
+     -106.5469,
+     23.6157
+    ],
+    [
+     -106.3377,
+     23.3194
+    ],
+    [
+     -106.1295,
+     23.0229
+    ],
+    [
+     -105.9223,
+     22.7261
+    ],
+    [
+     -105.7159,
+     22.429
+    ],
+    [
+     -105.5104,
+     22.1316
+    ],
+    [
+     -105.3057,
+     21.834
+    ],
+    [
+     -105.1019,
+     21.5361
+    ],
+    [
+     -104.899,
+     21.238
+    ],
+    [
+     -104.5347,
+     21.1308
+    ],
+    [
+     -104.1709,
+     21.0229
+    ],
+    [
+     -103.8076,
+     20.9142
+    ],
+    [
+     -103.4449,
+     20.8047
+    ],
+    [
+     -103.0826,
+     20.6944
+    ],
+    [
+     -102.7209,
+     20.5834
+    ],
+    [
+     -102.3598,
+     20.4717
+    ],
+    [
+     -101.9992,
+     20.3592
+    ],
+    [
+     -101.639,
+     20.2459
+    ],
+    [
+     -101.2795,
+     20.1319
+    ],
+    [
+     -100.9204,
+     20.0172
+    ],
+    [
+     -100.5619,
+     19.9018
+    ],
+    [
+     -100.2039,
+     19.7857
+    ],
+    [
+     -99.8464,
+     19.6688
+    ],
+    [
+     -99.4894,
+     19.5513
+    ],
+    [
+     -99.133,
+     19.433
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "seaonly",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Alarcón's voyage",
+   "line": [
+    [
+     -105.3,
+     20.8
+    ],
+    [
+     -105.4739,
+     21.1003
+    ],
+    [
+     -105.6486,
+     21.4004
+    ],
+    [
+     -105.8239,
+     21.7003
+    ],
+    [
+     -106.0,
+     22.0
+    ],
+    [
+     -106.2682,
+     22.2296
+    ],
+    [
+     -106.5372,
+     22.4587
+    ],
+    [
+     -106.8071,
+     22.6874
+    ],
+    [
+     -107.078,
+     22.9156
+    ],
+    [
+     -107.3497,
+     23.1434
+    ],
+    [
+     -107.6224,
+     23.3707
+    ],
+    [
+     -107.896,
+     23.5975
+    ],
+    [
+     -108.1705,
+     23.8239
+    ],
+    [
+     -108.4461,
+     24.0498
+    ],
+    [
+     -108.7225,
+     24.2751
+    ],
+    [
+     -109.0,
+     24.5
+    ],
+    [
+     -109.2193,
+     24.7758
+    ],
+    [
+     -109.4397,
+     25.0512
+    ],
+    [
+     -109.661,
+     25.3263
+    ],
+    [
+     -109.8833,
+     25.6011
+    ],
+    [
+     -110.1066,
+     25.8755
+    ],
+    [
+     -110.331,
+     26.1496
+    ],
+    [
+     -110.5565,
+     26.4233
+    ],
+    [
+     -110.783,
+     26.6967
+    ],
+    [
+     -111.0106,
+     26.9698
+    ],
+    [
+     -111.2393,
+     27.2424
+    ],
+    [
+     -111.4691,
+     27.5147
+    ],
+    [
+     -111.7001,
+     27.7866
+    ],
+    [
+     -111.9322,
+     28.0581
+    ],
+    [
+     -112.1655,
+     28.3293
+    ],
+    [
+     -112.4,
+     28.6
+    ],
+    [
+     -112.5959,
+     28.901
+    ],
+    [
+     -112.7929,
+     29.2018
+    ],
+    [
+     -112.9911,
+     29.5022
+    ],
+    [
+     -113.1904,
+     29.8024
+    ],
+    [
+     -113.391,
+     30.1023
+    ],
+    [
+     -113.5927,
+     30.4018
+    ],
+    [
+     -113.7957,
+     30.7011
+    ],
+    [
+     -114.0,
+     31.0
+    ],
+    [
+     -114.2652,
+     31.2672
+    ],
+    [
+     -114.5318,
+     31.5339
+    ],
+    [
+     -114.8,
+     31.8
+    ],
+    [
+     -114.7338,
+     32.11
+    ],
+    [
+     -114.6671,
+     32.42
+    ],
+    [
+     -114.6,
+     32.73
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "quiviraxt",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Quivira (central Kansas)",
+   "area": [
+    [
+     -98.8991,
+     38.2151
+    ],
+    [
+     -98.9949,
+     38.2375
+    ],
+    [
+     -99.0686,
+     38.3235
+    ],
+    [
+     -99.0696,
+     38.7261
+    ],
+    [
+     -98.9967,
+     38.8119
+    ],
+    [
+     -98.9009,
+     38.8349
+    ],
+    [
+     -97.8991,
+     38.8349
+    ],
+    [
+     -97.8033,
+     38.8119
+    ],
+    [
+     -97.7559,
+     38.7746
+    ],
+    [
+     -97.7271,
+     38.6999
+    ],
+    [
+     -97.728,
+     38.3499
+    ],
+    [
+     -97.7573,
+     38.2747
+    ],
+    [
+     -97.8051,
+     38.2375
+    ],
+    [
+     -97.9009,
+     38.2151
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  }
+ ],
+ "steps": [
+  {
+   "id": "depart",
+   "title": "Setting out from Compostela",
+   "time": "February 1540",
+   "narrative": "Francisco Vázquez de Coronado, governor of Nueva Galicia, left Compostela on 23 February 1540 at the head of about 400 Europeans, between 1,300 and 2,000 Mexican Indian allies, four Franciscans and a crowd of slaves, relatives and servants. Viceroy Mendoza and the governor had sunk large sums into the venture, and he had borrowed 70,000 pesos against his wife's estates. The goal was Cíbola, the golden city that Friar Marcos de Niza claimed to have glimpsed. A second party, under Hernando de Alarcón, was to carry the bulk of the supplies by sea up the Gulf of California.",
+   "positions": {
+    "army": {
+     "at": [
+      -105.3,
+      21.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -104.899,
+       21.238
+      ],
+      [
+       -105.3,
+       21.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1540,
+    "month": 2
+   },
+   "camera": {
+    "center": [
+     -106.0,
+     23.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "role": "the viceroyalty that sent the expedition",
+     "show": true
+    },
+    {
+     "name": "Nueva Galicia",
+     "wikidata": "Q2437292",
+     "role": "the province Coronado governed",
+     "show": true
+    },
+    {
+     "name": "Antonio de Mendoza",
+     "wikidata": "Q441300",
+     "role": "viceroy and co-investor"
+    },
+    {
+     "name": "Marcos de Niza",
+     "wikidata": "Q690830",
+     "role": "friar whose report prompted it"
+    }
+   ],
+   "features": {
+    "compostela": {
+     "active": true
+    },
+    "route": {
+     "active": true,
+     "line": [
+      [
+       -104.899,
+       21.238
+      ],
+      [
+       -105.0991,
+       21.5191
+      ],
+      [
+       -105.3,
+       21.8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "culiacan",
+   "title": "Culiacán, the last Spanish town",
+   "time": "March–April 1540",
+   "narrative": "Coronado followed the Sinaloa coast north and reached San Miguel de Culiacán about 28 March, the northernmost Spanish settlement. Melchior Díaz, who had ridden toward Cíbola the previous autumn, warned that the country ahead could not feed a large body of men and animals. Coronado therefore split the force into small groups and timed their departures so that pasture and water could recover between them. He left Culiacán on 22 April with the quick horsemen and foot soldiers, the heavy baggage following later.",
+   "positions": {
+    "army": {
+     "at": [
+      -107.393,
+      24.798
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -105.3,
+       21.8
+      ],
+      [
+       -105.6,
+       22.6
+      ],
+      [
+       -106.5,
+       23.7
+      ],
+      [
+       -107.393,
+       24.798
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1540,
+    "month": 3,
+    "end": {
+     "year": 1540,
+     "month": 4
+    }
+   },
+   "entities": [
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "show": true
+    },
+    {
+     "name": "Melchor Díaz",
+     "wikidata": "Q1376778",
+     "role": "scouted the trail"
+    }
+   ],
+   "features": {
+    "culiacan": {
+     "active": true
+    },
+    "route": {
+     "line": [
+      [
+       -104.899,
+       21.238
+      ],
+      [
+       -105.0381,
+       21.5106
+      ],
+      [
+       -105.1778,
+       21.7832
+      ],
+      [
+       -105.318,
+       22.0556
+      ],
+      [
+       -105.4587,
+       22.3278
+      ],
+      [
+       -105.6,
+       22.6
+      ],
+      [
+       -105.8236,
+       22.8755
+      ],
+      [
+       -106.0482,
+       23.1506
+      ],
+      [
+       -106.2736,
+       23.4255
+      ],
+      [
+       -106.5,
+       23.7
+      ],
+      [
+       -106.7218,
+       23.975
+      ],
+      [
+       -106.9446,
+       24.2497
+      ],
+      [
+       -107.1683,
+       24.524
+      ],
+      [
+       -107.393,
+       24.798
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "trail",
+   "title": "North through Sonora to Chichilticalli",
+   "time": "Spring–summer 1540",
+   "narrative": "From Culiacán the vanguard worked up the river valleys, crossing from the Sinaloa to the Yaqui and then the Sonora, which it followed nearly to its head before finding a pass in the Huachuca Mountains. It then went north along a stream in what is now Arizona, probably the San Pedro, to Chichilticalli at the edge of the wilderness. In September Díaz stayed at San Jerónimo in the valley of Corazones with seventy or eighty of the weakest men. The exact line of the final stretch is debated, since recent fieldwork puts it nearer the New Mexico side.",
+   "positions": {
+    "army": {
+     "at": [
+      -109.4,
+      32.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -107.393,
+       24.798
+      ],
+      [
+       -108.3,
+       26.6
+      ],
+      [
+       -109.0,
+       28.3
+      ],
+      [
+       -110.6,
+       29.9
+      ],
+      [
+       -110.6,
+       29.9
+      ],
+      [
+       -110.3,
+       31.0
+      ],
+      [
+       -110.0,
+       31.5
+      ],
+      [
+       -109.4,
+       32.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1540,
+    "month": 5,
+    "end": {
+     "year": 1540,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -109.0,
+     29.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       -104.899,
+       21.238
+      ],
+      [
+       -105.0381,
+       21.5106
+      ],
+      [
+       -105.1778,
+       21.7832
+      ],
+      [
+       -105.318,
+       22.0556
+      ],
+      [
+       -105.4587,
+       22.3278
+      ],
+      [
+       -105.6,
+       22.6
+      ],
+      [
+       -105.8236,
+       22.8755
+      ],
+      [
+       -106.0482,
+       23.1506
+      ],
+      [
+       -106.2736,
+       23.4255
+      ],
+      [
+       -106.5,
+       23.7
+      ],
+      [
+       -106.7218,
+       23.975
+      ],
+      [
+       -106.9446,
+       24.2497
+      ],
+      [
+       -107.1683,
+       24.524
+      ],
+      [
+       -107.393,
+       24.798
+      ],
+      [
+       -107.5423,
+       25.0987
+      ],
+      [
+       -107.6923,
+       25.3993
+      ],
+      [
+       -107.8431,
+       25.6997
+      ],
+      [
+       -107.9946,
+       26.0
+      ],
+      [
+       -108.1469,
+       26.3001
+      ],
+      [
+       -108.3,
+       26.6
+      ],
+      [
+       -108.4152,
+       26.8836
+      ],
+      [
+       -108.5309,
+       27.1671
+      ],
+      [
+       -108.6473,
+       27.4504
+      ],
+      [
+       -108.7643,
+       27.7337
+      ],
+      [
+       -108.8818,
+       28.0169
+      ],
+      [
+       -109.0,
+       28.3
+      ],
+      [
+       -109.2632,
+       28.568
+      ],
+      [
+       -109.5278,
+       28.8354
+      ],
+      [
+       -109.7938,
+       29.1024
+      ],
+      [
+       -110.0611,
+       29.3688
+      ],
+      [
+       -110.3298,
+       29.6347
+      ],
+      [
+       -110.6,
+       29.9
+      ],
+      [
+       -110.5256,
+       30.1751
+      ],
+      [
+       -110.4508,
+       30.4501
+      ],
+      [
+       -110.3756,
+       30.7251
+      ],
+      [
+       -110.3,
+       31.0
+      ],
+      [
+       -110.1504,
+       31.2501
+      ],
+      [
+       -110.0,
+       31.5
+      ],
+      [
+       -109.7008,
+       31.7504
+      ],
+      [
+       -109.4,
+       32.0
+      ]
+     ]
+    },
+    "chichil": {
+     "active": true
+    },
+    "corazones": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "hawikuh",
+   "title": "Hawikuh: Cíbola is a Zuni village",
+   "time": "Summer 1540",
+   "narrative": "Near starvation, the vanguard came up the Zuni River and demanded entry to Hawikuh. The residents refused and the Spaniards attacked, Coronado being injured in a skirmish that was all the conquest of Cíbola amounted to. There was no golden city, only nondescript pueblos, and the soldiers blamed Marcos de Niza, whom Coronado sent back to New Spain in disgrace. The army stayed some weeks at Zuni while scouting parties went out in several directions.",
+   "positions": {
+    "army": {
+     "at": [
+      -108.984,
+      34.932
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -109.4,
+       32.0
+      ],
+      [
+       -109.0,
+       33.5
+      ],
+      [
+       -108.984,
+       34.932
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1540,
+    "month": 7,
+    "end": {
+     "year": 1540,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -109.5,
+     34.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "show": true
+    },
+    {
+     "name": "Marcos de Niza",
+     "wikidata": "Q690830",
+     "role": "sent home in disgrace"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       -104.899,
+       21.238
+      ],
+      [
+       -105.0381,
+       21.5106
+      ],
+      [
+       -105.1778,
+       21.7832
+      ],
+      [
+       -105.318,
+       22.0556
+      ],
+      [
+       -105.4587,
+       22.3278
+      ],
+      [
+       -105.6,
+       22.6
+      ],
+      [
+       -105.8236,
+       22.8755
+      ],
+      [
+       -106.0482,
+       23.1506
+      ],
+      [
+       -106.2736,
+       23.4255
+      ],
+      [
+       -106.5,
+       23.7
+      ],
+      [
+       -106.7218,
+       23.975
+      ],
+      [
+       -106.9446,
+       24.2497
+      ],
+      [
+       -107.1683,
+       24.524
+      ],
+      [
+       -107.393,
+       24.798
+      ],
+      [
+       -107.5423,
+       25.0987
+      ],
+      [
+       -107.6923,
+       25.3993
+      ],
+      [
+       -107.8431,
+       25.6997
+      ],
+      [
+       -107.9946,
+       26.0
+      ],
+      [
+       -108.1469,
+       26.3001
+      ],
+      [
+       -108.3,
+       26.6
+      ],
+      [
+       -108.4152,
+       26.8836
+      ],
+      [
+       -108.5309,
+       27.1671
+      ],
+      [
+       -108.6473,
+       27.4504
+      ],
+      [
+       -108.7643,
+       27.7337
+      ],
+      [
+       -108.8818,
+       28.0169
+      ],
+      [
+       -109.0,
+       28.3
+      ],
+      [
+       -109.2632,
+       28.568
+      ],
+      [
+       -109.5278,
+       28.8354
+      ],
+      [
+       -109.7938,
+       29.1024
+      ],
+      [
+       -110.0611,
+       29.3688
+      ],
+      [
+       -110.3298,
+       29.6347
+      ],
+      [
+       -110.6,
+       29.9
+      ],
+      [
+       -110.5256,
+       30.1751
+      ],
+      [
+       -110.4508,
+       30.4501
+      ],
+      [
+       -110.3756,
+       30.7251
+      ],
+      [
+       -110.3,
+       31.0
+      ],
+      [
+       -110.1504,
+       31.2501
+      ],
+      [
+       -110.0,
+       31.5
+      ],
+      [
+       -109.7008,
+       31.7504
+      ],
+      [
+       -109.4,
+       32.0
+      ],
+      [
+       -109.3211,
+       32.3001
+      ],
+      [
+       -109.2416,
+       32.6002
+      ],
+      [
+       -109.1616,
+       32.9002
+      ],
+      [
+       -109.0811,
+       33.2001
+      ],
+      [
+       -109.0,
+       33.5
+      ],
+      [
+       -108.9961,
+       33.858
+      ],
+      [
+       -108.9921,
+       34.216
+      ],
+      [
+       -108.9881,
+       34.574
+      ],
+      [
+       -108.984,
+       34.932
+      ]
+     ]
+    },
+    "hawikuh": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "alarcon",
+   "title": "Alarcón's ships up the Gulf",
+   "time": "Summer 1540",
+   "narrative": "The sea party under Hernando de Alarcón sailed up the Gulf of California and then ascended the Colorado River in boats. It was meant to meet the main body but the distance to Cíbola was too great. Alarcón hauled some supplies upstream, then buried them with a note in a bottle and turned back, because worms were eating holes in his boats. The route and timing of the voyage are not placed in detail by the article; the line here is a generalised reconstruction.",
+   "positions": {
+    "fleet": {
+     "at": [
+      -114.6,
+      32.73
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       -105.3,
+       20.8
+      ],
+      [
+       -106.0,
+       22.0
+      ],
+      [
+       -109.0,
+       24.5
+      ],
+      [
+       -112.4,
+       28.6
+      ],
+      [
+       -114.0,
+       31.0
+      ],
+      [
+       -114.8,
+       31.8
+      ],
+      [
+       -114.6,
+       32.73
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1540,
+    "month": 8,
+    "end": {
+     "year": 1540,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -110.0,
+     27.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Hernando de Alarcón",
+     "wikidata": "Q685297",
+     "role": "commanded the supply ships"
+    }
+   ],
+   "features": {
+    "seaonly": {
+     "active": true,
+     "line": [
+      [
+       -105.3,
+       20.8
+      ],
+      [
+       -105.4739,
+       21.1003
+      ],
+      [
+       -105.6486,
+       21.4004
+      ],
+      [
+       -105.8239,
+       21.7003
+      ],
+      [
+       -106.0,
+       22.0
+      ],
+      [
+       -106.2682,
+       22.2296
+      ],
+      [
+       -106.5372,
+       22.4587
+      ],
+      [
+       -106.8071,
+       22.6874
+      ],
+      [
+       -107.078,
+       22.9156
+      ],
+      [
+       -107.3497,
+       23.1434
+      ],
+      [
+       -107.6224,
+       23.3707
+      ],
+      [
+       -107.896,
+       23.5975
+      ],
+      [
+       -108.1705,
+       23.8239
+      ],
+      [
+       -108.4461,
+       24.0498
+      ],
+      [
+       -108.7225,
+       24.2751
+      ],
+      [
+       -109.0,
+       24.5
+      ],
+      [
+       -109.2193,
+       24.7758
+      ],
+      [
+       -109.4397,
+       25.0512
+      ],
+      [
+       -109.661,
+       25.3263
+      ],
+      [
+       -109.8833,
+       25.6011
+      ],
+      [
+       -110.1066,
+       25.8755
+      ],
+      [
+       -110.331,
+       26.1496
+      ],
+      [
+       -110.5565,
+       26.4233
+      ],
+      [
+       -110.783,
+       26.6967
+      ],
+      [
+       -111.0106,
+       26.9698
+      ],
+      [
+       -111.2393,
+       27.2424
+      ],
+      [
+       -111.4691,
+       27.5147
+      ],
+      [
+       -111.7001,
+       27.7866
+      ],
+      [
+       -111.9322,
+       28.0581
+      ],
+      [
+       -112.1655,
+       28.3293
+      ],
+      [
+       -112.4,
+       28.6
+      ],
+      [
+       -112.5959,
+       28.901
+      ],
+      [
+       -112.7929,
+       29.2018
+      ],
+      [
+       -112.9911,
+       29.5022
+      ],
+      [
+       -113.1904,
+       29.8024
+      ],
+      [
+       -113.391,
+       30.1023
+      ],
+      [
+       -113.5927,
+       30.4018
+      ],
+      [
+       -113.7957,
+       30.7011
+      ],
+      [
+       -114.0,
+       31.0
+      ],
+      [
+       -114.2652,
+       31.2672
+      ],
+      [
+       -114.5318,
+       31.5339
+      ],
+      [
+       -114.8,
+       31.8
+      ],
+      [
+       -114.7338,
+       32.11
+      ],
+      [
+       -114.6671,
+       32.42
+      ],
+      [
+       -114.6,
+       32.73
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "canyon",
+   "title": "Tusayan and the Grand Canyon",
+   "time": "Late summer 1540",
+   "narrative": "From Zuni Pedro de Tovar went northwest to the Hopi towns, called Tusayan, where force was again used to enter a village. They held no gold either, but the Spaniards heard of a great river to the west. Coronado then sent García López de Cárdenas, who returned to the Hopi for guides and supplies and reached the South Rim of the Grand Canyon, the first outsiders to see it. They failed to climb down to the Colorado, so the river could not link up with Alarcón.",
+   "positions": {
+    "fleet": {
+     "state": "hidden"
+    },
+    "cardenas": {
+     "at": [
+      -112.096,
+      36.098
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cardenas",
+     "type": "explore",
+     "path": [
+      [
+       -108.984,
+       34.932
+      ],
+      [
+       -109.9,
+       35.2
+      ],
+      [
+       -110.6,
+       35.8
+      ],
+      [
+       -111.4,
+       36.0
+      ],
+      [
+       -112.096,
+       36.098
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1540,
+    "month": 9,
+    "end": {
+     "year": 1540,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -110.5,
+     35.5
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "García López de Cárdenas",
+     "wikidata": "Q961953",
+     "role": "reached the Grand Canyon"
+    }
+   ],
+   "features": {
+    "canyon": {
+     "active": true
+    },
+    "route2": {
+     "active": true,
+     "line": [
+      [
+       -108.984,
+       34.932
+      ],
+      [
+       -109.2887,
+       35.0221
+      ],
+      [
+       -109.594,
+       35.1114
+      ],
+      [
+       -109.9,
+       35.2
+      ],
+      [
+       -110.1322,
+       35.4004
+      ],
+      [
+       -110.3655,
+       35.6005
+      ],
+      [
+       -110.6,
+       35.8
+      ],
+      [
+       -110.9995,
+       35.9007
+      ],
+      [
+       -111.4,
+       36.0
+      ],
+      [
+       -111.7478,
+       36.0495
+      ],
+      [
+       -112.096,
+       36.098
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "diaz",
+   "title": "Díaz at the Colorado and Gila",
+   "time": "Autumn 1540",
+   "narrative": "Melchior Díaz left Corazones and travelled north-west to the junction of the Colorado and Gila rivers. Local people, probably Cocomaricopa, told him that Alarcón's sailors had buried supplies and a note. Díaz recovered them and called the stream the Tizón, the Firebrand River, from the burning sticks people carried for warmth. He died on the way back to the valley of Corazones. The note ended the hope of a sea connection with the army.",
+   "positions": {
+    "cardenas": {
+     "state": "hidden"
+    },
+    "diaz": {
+     "at": [
+      -114.6,
+      32.73
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "diaz",
+     "type": "explore",
+     "path": [
+      [
+       -110.6,
+       29.9
+      ],
+      [
+       -112.0,
+       31.0
+      ],
+      [
+       -113.3,
+       32.0
+      ],
+      [
+       -114.6,
+       32.73
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1540,
+    "month": 10,
+    "end": {
+     "year": 1540,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -112.0,
+     31.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Melchor Díaz",
+     "wikidata": "Q1376778",
+     "role": "reached the Colorado overland"
+    }
+   ],
+   "features": {
+    "route3": {
+     "active": true,
+     "line": [
+      [
+       -110.6,
+       29.9
+      ],
+      [
+       -110.8775,
+       30.1212
+      ],
+      [
+       -111.1562,
+       30.3418
+      ],
+      [
+       -111.4362,
+       30.5618
+      ],
+      [
+       -111.7175,
+       30.7812
+      ],
+      [
+       -112.0,
+       31.0
+      ],
+      [
+       -112.2578,
+       31.201
+      ],
+      [
+       -112.5167,
+       31.4016
+      ],
+      [
+       -112.7767,
+       31.6016
+      ],
+      [
+       -113.0378,
+       31.8011
+      ],
+      [
+       -113.3,
+       32.0
+      ],
+      [
+       -113.623,
+       32.1837
+      ],
+      [
+       -113.9474,
+       32.3667
+      ],
+      [
+       -114.273,
+       32.5488
+      ],
+      [
+       -114.6,
+       32.73
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "tiguex",
+   "title": "Winter on the Rio Grande: the Tiguex War",
+   "time": "Winter 1540–41",
+   "narrative": "Hernando de Alvarado found villages along the Rio Grande, and Coronado took one, Coofor near present Bernalillo, as winter quarters. Over the winter the army came into conflict with the river pueblos. The brutal Tiguex War destroyed the Tiguex pueblos and killed hundreds of Native Americans. The Spaniards also captured a Wichita woman called Big Eyes, once enslaved by the Tiguex, who became a guide. The Rio Grande camp was to be the expedition's base for the rest of its stay.",
+   "positions": {
+    "diaz": {
+     "state": "hidden"
+    },
+    "army": {
+     "at": [
+      -106.55,
+      35.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -108.984,
+       34.932
+      ],
+      [
+       -107.8,
+       35.1
+      ],
+      [
+       -106.55,
+       35.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1540,
+    "month": 11,
+    "end": {
+     "year": 1541,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -107.0,
+     35.4
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       -104.899,
+       21.238
+      ],
+      [
+       -105.0381,
+       21.5106
+      ],
+      [
+       -105.1778,
+       21.7832
+      ],
+      [
+       -105.318,
+       22.0556
+      ],
+      [
+       -105.4587,
+       22.3278
+      ],
+      [
+       -105.6,
+       22.6
+      ],
+      [
+       -105.8236,
+       22.8755
+      ],
+      [
+       -106.0482,
+       23.1506
+      ],
+      [
+       -106.2736,
+       23.4255
+      ],
+      [
+       -106.5,
+       23.7
+      ],
+      [
+       -106.7218,
+       23.975
+      ],
+      [
+       -106.9446,
+       24.2497
+      ],
+      [
+       -107.1683,
+       24.524
+      ],
+      [
+       -107.393,
+       24.798
+      ],
+      [
+       -107.5423,
+       25.0987
+      ],
+      [
+       -107.6923,
+       25.3993
+      ],
+      [
+       -107.8431,
+       25.6997
+      ],
+      [
+       -107.9946,
+       26.0
+      ],
+      [
+       -108.1469,
+       26.3001
+      ],
+      [
+       -108.3,
+       26.6
+      ],
+      [
+       -108.4152,
+       26.8836
+      ],
+      [
+       -108.5309,
+       27.1671
+      ],
+      [
+       -108.6473,
+       27.4504
+      ],
+      [
+       -108.7643,
+       27.7337
+      ],
+      [
+       -108.8818,
+       28.0169
+      ],
+      [
+       -109.0,
+       28.3
+      ],
+      [
+       -109.2632,
+       28.568
+      ],
+      [
+       -109.5278,
+       28.8354
+      ],
+      [
+       -109.7938,
+       29.1024
+      ],
+      [
+       -110.0611,
+       29.3688
+      ],
+      [
+       -110.3298,
+       29.6347
+      ],
+      [
+       -110.6,
+       29.9
+      ],
+      [
+       -110.5256,
+       30.1751
+      ],
+      [
+       -110.4508,
+       30.4501
+      ],
+      [
+       -110.3756,
+       30.7251
+      ],
+      [
+       -110.3,
+       31.0
+      ],
+      [
+       -110.1504,
+       31.2501
+      ],
+      [
+       -110.0,
+       31.5
+      ],
+      [
+       -109.7008,
+       31.7504
+      ],
+      [
+       -109.4,
+       32.0
+      ],
+      [
+       -109.3211,
+       32.3001
+      ],
+      [
+       -109.2416,
+       32.6002
+      ],
+      [
+       -109.1616,
+       32.9002
+      ],
+      [
+       -109.0811,
+       33.2001
+      ],
+      [
+       -109.0,
+       33.5
+      ],
+      [
+       -108.9961,
+       33.858
+      ],
+      [
+       -108.9921,
+       34.216
+      ],
+      [
+       -108.9881,
+       34.574
+      ],
+      [
+       -108.984,
+       34.932
+      ],
+      [
+       -108.5899,
+       34.9893
+      ],
+      [
+       -108.1952,
+       35.0453
+      ],
+      [
+       -107.8,
+       35.1
+      ],
+      [
+       -107.384,
+       35.1681
+      ],
+      [
+       -106.9673,
+       35.2348
+      ],
+      [
+       -106.55,
+       35.3
+      ]
+     ]
+    },
+    "tiguex": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "llano",
+   "title": "The Turk and the Llano Estacado",
+   "time": "Spring 1541",
+   "narrative": "An informant the Spanish called the Turk described a rich land named Quivira far to the east, and in spring 1541 Coronado led his army, friars and allies onto the Great Plains. He probably crossed the Llano Estacado in the Texas Panhandle, a flat, featureless country where men and horses were lost, and he felt swallowed by the sea. He saw bison herds beyond counting, and met nomadic Querechos, thought to be Apache, who showed no awe of the Spanish or their horses. The Turk may have been trying to lose the army on the plains.",
+   "positions": {
+    "army": {
+     "at": [
+      -102.6,
+      34.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "explore",
+     "path": [
+      [
+       -106.55,
+       35.3
+      ],
+      [
+       -105.69,
+       35.551
+      ],
+      [
+       -104.0,
+       35.0
+      ],
+      [
+       -102.6,
+       34.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1541,
+    "month": 4,
+    "end": {
+     "year": 1541,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -103.0,
+     35.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "show": true
+    }
+   ],
+   "features": {
+    "route4": {
+     "active": true,
+     "line": [
+      [
+       -106.55,
+       35.3
+      ],
+      [
+       -106.2639,
+       35.3843
+      ],
+      [
+       -105.9773,
+       35.468
+      ],
+      [
+       -105.69,
+       35.551
+      ],
+      [
+       -105.3502,
+       35.4427
+      ],
+      [
+       -105.0112,
+       35.3334
+      ],
+      [
+       -104.6732,
+       35.2232
+      ],
+      [
+       -104.3362,
+       35.1121
+      ],
+      [
+       -104.0,
+       35.0
+      ],
+      [
+       -103.6494,
+       34.9515
+      ],
+      [
+       -103.2991,
+       34.902
+      ],
+      [
+       -102.9494,
+       34.8515
+      ],
+      [
+       -102.6,
+       34.8
+      ]
+     ]
+    },
+    "pecos": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "teyas",
+   "title": "The Teyas of the canyon country",
+   "time": "Summer 1541",
+   "narrative": "Descending from the Llano into canyon country, the army met the Teyas, enemies of the Querechos and also bison hunters, who lived among streams, plums and walnuts. An old blind man said he had met four others like the Spaniards, probably Cabeza de Vaca and his companions. A hailstorm shredded tents and smashed pottery. Crossbow points and horseshoe nails found in Blanco Canyon in Texas suggest a campsite there, though others place the Teyas elsewhere. A guide named Ysopete then said Quivira lay to the north.",
+   "positions": {
+    "army": {
+     "at": [
+      -101.242,
+      33.802
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "explore",
+     "path": [
+      [
+       -102.6,
+       34.8
+      ],
+      [
+       -101.242,
+       33.802
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1541,
+    "month": 6,
+    "end": {
+     "year": 1541,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -101.5,
+     34.5
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "show": true
+    }
+   ],
+   "features": {
+    "route4": {
+     "line": [
+      [
+       -106.55,
+       35.3
+      ],
+      [
+       -106.2639,
+       35.3843
+      ],
+      [
+       -105.9773,
+       35.468
+      ],
+      [
+       -105.69,
+       35.551
+      ],
+      [
+       -105.3502,
+       35.4427
+      ],
+      [
+       -105.0112,
+       35.3334
+      ],
+      [
+       -104.6732,
+       35.2232
+      ],
+      [
+       -104.3362,
+       35.1121
+      ],
+      [
+       -104.0,
+       35.0
+      ],
+      [
+       -103.6494,
+       34.9515
+      ],
+      [
+       -103.2991,
+       34.902
+      ],
+      [
+       -102.9494,
+       34.8515
+      ],
+      [
+       -102.6,
+       34.8
+      ],
+      [
+       -102.3258,
+       34.6016
+      ],
+      [
+       -102.0529,
+       34.4026
+      ],
+      [
+       -101.7813,
+       34.203
+      ],
+      [
+       -101.511,
+       34.0028
+      ],
+      [
+       -101.242,
+       33.802
+      ]
+     ]
+    },
+    "blanco": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "quivira",
+   "title": "Quivira in Kansas",
+   "time": "29 July 1541",
+   "narrative": "Doubting that fortune lay ahead, Coronado sent most of the force back to New Mexico and went on with about forty Spanish soldiers and priests plus an unknown number of Indian allies. After more than thirty days he reached a river larger than any he had seen, the Arkansas, probably near Dodge City. Following it northeast, he reached Quivira itself on 29 July 1541. Archaeology places it in central Kansas, around Lyons, Cow Creek and the Little Arkansas. Its people, likely ancestors of the Wichita, lived in straw-thatched villages and grew corn, beans and squash.",
+   "positions": {
+    "army": {
+     "at": [
+      -98.202,
+      38.345
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "explore",
+     "path": [
+      [
+       -101.242,
+       33.802
+      ],
+      [
+       -100.8,
+       35.6
+      ],
+      [
+       -100.4,
+       36.8
+      ],
+      [
+       -100.017,
+       37.753
+      ],
+      [
+       -98.202,
+       38.345
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1541,
+    "month": 7,
+    "end": {
+     "year": 1541,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -100.0,
+     37.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "show": true
+    }
+   ],
+   "features": {
+    "route4": {
+     "line": [
+      [
+       -106.55,
+       35.3
+      ],
+      [
+       -106.2639,
+       35.3843
+      ],
+      [
+       -105.9773,
+       35.468
+      ],
+      [
+       -105.69,
+       35.551
+      ],
+      [
+       -105.3502,
+       35.4427
+      ],
+      [
+       -105.0112,
+       35.3334
+      ],
+      [
+       -104.6732,
+       35.2232
+      ],
+      [
+       -104.3362,
+       35.1121
+      ],
+      [
+       -104.0,
+       35.0
+      ],
+      [
+       -103.6494,
+       34.9515
+      ],
+      [
+       -103.2991,
+       34.902
+      ],
+      [
+       -102.9494,
+       34.8515
+      ],
+      [
+       -102.6,
+       34.8
+      ],
+      [
+       -102.3258,
+       34.6016
+      ],
+      [
+       -102.0529,
+       34.4026
+      ],
+      [
+       -101.7813,
+       34.203
+      ],
+      [
+       -101.511,
+       34.0028
+      ],
+      [
+       -101.242,
+       33.802
+      ],
+      [
+       -101.1515,
+       34.1354
+      ],
+      [
+       -101.0602,
+       34.4687
+      ],
+      [
+       -100.9682,
+       34.802
+      ],
+      [
+       -100.8755,
+       35.1352
+      ],
+      [
+       -100.782,
+       35.4683
+      ],
+      [
+       -100.6877,
+       35.8013
+      ],
+      [
+       -100.5926,
+       36.1343
+      ],
+      [
+       -100.4967,
+       36.4672
+      ],
+      [
+       -100.4,
+       36.8
+      ],
+      [
+       -100.2734,
+       37.1178
+      ],
+      [
+       -100.1457,
+       37.4355
+      ],
+      [
+       -100.017,
+       37.753
+      ],
+      [
+       -99.6564,
+       37.8736
+      ],
+      [
+       -99.2945,
+       37.9931
+      ],
+      [
+       -98.9315,
+       38.1116
+      ],
+      [
+       -98.5673,
+       38.2288
+      ],
+      [
+       -98.202,
+       38.345
+      ]
+     ]
+    },
+    "quiviraxt": {
+     "active": true,
+     "state": "contested"
+    },
+    "quivira": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "harahey",
+   "title": "No gold in Quivira or Harahey",
+   "time": "August 1541",
+   "narrative": "Coronado stayed twenty-five days among the Quivirans, finding only a copper pendant as proof of wealth. He was guided to the far edge, Tabas, probably on the Smoky Hill River, where the lord of Harahey, a Caddoan people probably related to the Pawnee, came with two hundred followers. They were not rich either. Before turning back Coronado had the Turk garroted. In later memory the Turk's false tale, which led the army away from the pueblos, is treated as a hero's deceit.",
+   "positions": {
+    "army": {
+     "at": [
+      -97.6,
+      38.55
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "explore",
+     "path": [
+      [
+       -98.202,
+       38.345
+      ],
+      [
+       -97.6,
+       38.55
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1541,
+    "month": 8,
+    "end": {
+     "year": 1541,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -98.5,
+     38.4
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "show": true
+    }
+   ],
+   "features": {
+    "tabas": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "return",
+   "title": "Back to the Rio Grande",
+   "time": "Autumn 1541 – March 1542",
+   "narrative": "The party returned to Tiguex and wintered. After the winter, probably in March 1542, Coronado was badly hurt in a fall from his horse, a fall that the chronicler Castañeda recorded. During a long convalescence he and the men decided to go home. Two friars, Juan de Padilla among them, stayed behind in New Mexico when the soldiers left. The hope of finding a richer kingdom beyond Quivira had been given up, and the injured commander no longer had the will to press on.",
+   "positions": {
+    "army": {
+     "at": [
+      -106.55,
+      35.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -97.6,
+       38.55
+      ],
+      [
+       -100.017,
+       37.753
+      ],
+      [
+       -102.0,
+       36.0
+      ],
+      [
+       -105.69,
+       35.551
+      ],
+      [
+       -106.55,
+       35.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1541,
+    "month": 10,
+    "end": {
+     "year": 1542,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -102.0,
+     36.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Juan de Padilla",
+     "wikidata": "Q6301304",
+     "role": "friar who stayed behind"
+    }
+   ],
+   "features": {
+    "route5": {
+     "active": true,
+     "line": [
+      [
+       -98.202,
+       38.345
+      ],
+      [
+       -98.5673,
+       38.2288
+      ],
+      [
+       -98.9315,
+       38.1116
+      ],
+      [
+       -99.2945,
+       37.9931
+      ],
+      [
+       -99.6564,
+       37.8736
+      ],
+      [
+       -100.017,
+       37.753
+      ],
+      [
+       -100.3059,
+       37.5046
+      ],
+      [
+       -100.5929,
+       37.2555
+      ],
+      [
+       -100.878,
+       37.0058
+      ],
+      [
+       -101.1613,
+       36.7553
+      ],
+      [
+       -101.4427,
+       36.5042
+      ],
+      [
+       -101.7222,
+       36.2524
+      ],
+      [
+       -102.0,
+       36.0
+      ],
+      [
+       -102.412,
+       35.9557
+      ],
+      [
+       -102.8235,
+       35.91
+      ],
+      [
+       -103.2346,
+       35.8629
+      ],
+      [
+       -103.6451,
+       35.8144
+      ],
+      [
+       -104.0552,
+       35.7645
+      ],
+      [
+       -104.4647,
+       35.7132
+      ],
+      [
+       -104.8737,
+       35.6605
+      ],
+      [
+       -105.2821,
+       35.6064
+      ],
+      [
+       -105.69,
+       35.551
+      ],
+      [
+       -105.9773,
+       35.468
+      ],
+      [
+       -106.2639,
+       35.3843
+      ],
+      [
+       -106.55,
+       35.3
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "home",
+   "title": "The long road to Mexico",
+   "time": "April 1542",
+   "narrative": "The expedition left New Mexico in early April 1542, retracing the trail south and west to New Spain. By any measure it was a failure: no cities of gold, deaths among native peoples, and bankruptcy for its leader. Coronado stayed governor of Nueva Galicia until 1544 and faced war-crimes charges with his field master Cárdenas. Friends on the Audiencia cleared him, though Cárdenas was convicted in Spain. He died in Mexico City on 22 September 1554.",
+   "positions": {
+    "army": {
+     "at": [
+      -99.133,
+      19.433
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -106.55,
+       35.3
+      ],
+      [
+       -108.984,
+       34.932
+      ],
+      [
+       -109.4,
+       32.0
+      ],
+      [
+       -110.6,
+       29.9
+      ],
+      [
+       -107.393,
+       24.798
+      ],
+      [
+       -104.899,
+       21.238
+      ],
+      [
+       -99.133,
+       19.433
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1542,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     -105.0,
+     28.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "show": true
+    },
+    {
+     "name": "Nueva Galicia",
+     "wikidata": "Q2437292",
+     "show": true
+    }
+   ],
+   "features": {
+    "route6": {
+     "active": true,
+     "line": [
+      [
+       -106.55,
+       35.3
+      ],
+      [
+       -106.9572,
+       35.2421
+      ],
+      [
+       -107.3638,
+       35.1827
+      ],
+      [
+       -107.7697,
+       35.1221
+      ],
+      [
+       -108.1751,
+       35.0601
+      ],
+      [
+       -108.5799,
+       34.9967
+      ],
+      [
+       -108.984,
+       34.932
+      ],
+      [
+       -109.0316,
+       34.6063
+      ],
+      [
+       -109.0789,
+       34.2806
+      ],
+      [
+       -109.1258,
+       33.9548
+      ],
+      [
+       -109.1724,
+       33.6291
+      ],
+      [
+       -109.2186,
+       33.3033
+      ],
+      [
+       -109.2644,
+       32.9775
+      ],
+      [
+       -109.3099,
+       32.6517
+      ],
+      [
+       -109.3551,
+       32.3258
+      ],
+      [
+       -109.4,
+       32.0
+      ],
+      [
+       -109.5747,
+       31.7007
+      ],
+      [
+       -109.7483,
+       31.4011
+      ],
+      [
+       -109.9208,
+       31.1014
+      ],
+      [
+       -110.0922,
+       30.8014
+      ],
+      [
+       -110.2625,
+       30.5011
+      ],
+      [
+       -110.4318,
+       30.2007
+      ],
+      [
+       -110.6,
+       29.9
+      ],
+      [
+       -110.4028,
+       29.602
+      ],
+      [
+       -110.2068,
+       29.3037
+      ],
+      [
+       -110.0119,
+       29.0052
+      ],
+      [
+       -109.8181,
+       28.7063
+      ],
+      [
+       -109.6254,
+       28.4072
+      ],
+      [
+       -109.4339,
+       28.1078
+      ],
+      [
+       -109.2433,
+       27.8081
+      ],
+      [
+       -109.0539,
+       27.5082
+      ],
+      [
+       -108.8655,
+       27.208
+      ],
+      [
+       -108.678,
+       26.9076
+      ],
+      [
+       -108.4916,
+       26.6069
+      ],
+      [
+       -108.3062,
+       26.306
+      ],
+      [
+       -108.1217,
+       26.0049
+      ],
+      [
+       -107.9381,
+       25.7035
+      ],
+      [
+       -107.7555,
+       25.4019
+      ],
+      [
+       -107.5738,
+       25.1001
+      ],
+      [
+       -107.393,
+       24.798
+      ],
+      [
+       -107.18,
+       24.5029
+      ],
+      [
+       -106.968,
+       24.2074
+      ],
+      [
+       -106.7569,
+       23.9117
+      ],
+      [
+       -106.5469,
+       23.6157
+      ],
+      [
+       -106.3377,
+       23.3194
+      ],
+      [
+       -106.1295,
+       23.0229
+      ],
+      [
+       -105.9223,
+       22.7261
+      ],
+      [
+       -105.7159,
+       22.429
+      ],
+      [
+       -105.5104,
+       22.1316
+      ],
+      [
+       -105.3057,
+       21.834
+      ],
+      [
+       -105.1019,
+       21.5361
+      ],
+      [
+       -104.899,
+       21.238
+      ],
+      [
+       -104.5347,
+       21.1308
+      ],
+      [
+       -104.1709,
+       21.0229
+      ],
+      [
+       -103.8076,
+       20.9142
+      ],
+      [
+       -103.4449,
+       20.8047
+      ],
+      [
+       -103.0826,
+       20.6944
+      ],
+      [
+       -102.7209,
+       20.5834
+      ],
+      [
+       -102.3598,
+       20.4717
+      ],
+      [
+       -101.9992,
+       20.3592
+      ],
+      [
+       -101.639,
+       20.2459
+      ],
+      [
+       -101.2795,
+       20.1319
+      ],
+      [
+       -100.9204,
+       20.0172
+      ],
+      [
+       -100.5619,
+       19.9018
+      ],
+      [
+       -100.2039,
+       19.7857
+      ],
+      [
+       -99.8464,
+       19.6688
+      ],
+      [
+       -99.4894,
+       19.5513
+      ],
+      [
+       -99.133,
+       19.433
+      ]
+     ]
+    },
+    "mexico": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

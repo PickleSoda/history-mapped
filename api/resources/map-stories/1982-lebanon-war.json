@@ -1,0 +1,1959 @@
+{
+ "schema": 3,
+ "slug": "1982-lebanon-war",
+ "kind": "campaign",
+ "entity": {
+  "name": "1982 Lebanon War",
+  "wikidata": "Q49103"
+ },
+ "title": "1982 Lebanon War: invasion to the siege of Beirut",
+ "date_label": "June-September 1982",
+ "year": 1982,
+ "period": {
+  "start": {
+   "year": 1982,
+   "month": 6
+  },
+  "end": {
+   "year": 1982,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   35.5,
+   33.5
+  ],
+  "zoom": 8.2
+ },
+ "intro": "On 6 June 1982 Israel invaded southern Lebanon in Operation Peace for Galilee, after years of attacks and counter-attacks across the border with PLO forces. The trigger was an attempt by the Abu Nidal Organization, a rival of the PLO, on the life of Israel's ambassador in London, which Prime Minister Menachem Begin blamed on the PLO. Israel stated its aim as pushing the PLO 40 km back from the border; it also sought to destroy the PLO in Lebanon and install a pro-Israel Maronite government. Three columns and an amphibious landing carried the army up the coast and through the mountains to Beirut in a week, while fighting with Syrian forces in the Bekaa Valley and on the Beirut-Damascus highway drew in the Syrian army. The siege of West Beirut ended with the PLO's evacuation, and the story closes after the Sabra and Shatila massacre and Israel's withdrawal from West Beirut on 29 September.",
+ "outcome": "PLO fighters left Lebanon; Israel stayed in the south, where a long guerrilla conflict followed. Lebanese authorities counted 19,085 killed and 30,000 wounded, the civilian share disputed, and Israel lost 654 killed in 1982-85. The article calls the result inconclusive.",
+ "uncertainty": "All advance lines, the landing beach at the Awali mouth, the area regions and the unit positions are reconstructed from the article's prose and are conjectural. Casualty estimates vary widely: Lebanese authorities give 19,085 killed, Richard Gabriel 5,000-8,000 civilian dead, and the Israeli government about 1,000 Palestinian fighters and 800 Lebanese civilians outside Beirut; PLO losses run from 1,000 to 2,400. The Sabra and Shatila toll ranges from 460 to 3,500 by source. The causes of the war and the ceasefire terms are contested; Israeli and PLO or American accounts differ. The war's end is dated either to 29 September 1982 or to the 1985 withdrawal.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Israeli advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Area under Israeli control",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Syrian front",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "1982 Lebanon War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1982_Lebanon_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "isr",
+   "name": "Israel",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Israel",
+    "wikidata": "Q801"
+   }
+  },
+  {
+   "id": "plo",
+   "name": "PLO",
+   "color": "#15803d",
+   "polity": {
+    "name": "Palestine Liberation Organization",
+    "wikidata": "Q26683"
+   }
+  },
+  {
+   "id": "syr",
+   "name": "Syria",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ba'athist Syria",
+    "wikidata": "Q131404661"
+   }
+  },
+  {
+   "id": "lf",
+   "name": "Lebanese Forces",
+   "color": "#a16207",
+   "polity": {
+    "name": "Kataeb Party",
+    "wikidata": "Q502276"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "isr-w",
+   "side": "isr",
+   "kind": "army",
+   "label": "Israeli coastal column"
+  },
+  {
+   "id": "isr-c",
+   "side": "isr",
+   "kind": "army",
+   "label": "Israeli central column"
+  },
+  {
+   "id": "isr-e",
+   "side": "isr",
+   "kind": "army",
+   "label": "Israeli Bekaa column"
+  },
+  {
+   "id": "fleet",
+   "side": "isr",
+   "kind": "fleet",
+   "label": "Landing force"
+  },
+  {
+   "id": "syr",
+   "side": "syr",
+   "kind": "army",
+   "label": "Syrian forces"
+  },
+  {
+   "id": "plo-s",
+   "side": "plo",
+   "kind": "group",
+   "label": "PLO forces, south"
+  },
+  {
+   "id": "plo-b",
+   "side": "plo",
+   "kind": "group",
+   "label": "PLO forces, Beirut"
+  },
+  {
+   "id": "lf",
+   "side": "lf",
+   "kind": "group",
+   "label": "Phalangist militia"
+  }
+ ],
+ "features": [
+  {
+   "id": "tyre",
+   "kind": "port",
+   "label": "Tyre",
+   "at": [
+    35.2,
+    33.267
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tyre",
+    "wikidata": "Q82070"
+   }
+  },
+  {
+   "id": "sidon",
+   "kind": "port",
+   "label": "Sidon",
+   "at": [
+    35.376,
+    33.561
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sidon",
+    "wikidata": "Q163490"
+   }
+  },
+  {
+   "id": "beirut",
+   "kind": "port",
+   "label": "Beirut",
+   "at": [
+    35.503,
+    33.889
+   ],
+   "active": false,
+   "entity": {
+    "name": "Beirut"
+   }
+  },
+  {
+   "id": "jezzine",
+   "kind": "town",
+   "label": "Jezzine",
+   "at": [
+    35.584,
+    33.544
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jezzine"
+   }
+  },
+  {
+   "id": "beaufort",
+   "kind": "site",
+   "label": "Beaufort Castle",
+   "at": [
+    35.532,
+    33.325
+   ],
+   "entity": {
+    "name": "Beaufort Castle",
+    "wikidata": "Q476801"
+   },
+   "active": false
+  },
+  {
+   "id": "sultan",
+   "kind": "site",
+   "label": "Sultan Yacoub",
+   "at": [
+    35.853,
+    33.615
+   ],
+   "entity": {
+    "name": "Battle of Sultan Yacoub",
+    "wikidata": "Q669661"
+   },
+   "active": false
+  },
+  {
+   "id": "shatila",
+   "kind": "site",
+   "label": "Sabra and Shatila",
+   "at": [
+    35.498,
+    33.863
+   ],
+   "entity": {
+    "name": "Sabra and Shatila massacre",
+    "wikidata": "Q208199"
+   },
+   "active": false
+  },
+  {
+   "id": "landing-site",
+   "kind": "site",
+   "label": "Landing area (approximate)",
+   "at": [
+    35.4,
+    33.63
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "israel-zone",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Area under Israeli control, June",
+   "area": [
+    [
+     35.1487,
+     33.0417
+    ],
+    [
+     35.1113,
+     33.0365
+    ],
+    [
+     35.0768,
+     33.05
+    ],
+    [
+     35.0574,
+     33.0773
+    ],
+    [
+     35.0597,
+     33.1091
+    ],
+    [
+     35.1422,
+     33.2911
+    ],
+    [
+     35.3333,
+     33.6016
+    ],
+    [
+     35.3671,
+     33.6145
+    ],
+    [
+     35.8444,
+     33.6685
+    ],
+    [
+     35.8696,
+     33.6672
+    ],
+    [
+     35.9015,
+     33.6508
+    ],
+    [
+     35.9177,
+     33.6118
+    ],
+    [
+     35.9096,
+     33.4978
+    ],
+    [
+     35.8981,
+     33.4702
+    ],
+    [
+     35.6235,
+     33.2417
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "isr"
+  },
+  {
+   "id": "siege-zone",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Beirut siege area",
+   "area": [
+    [
+     35.4889,
+     33.685
+    ],
+    [
+     35.4523,
+     33.6771
+    ],
+    [
+     35.4276,
+     33.6821
+    ],
+    [
+     35.3995,
+     33.7031
+    ],
+    [
+     35.3902,
+     33.7337
+    ],
+    [
+     35.4441,
+     33.9118
+    ],
+    [
+     35.4681,
+     33.9345
+    ],
+    [
+     35.5031,
+     33.943
+    ],
+    [
+     35.538,
+     33.9345
+    ],
+    [
+     35.6507,
+     33.8472
+    ],
+    [
+     35.6709,
+     33.8078
+    ],
+    [
+     35.6504,
+     33.7686
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "isr"
+  },
+  {
+   "id": "highway-front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Highway fighting, 22-25 June",
+   "area": [
+    [
+     35.9188,
+     33.8222
+    ],
+    [
+     35.9128,
+     33.5942
+    ],
+    [
+     35.8894,
+     33.5704
+    ],
+    [
+     35.8541,
+     33.561
+    ],
+    [
+     35.8185,
+     33.5693
+    ],
+    [
+     35.5532,
+     33.7766
+    ],
+    [
+     35.5411,
+     33.8064
+    ],
+    [
+     35.551,
+     33.8367
+    ],
+    [
+     35.5685,
+     33.8521
+    ],
+    [
+     35.6045,
+     33.8619
+    ],
+    [
+     35.8541,
+     33.866
+    ],
+    [
+     35.8908,
+     33.857
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "syr"
+  },
+  {
+   "id": "route-w",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Coastal column",
+   "line": [
+    [
+     35.12,
+     33.09
+    ],
+    [
+     35.17,
+     33.2
+    ],
+    [
+     35.2,
+     33.267
+    ],
+    [
+     35.244,
+     33.339
+    ],
+    [
+     35.31,
+     33.45
+    ],
+    [
+     35.376,
+     33.561
+    ],
+    [
+     35.4,
+     33.63
+    ],
+    [
+     35.455,
+     33.731
+    ],
+    [
+     35.486,
+     33.782
+    ],
+    [
+     35.491,
+     33.818
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-c",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Central column",
+   "line": [
+    [
+     35.56,
+     33.12
+    ],
+    [
+     35.532,
+     33.325
+    ],
+    [
+     35.482,
+     33.381
+    ],
+    [
+     35.584,
+     33.544
+    ],
+    [
+     35.58,
+     33.7
+    ],
+    [
+     35.545,
+     33.834
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-e",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Bekaa column",
+   "line": [
+    [
+     35.7,
+     33.2
+    ],
+    [
+     35.681,
+     33.396
+    ],
+    [
+     35.845,
+     33.501
+    ],
+    [
+     35.853,
+     33.615
+    ],
+    [
+     35.75,
+     33.7
+    ],
+    [
+     35.606,
+     33.808
+    ],
+    [
+     35.766,
+     33.811
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-sea",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Amphibious landing",
+   "line": [
+    [
+     34.653,
+     31.798
+    ],
+    [
+     34.6266,
+     32.249
+    ],
+    [
+     34.6,
+     32.7
+    ],
+    [
+     34.9,
+     33.4
+    ],
+    [
+     35.4,
+     33.63
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "background",
+   "title": "A ceasefire under strain",
+   "time": "Early June 1982",
+   "narrative": "Since the Lebanese Civil War began in 1975, PLO fighters had operated from southern Lebanon, and attacks and counter-attacks across the border had caused civilian casualties on both sides. The sides read the ceasefire Philip Habib brokered in July 1981 differently: Israeli leaders counted Palestinian attacks anywhere as breaches, while the PLO and the American envoys said it covered only the Lebanese border. On 3 June 1982 gunmen of the Abu Nidal Organization, a longtime rival of the PLO, shot and seriously wounded the ambassador Shlomo Argov in London; Prime Minister Menachem Begin blamed the PLO and used the attack as grounds to invade. Syrian troops held most of the Bekaa Valley and the north-east.",
+   "positions": {
+    "isr-w": {
+     "at": [
+      35.12,
+      33.09
+     ]
+    },
+    "isr-c": {
+     "at": [
+      35.56,
+      33.12
+     ]
+    },
+    "isr-e": {
+     "at": [
+      35.7,
+      33.2
+     ]
+    },
+    "syr": {
+     "at": [
+      35.9,
+      33.72
+     ]
+    },
+    "plo-s": {
+     "at": [
+      35.2,
+      33.267
+     ]
+    }
+   },
+   "date": {
+    "year": 1982,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     35.6,
+     33.5
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "invading state",
+     "show": true
+    },
+    {
+     "name": "Lebanon",
+     "wikidata": "Q822",
+     "role": "country invaded",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Syria",
+     "wikidata": "Q131404661",
+     "role": "held the Bekaa Valley",
+     "show": true
+    },
+    {
+     "name": "Palestine Liberation Organization",
+     "wikidata": "Q26683",
+     "role": "armed in southern Lebanon"
+    },
+    {
+     "name": "Menachem Begin",
+     "wikidata": "Q130873",
+     "role": "Israeli prime minister"
+    },
+    {
+     "name": "Shlomo Argov",
+     "wikidata": "Q1363874",
+     "role": "ambassador, target of the shooting"
+    }
+   ],
+   "features": {
+    "israel-zone": {
+     "active": true
+    },
+    "tyre": {
+     "active": true
+    },
+    "sidon": {
+     "active": true
+    },
+    "beirut": {
+     "active": true
+    },
+    "beaufort": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "invasion",
+   "title": "Operation Peace for Galilee",
+   "time": "6 June 1982",
+   "narrative": "On 6 June Israeli forces under Defense Minister Ariel Sharon crossed the border in three columns, with roughly 60,000 troops and more than 800 tanks according to the article. The stated aim was to push the PLO 40 km north. The western column was to follow the coast road towards Tyre and Sidon, the centre to pass either side of Beaufort Castle and take Nabatieh, and the largest, eastern column to enter the Bekaa Valley and pin Syrian forces. A fourth force sailed from Ashdod to land from the sea.",
+   "positions": {
+    "isr-w": {
+     "at": [
+      35.2,
+      33.267
+     ]
+    },
+    "isr-c": {
+     "at": [
+      35.532,
+      33.325
+     ]
+    },
+    "isr-e": {
+     "at": [
+      35.845,
+      33.501
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "isr-w",
+     "type": "advance",
+     "path": [
+      [
+       35.12,
+       33.09
+      ],
+      [
+       35.17,
+       33.2
+      ],
+      [
+       35.2,
+       33.267
+      ]
+     ]
+    },
+    {
+     "unit": "isr-c",
+     "type": "advance",
+     "path": [
+      [
+       35.56,
+       33.12
+      ],
+      [
+       35.532,
+       33.325
+      ]
+     ]
+    },
+    {
+     "unit": "isr-e",
+     "type": "advance",
+     "path": [
+      [
+       35.7,
+       33.2
+      ],
+      [
+       35.681,
+       33.396
+      ],
+      [
+       35.845,
+       33.501
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 6,
+    "day": 6
+   },
+   "entities": [
+    {
+     "name": "Ariel Sharon",
+     "wikidata": "Q60206",
+     "role": "Israeli defense minister"
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Lebanon",
+     "wikidata": "Q822",
+     "show": true
+    }
+   ],
+   "camera": {
+    "center": [
+     35.4,
+     33.3
+    ],
+    "zoom": 8.6
+   },
+   "features": {
+    "route-w": {
+     "active": true,
+     "line": [
+      [
+       35.12,
+       33.09
+      ],
+      [
+       35.17,
+       33.2
+      ],
+      [
+       35.2,
+       33.267
+      ]
+     ]
+    },
+    "route-c": {
+     "active": true,
+     "line": [
+      [
+       35.56,
+       33.12
+      ],
+      [
+       35.532,
+       33.325
+      ]
+     ]
+    },
+    "route-e": {
+     "active": true,
+     "line": [
+      [
+       35.7,
+       33.2
+      ],
+      [
+       35.681,
+       33.396
+      ],
+      [
+       35.845,
+       33.501
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "coast-centre",
+   "title": "Tyre, Beaufort and Nabatieh",
+   "time": "6-7 June 1982",
+   "narrative": "The coastal column fell behind schedule on a narrow road, and a lead battalion that took a wrong turn was ambushed inside Tyre. By evening it had crossed the Litani and was heading for Sidon. In the centre the plan went better: Golani Brigade troops took Beaufort Castle, a PLO stronghold, in hard fighting, though an order to postpone the attack arrived too late, and Nabatieh junction was secured by the end of the first day. In the Bekaa, the Israeli division halted on the valley floor and the Syrians offered little resistance.",
+   "positions": {
+    "isr-w": {
+     "at": [
+      35.244,
+      33.339
+     ]
+    },
+    "isr-c": {
+     "at": [
+      35.482,
+      33.381
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "isr-w",
+     "type": "advance",
+     "path": [
+      [
+       35.2,
+       33.267
+      ],
+      [
+       35.21,
+       33.3
+      ],
+      [
+       35.244,
+       33.339
+      ]
+     ]
+    },
+    {
+     "unit": "isr-c",
+     "type": "advance",
+     "path": [
+      [
+       35.532,
+       33.325
+      ],
+      [
+       35.482,
+       33.381
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 6,
+    "day": 6,
+    "end": {
+     "year": 1982,
+     "month": 6,
+     "day": 7
+    }
+   },
+   "entities": [
+    {
+     "name": "Beaufort Castle",
+     "wikidata": "Q476801",
+     "role": "taken by the Golani Brigade"
+    },
+    {
+     "name": "Tyre",
+     "wikidata": "Q82070",
+     "role": "bypassed, then ambushed"
+    },
+    {
+     "name": "Palestine Liberation Organization",
+     "wikidata": "Q26683",
+     "role": "defended the camps"
+    }
+   ],
+   "camera": {
+    "center": [
+     35.35,
+     33.33
+    ],
+    "zoom": 9.2
+   },
+   "features": {
+    "route-w": {
+     "line": [
+      [
+       35.12,
+       33.09
+      ],
+      [
+       35.17,
+       33.2
+      ],
+      [
+       35.2,
+       33.267
+      ],
+      [
+       35.244,
+       33.339
+      ]
+     ]
+    },
+    "route-c": {
+     "line": [
+      [
+       35.56,
+       33.12
+      ],
+      [
+       35.532,
+       33.325
+      ],
+      [
+       35.482,
+       33.381
+      ]
+     ]
+    },
+    "beaufort": {
+     "state": "captured",
+     "by": "isr"
+    }
+   }
+  },
+  {
+   "id": "landing",
+   "title": "The landing north of Sidon",
+   "time": "6-7 June 1982",
+   "narrative": "While the columns advanced, naval commandos of Shayetet 13 swam and rowed ashore near the mouth of the Awali River, probing the defences and securing the beach after a short gunfight. Paratroopers followed in dinghies, then three landing craft brought in troops and armour; in all about 2,400 soldiers and 400 tanks and armoured carriers were put ashore over the following days. PLO resistance was limited to ineffective mortar fire. The beachhead cut off the Palestinian forces around Sidon from the north. The exact beach is not given and is placed from the Awali mouth.",
+   "positions": {
+    "fleet": {
+     "at": [
+      35.4,
+      33.63
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       34.653,
+       31.798
+      ],
+      [
+       34.6,
+       32.7
+      ],
+      [
+       34.9,
+       33.4
+      ],
+      [
+       35.4,
+       33.63
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 6,
+    "day": 6,
+    "end": {
+     "year": 1982,
+     "month": 6,
+     "day": 10
+    }
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "amphibious force",
+     "show": true
+    }
+   ],
+   "camera": {
+    "center": [
+     35.1,
+     33.1
+    ],
+    "zoom": 7.6
+   },
+   "features": {
+    "route-sea": {
+     "active": true,
+     "line": [
+      [
+       34.653,
+       31.798
+      ],
+      [
+       34.6354,
+       32.0987
+      ],
+      [
+       34.6178,
+       32.3993
+      ],
+      [
+       34.6,
+       32.7
+      ],
+      [
+       34.6995,
+       32.9334
+      ],
+      [
+       34.7995,
+       33.1667
+      ],
+      [
+       34.9,
+       33.4
+      ],
+      [
+       35.1497,
+       33.5153
+      ],
+      [
+       35.4,
+       33.63
+      ]
+     ]
+    },
+    "landing-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sidon",
+   "title": "Sidon and the refugee camps",
+   "time": "7-14 June 1982",
+   "narrative": "Near Tyre, infantry took the Rashidiya, Burj ash-Shamali and al-Bass camps section by section, urging civilians by loudspeaker to leave before bombardment and assault; the article says it took three to four days each. At Sidon the column was held up in the main streets and at Ain al-Hilweh, was bypassed through the hills, and linked up with the landing force. Paratroopers took the Kasbah in three days; Ain al-Hilweh, where PLO fighters and Islamist volunteers held out, took about eight days and ended with the camp mosque blown up by the IDF.",
+   "positions": {
+    "isr-w": {
+     "at": [
+      35.376,
+      33.561
+     ]
+    },
+    "plo-s": {
+     "at": [
+      35.379,
+      33.542
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "isr-w",
+     "type": "advance",
+     "path": [
+      [
+       35.244,
+       33.339
+      ],
+      [
+       35.31,
+       33.45
+      ],
+      [
+       35.376,
+       33.561
+      ]
+     ]
+    },
+    {
+     "unit": "plo-s",
+     "type": "retreat",
+     "path": [
+      [
+       35.2,
+       33.267
+      ],
+      [
+       35.27,
+       33.38
+      ],
+      [
+       35.379,
+       33.542
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 6,
+    "day": 7,
+    "end": {
+     "year": 1982,
+     "month": 6,
+     "day": 14
+    }
+   },
+   "entities": [
+    {
+     "name": "Sidon",
+     "wikidata": "Q163490",
+     "role": "captured after heavy fighting"
+    },
+    {
+     "name": "Palestine Liberation Organization",
+     "wikidata": "Q26683",
+     "role": "defenders of the camps"
+    }
+   ],
+   "camera": {
+    "center": [
+     35.33,
+     33.45
+    ],
+    "zoom": 9.4
+   },
+   "features": {
+    "route-w": {
+     "line": [
+      [
+       35.12,
+       33.09
+      ],
+      [
+       35.17,
+       33.2
+      ],
+      [
+       35.2,
+       33.267
+      ],
+      [
+       35.244,
+       33.339
+      ],
+      [
+       35.31,
+       33.45
+      ],
+      [
+       35.376,
+       33.561
+      ]
+     ]
+    },
+    "sidon": {
+     "state": "captured",
+     "by": "isr"
+    }
+   }
+  },
+  {
+   "id": "jezzine-air",
+   "title": "Jezzine and the air battle",
+   "time": "8-11 June 1982",
+   "narrative": "In the centre the Israelis pushed to Jezzine, bypassed it and left a blocking force; a one-day battle followed in which two tank battalions defeated a Syrian battalion and held through a night counterattack by Syrian commandos. On 9 June the air force launched Operation Mole Cricket 19, shooting down 29 Syrian aircraft and destroying 17 anti-aircraft missile batteries according to the article, with one drone lost. On 10 June an Israeli armoured battalion was ambushed by Syrian forces at Sultan Yacoub in the Bekaa and withdrew after six hours, losing 10 tanks and 3 armoured personnel carriers.",
+   "positions": {
+    "isr-c": {
+     "at": [
+      35.584,
+      33.544
+     ]
+    },
+    "isr-e": {
+     "at": [
+      35.853,
+      33.615
+     ]
+    },
+    "syr": {
+     "at": [
+      35.88,
+      33.66
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "isr-c",
+     "type": "advance",
+     "path": [
+      [
+       35.482,
+       33.381
+      ],
+      [
+       35.584,
+       33.544
+      ]
+     ]
+    },
+    {
+     "unit": "isr-e",
+     "type": "attack",
+     "path": [
+      [
+       35.845,
+       33.501
+      ],
+      [
+       35.85,
+       33.56
+      ],
+      [
+       35.853,
+       33.615
+      ]
+     ]
+    },
+    {
+     "unit": "syr",
+     "type": "retreat",
+     "path": [
+      [
+       35.9,
+       33.72
+      ],
+      [
+       35.88,
+       33.66
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      36.176972,
+      33.570034
+     ],
+     "text": "Sultan Yacoub, 10 June",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 6,
+    "day": 8,
+    "end": {
+     "year": 1982,
+     "month": 6,
+     "day": 11
+    }
+   },
+   "entities": [
+    {
+     "name": "Battle of Sultan Yacoub",
+     "wikidata": "Q669661",
+     "role": "Israeli-Syrian clash, 10 June"
+    },
+    {
+     "name": "Ba'athist Syria",
+     "wikidata": "Q131404661",
+     "role": "lost aircraft and missile batteries",
+     "show": true
+    }
+   ],
+   "camera": {
+    "center": [
+     35.7,
+     33.55
+    ],
+    "zoom": 9.2
+   },
+   "features": {
+    "route-c": {
+     "line": [
+      [
+       35.56,
+       33.12
+      ],
+      [
+       35.532,
+       33.325
+      ],
+      [
+       35.482,
+       33.381
+      ],
+      [
+       35.584,
+       33.544
+      ]
+     ]
+    },
+    "route-e": {
+     "line": [
+      [
+       35.7,
+       33.2
+      ],
+      [
+       35.681,
+       33.396
+      ],
+      [
+       35.845,
+       33.501
+      ],
+      [
+       35.853,
+       33.615
+      ]
+     ]
+    },
+    "sultan": {
+     "active": true
+    },
+    "jezzine": {
+     "active": true,
+     "state": "captured",
+     "by": "isr"
+    }
+   }
+  },
+  {
+   "id": "siege-begins",
+   "title": "Beirut encircled",
+   "time": "13-14 June 1982",
+   "narrative": "On 13 June, after a ceasefire collapsed, an Israeli armoured column struck past the PLO rearguard at Khalde towards Baabda, above the airport, and fought through Syrian commandos to reach it; the article says the encirclement of West Beirut was complete that day and dates the siege from 14 June. Israel chose to hold the city under siege rather than accept the casualties of street fighting, bombarding it by land, sea and air, trying to kill Palestinian leaders in airstrikes, and blockading the port with missile boats and patrol boats. The Lebanese Forces under Bachir Gemayel, though secretly allied with Israel, declined to fight the PLO themselves.",
+   "positions": {
+    "isr-w": {
+     "at": [
+      35.491,
+      33.818
+     ]
+    },
+    "isr-c": {
+     "at": [
+      35.545,
+      33.834
+     ]
+    },
+    "plo-s": {
+     "state": "hidden"
+    },
+    "fleet": {
+     "state": "hidden"
+    },
+    "plo-b": {
+     "at": [
+      35.49,
+      33.89
+     ]
+    },
+    "lf": {
+     "at": [
+      35.545,
+      33.895
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "isr-w",
+     "type": "advance",
+     "path": [
+      [
+       35.376,
+       33.561
+      ],
+      [
+       35.4,
+       33.63
+      ],
+      [
+       35.455,
+       33.731
+      ],
+      [
+       35.486,
+       33.782
+      ],
+      [
+       35.491,
+       33.818
+      ]
+     ]
+    },
+    {
+     "unit": "isr-c",
+     "type": "advance",
+     "path": [
+      [
+       35.584,
+       33.544
+      ],
+      [
+       35.58,
+       33.7
+      ],
+      [
+       35.545,
+       33.834
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 6,
+    "day": 13,
+    "end": {
+     "year": 1982,
+     "month": 8,
+     "day": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Bachir Gemayel",
+     "wikidata": "Q315534",
+     "role": "Lebanese Forces leader"
+    },
+    {
+     "name": "Kataeb Party",
+     "wikidata": "Q502276",
+     "role": "Maronite party, wary of joining"
+    },
+    {
+     "name": "Lebanon",
+     "wikidata": "Q822",
+     "show": true
+    }
+   ],
+   "camera": {
+    "center": [
+     35.5,
+     33.8
+    ],
+    "zoom": 10.4
+   },
+   "features": {
+    "route-w": {
+     "line": [
+      [
+       35.12,
+       33.09
+      ],
+      [
+       35.17,
+       33.2
+      ],
+      [
+       35.2,
+       33.267
+      ],
+      [
+       35.244,
+       33.339
+      ],
+      [
+       35.31,
+       33.45
+      ],
+      [
+       35.376,
+       33.561
+      ],
+      [
+       35.4,
+       33.63
+      ],
+      [
+       35.455,
+       33.731
+      ],
+      [
+       35.486,
+       33.782
+      ],
+      [
+       35.491,
+       33.818
+      ]
+     ]
+    },
+    "route-c": {
+     "line": [
+      [
+       35.56,
+       33.12
+      ],
+      [
+       35.532,
+       33.325
+      ],
+      [
+       35.482,
+       33.381
+      ],
+      [
+       35.584,
+       33.544
+      ],
+      [
+       35.58,
+       33.7
+      ],
+      [
+       35.545,
+       33.834
+      ]
+     ]
+    },
+    "siege-zone": {
+     "active": true
+    },
+    "beirut": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "highway",
+   "title": "The Beirut-Damascus highway",
+   "time": "22-25 June 1982",
+   "narrative": "On 22 June the IDF attacked to drive the Syrians off the Beirut-Damascus highway. Air and artillery supported armour; Israel accepted a US ceasefire request that evening, but it collapsed the next day. A large Syrian force was trapped and, for the first time in the war, Syrian troops broke. At Aley, Iranian volunteers fought hard. The Israelis reached Dahr el-Baidar and shelled Chtaura, the Syrian headquarters, until the Syrians withdrew on 25 June and a ceasefire was announced; the Israelis stopped where they stood.",
+   "positions": {
+    "isr-e": {
+     "at": [
+      35.766,
+      33.811
+     ]
+    },
+    "syr": {
+     "at": [
+      35.92,
+      33.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "isr-e",
+     "type": "advance",
+     "path": [
+      [
+       35.853,
+       33.615
+      ],
+      [
+       35.84,
+       33.64
+      ],
+      [
+       35.65,
+       33.74
+      ],
+      [
+       35.606,
+       33.808
+      ],
+      [
+       35.766,
+       33.811
+      ]
+     ]
+    },
+    {
+     "unit": "syr",
+     "type": "retreat",
+     "path": [
+      [
+       35.88,
+       33.66
+      ],
+      [
+       35.92,
+       33.8
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 6,
+    "day": 22,
+    "end": {
+     "year": 1982,
+     "month": 6,
+     "day": 25
+    }
+   },
+   "entities": [
+    {
+     "name": "Ba'athist Syria",
+     "wikidata": "Q131404661",
+     "role": "pushed back to the Bekaa edge",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ],
+   "camera": {
+    "center": [
+     35.7,
+     33.75
+    ],
+    "zoom": 9.8
+   },
+   "features": {
+    "route-e": {
+     "line": [
+      [
+       35.7,
+       33.2
+      ],
+      [
+       35.681,
+       33.396
+      ],
+      [
+       35.845,
+       33.501
+      ],
+      [
+       35.853,
+       33.615
+      ],
+      [
+       35.75,
+       33.7
+      ],
+      [
+       35.606,
+       33.808
+      ],
+      [
+       35.766,
+       33.811
+      ]
+     ]
+    },
+    "highway-front": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "evacuation",
+   "title": "The PLO leaves Beirut",
+   "time": "August-September 1982",
+   "narrative": "After weeks of siege and negotiation, an agreement was reached in August. By late August Lebanese sources put the dead in Beirut at 6,776, about 80 percent of them civilians by police and doctors' estimates; Richard Gabriel gives 4,000 to 5,000 civilian deaths in the siege from all sides' fire. More than 14,000 PLO fighters left in August and September under the Multinational Force, with troops from the United States, the United Kingdom, France and Italy; about 6,500 Fatah fighters went to Jordan, Syria, Iraq, Sudan, the Yemens, Greece and Tunisia, the new PLO headquarters. The US envoy Philip Habib gave an assurance that Palestinian civilians in the camps would not be harmed.",
+   "positions": {
+    "plo-b": {
+     "at": [
+      35.51,
+      33.9
+     ],
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "plo-b",
+     "type": "sail",
+     "path": [
+      [
+       35.49,
+       33.89
+      ],
+      [
+       35.51,
+       33.9
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 8,
+    "day": 12,
+    "end": {
+     "year": 1982,
+     "month": 9,
+     "day": 10
+    }
+   },
+   "entities": [
+    {
+     "name": "Philip Habib",
+     "wikidata": "Q972052",
+     "role": "US envoy"
+    },
+    {
+     "name": "Palestine Liberation Organization",
+     "wikidata": "Q26683",
+     "role": "evacuated its fighters"
+    },
+    {
+     "name": "Yasser Arafat",
+     "wikidata": "Q34211",
+     "role": "PLO chairman"
+    }
+   ],
+   "camera": {
+    "center": [
+     35.5,
+     33.85
+    ],
+    "zoom": 10.8
+   },
+   "features": {
+    "siege-zone": {
+     "active": true
+    },
+    "highway-front": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "sabra",
+   "title": "Sabra and Shatila",
+   "time": "16-18 September 1982",
+   "narrative": "After President-elect Bachir Gemayel was assassinated on 14 September, Israeli forces occupied West Beirut. On 16 September the Israeli command let about 150 Phalangist fighters into Sabra and the Shatila camp, which Israeli troops surrounded, and over about two days the Phalangists massacred civilians, mostly Palestinians and Lebanese Shias. Counts run from 460 (Lebanese army prosecutor) and 700-800 (Israeli intelligence) to 2,000 (Palestinian Red Crescent) and up to 3,500. Israel's Kahan Commission found the Phalangists directly and Israel indirectly responsible; the MacBride commission held Israel directly or indirectly responsible. A UN General Assembly resolution called it genocide, with 22 abstentions; some delegates disputed the term.",
+   "positions": {
+    "lf": {
+     "at": [
+      35.498,
+      33.863
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lf",
+     "type": "advance",
+     "path": [
+      [
+       35.545,
+       33.895
+      ],
+      [
+       35.52,
+       33.88
+      ],
+      [
+       35.498,
+       33.863
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      35.514245,
+      33.857604
+     ],
+     "text": "Sabra and Shatila, 460-3,500 killed by source",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 9,
+    "day": 16,
+    "end": {
+     "year": 1982,
+     "month": 9,
+     "day": 18
+    }
+   },
+   "entities": [
+    {
+     "name": "Sabra and Shatila massacre",
+     "wikidata": "Q208199",
+     "role": "killings in the camps"
+    },
+    {
+     "name": "Kataeb Party",
+     "wikidata": "Q502276",
+     "role": "militia that entered the camps"
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "held indirectly responsible",
+     "show": true
+    }
+   ],
+   "camera": {
+    "center": [
+     35.5,
+     33.87
+    ],
+    "zoom": 11.6
+   },
+   "features": {
+    "shatila": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "withdrawal",
+   "title": "End of Operation Peace for Galilee",
+   "time": "29 September 1982",
+   "narrative": "Israel withdrew from West Beirut on 29 September, which the article marks as the formal end of the operation. Its troops stayed in southern Lebanon with the South Lebanon Army, and the war went on as an occupation and guerrilla conflict until the withdrawal to a security zone in 1985; Hezbollah emerged during those years of occupation, which are outside this story. The article calls the result inconclusive: Israeli tactical victories, strategic failures, and the PLO's removal from Lebanon.",
+   "positions": {
+    "isr-w": {
+     "at": [
+      35.455,
+      33.731
+     ]
+    },
+    "isr-c": {
+     "at": [
+      35.584,
+      33.544
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "isr-w",
+     "type": "retreat",
+     "path": [
+      [
+       35.491,
+       33.818
+      ],
+      [
+       35.486,
+       33.782
+      ],
+      [
+       35.455,
+       33.731
+      ]
+     ]
+    },
+    {
+     "unit": "isr-c",
+     "type": "retreat",
+     "path": [
+      [
+       35.545,
+       33.834
+      ],
+      [
+       35.58,
+       33.7
+      ],
+      [
+       35.584,
+       33.544
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 9,
+    "day": 29
+   },
+   "entities": [
+    {
+     "name": "South Lebanon Army",
+     "wikidata": "Q929554",
+     "role": "Israeli-allied militia in the south"
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Lebanon",
+     "wikidata": "Q822",
+     "show": true
+    }
+   ],
+   "camera": {
+    "center": [
+     35.5,
+     33.6
+    ],
+    "zoom": 8.6
+   },
+   "features": {
+    "siege-zone": {
+     "active": false
+    },
+    "beirut": {
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

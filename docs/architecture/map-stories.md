@@ -36,19 +36,18 @@ flowchart TB
 
 ## What exists
 
-There are 111 stories (2026-11-28). 70 are battlefield maps: 59 battles, 7 naval battles and 4
-sieges, from Megiddo to Dien Bien Phu. The other 41 are wide stories:
+There are 215 stories (2026-11-28). 70 are battlefield maps: 59 battles, 7 naval battles and 4
+sieges, from Megiddo to Dien Bien Phu. The other 145 are wide stories, from Homo erectus leaving
+Africa (about 2 million years ago) to the Chernobyl disaster. They end by 2000:
 
-| Kind | Stories |
+| Kind | Examples |
 |---|---|
-| `war` | the Greco-Persian Wars, the Second Punic War, the Hundred Years', Thirty Years' and Seven Years' Wars, the Napoleonic Wars, the American Civil War, both world wars (the second in Europe and Africa) |
-| `campaign` | Alexander's wars, the First Crusade, Blackbeard's piracy, and the battles too big for one field: Tsushima, the Marne (1914), Midway, Stalingrad, Kursk, Normandy |
-| `expansion` | the early Muslim conquests, the Mongol conquests, the Scramble for Africa |
-| `exploration` | Zheng He's treasure voyages, Columbus, Vasco da Gama, Magellan and Elcano, Lewis and Clark |
-| `migration` | the Indo-European migrations, the Bantu expansion, the Migration Period, the Atlantic slave trade |
-| `trade_route` | the Silk Road, the Indian Ocean dhow trade, the Hanseatic League, the Medellín Cartel |
-| `diffusion`, `event` | the revolutions of 1848 and 1989; the French Revolution |
-| `epidemic` | the Plague of Justinian, the Black Death, smallpox in the Americas, the 1918 influenza |
+| `war`, `campaign`, `expansion` | the Punic, Napoleonic and world wars; Alexander's wars, the First Crusade, the Mongol conquests; pirates and outlaws (Henry Morgan, the Barbary corsairs, the wokou, Koxinga, Jesse James, Pancho Villa); the 1982 Lebanon War |
+| `exploration` | Zheng He, Columbus, da Gama, Magellan, Cook's three voyages, Tasman, Bougainville, Marco Polo, Ibn Battuta, Xuanzang, Livingstone, Franklin, Scott, Shackleton |
+| `migration` | out of Africa, the peopling of the Americas, Lapita and Polynesia, the Sea Peoples, the Slavs, the Great Famine, the Trail of Tears, the partition of India, the 1948 Palestinian exodus, the Chechen and Crimean Tatar deportations |
+| `trade_route` | the Silk Road, the Amber Road, trans-Saharan trade, the Manila galleon, the Dutch East India Company, the French Connection, rum-running |
+| `diffusion` | the chariot, the alphabet, tea, coffee, sugar, gunpowder, the printing press, the Reformation, the Natufian villages |
+| `event`, `epidemic` | the Late Bronze Age collapse, the Armenian genocide, the 1755 Lisbon earthquake, the year without a summer, Chernobyl; the Antonine and Justinian plagues, the Black Death, cholera, the 1918 influenza |
 
 Four are ambient: the Black Death, the 1918 influenza, the Hanseatic League and the dhow trade.
 20 stories are a
