@@ -337,8 +337,10 @@ military kinds with formation units.
 | Kind | Use | Spread km / teleport m |
 |---|---|---|
 | `battle` `naval_battle` `siege` | as before (two sides, units) | 20–30 / 600–1,500 |
-| `campaign` `war` `expansion` | a march, a war, a polity growing or collapsing | 3,000 / 150,000 |
-| `diffusion` `event` | a religion, technology or language spreading; one event | 5,000 / 300,000 |
+| `campaign` | a march or a battle too big for one field | 5,000 / 150,000 |
+| `war` `expansion` | a war (a world war too), a polity growing or collapsing | 20,000 / 150,000 |
+| `diffusion` | a religion, technology, language or revolution spreading | 10,000 / 300,000 |
+| `event` | one event | 5,000 / 300,000 |
 | `epidemic` `trade_route` `migration` `exploration` | continental or global | 20,000 / 2,000,000 |
 
 `sides` may be `[]` for non-military kinds, and then units need no `side`;
@@ -449,7 +451,10 @@ stories stay off `ambient`, even when they are a chronicle's layer.
 stories to link) and `description: yes|no` (write the long description only when the story's
 subject is the entity). It writes 10–18 steps of 350–800 characters. A battle that spans more than
 about 30 km (Stalingrad, Normandy, Midway, the Marne, Kursk) goes to this author as a `campaign`.
-Chronicle layers are a separate pass after review, using the dict above. Measured on 2026-11-28: a
+Chronicle layers are a separate pass after review, using the dict above. The spread limits
+were widened on 2026-11-28 to fit the measured stories (the Seven Years' War reaches Manila,
+10,700 km from its centre; Alexander's march 3,800 km); `MapStoryWarningsTest` fails CI on any
+committed story over its limit, so run `php artisan test --filter=MapStoryWarningsTest` after a batch. Measured on 2026-11-28: a
 Sonnet wide author took 8–17 minutes and 3–7M billed tokens (peak context 160–245k); the Opus pilot
 took 26 minutes and 9.6M.
 

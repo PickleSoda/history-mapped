@@ -20,8 +20,8 @@ final class MapStoryWarnings
     /** How far (km) any point may lie from the story's centre, by kind. */
     public const SPREAD_KM = [
         'battle' => 20, 'naval_battle' => 30, 'siege' => 15,
-        'campaign' => 3000, 'war' => 3000, 'expansion' => 3000,
-        'diffusion' => 5000, 'event' => 5000,
+        'campaign' => 5000, 'war' => 20000, 'expansion' => 20000,
+        'diffusion' => 10000, 'event' => 5000,
         'epidemic' => 20000, 'trade_route' => 20000, 'migration' => 20000, 'exploration' => 20000,
     ];
 

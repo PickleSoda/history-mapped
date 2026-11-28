@@ -35,13 +35,13 @@ flowchart TB
 
 ## What exists
 
-There are 107 stories (2026-11-28). 71 are battlefield maps: 59 battles, 8 naval battles and 4
-sieges, from Megiddo to Dien Bien Phu. The other 36 are wide stories:
+There are 107 stories (2026-11-28). 70 are battlefield maps: 59 battles, 7 naval battles and 4
+sieges, from Megiddo to Dien Bien Phu. The other 37 are wide stories:
 
 | Kind | Stories |
 |---|---|
 | `war` | the Greco-Persian Wars, the Second Punic War, the Hundred Years', Thirty Years' and Seven Years' Wars, the Napoleonic Wars, the American Civil War, both world wars (the second in Europe and Africa) |
-| `campaign` | Alexander's wars, the First Crusade, and the battles too big for one field: the Marne (1914), Midway, Stalingrad, Kursk, Normandy |
+| `campaign` | Alexander's wars, the First Crusade, and the battles too big for one field: Tsushima, the Marne (1914), Midway, Stalingrad, Kursk, Normandy |
 | `expansion` | the early Muslim conquests, the Mongol conquests, the Scramble for Africa |
 | `exploration` | Zheng He's treasure voyages, Columbus, Vasco da Gama, Magellan and Elcano |
 | `migration` | the Bantu expansion, the Migration Period, the Atlantic slave trade |

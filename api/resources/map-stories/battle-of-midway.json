@@ -156,12 +156,6 @@
    "label": "Kido Butai (Nagumo)"
   },
   {
-   "id": "main-body",
-   "side": "japan",
-   "kind": "fleet",
-   "label": "Main Body (Yamamoto)"
-  },
-  {
    "id": "kakuta",
    "side": "japan",
    "kind": "fleet",
@@ -200,21 +194,6 @@
    "entity": {
     "name": "Pearl Harbor",
     "wikidata": "Q127091"
-   }
-  },
-  {
-   "id": "hashirajima",
-   "kind": "port",
-   "label": "Hashirajima anchorage (west of 180)",
-   "at": [
-    132.41194,
-    34.02
-   ],
-   "side": "japan",
-   "active": false,
-   "entity": {
-    "name": "Hashira Island",
-    "wikidata": "Q2407298"
    }
   },
   {
@@ -1168,18 +1147,6 @@
    "time": "Late May 1942",
    "narrative": "Six months after Pearl Harbor and a month after the Coral Sea, Admiral Yamamoto meant to seize Midway and so force the American carriers into a fight he expected to win. His plan was intricate: Nagumo's carriers would strike first, battleships and cruisers would follow hundreds of miles behind, and a northern force would attack the Aleutians. He thought only two American carriers were left, believing Yorktown lost. In fact she had been patched up at Pearl Harbor in 72 hours. Japan itself came short: Shokaku was in dock and Zuikaku had lost half her air group, so Nagumo sailed with four of the six carriers he might have had.",
    "positions": {
-    "kido-butai": {
-     "at": [
-      132.379389,
-      34.037986
-     ]
-    },
-    "main-body": {
-     "at": [
-      132.444491,
-      33.984027
-     ]
-    },
     "tf16": {
      "at": [
       -157.89567,
@@ -1253,9 +1220,6 @@
     "pearl-harbor": {
      "active": true
     },
-    "hashirajima": {
-     "active": true
-    },
     "midway": {
      "active": true
     }
@@ -1267,12 +1231,6 @@
    "time": "Late May – 2 June 1942",
    "narrative": "American cryptanalysts had partly broken the Japanese naval code and had been reading of an operation at \"AF\". Commander Rochefort's Station HYPO confirmed that AF was Midway when a false radio report that the island's water plant had failed was soon repeated in a Japanese message, and it gave the date as 4 or 5 June. Nimitz sent Fletcher's Yorktown group and Spruance's Enterprise and Hornet, with the ailing Halsey replaced, to wait northeast of Midway before the enemy came. Midway itself was packed with 122 aircraft, among them 31 flying boats for scouting.",
    "positions": {
-    "kido-butai": {
-     "state": "hidden"
-    },
-    "main-body": {
-     "state": "hidden"
-    },
     "tf16": {
      "at": [
       -175.8,

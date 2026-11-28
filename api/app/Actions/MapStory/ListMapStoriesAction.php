@@ -11,23 +11,12 @@ use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 class ListMapStoriesAction
 {
     /**
-     * The words a story tells, for its full-text search: the title, intro and
+     * The words a story tells, for its full-text search: the intro and
      * outcome, the subject and the sides, and every step's title and
-     * narrative. Computed per row (a few hundred documents: ~40 ms at 37).
+     * narrative. A stored generated column (migration 2026_11_28_000002);
+     * computing it per row cost ~350 ms at 107 stories.
      */
-    private const DOCUMENT_TEXT = <<<'SQL'
-        to_tsvector('english', concat_ws(' ',
-            map_stories.document->>'intro',
-            map_stories.document->>'outcome',
-            map_stories.document->'entity'->>'name',
-            (SELECT string_agg(side->>'name', ' ') FROM json_array_elements(
-                CASE WHEN json_typeof(map_stories.document->'sides') = 'array' THEN map_stories.document->'sides' ELSE '[]'::json END
-            ) AS side),
-            (SELECT string_agg(concat_ws(' ', step->>'title', step->>'narrative'), ' ') FROM json_array_elements(
-                CASE WHEN json_typeof(map_stories.document->'steps') = 'array' THEN map_stories.document->'steps' ELSE '[]'::json END
-            ) AS step)
-        ))
-        SQL;
+    private const DOCUMENT_TEXT = 'map_stories.search_vector';
 
     /**
      * A page of map stories (no documents), with the entity and chronicle

@@ -242,8 +242,8 @@ V3_FIELDS = {
 #: story's centre, and how far (m) a unit may jump between frames without an arrow.
 SPREAD_KM = {
     "battle": 20, "naval_battle": 30, "siege": 15,
-    "campaign": 3000, "war": 3000, "expansion": 3000,
-    "diffusion": 5000, "event": 5000,
+    "campaign": 5000, "war": 20_000, "expansion": 20_000,
+    "diffusion": 10_000, "event": 5000,
     "epidemic": 20_000, "trade_route": 20_000, "migration": 20_000, "exploration": 20_000,
 }
 TELEPORT_M = {

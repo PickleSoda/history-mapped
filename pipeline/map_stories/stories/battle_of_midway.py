@@ -22,7 +22,6 @@ from pipeline.map_stories.layout import Story, ent, route, when
 # ── places (lon, lat) ────────────────────────────────────────────────────────
 MIDWAY = [-177.35, 28.2075]            # Midway Atoll P625
 PEARL = [-157.95361, 21.36194]         # Pearl Harbor P625
-HASHIRA = [132.41194, 34.02]           # Hashira Island P625 (Hashirajima anchorage)
 DUTCH = [-166.54222, 53.8875]          # Battle of Dutch Harbor P625
 KAKUTA = [-169.6, 51.9]                # 180 mi SW of Dutch Harbor (conjectural point)
 KISKA = [177.46, 51.96417]             # Kiska P625 (west of 180)
@@ -105,10 +104,10 @@ def build() -> dict:
         + [ent("Isoroku Yamamoto", "Q152325", role="Combined Fleet commander"), ent("Chuichi Nagumo", "Q295839", role="led the carrier force"),
            ent("Battle of the Coral Sea", "Q207165", role="May 1942: Shokaku damaged, Yorktown hurt"),
            ent("Midway Atoll", "Q47863", role="the objective")])
-    for fid in ("pearl-harbor", "hashirajima", "midway"):
+    for fid in ("pearl-harbor", "midway"):
         st.state(fid, active=True)
-    st.put("kido-butai", at=offset(HASHIRA, east=-3_000, north=2_000))
-    st.put("main-body", at=offset(HASHIRA, east=3_000, north=-4_000))
+    # The Combined Fleet sailed from Hashirajima (132.4 E), over 4,000 km west: too far for one campaign
+    # map, so its fleets first appear at sea and Japan's shaded extent stands for home waters.
     st.put("tf16", at=offset(PEARL, east=6_000, north=-3_000))
     st.put("tf17", at=offset(PEARL, east=-6_000, north=-5_000))
     st.put("midway-air", at=MIDWAY)
@@ -127,8 +126,6 @@ def build() -> dict:
                                ent("Raymond Spruance", "Q316471", role="replaced the sick Halsey"),
                                ent("USS Hornet", "Q838125", role="with Enterprise in Task Force 16")])
     st.state("us-approach", active=True, line=TF_APPROACH)
-    st.hide("kido-butai")
-    st.hide("main-body")
     st.put("tf16", move="sail", via=TF_APPROACH[1:-1], at=TF16_LUCK, mlabel="to the waiting station")
     conj()
     st.put("tf17", move="sail", via=[(-164.0, 24.8), (-170.5, 27.6)], at=TF17_LUCK)
@@ -356,7 +353,6 @@ def build() -> dict:
 
     features = [
         port("pearl-harbor", PEARL, "Pearl Harbor", "us", "Pearl Harbor", "Q127091"),
-        port("hashirajima", HASHIRA, "Hashirajima anchorage (west of 180)", "japan", "Hashira Island", "Q2407298"),
         site("midway", MIDWAY, "Midway Atoll", "Midway Atoll", "Q47863", side="us"),
         site("dutch-harbor", DUTCH, "Dutch Harbor", "Battle of Dutch Harbor", "Q543075", side="us"),
         site("kiska", KISKA, "Kiska", None, None, side="japan"),
@@ -441,7 +437,6 @@ def build() -> dict:
             {"id": "yorktown", "side": "us", "kind": "ship", "label": "Yorktown, abandoned"},
             {"id": "i-168", "side": "japan", "kind": "ship", "label": "Submarine I-168"},
             {"id": "kido-butai", "side": "japan", "kind": "fleet", "label": "Kido Butai (Nagumo)"},
-            {"id": "main-body", "side": "japan", "kind": "fleet", "label": "Main Body (Yamamoto)"},
             {"id": "kakuta", "side": "japan", "kind": "fleet", "label": "Kakuta's carriers"},
             {"id": "occupation", "side": "japan", "kind": "fleet", "label": "Occupation Force"},
             {"id": "hiryu", "side": "japan", "kind": "fleet", "label": "Hiryu and escorts"},

@@ -192,7 +192,7 @@ def build() -> dict:
     st.put("j-kage", at=Q(-10500, -22500), move="pursuit", state="engaged")
     st.note(Q(-15000, -26500), "Byedoviy surrenders, 15:25", "capture", conjectural=True)
 
-    return st.doc(slug="battle-of-tsushima", kind="naval_battle",
+    return st.doc(slug="battle-of-tsushima", kind="campaign",
         entity={"name": "Battle of Tsushima", "wikidata": "Q208127"},
         title="Battle of Tsushima", date_label="27-28 May 1905", year=1905,
         intro="""In May 1905 Russia's Baltic fleet, renamed the Second and Third Pacific Squadrons, reached the end of a voyage of some 18,000 nautical miles. Its aim was to reach Vladivostok and challenge Japan's grip on the sea around Manchuria. Admiral Rozhestvensky chose the shortest route, through the Tsushima Strait between Korea and Kyushu. Admiral Tōgō Heihachirō's Combined Fleet waited with faster ships, better gunnery and wireless reports from scouting cruisers. In an afternoon action on 27 May, a night torpedo assault and a surrender at sea next morning, almost the whole Russian force was sunk, captured or disarmed. This replay follows each phase, with the Japanese turn, the crossing of the T and the surrender south of Takeshima.""",

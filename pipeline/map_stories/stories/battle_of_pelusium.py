@@ -4,16 +4,19 @@ Orientation: Persians come from the east along the coast road and face west; the
 edge of the Delta and face east. The sources give no line positions, sizes or numbers: all deployments are conjectural,
 as are the Pelusiac Nile branch, the marsh and the road. Sources: Herodotus 3 (via Wikipedia), Ctesias, Polyaenus, Briant.
 """
-from pipeline.map_stories.geo import arc, ellipse, local, offset
+from pipeline.map_stories.geo import ellipse, offset
 from pipeline.map_stories.layout import Story, deploy_line, facing_off, local_frame, screen, wing
 
 ANCHOR = (32.54029, 31.0428)
 P = local_frame(ANCHOR)
-RAFAH = (34.23634, 31.28771)
-RE, RN = local(RAFAH, ANCHOR)
+# The army came from Gaza (Rafah 34.236, 31.288 marks the Sinai road), some 160 km east: beyond a battle
+# map's reach, so the road enters the frame 18 km out and a note points the rest of the way.
+ROAD_IN = P(18000, 1700)
 
 BRANCH = [P(-3500, -6000), P(-2800, -3000), P(-2200, -800), P(-2400, 1200), P(-3000, 3200)]
-ROAD = [list(RAFAH), P(RE * 0.5, RN * 0.5 + 1000), P(12000, 1500), P(6000, 800), P(2000, 300), P(0, 0)]
+# The approach steps show Pelusium and the road where it enters the map, about 30 km across.
+APPROACH = {"center": P(9500, 900), "zoom": 11.8}
+ROAD = [ROAD_IN, P(12000, 1500), P(6000, 800), P(2000, 300), P(0, 0)]
 
 
 def build() -> dict:
@@ -21,13 +24,16 @@ def build() -> dict:
     st.step("gaza", "Gaza falls, the road opens", "Spring 525 BC",
         """Cambyses' army has come down the Levantine coast and taken Gaza after a long siege. Beyond it lies the waterless
         road across northern Sinai, which an Arab king has agreed to open to the Persians. Herodotus adds that the king also
-        gave them troops. Everything that follows is a march of some 200 kilometres toward the eastern edge of the Delta.""")
-    st.put("p-army", at=list(RAFAH), facing=270, state="ready", frame=True, conjectural=True)
+        gave them troops. Everything that follows is a march of some 200 kilometres toward the eastern edge of the Delta.""",
+        camera=APPROACH)
+    st.put("p-army", at=ROAD_IN, facing=270, state="ready", frame=True, conjectural=True)
+    st.note(P(17000, 2600), "From Gaza, some 200 km", "label", conjectural=True)
     st.step("desert", "Across the Sinai road", "Spring 525 BC",
         """The Persians cross the desert with Arab help, keeping to the coastal strip where water could be found. Only a
         tight column could live off the few wells, so the army arrives in separate bodies. The Egyptians know the
-        invasion is coming and Pharaoh Amasis has died about six months earlier, leaving his son Psamtik III to meet it.""")
-    st.put("p-army", at=P(9000, 900), move="march", via=[P(RE * 0.5, RN * 0.5 + 1000), P(15000, 1500)], frame=True, conjectural=True)
+        invasion is coming and Pharaoh Amasis has died about six months earlier, leaving his son Psamtik III to meet it.""",
+        camera=APPROACH)
+    st.put("p-army", at=P(9000, 900), move="march", via=[P(15000, 1500)], frame=True, conjectural=True)
     st.put("p-arab", at=P(10500, 700), facing=270, width=400, depth=60, state="ready", frame=False, conjectural=True)
     st.step("egypt", "Psamtik gathers the Egyptians", "May 525 BC",
         """Psamtik III collects the army at the fork of the Nile and the sea road, and holds Pelusium, the fortress that guards

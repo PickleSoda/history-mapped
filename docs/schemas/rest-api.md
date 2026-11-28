@@ -104,7 +104,7 @@ Drafts are listed like published chronicles.
 
 | Endpoint | Purpose |
 |---|---|
-| `GET /map-stories` | Story summaries. `kind[]` (battle, siege, epidemic, trade_route…), `search` (title, slug, the subject's name, and full text over the intro, outcome, sides and step titles and narratives), `sort` = `year`, `title` or `relevance` (the default with a search: title or subject matches first), paginated |
+| `GET /map-stories` | Story summaries. `kind[]` (battle, siege, epidemic, trade_route…), `search` (title, slug, the subject's name, and full text over the intro, outcome, sides and step titles and narratives, stored in the generated column `map_stories.search_vector`), `sort` = `year`, `title` or `relevance` (the default with a search: title or subject matches first), paginated |
 | `GET /map-stories/{slug}` | One story with its full document |
 | `GET /map-stories/ambient` | Faint background stories active in a year. `year` (required), `bbox=w,s,e,n` |
 | `GET /collections`, `GET /collections/{slug}` | Published curated sets, with their items resolved to current records |
