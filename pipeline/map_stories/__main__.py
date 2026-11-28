@@ -468,7 +468,11 @@ def catalogue_emit(theme: str | None, kind: str | None, tier: str | None, limit:
     """JSON items (slug, qid, name, kind, span, scope, description) for a workflow's args."""
     from pipeline.map_stories import catalogue as cat
 
-    click.echo(json.dumps(cat.emit(cat.read(cat.CATALOGUE), theme, kind, tier, limit), ensure_ascii=False, indent=1))
+    from pipeline.map_stories.brief import _db
+
+    rows = cat.read(cat.CATALOGUE)
+    types = {q: t[0] for q, t in _db([r.qid for r in rows if r.status == "todo" and r.in_db == "y"]).items()}
+    click.echo(json.dumps(cat.emit(rows, theme, kind, tier, limit, types), ensure_ascii=False, indent=1))
 
 
 @catalogue.command("triage-apply")

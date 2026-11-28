@@ -16,7 +16,7 @@ flowchart TB
     T --> E["catalogue emit: a wave's items"]
     E --> A{"Subject in the atlas?"}
     A -->|no| I["import-slice, or anchor to its leader"]
-    A -->|yes| W["author: cheatsheet --wide, brief, research, build, check --strict"]
+    A -->|yes| W["author: cheatsheet, brief, research, build, strict check"]
     I --> W
     W --> R["reviewer: check, digest, hints, sources, preview"]
     R -->|REDO once| W
@@ -89,25 +89,31 @@ author). Its reviewers cost more because they now must read the sources (see bel
 ## The catalogue
 
 `pipeline/map_stories/catalogue.tsv` ranks every candidate subject, so a wave starts from a list
-instead of from memory. It was built on 2026-11-28 in three passes:
+instead of from memory. It was built on 2026-11-28 in four passes:
 
 | Pass | What it does | Rows |
 |---|---|---|
 | Enumerate | DB entities of the story-shaped types (wars, rebellions, migrations, trade routes, epidemics, disasters, cultures, movements, empires that ended before 1950), the battle queue, Wikidata occupations (explorers, pirates, outlaws) | 1,253 + 188 |
 | Scout | Seven agents list subjects per theme (piracy and crime, prehistory, exploration, migrations, trade and technology, disasters and science, conquests); `resolve` turns titles into Q-ids | 745 |
 | Merge | Joins the three, drops subjects that have a story, prices and tiers the rest by sitelinks and article size | 1,817 |
-| Triage | Eight Sonnet agents (0.5M in all) judge each non-battle row from their own knowledge: keep, weak or drop | 1,377 judged |
+| Triage | Eight Sonnet agents (0.5M in all) judge each non-battle row from their own knowledge: keep, weak or drop. Then every overlap cluster that triage demoted whole (Calico Jack, Anne Bonny and Mary Read; the five Barbary rows; the Sinaloa, Cali and Guadalajara cartels) gets its best-covered member back | 1,377 judged, 13 restored |
 
 | Status | Rows | Meaning |
 |---|---|---|
-| `todo` | 705 (449 wide, 256 battles) | Ready for a wave |
-| `weak:<reason>` | 563 | Mappable but thin, very broad, or overlapping another row; a wave takes them last, or merges them |
+| `todo` | 718 (462 wide, 256 battles) | Ready for a wave |
+| `weak:<reason>` | 550 | Mappable but thin, very broad, or overlapping another row; a wave takes them last, or merges them |
 | `dropped:<reason>` | 365 | Not a map story: a modern state, a concept, a single site, a person with no journey |
 | `blocked:<reason>` | 184 | A thin article (153), before the timeline (30), no article (1) |
 
-The 705 `todo` rows cost about 610M billed tokens at the pilot rate (roughly $630 at Sonnet list
-prices); the 235 tier-A rows cost about 220M. Battles never went through triage: they come from the
-battle queue, which was already vetted.
+The 718 `todo` rows cost about 620M billed tokens at the pilot rate (roughly $640 at Sonnet list
+prices); the 238 tier-A rows cost about 220M. Battles never went through triage: they come from the
+battle queue, which was already vetted. Triage worked from the agents' own knowledge, so it is a
+first pass: the `weak` rows are where the next few hundred stories come from.
+
+`emit` gives `description: yes` only when the row's atlas entity is the event itself (an `event_*`
+type, a migration, a trade route or an epidemic). For a person, a polity, a culture, a place, or a
+title that redirected into another article (`[article: …]` in the scope), the item carries a `note`
+that the Q-id is the story's anchor, and the author leaves that entity's description alone.
 
 ## Running a wave
 

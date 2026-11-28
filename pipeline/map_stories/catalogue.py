@@ -329,11 +329,36 @@ def summary(rows: list[Row]) -> str:
     return "\n".join(lines)
 
 
-def emit(rows: list[Row], theme: str | None, kind: str | None, tier: str | None, limit: int) -> list[dict]:
+#: DB types whose entity *is* the story's subject, so the author may write its long description.
+#: A person, a polity, a culture or a place is only the story's anchor: its description stays its own.
+STORY_SUBJECT_TYPES = {"migration", "trade_route", "epidemic_disease"}
+
+
+def _is_story_subject(db_type: str | None) -> bool:
+    return bool(db_type) and (db_type.startswith("event_") or db_type in STORY_SUBJECT_TYPES)
+
+
+def emit(rows: list[Row], theme: str | None, kind: str | None, tier: str | None, limit: int,
+         types: dict[str, str] | None = None) -> list[dict]:
+    """Workflow items for the `todo` rows. `types` maps Q-id → DB entity type (the CLI looks them up):
+    `description: yes` only when the entity is the event itself, and a `note` when the Q-id is an anchor
+    (a person, a polity, a place, or the broader article a redirected title landed on)."""
     pick = [r for r in rows if r.status == "todo" and (not theme or r.theme == theme) and (not kind or r.kind == kind)
             and (not tier or r.tier in tier)]
-    return [{"slug": r.slug, "qid": r.qid, "name": r.title, "kind": r.kind, "span": f"{r.start}..{r.end}",
-             "scope": r.scope, "description": "yes" if r.in_db == "y" else "no"} for r in pick[:limit]]
+    types = types or {}
+    items = []
+    for r in pick[:limit]:
+        redirect = re.search(r"\s*\[article: (.+)\]$", r.scope)
+        db_type = types.get(r.qid)
+        item = {"slug": r.slug, "qid": r.qid, "name": r.title, "kind": r.kind, "span": f"{r.start}..{r.end}",
+                "scope": r.scope[: redirect.start()] if redirect else r.scope,
+                "description": "yes" if r.in_db == "y" and not redirect and _is_story_subject(db_type) else "no"}
+        if redirect:
+            item["note"] = f"{r.qid} is the article '{redirect.group(1)}', not this title: anchor to it, no description"
+        elif r.in_db == "y" and not _is_story_subject(db_type):
+            item["note"] = f"{r.qid} is a {db_type or 'non-event'} in the atlas: the story's anchor, not its subject"
+        items.append(item)
+    return items
 
 
 #: Story kind → the bulk importer's entity type for a subject that is not in the atlas yet.

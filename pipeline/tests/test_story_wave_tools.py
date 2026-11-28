@@ -121,7 +121,8 @@ def test_catalogue_round_trip_emit_and_import_slice(tmp_path: Path) -> None:
     back = cat.read(path)
     assert [r.slug for r in back] == ["blackbeard", "norse", "out-of-africa"] and back[0].cost == 2.11
     assert [e["slug"] for e in cat.emit(back, None, "migration", None, 10)] == ["norse"]  # blocked rows never emit
-    assert cat.emit(back, "piracy", None, "A", 10)[0]["description"] == "yes"
+    person = cat.emit(back, "piracy", None, "A", 10, {"Q213518": "person"})[0]
+    assert person["description"] == "no" and "anchor" in person["note"]  # a pirate's story never rewrites his biography
     spec = cat.import_slice(back, "migration", "story-subjects-migration")
     assert spec["where"] == "VALUES ?item { wd:Q1 }" and spec["entity_type"] == "migration"
 
@@ -147,3 +148,17 @@ def test_triage_verdicts_fold_into_the_rows(tmp_path: Path) -> None:
     assert ren.scope == "Italy to the north [article: Renaissance art]"  # the redirect note survives
     assert deep.status == "blocked:before-timeline"  # only todo rows are triaged
     assert tally == {"keep": 1, "drop": 1, "weak": 1}
+
+
+def test_emit_writes_a_description_only_when_the_entity_is_the_event() -> None:
+    rows = [
+        cat.Row(slug="war", title="Pequot War", qid="Q1", kind="war", in_db="y"),
+        cat.Row(slug="jazz", title="History of jazz", qid="Q2", kind="diffusion", in_db="y", scope="New Orleans outwards [article: Jazz]"),
+        cat.Row(slug="madagascar", title="Madagascar", qid="Q3", kind="migration", in_db="y"),
+        cat.Row(slug="new", title="Darien scheme", qid="Q4", kind="migration", in_db="n"),
+    ]
+    out = {i["slug"]: i for i in cat.emit(rows, None, None, None, 10, {"Q1": "event_war", "Q2": "event_war", "Q3": "political_entity"})}
+    assert out["war"]["description"] == "yes" and "note" not in out["war"]
+    assert out["jazz"]["description"] == "no" and out["jazz"]["scope"] == "New Orleans outwards" and "'Jazz'" in out["jazz"]["note"]
+    assert out["madagascar"]["description"] == "no" and "political_entity" in out["madagascar"]["note"]
+    assert out["new"]["description"] == "no" and "note" not in out["new"]
