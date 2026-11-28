@@ -75,7 +75,8 @@ describe('manifest lookups', () => {
     expect(docNeighbours(DOCS_INDEX_SLUG)).toEqual({ prev: undefined, next: findDoc('product-overview') });
     expect(docNeighbours('frontend-app').prev?.slug).toBe('backend');
     expect(docNeighbours('system-overview').prev?.slug).toBe('for-geographers');
-    expect(docNeighbours('map-story-authoring').next?.slug).toBe('api');
+    expect(docNeighbours('map-story-authoring').next?.slug).toBe('story-waves');
+    expect(docNeighbours('story-waves').next?.slug).toBe('api');
     expect(docNeighbours('content-bundle').next).toBeUndefined();
     expect(docNeighbours('no-such-page')).toEqual({});
   });

@@ -52,6 +52,7 @@ mindmap
       Local setup
       Importing data
       Story authoring
+      Story waves
     Reference
       REST API
       Vector tiles

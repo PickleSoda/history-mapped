@@ -35,17 +35,17 @@ flowchart TB
 
 ## What exists
 
-There are 107 stories (2026-11-28). 70 are battlefield maps: 59 battles, 7 naval battles and 4
-sieges, from Megiddo to Dien Bien Phu. The other 37 are wide stories:
+There are 111 stories (2026-11-28). 70 are battlefield maps: 59 battles, 7 naval battles and 4
+sieges, from Megiddo to Dien Bien Phu. The other 41 are wide stories:
 
 | Kind | Stories |
 |---|---|
 | `war` | the Greco-Persian Wars, the Second Punic War, the Hundred Years', Thirty Years' and Seven Years' Wars, the Napoleonic Wars, the American Civil War, both world wars (the second in Europe and Africa) |
-| `campaign` | Alexander's wars, the First Crusade, and the battles too big for one field: Tsushima, the Marne (1914), Midway, Stalingrad, Kursk, Normandy |
+| `campaign` | Alexander's wars, the First Crusade, Blackbeard's piracy, and the battles too big for one field: Tsushima, the Marne (1914), Midway, Stalingrad, Kursk, Normandy |
 | `expansion` | the early Muslim conquests, the Mongol conquests, the Scramble for Africa |
-| `exploration` | Zheng He's treasure voyages, Columbus, Vasco da Gama, Magellan and Elcano |
-| `migration` | the Bantu expansion, the Migration Period, the Atlantic slave trade |
-| `trade_route` | the Silk Road, the Indian Ocean dhow trade, the Hanseatic League |
+| `exploration` | Zheng He's treasure voyages, Columbus, Vasco da Gama, Magellan and Elcano, Lewis and Clark |
+| `migration` | the Indo-European migrations, the Bantu expansion, the Migration Period, the Atlantic slave trade |
+| `trade_route` | the Silk Road, the Indian Ocean dhow trade, the Hanseatic League, the Medellín Cartel |
 | `diffusion`, `event` | the revolutions of 1848 and 1989; the French Revolution |
 | `epidemic` | the Plague of Justinian, the Black Death, smallpox in the Americas, the 1918 influenza |
 
@@ -54,6 +54,8 @@ Four are ambient: the Black Death, the 1918 influenza, the Hanseatic League and 
 chronicle's map layer, among them the dhow trade, the Punic, Napoleonic and world wars and the
 Mongol conquests; each keys only the steps that match an entry. The curated sets
 `wars-and-conquests`, `voyages-trade-and-migration`, `revolutions` and `great-battles` list them.
+Candidates for more are ranked in `pipeline/map_stories/catalogue.tsv`; see
+[Story waves](../implementation-docs/story-waves.md).
 
 | Kind | Scale | Since schema |
 |---|---|---|

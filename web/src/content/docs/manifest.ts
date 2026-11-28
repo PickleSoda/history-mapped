@@ -249,6 +249,13 @@ export const DOC_PAGES: readonly DocEntry[] = [
     path: 'docs/implementation-docs/map-story-authoring.md',
     description: 'Authoring map stories: step-by-step battle maps with formations, movements and narrative on the atlas.',
   },
+  {
+    slug: 'story-waves',
+    title: 'Story waves',
+    section: 'guides',
+    path: 'docs/implementation-docs/story-waves.md',
+    description: 'Writing map stories in bulk with agents: the catalogue, the tools, what a story costs and what reviewers keep fixing.',
+  },
   // ── Reference ─────────────────────────────────────────────────────────────
   {
     slug: 'api',

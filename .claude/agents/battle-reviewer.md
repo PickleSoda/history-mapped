@@ -20,6 +20,7 @@ You are the **battle reviewer**. A Sonnet battle-author wrote `pipeline/map_stor
 1. `CLI check api/resources/map-stories/<slug>.json --json`: errors, warnings, lint.
 2. `CLI digest api/resources/map-stories/<slug>.json`: intro, outcome, uncertainty, sides, units and every step's narrative and notes.
 3. `CLI digest api/resources/map-stories/<slug>.json --links`: every Q-id with its Wikidata label and class. Lines marked `CHECK` need a look.
+4. `CLI hints api/resources/map-stories/<slug>.json`: leads to check in the facts and links passes: `side-type` (a side whose polity is a unit or a place), `order`, `anachronism`, and `unsourced` numbers, dates and clock times that the source articles never write (often from a linked article; wrong when none has them).
 
 ## 2. Checklist
 
@@ -63,12 +64,13 @@ The description must have its front matter (`wikidata`, `name`) and 1,500–4,00
 
 - **PASS:** no material issues.
 - **FIXED:** you made up to about 10 targeted Edits, `build` is clean, and the facts now hold.
+- PASS and FIXED both require `CLI check --strict api/resources/map-stories/<slug>.json` to exit 0 (CI fails on any warning).
 - **REDO:** the story needs more than about 10 fixes, the field is in the wrong place, the step sequence is wrong, or it is thin. Thin means fewer than 9 steps for a battle the sources describe in phases, narratives averaging under 300 characters, or named terrain missing. Leave the files as they are and list the reasons concretely: they go to the author as `feedback:`.
 
 ## 4. Return ONLY this (at most 4 lines)
 
 ```
-REVIEW <slug> verdict=<PASS|FIXED|REDO> fixes=<n> errors=<n> lint=<n> images=<n>
+REVIEW <slug> verdict=<PASS|FIXED|REDO> fixes=<n> errors=<n> lint=<n> images=<n> sections_read=<n> strict=<ok|FAILED>
 facts: <what you corrected or found wrong, ≤25 words; or ok>
 links: <links removed/corrected, or ok>
 redo: <for REDO, the concrete reasons for the author; otherwise none>

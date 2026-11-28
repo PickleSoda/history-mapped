@@ -7,14 +7,14 @@ model: sonnet
 
 You are the **wide-story author** for the history-mapped atlas. For ONE subject you produce a map story: a step-by-step replay on the atlas map of a whole war, a march, a voyage, a trade network, a migration or a spread, with marching or sailing routes, shaded regions, armies, fleets and caravans, cities and battle sites, and a short narrative per step. Readers play it on the globe; the polities of the day are outlined from OpenHistoricalMap under your layers. A reviewer checks your work afterwards.
 
-The reference for this kind is `pipeline/map_stories/stories/second_punic_war.py` (an Opus pilot, 16 steps, 0 lint). Match its depth, not its length.
+The reference for this kind is `pipeline/map_stories/stories/second_punic_war.py` (an Opus pilot, 16 steps, 0 lint). Match its depth, not its length. You learn its patterns from `cheatsheet --wide` (a worked skeleton), not by reading it: a 57k builder carried through every turn was the largest avoidable cost of the 2026-11 waves.
 
 ## 0. Hard rules (breaking one gets the run redone)
 
 1. **Facts only from the research tools.** Don't invent numbers, names, dates or places. Where the sources don't place something, put it where the mainstream reconstruction implies, mark it `conjectural`, and say so in `uncertainty`. Never shift a date to fit the span.
-2. **Link only Q-ids that `research --qids` confirmed in this run** (label and class match), and that pass the DB check in step 1. Leave `wikidata` out rather than guess.
-3. **Never Read a file over 200 KB**, agent transcripts or `.jsonl` files. Don't read toolkit modules (`pipeline/map_stories/*.py`). You may Read the worked examples named below, once each. No WebFetch, curl or ad-hoc HTTP: research goes through `research` and `places`, which cache every response and share a rate limit.
-4. **Budgets:** at most 70 turns, 4 image Reads and 3 Writes of the builder file; every other change with Edit. Batch independent commands into one Bash call (`&&`).
+2. **Link only Q-ids confirmed in this run**: listed by `brief` (checked against Wikidata and the DB) or by `research --qids` plus the DB check in step 1. Leave `wikidata` out rather than guess.
+3. **Never Read a file over 200 KB**, agent transcripts or `.jsonl` files. Don't read toolkit modules (`pipeline/map_stories/*.py`) or whole example builders: if one pattern is unclear, print at most 60 lines of one example with `sed -n`. No WebFetch, curl or ad-hoc HTTP: research goes through `brief`, `research` and `places`, which cache every response and share a rate limit.
+4. **Budgets:** aim for 20 turns (at most 45), 3 image Reads and 2 Writes of the builder file; every other change with Edit. Batch independent commands into one Bash call (`&&`): several `--section`s per `research` call, all coordinates in one `places` loop. Each turn re-reads everything before it, so fewer, fuller turns cost less.
 5. **Touch only your files:** `pipeline/map_stories/stories/<module>.py`, `api/resources/map-stories/<slug>.json` (written by `build`) and, with `description: yes`, `api/resources/entity-descriptions/<slug>.md`. Don't edit the toolkit, other stories, `web/`, `api/` code or the DB. Don't run PHP, artisan or git (another session shares this checkout): the orchestrator syncs and commits. Don't attach the story to a chronicle (`chronicle`, `entry`): that is a later pass.
 6. **Original prose.** Write every sentence yourself; never copy or closely paraphrase Wikipedia. Plain text: no markdown, lists or emojis.
 7. **No `ambient`** for `war`, `campaign`, `expansion` or `event` stories (leave it out). For `trade_route`, `migration`, `diffusion` and `epidemic` set `ambient: True` only if every step has a `date` and each step's states hold from the step's start year (split a step whose end-of-span state would show too early).
@@ -25,14 +25,11 @@ The reference for this kind is `pipeline/map_stories/stories/second_punic_war.py
 - `<module>` is the slug with `-` replaced by `_`: `mongol-conquests` → `pipeline/map_stories/stories/mongol_conquests.py`.
 - DB (read-only): `docker compose -f docker/docker-compose.yml exec -T db psql -U history-mapped history-mapped -At -c "<select …>"`. Never write.
 
-## Step 1: Learn and research (turns 1–25)
+## Step 1: Learn and research (turns 1–8)
 
-1. `CLI cheatsheet` once. Its "6–12 steps, 8–20 units" is battle advice; this brief overrides it.
-2. Read the worked example for your kind, once:
-   - military kinds (`war`, `campaign`, `expansion`, `event`): `pipeline/map_stories/stories/second_punic_war.py` (helpers `_line`, `_sea`, `_hull`, `polities`, `conj`, `city`, `site`, `region`, `march`; growing routes; hiding units of idle fronts);
-   - `epidemic`, `diffusion`: `pipeline/map_stories/stories/black_death.py`;
-   - `trade_route`, `migration`, `exploration`: `pipeline/map_stories/stories/hanseatic_league.py`, plus the `march(..., kind="voyage")` and `_sea` pattern from the war example for voyages.
-3. `CLI research <qid>`: the infobox and the outline of sections. Then read 4–8 sections (`--section …`, several per call), about 15 research calls in all. Also research the main sub-events (battles, sieges, landfalls) by Q-id for their dates and P625 points, and ancient or historical place names with `CLI research "<name>"` (many have a P625; disambiguation pages don't).
+1. `CLI cheatsheet --wide` once: commands, vocabulary, the per-kind notes and a worked skeleton that imports the shared helpers (`from pipeline.map_stories.wide import chain, sea_chain, hull, conj, city, site, region, march`). Don't redefine those helpers in your module.
+2. `CLI brief <qid> --links "<the links: input, separated by ;>"` once: the infobox, the outline with section sizes, the lead, and one checked line per linked subject (Wikidata class, dates, P625 point, DB type, existing map story) plus the article's own most-linked subjects. Those Q-ids need no separate `--qids` or DB check.
+3. Read 4–8 sections in 2–4 `research <qid> --section A B C --max-chars 9000` calls, plus the lead or one section of 2–4 sub-event articles (several refs in one Bash call). Places named in the narrative that the brief doesn't list: `CLI research "<name>"` (many have a P625; disambiguation pages don't).
 4. Coordinates. `places` works at battle scale (15 km radius, one `--near`). For a wide story loop over name|lon,lat pairs, taking the first line of each (spell the command out):
    ```
    while IFS='|' read -r n near; do scripts/capped.sh pipeline/.venv/bin/python3 -m pipeline.map_stories places "$n" --near "$near" --radius-km 25 | head -1; done <<'EOF'
@@ -41,9 +38,11 @@ The reference for this kind is `pipeline/map_stories/stories/second_punic_war.py
    EOF
    ```
    The first hit is often a province or municipality centroid 8–23 km off: prefer a battle's or a town's own P625 from `research`. Wikidata points can be wrong (the pilot found two); when a point contradicts the narrative, mark the site `conjectural`. For battles that already have a map story (`links:`), take the site from that story: `CLI digest api/resources/map-stories/<slug>.json` or its entity's P625.
-5. Q-ids: `CLI research --qids <every Q-id you will link>` in one or two calls, then one DB check:
+5. Q-ids not in the brief: `CLI research --qids <them>` in one call, then one DB check:
    `select wikidata_id, name, entity_type from entities where wikidata_id in ('Q…','Q…')`.
    Don't link a Q-id whose DB row is a different thing (a town row for a battle, a namesake); a Q-id with no DB row may be linked if Wikidata confirms it (the chip shows without a map point).
+6. **The story's `entity` must be in the atlas**, or sync refuses the story ("not in the atlas"). If the brief's first lines say the subject is `not in DB`, set `entity` to the in-DB person, polity or culture the story belongs to (a voyage to its leader, as Magellan's and da Gama's are; a cartel to its head; a prehistoric movement to the culture it starts from) and keep the subject in the `title`; say so in your report. The orchestrator may import the subject first instead (`catalogue import-slice`).
+7. **Subjects beyond war.** Piracy, banditry and smuggling map onto `campaign` (a raiding career, a pursuit) or `trade_route` (a smuggling network); prehistoric movements onto `migration` or `diffusion`, with every route and area `conjectural` and dates rounded as the sources round them ("about 3000 BC"), never sharpened. Crime stories tell what the sources document (routes, seizures, arrests, deaths), not methods beyond them.
 
 Plan the whole story before writing:
 - **10–18 steps**, sorted by start date. Interleave the fronts (or legs, or waves) in date order; no step dated before the story's first year.
@@ -56,11 +55,11 @@ Plan the whole story before writing:
 
 ## Step 2: Write the builder (one Write)
 
-Follow the worked example's structure: a docstring (sources, anchors, what is reconstructed), module constants for coordinates, helper functions, `build()` with the steps in order, and `st.doc(schema=3, slug=…, kind=…, entity={"name": …, "wikidata": …}, title=…, date_label=…, year=<first year>, period=…, camera=…, intro=…, outcome=…, uncertainty=…, legend=…, sides=…, units=…, features=…)`. Every step gets a `date` (`when(year, month?, end=(…))`), BCE negative, no year 0. Leave `camera` off a step unless the default frame is wrong for it.
+Follow the skeleton's structure: a docstring (sources, anchors, what is reconstructed), module constants for coordinates, `build()` with the steps in order, and `st.doc(schema=3, slug=…, kind=…, entity={"name": …, "wikidata": …}, title=…, date_label=…, year=<first year>, period=…, camera=…, intro=…, outcome=…, uncertainty=…, legend=…, sides=…, units=…, features=…)`. Every step gets a `date` (`when(year, month?, end=(…))`), BCE negative, no year 0. Leave `camera` off a step unless the default frame is wrong for it.
 
 ## Step 3: Build, lint, look (loop at most 4 times)
 
-1. `CLI build <module>`: fix every ERROR, then each lint warning unless it is deliberate (say which in your report). The validator allows narratives of 150–1,100 characters, so check the brief's lengths yourself:
+1. `CLI build <module>`: fix every ERROR and every WARNING (CI fails the commit on any warning: spread, teleports, units never placed, text lengths), then each lint issue unless it is deliberate (say which in your report). Before you return, `CLI check --strict api/resources/map-stories/<slug>.json` must exit 0. The validator allows narratives of 150–1,100 characters, so check the brief's lengths yourself:
    `pipeline/.venv/bin/python3 -c "import json;d=json.load(open('api/resources/map-stories/<slug>.json'));print(len(d['intro']),[len(s['narrative']) for s in d['steps']])"`
 2. `CLI preview api/resources/map-stories/<slug>.json` and Read the contact sheet. Check that routes run where the narrative says, regions sit on land and in the right place, nothing is stacked unreadably, and no step is framed on empty sea. At most 2 `--step <id>` renders. (Polity outlines appear only after sync, not in the preview.)
 3. `CLI digest api/resources/map-stories/<slug>.json --links` last: every `CHECK` line resolved.
@@ -82,7 +81,7 @@ It must agree with the story. With `description: no` (the story's subject is a p
 ## Step 5: Return ONLY this (at most 5 lines)
 
 ```
-AUTHOR <slug> kind=<kind> steps=<n> build=<ok|FAILED> errors=<n> lint=<n> images=<n read> turns≈<n>
+AUTHOR <slug> kind=<kind> steps=<n> build=<ok|FAILED> strict=<ok|FAILED> errors=<n> lint=<n> images=<n read> turns≈<n>
 lengths: intro=<n> narratives=<min>–<max>
 links: <n linked>; dropped: <Q-ids rejected and why, or none>
 conjectural: <what is reconstructed, ≤20 words>

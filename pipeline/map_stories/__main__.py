@@ -159,11 +159,12 @@ def cli() -> None:
 
 
 @cli.command()
-def cheatsheet() -> None:
+@click.option("--wide", is_flag=True, help="The sheet for wide stories (war, voyage, trade, migration, spread): a worked skeleton.")
+def cheatsheet(wide: bool) -> None:
     """Print the vocabulary, helper signatures, builder skeleton and commands (<150 lines)."""
-    from pipeline.map_stories.cheatsheet import render
+    from pipeline.map_stories.cheatsheet import render, render_wide
 
-    click.echo(render())
+    click.echo(render_wide() if wide else render())
 
 
 @cli.command()
@@ -211,8 +212,9 @@ def build(modules: tuple[str, ...], build_all: bool, verbose: bool, force: bool)
 @click.argument("files", nargs=-1, type=click.Path(exists=True, path_type=Path))
 @click.option("--verbose", is_flag=True, help="Print every issue, one per line.")
 @click.option("--json", "as_json", is_flag=True, help="Machine-readable output (for the reviewer).")
-def check(files: tuple[Path, ...], verbose: bool, as_json: bool) -> None:
-    """Validate and lint story JSON. Exit 1 on errors (warnings and lint never fail)."""
+@click.option("--strict", is_flag=True, help="Exit 1 on warnings too: the CI gate (MapStoryWarningsTest fails on any).")
+def check(files: tuple[Path, ...], verbose: bool, as_json: bool, strict: bool) -> None:
+    """Validate and lint story JSON. Exit 1 on errors; with --strict on warnings too (lint never fails)."""
     targets = list(files) or story_files()
     ok, out = True, []
     for f in targets:
@@ -223,7 +225,7 @@ def check(files: tuple[Path, ...], verbose: bool, as_json: bool) -> None:
             doc = {}
         else:
             res = analyse(doc)
-        ok = ok and res["ok"]
+        ok = ok and res["ok"] and not (strict and res["warnings"])
         if as_json:
             out.append(report_json(_rel(f), res))
         else:
@@ -232,6 +234,8 @@ def check(files: tuple[Path, ...], verbose: bool, as_json: bool) -> None:
             click.echo("\n".join(report_lines(_rel(f), doc, res, verbose, budget)))
     if as_json:
         click.echo(json.dumps(out[0] if len(out) == 1 else out, ensure_ascii=False, indent=1))
+    if strict and not ok and not as_json:
+        click.echo("STRICT: fails the CI gate (fix every warning, not only errors)")
     sys.exit(0 if ok else 1)
 
 
@@ -298,6 +302,19 @@ def research(args: tuple[str, ...]) -> None:
     click.echo(run(" ".join(ref), opts["section"], opts["outline"], opts["qids"], opts["lang"], int(opts["max-chars"]), opts["refresh"]))
 
 
+@cli.command()
+@click.argument("ref")
+@click.option("--links", multiple=True, help="A linked subject (title or Q-id); repeat, or space-separate.")
+@click.option("--auto", type=int, default=30, show_default=True, help="Also list the article's first N links the DB knows (0: none).")
+@click.option("--max-chars", type=int, default=9000, show_default=True)
+def brief(ref: str, links: tuple[str, ...], auto: int, max_chars: int) -> None:
+    """Start here: overview, lead and every linked subject checked (Wikidata + DB) in one call."""
+    from pipeline.map_stories.brief import run
+
+    names = [n for chunk in links for n in (re.split(r"\s*;\s*", chunk) if ";" in chunk else [chunk]) if n]
+    click.echo(run(ref, names, auto, max_chars))
+
+
 def _near(value: str | None) -> tuple[float, float] | None:
     if not value:
         return None
@@ -339,6 +356,148 @@ def queue(limit: int, kinds: str, show: int) -> None:
 
     rows = q.build(limit, tuple(k.strip() for k in kinds.split(",") if k.strip()))
     click.echo(q.summary(rows, q.QUEUE, show))
+
+
+@cli.command()
+@click.argument("file", required=False, type=click.Path(exists=True, path_type=Path))
+@click.option("--chronicle", help="The chronicle's slug (default: the story's own `chronicle`).")
+@click.option("--floor", type=float, default=0.3, show_default=True, help="Share of steps that must find an entry.")
+@click.option("--all", "all_layers", is_flag=True, help="Every story that is a chronicle layer now.")
+@click.option("--json", "as_json", is_flag=True)
+def layer(file: Path | None, chronicle: str | None, floor: float, all_layers: bool, as_json: bool) -> None:
+    """Key story steps to chronicle entries (no agent): CHRONICLE_ENTRIES and coverage."""
+    from pipeline.map_stories import layer as lay
+
+    targets = lay.layered_stories() if all_layers else []
+    if file:
+        slug = chronicle or (json.loads(file.read_text()).get("chronicle") or {}).get("slug")
+        if not slug:
+            raise click.UsageError("give --chronicle <slug>")
+        targets.append((file, slug))
+    if not targets:
+        raise click.UsageError("give a story file or --all")
+    rows = []
+    for path, slug in targets:
+        lines, row = lay.report(path, slug, floor)
+        rows.append(row)
+        if not as_json:
+            click.echo("\n".join(lines if len(targets) == 1 else lines[:1]))
+    if as_json:
+        click.echo(json.dumps(rows[0] if len(rows) == 1 else rows, ensure_ascii=False, indent=1))
+
+
+@cli.command()
+@click.argument("files", nargs=-1, type=click.Path(exists=True, path_type=Path))
+@click.option("--all", "all_files", is_flag=True, help="Every committed story.")
+@click.option("--no-sources", is_flag=True, help="Skip the number/date check against the cached source articles.")
+def hints(files: tuple[Path, ...], all_files: bool, no_sources: bool) -> None:
+    """Content leads for the reviewer: anachronisms, side types, step order, clock times, unsourced numbers."""
+    from pipeline.map_stories import hints as h
+
+    targets = story_files() if all_files else list(files)
+    if not targets:
+        raise click.UsageError("give story files or --all")
+    for f in targets:
+        found = h.hints(f, sources=not no_sources)
+        click.echo(f"HINTS {_rel(f)}: {len(found)}")
+        for line in found[:25]:
+            click.echo("  " + line)
+        if len(found) > 25:
+            click.echo(f"  … {len(found) - 25} more")
+
+
+@cli.group()
+def catalogue() -> None:
+    """Candidate subjects for map stories: enumerate, resolve, merge, summary, emit."""
+
+
+@catalogue.command("enumerate")
+@click.option("--battles", type=int, default=260, show_default=True, help="Top rows of the battle queue to include.")
+@click.option("--no-occupations", is_flag=True, help="Skip the Wikidata occupation listing (explorers, pirates, outlaws…).")
+def catalogue_enumerate(battles: int, no_occupations: bool) -> None:
+    """DB entity types (wars, revolts, migrations, cultures…) + the battle queue + occupations → enumerated.tsv."""
+    from pipeline.map_stories import catalogue as cat
+
+    rows = cat.from_db() + (cat.from_battles(battles) if battles else []) + ([] if no_occupations else cat.from_occupations())
+    out = cat.WORK / "enumerated.tsv"
+    cat.write(rows, out)
+    click.echo(f"{len(rows)} rows → {_rel(out)}: " + ", ".join(f"{k} {v}" for k, v in sorted(__import__('collections').Counter(r.theme for r in rows).items())))
+
+
+@catalogue.command("resolve")
+@click.argument("titles", type=click.Path(exists=True, path_type=Path))
+def catalogue_resolve(titles: Path) -> None:
+    """A scout list (TSV: title, kind, theme[, scope, start, end]) → Q-ids → <name>.resolved.tsv."""
+    from pipeline.map_stories import catalogue as cat
+
+    rows = cat.resolve_titles(titles)
+    out = cat.WORK / f"{titles.stem}.resolved.tsv"
+    cat.write(rows, out)
+    missing = [r.title for r in rows if not r.qid]
+    click.echo(f"{len(rows) - len(missing)}/{len(rows)} resolved → {_rel(out)}" + (f"; no article: {'; '.join(missing[:15])}" if missing else ""))
+
+
+@catalogue.command("merge")
+@click.argument("inputs", nargs=-1, required=True, type=click.Path(exists=True, path_type=Path))
+@click.option("--out", "out_path", type=click.Path(path_type=Path), default=None, help="Default: pipeline/map_stories/catalogue.tsv")
+def catalogue_merge(inputs: tuple[Path, ...], out_path: Path | None) -> None:
+    """Enrich (sitelinks, article size, DB row), drop subjects that have a story, dedupe, tier → catalogue.tsv."""
+    from pipeline.map_stories import catalogue as cat
+
+    rows = cat.merge([r for p in inputs for r in cat.read(p)])
+    out = out_path or cat.CATALOGUE
+    cat.write(rows, out)
+    click.echo(f"→ {_rel(out)}\n" + cat.summary(rows))
+
+
+@catalogue.command("summary")
+@click.option("--file", "path", type=click.Path(exists=True, path_type=Path), default=None)
+def catalogue_summary(path: Path | None) -> None:
+    """Counts by theme and tier, kinds, and the cost at measured rates."""
+    from pipeline.map_stories import catalogue as cat
+
+    click.echo(cat.summary(cat.read(path or cat.CATALOGUE)))
+
+
+@catalogue.command("emit")
+@click.option("--theme")
+@click.option("--kind")
+@click.option("--tier", help="e.g. A or AB")
+@click.option("--limit", type=int, default=20, show_default=True)
+def catalogue_emit(theme: str | None, kind: str | None, tier: str | None, limit: int) -> None:
+    """JSON items (slug, qid, name, kind, span, scope, description) for a workflow's args."""
+    from pipeline.map_stories import catalogue as cat
+
+    click.echo(json.dumps(cat.emit(cat.read(cat.CATALOGUE), theme, kind, tier, limit), ensure_ascii=False, indent=1))
+
+
+@catalogue.command("triage-apply")
+@click.argument("merged", type=click.Path(exists=True, path_type=Path))
+@click.argument("verdicts", nargs=-1, required=True, type=click.Path(exists=True, path_type=Path))
+@click.option("--out", "out_path", type=click.Path(path_type=Path), default=None, help="Default: pipeline/map_stories/catalogue.tsv")
+def catalogue_triage_apply(merged: Path, verdicts: tuple[Path, ...], out_path: Path | None) -> None:
+    """Fold triage verdicts (slug, fit, kind, scope, reason) into a merged catalogue."""
+    from pipeline.map_stories import catalogue as cat
+
+    rows, tally = cat.apply_triage(cat.read(merged), list(verdicts))
+    out = out_path or cat.CATALOGUE
+    cat.write(rows, out)
+    click.echo(f"triage: {dict(tally)} → {_rel(out)}\n" + cat.summary(rows))
+
+
+@catalogue.command("import-slice")
+@click.option("--kind", required=True, help="Story kind whose not-in-DB subjects to import (war, migration, trade_route…).")
+@click.option("--id", "slice_id", default=None, help="Slice id (default: story-subjects-<kind>).")
+def catalogue_import_slice(kind: str, slice_id: str | None) -> None:
+    """Write a bulk slice that imports the catalogue's missing subjects of one kind (by explicit Q-ids)."""
+    from pipeline.map_stories import catalogue as cat
+
+    sid = slice_id or f"story-subjects-{kind.replace('_', '-')}"
+    spec = cat.import_slice(cat.read(cat.CATALOGUE), kind, sid)
+    out = REPO / "pipeline" / "bulk" / "slices" / f"{sid}.json"
+    out.write_text(json.dumps(spec, ensure_ascii=False, indent=1) + "\n")
+    n = spec["where"].count("wd:")
+    click.echo(f"{n} Q-ids → {_rel(out)} (entity_type {spec['entity_type']}); then: python -m pipeline.bulk run {sid}")
 
 
 if __name__ == "__main__":

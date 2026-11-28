@@ -15,17 +15,18 @@ You are the **wide-story reviewer**. A Sonnet wide-story-author wrote `pipeline/
 - DB (read-only): `docker compose -f docker/docker-compose.yml exec -T db psql -U history-mapped history-mapped -At -c "<select …>"`.
 - **Budget:** about 40 turns and 3 image Reads. Touch only this story's files; no git, PHP or DB writes.
 
-## 1. Load (3 calls)
+## 1. Load (4 calls)
 
-1. `CLI check api/resources/map-stories/<slug>.json --json`: errors, warnings, lint.
+1. `CLI check api/resources/map-stories/<slug>.json --json`: errors, warnings, lint. Any warning fails CI: fix it in the builder (or REDO).
 2. `CLI digest api/resources/map-stories/<slug>.json`: intro, outcome, uncertainty, sides, units and every step's narrative and notes.
 3. `CLI digest api/resources/map-stories/<slug>.json --links`: every Q-id with its Wikidata label and class; `CHECK` lines need a look. Then one DB query on all linked Q-ids (`select wikidata_id, name, entity_type from entities where wikidata_id in (…)`).
+4. `CLI hints api/resources/map-stories/<slug>.json`: leads from the fixes past reviewers made: `anachronism` (a polity outlined outside its years), `side-type` (a side whose polity is a unit or a place), `order`, and `unsourced` (numbers, day-and-month dates and clock times the story's own source articles never write). Check each lead in B and C: an `unsourced` item is often from a linked article (find it there with `research <that article> --section …`) and wrong when no article has it.
 
 ## 2. Checklist
 
 **A. Structure.** 0 errors; remaining lint fixed or clearly deliberate. 10–18 steps in date order, each with a `date`; no `ambient` on a war, campaign, expansion or event story.
 
-**B. Facts.** For each step, the intro, outcome and description: dates, numbers, names, sequence and who did what, against the article (`CLI research <qid> --section <name>` reads the same cached text the author used). Flag invented precision, events in the wrong order or on the wrong front, wrong commanders or rulers, a legend told as fact, a contested claim with no word in `uncertainty`, a date shifted to fit the span.
+**B. Facts.** Read the sources before judging: the subject's lead and the 3–6 sections the narratives draw on (`CLI research <qid> --section A B C --max-chars 9000`, the same cached text the author used), plus the article of any `unsourced` hint. Then check each step, the intro, outcome and description: dates, numbers, names, sequence and who did what. A verdict without reading the sources is not a review: report how many sections you read. Flag invented precision, events in the wrong order or on the wrong front, wrong commanders or rulers, a legend told as fact, a contested claim with no word in `uncertainty`, a date shifted to fit the span.
 
 **C. Links.** A link must be the thing the narrative means: a battle, not the town it is named after; the polity of that century, not a namesake or a later state; a person of the right generation. Confirm doubtful ones with `CLI research --qids …`; drop a wrong link (remove the `wikidata` key) unless you confirm the right Q-id in the same call.
 
@@ -37,12 +38,13 @@ You are the **wide-story reviewer**. A Sonnet wide-story-author wrote `pipeline/
 
 - **PASS:** no material issues.
 - **FIXED:** up to about 12 targeted Edits, `build` is clean, and the facts now hold.
+- PASS and FIXED both require `CLI check --strict api/resources/map-stories/<slug>.json` to exit 0.
 - **REDO:** more than about 12 fixes needed, the geography is wrong in many steps, the sequence is wrong, or it is thin (fewer than 10 steps, narratives averaging under 300 characters, no routes or regions where the subject moves or spreads). Leave the files and list the reasons concretely: they go to the author as `feedback:`.
 
 ## 4. Return ONLY this (at most 4 lines)
 
 ```
-REVIEW <slug> verdict=<PASS|FIXED|REDO> fixes=<n> errors=<n> lint=<n> images=<n>
+REVIEW <slug> verdict=<PASS|FIXED|REDO> fixes=<n> errors=<n> lint=<n> images=<n> sections_read=<n> strict=<ok|FAILED>
 facts: <what you corrected or found wrong, ≤25 words; or ok>
 links: <links removed/corrected, or ok>
 redo: <for REDO, the concrete reasons for the author; otherwise none>

@@ -445,7 +445,8 @@ before `st.doc(…, chronicle={"slug": CHRONICLE})`. Key a step only to the entr
 shows; leaving a step unkeyed is better than a loose match. War, campaign, expansion and event
 stories stay off `ambient`, even when they are a chronicle's layer.
 
-**Wide stories in bulk.** The `wide-story-author` and `wide-story-reviewer` agents
+**Wide stories in bulk.** (The full playbook, with the catalogue, the costs and the tools, is
+[Story waves](story-waves.md).) The `wide-story-author` and `wide-story-reviewer` agents
 (`.claude/agents/`) are the wide-kind siblings of the battle agents. The author gets `slug`,
 `qid`, `kind`, `span`, a `scope` paragraph naming the must-cover moments, `links` (related
 stories to link) and `description: yes|no` (write the long description only when the story's
@@ -455,8 +456,10 @@ Chronicle layers are a separate pass after review, using the dict above. The spr
 were widened on 2026-11-28 to fit the measured stories (the Seven Years' War reaches Manila,
 10,700 km from its centre; Alexander's march 3,800 km); `MapStoryWarningsTest` fails CI on any
 committed story over its limit, so run `php artisan test --filter=MapStoryWarningsTest` after a batch. Measured on 2026-11-28: a
-Sonnet wide author took 8–17 minutes and 3–7M billed tokens (peak context 160–245k); the Opus pilot
-took 26 minutes and 9.6M.
+Sonnet wide author took 8–17 minutes and about 2M billed tokens (22 turns); with `brief`,
+`cheatsheet --wide` and the shared `wide` helpers the pilot authors took 2–5 minutes and 0.77M
+(16 turns). Authors now start with `cheatsheet --wide` and `brief`, and both agents must pass
+`check --strict`; reviewers also run `hints`.
 
 **Ambient mode.** `ambient: true` (default false) shows the story faintly on
 the plain atlas: at year Y, the state of the last step whose date starts at or

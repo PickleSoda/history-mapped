@@ -42,6 +42,7 @@ const SOURCES = import.meta.glob<string>(
     '../../../../docs/implementation-docs/setup.md',
     '../../../../docs/implementation-docs/data-contributor-guide.md',
     '../../../../docs/implementation-docs/map-story-authoring.md',
+    '../../../../docs/implementation-docs/story-waves.md',
     '../../../../docs/schemas/rest-api.md',
     '../../../../docs/schemas/atlas-tiles.md',
     '../../../../docs/schemas/relation-graph-api.md',

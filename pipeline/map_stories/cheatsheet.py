@@ -19,13 +19,16 @@ from pipeline.map_stories import geo, layout, schema
 CLI = "scripts/capped.sh pipeline/.venv/bin/python3 -m pipeline.map_stories"
 
 COMMANDS = """\
+brief "<Title>"|Qid [--links "A;B"]   START HERE: overview, lead, linked subjects checked against Wikidata + DB, P625 points
 research "<Title>"|Qid               outline (sections + sizes) and infobox: date, coords, sides, commanders [Qids], strength, losses
 research <ref> --section A "B c"     plain text of those sections ('lead' = intro); --max-chars N (default 6000)
 research --qids Q1 Q2 …              label, dates, class and description of each Q-id: link only Q-ids confirmed here
 places "A" "B" … --near LON,LAT|Qid  coordinates, source, distance; AMBIGUOUS when two matches lie in range; --elevation
 places "Fiume X" --near … --geometry river|stream|coast|lake|woods|marsh|ridge|road   simplified line as a Python literal
 build <module>                       run stories/<module>.py → validate + lint → api/resources/map-stories/<slug>.json
-check <json> [--verbose|--json]      ≤20 lines: counts, then issues by step; exit 1 only on errors
+check <json> [--strict|--json]       ≤20 lines: counts, then issues by step; --strict: exit 1 on warnings too (= CI)
+hints <json>                         reviewer leads: anachronisms, side types, step order, numbers/dates not in sources
+layer <json> --chronicle <slug>      key steps to a chronicle's entries; prints CHRONICLE_ENTRIES and coverage
 preview <json>                       contact sheet of every step (one PNG); --step ID for one step at 900×600
 digest <json> [--links|--step ID]    the story's prose without coordinates; --links checks every Q-id's label/class
 queue [--limit N]                    ranked battles without a story → output/map-stories/queue.tsv"""
@@ -76,6 +79,80 @@ Features (= terrain): points city port market mine outbreak site | route (line, 
 State: st.state("fid", active=False, state="disrupted", value_n=120, value_label="120 ships", intensity=.8, area=…, area_from_entity={"wikidata": "Q…"})
 Step entities=[ent("Genoa", "Q1449", role="…", show=True)]: chips; show draws the entity's own atlas shape at the step's date.
 Geometry: route(a, b, c, sea=True) keeps waypoints (name the straits); hull_region(places, buffer_km); buffer_ring(pt, km); merge_rings(…)."""
+
+
+WIDE_SKELETON = '''\
+"""<Subject>, <span> — map story builder (schema 3, <kind>).
+Sources: the Wikipedia articles in `sources`, read through `brief` and `research`.
+Anchors: battle sites and towns from their P625 (the brief lists them); reconstructed: <routes, regions>."""
+from pipeline.map_stories.geo import merge_rings, offset
+from pipeline.map_stories.layout import Story, ent, when
+from pipeline.map_stories.wide import chain, city, conj, hull, march, region, sea_chain, site
+
+# ── places (lon, lat), each with where it came from ──
+LISBON = (-9.139, 38.722)          # P625 (brief)
+CAPE = (18.474, -34.357)           # Cape of Good Hope P625
+CALICUT = (75.78, 11.25)           # P625
+# Waypoint segments; a route grows by joining them step by step. Name the capes/straits/passes you pass.
+LEG1 = [LISBON, (-16.0, 28.0), (-23.5, 15.0)]
+LEG2 = [(-23.5, 15.0), (-20.0, -20.0), CAPE]
+POLITY = ("Kingdom of Portugal", "Q45670")   # confirmed in the brief
+
+def build() -> dict:
+    st = Story()
+    # 1 ── one step per moment, in date order; 350–800 characters of your own prose
+    st.step("departure", "Leaving Lisbon", "July 1497", """Narrative …""",
+            date=when(1497, 7), camera={"center": [-12.0, 30.0], "zoom": 3.6},
+            entities=[ent(*POLITY, role="sent the fleet", show=True),     # show=True: the player outlines its OHM border
+                      ent("Vasco da Gama", "Q7328", role="captain-major")])
+    st.state("route", active=True, line=chain(LEG1))                      # the route so far
+    st.state("lisbon", active=True)
+    st.put("fleet", start=list(LISBON), at=list(LEG1[-1]), move="sail", via=LEG1[1:-1])  # points as lists; first move needs start=
+    conj(st)                                                              # the arrow is a reconstruction
+    st.note(offset(LISBON, east=-200_000, north=150_000), "Four ships, about 170 men", "event")
+
+    # 2 ──
+    st.step("cape", "Round the Cape", "November 1497", """Narrative …""", date=when(1497, 11, end=(1497, 12)),
+            entities=[ent(*POLITY, show=True)])
+    st.state("route", line=chain(LEG1, LEG2))
+    st.put("fleet", at=offset(CAPE, east=0, north=-60_000), move="sail", via=LEG2[1:-1])  # > 150 km needs via
+    # region states: st.state("plague", active=True, state="infected"|"peak"|"recovered", area=hull(A, B, km=60))
+    # places: st.state("calicut", active=True, state="captured", by="<side>")   (captured needs by=)
+    # idle fronts: st.hide("unit"); later st.put("unit", start=old_pos, at=new_pos, move="march")
+
+    features = [
+        city("lisbon", LISBON, "Lisbon", name="Lisbon", qid="Q597", kind="port"),
+        city("calicut", CALICUT, "Calicut", name="Kozhikode", qid="Q132049", kind="port"),
+        march("route", "Da Gama's route, 1497–98", sea_chain(LEG1), route_kind="voyage"),
+        # site("x", AT, "Battle of X, 1500", "Battle of X", "Q…"),  region("taken", "extent", "Land taken by 1500", hull(A, B, C, km=40), side="p")
+    ]
+    return st.doc(
+        schema=3, slug="voyage-of-x", kind="exploration",
+        entity={"name": "<the subject, as the DB names it>", "wikidata": "Q7328"},
+        title="<Title, span>", date_label="1497–1499", year=1497,
+        period={"start": {"year": 1497, "month": 7}, "end": {"year": 1499, "month": 9}},
+        camera={"center": [20.0, 0.0], "zoom": 2.4},
+        intro="600–1,300 characters", outcome="…", uncertainty="names every reconstructed route/region and source conflict",
+        legend=[{"swatch": "#1d4ed8", "label": "Route (reconstructed)", "style": "line"}],
+        sources=[{"title": "X — Wikipedia", "url": "https://en.wikipedia.org/wiki/X", "kind": "web"}],
+        sides=[{"id": "p", "name": "Portugal", "color": "#1d4ed8", "polity": {"name": POLITY[0], "wikidata": POLITY[1]}}],
+        units=[{"id": "fleet", "side": "p", "kind": "fleet", "label": "Da Gama's fleet"}],   # army fleet caravan merchant_ship expedition group
+        features=features,
+    )
+'''
+
+WIDE_NOTES = '''\
+war / campaign / expansion / event: armies as `army` units per front; hide idle fronts; `region` extent/front for land
+  that changes hands; polities as step entities with show=True (don't redraw a polity). No ambient.
+exploration: `fleet`/`expedition` units, `sea_chain` routes through named capes/straits, landfalls as `site`/`port`.
+trade_route: `port`/`market` cities, `march(..., route_kind="trade")`, `caravan`/`merchant_ship` units; ambient only if
+  every step's states hold from its start year.
+migration: `group` units, route_kind "migration", `region` spread/extent hulls (conjectural); prehistory: every
+  route and area conjectural, dates as the sources round them (no invented precision).
+epidemic / diffusion: `outbreak` sites, regions with state infected → peak → recovered (or spread/affected).
+crime, piracy, banditry: `campaign` (raids, a career) or `trade_route` (smuggling networks); units `fleet`/`ship`/`group`.
+Spread limits (km from the median centre): campaign 5,000, event 5,000, diffusion 10,000, others 20,000.
+Gate: `check --strict` must pass (CI fails on any warning). Steps 10–18. Narratives 350–800, intro 600–1,300.'''
 
 
 def _first_line(obj) -> str:  # noqa: ANN001
@@ -159,6 +236,20 @@ def limits() -> str:
     note = re.search(r'len\(note\["text"\]\) > (\d+)', src)
     extra = [f"unit label ≤{label.group(1)}" if label else "", f"note ≤{note.group(1)}" if note else ""]
     return "  chars: " + ", ".join(parts + [e for e in extra if e])
+
+
+def render_wide() -> str:
+    """The wide-story sheet: commands, vocabulary, then a worked skeleton (instead of a 57k example builder)."""
+    lines = [f"WIDE-STORY CHEATSHEET — schema {schema.SCHEMA_VERSION}. Read this instead of example builders.", ""]
+    lines.append(f"COMMANDS  (prefix every one with: {CLI})")
+    lines += ["  " + c for c in COMMANDS.splitlines()]
+    lines += ["", "VOCABULARY (schema.py)"] + vocabulary()
+    lines += [limits(), ""]
+    lines += ["  Story() — records steps; st.<method>:"]
+    lines += [f"    {n}{_sig(f)} — {_first_line(f)}" for n, f in inspect.getmembers(layout.Story, inspect.isfunction) if not n.startswith("_")]
+    lines += ["", "KINDS"] + ["  " + r for r in WIDE_NOTES.splitlines()]
+    lines += ["", "SKELETON  (pipeline/map_stories/stories/<module>.py)"] + ["  " + s for s in WIDE_SKELETON.splitlines()]
+    return "\n".join(lines)
 
 
 def render() -> str:

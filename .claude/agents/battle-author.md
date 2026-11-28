@@ -54,7 +54,7 @@ Follow the cheatsheet skeleton:
 
 ## Step 3: Build, lint, look (loop at most 4 times)
 
-1. `CLI build <module>` validates, lints and writes the JSON. It prints the counts and then the issues grouped by step.
+1. `CLI build <module>` validates, lints and writes the JSON. It prints the counts and then the issues grouped by step. Fix every ERROR and every WARNING: CI fails the commit on any warning (units never placed, a jump with no arrow, text lengths, a point outside the battlefield). Before you return, `CLI check --strict api/resources/map-stories/<slug>.json` must exit 0.
    - Fix every ERROR.
    - Fix lint warnings (`overlap`, `contact`, `density`, `arrow-start`, `notes`, `camera`, `framing`, `static`) unless the warning is deliberate. For example, two blocks in contact must both be `state: "engaged"`.
    - Fix with Edit, never by rewriting the file.
@@ -82,7 +82,7 @@ It must agree with the story's facts and numbers.
 ## Step 5: Return ONLY this (at most 4 lines)
 
 ```
-AUTHOR <slug> steps=<n> units=<n> build=<ok|FAILED> errors=<n> lint=<n> images=<n read> turns≈<n>
+AUTHOR <slug> steps=<n> units=<n> build=<ok|FAILED> strict=<ok|FAILED> errors=<n> lint=<n> images=<n read> turns≈<n>
 links: <Q-ids linked, comma-separated>; dropped: <Q-ids rejected and why, or none>
 conjectural: <what is reconstructed, ≤15 words>
 notes: <unfixed lint you judged deliberate, or anything the reviewer should check; or none>
