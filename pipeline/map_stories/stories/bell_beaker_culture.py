@@ -51,22 +51,13 @@ UN = ("Unetice culture", "Q773818")
 def build() -> dict:
     st = Story()
 
-    st.step("tagus", "The Tagus estuary", "About 2800 BCE", """The earliest maritime Beaker pots come from the Tagus estuary in Portugal, with radiocarbon dates in the twenty-eighth century BCE and some at about 2750. Researchers differ on what lay behind them. One view derives the style from small impressed Copoz beakers around the estuary; another sees seaborne contact with Morocco. Newer work treats the Beaker phenomenon as an idea and a style that joined different traditions, not one people. Fortified Copper Age places such as Vila Nova de Sao Pedro stood nearby.""",
+    st.step("tagus", "The Tagus estuary", "About 2800 BCE", """Some of the earliest maritime Beaker pots come from the Tagus estuary in Portugal, with radiocarbon dates in the twenty-eighth century BCE and some at about 2750. Researchers differ on what lay behind them. One view derives the style from small impressed Copoz beakers around the estuary; another sees seaborne contact with Morocco. Newer work treats the Beaker phenomenon as an idea and a style that joined different traditions, not one people. In the Vila Nova culture, the presence or absence of Beaker material divides the sequence into two periods.""",
             date=when(-2800, end=(-2700,)), camera={"center": [-7.0, 39.0], "zoom": 5.0},
             entities=[ent(*POLY, role="the phenomenon", show=True)])
     st.state("tagus", active=True, state="founded")
     st.state("vnsp", active=True)
     st.state("origin", active=True, state="new", area=hull(TAGUS, VNSP, (-8.9, 38.2), km=35))
     st.put("w", at=list(TAGUS))
-
-    st.step("iberia", "Into the Iberian interior", "About 2500 BCE", """Later dates come from Andalusia, c. 2500 to 2200 BCE, so the style reached the south and east of the peninsula after Portugal. Corded beakers turn up near the coasts, in three zones: the western Pyrenees, the lower Ebro with the east coast, and the north-west. Los Millares, a large Copper Age settlement in the south-east, is one of the places where Beaker material is found. Beaker use here marks the late Chalcolithic and runs into the first centuries of the Bronze Age.""",
-            date=when(-2600, end=(-2200,)), camera={"center": [-5.0, 39.5], "zoom": 5.0},
-            entities=[ent(*POLY, role="the phenomenon", show=True)])
-    st.state("origin", area=hull(TAGUS, VNSP, MILLARES, (-1.0, 41.5), (-8.5, 42.5), km=60))
-    st.state("route-ib", active=True, line=chain(IB1))
-    st.state("millares", active=True)
-    st.put("w", at=list(MILLARES), move="spread", via=IB1[1:-1])
-    conj(st)
 
     st.step("brittany", "By sea to Brittany and up the Loire", "About 2600 BCE", """The first moves out of the Tagus were by sea. A northern move reached the southern coast of Armorica, where an enclave formed in what is now Brittany. From there the Beaker network followed an old axe-exchange corridor: the Loire, then across the Gatinais to the Seine, then to the lower Rhine. Maritime Beakers are thought to have reached the lower Rhine around 2600 BCE. The line shown is a reconstruction of that corridor, not an attested track.""",
             date=when(-2600, end=(-2500,)), camera={"center": [-1.0, 46.5], "zoom": 4.6},
@@ -78,6 +69,15 @@ def build() -> dict:
     st.state("veluwe", active=True)
     conj(st)
 
+    st.step("iberia", "Into the Iberian interior", "About 2500 BCE", """Later dates come from Andalusia, c. 2500 to 2200 BCE, so the style reached the south later than Portugal. Corded beakers turn up near the coasts, in three zones: the western Pyrenees, the lower Ebro with the east coast, and the north-west. At Los Millares, Beaker material likewise marks the line between two periods of the local Copper Age culture. Beaker use here marks the late Chalcolithic and runs into the first centuries of the Bronze Age.""",
+            date=when(-2500, end=(-2200,)), camera={"center": [-5.0, 39.5], "zoom": 5.0},
+            entities=[ent(*POLY, role="the phenomenon", show=True)])
+    st.state("origin", area=hull(TAGUS, VNSP, MILLARES, (-1.0, 41.5), (-8.5, 42.5), km=60))
+    st.state("route-ib", active=True, line=chain(IB1))
+    st.state("millares", active=True)
+    st.put("w", at=list(MILLARES), move="spread", via=IB1[1:-1])
+    conj(st)
+
     st.step("med", "The Mediterranean enclaves", "About 2500 BCE", """A southern move reached the Mediterranean. Enclaves appeared in south-western Spain and in southern France around the Gulf of Lion, and Beaker material reached the Po Valley, probably along the western Alpine routes once used to distribute jadeite axes. In Italy the style, from about 2500 to 2200 BCE, was adopted selectively beside the older Remedello and Rinaldone cultures. It is strongest around Lake Garda and in Tuscany. The north-west shows links to the Rhone, the east to Central Europe.""",
             date=when(-2500, end=(-2200,)), camera={"center": [5.0, 42.5], "zoom": 4.6},
             entities=[ent(*POLY, role="the phenomenon", show=True)])
@@ -87,7 +87,7 @@ def build() -> dict:
     st.put("s", start=list(MILLARES), at=list(GARDA), move="spread", via=MED[1:-1])
     conj(st)
 
-    st.step("rhine", "Where Beaker met Corded Ware", "About 2500 BCE", """The Rhine formed the western edge of the great Corded Ware zone, and the two traditions met there. Beaker settlements are hard to find and the pots mostly survive in graves. Single burials with weapons, often under barrows, differ from the collective, weaponless burials of earlier western Europe. A 2014 review found that single and communal burial both occur across the Beaker zone, which undercuts the older idea that single burial was borrowed from Corded Ware and carried west.""",
+    st.step("rhine", "Where Beaker met Corded Ware", "About 2500 BCE", """The Rhine formed the western edge of the great Corded Ware zone, and the two traditions met there. Beaker settlements in Central Europe have proved hard to identify. Single burials with weapons, often under barrows, differ from the collective, weaponless burials of earlier western Europe. A 2014 review found that single and communal burial both occur across the Beaker zone, which undercuts the older idea that single burial was borrowed from Corded Ware and carried west.""",
             date=when(-2500), camera={"center": [6.0, 51.0], "zoom": 5.2},
             entities=[ent(*POLY, role="the phenomenon", show=True), ent(*CW, role="eastern neighbour", show=True)])
     st.state("rhine", active=True, state="new", area=hull(VELUWE, (4.0, 50.0), (7.5, 50.0), (7.0, 53.0), km=40))
@@ -112,7 +112,7 @@ def build() -> dict:
     st.put("b", start=list(VELUWE), at=list(NEWGRANGE), move="sail", via=CHAN[1:] + IRL[1:-1])
     conj(st)
 
-    st.step("eastward", "Eastward into the Corded Ware horizon", "From about 2400 BCE", """From about 2400 BCE the Beaker network spread east into the Corded Ware horizon. According to the article it replaced Corded Ware as far as the Vistula in Poland. Heyd concluded in 1998 that Beaker was intrusive in southern Germany and lived alongside local Corded Ware for a time. Meanwhile the Single Grave tradition of the north shared this period. The Vistula leg is a conjectural extension of the Danube line.""",
+    st.step("eastward", "Eastward into the Corded Ware horizon", "From about 2400 BCE", """From about 2400 BCE the Beaker network spread east into the Corded Ware horizon. It replaced Corded Ware as far as the Vistula in Poland. Heyd concluded in 1998 that Beaker was intrusive in southern Germany and lived alongside local Corded Ware for a time. Meanwhile the Single Grave tradition of the north shared this period. The Vistula leg is a conjectural extension of the Danube line.""",
             date=when(-2400), camera={"center": [16.0, 50.5], "zoom": 5.0},
             entities=[ent(*POLY, role="the phenomenon", show=True), ent(*CW, role="displaced", show=True)])
     st.state("route-vis", active=True, line=chain(VIS))
@@ -128,13 +128,13 @@ def build() -> dict:
     st.put("b", at=list(ROSS), move="spread", via=CORK[1:-1])
     conj(st)
 
-    st.step("amesbury", "Beaker burials near Stonehenge", "About 2400 to 2300 BCE", """In Wessex, rich Beaker burials gather around Stonehenge, whose Neolithic form was elaborated at this time. The Amesbury Archer is one example, and the later Bush Barrow another. Similar circular enclosures were built in central Germany, and Pommelte, made by Beaker people about 2300 BCE, resembles Stonehenge closely. Both show a shared ritual world across the network, though the sources do not say how the two were linked.""",
-            date=when(-2380, end=(-2300,)), camera={"center": [3.0, 52.0], "zoom": 4.6},
+    st.step("amesbury", "Beaker burials near Stonehenge", "About 2300 BCE", """In Wessex, rich Beaker burials gather around Stonehenge, whose Neolithic form was elaborated at this time. The Amesbury Archer is one example, and the later Bush Barrow another. Similar circular enclosures were built in central Germany, and Pommelte, made by Beaker people about 2300 BCE, resembles Stonehenge closely. Its excavators hold that the two monuments were built by the same culture with the same view of the world.""",
+            date=when(-2300), camera={"center": [3.0, 52.0], "zoom": 4.6},
             entities=[ent(*POLY, role="the phenomenon", show=True)])
     st.state("pommelte", active=True)
     st.state("stonehenge", state="peak")
 
-    st.step("unetice", "Central Europe's Beaker ends", "About 2300 BCE", """In Central Europe the distinct Beaker culture was over by about 2300 BCE, when the Unetice culture took its place. The Beaker elements had merged with local Late Neolithic tradition, and the eastern group's links with early Unetice intensified, bringing new social change and metallurgy. The sources note that the culture had a short life where it was absorbed: in the Netherlands and Denmark typical Beaker features were gone within 200 to 300 years.""",
+    st.step("unetice", "Central Europe's Beaker ends", "About 2300 BCE", """In Central Europe the distinct Beaker culture was over by about 2300 BCE, when the Unetice culture took its place. Here, as in the north, Beaker ways blended into local Late Neolithic tradition, which challenges older ideas of a purely elite phenomenon. In northern Jutland the typical Beaker features lasted 200 to 300 years at most; Denmark's ties with the Beaker East Group of Unetice then intensified, bringing social change and new metalworking that opened the Northern Bronze Age.""",
             date=when(-2300), camera={"center": [13.0, 50.0], "zoom": 4.9},
             entities=[ent(*UN, role="successor", show=True), ent(*POLY, role="fading here", show=True)])
     st.state("central", state="recovered")
@@ -149,7 +149,7 @@ def build() -> dict:
     conj(st)
     st.hide("e")
 
-    st.step("tin", "Tin and bronze", "2200 to 2100 BCE", """Britain's one distinctive export of the time was probably tin, taken from streams in Cornwall and Devon as raw cassiterite pebbles. Tin turned copper into bronze from about 2200 BCE, and Britain was the first region of Europe to move all its metalwork to full tin-bronze, between 2200 and 2100 BCE. The metal travelled across Britain, into Ireland and over to the continent. Central Europe and Scandinavia adopted full tin-bronze about 2000 to 1800 BCE.""",
+    st.step("tin", "Tin and bronze", "2200 to 2100 BCE", """Britain's one distinctive export of the time was probably tin, taken from streams in Cornwall and Devon as raw cassiterite pebbles. Tin turned copper into bronze from about 2200 BCE, and Britain was the first region of Europe to move all its metalwork to full tin-bronze, between 2200 and 2100 BCE. The metal travelled across Britain, into Ireland and over to the continent. Scandinavia and Central Europe adopted full tin-bronze by about 1800 BCE.""",
             date=when(-2200, end=(-2100,)), camera={"center": [-2.5, 51.0], "zoom": 5.4},
             entities=[ent(*POLY, role="the phenomenon", show=True)])
     st.state("route-cornwall", active=True, line=chain(WCORN))
@@ -167,7 +167,7 @@ def build() -> dict:
     st.put("s", at=list(SARD), move="sail", via=[(5.5, 41.0)])
     conj(st)
 
-    st.step("end", "The end of the Beaker world", "To 1800 BCE", """The Beaker phenomenon faded unevenly. It disappeared as early as 2300 BCE in some areas and lasted to about 1650 in others. In Britain it declined about 2200 to 2100 as food vessels and cinerary urns replaced beakers, and it was out of use by about 1700 BCE. Ireland shows a similar end about 1700. As the Beaker packages disappeared, the Nordic Bronze Age and the Unetice world took over the networks.""",
+    st.step("end", "The end of the Beaker world", "To 1800 BCE", """The Beaker phenomenon faded unevenly. It disappeared as early as 2300 BCE in some areas and lasted to about 1650 in others. In Britain it declined about 2200 to 2100 as food vessels and cinerary urns replaced beakers, and it was out of use by about 1700 BCE. Ireland shows a similar end about 1700. Where the Beaker packages disappeared, the Unetice culture and, in the north, the Northern Bronze Age followed.""",
             date=when(-1800), camera={"center": [3.0, 50.0], "zoom": 3.8},
             entities=[ent(*POLY, role="ended", show=True)])
     st.hide("w"); st.hide("n"); st.hide("s"); st.hide("b")
@@ -176,7 +176,7 @@ def build() -> dict:
     st.state("origin", state="recovered")
 
     features = [
-        city("tagus", TAGUS, "Tagus estuary", name="Lisbon", qid="Q597", kind="port"),
+        city("tagus", TAGUS, "Tagus estuary", name="Tagus estuary", kind="port"),
         site("vnsp", VNSP, "Vila Nova de Sao Pedro", "Castro de Vila Nova de São Pedro", "Q1792866"),
         city("millares", MILLARES, "Los Millares", name="Los Millares", qid="Q1579766", kind="town"),
         city("brittany", BREST, "Brittany", name="Brittany", qid="Q327", kind="site"),
@@ -187,7 +187,7 @@ def build() -> dict:
         site("newgrange", NEWGRANGE, "Newgrange", "Newgrange", "Q339503"),
         city("ross", ROSS, "Ross Island", name="Ross Island", qid="Q379254", kind="site"),
         city("pommelte", POMMELTE, "Pommelte enclosure", name="Pommelte", kind="site"),
-        city("sardinia", SARD, "Sardinia", name="Sardinia", qid="Q1462", kind="site"),
+        city("sardinia", SARD, "Sardinia", name="Sardinia", kind="site"),
         city("mallorca", MALLORCA, "Mallorca", name="Mallorca", kind="site"),
         city("tiel", TIEL, "Tiel enclosure", name="Tiel", kind="site"),
         city("cornwall", CORNWALL, "Cornwall tin", name="Cornwall", kind="site"),
@@ -219,9 +219,9 @@ def build() -> dict:
         title="The Bell Beaker network, 2800-1800 BCE", date_label="2800-1800 BCE", year=-2800,
         period={"start": {"year": -2800}, "end": {"year": -1800}},
         camera={"center": [3.0, 47.0], "zoom": 3.6},
-        intro="The Bell Beaker phenomenon takes its name from an inverted-bell drinking vessel and appears in Europe from about 2800 BCE. Its pots are found not in one connected territory but in clusters scattered from Iberia to Britain, Ireland, Central Europe and the islands of the western Mediterranean. The earliest dated examples come from the Tagus estuary in Portugal. From there, and along the Rhine, the network carried a package of pots, daggers, bows, buttons and early copper working. Archaeologists have argued for generations whether it was an idea, a trading elite or a migration, and genetic work now points to a mix of all three, with strong population change in Britain.",
-        outcome="By about 1800 BCE the typical Beaker features had faded everywhere into local Bronze Age cultures such as Unetice and the Nordic Bronze Age.",
-        uncertainty="Every route and area is reconstructed from the distribution of pottery and burials, not recorded. The Atlantic sea leg, the Loire to Rhine corridor, the Channel and Irish Sea crossings, the Danube and Vistula lines, the Jutland leg and the tin route are conjectural. Whether the spread was migration, trade or imitation is debated, with the genetic evidence differing by region. Dates are the article's rounded radiocarbon ranges. Regional centres such as the Veluwe, Lake Garda and Csepel stand for wider areas. No trans-Pacific or other date-line legs are needed.",
+        intro="The Bell Beaker phenomenon takes its name from an inverted-bell drinking vessel and appears in Europe from about 2800 BCE. Its pots are found not in one connected territory but in clusters scattered from Iberia to Britain, Ireland, Central Europe and the islands of the western Mediterranean. Some of the earliest dated examples come from the Tagus estuary in Portugal. From there, and along the Rhine, the network carried a package of pots, daggers, bows, buttons and early copper working. Archaeologists have argued for generations whether it was an idea, a trading elite or a migration, and genetic work now suggests that migration played a limited part in the early spread but a strong one later, above all in Britain, where most of the population was replaced.",
+        outcome="By about 1800 BCE the typical Beaker features had faded in most regions, lasting to about 1650 BCE in a few, and local Bronze Age cultures such as Unetice and the Northern Bronze Age had taken their place.",
+        uncertainty="Every route and area is reconstructed from the distribution of pottery and burials, not recorded. The Atlantic sea leg, the Loire to Rhine corridor, the Channel and Irish Sea crossings, the Danube and Vistula lines, the Jutland leg and the tin route are conjectural. Whether the spread was migration, trade or imitation is debated, with the genetic evidence differing by region. Dates are the article's rounded radiocarbon ranges. Regional centres such as the Veluwe, Lake Garda and Csepel stand for wider areas.",
         legend=[{"swatch": "#b45309", "label": "Beaker spread (reconstructed)", "style": "line"},
                 {"swatch": "#b45309", "label": "Beaker zone", "style": "fill"}],
         sources=[{"title": "Bell Beaker culture: Wikipedia", "url": "https://en.wikipedia.org/wiki/Bell_Beaker_culture", "kind": "web"}],

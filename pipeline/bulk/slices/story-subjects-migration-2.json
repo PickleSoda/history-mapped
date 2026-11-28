@@ -1,0 +1,10 @@
+{
+ "id": "story-subjects-migration-2",
+ "entity_type": "migration",
+ "description": "Map-story subjects the atlas lacked (wave 4): Ostsiedlung; flight and expulsion of Germans 1944-1950",
+ "where": "VALUES ?item { wd:Q170346 wd:Q1536279 }",
+ "min_sitelinks": 0,
+ "require": [],
+ "priority": 1,
+ "notes": "hand-picked from catalogue.tsv for story wave 4"
+}

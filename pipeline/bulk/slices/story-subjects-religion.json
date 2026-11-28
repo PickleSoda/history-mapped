@@ -1,0 +1,10 @@
+{
+ "id": "story-subjects-religion",
+ "entity_type": "religious_movement",
+ "description": "Map-story subjects the atlas lacked (wave 4): early Christianity",
+ "where": "VALUES ?item { wd:Q51644 }",
+ "min_sitelinks": 0,
+ "require": [],
+ "priority": 1,
+ "notes": "hand-picked from catalogue.tsv for story wave 4"
+}

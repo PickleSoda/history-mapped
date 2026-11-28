@@ -31,8 +31,8 @@ AMBUSH = (-93.04, 32.50)   # conjectural: Highway 154 south of Gibsland
 L1 = [DALLAS, HILLSBORO, DALLAS, STRINGTOWN, SHERMAN]
 L2 = [SHERMAN, DALLAS, TEMPLE]
 L3 = [TEMPLE, DALLAS, (-95.5, 36.0), JOPLIN]
-L4 = [JOPLIN, (-94.8, 40.5), OKABENA, (-90.0, 41.5), LUCERNE, (-90.0, 36.0), RUSTON]
-L5 = [RUSTON, (-96.0, 33.5), WELLINGTON, (-97.5, 35.2), FORT_SMITH, ALMA]
+L4 = [JOPLIN, (-93.5, 35.0), RUSTON, (-90.0, 37.0), LUCERNE, (-90.0, 42.5), OKABENA]   # Ruston late April, banks in May
+L5 = [OKABENA, (-98.5, 39.0), WELLINGTON, (-97.5, 35.2), FORT_SMITH, ALMA]
 L6 = [ALMA, (-94.6, 37.2), PLATTE]
 L7 = [PLATTE, DEXTER]
 L8 = [DEXTER, PLATTVILLE, (-92.0, 38.0), DALLAS, SOWERS]
@@ -51,7 +51,7 @@ def build() -> dict:
     st = Story()
 
     st.step("freed", "Out of Eastham, into Dallas", "February-April 1932",
-            """Clyde Barrow left prison in February 1932 and began robbing stores and gas stations with a former cellmate, Ralph Fults, to raise money and guns for a raid on the Eastham prison farm. Bonnie Parker was with him within weeks. In April Parker and Fults were caught in a failed hardware-store burglary at Kaufman, and Parker was freed when a grand jury refused to indict her. On April 30 Barrow drove the getaway car in a robbery at Hillsboro, where the storekeeper J. N. Bucher was shot dead. The gang's base stayed the working-class west side of Dallas.""",
+            """Clyde Barrow was paroled from Eastham on February 2, 1932 and began robbing stores and gas stations with a fellow inmate, Ralph Fults, to raise money and guns for a raid on the Eastham prison farm. On April 19 Bonnie Parker and Fults were caught in a failed hardware-store burglary at Kaufman. Fults was convicted and never rejoined; Parker was held for a few months until a grand jury failed to indict her, and rejoined Barrow within weeks of her release. On April 30 Barrow drove the getaway car in a robbery at Hillsboro, where the storekeeper J. N. Bucher was shot dead. Barrow's family lived in the West Dallas slum, and family visits would shape the gang's movements.""",
             date=when(1932, 2, end=(1932, 4)), camera={"center": [-96.8, 32.6], "zoom": 6.4},
             entities=[ent(*CLYDE, role="gang leader"), ent(*TX, role="home ground", show=True)])
     st.state("route", active=True, line=chain([DALLAS, HILLSBORO]))
@@ -71,7 +71,7 @@ def build() -> dict:
     conj(st)
 
     st.step("christmas", "A teenager joins", "December 1932-January 1933",
-            """W. D. Jones, a boyhood friend of the Barrow family, joined Parker and Barrow on Christmas Eve 1932, aged sixteen, and the three left Dallas that night. The next day Jones and Barrow killed Doyle Johnson while stealing his car at Temple, Texas. On January 6, 1933, Barrow shot Tarrant County Deputy Malcolm Davis when the gang stumbled into a trap laid for another criminal. By then the gang had been linked to five killings since April, and the pattern of stealing cars and driving far from the crime scene was set.""",
+            """W. D. Jones, a boyhood friend of the Barrow family, joined Parker and Barrow on Christmas Eve 1932, aged sixteen, and the three left Dallas that night. The next day Jones and Barrow killed Doyle Johnson while stealing his car at Temple, Texas. On January 6, 1933, Barrow killed Tarrant County Deputy Malcolm Davis when Parker, Jones and he wandered into a police trap set for another criminal. By then the gang had murdered five people since April.""",
             date=when(1932, 12, end=(1933, 1)), camera={"center": [-96.9, 32.1], "zoom": 6.4},
             entities=[ent(*CLYDE, role="gang leader"), ent(*TX, show=True)])
     st.state("route", line=chain(L1, L2))
@@ -82,21 +82,21 @@ def build() -> dict:
     st.step("joplin", "Shootout at Joplin", "March-April 1933",
             """Clyde's brother Buck was pardoned on March 22, 1933, and he and his wife Blanche joined the gang in a rented apartment in Joplin, Missouri. Noisy card games and a BAR fired by accident drew a neighbour's suspicion. On April 13 five officers came to the address expecting bootleggers. The gang opened fire, killing Detective Harry McGinnis and fatally wounding Constable J. W. Harryman, and escaped, leaving behind weapons, a poem and undeveloped film. Newspapers printed the photographs, including Parker with a cigar, and the gang became front-page news across the country.""",
             date=when(1933, 3, end=(1933, 4)), camera={"center": [-95.5, 35.5], "zoom": 5.2},
-            entities=[ent("Oklahoma", "Q1649", show=True), ent(*CLYDE, role="gang leader")])
+            entities=[ent("Missouri", "Q1581", role="Joplin shootout", show=True), ent(*CLYDE, role="gang leader")])
     st.state("route", line=chain(L1, L2, L3))
     st.state("joplin", active=True, state="contested")
     st.put("gang", at=list(JOPLIN), move="march", via=[DALLAS, (-95.5, 36.0)])
     conj(st)
 
-    st.step("midwest", "North to Minnesota, east to Louisiana", "May 1933",
-            """The gang ranged from Texas as far north as Minnesota over the next three months. In May they tried to rob a bank at Lucerne, Indiana, and robbed the bank at Okabena, Minnesota. At Ruston, Louisiana, they kidnapped Dillard Darby and Sophia Stone while stealing Darby's car, one of several kidnappings of officers and victims whom they usually released far from home, sometimes with money for the journey. Constant travel left them cooking over campfires and quarrelling, five people to a car. The order of these stops is joined here town to town and is a reconstruction.""",
-            date=when(1933, 5), camera={"center": [-91.5, 38.5], "zoom": 4.0},
+    st.step("midwest", "South to Louisiana, north to Minnesota", "April-May 1933",
+            """The gang ranged from Texas as far north as Minnesota over the next three months. In late April, at Ruston, Louisiana, they kidnapped Dillard Darby and Sophia Stone while stealing Darby's car, one of several kidnappings of officers and victims whom they usually released far from home, sometimes with money for the journey. Jones drove off in that car and stayed away until June 8. In May the others tried to rob a bank at Lucerne, Indiana, and robbed the bank at Okabena, Minnesota. Life on the road meant campfire cooking, cold-stream baths and bickering in a crowded car. The line between the towns is a reconstruction.""",
+            date=when(1933, 4, end=(1933, 5)), camera={"center": [-91.5, 38.5], "zoom": 4.0},
             entities=[ent(*CLYDE, role="gang leader")])
     st.state("route", line=chain(L1, L2, L3, L4))
     st.state("okabena", active=True)
     st.state("lucerne", active=True)
     st.state("ruston", active=True)
-    st.put("gang", at=list(RUSTON), move="march", via=L4[1:-1])
+    st.put("gang", at=list(OKABENA), move="march", via=L4[1:-1])
     conj(st)
 
     st.step("wellington", "The Wellington crash", "June 1933",
@@ -107,20 +107,20 @@ def build() -> dict:
     st.state("wellington", active=True)
     st.state("fortsmith", active=True)
     st.state("alma", active=True)
-    st.put("gang", at=list(ALMA), move="march", via=[(-96.0, 33.5), WELLINGTON, (-97.5, 35.2), FORT_SMITH])
+    st.put("gang", at=list(ALMA), move="march", via=[(-98.5, 39.0), WELLINGTON, (-97.5, 35.2), FORT_SMITH])
     conj(st)
 
     st.step("platte", "Red Crown Tourist Court", "July 1933",
             """In July the gang rented two cabins at the Red Crown Tourist Court near Platte City, Missouri, close to a tavern popular with Highway Patrolmen. Taped-over windows, meals paid for in coins and Blanche's riding breeches drew attention, and a druggist reported the purchase of bandages and atropine sulfate for Parker's leg. At 11 p.m. on July 20 Sheriff Holt Coffey led officers with Thompson guns against the cabins. Barrow's stolen BAR outgunned them, and the gang escaped when a bullet disabled the armored car's horn and officers took the noise for a cease-fire signal. Buck had a terrible head wound.""",
             date=when(1933, 7, end=(1933, 7)), camera={"center": [-94.6, 38.0], "zoom": 5.6},
-            entities=[ent("Holt Coffey", "Q5884536", role="Platte County sheriff"), ent(*CLYDE, role="gang leader")])
+            entities=[ent("Holt Coffey", "Q5884536", role="sheriff who led the raid"), ent(*CLYDE, role="gang leader")])
     st.state("route", line=chain(L1, L2, L3, L4, L5, L6))
     st.state("platte", active=True, state="contested")
     st.put("gang", at=list(PLATTE), move="march", via=[(-94.6, 37.2)])
     conj(st)
 
     st.step("dexter", "Dexfield Park", "24 July 1933",
-            """Four days later the gang camped at Dexfield Park, an abandoned amusement park near Dexter, Iowa. Buck was semiconscious and Barrow and Jones dug a grave for him. Residents noticed the bloody bandages, and police and about a hundred onlookers surrounded the camp. In the gunfire Barrow, Parker and Jones escaped on foot, while Buck, shot in the back, and Blanche were captured. Buck died five days later of his head wound and pneumonia after surgery at Perry. The three survivors were now a gang of three, with no money and few weapons.""",
+            """Four days later the gang camped at Dexfield Park, an abandoned amusement park near Dexter, Iowa. Buck was semiconscious and Barrow and Jones dug a grave for him. Residents noticed the bloody bandages, and police and about a hundred onlookers surrounded the camp. In the gunfire Barrow, Parker and Jones escaped on foot, while Buck, shot in the back, and Blanche were captured. Buck died five days later of his head wound and pneumonia after surgery at Perry. Of the five who had checked into the Red Crown, only Barrow, Parker and Jones were still free.""",
             date=when(1933, 7, end=(1933, 7)), camera={"center": [-94.3, 40.5], "zoom": 6.0},
             entities=[ent(*CLYDE, role="gang leader")])
     st.state("route", line=chain(L1, L2, L3, L4, L5, L6, L7))
@@ -141,7 +141,7 @@ def build() -> dict:
     st.state("homerange", active=True, area=region_area)
 
     st.step("eastham", "The Eastham breakout", "16 January 1934",
-            """On January 16, 1934 Barrow arranged the escape of Raymond Hamilton, Henry Methvin and others from the Eastham prison farm, the raid he had planned since 1932. Gang member Joe Palmer shot Major Joe Crowson, who died days later. The attack on a guard, and the bad publicity for Texas, brought the full power of state and federal authorities onto the trail. Prison chief Lee Simmons reportedly vowed to Crowson that everyone involved would be hunted down. Texas then recruited retired Ranger Frank Hamer, who from February 10 trailed Barrow and Parker a town or two behind.""",
+            """On January 16, 1934 Barrow arranged the escape of Raymond Hamilton, Henry Methvin and others from the Eastham prison farm, the raid he had planned since 1932. Gang member Joe Palmer shot Major Joe Crowson, who died days later. The raid brought Texas bad publicity, and the attack on a guard brought the full power of state and federal authorities onto the trail. Prison chief Lee Simmons reportedly vowed to Crowson that everyone involved would be hunted down. Texas then recruited retired Ranger Frank Hamer, who from February 10 trailed Barrow and Parker a town or two behind.""",
             date=when(1934, 1, end=(1934, 2)), camera={"center": [-96.2, 31.8], "zoom": 6.0},
             entities=[ent(*HAMER, role="hired to hunt the gang"), ent(*TX, show=True)])
     st.state("route", line=chain(L1, L2, L3, L4, L5, L6, L7, L8, L9))
@@ -162,7 +162,7 @@ def build() -> dict:
     conj(st)
 
     st.step("ambush", "The ambush on Highway 154", "21-23 May 1934",
-            """Hamer had charted the gang's looping route along the edges of several states, which let them dodge officers who could not cross state lines, and predicted visits to families. A posse of six, Texans Hamer, Ted Hinton, Bob Alcorn and Maney Gault and Louisianans Henderson Jordan and Prentiss Oakley, set up on Highway 154 south of Gibsland, Louisiana, after learning they would visit Methvin's father. About 9:15 a.m. on May 23 the Ford approached, slowed beside Methvin's truck, and the lawmen fired about 130 rounds. Barrow and Parker died at once. Crowds seized souvenirs from the car and bodies.""",
+            """Hamer had charted the gang's looping route along the edges of several states, which let them dodge officers who could not cross state lines, and predicted visits to families. A posse of six, Texans Hamer, Ted Hinton, Bob Alcorn and Maney Gault and Louisianans Henderson Jordan and Prentiss Oakley, set up on Highway 154 south of Gibsland, Louisiana, after learning they would visit Methvin's father. About 9:15 a.m. on May 23 the Ford approached, slowed beside Methvin's truck, and the lawmen fired about 130 rounds. Oakley's first bullet killed Barrow instantly; Hinton said he heard Parker scream. Crowds seized souvenirs from the car and bodies.""",
             date=when(1934, 5, end=(1934, 5)), camera={"center": [-93.5, 33.0], "zoom": 5.8},
             entities=[ent(*HAMER, role="posse leader"), ent("Louisiana", "Q1588", role="ambush site", show=True)])
     st.state("route", line=chain(L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11))
@@ -203,9 +203,9 @@ def build() -> dict:
         title="Bonnie and Clyde", date_label="1932-1934", year=1932,
         period={"start": {"year": 1932, "month": 2}, "end": {"year": 1934, "month": 5}},
         camera={"center": [-95.0, 36.0], "zoom": 4.4},
-        intro="""Between 1932 and 1934 Clyde Barrow, Bonnie Parker and a shifting gang of relatives and friends roamed the central United States in stolen Ford V8s, robbing small stores, filling stations and a few banks during the Great Depression. Nine police officers and several civilians died at their hands. They kept to a ring of states from Texas to Minnesota and Louisiana, using state lines to shake off pursuers, and sheltered with their families around Dallas. Newspaper photographs after the Joplin shootout made them famous. This story follows their flight step by step until a posse led by the former Ranger Frank Hamer ambushed them in Louisiana on 23 May 1934.""",
+        intro="""Between 1932 and 1934 Clyde Barrow, Bonnie Parker and a shifting gang of relatives and friends roamed the central United States in stolen cars, robbing small stores, filling stations and a few banks during the Great Depression. They are believed to have killed at least nine law officers and three civilians. They ranged from Texas as far north as Minnesota, skirting the edges of states so that officers could not follow them across state lines, and their movements centred on visits to their families around Dallas. Newspaper photographs after the Joplin shootout made them famous. This story follows their flight step by step until a posse led by the former Ranger Frank Hamer ambushed them in Louisiana on 23 May 1934.""",
         outcome="Barrow and Parker were killed on Louisiana Highway 154 on May 23, 1934, ending the gang's run.",
-        uncertainty="""Every route line is a reconstruction that joins the towns named in the sources in their stated order; the sources give no road paths. The gang's home range is a hull around named towns. The ambush point south of Gibsland is approximate. Sources disagree on whether Parker or Methvin fired at Grapevine, on the cause of Parker's leg burns, on whether the Sherman killing was theirs, and on whether the posse waited one or two days. Dates of the August-November 1933 wandering are loose.""",
+        uncertainty="""Every route line is a reconstruction that joins the towns named in the sources in their stated order; the sources give no road paths. The gang's home range is a hull around named towns. The ambush point south of Gibsland is approximate. Sources disagree on whether Parker or Methvin fired at Grapevine, on the cause of Parker's leg burns, on whether the Sherman killing was theirs, and on whether the posse waited one or two days; the article gives both 10 and 12 February for the start of Hamer's pursuit. Dates of the August-November 1933 wandering are loose.""",
         legend=[{"swatch": "#b91c1c", "label": "Gang's route (reconstructed)", "style": "line"},
                 {"swatch": "#f59e0b", "label": "Home range", "style": "fill"}],
         sources=[{"title": "Bonnie and Clyde - Wikipedia", "url": "https://en.wikipedia.org/wiki/Bonnie_and_Clyde", "kind": "web"}],

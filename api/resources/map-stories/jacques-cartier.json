@@ -26,9 +26,9 @@
   ],
   "zoom": 2.8
  },
- "intro": "Between 1534 and 1542 the Breton pilot Jacques Cartier made three voyages for Francis I to the Gulf of St Lawrence and the river beyond. The first mapped the Gulf's coasts and ended with a cross raised at Gaspe. The second took him upriver to Stadacona and Hochelaga, through a winter of ice and scurvy, and ended with the seizure of the chief Donnacona. The third tried to plant a colony at Cap-Rouge and find the Kingdom of Saguenay, and collapsed in hardship and hostility. Cartier's lost maps and journals shaped how Europe first pictured the interior of the northern continent. Cartier hoped for a passage to Asia and found a land the French would name Canada.",
+ "intro": "Between 1534 and 1542 the Breton navigator Jacques Cartier made three voyages for Francis I to the Gulf of St Lawrence and the river beyond. The first mapped the Gulf's coasts and ended with a cross raised at Gaspe. The second took him upriver to Stadacona and Hochelaga, through a winter of ice and scurvy, and ended with the seizure of the chief Donnacona. The third tried to plant a colony at Cap-Rouge and find the Kingdom of Saguenay, and collapsed in hardship and hostility. Cartier was the first European to describe and map the Gulf and the shores of the river, in maps and accounts now lost. He hoped for a passage to Asia and found a land he called Canada, after the Iroquoian word for a village.",
  "outcome": "Cartier mapped the Gulf and the river as far as Montreal and named Canada, but his colony failed and France left the St Lawrence alone for decades before Champlain's Quebec.",
- "uncertainty": "All sailing lines, the Atlantic crossings and the Gulf waypoints are reconstructed; Cartier's own maps and journals are partly lost and identifications of his anchorages are debated. The scurvy marker is a token placed at Stadacona, not a mapped area. The winter of 1541-42 is not documented; the settler death toll of about 35 comes from later returning sailors. Positions of Stadacona and Hochelaga are the archaeological sites.",
+ "uncertainty": "All sailing lines, the Atlantic crossings and the Gulf waypoints are reconstructed; Cartier's own maps and accounts are lost, and the Cape Bonavista landfall is assumed. The scurvy marker is a token placed at Stadacona, not a mapped area. The winter of 1541-42 is not documented; the settler death toll of about 35 comes from later returning sailors. The source gives no route for any crossing or for the 1535 and 1541 passages through the Gulf. Positions of Stadacona and Hochelaga are approximate.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -531,36 +531,44 @@
    "label": "Return with Donnacona, 1536",
    "line": [
     [
-     -55.0,
-     50.5
+     -55.98,
+     51.67
     ],
     [
-     -53.7364,
-     50.4598
+     -55.3,
+     51.76
     ],
     [
-     -52.4752,
-     50.4059
+     -54.1943,
+     51.6503
     ],
     [
-     -51.2173,
-     50.3384
+     -53.0941,
+     51.5303
     ],
     [
-     -49.9633,
-     50.2574
+     -52.0,
+     51.4
     ],
     [
-     -48.7139,
-     50.163
+     -50.8008,
+     51.1629
     ],
     [
-     -47.4698,
-     50.0552
+     -49.6141,
+     50.9136
     ],
     [
-     -46.2316,
-     49.9341
+     -48.4404,
+     50.6524
+    ],
+    [
+     -47.28,
+     50.3796
+    ],
+    [
+     -46.1331,
+     50.0954
     ],
     [
      -45.0,
@@ -905,36 +913,44 @@
    "label": "Return, 1542",
    "line": [
     [
-     -55.0,
-     50.5
+     -55.98,
+     51.67
     ],
     [
-     -53.7364,
-     50.4598
+     -55.3,
+     51.76
     ],
     [
-     -52.4752,
-     50.4059
+     -54.1943,
+     51.6503
     ],
     [
-     -51.2173,
-     50.3384
+     -53.0941,
+     51.5303
     ],
     [
-     -49.9633,
-     50.2574
+     -52.0,
+     51.4
     ],
     [
-     -48.7139,
-     50.163
+     -50.8008,
+     51.1629
     ],
     [
-     -47.4698,
-     50.0552
+     -49.6141,
+     50.9136
     ],
     [
-     -46.2316,
-     49.9341
+     -48.4404,
+     50.6524
+    ],
+    [
+     -47.28,
+     50.3796
+    ],
+    [
+     -46.1331,
+     50.0954
     ],
     [
      -45.0,
@@ -1129,7 +1145,7 @@
    "id": "commission",
    "title": "A commission from the king",
    "time": "Spring 1534",
-   "narrative": "In 1534 the bishop of Saint-Malo presented the Breton pilot Jacques Cartier to Francis I, citing his earlier voyages to Newfoundland and Brazil. The king had sponsored Verrazzano's survey of the American coast ten years before and now commissioned a new voyage. The aim was a western passage to the markets of the East Indies and any islands where gold and other rich goods were said to lie. Cartier sailed from Saint-Malo on 20 April with a small fleet.",
+   "narrative": "In 1534 Jean Le Veneur, bishop of Saint-Malo, presented the Breton mariner Jacques Cartier to Francis I, citing his earlier voyages to Newfoundland and Brazil as proof that he could lead ships to new lands. Ten years before, the king had invited, though not formally commissioned, Giovanni da Verrazzano to explore the American coast for France. Now he gave Cartier a commission: the aim was a western passage to the markets of the East Indies and any islands where gold and other precious things were said to lie. Cartier set sail on 20 April 1534.",
    "positions": {
     "fleet": {
      "at": [
@@ -1184,7 +1200,7 @@
     {
      "name": "Jacques Cartier",
      "wikidata": "Q7321",
-     "role": "pilot and commander"
+     "role": "navigator and commander"
     }
    ],
    "features": {
@@ -1197,7 +1213,7 @@
    "id": "crossing34",
    "title": "Across the ocean to Newfoundland",
    "time": "May 1534",
-   "narrative": "The crossing took twenty days. From 10 May Cartier explored the Newfoundland coast, then turned north to the Strait of Belle Isle, the narrow way between Newfoundland and the Labrador shore that leads into the Gulf of St Lawrence. His own course is only partly recoverable from the surviving accounts, so the Atlantic leg and the landfall coast are drawn in the way later historians reconstruct them.",
+   "narrative": "It took Cartier twenty days to sail across the ocean. From 10 May he explored parts of Newfoundland, the Strait of Belle Isle, the narrow passage between Newfoundland and the Labrador shore that leads into the Gulf of St Lawrence, and the southern shore of the Labrador Peninsula. The source gives neither his landfall nor his course: the Atlantic leg, the Cape Bonavista landfall and the coastal track drawn here are a reconstruction.",
    "positions": {
     "fleet": {
      "at": [
@@ -1234,6 +1250,10 @@
       [
        -54.0,
        49.9
+      ],
+      [
+       -55.3,
+       51.76
       ],
       [
        -55.98,
@@ -1671,28 +1691,32 @@
        49.9
       ],
       [
-       -54.2738,
-       50.1549
+       -54.2096,
+       50.211
       ],
       [
-       -54.5505,
-       50.4091
+       -54.4219,
+       50.5216
       ],
       [
-       -54.8303,
-       50.6627
+       -54.637,
+       50.8318
       ],
       [
-       -55.113,
-       50.9155
+       -54.8551,
+       51.1416
       ],
       [
-       -55.3989,
-       51.1677
+       -55.076,
+       51.451
       ],
       [
-       -55.6878,
-       51.4192
+       -55.3,
+       51.76
+      ],
+      [
+       -55.6403,
+       51.7155
       ],
       [
        -55.98,
@@ -1708,8 +1732,8 @@
   {
    "id": "gulf34",
    "title": "Into the Gulf: birds and Mi'kmaq",
-   "time": "June 1534",
-   "narrative": "Cartier worked down the western side of the Gulf, past the islands of the Magdalen group. At the Isles of Birds his crew killed about a thousand birds, mostly great auks, a species since extinct. Sailing on past Prince Edward Island he entered Chaleur Bay, where two brief meetings with people most likely Mi'kmaq led to some trade. He still hoped the bay might prove a strait through to Asia.",
+   "time": "Summer 1534",
+   "narrative": "From the Strait of Belle Isle Cartier worked south through the Gulf to the Magdalen Islands. At the Isles of Birds, northeast of Brion Island, his crew killed about a thousand birds, mostly great auks, a species extinct since 1852. He also touched the coasts of Prince Edward Island and reached Chaleur Bay, where on its north side he had his first two encounters with the people of the land, most likely Mi'kmaq. Both meetings were brief, and some trading took place.",
    "positions": {
     "fleet": {
      "at": [
@@ -1726,6 +1750,14 @@
       [
        -55.98,
        51.67
+      ],
+      [
+       -56.6,
+       51.45
+      ],
+      [
+       -57.4,
+       51.2
       ],
       [
        -57.8,
@@ -2190,48 +2222,60 @@
        49.9
       ],
       [
-       -54.2738,
-       50.1549
+       -54.2096,
+       50.211
       ],
       [
-       -54.5505,
-       50.4091
+       -54.4219,
+       50.5216
       ],
       [
-       -54.8303,
-       50.6627
+       -54.637,
+       50.8318
       ],
       [
-       -55.113,
-       50.9155
+       -54.8551,
+       51.1416
       ],
       [
-       -55.3989,
-       51.1677
+       -55.076,
+       51.451
       ],
       [
-       -55.6878,
-       51.4192
+       -55.3,
+       51.76
+      ],
+      [
+       -55.6403,
+       51.7155
       ],
       [
        -55.98,
        51.67
       ],
       [
-       -56.3514,
-       51.4383
+       -56.2907,
+       51.5604
       ],
       [
-       -56.7191,
-       51.2054
+       -56.6,
+       51.45
       ],
       [
-       -57.083,
-       50.9714
+       -57.0011,
+       51.3257
       ],
       [
-       -57.4433,
-       50.7362
+       -57.4,
+       51.2
+      ],
+      [
+       -57.5347,
+       50.9668
+      ],
+      [
+       -57.668,
+       50.7335
       ],
       [
        -57.8,
@@ -2339,7 +2383,7 @@
    "id": "gaspe",
    "title": "The cross at Gaspe",
    "time": "24 July 1534",
-   "narrative": "At Gaspe Bay Cartier met a party of St Lawrence Iroquoians and on 24 July raised a ten-metre cross bearing the words Long Live the King of France, claiming the land for the crown. The people there understood the gesture as a claim and their mood changed. Cartier took two sons of the chief, Donnacona, away with him after promising their return with trade goods. He then left by the Strait of Belle Isle and was back in Saint-Malo in September, sure that he had touched an Asian shore.",
+   "narrative": "At Gaspe Bay Cartier met a party of St Lawrence Iroquoians and on 24 July raised a ten-metre cross bearing the words Long Live the King of France, claiming the land for the crown. The people there understood the gesture as a claim and their mood changed. Here Cartier kidnapped two sons of the chief, Donnacona; the chief at last agreed that they could be taken, on condition that they return with European goods to trade. Cartier was back in France in September, sure that he had reached an Asian land.",
    "positions": {
     "fleet": {
      "at": [
@@ -2366,24 +2410,44 @@
        48.832
       ],
       [
-       -63.5,
-       49.6
+       -64.1,
+       48.65
       ],
       [
-       -61.0,
-       50.0
+       -63.4,
+       48.95
       ],
       [
-       -58.0,
-       50.8
+       -61.2,
+       49.2
+      ],
+      [
+       -60.2,
+       49.95
+      ],
+      [
+       -58.5,
+       50.55
+      ],
+      [
+       -57.4,
+       51.2
+      ],
+      [
+       -56.6,
+       51.45
       ],
       [
        -55.98,
        51.67
       ],
       [
-       -55.0,
-       50.5
+       -55.3,
+       51.76
+      ],
+      [
+       -52.0,
+       51.4
       ],
       [
        -45.0,
@@ -2837,48 +2901,60 @@
        49.9
       ],
       [
-       -54.2738,
-       50.1549
+       -54.2096,
+       50.211
       ],
       [
-       -54.5505,
-       50.4091
+       -54.4219,
+       50.5216
       ],
       [
-       -54.8303,
-       50.6627
+       -54.637,
+       50.8318
       ],
       [
-       -55.113,
-       50.9155
+       -54.8551,
+       51.1416
       ],
       [
-       -55.3989,
-       51.1677
+       -55.076,
+       51.451
       ],
       [
-       -55.6878,
-       51.4192
+       -55.3,
+       51.76
+      ],
+      [
+       -55.6403,
+       51.7155
       ],
       [
        -55.98,
        51.67
       ],
       [
-       -56.3514,
-       51.4383
+       -56.2907,
+       51.5604
       ],
       [
-       -56.7191,
-       51.2054
+       -56.6,
+       51.45
       ],
       [
-       -57.083,
-       50.9714
+       -57.0011,
+       51.3257
       ],
       [
-       -57.4433,
-       50.7362
+       -57.4,
+       51.2
+      ],
+      [
+       -57.5347,
+       50.9668
+      ],
+      [
+       -57.668,
+       50.7335
       ],
       [
        -57.8,
@@ -2985,156 +3061,176 @@
        48.832
       ],
       [
-       -64.1594,
-       49.0889
+       -64.1,
+       48.65
       ],
       [
-       -63.8314,
-       49.3449
+       -63.751,
+       48.8005
       ],
       [
-       -63.5,
-       49.6
+       -63.4,
+       48.95
       ],
       [
-       -63.0033,
-       49.6843
+       -62.9618,
+       49.0033
       ],
       [
-       -62.505,
-       49.7664
+       -62.5227,
+       49.055
       ],
       [
-       -62.0049,
-       49.8465
+       -62.0826,
+       49.105
       ],
       [
-       -61.5033,
-       49.9243
+       -61.6417,
+       49.1534
       ],
       [
-       -61.0,
-       50.0
+       -61.2,
+       49.2
       ],
       [
-       -60.5071,
-       50.1387
+       -60.8701,
+       49.451
       ],
       [
-       -60.0113,
-       50.2752
+       -60.5368,
+       49.701
       ],
       [
-       -59.5127,
-       50.4096
+       -60.2,
+       49.95
       ],
       [
-       -59.0112,
-       50.5419
+       -59.779,
+       50.1023
       ],
       [
-       -58.507,
-       50.6721
+       -59.3554,
+       50.2531
       ],
       [
-       -58.0,
-       50.8
+       -58.929,
+       50.4023
       ],
       [
-       -57.6021,
-       50.9768
+       -58.5,
+       50.55
       ],
       [
-       -57.2012,
-       51.1522
+       -58.1367,
+       50.7678
       ],
       [
-       -56.7972,
-       51.3262
+       -57.7701,
+       50.9845
       ],
       [
-       -56.3901,
-       51.4988
+       -57.4,
+       51.2
+      ],
+      [
+       -57.0011,
+       51.3257
+      ],
+      [
+       -56.6,
+       51.45
+      ],
+      [
+       -56.2907,
+       51.5604
       ],
       [
        -55.98,
        51.67
       ],
       [
-       -55.4115,
-       51.6015
+       -55.6403,
+       51.7155
       ],
       [
-       -54.8447,
+       -55.3,
+       51.76
+      ],
+      [
+       -54.7465,
+       51.7064
+      ],
+      [
+       -54.1943,
+       51.6503
+      ],
+      [
+       -53.6435,
+       51.5916
+      ],
+      [
+       -53.0941,
        51.5303
       ],
       [
-       -54.2797,
-       51.4564
+       -52.5463,
+       51.4664
       ],
       [
-       -53.7166,
-       51.3797
+       -52.0,
+       51.4
       ],
       [
-       -53.1555,
-       51.3004
+       -51.4845,
+       51.2999
       ],
       [
-       -52.5962,
-       51.2184
+       -50.9713,
+       51.1975
       ],
       [
-       -52.039,
-       51.1337
+       -50.4604,
+       51.0929
       ],
       [
-       -51.4839,
-       51.0464
+       -49.9519,
+       50.986
       ],
       [
-       -50.9309,
-       50.9565
+       -49.4457,
+       50.877
       ],
       [
-       -50.3801,
-       50.864
+       -48.9418,
+       50.7658
       ],
       [
-       -49.8314,
-       50.7689
+       -48.4404,
+       50.6524
       ],
       [
-       -49.2851,
-       50.6712
+       -47.9415,
+       50.5369
       ],
       [
-       -48.741,
-       50.571
+       -47.4449,
+       50.4193
       ],
       [
-       -48.1992,
-       50.4683
+       -46.9509,
+       50.2996
       ],
       [
-       -47.6599,
-       50.363
+       -46.4594,
+       50.1778
       ],
       [
-       -47.1229,
-       50.2553
+       -45.9704,
+       50.0539
       ],
       [
-       -46.5885,
-       50.1451
-      ],
-      [
-       -46.0564,
-       50.0325
-      ],
-      [
-       -45.5269,
-       49.9174
+       -45.4839,
+       49.9279
       ],
       [
        -45.0,
@@ -3471,12 +3567,12 @@
    "id": "depart35",
    "title": "Second voyage: three ships",
    "time": "May 1535",
-   "narrative": "Cartier sailed again on 19 May 1535 with three ships, 110 men and the two young captives, who were to guide him. The mission now was to follow the great river they described. The passage again ran by Newfoundland and the Strait of Belle Isle, then along the north side of the Gulf past Anticosti Island. The crossing and the Gulf track are reconstructed from his later account.",
+   "narrative": "Cartier set sail for a second voyage on 19 May 1535 with three ships, 110 men and his two Iroquoian captives from Gaspe. The ships were the Grande Hermine, given to him by the king that year, the Petite Hermine and the Emerillon. This time, on reaching the St Lawrence, he would sail upriver. The source does not describe his course across the ocean and the Gulf: the line here, through the Strait of Belle Isle and north of Anticosti Island, is a reconstruction.",
    "positions": {
     "fleet": {
      "at": [
       -62.5,
-      49.5
+      50.05
      ]
     }
    },
@@ -3502,20 +3598,36 @@
        49.6
       ],
       [
-       -55.0,
-       50.2
+       -52.0,
+       51.4
       ],
       [
-       -56.8,
-       49.9
+       -55.3,
+       51.76
       ],
       [
-       -60.0,
-       49.5
+       -55.98,
+       51.67
+      ],
+      [
+       -56.6,
+       51.45
+      ],
+      [
+       -57.4,
+       51.2
+      ],
+      [
+       -58.5,
+       50.55
+      ],
+      [
+       -60.2,
+       49.95
       ],
       [
        -62.5,
-       49.5
+       50.05
       ]
      ],
      "conjectural": true
@@ -3826,188 +3938,204 @@
        49.6
       ],
       [
-       -38.5376,
-       49.6578
+       -38.5164,
+       49.6996
       ],
       [
-       -39.0764,
-       49.7132
+       -39.0349,
+       49.7969
       ],
       [
-       -39.6165,
-       49.766
+       -39.5554,
+       49.8918
       ],
       [
-       -40.1577,
-       49.8163
+       -40.078,
+       49.9845
       ],
       [
-       -40.7,
-       49.8641
+       -40.6026,
+       50.0747
       ],
       [
-       -41.2433,
-       49.9094
+       -41.1291,
+       50.1626
       ],
       [
-       -41.7877,
-       49.9521
+       -41.6575,
+       50.2481
       ],
       [
-       -42.333,
-       49.9923
+       -42.1878,
+       50.3313
       ],
       [
-       -42.8791,
-       50.0299
+       -42.72,
+       50.4119
       ],
       [
-       -43.4261,
-       50.0649
+       -43.2539,
+       50.4902
       ],
       [
-       -43.9739,
-       50.0974
+       -43.7896,
+       50.566
       ],
       [
-       -44.5223,
-       50.1273
+       -44.3269,
+       50.6393
       ],
       [
-       -45.0715,
-       50.1546
+       -44.8659,
+       50.7102
       ],
       [
-       -45.6212,
-       50.1793
+       -45.4066,
+       50.7785
       ],
       [
-       -46.1714,
-       50.2014
+       -45.9487,
+       50.8444
       ],
       [
-       -46.7222,
-       50.2209
+       -46.4924,
+       50.9077
       ],
       [
-       -47.2733,
-       50.2378
+       -47.0375,
+       50.9685
       ],
       [
-       -47.8249,
-       50.2521
+       -47.5841,
+       51.0268
       ],
       [
-       -48.3767,
-       50.2638
+       -48.1319,
+       51.0825
       ],
       [
-       -48.9288,
-       50.2729
+       -48.6811,
+       51.1356
       ],
       [
-       -49.481,
-       50.2793
+       -49.2315,
+       51.1862
       ],
       [
-       -50.0334,
-       50.2832
+       -49.7831,
+       51.2342
       ],
       [
-       -50.5858,
-       50.2844
+       -50.3358,
+       51.2795
       ],
       [
-       -51.1382,
-       50.283
+       -50.8895,
+       51.3223
       ],
       [
-       -51.6906,
-       50.279
+       -51.4443,
+       51.3625
       ],
       [
-       -52.2428,
-       50.2723
+       -52.0,
+       51.4
       ],
       [
-       -52.7948,
-       50.2631
+       -52.5463,
+       51.4664
       ],
       [
-       -53.3467,
-       50.2512
+       -53.0941,
+       51.5303
       ],
       [
-       -53.8982,
-       50.2368
+       -53.6435,
+       51.5916
       ],
       [
-       -54.4493,
-       50.2197
+       -54.1943,
+       51.6503
       ],
       [
-       -55.0,
-       50.2
+       -54.7465,
+       51.7064
       ],
       [
-       -55.4521,
-       50.1276
+       -55.3,
+       51.76
       ],
       [
-       -55.9028,
-       50.0535
+       -55.6403,
+       51.7155
       ],
       [
-       -56.3521,
-       49.9776
+       -55.98,
+       51.67
       ],
       [
-       -56.8,
-       49.9
+       -56.2907,
+       51.5604
       ],
       [
-       -57.3369,
-       49.8395
+       -56.6,
+       51.45
       ],
       [
-       -57.8725,
-       49.7765
+       -57.0011,
+       51.3257
       ],
       [
-       -58.4066,
-       49.711
+       -57.4,
+       51.2
       ],
       [
-       -58.9393,
-       49.6431
+       -57.7701,
+       50.9845
       ],
       [
-       -59.4704,
-       49.5728
+       -58.1367,
+       50.7678
       ],
       [
-       -60.0,
-       49.5
+       -58.5,
+       50.55
       ],
       [
-       -60.5,
-       49.5043
+       -58.929,
+       50.4023
       ],
       [
-       -61.0,
-       49.5065
+       -59.3554,
+       50.2531
       ],
       [
-       -61.5,
-       49.5065
+       -59.779,
+       50.1023
       ],
       [
-       -62.0,
-       49.5043
+       -60.2,
+       49.95
+      ],
+      [
+       -60.6592,
+       49.9736
+      ],
+      [
+       -61.1188,
+       49.9955
+      ],
+      [
+       -61.5789,
+       50.0155
+      ],
+      [
+       -62.0393,
+       50.0336
       ],
       [
        -62.5,
-       49.5
+       50.05
       ]
      ]
     }
@@ -4016,8 +4144,8 @@
   {
    "id": "river35",
    "title": "Up the river to Stadacona",
-   "time": "September 1535",
-   "narrative": "Entering the estuary, Cartier ascended the St Lawrence for the first time. Past the mouth of the Saguenay and the islands of the narrowing river he reached Stadacona, the home of Donnacona, near the later Quebec City. He left his large ships in the mouth of the St Charles and was received by people he already knew, since his guides were their own. Later the whole region took its name Canada from the local word for a settlement.",
+   "time": "Summer 1535",
+   "narrative": "Entering the St Lawrence, Cartier sailed upriver for the first time and reached Stadacona, the Iroquoian capital where Donnacona ruled, on the site of the later Quebec City. He left his main ships in a harbour close to the village, at the mouth of the St Charles River. Cartier took the Huron-Iroquois word kanata, a village, as the name of Stadacona, the land around it and the river; he was the first to record the name Canada, later given to the French colony and in time to a far larger country.",
    "positions": {
     "fleet": {
      "at": [
@@ -4033,7 +4161,11 @@
      "path": [
       [
        -62.5,
-       49.5
+       50.05
+      ],
+      [
+       -64.6,
+       50.1
       ],
       [
        -65.5,
@@ -4065,7 +4197,7 @@
    ],
    "date": {
     "year": 1535,
-    "month": 9,
+    "month": 8,
     "end": {
      "year": 1535,
      "month": 9
@@ -4367,208 +4499,228 @@
        49.6
       ],
       [
-       -38.5376,
-       49.6578
+       -38.5164,
+       49.6996
       ],
       [
-       -39.0764,
-       49.7132
+       -39.0349,
+       49.7969
       ],
       [
-       -39.6165,
-       49.766
+       -39.5554,
+       49.8918
       ],
       [
-       -40.1577,
-       49.8163
+       -40.078,
+       49.9845
       ],
       [
-       -40.7,
-       49.8641
+       -40.6026,
+       50.0747
       ],
       [
-       -41.2433,
-       49.9094
+       -41.1291,
+       50.1626
       ],
       [
-       -41.7877,
-       49.9521
+       -41.6575,
+       50.2481
       ],
       [
-       -42.333,
-       49.9923
+       -42.1878,
+       50.3313
       ],
       [
-       -42.8791,
-       50.0299
+       -42.72,
+       50.4119
       ],
       [
-       -43.4261,
-       50.0649
+       -43.2539,
+       50.4902
       ],
       [
-       -43.9739,
-       50.0974
+       -43.7896,
+       50.566
       ],
       [
-       -44.5223,
-       50.1273
+       -44.3269,
+       50.6393
       ],
       [
-       -45.0715,
-       50.1546
+       -44.8659,
+       50.7102
       ],
       [
-       -45.6212,
-       50.1793
+       -45.4066,
+       50.7785
       ],
       [
-       -46.1714,
-       50.2014
+       -45.9487,
+       50.8444
       ],
       [
-       -46.7222,
-       50.2209
+       -46.4924,
+       50.9077
       ],
       [
-       -47.2733,
-       50.2378
+       -47.0375,
+       50.9685
       ],
       [
-       -47.8249,
-       50.2521
+       -47.5841,
+       51.0268
       ],
       [
-       -48.3767,
-       50.2638
+       -48.1319,
+       51.0825
       ],
       [
-       -48.9288,
-       50.2729
+       -48.6811,
+       51.1356
       ],
       [
-       -49.481,
-       50.2793
+       -49.2315,
+       51.1862
       ],
       [
-       -50.0334,
-       50.2832
+       -49.7831,
+       51.2342
       ],
       [
-       -50.5858,
-       50.2844
+       -50.3358,
+       51.2795
       ],
       [
-       -51.1382,
-       50.283
+       -50.8895,
+       51.3223
       ],
       [
-       -51.6906,
-       50.279
+       -51.4443,
+       51.3625
       ],
       [
-       -52.2428,
-       50.2723
+       -52.0,
+       51.4
       ],
       [
-       -52.7948,
-       50.2631
+       -52.5463,
+       51.4664
       ],
       [
-       -53.3467,
-       50.2512
+       -53.0941,
+       51.5303
       ],
       [
-       -53.8982,
-       50.2368
+       -53.6435,
+       51.5916
       ],
       [
-       -54.4493,
-       50.2197
+       -54.1943,
+       51.6503
       ],
       [
-       -55.0,
-       50.2
+       -54.7465,
+       51.7064
       ],
       [
-       -55.4521,
-       50.1276
+       -55.3,
+       51.76
       ],
       [
-       -55.9028,
-       50.0535
+       -55.6403,
+       51.7155
       ],
       [
-       -56.3521,
-       49.9776
+       -55.98,
+       51.67
       ],
       [
-       -56.8,
-       49.9
+       -56.2907,
+       51.5604
       ],
       [
-       -57.3369,
-       49.8395
+       -56.6,
+       51.45
       ],
       [
-       -57.8725,
-       49.7765
+       -57.0011,
+       51.3257
       ],
       [
-       -58.4066,
-       49.711
+       -57.4,
+       51.2
       ],
       [
-       -58.9393,
-       49.6431
+       -57.7701,
+       50.9845
       ],
       [
-       -59.4704,
-       49.5728
+       -58.1367,
+       50.7678
       ],
       [
-       -60.0,
-       49.5
+       -58.5,
+       50.55
       ],
       [
-       -60.5,
-       49.5043
+       -58.929,
+       50.4023
       ],
       [
-       -61.0,
-       49.5065
+       -59.3554,
+       50.2531
       ],
       [
-       -61.5,
-       49.5065
+       -59.779,
+       50.1023
       ],
       [
-       -62.0,
-       49.5043
+       -60.2,
+       49.95
+      ],
+      [
+       -60.6592,
+       49.9736
+      ],
+      [
+       -61.1188,
+       49.9955
+      ],
+      [
+       -61.5789,
+       50.0155
+      ],
+      [
+       -62.0393,
+       50.0336
       ],
       [
        -62.5,
-       49.5
+       50.05
       ],
       [
-       -63.0008,
-       49.4887
+       -63.0246,
+       50.0661
       ],
       [
-       -63.5013,
-       49.4753
+       -63.5495,
+       50.0797
       ],
       [
-       -64.0015,
-       49.4597
+       -64.0746,
+       50.0911
       ],
       [
-       -64.5014,
-       49.442
+       -64.6,
+       50.1
       ],
       [
-       -65.0009,
-       49.4221
+       -64.9029,
+       49.8674
+      ],
+      [
+       -65.2029,
+       49.6341
       ],
       [
        -65.5,
@@ -4649,7 +4801,7 @@
    "id": "hochelaga",
    "title": "Hochelaga and the rapids",
    "time": "October 1535",
-   "narrative": "With his smallest ship and longboats Cartier went on upriver and reached Hochelaga on Montreal Island on 2 October, where over a thousand people came to the shore to greet the French. Rapids blocked further travel. Convinced the river was the way to China, he named them Lachine, from the French word for China. After two days he turned back and was again at Stadacona on 11 October.",
+   "narrative": "Leaving his main ships near Stadacona, Cartier went on upriver in his smallest ship and reached Hochelaga on Montreal Island on 2 October, where a crowd of over a thousand came to the river's edge to greet the French. Rapids blocked further travel. Cartier was so sure the river was the passage to China that the rapids, and the town that later grew beside them, came to be named Lachine, from the French for China. After two days among the people of Hochelaga he turned back and was again at Stadacona on 11 October.",
    "positions": {
     "fleet": {
      "at": [
@@ -4986,208 +5138,228 @@
        49.6
       ],
       [
-       -38.5376,
-       49.6578
+       -38.5164,
+       49.6996
       ],
       [
-       -39.0764,
-       49.7132
+       -39.0349,
+       49.7969
       ],
       [
-       -39.6165,
-       49.766
+       -39.5554,
+       49.8918
       ],
       [
-       -40.1577,
-       49.8163
+       -40.078,
+       49.9845
       ],
       [
-       -40.7,
-       49.8641
+       -40.6026,
+       50.0747
       ],
       [
-       -41.2433,
-       49.9094
+       -41.1291,
+       50.1626
       ],
       [
-       -41.7877,
-       49.9521
+       -41.6575,
+       50.2481
       ],
       [
-       -42.333,
-       49.9923
+       -42.1878,
+       50.3313
       ],
       [
-       -42.8791,
-       50.0299
+       -42.72,
+       50.4119
       ],
       [
-       -43.4261,
-       50.0649
+       -43.2539,
+       50.4902
       ],
       [
-       -43.9739,
-       50.0974
+       -43.7896,
+       50.566
       ],
       [
-       -44.5223,
-       50.1273
+       -44.3269,
+       50.6393
       ],
       [
-       -45.0715,
-       50.1546
+       -44.8659,
+       50.7102
       ],
       [
-       -45.6212,
-       50.1793
+       -45.4066,
+       50.7785
       ],
       [
-       -46.1714,
-       50.2014
+       -45.9487,
+       50.8444
       ],
       [
-       -46.7222,
-       50.2209
+       -46.4924,
+       50.9077
       ],
       [
-       -47.2733,
-       50.2378
+       -47.0375,
+       50.9685
       ],
       [
-       -47.8249,
-       50.2521
+       -47.5841,
+       51.0268
       ],
       [
-       -48.3767,
-       50.2638
+       -48.1319,
+       51.0825
       ],
       [
-       -48.9288,
-       50.2729
+       -48.6811,
+       51.1356
       ],
       [
-       -49.481,
-       50.2793
+       -49.2315,
+       51.1862
       ],
       [
-       -50.0334,
-       50.2832
+       -49.7831,
+       51.2342
       ],
       [
-       -50.5858,
-       50.2844
+       -50.3358,
+       51.2795
       ],
       [
-       -51.1382,
-       50.283
+       -50.8895,
+       51.3223
       ],
       [
-       -51.6906,
-       50.279
+       -51.4443,
+       51.3625
       ],
       [
-       -52.2428,
-       50.2723
+       -52.0,
+       51.4
       ],
       [
-       -52.7948,
-       50.2631
+       -52.5463,
+       51.4664
       ],
       [
-       -53.3467,
-       50.2512
+       -53.0941,
+       51.5303
       ],
       [
-       -53.8982,
-       50.2368
+       -53.6435,
+       51.5916
       ],
       [
-       -54.4493,
-       50.2197
+       -54.1943,
+       51.6503
       ],
       [
-       -55.0,
-       50.2
+       -54.7465,
+       51.7064
       ],
       [
-       -55.4521,
-       50.1276
+       -55.3,
+       51.76
       ],
       [
-       -55.9028,
-       50.0535
+       -55.6403,
+       51.7155
       ],
       [
-       -56.3521,
-       49.9776
+       -55.98,
+       51.67
       ],
       [
-       -56.8,
-       49.9
+       -56.2907,
+       51.5604
       ],
       [
-       -57.3369,
-       49.8395
+       -56.6,
+       51.45
       ],
       [
-       -57.8725,
-       49.7765
+       -57.0011,
+       51.3257
       ],
       [
-       -58.4066,
-       49.711
+       -57.4,
+       51.2
       ],
       [
-       -58.9393,
-       49.6431
+       -57.7701,
+       50.9845
       ],
       [
-       -59.4704,
-       49.5728
+       -58.1367,
+       50.7678
       ],
       [
-       -60.0,
-       49.5
+       -58.5,
+       50.55
       ],
       [
-       -60.5,
-       49.5043
+       -58.929,
+       50.4023
       ],
       [
-       -61.0,
-       49.5065
+       -59.3554,
+       50.2531
       ],
       [
-       -61.5,
-       49.5065
+       -59.779,
+       50.1023
       ],
       [
-       -62.0,
-       49.5043
+       -60.2,
+       49.95
+      ],
+      [
+       -60.6592,
+       49.9736
+      ],
+      [
+       -61.1188,
+       49.9955
+      ],
+      [
+       -61.5789,
+       50.0155
+      ],
+      [
+       -62.0393,
+       50.0336
       ],
       [
        -62.5,
-       49.5
+       50.05
       ],
       [
-       -63.0008,
-       49.4887
+       -63.0246,
+       50.0661
       ],
       [
-       -63.5013,
-       49.4753
+       -63.5495,
+       50.0797
       ],
       [
-       -64.0015,
-       49.4597
+       -64.0746,
+       50.0911
       ],
       [
-       -64.5014,
-       49.442
+       -64.6,
+       50.1
       ],
       [
-       -65.0009,
-       49.4221
+       -64.9029,
+       49.8674
+      ],
+      [
+       -65.2029,
+       49.6341
       ],
       [
        -65.5,
@@ -5303,7 +5475,7 @@
    "id": "winter35",
    "title": "A winter in the ice and scurvy",
    "time": "Winter 1535-1536",
-   "narrative": "From mid-November to mid-April the ships lay frozen in the St Charles under the rock of Quebec, with ice a fathom thick. Scurvy struck first the Iroquoians, then the French; by mid-February fewer than ten of 110 were well. Domagaya, one of the captives, told Cartier of a tree brew, probably spruce or arbor vitae, which cured the sick. About 85 Frenchmen survived, and Cartier counted some fifty Iroquoian dead.",
+   "narrative": "From mid-November to mid-April the ships lay frozen in the St Charles under the rock of Quebec, with ice over a fathom thick. Scurvy struck first the Iroquoians, then the French; by mid-February fewer than ten of 110 were well. On a visit to the French fort Domagaya told Cartier of a brew made from a tree called annedda, probably spruce or arbor vitae, which cured the sick. About 85 Frenchmen survived, and Cartier estimated the Iroquoian dead at fifty.",
    "positions": {
     "fleet": {
      "at": [
@@ -5422,7 +5594,7 @@
    "id": "return36",
    "title": "Donnacona carried to France",
    "time": "May-July 1536",
-   "narrative": "In early May 1536, before leaving, Cartier seized Donnacona so that the chief could tell the king of a northern realm called Saguenay, said to hold gold and rubies. The ships sailed down the river and across the ocean, reaching Saint-Malo on 16 July. The seizure poisoned relations with the people of Stadacona, who would receive the French far less warmly on the next visit.",
+   "narrative": "In early May 1536, ready to return to France, Cartier decided to kidnap Donnacona and take him along, so that the chief might tell the king in person of a country further north, the Kingdom of Saguenay, said to be full of gold, rubies and other treasures. So many sailors had died over the winter that the Petite Hermine was abandoned in the St Charles River. The other ships sailed down the St Lawrence and across the Atlantic, reaching Saint-Malo on 16 July 1536.",
    "positions": {
     "fleet": {
      "at": [
@@ -5461,12 +5633,40 @@
        49.4
       ],
       [
-       -62.5,
-       49.5
+       -64.6,
+       50.1
       ],
       [
-       -56.8,
-       49.9
+       -62.5,
+       50.05
+      ],
+      [
+       -60.2,
+       49.95
+      ],
+      [
+       -58.5,
+       50.55
+      ],
+      [
+       -57.4,
+       51.2
+      ],
+      [
+       -56.6,
+       51.45
+      ],
+      [
+       -55.98,
+       51.67
+      ],
+      [
+       -55.3,
+       51.76
+      ],
+      [
+       -52.0,
+       51.4
       ],
       [
        -45.0,
@@ -5518,7 +5718,7 @@
     {
      "name": "Francis I of France",
      "wikidata": "Q129857",
-     "role": "king who received him"
+     "role": "the king Donnacona was to tell"
     }
    ],
    "features": {
@@ -5594,300 +5794,328 @@
        49.4
       ],
       [
-       -65.0009,
-       49.4221
+       -65.2029,
+       49.6341
       ],
       [
-       -64.5014,
-       49.442
+       -64.9029,
+       49.8674
       ],
       [
-       -64.0015,
-       49.4597
+       -64.6,
+       50.1
       ],
       [
-       -63.5013,
-       49.4753
+       -64.0746,
+       50.0911
       ],
       [
-       -63.0008,
-       49.4887
+       -63.5495,
+       50.0797
+      ],
+      [
+       -63.0246,
+       50.0661
       ],
       [
        -62.5,
-       49.5
+       50.05
       ],
       [
-       -61.986,
-       49.5479
+       -62.0393,
+       50.0336
       ],
       [
-       -61.4711,
-       49.5935
+       -61.5789,
+       50.0155
       ],
       [
-       -60.9552,
-       49.6368
+       -61.1188,
+       49.9955
       ],
       [
-       -60.4385,
-       49.6778
+       -60.6592,
+       49.9736
       ],
       [
-       -59.9209,
-       49.7165
+       -60.2,
+       49.95
       ],
       [
-       -59.4024,
-       49.7529
+       -59.779,
+       50.1023
       ],
       [
-       -58.8833,
-       49.787
+       -59.3554,
+       50.2531
       ],
       [
-       -58.3634,
-       49.8187
+       -58.929,
+       50.4023
       ],
       [
-       -57.8428,
-       49.8481
+       -58.5,
+       50.55
       ],
       [
-       -57.3217,
-       49.8752
+       -58.1367,
+       50.7678
       ],
       [
-       -56.8,
-       49.9
+       -57.7701,
+       50.9845
       ],
       [
-       -56.3521,
-       49.9776
+       -57.4,
+       51.2
       ],
       [
-       -55.9028,
-       50.0535
+       -57.0011,
+       51.3257
       ],
       [
-       -55.4521,
-       50.1276
+       -56.6,
+       51.45
       ],
       [
-       -55.0,
-       50.2
+       -56.2907,
+       51.5604
       ],
       [
-       -54.4475,
-       50.2525
+       -55.98,
+       51.67
       ],
       [
-       -53.8937,
-       50.3025
+       -55.6403,
+       51.7155
       ],
       [
-       -53.3389,
-       50.3498
+       -55.3,
+       51.76
       ],
       [
-       -52.7829,
-       50.3944
+       -54.7465,
+       51.7064
       ],
       [
-       -52.226,
-       50.4364
+       -54.1943,
+       51.6503
       ],
       [
-       -51.6681,
-       50.4757
+       -53.6435,
+       51.5916
       ],
       [
-       -51.1093,
-       50.5124
+       -53.0941,
+       51.5303
       ],
       [
-       -50.5496,
-       50.5463
+       -52.5463,
+       51.4664
       ],
       [
-       -49.9892,
-       50.5776
+       -52.0,
+       51.4
       ],
       [
-       -49.4281,
-       50.6062
+       -51.4845,
+       51.2999
       ],
       [
-       -48.8663,
-       50.6321
+       -50.9713,
+       51.1975
       ],
       [
-       -48.3039,
-       50.6553
+       -50.4604,
+       51.0929
       ],
       [
-       -47.741,
-       50.6758
+       -49.9519,
+       50.986
       ],
       [
-       -47.1777,
-       50.6936
+       -49.4457,
+       50.877
       ],
       [
-       -46.6139,
-       50.7086
+       -48.9418,
+       50.7658
       ],
       [
-       -46.0499,
-       50.721
+       -48.4404,
+       50.6524
       ],
       [
-       -45.4855,
-       50.7306
+       -47.9415,
+       50.5369
       ],
       [
-       -44.921,
-       50.7375
+       -47.4449,
+       50.4193
       ],
       [
-       -44.3563,
-       50.7416
+       -46.9509,
+       50.2996
       ],
       [
-       -43.7916,
-       50.7431
+       -46.4594,
+       50.1778
       ],
       [
-       -43.2268,
-       50.7418
+       -45.9704,
+       50.0539
       ],
       [
-       -42.6621,
-       50.7377
+       -45.4839,
+       49.9279
       ],
       [
-       -42.0976,
-       50.731
+       -45.0,
+       49.8
       ],
       [
-       -41.5332,
-       50.7215
+       -44.4589,
+       49.8294
       ],
       [
-       -40.9692,
-       50.7093
+       -43.9172,
+       49.8563
       ],
       [
-       -40.4054,
-       50.6944
+       -43.3749,
+       49.8806
       ],
       [
-       -39.842,
-       50.6768
+       -42.832,
+       49.9024
       ],
       [
-       -39.2791,
-       50.6564
+       -42.2888,
+       49.9217
       ],
       [
-       -38.7167,
-       50.6334
+       -41.7451,
+       49.9384
       ],
       [
-       -38.1549,
-       50.6076
+       -41.201,
+       49.9526
       ],
       [
-       -37.5937,
-       50.5791
+       -40.6567,
+       49.9643
       ],
       [
-       -37.0333,
-       50.548
+       -40.1121,
+       49.9734
       ],
       [
-       -36.4736,
-       50.5142
+       -39.5674,
+       49.9799
       ],
       [
-       -35.9147,
-       50.4776
+       -39.0225,
+       49.9839
       ],
       [
-       -35.3568,
-       50.4385
+       -38.4776,
+       49.9854
       ],
       [
-       -34.7998,
-       50.3966
+       -37.9327,
+       49.9843
       ],
       [
-       -34.2438,
-       50.3521
+       -37.3878,
+       49.9806
       ],
       [
-       -33.6889,
-       50.3049
+       -36.843,
+       49.9744
       ],
       [
-       -33.1351,
-       50.2552
+       -36.2984,
+       49.9657
       ],
       [
-       -32.5825,
-       50.2027
+       -35.7541,
+       49.9543
       ],
       [
-       -32.0311,
-       50.1477
+       -35.21,
+       49.9405
       ],
       [
-       -31.4811,
-       50.0901
+       -34.6662,
+       49.9241
       ],
       [
-       -30.9323,
-       50.0299
+       -34.1229,
+       49.9052
       ],
       [
-       -30.385,
-       49.967
+       -33.58,
+       49.8837
       ],
       [
-       -29.8392,
-       49.9017
+       -33.0376,
+       49.8597
       ],
       [
-       -29.2948,
-       49.8337
+       -32.4958,
+       49.8332
       ],
       [
-       -28.7521,
-       49.7633
+       -31.9546,
+       49.8041
       ],
       [
-       -28.2109,
-       49.6903
+       -31.4141,
+       49.7725
       ],
       [
-       -27.6713,
-       49.6148
+       -30.8743,
+       49.7384
       ],
       [
-       -27.1335,
-       49.5367
+       -30.3354,
+       49.7019
       ],
       [
-       -26.5974,
-       49.4562
+       -29.7972,
+       49.6628
       ],
       [
-       -26.0631,
-       49.3733
+       -29.2599,
+       49.6212
       ],
       [
-       -25.5306,
-       49.2879
+       -28.7236,
+       49.5771
+      ],
+      [
+       -28.1883,
+       49.5306
+      ],
+      [
+       -27.654,
+       49.4816
+      ],
+      [
+       -27.1208,
+       49.4302
+      ],
+      [
+       -26.5888,
+       49.3763
+      ],
+      [
+       -26.0579,
+       49.3199
+      ],
+      [
+       -25.5283,
+       49.2612
       ],
       [
        -25.0,
@@ -6104,20 +6332,40 @@
        49.6
       ],
       [
-       -55.0,
-       50.2
+       -52.0,
+       51.4
       ],
       [
-       -56.8,
-       49.9
+       -55.3,
+       51.76
       ],
       [
-       -60.0,
-       49.5
+       -55.98,
+       51.67
+      ],
+      [
+       -56.6,
+       51.45
+      ],
+      [
+       -57.4,
+       51.2
+      ],
+      [
+       -58.5,
+       50.55
+      ],
+      [
+       -60.2,
+       49.95
       ],
       [
        -62.5,
-       49.5
+       50.05
+      ],
+      [
+       -64.6,
+       50.1
       ],
       [
        -65.5,
@@ -6457,208 +6705,228 @@
        49.6
       ],
       [
-       -38.5376,
-       49.6578
+       -38.5164,
+       49.6996
       ],
       [
-       -39.0764,
-       49.7132
+       -39.0349,
+       49.7969
       ],
       [
-       -39.6165,
-       49.766
+       -39.5554,
+       49.8918
       ],
       [
-       -40.1577,
-       49.8163
+       -40.078,
+       49.9845
       ],
       [
-       -40.7,
-       49.8641
+       -40.6026,
+       50.0747
       ],
       [
-       -41.2433,
-       49.9094
+       -41.1291,
+       50.1626
       ],
       [
-       -41.7877,
-       49.9521
+       -41.6575,
+       50.2481
       ],
       [
-       -42.333,
-       49.9923
+       -42.1878,
+       50.3313
       ],
       [
-       -42.8791,
-       50.0299
+       -42.72,
+       50.4119
       ],
       [
-       -43.4261,
-       50.0649
+       -43.2539,
+       50.4902
       ],
       [
-       -43.9739,
-       50.0974
+       -43.7896,
+       50.566
       ],
       [
-       -44.5223,
-       50.1273
+       -44.3269,
+       50.6393
       ],
       [
-       -45.0715,
-       50.1546
+       -44.8659,
+       50.7102
       ],
       [
-       -45.6212,
-       50.1793
+       -45.4066,
+       50.7785
       ],
       [
-       -46.1714,
-       50.2014
+       -45.9487,
+       50.8444
       ],
       [
-       -46.7222,
-       50.2209
+       -46.4924,
+       50.9077
       ],
       [
-       -47.2733,
-       50.2378
+       -47.0375,
+       50.9685
       ],
       [
-       -47.8249,
-       50.2521
+       -47.5841,
+       51.0268
       ],
       [
-       -48.3767,
-       50.2638
+       -48.1319,
+       51.0825
       ],
       [
-       -48.9288,
-       50.2729
+       -48.6811,
+       51.1356
       ],
       [
-       -49.481,
-       50.2793
+       -49.2315,
+       51.1862
       ],
       [
-       -50.0334,
-       50.2832
+       -49.7831,
+       51.2342
       ],
       [
-       -50.5858,
-       50.2844
+       -50.3358,
+       51.2795
       ],
       [
-       -51.1382,
-       50.283
+       -50.8895,
+       51.3223
       ],
       [
-       -51.6906,
-       50.279
+       -51.4443,
+       51.3625
       ],
       [
-       -52.2428,
-       50.2723
+       -52.0,
+       51.4
       ],
       [
-       -52.7948,
-       50.2631
+       -52.5463,
+       51.4664
       ],
       [
-       -53.3467,
-       50.2512
+       -53.0941,
+       51.5303
       ],
       [
-       -53.8982,
-       50.2368
+       -53.6435,
+       51.5916
       ],
       [
-       -54.4493,
-       50.2197
+       -54.1943,
+       51.6503
       ],
       [
-       -55.0,
-       50.2
+       -54.7465,
+       51.7064
       ],
       [
-       -55.4521,
-       50.1276
+       -55.3,
+       51.76
       ],
       [
-       -55.9028,
-       50.0535
+       -55.6403,
+       51.7155
       ],
       [
-       -56.3521,
-       49.9776
+       -55.98,
+       51.67
       ],
       [
-       -56.8,
-       49.9
+       -56.2907,
+       51.5604
       ],
       [
-       -57.3369,
-       49.8395
+       -56.6,
+       51.45
       ],
       [
-       -57.8725,
-       49.7765
+       -57.0011,
+       51.3257
       ],
       [
-       -58.4066,
-       49.711
+       -57.4,
+       51.2
       ],
       [
-       -58.9393,
-       49.6431
+       -57.7701,
+       50.9845
       ],
       [
-       -59.4704,
-       49.5728
+       -58.1367,
+       50.7678
       ],
       [
-       -60.0,
-       49.5
+       -58.5,
+       50.55
       ],
       [
-       -60.5,
-       49.5043
+       -58.929,
+       50.4023
       ],
       [
-       -61.0,
-       49.5065
+       -59.3554,
+       50.2531
       ],
       [
-       -61.5,
-       49.5065
+       -59.779,
+       50.1023
       ],
       [
-       -62.0,
-       49.5043
+       -60.2,
+       49.95
+      ],
+      [
+       -60.6592,
+       49.9736
+      ],
+      [
+       -61.1188,
+       49.9955
+      ],
+      [
+       -61.5789,
+       50.0155
+      ],
+      [
+       -62.0393,
+       50.0336
       ],
       [
        -62.5,
-       49.5
+       50.05
       ],
       [
-       -63.0008,
-       49.4887
+       -63.0246,
+       50.0661
       ],
       [
-       -63.5013,
-       49.4753
+       -63.5495,
+       50.0797
       ],
       [
-       -64.0015,
-       49.4597
+       -64.0746,
+       50.0911
       ],
       [
-       -64.5014,
-       49.442
+       -64.6,
+       50.1
       ],
       [
-       -65.0009,
-       49.4221
+       -64.9029,
+       49.8674
+      ],
+      [
+       -65.2029,
+       49.6341
       ],
       [
        -65.5,
@@ -6736,7 +7004,7 @@
    "id": "charlesbourg",
    "title": "Charlesbourg-Royal",
    "time": "Late summer 1541",
-   "narrative": "Finding the people of Stadacona uneasy and numerous, Cartier chose not to settle there and went a few kilometres upriver to Cap-Rouge. He landed convicts and colonists, turned cattle loose, planted cabbage, turnip and lettuce, and built a fortified settlement called Charlesbourg-Royal with a second fort on the cliff above. His men gathered stones they took for diamonds and gold; they proved to be quartz and iron pyrites. Two ships went home with them on 2 September.",
+   "narrative": "Anchoring at Stadacona, Cartier found the Iroquoians' show of joy and their numbers worrisome, chose not to settle there and went a few kilometres upriver to Cap-Rouge. He landed convicts and colonists, turned cattle loose, planted cabbage, turnip and lettuce, and built a fortified settlement called Charlesbourg-Royal with a second fort on the cliff above. His men gathered stones they took for diamonds and gold; they proved to be quartz and iron pyrites. Two ships went home with them on 2 September.",
    "positions": {
     "fleet": {
      "at": [
@@ -7060,208 +7328,228 @@
        49.6
       ],
       [
-       -38.5376,
-       49.6578
+       -38.5164,
+       49.6996
       ],
       [
-       -39.0764,
-       49.7132
+       -39.0349,
+       49.7969
       ],
       [
-       -39.6165,
-       49.766
+       -39.5554,
+       49.8918
       ],
       [
-       -40.1577,
-       49.8163
+       -40.078,
+       49.9845
       ],
       [
-       -40.7,
-       49.8641
+       -40.6026,
+       50.0747
       ],
       [
-       -41.2433,
-       49.9094
+       -41.1291,
+       50.1626
       ],
       [
-       -41.7877,
-       49.9521
+       -41.6575,
+       50.2481
       ],
       [
-       -42.333,
-       49.9923
+       -42.1878,
+       50.3313
       ],
       [
-       -42.8791,
-       50.0299
+       -42.72,
+       50.4119
       ],
       [
-       -43.4261,
-       50.0649
+       -43.2539,
+       50.4902
       ],
       [
-       -43.9739,
-       50.0974
+       -43.7896,
+       50.566
       ],
       [
-       -44.5223,
-       50.1273
+       -44.3269,
+       50.6393
       ],
       [
-       -45.0715,
-       50.1546
+       -44.8659,
+       50.7102
       ],
       [
-       -45.6212,
-       50.1793
+       -45.4066,
+       50.7785
       ],
       [
-       -46.1714,
-       50.2014
+       -45.9487,
+       50.8444
       ],
       [
-       -46.7222,
-       50.2209
+       -46.4924,
+       50.9077
       ],
       [
-       -47.2733,
-       50.2378
+       -47.0375,
+       50.9685
       ],
       [
-       -47.8249,
-       50.2521
+       -47.5841,
+       51.0268
       ],
       [
-       -48.3767,
-       50.2638
+       -48.1319,
+       51.0825
       ],
       [
-       -48.9288,
-       50.2729
+       -48.6811,
+       51.1356
       ],
       [
-       -49.481,
-       50.2793
+       -49.2315,
+       51.1862
       ],
       [
-       -50.0334,
-       50.2832
+       -49.7831,
+       51.2342
       ],
       [
-       -50.5858,
-       50.2844
+       -50.3358,
+       51.2795
       ],
       [
-       -51.1382,
-       50.283
+       -50.8895,
+       51.3223
       ],
       [
-       -51.6906,
-       50.279
+       -51.4443,
+       51.3625
       ],
       [
-       -52.2428,
-       50.2723
+       -52.0,
+       51.4
       ],
       [
-       -52.7948,
-       50.2631
+       -52.5463,
+       51.4664
       ],
       [
-       -53.3467,
-       50.2512
+       -53.0941,
+       51.5303
       ],
       [
-       -53.8982,
-       50.2368
+       -53.6435,
+       51.5916
       ],
       [
-       -54.4493,
-       50.2197
+       -54.1943,
+       51.6503
       ],
       [
-       -55.0,
-       50.2
+       -54.7465,
+       51.7064
       ],
       [
-       -55.4521,
-       50.1276
+       -55.3,
+       51.76
       ],
       [
-       -55.9028,
-       50.0535
+       -55.6403,
+       51.7155
       ],
       [
-       -56.3521,
-       49.9776
+       -55.98,
+       51.67
       ],
       [
-       -56.8,
-       49.9
+       -56.2907,
+       51.5604
       ],
       [
-       -57.3369,
-       49.8395
+       -56.6,
+       51.45
       ],
       [
-       -57.8725,
-       49.7765
+       -57.0011,
+       51.3257
       ],
       [
-       -58.4066,
-       49.711
+       -57.4,
+       51.2
       ],
       [
-       -58.9393,
-       49.6431
+       -57.7701,
+       50.9845
       ],
       [
-       -59.4704,
-       49.5728
+       -58.1367,
+       50.7678
       ],
       [
-       -60.0,
-       49.5
+       -58.5,
+       50.55
       ],
       [
-       -60.5,
-       49.5043
+       -58.929,
+       50.4023
       ],
       [
-       -61.0,
-       49.5065
+       -59.3554,
+       50.2531
       ],
       [
-       -61.5,
-       49.5065
+       -59.779,
+       50.1023
       ],
       [
-       -62.0,
-       49.5043
+       -60.2,
+       49.95
+      ],
+      [
+       -60.6592,
+       49.9736
+      ],
+      [
+       -61.1188,
+       49.9955
+      ],
+      [
+       -61.5789,
+       50.0155
+      ],
+      [
+       -62.0393,
+       50.0336
       ],
       [
        -62.5,
-       49.5
+       50.05
       ],
       [
-       -63.0008,
-       49.4887
+       -63.0246,
+       50.0661
       ],
       [
-       -63.5013,
-       49.4753
+       -63.5495,
+       50.0797
       ],
       [
-       -64.0015,
-       49.4597
+       -64.0746,
+       50.0911
       ],
       [
-       -64.5014,
-       49.442
+       -64.6,
+       50.1
       ],
       [
-       -65.0009,
-       49.4221
+       -64.9029,
+       49.8674
+      ],
+      [
+       -65.2029,
+       49.6341
       ],
       [
        -65.5,
@@ -7347,44 +7635,7 @@
    "id": "recon41",
    "title": "Reconnaissance toward Saguenay",
    "time": "September 1541",
-   "narrative": "On 7 September Cartier left with longboats to look for Saguenay. He reached Hochelaga again, but bad weather and the rapids stopped him before he could reach the Ottawa River, the route by which Saguenay was thought to lie. He returned to the settlement without finding the realm. The Lachine Rapids had defeated his hopes a second time, and the river's interior stayed unexplored by the French for another seventy years.",
-   "positions": {
-    "fleet": {
-     "at": [
-      -73.575,
-      45.504
-     ]
-    }
-   },
-   "moves": [
-    {
-     "unit": "fleet",
-     "type": "sail",
-     "path": [
-      [
-       -71.342,
-       46.748
-      ],
-      [
-       -72.2,
-       46.5
-      ],
-      [
-       -72.9,
-       46.2
-      ],
-      [
-       -73.4,
-       45.7
-      ],
-      [
-       -73.575,
-       45.504
-      ]
-     ],
-     "conjectural": true
-    }
-   ],
+   "narrative": "Having set tasks for everyone, Cartier left with the longboats on 7 September to look for Saguenay. He reached Hochelaga again, but bad weather and the many rapids kept him from going on up to the Ottawa River. He returned to Charlesbourg-Royal without finding the realm, and found the situation ominous: the Iroquoians no longer made friendly visits or came to sell fish and game.",
    "date": {
     "year": 1541,
     "month": 9,
@@ -7421,16 +7672,20 @@
        46.824
       ],
       [
-       -71.6608,
-       46.6703
+       -71.5633,
+       46.7169
       ],
       [
-       -72.0763,
-       46.515
+       -71.8823,
+       46.6089
       ],
       [
-       -72.4893,
-       46.3582
+       -72.2,
+       46.5
+      ],
+      [
+       -72.551,
+       46.3505
       ],
       [
        -72.9,
@@ -7471,8 +7726,8 @@
      "type": "sail",
      "path": [
       [
-       -73.575,
-       45.504
+       -71.342,
+       46.748
       ],
       [
        -71.243,
@@ -7499,12 +7754,40 @@
        49.4
       ],
       [
-       -62.5,
-       49.5
+       -64.6,
+       50.1
       ],
       [
-       -56.8,
-       49.9
+       -62.5,
+       50.05
+      ],
+      [
+       -60.2,
+       49.95
+      ],
+      [
+       -58.5,
+       50.55
+      ],
+      [
+       -57.4,
+       51.2
+      ],
+      [
+       -56.6,
+       51.45
+      ],
+      [
+       -55.98,
+       51.67
+      ],
+      [
+       -55.3,
+       51.76
+      ],
+      [
+       -52.0,
+       51.4
       ],
       [
        -45.0,
@@ -7570,12 +7853,12 @@
        46.824
       ],
       [
-       -70.964,
-       47.0167
+       -70.95,
+       46.95
       ],
       [
-       -70.683,
-       47.2087
+       -70.6762,
+       47.1753
       ],
       [
        -70.4,
@@ -7634,300 +7917,328 @@
        49.4
       ],
       [
-       -65.0009,
-       49.4221
+       -65.2029,
+       49.6341
       ],
       [
-       -64.5014,
-       49.442
+       -64.9029,
+       49.8674
       ],
       [
-       -64.0015,
-       49.4597
+       -64.6,
+       50.1
       ],
       [
-       -63.5013,
-       49.4753
+       -64.0746,
+       50.0911
       ],
       [
-       -63.0008,
-       49.4887
+       -63.5495,
+       50.0797
+      ],
+      [
+       -63.0246,
+       50.0661
       ],
       [
        -62.5,
-       49.5
+       50.05
       ],
       [
-       -61.986,
-       49.5479
+       -62.0393,
+       50.0336
       ],
       [
-       -61.4711,
-       49.5935
+       -61.5789,
+       50.0155
       ],
       [
-       -60.9552,
-       49.6368
+       -61.1188,
+       49.9955
       ],
       [
-       -60.4385,
-       49.6778
+       -60.6592,
+       49.9736
       ],
       [
-       -59.9209,
-       49.7165
+       -60.2,
+       49.95
       ],
       [
-       -59.4024,
-       49.7529
+       -59.779,
+       50.1023
       ],
       [
-       -58.8833,
-       49.787
+       -59.3554,
+       50.2531
       ],
       [
-       -58.3634,
-       49.8187
+       -58.929,
+       50.4023
       ],
       [
-       -57.8428,
-       49.8481
+       -58.5,
+       50.55
       ],
       [
-       -57.3217,
-       49.8752
+       -58.1367,
+       50.7678
       ],
       [
-       -56.8,
-       49.9
+       -57.7701,
+       50.9845
       ],
       [
-       -56.3521,
-       49.9776
+       -57.4,
+       51.2
       ],
       [
-       -55.9028,
-       50.0535
+       -57.0011,
+       51.3257
       ],
       [
-       -55.4521,
-       50.1276
+       -56.6,
+       51.45
       ],
       [
-       -55.0,
-       50.2
+       -56.2907,
+       51.5604
       ],
       [
-       -54.4475,
-       50.2525
+       -55.98,
+       51.67
       ],
       [
-       -53.8937,
-       50.3025
+       -55.6403,
+       51.7155
       ],
       [
-       -53.3389,
-       50.3498
+       -55.3,
+       51.76
       ],
       [
-       -52.7829,
-       50.3944
+       -54.7465,
+       51.7064
       ],
       [
-       -52.226,
-       50.4364
+       -54.1943,
+       51.6503
       ],
       [
-       -51.6681,
-       50.4757
+       -53.6435,
+       51.5916
       ],
       [
-       -51.1093,
-       50.5124
+       -53.0941,
+       51.5303
       ],
       [
-       -50.5496,
-       50.5463
+       -52.5463,
+       51.4664
       ],
       [
-       -49.9892,
-       50.5776
+       -52.0,
+       51.4
       ],
       [
-       -49.4281,
-       50.6062
+       -51.4845,
+       51.2999
       ],
       [
-       -48.8663,
-       50.6321
+       -50.9713,
+       51.1975
       ],
       [
-       -48.3039,
-       50.6553
+       -50.4604,
+       51.0929
       ],
       [
-       -47.741,
-       50.6758
+       -49.9519,
+       50.986
       ],
       [
-       -47.1777,
-       50.6936
+       -49.4457,
+       50.877
       ],
       [
-       -46.6139,
-       50.7086
+       -48.9418,
+       50.7658
       ],
       [
-       -46.0499,
-       50.721
+       -48.4404,
+       50.6524
       ],
       [
-       -45.4855,
-       50.7306
+       -47.9415,
+       50.5369
       ],
       [
-       -44.921,
-       50.7375
+       -47.4449,
+       50.4193
       ],
       [
-       -44.3563,
-       50.7416
+       -46.9509,
+       50.2996
       ],
       [
-       -43.7916,
-       50.7431
+       -46.4594,
+       50.1778
       ],
       [
-       -43.2268,
-       50.7418
+       -45.9704,
+       50.0539
       ],
       [
-       -42.6621,
-       50.7377
+       -45.4839,
+       49.9279
       ],
       [
-       -42.0976,
-       50.731
+       -45.0,
+       49.8
       ],
       [
-       -41.5332,
-       50.7215
+       -44.4589,
+       49.8294
       ],
       [
-       -40.9692,
-       50.7093
+       -43.9172,
+       49.8563
       ],
       [
-       -40.4054,
-       50.6944
+       -43.3749,
+       49.8806
       ],
       [
-       -39.842,
-       50.6768
+       -42.832,
+       49.9024
       ],
       [
-       -39.2791,
-       50.6564
+       -42.2888,
+       49.9217
       ],
       [
-       -38.7167,
-       50.6334
+       -41.7451,
+       49.9384
       ],
       [
-       -38.1549,
-       50.6076
+       -41.201,
+       49.9526
       ],
       [
-       -37.5937,
-       50.5791
+       -40.6567,
+       49.9643
       ],
       [
-       -37.0333,
-       50.548
+       -40.1121,
+       49.9734
       ],
       [
-       -36.4736,
-       50.5142
+       -39.5674,
+       49.9799
       ],
       [
-       -35.9147,
-       50.4776
+       -39.0225,
+       49.9839
       ],
       [
-       -35.3568,
-       50.4385
+       -38.4776,
+       49.9854
       ],
       [
-       -34.7998,
-       50.3966
+       -37.9327,
+       49.9843
       ],
       [
-       -34.2438,
-       50.3521
+       -37.3878,
+       49.9806
       ],
       [
-       -33.6889,
-       50.3049
+       -36.843,
+       49.9744
       ],
       [
-       -33.1351,
-       50.2552
+       -36.2984,
+       49.9657
       ],
       [
-       -32.5825,
-       50.2027
+       -35.7541,
+       49.9543
       ],
       [
-       -32.0311,
-       50.1477
+       -35.21,
+       49.9405
       ],
       [
-       -31.4811,
-       50.0901
+       -34.6662,
+       49.9241
       ],
       [
-       -30.9323,
-       50.0299
+       -34.1229,
+       49.9052
       ],
       [
-       -30.385,
-       49.967
+       -33.58,
+       49.8837
       ],
       [
-       -29.8392,
-       49.9017
+       -33.0376,
+       49.8597
       ],
       [
-       -29.2948,
-       49.8337
+       -32.4958,
+       49.8332
       ],
       [
-       -28.7521,
-       49.7633
+       -31.9546,
+       49.8041
       ],
       [
-       -28.2109,
-       49.6903
+       -31.4141,
+       49.7725
       ],
       [
-       -27.6713,
-       49.6148
+       -30.8743,
+       49.7384
       ],
       [
-       -27.1335,
-       49.5367
+       -30.3354,
+       49.7019
       ],
       [
-       -26.5974,
-       49.4562
+       -29.7972,
+       49.6628
       ],
       [
-       -26.0631,
-       49.3733
+       -29.2599,
+       49.6212
       ],
       [
-       -25.5306,
-       49.2879
+       -28.7236,
+       49.5771
+      ],
+      [
+       -28.1883,
+       49.5306
+      ],
+      [
+       -27.654,
+       49.4816
+      ],
+      [
+       -27.1208,
+       49.4302
+      ],
+      [
+       -26.5888,
+       49.3763
+      ],
+      [
+       -26.0579,
+       49.3199
+      ],
+      [
+       -25.5283,
+       49.2612
       ],
       [
        -25.0,

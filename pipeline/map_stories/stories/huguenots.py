@@ -38,8 +38,9 @@ R_IRE = [LONDON, (-2.5, 51.4), (-5.2, 52.6), DUBLIN]
 R_CAPE = [ROTTERDAM, (2.0, 51.5), (-1.5, 49.8), (-6.0, 47.0), (-12.0, 38.0), (-20.0, 22.0), (-22.0, 12.0),
           (-15.0, -2.0), (-4.0, -20.0), (8.0, -31.0), (15.5, -34.6), CAPETOWN]
 R_CAPE2 = [CAPETOWN, (19.0, -33.9), FRANSCHHOEK]
-R_CAR = [LAROCHELLE, (-5.0, 45.0), (-25.0, 38.0), (-50.0, 35.0), (-72.0, 33.0), (-79.5, 32.6), CHARLESTON]
-R_NY = [(-25.0, 38.0), (-50.0, 38.5), (-70.0, 40.3), (-73.9, 40.6), NEWROCHELLE]
+# London financed colonial emigration c. 1700 and New Rochelle's founders came via England: lines start at an English port.
+R_CAR = [SOUTHAMPTON, (-3.0, 49.6), (-8.0, 48.5), (-25.0, 40.0), (-50.0, 35.0), (-72.0, 33.0), (-79.5, 32.6), CHARLESTON]
+R_NY = [(-25.0, 40.0), (-50.0, 40.0), (-70.0, 40.3), (-73.9, 40.6), NEWROCHELLE]
 
 LOUIS = ("Louis XIV", "Q7742")
 FW = ("Frederick William, Elector of Brandenburg", "Q152727")
@@ -50,10 +51,10 @@ def build() -> dict:
     st = Story()
 
     st.step("revocation", "The Edict of Fontainebleau", "October 1685",
-            """Louis XIV had spent years pressing the Reformed of France to convert: missionaries and bribes first, then closed schools and barred professions, then the dragonnades, when troops were billeted in Protestant homes. In 1685 the Edict of Fontainebleau revoked the toleration granted at Nantes, outlawed Protestant worship, ordered children raised as Catholics and, the sting for this story, forbade emigration. Protestants lived mostly in the south and west, the ground shaded here, and it was from there and the northern provinces that the flight began.""",
+            """Louis XIV had spent years pressing the Reformed of France to convert: missionaries and cash rewards for converts first, then closed schools and barred professions, then the dragonnades, when troops occupied and looted Protestant homes. In 1685 the Edict of Fontainebleau revoked the toleration granted at Nantes, outlawed Protestant worship, ordered children raised as Catholics and, the sting for this story, forbade emigration. Protestants lived mostly in the south and west, the ground shaded here, and it was from there and the northern provinces that the flight began.""",
             date=when(1685, 10), camera={"center": [3.0, 46.5], "zoom": 5.0},
             entities=[ent(*LOUIS, role="revoked the edict"),
-                      ent("Reformed Church of France", "Q1780186", role="the outlawed church")])
+                      ent("Huguenots", "Q101935", role="the outlawed Reformed Protestants")])
     st.state("stronghold", active=True, area=hull(LAROCHELLE, BORDEAUX, MONTPELLIER, CEVENNES, (0.3, 47.5), km=60))
     st.state("la-rochelle", active=True)
     st.state("montpellier", active=True)
@@ -68,10 +69,10 @@ def build() -> dict:
     st.put("g-nl", start=list(PARIS), at=list(ROTTERDAM), move="migrate", via=R_NORTH[1:-1])
     conj(st)
 
-    st.step("swiss", "Over the Alps to Geneva", "from 1685",
-            """Other refugees went by land to Switzerland, whose Reformed cities lay a few days beyond the eastern frontier. Geneva, the city of Calvin and the source of the very name Huguenot, became a gathering place, and many continued to Lausanne and other Swiss towns. The route here runs from Lyon, the usual gateway for the south and centre, and is a plausible corridor rather than a documented one; the same hands that sheltered the refugees helped to keep their money moving.""",
+    st.step("swiss", "Overland to Switzerland", "from 1685",
+            """Others went by land to Switzerland. On the way lay Geneva, John Calvin's adopted home and the centre of the Calvinist movement; the very name Huguenot may come from Besancon Hugues, who had defended Geneva against Catholic Savoy. The frontiers, and even the boundaries between French provinces, were well guarded, and arrest was a constant fear. Networks of helpers, Protestant and Catholic, escorted fugitives across France, and many arrived tired, starving and penniless. The line from Lyon is a plausible corridor, not a documented route.""",
             date=when(1685, 12), camera={"center": [5.5, 46.2], "zoom": 6.2},
-            entities=[ent("Switzerland", "Q39", role="a land refuge"), ent("Geneva", "Q71", role="the Reformed city")])
+            entities=[ent("Old Swiss Confederacy", "Q435583", role="a land refuge"), ent("Geneva", "Q71", role="the Calvinist city")])
     st.hide("g-nl")
     st.state("r-swiss", active=True, line=chain(R_SWISS))
     st.state("geneva", active=True)
@@ -80,7 +81,7 @@ def build() -> dict:
     conj(st)
 
     st.step("prussia", "The Elector's welcome", "1686",
-            """Frederick William of Brandenburg, a Calvinist ruler of a war-ravaged and thinly peopled land, answered the Revocation with the Edict of Potsdam, granting refugees special privileges and churches. About 20,000 Huguenots came to Brandenburg-Prussia, out of nearly 50,000 in Germany as a whole; some formed two new regiments in his army. In Berlin they built the quarters of Dorotheenstadt and Friedrichstadt, and by 1700 a fifth of the city spoke French. The overland line here, through the Dutch Republic and north Germany, is reconstructed.""",
+            """Frederick William of Brandenburg, a Calvinist ruler of a war-ravaged and thinly peopled land, answered the Revocation in 1685 with the Edict of Potsdam, granting refugees special privileges and churches. About 20,000 Huguenots came to Brandenburg-Prussia, out of nearly 50,000 in Germany as a whole; some formed two new regiments in his army. In Berlin they built the quarters of Dorotheenstadt and Friedrichstadt, and by 1700 a fifth of the city spoke French. The overland line here, through the Dutch Republic and north Germany, is reconstructed.""",
             date=when(1686), camera={"center": [9.0, 52.4], "zoom": 5.4},
             entities=[ent(*FW, role="issued the Edict of Potsdam")])
     st.hide("g-swiss")
@@ -91,7 +92,7 @@ def build() -> dict:
     conj(st)
 
     st.step("england", "Across the Channel", "1686",
-            """Many left by sea, from Bordeaux, La Rochelle, the Ile de Re, Nantes and other Atlantic ports, aboard English and Dutch ships, or crossed from Normandy. Some 40,000 to 50,000 settled in England, mostly in southern coastal towns, with the greatest number in London, where they made up about 5 percent of the population by 1700. Canterbury, long a Calvinist hub in Kent, took in many. The English government and private bodies paid for relief. Silk weaving, among other crafts, was founded by the newcomers.""",
+            """Many left by sea, from Bordeaux, La Rochelle, the Ile de Re, Nantes and other Atlantic ports, aboard English and Dutch ships; Normandy and the Atlantic coast, close to the sea, lost more of their Protestants than inland regions. Some 40,000 to 50,000 settled in England, mostly in southern coastal towns, with the greatest number in London, where they made up about 5 percent of the population by 1700. Canterbury, long a Calvinist hub in Kent, took in many. The English government and private bodies paid for relief. Silk weaving, among other crafts, was founded by the newcomers.""",
             date=when(1686, 6), camera={"center": [-1.0, 49.5], "zoom": 5.4},
             entities=[ent("La Rochelle", "Q82185", role="Atlantic port of departure")])
     st.hide("g-prussia")
@@ -106,7 +107,7 @@ def build() -> dict:
     conj(st)
 
     st.step("america", "To the Carolinas and New York", "1685-1700",
-            """About 4,000 Huguenots reached the Thirteen Colonies, settling especially in New York, the Delaware valley, New Jersey and Virginia. Others, funded in London around 1700, made for South Carolina. New Rochelle, north of Manhattan and named after the Atlantic port many had left, became one of the best known. France itself had barred Protestants from New France, one reason that colony stayed small beside its British neighbours. The Atlantic lines are reconstructed; sources give destinations, not courses.""",
+            """About 4,000 Huguenots reached the Thirteen Colonies, settling especially in New York, the Delaware valley, New Jersey and Virginia. London financed the emigration of many more around 1700, especially to South Carolina. New Rochelle, north of Manhattan, founded by refugees who came on from England and named after La Rochelle, became one of the best known. France refused to let non-Catholics settle in New France, which may help to explain why that colony stayed small beside its British neighbours. The Atlantic lines are reconstructed; sources give destinations, not courses.""",
             date=when(1686, 9, end=(1700, 12)), camera={"center": [-45.0, 38.0], "zoom": 2.9},
             entities=[ent("Charleston", "Q47716", role="a Carolina landing"),
                       ent("New Rochelle", "Q744948", role="Huguenot town north of New York")])
@@ -116,13 +117,13 @@ def build() -> dict:
     st.state("r-ny", active=True, line=sea_chain(R_NY))
     st.state("charleston", active=True)
     st.state("new-rochelle", active=True)
-    st.put("g-car", start=list(LAROCHELLE), at=list(CHARLESTON), move="sail", via=R_CAR[1:-1])
+    st.put("g-car", start=list(SOUTHAMPTON), at=list(CHARLESTON), move="sail", via=R_CAR[1:-1])
     conj(st)
     st.put("g-ny", start=list(R_NY[0]), at=list(NEWROCHELLE), move="sail", via=R_NY[1:-1])
     conj(st)
 
     st.step("cape-depart", "A fleet for the Cape", "31 December 1687",
-            """The Dutch East India Company ran a post at the Cape of Good Hope, and on 31 December 1687 the first organised party of Huguenots sailed for it from the Netherlands. A few French families had arrived earlier: the wagonmaker Francois Vilion is recorded in 1671. Company policy was to blend the French with the Dutch settlers, not to let them form a separate colony. The sea line from a Dutch port (drawn from Rotterdam) and down the Atlantic is reconstructed; the sources name only the destination.""",
+            """The Dutch East India Company ran a post at the Cape of Good Hope, and on 31 December 1687 the first organised party of Huguenots sailed for it from the Netherlands. Huguenots had first settled at the Cape in 1671; the first on record was the wagonmaker Francois Vilion. The Company's official policy was to integrate the Huguenots with the Dutch community. The sea line from a Dutch port (drawn from Rotterdam) and down the Atlantic is reconstructed; the sources name only the destination.""",
             date=when(1687, 12), camera={"center": [-5.0, 10.0], "zoom": 2.6})
     st.hide("g-car")
     st.hide("g-ny")
@@ -132,7 +133,7 @@ def build() -> dict:
     conj(st)
 
     st.step("cape-arrive", "Franschhoek, the French Corner", "1688-1689",
-            """The bulk of the Huguenots who settled at the Cape came in 1688 and 1689, in seven ships forming the organised migration; a few straggled in as late as 1700, after which only small groups arrived. Many were granted land in the valley later called Franschhoek, Dutch for French Corner, and some brought vineyard and brandy-distilling skills to the Cape wine industry. Within three generations they had adopted Dutch as their home language, though many Afrikaans farm and family names still preserve their French origin.""",
+            """The bulk of the Huguenots who settled at the Cape came in 1688 and 1689, in seven ships forming the organised migration; quite a few arrived as late as 1700, after which only small groups came at a time. Many were granted land in the area later called Franschhoek, Dutch for French Corner, and some brought vineyard and brandy-distilling skills to the Cape wine industry. Within three generations they had generally adopted Dutch as their home language, though many Western Cape farms still bear French names and many Afrikaans-speaking families carry Huguenot surnames.""",
             date=when(1688, 1, end=(1689, 12)), camera={"center": [15.0, -30.0], "zoom": 3.4})
     st.state("r-cape", line=sea_chain(R_CAPE))
     st.state("r-cape2", active=True, line=chain(R_CAPE2))
@@ -141,10 +142,10 @@ def build() -> dict:
     st.put("g-cape", at=list(FRANSCHHOEK), move="sail", via=R_CAPE[7:])
     conj(st)
 
-    st.step("william", "A king who gave shelter", "1689",
-            """England, the leading Protestant power, had patronised French and Walloon refugees since the mid-1500s, and William III, who had been Dutch stadtholder before taking the English crown, was a natural patron of the new wave. Funds for the emigration came from the government and from private agencies. Estimates of the English intake reach 50,000 Protestants before and after the Naturalization Act of 1708, many of whom moved on, notably to Ireland. In relative terms it was among the largest single-community migrations into Britain.""",
+    st.step("william", "England's refuge and William III", "1689",
+            """England, a major Protestant nation, had patronised Huguenot refugees since the mid-1500s. William III, the Dutch stadtholder who became King of England, had been Louis XIV's strongest opponent since the French attack on the Dutch Republic in 1672, and Huguenot regiments fought for him in the Williamite War in Ireland, winning land grants and titles. Funds for the emigration came from the government and from private agencies. Estimates of the English intake reach 50,000 Protestants before and after the Naturalization Act of 1708, many of whom moved on, notably to Ireland. In relative terms it was among the largest single-community migrations into Britain.""",
             date=when(1689), camera={"center": [-3.5, 52.5], "zoom": 5.4},
-            entities=[ent(*W3, role="patron of the refugees")])
+            entities=[ent(*W3, role="Louis XIV's strongest opponent")])
     st.hide("g-cape")
     st.state("r-ire", active=True, line=sea_chain(R_IRE))
     st.state("dublin", active=True)
@@ -154,7 +155,7 @@ def build() -> dict:
     conj(st)
 
     st.step("remain", "What was left behind", "1700",
-            """By 1700 the exodus had thinned to a trickle. Estimates of those who fled range from 200,000 to 1,000,000, and by 1686 Protestants made up only about 1 percent of the French population. The kingdom lost craftsmen, merchants, doctors and officers, a loss it took years to recover from. Huguenots remained in numbers in only one region, the rugged Cevennes, where open revolt by the Camisards would break out in 1702. The refugees had by then planted lasting communities from Berlin and London to the Cape and the Carolinas.""",
+            """Those who stayed in France were forcibly converted to Catholicism and called new converts. Estimates of those who fled range from 200,000 to 1,000,000, and by 1686 Protestants made up only about 1 percent of the French population. The kingdom lost craftsmen, merchants, doctors and officers, a loss it took years to recover from. Huguenots remained in numbers in only one region, the rugged Cevennes, where open revolt by the Camisards would break out in 1702. The refugees had by then planted lasting communities from Berlin and London to the Cape and the Carolinas.""",
             date=when(1700), camera={"center": [3.0, 47.0], "zoom": 4.4},
             entities=[ent("Cevennes", "Q626655", role="last Huguenot heartland"),
                       ent("Camisards", "Q374281", role="rose in 1702")])
@@ -203,12 +204,13 @@ def build() -> dict:
         title="The Huguenot flight from France, 1685-1700", date_label="1685-1700", year=1685,
         period={"start": {"year": 1685, "month": 10}, "end": {"year": 1700, "month": 12}},
         camera={"center": [0.0, 40.0], "zoom": 2.6},
-        intro="""In October 1685 Louis XIV's Edict of Fontainebleau withdrew every protection the French Reformed church had held since Nantes, and forbade its members to leave. Hundreds of thousands left anyway, by night, with paid guides, on foot, or by sea in English and Dutch ships. This story follows them in the fifteen years after the Revocation: over the northern frontier to the Dutch Republic, to Geneva, to Brandenburg-Prussia, across the Channel to England and Ireland, round Africa to the Cape of Good Hope and across the Atlantic to New York and Carolina. The routes are reconstructed; the destinations and numbers are what the sources record.""",
-        outcome="Between 200,000 and 1,000,000 people fled; France lost skilled people, while Huguenot communities took root from Berlin and London to the Cape and the Carolinas.",
-        uncertainty="""Every route is a reconstructed corridor: the flight was illegal and unrecorded, so only departure ports and destinations are sourced. The Huguenots of France, the Cape settlement area and the later Cevennes region are hand-drawn hulls, not borders. Totals of those who fled vary from 200,000 to 1,000,000; the figures for England (40,000 to 50,000), Germany (about 50,000) and the colonies (about 4,000) are the source's estimates. Some arrivals dated here, such as the Carolina voyages, are known only to fall within the span. London's point is not from the research tools.""",
+        intro="""In October 1685 Louis XIV's Edict of Fontainebleau withdrew every protection the French Reformed church had held since Nantes, and forbade its members to leave. Hundreds of thousands left anyway, by night, with paid guides, on foot, or by sea in English and Dutch ships. This story follows them in the fifteen years after the Revocation: over the northern frontier to the Dutch Republic, to Geneva, to Brandenburg-Prussia, across the Channel to England and Ireland, south down the Atlantic to the Cape of Good Hope and west across it to New York and Carolina. The routes are reconstructed, some named places stand in for whole regions, and the numbers are the source's estimates.""",
+        outcome="An estimated 200,000 to 1,000,000 people fled; France lost skilled people, while Huguenot communities took root from Berlin and London to the Cape and the Carolinas.",
+        uncertainty="""Every route is a reconstructed corridor: the flight was illegal and unrecorded. The source names La Rochelle and the other Atlantic ports, Canterbury, London, Berlin, the Cape and the colonies; Dieppe stands in for Normandy, Lyon and Lausanne for the road to Switzerland, Southampton for England's southern coastal towns and the English port of the colonial voyages, and Rotterdam and Amsterdam for the Dutch Republic. The Huguenots of France, the Cape settlement area and the later Cevennes region are hand-drawn hulls, not borders. Totals of those who fled vary from 200,000 to 1,000,000; the figures for England (40,000 to 50,000), Germany (about 50,000) and the colonies (about 4,000) are the source's estimates. Some arrivals dated here, such as the Carolina voyages, are known only to fall within the span. London's point is not from the research tools.""",
         legend=[{"swatch": "#7c3aed", "label": "Flight routes (reconstructed)", "style": "line"},
                 {"swatch": "#a78bfa", "label": "Huguenot areas (conjectural)", "style": "fill"}],
-        sources=[{"title": "Huguenots - Wikipedia", "url": "https://en.wikipedia.org/wiki/Huguenots", "kind": "web"}],
+        sources=[{"title": "Huguenots - Wikipedia", "url": "https://en.wikipedia.org/wiki/Huguenots", "kind": "web"},
+                 {"title": "Edict of Fontainebleau - Wikipedia", "url": "https://en.wikipedia.org/wiki/Edict_of_Fontainebleau", "kind": "web"}],
         sides=[{"id": "h", "name": "Huguenot refugees", "color": "#7c3aed"}],
         units=[{"id": u, "side": "h", "kind": "group", "label": lab} for u, lab in [
             ("g-nl", "Refugees to the Netherlands"), ("g-swiss", "Refugees to Switzerland"),

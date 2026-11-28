@@ -24,9 +24,9 @@
   ],
   "zoom": 3.6
  },
- "intro": "The Bell Beaker phenomenon takes its name from an inverted-bell drinking vessel and appears in Europe from about 2800 BCE. Its pots are found not in one connected territory but in clusters scattered from Iberia to Britain, Ireland, Central Europe and the islands of the western Mediterranean. The earliest dated examples come from the Tagus estuary in Portugal. From there, and along the Rhine, the network carried a package of pots, daggers, bows, buttons and early copper working. Archaeologists have argued for generations whether it was an idea, a trading elite or a migration, and genetic work now points to a mix of all three, with strong population change in Britain.",
- "outcome": "By about 1800 BCE the typical Beaker features had faded everywhere into local Bronze Age cultures such as Unetice and the Nordic Bronze Age.",
- "uncertainty": "Every route and area is reconstructed from the distribution of pottery and burials, not recorded. The Atlantic sea leg, the Loire to Rhine corridor, the Channel and Irish Sea crossings, the Danube and Vistula lines, the Jutland leg and the tin route are conjectural. Whether the spread was migration, trade or imitation is debated, with the genetic evidence differing by region. Dates are the article's rounded radiocarbon ranges. Regional centres such as the Veluwe, Lake Garda and Csepel stand for wider areas. No trans-Pacific or other date-line legs are needed.",
+ "intro": "The Bell Beaker phenomenon takes its name from an inverted-bell drinking vessel and appears in Europe from about 2800 BCE. Its pots are found not in one connected territory but in clusters scattered from Iberia to Britain, Ireland, Central Europe and the islands of the western Mediterranean. Some of the earliest dated examples come from the Tagus estuary in Portugal. From there, and along the Rhine, the network carried a package of pots, daggers, bows, buttons and early copper working. Archaeologists have argued for generations whether it was an idea, a trading elite or a migration, and genetic work now suggests that migration played a limited part in the early spread but a strong one later, above all in Britain, where most of the population was replaced.",
+ "outcome": "By about 1800 BCE the typical Beaker features had faded in most regions, lasting to about 1650 BCE in a few, and local Bronze Age cultures such as Unetice and the Northern Bronze Age had taken their place.",
+ "uncertainty": "Every route and area is reconstructed from the distribution of pottery and burials, not recorded. The Atlantic sea leg, the Loire to Rhine corridor, the Channel and Irish Sea crossings, the Danube and Vistula lines, the Jutland leg and the tin route are conjectural. Whether the spread was migration, trade or imitation is debated, with the genetic evidence differing by region. Dates are the article's rounded radiocarbon ranges. Regional centres such as the Veluwe, Lake Garda and Csepel stand for wider areas.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -109,8 +109,7 @@
    ],
    "active": false,
    "entity": {
-    "name": "Lisbon",
-    "wikidata": "Q597"
+    "name": "Tagus estuary"
    }
   },
   {
@@ -259,8 +258,7 @@
    ],
    "active": false,
    "entity": {
-    "name": "Sardinia",
-    "wikidata": "Q1462"
+    "name": "Sardinia"
    }
   },
   {
@@ -1845,7 +1843,7 @@
    "id": "tagus",
    "title": "The Tagus estuary",
    "time": "About 2800 BCE",
-   "narrative": "The earliest maritime Beaker pots come from the Tagus estuary in Portugal, with radiocarbon dates in the twenty-eighth century BCE and some at about 2750. Researchers differ on what lay behind them. One view derives the style from small impressed Copoz beakers around the estuary; another sees seaborne contact with Morocco. Newer work treats the Beaker phenomenon as an idea and a style that joined different traditions, not one people. Fortified Copper Age places such as Vila Nova de Sao Pedro stood nearby.",
+   "narrative": "Some of the earliest maritime Beaker pots come from the Tagus estuary in Portugal, with radiocarbon dates in the twenty-eighth century BCE and some at about 2750. Researchers differ on what lay behind them. One view derives the style from small impressed Copoz beakers around the estuary; another sees seaborne contact with Morocco. Newer work treats the Beaker phenomenon as an idea and a style that joined different traditions, not one people. In the Vila Nova culture, the presence or absence of Beaker material divides the sequence into two periods.",
    "positions": {
     "w": {
      "at": [
@@ -1936,208 +1934,6 @@
        39.3263
       ]
      ]
-    }
-   }
-  },
-  {
-   "id": "iberia",
-   "title": "Into the Iberian interior",
-   "time": "About 2500 BCE",
-   "narrative": "Later dates come from Andalusia, c. 2500 to 2200 BCE, so the style reached the south and east of the peninsula after Portugal. Corded beakers turn up near the coasts, in three zones: the western Pyrenees, the lower Ebro with the east coast, and the north-west. Los Millares, a large Copper Age settlement in the south-east, is one of the places where Beaker material is found. Beaker use here marks the late Chalcolithic and runs into the first centuries of the Bronze Age.",
-   "positions": {
-    "w": {
-     "at": [
-      -2.522,
-      36.963
-     ]
-    }
-   },
-   "moves": [
-    {
-     "unit": "w",
-     "type": "spread",
-     "path": [
-      [
-       -9.139,
-       38.722
-      ],
-      [
-       -8.0,
-       38.0
-      ],
-      [
-       -5.5,
-       37.4
-      ],
-      [
-       -2.522,
-       36.963
-      ]
-     ],
-     "conjectural": true
-    }
-   ],
-   "date": {
-    "year": -2600,
-    "end": {
-     "year": -2200
-    }
-   },
-   "camera": {
-    "center": [
-     -5.0,
-     39.5
-    ],
-    "zoom": 5.0
-   },
-   "entities": [
-    {
-     "name": "Bell Beaker culture",
-     "wikidata": "Q470867",
-     "role": "the phenomenon",
-     "show": true
-    }
-   ],
-   "features": {
-    "origin": {
-     "area": [
-      [
-       -0.3061,
-       41.3575
-      ],
-      [
-       -1.9745,
-       36.6484
-      ],
-      [
-       -2.2673,
-       36.4636
-      ],
-      [
-       -2.7582,
-       36.4581
-      ],
-      [
-       -9.5769,
-       38.3052
-      ],
-      [
-       -9.8028,
-       38.5723
-      ],
-      [
-       -9.8258,
-       38.787
-      ],
-      [
-       -9.2262,
-       42.5683
-      ],
-      [
-       -9.0527,
-       42.855
-      ],
-      [
-       -8.8248,
-       42.984
-      ],
-      [
-       -8.4013,
-       43.0346
-      ],
-      [
-       -0.8411,
-       42.0261
-      ],
-      [
-       -0.4674,
-       41.8645
-      ],
-      [
-       -0.2858,
-       41.5731
-      ]
-     ]
-    },
-    "route-ib": {
-     "active": true,
-     "line": [
-      [
-       -9.139,
-       38.722
-      ],
-      [
-       -8.8521,
-       38.5425
-      ],
-      [
-       -8.5667,
-       38.3624
-      ],
-      [
-       -8.2826,
-       38.1815
-      ],
-      [
-       -8.0,
-       38.0
-      ],
-      [
-       -7.5805,
-       37.9037
-      ],
-      [
-       -7.1622,
-       37.8059
-      ],
-      [
-       -6.7449,
-       37.7066
-      ],
-      [
-       -6.3288,
-       37.6059
-      ],
-      [
-       -5.9138,
-       37.5037
-      ],
-      [
-       -5.5,
-       37.4
-      ],
-      [
-       -5.0725,
-       37.3421
-      ],
-      [
-       -4.6457,
-       37.2828
-      ],
-      [
-       -4.2195,
-       37.2218
-      ],
-      [
-       -3.7941,
-       37.1594
-      ],
-      [
-       -3.3693,
-       37.0954
-      ],
-      [
-       -2.9453,
-       37.03
-      ],
-      [
-       -2.522,
-       36.963
-      ]
-     ]
-    },
-    "millares": {
-     "active": true
     }
    }
   },
@@ -2492,6 +2288,208 @@
    }
   },
   {
+   "id": "iberia",
+   "title": "Into the Iberian interior",
+   "time": "About 2500 BCE",
+   "narrative": "Later dates come from Andalusia, c. 2500 to 2200 BCE, so the style reached the south later than Portugal. Corded beakers turn up near the coasts, in three zones: the western Pyrenees, the lower Ebro with the east coast, and the north-west. At Los Millares, Beaker material likewise marks the line between two periods of the local Copper Age culture. Beaker use here marks the late Chalcolithic and runs into the first centuries of the Bronze Age.",
+   "positions": {
+    "w": {
+     "at": [
+      -2.522,
+      36.963
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "w",
+     "type": "spread",
+     "path": [
+      [
+       -9.139,
+       38.722
+      ],
+      [
+       -8.0,
+       38.0
+      ],
+      [
+       -5.5,
+       37.4
+      ],
+      [
+       -2.522,
+       36.963
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -2500,
+    "end": {
+     "year": -2200
+    }
+   },
+   "camera": {
+    "center": [
+     -5.0,
+     39.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Bell Beaker culture",
+     "wikidata": "Q470867",
+     "role": "the phenomenon",
+     "show": true
+    }
+   ],
+   "features": {
+    "origin": {
+     "area": [
+      [
+       -0.3061,
+       41.3575
+      ],
+      [
+       -1.9745,
+       36.6484
+      ],
+      [
+       -2.2673,
+       36.4636
+      ],
+      [
+       -2.7582,
+       36.4581
+      ],
+      [
+       -9.5769,
+       38.3052
+      ],
+      [
+       -9.8028,
+       38.5723
+      ],
+      [
+       -9.8258,
+       38.787
+      ],
+      [
+       -9.2262,
+       42.5683
+      ],
+      [
+       -9.0527,
+       42.855
+      ],
+      [
+       -8.8248,
+       42.984
+      ],
+      [
+       -8.4013,
+       43.0346
+      ],
+      [
+       -0.8411,
+       42.0261
+      ],
+      [
+       -0.4674,
+       41.8645
+      ],
+      [
+       -0.2858,
+       41.5731
+      ]
+     ]
+    },
+    "route-ib": {
+     "active": true,
+     "line": [
+      [
+       -9.139,
+       38.722
+      ],
+      [
+       -8.8521,
+       38.5425
+      ],
+      [
+       -8.5667,
+       38.3624
+      ],
+      [
+       -8.2826,
+       38.1815
+      ],
+      [
+       -8.0,
+       38.0
+      ],
+      [
+       -7.5805,
+       37.9037
+      ],
+      [
+       -7.1622,
+       37.8059
+      ],
+      [
+       -6.7449,
+       37.7066
+      ],
+      [
+       -6.3288,
+       37.6059
+      ],
+      [
+       -5.9138,
+       37.5037
+      ],
+      [
+       -5.5,
+       37.4
+      ],
+      [
+       -5.0725,
+       37.3421
+      ],
+      [
+       -4.6457,
+       37.2828
+      ],
+      [
+       -4.2195,
+       37.2218
+      ],
+      [
+       -3.7941,
+       37.1594
+      ],
+      [
+       -3.3693,
+       37.0954
+      ],
+      [
+       -2.9453,
+       37.03
+      ],
+      [
+       -2.522,
+       36.963
+      ]
+     ]
+    },
+    "millares": {
+     "active": true
+    }
+   }
+  },
+  {
    "id": "med",
    "title": "The Mediterranean enclaves",
    "time": "About 2500 BCE",
@@ -2807,7 +2805,7 @@
    "id": "rhine",
    "title": "Where Beaker met Corded Ware",
    "time": "About 2500 BCE",
-   "narrative": "The Rhine formed the western edge of the great Corded Ware zone, and the two traditions met there. Beaker settlements are hard to find and the pots mostly survive in graves. Single burials with weapons, often under barrows, differ from the collective, weaponless burials of earlier western Europe. A 2014 review found that single and communal burial both occur across the Beaker zone, which undercuts the older idea that single burial was borrowed from Corded Ware and carried west.",
+   "narrative": "The Rhine formed the western edge of the great Corded Ware zone, and the two traditions met there. Beaker settlements in Central Europe have proved hard to identify. Single burials with weapons, often under barrows, differ from the collective, weaponless burials of earlier western Europe. A 2014 review found that single and communal burial both occur across the Beaker zone, which undercuts the older idea that single burial was borrowed from Corded Ware and carried west.",
    "date": {
     "year": -2500
    },
@@ -3471,7 +3469,7 @@
    "id": "eastward",
    "title": "Eastward into the Corded Ware horizon",
    "time": "From about 2400 BCE",
-   "narrative": "From about 2400 BCE the Beaker network spread east into the Corded Ware horizon. According to the article it replaced Corded Ware as far as the Vistula in Poland. Heyd concluded in 1998 that Beaker was intrusive in southern Germany and lived alongside local Corded Ware for a time. Meanwhile the Single Grave tradition of the north shared this period. The Vistula leg is a conjectural extension of the Danube line.",
+   "narrative": "From about 2400 BCE the Beaker network spread east into the Corded Ware horizon. It replaced Corded Ware as far as the Vistula in Poland. Heyd concluded in 1998 that Beaker was intrusive in southern Germany and lived alongside local Corded Ware for a time. Meanwhile the Single Grave tradition of the north shared this period. The Vistula leg is a conjectural extension of the Danube line.",
    "positions": {
     "e": {
      "at": [
@@ -3733,13 +3731,10 @@
   {
    "id": "amesbury",
    "title": "Beaker burials near Stonehenge",
-   "time": "About 2400 to 2300 BCE",
-   "narrative": "In Wessex, rich Beaker burials gather around Stonehenge, whose Neolithic form was elaborated at this time. The Amesbury Archer is one example, and the later Bush Barrow another. Similar circular enclosures were built in central Germany, and Pommelte, made by Beaker people about 2300 BCE, resembles Stonehenge closely. Both show a shared ritual world across the network, though the sources do not say how the two were linked.",
+   "time": "About 2300 BCE",
+   "narrative": "In Wessex, rich Beaker burials gather around Stonehenge, whose Neolithic form was elaborated at this time. The Amesbury Archer is one example, and the later Bush Barrow another. Similar circular enclosures were built in central Germany, and Pommelte, made by Beaker people about 2300 BCE, resembles Stonehenge closely. Its excavators hold that the two monuments were built by the same culture with the same view of the world.",
    "date": {
-    "year": -2380,
-    "end": {
-     "year": -2300
-    }
+    "year": -2300
    },
    "camera": {
     "center": [
@@ -3769,7 +3764,7 @@
    "id": "unetice",
    "title": "Central Europe's Beaker ends",
    "time": "About 2300 BCE",
-   "narrative": "In Central Europe the distinct Beaker culture was over by about 2300 BCE, when the Unetice culture took its place. The Beaker elements had merged with local Late Neolithic tradition, and the eastern group's links with early Unetice intensified, bringing new social change and metallurgy. The sources note that the culture had a short life where it was absorbed: in the Netherlands and Denmark typical Beaker features were gone within 200 to 300 years.",
+   "narrative": "In Central Europe the distinct Beaker culture was over by about 2300 BCE, when the Unetice culture took its place. Here, as in the north, Beaker ways blended into local Late Neolithic tradition, which challenges older ideas of a purely elite phenomenon. In northern Jutland the typical Beaker features lasted 200 to 300 years at most; Denmark's ties with the Beaker East Group of Unetice then intensified, bringing social change and new metalworking that opened the Northern Bronze Age.",
    "date": {
     "year": -2300
    },
@@ -4058,7 +4053,7 @@
    "id": "tin",
    "title": "Tin and bronze",
    "time": "2200 to 2100 BCE",
-   "narrative": "Britain's one distinctive export of the time was probably tin, taken from streams in Cornwall and Devon as raw cassiterite pebbles. Tin turned copper into bronze from about 2200 BCE, and Britain was the first region of Europe to move all its metalwork to full tin-bronze, between 2200 and 2100 BCE. The metal travelled across Britain, into Ireland and over to the continent. Central Europe and Scandinavia adopted full tin-bronze about 2000 to 1800 BCE.",
+   "narrative": "Britain's one distinctive export of the time was probably tin, taken from streams in Cornwall and Devon as raw cassiterite pebbles. Tin turned copper into bronze from about 2200 BCE, and Britain was the first region of Europe to move all its metalwork to full tin-bronze, between 2200 and 2100 BCE. The metal travelled across Britain, into Ireland and over to the continent. Scandinavia and Central Europe adopted full tin-bronze by about 1800 BCE.",
    "positions": {
     "b": {
      "at": [
@@ -4300,7 +4295,7 @@
    "id": "end",
    "title": "The end of the Beaker world",
    "time": "To 1800 BCE",
-   "narrative": "The Beaker phenomenon faded unevenly. It disappeared as early as 2300 BCE in some areas and lasted to about 1650 in others. In Britain it declined about 2200 to 2100 as food vessels and cinerary urns replaced beakers, and it was out of use by about 1700 BCE. Ireland shows a similar end about 1700. As the Beaker packages disappeared, the Nordic Bronze Age and the Unetice world took over the networks.",
+   "narrative": "The Beaker phenomenon faded unevenly. It disappeared as early as 2300 BCE in some areas and lasted to about 1650 in others. In Britain it declined about 2200 to 2100 as food vessels and cinerary urns replaced beakers, and it was out of use by about 1700 BCE. Ireland shows a similar end about 1700. Where the Beaker packages disappeared, the Unetice culture and, in the north, the Northern Bronze Age followed.",
    "positions": {
     "w": {
      "state": "hidden"

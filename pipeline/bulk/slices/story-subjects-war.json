@@ -1,0 +1,10 @@
+{
+ "id": "story-subjects-war",
+ "entity_type": "event_war",
+ "description": "Map-story subjects the atlas lacked (wave 4): Pacific War",
+ "where": "VALUES ?item { wd:Q184425 }",
+ "min_sitelinks": 0,
+ "require": [],
+ "priority": 1,
+ "notes": "hand-picked from catalogue.tsv for story wave 4"
+}

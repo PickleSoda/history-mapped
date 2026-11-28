@@ -7,7 +7,7 @@
 workflow run (`subagents/workflows/wf_…`); every `agent-*.meta.json` under it
 is read. Per agent type it prints the count, mean turns, mean billed tokens
 (input + cache writes + cache reads + output) with the cache-read share, mean
-output, and an estimate in dollars at Sonnet list prices. Reviewer verdicts are
+output, and an estimate in dollars at each message's model's list price. Reviewer verdicts are
 tallied from the reviewers' structured output or their `verdict=` line, so a
 commit message can quote the tally instead of a recount.
 
@@ -24,8 +24,18 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-#: USD per million tokens (Sonnet list price): input, cache write (5 min), cache read, output.
-PRICE = {"input": 3.0, "cache_write": 3.75, "cache_read": 0.30, "output": 15.0}
+#: USD per million tokens by model family (list prices, 2026-11): input, cache write (5 min), cache read, output.
+#: A message is priced by the first family name its model id contains; unknown models at Sonnet's.
+PRICES = {
+    "fable": {"input": 8.0, "cache_write": 10.0, "cache_read": 0.20, "output": 40.0},
+    "opus": {"input": 4.0, "cache_write": 5.0, "cache_read": 0.20, "output": 20.0},
+    "sonnet": {"input": 2.0, "cache_write": 2.5, "cache_read": 0.10, "output": 10.0},
+    "haiku": {"input": 0.10, "cache_write": 0.125, "cache_read": 0.01, "output": 0.50},
+}
+
+
+def price(model: str | None) -> dict[str, float]:
+    return next((p for k, p in PRICES.items() if k in (model or "")), PRICES["sonnet"])
 _VERDICT = re.compile(r"verdict[=:]\s*\"?(PASS|FIXED|REDO|ESCALATE|REGATHER)")
 
 
@@ -36,7 +46,7 @@ def agent_rows(root: Path, label: str | None) -> list[dict]:
         name = meta.get("description") or ""
         if label and not re.search(label, name):
             continue
-        usage, seen, turns, verdict = Counter(), set(), 0, None
+        usage, seen, turns, verdict, usd = Counter(), set(), 0, None, 0.0
         for line in meta_path.with_name(meta_path.name.replace(".meta.json", ".jsonl")).open():
             rec = json.loads(line)
             if rec.get("type") != "assistant":
@@ -46,10 +56,11 @@ def agent_rows(root: Path, label: str | None) -> list[dict]:
                 seen.add(msg.get("id"))
                 turns += 1
                 u = msg.get("usage") or {}
-                usage["input"] += u.get("input_tokens") or 0
-                usage["cache_write"] += u.get("cache_creation_input_tokens") or 0
-                usage["cache_read"] += u.get("cache_read_input_tokens") or 0
-                usage["output"] += u.get("output_tokens") or 0
+                one = {"input": u.get("input_tokens") or 0, "cache_write": u.get("cache_creation_input_tokens") or 0,
+                       "cache_read": u.get("cache_read_input_tokens") or 0, "output": u.get("output_tokens") or 0}
+                usage.update(one)
+                p = price(msg.get("model") or meta.get("model"))
+                usd += sum(one[k] * p[k] / 1e6 for k in one)
             for c in msg.get("content", []):
                 if c.get("type") == "tool_use" and c.get("name") == "StructuredOutput":
                     verdict = c.get("input", {}).get("verdict") or verdict
@@ -57,7 +68,6 @@ def agent_rows(root: Path, label: str | None) -> list[dict]:
                     m = _VERDICT.search(c.get("text") or json.dumps(c.get("input", {})))
                     verdict = m.group(1) if m else verdict
         billed = sum(usage.values())
-        usd = sum(usage[k] * PRICE[k] / 1e6 for k in PRICE)
         rows.append({"type": meta.get("agentType") or "?", "label": name, "model": meta.get("model"), "turns": turns,
                      "billed": billed, "cache_read": usage["cache_read"], "output": usage["output"], "usd": round(usd, 3),
                      "verdict": verdict})
@@ -76,7 +86,7 @@ def report(rows: list[dict]) -> str:
                    f"{100 * sum(r['cache_read'] for r in rs) / max(billed, 1):>7.0f}% {sum(r['output'] for r in rs) / n / 1e3:>9.1f}k "
                    f"{sum(r['usd'] for r in rs) / n:>8.2f} {sum(r['usd'] for r in rs):>8.2f}")
     total = sum(r["billed"] for r in rows)
-    out.append(f"total: {len(rows)} agents, {total / 1e6:.1f}M billed, ${sum(r['usd'] for r in rows):.2f} at Sonnet list prices")
+    out.append(f"total: {len(rows)} agents, {total / 1e6:.1f}M billed, ${sum(r['usd'] for r in rows):.2f} at list prices")
     verdicts = Counter((r["type"], r["verdict"]) for r in rows if r["type"].endswith("reviewer"))
     if verdicts:
         out.append("verdicts: " + ", ".join(f"{t.replace('-reviewer', '')} {v or 'none'} {n}" for (t, v), n in sorted(verdicts.items(), key=str)))

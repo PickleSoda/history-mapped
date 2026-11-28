@@ -1,0 +1,10 @@
+{
+ "id": "story-subjects-cultures",
+ "entity_type": "archaeological_culture",
+ "description": "Map-story subjects the atlas lacked (wave 4): Magdalenian; Neolithic Europe",
+ "where": "VALUES ?item { wd:Q693549 wd:Q1275904 }",
+ "min_sitelinks": 0,
+ "require": [],
+ "priority": 1,
+ "notes": "hand-picked from catalogue.tsv for story wave 4"
+}

@@ -1,0 +1,10 @@
+{
+ "id": "story-subjects-resources",
+ "entity_type": "natural_resource",
+ "description": "Map-story subjects the atlas lacked (wave 4): maize, potato, chocolate, opium (diffusion and trade stories)",
+ "where": "VALUES ?item { wd:Q11575 wd:Q10998 wd:Q195 wd:Q46452 }",
+ "min_sitelinks": 0,
+ "require": [],
+ "priority": 1,
+ "notes": "hand-picked from catalogue.tsv for story wave 4"
+}
