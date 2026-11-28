@@ -91,7 +91,11 @@ errors, with the reviewer's tools and rebuild flow. It fixes in place and return
 
 Inverted facts were the most common serious kind: which side silenced which guns at New Orleans,
 who had the cover at Shiloh, Rome's allies "kept in the field" after Cannae. Every story came back
-FIXED, none CONCERN.
+FIXED, none CONCERN. Spot checks of three inverted-fact fixes against the articles (Bosworth, New
+Orleans, Shiloh) and of six contact sheets found the fixes right. One side effect: told to keep
+every claim to "the article", the checkers wrote "the article says" into reader text (183 times in
+52 stories; 175 times in 74 older stories too). Reader text should name the historian, or say
+"by one estimate", instead; the next run's prompt says so.
 
 | Wave 4 cost (Opus 5.5 and Sonnet 5.5 list prices) | Billed per agent | $ per story | $ total |
 |---|---|---|---|
