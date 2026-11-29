@@ -128,6 +128,10 @@ export const EntityChronicleRefSchema = z.object({
   chronicle_id: z.string(),
   title: z.string(),
   slug: z.string(),
+  start_year: z.number().nullable().catch(null).default(null),
+  end_year: z.number().nullable().catch(null).default(null),
+  /** Years of the chronicle's steps that involve this entity. */
+  entity_years: z.array(z.number()).catch([]).default([]),
   relationship_ids: z.array(z.string()).default([]),
 });
 export type EntityChronicleRef = z.infer<typeof EntityChronicleRefSchema>;

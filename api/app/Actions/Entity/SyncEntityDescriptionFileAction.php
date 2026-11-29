@@ -31,7 +31,7 @@ class SyncEntityDescriptionFileAction
             return ['status' => 'invalid', 'file' => $file, 'entity' => null, 'message' => 'needs front matter (wikidata/name) and a body'];
         }
 
-        $entity = $this->resolve($parsed['meta']);
+        $entity = self::resolve($parsed['meta']);
         if ($entity === null) {
             $ref = trim(($parsed['meta']['name'] ?? '').' '.($parsed['meta']['wikidata'] ?? ''));
 
@@ -85,8 +85,13 @@ class SyncEntityDescriptionFileAction
         return ['meta' => $meta, 'body' => implode("\n\n", $paragraphs)];
     }
 
-    /** @param  array<string, string>  $meta */
-    private function resolve(array $meta): ?Entity
+    /**
+     * The entity a content file names: by Q-id (the most prominent row), else
+     * by exact name when unique. Shared with the entity-profile sync.
+     *
+     * @param  array<string, string>  $meta
+     */
+    public static function resolve(array $meta): ?Entity
     {
         $qid = $meta['wikidata'] ?? '';
         if (preg_match('/^Q[1-9][0-9]*$/', $qid)) {

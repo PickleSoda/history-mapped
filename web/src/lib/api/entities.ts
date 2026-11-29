@@ -3,6 +3,7 @@ import {
   EntityDetailSchema,
   EntityListSchema,
   EntityTimelineSchema,
+  RankedRelationshipsSchema,
   RelationshipsSchema
   
   
@@ -12,6 +13,7 @@ import type {
   EntityDetail,
   EntityList,
   EntityTimeline,
+  RankedRelationships,
   Relationships,
 } from '@/lib/schemas/entity';
 import { asFeatureCollection  } from '@/lib/schemas/map';
@@ -104,6 +106,30 @@ export async function entityConnections(
     { signal },
   );
   return RelationshipsSchema.parse(data);
+}
+
+/** A year window (inclusive, BCE negative) for the ranked relationship slice;
+ *  null ranks over every relationship. */
+export type YearWindow = { start: number; end: number } | null;
+
+/** GET /entities/{id}/relationships?start=&end=&limit= — the best `limit`
+ *  relationships overlapping the window (the atlas sidebar), with counts. */
+export async function entityRelationshipsRanked(
+  id: string,
+  window: YearWindow,
+  limit: number,
+  signal?: AbortSignal,
+): Promise<RankedRelationships> {
+  const params: Record<string, number> = { limit };
+  if (window) {
+    params.start = window.start;
+    params.end = window.end;
+  }
+  const { data } = await api.get(
+    `/api/v1/entities/${encodeURIComponent(id)}/relationships`,
+    { params, signal },
+  );
+  return RankedRelationshipsSchema.parse(data);
 }
 
 /** GET /entities/{id}/timeline — the entity's derived timeline rows. */

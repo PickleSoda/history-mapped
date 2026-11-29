@@ -22,7 +22,7 @@ class GetEntityAction
                 'geometryPeriods',
                 'timelineEntries',
             ])
-            ->with(['primaryTemporalRange', 'primaryLocation', 'entityTags', 'aliases']);
+            ->with(['primaryTemporalRange', 'primaryLocation', 'entityTags', 'aliases', 'phases']);
 
         if ($with !== []) {
             $query->with($with);

@@ -4,6 +4,7 @@ import type { ReactNode } from 'react';
 import { SaveControls } from '@/components/account/SaveControls';
 import { SuggestEditButton } from '@/components/account/SuggestEdit';
 import { EntityImage, MediaCreditLine } from '@/components/atlas/EntityImage';
+import { PhaseTimeline } from '@/components/atlas/EntityPhases';
 import { TypeBadge } from '@/components/atlas/GroupBadge';
 import { PageLink, usePageNav } from '@/components/atlas/link-mode';
 import {
@@ -709,6 +710,11 @@ export function EntityPage({
         <>
           <Hero entity={entity} />
           <Prose entity={entity} />
+          {entity.phases.length > 0 && (
+            <Section title="Through time" count={entity.phases.length}>
+              <PhaseTimeline phases={entity.phases} />
+            </Section>
+          )}
           <About entity={entity} />
           <BattleMaps entity={entity} />
           <GraphSection entity={entity} variant={variant} />

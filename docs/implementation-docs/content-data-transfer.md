@@ -43,8 +43,8 @@ What's deliberately **excluded** from the dump, and why:
 | `migrations` | Prod's migration ledger is managed by `migrate`, not us |
 | `spatial_ref_sys` + `tiger.*`, `tiger_data.*`, `topology.*` schemas | PostGIS extension-owned; already present on prod, would conflict |
 
-What's **included** — the 27 content + reference tables: `entities`,
-`entity_aliases`, `entity_geo_refs`, `entity_locations`, `entity_tags`, `tags`,
+What's **included** — the 28 content + reference tables: `entities`,
+`entity_aliases`, `entity_geo_refs`, `entity_locations`, `entity_phases` (also reloadable from files with `entity-profiles:sync`), `entity_tags`, `tags`,
 `chronicle_tags`, `map_stories` (also reloadable from files with `map-stories:sync`; see the gotcha on admin edits below),
 `entity_temporal_ranges`, `entity_timeline_entries`, `relationships`,
 `geometry_periods`, `chronicles`, `chronicle_entries`,
@@ -90,7 +90,7 @@ Flag notes:
 **Verify** the dump contains only the intended tables:
 
 ```bash
-grep '^COPY ' "$OUT" | sed 's/ (.*//' | sort   # should list the 27 content tables only
+grep '^COPY ' "$OUT" | sed 's/ (.*//' | sort   # should list the 28 content tables only
 ```
 
 `output/` is gitignored — the dump never lands in a commit.

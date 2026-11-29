@@ -196,6 +196,16 @@ class Entity extends Model
         return $this->hasMany(MapStory::class, 'entity_id', 'entity_id')->orderBy('year')->orderBy('title');
     }
 
+    /**
+     * Dated chapters of the entity's life, in order (see EntityPhase).
+     *
+     * @return HasMany<EntityPhase, $this>
+     */
+    public function phases(): HasMany
+    {
+        return $this->hasMany(EntityPhase::class, 'entity_id', 'entity_id')->orderBy('start_year');
+    }
+
     /** @return HasMany<EntityTimelineEntry, $this> */
     public function timelineEntries(): HasMany
     {

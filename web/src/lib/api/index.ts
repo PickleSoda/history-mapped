@@ -8,6 +8,8 @@ export {
   entityList,
   entity,
   entityConnections,
+  entityRelationshipsRanked,
+  type YearWindow,
   mapFocus,
   type MapFocusTarget,
   entityTimeline,

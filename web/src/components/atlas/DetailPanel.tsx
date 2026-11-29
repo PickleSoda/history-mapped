@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef } from 'react';
 import type { ReactNode } from 'react';
 import { SaveControls } from '@/components/account/SaveControls';
 import { EntityImage } from '@/components/atlas/EntityImage';
+import { SummaryAtThisTime } from '@/components/atlas/EntityPhases';
 import { ExpandButton } from '@/components/atlas/ExpandButton';
 import { preloadEntityPage } from '@/components/atlas/FullPage';
 import { TypeBadge } from '@/components/atlas/GroupBadge';
@@ -11,23 +12,30 @@ import {
   chronicleByRelationship,
   RelationshipTimeline,
 } from '@/components/atlas/RelationshipTimeline';
-import { paragraphs, StoryButtons } from '@/components/atlas/StoryCard';
+import { StoryButtons } from '@/components/atlas/StoryCard';
 import { TalkButton } from '@/components/talk/TalkButton';
 import {
   useChronicleNav,
   useEntity,
   useEntityChronicles,
-  useEntityConnections,
   useFullPage,
   useMapFocus,
+  useRankedConnections,
   useSelection,
   useTimeState,
 } from '@/hooks';
-
-/** Paragraphs of the description the panel shows before "Read more". */
-const ABOUT_PARAGRAPHS = 2;
 import { isEmblem, numericYear, primaryImage, temporalText } from '@/lib/entity-format';
+import { chronicleInFrame, rankForYear, sidebarFrame } from '@/lib/entity-phases';
+import { formatYear } from '@/lib/format';
 import { cn } from '@/lib/utils';
+
+/** Relationships the panel lists; the rest are on the full page. */
+const PANEL_RELATIONSHIPS = 8;
+/** Candidates fetched per window, re-ranked by the timeline year in the
+ *  browser so scrubbing inside a phase needs no request. */
+const PANEL_CANDIDATES = 24;
+/** Chronicle pills the panel shows (the most prominent that fit the time). */
+const PANEL_CHRONICLES = 4;
 
 /** A compact icon pill; a button when `onClick` is given, else static text. */
 function Pill({
@@ -68,11 +76,61 @@ export function DetailPanelContent() {
   const { sel } = useSelection();
   const { enter } = useChronicleNav();
   const { data: entity, isLoading, isError } = useEntity(sel);
-  const { data: connections } = useEntityConnections(sel);
   const { data: chronicles } = useEntityChronicles(sel);
   const { focusGeometries } = useMapFocus();
-  const { setInstant } = useTimeState();
+  const { time, setInstant } = useTimeState();
   const { expand } = useFullPage();
+
+  // What the entity was at the timeline year: the covering phase, a window
+  // around the year, or (outside its life) nothing time-bound.
+  const frame = useMemo(
+    () =>
+      sidebarFrame(
+        entity?.phases ?? [],
+        {
+          start: numericYear(entity?.temporal_start ?? null),
+          end: numericYear(entity?.temporal_end ?? null),
+        },
+        time,
+      ),
+    [entity?.phases, entity?.temporal_start, entity?.temporal_end, time],
+  );
+  const yearWindow = frame.kind === 'outside' ? null : { start: frame.start, end: frame.end };
+  const { data: ranked } = useRankedConnections(entity ? sel : null, yearWindow, PANEL_CANDIDATES);
+  // Nothing dated in the window (most bulk rows are undated): the most notable overall.
+  const emptyWindow = yearWindow !== null && ranked?.meta.in_window === 0 && ranked.meta.total > 0;
+  const { data: overall } = useRankedConnections(
+    entity ? sel : null,
+    null,
+    PANEL_RELATIONSHIPS,
+    emptyWindow,
+  );
+  const shown = emptyWindow ? overall : ranked;
+  const shownRows = useMemo(
+    () =>
+      !shown
+        ? []
+        : emptyWindow || frame.kind === 'outside'
+          ? shown.data.slice(0, PANEL_RELATIONSHIPS)
+          : rankForYear(shown.data, frame.year, PANEL_RELATIONSHIPS),
+    [shown, emptyWindow, frame],
+  );
+  const relsLabel =
+    frame.kind === 'outside' || emptyWindow
+      ? 'Relationships'
+      : frame.kind === 'phase'
+        ? 'In this period'
+        : `Around ${formatYear(frame.year)}`;
+
+  // Chronicles come most prominent first; keep the few touching this time.
+  const nearChronicles = useMemo(
+    () =>
+      (chronicles?.data ?? [])
+        .filter((c) => chronicleInFrame(frame, c))
+        .slice(0, PANEL_CHRONICLES),
+    [chronicles, frame],
+  );
+  const otherChronicles = (chronicles?.data.length ?? 0) - nearChronicles.length;
 
   // Frame the entity on the map the first time its detail opens (once per
   // selection — re-renders or a re-fetch must not yank the camera back).
@@ -165,10 +223,10 @@ export function DetailPanelContent() {
 
             <StoryButtons stories={entity.map_stories} />
 
-            {/* Chronicle membership */}
-            {chronicles && chronicles.data.length > 0 && (
+            {/* Chronicles covering this time (the rest are on the full page) */}
+            {(nearChronicles.length > 0 || otherChronicles > 0) && (
               <div className="mt-2 flex flex-wrap gap-1.5">
-                {chronicles.data.map((c) => (
+                {nearChronicles.map((c) => (
                   <button
                     key={c.chronicle_id}
                     type="button"
@@ -179,70 +237,72 @@ export function DetailPanelContent() {
                     <ScrollText size={12} /> {c.title}
                   </button>
                 ))}
-              </div>
-            )}
-          </div>
-
-          {/* Summary */}
-          {(entity.summary || entity.significance) && (
-            <>
-              <div className="h-px bg-border" />
-              <div className="px-4 py-4">
-                <h4 className="mb-2 text-xs font-semibold font-heading text-muted-foreground">
-                  Summary
-                </h4>
-                <p className="text-[13px] leading-relaxed text-foreground/90">
-                  {entity.summary ?? entity.significance}
-                </p>
-              </div>
-            </>
-          )}
-
-          {/* Long description: the opening paragraphs, the rest on the page */}
-          {entity.description && (
-            <>
-              <div className="h-px bg-border" />
-              <div className="px-4 py-4">
-                <h4 className="mb-2 text-xs font-semibold font-heading text-muted-foreground">
-                  About
-                </h4>
-                <div className="space-y-2.5 text-[13px] leading-relaxed text-foreground/90">
-                  {paragraphs(entity.description)
-                    .slice(0, ABOUT_PARAGRAPHS)
-                    .map((para) => (
-                      <p key={para.slice(0, 48)}>{para}</p>
-                    ))}
-                </div>
-                {paragraphs(entity.description).length > ABOUT_PARAGRAPHS && (
+                {otherChronicles > 0 && (
                   <button
                     type="button"
                     onClick={expand}
                     onPointerEnter={preloadEntityPage}
-                    className="mt-2 text-[12px] font-medium text-primary hover:underline"
+                    className="inline-flex items-center rounded-full px-2 py-1 text-[11px] text-muted-foreground hover:bg-muted"
+                    title="All its chronicles, on the full page"
                   >
-                    Read more
+                    +{otherChronicles} more
                   </button>
                 )}
               </div>
+            )}
+          </div>
+
+          {/* Summary: what it is, then what it was at the timeline year */}
+          {(entity.summary || entity.significance || entity.phases.length > 0) && (
+            <>
+              <div className="h-px bg-border" />
+              <SummaryAtThisTime
+                summary={entity.summary ?? entity.significance}
+                phases={entity.phases}
+                frame={frame}
+                onJump={setInstant}
+              />
+              {entity.description && (
+                <button
+                  type="button"
+                  onClick={expand}
+                  onPointerEnter={preloadEntityPage}
+                  className="-mt-2 mb-3 px-4 text-left text-[12px] font-medium text-primary hover:underline"
+                >
+                  Read the full story
+                </button>
+              )}
             </>
           )}
 
-          {/* Relationships timeline */}
-          {connections && connections.data.length > 0 && (
+          {/* Relationships at this time: the ranked few; all on the full page */}
+          {shown && shownRows.length > 0 && (
             <>
               <div className="h-px bg-border" />
               <div className="px-4 py-4">
                 <h4 className="mb-3 flex items-center gap-1.5 text-xs font-semibold font-heading text-muted-foreground">
-                  Relationships
+                  {relsLabel}
                   <span className="rounded-full bg-muted px-1.5 py-0.5 font-mono text-[10px]">
-                    {connections.data.length}
+                    {emptyWindow || shown.meta.in_window == null
+                      ? shown.meta.total
+                      : shown.meta.in_window}
                   </span>
                 </h4>
                 <RelationshipTimeline
-                  rels={connections.data}
+                  rels={shownRows}
                   selfId={entity.id}
                   relChronicle={relChronicle}
                 />
+                {shown.meta.total > shownRows.length && (
+                  <button
+                    type="button"
+                    onClick={expand}
+                    onPointerEnter={preloadEntityPage}
+                    className="mt-3 text-[12px] font-medium text-primary hover:underline"
+                  >
+                    See all {shown.meta.total.toLocaleString()} relationships
+                  </button>
+                )}
               </div>
             </>
           )}

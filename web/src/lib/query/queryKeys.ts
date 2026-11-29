@@ -38,6 +38,9 @@ export const qk = {
       : (['entities', 'list', scope.bbox, scope.time, scope.groups, opts.sort, opts.page] as const),
   entity: (id: string) => ['entity', id] as const,
   connections: (id: string) => ['entity', id, 'connections'] as const,
+  /** The sidebar's ranked relationship slice for a year window (null: all). */
+  connectionsRanked: (id: string, start: number | null, end: number | null, limit: number) =>
+    ['entity', id, 'connections', 'ranked', start, end, limit] as const,
   /** Derived timeline rows (GET /entities/{id}/timeline). */
   entityTimeline: (id: string) => ['entity', id, 'timeline'] as const,
   /** Relation graph around an entity. Pass NORMALISED params (see

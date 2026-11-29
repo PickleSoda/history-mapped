@@ -62,6 +62,13 @@ class EntityResource extends JsonResource
             'summary' => $this->summary,
             'significance' => $this->significance,
             'description' => $this->description,
+            // Dated chapters: the sidebar shows the one covering the timeline year.
+            'phases' => $this->whenLoaded('phases', fn () => $this->phases->map(fn ($p) => [
+                'start_year' => $p->start_year,
+                'end_year' => $p->end_year,
+                'title' => $p->title,
+                'summary' => $p->summary,
+            ])->values()->all(), []),
             'tags' => $this->whenLoaded('entityTags', fn () => $this->entityTags->pluck('tag')->values()->all(), []),
             'impact_score' => $this->impact_score,
             'attributes' => self::publicAttributes($attrs),

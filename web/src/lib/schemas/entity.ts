@@ -76,6 +76,16 @@ export type VerificationStatus = (typeof VERIFICATION_STATUSES)[number];
 /** A list of strings; anything else (null, `{}`) becomes `[]`. */
 const StringList = z.array(z.string()).catch([]);
 
+/** One dated chapter of an entity's life (EntityResource `phases`). `end_year`
+ *  null: it runs to today. */
+export const EntityPhaseSchema = z.object({
+  start_year: z.number(),
+  end_year: z.number().nullable().default(null),
+  title: z.string(),
+  summary: z.string(),
+});
+export type EntityPhase = z.infer<typeof EntityPhaseSchema>;
+
 /**
  * GET /entities/{id} — EntityResource. Kept permissive: the resource carries
  * many optional/conditional fields, and the free-form JSON ones
@@ -95,6 +105,9 @@ export const EntityDetailSchema = z.object({
   significance: z.string().nullable().default(null),
   /** Long-form text: plain paragraphs separated by blank lines. */
   description: z.string().nullable().catch(null).default(null),
+  /** Dated chapters of its life, in order; the sidebar shows the one covering
+   *  the timeline year. */
+  phases: z.array(EntityPhaseSchema).catch([]).default([]),
   tags: StringList,
   impact_score: z.number().nullable().default(null),
   // Backend sends `[]` (a JSON array) when an entity has no attributes, which a
@@ -145,6 +158,16 @@ export const RelationshipsSchema = z.object({
   data: z.array(RelationshipSchema),
 });
 export type Relationships = z.infer<typeof RelationshipsSchema>;
+
+/** GET /entities/{id}/relationships?start=&end=&limit= — the ranked slice for
+ *  a year window, with how many there are in all and in the window. */
+export const RankedRelationshipsSchema = RelationshipsSchema.extend({
+  meta: z.object({
+    total: z.number(),
+    in_window: z.number().nullable().default(null),
+  }),
+});
+export type RankedRelationships = z.infer<typeof RankedRelationshipsSchema>;
 
 /** One derived timeline row (EntityTimelineEntrySummaryResource). */
 export const EntityTimelineEntrySchema = z.object({

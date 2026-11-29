@@ -352,6 +352,30 @@ class ChronicleApiTest extends TestCase
             ->assertJsonPath('data.*.slug', ['kept']);
     }
 
+    public function test_an_entitys_chronicles_carry_the_years_of_the_steps_that_involve_it(): void
+    {
+        $entity = Entity::factory()->create();
+        $other = Entity::factory()->create();
+        $chronicle = Chronicle::factory()->create(['slug' => 'survey', 'start_year' => 1750, 'end_year' => 2000]);
+
+        // A step naming the entity, one through a relationship of it, one that does not involve it.
+        $named = ChronicleEntry::factory()->create(['chronicle_id' => $chronicle->chronicle_id, 'start_year' => 1867]);
+        DB::table('chronicle_entry_entities')->insert(['entry_id' => $named->entry_id, 'entity_id' => $entity->entity_id]);
+        $relId = (string) Str::uuid();
+        DB::table('relationships')->insert([
+            'relationship_id' => $relId, 'source_entity_id' => $entity->entity_id, 'target_entity_id' => $other->entity_id,
+            'relationship_type' => 'participated_in', 'temporal_start' => '1770', 'start_year' => 1770, 'created_by' => 'test',
+        ]);
+        ChronicleEntry::factory()->create(['chronicle_id' => $chronicle->chronicle_id, 'start_year' => 1770, 'primary_relationship_id' => $relId]);
+        ChronicleEntry::factory()->create(['chronicle_id' => $chronicle->chronicle_id, 'start_year' => 1950]);
+
+        $this->getJson("/api/v1/entities/{$entity->entity_id}/chronicles")
+            ->assertOk()
+            ->assertJsonPath('data.0.start_year', 1750)
+            ->assertJsonPath('data.0.end_year', 2000)
+            ->assertJsonPath('data.0.entity_years', [1770, 1867]);
+    }
+
     public function test_the_admin_index_still_lists_archived_chronicles(): void
     {
         Chronicle::factory()->create(['slug' => 'a-draft']);

@@ -24,7 +24,7 @@ export { useNavTrail, useNavTrailSync } from './useNavTrail';
 export { useEntitiesInView } from './useEntitiesInView';
 export { useEntityList } from './useEntityList';
 export { useFocusSet, useFocusTarget } from './useFocusSet';
-export { useEntity, useEntityConnections } from './useEntity';
+export { useEntity, useEntityConnections, useRankedConnections } from './useEntity';
 export { useEntityGeometries } from './useEntityGeometries';
 export { useEntitySearch } from './useEntitySearch';
 export { STORY_SEARCH_MIN, useStorySearch } from './useStorySearch';
