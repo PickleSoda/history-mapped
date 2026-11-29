@@ -106,6 +106,49 @@ def test_anachronism_and_side_type(monkeypatch) -> None:  # noqa: ANN001
     assert not any("K (Q3)" in o for o in out)  # people are not checked
 
 
+def test_link_anachronism_for_steps_and_features(monkeypatch) -> None:  # noqa: ANN001
+    monkeypatch.setattr(hints, "_db_rows", lambda qids: {"Q1041": ("political_entity", 1960, None),
+                                                         "Q9": ("political_entity", 1940, None)})
+    doc = _doc(["x"], [{"year": 1937}])
+    doc["steps"][0]["entities"] = [{"name": "Senegal", "wikidata": "Q1041"}, {"name": "Near", "wikidata": "Q9"}]
+    doc["features"] = [{"id": "dakar", "kind": "port", "entity": {"name": "Senegal", "wikidata": "Q1041"}}]
+    out = hints.structural(doc)
+    assert "anachronism-link  step 's0': links Senegal (Q1041, from 1960) in 1937–1937" in out
+    assert "anachronism-link  feature 'dakar': links Senegal (Q1041, from 1960); the story ends 1937" in out
+    assert not any("Near" in o for o in out)  # within the 10-year margin
+
+
+def test_meta_finds_talk_of_sources_and_tools() -> None:
+    doc = _doc(["Hundreds were killed, the article says.", "The sources give no route.", "Its Wikipedia page disagrees."])
+    doc["uncertainty"] = "The route crosses the date line."
+    out = hints.meta(doc, "---\nwikidata: Q1\n---\nAccording to the article, it ended.")
+    assert [o.split(":")[0] for o in out] == ["meta  step 's0'", "meta  step 's2'", "meta  uncertainty", "meta  description"]
+
+
+def test_placement_flags_a_town_far_from_its_entity(monkeypatch) -> None:  # noqa: ANN001
+    monkeypatch.setattr(hints, "_db_points", lambda qids: {"Q1": ("city", 100.0, 10.0), "Q2": ("event_battle", 100.0, 10.0)})
+    doc = {"features": [
+        {"id": "town", "kind": "city", "at": [100.2, 10.0], "entity": {"name": "T", "wikidata": "Q1"}},   # ~22 km: over 15
+        {"id": "field", "kind": "site", "at": [100.2, 10.0], "entity": {"name": "F", "wikidata": "Q2"}},  # under 25
+    ]}
+    out = hints.placement(doc)
+    assert len(out) == 1 and out[0].startswith("placement  feature 'town' (city): 22 km from T (Q1)")
+
+
+def test_land_runs_need_sea_on_both_sides(monkeypatch) -> None:  # noqa: ANN001
+    import shapely
+
+    island = shapely.box(10.0, -1.0, 11.0, 1.0)  # about 111 km wide
+    shapely.prepare(island)
+    monkeypatch.setattr(hints, "_land", lambda: island)
+    across = [[9.0, 0.0], [12.0, 0.0]]
+    assert [round(r[0], -1) for r in hints.land_runs(across, 25)] == [110.0]
+    assert hints.land_runs([[10.5, 0.0], [12.0, 0.0]], 25) == []  # starts on land: an inland start or a port
+    assert hints.land_runs(across, 25, calls=[[10.5, 0.05]]) == []  # a port call on the coast
+    # across the date line the short way: no land between 179° and -179°
+    assert hints.land_runs([[179.0, 0.0], [-179.0, 0.0]], 25) == []
+
+
 # ── catalogue ────────────────────────────────────────────────────────────────
 
 

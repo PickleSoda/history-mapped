@@ -111,7 +111,7 @@ The 204 stories of waves 1–3 outside the sample had only the reviewer.
 | `cheatsheet --wide` | Commands, vocabulary, kind notes and a worked skeleton that imports the `wide` helpers |
 | `brief "<title>"\|Qid --links "A;B"` | Overview, lead, and one checked line per linked subject: class, dates, P625 point, DB type, existing story |
 | `check --strict <json>` | Exit 1 on any warning: the same gate as `MapStoryWarningsTest` |
-| `hints <json>` / `hints --all` | Reviewer leads: anachronism, side-type, order, unsourced numbers, dates and clock times |
+| `hints <json>` / `hints --all` | Reviewer and checker leads: anachronism, side-type, order, unsourced numbers, dates and clock times; modern states linked for old polities (`anachronism-link`), talk of the article or the tools in reader text (`meta`), a town or site placed far from its entity's point (`placement`), a sea route or fleet crossing land (`land`, with Natural Earth's land polygons in `output/map-stories/geo/`) |
 | `layer <json> --chronicle <slug>` / `layer --all` | Aligns steps with entries by shared Q-ids and wording, gated by year; prints `CHRONICLE_ENTRIES` and the coverage |
 | `catalogue enumerate` | Candidates from the DB's entity types, the battle queue and Wikidata occupations |
 | `catalogue resolve <tsv>` | A scout's titles → Q-ids through Wikipedia's own item link (never from memory) |
@@ -120,6 +120,7 @@ The 204 stories of waves 1–3 outside the sample had only the reviewer.
 | `catalogue summary` / `emit` | Counts and cost by theme; JSON items for a workflow's `args` |
 | `catalogue import-slice --kind K` | A bulk slice that imports the missing subjects of one kind by explicit Q-id |
 | `scripts/story-wave-stats.py <dir>` | Per agent type: turns, billed tokens, dollars and the verdict tally |
+| `scripts/factcheck-ledger.py add/coverage/unchecked/slugs --checked/delta` | The fact-check ledger `pipeline/map_stories/factcheck.tsv`: which run checked which story; flags stories whose reader text shrank |
 
 ## The catalogue
 
