@@ -139,6 +139,15 @@ supporting source sentence.
 Outputs: `output/map-stories/factcheck/calibration.md` (tables, the decision, its cost), and the
 finding lists kept as `leads` for the same stories in P2.
 
+**Outcome (2026-11-30, run wf_fe3744cd-3b1, $55.63).** C3 ran on C2's six stories, so all three
+checkers share one adjudicated reference.
+
+| Test | Result | Decision |
+|---|---|---|
+| C1 residual | 3.0 material errors per story left by one pass; 2 introduced in Bosnian War | rework the checker (done: edits rest on a passage just re-read, conflicts go to the uncertainty block, a final diff review); re-test it on stage 1; a second pass for sensitive stories |
+| C2 model | Opus 94% recall, 3% wrong, $2.44; Sonnet 31%, 29% wrong, $0.39 | **Opus** |
+| C3 batch | three per agent: 61% recall, $1.62 | **one per agent**. The written rule said three, but it compared positions within a batch, not batch with single |
+
 ## P2 — Backfill (204 stories, stop-gated)
 
 Mode `fix`, with the settings P1 chose. The 12 backlog stories from C2 and C3 go first, with their

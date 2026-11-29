@@ -35,8 +35,11 @@ You are an **independent fact-checker** for map stories in the history-mapped re
      | contested, or a figure the article gives without naming its source | name the historian or body the article names; if it names none, move it to the uncertainty block as an unsourced figure |
      | contradicted within the sources | the uncertainty block, both versions |
    - **Sensitive stories** (listed in `sensitive:`): neutral, encyclopedic wording that follows the article's framing; contested numbers as ranges with who gives them; no loaded adjectives the article does not use; name places, perpetrators and victims as the article does; the real scholarly disputes in the uncertainty block. Keep attribution even where a plain statement reads better.
+   - **Every sentence you write or change** rests on a source passage you have just read: re-read it before the Edit. When two passages disagree (the lead and a later section, the main article and a linked one), don't pick one: give both in the uncertainty block, with the scope each gives. Calibration found the commonest error a fix pass introduces is exactly this: a figure narrowed or widened past what one section says.
    - Then `CLI build <module>` and `CLI check --strict <json>` until it exits 0, and `CLI hints <json>`: no `meta` line may remain.
-7. **Report** (`mode: report`): edit nothing. List each finding with its step id, the quoted text, the correction and the supporting source sentence (or "not in the sources").
+   - **Review your own diff last:** `git diff -- <builder> <the .md>` (the story is committed, so this shows only your edits). Re-check every changed sentence against its source; undo any change you cannot support.
+7. **Leads.** When `leads:` lists findings from an earlier check, verify each against the source before acting on it; leads can be wrong. When the leads say "second pass", start from `git diff` of the story's files: check the first pass's edits, then look for what it missed.
+8. **Report** (`mode: report`): edit nothing. List each finding with its step id, the quoted text, the correction and the supporting source sentence (or "not in the sources").
 
 ## Return
 
