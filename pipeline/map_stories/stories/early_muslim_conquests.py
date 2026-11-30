@@ -52,7 +52,7 @@ TARSUS = (34.89515, 36.91648)          # OSM
 CILICIAN_GATES = (34.77, 37.28)        # conjectural pass vertex
 KAYSERI = (35.48732, 38.7219)          # Caesarea Mazaca, OSM
 KARAMAN_MARASH = (36.93, 37.58)        # Kahramanmaras, vertex for the Taurus frontier
-QADISIYYA = (44.5, 31.58333)           # Battle of al-Qadisiyyah P625 (conjectural: "near Najaf")
+QADISIYYA = (44.40, 31.86)             # likely site per the battle article: a field ~19 km south of Kufa (2024)
 CTESIPHON = (44.58083, 33.09361)       # Ctesiphon P625
 JALULA = (45.1667, 34.2833)            # Battle of Jalula P625
 QASR_SHIRIN = (45.57, 34.51)           # vertex on the Zagros road
@@ -65,6 +65,11 @@ ISFAHAN = (51.665, 32.67079)           # OSM
 SHIRAZ = (52.5378, 29.60602)           # OSM
 DAMGHAN = (54.0, 36.4)                 # conjectural vertex on the Khurasan road
 NISHAPUR = (58.79223, 36.21056)        # OSM
+ISTAKHR = (52.9094, 29.9817)           # DB point
+KERMAN = (57.0678, 30.2911)            # Kirman, DB point
+ZARANJ = (61.86, 30.96)                # Sakastan, DB point
+HERAT_V = (62.2162, 34.3491)           # Herat, DB point: conjectural vertex on the road to Merv
+JABIYA = (35.9967, 32.9189)            # DB point
 MERV = (61.83985, 37.59401)            # Mary, OSM
 EL_ARISH = (33.79835, 31.12364)        # OSM
 PELUSIUM = (32.54029, 31.0428)         # OSM
@@ -98,7 +103,7 @@ L_DESERT = [FIRAZ, (39.6, 34.3), PALMYRA, (37.0, 34.0), (36.4, 33.5), BOSRA]
 L_SYRIA = [BOSRA, AJNADAYN, DAMASCUS, FAHL, (36.3, 33.5), (36.55, 34.2), HOMS]
 L_YARMUK = [HOMS, (36.3, 33.6), (36.0, 33.0), YARMUK]
 L_JERUSALEM = [YARMUK, (35.8, 32.2), JERUSALEM]
-L_UMAR = [MEDINA, (37.8, 26.6), TABUK, (36.3, 29.5), (35.9, 30.8), (35.6, 31.4), JERUSALEM]
+L_UMAR = [MEDINA, (37.8, 26.6), TABUK, (36.3, 29.5), (35.9, 30.8), (36.0, 31.9), JABIYA, JERUSALEM]
 L_NORTH = [HOMS, (36.9, 35.5), QINNASRIN, ALEPPO, (36.5, 36.2), ANTIOCH]
 L_SAD = [MEDINA, (42.2, 26.2), (43.4, 28.5), (44.0, 30.5), QADISIYYA]
 L_CTES = [QADISIYYA, (44.3, 32.4), (44.5, 32.8), CTESIPHON, (45.0, 33.7), JALULA]
@@ -106,13 +111,13 @@ L_EGYPT = [GAZA, (34.1, 31.3), EL_ARISH, PELUSIUM, BILBEIS, HELIOPOLIS, BABYLON,
 L_NUMAN = [KUFA, (44.4, 32.6), CTESIPHON, JALULA, QASR_SHIRIN, KERMANSHAH, NAHAVAND]
 L_EAST = [NAHAVAND, HAMADAN, REY, DAMGHAN, NISHAPUR, MERV]
 L_YAZD = [CTESIPHON, QASR_SHIRIN, KERMANSHAH, HAMADAN]
-L_YAZD2 = [HAMADAN, REY, DAMGHAN, NISHAPUR, MERV]
+L_YAZD2 = [NAHAVAND, ISFAHAN, ISTAKHR, KERMAN, ZARANJ, HERAT_V, MERV]
 L_CYR = [ALEXANDRIA, MARSA_MATRUH, TOBRUK, DERNA, BARQA]
 L_TRIP = [BARQA, AJDABIYA, SIRTE, (15.1, 32.4), TRIPOLI]
 L_SUF = [TRIPOLI, GABES, (9.2, 34.5), SUFETULA]
 L_FLEET1 = [LATAKIA, (34.9, 35.5), SALAMIS]
-L_FLEET2 = [SALAMIS, CAPE_GRECO, (31.0, 34.5), (27.5, 34.8), (26.2, 35.2), (26.5, 35.8), (27.6, 36.1), RHODES]
-L_ANATOLIA = [DAMASCUS, HOMS, (36.5, 35.5), ANTIOCH, TARSUS, CILICIAN_GATES, KAYSERI]
+L_FLEET2 = [SALAMIS, CAPE_GRECO, (33.7, 34.72), (33.0, 34.45), (31.0, 34.5), (27.5, 34.8), (26.2, 35.2), (26.5, 35.8), (27.6, 36.1), RHODES]
+L_ANATOLIA = [DAMASCUS, HOMS, (36.5, 35.5), ANTIOCH, (36.25, 36.6), (36.15, 36.95), (35.4, 37.0), TARSUS, CILICIAN_GATES, KAYSERI]
 L_ALI = [MEDINA, (42.0, 26.5), (44.5, 28.3), (46.5, 29.6), BASRA, (46.0, 31.2), KUFA, ANBAR, (42.3, 34.5), (40.6, 35.4), SIFFIN]
 L_MUAWIYA = [DAMASCUS, HOMS, (36.9, 35.5), ALEPPO, (38.0, 36.1), SIFFIN]
 
@@ -138,7 +143,7 @@ def _hull(*pts, km: float = 35) -> list:
 
 # ── the caliphate's land at each stage (schematic hulls around named places) ─
 ARABIA = _hull(MEDINA, MECCA, TAIF, YAMAMA, SANAA, (47.0, 27.0), km=50)
-IRAQ_633 = _hull(KUFA, ANBAR, (46.0, 31.3), km=40)
+IRAQ_633 = _hull(KUFA, ANBAR, (46.0, 31.3), km=25)
 SYRIA_634 = _hull(BOSRA, DAMASCUS, AJNADAYN, FAHL, km=30)
 SYRIA_635 = _hull(BOSRA, DAMASCUS, AJNADAYN, FAHL, HOMS, km=30)
 SYRIA_636 = _hull(BOSRA, YARMUK, km=30)
@@ -181,10 +186,10 @@ def build() -> dict:
     # 1 ── Jun 632 – Mar 633
     st.step("ridda", "The Ridda wars in Arabia", "June 632 – March 633", """
         When Muhammad died in June 632 the new community in Medina faced revolt. Tribes across the peninsula
-        refused obedience or the alms tax, and several leaders claimed prophethood; only Mecca, Medina, Taif and
-        part of Oman stayed firm. Abu Bakr, the first caliph, split his forces into corps, sent the strongest under
+        refused obedience or the alms tax, and several leaders claimed prophethood; only Mecca, Medina, the Banu
+        Thaqif of Taif and the Banu Abd al-Qays of Oman stayed firm. Abu Bakr, the first caliph, split his forces into corps, sent the strongest under
         Khalid ibn al-Walid, and chose his order: first the tribes near Medina, then those between Najd and
-        al-Bahrayn, last the strongest enemy, the prophet Musaylima in al-Yamama. Khalid beat Musaylima at the
+        al-Bahrayn, last the strongest enemy, Musaylima, who claimed to be a prophet, in al-Yamama. Khalid beat Musaylima at the
         battle of al-Yamama in December 632. By the Muslim year 12, which began on 18 March 633, the peninsula was
         united under the caliph.""",
         date=when(632, 6, end=(633, 3)), camera={"center": [43.0, 24.0], "zoom": 5.2},
@@ -204,16 +209,17 @@ def build() -> dict:
 
     # 2 ── Apr – Dec 633
     st.step("iraq", "Khalid in Iraq", "April – December 633", """
-        Within weeks Abu Bakr turned the same army on the Sasanian frontier. Khalid entered southern Iraq with
+        After the Ridda wars Abu Bakr sent Khalid against the Sasanian frontier. Khalid entered southern Iraq with
         about 18,000 men and won four battles in a row: Chains and the River in April 633, Walaja and Ullais in
         May. Hira fell in the last week of May, Anbar after a siege in July, and Ayn al-Tamr soon after. A call
         for help took him to Dumat al-Jandal in northern Arabia in August, where he defeated the rebels. In
-        November he broke the Persian and Arab auxiliaries assembling against him one by one, and in December
-        beat their combined force at Firaz, the last battle of the conquest.""",
+        November he broke the Persian and Christian Arab auxiliaries assembling against him one by one, and in
+        December, at the border city of Firaz, beat the combined Sasanian, Byzantine and Christian Arab forces,
+        the last battle of his conquest of Iraq.""",
         date=when(633, 4, end=(633, 12)), camera={"center": [44.0, 31.5], "zoom": 6.0},
         entities=polities("takes southern Iraq", sas="loses the Euphrates lowlands")
         + [ent("Battle of Chains", "Q2026625", role="April 633"), ent("Battle of Walaja", "Q2542830", role="May 633, a pincer"),
-           ent("Muslim conquest of Persia", "Q887684", role="633-654")])
+           ent("Muslim conquest of Persia", "Q887684", role="633-651")])
     grow(merge_rings(ARABIA, IRAQ_633))
     st.state("yamama", state=None)
     st.state("hira", active=True, state="captured", held_by="caliphate")
@@ -226,17 +232,20 @@ def build() -> dict:
     st.note(offset(KUFA, east=-35_000, north=-30_000), "Hira falls, May 633", "capture")
 
     # 3 ── Jun – Sep 634
-    st.step("syria-634", "Across the desert to Syria", "June – September 634", """
+    st.step("syria-634", "Across the desert to Syria", "April – September 634", """
         Abu Bakr sent four armies into Byzantine Syria and ordered Khalid to bring half his troops from Iraq.
-        Khalid chose the hardest road, a five-day march across the Syrian desert, and appeared in the north of the
-        province, taking the border forts. At Bosra he took over the combined command and the town surrendered
-        after a short siege in July, ending the Ghassanid dynasty. On 30 July the Muslims beat a Byzantine
-        army at Ajnadayn, the first great pitched battle between the two sides, and on 19 September they took
-        Damascus. A last attack on the retreating garrison at Marj al-Dibaj followed.""",
-        date=when(634, 6, end=(634, 9)), camera={"center": [37.0, 33.0], "zoom": 6.2},
+        Khalid took an unconventional route, a perilous march across the Syrian Desert (five days in one account; another
+        counts six days through a waterless trek), and appeared in the north of the
+        province, taking the border forts. At Bosra he took over the combined command, and the town, the Ghassanid
+        capital, surrendered after a short siege, in May or July 634. At Ajnadayn, in July or August 634 or, by another
+        dating, January 635, the Muslims beat a Byzantine army, the first great
+        pitched battle between the two sides. Damascus fell after a siege, on 19 September 634 in some accounts; in
+        another it capitulated in August or September 635, after Fahl. A last attack on the retreating
+        garrison at Marj al-Dibaj followed.""",
+        date=when(634, 4, end=(634, 9)), camera={"center": [37.0, 33.0], "zoom": 6.2},
         entities=polities("invades Syria", byz="loses central Syria")
-        + [ent("Battle of Bosra", "Q2756897", role="surrendered, July 634"), ent("Battle of Ajnadayn", "Q888904", role="30 July 634"),
-           ent("Siege of Damascus", "Q639827", role="taken 19 September 634"), ent("Muslim conquest of Syria", "Q248984", role="633-640"),
+        + [ent("Battle of Bosra", "Q2756897", role="Ghassanid capital, surrendered 634"), ent("Battle of Ajnadayn", "Q888904", role="first great pitched battle"),
+           ent("Siege of Damascus", "Q639827", role="taken 634 or 635"), ent("Muslim conquest of Syria", "Q248984", role="634-638"),
            ent("Damascus", "Q3766", role="Byzantine stronghold")])
     grow(merge_rings(ARABIA, IRAQ_633, SYRIA_634))
     st.state("route-iraq", active=False)
@@ -249,25 +258,28 @@ def build() -> dict:
     st.state("route-desert", active=True, line=_line(L_DESERT))
     st.state("route-syria", active=True, line=_line(L_DESERT, L_SYRIA[:3]))
     st.put("khalid", start=offset(FIRAZ, east=-6_000, north=-8_000), move="march", via=L_DESERT[1:-1], at=offset(BOSRA, east=-4_000, north=6_000),
-           mlabel="five days through the desert")
+           mlabel="across the Syrian Desert")
     conj()
     st.put("syria-army", at=offset(BOSRA, east=8_000, north=-4_000), mlabel="the four Syrian corps")
     st.put("syria-army", move="march", via=[AJNADAYN, (35.5, 32.8)], at=offset(DAMASCUS, east=8_000, north=-6_000))
     conj()
-    st.note(offset(AJNADAYN, east=-40_000, north=-20_000), "Ajnadayn, 30 July: Byzantine army beaten", "clash")
+    st.note(offset(AJNADAYN, east=-40_000, north=-20_000), "Ajnadayn: Byzantine army beaten", "clash")
 
     # 4 ── Aug 634 – Mar 636
     st.step("umar-syria", "Umar succeeds; Fahl and Emesa", "August 634 – March 636", """
-        Abu Bakr died on 22 August 634 and Umar took his place. He replaced Khalid with Abu Ubayda ibn al-Jarrah,
-        though the new commander kept Khalid at his side. In Iraq the reinforcement under Abu Ubayd was beaten at
-        the Battle of the Bridge in October, and al-Muthanna held the Euphrates edge. In Syria the last large
+        Abu Bakr died on 22 August 634 and Umar took his place. Abu Ubayda ibn al-Jarrah replaced Khalid as
+        overall commander, at once on Umar's order in one account, probably after the Yarmuk in another, and he
+        kept Khalid at his side. In Iraq the reinforcement under Abu Ubayd was beaten at
+        the Battle of the Bridge in October, and al-Muthanna saved the army from complete disaster by defending a
+        bridge over the Euphrates. In Syria the last large
         Byzantine garrison fell at Fahl on 23 January 635, the key to Palestine, and an army sent by Heraclius
-        was destroyed at Marj al-Rum. Emesa, which had bought a year's truce, was taken in March 636.""",
+        was destroyed at Marj al-Rum. Emesa, which had bought a year's truce, was taken after a siege, in
+        March 636 in one account, in December 635 or January 636 in another.""",
         date=when(634, 8, end=(636, 3)), camera={"center": [37.0, 33.8], "zoom": 6.0},
         entities=polities("Umar succeeds Abu Bakr", byz="loses Palestine's gate and Emesa")
         + [ent("Umar", "Q8467", role="second caliph, 634-644"), ent("Abu Ubayda ibn al-Jarrah", "Q747731", role="supreme commander in Syria"),
            ent("Battle of Fahl", "Q1030249", role="23 January 635"), ent("Battle of the Bridge", "Q2067496", role="Muslim defeat, October 634")])
-    grow(merge_rings(ARABIA, IRAQ_633, SYRIA_635))
+    grow(merge_rings(ARABIA, SYRIA_635))
     st.state("ajnadayn", state=None)
     st.state("fahl", active=True, state="contested")
     st.state("homs", active=True, state="captured", held_by="caliphate")
@@ -283,12 +295,12 @@ def build() -> dict:
         Heraclius sent a great army to retake Syria. Abu Ubayda gave up the conquered towns, returned the tribute
         he had gathered and withdrew to the plain of the Yarmuk, where Khalid urged the whole army to gather. The
         Muslims arrived in early July, a week or two before the Byzantines. In the six days of fighting from 15
-        August Abu Ubayda handed command to Khalid, and the Muslims, outnumbered by a large margin, routed the
-        imperial army. Syria lay open. The Byzantine hold on the Levant was broken for good.""",
+        August Abu Ubayda handed command to Khalid, and the Muslims defeated the numerically superior imperial
+        army. Syria lay open: the victory effectively ended Byzantine rule there.""",
         date=when(636, 8, end=(636, 8, 20)), camera={"center": [36.2, 33.0], "zoom": 7.0},
         entities=polities("Syria opens", byz="field army destroyed")
         + [ent("Battle of the Yarmuk", "Q194226", role="Rashidun victory, 15-20 August 636"), ent("Khalid ibn al-Walid", "Q26918", role="given command in the battle")])
-    grow(merge_rings(ARABIA, IRAQ_633, SYRIA_636))
+    grow(merge_rings(ARABIA, SYRIA_636))
     st.state("fahl", state=None)
     st.state("damascus", active=False)
     st.state("yarmuk", active=True, state="contested")
@@ -302,17 +314,21 @@ def build() -> dict:
 
     # 6 ── Nov 636 – Oct 637
     st.step("jerusalem", "Jerusalem and northern Syria", "November 636 – October 637", """
-        After Yarmuk the commanders chose Jerusalem. The siege brought great hunger, and the city agreed to
+        After Yarmuk Abu Ubayda held a council of war on the next target. In one account the commanders settled
+        on Jerusalem; in another, unable to choose between Jerusalem and Caesarea, Abu Ubayda wrote to Umar, who
+        ordered them to take Jerusalem. The siege brought great hunger, and the city agreed to
         surrender to Caliph Umar in person on generous terms: protection, freedom of worship, no churches turned
-        into mosques and a lighter tax than Byzantium's. Umar came, dressed plainly, in April 637 (some count
-        the fall as 638), and prayed outside the Church of the Holy Sepulchre. Abu Ubayda and Khalid went north:
-        Qinnasrin fell in June 637, Aleppo in October, and Antioch on 30 October after the Iron Bridge. The line
-        between Christian and Muslim lands then settled along the Taurus.""",
+        into mosques and a lighter tax than Byzantium's. Umar came in person, by way of Jabiya,
+        dressed plainly, and prayed outside the Church of the Holy Sepulchre. One account has him arrive in early
+        April 637; the surrender is dated to 637 or 638, and academic historians tend to prefer 638. Abu Ubayda and Khalid went north:
+        Qinnasrin fell in June 637, Aleppo in October, and Antioch on 30 October after the Iron Bridge. For
+        centuries afterwards the line between Christian and Muslim lands ran along the border between Anatolia
+        and Syria.""",
         date=when(636, 11, end=(637, 10)), camera={"center": [36.5, 33.6], "zoom": 5.8},
         entities=polities("Jerusalem and the north", byz="loses Syria and Palestine")
-        + [ent("First Muslim conquest of Jerusalem", "Q815154", role="surrendered to Umar, April 637"), ent("Jerusalem", "Q1218", role="surrendered on terms"),
+        + [ent("First Muslim conquest of Jerusalem", "Q815154", role="surrendered to Umar, 637 or 638"), ent("Jerusalem", "Q1218", role="surrendered on terms"),
            ent("Umar", "Q8467", role="came to Jerusalem")])
-    grow(merge_rings(ARABIA, IRAQ_633, SYRIA_637))
+    grow(merge_rings(ARABIA, SYRIA_637))
     st.state("yarmuk", state=None)
     st.state("damascus", active=True)
     st.state("jerusalem", active=True, state="captured", held_by="caliphate")
@@ -332,16 +348,17 @@ def build() -> dict:
 
     # 7 ── Nov 636
     st.step("qadisiyya", "Al-Qadisiyya", "16-19 November 636", """
-        With the Byzantines beaten in the west, Umar was free to answer the Sasanians, who had been trying to
-        win back Iraq since the Bridge. He sent 36,000 men under Sa'd ibn Abi Waqqas, with 7,500 more from the
-        Syrian front. At al-Qadisiyya, near modern Najaf, the Persians prevailed at first, but on the third day
-        the Muslims gained the upper hand and the Persian commander Rostam Farrokhzad was killed. Some sources
-        give Persian losses as 20,000 and Arab losses as 10,500. The road to the Sasanian capital was open.""",
+        After Khalid left for Syria the Sasanians set out to win back Iraq, and the Muslims fell back to the edge
+        of the Arabian desert. Umar raised a new army under Sa'd ibn Abi Waqqas and sent it into Iraq, in May 636,
+        before the Yarmuk, or only after it by one account; after the Yarmuk he reinforced it with veterans from
+        the Syrian front. At al-Qadisiyya, near modern Najaf, the Persians prevailed at first, but on the fourth and
+        last day the Persian commander Rostam Farrokhzad was killed, in circumstances the accounts tell
+        differently, and the Sasanian front collapsed. The road to the Sasanian capital was open.""",
         date=when(636, 11, 16, end=(636, 11, 19)), camera={"center": [44.5, 32.0], "zoom": 6.9},
         entities=polities("wins Iraq's gate", sas="army broken, Rostam killed")
         + [ent("Battle of al-Qadisiyyah", "Q836844", role="16-19 November 636"), ent("Sa'd ibn Abi Waqqas", "Q380184", role="commander"),
            ent("Yazdegerd III", "Q208463", role="last Sasanian king")])
-    grow(merge_rings(ARABIA, IRAQ_633, SYRIA_637))
+    grow(merge_rings(ARABIA, SYRIA_637))
     st.state("route-umar", active=False)
     st.state("qadisiyya", active=True, state="contested")
     st.state("ctesiphon", active=True)
@@ -350,11 +367,11 @@ def build() -> dict:
     st.hide("khalid")
     st.hide("syria-army")
     st.put("sad", start=offset(MEDINA, east=0, north=6_000), move="march", via=L_SAD[1:-1], at=offset(QADISIYYA, east=-6_000, north=-8_000), state="engaged",
-           mlabel="36,000 and 7,500 from Syria")
+           mlabel="reinforced from Syria")
     conj()
-    st.put("persian-army", at=offset(QADISIYYA, east=10_000, north=8_000), state="destroyed", mlabel="Rostam's army")
+    st.put("persian-army", at=offset(QADISIYYA, east=10_000, north=8_000), state="routed", mlabel="Rostam's army")
     st.put("yazdegerd", at=offset(CTESIPHON, east=0, north=6_000))
-    st.note(offset(QADISIYYA, east=30_000, north=-35_000), "Rostam killed on the third day", "death")
+    st.note(offset(QADISIYYA, east=30_000, north=-35_000), "Rostam killed on the last day", "death")
 
     # 8 ── Jan – Apr 637
     st.step("ctesiphon", "Ctesiphon falls", "January – April 637", """
@@ -362,8 +379,8 @@ def build() -> dict:
         after a short siege and withdrew into the foothills of the Zagros to regroup; the Arabs took the city in
         March and followed him east. They defeated a large Sasanian counterattack at Jalula, and fought
         other engagements at Qasr-e Shirin and Masabadhan. By the middle of the seventh century the Arabs held
-        all of Mesopotamia, including the province of Khuzestan. Umar still hesitated to push over the
-        mountains onto the plateau.""",
+        all of Mesopotamia, including the province of Khuzestan. Umar is said to have been unwilling to send
+        his troops through the Zagros onto the plateau.""",
         date=when(637, 1, end=(637, 4)), camera={"center": [45.2, 33.4], "zoom": 6.6},
         entities=polities("takes the Sasanian capital", sas="loses Mesopotamia")
         + [ent("Siege of Ctesiphon", "Q4118093", role="January-March 637"), ent("Ctesiphon", "Q192541", role="capital taken, March 637"),
@@ -373,7 +390,8 @@ def build() -> dict:
     st.state("ctesiphon", state="captured", held_by="caliphate")
     st.state("jalula", active=True, state="contested")
     st.state("route-sad", line=_line(L_SAD, L_CTES))
-    st.put("sad", move="march", via=L_CTES[1:-1], at=offset(JALULA, east=-6_000, north=-8_000), state="ready")
+    st.put("sad", move="march", via=L_CTES[1:-1], at=offset(JALULA, east=-6_000, north=-8_000), state="ready",
+           mlabel="Hashim ibn Utba to Jalula")
     conj()
     st.put("yazdegerd", move="retreat", via=L_YAZD[1:-1], at=offset(HAMADAN, east=-8_000, north=-6_000), mlabel="into the Zagros")
     conj()
@@ -381,11 +399,12 @@ def build() -> dict:
 
     # 9 ── Dec 639 – Nov 641
     st.step("egypt", "Amr ibn al-As takes Egypt", "December 639 – November 641", """
-        Egypt, the Byzantine granary, had been held by the Sasanians for a decade until 629. Amr ibn al-As began the
-        conquest on his own initiative in December 639, entering Sinai and taking Pelusium and beating a counterattack at Bilbeis.
-        He then turned not on Alexandria but on the fortress of Babylon, near modern Cairo, and in 640 won at
-        Heliopolis by luring the garrison out. The Delta towns held for a year because he had no siege machines,
-        but Alexandria surrendered by a treaty of 8 November 641, and Upper Egypt (the Thebaid) yielded almost
+        Egypt, the Byzantine granary, had been held by the Sasanians for a decade until 629. In one account Amr ibn al-As began
+        the conquest on his own initiative; in another he persuaded Umar to approve it, and the caliph is said to
+        have had a change of heart too late to stop it. In December 639 Amr entered Sinai, took Pelusium and beat a counterattack at Bilbeis.
+        He then turned not on Alexandria but on the fortress of Babylon, near modern Cairo, and in July 640 took
+        Heliopolis. The walled towns of the Delta, protected by water, held out for a year
+        or more, as Amr lacked siege machinery, but Alexandria surrendered by a treaty of 8 November 641, and Upper Egypt (the Thebaid) yielded almost
         without a fight.""",
         date=when(639, 12, end=(641, 11)), camera={"center": [31.5, 30.2], "zoom": 6.4},
         entities=polities("takes the Nile valley", byz="loses Egypt")
@@ -404,18 +423,18 @@ def build() -> dict:
     st.put("amr", start=offset(GAZA, east=-6_000, north=8_000), move="march", via=L_EGYPT[1:-1], at=offset(ALEXANDRIA, east=14_000, north=-10_000),
            mlabel="Pelusium, Babylon, Alexandria")
     conj()
-    st.note(offset(HELIOPOLIS, east=40_000, north=40_000), "Heliopolis 640: garrison lured away", "clash")
+    st.note(offset(HELIOPOLIS, east=40_000, north=40_000), "Heliopolis taken, July 640", "clash")
 
     # 10 ── 641/642
-    st.step("nahavand", "Nahavand, the victory of victories", "641-642", """
-        Yazdegerd had raised a new army and made a stand at Nahavand, in the hills south of Hamadan. Umar's
-        general al-Nu'man ibn Muqrin attacked and defeated it. The Muslims called it the victory of victories,
-        and the Persians were never again able to offer effective resistance as one army. Sources date the battle
-        to 641 or 642; Wikidata's own coordinates for it are those of al-Qadisiyya, so the site shown here is
-        the town's. The caliphate now held Khuzestan and the western Zagros.""",
+    st.step("nahavand", "Nahavand, the victory of victories", "642", """
+        Yazdegerd raised a new army, which made a stand in 642 at Nahavand, some forty miles south of Hamadan.
+        Umar's general al-Nu'man ibn Muqrin attacked and defeated it; both he and the Persian commander Firuzan
+        died in the battle. The Muslims called it the victory of victories, and the Persians were never again
+        able to offer effective resistance as one army. The Sasanians then lost the surrounding cities,
+        including Isfahan.""",
         date=when(642), camera={"center": [47.0, 33.8], "zoom": 6.4},
         entities=polities("the western plateau", sas="last field army lost")
-        + [ent("Battle of Nahavand", "Q603549", role="641/642"), ent("Yazdegerd III", "Q208463", role="raised his last army")])
+        + [ent("Battle of Nahavand", "Q603549", role="642"), ent("Yazdegerd III", "Q208463", role="raised his last army")])
     grow(merge_rings(ARABIA, MESOPOTAMIA_637, SYRIA_637, EGYPT_641, ZAGROS_642))
     st.state("heliopolis", state=None)
     st.state("nahavand", active=True, state="contested", conjectural=True)
@@ -424,28 +443,31 @@ def build() -> dict:
     st.put("numan", start=offset(KUFA, east=-6_000, north=-4_000), move="march", via=L_NUMAN[1:-1], at=offset(NAHAVAND, east=-10_000, north=-6_000), state="engaged",
            mlabel="al-Nu'man ibn Muqrin")
     conj()
-    st.put("yazdegerd", start=offset(HAMADAN, east=-8_000, north=-6_000), at=offset(NAHAVAND, east=8_000, north=8_000), move="march", via=[(48.5, 34.5)], state="routed")
-    conj()
+    st.put("yazdegerd", at=offset(HAMADAN, east=-8_000, north=-6_000))
 
     # 11 ── 642-651
     st.step("persia-fall", "The fall of the Sasanian Empire", "642-651", """
         The conquest of the plateau was slow, since distances were great and towns and fortresses had to be taken
-        one by one. Yazdegerd retreated east with a dwindling band and was eventually murdered in Khurasan. From
-        642 the armies took Iran, then Khurasan, Transoxania, Makran and the lands of the Caucasus; some of these
-        had to be won again under Uthman, who succeeded Umar in 644. By 651 the Sasanian line was extinct and
-        the caliphate's frontier stood at the Oxus and the lower Indus. The line shown here is a schematic
-        axis of advance.""",
+        one by one. Yazdegerd fled with a dwindling band from Isfahan to Istakhr, Kirman and Sakastan, and at
+        last to Merv in Khurasan; a miller killed him near Merv in 651. From 642 the armies took Iran, then
+        Khurasan, Makran and the lands of the Caucasus, some of which had to be won again under Uthman, who
+        succeeded Umar in 644. One account adds Transoxania to Umar's conquests; another has Umar forbid his
+        general Ahnaf ibn Qays to cross the Oxus. Yazdegerd's death ended the Sasanian Empire, the conquest of Persia
+        was complete by 651, and under Uthman the caliphate's frontier reached the Oxus and the lower Indus.""",
         date=when(642, end=(651,)), camera={"center": [54.0, 34.0], "zoom": 4.6},
         entities=polities("the whole Iranian plateau", sas="ends 651")
         + [ent("Muslim conquest of Persia", "Q887684", role="completed in 651"), ent("Uthman", "Q37731", role="third caliph from 644"),
-           ent("Yazdegerd III", "Q208463", role="murdered 651 or 652")])
-    grow(merge_rings(ARABIA, MESOPOTAMIA_637, SYRIA_637, EGYPT_641, PERSIA_651))
+           ent("Yazdegerd III", "Q208463", role="killed near Merv, 651")])
+    grow(merge_rings(ARABIA, MESOPOTAMIA_637, SYRIA_637, EGYPT_641, ZAGROS_642, PERSIA_651))
     st.state("nahavand", state=None)
     st.state("merv", active=True)
     st.state("route-east", active=True, line=_line(L_EAST))
-    st.put("numan", move="march", via=L_EAST[1:-1], at=offset(MERV, east=-20_000, north=-10_000), state="ready", mlabel="schematic advance")
+    st.hide("numan")
+    st.put("east-army", start=offset(NAHAVAND, east=-10_000, north=-6_000), move="march", via=L_EAST[1:-1],
+           at=offset(MERV, east=-20_000, north=-10_000), state="ready", mlabel="schematic advance")
     conj()
-    st.put("yazdegerd", move="retreat", via=L_YAZD2[1:-1], at=offset(MERV, east=4_000, north=6_000), state="killed", mlabel="flight to Khurasan")
+    st.put("yazdegerd", move="retreat", via=L_YAZD2[1:-1], at=offset(MERV, east=4_000, north=6_000), state="killed",
+           mlabel="Isfahan, Istakhr, Kirman, Sakastan, Merv")
     conj()
     st.note(offset(MERV, east=-80_000, north=-90_000), "Yazdegerd murdered; the last Sasanian king", "death")
 
@@ -454,13 +476,14 @@ def build() -> dict:
         With the Byzantines gone from Egypt, the exarch Gregory declared the African province independent.
         Abd Allah ibn Sa'd, governor of Egypt, sent raiding parties west, and Uthman approved a full campaign with
         10,000 reinforcements. The army assembled in Cyrenaica and went on to take Tripoli and then Sufetula,
-        Gregory's capital, where Gregory was killed in 647 thanks to Abd Allah ibn al-Zubayr's tactics. The Africans
+        Gregory's capital, where Gregory was killed in 647; by Ibn al-Athir's account the winning tactics were
+        Abd Allah ibn al-Zubayr's. The Africans
         paid tribute and the Muslims left, withdrawing to Barqa; no annexation followed. After the First Fitna
         they pulled back to Egypt, and the next invasion came only in 664.""",
         date=when(647), camera={"center": [16.0, 32.8], "zoom": 5.0},
         entities=polities("raids Tripolitania and Byzantine Africa", byz="Exarchate of Africa shaken")
         + [ent("Muslim conquest of the Maghreb", "Q925960", role="647-709"), ent("Uthman", "Q37731", role="approved the campaign")])
-    grow(merge_rings(ARABIA, MESOPOTAMIA_637, SYRIA_637, EGYPT_641, PERSIA_651, CYRENAICA))
+    grow(merge_rings(ARABIA, MESOPOTAMIA_637, SYRIA_637, EGYPT_641, ZAGROS_642, PERSIA_651, CYRENAICA))
     st.state("merv", state=None)
     st.state("route-east", active=False)
     st.state("route-numan", active=False)
@@ -469,30 +492,30 @@ def build() -> dict:
     st.state("sufetula", active=True, state="contested")
     st.state("tripolitania", active=True, area=TRIPOLITANIA)
     st.state("route-maghreb", active=True, line=_line(L_CYR, L_TRIP, L_SUF))
-    st.hide("numan")
+    st.hide("east-army")
     st.hide("yazdegerd")
     st.put("abdallah", start=offset(ALEXANDRIA, east=14_000, north=-10_000), move="march", via=(L_CYR[1:] + L_TRIP[1:] + L_SUF[1:-1]),
            at=offset(SUFETULA, east=-10_000, north=-6_000), state="engaged", mlabel="Cyrenaica, Tripoli, Sufetula")
     conj()
-    st.put("gregory", at=offset(SUFETULA, east=10_000, north=6_000), state="destroyed", mlabel="Gregory the Patrician")
+    st.put("gregory", at=offset(SUFETULA, east=10_000, north=6_000), state="routed", mlabel="Gregory the Patrician")
 
     # 13 ── 647-655
     st.step("fleets", "Anatolia, Cyprus and the first fleets", "647-655", """
         Umar had refused Mu'awiya's plan for a navy, thinking the risk too great; Uthman approved it. In 647
         Mu'awiya, governor of Syria, led an army into Cappadocia as far as Caesarea Mazaca, and in 648 raiders
-        reached Phrygia. In 650 his fleet took Constantia, capital of Cyprus, after a short siege and made a
-        treaty; after a breach it returned in 654 with 500 ships and left 12,000 men as garrison. The fleet went on
-        to Crete and Rhodes. The Taurus remained the line in Anatolia, and in 655 Constans II's fleet was beaten
+        reached Phrygia. In 649 or 650 his fleet took Constantia, capital of Cyprus, after a short siege and made
+        a treaty; after a breach it returned, in 650 or 654, with 500 ships and 12,000 men and left a garrison.
+        The fleet also struck Crete and Rhodes. The Taurus remained the line in Anatolia, and in 655 Constans II's fleet was beaten
         off Lycia at the Battle of the Masts.""",
         date=when(647, end=(655,)), camera={"center": [33.0, 36.0], "zoom": 5.3},
-        entities=polities("first naval campaigns", byz="loses Cyprus, Crete and Rhodes")
+        entities=polities("first naval campaigns", byz="loses Cyprus; Crete and Rhodes attacked")
         + [ent("Mu'awiya I", "Q181154", role="governor of Syria, fleet and army"), ent("Battle of the Masts", "Q1278576", role="655, off Lycia"),
            ent("Uthman", "Q37731", role="approved the navy")])
-    grow(merge_rings(ARABIA, MESOPOTAMIA_637, SYRIA_637, EGYPT_641, PERSIA_651, CYRENAICA, TAURUS))
+    grow(merge_rings(ARABIA, MESOPOTAMIA_637, SYRIA_637, EGYPT_641, ZAGROS_642, PERSIA_651, CYRENAICA, TAURUS))
     st.state("route-maghreb", active=False)
     st.state("tripolitania", active=False)
     st.state("sufetula", state=None)
-    st.state("barqa", state=None)
+    st.state("barqa", active=False)
     st.state("tripoli", state=None)
     st.state("salamis", active=True, state="captured", held_by="caliphate")
     st.state("masts", active=True, state="contested")
@@ -513,7 +536,7 @@ def build() -> dict:
         of Medina, moved the capital to Kufa and beat Talha, al-Zubayr and Aisha at the Battle of the Camel, near
         Basra. Mu'awiya, Uthman's cousin and governor of Syria, demanded vengeance, and Ali's Iraqis fought his
         Syrians to a stalemate at Siffin in July 657; an arbitration failed and the Kharijites broke away. Weakened,
-        Ali lost most of the caliphate to Mu'awiya, recognized at Jerusalem in 660. Ali was murdered in 661, and
+        Ali lost most of the caliphate to Mu'awiya, recognized at Jerusalem in 660. Ali was assassinated by a Kharijite in 661, and
         his son Hasan gave up the title; Mu'awiya entered Kufa and founded the Umayyad Caliphate.""",
         date=when(656, 6, end=(661, 7)), camera={"center": [42.0, 33.0], "zoom": 5.3},
         entities=polities("splits in civil war")
@@ -523,7 +546,7 @@ def build() -> dict:
     st.state("masts", state=None)
     st.state("route-anatolia", active=False)
     st.state("route-fleet", active=False)
-    st.state("salamis", state=None)
+    st.state("salamis", active=False)
     st.state("kufa", active=True)
     st.state("camel", active=True, state="contested")
     st.state("siffin", active=True, state="contested")
@@ -588,7 +611,7 @@ def build() -> dict:
         site("qadisiyya", QADISIYYA, "Al-Qadisiyya, 636", "Battle of al-Qadisiyyah", "Q836844", conjectural=True),
         site("jalula", JALULA, "Jalula, 637", "Battle of Jalula", "Q2700721"),
         site("heliopolis", HELIOPOLIS, "Heliopolis, 640", "Battle of Heliopolis", "Q2237576"),
-        site("nahavand", NAHAVAND, "Nahavand, 641/642", "Battle of Nahavand", "Q603549", conjectural=True),
+        site("nahavand", NAHAVAND, "Nahavand, 642", "Battle of Nahavand", "Q603549", conjectural=True),
         site("masts", MASTS, "Masts, 655", "Battle of the Masts", "Q1278576"),
         site("camel", CAMEL, "Camel, 656", "Battle of the Camel", "Q1133574"),
         site("siffin", SIFFIN, "Siffin, 657", "Battle of Siffin", "Q735876"),
@@ -602,14 +625,14 @@ def build() -> dict:
         march("route-syria", "The conquest of Syria, 634-636", "caliphate", _line(L_DESERT, L_SYRIA)),
         march("route-yarmuk", "To the Yarmuk, 636", "caliphate", _line(L_YARMUK)),
         march("route-north", "Northern Syria, 637", "caliphate", _line(L_NORTH)),
-        march("route-umar", "Umar to Jerusalem, 637", "caliphate", _line(L_UMAR)),
-        march("route-sad", "Sa'd: Qadisiyya to Jalula, 636-637", "caliphate", _line(L_SAD, L_CTES)),
+        march("route-umar", "Umar to Jerusalem, 637 or 638", "caliphate", _line(L_UMAR)),
+        march("route-sad", "Sa'd to Ctesiphon, Hashim to Jalula, 636-637", "caliphate", _line(L_SAD, L_CTES)),
         march("route-egypt", "Amr in Egypt, 639-641", "caliphate", _line(L_EGYPT)),
         march("route-numan", "Al-Nu'man to Nahavand, 642", "caliphate", _line(L_NUMAN)),
         march("route-east", "Axis of the advance east, 642-651", "caliphate", _line(L_EAST)),
         march("route-maghreb", "Into Africa, 647", "caliphate", _line(L_CYR, L_TRIP, L_SUF)),
         march("route-anatolia", "Mu'awiya into Cappadocia, 647", "caliphate", _line(L_ANATOLIA)),
-        march("route-fleet", "Mu'awiya's fleet, 650-654", "caliphate", _sea(L_FLEET1, L_FLEET2), kind="voyage"),
+        march("route-fleet", "Mu'awiya's fleet, 649-654", "caliphate", _sea(L_FLEET1, L_FLEET2), kind="voyage"),
         march("route-ali", "Ali's march to Siffin, 656-657", "caliphate", _line(L_ALI)),
         march("route-muawiya", "Mu'awiya to Siffin, 657", "caliphate", _line(L_MUAWIYA)),
     ]
@@ -625,26 +648,23 @@ def build() -> dict:
         period={"start": {"year": 632}, "end": {"year": 661}},
         camera={"center": [42.0, 31.0], "zoom": 3.9},
         intro=(
-            "When Muhammad died in 632 his community held only the Hejaz and was already breaking apart. Within thirty "
-            "years the four caliphs who followed him, Abu Bakr, Umar, Uthman and Ali, ruled land from Libya to the Oxus. "
-            "Abu Bakr first crushed the Ridda revolts in Arabia and then sent Khalid ibn al-Walid against the Sasanian "
-            "frontier in Iraq and the Byzantine province of Syria. Yarmuk in 636 broke Byzantine power in the Levant, and "
-            "al-Qadisiyya the same year opened the road to Ctesiphon. Amr ibn al-As took Egypt, a Muslim fleet took "
-            "Cyprus, and by 651 the Sasanian line had ended in Khurasan. Then the expansion stalled in civil war: "
-            "after Uthman's murder the First Fitna split the caliphate between Ali and Mu'awiya. This map follows the "
-            "armies and the land they won in fourteen steps. The routes and shaded areas are reconstructions."
+            "When Muhammad died in 632 his religion dominated the Hejaz, and tribes across Arabia were breaking away. "
+            "Within thirty years the four caliphs who followed him, Abu Bakr, Umar, Uthman and Ali, ruled land from Libya "
+            "to the Oxus. Abu Bakr first put down the Ridda revolts in Arabia and then sent Khalid ibn al-Walid against the "
+            "Sasanian frontier in Iraq and the Byzantine province of Syria. Yarmuk in 636 broke Byzantine power in the "
+            "Levant, and al-Qadisiyya the same year opened the road to Ctesiphon. Amr ibn al-As took Egypt, a Muslim fleet "
+            "took Cyprus, and by 651 the conquest of Persia was complete and the last Sasanian king had been killed near "
+            "Merv. Then the expansion stalled in civil war: after Uthman's murder the First Fitna split the caliphate "
+            "between Ali and Mu'awiya. The routes and shaded areas are reconstructions."
         ),
-        outcome=("The caliphate won most of two empires: the Sasanians were destroyed, the Byzantines lost Syria, Egypt and "
-                 "Cyrenaica. After the Fitna, Mu'awiya founded the Umayyad Caliphate in 661."),
+        outcome=("The caliphate won most of two empires: the Sasanian Empire was conquered, and the Byzantines lost Syria, "
+                 "Egypt and Cyrenaica. After the Fitna, Mu'awiya founded the Umayyad Caliphate in 661."),
         uncertainty=(
-            "The routes are reconstructions: the sources name few waypoints, so the lines pass through towns they mention "
-            "and are otherwise schematic, as are Khalid's desert march, Umar's road to Jerusalem, Sa'd's march from Medina, the "
-            "advance across Iran, the sea passages and the Maghreb road. The shaded land is a hull around named places, not a border: "
-            "the caliphate's control was patchy, and tribute districts, such as Tripolitania, were raided rather than held. The "
-            "sources conflict: Jerusalem's surrender is put in April 637 or 638, Nahavand in 641 or 642, the Yarmuk in August or "
-            "October 636 and Cyprus in 649-650 or 654. Wikidata's points for al-Qadisiyya and Nahavand are the same, so Nahavand "
-            "uses the town and Qadisiyya is approximate. Firaz, Qinnasrin and the Euphrates frontier are conjectural points. "
-            "The medieval Arabic accounts were written later and often disagree on numbers."
+            "The routes are reconstructions and the shaded land is not a border; tribute districts such as Tripolitania were raided, not held. "
+            "Accounts differ on dates: Jerusalem's surrender 637 or 638 (academic historians tend to prefer 638); the Yarmuk August 636, or October in one account; the first Cyprus expedition 648/649, 649 or 650, the second 650, 653 or 654; the Masts 654 or 655; the next invasion of Africa 664 or 665; Nahavand 642, or December 641 in one account. "
+            "Numbers are contested: at the Yarmuk modern estimates give 15,000-27,000 Muslims against 20,000-40,000 Byzantines, primary Arab sources give the Byzantines 100,000-200,000, and one account puts the odds at five to one. For al-Qadisiyya one account has 36,000 men plus 7,500 from Syria, another about 30,000 rising to 36,000 with the Syrian contingent and local allies; some modern estimates put each side near 30,000, but most scholars think the Sasanians far outnumbered the Muslims. Some accounts give losses of 20,000 Persians and 10,500 Arabs. "
+            "Cyprus's 12,000 men appear as garrison or as invading force, and Crete and Rhodes as conquered or raided. After Sufetula the army withdrew to Barqa, or to Egypt in 648. Heliopolis is told as a lure from Babylon, as an ambush, and as an indecisive clash before the city was stormed. "
+            "In 2024 researchers from Durham University and the University of al-Qadisiyyah put the battle's likely site 19 km south of Kufa. The Arabic accounts were written later, in Abbasid times."
         ),
         legend=[
             {"swatch": "#15803d", "label": "Caliphate's armies and land (reconstructed)", "style": "fill"},
@@ -656,6 +676,10 @@ def build() -> dict:
             {"title": "Muslim conquest of the Maghreb — Wikipedia", "url": "https://en.wikipedia.org/wiki/Muslim_conquest_of_the_Maghreb", "kind": "web"},
             {"title": "Muslim conquest of Cyprus — Wikipedia", "url": "https://en.wikipedia.org/wiki/Muslim_conquest_of_Cyprus", "kind": "web"},
             {"title": "Battle of the Yarmuk — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk", "kind": "web"},
+            {"title": "Battle of al-Qadisiyyah — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_al-Qadisiyyah", "kind": "web"},
+            {"title": "First Muslim conquest of Jerusalem — Wikipedia", "url": "https://en.wikipedia.org/wiki/First_Muslim_conquest_of_Jerusalem", "kind": "web"},
+            {"title": "Battle of Nahavand — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Nahavand", "kind": "web"},
+            {"title": "Yazdegerd III — Wikipedia", "url": "https://en.wikipedia.org/wiki/Yazdegerd_III", "kind": "web"},
         ],
         sides=[
             {"id": "caliphate", "name": "The Rashidun Caliphate", "color": "#15803d", "polity": {"name": "Rashidun Caliphate", "wikidata": "Q12490507"},
@@ -676,6 +700,7 @@ def build() -> dict:
             {"id": "sad", "side": "caliphate", "kind": "army", "label": "Sa'd ibn Abi Waqqas' army"},
             {"id": "amr", "side": "caliphate", "kind": "army", "label": "Amr ibn al-As' army"},
             {"id": "numan", "side": "caliphate", "kind": "army", "label": "Al-Nu'man ibn Muqrin's army"},
+            {"id": "east-army", "side": "caliphate", "kind": "army", "label": "The caliphate's eastern armies"},
             {"id": "abdallah", "side": "caliphate", "kind": "army", "label": "Abd Allah ibn Sa'd's army"},
             {"id": "anatolia-raid", "side": "caliphate", "kind": "army", "label": "Mu'awiya's Anatolian raid"},
             {"id": "muawiya-fleet", "side": "caliphate", "kind": "fleet", "label": "Mu'awiya's fleet"},

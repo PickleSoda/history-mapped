@@ -88,6 +88,7 @@ BRUSSELS = (4.35249, 50.84674)
 LUXEMBOURG = (6.12968, 49.81587)
 AACHEN = (6.08386, 50.77635)
 BASTOGNE = (5.71734, 50.00231)
+DINANT = (4.91361, 50.25639)            # DB point; Foy-Notre-Dame lies a few km south-east
 BULGE = (6.13724, 50.6243)             # Battle of the Bulge P625
 MARKET_GARDEN = (5.48056, 51.43556)    # Operation Market Garden P625
 ARNHEM = (5.87623, 52.00566)
@@ -170,8 +171,9 @@ P_SOVIET_N = [MINSK, (25.8, 53.6), BIALYSTOK]
 P_SOVIET_S = [KYIV, (27.5, 50.3), LVIV]
 
 NOR_OSLO = [KIEL, (10.9, 55.3), (11.3, 56.6), (10.6, 58.3), (10.6, 59.5), OSLO]
-NOR_WEST = [HAMBURG, (8.4, 53.9), (6.5, 56.0), (4.2, 58.5), (4.6, 60.0), BERGEN]
-NOR_COAST = [BERGEN, (5.2, 62.0), (8.6, 63.9), TRONDHEIM, (12.5, 66.5), (15.2, 68.0), NARVIK]
+NOR_WEST = [HAMBURG, (9.7, 53.575), (9.5, 53.66), (9.37, 53.79), (9.1, 53.87), (8.75, 53.92), (8.4, 53.9), (6.5, 56.0), (4.2, 58.5), (4.6, 60.0), BERGEN]
+NOR_COAST = [BERGEN, (5.2, 62.0), (8.6, 63.9), TRONDHEIM, (9.8, 63.62), (9.6, 64.1), (10.5, 64.8), (11.6, 65.6), (12.5, 66.5),
+             (15.2, 68.0), NARVIK]
 
 F_ARDENNES = [COLOGNE, AACHEN, BASTOGNE, SEDAN, (3.5, 49.9), (1.85, 50.1)]
 F_NORTH = [(7.0, 52.2), ROTTERDAM, BRUSSELS, LILLE, DUNKIRK]
@@ -198,7 +200,7 @@ URANUS_N = [(43.0, 50.4), (43.3, 49.3), (43.6, 48.7)]
 URANUS_S = [(44.7, 47.0), (44.0, 47.9), (43.6, 48.7)]
 T_TORCH_E = [ALGIERS, (6.0, 36.8), (8.0, 36.9), TUNIS]
 
-K_NORTH = [(36.4, 52.6), (36.15, 52.1)]
+K_NORTH = [(36.4, 52.6), (36.28, 52.33)]   # stalled about Ponyri, some 64 km north of Kursk
 K_SOUTH = [KHARKIV, (36.6, 50.6), (36.4, 51.1)]
 K_KUTUZOV = [(36.1, 53.8), OREL]
 K_SMOLENSK = [VYAZMA, SMOLENSK]
@@ -263,6 +265,8 @@ DENMARK = _hull(COPENHAGEN, AARHUS, FLENSBURG, km=25)
 NORWAY = merge_rings(_hull(OSLO, (8.0, 58.15), BERGEN, km=35), _hull(BERGEN, (5.2, 62.0), TRONDHEIM, km=35),
                      _hull(TRONDHEIM, (12.5, 66.5), NARVIK, km=35))
 LOWLANDS = _hull(AMSTERDAM, ROTTERDAM, BRUSSELS, LUXEMBOURG, LILLE, DUNKIRK, km=25)
+NL_NORTH = _hull(AMSTERDAM, ROTTERDAM, ARNHEM, km=15)   # Netherlands still held after Market Garden failed
+RHINELAND_44 = _hull(COLOGNE, (6.4, 50.1), (6.64, 49.75), (7.0, 49.23), (7.6, 50.36), km=15)  # west of the Rhine, held until 1945
 FRANCE_OCC = merge_rings(
     _hull(LILLE, DUNKIRK, PARIS, CAEN, CHERBOURG, SEDAN, REIMS, STRASBOURG, km=25),
     _hull(CAEN, CHERBOURG, BREST_FR, NANTES, PARIS, km=25),
@@ -317,8 +321,8 @@ AX_MAY43 = merge_rings(AX_FEB43, VICHY_ZONE)
 AX_AUG43 = merge_rings(AX_1941, VICHY_ZONE, USSR_AUG43)
 AX_ITALY43 = merge_rings(AX_AUG43, ITALY_43)
 AX_AUG44 = merge_rings(GERMANY_1939, POLAND_44, DENMARK, NORWAY, LOWLANDS, FRANCE_E_44, ITALY_GOTHIC, BALKANS_41, BALTIC_44)
-AX_DEC44 = merge_rings(GERMANY_1939, POLAND_44, DENMARK, NORWAY, LOWLANDS, FRANCE_E_44, ITALY_GOTHIC, BALKANS_44, POCKET_COURLAND)
-AX_FEB45 = merge_rings(GERMANY_45, DENMARK, NORWAY, LOWLANDS, ITALY_GOTHIC, BALKANS_44, POCKET_COURLAND,
+AX_DEC44 = merge_rings(GERMANY_1939, POLAND_44, DENMARK, NORWAY, NL_NORTH, RHINELAND_44, ITALY_GOTHIC, BALKANS_44, POCKET_COURLAND)
+AX_FEB45 = merge_rings(GERMANY_45, DENMARK, NORWAY, NL_NORTH, ITALY_GOTHIC, BALKANS_44, POCKET_COURLAND,
                        _hull(KONIGSBERG, (21.0, 54.0), km=30))
 AX_END = merge_rings(POCKET_BERLIN, POCKET_NORTH, POCKET_SOUTH, POCKET_COURLAND, DENMARK, NORWAY, ITALY_GOTHIC)
 
@@ -417,7 +421,7 @@ def build() -> dict:
     st.step("phoney-war", "The Phoney War and Norway", "September 1939 – June 1940", """
         For eight months the Western Allies and Germany scarcely fought on land. France made a cautious probe
         into the Saarland, Britain and France began a naval blockade, and Germany answered with U-boat warfare,
-        the start of the Battle of the Atlantic. In the east the Soviet Union forced bases on the Baltic states
+        which later escalated into the Battle of the Atlantic. In the east the Soviet Union forced bases on the Baltic states
         and in November attacked Finland; the Winter War ended in March 1940 with Finnish concessions. On 9 April
         Germany struck Denmark and Norway to protect Swedish iron ore: Denmark gave in after six hours and Norway
         was conquered within two months despite Allied help. The failure there cost Chamberlain his office, and
@@ -425,7 +429,7 @@ def build() -> dict:
         date=when(1939, 9, 3, end=(1940, 6, 10)), camera={"center": [13.0, 62.0], "zoom": 4.0},
         entities=p((*NAZI_GERMANY, "occupied Denmark and Norway"), (*UNITED_KINGDOM, "declared war 3 September"), (*FRANCE3, "declared war 3 September"),
                    (*SOVIET_UNION, "Baltic bases, Winter War"))
-        + [ent("Phoney War", "Q190882", role="September 1939 – April 1940"), ent("Operation Weserübung", "Q150939", role="Denmark and Norway, April 1940"),
+        + [ent("Phoney War", "Q190882", role="September 1939 – May 1940"), ent("Operation Weserübung", "Q150939", role="Denmark and Norway, April 1940"),
            ent("Winston Churchill", "Q8016", role="prime minister from 10 May 1940")])
     st.state("axis-europe", area=AX_APR40)
     st.state("soviet-gains", area=SOVIET_GAINS_40)
@@ -447,8 +451,8 @@ def build() -> dict:
         through the Ardennes, which the Allies had wrongly judged impassable to armour. Fast columns reached the
         Channel and trapped the main Allied armies in Belgium and north-west France. More than 340,000 Allied
         troops were taken off at Dunkirk by early June, leaving almost all their equipment. Italy declared war
-        on 10 June, Paris fell on 14 June, and France signed an armistice on 22 June: a German and Italian
-        occupation zone, and an unoccupied state at Vichy. In June the Soviet Union also occupied Estonia,
+        on 10 June, Paris fell on 14 June, and France signed an armistice on 22 June: German and Italian
+        occupation zones, and an unoccupied state at Vichy. In June the Soviet Union also occupied Estonia,
         Latvia and Lithuania.""",
         date=when(1940, 5, 10, end=(1940, 6, 25)), camera={"center": [4.0, 49.5], "zoom": 5.5},
         entities=p((*NAZI_GERMANY, "attacked 10 May"), (*FRANCE3, "defeated; armistice 22 June"), (*UNITED_KINGDOM, "evacuated from Dunkirk"),
@@ -479,9 +483,9 @@ def build() -> dict:
         defeat RAF Fighter Command, so the planned invasion was postponed indefinitely. Night raids on London
         and other cities, the Blitz, went on until May 1941 without crippling the British war effort. At sea,
         U-boats working from captured French ports preyed on British shipping, though the Home Fleet sank the
-        battleship Bismarck on 27 May 1941. American destroyers, bases and Lend-Lease aid began to flow to
-        Britain.""",
-        date=when(1940, 7, 10, end=(1941, 5, 27)), camera={"center": [0.5, 51.0], "zoom": 5.8},
+        battleship Bismarck on 27 May 1941. The United States traded destroyers for British bases, and
+        Roosevelt promoted Lend-Lease aid to support the British war effort.""",
+        date=when(1940, 7, 10, end=(1941, 5, 27)), camera={"center": [-5.5, 50.0], "zoom": 4.8},
         entities=p((*NAZI_GERMANY, "air offensive against Britain"), (*UNITED_KINGDOM, "held"), (*UNITED_STATES, "destroyers, Lend-Lease"))
         + [ent("Battle of Britain", "Q154720", role="10 July – 31 October 1940"), ent("Franklin D. Roosevelt", "Q8007", role="American president")])
     for fid in ("dunkirk-site", "france-ardennes", "france-north", "france-paris", "dynamo", "sedan"):
@@ -491,7 +495,7 @@ def build() -> dict:
     keep()
     go("luftwaffe", offset(DUNKIRK, east=-60_000, north=-30_000), state="engaged")
     go("raf", offset(LONDON, east=20_000, north=-25_000), state="engaged")
-    st.note(offset(LONDON, east=-130_000, north=-90_000), "Bismarck sunk 27 May 1941", "event")
+    st.note(offset(BREST_FR, east=-650_000, north=0), "Bismarck sunk in the Atlantic, 27 May 1941", "event")
 
     # 5 ── September 1940 – June 1941
     st.step("mediterranean", "Libya, Greece and Crete", "September 1940 – June 1941", """
@@ -500,7 +504,7 @@ def build() -> dict:
         February 1941 had taken eastern Libya. Italy's October attack on Greece had failed, and Germany sent
         Rommel's Afrika Korps to Africa: from late March it drove the Commonwealth back to western Egypt and
         besieged Tobruk. On 6 April Germany and Italy invaded Yugoslavia and Greece, and both were beaten within
-        the month; an airborne assault took Crete at the end of May. Armed resistance began at once in Yugoslavia
+        the month; an airborne assault took Crete at the end of May. Armed resistance soon emerged in Yugoslavia
         and Greece.""",
         date=when(1940, 9, end=(1941, 6)), camera={"center": [22.0, 36.0], "zoom": 4.6},
         entities=p((*NAZI_GERMANY, "Afrika Korps, Balkans, Crete"), (*ITALY, "Egypt, Greece, Libya"), (*UNITED_KINGDOM, "Compass; Tobruk"))
@@ -566,10 +570,11 @@ def build() -> dict:
         Moscow, in worsening weather, brought the German army almost to the outer suburbs before the exhausted
         troops had to stop. On 5 December freshly mobilised Soviet reserves, now level in number with the
         Axis, counter-attacked along the whole front and threw the Germans back 100 to 250 kilometres. The
-        blitzkrieg phase of the war in Europe was over: both Moscow and Leningrad were still Soviet.""",
+        blitzkrieg phase of the war in Europe was over: the Axis campaign had failed in its main objectives, and two
+        key cities remained in Soviet hands.""",
         date=when(1941, 9, 8, end=(1942, 1)), camera={"center": [34.0, 56.0], "zoom": 5.0},
         entities=p((*NAZI_GERMANY, "Moscow offensive fails"), (*SOVIET_UNION, "counter-offensive 5 December"))
-        + [ent("Battle of Moscow", "Q151290", role="30 September 1941 – April 1942"), ent("Siege of Leningrad", "Q151860", role="8 September 1941 – 27 January 1944"),
+        + [ent("Battle of Moscow", "Q151290", role="2 October 1941 – 7 January 1942"), ent("Siege of Leningrad", "Q151860", role="8 September 1941 – 27 January 1944"),
            ent("Siege of Sevastopol", "Q154860", role="from 30 October 1941")])
     st.state("axis-europe", area=AX_DEC41)
     for fid in ("barbarossa-north", "barbarossa-south", "riga", "minsk", "smolensk-site", "kiev-site"):
@@ -595,7 +600,7 @@ def build() -> dict:
         date=when(1942, 5, 26, end=(1942, 11, 11)), camera={"center": [24.0, 31.5], "zoom": 5.4},
         entities=p((*NAZI_GERMANY, "Afrika Korps"), (*ITALY, "Axis in Libya"), (*UNITED_KINGDOM, "Eighth Army"))
         + [ent("Operation Crusader", "Q327085", role="November – December 1941"), ent("Battle of Gazala", "Q327035", role="26 May – 21 June 1942"),
-           ent("Second Battle of El Alamein", "Q153376", role="23 October – 11 November 1942")])
+           ent("Second Battle of El Alamein", "Q153376", role="23 October – 4 November 1942")])
     st.state("axis-europe", area=AX_AUG42)
     st.state("moscow-battle", active=False)
     for fid in ("leningrad-site", "sevastopol-site", "soviet-december", "barbarossa-centre", "moscow-city"):
@@ -624,7 +629,7 @@ def build() -> dict:
         starting line. A Soviet attack at Rzhev, near Moscow, failed.""",
         date=when(1942, 6, end=(1943, 2, 2)), camera={"center": [40.0, 48.5], "zoom": 5.2},
         entities=p((*NAZI_GERMANY, "Sixth Army destroyed"), (*SOVIET_UNION, "held the city; encircled the Sixth Army"))
-        + [ent("Battle of Stalingrad", "Q38789", role="23 August 1942 – 2 February 1943"), ent("Operation Uranus", "Q155008", role="encirclement from 19 November 1942")])
+        + [ent("Battle of Stalingrad", "Q38789", role="17 July 1942 – 2 February 1943"), ent("Operation Uranus", "Q155008", role="encirclement from 19 November 1942")])
     for fid in ("axis-gazala", "gazala-site", "alamein-site", "tobruk", "benghazi", "tripoli"):
         st.state(fid, active=False)
     st.state("axis-africa", active=False)
@@ -654,7 +659,7 @@ def build() -> dict:
         date=when(1942, 11, 8, end=(1943, 5, 13)), camera={"center": [4.0, 34.0], "zoom": 4.5},
         entities=p((*UNITED_STATES, "Torch landings"), (*UNITED_KINGDOM, "Eighth Army; First Army"), (*VICHY_FRANCE, "occupied by Germany, November 1942"),
                    (*NAZI_GERMANY, "held Tunisia until May 1943"))
-        + [ent("Operation Torch", "Q194132", role="8–16 November 1942"), ent("Tunisian campaign", "Q852365", role="17 November 1942 – 9 May 1943")])
+        + [ent("Operation Torch", "Q194132", role="8–16 November 1942"), ent("Tunisian campaign", "Q852365", role="17 November 1942 – 13 May 1943")])
     st.state("axis-europe", area=AX_MAY43)
     for fid in ("stalingrad-site", "rostov", "stalingrad-agb", "stalingrad-aga", "uranus-north", "uranus-south"):
         st.state(fid, active=False)
@@ -675,7 +680,7 @@ def build() -> dict:
     st.note(offset(VICHY, east=-20_000, north=40_000), "Germany occupies Vichy France; the fleet scuttled", "event")
 
     # 11 ── July–August 1943
-    st.step("kursk", "Kursk and the turn in the east", "5 July – 23 August 1943", """
+    st.step("kursk", "Kursk and the turn in the east", "5 July – August 1943", """
         After Stalingrad the Germans struck at Kharkov in mid-February, leaving a salient around Kursk; both sides
         spent the spring preparing. On 5 July Germany attacked the Kursk bulge from north and south, but within a
         week had worn itself out on well-built Soviet defences, and for the first time Hitler broke off an
@@ -683,9 +688,9 @@ def build() -> dict:
         decision. On 12 July the Soviets launched their own offensives, beginning with Operation Kutuzov against
         the rear of the northern pincer. Kursk gave the Red Army the initiative; the hastily fortified Panther-Wotan
         line was broken at Smolensk and on the lower Dnieper.""",
-        date=when(1943, 7, 5, end=(1943, 8, 23)), camera={"center": [34.0, 50.5], "zoom": 5.0},
+        date=when(1943, 7, 5, end=(1943, 8)), camera={"center": [34.0, 50.5], "zoom": 5.0},
         entities=p((*NAZI_GERMANY, "Operation Citadel"), (*SOVIET_UNION, "initiative from July"))
-        + [ent("Battle of Kursk", "Q130861", role="5 July – 23 August 1943")])
+        + [ent("Battle of Kursk", "Q130861", role="from 5 July 1943")])
     st.state("axis-europe", area=AX_AUG43)
     for fid in ("french-north-africa", "casablanca", "oran", "algiers", "tunis", "vichy", "torch-route", "eighth-army-west"):
         st.state(fid, active=False)
@@ -699,7 +704,7 @@ def build() -> dict:
     st.state("soviet-smolensk", active=True, line=_line(K_SMOLENSK))
     st.state("soviet-dnieper", active=True, line=_line(K_DNIEPER))
     keep()
-    go("german-kursk", offset(KURSK, east=-3_000, north=15_000), start=offset(OREL, east=0, north=-5_000), via=[(36.2, 52.3)], label="5 July: Citadel", state="engaged")
+    go("german-kursk", offset(KURSK, east=3_000, north=70_000), start=offset(OREL, east=0, north=-5_000), label="5 July: Citadel", state="engaged")
     go("red-army-kursk", offset(KURSK, east=10_000, north=-8_000), state="engaged")
     go("red-army-dnieper", offset(ZAPORIZHZHIA, east=30_000, north=15_000), start=offset(KURSK, east=25_000, north=-10_000), via=K_DNIEPER[1:-1],
        label="to the Dnieper")
@@ -708,7 +713,8 @@ def build() -> dict:
     # 12 ── July 1943 – June 1944
     st.step("italy", "Sicily, Italy and Rome", "July 1943 – 4 June 1944", """
         The Allies landed in Sicily on 9 July 1943, which helped bring down Mussolini later that month. On 3
-        September they crossed to the mainland, and Italy signed an armistice. Germany disarmed the Italian
+        September they crossed to the mainland, the day Italy agreed to an armistice, announced on 8 September.
+        Germany disarmed the Italian
         forces, seized military control of the north and centre, built a series of defensive lines and rescued
         Mussolini, who set up the Italian Social Republic. By mid-November the Allies had reached the main German
         line. In January 1944 they attacked it at Monte Cassino and tried to outflank it with landings at
@@ -738,19 +744,19 @@ def build() -> dict:
        label="9 July: Sicily")
     go("german-italy", offset(CASSINO, east=8_000, north=8_000), start=offset(MILAN, east=0, north=-10_000), via=[BOLOGNA, (12.0, 43.5), ROME],
        move="march", label="Germans seize the north and centre", state="ready")
-    st.note(offset(ROME, east=-60_000, north=40_000), "Italy: armistice 8 September; Germans take the north", "event")
+    st.note(offset(ROME, east=-60_000, north=40_000), "Armistice announced 8 September; Germans take the north", "event")
 
     # 13 ── June–August 1944
     st.step("normandy", "Normandy and the liberation of France", "6 June – 25 August 1944", """
         On 6 June 1944, D-Day, the Western Allies landed in Normandy: nearly 160,000 troops crossed the Channel
-        behind a night airborne assault and a deception plan, in the largest seaborne invasion in history. Not
-        all first-day objectives were met, but the beachhead grew, and Cherbourg fell on 26 June and Caen on 21
-        July. A failed German counterattack on 7 August left 50,000 men of the 7th Army trapped in the Falaise
-        pocket by 19 August. Paris was liberated on 25 August by its own resistance with the Free French, and
+        behind a night airborne assault and a deception plan, in the largest seaborne invasion in history. The
+        Allies failed to meet their first-day objectives, but the foothold grew, and Cherbourg fell on 26 June and
+        Caen on 21 July. A failed German counterattack on 7 August left 50,000 German troops trapped in the
+        Falaise pocket. Paris was liberated on 25 August by its own resistance with the Free French, and
         mobile Allied columns began racing across France and Belgium.""",
         date=when(1944, 6, 6, end=(1944, 8, 25)), camera={"center": [0.0, 49.0], "zoom": 6.0},
         entities=p((*UNITED_STATES, "Utah and Omaha"), (*UNITED_KINGDOM, "Sword and Gold"), (*NAZI_GERMANY, "Atlantic Wall; Normandy"))
-        + [ent("Normandy landings", "Q16470", role="6 June – 29 August 1944"), ent("Winston Churchill", "Q8016", role="British prime minister")])
+        + [ent("Normandy landings", "Q16470", role="6 June 1944"), ent("Winston Churchill", "Q8016", role="British prime minister")])
     st.state("axis-europe", area=AX_AUG44)
     for fid in ("sicily-site", "salerno-site", "cassino-site", "sicily-sea", "sicily-west", "sicily-east", "salerno-sea", "italy-north", "anzio-sea",
                 "palermo", "messina", "anzio", "rome"):
@@ -769,19 +775,21 @@ def build() -> dict:
     go("allied-normandy", offset(PARIS, east=-50_000, north=5_000), start=offset(NORMANDY_BEACH, east=0, north=0), via=N_LAND[1:-1],
        label="Falaise pocket, then Paris")
     go("german-normandy", offset(CAEN, east=12_000, north=-18_000), state="engaged")
-    st.note(offset(CAEN, east=-30_000, north=-45_000), "Falaise pocket: 50,000 trapped, 19 August", "capture")
+    st.note(offset(CAEN, east=15_000, north=-48_000), "Falaise pocket: 50,000 Germans trapped", "capture")
 
     # 14 ── June–August 1944
     st.step("bagration", "Operation Bagration", "22 June – 19 August 1944", """
-        On 22 June 1944, just over two weeks after D-Day, the Red Army attacked Army Group Centre in Byelorussia.
-        By 28 June the German 4th Army was destroyed, along with most of two others; forces around Minsk were
-        encircled and wiped out, and the city fell on 4 July. About 450,000 German casualties made it the heaviest
-        defeat in German military history, and Germany was now fighting two major fronts. The offensive ran on
-        into Lithuania and Poland. The Soviets reached the Vistula, but halted at Warsaw's Praga district while
-        the Germans crushed the Warsaw Uprising, killing over 150,000 Poles.""",
+        On 22 June 1944, just over two weeks after D-Day, the Red Army attacked Army Group Centre in Byelorussia,
+        and the German front collapsed. The German 4th Army was destroyed, along with most of the 3rd Panzer and
+        9th Armies; Soviet forces closed a ring west of Minsk, which fell on 4 July, and reduced the pocket east of
+        the city, from which only a fraction of the trapped soldiers escaped. It was the largest defeat in German
+        military history, and for the first time in the war Germany had to fight on two major fronts at once. The
+        offensive ran on into Lithuania and Poland. The Soviets reached the Vistula, but halted at Warsaw's Praga
+        district while the Germans quelled the Warsaw Uprising: an estimated 16,000 members of the resistance were
+        killed, and 150,000 to 200,000 Polish civilians died, mostly in mass executions.""",
         date=when(1944, 6, 22, end=(1944, 8, 19)), camera={"center": [25.0, 52.5], "zoom": 5.0},
-        entities=p((*SOVIET_UNION, "Bagration"), (*NAZI_GERMANY, "Army Group Centre destroyed"), (*POLAND, "Home Army rising in Warsaw"))
-        + [ent("Operation Bagration", "Q151052", role="22 June – 19 August 1944"), ent("Warsaw Uprising", "Q1402078", role="from 1 August 1944")])
+        entities=p((*SOVIET_UNION, "Bagration"), (*NAZI_GERMANY, "Army Group Centre destroyed"))
+        + [ent("Polish Underground State", "Q116080", role="Home Army rising in Warsaw"), ent("Operation Bagration", "Q151052", role="22 June – 19 August 1944"), ent("Warsaw Uprising", "Q1402078", role="from 1 August 1944")])
     st.state("axis-europe", area=AX_AUG44)
     st.state("red-army-gains", active=True, area=RED_ARMY_44)
     for fid in ("normandy-site", "paris", "caen", "cherbourg", "allied-bridgehead", "normandy-channel", "normandy-cherbourg", "normandy-land"):
@@ -795,7 +803,7 @@ def build() -> dict:
     go("red-army-bagration", offset(WARSAW, east=20_000, north=0), start=offset(SMOLENSK, east=0, north=10_000), via=BG_MAIN[1:-1],
        label="Minsk 4 July; the Vistula")
     go("german-centre", offset(MINSK, east=0, north=-10_000), state="destroyed")
-    st.note(offset(WARSAW, east=-50_000, north=-60_000), "Soviets halt as the Uprising is crushed", "event")
+    st.note(offset(WARSAW, east=-50_000, north=-60_000), "Soviets halt as the Uprising is quelled", "event")
 
     # 15 ── August–December 1944
     st.step("autumn-1944", "Southern France, Arnhem and the Balkans", "15 August – December 1944", """
@@ -808,7 +816,7 @@ def build() -> dict:
         date=when(1944, 8, 15, end=(1944, 12, 15)), camera={"center": [14.0, 47.5], "zoom": 4.7},
         entities=p((*UNITED_STATES, "Dragoon; Market Garden"), (*UNITED_KINGDOM, "Market Garden"), (*SOVIET_UNION, "Romania, Yugoslavia, Hungary"),
                    (*NAZI_GERMANY, "forced out of France and the Balkans"))
-        + [ent("Operation Dragoon", "Q221111", role="15 August 1944"), ent("Operation Market Garden", "Q189930", role="17–26 September 1944")])
+        + [ent("Operation Dragoon", "Q221111", role="15 August 1944"), ent("Operation Market Garden", "Q189930", role="17–25 September 1944")])
     st.state("axis-europe", area=AX_DEC44)
     st.state("red-army-gains", area=RED_ARMY_AUTUMN)
     st.state("allied-france", active=True, area=ALLIED_FRANCE_SEP)
@@ -851,8 +859,8 @@ def build() -> dict:
     st.state("bastogne", active=True)
     st.state("bulge-german", active=True, line=_line(BU_GERMAN))
     keep()
-    go("german-bulge", offset((4.9, 50.4), east=-5_000, north=0), start=offset((6.4, 50.1), east=0, north=0), via=BU_GERMAN[1:-1],
-       label="toward Antwerp", state="engaged")
+    go("german-bulge", offset(DINANT, east=5_000, north=-2_000), start=offset((6.4, 50.1), east=0, north=0), via=BU_GERMAN[1:2],
+       label="toward Antwerp; halted short of the Meuse", state="engaged")
     go("us-first-army", offset(BASTOGNE, east=10_000, north=10_000), state="engaged")
     st.note(offset(BULGE, east=-60_000, north=70_000), "Antwerp, the intended prize, is never reached", "event")
 
@@ -860,13 +868,13 @@ def build() -> dict:
     st.step("vistula-oder", "From the Vistula to the Oder", "12 January – March 1945", """
         In mid-January 1945 the Red Army attacked from its Vistula bridgeheads with two fronts under Zhukov and
         Konev against a German Army Group A outnumbered five to one. Kraków, Warsaw and Poznań fell, East Prussia
-        was overrun, and in a little over two weeks the Soviets advanced 480 kilometres to the Oder, 69 kilometres
-        from Berlin. Zhukov halted because of German resistance on his northern flank in Pomerania. Camp
+        was overrun, and in a little over two weeks the Soviets advanced 480 kilometres from the Vistula
+        to the Oder. Zhukov halted because of German resistance on his northern flank in Pomerania. Camp
         prisoners were driven west on death marches. At Yalta on 4 February the three leaders agreed the
         occupation of Germany; in February the Soviets entered Silesia and Pomerania while the Western Allies
         closed on the Rhine.""",
         date=when(1945, 1, 12, end=(1945, 3)), camera={"center": [18.0, 52.0], "zoom": 5.3},
-        entities=p((*SOVIET_UNION, "Zhukov and Konev"), (*NAZI_GERMANY, "Army Group A broken"), (*POLAND, "liberated, under Soviet control"))
+        entities=p((*SOVIET_UNION, "Zhukov and Konev"), (*NAZI_GERMANY, "Army Group A broken"))
         + [ent("Vistula-Oder Offensive", "Q159065", role="12 January – 2 February 1945"), ent("Joseph Stalin", "Q855", role="at Yalta, 4 February")])
     st.state("axis-europe", area=AX_FEB45)
     for fid in ("bulge-site", "bastogne", "bulge-german"):
@@ -881,12 +889,13 @@ def build() -> dict:
     go("zhukov", offset(KUSTRIN, east=15_000, north=0), start=offset(WARSAW, east=0, north=0), via=V_ZHUKOV[1:-1], label="Vistula to the Oder")
     go("konev", offset(WROCLAW, east=0, north=0), start=offset((21.7, 50.7), east=0, north=0), via=V_KONEV[1:-1], label="Silesia")
     go("german-army-group-a", offset(POZNAN, east=-10_000, north=0), state="routed")
-    st.note(offset(KUSTRIN, east=10_000, north=-40_000), "On the Oder, 69 km from Berlin", "event")
+    st.note(offset(KUSTRIN, east=10_000, north=-40_000), "The Red Army reaches the Oder", "event")
 
     # 18 ── April–May 1945
     st.step("berlin", "The fall of Berlin and the German surrender", "16 April – 8 May 1945", """
         When the Soviet offensive resumed on 16 April, two fronts attacked Berlin from the east and south while a
-        third overran the Germans to the north, after battles at Seelow Heights and Halbe. On 20 April Zhukov began
+        third overran the Germans to the north; after battles at the Seelow Heights and Halbe the Red Army
+        encircled the city. On 20 April Zhukov began
         shelling the city centre, and the Red Army gradually took the whole city. American and Soviet forces met
         at the Elbe on 25 April; Mussolini was killed on 28 April; Hitler killed himself on 30 April; and the
         garrison surrendered on 2 May. In Italy the Germans surrendered at the end of April. Unconditional
@@ -910,7 +919,7 @@ def build() -> dict:
     go("konev", offset(BERLIN, east=0, north=-14_000), start=offset(WROCLAW, east=0, north=0), via=[(15.5, 51.3)] + E_KONEV[:-1], label="from the Neisse")
     go("western-allies-45", offset(TORGAU, east=-10_000, north=0), start=offset((7.5, 51.4), east=0, north=0), via=E_WEST[1:-1], label="to the Elbe, 25 April")
     go("german-berlin", offset(BERLIN, east=0, north=3_000), state="destroyed")
-    st.note(offset(BOLOGNA, east=-10_000, north=-60_000), "German forces in Italy surrender, end of April", "event")
+    st.note(offset(BOLOGNA, east=-10_000, north=-60_000), "German forces in Italy surrender", "event")
 
     # ── features ────────────────────────────────────────────────────────────
     def city(fid: str, at, label: str, side: str, name: str | None = None, qid: str | None = None, **extra) -> dict:  # noqa: ANN001
@@ -1089,16 +1098,21 @@ def build() -> dict:
         ),
         outcome="The Allies won in Europe. Germany surrendered unconditionally on 7-8 May 1945 after the Red Army took Berlin; the war continued against Japan in the Pacific.",
         uncertainty=(
-            "Every march, sea passage and front line is a schematic reconstruction through places the sources name; "
-            "unlabelled bends are unplaced. The shaded Axis area is built from small hulls around named towns, not borders: it "
-            "leaves out Axis allies such as Hungary, Romania, Bulgaria and Finland, and in 1940-41 and 1944 it is a rough "
-            "guide to what Germany occupied or held. The Soviet area of 1939-40 is likewise a hull. "
-            "Dates differ between sources: Wikidata ends Bagration on 29 August and the article on 19 August (this map uses 19 "
-            "August), and the Bulge on 25 January in the article against 16 January for the repulse of the offensive. "
-            "The article puts the German surrender in Italy on 29 April and the Italian campaign page on 2 May. "
-            "Wikidata ends the Sicily campaign in August 1944, far later than the 1943 landings it covers; the "
-            "Italy step follows the articles. Battle points are Wikidata coordinates; the Wikidata point for the Bulge is "
-            "a centroid, and Normandy's is the beach at Arromanches."
+            "Every march, sea passage and front line is a schematic reconstruction through named places; "
+            "unlabelled bends are unplaced. The shaded Axis area is drawn round named towns, not borders: it "
+            "leaves out Axis allies such as Hungary, Romania, Bulgaria and Finland, and is only a rough "
+            "guide to what Germany occupied or held. The 1939-40 Soviet area is drawn the same way. "
+            "The Bulge is dated to 25 January 1945, though the offensive had been repulsed by 16 January. "
+            "The German surrender in Italy is dated 29 April in one account and 2 May, when Army Group C surrendered "
+            "unconditionally, in another. The Italian armistice was agreed on 3 September 1943 and announced on 8 September; "
+            "it is also described as signed on 8 September. The Falaise pocket is said to have trapped 50,000 soldiers of the "
+            "German 7th Army by 19 August; another account has the gap closed on 21 August, trapping 50,000 German troops while "
+            "more than a third of the 7th Army escaped. German casualties in Bagration are put at around 450,000 "
+            "(Glantz and House: about 450,000 combat casualties); newer estimates give 400,000-540,000 killed, missing or "
+            "wounded, and Zaloga 300,000-375,000 killed, missing or captured. One account has the German 4th "
+            "Army destroyed by 28 June; another has its main body crossing the Berezina from 30 June to 2 July and the entire "
+            "army trapped in the Minsk encirclement. At the end of the Vistula-Oder offensive "
+            "the Soviet line on the Oder was 69 km from Berlin in one account, 60 km east of it in another."
         ),
         legend=[
             {"swatch": "#4b5563", "label": "Axis forces and the ground they held (schematic)", "style": "fill"},
@@ -1113,6 +1127,7 @@ def build() -> dict:
             {"title": "Italian campaign (World War II) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Italian_campaign_(World_War_II)", "kind": "web"},
             {"title": "Operation Overlord — Wikipedia", "url": "https://en.wikipedia.org/wiki/Operation_Overlord", "kind": "web"},
             {"title": "Vistula–Oder offensive — Wikipedia", "url": "https://en.wikipedia.org/wiki/Vistula%E2%80%93Oder_offensive", "kind": "web"},
+            {"title": "Warsaw Uprising — Wikipedia", "url": "https://en.wikipedia.org/wiki/Warsaw_Uprising", "kind": "web"},
         ],
         sides=[
             {"id": "allies", "name": "The Western Allies", "color": "#2563eb", "polity": {"name": "United Kingdom", "wikidata": "Q145"},

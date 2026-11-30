@@ -26,9 +26,9 @@
   ],
   "zoom": 5.5
  },
- "intro": "From 1845 to 1852 Ireland suffered a famine in which between 775,000 and 1.5 million people died and over one\n        million more emigrated. The immediate cause was the potato blight that swept Europe, but the disaster rested on a\n        single-crop diet, on absentee landlords and on a government in London that, after the first season, trusted the market\n        and limited relief. This story follows the blight from the Isle of Wight to Ireland, the worst winters in the\n        west, and the emigrants' sea lanes to Liverpool, Grosse Isle and Quebec, New York, Boston and Sydney, and ends with\n        the census that measured the loss.",
- "outcome": "By the 1851 census Ireland had 6.55 million people against 8.18 million ten years earlier, and emigration continued.",
- "uncertainty": "The blight regions are hulls drawn around named places (conjectural), not surveyed boundaries. Every sea lane\n        and the groups that sail them are reconstructed: the sources name destinations, not ports of departure, tracks or\n        dates, so the Atlantic routes, the Irish Sea lane and the route to Sydney round the Cape are drawn by the usual sailing\n        practice. Emigration steps are dated by the periods the sources give. Death toll estimates differ: the 1851 census\n        gives about 420,000 recorded deaths, later scholars say at least 775,000, up to 1 to 1.5 million.",
+ "intro": "From 1845 to 1852 Ireland suffered a famine that killed roughly a million people, by the most widely accepted\n        estimate, and drove over one million more to emigrate. The immediate cause was the potato blight that swept Europe,\n        but the scale of the disaster owed much to a single-crop diet, to absentee landlords and to a government in London\n        that, after the first season, trusted the market and limited relief. This story follows the blight from the Isle of\n        Wight to Ireland, the hard winter at Skibbereen, and the emigrants' sea lanes to Liverpool, Grosse Isle and Quebec,\n        New York, Boston and Sydney, and ends with the census that measured the loss.",
+ "outcome": "By the 1851 census Ireland had 6,552,385 people against 8,175,124 in 1841, and emigration continued.",
+ "uncertainty": "The blight regions are conjectural hulls drawn around named places. Every sea lane and its emigrant group is\n        reconstructed: no departure ports, tracks or sailing dates are recorded beyond the small western harbours of the\n        coffin ships, so Galway stands for those harbours, and Cove (Queenstown from 1849, now Cobh), Dublin and Sydney are\n        assumed. The death toll is contested: the 1851 census commissioners recorded 21,770 deaths from starvation and\n        400,720 from disease and called the count incomplete; R. F. Foster gives at least 775,000, J. J. Lee at least\n        800,000 and Joel Mokyr 1.1 to 1.5 million for 1846 to 1851; the true figure likely lies between half a million and 1.5 million, and the most widely accepted estimate is one million.\n        Grosse Isle deaths are given as over 5,000, or as over 3,000 on the island with over 5,000 buried there. Police\n        recorded almost 250,000 people evicted in 1849 to 1854, an underestimate according to James S. Donnelly Jr., who\n        puts the total with \"voluntary\" surrenders over 1846 to 1854 almost certainly above half a million; unsourced figures\n        give 90,000 driven off the land in 1849, 104,000 in 1850 and some 50,000 families evicted in 1849 to 1854.\n        Emigration totals vary by period: 1.5 to 2 million by 1854, at least 2.1 million in 1845 to 1855. The Gregory\n        clause's limit is given both as more than and as at least a quarter acre.",
  "legend": [
   {
    "swatch": "#15803d",
@@ -87,7 +87,7 @@
    "id": "emaus",
    "side": "irl",
    "kind": "group",
-   "label": "Emigrants to Sydney"
+   "label": "Emigrants to Australia"
   }
  ],
  "features": [
@@ -136,7 +136,7 @@
   {
    "id": "cobh",
    "kind": "port",
-   "label": "Cobh",
+   "label": "Cove (Cobh)",
    "at": [
     -8.297,
     51.851
@@ -335,171 +335,179 @@
    "id": "atlroute",
    "kind": "route",
    "route_kind": "migration",
-   "label": "Cobh to Grosse Isle and Quebec",
+   "label": "Galway to Grosse Isle and Quebec",
    "line": [
     [
-     -8.297,
-     51.851
+     -9.049,
+     53.272
     ],
     [
-     -9.543,
-     51.647
+     -9.2,
+     53.225
     ],
     [
-     -10.7775,
-     51.4299
+     -9.45,
+     53.19
     ],
     [
-     -12.0,
-     51.2
+     -9.7,
+     53.185
     ],
     [
-     -13.3442,
-     51.1023
+     -10.0,
+     53.21
     ],
     [
-     -14.6823,
-     50.9892
+     -11.4245,
+     53.073
     ],
     [
-     -16.0135,
-     50.861
+     -12.8393,
+     52.9192
     ],
     [
-     -17.3369,
-     50.7177
+     -14.2436,
+     52.7486
     ],
     [
-     -18.6519,
-     50.5595
+     -15.6365,
+     52.5616
     ],
     [
-     -19.9576,
-     50.3866
+     -17.017,
+     52.3585
     ],
     [
-     -21.2535,
-     50.1992
+     -18.3844,
+     52.1393
     ],
     [
-     -22.5389,
-     49.9975
+     -19.7379,
+     51.9045
     ],
     [
-     -23.8131,
-     49.7817
+     -21.0768,
+     51.6544
     ],
     [
-     -25.0757,
-     49.552
+     -22.4007,
+     51.3892
     ],
     [
-     -26.3261,
-     49.3088
+     -23.7089,
+     51.1093
     ],
     [
-     -27.5639,
-     49.0522
+     -25.0009,
+     50.8149
     ],
     [
-     -28.7886,
-     48.7825
+     -26.2763,
+     50.5065
+    ],
+    [
+     -27.5348,
+     50.1843
+    ],
+    [
+     -28.7761,
+     49.8487
     ],
     [
      -30.0,
-     48.5
+     49.5
     ],
     [
-     -31.2952,
-     48.4485
+     -31.3199,
+     49.3869
     ],
     [
-     -32.5873,
-     48.3824
+     -32.6333,
+     49.2589
     ],
     [
-     -33.8758,
-     48.302
+     -33.9396,
+     49.116
     ],
     [
-     -35.1598,
-     48.2071
+     -35.2379,
+     48.9585
     ],
     [
-     -36.4388,
-     48.0981
+     -36.5277,
+     48.7866
     ],
     [
-     -37.7119,
-     47.9749
+     -37.8084,
+     48.6003
     ],
     [
-     -38.9787,
-     47.8377
+     -39.0793,
+     48.3999
     ],
     [
-     -40.2385,
-     47.6867
+     -40.3398,
+     48.1857
     ],
     [
-     -41.4906,
-     47.5219
+     -41.5895,
+     47.9578
     ],
     [
-     -42.7346,
-     47.3437
+     -42.828,
+     47.7165
     ],
     [
-     -43.9699,
-     47.152
+     -44.0547,
+     47.4619
     ],
     [
-     -45.196,
-     46.9472
+     -45.2693,
+     47.1944
     ],
     [
-     -46.4125,
-     46.7293
+     -46.4714,
+     46.9142
     ],
     [
-     -47.6189,
-     46.4987
+     -47.6607,
+     46.6216
     ],
     [
-     -48.8149,
-     46.2555
+     -48.837,
+     46.3168
     ],
     [
      -50.0,
      46.0
     ],
     [
-     -51.1609,
-     46.205
+     -51.1916,
+     46.115
     ],
     [
-     -52.3303,
-     46.3982
+     -52.3879,
+     46.2176
     ],
     [
-     -53.5077,
-     46.5794
+     -53.5884,
+     46.3077
     ],
     [
-     -54.6928,
-     46.7484
+     -54.7927,
+     46.3852
     ],
     [
-     -55.885,
-     46.9051
+     -56.0,
+     46.45
     ],
     [
-     -57.084,
-     47.0493
+     -57.1543,
+     46.7451
     ],
     [
-     -58.2891,
-     47.181
+     -58.3211,
+     47.0286
     ],
     [
      -59.5,
@@ -554,6 +562,30 @@
      47.028
     ],
     [
+     -70.8,
+     46.96
+    ],
+    [
+     -70.9,
+     46.91
+    ],
+    [
+     -70.97,
+     46.875
+    ],
+    [
+     -71.02,
+     46.858
+    ],
+    [
+     -71.15,
+     46.856
+    ],
+    [
+     -71.2,
+     46.83
+    ],
+    [
      -71.224,
      46.816
     ]
@@ -565,19 +597,39 @@
    "id": "nyroute",
    "kind": "route",
    "route_kind": "migration",
-   "label": "Cobh to New York",
+   "label": "Cove to New York",
    "line": [
     [
      -8.297,
      51.851
     ],
     [
-     -9.543,
-     51.647
+     -8.268,
+     51.83
     ],
     [
-     -10.7775,
-     51.4299
+     -8.262,
+     51.8
+    ],
+    [
+     -8.25,
+     51.77
+    ],
+    [
+     -8.32,
+     51.66
+    ],
+    [
+     -8.6,
+     51.52
+    ],
+    [
+     -9.5,
+     51.32
+    ],
+    [
+     -10.7516,
+     51.2667
     ],
     [
      -12.0,
@@ -796,6 +848,18 @@
      40.3
     ],
     [
+     -73.97,
+     40.47
+    ],
+    [
+     -74.045,
+     40.6
+    ],
+    [
+     -74.03,
+     40.68
+    ],
+    [
      -74.006,
      40.713
     ]
@@ -881,23 +945,39 @@
    "id": "ausroute",
    "kind": "route",
    "route_kind": "migration",
-   "label": "Cobh to Sydney by the Cape",
+   "label": "Cove to Sydney by the Cape",
    "line": [
     [
      -8.297,
      51.851
     ],
     [
-     -9.2579,
-     51.2744
+     -8.268,
+     51.83
     ],
     [
-     -10.1949,
-     50.6902
+     -8.262,
+     51.8
     ],
     [
-     -11.1087,
-     50.0986
+     -8.25,
+     51.77
+    ],
+    [
+     -8.32,
+     51.66
+    ],
+    [
+     -9.272,
+     51.131
+    ],
+    [
+     -10.2022,
+     50.5945
+    ],
+    [
+     -11.1114,
+     50.0507
     ],
     [
      -12.0,
@@ -960,88 +1040,88 @@
      38.0
     ],
     [
-     -15.3813,
-     37.1911
+     -15.6116,
+     37.2573
     ],
     [
-     -15.7546,
-     36.381
+     -16.2113,
+     36.5114
     ],
     [
-     -16.1201,
-     35.5698
+     -16.7995,
+     35.7627
     ],
     [
-     -16.4783,
-     34.7574
+     -17.3767,
+     35.0111
     ],
     [
-     -16.8295,
-     33.9441
+     -17.9434,
+     34.2568
     ],
     [
-     -17.1741,
-     33.1298
+     -18.5,
+     33.5
     ],
     [
-     -17.5123,
-     32.3145
+     -18.7464,
+     32.6591
     ],
     [
-     -17.8445,
-     31.4984
+     -18.9882,
+     31.8177
     ],
     [
-     -18.171,
-     30.6814
+     -19.2256,
+     30.9759
     ],
     [
-     -18.4919,
-     29.8636
+     -19.4589,
+     30.1336
     ],
     [
-     -18.8077,
-     29.045
+     -19.6882,
+     29.2909
     ],
     [
-     -19.1184,
-     28.2257
+     -19.9138,
+     28.4479
     ],
     [
-     -19.4245,
-     27.4058
+     -20.1358,
+     27.6045
     ],
     [
-     -19.726,
-     26.5851
+     -20.3544,
+     26.7607
     ],
     [
-     -20.0232,
-     25.7639
+     -20.5698,
+     25.9166
     ],
     [
-     -20.3163,
-     24.942
+     -20.7822,
+     25.0722
     ],
     [
-     -20.6056,
-     24.1196
+     -20.9916,
+     24.2275
     ],
     [
-     -20.8912,
-     23.2967
+     -21.1982,
+     23.3825
     ],
     [
-     -21.1732,
-     22.4732
+     -21.4023,
+     22.5372
     ],
     [
-     -21.4519,
-     21.6493
+     -21.6038,
+     21.6917
     ],
     [
-     -21.7275,
-     20.8248
+     -21.803,
+     20.846
     ],
     [
      -22.0,
@@ -1708,160 +1788,184 @@
      -40.0
     ],
     [
-     111.1401,
-     -40.1596
+     111.1596,
+     -40.1343
     ],
     [
-     112.2855,
-     -40.308
+     112.3237,
+     -40.257
     ],
     [
-     113.4356,
-     -40.4451
+     113.4917,
+     -40.3679
     ],
     [
-     114.5903,
-     -40.5707
+     114.6634,
+     -40.4671
     ],
     [
-     115.7491,
-     -40.6848
+     115.8384,
+     -40.5544
     ],
     [
-     116.9117,
-     -40.7872
+     117.0162,
+     -40.6298
     ],
     [
-     118.0777,
-     -40.878
+     118.1965,
+     -40.6932
     ],
     [
-     119.2466,
-     -40.957
+     119.3788,
+     -40.7446
     ],
     [
-     120.4182,
-     -41.0241
+     120.5627,
+     -40.7838
     ],
     [
-     121.5919,
-     -41.0794
+     121.7478,
+     -40.811
     ],
     [
-     122.7674,
-     -41.1227
+     122.9336,
+     -40.826
     ],
     [
-     123.9443,
-     -41.1541
+     124.1198,
+     -40.8289
     ],
     [
-     125.122,
-     -41.1735
+     125.3059,
+     -40.8196
     ],
     [
-     126.3003,
-     -41.1809
+     126.4914,
+     -40.7982
     ],
     [
-     127.4785,
-     -41.1762
+     127.6759,
+     -40.7647
     ],
     [
-     128.6564,
-     -41.1596
+     128.859,
+     -40.7191
     ],
     [
-     129.8335,
-     -41.131
+     130.0403,
+     -40.6614
     ],
     [
-     131.0094,
-     -41.0904
+     131.2194,
+     -40.5917
     ],
     [
-     132.1835,
-     -41.0379
+     132.3957,
+     -40.51
     ],
     [
-     133.3556,
-     -40.9734
+     133.569,
+     -40.4165
     ],
     [
-     134.5252,
-     -40.8972
+     134.7389,
+     -40.3111
     ],
     [
-     135.6919,
-     -40.8091
+     135.9048,
+     -40.1939
     ],
     [
-     136.8553,
-     -40.7093
+     137.0666,
+     -40.0651
     ],
     [
-     138.015,
-     -40.5979
+     138.2238,
+     -39.9248
     ],
     [
-     139.1707,
-     -40.4749
+     139.376,
+     -39.773
     ],
     [
-     140.3219,
-     -40.3405
+     140.523,
+     -39.6098
     ],
     [
-     141.4684,
-     -40.1947
+     141.6645,
+     -39.4355
     ],
     [
-     142.6097,
-     -40.0376
+     142.8,
+     -39.25
     ],
     [
-     143.7457,
-     -39.8694
+     143.7239,
+     -39.286
     ],
     [
-     144.8758,
-     -39.6901
+     144.6487,
+     -39.3146
     ],
     [
-     146.0,
-     -39.5
+     145.5741,
+     -39.336
     ],
     [
-     146.7802,
-     -38.9288
+     146.5,
+     -39.35
     ],
     [
-     147.5478,
-     -38.3526
+     147.0516,
+     -39.1513
     ],
     [
-     148.3033,
-     -37.7714
+     147.6,
+     -38.95
     ],
     [
-     149.0469,
-     -37.1854
+     148.1023,
+     -38.6261
     ],
     [
-     149.779,
-     -36.5949
+     148.6,
+     -38.3
+    ],
+    [
+     149.6,
+     -38.0
+    ],
+    [
+     150.3,
+     -37.6
+    ],
+    [
+     150.401,
+     -36.8
     ],
     [
      150.5,
      -36.0
     ],
     [
-     150.7408,
-     -35.2898
+     151.0,
+     -35.2
     ],
     [
-     150.9774,
-     -34.5791
+     151.176,
+     -34.7501
+    ],
+    [
+     151.35,
+     -34.3
+    ],
+    [
+     151.35,
+     -33.84
+    ],
+    [
+     151.25,
+     -33.845
     ],
     [
      151.21,
@@ -1930,7 +2034,7 @@
    "id": "blightall",
    "kind": "region",
    "region_kind": "affected",
-   "label": "Blight across the island, 1845–1849",
+   "label": "Blight across the island",
    "area": [
     [
      -8.3107,
@@ -2062,7 +2166,7 @@
    "id": "blight-arrives",
    "title": "Blight reaches Ireland",
    "time": "August–September 1845",
-   "narrative": "In the summer of 1845 a rot new to Europe moved through the potato fields of Belgium, the Netherlands, northern France and southern England. The Gardeners' Chronicle reported a blight of unusual character on the Isle of Wight on 16 August, and on 13 September announced that the potato murrain had declared itself in Ireland. Dublin papers spoke of the disease especially in the north. London stayed hopeful: reports conflicted, and Peel dismissed Irish news as prone to exaggeration. The blight was a European event, but only Ireland had millions living on one crop.",
+   "narrative": "In the summer of 1845 a rot new to Europe moved through the potato fields of Belgium, the Netherlands, northern France and southern England. The Gardeners' Chronicle reported a blight of unusual character on the Isle of Wight on 16 August. On 11 September the Freeman's Journal reported the disease in Irish potatoes, especially in the north, and on 13 September the Gardeners' Chronicle announced that the potato murrain had declared itself in Ireland. The government in London stayed optimistic for some weeks, as the reports it received conflicted. The blight was a European event, but in Ireland absentee landlordism and dependence on a single crop made its impact far greater.",
    "date": {
     "year": 1845,
     "month": 8,
@@ -2105,7 +2209,7 @@
    "id": "first-failure",
    "title": "The harvest rots",
    "time": "October–November 1845",
-   "narrative": "Only at harvest in October did the scale of the loss show. Estimates put the destroyed crop at between a third and a half of the acreage under potatoes, and the Dublin Mansion House relief committee declared on 19 November that well over a third had gone. Peel's government acted quickly, secretly buying maize and cornmeal worth 100,000 pounds to hold prices down. Historians judge this first response prompt and fairly successful, because the loss was severe but not yet total, and the next season would show how much that had mattered.",
+   "narrative": "Only at harvest in October did the scale of the loss show. In mid-October Peel wrote that he found the reports very alarming, but allayed his fears by citing a tendency to exaggeration in Irish news. Estimates put the destroyed crop at between a third and a half of the cultivated acreage, and the Dublin Mansion House relief committee declared on 19 November that well over a third of the potato crop had gone. That month Peel secretly bought maize and cornmeal worth 100,000 pounds from America; the first shipment reached Ireland only in February 1846. The historian F. S. L. Lyons called this response to the early, less severe phase of the famine prompt and relatively successful.",
    "date": {
     "year": 1845,
     "month": 10,
@@ -2147,7 +2251,7 @@
    "id": "black-1846",
    "title": "Three quarters lost",
    "time": "Summer–autumn 1846",
-   "narrative": "The blight returned in 1846 and took about three quarters of the harvest. This time the first recorded deaths from starvation came in the autumn, and hunger fell hardest on the west, where over three million people depended wholly on the potato. Peel's successor Russell and his Whig ministry trusted the market to bring in food, refused to stop grain leaving Ireland and wound down the earlier relief. Public works, begun as the substitute, employed between a third and half a million people by December 1846 and proved almost impossible to administer.",
+   "narrative": "The blight returned in 1846 and took about three quarters of the harvest. According to Cormac Ó Gráda, the first deaths from starvation were recorded that autumn. Over three million Irish people depended wholly on the potato, and hunger and famine were widespread. Peel's successor Russell and his Whig ministry trusted the market to bring in food, refused to interfere with the movement of food to England and halted the earlier relief. Their new public works employed between a third and half a million people by December 1846 but proved impossible to administer effectively.",
    "date": {
     "year": 1846,
     "end": {
@@ -2174,9 +2278,6 @@
     "blightall": {
      "active": true
     },
-    "westhit": {
-     "active": true
-    },
     "westport": {
      "active": true
     }
@@ -2186,7 +2287,7 @@
    "id": "winter-1846",
    "title": "Skibbereen and the soup kitchens",
    "time": "December 1846 – March 1847",
-   "narrative": "Winter 1846 to 1847 was among the worst of the famine, and Skibbereen in County Cork became its byword. Relief initiatives born there inspired the British Relief Association, founded on 1 January 1847, and the Queen's Letters that raised money in Britain, America and Australia. The Society of Friends stepped in where state aid had stopped. In January 1847 the government abandoned non-interference for a mix of workhouse relief and soup kitchens, which meant admitting that the earlier policy had failed. Landlords, charged for the poor rate, started to evict.",
+   "narrative": "Skibbereen in West Cork was one of the areas hardest hit in the winter of 1846 to 1847, and initiatives that began there inspired British relief efforts, among them the British Relief Association, the Queen's Letters and the government's soup kitchens. Founded on 1 January 1847, the Association raised money in England, America and Australia, helped by a Queen's Letter from Victoria. The Society of Friends tried to fill the gap left by the end of government relief. In January 1847 the government, realising that non-interference had failed, turned to a mix of workhouse relief and soup kitchens. The cost of the Poor Law fell mainly on local landlords, some of whom tried to reduce it by evicting their tenants, and the great mass of evictions came in 1847.",
    "date": {
     "year": 1846,
     "month": 12,
@@ -2212,6 +2313,9 @@
    "features": {
     "skibbereen": {
      "active": true
+    },
+    "westhit": {
+     "active": true
     }
    }
   },
@@ -2219,7 +2323,7 @@
    "id": "to-liverpool",
    "title": "Across the Irish Sea",
    "time": "1847 and after",
-   "narrative": "The nearest refuge was Britain. Short-distance emigrants, mostly to England, Scotland and South Wales, may number 200,000 or more, and Liverpool took the greater share. By the 1851 census at least a quarter of its people had been born in Ireland. The port that handled the crossing was to be called Ireland's second capital, and in 1885 it returned an Irish nationalist to Parliament, T. P. O'Connor, and went on re-electing him unopposed until he died in 1929. Many who landed there had no money to travel further, so the city absorbed them as it was.",
+   "narrative": "Short-distance emigrants, mainly to Britain, may have numbered 200,000 or more, and England, Scotland and South Wales were among the main destinations of the famine years. Liverpool saw a particularly strong influx: by 1851 at least a quarter of its people were Irish-born. The city came to be nicknamed Ireland's second capital, and in 1885 it became the only place outside Ireland to elect an Irish nationalist to Parliament, T. P. O'Connor, re-electing him unopposed until he died in 1929. The newcomers would heavily influence the city's identity and culture.",
    "positions": {
     "emliv": {
      "at": [
@@ -2313,7 +2417,7 @@
    "id": "grosse-ile",
    "title": "Fever ships to Quebec",
    "time": "1847",
-   "narrative": "More than 100,000 Irish sailed for Canada in 1847, and an estimated one in five died of disease or hunger. Canada could not shut its ports to them, because it belonged to the Empire, and cheap passage was to be had in the holds of timber ships returning empty. The overcrowded, poorly provisioned craft that left small western harbours were known as coffin ships. Quarantine fell on Grosse Isle in the St Lawrence below Quebec City, where over 5,000 died. Toronto, with fewer than 20,000 people, received 38,000 Irish that year.",
+   "narrative": "More than 100,000 Irish sailed for Canada in 1847, and an estimated one in five died of disease and malnutrition. Canada could not close its ports to Irish ships, because it was part of the British Empire, and emigrants could get cheap passage in the holds of timber ships returning empty. Overcrowded, poorly maintained and badly provisioned vessels known as coffin ships sailed from small, unregulated harbours in the west of Ireland, and mortality was high. Ships were quarantined at Grosse Isle, an island in the St Lawrence near Quebec City, where thousands died. Toronto, with fewer than 20,000 people, received 38,000 Irish that year.",
    "positions": {
     "emcan": {
      "at": [
@@ -2328,20 +2432,36 @@
      "type": "sail",
      "path": [
       [
-       -8.297,
-       51.851
+       -9.049,
+       53.272
       ],
       [
-       -12.0,
-       51.2
+       -9.2,
+       53.225
+      ],
+      [
+       -9.45,
+       53.19
+      ],
+      [
+       -9.7,
+       53.185
+      ],
+      [
+       -10.0,
+       53.21
       ],
       [
        -30.0,
-       48.5
+       49.5
       ],
       [
        -50.0,
        46.0
+      ],
+      [
+       -56.0,
+       46.45
       ],
       [
        -59.5,
@@ -2397,400 +2517,404 @@
      "active": true,
      "line": [
       [
-       -8.297,
-       51.851
+       -9.049,
+       53.272
       ],
       [
-       -8.8324,
-       51.7652
+       -9.2,
+       53.225
       ],
       [
-       -9.3657,
-       51.6769
+       -9.45,
+       53.19
       ],
       [
-       -9.8969,
-       51.5863
+       -9.7,
+       53.185
       ],
       [
-       -10.426,
-       51.4933
+       -10.0,
+       53.21
       ],
       [
-       -10.9529,
-       51.3979
+       -10.5786,
+       53.1565
       ],
       [
-       -11.4776,
-       51.3001
+       -11.1557,
+       53.1003
       ],
       [
-       -12.0,
-       51.2
+       -11.7312,
+       53.0412
       ],
       [
-       -12.5542,
-       51.1616
+       -12.3052,
+       52.9794
       ],
       [
-       -13.1074,
-       51.1207
+       -12.8774,
+       52.9148
       ],
       [
-       -13.6597,
-       51.0771
+       -13.4479,
+       52.8475
       ],
       [
-       -14.2108,
-       51.0309
+       -14.0167,
+       52.7774
       ],
       [
-       -14.7608,
-       50.9821
+       -14.5835,
+       52.7047
       ],
       [
-       -15.3097,
-       50.9308
+       -15.1485,
+       52.6292
       ],
       [
-       -15.8573,
-       50.8769
+       -15.7114,
+       52.5511
       ],
       [
-       -16.4036,
-       50.8204
+       -16.2723,
+       52.4703
       ],
       [
-       -16.9485,
-       50.7614
+       -16.8312,
+       52.3868
       ],
       [
-       -17.4921,
-       50.6998
+       -17.3879,
+       52.3008
       ],
       [
-       -18.0342,
-       50.6358
+       -17.9424,
+       52.2121
       ],
       [
-       -18.5748,
-       50.5692
+       -18.4946,
+       52.1209
       ],
       [
-       -19.1138,
-       50.5001
+       -19.0446,
+       52.027
       ],
       [
-       -19.6513,
-       50.4286
+       -19.5922,
+       51.9307
       ],
       [
-       -20.1871,
-       50.3546
+       -20.1375,
+       51.8318
       ],
       [
-       -20.7212,
-       50.2781
+       -20.6803,
+       51.7304
       ],
       [
-       -21.2535,
-       50.1992
+       -21.2207,
+       51.6265
       ],
       [
-       -21.7841,
-       50.1178
+       -21.7586,
+       51.5201
       ],
       [
-       -22.3128,
-       50.0341
+       -22.2939,
+       51.4113
       ],
       [
-       -22.8397,
-       49.9479
+       -22.8267,
+       51.3
       ],
       [
-       -23.3647,
-       49.8594
+       -23.3569,
+       51.1864
       ],
       [
-       -23.8877,
-       49.7685
+       -23.8844,
+       51.0703
       ],
       [
-       -24.4087,
-       49.6753
+       -24.4093,
+       50.9519
       ],
       [
-       -24.9278,
-       49.5798
+       -24.9314,
+       50.8312
       ],
       [
-       -25.4447,
-       49.4819
+       -25.4509,
+       50.7081
       ],
       [
-       -25.9596,
-       49.3817
+       -25.9676,
+       50.5828
       ],
       [
-       -26.4724,
-       49.2793
+       -26.4815,
+       50.4551
       ],
       [
-       -26.983,
-       49.1746
+       -26.9927,
+       50.3253
       ],
       [
-       -27.4914,
-       49.0677
+       -27.501,
+       50.1932
       ],
       [
-       -27.9977,
-       48.9585
+       -28.0066,
+       50.0589
       ],
       [
-       -28.5017,
-       48.8471
+       -28.5092,
+       49.9224
       ],
       [
-       -29.0034,
-       48.7336
+       -29.009,
+       49.7837
       ],
       [
-       -29.5029,
-       48.6179
+       -29.506,
+       49.6429
       ],
       [
        -30.0,
-       48.5
+       49.5
       ],
       [
-       -30.5317,
-       48.4806
+       -30.5422,
+       49.4554
       ],
       [
-       -31.0629,
-       48.4588
+       -31.0834,
+       49.4083
       ],
       [
-       -31.5936,
-       48.4345
+       -31.6236,
+       49.3587
       ],
       [
-       -32.1239,
-       48.4078
+       -32.1626,
+       49.3066
       ],
       [
-       -32.6535,
-       48.3786
+       -32.7005,
+       49.2519
       ],
       [
-       -33.1825,
-       48.3471
+       -33.2371,
+       49.1948
       ],
       [
-       -33.7108,
-       48.3131
+       -33.7725,
+       49.1352
       ],
       [
-       -34.2384,
-       48.2767
+       -34.3066,
+       49.0731
       ],
       [
-       -34.7653,
-       48.2378
+       -34.8393,
+       49.0085
       ],
       [
-       -35.2912,
-       48.1966
+       -35.3706,
+       48.9416
       ],
       [
-       -35.8164,
-       48.153
+       -35.9005,
+       48.8721
       ],
       [
-       -36.3406,
-       48.107
+       -36.4288,
+       48.8003
       ],
       [
-       -36.8638,
-       48.0586
+       -36.9557,
+       48.7261
       ],
       [
-       -37.3861,
-       48.0078
+       -37.4809,
+       48.6494
       ],
       [
-       -37.9073,
-       47.9547
+       -38.0045,
+       48.5704
       ],
       [
-       -38.4274,
-       47.8992
+       -38.5265,
+       48.489
       ],
       [
-       -38.9463,
-       47.8414
+       -39.0468,
+       48.4053
       ],
       [
-       -39.4641,
-       47.7813
+       -39.5653,
+       48.3192
       ],
       [
-       -39.9807,
-       47.7188
+       -40.0821,
+       48.2308
       ],
       [
-       -40.496,
-       47.654
+       -40.5971,
+       48.1401
       ],
       [
-       -41.01,
-       47.5869
+       -41.1102,
+       48.0471
       ],
       [
-       -41.5226,
-       47.5175
+       -41.6214,
+       47.9518
       ],
       [
-       -42.0339,
-       47.4459
+       -42.1308,
+       47.8542
       ],
       [
-       -42.5438,
-       47.372
+       -42.6382,
+       47.7545
       ],
       [
-       -43.0522,
-       47.2958
+       -43.1437,
+       47.6525
       ],
       [
-       -43.5592,
-       47.2174
+       -43.6471,
+       47.5482
       ],
       [
-       -44.0646,
-       47.1367
+       -44.1486,
+       47.4418
       ],
       [
-       -44.5684,
-       47.0538
+       -44.6479,
+       47.3332
       ],
       [
-       -45.0707,
-       46.9688
+       -45.1453,
+       47.2225
       ],
       [
-       -45.5714,
-       46.8815
+       -45.6405,
+       47.1096
       ],
       [
-       -46.0704,
-       46.7921
+       -46.1336,
+       46.9945
       ],
       [
-       -46.5678,
-       46.7005
+       -46.6246,
+       46.8774
       ],
       [
-       -47.0634,
-       46.6067
+       -47.1134,
+       46.7582
       ],
       [
-       -47.5573,
-       46.5109
+       -47.6,
+       46.6369
       ],
       [
-       -48.0495,
-       46.4129
+       -48.0845,
+       46.5136
       ],
       [
-       -48.5398,
-       46.3128
+       -48.5667,
+       46.3882
       ],
       [
-       -49.0284,
-       46.2106
+       -49.0467,
+       46.2608
       ],
       [
-       -49.5151,
-       46.1063
+       -49.5245,
+       46.1314
       ],
       [
        -50.0,
        46.0
       ],
       [
-       -50.4878,
-       46.0878
+       -50.4959,
+       46.0494
       ],
       [
-       -50.9771,
-       46.1734
+       -50.9927,
+       46.0967
       ],
       [
-       -51.4679,
-       46.257
+       -51.4903,
+       46.1419
       ],
       [
-       -51.9601,
-       46.3385
+       -51.9887,
+       46.1848
       ],
       [
-       -52.4539,
-       46.4178
+       -52.4878,
+       46.2256
       ],
       [
-       -52.949,
-       46.495
+       -52.9877,
+       46.2643
       ],
       [
-       -53.4456,
-       46.5701
+       -53.4883,
+       46.3007
       ],
       [
-       -53.9435,
-       46.643
+       -53.9895,
+       46.3349
       ],
       [
-       -54.4427,
-       46.7138
+       -54.4913,
+       46.367
       ],
       [
-       -54.9432,
-       46.7824
+       -54.9937,
+       46.3969
       ],
       [
-       -55.445,
-       46.8488
+       -55.4966,
+       46.4245
       ],
       [
-       -55.948,
-       46.913
+       -56.0,
+       46.45
       ],
       [
-       -56.4521,
-       46.975
+       -56.4314,
+       46.562
       ],
       [
-       -56.9575,
-       47.0347
+       -56.8645,
+       46.6724
       ],
       [
-       -57.4639,
-       47.0923
+       -57.2995,
+       46.7812
       ],
       [
-       -57.9714,
-       47.1476
+       -57.7361,
+       46.8883
       ],
       [
-       -58.48,
-       47.2007
+       -58.1745,
+       46.9938
       ],
       [
-       -58.9895,
-       47.2515
+       -58.6147,
+       47.0976
+      ],
+      [
+       -59.0565,
+       47.1996
       ],
       [
        -59.5,
@@ -2905,8 +3029,28 @@
        47.028
       ],
       [
-       -70.9485,
-       46.9223
+       -70.8,
+       46.96
+      ],
+      [
+       -70.9,
+       46.91
+      ],
+      [
+       -70.97,
+       46.875
+      ],
+      [
+       -71.02,
+       46.858
+      ],
+      [
+       -71.15,
+       46.856
+      ],
+      [
+       -71.2,
+       46.83
       ],
       [
        -71.224,
@@ -2920,9 +3064,6 @@
     },
     "quebec": {
      "active": true
-    },
-    "cobh": {
-     "active": true
     }
    }
   },
@@ -2930,7 +3071,7 @@
    "id": "new-york-boston",
    "title": "Landfall in the American ports",
    "time": "1847–1851",
-   "narrative": "Most emigrants who chose the United States arrived penniless and stayed in the city where their ship put them. By 1850 the Irish made up about a quarter of the population of New York, Boston, Philadelphia and Baltimore. About a million people left Ireland on long voyages between 1846 and 1851, the 1851 census giving 967,952, and in the worst year roughly 250,000 went. Others took ships for Australia: here Sydney stands as the destination, and the long route south round the Cape of Good Hope is reconstructed, since the sources give no ports or tracks.",
+   "narrative": "In America most Irish became city-dwellers; with little money, many settled in the cities where their ships had landed. By 1850 the Irish made up about a quarter of the population of New York, Boston, Philadelphia and Baltimore. There were about a million long-distance emigrants between 1846 and 1851, mainly to North America; the 1851 census gives 967,952. During the worst of the famine about 250,000 left in a single year, and western Ireland saw the most emigrants. Others went to Australia.",
    "positions": {
     "emus": {
      "at": [
@@ -2955,6 +3096,30 @@
        51.851
       ],
       [
+       -8.268,
+       51.83
+      ],
+      [
+       -8.262,
+       51.8
+      ],
+      [
+       -8.25,
+       51.77
+      ],
+      [
+       -8.32,
+       51.66
+      ],
+      [
+       -8.6,
+       51.52
+      ],
+      [
+       -9.5,
+       51.32
+      ],
+      [
        -12.0,
        51.2
       ],
@@ -2975,6 +3140,18 @@
        40.3
       ],
       [
+       -73.97,
+       40.47
+      ],
+      [
+       -74.045,
+       40.6
+      ],
+      [
+       -74.03,
+       40.68
+      ],
+      [
        -74.006,
        40.713
       ]
@@ -2990,12 +3167,32 @@
        51.851
       ],
       [
+       -8.268,
+       51.83
+      ],
+      [
+       -8.262,
+       51.8
+      ],
+      [
+       -8.25,
+       51.77
+      ],
+      [
+       -8.32,
+       51.66
+      ],
+      [
        -12.0,
        49.5
       ],
       [
        -15.0,
        38.0
+      ],
+      [
+       -18.5,
+       33.5
       ],
       [
        -22.0,
@@ -3022,12 +3219,48 @@
        -40.0
       ],
       [
-       146.0,
-       -39.5
+       142.8,
+       -39.25
+      ],
+      [
+       146.5,
+       -39.35
+      ],
+      [
+       147.6,
+       -38.95
+      ],
+      [
+       148.6,
+       -38.3
+      ],
+      [
+       149.6,
+       -38.0
+      ],
+      [
+       150.3,
+       -37.6
       ],
       [
        150.5,
        -36.0
+      ],
+      [
+       151.0,
+       -35.2
+      ],
+      [
+       151.35,
+       -34.3
+      ],
+      [
+       151.35,
+       -33.84
+      ],
+      [
+       151.25,
+       -33.845
       ],
       [
        151.21,
@@ -3043,6 +3276,13 @@
      "year": 1851,
      "month": 12
     }
+   },
+   "camera": {
+    "center": [
+     38.0,
+     5.0
+    ],
+    "zoom": 1.0
    },
    "entities": [
     {
@@ -3060,28 +3300,48 @@
        51.851
       ],
       [
-       -8.8324,
-       51.7652
+       -8.268,
+       51.83
       ],
       [
-       -9.3657,
-       51.6769
+       -8.262,
+       51.8
       ],
       [
-       -9.8969,
-       51.5863
+       -8.25,
+       51.77
       ],
       [
-       -10.426,
-       51.4933
+       -8.32,
+       51.66
       ],
       [
-       -10.9529,
-       51.3979
+       -8.6,
+       51.52
       ],
       [
-       -11.4776,
-       51.3001
+       -9.051,
+       51.4209
+      ],
+      [
+       -9.5,
+       51.32
+      ],
+      [
+       -10.001,
+       51.3003
+      ],
+      [
+       -10.5015,
+       51.2784
+      ],
+      [
+       -11.0016,
+       51.2544
+      ],
+      [
+       -11.5011,
+       51.2283
       ],
       [
        -12.0,
@@ -3600,8 +3860,20 @@
        40.3
       ],
       [
-       -73.7522,
-       40.5068
+       -73.7347,
+       40.3852
+      ],
+      [
+       -73.97,
+       40.47
+      ],
+      [
+       -74.045,
+       40.6
+      ],
+      [
+       -74.03,
+       40.68
       ],
       [
        -74.006,
@@ -3762,40 +4034,52 @@
        51.851
       ],
       [
-       -8.6843,
-       51.6213
+       -8.268,
+       51.83
       ],
       [
-       -9.0677,
-       51.3904
+       -8.262,
+       51.8
       ],
       [
-       -9.4472,
-       51.1582
+       -8.25,
+       51.77
       ],
       [
-       -9.8229,
-       50.9248
+       -8.32,
+       51.66
       ],
       [
-       -10.1949,
-       50.6902
+       -8.7458,
+       51.4259
       ],
       [
-       -10.5631,
-       50.4544
+       -9.1673,
+       51.1902
       ],
       [
-       -10.9277,
-       50.2175
+       -9.5844,
+       50.953
       ],
       [
-       -11.2887,
-       49.9794
+       -9.9973,
+       50.7144
       ],
       [
-       -11.6461,
-       49.7402
+       -10.406,
+       50.4743
+      ],
+      [
+       -10.8106,
+       50.2328
+      ],
+      [
+       -11.2111,
+       49.9899
+      ],
+      [
+       -11.6075,
+       49.7456
       ],
       [
        -12.0,
@@ -3934,212 +4218,216 @@
        38.0
       ],
       [
-       -15.1593,
-       37.6644
+       -15.2461,
+       37.7033
       ],
       [
-       -15.3172,
-       37.3285
+       -15.4903,
+       37.4061
       ],
       [
-       -15.4736,
-       36.9925
+       -15.7325,
+       37.1083
       ],
       [
-       -15.6287,
-       36.6563
+       -15.9728,
+       36.8101
       ],
       [
-       -15.7824,
-       36.3198
+       -16.2113,
+       36.5114
       ],
       [
-       -15.9348,
-       35.9832
+       -16.4479,
+       36.2123
       ],
       [
-       -16.0859,
-       35.6463
+       -16.6828,
+       35.9126
       ],
       [
-       -16.2358,
-       35.3093
+       -16.9158,
+       35.6126
       ],
       [
-       -16.3844,
-       34.9721
+       -17.1471,
+       35.312
       ],
       [
-       -16.5318,
-       34.6347
+       -17.3767,
+       35.0111
       ],
       [
-       -16.6779,
-       34.2972
+       -17.6046,
+       34.7097
       ],
       [
-       -16.823,
-       33.9594
+       -17.8309,
+       34.4079
       ],
       [
-       -16.9668,
-       33.6215
+       -18.0555,
+       34.1057
       ],
       [
-       -17.1096,
-       33.2835
+       -18.2785,
+       33.803
       ],
       [
-       -17.2512,
-       32.9453
+       -18.5,
+       33.5
       ],
       [
-       -17.3918,
-       32.6069
+       -18.6017,
+       33.1551
       ],
       [
-       -17.5313,
-       32.2683
+       -18.7025,
+       32.8101
       ],
       [
-       -17.6698,
-       31.9296
+       -18.8026,
+       32.465
       ],
       [
-       -17.8072,
-       31.5908
+       -18.9019,
+       32.1198
       ],
       [
-       -17.9437,
-       31.2518
+       -19.0005,
+       31.7745
       ],
       [
-       -18.0791,
-       30.9127
+       -19.0983,
+       31.4292
       ],
       [
-       -18.2137,
-       30.5734
+       -19.1954,
+       31.0838
       ],
       [
-       -18.3472,
-       30.234
+       -19.2918,
+       30.7383
       ],
       [
-       -18.4799,
-       29.8945
+       -19.3876,
+       30.3928
       ],
       [
-       -18.6117,
-       29.5548
+       -19.4826,
+       30.0472
       ],
       [
-       -18.7425,
-       29.215
+       -19.577,
+       29.7015
       ],
       [
-       -18.8726,
-       28.875
+       -19.6707,
+       29.3558
       ],
       [
-       -19.0017,
-       28.535
+       -19.7638,
+       29.01
       ],
       [
-       -19.1301,
-       28.1948
+       -19.8563,
+       28.6641
       ],
       [
-       -19.2576,
-       27.8545
+       -19.9482,
+       28.3182
       ],
       [
-       -19.3843,
-       27.5141
+       -20.0395,
+       27.9722
       ],
       [
-       -19.5102,
-       27.1736
+       -20.1302,
+       27.6261
       ],
       [
-       -19.6354,
-       26.833
+       -20.2203,
+       27.28
       ],
       [
-       -19.7598,
-       26.4922
+       -20.3099,
+       26.9338
       ],
       [
-       -19.8835,
-       26.1514
+       -20.3989,
+       26.5876
       ],
       [
-       -20.0065,
-       25.8104
+       -20.4874,
+       26.2413
       ],
       [
-       -20.1287,
-       25.4693
+       -20.5753,
+       25.895
       ],
       [
-       -20.2503,
-       25.1282
+       -20.6627,
+       25.5486
       ],
       [
-       -20.3712,
-       24.7869
+       -20.7497,
+       25.2021
       ],
       [
-       -20.4914,
-       24.4456
+       -20.8361,
+       24.8556
       ],
       [
-       -20.611,
-       24.1041
+       -20.9221,
+       24.5091
       ],
       [
-       -20.73,
-       23.7626
+       -21.0076,
+       24.1625
       ],
       [
-       -20.8483,
-       23.4209
+       -21.0926,
+       23.8159
       ],
       [
-       -20.966,
-       23.0792
+       -21.1772,
+       23.4692
       ],
       [
-       -21.0831,
-       22.7374
+       -21.2613,
+       23.1225
       ],
       [
-       -21.1996,
-       22.3955
+       -21.345,
+       22.7757
       ],
       [
-       -21.3156,
-       22.0535
+       -21.4282,
+       22.4289
       ],
       [
-       -21.431,
-       21.7115
+       -21.5111,
+       22.082
       ],
       [
-       -21.5458,
-       21.3693
+       -21.5935,
+       21.7351
       ],
       [
-       -21.6602,
-       21.0271
+       -21.6756,
+       21.3882
       ],
       [
-       -21.7739,
-       20.6848
+       -21.7573,
+       21.0412
       ],
       [
-       -21.8872,
-       20.3424
+       -21.8385,
+       20.6942
+      ],
+      [
+       -21.9195,
+       20.3471
       ],
       [
        -22.0,
@@ -5778,398 +6066,425 @@
        -40.0
       ],
       [
-       110.4584,
-       -40.0656
+       110.4633,
+       -40.0551
       ],
       [
-       110.9176,
-       -40.1294
+       110.9273,
+       -40.1084
       ],
       [
-       111.3777,
-       -40.1914
+       111.3921,
+       -40.1598
       ],
       [
-       111.8386,
-       -40.2516
+       111.8575,
+       -40.2093
       ],
       [
-       112.3004,
-       -40.3099
+       112.3237,
+       -40.257
       ],
       [
-       112.7629,
-       -40.3664
+       112.7904,
+       -40.3028
       ],
       [
-       113.2262,
-       -40.421
+       113.2578,
+       -40.3467
       ],
       [
-       113.6902,
-       -40.4738
+       113.7258,
+       -40.3887
       ],
       [
-       114.1549,
-       -40.5248
+       114.1943,
+       -40.4289
       ],
       [
-       114.6203,
-       -40.5738
+       114.6634,
+       -40.4671
       ],
       [
-       115.0864,
+       115.133,
+       -40.5035
+      ],
+      [
+       115.6031,
+       -40.5379
+      ],
+      [
+       116.0737,
+       -40.5705
+      ],
+      [
+       116.5448,
+       -40.6011
+      ],
+      [
+       117.0162,
+       -40.6298
+      ],
+      [
+       117.488,
+       -40.6566
+      ],
+      [
+       117.9602,
+       -40.6815
+      ],
+      [
+       118.4328,
+       -40.7045
+      ],
+      [
+       118.9056,
+       -40.7255
+      ],
+      [
+       119.3788,
+       -40.7446
+      ],
+      [
+       119.8522,
+       -40.7617
+      ],
+      [
+       120.3258,
+       -40.777
+      ],
+      [
+       120.7996,
+       -40.7902
+      ],
+      [
+       121.2736,
+       -40.8016
+      ],
+      [
+       121.7478,
+       -40.811
+      ],
+      [
+       122.2221,
+       -40.8185
+      ],
+      [
+       122.6964,
+       -40.824
+      ],
+      [
+       123.1709,
+       -40.8276
+      ],
+      [
+       123.6453,
+       -40.8292
+      ],
+      [
+       124.1198,
+       -40.8289
+      ],
+      [
+       124.5943,
+       -40.8267
+      ],
+      [
+       125.0687,
+       -40.8225
+      ],
+      [
+       125.543,
+       -40.8163
+      ],
+      [
+       126.0173,
+       -40.8083
+      ],
+      [
+       126.4914,
+       -40.7982
+      ],
+      [
+       126.9653,
+       -40.7863
+      ],
+      [
+       127.4391,
+       -40.7724
+      ],
+      [
+       127.9127,
+       -40.7565
+      ],
+      [
+       128.386,
+       -40.7388
+      ],
+      [
+       128.859,
+       -40.7191
+      ],
+      [
+       129.3318,
+       -40.6974
+      ],
+      [
+       129.8042,
+       -40.6739
+      ],
+      [
+       130.2763,
+       -40.6484
+      ],
+      [
+       130.748,
        -40.621
       ],
       [
-       115.5532,
-       -40.6663
+       131.2194,
+       -40.5917
       ],
       [
-       116.0206,
-       -40.7098
+       131.6902,
+       -40.5604
       ],
       [
-       116.4885,
-       -40.7513
+       132.1607,
+       -40.5273
       ],
       [
-       116.9571,
-       -40.791
+       132.6306,
+       -40.4923
       ],
       [
-       117.4262,
-       -40.8288
+       133.1001,
+       -40.4553
       ],
       [
-       117.8958,
-       -40.8646
+       133.569,
+       -40.4165
       ],
       [
-       118.3659,
-       -40.8986
+       134.0374,
+       -40.3757
       ],
       [
-       118.8364,
-       -40.9306
+       134.5052,
+       -40.3331
       ],
       [
-       119.3074,
-       -40.9608
+       134.9724,
+       -40.2886
       ],
       [
-       119.7789,
-       -40.989
+       135.4389,
+       -40.2422
       ],
       [
-       120.2507,
-       -41.0153
+       135.9048,
+       -40.1939
       ],
       [
-       120.7229,
-       -41.0396
+       136.3701,
+       -40.1438
       ],
       [
-       121.1954,
-       -41.0621
+       136.8346,
+       -40.0918
       ],
       [
-       121.6682,
-       -41.0826
+       137.2984,
+       -40.038
       ],
       [
-       122.1413,
-       -41.1011
+       137.7615,
+       -39.9823
       ],
       [
-       122.6147,
-       -41.1178
+       138.2238,
+       -39.9248
       ],
       [
-       123.0883,
-       -41.1325
+       138.6853,
+       -39.8654
       ],
       [
-       123.5621,
-       -41.1452
+       139.146,
+       -39.8043
       ],
       [
-       124.036,
-       -41.156
+       139.6059,
+       -39.7413
       ],
       [
-       124.5101,
-       -41.1649
+       140.0649,
+       -39.6765
       ],
       [
-       124.9843,
-       -41.1718
+       140.523,
+       -39.6098
       ],
       [
-       125.4586,
-       -41.1768
+       140.9803,
+       -39.5414
       ],
       [
-       125.933,
-       -41.1798
+       141.4366,
+       -39.4712
       ],
       [
-       126.4074,
-       -41.1809
+       141.892,
+       -39.3993
       ],
       [
-       126.8818,
-       -41.1801
+       142.3465,
+       -39.3255
       ],
       [
-       127.3561,
-       -41.1773
+       142.8,
+       -39.25
       ],
       [
-       127.8304,
-       -41.1725
+       143.2618,
+       -39.2689
       ],
       [
-       128.3047,
-       -41.1658
+       143.7239,
+       -39.286
       ],
       [
-       128.7788,
-       -41.1572
+       144.1862,
+       -39.3012
       ],
       [
-       129.2527,
-       -41.1466
+       144.6487,
+       -39.3146
       ],
       [
-       129.7266,
-       -41.1341
+       145.1113,
+       -39.3262
       ],
       [
-       130.2002,
-       -41.1196
+       145.5741,
+       -39.336
       ],
       [
-       130.6736,
-       -41.1032
+       146.037,
+       -39.3439
       ],
       [
-       131.1467,
-       -41.0849
+       146.5,
+       -39.35
       ],
       [
-       131.6196,
-       -41.0646
+       146.8681,
+       -39.2178
       ],
       [
-       132.0921,
-       -41.0424
+       147.2347,
+       -39.0845
       ],
       [
-       132.5643,
-       -41.0182
+       147.6,
+       -38.95
       ],
       [
-       133.0362,
-       -40.9922
+       147.9354,
+       -38.7343
       ],
       [
-       133.5077,
-       -40.9642
+       148.2687,
+       -38.5176
       ],
       [
-       133.9787,
-       -40.9343
+       148.6,
+       -38.3
       ],
       [
-       134.4494,
-       -40.9025
+       148.9342,
+       -38.2009
       ],
       [
-       134.9195,
-       -40.8687
+       149.2676,
+       -38.1009
       ],
       [
-       135.3892,
-       -40.8331
+       149.6,
+       -38.0
       ],
       [
-       135.8583,
-       -40.7956
+       149.9509,
+       -37.8005
       ],
       [
-       136.3269,
-       -40.7561
+       150.3,
+       -37.6
       ],
       [
-       136.795,
-       -40.7148
+       150.3407,
+       -37.28
       ],
       [
-       137.2624,
-       -40.6716
+       150.381,
+       -36.96
       ],
       [
-       137.7292,
-       -40.6265
+       150.421,
+       -36.64
       ],
       [
-       138.1954,
-       -40.5795
-      ],
-      [
-       138.6609,
-       -40.5306
-      ],
-      [
-       139.1258,
-       -40.4799
-      ],
-      [
-       139.5899,
-       -40.4274
-      ],
-      [
-       140.0532,
-       -40.3729
-      ],
-      [
-       140.5158,
-       -40.3167
-      ],
-      [
-       140.9777,
-       -40.2585
-      ],
-      [
-       141.4387,
-       -40.1986
-      ],
-      [
-       141.8989,
-       -40.1368
-      ],
-      [
-       142.3582,
-       -40.0732
-      ],
-      [
-       142.8167,
-       -40.0078
-      ],
-      [
-       143.2743,
-       -39.9406
-      ],
-      [
-       143.7309,
-       -39.8716
-      ],
-      [
-       144.1867,
-       -39.8008
-      ],
-      [
-       144.6415,
-       -39.7283
-      ],
-      [
-       145.0953,
-       -39.6539
-      ],
-      [
-       145.5482,
-       -39.5779
-      ],
-      [
-       146.0,
-       -39.5
-      ],
-      [
-       146.3359,
-       -39.2559
-      ],
-      [
-       146.6695,
-       -39.0108
-      ],
-      [
-       147.0007,
-       -38.7647
-      ],
-      [
-       147.3297,
-       -38.5177
-      ],
-      [
-       147.6565,
-       -38.2698
-      ],
-      [
-       147.981,
-       -38.0211
-      ],
-      [
-       148.3033,
-       -37.7714
-      ],
-      [
-       148.6234,
-       -37.5208
-      ],
-      [
-       148.9414,
-       -37.2694
-      ],
-      [
-       149.2572,
-       -37.0172
-      ],
-      [
-       149.571,
-       -36.7641
-      ],
-      [
-       149.8827,
-       -36.5102
-      ],
-      [
-       150.1924,
-       -36.2555
+       150.4607,
+       -36.32
       ],
       [
        150.5,
        -36.0
       ],
       [
-       150.6037,
-       -35.6957
+       150.6678,
+       -35.7336
       ],
       [
-       150.7067,
-       -35.3913
+       150.8344,
+       -35.4669
       ],
       [
-       150.8088,
-       -35.0868
+       151.0,
+       -35.2
       ],
       [
-       150.9102,
-       -34.7822
+       151.1175,
+       -34.9001
       ],
       [
-       151.0109,
-       -34.4776
+       151.2342,
+       -34.6001
       ],
       [
-       151.1108,
-       -34.1728
+       151.35,
+       -34.3
+      ],
+      [
+       151.35,
+       -34.07
+      ],
+      [
+       151.35,
+       -33.84
+      ],
+      [
+       151.25,
+       -33.845
       ],
       [
        151.21,
        -33.868
       ]
      ]
+    },
+    "cobh": {
+     "active": true
     },
     "newyork": {
      "active": true
@@ -6186,7 +6501,7 @@
    "id": "poor-law-1847",
    "title": "The Poor Law and the Gregory clause",
    "time": "June 1847",
-   "narrative": "In June 1847 the Poor Relief Act put the principle that Irish property must support Irish poverty into law, and the cost of relief fell on local landlords. The Gregory clause, named for MP William Gregory, barred anyone holding more than a quarter acre from relief, so a farmer had to surrender his land to be fed. Landlords seeking to cut their poor rates evicted: 90,000 people were driven off the land in 1849 and 104,000 in 1850. Some also offered soup in return for conversion, the practice called souperism.",
+   "narrative": "In June 1847 the Poor Relief (Ireland) Act embodied the principle, popular in Britain, that Irish property must support Irish poverty, and the cost of relief fell mainly on local landlords. Its Gregory clause, a Tory amendment named for MP William Gregory, barred anyone holding more than a quarter acre from relief, so a farmer had to surrender his land to the landlord to be fed. Together these measures drove thousands of people off the land. Some landlords also gave relief through the conversionist practice called souperism.",
    "positions": {
     "emliv": {
      "state": "hidden"
@@ -6224,7 +6539,7 @@
    "id": "ballingarry-1848",
    "title": "Rising and a third bad harvest",
    "time": "July 1848",
-   "narrative": "The potato yield in 1848 was only two thirds of the normal, so hunger continued after the near-total losses of 1846 and the few seed potatoes planted in 1847. Revolution was running across Europe that year, and in late July the Young Ireland rebellion broke out at Ballingarry in County Tipperary, the Irish strand of that year's unrest. Blight itself also fed the continental upheavals, since it had caused 100,000 deaths outside Ireland and influenced much of the unrest that culminated in the revolutions of 1848.",
+   "narrative": "Seed potatoes had been scarce in 1847 and few were sown, so hunger continued despite average yields, and in 1848 the yield was only two thirds of normal. Revolution was running across Europe that year, and on 29 July the Young Ireland rebellion, part of the wider Revolutions of 1848, was fought near Ballingarry in County Tipperary; it failed. Blight itself also fed the continental upheavals: its effect on the food supply had caused 100,000 deaths outside Ireland and influenced much of the unrest that culminated in the revolutions of 1848.",
    "date": {
     "year": 1848,
     "month": 7
@@ -6263,7 +6578,7 @@
    "id": "evictions",
    "title": "Debt, auctions and evictions",
    "time": "1849–1850",
-   "narrative": "The Incumbered Estates Act of 1849 let the creditors of indebted landlords have estates auctioned off cheaply. Rich British buyers bought them and took a harsh view of those who stayed, raising rents and clearing tenants for cattle pasture. Between 1849 and 1854 some 50,000 families were evicted. Emigration from the west continued, so the places hardest hit lost population twice over, first to death and then to the emigrant ships. Between 1.5 and 2 million people left Ireland by 1854.",
+   "narrative": "The Incumbered Estates Act of 1849 let the creditors of indebted landlords have estates auctioned off at low prices. Wealthy British speculators bought them and took a harsh view of the tenants who stayed, raising rents and evicting them to create large cattle pastures. According to James S. Donnelly Jr., it is impossible to be sure how many were evicted: the police, who began counting only in 1849, recorded almost 250,000 people officially evicted between 1849 and 1854, a figure he considers an underestimate. West Clare and County Mayo were among the worst areas. By 1854 between 1.5 and 2 million Irish had left their country.",
    "date": {
     "year": 1849,
     "end": {
@@ -6295,7 +6610,7 @@
    "id": "census-1851",
    "title": "Counting the loss",
    "time": "1851–1852",
-   "narrative": "The census of 1851 counted 6,552,385 people, against 8,175,124 in 1841, a fall of over 1.5 million in ten years, when the earlier rate of growth would have given over 9 million. The commissioners recorded 21,770 deaths from starvation and 400,720 from disease, mainly fever and dysentery, and admitted the count was low: whole villages had vanished. Later estimates run from at least 775,000 to between 1 and 1.5 million deaths, and the famine ended by about 1852 with an Ireland that continued to lose people for generations.",
+   "narrative": "The census of 1851 counted 6,552,385 people, against 8,175,124 in 1841, a fall of over 1.5 million in ten years; the commissioners estimated that at the earlier rate of growth the population could have reached just over 9 million. They recorded 21,770 deaths from starvation in the previous decade and 400,720 from disease, fever above all, and acknowledged that the true number was probably higher: whole villages had been effaced. Later estimates vary: R. F. Foster gives at least 775,000 deaths and J. J. Lee at least 800,000, Joel Mokyr's county estimates run from 1.1 to 1.5 million for 1846 to 1851, and the most widely accepted figure is one million. The famine ended by about 1852, and Ireland's population went on falling for a century.",
    "date": {
     "year": 1851,
     "end": {

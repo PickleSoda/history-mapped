@@ -33,7 +33,7 @@
  },
  "intro": "The war in Europe began on 1 September 1939 when Germany invaded Poland, and ended with the German surrender of 7 and 8 May 1945. This map follows it in eighteen steps across Europe, the Mediterranean and North Africa: the conquest of Poland and the Phoney War, the fall of Norway and France and the evacuation from Dunkirk, the air battle over Britain, the desert and the Balkans, then Barbarossa, Moscow and Stalingrad in the east, El Alamein, Torch and Tunisia in the south, Kursk and Italy in 1943, and in 1944 and 1945 Normandy, Bagration, the Bulge, the Vistula-Oder offensive and the fall of Berlin. A shaded area shows the ground the Axis held as it grew and then shrank; routes show the main offensives, and the armies and fleets move with them. The Pacific war lies outside this story. The routes and shaded areas are schematic reconstructions.",
  "outcome": "The Allies won in Europe. Germany surrendered unconditionally on 7-8 May 1945 after the Red Army took Berlin; the war continued against Japan in the Pacific.",
- "uncertainty": "Every march, sea passage and front line is a schematic reconstruction through places the sources name; unlabelled bends are unplaced. The shaded Axis area is built from small hulls around named towns, not borders: it leaves out Axis allies such as Hungary, Romania, Bulgaria and Finland, and in 1940-41 and 1944 it is a rough guide to what Germany occupied or held. The Soviet area of 1939-40 is likewise a hull. Dates differ between sources: Wikidata ends Bagration on 29 August and the article on 19 August (this map uses 19 August), and the Bulge on 25 January in the article against 16 January for the repulse of the offensive. The article puts the German surrender in Italy on 29 April and the Italian campaign page on 2 May. Wikidata ends the Sicily campaign in August 1944, far later than the 1943 landings it covers; the Italy step follows the articles. Battle points are Wikidata coordinates; the Wikidata point for the Bulge is a centroid, and Normandy's is the beach at Arromanches.",
+ "uncertainty": "Every march, sea passage and front line is a schematic reconstruction through named places; unlabelled bends are unplaced. The shaded Axis area is drawn round named towns, not borders: it leaves out Axis allies such as Hungary, Romania, Bulgaria and Finland, and is only a rough guide to what Germany occupied or held. The 1939-40 Soviet area is drawn the same way. The Bulge is dated to 25 January 1945, though the offensive had been repulsed by 16 January. The German surrender in Italy is dated 29 April in one account and 2 May, when Army Group C surrendered unconditionally, in another. The Italian armistice was agreed on 3 September 1943 and announced on 8 September; it is also described as signed on 8 September. The Falaise pocket is said to have trapped 50,000 soldiers of the German 7th Army by 19 August; another account has the gap closed on 21 August, trapping 50,000 German troops while more than a third of the 7th Army escaped. German casualties in Bagration are put at around 450,000 (Glantz and House: about 450,000 combat casualties); newer estimates give 400,000-540,000 killed, missing or wounded, and Zaloga 300,000-375,000 killed, missing or captured. One account has the German 4th Army destroyed by 28 June; another has its main body crossing the Berezina from 30 June to 2 July and the entire army trapped in the Minsk encirclement. At the end of the Vistula-Oder offensive the Soviet line on the Oder was 69 km from Berlin in one account, 60 km east of it in another.",
  "legend": [
   {
    "swatch": "#4b5563",
@@ -85,6 +85,11 @@
   {
    "title": "Vistula–Oder offensive — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Vistula%E2%80%93Oder_offensive",
+   "kind": "web"
+  },
+  {
+   "title": "Warsaw Uprising — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Warsaw_Uprising",
    "kind": "web"
   }
  ],
@@ -2289,8 +2294,24 @@
      53.5502
     ],
     [
-     9.204,
-     53.7278
+     9.7,
+     53.575
+    ],
+    [
+     9.5,
+     53.66
+    ],
+    [
+     9.37,
+     53.79
+    ],
+    [
+     9.1,
+     53.87
+    ],
+    [
+     8.75,
+     53.92
     ],
     [
      8.4,
@@ -2365,16 +2386,28 @@
      63.4304
     ],
     [
-     10.8774,
-     64.2005
+     9.8,
+     63.62
     ],
     [
-     11.3872,
-     64.9689
+     9.6,
+     64.1
     ],
     [
-     11.9271,
-     65.7355
+     10.5,
+     64.8
+    ],
+    [
+     11.0417,
+     65.201
+    ],
+    [
+     11.6,
+     65.6
+    ],
+    [
+     12.042,
+     66.0507
     ],
     [
      12.5,
@@ -3984,12 +4017,8 @@
      52.6
     ],
     [
-     36.2743,
-     52.3501
-    ],
-    [
-     36.15,
-     52.1
+     36.28,
+     52.33
     ]
    ],
    "active": false,
@@ -5757,7 +5786,7 @@
    "id": "phoney-war",
    "title": "The Phoney War and Norway",
    "time": "September 1939 – June 1940",
-   "narrative": "For eight months the Western Allies and Germany scarcely fought on land. France made a cautious probe into the Saarland, Britain and France began a naval blockade, and Germany answered with U-boat warfare, the start of the Battle of the Atlantic. In the east the Soviet Union forced bases on the Baltic states and in November attacked Finland; the Winter War ended in March 1940 with Finnish concessions. On 9 April Germany struck Denmark and Norway to protect Swedish iron ore: Denmark gave in after six hours and Norway was conquered within two months despite Allied help. The failure there cost Chamberlain his office, and Churchill replaced him on 10 May.",
+   "narrative": "For eight months the Western Allies and Germany scarcely fought on land. France made a cautious probe into the Saarland, Britain and France began a naval blockade, and Germany answered with U-boat warfare, which later escalated into the Battle of the Atlantic. In the east the Soviet Union forced bases on the Baltic states and in November attacked Finland; the Winter War ended in March 1940 with Finnish concessions. On 9 April Germany struck Denmark and Norway to protect Swedish iron ore: Denmark gave in after six hours and Norway was conquered within two months despite Allied help. The failure there cost Chamberlain his office, and Churchill replaced him on 10 May.",
    "positions": {
     "german-poland": {
      "state": "hidden"
@@ -5868,7 +5897,7 @@
     {
      "name": "Phoney War",
      "wikidata": "Q190882",
-     "role": "September 1939 – April 1940"
+     "role": "September 1939 – May 1940"
     },
     {
      "name": "Operation Weserübung",
@@ -6302,8 +6331,24 @@
        53.5502
       ],
       [
-       9.204,
-       53.7278
+       9.7,
+       53.575
+      ],
+      [
+       9.5,
+       53.66
+      ],
+      [
+       9.37,
+       53.79
+      ],
+      [
+       9.1,
+       53.87
+      ],
+      [
+       8.75,
+       53.92
       ],
       [
        8.4,
@@ -6378,16 +6423,28 @@
        63.4304
       ],
       [
-       10.8774,
-       64.2005
+       9.8,
+       63.62
       ],
       [
-       11.3872,
-       64.9689
+       9.6,
+       64.1
       ],
       [
-       11.9271,
-       65.7355
+       10.5,
+       64.8
+      ],
+      [
+       11.0417,
+       65.201
+      ],
+      [
+       11.6,
+       65.6
+      ],
+      [
+       12.042,
+       66.0507
       ],
       [
        12.5,
@@ -6422,7 +6479,7 @@
    "id": "france",
    "title": "The fall of France and Dunkirk",
    "time": "10 May – 25 June 1940",
-   "narrative": "On 10 May 1940 Germany attacked Belgium, the Netherlands and Luxembourg and went round the Maginot Line through the Ardennes, which the Allies had wrongly judged impassable to armour. Fast columns reached the Channel and trapped the main Allied armies in Belgium and north-west France. More than 340,000 Allied troops were taken off at Dunkirk by early June, leaving almost all their equipment. Italy declared war on 10 June, Paris fell on 14 June, and France signed an armistice on 22 June: a German and Italian occupation zone, and an unoccupied state at Vichy. In June the Soviet Union also occupied Estonia, Latvia and Lithuania.",
+   "narrative": "On 10 May 1940 Germany attacked Belgium, the Netherlands and Luxembourg and went round the Maginot Line through the Ardennes, which the Allies had wrongly judged impassable to armour. Fast columns reached the Channel and trapped the main Allied armies in Belgium and north-west France. More than 340,000 Allied troops were taken off at Dunkirk by early June, leaving almost all their equipment. Italy declared war on 10 June, Paris fell on 14 June, and France signed an armistice on 22 June: German and Italian occupation zones, and an unoccupied state at Vichy. In June the Soviet Union also occupied Estonia, Latvia and Lithuania.",
    "positions": {
     "allies-norway": {
      "state": "hidden"
@@ -7162,7 +7219,7 @@
    "id": "britain",
    "title": "The Battle of Britain and the Blitz",
    "time": "July 1940 – May 1941",
-   "narrative": "With France beaten, Germany turned on Britain. The air battle opened in early July with attacks on shipping and harbours, and from August the Luftwaffe tried to win control of the skies. It could not defeat RAF Fighter Command, so the planned invasion was postponed indefinitely. Night raids on London and other cities, the Blitz, went on until May 1941 without crippling the British war effort. At sea, U-boats working from captured French ports preyed on British shipping, though the Home Fleet sank the battleship Bismarck on 27 May 1941. American destroyers, bases and Lend-Lease aid began to flow to Britain.",
+   "narrative": "With France beaten, Germany turned on Britain. The air battle opened in early July with attacks on shipping and harbours, and from August the Luftwaffe tried to win control of the skies. It could not defeat RAF Fighter Command, so the planned invasion was postponed indefinitely. Night raids on London and other cities, the Blitz, went on until May 1941 without crippling the British war effort. At sea, U-boats working from captured French ports preyed on British shipping, though the Home Fleet sank the battleship Bismarck on 27 May 1941. The United States traded destroyers for British bases, and Roosevelt promoted Lend-Lease aid to support the British war effort.",
    "positions": {
     "allied-armies-belgium": {
      "state": "hidden"
@@ -7191,10 +7248,10 @@
    "notes": [
     {
      "at": [
-      -2.006132,
-      50.698062
+      -13.288159,
+      48.39123
      ],
-     "text": "Bismarck sunk 27 May 1941",
+     "text": "Bismarck sunk in the Atlantic, 27 May 1941",
      "kind": "event"
     }
    ],
@@ -7210,10 +7267,10 @@
    },
    "camera": {
     "center": [
-     0.5,
-     51.0
+     -5.5,
+     50.0
     ],
-    "zoom": 5.8
+    "zoom": 4.8
    },
    "entities": [
     {
@@ -7278,7 +7335,7 @@
    "id": "mediterranean",
    "title": "Libya, Greece and Crete",
    "time": "September 1940 – June 1941",
-   "narrative": "Italy besieged Malta from June 1940, took British Somaliland, and in September pushed into Egypt. In December the British struck back in Operation Compass, destroying the Italian Tenth Army, and by early February 1941 had taken eastern Libya. Italy's October attack on Greece had failed, and Germany sent Rommel's Afrika Korps to Africa: from late March it drove the Commonwealth back to western Egypt and besieged Tobruk. On 6 April Germany and Italy invaded Yugoslavia and Greece, and both were beaten within the month; an airborne assault took Crete at the end of May. Armed resistance began at once in Yugoslavia and Greece.",
+   "narrative": "Italy besieged Malta from June 1940, took British Somaliland, and in September pushed into Egypt. In December the British struck back in Operation Compass, destroying the Italian Tenth Army, and by early February 1941 had taken eastern Libya. Italy's October attack on Greece had failed, and Germany sent Rommel's Afrika Korps to Africa: from late March it drove the Commonwealth back to western Egypt and besieged Tobruk. On 6 April Germany and Italy invaded Yugoslavia and Greece, and both were beaten within the month; an airborne assault took Crete at the end of May. Armed resistance soon emerged in Yugoslavia and Greece.",
    "positions": {
     "luftwaffe": {
      "state": "hidden"
@@ -9482,7 +9539,7 @@
    "id": "moscow",
    "title": "Leningrad and Moscow",
    "time": "September 1941 – January 1942",
-   "narrative": "By October the Axis had gained its aims in Ukraine and the Baltic, and only the sieges of Leningrad, begun on 8 September and lasting until January 1944, and of Sevastopol continued. A renewed drive on Moscow, in worsening weather, brought the German army almost to the outer suburbs before the exhausted troops had to stop. On 5 December freshly mobilised Soviet reserves, now level in number with the Axis, counter-attacked along the whole front and threw the Germans back 100 to 250 kilometres. The blitzkrieg phase of the war in Europe was over: both Moscow and Leningrad were still Soviet.",
+   "narrative": "By October the Axis had gained its aims in Ukraine and the Baltic, and only the sieges of Leningrad, begun on 8 September and lasting until January 1944, and of Sevastopol continued. A renewed drive on Moscow, in worsening weather, brought the German army almost to the outer suburbs before the exhausted troops had to stop. On 5 December freshly mobilised Soviet reserves, now level in number with the Axis, counter-attacked along the whole front and threw the Germans back 100 to 250 kilometres. The blitzkrieg phase of the war in Europe was over: the Axis campaign had failed in its main objectives, and two key cities remained in Soviet hands.",
    "positions": {
     "ag-centre": {
      "state": "hidden",
@@ -9572,7 +9629,7 @@
     {
      "name": "Battle of Moscow",
      "wikidata": "Q151290",
-     "role": "30 September 1941 – April 1942"
+     "role": "2 October 1941 – 7 January 1942"
     },
     {
      "name": "Siege of Leningrad",
@@ -10484,7 +10541,7 @@
     {
      "name": "Second Battle of El Alamein",
      "wikidata": "Q153376",
-     "role": "23 October – 11 November 1942"
+     "role": "23 October – 4 November 1942"
     }
    ],
    "features": {
@@ -11450,7 +11507,7 @@
     {
      "name": "Battle of Stalingrad",
      "wikidata": "Q38789",
-     "role": "23 August 1942 – 2 February 1943"
+     "role": "17 July 1942 – 2 February 1943"
     },
     {
      "name": "Operation Uranus",
@@ -11917,7 +11974,7 @@
     {
      "name": "Tunisian campaign",
      "wikidata": "Q852365",
-     "role": "17 November 1942 – 9 May 1943"
+     "role": "17 November 1942 – 13 May 1943"
     }
    ],
    "features": {
@@ -13090,7 +13147,7 @@
   {
    "id": "kursk",
    "title": "Kursk and the turn in the east",
-   "time": "5 July – 23 August 1943",
+   "time": "5 July – August 1943",
    "narrative": "After Stalingrad the Germans struck at Kharkov in mid-February, leaving a salient around Kursk; both sides spent the spring preparing. On 5 July Germany attacked the Kursk bulge from north and south, but within a week had worn itself out on well-built Soviet defences, and for the first time Hitler broke off an operation before it had succeeded. The Allied landing in Sicily, begun on 9 July, weighed on that decision. On 12 July the Soviets launched their own offensives, beginning with Operation Kutuzov against the rear of the northern pincer. Kursk gave the Red Army the initiative; the hastily fortified Panther-Wotan line was broken at Smolensk and on the lower Dnieper.",
    "positions": {
     "axis-tunisia": {
@@ -13107,8 +13164,8 @@
     },
     "german-kursk": {
      "at": [
-      36.148693,
-      51.861938
+      36.235807,
+      52.356564
      ],
      "state": "engaged"
     },
@@ -13136,12 +13193,8 @@
        52.925964
       ],
       [
-       36.2,
-       52.3
-      ],
-      [
-       36.148693,
-       51.861938
+       36.235807,
+       52.356564
       ]
      ],
      "label": "5 July: Citadel",
@@ -13192,8 +13245,7 @@
     "day": 5,
     "end": {
      "year": 1943,
-     "month": 8,
-     "day": 23
+     "month": 8
     }
    },
    "camera": {
@@ -13219,7 +13271,7 @@
     {
      "name": "Battle of Kursk",
      "wikidata": "Q130861",
-     "role": "5 July – 23 August 1943"
+     "role": "from 5 July 1943"
     }
    ],
    "features": {
@@ -13926,12 +13978,8 @@
        52.6
       ],
       [
-       36.2743,
-       52.3501
-      ],
-      [
-       36.15,
-       52.1
+       36.28,
+       52.33
       ]
      ]
     },
@@ -14073,7 +14121,7 @@
    "id": "italy",
    "title": "Sicily, Italy and Rome",
    "time": "July 1943 – 4 June 1944",
-   "narrative": "The Allies landed in Sicily on 9 July 1943, which helped bring down Mussolini later that month. On 3 September they crossed to the mainland, and Italy signed an armistice. Germany disarmed the Italian forces, seized military control of the north and centre, built a series of defensive lines and rescued Mussolini, who set up the Italian Social Republic. By mid-November the Allies had reached the main German line. In January 1944 they attacked it at Monte Cassino and tried to outflank it with landings at Anzio, and after these Axis defeats Rome was liberated on 4 June.",
+   "narrative": "The Allies landed in Sicily on 9 July 1943, which helped bring down Mussolini later that month. On 3 September they crossed to the mainland, the day Italy agreed to an armistice, announced on 8 September. Germany disarmed the Italian forces, seized military control of the north and centre, built a series of defensive lines and rescued Mussolini, who set up the Italian Social Republic. By mid-November the Allies had reached the main German line. In January 1944 they attacked it at Monte Cassino and tried to outflank it with landings at Anzio, and after these Axis defeats Rome was liberated on 4 June.",
    "positions": {
     "german-kursk": {
      "state": "hidden"
@@ -14158,7 +14206,7 @@
       11.758051,
       42.253048
      ],
-     "text": "Italy: armistice 8 September; Germans take the north",
+     "text": "Armistice announced 8 September; Germans take the north",
      "kind": "event"
     }
    ],
@@ -15276,7 +15324,7 @@
    "id": "normandy",
    "title": "Normandy and the liberation of France",
    "time": "6 June – 25 August 1944",
-   "narrative": "On 6 June 1944, D-Day, the Western Allies landed in Normandy: nearly 160,000 troops crossed the Channel behind a night airborne assault and a deception plan, in the largest seaborne invasion in history. Not all first-day objectives were met, but the beachhead grew, and Cherbourg fell on 26 June and Caen on 21 July. A failed German counterattack on 7 August left 50,000 men of the 7th Army trapped in the Falaise pocket by 19 August. Paris was liberated on 25 August by its own resistance with the Free French, and mobile Allied columns began racing across France and Belgium.",
+   "narrative": "On 6 June 1944, D-Day, the Western Allies landed in Normandy: nearly 160,000 troops crossed the Channel behind a night airborne assault and a deception plan, in the largest seaborne invasion in history. The Allies failed to meet their first-day objectives, but the foothold grew, and Cherbourg fell on 26 June and Caen on 21 July. A failed German counterattack on 7 August left 50,000 German troops trapped in the Falaise pocket. Paris was liberated on 25 August by its own resistance with the Free French, and mobile Allied columns began racing across France and Belgium.",
    "positions": {
     "allied-med": {
      "state": "hidden"
@@ -15361,10 +15409,10 @@
    "notes": [
     {
      "at": [
-      -0.776302,
-      48.776646
+      -0.157189,
+      48.749666
      ],
-     "text": "Falaise pocket: 50,000 trapped, 19 August",
+     "text": "Falaise pocket: 50,000 Germans trapped",
      "kind": "capture"
     }
    ],
@@ -15407,7 +15455,7 @@
     {
      "name": "Normandy landings",
      "wikidata": "Q16470",
-     "role": "6 June – 29 August 1944"
+     "role": "6 June 1944"
     },
     {
      "name": "Winston Churchill",
@@ -16149,7 +16197,7 @@
    "id": "bagration",
    "title": "Operation Bagration",
    "time": "22 June – 19 August 1944",
-   "narrative": "On 22 June 1944, just over two weeks after D-Day, the Red Army attacked Army Group Centre in Byelorussia. By 28 June the German 4th Army was destroyed, along with most of two others; forces around Minsk were encircled and wiped out, and the city fell on 4 July. About 450,000 German casualties made it the heaviest defeat in German military history, and Germany was now fighting two major fronts. The offensive ran on into Lithuania and Poland. The Soviets reached the Vistula, but halted at Warsaw's Praga district while the Germans crushed the Warsaw Uprising, killing over 150,000 Poles.",
+   "narrative": "On 22 June 1944, just over two weeks after D-Day, the Red Army attacked Army Group Centre in Byelorussia, and the German front collapsed. The German 4th Army was destroyed, along with most of the 3rd Panzer and 9th Armies; Soviet forces closed a ring west of Minsk, which fell on 4 July, and reduced the pocket east of the city, from which only a fraction of the trapped soldiers escaped. It was the largest defeat in German military history, and for the first time in the war Germany had to fight on two major fronts at once. The offensive ran on into Lithuania and Poland. The Soviets reached the Vistula, but halted at Warsaw's Praga district while the Germans quelled the Warsaw Uprising: an estimated 16,000 members of the resistance were killed, and 150,000 to 200,000 Polish civilians died, mostly in mass executions.",
    "positions": {
     "allied-fleet-overlord": {
      "state": "hidden"
@@ -16206,7 +16254,7 @@
       20.27254,
       51.692368
      ],
-     "text": "Soviets halt as the Uprising is crushed",
+     "text": "Soviets halt as the Uprising is quelled",
      "kind": "event"
     }
    ],
@@ -16241,10 +16289,9 @@
      "show": true
     },
     {
-     "name": "Second Polish Republic",
-     "wikidata": "Q207272",
-     "role": "Home Army rising in Warsaw",
-     "show": true
+     "name": "Polish Underground State",
+     "wikidata": "Q116080",
+     "role": "Home Army rising in Warsaw"
     },
     {
      "name": "Operation Bagration",
@@ -17218,7 +17265,7 @@
     {
      "name": "Operation Market Garden",
      "wikidata": "Q189930",
-     "role": "17–26 September 1944"
+     "role": "17–25 September 1944"
     }
    ],
    "features": {
@@ -17312,8 +17359,32 @@
         48.0095
        ],
        [
-        6.7723,
-        50.8031
+        7.7338,
+        50.2209
+       ],
+       [
+        7.1543,
+        49.1404
+       ],
+       [
+        7.0503,
+        49.0992
+       ],
+       [
+        6.9289,
+        49.1034
+       ],
+       [
+        6.8321,
+        49.1515
+       ],
+       [
+        6.1897,
+        50.0985
+       ],
+       [
+        6.6999,
+        50.8932
        ],
        [
         6.6756,
@@ -17438,72 +17509,48 @@
       ],
       [
        [
-        7.8796,
-        48.4263
+        4.2598,
+        51.913
        ],
        [
-        7.7248,
-        48.4056
+        4.2695,
+        51.966
        ],
        [
-        3.8751,
-        49.11
+        4.7003,
+        52.4398
        ],
        [
-        3.7804,
-        49.1845
+        4.8364,
+        52.5036
        ],
        [
-        2.8793,
-        50.458
+        5.0064,
+        52.4887
        ],
        [
-        2.0926,
-        50.8991
+        5.9918,
+        52.1203
        ],
        [
-        2.0212,
-        51.0147
+        6.0889,
+        52.0384
        ],
        [
-        2.0581,
-        51.1365
+        6.0657,
+        51.9381
        ],
        [
-        4.6565,
-        52.5459
+        5.936,
+        51.8759
        ],
        [
-        4.8539,
-        52.5967
+        4.4145,
+        51.7953
        ],
        [
-        5.0645,
-        52.572
-       ],
-       [
-        5.2444,
-        52.4397
-       ],
-       [
-        6.4643,
-        49.879
-       ],
-       [
-        6.4642,
-        49.8326
-       ],
-       [
-        7.9592,
-        48.7002
-       ],
-       [
-        8.0211,
-        48.6037
-       ],
-       [
-        7.991,
-        48.5007
+        4.308,
+        51.8395
        ]
       ],
       [
@@ -18317,8 +18364,8 @@
     },
     "german-bulge": {
      "at": [
-      4.829457,
-      50.4
+      4.98394,
+      50.238404
      ],
      "state": "engaged"
     },
@@ -18344,15 +18391,11 @@
        50.2
       ],
       [
-       4.9,
-       50.4
-      ],
-      [
-       4.829457,
-       50.4
+       4.98394,
+       50.238404
       ]
      ],
-     "label": "toward Antwerp",
+     "label": "toward Antwerp; halted short of the Meuse",
      "conjectural": true
     }
    ],
@@ -18490,7 +18533,7 @@
    "id": "vistula-oder",
    "title": "From the Vistula to the Oder",
    "time": "12 January – March 1945",
-   "narrative": "In mid-January 1945 the Red Army attacked from its Vistula bridgeheads with two fronts under Zhukov and Konev against a German Army Group A outnumbered five to one. Kraków, Warsaw and Poznań fell, East Prussia was overrun, and in a little over two weeks the Soviets advanced 480 kilometres to the Oder, 69 kilometres from Berlin. Zhukov halted because of German resistance on his northern flank in Pomerania. Camp prisoners were driven west on death marches. At Yalta on 4 February the three leaders agreed the occupation of Germany; in February the Soviets entered Silesia and Pomerania while the Western Allies closed on the Rhine.",
+   "narrative": "In mid-January 1945 the Red Army attacked from its Vistula bridgeheads with two fronts under Zhukov and Konev against a German Army Group A outnumbered five to one. Kraków, Warsaw and Poznań fell, East Prussia was overrun, and in a little over two weeks the Soviets advanced 480 kilometres from the Vistula to the Oder. Zhukov halted because of German resistance on his northern flank in Pomerania. Camp prisoners were driven west on death marches. At Yalta on 4 February the three leaders agreed the occupation of Germany; in February the Soviets entered Silesia and Pomerania while the Western Allies closed on the Rhine.",
    "positions": {
     "german-bulge": {
      "state": "hidden"
@@ -18570,7 +18613,7 @@
       14.782642,
       52.218222
      ],
-     "text": "On the Oder, 69 km from Berlin",
+     "text": "The Red Army reaches the Oder",
      "kind": "event"
     }
    ],
@@ -18601,12 +18644,6 @@
      "name": "Nazi Germany",
      "wikidata": "Q7318",
      "role": "Army Group A broken",
-     "show": true
-    },
-    {
-     "name": "Second Polish Republic",
-     "wikidata": "Q207272",
-     "role": "liberated, under Soviet control",
      "show": true
     },
     {
@@ -18801,56 +18838,48 @@
       ],
       [
        [
-        6.2458,
-        49.604
+        4.2598,
+        51.913
        ],
        [
-        6.0516,
-        49.5968
+        4.2695,
+        51.966
        ],
        [
-        2.9341,
-        50.4273
+        4.7003,
+        52.4398
        ],
        [
-        2.0926,
-        50.8991
+        4.8364,
+        52.5036
        ],
        [
-        2.0212,
-        51.0147
+        5.0064,
+        52.4887
        ],
        [
-        2.0581,
-        51.1365
+        5.9918,
+        52.1203
        ],
        [
-        4.6565,
-        52.5459
+        6.0889,
+        52.0384
        ],
        [
-        4.8539,
-        52.5967
+        6.0657,
+        51.9381
        ],
        [
-        5.0645,
-        52.572
+        5.936,
+        51.8759
        ],
        [
-        5.2444,
-        52.4397
+        4.4145,
+        51.7953
        ],
        [
-        6.4643,
-        49.879
-       ],
-       [
-        6.4639,
-        49.7528
-       ],
-       [
-        6.404,
-        49.6775
+        4.308,
+        51.8395
        ]
       ],
       [
@@ -19373,7 +19402,7 @@
    "id": "berlin",
    "title": "The fall of Berlin and the German surrender",
    "time": "16 April – 8 May 1945",
-   "narrative": "When the Soviet offensive resumed on 16 April, two fronts attacked Berlin from the east and south while a third overran the Germans to the north, after battles at Seelow Heights and Halbe. On 20 April Zhukov began shelling the city centre, and the Red Army gradually took the whole city. American and Soviet forces met at the Elbe on 25 April; Mussolini was killed on 28 April; Hitler killed himself on 30 April; and the garrison surrendered on 2 May. In Italy the Germans surrendered at the end of April. Unconditional surrender in Europe was signed on 7 and 8 May; Army Group Centre held out in Prague until 11 May.",
+   "narrative": "When the Soviet offensive resumed on 16 April, two fronts attacked Berlin from the east and south while a third overran the Germans to the north; after battles at the Seelow Heights and Halbe the Red Army encircled the city. On 20 April Zhukov began shelling the city centre, and the Red Army gradually took the whole city. American and Soviet forces met at the Elbe on 25 April; Mussolini was killed on 28 April; Hitler killed himself on 30 April; and the garrison surrendered on 2 May. In Italy the Germans surrendered at the end of April. Unconditional surrender in Europe was signed on 7 and 8 May; Army Group Centre held out in Prague until 11 May.",
    "positions": {
     "german-army-group-a": {
      "state": "hidden"
@@ -19490,7 +19519,7 @@
       11.216556,
       43.954228
      ],
-     "text": "German forces in Italy surrender, end of April",
+     "text": "German forces in Italy surrender",
      "kind": "event"
     }
    ],

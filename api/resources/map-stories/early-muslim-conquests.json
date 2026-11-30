@@ -24,9 +24,9 @@
   ],
   "zoom": 3.9
  },
- "intro": "When Muhammad died in 632 his community held only the Hejaz and was already breaking apart. Within thirty years the four caliphs who followed him, Abu Bakr, Umar, Uthman and Ali, ruled land from Libya to the Oxus. Abu Bakr first crushed the Ridda revolts in Arabia and then sent Khalid ibn al-Walid against the Sasanian frontier in Iraq and the Byzantine province of Syria. Yarmuk in 636 broke Byzantine power in the Levant, and al-Qadisiyya the same year opened the road to Ctesiphon. Amr ibn al-As took Egypt, a Muslim fleet took Cyprus, and by 651 the Sasanian line had ended in Khurasan. Then the expansion stalled in civil war: after Uthman's murder the First Fitna split the caliphate between Ali and Mu'awiya. This map follows the armies and the land they won in fourteen steps. The routes and shaded areas are reconstructions.",
- "outcome": "The caliphate won most of two empires: the Sasanians were destroyed, the Byzantines lost Syria, Egypt and Cyrenaica. After the Fitna, Mu'awiya founded the Umayyad Caliphate in 661.",
- "uncertainty": "The routes are reconstructions: the sources name few waypoints, so the lines pass through towns they mention and are otherwise schematic, as are Khalid's desert march, Umar's road to Jerusalem, Sa'd's march from Medina, the advance across Iran, the sea passages and the Maghreb road. The shaded land is a hull around named places, not a border: the caliphate's control was patchy, and tribute districts, such as Tripolitania, were raided rather than held. The sources conflict: Jerusalem's surrender is put in April 637 or 638, Nahavand in 641 or 642, the Yarmuk in August or October 636 and Cyprus in 649-650 or 654. Wikidata's points for al-Qadisiyya and Nahavand are the same, so Nahavand uses the town and Qadisiyya is approximate. Firaz, Qinnasrin and the Euphrates frontier are conjectural points. The medieval Arabic accounts were written later and often disagree on numbers.",
+ "intro": "When Muhammad died in 632 his religion dominated the Hejaz, and tribes across Arabia were breaking away. Within thirty years the four caliphs who followed him, Abu Bakr, Umar, Uthman and Ali, ruled land from Libya to the Oxus. Abu Bakr first put down the Ridda revolts in Arabia and then sent Khalid ibn al-Walid against the Sasanian frontier in Iraq and the Byzantine province of Syria. Yarmuk in 636 broke Byzantine power in the Levant, and al-Qadisiyya the same year opened the road to Ctesiphon. Amr ibn al-As took Egypt, a Muslim fleet took Cyprus, and by 651 the conquest of Persia was complete and the last Sasanian king had been killed near Merv. Then the expansion stalled in civil war: after Uthman's murder the First Fitna split the caliphate between Ali and Mu'awiya. The routes and shaded areas are reconstructions.",
+ "outcome": "The caliphate won most of two empires: the Sasanian Empire was conquered, and the Byzantines lost Syria, Egypt and Cyrenaica. After the Fitna, Mu'awiya founded the Umayyad Caliphate in 661.",
+ "uncertainty": "The routes are reconstructions and the shaded land is not a border; tribute districts such as Tripolitania were raided, not held. Accounts differ on dates: Jerusalem's surrender 637 or 638 (academic historians tend to prefer 638); the Yarmuk August 636, or October in one account; the first Cyprus expedition 648/649, 649 or 650, the second 650, 653 or 654; the Masts 654 or 655; the next invasion of Africa 664 or 665; Nahavand 642, or December 641 in one account. Numbers are contested: at the Yarmuk modern estimates give 15,000-27,000 Muslims against 20,000-40,000 Byzantines, primary Arab sources give the Byzantines 100,000-200,000, and one account puts the odds at five to one. For al-Qadisiyya one account has 36,000 men plus 7,500 from Syria, another about 30,000 rising to 36,000 with the Syrian contingent and local allies; some modern estimates put each side near 30,000, but most scholars think the Sasanians far outnumbered the Muslims. Some accounts give losses of 20,000 Persians and 10,500 Arabs. Cyprus's 12,000 men appear as garrison or as invading force, and Crete and Rhodes as conquered or raided. After Sufetula the army withdrew to Barqa, or to Egypt in 648. Heliopolis is told as a lure from Babylon, as an ambush, and as an indecisive clash before the city was stormed. In 2024 researchers from Durham University and the University of al-Qadisiyyah put the battle's likely site 19 km south of Kufa. The Arabic accounts were written later, in Abbasid times.",
  "legend": [
   {
    "swatch": "#15803d",
@@ -63,6 +63,26 @@
   {
    "title": "Battle of the Yarmuk — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of al-Qadisiyyah — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_al-Qadisiyyah",
+   "kind": "web"
+  },
+  {
+   "title": "First Muslim conquest of Jerusalem — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Muslim_conquest_of_Jerusalem",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Nahavand — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Nahavand",
+   "kind": "web"
+  },
+  {
+   "title": "Yazdegerd III — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yazdegerd_III",
    "kind": "web"
   }
  ],
@@ -166,6 +186,12 @@
    "side": "caliphate",
    "kind": "army",
    "label": "Al-Nu'man ibn Muqrin's army"
+  },
+  {
+   "id": "east-army",
+   "side": "caliphate",
+   "kind": "army",
+   "label": "The caliphate's eastern armies"
   },
   {
    "id": "abdallah",
@@ -539,8 +565,8 @@
    "kind": "site",
    "label": "Al-Qadisiyya, 636",
    "at": [
-    44.5,
-    31.58333
+    44.4,
+    31.86
    ],
    "entity": {
     "name": "Battle of al-Qadisiyyah",
@@ -580,7 +606,7 @@
   {
    "id": "nahavand",
    "kind": "site",
-   "label": "Nahavand, 641/642",
+   "label": "Nahavand, 642",
    "at": [
     48.37162,
     34.18969
@@ -1662,7 +1688,7 @@
    "id": "route-umar",
    "kind": "route",
    "route_kind": "campaign",
-   "label": "Umar to Jerusalem, 637",
+   "label": "Umar to Jerusalem, 637 or 638",
    "side": "caliphate",
    "line": [
     [
@@ -1758,16 +1784,44 @@
      30.8
     ],
     [
-     35.7505,
-     31.1001
+     35.9248,
+     31.075
     ],
     [
-     35.6,
-     31.4
+     35.9497,
+     31.35
     ],
     [
-     35.4087,
-     31.5918
+     35.9748,
+     31.625
+    ],
+    [
+     36.0,
+     31.9
+    ],
+    [
+     35.9989,
+     32.2396
+    ],
+    [
+     35.9978,
+     32.5793
+    ],
+    [
+     35.9967,
+     32.9189
+    ],
+    [
+     35.7999,
+     32.6355
+    ],
+    [
+     35.6043,
+     32.3517
+    ],
+    [
+     35.4099,
+     32.0676
     ],
     [
      35.2167,
@@ -1781,7 +1835,7 @@
    "id": "route-sad",
    "kind": "route",
    "route_kind": "campaign",
-   "label": "Sa'd: Qadisiyya to Jalula, 636-637",
+   "label": "Sa'd to Ctesiphon, Hashim to Jalula, 636-637",
    "side": "caliphate",
    "line": [
     [
@@ -1881,28 +1935,24 @@
      30.5
     ],
     [
-     44.1239,
-     30.771
+     44.0989,
+     30.8401
     ],
     [
-     44.2486,
-     31.0419
+     44.1986,
+     31.1802
     ],
     [
-     44.3739,
-     31.3127
+     44.2989,
+     31.5201
     ],
     [
-     44.5,
-     31.5833
+     44.4,
+     31.86
     ],
     [
-     44.4337,
-     31.8556
-    ],
-    [
-     44.3671,
-     32.1278
+     44.3501,
+     32.13
     ],
     [
      44.3,
@@ -2592,16 +2642,28 @@
      36.2037
     ],
     [
-     35.8488,
-     36.3831
+     36.2068,
+     36.4018
     ],
     [
-     35.5324,
-     36.5617
+     36.25,
+     36.6
     ],
     [
-     35.2145,
-     36.7395
+     36.15,
+     36.95
+    ],
+    [
+     35.7751,
+     36.9756
+    ],
+    [
+     35.4,
+     37.0
+    ],
+    [
+     35.1474,
+     36.9585
     ],
     [
      34.8952,
@@ -2643,7 +2705,7 @@
    "id": "route-fleet",
    "kind": "route",
    "route_kind": "voyage",
-   "label": "Mu'awiya's fleet, 650-654",
+   "label": "Mu'awiya's fleet, 649-654",
    "side": "caliphate",
    "line": [
     [
@@ -2663,12 +2725,16 @@
      34.96
     ],
     [
-     33.0496,
-     34.8153
+     33.7,
+     34.72
     ],
     [
-     32.0228,
-     34.6619
+     33.0,
+     34.45
+    ],
+    [
+     32.0003,
+     34.4791
     ],
     [
      31.0,
@@ -3042,7 +3108,7 @@
    "id": "ridda",
    "title": "The Ridda wars in Arabia",
    "time": "June 632 – March 633",
-   "narrative": "When Muhammad died in June 632 the new community in Medina faced revolt. Tribes across the peninsula refused obedience or the alms tax, and several leaders claimed prophethood; only Mecca, Medina, Taif and part of Oman stayed firm. Abu Bakr, the first caliph, split his forces into corps, sent the strongest under Khalid ibn al-Walid, and chose his order: first the tribes near Medina, then those between Najd and al-Bahrayn, last the strongest enemy, the prophet Musaylima in al-Yamama. Khalid beat Musaylima at the battle of al-Yamama in December 632. By the Muslim year 12, which began on 18 March 633, the peninsula was united under the caliph.",
+   "narrative": "When Muhammad died in June 632 the new community in Medina faced revolt. Tribes across the peninsula refused obedience or the alms tax, and several leaders claimed prophethood; only Mecca, Medina, the Banu Thaqif of Taif and the Banu Abd al-Qays of Oman stayed firm. Abu Bakr, the first caliph, split his forces into corps, sent the strongest under Khalid ibn al-Walid, and chose his order: first the tribes near Medina, then those between Najd and al-Bahrayn, last the strongest enemy, Musaylima, who claimed to be a prophet, in al-Yamama. Khalid beat Musaylima at the battle of al-Yamama in December 632. By the Muslim year 12, which began on 18 March 633, the peninsula was united under the caliph.",
    "positions": {
     "khalid": {
      "at": [
@@ -3296,7 +3362,7 @@
    "id": "iraq",
    "title": "Khalid in Iraq",
    "time": "April – December 633",
-   "narrative": "Within weeks Abu Bakr turned the same army on the Sasanian frontier. Khalid entered southern Iraq with about 18,000 men and won four battles in a row: Chains and the River in April 633, Walaja and Ullais in May. Hira fell in the last week of May, Anbar after a siege in July, and Ayn al-Tamr soon after. A call for help took him to Dumat al-Jandal in northern Arabia in August, where he defeated the rebels. In November he broke the Persian and Arab auxiliaries assembling against him one by one, and in December beat their combined force at Firaz, the last battle of the conquest.",
+   "narrative": "After the Ridda wars Abu Bakr sent Khalid against the Sasanian frontier. Khalid entered southern Iraq with about 18,000 men and won four battles in a row: Chains and the River in April 633, Walaja and Ullais in May. Hira fell in the last week of May, Anbar after a siege in July, and Ayn al-Tamr soon after. A call for help took him to Dumat al-Jandal in northern Arabia in August, where he defeated the rebels. In November he broke the Persian and Christian Arab auxiliaries assembling against him one by one, and in December, at the border city of Firaz, beat the combined Sasanian, Byzantine and Christian Arab forces, the last battle of his conquest of Iraq.",
    "positions": {
     "khalid": {
      "at": [
@@ -3415,7 +3481,7 @@
     {
      "name": "Muslim conquest of Persia",
      "wikidata": "Q887684",
-     "role": "633-654"
+     "role": "633-651"
     }
    ],
    "features": {
@@ -3478,52 +3544,52 @@
       ],
       [
        [
-        46.4177,
-        31.3452
+        46.2624,
+        31.2835
        ],
        [
-        46.3742,
-        31.1358
+        46.2055,
+        31.1598
        ],
        [
-        46.2004,
-        30.9838
+        46.077,
+        31.0851
        ],
        [
-        45.9571,
-        30.9422
+        45.9218,
+        31.0854
        ],
        [
-        44.1418,
-        31.7513
+        44.2396,
+        31.8575
        ],
        [
-        44.0083,
-        31.9033
+        44.1562,
+        31.9526
        ],
        [
-        43.3878,
-        33.2201
+        43.5376,
+        33.2702
        ],
        [
-        43.3666,
-        33.4297
+        43.5246,
+        33.4012
        ],
        [
-        43.4343,
-        33.5594
+        43.6016,
+        33.5159
        ],
        [
-        43.7155,
-        33.7079
+        43.7958,
+        33.5779
        ],
        [
-        44.04,
-        33.6449
+        43.985,
+        33.5061
        ],
        [
-        46.315,
-        31.539
+        46.1967,
+        31.4495
        ]
       ]
      ]
@@ -3802,8 +3868,8 @@
   {
    "id": "syria-634",
    "title": "Across the desert to Syria",
-   "time": "June – September 634",
-   "narrative": "Abu Bakr sent four armies into Byzantine Syria and ordered Khalid to bring half his troops from Iraq. Khalid chose the hardest road, a five-day march across the Syrian desert, and appeared in the north of the province, taking the border forts. At Bosra he took over the combined command and the town surrendered after a short siege in July, ending the Ghassanid dynasty. On 30 July the Muslims beat a Byzantine army at Ajnadayn, the first great pitched battle between the two sides, and on 19 September they took Damascus. A last attack on the retreating garrison at Marj al-Dibaj followed.",
+   "time": "April – September 634",
+   "narrative": "Abu Bakr sent four armies into Byzantine Syria and ordered Khalid to bring half his troops from Iraq. Khalid took an unconventional route, a perilous march across the Syrian Desert (five days in one account; another counts six days through a waterless trek), and appeared in the north of the province, taking the border forts. At Bosra he took over the combined command, and the town, the Ghassanid capital, surrendered after a short siege, in May or July 634. At Ajnadayn, in July or August 634 or, by another dating, January 635, the Muslims beat a Byzantine army, the first great pitched battle between the two sides. Damascus fell after a siege, on 19 September 634 in some accounts; in another it capitulated in August or September 635, after Fahl. A last attack on the retreating garrison at Marj al-Dibaj followed.",
    "positions": {
     "khalid": {
      "at": [
@@ -3848,7 +3914,7 @@
        32.573099
       ]
      ],
-     "label": "five days through the desert",
+     "label": "across the Syrian Desert",
      "conjectural": true
     },
     {
@@ -3881,13 +3947,13 @@
       34.52727,
       31.503466
      ],
-     "text": "Ajnadayn, 30 July: Byzantine army beaten",
+     "text": "Ajnadayn: Byzantine army beaten",
      "kind": "clash"
     }
    ],
    "date": {
     "year": 634,
-    "month": 6,
+    "month": 4,
     "end": {
      "year": 634,
      "month": 9
@@ -3916,22 +3982,22 @@
     {
      "name": "Battle of Bosra",
      "wikidata": "Q2756897",
-     "role": "surrendered, July 634"
+     "role": "Ghassanid capital, surrendered 634"
     },
     {
      "name": "Battle of Ajnadayn",
      "wikidata": "Q888904",
-     "role": "30 July 634"
+     "role": "first great pitched battle"
     },
     {
      "name": "Siege of Damascus",
      "wikidata": "Q639827",
-     "role": "taken 19 September 634"
+     "role": "taken 634 or 635"
     },
     {
      "name": "Muslim conquest of Syria",
      "wikidata": "Q248984",
-     "role": "633-640"
+     "role": "634-638"
     },
     {
      "name": "Damascus",
@@ -3999,52 +4065,52 @@
       ],
       [
        [
-        46.3742,
-        31.1358
+        46.2055,
+        31.1598
        ],
        [
-        46.2004,
-        30.9838
+        46.077,
+        31.0851
        ],
        [
-        45.9571,
-        30.9422
+        45.9218,
+        31.0854
        ],
        [
-        44.1418,
-        31.7513
+        44.2396,
+        31.8575
        ],
        [
-        44.0083,
-        31.9033
+        44.1562,
+        31.9526
        ],
        [
-        43.3878,
-        33.2201
+        43.5376,
+        33.2702
        ],
        [
-        43.3666,
-        33.4297
+        43.5246,
+        33.4012
        ],
        [
-        43.4343,
-        33.5594
+        43.6016,
+        33.5159
        ],
        [
-        43.7155,
-        33.7079
+        43.7958,
+        33.5779
        ],
        [
-        44.04,
-        33.6449
+        43.985,
+        33.5061
        ],
        [
-        46.315,
-        31.539
+        46.1967,
+        31.4495
        ],
        [
-        46.4177,
-        31.3452
+        46.2624,
+        31.2835
        ]
       ],
       [
@@ -4341,7 +4407,7 @@
    "id": "umar-syria",
    "title": "Umar succeeds; Fahl and Emesa",
    "time": "August 634 – March 636",
-   "narrative": "Abu Bakr died on 22 August 634 and Umar took his place. He replaced Khalid with Abu Ubayda ibn al-Jarrah, though the new commander kept Khalid at his side. In Iraq the reinforcement under Abu Ubayd was beaten at the Battle of the Bridge in October, and al-Muthanna held the Euphrates edge. In Syria the last large Byzantine garrison fell at Fahl on 23 January 635, the key to Palestine, and an army sent by Heraclius was destroyed at Marj al-Rum. Emesa, which had bought a year's truce, was taken in March 636.",
+   "narrative": "Abu Bakr died on 22 August 634 and Umar took his place. Abu Ubayda ibn al-Jarrah replaced Khalid as overall commander, at once on Umar's order in one account, probably after the Yarmuk in another, and he kept Khalid at his side. In Iraq the reinforcement under Abu Ubayd was beaten at the Battle of the Bridge in October, and al-Muthanna saved the army from complete disaster by defending a bridge over the Euphrates. In Syria the last large Byzantine garrison fell at Fahl on 23 January 635, the key to Palestine, and an army sent by Heraclius was destroyed at Marj al-Rum. Emesa, which had bought a year's truce, was taken after a siege, in March 636 in one account, in December 635 or January 636 in another.",
    "positions": {
     "khalid": {
      "at": [
@@ -4532,55 +4598,9 @@
       ],
       [
        [
-        46.3742,
-        31.1358
+        34.944,
+        31.4136
        ],
-       [
-        46.2004,
-        30.9838
-       ],
-       [
-        45.9571,
-        30.9422
-       ],
-       [
-        44.1418,
-        31.7513
-       ],
-       [
-        44.0083,
-        31.9033
-       ],
-       [
-        43.3878,
-        33.2201
-       ],
-       [
-        43.3666,
-        33.4297
-       ],
-       [
-        43.4343,
-        33.5594
-       ],
-       [
-        43.7155,
-        33.7079
-       ],
-       [
-        44.04,
-        33.6449
-       ],
-       [
-        46.315,
-        31.539
-       ],
-       [
-        46.4177,
-        31.3452
-       ]
-      ],
-      [
        [
         34.7194,
         31.4984
@@ -4624,10 +4644,6 @@
        [
         35.1232,
         31.4575
-       ],
-       [
-        34.944,
-        31.4136
        ]
       ]
      ]
@@ -4826,7 +4842,7 @@
    "id": "yarmuk",
    "title": "The Battle of the Yarmuk",
    "time": "15-20 August 636",
-   "narrative": "Heraclius sent a great army to retake Syria. Abu Ubayda gave up the conquered towns, returned the tribute he had gathered and withdrew to the plain of the Yarmuk, where Khalid urged the whole army to gather. The Muslims arrived in early July, a week or two before the Byzantines. In the six days of fighting from 15 August Abu Ubayda handed command to Khalid, and the Muslims, outnumbered by a large margin, routed the imperial army. Syria lay open. The Byzantine hold on the Levant was broken for good.",
+   "narrative": "Heraclius sent a great army to retake Syria. Abu Ubayda gave up the conquered towns, returned the tribute he had gathered and withdrew to the plain of the Yarmuk, where Khalid urged the whole army to gather. The Muslims arrived in early July, a week or two before the Byzantines. In the six days of fighting from 15 August Abu Ubayda handed command to Khalid, and the Muslims defeated the numerically superior imperial army. Syria lay open: the victory effectively ended Byzantine rule there.",
    "positions": {
     "khalid": {
      "at": [
@@ -5008,55 +5024,9 @@
       ],
       [
        [
-        46.3742,
-        31.1358
+        35.6589,
+        32.7097
        ],
-       [
-        46.2004,
-        30.9838
-       ],
-       [
-        45.9571,
-        30.9422
-       ],
-       [
-        44.1418,
-        31.7513
-       ],
-       [
-        44.0083,
-        31.9033
-       ],
-       [
-        43.3878,
-        33.2201
-       ],
-       [
-        43.3666,
-        33.4297
-       ],
-       [
-        43.4343,
-        33.5594
-       ],
-       [
-        43.7155,
-        33.7079
-       ],
-       [
-        44.04,
-        33.6449
-       ],
-       [
-        46.315,
-        31.539
-       ],
-       [
-        46.4177,
-        31.3452
-       ]
-      ],
-      [
        [
         35.6573,
         32.9162
@@ -5092,10 +5062,6 @@
        [
         35.7778,
         32.5892
-       ],
-       [
-        35.6589,
-        32.7097
        ]
       ]
      ]
@@ -5153,7 +5119,7 @@
    "id": "jerusalem",
    "title": "Jerusalem and northern Syria",
    "time": "November 636 – October 637",
-   "narrative": "After Yarmuk the commanders chose Jerusalem. The siege brought great hunger, and the city agreed to surrender to Caliph Umar in person on generous terms: protection, freedom of worship, no churches turned into mosques and a lighter tax than Byzantium's. Umar came, dressed plainly, in April 637 (some count the fall as 638), and prayed outside the Church of the Holy Sepulchre. Abu Ubayda and Khalid went north: Qinnasrin fell in June 637, Aleppo in October, and Antioch on 30 October after the Iron Bridge. The line between Christian and Muslim lands then settled along the Taurus.",
+   "narrative": "After Yarmuk Abu Ubayda held a council of war on the next target. In one account the commanders settled on Jerusalem; in another, unable to choose between Jerusalem and Caesarea, Abu Ubayda wrote to Umar, who ordered them to take Jerusalem. The siege brought great hunger, and the city agreed to surrender to Caliph Umar in person on generous terms: protection, freedom of worship, no churches turned into mosques and a lighter tax than Byzantium's. Umar came in person, by way of Jabiya, dressed plainly, and prayed outside the Church of the Holy Sepulchre. One account has him arrive in early April 637; the surrender is dated to 637 or 638, and academic historians tend to prefer 638. Abu Ubayda and Khalid went north: Qinnasrin fell in June 637, Aleppo in October, and Antioch on 30 October after the Iron Bridge. For centuries afterwards the line between Christian and Muslim lands ran along the border between Anatolia and Syria.",
    "positions": {
     "umar": {
      "at": [
@@ -5205,8 +5171,12 @@
        30.8
       ],
       [
-       35.6,
-       31.4
+       36.0,
+       31.9
+      ],
+      [
+       35.9967,
+       32.9189
       ],
       [
        35.163802,
@@ -5311,7 +5281,7 @@
     {
      "name": "First Muslim conquest of Jerusalem",
      "wikidata": "Q815154",
-     "role": "surrendered to Umar, April 637"
+     "role": "surrendered to Umar, 637 or 638"
     },
     {
      "name": "Jerusalem",
@@ -5384,55 +5354,9 @@
       ],
       [
        [
-        46.3742,
-        31.1358
+        35.1243,
+        29.4008
        ],
-       [
-        46.2004,
-        30.9838
-       ],
-       [
-        45.9571,
-        30.9422
-       ],
-       [
-        44.1418,
-        31.7513
-       ],
-       [
-        44.0083,
-        31.9033
-       ],
-       [
-        43.3878,
-        33.2201
-       ],
-       [
-        43.3666,
-        33.4297
-       ],
-       [
-        43.4343,
-        33.5594
-       ],
-       [
-        43.7155,
-        33.7079
-       ],
-       [
-        44.04,
-        33.6449
-       ],
-       [
-        46.315,
-        31.539
-       ],
-       [
-        46.4177,
-        31.3452
-       ]
-      ],
-      [
        [
         35.0213,
         29.3652
@@ -5488,10 +5412,6 @@
        [
         38.446,
         34.5023
-       ],
-       [
-        35.1243,
-        29.4008
        ]
       ]
      ]
@@ -5658,16 +5578,44 @@
        30.8
       ],
       [
-       35.7505,
-       31.1001
+       35.9248,
+       31.075
       ],
       [
-       35.6,
-       31.4
+       35.9497,
+       31.35
       ],
       [
-       35.4087,
-       31.5918
+       35.9748,
+       31.625
+      ],
+      [
+       36.0,
+       31.9
+      ],
+      [
+       35.9989,
+       32.2396
+      ],
+      [
+       35.9978,
+       32.5793
+      ],
+      [
+       35.9967,
+       32.9189
+      ],
+      [
+       35.7999,
+       32.6355
+      ],
+      [
+       35.6043,
+       32.3517
+      ],
+      [
+       35.4099,
+       32.0676
       ],
       [
        35.2167,
@@ -5681,7 +5629,7 @@
    "id": "qadisiyya",
    "title": "Al-Qadisiyya",
    "time": "16-19 November 636",
-   "narrative": "With the Byzantines beaten in the west, Umar was free to answer the Sasanians, who had been trying to win back Iraq since the Bridge. He sent 36,000 men under Sa'd ibn Abi Waqqas, with 7,500 more from the Syrian front. At al-Qadisiyya, near modern Najaf, the Persians prevailed at first, but on the third day the Muslims gained the upper hand and the Persian commander Rostam Farrokhzad was killed. Some sources give Persian losses as 20,000 and Arab losses as 10,500. The road to the Sasanian capital was open.",
+   "narrative": "After Khalid left for Syria the Sasanians set out to win back Iraq, and the Muslims fell back to the edge of the Arabian desert. Umar raised a new army under Sa'd ibn Abi Waqqas and sent it into Iraq, in May 636, before the Yarmuk, or only after it by one account; after the Yarmuk he reinforced it with veterans from the Syrian front. At al-Qadisiyya, near modern Najaf, the Persians prevailed at first, but on the fourth and last day the Persian commander Rostam Farrokhzad was killed, in circumstances the accounts tell differently, and the Sasanian front collapsed. The road to the Sasanian capital was open.",
    "positions": {
     "umar": {
      "state": "hidden"
@@ -5694,17 +5642,17 @@
     },
     "sad": {
      "at": [
-      44.436659,
-      31.511384
+      44.336469,
+      31.788054
      ],
      "state": "engaged"
     },
     "persian-army": {
      "at": [
-      44.605569,
-      31.655276
+      44.505885,
+      31.931946
      ],
-     "state": "destroyed"
+     "state": "routed"
     },
     "yazdegerd": {
      "at": [
@@ -5735,21 +5683,21 @@
        30.5
       ],
       [
-       44.436659,
-       31.511384
+       44.336469,
+       31.788054
       ]
      ],
-     "label": "36,000 and 7,500 from Syria",
+     "label": "reinforced from Syria",
      "conjectural": true
     }
    ],
    "notes": [
     {
      "at": [
-      44.816707,
-      31.268568
+      44.717654,
+      31.545238
      ],
-     "text": "Rostam killed on the third day",
+     "text": "Rostam killed on the last day",
      "kind": "death"
     }
    ],
@@ -5859,55 +5807,9 @@
       ],
       [
        [
-        46.3742,
-        31.1358
+        35.1243,
+        29.4008
        ],
-       [
-        46.2004,
-        30.9838
-       ],
-       [
-        45.9571,
-        30.9422
-       ],
-       [
-        44.1418,
-        31.7513
-       ],
-       [
-        44.0083,
-        31.9033
-       ],
-       [
-        43.3878,
-        33.2201
-       ],
-       [
-        43.3666,
-        33.4297
-       ],
-       [
-        43.4343,
-        33.5594
-       ],
-       [
-        43.7155,
-        33.7079
-       ],
-       [
-        44.04,
-        33.6449
-       ],
-       [
-        46.315,
-        31.539
-       ],
-       [
-        46.4177,
-        31.3452
-       ]
-      ],
-      [
        [
         35.0213,
         29.3652
@@ -5963,10 +5865,6 @@
        [
         38.446,
         34.5023
-       ],
-       [
-        35.1243,
-        29.4008
        ]
       ]
      ]
@@ -6081,20 +5979,20 @@
        30.5
       ],
       [
-       44.1239,
-       30.771
+       44.0989,
+       30.8401
       ],
       [
-       44.2486,
-       31.0419
+       44.1986,
+       31.1802
       ],
       [
-       44.3739,
-       31.3127
+       44.2989,
+       31.5201
       ],
       [
-       44.5,
-       31.5833
+       44.4,
+       31.86
       ]
      ]
     }
@@ -6104,7 +6002,7 @@
    "id": "ctesiphon",
    "title": "Ctesiphon falls",
    "time": "January – April 637",
-   "narrative": "The army moved on the Sasanian capital and besieged Ctesiphon from January 637. Yazdegerd III abandoned it after a short siege and withdrew into the foothills of the Zagros to regroup; the Arabs took the city in March and followed him east. They defeated a large Sasanian counterattack at Jalula, and fought other engagements at Qasr-e Shirin and Masabadhan. By the middle of the seventh century the Arabs held all of Mesopotamia, including the province of Khuzestan. Umar still hesitated to push over the mountains onto the plateau.",
+   "narrative": "The army moved on the Sasanian capital and besieged Ctesiphon from January 637. Yazdegerd III abandoned it after a short siege and withdrew into the foothills of the Zagros to regroup; the Arabs took the city in March and followed him east. They defeated a large Sasanian counterattack at Jalula, and fought other engagements at Qasr-e Shirin and Masabadhan. By the middle of the seventh century the Arabs held all of Mesopotamia, including the province of Khuzestan. Umar is said to have been unwilling to send his troops through the Zagros onto the plateau.",
    "positions": {
     "sad": {
      "at": [
@@ -6129,8 +6027,8 @@
      "type": "march",
      "path": [
       [
-       44.436659,
-       31.511384
+       44.336469,
+       31.788054
       ],
       [
        44.3,
@@ -6153,6 +6051,7 @@
        34.211354
       ]
      ],
+     "label": "Hashim ibn Utba to Jalula",
      "conjectural": true
     },
     {
@@ -6510,28 +6409,24 @@
        30.5
       ],
       [
-       44.1239,
-       30.771
+       44.0989,
+       30.8401
       ],
       [
-       44.2486,
-       31.0419
+       44.1986,
+       31.1802
       ],
       [
-       44.3739,
-       31.3127
+       44.2989,
+       31.5201
       ],
       [
-       44.5,
-       31.5833
+       44.4,
+       31.86
       ],
       [
-       44.4337,
-       31.8556
-      ],
-      [
-       44.3671,
-       32.1278
+       44.3501,
+       32.13
       ],
       [
        44.3,
@@ -6573,7 +6468,7 @@
    "id": "egypt",
    "title": "Amr ibn al-As takes Egypt",
    "time": "December 639 – November 641",
-   "narrative": "Egypt, the Byzantine granary, had been held by the Sasanians for a decade until 629. Amr ibn al-As began the conquest on his own initiative in December 639, entering Sinai and taking Pelusium and beating a counterattack at Bilbeis. He then turned not on Alexandria but on the fortress of Babylon, near modern Cairo, and in 640 won at Heliopolis by luring the garrison out. The Delta towns held for a year because he had no siege machines, but Alexandria surrendered by a treaty of 8 November 641, and Upper Egypt (the Thebaid) yielded almost without a fight.",
+   "narrative": "Egypt, the Byzantine granary, had been held by the Sasanians for a decade until 629. In one account Amr ibn al-As began the conquest on his own initiative; in another he persuaded Umar to approve it, and the caliph is said to have had a change of heart too late to stop it. In December 639 Amr entered Sinai, took Pelusium and beat a counterattack at Bilbeis. He then turned not on Alexandria but on the fortress of Babylon, near modern Cairo, and in July 640 took Heliopolis. The walled towns of the Delta, protected by water, held out for a year or more, as Amr lacked siege machinery, but Alexandria surrendered by a treaty of 8 November 641, and Upper Egypt (the Thebaid) yielded almost without a fight.",
    "positions": {
     "sad": {
      "state": "hidden"
@@ -6640,7 +6535,7 @@
       31.704812,
       30.489168
      ],
-     "text": "Heliopolis 640: garrison lured away",
+     "text": "Heliopolis taken, July 640",
      "kind": "clash"
     }
    ],
@@ -7044,8 +6939,8 @@
   {
    "id": "nahavand",
    "title": "Nahavand, the victory of victories",
-   "time": "641-642",
-   "narrative": "Yazdegerd had raised a new army and made a stand at Nahavand, in the hills south of Hamadan. Umar's general al-Nu'man ibn Muqrin attacked and defeated it. The Muslims called it the victory of victories, and the Persians were never again able to offer effective resistance as one army. Sources date the battle to 641 or 642; Wikidata's own coordinates for it are those of al-Qadisiyya, so the site shown here is the town's. The caliphate now held Khuzestan and the western Zagros.",
+   "time": "642",
+   "narrative": "Yazdegerd raised a new army, which made a stand in 642 at Nahavand, some forty miles south of Hamadan. Umar's general al-Nu'man ibn Muqrin attacked and defeated it; both he and the Persian commander Firuzan died in the battle. The Muslims called it the victory of victories, and the Persians were never again able to offer effective resistance as one army. The Sasanians then lost the surrounding cities, including Isfahan.",
    "positions": {
     "amr": {
      "state": "hidden"
@@ -7056,13 +6951,6 @@
       34.135731
      ],
      "state": "engaged"
-    },
-    "yazdegerd": {
-     "at": [
-      48.458597,
-      34.261636
-     ],
-     "state": "routed"
     }
    },
    "moves": [
@@ -7101,25 +6989,6 @@
      ],
      "label": "al-Nu'man ibn Muqrin",
      "conjectural": true
-    },
-    {
-     "unit": "yazdegerd",
-     "type": "march",
-     "path": [
-      [
-       48.427635,
-       34.745331
-      ],
-      [
-       48.5,
-       34.5
-      ],
-      [
-       48.458597,
-       34.261636
-      ]
-     ],
-     "conjectural": true
     }
    ],
    "date": {
@@ -7148,7 +7017,7 @@
     {
      "name": "Battle of Nahavand",
      "wikidata": "Q603549",
-     "role": "641/642"
+     "role": "642"
     },
     {
      "name": "Yazdegerd III",
@@ -7505,9 +7374,12 @@
    "id": "persia-fall",
    "title": "The fall of the Sasanian Empire",
    "time": "642-651",
-   "narrative": "The conquest of the plateau was slow, since distances were great and towns and fortresses had to be taken one by one. Yazdegerd retreated east with a dwindling band and was eventually murdered in Khurasan. From 642 the armies took Iran, then Khurasan, Transoxania, Makran and the lands of the Caucasus; some of these had to be won again under Uthman, who succeeded Umar in 644. By 651 the Sasanian line was extinct and the caliphate's frontier stood at the Oxus and the lower Indus. The line shown here is a schematic axis of advance.",
+   "narrative": "The conquest of the plateau was slow, since distances were great and towns and fortresses had to be taken one by one. Yazdegerd fled with a dwindling band from Isfahan to Istakhr, Kirman and Sakastan, and at last to Merv in Khurasan; a miller killed him near Merv in 651. From 642 the armies took Iran, then Khurasan, Makran and the lands of the Caucasus, some of which had to be won again under Uthman, who succeeded Umar in 644. One account adds Transoxania to Umar's conquests; another has Umar forbid his general Ahnaf ibn Qays to cross the Oxus. Yazdegerd's death ended the Sasanian Empire, the conquest of Persia was complete by 651, and under Uthman the caliphate's frontier reached the Oxus and the lower Indus.",
    "positions": {
     "numan": {
+     "state": "hidden"
+    },
+    "east-army": {
      "at": [
       61.61285,
       37.504078
@@ -7524,7 +7396,7 @@
    },
    "moves": [
     {
-     "unit": "numan",
+     "unit": "east-army",
      "type": "march",
      "path": [
       [
@@ -7560,27 +7432,35 @@
      "type": "retreat",
      "path": [
       [
-       48.458597,
-       34.261636
+       48.427635,
+       34.745331
       ],
       [
-       51.43666,
-       35.59035
+       51.665,
+       32.67079
       ],
       [
-       54.0,
-       36.4
+       52.9094,
+       29.9817
       ],
       [
-       58.79223,
-       36.21056
+       57.0678,
+       30.2911
+      ],
+      [
+       61.86,
+       30.96
+      ],
+      [
+       62.2162,
+       34.3491
       ],
       [
        61.88525,
        37.647969
       ]
      ],
-     "label": "flight to Khurasan",
+     "label": "Isfahan, Istakhr, Kirman, Sakastan, Merv",
      "conjectural": true
     }
    ],
@@ -7633,7 +7513,7 @@
     {
      "name": "Yazdegerd III",
      "wikidata": "Q208463",
-     "role": "murdered 651 or 652"
+     "role": "killed near Merv, 651"
     }
    ],
    "features": {
@@ -7696,10 +7576,6 @@
       ],
       [
        [
-        32.5017,
-        25.4664
-       ],
-       [
         32.3594,
         25.6281
        ],
@@ -7754,21 +7630,13 @@
        [
         32.7288,
         25.4425
+       ],
+       [
+        32.5017,
+        25.4664
        ]
       ],
       [
-       [
-        47.2567,
-        30.7752
-       ],
-       [
-        47.1317,
-        30.7063
-       ],
-       [
-        46.9114,
-        30.6946
-       ],
        [
         44.1884,
         31.7778
@@ -7790,27 +7658,83 @@
         33.5489
        ],
        [
-        44.9918,
-        34.563
+        44.7877,
+        34.425
        ],
        [
-        45.214,
-        34.5956
+        44.8512,
+        34.5316
        ],
        [
-        45.4195,
-        34.519
+        45.0793,
+        34.6357
        ],
        [
-        47.334,
-        31.131
+        48.325,
+        35.1099
        ],
        [
-        47.3609,
-        30.9426
+        48.3707,
+        35.1387
+       ],
+       [
+        51.3028,
+        35.9333
+       ],
+       [
+        61.7582,
+        37.9468
+       ],
+       [
+        62.0228,
+        37.9228
+       ],
+       [
+        62.1691,
+        37.842
+       ],
+       [
+        62.2934,
+        37.5837
+       ],
+       [
+        62.1485,
+        37.332
+       ],
+       [
+        52.8466,
+        29.3673
+       ],
+       [
+        52.6485,
+        29.2595
+       ],
+       [
+        52.3427,
+        29.289
+       ],
+       [
+        48.6129,
+        30.9404
+       ],
+       [
+        47.0945,
+        30.6496
+       ],
+       [
+        46.8533,
+        30.663
+       ],
+       [
+        46.716,
+        30.7723
        ]
       ],
       [
+       [
+        35.0213,
+        29.3652
+       ],
        [
         34.9135,
         29.3871
@@ -7866,72 +7790,6 @@
        [
         35.1243,
         29.4008
-       ],
-       [
-        35.0213,
-        29.3652
-       ]
-      ],
-      [
-       [
-        48.4849,
-        30.9971
-       ],
-       [
-        48.3441,
-        31.0926
-       ],
-       [
-        48.2494,
-        31.3063
-       ],
-       [
-        48.0776,
-        34.7845
-       ],
-       [
-        48.1524,
-        35.0013
-       ],
-       [
-        48.3707,
-        35.1387
-       ],
-       [
-        51.3028,
-        35.9333
-       ],
-       [
-        61.7582,
-        37.9468
-       ],
-       [
-        62.0228,
-        37.9228
-       ],
-       [
-        62.1691,
-        37.842
-       ],
-       [
-        62.2934,
-        37.5837
-       ],
-       [
-        62.1485,
-        37.332
-       ],
-       [
-        52.8466,
-        29.3673
-       ],
-       [
-        52.6485,
-        29.2595
-       ],
-       [
-        52.3427,
-        29.289
        ]
       ]
      ]
@@ -8097,9 +7955,9 @@
    "id": "maghreb",
    "title": "Cyrenaica, Tripoli and Sufetula",
    "time": "647",
-   "narrative": "With the Byzantines gone from Egypt, the exarch Gregory declared the African province independent. Abd Allah ibn Sa'd, governor of Egypt, sent raiding parties west, and Uthman approved a full campaign with 10,000 reinforcements. The army assembled in Cyrenaica and went on to take Tripoli and then Sufetula, Gregory's capital, where Gregory was killed in 647 thanks to Abd Allah ibn al-Zubayr's tactics. The Africans paid tribute and the Muslims left, withdrawing to Barqa; no annexation followed. After the First Fitna they pulled back to Egypt, and the next invasion came only in 664.",
+   "narrative": "With the Byzantines gone from Egypt, the exarch Gregory declared the African province independent. Abd Allah ibn Sa'd, governor of Egypt, sent raiding parties west, and Uthman approved a full campaign with 10,000 reinforcements. The army assembled in Cyrenaica and went on to take Tripoli and then Sufetula, Gregory's capital, where Gregory was killed in 647; by Ibn al-Athir's account the winning tactics were Abd Allah ibn al-Zubayr's. The Africans paid tribute and the Muslims left, withdrawing to Barqa; no annexation followed. After the First Fitna they pulled back to Egypt, and the next invasion came only in 664.",
    "positions": {
-    "numan": {
+    "east-army": {
      "state": "hidden"
     },
     "yazdegerd": {
@@ -8117,7 +7975,7 @@
       9.230451,
       35.294299
      ],
-     "state": "destroyed"
+     "state": "routed"
     }
    },
    "moves": [
@@ -8370,22 +8228,6 @@
       ],
       [
        [
-        47.2567,
-        30.7752
-       ],
-       [
-        47.1317,
-        30.7063
-       ],
-       [
-        46.9114,
-        30.6946
-       ],
-       [
-        44.1884,
-        31.7778
-       ],
-       [
         44.0576,
         31.9198
        ],
@@ -8402,24 +8244,80 @@
         33.5489
        ],
        [
-        44.9918,
-        34.563
+        44.7877,
+        34.425
        ],
        [
-        45.214,
-        34.5956
+        44.8512,
+        34.5316
        ],
        [
-        45.4195,
-        34.519
+        45.0793,
+        34.6357
        ],
        [
-        47.334,
-        31.131
+        48.325,
+        35.1099
        ],
        [
-        47.3609,
-        30.9426
+        48.3707,
+        35.1387
+       ],
+       [
+        51.3028,
+        35.9333
+       ],
+       [
+        61.7582,
+        37.9468
+       ],
+       [
+        62.0228,
+        37.9228
+       ],
+       [
+        62.1691,
+        37.842
+       ],
+       [
+        62.2934,
+        37.5837
+       ],
+       [
+        62.1485,
+        37.332
+       ],
+       [
+        52.8466,
+        29.3673
+       ],
+       [
+        52.6485,
+        29.2595
+       ],
+       [
+        52.3427,
+        29.289
+       ],
+       [
+        48.6129,
+        30.9404
+       ],
+       [
+        47.0945,
+        30.6496
+       ],
+       [
+        46.8533,
+        30.663
+       ],
+       [
+        46.716,
+        30.7723
+       ],
+       [
+        44.1884,
+        31.7778
        ]
       ],
       [
@@ -8482,68 +8380,6 @@
        [
         35.0213,
         29.3652
-       ]
-      ],
-      [
-       [
-        48.4849,
-        30.9971
-       ],
-       [
-        48.3441,
-        31.0926
-       ],
-       [
-        48.2494,
-        31.3063
-       ],
-       [
-        48.0776,
-        34.7845
-       ],
-       [
-        48.1524,
-        35.0013
-       ],
-       [
-        48.3707,
-        35.1387
-       ],
-       [
-        51.3028,
-        35.9333
-       ],
-       [
-        61.7582,
-        37.9468
-       ],
-       [
-        62.0228,
-        37.9228
-       ],
-       [
-        62.1691,
-        37.842
-       ],
-       [
-        62.2934,
-        37.5837
-       ],
-       [
-        62.1485,
-        37.332
-       ],
-       [
-        52.8466,
-        29.3673
-       ],
-       [
-        52.6485,
-        29.2595
-       ],
-       [
-        52.3427,
-        29.289
        ]
       ]
      ]
@@ -8961,7 +8797,7 @@
    "id": "fleets",
    "title": "Anatolia, Cyprus and the first fleets",
    "time": "647-655",
-   "narrative": "Umar had refused Mu'awiya's plan for a navy, thinking the risk too great; Uthman approved it. In 647 Mu'awiya, governor of Syria, led an army into Cappadocia as far as Caesarea Mazaca, and in 648 raiders reached Phrygia. In 650 his fleet took Constantia, capital of Cyprus, after a short siege and made a treaty; after a breach it returned in 654 with 500 ships and left 12,000 men as garrison. The fleet went on to Crete and Rhodes. The Taurus remained the line in Anatolia, and in 655 Constans II's fleet was beaten off Lycia at the Battle of the Masts.",
+   "narrative": "Umar had refused Mu'awiya's plan for a navy, thinking the risk too great; Uthman approved it. In 647 Mu'awiya, governor of Syria, led an army into Cappadocia as far as Caesarea Mazaca, and in 648 raiders reached Phrygia. In 649 or 650 his fleet took Constantia, capital of Cyprus, after a short siege and made a treaty; after a breach it returned, in 650 or 654, with 500 ships and 12,000 men and left a garrison. The fleet also struck Crete and Rhodes. The Taurus remained the line in Anatolia, and in 655 Constans II's fleet was beaten off Lycia at the Battle of the Masts.",
    "positions": {
     "abdallah": {
      "state": "hidden"
@@ -9004,6 +8840,18 @@
        36.20365
       ],
       [
+       36.25,
+       36.6
+      ],
+      [
+       36.15,
+       36.95
+      ],
+      [
+       35.4,
+       37.0
+      ],
+      [
        34.89515,
        36.91648
       ],
@@ -9038,6 +8886,14 @@
       [
        34.08,
        34.96
+      ],
+      [
+       33.7,
+       34.72
+      ],
+      [
+       33.0,
+       34.45
       ],
       [
        31.0,
@@ -9091,7 +8947,7 @@
     {
      "name": "Byzantine Empire",
      "wikidata": "Q12544",
-     "role": "loses Cyprus, Crete and Rhodes",
+     "role": "loses Cyprus; Crete and Rhodes attacked",
      "show": true
     },
     {
@@ -9115,10 +8971,6 @@
      "active": true,
      "area": [
       [
-       [
-        44.3739,
-        14.9329
-       ],
        [
         44.1069,
         14.9096
@@ -9166,6 +9018,10 @@
        [
         44.5832,
         15.0951
+       ],
+       [
+        44.3739,
+        14.9329
        ]
       ],
       [
@@ -9268,14 +9124,6 @@
       ],
       [
        [
-        47.1317,
-        30.7063
-       ],
-       [
-        46.9114,
-        30.6946
-       ],
-       [
         44.1884,
         31.7778
        ],
@@ -9296,28 +9144,76 @@
         33.5489
        ],
        [
-        44.9918,
-        34.563
+        44.7877,
+        34.425
        ],
        [
-        45.214,
-        34.5956
+        44.8512,
+        34.5316
        ],
        [
-        45.4195,
-        34.519
+        45.0793,
+        34.6357
        ],
        [
-        47.334,
-        31.131
+        48.325,
+        35.1099
        ],
        [
-        47.3609,
-        30.9426
+        48.3707,
+        35.1387
        ],
        [
-        47.2567,
-        30.7752
+        51.3028,
+        35.9333
+       ],
+       [
+        61.7582,
+        37.9468
+       ],
+       [
+        62.0228,
+        37.9228
+       ],
+       [
+        62.1691,
+        37.842
+       ],
+       [
+        62.2934,
+        37.5837
+       ],
+       [
+        62.1485,
+        37.332
+       ],
+       [
+        52.8466,
+        29.3673
+       ],
+       [
+        52.6485,
+        29.2595
+       ],
+       [
+        52.3427,
+        29.289
+       ],
+       [
+        48.6129,
+        30.9404
+       ],
+       [
+        47.0945,
+        30.6496
+       ],
+       [
+        46.8533,
+        30.663
+       ],
+       [
+        46.716,
+        30.7723
        ]
       ],
       [
@@ -9401,68 +9297,6 @@
         35.0213,
         29.3652
        ]
-      ],
-      [
-       [
-        48.4849,
-        30.9971
-       ],
-       [
-        48.3441,
-        31.0926
-       ],
-       [
-        48.2494,
-        31.3063
-       ],
-       [
-        48.0776,
-        34.7845
-       ],
-       [
-        48.1524,
-        35.0013
-       ],
-       [
-        48.3707,
-        35.1387
-       ],
-       [
-        51.3028,
-        35.9333
-       ],
-       [
-        61.7582,
-        37.9468
-       ],
-       [
-        62.0228,
-        37.9228
-       ],
-       [
-        62.1691,
-        37.842
-       ],
-       [
-        62.2934,
-        37.5837
-       ],
-       [
-        62.1485,
-        37.332
-       ],
-       [
-        52.8466,
-        29.3673
-       ],
-       [
-        52.6485,
-        29.2595
-       ],
-       [
-        52.3427,
-        29.289
-       ]
       ]
      ]
     },
@@ -9476,7 +9310,7 @@
      "state": null
     },
     "barqa": {
-     "state": null
+     "active": false
     },
     "tripoli": {
      "state": null
@@ -9538,16 +9372,28 @@
        36.2037
       ],
       [
-       35.8488,
-       36.3831
+       36.2068,
+       36.4018
       ],
       [
-       35.5324,
-       36.5617
+       36.25,
+       36.6
       ],
       [
-       35.2145,
-       36.7395
+       36.15,
+       36.95
+      ],
+      [
+       35.7751,
+       36.9756
+      ],
+      [
+       35.4,
+       37.0
+      ],
+      [
+       35.1474,
+       36.9585
       ],
       [
        34.8952,
@@ -9603,12 +9449,16 @@
        34.96
       ],
       [
-       33.0496,
-       34.8153
+       33.7,
+       34.72
       ],
       [
-       32.0228,
-       34.6619
+       33.0,
+       34.45
+      ],
+      [
+       32.0003,
+       34.4791
       ],
       [
        31.0,
@@ -9662,7 +9512,7 @@
    "id": "fitna",
    "title": "The First Fitna",
    "time": "656-661",
-   "narrative": "Uthman was murdered in June 656, ending the expansion. Ali, chosen caliph by the rebels and the townspeople of Medina, moved the capital to Kufa and beat Talha, al-Zubayr and Aisha at the Battle of the Camel, near Basra. Mu'awiya, Uthman's cousin and governor of Syria, demanded vengeance, and Ali's Iraqis fought his Syrians to a stalemate at Siffin in July 657; an arbitration failed and the Kharijites broke away. Weakened, Ali lost most of the caliphate to Mu'awiya, recognized at Jerusalem in 660. Ali was murdered in 661, and his son Hasan gave up the title; Mu'awiya entered Kufa and founded the Umayyad Caliphate.",
+   "narrative": "Uthman was murdered in June 656, ending the expansion. Ali, chosen caliph by the rebels and the townspeople of Medina, moved the capital to Kufa and beat Talha, al-Zubayr and Aisha at the Battle of the Camel, near Basra. Mu'awiya, Uthman's cousin and governor of Syria, demanded vengeance, and Ali's Iraqis fought his Syrians to a stalemate at Siffin in July 657; an arbitration failed and the Kharijites broke away. Weakened, Ali lost most of the caliphate to Mu'awiya, recognized at Jerusalem in 660. Ali was assassinated by a Kharijite in 661, and his son Hasan gave up the title; Mu'awiya entered Kufa and founded the Umayyad Caliphate.",
    "positions": {
     "anatolia-raid": {
      "state": "hidden"
@@ -9845,7 +9695,7 @@
      "active": false
     },
     "salamis": {
-     "state": null
+     "active": false
     },
     "kufa": {
      "active": true

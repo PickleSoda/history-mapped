@@ -29,9 +29,9 @@
   ],
   "zoom": 4.0
  },
- "intro": "The First Crusade was the armed pilgrimage to Jerusalem that Pope Urban II called at the Council of Clermont in November 1095, after the Byzantine emperor Alexios asked the West for soldiers against the Seljuk Turks. A wave of poor pilgrims under Peter the Hermit went first and was destroyed in Asia Minor in 1096. The princes' four armies followed by different roads to Constantinople, took Nicaea with the Byzantines, beat the Turks at Dorylaeum, crossed Anatolia and starved through the siege of Antioch before routing Kerbogha's relief army. Baldwin carved out the County of Edessa on the way and Bohemond kept Antioch. A greatly reduced army marched down the coast and stormed Jerusalem on 15 July 1099, then beat a Fatimid army at Ascalon. This map follows the marches in twelve steps; the routes and shaded states are reconstructions.",
- "outcome": "The crusaders took Jerusalem and founded the crusader states of Edessa, Antioch and Jerusalem, returning only Nicaea and part of western Anatolia to Byzantium.",
- "uncertainty": "Every march line is a reconstruction through towns the sources name; they do not trace roads. The German and Balkan legs of Peter's and Godfrey's marches, Raymond's road through Italy, the sea crossing of Bohemond from the Italian coast and the starting points of Godfrey and Bohemond are conjectural, as are Kerbogha's route from Mosul, the roads from the Cilician Gates to Antioch and the coastal stops between Tyre and Jaffa. The shaded crusader states are hulls drawn around named towns, not borders; the real edges were ragged and many towns inside them held out. Sources disagree on dates and numbers: the article gives 18 June for Nicaea's surrender while Wikidata gives 19 June, and gives both 9 August and 12 August for Ascalon. The site of the battle of Ascalon is approximate, and Wikidata's point for the siege of Nicaea does not lie on the city, so the city's own point is used. No account of Urban's speech predates Jerusalem's fall, and army sizes are loose estimates.",
+ "intro": "The First Crusade was the armed pilgrimage to Jerusalem that Pope Urban II called at the Council of Clermont in November 1095, after the Byzantine emperor Alexios asked the West for soldiers against the Seljuk Turks. A wave of poor pilgrims under Peter the Hermit went first and was destroyed in Asia Minor in 1096. The princes' four armies followed by different roads to Constantinople, took Nicaea with the Byzantines, beat the Turks at Dorylaeum, crossed Anatolia and starved through the siege of Antioch before routing Kerbogha's relief army. Baldwin carved out the County of Edessa on the way and Bohemond kept Antioch. A greatly reduced army marched down the coast and stormed Jerusalem on 15 July 1099, then beat a Fatimid army at Ascalon. The marching routes and the extent of the new crusader states are reconstructions.",
+ "outcome": "The crusaders took Jerusalem and founded the crusader states of Edessa, Antioch and Jerusalem, while Nicaea and much of western Anatolia were restored to Byzantium.",
+ "uncertainty": "Every march line is a reconstruction through named towns, not a traced road, and the starting points of Godfrey and Bohemond are conjectural. The crusader states are rough areas around named towns, not borders, and the site of the battle of Ascalon is approximate. Accounts differ on dates: Nicaea surrendered on 18 or 19 June 1097, Antioch fell on 2 or 3 June 1098, and the battle of Ascalon is dated 9 or 12 August 1099. Kilij Arslan's battle with the besiegers of Nicaea is dated 16 May, or 21 May, after a garrison sally on 16 May that cost 200 men and the defeat of an advance party on 20 May. Kerbogha's three-week delay is placed at Edessa or at Saruj. On 28 June the Franks marched out of Antioch in four battle groups, or in six divisions with a seventh formed during the battle. Army sizes are loose estimates: the force that reached Jerusalem is put at about 12,000 men with 1,500 cavalry, or at 12,000 to 14,000 with 1,200 to 1,300 cavalry, and the historian Jonathan Riley-Smith suggests as few as 15,000 people in all at the siege. Al-Afdal's army at Ascalon is put at perhaps as many as 20,000; the Gesta Francorum's 200,000 is an exaggeration. There are no reliable figures for the Jerusalem massacre: contemporary Arab claims of 70,000 or 100,000 dead are thought unrealistic for a city of about 30,000, modern estimates run from 3,000 to 10,000, and some historians propose that later medieval sources exaggerated its scale. No account of Urban's speech predates Jerusalem's fall.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -63,6 +63,16 @@
   {
    "title": "Siege of Jerusalem (1099) — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Nicaea — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Nicaea",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Ascalon — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ascalon",
    "kind": "web"
   }
  ],
@@ -234,8 +244,8 @@
     3.08694,
     45.77972
    ],
-   "side": "crusaders",
    "active": false,
+   "side": "crusaders",
    "entity": {
     "name": "Clermont-Ferrand",
     "wikidata": "Q42168"
@@ -249,8 +259,8 @@
     28.97602,
     41.01224
    ],
-   "side": "byzantines",
    "active": false,
+   "side": "byzantines",
    "entity": {
     "name": "Constantinople",
     "wikidata": "Q16869"
@@ -264,8 +274,8 @@
     20.45694,
     44.81778
    ],
-   "side": "byzantines",
-   "active": false
+   "active": false,
+   "side": "byzantines"
   },
   {
    "id": "nicaea",
@@ -275,8 +285,8 @@
     29.7195,
     40.429
    ],
-   "side": "turks",
    "active": false,
+   "side": "turks",
    "entity": {
     "name": "Nicaea",
     "wikidata": "Q739037"
@@ -290,8 +300,8 @@
     34.9,
     36.91667
    ],
-   "side": "turks",
    "active": false,
+   "side": "turks",
    "entity": {
     "name": "Tarsus",
     "wikidata": "Q134287"
@@ -305,11 +315,11 @@
     38.79167,
     37.15833
    ],
-   "side": "turks",
    "active": false,
+   "side": "turks",
    "entity": {
-    "name": "Şanlıurfa",
-    "wikidata": "Q133118"
+    "name": "Edessa",
+    "wikidata": "Q1190403"
    }
   },
   {
@@ -320,8 +330,8 @@
     36.16139,
     36.20222
    ],
-   "side": "turks",
    "active": false,
+   "side": "turks",
    "entity": {
     "name": "Antioch",
     "wikidata": "Q200441"
@@ -335,8 +345,8 @@
     35.77806,
     35.52
    ],
-   "side": "crusaders",
    "active": false,
+   "side": "crusaders",
    "entity": {
     "name": "Latakia",
     "wikidata": "Q200030"
@@ -350,8 +360,8 @@
     36.66833,
     35.64333
    ],
-   "side": "turks",
-   "active": false
+   "active": false,
+   "side": "turks"
   },
   {
    "id": "arqa",
@@ -361,7 +371,6 @@
     36.04,
     34.52972
    ],
-   "side": "turks",
    "active": false
   },
   {
@@ -372,7 +381,6 @@
     35.83444,
     34.43667
    ],
-   "side": "fatimids",
    "active": false,
    "entity": {
     "name": "Tripoli, Lebanon",
@@ -387,8 +395,8 @@
     34.8625,
     31.9275
    ],
-   "side": "fatimids",
    "active": false,
+   "side": "fatimids",
    "entity": {
     "name": "Ramla",
     "wikidata": "Q221447"
@@ -402,8 +410,8 @@
     35.2167,
     31.7833
    ],
-   "side": "fatimids",
    "active": false,
+   "side": "fatimids",
    "entity": {
     "name": "Jerusalem",
     "wikidata": "Q1218"
@@ -417,11 +425,11 @@
     34.55806,
     31.67056
    ],
-   "side": "fatimids",
    "active": false,
+   "side": "fatimids",
    "entity": {
-    "name": "Ashkelon",
-    "wikidata": "Q60956"
+    "name": "Ascalon",
+    "wikidata": "Q104664899"
    }
   },
   {
@@ -906,6 +914,26 @@
     [
      28.976,
      41.0122
+    ],
+    [
+     29.2,
+     40.93
+    ],
+    [
+     29.43,
+     40.8
+    ],
+    [
+     29.5,
+     40.72
+    ],
+    [
+     29.3,
+     40.55
+    ],
+    [
+     29.1561,
+     40.4317
     ]
    ],
    "active": false,
@@ -1755,12 +1783,12 @@
      36.8767
     ],
     [
-     37.9854,
-     36.9266
+     37.9608,
+     36.972
     ],
     [
-     38.4244,
-     36.975
+     38.3757,
+     37.0659
     ],
     [
      38.7917,
@@ -1999,8 +2027,16 @@
      31.7833
     ],
     [
-     34.95,
-     31.7
+     35.05,
+     31.85
+    ],
+    [
+     34.8625,
+     31.9275
+    ],
+    [
+     34.7101,
+     31.7991
     ],
     [
      34.5581,
@@ -2016,7 +2052,7 @@
    "id": "clermont",
    "title": "Urban II preaches at Clermont",
    "time": "November 1095 – spring 1096",
-   "narrative": "The Byzantine emperor Alexios, pressed by the Seljuk Turks, sent envoys to the pope at Piacenza in March 1095 and asked for soldiers. Urban II turned to his native France, and on 27 November, at the end of a ten-day council at Clermont, he called a crowd of nobles and clergy to an armed pilgrimage to Jerusalem, with forgiveness of sins for those who died on the way. No account of the speech was written down before Jerusalem fell, so what he said is partly later reconstruction. Adhemar of Le Puy took the cross first, Raymond of Toulouse soon after, and through the winter preachers carried the call over France, Germany and Italy. The departure was set for 15 August 1096.",
+   "narrative": "The Byzantine emperor Alexios, pressed by the Seljuk Turks, sent envoys to the pope at Piacenza in March 1095 and asked for soldiers. Urban II turned to his native France, and on 27 November, at the end of a ten-day council at Clermont, he called a crowd of nobles and clergy to an armed pilgrimage to Jerusalem, with forgiveness of sins for those who died on the way. No account of the speech was written down before Jerusalem fell, so what he said is partly later reconstruction. Urban had already won over Adhemar of Le Puy, who took the cross first, and Raymond of Toulouse; through the winter preachers carried the call over France, Germany and Italy. The departure was set for 15 August 1096.",
    "notes": [
     {
      "at": [
@@ -2094,13 +2130,14 @@
    "id": "peoples-crusade",
    "title": "Peter the Hermit's host",
    "time": "April – October 1096",
-   "narrative": "Months before the princes were ready, bands of poor pilgrims and a few knights set out under Peter the Hermit and his lieutenant Walter Sans Avoir. They had little discipline: they plundered around Belgrade and clashed with the Hungarians, and Byzantine troops had to restrain them at Niš. In the Rhineland, crusaders under Emicho and others attacked the Jewish communities of Speyer, Worms and Mainz in May. Peter reached Constantinople in August and Alexios ferried the unruly crowd across the Bosporus within a week. In Asia Minor the host split and plundered, and on 21 October Turkish archers destroyed it at Civetot. Walter was killed; Peter, who was in Constantinople, lived to join the later armies.",
+   "narrative": "Months before the princes were ready, bands of peasants and petty nobles, with many knights among them, set out under Peter the Hermit and his lieutenant Walter Sans Avoir. They had little discipline: they plundered around Belgrade and clashed with the Hungarians, and Byzantine troops had to restrain them at Niš. In the Rhineland in May, crusaders under Emicho of Flonheim and others attacked the Jews of Speyer and Worms and destroyed the Jewish community of Mainz; thousands of Jews were killed or driven to suicide in these massacres. Peter reached Constantinople in August and Alexios ferried the unruly crowd across the Bosporus a week later. In Asia Minor the host split and plundered, and on 21 October Turkish archers destroyed it at Civetot. Walter was killed; Peter, who was in Constantinople, lived to join the later armies.",
    "positions": {
     "peter": {
      "at": [
-      28.880673,
-      41.084186
-     ]
+      29.203369,
+      40.40469
+     ],
+     "state": "routed"
     }
    },
    "moves": [
@@ -2173,11 +2210,31 @@
        41.15
       ],
       [
-       28.880673,
-       41.084186
+       28.97602,
+       41.01224
+      ],
+      [
+       29.2,
+       40.93
+      ],
+      [
+       29.43,
+       40.8
+      ],
+      [
+       29.5,
+       40.72
+      ],
+      [
+       29.3,
+       40.55
+      ],
+      [
+       29.203369,
+       40.40469
       ]
      ],
-     "label": "by Hungary and Niš; in Constantinople in August",
+     "label": "by Hungary and Niš to Constantinople; over the Bosporus to Civetot",
      "conjectural": true
     }
    ],
@@ -2187,7 +2244,7 @@
       7.434163,
       49.54978
      ],
-     "text": "May 1096: attacks on the Jews of Speyer, Worms, Mainz",
+     "text": "May 1096: massacres of Jews at Speyer, Worms, Mainz",
      "kind": "event"
     }
    ],
@@ -2202,8 +2259,8 @@
    },
    "camera": {
     "center": [
-     19.0,
-     45.5
+     20.5,
+     44.8
     ],
     "zoom": 4.6
    },
@@ -2507,6 +2564,26 @@
       [
        28.976,
        41.0122
+      ],
+      [
+       29.2,
+       40.93
+      ],
+      [
+       29.43,
+       40.8
+      ],
+      [
+       29.5,
+       40.72
+      ],
+      [
+       29.3,
+       40.55
+      ],
+      [
+       29.1561,
+       40.4317
       ]
      ]
     },
@@ -2524,7 +2601,7 @@
    "id": "princes-road",
    "title": "Four armies to Constantinople",
    "time": "August 1096 – April 1097",
-   "narrative": "The main armies left around the appointed time and took different roads. Godfrey of Bouillon crossed Hungary once his brother Baldwin was given as hostage for his men's conduct. Raymond of Toulouse led the Provençals down the Dalmatian coast, through a hostile country and the realm of Duklja, to Durrës and east. Bohemond and Tancred took their Normans by sea to Durrës and on by land. Hugh of Vermandois came first, then Godfrey, Raymond and Bohemond; the other princes of northern France arrived over the winter. Alexios wanted them over the Bosporus fast, and asked each leader for an oath of fealty and a promise to return reconquered land. Godfrey swore first. Raymond only promised to do the empire no harm.",
+   "narrative": "The main armies left around the appointed time and took different roads. Godfrey of Bouillon crossed Hungary once his brother Baldwin was given as hostage for his men's conduct. Raymond of Toulouse led the Provençals down the Dalmatian coast, through a hostile country and the realm of Duklja, to Durrës and east. Bohemond and Tancred took their Normans by sea to Durrës and on by land. Hugh of Vermandois came first, then Godfrey, Raymond and Bohemond; the armies gathered outside the walls between November 1096 and April 1097. Alexios wanted them over the Bosporus fast, and asked each leader for an oath of fealty and a promise to return reconquered land. Godfrey swore first. Raymond only promised to do the empire no harm.",
    "positions": {
     "peter": {
      "state": "hidden"
@@ -2833,7 +2910,7 @@
     {
      "name": "Durrës",
      "wikidata": "Q83285",
-     "role": "Durrës, landing for two armies"
+     "role": "Durrës, reached by two armies"
     },
     {
      "name": "Alexios I Komnenos",
@@ -3580,8 +3657,8 @@
   {
    "id": "nicaea",
    "title": "Nicaea",
-   "time": "14 May – 18 June 1097",
-   "narrative": "In the first half of 1097 the crusaders crossed into Asia, and Alexios sent two generals, Manuel Boutoumites and Tatikios, with them. Their first target was Nicaea, capital of the Seljuk Sultanate of Rum, which Kilij Arslan had left lightly held while he fought the Danishmends. The siege began on 14 May. Arslan hurried back and attacked on 16 May but was driven off with heavy losses. The crusaders could not close Lake Iznik, which fed the city, until Alexios had boats hauled overland on logs; the garrison then surrendered to the Byzantines on 18 June, and the crusaders were paid, not allowed to loot. It is remembered as a rare case of Greek and Frankish cooperation.",
+   "time": "14 May – June 1097",
+   "narrative": "In the first half of 1097 the crusaders crossed into Asia, and Alexios sent two generals, Manuel Boutoumites and Tatikios, with them. Their first target was Nicaea, capital of the Seljuk Sultanate of Rum, where Kilij Arslan had left his treasury and family while he fought the Danishmends in central Anatolia. The siege began on 14 May. Arslan hurried back and attacked the besiegers but was driven off, with heavy losses on both sides. The crusaders could not close Lake Iznik, which fed the city, until Alexios had boats hauled overland on logs; the garrison then surrendered to the Byzantines on 18 or 19 June, and the crusaders were paid, not allowed to loot. It is remembered as a rare case of Greek and Frankish cooperation.",
    "positions": {
     "godfrey": {
      "state": "hidden"
@@ -3646,7 +3723,7 @@
     "end": {
      "year": 1097,
      "month": 6,
-     "day": 18
+     "day": 19
     }
    },
    "camera": {
@@ -3747,12 +3824,12 @@
    "id": "dorylaeum",
    "title": "Dorylaeum and the Anatolian plateau",
    "time": "1 July – September 1097",
-   "narrative": "Late in June the crusaders marched on in two columns, a Norman one ahead and a French one behind. On 1 July Kilij Arslan, with a larger army than before, caught the Normans at Dorylaeum and surrounded them with horse archers; they drew into a tight defensive mass around their baggage and camp followers and sent for help. When the French came up, Godfrey broke through and the legate Adhemar swung round to the rear, and the Turks fled. The march across the plateau was then unopposed but wretched: Arslan had burned the country, it was midsummer, and men and horses died of thirst. The army went by Konya and Heraclea to the Cilician Gates.",
+   "narrative": "Late in June the crusaders marched on in two columns, a Norman one ahead and a French one behind. On 1 July Kilij Arslan, with a larger army than before, caught the Normans at Dorylaeum and surrounded them with horse archers; they drew into a tight defensive mass around their baggage and camp followers and sent for help. When the French came up, Godfrey broke through and the legate Adhemar swung round to the rear, and the Turks fled. The march across the plateau was then unopposed but wretched: Arslan had burned the country, it was midsummer, food and water were short, and many men and horses died. Around mid-August the army was at Heraclea.",
    "positions": {
     "host": {
      "at": [
-      34.673077,
-      37.31226
+      33.938304,
+      37.53281
      ]
     },
     "kilij": {
@@ -3793,15 +3870,11 @@
        37.87277
       ],
       [
-       34.05167,
-       37.50583
-      ],
-      [
-       34.673077,
-       37.31226
+       33.938304,
+       37.53281
       ]
      ],
-     "label": "Dorylaeum, Konya, Heraclea",
+     "label": "Dorylaeum to Heraclea",
      "conjectural": true
     },
     {
@@ -3860,11 +3933,6 @@
      "name": "Godfrey of Bouillon",
      "wikidata": "Q76721",
      "role": "broke the Turkish line"
-    },
-    {
-     "name": "Cilician Gates",
-     "wikidata": "Q128884",
-     "role": "pass into Cilicia"
     },
     {
      "name": "Byzantine Empire",
@@ -3972,14 +4040,6 @@
       [
        34.0517,
        37.5058
-      ],
-      [
-       34.4194,
-       37.3961
-      ],
-      [
-       34.7861,
-       37.2853
       ]
      ]
     },
@@ -3993,7 +4053,7 @@
    "id": "edessa",
    "title": "Baldwin takes Edessa",
    "time": "15 September 1097 – 10 March 1098",
-   "narrative": "After the Cilician Gates Baldwin of Boulogne and Tancred left the main body for the Armenian lands. Baldwin wanted a lordship of his own and could count on local Armenians. Both men took Tarsus and Mamistra by turns and quarrelled over them. Baldwin parted from the army at Marash in October and with Armenian help took the fortresses of Ravendel and Turbessel. Early in 1098 Thoros of Edessa asked for help against the Turks and adopted him as son and co-regent. When rioters murdered Thoros on 9 March, Baldwin did nothing; the next day he was acclaimed count of Edessa, the first crusader state. Its grain and fortresses on the Euphrates then fed the army at Antioch.",
+   "narrative": "From Heraclea Baldwin of Boulogne and Tancred led separate contingents through the Cilician Gates into Cilicia, towards the Armenian lands. Baldwin wanted a lordship of his own and could count on local Armenians. Tancred reached Tarsus first, but its garrison gave Baldwin two towers and Tancred, outnumbered, let the town go; he then seized Mamistra, where their men skirmished. Baldwin rejoined the army at Marash, left it again on 17 October, and with Armenian help took the fortresses of Ravendel and Turbessel. Early in 1098 Thoros of Edessa asked for help against the Turks and adopted him as son and co-regent. When rioters murdered Thoros on 9 March, Baldwin did nothing; the next day he was acclaimed count of Edessa, the first crusader state. Its lands on the Euphrates then fed the army at Antioch, and its fortresses hindered the Seljuks.",
    "positions": {
     "kilij": {
      "state": "hidden"
@@ -4023,20 +4083,16 @@
      "type": "march",
      "path": [
       [
-       34.673077,
-       37.31226
+       33.938304,
+       37.53281
       ],
       [
-       35.3,
-       37.15
+       35.0,
+       37.85
       ],
       [
-       35.9,
-       37.35
-      ],
-      [
-       36.4,
-       37.45
+       36.0,
+       37.85
       ],
       [
        36.877186,
@@ -4075,10 +4131,6 @@
        36.87667
       ],
       [
-       38.42444,
-       36.975
-      ],
-      [
        38.723964,
        37.122357
       ]
@@ -4091,8 +4143,12 @@
      "type": "march",
      "path": [
       [
-       34.82002,
-       37.2583
+       33.983651,
+       37.559789
+      ],
+      [
+       34.78611,
+       37.28528
       ],
       [
        34.9,
@@ -4151,14 +4207,19 @@
      "role": "first crusader state"
     },
     {
-     "name": "Şanlıurfa",
-     "wikidata": "Q133118",
-     "role": "Edessa"
+     "name": "Edessa",
+     "wikidata": "Q1190403",
+     "role": "Baldwin's from March 1098"
     },
     {
      "name": "Tarsus",
      "wikidata": "Q134287",
-     "role": "taken by Baldwin and Tancred"
+     "role": "Tancred's first, then Baldwin's"
+    },
+    {
+     "name": "Cilician Gates",
+     "wikidata": "Q128884",
+     "role": "pass into Cilicia"
     },
     {
      "name": "Sultanate of Rum",
@@ -4181,7 +4242,10 @@
      "state": null
     },
     "tarsus": {
-     "active": true
+     "active": true,
+     "state": "captured",
+     "held_by": "crusaders",
+     "label": "Tarsus (garrisoned for Baldwin)"
     },
     "edessa": {
      "active": true,
@@ -4249,12 +4313,12 @@
        36.8767
       ],
       [
-       37.9854,
-       36.9266
+       37.9608,
+       36.972
       ],
       [
-       38.4244,
-       36.975
+       38.3757,
+       37.0659
       ],
       [
        38.7917,
@@ -4353,40 +4417,36 @@
        37.5058
       ],
       [
-       34.4194,
-       37.3961
+       34.3668,
+       37.6214
       ],
       [
-       34.7861,
-       37.2853
+       34.6829,
+       37.7361
       ],
       [
-       35.0433,
-       37.2179
+       35.0,
+       37.85
       ],
       [
-       35.3,
-       37.15
+       35.3333,
+       37.8509
       ],
       [
-       35.5996,
-       37.2504
+       35.6667,
+       37.8509
       ],
       [
-       35.9,
-       37.35
+       36.0,
+       37.85
       ],
       [
-       36.1498,
-       37.4003
+       36.3158,
+       37.7633
       ],
       [
-       36.4,
-       37.45
-      ],
-      [
-       36.6724,
-       37.5191
+       36.6309,
+       37.6758
       ],
       [
        36.9453,
@@ -4403,7 +4463,7 @@
    "id": "antioch-siege",
    "title": "The siege of Antioch",
    "time": "20 October 1097 – 2 June 1098",
-   "narrative": "The main army came down to Antioch, a city so large and strong that the crusaders had too few men to surround it, so it kept part of its supplies. The siege began on 20 October 1097 and dragged through the winter. By January hundreds, perhaps thousands, were dying of hunger, and many deserted, Stephen of Blois among them. Food reached the camp from Cilicia and Edessa and through the ports of Latakia and St Symeon, and in March an English squadron arrived with supplies. Separate relief armies from Damascus and Aleppo came in December and February and were beaten off, because the Muslim princes would not combine. Bohemond meanwhile bargained with an Armenian officer on the walls.",
+   "narrative": "The main army came down to Antioch, a city so large and strong that the crusaders had too few men to surround it, so it kept part of its supplies. The siege began on 20 October 1097 and dragged through the winter. By January hundreds, perhaps thousands, were dying of hunger, and men began to desert; Stephen of Blois left on 2 June, just before the city fell. Food reached the camp from Cilicia and Edessa and through the ports of Latakia and St Symeon, and in March an English squadron arrived with supplies. Separate relief armies from Damascus and Aleppo came in December and February and were beaten off; combined, they would probably have won. Bohemond meanwhile bargained with an Armenian officer on the walls.",
    "positions": {
     "tancred": {
      "state": "hidden"
@@ -4502,7 +4562,7 @@
     {
      "name": "Stephen of Blois",
      "wikidata": "Q316006",
-     "role": "deserted in January"
+     "role": "deserted on 2 June 1098"
     },
     {
      "name": "Latakia",
@@ -4616,40 +4676,36 @@
        37.5058
       ],
       [
-       34.4194,
-       37.3961
+       34.3668,
+       37.6214
       ],
       [
-       34.7861,
-       37.2853
+       34.6829,
+       37.7361
       ],
       [
-       35.0433,
-       37.2179
+       35.0,
+       37.85
       ],
       [
-       35.3,
-       37.15
+       35.3333,
+       37.8509
       ],
       [
-       35.5996,
-       37.2504
+       35.6667,
+       37.8509
       ],
       [
-       35.9,
-       37.35
+       36.0,
+       37.85
       ],
       [
-       36.1498,
-       37.4003
+       36.3158,
+       37.7633
       ],
       [
-       36.4,
-       37.45
-      ],
-      [
-       36.6724,
-       37.5191
+       36.6309,
+       37.6758
       ],
       [
        36.9453,
@@ -4688,7 +4744,7 @@
    "id": "kerbogha",
    "title": "Kerbogha and the sortie",
    "time": "2 – 28 June 1098",
-   "narrative": "Kerbogha of Mosul raised an army from southern Syria, northern Iraq and Anatolia, but lost three weeks at Edessa, a delay that proved decisive. On 2 June the Armenian Firouz let Bohemond and a few men into Antioch and opened a gate; the crusaders entered and killed most of the Muslims and many Christians in the confusion. Two days later Kerbogha's vanguard besieged them within the walls. Stephen of Blois had by then convinced Alexios that all was lost, and the emperor turned back. After a failed assault and a discovery of the Holy Lance by Peter Bartholomew, the Franks marched out on 28 June in four bodies. The disorganised Muslim army broke and fled almost without a fight.",
+   "narrative": "Kerbogha of Mosul raised an army from southern Syria, northern Iraq and Anatolia, but lost three weeks trying to win back Baldwin's towns, a delay that proved decisive. On the night of 2–3 June the Armenian Firouz let Bohemond and a small party into Antioch and a gate was opened; in the sack the crusaders killed most of the Muslim inhabitants and many Greek, Syrian and Armenian Christians in the confusion. On 4 June Kerbogha's vanguard arrived and shut them in. The fleeing Stephen of Blois told Alexios that all was lost, and the emperor turned back. Kerbogha's assaults on the walls failed, and the visionary Peter Bartholomew claimed to have found the Holy Lance. On 28 June the Franks marched out to give battle; Kerbogha's army attacked in disorder, Duqaq and other allies deserted him, and it broke and fled.",
    "positions": {
     "host": {
      "at": [
@@ -4742,7 +4798,7 @@
        36.274166
       ]
      ],
-     "label": "three weeks lost at Edessa",
+     "label": "three weeks lost on the way",
      "conjectural": true
     }
    ],
@@ -4792,7 +4848,7 @@
     {
      "name": "Antioch",
      "wikidata": "Q200441",
-     "role": "taken 2 June 1098"
+     "role": "taken June 1098"
     },
     {
      "name": "Seljuk Empire",
@@ -4809,7 +4865,7 @@
     "antioch": {
      "state": "captured",
      "held_by": "crusaders",
-     "label": "Antioch (taken 2 June 1098)"
+     "label": "Antioch (taken June 1098)"
     },
     "kerbogha-route": {
      "active": true,
@@ -4906,7 +4962,7 @@
    "id": "dispute",
    "title": "A winter of quarrels",
    "time": "July 1098 – January 1099",
-   "narrative": "The crusade now stalled for the rest of the year. Plague killed many, including the legate Adhemar on 1 August, and horses and food ran short. Bohemond claimed Antioch for himself, arguing that Alexios had abandoned the army and so released the leaders from their oaths; Raymond of Toulouse refused to agree. In December, after the siege of Ma'arrat al-Numan, some chroniclers record cannibalism among the starving crusaders, though no Muslim source mentions it. The rank and file grew restless and threatened to go on without their quarrelling lords. At the start of 1099 the march resumed and Bohemond stayed behind as first Prince of Antioch.",
+   "narrative": "The crusade now stalled for the rest of the year. Plague killed many, including the legate Adhemar on 1 August, and horses and food ran short. Bohemond claimed Antioch for himself, arguing that Alexios had abandoned the army and so released the leaders from their oaths; Raymond of Toulouse refused to agree. In December, after the siege of Ma'arrat al-Numan, some historians describe the first cannibalism among the crusaders, though no contemporary Muslim chronicle records it. The rank and file grew restless and threatened to go on without their quarrelling lords. At the start of 1099 the march resumed and Bohemond stayed behind as first Prince of Antioch.",
    "positions": {
     "host": {
      "state": "hidden"
@@ -5026,6 +5082,9 @@
     "kerbogha-route": {
      "active": false
     },
+    "tarsus": {
+     "active": false
+    },
     "antioch-principality": {
      "active": true
     },
@@ -5041,7 +5100,7 @@
    "id": "coast-march",
    "title": "Down the coast to Jerusalem",
    "time": "January – 6 June 1099",
-   "narrative": "Raymond left Ma'arra in January, barefoot like a pilgrim, followed by Robert Curthose and Tancred as his vassals. He besieged Arqa from 14 February, hoping for a state at Tripoli; Godfrey, Robert of Flanders and Tancred, who had refused or quit his service, joined from Latakia in March. The siege failed on 13 May and the discredited Holy Lance weakened Raymond. Coastal emirs preferred to supply the army, and it passed Beirut on 19 May and Tyre on 23 May, turned inland at Jaffa and reached empty Ramla on 3 June. The Fatimids, who had retaken Jerusalem from the Seljuks, expelled its Christians and fouled the wells. Tancred and Gaston of Béarn seized Bethlehem on 6 June.",
+   "narrative": "Raymond left Ma'arra in January, barefoot like a pilgrim, followed by Robert Curthose and Tancred as his vassals. He besieged Arqa from 14 February, hoping for a state at Tripoli; Godfrey, Robert of Flanders and Tancred, who had refused or quit his service, joined from Latakia in March. The siege failed on 13 May and the discredited Holy Lance weakened Raymond. Coastal emirs preferred to supply the army, and it passed Beirut on 19 May and Tyre on 23 May, turned inland at Jaffa and reached empty Ramla on 3 June. The Fatimids, who had retaken Jerusalem from the Seljuks, expelled Christians from the city and fouled the wells. Tancred and Gaston of Béarn seized Bethlehem on 6 June.",
    "positions": {
     "baldwin": {
      "state": "hidden"
@@ -5372,7 +5431,7 @@
    "id": "jerusalem",
    "title": "The siege and fall of Jerusalem",
    "time": "7 June – 15 July 1099",
-   "narrative": "The crusaders reached Jerusalem on 7 June after three years on the road, no more than about 12,000 men including 1,500 horse. They could not blockade the city and had to storm it. Godfrey and Tancred camped to the north and Raymond to the south. A first assault on 13 June crossed the outer wall but failed on the inner one. Genoese sailors under Guglielmo Embriaco reached Jaffa on 17 June and gave them engineers and timber for siege towers. After a barefoot procession on 8 July, the assault began on 13 July, and on 15 July the northern inner wall fell. The defenders fled, and a massacre of the Muslims and Jews of the city followed; the governor surrendered the citadel to Raymond and was let go.",
+   "narrative": "The crusaders reached Jerusalem on 7 June, a much-reduced army. They could not blockade the city and had to storm it. Godfrey and Tancred camped to the north and Raymond to the south. A first assault on 13 June crossed the outer wall but failed on the inner one. Genoese sailors under Guglielmo Embriaco reached Jaffa on 17 June and gave them engineers and timber for siege engines. After a barefoot procession on 8 July, the assault began on 13 July, and on 15 July the northern inner wall fell. The defenders fled, and the crusaders massacred thousands of the city's Muslims and Jews, burning the Jews who had taken refuge in their synagogue; some escaped or were held for ransom. The governor surrendered the citadel to Raymond in return for safe passage to Ascalon.",
    "positions": {
     "bohemond": {
      "state": "hidden"
@@ -5584,7 +5643,7 @@
    "id": "ascalon",
    "title": "The kingdom and Ascalon",
    "time": "22 July – August 1099",
-   "narrative": "On 22 July a council in the Church of the Holy Sepulchre chose a ruler. Raymond, the senior leader, piously refused a crown; Godfrey of Bouillon, backed by the large Lorraine army, became Defender of the Holy Sepulchre. Raymond tried to seize the Tower of David and left. Urban II died on 29 July, before the news reached Rome. In August the Fatimid vizier al-Afdal landed some 20,000 men at Ascalon. The Franks, only about 10,000, marched out and struck at dawn, routing them, but quarrels between Raymond and Godfrey let the city's offer of surrender slip, and Ascalon stayed a danger to the new kingdom.",
+   "narrative": "On 22 July a council in the Church of the Holy Sepulchre chose a ruler for Jerusalem. Raymond, the senior leader, piously refused a crown; Godfrey of Bouillon, backed by the large Lorraine army, became Defender of the Holy Sepulchre. Raymond tried to seize the Tower of David and left. Urban II died on 29 July, before the news reached Rome. In August the Fatimid vizier al-Afdal brought a larger army to Ascalon. The Franks, 1,200 knights and 9,000 foot by Raymond of Aguilers' count and outnumbered about two to one, marched out and struck at dawn, routing them, but quarrels between Raymond and Godfrey let the city's offer of surrender slip, and Ascalon stayed a danger to the new kingdom.",
    "positions": {
     "godfrey": {
      "at": [
@@ -5616,8 +5675,12 @@
        31.817474
       ],
       [
-       34.95,
-       31.7
+       35.05,
+       31.85
+      ],
+      [
+       34.8625,
+       31.9275
       ],
       [
        34.705995,
@@ -5636,8 +5699,12 @@
        31.749126
       ],
       [
-       34.95,
-       31.68
+       35.05,
+       31.84
+      ],
+      [
+       34.841308,
+       31.90052
       ],
       [
        34.684862,
@@ -5678,7 +5745,7 @@
     {
      "name": "Kingdom of Jerusalem",
      "wikidata": "Q55502",
-     "role": "from 15 July 1099",
+     "role": "from July 1099",
      "show": true
     },
     {
@@ -5707,9 +5774,9 @@
      "role": "died 29 July"
     },
     {
-     "name": "Ashkelon",
-     "wikidata": "Q60956",
-     "role": "Ascalon, still Fatimid"
+     "name": "Ascalon",
+     "wikidata": "Q104664899",
+     "role": "still Fatimid"
     },
     {
      "name": "Fatimid Caliphate",
@@ -5755,8 +5822,16 @@
        31.7833
       ],
       [
-       34.95,
-       31.7
+       35.05,
+       31.85
+      ],
+      [
+       34.8625,
+       31.9275
+      ],
+      [
+       34.7101,
+       31.7991
       ],
       [
        34.5581,
