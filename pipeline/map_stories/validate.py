@@ -425,6 +425,43 @@ def centre(doc: dict) -> list[float] | None:
 # ── structure ─────────────────────────────────────────────────────────────
 
 
+#: Reader text that talks about the sources or the tools ("the article", Wikipedia, the date line,
+#: the preview). A warning, so `check --strict` and MapStoryWarnings::META (PHP) fail on it.
+META = re.compile(
+    r"according to (?:the|its|this) (?:main |war |battle )?(?:article|source)s?\b|\b(?:the|its|this|that) (?:main |war |battle |own )?article(?:'s)?\b"
+    r"|\bwikipedia\b|\bthe source (?:says|does|gives|notes|states|reports|names|puts|calls|has)\b|\bthe sources consulted\b"
+    r"|\bdate ?line\b|\bantimeridian\b|\b180° meridian\b|\bcontact sheet\b|\bthe preview\b|\bthe builder\b",
+    re.I,
+)
+
+
+def _reader_text(value: object, where: str, out: list[tuple[str, str]]) -> None:
+    if isinstance(value, str):
+        out.append((where, value))
+    elif isinstance(value, list):
+        for v in value:
+            _reader_text(v, where, out)
+    elif isinstance(value, dict):
+        for k, v in value.items():
+            if k != "sources":
+                _reader_text(v, where, out)
+
+
+def _meta(doc: dict, r: Report) -> None:
+    """One warning per reader-text field that mentions the sources or the tools."""
+    texts: list[tuple[str, str]] = []
+    for k, v in doc.items():
+        if k == "steps":
+            for s in v or []:
+                if isinstance(s, dict):
+                    _reader_text(s, f"step '{s.get('id')}'", texts)
+        elif k not in ("sources", "schema", "slug", "kind"):
+            _reader_text(v, k, texts)
+    for where, text in texts:
+        m = META.search(text)
+        if m:
+            r.warn(f"{where}: reader text mentions the sources or the tools ('{m.group(0)}'): state the fact, name who says it, or move it to uncertainty")
+
 def validate(doc: Any) -> Report:
     r = Report()
     if not isinstance(doc, dict):
@@ -529,6 +566,7 @@ def validate(doc: Any) -> Report:
     never = sorted(set(ctx.units) - ctx.placed)
     if never:
         r.warn(f"units never placed: {', '.join(never)}")
+    _meta(doc, r)
 
     if r.errors:
         return r

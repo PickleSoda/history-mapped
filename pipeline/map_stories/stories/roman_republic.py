@@ -221,7 +221,7 @@ def build() -> dict:
     st.hide("rom2")
     st.put("scip", start=list(ROME), at=list(ZAMA), move="sail", via=SCIP[1:-1])
     conj(st)
-    st.put("hann", at=list(ZAMA), move="sail", via=[(17.13, 39.08), (16.8, 37.3), (14.9, 35.2), (11.5, 36.6), (10.3, 36.5)])
+    st.put("hann", at=list(ZAMA), move="sail", via=[(16.2, 40.3), (16.6, 39.6), (17.13, 39.08), (16.8, 37.3), (14.9, 35.2), (11.5, 36.6), (10.3, 36.5)])
     conj(st)
 
     # 8
@@ -417,7 +417,8 @@ def build() -> dict:
     st.state("alexandria", active=True, state="captured", by="r")
     st.hide("oct")
     st.put("oct2", start=list(BRUNDISIUM), at=list(ALEXANDRIA), move="march",
-           via=[(19.0, 39.8), ACTIUM, (20.0, 37.2), (23.5, 36.0), (26.0, 34.0), (28.0, 32.0)])
+           via=[(18.35, 40.5), (18.75, 40.05), (19.0, 39.8), ACTIUM, (20.45, 38.85), (20.45, 38.6), (20.15, 38.3), (20.0, 37.2),
+                (21.5, 36.3), (22.5, 36.1), (23.15, 35.95), (23.4, 35.3), (24.0, 34.7), (26.0, 34.0), (28.0, 32.0)])
     conj(st)
 
     features = [

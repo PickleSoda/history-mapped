@@ -53,7 +53,8 @@ ANKARA_GOV = ("Ankara government", "Q2949827")
 CONV = ("Convention Concerning the Exchange of Greek and Turkish Populations", "Q5166224")
 
 BLACK_SEA = [TRABZON, (38.0, 41.3), SAMSUN, (35.3, 42.15), (32.5, 42.1), (30.0, 41.5), (29.15, 41.25)]
-BOSPORUS_AEGEAN = [(29.15, 41.25), ISTANBUL, (27.9, 40.75), (26.75, 40.2), (26.2, 40.0), (25.0, 39.5), (24.6, 38.5), (24.1, 37.6), PIRAEUS]
+BOSPORUS_AEGEAN = [(29.15, 41.25), ISTANBUL, (27.9, 40.75), (27.3, 40.5), (26.7, 40.37), (26.545, 40.26), (26.39, 40.145),
+                   (26.29, 40.09), (26.19, 40.03), (25.0, 39.5), (24.6, 38.5), (24.1, 37.6), PIRAEUS]
 INLAND = [KAYSERI, (32.49, 37.87), (30.54, 38.76), IZMIR]
 IZMIR_PIRAEUS = [IZMIR, (26.45, 38.5), (26.3, 38.0), (25.2, 37.6), (24.2, 37.55), PIRAEUS]
 KARS_LEG = [KARS, (42.0, 40.3), ERZURUM, (40.3, 40.6), TRABZON]

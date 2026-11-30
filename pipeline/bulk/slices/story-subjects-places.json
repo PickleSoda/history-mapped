@@ -1,0 +1,10 @@
+{
+ "id": "story-subjects-places",
+ "entity_type": "city",
+ "description": "Map-story places the atlas lacked (fact-check pass): Brattahlid, Erik the Red's estate in the Eastern Settlement",
+ "where": "VALUES ?item { wd:Q798672 }",
+ "min_sitelinks": 0,
+ "require": [],
+ "priority": 1,
+ "notes": "hand-picked after the 2026-11-30 fact-check pass; the Leif Erikson story linked the Eastern Settlement instead"
+}

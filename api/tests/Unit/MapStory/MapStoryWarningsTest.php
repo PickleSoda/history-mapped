@@ -35,6 +35,20 @@ class MapStoryWarningsTest extends TestCase
         $this->assertSame([], MapStoryWarnings::of($this->doc()));
     }
 
+    public function test_reader_text_about_the_sources_or_tools_is_a_warning(): void
+    {
+        $doc = $this->doc();
+        $doc['sources'] = [['title' => 'Battle of X - Wikipedia', 'url' => 'https://en.wikipedia.org/wiki/X']];
+        $this->assertSame([], MapStoryWarnings::of($doc));
+
+        $doc['steps'][2]['narrative'] .= ' According to the article, the red side won.';
+        $doc['outcome'] = 'The preview shows the red side winning the day.';
+        $this->assertSame([
+            "outcome: reader text mentions the sources or the tools ('The preview'): state the fact, name who says it, or move it to uncertainty",
+            "step 's3': reader text mentions the sources or the tools ('According to the article'): state the fact, name who says it, or move it to uncertainty",
+        ], MapStoryWarnings::of($doc));
+    }
+
     public function test_the_committed_stories_have_none(): void
     {
         foreach (glob(dirname(__DIR__, 3).'/resources/map-stories/*.json') as $path) {

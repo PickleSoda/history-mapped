@@ -29,7 +29,9 @@ Each hint is a lead to check, not an error: the reviewer decides.
   entity's DB point: often a region's centroid used for its city.
 - `land`: a voyage or trade route, or a fleet's move, that crosses land
   between two stretches of sea (25 km for voyages and fleets, 50 km for trade
-  routes). Needs Natural Earth's 1:10m land polygons at
+  routes); also any other route or move (a migration, campaign, expedition)
+  that runs at least 70% at sea, flagged `mostly-sea` (25 km). Flights are
+  skipped. Needs Natural Earth's 1:10m land polygons at
   output/map-stories/geo/ne_10m_land.geojson (public domain; from
   github.com/nvkelso/natural-earth-vector, geojson/ne_10m_land.geojson);
   skipped without them. Canals and narrow straits the polygons close (Suez
@@ -46,7 +48,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 from pipeline.map_stories.queue import psql
-from pipeline.map_stories.validate import date_key, step_dates
+from pipeline.map_stories.validate import META, _reader_text, date_key, step_dates
 
 REPO = Path(__file__).resolve().parents[2]
 STORIES = REPO / "api" / "resources" / "map-stories"
@@ -59,17 +61,14 @@ NOT_A_POLITY = {"military_unit", "person", "city", "infrastructure_monument", "e
 DESCRIPTIONS = REPO / "api" / "resources" / "entity-descriptions"
 LAND = REPO / "output" / "map-stories" / "geo" / "ne_10m_land.geojson"
 #: Reader text must not talk about where it came from or how the map is made.
-META = re.compile(
-    r"according to (?:the|its|this) (?:main |war |battle )?(?:article|source)s?\b|\b(?:the|its|this|that) (?:main |war |battle |own )?article(?:'s)?\b"
-    r"|\bwikipedia\b|\bthe source (?:says|does|gives|notes|states|reports|names|puts|calls|has)\b|\bthe sources consulted\b"
-    r"|\bdate ?line\b|\bantimeridian\b|\b180° meridian\b|\bcontact sheet\b|\bthe preview\b|\bthe builder\b",
-    re.I,
-)
 #: DB entity types whose primary location is a real point (not a country's centroid).
 POINT_TYPES = {"city", "event_battle", "infrastructure_monument", "extraction_infra"}
 TOWN_KINDS = {"city", "town", "village", "port", "market", "mine"}
 NAVAL_UNITS = {"fleet", "ship", "warship", "merchant_ship"}
-LAND_RUN_KM = {"voyage": 25.0, "naval": 25.0, "trade": 50.0}
+LAND_RUN_KM = {"voyage": 25.0, "naval": 25.0, "trade": 50.0, "mostly-sea": 25.0}
+#: Other routes and moves (migrations, campaigns, expeditions) are checked only when at least this
+#: share of them lies at sea: a land run in such a line is nearly always a sea leg across a cape.
+SEA_SHARE = 0.7
 SAMPLE_KM = 2.0
 LINK_MARGIN_YEARS = 10
 PORT_CALL_KM = 10.0
@@ -192,18 +191,6 @@ def structural(doc: dict) -> list[str]:
     return out
 
 
-def _reader_text(value: object, where: str, out: list[tuple[str, str]]) -> None:
-    if isinstance(value, str):
-        out.append((where, value))
-    elif isinstance(value, list):
-        for v in value:
-            _reader_text(v, where, out)
-    elif isinstance(value, dict):
-        for k, v in value.items():
-            if k != "sources":
-                _reader_text(v, where, out)
-
-
 def meta(doc: dict, description: str | None = None) -> list[str]:
     """Reader text that mentions the article, Wikipedia, the date line or the tools."""
     texts: list[tuple[str, str]] = []
@@ -265,6 +252,34 @@ def _land():  # noqa: ANN202 - a prepared shapely geometry, or None without the 
     return geom
 
 
+def _samples(line: list) -> tuple[list[float], list[float]]:
+    """The line's points every SAMPLE_KM, the short way across the date line."""
+    from pipeline.map_stories.geo import distance, wrap_lon
+
+    pts = [p for p in line if isinstance(p, list) and len(p) == 2]
+    if len(pts) < 2:
+        return [], []
+    xs, ys = [pts[0][0]], [pts[0][1]]
+    for a, b in zip(pts, pts[1:]):
+        bx = a[0] + ((b[0] - a[0] + 180) % 360 - 180)
+        n = max(1, math.ceil(distance(a, b) / 1000 / SAMPLE_KM))
+        for i in range(1, n + 1):
+            xs.append(wrap_lon(a[0] + (bx - a[0]) * i / n))
+            ys.append(a[1] + (b[1] - a[1]) * i / n)
+    return xs, ys
+
+
+def sea_share(line: list) -> float:
+    """The share of the line that lies at sea (0 without the land polygons)."""
+    import shapely
+
+    land = _land()
+    xs, ys = _samples(line)
+    if land is None or not xs:
+        return 0.0
+    return 1 - float(shapely.intersects_xy(land, xs, ys).mean())
+
+
 def land_runs(line: list, min_km: float, calls: list | None = None) -> list[tuple[float, float, float]]:
     """Stretches of `line` over land between two stretches of sea, at least `min_km`
     long, as (km, lon, lat of the middle). A run that touches either end (a port
@@ -272,19 +287,12 @@ def land_runs(line: list, min_km: float, calls: list | None = None) -> list[tupl
     story's ports and towns: a coarse coastline round a harbour), is not counted."""
     import shapely
 
-    from pipeline.map_stories.geo import distance, wrap_lon
+    from pipeline.map_stories.geo import distance
 
     land = _land()
-    pts = [p for p in line if isinstance(p, list) and len(p) == 2]
-    if land is None or len(pts) < 2:
+    xs, ys = _samples(line)
+    if land is None or len(xs) < 2:
         return []
-    xs, ys = [pts[0][0]], [pts[0][1]]
-    for a, b in zip(pts, pts[1:]):
-        bx = a[0] + ((b[0] - a[0] + 180) % 360 - 180)  # the short way across the date line
-        n = max(1, math.ceil(distance(a, b) / 1000 / SAMPLE_KM))
-        for i in range(1, n + 1):
-            xs.append(wrap_lon(a[0] + (bx - a[0]) * i / n))
-            ys.append(a[1] + (b[1] - a[1]) * i / n)
     on = shapely.intersects_xy(land, xs, ys)
     runs, i = [], 0
     while i < len(on):
@@ -304,7 +312,8 @@ def land_runs(line: list, min_km: float, calls: list | None = None) -> list[tupl
 
 
 def land(doc: dict) -> list[str]:
-    """Voyage and trade routes, and fleets' moves, that cut across land."""
+    """Voyage and trade routes, fleets' moves, and other routes and moves that run mostly at sea,
+    that cut across land."""
     if _land() is None:
         return []
     lines: list[tuple[str, str, list]] = []
@@ -313,15 +322,25 @@ def land(doc: dict) -> list[str]:
         flight = aerial or re.search(r"\bfl(?:ight|ew|ying)\b|\bair\b", str(f.get("label") or ""), re.I)
         if f.get("kind") == "route" and f.get("route_kind") in ("voyage", "trade") and isinstance(f.get("line"), list) and not flight:
             lines.append((f"feature '{f.get('id')}'", f["route_kind"], f["line"]))
-    naval = {u.get("id") for u in doc.get("units", []) if isinstance(u, dict) and u.get("kind") in NAVAL_UNITS}
+        elif f.get("kind") == "route" and isinstance(f.get("line"), list) and not flight:
+            # Migrations, campaigns, pilgrimages: checked only when they run mostly at sea.
+            lines.append((f"feature '{f.get('id')}'", "mostly-sea", f["line"]))
+    units = {u.get("id"): u for u in doc.get("units", []) if isinstance(u, dict)}
     for s in doc.get("steps", []):
         for holder in [s, *(s.get("beats") or [])]:
             for m in holder.get("moves") or []:
-                if isinstance(m, dict) and m.get("unit") in naval and isinstance(m.get("path"), list):
+                u = units.get(m.get("unit")) if isinstance(m, dict) else None
+                if u is None or not isinstance(m.get("path"), list):
+                    continue
+                if u.get("kind") in NAVAL_UNITS:
                     lines.append((f"step '{s.get('id')}' move of '{m['unit']}'", "naval", m["path"]))
+                elif not (aerial or re.search(r"\bplane\b|\baircraft\b|\bairship\b|\bfl(?:ight|ew|ying)\b|\bair\b", str(u.get("label") or ""), re.I)):
+                    lines.append((f"step '{s.get('id')}' move of '{m['unit']}'", "mostly-sea", m["path"]))
     calls = [f["at"] for f in doc.get("features", []) if f.get("kind") in TOWN_KINDS and isinstance(f.get("at"), list)]
     out = []
     for where, kind, line in lines:
+        if kind == "mostly-sea" and sea_share(line) < SEA_SHARE:
+            continue
         for km, lon, lat in land_runs(line, LAND_RUN_KM[kind], calls)[:3]:
             out.append(f"land  {where} ({kind}): {km:.0f} km over land around {lat:.2f},{lon:.2f}")
     return out

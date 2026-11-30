@@ -127,6 +127,19 @@ def _warnings(doc: dict) -> str:
     return " | ".join(validate(doc).warnings)
 
 
+
+def test_reader_text_about_the_sources_or_tools_is_a_warning() -> None:
+    doc = _doc()
+    doc["sources"] = [{"title": "Battle of Test - Wikipedia"}]
+    assert "mentions the sources" not in _warnings(doc)
+    doc["steps"][2]["narrative"] = "y" * 200 + " According to the article, side A won."
+    doc["outcome"] = "The preview shows side A winning the day."
+    w = validate(doc).warnings
+    assert [x for x in w if "mentions the sources" in x] == [
+        "outcome: reader text mentions the sources or the tools ('The preview'): state the fact, name who says it, or move it to uncertainty",
+        "step 's2': reader text mentions the sources or the tools ('According to the article'): state the fact, name who says it, or move it to uncertainty",
+    ]
+
 def test_schema_1_2_and_3_are_accepted_but_not_4() -> None:
     assert validate(_doc()).errors == []
     assert validate(_v2()).errors == []

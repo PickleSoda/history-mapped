@@ -149,6 +149,27 @@ def test_land_runs_need_sea_on_both_sides(monkeypatch) -> None:  # noqa: ANN001
     assert hints.land_runs([[179.0, 0.0], [-179.0, 0.0]], 25) == []
 
 
+def test_mostly_sea_migrations_and_moves_are_checked_but_overland_ones_and_flights_are_not(monkeypatch) -> None:  # noqa: ANN001
+    import shapely
+
+    island = shapely.box(10.0, -1.0, 11.0, 1.0)
+    shapely.prepare(island)
+    monkeypatch.setattr(hints, "_land", lambda: island)
+    sea_leg = [[2.0, 0.0], [12.0, 0.0]]  # about 10% over the island
+    overland = [[10.05, 0.0], [10.3, 0.0], [10.6, 0.0], [10.95, 0.0]]  # all on land
+    doc = {
+        "features": [
+            {"id": "m", "kind": "route", "route_kind": "migration", "line": sea_leg},
+            {"id": "c", "kind": "route", "route_kind": "campaign", "line": overland},
+        ],
+        "units": [{"id": "g", "kind": "group", "label": "Settlers"}, {"id": "p", "kind": "expedition", "label": "Electra plane"}],
+        "steps": [{"id": "s1", "moves": [{"unit": "g", "path": sea_leg}, {"unit": "p", "path": sea_leg}]}],
+    }
+    out = hints.land(doc)
+    assert [o.split(" (")[0] for o in out] == ["land  feature 'm'", "land  step 's1' move of 'g'"]
+    assert all("(mostly-sea)" in o for o in out)
+
+
 # ── catalogue ────────────────────────────────────────────────────────────────
 
 

@@ -140,7 +140,7 @@ def build() -> dict:
     st.state("halifax", active=True)
     st.hide("p-mil")
     st.put("p-wash", at=list(CAMBRIDGE))
-    st.put("b-main", at=list(HALIFAX), move="sail", via=[(-69.8, 42.2), (-66.5, 43.2)])
+    st.put("b-main", at=list(HALIFAX), move="sail", via=[(-69.8, 42.2), (-66.5, 43.2), (-65.5, 43.2), (-64.3, 44.1)])
     conj(st)
     st.note(offset(BUNKER, east=-25_000, north=-20_000), "Dorchester Heights fortified, 5 March", "event")
 
@@ -403,7 +403,7 @@ def build() -> dict:
     st.hide("f-grasse")
     st.hide("b-graves")
     st.state("us-east", active=True, area=_us_1783())
-    st.put("b-main", at=list(HALIFAX), move="sail", via=[(-70.0, 40.4), (-66.5, 43.0)])
+    st.put("b-main", at=list(HALIFAX), move="sail", via=[(-70.0, 40.4), (-66.5, 43.0), (-65.5, 43.2), (-64.3, 44.1)])
     conj(st)
 
     features = [

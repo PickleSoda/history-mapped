@@ -1,0 +1,10 @@
+{
+ "id": "story-subjects-expeditions",
+ "entity_type": "event_war",
+ "description": "Map-story subjects the atlas lacked (fact-check pass): the Lewis and Clark Expedition, typed like the Terra Nova Expedition",
+ "where": "VALUES ?item { wd:Q505802 }",
+ "min_sitelinks": 0,
+ "require": [],
+ "priority": 1,
+ "notes": "hand-picked after the 2026-11-30 fact-check pass; replaces Meriwether Lewis as the story's entity"
+}

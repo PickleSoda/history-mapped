@@ -110,8 +110,8 @@ The 204 stories of waves 1–3 outside the sample had only the reviewer.
 |---|---|
 | `cheatsheet --wide` | Commands, vocabulary, kind notes and a worked skeleton that imports the `wide` helpers |
 | `brief "<title>"\|Qid --links "A;B"` | Overview, lead, and one checked line per linked subject: class, dates, P625 point, DB type, existing story |
-| `check --strict <json>` | Exit 1 on any warning: the same gate as `MapStoryWarningsTest` |
-| `hints <json>` / `hints --all` | Reviewer and checker leads: anachronism, side-type, order, unsourced numbers, dates and clock times; modern states linked for old polities (`anachronism-link`), talk of the article or the tools in reader text (`meta`), a town or site placed far from its entity's point (`placement`), a sea route or fleet crossing land (`land`, with Natural Earth's land polygons in `output/map-stories/geo/`) |
+| `check --strict <json>` | Exit 1 on any warning: the same gate as `MapStoryWarningsTest`. Reader text that mentions the article, Wikipedia, the date line or the tools is a warning, so it fails here and in CI |
+| `hints <json>` / `hints --all` | Reviewer and checker leads: anachronism, side-type, order, unsourced numbers, dates and clock times; modern states linked for old polities (`anachronism-link`), talk of the article or the tools in reader text (`meta`), a town or site placed far from its entity's point (`placement`), a sea route or fleet crossing land (`land`, with Natural Earth's land polygons in `output/map-stories/geo/`; migrations, campaigns and moves are checked too when at least 70% of the line lies at sea, marked `mostly-sea`) |
 | `layer <json> --chronicle <slug>` / `layer --all` | Aligns steps with entries by shared Q-ids and wording, gated by year; prints `CHRONICLE_ENTRIES` and the coverage |
 | `catalogue enumerate` | Candidates from the DB's entity types, the battle queue and Wikidata occupations |
 | `catalogue resolve <tsv>` | A scout's titles → Q-ids through Wikipedia's own item link (never from memory) |

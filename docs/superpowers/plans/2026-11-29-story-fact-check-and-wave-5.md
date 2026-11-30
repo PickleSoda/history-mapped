@@ -211,10 +211,14 @@ historical record, and gave Lesnaya's 28 September as the Julian date it is.
 Open:
 - `hints` after all passes: 0 `meta`; 50 `land` lines in 13 stories, 11 `anachronism-link`, 21
   `placement` (most stand by design: overland spreads, rivers, forward references).
-- `hints land` checks voyage, trade and naval features only, so sea legs drawn as `migration`
-  marches go untested (Asian flu's were found by hand).
-- P3's last step is not done: `meta` is not yet strict in `check`, nor mirrored in
-  `MapStoryWarnings.php` (needs impact analysis; the admin warnings code is shared).
+- Done 2026-12-01: `meta` is a warning in `validate` and `MapStoryWarnings::META`, so `check --strict`
+  and CI fail on it (all 324 pass); `hints land` also checks migrations, campaigns and moves that
+  run at least 70% at sea (`mostly-sea`). Of its 91 new lines, five real sea legs were fixed by hand
+  (Halifax twice, the Dardanelles, Octavian round the heel and Crete, Hannibal to Croton); the rest
+  are island hops, rivers, coastal ports and real overland legs. The other leftover hints were
+  triaged: rivers, overland lanes, forward links ("later state") and DB date edges. Brattahlíð
+  (Q798672) and the Lewis and Clark Expedition (Q505802) were imported (slices
+  `story-subjects-places`, `story-subjects-expeditions`) and the stories now link them.
 - CONCERN rows for Cannae, Carrhae, Megiddo and Granicus (disclosed reconstructions).
 - Wave 5 (P5) and publishing (P6) wait for the user.
 

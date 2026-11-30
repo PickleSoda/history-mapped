@@ -428,7 +428,7 @@ def build() -> dict:
 
     return st.doc(
         schema=3, slug="lewis-and-clark-expedition", kind="exploration",
-        entity={"name": "Meriwether Lewis", "wikidata": "Q313492"},  # the expedition (Q505802) is not in the atlas; voyages attach to their leader
+        entity={"name": "Lewis and Clark Expedition", "wikidata": "Q505802"},
         title="The Lewis and Clark Expedition, 1804-1806", date_label="1804-1806", year=1804,
         period={"start": {"year": 1804, "month": 5}, "end": {"year": 1806, "month": 9}},
         camera={"center": [-103.0, 43.5], "zoom": 3.7},

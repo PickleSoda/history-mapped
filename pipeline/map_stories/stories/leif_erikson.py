@@ -163,7 +163,7 @@ def build() -> dict:
 
     features = [
         city("trondheim", TRONDHEIM, "Trondheim (Nidaros)", name="Trondheim", qid="Q25804", kind="port"),
-        city("brattahlid", BRATT, "Brattahlid", name="Eastern Settlement", qid="Q513705", kind="site"),
+        city("brattahlid", BRATT, "Brattahlid", name="Brattahlíð", qid="Q798672", kind="site"),
         {"id": "helluland", "kind": "site", "label": "Helluland (uncertain)", "at": list(HELLU), "active": False},
         {"id": "markland", "kind": "site", "label": "Markland (uncertain)", "at": list(MARK), "active": False},
         {"id": "bauld", "kind": "site", "label": "Belle Isle and Cape Bauld (tentative)", "at": list(BAULD), "active": False},

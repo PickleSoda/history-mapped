@@ -39,6 +39,12 @@ final class MapStoryWarnings
         'uncertainty' => [40, 1500], 'step.title' => [3, 80], 'step.narrative' => [150, 1100],
     ];
 
+    /** Reader text that talks about the sources or the tools, as the Python validator's META. */
+    public const META = '/according to (?:the|its|this) (?:main |war |battle )?(?:article|source)s?\\b'
+        .'|\\b(?:the|its|this|that) (?:main |war |battle |own )?article(?:\'s)?\\b'
+        .'|\\bwikipedia\\b|\\bthe source (?:says|does|gives|notes|states|reports|names|puts|calls|has)\\b|\\bthe sources consulted\\b'
+        .'|\\bdate ?line\\b|\\bantimeridian\\b|\\b180° meridian\\b|\\bcontact sheet\\b|\\bthe preview\\b|\\bthe builder\\b/iu';
+
     private const SHIP_UNIT_KINDS = ['warship', 'ship', 'transport', 'fleet', 'merchant_ship'];
 
     private const SHORE_M = 400;
@@ -78,6 +84,7 @@ final class MapStoryWarnings
             $this->length("{$where}.title", $step['title'] ?? null, self::TEXT_LIMITS['step.title']);
             $this->length("{$where}.narrative", $step['narrative'] ?? null, self::TEXT_LIMITS['step.narrative']);
         }
+        $this->meta($doc);
 
         $units = [];
         foreach ($doc['units'] ?? [] as $unit) {
@@ -106,6 +113,41 @@ final class MapStoryWarnings
     }
 
     /** @param  array{0: int, 1: int}  $limits */
+    /**
+     * One warning per reader-text field that mentions the sources or the tools.
+     *
+     * @param  array<string, mixed>  $doc
+     */
+    private function meta(array $doc): void
+    {
+        foreach ($doc as $key => $value) {
+            if ($key === 'steps' && is_array($value)) {
+                foreach ($value as $step) {
+                    if (is_array($step)) {
+                        $this->metaIn("step '".($step['id'] ?? '?')."'", $step);
+                    }
+                }
+            } elseif (! in_array($key, ['sources', 'schema', 'slug', 'kind'], true)) {
+                $this->metaIn((string) $key, $value);
+            }
+        }
+    }
+
+    private function metaIn(string $where, mixed $value): void
+    {
+        if (is_string($value)) {
+            if (preg_match(self::META, $value, $m) === 1) {
+                $this->warnings[] = "{$where}: reader text mentions the sources or the tools ('{$m[0]}'): state the fact, name who says it, or move it to uncertainty";
+            }
+        } elseif (is_array($value)) {
+            foreach ($value as $k => $v) {
+                if ($k !== 'sources') {
+                    $this->metaIn($where, $v);
+                }
+            }
+        }
+    }
+
     private function length(string $where, mixed $text, array $limits): void
     {
         if (! is_string($text)) {
